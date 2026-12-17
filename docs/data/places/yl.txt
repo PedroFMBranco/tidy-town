@@ -1,0 +1,27 @@
+Kropyvnytskyi	ylysbtgrd	UA	Kirovohrad	48.508	32.266	220
+Īlām	ylam	IR	Ilam Province	33.637	46.423	141
+Yelets	ylts	RU	Lipetsk Oblast	52.614	38.509	116
+Jelenia Góra	ylynya ghwra	PL	Lower Silesia	50.900	15.729	77
+Jelgava	ylgawa	LV	Jelgava	56.650	23.713	55
+Jelgava	yljafa	LV	Jelgava	56.650	23.713	55
+Ylöjärvi		FI	Pirkanmaa	61.556	23.596	34
+Ylöjärvi	Yloejaervi	FI	Pirkanmaa	61.556	23.596	34
+Ylivieska		FI	North Ostrobothnia	64.083	24.550	15
+Yliskylä		FI	Uusimaa	60.177	25.054	14
+Yliskylä	Yliskylae	FI	Uusimaa	60.177	25.054	14
+Ylä-Malmi		FI	Uusimaa	60.254	25.009	7
+Ylä-Malmi	Ylae-Malmi	FI	Uusimaa	60.254	25.009	7
+Ylästö		FI	Uusimaa	60.284	24.914	6
+Ylästö	Ylaestoe	FI	Uusimaa	60.284	24.914	6
+Ylitornio		FI	Lapland	66.309	23.677	4
+Ylikiiminki		FI	North Ostrobothnia	65.083	26.250	3
+Yli-maaria		FI	Southwest Finland	60.550	22.309	3
+Ylihärmä		FI	South Ostrobothnia	63.150	22.783	3
+Ylihärmä	Ylihaermae	FI	South Ostrobothnia	63.150	22.783	3
+Yli-Ii		FI	North Ostrobothnia	65.372	25.846	2
+Yläne		FI	Southwest Finland	60.883	22.417	2
+Yläne	Ylaene	FI	Southwest Finland	60.883	22.417	2
+Ylä-Pispala		FI	Pirkanmaa	61.502	23.718	2
+Ylä-Pispala	Ylae-Pispala	FI	Pirkanmaa	61.502	23.718	2
+Ylämaa		FI	South Karelia	60.800	28.000	1
+Ylämaa	Ylaemaa	FI	South Karelia	60.800	28.000	1

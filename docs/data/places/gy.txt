@@ -1,0 +1,119 @@
+Seoul	gyeongseong	KR	Seoul	37.566	126.978	10349
+Jinan	gynʼn	CN	Shandong	36.668	116.997	8353
+Jilin	gylyn	CN	Jilin	43.847	126.561	1896
+Kyoto	gyoto si	JP	Kyoto	35.021	135.754	1464
+Jining	gynyng	CN	Shandong	35.405	116.581	1241
+Djibouti	gybwty	DJ	Djibouti	11.589	43.145	627
+Gdańsk	Gydanysg	PL	Pomerania	54.352	18.649	487
+Jijiga	gygygh	ET	Somali	9.350	42.800	483
+Ganja	Gyandzha	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	gyanja	AZ	Gǝncǝ	40.682	46.361	331
+Geita	gyta	TZ	Geita	-2.873	32.233	318
+Geita	gyٹa	TZ	Geita	-2.873	32.233	318
+Gatineau	gytynw	CA	Quebec	45.477	-75.702	300
+Geelong	gylang	AU	Victoria	-38.147	144.361	283
+Geelong	gylwng	AU	Victoria	-38.147	144.361	283
+Gijón	gyjwn	ES	Asturias	43.536	-5.662	272
+Gyeongsan-si		KR	Gyeongsangbuk-do	35.823	128.738	267
+Gyeongsan-si	gyeongsansi	KR	Gyeongsangbuk-do	35.823	128.738	267
+Gilbert	gylbrt	US	Arizona	33.353	-111.789	248
+Gilbert	gylbrt  aryzwna	US	Arizona	33.353	-111.789	248
+Gyeongju		KR	Gyeongsangbuk-do	35.843	129.212	245
+Gyeongju	Gyeongju-si	KR	Gyeongsangbuk-do	35.843	129.212	245
+Gyeongju	gyeongjusi	KR	Gyeongsangbuk-do	35.843	129.212	245
+Gilgit	gylgyt	PK	Gilgit-Baltistan	35.919	74.312	217
+Gyānpur		IN	Uttar Pradesh	25.333	82.466	200
+Gimcheon	gymchywn	KR	Gyeongsangbuk-do	36.122	128.120	150
+Jyväskylä	Gyvaskyla	FI	Central Finland	62.241	25.721	149
+Gainesville	gynzwyl  flwryda	US	Florida	29.652	-82.325	145
+Gainesville	gyynswwyl	US	Florida	29.652	-82.325	145
+Guelph	gywlf	CA	Ontario	43.546	-80.256	144
+Győr		HU	Győr-Moson-Sopron	47.683	17.635	129
+Győr	Gyirmot	HU	Győr-Moson-Sopron	47.683	17.635	129
+Győr	Gyoer	HU	Győr-Moson-Sopron	47.683	17.635	129
+Győr	Gyorszentivan	HU	Győr-Moson-Sopron	47.683	17.635	129
+Győr	gywr	HU	Győr-Moson-Sopron	47.683	17.635	129
+Göttingen	gyotingana	DE	Lower Saxony	51.534	9.932	122
+Gyumri		AM	Shirak	40.793	43.846	115
+Gyumri	gyumari	AM	Shirak	40.793	43.846	115
+Gyumri	gyumeuli	AM	Shirak	40.793	43.846	115
+Gyumri	gyumuri	AM	Shirak	40.793	43.846	115
+Gyumri	gywmry	AM	Shirak	40.793	43.846	115
+Geylang	gylang	SG		1.320	103.887	110
+Gera	gyra	DE	Thuringia	50.880	12.082	105
+Gillingham	gylynghʼm	GB	England	51.389	0.549	101
+Gangtok	gyantaka	IN	Sikkim	27.326	88.612	100
+Japekrom	Gyapekurom	GH	Bono	7.576	-2.785	96
+Jinja	gyngh	UG	Eastern Region	0.439	33.203	93
+Gießen	Gysenas	DE	Hesse	50.587	8.676	89
+Gießen	gysn	DE	Hesse	50.587	8.676	89
+Gyōda		JP	Saitama	36.141	139.460	86
+Gyōda	Gyoda-chhi	JP	Saitama	36.141	139.460	86
+Gyōda	gyoda si	JP	Saitama	36.141	139.460	86
+Gyōda	gywda  saytama	JP	Saitama	36.141	139.460	86
+Gateshead	gyytshd	GB	England	54.962	-1.602	78
+Guildford	gyldfwrd	GB	England	51.235	-0.574	72
+Gniezno	gynyzna	PL	Greater Poland	52.535	17.583	70
+Gaithersburg	gytrzbrg  mrylnd	US	Maryland	39.143	-77.201	67
+Alba Iulia	Gyulafehervar	RO	Alba County	46.067	23.583	64
+Givatayim	gybʻtyym	IL	Tel Aviv	32.072	34.813	61
+Givatayim	gywatayym	IL	Tel Aviv	32.072	34.813	61
+Veszprém	Gyulafiratot	HU	Veszprém	47.093	17.911	57
+Giurgiu	Gyurgyevo	RO	Giurgiu County	43.887	25.963	55
+Giurgiu	gywrjyw	RO	Giurgiu County	43.887	25.963	55
+Gilroy	gylrwy  kalyfrnya	US	California	37.006	-121.568	53
+Gjilan	gylan	XK	Gjilan	42.460	21.470	52
+Gelendzhik	Gyelyendzhik	RU	Krasnodar Krai	44.580	38.066	51
+Gyzylarbat		TM	Balkan	38.977	56.278	49
+Gyöngyös		HU	Heves County	47.783	19.928	33
+Gyula		HU	Bekes County	46.650	21.283	32
+Gympie		AU	Queensland	-26.190	152.665	22
+Gyál		HU	Pest County	47.384	19.221	22
+Gyomaendrőd		HU	Bekes County	46.933	20.833	15
+Gyömrő		HU	Pest County	47.427	19.401	14
+Gymea		AU	New South Wales	-34.036	151.085	7
+Gyárdűlő		HU	Budapest	47.476	19.120	7
+Gypsum		US	Colorado	39.647	-106.952	7
+Gymea Bay		AU	New South Wales	-34.052	151.088	7
+Győrújbarát		HU	Győr-Moson-Sopron	47.606	17.649	5
+Gýtheio		GR	Peloponnese	36.755	22.564	4
+Gyzylgaýa		TM	Lebap	38.796	63.917	4
+Gyalshing		IN	Sikkim	27.290	88.258	4
+Gyzylbaýyr		TM	Balkan	38.220	55.653	4
+Gyan Chak		IN	Bihar	25.550	85.242	3
+Gyöngyössolymos		HU	Heves County	47.817	19.936	3
+Győrszemere		HU	Győr-Moson-Sopron	47.553	17.564	3
+Gyenesdiás		HU	Zala County	46.771	17.287	3
+Gyöngyöspata		HU	Heves County	47.815	19.789	3
+Gyöngyöshalász		HU	Heves County	47.742	19.929	3
+Gyöngyöstarján		HU	Heves County	47.814	19.867	2
+Gyhum		DE	Lower Saxony	53.220	9.310	2
+Gyaung Waing Gyi		MM	Yangon	16.785	96.093	2
+Gytsjerk		NL	Friesland	53.243	5.895	2
+Gyönk		HU	Tolna County	46.556	18.477	2
+Gyulaháza		HU	Szabolcs-Szatmár-Bereg	48.133	22.117	2
+Gyulagarak		AM	Lori	40.965	44.471	2
+Gyundyukoru		TR	Mardin	37.142	40.501	2
+Gyzylymam		TM	Balkan	38.147	56.040	1
+Gy		FR	Bourgogne-Franche-Comté	47.406	5.812	1
+Gyovren		BG	Smolyan	41.663	24.376	1
+Gyzylgaýa		TM		40.621	55.467	1
+Gyzylsuw		TM	Balkan	39.798	53.012	1
+Gyurgyan		AZ	Baki	40.397	50.337	1
+Gyňov		SK	Košice Region	48.589	21.304	1
+Gyttorp		SE	Örebro	59.505	14.967	1
+Gy-les-Nonains		FR	Centre-Val de Loire	47.947	2.851	1
+Gymnótopos		GR	Epirus	39.290	20.904	1
+Gyé-sur-Seine		FR	Grand Est	48.030	4.429	1
+Gy-en-Sologne		FR	Centre-Val de Loire	47.344	1.582	1
+Gyairong		CN	Qinghai	33.270	96.422	0
+Gyamco		CN	Tibet	29.847	89.186	0
+Gyamotang		CN	Tibet	31.533	95.433	0
+Gyangkar		CN	Tibet	28.400	87.800	0
+Gyangqai		CN	Qinghai	34.167	100.400	0
+Gyeombaek		KR	Jeollanam-do	34.830	127.152	0
+Gyigang		CN	Tibet	28.667	97.517	0
+Gyimkar		CN	Qinghai	32.818	100.280	0
+Gyobrag		CN	Qinghai	32.567	96.155	0
+Gyodong		KR	Incheon	37.783	126.281	0
+Gyuam		KR	Chungcheongnam-do	36.275	126.884	0

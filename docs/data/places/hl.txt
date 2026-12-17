@@ -1,0 +1,95 @@
+Lanzhou	hlan cow	CN	Gansu	36.057	103.840	4359
+Aleppo	hlb	SY	Aleppo	36.201	37.161	2098
+Hlaingthaya		MM	Yangon	16.850	96.067	688
+Hlaingthaya	Hlaing Thar Yar	MM	Yangon	16.850	96.067	688
+Hlaingthaya	Hlaing Tharyar	MM	Yangon	16.850	96.067	688
+Helsinki	hlsnky	FI	Uusimaa	60.170	24.935	659
+Helsinki	hlsnqy	FI	Uusimaa	60.170	24.935	659
+Helsinki	hlsynky	FI	Uusimaa	60.170	24.935	659
+Helsinki	hlsynqy	FI	Uusimaa	60.170	24.935	659
+Al Hillah	hlە	IQ	Babil	32.464	44.420	456
+Ḩalwān	hlwan	EG	Cairo	29.841	31.301	230
+Chlef	Hlef	DZ	Chlef	36.165	1.335	179
+Lào Cai	hla wkay	VN	Lao Cai	22.486	103.971	131
+Lak Si	hlaksi	TH	Bangkok	13.887	100.579	110
+Helsingborg	hlsyngbwrg	SE	Skåne	56.047	12.694	104
+Helsingborg	hlsynghbwrgh	SE	Skåne	56.047	12.694	104
+Lünen	Hliunon	DE	North Rhine-Westphalia	51.616	7.529	91
+Hellersdorf	hlrsdwrp	DE	State of Berlin	52.533	13.609	84
+Halifax	hlyfks	GB	England	53.717	-1.850	83
+Helmond	hlmwnd	NL	North Brabant	51.482	5.661	75
+Głogów	Hlohov	PL	Lower Silesia	51.664	16.084	65
+Głogów	Hlohow	PL	Lower Silesia	51.664	16.084	65
+New Halfa	hlfa aljdydh	SD	Kassala	15.330	35.599	64
+New Halfa	hlfa aljdydt	SD	Kassala	15.330	35.599	64
+Chełm	hlm	PL	Lublin	51.143	23.472	60
+Halabja	hlbchh	IQ	Halabja	35.178	45.986	57
+Halabja	hlbg'h	IQ	Halabja	35.178	45.986	57
+Halabja	hlbjt	IQ	Halabja	35.178	45.986	57
+Luang Prabang	hlwng phra bang	LA	Luang Prabang Province	19.893	102.153	55
+Hlotse		LS	Leribe	-28.872	28.045	44
+Hladkivka		UA	Donetsk	48.036	37.810	42
+Hlegu		MM	Yangon	17.096	96.221	39
+Hlukhiv		UA	Sumy	51.680	33.917	32
+Hlubočepy		CZ	Prague	50.044	14.402	23
+Hlanganani		ZA	Mpumalanga	-24.959	31.170	22
+Hlohlolwane		ZA	Free State	-28.916	27.570	21
+Hlohovec		SK	Trnava Region	48.432	17.803	20
+Hlybokaye		BY	Vitebsk	55.139	27.691	18
+Hlaw Kar		MM	Yangon	17.000	96.070	14
+Hloubětín		CZ	Prague	50.106	14.537	14
+Hlučín		CZ	Moravian-Silesian Region	49.898	18.192	13
+Hluvukani		ZA	Limpopo	-24.645	31.341	10
+Hlinsko		CZ	Pardubice Region	49.762	15.908	10
+Hlyboka		UA	Chernivtsi	48.088	25.928	9
+Hlobyne		UA	Poltava	49.379	33.276	9
+Hlevakha		UA	Kyiv Oblast	50.274	30.325	9
+Hledan		MM	Yangon	16.826	96.130	9
+Hluti		SZ	Shiselweni	-27.221	31.587	7
+Hluboká nad Vltavou		CZ	South Bohemian Region	49.052	14.434	6
+Hlybokyi Potik		UA	Zakarpattia	48.058	23.896	6
+Hluhluwe		ZA	KwaZulu-Natal	-28.019	32.268	5
+Hlobane		ZA	KwaZulu-Natal	-27.717	31.001	5
+Hluk		CZ	Zlín	48.988	17.527	4
+Hlubočky		CZ	Olomouc Region	49.618	17.394	4
+Hlengesha		ZA	Mpumalanga	-25.749	31.540	4
+Hlipiceni		RO	Botoșani County	47.600	27.150	4
+Hlynyany		UA	Lviv	49.824	24.514	3
+Hlukhivtsi		UA	Vinnytsia	49.771	28.730	3
+Hlynne		UA	Rivne Oblast	51.526	27.413	3
+Hlabisa		ZA	KwaZulu-Natal	-28.145	31.877	3
+Hladkivka		UA	Kherson	46.411	32.641	3
+Hlathikhulu		SZ	Shiselweni	-26.980	31.326	3
+Hlybochytsya		UA	Zhytomyr Oblast	50.280	28.778	3
+Hlodosy		UA	Kirovohrad	48.459	31.321	3
+Hlavekisa		ZA	Mpumalanga	-24.629	31.380	3
+Hlavani		UA	Odesa	45.845	29.195	3
+Hle Seik		MM	Yangon	17.244	95.882	2
+Hlyns'k		UA	Lviv	50.060	23.900	2
+Hlynsk		UA	Kirovohrad	48.955	32.901	2
+Hlynytsya		UA	Chernivtsi	48.334	25.705	2
+Hlusha		BY	Mogilev	53.087	28.857	1
+Hlohovec		CZ	South Moravian	48.774	16.762	1
+Hlalanathi		ZA	KwaZulu-Natal	-27.491	32.183	1
+Hlyboke		UA	Odesa	45.730	29.609	1
+Hlušovice		CZ	Olomouc Region	49.638	17.277	1
+Hlăpești		RO	Neamț County	47.038	26.598	1
+Hladkivshchyna		UA	Cherkasy	49.768	31.742	1
+Hlebine		HR	Koprivnica-Križevci	46.157	16.963	1
+Hlalakahle		ZA	Mpumalanga	-24.622	31.432	1
+Hladké Životice		CZ	Moravian-Silesian Region	49.683	17.957	1
+Hlušice		CZ	Hradec Králové Region	50.265	15.403	1
+Hluboké Mašůvky		CZ	South Moravian	48.924	16.026	1
+Hlynka		UA	Donetsk	47.554	38.247	1
+Hlapičina		HR	Međimurje	46.521	16.401	1
+Hlavnice		CZ	Moravian-Silesian Region	49.924	17.728	1
+Hlybokyi Yar		UA	Crimea	44.791	33.916	1
+Hlyboke		UA	Zakarpattia	48.545	22.422	1
+Hlubočany		CZ	South Moravian	49.230	17.000	1
+Hlubočec		CZ	Moravian-Silesian Region	49.841	17.970	1
+Hluboš		CZ	Central Bohemia	49.746	14.020	1
+Hlásná Třebaň		CZ	Central Bohemia	49.922	14.199	1
+Hlybochok		UA	Odesa	47.728	29.493	1
+Hladkovychi		UA	Zhytomyr Oblast	51.335	28.894	0
+Hleiuvatka		UA	Dnipropetrovsk	48.047	33.433	0
+Hlybochok		UA	Cherkasy	48.867	30.799	0

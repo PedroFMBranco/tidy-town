@@ -1,0 +1,2211 @@
+Shanghai	ਸ਼ੰਘਾਈ	CN	Shanghai	31.222	121.458	24874
+Chongqing	ਚੌਂਗਕਿੰਗ	CN	Chongqing	29.560	106.558	22000
+Chengdu	ਚੇਂਗਦੂ	CN	Sichuan	30.667	104.067	20938
+Beijing	ਬੀਜਿੰਗ	CN	Beijing	39.907	116.397	18961
+Beijing	બેઇજિંગ	CN	Beijing	39.907	116.397	18961
+Guangzhou	ਗੁਆਂਗਜ਼ੂ	CN	Guangdong	23.117	113.250	18677
+Shenzhen	ਸ਼ੈਨਜ਼ੈਨ	CN	Guangdong	22.546	114.068	17494
+Kinshasa	ਕਿਨਸ਼ਾਸਾ	CD	Kinshasa	-4.328	15.314	16000
+Istanbul	ਇਸਤਾਂਬੁਲ	TR	Istanbul	41.014	28.950	15702
+Lagos	ਲਾਗੋਸ	NG	Lagos	6.454	3.395	15388
+Lagos	લાગોસ	NG	Lagos	6.454	3.395	15388
+Tianjin	ਤਿਆਂਜਿਨ	CN	Tianjin	39.142	117.177	13866
+Wuhan	ਵੂਖ਼ਨ	CN	Hubei	30.583	114.267	13739
+Lahore	ਲਹੌਰ	PK	Punjab	31.558	74.351	13004
+Lahore	લાહોર	PK	Punjab	31.558	74.351	13004
+Xi’an	ਸ਼ੀਆਨ	CN	Shaanxi	34.258	108.929	12953
+Mumbai	ਮੁੰਬਈ	IN	Maharashtra	19.073	72.883	12692
+Mumbai	મુંબઈ	IN	Maharashtra	19.073	72.883	12692
+São Paulo	ਸਾਓ ਪਾਉਲੋ	BR	São Paulo	-23.547	-46.636	12400
+Hangzhou	ਹਾਂਙਚੋ	CN	Zhejiang	30.294	120.161	11936
+Karachi	ਕਰਾਚੀ	PK	Sindh	24.861	67.010	11624
+Karachi	કરાચી	PK	Sindh	24.861	67.010	11624
+Delhi	ਦਿੱਲੀ	IN	Delhi	28.652	77.231	11035
+Delhi	દિલ્હી	IN	Delhi	28.652	77.231	11035
+Dhaka	ਢਾਕਾ	BD	Dhaka Division	23.710	90.407	10356
+Dhaka	ઢાકા	BD	Dhaka Division	23.710	90.407	10356
+Harbin	ਹਾਰਬਿਨ	CN	Heilongjiang	45.750	126.650	10010
+Hefei	ਹੇਫੇਈ	CN	Anhui	31.864	117.281	9466
+Johannesburg	ਜੋਹਾਨਿਸਬਰਗ	ZA	Gauteng	-26.202	28.044	9418
+Nanjing	ਨਾਨਜਿੰਗ	CN	Jiangsu	32.062	118.778	9315
+Shenyang	ਸ਼ੇਨਯਾਂਗ	CN	Liaoning	41.792	123.433	9070
+London	ਲੰਡਨ	GB	England	51.509	-0.126	8962
+London	લંડન	GB	England	51.509	-0.126	8962
+Jakarta	ਜਕਾਰਤਾ	ID	Jakarta	-6.215	106.845	8540
+Jakarta	જાકાર્તા	ID	Jakarta	-6.215	106.845	8540
+Bengaluru	ਬੰਗਲੌਰ	IN	Karnataka	12.972	77.594	8495
+Bengaluru	બેંગલોર	IN	Karnataka	12.972	77.594	8495
+Jinan	ਚੀਨਾਨ	CN	Shandong	36.668	116.997	8353
+Hanoi	ਹਨੋਈ	VN	Hanoi	21.024	105.841	8054
+Lima	ਲੀਮਾ	PE	Lima Province	-12.043	-77.028	7737
+Bogotá	ਬੋਗੋਤਾ	CO	Bogota D.C.	4.610	-74.082	7674
+Hong Kong	ਹਾਂਗਕਾਂਗ	HK		22.278	114.175	7396
+Hong Kong	હોંગકોંગ	HK		22.278	114.175	7396
+Qingdao	ਕਿੰਗਦਾਓ	CN	Shandong	36.065	120.380	7172
+Rio de Janeiro	ਰਿਓ ਡੀ ਜਨੇਰੋ	BR	Rio de Janeiro	-22.906	-43.182	6748
+Suzhou	ਸੂਜ਼ੂ	CN	Jiangsu	31.304	120.595	6716
+Zhengzhou	ਚੰਙਚੋ	CN	Henan	34.758	113.649	6651
+Ahmedabad	ਅਹਿਮਦਾਬਾਦ	IN	Gujarat	23.026	72.587	6358
+Ahmedabad	અમદાવાદ	IN	Gujarat	23.026	72.587	6358
+Abidjan	ਅਬੀਜਾਨ	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Nanning	ਨਾਨਿੰਗ	CN	Guangxi	22.817	108.317	5977
+Kunming	ਕਨਮਿੰਗ	CN	Yunnan	25.039	102.718	5951
+Shijiazhuang	ਸ਼ੀਜ਼ੀਆਜ਼ੂਆਂਗ	CN	Hebei	38.041	114.479	5758
+Changchun	ਚਾਂਗਚੁਨ	CN	Jilin	43.880	125.323	5691
+Sydney	ਸਿਡਨੀ	AU	New South Wales	-33.868	151.207	5639
+Sydney	સીડની	AU	New South Wales	-33.868	151.207	5639
+Singapore	ਸਿੰਗਾਪੁਰ	SG		1.290	103.850	5639
+Melbourne	ਮੈਲਬਰਨ	AU	Victoria	-37.814	144.963	5436
+Dar es Salaam	ਦਾਰ ਅਸ ਸਲਾਮ	TZ	Dar es Salaam Region	-6.823	39.270	5384
+Saint Petersburg	ਸੇਂਟ ਪੀਟਰਸਬਰਗ	RU	St. Petersburg	59.939	30.314	5352
+Taiyuan	ਤਾਈਯੂਆਨ	CN	Shanxi	37.869	112.560	5305
+Alexandria	ਸਿਕੰਦਰੀਆ	EG	Alexandria	31.202	29.916	5264
+Alexandria	એલેક્ઝાન્ડ્રિયા	EG	Alexandria	31.202	29.916	5264
+Bangkok	ਬੈਂਕਾਕ	TH	Bangkok	13.754	100.501	5104
+Kano	ਕਾਨੋ	NG	Kano State	12.000	8.517	4910
+Cape Town	ਕੇਪਟਾਊਨ	ZA	Western Cape	-33.926	18.423	4773
+Cape Town	કેપ ટાઉન	ZA	Western Cape	-33.926	18.423	4773
+Peshawar	ਪੇਸ਼ਾਵਰ	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Zibo	ਜ਼ੀਬੋ	CN	Shandong	36.791	118.063	4704
+Jeddah	ਜੱਦਾ	SA	Mecca Region	21.490	39.186	4697
+Chennai	ਚੇਨਈ	IN	Tamil Nadu	13.088	80.278	4681
+Chennai	ચેન્નઈ	IN	Tamil Nadu	13.088	80.278	4681
+Kolkata	ਕੋਲਕਾਤਾ	IN	West Bengal	22.563	88.363	4631
+Kolkata	કોલકાતા	IN	West Bengal	22.563	88.363	4631
+Surat	સુરત	IN	Gujarat	21.196	72.830	4591
+Guiyang	ਗੁਈਯਾਂਗ	CN	Guizhou	26.583	106.717	4506
+Yangon	ਰੰਗੂਨ	MM	Yangon	16.805	96.156	4478
+Kabul	ਕਾਬੁਲ	AF	Kabul	34.528	69.172	4435
+Nairobi	ਨੈਰੋਬੀ	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	નૈરોબી	KE	Nairobi County	-1.283	36.817	4397
+Wuxi	ਵੁਕਸੀ	CN	Jiangsu	31.569	120.289	4397
+Lanzhou	ਲਾਨਜ਼ੂ	CN	Gansu	36.057	103.840	4359
+Riyadh	ਰਿਆਧ	SA	Riyadh Region	24.688	46.722	4206
+Fuzhou	ਫ਼ੂਚੋ	CN	Fujian	26.061	119.306	4094
+Ürümqi	ਉਰੂਮਕੀ	CN	Xinjiang	43.801	87.600	4054
+Chattogram	ਚੱਟਗ੍ਰਾਮ	BD	Chittagong	22.338	91.832	3920
+Chattogram	ચિત્તાગોંગ	BD	Chittagong	22.338	91.832	3920
+Los Angeles	ਲਾਸ ਐਂਜਲਸ	US	California	34.052	-118.244	3821
+Los Angeles	લોસ એન્જેલસ	US	California	34.052	-118.244	3821
+Dubai	ਦੁਬਈ	AE	Dubai	25.077	55.309	3790
+Casablanca	ਕਾਸਾਬਲਾਂਕਾ	MA	Casablanca-Settat	33.588	-7.611	3666
+Ibadan	ਇਬਾਦਾਨ	NG	Oyo State	7.378	3.906	3649
+Ankara	ਅੰਕਾਰਾ	TR	Ankara	39.920	32.854	3517
+Hohhot	ਹੋਹ੍ਹੋਟ	CN	Inner Mongolia	40.811	111.652	3446
+Tangshan	ਤਾਂਗਸ਼ਾਨ	CN	Hebei	39.644	118.183	3372
+Rawalpindi	ਰਾਵਲਪਿੰਡੀ	PK	Punjab	33.597	73.048	3358
+Durban	ਡਰਬਨ	ZA	KwaZulu-Natal	-29.858	31.029	3338
+Anshan	ਅਨਸ਼ਾਨ	CN	Liaoning	41.124	122.990	3325
+Busan	ਬੁਸਾਨ	KR	Busan	35.102	129.030	3285
+Madrid	ਮਾਦਰੀਦ	ES	Madrid	40.416	-3.703	3256
+Pyongyang	ਪਿਓਂਗਯਾਂਗ	KP	Pyongyang	39.034	125.754	3222
+Pune	ਪੂਨਾ	IN	Maharashtra	18.520	73.855	3124
+Pune	પુના	IN	Maharashtra	18.520	73.855	3124
+Bursa	ਬੁਰਸਾ	TR	Bursa Province	40.196	29.060	3102
+Changsha	ਛਾਂਙਸ਼ਾ	CN	Hunan	28.199	112.971	3094
+Jaipur	ਜੈਪੁਰ	IN	Rajasthan	26.920	75.788	3046
+Jaipur	જયપુર	IN	Rajasthan	26.920	75.788	3046
+Incheon	ਇਨਚੋਂ	KR	Incheon	37.456	126.705	3015
+Haikou	ਹਾਈਕੋਊ	CN	Hainan	20.034	110.347	3002
+Caracas	ਕਾਰਾਕਾਸ	VE	Distrito Federal	10.488	-66.879	3000
+Caracas	કારાકાસ	VE	Distrito Federal	10.488	-66.879	3000
+İzmir	ਇਜ਼ਮਿਰ	TR	İzmir Province	38.413	27.138	2938
+Yinchuan	ਯਿਨਚੁਆਨ	CN	Ningxia	38.468	106.273	2859
+Toronto	ਟੋਰਾਂਟੋ	CA	Ontario	43.653	-79.384	2794
+Quito	ਕੀਤੋ	EC	Pichincha	-0.230	-78.525	2782
+Brisbane	ਬ੍ਰਿਜ਼ਬਨ	AU	Queensland	-27.468	153.028	2780
+Luanda	ਲੁਆਂਦਾ	AO	Luanda	-8.837	13.234	2776
+Baotou	ਬਾਓਟੂ	CN	Inner Mongolia	40.652	109.844	2762
+Kaohsiung	ਕਾਓਹਸਿਉਂਗ	TW	Takao	22.616	120.313	2738
+Guayaquil	ਗੁਆਇਆਕੀਲ	EC	Guayas	-2.196	-79.886	2724
+Belo Horizonte	ਬੈਲੋ ਓਰੀਜ਼ੋਂਤੀ	BR	Minas Gerais	-19.921	-43.938	2722
+Salvador	ਸਾਲਵਾਡੋਰ	BR	Bahia	-12.976	-38.491	2712
+Abuja	ਅਬੁਜਾ	NG	FCT	9.058	7.495	2690
+Gazipur	ਗਾਜ਼ੀਪੁਰ	BD	Dhaka Division	23.998	90.422	2675
+Chicago	ਸ਼ਿਕਾਗੋ	US	Illinois	41.850	-87.650	2664
+Dakar	ਡਾਕਾਰ	SN	Dakar	14.694	-17.444	2647
+Haiphong	ਹਾਈਫੌਂਗ	VN	Hai Phong	20.865	106.683	2625
+Navi Mumbai	નવી મુંબઈ	IN	Maharashtra	19.037	73.016	2600
+Mogadishu	ਮਕਦੀਸ਼ੂ	SO	Banaadir	2.037	45.344	2587
+Mogadishu	મોગદિશુ	SO	Banaadir	2.037	45.344	2587
+Kumasi	ਕੁਮਾਸੀ	GH	Ashanti	6.688	-1.624	2545
+Lucknow	ਲਖਨਊ	IN	Uttar Pradesh	26.839	80.923	2472
+Lucknow	લખનૌ	IN	Uttar Pradesh	26.839	80.923	2472
+Xining	ਸ਼ਿਨਿੰਗ	CN	Qinghai	36.626	101.757	2468
+Ouagadougou	Uagadougou	BF	Centre	12.366	-1.534	2415
+Ouagadougou	Uagadugu	BF	Centre	12.366	-1.534	2415
+Ouagadougou	Uagaduguo	BF	Centre	12.366	-1.534	2415
+Ouagadougou	Uaqaduqu	BF	Centre	12.366	-1.534	2415
+Ouagadougou	ਵਾਗਾਦੁਗੂ	BF	Centre	12.366	-1.534	2415
+Nagpur	ਨਾਗਪੁਰ	IN	Maharashtra	21.146	79.085	2406
+Nagpur	નાગપુર	IN	Maharashtra	21.146	79.085	2406
+Fortaleza	ਫੋਰਟਾਲੇਜ਼ਾ	BR	Ceará	-3.717	-38.543	2400
+Cali	ਕਾਲੀ	CO	Valle del Cauca Department	3.431	-76.520	2393
+Perth	ਪਰਥ	AU	Western Australia	-31.952	115.861	2384
+Daegu	ਦਾਏਗੂ	KR	Daegu	35.871	128.601	2366
+Algiers	ਅਲ-ਜਜ਼ਾਇਰ	DZ	Algiers	36.732	3.087	2364
+Nanchang	ਨਾਨਛਾਂਙ	CN	Jiangxi	28.684	115.853	2358
+Houston	ਹੂਸਟਨ	US	Texas	29.763	-95.363	2314
+Houston	હ્યુસ્ટન	US	Texas	29.763	-95.363	2314
+Mashhad	ਮਸ਼ਹਦ	IR	Razavi Khorasan	36.298	59.606	2307
+Gaziantep	ਗਜਿਆਂਤੇਪ	TR	Gaziantep	37.059	37.383	2222
+Lubumbashi	ਲੂਬੁਮਬਾਸ਼ੀ	CD	Haut-Katanga	-11.661	27.479	2222
+Manaus	ਮਾਨਾਉਸ	BR	Amazonas	-3.102	-60.025	2220
+Lusaka	ਲੁਸਾਕਾ	ZM	Lusaka Province	-15.407	28.287	2212
+Brasília	ਬ੍ਰਾਜ਼ੀਲੀਆ	BR	Federal District	-15.780	-47.930	2208
+Lomé	ਲੋਮੇ	TG	Maritime	6.129	1.222	2188
+Havana	ਹਵਾਨਾ	CU	Havana	23.133	-82.383	2164
+Paris	ਪੈਰਿਸ	FR	Île-de-France	48.853	2.349	2139
+Paris	પૅરિસ	FR	Île-de-France	48.853	2.349	2139
+Coimbatore	ਕੋਇੰਬਟੂਰ	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	કોઇમ્બતુર	IN	Tamil Nadu	11.006	76.966	2137
+Port Harcourt	ਪੋਰਟ ਹਾਰਕੋਰਟ	NG	Rivers State	4.777	7.013	2120
+Pretoria	ਪ੍ਰਿਟੋਰੀਆ	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	પ્રિટોરિયા	ZA	Gauteng	-25.745	28.188	2113
+Córdoba	ਕੋਰਡੋਬਾ	AR	Cordoba	-31.406	-64.189	2107
+Mbuji-Mayi	ਮਬੁਜੀ-ਮਾਈ	CD	East Kasai	-6.136	23.590	2101
+Aleppo	ਹਲਬ	SY	Aleppo	36.201	37.161	2098
+La Paz	ਲਾ ਪਾਸ	BO	La Paz Department	-16.500	-68.150	2005
+Medellín	ਮੇਦੇਯੀਨ	CO	Antioquia	6.245	-75.572	2000
+Indore	ਇੰਦੌਰ	IN	Madhya Pradesh	22.718	75.833	1994
+Indore	ઈંદોર	IN	Madhya Pradesh	22.718	75.833	1994
+Tashkent	ਤਾਸ਼ਕੰਦ	UZ	Tashkent	41.265	69.216	1978
+Almaty	ਅਲਮਾਤੀ	KZ	Almaty	43.252	76.912	1977
+Hamburg	ਹੈਮਬਰਗ	DE	Hamburg	53.551	9.993	1974
+Accra	ਅਕਰਾ	GH	Greater Accra	5.556	-0.197	1963
+Curitiba	ਕੁਰੀਤੀਬਾ	BR	Paraná	-25.428	-49.273	1949
+Tijuana	ਤੀਖ਼ਵਾਨਾ	MX	Baja California	32.503	-117.004	1923
+Hyderabad	ਹੈਦਰਾਬਾਦ	PK	Sindh	25.397	68.377	1921
+Beirut	ਬੇਰੂਤ	LB	Beirut	33.893	35.502	1916
+Jilin	ਜਿਲਿਨ	CN	Jilin	43.847	126.561	1896
+Kaduna	ਕਾਦੂਨਾ	NG	Kaduna State	10.526	7.439	1850
+Omdurman	ਅਮ ਦਰਮਾਨ	SD	Khartoum	15.645	32.478	1850
+Davao	ਦਾਵਾਓ	PH	Davao Region	7.073	125.613	1849
+Thāne	ਠਾਣੇ	IN	Maharashtra	19.197	72.964	1841
+Diyarbakır	ਦਿਆਰਬਕੀਰ	TR	Diyarbakır Province	37.914	40.217	1834
+Santa Cruz de la Sierra	ਸਾਂਤਾ ਕਰੂਜ਼ ਦੇ ਲਾ ਸਿਏਰਾ	BO	Santa Cruz Department	-17.786	-63.181	1831
+Vadodara	ਵਡੋਦਰਾ	IN	Gujarat	22.299	73.208	1822
+Vadodara	વડોદરા	IN	Gujarat	22.299	73.208	1822
+Adana	ਅਦਨਾ	TR	Adana	36.986	35.325	1817
+Abu Dhabi	ਅਬੂ ਧਾਬੀ	AE	Abu Dhabi	24.451	54.397	1807
+Sharjah	ਸ਼ਾਰਜਾ	AE	Sharjah	25.334	55.412	1800
+Bhopal	ਭੋਪਾਲ	IN	Madhya Pradesh	23.255	77.403	1798
+Bhopal	ભોપાલ	IN	Madhya Pradesh	23.255	77.403	1798
+Benin City	ਬੇਨਿਨ ਸ਼ਹਿਰ	NG	Edo State	6.338	5.626	1782
+Maracaibo	ਮਾਰਾਕਾਈਬੋ	VE	Zulia	10.642	-71.611	1753
+Budapest	ਬੁਦਾਪੈਸਤ	HU	Budapest	47.498	19.040	1741
+Budapest	બુડાપેસ્ટ	HU	Budapest	47.498	19.040	1741
+Soweto	સોવેટો	ZA	Gauteng	-26.268	27.858	1695
+Puebla	ਪੁਐਬਲਾ	MX	Puebla	19.048	-98.207	1692
+Barcelona	ਬਾਰਸੀਲੋਨਾ	ES	Catalonia	41.389	2.159	1686
+Patna	ਪਟਨਾ	IN	Bihar	25.594	85.136	1684
+Patna	પટના	IN	Bihar	25.594	85.136	1684
+Mosul	ਮੋਸਲ	IQ	Nineveh	36.335	43.119	1683
+Kampala	ਕੰਪਾਲਾ	UG	Central Region	0.316	32.582	1681
+Rabat	ਰਬਾਤ	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Recife	ਰੇਸਿਫੇ	BR	Pernambuco	-8.054	-34.881	1653
+Phoenix	ਫ਼ੀਨਿਕਸ	US	Arizona	33.448	-112.074	1650
+Valencia	ਬਾਲੈਂਸੀਆ	VE	Carabobo	10.162	-68.000	1619
+Ludhiana	ਲੁਧਿਆਣਾ	IN	Punjab	30.912	75.854	1619
+Novosibirsk	ਨੋਵੋਸਿਬਿਰਸਕ	RU	Novosibirsk Oblast	55.023	82.932	1613
+Kisangani	ਕਿਸਾਂਗਾਨੀ	CD	Tshopo	0.515	25.191	1602
+Santiago de Querétaro	ਸੈਂਟੀਆਗੋ ਡੇ ਕ੍ਵੇਰੇਟਾਰੋ	MX	Querétaro	20.588	-100.388	1594
+Makkah	ਮੱਕਾ	SA	Mecca Region	21.427	39.826	1579
+Philadelphia	ਫ਼ਿਲਾਡੈਲਫ਼ੀਆ	US	Pennsylvania	39.952	-75.164	1574
+Philadelphia	ફિલાડેલ્ફિયા	US	Pennsylvania	39.952	-75.164	1574
+Damascus	ਦਮਸ਼ਕ	SY	Damascus Governorate	33.510	36.291	1569
+Quetta	ਕੋਇਟਾ	PK	Balochistan	30.184	67.001	1566
+Auckland	ਆਕਲੈਂਡ	NZ	Auckland	-36.849	174.763	1547
+Auckland	ઓકલેન્ડ	NZ	Auckland	-36.849	174.763	1547
+Isfahan	ਇਸਫ਼ਹਾਨ	IR	Isfahan	32.652	51.675	1547
+Harare	ਹਰਾਰੇ	ZW	Harare	-17.828	31.053	1543
+Monrovia	ਮੋਨਰੋਵੀਆ	LR	Montserrado County	6.301	-10.797	1543
+Goiânia	ਗੋਆਂਨੀਆ	BR	Goiás	-16.679	-49.254	1536
+San Antonio	ਸਾਨ ਆਂਤੋਨੀਓ	US	Texas	29.424	-98.494	1527
+Stockholm	ਸਟਾਕਹੋਮ	SE	Stockholm	59.329	18.069	1515
+Cần Thơ	ਕਨ ਥੋ	VN	Can Tho City	10.037	105.788	1507
+Munich	ਮਿਊਨਿਕ	DE	Bavaria	48.137	11.575	1505
+Khulna	ਖੁਲਨਾ	BD	Khulna Division	22.810	89.564	1501
+Belém	ਬੇਲੇਮ	BR	Pará	-1.456	-48.504	1500
+Yekaterinburg	ਯੇਕਾਤੇਰਿਨਬਰਗ	RU	Sverdlovsk Oblast	56.857	60.615	1495
+Porto Alegre	ਪੋਰਟੋ ਅਲੇਗਰੇ	BR	Rio Grande do Sul	-30.033	-51.230	1488
+Nashik	ਨਾਸ਼ਿਕ	IN	Maharashtra	19.997	73.791	1486
+Nashik	નાસિક	IN	Maharashtra	19.997	73.791	1486
+Asunción	ਅਸੂੰਸੀਓਨ	PY	Asuncion	-25.286	-57.647	1482
+Adelaide	ਐਡੀਲੇਡ	AU	South Australia	-34.929	138.599	1469
+Adelaide	એડિલેઇડ	AU	South Australia	-34.929	138.599	1469
+Madurai	ਮਦੁਰਈ	IN	Tamil Nadu	9.919	78.120	1466
+Madurai	મદુરાઇ	IN	Tamil Nadu	9.919	78.120	1466
+Kyoto	ਕਿਓਤੋ	JP	Kyoto	35.021	135.754	1464
+Kuala Lumpur	ਕੁਆਲਾ ਲੁੰਪੁਰ	MY	Kuala Lumpur	3.141	101.687	1454
+Kayseri	ਕਾਇਸੇਰੀ	TR	Kayseri	38.732	35.485	1452
+Kathmandu	ਕਠਮੰਡੂ	NP	Bagmati Province	27.702	85.321	1442
+Kathmandu	કાઠમંડુ	NP	Bagmati Province	27.702	85.321	1442
+Daejeon	ਦਾਏਜੋਨ	KR	Daejeon	36.350	127.385	1441
+Tirunelveli	તિરુનેલવેલી	IN	Tamil Nadu	8.727	77.684	1436
+Konya	ਕੋਨਿਆ	TR	Konya	37.871	32.485	1434
+Tabriz	ਤਬਰੀਜ਼	IR	East Azerbaijan	38.080	46.292	1425
+Faridabad	ਫਰੀਦਾਬਾਦ	IN	Haryana	28.411	77.313	1414
+San Diego	ਸਾਨ ਦੀਏਗੋ	US	California	32.716	-117.165	1404
+Gwangju	ਗੁਆਂਗਜੂ	KR	Gwangju	35.155	126.916	1401
+Fushun	ਫ਼ੁਸ਼ੁਨ	CN	Liaoning	41.887	123.944	1401
+Guadalajara	ਗੁਆਦਾਲਾਹਾਰਾ	MX	Jalisco	20.677	-103.347	1386
+Huế	ਹਿਊ	VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Antananarivo	ਅੰਤਾਨਾਨਾਰੀਵੋ	MG	Analamanga	-18.914	47.536	1350
+Jamshedpur	ਜਮਸ਼ੇਦਪੁਰ	IN	Jharkhand	22.803	86.185	1339
+Jamshedpur	જમશેદપુર	IN	Jharkhand	22.803	86.185	1339
+Douala	ਦੌਆਲਾ	CM	Littoral	4.048	9.704	1338
+Antalya	ਅੰਤਾਲਿਆ	TR	Antalya	36.908	30.696	1335
+Dallas	ਡਾਲਸ	US	Texas	32.783	-96.807	1326
+Dallas	ડલ્લાસ	US	Texas	32.783	-96.807	1326
+Niamey	ਨਿਆਮੀ	NE	Niamey	13.514	2.110	1324
+Calgary	ਕੈਲਗਰੀ	CA	Alberta	51.050	-114.085	1307
+Tripoli	ਤਰਾਬਲਸ	LY	Tripoli	32.887	13.187	1303
+Madinah	ਮਦੀਨਾ	SA	Medina Region	24.469	39.614	1300
+Madinah	મદીના	SA	Medina Region	24.469	39.614	1300
+Yaoundé	ਯਾਊਂਦੇ	CM	Centre	3.867	11.517	1299
+Da Nang	ਦਾ ਨਾਂਗ	VN	Da Nang City	16.068	108.221	1276
+Amman	ਅਮਾਨ	JO	Amman	31.955	35.945	1276
+Biên Hòa	ਬਿਏਨ ਹੋਆ	VN	Dong Nai	10.945	106.824	1272
+Kananga	ਕਨਾਂਗਾ	CD	Kasai-Central	-5.896	22.417	1272
+Montevideo	ਮੋਂਤੇਵੀਦਿਓ	UY	Montevideo Department	-34.903	-56.188	1271
+Nizhniy Novgorod	ਨਿਝਨੀ ਨੋਵਗੋਰੋਡ	RU	Nizhny Novgorod Oblast	56.329	44.002	1259
+Maputo	ਮਾਪੂਤੋ	MZ	Maputo City	-25.966	32.583	1255
+Dammam	ਦਮਾਮ	SA	Eastern Province	26.434	50.103	1253
+Kazan	ਕਾਜ਼ਾਨ	RU	Tatarstan Republic	55.789	49.122	1244
+Barquisimeto	ਬਾਰਕਿਸਿਮੇਟੋ	VE	Lara	10.065	-69.357	1241
+Port-au-Prince	ਪੋਰਤ-ਓ-ਪ੍ਰੈਂਸ	HT	Ouest	18.543	-72.339	1235
+Suwon	ਸੁਵੋਨ	KR	Gyeonggi-do	37.278	127.032	1235
+Callao	ਕਾਲਾਓ	PE	Callao	-12.052	-77.135	1226
+Meerut	ਮੇਰਠ	IN	Uttar Pradesh	28.980	77.706	1223
+Meerut	મેરઠ	IN	Uttar Pradesh	28.980	77.706	1223
+Karbala	ਕਰਬਲਾ	IQ	Karbala	32.616	44.025	1219
+Mandalay	ਮੰਡਲੇ	MM	Mandalay Region	21.975	96.084	1208
+Srinagar	ਸ੍ਰੀਨਗਰ	IN	Jammu and Kashmir	34.086	74.806	1206
+Srinagar	શ્રીનગર	IN	Jammu and Kashmir	34.086	74.806	1206
+Barranquilla	ਬਾਰਾਙਕੀਯਾ	CO	Atlántico	10.969	-74.781	1206
+Chelyabinsk	ਚੇਲਿਆਬਿਨਸਕ	RU	Chelyabinsk	55.161	61.429	1202
+Mérida	ਮੇਰੀਡਾ	MX	Yucatán	20.967	-89.623	1201
+Santiago de los Caballeros	ਸੈਂਟੀਆਗੋ ਦੇ ਲੋਸ ਕੈਬਾਲੇਰੋਸ	DO	Santiago Province	19.450	-70.691	1200
+Shymkent	ਸ਼ਿਮਕੰਟ	KZ	Shymkent	42.310	69.600	1200
+Ghāziābād	ਗ਼ਾਜ਼ਿਆਬਾਦ	IN	Uttar Pradesh	28.665	77.439	1199
+Ghāziābād	ગાઝિયાબાદ	IN	Uttar Pradesh	28.665	77.439	1199
+Matola	ਮਾਤੋਲਾ	MZ	Maputo Province	-25.962	32.459	1199
+Arequipa	ਅਰੇਕਿਪਾ	PE	Arequipa	-16.399	-71.537	1196
+Fes	ਫੇਸ	MA	Fes-Meknes	34.033	-5.000	1192
+Nouakchott	ਨੁਆਕਚੋਤ	MR		18.086	-15.979	1185
+Omsk	ਓਮਸਕ	RU	Omsk Oblast	54.992	73.369	1172
+Samara	ਸਮਾਰਾ	RU	Samara Oblast	53.208	50.136	1163
+Amritsar	ਅੰਮ੍ਰਿਤਸਰ	IN	Punjab	31.622	74.875	1159
+Amritsar	અમૃતસર	IN	Punjab	31.622	74.875	1159
+Birmingham	બર્મિંગહામ	GB	England	52.481	-1.900	1158
+Sofia	ਸੋਫ਼ੀਆ	BG	Sofia-Capital	42.698	23.324	1153
+Vijayawada	ਵਿਜਯਵਾਡਾ	IN	Andhra Pradesh	16.507	80.647	1143
+Vijayawada	ਵਿਜੈਵਾੜਾ	IN	Andhra Pradesh	16.507	80.647	1143
+Vijayawada	વિજયવાડા	IN	Andhra Pradesh	16.507	80.647	1143
+Monterrey	ਮੋਂਤੇਰੇਈ	MX	Nuevo León	25.684	-100.317	1136
+Kigali	ਕਿਗਾਲੀ	RW	Kigali	-1.950	30.059	1133
+Rostov-on-Don	ਰੋਸਤੋਵ-ਨਾ-ਡੋਨੂ	RU	Rostov	47.220	39.708	1130
+Ranchi	ਰਾਂਚੀ	IN	Jharkhand	23.343	85.309	1120
+Ranchi	રાંચી	IN	Jharkhand	23.343	85.309	1120
+Lilongwe	ਲਿਲਾਂਗਵੇ	MW	Central Region	-13.967	33.787	1116
+Maiduguri	ਮੈਦੁਗੁਰੀ	NG	Borno State	11.847	13.157	1110
+Ulsan	ਉਲਸਾਨ	KR	Ulsan	35.539	129.312	1098
+Krasnoyarsk	ਕ੍ਰਾਸਨੋਯਾਰਸਕ	RU	Krasnoyarsk Krai	56.037	92.931	1091
+Oslo	ਓਸਲੋ	NO	Oslo	59.913	10.746	1083
+Jabalpur	જબલપુર	IN	Madhya Pradesh	23.167	79.950	1082
+Ilorin	ਇਲੋਰਿਨ	NG	Kwara State	8.497	4.542	1080
+Aden	ਅਡਨ	YE	Aden	12.780	45.039	1080
+Trujillo	ਟ੍ਰੁਜਿਲੋ	PE	La Libertad	-8.116	-79.030	1068
+Visakhapatnam	વિશાખાપટનમ	IN	Andhra Pradesh	17.680	83.202	1063
+Jodhpur	ਜੋਧਪੁਰ	IN	Rajasthan	26.268	73.006	1056
+Jodhpur	જોધપુર	IN	Rajasthan	26.268	73.006	1056
+Jos	ਜੋਸ	NG	Plateau State	9.928	8.892	1040
+Sokoto	ਸੋਕੋਟੋ	NG	Sokoto	13.063	5.243	1040
+Tangier	ਤਾਂਜੀਅਰ	MA	Tanger-Tetouan-Al Hoceima	35.767	-5.800	1035
+Mexicali	ਮੈਕਸੀਕਾਲੀ	MX	Baja California	32.628	-115.454	1033
+Pointe-Noire	ਪੋਂਤ-ਨੁਆਰ	CG	Pointe-Noire	-4.776	11.864	1032
+Maceió	ਮਾਸੇਇਓ	BR	Alagoas	-9.666	-35.735	1032
+Rangpur	ਰੰਗਪੁਰ	BD	Rangpur Division	25.747	89.252	1031
+Ashgabat	ਅਸ਼ਗ਼ਾਬਾਤ	TM	Ashgabat	37.950	58.383	1030
+Raipur	ਰਾਇਪੁਰ	IN	Chhattisgarh	21.233	81.633	1027
+Raipur	રાયપુર	IN	Chhattisgarh	21.233	81.633	1027
+Changwon	ਚਾਂਗ ਵੋਨ	KR	Gyeongsangnam-do	35.228	128.681	1026
+Köln	ਕਲਨ	DE	North Rhine-Westphalia	50.933	6.950	1025
+Dublin	ਡਬਲਿਨ	IE	Leinster	53.333	-6.249	1024
+Ottawa	ਓਟਾਵਾ	CA	Ontario	45.411	-75.698	1017
+Volgograd	ਵੋਲਗਾਗਰਾਤ	RU	Volgograd Oblast	48.714	44.498	1014
+Edmonton	ਐਡਮੰਟਨ	CA	Alberta	53.550	-113.469	1011
+Jacksonville	ਜੈਕਸਨਵਿਲ	US	Florida	30.332	-81.656	1010
+Fort Worth	ਫ਼ੋਰਟ ਵਰਥ	US	Texas	32.725	-97.321	1008
+Kota	ਕੋਟਾ	IN	Rajasthan	25.183	75.839	1002
+Kota	કોટા	IN	Rajasthan	25.183	75.839	1002
+San Jose	ਸਾਨ ਹੋਜ਼ੇ	US	California	37.339	-121.895	997
+San Jose	સાન હોસે	US	California	37.339	-121.895	997
+Marrakesh	ਮਾਰਾਕੇਸ਼	MA	Marrakesh-Safi	31.634	-8.000	996
+Perm	ਪਰਮ	RU	Perm Krai	58.010	56.250	982
+Zaria	ਜ਼ਾਰੀਆ	NG	Kaduna State	11.111	7.723	980
+Sargodha	ਸਰਗੋਧਾ	PK	Punjab	32.086	72.674	976
+Austin	ਆਸਟਿਨ	US	Texas	30.267	-97.743	974
+Managua	ਮਾਨਾਗੁਆ	NI	Managua Department	12.133	-86.250	973
+Chandigarh	ਚੰਡੀਗੜ੍ਹ	IN	Chandigarh	30.736	76.788	971
+Chandigarh	ચંડીગઢ	IN	Chandigarh	30.736	76.788	971
+Cebu City	ਸੇਬੂ ਸ਼ਹਿਰ	PH	Central Visayas	10.317	123.891	965
+Guwahati	ਗੁਹਾਟੀ	IN	Assam	26.184	91.746	962
+Guwahati	ગુવાહાટી	IN	Assam	26.184	91.746	962
+Enugu	ਏਨੁਗੁ	NG	Enugu State	6.441	7.499	950
+Rosario	ਰੋਸਾਰੀਓ	AR	Santa Fe	-32.947	-60.639	948
+Taiz	ਤਾਇਜ਼	YE	Ta‘izz	13.580	44.021	941
+Chihuahua	ਚਿਹੁਆਹੁਆ	MX	Chihuahua	28.635	-106.089	926
+Eskişehir	ਏਸਕਿਸੇਹਰ	TR	Eskişehir	39.777	30.521	922
+Mysuru	ਮੈਸੂਰ	IN	Karnataka	12.298	76.639	921
+Mysuru	મૈસૂર	IN	Karnataka	12.298	76.639	921
+Salem	સેલમ	IN	Tamil Nadu	11.654	78.155	917
+São Luís	ਸਾਓ ਲੁਈਸ	BR	Maranhão	-2.530	-44.303	917
+Cartagena	ਕਾਰਟਾਜੇਨਾ	CO	Bolívar	10.398	-75.493	915
+Columbus	ਕਲੰਬਸ	US	Ohio	39.961	-82.999	913
+Sialkot	ਸਿਆਲਕੋਟ	PK	Punjab	32.493	74.531	912
+Charlotte	ਸ਼ਾਰਲਟ	US	North Carolina	35.227	-80.843	911
+Campo Grande	ਕੈਂਪੋ ਗ੍ਰਾਂਡੇ	BR	Mato Grosso do Sul	-20.443	-54.646	906
+Bobo-Dioulasso	ਬੋਬੋ-ਡਿਉਲਾਸੋ	BF	Hauts-Bassins	11.181	-4.295	905
+Blantyre	ਬਲਾਂਟਾਇਰ	MW	Southern Region	-15.785	35.009	903
+Bishkek	ਬਿਸ਼ਕੇਕ	KG	Bishkek	42.870	74.590	900
+Krasnodar	ਕ੍ਰਾਸਨੋਦਾਰ	RU	Krasnodar Krai	45.045	38.982	900
+Natal	ਨਾਤਾਲ	BR	Rio Grande do Norte	-5.795	-35.209	897
+Indianapolis	ਇੰਡੀਆਨਾਪੋਲਿਸ	US	Indiana	39.768	-86.158	888
+Gurugram	ਗੁੜਗਾਵਾਂ	IN	Haryana	28.460	77.026	887
+Gurugram	ગુડગાંવ	IN	Haryana	28.460	77.026	887
+Bhiwandi	ભિવંડી	IN	Maharashtra	19.300	73.059	874
+Teresina	ਟੇਰੇਸੀਨਾ	BR	Piauí	-5.089	-42.802	871
+Jalandhar	ਜਲੰਧਰ	IN	Punjab	31.326	75.579	869
+Jalandhar	જલંધર	IN	Punjab	31.326	75.579	869
+Lhasa	ਲਾਸਾ	CN	Tibet	29.650	91.100	868
+Johor Bahru	ਜੋਹੋਰ ਬਾਹਰੂ	MY	Johor	1.466	103.758	858
+Cheongju-si	ਚਿਓਂਗਜੂ-ਸੀ	KR	North Chungcheong	36.637	127.490	852
+Tegucigalpa	ਤੇਗੂਸੀਗਾਲਪਾ	HN	Francisco Morazán Department	14.082	-87.207	851
+Thanh Hóa	ਤਾਨ ਹੋਆ	VN	Thanh Hóa Province	19.800	105.767	850
+Libreville	ਲਿਬਰਵਿਲ	GA	Estuaire	0.392	9.454	846
+Saratov	ਸਾਰਾਤੋਵ	RU	Saratov Oblast	51.540	45.990	845
+Takeo	ਤਾਕੇਓ	KH	Takeo	10.991	104.785	844
+Cochabamba	ਕੋਚਾਬਾਂਬਾ	BO	Cochabamba	-17.382	-66.160	841
+Ahvaz	ਅਹਵਾਜ਼	IR	Khuzestan	31.319	48.684	841
+Vientiane	ਵਿਆਂਗ ਚਾਨ	LA	Vientiane Prefecture	17.967	102.600	841
+Pietermaritzburg	ਪੀਟਰਮਾਰਿਟਜ਼ਬਰਗ	ZA	KwaZulu-Natal	-29.617	30.393	839
+Bouaké	ਬੁਆਕੇ	CI	Vallée du Bandama District	7.694	-5.030	832
+San Francisco	ਸੈਨ ਫਰਾਂਸਿਸਕੋ	US	California	37.775	-122.419	828
+Valencia	ਵਾਲੈਂਸੀਆ	ES	Valencia	39.474	-0.380	824
+João Pessoa	ਜੋਆਓ ਪੇਸੋਆ	BR	Paraíba	-7.115	-34.863	818
+Bukavu	ਬੁਕਾਵੂ	CD	South Kivu	-2.491	28.843	817
+Kraków	ਕ੍ਰਾਕੋ	PL	Lesser Poland	50.061	19.937	817
+Barcelona	ਬਾਰਸਿਲੋਨਾ	VE	Anzoátegui	10.138	-64.688	815
+Hermosillo	ਹਰਮੋਸਿਲੋ	MX	Sonora	29.089	-110.967	812
+Culiacán	ਕੁਲਿਆਕਾਨ	MX	Sinaloa	24.802	-107.394	808
+Oran	ਵਹਿਰਾਨ	DZ	Oran	35.699	-0.636	803
+Freetown	ਫ਼ਰੀਟਾਊਨ	SL	Western Area	8.487	-13.236	803
+Muscat	ਮਸਕਟ	OM	Muscat	23.584	58.408	797
+Vinh	ਵਿਨ	VN	Nghệ An Province	18.673	105.692	790
+Thiruvananthapuram	તિરુવનંતપુરમ્	IN	Kerala	8.486	76.949	788
+Cúcuta	ਕੁਕੁਟਾ	CO	Norte de Santander Department	7.907	-72.505	777
+Homs	ਹਿਮਸ	SY	Homs	34.724	36.726	775
+Ibb	ਇਬ	YE	Ibb Governorate	13.967	44.183	772
+Nampula	ਨਾਮਪੁਲਾ	MZ	Nampula	-15.116	39.267	770
+Bujumbura	ਬੁਜੁੰਬੁਰਾ	BI	Bujumbura Mairie	-3.382	29.361	769
+Tyumen	ਟਿਊਮਨ	RU	Tyumen Oblast	57.152	65.527	768
+Erzurum	ਐਰਜ਼ੁਰੁਮ	TR	Erzurum	39.909	41.277	768
+Dodoma	ਦੋਦੋਮਾ	TZ	Dodoma	-6.172	35.739	765
+Rajshahi	ਰਾਜਸ਼ਾਹੀ	BD	Rajshahi Division	24.374	88.601	764
+Ipoh	ਇਪੋਹ	MY	Perak	4.584	101.083	760
+Benghazi	ਬਨਗ਼ਾਜ਼ੀ	LY	Banghazi	32.115	20.069	757
+Winnipeg	ਵਿਨੀਪੈਗ	CA	Manitoba	49.884	-97.147	750
+Andijon	ਅੰਦਿਜਾਨ	UZ	Andijan Region	40.783	72.351	748
+Bareilly	બરેલી	IN	Uttar Pradesh	28.367	79.432	745
+Buraydah	ਬੁਰੈਦਾ	SA	Al-Qassim Region	26.326	43.975	745
+Morelia	ਮੋਰੇਲੀਆ	MX	Michoacán	19.701	-101.184	743
+Amsterdam	ਅਮਸਤਰਦਮ	NL	North Holland	52.374	4.890	742
+Shah Alam	શાહ આલમ	MY	Selangor	3.085	101.533	741
+Abeokuta	ਅਬੇਓਕੁਟਾ	NG	Ogun State	7.156	3.345	735
+Al Ḩudaydah	ਅਲਹੁਦਾਈਦਾ	YE	Al Hudaydah	14.798	42.955	735
+Akure	ਅਕੁਰੇ	NG	Ondo State	7.253	5.193	730
+Denver	ਡੈਨਵਰ	US	Colorado	39.739	-104.985	729
+Muzaffarābād	ਮੁਜ਼ੱਫ਼ਰਾਬਾਦ	PK	Azad Kashmir	34.370	73.471	725
+San Luis Potosí	ਸੈਨ ਲੁਈਸ ਪੋਟੋਸੀ	MX	San Luis Potosí	22.152	-100.971	723
+Aguascalientes	ਅਗੁਆਸਕਾਲੀਅੰਤੇਸ	MX	Aguascalientes	21.883	-102.284	722
+Mississauga	ਮਿਸੀਸਾਗਾ	CA	Ontario	43.579	-79.658	718
+Namangan	ਨਮਾਗਾਨ	UZ	Namangan	40.998	71.673	713
+Saltillo	ਸਾਲਟੀਲੋ	MX	Coahuila	25.426	-100.980	710
+Latakia	ਲਾਤਾਕੀਆ	SY	Latakia	35.531	35.791	709
+Warangal	વારંગલ	IN	Telangana	18.000	79.583	705
+Santo Domingo Este	ਸਾਂਤੋ ਡੋਮਿਂਗੋ ਏਸਟੇ	DO	Santo Domingo Province	18.485	-69.848	700
+Agadir	ਅਗਾਦੀਰ	MA	Souss-Massa	30.420	-9.598	698
+Sarajevo	ਸਾਰਾਯੇਵੋ	BA	Federation of B&H	43.849	18.356	697
+Bauchi	ਬਾਉਚੀ	NG	Bauchi	10.310	9.844	694
+Tunis	ਤੂਨਿਸ	TN	Tunis Governorate	36.819	10.166	693
+Nashville	ਨੈਸ਼ਵਿਲ	US	Tennessee	36.166	-86.784	689
+Ta’if	ਤਾਇਫ਼	SA	Mecca Region	21.270	40.416	689
+Ta’if	તૈફ	SA	Mecca Region	21.270	40.416	689
+Beira	ਬੇਇਰਾ	MZ	Sofala	-19.844	34.839	688
+Zaragoza	ਤਾਰਾਗੋਤਾ	ES	Aragon	41.656	-0.877	687
+Sevilla	ਇਸ਼ਬੀਲੀਆ	ES	Andalusia	37.383	-5.973	687
+Oklahoma City	ਓਕਲਾਹੋਮਾ ਸਿਟੀ	US	Oklahoma	35.468	-97.516	681
+Cotonou	ਕੋਤੋਨੂ	BJ	Littoral	6.365	2.418	679
+Gorakhpur	ਗੋਰਖਪੁਰ ਲੋਕ ਸਭਾ ਹਲਕਾ	IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	ગોરખપુર	IN	Uttar Pradesh	26.766	83.369	674
+Wrocław	ਵਰੋਸਲਾਵ	PL	Lower Silesia	51.103	17.030	673
+Denpasar	દેનપસાર	ID	Bali	-8.650	115.217	670
+Guntur	ਗੁੰਟੂਰ	IN	Andhra Pradesh	16.300	80.457	670
+Guntur	ગુન્ટુર	IN	Andhra Pradesh	16.300	80.457	670
+Katsina	ਕਤਸੀਨਾ	NG	Katsina State	12.991	7.602	670
+Tabuk	ਤਬੂਕ	SA	Tabuk Region	28.400	36.572	667
+Bulawayo	ਬੁਲਾਵਾਇਓ	ZW	Bulawayo	-20.150	28.583	666
+Aracaju	ਅਰਾਕਾਜੂ	BR	Sergipe	-10.911	-37.072	665
+Zagreb	ਜ਼ਾਗਰਬ	HR	Zagreb	45.814	15.978	664
+Vancouver	ਵੈਨਕੂਵਰ	CA	British Columbia	49.250	-123.119	662
+Helsinki	ਹੈਲਸਿੰਕੀ	FI	Uusimaa	60.170	24.935	659
+Puducherry	પૉંડિચેરી	IN	Puducherry	11.934	79.830	657
+Brampton	ਬਰੈਂਪਟਨ	CA	Ontario	43.683	-79.766	656
+Brampton	બ્રેમ્પ્ટન	CA	Ontario	43.683	-79.766	656
+Boston	ਬੌਸਟਨ	US	Massachusetts	42.358	-71.060	654
+Macau	ਮਕਾਉ	MO		22.201	113.546	649
+Macau	મકાઉ	MO		22.201	113.546	649
+Izhevsk	ਇਝੇਵਸਕ	RU	Udmurtiya Republic	56.852	53.199	648
+Colombo	ਕੋਲੰਬੋ	LK	Western Province	6.935	79.849	648
+Colombo	કોલંબો	LK	Western Province	6.935	79.849	648
+Maturín	ਮੈਟੁਰਿਨ	VE	Monagas	9.746	-63.183	647
+Detroit	ਡਿਟਰਾਇਟ	US	Michigan	42.331	-83.046	646
+Osogbo	ਓਸੋਗਬੋ	NG	Osun State	7.771	4.557	645
+Las Vegas	ਲਾਸ ਵੇਗਸ	US	Nevada	36.175	-115.137	642
+Las Vegas	લાસ વેગાસ	US	Nevada	36.175	-115.137	642
+Łódź	ਲੋਜ਼	PL	Łódź Voivodeship	51.771	19.474	640
+Jeonju	ਜਿਓਨਜੁ	KR	Jeollabuk-do	35.825	127.148	638
+Al Aḩmadī	ਅਲ ਅਹਮਦੀ	KW	Al Aḩmadī	29.077	48.084	637
+Likasi	લિકાસી	CD	Haut-Katanga	-10.983	26.738	636
+Barnaul	ਬਰਨਾਉਲ	RU	Altai Krai	53.362	83.728	632
+Piura	ਪਿਉਰਾ	PE	Piura	-5.182	-80.657	630
+Ndola	ਐਨਡੋਲਾ	ZM	Copperbelt	-12.959	28.637	628
+Djibouti	ਜਿਬੂਤੀ	DJ	Djibouti	11.589	43.145	627
+Glasgow	ਗਲਾਸਗੋ	GB	Scotland	55.865	-4.258	626
+Irkutsk	ਇਰਕੁਤਸਕ	RU	Irkutsk Oblast	52.296	104.291	624
+Düsseldorf	ਡਸਲਡੋਰਫ	DE	North Rhine-Westphalia	51.223	6.779	619
+Khabarovsk	ਖਾਬਾਰੋਵਸਕ	RU	Khabarovsk	48.462	135.097	618
+Cuiabá	ਕੁਯਾਬਾ	BR	Mato Grosso	-15.596	-56.097	618
+Stuttgart	ਸ਼ਟੁਟਗਾਰਟ	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	સ્ટુટગાર્ટ	DE	Baden-Wurttemberg	48.782	9.177	613
+Cuttack	ਕਟਕ	IN	Odisha	20.465	85.879	610
+Cuttack	કટક	IN	Odisha	20.465	85.879	610
+Borivli	બોરિવલી	IN	Maharashtra	19.235	72.860	610
+Chiclayo	ਚਿਕਲਾਯੋ	PE	Lambayeque	-6.770	-79.855	609
+Gothenburg	ਗੁਥੇਨਬਰਗ	SE	Västra Götaland	57.707	11.967	608
+Jhang Sadr	ઝાંગ સદર	PK	Punjab	31.270	72.317	607
+Ha'il	ਹੈਲ	SA	Ha'il Region	27.522	41.691	606
+Bhavnagar	ભાવનગર	IN	Gujarat	21.763	72.153	606
+Vladivostok	ਵਲਾਡੀਵੋਸਟੋਕ	RU	Primorye	43.106	131.874	605
+Tuxtla	ਟਕਸਟਲਾ	MX	Chiapas	16.754	-93.116	604
+Islamabad	ਇਸਲਾਮਾਬਾਦ	PK	Islamabad	33.721	73.043	602
+Islamabad	ઇસ્લામાબાદ	PK	Islamabad	33.721	73.043	602
+Jamnagar	જામનગર	IN	Gujarat	22.473	70.067	601
+Lubango	ਲੁਬਾਂਗੋ	AO	Huíla	-14.917	13.492	601
+Pokhara	ਪੋਖਰਾ	NP	Gandaki Pradesh	28.267	83.969	600
+Makhachkala	ਮਾਖਾਚਕਾਲਾ	RU	Dagestan	42.978	47.500	596
+Huambo	Uambo	AO	Huambo	-12.776	15.739	595
+Huambo	uambu	AO	Huambo	-12.776	15.739	595
+Huambo	uanbo	AO	Huambo	-12.776	15.739	595
+Huambo	ਹੁਆਂਬੋ	AO	Huambo	-12.776	15.739	595
+Samarkand	ਸਮਰਕੰਦ	UZ	Samarqand Region	39.655	66.964	595
+Mukalla	ਮੁਕੱਲਾ	YE	Muhafazat Hadramaout	14.542	49.124	595
+Mar del Plata	ਮਾਰ ਡੇਲ ਪਲਾਟਾ	AR	Buenos Aires	-38.000	-57.556	593
+Essen	ਐੱਸਨ	DE	North Rhine-Westphalia	51.457	7.012	593
+Shekhupura	ਸ਼ੇਖ਼ੂਪੁਰਾ	PK	Punjab	31.713	73.986	591
+Baltimore	ਬਾਲਟੀਮੋਰ	US	Maryland	39.290	-76.612	586
+Bucaramanga	ਬੁਕਾਰਾਮਾਂਗਾ	CO	Santander Department	7.125	-73.119	581
+Malacca	ਮਲਾਕਾ	MY	Melaka	2.196	102.240	579
+Nha Trang	ਨਹਾ ਤ੍ਰਾਂਗ	VN	Khanh Hoa	12.245	109.194	579
+Jammu	ਜੰਮੂ	IN	Jammu and Kashmir	32.735	74.862	576
+Calamba	ਕਾਲੰਬਾ	PH	Calabarzon	14.212	121.165	575
+Herāt	ਹੇਰਾਤ	AF	Herat	34.348	62.200	574
+Tomsk	ਟੋਮਸਕ	RU	Tomsk Oblast	56.500	84.982	574
+Kota Bharu	ਕੋਟਾ ਭਾਰੂ	MY	Kelantan	6.124	102.243	569
+Nyala	ਨਿਆਲਾ	SD	Southern Darfur	12.049	24.881	566
+Dresden	ਡ੍ਰੇਸਡਨ	DE	Saxony	51.051	13.738	565
+Orenburg	ਓਰੇਨਬਰਗ	RU	Orenburg Oblast	51.767	55.099	565
+Albuquerque	ਅਲਬੂਕਰਕੀ	US	New Mexico	35.084	-106.651	565
+Asmara	ਅਸਮਾਰਾ	ER	Maekel	15.338	38.932	564
+Gombe	ਗੋਮਬੇ	NG	Gombe State	10.290	11.167	560
+Hamhŭng	ਹਮਹੁੰਗ	KP	South Hamgyong	39.918	127.536	559
+Kemerovo	ਕੇਮੇਰੋਵੋ	RU	Kuzbass	55.354	86.104	559
+Bloemfontein	ਬਲੂਮਫੋਂਟੈਨ	ZA	Free State	-29.121	26.214	557
+Santiago de Cuba	ਸੈਂਟਿਆਗੋ ਡੇ ਕਿਊਬਾ	CU	Santiago de Cuba Province	20.023	-75.822	556
+Benguela	ਬੇਂਗੁਏਲਾ	AO	Benguela	-12.577	13.403	555
+Nanded	ਨੰਦੇੜ	IN	Maharashtra	19.160	77.315	551
+Kozhikode	કોળિક્કોટ્	IN	Kerala	11.248	75.780	550
+Cabinda	ਕਾਬਿੰਡਾ	AO	Cabinda	-5.562	12.195	550
+Pristina	ਪ੍ਰਿਸ਼ਤੀਨਾ	XK	Pristina	42.673	21.167	550
+Porto Velho	ਪੋਰਟੋ ਵੇਲ਼ੋ	BR	Rondônia	-8.762	-63.904	549
+San Miguel de Tucumán	ਸੈਨ ਮਿਗਿਊਏਲ ਡੇ ਤੁਕੁਮਾਨ	AR	Tucuman	-26.816	-65.211	549
+Kuantan	ਕੁਆਂਤਾਨ	MY	Pahang	3.808	103.326	548
+Bremen	ਬ੍ਰੇਮਨ	DE	Bremen	53.076	8.807	547
+Owerri	ਓਵੇਰੀ	NG	Imo State	5.484	7.033	545
+Kalaburagi	ગુલબર્ગ	IN	Karnataka	17.336	76.838	543
+Ajmer	ਅਜਮੇਰ	IN	Rajasthan	26.452	74.639	542
+Ajmer	અજમેર	IN	Rajasthan	26.452	74.639	542
+Calabar	ਕਲਾਬਾਰ	NG	Cross River State	4.959	8.327	540
+Oujda	ਉਜਡਾ	MA	Oriental	34.681	-1.909	540
+Ryazan’	ਰਿਆਜ਼ਾਨ	RU	Ryazan Oblast	54.627	39.704	539
+Sahiwal	ਸਾਹੀਵਾਲ	PK	Punjab	30.666	73.102	538
+Leeds	લીડ્ઝ	GB	England	53.796	-1.548	536
+Poznań	ਪੋਜ਼ਨਾਨ	PL	Greater Poland	52.407	16.930	536
+Astrakhan	ਅਸਤ੍ਰਖਾਨ	RU	Astrakhan Oblast	46.350	48.041	534
+Ar Raqqah	ਅਰ ਰਾਕਾਹ	SY	Raqqa	35.953	39.008	532
+Québec	ਕੇਬੈਕ ਸ਼ਹਿਰ	CA	Quebec	46.812	-71.215	532
+Ibagué	ਇਬਾਗੂਏ	CO	Tolima Department	4.436	-75.203	530
+San Salvador	ਸਾਨ ਸਾਲਵਾਦੋਰ	SV	San Salvador Department	13.689	-89.187	526
+Van	ਵਾਨ	TR	Van	38.495	43.383	525
+Sacramento	ਸੈਕਰਾਮੈਂਟੋ	US	California	38.582	-121.494	525
+Penza	ਪੇਨਜ਼ਾ	RU	Penza Oblast	53.196	45.011	524
+Kandahār	ਕੰਧਾਰ	AF	Kandahar	31.613	65.710	523
+Mazār-e Sharīf	ਮਜ਼ਾਰ-ਏ ਸ਼ਰੀਫ	AF	Balkh	36.709	67.111	523
+Dehradun	ਦੇਹਰਾਦੂਨ	IN	Uttarakhand	30.324	78.034	522
+Dehradun	દેહરાદૂન	IN	Uttarakhand	30.324	78.034	522
+Erode	ઇરોડ	IN	Tamil Nadu	11.343	77.727	522
+Lyon	ਲਿਓਂ	FR	Auvergne-Rhône-Alpes	45.749	4.848	521
+Salta	ਸਾਲਟਾ	AR	Salta	-24.806	-65.420	521
+Qui Nhon	ਕੁਈ ਨ੍ਹੋਨ	VN	Gia Lai	13.776	109.224	519
+Ulhasnagar	ਉਲਹਾਸਨਗਰ	IN	Maharashtra	19.217	73.150	517
+Ulhasnagar	ઉલ્હાસનગર	IN	Maharashtra	19.217	73.150	517
+Ujjain	ਉੱਜੈਨ	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	ઉજ્જૈન	IN	Madhya Pradesh	23.182	75.776	515
+Hannover	ਹਾਨੋਵਰ	DE	Lower Saxony	52.371	9.733	515
+Macapá	ਮਾਕਾਪਾ	BR	Amapá	0.039	-51.066	513
+Toulouse	ਟੁਲੂਜ਼	FR	Occitanie	43.604	1.444	512
+Atlanta	ਅਟਲਾਂਟਾ	US	Georgia	33.749	-84.388	511
+Atlanta	એટલાન્ટા	US	Georgia	33.749	-84.388	511
+Lipetsk	ਲਿਪੇਤਸਕ	RU	Lipetsk Oblast	52.588	39.552	510
+Kikwit	કિકવિટ	CD	Kwilu	-5.041	18.816	509
+Florianópolis	ਫਲੋਰਿਆਨੋਪੋਲਿਸ	BR	Santa Catarina	-27.597	-48.549	509
+Newcastle	ਨਿਊਕੈਸਲ	AU	New South Wales	-32.930	151.780	508
+Kirov	ਕੀਰੋਵ	RU	Kirov Oblast	58.598	49.658	507
+Najrān	ਨਜਰਾਨ	SA	Najran Region	17.493	44.128	506
+Leipzig	ਲਾਈਪਸਿਸ਼	DE	Saxony	51.340	12.371	505
+Homyel'	ਗੋਮੇਲ	BY	Homyel’ Voblasc’	52.434	30.975	501
+Aktobe	ਅਕਤੋਬੇ	KZ	Aktobe	50.280	57.207	501
+Kota Kinabalu	ਕੋਟਾ ਕਿਨਾਬਾਲੂ	MY	Sabah	5.975	116.072	500
+Jalalpur Pirwala	ਜਲਾਲਪੁਰ ਪੀਰਵਾਲਾ	PK	Punjab	29.505	71.222	500
+Mangaluru	મેંગલોર	IN	Karnataka	12.917	74.856	499
+Santa Marta	ਸਾਂਤਾ ਮਾਰਤਾ	CO	Magdalena Department	11.239	-74.194	499
+Karagandy	ਕਾਰਾਗੰਡੀ	KZ	Karaganda	49.802	73.102	498
+Pindi Bhattian	ਪਿੰਡੀ ਭੱਟੀਆਂ	PK	Punjab	31.898	73.273	493
+Cheboksary	ਚੇਬੋਕਸਾਰੀ	RU	Chuvash Republic	56.132	47.246	492
+Montería	ਮੋਨਟੇਰਿਆ	CO	Córdoba	8.751	-75.878	491
+Valledupar	ਵੇਲੇਦੁਪਾਰ	CO	Cesar Department	10.465	-73.253	490
+Ajman	ਅਜਮਾਨ	AE	Ajman	25.402	55.479	490
+Port Sudan	ਪੋਰਟ ਸੂਡਾਨ	SD	Red Sea	19.617	37.216	490
+Toluca	ਟੋਲੂਕਾ	MX	México	19.288	-99.653	489
+Jeju City	ਜਿਜੂ ਸ਼ਹਰ	KR	Jeju-do	33.510	126.522	489
+Gdańsk	ਗਡਾਨਸਕ	PL	Pomerania	54.352	18.649	487
+Miami	માયામિ	US	Florida	25.774	-80.194	487
+Vellore	ਵੇਲੂਰ	IN	Tamil Nadu	12.918	79.133	485
+Vellore	વેલ્લોર	IN	Tamil Nadu	12.918	79.133	485
+Tula	ਤੁਲਾ	RU	Tula Oblast	54.196	37.618	483
+Raleigh	ਰਾਲੇ	US	North Carolina	35.772	-78.639	482
+Hargeysa	ਹਾਰਗੇਸਾ	SO	Woqooyi Galbeed	9.560	44.065	478
+Kaliningrad	ਕਾਲਿਨਿਨਗ੍ਰਾਡ	RU	Kaliningrad Oblast	54.706	20.511	475
+Skopje	ਸਕੋਪੀਏ	MK	Grad Skopje	41.996	21.431	475
+Halifax	ਹੈਲੀਫੈਕਸ	CA	Nova Scotia	44.643	-63.577	472
+Kenitra	ਕੇਨੀਤ੍ਰਾ	MA	Rabat-Salé-Kénitra	34.261	-6.580	471
+Pereira	ਪੇਰੇਰਾ	CO	Risaralda Department	4.814	-75.695	467
+Mandaluyong City	મંડલુયોંગ	PH	National Capital Region	14.583	121.041	466
+Maracay	ਮਾਰਾਕਾਈ	VE	Aragua	10.250	-67.595	465
+Ḩamāh	ਹਮਾ	SY	Hama	35.132	36.758	461
+Jalgaon	જલગાંવ	IN	Maharashtra	21.003	75.566	460
+Kurnool	ਕੁਰਨੂਲ	IN	Andhra Pradesh	15.829	78.036	460
+Kurnool	કુર્નૂલ	IN	Andhra Pradesh	15.829	78.036	460
+Yola	ਯੋਲਾ	NG	Adamawa	9.208	12.481	460
+Rạch Giá	ਰਾਚ ਜਿਆ	VN	An Giang	10.012	105.081	460
+Santo Domingo de los Colorados	ਸਾਂਤੋ ਡੋਮਿਂਗੋ ਡੀ ਲੌਸ ਕੋਲੋਰਾਡੋਸ	EC	Santo Domingo de los Tsáchilas	-0.254	-79.176	459
+Ţarţūs	ਤਰਤੁਸ	SY	Tartus	34.889	35.887	458
+Huancayo	Uankajo	PE	Junin	-12.069	-75.210	456
+Huancayo	uangkayo	PE	Junin	-12.069	-75.210	456
+Huancayo	ਹੁਆਂਕਾਓ	PE	Junin	-12.069	-75.210	456
+Mbandaka	ਮਬਾਂਡਾਕਾ	CD	Équateur	0.049	18.260	455
+Malanje	ਮਾਲਾਂਜੇ	AO	Malanje	-9.540	16.341	455
+Namp’o	ਨਾਮਪੋ	KP	Nampo	38.737	125.408	455
+Batman	ਬੈਟਮੈਨ	TR	Batman	37.887	41.132	452
+Udaipur	ਉਦੈਪੁਰ	IN	Rajasthan	24.586	73.713	451
+Udaipur	ઉદયપુર	IN	Rajasthan	24.586	73.713	451
+Warder	Uardere	ET	Somali	6.974	45.341	450
+Şanlıurfa	ਸ਼ਾਨਲੀਉਰਫਾ	TR	Şanlıurfa	37.167	38.794	450
+Kursk	ਕੁਰਸਕ	RU	Kursk Oblast	51.727	36.185	449
+Nam Định	ਨਾਮ ਡਿਨ	VN	Ninh Binh	20.434	106.177	448
+Constantine	ਕੋਨਸਟੈਂਟਾਈਨ	DZ	Constantine	36.365	6.615	448
+Elazığ	ਏਲਾਜਿਗ	TR	Elazığ	38.674	39.223	443
+Korhogo	ਕੋਰਹੋਗੋ	CI	Savanes District	9.458	-5.630	441
+Bissau	ਬਿਸਾਊ	GW	Bissau	11.864	-15.598	440
+Mawlamyine	ਮੌਲਮਾਈਨ	MM	Mon	16.491	97.628	439
+Uyo	ਯੂਯੋ	NG	Akwa Ibom State	5.051	7.934	437
+Ado-Ekiti	ਅਡੋ-ਏਕਿਤੀ	NG	Ekiti State	7.623	5.221	435
+Manizales	ਮਾਨਿਜ਼ਾਲੇਸ	CO	Caldas Department	5.067	-75.507	434
+Buôn Ma Thuột	ਬੁਓਨ ਮਾ ਥੁਓਤ	VN	Dak Lak	12.667	108.038	434
+Stavropol	ਸਟਾਵਰੋਪੋਲ	RU	Stavropol Kray	45.034	41.964	434
+Akola	ਅਕੋਲਾ	IN	Maharashtra	20.710	76.998	429
+Akola	અકોલા	IN	Maharashtra	20.710	76.998	429
+Cusco	ਕੁਸਕੋ	PE	Cuzco Department	-13.532	-71.967	428
+Bryansk	ਬ੍ਰਿਆਂਸਕ	RU	Bryansk Oblast	53.271	34.321	427
+Sumgayit	ਸੁਮਗਾਈਟ	AZ	Sumqayit	40.590	49.669	427
+Kuala Terengganu	ਕੁਆਲਾ ਤੇਰੇਂਗਾਨੂ	MY	Terengganu	5.330	103.141	426
+Matadi	ਮਾਤਾਡੀ	CD	Bas-Congo	-5.839	13.463	426
+Minna	ਮਿੰਨਾ	NG	Niger State	9.615	6.548	425
+Xalapa de Enríquez	ਜਾਲਾਪਾ ਦੇ ਐਨਰਿਕੇਜ	MX	Veracruz	19.531	-96.916	425
+Bratislava	ਬ੍ਰਾਤਿਸਲਾਵਾ	SK	Bratislava Region	48.148	17.107	424
+Al Ḩasakah	ਅਲ ਹਸਾਕਾਹ	SY	Al-Hasakah	36.502	40.748	422
+Luxor	ਲਕਸਰ	EG	Luxor	25.699	32.642	422
+Chimoio	ਚਿਮੋਇਓ	MZ	Manica	-19.116	33.483	422
+Daloa	ਦਲੋਆ	CI	Sassandra-Marahoue	6.877	-6.450	422
+Bamenda	ਬਾਮੇਂਡਾ	CM	North-West	5.960	10.146	420
+Thái Nguyên	ਤਾਈ ਨਗੁਏਨ	VN	Thai Nguyen	21.594	105.848	420
+Boa Vista	ਬੋਆ ਵਿਸਤਾ	BR	Roraima	2.820	-60.673	420
+Rio Branco	ਰਿਓ ਬ੍ਰਾਂਕੋ	BR	Acre	-9.975	-67.810	419
+Christchurch	ਕ੍ਰਾਈਸਟਚਰਚ	NZ	Canterbury	-43.533	172.633	419
+Tirana	ਤਿਰਾਨਾ	AL	Tirana	41.327	19.819	418
+San Juan	ਸਾਨ ਹੁਆਨ	PR	San Juan	18.466	-66.106	418
+Alor Setar	ਅਲੋਰ ਸੇਤਾਰ	MY	Kedah	6.121	100.360	418
+Zürich	ਜ਼ਿਊਰਿਖ	CH	Zurich	47.367	8.550	415
+Việt Trì	ਵੀਏਟ ਤ੍ਰੀ	VN	Phu Tho	21.323	105.402	415
+Ciudad Bolívar	ਸਿਊਦਾਦ ਬੋਲੀਵਰ	VE	Bolívar	8.124	-63.547	413
+Minneapolis	મિનેપોલિસ	US	Minnesota	44.980	-93.264	411
+Gaza	ਗ਼ਜ਼ਾ ਸ਼ਹਿਰ	PS	Gaza Strip	31.502	34.467	410
+Ivanovo	ਇਵਾਨੋਵੋ	RU	Ivanovo Oblast	57.000	40.973	406
+Cumaná	ਕੁਮਾਨਾ	VE	Sucre	10.464	-64.179	406
+Brno	ਬਰਨੋ	CZ	South Moravian	49.195	16.608	404
+Kuching	ਕੁਚਿੰਗ	MY	Sarawak	1.550	110.333	403
+Kassala	ਕਸਾਲਾ	SD	Kassala	15.451	36.400	401
+Antofagasta	ਅੰਤੋਫਾਗਾਸਤਾ	CL	Antofagasta	-23.651	-70.398	401
+Wah Cantt	Uakh Kantt	PK	Punjab	33.771	72.751	401
+Agartala	ਅਗਰਤਲਾ	IN	Tripura	23.836	91.279	400
+Agartala	અગરતલા	IN	Tripura	23.836	91.279	400
+Bunia	ਬੁਨੀਆ	CD	Ituri	1.559	30.252	399
+Antakya	ਅੰਤਾਕਿਆ	TR	Hatay	36.207	36.157	399
+Sunshine Coast	ਸਨਸ਼ਾਈਨ ਕੋਸਟ	AU	Queensland	-26.657	153.080	399
+Barinas	ਬਾਰਿਨਾ	VE	Barinas	8.621	-70.231	397
+Szczecin	ਸ਼ਚੇਚਿਨ	PL	West Pomerania	53.429	14.553	396
+Sejong	ਸੇਜੋਂਗ	KR	Sejong-si	36.592	127.292	395
+Samsun	ਸਮਸੁਨ	TR	Samsun	41.280	36.336	394
+Tallinn	ਤਾਲਿਨ	EE	Harjumaa	59.437	24.754	394
+El Obeid	ਅਲ ਓਬੇਦ	SD	North Kordofan	13.184	30.217	393
+Lobito	લોબિટો	AO	Benguela	-12.364	13.536	393
+Saurimo	ਸੌਰਿਮੋ	AO	Lunda Sul	-9.661	20.392	393
+Pasto	ਪਾਸਤੋ	CO	Nariño	1.215	-77.278	393
+Santa Fe	ਸਾਂਤਾ ਫੇ	AR	Santa Fe	-31.649	-60.709	391
+San-Pédro	ਸੈਨ-ਪੇਡ੍ਰੋ	CI	Bas-Sassandra District	4.749	-6.636	391
+Gauriganj	ગૌરીગંજ	IN	Uttar Pradesh	26.208	81.693	390
+Makurdi	ਮਕੁਰਦੀ	NG	Benue State	7.734	8.521	390
+Samut Prakan	ਸਮੁਤ ਪ੍ਰਾਕਾਨ	TH	Samut Prakan	13.598	100.597	389
+Windhoek	ਵੰਟਹੁਕ	NA	Khomas Region	-22.559	17.083	386
+Kahramanmaraş	ਕਹਰਾਮਾਨਮਾਰਾਸ	TR	Kahramanmaraş	37.585	36.926	385
+Cotabato	ਕੋਟਾਬਾਤੋ	PH	Autonomous Region in Muslim Mindanao	7.224	124.246	383
+Latur	લાતૂર	IN	Maharashtra	18.397	76.568	383
+Wellington	ਵੈਲਿੰਗਟਨ	NZ	Wellington Region	-41.287	174.776	382
+Wellington	વેલિંગ્ટન	NZ	Wellington Region	-41.287	174.776	382
+Iaşi	ਯਾਸ਼ੀ	RO	Iași County	47.167	27.600	379
+Iquitos	ਇਕਿਟੋਸ	PE	Loreto	-3.748	-73.253	378
+Utrecht	ਯੂਟ੍ਰੇਖਟ	NL	Utrecht	52.091	5.122	376
+Rohtak	રોહતક	IN	Haryana	28.894	76.589	374
+Bhawana	ભાવના	PK	Punjab	31.569	72.649	374
+Bafoussam	ਬਾਫੁੱਸਾਮ	CM	West	5.478	10.418	373
+Thủ Dầu Một	ਥੁ ਦਾਊ ਮੋਟ	VN	Ho Chi Minh City (HCMC)	10.980	106.652	373
+Seremban	ਸੇਰੇਮਬਾਨ	MY	Negeri Sembilan	2.730	101.938	373
+Cardiff	ਕਾਰਡਿਫ਼	GB	Wales	51.480	-3.180	372
+Umuahia	ਉਮੁਆਹੀਆ	NG	Abia State	5.525	7.495	370
+Uşak	ਉਸ਼ਾਕ	TR	Uşak	38.674	29.406	369
+Bharatpur	ਭਰਤਪੁਰ	NP	Bagmati Province	27.680	84.436	369
+Bharatpur	ભરતપુર	NP	Bagmati Province	27.680	84.436	369
+Canberra	ਕੈਨਬਰਾ	AU	Australian Capital Territory	-35.283	149.128	368
+Avellaneda	ਅਵੇਲਾਨੇਡਾ	AR	Buenos Aires	-34.660	-58.367	368
+Kollam	કોલ્લમ	IN	Kerala	8.881	76.585	367
+Yenagoa	ਯੇਨਾਗੋਆ	NG	Bayelsa State	4.927	6.268	365
+Al Qadarif	ਅਲ ਕਦਾਰਿਫ	SD	Al Qaḑārif	14.035	35.383	364
+Hrodna	ਗ੍ਰੋਡਨੋ	BY	Grodnenskaya	53.676	23.829	364
+Malmö	ਮਾਲਮੋ	SE	Skåne	55.606	13.001	362
+Maradi	ਮਾਰਾਦੀ	NE	Maradi Region	13.500	7.102	362
+Mingora	ਮਿੰਗੋਰਾ	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Mingora	મિંગોરા	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Ulan-Ude	ਉਲਾਨ-ਉਦੇ	RU	Buryatiya Republic	51.826	107.600	360
+Maseru	ਮਸੇਰੂ	LS	Maseru District	-29.317	27.483	360
+Viciebsk	ਵਿਟੇਬਸਕ	BY	Vitebsk	55.190	30.205	359
+Taraz	ਤਾਰਾਜ਼	KZ	Zhambyl	42.898	71.373	358
+Neiva	ਨੇਇਵਾ	CO	Huila Department	2.930	-75.280	357
+Tete	ਟੇਟੇ	MZ	Tete	-16.156	33.587	357
+Misratah	ਮਿਸਰਾਤਾ	LY	Misratah	32.375	15.093	356
+Cuíto	ਕੁਈਟੋ	AO	Bíe	-12.383	16.933	355
+Kyzylorda	ਕਿਜਿਲੋਰਡਾ	KZ	Kyzylorda	44.853	65.509	355
+Muzaffarpur	મુજફ્ફરપુર	IN	Bihar	26.123	85.391	354
+Villahermosa	ਵਿਲਾਹਰਮੋਸਾ	MX	Tabasco	17.986	-92.939	354
+Mahilioŭ	ਮੋਗਿਲਿਵ	BY	Mogilev	53.909	30.340	353
+Ras Al Khaimah	ਰਾਸ ਅਲ ਖੈਮਾ	AE	Ras Al Khaimah	25.790	55.943	352
+Honolulu	ਹੋਨੋਲੁਲੁ	US	Hawaii	21.307	-157.858	351
+Quelimane	ਕਵੇਲੀਮਾਨ	MZ	Zambezia Province	-17.879	36.888	350
+Arkhangel’sk	ਆਰਖਾਂਜਲਸਕ	RU	Arkhangelskaya	64.546	40.552	350
+Muzaffarnagar	મુજફ્ફરનગર	IN	Uttar Pradesh	29.471	77.703	350
+Sikasso	ਸਿਕਾਸੋ	ML	Sikasso	11.318	-5.667	349
+Chita	ਚੀਤਾ	RU	Zabaykalskiy (Transbaikal) Kray	52.043	113.492	349
+Bimbo	ਬਿਮਬੋ	CF	Ombella-M'Poko	4.257	18.416	349
+Camagüey	ਕਾਮਾਗੁਏ	CU	Camagüey	21.381	-77.917	348
+Brest	ਬ੍ਰੈਸਟ	BY	Brest	52.109	23.717	347
+Corrientes	ਕੋਰੀਐਂਟਸ	AR	Corrientes	-27.468	-58.834	346
+Belgorod	ਬੇਲਗੋਰੋਡ	RU	Belgorod Oblast	50.603	36.581	345
+Toamasina	ਤੋਅਮਾਸਿਨਾ	MG	Atsinanana	-18.149	49.402	345
+Doha	ਦੋਹਾ	QA	Baladiyat ad Dawhah	25.285	51.531	345
+Annaba	ਅਨਾਬਾ	DZ	Annaba	36.900	7.767	343
+Nice	ਨੀਸ	FR	Provence-Alpes-Côte d'Azur	43.703	7.266	343
+Kaluga	ਕਾਲੂਗਾ	RU	Kaluga Oblast	54.531	36.270	341
+Cuernavaca	ਕੁਏਰਨਵਾਕਾ	MX	Morelos	18.926	-99.231	339
+Kaesŏng	ਕਾਇਸੋਂਗ	KP	Kaesong	37.971	126.554	338
+Randburg	રેન્ડબર્ગ	ZA	Gauteng	-26.094	28.001	337
+Lublin	ਲੁਬਲਿਨ	PL	Lublin	51.251	22.570	336
+San José	ਸਾਨ ਹੋਸੇ	CR	San José	9.934	-84.085	335
+Orlando	ઓર્લાન્ડો	US	Florida	28.538	-81.379	335
+Tepic	ਟੇਪਿਕ	MX	Nayarit	21.507	-104.893	333
+Wad Medani	ਵਾਦ ਮਦਾਨੀ	SD	Al Jazirah	14.401	33.520	333
+Nukus	ਨੁਕੁਸ	UZ	Karakalpakstan	42.459	59.606	332
+Ciudad Victoria	ਸਿਊਦਾਦ ਵਿਕਟੋਰੀਆ	MX	Tamaulipas	23.741	-99.144	332
+Blida	ਬਲੀਡਾ	DZ	Blida	36.470	2.828	332
+Ganja	ਗੰਜਾ	AZ	Gǝncǝ	40.682	46.361	331
+Mathura	મથુરા	IN	Uttar Pradesh	27.503	77.672	331
+Bydgoszcz	ਬਿਡਗੋਸ਼ਚ	PL	Kujawsko-Pomorskie	53.123	18.008	330
+Smolensk	ਸਮੋਲੇਂਸਕ	RU	Smolensk Oblast	54.778	32.051	330
+Oral	ਓਰਲ	KZ	West Kazakhstan	51.246	51.426	330
+Plovdiv	ਪ੍ਲੋਵਦਿਵ	BG	Plovdiv	42.154	24.750	329
+Wŏnsan	ਵਨਸਾਨ	KP	Kangwŏn-do	39.153	127.444	329
+Pavlodar	ਪਾਵਲੋਦਰ	KZ	Pavlodar Region	52.276	76.969	329
+Chānda	ચંદ્રપૂર	IN	Maharashtra	19.951	79.295	328
+Aksaray	ਅਕਸਾਰਾਏ	TR	Aksaray	38.373	34.025	328
+Vijayapura	ਬੀਜਾਪੁਰ	IN	Karnataka	16.824	75.715	327
+Chipata	ਚਿਪਾਤਾ	ZM	Eastern Province	-13.633	32.650	327
+Chongjin	ਚੋਂਗਜਿਨ	KP	North Hamgyong	41.796	129.776	327
+Roodepoort	રૂડેપોર્ટ	ZA	Gauteng	-26.163	27.872	326
+Pucallpa	ਪੁਕਾਲਪਾ	PE	Ucayali	-8.379	-74.554	326
+Shivamogga	શિમોગા	IN	Karnataka	13.932	75.568	323
+Alwar	ਅਲਵਰ	IN	Rajasthan	27.562	76.625	323
+Alwar	અલવાર	IN	Rajasthan	27.562	76.625	323
+Uíge	ਯੂਇਜ	AO	Uíge	-7.609	15.061	323
+Osh	ਓਸ਼	KG	Osh Region	40.528	72.799	322
+Portoviejo	ਪੋਰਟੋਵਿਏਜੋ	EC	Manabí	-1.058	-80.451	322
+Villavicencio	ਵਿਲਾਵਿਸੇਨਸੀਓ	CO	Meta Department	4.132	-73.626	322
+Hoa Lư	ਨਿਨ ਬਿਨ	VN	Ninh Binh	20.258	105.980	319
+Holguín	ਹੋਲਗੁਈਨ	CU	Holguín Province	20.887	-76.263	319
+Öskemen	ਉਸਤ-ਕਾਮੇਨੋਗੋਰਸਕ	KZ	East Kazakhstan	49.971	82.606	319
+Zinder	ਜ਼ਿੰਦਰ	NE	Zinder Region	13.807	8.988	319
+Saransk	ਸਾਰਾਨਸਕ	RU	Mordoviya Republic	54.185	45.172	319
+Varna	ਵਾਰਨਾ	BG	Varna	43.219	27.910	319
+Popayán	ਪੋਪਾਯਾਨ	CO	Cauca Department	2.438	-76.613	318
+Constanţa	ਕੌਨਸਟੰਟਾ	RO	Constanța County	44.181	28.634	318
+Maroua	ਮਾਰੋਆ	CM	Far North	10.591	14.316	314
+Denizli	ਦੇਨਿਜਲੀ	TR	Denizli	37.774	29.087	313
+Ikeja	ਇਕੇਜਾ	NG	Lagos	6.597	3.342	313
+Vitória	ਵਿਟੋਰੀਆ	BR	Espírito Santo	-20.319	-40.338	313
+Sariwŏn-si	ਸਾਰਿਓਨ	KP	North Hwanghae	38.507	125.756	310
+Butuan	ਬੁਤੁਆਨ	PH	Caraga	8.949	125.544	310
+Kurgan	ਕੁਰਗਾਨ	RU	Kurgan Oblast	55.449	65.343	309
+Hisar	હિસાર	IN	Haryana	29.154	75.723	307
+Palmas	ਪਾਲਮਾਸ	BR	Tocantins	-10.167	-48.328	306
+Damietta	ਦਮੀਆਤ	EG	Damietta	31.416	31.813	306
+Posadas	ਪੋਸਾਡਾਸ	AR	Misiones	-27.392	-55.924	306
+Pittsburgh	ਪਿਟਸਬਰਗ	US	Pennsylvania	40.441	-79.996	304
+Armenia	ਆਰਮੀਨੀਆ	CO	Quindío Department	4.537	-75.673	304
+Orël	ਓਰੇਲ	RU	Oryol oblast	52.969	36.079	304
+Graz	ਗ੍ਰਾਜ਼	AT	Styria	47.067	15.442	303
+Saint Paul	ਸੇਂਟ ਪਾਲ	US	Minnesota	44.944	-93.093	303
+Ciudad del Este	ਸਿਉਦਾਦ ਡੇਲ ਐਸਟੇ	PY	Alto Paraná Department	-25.504	-54.651	302
+Solwezi	ਸੋਲਵੇਜ਼ੀ	ZM	North-Western	-12.169	26.389	301
+San Pablo	સેન પબ્લો	PH	Calabarzon	14.068	121.326	300
+Mérida	ਮੇਰੀਡਾ	VE	Mérida	8.579	-71.169	300
+Fergana	ਫਰਗਾਨਾ	UZ	Fergana	40.384	71.784	299
+Bahía Blanca	ਬਾਹੀਆ ਬਲਾਂਕਾ	AR	Buenos Aires	-38.718	-62.265	299
+Kaolack	ਕਾਓਲੈਕ	SN	Kaolack	14.152	-16.073	299
+Grozny	ਗ੍ਰੋਜ਼ਨੀ	RU	Chechnya	43.312	45.689	297
+Boma	બોમા	CD	Bas-Congo	-5.851	13.054	297
+Darbhanga	ਦਰਭੰਗਾ	IN	Bihar	26.152	85.897	296
+Darbhanga	દરભંગા	IN	Bihar	26.152	85.897	296
+Białystok	ਬਿਆਲਿਸਟੋਕ	PL	Podlasie	53.133	23.164	296
+Rufisque	રુફિસક્યુ	SN	Dakar	14.715	-17.273	295
+Murmansk	ਮੁਰਮਾਂਸਕ	RU	Murmansk	68.968	33.099	295
+Lincoln	ਲਿੰਕਨ	US	Nebraska	40.800	-96.667	295
+Bergen	ਬਰਜਨ	NO	Vestland	60.393	5.324	294
+Greater Noida	ਗ੍ਰੇਟਰ ਨੋਇਡਾ	IN	Uttar Pradesh	28.496	77.536	294
+Greater Noida	ગ્રેટર નોઇડા	IN	Uttar Pradesh	28.496	77.536	294
+Noida	ਨੋਇਡਾ	IN	Uttar Pradesh	28.580	77.330	294
+Noida	નોઇડા	IN	Uttar Pradesh	28.580	77.330	294
+Tambov	ਤਾਮਬੋਵ	RU	Tambov Oblast	52.736	41.441	294
+Aizawl	ਆਈਜ਼ੋਲ	IN	Mizoram	23.729	92.718	293
+Aizawl	ઐઝવાલ	IN	Mizoram	23.729	92.718	293
+Gandhinagar	ગાંધીનગર	IN	Gujarat	23.217	72.683	293
+Semey	ਸੇਮੇ	KZ	Abai Region	50.421	80.250	293
+Thanjavur	ਤੰਜਾਵੁਰ	IN	Tamil Nadu	10.785	79.139	291
+Thanjavur	તાંજાવુર	IN	Tamil Nadu	10.785	79.139	291
+Adıyaman	ਅਦੀਆਮਾਨ	TR	Adıyaman Province	37.764	38.276	291
+Resistencia	ਰੈਜ਼ਿਸਟੈਂਸੀਆ	AR	Chaco	-27.464	-58.987	291
+Atyrau	ਅਤੁਰੌ	KZ	Atyrau Oblisi	47.105	51.884	291
+San Cristóbal	ਸੈਨ ਕ੍ਰਿਸਟੋਬਾਲ	VE	Táchira	7.766	-72.236	290
+Victoria	ਵਿਕਟੋਰੀਆ	CA	British Columbia	48.436	-123.352	290
+Dewas	દેવાસ	IN	Madhya Pradesh	22.966	76.055	290
+Batna	ਬਾਤਨਾ	DZ	Batna	35.556	6.174	290
+Kaunas	ਕਾਉਨਾਸ	LT	Kaunas	54.902	23.909	289
+Machala	ਮਚਾਲਾ	EC	El Oro	-3.259	-79.959	289
+Wiesbaden	ਵਿਸਬਾਡੇਨ	DE	Hesse	50.086	8.244	289
+Kabwe	ਕਾਬਵੇ	ZM	Central Province	-14.447	28.446	289
+Sinŭiju	ਸਿਨੂਈਜੂ	KP	P'yŏngan-bukto	40.101	124.398	288
+Bắc Ninh	ਬੈਕ ਨਿਨ	VN	Bac Ninh	21.186	106.076	288
+Katowice	ਕਾਟੋਵਿਸੇ	PL	Silesia	50.260	19.022	287
+Adapazarı	ਅਦਾਪਜਾਰੀ	TR	Sakarya	40.781	30.403	287
+Cluj-Napoca	ਕਲੂਜ-ਨਾਪੋਕਾ	RO	Cluj County	46.767	23.600	287
+Tacna	ਤਾਕਨਾ	PE	Tacna	-18.015	-70.254	286
+Long Xuyên	ਲਾਂਗ ਜੁਏਨ	VN	An Giang	10.386	105.435	286
+Bathinda	ਬਠਿੰਡਾ	IN	Punjab	30.207	74.939	286
+Chuncheon	ਚੁਨਚਿਓਨ	KR	Gangwon-do	37.883	127.729	285
+Port Moresby	ਪੋਰਟ ਮੋਰੈਸਬੀ	PG	National Capital	-9.477	147.151	284
+Valparaíso	ਬਾਲਪਰਾਈਸੋ	CL	Valparaiso	-33.036	-71.630	282
+Valparaíso	વાલ્પારાઇસો	CL	Valparaiso	-33.036	-71.630	282
+Ica	ਈਕਾ	PE	Ica	-14.075	-75.734	282
+Purnia	પૂર્ણિયા	IN	Bihar	25.779	87.474	282
+Lichinga	ਲਿਚਿਂਗਾ	MZ	Niassa Province	-13.313	35.241	281
+Ostrava	ਓਸਤ੍ਰਾਵਾ	CZ	Moravian-Silesian Region	49.835	18.282	281
+Sfax	ਸਫ਼ਾਕਸ	TN	Sfax Governorate	34.741	10.760	281
+Madison	ਮੈਡੀਸਨ	US	Wisconsin	43.073	-89.401	280
+Bukhara	ਬੁਖਾਰਾ	UZ	Bukhara	39.770	64.431	280
+Wollongong	ਵੋਲੋਂਗੋਂਗ	AU	New South Wales	-34.424	150.893	280
+Petrozavodsk	ਪੇਟ੍ਰੋਜ਼ਾਵੋਡਸਕ	RU	Karelia	61.785	34.347	279
+Quảng Ngãi	ਕੁਆਂਗ ਨਗਾਈ	VN	Quang Ngai	15.120	108.792	278
+Qarshi	ਕਾਰਸ਼ੀ	UZ	Qashqadaryo	38.861	65.789	278
+Sincelejo	ਸਿਨਸੇਲੇਜੋ	CO	Sucre Department	9.305	-75.391	278
+Kostroma	ਕੋਸਤਰੋਮਾ	RU	Kostroma Oblast	57.766	40.928	277
+Gagnoa	ਗਾਗਨੋਆ	CI	Goh-Djiboua	6.132	-5.951	277
+Yamoussoukro	ਯਾਮੂਸੂਕਰੋ	CI	Lacs District	6.821	-5.277	276
+Strasbourg	ਸਟਰਾਸਬਰਗ	FR	Grand Est	48.584	7.746	275
+Strasbourg	સ્ટ્રાસબોર્ગ	FR	Grand Est	48.584	7.746	275
+Loja	ਲੋਜਾ	EC	Loja	-3.993	-79.204	274
+Luena	ਲੁਏਨਾ	AO	Moxico	-11.783	19.917	274
+Rourkela	ਰੁੜਕੇਲਾ	IN	Odisha	22.225	84.864	273
+Guantánamo	ਗੁਆਂਟਾਨਾਮੋ	CU	Guantánamo Province	20.144	-75.209	273
+Baguio	ਬਾਗੁਇਓ	PH	Cordillera	16.416	120.593	273
+Ar Rayyān	ਅਰ ਰੈਯਾਨ	QA	Baladiyat ar Rayyan	25.292	51.424	272
+Polokwane	ਪੋਲੋਕਵਾਨੇ	ZA	Limpopo	-23.904	29.469	272
+Ljubljana	ਲਿਊਬਲਿਆਨਾ	SI	Ljubljana	46.051	14.505	272
+Jalālābād	ਜਲਾਲਾਬਾਦ	AF	Nangarhar	34.426	70.452	272
+Deir ez-Zor	ਦੇਇਰ ਏਜ਼-ਜ਼ੋਰ	SY	Deir ez-Zor	35.336	40.141	272
+Mỹ Tho	ਮਾਈ ਥੋ	VN	Dong Thap	10.360	106.360	271
+Petaẖ Tiqva	પેતાહ ટિક્વા	IL	Central District	32.089	34.887	270
+Dessie	ડેસી	ET	Amhara	11.133	39.633	270
+Hạ Long	ਹਾ ਲਾਂਗ	VN	Quảng Ninh	20.950	107.073	270
+Çorum	ਕੋਰੁਮ	TR	Çorum	40.549	34.953	270
+Merlo	ਮੇਰਲੋ	AR	Buenos Aires	-34.665	-58.727	269
+Durg	દુર્ગ	IN	Chhattisgarh	21.191	81.276	269
+Bagerhat	ਬਾਗਰਹਾਟ	BD	Khulna Division	22.657	89.791	266
+Hà Tĩnh	ਹਾ ਤਿਨ	VN	Hà Tĩnh Province	18.343	105.906	266
+Djelfa	ਡਜੇਲਫਾ	DZ	Djelfa	34.673	3.263	266
+Bordeaux	ਬੋਰਦੋ	FR	New Aquitaine	44.841	-0.580	265
+El Daein	ਅਲ ਦੈਨ	SD	Eastern Darfur	11.462	26.126	265
+Porto-Novo	ਪੋਰਤੋ-ਨੋਵੋ	BJ	Ouémé	6.496	2.604	264
+Riobamba	ਰਿਓਬਾਂਬਾ	EC	Chimborazo Province	-1.665	-78.659	264
+Quilmes	ਕਿਲਮੇਸ	AR	Buenos Aires	-34.721	-58.255	262
+Arrah	ਆਰਾ	IN	Bihar	25.556	84.663	261
+Arrah	આરા	IN	Bihar	25.556	84.663	261
+Antsirabe	ਅੰਤਸਿਰਾਬੇ	MG	Vakinankaratra	-19.866	47.033	261
+Chandler	ચાન્ડલર	US	Arizona	33.306	-111.841	261
+Mahajanga	ਮਹਾਜੰਗਾ	MG	Boeny	-15.717	46.317	261
+Tacloban	ટેક્લોબેન	PH	Eastern Visayas	11.243	125.005	259
+Ðà Lạt	ਦਾ ਲਾਟ	VN	Lam Dong	11.946	108.442	258
+San Salvador de Jujuy	ਸੈਨ ਸਲਵਾਡੋਰ ਡੇ ਜੁਜਿਓ	AR	Jujuy	-24.193	-65.293	258
+Pachuca de Soto	ਪਾਚੂਕਾ ਦੇ ਸੋਤੋ	MX	Hidalgo	20.117	-98.733	257
+Parakou	ਪਾਰਾਕੂ	BJ	Borgou	9.337	2.630	255
+Isiro	ਈਸਿਰੋ	CD	Haut-Uele	2.774	27.616	255
+Kenema	ਕੇਨੇਮਾ	SL	Eastern Province	7.877	-11.190	255
+Oaxaca	ਵਾਹਾਕਾ ਦੇ ਖ਼ੁਆਰਿਸ	MX	Oaxaca	17.060	-96.725	255
+Mossamedes	ਮੋਸਾਮੇਦੇਸ	AO	Namibe	-15.196	12.152	255
+Hobart	ਹੋਬਾਰਟ	AU	Tasmania	-42.879	147.329	255
+Mueang Nonthaburi	ਮੁਏਂਗ ਨੋਂਥਾਬੁਰੀ	TH	Nonthaburi	13.861	100.515	254
+Saint-Louis	ਸੇਂਟ-ਲੁਈਸ	SN	Saint-Louis	16.018	-16.490	254
+Braşov	ਬ੍ਰਾਸੋਵ	RO	Brașov County	45.649	25.606	253
+Bharatpur	ਭਰਤਪੁਰ	IN	Rajasthan	27.217	77.490	253
+Bharatpur	ભરતપુર	IN	Rajasthan	27.217	77.490	253
+Porto	ਪੋਰਟੋ	PT	Porto	41.148	-8.611	253
+Kiel	ਕੀਲ	DE	Schleswig-Holstein	54.321	10.135	253
+El Fasher	ਅਲ ਫਾਸ਼ਰ	SD	Northern Darfur	13.628	25.349	253
+Los Teques	ਲੋਸ ਟੇਕਸ	VE	Miranda	10.350	-67.043	252
+Santiago del Estero	ਸੈਂਟੀਆਗੋ ਡੇਲ ਅੰਤੇਰੋ	AR	Santiago del Estero	-27.800	-64.263	252
+Sétif	ਸੇਤਿਫ	DZ	Sétif	36.191	5.414	252
+Begusarai	બેગુસુરાઈ	IN	Bihar	25.419	86.134	252
+Afyonkarahisar	ਅਫਿਆਨਕਾਰਾਹਿਸਾਰ	TR	Afyonkarahisar Province	38.757	30.543	252
+San Fernando	ਸੈਨ ਫਰਨਾਂਡੋ	PH	Central Luzon	15.034	120.684	251
+Menongue	ਮੇਨੋਂਗੁ	AO	Cubango	-14.659	17.691	251
+Jimma	જિમ્મા	ET	Oromiya	7.673	36.834	251
+Timişoara	ਤਿਮਿਸ਼ੋਆਰਾ	RO	Timiș County	45.754	21.226	251
+Santa Clara	ਸਾਂਤਾ ਕਲਾਰਾ	CU	Villa Clara Province	22.407	-79.966	251
+La Paz	ਲਾ ਪਾਜ਼	MX	Baja California Sur	24.142	-110.313	250
+Singa	ਸਿੰਗਾ	SD	Sennar	13.148	33.931	250
+Mzuzu	ਮਜ਼ੁਜ਼ੁ	MW	Northern Region	-11.466	34.021	250
+Paraná	ਪਰਾਨਾ	AR	Entre Rios	-31.733	-60.529	247
+San Miguel	ਸਾਨ ਮਿਗੁਏਲ	SV	San Miguel Department	13.483	-88.182	247
+Coro	ਕੋਰੋ	VE	Falcón	11.408	-69.678	247
+Gaborone	ਗਾਬੋਰੋਨੀ	BW	Gaborone	-24.655	25.909	246
+Al ‘Āshir min Ramaḑān	ટેન્થ ઓફ રમાદાન શહેર	EG	Sharqia	30.296	31.746	246
+Mau	મઊ	IN	Uttar Pradesh	25.942	83.561	246
+Puerto Montt	ਪੋਰਟੋ ਮੋਂਟ	CL	Los Lagos Region	-41.469	-72.942	246
+Syktyvkar	ਸਿਕਤਵਕਾਰ	RU	Komi	61.664	50.816	245
+Groningen	ਗ੍ਰੋਨਿਂਗਨ	NL	Groningen	53.219	6.567	245
+Bago	ਬਾਗੋ	MM	Bago Region	17.335	96.481	244
+Magdeburg	ਮੈਗਡੇਬਰਗ	DE	Saxony-Anhalt	52.131	11.632	244
+Trabzon	ਤਰਾਬਜ਼ੋਨ	TR	Trabzon	41.005	39.727	244
+Angarsk	ਅੰਗਾਰਸਕ	RU	Irkutsk Oblast	52.560	103.914	243
+Man	ਮਾਨ	CI	Montagnes	7.413	-7.554	242
+Arica	ਆਰੀਕਾ	CL	Arica y Parinacota Region	-18.476	-70.301	242
+Nalchik	ਨਾਲਚਿਕ	RU	Kabardino-Balkariya Republic	43.498	43.619	239
+Lille	ਲੀਲ	FR	Hauts-de-France	50.634	3.055	239
+Ngaoundéré	ਨਗਾਉਂਡੇਰੇ	CM	Adamaoua	7.328	13.585	238
+Balıkesir	ਬਾਲੀਕੇਸਿਰ	TR	Balıkesir	39.649	27.886	238
+Temuco	ਤੇਮੁਕੋ	CL	Araucania	-38.736	-72.597	238
+Pathein	ਪਾਥੇਇਨ	MM	Ayeyarwady	16.779	94.732	237
+Sylhet	ਸਿਲਹਟ	BD	Sylhet Division	24.899	91.872	237
+Garland	ગારલેન્ડ	US	Texas	32.913	-96.639	237
+Podgorica	ਪਾਡਗੋਰਿਤਸਾ	ME	Podgorica	42.441	19.263	237
+Irving	ઇરવિંગ	US	Texas	32.814	-96.949	237
+Centurion	ਸੰਚਰੀਆਨ	ZA	Gauteng	-25.859	28.186	237
+Boise	ਬੋਈਜ਼	US	Idaho	43.614	-116.203	236
+Rewa	રીવા	IN	Madhya Pradesh	24.533	81.292	236
+Yakutsk	ਯਾਕੁਤਸਕ	RU	Sakha	62.031	129.723	236
+Thành Phố Bà Rịa	ਥਾਨ ਫੋ ਬਾ ਰੀਆ	VN	Ho Chi Minh City (HCMC)	10.496	107.168	235
+Georgetown	ਜਾਰਜਟਾਊਨ	GY	Demerara-Mahaica	6.804	-58.155	235
+Kismayo	ਕਿਸਮਾਯੋ	SO	Lower Juba	-0.358	42.545	235
+Sivakasi	ਸਿਵਾਕਾਸੀ	IN	Tamil Nadu	9.450	77.798	235
+Kindu	ਕਿੰਡੂ	CD	Maniema	-2.944	25.922	235
+Karur	કરુર	IN	Tamil Nadu	10.958	78.081	234
+Craiova	ਕ੍ਰਾਇਓਵਾ	RO	Dolj	44.317	23.800	234
+Bo	ਬੋ	SL	Southern Province	7.965	-11.738	234
+Magugpo Poblacion	ટાગમ	PH	Davao Region	7.447	125.805	233
+Pemba	ਪੰਬਾ	MZ	Cabo Delgado Province	-12.974	40.518	233
+Fremont	ફ્રીમોન્ટ	US	California	37.548	-121.989	232
+Abadan	ਆਬਾਦਾਨ	IR	Khuzestan	30.339	48.304	231
+Neuquén	ਨਯੂਕੁਏਨ	AR	Neuquen	-38.951	-68.059	231
+Türkmenabat	ਤੁਰਕਮੇਨਾਬਾਤ	TM	Lebap	39.073	63.579	231
+José C. Paz	ਜੋਸੇ ਸੀ. ਪਾਜ਼	AR	Buenos Aires	-34.515	-58.768	230
+Marka	ਮਾਰਕਾ	SO	Lower Shabeelle	1.716	44.772	230
+Tripoli	ਟ੍ਰਿਪੋਲੀ	LB	North Lebanon	34.434	35.844	229
+Ordu	ਓਰਦੂ	TR	Ordu	40.978	37.890	229
+San Fernando de Apure	ਸੈਨ ਫਰਨਾਂਡੋ ਡੀ ਅਪੁਰੇ	VE	Apure	7.890	-67.472	229
+Vizianagaram	વિજયનગર	IN	Andhra Pradesh	18.117	83.411	229
+Phan Thiết	ਫਾਨ ਥਿਏਟ	VN	Lam Dong	10.929	108.102	229
+Netanya	નેતાન્યા	IL	Central District	32.333	34.859	228
+Nassau	ਨਸਾਊ	BS	New Providence	25.058	-77.343	228
+Baton Rouge	ਬਾਟਨ ਰੂਜ	US	Louisiana	30.443	-91.187	227
+Turkistan	ਤੁਰਕੇਸਤਾਨ	KZ	Turkistan	43.295	68.257	227
+Gusau	ਗੁਸਾਉ	NG	Zamfara State	12.170	6.664	227
+Richmond	ਰਿਚਮੰਡ	US	Virginia	37.554	-77.460	227
+Regina	ਰਿਜਾਇਨਾ	CA	Saskatchewan	50.450	-104.618	226
+Cà Mau	ਕਾ ਮਾਉ	VN	Ca Mau	9.177	105.152	226
+Mymensingh	ਮਿਮਨਸਿੰਘ	BD	Mymensingh Division	24.756	90.406	225
+Blagoveshchensk	ਬਲਾਗੋਵੇਸ਼ਚੇਨਸਕ	RU	Amur Oblast	50.276	127.526	225
+Košice	ਕੋਸ਼ਿਚੇ	SK	Košice Region	48.714	21.258	225
+Sucre	ਸੂਕਰੇ	BO	Chuquisaca Department	-19.033	-65.263	225
+Mutare	ਮੁਟਾਰੇ	ZW	Manicaland	-18.971	32.671	225
+Puerto Vallarta	પ્યુર્ટો વલાર્તા	MX	Jalisco	20.617	-105.230	224
+Paramaribo	ਪਾਰਾਮਾਰੀਬੋ	SR	Paramaribo District	5.866	-55.167	224
+Paramaribo	પારામારિબો	SR	Paramaribo District	5.866	-55.167	224
+Concepción	ਕੰਸੇਪਸ਼ਨ	CL	Biobio	-36.827	-73.050	224
+Ramadi	ਰਮਾਦੀ	IQ	Anbar	33.421	43.308	224
+Mainz	ਮੈਨਜ਼	DE	Rheinland-Pfalz	49.982	8.280	223
+Velikiy Novgorod	ਵੇਲਿਕੀ ਨੋਵਗੋਰੋਡ	RU	Novgorod Oblast	58.521	31.271	223
+Haeju	ਹਾਜੂ	KP	South Hwanghae	38.041	125.715	222
+Formosa	ਫਾਰਮੋਸਾ	AR	Formosa	-26.185	-58.173	222
+Kanchipuram	કાંચીપુરમ	IN	Tamil Nadu	12.835	79.700	222
+Sousse	ਸੂਸ	TN	Sousse Governorate	35.825	10.637	222
+Sóc Trăng	ਸੋਕ ਤ੍ਰਾਂਗ	VN	Can Tho City	9.600	105.972	221
+Mbarara	ਮਬਾਰਾਰਾ	UG	Western Region	-0.605	30.649	221
+Banja Luka	ਬਾਨਜਾ ਲੁਕਾ	BA	Srpska	44.779	17.206	221
+Campeche	ਕੈਂਪੇਚੇ	MX	Campeche	19.841	-90.517	220
+Chon Buri	ਚੋਨ ਬੁਰੀ	TH	Chon Buri	13.362	100.983	219
+Erfurt	ਐਰਫਰਟ	DE	Thuringia	50.977	11.035	219
+Eluru	એલુર	IN	Andhra Pradesh	16.713	81.104	218
+San Pedro de Macorís	ਸੈਨ ਪੇਡ੍ਰੋ ਦੇ ਮਾਕੋਰਿਸ	DO	San Pedro de Macorís	18.454	-69.309	218
+Galaţi	ਗਾਲਾਤੀ	RO	Galați County	45.437	28.050	218
+Gilgit	ਗਿਲਗਿਟ	PK	Gilgit-Baltistan	35.919	74.312	217
+Salt Lake City	ਸਾਲਟ ਲੇਕ ਸਿਟੀ	US	Utah	40.761	-111.891	216
+Tân An	ਤਾਨ ਆਨ	VN	Tay Ninh	10.536	106.414	215
+Ziguinchor	ਜ਼ਿਗਿਨਚੋਰ	SN	Ziguinchor	12.568	-16.273	215
+Linz	ਲਿਨਜ਼	AT	Upper Austria	48.306	14.286	214
+Des Moines	ਡੇਸ ਮੋਇਨੇਸ	US	Iowa	41.601	-93.609	214
+Gojra	ਗੋਜਰਾ	PK	Punjab	31.149	72.683	214
+Gojra	ગોજરા	PK	Punjab	31.149	72.683	214
+Târgu Mureş	ਤਾਰਗੁ ਮੁਰੇਸ	RO	Mureș County	46.542	24.557	213
+Rancagua	ਰਾਨਕਾਗੁਆ	CL	O'Higgins Region	-34.169	-70.741	213
+Bukit Mertajam	બુકીટ મર્ટાજમ	MY	Penang	5.363	100.467	212
+Lanús	ਲਾਨੁਸ	AR	Buenos Aires	-34.708	-58.391	212
+Cao Lãnh	ਕਾਓ ਲਾਂਹ	VN	Dong Thap	10.460	105.633	212
+Panabo	પેનાબો	PH	Davao Region	7.308	125.684	211
+Abha	ਅਬਾ	SA	'Asir Region	18.216	42.505	211
+Burgas	ਬੁਰਗਾਸ	BG	Burgas	42.507	27.469	211
+Pskov	ਪਸਕੋਵ	RU	Pskov Oblast	57.819	28.332	211
+Beni Mellal	ਬੇਨੀ ਮੇਲਾਲ	MA	Beni Mellal-Khenifra	32.337	-6.350	210
+Sidi Bel Abbes	ਸਿਦੀ ਬੇਲ ਅੱਬਾਸ	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Kostanay	ਕੋਸਤਨਾਏ	KZ	Kostanay	53.214	63.625	210
+Richmond	ਰਿਚਮੰਡ	CA	British Columbia	49.170	-123.137	210
+Kanggye	ਕਾਂਗਏ	KP	Chagang	40.969	126.585	210
+Anand	ਆਣੰਦ	IN	Gujarat	22.553	72.955	209
+Anand	આણંદ	IN	Gujarat	22.553	72.955	209
+Oruro	ਓਰੁਰੋ	BO	Oruro	-17.972	-67.093	209
+La Romana	ਲਾ ਰੋਮਾਨਾ	DO	La Romana	18.423	-68.966	208
+Ongole	ઓંગોલે	IN	Andhra Pradesh	15.504	80.045	208
+Phan Rang-Tháp Chàm	ਫਾਨ ਰਾਂਗ-ਥਾਪ ਚਾਮ	VN	Khanh Hoa	11.564	108.989	208
+Oxnard	ઓક્સ્નાર્ડ	US	California	34.197	-119.177	207
+Pagadian	ਪਾਗਾਡੀਆਨ	PH	Zamboanga Peninsula	7.826	123.437	206
+San Felipe	ਸੈਨ ਫੇਲਿਪੇ	VE	Yaracuy	10.340	-68.743	206
+Sumbe	ਸੁੰਬੇ	AO	Kwanza Sul	-11.206	13.844	206
+Ségou	ਸੇਗੂ	ML	Ségou	13.440	-6.259	206
+Latacunga	ਲਾਤਾਕੁਂਗਾ	EC	Cotopaxi	-0.934	-78.615	206
+Biskra	ਬਿਸਕਰਾ	DZ	Biskra	34.850	5.728	205
+Moreno Valley	મોરેનો વેલી	US	California	33.938	-117.231	204
+Las Tunas	ਲਾਸ ਟੁਨਾਸ	CU	Las Tunas Province	20.961	-76.952	204
+Bayamón	ਬਾਯਾਮੋਨ	PR	Bayamón	18.399	-66.156	203
+Fianarantsoa	ਫਿਆਨਾਰਾਂਤਸੋਆ	MG	Upper Matsiatra	-21.453	47.086	203
+Bandundu Province	ਬਾਂਦੁਂਦੁ ਸੂਬਾ	CD	Kwilu	-3.317	17.381	203
+Cabo San Lucas	કેબો સેન લુકાસ	MX	Baja California Sur	22.891	-109.912	203
+Little Rock	ਲਿਟਲ ਰਾਕ	US	Arkansas	34.746	-92.290	203
+Barishal	ਬਰੀਸ਼ਾਲ	BD	Barisal Division	22.705	90.370	202
+Al Khums	ਅਲ ਖੁਮਸ	LY	Al Marqab	32.649	14.262	202
+Koronadal	ਕੋਰੋਨਾਡਲ	PH	Soccsksargen	6.503	124.847	202
+Geneva	ਜਨੇਵਾ	CH	Geneva	46.202	6.146	202
+Tallahassee	ਤਲਾਹਾਸੀ	US	Florida	30.438	-84.281	202
+Cajamarca	ਕਾਜਾਮਾਰਕਾ	PE	Cajamarca Department	-7.164	-78.500	201
+Daşoguz	ਦਾਸੋਗੁਜ਼	TM	Dasoguz	41.836	59.967	201
+Petropavl	ਪੇਟਰੋਪਾਵਲ	KZ	North Kazakhstan	54.873	69.151	201
+Khandwa	ખંડવા	IN	Madhya Pradesh	21.824	76.351	201
+Morena	મુરૈના	IN	Madhya Pradesh	26.499	77.995	200
+Nicosia	ਨਿਕੋਸੀਆ	CY	Nicosia	35.173	33.354	200
+Kamina	ਕਾਮਿਨਾ	CD	Haut-Lomami	-8.735	24.998	200
+Lạng Sơn	ਲਾਂਗ ਸੋਨ	VN	Lạng Sơn Province	21.853	106.761	200
+Az Zāwīyah	ਅਜ਼ ਜ਼ਾਵਿਆ	LY	Az Zawiyah	32.757	12.728	200
+Iquique	ਇਕਿਕਾ	CL	Tarapacá	-20.213	-70.150	200
+Yuzhno-Sakhalinsk	ਯੁਜ਼ਨੋ-ਸਖਾਲਿਨਸਕ	RU	Sakhalin Oblast	46.954	142.736	199
+Bulandshahr	ਬੁਲੰਦਸ਼ਹਿਰ	IN	Uttar Pradesh	28.404	77.858	199
+Bulandshahr	બુલંદશહર	IN	Uttar Pradesh	28.404	77.858	199
+Rzeszów	ਰਜੇਸ਼ੋ	PL	Subcarpathia	50.041	21.999	198
+Bhind	ભિંડ	IN	Madhya Pradesh	26.567	78.787	198
+Talca	ਤਾਲਕਾ	CL	Maule Region	-35.423	-71.650	197
+Gemena	ਗੇਮੇਨਾ	CD	Sud-Ubangi	3.257	19.772	197
+Huánuco	Uanuko	PE	Huánuco Department	-9.929	-76.240	197
+Huánuco	ਹੁਆਨੂਕੋ	PE	Huánuco Department	-9.929	-76.240	197
+İzmit	ਇਜ਼ਮਿਤ	TR	Kocaeli	40.765	29.929	197
+Khirdalan	ਖਿਰਦਾਲਾਨ	AZ	Abşeron	40.448	49.755	196
+Moundou	ਮੁਂਡੂ	TD	Logone Occidental	8.574	16.077	196
+Durrës	ਡੁਰੇਸ	AL	Durrës County	41.324	19.455	196
+La Plata	ਲਾ ਪਲਾਤਾ	AR	Buenos Aires	-34.921	-57.954	195
+Janakpur	ਜਨਕਪੁਰ	NP	Madhesh	26.729	85.926	195
+Montgomery	ਮੰਟਗੌਮਰੀ	US	Alabama	32.367	-86.300	195
+Butwāl	ਬੁਟਵਾਲ	NP	Lumbini Province	27.691	83.453	195
+Kayes	ਕਾਏਸ	ML	Kayes	14.448	-11.444	195
+Tébessa	ਤੇਬੇਸਾ	DZ	Tébessa	35.404	8.124	194
+Düzce	ਡੂਜ਼ਸੇ	TR	Düzce	40.839	31.164	194
+Braga	ਬ੍ਰਾਗਾ	PT	Braga	41.551	-8.423	193
+Bago City	બૉગો	PH	Western Visayas	10.533	122.833	193
+Hyesan	ਹਿਸਾਨ	KP	Yanggang-do	41.402	128.178	193
+Bayamo	ਬਯਾਮੋ	CU	Granma Province	20.374	-76.643	193
+Kielce	ਕਿਏਲਸੇ	PL	Świętokrzyskie	50.870	20.628	192
+Hamilton	ਹੈਮਿਲਟਨ	NZ	Waikato Region	-37.783	175.283	192
+Khujand	ਖੁਜੰਦ	TJ	Sughd	40.283	69.622	191
+Peoria	પેઓરિઆ	US	Arizona	33.581	-112.237	191
+Ashaiman	અશિઅમન	GH	Greater Accra	5.700	-0.035	191
+Providence	ਪ੍ਰੋਵਿਡੈਂਸ	US	Rhode Island	41.824	-71.413	191
+Jhelum	ਜੇਹਲਮ	PK	Punjab	32.934	73.731	190
+Sambalpur	સંબલપુર	IN	Odisha	21.465	83.976	189
+Riohacha	ਰੀਓਹਾਚਾ	CO	La Guajira Department	11.544	-72.907	188
+Pilsen	ਪਿਲਸੇਨ	CZ	Plzeň Region	49.747	13.378	188
+Chilpancingo	ਚਿਲਪਾਂਸਿਙ੍ਗੋ	MX	Guerrero	17.552	-99.501	187
+Pinar del Río	ਪਿਨਾਰ ਡੇਲ ਰਿਓ	CU	Pinar del Río	22.416	-83.697	187
+Kırıkkale	ਕਿਰਿਕਾਲੇ	TR	Kırıkkale	39.845	33.506	187
+Cienfuegos	ਸਿਏਨਫਿਏਗੋਸ	CU	Cienfuegos Province	22.147	-80.448	187
+El Oued	ਅਲ ਵਾਡੀ	DZ	El Oued	33.356	6.863	187
+Raebareli	ਰਾਏਬਰੇਲੀ	IN	Uttar Pradesh	26.231	81.233	186
+Raebareli	રાયબરેલી	IN	Uttar Pradesh	26.231	81.233	186
+Mopti	ਮੋਪਟੀ	ML	Mopti	14.484	-4.183	186
+Haridwar	ਹਰਿਦੁਆਰ	IN	Uttarakhand	29.948	78.160	186
+Haridwar	હરદ્વાર	IN	Uttarakhand	29.948	78.160	186
+Ad-Damazin	ਅਦ-ਦਮਾਜਿਨ	SD	Blue Nile	11.789	34.359	186
+Potsdam	ਪੋਟਸਡਾਮ	DE	Brandenburg	52.399	13.066	185
+Bolu	ਬੋਲੁ	TR	Bolu	40.736	31.606	185
+Abakan	ਅਬਾਕਾਨ	RU	Khakasiya Republic	53.715	91.426	184
+Breda	બ્રેડા	NL	North Brabant	51.587	4.776	184
+Oradea	ਓਰਾਡੀਆ	RO	Bihor County	47.046	21.918	183
+Saarbrücken	ਸਾਰਬਰੂਕਨ	DE	Saarland	49.233	7.010	183
+Skikda	ਸਕਿਕਦਾ	DZ	Skikda	36.876	6.909	183
+Tirmiz	ਤਰਮੇਜ਼	UZ	Surxondaryo Region	37.224	67.278	183
+Monywa	ਮੋਨਿਆ	MM	Sagaing Region	22.109	95.136	182
+Petropavlovsk-Kamchatsky	ਪੇਤਰੋਪਾਵਲੋਵਸਕ-ਕਾਮਚਾਤਸਕੀ	RU	Kamchatka	53.064	158.628	181
+Guna	ગુના	IN	Madhya Pradesh	24.647	77.311	181
+Sacaba	સકાબા	BO	Cochabamba	-17.398	-66.038	181
+Chandannagar	ચન્દનનગર	IN	West Bengal	22.862	88.368	181
+Ploieşti	ਪਲੋਇਸ਼ਤੀ	RO	Prahova	44.950	26.017	181
+Berazategui	બેરાજાટેગ્યુઇ	AR	Buenos Aires	-34.765	-58.213	181
+Edirne	ਏਦਿਰਨੇ	TR	Edirne	41.677	26.556	180
+Shivpuri	શિવપુરી	IN	Madhya Pradesh	25.424	77.662	180
+Kasama	ਕਸਾਮਾ	ZM	Northern Province	-10.213	31.181	180
+Jizzax	ਜਿਜ਼ਾਖ	UZ	Jizzakh Region	40.134	67.830	179
+Tiaret	ਤਿਆਰੇਟ	DZ	Tiaret	35.371	1.317	179
+La Rioja	ਲਾ ਰੀਓਜਾ	AR	La Rioja	-29.413	-66.856	179
+Silchar	સિલચર	IN	Assam	24.827	92.798	179
+Toliara	ਤੋਲਿਆਰਾ	MG	Atsimo-Andrefana	-23.350	43.667	179
+Chlef	ਚਲੇਫ	DZ	Chlef	36.165	1.335	179
+Sittwe	ਸਿੱਤਵੇ	MM	Rakhine	20.146	92.898	178
+Dundo	ਡੁੰਡੋ	AO	Luanda Norte	-7.366	20.816	178
+Basel	ਬਾਸਲ	CH	Basel-City	47.558	7.573	178
+Gulu	ਗੁਲੂ	UG	Northern Region	2.775	32.299	177
+Uppsala	ਅਪ੍ਸਾਲਾ	SE	Uppsala	59.859	17.639	177
+Santa Ana	ਸਾਂਤਾ ਅਨਾ	SV	Santa Ana Department	13.988	-89.557	177
+Béjaïa	ਬੇਜਾਇਆ	DZ	Béjaïa	36.756	5.084	176
+Salem	ਸੇਲਮ	US	Oregon	44.943	-123.035	176
+Karaman	ਕਾਰਮਾਨ	TR	Karaman	37.181	33.215	175
+Pathānkot	ਪਠਾਨਕੋਟ	IN	Punjab	32.275	75.653	174
+Pathānkot	પઠાણકોટ	IN	Punjab	32.275	75.653	174
+Cuddalore	કડલૂર	IN	Tamil Nadu	11.756	79.767	174
+Tlemcen	ਤ੍ਲੇਮਸੇਨ	DZ	Tlemcen	34.878	-1.315	174
+Shimla	ਸ਼ਿਮਲਾ	IN	Himachal Pradesh	31.104	77.167	174
+Shimla	શિમલા	IN	Himachal Pradesh	31.104	77.167	174
+Myeik	માયેક	MM	Tanintharyi Region	12.440	98.600	173
+Tunja	ਤੁਂਜਾ	CO	Boyacá	5.545	-73.358	173
+Quillacollo	ક્વિલાકોલો	BO	Cochabamba	-17.392	-66.278	172
+Isparta	ਇਸਪਾਰਤਾ	TR	Isparta	37.764	30.552	172
+Klaipėda	ਕਲੈਪਿਡਾ	LT	Klaipėda County	55.707	21.139	172
+Prizren	ਪ੍ਰਿਜ਼ਰੇਨ	XK	Prizren	42.214	20.740	171
+Mansa	ਮਾਂਸਾ	ZM	Luapula Province	-11.200	28.894	171
+Bahadurgarh	બહાદુરગઢ	IN	Haryana	28.693	76.936	171
+Carolina	ਕੈਰੋਲੀਨਾ	PR	Carolina	18.381	-65.957	170
+San Luis	ਸੈਨ ਲੁਈਸ	AR	San Luis	-33.291	-66.325	170
+Ouargla	Uargla	DZ	Ouargla	31.949	5.325	170
+Ouargla	ualeugeulla	DZ	Ouargla	31.949	5.325	170
+Ouargla	ਵਾਰਗਲਾ	DZ	Ouargla	31.949	5.325	170
+Olsztyn	ਓਲਜ਼ਟਨ	PL	Warmia-Masuria	53.784	20.493	170
+Jaunpur	જૌનપુર	IN	Uttar Pradesh	25.754	82.687	170
+Jaffna	ਜਾਫਨਾ	LK	Northern Province	9.668	80.007	169
+Chetumal	ਚੇਟੁਮਲ	MX	Quintana Roo	18.520	-88.304	169
+Yopal	ਯੋਪਾਲ	CO	Casanare Department	5.336	-72.394	168
+Ituzaingó	ਇਟੁਜ਼ੈਂਗੋ	AR	Corrientes	-27.585	-56.687	168
+Florencia	ਫ਼ਲੋਰੇਨਸ਼ੀਆ	CO	Caquetá	1.615	-75.604	168
+Hasilpur	હાસિલપુર તહેસીલ	PK	Punjab	29.692	72.546	168
+Đồng Xoài	ਗਜੌਂਗ ਖੁਆਈ	VN	Dong Nai	11.535	106.883	168
+Jamālpur	ਜਮਾਲਪੁਰ	BD	Mymensingh Division	24.920	89.948	168
+Awka	ਅਵਕਾ	NG	Anambra	6.213	7.072	168
+Tuguegarao	ਤੁਗੁਏਗਰਾਓ	PH	Cagayan Valley	17.616	121.723	167
+Mary	ਮੈਰੀ	TM	Mary	37.594	61.830	167
+Linköping	ਲਿੰਕੋਪਿੰਗ	SE	Östergötland	58.411	15.622	167
+Kamalia	ਕਮਾਲੀਆ	PK	Punjab	30.727	72.646	167
+Tonk	ટોંક	IN	Rajasthan	26.166	75.788	165
+Béchar	ਬੇਚਾਰ	DZ	Béchar	31.617	-2.217	165
+Tam Kỳ	ਤਾਮ ਕੀ	VN	Da Nang City	15.574	108.474	165
+Udupi	ਉਡੁਪੀ	IN	Karnataka	13.335	74.746	165
+Udupi	ઉડ્ડપી	IN	Karnataka	13.335	74.746	165
+Zenica	ਜ਼ੇਨਿਕਾ	BA	Federation of B&H	44.202	17.904	164
+Ðông Hà	ਡੌਂਗ ਹਾ	VN	Quang Tri	16.816	107.100	164
+Corona	કોરોના	US	California	33.875	-117.566	164
+Ḩawallī	ਹਾਵਲੀ	KW	Hawalli	29.333	48.029	164
+Vapi	વાપી	IN	Gujarat	20.372	72.905	164
+Sidon	ਸਿਡਨ	LB	South Governorate	33.558	35.371	164
+Moga	ਮੋਗਾ	IN	Punjab	30.814	75.169	163
+Moga	મોગા	IN	Punjab	30.814	75.169	163
+Şalālah	ਸਲਾਲਾਹ	OM	Dhofar	17.015	54.092	163
+Aydın	ਐਦਿਨ	TR	Aydın	37.845	27.840	163
+Al-Junaynah	ਅਲ-ਜੁਨੈਨਾ	SD	Western Darfur	13.453	22.447	163
+Mostaganem	ਮੋਸਤਾਗਨੇਮ	DZ	Mostaganem	35.931	0.089	163
+Haarlem	ਹਾਰਲੇਮ	NL	North Holland	52.381	4.637	163
+Arnhem	ਆਰਨਹੇਮ	NL	Gelderland	51.980	5.911	162
+Oxford	ਆਕਸਫ਼ੋਰਡ	GB	England	51.752	-1.256	162
+Kunduz	ਕੁੰਦੂਜ਼	AF	Kunduz	36.729	68.857	162
+N'dalatando	ਐਨ'ਦਲਾਤਾਂਦੋ	AO	Cuanza Norte	-9.298	14.912	162
+Budaun	બદૌન	IN	Uttar Pradesh	28.038	79.127	162
+San Juan de los Morros	ਸੈਨ ਜੁਆਨ ਡੀ ਲੋਸ ਮੋਰੋਸ	VE	Guárico	9.912	-67.354	161
+'s-Hertogenbosch	ਹਰਟੋਜਨਬੋਸ	NL	North Brabant	51.699	5.304	161
+Malakal	ਮਲਾਕਲ	SS	Upper Nile	9.533	31.660	161
+Trà Vinh	ਤਾਨ ਫੋ ਤ੍ਰਾ ਵਿਨ	VN	Vinh Long	9.947	106.342	160
+Koudougou	ਕੁਡੁਗੁ	BF	Centre-Ouest	12.252	-2.367	160
+Taunggyi	ਟਾਉਂਗੀ	MM	Shan State	20.789	97.038	160
+Dhamār	ਧਮਾਰ	YE	Dhamār	14.543	44.405	160
+Tahoua	ਤਾਹੋਆ	NE	Tahoua Region	14.889	5.269	159
+Tarija	ਤਾਰਿਜਾ	BO	Tarija Department	-21.535	-64.730	159
+Catamarca	ਕਟਾਮਾਰਕਾ	AR	Catamarca	-28.470	-65.785	159
+Bordj Bou Arreridj	ਬੋਰਜ ਬੂ ਅਰੇਰਿਜ	DZ	Bordj Bou Arréridj	36.074	4.761	159
+George Town	ਜਾਰਜ ਟਾਊਨ	MY	Penang	5.411	100.335	158
+Hayward	હેવર્ડ	US	California	37.669	-122.081	158
+Gweru	ਗਵੇਰੂ	ZW	Midlands Province	-19.450	29.817	158
+Salzburg	ਸਾਲਜ਼ਬਰਗ	AT	Salzburg	47.799	13.044	158
+Salzburg	સાલ્ઝબર્ગ	AT	Salzburg	47.799	13.044	158
+Diourbel	ਡਿਓਰਬੇਲ	SN	Diourbel Region	14.648	-16.244	158
+Río Cuarto	ਰਿਓ ਕੁਆਰਟੋ	AR	Cordoba	-33.130	-64.353	157
+Harar	ਹਾਰਰ	ET	Harari	9.314	42.118	157
+Tiraspol	ਤਿਰਾਸਪੋਲ	MD	Transnistria	46.843	29.628	157
+Saharsa	સહરસા	IN	Bihar	25.875	86.596	157
+Lampang	ਲਮਪਾਂਗ	TH	Lampang	18.292	99.493	156
+Örebro	ਓਰੇਬ੍ਰੋ	SE	Örebro	59.274	15.207	156
+Malabo	ਮਲਾਬੋ	GQ	Bioko Norte	3.756	8.782	156
+Vidisha	વિદિશા	IN	Madhya Pradesh	23.526	77.811	156
+Tuy Hòa	ਤੁਏ ਹੋਆ	VN	Dak Lak	13.095	109.321	156
+Tema	તેમા	GH	Greater Accra	5.670	-0.017	156
+Port Louis	ਪੋਰਟ ਲੂਈ	MU	Port Louis	-20.162	57.499	155
+Hassan	હસન	IN	Karnataka	13.007	76.096	155
+Birendranagar	ਬਿਰੇਂਦ੍ਰਨਗਰ	NP	Karnali Pradesh	28.597	81.617	155
+Kishangarh	ਕਿਲ੍ਹਾ ਹਰਿਕ੍ਰਿਸ਼ਨਗੜ੍ਹ	IN	Rajasthan	26.590	74.854	155
+Brăila	ਬ੍ਰਾਈਲਾ	RO	Brăila County	45.272	27.974	155
+Bumba	બુંબા	CD	Mongala	2.188	22.468	155
+Rudrapur	રુદ્રપુર	IN	Uttarakhand	28.980	79.400	155
+La Serena	ਲਾ ਸੇਰੇਨਾ	CL	Coquimbo Region	-29.906	-71.250	155
+Xai-Xai	ਸਾਈ-ਸਾਈ	MZ	Gaza Province	-25.052	33.644	154
+San Cristóbal	ਸੈਨ ਕਰਿਸਤੋਬਾਲ	DO	San Cristóbal	18.417	-70.107	154
+Limassol	ਲਿਮਾਸੋਲ	CY	Limassol	34.684	33.038	154
+Jackson	ਜੈਕਸਨ	US	Mississippi	32.299	-90.185	154
+Souk Ahras	ਸੌਕ ਅਹਰਾਸ	DZ	Souk Ahras	36.286	7.951	153
+Andong	ਅੰਡੋਂਗ	KR	Gyeongsangbuk-do	36.568	128.730	153
+Pomona	પમૉના	US	California	34.055	-117.752	153
+Cairns	કેઇર્ન્સ	AU	Queensland	-16.924	145.766	153
+Porbandar	પોરબંદર	IN	Gujarat	21.642	69.609	153
+Wazirabad	ਵਜ਼ੀਰਾਬਾਦ	PK	Punjab	32.443	74.120	153
+Stavanger	ਸਟਾਵੇਂਜਰ	NO	Rogaland	58.970	5.733	152
+Escondido	એસ્કોન્ડીડો	US	California	33.119	-117.086	151
+Erzincan	ਏਰਜਿੰਕਾਨ	TR	Erzincan	39.739	39.490	151
+Kırşehir	ਕਿਰਸੇਹਰ	TR	Kırşehir	39.146	34.164	151
+Kokshetau	ਕੋਕਸ਼ੇਟਾਉ	KZ	Aqmola	53.284	69.394	151
+Anantnag	ਅਨੰਤਨਾਗ	IN	Jammu and Kashmir	33.731	75.154	151
+Anantnag	અનંતનાગ	IN	Jammu and Kashmir	33.731	75.154	151
+Chillán	ਚਿਲਾਨ	CL	Ñuble	-36.607	-72.103	150
+Jaranwala	ਜੜ੍ਹਾਂਵਾਲਾ	PK	Punjab	31.333	73.419	150
+Jaranwala	જારનવાલા	PK	Punjab	31.333	73.419	150
+Raigarh	રાયગઢ	IN	Chhattisgarh	21.898	83.397	150
+Dili	ਦੀਲੀ	TL	Dili Municipality	-8.559	125.574	150
+Dili	દિલી	TL	Dili Municipality	-8.559	125.574	150
+Playa del Carmen	પ્લાયા ​​ડેલ કાર્મેન	MX	Quintana Roo	20.627	-87.080	150
+Agadez	ਅਗਾਦੇਜ਼	NE	Agadez	16.973	7.991	150
+Sabha	ਸਾਭਾ	LY	Sabha District	27.038	14.428	149
+Tambacounda	ਤਾਮ੍ਬਾਕੁੰਡਾ	SN	Tambacounda	13.771	-13.667	149
+Bhuj	ભુજ	IN	Gujarat	23.254	69.669	149
+Arar	ਅਰਾਰ	SA	Northern Borders Region	30.975	41.038	149
+Ciudad Delicias	ડેલિસિસ	MX	Chihuahua	28.190	-105.470	148
+Mbanza Kongo	ਮਬਾਂਜ਼ਾ ਕਾਂਗੋ	AO	Zaire	-6.267	14.238	148
+Aktau	ਅਕਤਾਉ	KZ	Mangystau	43.661	51.174	147
+Manama	ਮਨਾਮਾ	BH	Manama	26.228	50.586	147
+Colima	ਕੋਲਿਮਾ	MX	Colima	19.245	-103.713	147
+Debre Birhan	ડેબ્રે બેરહાન	ET	Amhara	9.680	39.533	147
+Matanzas	ਮਾਤਾਂਜਾਸ	CU	Matanzas Province	23.044	-81.583	147
+Beed	બીડ	IN	Maharashtra	18.989	75.756	147
+Nouadhibou	ਨੁਆਧਿਬੂ	MR	Dakhlet Nouadhibou	20.942	-17.038	146
+Puerto Plata	ਪੁਏਰਤੋ ਪਲਾਤਾ	DO	Puerto Plata	19.793	-70.688	146
+Dibrugarh	દિબ્રુગઢ	IN	Assam	27.480	94.908	145
+Médéa	ਮੇਡੀਆ	DZ	Medea	36.264	2.754	145
+Abohar	ਅਬੋਹਰ	IN	Punjab	30.145	74.196	145
+Concordia	ਕੋਨਕੋਰਡੀਆ	AR	Entre Rios	-31.392	-58.017	145
+Urganch	ਉਰਗੇਂਚ	UZ	Xorazm Region	41.552	60.631	145
+Kaithal	ਕੈਥਲ	IN	Haryana	29.802	76.400	145
+Kaithal	કેથલ	IN	Haryana	29.802	76.400	145
+León	ਲੇਓਨ	NI	León Department	12.435	-86.879	145
+Balasore	બાલેશ્વર	IN	Odisha	21.493	86.933	144
+Navoiy	ਨਵੋਈ	UZ	Navoiy Region	40.084	65.379	144
+Godhra	ગોધરા	IN	Gujarat	22.775	73.615	144
+Çanakkale	ਚਾਨਕਲੇ	TR	Canakkale	40.156	26.413	144
+Torrance	ટોરેન્સ	US	California	33.836	-118.341	144
+Touggourt	ਤੌਗ੍ਗੌਰਤ	DZ	Touggourt	33.111	6.070	143
+Shillong	ਸ਼ਿਲਾਂਗ	IN	Meghalaya	25.569	91.883	143
+Shillong	શિલોંગ	IN	Meghalaya	25.569	91.883	143
+Aalborg	ਅਾਲਬਰਗ	DK	North Denmark	57.048	9.919	143
+Ghardaïa	ਘਾਰਦਾਇਆ	DZ	Ghardaia	32.491	3.673	143
+Shahrisabz	ਸ਼ਾਹਰੀਸਬਜ਼	UZ	Qashqadaryo	39.058	66.834	143
+Saïda	ਸਾਇਦਾ	DZ	Saida	34.830	0.152	142
+Tuzla	ਤੁਜ਼ਲਾ	BA	Federation of B&H	44.538	18.667	142
+Columbia	ਕੋਲੰਬੀਆ	US	South Carolina	34.001	-81.035	142
+Columbia	કોલંબિયા	US	South Carolina	34.001	-81.035	142
+Chhatarpur	છત્રપુર	IN	Madhya Pradesh	24.918	79.589	142
+Kimberley	ਕਿੰਬਰਲੀ	ZA	Northern Cape	-28.732	24.762	142
+Ciego de Ávila	ਸਿਏਗੋ ਡੇ ਅਵੀਲਾ	CU	Ciego de Ávila Province	21.842	-78.760	142
+Maykop	ਮਾਈਕੋਪ	RU	Adygeya Republic	44.608	40.102	142
+Myingyan	માઇન્ગ્યાન	MM	Mandalay Region	21.460	95.388	142
+Mandsaur	મંદસૌર	IN	Madhya Pradesh	24.072	75.070	142
+Bondoukou	ਬੋਂਡੌਕੁ	CI	Zanzan District	8.040	-2.800	142
+Tobruk	ਟੋਬਰੁਕ	LY	Al Butnan	32.090	23.954	141
+Piteşti	ਪਿਤੇਸ਼ਤੀ	RO	Arges	44.850	24.867	141
+Potosí	ਪੋਟੋਸੀ	BO	Potosí Department	-19.584	-65.753	141
+Ghazni	ਘਜ਼ਨੀ	AF	Ghazni	33.554	68.421	141
+Comodoro Rivadavia	ਕੋਮੋਡੋਰੋ ਰਿਵਾਡਾਵੀਆ	AR	Chubut	-45.863	-67.494	141
+Coimbra	ਕੋਇਮਬਰਾ	PT	Coimbra	40.207	-8.420	141
+Buea	ਬੁਆ	CM	South-West	4.153	9.242	141
+Ayacucho	ਅਯਾਕੂਚੋ	PE	Ayacucho	-13.164	-74.223	140
+Abéché	ਅਬੇਸ਼ੇ	TD	Ouadaï	13.829	20.832	140
+Darwin	ਡਾਰਵਿਨ	AU	Northern Territory	-12.461	130.842	140
+Damoh	દામોહ	IN	Madhya Pradesh	23.833	79.442	140
+Haldwani	ਹਲਦਵਾਨੀ	IN	Uttarakhand	29.223	79.529	139
+Haldwani	હલ્દવાની	IN	Uttarakhand	29.223	79.529	139
+Siem Reap	ਸਿਅਮ ਰਿਆਪ	KH	Siem Reap	13.362	103.861	139
+Lausanne	ਲਾਊਸੈਨ	CH	Vaud	46.516	6.633	139
+Kairouan	ਕੈਰੂਆਨ	TN	Kairouan	35.678	10.096	139
+Sarh	ਸਾਰ	TD	Moyen-Chari	9.146	18.383	139
+Bizerte	ਬਿਜਰਟਾ	TN	Bizerte Governorate	37.274	9.874	138
+Bertoua	ਬਰਤੁਆ	CM	East	4.577	13.685	138
+Srikakulam	શ્રીકાકુલમ	IN	Andhra Pradesh	18.299	83.898	138
+Vĩnh Long	ਵਿਨ ਲਾਂਗ	VN	Vinh Long	10.254	105.972	138
+Praia	ਪ੍ਰਾਈਆ	CV	Praia	14.932	-23.513	138
+Ponce	ਪੋਨਸੇ	PR	Ponce	18.010	-66.624	137
+Mandya	માંડ્યા	IN	Karnataka	12.522	76.897	137
+Bhisho	ਭੀਸ਼ੋ	ZA	Eastern Cape	-32.847	27.442	137
+Antsiranana	ਅੰਤਸਿਰਾਨਾਨਾ	MG	Diana	-12.317	49.292	137
+Dawei	ਦਾਵੇ	MM	Tanintharyi Region	14.082	98.192	137
+Phủ Lý	ਫੂ ਲੀ	VN	Ninh Binh	20.545	105.912	137
+Rabak	ਰਾਬਾਕ	SD	White Nile	13.181	32.740	135
+Tây Ninh	ਤੇ ਨਿਨ	VN	Tay Ninh	11.310	106.098	135
+Hinthada	હિન્થાડા	MM	Ayeyarwady	17.649	95.457	135
+Laghouat	ਲਾਘੋਆਤ	DZ	Laghouat	33.800	2.865	134
+Sibiu	ਸਿਬਿਉ	RO	Sibiu County	45.800	24.150	134
+San Nicolás de los Arroyos	ਸੈਨ ਨਿਕੋਲਾਸ ਡੀ ਲੋਸ ਅਰੋਯੋਸ	AR	Buenos Aires	-33.334	-60.211	134
+Abakaliki	ਅਬਾਕਲਿਕੀ	NG	Ebonyi State	6.325	8.114	134
+Warren	Uarren	US	Michigan	42.490	-83.013	134
+Warren	વૉરેન	US	Michigan	42.490	-83.013	134
+Milagro	મિલાગ્રો	EC	Guayas	-2.134	-79.593	134
+Valdivia	ਵਾਲਡੀਵੀਆ	CL	Los Ríos Region	-39.814	-73.246	133
+Gao	ਗਾਓ	ML	Gao	16.272	-0.045	133
+M'Sila	ਐੱਮ'ਸਿਲਾ	DZ	M'Sila	35.709	4.537	133
+Dunedin	ਡਨੇਡਿਨ	NZ	Otago	-45.874	170.504	133
+Palakkad	પલક્કડ	IN	Kerala	10.773	76.654	133
+Innsbruck	ਇਨਸਬ੍ਰੁਕ	AT	Tyrol	47.263	11.395	132
+Bettiah	બેટ્ટીઆ	IN	Bihar	26.802	84.503	132
+Kombolcha	કોમ્બોલ્ચા	ET	Amhara	11.082	39.743	132
+Surat Thani	ਸੁਰਤ ਥਾਨੀ	TH	Surat Thani	9.140	99.333	132
+Isidro Casanova	ઇસિડ્રો કાસાનોવા	AR	Buenos Aires	-34.700	-58.587	132
+Palwal	ਪਲਵਲ ਜ਼ਿਲਾ	IN	Haryana	28.145	77.325	132
+Palwal	પલવાલ	IN	Haryana	28.145	77.325	132
+Ajdabiya	ਅਜਦਾਬੀਆ	LY	Al Wahat	30.755	20.226	132
+Jijel	ਜਿਜੇਲ	DZ	Jijel	36.821	5.764	132
+Etah	એટા	IN	Uttar Pradesh	27.559	78.657	131
+Lashio	લાશિયો	MM	Shan State	22.936	97.750	131
+Abengourou	ਅਬੇਂਗੁਰੋ	CI	Comoé District	6.730	-3.496	131
+Lào Cai	ਲਾਓ ਕਾਈ	VN	Lao Cai	22.486	103.971	131
+Udon Thani	ਉਡੋਨ ਥਾਨੀ	TH	Udon Thani	17.416	102.786	131
+New Haven	ન્યૂ હેવન	US	Connecticut	41.308	-72.928	130
+Colchester	કોલચેસ્ટર	GB	England	51.889	0.904	130
+Umeå	ਊਮਿਓ	SE	Västerbotten	63.828	20.260	130
+Masaya	ਮਸਾਯਾ	NI	Masaya Department	11.973	-86.096	130
+Nankana Sahib	ਨਨਕਾਣਾ ਸਾਹਿਬ	PK	Punjab	31.450	73.707	130
+Nankana Sahib	નનકાના સાહિબ	PK	Punjab	31.450	73.707	130
+Zwolle	ਜ਼ਵੋਲ	NL	Overijssel	52.513	6.094	130
+Baidoa	ਬੈਦੋਆ	SO	Bay	3.114	43.650	130
+Tokat	ਤੋਕਾਤ	TR	Tokat Province	40.314	36.554	130
+Al Bayḑā’	ਅਲ ਬਯਦਾ	LY	Al Jabal al Akhdar	32.763	21.755	129
+Copiapó	ਕੋਪਿਆਪੋ	CL	Atacama	-27.367	-70.332	129
+Quibdó	ਕੁਇਬਦੋ	CO	Chocó	5.692	-76.658	129
+Guelmim	ਗੁਏਲਮਿਮ	MA	Guelmim-Oued Noun	28.987	-10.057	129
+Carnot	ਕਾਰਨੋ	CF	Mambéré	4.943	15.877	129
+Zacatecas	ਜ਼ਾਕਾਤੇਕਾਸ	MX	Zacatecas	22.768	-102.581	129
+Bingöl	ਬਿਂਗੋਲ	TR	Bingöl	38.885	40.494	129
+Idlib	ਇਦਲਿਬ	SY	Idlib	35.931	36.634	129
+Leiria	ਲੇਰਿਆ	PT	Leiria	39.744	-8.807	129
+Puno	ਪੂਨੋ	PE	Puno	-15.840	-70.022	129
+Sakakah	ਸਕਾਕਾ	SA	Al Jawf Region	29.970	40.206	128
+Khanna	ਖੰਨਾ	IN	Punjab	30.705	76.222	128
+Khanna	ખન્ના	IN	Punjab	30.705	76.222	128
+Koidu	કોઈડુટાઉન-સેફાડુ	SL	Eastern Province	8.644	-10.971	128
+Västerås	ਵੈਸਟਰਾਸ	SE	Västmanland	59.616	16.553	128
+Opole	ਓਪੋਲੇ	PL	Opole Voivodeship	50.671	17.926	128
+Yevlakh	ਯੇਵਲਾਖ	AZ	Yevlax City	40.618	47.150	127
+Wau	Uau	SS	Western Bahr al Ghazal	7.701	27.990	127
+Wau	ਵਾਉ	SS	Western Bahr al Ghazal	7.701	27.990	127
+Chiang Mai	ਚਿਆਂਗ ਮਾਈ	TH	Chiang Mai	18.790	98.985	127
+Lafia	ਲਾਫੀਆ	NG	Nasarawa State	8.494	8.515	127
+Sancti Spíritus	ਸਾਂਕਟੀ ਸਪਿਰਿਟਸ	CU	Sancti Spíritus Province	21.934	-79.440	127
+Bayawan	બેયવન	PH	Central Visayas	9.365	122.804	127
+Lalitpur	લલિતપુર	IN	Uttar Pradesh	24.690	78.419	126
+Maxixe	મેક્સિક્સ	MZ	Inhambane Province	-23.860	35.347	126
+Nakhon Ratchasima	ਨਾਖੋਨ ਰਾਚਾਸੀਮਾ	TH	Nakhon Ratchasima	14.971	102.102	126
+Chinandega	ਚਿਨਾਂਦੇਗਾ	NI	Chinandega Department	12.630	-87.131	126
+Topeka	ਟੋਪੇਕਾ	US	Kansas	39.048	-95.678	126
+Puerto Ayacucho	ਪੁਏਰਟੋ ਅਯਾਕੁਚੋ	VE	Amazonas	5.660	-67.583	126
+Savannakhet	ਸਵਨਾਖੇਤ	LA	Savannakhet Province	16.570	104.762	126
+Giresun	ਗਿਰੇਸੁਨ	TR	Giresun	40.917	38.387	126
+Kastamonu	ਕਸਤਾਮੋਨੁ	TR	Kastamonu	41.378	33.775	126
+Jagdalpur	જગદાલપુર	IN	Chhattisgarh	19.081	82.021	125
+Karabük	ਕਾਰਾਬੁਕ	TR	Karabük Province	41.205	32.628	125
+Bălţi	ਬਾਲਟੀ	MD	Bălţi	47.763	27.929	125
+San Francisco de Macorís	ਸੈਨ ਫਰਾਂਸਿਸਕੋ ਦੇ ਮਾਕੋਰਿਸ	DO	Duarte Province	19.294	-70.253	125
+Santa Tecla	ਸਾਂਤਾ ਟੇਕਲਾ	SV	La Libertad Department	13.677	-89.283	125
+Ouahigouya	Uahiguja	BF	Nord	13.577	-2.418	125
+Ouahigouya	Uakhiguja	BF	Nord	13.577	-2.418	125
+Ouahigouya	ਓਅਹਿਗੋਯਾ	BF	Nord	13.577	-2.418	125
+Ağrı	ਅਗ੍ਰੀ	TR	Ağrı	39.715	43.040	124
+Leeuwarden	ਲੀਵਾਰਡੇਨ	NL	Friesland	53.203	5.810	124
+Bến Tre	ਬੇਨ ਤਰੇ	VN	Vinh Long	10.241	106.376	124
+Salvaleón de Higüey	ਸਾਲਵਾਲਿਓਨ ਦੇ ਹਿਗੁਈ	DO	La Altagracia Province	18.615	-68.708	124
+Relizane	ਰੇਲਿਜੇਨ	DZ	Relizane	35.737	0.556	123
+Manas	ਜਲਾਲ-ਅਬਾਦ	KG	Jalal-Abad Region	40.945	72.993	123
+Ubon Ratchathani	ਉਬੋਨ ਰਾਚਾਥਾਨੀ	TH	Ubon Ratchathani	15.238	104.849	123
+Cherkessk	ਚਰਕੇਸਕ	RU	Karachayevo-Cherkesiya Republic	44.224	42.046	122
+Maastricht	ਮਾਸਟ੍ਰਿਖਟ	NL	Limburg	50.848	5.689	122
+Tekirdağ	ਤੇਕਿਰਦਾਗ	TR	Tekirdağ	40.978	27.511	122
+Victorville	વિક્ટોરવિલ	US	California	34.536	-117.291	122
+Kaya	ਕਾਯਾ	BF	Centre-Nord	13.088	-1.084	122
+Bern	ਬਰਨ	CH	Bern	46.948	7.447	122
+Stara Zagora	ਸਟਾਰਾ ਜ਼ਾਗੋਰਾ	BG	Stara Zagora	42.432	25.643	122
+Ondjiva	ਓਂਡਜੀਵਾ	AO	Cunene	-17.067	15.733	122
+Bhadrak	ભદ્રક	IN	Odisha	21.054	86.516	121
+Ruse	ਰੂਸੇ	BG	Ruse	43.849	25.953	121
+Sawai Madhopur	સવાઇ માધોપુર	IN	Rajasthan	26.023	76.344	121
+Hartford	ਹਾਰਟਫੋਰਡ	US	Connecticut	41.764	-72.685	121
+Dolisie	ਡੋਲੀਸੀ	CG	Niari	-4.198	12.667	121
+Berkeley	બર્કલે	US	California	37.872	-122.273	121
+San Carlos	ਸੈਨ ਕਾਰਲੋਸ	VE	Cojedes	9.664	-68.587	120
+Guelma	ਗੁਏਲਮਾ	DZ	Guelma	36.462	7.426	120
+Nabatîyé et Tahta	ਨਬਾਤਿਏ ਏਟ ਤਾਹਤਾ	LB	Nabatieh	33.379	35.484	120
+Malindi	માલિન્દી	KE	Kilifi County	-3.218	40.117	120
+Rize	ਰਿਜ਼ੇ	TR	Rize Province	41.021	40.522	120
+Sambrial	ਸੰਬੜਿਆਲ	PK	Punjab	32.478	74.353	120
+Battambang	ਬੱਤਾਮਬਾਂਗ	KH	Battambang	13.103	103.198	119
+Fujairah	ਫੁਜੈਰਾ	AE	Fujairah	25.116	56.341	119
+Reykjavík	ਰੇਕਿਆਵਿਕ	IS	Capital Region	64.135	-21.895	119
+Cheltenham	ચેલ્તેનહામ	GB	England	51.900	-2.080	119
+Huaraz	Uaras	PE	Ancash	-9.526	-77.529	119
+Huaraz	Uaraz	PE	Ancash	-9.526	-77.529	119
+Huaraz	ualaseu	PE	Ancash	-9.526	-77.529	119
+Huaraz	uarasi	PE	Ancash	-9.526	-77.529	119
+Huaraz	ਹੁਆਰਾਜ਼	PE	Ancash	-9.526	-77.529	119
+Barshi	બર્શી	IN	Maharashtra	18.235	75.693	119
+Hưng Yên	ਹੁੰਗ ਇਆਨ	VN	Hưng Yên Province	20.646	106.051	119
+Zielona Góra	ਜ਼ੀਲੋਨਾ ਗੋਰਾ	PL	Lubusz	51.935	15.506	118
+Setúbal	ਸੇਤੁਬਾਲ	PT	Setúbal	38.524	-8.888	118
+San Rafael	ਸੈਨ ਰਾਫੇਲ	AR	Mendoza	-34.615	-68.332	118
+Narmadapuram	હોશંગાબાદ	IN	Madhya Pradesh	22.747	77.727	118
+Amreli	ਅਮਰੇਲੀ	IN	Gujarat	21.600	71.212	118
+Amreli	અમરેલી	IN	Gujarat	21.600	71.212	118
+Nakhon Pathom	ਨਾਖੋਨ ਪਾਥੋਮ	TH	Nakhon Pathom	13.820	100.044	118
+Abomey	ਅਬੋਮੇ	BJ	Zou	7.183	1.991	118
+Sokodé	ਸੋਕੋਡੇ	TG	Centrale	8.983	1.133	118
+Jalingo	ਜਾਲਿੰਗੋ	NG	Taraba State	8.894	11.360	118
+Achinsk	ਅਕਿੰਸਕ	RU	Krasnoyarsk Krai	56.268	90.501	118
+Banfora	ਬਾਨਫੋਰਾ	BF	Cascades Region	10.641	-4.753	117
+Punta Arenas	ਪੁੰਤਾ ਅਰੇਨਾਸ	CL	Region of Magallanes	-53.163	-70.909	117
+Independence	ઈન્ડીપેન્ડેન્સ	US	Missouri	39.091	-94.416	117
+Kristiansand	ਕ੍ਰਿਸ਼ਿਆਨਸੈਂਡ	NO	Agder	58.147	7.996	117
+Kyzyl	ਕੀਜ਼ਿਲ	RU	Republic of Tyva	51.711	94.438	117
+El Monte	એલ મોન્ટે	US	California	34.069	-118.028	117
+Azamgarh	આઝમગઢ	IN	Uttar Pradesh	26.068	83.184	117
+Taldykorgan	ਤਾਲਦੀਕੋਰਗਾਨ	KZ	Zhetysu Region	45.016	78.374	117
+Chittorgarh	ਚਿੱਤੌੜ	IN	Rajasthan	24.890	74.624	116
+Chittorgarh	ચિત્તોડગઢ	IN	Rajasthan	24.890	74.624	116
+Round Rock	રાઉન્ડ રોક	US	Texas	30.508	-97.679	116
+Tandil	ਤਾਂਡਿਲ	AR	Buenos Aires	-37.329	-59.137	116
+Ar Rifā‘	ਰਿਫ਼ਾ	BH	Southern Governorate	26.130	50.555	115
+Ar Rifā‘	રિફા	BH	Southern Governorate	26.130	50.555	115
+Vlorë	ਵਲੋਰੇ	AL	Vlorë County	40.470	19.484	115
+Ezeiza	ਈਜ਼ਿਆ	AR	Buenos Aires	-34.854	-58.525	115
+Amasya	ਅਮਾਸਿਆ	TR	Amasya	40.653	35.833	115
+Mendoza	ਮੇਂਡੋਜ਼ਾ	AR	Mendoza	-32.889	-68.846	115
+Balkh	ਬਲਖ	AF	Balkh	36.756	66.897	115
+Gyumri	ਗਯੂਮਰੀ	AM	Shirak	40.793	43.846	115
+Gorzów Wielkopolski	ਗੋਰਜੋ ਵਿਅਲਕੋਪੋਲਸਕੀ	PL	Lubusz	52.734	15.225	115
+Aryanah	ਅਰਿਆਨਾ	TN	Ariana Governorate	36.860	10.193	114
+Khenchela	ਖੇਂਚੇਲਾ	DZ	Khenchela	35.436	7.143	114
+Khon Kaen	ਖੋਨ ਕਾਏਨ	TH	Khon Kaen	16.447	102.833	114
+Springfield	ਸਪ੍ਰਿੰਗਫੀਲਡ	US	Illinois	39.802	-89.644	114
+Pleiku	ਪਲੇਕੁ	VN	Gia Lai	13.983	108.000	114
+Downey	ડૉવની	US	California	33.940	-118.133	114
+Lower Hutt	લોવર હટ્ટ	NZ	Wellington Region	-41.217	174.917	114
+Salto	ਸਾਲਟੋ	UY	Salto Department	-31.388	-57.960	114
+Wardha	વર્ધા	IN	Maharashtra	20.739	78.598	114
+Dumaguete	દુમાગુએટે	PH	Central Visayas	9.306	123.308	114
+Louga	ਲੌਗਾ	SN	Louga	15.619	-16.224	113
+Jönköping	ਜਨਕੋਪਿੰਗ	SE	Jönköping	57.781	14.156	113
+Lansing	ਲੈਨਸਿੰਗ	US	Michigan	42.733	-84.556	113
+Satu Mare	ਸਾਤੁ ਮਾਰੇ	RO	Satu Mare County	47.799	22.863	112
+Achalpur	અચલપુર	IN	Maharashtra	21.257	77.510	112
+Guanare	ਗੁਆਨਾਰੇ	VE	Portuguesa	9.039	-69.734	112
+Elgin	એલ્ગિન	US	Illinois	42.037	-88.281	112
+Dharashiv	ਉਸਮਾਨਾਬਾਦ	IN	Maharashtra	18.182	76.039	112
+Dharashiv	ઉસ્માનાબાદ	IN	Maharashtra	18.182	76.039	112
+Port Blair	ਪੋਰਟ ਬਲੇਅਰ	IN	Andaman and Nicobar	11.666	92.746	112
+Port Blair	પોર્ટ બ્લૅર	IN	Andaman and Nicobar	11.666	92.746	112
+Ballarat	બેલારાત	AU	Victoria	-37.566	143.850	112
+Bagalkot	બગલકોટ	IN	Karnataka	16.187	75.696	112
+Lomas de Zamora	ਲੋਮਾਸ ਡੇ ਜ਼ਮੋਰਾ	AR	Buenos Aires	-34.757	-58.403	112
+Kandy	ਕਾਂਡੀ	LK	Central Province	7.291	80.634	112
+Inglewood	ઇન્ગ્લવૂડ	US	California	33.962	-118.353	112
+Kilis	ਕਿਲਿਸ	TR	Kilis	36.716	37.115	112
+Mongu	ਮੋਂਗੂ	ZM	Western Province	-15.248	23.127	111
+Beau Bassin-Rose Hill	ਬੋ ਬਾਸਿਨ-ਰੋਜ਼ ਹਿਲ	MU	Plaines Wilhems	-20.233	57.466	111
+Nandurbar	નંદરબાર	IN	Maharashtra	21.367	74.241	111
+Namur	ਨਾਮੂਰ	BE	Wallonia	50.467	4.867	111
+Bokhtar	ਬੋਖਤਾਰ	TJ	Khatlon Province	37.837	68.778	111
+Lowell	લોવેલ	US	Massachusetts	42.633	-71.316	111
+Antioch	એન્ટીઓક	US	California	38.005	-121.806	111
+Manzini	ਮਾਨਜ਼ਿਨੀ	SZ	Manzini Region	-26.499	31.380	111
+St. John's	ਸੇਂਟ ਜੌਨਜ਼	CA	Newfoundland and Labrador	47.565	-52.709	111
+Manchester	માન્ચેસ્ટર	US	New Hampshire	42.996	-71.455	110
+Bender	ਬੈਂਡਰ	MD	Bender Municipality	46.832	29.477	110
+Mbombela	ਮਬੋਮਬੇਲਾ	ZA	Mpumalanga	-25.475	30.969	110
+Gabès	ਗਾਬੇਸ	TN	Gabès Governorate	33.881	10.098	110
+Kufa	ਕੂਫ਼ਾ	IQ	Najaf	32.051	44.440	110
+Sutton Coldfield	સટન કોલ્ડફિલ્ડ	GB	England	52.567	-1.817	110
+Richmond	રિચમંડ	US	California	37.936	-122.348	110
+Talisay	ટાલીસે	PH	Western Visayas	10.738	122.967	109
+San Juan	ਸੈਨ ਜੁਆਨ	AR	San Juan	-31.537	-68.526	109
+Sehore	સિહોર	IN	Madhya Pradesh	23.200	77.083	109
+Matagalpa	ਮਾਤਾਗਲਪਾ	NI	Matagalpa Department	12.928	-85.919	109
+Mascara	ਮਸਕਾਰਾ	DZ	Mascara	35.397	0.140	109
+Baghlān	ਬਾਘਲਾਨ	AF	Baghlan	36.131	68.708	108
+Trincomalee	ਤ੍ਰਿਨਕੋਮਾਲੀ	LK	Eastern Province	8.578	81.229	108
+Sohar	ਸੋਹਾਰ	OM	Al Batinah North	24.347	56.709	108
+Birnin Kebbi	ਬਿਰਨਿਨ ਕੇਬੀ	NG	Kebbi	12.454	4.197	108
+An Nuhūd	એન નહુદ	SD	West Kordofan	12.700	28.433	108
+Castelar	કાસ્ટેલર	AR	Buenos Aires	-34.651	-58.641	108
+Pompano Beach	પોમ્પાનો બીચ	US	Florida	26.238	-80.125	108
+Mandurah	ਮੰਡੁਰਾ	AU	Western Australia	-32.527	115.722	108
+Basingstoke	બેસિંગસ્ટોક	GB	England	51.262	-1.087	108
+Norwalk	નોરવૉક	US	California	33.902	-118.082	107
+Mitrovicë	ਮਿਤ੍ਰੋਵਿਚੇ	XK	Mitrovica	42.883	20.867	107
+Elista	ਏਲਿਸਤਾ	RU	Kalmykiya Republic	46.308	44.255	107
+Rayong	ਰਾਇਓਂਗ	TH	Rayong	12.681	101.258	107
+Sirte	ਸਿਰਟੇ	LY	Surt	31.209	16.589	107
+Sơn La	ਸੋਨ ਲਾ	VN	Sơn La Province	21.326	103.919	106
+Mingachevir	ਮਿੰਗਾਚੇਵਿਰ	AZ	Mingacevir City	40.764	47.062	106
+Drammen	ਡ੍ਰਾਮਨ	NO	Buskerud	59.744	10.204	106
+Sydney	સિડની	CA	Nova Scotia	46.135	-60.183	106
+Khurja	ਖੁਰਜਾ	IN	Uttar Pradesh	28.254	77.855	106
+Funchal	ਫੁੰਚਲ	PT	Madeira	32.666	-16.925	106
+San Justo	ਸੈਂ ਜਸਤੋ	AR	Buenos Aires	-34.681	-58.564	105
+Jizan	ਜੀਜ਼ਾਨ	SA	Jazan Region	16.889	42.551	105
+Santa Maria	સાન્ટા મારિયા	US	California	34.953	-120.436	105
+Tuyên Quang	ਤੁਏਨ ਕੁਆਂਗ	VN	Tuyen Quang	21.824	105.214	105
+Mostar	ਮੋਸਤਾਰ	BA	Federation of B&H	43.343	17.808	105
+Kamloops	ਕੈਮਲੂਪਸ	CA	British Columbia	50.666	-120.319	104
+Lakeland	લેકલેંડ	US	Florida	28.039	-81.950	104
+Zhezqazghan	ਝੇਜ਼ਕਾਜ਼ਘਾਨ	KZ	Ulytau Region	47.794	67.706	104
+Tizi Ouzou	ਤਿਜ਼ੀ ਓਜ਼ੂ	DZ	Tizi Ouzou	36.712	4.046	104
+Kara	ਕਾਰਾ	TG	Kara	9.551	1.186	104
+Weldiya	Ualdia	ET	Amhara	11.828	39.592	104
+Séguéla	ਸੇਗੁਏਲਾ	CI	Woroba	7.961	-6.673	104
+Ad-Damir	ਅਦ-ਦਾਮਿਰ	SD	River Nile	17.599	33.972	104
+Roorkee	રૂડકી	IN	Uttarakhand	29.866	77.891	104
+Berbérati	ਬਰਬਰਾਤੀ	CF	Mambéré-Kadéï	4.261	15.792	104
+El Cajon	અલ કજોન	US	California	32.795	-116.963	104
+Gardez	ਗਾਰਦੇਜ਼	AF	Paktia	33.597	69.226	104
+Kolda	ਕੋਲਡਾ	SN	Kolda	12.894	-14.941	104
+Viseu	ਵਿਸਿਊ	PT	Viseu	40.662	-7.909	104
+Brandon	બ્રેન્ડન	US	Florida	27.938	-82.286	103
+Buzău	ਬੁਜਾਉ	RO	Buzău County	45.150	26.833	103
+Francistown	ਫ੍ਰਾਂਸਿਸਟਾਊਨ	BW	City of Francistown	-21.170	27.508	103
+Kashipur	ਕਾਸ਼ੀਪੁਰ	IN	Uttarakhand	29.214	78.957	103
+Kashipur	કાશીપુર	IN	Uttarakhand	29.214	78.957	103
+West Bromwich	પશ્ચિમ બ્રોમવિચ	GB	England	52.519	-1.994	103
+Bendigo	ਬੇਂਡਿਗੋ	AU	Victoria	-36.758	144.280	103
+Liberec	ਲਿਬਰੇਕ	CZ	Liberec Region	50.767	15.056	103
+Santa Rosa	ਸਾਂਤਾ ਰੋਜ਼ਾ	AR	La Pampa	-36.616	-64.290	103
+Pasrur	ਪਸਰੂਰ	PK	Punjab	32.263	74.663	103
+Piatra Neamţ	ਪਿਆਤ੍ਰਾ ਨੇਅਮਤ	RO	Neamț County	46.917	26.333	103
+Darnah	ਦਰਨਾ	LY	Darnah	32.767	22.637	103
+La Vega	ਲਾ ਵੇਗਾ	DO	La Vega	19.220	-70.531	102
+Nakhon Si Thammarat	ਨਖੋਨ ਸੀ ਥਾਮਾਰਤ	TH	Nakhon Si Thammarat	8.433	99.967	102
+Maldonado	ਮਾਲਡੋਨਾਡੋ	UY	Maldonado	-34.898	-54.950	102
+Zonguldak	ਜ਼ੋਂਗੁਲਦਾਕ	TR	Zonguldak Province	41.451	31.793	102
+Iğdır	ਇਗਦੀਰ	TR	Iğdır	39.924	44.045	102
+Khanty-Mansiysk	ਖਾਂਤੀ-ਮਾਂਸੀਸਕ	RU	Khanty-Mansia	61.002	69.027	101
+Malappuram	મલપ્પુરમ	IN	Kerala	11.042	76.082	101
+Ébolowa	ਏਬੋਲੋਆ	CM	South	2.900	11.150	101
+Dartmouth	ડાર્ટમાઉથ	CA	Nova Scotia	44.671	-63.577	101
+Albany	ਅਲਬਾਨੀ	US	New York	42.653	-73.756	101
+Elbasan	ਐਲਬਾਸਾਨ	AL	Elbasan County	41.111	20.082	101
+Vista	વિસ્ટા	US	California	33.200	-117.243	101
+Red Deer	રેડ ડિઅર	CA	Alberta	52.267	-113.802	101
+Klagenfurt am Wörthersee	ਕ੍ਲਾਗੇਨਫੁਰਟ ਐਮ ਵਰਥਰਸੀ	AT	Carinthia	46.625	14.305	100
+Gangtok	ਗੰਗਟੋਕ	IN	Sikkim	27.326	88.612	100
+Gangtok	ગંગટોક	IN	Sikkim	27.326	88.612	100
+Renala Khurd	રેનાલા ખુર્દ	PK	Punjab	30.879	73.599	100
+P’yŏngsŏng	ਪਯੋਂਗਸੋਂਗ	KP	South Pyongan	39.246	125.872	100
+Raja Jang	ਰਾਜਾ ਜੰਗ	PK	Punjab	31.221	74.255	100
+Chanthaburi	ਚੰਥਾਬੁਰੀ	TH	Chanthaburi	12.610	102.104	100
+Tucupita	ਤੁਕੁਪਿਟਾ	VE	Delta Amacuro	9.063	-62.052	100
+Santiago de Compostela	ਸਾਂਤੀਆਗੋ ਦੇ ਕੋਮਪੋਸਤੇਲਾ	ES	Galicia	42.881	-8.546	100
+Olomouc	ਓਲੋਮੋਉਕ	CZ	Olomouc Region	49.596	17.252	99
+Kāsganj	ਕਾਸਗੰਜ	IN	Uttar Pradesh	27.809	78.646	99
+Kāsganj	કાસગંજ	IN	Uttar Pradesh	27.809	78.646	99
+Šiauliai	ਸਿਆਉਲਿਆਈ	LT	Siauliai	55.933	23.317	99
+Burao	ਬੁਰਾਓ	SO	Togdheer	9.522	45.534	99
+Morón	ਮੋਰੋਨ	AR	Buenos Aires	-34.651	-58.622	99
+Zárate	ਜ਼ਾਰਾਤੇ	AR	Buenos Aires	-34.096	-59.024	99
+Kohima	ਕੋਹਿਮਾ	IN	Nagaland	25.675	94.111	99
+Kohima	કોહિમા	IN	Nagaland	25.675	94.111	99
+Choma	ਚੋਮਾ	ZM	Southern Province	-16.809	26.988	99
+Kapurthala Town	ਕਪੂਰਥਲਾ	IN	Punjab	31.380	75.381	99
+Kapurthala Town	કપૂરથલા	IN	Punjab	31.380	75.381	99
+Thimphu	ਥਿੰਫੂ	BT	Thimphu District	27.466	89.642	99
+Compton	કોમ્પટન	US	California	33.896	-118.220	98
+Silvassa	ਸਿਲਵਾਸਾ	IN	Dadra and Nagar Haveli and Daman and Diu	20.274	72.997	98
+Silvassa	સેલ્વાસ	IN	Dadra and Nagar Haveli and Daman and Diu	20.274	72.997	98
+Dar‘ā	ਦਾਰਾ	SY	Daraa	32.619	36.102	98
+Erdenet	ਐਰਡੇਨੇਟ	MN	Orhon	49.033	104.083	98
+Jharsuguda	ઝારસુગડા	IN	Odisha	21.855	84.007	98
+Amalner	અમલનેર	IN	Maharashtra	21.040	75.059	97
+Luján	ਲੁਜਾਨ	AR	Buenos Aires	-34.566	-59.115	97
+Naxçıvan	ਨਖਚੀਵਾਨ	AZ	Nakhchivan	39.209	45.412	97
+Magway	ਮੈਗਵੇ	MM	Magway	20.150	94.932	97
+Tumbes	ਤੁਮਬੇਸ	PE	Tumbes	-3.556	-80.443	97
+Dijkot	ਡਜਕੋਟ	PK	Punjab	31.217	72.996	97
+Kars	ਕਾਰਸ	TR	Kars Province	40.598	43.085	97
+Schwerin	ਸ਼ਵੇਰਿਨ	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Estelí	ਐਸਟੇਲੀ	NI	Estelí Department	13.093	-86.356	96
+Maribor	ਮਾਰੀਬੋਰ	SI	Urban Municipality of Maribor	46.556	15.646	96
+Khōst	ਖੋਸਟ	AF	Khowst	33.340	69.920	96
+Cáceres	ਕਾਥੇਰੇਸ	ES	Extremadura	39.476	-6.372	96
+Río Gallegos	ਰੀਓ ਗਾਲੇਗੋਸ	AR	Santa Cruz	-51.625	-69.252	96
+Shkodër	ਸ਼ਕੋਡਰ	AL	Shkodër County	42.068	19.513	96
+Burdur	ਬੁਰਦੁਰ	TR	Burdur	37.720	30.291	95
+Inhambane	ਇਨਹਾਮਬਾਨ	MZ	Inhambane Province	-23.865	35.383	95
+Tiruchengode	તિરુચેન્ગોડે	IN	Tamil Nadu	11.380	77.894	95
+Brockton	બ્રૉકટન	US	Massachusetts	42.083	-71.018	95
+Gafsa	ਗਾਫ਼ਸਾ	TN	Gafsa	34.425	8.784	95
+Labuan	ਲਾਬੁਆਨ	MY	Labuan	5.280	115.248	95
+Djougou	ਜੁਗੂ	BJ	Donga	9.709	1.666	95
+Mainpuri	મૈનપુરી	IN	Uttar Pradesh	27.229	79.029	95
+Gjakovë	ਗਜਾਕੋਵੇ	XK	Gjakova	42.380	20.431	94
+Yala	ਯਾਲਾ	TH	Yala	6.540	101.281	94
+České Budějovice	ਸੇਸਕੇ ਬੁਡੇਜੋਵਿਸ	CZ	South Bohemian Region	48.974	14.474	93
+Monastir	ਮੋਨਾਸਤੀਰ	TN	Monastir Governorate	35.778	10.826	93
+Harlow	હાર્લો	GB	England	51.777	0.112	93
+Santa Monica	સાન્ટા મોનિકા	US	California	34.019	-118.491	93
+Râmnicu Vâlcea	ਰਾਮਨਿਕੁ ਵਾਲਸਿਆ	RO	Vâlcea County	45.100	24.367	93
+Galle	ਗਾਲੇ	LK	Southern Province	6.046	80.210	93
+Jinja	ਜਿੰਜਾ	UG	Eastern Region	0.439	33.203	93
+Magadan	ਮਾਗਾਡਾਨ	RU	Magadan Oblast	59.563	150.802	93
+Akot	અકોટ	IN	Maharashtra	21.096	77.059	93
+Villa María	ਵਿਲਾ ਮਾਰੀਆ	AR	Cordoba	-32.408	-63.240	92
+Ratchaburi	ਰਾਚਾਬੁਰੀ	TH	Ratchaburi	13.537	99.817	92
+Muan	ਮੁਆਨ	KR	Jeollanam-do	34.990	126.479	92
+Stevenage	સ્ટીવનેજ	GB	England	51.902	-0.203	92
+Pergamino	ਪੇਰਗਾਮਿਨੋ	AR	Buenos Aires	-33.891	-60.575	91
+Launceston	ਲੌਨਸੇਸਟਨ	AU	Tasmania	-41.439	147.135	91
+Kunjah	ਕੁੰਜਾਹ	PK	Punjab	32.530	73.975	91
+Myitkyina	ਮਾਇਟਕਾਈਨਾ	MM	Kachin State	25.383	97.396	91
+Chinhoyi	ਚਿਨਹੋਈ	ZW	Mashonaland West	-17.367	30.200	91
+Thakhèk	ਥਾਖੇਕ	LA	Khammouane Province	17.410	104.831	91
+‘Amrān	ਅਮਰਾਨ	YE	Omran	15.659	43.944	91
+Hradec Králové	ਹ੍ਰਾਡੇਕ ਕ੍ਰਾਲੋਵੇ	CZ	Hradec Králové Region	50.209	15.833	91
+Çankırı	ਚਾਂਕਿਰੀ	TR	Çankırı	40.600	33.615	91
+Palmerston North	ਪਾਲਮਰਸਟਨ ਨਾਰਥ	NZ	Manawatu-Wanganui	-40.356	175.611	90
+Guliston	ਗੁਲੀਸਤੋਨ	UZ	Sirdaryo Region	40.495	68.775	90
+Ústí nad Labem	ਉਸਤੀ ਨਾਡ ਲਾਬੇਮ	CZ	Ústí nad Labem Region	50.661	14.032	90
+Masvingo	ਮਾਸਵਿੰਗੋ	ZW	Masvingo Province	-20.064	30.828	90
+Pleven	ਪ੍ਲੇਵੇਨ	BG	Pleven	43.418	24.617	90
+Reconquista	ਰੀਕੌਨਕਵਿਸਟਾ	AR	Santa Fe	-29.150	-59.650	90
+Wajir	Uadzhir	KE	Wajir County	1.747	40.057	90
+New Plymouth	ਨਿਊ ਪਲਿਮਥ	NZ	Taranaki Region	-39.067	174.083	90
+San Vicente	ਸੈਂ ਵਿਸੈਂਟੇ	AR	Buenos Aires	-35.025	-58.424	90
+Botoşani	ਬੋਟੋਸ਼ਾਨੀ	RO	Botoșani County	47.750	26.667	90
+Olavarría	ਓਲਾਵਰਿਆ	AR	Buenos Aires	-36.894	-60.323	90
+Trenton	ਟਰੇਨਟਨ	US	New Jersey	40.217	-74.743	90
+Maitland	ਮੈਟਲੈਂਡ	AU	New South Wales	-32.733	151.557	90
+Murādnagar	ਮੁਰਾਦਨਗਰ	IN	Uttar Pradesh	28.781	77.499	89
+Granada	ਗ੍ਰਾਨਾਡਾ	NI	Granada Department	11.931	-85.954	89
+Lankaran	ਲੰਕਾਰਾਨ	AZ	Lənkəran	38.754	48.851	89
+Shahdol	શાહડોલ	IN	Madhya Pradesh	23.294	81.362	89
+Hongseong	ਹੋਂਗਸੇਓਂਗ	KR	Chungcheongnam-do	36.602	126.661	89
+Sambava	ਸੰਬਾਵਾ	MG	Sava	-14.267	50.167	89
+Rafaela	ਰਾਫੇਲਾ	AR	Santa Fe	-31.253	-61.491	89
+Pardubice	ਪਾਰਡੂਬਿਸ	CZ	Pardubice Region	50.041	15.777	89
+Berisso	ਬੇਰਿਸੋ	AR	Buenos Aires	-34.871	-57.883	88
+Hawthorne	હોથોર્ન	US	California	33.916	-118.353	88
+Al Bahah	ਅਲ ਬਾਹਾ	SA	Al Bahah Region	20.013	41.468	88
+Ben Arous	ਬੇਨ ਆਰੂਸ	TN	Ben Arous Governorate	36.755	10.222	88
+Deoband	દેવબંદ	IN	Uttar Pradesh	29.695	77.680	88
+Yozgat	ਯੋਜ਼ਗਾਤ	TR	Yozgat	39.820	34.804	88
+Balkanabat	ਬਾਲਕਾਨਾਬਾਤ	TM	Balkan	39.511	54.367	88
+Tagaytay	ટાગાટેય	PH	Calabarzon	14.095	120.934	88
+Arecibo	ਅਰੇਸੀਬੋ	PR	Arecibo	18.472	-66.716	88
+Dapitan	દેપિટન	PH	Zamboanga Peninsula	8.656	123.423	88
+Kadugli	ਕਾਦੁਗਲੀ	SD	Southern Kordofan	11.011	29.718	88
+Junín	ਜੁਨੀਨ	AR	Buenos Aires	-34.594	-60.946	88
+Santa Fe	ਸਾਂਤਾ ਫੇ	US	New Mexico	35.687	-105.938	88
+Houndé	ਹੌਂਡੇ	BF	Hauts-Bassins	11.500	-3.517	87
+Lerik	ਲੇਰਿਕ	AZ	Lerik District	38.774	48.415	87
+Campana	ਕੈਂਪਾਨਾ	AR	Buenos Aires	-34.163	-58.959	87
+Caguas	ਕਾਗੁਆਸ	PR	Caguas	18.234	-66.049	87
+Hualpén	Ual'pen	CL	Biobio	-36.789	-73.102	87
+Hualpén	Ualpen	CL	Biobio	-36.789	-73.102	87
+Toledo	ਤੋਲੇਦੋ	ES	Castille-La Mancha	39.858	-4.023	87
+Al Farwānīyah	ਅਲ ਫਰਵਾਨੀਆ	KW	Al Farwaniyah	29.277	47.959	87
+Tulcán	ਤੁਲਕਾਨ	EC	Carchi	0.812	-77.717	86
+Nitra	ਨਿਤ੍ਰਾ	SK	Nitra Region	48.308	18.085	86
+Gbarnga	ਗਬਾਰਨਗਾ	LR	Bong County	6.995	-9.471	86
+Dausa	ਦੌਸਾ	IN	Rajasthan	26.890	76.336	86
+Dausa	દૌસા	IN	Rajasthan	26.890	76.336	86
+Panevėžys	ਪਾਨੇਵੇਜਿਸ	LT	Panevėžys	55.732	24.360	86
+Adwa	અડવા	ET	Tigray	14.163	38.899	86
+Chino	ચિનો	US	California	34.012	-117.689	86
+Arauca	ਅਰਾਉਕਾ	CO	Arauca Department	7.085	-70.759	86
+El Bayadh	ਅਲ ਬਾਯਾਧ	DZ	El Bayadh	33.683	1.019	86
+Maun	ਮਾਉਨ	BW	North-West	-19.983	23.417	85
+Al Marj	ਅਲ ਮਾਰਜ	LY	Al Marj	32.493	20.829	85
+Makeni	ਮਾਕੇਨੀ	SL	Northern Province	8.886	-12.044	85
+Hingoli	હિંગોલી	IN	Maharashtra	19.715	77.142	85
+Gia Nghĩa	ਗਿਆ ਨਘਿਆ	VN	Lam Dong	12.004	107.691	85
+Puerto Maldonado	ਪੁਏਰਤੋ ਮਾਲਡੋਨਾਡੋ	PE	Madre de Dios	-12.589	-69.199	85
+Rivera	ਰਿਵੇਰਾ	UY	Rivera Department	-30.905	-55.551	85
+Dien Bien Phu	ਡਿਏਨ ਬਿਏਨ ਫੁ	VN	Điện Biên Province	21.386	103.023	85
+Tlaxcala	ਤਲਾਕਸਾਲਾ	MX	Tlaxcala	19.318	-98.238	85
+Bijnor	બિજનૌર	IN	Uttar Pradesh	29.373	78.136	85
+St Albans	સેન્ટ આલ્બન્સ	GB	England	51.750	-0.333	85
+Kasserine	ਕਾਸਰੀਨ	TN	Kasserine Governorate	35.168	8.837	84
+Karakol	ਕਾਰਾਕੋਲ	KG	Issyk-Kul	42.490	78.392	84
+Mackay	ਮੈਕੇ	AU	Queensland	-21.153	149.166	84
+Suceava	ਸੁਚਾਵਾ	RO	Suceava	47.633	26.250	84
+Trinidad	ਟ੍ਰਿਨਿਡਾਡ	BO	Beni Department	-14.832	-64.903	84
+Timbuktu	ਤਿੰਬਕਤੂ	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	ટિમ્બક્ટુ	ML	Tombouctou	16.773	-3.007	84
+Udhampur	ਉਧਮਪੁਰ	IN	Jammu and Kashmir	32.924	75.136	84
+Udhampur	ઉધમપુર	IN	Jammu and Kashmir	32.924	75.136	84
+Darhan	ਦਾਰਹਾਨ	MN	Darhan Uul	49.487	105.923	84
+Sliven	ਸਲੀਵੇਨ	BG	Sliven	42.686	26.326	84
+Bambari	ਬੰਬਾਰੀ	CF	Ouaka	5.768	20.676	83
+Mar del Tuyú	ਮਾਰ ਡੇਲ ਤੁਯੁ	AR	Buenos Aires	-36.574	-56.694	83
+Karauli	કરૌલી	IN	Rajasthan	26.498	77.028	83
+Prešov	ਪ੍ਰੇਸ਼ੋਵ	SK	Prešov Region	48.999	21.235	83
+David	ਡੇਵਿਡ	PA	Chiriquí Province	8.427	-82.431	83
+San Martín	ਸੈਨ ਮਾਰਟਿਨ	AR	Mendoza	-33.083	-68.473	83
+Pernik	ਪਰਨਿਕ	BG	Pernik	42.597	23.033	82
+Nakhon Sawan	ਨਾਖੋਨ ਸਾਵਾਨ	TH	Nakhon Sawan	15.705	100.137	82
+Ratodero	રાટોડેરો	PK	Sindh	27.802	68.289	82
+Presidencia Roque Sáenz Peña	ਪ੍ਰੈਸੀਡੈਂਸੀਆ ਰੋਕੇ ਸਾਏਨਜ਼ ਪੇਨਾ	AR	Chaco	-26.791	-60.441	82
+Tamanghasset	ਤਾਮਾਂਘਾਸੇਟ	DZ	Tamanrasset	22.785	5.523	82
+Ar Rass	આર રાસ	SA	Al-Qassim Region	25.869	43.497	82
+Bartın	ਬਾਰਤਿਨ	TR	Bartın	41.636	32.337	82
+Luzern	ਲੁਸਰਨ	CH	Lucerne	47.050	8.306	82
+Paysandú	ਪਾਏਸਾਂਦੂ	UY	Paysandú Department	-32.317	-58.081	82
+Guaynabo	ਗੁਆਯਨਾਬੋ	PR	Guaynabo	18.357	-66.111	81
+Reşiţa	ਰੇਸਿਤਾ	RO	Caraș-Severin County	45.301	21.889	81
+Žilina	ਜ਼ਿਲੀਨਾ	SK	Žilina Region	49.223	18.739	81
+Pilar	ਪਿਲਾਰ	AR	Buenos Aires	-34.459	-58.914	81
+Rockhampton	રોકહેમ્પટન	AU	Queensland	-23.380	150.506	81
+Largo	લાર્ગો	US	Florida	27.910	-82.788	81
+Aveiro	ਅਵੇਇਰੋ	PT	Aveiro	40.646	-8.646	81
+Buta	ਬੁਤਾ	CD	Bas-Uele	2.786	24.730	81
+Atakpamé	ਅਟਾਕਪਾਮੇ	TG	Plateaux	7.533	1.133	81
+Bargarh	બારગઢ	IN	Odisha	21.333	83.619	81
+Kharghar	ખારઘર	IN	Maharashtra	19.050	73.070	81
+Kairāna	ਕੈਰਾਨਾ	IN	Uttar Pradesh	29.395	77.205	80
+Kairāna	કૈરાણા	IN	Uttar Pradesh	29.395	77.205	80
+Drobeta-Turnu Severin	ਡ੍ਰੋਬਿਟਾ-ਤੁਰਨੂ ਸੇਵੇਰਿਨ	RO	Mehedinți County	44.627	22.653	80
+Lelystad	ਲੇਲੀ ਸਟਾਡ	NL	Flevoland	52.508	5.475	80
+Dosso	ਡੋਸੋ	NE	Dosso Region	13.049	3.194	79
+Phuket	ਫੁਕੇਟ	TH	Phuket	7.891	98.398	79
+Netrakona	ਨੇਤ੍ਰਕੋਣਾ	BD	Mymensingh Division	24.884	90.729	79
+Bistriţa	ਬਿਸਤ੍ਰਿਤਸਾ	RO	Bistrița-Năsăud County	47.133	24.500	79
+Coffs Harbour	કોફ્સ હાર્બર	AU	New South Wales	-30.296	153.114	79
+Chiang Rai	ਚਿਆਂਗ ਰਾਈ	TH	Chiang Rai	19.909	99.832	79
+Gualeguaychú	ਗਵੇਲੇਗਵਾਈਚੁ	AR	Entre Rios	-33.008	-58.518	79
+Waliso	Ualiso	ET	Oromiya	8.534	37.965	79
+Medininagar	દોલતગંજ	IN	Jharkhand	24.040	84.066	78
+Southall	ਸਾਊਥਾਲ	GB	England	51.509	-0.371	78
+Valvedditturai	ਵਾਲਵੇਟੀਥੁਰਾਈ	LK	Northern Province	9.817	80.167	78
+Goma	ਗੋਮਾ	CD	North Kivu	-1.674	29.228	78
+Zahlé	ਜ਼ਾਹਲੇ	LB	Bekaa	33.847	35.902	78
+Daugavpils	ਡਾਗਵਪਿਲਸ	LV	Daugavpils	55.883	26.533	78
+Vanadzor	ਵਨਾਦਜ਼ੋਰ	AM	Lori	40.807	44.497	78
+Colón	ਕੋਲਨ	PA	Colón	9.360	-79.900	78
+Kuacjok	ਕੁਆਚਜੋਕ	SS	Warrap	8.303	27.980	78
+Gurdaspur	ਗੁਰਦਾਸਪੁਰ	IN	Punjab	32.039	75.403	78
+Gurdaspur	ગુરદાસપુર	IN	Punjab	32.039	75.403	78
+Pakse	ਪੱਕਸੇ	LA	Champasak Province	15.120	105.799	78
+Luleå	ਲੁਲੇਓ	SE	Norrbotten	65.584	22.155	78
+Hakkâri	ਹਕਾਰੀ	TR	Hakkâri	37.574	43.741	78
+Keningau	કેનિન્ગૌ	MY	Sabah	5.338	116.160	78
+Ouarzazate	Uarzazat	MA	Drâa-Tafilalet	30.919	-6.893	78
+Ouarzazate	Uarzazatas	MA	Drâa-Tafilalet	30.919	-6.893	78
+Suva	ਸੂਵਾ	FJ	Central	-18.137	178.425	77
+Santa Cruz de Barahona	ਸੈਂਤਾ ਕਰੂਜ਼ ਦੇ ਬਾਰਾਹੋਨਾ	DO	Barahona Province	18.209	-71.101	77
+Karwar	કારવાર	IN	Karnataka	14.814	74.130	77
+Mafikeng	ਮਾਫਿਕੇਂਗ	ZA	North West	-25.865	25.644	77
+Mawāna	માવાના	IN	Uttar Pradesh	29.103	77.922	77
+Shirpur	શિરપુર	IN	Maharashtra	21.348	74.880	77
+Kannauj	ਕੰਨੌਜ	IN	Uttar Pradesh	27.055	79.919	77
+Kannauj	કન્નોજ	IN	Uttar Pradesh	27.055	79.919	77
+Caledon	ਕੈਲੇਡਨ	CA	Ontario	43.865	-79.993	77
+Bunbury	ਬਨਬਰੀ	AU	Western Australia	-33.327	115.641	76
+Lae	ਲਾਏ	PG	Morobe Province	-6.723	146.996	76
+Matara	મટારા	LK	Southern Province	5.949	80.535	76
+Sakon Nakhon	ਸਾਕੋਨ ਨਾਖੋਨ	TH	Sakon Nakhon	17.161	104.147	76
+Ratnagiri	રત્નાગિરી	IN	Maharashtra	16.992	73.310	76
+Mbabane	ਅੰਬਾਬਾਨੇ	SZ	Hhohho Region	-26.317	31.133	76
+Maymana	ਮੈਮਨਾ	AF	Faryab	35.921	64.784	76
+Buchanan	ਬੁਕਾਨਾਨ	LR	Grand Bassa County	5.877	-10.050	76
+Sankt Gallen	ਸੇਂਟ ਗੈਲਨ	CH	Saint Gallen	47.424	9.375	76
+Bihać	ਬਿਹਾਚ	BA	Federation of B&H	44.817	15.871	76
+Evanston	એવન્સ્ટન	US	Illinois	42.041	-87.690	76
+Kampong Chhnang	ਕੰਪੋਂਗ ਛਹਨਾਂਗ	KH	Kampong Chhnang	12.250	104.667	75
+Trujillo Alto	ਟਰੁਜਿਲੋ ਅਲਤੋ	PR	Trujillo Alto	18.355	-66.007	75
+Rundu	ਰੁੰਡੂ	NA	Kavango East	-17.918	19.773	75
+Pedro Juan Caballero	ਪੇਡਰੋ ਜੁਆਨ ਕੈਬਾਲੇਰੋ	PY	Amambay Department	-22.549	-55.739	75
+Bismarck	ਬਿਸਮਾਰਕ	US	North Dakota	46.808	-100.784	75
+Kumanovo	ਕੁਮਾਨੋਵੋ	MK	Kumanovo	42.133	21.716	75
+Encarnación	ਐਨਕਾਰਨੇਸ਼ਨ	PY	Itapúa	-27.332	-55.867	75
+Jaora	જારા	IN	Madhya Pradesh	23.638	75.127	75
+Bethlehem	બેથલહેમ	US	Pennsylvania	40.626	-75.370	75
+Gävle	ਗੇਵਲੇ	SE	Gävleborg	60.675	17.142	75
+Molepolole	ਮੋਲੇਪੋਲੋਲੇ	BW	Kweneng	-24.407	25.495	75
+Moroni	ਮੋਰੋਨੀ	KM	Grande Comore	-11.702	43.255	75
+Bhalwal	ભાલવાલ	PK	Punjab	32.266	72.898	75
+Am Timan	ਅਮ ਤਿਮਾਨ	TD	Salamat	11.043	20.283	75
+Banská Bystrica	ਬਾਨਸਕਾ ਬਿਸਤ੍ਰਿਸਾ	SK	Banská Bystrica Region	48.739	19.149	75
+Narnaul	નરનૌલ	IN	Haryana	28.044	76.108	75
+Cannes	ਕੈਨ	FR	Provence-Alpes-Côte d'Azur	43.551	7.013	75
+Kharar	ਖਰੜ	IN	Punjab	30.746	76.647	74
+Kharar	ખારર	IN	Punjab	30.746	76.647	74
+Bilecik	ਬਿਲੇਜਿਕ	TR	Bilecik	40.142	29.979	74
+Yadgir	યાદગીર	IN	Karnataka	16.770	77.138	74
+Bosaso	ਬੋਸਾਸੋ	SO	Bari	11.284	49.182	74
+Gbadolite	ਗਬਾਡੋਲਾਇਟ	CD	Nord-Ubangi	4.279	21.003	74
+Chimbas	ਚਿਮਬਾਸ	AR	San Juan	-31.493	-68.533	74
+Prilep	ਪ੍ਰਿਲੇਪ	MK	Prilep	41.346	21.554	74
+Al Buraymī	ਅਲ ਬੁਰੈਮੀ	OM	Al Buraimi	24.251	55.793	74
+Birobidzhan	ਬਿਰੋਬਿਧਾਨ	RU	Jewish Autonomous Oblast	48.793	132.920	74
+Necochea	ਨੈਕੋਚੇਆ	AR	Buenos Aires	-38.554	-58.740	74
+Cao Bằng	ਕਾਓ ਬਾਂਗ	VN	Cao Bằng Province	22.666	106.258	74
+Târgu Jiu	ਤਾਰਗੁ ਜਿਉ	RO	Gorj County	45.050	23.283	74
+Asaba	ਅਸਾਬਾ	NG	Delta	6.198	6.732	73
+Bonao	ਬੋਨਾਓ	DO	Monseñor Nouel	18.942	-70.411	73
+Fada N'gourma	ਫਾਦਾ ਨਗੋਰਮਾ	BF	Est	12.062	0.358	73
+Pattukkottai	પટ્ટુકોટ્ટાઈ	IN	Tamil Nadu	10.424	79.319	73
+Mayagüez	ਮਾਇਆਗਯੂਜ਼	PR	Mayagüez	18.201	-67.140	73
+Sihanoukville	ਸਿਹਾਨੌਕ ਵਿਲ	KH	Preah Sihanouk	10.609	103.530	73
+Zlín	ਜ਼ਲਿਨ	CZ	Zlín	49.226	17.671	73
+San Juan de la Maguana	ਸੈਨ ਜੁਆਨ ਦੇ ਲਾ ਮਾਗੁਆਨਾ	DO	San Juan Province	18.806	-71.226	73
+Chopda	ચોપડા	IN	Maharashtra	21.246	75.299	73
+Shumen	ਸ਼ੁਮੇਨ	BG	Shumen	43.271	26.923	72
+Abancay	ਅਬਾਂਕਾਈ	PE	Apurímac Department	-13.634	-72.884	72
+Guanajuato	ਗੁਆਨਾਜੁਆਤੋ	MX	Guanajuato	21.019	-101.259	72
+Nizwá	ਨਿਜ਼ਵਾ	OM	Ad Dakhiliyah	22.933	57.533	72
+Larnaca	ਲਾਰਨਾਕਾ	CY	Larnaka	34.922	33.628	72
+Sheopur	શ્યોપુર	IN	Madhya Pradesh	25.665	76.696	72
+Channapatna	ચાનાપટના	IN	Karnataka	12.651	77.207	72
+Bouar	ਬੂਆਰ	CF	Nana-Mambéré	5.934	15.596	72
+Pawtucket	પોટ્યુકેટ	US	Rhode Island	41.879	-71.383	72
+Khanabad	ਖਾਨਾਬਾਦ	AF	Kunduz	36.683	69.113	72
+Medenine	ਮੇਡੇਨੀਨ	TN	Medenine Governorate	33.355	10.505	71
+Trujillo	ਤਰੁਜਿਲੋ	VE	Trujillo	9.366	-70.437	71
+Krishnagiri	કૃષ્ણાગિરિ	IN	Tamil Nadu	12.519	78.214	71
+Yalova	ਯਾਲੋਵਾ	TR	Yalova	40.655	29.277	71
+Växjö	ਵੈਕਸਜੋ	SE	Kronoberg	56.878	14.809	71
+Tôlanaro	ਤੋਲਨਾਰੋ	MG	Anosy	-25.032	46.983	71
+Sur	ਸੂਰ	OM	Southeastern Governorate	22.567	59.529	71
+Redlands	રેડલેન્ડ્સ	US	California	34.056	-117.183	71
+Panjim	ਪਣਜੀ	IN	Goa	15.496	73.826	71
+Doba	ਡੋਬਾ	TD	Logone Oriental	8.664	16.853	71
+Aïn Temouchent	ਅਾਇਨ ਤੇਮੌਸ਼ੇਂਟ	DZ	Aïn Témouchent	35.297	-1.140	71
+Koppal	ਕੋੱਪਲ	IN	Karnataka	15.345	76.155	71
+Koppal	કોપ્પલ	IN	Karnataka	15.345	76.155	71
+Pala	ਪਾਲਾ	TD	Mayo-Kebbi Ouest	9.365	14.907	71
+Sherwood Park	શેરવુડ પાર્ક	CA	Alberta	53.517	-113.319	71
+Auraiya	ਔਰਿਆ	IN	Uttar Pradesh	26.465	79.509	71
+Auraiya	ઔરૈયા	IN	Uttar Pradesh	26.465	79.509	71
+Halmstad	ਹਾਲਮਸਟਾਡ	SE	Halland	56.674	12.857	70
+Nabeul	ਨਾਬੇਲ	TN	Nabeul Governorate	36.456	10.738	70
+Faro	ਫਾਰੋ	PT	Faro	37.019	-7.927	70
+Goya	ਗੋਆ	AR	Corrientes	-29.140	-59.263	70
+Şirvan	ਸਿਰਵਾਨ	AZ	Shirvan	39.938	48.929	70
+Dimbokro	ਡਿਮਬੋਕਰੋ	CI	Lacs District	6.647	-4.705	70
+Baikonur	ਬਾਈਕੋਨੂਰ	KZ	Baikonur	45.617	63.317	70
+Moquegua	ਮੋਕੇਗੁਆ	PE	Moquegua Department	-17.197	-70.936	70
+Basavakalyan	ਬਸਵਕਲਿਆਣ	IN	Karnataka	17.874	76.950	70
+Basavakalyan	બસાવાકલ્યાણ	IN	Karnataka	17.874	76.950	70
+Dobrich	ਡੋਬਰਿਚ	BG	Dobrich	43.565	27.831	69
+Gujar Khan	ਗੁੱਜਰ ਖ਼ਾਨ	PK	Punjab	33.254	73.304	69
+Bitola	ਬਿਟੋਲਾ	MK	Bitola	41.032	21.336	69
+Ambovombe	ਅੰਬੋਵੋਂਬੇ	MG	Androy	-25.178	46.087	69
+Mindelo	ਮਿੰਡੇਲੋ	CV	São Vicente	16.890	-24.980	69
+Inongo	ਇਨੋਂਗੋ	CD	Mai-Ndombe	-1.927	18.288	69
+Assen	ਅਸੇਨ	NL	Drenthe	52.997	6.562	69
+Bouïra	ਬੌਇਰਾ	DZ	Bouira	36.375	3.902	69
+Waterloo	Uatehrlu	US	Iowa	42.493	-92.343	68
+Sheki	ਸ਼ੇਕੀ	AZ	Shaki City	41.192	47.171	68
+Bīsalpur	બિસલપુર	IN	Uttar Pradesh	28.293	79.805	68
+Adrar	ਅਦਰਾਰ	DZ	Adrar	27.874	-0.294	68
+Artemisa	ਆਰਟੇਮਿਸਾ	CU	Artemisa	22.814	-82.758	68
+Bungoma	ਬੁੰਗੋਮਾ	KE	Bungoma County	0.564	34.561	68
+Munnar	મુનાર	IN	Kerala	10.088	77.062	68
+Yorba Linda	યોબ્રા લિન્ડા	US	California	33.889	-117.813	68
+Concepción del Uruguay	ਕੋਨਸੇਪਸੀਓਨ ਡੇਲ ਉਰੂਗਵੇ	AR	Entre Rios	-32.485	-58.232	68
+Blagoevgrad	ਬਲਾਗੋਏਵਗ੍ਰਾਡ	BG	Blagoevgrad	42.015	23.098	68
+Saraburi	ਸਾਰਾਬੁਰੀ	TH	Saraburi	14.533	100.917	68
+La Carlota	લા કાર્લોટા	PH	Western Visayas	10.424	122.921	68
+Jaisalmer	ਜੈਸਲਮੇਰ	IN	Rajasthan	26.918	70.904	68
+Jaisalmer	જેસલમેર	IN	Rajasthan	26.918	70.904	68
+Xaçmaz	ਖਚਮਾਜ਼	AZ	Xaçmaz	41.464	48.806	68
+Chaguanas	ਚਾਗੁਆਨਾਸ	TT	Chaguanas	10.517	-61.417	67
+Liepāja	ਲੀਪਾਜ਼ਾ	LV	Liepaja	56.505	21.011	67
+Sangamner	સંગમનેર	IN	Maharashtra	19.568	74.212	67
+Oum el Bouaghi	ਓਮ ਏਲ ਬੁਆਘੀ	DZ	Oum el Bouaghi	35.875	7.114	67
+Târgovişte	ਤਾਰਗੋਵਿਸ਼ਤੇ	RO	Dâmbovița County	44.925	25.457	67
+Tataouine	ਤਾਤਾਉਈਨ	TN	Tataouine	32.930	10.452	67
+Aleksin	ਅਲੇਕਸਿਨ	RU	Tula Oblast	54.505	37.067	67
+General Pico	ਜਨਰਲ ਪਿਕੋ	AR	La Pampa	-35.659	-63.758	67
+Trang	ਟ੍ਰਾਂਗ	TH	Trang	7.556	99.611	67
+Baní	ਬਾਨੀ	DO	Peravia	18.280	-70.332	67
+Karlskrona	ਕਾਰਲਸਕ੍ਰੋਨਾ	SE	Blekinge	56.162	15.587	67
+Focșani	ਫੋਕਸਾਨੀ	RO	Vrancea	45.700	27.183	67
+Napier	ਨੈਪੀਅਰ	NZ	Hawke's Bay Region	-39.493	176.912	66
+Rajin	ਰਾਜਿਨ	KP	Rason	42.256	130.283	66
+Marondera	ਮਾਰੋਂਡੇਰਾ	ZW	Mashonaland East Province	-18.185	31.552	66
+Tissemsilt	ਤਿਸੇਮਸਿਲਤ	DZ	Tissemsilt	35.607	1.811	66
+Calapan	ਕਾਲਾਪਾਨ	PH	Mimaropa	13.412	121.180	66
+Tulcea	ਤੁਲਸਿਆ	RO	Tulcea County	45.179	28.805	66
+Chivilcoy	ਚਿਵਿਲਕਾਇ	AR	Buenos Aires	-34.897	-60.019	66
+Ramanathapuram	રામનાથપુરમ	IN	Tamil Nadu	9.372	78.831	65
+Jagraon	ਜਗਰਾਉਂ	IN	Punjab	30.788	75.474	65
+Sinnar	સિન્નાર	IN	Maharashtra	19.845	73.999	65
+Kopargaon	કોપરગાંવ	IN	Maharashtra	19.882	74.476	65
+Belize City	ਬੇਲੀਜ਼ ਸਿਟੀ	BZ	Belize District	17.500	-88.198	65
+Cheyenne	ਸ਼ੀਅਨ	US	Wyoming	41.140	-104.820	65
+Lalmonirhat	ਲਾਲਮੋਨਿਰਹਾਟ	BD	Rangpur Division	25.917	89.446	65
+Ouezzane	Uazan	MA	Tanger-Tetouan-Al Hoceima	34.796	-5.578	65
+Bāzārak	ਬਜ਼ਾਰਕ	AF	Panjshir	35.313	69.515	65
+Khulm	ਖੁਲਮ	AF	Balkh	36.697	67.698	65
+Azul	ਅਜ਼ੂਲ	AR	Buenos Aires	-36.778	-59.858	65
+Haskovo	ਹਾਸਕੋਵੋ	BG	Haskovo	41.934	25.556	65
+Puerto Madryn	ਪਿਊਰਟੋ ਮਾਡਰਿਨ	AR	Chubut	-42.768	-65.038	65
+Afula	આફુલા	IL	Northern District	32.609	35.289	64
+Bandar Seri Begawan	ਬੰਦਰ ਸੇਰੀ ਬੇਗਵਾਨ	BN	Brunei-Muara District	4.890	114.940	64
+Taloqan	ਤਾਲੋਕਾਨ	AF	Takhar	36.736	69.535	64
+Punta Alta	ਪੁੰਤਾ ਅਲਤਾ	AR	Buenos Aires	-38.880	-62.075	64
+Pico Rivera	પીકો રિવેરા	US	California	33.983	-118.097	64
+Koulikoro	ਕੌਲਿਕੋਰੋ	ML	Koulikoro	12.863	-7.560	64
+Aleksandrov	ਅਲੈਗਜ਼ੈਂਡਰੋਵ	RU	Vladimir Oblast	56.397	38.714	64
+Ensenada	ਐਨਸੇਨਾਡਾ	AR	Buenos Aires	-34.861	-57.912	64
+Nawalgarh	નવલગઢ	IN	Rajasthan	27.852	75.274	64
+Kangar	ਕਾਂਗਾਰ	MY	Perlis	6.441	100.199	64
+Shendi	શેંડી	SD	River Nile	16.692	33.434	64
+Bongor	ਬੋਂਗੋਰ	TD	Mayo-Kebbi Est	10.281	15.374	64
+Kanchanaburi	ਕੰਚਨਾਬੁਰੀ	TH	Kanchanaburi	14.004	99.548	64
+Yambol	ਯਾਮਬੋਲ	BG	Yambol	42.482	26.500	64
+Dédougou	ਡੇਡੁਗੁ	BF	Boucle du Mouhoun	12.464	-3.461	64
+Nong Khai	ਨੋਂਗ ਖਾਈ	TH	Nong Khai	17.878	102.742	64
+Samut Sakhon	ਸਮੁਤ ਸਾਖੋਨ	TH	Samut Sakhon	13.548	100.274	63
+Slatina	ਸਲਾਤੀਨਾ	RO	Olt	44.433	24.367	63
+Mercedes	ਮਰਸੀਡੀਜ਼	AR	Buenos Aires	-34.651	-59.431	63
+Mila	ਮਿਲਾ	DZ	Mila	36.450	6.264	63
+Gorno-Altaysk	ਗੋਰਨੋ-ਅਲਤਾਈਸਕ	RU	Altai	51.961	85.919	63
+Tetovo	ਟੇਟੋਵੋ	MK	Tetovo	42.010	20.971	63
+Medicine Hat	મેડિસિન હેટ	CA	Alberta	50.039	-110.677	63
+Lushnjë	ਲੁਸ਼ਨਜਾ	AL	Fier County	40.942	19.705	63
+Fredericton	ਫ੍ਰੈਡਰਿਕਟਨ	CA	New Brunswick	45.945	-66.666	63
+Limón	ਲਿਮਨ	CR	Limón Province	9.991	-83.036	63
+Vaslui	ਵਾਸਲੁਈ	RO	Vaslui County	46.633	27.733	63
+Kannur	ਕਨੂਰ	IN	Kerala	11.868	75.358	63
+Kannur	કણ્ણૂર	IN	Kerala	11.868	75.358	63
+Trnava	ਤ੍ਰਨਾਵਾ	SK	Trnava Region	48.378	17.586	63
+Santa Lucía	ਸਾਂਤਾ ਲੂਸੀਆ	AR	San Juan	-31.541	-68.498	63
+Phitsanulok	ਫਿਤਸਾਨੁਲੋਕ	TH	Phitsanulok	16.825	100.259	63
+Tonypandy	ટોનીપેંડી	GB	Wales	51.622	-3.455	63
+Ras Tanura	રાસ તાનુરા	SA	Eastern Province	26.707	50.067	62
+Berat	ਬੇਰਾਤ	AL	Berat County	40.706	19.952	62
+Huaral	Uaral'	PE	Lima region	-11.495	-77.208	62
+Chidambaram	ચિદમ્બરમ્	IN	Tamil Nadu	11.399	79.691	62
+La Habra	લા હાબ્રા	US	California	33.932	-117.946	62
+Kiffa	ਕਿਫ਼ਾ	MR	Assaba	16.621	-11.402	62
+Tenkodogo	ਟੇਂਕੋਡੋਗੋ	BF	Centre-Est	11.784	-0.372	62
+Bāmyān	ਬਾਮਿਆਨ	AF	Bamyan	34.822	67.827	62
+Moca	ਮੋਕਾ	DO	Espaillat Province	19.393	-70.523	62
+Attur	અત્તુર	IN	Tamil Nadu	11.594	78.601	62
+Songkhla	ਸੋਂਗਖਲਾ	TH	Songkhla	7.199	100.595	62
+Kampong Cham	ਕੰਪੋਂਗ ਚਾਮ	KH	Kampong Cham	11.993	105.463	62
+Ngozi	ਨਗੋਜ਼ੀ	BI	Ngozi	-2.908	29.831	62
+Béja	ਬੇਜਾ	TN	Béja Governorate	36.726	9.182	62
+Cayenne	ਕੈਯਨ	GF	Guyane	4.938	-52.335	62
+Porirua	પોરુરુઆ	NZ	Wellington Region	-41.133	174.850	62
+Karlstad	ਕਾਰਲਸਟਾਡ	SE	Värmland	59.379	13.504	61
+Djibo	ਜੀਬੋ	BF	Sahel	14.099	-1.627	61
+La Chorrera	ਲਾ ਚੋਰੇਰਾ	PA	Panamá Oeste Province	8.878	-79.780	61
+Gaalkacyo	ਗਾਲਕਾਯੋ	SO	Mudug	6.770	47.431	61
+Dar Naim	ਦਾਰ ਨਾਈਮ	MR	Nouakchott North	18.108	-15.927	61
+Anuradhapura	ਅਨੁਰਾਧਾਪੁਰਾ	LK	North Central Province	8.312	80.413	61
+Bethesda	બેથેસ્ડા	US	Maryland	38.981	-77.100	61
+Tartagal	ਤਾਰਤਾਗਾਲ	AR	Salta	-22.517	-63.806	61
+Tacuarembó	ਤਕੁਆਰੇਮਬੋ	UY	Tacuarembó Department	-31.719	-55.979	61
+Lokoja	ਲੋਕੋਜਾ	NG	Kogi State	7.797	6.740	61
+Ualog		PH	Western Visayas	10.574	123.393	61
+Gardena	ગર્ડેના	US	California	33.888	-118.309	60
+Vejle	ਵੇਜਲੇ	DK	South Denmark	55.709	9.536	60
+Laascaanood	ਲਾਸਕਾਨੂਦ	SO	Sool	8.477	47.360	60
+Hurlingham	ਹਰਲਿੰਘਮ	AR	Buenos Aires	-34.590	-58.629	60
+Néma	ਨੇਮਾ	MR	Hodh Ech Chargi	16.617	-7.256	60
+Kathua	કઠુઆ	IN	Jammu and Kashmir	32.369	75.525	60
+North Lakhimpur	ਉੱਤਰੀ ਲਖੀਮਪੁਰ	IN	Assam	27.235	94.104	60
+North Lakhimpur	લખિમપુર	IN	Assam	27.235	94.104	60
+Ferizaj	ਫੇਰਿਜ਼ਾਜ	XK	Ferizaj	42.371	21.155	60
+Sonsonate	ਸੋਂਸੋਨਾਤੇ	SV	Sonsonate Department	13.717	-89.723	59
+Lancaster	ਲੈਂਕਿਸਟਰ	US	Pennsylvania	40.038	-76.306	59
+Veliko Tŭrnovo	ਵੇਲਿਕੋ ਟਰਨੋਵੋ	BG	Veliko Tarnovo	43.081	25.629	59
+Azua	ਅਜੁਆ	DO	Azua Province	18.453	-70.735	59
+Umm Al Quwain City	ਉੰਮ ਅਲ ਕੁਵੈਨ	AE	Umm Al Quwain	25.565	55.555	59
+San Francisco	ਸੈਨ ਫ੍ਰਾਂਸਿਸਕੋ	AR	Cordoba	-31.425	-62.084	59
+As-Suwayda	ਅਸ-ਸੁਵੈਦਾ	SY	Suwayda	32.709	36.570	59
+Eastvale	ઇસ્ટવલે	US	California	33.964	-117.564	59
+Sarpsborg	ਸਾਰਪਸਬਰਗ	NO	Østfold	59.284	11.110	59
+Goz Beida	ਗੋਜ਼ ਬੇਈਦਾ	TD	Sila	12.226	21.410	59
+Gohad	ગોહાદ	IN	Madhya Pradesh	26.433	78.442	59
+Cerro de Pasco	ਸੇਰੋ ਡੀ ਪਾਸਕੋ	PE	Pasco	-10.666	-76.253	59
+Villach	ਵਿਲਾਚ	AT	Carinthia	46.610	13.856	59
+Kamphaeng Phet	ਕੰਫੇਂਗ ਪੇਟ	TH	Kamphaeng Phet	16.483	99.522	59
+Vinto	વિન્ટો	BO	Cochabamba	-17.391	-66.317	59
+Carson City	ਕਾਰਸਨ ਸਿਟੀ	US	Nevada	39.164	-119.767	59
+Ngã Năm	ਨਗਾ ਨਾਮ	VN	Can Tho City	9.565	105.599	59
+Ouled Djellal	ਓਲੇਦ ਜੇਲਾਲ	DZ	Ouled Djellal	34.430	5.061	58
+White Plains	Uajt Plejns	US	New York	41.034	-73.763	58
+San Pedro de Jujuy	ਸੈਨ ਪੇਡ੍ਰੋ ਡੀ ਜੁਜੁਏ	AR	Jujuy	-24.231	-64.866	58
+Arcadia	આર્કેડિયા	US	California	34.140	-118.035	58
+Chaiyaphum	ਚੈਯਾਫੁਮ	TH	Chaiyaphum	15.810	102.029	58
+Uttaradit	ਉੱਤਰਾਦਿਤ	TH	Uttaradit	17.626	100.094	58
+Trenčín	ਟ੍ਰੈਂਚਿਨ	SK	Trenčín Region	48.895	18.044	58
+Korçë	ਕੋਰਚੇ	AL	Korçë County	40.619	20.781	58
+San Andrés	ਸੈਨ ਐਂਡਰਿਸ	CO	San Andres y Providencia	12.579	-81.700	58
+Sillod	સિલોદ	IN	Maharashtra	20.303	75.653	58
+Kırklareli	ਕਿਰਕਲਾਲੇਰੀ	TR	Kırklareli	41.735	27.225	58
+Colón	ਕੋਲੋਨ	AR	Entre Rios	-32.223	-58.144	58
+Dapaong	ਦਾਪਾਓਂਗ	TG	Savanes	10.862	0.208	58
+Invercargill	ਇਨਵਰਕਾਰਗਿਲ	NZ	Southland	-46.400	168.350	58
+Chikhli	ચિખલી	IN	Maharashtra	20.350	76.258	58
+Veles	ਵੇਲਸ	MK	Veles	41.717	21.772	58
+Lop Buri	ਲੋਪ ਬੁਰੀ	TH	Lopburi	14.798	100.654	58
+El Menia	ਅਲ ਮੇਨੀਆ	DZ	El Menia	30.576	2.884	57
+Kaffrine	ਕੱਫਰੀਨ	SN	Kaffrine	14.106	-15.551	57
+Garoowe	ਗਰੋਵੇ	SO	Nugaal	8.402	48.483	57
+Villa Hayes	ਵਿਲਾ ਹੇਜ਼	PY	Presidente Hayes	-25.093	-57.527	57
+Lunglei	લુન્ગલેઇ	IN	Mizoram	22.892	92.742	57
+Fountain Valley	ફાઉન્ટેન વેલી	US	California	33.709	-117.954	57
+Hoskote	હોસ્કોટ	IN	Karnataka	13.071	77.798	57
+Xam Nua	ਖਾਮ ਨੁਆ	LA	Houaphan	20.416	104.045	57
+Caacupé	ਕਾਕੁਪੇ	PY	Cordillera Department	-25.386	-57.142	57
+Ushuaia	ਉਸ਼ੁਆਇਆ	AR	Tierra del Fuego	-54.811	-68.316	57
+Morondava	ਮੋਰੋਂਡਾਵਾ	MG	Menabe	-20.289	44.318	57
+Jamrud	ਜਮਰੌਦ	PK	Khyber Pakhtunkhwa	34.002	71.380	57
+Oberá	ਓਬੇਰਾ	AR	Misiones	-27.487	-55.120	57
+Sendhwa	સેન્થવા	IN	Madhya Pradesh	21.686	75.096	56
+Mocoa	ਮੋਕੋਆ	CO	Putumayo Department	1.153	-76.652	56
+Pul-e Khumrī	ਪੁਲ-ਏ ਖੁਮਰੀ	AF	Baghlan	35.945	68.715	56
+Fier	ਫਿਅਰ	AL	Fier County	40.725	19.558	56
+Kaédi	ਕਾਏਦੀ	MR	Gorgol	16.151	-13.506	56
+Dongola	ਡੋਂਗੋਲਾ	SD	Northern State	19.182	30.477	56
+Tiruvallur	તિરુવલ્લુર	IN	Tamil Nadu	13.144	79.909	56
+Kandi	ਕਾਂਡੀ	BJ	Alibori	11.134	2.939	56
+Melo	ਮੇਲੋ	UY	Cerro Largo	-32.368	-54.164	56
+Chumphon	ਚੁਮਫੋਨ	TH	Chumphon	10.496	99.180	56
+Tsévié	ਟਸੇਵੀ	TG	Maritime	6.426	1.213	56
+Olympia	ਓਲੰਪੀਆ	US	Washington	47.045	-122.902	56
+Serowe	ਸੇਰੋਵੇ	BW	Central	-22.388	26.711	56
+Shibirghān	ਸ਼ਿਬਿਰਘਾਨ	AF	Jowzjan	36.668	65.753	56
+Rumonge	ਰੁਮੌਂਗੇ	BI	Rumonge	-3.974	29.439	56
+Nuevo Casas Grandes	નુએવો કાસ ગ્રાન્ડેસ	MX	Chihuahua	30.416	-107.912	56
+San Fernando	ਸੈਨ ਫਰਨਾਂਡੋ	TT	San Fernando	10.280	-61.468	55
+Beledweyne	ਬੇਲੇਦਵੇਇਨ	SO	Hiiraan	4.736	45.204	55
+Tønsberg	ਟੋਨਸਬਰਗ	NO	Vestfold	59.268	10.408	55
+Kottayam	કોટ્ટયમ	IN	Kerala	9.587	76.521	55
+Bossangoa	ਬੋਸਾਂਗੋਆ	CF	Ouham	6.493	17.455	55
+Aïn Defla	ਅਾਇਨ ਡੇਫਲਾ	DZ	Aïn Defla	36.264	1.968	55
+Pazardzhik	ਪਾਜਾਰਜ਼ੀਕ	BG	Pazardzhik	42.199	24.333	55
+Challakere	ચાલાકેર	IN	Karnataka	14.318	76.652	55
+Zouérat	ਜੂਏਰਾਤ	MR	Tiris Zemmour	22.735	-12.471	55
+Kalasin	ਕਾਲਾਸਿਨ	TH	Kalasin	16.433	103.507	55
+Kaga-Bandoro	ਕਾਗਾ-ਬੰਡੋਰੋ	CF	Nana-Grébizi	6.990	19.187	55
+Luang Prabang	ਲੁਆਂਗ ਪਰਾਬਾਂਗ	LA	Luang Prabang Province	19.893	102.153	55
+Caxito	ਕੈਕਸਿਟੋ	AO	Bengo	-8.578	13.664	55
+Jinotega	ਜਿਨੋਟੇਗਾ	NI	Jinotega Department	13.091	-86.002	55
+Waterloo	વોટરલૂ	SL	Western Area	8.339	-13.071	55
+Cuenca	ਕੁਐਂਕਾ	ES	Castille-La Mancha	40.067	-2.133	55
+San José de las Lajas	ਸੈਨ ਹੋਸੇ ਡੇ ਲਾਸ ਲਾਹਾਸ	CU	Mayabeque	22.961	-82.152	55
+Jelgava	ਜੇਲਗਾਵਾ	LV	Jelgava	56.650	23.713	55
+Odienné	ਓਡੀਏਨ	CI	Denguélé District	9.505	-7.564	55
+Giurgiu	ਗਿਉਰਜਿਉ	RO	Giurgiu County	43.887	25.963	55
+Sihor	સિહોર	IN	Gujarat	21.711	71.962	55
+Huacho	Uacho	PE	Lima region	-11.117	-77.606	55
+Huacho	ਹੁਆਚੋ	PE	Lima region	-11.117	-77.606	55
+Deglur	ડેગલુર	IN	Maharashtra	18.548	77.577	54
+Nelson	ਨੈਲਸਨ	NZ	Nelson Region	-41.271	173.284	54
+Az̧ Z̧a‘āyin	ਅਜ਼ ਜ਼ਾਇਨ	QA	Al Daayen	25.577	51.483	54
+Richland	રિચલેન્ડ	US	Washington	46.286	-119.284	54
+Eldorado	ਐਲਡੋਰਾਡੋ	AR	Misiones	-26.405	-54.618	54
+Koumra	ਕੋਮਰਾ	TD	Mandoul	8.916	17.550	54
+Diffa	ਡਿੱਫਾ	NE	Diffa	13.315	12.611	54
+Bangassou	ਬੰਗਾਸੂ	CF	Mbomou	4.741	22.818	54
+Kanakapura	ਕਨਕਪੁਰਾ	IN	Karnataka	12.547	77.420	54
+Kanakapura	કનકપુરા	IN	Karnataka	12.547	77.420	54
+Umred	ઉમરેડ	IN	Maharashtra	20.854	79.325	54
+Ottapalam	ઓટ્ટાપાલમ	IN	Kerala	10.774	76.378	54
+Mongo	ਮੋਂਗੋ	TD	Guéra	12.185	18.688	54
+Charikar	ਚਾਰੀਕਾਰ	AF	Parwan	35.014	69.171	54
+Safaga	સફાગા	EG	Red Sea	26.749	33.939	54
+Kongoussi	ਕੋਂਗੌਸੀ	BF	Centre-Nord	13.326	-1.535	54
+Anapa	ਅਨਾਪਾ	RU	Krasnodar Krai	44.895	37.316	54
+El Kef	ਐਲ ਕੇਫ	TN	Kef Governorate	36.174	8.705	54
+Évora	ਈਵੋਰਾ	PT	Évora	38.566	-7.904	54
+Suphan Buri	ਸੁਫਾਨ ਬੁਰੀ	TH	Suphan Buri	14.474	100.122	53
+São Tomé	ਸਾਓ ਤੋਮੇ	ST	São Tomé Island	0.338	6.730	53
+Ayodhya	ਅਯੋਧਿਆ	IN	Uttar Pradesh	26.799	82.205	53
+Ayodhya	અયોધ્યા	IN	Uttar Pradesh	26.799	82.205	53
+Natitingou	ਨਾਤਿਤਿੰਗੂ	BJ	Atakora	10.304	1.380	53
+Arsikere	આર્સીકેર	IN	Karnataka	13.314	76.257	53
+Phaltan	ફલટણ	IN	Maharashtra	17.991	74.432	53
+Bitlis	ਬਿਟਲਿਸ	TR	Bitlis	38.401	42.108	53
+Swakopmund	ਸਵਾਕੋਪਮੁਂਡ	NA	Erongo Region	-22.678	14.527	53
+Acre	એકર	IL	Northern District	32.928	35.076	53
+San José del Guaviare	ਸੈਨ ਜੋਸੇ ਡੇਲ ਗੁਆਵਿਆਰੇ	CO	Guaviare Department	2.568	-72.640	53
+Colcapirhua	કોલ્કાપીરહુઆ	BO	Cochabamba	-17.386	-66.238	53
+Río Grande	ਰਿਓ ਗ੍ਰਾਂਡੇ	AR	Tierra del Fuego	-53.788	-67.710	53
+Pursat	ਪੁਰਸਾਤ	KH	Pursat	12.539	103.919	52
+Burlington	બર્લિંગ્ટન	US	North Carolina	36.096	-79.438	52
+Al ‘Azīzīyah	ਅਲ ਅਜ਼ੀਜ਼ਿਆ	LY	Al Jafarah	32.532	13.018	52
+Zalău	ਜ਼ਾਲਾਉ	RO	Sălaj County	47.200	23.050	52
+Kakata	ਕਾਕਤਾ	LR	Margibi County	6.531	-10.354	52
+Mudhol	મુધોલ	IN	Karnataka	16.334	75.283	52
+Tres Arroyos	ਟ੍ਰੇਸ ਅਰੋਓਸ	AR	Buenos Aires	-38.377	-60.276	52
+Sar-e Pul	ਸਾਰ-ਏ ਪੁਲ	AF	Sar-e Pol Province	36.215	65.932	52
+Ta Khmau	ਤਾ ਖਮਾਓ	KH	Kandal	11.483	104.950	52
+Jūrmala	ਜੁਰਮਾਲਾ	LV	Jūrmala	56.968	23.770	52
+Huamantla	Uamantla	MX	Tlaxcala	19.315	-97.925	52
+Huamantla	uamantoura	MX	Tlaxcala	19.315	-97.925	52
+Gjilan	ਗਜਿਲਾਨ	XK	Gjilan	42.460	21.470	52
+Usulután	ਉਸੁਲੁਤਾਨ	SV	Usulutan	13.345	-88.440	52
+Sa'dah	ਸਾਦਾ	YE	Şa‘dah	16.940	43.764	52
+Palm Desert	પામ ડેઝર્ટ	US	California	33.723	-116.377	52
+Devakottai	દેવકોટ્ટાઈ	IN	Tamil Nadu	9.947	78.823	52
+Joplin	જોપ્લિન	US	Missouri	37.084	-94.513	52
+Mahdia	ਮਾਹਦੀਆ	TN	Mahdia Governorate	35.505	11.062	52
+Léo	ਲਿਓ	BF	Centre-Ouest	11.100	-2.107	52
+Maha Sarakham	ਮਾਹਾ ਸਾਰਖਾਮ	TH	Maha Sarakham	16.185	103.301	52
+Jendouba	ਜੇਂਡੋਬਾ	TN	Jendouba Governorate	36.501	8.780	51
+Bol	ਬੋਲ	TD	Lac	13.467	14.714	51
+Coronel Oviedo	ਕੋਰੋਨੇਲ ਓਵਿਏਡੋ	PY	Caaguazú Department	-25.446	-56.439	51
+Krujë	ਕ੍ਰੁਆ	AL	Durrës County	41.509	19.793	51
+Sidlaghatta	સિદલાઘટ્ટા	IN	Karnataka	13.389	77.864	51
+Gostivar	ਗੋਸਤੀਵਾਰ	MK	Gostivar	41.796	20.908	51
+Whangarei	uangarei	NZ	Northland	-35.732	174.324	51
+Whangarei	ਵ੍ਹਾਂਗਰੇਈ	NZ	Northland	-35.732	174.324	51
+Buckeye	બ્યુકેય	US	Arizona	33.370	-112.584	51
+Phra Nakhon Si Ayutthaya	ਫ੍ਰਾ ਨਾਖੋਨ ਸੀ ਅਯੁੱਥਯਾ	TH	Phra Nakhon Si Ayutthaya	14.352	100.577	51
+Boende	ਬੋਐਂਡੇ	CD	Tshuapa	-0.282	20.881	51
+Yerba Buena	ਯਰਬਾ ਬੁਏਨਾ	AR	Tucuman	-26.813	-65.295	51
+Mao	ਮਾਓ	TD	Kanem	14.123	15.312	51
+Phetchabun	ਫੇਤਚਾਬੁਨ	TH	Phetchabun	16.419	101.161	51
+Saint Croix	ਸੇਂਟ ਕ੍ਰੌਈਕਸ	VI	Saint Croix Island	17.728	-64.747	51
+Skien	ਸਕਿਅਨ	NO	Telemark	59.210	9.609	51
+Ambatondrazaka	ਅੰਬਾਤੋਂਦ੍ਰਾਜਾਕਾ	MG	Alaotra Mangoro	-17.833	48.417	50
+Bindura	ਬਿੰਦੁਰਾ	ZW	Mashonaland Central	-17.302	31.331	50
+Mochudi	ਮੋਚੁਡੀ	BW	Kgatleng	-24.417	26.150	50
+Harrisburg	ਹੈਰਿਸਬਰਗ	US	Pennsylvania	40.274	-76.884	50
+Poway	પોવે	US	California	32.963	-117.036	50
+Jihlava	ਜਿਹਲਾਵਾ	CZ	Vysocina	49.396	15.591	50
+Sfântu Gheorghe	ਸਫਾਂਤੁ ਘੇਓਰਘੇ	RO	Covasna County	45.867	25.783	50
+Moyobamba	ਮੋਯੋਬੰਬਾ	PE	San Martín Department	-6.034	-76.974	50
+Ali Sabih	ਅਲੀ ਸਾਬਿਹ	DJ	Ali Sabieh	11.156	42.712	50
+Hpa-An	ਹਪਾ-ਆਨ	MM	Kayin State	16.890	97.635	50
+Juigalpa	ਜੁਇਗਲਪਾ	NI	Chontales Department	12.106	-85.365	50
+Uauá		BR	Bahia	-9.841	-39.482	24
+Uarini		BR	Amazonas	-2.990	-65.108	15
+Uacon		PH	Central Luzon	15.679	119.940	3
+Uayma		MX	Yucatán	20.717	-88.317	3
+Uayalceh de Peón		MX	Yucatán	20.693	-89.595	2
+Uad Damran		EH		27.462	-12.992	1
+Uamai Number 1		PG	Gulf Province	-8.050	145.883	1
+Ualá		PA	Darién	8.986	-78.061	1
+Uaboe		NR	Uaboe District	-0.514	166.924	0
+Uaba		AO	Huíla	-13.874	14.890	0
+Uamba		AO	Uíge	-7.320	16.167	0
+Uando Mucaba		AO	Uíge	-7.048	14.997	0

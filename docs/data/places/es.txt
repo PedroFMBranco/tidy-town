@@ -1,0 +1,836 @@
+Istanbul	Estambul	TR	Istanbul	41.014	28.950	15702
+Berlin	Estat de Berlin	DE	State of Berlin	52.524	13.411	3426
+İzmir	Esmirna	TR	İzmir Province	38.413	27.138	2938
+Damascus	Esh Sham	SY	Damascus Governorate	33.510	36.291	1569
+Isfahan	Esfahan	IR	Isfahan	32.652	51.675	1547
+Isfahan	Esfahano	IR	Isfahan	32.652	51.675	1547
+Isfahan	Esfehan	IR	Isfahan	32.652	51.675	1547
+Isfahan	Espahan	IR	Isfahan	32.652	51.675	1547
+Isfahan	esaphahana	IR	Isfahan	32.652	51.675	1547
+Isfahan	esufahan	IR	Isfahan	32.652	51.675	1547
+Stockholm	Estocolm	SE	Stockholm	59.329	18.069	1515
+Stockholm	Estocolme	SE	Stockholm	59.329	18.069	1515
+Stockholm	Estocolmo	SE	Stockholm	59.329	18.069	1515
+Stockholm	Estocolmu	SE	Stockholm	59.329	18.069	1515
+Stockholm	Estokolma	SE	Stockholm	59.329	18.069	1515
+Stockholm	Estokolmo	SE	Stockholm	59.329	18.069	1515
+Volgograd	Estalingrado	RU	Volgograd Oblast	48.714	44.498	1014
+Esenyurt		TR	Istanbul	41.027	28.677	984
+Esenyurt	Esenjurt	TR	Istanbul	41.027	28.677	984
+Esenyurt	Eskiyuz	TR	Istanbul	41.027	28.677	984
+Eskişehir		TR	Eskişehir	39.777	30.521	922
+Eskişehir	Eski Shahr	TR	Eskişehir	39.777	30.521	922
+Eskişehir	Eski Shehir	TR	Eskişehir	39.777	30.521	922
+Eskişehir	Eski shehr	TR	Eskişehir	39.777	30.521	922
+Eskişehir	Eski-chehir	TR	Eskişehir	39.777	30.521	922
+Eskişehir	Eskischehir	TR	Eskişehir	39.777	30.521	922
+Eskişehir	Eskisechir	TR	Eskişehir	39.777	30.521	922
+Eskişehir	Eskisechiras	TR	Eskişehir	39.777	30.521	922
+Eskişehir	Eskiseher	TR	Eskişehir	39.777	30.521	922
+Eskişehir	Eskisehira	TR	Eskişehir	39.777	30.521	922
+Eskişehir	Eskisheher	TR	Eskişehir	39.777	30.521	922
+Eskişehir	Eskishekhir	TR	Eskişehir	39.777	30.521	922
+Eskişehir	esakisehara	TR	Eskişehir	39.777	30.521	922
+Eskişehir	eseukisyehileu	TR	Eskişehir	39.777	30.521	922
+Eskişehir	eskishehiri	TR	Eskişehir	39.777	30.521	922
+Eskişehir	esukishehiru	TR	Eskişehir	39.777	30.521	922
+Santo Domingo Este	Este	DO	Santo Domingo Province	18.485	-69.848	700
+Suez	Es Suweis	EG	Suez	29.974	32.526	700
+Osogbo	Eshogbo	NG	Osun State	7.771	4.557	645
+Stuttgart	Estugarda	DE	Baden-Wurttemberg	48.782	9.177	613
+Essen		DE	North Rhine-Westphalia	51.457	7.012	593
+Essen	Esen	DE	North Rhine-Westphalia	51.457	7.012	593
+Essen	Esenas	DE	North Rhine-Westphalia	51.457	7.012	593
+Essen	Esene	DE	North Rhine-Westphalia	51.457	7.012	593
+Essen	Eseno	DE	North Rhine-Westphalia	51.457	7.012	593
+Essen	esena	DE	North Rhine-Westphalia	51.457	7.012	593
+Essen	eseni	DE	North Rhine-Westphalia	51.457	7.012	593
+Asmara	Əsməra	ER	Maekel	15.338	38.932	564
+Astrakhan	Əsterkhan	RU	Astrakhan Oblast	46.350	48.041	534
+Esenler		TR	Istanbul	41.044	28.876	520
+Skopje	Escopia	MK	Grad Skopje	41.996	21.431	475
+Esna		EG	Qena	25.293	32.554	463
+Esna	Esneh	EG	Qena	25.293	32.554	463
+Ciudad General Escobedo	Escobedo	MX	Nuevo León	25.797	-100.318	455
+Eslamshahr		IR	Tehran	35.552	51.235	450
+Eslamshahr	Eslamchahr	IR	Tehran	35.552	51.235	450
+Eslamshahr	Eslamsaher	IR	Tehran	35.552	51.235	450
+Eslamshahr	Eslamschahr	IR	Tehran	35.552	51.235	450
+Zagazig	Es Zaqiziq	EG	Sharqia	30.588	31.502	430
+Szczecin	Estetino	PL	West Pomerania	53.429	14.553	396
+Szczecin	Estettin	PL	West Pomerania	53.429	14.553	396
+Aswān	Es-Suan	EG	Aswan	24.091	32.899	380
+Aswān	Eswan	EG	Aswan	24.091	32.899	380
+Espoo		FI	Uusimaa	60.205	24.652	324
+Espoo	Esbo	FI	Uusimaa	60.205	24.652	324
+Espoo	esupo	FI	Uusimaa	60.205	24.652	324
+Ciudad del Este	Este	PY	Alto Paraná Department	-25.504	-54.651	302
+Strasbourg	Estrasborg	FR	Grand Est	48.584	7.746	275
+Strasbourg	Estrasbou	FR	Grand Est	48.584	7.746	275
+Strasbourg	Estrasburg	FR	Grand Est	48.584	7.746	275
+Strasbourg	Estrasburgo	FR	Grand Est	48.584	7.746	275
+Strasbourg	Estrasburgu	FR	Grand Est	48.584	7.746	275
+Eixample	Esample	ES	Catalonia	41.389	2.162	266
+Tampines Estate	Estate	SG		1.358	103.940	265
+Santiago del Estero	Estero	AR	Santiago del Estero	-27.800	-64.263	252
+Varāmīn	Esfandabad	IR	Tehran	35.324	51.646	226
+Esmeraldas		EC	Esmeraldas	0.959	-79.654	219
+Salzburg	Estado de Salzburgo	AT	Salzburg	47.799	13.044	158
+Escuintla		GT	Escuintla	14.301	-90.788	156
+Escuintla	Esquintla	GT	Escuintla	14.301	-90.788	156
+Escuintla	esukuintora	GT	Escuintla	14.301	-90.788	156
+As Samawah	Es-Samava	IQ	Muthanna	31.332	45.294	153
+As Samawah	Əs-Səmavə	IQ	Muthanna	31.332	45.294	153
+Bukit Merah Estate	Estate	SG		1.284	103.823	151
+Escondido		US	California	33.119	-117.086	151
+Escondido	Eskondida	US	California	33.119	-117.086	151
+Escondido	Eskondidas	US	California	33.119	-117.086	151
+Escondido	Eskondido	US	California	33.119	-117.086	151
+Escondido	Eskontinto	US	California	33.119	-117.086	151
+Escondido	eseukondido	US	California	33.119	-117.086	151
+Escondido	eskanadido	US	California	33.119	-117.086	151
+Escondido	eskandido	US	California	33.119	-117.086	151
+Escondido	eskeantidea	US	California	33.119	-117.086	151
+Escondido	eskon dido	US	California	33.119	-117.086	151
+Escondido	eskontito	US	California	33.119	-117.086	151
+Escondido	esukondido	US	California	33.119	-117.086	151
+Tyre	Es Sur	LB	South Governorate	33.273	35.194	135
+East Los Angeles	Este de Los Angeles	US	California	34.024	-118.172	126
+As Sinbillāwayn	Es Simbillawein	EG	Dakahlia	30.883	31.463	124
+Stara Zagora	Eski Zagra	BG	Stara Zagora	42.432	25.643	122
+Ezeiza	eseisa	AR	Buenos Aires	-34.854	-58.525	115
+Esuk Oron		NG	Akwa Ibom State	4.803	8.253	112
+Sembawang Estate	Estate	SG		1.451	103.829	110
+As Salţ	Es Salt	JO	Balqa	32.039	35.727	108
+Queenstown Estate	Estate	SG		1.294	103.802	101
+Medina Estates	Estates	GH	Greater Accra	5.666	-0.163	101
+Escalante		PH	Western Visayas	10.840	123.499	97
+Escalante	Escalante City	PH	Western Visayas	10.840	123.499	97
+Escalante	Escalante Lakanbalen	PH	Western Visayas	10.840	123.499	97
+Estelí		NI	Estelí Department	13.093	-86.356	96
+Estelí	eseutelli	NI	Estelí Department	13.093	-86.356	96
+Estelí	esuteri	NI	Estelí Department	13.093	-86.356	96
+Asheville	Eshvil	US	North Carolina	35.601	-82.554	95
+Ozerki	Estacao Oserki	RU	St. Petersburg	60.039	30.311	95
+Esslingen		DE	Baden-Wurttemberg	48.740	9.305	92
+Esslingen	Eslinga	DE	Baden-Wurttemberg	48.740	9.305	92
+Esslingen	Eslingen	DE	Baden-Wurttemberg	48.740	9.305	92
+Esslingen	Esslingen am Neckar	DE	Baden-Wurttemberg	48.740	9.305	92
+Esslingen	Eszlingen	DE	Baden-Wurttemberg	48.740	9.305	92
+Esslingen	Eszlingen am Neckar	DE	Baden-Wurttemberg	48.740	9.305	92
+Eslāmābād-e Gharb		IR	Kermanshah Province	34.109	46.530	91
+Esmeraldas		BR	Minas Gerais	-19.762	-44.314	86
+Essaouira		MA	Marrakesh-Safi	31.512	-9.770	85
+Essaouira	Es Suira	MA	Marrakesh-Safi	31.512	-9.770	85
+Essaouira	Es-Suvejra	MA	Marrakesh-Safi	31.512	-9.770	85
+Essaouira	Esauira	MA	Marrakesh-Safi	31.512	-9.770	85
+Essaouira	Essauira	MA	Marrakesh-Safi	31.512	-9.770	85
+Essaouira	es'sa'ura	MA	Marrakesh-Safi	31.512	-9.770	85
+Essaouira	esau-ila	MA	Marrakesh-Safi	31.512	-9.770	85
+Yessentuki	Essentuki	RU	Stavropol Kray	44.048	42.856	81
+Midyat	Estil	TR	Mardin	37.419	41.339	76
+Esteio		BR	Rio Grande do Sul	-29.861	-51.179	76
+Ash Shuhadā’	Esh-Shuhada	EG	Monufia	30.597	30.899	76
+Osijek	Esseg	HR	County of Osijek-Baranja	45.551	18.694	76
+Osijek	Essegg	HR	County of Osijek-Baranja	45.551	18.694	76
+Osijek	Essek	HR	County of Osijek-Baranja	45.551	18.694	76
+Osijek	Eszek	HR	County of Osijek-Baranja	45.551	18.694	76
+Yoshikawa	Esikava	JP	Saitama	35.892	139.842	73
+Esbjerg		DK	South Denmark	55.470	8.452	72
+Esbjerg	Esber	DK	South Denmark	55.470	8.452	72
+Esbjerg	Esberg	DK	South Denmark	55.470	8.452	72
+Esbjerg	Esbjaerg	DK	South Denmark	55.470	8.452	72
+Esbjerg	Esbjerga	DK	South Denmark	55.470	8.452	72
+Esbjerg	Esbjergas	DK	South Denmark	55.470	8.452	72
+Esbjerg	Esbyerq	DK	South Denmark	55.470	8.452	72
+Esbjerg	esbieri	DK	South Denmark	55.470	8.452	72
+Esbjerg	eseubieleu	DK	South Denmark	55.470	8.452	72
+Esbjerg	esubyau	DK	South Denmark	55.470	8.452	72
+Eskilstuna		SE	Södermanland	59.367	16.508	67
+Eskilstuna	Eshilstruna	SE	Södermanland	59.367	16.508	67
+Eskilstuna	Eskil'stuna	SE	Södermanland	59.367	16.508	67
+Eskilstuna	Eskilstiuna	SE	Södermanland	59.367	16.508	67
+Eskilstuna	Eskilstjuna	SE	Södermanland	59.367	16.508	67
+Eskilstuna	Eskilstouna	SE	Södermanland	59.367	16.508	67
+Eskilstuna	eseukilseutuna	SE	Södermanland	59.367	16.508	67
+Eskilstuna	eshirusutouna	SE	Södermanland	59.367	16.508	67
+Estepona		ES	Andalusia	36.428	-5.146	67
+Estepona	esutepona	ES	Andalusia	36.428	-5.146	67
+Castellammare di Stabia	Estabia	IT	Campania	40.702	14.487	66
+Souq Sebt Oulad Nemma	Es Sebt	MA	Beni Mellal-Khenifra	32.297	-6.703	66
+Estância		BR	Sergipe	-11.268	-37.438	65
+Padre Hurtado	Estacion Padre Hurtado	CL	Santiago Metropolitan	-33.568	-70.806	63
+Ashford	Eshford	GB	England	51.146	0.874	63
+Escada		BR	Pernambuco	-8.359	-35.224	62
+Morada Nova	Espirito Santo	BR	Ceará	-5.107	-38.373	62
+Aş Şaff	Es Saff	EG	Giza	29.565	31.281	62
+Sviblovo	Estacao Sviblovo	RU	Moscow	55.850	37.633	60
+Esfarāyen		IR	North Khorasan	37.076	57.510	59
+As-Suwayda	Es-Suvejda	SY	Suwayda	32.709	36.570	59
+As-Suwayda	Əs-Sueveyda	SY	Suwayda	32.709	36.570	59
+As-Suwayda	Əs-Süveyda	SY	Suwayda	32.709	36.570	59
+Espinal		CO	Tolima Department	4.149	-74.884	56
+Eschweiler		DE	North Rhine-Westphalia	50.819	6.272	56
+Eschweiler	Eshvajler	DE	North Rhine-Westphalia	50.819	6.272	56
+Eschweiler	Esvayler	DE	North Rhine-Westphalia	50.819	6.272	56
+Eschweiler	Esveilere	DE	North Rhine-Westphalia	50.819	6.272	56
+Eschweiler	Esveileris	DE	North Rhine-Westphalia	50.819	6.272	56
+Eschweiler	Esveilers	DE	North Rhine-Westphalia	50.819	6.272	56
+Eschweiler	eshuvuaira	DE	North Rhine-Westphalia	50.819	6.272	56
+Eschweiler	eshvaileri	DE	North Rhine-Westphalia	50.819	6.272	56
+Eschweiler	esyubailleo	DE	North Rhine-Westphalia	50.819	6.272	56
+Estancia		PH	Western Visayas	11.455	123.152	55
+Estancia	Estacia	PH	Western Visayas	11.455	123.152	55
+Estancia	Estancia Town	PH	Western Visayas	11.455	123.152	55
+As Sāḩil	Es Sahil	EG	Asyut	27.063	31.344	54
+Ålesund	Estrecio Anguilla	NO	Møre og Romsdal	62.472	6.155	53
+Esher		GB	England	51.370	-0.367	52
+Estância Velha		BR	Rio Grande do Sul	-29.648	-51.174	51
+Speyer	Espira	DE	Rheinland-Pfalz	49.321	8.431	50
+Stare misto	Eski seer	UA	Crimea	44.947	34.109	50
+eSikhaleni		ZA	KwaZulu-Natal	-28.871	31.900	49
+Esplugues de Llobregat		ES	Catalonia	41.377	2.088	46
+Esperanza		DO	Valverde Province	19.585	-70.985	42
+Esperantina		BR	Piauí	-3.902	-42.234	41
+Espírito Santo do Pinhal		BR	São Paulo	-22.196	-46.749	40
+Essex		US	Maryland	39.309	-76.475	39
+Es Senia		DZ	Oran	35.648	-0.624	39
+Esperanza		MX	Sonora	27.580	-109.931	39
+Esplanada		BR	Bahia	-11.796	-37.945	38
+Esch-sur-Alzette		LU	Esch-sur-Alzette	49.496	5.981	37
+Estahbān		IR	Fars	29.127	54.042	36
+Esperanza		AR	Santa Fe	-31.450	-60.932	36
+Esim		GH	Western	4.866	-2.242	35
+Esposende		PT	Braga	41.536	-8.782	35
+Estreito		BR	Maranhão	-6.556	-47.441	33
+Esik		KZ	Almaty Region	43.355	77.452	33
+Espinho		PT	Aveiro	41.008	-8.641	33
+Estrela		BR	Rio Grande do Sul	-29.502	-51.966	32
+Esperança		BR	Paraíba	-7.033	-35.857	31
+Estero		US	Florida	26.438	-81.807	31
+Escuinapa de Hidalgo		MX	Sinaloa	22.835	-105.778	31
+Espinosa		BR	Minas Gerais	-14.926	-42.819	30
+Eshtehārd		IR	Alborz Province	35.725	50.366	30
+Escárcega		MX	Campeche	18.609	-90.745	29
+Espigão dOeste		BR	Rondônia	-11.525	-61.013	29
+Esztergom		HU	Komárom-Esztergom	47.793	18.741	29
+Esquel		AR	Chubut	-42.911	-71.319	28
+Eséka		CM	Centre	3.650	10.767	28
+Estcourt		ZA	KwaZulu-Natal	-29.013	29.866	26
+Esquina		AR	Corrientes	-30.015	-59.529	26
+Espelkamp		DE	North Rhine-Westphalia	52.381	8.623	26
+Espargos		CV	Sal	16.755	-22.945	24
+Estrela		BR	Rio Grande do Sul	-28.061	-50.938	24
+Espera Feliz		BR	Minas Gerais	-20.650	-41.907	24
+Estoril		PT	Lisbon	38.706	-9.398	24
+Estácio		BR	Rio de Janeiro	-22.918	-43.204	23
+Estrella		ES	Madrid	40.414	-3.666	23
+Eschborn		DE	Hesse	50.143	8.571	22
+Esparreguera		ES	Catalonia	41.538	1.870	22
+Esquilino		IT	Lazio	41.899	12.514	21
+Essendon		AU	Victoria	-37.750	144.911	21
+Essling		AT	Vienna	48.213	16.524	21
+Eschwege		DE	Hesse	51.184	10.053	21
+Esquías		HN	Comayagua Department	14.744	-87.371	21
+Esquipulas		GT	Chiquimula	14.566	-89.352	21
+Esmeralda		CU	Camagüey	21.852	-78.117	20
+Eselsberg		DE	Baden-Wurttemberg	48.410	9.951	19
+Eslöv		SE	Skåne	55.839	13.304	19
+Eslöv	Esloev	SE	Skåne	55.839	13.304	19
+Esperantinópolis		BR	Maranhão	-4.877	-44.882	18
+Escuque		VE	Trujillo	9.297	-70.672	18
+Eslam Qaleh		AF	Herat	34.667	61.067	18
+Espoonlahti		FI	Uusimaa	60.151	24.653	18
+Eshowe		ZA	KwaZulu-Natal	-28.886	31.470	18
+Esquimalt		CA	British Columbia	48.436	-123.412	18
+Estreito		BR	Maranhão	-5.783	-43.250	18
+Esperanza		PH	Bicol Region	11.736	124.042	18
+Este		IT	Veneto	45.223	11.664	17
+Estelle		US	Louisiana	29.846	-90.107	16
+Estrela de Alagoas		BR	Alagoas	-9.390	-36.760	16
+Espumoso		BR	Rio Grande do Sul	-28.725	-52.850	16
+Esparza		CR	Puntarenas Province	9.992	-84.666	16
+Espiye		TR	Giresun	40.947	38.703	15
+Estella-Lizarra		ES	Navarre	42.672	-2.032	14
+Esperance		AU	Western Australia	-33.859	121.892	14
+Esil		KZ	Aqmola	51.955	66.408	14
+Esneux		BE	Wallonia	50.536	5.568	13
+Esgueira		PT	Aveiro	40.649	-8.629	13
+Esenguly		TM	Balkan	37.468	53.980	13
+Espartinas		ES	Andalusia	37.382	-6.126	13
+Estepa		ES	Andalusia	37.293	-4.879	13
+Escanaba		US	Michigan	45.745	-87.065	12
+Estación Manuel		MX	Tamaulipas	22.729	-98.322	12
+Escazú		CR	San José	9.919	-84.140	12
+Essau		GM	North Bank	13.484	-16.535	12
+Espita		MX	Yucatán	21.011	-88.307	12
+Espergærde		DK	Capital Region	55.995	12.547	12
+Estiva		BR	Minas Gerais	-22.463	-46.017	12
+Esmoriz		PT	Aveiro	40.958	-8.628	11
+Estiva Gerbi		BR	São Paulo	-22.271	-46.945	11
+Estevan		CA	Saskatchewan	49.133	-102.984	11
+Essenbach		DE	Bavaria	48.613	12.218	11
+Eşme		TR	Uşak	38.400	28.969	11
+Esquipulas del Norte		HN	Olancho Department	15.300	-86.533	11
+Espírito Santo		BR	Rio Grande do Norte	-6.332	-35.309	11
+Esperanza		CU	Villa Clara Province	22.446	-80.096	10
+Española		US	New Mexico	35.991	-106.081	10
+Essex Junction		US	Vermont	44.491	-73.111	10
+Essen		BE	Flanders	51.468	4.469	10
+Eslāmābād		IR	Tehran	35.560	51.519	10
+Escuintla		MX	Chiapas	15.319	-92.658	10
+Escaudain		FR	Hauts-de-France	50.333	3.344	9
+Estrela d'Oeste		BR	São Paulo	-20.288	-50.401	9
+Estremoz		PT	Évora	38.844	-7.586	9
+Estreito de Câmara de Lobos		PT	Madeira	32.661	-17.000	9
+Estaimpuis		BE	Wallonia	50.705	3.268	9
+Eslohe		DE	North Rhine-Westphalia	51.254	8.169	9
+Eschenbach		CH	Saint Gallen	47.240	8.922	9
+Eshkanān		IR	Fars	27.229	53.608	9
+Estanzuela		GT	Zacapa	14.998	-89.573	9
+Eskiarab		UZ	Fergana	40.370	71.419	9
+Estômbar		PT	Faro	37.146	-8.485	9
+Esashi		JP	Hokkaido	44.935	142.585	9
+Es Molinar		ES	Balearic Islands	39.561	2.675	8
+Estói		PT	Faro	37.095	-7.894	8
+Essex		CA	Ontario	42.175	-82.825	8
+Essen		DE	Lower Saxony	52.723	7.937	8
+Esashi		JP	Hokkaido	41.863	140.127	8
+Essey-lès-Nancy		FR	Grand Est	48.705	6.227	8
+Esperanza		MX	Puebla	18.859	-97.376	8
+Estinnes-au-Val		BE	Wallonia	50.410	4.105	8
+Escalon		US	California	37.798	-120.998	8
+Esperantina		BR	Tocantins	-5.343	-48.511	7
+Es Castell		ES	Balearic Islands	39.878	4.290	7
+Eslāmīyeh		IR	South Khorasan Province	34.046	58.220	7
+Es Somaa		TN	Nabeul Governorate	36.544	10.781	7
+Eston		GB	England	54.559	-1.143	7
+Esens		DE	Lower Saxony	53.649	7.613	7
+Estrela do Sul		BR	Minas Gerais	-18.746	-47.693	7
+Esqueda		MX	Sonora	30.727	-109.588	7
+Estación Bamoa		MX	Sinaloa	25.707	-108.313	7
+Espírito Santo do Dourado		BR	Minas Gerais	-22.046	-45.951	7
+Estación Santa Engracia		MX	Tamaulipas	24.015	-99.202	7
+Esparragal		ES	Murcia	38.033	-1.083	6
+Essingen		DE	Baden-Wurttemberg	48.809	10.028	6
+Estación Naranjo		MX	Sinaloa	25.806	-108.481	6
+Estes Park		US	Colorado	40.377	-105.522	6
+Esentepe		TR	İzmir Province	38.512	27.062	6
+Esperanza		PH	Caraga	8.677	125.647	6
+Escalquens		FR	Occitanie	43.518	1.561	6
+Estherville		US	Iowa	43.402	-94.833	6
+Esperanza		PH	Soccsksargen	6.723	124.520	6
+Estaires		FR	Hauts-de-France	50.646	2.728	6
+Estancias de Florida		PR	Florida	18.367	-66.570	6
+Eslāmābād		IR	Hormozgan	27.384	57.162	6
+Esbly		FR	Île-de-France	48.905	2.812	6
+Estebanía		DO	Azua Province	18.458	-70.644	6
+Estação		BR	Rio Grande do Sul	-27.911	-52.260	6
+Esperalvillo		DO	Monte Plata Province	18.815	-70.036	5
+Espoonlahden keskus		FI	Uusimaa	60.150	24.655	5
+Eskhar		UA	Kharkiv	49.797	36.590	5
+Eslāmābād		IR	Khuzestan	32.303	48.516	5
+Esperanza		PH	Central Visayas	10.700	124.314	5
+Estación Camet		AR	Buenos Aires	-37.889	-57.606	5
+Esterwegen		DE	Lower Saxony	52.993	7.633	5
+Estavayer-le-Lac		CH	Fribourg	46.849	6.846	5
+Estación de Cártama		ES	Andalusia	36.733	-4.617	5
+Esfahlān		IR	East Azerbaijan	37.993	46.110	5
+Estenfeld		DE	Bavaria	49.829	10.006	5
+Essesteijn		NL	South Holland	52.085	4.373	5
+Espenau		DE	Hesse	51.397	9.470	5
+Essington		GB	England	52.629	-2.058	5
+Eslāmābād		IR	Tehran	35.626	51.299	5
+Espigão Alto do Iguaçu		BR	Paraná	-25.425	-52.840	5
+Escalerillas		MX	San Luis Potosí	22.112	-101.073	5
+Espakeh		IR	Sistan and Baluchestan	26.840	60.173	5
+Espanola		CA	Ontario	46.258	-81.766	5
+Espalion		FR	Occitanie	44.522	2.763	5
+Eschau		FR	Grand Est	48.489	7.716	5
+Esquivias		ES	Castille-La Mancha	40.104	-3.767	5
+Estanzuela		MX	Veracruz	19.461	-96.858	4
+Esvres		FR	Centre-Val de Loire	47.285	0.786	4
+Estacion		PH	Central Luzon	15.699	120.608	4
+Estrella		PH	Central Luzon	15.750	121.033	4
+Eschen		LI	Eschen	47.211	9.522	4
+Esporles		ES	Balearic Islands	39.668	2.579	4
+Eşfahānak		IR	Isfahan	32.566	51.750	4
+Estipona		PH	Central Luzon	15.590	120.638	4
+Escautpont		FR	Hauts-de-France	50.419	3.553	4
+Espírito Santo do Turvo		BR	São Paulo	-22.692	-49.430	4
+Eschau		DE	Bavaria	49.819	9.259	4
+Estanislao del Campo		AR	Formosa	-25.054	-60.091	4
+Eslāmābād		IR	Hamadan Province	34.299	48.854	4
+Eskoriatza		ES	Basque Country	43.018	-2.526	4
+Espaly-Saint-Marcel		FR	Auvergne-Rhône-Alpes	45.048	3.866	4
+Eschede		DE	Lower Saxony	52.735	10.235	4
+Estero del Ídolo		MX	Veracruz	20.890	-97.659	4
+Essekhinat		MA	Fes-Meknes	34.034	-4.862	4
+Esentepe		TR	Samsun	41.005	36.140	4
+Estación Juanita		MX	Veracruz	17.809	-95.218	4
+Espera		ES	Andalusia	36.874	-5.806	4
+Essé		CM	Centre	4.100	11.900	4
+Espejo		ES	Andalusia	37.680	-4.554	4
+Eschershausen		DE	Lower Saxony	51.927	9.643	4
+Estrées-Saint-Denis		FR	Hauts-de-France	49.426	2.643	4
+Escatawpa		US	Mississippi	30.487	-88.552	4
+Estancia		PH	Bicol Region	13.359	123.680	4
+Esperance		US	Washington	47.789	-122.355	4
+Esfeden		IR	South Khorasan Province	33.646	59.777	4
+Eschlkam		DE	Bavaria	49.299	12.916	4
+Espiritu		PH	Ilocos	17.981	120.657	4
+Esfanjān		IR	East Azerbaijan	37.903	46.174	4
+Eskasoni 3		CA	Nova Scotia	45.945	-60.616	4
+Estrablin		FR	Auvergne-Rhône-Alpes	45.515	4.962	3
+Estación San José		MX	Zacatecas	23.190	-102.785	3
+Essene		BE	Flanders	50.902	4.137	3
+Eschlikon		CH	Thurgau	47.464	8.964	3
+Essexville		US	Michigan	43.615	-83.842	3
+Escaudœuvres		FR	Hauts-de-France	50.200	3.267	3
+Esentepe		TR	Adana	37.042	35.227	3
+Esfandābād		IR	Tehran	35.638	50.938	3
+Essoyla		RU	Karelia	61.870	33.149	3
+Esine		IT	Lombardy	45.925	10.251	3
+Esperanza		PH	Central Visayas	10.703	124.414	3
+Esperança do Sul		BR	Rio Grande do Sul	-27.363	-53.990	3
+Estrela do Norte		BR	Goiás	-13.868	-49.072	3
+Esmeralda		BR	Rio Grande do Sul	-28.054	-51.190	3
+Escholzmatt		CH	Lucerne	46.913	7.934	3
+Essenheim		DE	Rheinland-Pfalz	49.931	8.156	3
+Esen		BE	Flanders	51.029	2.902	3
+Estacada		US	Oregon	45.290	-122.334	3
+Eslarn		DE	Bavaria	49.583	12.522	3
+Esparto		US	California	38.692	-122.017	3
+Estrela Velha		BR	Rio Grande do Sul	-29.177	-53.159	3
+Eslāmābād		IR	Ardabil Province	39.583	47.715	3
+Eschollbrücken		DE	Hesse	49.811	8.567	3
+Eschollbrücken	Eschollbruecken	DE	Hesse	49.811	8.567	3
+Esh Sheikh Dannūn		IL	Northern District	32.994	35.148	3
+Eşelniţa		RO	Mehedinți County	44.699	22.362	3
+Escheburg		DE	Schleswig-Holstein	53.467	10.309	3
+‘Eşmatābād		IR	Qazvin Province	35.848	50.065	3
+Essendon North		AU	Victoria	-37.742	144.905	3
+Esfeshād		IR	South Khorasan Province	33.759	59.277	3
+Essert		FR	Bourgogne-Franche-Comté	47.633	6.817	3
+Espenhain		DE	Saxony	51.189	12.479	3
+Estación Apóstoles		AR	Misiones	-27.912	-55.809	3
+Estrela do Indaiá		BR	Minas Gerais	-19.522	-45.788	3
+Esperanza		PH	Davao Region	7.492	125.728	3
+Estrela do Norte		BR	São Paulo	-22.488	-51.660	3
+Escalona		ES	Castille-La Mancha	40.167	-4.405	3
+Espinal		MX	Veracruz	20.258	-97.400	3
+Esmeralda		PH	Ilocos	15.867	120.715	3
+Estaca		PH	Central Visayas	9.693	124.272	3
+España		PH	Mimaropa	12.384	122.499	3
+Estipac		MX	Jalisco	20.362	-103.723	3
+Estación Pénjamo		MX	Guanajuato	20.394	-101.693	3
+Estrella		PH	Mimaropa	13.329	121.311	3
+Eski Gediz		TR	Kütahya	39.045	29.435	3
+Estancia de Ánimas		MX	Zacatecas	22.491	-101.993	3
+Eschol Park		AU	New South Wales	-34.030	150.810	3
+Eschelbronn		DE	Baden-Wurttemberg	49.319	8.865	3
+Eshkāvand		IR	Isfahan	32.579	51.759	3
+Esperanza		MX	Querétaro	20.646	-100.111	3
+Escolásticas		MX	Querétaro	20.428	-100.212	3
+Essex Village		US	Connecticut	41.355	-72.391	2
+Essômes-sur-Marne		FR	Hauts-de-France	49.029	3.376	2
+Escobares		US	Texas	26.411	-98.963	2
+Españita		MX	Tlaxcala	19.463	-98.424	2
+Ester		US	Alaska	64.847	-148.014	2
+Eschenau		DE	Baden-Wurttemberg	49.138	9.401	2
+Esperanza		PH	Soccsksargen	6.498	124.667	2
+Espiel		ES	Andalusia	38.200	-5.017	2
+Espérance Trébuchet		MU	Rivière du Rempart	-20.070	57.642	2
+Eschenbach		DE	Baden-Wurttemberg	48.653	9.670	2
+Estela		PT	Porto	41.449	-8.752	2
+Esmeralda		MX	Durango	25.743	-103.431	2
+Esteros		MX	Tamaulipas	22.520	-98.126	2
+Esigodini		ZW	Matabeleland South Province	-20.290	28.923	2
+Escalaplano		IT	Sardinia	39.626	9.354	2
+Estella		AU	New South Wales	-35.073	147.357	2
+Esterhazy		CA	Saskatchewan	50.650	-102.084	2
+Estrela Dalva		BR	Minas Gerais	-21.742	-42.461	2
+Esperanza East		PH	Cagayan Valley	17.023	121.684	2
+Esquelbecq		FR	Hauts-de-France	50.887	2.432	2
+Espéraza		FR	Occitanie	42.935	2.221	2
+Estefania		PH	Cagayan Valley	17.800	121.723	2
+Essex Fells		US	New Jersey	40.825	-74.285	2
+Escacena del Campo		ES	Andalusia	37.408	-6.389	2
+Eskamān		IR	Tehran	35.612	51.117	2
+Eshera		GE	Abkhazia	43.041	40.936	2
+Esperanza		PH	Northern Mindanao	8.181	124.007	2
+Estagel		FR	Occitanie	42.773	2.698	2
+Espoon Keskus		FI	Uusimaa	60.205	24.652	2
+Estill Springs		US	Tennessee	35.271	-86.128	2
+Essingen		DE	Rheinland-Pfalz	49.236	8.175	2
+Estinnes-au-Mont		BE	Wallonia	50.397	4.097	2
+Espelette		FR	New Aquitaine	43.341	-1.448	2
+Esselbach		DE	Bavaria	49.855	9.526	2
+Estación Consuelo		MX	Chihuahua	28.332	-105.594	2
+Espinosa de los Monteros		ES	Castille and León	43.078	-3.554	2
+Esso		RU	Kamchatka	55.927	158.707	2
+Estación Joaquín		MX	Guanajuato	20.561	-101.520	2
+Esnandes		FR	New Aquitaine	46.250	-1.116	2
+Estill		US	South Carolina	32.755	-81.242	2
+Estey's Bridge		CA	New Brunswick	46.035	-66.714	2
+Esfarjān		IR	Isfahan	31.666	51.916	2
+Essegnon		CI	Lagunes District	5.995	-4.456	2
+Eschach		DE	Baden-Wurttemberg	48.888	9.870	2
+Esko		US	Minnesota	46.706	-92.363	2
+Estancia del Llano		MX	Guanajuato	20.511	-100.727	2
+Esperança Nova		BR	Paraná	-23.724	-53.811	2
+Esch		NL	North Brabant	51.611	5.290	2
+Esman		UA	Sumy	51.770	34.065	2
+Estark		IR	Isfahan	34.023	51.237	2
+Espeland		NO	Vestland	60.382	5.466	2
+Estates of Fort Lauderdale (historical)		US	Florida	26.052	-80.179	2
+Escobal		PA	Colón	9.148	-79.964	2
+Estación Corral		MX	Sonora	27.629	-109.966	2
+Estissac		FR	Grand Est	48.269	3.805	2
+Estancia de Guadalupe		MX	Zacatecas	22.282	-101.658	2
+Estell Manor		US	New Jersey	39.412	-74.742	2
+Esanatoglia		IT	The Marches	43.252	12.949	2
+Esk		AU	Queensland	-27.239	152.422	2
+Estrada		MX	Guanajuato	20.529	-100.866	2
+Estevelles		FR	Hauts-de-France	50.477	2.909	2
+Esenboğa		TR	Ankara	40.134	32.985	2
+Esporões		PT	Braga	41.510	-8.417	2
+Estorf		DE	Lower Saxony	52.589	9.141	2
+Esquibien		FR	Brittany	48.025	-4.561	2
+Esen		UA	Zakarpattia	48.392	22.273	2
+Essars		FR	Hauts-de-France	50.549	2.666	2
+Estación Conchos		MX	Chihuahua	27.976	-105.289	2
+Estero Hondo		DO	Puerto Plata	19.827	-71.174	2
+Eschenlohe		DE	Bavaria	48.017	12.030	2
+Espy		US	Pennsylvania	41.006	-76.410	2
+Esch		AT	Salzburg	47.840	13.092	2
+Esternay		FR	Grand Est	48.732	3.562	2
+Estreito da Calheta		PT	Madeira	32.737	-17.187	2
+Estación Obispo		MX	Sinaloa	24.293	-107.159	2
+Estancia		US	New Mexico	34.758	-106.056	2
+Esthal		DE	Rheinland-Pfalz	49.383	7.983	2
+Eshkārdasht		IR	Māzandarān	36.640	51.442	2
+Esquipulas Palo Gordo		GT	San Marcos	14.941	-91.826	2
+Estero de Milpas		MX	Veracruz	21.254	-97.450	2
+Esparragalejo		ES	Extremadura	38.943	-6.435	2
+Espel		NL	Flevoland	52.724	5.642	2
+Esquipulas		CR	Alajuela Province	10.057	-84.423	2
+Eschenz		CH	Thurgau	47.648	8.875	2
+Estaimbourg		BE	Wallonia	50.680	3.308	2
+Esquerdes		FR	Hauts-de-France	50.704	2.189	2
+Essan Kouakoukro		CI	Lacs District	7.372	-4.701	2
+Estanzuela de Romero		MX	Guanajuato	20.184	-100.504	2
+Estorf		DE	Lower Saxony	53.576	9.203	1
+Essex		US	Massachusetts	42.632	-70.783	1
+Estación Mogoñé		MX	Oaxaca	16.995	-95.037	1
+Escalonilla		ES	Castille-La Mancha	39.926	-4.351	1
+Estación de Apulco		MX	Hidalgo	20.286	-98.347	1
+Eslettes		FR	Normandy	49.548	1.055	1
+Espino		PR	Añasco	18.276	-67.119	1
+Essendon West		AU	Victoria	-37.755	144.883	1
+Estanzuela		MX	San Luis Potosí	22.269	-101.008	1
+Establiments		ES	Balearic Islands	39.619	2.627	1
+Estillac		FR	New Aquitaine	44.157	0.564	1
+Eşme		TR	Mardin	37.155	40.641	1
+Eschentzwiller		FR	Grand Est	47.713	7.398	1
+Espargo		PT	Aveiro	40.925	-8.575	1
+Esgos		ES	Galicia	42.325	-7.697	1
+Estación Llano		MX	Sonora	30.362	-111.103	1
+Esenpınar		TR	Mersin	36.590	34.114	1
+Estación Dobladero		MX	Veracruz	18.115	-95.766	1
+Estación Capomas		MX	Sinaloa	25.601	-108.223	1
+Essuikro		CI	Comoé District	6.630	-4.300	1
+Esnemez		TR	Ağrı	39.465	43.907	1
+Espavé		PA	Panamá Oeste Province	8.663	-79.873	1
+Estación Tuzantán		MX	Chiapas	15.105	-92.451	1
+Esquéhéries		FR	Hauts-de-France	49.984	3.747	1
+Essigny-le-Grand		FR	Hauts-de-France	49.779	3.278	1
+Esslingen		CH	Zurich	47.283	8.710	1
+Escoutoux		FR	Auvergne-Rhône-Alpes	45.819	3.563	1
+Escalerilla Lagunas		MX	Guerrero	17.378	-98.847	1
+Estación Camacho		MX	Zacatecas	24.440	-102.373	1
+Estremera		ES	Madrid	40.183	-3.100	1
+Estivella		ES	Valencia	39.717	-0.350	1
+Esperanza		BZ	Cayo District	17.175	-89.044	1
+Esther		US	Missouri	37.850	-90.499	1
+Estrella de Belén		MX	Chiapas	17.387	-91.959	1
+Escatrón		ES	Aragon	41.291	-0.323	1
+Estación de San Francisco		MX	Guanajuato	21.037	-101.825	1
+Escanaffles		BE	Wallonia	50.757	3.453	1
+Estación Tamuín		MX	San Luis Potosí	22.078	-98.811	1
+Eskihisar		TR	Aydın	37.903	28.131	1
+Estación la Piedad		MX	Guanajuato	20.367	-101.998	1
+Esparragosa de la Serena		ES	Extremadura	38.651	-5.607	1
+Essondale		CA	British Columbia	49.230	-122.811	1
+Esches		FR	Hauts-de-France	49.221	2.166	1
+Eshta’ol		IL	Jerusalem	31.781	35.010	1
+Escucha		ES	Aragon	40.795	-0.810	1
+Essel		DE	Lower Saxony	52.691	9.641	1
+Esperanza		PR	Vieques	18.097	-65.471	1
+Estapilla		MX	Tabasco	17.545	-91.406	1
+Estación Rosales		MX	Sinaloa	24.837	-107.580	1
+Escamillas		MX	Sinaloa	23.272	-106.247	1
+Esfuerzos Unidos		MX	Durango	24.821	-104.990	1
+Escuadrón Doscientos Uno		MX	Coahuila	25.675	-103.349	1
+Eskilstrup		DK	Zealand	54.856	11.887	1
+Estivareilles		FR	Auvergne-Rhône-Alpes	46.425	2.619	1
+Espinho		PT	Braga	41.548	-8.362	1
+Escolín de Olarte		MX	Veracruz	20.498	-97.423	1
+Estación Porvenir		UY	Paysandú Department	-32.371	-57.854	1
+Esparragosa de Lares		ES	Extremadura	38.975	-5.270	1
+Estación Pescaderos		MX	Baja California	32.311	-115.138	1
+Estrées		FR	Hauts-de-France	50.301	3.070	1
+Eskifjörður		IS	East	65.073	-14.015	1
+Eskifjörður	Eskifjoerdur	IS	East	65.073	-14.015	1
+Esentepe		TR	Ağrı	39.793	42.674	1
+Esfahrān		IR	Isfahan	32.519	51.475	1
+Eschbach		FR	Grand Est	48.875	7.736	1
+Estación Corralejo		MX	Guanajuato	20.470	-101.616	1
+Essing		DE	Bavaria	48.935	11.790	1
+Eşmeçayır		TR	Kars Province	40.053	42.532	1
+Estación Gutiérrez		MX	Zacatecas	23.447	-102.787	1
+Esóvalta		GR	Central Macedonia	40.707	22.264	1
+Eston		CA	Saskatchewan	51.150	-108.751	1
+Essé		FR	Brittany	47.957	-1.425	1
+Eschdorf		LU	Wiltz	49.886	5.934	1
+Eski Forish		UZ	Jizzakh Region	40.554	66.901	1
+Eshẖar		IL	Northern District	32.886	35.301	1
+Estherwood		US	Louisiana	30.181	-92.464	1
+Estancia del Carmen de Maravatío		MX	Guanajuato	20.109	-100.919	1
+Escrick		GB	England	53.880	-1.043	1
+Esquay-Notre-Dame		FR	Normandy	49.112	-0.472	1
+Estación Saucillo		MX	Chihuahua	28.025	-105.318	1
+Estanzuela		MX	Veracruz	19.695	-97.252	1
+Espère		FR	Occitanie	44.512	1.376	1
+Escañuela		ES	Andalusia	37.879	-4.034	1
+Eskikonak		TR	Ağrı	39.209	42.871	1
+Esse		FI	Ostrobothnia	63.594	23.057	1
+Estrée-Blanche		FR	Hauts-de-France	50.594	2.320	1
+Esquennoy		FR	Hauts-de-France	49.658	2.269	1
+Esplechin		BE	Wallonia	50.574	3.304	1
+Espoey		FR	New Aquitaine	43.243	-0.166	1
+Es Cubells		ES	Balearic Islands	38.881	1.272	1
+Esperia		IT	Lazio	41.382	13.685	1
+Eslāmābād		IR	Tehran	35.663	52.081	1
+Estreux		FR	Hauts-de-France	50.351	3.594	1
+Escurial		ES	Extremadura	39.169	-5.885	1
+Eskihisar		TR	Antalya	36.790	29.808	1
+Esenyurt		TR	Bartın	41.550	32.247	1
+Esgrus		DE	Schleswig-Holstein	54.724	9.781	1
+Esmans		FR	Île-de-France	48.346	2.976	1
+Eslida		ES	Valencia	39.883	-0.300	1
+Escatalens		FR	Occitanie	43.985	1.189	1
+Estación Jácuaro (Colonia la Reunión)		MX	Michoacán	19.596	-101.291	1
+Estación Viñedo		MX	Durango	25.662	-103.412	1
+Es Pujols		ES	Balearic Islands	38.722	1.457	1
+Estadilla		ES	Aragon	42.057	0.243	1
+Esbeek		NL	North Brabant	51.462	5.138	1
+Espíritu Santo		MX	Zacatecas	22.603	-101.439	1
+Espinasse-Vozelle		FR	Auvergne-Rhône-Alpes	46.126	3.324	1
+Essvik		SE	Västernorrland	62.316	17.393	1
+Estación Nueva Italia		MX	Michoacán	19.066	-102.087	1
+Estelnic		RO	Covasna County	46.104	26.213	1
+Estero Verde		MX	Guerrero	16.675	-99.223	1
+Eskin		TR	Mardin	37.214	40.677	1
+Espíritu Santo		MX	Zacatecas	24.183	-103.251	1
+Espeluche		FR	Auvergne-Rhône-Alpes	44.517	4.821	1
+Eshpuilho		MX	Chiapas	16.711	-92.475	1
+Esentepe		TR	Gaziantep	37.400	37.712	1
+Escalante		US	Utah	37.770	-111.602	1
+Esentepe		TR	Aydın	37.687	27.632	1
+Esenta		IT	Lombardy	45.417	10.480	1
+Estépar		ES	Castille and León	42.277	-3.899	1
+Esperanza Baja		PE	Lima region	-11.438	-77.224	1
+Esséyakro		CI	Lacs District	6.796	-4.478	1
+Eschenbergen		DE	Thuringia	51.027	10.759	1
+Espinho Branco		CV	São Miguel	15.208	-23.635	1
+Esmery-Hallon		FR	Hauts-de-France	49.717	3.013	1
+Espelúy		ES	Andalusia	38.032	-3.863	1
+Essankro		CI	Comoé District	5.181	-3.337	1
+Escoatitla		MX	San Luis Potosí	21.334	-98.703	1
+Essex		US	Illinois	41.177	-88.186	1
+Essex		US	Iowa	40.834	-95.308	1
+Escalante		ES	Cantabria	43.437	-3.513	1
+Eskihamidiye		TR	Bartın	41.486	32.351	1
+Estelline		US	South Dakota	44.575	-96.902	1
+Esenköy		TR	Aydın	37.810	28.350	1
+Esenköy	Esenkoey	TR	Aydın	37.810	28.350	1
+Esperstedt		DE	Saxony-Anhalt	51.424	11.679	1
+Escúzar		ES	Andalusia	37.062	-3.761	1
+Esquerchin		FR	Hauts-de-France	50.376	3.014	1
+Estación Nanchi (Peñasquillo)		MX	Nayarit	21.799	-105.064	1
+Estación la Cruz		MX	Chihuahua	27.826	-105.188	1
+Estancia de Atotonilco		MX	San Luis Potosí	21.626	-100.774	1
+Estanzuela de Razo		MX	Guanajuato	20.094	-100.528	1
+Escamps		FR	Bourgogne-Franche-Comté	47.729	3.474	1
+Esplús		ES	Aragon	41.799	0.276	1
+Esperanza Malota		MX	Veracruz	18.016	-95.049	1
+Escoville		FR	Normandy	49.210	-0.239	1
+Esmā‘īlābād		IR	Razavi Khorasan	36.674	57.475	1
+Esterzili		IT	Sardinia	39.780	9.284	1
+Esserts-Blay		FR	Auvergne-Rhône-Alpes	45.614	6.436	1
+Estancia de San Francisco		MX	Guanajuato	21.666	-101.064	1
+Esperanza de los Pobres		MX	Chiapas	17.310	-93.484	1
+Escolives-Sainte-Camille		FR	Bourgogne-Franche-Comté	47.718	3.608	1
+Eschbach		DE	Rheinland-Pfalz	49.174	8.019	1
+Espondeilhan		FR	Occitanie	43.441	3.263	1
+Estosadok		RU	Krasnodar Krai	43.676	40.267	1
+Espíritu Santo		MX	Chiapas	16.332	-91.970	1
+Esino Lario		IT	Lombardy	45.994	9.334	1
+Esprels		FR	Bourgogne-Franche-Comté	47.536	6.373	1
+Escalón		MX	Chihuahua	26.751	-104.342	1
+Es Souda		TN	Sidi Bouzid Governorate	35.101	9.534	1
+Espindola		PE	Piura	-4.644	-79.492	1
+Escrennes		FR	Centre-Val de Loire	48.133	2.188	1
+Escurolles		FR	Auvergne-Rhône-Alpes	46.143	3.265	1
+Estancia de la Rochera		MX	Querétaro	20.771	-100.508	1
+Esbūzar		IR	Māzandarān	36.533	53.138	1
+Esterdīkolā		IR	Māzandarān	36.524	52.741	1
+Eshmenān Ţālem		IR	Gilan Province	37.320	49.708	1
+Esençay		TR	Aydın	37.781	28.567	1
+Estacion San Dieguito		MX	San Luis Potosí	22.009	-99.223	1
+Estang		FR	Occitanie	43.866	-0.109	1
+Espinosa de Henares		ES	Castille-La Mancha	40.901	-3.070	1
+Estación Coyotes (José María Morelos)		MX	Durango	23.864	-105.315	1
+Esbarres		FR	Bourgogne-Franche-Comté	47.095	5.216	1
+Essoyes		FR	Grand Est	48.057	4.535	1
+Esternberg		AT	Upper Austria	48.543	13.571	1
+Escource		FR	New Aquitaine	44.164	-1.033	1
+Eshbol		IL	Southern District	31.447	34.667	1
+Eskikabasakal		TR	Adana	37.450	35.833	1
+Espinal de Morelos		MX	Chiapas	16.709	-93.428	1
+Estaing		FR	Occitanie	44.555	2.672	1
+Esteban S. Castorena		MX	Zacatecas	22.461	-102.260	1
+Eskihisar		TR	Kocaeli	40.771	29.429	1
+Esperstedt		DE	Thuringia	51.347	11.179	1
+Esquena		PE	Puno	-13.927	-69.953	1
+Estación Acatita		MX	Sinaloa	25.306	-108.034	1
+Espíritu Santo		MX	Tlaxcala	19.338	-98.427	1
+Espinasses		FR	Provence-Alpes-Côte d'Azur	44.466	6.230	1
+Estrées-Mons		FR	Hauts-de-France	49.878	3.009	1
+Esenyayla		TR	Kars Province	40.741	43.671	1
+Escalona del Prado		ES	Castille and León	41.167	-4.123	1
+Essegney		FR	Grand Est	48.368	6.317	1
+Escolca		IT	Sardinia	39.699	9.121	1
+Esnes		FR	Hauts-de-France	50.101	3.314	1
+Estancarbon		FR	Occitanie	43.105	0.786	1
+Eskiçine		TR	Aydın	37.537	28.067	1
+Escuchapa		MX	Guerrero	18.309	-99.244	1
+Esen		TR	Samsun	41.103	35.347	1
+Essertines-en-Châtelneuf		FR	Auvergne-Rhône-Alpes	45.619	3.997	1
+Espinoso del Rey		ES	Castille-La Mancha	39.653	-4.784	1
+Estación Chavarrillo		MX	Veracruz	19.428	-96.808	1
+Estación Velazco		MX	San Luis Potosí	22.192	-98.563	1
+Estación Noé		MX	Durango	25.717	-103.556	1
+Essientoa		CI	Zanzan District	7.709	-3.495	1
+Estación Ventura		MX	San Luis Potosí	22.387	-100.773	1
+Escassefort		FR	New Aquitaine	44.548	0.237	1
+Espiet		FR	New Aquitaine	44.806	-0.264	1
+Essendon		GB	England	51.763	-0.155	1
+Esperanza		MX	Puebla	18.493	-97.039	1
+Eskiharran		TR	Şanlıurfa	36.931	39.060	1
+Eschenau		AT	Lower Austria	48.048	15.567	1
+Estación Wadley		MX	San Luis Potosí	23.612	-100.989	1
+Escherange		FR	Grand Est	49.416	6.073	1
+Esclavolles-Lurey		FR	Grand Est	48.553	3.656	1
+Estancia de Morelos		MX	Oaxaca	17.051	-95.889	1
+Estancia de San Antonio		MX	Guanajuato	21.031	-100.602	1
+Esch		DE	Rheinland-Pfalz	50.367	6.617	1
+Españita		MX	Guanajuato	20.919	-100.430	1
+Estrella Roja		MX	Puebla	20.440	-97.680	1
+Esche		DE	Lower Saxony	52.541	6.959	1
+Estância de Baixo		CV	Boa Vista	16.138	-22.875	1
+Escoussens		FR	Occitanie	43.501	2.213	1
+Esquiule		FR	New Aquitaine	43.194	-0.709	1
+Estación Hoyancos (Estación el Fuerte)		MX	Sinaloa	26.367	-108.594	1
+Esperanza Arroyo la Gloria		MX	Oaxaca	17.965	-95.976	1
+Estación Chapapote (Puerta Siete)		MX	Veracruz	20.947	-97.723	1
+Escatachuchut		MX	Puebla	20.055	-97.637	1
+Estación Abasolo		MX	Guanajuato	20.504	-101.574	1
+Estancia Vieja (San José la Estancia)		MX	México	19.012	-100.039	1
+Estanzuela (La Hacienda)		MX	Michoacán	19.774	-100.182	1
+Estibeaux		FR	New Aquitaine	43.601	-0.908	1
+Escobedo		MX	Coahuila	27.234	-101.413	1
+Estribo		MX	San Luis Potosí	23.097	-101.560	1
+Eschbourg		FR	Grand Est	48.814	7.296	1
+Esmont		US	Virginia	37.831	-78.607	1
+Estutempan		MX	México	19.652	-99.985	1
+Eskimantaş		TR	Adana	37.539	35.915	1
+Eşme		TR	Diyarbakır Province	38.036	40.895	1
+Escornebœuf		FR	Occitanie	43.650	0.900	1
+Estivareilles		FR	Auvergne-Rhône-Alpes	45.417	4.009	1
+Eşmeyazı		TR	Kars Province	40.571	43.447	1
+Espès-Undurein		FR	New Aquitaine	43.267	-0.883	1
+Esenyurt		TR	Antalya	37.057	30.343	1
+Eskridge		US	Kansas	38.859	-96.109	1
+Esse		FR	New Aquitaine	46.032	0.721	1
+Essay		FR	Normandy	48.541	0.247	1
+Estancia de Mosqueira		MX	Aguascalientes	22.143	-102.352	1
+Eselborn		LU	Clervaux	50.063	6.004	1
+Estouy		FR	Centre-Val de Loire	48.187	2.330	1
+Esperanza		MX	Guanajuato	20.923	-100.786	1
+Estouteville-Écalles		FR	Normandy	49.590	1.315	1
+Eßweiler		DE	Rheinland-Pfalz	49.558	7.564	0
+Essendine		GB	England	52.702	-0.453	0
+Esponellà		ES	Catalonia	42.167	2.800	0
+Espirdo		ES	Castille and León	40.998	-4.073	0
+Esporlatu		IT	Sardinia	40.385	8.990	0
+Esch		DE	Rheinland-Pfalz	49.900	6.850	0
+Estique Pampa		PE	Tacna	-17.538	-70.032	0
+Espot		ES	Catalonia	42.578	1.087	0
+Estellencs		ES	Balearic Islands	39.653	2.481	0
+Espolla		ES	Catalonia	42.391	3.001	0
+Escarabajosa de Cabezas		ES	Castille and León	41.105	-4.194	0
+Esguevillas de Esgueva		ES	Castille and León	41.750	-4.381	0
+Esselborn		DE	Rheinland-Pfalz	49.715	8.119	0
+Esch-sur-Sûre		LU	Wiltz	49.911	5.936	0
+Estercuel		ES	Aragon	40.855	-0.632	0
+Eskuernaga / Villabuena de Álava		ES	Basque Country	42.548	-2.666	0
+Espino de la Orbada		ES	Castille and León	41.107	-5.425	0
+Escurial de la Sierra		ES	Castille and León	40.617	-5.955	0
+Escorca		ES	Balearic Islands	39.821	2.869	0
+Espeja		ES	Castille and León	40.566	-6.716	0
+Estique		PE	Tacna	-17.542	-70.019	0
+Eßbach		DE	Thuringia	50.583	11.683	0
+Escobar de Polendos		ES	Castille and León	41.091	-4.131	0
+Espeja de San Marcelino		ES	Castille and León	41.802	-3.222	0
+Escariche		ES	Castille-La Mancha	40.406	-3.053	0
+Espinosa de Villagonzalo		ES	Castille and León	42.479	-4.372	0
+Espinosa de Cerrato		ES	Castille and León	41.967	-3.953	0
+Escorihuela		ES	Aragon	40.544	-0.971	0
+Espejón		ES	Castille and León	41.830	-3.259	0
+Eschbach		DE	Rheinland-Pfalz	50.214	7.727	0
+Estada		ES	Aragon	42.072	0.232	0
+Espadañedo		ES	Castille and León	42.116	-6.394	0
+Estubeny		ES	Valencia	39.018	-0.624	0
+Eschfeld		DE	Rheinland-Pfalz	50.117	6.200	0
+Espronceda		ES	Navarre	42.597	-2.305	0
+Eslava		ES	Navarre	42.565	-1.459	0
+Estollo		ES	La Rioja	42.330	-2.851	0
+Escamilla		ES	Castille-La Mancha	40.550	-2.563	0
+Espinosa de Cervera		ES	Castille and León	41.897	-3.469	0
+Escopete		ES	Castille-La Mancha	40.413	-3.005	0
+Escobar de Campos		ES	Castille and León	42.313	-4.966	0
+Espadilla		ES	Valencia	40.033	-0.350	0
+Esplegares		ES	Castille-La Mancha	40.856	-2.371	0
+Establés		ES	Castille-La Mancha	41.008	-2.024	0
+Espadaña		ES	Castille and León	41.061	-6.285	0
+Escobosa de Almazán		ES	Castille and León	41.486	-2.371	0
+Espinosa del Camino		ES	Castille and León	42.406	-3.280	0
+Estriégana		ES	Castille-La Mancha	41.058	-2.524	0
+Estepa de San Juan		ES	Castille and León	41.927	-2.333	0
+Es Migjorn Gran		ES	Balearic Islands	39.947	4.051	0
+Eschbach		DE	Baden-Wurttemberg	47.891	7.655	0
+Eschenlohe		DE	Bavaria	47.600	11.183	0
+Esendere		TR	Hakkâri	37.711	44.601	0
+Esençay		TR	Amasya	40.668	36.380	0
+Eshan		CN	Anhui	31.064	118.216	0
+Eshan		CN	Zhejiang	29.801	119.572	0
+Esiroğlu		TR	Trabzon	40.873	39.688	0
+Eskil		TR	Aksaray	38.402	33.413	0
+Eskipazar		TR	Karabük Province	40.943	32.531	0
+Esquipulas		NI	Matagalpa Department	12.664	-85.787	0
+Essang		ID	North Sulawesi	4.458	126.732	0
+Estación de Pucará		PE	Puno	-15.034	-70.338	0
+Estarreja		PT	Aveiro	40.756	-8.572	0
+Eşen		TR	Muğla	36.455	29.282	0

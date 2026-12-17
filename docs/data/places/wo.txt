@@ -1,0 +1,804 @@
+Seoul	Wo-jo	KR	Seoul	37.566	126.978	10349
+Wenzhou	wonjeou si	CN	Zhejiang	27.999	120.667	2650
+Jiangmen	Wom Moon	CN	Guangdong	22.583	113.083	1795
+Voronezh	Woronesch	RU	Voronezh Oblast	51.668	39.192	1048
+Voronezh	Woronesh	RU	Voronezh Oblast	51.668	39.192	1048
+Voronezh	Woronez	RU	Voronezh Oblast	51.668	39.192	1048
+Ottawa	wo tai hua	CA	Ontario	45.411	-75.698	1017
+Volgograd	Wolgograd	RU	Volgograd Oblast	48.714	44.498	1014
+Fort Worth	Worth	US	Texas	32.725	-97.321	1008
+Fort Worth	wo si bao	US	Texas	32.725	-97.321	1008
+Washington	wosingteon D.C.	US	District of Columbia	38.895	-77.036	690
+Washington	wosingteon DC	US	District of Columbia	38.895	-77.036	690
+Wenchang	wonchang si	CN	Hainan	19.552	110.803	561
+Wenshan City	wonsan si	CN	Yunnan	23.363	104.250	450
+Wong Tai Sin		HK	Wong Tai Sin District	22.350	114.183	425
+Luhansk	Woroschilowgrad	UA	Luhansk	48.568	39.306	398
+Wŏnju		KR	Gangwon-do	37.351	127.945	333
+Wŏnju	Wonju-si	KR	Gangwon-do	37.351	127.945	333
+Wŏnju	wonjusi	KR	Gangwon-do	37.351	127.945	333
+Wŏnsan		KP	Kangwŏn-do	39.153	127.444	329
+Wŏnsan	wonisani	KP	Kangwŏn-do	39.153	127.444	329
+Wŏnsan	wonsansi	KP	Kangwŏn-do	39.153	127.444	329
+Volzhsky	Wolschski	RU	Volgograd Oblast	48.786	44.780	323
+Vologda	Wologda	RU	Vologda Oblast	59.224	39.884	312
+Vologda	wo luo ge da	RU	Vologda Oblast	59.224	39.884	312
+Vologda	wo lxk da	RU	Vologda Oblast	59.224	39.884	312
+Anchorage	Woodrow	US	Alaska	61.218	-149.900	290
+Wollongong		AU	New South Wales	-34.424	150.893	280
+Wollongong	wo long gang	AU	New South Wales	-34.424	150.893	280
+Wollongong	wo long gang shi	AU	New South Wales	-34.424	150.893	280
+Volta Redonda	wo er ta lei dong da	BR	Rio de Janeiro	-22.523	-44.104	280
+Wolverhampton		GB	England	52.585	-2.123	264
+Woodlands		SG		1.438	103.789	254
+Woodlands	Woodlands New Town	SG		1.438	103.789	254
+Worcester		US	Massachusetts	42.263	-71.802	207
+Worcester	Worcester i USA	US	Massachusetts	42.263	-71.802	207
+Sodo	Wolaita Sodo	ET	South Ethiopia Regional State	6.860	37.762	204
+Sodo	Wolaytta Sooddo	ET	South Ethiopia Regional State	6.860	37.762	204
+Warrington	wo ling dun	GB	England	53.393	-2.580	172
+Warrington	wolingteon	GB	England	53.393	-2.580	172
+Walsall	wo er suo er	GB	England	52.585	-1.984	172
+Walsall	wolsol	GB	England	52.585	-1.984	172
+Volgodonsk	Wolgodonsk	RU	Rostov	47.511	42.153	168
+Wazirabad	wo ji la ba de	PK	Punjab	32.443	74.120	153
+Washington Heights	wosingteonhaicheu	US	New York	40.850	-73.935	153
+Wola		PL	Mazovia	52.235	20.960	141
+Warren	wo lun	US	Michigan	42.490	-83.013	134
+Warren	woleon	US	Michigan	42.490	-83.013	134
+Abiko	wo sun zi	JP	Chiba	35.867	140.017	132
+Abiko	wo sun zi shi	JP	Chiba	35.867	140.017	132
+Worcester		ZA	Western Cape	-33.647	19.449	128
+Worcester	Worcester i Western Cape	ZA	Western Cape	-33.647	19.449	128
+Watford	wo te fu de	GB	England	51.655	-0.396	126
+Wolfsburg		DE	Lower Saxony	52.424	10.776	123
+Wolfsburg	Wolfsboerj	DE	Lower Saxony	52.424	10.776	123
+Wolfsburg	Wolfsbourg	DE	Lower Saxony	52.424	10.776	123
+Wolfsburg	Wolfsburgo	DE	Lower Saxony	52.424	10.776	123
+Wolfsburg	Wolfsbuurich	DE	Lower Saxony	52.424	10.776	123
+Wolfsburg	Wolfsbörj	DE	Lower Saxony	52.424	10.776	123
+Wolfsburg	wo er fu si bao	DE	Lower Saxony	52.424	10.776	123
+Huangzhou	Wongkong	CN	Hubei	30.450	114.800	123
+Anliu	Wongliutu	CN	Guangdong	23.698	115.680	116
+Worthing		GB	England	50.818	-0.375	114
+Wardha	wo er ta	IN	Maharashtra	20.739	78.598	114
+Walthamstow	wo er se mu si tuo	GB	England	51.591	-0.021	109
+Waterbury	wo te bo li	US	Connecticut	41.558	-73.052	109
+Waterbury	woteobeli	US	Connecticut	41.558	-73.052	109
+Alchevsk	Woroschilowsk	UA	Luhansk	48.469	38.797	106
+Waterloo	woteollu	CA	Ontario	43.467	-80.516	105
+Weldiya	Woldia	ET	Amhara	11.828	39.592	104
+Weldiya	wo er di ya	ET	Amhara	11.828	39.592	104
+Woking		GB	England	51.319	-0.559	104
+Woking	wo jin	GB	England	51.319	-0.559	104
+Worcester		GB	England	52.189	-2.220	102
+Worcester	wo shi da	GB	England	52.189	-2.220	102
+Klagenfurt am Wörthersee	Wörthersee	AT	Carinthia	46.625	14.305	100
+Olomouc	Wolomuc	CZ	Olomouc Region	49.596	17.252	99
+Votkinsk	Wotkinsk	RU	Udmurtiya Republic	57.049	53.987	99
+Votkinsk	wo te jin si ke	RU	Udmurtiya Republic	57.049	53.987	99
+Asheville	Woolsey	US	North Carolina	35.601	-82.554	95
+The Woodlands	Woodlands	US	Texas	30.158	-95.489	94
+Wonosobo		ID	Central Java	-7.359	109.903	93
+Wonosobo	Wonosabo	ID	Central Java	-7.359	109.903	93
+Waukegan	wo ji gen	US	Illinois	42.364	-87.845	88
+Waukegan	wokigeon	US	Illinois	42.364	-87.845	88
+Wonosari		ID	Yogyakarta	-7.966	110.604	87
+Wonosari	Wonasari	ID	Yogyakarta	-7.966	110.604	87
+Wonosari	Wonosan	ID	Yogyakarta	-7.966	110.604	87
+Volos	Wolos	GR	Thessaly	39.369	22.948	86
+Voskresenka	Woskresenka	UA	Kyiv City	50.485	30.603	84
+Warwick	wo wei ke	US	Rhode Island	41.700	-71.416	82
+Warwick	wolig	US	Rhode Island	41.700	-71.416	82
+Worms		DE	Rheinland-Pfalz	49.633	8.359	81
+Worms	Woms	DE	Rheinland-Pfalz	49.633	8.359	81
+Worms	Wormacja	DE	Rheinland-Pfalz	49.633	8.359	81
+Worms	Wormatia	DE	Rheinland-Pfalz	49.633	8.359	81
+Worms	wo er mu si	DE	Rheinland-Pfalz	49.633	8.359	81
+Vorkuta	Workuta	RU	Komi	67.509	64.067	80
+Vorkuta	wo er ku ta	RU	Komi	67.509	64.067	80
+Waliso	Woliso	ET	Oromiya	8.534	37.965	79
+Waliso	Wolisso	ET	Oromiya	8.534	37.965	79
+Waliso	Wolliso	ET	Oromiya	8.534	37.965	79
+Welk’īt’ē	Wolkite	ET	Central Ethiopia Regional State	8.283	37.783	78
+Voskresensk	Woskressensk	RU	Moscow Oblast	55.313	38.691	77
+Voskresensk	Woskriesiensk	RU	Moscow Oblast	55.313	38.691	77
+Voskresensk	Woskrjesensk	RU	Moscow Oblast	55.313	38.691	77
+Voskresensk	wo si ke lie xian si ke	RU	Moscow Oblast	55.313	38.691	77
+Pančevo	Wojlowitz	RS	Vojvodina	44.872	20.642	77
+Pančevo	Wojlowitza	RS	Vojvodina	44.872	20.642	77
+Walvis Bay	wolbiseubei	NA	Erongo Region	-22.957	14.505	74
+Vol’sk	Wolsk	RU	Saratov Oblast	52.042	47.383	70
+Woodland Hills		US	California	34.168	-118.606	70
+Walnut Creek	wolneoskeulig	US	California	37.906	-122.065	69
+Waterloo	woteollu	US	Iowa	42.493	-92.343	68
+Woodbury		US	Minnesota	44.924	-92.959	68
+Waldorf	woldopeu	US	Maryland	38.625	-76.939	68
+Waltham	wo er se mu	US	Massachusetts	42.376	-71.236	63
+Waltham	wo xian	US	Massachusetts	42.376	-71.236	63
+Łomża	wo mu zha	PL	Podlasie	53.178	22.059	62
+Łomża	womja	PL	Podlasie	53.178	22.059	62
+Waterford	wo te fu de	IE	Munster	52.258	-7.112	60
+Waterford	woteopeodeu	IE	Munster	52.258	-7.112	60
+Wendo	Wondo	ET	Sidama Region	6.600	38.417	59
+Wallasey	wo lei xi	GB	England	53.423	-3.065	59
+Wallasey	wolleosi	GB	England	53.423	-3.065	59
+Woodland		US	California	38.679	-121.773	59
+Woluwe-Saint-Lambert		BE	Brussels Capital	50.844	4.429	57
+Woluwe-Saint-Lambert	wo lu wei-sheng lan bo	BE	Brussels Capital	50.844	4.429	57
+Woluwe-Saint-Lambert	wollwibeusaenglangbeleu	BE	Brussels Capital	50.844	4.429	57
+Waterloo	woteollu	SL	Western Area	8.339	-13.071	55
+Tallang-dong	Wollang-dong	KR	Jeju-do	33.490	126.475	55
+Wolfenbüttel		DE	Lower Saxony	52.164	10.541	55
+Wolfenbüttel	Wolfenbuettel	DE	Lower Saxony	52.164	10.541	55
+Wolfenbüttel	wo er fen bi te er	DE	Lower Saxony	52.164	10.541	55
+Wokha		IN	Nagaland	26.097	94.258	54
+Watsonville	wo sen wei er	US	California	36.910	-121.757	54
+Woburn		CA	Ontario	43.767	-79.228	53
+DeSoto	Woodland Hills	US	Texas	32.590	-96.857	52
+Wodzisław Śląski		PL	Silesia	50.004	18.472	50
+Wolmaransstad		ZA	North West	-27.197	25.983	49
+Woerden		NL	Utrecht	52.085	4.883	48
+Worksop		GB	England	53.302	-1.124	45
+Wong Sawang		TH	Bangkok	13.817	100.516	43
+Woodside		US	New York	40.745	-73.905	42
+Woonsocket		US	Rhode Island	42.003	-71.515	41
+Wokingham		GB	England	51.411	-0.836	41
+Woodstock		CA	Ontario	43.133	-80.750	40
+Woburn		US	Massachusetts	42.479	-71.152	40
+Wodonga		AU	Victoria	-36.122	146.888	39
+Wonopringgo		ID	Central Java	-6.983	109.617	38
+Woodlawn		US	Maryland	39.323	-76.728	38
+Wołomin		PL	Mazovia	52.340	21.242	37
+Woodhaven		US	New York	40.689	-73.858	37
+Woodridge		US	Illinois	41.747	-88.050	33
+Wobulenzi		UG	Central Region	0.728	32.512	31
+Woodstock		US	Georgia	34.101	-84.519	30
+Wonji		ET	Oromiya	8.454	39.218	29
+Wongsorejo		ID	East Java	-7.991	114.401	29
+Wood Green		GB	England	51.600	-0.117	28
+Wooster		US	Ohio	40.805	-81.936	27
+Worabe		ET	Central Ethiopia Regional State	7.853	38.185	25
+Wolfen		DE	Saxony-Anhalt	51.661	12.269	25
+Woodstock		US	Illinois	42.315	-88.449	25
+Woodburn		US	Oregon	45.144	-122.855	25
+Woodbridge		US	California	33.677	-117.794	25
+Wollert		AU	Victoria	-37.583	145.033	24
+Wofo		CN	Chongqing	29.908	105.787	24
+Woodlawn		US	Illinois	41.779	-87.599	24
+Wondelgem		BE	Flanders	51.087	3.709	24
+Woodford Green		GB	England	51.609	0.023	23
+Workington		GB	England	54.642	-3.544	21
+Woodrow		US	New York	40.541	-74.191	21
+Woodlawn		US	Virginia	38.717	-77.133	21
+Woodlawn		CA	Nova Scotia	44.677	-63.527	20
+Wote		KE	Makueni County	-1.781	37.629	20
+Woodbridge		US	New Jersey	40.558	-74.285	19
+Wollongong city centre		AU	New South Wales	-34.428	150.893	19
+Wo Che		HK	Sha Tin	22.390	114.192	18
+Wörth am Rhein		DE	Rheinland-Pfalz	49.049	8.260	17
+Wörth am Rhein	Woerth am Rhein	DE	Rheinland-Pfalz	49.049	8.260	17
+Wolfratshausen		DE	Bavaria	47.913	11.422	17
+Woodmere		US	New York	40.632	-73.713	17
+Wolcott		US	Connecticut	41.602	-72.987	17
+Wong Chuk Hang		HK	Southern District	22.240	114.170	16
+Wolf Trap		US	Virginia	38.940	-77.286	16
+Worcester Park		GB	England	51.380	-0.244	16
+Wombwell		GB	England	53.522	-1.397	16
+Wolseley		ZA	Western Cape	-33.414	19.201	15
+Worthington		US	Ohio	40.093	-83.018	14
+Wörgl		AT	Tyrol	47.489	12.062	14
+Wörgl	Woergl	AT	Tyrol	47.489	12.062	14
+Woodcrest		US	California	33.882	-117.357	14
+Wood Dale		US	Illinois	41.963	-87.979	14
+Wohlen		CH	Aargau	47.351	8.275	14
+Woolston		GB	England	50.893	-1.378	14
+Woippy		FR	Grand Est	49.151	6.151	14
+World's End		GB	England	51.657	-0.110	14
+Wolsztyn		PL	Greater Poland	52.116	16.117	14
+Wombourne		GB	England	52.533	-2.183	14
+Wolfhagen		DE	Hesse	51.326	9.170	13
+Wormer		NL	North Holland	52.495	4.806	13
+Wolvega		NL	Friesland	52.875	5.997	13
+Worthington		US	Minnesota	43.620	-95.596	13
+Worthi		IN	Maharashtra	21.240	79.644	13
+Woodward		US	Oklahoma	36.434	-99.390	13
+Woolton		GB	England	53.374	-2.870	13
+Wolgast		DE	Mecklenburg-Vorpommern	54.052	13.771	13
+Woodridge		AU	Queensland	-27.633	153.100	13
+Woodbine Corridor		CA	Ontario	43.678	-79.316	13
+Woodhaven		US	Michigan	42.139	-83.242	13
+Woodland Park		US	New Jersey	40.890	-74.195	13
+Wolin		PL	West Pomerania	53.842	14.615	12
+Wołów		PL	Lower Silesia	51.337	16.644	12
+Woodmere		US	Louisiana	29.858	-90.080	12
+Woonona		AU	New South Wales	-34.349	150.914	12
+Wommelgem		BE	Flanders	51.205	4.522	12
+Woodinville		US	Washington	47.754	-122.163	12
+Woodlands North Coast		SG		1.451	103.784	11
+Woodcroft		AU	South Australia	-35.102	138.563	11
+Woudenberg		NL	Utrecht	52.081	5.417	11
+Woods Cross		US	Utah	40.872	-111.892	11
+Woodbridge		GB	England	52.093	1.320	11
+Worb		CH	Bern	46.930	7.563	11
+Wolnzach		DE	Bavaria	48.604	11.626	11
+Woodbury		US	New York	41.365	-74.106	11
+Wolmirstedt		DE	Saxony-Anhalt	52.249	11.629	11
+Worth		US	Illinois	41.690	-87.797	11
+Woy Woy		AU	New South Wales	-33.484	151.325	11
+Wood River		US	Illinois	38.861	-90.098	10
+Worringen		DE	North Rhine-Westphalia	51.065	6.859	10
+Woodbury		US	New Jersey	39.838	-75.153	10
+Woodley Park		US	District of Columbia	38.929	-77.056	10
+Woodbury		US	Connecticut	41.545	-73.209	10
+Wölfersheim		DE	Hesse	50.400	8.817	10
+Woodlyn		US	Pennsylvania	39.872	-75.337	9
+Worpswede		DE	Lower Saxony	53.221	8.926	9
+Woodbridge		US	Connecticut	41.353	-73.008	9
+Woodfield		US	South Carolina	34.059	-80.931	9
+Wohlen		CH	Bern	46.971	7.357	9
+Wolbrom		PL	Lesser Poland	50.380	19.758	9
+Woodvale		AU	Western Australia	-31.789	115.797	9
+Wolfurt		AT	Vorarlberg	47.467	9.750	9
+Wojkowice		PL	Silesia	50.365	19.037	9
+Woodbury		US	New York	40.826	-73.468	9
+Woodway		US	Texas	31.506	-97.205	9
+Woodbine		CA	Alberta	50.938	-114.129	9
+Woodmoor		US	Colorado	39.101	-104.847	9
+Wola		PL	Silesia	50.017	19.123	9
+Woodburn		US	Virginia	38.847	-77.236	8
+Wonséaly		CI	Bas-Sassandra District	6.171	-7.037	8
+Woodside		CA	Nova Scotia	44.650	-63.549	8
+Wollstonecraft		AU	New South Wales	-33.833	151.190	8
+Wood-Ridge		US	New Jersey	40.846	-74.088	8
+Woodwards		CA	British Columbia	49.147	-123.155	8
+Wolvertem		BE	Flanders	50.952	4.310	8
+Woodside		GB	England	51.694	-0.402	8
+Woodbine-Lumsden		CA	Ontario	43.692	-79.310	8
+Wolseley		CA	Manitoba	49.881	-97.173	8
+Wörrstadt		DE	Rheinland-Pfalz	49.849	8.124	8
+Woodlake		US	California	36.414	-119.099	8
+Woltersdorf		DE	Brandenburg	52.456	13.750	8
+Woodlake		US	Virginia	37.421	-77.679	7
+Woodlawn		US	New York	40.898	-73.867	7
+Wojszyce		PL	Lower Silesia	51.058	17.045	7
+Woollahra		AU	New South Wales	-33.888	151.237	7
+Woodland Park		US	Colorado	38.994	-105.057	7
+Wora		CI	Savanes District	10.084	-6.327	7
+Wollerau		CH	Schwyz	47.195	8.719	7
+Woodstock		CA	Newfoundland and Labrador	47.539	-52.897	7
+Wollmatingen		DE	Baden-Wurttemberg	47.692	9.146	7
+Woodridge		US	District of Columbia	38.931	-76.971	7
+Wollochet		US	Washington	47.269	-122.584	7
+Wolli Creek		AU	New South Wales	-33.931	151.152	7
+Woodcroft		AU	New South Wales	-33.756	150.881	6
+Woudhuis		NL	Gelderland	52.213	6.011	6
+Wongé		CI	Woroba	8.327	-6.574	6
+Woodfin		US	North Carolina	35.633	-82.582	6
+Woodlawn		US	Maryland	38.950	-76.891	6
+Woolloongabba		AU	Queensland	-27.489	153.037	6
+Wognum		NL	North Holland	52.683	5.022	6
+Wołczyn		PL	Opole Voivodeship	51.018	18.050	6
+Wolfschlugen		DE	Baden-Wurttemberg	48.650	9.283	6
+Wolfach		DE	Baden-Wurttemberg	48.293	8.216	6
+Woodcliff Lake		US	New Jersey	41.023	-74.067	6
+Woodland		US	Washington	45.905	-122.744	6
+Woodlands		CA	Alberta	50.942	-114.108	6
+Worthington		CA	Manitoba	49.840	-97.103	6
+Woodend		AU	Victoria	-37.355	144.529	6
+Wotton-under-Edge		GB	England	51.632	-2.345	6
+Worongary		AU	Queensland	-28.050	153.350	6
+Woods Creek		US	Washington	47.879	-121.898	6
+Woodside		US	California	37.430	-122.254	6
+Woodstock		CA	New Brunswick	46.158	-67.584	6
+Woolgoolga		AU	New South Wales	-30.111	153.201	5
+Woodend		NZ	Canterbury	-43.317	172.667	5
+Worland		US	Wyoming	44.017	-107.955	5
+Worbis		DE	Thuringia	51.420	10.363	5
+Woree		AU	Queensland	-16.950	145.750	5
+Wölfnitz		AT	Carinthia	46.666	14.258	5
+Wölfnitz	Woelfnitz	AT	Carinthia	46.666	14.258	5
+Woodstock		US	Virginia	38.882	-78.506	5
+Wormhout		FR	Hauts-de-France	50.881	2.469	5
+Woenselse Heide		NL	North Brabant	51.483	5.467	5
+Woongarrah		AU	New South Wales	-33.241	151.476	5
+Woburn Sands		GB	England	52.016	-0.650	5
+WÖS		AT	Upper Austria	48.166	14.037	5
+WÖS	WOES	AT	Upper Austria	48.166	14.037	5
+Wörth am Main		DE	Bavaria	49.797	9.154	5
+Worrigee		AU	New South Wales	-34.900	150.633	5
+Wonthaggi		AU	Victoria	-38.606	145.594	5
+Workum		NL	Friesland	52.980	5.447	5
+Woudrichem		NL	North Brabant	51.815	5.001	5
+Wouw		NL	North Brabant	51.522	4.390	5
+Wörthsee		DE	Bavaria	48.072	11.202	5
+Wörthsee	Woerthsee	DE	Bavaria	48.072	11.202	5
+Wörth		DE	Bavaria	48.245	11.902	5
+Wolkersdorf im Weinviertel		AT	Lower Austria	48.383	16.517	5
+Wörth an der Donau		DE	Bavaria	49.001	12.405	5
+Wöllstein		DE	Rheinland-Pfalz	49.817	7.967	5
+Wożniki		PL	Silesia	50.589	19.060	4
+Wootton		GB	England	51.174	1.179	4
+Wohldorf-Ohlstedt		DE	Hamburg	53.693	10.131	4
+Wooburn Green		GB	England	51.588	-0.679	4
+Woody Point		AU	Queensland	-27.256	153.104	4
+Wolkenstein		DE	Saxony	50.656	13.071	4
+Wootton		GB	England	52.095	-0.535	4
+Woodhall Spa		GB	England	53.152	-0.215	4
+Wolverine Lake		US	Michigan	42.560	-83.489	4
+Wolfforth		US	Texas	33.506	-102.009	4
+Wootton		GB	England	50.728	-1.235	4
+Wolfsbos		NL	Drenthe	52.717	6.499	4
+Wojska Polskiego		PL	Silesia	49.814	19.007	4
+Wolfville		CA	Nova Scotia	45.083	-64.365	4
+Woolloomooloo		AU	New South Wales	-33.870	151.220	4
+Woldegk		DE	Mecklenburg-Vorpommern	53.459	13.583	4
+Woodruff		US	South Carolina	34.740	-82.037	4
+Wolpertswende		DE	Baden-Wurttemberg	47.895	9.612	4
+Wolf Lake		US	Michigan	43.255	-86.110	4
+Wooburn		GB	England	51.579	-0.693	4
+Woodson Terrace		US	Missouri	38.725	-90.358	4
+Woodbridge		US	Virginia	38.658	-77.250	4
+Wolhusen		CH	Lucerne	47.060	8.074	4
+Wolfisheim		FR	Grand Est	48.587	7.667	4
+Wonder Lake		US	Illinois	42.385	-88.347	4
+Wood Village		US	Oregon	45.534	-122.419	4
+Woodbridge		US	California	38.154	-121.301	4
+Woodmore		US	Maryland	38.921	-76.803	4
+Wojcieszów		PL	Lower Silesia	50.952	15.922	4
+Woolooware		AU	New South Wales	-34.046	151.143	4
+Wooloowin		AU	Queensland	-27.422	153.042	4
+Woodbourne		US	Pennsylvania	40.192	-74.889	4
+Wolfskehlen		DE	Hesse	49.853	8.500	4
+Wola Żarczycka		PL	Subcarpathia	50.291	22.250	4
+Wössingen		DE	Baden-Wurttemberg	49.012	8.608	4
+Wössingen	Woessingen	DE	Baden-Wurttemberg	49.012	8.608	4
+Woumpou		MR	Guidimaka	15.131	-12.725	4
+Wonga Park		AU	Victoria	-37.733	145.267	4
+Wolfenkop		ZA	Mpumalanga	-25.521	28.992	4
+Woodstown		US	New Jersey	39.651	-75.328	4
+Woodstock		GB	England	51.849	-1.351	4
+Wojnicz		PL	Lesser Poland	49.958	20.838	4
+Wördern		AT	Lower Austria	48.334	16.210	3
+Wördern	Woerdern	AT	Lower Austria	48.334	16.210	3
+Wollaston		GB	England	52.258	-0.670	3
+Woodford		AU	Queensland	-26.953	152.777	3
+Woustviller		FR	Grand Est	49.076	7.005	3
+Wolfegg		DE	Baden-Wurttemberg	47.820	9.795	3
+Woodville South		AU	South Australia	-34.882	138.535	3
+Woodlawn		US	Ohio	39.252	-84.470	3
+Woombye		AU	Queensland	-26.661	152.969	3
+Woodroffe		AU	Northern Territory	-12.502	130.980	3
+Wormleysburg		US	Pennsylvania	40.263	-76.914	3
+Woodville West		AU	South Australia	-34.886	138.531	3
+Womon		CI	Savanes District	10.131	-6.375	3
+Woodbury Heights		US	New Jersey	39.817	-75.155	3
+Wood-Lynne		US	New Jersey	39.917	-75.096	3
+Woodville		US	Florida	30.314	-84.247	3
+Woodberry		AU	New South Wales	-32.793	151.677	3
+Woolwich		US	Maine	43.919	-69.801	3
+Woodville		AU	South Australia	-34.877	138.543	3
+Wolframs-Eschenbach		DE	Bavaria	49.227	10.728	3
+Woori Yallock		AU	Victoria	-37.781	145.538	3
+Wolfdale		US	Pennsylvania	40.193	-80.288	3
+Womelsdorf		US	Pennsylvania	40.362	-76.184	3
+Wolf Point		US	Montana	48.091	-105.641	3
+Wolfeboro		US	New Hampshire	43.584	-71.207	3
+Wöllersdorf		AT	Lower Austria	47.865	16.171	3
+Wöllersdorf	Woellersdorf	AT	Lower Austria	47.865	16.171	3
+Woronora Heights		AU	New South Wales	-34.036	151.027	3
+Woodcote		GB	England	52.733	-2.333	3
+Wollongbar		AU	New South Wales	-28.818	153.397	3
+Woodbury		US	Tennessee	35.828	-86.072	3
+Wola Filipowska		PL	Lesser Poland	50.134	19.580	3
+Woodbine		AU	New South Wales	-34.046	150.821	3
+Wool		GB	England	50.680	-2.219	3
+Wooroloo		AU	Western Australia	-31.804	116.313	3
+Woodhaven Court		CA	New Brunswick	46.117	-64.867	3
+Wondunna		AU	Queensland	-25.318	152.859	3
+Woodcroft		CA	Alberta	53.566	-113.557	3
+Wolbórz		PL	Łódź Voivodeship	51.502	19.830	3
+Wolfern		AT	Upper Austria	48.083	14.372	3
+Wolston		GB	England	52.377	-1.395	3
+Wola Batorska		PL	Lesser Poland	50.053	20.266	3
+Woodside		AU	South Australia	-34.954	138.879	3
+Wolsingham		GB	England	54.731	-1.883	3
+Woodbine		US	New Jersey	39.242	-74.815	2
+Woodville		US	Texas	30.775	-94.415	2
+Woodside		US	Pennsylvania	40.232	-74.860	2
+Woodville North		AU	South Australia	-34.866	138.542	2
+Wolfhausen		CH	Zurich	47.256	8.799	2
+Wörth an der Isar		DE	Bavaria	48.623	12.339	2
+Woodville Gardens		AU	South Australia	-34.868	138.548	2
+Wommels		NL	Friesland	53.109	5.587	2
+Woodsfield		US	Ohio	39.763	-81.115	2
+Woodlawn		US	Virginia	36.722	-80.823	2
+Wolfersdorf		DE	Bavaria	48.479	11.709	2
+Worofla		CI	Woroba	8.273	-6.906	2
+Woodside East		US	Delaware	39.068	-75.537	2
+Wola Radziszowska		PL	Lesser Poland	49.906	19.788	2
+Woodlands		ZA	Eastern Cape	-34.002	24.171	2
+Wohltorf		DE	Schleswig-Holstein	53.517	10.291	2
+Wolfsbach		AT	Lower Austria	48.079	14.670	2
+Wofford Heights		US	California	35.707	-118.456	2
+Woronora		AU	New South Wales	-34.024	151.039	2
+Woolavington		GB	England	51.165	-2.938	2
+Wola Krzysztoporska		PL	Łódź Voivodeship	51.344	19.581	2
+Woodstock		US	New York	42.041	-74.118	2
+Woodville		US	Ohio	41.451	-83.366	2
+Wolfenschiessen		CH	Nidwalden	46.903	8.394	2
+Wolfwil		CH	Solothurn	47.269	7.797	2
+Wortegem		BE	Flanders	50.854	3.510	2
+Wolfstein		DE	Rheinland-Pfalz	49.584	7.605	2
+Woodland Beach		US	Michigan	41.940	-83.313	2
+Worben		CH	Bern	47.103	7.295	2
+Wolpertshausen		DE	Baden-Wurttemberg	49.167	9.845	2
+Wohyń		PL	Lublin	51.756	22.786	2
+Wooler		GB	England	55.548	-2.012	2
+Woodridge		NZ	Wellington Region	-41.217	174.831	2
+Wondai		AU	Queensland	-26.318	151.872	2
+Wonfurt		DE	Bavaria	50.017	10.467	2
+Woorim		AU	Queensland	-27.069	153.204	2
+Woodford		AU	New South Wales	-33.733	150.483	2
+Wolfertschwenden		DE	Bavaria	47.894	10.267	2
+Woburn		NZ	Wellington Region	-41.218	174.900	2
+Woerth		FR	Grand Est	48.940	7.743	2
+Wortel		BE	Flanders	51.398	4.795	2
+Wolfsgraben		AT	Lower Austria	48.159	16.121	2
+Woringen		DE	Bavaria	47.917	10.200	2
+Wólka Niedźwiedzka		PL	Subcarpathia	50.242	22.188	2
+Wommersom		BE	Flanders	50.813	5.018	2
+Woodlawn Beach		US	Florida	30.388	-86.991	2
+Wormley		GB	England	51.136	-0.647	2
+Wölpinghausen		DE	Lower Saxony	52.420	9.231	2
+Woolpit		GB	England	52.225	0.888	2
+Woodsetts		GB	England	53.348	-1.172	2
+Woodville		US	California	36.094	-119.199	2
+Woodville Park		AU	South Australia	-34.887	138.546	2
+Wongaling Beach		AU	Queensland	-17.913	146.096	2
+Wörlitz		DE	Saxony-Anhalt	51.842	12.421	2
+Wörlitz	Woerlitz	DE	Saxony-Anhalt	51.842	12.421	2
+Woodville		NZ	Manawatu-Wanganui	-40.337	175.867	2
+Woolde		NL	Overijssel	52.272	6.759	2
+Wölfis		DE	Thuringia	50.808	10.779	2
+Wölfis	Woelfis	DE	Thuringia	50.808	10.779	2
+Wolcott		US	New York	43.221	-76.815	2
+Worthington		US	Kentucky	38.316	-85.562	2
+Wola Uhruska		PL	Lublin	51.321	23.626	2
+Wood Street Village		GB	England	51.251	-0.637	2
+Woodburn		US	Indiana	41.125	-84.853	2
+Woodbury		GB	England	50.677	-3.402	2
+Wola Dębińska		PL	Lesser Poland	49.982	20.688	2
+Wojsławice		PL	Lublin	50.919	23.546	2
+Wolphaartsdijk		NL	Zeeland	51.532	3.819	2
+Worthington		US	Kentucky	38.548	-82.724	2
+Woincourt		FR	Hauts-de-France	50.066	1.537	2
+Wonthella		AU	Western Australia	-28.767	114.633	2
+Woodstock		US	Alabama	33.207	-87.150	2
+Wolmirsleben		DE	Saxony-Anhalt	51.950	11.483	2
+Woodcreek		US	Texas	30.028	-98.111	2
+Woodpark		AU	New South Wales	-33.841	150.961	2
+Wolfau		AT	Burgenland	47.250	16.100	2
+Wolfsegg		DE	Bavaria	49.107	11.978	2
+Wolfheze		NL	Gelderland	52.003	5.790	2
+Woodmont		US	Connecticut	41.228	-72.991	2
+Woodward		US	Iowa	41.857	-93.922	2
+Woldingham		GB	England	51.285	-0.034	2
+Wólka Pełkińska		PL	Subcarpathia	50.096	22.623	2
+Wólka Podleśna		PL	Subcarpathia	50.118	22.112	2
+Worthington Hills		US	Kentucky	38.309	-85.527	1
+Woodsboro		US	Texas	28.238	-97.320	1
+Woodland Hills		US	Utah	40.015	-111.649	1
+Wonck		BE	Wallonia	50.767	5.636	1
+Woodford		GB	England	52.382	-0.581	1
+Woodgate		AU	Queensland	-25.108	152.563	1
+Wólka Tanewska		PL	Subcarpathia	50.500	22.261	1
+Wört		DE	Baden-Wurttemberg	49.030	10.272	1
+Worthington		US	Indiana	39.125	-86.979	1
+Wolder		NL	Limburg	50.834	5.653	1
+Woodbine		US	Iowa	41.738	-95.703	1
+Wolfe City		US	Texas	33.371	-96.069	1
+Woudsend		NL	Friesland	52.944	5.628	1
+Wola Rębkowska		PL	Mazovia	51.902	21.558	1
+Wodoro		CI	Savanes District	9.631	-5.757	1
+Woodbranch		US	Texas	30.181	-95.189	1
+Wodecq		BE	Wallonia	50.718	3.746	1
+Wood River		US	Nebraska	40.821	-98.600	1
+Woodway		US	Washington	47.796	-122.383	1
+Woodstock		US	Maine	44.375	-70.608	1
+Woodacre		US	California	38.013	-122.645	1
+Woensdrecht		NL	North Brabant	51.429	4.304	1
+Woodville		US	Wisconsin	44.953	-92.291	1
+Wolf Creek		US	Utah	41.333	-111.827	1
+Wöhrden		DE	Schleswig-Holstein	54.166	8.995	1
+Wołowice		PL	Lesser Poland	49.989	19.726	1
+Woxall		US	Pennsylvania	40.311	-75.449	1
+Woesten		BE	Flanders	50.900	2.790	1
+Wola Jachowa		PL	Świętokrzyskie	50.845	20.858	1
+Woodbury Center		US	Connecticut	41.545	-73.205	1
+Wolferode		DE	Saxony-Anhalt	51.507	11.513	1
+Woodbine		US	Georgia	30.964	-81.724	1
+Woumen		BE	Flanders	51.001	2.870	1
+Woorree		AU	Western Australia	-28.767	114.658	1
+Woodend		AU	Queensland	-27.606	152.753	1
+Wolfsthal		AT	Lower Austria	48.133	17.000	1
+Woodland Heights		US	Pennsylvania	41.410	-79.712	1
+Wouldham		GB	England	51.350	0.458	1
+Wongawallan		AU	Queensland	-27.876	153.229	1
+Wollbach		DE	Bavaria	50.367	10.233	1
+Wolfhurst		US	Ohio	40.069	-80.784	1
+Worosantyakaha		CI	Savanes District	9.707	-5.088	1
+Wooldrik		NL	Overijssel	52.217	6.917	1
+Wonsees		DE	Bavaria	49.976	11.300	1
+Woodstock		US	New Hampshire	43.978	-71.685	1
+Woźniki		PL	Lesser Poland	49.938	19.491	1
+Woodsboro		US	Maryland	39.533	-77.315	1
+Wolkramshausen		DE	Thuringia	51.422	10.738	1
+Wola Zabierzowska		PL	Lesser Poland	50.073	20.332	1
+Wogninkro		CI	Comoé District	5.356	-3.455	1
+Wolvercote		GB	England	51.784	-1.293	1
+Woodbridge		AU	Western Australia	-31.887	115.992	1
+Woodrising		AU	New South Wales	-32.986	151.607	1
+Woodsville		US	New Hampshire	44.152	-72.037	1
+Wola Sernicka		PL	Lublin	51.450	22.684	1
+Wolferstadt		DE	Bavaria	48.904	10.781	1
+Worcester		US	New York	42.591	-74.750	1
+Wolsdorf		DE	Lower Saxony	52.191	10.939	1
+Wodzisław		PL	Świętokrzyskie	50.520	20.192	1
+Wojcieszków		PL	Lublin	51.769	22.316	1
+Wolken		DE	Rheinland-Pfalz	50.333	7.467	1
+Woodworth		US	Louisiana	31.147	-92.497	1
+Woodchurch		GB	England	51.076	0.773	1
+Wombolo		CI	Savanes District	9.372	-5.968	1
+Woodford Hill		DM	Saint Andrew Parish	15.581	-61.331	1
+Wolkrange		BE	Wallonia	49.629	5.799	1
+Woubrugge		NL	South Holland	52.170	4.636	1
+Woodlands Park		NZ	Auckland	-36.948	174.620	1
+Wohnbach		DE	Hesse	50.429	8.829	1
+Woodhaven		CA	Manitoba	49.874	-97.272	1
+Woltersdorf		DE	Lower Saxony	52.954	11.219	1
+Worden		US	Illinois	38.931	-89.839	1
+Wortham		US	Texas	31.788	-96.462	1
+Wolcottville		US	Indiana	41.526	-85.367	1
+Wolfgantzen		FR	Grand Est	48.028	7.500	1
+Wooster		US	Arkansas	35.202	-92.456	1
+Woubrechtegem		BE	Flanders	50.874	3.916	1
+Woodville		US	Mississippi	31.105	-91.300	1
+Wolcott		US	Indiana	40.758	-87.042	1
+Wöbbelin		DE	Mecklenburg-Vorpommern	53.403	11.501	1
+Wöbbelin	Woebbelin	DE	Mecklenburg-Vorpommern	53.403	11.501	1
+Woodlawn Park		US	Kentucky	38.261	-85.629	1
+Wontergem		BE	Flanders	50.979	3.440	1
+Wojciechów		PL	Opole Voivodeship	50.897	18.392	1
+Wolfsegg am Hausruck		AT	Upper Austria	48.107	13.673	1
+Wollin		DE	Brandenburg	52.283	12.467	1
+Woodruff		US	Wisconsin	45.896	-89.699	1
+Woorabinda		AU	Queensland	-24.131	149.457	1
+Woltershausen		DE	Lower Saxony	51.983	9.950	1
+Wohlmirstedt		DE	Saxony-Anhalt	51.248	11.461	1
+Woodland		US	Maine	45.157	-67.405	1
+Worthing		US	South Dakota	43.329	-96.763	1
+Woburn		GB	England	51.989	-0.619	1
+Wojciechów		PL	Lublin	51.235	22.246	1
+Woldendorp		NL	Groningen	53.273	7.031	1
+Woolner		AU	Northern Territory	-12.438	130.848	1
+Wölflinswil		CH	Aargau	47.461	7.998	1
+Wölflinswil	Woelflinswil	CH	Aargau	47.461	7.998	1
+Woodbury		US	Georgia	32.984	-84.583	1
+Wonsheim		DE	Rheinland-Pfalz	49.783	7.967	1
+Woodlawn		US	North Carolina	36.110	-79.295	1
+Wongan Hills		AU	Western Australia	-30.893	116.719	1
+Worrolong		AU	South Australia	-37.806	140.848	1
+Wolfpassing		AT	Lower Austria	48.313	16.179	1
+Wotje		MH	Wotje Atoll	9.454	170.237	1
+Woodstock		US	Vermont	43.624	-72.518	1
+Woodmere		US	Ohio	41.462	-81.481	1
+Woombah		AU	New South Wales	-29.362	153.282	1
+Wolvey		GB	England	52.486	-1.369	1
+Woolacombe		GB	England	51.173	-4.207	1
+Wombarra		AU	New South Wales	-34.283	150.950	1
+Wolfsberg		AT	Carinthia	46.841	14.844	1
+Woodall		US	Oklahoma	35.835	-95.068	1
+Wolxheim		FR	Grand Est	48.569	7.512	1
+Wólka Grodziska		PL	Subcarpathia	50.189	22.402	1
+Woolaston		GB	England	51.699	-2.588	1
+Wohnste		DE	Lower Saxony	53.356	9.526	1
+Wookey		GB	England	51.210	-2.692	1
+Wörschach		AT	Styria	47.550	14.150	1
+Wörschach	Woerschach	AT	Styria	47.550	14.150	1
+Worlingworth		GB	England	52.269	1.254	1
+Wolsfeld		DE	Rheinland-Pfalz	49.907	6.466	1
+Wogau		DE	Thuringia	50.932	11.660	1
+Woolwich		AU	New South Wales	-33.840	151.169	1
+Woodridge		US	New York	41.711	-74.574	1
+Wonewoc		US	Wisconsin	43.653	-90.223	1
+Woodhull		US	Illinois	41.179	-90.316	1
+Wormeldange		LU	Grevenmacher	49.611	6.405	1
+Woodsburgh		US	New York	40.624	-73.708	1
+Woolfardisworthy		GB	England	50.965	-4.377	1
+Woods Hole		US	Massachusetts	41.527	-70.673	1
+Wolfsburg-Unkeroda		DE	Thuringia	50.933	10.267	1
+Wolferstedt		DE	Saxony-Anhalt	51.425	11.434	1
+Wongarbon		AU	New South Wales	-32.333	148.759	1
+Wola Wiśniowa		PL	Świętokrzyskie	50.825	19.997	1
+Woignarue		FR	Hauts-de-France	50.110	1.495	1
+Wola Idzikowska		PL	Lublin	51.097	22.984	1
+Woodland		US	North Carolina	36.332	-77.213	1
+Wolde		DE	Mecklenburg-Vorpommern	53.680	13.082	1
+Woodville		US	Alabama	34.628	-86.274	1
+Woodhill		AU	Queensland	-27.900	152.967	1
+Wola Załężna		PL	Łódź Voivodeship	51.393	20.318	1
+Womens Bay		US	Alaska	57.682	-152.669	1
+Woodburn		AU	New South Wales	-29.072	153.346	1
+Woodbine		CA	Ontario	44.257	-76.630	1
+Woodton		GB	England	52.495	1.376	1
+Wolanów		PL	Mazovia	51.380	20.977	1
+Wolfsheim		DE	Rheinland-Pfalz	49.872	8.039	1
+Wojaszówka		PL	Subcarpathia	49.778	21.671	1
+Wood Heights		US	Missouri	39.339	-94.163	1
+Woodland Hills		US	Kentucky	38.240	-85.524	1
+Woldert		DE	Rheinland-Pfalz	50.600	7.650	1
+Woodlawn		US	Illinois	38.330	-89.033	1
+Woodplumpton		GB	England	53.807	-2.759	1
+Woodstock		AU	New South Wales	-33.745	148.849	1
+Wolumla		AU	New South Wales	-36.831	149.813	1
+Woerdense Verlaat		NL	South Holland	52.155	4.864	1
+Wollbrandshausen		DE	Lower Saxony	51.583	10.167	1
+Woods Bay		US	Montana	48.002	-114.050	1
+Woonsocket		US	South Dakota	44.054	-98.276	1
+Wœlfling-lès-Sarreguemines		FR	Grand Est	49.086	7.175	1
+Woodham Mortimer		GB	England	51.709	0.623	1
+Worth		GB	England	51.256	1.348	1
+Woore		GB	England	52.977	-2.402	1
+Wodynie		PL	Mazovia	52.040	21.956	1
+Worton		GB	England	51.316	-2.041	1
+Wolfpassing		AT	Lower Austria	48.078	15.065	1
+Wolfsberg im Schwarzautal		AT	Styria	46.844	15.659	1
+Wondecla		AU	Queensland	-17.417	145.400	1
+Worthington		US	Pennsylvania	40.838	-79.632	1
+Woodridge		AU	Western Australia	-31.334	115.596	1
+Wojsławice		PL	Łódź Voivodeship	51.653	18.923	1
+Woodforde		AU	South Australia	-34.905	138.690	1
+Wöllnitz		DE	Thuringia	50.905	11.599	1
+Wöllnitz	Woellnitz	DE	Thuringia	50.905	11.599	1
+Wola Rakowa		PL	Łódź Voivodeship	51.673	19.611	1
+Wouwse Plantage		NL	North Brabant	51.484	4.388	1
+Wormstedt		DE	Thuringia	51.031	11.599	1
+Wólka Łętowska		PL	Subcarpathia	50.323	22.207	1
+Wojciechowice		PL	Lower Silesia	50.454	16.705	1
+Worden		US	Montana	45.960	-108.161	1
+Woodlands		US	California	35.029	-120.552	1
+Wohlde		DE	Schleswig-Holstein	54.406	9.299	1
+Woggersin		DE	Mecklenburg-Vorpommern	53.608	13.231	1
+Wormsdorf		DE	Saxony-Anhalt	52.134	11.193	1
+Wolfpassing an der Hochleithen		AT	Lower Austria	48.452	16.532	1
+Wölferlingen		DE	Rheinland-Pfalz	50.564	7.851	1
+Woolamia		AU	New South Wales	-35.017	150.650	1
+Worlaby		GB	England	53.611	-0.467	1
+Wörtherberg		AT	Salzburg	47.210	12.984	1
+Wörtherberg	Woertherberg	AT	Salzburg	47.210	12.984	1
+Worminghall		GB	England	51.770	-1.074	1
+Wörterberg		AT	Burgenland	47.217	16.100	1
+Wörterberg	Woerterberg	AT	Burgenland	47.217	16.100	1
+Worlington		GB	England	52.335	0.487	1
+Wolf Willow		CA	Alberta	50.871	-114.005	1
+Woongarra		AU	Queensland	-24.899	152.422	1
+Wolwelange		LU	Redange	49.829	5.765	1
+Wohlsdorf		DE	Saxony-Anhalt	51.765	11.865	1
+Wogmeer		NL	North Holland	52.653	4.914	1
+Wokowice		PL	Lesser Poland	50.006	20.700	1
+Wohlsborn		DE	Thuringia	51.033	11.367	1
+Woodson		US	Illinois	39.629	-90.219	1
+Wollsdorf		AT	Styria	47.137	15.686	1
+Wólka		PL	Lublin	51.265	22.638	1
+Wollershausen		DE	Lower Saxony	51.600	10.250	0
+Wootton		GB	England	53.630	-0.353	0
+Wobbenbüll		DE	Schleswig-Holstein	54.533	9.000	0
+Wölfershausen		DE	Thuringia	50.483	10.433	0
+Wölfershausen	Woelfershausen	DE	Thuringia	50.483	10.433	0
+Wölferbütt		DE	Thuringia	50.767	10.050	0
+Wölferbütt	Woelferbuett	DE	Thuringia	50.767	10.050	0
+Wölmersen		DE	Rheinland-Pfalz	50.717	7.600	0
+Woolley		GB	England	53.613	-1.515	0
+Wörth an der Lafnitz		AT	Styria	47.214	16.081	0
+Wörth an der Lafnitz	Woerth an der Lafnitz	AT	Styria	47.214	16.081	0
+Wolmersdorf		DE	Schleswig-Holstein	54.077	9.102	0
+Wold Newton		GB	England	54.143	-0.400	0
+Wojciechowice		PL	Świętokrzyskie	50.842	21.589	0
+Woppenroth		DE	Rheinland-Pfalz	49.867	7.417	0
+Woodborough		GB	England	51.339	-1.840	0
+Woltersdorf		DE	Schleswig-Holstein	53.573	10.643	0
+Wörnersberg		DE	Baden-Wurttemberg	48.567	8.567	0
+Wodzierady		PL	Łódź Voivodeship	51.718	19.151	0
+Wollmerath		DE	Rheinland-Pfalz	50.150	6.983	0
+Womrath		DE	Rheinland-Pfalz	49.917	7.450	0
+Wolferschwenda		DE	Thuringia	51.233	10.800	0
+Worth		DE	Schleswig-Holstein	53.468	10.409	0
+Wotho		MH	Wotho Atoll	10.166	166.010	0
+Woa		ID	East Nusa Tenggara	-8.797	120.500	0
+Woha		ID	West Nusa Tenggara	-8.618	118.648	0
+Woja		ID	West Nusa Tenggara	-8.637	118.354	0
+Wojiang		CN	Jiangxi	27.841	114.437	0
+Woken		CN	Heilongjiang	45.999	130.512	0
+Wold Newton		GB	England	53.450	-0.133	0
+Wolgot		KR	Gyeonggi-do	37.716	126.554	0
+Wolitun		CN	Heilongjiang	46.468	125.287	0
+Wolituogelake		CN	Xinjiang	39.692	77.278	0
+Wolo		ID	East Nusa Tenggara	-8.405	122.854	0
+Woloara		ID	East Nusa Tenggara	-8.747	121.968	0
+Woloau		ID	East Nusa Tenggara	-8.640	122.015	0
+Wolobela		ID	East Nusa Tenggara	-8.738	121.954	0
+Wolofeo		ID	East Nusa Tenggara	-8.722	121.990	0
+Wolofeo		ID	East Nusa Tenggara	-8.725	121.681	0
+Wologama		ID	East Nusa Tenggara	-8.778	121.244	0
+Wolokoli		ID	East Nusa Tenggara	-8.728	122.281	0
+Wololele A		ID	East Nusa Tenggara	-8.757	121.915	0
+Wololele B		ID	East Nusa Tenggara	-8.762	121.893	0
+Wolomage		ID	East Nusa Tenggara	-8.703	121.736	0
+Wolomarang		ID	East Nusa Tenggara	-8.604	122.199	0
+Wolometang		ID	East Nusa Tenggara	-8.587	122.597	0
+Wolomoni		ID	East Nusa Tenggara	-8.743	121.745	0
+Wolomuku		ID	East Nusa Tenggara	-8.604	121.740	0
+Wolong		CN	Heilongjiang	44.166	129.405	0
+Wolong		CN	Henan	33.010	112.515	0
+Wolong		CN	Hubei	30.906	113.895	0
+Wolongquan		CN	Liaoning	40.258	122.735	0
+Wolonio		ID	East Nusa Tenggara	-8.783	121.219	0
+Wolonio		ID	East Nusa Tenggara	-8.826	121.643	0
+Wolosoko		ID	East Nusa Tenggara	-8.853	121.711	0
+Wolowada		ID	East Nusa Tenggara	-8.855	121.275	0
+Wolowaru		ID	East Nusa Tenggara	-8.784	121.886	0
+Wolowiro		ID	East Nusa Tenggara	-8.780	122.014	0
+Wolowona		ID	East Nusa Tenggara	-8.832	121.677	0
+Woluohe		CN	Inner Mongolia	49.311	124.031	0
+Wonda		ID	East Nusa Tenggara	-8.791	121.937	0
+Wongaya Kaja		ID	Bali	-8.390	115.111	0
+Wongka		ID	East Nusa Tenggara	-8.816	120.303	0
+Woniuhe		CN	Heilongjiang	49.547	127.132	0
+Woniuhe		CN	Inner Mongolia	48.101	122.658	0
+Woniutu		CN	Heilongjiang	47.562	123.987	0
+Wonoayu		ID	East Java	-8.077	113.134	0
+Wonocolo		ID	East Java	-7.051	111.670	0
+Wonocoyo		ID	East Java	-8.102	111.722	0
+Wonocoyo Utara		ID	East Java	-8.251	111.454	0
+Wonodadi		ID	Central Java	-7.457	108.833	0
+Wonodadi		ID	East Java	-8.159	111.455	0
+Wonogiri		ID	Central Java	-7.814	110.921	0
+Wonoharjo		ID	West Java	-7.676	108.632	0
+Wonojati		ID	East Java	-8.275	113.654	0
+Wonokerso		ID	East Java	-8.076	112.611	0
+Wonokerto		ID	Central Java	-6.853	111.585	0
+Wonokerto		ID	East Java	-6.968	112.397	0
+Wonokerto		ID	East Java	-8.123	111.601	0
+Wonokoyo Krajan		ID	East Java	-7.714	114.084	0
+Wonokromo		ID	East Java	-8.056	111.849	0
+Wonorejo		ID	East Java	-7.311	112.797	0
+Wonorejo		ID	East Java	-8.045	112.781	0
+Wonorejo		ID	East Java	-8.069	113.071	0
+Wonorejo		ID	East Java	-8.147	111.695	0
+Wonorejo		ID	East Java	-8.170	112.218	0
+Wonorejo		ID	East Java	-8.318	112.574	0
+Wonorejo		ID	South Sulawesi	-2.494	120.813	0
+Wonorejo Dua		ID	East Java	-8.114	112.287	0
+Wonosari		ID	Central Java	-6.952	111.433	0
+Wonosari		ID	East Java	-7.072	111.712	0
+Wonosari		ID	East Java	-8.006	112.353	0
+Wonosari		ID	East Java	-8.028	112.494	0
+Wonotirto		ID	East Java	-8.225	112.154	0
+Wontong		ID	East Nusa Tenggara	-8.341	120.373	0
+Woodford		GB	England	51.117	-1.833	0
+Woodley		GB	England	51.450	-0.883	0
+Woolwich		GB	England	51.491	0.065	0
+Wori		ID	North Sulawesi	1.597	124.852	0
+Woro		ID	West Nusa Tenggara	-8.573	118.544	0
+Wortley		GB	England	53.483	-1.533	0
+Wosai		CN	Qinghai	33.617	99.800	0
+Woshao		CN	Hunan	28.504	109.481	0
+Woshui		CN	Guangdong	24.572	112.226	0
+Wotan		ID	East Java	-6.959	112.486	0
+Wotan		ID	East Nusa Tenggara	-8.385	123.163	0
+Wotbakah		ID	Central Java	-6.944	111.317	0
+Wotgalih		ID	East Java	-8.270	113.279	0
+Woto		ID	East Nusa Tenggara	-8.387	123.013	0
+Wotsogo		ID	East Java	-6.890	111.654	0
+Wotu		ID	South Sulawesi	-2.591	120.804	0

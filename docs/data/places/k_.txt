@@ -1,0 +1,70 @@
+Kunming	K'un-ming-hsien	CN	Yunnan	25.039	102.718	5951
+Kunming	K'un-ming-shih	CN	Yunnan	25.039	102.718	5951
+Changchun	K'ua-ch'eng-tzu	CN	Jilin	43.880	125.323	5691
+Kunshan	K'un-shan-ch'eng	CN	Jiangsu	31.378	120.954	2092
+Kunshan	K'un-shan-hsien	CN	Jiangsu	31.378	120.954	2092
+Kaifeng	K'ai-feng-hsien	CN	Henan	34.799	114.307	1452
+Kaifeng	K'ai-feng-shih	CN	Henan	34.799	114.307	1452
+Köln	K'oln	DE	North Rhine-Westphalia	50.933	6.950	1025
+Ulan Bator	K'u-lun	MN	Ulaanbaatar	47.908	106.883	845
+Changsha	K'ai-p'ing-hsien	CN	Guangdong	22.381	112.685	688
+Korla	K'o-erh-lo	CN	Xinjiang	41.761	86.152	549
+Korla	K'u-erh-le	CN	Xinjiang	41.761	86.152	549
+Korla	K'u-erh-lo	CN	Xinjiang	41.761	86.152	549
+Korla	K'u-erh-lo-chen	CN	Xinjiang	41.761	86.152	549
+Korla	K'u-erh-lo-hsien	CN	Xinjiang	41.761	86.152	549
+Korla	K'u-erh-lo-she-chih-chu	CN	Xinjiang	41.761	86.152	549
+Kashgar	K'a-shih	CN	Xinjiang	39.467	75.987	507
+Kashgar	K'o-shih	CN	Xinjiang	39.467	75.987	507
+Ulanhot	K'o-erh-ch'in-yu-ch'ien-ch'i	CN	Inner Mongolia	46.083	122.083	266
+Ulanhot	K'o-erh-ch'in-yu-i-ch'ien-ch'i	CN	Inner Mongolia	46.083	122.083	266
+Karamay	K'o-la-ma-i	CN	Xinjiang	45.585	84.887	261
+Karamay	K'o-la-ma-i-shih	CN	Xinjiang	45.585	84.887	261
+Karamay	K'o-na-ma-i	CN	Xinjiang	45.585	84.887	261
+Kaiyuan	K'ai-yuan-hsien	CN	Yunnan	23.698	103.304	198
+Hanfeng	K'ai	CN	Chongqing	31.169	108.403	197
+Hanfeng	K'ai-hsien	CN	Chongqing	31.169	108.403	197
+Yong’an	K'uei-chou	CN	Chongqing	31.019	109.459	144
+Huadian	K'uang-kai	CN	Jilin	42.972	126.741	139
+Jiagedaqi	K'u-erh-ch'i	CN	Inner Mongolia	50.417	124.117	137
+Jiagedaqi	K'u-lu-ch'i	CN	Inner Mongolia	50.417	124.117	137
+Kyzyl	K'en-mu-pi-ch'i-erh	RU	Republic of Tyva	51.711	94.438	117
+Tianfu	K'un-yu	CN	Shandong	37.264	122.052	115
+Kaiyuan	K'ai-yuan-chen	CN	Liaoning	42.533	124.040	112
+Caen	k xng	FR	Normandy	49.186	-0.359	111
+Derbent	K'vevar	RU	Dagestan	42.066	48.288	106
+Puyang Chengguanzhen	K'ai-chou	CN	Henan	35.706	115.028	105
+Xincheng	K'u-ch'e	CN	Xinjiang	41.715	82.932	103
+Xincheng	K'u-ch'e-chen	CN	Xinjiang	41.715	82.932	103
+Xincheng	K'u-ch'e-hsien	CN	Xinjiang	41.715	82.932	103
+Kangding	K'an-ting	CN	Sichuan	30.002	101.957	100
+Kangding	K'ang-ting	CN	Sichuan	30.002	101.957	100
+Kangding	K'ang-ting-hsien	CN	Sichuan	30.002	101.957	100
+Kapurthala Town	k pu rth la	IN	Punjab	31.380	75.381	99
+Kaiserslautern	K-Town	DE	Rheinland-Pfalz	49.443	7.772	99
+Nanfeng	K'ai-chien	CN	Guangdong	23.727	111.797	86
+Nanfeng	K'ai-chien-hsien	CN	Guangdong	23.727	111.797	86
+Liping	K'ai-t'ai	CN	Guizhou	26.231	109.131	83
+Curepipe	K'jurpajp	MU	Plaines Wilhems	-20.316	57.526	79
+Kanaker-Zeytun	K'anak'err-Zeyt'un varch'akan shrjan	AM	Yerevan	40.220	44.538	76
+Wusu	K'u-erh-k'o-la-wu-su	CN	Xinjiang	44.431	84.676	73
+K’olīto		ET	Central Ethiopia Regional State	7.317	38.083	72
+Kuandian	K'uan-tien	CN	Liaoning	40.729	124.785	71
+Kuandian	K'uan-tien-chen	CN	Liaoning	40.729	124.785	71
+Kuandian	K'uan-tien-hsien	CN	Liaoning	40.729	124.785	71
+Gniezno	k neiy snx	PL	Greater Poland	52.535	17.583	70
+Qaraqash	K'a-la-k'a-shih	CN	Xinjiang	37.272	79.734	67
+Qaraqash	K'o-la-k'o-shih	CN	Xinjiang	37.272	79.734	67
+Głogów	k wx kuf	PL	Lower Silesia	51.664	16.084	65
+Kaitong	K'ai-t'ung	CN	Jilin	44.809	123.081	63
+Kaitong	K'ai-t'ung-chen	CN	Jilin	44.809	123.081	63
+Kaitong	K'ai-t'ung-hsien	CN	Jilin	44.809	123.081	63
+Suiling	K'o-yin-ho	CN	Heilongjiang	47.235	127.108	57
+K’ola Diba		ET	Amhara	12.424	37.325	27
+K’urdghelauri		GE	Kakheti	41.929	45.488	4
+K’ardenakhi		GE	Kakheti	41.674	45.889	4
+K’olkhida		GE	Abkhazia	43.258	40.288	3
+K. I. Sawyer Air Force Base		US	Michigan	46.332	-87.366	3
+K’atskhi		GE	Imereti	42.284	43.209	2
+K’ult’ubani		GE	Abkhazia	43.405	40.032	1
+K Bang		VN	Gia Lai	14.145	108.599	0

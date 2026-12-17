@@ -1,0 +1,2312 @@
+Mexico City	Valle de Mexico	MX	Mexico City	19.428	-99.128	12294
+Yunfu	Van Phu	CN	Guangdong	22.928	112.038	2613
+Ouagadougou	Vagadugu	BF	Centre	12.366	-1.534	2415
+Ouagadougou	vakatuku	BF	Centre	12.366	-1.534	2415
+Vadodara		IN	Gujarat	22.299	73.208	1822
+Vadodara	Vadadara	IN	Gujarat	22.299	73.208	1822
+Vadodara	Vadodarae	IN	Gujarat	22.299	73.208	1822
+Vadodara	Vadodaro	IN	Gujarat	22.299	73.208	1822
+Vadodara	Vantontara	IN	Gujarat	22.299	73.208	1822
+Vadodara	Vapadedara	IN	Gujarat	22.299	73.208	1822
+Vadodara	vadeadara	IN	Gujarat	22.299	73.208	1822
+Vadodara	varodara	IN	Gujarat	22.299	73.208	1822
+Vadodara	vatotara	IN	Gujarat	22.299	73.208	1822
+Warsaw	Varsa	PL	Mazovia	52.230	21.012	1702
+Warsaw	Varsava	PL	Mazovia	52.230	21.012	1702
+Warsaw	Varsavia	PL	Mazovia	52.230	21.012	1702
+Warsaw	Varsavja	PL	Mazovia	52.230	21.012	1702
+Warsaw	Varsawa	PL	Mazovia	52.230	21.012	1702
+Warsaw	Varshava	PL	Mazovia	52.230	21.012	1702
+Warsaw	Varshavae	PL	Mazovia	52.230	21.012	1702
+Warsaw	Varsja	PL	Mazovia	52.230	21.012	1702
+Warsaw	Varso	PL	Mazovia	52.230	21.012	1702
+Warsaw	Varsova	PL	Mazovia	52.230	21.012	1702
+Warsaw	Varsovia	PL	Mazovia	52.230	21.012	1702
+Warsaw	Varsovie	PL	Mazovia	52.230	21.012	1702
+Warsaw	Varsovio	PL	Mazovia	52.230	21.012	1702
+Warsaw	Varssavi	PL	Mazovia	52.230	21.012	1702
+Warsaw	Varsuva	PL	Mazovia	52.230	21.012	1702
+Valencia		VE	Carabobo	10.162	-68.000	1619
+Valencia	Valencio	VE	Carabobo	10.162	-68.000	1619
+Valencia	Valens	VE	Carabobo	10.162	-68.000	1619
+Valencia	Valensi	VE	Carabobo	10.162	-68.000	1619
+Valencia	Valensia	VE	Carabobo	10.162	-68.000	1619
+Valencia	Valensii	VE	Carabobo	10.162	-68.000	1619
+Valencia	Valensija	VE	Carabobo	10.162	-68.000	1619
+Valencia	Valensiya	VE	Carabobo	10.162	-68.000	1619
+Valencia	Valentia	VE	Carabobo	10.162	-68.000	1619
+Valencia	Valentzia	VE	Carabobo	10.162	-68.000	1619
+Valencia	Valincia	VE	Carabobo	10.162	-68.000	1619
+Valencia	valenisiya	VE	Carabobo	10.162	-68.000	1619
+Wanzhou	Vanzhou	CN	Chongqing	30.765	108.396	1546
+Basrah	Vasora	IQ	Basra	30.509	47.780	1327
+Virār	Vasai-Virar City	IN	Maharashtra	19.456	72.811	1222
+Varanasi		IN	Uttar Pradesh	25.317	83.010	1164
+Varanasi	Varanasio	IN	Uttar Pradesh	25.317	83.010	1164
+Varanasi	Varanasis	IN	Uttar Pradesh	25.317	83.010	1164
+Varanasi	Varanassi	IN	Uttar Pradesh	25.317	83.010	1164
+Varanasi	varanaci	IN	Uttar Pradesh	25.317	83.010	1164
+Visakhapatnam	Vaisakhapattanam	IN	Andhra Pradesh	17.680	83.202	1063
+Volgograd	Valgagrad	RU	Volgograd Oblast	48.714	44.498	1014
+Warri	Varri	NG	Delta	5.517	5.750	910
+Wanxian	Vansjan'	CN	Chongqing	30.816	108.374	860
+Valencia		ES	Valencia	39.474	-0.380	824
+Valencia	Valantsa	ES	Valencia	39.474	-0.380	824
+Valencia	Valence	ES	Valencia	39.474	-0.380	824
+Valencia	Valencia - Valencia	ES	Valencia	39.474	-0.380	824
+Valencia	Valencie	ES	Valencia	39.474	-0.380	824
+Valencia	Valencija	ES	Valencia	39.474	-0.380	824
+Valencia	Valencio	ES	Valencia	39.474	-0.380	824
+Valencia	Valenseje	ES	Valencia	39.474	-0.380	824
+Valencia	Valensi	ES	Valencia	39.474	-0.380	824
+Valencia	Valensia	ES	Valencia	39.474	-0.380	824
+Valencia	Valensii	ES	Valencia	39.474	-0.380	824
+Valencia	Valensij	ES	Valencia	39.474	-0.380	824
+Valencia	Valensija	ES	Valencia	39.474	-0.380	824
+Valencia	Valensiya	ES	Valencia	39.474	-0.380	824
+Valencia	Valensyaa	ES	Valencia	39.474	-0.380	824
+Valencia	Valenthia	ES	Valencia	39.474	-0.380	824
+Valencia	Valentia	ES	Valencia	39.474	-0.380	824
+Valencia	Valentzia	ES	Valencia	39.474	-0.380	824
+Valencia	Valenza	ES	Valencia	39.474	-0.380	824
+Valencia	valainsi'a	ES	Valencia	39.474	-0.380	824
+Valencia	valenciya	ES	Valencia	39.474	-0.380	824
+Valencia	valynsya	ES	Valencia	39.474	-0.380	824
+Barcelona	Varkeloni	VE	Anzoátegui	10.138	-64.688	815
+Oran	vahirana	DZ	Oran	35.699	-0.636	803
+São José dos Campos	Vale Paraiba	BR	São Paulo	-23.179	-45.887	727
+São José dos Campos	Vale do Paraiba	BR	São Paulo	-23.179	-45.887	727
+Valenzuela		PH	National Capital Region	14.700	120.967	725
+Warangal	Varangal	IN	Telangana	18.000	79.583	705
+Warangal	Varangalas	IN	Telangana	18.000	79.583	705
+Warangal	varangal jilla	IN	Telangana	18.000	79.583	705
+Warangal	varangala	IN	Telangana	18.000	79.583	705
+Warangal	varangala-nagaram	IN	Telangana	18.000	79.583	705
+Warangal	varankal	IN	Telangana	18.000	79.583	705
+Washington	Vashington	US	District of Columbia	38.895	-77.036	690
+Washington	Vasingtonas	US	District of Columbia	38.895	-77.036	690
+Washington	Vasingtonia	US	District of Columbia	38.895	-77.036	690
+Washington	Vasingtono	US	District of Columbia	38.895	-77.036	690
+Yuncheng	Van Thanh	CN	Shanxi	35.023	110.993	680
+Wrocław	varosalava	PL	Lower Silesia	51.103	17.030	673
+Vancouver		CA	British Columbia	49.250	-123.119	662
+Vancouver	Vancover	CA	British Columbia	49.250	-123.119	662
+Vancouver	Vancuverium	CA	British Columbia	49.250	-123.119	662
+Vancouver	Vanguve	CA	British Columbia	49.250	-123.119	662
+Vancouver	Vankuver	CA	British Columbia	49.250	-123.119	662
+Vancouver	Vankuvera	CA	British Columbia	49.250	-123.119	662
+Vancouver	Vankuveris	CA	British Columbia	49.250	-123.119	662
+Vancouver	Vankuvero	CA	British Columbia	49.250	-123.119	662
+Vancouver	Vankuvur	CA	British Columbia	49.250	-123.119	662
+Vancouver	vainakuvara	CA	British Columbia	49.250	-123.119	662
+Vancouver	vainkuvara	CA	British Columbia	49.250	-123.119	662
+Vancouver	vankuvar	CA	British Columbia	49.250	-123.119	662
+Vladivostok	valadivosatoka	RU	Primorye	43.106	131.874	605
+Baltimore	Valtimori	US	Maryland	39.290	-76.612	586
+Wenchang	Van Xuong	CN	Hainan	19.552	110.803	561
+Wanning	Van Leng	CN	Hainan	18.799	110.384	546
+Wanning	Van'nin	CN	Hainan	18.799	110.384	546
+Van		TR	Van	38.495	43.383	525
+Van	Van i Tyrkia	TR	Van	38.495	43.383	525
+Van	Vana	TR	Van	38.495	43.383	525
+Van	Vanas	TR	Van	38.495	43.383	525
+Van	vani	TR	Van	38.495	43.383	525
+Valledupar		CO	Cesar Department	10.465	-73.253	490
+Valledupar	Val'edupar	CO	Cesar Department	10.465	-73.253	490
+Valledupar	Valedupar	CO	Cesar Department	10.465	-73.253	490
+Valledupar	Valjeduparas	CO	Cesar Department	10.465	-73.253	490
+Valledupar	valeduፓri	CO	Cesar Department	10.465	-73.253	490
+Valledupar	valledupara	CO	Cesar Department	10.465	-73.253	490
+Huancayo	Vancaium	PE	Junin	-12.069	-75.210	456
+Wafangdian	Vafandjan'	CN	Liaoning	39.618	122.008	454
+Wandsbek	Vandsbek	DE	Hamburg	53.583	10.083	411
+West Jerusalem	Vaestra Jerusalem	IL	Jerusalem	31.782	35.220	400
+West Jerusalem	Västra Jerusalem	IL	Jerusalem	31.782	35.220	400
+Windhoek	vatahuka	NA	Khomas Region	-22.559	17.083	386
+Wellington	vailigatana	NZ	Wellington Region	-41.287	174.776	382
+Wakayama	Vakajama	JP	Wakayama	34.233	135.167	357
+Wad Medani	Vad Madani	SD	Al Jazirah	14.401	33.520	333
+Wad Medani	Vad Medani	SD	Al Jazirah	14.401	33.520	333
+Wad Medani	Vad Medeni	SD	Al Jazirah	14.401	33.520	333
+Wad Medani	vada madani	SD	Al Jazirah	14.401	33.520	333
+Wŏnsan	vanasana	KP	Kangwŏn-do	39.153	127.444	329
+Vaughan		CA	Ontario	43.836	-79.498	323
+Vaughan	Vauno	CA	Ontario	43.836	-79.498	323
+Varna		BG	Varna	43.219	27.910	319
+Varna	Varna khot	BG	Varna	43.219	27.910	319
+Varna	Varnae	BG	Varna	43.219	27.910	319
+Varna	varana	BG	Varna	43.219	27.910	319
+Varna	varina	BG	Varna	43.219	27.910	319
+Marne La Vallée	Vallée	FR	Île-de-France	48.836	2.642	318
+Valladolid		ES	Castille and León	41.655	-4.724	301
+Valladolid	Vagiadolid	ES	Castille and León	41.655	-4.724	301
+Valladolid	Val'jadalid	ES	Castille and León	41.655	-4.724	301
+Valladolid	Val'jadolid	ES	Castille and León	41.655	-4.724	301
+Valladolid	Valadoli	ES	Castille and León	41.655	-4.724	301
+Valladolid	Valadolid	ES	Castille and León	41.655	-4.724	301
+Valladolid	Valadolido	ES	Castille and León	41.655	-4.724	301
+Valladolid	Valdoletum	ES	Castille and León	41.655	-4.724	301
+Valladolid	Valhadolid	ES	Castille and León	41.655	-4.724	301
+Valladolid	Valjadolid	ES	Castille and León	41.655	-4.724	301
+Valladolid	Valjadolida	ES	Castille and León	41.655	-4.724	301
+Valladolid	Valjadolidas	ES	Castille and León	41.655	-4.724	301
+Valladolid	Valladolis	ES	Castille and León	41.655	-4.724	301
+Valladolid	Valladolit	ES	Castille and León	41.655	-4.724	301
+Valladolid	Vallis Tolitum	ES	Castille and León	41.655	-4.724	301
+Valladolid	Valyadolid	ES	Castille and León	41.655	-4.724	301
+Valladolid	Vayadolid	ES	Castille and León	41.655	-4.724	301
+Valladolid	valiadolidi	ES	Castille and León	41.655	-4.724	301
+Valladolid	vayadolida	ES	Castille and León	41.655	-4.724	301
+Várzea Grande		BR	Mato Grosso	-15.647	-56.133	300
+Valparaíso		CL	Valparaiso	-33.036	-71.630	282
+Valparaíso	Val'paraisa	CL	Valparaiso	-33.036	-71.630	282
+Valparaíso	Val'paraiso	CL	Valparaiso	-33.036	-71.630	282
+Valparaíso	Vallis Paradisi	CL	Valparaiso	-33.036	-71.630	282
+Valparaíso	Valparaesos	CL	Valparaiso	-33.036	-71.630	282
+Valparaíso	Valparaisas	CL	Valparaiso	-33.036	-71.630	282
+Valparaíso	Valparayso	CL	Valparaiso	-33.036	-71.630	282
+Valparaíso	valapara'iso	CL	Valparaiso	-33.036	-71.630	282
+Valparaíso	valaparaiso	CL	Valparaiso	-33.036	-71.630	282
+Valparaíso	valpara'iso	CL	Valparaiso	-33.036	-71.630	282
+Valparaíso	valparaijo	CL	Valparaiso	-33.036	-71.630	282
+Valparaíso	valparaysۆ	CL	Valparaiso	-33.036	-71.630	282
+Valparaíso	valpeyracov	CL	Valparaiso	-33.036	-71.630	282
+Governador Valadares	Valadares	BR	Minas Gerais	-18.851	-41.949	267
+Ulanhot	Van''yemyao	CN	Inner Mongolia	46.083	122.083	266
+Oaxaca	vahaka de ju'ereza	MX	Oaxaca	17.060	-96.725	255
+Oaxaca	vahaka de khu'arisa	MX	Oaxaca	17.060	-96.725	255
+Oaxaca	vasaka de hu'arejha	MX	Oaxaca	17.060	-96.725	255
+Vantaa		FI	Uusimaa	60.294	25.041	253
+Vantaa	Vanda	FI	Uusimaa	60.294	25.041	253
+Vantaa	Vantania	FI	Uusimaa	60.294	25.041	253
+Colonia del Valle	Valle	MX	Mexico City	19.386	-99.162	250
+Vanderbijlpark		ZA	Gauteng	-26.712	27.838	247
+Valera		VE	Trujillo	9.318	-70.604	245
+Puente de Vallecas	Vallecas	ES	Madrid	40.394	-3.662	244
+Paris 15 Vaugirard	Vaugirard	FR	Île-de-France	48.841	2.300	230
+Varāmīn		IR	Tehran	35.324	51.646	226
+Puerto Vallarta	Vallarta	MX	Jalisco	20.617	-105.230	224
+Puerto Vallarta	valarta	MX	Jalisco	20.617	-105.230	224
+NIA Valencia	Valencia	PH	Northern Mindanao	7.906	125.094	224
+NIA Valencia	Valencia City	PH	Northern Mindanao	7.906	125.094	224
+NIA Valencia	Valencia Lakanbalen	PH	Northern Mindanao	7.906	125.094	224
+NIA Valencia	Valensija	PH	Northern Mindanao	7.906	125.094	224
+Valparaíso de Goiás		BR	Goiás	-16.066	-47.979	218
+Wangsa Maju	Vangsa Maju	MY	Kuala Lumpur	3.201	101.740	216
+Novi Sad	Varadinum Petri	RS	Vojvodina	45.252	19.837	215
+Novi Sad	Vasaros-Varad	RS	Vojvodina	45.252	19.837	215
+Târgu Mureş	Vasarhely	RO	Mureș County	46.542	24.557	213
+Moreno Valley	Valley	US	California	33.938	-117.231	204
+Vasyl'evsky Ostrov		RU	St. Petersburg	59.941	30.254	203
+Vasyl'evsky Ostrov	Vasil'evskij ostrov	RU	St. Petersburg	59.941	30.254	203
+Vasyl'evsky Ostrov	Vasileostrovskij	RU	St. Petersburg	59.941	30.254	203
+Vasyl'evsky Ostrov	Vasilinsaari	RU	St. Petersburg	59.941	30.254	203
+Huánuco	Vanucum	PE	Huánuco Department	-9.929	-76.240	197
+Vancouver		US	Washington	45.639	-122.661	196
+Vancouver	Van'kouver	US	Washington	45.639	-122.661	196
+Vancouver	Vancouver Barracks	US	Washington	45.639	-122.661	196
+Vancouver	Vancouver City	US	Washington	45.639	-122.661	196
+Vancouver	Vankuver	US	Washington	45.639	-122.661	196
+Vancouver	Vankuveris	US	Washington	45.639	-122.661	196
+Vancouver	Vankuvur	US	Washington	45.639	-122.661	196
+Oradea	Varad	RO	Bihor County	47.046	21.918	183
+Oradea	Varadija	RO	Bihor County	47.046	21.918	183
+Oradea	Varadin	RO	Bihor County	47.046	21.918	183
+Oradea	Varadinum	RO	Bihor County	47.046	21.918	183
+Oradea	Varat	RO	Bihor County	47.046	21.918	183
+Wādī as Sīr	Vadi-ehs-Sir	JO	Amman	31.954	35.818	181
+Ferraz de Vasconcelos	Vasconcelos	BR	São Paulo	-23.541	-46.369	179
+Spring Valley	Valley	US	Nevada	36.108	-115.245	178
+Basel	Vasileia	CH	Basel-City	47.558	7.573	178
+Warrington	Varingtono	GB	England	53.393	-2.580	172
+Watthana	Vadhana	TH	Bangkok	13.730	100.585	171
+Watthana	Vattkhana	TH	Bangkok	13.730	100.585	171
+Ouargla	Varcla	DZ	Ouargla	31.949	5.325	170
+Ouargla	varagala	DZ	Ouargla	31.949	5.325	170
+Ouargla	varagla	DZ	Ouargla	31.949	5.325	170
+Volgodonsk	Valgadonsk	RU	Rostov	47.511	42.153	168
+Wan Chai	Van'chaj	HK	Wan Chai	22.281	114.173	167
+Deer Valley	Valley	US	Arizona	33.684	-112.135	166
+Vapi		IN	Gujarat	20.372	72.905	164
+Vapi	vappi	IN	Gujarat	20.372	72.905	164
+Valle de La Pascua		VE	Guárico	9.216	-66.007	153
+Valle de La Pascua	Val'e-de-La-Paskua	VE	Guárico	9.216	-66.007	153
+Valle de La Pascua	Valle de Pascua	VE	Guárico	9.216	-66.007	153
+Wazirabad	Vazirabad	PK	Punjab	32.443	74.120	153
+Wazirabad	Vazirabadas	PK	Punjab	32.443	74.120	153
+Wazirabad	vacirapat	PK	Punjab	32.443	74.120	153
+Wazirabad	vazirabada	PK	Punjab	32.443	74.120	153
+Washington Heights	Vashington-Khajts	US	New York	40.850	-73.935	153
+Watampone	Vatampone	ID	South Sulawesi	-4.539	120.328	149
+Valencia		US	California	34.444	-118.610	148
+Valencia	Valensija	US	California	34.444	-118.610	148
+Pécs	Vasas	HU	Baranya	46.076	18.228	145
+Ayacucho	Vamanga	PE	Ayacucho	-13.164	-74.223	140
+Valsād		IN	Gujarat	20.610	72.934	140
+Varginha		BR	Minas Gerais	-21.551	-45.430	136
+Varginha	Varzhin'ja	BR	Minas Gerais	-21.551	-45.430	136
+Van Nuys		US	California	34.187	-118.449	136
+Van Nuys	Van-Najs	US	California	34.187	-118.449	136
+West Valley City	Valley City	US	Utah	40.692	-112.001	136
+Warren	varan	US	Michigan	42.490	-83.013	134
+Warren	varen	US	Michigan	42.490	-83.013	134
+Valdivia		CL	Los Ríos Region	-39.814	-73.246	133
+Valdivia	Val'divija	CL	Los Ríos Region	-39.814	-73.246	133
+Valdivia	Val'dyvija	CL	Los Ríos Region	-39.814	-73.246	133
+Valdivia	Valdeveje	CL	Los Ríos Region	-39.814	-73.246	133
+Valdivia	Valdivija	CL	Los Ríos Region	-39.814	-73.246	133
+Valdivia	valadivi'a	CL	Los Ríos Region	-39.814	-73.246	133
+Valdivia	valdiviya	CL	Los Ríos Region	-39.814	-73.246	133
+Valdivia	vaልdiviya	CL	Los Ríos Region	-39.814	-73.246	133
+Waco	Vako	US	Texas	31.549	-97.147	132
+Valinhos		BR	São Paulo	-22.971	-46.996	132
+Valinhos	Valin'jus	BR	São Paulo	-22.971	-46.996	132
+Valinhos	Vallinhos	BR	São Paulo	-22.971	-46.996	132
+Visalia	Vajsejlija	US	California	36.330	-119.292	130
+Visalia	Vajselija	US	California	36.330	-119.292	130
+Västerås		SE	Västmanland	59.616	16.553	128
+Västerås	Vaesteras	SE	Västmanland	59.616	16.553	128
+Västerås	vaisatarasa	SE	Västmanland	59.616	16.553	128
+Wałbrzych	Valbzhikh	PL	Lower Silesia	50.771	16.284	127
+Wałbrzych	Valbzhykh	PL	Lower Silesia	50.771	16.284	127
+Wałbrzych	Valbziha	PL	Lower Silesia	50.771	16.284	127
+Wałbrzych	Valbzychas	PL	Lower Silesia	50.771	16.284	127
+Wau	Vau	SS	Western Bahr al Ghazal	7.701	27.990	127
+Wau	Vav	SS	Western Bahr al Ghazal	7.701	27.990	127
+Wau	va'u	SS	Western Bahr al Ghazal	7.701	27.990	127
+Simi Valley	Valley	US	California	34.269	-118.781	127
+Ciudad Valles	Valles	MX	San Luis Potosí	21.996	-99.011	125
+Ouahigouya	Vakhiguja	BF	Nord	13.577	-2.418	125
+Vallejo		US	California	38.104	-122.257	122
+Vallejo	Val'ekho	US	California	38.104	-122.257	122
+Vallejo	Val'jo	US	California	38.104	-122.257	122
+Vallejo	Valejo	US	California	38.104	-122.257	122
+Vallejo	Valekho	US	California	38.104	-122.257	122
+Guelma	valmt	DZ	Guelma	36.462	7.426	120
+Huaraz	Varas	PE	Ancash	-9.526	-77.529	119
+Várzea Paulista		BR	São Paulo	-23.211	-46.828	116
+Vacoas		MU	Plaines Wilhems	-20.298	57.478	115
+Vacoas	Vacoas-Phoenix	MU	Plaines Wilhems	-20.298	57.478	115
+Vacoas	Vakoas	MU	Plaines Wilhems	-20.298	57.478	115
+Vlorë	Vallona	AL	Vlorë County	40.470	19.484	115
+Vlorë	Valona	AL	Vlorë County	40.470	19.484	115
+Vlorë	valore	AL	Vlorë County	40.470	19.484	115
+Balkh	Vazirabad	AF	Balkh	36.756	66.897	115
+Wang Thonglang	Vang Tonglang	TH	Bangkok	13.785	100.612	115
+Wardha	Vardha	IN	Maharashtra	20.739	78.598	114
+Wardha	Vardkha	IN	Maharashtra	20.739	78.598	114
+Wardha	Varntcha	IN	Maharashtra	20.739	78.598	114
+Wardha	varta	IN	Maharashtra	20.739	78.598	114
+Wansheng	Vanshehn	CN	Chongqing	28.963	106.928	114
+Wayaobu	Vajaobu	CN	Shaanxi	37.136	109.660	114
+Wayaobu	Vayaopu	CN	Shaanxi	37.136	109.660	114
+Gabès	vabs	TN	Gabès Governorate	33.881	10.098	110
+Waterbury	Vaterbjuri	US	Connecticut	41.558	-73.052	109
+Waterbury	vatarabari	US	Connecticut	41.558	-73.052	109
+Warīsān	Varisan	AE	Dubai	25.167	55.407	109
+Waterloo	Vaterloo	CA	Ontario	43.467	-80.516	105
+Vasco da Gama		IN	Goa	15.396	73.816	100
+Vasco da Gama	Vasko-da-Gama	IN	Goa	15.396	73.816	100
+Valença		BR	Bahia	-13.370	-39.073	98
+Kars	Vanand	TR	Kars Province	40.598	43.085	97
+Vacaville		US	California	38.357	-121.988	97
+Vacaville	Vakavil	US	California	38.357	-121.988	97
+Vaniyambadi		IN	Tamil Nadu	12.682	78.620	95
+Vaniyambadi	Vanivambadi	IN	Tamil Nadu	12.682	78.620	95
+Vaniyambadi	vaniyamabadi	IN	Tamil Nadu	12.682	78.620	95
+Vaniyambadi	vaniyampati	IN	Tamil Nadu	12.682	78.620	95
+Parli Vaijnāth	vaijanatha	IN	Maharashtra	18.851	76.532	95
+Valparai		IN	Tamil Nadu	10.327	76.951	90
+Wajir	Vadzhir	KE	Wajir County	1.747	40.057	90
+Wajir	Vadziras	KE	Wajir County	1.747	40.057	90
+Wajir	vajiri	KE	Wajir County	1.747	40.057	90
+Wangqing	Vancine	CN	Jilin	43.311	129.763	89
+Val Dor		MY	Penang	5.252	100.490	89
+Val Dor	Val d'Or	MY	Penang	5.252	100.490	89
+Val Dor	Valley of Gold	MY	Penang	5.252	100.490	89
+North Vancouver	Vancouver Utara	CA	British Columbia	49.316	-123.069	88
+Vavoua		CI	Sassandra-Marahoue	7.382	-6.478	87
+Vavoua	Vavua	CI	Sassandra-Marahoue	7.382	-6.478	87
+Vwawa	Vawa	TZ	Songwe	-9.108	32.935	85
+Akçapınar	Vaskovan	TR	Tunceli	38.947	38.942	84
+Wako	Vako	JP	Saitama	35.789	139.623	84
+Donghe	Vantsanba	CN	Sichuan	32.233	106.301	82
+Varese		IT	Lombardy	45.821	8.825	81
+Varese	Vareis	IT	Lombardy	45.821	8.825	81
+Varese	Vareze	IT	Lombardy	45.821	8.825	81
+Vorkuta	Varkuta	RU	Komi	67.509	64.067	80
+Valvedditturai		LK	Northern Province	9.817	80.167	78
+Valvedditturai	Valvediturai	LK	Northern Province	9.817	80.167	78
+Valvedditturai	Valvettithurai	LK	Northern Province	9.817	80.167	78
+Valvedditturai	Valvettitturai	LK	Northern Province	9.817	80.167	78
+Valvedditturai	Valvettiturai	LK	Northern Province	9.817	80.167	78
+Valvedditturai	Valvettitureyi	LK	Northern Province	9.817	80.167	78
+Valvedditturai	valavetithura'i	LK	Northern Province	9.817	80.167	78
+Daugavpils	Vaeinaenlinna	LV	Daugavpils	55.883	26.533	78
+Daugavpils	Vaeinalinn	LV	Daugavpils	55.883	26.533	78
+Daugavpils	Väinalinn	LV	Daugavpils	55.883	26.533	78
+Daugavpils	Väinänlinna	LV	Daugavpils	55.883	26.533	78
+Wa	Va	GH	Upper West	10.061	-2.502	78
+Vanadzor		AM	Lori	40.807	44.497	78
+Vanadzor	Vanadzora	AM	Lori	40.807	44.497	78
+Vanadzor	Vanadzoras	AM	Lori	40.807	44.497	78
+Vanadzor	Vanajor	AM	Lori	40.807	44.497	78
+Vanadzor	Vanantzor	AM	Lori	40.807	44.497	78
+Vanadzor	vanadazora	AM	Lori	40.807	44.497	78
+Vanadzor	vanadzori	AM	Lori	40.807	44.497	78
+Vanadzor	vanadzۆr	AM	Lori	40.807	44.497	78
+Vanadzor	vanad‌seaർ	AM	Lori	40.807	44.497	78
+Ouarzazate	Varzazat	MA	Drâa-Tafilalet	30.919	-6.893	78
+Wawer	Vaver	PL	Mazovia	52.197	21.178	77
+Valença		BR	Rio de Janeiro	-22.246	-43.700	77
+Valença	Valensa	BR	Rio de Janeiro	-22.246	-43.700	77
+Badagara	Vadakara	IN	Kerala	11.598	75.581	76
+Badagara	Vatakara	IN	Kerala	11.598	75.581	76
+Wyoming	Vajoming	US	Michigan	42.913	-85.705	75
+Valdemoro		ES	Madrid	40.191	-3.679	75
+Valdemoro	Val'demoro	ES	Madrid	40.191	-3.679	75
+Valdemoro	Vallis Mauri	ES	Madrid	40.191	-3.679	75
+Wattenscheid	Vatenseidas	DE	North Rhine-Westphalia	51.481	7.143	74
+Wattenscheid	Vattenshajd	DE	North Rhine-Westphalia	51.481	7.143	74
+Wattenscheid	Vattenstadt	DE	North Rhine-Westphalia	51.481	7.143	74
+Walvis Bay	Valvis Bej	NA	Erongo Region	-22.957	14.505	74
+Warner Robins	varnara rabinsa	US	Georgia	32.616	-83.627	73
+Växjö		SE	Kronoberg	56.878	14.809	71
+Växjö	Vaexjoe	SE	Kronoberg	56.878	14.809	71
+Växjö	vaikasajo	SE	Kronoberg	56.878	14.809	71
+Vaasa		FI	Ostrobothnia	63.096	21.616	70
+Vaasa	Vas	FI	Ostrobothnia	63.096	21.616	70
+Vaasa	Vasa	FI	Ostrobothnia	63.096	21.616	70
+Khāsh	Vasht	IR	Sistan and Baluchestan	28.221	61.216	70
+Valdefuentes		ES	Madrid	40.494	-3.636	69
+Hunedoara	Vajdahunyad	RO	Hunedoara County	45.750	22.900	69
+Walnut Creek	valanata krika	US	California	37.906	-122.065	69
+Waterloo	Vaterlo	US	Iowa	42.493	-92.343	68
+Waterloo	Vaterlu	US	Iowa	42.493	-92.343	68
+Rivas-Vaciamadrid	Vaciamadrid	ES	Madrid	40.326	-3.511	68
+Rivas-Vaciamadrid	Vasiamadrid	ES	Madrid	40.326	-3.511	68
+Valle de Santiago		MX	Guanajuato	20.391	-101.191	68
+Valle de Santiago	Val'e-de-Sant'jago	MX	Guanajuato	20.391	-101.191	68
+Waldorf	Valdof	US	Maryland	38.625	-76.939	68
+Waldorf	Valdorf	US	Maryland	38.625	-76.939	68
+Washington	Vashington	GB	England	54.900	-1.517	67
+Villa de Vallecas	Valjeko	ES	Madrid	40.367	-3.601	65
+Valverde		ES	Madrid	40.500	-3.679	65
+Weimar	Vaimari	DE	Thuringia	50.980	11.329	65
+Weimar	Vajmar	DE	Thuringia	50.980	11.329	65
+Weimar	Vajmaro	DE	Thuringia	50.980	11.329	65
+Weimar	va'imara	DE	Thuringia	50.980	11.329	65
+Vacaria		BR	Rio Grande do Sul	-28.512	-50.934	64
+Vacaria	Vaccaria	BR	Rio Grande do Sul	-28.512	-50.934	64
+Vacaria	Vakarija	BR	Rio Grande do Sul	-28.512	-50.934	64
+West Des Moines	Valley Junction	US	Iowa	41.577	-93.711	64
+Valence		FR	Auvergne-Rhône-Alpes	44.926	4.910	64
+Valence	Valenca	FR	Auvergne-Rhône-Alpes	44.926	4.910	64
+Valence	Valencia	FR	Auvergne-Rhône-Alpes	44.926	4.910	64
+Valence	valansa	FR	Auvergne-Rhône-Alpes	44.926	4.910	64
+Vaslui		RO	Vaslui County	46.633	27.733	63
+Vaslui	Vasloui	RO	Vaslui County	46.633	27.733	63
+Vaslui	Vasluiul	RO	Vaslui County	46.633	27.733	63
+Vaslui	Vasluj	RO	Vaslui County	46.633	27.733	63
+Vaslui	Vaslujus	RO	Vaslui County	46.633	27.733	63
+Vaslui	Vaszlo	RO	Vaslui County	46.633	27.733	63
+Vaslui	vasalu'i	RO	Vaslui County	46.633	27.733	63
+Vaslui	vasiluyi	RO	Vaslui County	46.633	27.733	63
+Vaslui	vaslu'i	RO	Vaslui County	46.633	27.733	63
+Valjevo		RS	Central Serbia	44.275	19.898	61
+Valjevo	Valevas	RS	Central Serbia	44.275	19.898	61
+Valjevo	Valevo	RS	Central Serbia	44.275	19.898	61
+Valjevo	Valievo	RS	Central Serbia	44.275	19.898	61
+Vineland	Vajnland	US	New Jersey	39.486	-75.026	61
+Vejle	Vaile	DK	South Denmark	55.709	9.536	60
+Vejle	Vajle	DK	South Denmark	55.709	9.536	60
+Vavuniya		LK	Northern Province	8.751	80.497	60
+Vavuniya	Vavunija	LK	Northern Province	8.751	80.497	60
+Vavuniya	Vavuniya Town	LK	Northern Province	8.751	80.497	60
+Vavuniya	Vavuniyava	LK	Northern Province	8.751	80.497	60
+Valley Glen		US	California	34.186	-118.420	60
+North Lakhimpur	vatakku lakkimpur	IN	Assam	27.235	94.104	60
+Wani	Vanja	IN	Maharashtra	20.055	78.953	59
+White Plains	Vajt Plajns	US	New York	41.034	-73.763	58
+White Plains	Vajt Plejns	US	New York	41.034	-73.763	58
+Vasastaden		SE	Stockholm	59.350	18.033	58
+Vasastaden	Vasastan	SE	Stockholm	59.350	18.033	58
+Vargem Grande		BR	Maranhão	-3.543	-43.916	57
+Smyrna	Varners Station	US	Georgia	33.884	-84.514	56
+Valdosta		US	Georgia	30.833	-83.280	56
+Snizhne	Vasilivka	UA	Donetsk	48.023	38.762	56
+Snizhne	Vasylivka	UA	Donetsk	48.023	38.762	56
+Waterloo	Vaterloo	SL	Western Area	8.339	-13.071	55
+Waterloo	Vaterlu	SL	Western Area	8.339	-13.071	55
+Waterloo	vatarlu	SL	Western Area	8.339	-13.071	55
+Waterloo	vattarlu	SL	Western Area	8.339	-13.071	55
+Vannes		FR	Brittany	47.657	-2.762	54
+Vannes	Vanas	FR	Brittany	47.657	-2.762	54
+Vannes	vani	FR	Brittany	47.657	-2.762	54
+Severomorsk	Vaenga	RU	Murmansk	69.069	33.408	54
+Severomorsk	Vaenka	RU	Murmansk	69.069	33.408	54
+Severomorsk	Vayenga	RU	Murmansk	69.069	33.408	54
+Watsonville	Vatsonvil'	US	California	36.910	-121.757	54
+Watsonville	vatasanabhila	US	California	36.910	-121.757	54
+Vallecas		ES	Madrid	40.383	-3.617	53
+Waiblingen	Vajblingen	DE	Baden-Wurttemberg	48.832	9.316	53
+Waiblingen	Vayblingen	DE	Baden-Wurttemberg	48.832	9.316	53
+Vazhakkala		IN	Kerala	10.012	76.326	51
+Whangarei	Vangarei	NZ	Northland	-35.732	174.324	51
+Whangarei	Vangarej	NZ	Northland	-35.732	174.324	51
+Whangarei	Vangarejus	NZ	Northland	-35.732	174.324	51
+Whangarei	vangare'i	NZ	Northland	-35.732	174.324	51
+Vargem Grande Paulista		BR	São Paulo	-23.603	-47.026	50
+Vagonoremont		RU	Moscow	55.900	37.550	50
+Valladolid		MX	Yucatán	20.688	-88.199	49
+Valle Hermoso		MX	Tamaulipas	25.673	-97.813	49
+Vagharshapat		AM	Armavir	40.166	44.295	48
+Valasaravakkam		IN	Tamil Nadu	13.044	80.173	47
+Vattiyūrkāvu		IN	Kerala	8.525	76.989	47
+Valby		DK	Capital Region	55.666	12.514	46
+Vahdat		TJ	Republican Subordination	38.556	69.014	46
+Vallenar		CL	Atacama	-28.576	-70.759	45
+Valenciennes		FR	Hauts-de-France	50.359	3.525	45
+Varangaon		IN	Maharashtra	21.018	75.910	44
+Varkala		IN	Kerala	8.733	76.717	43
+Varash		UA	Rivne Oblast	51.340	25.855	42
+Vasto		IT	Abruzzo	42.111	14.706	41
+Vaijāpur		IN	Maharashtra	19.927	74.728	41
+Valentín Alsina		AR	Buenos Aires	-34.671	-58.409	41
+Vaukavysk		BY	Grodnenskaya	53.156	24.451	41
+Val-des-Arbres		CA	Quebec	45.598	-73.675	41
+Várzea Alegre		BR	Ceará	-6.789	-39.296	41
+Vadgaon		IN	Maharashtra	20.376	78.113	41
+Vangaindrano		MG	Atsimo-Atsinanana	-23.350	47.600	41
+Vargem Grande do Sul		BR	São Paulo	-21.832	-46.894	40
+Vadavalli		IN	Tamil Nadu	11.025	76.897	40
+Vallette		IT	Piedmont	45.105	7.641	40
+Vādāsinor		IN	Gujarat	22.957	73.335	39
+Valley Stream		US	New York	40.664	-73.708	38
+Vavatenina		MG	Analanjirofo	-17.467	49.200	38
+Vakfıkebir		TR	Trabzon	41.046	39.276	38
+Vaulx-en-Velin		FR	Auvergne-Rhône-Alpes	45.787	4.925	37
+Vanløse		DK	Capital Region	55.684	12.487	37
+Vasylkiv		UA	Kyiv Oblast	50.180	30.312	37
+Vazhayur		IN	Kerala	11.217	75.900	37
+Varaždin		HR	Varaždin	46.304	16.338	36
+Vassouras		BR	Rio de Janeiro	-22.404	-43.663	36
+Valuyki		RU	Belgorod Oblast	50.197	38.117	36
+Valrico		US	Florida	27.938	-82.236	36
+Varberg		SE	Halland	57.106	12.251	34
+Vapi INA		IN	Gujarat	20.360	72.931	34
+Várzea da Palma		BR	Minas Gerais	-17.598	-44.734	34
+Vagholi		IN	Maharashtra	18.582	73.983	33
+Vác		HU	Pest County	47.776	19.136	33
+Vaḩīdīyeh		IR	Tehran	35.607	51.035	33
+Vaḩīdīyeh		IR	Tehran	35.714	51.471	33
+Valparaiso		US	Indiana	41.473	-87.061	33
+Vallabh Vidyanagar		IN	Gujarat	22.533	72.900	33
+Vallentuna		SE	Stockholm	59.534	18.078	32
+Vandœuvre-lès-Nancy		FR	Grand Est	48.661	6.171	32
+Vandavāsi		IN	Tamil Nadu	12.504	79.606	32
+Valdepeñas		ES	Castille-La Mancha	38.762	-3.385	31
+Valkenswaard		NL	North Brabant	51.351	5.460	31
+Vadanappally		IN	Kerala	10.469	76.081	31
+Valdezarza		ES	Madrid	40.465	-3.717	30
+Vartiokylä		FI	Uusimaa	60.218	25.096	30
+Vartiokylä	Vartiokylae	FI	Uusimaa	60.218	25.096	30
+Vadakku Valliyūr		IN	Tamil Nadu	8.383	77.612	29
+Vanchiglia		IT	Piedmont	45.071	7.704	29
+Valente		BR	Bahia	-11.412	-39.462	29
+Vaihingen an der Enz		DE	Baden-Wurttemberg	48.936	8.960	29
+Vandiyūr		IN	Tamil Nadu	9.909	78.161	29
+Vadnagar		IN	Gujarat	23.786	72.639	28
+Vallauris		FR	Provence-Alpes-Côte d'Azur	43.578	7.055	27
+Vadipatti		IN	Tamil Nadu	10.085	77.961	27
+Varappuzha		IN	Kerala	10.076	76.272	27
+Valdeacederas		ES	Madrid	40.467	-3.704	27
+Vanves		FR	Île-de-France	48.823	2.290	26
+Vaudreuil-Dorion		CA	Quebec	45.400	-74.033	26
+Valente Diaz		MX	Veracruz	19.163	-96.216	26
+Valle de Bravo		MX	México	19.195	-100.132	26
+Val-d'Or		CA	Quebec	48.097	-77.797	26
+Varel		DE	Lower Saxony	53.397	8.136	25
+Vayalār		IN	Kerala	9.712	76.339	25
+Valls		ES	Catalonia	41.286	1.250	25
+Vang Vieng		LA	Vientiane	18.924	102.448	25
+Vale of Leven		GB	Scotland	55.971	-4.579	25
+Valparaíso		BR	São Paulo	-21.228	-50.868	24
+Van Nest		US	New York	40.848	-73.864	24
+Vaikam		IN	Kerala	9.749	76.396	23
+Vänersborg		SE	Västra Götaland	58.381	12.323	23
+Vänersborg	Vaenersborg	SE	Västra Götaland	58.381	12.323	23
+Van Buren		US	Arkansas	35.437	-94.348	23
+Vadakkanandal		IN	Tamil Nadu	11.782	78.835	23
+Vattalkundu		IN	Tamil Nadu	10.161	77.759	23
+Valinda		US	California	34.045	-117.944	23
+Valmiera		LV	Valmiera	57.541	25.428	23
+Valley Station		US	Kentucky	38.111	-85.870	23
+Valašské Meziříčí		CZ	Zlín	49.472	17.971	23
+Valdagno		IT	Veneto	45.645	11.299	23
+Valadares		PT	Porto	41.093	-8.632	22
+Várzea Alegre		BR	Ceará	-5.350	-40.383	22
+Vāsudevanallūr		IN	Tamil Nadu	9.242	77.412	21
+Valongo		PT	Porto	41.189	-8.499	21
+Várpalota		HU	Veszprém	47.199	18.140	21
+Västervik		SE	Kalmar	57.758	16.637	21
+Västervik	Vaestervik	SE	Kalmar	57.758	16.637	21
+Vaterstetten		DE	Bavaria	48.105	11.768	21
+Vakarai		LK	Eastern Province	8.133	81.433	21
+Varennes		CA	Quebec	45.683	-73.432	21
+Valença do Piauí		BR	Piauí	-6.407	-41.746	21
+Valkeakoski		FI	Pirkanmaa	61.264	24.031	21
+Vadakarai Kīl Pidāgai		IN	Tamil Nadu	9.040	77.274	21
+Vauréal		FR	Île-de-France	49.033	2.033	21
+Vadāli		IN	Gujarat	23.942	73.038	21
+Vadakakarai		IN	Kerala	10.166	76.202	21
+Vasind		IN	Maharashtra	19.408	73.263	21
+Varadero		CU	Matanzas Province	23.157	-81.244	20
+Vazante		BR	Minas Gerais	-17.987	-46.908	20
+Vallehermoso		ES	Madrid	40.443	-3.711	20
+Vaalwater		ZA	Limpopo	-24.296	28.114	20
+Vadakku Viravanallur		IN	Tamil Nadu	8.698	77.519	20
+Varkaus		FI	North Savo	62.315	27.873	20
+Vargem Alta		BR	Espírito Santo	-20.671	-41.007	20
+Vaalbank		ZA	Mpumalanga	-25.152	28.856	20
+Vakkam		IN	Kerala	8.684	76.768	19
+Värnamo		SE	Jönköping	57.186	14.040	19
+Värnamo	Vaernamo	SE	Jönköping	57.186	14.040	19
+Valencia		EC	Los Ríos	-0.953	-79.355	19
+Varzelândia		BR	Minas Gerais	-15.701	-44.028	19
+Varnāmkhvāst		IR	Isfahan	32.356	51.379	19
+Varto		TR	Muş	39.174	41.454	19
+Valabhīpur		IN	Gujarat	21.889	71.879	19
+Vanino		RU	Khabarovsk	49.098	140.252	19
+Valday		RU	Novgorod Oblast	57.977	33.252	19
+Vāzhakulam		IN	Kerala	10.094	76.420	18
+Vanchiglietta		IT	Piedmont	45.074	7.718	18
+Varjota		BR	Ceará	-4.194	-40.477	18
+Vadamadurai		IN	Tamil Nadu	10.441	78.098	18
+Vadlapūdi		IN	Andhra Pradesh	14.311	79.804	18
+Vazhapadi		IN	Tamil Nadu	11.655	78.401	18
+Valdebernardo		ES	Madrid	40.401	-3.621	17
+Valley East		CA	Ontario	46.645	-80.997	17
+Valenza		IT	Piedmont	45.012	8.644	17
+Varam		IN	Kerala	11.900	75.413	17
+Vanier		CA	Ontario	45.440	-75.665	17
+Valvachatottam		IN	Tamil Nadu	8.280	77.256	17
+Vandalūr		IN	Tamil Nadu	12.892	80.081	17
+Vasil’yevo		RU	Tatarstan Republic	55.830	48.717	17
+Vathirairuppu		IN	Tamil Nadu	9.635	77.639	17
+Vatomandry		MG	Atsinanana	-19.330	48.978	17
+Vallam		IN	Tamil Nadu	10.720	79.060	17
+Vāda		IN	Maharashtra	19.653	73.148	17
+Valavanur		IN	Tamil Nadu	11.921	79.582	17
+Vári		GR	Attica	37.833	23.803	17
+Vammala		FI	Pirkanmaa	61.333	22.900	17
+Vāghodia		IN	Gujarat	22.305	73.400	17
+Vallensbæk		DK	Capital Region	55.622	12.385	17
+Valenzano		IT	Apulia	41.044	16.885	16
+Vāniyamkulam		IN	Kerala	10.783	76.334	16
+Vatra Dornei		RO	Suceava	47.350	25.367	16
+Vaso		IN	Gujarat	22.661	72.755	16
+Västra Frölunda		SE	Västra Götaland	57.647	11.929	16
+Västra Frölunda	Vaestra Froelunda	SE	Västra Götaland	57.647	11.929	16
+Vadakkēkkād		IN	Kerala	10.664	76.003	16
+Vadakāncheri		IN	Kerala	10.660	76.247	16
+Vallcarca		ES	Catalonia	41.412	2.144	16
+Väståboland		FI	Southwest Finland	60.300	22.300	15
+Väståboland	Vaestaboland	FI	Southwest Finland	60.300	22.300	15
+Valence		GB	England	51.561	0.134	15
+Vanier		CA	Ontario	43.427	-80.451	15
+Vakhsh		TJ	Khatlon Province	37.715	68.835	15
+Vandalia		US	Ohio	39.891	-84.199	15
+Vagator		IN	Goa	15.598	73.745	15
+Valle de Guanape		VE	Anzoátegui	9.910	-65.674	15
+Varsity Lakes		AU	Queensland	-28.089	153.412	15
+Varnsdorf		CZ	Ústí nad Labem Region	50.912	14.618	15
+Valle Vista		US	California	33.748	-116.893	15
+Vanthli		IN	Gujarat	21.477	70.331	15
+Valbom		PT	Porto	41.129	-8.562	14
+Varenikovskaya		RU	Krasnodar Krai	45.121	37.642	14
+Valayam		IN	Kerala	11.726	75.649	14
+Valenza		PT	Viana do Castelo	42.024	-8.635	14
+Valentim Gentil		BR	São Paulo	-20.422	-50.087	14
+Vānsada		IN	Gujarat	20.758	73.364	14
+Vallirana		ES	Catalonia	41.387	1.932	14
+Varde		DK	South Denmark	55.621	8.481	14
+Val-de-Reuil		FR	Normandy	49.274	1.210	14
+Várzea da Roça		BR	Bahia	-11.607	-40.137	14
+Valdés		ES	Andalusia	36.758	-4.242	14
+Várzea Nova		BR	Bahia	-11.256	-40.947	13
+Vadnais Heights		US	Minnesota	45.057	-93.074	13
+Vadugappatti		IN	Tamil Nadu	10.104	77.573	13
+Værløse		DK	Capital Region	55.783	12.369	13
+Valmontone		IT	Lazio	41.773	12.919	13
+Vallachira		IN	Kerala	10.438	76.227	13
+Valfin-lès-Saint-Claude		FR	Bourgogne-Franche-Comté	46.438	5.855	13
+Valparaíso		MX	Zacatecas	22.771	-103.570	13
+Vasyurinskaya		RU	Krasnodar Krai	45.118	39.424	13
+Valverde del Camino		ES	Andalusia	37.575	-6.754	13
+Varedo		IT	Lombardy	45.598	9.163	13
+Vaassen		NL	Gelderland	52.286	5.967	13
+Varzaneh		IR	Isfahan	33.542	50.501	13
+Valtierrilla		MX	Guanajuato	20.532	-101.129	13
+Vāghāpur		IN	Maharashtra	20.395	78.111	13
+Vardenis		AM	Gegharkunik	40.183	45.732	13
+Valbonne		FR	Provence-Alpes-Côte d'Azur	43.633	6.999	13
+Vangani		IN	Maharashtra	19.092	73.297	13
+Vavol		IN	Gujarat	23.225	72.621	13
+Valentigney		FR	Bourgogne-Franche-Comté	47.464	6.832	13
+Vasylivka		UA	Zaporizhzhia	47.442	35.282	13
+Vaires-sur-Marne		FR	Île-de-France	48.876	2.640	13
+Vaddu		IN	Karnataka	15.187	76.631	12
+Vaskelovo		RU	Leningradskaya Oblast'	60.396	30.354	12
+Vasilevo		MK	Vasilevo	41.474	22.645	12
+Vaou		CI	Sassandra-Marahoue	7.444	-6.992	12
+Varsak		TR	Antalya	36.990	30.716	12
+Vălenii de Munte		RO	Prahova	45.183	26.033	12
+Varsity		CA	Alberta	51.092	-114.156	12
+Vāv		IN	Gujarat	24.365	71.512	12
+Vasylkivka		UA	Dnipropetrovsk	48.208	36.022	12
+Valenton		FR	Île-de-France	48.745	2.465	12
+Valga		EE	Valgamaa	57.778	26.047	12
+Vaux-le-Pénil		FR	Île-de-France	48.528	2.692	12
+Valangaiman		IN	Tamil Nadu	10.890	79.393	12
+Vadakkumbāgam		IN	Kerala	10.142	76.417	12
+Valmadrera-Caserta		IT	Lombardy	45.846	9.358	12
+Vadapādam		IN	Kerala	10.267	76.267	12
+Valley Falls		US	Rhode Island	41.907	-71.391	12
+Varazze		IT	Liguria	44.364	8.596	12
+Valdivia		CO	Antioquia	7.294	-75.392	12
+Valdez		EC	Esmeraldas	1.249	-78.983	11
+Vale do Anari		BR	Rondônia	-9.857	-62.176	11
+Vartej		IN	Gujarat	21.739	72.066	11
+Vaḩdattīyeh		IR	Bushehr	29.484	51.231	11
+Vanimo		PG	Sandaun Province	-2.684	141.302	11
+Varshava		UA	Donetsk	48.840	37.606	11
+Valdemorillo		ES	Madrid	40.501	-4.067	11
+Varsoli		IN	Maharashtra	18.666	72.869	11
+Vassala		MR	Hodh Ech Chargi	15.557	-5.516	11
+Valavilcheleri		IN	Kerala	11.953	75.404	11
+Vale da Amoreira		PT	Portalegre	39.070	-7.698	11
+Vavaea		SB	Honiara	-9.436	159.957	11
+Van Wert		US	Ohio	40.869	-84.584	11
+Vauvert		FR	Occitanie	43.694	4.276	11
+Van Ness		US	District of Columbia	38.943	-77.063	11
+Valencia		CO	Córdoba	8.258	-76.149	11
+Vashon		US	Washington	47.447	-122.460	11
+Varre-Sai		BR	Rio de Janeiro	-20.931	-41.869	11
+Vargem		BR	São Paulo	-22.889	-46.414	11
+Varennes-Vauzelles		FR	Bourgogne-Franche-Comté	47.017	3.140	10
+Vadakkumkara		IN	Kerala	10.304	76.219	10
+Valky		UA	Kharkiv	49.837	35.614	10
+Valea Călugărească		RO	Prahova	44.967	26.150	10
+Vallila		FI	Uusimaa	60.195	24.957	10
+Vakhrushi		RU	Kirov Oblast	58.685	50.026	10
+Vayilathūr		IN	Kerala	10.639	76.016	10
+Valea lui Mihai		RO	Bihor County	47.517	22.150	10
+Valréas		FR	Provence-Alpes-Côte d'Azur	44.385	4.991	10
+Vail		US	Arizona	32.048	-110.712	10
+Vallehermoso		PH	Central Visayas	10.335	123.326	10
+Vårby		SE	Stockholm	59.267	17.884	10
+Valaiyāmpattu		IN	Tamil Nadu	12.693	78.635	10
+vadlamuru		IN	Andhra Pradesh	17.095	82.166	10
+Valle del Guamuez		CO	Putumayo Department	0.453	-76.919	10
+Valle Dorado Inn		MX	Jalisco	20.524	-103.362	10
+Varzedo		BR	Bahia	-12.972	-39.394	10
+Varna		RU	Chelyabinsk	53.380	60.973	10
+Vale do Sol		BR	Rio Grande do Sul	-29.608	-52.682	10
+Vahrenheide		DE	Lower Saxony	52.416	9.748	10
+Vargashi		RU	Kurgan Oblast	55.356	65.847	10
+Vale Parish		GG		49.494	-2.518	10
+Vatakemuri		IN	Kerala	10.418	76.154	10
+Vasiliká		GR	Central Macedonia	40.480	23.137	10
+Val-des-Monts		CA	Quebec	45.650	-75.666	10
+Vaittilingapuram		IN	Tamil Nadu	9.475	77.610	10
+Vatutinki		RU	Moscow	55.496	37.330	10
+Valley		US	Alabama	32.819	-85.179	9
+Valencia West		US	Arizona	32.132	-111.114	9
+Vásárosnamény		HU	Szabolcs-Szatmár-Bereg	48.125	22.313	9
+Vanha munkkiniemi		FI	Uusimaa	60.198	24.876	9
+Valley Center		US	California	33.218	-117.034	9
+Valadares		PT	Porto	41.147	-7.981	9
+Vadakkankulam		IN	Tamil Nadu	8.259	77.608	9
+Vaucluse		AU	New South Wales	-33.855	151.278	9
+Vālavandānkottai		IN	Tamil Nadu	10.761	78.837	9
+Valley Cottage		US	New York	41.118	-73.955	9
+Vavdi Bujarg		IN	Gujarat	22.775	73.642	9
+Vadu Paşii		RO	Buzău County	45.167	26.900	9
+Vareli		IN	Gujarat	21.177	72.951	9
+Vallendar		DE	Rheinland-Pfalz	50.396	7.624	9
+Vallée des Colons		NC	South Province	-22.277	166.458	9
+Varissuo		FI	Southwest Finland	60.448	22.356	9
+Valu lui Traian		RO	Constanța County	44.167	28.467	9
+Vaucresson		FR	Île-de-France	48.841	2.157	9
+Vaafla		CI	Sassandra-Marahoue	7.418	-6.649	9
+Valeggio sul Mincio		IT	Veneto	45.353	10.736	9
+Valsequillo de Gran Canaria		ES	Canary Islands	27.986	-15.497	9
+Varjão		BR	Federal District	-15.710	-47.877	9
+Valpoi		IN	Goa	15.532	74.137	9
+Vattuniemi		FI	Uusimaa	60.150	24.882	9
+Vallegrande		BO	Santa Cruz Department	-18.489	-64.108	8
+Vanmēnād		IN	Kerala	10.557	76.062	8
+Vavarai		IN	Tamil Nadu	8.292	77.162	8
+Vallālappatti		IN	Tamil Nadu	10.058	78.287	8
+Vân Tùng		VN	Thai Nguyen	22.431	105.997	8
+Varadarājampettai		IN	Tamil Nadu	11.355	79.419	8
+Vaiano		IT	Tuscany	43.968	11.124	8
+Várzea do Poço		BR	Bahia	-11.529	-40.320	8
+Vado Ligure		IT	Liguria	44.269	8.434	8
+Vaitele		WS		-13.829	-171.806	8
+Vaprio d'Adda		IT	Lombardy	45.576	9.524	8
+Varėna		LT	Alytus	54.215	24.575	8
+Valognes		FR	Normandy	49.509	-1.470	8
+Vasilaţi		RO	Călărași County	44.288	26.448	8
+Văcăreşti		RO	Dâmbovița County	44.850	25.483	8
+Vardenik		AM	Gegharkunik	40.137	45.429	8
+Varva		UA	Chernihiv Oblast	50.499	32.723	8
+Vaithīsvarankoil		IN	Tamil Nadu	11.196	79.707	8
+Valle de Banderas		MX	Nayarit	20.807	-105.248	8
+Vale de Cambra		PT	Aveiro	40.850	-8.394	8
+Vanrhynsdorp		ZA	Western Cape	-31.609	18.740	8
+Varshets		BG	Montana	43.194	23.287	8
+Vālāntaravai		IN	Tamil Nadu	9.339	78.887	7
+Vallet		FR	Pays de la Loire	47.161	-1.267	7
+Valguarnera Caropepe		IT	Sicily	37.495	14.390	7
+Valencina de la Concepción		ES	Andalusia	37.416	-6.074	7
+Vadghar		IN	Maharashtra	18.983	73.104	7
+Vadu Moldovei		RO	Suceava	47.383	26.367	7
+Vaqueros		AR	Salta	-24.696	-65.410	7
+Vapnyarka		UA	Vinnytsia	48.531	28.747	7
+Vânători-Neamţ		RO	Neamț County	47.200	26.317	7
+Vanzago		IT	Lombardy	45.526	8.991	7
+Valley Center		US	Kansas	37.835	-97.373	7
+Vareš		BA	Federation of B&H	44.164	18.328	7
+Valdemarín		ES	Madrid	40.468	-3.779	7
+Valbo		SE	Gävleborg	60.650	17.033	7
+Vanavasi		IN	Tamil Nadu	11.750	77.880	7
+Vandalia		US	Illinois	38.961	-89.094	7
+Val-des-Sources		CA	Quebec	45.767	-71.932	7
+Vărbilău		RO	Prahova	45.183	25.950	7
+Válega		PT	Aveiro	40.836	-8.581	7
+Valdragone		SM	Borgo Maggiore	43.940	12.456	7
+Valley Park		US	Missouri	38.549	-90.493	7
+Vaals		NL	Limburg	50.771	6.018	7
+Varjão de Minas		BR	Minas Gerais	-18.378	-46.032	7
+Vallo della Lucania		IT	Campania	40.228	15.266	7
+Valdoviño		ES	Galicia	43.600	-8.133	7
+Valderice		IT	Sicily	38.040	12.615	7
+Varamballi		IN	Karnataka	13.364	74.763	7
+Vaihingen-Mitte		DE	Baden-Wurttemberg	48.732	9.112	7
+Valletta		MT	Valletta	35.900	14.515	7
+Vânju-Mare		RO	Mehedinți County	44.425	22.870	7
+Văleni		RO	Vaslui County	46.595	28.065	7
+Vad		RU	Nizhny Novgorod Oblast	55.530	44.207	7
+Valley City		US	North Dakota	46.923	-98.003	7
+Vacha		RU	Nizhny Novgorod Oblast	55.800	42.775	7
+Vanganūr		IN	Tamil Nadu	13.183	79.455	7
+Varoška Rijeka		BA	Federation of B&H	45.089	16.019	7
+Vasilikón		GR	Central Greece	38.426	23.672	7
+Vaux-sous-Chèvremont		BE	Wallonia	50.603	5.633	7
+Vandenberg Village		US	California	34.708	-120.468	6
+Vale do Paraíso		BR	Rondônia	-10.448	-62.134	6
+Vărăşti		RO	Giurgiu County	44.238	26.249	6
+Vahdat		TJ	Republican Subordination	39.220	71.192	6
+Valpovo		HR	County of Osijek-Baranja	45.661	18.419	6
+Valdobbiadene		IT	Veneto	45.897	11.982	6
+Valley Falls		US	South Carolina	35.016	-81.975	6
+Vaddeswaram		IN	Andhra Pradesh	16.447	80.613	6
+Valea Stanciului		RO	Dolj	43.983	23.867	6
+Vaison-la-Romaine		FR	Provence-Alpes-Côte d'Azur	44.239	5.075	6
+Vartholomió		GR	West Greece	37.862	21.206	6
+Valga		ES	Galicia	42.698	-8.640	6
+Valencia de Alcántara		ES	Extremadura	39.411	-7.244	6
+Varphalia		IN	Maharashtra	21.828	74.219	6
+Valparaíso		CO	Caquetá	1.194	-75.707	6
+Vahibé		YT	Mamoudzou	-12.790	45.177	6
+Vale Real		BR	Rio Grande do Sul	-29.398	-51.254	6
+Variaş		RO	Timiș County	46.017	20.950	6
+Valerik		RU	Chechnya	43.180	45.408	6
+Vallecrosia		IT	Liguria	43.787	7.639	6
+Vartioharju		FI	Uusimaa	60.224	25.110	6
+Valley View		AU	South Australia	-34.840	138.661	6
+Vama		RO	Suceava	47.567	25.683	6
+Vālāshāhr		IR	Fars	29.287	51.943	6
+Vaileka		FJ	Western	-17.379	178.153	6
+Vaitoare		PF	Austral Islands	-16.676	-151.457	6
+Vaujours		FR	Île-de-France	48.930	2.571	6
+Vancleave		US	Mississippi	30.540	-88.688	6
+Vasyshcheve		UA	Kharkiv	49.835	36.331	6
+Valea Moldovei		RO	Suceava	47.473	26.024	6
+Vargem Alegre		BR	Minas Gerais	-19.608	-42.298	6
+Valle de Lincoln		MX	Nuevo León	25.793	-100.478	6
+Vadstena		SE	Östergötland	58.449	14.890	6
+Vatukoula		FJ	Western	-17.501	177.850	6
+Vavozh		RU	Udmurtiya Republic	56.775	51.931	6
+Valathoor		IN	Tamil Nadu	12.887	78.846	6
+Vânători		RO	Vrancea	45.733	27.250	6
+Várzea		CV	São Domingos	14.917	-23.513	6
+Valle Aurina - Ahrntal		IT	Trentino-Alto Adige	46.996	11.980	6
+Valle Hermoso		AR	Cordoba	-31.112	-64.481	5
+VA Boston Healthcare System, Brockton Campus		US	Massachusetts	42.366	-71.059	5
+Vail		US	Colorado	39.640	-106.374	5
+Vayk		AM	Vayots Dzor	39.690	45.469	5
+Vámospércs		HU	Hajdú-Bihar	47.533	21.900	5
+Varsseveld		NL	Gelderland	51.943	6.458	5
+Varca		IN	Goa	15.232	73.943	5
+Varallo		IT	Piedmont	45.814	8.258	5
+Valentine		AU	New South Wales	-33.015	151.643	5
+Vårgårda		SE	Västra Götaland	58.037	12.809	5
+Valley Ridge		CA	Alberta	51.097	-114.257	5
+Varazqān		IR	East Azerbaijan	38.675	46.112	5
+Vānāpādi		IN	Tamil Nadu	12.962	79.328	5
+Valentín Gómez Farías		MX	Chihuahua	29.358	-107.739	5
+Vashkivtsi		UA	Chernivtsi	48.384	25.518	5
+Valoua		CI	Goh-Djiboua	5.931	-6.101	5
+Vanzaghello		IT	Lombardy	45.580	8.782	5
+Vazzola		IT	Veneto	45.835	12.409	5
+Vado Centro		IT	Liguria	44.269	8.432	5
+Várzea		BR	Rio Grande do Norte	-6.348	-35.376	5
+Vallejuelo		DO	San Juan Province	18.654	-71.334	5
+Val-David		CA	Quebec	46.033	-74.216	5
+Valchedram		BG	Montana	43.693	23.445	5
+Vaartbroek		NL	North Brabant	51.480	5.498	5
+Vaduz		LI	Vaduz	47.142	9.522	5
+Vaggeryd		SE	Jönköping	57.498	14.148	5
+Vanhatulli		FI	North Ostrobothnia	65.008	25.469	5
+Valongo		PT	Aveiro	40.617	-8.450	5
+Varsenare		BE	Flanders	51.190	3.139	5
+Valdahon		FR	Bourgogne-Franche-Comté	47.150	6.350	5
+Valdoie		FR	Bourgogne-Franche-Comté	47.670	6.842	5
+Várzea Branca		BR	Piauí	-9.239	-42.964	5
+Valence		FR	Occitanie	44.108	0.891	5
+Vandergrift		US	Pennsylvania	40.603	-79.565	5
+Vathí		GR	Central Greece	38.405	23.603	5
+Valencia		PH	Central Visayas	10.136	123.613	5
+Valparaiso		US	Florida	30.509	-86.503	5
+Valdetorres de Jarama		ES	Madrid	40.694	-3.512	5
+Valverde		ES	Canary Islands	27.806	-17.916	5
+Vardane		RU	Krasnodar Krai	43.732	39.554	5
+Vale		GE	Samtskhe-Javakheti	41.616	42.881	5
+Vargön		SE	Västra Götaland	58.356	12.391	5
+Vânătorii Mici		RO	Giurgiu County	44.490	25.559	5
+Vagay		RU	Tyumen Oblast	57.934	69.014	5
+Vamdrup		DK	South Denmark	55.428	9.284	5
+Vadi		IN	Tamil Nadu	9.472	77.876	5
+Vaitape		PF	Leeward Islands	-16.507	-151.749	5
+Valverde		IT	Sicily	37.577	15.124	5
+Vakhtan		RU	Nizhny Novgorod Oblast	57.966	46.689	5
+Valašské Klobouky		CZ	Zlín	49.141	18.008	5
+Vasoldsberg		AT	Styria	47.016	15.558	5
+Vaxholm		SE	Stockholm	59.402	18.353	5
+Vauxhall		GB	England	53.421	-2.990	5
+Vār		IR	West Azerbaijan	38.530	44.808	5
+Vamberk		CZ	Hradec Králové Region	50.118	16.291	5
+Valverde de la Virgen		ES	Castille and León	42.568	-5.685	5
+Vamo		US	Florida	27.222	-82.498	5
+Vandercook Lake		US	Michigan	42.193	-84.391	5
+Vadinsk		RU	Penza Oblast	53.692	43.057	5
+Vanha-Mankkaa		FI	Uusimaa	60.191	24.776	5
+Vāyqān		IR	East Azerbaijan	38.129	45.713	5
+Vallvidrera, el Tibidabo i les Planes		ES	Catalonia	41.420	2.089	5
+Vadsø		NO	Finnmark	70.073	29.749	5
+Vatra Moldoviţei		RO	Suceava	47.650	25.567	5
+Valle de Ángeles		HN	Francisco Morazán Department	14.158	-87.043	5
+Vähäkyrö		FI	Ostrobothnia	63.056	22.106	5
+Vähäkyrö	Vaehaekyroe	FI	Ostrobothnia	63.056	22.106	5
+Vargem Grande do Rio Pardo		BR	Minas Gerais	-15.403	-42.307	5
+Varāvī		IR	Fars	27.466	53.054	5
+Valka		LV	Valka	57.775	26.010	5
+Vasvár		HU	Vas County	47.049	16.800	5
+Valaliky		SK	Košice Region	48.636	21.299	5
+Vaux-sur-Seine		FR	Île-de-France	49.013	1.969	5
+Vaux-sur-Sûre		BE	Wallonia	49.911	5.578	5
+Vargem Bonita		BR	Santa Catarina	-27.007	-51.740	5
+Valpaços		PT	Vila Real	41.607	-7.311	5
+Vânători		RO	Mehedinți County	44.243	22.929	5
+Valley Waters		CA	New Brunswick	45.673	-65.837	5
+Valério		BR	Tocantins	-11.633	-48.233	5
+Vativellupalli		IN	Telangana	16.248	78.798	5
+Vājārgāh		IR	Gilan Province	37.039	50.406	5
+Vágia		GR	Central Greece	38.317	23.178	5
+Varallo Pombia		IT	Piedmont	45.668	8.629	5
+Vagos		PT	Aveiro	40.556	-8.682	5
+Várzea Grande		BR	Piauí	-6.545	-42.246	5
+Valle de Guadalupe		MX	Jalisco	21.011	-102.617	4
+Vạn Thạnh		VN	Khanh Hoa	12.671	109.404	4
+Valdese		US	North Carolina	35.741	-81.563	4
+Vardanjān		IR	Chaharmahal and Bakhtiari	32.474	50.768	4
+Vaugneray		FR	Auvergne-Rhône-Alpes	45.738	4.656	4
+Valle Martella		IT	Lazio	41.878	12.747	4
+Vännäs		SE	Västerbotten	63.907	19.757	4
+Vännäs	Vaennaes	SE	Västerbotten	63.907	19.757	4
+Vailate		IT	Lombardy	45.462	9.603	4
+Vandalia		US	Missouri	39.311	-91.488	4
+Vanderhoof		CA	British Columbia	54.017	-124.020	4
+Valdepeñas de Jaén		ES	Andalusia	37.589	-3.814	4
+Varangéville		FR	Grand Est	48.637	6.319	4
+Varennes-sur-Allier		FR	Auvergne-Rhône-Alpes	46.313	3.401	4
+Vadu Crişului		RO	Bihor County	46.983	22.517	4
+Valderrama		PH	Western Visayas	11.406	122.084	4
+Vallée-des-Rivières		CA	New Brunswick	47.215	-67.961	4
+Vaţa de Jos		RO	Hunedoara County	46.183	22.600	4
+Vassalboro		US	Maine	44.459	-69.678	4
+Vaideeni		RO	Vâlcea County	45.167	23.933	4
+Valle de Ignacio Allende		MX	Chihuahua	26.935	-105.394	4
+Valencia de Don Juan		ES	Castille and León	42.294	-5.517	4
+Vădeni		RO	Brăila County	45.367	27.933	4
+Vakhrushevo		RU	Chelyabinsk	55.232	61.717	4
+Vânători		RO	Galați County	45.533	28.017	4
+Valleseco		ES	Canary Islands	28.043	-15.576	4
+Valras-Plage		FR	Occitanie	43.248	3.290	4
+Vara		SE	Västra Götaland	58.262	12.954	4
+Valle de Juárez		MX	Jalisco	19.932	-102.944	4
+Vago		IT	Veneto	45.420	11.130	4
+Varniţa		MD	Anenii Noi	46.866	29.466	4
+Vapaala		FI	Uusimaa	60.263	24.825	4
+Valea Nucarilor		RO	Tulcea County	45.033	28.933	4
+Vaghashen		AM	Gegharkunik	40.136	45.331	4
+Valea Mare		RO	Olt	44.467	24.433	4
+Vasaramäki		FI	Southwest Finland	60.441	22.306	4
+Vasaramäki	Vasaramaeki	FI	Southwest Finland	60.441	22.306	4
+Varsity View		CA	Saskatchewan	52.122	-106.640	4
+Vallda		SE	Halland	57.477	12.001	4
+Valkenburg		NL	South Holland	52.180	4.432	4
+Valea Ursului		RO	Neamț County	46.817	27.083	4
+Vasylivka		UA	Odesa	45.643	28.833	4
+Vasanello		IT	Lazio	42.415	12.348	4
+Valverde de Leganés		ES	Extremadura	38.671	-6.980	4
+Valdez		US	Alaska	61.131	-146.348	4
+Vadul lui Vodă		MD	Chișinău Municipality	47.090	29.076	4
+Vagney		FR	Grand Est	48.006	6.717	4
+Vacha		DE	Thuringia	50.828	10.022	4
+Varín		SK	Žilina Region	49.202	18.871	4
+Valley Grande		US	Alabama	32.509	-86.987	4
+Varbitsa		BG	Shumen	42.993	26.672	4
+Vaiano Cremasco		IT	Lombardy	45.371	9.588	4
+Valandovo		MK	Valandovo	41.318	22.563	4
+Vals-les-Bains		FR	Auvergne-Rhône-Alpes	44.666	4.366	4
+Vaja		HU	Szabolcs-Szatmár-Bereg	48.006	22.168	4
+Valencia		PH	Eastern Visayas	11.109	124.573	4
+Valcanneto		IT	Lazio	41.951	12.157	4
+Vals-près-le-Puy		FR	Auvergne-Rhône-Alpes	45.032	3.878	4
+Valladolid		HN	Lempira Department	14.150	-88.733	4
+Valledolmo		IT	Sicily	37.747	13.828	4
+Vaux-sur-Mer		FR	New Aquitaine	45.645	-1.060	4
+Varjão		BR	Goiás	-17.045	-49.631	4
+Vădăstriţa		RO	Olt	43.850	24.333	4
+Valledoria		IT	Sardinia	40.929	8.823	4
+Vânători		RO	Mureș County	46.233	24.933	4
+Valchidol		BG	Varna	43.400	27.550	4
+Valīābād		IR	Tehran	35.573	51.341	4
+Várda		GR	West Greece	38.031	21.365	4
+Vashkivtsi		UA	Chernivtsi	48.409	27.132	4
+Vâlcele		RO	Covasna County	45.850	25.683	4
+Vargeão		BR	Santa Catarina	-26.864	-52.155	4
+Val Plaisance		NC	South Province	-22.300	166.455	4
+Vădastra		RO	Olt	43.867	24.367	4
+Valparaíso		CO	Antioquia	5.615	-75.624	4
+Vaskút		HU	Bács-Kiskun	46.108	18.985	4
+Valcheta		AR	Rio Negro	-40.680	-66.163	4
+Valaská		SK	Banská Bystrica Region	48.808	19.571	4
+Vama		RO	Satu Mare County	47.833	23.400	4
+Valtice		CZ	South Moravian	48.741	16.755	4
+Valley Springs		US	California	38.192	-120.829	4
+Valīābād		IR	Māzandarān	36.783	50.940	4
+Val della Torre		IT	Piedmont	45.155	7.445	4
+Vallelunga Pratameno		IT	Sicily	37.682	13.832	4
+Varennes-sur-Seine		FR	Île-de-France	48.373	2.926	3
+Valencia		PH	Central Visayas	9.772	123.367	3
+Vada		IT	Tuscany	43.353	10.456	3
+Varades		FR	Pays de la Loire	47.385	-1.030	3
+Valley Green		US	Pennsylvania	40.157	-76.793	3
+Valea Crişului		RO	Covasna County	45.917	25.767	3
+Valkenburg		NL	Limburg	50.865	5.832	3
+Vagnhärad		SE	Södermanland	58.946	17.488	3
+Vagnhärad	Vagnhaerad	SE	Södermanland	58.946	17.488	3
+Vatra		MD	Chișinău Municipality	47.075	28.737	3
+Valthermond		NL	Drenthe	52.882	6.963	3
+Vails Gate		US	New York	41.454	-74.058	3
+Van Alstyne		US	Texas	33.422	-96.577	3
+Vallada		ES	Valencia	38.896	-0.691	3
+Vandenberg Space Force Base		US	California	34.748	-120.518	3
+Valyanivske		UA	Luhansk	48.071	39.553	3
+Vaulnaveys-le-Haut		FR	Auvergne-Rhône-Alpes	45.125	5.817	3
+Văleni		RO	Olt	44.233	24.783	3
+Varhaug		NO	Rogaland	58.618	5.657	3
+Valmont		FR	Grand Est	49.084	6.698	3
+Vainī		TO	Tongatapu	-21.193	-175.177	3
+Varnavino		RU	Nizhny Novgorod Oblast	57.402	45.089	3
+Varlamovo		RU	Samara Oblast	53.190	48.423	3
+Vârfurile		RO	Arad County	46.317	22.517	3
+Valley of Peace		BZ	Cayo District	17.335	-88.835	3
+Valcău de Jos		RO	Sălaj County	47.127	22.742	3
+Valdisotto		IT	Lombardy	46.434	10.357	3
+Valea Dragului		RO	Giurgiu County	44.212	26.304	3
+Vârtoapele de Jos		RO	Teleorman County	44.183	25.200	3
+Vado		US	New Mexico	32.112	-106.662	3
+Vangaži		LV	Ropaži Municipality	57.094	24.545	3
+Valea Mare		RO	Vâlcea County	44.667	24.000	3
+Valhalla		US	New York	41.075	-73.775	3
+Vani		GE	Imereti	42.084	42.512	3
+Vale Verde		BR	Rio Grande do Sul	-29.784	-52.184	3
+Vasilyevichy		BY	Homyel’ Voblasc’	52.251	29.829	3
+Vatan		TR	Ağrı	39.547	44.067	3
+Văgiuleşti		RO	Gorj County	44.717	23.083	3
+Valado de Frades		PT	Leiria	39.584	-9.023	3
+Vandoies - Vintl		IT	Trentino-Alto Adige	46.815	11.721	3
+Vartiovuori		FI	Southwest Finland	60.447	22.278	3
+Valgreghentino		IT	Lombardy	45.779	9.413	3
+Valea Mare-Podgoria		RO	Arges	44.885	24.906	3
+Vallorbe		CH	Vaud	46.713	6.379	3
+Vallese		IT	Veneto	45.328	11.086	3
+Vanavara		RU	Krasnoyarsk Krai	60.347	102.284	3
+Vaarala		FI	Uusimaa	60.262	25.093	3
+Valea Danului		RO	Arges	45.183	24.650	3
+Valleggia		IT	Liguria	44.281	8.430	3
+Välivainio		FI	North Ostrobothnia	65.034	25.478	3
+Välivainio	Vaelivainio	FI	North Ostrobothnia	65.034	25.478	3
+Valea Voievozilor		RO	Dâmbovița County	44.938	25.485	3
+Văleni		RO	Vaslui County	46.747	27.760	3
+Varpaisjärvi		FI	North Savo	63.359	27.755	3
+Varpaisjärvi	Varpaisjaervi	FI	North Savo	63.359	27.755	3
+Vark’etili		GE	Tbilisi	41.699	44.882	3
+Valdezorras		ES	Andalusia	37.429	-5.926	3
+Vary		UA	Zakarpattia	48.123	22.709	3
+Vätti		FI	Southwest Finland	60.469	22.254	3
+Vätti	Vaetti	FI	Southwest Finland	60.469	22.254	3
+Varjavī		IR	East Azerbaijan	37.335	46.241	3
+Vaara		FI	North Ostrobothnia	65.011	25.482	3
+Vazīrābād		IR	Fars	29.537	52.622	3
+Valley		DE	Bavaria	47.893	11.779	3
+Vairano-Patenora		IT	Campania	41.337	14.131	3
+Vayres		FR	New Aquitaine	44.897	-0.319	3
+Vazhiny		RU	Leningradskaya Oblast'	60.964	34.022	3
+Vale de Santarém		PT	Santarém	39.191	-8.727	3
+Vaniébotifla		CI	Sassandra-Marahoue	7.349	-6.020	3
+Valle de Vaquerías		MX	Nuevo León	25.633	-100.147	3
+Vale de São Domingos		BR	Mato Grosso	-15.298	-59.067	3
+Valençay		FR	Centre-Val de Loire	47.162	1.569	3
+Varilhes		FR	Occitanie	43.046	1.628	3
+Vantaanlaakso		FI	Uusimaa	60.290	24.878	3
+Valmojado		ES	Castille-La Mancha	40.204	-4.091	3
+Vakhrushev		RU	Sakhalin Oblast	48.994	142.859	3
+Vallgorguina		ES	Catalonia	41.648	2.510	3
+Vålberg		SE	Värmland	59.391	13.186	3
+Vandans		AT	Vorarlberg	47.096	9.865	3
+Valentine		US	Nebraska	42.873	-100.551	3
+Valea Seacă		RO	Bacău County	46.243	27.046	3
+Vallehermosa		ES	Canary Islands	28.179	-17.267	3
+Vandœuvres		CH	Geneva	46.222	6.203	3
+Valley View		US	Pennsylvania	39.950	-76.701	3
+Valentano		IT	Lazio	42.564	11.827	3
+Vataša		MK	Kavadarci	41.417	22.019	3
+Valencianita		MX	Guanajuato	20.747	-101.302	3
+Vanha Ruskeasuo		FI	Uusimaa	60.202	24.906	3
+Vadu Izei		RO	Maramureş	47.933	23.883	3
+Vardadzor		AM	Gegharkunik	40.188	45.194	3
+Valea Iaşului		RO	Arges	45.183	24.717	3
+Vargas		PH	Central Luzon	15.593	120.487	3
+Val-Morin		CA	Quebec	46.000	-74.183	3
+Valea Argovei		RO	Călărași County	44.350	26.783	3
+Vānān		IR	Chaharmahal and Bakhtiari	32.350	50.629	3
+Vanashen		AM	Ararat	39.900	44.689	3
+Vanegas		MX	San Luis Potosí	23.885	-100.951	3
+Vaşcău		RO	Bihor County	46.467	22.467	3
+Valdelacalzada		ES	Extremadura	38.889	-6.700	3
+Vallée du Génie		NC	South Province	-22.271	166.441	3
+Vaiusu		WS	Tuamasaga	-13.827	-171.793	3
+Valdemarsvik		SE	Östergötland	58.203	16.602	3
+Van		US	Texas	32.525	-95.637	3
+Varch’a		GE	Abkhazia	42.844	41.144	3
+Vanūsh		IR	Māzandarān	36.560	51.861	3
+Várzea		BR	Paraíba	-6.772	-36.992	3
+Vanchikivtsi		UA	Chernivtsi	48.216	26.449	3
+Vairão		PT	Porto	41.333	-8.667	3
+Vanj		TJ	Gorno-Badakhshan	38.371	71.455	3
+Vargem		BR	Santa Catarina	-27.489	-50.975	3
+Vassar		US	Michigan	43.372	-83.583	3
+Vaala		FI	Kainuu	64.567	26.833	3
+Valverde del Fresno		ES	Extremadura	40.222	-6.878	3
+Valperga		IT	Piedmont	45.370	7.661	3
+Vändra		EE	Pärnumaa	58.648	25.036	3
+Vändra	Vaendra	EE	Pärnumaa	58.648	25.036	3
+Varsity View		CA	Manitoba	49.863	-97.258	3
+Valea Mare		RO	Dâmbovița County	44.783	25.233	3
+Vallerano		IT	Lazio	42.383	12.261	3
+Valea Caselor		RO	Arges	45.350	25.167	3
+Valle de San José		CO	Santander Department	6.447	-73.144	3
+Vargas		MX	Veracruz	19.227	-96.320	3
+Val Thorens		FR	Auvergne-Rhône-Alpes	45.298	6.584	2
+Valensole		FR	Provence-Alpes-Côte d'Azur	43.838	5.984	2
+Vårsta		SE	Stockholm	59.165	17.797	2
+Val Verde		US	California	34.445	-118.658	2
+Valmorea		IT	Lombardy	45.815	8.931	2
+Vaimoso		WS	Tuamasaga	-13.837	-171.777	2
+Valkó		HU	Pest County	47.564	19.513	2
+Valea Roșie		RO	Călărași County	44.178	26.635	2
+Valbrona		IT	Lombardy	45.877	9.299	2
+Valcourt		CA	Quebec	45.500	-72.316	2
+Vatne		NO	Møre og Romsdal	62.558	6.617	2
+Valtierra		ES	Navarre	42.197	-1.635	2
+Văleni-Dâmbovița		RO	Dâmbovița County	45.167	25.183	2
+Valencia		PH	Central Visayas	9.610	124.208	2
+Vairao		PF	Îles du Vent	-17.783	-149.283	2
+Vaivre-et-Montoille		FR	Bourgogne-Franche-Comté	47.630	6.104	2
+Valleiry		FR	Auvergne-Rhône-Alpes	46.111	5.970	2
+Varano Borghi		IT	Lombardy	45.774	8.704	2
+Vaulx-Milieu		FR	Auvergne-Rhône-Alpes	45.613	5.184	2
+Val Verde Park		US	Texas	29.375	-100.832	2
+Vallà		IT	Veneto	45.707	11.933	2
+Vasil’yevskiy Mokh		RU	Tver Oblast	57.013	35.919	2
+Valley		GB	Wales	53.285	-4.566	2
+Valleroy		FR	Grand Est	49.209	5.937	2
+Valea Seacă		RO	Bacău County	46.465	26.881	2
+Varago		IT	Veneto	45.737	12.311	2
+Vallecorsa		IT	Lazio	41.444	13.406	2
+Vál		HU	Fejér	47.363	18.679	2
+Valdilecha		ES	Madrid	40.295	-3.302	2
+Văcăreni		RO	Tulcea County	45.324	28.195	2
+Vallon-Pont-d'Arc		FR	Auvergne-Rhône-Alpes	44.407	4.394	2
+Vadu Izei		RO	Maramureş	47.888	23.932	2
+Valea Mărului		RO	Galați County	45.839	27.691	2
+Vasse		AU	Western Australia	-33.693	115.268	2
+Vanttila		FI	Uusimaa	60.187	24.621	2
+Vârciorog		RO	Bihor County	46.967	22.300	2
+Vaucouleurs		FR	Grand Est	48.603	5.667	2
+Varzi		IT	Lombardy	44.823	9.198	2
+Varisto		FI	Uusimaa	60.270	24.818	2
+Vázquez		PR	Salinas	18.066	-66.239	2
+Valea Mare		RO	Vâlcea County	44.938	24.239	2
+Valea Chioarului		RO	Maramureş	47.433	23.483	2
+Városföld		HU	Bács-Kiskun	46.817	19.757	2
+Városföld	Varosfoeld	HU	Bács-Kiskun	46.817	19.757	2
+Văculeşti		RO	Botoșani County	47.883	26.417	2
+Valašská Bystřice		CZ	Zlín	49.415	18.110	2
+Valencia del Ventoso		ES	Extremadura	38.267	-6.467	2
+Valencin		FR	Auvergne-Rhône-Alpes	45.611	5.029	2
+Vale Park		AU	South Australia	-34.886	138.627	2
+Valle de Zaragoza		MX	Chihuahua	27.451	-105.808	2
+Varapodio		IT	Calabria	38.316	15.983	2
+Valea Vinului		RO	Satu Mare County	47.717	23.183	2
+Valle San Francisco		NI	Managua Department	12.525	-86.289	2
+Valdeolmos		ES	Madrid	40.637	-3.451	2
+Valea Rece		RO	Harghita County	46.621	25.958	2
+Valtournenche		IT	Aosta Valley	45.876	7.624	2
+Vakulenchuk		UA	Zhytomyr Oblast	49.945	28.296	2
+Valencia		US	New Mexico	34.800	-106.700	2
+Vallée du Tir		NC	South Province	-22.261	166.447	2
+Valle di Maddaloni		IT	Campania	41.079	14.418	2
+Vadu Părului		RO	Prahova	44.931	26.209	2
+Vârlezi		RO	Galați County	45.900	27.850	2
+Vauhallan		FR	Île-de-France	48.734	2.203	2
+Val-de-Meuse		FR	Grand Est	48.000	5.500	2
+Vargem Bonita		BR	Minas Gerais	-20.327	-46.366	2
+Vacenovice		CZ	South Moravian	48.945	17.174	2
+Väike-Maarja		EE	Lääne-Virumaa	59.126	26.250	2
+Väike-Maarja	Vaeike-Maarja	EE	Lääne-Virumaa	59.126	26.250	2
+Varzob		TJ	Republican Subordination	38.774	68.818	2
+Valerianovsk		RU	Sverdlovsk Oblast	58.761	59.560	2
+Valtimo		FI	North Karelia	63.667	28.800	2
+Vailly-sur-Aisne		FR	Hauts-de-France	49.408	3.516	2
+Vailhauquès		FR	Occitanie	43.672	3.718	2
+Václavovice		CZ	Moravian-Silesian Region	49.755	18.372	2
+Vad		RO	Cluj County	47.200	23.750	2
+Valley		US	Nebraska	41.313	-96.346	2
+Valle Hermoso		PH	Central Visayas	9.794	124.237	2
+Vârfu Câmpului		RO	Botoșani County	47.846	26.331	2
+Valea Cireșului		RO	Teleorman County	44.167	25.564	2
+Vătava		RO	Mureș County	46.967	24.767	2
+Valle di Casies - Gsies		IT	Trentino-Alto Adige	46.768	12.179	2
+Vaksince		MK	Lipkovo	42.206	21.663	2
+Van Stadensrus		ZA	Free State	-29.987	27.016	2
+Vârfuri		RO	Dâmbovița County	45.100	25.517	2
+Vácszentlászló		HU	Pest County	47.574	19.538	2
+Vărădia de Mureş		RO	Arad County	46.017	22.150	2
+Valle Mosso		IT	Piedmont	45.631	8.148	2
+Valea Lupului		RO	Iași County	47.179	27.500	2
+Valderrobres		ES	Aragon	40.872	0.154	2
+Valley Hill		US	North Carolina	35.298	-82.483	2
+Vasylivka		UA	Odesa	46.608	30.306	2
+Valle Lomellina		IT	Lombardy	45.151	8.670	2
+Varnville		US	South Carolina	32.850	-81.079	2
+Varennes-le-Grand		FR	Bourgogne-Franche-Comté	46.719	4.869	2
+Vansbro		SE	Dalarna	60.509	14.225	2
+Valderas		ES	Castille and León	42.078	-5.444	2
+Varois-et-Chaignot		FR	Bourgogne-Franche-Comté	47.351	5.128	2
+Vale		RO	Harghita County	46.949	25.379	2
+Vámosgyörk		HU	Heves County	47.684	19.929	2
+Varennes-Jarcy		FR	Île-de-France	48.679	2.562	2
+Vanse		NO	Agder	58.098	6.692	2
+Valley View		US	Ohio	41.388	-81.605	2
+Valadeces		MX	Tamaulipas	26.233	-98.676	2
+Vanini		BR	Rio Grande do Sul	-28.478	-51.845	2
+Vathýlakkos		GR	Central Macedonia	40.769	22.709	2
+Vado		IT	Emilia-Romagna	44.317	11.259	2
+Vale de Figueira		PT	Santarém	39.306	-8.629	2
+Valendries		NL	Gelderland	51.807	5.734	2
+Vallecitos de Zaragoza		MX	Guerrero	17.920	-101.324	2
+Valea Ciorii		RO	Ialomița County	44.717	27.567	2
+Valea Viilor		RO	Sibiu County	46.083	24.283	2
+Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento]		MX	Aguascalientes	21.831	-102.750	2
+Varreddes		FR	Île-de-France	49.003	2.928	2
+Valdengo		IT	Piedmont	45.567	8.138	2
+Vallecillo		HN	Francisco Morazán Department	14.517	-87.400	2
+Valea Râmnicului		RO	Buzău County	45.364	27.042	2
+Vadum		DK	North Denmark	57.118	9.857	2
+Vărgata		RO	Mureș County	46.567	24.800	2
+Varetz		FR	New Aquitaine	45.194	1.451	2
+Vatan		FR	Centre-Val de Loire	47.074	1.810	2
+Varennes-sur-Loire		FR	Pays de la Loire	47.239	0.053	2
+Varybóbi		GR	Attica	38.127	23.787	2
+Valergues		FR	Occitanie	43.668	4.061	2
+Vallée-Jonction		CA	Quebec	46.374	-70.919	2
+Van Buren		US	Maine	47.157	-67.935	2
+Van Horn		US	Texas	31.040	-104.831	2
+Vahto		FI	Southwest Finland	60.600	22.300	2
+Varvarivka		UA	Poltava	49.538	35.202	2
+Valatie		US	New York	42.413	-73.673	2
+Valdefresno		ES	Castille and León	42.595	-5.494	2
+Valldemossa		ES	Balearic Islands	39.710	2.622	2
+Valea Mare Pravăț		RO	Arges	45.292	25.093	2
+Várzea		PT	Braga	41.515	-8.584	2
+Valenzatico		IT	Tuscany	43.867	10.965	2
+Valea Largă		RO	Mureș County	46.623	24.078	2
+Vânjuleţ		RO	Mehedinți County	44.441	22.793	2
+Vajszló		HU	Baranya	45.860	17.984	2
+Vathý		GR	North Aegean	37.747	26.983	2
+Vâlcelele		RO	Buzău County	45.344	27.349	2
+Vallfogona de Balaguer		ES	Catalonia	41.752	0.814	2
+Valūjā		IR	Māzandarān	36.783	53.180	2
+Vârghiş		RO	Covasna County	46.133	25.533	2
+Vardø		NO	Finnmark	70.370	31.111	2
+Valdeganga		ES	Castille-La Mancha	39.135	-1.677	2
+Valya Kuzmyna		UA	Chernivtsi	48.185	26.018	2
+Valleyview		CA	Alberta	55.067	-117.286	2
+Vao		NC	South Province	-22.666	167.496	2
+Valea Lungă Alba Romania		RO	Alba County	46.126	24.045	2
+Vallefiorita		IT	Calabria	38.776	16.461	2
+Varna		IT	Trentino-Alto Adige	46.739	11.637	2
+Van Vleck		US	Texas	29.018	-95.889	2
+Varzo		IT	Piedmont	46.207	8.253	2
+Vale		US	Oregon	43.982	-117.238	2
+Vanadjou		KM	Grande Comore	-11.607	43.276	2
+Vârteju		RO	Ilfov	44.356	25.992	2
+Vârtop		RO	Dolj	44.207	23.349	2
+Vasīān		IR	Lorestan Province	33.491	48.049	2
+Vâlcele		RO	Buzău County	45.087	26.634	2
+Valvasone		IT	Friuli Venezia Giulia	45.993	12.867	2
+Vagen		DE	Bavaria	47.874	11.884	2
+Varnell		US	Georgia	34.901	-84.974	2
+Valea Seacă		RO	Iași County	47.292	26.669	2
+Val-Meer		BE	Flanders	50.787	5.596	2
+Vamos Tamaulipas		MX	Tamaulipas	25.987	-98.222	2
+Varnávas		GR	Attica	38.224	23.923	2
+Vachendorf		DE	Bavaria	47.843	12.606	2
+Valle Santa		IT	Lazio	41.945	12.320	2
+Vallata		IT	Campania	41.040	15.254	2
+Valleymount		IE	Leinster	53.104	-6.554	2
+Valea Vișeului		RO	Maramureş	47.912	24.158	2
+Vallon-en-Sully		FR	Auvergne-Rhône-Alpes	46.536	2.608	2
+Vale Palmarejo		CV	Praia	14.922	-23.545	2
+Vampula		FI	Satakunta	61.017	22.700	2
+Vassy		FR	Normandy	48.854	-0.675	2
+Vaas		FR	Pays de la Loire	47.669	0.312	2
+Van Wyksvlei		ZA	Northern Cape	-30.351	21.825	2
+Varāyneh		IR	Hamadan Province	34.079	48.405	2
+Vajont		IT	Friuli Venezia Giulia	46.145	12.696	2
+Varin		KH	Siem Reap	13.869	103.830	2
+Valdestillas		ES	Castille and León	41.477	-4.771	2
+Valley View		US	Pennsylvania	40.646	-76.539	2
+Valea Teilor		RO	Tulcea County	45.111	28.488	2
+Valbandon		HR	Istria	44.919	13.813	2
+Vare Chiquichuca		MX	México	19.357	-100.196	2
+Valdaora di Mezzo		IT	Trentino-Alto Adige	46.760	12.030	2
+Vanak		IR	Isfahan	31.527	51.326	2
+Vassilies		GR	Crete	35.271	25.138	2
+Varaždin Breg		HR	Varaždin	46.232	16.385	2
+Valburg		NL	Gelderland	51.912	5.790	2
+Valle Vista		US	Arizona	35.411	-113.863	2
+Vanambouani		KM	Grande Comore	-11.611	43.253	2
+Valea Leurzii		RO	Dâmbovița County	45.162	25.485	2
+Vallinoja		FI	Uusimaa	60.366	25.074	2
+Vars		FR	New Aquitaine	45.762	0.124	2
+Val-d'Isère		FR	Auvergne-Rhône-Alpes	45.451	6.975	2
+Varakļāni		LV	Varakļāni Municipality	56.608	26.754	2
+Valle Verde		MX	Michoacán	19.473	-100.355	2
+Vasiutyntsi		UA	Cherkasy	49.450	32.464	2
+Vasles		FR	New Aquitaine	46.576	-0.025	2
+Vafs		IR	Markazi	34.848	49.383	2
+Varaždinske Toplice		HR	Varaždin	46.209	16.419	2
+Vacon		FR	Grand Est	48.669	5.600	2
+Vallermosa		IT	Sardinia	39.364	8.796	2
+Valencia de Cerro Gordo		MX	Guanajuato	20.601	-101.082	2
+Vang		NO	Innlandet	61.125	8.573	2
+Valla		SE	Jämtland	63.550	13.800	2
+Vännäsby		SE	Västerbotten	63.916	19.824	2
+Vännäsby	Vaennaesby	SE	Västerbotten	63.916	19.824	2
+Valdefuentes		ES	Extremadura	39.274	-6.122	2
+Valera Fratta		IT	Lombardy	45.257	9.336	2
+Vaudry		FR	Normandy	48.841	-0.853	2
+Valframbert		FR	Normandy	48.465	0.108	2
+Varna		RS	Central Serbia	44.679	19.651	2
+Vadu Sorești		RO	Buzău County	45.315	26.877	2
+Vaglio Basilicata		IT	Basilicate	40.666	15.914	2
+Valfabbrica		IT	Umbria	43.158	12.602	2
+Vauchrétien		FR	Pays de la Loire	47.332	-0.477	2
+Valea Seacă		RO	Neamț County	47.139	26.300	2
+Vadu Moţilor		RO	Alba County	46.400	22.967	2
+Valyava		UA	Chernivtsi	48.435	25.841	2
+Vance		US	Alabama	33.174	-87.234	2
+Văleni		RO	Maramureş	47.786	24.016	2
+Valea Măcrișului		RO	Ialomița County	44.744	26.830	2
+Valle Luz		MX	Guerrero	18.129	-100.340	2
+Vârtoapele de Sus		RO	Teleorman County	44.192	25.200	2
+Valfenera		IT	Piedmont	44.902	7.964	1
+Varser		AM	Gegharkunik	40.555	44.908	1
+Valea Grecului		RO	Vaslui County	46.720	28.101	1
+Vathý		GR	Attica	37.764	23.480	1
+Vărşag		RO	Harghita County	46.517	25.350	1
+Vågåmo		NO	Innlandet	61.875	9.097	1
+Valle de San Juan		CO	Tolima Department	4.199	-75.117	1
+Valla		SE	Södermanland	59.017	16.383	1
+Vărădia		RO	Caraș-Severin County	45.078	21.547	1
+Vânătorii Mari		RO	Giurgiu County	44.489	25.545	1
+Vampolieri		IT	Sicily	37.574	15.160	1
+Valle de los Girasoles [Fraccionamiento]		MX	Jalisco	20.427	-103.199	1
+Valdice		CZ	Hradec Králové Region	50.455	15.385	1
+Varzy		FR	Bourgogne-Franche-Comté	47.358	3.386	1
+Valle de la Serena		ES	Extremadura	38.710	-5.798	1
+Vaadhoo		MV	Gaafu Dhaalu Atoll	0.227	73.273	1
+Vana-Antsla		EE	Võrumaa	57.866	26.532	1
+Valganna		IT	Lombardy	45.902	8.823	1
+Valdice		CZ	Liberec Region	50.584	15.412	1
+Valea Strâmbă		RO	Harghita County	46.694	25.600	1
+Vartykivtsi		UA	Chernivtsi	48.434	26.793	1
+Valea lui Ion		RO	Bacău County	46.703	26.625	1
+Valdepolo		ES	Castille and León	42.577	-5.225	1
+Varbo		CI	Zanzan District	9.438	-2.831	1
+Vaie		IT	Piedmont	45.102	7.289	1
+Vanceburg		US	Kentucky	38.599	-83.319	1
+Vaitogi		AS	Western District	-14.353	-170.738	1
+Vall'Alta		IT	Lombardy	45.761	9.826	1
+Vâlcelele		RO	Călărași County	44.388	27.150	1
+Valle del Río		MX	Guerrero	16.977	-99.936	1
+Valea Lungă Ogrea		RO	Dâmbovița County	45.060	25.590	1
+Văratec		RO	Suceava	47.640	26.403	1
+Vallmoll		ES	Catalonia	41.243	1.249	1
+Valladolid		MX	Aguascalientes	22.021	-102.315	1
+Vattholma		SE	Uppsala	60.017	17.733	1
+Varano De' Melegari		IT	Emilia-Romagna	44.688	10.011	1
+Vărbila		RO	Prahova	45.047	26.197	1
+Valle di Vado		IT	Liguria	44.262	8.414	1
+Valsinni		IT	Basilicate	40.171	16.444	1
+Valle di Cadore		IT	Veneto	46.418	12.334	1
+Valmadonna		IT	Piedmont	44.974	8.611	1
+Vallarsa		IT	Trentino-Alto Adige	45.783	11.118	1
+Vasilikí		GR	Thessaly	39.640	21.704	1
+Valenzuela		ES	Andalusia	37.776	-4.220	1
+Vallières		FR	Auvergne-Rhône-Alpes	45.900	5.939	1
+Vacov		CZ	South Bohemian Region	49.137	13.729	1
+Valverde de Júcar		ES	Castille-La Mancha	39.719	-2.221	1
+Vasylivka		UA	Chernivtsi	48.527	27.474	1
+Vălişoara		RO	Hunedoara County	46.045	22.821	1
+Varrel		DE	Lower Saxony	52.621	8.733	1
+Valady		FR	Occitanie	44.456	2.427	1
+Valff		FR	Grand Est	48.421	7.521	1
+Värttö		FI	North Ostrobothnia	65.018	25.517	1
+Värttö	Vaerttoe	FI	North Ostrobothnia	65.018	25.517	1
+Vallbona		ES	Catalonia	41.463	2.184	1
+Valloire		FR	Auvergne-Rhône-Alpes	45.165	6.430	1
+Vanhakartano		FI	Uusimaa	60.259	24.736	1
+Valī‘aşr		IR	Fars	29.259	52.669	1
+Vaulx-lez-Tournai		BE	Wallonia	50.594	3.430	1
+Vălenii de Mureș		RO	Mureș County	46.893	24.798	1
+Valea Cânepii		RO	Brăila County	45.075	27.802	1
+Varalé		CI	Zanzan District	9.659	-3.280	1
+Vadue		IT	Calabria	39.281	16.229	1
+Valea Seacă		RO	Satu Mare County	48.081	23.165	1
+Valla Beach		AU	New South Wales	-30.593	153.011	1
+Vank		AZ	Kalbajar	40.053	46.544	1
+Vay		FR	Pays de la Loire	47.555	-1.702	1
+Vágur		FO	Suðuroy	61.473	-6.812	1
+Vasilyevka		UA	Crimea	45.139	34.723	1
+Valašská Polanka		CZ	Zlín	49.262	17.997	1
+Valea Arini		RO	Neamț County	47.127	26.294	1
+Västra Hagen		SE	Halland	57.424	11.936	1
+Västra Hagen	Vaestra Hagen	SE	Halland	57.424	11.936	1
+Vaale		DE	Schleswig-Holstein	54.000	9.383	1
+Vādān		IR	Tehran	35.595	52.145	1
+Valea Borcutului		RO	Bistrița-Năsăud County	47.375	24.653	1
+Vallabrègues		FR	Occitanie	43.853	4.627	1
+Vânători		RO	Iași County	47.233	27.533	1
+Vānlūjeq		IR	East Azerbaijan	38.451	45.527	1
+Valdetorres		ES	Extremadura	38.915	-6.068	1
+Vallonga		IT	Veneto	45.272	12.079	1
+Vardaman		US	Mississippi	33.876	-89.177	1
+Valence-d'Albigeois		FR	Occitanie	44.020	2.404	1
+Væggerløse		DK	Zealand	54.712	11.925	1
+Valmondois		FR	Île-de-France	49.097	2.190	1
+Vărăști		RO	Călărași County	44.212	26.972	1
+Valle San Bartolomeo		IT	Piedmont	44.950	8.640	1
+Vălcani		RO	Timiș County	46.004	20.399	1
+Vadu Roșca		RO	Vrancea	45.639	27.457	1
+Valea Arinilor		RO	Bacău County	46.498	26.509	1
+Valea Părului		RO	Buzău County	45.364	26.777	1
+Valros		FR	Occitanie	43.420	3.366	1
+Vatutine		UA	Kharkiv	49.779	35.969	1
+Vâlcele		RO	Bacău County	46.298	26.600	1
+Valstrona		IT	Piedmont	45.908	8.343	1
+Vayrac		FR	Occitanie	44.953	1.703	1
+Vanha-Nuuksio-Nupuri		FI	Uusimaa	60.241	24.599	1
+Vári		GR	South Aegean	37.399	24.949	1
+Valmeyer		US	Illinois	38.306	-90.277	1
+Valea Merilor		RO	Olt	44.472	24.656	1
+Văleni		RO	Neamț County	46.903	26.389	1
+Vaulnaveys-le-Bas		FR	Auvergne-Rhône-Alpes	45.100	5.825	1
+Valduggia		IT	Piedmont	45.727	8.327	1
+Valea Târsei		RO	Prahova	45.177	25.633	1
+Valdecaballeros		ES	Extremadura	39.243	-5.190	1
+Valdottavo		IT	Tuscany	43.942	10.481	1
+Vanand		AM	Armavir	40.103	43.815	1
+Valea Dacilor		RO	Constanța County	44.195	28.318	1
+Vasyliv		UA	Chernivtsi	48.606	25.843	1
+Varengeville-sur-Mer		FR	Normandy	49.905	0.995	1
+Vauxhall		CA	Alberta	50.067	-112.119	1
+Varrains		FR	Pays de la Loire	47.222	-0.064	1
+Vasylivka		UA	Odesa	45.522	29.163	1
+Valliquerville		FR	Normandy	49.614	0.687	1
+Valley Heights		AU	New South Wales	-33.700	150.583	1
+Varen		CH	Valais	46.319	7.607	1
+Valle de Santa Ana		ES	Extremadura	38.366	-6.789	1
+Vāleshābād		IR	Golestan	36.862	54.626	1
+Valence-sur-Baïse		FR	Occitanie	43.882	0.381	1
+Vanáton		GR	Ionian Islands	37.794	20.852	1
+Valgatara		IT	Veneto	45.535	10.912	1
+Vápenná		CZ	Olomouc Region	50.283	17.098	1
+Vânători		RO	Arad County	46.625	21.673	1
+Valley Mills		US	Texas	31.659	-97.472	1
+Vance		BE	Wallonia	49.672	5.666	1
+Valle de Riscó		PA	Bocas del Toro Province	9.231	-82.430	1
+Vatouo		CI	Montagnes	7.081	-8.113	1
+Vânători		RO	Iași County	47.360	26.764	1
+Valea Șoșii		RO	Bacău County	46.462	26.550	1
+Valsad INA		IN	Gujarat	20.623	72.971	1
+Vacquiers		FR	Occitanie	43.777	1.481	1
+Vanyarc		HU	Nógrád	47.826	19.453	1
+Valley Falls		US	Kansas	39.343	-95.460	1
+Valea Mare		RO	Covasna County	45.763	26.012	1
+Vähäheikkilä		FI	Southwest Finland	60.434	22.257	1
+Vähäheikkilä	Vaehaeheikkilae	FI	Southwest Finland	60.434	22.257	1
+Vapleu		CI	Montagnes	6.825	-8.269	1
+Vallio Terme		IT	Lombardy	45.610	10.397	1
+Val di Cava		IT	Tuscany	43.638	10.649	1
+Vander		US	North Carolina	35.032	-78.795	1
+Våler		NO	Innlandet	60.671	11.835	1
+Vailoatai		AS	Western District	-14.353	-170.781	1
+Valli		IT	Veneto	45.223	12.190	1
+Van Meter		US	Iowa	41.532	-93.954	1
+Vaugrigneuse		FR	Île-de-France	48.603	2.122	1
+Vardanashen		AM	Armavir	40.052	44.190	1
+Vacqueyras		FR	Provence-Alpes-Côte d'Azur	44.138	4.983	1
+Valdemārpils		LV	Talsu novads	57.371	22.592	1
+Vandiver		US	Alabama	33.471	-86.513	1
+Vareiá		GR	North Aegean	39.079	26.578	1
+Vaulx-Vraucourt		FR	Hauts-de-France	50.149	2.908	1
+Valea Izvoarelor		RO	Mureș County	46.439	24.376	1
+Vădurele		RO	Neamț County	46.730	26.572	1
+Valle de Vázquez		MX	Morelos	18.530	-99.069	1
+Varmahang		IR	Kurdistan Province	34.795	46.886	1
+Vasselay		FR	Centre-Val de Loire	47.157	2.390	1
+Valea Popii		RO	Arges	45.093	25.022	1
+Valverde de Mérida		ES	Extremadura	38.911	-6.220	1
+Vaiges		FR	Pays de la Loire	48.041	-0.475	1
+Valea Dulce		RO	Prahova	45.114	26.208	1
+Valle de Juárez		MX	Nuevo León	25.638	-100.158	1
+Vaudelnay		FR	Pays de la Loire	47.137	-0.204	1
+Vampolieri l		IT	Sicily	37.569	15.152	1
+Vârciorova		RO	Caraș-Severin County	45.327	22.352	1
+Vazzano		IT	Calabria	38.633	16.248	1
+Vaux-en-Bugey		FR	Auvergne-Rhône-Alpes	45.927	5.351	1
+Vaccheria		IT	Piedmont	44.727	8.043	1
+Vamvakoú		GR	Thessaly	39.337	22.420	1
+Valteró		GR	Central Macedonia	41.179	23.320	1
+Valle de Ángeles		HN	Comayagua Department	14.499	-87.640	1
+Valderrueda		ES	Castille and León	42.816	-4.947	1
+Vallejo (Porvenir Vallejo)		MX	Sinaloa	25.883	-109.074	1
+Vâlcele		RO	Olt	44.283	24.544	1
+Valthe		NL	Drenthe	52.846	6.894	1
+Valdeflores		MX	Oaxaca	16.766	-96.824	1
+Valleraugue		FR	Occitanie	44.081	3.642	1
+Varnița		RO	Prahova	44.807	25.945	1
+Vakulyntsi		UA	Poltava	49.630	34.611	1
+Valdevimbre		ES	Castille and León	42.420	-5.620	1
+Valeryanivka		UA	Donetsk	47.639	37.381	1
+Vālia		IN	Gujarat	21.571	73.160	1
+Vahagni		AM	Lori	40.907	44.609	1
+Van Lear		US	Kentucky	37.771	-82.758	1
+Vășad		RO	Bihor County	47.519	22.257	1
+Vairé		FR	Pays de la Loire	46.603	-1.756	1
+Varennes		CA	Manitoba	49.857	-97.109	1
+Văleni-Podgoria		RO	Arges	44.858	24.989	1
+Valje		SE	Skåne	56.063	14.544	1
+Vaquerías		MX	Jalisco	21.768	-101.654	1
+Vardablur		AM	Lori	40.971	44.509	1
+Vâlcelele de Sus		RO	Olt	44.285	24.558	1
+Vădurele		RO	Neamț County	46.933	26.251	1
+Vas’kovo		RU	Arkhangelskaya	64.412	40.464	1
+Valea Părului		RO	Teleorman County	43.917	25.466	1
+Valemount		CA	British Columbia	52.833	-119.252	1
+Vacchereccia		IT	Tuscany	43.561	11.501	1
+Vaida-Cămăraș		RO	Cluj County	46.828	23.947	1
+Vasil’sursk		RU	Nizhny Novgorod Oblast	56.131	46.016	1
+Varvásaina		GR	West Greece	37.671	21.499	1
+Vaccarizzo Albanese		IT	Calabria	39.585	16.433	1
+Valea Cucului		RO	Prahova	45.065	26.228	1
+Vaux-et-Borset		BE	Wallonia	50.614	5.234	1
+Valea Bolvașnița		RO	Caraș-Severin County	44.946	22.390	1
+Vaida		EE	Harjumaa	59.285	24.979	1
+Vado de San Pedro		MX	Nayarit	21.947	-105.180	1
+Varzeqān		IR	East Azerbaijan	37.672	47.402	1
+Varbó		HU	Borsod-Abaúj-Zemplén	48.163	20.622	1
+Valea Ierii		RO	Cluj County	46.650	23.350	1
+Valea Mare		RO	Gorj County	45.113	23.080	1
+Vaumoise		FR	Hauts-de-France	49.235	2.981	1
+Vălenii Șomcutei		RO	Maramureş	47.473	23.451	1
+Vals Platz		CH	Grisons	46.616	9.180	1
+Varennes-Saint-Sauveur		FR	Bourgogne-Franche-Comté	46.482	5.243	1
+Vadanakallu		TD	Lac	14.179	14.179	1
+Vanceboro		US	North Carolina	35.309	-77.154	1
+Varshavskyi Masyv		UA	Kyiv City	50.503	30.423	1
+Valea lui Pătru		RO	Dolj	44.472	23.521	1
+Vacil		IT	Veneto	45.710	12.309	1
+Valmont		FR	Normandy	49.744	0.513	1
+Valýra		GR	Peloponnese	37.166	21.982	1
+Valea Cheii		RO	Vâlcea County	45.156	24.249	1
+Valley Community		BZ	Cayo District	17.002	-88.449	1
+Våxtorp		SE	Halland	56.417	13.120	1
+Val-Alain		CA	Quebec	46.415	-71.753	1
+Vaquilla		PA	Coclé	8.696	-80.198	1
+Varqestān		IR	Hamadan Province	35.396	49.010	1
+Vaesrade		NL	Limburg	50.929	5.907	1
+Vaquerías		MX	Guanajuato	21.156	-101.395	1
+Varkā Deh		IR	Māzandarān	36.528	52.245	1
+Vaala		FI	Southwest Finland	60.434	22.360	1
+Vaiala		WS		-13.829	-171.754	1
+Valy		UA	Chernivtsi	48.281	25.451	1
+Vahan		AM	Gegharkunik	40.575	45.398	1
+Valle Agricola		IT	Campania	41.425	14.256	1
+Valle Morelos		MX	Nayarit	21.841	-105.282	1
+Valstagna		IT	Veneto	45.851	11.666	1
+Valea Stânii		RO	Arges	44.987	24.965	1
+Valea Glodului		RO	Suceava	47.510	26.449	1
+Van Pettenpolder		SR	Nickerie District	5.928	-56.993	1
+Văleni		RO	Gorj County	44.741	23.387	1
+Val Masino		IT	Lombardy	46.215	9.638	1
+Varniai		LT	Telsiai	55.744	22.373	1
+Varages		FR	Provence-Alpes-Côte d'Azur	43.597	5.960	1
+Vale do Paraíso		PT	Lisbon	39.115	-8.886	1
+Väckelsång		SE	Kronoberg	56.633	14.917	1
+Väckelsång	Vaeckelsang	SE	Kronoberg	56.633	14.917	1
+Valle de Aguascalientes		MX	Aguascalientes	21.974	-102.264	1
+Văliug		RO	Caraș-Severin County	45.233	22.033	1
+Varsberg		FR	Grand Est	49.173	6.629	1
+Vânători		RO	Teleorman County	43.752	25.154	1
+Vatheianós Kámpos		GR	Crete	35.321	25.244	1
+Vaudricourt		FR	Hauts-de-France	50.501	2.625	1
+Valle Lerma		MX	Nayarit	21.812	-105.103	1
+Vassy		KM	Anjouan	-12.232	44.343	1
+Vastorf		DE	Lower Saxony	53.198	10.546	1
+Valders		US	Wisconsin	44.066	-87.884	1
+Val Vomano		IT	Abruzzo	42.608	13.757	1
+Vâlcele		RO	Cluj County	46.686	23.653	1
+Vayres		FR	New Aquitaine	45.759	0.810	1
+Vadu Săpat		RO	Prahova	45.040	26.387	1
+Vayres-sur-Essonne		FR	Île-de-France	48.433	2.350	1
+Van Starkenborgh		NL	Groningen	53.239	6.575	1
+Valea Ursului		RO	Mehedinți County	44.590	23.055	1
+Valli del Pasubio		IT	Veneto	45.740	11.264	1
+Vandières		FR	Grand Est	48.954	6.034	1
+Valmareno		IT	Veneto	45.967	12.130	1
+Vatteville-la-Rue		FR	Normandy	49.500	0.683	1
+Vaksdal		NO	Vestland	60.477	5.741	1
+Valdampierre		FR	Hauts-de-France	49.304	2.053	1
+Varnakesh		IR	East Azerbaijan	37.656	47.449	1
+Vaulruz		CH	Fribourg	46.622	6.988	1
+Valle Dorado Dos Mil		MX	Querétaro	20.529	-100.471	1
+Valīābād		IR	Qazvin Province	35.806	50.043	1
+Vahramaberd		AM	Shirak	40.855	43.761	1
+Varekil		SE	Västra Götaland	58.123	11.708	1
+Valea Bradului		RO	Hunedoara County	46.151	22.829	1
+Vaux-Andigny		FR	Hauts-de-France	50.023	3.517	1
+Vandrimare		FR	Normandy	49.379	1.343	1
+Valcău de Sus		RO	Sălaj County	47.114	22.730	1
+Variano		IT	Friuli Venezia Giulia	46.027	13.114	1
+Vaprio D'Agogna		IT	Piedmont	45.603	8.554	1
+Vavřinec		CZ	South Moravian	49.403	16.720	1
+Varco Notar Ercole		IT	Campania	40.347	15.597	1
+Val-Brillant		CA	Quebec	48.531	-67.546	1
+Vasteville		FR	Normandy	49.595	-1.775	1
+Vauda Canavese Superiore		IT	Piedmont	45.279	7.619	1
+Vāskas		IR	Māzandarān	36.589	52.471	1
+Varik		NL	Gelderland	51.823	5.371	1
+Vaduri		RO	Neamț County	46.928	26.261	1
+Variazh		UA	Lviv	50.515	24.092	1
+Vaglia		IT	Tuscany	43.911	11.280	1
+Vaccarizzo-Delfino		IT	Sicily	37.373	15.081	1
+Vaux		FR	Grand Est	49.093	6.087	1
+Vasylivka		UA	Donetsk	47.672	38.516	1
+Vailly-sur-Sauldre		FR	Centre-Val de Loire	47.459	2.650	1
+Valea Popii		RO	Prahova	44.964	26.131	1
+Valea Mare		RO	Vaslui County	46.814	27.460	1
+Valerio Trujano		MX	Oaxaca	17.773	-96.980	1
+Vattaro		IT	Trentino-Alto Adige	45.994	11.218	1
+Vărșand		RO	Arad County	46.618	21.345	1
+Valea		RO	Gorj County	44.722	23.203	1
+Valea Nandrii		RO	Arges	45.018	24.882	1
+Vadu Lat		RO	Giurgiu County	44.345	25.676	1
+Vauxbuin		FR	Hauts-de-France	49.359	3.294	1
+Vasalemma		EE	Harjumaa	59.244	24.290	1
+Vahlberg		DE	Lower Saxony	52.133	10.717	1
+Vauchelles-les-Quesnoy		FR	Hauts-de-France	50.100	1.883	1
+Vascon		IT	Veneto	45.722	12.292	1
+Vasylivka		UA	Poltava	49.636	35.194	1
+Vabalninkas		LT	Panevėžys	55.982	24.748	1
+Varatec		RO	Neamț County	47.144	26.277	1
+Valea Mănăstirii		RO	Arges	45.026	25.012	1
+Varaville		FR	Normandy	49.253	-0.159	1
+Valtotópi		GR	Central Macedonia	40.994	23.596	1
+Varanges		FR	Bourgogne-Franche-Comté	47.231	5.195	1
+Vazashen		AM	Tavush	40.996	45.280	1
+Valdemanco		ES	Madrid	40.870	-3.659	1
+Valentine		FR	Occitanie	43.095	0.704	1
+Vabre		FR	Occitanie	43.693	2.425	1
+Valdeblore		FR	Provence-Alpes-Côte d'Azur	44.071	7.172	1
+Vantoux		FR	Grand Est	49.129	6.232	1
+Van Buren		US	Indiana	40.617	-85.505	1
+Van Buren		US	Missouri	36.996	-91.015	1
+Vartāqmīsh		IR	Hamadan Province	35.570	48.629	1
+Valle		US	Arizona	35.654	-112.138	1
+Vachdorf		DE	Thuringia	50.526	10.537	1
+Våmhus		SE	Dalarna	61.115	14.472	1
+Vasylivka		UA	Mykolaiv	47.075	32.857	1
+Vatican City		VA		41.903	12.454	1
+Vandoncourt		FR	Bourgogne-Franche-Comté	47.468	6.902	1
+Varlaam		RO	Buzău County	45.509	26.445	1
+Val		RU	Sakhalin Oblast	52.338	143.064	1
+Vallelado		ES	Castille and León	41.404	-4.427	1
+Vamvakófyto		GR	Central Macedonia	41.179	23.396	1
+Vardenut		AM	Aragatsotn	40.469	44.367	1
+Văleni		RO	Neamț County	47.031	26.688	1
+Valgioie		IT	Piedmont	45.064	7.349	1
+Vanhakaupunki		FI	Uusimaa	60.217	24.980	1
+Västra Ingelstad		SE	Skåne	55.491	13.112	1
+Västra Ingelstad	Vaestra Ingelstad	SE	Skåne	55.491	13.112	1
+Vaquerías		MX	Querétaro	20.358	-100.120	1
+Vasaj		IR	Hamadan Province	34.320	48.225	1
+Valea Popii		RO	Călărași County	44.162	26.547	1
+Varillal		PE	Loreto	-3.881	-73.344	1
+Vaux-en-Beaujolais		FR	Auvergne-Rhône-Alpes	46.056	4.592	1
+Vavylove		UA	Mykolaiv	46.924	32.471	1
+Vallères		FR	Centre-Val de Loire	47.312	0.474	1
+Vama Buzăului		RO	Brașov County	45.597	25.994	1
+Vanosc		FR	Auvergne-Rhône-Alpes	45.224	4.550	1
+Vaulx		FR	Auvergne-Rhône-Alpes	45.930	5.996	1
+Varen		FR	Occitanie	44.158	1.893	1
+Valencia del Mombuey		ES	Extremadura	38.242	-7.120	1
+Val-de-la-Haye		FR	Normandy	49.379	1.002	1
+Valle San Giovanni		IT	Abruzzo	42.621	13.618	1
+Vaccarino		IT	Veneto	45.508	11.826	1
+Valle Dorado		MX	Coahuila	27.647	-101.272	1
+Valderiès		FR	Occitanie	44.012	2.232	1
+Valy		RU	Samara Oblast	53.325	49.405	1
+Vaux-lez-Rosières		BE	Wallonia	49.913	5.568	1
+Vallåkra		SE	Skåne	55.961	12.856	1
+Varena		IT	Trentino-Alto Adige	46.306	11.458	1
+Väimela		EE	Võrumaa	57.891	27.019	1
+Väimela	Vaeimela	EE	Võrumaa	57.891	27.019	1
+Vălișoara		RO	Caraș-Severin County	45.318	22.288	1
+Vasile Alecsandri		RO	Galați County	45.453	27.801	1
+Valdeavero		ES	Madrid	40.630	-3.330	1
+Valea Nucului		RO	Buzău County	45.258	26.730	1
+Valer’yanovo		BY	Minsk	53.970	27.669	1
+Valle de Guadalupe		MX	Querétaro	21.373	-99.200	1
+Valea Bourei		RO	Suceava	47.425	26.506	1
+Valenzuela de Calatrava		ES	Castille-La Mancha	38.853	-3.772	1
+Valdaso		IT	The Marches	43.096	13.832	1
+Valea Siliștii		RO	Arges	45.190	24.907	1
+Valencia de Fuentes		MX	Guanajuato	20.444	-100.966	1
+Västanfjärd		FI	Southwest Finland	60.050	22.683	1
+Västanfjärd	Vaestanfjaerd	FI	Southwest Finland	60.050	22.683	1
+Vaiaau		PF	Leeward Islands	-16.860	-151.480	1
+Valea lui Alb		RO	Olt	44.707	24.315	1
+Valea		RO	Dâmbovița County	45.108	25.261	1
+Valley Brook		US	Oklahoma	35.402	-97.481	1
+Valea Mare		RO	Vaslui County	46.832	27.328	1
+Valtinó		GR	Thessaly	39.549	21.660	1
+Vandoies di Sotto		IT	Trentino-Alto Adige	46.816	11.722	1
+Vallebona		IT	Liguria	43.812	7.665	1
+Vanxains		FR	New Aquitaine	45.216	0.287	1
+Vardīj		IR	Tehran	35.812	51.176	1
+Vážany nad Litavou		CZ	South Moravian	49.129	16.857	1
+Valdemaqueda		ES	Madrid	40.512	-4.297	1
+Valdeobispo		ES	Extremadura	40.083	-6.248	1
+Valtura		HR	Istria	44.905	13.958	1
+Vandré		FR	New Aquitaine	46.055	-0.765	1
+Vastseliina		EE	Võrumaa	57.730	27.294	1
+Valverde de Llerena		ES	Extremadura	38.217	-5.817	1
+Vailima		WS	Tuamasaga	-13.864	-171.761	1
+Vailoa		WS	Palauli	-13.756	-172.307	1
+Valva		IT	Campania	40.739	15.268	1
+Valley View		US	Texas	33.488	-97.165	1
+Valley Springs		US	South Dakota	43.582	-96.468	1
+Väröbacka		SE	Halland	57.250	12.183	1
+Väröbacka	Vaeroebacka	SE	Halland	57.250	12.183	1
+Valea Corbului		RO	Arges	44.911	25.035	1
+Valea Ursului		RO	Arges	44.889	24.771	1
+Varenna		IT	Lombardy	46.011	9.285	1
+Valea Lungă Gorgota		RO	Dâmbovița County	45.065	25.559	1
+Vallan		FR	Bourgogne-Franche-Comté	47.745	3.539	1
+Valle de San Felipe		MX	Nuevo León	25.814	-100.636	1
+Valsonne		FR	Auvergne-Rhône-Alpes	45.946	4.430	1
+Vaigaga		WS		-13.824	-171.795	1
+Valsanzibio		IT	Veneto	45.294	11.723	1
+Vauvenargues		FR	Provence-Alpes-Côte d'Azur	43.555	5.599	1
+Valdaora di Sotto		IT	Trentino-Alto Adige	46.768	12.018	1
+Vaufrège		FR	Provence-Alpes-Côte d'Azur	43.249	5.443	1
+Valea Stâlpului		RO	Prahova	45.212	26.015	1
+Varennes-lès-Narcy		FR	Bourgogne-Franche-Comté	47.232	3.063	1
+Varcheh		IR	Markazi	33.783	49.928	1
+Vaiden		US	Mississippi	33.332	-89.741	1
+Văcăreasca		RO	Buzău County	44.847	26.730	1
+Vass		US	North Carolina	35.256	-79.282	1
+Vallo Torinese		IT	Piedmont	45.224	7.496	1
+Valea Largă		RO	Prahova	44.964	26.198	1
+Vahlde		DE	Lower Saxony	53.185	9.632	1
+Valliant		US	Oklahoma	34.002	-95.094	1
+Valflaunès		FR	Occitanie	43.801	3.872	1
+Varī-ye Kalak		IR	Ilam Province	33.383	46.470	1
+Válor		ES	Andalusia	36.996	-3.083	1
+Vāḩed		IR	Māzandarān	36.539	51.177	1
+Vaudoy-en-Brie		FR	Île-de-France	48.689	3.080	1
+Vains		FR	Normandy	48.681	-1.413	1
+Valea Lupșii		RO	Alba County	46.381	23.228	1
+Valcourt		FR	Grand Est	48.617	4.907	1
+Văleni		RO	Vrancea	46.071	27.158	1
+Vafindougou		CI	Woroba	8.771	-7.686	1
+Vallarga		IT	Trentino-Alto Adige	46.843	11.727	1
+Vallon-sur-Gée		FR	Pays de la Loire	47.963	-0.068	1
+Valdealgorfa		ES	Aragon	40.991	-0.034	1
+Vapniarka		UA	Odesa	46.573	30.888	1
+Varès		FR	New Aquitaine	44.428	0.356	1
+Vakulivka		UA	Odesa	46.696	30.322	1
+Vălani de Pomezeu		RO	Bihor County	46.787	22.325	1
+Varzay		FR	New Aquitaine	45.706	-0.735	1
+Vallenay		FR	Centre-Val de Loire	46.784	2.371	1
+Vasylivka		UA	Poltava	49.638	34.901	1
+Vandling		US	Pennsylvania	41.633	-75.470	1
+Valdeverdeja		ES	Castille-La Mancha	39.796	-5.245	1
+Valliera		IT	Veneto	45.061	12.016	1
+Vaidei		RO	Hunedoara County	45.867	23.301	1
+Valea Bădenilor		RO	Arges	45.263	25.194	1
+Valmacca		IT	Piedmont	45.101	8.584	1
+Vasylivka		UA	Poltava	49.558	33.321	1
+Valence-en-Brie		FR	Île-de-France	48.443	2.890	1
+Vachi		RU	Dagestan	42.074	47.215	1
+Valproto		IT	Veneto	45.558	11.647	1
+Valtopina		IT	Umbria	43.057	12.753	1
+Vargeh Sarān		IR	Ardabil Province	38.175	47.991	1
+Vasylivka		UA	Mykolaiv	46.801	31.419	1
+Varisella		IT	Piedmont	45.208	7.484	1
+Varennes-en-Argonne		FR	Grand Est	49.227	5.035	1
+Valea Oilor		RO	Iași County	47.244	27.102	1
+Valencia de las Torres		ES	Extremadura	38.405	-6.004	1
+Valea Bujorului		RO	Giurgiu County	44.077	25.833	1
+Varmo		IT	Friuli Venezia Giulia	45.886	12.990	1
+Vatterode		DE	Saxony-Anhalt	51.599	11.432	1
+Vaux-lès-Saint-Claude		FR	Bourgogne-Franche-Comté	46.358	5.737	1
+Valea lui Darie		RO	Vaslui County	46.449	27.943	1
+Vauvillers		FR	Bourgogne-Franche-Comté	47.922	6.098	1
+Valea de Brazi		RO	Hunedoara County	45.318	23.082	1
+Valverde de la Vera		ES	Extremadura	40.123	-5.495	1
+Valea Mică		RO	Bacău County	46.391	26.945	1
+Văleni		RO	Arges	45.263	24.537	1
+Valle Verde		MX	Hidalgo	20.401	-98.196	1
+Vavenby		CA	British Columbia	51.583	-119.717	1
+Varennes-sur-Fouzon		FR	Centre-Val de Loire	47.213	1.606	1
+Vauciennes		FR	Hauts-de-France	49.236	3.030	1
+Vazerac		FR	Occitanie	44.191	1.285	1
+Varacieux		FR	Auvergne-Rhône-Alpes	45.233	5.336	1
+Vasile Alecsandri		RO	Tulcea County	44.796	28.507	1
+Vallouise		FR	Provence-Alpes-Côte d'Azur	44.846	6.489	1
+Valskog		SE	Västmanland	59.442	15.944	1
+Vaux-sous-Aubigny		FR	Grand Est	47.655	5.287	1
+Valea Sălciilor		RO	Buzău County	45.198	26.611	1
+Valladolises		ES	Murcia	37.777	-1.123	1
+Valle Santo Domingo		MX	Baja California Sur	25.490	-111.920	1
+Valea Seacă		RO	Covasna County	46.084	26.120	1
+Vailly		FR	Auvergne-Rhône-Alpes	46.302	6.539	1
+Valea lui Enache		RO	Arges	45.083	24.645	1
+Valīsdeh		IR	Māzandarān	36.461	52.272	1
+Varyushyne		UA	Mykolaiv	47.352	31.620	1
+Valea Nicovani		RO	Prahova	44.962	26.190	1
+Vaquería		MX	Veracruz	19.317	-96.955	1
+Väätsa		EE	Järvamaa	58.886	25.446	1
+Valines		FR	Hauts-de-France	50.076	1.623	1
+Valea Anilor		RO	Mehedinți County	44.365	22.923	1
+Varas		IR	Qazvin Province	36.302	50.277	1
+Vars		FR	Provence-Alpes-Côte d'Azur	44.598	6.692	1
+Vahibasso		CI	Woroba	7.948	-7.763	1
+Valea Mare-Bratia		RO	Arges	45.073	24.951	1
+Valsamáta		GR	Ionian Islands	38.176	20.584	1
+Vales do Rio		PT	Castelo Branco	40.202	-7.545	1
+Vallangoujard		FR	Île-de-France	49.137	2.114	1
+Valoria la Buena		ES	Castille and León	41.800	-4.531	1
+Valea Stânii		RO	Călărași County	44.251	26.616	1
+Vasiloúdi		GR	Central Macedonia	40.632	23.190	1
+Valle de Eureka		MX	Durango	25.818	-103.397	1
+Vacheresse		FR	Auvergne-Rhône-Alpes	46.325	6.673	1
+Valea Caselor		RO	Dâmbovița County	44.801	25.247	1
+Vaux		FR	New Aquitaine	46.298	0.221	1
+Vârț		RO	Gorj County	44.950	23.133	1
+Văleni		RO	Olt	44.296	24.306	1
+Valle Verde		MX	Nayarit	21.120	-104.621	1
+Valvori		IT	Lazio	41.564	13.889	1
+Vaidougou		CI	Woroba	8.222	-7.916	1
+Valea Plopului		RO	Prahova	45.296	26.168	1
+Van Horne		US	Iowa	42.009	-92.091	1
+Valkla		EE	Harjumaa	59.473	25.323	1
+Valsequíllo		MX	Veracruz	20.176	-97.231	1
+Vâlcelele		RO	Prahova	44.939	26.381	1
+Varnhem		SE	Västra Götaland	58.383	13.650	1
+Valtrighe		IT	Lombardy	45.696	9.537	1
+Văcărești		RO	Teleorman County	44.134	25.021	1
+Val de San Lorenzo		ES	Castille and León	42.418	-6.124	1
+Valier		US	Illinois	38.015	-89.043	1
+Väjern		SE	Västra Götaland	58.383	11.267	1
+Vacy		AU	New South Wales	-32.532	151.569	1
+Vaughn		US	Montana	47.561	-111.546	1
+Văcarea		RO	Arges	45.113	25.049	1
+Valea		RO	Mureș County	46.563	24.797	1
+Varviz		RO	Bihor County	47.225	22.439	1
+Vallberga		SE	Halland	56.467	13.017	1
+Valdurenque		FR	Occitanie	43.569	2.308	1
+Valea Brazilor		RO	Arges	45.053	24.682	1
+Vădeni		RO	Galați County	46.067	28.086	1
+Vall-Llobrega		ES	Catalonia	41.881	3.126	1
+Vallesaccarda		IT	Campania	41.063	15.252	1
+Vardakar		AM	Shirak	40.664	43.919	1
+Valea Pechii		RO	Arges	45.191	25.013	1
+Vallargärdet		SE	Värmland	59.477	13.585	1
+Vallargärdet	Vallargaerdet	SE	Värmland	59.477	13.585	1
+Varennes-sous-Dun		FR	Bourgogne-Franche-Comté	46.290	4.333	1
+Vad		RO	Neamț County	47.026	26.552	1
+Väring		SE	Västra Götaland	58.505	13.969	1
+Väring	Vaering	SE	Västra Götaland	58.505	13.969	1
+Vadu		RO	Constanța County	44.451	28.736	1
+Văleni		RO	Bacău County	46.466	27.078	1
+Valle de los Pinos		MX	Querétaro	20.518	-100.462	1
+Vaïssac		FR	Occitanie	44.033	1.569	1
+Valea Borului		RO	Prahova	45.306	26.038	1
+Valea Timișului		RO	Caraș-Severin County	45.349	22.266	1
+Vasilópoulo		GR	West Greece	38.592	21.089	1
+Vayaso		CI	Woroba	8.064	-7.906	1
+Vallières-les-Grandes		FR	Centre-Val de Loire	47.424	1.147	1
+Vagouiné		CI	Montagnes	7.137	-7.737	1
+Valea Cetățuia		RO	Arges	45.217	25.205	1
+Valdaracete		ES	Madrid	40.208	-3.191	1
+Vârvor		RO	Dolj	44.225	23.624	1
+Vara de Rey		ES	Castille-La Mancha	39.426	-2.294	1
+Valea Fântânilor		RO	Dolj	44.502	23.484	1
+Vaux-sur-Vienne		FR	New Aquitaine	46.913	0.567	1
+Valle de Guadalupe		MX	Michoacán	19.910	-102.138	1
+Varlaam		RO	Giurgiu County	44.245	26.091	1
+Vallecillo		MX	Nuevo León	26.661	-99.987	1
+Vara Alta		MX	Veracruz	20.996	-97.675	1
+Vader		US	Washington	46.403	-122.960	1
+Vakıf		TR	Denizli	37.623	28.983	1
+Valle Bernardo		IT	Lazio	41.389	13.440	1
+Valley View		US	Ohio	39.966	-83.072	1
+Valeriano		IT	Friuli Venezia Giulia	46.167	12.922	1
+Vaux-Chavanne		BE	Wallonia	50.305	5.692	1
+Valea de Jos		RO	Bihor County	46.572	22.486	1
+Vadencourt		FR	Hauts-de-France	49.929	3.579	1
+Värsås		SE	Västra Götaland	58.350	14.050	1
+Värsås	Vaersas	SE	Västra Götaland	58.350	14.050	1
+Vatsouniá		GR	Thessaly	39.410	21.586	1
+Vadna		HU	Borsod-Abaúj-Zemplén	48.267	20.567	1
+Valle Alto		MX	Veracruz	19.127	-96.220	1
+Vaquería		PE	La Libertad	-7.756	-77.971	1
+Vaïniá		GR	Crete	35.025	25.772	1
+Vadu Negrilesei		RO	Suceava	47.385	25.841	1
+Vado del Cora (Estación Pani)		MX	Nayarit	21.737	-105.006	1
+Vășcăuți		RO	Suceava	47.968	26.023	1
+Vafiochóri		GR	Central Macedonia	41.010	22.663	1
+Valea Ugra		RO	Harghita County	46.525	25.977	1
+Varaize		FR	New Aquitaine	45.923	-0.423	1
+Vaisala		WS	Vaisigano	-13.514	-172.675	1
+Văcărești		RO	Harghita County	46.466	25.798	1
+Vaida		RO	Bihor County	47.253	21.995	1
+Valea Plopilor		RO	Giurgiu County	44.240	25.820	1
+Vautorte		FR	Pays de la Loire	48.301	-0.833	1
+Vallalta		IT	Emilia-Romagna	44.943	11.007	1
+Valle Verde		MX	Querétaro	21.514	-99.172	1
+Vallans		FR	New Aquitaine	46.216	-0.551	1
+Valle Bonito		MX	Baja California	32.426	-116.883	1
+Valle Galeana (El Tamarindo)		MX	Guerrero	18.130	-100.239	1
+Varvarovka		UA	Crimea	45.323	34.898	1
+Vasylivka		UA	Kirovohrad	48.843	33.283	1
+Vad		RO	Brașov County	45.793	25.151	1
+Valdesalor		ES	Extremadura	39.378	-6.348	1
+Valea Cătinei		RO	Buzău County	45.292	26.236	1
+Varımlı		TR	Şırnak	37.190	41.834	1
+Valchid		RO	Sibiu County	46.170	24.583	1
+Valea Stejarului		RO	Maramureş	47.874	23.990	1
+Varano		IT	The Marches	43.570	13.546	1
+Vaquería		PE	Tumbes	-3.706	-80.452	1
+Varnița		RO	Vrancea	45.971	26.964	1
+Valenzuela		PY	Cordillera Department	-25.594	-56.871	1
+Vatici		MD	Orhei	47.340	28.624	1
+Vaunaveys-la-Rochette		FR	Auvergne-Rhône-Alpes	44.767	5.033	1
+Valea Crișului		RO	Bihor County	46.951	22.644	1
+Valverde del Majano		ES	Castille and León	40.957	-4.235	1
+Valencia		US	Pennsylvania	40.675	-79.990	1
+Vagli		IT	The Marches	43.260	13.635	1
+Vallone		IT	The Marches	43.680	13.188	1
+Văleni		RO	Sălaj County	47.229	23.447	1
+Valea Cotești		RO	Vrancea	45.634	27.076	1
+Vaovai		WS		-14.036	-171.680	1
+Varigotti		IT	Liguria	44.182	8.395	1
+Valea Deșului		RO	Gorj County	44.855	23.570	1
+Vărsătura		RO	Vrancea	45.789	27.044	1
+Vanovice		CZ	South Moravian	49.567	16.666	1
+Vatoússa		GR	North Aegean	39.226	26.051	1
+Valea Mare		RO	Dâmbovița County	45.059	25.609	1
+Vânători		RO	Botoșani County	47.752	26.870	1
+Väderstad		SE	Östergötland	58.317	14.917	1
+Väderstad	Vaederstad	SE	Östergötland	58.317	14.917	1
+Vana-Vigala		EE	Raplamaa	58.770	24.274	1
+Varnamtown		US	North Carolina	33.936	-78.249	1
+Vanganel		SI	Urban Municipality of Koper	45.517	13.776	1
+Valdeaveruelo		ES	Castille-La Mancha	40.635	-3.314	1
+Valeapai		RO	Caraș-Severin County	45.492	21.724	1
+Valvatna		NO	Vestland	59.767	5.417	1
+Vámos		GR	Crete	35.407	24.201	1
+Valea Lungului		RO	Dolj	44.351	23.667	1
+Valeč		CZ	Vysocina	49.144	16.036	1
+Valderrey		ES	Castille and León	42.394	-6.022	1
+Valfloriana		IT	Trentino-Alto Adige	46.250	11.343	1
+Vallescuropasso-Località Stefano		IT	Lombardy	45.052	9.245	1
+Vanderbilt		US	Michigan	45.143	-84.660	1
+Vattjom		SE	Västernorrland	62.367	17.000	1
+Vágfüzes		SK	Nitra Region	47.851	18.052	1
+Vágfüzes	Vagfuezes	SK	Nitra Region	47.851	18.052	1
+Vahldorf		DE	Saxony-Anhalt	52.257	11.499	1
+Valyevachy		BY	Minsk	53.753	28.155	1
+Valle Cerrina		IT	Piedmont	45.115	8.212	1
+Vandeins		FR	Auvergne-Rhône-Alpes	46.217	5.079	1
+Vallada Agordina		IT	Veneto	46.364	11.934	1
+Vălenii Lăpușului		RO	Maramureş	47.406	23.786	1
+Valle		IT	Lombardy	46.069	10.430	1
+Valle		IT	Veneto	45.586	11.412	1
+Vagui		MX	Guanajuato	21.162	-100.341	1
+Valparaiso		US	Nebraska	41.081	-96.832	1
+Västra Karup		SE	Skåne	56.417	12.750	1
+Västra Karup	Vaestra Karup	SE	Skåne	56.417	12.750	1
+Var		RO	Sălaj County	47.235	23.300	1
+Vasylivka		UA	Odesa	47.565	30.617	1
+Valaurie		FR	Auvergne-Rhône-Alpes	44.424	4.811	1
+Valkeveen		NL	North Holland	52.301	5.197	1
+Valley Head		US	Alabama	34.569	-85.615	1
+Vannes-sur-Cosson		FR	Centre-Val de Loire	47.713	2.212	1
+Vaudes		FR	Grand Est	48.178	4.189	1
+Varlı		TR	Kars Province	40.327	43.407	1
+Valdelosa		ES	Castille and León	41.172	-5.784	1
+Valea Mare de Criș		RO	Bihor County	46.993	22.574	1
+Valzemola		IT	Liguria	44.364	8.174	1
+Valea Vințului		RO	Alba County	46.018	23.456	1
+Valea Sării		RO	Vrancea	45.877	26.799	1
+Vallehermoso		MX	Quintana Roo	19.185	-88.524	1
+Vânători		RO	Cluj County	46.954	22.864	1
+Vadu Stanchii		RO	Dâmbovița County	44.528	25.486	1
+Vammen		DK	Central Jutland	56.531	9.573	1
+Vandoies di Sopra		IT	Trentino-Alto Adige	46.815	11.745	1
+Vaughn		US	Washington	47.344	-122.763	1
+Vaumas		FR	Auvergne-Rhône-Alpes	46.446	3.630	1
+Valea Lupului		RO	Buzău County	45.351	26.345	1
+Vasì		IT	Calabria	38.337	16.448	1
+Vahlbruch		DE	Lower Saxony	51.921	9.341	1
+Valpuiseaux		FR	Île-de-France	48.393	2.304	1
+Variney Chez Roncoz		IT	Aosta Valley	45.769	7.311	1
+Valburga		SI	Municipality of Medvode	46.167	14.433	1
+Valuéjols		FR	Auvergne-Rhône-Alpes	45.053	2.934	1
+Varvára		GR	Central Macedonia	40.570	23.659	1
+Vâlcele		RO	Bacău County	46.307	27.130	1
+Vallegianno		IT	Calabria	39.199	16.305	1
+Valmeinier		FR	Auvergne-Rhône-Alpes	45.186	6.481	1
+Vaše		SI	Municipality of Medvode	46.134	14.395	1
+Vărășeni		RO	Bihor County	46.768	22.213	1
+Vasylivka		UA	Odesa	46.172	29.388	1
+Västerfärnebo		SE	Västmanland	59.946	16.278	1
+Västerfärnebo	Vaesterfaernebo	SE	Västmanland	59.946	16.278	1
+Valea Pojarului		RO	Gorj County	44.932	23.727	1
+Valle Escondido		MX	Sinaloa	24.520	-107.256	1
+Vamvakiá		GR	Central Macedonia	41.084	23.346	1
+Vassar		US	Kansas	38.647	-95.622	1
+Vannes-le-Châtel		FR	Grand Est	48.547	5.784	1
+Vartofta		SE	Västra Götaland	58.100	13.633	1
+Vaudreching		FR	Grand Est	49.284	6.525	1
+Vailhourles		FR	Occitanie	44.305	1.907	1
+Valley Acres		US	California	35.206	-119.407	1
+Vardenis		AM	Aragatsotn	40.567	44.406	1
+Vahl-Ebersing		FR	Grand Est	49.050	6.753	1
+Valea Popii		RO	Arges	44.867	25.087	1
+Valeille		FR	Auvergne-Rhône-Alpes	45.708	4.303	1
+Vals		AT	Tyrol	47.045	11.533	1
+Valhuon		FR	Hauts-de-France	50.434	2.378	1
+Varese Ligure		IT	Liguria	44.377	9.594	1
+Vaux-et-Chantegrue		FR	Bourgogne-Franche-Comté	46.808	6.245	1
+Vassmolösa		SE	Kalmar	56.600	16.167	1
+Vassmolösa	Vassmoloesa	SE	Kalmar	56.600	16.167	1
+Valay		FR	Bourgogne-Franche-Comté	47.338	5.638	1
+Valfleury		FR	Auvergne-Rhône-Alpes	45.523	4.492	1
+Vaghatin		AM	Syunik	39.505	46.120	1
+Valea Satului		RO	Iași County	46.953	27.548	1
+Valea Viei		RO	Gorj County	44.741	23.334	1
+Vallo		IT	Piedmont	45.267	7.879	1
+Van Etten		US	New York	42.199	-76.552	1
+Väse		SE	Värmland	59.382	13.851	1
+Väse	Vaese	SE	Värmland	59.382	13.851	1
+Valea Anei		RO	Prahova	45.307	26.196	1
+Valea Mică		RO	Alba County	46.079	23.278	1
+Valle Florido		MX	Durango	23.843	-104.495	1
+Vana-Võidu		EE	Viljandimaa	58.391	25.654	1
+Varagavan		AM	Tavush	40.963	45.353	1
+Vaiaku Village		TV	Funafuti	-8.525	179.194	1
+Vakıfgeçitveren		TR	Bolu	40.727	31.690	1
+Văcarea		RO	Gorj County	44.967	23.301	1
+Vallemare		IT	Abruzzo	42.352	14.104	1
+Varmatān		IR	Māzandarān	36.495	52.565	1
+Valea Viei		RO	Buzău County	45.310	26.349	1
+Våge		NO	Vestland	60.043	5.523	1
+Valle de Morelos		MX	Morelos	18.734	-98.968	1
+Vastse-Kuuste		EE	Põlvamaa	58.168	26.929	1
+Valier		US	Montana	48.308	-112.250	1
+Varikó		GR	West Macedonia	40.540	21.503	1
+Valrovina		IT	Veneto	45.787	11.689	1
+Vattetot-sous-Beaumont		FR	Normandy	49.625	0.447	1
+Valle Nuevo		PE	Lambayeque	-6.581	-79.916	1
+Vardarac		HR	County of Osijek-Baranja	45.627	18.771	1
+Vāzeyak		IR	Māzandarān	36.585	52.366	1
+Val-des-Prés		FR	Provence-Alpes-Côte d'Azur	44.949	6.678	1
+Valjala		EE	Saare	58.406	22.801	1
+Valea Cufundoasă		RO	Maramureş	47.937	23.944	1
+Valea Pietrei		RO	Prahova	45.010	26.220	1
+Valea Râului		RO	Vâlcea County	44.939	24.317	1
+Valdelacasa de Tajo		ES	Extremadura	39.726	-5.283	0
+Valdieri		IT	Piedmont	44.278	7.398	0
+Valbuena de Duero		ES	Castille and León	41.643	-4.293	0
+Varsi		IT	Emilia-Romagna	44.663	9.849	0
+Vastogirardi		IT	Molise	41.775	14.258	0
+Vas		IT	Veneto	45.938	11.936	0
+Valea Salciei		RO	Buzău County	45.496	26.824	0
+Vallelonga		IT	Calabria	38.647	16.297	0
+Valero		ES	Castille and León	40.535	-5.943	0
+Valle de Matamoros		ES	Extremadura	38.379	-6.804	0
+Valdepiélago		ES	Castille and León	42.869	-5.398	0
+Valwig		DE	Rheinland-Pfalz	50.150	7.217	0
+Valdepiélagos		ES	Madrid	40.758	-3.462	0
+Valjunquera		ES	Aragon	40.953	0.026	0
+Värska		EE	Võrumaa	57.958	27.638	0
+Värska	Vaerska	EE	Võrumaa	57.958	27.638	0
+Vadocondes		ES	Castille and León	41.639	-3.574	0
+Vårdö		AX	Ålands skärgård	60.250	20.383	0
+Vårdö	Vardoe	AX	Ålands skärgård	60.250	20.383	0
+Vallemaio		IT	Lazio	41.366	13.808	0
+Valle Salimbene		IT	Lombardy	45.172	9.234	0
+Valdecarros		ES	Castille and León	40.770	-5.422	0
+Valpelline		IT	Aosta Valley	45.825	7.325	0
+Valdefuentes del Páramo		ES	Castille and León	42.324	-5.831	0
+Valgrana		IT	Piedmont	44.412	7.381	0
+Vassena		IT	Lombardy	45.930	9.284	0
+Valdina		IT	Sicily	38.194	15.370	0
+Vallerotonda		IT	Lazio	41.551	13.914	0
+Vadillo de la Guareña		ES	Castille and León	41.282	-5.353	0
+Valea Lungă-Cricov		RO	Dâmbovița County	45.065	25.588	0
+Vall de Ebo		ES	Valencia	38.806	-0.159	0
+Valverde de Alcalá		ES	Madrid	40.417	-3.296	0
+Valgoglio		IT	Lombardy	45.975	9.914	0
+Valdeltormo		ES	Aragon	40.987	0.083	0
+Valcabado		ES	Castille and León	41.549	-5.749	0
+Vacri		IT	Abruzzo	42.298	14.229	0
+Valseca		ES	Castille and León	40.999	-4.175	0
+Valverde de Burguillos		ES	Extremadura	38.327	-6.536	0
+Valdastillas		ES	Extremadura	40.133	-5.879	0
+Valdelacasa		ES	Castille and León	40.506	-5.764	0
+Vallepietra		IT	Lazio	41.926	13.231	0
+Valdefuentes de Sangusín		ES	Castille and León	40.466	-5.833	0
+Valverdón		ES	Castille and León	41.047	-5.770	0
+Valle		NO	Agder	59.213	7.536	0
+Valvestino		IT	Lombardy	45.761	10.595	0
+Valle dell'Angelo		IT	Campania	40.344	15.368	0
+Valdeolivas		ES	Castille-La Mancha	40.506	-2.445	0
+Valle del Rosario		MX	Chihuahua	27.319	-106.295	0
+Vall de Almonacid		ES	Valencia	39.900	-0.450	0
+Valle Castellana		IT	Abruzzo	42.736	13.497	0
+Vallanzengo		IT	Piedmont	45.603	8.150	0
+Valdemaluque		ES	Castille and León	41.674	-3.046	0
+Vanzone		IT	Piedmont	45.978	8.108	0
+Valdemorales		ES	Extremadura	39.206	-6.066	0
+Vallinfreda		IT	Lazio	42.085	12.996	0
+Valentino		IT	Piedmont	45.156	8.094	0
+Valdeavellano de Tera		ES	Castille and León	41.942	-2.576	0
+Valbona		ES	Aragon	40.229	-0.811	0
+Valdenebro de los Valles		ES	Castille and León	41.857	-4.970	0
+Vasia		IT	Liguria	43.933	7.954	0
+Valda		IT	Trentino-Alto Adige	46.207	11.265	0
+Valdesamario		ES	Castille and León	42.721	-5.951	0
+Valverde-Enrique		ES	Castille and León	42.305	-5.300	0
+Valdehúncar		ES	Extremadura	39.837	-5.523	0
+Valnegra		IT	Lombardy	45.949	9.689	0
+Valdecañas de Tajo		ES	Extremadura	39.759	-5.620	0
+Valdunquillo		ES	Castille and León	42.042	-5.313	0
+Vallerriquito		PA	Los Santos Province	7.622	-80.317	0
+Valdescorriel		ES	Castille and León	42.022	-5.510	0
+Valeggio		IT	Lombardy	45.151	8.861	0
+Vallanca		ES	Valencia	40.067	-1.333	0
+Valsalabroso		ES	Castille and León	41.110	-6.503	0
+Valdepeñas de la Sierra		ES	Castille-La Mancha	40.906	-3.384	0
+Val Rezzo		IT	Lombardy	46.073	9.112	0
+Valdorros		ES	Castille and León	42.172	-3.709	0
+Valsavarenche		IT	Aosta Valley	45.592	7.210	0
+Valdezate		ES	Castille and León	41.602	-3.930	0
+Valle Rico		PA	Los Santos Province	7.620	-80.351	0
+Valderrodrigo		ES	Castille and León	41.065	-6.509	0
+Valdemoro-Sierra		ES	Castille-La Mancha	40.100	-1.767	0
+Valloriate		IT	Piedmont	44.338	7.374	0
+Valpalmas		ES	Aragon	42.158	-0.855	0
+Vallesa de la Guareña		ES	Castille and León	41.135	-5.326	0
+Valtiendas		ES	Castille and León	41.479	-3.918	0
+Valgañón		ES	La Rioja	42.318	-3.067	0
+Vaglio Serra		IT	Piedmont	44.796	8.339	0
+Vaalermoor		DE	Schleswig-Holstein	53.985	9.339	0
+Valdelinares		ES	Aragon	40.391	-0.606	0
+Valdenebro		ES	Castille and León	41.572	-2.964	0
+Vallecillo		ES	Castille and León	42.356	-5.211	0
+Valle de Tabladillo		ES	Castille and León	41.363	-3.840	0
+Vadillo		ES	Castille and León	41.791	-3.008	0
+Valleve		IT	Lombardy	46.028	9.744	0
+Vacone		IT	Lazio	42.381	12.645	0
+Valverdejo		ES	Castille-La Mancha	39.617	-2.017	0
+Valdeande		ES	Castille and León	41.833	-3.528	0
+Valverde de Campos		ES	Castille and León	41.835	-5.037	0
+Vadillo de la Sierra		ES	Castille and León	40.606	-5.125	0
+Valtorres		ES	Aragon	41.299	-1.741	0
+Valtorta		IT	Lombardy	45.977	9.535	0
+Vallclara		ES	Catalonia	41.380	0.983	0
+Valle de Cerrato		ES	Castille and León	41.880	-4.362	0
+Valderrodilla		ES	Castille and León	41.563	-2.808	0
+Valdearcos de la Vega		ES	Castille and León	41.643	-4.048	0
+Varco Sabino		IT	Lazio	42.240	13.021	0
+Valdehijaderos		ES	Castille and León	40.419	-5.848	0
+Valdelageve		ES	Castille and León	40.369	-5.991	0
+Valdeavellano		ES	Castille-La Mancha	40.666	-2.970	0
+Valluércanes		ES	Castille and León	42.572	-3.121	0
+Vaiatu		EE	Lääne-Virumaa	59.356	25.995	0
+Valdunciel		ES	Castille and León	41.085	-5.672	0
+Valmadrid		ES	Aragon	41.444	-0.885	0
+Valverde de los Arroyos		ES	Castille-La Mancha	41.129	-3.233	0
+Valle San Nicolao		IT	Piedmont	45.607	8.141	0
+Valles de Palenzuela		ES	Castille and León	42.120	-4.077	0
+Valdemeca		ES	Castille-La Mancha	40.224	-1.744	0
+Valdemora		ES	Castille and León	42.195	-5.427	0
+Vallés		ES	Valencia	38.985	-0.557	0
+Valfermoso de Tajuña		ES	Castille-La Mancha	40.619	-2.954	0
+Valdefinjas		ES	Castille and León	41.452	-5.452	0
+Valdearenas		ES	Castille-La Mancha	40.809	-2.992	0
+Valdecasa		ES	Castille and León	40.659	-5.012	0
+Valfarta		ES	Aragon	41.557	-0.133	0
+Valdeolmillos		ES	Castille and León	42.041	-4.400	0
+Vallibona		ES	Valencia	40.603	0.046	0
+Val de San Martín		ES	Aragon	41.058	-1.449	0
+Valdemorillo de la Sierra		ES	Castille-La Mancha	40.033	-1.783	0
+Valdelcubo		ES	Castille-La Mancha	41.226	-2.676	0
+Vallejera de Riofrío		ES	Castille and León	40.409	-5.719	0
+Valleruela de Sepúlveda		ES	Castille and León	41.188	-3.773	0
+Valbuena de Pisuerga		ES	Castille and León	42.146	-4.240	0
+Valle e Castello		IT	The Marches	43.037	13.087	0
+Valleruela de Pedraza		ES	Castille and León	41.179	-3.807	0
+Valsalobre		ES	Castille-La Mancha	40.617	-2.093	0
+Valdeprados		ES	Castille and León	40.818	-4.257	0
+Valverde de Valdelacasa		ES	Castille and León	40.482	-5.781	0
+Valdegrudas		ES	Castille-La Mancha	40.711	-3.012	0
+Valderrábano		ES	Castille and León	42.607	-4.656	0
+Vallarta de Bureba		ES	Castille and León	42.589	-3.205	0
+Valdeconcha		ES	Castille-La Mancha	40.456	-2.877	0
+Valdehorna		ES	Aragon	41.073	-1.424	0
+Valgrisenche		IT	Aosta Valley	45.630	7.064	0
+Valdecuenca		ES	Aragon	40.298	-1.408	0
+Valdemierque		ES	Castille and León	40.822	-5.582	0
+Valderrebollo		ES	Castille-La Mancha	40.810	-2.729	0
+Vadena		IT	Trentino-Alto Adige	46.414	11.305	0
+Valhermoso de la Fuente		ES	Castille-La Mancha	39.567	-2.017	0
+Valhermoso		ES	Castille-La Mancha	40.786	-1.961	0
+Vallecupa		IT	Abruzzo	42.254	13.575	0
+Valprato Soana		IT	Piedmont	45.522	7.549	0
+Valmala		ES	Castille and León	42.306	-3.255	0
+Valdarachas		ES	Castille-La Mancha	40.517	-3.127	0
+Valdevacas de Montejo		ES	Castille and León	41.521	-3.636	0
+Valtajeros		ES	Castille and León	41.938	-2.223	0
+Valacloche		ES	Aragon	40.191	-1.091	0
+Valdesotos		ES	Castille-La Mancha	40.955	-3.325	0
+Valdeprado		ES	Castille and León	41.938	-2.109	0
+Valtablado del Río		ES	Castille-La Mancha	40.714	-2.402	0
+Valdelagua del Cerro		ES	Castille and León	41.888	-2.115	0
+Valmala		IT	Piedmont	44.544	7.346	0
+Valdemadera		ES	La Rioja	41.984	-2.074	0
+Vacas Galindo		EC	Imbabura	0.304	-78.567	0
+Vaiņode		LV	South Kurzeme Municipality	56.418	21.854	0
+Vakulove		UA	Dnipropetrovsk	47.898	33.933	0
+Valbonë		AL	Kukës County	42.451	19.892	0
+Valdelarco		ES	Andalusia	37.949	-6.682	0
+Valdemanco del Esteras		ES	Castille-La Mancha	38.939	-4.829	0
+Valderrubio		ES	Andalusia	37.234	-3.820	0
+Valderøy		NO	Møre og Romsdal	62.501	6.135	0
+Valdez		EC	Esmeraldas	0.984	-78.894	0
+Valdivia		CO	Antioquia	7.164	-75.439	0
+Valencia		PH	Central Visayas	9.281	123.246	0
+Valença		PT	Viana do Castelo	42.031	-8.646	0
+Valeyres-sous-Montagny		CH	Vaud	46.799	6.611	0
+Vall de Gallinera		ES	Valencia	38.823	-0.242	0
+Valladolid		EC	Zamora Chinchipe	-4.551	-79.132	0
+Valladolid		PH	Western Visayas	10.462	122.825	0
+Vallbona de les Monges		ES	Catalonia	41.526	1.089	0
+Vallcebre		ES	Catalonia	42.203	1.818	0
+Valle Grande		AR	Jujuy	-23.476	-64.948	0
+Valle Hermoso		EC	Santo Domingo de los Tsáchilas	-0.087	-79.279	0
+Valle de Abdalagís		ES	Andalusia	36.932	-4.683	0
+Valle de La Virgen		EC	Guayas	-1.740	-80.196	0
+Valle de Las Minas		PA	Chiriquí Province	8.664	-82.222	0
+Vallenar		CL	Atacama	-28.516	-70.256	0
+Vallfogona de Riucorb		ES	Catalonia	41.563	1.237	0
+Vallromanes		ES	Catalonia	41.533	2.300	0
+Vandeikya		NG	Benue State	6.785	9.068	0
+Vaqarr		AL	Tirana	41.299	19.744	0
+Vargashi		RU	Kurgan Oblast	55.376	65.811	0
+Varin		KH	Siem Reap	13.793	103.761	0
+Varkovychi		UA	Rivne Oblast	50.476	25.971	0
+Varvarin		RS	Central Serbia	43.724	21.362	0
+Varygino		RU	Pskov Oblast	56.763	28.535	0
+Vasylkivtsi		UA	Ternopil	49.092	26.077	0
+Vau i Dejës		AL	Shkodër County	42.010	19.625	0
+Vâlcăneşti		RO	Prahova	45.117	25.933	0
+Vân Canh		VN	Gia Lai	13.619	108.998	0
+Vân Đình		VN	Hanoi	20.735	105.772	0
+Vân Đình	Van GJinh	VN	Hanoi	20.735	105.772	0
+Vârteşcoiu		RO	Vrancea	45.733	27.083	0
+Vârvoru de Jos		RO	Dolj	44.244	23.608	0
+Vârşolţ		RO	Sălaj County	47.200	22.933	0
+Vågaholmen		NO	Nordland	66.714	13.287	0
+Văn Giang		VN	Hưng Yên Province	20.943	105.931	0
+Văn Quan		VN	Lạng Sơn Province	21.865	106.539	0
+Văn Điển		VN	Hanoi	20.946	105.845	0
+Văn Điển	Van GJien	VN	Hanoi	20.946	105.845	0
+Vạn Giã		VN	Khanh Hoa	12.692	109.221	0
+Vạn Hà		VN	Thanh Hóa Province	19.887	105.679	0

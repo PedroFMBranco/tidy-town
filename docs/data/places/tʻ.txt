@@ -1,0 +1,30 @@
+Dhaka	Tʻakʻa	BD	Dhaka Division	23.710	90.407	10356
+Tokyo	Tʻokʻio	JP	Tokyo	35.690	139.692	9733
+Taipei	Tʻaypey	TW	Taiwan	25.053	121.526	7872
+Tehran	Tʻehran	IR	Tehran	35.694	51.422	7153
+Toronto	Tʻorontʻo	CA	Ontario	43.653	-79.384	2794
+Tabriz	Tʻawriz	IR	East Azerbaijan	38.080	46.292	1425
+Tbilisi	Tʻbilisi	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	Tʻiflis	GE	Tbilisi	41.691	44.834	1331
+Thanh Hóa	Tʻhanhoa	VN	Thanh Hóa Province	19.800	105.767	850
+Erzurum	Tʻeodosupolis	TR	Erzurum	39.909	41.277	768
+Tunis	Tʻunuz	TN	Tunis Governorate	36.819	10.166	693
+Antakya	Tʻeupolis	TR	Hatay	36.207	36.157	399
+Tallinn	Tʻallin	EE	Harjumaa	59.437	24.754	394
+Taganrog	Tʻakanrok	RU	Rostov	47.236	38.905	279
+Taganrog	Tʻaygan	RU	Rostov	47.236	38.905	279
+Tripoli	Tʻripʻoli	LB	North Lebanon	34.434	35.844	229
+Trieste	Tʻriestʻ	IT	Friuli Venezia Giulia	45.650	13.777	204
+Toruń	Tʻorun	PL	Kujawsko-Pomorskie	53.014	18.598	197
+Kızıltepe	Tʻil Armen	TR	Mardin	37.188	40.577	150
+Tokat	Tʻoxatʻ	TR	Tokat Province	40.314	36.554	130
+Tekirdağ	Tʻekʻfurtag	TR	Tekirdağ	40.978	27.511	122
+Tekirdağ	Tʻekʻirtag	TR	Tekirdağ	40.978	27.511	122
+Akhisar	Tʻiwatria	TR	Manisa	38.919	27.840	85
+Feodosiya	Tʻeodosia	UA	Crimea	45.032	35.382	69
+Tulcea	Tʻulcʻa	RO	Tulcea County	45.179	28.805	66
+Buynaksk	Tʻamir-Xan-Sura	RU	Dagestan	42.818	47.127	63
+Veliko Tŭrnovo	Tʻrnovay	BG	Veliko Tarnovo	43.081	25.629	59
+Pazardzhik	Tʻatʻar Bazarcəg	BG	Pazardzhik	42.199	24.333	55
+Tavşanlı	Tʻavsanlu	TR	Kütahya	39.542	29.499	52
+Tavşanlı	Tʻavsanləg	TR	Kütahya	39.542	29.499	52

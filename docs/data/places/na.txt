@@ -1,0 +1,3391 @@
+Delhi	na'i dilli	IN	Delhi	28.652	77.231	11035
+Nanjing		CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nam Kinh	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nam-kin-su	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Namkin	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nan'czin	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nan'zhin	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nan-ching	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nan-ching-shih	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nanchino	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nanchinum	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nandzing	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nandzjina	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nang-ging	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nanjing Shi	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nankijn	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nankin	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nankinas	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nanking	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nankingo	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nanquim	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nanquin	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nantsin'nk	CN	Jiangsu	32.062	118.778	9315
+Nanjing	Nanzging	CN	Jiangsu	32.062	118.778	9315
+Nanjing	namgyeong	CN	Jiangsu	32.062	118.778	9315
+Nanjing	nan jing	CN	Jiangsu	32.062	118.778	9315
+Nanjing	nan jing shi	CN	Jiangsu	32.062	118.778	9315
+Nanjing	nanajiga	CN	Jiangsu	32.062	118.778	9315
+Nanjing	nanajim	CN	Jiangsu	32.062	118.778	9315
+Nanjing	nanajinga	CN	Jiangsu	32.062	118.778	9315
+Nanjing	nancin	CN	Jiangsu	32.062	118.778	9315
+Nanjing	nanijiniግ	CN	Jiangsu	32.062	118.778	9315
+Nanjing	nanjina	CN	Jiangsu	32.062	118.778	9315
+Nanjing	nanjing si	CN	Jiangsu	32.062	118.778	9315
+Nanjing	nanjinga	CN	Jiangsu	32.062	118.778	9315
+Nanjing	nanjng	CN	Jiangsu	32.062	118.778	9315
+Nanjing	nanjyng	CN	Jiangsu	32.062	118.778	9315
+Nanjing	nanjyngh	CN	Jiangsu	32.062	118.778	9315
+Foshan	Namhoi	CN	Guangdong	23.027	113.131	9043
+Foshan	Nan-hai	CN	Guangdong	23.027	113.131	9043
+Foshan	Nanhai-hsien	CN	Guangdong	23.027	113.131	9043
+Foshan	Nanhoi	CN	Guangdong	23.027	113.131	9043
+Nanning		CN	Guangxi	22.817	108.317	5977
+Nanning	Nam Ninh	CN	Guangxi	22.817	108.317	5977
+Nanning	Nam-nen-su	CN	Guangxi	22.817	108.317	5977
+Nanning	Namzningz	CN	Guangxi	22.817	108.317	5977
+Nanning	Nan'nin	CN	Guangxi	22.817	108.317	5977
+Nanning	Nan-ning	CN	Guangxi	22.817	108.317	5977
+Nanning	Nan-ning-shih	CN	Guangxi	22.817	108.317	5977
+Nanning	Nang-ning	CN	Guangxi	22.817	108.317	5977
+Nanning	Nanin	CN	Guangxi	22.817	108.317	5977
+Nanning	Naning	CN	Guangxi	22.817	108.317	5977
+Nanning	Naningas	CN	Guangxi	22.817	108.317	5977
+Nanning	Naningo	CN	Guangxi	22.817	108.317	5977
+Nanning	Nannina	CN	Guangxi	22.817	108.317	5977
+Nanning	Nanning Shi	CN	Guangxi	22.817	108.317	5977
+Nanning	Nanninq	CN	Guangxi	22.817	108.317	5977
+Nanning	nan ning shi	CN	Guangxi	22.817	108.317	5977
+Nanning	nananinga	CN	Guangxi	22.817	108.317	5977
+Nanning	naniga	CN	Guangxi	22.817	108.317	5977
+Nanning	nanim	CN	Guangxi	22.817	108.317	5977
+Nanning	nanininiግ	CN	Guangxi	22.817	108.317	5977
+Nanning	nanning si	CN	Guangxi	22.817	108.317	5977
+Nanning	nannyng	CN	Guangxi	22.817	108.317	5977
+Nanning	nanyng	CN	Guangxi	22.817	108.317	5977
+Nanning	nanyngh	CN	Guangxi	22.817	108.317	5977
+Nairobi		KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Nai-lok-pi	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Nairoba	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Nairobia	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Nairobis	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Nairoby	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Nairompi	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Nairovi	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Najrobi	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Najrobi osh	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Najrobio	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Najrobo	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Nayiiroobii	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Nayrobi	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Nayroobi	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Nayropi	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	Nayrubi	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	na'irobi	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	nai luo bi	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	nailobi	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	nairopi	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	nayreabi	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	nayrwby	KE	Nairobi County	-1.283	36.817	4397
+Ningbo	nangbw	CN	Zhejiang	29.878	121.549	3731
+Nanhai		CN	Guangdong	23.022	113.143	3667
+Nanhai	Nan'khaj	CN	Guangdong	23.022	113.143	3667
+Nanhai	nan hai	CN	Guangdong	23.022	113.143	3667
+Navi Mumbai		IN	Maharashtra	19.037	73.016	2600
+Navi Mumbai	Navi Moembaai	IN	Maharashtra	19.037	73.016	2600
+Navi Mumbai	Navi Mumbaj	IN	Maharashtra	19.037	73.016	2600
+Navi Mumbai	na'oyi mumba'i	IN	Maharashtra	19.037	73.016	2600
+Navi Mumbai	nabi mumba'i	IN	Maharashtra	19.037	73.016	2600
+Navi Mumbai	nabimumbai	IN	Maharashtra	19.037	73.016	2600
+Navi Mumbai	nabimunbai	IN	Maharashtra	19.037	73.016	2600
+Navi Mumbai	narai mumba'i	IN	Maharashtra	19.037	73.016	2600
+Navi Mumbai	navamumba'i	IN	Maharashtra	19.037	73.016	2600
+Navi Mumbai	navi mumba'i	IN	Maharashtra	19.037	73.016	2600
+Navi Mumbai	navi mumbayi	IN	Maharashtra	19.037	73.016	2600
+Navi Mumbai	navi mumpai	IN	Maharashtra	19.037	73.016	2600
+Navi Mumbai	nawy mwmbay	IN	Maharashtra	19.037	73.016	2600
+Nagpur		IN	Maharashtra	21.146	79.085	2406
+Nagpur	Nagpore	IN	Maharashtra	21.146	79.085	2406
+Nagpur	Nagpura	IN	Maharashtra	21.146	79.085	2406
+Nagpur	Nagpuras	IN	Maharashtra	21.146	79.085	2406
+Nagpur	Nagpuro	IN	Maharashtra	21.146	79.085	2406
+Nagpur	Nankpour	IN	Maharashtra	21.146	79.085	2406
+Nagpur	na ge pu er	IN	Maharashtra	21.146	79.085	2406
+Nagpur	nagapur	IN	Maharashtra	21.146	79.085	2406
+Nagpur	nagapura	IN	Maharashtra	21.146	79.085	2406
+Nagpur	nagapuram	IN	Maharashtra	21.146	79.085	2406
+Nagpur	nageupuleu	IN	Maharashtra	21.146	79.085	2406
+Nagpur	naghbwr	IN	Maharashtra	21.146	79.085	2406
+Nagpur	nagpwr	IN	Maharashtra	21.146	79.085	2406
+Nagpur	nagupuru	IN	Maharashtra	21.146	79.085	2406
+Nagpur	nakpur	IN	Maharashtra	21.146	79.085	2406
+Nanchang		CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nam Xuong	CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nam-chhong-su	CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nan'chan	CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nan-cchang	CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nan-ch'ang-hsien	CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nan-ch'ang-shih	CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nancan	CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nancana	CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nancang	CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nancangas	CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nancano	CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nanchang-fu	CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nancianga	CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nancsang	CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nang-chiong	CN	Jiangxi	28.684	115.853	2358
+Nanchang	Nanzcangh	CN	Jiangxi	28.684	115.853	2358
+Nanchang	nan chang	CN	Jiangxi	28.684	115.853	2358
+Nanchang	nan chang shi	CN	Jiangxi	28.684	115.853	2358
+Nanchang	nanacanga	CN	Jiangxi	28.684	115.853	2358
+Nanchang	nanacham	CN	Jiangxi	28.684	115.853	2358
+Nanchang	nanachanna	CN	Jiangxi	28.684	115.853	2358
+Nanchang	nanchang si	CN	Jiangxi	28.684	115.853	2358
+Nanchang	nanicaniግ	CN	Jiangxi	28.684	115.853	2358
+Nanchang	nantshangh	CN	Jiangxi	28.684	115.853	2358
+Nagoya		JP	Aichi	35.181	136.906	2332
+Nagoya	Nagoia	JP	Aichi	35.181	136.906	2332
+Nagoya	Nagoja	JP	Aichi	35.181	136.906	2332
+Nagoya	Nagojo	JP	Aichi	35.181	136.906	2332
+Nagoya	Nagoya City	JP	Aichi	35.181	136.906	2332
+Nagoya	Nagoya-shi	JP	Aichi	35.181	136.906	2332
+Nagoya	Naqoya	JP	Aichi	35.181	136.906	2332
+Nagoya	na ngoa ya	JP	Aichi	35.181	136.906	2332
+Nagoya	naghwya	JP	Aichi	35.181	136.906	2332
+Nagoya	nagoya si	JP	Aichi	35.181	136.906	2332
+Nagoya	nagoyashi	JP	Aichi	35.181	136.906	2332
+Nagoya	nagwya  aychy	JP	Aichi	35.181	136.906	2332
+Nantong		CN	Jiangsu	32.030	120.875	2273
+Nantong	Nam Thong	CN	Jiangsu	32.030	120.875	2273
+Nantong	Nan'tun	CN	Jiangsu	32.030	120.875	2273
+Nantong	Nan-t'ung	CN	Jiangsu	32.030	120.875	2273
+Nantong	Nan-t'ung-hsien	CN	Jiangsu	32.030	120.875	2273
+Nantong	Nan-t'ung-shih	CN	Jiangsu	32.030	120.875	2273
+Nantong	Nan-tchung	CN	Jiangsu	32.030	120.875	2273
+Nantong	Nang-tung	CN	Jiangsu	32.030	120.875	2273
+Nantong	Nantun	CN	Jiangsu	32.030	120.875	2273
+Nantong	Nantung	CN	Jiangsu	32.030	120.875	2273
+Nantong	nan tong	CN	Jiangsu	32.030	120.875	2273
+Nantong	nan tong shi	CN	Jiangsu	32.030	120.875	2273
+Nantong	nantang	CN	Jiangsu	32.030	120.875	2273
+Nantong	nantung si	CN	Jiangsu	32.030	120.875	2273
+Nantong	nantwng	CN	Jiangsu	32.030	120.875	2273
+Nanchong		CN	Sichuan	30.795	106.085	1859
+Nanchong	Nam Sung	CN	Sichuan	30.795	106.085	1859
+Nanchong	Nan'chun	CN	Sichuan	30.795	106.085	1859
+Nanchong	Nan-cchung	CN	Sichuan	30.795	106.085	1859
+Nanchong	Nan-ch'ung	CN	Sichuan	30.795	106.085	1859
+Nanchong	Nan-ch'ung-hsien	CN	Sichuan	30.795	106.085	1859
+Nanchong	Nan-ch'ung-shih	CN	Sichuan	30.795	106.085	1859
+Nanchong	Nanchung	CN	Sichuan	30.795	106.085	1859
+Nanchong	Nang-chung	CN	Sichuan	30.795	106.085	1859
+Nanchong	nan chong	CN	Sichuan	30.795	106.085	1859
+Nanchong	nan chong shi	CN	Sichuan	30.795	106.085	1859
+Nanchong	nanchung si	CN	Sichuan	30.795	106.085	1859
+Nanchong	nanchwng	CN	Sichuan	30.795	106.085	1859
+Nanyang		CN	Henan	33.005	112.547	1812
+Nanyang	Nam Duong	CN	Henan	33.005	112.547	1812
+Nanyang	Nan'jan	CN	Henan	33.005	112.547	1812
+Nanyang	Nan-jang	CN	Henan	33.005	112.547	1812
+Nanyang	Nan-yang-shih	CN	Henan	33.005	112.547	1812
+Nanyang	Nang-iong	CN	Henan	33.005	112.547	1812
+Nanyang	Nanjang	CN	Henan	33.005	112.547	1812
+Nanyang	Nanyang i Henan	CN	Henan	33.005	112.547	1812
+Nanyang	nan yang	CN	Henan	33.005	112.547	1812
+Nanyang	nan yang shi	CN	Henan	33.005	112.547	1812
+Nanyang	nan-yang si	CN	Henan	33.005	112.547	1812
+Phnom Penh	Nam Van	KH	Phnom Penh	11.562	104.916	1574
+Phnom Penh	Nam-Vang	KH	Phnom Penh	11.562	104.916	1574
+Phnom Penh	namapenha	KH	Phnom Penh	11.562	104.916	1574
+Nashik		IN	Maharashtra	19.997	73.791	1486
+Nashik	Nasik	IN	Maharashtra	19.997	73.791	1486
+Nashik	Nasikas	IN	Maharashtra	19.997	73.791	1486
+Nashik	Nasiko	IN	Maharashtra	19.997	73.791	1486
+Nashik	Naszik	IN	Maharashtra	19.997	73.791	1486
+Nashik	na xi ke	IN	Maharashtra	19.997	73.791	1486
+Nashik	nacik	IN	Maharashtra	19.997	73.791	1486
+Nashik	nashiku	IN	Maharashtra	19.997	73.791	1486
+Nashik	nashk	IN	Maharashtra	19.997	73.791	1486
+Nashik	nasika	IN	Maharashtra	19.997	73.791	1486
+Nashik	nasikeu	IN	Maharashtra	19.997	73.791	1486
+Nashik	nask	IN	Maharashtra	19.997	73.791	1486
+Nashik	nasyk	IN	Maharashtra	19.997	73.791	1486
+Qujing	Nan-ning	CN	Yunnan	25.483	103.783	1408
+Najafgarh		IN	Delhi	28.609	76.980	1365
+Najafgarh	Nadzhafgarkh	IN	Delhi	28.609	76.980	1365
+Najafgarh	Najafgarli	IN	Delhi	28.609	76.980	1365
+Najafgarh	Najfargharh	IN	Delhi	28.609	76.980	1365
+Najafgarh	na jia fu ga er	IN	Delhi	28.609	76.980	1365
+Najafgarh	najafugaru	IN	Delhi	28.609	76.980	1365
+Najafgarh	najaphagara	IN	Delhi	28.609	76.980	1365
+Najafgarh	najaphagarha	IN	Delhi	28.609	76.980	1365
+Najafgarh	najapkar	IN	Delhi	28.609	76.980	1365
+Da Nang	Nang	VN	Da Nang City	16.068	108.221	1276
+Belgrade	Nandorfehervar	RS	Central Serbia	44.804	20.465	1274
+Neijiang	nayjyang	CN	Sichuan	29.584	105.062	1251
+Nowrangapur	Nabarangapur	IN	Odisha	19.231	82.548	1221
+Nowrangapur	Nabarangpur	IN	Odisha	19.231	82.548	1221
+Karbala	Nainawa	IQ	Karbala	32.616	44.025	1219
+Nouakchott	Naevakjut	MR		18.086	-15.979	1185
+Nouakchott	Nawakshot	MR		18.086	-15.979	1185
+Nouakchott	Nawakszut	MR		18.086	-15.979	1185
+Nouakchott	Nävakjut	MR		18.086	-15.979	1185
+Nouakchott	navakasuta	MR		18.086	-15.979	1185
+Xinxiang	Nangandao	CN	Henan	35.190	113.802	1047
+Xinxiang	nan gan dao	CN	Henan	35.190	113.802	1047
+Hanzhong	Nan'chzhen	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	Nan-cheng	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	Nan-cheng-hsien	CN	Shaanxi	33.075	107.022	1007
+Shivaji Nagar	Nagar	IN	Maharashtra	18.530	73.853	1000
+Nay Pyi Taw		MM	Nay Pyi Taw	19.745	96.130	925
+Nay Pyi Taw	Naipidau	MM	Nay Pyi Taw	19.745	96.130	925
+Nay Pyi Taw	Najp'ido	MM	Nay Pyi Taw	19.745	96.130	925
+Nay Pyi Taw	Naypyidaw	MM	Nay Pyi Taw	19.745	96.130	925
+Nay Pyi Taw	Naypyitaw	MM	Nay Pyi Taw	19.745	96.130	925
+Nay Pyi Taw	naepido	MM	Nay Pyi Taw	19.745	96.130	925
+Naples		IT	Campania	40.852	14.268	909
+Naples	Napels	IT	Campania	40.852	14.268	909
+Naples	Napoles	IT	Campania	40.852	14.268	909
+Naples	Napoli	IT	Campania	40.852	14.268	909
+Naples	Napolo	IT	Campania	40.852	14.268	909
+Naples	Napols	IT	Campania	40.852	14.268	909
+Naples	Napoly	IT	Campania	40.852	14.268	909
+Naples	Nappoli	IT	Campania	40.852	14.268	909
+Naples	Napul	IT	Campania	40.852	14.268	909
+Naples	Napule	IT	Campania	40.852	14.268	909
+Naples	Napuli	IT	Campania	40.852	14.268	909
+Naples	Napulj	IT	Campania	40.852	14.268	909
+Naples	na bu lei si	IT	Campania	40.852	14.268	909
+Naples	nabwly	IT	Campania	40.852	14.268	909
+Naples	napolli	IT	Campania	40.852	14.268	909
+Naples	napori	IT	Campania	40.852	14.268	909
+Naples	napwly	IT	Campania	40.852	14.268	909
+Natal		BR	Rio Grande do Norte	-5.795	-35.209	897
+Natal	Natalo	BR	Rio Grande do Norte	-5.795	-35.209	897
+Natal	natala	BR	Rio Grande do Norte	-5.795	-35.209	897
+Natal	nataru	BR	Rio Grande do Norte	-5.795	-35.209	897
+Natal	nataል	BR	Rio Grande do Norte	-5.795	-35.209	897
+Ahvaz	Naseri	IR	Khuzestan	31.319	48.684	841
+Ahvaz	Nasiri	IR	Khuzestan	31.319	48.684	841
+Vientiane	Nakhon Viangchan	LA	Vientiane Prefecture	17.967	102.600	841
+Naucalpan de Juárez		MX	México	19.479	-99.240	834
+Naucalpan de Juárez	Naoukalpan	MX	México	19.479	-99.240	834
+Naucalpan de Juárez	Nauhcalpan Juarez	MX	México	19.479	-99.240	834
+Naucalpan de Juárez	Naukal'pan	MX	México	19.479	-99.240	834
+Naucalpan de Juárez	Naukal'pan-de-Khuares	MX	México	19.479	-99.240	834
+Naucalpan de Juárez	Naukalpan	MX	México	19.479	-99.240	834
+Naucalpan de Juárez	Naukalpan de Khuarez	MX	México	19.479	-99.240	834
+Naucalpan de Juárez	nao ka er pan	MX	México	19.479	-99.240	834
+Naucalpan de Juárez	naukarupan	MX	México	19.479	-99.240	834
+Naucalpan de Juárez	nawkalban dy khwaryz	MX	México	19.479	-99.240	834
+Naucalpan de Juárez	nawkalpan d khwarz  astadw d mkhykw	MX	México	19.479	-99.240	834
+Narela		IN	Delhi	28.853	77.093	800
+Nampula		MZ	Nampula	-15.116	39.267	770
+Nampula	Nampoula	MZ	Nampula	-15.116	39.267	770
+Nampula	namapula	MZ	Nampula	-15.116	39.267	770
+Nampula	nambwla	MZ	Nampula	-15.116	39.267	770
+Nampula	nampulla	MZ	Nampula	-15.116	39.267	770
+Nampula	nampwla	MZ	Nampula	-15.116	39.267	770
+Nampula	nan pu la	MZ	Nampula	-15.116	39.267	770
+Nampula	nanpura	MZ	Nampula	-15.116	39.267	770
+Nampula	naምፑla	MZ	Nampula	-15.116	39.267	770
+Namangan		UZ	Namangan	40.998	71.673	713
+Namangan	Namanganas	UZ	Namangan	40.998	71.673	713
+Namangan	Namangano	UZ	Namangan	40.998	71.673	713
+Namangan	na ma ngkan	UZ	Namangan	40.998	71.673	713
+Namangan	na man gan	UZ	Namangan	40.998	71.673	713
+Namangan	namagana	UZ	Namangan	40.998	71.673	713
+Namangan	namang-gan	UZ	Namangan	40.998	71.673	713
+Namangan	namangana	UZ	Namangan	40.998	71.673	713
+Namangan	namanigani	UZ	Namangan	40.998	71.673	713
+Namangan	namngaں	UZ	Namangan	40.998	71.673	713
+Nashville		US	Tennessee	36.166	-86.784	689
+Nashville	Nachville	US	Tennessee	36.166	-86.784	689
+Nashville	Nasburgum	US	Tennessee	36.166	-86.784	689
+Nashville	Nashboro	US	Tennessee	36.166	-86.784	689
+Nashville	Nashborough	US	Tennessee	36.166	-86.784	689
+Nashville	Nashfile	US	Tennessee	36.166	-86.784	689
+Nashville	Nashville-Davidson	US	Tennessee	36.166	-86.784	689
+Nashville	Nashwil	US	Tennessee	36.166	-86.784	689
+Nashville	Nasvelis	US	Tennessee	36.166	-86.784	689
+Nashville	Nasvil	US	Tennessee	36.166	-86.784	689
+Nashville	Nasvila	US	Tennessee	36.166	-86.784	689
+Nashville	Nasvilo	US	Tennessee	36.166	-86.784	689
+Nashville	na shen wei er	US	Tennessee	36.166	-86.784	689
+Nashville	na shu wei er	US	Tennessee	36.166	-86.784	689
+Nashville	naesyubil	US	Tennessee	36.166	-86.784	689
+Nashville	naisavila	US	Tennessee	36.166	-86.784	689
+Nashville	nashfyl	US	Tennessee	36.166	-86.784	689
+Nashville	nashiviል	US	Tennessee	36.166	-86.784	689
+Nashville	nashwyl	US	Tennessee	36.166	-86.784	689
+Nashville	nasshubiru	US	Tennessee	36.166	-86.784	689
+Madīnat an Naşr	Nasr City	EG	Cairo	30.067	31.300	668
+Madīnat an Naşr	Nasser City	EG	Cairo	30.067	31.300	668
+Madīnat an Naşr	Naşr	EG	Cairo	30.067	31.300	668
+Las Vegas	Naʼazhǫǫsh Hátsoh	US	Nevada	36.175	-115.137	642
+Jamnagar	Navanagar	IN	Gujarat	22.473	70.067	601
+Jamnagar	Navangar	IN	Gujarat	22.473	70.067	601
+Jamnagar	Nawanagar	IN	Gujarat	22.473	70.067	601
+Nha Trang	Nacana	VN	Khanh Hoa	12.245	109.194	579
+Nha Trang	naha tranga	VN	Khanh Hoa	12.245	109.194	579
+Nha Trang	nateulang	VN	Khanh Hoa	12.245	109.194	579
+Nakuru		KE	Nakuru County	-0.307	36.072	571
+Nakuru	na ku lu	KE	Nakuru County	-0.307	36.072	571
+Nakuru	nakulu	KE	Nakuru County	-0.307	36.072	571
+Nakuru	nakwrw	KE	Nakuru County	-0.307	36.072	571
+Nakuru	nakwrw  knya	KE	Nakuru County	-0.307	36.072	571
+Nasiriyah		IQ	Dhi Qar	31.058	46.257	558
+Nasiriyah	Nasirija	IQ	Dhi Qar	31.058	46.257	558
+Nasiriyah	Nasirijja	IQ	Dhi Qar	31.058	46.257	558
+Nasiriyah	Nasiriyeh	IQ	Dhi Qar	31.058	46.257	558
+Nasiriyah	Nasrie	IQ	Dhi Qar	31.058	46.257	558
+Nasiriyah	Nasriye	IQ	Dhi Qar	31.058	46.257	558
+Nasiriyah	nashiriya	IQ	Dhi Qar	31.058	46.257	558
+Nanded		IN	Maharashtra	19.160	77.315	551
+Nanded	Nandair	IN	Maharashtra	19.160	77.315	551
+Nanded	Nander	IN	Maharashtra	19.160	77.315	551
+Nanded	nadera	IN	Maharashtra	19.160	77.315	551
+Nanded	nan dai de	IN	Maharashtra	19.160	77.315	551
+Nanded	nan ded	IN	Maharashtra	19.160	77.315	551
+Nanded	nan theth	IN	Maharashtra	19.160	77.315	551
+Nanded	nandd	IN	Maharashtra	19.160	77.315	551
+Nanded	nandeda	IN	Maharashtra	19.160	77.315	551
+Nanded	nandedeu	IN	Maharashtra	19.160	77.315	551
+Nanded	nandedo	IN	Maharashtra	19.160	77.315	551
+Nanded	nandera	IN	Maharashtra	19.160	77.315	551
+Nanded	nandyd	IN	Maharashtra	19.160	77.315	551
+Nanded	nantet	IN	Maharashtra	19.160	77.315	551
+Nanded	nantetu	IN	Maharashtra	19.160	77.315	551
+Novokuznetsk	Navakuzneck	RU	Kuzbass	53.758	87.136	540
+Nansana		UG	Central Region	0.364	32.529	533
+Naberezhnyye Chelny		RU	Tatarstan Republic	55.737	52.420	510
+Naberezhnyye Chelny	Naberejnije Celni	RU	Tatarstan Republic	55.737	52.420	510
+Naberezhnyye Chelny	Naberejnye Chelny	RU	Tatarstan Republic	55.737	52.420	510
+Naberezhnyye Chelny	Nabereschnyje Tschelny	RU	Tatarstan Republic	55.737	52.420	510
+Naberezhnyye Chelny	Naberezhnye Chelny	RU	Tatarstan Republic	55.737	52.420	510
+Naberezhnyye Chelny	Naberezjnye Tsjelny	RU	Tatarstan Republic	55.737	52.420	510
+Naberezhnyye Chelny	Nabereznije Celni	RU	Tatarstan Republic	55.737	52.420	510
+Naberezhnyye Chelny	Nabereznoje Tselno	RU	Tatarstan Republic	55.737	52.420	510
+Naberezhnyye Chelny	Nabereznye Celny	RU	Tatarstan Republic	55.737	52.420	510
+Naberezhnyye Chelny	Nabereznyje Celny	RU	Tatarstan Republic	55.737	52.420	510
+Naberezhnyye Chelny	Nabereznyje Tselny	RU	Tatarstan Republic	55.737	52.420	510
+Naberezhnyye Chelny	nabelejeuniyechelni	RU	Tatarstan Republic	55.737	52.420	510
+Naberezhnyye Chelny	nabelejuniyechelni	RU	Tatarstan Republic	55.737	52.420	510
+Najrān		SA	Najran Region	17.493	44.128	506
+Najrān	Nacran	SA	Najran Region	17.493	44.128	506
+Najrān	Nadzhran	SA	Najran Region	17.493	44.128	506
+Najrān	Najraan	SA	Najran Region	17.493	44.128	506
+Najrān	najarana	SA	Najran Region	17.493	44.128	506
+Najrān	najirani	SA	Najran Region	17.493	44.128	506
+Najrān	najuran	SA	Najran Region	17.493	44.128	506
+Najaf		IQ	Najaf	32.026	44.346	483
+Najaf	Nachaf	IQ	Najaf	32.026	44.346	483
+Najaf	Nadjaf	IQ	Najaf	32.026	44.346	483
+Najaf	Nadschaf	IQ	Najaf	32.026	44.346	483
+Najaf	Nadzaf	IQ	Najaf	32.026	44.346	483
+Najaf	Nadzafas	IQ	Najaf	32.026	44.346	483
+Najaf	Nadzhaf	IQ	Najaf	32.026	44.346	483
+Najaf	Nagafo	IQ	Najaf	32.026	44.346	483
+Najaf	Najaf - njf	IQ	Najaf	32.026	44.346	483
+Najaf	Natzaf	IQ	Najaf	32.026	44.346	483
+Najaf	Nayaf	IQ	Najaf	32.026	44.346	483
+Najaf	na jie fu	IQ	Najaf	32.026	44.346	483
+Najaf	najafa	IQ	Najaf	32.026	44.346	483
+Najaf	najafu	IQ	Najaf	32.026	44.346	483
+Najaf	najap	IQ	Najaf	32.026	44.346	483
+Najaf	najapeu	IQ	Najaf	32.026	44.346	483
+Najaf	najapi	IQ	Najaf	32.026	44.346	483
+Caxias do Sul	nan ka xi ya si	BR	Rio Grande do Sul	-29.168	-51.179	480
+Nanping		CN	Fujian	26.645	118.174	468
+Nanping	Nam Binh	CN	Fujian	26.645	118.174	468
+Nanping	Nam-phin-su	CN	Fujian	26.645	118.174	468
+Nanping	Nan'pin	CN	Fujian	26.645	118.174	468
+Nanping	Nan-p'ing-hsien	CN	Fujian	26.645	118.174	468
+Nanping	Nan-p'ing-hsien-ch'eng	CN	Fujian	26.645	118.174	468
+Nanping	Nan-p'ing-shih	CN	Fujian	26.645	118.174	468
+Nanping	Nan-pching	CN	Fujian	26.645	118.174	468
+Nanping	Nang-bing	CN	Fujian	26.645	118.174	468
+Nanping	nan ping	CN	Fujian	26.645	118.174	468
+Nanping	nan ping shi	CN	Fujian	26.645	118.174	468
+Nanping	nanping si	CN	Fujian	26.645	118.174	468
+Nanping	nanpng	CN	Fujian	26.645	118.174	468
+Nanping	nanpyng	CN	Fujian	26.645	118.174	468
+Nazrēt		ET	Oromiya	8.550	39.267	457
+Nazrēt	Nazareth	ET	Oromiya	8.550	39.267	457
+Nazrēt	Nazreth	ET	Oromiya	8.550	39.267	457
+Namp’o		KP	Nampo	38.737	125.408	455
+Namp’o	Nambo	KP	Nampo	38.737	125.408	455
+Namp’o	Nampkho	KP	Nampo	38.737	125.408	455
+Namp’o	Nampo	KP	Nampo	38.737	125.408	455
+Namp’o	nam pw	KP	Nampo	38.737	125.408	455
+Namp’o	namapo	KP	Nampo	38.737	125.408	455
+Namp’o	nambw	KP	Nampo	38.737	125.408	455
+Namp’o	nan pu	KP	Nampo	38.737	125.408	455
+Namp’o	naምፖ	KP	Nampo	38.737	125.408	455
+Nam Định		VN	Ninh Binh	20.434	106.177	448
+Nam Định	Nam GJinh	VN	Ninh Binh	20.434	106.177	448
+Nam Định	Namdin'	VN	Ninh Binh	20.434	106.177	448
+Nam Định	nam dyh	VN	Ninh Binh	20.434	106.177	448
+Nam Định	nam dynh	VN	Ninh Binh	20.434	106.177	448
+Nam Định	nam ڈinہ	VN	Ninh Binh	20.434	106.177	448
+Nam Định	nama dina	VN	Ninh Binh	20.434	106.177	448
+Nam Định	nama dinaha	VN	Ninh Binh	20.434	106.177	448
+Nam Định	nama dinha	VN	Ninh Binh	20.434	106.177	448
+Nam Định	namudin	VN	Ninh Binh	20.434	106.177	448
+Nam Định	naም dinihi	VN	Ninh Binh	20.434	106.177	448
+Nagasaki		JP	Nagasaki	32.750	129.883	409
+Nagasaki	Nagasacium	JP	Nagasaki	32.750	129.883	409
+Nagasaki	Nagasaki-shi	JP	Nagasaki	32.750	129.883	409
+Nagasaki	Nagasakis	JP	Nagasaki	32.750	129.883	409
+Nagasaki	Nagasakishi	JP	Nagasaki	32.750	129.883	409
+Nagasaki	Nagasako	JP	Nagasaki	32.750	129.883	409
+Nagasaki	Nagaszaki	JP	Nagasaki	32.750	129.883	409
+Nagasaki	Nangasaque	JP	Nagasaki	32.750	129.883	409
+Nagasaki	nagasaki si	JP	Nagasaki	32.750	129.883	409
+Nagasaki	nagazaky	JP	Nagasaki	32.750	129.883	409
+Nagasaki	naghasaky	JP	Nagasaki	32.750	129.883	409
+Nagasaki	najazaky	JP	Nagasaki	32.750	129.883	409
+Nagano		JP	Nagano	36.650	138.183	373
+Nagano	Nagano-shi	JP	Nagano	36.650	138.183	373
+Nagano	Naganoshi	JP	Nagano	36.650	138.183	373
+Natore		BD	Rajshahi Division	24.411	88.987	369
+Cascavel	Naer-ourouler	BR	Paraná	-24.956	-53.455	368
+Nara-shi		JP	Nara	34.685	135.805	367
+Nara-shi	nai liang	JP	Nara	34.685	135.805	367
+Nara-shi	nai liang shi	JP	Nara	34.685	135.805	367
+Nara-shi	nala si	JP	Nara	34.685	135.805	367
+Nara-shi	narashi	JP	Nara	34.685	135.805	367
+Nawabshah		PK	Sindh	26.239	68.404	363
+Nawabshah	Navabshakh	PK	Sindh	26.239	68.404	363
+New Orleans	Naujasis Orleanas	US	Louisiana	29.955	-90.075	363
+New Orleans	Nawlins	US	Louisiana	29.955	-90.075	363
+Nanqiao		CN	Shanghai	30.916	121.449	361
+Nanqiao	Nan-ch'iao	CN	Shanghai	30.916	121.449	361
+Nanqiao	Nan-ch'iao-chen	CN	Shanghai	30.916	121.449	361
+Nanqiao	Nanciao	CN	Shanghai	30.916	121.449	361
+Nanqiao	Nankiao	CN	Shanghai	30.916	121.449	361
+Nakano		JP	Tokyo	35.704	139.669	345
+Nakano	Nakanas	JP	Tokyo	35.704	139.669	345
+Nakano	Nakano City	JP	Tokyo	35.704	139.669	345
+Nakano	Nakano-khu	JP	Tokyo	35.704	139.669	345
+Nakano	na ka noa	JP	Tokyo	35.704	139.669	345
+Nakano	nakano gu	JP	Tokyo	35.704	139.669	345
+Nakano	nakanw	JP	Tokyo	35.704	139.669	345
+Nakano	nakanw  twkyw	JP	Tokyo	35.704	139.669	345
+Tepic	Nayarit	MX	Nayarit	21.507	-104.893	333
+Nantes		FR	Pays de la Loire	47.217	-1.553	325
+Nantes	Nanti	FR	Pays de la Loire	47.217	-1.553	325
+Nantes	Nanto	FR	Pays de la Loire	47.217	-1.553	325
+Nantes	Naoned	FR	Pays de la Loire	47.217	-1.553	325
+Nantes	nan te	FR	Pays de la Loire	47.217	-1.553	325
+Nantes	nanta	FR	Pays de la Loire	47.217	-1.553	325
+New Delhi	na'i dilli	IN	Delhi	28.621	77.215	318
+New Delhi	naya dilli	IN	Delhi	28.621	77.215	318
+Naha		JP	Okinawa	26.213	127.679	318
+Naha	Nafa	JP	Okinawa	26.213	127.679	318
+Naha	Naha-shi	JP	Okinawa	26.213	127.679	318
+Naha	Nahashi	JP	Okinawa	26.213	127.679	318
+Naha	Nakha	JP	Okinawa	26.213	127.679	318
+Naha	Nawa	JP	Okinawa	26.213	127.679	318
+Naha	na ba	JP	Okinawa	26.213	127.679	318
+Naha	na ba shi	JP	Okinawa	26.213	127.679	318
+Naha	naha si	JP	Okinawa	26.213	127.679	318
+South Dublin	nan dou bai lin jun	IE	Leinster	53.290	-6.342	301
+Grozny	Nasongi	RU	Chechnya	43.312	45.689	297
+Noida	Naveen	IN	Uttar Pradesh	28.580	77.330	294
+Cluj-Napoca	Napoca	RO	Cluj County	46.767	23.600	287
+Narsingdi		BD	Dhaka Division	23.923	90.718	281
+Narsingdi	Narsinghdi	BD	Dhaka Division	23.923	90.718	281
+Nagar Naluākot		BD	Dhaka Division	24.156	90.773	273
+Nagar Naluākot	Naluākot	BD	Dhaka Division	24.156	90.773	273
+Nagar Naluākot	nagara naluyakota	BD	Dhaka Division	24.156	90.773	273
+Southampton	nan an pu dui	GB	England	50.904	-1.404	270
+Nagaoka		JP	Niigata	37.450	138.850	267
+Nagaoka	Nagaoka-chhi	JP	Niigata	37.450	138.850	267
+Nagaoka	na nga xoa ka	JP	Niigata	37.450	138.850	267
+Nagaoka	nagaoka si	JP	Niigata	37.450	138.850	267
+Nagaoka	nagawka  nygata	JP	Niigata	37.450	138.850	267
+Nagaoka	nagaywka  nygata	JP	Niigata	37.450	138.850	267
+Nagaoka	naghawka	JP	Niigata	37.450	138.850	267
+Lal Bahadur Nagar	Nagar	IN	Telangana	17.348	78.558	262
+Nada		CN	Hainan	19.521	109.579	257
+Nada	Na-ta	CN	Hainan	19.521	109.579	257
+Nada	Na-ta-chen	CN	Hainan	19.521	109.579	257
+Nada	Na-ta-shih	CN	Hainan	19.521	109.579	257
+Nada	Nada Zhen	CN	Hainan	19.521	109.579	257
+Nada	na da	CN	Hainan	19.521	109.579	257
+Nada	na da zhen	CN	Hainan	19.521	109.579	257
+Mossamedes	Namibe	AO	Namibe	-15.196	12.152	255
+Mossamedes	na mi bei	AO	Namibe	-15.196	12.152	255
+Mossamedes	namibeu	AO	Namibe	-15.196	12.152	255
+Mossamedes	namybh  angwla	AO	Namibe	-15.196	12.152	255
+Naihāti		IN	West Bengal	22.894	88.415	253
+Naihāti	Naikhati	IN	West Bengal	22.894	88.415	253
+Navotas		PH	National Capital Region	14.667	120.950	249
+Navegantes		AO	Benguela	-12.590	13.391	240
+Nacala		MZ	Nampula	-14.563	40.685	240
+Nacala	Nacala-Porto	MZ	Nampula	-14.563	40.685	240
+Nalchik		RU	Kabardino-Balkariya Republic	43.498	43.619	239
+Nalchik	Nal'chik	RU	Kabardino-Balkariya Republic	43.498	43.619	239
+Nalchik	Nalcik	RU	Kabardino-Balkariya Republic	43.498	43.619	239
+Nalchik	Naljcik	RU	Kabardino-Balkariya Republic	43.498	43.619	239
+Nalchik	Nalshyk	RU	Kabardino-Balkariya Republic	43.498	43.619	239
+Nalchik	Naltschik	RU	Kabardino-Balkariya Republic	43.498	43.619	239
+Nalchik	Naltsik	RU	Kabardino-Balkariya Republic	43.498	43.619	239
+Nalchik	nalacika	RU	Kabardino-Balkariya Republic	43.498	43.619	239
+Nalchik	nalchk	RU	Kabardino-Balkariya Republic	43.498	43.619	239
+Nalchik	nalchyk	RU	Kabardino-Balkariya Republic	43.498	43.619	239
+Nalchik	naltshyk	RU	Kabardino-Balkariya Republic	43.498	43.619	239
+Nalchik	naruchiku	RU	Kabardino-Balkariya Republic	43.498	43.619	239
+Nalchik	naልciki	RU	Kabardino-Balkariya Republic	43.498	43.619	239
+Nāgarpur		BD	Dhaka Division	24.058	89.877	238
+Nāgarpur	Nagurpoor	BD	Dhaka Division	24.058	89.877	238
+Ngaoundéré	naga'undere	CM	Adamaoua	7.328	13.585	238
+Norfolk	narfwk  wrjynya	US	Virginia	36.847	-76.285	238
+Najafābād		IR	Isfahan	32.635	51.365	235
+Najafābād	Nadzhafabad	IR	Isfahan	32.635	51.365	235
+Neuquén	nayuku'ena	AR	Neuquen	-38.951	-68.059	231
+Netanya	Natanya	IL	Central District	32.333	34.859	228
+Netanya	Nathanya	IL	Central District	32.333	34.859	228
+Netanya	na ta neiy	IL	Central District	32.333	34.859	228
+Netanya	natan'ya	IL	Central District	32.333	34.859	228
+Netanya	natania	IL	Central District	32.333	34.859	228
+Netanya	nattaniya	IL	Central District	32.333	34.859	228
+Nassau		BS	New Providence	25.058	-77.343	228
+Nassau	Nasau	BS	New Providence	25.058	-77.343	228
+Nassau	Nasauo	BS	New Providence	25.058	-77.343	228
+Nassau	Naso	BS	New Providence	25.058	-77.343	228
+Nassau	Nassaou	BS	New Providence	25.058	-77.343	228
+Nassau	Nassau City	BS	New Providence	25.058	-77.343	228
+Nassau	Nassau pa Bahamas	BS	New Providence	25.058	-77.343	228
+Nassau	na sao	BS	New Providence	25.058	-77.343	228
+Nassau	nasa'u	BS	New Providence	25.058	-77.343	228
+Nassau	nasaw	BS	New Providence	25.058	-77.343	228
+Nassau	nasayw	BS	New Providence	25.058	-77.343	228
+Nassau	nasea	BS	New Providence	25.058	-77.343	228
+Nassau	nasso	BS	New Providence	25.058	-77.343	228
+Mymensingh	Nasirabad	BD	Mymensingh Division	24.756	90.406	225
+Nadiād		IN	Gujarat	22.694	72.862	225
+Nadiād	Nadiyad	IN	Gujarat	22.694	72.862	225
+Nadiād	Naidad	IN	Gujarat	22.694	72.862	225
+Nāgercoil		IN	Tamil Nadu	8.179	77.432	225
+Nāgercoil	Nagarkoil	IN	Tamil Nadu	8.179	77.432	225
+Nāgercoil	Nagarkovil	IN	Tamil Nadu	8.179	77.432	225
+Nāgercoil	Nagerkojl	IN	Tamil Nadu	8.179	77.432	225
+Nāgercoil	nakarkovil	IN	Tamil Nadu	8.179	77.432	225
+Minamirinkan	nan lin jian	JP	Kanagawa	35.495	139.443	224
+Narayanganj		BD	Dhaka Division	23.614	90.503	224
+Narayanganj	Narajangandzh	BD	Dhaka Division	23.614	90.503	224
+Narayanganj	Narajanganj	BD	Dhaka Division	23.614	90.503	224
+Velikiy Novgorod	Naugard	RU	Novgorod Oblast	58.521	31.271	223
+Velikiy Novgorod	Naugardas	RU	Novgorod Oblast	58.521	31.271	223
+Yamuna Nagar	Nagar	IN	Haryana	30.128	77.284	217
+Naz̧arābād		IR	Alborz Province	35.954	50.606	213
+Naz̧arābād	Nazarabad-e Bozorg	IR	Alborz Province	35.954	50.606	213
+Naz̧arābād	nazarabadi buzurg	IR	Alborz Province	35.954	50.606	213
+Târgu Mureş	Nai Muark	RO	Mureș County	46.542	24.557	213
+Nandyāl		IN	Andhra Pradesh	15.478	78.484	211
+Nandyāl	Nand'jal	IN	Andhra Pradesh	15.478	78.484	211
+Nandyāl	Nandial	IN	Andhra Pradesh	15.478	78.484	211
+Nandyāl	Nandyala	IN	Andhra Pradesh	15.478	78.484	211
+Arroyo Naranjo	Naranjo	CU	Havana	23.038	-82.377	210
+Nāngloi Jāt		IN	Delhi	28.680	77.068	206
+Nāngloi Jāt	Nangloi Dzhat	IN	Delhi	28.680	77.068	206
+Nanchuan		CN	Chongqing	29.152	107.103	205
+Nanchuan	Nanchuan Qu	CN	Chongqing	29.152	107.103	205
+Nanchuan	nan chuan qu	CN	Chongqing	29.152	107.103	205
+Gaoping	Nan-ch'ung	CN	Sichuan	30.776	106.103	204
+Gaoping	Nanchong	CN	Sichuan	30.776	106.103	204
+Nawābganj		BD	Rajshahi Division	24.590	88.274	201
+Nawābganj	Navabgandzh	BD	Rajshahi Division	24.590	88.274	201
+Nasimshahr		IR	Tehran	35.565	51.158	200
+Nasimshahr	Nasimshakhr	IR	Tehran	35.565	51.158	200
+Nasīm Shahr		IR	Tehran	35.565	51.163	200
+Nasīm Shahr	Nasimshakhr	IR	Tehran	35.565	51.163	200
+Nagareyama		JP	Chiba	35.856	139.903	200
+Nagareyama	Nagarejama	JP	Chiba	35.856	139.903	200
+Nagareyama	Nagareyama-chhi	JP	Chiba	35.856	139.903	200
+Nagareyama	na ngarea ya ma	JP	Chiba	35.856	139.903	200
+Nagareyama	nagaleyama si	JP	Chiba	35.856	139.903	200
+Nagareyama	nagaryama  chyba	JP	Chiba	35.856	139.903	200
+Nagareyama	nagaryyama  chyba	JP	Chiba	35.856	139.903	200
+Nagareyama	nagharh yama	JP	Chiba	35.856	139.903	200
+Jaraguá do Sul	nan ya la gua	BR	Santa Catarina	-26.486	-49.067	200
+Yuzhno-Sakhalinsk	nan sa ha lin si ke	RU	Sakhalin Oblast	46.954	142.736	199
+Naivasha		KE	Nakuru County	-0.714	36.433	198
+Naivasha	Naivasa	KE	Nakuru County	-0.714	36.433	198
+Naivasha	Najvasha	KE	Nakuru County	-0.714	36.433	198
+Naivasha	Najvaso	KE	Nakuru County	-0.714	36.433	198
+Naivasha	nai wa sha	KE	Nakuru County	-0.714	36.433	198
+Naivasha	naibasha	KE	Nakuru County	-0.714	36.433	198
+Naivasha	nayfasha	KE	Nakuru County	-0.714	36.433	198
+Naivasha	naywasha	KE	Nakuru County	-0.714	36.433	198
+Naivasha	naywasha  knya	KE	Nakuru County	-0.714	36.433	198
+Phra Pradaeng	Nakhon Khuan Khan	TH	Samut Prakan	13.659	100.534	196
+Phra Pradaeng	Nakhon Khuen Khan	TH	Samut Prakan	13.659	100.534	196
+Panvel	Navi Mumbai Panvel Raigarh	IN	Maharashtra	18.989	73.110	195
+Pār Naogaon	Naogaon	BD	Rajshahi Division	24.804	88.949	192
+Knoxville	nakswyl  tnsy	US	Tennessee	35.961	-83.921	191
+Numazu	namazw	JP	Shizuoka	35.100	138.867	189
+Oradea	Nagyvarad	RO	Bihor County	47.046	21.918	183
+Neyveli	naiveli	IN	Tamil Nadu	11.609	79.499	179
+Nijmegen	Naimechen	NL	Gelderland	51.843	5.853	177
+Nijmegen	Najmegen	NL	Gelderland	51.843	5.853	177
+Nijmegen	nai mei heng	NL	Gelderland	51.843	5.853	177
+Nijmegen	naimehen	NL	Gelderland	51.843	5.853	177
+Nijmegen	naymykhn	NL	Gelderland	51.843	5.853	177
+Nador		MA	Oriental	35.168	-2.934	177
+Nador	Nadora	MA	Oriental	35.168	-2.934	177
+Nador	Nadoras	MA	Oriental	35.168	-2.934	177
+Nador	na zu er	MA	Oriental	35.168	-2.934	177
+Nador	nad xr	MA	Oriental	35.168	-2.934	177
+Nador	nadoleu	MA	Oriental	35.168	-2.934	177
+Nador	nazwr	MA	Oriental	35.168	-2.934	177
+Narashino		JP	Chiba	35.682	140.042	176
+Naga		PH	Bicol Region	13.619	123.181	175
+Naga	Naga City	PH	Bicol Region	13.619	123.181	175
+Naga	Naga Lakanbalen	PH	Bicol Region	13.619	123.181	175
+Naga	Nagi	PH	Bicol Region	13.619	123.181	175
+Naga	naga  kamarynz jnwby	PH	Bicol Region	13.619	123.181	175
+Navsari		IN	Gujarat	20.942	72.925	171
+Navsari	Nausari	IN	Gujarat	20.942	72.925	171
+Navsari	Navasari	IN	Gujarat	20.942	72.925	171
+Nazran		RU	Ingushetiya Republic	43.226	44.773	164
+Nazran	Na'sar	RU	Ingushetiya Republic	43.226	44.773	164
+Nazran	Nana-Naa'sare	RU	Ingushetiya Republic	43.226	44.773	164
+Nazran	Nasran	RU	Ingushetiya Republic	43.226	44.773	164
+Nazran	Nazrane	RU	Ingushetiya Republic	43.226	44.773	164
+Nazran	Nazranj	RU	Ingushetiya Republic	43.226	44.773	164
+Nazran	Nazrano	RU	Ingushetiya Republic	43.226	44.773	164
+Nazran	najeulan	RU	Ingushetiya Republic	43.226	44.773	164
+Nazran	nazrani	RU	Ingushetiya Republic	43.226	44.773	164
+Rāj-Nāndgaon	Nāndgaon	IN	Chhattisgarh	21.097	81.029	163
+Nong Chok	Naung Chauk	TH	Bangkok	13.856	100.862	157
+Nanpiao		CN	Liaoning	41.098	120.748	157
+Nanpiao	nan piao	CN	Liaoning	41.098	120.748	157
+Hitachi-Naka	Naka	JP	Ibaraki	36.397	140.535	157
+Lampang	Nakawn	TH	Lampang	18.292	99.493	156
+Lampang	Nakawn Lampang	TH	Lampang	18.292	99.493	156
+Lampang	Nakhon Lampang	TH	Lampang	18.292	99.493	156
+Lampang	Nakon Lampang	TH	Lampang	18.292	99.493	156
+Lampang	Nakorn Lampang	TH	Lampang	18.292	99.493	156
+Nek’emtē	Nak'amet	ET	Oromiya	9.083	36.550	156
+Nek’emtē	Nakamti	ET	Oromiya	9.083	36.550	156
+Nek’emtē	Nakempti	ET	Oromiya	9.083	36.550	156
+Nek’emtē	Naqamet	ET	Oromiya	9.083	36.550	156
+Nek’emtē	Naqamti	ET	Oromiya	9.083	36.550	156
+Springfield	Nayasset	US	Massachusetts	42.101	-72.590	154
+Nalgonda		IN	Telangana	17.054	79.267	154
+Nalgonda	na er ge en da	IN	Telangana	17.054	79.267	154
+Nalgonda	nalaganada	IN	Telangana	17.054	79.267	154
+Nalgonda	nalagonda	IN	Telangana	17.054	79.267	154
+Nalgonda	nalgonda-nagaram	IN	Telangana	17.054	79.267	154
+Nalgonda	naljwnda	IN	Telangana	17.054	79.267	154
+Nalgonda	nalkonta	IN	Telangana	17.054	79.267	154
+Nong Khaem	Naung Khaem	TH	Bangkok	13.706	100.349	150
+Nîmes	nayym	FR	Occitanie	43.837	4.358	148
+Naperville		US	Illinois	41.786	-88.147	147
+Naperville	Naper Settlement	US	Illinois	41.786	-88.147	147
+Naperville	Napervillium	US	Illinois	41.786	-88.147	147
+Naperville	Napiersville	US	Illinois	41.786	-88.147	147
+Naperville	Napierville	US	Illinois	41.786	-88.147	147
+Naperville	nabrfyl	US	Illinois	41.786	-88.147	147
+Nakhodka		RU	Primorye	42.844	132.918	147
+Nakhodka	Nachodka	RU	Primorye	42.844	132.918	147
+Nakhodka	Nahhodka	RU	Primorye	42.844	132.918	147
+Nakhodka	Nahodka	RU	Primorye	42.844	132.918	147
+Nakhodka	Nahotk	RU	Primorye	42.844	132.918	147
+Nakhodka	Najodka	RU	Primorye	42.844	132.918	147
+Nakhodka	Nakhodkae	RU	Primorye	42.844	132.918	147
+Nakhodka	Nakhodko	RU	Primorye	42.844	132.918	147
+Nakhodka	Nakhotka	RU	Primorye	42.844	132.918	147
+Nakhodka	Naxodka	RU	Primorye	42.844	132.918	147
+Nakhodka	na huo de ka	RU	Primorye	42.844	132.918	147
+Nakhodka	nahoska	RU	Primorye	42.844	132.918	147
+Nakhodka	nahotoka	RU	Primorye	42.844	132.918	147
+Nakhodka	nakhwdka	RU	Primorye	42.844	132.918	147
+Nouadhibou	Nawazibu	MR	Dakhlet Nouadhibou	20.942	-17.038	146
+Pécs	Nadapipad	HU	Baranya	46.076	18.228	145
+Pécs	Nadarpad	HU	Baranya	46.076	18.228	145
+Pécs	Nagyarpad	HU	Baranya	46.076	18.228	145
+Navoiy		UZ	Navoiy Region	40.084	65.379	144
+Navoiy	Nabajy	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	Nauaj	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	Nava	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	Navai	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	Navojis	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	Navojo	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	Navoy	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	Nawayi	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	Nawoi	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	Nawoiy	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	Nazoy	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	na wo yi	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	nabho'i	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	naboi	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	navo'i	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	navoyi	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	navuai	UZ	Navoiy Region	40.084	65.379	144
+Navoiy	nawayy	UZ	Navoiy Region	40.084	65.379	144
+Syracuse	Na-ta-dunk	US	New York	43.048	-76.147	144
+Nanjin		CN	Chongqing	29.985	106.265	144
+Nanjin	Nanczin	CN	Chongqing	29.985	106.265	144
+Nanjin	Nanjin Jiedao	CN	Chongqing	29.985	106.265	144
+Nanjin	nan jin	CN	Chongqing	29.985	106.265	144
+Nanjin	nan jin jie dao	CN	Chongqing	29.985	106.265	144
+Norwich	narwch	GB	England	52.628	1.298	143
+Norilsk	Naryl'sk	RU	Krasnoyarsk Krai	69.353	88.203	141
+Nigel	Najdzhel	ZA	Gauteng	-26.431	28.477	141
+Naga		PH	Central Visayas	10.209	123.758	139
+Naga	Naga City	PH	Central Visayas	10.209	123.758	139
+Naga	naga  sybw	PH	Central Visayas	10.209	123.758	139
+Santa Cruz do Sul	nan sheng ke lu si	BR	Rio Grande do Sul	-29.718	-52.426	138
+Būsh	Naser	EG	Beni Suweif	29.148	31.127	136
+Būsh	Nasir Bush	EG	Beni Suweif	29.148	31.127	136
+Būsh	nasr-bwsh sabqa	EG	Beni Suweif	29.148	31.127	136
+Nevinnomyssk	nafynwmysk	RU	Stavropol Kray	44.633	41.944	134
+Sibiu	Nagy-Szeben	RO	Sibiu County	45.800	24.150	134
+Sibiu	Nagyszeben	RO	Sibiu County	45.800	24.150	134
+Kentron	nahyh kntrwn	AM	Yerevan	40.178	44.513	133
+Narita		JP	Chiba	35.783	140.317	133
+Narita	Narita-chhi	JP	Chiba	35.783	140.317	133
+Narita	na ri ta	JP	Chiba	35.783	140.317	133
+Narita	nalita si	JP	Chiba	35.783	140.317	133
+Narita	naryta	JP	Chiba	35.783	140.317	133
+Narita	naryta  chyba	JP	Chiba	35.783	140.317	133
+Kislovodsk	Nartsaneh	RU	Stavropol Kray	43.913	42.721	133
+Narowal		PK	Punjab	32.102	74.873	131
+Narowal	Naroval	PK	Punjab	32.102	74.873	131
+Nantou		CN	Guangdong	22.722	113.293	130
+Nantou	Nantou Zhen	CN	Guangdong	22.722	113.293	130
+Nantou	nan tou	CN	Guangdong	22.722	113.293	130
+Nantou	nan tou zhen	CN	Guangdong	22.722	113.293	130
+Nablus		PS	West Bank	32.221	35.254	130
+Nablus	Nablusas	PS	West Bank	32.221	35.254	130
+Nablus	Nablusz	PS	West Bank	32.221	35.254	130
+Nablus	Nabulus	PS	West Bank	32.221	35.254	130
+Nablus	Namplous	PS	West Bank	32.221	35.254	130
+Nablus	Naplouse	PS	West Bank	32.221	35.254	130
+Nablus	Naplusa	PS	West Bank	32.221	35.254	130
+Nablus	Napouse	PS	West Bank	32.221	35.254	130
+Nablus	na bu lu si	PS	West Bank	32.221	35.254	130
+Nablus	nabeulluseu	PS	West Bank	32.221	35.254	130
+Nablus	nabls	PS	West Bank	32.221	35.254	130
+Nablus	nablws	PS	West Bank	32.221	35.254	130
+Nablus	naburusu	PS	West Bank	32.221	35.254	130
+Nankana Sahib		PK	Punjab	31.450	73.707	130
+Nankana Sahib	Nan'kana Sachib	PK	Punjab	31.450	73.707	130
+Nankana Sahib	Nanakana Sahib	PK	Punjab	31.450	73.707	130
+Nankana Sahib	Nankana Municipality	PK	Punjab	31.450	73.707	130
+Nankana Sahib	Nankana Sachibas	PK	Punjab	31.450	73.707	130
+Nankana Sahib	Nankana Sahiba	PK	Punjab	31.450	73.707	130
+Nankana Sahib	Nankana-Sakhib	PK	Punjab	31.450	73.707	130
+Nankana Sahib	nalangka syabib	PK	Punjab	31.450	73.707	130
+Nankana Sahib	nan ka na sa xi bu	PK	Punjab	31.450	73.707	130
+Nankana Sahib	nan ka na sha xi bu	PK	Punjab	31.450	73.707	130
+Nankana Sahib	nan kha na sa hib	PK	Punjab	31.450	73.707	130
+Nankana Sahib	nanakana sahaba	PK	Punjab	31.450	73.707	130
+Nankana Sahib	nanakana sahiba	PK	Punjab	31.450	73.707	130
+Nankana Sahib	nanakana sahiba jilla	PK	Punjab	31.450	73.707	130
+Nankana Sahib	nankana cakip	PK	Punjab	31.450	73.707	130
+Nankana Sahib	nankana sahb	PK	Punjab	31.450	73.707	130
+Nakhon Ratchasima		TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nagara Rajasima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nagor Rajashima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nagor Rajasima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nakhaun Rachasima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nakhon Ratcasima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nakhon Ratchsima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nakhon Ratcsaszima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nakhon Ratczasima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nakhonratcasim	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nakhonratcasima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nakhonratsima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nakkhonratchasima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nakonrajsima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nakonratchasima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nakorn Rajsima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Nakˌkhon Ratchasima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	nakhona racasima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	nakhona rajasima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	nakhwn rachasyma	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	nakhwn ratshasyma	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	nakonlaschasima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	nakonrachashima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	naxoni rachasima	TH	Nakhon Ratchasima	14.971	102.102	126
+Nancun		CN	Shandong	36.533	120.134	124
+Nancun	Nan-ts'un	CN	Shandong	36.533	120.134	124
+Nancun	Nan-ts'un-chen	CN	Shandong	36.533	120.134	124
+Nancun	Nankun	CN	Shandong	36.533	120.134	124
+Nancun	nan cun	CN	Shandong	36.533	120.134	124
+Nagaon		IN	Assam	26.350	92.667	122
+Nagaon	nakon	IN	Assam	26.350	92.667	122
+Lianhe	Nan-ch'a-t'un	CN	Heilongjiang	47.133	129.274	121
+Lianhe	Nancha	CN	Heilongjiang	47.133	129.274	121
+Lianhe	Nancha Qu	CN	Heilongjiang	47.133	129.274	121
+Lianhe	nan cha	CN	Heilongjiang	47.133	129.274	121
+Lianhe	nan cha qu	CN	Heilongjiang	47.133	129.274	121
+Nabatîyé et Tahta		LB	Nabatieh	33.379	35.484	120
+Nabatîyé et Tahta	NABATIEH TAHTA	LB	Nabatieh	33.379	35.484	120
+Nabatîyé et Tahta	Nabatieh	LB	Nabatieh	33.379	35.484	120
+Nabatîyé et Tahta	Nabatija i Takhta	LB	Nabatieh	33.379	35.484	120
+Nabatîyé et Tahta	Nabatija va Takhta	LB	Nabatieh	33.379	35.484	120
+Nabatîyé et Tahta	Nabatija zhana Takhta	LB	Nabatieh	33.379	35.484	120
+Nabatîyé et Tahta	Nabatija zhəne Takhta	LB	Nabatieh	33.379	35.484	120
+Nabatîyé et Tahta	Nabatija һəm Takhta	LB	Nabatieh	33.379	35.484	120
+Nabatîyé et Tahta	Nabatiye va Tahta	LB	Nabatieh	33.379	35.484	120
+Nabatîyé et Tahta	Nabatiye ve Tahta	LB	Nabatieh	33.379	35.484	120
+Nabatîyé et Tahta	nabati'e eta tahata	LB	Nabatieh	33.379	35.484	120
+Nabatîyé et Tahta	nabatie・etto・tahata	LB	Nabatieh	33.379	35.484	120
+Nabatîyé et Tahta	nabatiye eta tahata	LB	Nabatieh	33.379	35.484	120
+Nabatîyé et Tahta	nabatiye ke tahita	LB	Nabatieh	33.379	35.484	120
+Nazilli		TR	Aydın	37.916	28.322	119
+Nazilli	Nasly	TR	Aydın	37.916	28.322	119
+Nazilli	Nazili	TR	Aydın	37.916	28.322	119
+Nazilli	Nazilis	TR	Aydın	37.916	28.322	119
+Nazilli	na ji li	TR	Aydın	37.916	28.322	119
+Nazilli	nazyly	TR	Aydın	37.916	28.322	119
+Nanbin		CN	Chongqing	29.999	108.109	119
+Nanbin	Nanbin Zhen	CN	Chongqing	29.999	108.109	119
+Nanbin	nan bin	CN	Chongqing	29.999	108.109	119
+Nanbin	nan bin zhen	CN	Chongqing	29.999	108.109	119
+Narmadapuram		IN	Madhya Pradesh	22.747	77.727	118
+Narmadapuram	narmadapurama	IN	Madhya Pradesh	22.747	77.727	118
+Nakhon Pathom		TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	Nagara Pathom	TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	Nagorn Pathom	TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	Nakawn Patom	TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	Nakhaun Pathom	TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	Nakhon Chai Si	TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	Nakkhonpatkhom	TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	Nakon Patom	TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	Nakˌkhon Patһom	TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	nakhona pathama	TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	nakhona pathoma	TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	nakhwn batwm	TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	nakhwn patwm	TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	nakonpatomu	TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	nakonppatom	TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	naxoni ፓtoም	TH	Nakhon Pathom	13.820	100.044	118
+Narasaraopet		IN	Andhra Pradesh	16.235	80.049	117
+Narasaraopet	na la sa la ao pei te	IN	Andhra Pradesh	16.235	80.049	117
+Narasaraopet	narasara'opet	IN	Andhra Pradesh	16.235	80.049	117
+Narasaraopet	narasara'opeta	IN	Andhra Pradesh	16.235	80.049	117
+Narasaraopet	narasaravupeta	IN	Andhra Pradesh	16.235	80.049	117
+Manp’o	Nanpaojin	KP	Chagang	41.155	126.289	117
+Noginsk	Naginsk	RU	Moscow Oblast	55.865	38.449	116
+Nasushiobara		JP	Tochigi	36.977	140.066	116
+Nasushiobara	Nasu-Siobara	JP	Tochigi	36.977	140.066	116
+Nasushiobara	Nasusiobara	JP	Tochigi	36.977	140.066	116
+Nasushiobara	Nasusiobara-chhi	JP	Tochigi	36.977	140.066	116
+Nasushiobara	na xu yan yuan	JP	Tochigi	36.977	140.066	116
+Nasushiobara	na xu yan yuan shi	JP	Tochigi	36.977	140.066	116
+Nasushiobara	naseusiobala si	JP	Tochigi	36.977	140.066	116
+Nasushiobara	naswshywbara	JP	Tochigi	36.977	140.066	116
+Nasushiobara	naswshywbara  twchygy	JP	Tochigi	36.977	140.066	116
+Phool Nagar	Nagar	PK	Punjab	31.202	73.949	115
+Navojoa		MX	Sonora	27.071	-109.443	114
+Navojoa	Navoioa	MX	Sonora	27.071	-109.443	114
+Navojoa	Navokhoa	MX	Sonora	27.071	-109.443	114
+Navojoa	na wo hua	MX	Sonora	27.071	-109.443	114
+Navojoa	nawwkhwa	MX	Sonora	27.071	-109.443	114
+Navojoa	nawwywa	MX	Sonora	27.071	-109.443	114
+Nagahama		JP	Shiga	35.383	136.267	114
+Nagahama	Nagakhama	JP	Shiga	35.383	136.267	114
+Novokuybyshevsk	Navakujbyshehusk	RU	Samara Oblast	53.097	49.940	112
+Navadwīp		IN	West Bengal	23.407	88.369	111
+Navadwīp	Nabadurip	IN	West Bengal	23.407	88.369	111
+Navadwīp	Nabadwip	IN	West Bengal	23.407	88.369	111
+Navadwīp	Nadia	IN	West Bengal	23.407	88.369	111
+Navadwīp	Navadvip	IN	West Bengal	23.407	88.369	111
+Nandurbar		IN	Maharashtra	21.367	74.241	111
+Nandurbar	nan du er ba er	IN	Maharashtra	21.367	74.241	111
+Nandurbar	nandarabara	IN	Maharashtra	21.367	74.241	111
+Nandurbar	nandarbar	IN	Maharashtra	21.367	74.241	111
+Nandurbar	nandouabaru	IN	Maharashtra	21.367	74.241	111
+Nandurbar	nanduleubaleu	IN	Maharashtra	21.367	74.241	111
+Nandurbar	nandurabara	IN	Maharashtra	21.367	74.241	111
+Nandurbar	nandwrbar	IN	Maharashtra	21.367	74.241	111
+Nandurbar	nanturpar	IN	Maharashtra	21.367	74.241	111
+Namur		BE	Wallonia	50.467	4.867	111
+Namur	Name	BE	Wallonia	50.467	4.867	111
+Namur	Namen	BE	Wallonia	50.467	4.867	111
+Namur	Nameur	BE	Wallonia	50.467	4.867	111
+Namur	Namir	BE	Wallonia	50.467	4.867	111
+Namur	Namira	BE	Wallonia	50.467	4.867	111
+Namur	Namiuras	BE	Wallonia	50.467	4.867	111
+Namur	Namjur	BE	Wallonia	50.467	4.867	111
+Namur	Namouer	BE	Wallonia	50.467	4.867	111
+Namur	Namuer	BE	Wallonia	50.467	4.867	111
+Namur	Namurcum	BE	Wallonia	50.467	4.867	111
+Namur	Namuro	BE	Wallonia	50.467	4.867	111
+Namur	Namyr	BE	Wallonia	50.467	4.867	111
+Namur	Namyur	BE	Wallonia	50.467	4.867	111
+Namur	na mu er	BE	Wallonia	50.467	4.867	111
+Namur	namu r	BE	Wallonia	50.467	4.867	111
+Namur	namura	BE	Wallonia	50.467	4.867	111
+Namur	namwileu	BE	Wallonia	50.467	4.867	111
+Namur	namwr	BE	Wallonia	50.467	4.867	111
+Namur	namyuru	BE	Wallonia	50.467	4.867	111
+Manchester	Namaskeag	US	New Hampshire	42.996	-71.455	110
+Mbombela	Naspoti	ZA	Mpumalanga	-25.475	30.969	110
+An Nu‘mānīyah	Na'amiya	IQ	Wasit	32.556	45.413	110
+Pandit Deen Dayal Upadhyaya Nagar	Nagar	IN	Uttar Pradesh	25.283	83.120	110
+Jianchang	Nan'chehn	CN	Jiangxi	27.558	116.640	109
+Jianchang	Nan-ch'eng-hsien	CN	Jiangxi	27.558	116.640	109
+Jianchang	Nancheng	CN	Jiangxi	27.558	116.640	109
+Jianchang	Nancheng Xian	CN	Jiangxi	27.558	116.640	109
+Jianchang	nan cheng xian	CN	Jiangxi	27.558	116.640	109
+Baia Mare	Nagybanya	RO	Maramureş	47.657	23.568	109
+Nehe	Na-ho	CN	Heilongjiang	48.479	124.870	108
+Abu Gharaq	Nahiyat Abi Gharaq	IQ	Babil	32.527	44.344	108
+Abu Gharaq	nahyt aby ghrq	IQ	Babil	32.527	44.344	108
+An Nuhūd	Nahad	SD	West Kordofan	12.700	28.433	108
+An Nuhūd	nafudo	SD	West Kordofan	12.700	28.433	108
+Norwalk	Naruolk	US	California	33.902	-118.082	107
+Norwalk	nara'oyaka	US	California	33.902	-118.082	107
+Norwalk	naravaka	US	California	33.902	-118.082	107
+Norwalk	narvak	US	California	33.902	-118.082	107
+Novotroitsk	Navatroick	RU	Orenburg Oblast	51.201	58.313	106
+Nantou		TW	Taiwan	23.916	120.664	106
+Nantou	Nam GJau	TW	Taiwan	23.916	120.664	106
+Nantou	Nam Đầu	TW	Taiwan	23.916	120.664	106
+Nantou	Nam-theu-su	TW	Taiwan	23.916	120.664	106
+Nantou	Nan'tou	TW	Taiwan	23.916	120.664	106
+Nantou	Nan-t'ou	TW	Taiwan	23.916	120.664	106
+Nantou	Nan-t'ou-chieh	TW	Taiwan	23.916	120.664	106
+Nantou	Nan-t'ou-hsien	TW	Taiwan	23.916	120.664	106
+Nantou	Nan-t'ou-shih	TW	Taiwan	23.916	120.664	106
+Nantou	Nan-tchou	TW	Taiwan	23.916	120.664	106
+Nantou	Nantou City	TW	Taiwan	23.916	120.664	106
+Nantou	Nantou by	TW	Taiwan	23.916	120.664	106
+Nantou	Nantow	TW	Taiwan	23.916	120.664	106
+Nantou	nan tou shi	TW	Taiwan	23.916	120.664	106
+Nantou	nanteou si	TW	Taiwan	23.916	120.664	106
+Nantou	nantw	TW	Taiwan	23.916	120.664	106
+Lahad Datu	na du	MY	Sabah	5.023	118.329	106
+Nāgaur		IN	Rajasthan	27.202	73.734	105
+Nāgaur	Nagaur Marwar	IN	Rajasthan	27.202	73.734	105
+Nancy		FR	Grand Est	48.684	6.185	105
+Nancy	Nanceium	FR	Grand Est	48.684	6.185	105
+Nancy	Nancio	FR	Grand Est	48.684	6.185	105
+Nancy	Nansi	FR	Grand Est	48.684	6.185	105
+Nancy	Nansy	FR	Grand Est	48.684	6.185	105
+Nancy	Nanzeg	FR	Grand Est	48.684	6.185	105
+Nancy	Nanzig	FR	Grand Est	48.684	6.185	105
+Nancy	nan xi	FR	Grand Est	48.684	6.185	105
+Nancy	nanshi	FR	Grand Est	48.684	6.185	105
+Nagda		IN	Madhya Pradesh	23.458	75.418	104
+Nagda	Nagda-Dhar	IN	Madhya Pradesh	23.458	75.418	104
+Nagapattinam		IN	Tamil Nadu	10.764	79.843	103
+Nagapattinam	Nagapatinam	IN	Tamil Nadu	10.764	79.843	103
+Nagapattinam	Nagappattinam	IN	Tamil Nadu	10.764	79.843	103
+Nagapattinam	nagapattinamu	IN	Tamil Nadu	10.764	79.843	103
+Nagapattinam	nagappattinamu	IN	Tamil Nadu	10.764	79.843	103
+Nagapattinam	nakappattinam	IN	Tamil Nadu	10.764	79.843	103
+Qurayyat	Nabek	SA	Al Jawf Region	31.332	37.343	103
+Nakhon Si Thammarat		TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nagara Sridharmaraj	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nagor Sridhamaraj	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nagorn Sridharmrat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nagorri Sridharmrat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakawn Sitamarat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakawn Sritamarat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakhaun Si Thammarat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakhon Si Tammarat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakhon Si Thammarht	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakhon Sritamarai	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakhon Srithamarat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakhon Srithamrat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakhon Szi Thammarat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakhonsithamrat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakkhon-Si-Tkhammarat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakkhonsitkhammarat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakon	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakon Si Tham Rat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakon Sitamarat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakon Sri Tammarat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakon Sritamaraj	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakon Sritamarat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakorn Si Thamarat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Nakorn Sridamaraja	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	Naxon Si Tamarat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	na kong shi tan ma le	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	nakhana si tham'marata	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	nakhona si tham'marata	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	nakhona si thamarata	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	nakonshitanmarato	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	nakonsitammalas	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	nanyoni si tamarati	TH	Nakhon Si Thammarat	8.433	99.967	102
+Kawachi-Nagano	Nagano	JP	Osaka	34.441	135.583	102
+South Bend	nan ben de	US	Indiana	41.683	-86.250	102
+Nāḩiyat al Iskandarīyah		IQ	Babil	32.887	44.346	101
+Nāḩiyat al Iskandarīyah	nahyt alaskndryt	IQ	Babil	32.887	44.346	101
+Qincheng	Nan-feng-hsien	CN	Jiangxi	27.213	116.530	100
+Qincheng	Nanfeng	CN	Jiangxi	27.213	116.530	100
+Qincheng	Nanfeng Xian	CN	Jiangxi	27.213	116.530	100
+Qincheng	nan feng xian	CN	Jiangxi	27.213	116.530	100
+Nabire		ID	Central Papua	-3.360	135.501	100
+Nabire	Nabarie	ID	Central Papua	-3.360	135.501	100
+Niagara Falls	Najagara Fols	CA	Ontario	43.100	-79.066	100
+Niagara Falls	naiagalapolseu	CA	Ontario	43.100	-79.066	100
+Niagara Falls	naiagaraforuzu	CA	Ontario	43.100	-79.066	100
+Serov	Nadezhdinsk	RU	Sverdlovsk Oblast	59.597	60.586	98
+Arsi Negele	Nageellee Arsii	ET	Oromiya	7.355	38.675	98
+Nawāda		IN	Bihar	24.887	85.544	98
+Namalombwe		ZM	Lusaka Province	-15.391	28.190	98
+Naxçıvan		AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Nachitschewan	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Nahcivan	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Nahicevan	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Najchiven	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Nakhchivan	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Nakhchivon	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Nakhchyvan	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Nakhichevan'	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Nakhichivan	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Nakhitchevan	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Nakhitsjevan	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Nakhshyvan	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Nakʻsuana	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Naxcawan	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Naxchivan	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Naxcivan Səhəri	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Naxijevan	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Naxijewan	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Naxouana	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	Naxuana	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	nafuchivuan	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	nakhacibhana	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	nakhacivana	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	nakhtshyfan	AZ	Nakhchivan	39.209	45.412	97
+Naxçıvan	nakishaውhani	AZ	Nakhchivan	39.209	45.412	97
+South Gate	nan men	US	California	33.955	-118.212	96
+Nanxi		CN	Sichuan	28.842	104.980	96
+Nanxi	Nan-ch'i	CN	Sichuan	28.842	104.980	96
+Nanxi	Nan-ch'i-hsien	CN	Sichuan	28.842	104.980	96
+Nanxi	Nan-hsi	CN	Sichuan	28.842	104.980	96
+Nanxi	Nanki	CN	Sichuan	28.842	104.980	96
+Nanxi	Nanki-hsien	CN	Sichuan	28.842	104.980	96
+Nanxi	nan xi	CN	Sichuan	28.842	104.980	96
+Jinsha	Nan-t'ung	CN	Jiangsu	32.090	121.074	96
+Jinsha	Nan-t'ung-hsien	CN	Jiangsu	32.090	121.074	96
+Jinsha	Nantong	CN	Jiangsu	32.090	121.074	96
+Novopolotsk	Navapolack	BY	Vitebsk	55.526	28.593	95
+Novopolotsk	Navapolackas	BY	Vitebsk	55.526	28.593	95
+Novopolotsk	Navapolatsk	BY	Vitebsk	55.526	28.593	95
+Novopolotsk	Nawapolazk	BY	Vitebsk	55.526	28.593	95
+Novopolotsk	nabapollacheukeu	BY	Vitebsk	55.526	28.593	95
+Labuan	Namin	MY	Labuan	5.280	115.248	95
+Labuan	na min	MY	Labuan	5.280	115.248	95
+Ximeicun	Naman	CN	Fujian	24.988	118.386	94
+Ximeicun	Nan'an	CN	Fujian	24.988	118.386	94
+Ximeicun	Nan-an-hsien	CN	Fujian	24.988	118.386	94
+Al-Qāsim	Nahiyat al Qasim	IQ	Babil	32.298	44.683	94
+Al-Qāsim	nahyt alqasm	IQ	Babil	32.298	44.683	94
+Modi‘in Makkabbim Re‘ut	Nahal Modi'im	IL	Central District	31.894	35.015	93
+Nasinu		FJ	Central	-18.071	178.513	92
+Nakonde		ZM	Muchinga	-9.342	32.745	91
+Namyangju		KR	Gyeonggi-do	37.637	127.214	91
+Namyangju	Nam-yong-chu-su	KR	Gyeonggi-do	37.637	127.214	91
+Namyangju	Namjandzhu	KR	Gyeonggi-do	37.637	127.214	91
+Namyangju	Namujandzhu	KR	Gyeonggi-do	37.637	127.214	91
+Namyangju	Namujanzhү khot	KR	Gyeonggi-do	37.637	127.214	91
+Namyangju	Namyangju-si	KR	Gyeonggi-do	37.637	127.214	91
+Namyangju	nam-yangju	KR	Gyeonggi-do	37.637	127.214	91
+Namyangju	nam-yangjusi	KR	Gyeonggi-do	37.637	127.214	91
+Namyangju	namyangjw	KR	Gyeonggi-do	37.637	127.214	91
+Namyangju	nan yang zhou shi	KR	Gyeonggi-do	37.637	127.214	91
+Nanaimo		CA	British Columbia	49.166	-123.940	91
+Nanaimo	Nanajmo	CA	British Columbia	49.166	-123.940	91
+Nanaimo	na nai mo	CA	British Columbia	49.166	-123.940	91
+Nanaimo	nanaymw	CA	British Columbia	49.166	-123.940	91
+Nanaimo	nanaymw  brytysh klmbya	CA	British Columbia	49.166	-123.940	91
+Nanaimo	nanyamw ay	CA	British Columbia	49.166	-123.940	91
+New Plymouth	Naujasis Plimutas	NZ	Taranaki Region	-39.067	174.083	90
+Nampa		US	Idaho	43.541	-116.563	90
+Nampa	namba	US	Idaho	43.541	-116.563	90
+Nampa	nampa  aydahw	US	Idaho	43.541	-116.563	90
+Nampa	nan pa	US	Idaho	43.541	-116.563	90
+Nampa	nanpa	US	Idaho	43.541	-116.563	90
+Cruzeiro do Sul	nan ke lu sai luo	BR	Acre	-7.628	-72.678	89
+Nusaybin	Nasabina	TR	Mardin	37.070	41.215	89
+Nandajie		CN	Chongqing	29.338	105.892	89
+Nandajie	Nandajie Jiedao	CN	Chongqing	29.338	105.892	89
+Nandajie	nan da jie	CN	Chongqing	29.338	105.892	89
+Nandajie	nan da jie jie dao	CN	Chongqing	29.338	105.892	89
+Nuneaton	Naniton	GB	England	52.523	-1.465	89
+Nuneaton	na ni dun	GB	England	52.523	-1.465	89
+Nuneaton	nanytwn	GB	England	52.523	-1.465	89
+Norwalk	Naramake	US	Connecticut	41.118	-73.408	88
+Norwalk	naravaka	US	Connecticut	41.118	-73.408	88
+Nashua		US	New Hampshire	42.765	-71.468	88
+Nashua	na shu e	US	New Hampshire	42.765	-71.468	88
+Nashua	naesyua	US	New Hampshire	42.765	-71.468	88
+Nashua	nashwa	US	New Hampshire	42.765	-71.468	88
+Nanterre		FR	Île-de-France	48.892	2.207	87
+Nanterre	Nantehr	FR	Île-de-France	48.892	2.207	87
+Nanterre	Nanteras	FR	Île-de-France	48.892	2.207	87
+Nanterre	nan tai er	FR	Île-de-France	48.892	2.207	87
+Nanterre	nangteleu	FR	Île-de-France	48.892	2.207	87
+Nanterre	nanteru	FR	Île-de-France	48.892	2.207	87
+Nanterre	nantr	FR	Île-de-France	48.892	2.207	87
+Nanterre	nantyr	FR	Île-de-France	48.892	2.207	87
+Anlong	Nan-lung	CN	Guizhou	25.100	105.517	86
+Navegantes		BR	Santa Catarina	-26.899	-48.654	86
+Navegantes	Navegantis	BR	Santa Catarina	-26.899	-48.654	86
+Nanfeng		CN	Guangdong	23.727	111.797	86
+Nanfeng	Nan-feng-chen	CN	Guangdong	23.727	111.797	86
+Nanfeng	Nanfeng Zhen	CN	Guangdong	23.727	111.797	86
+Nanfeng	nan feng	CN	Guangdong	23.727	111.797	86
+Nanfeng	nan feng zhen	CN	Guangdong	23.727	111.797	86
+Nanding		CN	Shandong	36.748	118.056	85
+Nanding	Nan-ting	CN	Shandong	36.748	118.056	85
+Nakatsu		JP	Oita	33.598	131.188	85
+Nakatsu	Nakacu	JP	Oita	33.598	131.188	85
+Nakatsu	Nakatu	JP	Oita	33.598	131.188	85
+Nakatsu	Nakatu-chhi	JP	Oita	33.598	131.188	85
+Nakatsu	nakasseu si	JP	Oita	33.598	131.188	85
+Nakatsu	nakatsw  awyta	JP	Oita	33.598	131.188	85
+Nakatsu	nakatsw  awyyta	JP	Oita	33.598	131.188	85
+Nowy Sącz	Naujasis Soncas	PL	Lesser Poland	49.622	20.697	84
+Najībābād		IN	Uttar Pradesh	29.612	78.343	84
+Najībābād	Najibabab	IN	Uttar Pradesh	29.612	78.343	84
+South Shields	nan xi er ci	GB	England	54.999	-1.432	84
+Nanzhang Chengguanzhen		CN	Hubei	31.784	111.828	84
+Nanzhang Chengguanzhen	Nan-chang	CN	Hubei	31.784	111.828	84
+Nanzhang Chengguanzhen	Nan-chang-hsien	CN	Hubei	31.784	111.828	84
+Nanzhang Chengguanzhen	nan zhang cheng guan zhen	CN	Hubei	31.784	111.828	84
+Nangong		CN	Hebei	37.355	115.389	82
+Nangong	Nan'gun	CN	Hebei	37.355	115.389	82
+Nangong	Nan-kung	CN	Hebei	37.355	115.389	82
+Nangong	Nan-kung-ch'eng-kuan	CN	Hebei	37.355	115.389	82
+Nangong	Nan-kung-hsien	CN	Hebei	37.355	115.389	82
+Nangong	nan gong	CN	Hebei	37.355	115.389	82
+Nakhon Sawan		TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	Nagara Sawan	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	Nagor Svarga	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	Nagorn Sawarn	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	Nakaun Sawan	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	Nakawan Sawn	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	Nakawn Sawan	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	Nakhaun Sawan	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	Nakhonsavanas	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	Nakkhonsavan	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	Naklon Sawan	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	Nakon Sawan	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	Nakorn Sawan	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	Nakˌkhon Sauan	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	nakhona sa'oyana	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	nakhona savana	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	nakhwn swan	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	nakonsawan	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	naxoni sawani	TH	Nakhon Sawan	15.705	100.137	82
+Naqadeh		IR	West Azerbaijan	36.955	45.388	82
+Naqadeh	Nagadeh	IR	West Azerbaijan	36.955	45.388	82
+Naqadeh	Nagadey	IR	West Azerbaijan	36.955	45.388	82
+Naqadeh	Naghadeh	IR	West Azerbaijan	36.955	45.388	82
+Naqadeh	Naghdeh	IR	West Azerbaijan	36.955	45.388	82
+Naqadeh	Nakhuda	IR	West Azerbaijan	36.955	45.388	82
+Nangen		KR	Jeollabuk-do	35.410	127.386	81
+Nangen	Namvon	KR	Jeollabuk-do	35.410	127.386	81
+Nangen	Namweon	KR	Jeollabuk-do	35.410	127.386	81
+Nangen	Namwon	KR	Jeollabuk-do	35.410	127.386	81
+Nangen	Namwun	KR	Jeollabuk-do	35.410	127.386	81
+Naesŏ		KR	Gyeongsangnam-do	35.250	128.520	81
+Kōtari	Nagaokakyo	JP	Kyoto	34.921	135.705	81
+Napa		US	California	38.297	-122.286	80
+Napa	Napa City	US	California	38.297	-122.286	80
+Napa	Nappa	US	California	38.297	-122.286	80
+Napa	na pa	US	California	38.297	-122.286	80
+Napa	naba	US	California	38.297	-122.286	80
+Napa	napa  kalyfrnya	US	California	38.297	-122.286	80
+Napa	napa  kyly fwrnya	US	California	38.297	-122.286	80
+Neumünster	Naimuenster	DE	Schleswig-Holstein	54.074	9.985	80
+Neumünster	Naimünster	DE	Schleswig-Holstein	54.074	9.985	80
+Zrenjanin	Nagybecskerek	RS	Vojvodina	45.384	20.382	80
+Nong Prue	Naung Proe	TH	Kanchanaburi	14.608	99.458	79
+Nawābganj		IN	Uttar Pradesh	26.931	81.198	79
+Nawābganj	Nawabgang	IN	Uttar Pradesh	26.931	81.198	79
+Xiongzhou	Namyung	CN	Guangdong	25.117	114.300	79
+Xiongzhou	Nan-hsiung	CN	Guangdong	25.117	114.300	79
+Xiongzhou	Nan-hsiung-hsien	CN	Guangdong	25.117	114.300	79
+Xiongzhou	Nanxiong	CN	Guangdong	25.117	114.300	79
+Xiongzhou	Nanyung-hsien	CN	Guangdong	25.117	114.300	79
+Nakatsugawa		JP	Gifu	35.483	137.500	79
+Nakatsugawa	Nakacugava	JP	Gifu	35.483	137.500	79
+Nakatsugawa	Nakatsugava	JP	Gifu	35.483	137.500	79
+Nakatsugawa	Nakatugawa-chhi	JP	Gifu	35.483	137.500	79
+Nakatsugawa	na ka sung a wa	JP	Gifu	35.483	137.500	79
+Nakatsugawa	nakasseugawa si	JP	Gifu	35.483	137.500	79
+Nakatsugawa	nakatswgawa  gyfw	JP	Gifu	35.483	137.500	79
+Nakatsugawa	nakatswghawa ghyfw	JP	Gifu	35.483	137.500	79
+Natori-shi		JP	Miyagi	38.167	140.883	79
+Nazareth		IL	Northern District	32.701	35.297	77
+Nazareth	Naatsaret	IL	Northern District	32.701	35.297	77
+Nazareth	Nasaret	IL	Northern District	32.701	35.297	77
+Nazareth	Nasira	IL	Northern District	32.701	35.297	77
+Nazareth	Natserat	IL	Northern District	32.701	35.297	77
+Nazareth	Natseret	IL	Northern District	32.701	35.297	77
+Nazareth	Natsrat	IL	Northern District	32.701	35.297	77
+Nazareth	Natzaret	IL	Northern District	32.701	35.297	77
+Nazareth	Nazara	IL	Northern District	32.701	35.297	77
+Nazareth	Nazaretas	IL	Northern District	32.701	35.297	77
+Nazareth	Nazareto	IL	Northern District	32.701	35.297	77
+Nazareth	Nazerat	IL	Northern District	32.701	35.297	77
+Nazareth	Nazzerat	IL	Northern District	32.701	35.297	77
+Nazareth	na sa lei	IL	Northern District	32.701	35.297	77
+Nazareth	nacarettu	IL	Northern District	32.701	35.297	77
+Nazareth	nasales	IL	Northern District	32.701	35.297	77
+Nazareth	nasrh	IL	Northern District	32.701	35.297	77
+Nazareth	nasrt	IL	Northern District	32.701	35.297	77
+Nazareth	nasrہ	IL	Northern District	32.701	35.297	77
+Nazareth	nasrە	IL	Northern District	32.701	35.297	77
+Nazareth	nasyrat	IL	Northern District	32.701	35.297	77
+Nazareth	nazarې	IL	Northern District	32.701	35.297	77
+Nabari		JP	Mie	34.617	136.083	77
+Nagīna		IN	Uttar Pradesh	29.444	78.436	77
+Nahāvand		IR	Hamadan Province	34.191	48.374	76
+Nahāvand	Nachavant	IR	Hamadan Province	34.191	48.374	76
+Nahāvand	Nagavande	IR	Hamadan Province	34.191	48.374	76
+Nagornyy		RU	Moscow	55.650	37.617	76
+Nagornyy	Nagornyj	RU	Moscow	55.650	37.617	76
+Nam Cheong		HK	Sham Shui Po District	22.328	114.154	75
+Narnaul		IN	Haryana	28.044	76.108	75
+Narnaul	na er nao er	IN	Haryana	28.044	76.108	75
+Narnaul	naleunaul	IN	Haryana	28.044	76.108	75
+Narnaul	nanauru	IN	Haryana	28.044	76.108	75
+Narnaul	nar nwl	IN	Haryana	28.044	76.108	75
+Narnaul	narana'ula	IN	Haryana	28.044	76.108	75
+Narnaul	naranaula	IN	Haryana	28.044	76.108	75
+Narnaul	narna'ul	IN	Haryana	28.044	76.108	75
+Narnaul	narnal	IN	Haryana	28.044	76.108	75
+Narnaul	narnaula	IN	Haryana	28.044	76.108	75
+Narnaul	narnwl	IN	Haryana	28.044	76.108	75
+Nanma		CN	Shandong	36.185	118.155	74
+Nanma	Nanma Zhen	CN	Shandong	36.185	118.155	74
+Nanma	nan ma	CN	Shandong	36.185	118.155	74
+Nanma	nan ma zhen	CN	Shandong	36.185	118.155	74
+Yunyang	Nan-chao	CN	Henan	33.447	112.714	74
+Yunyang	Nan-chao Old City	CN	Henan	33.447	112.714	74
+Yunyang	Nan-chao-chiu-chiu	CN	Henan	33.447	112.714	74
+Yunyang	Nan-chao-hsien	CN	Henan	33.447	112.714	74
+Yunyang	Nan-chao-ku-chih	CN	Henan	33.447	112.714	74
+Necochea	naikoce'a	AR	Buenos Aires	-38.554	-58.740	74
+Negēlē	Nagele	ET	Oromiya	5.317	39.583	73
+Nanyuki		KE	Laikipia	0.006	37.074	73
+Nanyuki	Nanjuki	KE	Laikipia	0.006	37.074	73
+Nanyuki	na niu ji	KE	Laikipia	0.006	37.074	73
+Nanyuki	nanywky	KE	Laikipia	0.006	37.074	73
+Nanyuki	nanywky  knya	KE	Laikipia	0.006	37.074	73
+Naro-Fominsk		RU	Moscow Oblast	55.388	36.733	73
+Naro-Fominsk	Nara-Faminsk	RU	Moscow Oblast	55.388	36.733	73
+Naro-Fominsk	Naro-Fomins'k	RU	Moscow Oblast	55.388	36.733	73
+Naro-Fominsk	Narofominska	RU	Moscow Oblast	55.388	36.733	73
+Naro-Fominsk	na luo-fu ming si ke	RU	Moscow Oblast	55.388	36.733	73
+Naro-Fominsk	nalopominseukeu	RU	Moscow Oblast	55.388	36.733	73
+Naro-Fominsk	naro=fominsuku	RU	Moscow Oblast	55.388	36.733	73
+Naro-Fominsk	narw-fwmynsk	RU	Moscow Oblast	55.388	36.733	73
+Naro-Fominsk	narwfwmnsk	RU	Moscow Oblast	55.388	36.733	73
+Nizwá	Nazwah	OM	Ad Dakhiliyah	22.933	57.533	72
+Rio do Sul	nan he zhen	BR	Santa Catarina	-27.214	-49.643	72
+Minami-Alps	nanarupusu	JP	Yamanashi	35.616	138.463	72
+Sougueur	Nadhora	DZ	Tiaret	35.186	1.496	71
+Sougueur	Nador	DZ	Tiaret	35.186	1.496	71
+Södertälje	nan tai li ye	SE	Stockholm	59.196	17.625	71
+Nabeul		TN	Nabeul Governorate	36.456	10.738	70
+Nabeul	Nabel	TN	Nabeul Governorate	36.456	10.738	70
+Nabeul	Naboel	TN	Nabeul Governorate	36.456	10.738	70
+Nabeul	Nabul	TN	Nabeul Governorate	36.456	10.738	70
+Nabeul	nabela	TN	Nabeul Governorate	36.456	10.738	70
+Nabeul	nabeል	TN	Nabeul Governorate	36.456	10.738	70
+Nabeul	nabl	TN	Nabeul Governorate	36.456	10.738	70
+Nabeul	naburu	TN	Nabeul Governorate	36.456	10.738	70
+Nallūr		IN	Tamil Nadu	11.100	77.391	70
+Minamiarupusu	nanarupusu shi	JP	Yamanashi	35.609	138.465	69
+Knysna	Najsna	ZA	Western Cape	-34.036	23.047	69
+Nakivale Refugee Camp		UG	Western Region	-0.741	30.996	68
+Nābha		IN	Punjab	30.376	76.153	68
+Nahariyya		IL	Northern District	33.009	35.098	68
+Nahariyya	Naarija	IL	Northern District	33.009	35.098	68
+Nahariyya	Nacharigia	IL	Northern District	33.009	35.098	68
+Nahariyya	Nagaria	IL	Northern District	33.009	35.098	68
+Nahariyya	Nagarija	IL	Northern District	33.009	35.098	68
+Nahariyya	Nahariia	IL	Northern District	33.009	35.098	68
+Nahariyya	Naharija	IL	Northern District	33.009	35.098	68
+Nahariyya	Naharijja	IL	Northern District	33.009	35.098	68
+Nahariyya	Nahariya	IL	Northern District	33.009	35.098	68
+Nahariyya	Nahariyah	IL	Northern District	33.009	35.098	68
+Nahariyya	Nakharija	IL	Northern District	33.009	35.098	68
+Nahariyya	na ha li ya	IL	Northern District	33.009	35.098	68
+Nahariyya	naharia	IL	Northern District	33.009	35.098	68
+South San Francisco	nan jiu jin shan	US	California	37.655	-122.408	67
+South Jordan	nan qiao dan	US	Utah	40.562	-111.930	67
+North Little Rock	nartha litala raka	US	Arkansas	34.770	-92.267	67
+Napier		NZ	Hawke's Bay Region	-39.493	176.912	66
+Napier	Nap'e	NZ	Hawke's Bay Region	-39.493	176.912	66
+Napier	Napier City	NZ	Hawke's Bay Region	-39.493	176.912	66
+Napier	Napier pa New Zealand	NZ	Hawke's Bay Region	-39.493	176.912	66
+Napier	nabyyr	NZ	Hawke's Bay Region	-39.493	176.912	66
+Napier	naipi'ara	NZ	Hawke's Bay Region	-39.493	176.912	66
+Napier	naፒyeri	NZ	Hawke's Bay Region	-39.493	176.912	66
+Rajin	Najin	KP	Rason	42.256	130.283	66
+Rajin	Najin-up	KP	Rason	42.256	130.283	66
+Namyang-nodongjagu		KP	North Hamgyong	42.954	129.857	66
+Namyang-nodongjagu	Namyang Workers' District	KP	North Hamgyong	42.954	129.857	66
+Namyang-nodongjagu	Nanyo	KP	North Hamgyong	42.954	129.857	66
+Namyang-nodongjagu	Nanyo-do	KP	North Hamgyong	42.954	129.857	66
+Namyang-nodongjagu	nam-yang-nodongjagu	KP	North Hamgyong	42.954	129.857	66
+Narok		KE	Narok County	-1.081	35.871	65
+Narutochō-mitsuishi		JP	Tokushima	34.199	134.609	64
+Nawalgarh		IN	Rajasthan	27.852	75.274	64
+Nawalgarh	Navalgarkh	IN	Rajasthan	27.852	75.274	64
+Nawalgarh	na wa er jia er	IN	Rajasthan	27.852	75.274	64
+Nawalgarh	na'oyalagara	IN	Rajasthan	27.852	75.274	64
+Nawalgarh	naval gad	IN	Rajasthan	27.852	75.274	64
+Nawalgarh	navalagadha	IN	Rajasthan	27.852	75.274	64
+Nawalgarh	navalgadh	IN	Rajasthan	27.852	75.274	64
+Nawalgarh	navalgarhi	IN	Rajasthan	27.852	75.274	64
+Nawalgarh	navalkar'h	IN	Rajasthan	27.852	75.274	64
+Nawalgarh	nawalgaleu	IN	Rajasthan	27.852	75.274	64
+Nawalgarh	nawaruga	IN	Rajasthan	27.852	75.274	64
+Nong Khai	Naung Khai	TH	Nong Khai	17.878	102.742	64
+Nong Khai	Nawng Kai	TH	Nong Khai	17.878	102.742	64
+Nong Khai	nam kha'i	TH	Nong Khai	17.878	102.742	64
+Nago		JP	Okinawa	26.615	127.985	64
+Nago	Naga	JP	Okinawa	26.615	127.985	64
+Nago	Nago-chhi	JP	Okinawa	26.615	127.985	64
+Nago	Nagu	JP	Okinawa	26.615	127.985	64
+Nago	naghw  awkynawa	JP	Okinawa	26.615	127.985	64
+Nago	nago si	JP	Okinawa	26.615	127.985	64
+Nago	nagw  awkynawa	JP	Okinawa	26.615	127.985	64
+Nanlong		CN	Sichuan	31.353	106.063	63
+Nanlong	Nan-pu	CN	Sichuan	31.353	106.063	63
+Nanlong	Nan-pu-hsien	CN	Sichuan	31.353	106.063	63
+Nanlong	Nanbu	CN	Sichuan	31.353	106.063	63
+Nanlong	nan long	CN	Sichuan	31.353	106.063	63
+Botou	Nan-p'i	CN	Hebei	38.074	116.567	63
+Nasugbu		PH	Calabarzon	14.067	120.632	63
+Trnava	Nagyszombat	SK	Trnava Region	48.378	17.586	63
+North Miami	nartha mayami	US	Florida	25.890	-80.187	62
+North Port	nartha porta	US	Florida	27.044	-82.236	62
+Nagari		IN	Andhra Pradesh	13.321	79.586	62
+Narwāna		IN	Haryana	29.599	76.119	62
+Narwāna	Narwanal	IN	Haryana	29.599	76.119	62
+Nani Daman		IN	Dadra and Nagar Haveli and Daman and Diu	20.414	72.832	62
+Nandu		CN	Guangxi	22.852	110.823	62
+Nandu	Nan-tu	CN	Guangxi	22.852	110.823	62
+Nandu	Nan-tu-hsu	CN	Guangxi	22.852	110.823	62
+Ngozi	nagoji	BI	Ngozi	-2.908	29.831	62
+Ngozi	nagozi	BI	Ngozi	-2.908	29.831	62
+National City		US	California	32.678	-117.099	61
+National City	Nacia Urbo	US	California	32.678	-117.099	61
+National City	Nashenal-Siti	US	California	32.678	-117.099	61
+National City	Nashonal Siti	US	California	32.678	-117.099	61
+National City	Nasional Sity	US	California	32.678	-117.099	61
+National City	National Ranch	US	California	32.678	-117.099	61
+National City	na xiong nai er cheng	US	California	32.678	-117.099	61
+National City	naesyeoneolsiti	US	California	32.678	-117.099	61
+National City	nashnal syty	US	California	32.678	-117.099	61
+National City	nashonarushiti	US	California	32.678	-117.099	61
+National City	nashywnal syty	US	California	32.678	-117.099	61
+Nanhu		CN	Shandong	35.488	119.346	61
+Nekā	Naranj Bagh	IR	Māzandarān	36.651	53.299	61
+Nagakute		JP	Aichi	35.173	137.057	60
+Colonia Nativitas	Nativitas	MX	Mexico City	19.381	-99.137	60
+Narsimhapur		IN	Madhya Pradesh	22.949	79.184	60
+Narsimhapur	Narsimahpur	IN	Madhya Pradesh	22.949	79.184	60
+Narsimhapur	Narsinghpur	IN	Madhya Pradesh	22.949	79.184	60
+Pucheng	Nanpu	CN	Fujian	27.923	118.533	60
+Pucheng	Nanpu Zhen	CN	Fujian	27.923	118.533	60
+Pucheng	nan pu	CN	Fujian	27.923	118.533	60
+Pucheng	nan pu zhen	CN	Fujian	27.923	118.533	60
+Békéscsaba	Nagymajor	HU	Bekes County	46.683	21.100	60
+Date	Nagaoka	JP	Fukushima	37.817	140.500	60
+Nag Hammâdi		EG	Qena	26.049	32.241	60
+Nag Hammâdi	Nag Hamadi	EG	Qena	26.049	32.241	60
+Nag Hammâdi	Nag Hamady	EG	Qena	26.049	32.241	60
+Nag Hammâdi	Nag Hammadi-geschriften	EG	Qena	26.049	32.241	60
+Nag Hammâdi	Nag-Hamado	EG	Qena	26.049	32.241	60
+Nag Hammâdi	Naga Hamadi	EG	Qena	26.049	32.241	60
+Nag Hammâdi	Naj` Hammadi	EG	Qena	26.049	32.241	60
+Nag Hammâdi	Naj` al Hammadi	EG	Qena	26.049	32.241	60
+Nag Hammâdi	na ge ma di	EG	Qena	26.049	32.241	60
+Narasapur		IN	Andhra Pradesh	16.434	81.698	59
+Narasapur	Narasapuram	IN	Andhra Pradesh	16.434	81.698	59
+Narasapur	Narsapur	IN	Andhra Pradesh	16.434	81.698	59
+Narasapur	na er sa pu er	IN	Andhra Pradesh	16.434	81.698	59
+Narasapur	naracapuram mantalam	IN	Andhra Pradesh	16.434	81.698	59
+Narasapur	narasapuram mandala	IN	Andhra Pradesh	16.434	81.698	59
+Nabarūh		EG	Dakahlia	31.098	31.303	59
+Nabarūh	Nabaroh	EG	Dakahlia	31.098	31.303	59
+Minami-Sōma	nan xiang ma	JP	Fukushima	37.629	140.979	59
+Kitahiroshima	Nakaosawa	JP	Hokkaido	42.976	141.567	59
+Ngã Năm	naga nama	VN	Can Tho City	9.565	105.599	59
+Na Di		TH	Prachin Buri	14.116	101.782	57
+Na Di	Nadi	TH	Prachin Buri	14.116	101.782	57
+Naksalbāri		IN	West Bengal	26.683	88.220	57
+Naksalbāri	Nakalbari	IN	West Bengal	26.683	88.220	57
+Naksalbāri	Naxalbari	IN	West Bengal	26.683	88.220	57
+Nōgata	Naogata	JP	Fukuoka	33.741	130.723	57
+Nōgata	Naokata	JP	Fukuoka	33.741	130.723	57
+Nantai		CN	Liaoning	40.924	122.804	56
+Nantai	Nantai Zhen	CN	Liaoning	40.924	122.804	56
+Nantai	nan tai	CN	Liaoning	40.924	122.804	56
+Nantai	nan tai zhen	CN	Liaoning	40.924	122.804	56
+Nāmakkal		IN	Tamil Nadu	11.221	78.165	56
+Naviraí		BR	Mato Grosso do Sul	-23.065	-54.191	56
+Naviraí	nabhira'i	BR	Mato Grosso do Sul	-23.065	-54.191	56
+Novato	Navata	US	California	38.107	-122.570	56
+Minamiuonuma	nan yu zhao	JP	Niigata	37.083	138.874	55
+Nazarovo		RU	Krasnoyarsk Krai	56.011	90.417	55
+Nazarovo	Nasarowo	RU	Krasnoyarsk Krai	56.011	90.417	55
+Nazarovo	Nazarava	RU	Krasnoyarsk Krai	56.011	90.417	55
+Nazarovo	Nazarowo	RU	Krasnoyarsk Krai	56.011	90.417	55
+Nazarovo	na zha luo wo	RU	Krasnoyarsk Krai	56.011	90.417	55
+Nazarovo	nazarwfw	RU	Krasnoyarsk Krai	56.011	90.417	55
+Nazarovo	nazarwfw  krasnwyarsk	RU	Krasnoyarsk Krai	56.011	90.417	55
+Naic		PH	Calabarzon	14.318	120.766	55
+Narail		BD	Khulna Division	23.155	89.495	55
+Narail	Narajl	BD	Khulna Division	23.155	89.495	55
+Narail	Naral	BD	Khulna Division	23.155	89.495	55
+Narail	nara'ila	BD	Khulna Division	23.155	89.495	55
+Nanzhou		CN	Hunan	29.364	112.407	54
+Nanzhou	Nan Xian	CN	Hunan	29.364	112.407	54
+Nanzhou	Nan-hsien	CN	Hunan	29.364	112.407	54
+Nanzhou	Nanchowting	CN	Hunan	29.364	112.407	54
+Nanzhou	Nanxian	CN	Hunan	29.364	112.407	54
+Nanzhou	Nanzhou Zhen	CN	Hunan	29.364	112.407	54
+Nanzhou	nan zhou	CN	Hunan	29.364	112.407	54
+Nanzhou	nan zhou zhen	CN	Hunan	29.364	112.407	54
+Narva		EE	Ida-Virumaa	59.377	28.190	54
+Narva	Naarva	EE	Ida-Virumaa	59.377	28.190	54
+Narva	Narva osh	EE	Ida-Virumaa	59.377	28.190	54
+Narva	Narvae	EE	Ida-Virumaa	59.377	28.190	54
+Narva	Narve	EE	Ida-Virumaa	59.377	28.190	54
+Narva	Narwa	EE	Ida-Virumaa	59.377	28.190	54
+Narva	na er wa	EE	Ida-Virumaa	59.377	28.190	54
+Narva	naleuba	EE	Ida-Virumaa	59.377	28.190	54
+Narva	nar wa	EE	Ida-Virumaa	59.377	28.190	54
+Narva	narfa	EE	Ida-Virumaa	59.377	28.190	54
+Narva	naruvua	EE	Ida-Virumaa	59.377	28.190	54
+Nelson	nailasana	NZ	Nelson Region	-41.271	173.284	54
+Inada	Naka	JP	Ibaraki	36.433	140.517	54
+Natitingou		BJ	Atakora	10.304	1.380	53
+Natitingou	Natitingu	BJ	Atakora	10.304	1.380	53
+Natitingou	natitigu	BJ	Atakora	10.304	1.380	53
+Natitingou	natitinigu	BJ	Atakora	10.304	1.380	53
+Natitingou	natytngw	BJ	Atakora	10.304	1.380	53
+Natitingou	natytnګw	BJ	Atakora	10.304	1.380	53
+Natitingou	natytynghw	BJ	Atakora	10.304	1.380	53
+Natitingou	natytyngw	BJ	Atakora	10.304	1.380	53
+Naka		JP	Ibaraki	36.050	140.167	53
+Naka	Naka-shi	JP	Ibaraki	36.050	140.167	53
+Naka	Nakamuracho	JP	Ibaraki	36.050	140.167	53
+Naka	na ke shi	JP	Ibaraki	36.050	140.167	53
+Nāyf		AE	Dubai	25.271	55.303	53
+Nāyf	Naif	AE	Dubai	25.271	55.303	53
+São Francisco do Sul	nan sheng fu lang xi si ke	BR	Santa Catarina	-26.243	-48.638	53
+Nametil		MZ	Nampula	-15.720	39.343	52
+Nyagan	Nagin	RU	Khanty-Mansia	62.141	65.394	52
+Brookhaven	nartha etlanta	US	Georgia	33.858	-84.340	52
+Nasīrābād		IN	Rajasthan	26.305	74.734	52
+Naya Gaon		IN	Punjab	30.775	76.793	51
+Narbonne		FR	Occitanie	43.184	3.001	51
+Narbonne	Narbona	FR	Occitanie	43.184	3.001	51
+Narbonne	Narbonas	FR	Occitanie	43.184	3.001	51
+Narbonne	Narbonna	FR	Occitanie	43.184	3.001	51
+Narbonne	Narpona	FR	Occitanie	43.184	3.001	51
+Narbonne	na bo ne	FR	Occitanie	43.184	3.001	51
+Narbonne	naleubon	FR	Occitanie	43.184	3.001	51
+Narbonne	narubon'nu	FR	Occitanie	43.184	3.001	51
+Nanjangūd		IN	Karnataka	12.118	76.684	51
+Nanjangūd	Nanjangud Town	IN	Karnataka	12.118	76.684	51
+Ness Ziona	Nahalat Reuven	IL	Central District	31.929	34.799	50
+Ness Ziona	nai si ci ao na	IL	Central District	31.929	34.799	50
+Nanao		JP	Ishikawa	37.048	136.968	50
+Nanao	Nanao-chhi	JP	Ishikawa	37.048	136.968	50
+Nanao	nanao si	JP	Ishikawa	37.048	136.968	50
+Nanao	nanaw	JP	Ishikawa	37.048	136.968	50
+Nanao	nanayw  ayshykawa	JP	Ishikawa	37.048	136.968	50
+Katanawa	Nakagawa	JP	Fukuoka	33.521	130.424	50
+Nanjian		CN	Yunnan	25.045	100.514	50
+Nanjian	Nan-chien	CN	Yunnan	25.045	100.514	50
+Nanjian	Nan-chien-chen	CN	Yunnan	25.045	100.514	50
+Nanjian	Nan-chien-i-tsu-tzu-chih-hsien	CN	Yunnan	25.045	100.514	50
+Nanjian	Nankien	CN	Yunnan	25.045	100.514	50
+Nanjian	nan jian	CN	Yunnan	25.045	100.514	50
+Naxi		CN	Sichuan	28.774	105.365	50
+Naxi	Na-ch'i	CN	Sichuan	28.774	105.365	50
+Naxi	Na-ch'i-hsien	CN	Sichuan	28.774	105.365	50
+Naxi	Na-hsi	CN	Sichuan	28.774	105.365	50
+Naxi	na xi	CN	Sichuan	28.774	105.365	50
+Ko Samui	Na Thaun	TH	Surat Thani	9.536	99.936	50
+Ko Samui	Naton	TH	Surat Thani	9.536	99.936	50
+Narkatiāganj		IN	Bihar	27.104	84.462	50
+Nageswari		BD	Rangpur Division	25.968	89.692	49
+Naugachhia		IN	Bihar	25.388	87.099	49
+Nangal		IN	Punjab	31.390	76.376	48
+Nanto		JP	Toyama	36.513	136.894	48
+Nanto-shi		JP	Toyama	36.569	136.912	48
+Narathiwat		TH	Narathiwat	6.426	101.823	48
+Nagykanizsa		HU	Zala County	46.453	16.991	47
+Nawá		SY	Daraa	32.886	36.039	47
+Nanpeng		CN	Chongqing	29.335	106.652	47
+Nakama		JP	Fukuoka	33.817	130.710	47
+Nantong		CN	Chongqing	28.944	106.882	47
+Nankoku		JP	Kochi	33.569	133.649	47
+Nadym		RU	Yamalo-Nenets	65.533	72.517	46
+Nānpāra		IN	Uttar Pradesh	27.865	81.500	46
+Nawanshahr		IN	Punjab	31.125	76.116	46
+Naẕerat ‘Illit		IL	Northern District	32.708	35.325	46
+Nāyudupet		IN	Andhra Pradesh	13.907	79.895	46
+Nandikotkūr		IN	Andhra Pradesh	15.857	78.266	45
+Nāndūra		IN	Maharashtra	20.834	76.459	44
+Næstved		DK	Zealand	55.230	11.761	44
+Nanjō		JP	Okinawa	26.144	127.767	44
+Nansio		TZ	Mara	-2.133	33.050	44
+Naţanz		IR	Isfahan	33.511	51.918	44
+Nakatogari		JP	Shizuoka	35.135	138.903	43
+Nakano		JP	Nagano	36.750	138.367	43
+Naju		KR	Jeollanam-do	35.029	126.718	42
+Naini Tāl		IN	Uttarakhand	29.397	79.447	42
+Nadi		FJ	Western	-17.803	177.416	42
+Nāthdwāra		IN	Rajasthan	24.938	73.824	42
+Nārāyanpet		IN	Telangana	16.748	77.495	42
+Naliang		CN	Guangxi	21.667	107.867	42
+Naze		JP	Kagoshima	28.367	129.483	41
+Naryn		KG	Naryn Region	41.428	75.996	41
+Nanmen		CN	Chongqing	30.962	108.243	41
+Naushahra Virkan		PK	Punjab	31.963	73.971	41
+Nailā		IN	Chhattisgarh	22.021	82.567	41
+Nannambra		IN	Kerala	10.992	75.908	41
+Nādāpuram		IN	Kerala	11.685	75.655	40
+Nanshu		CN	Shandong	37.020	120.337	40
+Namanyere		TZ	Rukwa	-7.517	31.050	40
+Nalayh		MN	Ulaanbaatar	47.767	107.283	40
+Nālchiti		BD	Barisal Division	22.637	90.272	39
+Nattakam		IN	Kerala	9.545	76.514	39
+Nandigāma		IN	Andhra Pradesh	16.772	80.286	38
+Namlea		ID	Maluku	-3.262	127.093	38
+Narón		ES	Galicia	43.502	-8.191	38
+Nangli Sakrawat		IN	Delhi	28.622	76.992	38
+Namialo		MZ	Nampula	-14.921	39.984	37
+Nakodar		IN	Punjab	31.126	75.475	37
+Naujoji Vilnia		LT	Vilnius	54.695	25.420	37
+Nargund		IN	Karnataka	15.723	75.387	36
+Naharlagun		IN	Arunachal Pradesh	27.105	93.695	36
+Nanuque		BR	Minas Gerais	-17.839	-40.354	35
+Narang Mandi		PK	Punjab	31.904	74.516	35
+Namerikawa		JP	Toyama	36.760	137.362	35
+Nakhon Phanom		TH	Nakhon Phanom	17.411	104.779	35
+Nakamura		JP	Kochi	32.983	132.933	35
+Navāpur		IN	Maharashtra	21.162	73.794	34
+Naranjito		EC	Guayas	-2.171	-79.465	34
+Nawābganj		IN	Uttar Pradesh	28.541	79.635	34
+Nagalapuram		IN	Andhra Pradesh	13.388	79.796	34
+Nacogdoches		US	Texas	31.604	-94.655	34
+Navan		IE	Leinster	53.653	-6.681	34
+Nagua		DO	María Trinidad Sánchez	19.383	-69.847	34
+Narsīpatnam		IN	Andhra Pradesh	17.667	82.612	34
+Nakaloke		UG	Eastern Region	1.150	34.150	34
+Naujininkai		LT	Vilnius	54.664	25.284	34
+Naudero		PK	Sindh	27.667	68.361	33
+Nartkala		RU	Kabardino-Balkariya Republic	43.554	43.855	33
+Namhkam		MM	Shan State	23.833	97.680	33
+Năvodari		RO	Constanța County	44.317	28.600	33
+Nanping		CN	Chongqing	29.086	106.987	33
+Nānjikkottai		IN	Tamil Nadu	10.729	79.142	33
+Nautanwa		IN	Uttar Pradesh	27.428	83.418	33
+Nagato		JP	Yamaguchi	34.383	131.200	33
+Narsinghgarh		IN	Madhya Pradesh	23.708	77.093	32
+Natick		US	Massachusetts	42.283	-71.350	32
+Nazaré da Mata		BR	Pernambuco	-7.742	-35.228	32
+Namegata		JP	Ibaraki	36.007	140.496	32
+Naranjal		EC	Guayas	-2.676	-79.617	32
+Nakhabino		RU	Moscow Oblast	55.849	37.178	32
+Nabīnagar		BD	Chittagong	23.888	90.968	32
+Nantan		JP	Kyoto	35.110	135.492	32
+Naugatuck		US	Connecticut	41.486	-73.051	32
+Navarre		US	Florida	30.402	-86.864	31
+Nāspur		IN	Telangana	18.846	79.462	31
+Nagai		JP	Yamagata	38.104	140.035	31
+Na Klang		TH	Nong Bua Lamphu	17.307	102.189	31
+Narsampet		IN	Telangana	17.928	79.892	31
+Nasarawa		NG	Nasarawa State	8.539	7.708	31
+Nahiyat Ghammas		IQ	Al-Qadisiyah	31.743	44.620	31
+Narre Warren South		AU	Victoria	-38.044	145.292	31
+Nāgāvaram		IN	Telangana	17.489	78.602	31
+Nanyō		JP	Yamagata	38.043	140.113	30
+Narimasu		JP	Tokyo	35.784	139.632	30
+Năm Căn		VN	Ca Mau	8.759	104.993	30
+Nagqu		CN	Tibet	31.477	92.057	30
+Naumburg		DE	Saxony-Anhalt	51.150	11.810	30
+Nardò		IT	Apulia	40.180	18.032	30
+Nalong		CN	Guangdong	22.037	112.209	30
+Nāgar Karnūl		IN	Telangana	16.482	78.325	29
+Nawāpāra		IN	Chhattisgarh	20.972	81.859	29
+Navolato		MX	Sinaloa	24.767	-107.698	29
+Nakrekal		IN	Telangana	17.163	79.428	29
+Nāhan		IN	Himachal Pradesh	30.560	77.294	29
+Nasir Abaad		IR	Tehran	35.610	51.161	29
+Nasirshahr		IR	Tehran	35.492	51.138	29
+Nazaré		BR	Bahia	-13.035	-39.014	29
+Nanga Eboko		CM	Centre	4.683	12.367	29
+Nālūt		LY	Nalut	31.868	10.981	28
+Nanya		CN	Chongqing	31.084	108.087	28
+Narra		PH	Mimaropa	9.269	118.404	28
+Naujamiestis		LT	Vilnius	54.680	25.269	28
+Nalbāri		IN	Assam	26.439	91.440	28
+Nasirabad		PK	Sindh	27.381	67.916	28
+Nahualá		GT	Sololá	14.843	-91.318	28
+Narre Warren		AU	Victoria	-38.033	145.300	28
+Nā’īn		IR	Isfahan	32.860	53.087	27
+Nanminda		IN	Kerala	11.423	75.823	27
+Nayoro		JP	Hokkaido	44.351	142.458	27
+Naranjito		CU	Havana	23.079	-82.377	27
+Naqādah		EG	Qena	25.901	32.724	27
+Nacimiento		CL	Biobio	-37.503	-72.673	27
+Nantuo		CN	Chongqing	29.855	107.528	26
+Nādbai		IN	Rajasthan	27.223	77.196	26
+Namapa-erati		MZ	Nampula	-13.713	39.832	26
+Narasannapeta		IN	Andhra Pradesh	18.414	84.045	26
+Nagarote		NI	León Department	12.266	-86.565	26
+Naduvannūr		IN	Kerala	11.488	75.775	26
+Nalhāti		IN	West Bengal	24.297	87.829	26
+Narutō		JP	Chiba	35.600	140.417	26
+Nabua		PH	Bicol Region	13.408	123.372	26
+Nagar		IN	Rajasthan	27.424	77.099	26
+Nakatsukuma		JP	Saga	33.324	130.442	26
+Navrongo		GH	Upper East	10.895	-1.091	25
+Nantou		CN	Guangdong	22.536	113.916	25
+Nanchital de Lázaro Cárdenas del Río		MX	Veracruz	18.071	-94.408	25
+Nacka		SE	Stockholm	59.311	18.164	25
+Naubatpur		IN	Bihar	25.499	84.961	25
+Nainpur		IN	Madhya Pradesh	22.430	80.106	25
+Nasukarasuyama		JP	Tochigi	36.652	140.161	25
+Naphegy		HU	Pest County	47.488	19.025	25
+Nan		TH	Nan	18.784	100.779	25
+Navalgund		IN	Karnataka	15.559	75.353	25
+Nagcarlan		PH	Calabarzon	14.136	121.416	25
+Nāndgaon		IN	Maharashtra	20.307	74.655	24
+Nanling		CN	Yunnan	22.711	99.996	24
+Nakashibetsu		JP	Hokkaido	43.548	144.972	24
+Nabīnagar		IN	Bihar	24.607	84.126	24
+Nasu		JP	Tochigi	37.042	140.094	24
+Nāsriganj		IN	Bihar	25.051	84.328	24
+Nansang		MM	Shan State	20.892	97.717	24
+Nasrullāhganj		IN	Madhya Pradesh	22.684	77.271	24
+Narakal		IN	Kerala	10.038	76.222	24
+Nanfeng		CN	Hainan	19.410	109.550	24
+Natham		IN	Tamil Nadu	10.228	78.230	24
+Nara		ML	Koulikoro	15.169	-7.290	24
+Namsa		KR	Jeollabuk-do	35.933	127.050	24
+Nazca		PE	Ica	-14.831	-74.939	24
+Nagykőrös		HU	Pest County	47.034	19.779	24
+Nagykőrös	Nagykoroes	HU	Pest County	47.034	19.779	24
+Nāyanakulam		IN	Tamil Nadu	9.961	78.137	23
+Nadodrze		PL	Lower Silesia	51.125	17.031	23
+Nakūr		IN	Uttar Pradesh	29.920	77.304	23
+Narasingapuram		IN	Tamil Nadu	11.604	78.578	23
+Nangomba		TZ	Mtwara	-10.900	38.500	23
+Nafada		NG	Gombe State	11.096	11.333	23
+Nagold		DE	Baden-Wurttemberg	48.550	8.724	23
+Narian-Mar		RU	Nenets	67.668	53.098	23
+Naraingarh		IN	Haryana	30.478	77.128	23
+Namacurra		MZ	Zambezia Province	-17.492	37.029	23
+Nāḩiyat ash Shināfīyah		IQ	Al-Qadisiyah	31.584	44.647	23
+Namutumba		UG	Eastern Region	0.836	33.686	23
+Nāgod		IN	Madhya Pradesh	24.569	80.588	23
+Nambol		IN	Manipur	24.696	93.820	23
+Namasuba		UG	Central Region	0.689	32.421	23
+Nadvirna		UA	Ivano-Frankivsk	48.637	24.571	23
+Natagaima		CO	Tolima Department	3.621	-75.094	22
+Naraura		IN	Uttar Pradesh	28.201	78.387	22
+Nahrīn		AF	Baghlan	36.065	69.133	22
+Namyang		KP	North Hamgyong	42.950	129.856	22
+Nava		MX	Coahuila	28.421	-100.766	22
+Nakagusuku		JP	Okinawa	26.250	127.783	22
+Narayanpur		IN	Chhattisgarh	19.718	81.244	22
+Namayumba		UG	Central Region	0.529	32.249	22
+Nāmagiripettai		IN	Tamil Nadu	11.455	78.268	22
+Nāwa		IN	Rajasthan	27.020	75.002	22
+Naukot		PK	Sindh	24.858	69.402	22
+Navas		ES	Catalonia	41.418	2.186	22
+Nalambūr		IN	Tamil Nadu	13.087	80.170	22
+Nang Rong		TH	Buriram	14.638	102.791	22
+Naka-niida		JP	Miyagi	38.569	140.854	22
+Namie		JP	Fukushima	37.483	141.000	22
+Napāsar		IN	Rajasthan	27.961	73.559	22
+Navalcarnero		ES	Madrid	40.289	-4.012	22
+Nāḩiyat al Fuhūd		IQ	Dhi Qar	30.970	46.723	22
+Namrole		ID	Maluku	-3.845	126.726	22
+Naples		US	Florida	26.142	-81.796	22
+Nakhon Nayok		TH	Nakhon Nayok	14.205	101.213	21
+Naduvattam		IN	Kerala	10.880	76.002	21
+Náchod		CZ	Hradec Králové Region	50.417	16.163	21
+Narkher		IN	Maharashtra	21.472	78.534	21
+Nachingwea		TZ	Lindi	-10.373	38.763	21
+Nāravārikuppam		IN	Tamil Nadu	13.191	80.185	21
+Narangba		AU	Queensland	-27.203	152.959	21
+Nandri		IN	Rajasthan	26.312	73.101	21
+Nandaime		NI	Granada Department	11.757	-86.053	21
+Naas		IE	Leinster	53.216	-6.667	21
+Namioka		JP	Aomori	40.711	140.590	21
+Nailsea		GB	England	51.432	-2.758	21
+Nangli		IN	Punjab	31.686	74.887	20
+Naantali		FI	Southwest Finland	60.467	22.024	20
+Najafshahr		IR	Kerman	29.386	55.718	20
+Naranjos		MX	Veracruz	21.351	-97.687	20
+Natahoyo		ES	Asturias	43.540	-5.682	20
+Náousa		GR	Central Macedonia	40.629	22.068	20
+Nattappettai		IN	Tamil Nadu	12.819	79.749	20
+Natona		BD	Barisal Division	22.051	90.032	20
+Nalco		IN	Odisha	20.865	85.183	20
+Nakło nad Notecią		PL	Kujawsko-Pomorskie	53.142	17.602	20
+Nanyamba		TZ	Mtwara	-10.683	39.833	20
+Nainwa		IN	Rajasthan	25.771	75.850	19
+Narwar		IN	Madhya Pradesh	25.644	77.913	19
+Nam Som		TH	Udon Thani	17.770	102.189	19
+Nallıhan		TR	Ankara	40.186	31.352	19
+Nahorkatiya		IN	Assam	27.286	95.328	19
+Nakhl-e Taqī		IR	Bushehr	27.498	52.587	19
+Nanauta		IN	Uttar Pradesh	29.712	77.417	19
+Nangwa		TZ	Manyara	-4.467	35.450	19
+Nadim Tiruvuru		IN	Andhra Pradesh	17.112	80.609	19
+Naarden		NL	North Holland	52.296	5.162	19
+Narlıca		TR	Hatay	36.235	36.215	18
+Nāmrup		IN	Assam	27.194	95.319	18
+Natchitoches		US	Louisiana	31.761	-93.086	18
+Naldurg		IN	Maharashtra	17.817	76.282	18
+Nagasaki		JP	Tokyo	35.730	139.689	18
+Nazaré Paulista		BR	São Paulo	-23.181	-46.395	18
+Namminikara		IN	Kerala	10.432	76.254	18
+Nar'yan-Mar		RU	Nenets	67.639	53.004	18
+Nalloor		IN	Tamil Nadu	8.306	77.224	18
+Narauli		IN	Uttar Pradesh	28.485	78.715	18
+Nāteputa		IN	Maharashtra	17.899	74.752	18
+Não-Me-Toque		BR	Rio Grande do Sul	-28.459	-52.821	18
+Nanuet		US	New York	41.089	-74.013	18
+Narasimhanaickenpalayam		IN	Tamil Nadu	11.117	76.936	18
+Nāgamangala		IN	Karnataka	12.819	76.755	18
+Naaldwijk		NL	South Holland	51.994	4.210	18
+Nässjö		SE	Jönköping	57.653	14.697	18
+Nässjö	Naessjoe	SE	Jönköping	57.653	14.697	18
+Naushahro Firoz		PK	Sindh	26.840	68.123	18
+Nangavaram		IN	Tamil Nadu	10.869	78.539	18
+Nanganga		TZ	Mtwara	-10.383	39.150	17
+Nalerigu		GH	North East	10.527	-0.370	17
+Naregal		IN	Karnataka	15.573	75.808	17
+Nārsala		IN	Maharashtra	21.090	79.136	17
+Namavundu		UG	Eastern Region	0.364	33.818	17
+Nārnaund		IN	Haryana	29.220	76.143	17
+Navalmoral de la Mata		ES	Extremadura	39.892	-5.541	17
+Nantwich		GB	England	53.069	-2.521	17
+Nāranammālpuram		IN	Tamil Nadu	8.760	77.740	17
+Naraina		IN	Rajasthan	26.791	75.206	17
+Navigli		IT	Lombardy	45.448	9.170	17
+Nayāgarh		IN	Odisha	20.129	85.096	17
+Nawābganj		IN	Uttar Pradesh	26.864	82.141	17
+Nanaku		JP	Aomori	40.401	141.273	17
+Navalpattu		IN	Tamil Nadu	10.751	78.776	17
+Nal Khera		IN	Madhya Pradesh	23.836	76.243	17
+Nambingué		CI	Savanes District	10.050	-5.338	17
+Nabunturan		PH	Davao Region	7.608	125.966	17
+Navarro		AR	Buenos Aires	-35.006	-59.278	17
+Natiaboani		BF	Est	11.699	0.506	17
+Nauen		DE	Brandenburg	52.607	12.874	17
+Nazareth		IN	Tamil Nadu	8.561	77.972	17
+Namponkoré		BF	Est	11.737	1.777	16
+Nampundwe		ZM	Central Province	-15.508	27.924	16
+Nambiyūr		IN	Tamil Nadu	11.358	77.321	16
+Namysłów		PL	Opole Voivodeship	51.076	17.723	16
+Naroli		IN	Dadra and Nagar Haveli and Daman and Diu	20.274	72.942	16
+Nallavila		IN	Tamil Nadu	8.205	77.344	16
+Nagasu		JP	Kumamoto	32.933	130.443	16
+Nakaiburi		JP	Wakayama	34.303	135.533	16
+Nakanobu		JP	Tokyo	35.605	139.710	16
+Narragansett		US	Rhode Island	41.450	-71.450	16
+Namwala		ZM	Southern Province	-15.750	26.438	16
+Nārāyankher		IN	Telangana	18.034	77.773	16
+Nakanojō		JP	Gunma	36.587	138.841	16
+Natividade		BR	Rio de Janeiro	-21.042	-41.973	16
+Naciria		DZ	Boumerdes	36.746	3.832	15
+Natchez		US	Mississippi	31.560	-91.403	15
+Naraini		IN	Madhya Pradesh	25.190	80.475	15
+Nakhon Luang		TH	Phra Nakhon Si Ayutthaya	14.463	100.609	15
+Nakameguro		JP	Tokyo	35.639	139.701	15
+Namanga		TZ	Arusha	-2.551	36.784	15
+Nastola		FI	Paijat-Hame	60.948	25.929	15
+Naxxar		MT	In-Naxxar	35.914	14.444	15
+Nawānshahr		IN	Jammu and Kashmir	32.765	74.528	15
+Navashino		RU	Nizhny Novgorod Oblast	55.543	42.193	15
+Namaacha		MZ	Maputo Province	-25.975	32.019	15
+Nauta		PE	Loreto	-4.506	-73.580	15
+Naama		DZ	Naama	33.267	-0.317	15
+Namakgale		ZA	Limpopo	-23.934	31.031	15
+Náfplio		GR	Peloponnese	37.569	22.807	15
+Nāzirā		IN	Assam	26.916	94.736	14
+Nagongera		UG	Eastern Region	0.762	34.026	14
+Namsai		IN	Arunachal Pradesh	27.669	95.864	14
+Nārāyanapuram		IN	Andhra Pradesh	14.704	77.578	14
+Narvik		NO	Nordland	68.438	17.427	14
+Naḥf		IL	Northern District	32.933	35.318	14
+Nacaome		HN	Valle Department	13.539	-87.489	14
+Nagrota		IN	Jammu and Kashmir	32.801	74.913	14
+Navlya		RU	Bryansk Oblast	52.825	34.500	14
+Namīn		IR	Ardabil Province	38.427	48.484	14
+Nadd al Ḩumr		AE	Dubai	25.201	55.384	14
+Nandelav		IN	Gujarat	21.720	72.996	14
+Nanhyanga		TZ	Mtwara	-10.800	39.550	14
+Naranja		US	Florida	25.518	-80.423	14
+Naberera		TZ	Manyara	-4.200	36.933	13
+Náfpaktos		GR	West Greece	38.392	21.828	13
+Nagykáta		HU	Pest County	47.415	19.744	13
+Nagri		IN	Chhattisgarh	20.346	81.960	13
+Namtu		MM	Shan State	23.077	97.403	13
+Nako		LS	Maseru District	-29.617	27.767	13
+Narath		IN	Kerala	11.960	75.389	13
+Na Wa		TH	Nakhon Phanom	17.490	104.101	13
+Nartan		RU	Kabardino-Balkariya Republic	43.511	43.699	13
+Nānākuli		US	Hawaii	21.394	-158.154	13
+Nannilam		IN	Tamil Nadu	10.879	79.611	13
+Nāgothana		IN	Maharashtra	18.542	73.135	13
+Nachnapāra		BD	Khulna Division	22.172	89.969	12
+Navelim		IN	Goa	15.533	73.983	12
+Nakhon Thai		TH	Phitsanulok	17.101	100.837	12
+Navelim		IN	Goa	15.259	73.966	12
+Nāgireddipalli		IN	Andhra Pradesh	14.270	79.101	12
+Nant Thar Kone		MM	Yangon	16.893	96.111	12
+Nazyvayevsk		RU	Omsk Oblast	55.569	71.357	12
+Nanyang		CN	Gansu	33.957	104.643	12
+Naval		PH	Eastern Visayas	11.561	124.397	12
+Namchi		IN	Sikkim	27.165	88.364	12
+Nanyaojie		CN	Chongqing	28.400	108.645	12
+Nālvādi		IN	Maharashtra	20.757	78.622	12
+Nagytétény		HU	Pest County	47.395	18.986	12
+Nakskov		DK	Zealand	54.830	11.136	12
+Natathara		IN	Kerala	10.509	76.259	12
+Naujoji Akmene		LT	Siauliai	56.317	22.900	12
+Narimanov		RU	Astrakhan Oblast	46.693	47.851	12
+Nacozari Viejo		MX	Sonora	30.400	-109.650	12
+Nattapian		PH	Cagayan Valley	17.675	121.703	12
+Naranjo		CR	Alajuela Province	10.099	-84.378	12
+Nainggolan		ID	North Sumatra	2.436	98.885	12
+Nagapur		IN	Maharashtra	19.159	74.701	12
+Nahira		IN	Assam	26.109	91.470	12
+Namikupa		TZ	Mtwara	-10.833	39.600	12
+Nachane		IN	Maharashtra	16.984	73.339	12
+Naduvattam		IN	Tamil Nadu	11.481	76.544	12
+Naranapuram		IN	Tamil Nadu	9.451	77.835	12
+Nadisāl		IN	Karnataka	13.133	74.778	12
+Nawāb Char		BD	Dhaka Division	23.715	90.367	12
+Nantianhu		CN	Chongqing	29.701	107.921	12
+Nacozari de García		MX	Sonora	30.375	-109.688	11
+Nambour		AU	Queensland	-26.626	152.959	11
+Nārāyanavanam		IN	Andhra Pradesh	13.426	79.589	11
+Nagano		JP	Miyagi	38.091	140.655	11
+Nagīna		IN	Haryana	27.917	76.982	11
+Nanshan		CN	Guangdong	22.538	113.939	11
+Nacajuca		MX	Tabasco	18.170	-93.018	11
+Namalenga		TZ	Mtwara	-10.950	39.100	11
+Nasiyanūr		IN	Tamil Nadu	11.338	77.641	11
+Navoloki		RU	Ivanovo Oblast	57.466	41.963	11
+Natrona Heights		US	Pennsylvania	40.623	-79.730	11
+Nazareth		BE	Flanders	50.957	3.594	11
+Narasingāpuram		IN	Andhra Pradesh	13.608	79.317	11
+Nave		IT	Lombardy	45.585	10.279	11
+Nanoro		BF	Centre-Ouest	12.687	-2.194	11
+Nangavalli		IN	Tamil Nadu	11.762	77.891	11
+Nagykálló		HU	Szabolcs-Szatmár-Bereg	47.875	21.841	11
+Nadvoitsy		RU	Karelia	63.889	34.258	11
+Nawābganj		IN	Uttar Pradesh	26.497	80.309	11
+Nagasaki		JP	Yamagata	38.326	140.276	11
+Nālāgarh		IN	Himachal Pradesh	31.042	76.723	11
+Naliya		IN	Gujarat	23.261	68.827	11
+Nawagarh		IN	Chhattisgarh	21.901	81.613	11
+Nauheim		DE	Hesse	49.951	8.463	10
+Nandgaon		IN	Uttar Pradesh	27.711	77.387	10
+Nakambala		ZM	Southern Province	-15.832	27.780	10
+Nāushahra		IN	Jammu and Kashmir	33.157	74.240	10
+Naīgarhi		IN	Madhya Pradesh	24.787	81.779	10
+Nāttarampalli		IN	Tamil Nadu	12.592	78.512	10
+Năsăud		RO	Bistrița-Năsăud County	47.283	24.400	10
+Nagyatád		HU	Somogy County	46.230	17.358	10
+Naganuma		JP	Hokkaido	43.006	141.690	10
+Nahuatzen		MX	Michoacán	19.654	-101.917	10
+Nazária		BR	Piauí	-5.349	-42.820	10
+Nanticoke		US	Pennsylvania	41.205	-76.005	10
+Nārāyangarh		IN	Madhya Pradesh	24.271	75.050	10
+Nairn		GB	Scotland	57.581	-3.880	10
+Nanakwada		IN	Gujarat	20.603	72.922	10
+Narman		TR	Erzurum	40.344	41.861	10
+Nazaret		ES	Canary Islands	29.038	-13.564	10
+Nāgojanahalli		IN	Tamil Nadu	12.357	78.289	10
+Naqneh		IR	Chaharmahal and Bakhtiari	31.932	51.329	10
+Nadarzyn		PL	Mazovia	52.094	20.808	10
+Naka-kawabe		JP	Gifu	35.483	137.067	10
+Nagrām		IN	Uttar Pradesh	26.619	81.140	10
+Nakamatsu		JP	Kumamoto	32.835	131.045	10
+Nashwaaksis		CA	New Brunswick	45.980	-66.658	10
+Namli		IN	Madhya Pradesh	23.461	75.060	10
+Naenae		NZ	Wellington Region	-41.198	174.940	10
+Nalbach		DE	Saarland	49.383	6.783	10
+Nangka		PH	Central Visayas	9.402	122.824	10
+Nalundan		PH	Central Visayas	9.750	123.067	10
+Nakasato		JP	Aomori	40.969	140.439	10
+Naryshkino		RU	Oryol oblast	52.968	35.727	10
+Närpes		FI	Ostrobothnia	62.473	21.337	10
+Närpes	Naerpes	FI	Ostrobothnia	62.473	21.337	10
+Nanandy		CI	Montagnes	6.742	-7.170	10
+Nari		IN	Gujarat	21.773	72.073	9
+Nārsingi		IN	Telangana	17.390	78.357	9
+Nagri Kalan		IN	Jharkhand	23.816	86.344	9
+Nasipit		PH	Caraga	8.969	125.295	9
+Nānda		IN	Maharashtra	19.772	79.131	9
+Nanyuan Residential		CN	Guangdong	22.541	114.095	9
+Nāg		IN	Punjab	31.730	74.942	9
+Nagaoda		JP	Kumamoto	33.000	130.603	9
+Nanyou, Shenzhen		CN		22.500	113.923	9
+Nalua		BD	Khulna Division	22.493	90.412	9
+Naolinco de Victoria		MX	Veracruz	19.655	-96.873	9
+Nandej		IN	Gujarat	22.896	72.679	9
+Nāşer od Dīn		IR	Lorestan Province	33.502	49.084	9
+Nádudvar		HU	Hajdú-Bihar	47.417	21.167	9
+Nakara		CI	Woroba	8.258	-5.637	9
+Naro Moru		KE	Nyeri County	-0.164	37.018	9
+Nancagua		CL	O'Higgins Region	-34.652	-71.197	9
+Navia		ES	Asturias	43.535	-6.719	9
+Nazaré		PT	Leiria	39.603	-9.068	9
+Natuba		BR	Paraíba	-7.641	-35.550	9
+Nathampannai		IN	Tamil Nadu	10.409	78.792	9
+Nakijin		JP	Okinawa	26.676	127.972	9
+Narot Mehra		IN	Punjab	32.267	75.565	9
+Nandgad		IN	Karnataka	15.577	74.569	9
+Nagadoukou		CI	Goh-Djiboua	6.426	-5.781	9
+Naya Baradwar		IN	Chhattisgarh	22.010	82.818	9
+Nagykovácsi		HU	Pest County	47.581	18.885	9
+Naunhof		DE	Saxony	51.278	12.588	9
+Nadaikavu		IN	Tamil Nadu	8.291	77.148	9
+Nazarathpettai		IN	Tamil Nadu	13.047	80.080	9
+Naftalan		AZ	Naftalan	40.508	46.820	9
+Napoleon		US	Ohio	41.392	-84.125	9
+Naguilian		PH	Cagayan Valley	17.023	121.837	9
+Naurskaya		RU	Chechnya	43.650	45.311	9
+Nandambakkam		IN	Tamil Nadu	12.978	80.068	9
+Nāngal Chaudhri		IN	Haryana	27.893	76.112	9
+Naga		PH	Zamboanga Peninsula	7.770	122.751	8
+Naila		DE	Bavaria	50.330	11.705	8
+Nadezhda		RU	Stavropol Kray	44.100	44.600	8
+Namsos		NO	Trøndelag	64.466	11.496	8
+Narovlya		BY	Homyel’ Voblasc’	51.797	29.498	8
+Nandesari INA		IN	Gujarat	22.406	73.095	8
+Nangis		FR	Île-de-France	48.555	3.013	8
+Nagasao		JP	Ibaraki	35.883	140.283	8
+Nandong		CN	Guangdong	22.718	113.834	8
+Nazário		BR	Goiás	-16.582	-49.882	8
+Nazareno		BR	Minas Gerais	-21.216	-44.611	8
+Nallamadu		IN	Andhra Pradesh	16.880	81.355	8
+Naginimora		IN	Nagaland	26.815	94.811	8
+Nakami		JP	Yamagata	38.797	140.510	8
+Nasvadi		IN	Gujarat	22.045	73.732	8
+Nădlac		RO	Arad County	46.167	20.750	8
+Namane		CI	Sassandra-Marahoue	6.422	-6.682	8
+Narrabeen		AU	New South Wales	-33.713	151.297	8
+Nandi Hills		KE	Nandi	0.104	35.184	8
+Namtsy		RU	Sakha	62.724	129.666	8
+Nambutalai		IN	Tamil Nadu	9.728	79.007	8
+Nadterechnoje		RU	Chechnya	43.623	45.340	8
+Narrabri		AU	New South Wales	-30.325	149.783	8
+Narara		AU	New South Wales	-33.396	151.335	8
+Nallūr		IN	Tamil Nadu	8.870	77.517	8
+Naro		IT	Sicily	37.292	13.793	8
+Nangan		TW	Fujian	26.150	119.933	8
+Nanliang Nongchang		CN	Ningxia	38.667	106.200	8
+Narikombu		IN	Karnataka	12.885	75.054	8
+Nallakavundanpālaiyam		IN	Tamil Nadu	11.592	78.014	8
+Nájera		ES	La Rioja	42.418	-2.729	8
+Nata		BW	Central	-20.217	26.183	8
+Narasimharājapura		IN	Karnataka	13.611	75.512	8
+Narynkol		KZ	Almaty Region	42.726	80.175	8
+Nardaran		AZ	Baki	40.556	50.006	8
+Nakazawa		JP	Nagano	35.983	138.217	8
+Nattalam		IN	Tamil Nadu	8.280	77.235	8
+Namayan		PH	National Capital Region	14.578	121.023	8
+Nanzhushan		CN	Chongqing	29.238	107.183	8
+Namborn		DE	Saarland	49.522	7.141	8
+Napié		CI	Savanes District	9.289	-5.583	8
+Nāvalūr		IN	Tamil Nadu	12.845	80.226	8
+Nakkāpalle		IN	Andhra Pradesh	17.408	82.717	8
+Nadīgaon		IN	Uttar Pradesh	26.108	79.023	8
+Narre Warren North		AU	Victoria	-37.983	145.317	8
+Nambézaria		CI	Goh-Djiboua	5.650	-5.750	8
+Naters		CH	Valais	46.325	7.989	8
+Na Mom		TH	Songkhla	6.959	100.557	8
+Nazareno		MX	Durango	25.399	-103.420	8
+Nachiyar Koil		IN	Tamil Nadu	10.920	79.446	8
+Námestovo		SK	Žilina Region	49.408	19.480	8
+Nagsaing		PH	Ilocos	15.981	120.338	7
+Navasota		US	Texas	30.388	-96.088	7
+Naşrābād		IR	Razavi Khorasan	35.418	60.316	7
+Nantucket		US	Massachusetts	41.283	-70.099	7
+Nasielsk		PL	Mazovia	52.589	20.806	7
+Napanee		CA	Ontario	44.250	-76.949	7
+Narendrapur		IN	West Bengal	22.648	88.072	7
+Narsingarh		IN	Tripura	23.910	91.251	7
+Nagam		IN	Jammu and Kashmir	33.926	74.792	7
+Nahuizalco		SV	Sonsonate Department	13.777	-89.737	7
+Nanshan Residential		CN	Guangdong	22.533	113.930	7
+Našice		HR	County of Osijek-Baranja	45.489	18.088	7
+Nalang		CN	Gansu	34.515	103.701	7
+Nærbø		NO	Rogaland	58.665	5.638	7
+Napili-Honokowai		US	Hawaii	20.975	-156.678	7
+Nambu		JP	Yamanashi	35.283	138.450	7
+Nazarezinho		BR	Paraíba	-6.916	-38.325	7
+Narellan Vale		AU	New South Wales	-34.050	150.744	7
+Natun Pallānpāra		BD	Chittagong	20.865	92.292	7
+Nakazato		JP	Tokyo	35.742	139.752	7
+Náxos		GR	South Aegean	37.106	25.376	7
+Nabulao		PH	Western Visayas	9.662	122.458	7
+Nagri		IN	Madhya Pradesh	23.848	75.144	7
+Natividade da Serra		BR	São Paulo	-23.376	-45.442	7
+Napajedla		CZ	Zlín	49.172	17.512	7
+Nanguneri		IN	Tamil Nadu	8.493	77.658	7
+Nanga Medamit		MY	Sarawak	4.467	114.917	7
+Nandasmo		NI	Masaya Department	11.924	-86.121	7
+Natukhayevskaya		RU	Krasnodar Krai	44.911	37.571	7
+Nakasongola		UG	Central Region	1.309	32.456	7
+Nagyecsed		HU	Szabolcs-Szatmár-Bereg	47.865	22.392	7
+Nam Fung Sun Chuen		HK	Eastern District	22.282	114.215	7
+Nachrodt-Wiblingwerde		DE	North Rhine-Westphalia	51.317	7.617	7
+Nawu		CN	Gansu	34.954	102.913	7
+Nagatoro		JP	Saitama	36.103	139.110	7
+Nappanee		US	Indiana	41.443	-86.001	7
+Narlı		TR	Kahramanmaraş	37.391	37.136	7
+Nazir Town		PK	Punjab	33.306	73.483	7
+Nandy		FR	Île-de-France	48.583	2.563	7
+Nagadomi		JP	Chiba	35.429	140.231	7
+Nafoungolo		CI	Savanes District	10.314	-5.448	7
+Nazaré do Piauí		BR	Piauí	-6.973	-42.672	7
+Narsāpuram		IN	Telangana	18.100	78.880	7
+Nanhe		CN	Gansu	34.095	104.247	7
+Nakayama		JP	Nagano	36.687	138.368	7
+Nagata		JP	Osaka	34.682	135.557	7
+Naoghar		IN	Maharashtra	18.892	72.986	7
+Nangka		PH	Central Visayas	10.550	123.967	7
+Na Lay		VN	Điện Biên Province	22.035	103.153	7
+Nanoose Bay		CA	British Columbia	49.272	-124.193	7
+Nambucca Heads		AU	New South Wales	-30.643	153.009	7
+Naurhiya		IN	Madhya Pradesh	24.207	82.565	7
+Narharpur		IN	Chhattisgarh	20.449	81.620	6
+Narraweena		AU	New South Wales	-33.755	151.277	6
+Nattheim		DE	Baden-Wurttemberg	48.700	10.242	6
+Nārsingi		IN	Telangana	18.045	78.425	6
+Naşrābād		IR	Isfahan	32.279	52.063	6
+Nà Tấu		VN	Điện Biên Province	21.506	103.118	6
+Narborough		GB	England	52.578	-1.210	6
+Nagornyy		RU	Altai Krai	52.796	83.550	6
+Naque		BR	Minas Gerais	-19.230	-42.328	6
+Nat Sin Kone		MM	Yangon	16.597	96.051	6
+Nabisar		PK	Sindh	25.067	69.643	6
+Naḩḩālīn		PS	West Bank	31.686	35.121	6
+Nam Shan Estate		HK	Sham Shui Po District	22.335	114.172	6
+Nassian		CI	Zanzan District	8.453	-3.472	6
+Narrabundah		AU	Australian Capital Territory	-35.336	149.149	6
+Nambucca		AU	New South Wales	-30.633	152.983	6
+Nakajima		JP	Ishikawa	36.464	136.587	6
+Nagrota		IN	Himachal Pradesh	32.057	76.091	6
+Nāghān		IR	Chaharmahal and Bakhtiari	31.936	50.732	6
+Naval Station Guantanamo Bay		CU	Guantánamo Province	19.916	-75.144	6
+Nagawa		JP	Nagano	36.271	138.261	6
+Naco		MX	Sonora	31.326	-109.946	6
+Nakatunguru		TZ	Mara	-2.117	33.067	6
+Nampicuan		PH	Central Luzon	15.731	120.625	6
+Nanhera		IN	Haryana	30.319	76.848	6
+Naryanpur		IN	Assam	26.950	93.858	6
+Nabburg		DE	Bavaria	49.453	12.180	6
+Narasingam		IN	Tamil Nadu	9.966	78.183	6
+Naples Park		US	Florida	26.262	-81.809	6
+Narwanwala		PK	Punjab	31.392	73.579	6
+Nagyhalász		HU	Szabolcs-Szatmár-Bereg	48.133	21.761	6
+Nāttarasankottai		IN	Tamil Nadu	9.869	78.553	6
+Nagrota Bagwān		IN	Himachal Pradesh	32.107	76.377	6
+Naracoorte		AU	South Australia	-36.958	140.738	6
+Nashtārūd		IR	Māzandarān	36.751	51.024	6
+Natividad		PH	Ilocos	16.044	120.799	6
+Navua		FJ	Central	-18.223	178.170	6
+Nalinnes		BE	Wallonia	50.324	4.446	6
+Nāgamangalam		IN	Tamil Nadu	10.706	78.619	6
+Naremburn		AU	New South Wales	-33.817	151.201	6
+Nandibo Un		CI	Lagunes District	5.284	-4.921	6
+Narandiba		BR	São Paulo	-22.407	-51.524	6
+Navàs		ES	Catalonia	41.900	1.878	6
+Nagtipunan		PH	Cagayan Valley	16.217	121.600	6
+Nazareth		US	Pennsylvania	40.740	-75.310	6
+Naie		JP	Hokkaido	43.418	141.888	6
+Naintré		FR	New Aquitaine	46.763	0.483	6
+Narwee		AU	New South Wales	-33.947	151.069	6
+Navkawada		IN	Maharashtra	19.920	79.108	6
+Nānpur		IN	Madhya Pradesh	22.270	74.527	6
+Nagyszénás		HU	Bekes County	46.683	20.667	6
+Narjeh		IR	Qazvin Province	35.991	49.625	6
+Nanawa		PY	Presidente Hayes	-25.279	-57.703	6
+Nato		PH	Bicol Region	13.611	123.536	6
+Nagi		JP	Okayama	35.123	134.177	6
+Naumburg		DE	Hesse	51.248	9.166	6
+Naples Manor		US	Florida	26.089	-81.726	6
+Navarcles		ES	Catalonia	41.752	1.904	6
+Nanteuil-lès-Meaux		FR	Île-de-France	48.929	2.896	5
+Naganohara		JP	Gunma	36.550	138.633	5
+Natá		PA	Coclé	8.336	-80.521	5
+Nagbukel		PH	Ilocos	17.447	120.525	5
+Nashville		US	North Carolina	35.975	-77.966	5
+Nakanokami		JP	Kagoshima	30.415	130.906	5
+Napoles		PH	Western Visayas	10.504	122.898	5
+Nailsworth		GB	England	51.694	-2.220	5
+Narra		IN	Jharkhand	23.782	86.101	5
+Nailong		PH	Central Visayas	11.054	124.038	5
+Nababeep		ZA	Northern Cape	-29.592	17.786	5
+Naroda		IN	Gujarat	23.070	72.657	5
+Navoor		IN	Karnataka	12.891	75.085	5
+Nassau Village-Ratliff		US	Florida	30.511	-81.809	5
+Nai-Ledri		IN	Chhattisgarh	23.177	82.199	5
+Narni		IT	Umbria	42.520	12.528	5
+Narmāshīr		IR	Kerman	28.952	58.698	5
+Nanchang, Shenzhen		CN	Guangdong	22.598	113.842	5
+Nagbalaye		PH	Central Visayas	9.249	122.876	5
+Navas de San Juan		ES	Andalusia	38.184	-3.316	5
+Nassogne		BE	Wallonia	50.128	5.343	5
+Nané		CI	Montagnes	7.688	-7.187	5
+Nallippālaiyam		IN	Tamil Nadu	11.239	78.149	5
+Nackenheim		DE	Rheinland-Pfalz	49.915	8.339	5
+Napier		ZA	Western Cape	-34.475	19.898	5
+Naifaru		MV	Faadhippolhu Atoll	5.444	73.366	5
+Nandlstadt		DE	Bavaria	48.536	11.807	5
+Nassau		DE	Rheinland-Pfalz	50.315	7.800	5
+Naubaisa Goan		IN	Assam	26.796	94.216	5
+Nasrallah		TN	Kairouan	35.356	9.831	5
+Narni Scalo		IT	Umbria	42.536	12.517	5
+Nanbonkaha		CI	Savanes District	9.741	-5.159	5
+Nai Chung		HK	Sha Tin	22.431	114.258	5
+Nandihizana		MG	Analamanga	-18.900	47.717	5
+Nao Mian Sahib		PK	Sindh	28.154	68.637	5
+Nava Bhildi		IN	Gujarat	24.191	72.006	5
+Nagorsk		RU	Kirov Oblast	59.319	50.806	5
+Nairagi Enkare		KE	Narok County	-1.044	36.163	5
+Naica		MX	Chihuahua	27.857	-105.492	5
+Nairne		AU	South Australia	-35.035	138.912	5
+Nakkila		FI	Satakunta	61.367	22.000	5
+Nadgaon Tarf Birwadi		IN	Maharashtra	18.101	73.456	5
+Nashville		US	Georgia	31.207	-83.250	5
+Nādaun		IN	Himachal Pradesh	31.783	76.343	5
+Nachalovo		RU	Astrakhan Oblast	46.338	48.198	5
+Naval Academy		US	Maryland	38.986	-76.488	5
+Nai Harn		TH	Phuket	7.779	98.307	5
+Náměšť nad Oslavou		CZ	Vysocina	49.207	16.158	5
+Narendranagar		IN	Uttarakhand	30.162	78.287	5
+Naka-furano		JP	Hokkaido	43.403	142.423	5
+Navalvillar de Pela		ES	Extremadura	39.094	-5.468	5
+Natércia		BR	Minas Gerais	-22.120	-45.512	5
+Nam Cheong Estate		HK	Sham Shui Po District	22.326	114.157	5
+Nazaré		BR	Tocantins	-6.372	-47.664	5
+Nanmu		CN	Chongqing	28.603	108.764	5
+Naguabo		PR	Naguabo	18.212	-65.735	5
+Nan Ti		MM	Yangon	17.235	96.194	5
+Nagymaros		HU	Pest County	47.793	18.960	5
+Navenchauc		MX	Chiapas	16.735	-92.779	5
+Narromine		AU	New South Wales	-32.231	148.241	5
+Nauener Vorstadt		DE	Brandenburg	52.415	13.066	5
+Navbahor		UZ	Fergana	40.481	70.771	4
+Nashville		US	Arkansas	33.946	-93.847	4
+Nangrékro		CI	Sassandra-Marahoue	6.929	-5.861	4
+Nalobikha		RU	Altai Krai	53.201	84.600	4
+Nalbandyan		AM	Armavir	40.064	43.989	4
+Nandkharki		IN	Jharkhand	23.782	86.192	4
+Narrandera		AU	New South Wales	-34.748	146.551	4
+Narrow Neck		NZ	Auckland	-36.815	174.799	4
+Naubasta		IN	Madhya Pradesh	24.564	81.185	4
+Nangka		PH	Central Visayas	10.532	123.719	4
+Nadadores		MX	Coahuila	27.028	-101.594	4
+Narovchat		RU	Penza Oblast	53.877	43.695	4
+Nastätten		DE	Rheinland-Pfalz	50.199	7.859	4
+Nastätten	Nastaetten	DE	Rheinland-Pfalz	50.199	7.859	4
+Narberth		US	Pennsylvania	40.008	-75.260	4
+Naşrābād		IR	Fars	29.583	52.643	4
+Nantua		FR	Auvergne-Rhône-Alpes	46.153	5.606	4
+Narrogin		AU	Western Australia	-32.933	117.178	4
+Nahio		CI	Sassandra-Marahoue	6.384	-6.227	4
+Nałęczów		PL	Lublin	51.286	22.215	4
+Na Mèo		VN	Thanh Hóa Province	20.292	104.647	4
+Nằm Vi		VN	Điện Biên Province	22.217	102.517	4
+Navahermosa		ES	Castille-La Mancha	39.635	-4.470	4
+Nagiso		JP	Nagano	35.609	137.611	4
+Nassau Bay		US	Texas	29.545	-95.091	4
+Nanyu		CN	Gansu	33.718	104.413	4
+Nāfech		IR	Chaharmahal and Bakhtiari	32.424	50.787	4
+Naturno		IT	Trentino-Alto Adige	46.648	11.001	4
+Nangoniékaha		CI	Vallée du Bandama District	8.775	-5.230	4
+Nagarkot		NP	Bagmati Province	27.715	85.521	4
+Nagyvenyim		HU	Fejér	46.958	18.864	4
+Nambare		KE	Busia County	0.458	34.254	4
+Nature Reserve		SG		1.373	103.776	4
+Näfels		CH	Glarus	47.098	9.064	4
+Naco		HN	Cortés Department	15.391	-88.183	4
+Naastenbest		NL	North Brabant	51.505	5.386	4
+Nattalin		MM	Bago Region	18.430	95.553	4
+Nadur		MT	In-Nadur	36.038	14.294	4
+Nalus		PH	Soccsksargen	6.012	124.585	4
+Návsí		CZ	Moravian-Silesian Region	49.587	18.759	4
+Nāzirpāra		BD	Chittagong	20.849	92.304	4
+Naka-satsunai		JP	Hokkaido	42.700	143.133	4
+Naẖal Teqoa‘		IL	Jerusalem	31.654	35.228	4
+Nallampatti		IN	Tamil Nadu	11.343	77.537	4
+Nandgaon		IN	Maharashtra	19.901	79.306	4
+Nazelles-Négron		FR	Centre-Val de Loire	47.433	0.950	4
+Nakło		PL	Silesia	50.437	18.911	4
+Naranjito		HN	Santa Bárbara Department	14.953	-88.683	4
+Nakhula Grant		IN	Assam	26.122	92.210	4
+Nash Mills		GB	England	51.724	-0.447	4
+National Harbor		US	Maryland	38.783	-77.015	4
+Napkor		HU	Szabolcs-Szatmár-Bereg	47.938	21.868	4
+Naguilayan		PH	Ilocos	16.003	120.291	4
+Naz̧arlū		IR	East Azerbaijan	38.180	45.913	4
+Náquera		ES	Valencia	39.650	-0.417	4
+Nackawic-Millville		CA	New Brunswick	46.078	-67.233	4
+Nassau		US	Delaware	38.752	-75.188	4
+Naawan		PH	Northern Mindanao	8.434	124.289	4
+Nazas		MX	Durango	25.225	-104.113	4
+Nabannagan West		PH	Cagayan Valley	18.072	121.536	4
+Narellan		AU	New South Wales	-34.043	150.732	4
+Nálepkovo		SK	Košice Region	48.842	20.620	4
+Nanango		AU	Queensland	-26.672	152.002	4
+Nabali-an		PH	Western Visayas	10.168	122.880	4
+Naplékaha		CI	Vallée du Bandama District	8.179	-5.340	4
+Nancamarinan		PH	Central Luzon	15.675	120.536	4
+Natalyne		UA	Kharkiv	49.347	35.477	4
+Nato		PH	Western Visayas	10.149	122.862	4
+Nagrumbuan		PH	Cagayan Valley	16.900	121.710	4
+Nanov		RO	Teleorman County	44.000	25.300	4
+Nalkala		FI	Pirkanmaa	61.495	23.758	4
+Nagybajom		HU	Somogy County	46.392	17.511	4
+Nay		FR	New Aquitaine	43.180	-0.262	4
+Natalândia		BR	Minas Gerais	-16.504	-46.493	4
+Nakayama		JP	Gunma	36.633	138.967	4
+Naushki		RU	Buryatiya Republic	50.383	106.106	4
+Nancang		CN	Tianjin	39.204	117.136	4
+Nahant		US	Massachusetts	42.426	-70.919	3
+Nans-les-Pins		FR	Provence-Alpes-Côte d'Azur	43.371	5.782	3
+Narragansett Pier		US	Rhode Island	41.432	-71.456	3
+Narach		BY	Minsk	54.565	26.731	3
+Narach		BY	Minsk	54.910	26.708	3
+Nazimiye		TR	Tunceli	39.180	39.828	3
+Natyrbovo		RU	Adygeya Republic	44.730	40.626	3
+Nanrenfu		CN	Tianjin	39.646	117.192	3
+Nangan		PH	Davao Region	6.473	126.124	3
+Nanteuil-le-Haudouin		FR	Hauts-de-France	49.141	2.811	3
+Nagyréde		HU	Heves County	47.765	19.848	3
+Nättraby		SE	Blekinge	56.200	15.517	3
+Nättraby	Naettraby	SE	Blekinge	56.200	15.517	3
+Nachig		MX	Chiapas	16.731	-92.725	3
+Napnapan		PH	Western Visayas	10.708	122.393	3
+Nanyo		PH	Davao Region	7.342	125.637	3
+Navotas		PH	Calabarzon	14.417	121.227	3
+Nagar		IN	Punjab	31.042	75.837	3
+Nariño		CO	Antioquia	5.609	-75.177	3
+Naranja de Tapia		MX	Michoacán	19.777	-101.760	3
+Natalungan		PH	Northern Mindanao	7.532	125.024	3
+Nalsian Norte		PH	Ilocos	15.845	120.451	3
+Naschel		AR	San Luis	-32.917	-65.375	3
+Nagutskoye		RU	Stavropol Kray	44.441	42.876	3
+Nash		US	Texas	33.442	-94.131	3
+Nagpandayan		PH	Central Luzon	15.601	120.769	3
+Náousa		GR	South Aegean	37.122	25.240	3
+Nagyigmánd		HU	Komárom-Esztergom	47.641	18.081	3
+Nashville		US	Illinois	38.344	-89.381	3
+Naguelguel		PH	Ilocos	16.006	120.264	3
+Napierville		CA	Quebec	45.186	-73.405	3
+Napenay		AR	Chaco	-26.730	-60.617	3
+Nautla		MX	Veracruz	20.208	-96.773	3
+Namuac		PH	Cagayan Valley	18.611	121.166	3
+Nahari		JP	Kochi	33.417	134.017	3
+Narvacan		PH	Ilocos	17.418	120.475	3
+Nanga Merit		MY	Sarawak	2.283	113.133	3
+Nangilickondan		IN	Tamil Nadu	12.255	79.475	3
+Navalquejigo		ES	Madrid	40.607	-4.050	3
+National Park		US	New Jersey	39.866	-75.179	3
+Nāmīleh		IR	Hamadan Province	34.273	48.821	3
+Natalbany		US	Louisiana	30.546	-90.486	3
+Naghalin		PH	Eastern Visayas	11.146	124.567	3
+Naro		PH	Bicol Region	11.897	123.674	3
+Nabangig		PH	Bicol Region	12.099	123.950	3
+Nālūs		IR	West Azerbaijan	36.983	45.144	3
+Naniékaha		CI	Savanes District	9.784	-5.143	3
+Năpradea		RO	Sălaj County	47.367	23.317	3
+Nafoun		CI	Savanes District	9.335	-6.212	3
+Nariño		CO	Nariño	1.290	-77.357	3
+Na'ale		IL		31.962	35.066	3
+Navenby		GB	England	53.107	-0.525	3
+Navarrés		ES	Valencia	39.102	-0.695	3
+Nambroca		ES	Castille-La Mancha	39.798	-3.944	3
+Nags Head		US	North Carolina	35.957	-75.624	3
+Narodychi		UA	Zhytomyr Oblast	51.203	29.083	3
+Nañgka		PH	Northern Mindanao	8.167	124.183	3
+Nanty Glo		US	Pennsylvania	40.472	-78.833	3
+Namassi		CI	Zanzan District	7.947	-3.443	3
+Nădrag		RO	Timiș County	45.650	22.183	3
+Nafana		CI	Savanes District	9.191	-4.785	3
+Nagytarcsa		HU	Pest County	47.531	19.283	3
+Naast		BE	Wallonia	50.554	4.101	3
+Nāz̧erīyeh		IR	Razavi Khorasan	36.475	59.390	3
+Narusawa		JP	Yamanashi	35.483	138.701	3
+Năsturelu		RO	Teleorman County	43.667	25.467	3
+Naujan		PH	Mimaropa	13.323	121.303	3
+Nalbant		RO	Tulcea County	45.050	28.617	3
+Nagydorog		HU	Tolna County	46.627	18.656	3
+Naagas		PH	Bicol Region	13.436	123.678	3
+Narrosse		FR	New Aquitaine	43.703	-1.008	3
+Nagbacalan		PH	Ilocos	18.116	120.523	3
+Nawojowa		PL	Lesser Poland	49.567	20.739	3
+Naundorf		DE	Saxony	51.257	13.108	3
+Nauchnyy Gorodok		RU	Altai Krai	53.420	83.521	3
+Narva-Jõesuu		EE	Ida-Virumaa	59.459	28.041	3
+Nago-Torbole		IT	Trentino-Alto Adige	45.876	10.891	3
+Nant Hpar		MM	Sagaing Region	26.068	95.804	3
+Nangka		PH	Western Visayas	10.856	123.036	3
+Nava de la Asunción		ES	Castille and León	41.156	-4.488	3
+Nantes		BR	São Paulo	-22.621	-51.237	3
+Nagase		JP	Kanagawa	35.230	139.716	3
+Naz̧ar Āqā		IR	Bushehr	29.377	51.182	3
+Narooma		AU	New South Wales	-36.218	150.132	3
+Nahirne		UA	Odesa	45.430	28.449	3
+Nana		RO	Călărași County	44.267	26.583	3
+Nakovo		RS	Vojvodina	45.875	20.567	3
+Nang Khi Lik		KH	Mondolkiri	13.304	107.154	3
+Narāq		IR	Markazi	34.011	50.838	3
+Nankovo		UA	Zakarpattia	48.198	23.434	3
+Nanpean		GB	England	50.369	-4.869	3
+Nāgalwāri		IN	Maharashtra	21.121	78.960	3
+Nasakirali		GE	Guria	41.973	42.065	3
+Napuro		PH	Eastern Visayas	12.027	124.708	3
+Naigaon Dattapur		IN	Maharashtra	20.244	76.575	3
+Nagymányok		HU	Tolna County	46.279	18.455	3
+Nazar'yevo		RU	Moscow Oblast	55.674	37.040	2
+Naisud		PH	Western Visayas	11.806	122.194	2
+Navatat		PH	Ilocos	15.850	120.391	2
+Nā‘ūra		IL	Northern District	32.614	35.392	2
+Navy Yard City		US	Washington	47.553	-122.665	2
+Narlıkuyu		TR	Mersin	36.443	34.113	2
+Nacip Raydan		BR	Minas Gerais	-18.457	-42.249	2
+Nagybaracska		HU	Bács-Kiskun	46.042	18.906	2
+Nanyun		MM	Sagaing Region	26.980	96.169	2
+Naves		FR	New Aquitaine	45.314	1.767	2
+Nahe		DE	Schleswig-Holstein	53.794	10.136	2
+Nafferton		GB	England	54.020	-0.392	2
+Naz-Sciaves - Natz-Schabs		IT	Trentino-Alto Adige	46.769	11.666	2
+Naddāfīyeh		IR	Khuzestan	31.605	48.883	2
+Năneşti		RO	Vrancea	45.550	27.500	2
+Navacerrada		ES	Madrid	40.729	-4.017	2
+Nain		JM	St. Elizabeth	17.965	-77.605	2
+Nagyrábé		HU	Hajdú-Bihar	47.200	21.333	2
+Nămoloasa-Sat		RO	Galați County	45.540	27.578	2
+Nagiba		PH	Mimaropa	13.330	121.274	2
+Nadeş		RO	Mureș County	46.317	24.733	2
+Nancaicun		CN	Tianjin	39.475	117.016	2
+Nama		PH	Ilocos	16.141	120.543	2
+Nankouroubélékaha		CI	Savanes District	9.607	-5.456	2
+Nanan		CI	Yamoussoukro	6.763	-5.236	2
+Naisano Dua		ID	East Nusa Tenggara	-9.598	123.770	2
+Narazeni		GE	Samegrelo and Zemo Svaneti	42.372	41.911	2
+Nassereith		AT	Tyrol	47.317	10.833	2
+Navas del Rey		ES	Madrid	40.386	-4.251	2
+Nangokro		CI	Lacs District	7.126	-4.725	2
+Nafadougou		CI	Denguélé District	9.942	-7.563	2
+Namboongan		PH	Ilocos	16.303	120.376	2
+Namche Bazaar		NP	Koshi	27.805	86.711	2
+Nazlat ‘Īsá		PS	West Bank	32.416	35.059	2
+Nanmaizhu		CN	Tianjin	39.502	117.745	2
+Nauort		DE	Rheinland-Pfalz	50.467	7.633	2
+Nangalisan		PH	Cordillera	16.434	120.478	2
+Napalitan		PH	Northern Mindanao	8.775	124.802	2
+Nagydobos		HU	Szabolcs-Szatmár-Bereg	48.058	22.304	2
+Nambalan		PH	Central Luzon	15.599	120.460	2
+Narberth		GB	Wales	51.798	-4.743	2
+Naranjal		MX	Veracruz	18.811	-96.963	2
+Náměšť na Hané		CZ	Olomouc Region	49.602	17.065	2
+Natalio		PY	Itapúa	-26.757	-55.138	2
+Nagyoroszi		HU	Nógrád	48.005	19.090	2
+Najmābād		IR	Tehran	35.500	51.459	2
+Naszály		HU	Komárom-Esztergom	47.703	18.258	2
+Nachterstedt		DE	Saxony-Anhalt	51.801	11.335	2
+Nátaga		CO	Huila Department	2.544	-75.809	2
+Navalcán		ES	Castille-La Mancha	40.067	-5.083	2
+Nahawan		PH	Central Visayas	9.971	124.048	2
+Nayot		PS	West Bank	31.796	35.245	2
+Naili		PH	Western Visayas	11.767	122.177	2
+Naples		US	Utah	40.427	-109.499	2
+Natters		AT	Tyrol	47.234	11.373	2
+Narāb		IR	Golestan	37.015	55.591	2
+Naşrābād		IR	Razavi Khorasan	35.250	58.266	2
+Nanton		CA	Alberta	50.350	-113.769	2
+Nash		US	Texas	32.266	-96.813	2
+Narrows		US	Virginia	37.205	-79.959	2
+Naranjal		PY	Alto Paraná Department	-25.974	-55.187	2
+Naruja		GE	Guria	41.907	41.954	2
+Natubleng		PH	Cordillera	16.696	120.781	2
+Nancalobasaan		PH	Ilocos	15.934	120.843	2
+Naucelle		FR	Occitanie	44.198	2.342	2
+Navaconcejo		ES	Extremadura	40.177	-5.831	2
+Navaluenga		ES	Castille and León	40.411	-4.709	2
+Nava del Rey		ES	Castille and León	41.330	-5.081	2
+Nazareth		LS	Maseru District	-29.400	27.804	2
+Nadrālā		IN	Uttar Pradesh	27.418	79.152	2
+Naprawa		PL	Lesser Poland	49.647	19.879	2
+Narol		PL	Subcarpathia	50.349	23.327	2
+Nakhl-e Ebrāhīmī		IR	Hormozgan	27.131	56.915	2
+Navajo		US	New Mexico	36.946	-107.063	2
+Nanlourougokaha		CI	Savanes District	9.526	-5.612	2
+Nafana		CI	Lacs District	7.606	-3.731	2
+Nailsworth		AU	South Australia	-34.884	138.606	2
+Natengboro		CI	Savanes District	8.849	-5.617	2
+Naholno-Tarasivka		UA	Luhansk	48.001	39.477	2
+Narlıca		TR	Bursa Province	40.386	29.481	2
+Nayn		IL	Northern District	32.630	35.349	2
+Nazna		RO	Mureș County	46.536	24.502	2
+Navesink		US	New Jersey	40.400	-74.035	2
+Nalliers		FR	Pays de la Loire	46.471	-1.030	2
+Nakara		AU	Northern Territory	-12.371	130.877	2
+Năeni		RO	Buzău County	45.100	26.483	2
+Naranjito		PR	Naranjito	18.301	-66.245	2
+Nagar		IN	Himachal Pradesh	32.138	77.174	2
+Narrows		US	Virginia	37.332	-80.811	2
+Nagel		DE	Bavaria	49.983	11.917	2
+Nagele		NL	Flevoland	52.644	5.725	2
+Naipu		RO	Giurgiu County	44.152	25.762	2
+Navarre		US	Ohio	40.724	-81.522	2
+Narsdorf		DE	Saxony	51.017	12.717	2
+Naveil		FR	Centre-Val de Loire	47.796	1.032	2
+Năruja		RO	Vrancea	45.833	26.783	2
+Nagycserkesz		HU	Szabolcs-Szatmár-Bereg	47.967	21.533	2
+Nadadouro		PT	Leiria	39.419	-9.191	2
+Nalého		CI	Savanes District	10.298	-5.723	2
+Nagambie		AU	Victoria	-36.785	145.154	2
+Nádasdladány		HU	Fejér	47.138	18.240	2
+Nadab		RO	Arad County	46.482	21.512	2
+Nakagawa		JP	Fukushima	37.472	139.529	2
+Nagounanvogo		CI	Savanes District	9.681	-5.518	2
+Nagycenk		HU	Győr-Moson-Sopron	47.604	16.697	2
+Nauendorf		DE	Saxony-Anhalt	51.602	11.885	2
+Nathalia		AU	Victoria	-36.058	145.204	2
+Nambe		US	New Mexico	35.893	-105.983	2
+Naboville		CI	Bas-Sassandra District	5.099	-6.615	2
+Naucelles		FR	Auvergne-Rhône-Alpes	44.959	2.419	2
+Natalicio Talavera		PY	Guairá	-25.654	-56.309	2
+Natta-Nord		CI	Montagnes	6.936	-8.105	2
+Nadlymanske		UA	Odesa	46.374	30.333	2
+Namasigüe		HN	Choluteca Department	13.205	-87.139	2
+Namasigüe	Namasiguee	HN	Choluteca Department	13.205	-87.139	2
+Navenne		FR	Bourgogne-Franche-Comté	47.609	6.162	2
+Nāghān-e Soflá		IR	Chaharmahal and Bakhtiari	31.524	50.757	2
+Napavine		US	Washington	46.575	-122.908	2
+Narbolia		IT	Sardinia	40.048	8.576	2
+Natoye		BE	Wallonia	50.343	5.058	2
+Nawerewere Village		KI	Gilbert Islands	1.364	173.139	2
+Nakatonbetsu		JP	Hokkaido	44.974	142.293	2
+Na Ywe Chaung		MM	Yangon	16.573	96.509	2
+Namiquipa		MX	Chihuahua	29.251	-107.413	2
+Narcao		IT	Sardinia	39.167	8.675	2
+Naşrābād		IR	Razavi Khorasan	34.817	59.825	2
+Nangakaha		CI	Savanes District	9.567	-5.522	2
+Nalogo		CI	Savanes District	10.150	-5.692	2
+Na‘an		IL	Central District	31.883	34.858	2
+Naklo		SI	Municipality of Naklo	46.273	14.317	2
+Nakusp		CA	British Columbia	50.250	-117.802	2
+Navalagamella		ES	Madrid	40.469	-4.123	2
+Nantiat		FR	New Aquitaine	46.009	1.173	2
+Nantzha		MX	Hidalgo	20.053	-99.369	2
+Nasavrky		CZ	Pardubice Region	49.844	15.805	2
+Naupan		MX	Puebla	20.231	-98.109	2
+Namahounondougou		CI	Vallée du Bandama District	8.127	-4.133	2
+Navia de Suarna		ES	Galicia	42.967	-7.000	2
+Nabagala		CI	Denguélé District	10.169	-7.660	2
+Nandayure		CR	Guanacaste Province	10.033	-85.200	2
+Navajo		US	New Mexico	35.900	-109.034	2
+Navassa		US	North Carolina	34.255	-78.007	2
+Nahr-e Mīān		IR	Markazi	33.999	49.208	2
+Naninne		BE	Wallonia	50.419	4.926	2
+Nashville		US	Michigan	42.603	-85.093	2
+Naizin		FR	Brittany	47.990	-2.833	2
+Naramata		CA	British Columbia	49.595	-119.594	2
+Nashua		US	Iowa	42.953	-92.536	2
+Nagyfüged		HU	Heves County	47.683	20.117	2
+Nagyfüged	Nagyfueged	HU	Heves County	47.683	20.117	2
+Nalles		IT	Trentino-Alto Adige	46.543	11.206	2
+Narciso Mendoza		MX	Morelos	18.874	-98.970	2
+Nanteuil		FR	New Aquitaine	46.412	-0.174	2
+Navarrete		MX	Nayarit	21.649	-105.115	2
+Nabodongo		CI	Zanzan District	7.888	-3.588	2
+Nakagawa		JP	Hokkaido	44.814	142.078	2
+Nasypne		UA	Crimea	45.053	35.294	2
+Navār		IR	Hamadan Province	35.349	49.056	2
+Navokaha		CI	Savanes District	9.268	-5.539	2
+Naikuli		IN	West Bengal	22.668	88.100	2
+Naarn im Machlande		AT	Upper Austria	48.226	14.608	2
+Nänikon		CH	Zurich	47.370	8.689	2
+Nauders		AT	Tyrol	46.889	10.501	2
+Narjābād		IR	East Azerbaijan	37.324	46.179	2
+Namatanai		PG	New Ireland	-3.664	152.441	2
+Narzole		IT	Piedmont	44.594	7.868	2
+Nasaguri		GE	Tbilisi	41.713	44.994	2
+Nat Yae Twin		MM	Yangon	16.608	95.969	2
+Nassian		CI	Savanes District	9.398	-4.480	2
+Napanee Downtown		CA	Ontario	44.248	-76.951	2
+Napsbury Park		GB	England	51.722	-0.313	2
+Nåntuna		SE	Uppsala	59.817	17.683	2
+Náklo		CZ	Olomouc Region	49.655	17.130	1
+Nadrichne		UA	Odesa	46.370	29.106	1
+Navariia		UA	Lviv	49.750	23.927	1
+Navas del Madroño		ES	Extremadura	39.623	-6.653	1
+Natalia		US	Texas	29.190	-98.863	1
+Narkevychi		UA	Khmelnytskyi	49.517	26.638	1
+Nauwigewauk		CA	New Brunswick	45.467	-65.899	1
+Nassandres		FR	Normandy	49.126	0.736	1
+Nassoulo		CI	Vallée du Bandama District	8.715	-4.739	1
+Navas de Oro		ES	Castille and León	41.196	-4.438	1
+Nawalakaha		CI	Savanes District	9.330	-5.645	1
+Nakło		PL	Opole Voivodeship	50.580	18.118	1
+Nanteuil-en-Vallée		FR	New Aquitaine	46.001	0.322	1
+Nanawale Estates		US	Hawaii	19.506	-154.912	1
+Namrūr		IR	East Azerbaijan	38.295	46.932	1
+Natívitas		MX	Tlaxcala	19.233	-98.315	1
+Nariz		PT	Aveiro	40.539	-8.591	1
+Nahrendorf		DE	Lower Saxony	53.174	10.814	1
+Nantucket		CA	Nova Scotia	44.675	-63.514	1
+Nages-et-Solorgues		FR	Occitanie	43.791	4.230	1
+Nagu		FI	Southwest Finland	60.194	21.910	1
+Narew		PL	Podlasie	52.914	23.520	1
+Nashotah		US	Wisconsin	43.098	-88.402	1
+Nailloux		FR	Occitanie	43.356	1.623	1
+Narince		TR	Adıyaman Province	37.859	38.445	1
+Nagafou		CI	Zanzan District	7.892	-3.076	1
+Nagykarácsony		HU	Fejér	46.871	18.772	1
+Nagatoyomachi		JP	Hokkaido	42.700	140.062	1
+Narsaq		GL	Kujalleq	60.913	-46.051	1
+Natalivka		UA	Zhytomyr Oblast	50.614	27.585	1
+Nádasd		HU	Vas County	46.968	16.611	1
+Naples		US	Texas	33.203	-94.680	1
+Nadlak		UA	Kirovohrad	48.732	31.130	1
+Nanmuping		CN	Hunan	27.311	109.679	1
+Nambira		CI	Savanes District	10.130	-5.903	1
+Naydenovka		UA	Crimea	45.271	34.449	1
+Näsum		SE	Skåne	56.177	14.497	1
+Näsum	Naesum	SE	Skåne	56.177	14.497	1
+Naolo-Sobara		CI	Vallée du Bandama District	8.500	-4.617	1
+Najaf		IR	North Khorasan	37.572	56.896	1
+Nanzdietschweiler		DE	Rheinland-Pfalz	49.450	7.450	1
+Navailles-Angos		FR	New Aquitaine	43.414	-0.342	1
+Navarrenx		FR	New Aquitaine	43.322	-0.760	1
+Namêche		BE	Wallonia	50.472	4.998	1
+Nasilava		BY	Minsk	54.304	26.782	1
+Napoleon		US	Michigan	42.161	-84.246	1
+Narek		AM	Ararat	40.000	44.665	1
+Năvodari		RO	Teleorman County	43.742	25.094	1
+Nanbékaha		CI	Savanes District	9.290	-5.687	1
+Nafanasienso		CI	Denguélé District	9.260	-7.436	1
+Natile Nuovo		IT	Calabria	38.186	16.085	1
+Narrawallee		AU	New South Wales	-35.312	150.464	1
+Nayabazar		IN	Sikkim	27.147	88.280	1
+Nămoloasa		RO	Galați County	45.536	27.552	1
+Naujaat		CA	Nunavut	66.529	-86.244	1
+Nacuche		MX	Yucatán	20.925	-88.296	1
+Nabiac		AU	New South Wales	-32.098	152.376	1
+Nariño		CO	Cundinamarca	4.398	-74.827	1
+Nain		CA	Newfoundland and Labrador	56.542	-61.695	1
+Naina Devi		IN	Himachal Pradesh	31.306	76.536	1
+Nauzontla		MX	Puebla	19.960	-97.603	1
+Nána		SK	Nitra Region	47.814	18.696	1
+Natoro		CI	Savanes District	10.180	-5.520	1
+Narciso Mendoza		MX	Chiapas	16.580	-92.989	1
+Nagata		JP	Kagoshima	30.395	130.425	1
+Natéré		CI	Vallée du Bandama District	8.100	-4.283	1
+Naima		MA	Oriental	34.603	-2.218	1
+Nalīvān		IR	West Azerbaijan	37.063	45.121	1
+Nanortalik		GL	Kujalleq	60.142	-45.241	1
+Nanacatlán		MX	Puebla	20.004	-97.676	1
+Nauroth		DE	Rheinland-Pfalz	50.699	7.875	1
+Nathan		AU	Queensland	-27.559	153.062	1
+Navalmanzano		ES	Castille and León	41.216	-4.256	1
+Nänikon / Nänikon (Dorfkern)		CH	Zurich	47.371	8.693	1
+Nänikon / Nänikon (Dorfkern)	Naenikon / Naenikon (Dorfkern)	CH	Zurich	47.371	8.693	1
+Nargis		FR	Centre-Val de Loire	48.111	2.756	1
+Napanoch		US	New York	41.744	-74.372	1
+Navalperal de Pinares		ES	Castille and León	40.594	-4.411	1
+Nagabaré		CI	Zanzan District	8.089	-3.197	1
+Nazzano		IT	Lazio	42.230	12.594	1
+Najaru		SD	Al Jazirah	14.472	33.248	1
+Nalžovské Hory		CZ	Plzeň Region	49.331	13.545	1
+Nazareno		AR	Salta	-22.510	-65.103	1
+Nadiyivka		UA	Dnipropetrovsk	48.229	34.754	1
+Naours		FR	Hauts-de-France	50.037	2.277	1
+Nasalilié		CI	Goh-Djiboua	5.944	-5.694	1
+Navur		AM	Tavush	40.867	45.342	1
+Nassau		US	New York	42.516	-73.610	1
+Nanum		AU	Queensland	-12.645	141.862	1
+Nauwalde		DE	Saxony	51.418	13.410	1
+Nagaro		SD	Al Jazirah	14.474	33.249	1
+Nauvoo		US	Illinois	40.550	-91.385	1
+Nagyrécse		HU	Zala County	46.490	17.052	1
+Nadiéta		CI	Sassandra-Marahoue	6.572	-5.821	1
+Nanbanakaha		CI	Vallée du Bandama District	8.910	-5.162	1
+Narborough		GB	England	52.683	0.583	1
+Narganá		PA	Guna Yala	9.444	-78.587	1
+Naddnipryanske		UA	Kherson	46.736	32.705	1
+Narayanpur		BD	Chittagong	23.650	91.158	1
+Nathewāl		IN	Punjab	31.163	75.692	1
+Nashville		US	Indiana	39.207	-86.251	1
+Nanéko		CI	Goh-Djiboua	5.547	-5.240	1
+Naustdal		NO	Vestland	61.511	5.717	1
+Natéré-Dioulasso		CI	Vallée du Bandama District	8.297	-4.324	1
+Nancray		FR	Bourgogne-Franche-Comté	47.245	6.183	1
+Nandékro		CI	Lacs District	7.311	-4.594	1
+Nahand		IR	East Azerbaijan	38.253	46.469	1
+Natternbach		AT	Upper Austria	48.397	13.750	1
+Nave San Rocco		IT	Trentino-Alto Adige	46.168	11.105	1
+Nahunta		US	Georgia	31.204	-81.981	1
+Narciso Mendoza		MX	Durango	24.013	-103.966	1
+Naso		IT	Sicily	38.122	14.787	1
+Nazia		CI	Goh-Djiboua	6.244	-6.021	1
+Naco		US	Arizona	31.335	-109.948	1
+Načeradec		CZ	Central Bohemia	49.610	14.906	1
+Namasélékaha		CI	Savanes District	8.885	-5.750	1
+Natalivka		UA	Zaporizhzhia	47.836	35.343	1
+Naniasso		CI	Savanes District	10.421	-6.479	1
+Nashville		US	Wisconsin	45.523	-89.025	1
+Nana Glen		AU	New South Wales	-30.133	153.017	1
+Naya Bāzār		IN	Sikkim	27.131	88.240	1
+Nadil		AZ	Goygol Rayon	40.739	46.291	1
+Nānvā		IR	Razavi Khorasan	36.666	57.500	1
+Nazirpur		BD	Mymensingh Division	24.661	91.216	1
+Nadăș		RO	Arad County	46.225	21.950	1
+Nadigbeu		CI	Sassandra-Marahoue	6.756	-6.907	1
+Naples		US	New York	42.615	-77.402	1
+Navedano		IT	Lombardy	45.755	9.095	1
+Nagla Panchi		IN	Uttar Pradesh	27.113	79.121	1
+Najd Al Tha'ub		YE	Laḩij	13.222	44.412	1
+Namayondougou		CI	Vallée du Bandama District	8.103	-4.117	1
+Naidăș		RO	Caraș-Severin County	44.881	21.591	1
+Navaleno		ES	Castille and León	41.838	-3.004	1
+Nanakri		CI	Savanes District	9.561	-5.831	1
+Nar Nar Goon		AU	Victoria	-38.082	145.570	1
+Nartháki		GR	Thessaly	39.243	22.487	1
+Nälden		SE	Jämtland	63.350	14.250	1
+Nälden	Naelden	SE	Jämtland	63.350	14.250	1
+Navīdeh		IR	Gilan Province	37.265	49.735	1
+Nácori Chico		MX	Sonora	29.687	-108.980	1
+Nat		IN	Punjab	31.085	75.553	1
+Natashino		UA	Crimea	45.408	33.273	1
+Naouna		CI	Denguélé District	10.328	-7.603	1
+Nazaret		MX	Chiapas	16.979	-91.913	1
+Napana		MX	Chiapas	17.512	-93.101	1
+Nashwauk		US	Minnesota	47.380	-93.168	1
+Nâves-Parmelan		FR	Auvergne-Rhône-Alpes	45.935	6.192	1
+Nackawic		CA	New Brunswick	45.997	-67.240	1
+Nārenjak		IR	Kurdistan Province	35.129	48.095	1
+Nalda		ES	La Rioja	42.335	-2.487	1
+Nantheuil		FR	New Aquitaine	45.414	0.944	1
+Nata Dosseupleu		CI	Montagnes	6.910	-8.294	1
+Nailchén		MX	Chiapas	16.872	-92.434	1
+Nagłowice		PL	Świętokrzyskie	50.678	20.107	1
+Nadbuzke		UA	Mykolaiv	46.996	31.860	1
+Nava		IT	Lombardy	45.762	9.363	1
+Nanan		CI	Lagunes District	5.975	-4.796	1
+Nane		CI	Bas-Sassandra District	4.659	-7.044	1
+Nanakaha		CI	Savanes District	9.368	-5.471	1
+Nanbatyouroukaha		CI	Savanes District	9.309	-5.522	1
+Nayland		GB	England	51.972	0.871	1
+Nah Neh Karān		IR	Ardabil Province	38.371	48.522	1
+Nava de Arévalo		ES	Castille and León	40.978	-4.776	1
+Nahalal		IL	Northern District	32.690	35.196	1
+Narmān		IR	Fars	27.502	53.011	1
+Naberezhne		UA	Odesa	46.577	30.695	1
+Natschbach		AT	Lower Austria	47.711	16.098	1
+Nannup		AU	Western Australia	-33.979	115.765	1
+Na Starom Majeri		SK	Trenčín Region	49.133	18.183	1
+Ñacunday		PY	Alto Paraná Department	-26.017	-54.767	1
+Näsviken		SE	Gävleborg	61.767	16.867	1
+Näsviken	Naesviken	SE	Gävleborg	61.767	16.867	1
+Nacaveba		MX	Sinaloa	25.762	-108.044	1
+Naives-Rosières		FR	Grand Est	48.783	5.217	1
+Nārkanda		IN	Himachal Pradesh	31.257	77.461	1
+Napton on the Hill		GB	England	52.249	-1.318	1
+Namık Kemal Mahallesi		TR	Iğdır	39.942	44.090	1
+Nărtești		RO	Galați County	46.013	27.408	1
+Nagybarca		HU	Borsod-Abaúj-Zemplén	48.250	20.533	1
+Nabédjakaha		CI	Vallée du Bandama District	8.766	-5.528	1
+Nappa Scar		GB	England	54.314	-2.057	1
+Navgarzan		TJ	Sughd	40.998	70.427	1
+Nant		FR	Occitanie	44.022	3.301	1
+Nazarje		SI	Municipality of Nazarje	46.319	14.950	1
+Natendorf		DE	Lower Saxony	53.080	10.470	1
+Napola		IT	Sicily	37.991	12.632	1
+Naalehu		US	Hawaii	19.068	-155.580	1
+Nangy		FR	Auvergne-Rhône-Alpes	46.155	6.306	1
+Napodiagouiné		CI	Montagnes	7.253	-7.684	1
+Navata		ES	Catalonia	42.224	2.861	1
+Natuashish		CA	Newfoundland and Labrador	55.916	-61.124	1
+Nadrupe		PT	Lisbon	39.238	-9.282	1
+Nayemont-les-Fosses		FR	Grand Est	48.297	7.007	1
+Nata		CI	Montagnes	7.293	-8.297	1
+Nacaxtle		MX	Veracruz	18.155	-95.059	1
+Nacatongo		MX	Morelos	18.945	-98.980	1
+Naşīrābād		IR	Fars	28.282	55.212	1
+Nănești		RO	Bacău County	46.455	27.114	1
+Nachi Cocom		MX	Quintana Roo	18.483	-88.751	1
+Nassington		GB	England	52.553	-0.434	1
+Nasīmābād		IR	Isfahan	32.809	50.947	1
+Nave		IT	Friuli Venezia Giulia	45.979	12.503	1
+Nănești		RO	Maramureş	47.838	24.011	1
+Násedlovice		CZ	South Moravian	49.012	16.960	1
+Namdrik		MH	Namdrik Atoll	5.599	168.103	1
+Nazas (Las Lagartijas)		MX	Durango	25.630	-103.459	1
+Nadișu Hododului		RO	Satu Mare County	47.400	22.999	1
+Naches		US	Washington	46.731	-120.700	1
+Nançay		FR	Centre-Val de Loire	47.350	2.193	1
+Nanikai Village		KI	Gilbert Islands	1.330	172.998	1
+Nămăești		RO	Arges	45.305	25.113	1
+Nazarcea		RO	Constanța County	44.228	28.438	1
+Nawton		GB	England	54.255	-0.992	1
+Nadrichne		UA	Ternopil	49.534	24.960	1
+Nānesā’		IR	East Azerbaijan	37.431	45.925	1
+Napoleon		US	North Dakota	46.508	-99.771	1
+Narewka		PL	Podlasie	52.833	23.763	1
+Nävekvarn		SE	Södermanland	58.633	16.800	1
+Nävekvarn	Naevekvarn	SE	Södermanland	58.633	16.800	1
+Nanaj		IR	Hamadan Province	34.420	48.754	1
+Navidad		MX	Nuevo León	25.071	-100.603	1
+Najac		FR	Occitanie	44.220	1.979	1
+Nafambéni		CI	Zanzan District	8.249	-2.709	1
+Nakkaş		TR	Istanbul	41.187	28.556	1
+Naujamiestis		LT	Panevėžys	55.687	24.154	1
+Nadtochiyi		UA	Kharkiv	49.968	36.071	1
+Navalafuente		ES	Madrid	40.821	-3.673	1
+Nagyhangács		HU	Budapest	47.455	19.222	1
+Nazarly		TM	Ahal	38.161	58.386	1
+Nadějkov		CZ	South Bohemian Region	49.503	14.479	1
+Naranjal Poniente		MX	Quintana Roo	19.362	-88.460	1
+Ñado Buenavista		MX	México	20.059	-99.859	1
+Nakao		JP	Nagano	36.060	138.559	1
+Nandala		CI	Woroba	8.095	-6.417	1
+Nakučani		RS	Central Serbia	44.601	19.667	1
+Navès		FR	Occitanie	43.566	2.223	1
+Nanteau-sur-Lunain		FR	Île-de-France	48.257	2.811	1
+Nakanoshima		JP	Kagoshima	29.867	129.867	1
+Nahui Ollin [Fraccionamiento]		MX	Querétaro	20.505	-99.889	1
+Nangtaw		MM	Shan State	21.772	98.876	1
+Nar Nar Goon North		AU	Victoria	-38.017	145.567	1
+Naszacowice		PL	Lesser Poland	49.564	20.556	1
+Navezuelas		ES	Extremadura	39.509	-5.438	1
+Napi Headquarters		US	New Mexico	36.652	-108.218	1
+Nahliel		IL		31.974	35.140	1
+Nāv		IR	Kurdistan Province	35.180	46.344	1
+Nauchnyi		UA	Crimea	44.726	34.012	1
+Nagibin		RU	Rostov	49.567	40.553	1
+Naẖala		IL	Southern District	31.659	34.794	1
+Napoala		MX	Veracruz	19.904	-97.224	1
+Nadezhdivka		UA	Odesa	45.799	29.435	1
+Nahapetavan		AM	Shirak	40.608	44.016	1
+Nalyvayka		UA	Kirovohrad	48.397	30.560	1
+Nandé Klokro		CI	Lacs District	7.449	-4.576	1
+Namak Chal		IR	Māzandarān	36.833	53.367	1
+Navamorcuende		ES	Castille-La Mancha	40.157	-4.786	1
+Nazewekaha		CI	Savanes District	8.958	-6.032	1
+Nagydobsza		HU	Baranya	46.033	17.667	1
+Nazlat ash Shaykh Zayd		PS	West Bank	32.462	35.175	1
+Navobaxia		MX	Sonora	26.834	-109.672	1
+Nacaxtlán		MX	Guerrero	17.200	-99.299	1
+Nachauc		MX	Chiapas	16.856	-92.797	1
+Naujac-sur-Mer		FR	New Aquitaine	45.255	-1.025	1
+Nauroy		FR	Hauts-de-France	49.953	3.255	1
+Naseby		GB	England	52.394	-0.989	1
+Naẖsholim		IL	Haifa	32.614	34.920	1
+Nagornyy		RU	Yaroslavl Oblast	57.561	39.838	1
+Nahirna		UA	Cherkasy	49.211	30.289	1
+Návojná		CZ	Zlín	49.108	18.053	1
+Nădejdea		RO	Harghita County	46.496	25.840	1
+Navutoka		TO	Tongatapu	-21.117	-175.100	1
+Nauta		PE	San Martín Department	-6.655	-76.731	1
+Nazza		DE	Thuringia	51.115	10.335	1
+Natal’yewsk		BY	Minsk	53.727	28.433	1
+Naranjitos		PE	Amazonas	-5.818	-78.276	1
+Natividad Pechuag		MX	Chiapas	17.108	-92.618	1
+Nakala		CI	Vallée du Bandama District	8.462	-4.269	1
+Nanacamila		MX	Puebla	20.010	-98.118	1
+Natzwiller		FR	Grand Est	48.438	7.257	1
+Najjār Deh		IR	Māzandarān	36.611	51.571	1
+Ňárad		SK	Trnava Region	47.834	17.612	1
+Nastasiyivka		UA	Odesa	47.546	30.405	1
+Nagabaré		CI	Zanzan District	8.136	-2.941	1
+Napperby		AU	South Australia	-33.157	138.116	1
+Naves		FR	Hauts-de-France	50.203	3.317	1
+Nandax		FR	Auvergne-Rhône-Alpes	46.098	4.166	1
+Naillat		FR	New Aquitaine	46.264	1.637	1
+Navajas		ES	Valencia	39.883	-0.500	1
+Napoleonville		US	Louisiana	29.940	-91.025	1
+Nām Kūl		IR	Lorestan Province	33.383	47.209	1
+Namur		CA	Quebec	45.900	-74.933	1
+Navonongokaha		CI	Savanes District	9.331	-5.557	1
+Ňárad		SK	Trnava Region	47.833	17.617	1
+Nakolec		MK	Resen	40.893	21.107	1
+Naisey-les-Granges		FR	Bourgogne-Franche-Comté	47.217	6.250	1
+Navasfrías		ES	Castille and León	40.297	-6.820	1
+Navacoyán		MX	Durango	24.051	-104.548	1
+Nack		DE	Rheinland-Pfalz	49.746	8.003	1
+Nagbélékaha		CI	Savanes District	9.228	-6.102	1
+Naylor		US	Missouri	36.575	-90.604	1
+Nakło		PL	Silesia	50.656	19.726	1
+Navolato		MX	Sonora	27.034	-109.568	1
+Naẖshon		IL	Jerusalem	31.831	34.955	1
+Nadiya		UA	Odesa	46.226	29.650	1
+Nachtsheim		DE	Rheinland-Pfalz	50.317	7.067	1
+Näre		TM	Balkan	38.449	56.359	1
+Näre	Naere	TM	Balkan	38.449	56.359	1
+Nātna		BD	Khulna Division	23.755	89.015	1
+Naẖam		IL	Jerusalem	31.767	35.004	1
+Nakano		JP	Okinawa	25.946	131.311	1
+Natchez		US	Louisiana	31.675	-93.045	1
+Nanton		FR	Bourgogne-Franche-Comté	46.620	4.817	1
+Natividad		MX	Oaxaca	17.298	-96.432	1
+Nadrin		BE	Wallonia	50.164	5.678	1
+Naranjillos		MX	Veracruz	19.546	-96.977	1
+Naytahwaush		US	Minnesota	47.263	-95.626	1
+Narta		HR	Bjelovar-Bilogora	45.833	16.786	1
+Narlıdere		TR	Bitlis	38.227	41.890	1
+Năoiu		RO	Cluj County	46.764	24.102	1
+Nazareth		MX	Chiapas	17.372	-91.949	1
+Nanzintla		MX	Guerrero	17.335	-99.098	1
+Nasanār		IR	Kurdistan Province	35.174	46.567	1
+Nagornskiy		RU	Perm Krai	58.769	57.546	1
+Nandrin		BE	Wallonia	50.507	5.419	1
+Narcastet		FR	New Aquitaine	43.251	-0.320	1
+Nanbirgèkaha		CI	Savanes District	9.532	-5.187	1
+Nafar Kheyl		IR	Māzandarān	36.467	52.450	1
+Naranjal		PA	Panamá	9.133	-79.229	1
+Naranjo de Chila		MX	Michoacán	18.921	-102.621	1
+Nashirabad		IN	Maharashtra	20.586	77.153	1
+Naknek		US	Alaska	58.728	-157.014	1
+Nanayatla		MX	Hidalgo	20.824	-98.262	1
+Naundorf		DE	Thuringia	50.710	11.410	1
+Naujan-et-Postiac		FR	New Aquitaine	44.789	-0.182	1
+Năsal		RO	Cluj County	46.944	24.112	1
+Napoleons		AU	Victoria	-37.667	143.833	1
+Nagatachō		JP	Tokyo	35.679	139.740	1
+Nasırlı		TR	Düzce	40.923	31.224	1
+Nanom		BF	Plateau-Central	12.100	-0.717	1
+Naturita		US	Colorado	38.218	-108.569	1
+Näsåker		SE	Västernorrland	63.444	16.902	1
+Näsåker	Naesaker	SE	Västernorrland	63.444	16.902	1
+Nantgaredig		GB	Wales	51.871	-4.189	1
+Nantilly		FR	Bourgogne-Franche-Comté	47.458	5.527	1
+Napízaro		MX	Michoacán	19.597	-101.693	1
+Naranjito de Copal		MX	Nayarit	21.622	-104.567	1
+Nakło		PL	Subcarpathia	49.878	22.961	1
+Nagelsti		DK	Zealand	54.748	11.845	1
+Navas de Jorquera		ES	Castille-La Mancha	39.283	-1.717	1
+Nalžovice		CZ	Central Bohemia	49.699	14.371	1
+Nannhausen		DE	Rheinland-Pfalz	49.967	7.483	1
+Načešice		CZ	Pardubice Region	49.941	15.629	1
+Nangwarry		AU	South Australia	-37.546	140.815	1
+Nainville-les-Roches		FR	Île-de-France	48.506	2.495	1
+Naranjo		MX	Chiapas	17.288	-93.221	1
+Nachdemsee		AT	Upper Austria	47.872	13.765	1
+Narcy		FR	Bourgogne-Franche-Comté	47.237	3.069	1
+Nattages		FR	Auvergne-Rhône-Alpes	45.731	5.764	1
+Nahoryany		UA	Chernivtsi	48.543	26.799	1
+Nanteuil-sur-Marne		FR	Île-de-France	48.978	3.220	1
+Nasbinals		FR	Occitanie	44.662	3.046	1
+Navarro		PE	San Martín Department	-6.333	-75.750	0
+Navalmoral		ES	Castille and León	40.460	-4.769	0
+Nardodipace		IT	Calabria	38.474	16.343	0
+Nattenheim		DE	Rheinland-Pfalz	50.017	6.517	0
+Nanno		IT	Trentino-Alto Adige	46.315	11.047	0
+Navalvillar de Ibor		ES	Extremadura	39.584	-5.413	0
+Naunheim		DE	Rheinland-Pfalz	50.250	7.317	0
+Navarrevisca		ES	Castille and León	40.364	-4.894	0
+Navalosa		ES	Castille and León	40.402	-4.930	0
+Navas de Estena		ES	Castille-La Mancha	39.495	-4.522	0
+Navelli		IT	Abruzzo	42.237	13.730	0
+Naván		PE	Lima region	-10.839	-77.011	0
+Navales		ES	Castille and León	40.789	-5.479	0
+Navafría		ES	Castille and León	41.055	-3.825	0
+Nauendorf		DE	Thuringia	50.895	11.181	0
+Navatalgordo		ES	Castille and León	40.415	-4.872	0
+Naval		ES	Aragon	42.195	0.152	0
+Navalacruz		ES	Castille and León	40.440	-4.931	0
+Navarredonda de la Rinconada		ES	Castille and León	40.607	-6.012	0
+Nanchoc		PE	Cajamarca Department	-6.960	-79.242	0
+Navalpino		ES	Castille-La Mancha	39.226	-4.591	0
+Narros de Matalayegua		ES	Castille and León	40.699	-5.927	0
+Navianos de Valverde		ES	Castille and León	41.953	-5.818	0
+Nava de Roa		ES	Castille and León	41.613	-3.964	0
+Naas		AT	Styria	47.254	15.601	0
+Naruszewo		PL	Mazovia	52.527	20.352	0
+Navahondilla		ES	Castille and León	40.325	-4.497	0
+Narros del Castillo		ES	Castille and León	40.859	-5.060	0
+Navaridas		ES	Basque Country	42.546	-2.627	0
+Navascués		ES	Navarre	42.718	-1.117	0
+Nava de Sotrobal		ES	Castille and León	40.890	-5.286	0
+Nausitz		DE	Thuringia	51.317	11.333	0
+Napari Village		KI	Line Islands	3.908	-159.388	0
+Nasino-Borgo		IT	Liguria	44.114	8.032	0
+Navacepedilla de Corneja		ES	Castille and León	40.486	-5.184	0
+Nava de Francia		ES	Castille and León	40.536	-6.116	0
+Navacarros		ES	Castille and León	40.398	-5.714	0
+Narros de Saldueña		ES	Castille and León	40.873	-4.869	0
+Navalilla		ES	Castille and León	41.341	-3.932	0
+Narrillos del Álamo		ES	Castille and León	40.567	-5.466	0
+Nava del Barco		ES	Castille and León	40.293	-5.540	0
+Navalperal de Tormes		ES	Castille and León	40.353	-5.301	0
+Navares de Enmedio		ES	Castille and León	41.381	-3.723	0
+Navamorales		ES	Castille and León	40.476	-5.479	0
+Nava de Béjar		ES	Castille and León	40.475	-5.679	0
+Narboneta		ES	Castille-La Mancha	39.750	-1.467	0
+Navatejares		ES	Castille and León	40.336	-5.532	0
+Nafría de Ucero		ES	Castille and León	41.723	-3.095	0
+Nausnitz		DE	Thuringia	50.950	11.733	0
+Navaescurial		ES	Castille and León	40.472	-5.278	0
+Navares de Ayuso		ES	Castille and León	41.374	-3.707	0
+Navalmoralejo		ES	Castille-La Mancha	39.739	-5.144	0
+Narrillos del Rebollar		ES	Castille and León	40.665	-4.966	0
+Navalmoral de Béjar		ES	Castille and León	40.423	-5.783	0
+Navadijos		ES	Castille and León	40.425	-5.083	0
+Nazar		ES	Navarre	42.637	-2.280	0
+Navardún		ES	Aragon	42.513	-1.148	0
+Narros		ES	Castille and León	41.849	-2.295	0
+Navaquesera		ES	Castille and León	40.426	-4.911	0
+Navas de Bureba		ES	Castille and León	42.681	-3.327	0
+Narros del Puerto		ES	Castille and León	40.541	-4.993	0
+Nasingen		DE	Rheinland-Pfalz	49.967	6.250	0
+Namlos		AT	Tyrol	47.350	10.667	0
+Navares de las Cuevas		ES	Castille and León	41.414	-3.751	0
+Navajún		ES	La Rioja	41.967	-2.100	0
+Naglići		HR	Primorje-Gorski Kotar	45.512	14.923	0
+Na Bon		TH	Nakhon Si Thammarat	8.262	99.595	0
+Na Chaluai		TH	Ubon Ratchathani	14.520	105.245	0
+Na Chueak		TH	Maha Sarakham	15.793	103.032	0
+Na Dun		TH	Maha Sarakham	15.717	103.228	0
+Na Haeo		TH	Loei	17.485	101.068	0
+Na Kae		TH	Nakhon Phanom	16.946	104.501	0
+Na Khu		TH	Kalasin	16.764	104.026	0
+Na Kluea		TH	Chon Buri	12.962	100.897	0
+Na Mon		TH	Kalasin	16.577	103.787	0
+Na Muen		TH	Nan	18.189	100.660	0
+Na Noi		TH	Nan	18.326	100.714	0
+Na Pho		TH	Buriram	15.641	102.955	0
+Na Tan		TH	Ubon Ratchathani	15.897	105.293	0
+Na Thawi		TH	Songkhla	6.742	100.691	0
+Na Thom		TH	Nakhon Phanom	17.785	104.091	0
+Na Wang		TH	Nong Bua Lamphu	17.324	102.078	0
+Na Yai Am		TH	Chanthaburi	12.782	101.822	0
+Na Yia		TH	Ubon Ratchathani	15.064	105.060	0
+Na Yong		TH	Trang	7.562	99.695	0
+Na Yung		TH	Udon Thani	17.897	102.150	0
+Nabas		PH	Western Visayas	11.831	122.087	0
+Nabou		GN	Kankan Region	11.983	-9.533	0
+Nabón		EC	Azuay	-3.339	-79.066	0
+Nae		ID	West Nusa Tenggara	-8.565	118.982	0
+Naebugis		ID	West Nusa Tenggara	-8.577	119.007	0
+Naekan		ID	East Java	-6.926	113.741	0
+Naensaet		ID	East Nusa Tenggara	-9.986	124.332	0
+Naga		ID	East Java	-7.044	113.693	0
+Nagaoka		JP	Kyoto	34.931	135.692	0
+Nagara Tengah		ID	West Java	-7.193	107.884	0
+Nagaracinta		ID	West Java	-7.293	107.814	0
+Nagarakembang		ID	West Java	-7.040	108.334	0
+Nagarasari		ID	West Java	-7.300	108.221	0
+Nagasari		ID	West Java	-7.372	106.959	0
+Nagir		PK	Gilgit-Baltistan	36.275	74.720	0
+Nagqu		CN	Tibet	31.403	92.003	0
+Nagrak		ID	West Java	-6.895	106.465	0
+Nagrak		ID	West Java	-7.336	106.553	0
+Nagrak		ID	West Java	-7.446	107.596	0
+Nagrak		ID	West Java	-7.563	108.695	0
+Nagraksari		ID	West Java	-7.279	106.623	0
+Nagreg		ID	Banten	-6.219	106.089	0
+Nagreg		ID	Banten	-6.256	106.006	0
+Nagrog		ID	Banten	-6.318	106.034	0
+Nagrog		ID	West Java	-7.035	107.230	0
+Nagrog		ID	West Java	-7.390	108.030	0
+Nagrog		ID	West Java	-7.660	107.984	0
+Nagrog Wetan		ID	West Java	-7.207	107.947	0
+Nagrok		ID	West Java	-7.375	108.165	0
+Nagréongo		BF	Plateau-Central	12.478	-1.201	0
+Naguanagua		VE	Carabobo	10.256	-68.016	0
+Naguilian		PH	Ilocos	16.534	120.397	0
+Nagwol		KR	Jeollanam-do	35.202	126.138	0
+Nahanni Butte		CA	Northwest Territories	61.033	-123.386	0
+Nahaping		CN	Yunnan	28.432	103.858	0
+Nahirianka		UA	Ternopil	48.938	25.739	0
+Nahuo		CN	Guangdong	21.891	111.239	0
+Nahura		ID	East Nusa Tenggara	-10.461	121.870	0
+Naibonat		ID	East Nusa Tenggara	-10.103	123.826	0
+Naifalo		ID	East Nusa Tenggara	-9.976	123.873	0
+Naiguatá		VE	Vargas	10.620	-66.738	0
+Naikan		ID	East Java	-6.917	113.753	0
+Naikolan		ID	East Nusa Tenggara	-10.052	123.921	0
+Naikoten Dua		ID	East Nusa Tenggara	-10.173	123.598	0
+Nailung		CN	Tibet	29.114	93.869	0
+Naimata		ID	East Nusa Tenggara	-10.184	123.641	0
+Naiola		ID	East Nusa Tenggara	-9.548	124.505	0
+Naip		ID	East Nusa Tenggara	-10.038	124.343	0
+Najasa		CU	Camagüey	21.072	-77.744	0
+Najd al Jamā‘ī		YE	Ibb Governorate	13.916	44.324	0
+Najeng		ID	West Java	-7.236	106.950	0
+Naji		CN	Guangdong	22.121	112.160	0
+Najiaying		CN	Yunnan	24.183	102.739	0
+Naka		NG	Benue State	7.583	8.204	0
+Nakajah		ID	East Java	-6.946	112.911	0
+Nakapiripirit		UG	Northern Region	1.917	34.783	0
+Nakaseke		UG	Central Region	0.752	32.385	0
+Nakatsu		JP	Oita	33.462	131.142	0
+Naketa		CN	Inner Mongolia	48.402	123.209	0
+Nakhon Chai Si		TH	Nakhon Pathom	13.801	100.185	0
+Nalec		ES	Catalonia	41.550	1.117	0
+Nalinggou		CN	Inner Mongolia	40.998	111.162	0
+Nam		CN	Tibet	29.468	90.930	0
+Nam Giang		VN	Ninh Binh	20.333	106.178	0
+Nam Khun		TH	Ubon Ratchathani	14.584	104.925	0
+Nam Kliang		TH	Si Sa Ket	14.927	104.513	0
+Nam Nao		TH	Phetchabun	16.768	101.669	0
+Nam Pat		TH	Uttaradit	17.728	100.684	0
+Nam Phong		TH	Khon Kaen	16.702	102.856	0
+Nam Sách		VN	Hai Phong	20.992	106.336	0
+Nam Đàn		VN	Nghệ An Province	18.728	105.498	0
+Nam Đàn	Nam GJan	VN	Nghệ An Province	18.728	105.498	0
+Namacunde		AO	Cunene	-17.306	15.845	0
+Namaqie		CN	Tibet	31.534	91.417	0
+Namayingo		UG	Eastern Region	0.240	33.885	0
+Nambacola		EC	Loja	-4.141	-79.431	0
+Nambak Tengah		ID	East Java	-8.009	111.446	0
+Namballe		PE	Cajamarca Department	-5.004	-79.089	0
+Nambo		ID	Banten	-6.492	105.951	0
+Namir		MN	Uvs Province	49.106	91.718	0
+Namling		CN	Tibet	29.685	89.096	0
+Nammyeon		KR	Gyeongsangnam-do	34.772	127.887	0
+Nammyeon		KR	Jeollanam-do	35.008	127.096	0
+Namoluk		FM	Chuuk	5.924	153.152	0
+Namora		PE	Cajamarca Department	-7.202	-78.325	0
+Namosain		ID	East Nusa Tenggara	-10.173	123.558	0
+Nampera		ID	East Java	-7.158	113.555	0
+Namsai		CN	Qinghai	32.786	95.615	0
+Namsan		KP	North Hamgyong	42.228	129.254	0
+Namsskogan		NO	Trøndelag	64.929	13.160	0
+Nana Candundo		AO	Moxico	-11.516	23.016	0
+Nanbao		CN	Hainan	19.682	109.596	0
+Nancai		CN	Beijing	40.136	116.696	0
+Nancha		CN	Gansu	40.410	95.663	0
+Nanchangshan		CN	Shandong	37.915	120.732	0
+Nanchangshan		CN	Shandong	37.930	120.729	0
+Nanchansi		CN	Jiangsu	31.562	120.300	0
+Nancheng		CN	Chongqing	29.835	106.052	0
+Nancheng		CN	Fujian	25.637	118.384	0
+Nancheng		CN	Guangdong	23.025	113.744	0
+Nancheng		CN	Hubei	31.208	113.697	0
+Nancheng		CN	Jiangsu	34.562	119.224	0
+Nancheng		CN	Zhejiang	28.612	121.263	0
+Nancova		AO	Cubango	-16.390	18.987	0
+Nancun		CN	Guangdong	23.014	113.389	0
+Nancun		CN	Hebei	38.062	114.637	0
+Nancun		CN	Jiangxi	27.310	115.920	0
+Nancun		CN	Shanxi	35.464	112.796	0
+Nandan		CN	Guangxi	24.982	107.542	0
+Nandashan		CN	Hunan	29.012	112.714	0
+Nandayue		CN	Hebei	38.475	114.791	0
+Nandian		CN	Hebei	38.386	114.127	0
+Nandiantou		CN	Hebei	38.721	114.897	0
+Nandianzi		CN	Liaoning	41.282	124.370	0
+Nandiao		CN	Guangdong	21.252	110.446	0
+Nandong		CN	Hebei	38.103	114.758	0
+Nandu		CN	Jiangsu	31.428	119.373	0
+Nandu		CN	Jiangsu	31.442	119.329	0
+Nandulehe		CN	Beijing	40.171	117.213	0
+Nanfang		CN	Shaanxi	34.709	108.333	0
+Nanfaxin		CN	Beijing	40.121	116.603	0
+Nanfeng		CN	Anhui	31.069	119.215	0
+Nanfeng		CN	Gansu	38.314	100.884	0
+Nanfeng		CN	Jiangsu	31.880	120.665	0
+Nanfeng		CN	Jiangxi	29.263	116.561	0
+Nanfeng		CN	Zhejiang	28.859	120.737	0
+Nanga Bulik		ID	Central Kalimantan	-2.162	111.489	0
+Nangabere		ID	East Nusa Tenggara	-8.817	119.965	0
+Nangah Pinoh		ID	West Kalimantan	-0.333	111.733	0
+Nangahale		ID	East Nusa Tenggara	-8.559	122.507	0
+Nangahaledoi		ID	East Nusa Tenggara	-8.633	122.319	0
+Nangahure		ID	East Nusa Tenggara	-8.570	122.166	0
+Nangahurebukitpermai		ID	East Nusa Tenggara	-8.563	122.159	0
+Nangakeo		ID	East Nusa Tenggara	-8.795	121.568	0
+Nangalili		ID	East Nusa Tenggara	-8.777	120.131	0
+Nangalimang		ID	East Nusa Tenggara	-8.647	122.206	0
+Nangan		CN	Guizhou	28.277	107.883	0
+Nangang		CN	Guangdong	23.101	113.542	0
+Nangang		CN	Jiangsu	34.244	119.144	0
+Nangang		CN	Jiangxi	28.090	114.842	0
+Nanganumba		ID	East Nusa Tenggara	-8.470	121.223	0
+Nangaoqiao		CN	Zhejiang	30.921	120.098	0
+Nangapanda		ID	East Nusa Tenggara	-8.793	121.469	0
+Nangaraba		ID	West Nusa Tenggara	-8.315	118.768	0
+Nangaroro		ID	East Nusa Tenggara	-8.787	121.392	0
+Nangela		ID	West Java	-7.206	108.536	0
+Nanger		ID	East Java	-6.984	113.307	0
+Nangerang		ID	West Java	-7.110	106.799	0
+Nangerang		ID	West Java	-7.236	107.921	0
+Nangerang		ID	West Java	-7.756	108.225	0
+Nangewer		ID	West Java	-7.249	108.407	0
+Nangewer		ID	West Java	-7.314	108.070	0
+Nanggela		ID	West Java	-7.133	108.132	0
+Nanggela		ID	West Java	-7.242	108.196	0
+Nangger		ID	East Java	-7.033	113.633	0
+Nanggewer		ID	West Java	-7.102	108.163	0
+Nanggorak		ID	West Java	-7.316	108.100	0
+Nangka		ID	West Java	-7.007	108.471	0
+Nangkapayung		ID	West Java	-7.460	107.922	0
+Nangkaruka		ID	West Java	-7.433	107.646	0
+Nangkasari		ID	West Java	-7.098	107.883	0
+Nangkasari		ID	West Java	-7.527	108.177	0
+Nangoh		ID	West Java	-7.644	107.723	0
+Nangoh Tonggoh		ID	West Java	-7.267	107.848	0
+Nangtang		ID	West Java	-7.348	107.987	0
+Nangu		CN	Gansu	38.539	100.460	0
+Nanguan		CN	Jilin	43.862	125.343	0
+Nanguzhuang		CN	Henan	33.900	112.877	0
+Nangxian		CN	Tibet	29.047	93.088	0
+Nanhai		CN	Fujian	25.376	119.718	0
+Nanhai		CN	Guangdong	21.473	111.027	0
+Nanhai		CN	Hubei	30.128	111.778	0
+Nanhe		CN	Hubei	30.493	113.774	0
+Nanhe		CN	Hubei	30.593	115.630	0
+Nanhe		CN	Hubei	32.173	111.509	0
+Nanhe		CN	Jiangsu	34.250	119.767	0
+Nanheng		CN	Jiangxi	24.702	114.798	0
+Nanhezhong		CN	Shanxi	39.485	113.257	0
+Nanhu		CN	Gansu	35.338	105.960	0
+Nanhu		CN	Hubei	31.169	114.998	0
+Nanhua		CN	Gansu	39.317	99.783	0
+Nanhuang		CN	Shandong	36.978	121.792	0
+Nanhuatang		CN	Hubei	33.116	110.910	0
+Nanjia		CN	Shanxi	35.811	111.367	0
+Nanjiang		CN	Sichuan	32.354	106.832	0
+Nanjiangkou		CN	Guangdong	23.126	111.810	0
+Nanjiao		CN	Beijing	39.765	115.840	0
+Nanjiao		CN	Hubei	31.713	113.350	0
+Nanjie		CN	Fujian	26.087	119.290	0
+Nanjie		CN	Gansu	35.736	107.635	0
+Nanjie		CN	Gansu	38.955	100.472	0
+Nanjie		CN	Guangdong	23.634	112.435	0
+Nanjie		CN	Liaoning	41.018	119.052	0
+Nanjie		CN	Shanxi	35.427	111.308	0
+Nanjing		CN	Guangdong	23.340	116.297	0
+Nanjing		CN	Jiangxi	24.686	114.401	0
+Nankai		CN	Hainan	19.080	109.409	0
+Nankang		CN	Gansu	33.658	105.885	0
+Nankang		CN	Jiangxi	29.447	116.041	0
+Nankeng		CN	Jiangxi	26.604	115.668	0
+Nankou		CN	Beijing	40.236	116.125	0
+Nankou		CN	Fujian	26.626	117.418	0
+Nankou		CN	Guangdong	24.274	115.988	0
+Nankou		CN	Hubei	29.751	112.331	0
+Nankouqian		CN	Liaoning	41.987	124.601	0
+Nankun		CN	Hainan	19.321	109.942	0
+Nanlang		CN	Guangdong	22.492	113.537	0
+Nanle		CN	Henan	36.073	115.199	0
+Nanlin		CN	Hainan	18.413	109.609	0
+Nanling		CN	Fujian	25.771	119.496	0
+Nanling		CN	Guangdong	23.322	115.406	0
+Nanlinqiao		CN	Hubei	29.572	114.348	0
+Nanlou		CN	Hebei	38.268	114.547	0
+Nanlu		CN	Zhejiang	30.641	119.872	0
+Nanlü		CN	Hainan	19.250	110.075	0
+Nanlü	Nanlue	CN	Hainan	19.250	110.075	0
+Nanmeng		CN	Hebei	38.206	114.776	0
+Nanmenxia		CN	Qinghai	36.991	101.907	0
+Nanmiao		CN	Jiangxi	27.688	114.413	0
+Nanmo		CN	Jiangsu	32.595	120.277	0
+Nanmu		CN	Guangdong	25.162	114.556	0
+Nanmu		CN	Hunan	28.881	110.910	0
+Nanmu		CN	Jiangxi	27.988	114.166	0
+Nanni		CN	Tibet	28.824	89.651	0
+Nanniu		CN	Hebei	38.197	114.641	0
+Nanpi		CN	Hebei	38.041	116.695	0
+Nanping		CN	Chongqing	29.541	106.588	0
+Nanping		CN	Guangdong	22.226	113.497	0
+Nanping		CN	Hubei	29.909	112.074	0
+Nanping		CN	Hubei	30.431	108.794	0
+Nanping		CN	Hunan	29.067	111.686	0
+Nanping		CN	Jilin	42.263	129.204	0
+Nanping		CN	Shaanxi	33.015	106.390	0
+Nanpinggang		CN	Hunan	29.065	111.685	0
+Nanpu		CN	Fujian	24.255	117.546	0
+Nanqi		CN	Guangdong	24.725	116.314	0
+Nanqiao		CN	Guangdong	21.268	110.359	0
+Nanqiao		CN	Hainan	18.674	110.142	0
+Nanqiao		CN	Hebei	38.515	114.562	0
+Nanqiao		CN	Hunan	28.738	114.072	0
+Nanqiao		CN	Jiangxi	24.794	115.715	0
+Nanqiu		CN	Gansu	36.900	106.723	0
+Nanquan		CN	Shanxi	39.420	113.177	0
+Nanri		CN	Fujian	25.217	119.478	0
+Nansan		CN	Guangdong	21.152	110.551	0
+Nansan		CN	Yunnan	23.796	98.804	0
+Nansha		CN	Guangdong	22.804	113.568	0
+Nansha		CN	Jiangsu	32.173	120.220	0
+Nansha		CN	Yunnan	23.180	102.833	0
+Nanshan		CN	Fujian	25.599	116.496	0
+Nanshan		CN	Fujian	26.620	118.325	0
+Nanshan		CN	Guangdong	20.313	110.164	0
+Nanshan		CN	Guangdong	23.490	115.967	0
+Nanshan		CN	Heilongjiang	47.313	130.280	0
+Nanshan		CN	Jiangxi	28.803	118.085	0
+Nanshanping		CN	Hunan	29.317	110.894	0
+Nanshao		CN	Beijing	40.206	116.280	0
+Nanshe		CN	Shaanxi	34.773	109.111	0
+Nansheng		CN	Guangdong	21.733	110.708	0
+Nansheng		CN	Guangdong	22.828	112.062	0
+Nansheng		CN	Hainan	18.728	109.597	0
+Nanshenzao		CN	Jiangsu	32.783	120.533	0
+Nanshi		CN	Shaanxi	34.360	108.462	0
+Nanshi		CN	Shaanxi	34.651	109.628	0
+Nanshi		CN	Tianjin	39.127	117.182	0
+Nanshi		CN	Zhejiang	29.149	120.230	0
+Nanshui		CN	Guangdong	22.033	113.240	0
+Nantai		CN	Jiangxi	28.492	116.404	0
+Nantang		CN	Guangdong	22.062	110.789	0
+Nantang		CN	Guangdong	22.911	115.914	0
+Nantian		CN	Zhejiang	27.921	119.957	0
+Nantong		CN	Fujian	25.938	119.253	0
+Nanwan		CN	Guangdong	22.599	114.130	0
+Nanwan		CN	Guangdong	23.350	115.510	0
+Nanwang		CN	Shandong	37.763	120.793	0
+Nanwei		CN	Shaanxi	34.358	108.542	0
+Nanxi		CN	Chongqing	31.113	108.837	0
+Nanxi		CN	Guangdong	23.506	116.240	0
+Nanxi		CN	Zhejiang	28.496	120.309	0
+Nanxia		CN	Fujian	26.281	117.874	0
+Nanxiang		CN	Shanghai	31.300	121.312	0
+Nanxiashu		CN	Jiangsu	31.630	119.939	0
+Nanxindian		CN	Shanxi	35.970	111.359	0
+Nanxing		CN	Guangdong	20.804	110.094	0
+Nanxing		CN	Hebei	38.182	114.053	0
+Nanxing		CN	Shaanxi	33.768	106.671	0
+Nanxinxiang		CN	Jiangxi	28.801	116.063	0
+Nanxun		CN	Zhejiang	30.869	120.420	0
+Nanya		CN	Fujian	26.876	118.307	0
+Nanyan		CN	Jiangxi	28.399	117.448	0
+Nanyanchuan		CN	Hebei	38.475	114.230	0
+Nanyang		CN	Fujian	25.027	116.953	0
+Nanyang		CN	Fujian	25.403	117.346	0
+Nanyang		CN	Fujian	26.357	117.967	0
+Nanyang		CN	Fujian	27.393	119.589	0
+Nanyang		CN	Hubei	31.315	110.669	0
+Nanyang		CN	Jiangsu	31.874	121.709	0
+Nanyang		CN	Jiangsu	33.127	120.586	0
+Nanyang		CN	Jiangxi	29.735	115.516	0
+Nanyang		CN	Shaanxi	34.488	107.930	0
+Nanyang		CN	Yunnan	24.848	103.134	0
+Nanyang		CN	Zhejiang	30.263	120.443	0
+Nanyi		CN	Jiangxi	29.448	115.326	0
+Nanyi		CN	Tibet	29.183	94.190	0
+Nanying		CN	Hubei	31.734	112.291	0
+Nanyingmen		CN	Tianjin	39.117	117.179	0
+Nanyu		CN	Fujian	25.978	119.216	0
+Nanyuan		CN	Beijing	39.803	116.390	0
+Nanyuan		CN	Jiangxi	27.488	116.408	0
+Nanyuan		CN	Zhejiang	27.477	119.778	0
+Nanyuankou		CN	Anhui	29.854	118.490	0
+Nanyue		CN	Zhejiang	28.186	121.080	0
+Nanyuemiao		CN	Hunan	27.127	110.852	0
+Nanyulin		CN	Shanxi	39.741	113.566	0
+Nanyulinxi		CN	Shanxi	39.209	112.681	0
+Nanzamu		CN	Liaoning	41.969	124.411	0
+Nanzha		CN	Jiangsu	31.855	120.241	0
+Nanzhai		CN	Henan	38.370	114.392	0
+Nanzhai		CN	Shaanxi	34.657	107.174	0
+Nanzhao		CN	Fujian	23.720	117.171	0
+Nanzhao		CN	Henan	33.487	112.434	0
+Nanzhao		CN	Yunnan	25.222	100.303	0
+Nanzhen		CN	Hubei	29.872	110.548	0
+Nanzheng Chengguanzhen		CN	Shaanxi	33.005	106.935	0
+Nanzhihui		CN	Shaanxi	34.471	107.356	0
+Nanzhuang		CN	Gansu	36.069	107.982	0
+Nanzhuang		CN	Guangdong	22.988	113.003	0
+Nan’an		CN	Guangdong	23.031	112.451	0
+Nan’an		CN	Jiangxi	25.404	114.357	0
+Nan’an		CN	Jiangxi	27.813	115.229	0
+Nan’an		CN	Sichuan	29.783	103.494	0
+Nan’ao		CN	Guangdong	22.541	114.490	0
+Nao		ID	East Nusa Tenggara	-8.494	120.734	0
+Naodian		CN	Henan	33.854	113.211	0
+Naozhi		CN	Jilin	41.926	127.024	0
+Napak		UG	Northern Region	2.251	34.250	0
+Napel		ID	East Java	-8.109	112.710	0
+Napo Chengxiangzhen		CN	Guangxi	23.479	105.792	0
+Napu		ID	East Nusa Tenggara	-9.396	119.926	0
+Naraiv		UA	Ternopil	49.529	24.775	0
+Naran Bulag		CN	Inner Mongolia	44.633	114.117	0
+Naranbulag		MN	East Aimak	49.244	113.374	0
+Naranbulag		MN	Uvs Province	49.367	92.567	0
+Narang		AF	Kunar	34.760	71.047	0
+Narang		ID	East Nusa Tenggara	-8.777	120.369	0
+Naranjillo		PE	Huánuco Department	-9.249	-75.994	0
+Naranjos		PE	San Martín Department	-5.743	-77.497	0
+Narawayong		ID	East Nusa Tenggara	-8.291	123.239	0
+Narince		TR	Adıyaman Province	37.883	38.759	0
+Naringgul		ID	West Java	-7.334	107.328	0
+Narlı		TR	Siirt	37.884	42.976	0
+Narmada		ID	West Nusa Tenggara	-8.591	116.202	0
+Narong		CN	Tibet	29.143	89.617	0
+Nart		MN	Selenge Province	49.145	105.388	0
+Naru		ID	East Nusa Tenggara	-8.764	120.986	0
+Naru		ID	West Nusa Tenggara	-8.572	118.993	0
+Narukan		ID	Central Java	-6.694	111.583	0
+Nasan		KR	Jeollanam-do	35.114	126.609	0
+Nasarawa Egon		NG	Nasarawa State	8.712	8.541	0
+Nasawewe		ID	East Nusa Tenggara	-8.883	121.280	0
+Nash		GB	Wales	51.549	-2.946	0
+Nasir Extension		SD	Khartoum	15.594	32.565	0
+Nasko		NG	Niger State	10.495	4.899	0
+Nasushiobara		JP	Tochigi	36.980	139.995	0
+Natakoli		ID	East Nusa Tenggara	-8.713	122.427	0
+Natal		ID	North Sumatra	0.563	99.110	0
+Natar		ID	Lampung	-5.309	105.193	0
+Natargran		ID	East Nusa Tenggara	-8.614	122.420	0
+Natarleba		ID	East Nusa Tenggara	-8.514	122.541	0
+Natarmage		ID	East Nusa Tenggara	-8.603	122.567	0
+Nathom		TH	Nakhon Phanom	17.785	104.091	0
+Natividade		BR	Tocantins	-11.709	-47.728	0
+Natonin		PH	Cordillera	17.109	121.276	0
+Natu		ID	East Nusa Tenggara	-8.340	121.741	0
+Naukae		ID	East Nusa Tenggara	-9.825	124.431	0
+Naukšēni		LV	Valmiera	57.883	25.456	0
+Naulila		AO	Cunene	-17.202	14.681	0
+Nautan		IN	Bihar	26.720	84.475	0
+Nava		ES	Asturias	43.358	-5.511	0
+Navarredonda de Gredos		ES	Castille and León	40.361	-5.133	0
+Navarredondilla		ES	Castille and León	40.454	-4.822	0
+Navarrete		ES	La Rioja	42.431	-2.565	0
+Navis		AT	Tyrol	47.131	11.540	0
+Nawal		NP	Gandaki Pradesh	28.648	84.103	0
+Nawu		CN	Guangdong	22.004	110.587	0
+Nayak		AF	Bamyan	34.734	66.953	0
+Nayun		CN	Yunnan	22.332	99.561	0
+Nayón		EC	Pichincha	-0.158	-78.439	0
+Nazón		EC	Canar	-2.702	-78.910	0
+Na’erhong		CN	Jilin	42.691	126.992	0
+Nàng Mau		VN	Can Tho City	9.751	105.534	0
+Nāyak		AF	Zabul	32.572	66.774	0
+Nāḩiyat Alī ash Sharqī		IQ	Maysan	32.123	46.749	0
+Nāḩiyat Baḩār		IQ	Basra	30.176	48.398	0
+Nāḩiyat Hīrān		IQ	Erbil	36.279	44.488	0
+Nāḩiyat as Sab‘ Biyār		SY	Rif-dimashq	33.532	38.008	0
+Nāḩiyat ‘Atbah		IQ	Basra	30.481	48.014	0
+Nāṟay		AF	Kunar	35.220	71.523	0
+Nā‘ūr		JO	Amman	31.874	35.825	0
+Ñahuimpuquio		PE	Huancavelica	-12.329	-75.069	0

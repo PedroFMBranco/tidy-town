@@ -1,0 +1,39 @@
+Chongqing	Cchung-cching	CN	Chongqing	29.560	106.558	22000
+Chengdu	Ccheng-tu	CN	Sichuan	30.667	104.067	20938
+Qingdao	Cching-tao	CN	Shandong	36.065	120.380	7172
+Changchun	Cchang-cchun	CN	Jilin	43.880	125.323	5691
+Changzhou	Cchang-cou	CN	Jiangsu	31.774	119.954	3291
+Changsha	Cchang-sa	CN	Hunan	28.199	112.971	3094
+Chaozhou	Cchao-cou	CN	Guangdong	23.654	116.623	1751
+Qingyuan	Cching-juean	CN	Guangdong	23.700	113.033	1738
+Qingyuan	Čching-jüan	CN	Guangdong	23.700	113.033	1738
+Quanzhou	Cchuean-cou	CN	Fujian	24.914	118.586	1469
+Quanzhou	Čchüan-čou	CN	Fujian	24.914	118.586	1469
+Changde	Cchang-te	CN	Hunan	29.032	111.698	1457
+Qujing	Cchue-ting	CN	Yunnan	25.483	103.783	1408
+Qujing	Čchü-ťing	CN	Yunnan	25.483	103.783	1408
+Qinzhou	Cchin-cou	CN	Guangxi	21.982	108.651	1296
+Changzhi	Cchang-c	CN	Shanxi	36.184	113.105	1215
+Changwon	Cchangwon	KR	Gyeongsangnam-do	35.228	128.681	1026
+Chengde	Ccheng-te	CN	Hebei	40.952	117.959	920
+Quzhou	Cchue-cou	CN	Zhejiang	28.959	118.869	903
+Quzhou	Čchü-čou	CN	Zhejiang	28.959	118.869	903
+Chuzhou	Cchu-cou	CN	Anhui	32.322	118.298	783
+Qinhuangdao	Cchin-chuang-tao	CN	Hebei	39.941	119.589	760
+Cheonan	Cchonan	KR	Chungcheongnam-do	36.806	127.152	659
+Cangzhou	Cchang-cou	CN	Hebei	38.311	116.853	528
+Chifeng	Cch'-feng	CN	Inner Mongolia	42.268	118.964	347
+Chongjin	Cchongdzin	KP	North Hamgyong	41.796	129.776	327
+Chuncheon	Cchuncchon	KR	Gangwon-do	37.883	127.729	285
+Chungju	Cchungdzu	KR	North Chungcheong	36.977	127.929	209
+Qufu	Cchue-fu	CN	Shandong	35.597	116.991	85
+Qufu	Čchü-fu	CN	Shandong	35.597	116.991	85
+Ccaquiracunca		PE	Cuzco Department	-14.277	-71.450	4
+Ccolo		PE	Arequipa	-15.506	-71.492	4
+Ccuntuma		PE	Cuzco Department	-14.125	-71.412	4
+Ccapi		PE	Cuzco Department	-13.853	-72.082	1
+Ccatca		PE	Cuzco Department	-13.605	-71.564	1
+Ccarancalla		PE	Apurímac Department	-13.648	-73.403	1
+Ccarhuayo		PE	Cuzco Department	-13.595	-71.400	0
+Ccochaccasa		PE	Huancavelica	-12.926	-74.770	0
+Ccorca		PE	Cuzco Department	-13.585	-72.060	0

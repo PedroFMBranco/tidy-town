@@ -1,0 +1,600 @@
+Glasgow		GB	Scotland	55.865	-4.258	626
+Glasgow	Glascho	GB	Scotland	55.865	-4.258	626
+Glasgow	Glaschu	GB	Scotland	55.865	-4.258	626
+Glasgow	Glasgovo	GB	Scotland	55.865	-4.258	626
+Glasgow	Glasgua	GB	Scotland	55.865	-4.258	626
+Glasgow	Glaskobe	GB	Scotland	55.865	-4.258	626
+Glasgow	Glazga	GB	Scotland	55.865	-4.258	626
+Glasgow	Glazgas	GB	Scotland	55.865	-4.258	626
+Glasgow	Glazgo	GB	Scotland	55.865	-4.258	626
+Glasgow	Glazgos	GB	Scotland	55.865	-4.258	626
+Glasgow	Glazgou	GB	Scotland	55.865	-4.258	626
+Glasgow	Glazgov	GB	Scotland	55.865	-4.258	626
+Glasgow	Glazgova	GB	Scotland	55.865	-4.258	626
+Glasgow	Glazgua	GB	Scotland	55.865	-4.258	626
+Glasgow	Glesga	GB	Scotland	55.865	-4.258	626
+Glasgow	glasago	GB	Scotland	55.865	-4.258	626
+Glasgow	glasgw	GB	Scotland	55.865	-4.258	626
+Glasgow	glasgwv	GB	Scotland	55.865	-4.258	626
+Glasgow	glyasgo	GB	Scotland	55.865	-4.258	626
+Kalaburagi	glbrgh	IN	Karnataka	17.336	76.838	543
+Gelsenkirchen	glsnkrchn	DE	North Rhine-Westphalia	51.505	7.097	270
+Gelsenkirchen	glznkyrshn	DE	North Rhine-Westphalia	51.505	7.097	270
+Gelsenkirchen	glznqyrkn	DE	North Rhine-Westphalia	51.505	7.097	270
+Glendale		US	Arizona	33.539	-112.186	240
+Glendale	Glendehjl	US	Arizona	33.539	-112.186	240
+Glendale	Glendeilas	US	Arizona	33.539	-112.186	240
+Glendale	Glendejl	US	Arizona	33.539	-112.186	240
+Glendale	glenadela	US	Arizona	33.539	-112.186	240
+Glendale	glndyl  aryzwna	US	Arizona	33.539	-112.186	240
+Glendale	glndyyl	US	Arizona	33.539	-112.186	240
+Golestān	glstan	IR	Tehran	35.518	51.182	240
+Galaţi	glatsy	RO	Galați County	45.437	28.050	218
+Gilgit	glgt	PK	Gilgit-Baltistan	35.919	74.312	217
+Gilgit	glyt	PK	Gilgit-Baltistan	35.919	74.312	217
+Glendale		US	California	34.143	-118.255	201
+Glendale	Glendehjl	US	California	34.143	-118.255	201
+Glendale	Glendeilas	US	California	34.143	-118.255	201
+Glendale	Glendejl	US	California	34.143	-118.255	201
+Glendale	Glendel	US	California	34.143	-118.255	201
+Glendale	glenadela	US	California	34.143	-118.255	201
+Glendale	glndyl	US	California	34.143	-118.255	201
+Glendale	glndyyl	US	California	34.143	-118.255	201
+Gliwice		PL	Silesia	50.298	18.677	199
+Gliwice	Gleiwitz	PL	Silesia	50.298	18.677	199
+Gliwice	Glivice	PL	Silesia	50.298	18.677	199
+Gliwice	Glivices	PL	Silesia	50.298	18.677	199
+Gliwice	Glivicy	PL	Silesia	50.298	18.677	199
+Gliwice	Glivitse	PL	Silesia	50.298	18.677	199
+Gliwice	Glywicy	PL	Silesia	50.298	18.677	199
+Gliwice	glivisa	PL	Silesia	50.298	18.677	199
+Gliwice	glybyzh	PL	Silesia	50.298	18.677	199
+Gliwice	glywytsh	PL	Silesia	50.298	18.677	199
+Gloucester		CA	Ontario	45.350	-75.633	150
+Gloucester	Gloster	CA	Ontario	45.350	-75.633	150
+Kampung Sungai Glugur	Glugor	MY	Penang	5.370	100.314	146
+Kampung Sungai Glugur	Glugur	MY	Penang	5.370	100.314	146
+Tasek Glugor	Glugor	MY	Penang	5.480	100.498	136
+Gloucester		GB	England	51.866	-2.243	132
+Gloucester	Glevum	GB	England	51.866	-2.243	132
+Gloucester	Glostehr	GB	England	51.866	-2.243	132
+Gloucester	Gloster	GB	England	51.866	-2.243	132
+Gloucester	Glosteris	GB	England	51.866	-2.243	132
+Gloucester	Glostur	GB	England	51.866	-2.243	132
+Gloucester	Glutsester	GB	England	51.866	-2.243	132
+Gloucester	glastr	GB	England	51.866	-2.243	132
+Gloucester	glwstr	GB	England	51.866	-2.243	132
+Bergisch Gladbach	Gladbach	DE	North Rhine-Westphalia	50.986	7.133	106
+Glazov		RU	Udmurtiya Republic	58.140	52.656	101
+Glazov	Glasow	RU	Udmurtiya Republic	58.140	52.656	101
+Glazov	Glazau	RU	Udmurtiya Republic	58.140	52.656	101
+Glazov	Glazovas	RU	Udmurtiya Republic	58.140	52.656	101
+Glazov	Glazow	RU	Udmurtiya Republic	58.140	52.656	101
+Glazov	glazwf	RU	Udmurtiya Republic	58.140	52.656	101
+Guliston	glstan	UZ	Sirdaryo Region	40.495	68.775	90
+Guliston	glstan  azbkstan	UZ	Sirdaryo Region	40.495	68.775	90
+Glyfáda		GR	Attica	37.863	23.758	87
+Glyfáda	Glifadha	GR	Attica	37.863	23.758	87
+Gladbeck		DE	North Rhine-Westphalia	51.571	6.986	75
+Gladbeck	Gladbek	DE	North Rhine-Westphalia	51.571	6.986	75
+Gladbeck	Gladbeki	DE	North Rhine-Westphalia	51.571	6.986	75
+Gladbeck	gladbk	DE	North Rhine-Westphalia	51.571	6.986	75
+Lüneburg	Glain	DE	Lower Saxony	53.251	10.415	71
+Glen Burnie		US	Maryland	39.163	-76.625	68
+Glen Burnie	Glehn Bjurni	US	Maryland	39.163	-76.625	68
+Glen Burnie	Glen Barni	US	Maryland	39.163	-76.625	68
+Glen Burnie	Glen Berni	US	Maryland	39.163	-76.625	68
+Glen Burnie	Glenburnie	US	Maryland	39.163	-76.625	68
+Ārān Bīdgol	gl ara	IR	Isfahan	34.058	51.483	65
+Głogów		PL	Lower Silesia	51.664	16.084	65
+Głogów	Glogau	PL	Lower Silesia	51.664	16.084	65
+Głogów	Glogov	PL	Lower Silesia	51.664	16.084	65
+Głogów	Glogova	PL	Lower Silesia	51.664	16.084	65
+Głogów	Glogovia	PL	Lower Silesia	51.664	16.084	65
+Głogów	Gloguv	PL	Lower Silesia	51.664	16.084	65
+Głogów	Gloguvas	PL	Lower Silesia	51.664	16.084	65
+Głogów	Gloguw	PL	Lower Silesia	51.664	16.084	65
+Głogów	glwgwb	PL	Lower Silesia	51.664	16.084	65
+Gelang Patah	Glang Patah	MY	Johor	1.448	103.587	64
+Golpāyegān	glpaygan	IR	Isfahan	33.454	50.288	59
+Glogovac		XK	Pristina	42.628	20.894	59
+Glogovac	Gllogoc	XK	Pristina	42.628	20.894	59
+Glogovac	Gllogoci	XK	Pristina	42.628	20.894	59
+Glogovac	Gllogofc	XK	Pristina	42.628	20.894	59
+Glogovac	Gllogovc	XK	Pristina	42.628	20.894	59
+Glogovac	Glogovce	XK	Pristina	42.628	20.894	59
+Gilroy	glrwy  kylyfwrnya	US	California	37.006	-121.568	53
+Glendora		US	California	34.136	-117.865	52
+Glendora	glenadora	US	California	34.136	-117.865	52
+Glendora	glndwra  kalyfrnya	US	California	34.136	-117.865	52
+Gelendzhik	gln dzhyk	RU	Krasnodar Krai	44.580	38.066	51
+Gelendzhik	glndzhyk	RU	Krasnodar Krai	44.580	38.066	51
+Glenview		US	Illinois	42.070	-87.788	47
+Gladstone		AU	Queensland	-23.849	151.258	45
+Glen Waverley		AU	Victoria	-37.878	145.165	43
+Glenrothes		GB	Scotland	56.195	-3.173	38
+Glendale		US	New York	40.701	-73.887	34
+Glendale Heights		US	Illinois	41.915	-88.065	34
+Gligbeuadji		CI	Bas-Sassandra District	5.200	-6.700	32
+Glastonbury		US	Connecticut	41.712	-72.608	32
+Glenfield-Jane Heights		CA	Ontario	43.746	-79.513	30
+Glória do Goitá		BR	Pernambuco	-8.002	-35.293	30
+Gloucester		US	Massachusetts	42.614	-70.663	30
+Glenville		US	New York	42.929	-74.052	29
+Glen Ellyn		US	Illinois	41.878	-88.067	28
+Glen Cove		US	New York	40.862	-73.634	27
+Gladstone		US	Missouri	39.204	-94.555	27
+Glen Iris		AU	Victoria	-37.867	145.067	26
+Glan		PH	Soccsksargen	5.824	125.203	24
+Glenroy		AU	Victoria	-37.700	144.933	24
+Glenville		US	Ohio	41.533	-81.617	24
+Glostrup		DK	Capital Region	55.667	12.404	23
+Glenmore Park		AU	New South Wales	-33.791	150.669	23
+Glauchau		DE	Saxony	50.820	12.545	21
+Glenferrie		AU	Victoria	-37.833	145.050	21
+Glencoe		ZA	KwaZulu-Natal	-28.178	30.147	21
+Glen Avon		US	California	34.012	-117.485	20
+Glazoué		BJ	Collines	7.973	2.222	20
+Glassboro		US	New Jersey	39.703	-75.112	19
+Glugor		MY	Penang	5.372	100.307	19
+Glossop		GB	England	53.443	-1.949	18
+Glassmanor		US	Maryland	38.819	-76.999	17
+Glanerbrug		NL	Overijssel	52.216	6.971	17
+Glen Parva		GB	England	52.585	-1.171	17
+Glace Bay		CA	Nova Scotia	46.197	-59.957	17
+Glenvar Heights		US	Florida	25.708	-80.326	17
+Glinde		DE	Schleswig-Holstein	53.540	10.213	16
+Glenwood		AU	New South Wales	-33.733	150.933	16
+Glória		BR	Bahia	-9.338	-38.255	15
+Głuchołazy		PL	Opole Voivodeship	50.315	17.384	15
+Głowno		PL	Łódź Voivodeship	51.965	19.716	15
+Gloversville		US	New York	43.053	-74.344	15
+Glen Allen		US	Virginia	37.666	-77.506	15
+Glasgow		US	Kentucky	36.996	-85.912	14
+Glasgow		US	Delaware	39.605	-75.745	14
+Glens Falls		US	New York	43.310	-73.644	14
+Głubczyce		PL	Opole Voivodeship	50.201	17.829	14
+Glenmont		US	Maryland	39.058	-77.050	14
+Glenn Dale		US	Maryland	38.988	-76.821	13
+Glenpool		US	Oklahoma	35.955	-96.009	13
+Glen Carbon		US	Illinois	38.748	-89.983	13
+Glendale		US	Wisconsin	43.135	-87.936	13
+Gladenbach		DE	Hesse	50.768	8.581	12
+Glarus		CH	Glarus	47.041	9.068	12
+Glückstadt		DE	Schleswig-Holstein	53.788	9.424	12
+Glückstadt	Glueckstadt	DE	Schleswig-Holstein	53.788	9.424	12
+Glenn Heights		US	Texas	32.549	-96.857	12
+Glen Rock		US	New Jersey	40.963	-74.133	12
+Gladstone		US	Oregon	45.381	-122.595	12
+Glen Cairn		CA	Ontario	45.293	-75.880	12
+Glenharvie		ZA	Gauteng	-26.390	27.616	12
+Gladesville		AU	New South Wales	-33.833	151.133	12
+Gladeview		US	Florida	25.839	-80.236	12
+Glebe		AU	New South Wales	-33.879	151.184	12
+Glenwood		CA	British Columbia	49.273	-122.780	11
+Gloucester City		US	New Jersey	39.893	-75.120	11
+Glubokiy		RU	Rostov	48.527	40.331	11
+Glubokoye		KZ	East Kazakhstan	50.139	82.311	11
+Glenorchy		AU	Tasmania	-42.833	147.276	11
+Gland		CH	Vaud	46.421	6.270	11
+Glodeni		MD	Glodeni	47.775	27.518	10
+Glenfield		GB	England	52.647	-1.195	10
+Glenwood Springs		US	Colorado	39.551	-107.325	10
+Glendale		ZW	Mashonaland Central	-17.355	31.067	10
+Glen Innes		NZ	Auckland	-36.868	174.860	10
+Glenfield		AU	New South Wales	-33.967	150.900	10
+Gloucester Point		US	Virginia	37.254	-76.497	9
+Glienicke		DE	Brandenburg	52.634	13.326	9
+Glendowie		NZ	Auckland	-36.858	174.870	9
+Glenwood		US	Illinois	41.543	-87.602	9
+Glenshaw		US	Pennsylvania	40.533	-79.968	9
+Glen Cairn		CA	New Brunswick	46.117	-64.850	9
+Glencoe		US	Illinois	42.135	-87.758	9
+Glastonbury		GB	England	51.147	-2.721	9
+Glanmire		IE	Munster	51.916	-8.400	9
+Gleizé		FR	Auvergne-Rhône-Alpes	45.989	4.697	9
+Glens Falls North		US	New York	43.335	-73.683	8
+Gloplou		CI	Montagnes	7.113	-7.352	8
+Glenside		US	Pennsylvania	40.102	-75.152	8
+Glendene		NZ	Auckland	-36.888	174.640	8
+Gladstone Park		AU	Victoria	-37.687	144.887	8
+Gleno		TL	Ermera	-8.724	125.436	8
+Glover Park		US	District of Columbia	38.921	-77.077	8
+Glusk		BY	Mogilev	52.902	28.683	8
+Glen		US	Maryland	39.356	-76.691	8
+Glen Ridge		US	New Jersey	40.805	-74.204	8
+Glorinha		BR	Rio Grande do Sul	-29.881	-50.783	8
+Glusburn		GB	England	53.900	-2.000	7
+Globe		US	Arizona	33.394	-110.787	7
+Glastonbury Center		US	Connecticut	41.701	-72.600	7
+Glenmarie Estate		MY	Selangor	3.083	101.583	7
+Glenbrook		CA	Alberta	51.030	-114.146	7
+Glina		RO	Ilfov	44.383	26.250	7
+Glenmore		ZA	Mpumalanga	-26.265	30.844	7
+Glenolden		US	Pennsylvania	39.900	-75.289	7
+Głuszyca		PL	Lower Silesia	50.687	16.372	7
+Glandorf		DE	Lower Saxony	52.085	7.999	7
+Gleisdorf		AT	Styria	47.106	15.710	7
+Gloriett-telep		HU	Budapest	47.432	19.193	7
+Glazunovka		RU	Oryol oblast	52.501	36.320	7
+Glen Oaks		US	New York	40.747	-73.712	7
+Gleneagle		US	Colorado	39.045	-104.824	7
+Glanié		CI	Montagnes	7.759	-8.081	7
+Glamorgan		CA	Alberta	51.018	-114.147	7
+Gloleu		CI	Montagnes	7.129	-7.769	7
+Gladewater		US	Texas	32.537	-94.943	6
+Glenhaven		AU	New South Wales	-33.700	151.000	6
+Glenarden		US	Maryland	38.929	-76.862	6
+Glenvale		AU	Queensland	-27.568	151.893	6
+Glücksburg		DE	Schleswig-Holstein	54.835	9.552	6
+Glücksburg	Gluecksburg	DE	Schleswig-Holstein	54.835	9.552	6
+Glenelg North		AU	South Australia	-34.968	138.518	6
+Gloria		PH	Mimaropa	12.983	121.467	6
+Glen Innes		AU	New South Wales	-29.735	151.738	6
+Glenrosa		CA	British Columbia	49.850	-119.667	6
+Glastonbury		CA	Alberta	53.503	-113.670	6
+Glenham-Belhar		US	Maryland	39.350	-76.549	6
+Glendale		US	Missouri	38.596	-90.377	6
+Gloubli		CI	Montagnes	6.898	-7.778	6
+Głogówek		PL	Opole Voivodeship	50.354	17.864	6
+Glad		PH	Soccsksargen	7.148	124.518	6
+Glushkovo		RU	Kursk Oblast	51.341	34.639	6
+Glencoe		US	Minnesota	44.769	-94.152	6
+Glessen		DE	North Rhine-Westphalia	50.967	6.749	6
+Glendive		US	Montana	47.105	-104.712	5
+Głogów Małopolski		PL	Subcarpathia	50.151	21.963	5
+Glasgow Village		US	Missouri	38.754	-90.198	5
+Glyn-neath		GB	Wales	51.748	-3.618	5
+Glashütten		DE	Hesse	50.217	8.400	5
+Glenwood		US	Iowa	41.047	-95.743	5
+Glendale		US	Colorado	39.705	-104.934	5
+Glengowrie		AU	South Australia	-34.987	138.537	5
+Glencoe		US	Alabama	33.957	-85.932	5
+Glendenning		AU	New South Wales	-33.748	150.854	5
+Glenfield Park		AU	New South Wales	-35.137	147.333	5
+Glennville		US	Georgia	31.937	-81.928	5
+Glabbeek		BE	Flanders	50.873	4.956	5
+Gloggnitz		AT	Lower Austria	47.675	15.939	5
+Glen Willow		US	Pennsylvania	40.035	-75.226	5
+Glass House Mountains		AU	Queensland	-26.898	152.953	5
+Glen Huntly		AU	Victoria	-37.892	145.041	5
+Glenbrook		AU	New South Wales	-33.767	150.617	5
+Glenbrooke North		CA	British Columbia	49.217	-122.917	5
+Gladstone		US	Michigan	45.853	-87.022	5
+Glenwood		CA	Alberta	53.536	-113.602	5
+Glendora		US	New Jersey	39.840	-75.074	5
+Glen Head		US	New York	40.835	-73.624	5
+Glodeanu-Sărat		RO	Buzău County	44.867	26.650	5
+Glaou		CI	Montagnes	6.626	-7.370	5
+Glashütte		DE	Saxony	50.852	13.780	5
+Glashütte	Glashuette	DE	Saxony	50.852	13.780	5
+Glendale		NZ	Wellington Region	-41.248	174.950	5
+Glodeanu-Siliştea		RO	Buzău County	44.833	26.800	5
+Glen Alpine		AU	New South Wales	-34.086	150.785	5
+Glacis		SC	Glacis	-4.576	55.437	4
+Glamang		PH	Soccsksargen	6.163	125.084	4
+Glassport		US	Pennsylvania	40.325	-79.892	4
+Glodeni		RO	Dâmbovița County	45.017	25.467	4
+Glonn		DE	Bavaria	47.988	11.867	4
+Glenella		AU	Queensland	-21.118	149.145	4
+Gleniti		NZ	Canterbury	-44.383	171.200	4
+Glyadyanskoye		RU	Kurgan Oblast	54.910	65.088	4
+Glenwood		CA	Manitoba	49.863	-97.105	4
+Glanamman		GB	Wales	51.800	-3.933	4
+Glinishchevo		RU	Bryansk Oblast	53.303	34.072	4
+Glicério		BR	São Paulo	-21.376	-50.206	4
+Gliesmarode		DE	Lower Saxony	52.279	10.557	4
+Glina		HR	Sisak-Moslavina	45.338	16.088	4
+Glamoč		BA	Federation of B&H	44.046	16.849	4
+Glenwood Landing		US	New York	40.831	-73.639	4
+Glăvăneşti		RO	Bacău County	46.250	27.383	4
+Glodeni		RO	Mureș County	46.650	24.600	4
+Glan Peidu		PH	Soccsksargen	5.855	125.219	4
+Glenelg East		AU	South Australia	-34.976	138.530	4
+Gldani		GE	Tbilisi	41.822	44.830	4
+Glasnevin		IE	Leinster	53.379	-6.280	4
+Glenelg		AU	South Australia	-34.981	138.515	4
+Glavice		HR	Split-Dalmatia	43.712	16.662	4
+Glengarry		NZ	Southland	-46.398	168.370	4
+Glubokiy		RU	Krasnodar Krai	44.947	41.018	4
+Glenora		CA	Alberta	53.546	-113.551	4
+Glattbach		DE	Bavaria	50.008	9.150	4
+Glenorie		AU	New South Wales	-33.602	151.009	3
+Glasgow		US	Montana	48.197	-106.637	3
+Glemsford		GB	England	52.104	0.669	3
+Glenridge Crescent		CA	Newfoundland and Labrador	47.578	-52.711	3
+Glamsbjerg		DK	South Denmark	55.272	10.105	3
+Glebychevo		RU	Leningradskaya Oblast'	60.439	28.718	3
+Glenroy		AU	New South Wales	-36.050	146.911	3
+Glauburg		DE	Hesse	50.317	9.000	3
+Glinojeck		PL	Mazovia	52.820	20.292	3
+Glendale		AU	New South Wales	-32.932	151.641	3
+Glotovka		RU	Ulyanovsk	53.949	46.704	3
+Gleichamberg		DE	Thuringia	50.371	10.598	3
+Glandore		AU	South Australia	-34.962	138.568	3
+Gloucester Courthouse		US	Virginia	37.410	-76.527	3
+Glaucilândia		BR	Minas Gerais	-16.850	-43.697	3
+Glen Eden		AU	Queensland	-23.897	151.271	3
+Glen Iris		AU	Western Australia	-33.337	115.674	3
+Gleed		US	Washington	46.658	-120.613	3
+Glengarry		CA	Alberta	53.596	-113.480	3
+Glain		BE	Wallonia	50.648	5.544	3
+Glória d’Oeste		BR	Mato Grosso	-15.769	-58.310	3
+Gloucester		AU	New South Wales	-32.008	151.963	3
+Gladwin		US	Michigan	43.981	-84.486	3
+Glaudina		ZA	North West	-27.037	25.630	3
+Gloverville		US	South Carolina	33.526	-81.830	3
+Glossodia		AU	New South Wales	-33.536	150.774	3
+Głogoczów		PL	Lesser Poland	49.895	19.874	3
+Glopaoudi		CI	Montagnes	6.544	-7.633	3
+Glenboig		GB	Scotland	55.894	-4.046	3
+Glen Raven		US	North Carolina	36.113	-79.476	3
+Glendale		CA	Alberta	51.033	-114.145	3
+Glen Forrest		AU	Western Australia	-31.919	116.107	3
+Glen Oaks		US	Maryland	39.365	-76.596	3
+Glépleu		CI	Montagnes	6.682	-8.308	3
+Glattbrugg		CH	Zurich	47.431	8.563	3
+Glons		BE	Wallonia	50.753	5.546	3
+Glenrock		US	Wyoming	42.861	-105.872	3
+Glencoe		US	Florida	29.026	-80.972	3
+Glen Rose		US	Texas	32.235	-97.755	3
+Glattfelden		CH	Zurich	47.559	8.502	3
+Glenwood		US	Minnesota	45.650	-95.390	3
+Gladzor		AM	Vayots Dzor	39.781	45.347	3
+Gladstone		NZ	Southland	-46.388	168.350	3
+Glušci		RS	Central Serbia	44.890	19.549	3
+Glenside		AU	South Australia	-34.943	138.634	2
+Gložan		RS	Vojvodina	45.280	19.568	2
+Glendalough		AU	Western Australia	-31.920	115.819	2
+Glanleu		CI	Montagnes	6.849	-8.251	2
+Glatten		DE	Baden-Wurttemberg	48.442	8.511	2
+Glenville		US	Connecticut	41.035	-73.660	2
+Glanegg		AT	Salzburg	47.750	13.000	2
+Glen Moir		CA	Nova Scotia	44.719	-63.681	2
+Glenmavis		GB	Scotland	55.889	-3.987	2
+Glumsø		DK	Zealand	55.357	11.686	2
+Glavinitsa		BG	Silistra	43.917	26.833	2
+Glapwell		GB	England	53.189	-1.283	2
+Glenelg South		AU	South Australia	-34.990	138.514	2
+Glendale		US	Ohio	41.397	-81.542	2
+Glendale		US	Ohio	39.271	-84.459	2
+Glenwood		US	Arkansas	34.327	-93.551	2
+Glencoe		CA	Ontario	42.750	-81.716	2
+Glodenii Gândului		RO	Iași County	46.952	27.299	2
+Glen Mill		ZA	KwaZulu-Natal	-29.294	31.140	2
+Glo Djekro		CI	Lacs District	7.199	-4.834	2
+Glasco		US	New York	42.044	-73.947	2
+Glumslöv		SE	Skåne	55.941	12.809	2
+Glumslöv	Glumsloev	SE	Skåne	55.941	12.809	2
+Gladstone		US	New Jersey	40.723	-74.665	2
+Glen Rock		US	Pennsylvania	39.793	-76.730	2
+Glen Osmond		AU	South Australia	-34.960	138.649	2
+Glenunga		AU	South Australia	-34.950	138.638	2
+Gladmer Park		CA	Saskatchewan	50.436	-104.602	2
+Gllogjan		XK	Gjakova	42.507	20.363	2
+Glenmoor		US	Ohio	40.666	-80.623	2
+Glogova		RO	Gorj County	44.928	22.907	2
+Glenning Valley		AU	New South Wales	-33.354	151.426	2
+Glenayre		CA	British Columbia	49.274	-122.876	2
+Glinka		RU	Smolensk Oblast	54.644	32.873	2
+Glaubitz		DE	Saxony	51.325	13.378	2
+Główczyce		PL	Pomerania	54.619	17.372	2
+Glovertown		CA	Newfoundland and Labrador	48.683	-54.031	2
+Glenwood		NZ	Canterbury	-44.378	171.190	2
+Glynde		AU	South Australia	-34.896	138.653	2
+Glendale		CA	Newfoundland and Labrador	47.514	-52.817	2
+Glen Lyon		US	Pennsylvania	41.175	-76.075	2
+Glenalta		AU	South Australia	-35.008	138.626	2
+Gladstone Central		AU	Queensland	-23.843	151.249	2
+Gleneagle		AU	Queensland	-27.933	152.983	2
+Glimboca		RO	Caraș-Severin County	45.483	22.317	2
+Glouster		US	Ohio	39.503	-82.085	2
+Glide		US	Oregon	43.302	-123.101	2
+Glattbrugg / Rohr/Platten-Balsberg		CH	Zurich	47.437	8.566	2
+Glinton		GB	England	52.639	-0.296	2
+Glafirovka		RU	Krasnodar Krai	46.764	38.408	2
+Glangoualé		CI	Montagnes	7.921	-7.987	2
+Glen Gardner		US	New Jersey	40.697	-74.941	2
+Glendale		US	Mississippi	31.365	-89.306	2
+Glavina Donja		HR	Split-Dalmatia	43.445	17.199	2
+Glasenbach		AT	Salzburg	47.767	13.083	2
+Glandwr		GB	Wales	51.928	-4.633	2
+Glashütten		DE	Bavaria	49.887	11.449	2
+Glattbrugg / Wydacker/Bettacker/Lättenwiesen		CH	Zurich	47.429	8.567	2
+Glattbrugg / Wydacker/Bettacker/Lättenwiesen	Glattbrugg / Wydacker/Bettacker/Laettenwiesen	CH	Zurich	47.429	8.567	2
+Glenville		US	West Virginia	38.934	-80.838	2
+Glomel		FR	Brittany	48.223	-3.395	2
+Glendale		US	West Virginia	39.949	-80.754	2
+Glen Alpine		US	North Carolina	35.729	-81.779	2
+Głuchów		PL	Subcarpathia	50.082	22.271	2
+Glenmore		ZA	Eastern Cape	-33.132	26.875	1
+Glimåkra		SE	Skåne	56.300	14.133	1
+Glade Spring		US	Virginia	36.791	-81.771	1
+Gleason		US	Tennessee	36.214	-88.613	1
+Glyndon		US	Minnesota	46.875	-96.579	1
+Glindenberg		DE	Saxony-Anhalt	52.239	11.684	1
+Glenmora		US	Louisiana	30.977	-92.585	1
+Glorie		IT	Emilia-Romagna	44.470	12.077	1
+Glenariff		GB	Northern Ireland	55.050	-6.067	1
+Głuszyca Górna		PL	Lower Silesia	50.666	16.376	1
+Glod		RO	Dâmbovița County	45.242	25.450	1
+Glenns Ferry		US	Idaho	42.955	-115.301	1
+Gloleu		CI	Montagnes	7.221	-7.521	1
+Glenwood City		US	Wisconsin	45.059	-92.172	1
+Glan-Münchweiler		DE	Rheinland-Pfalz	49.472	7.442	1
+Glovelier		CH	Jura	47.335	7.206	1
+Glenview		AU	Queensland	-26.767	153.017	1
+Glodeni		RO	Dâmbovița County	45.063	25.453	1
+Gliaca		IT	Sicily	38.163	14.848	1
+Glendale		CA	Manitoba	49.876	-97.320	1
+Glenmore		US	Wisconsin	44.386	-87.927	1
+Glött		DE	Bavaria	48.500	10.483	1
+Glareu		CI	Montagnes	6.673	-8.272	1
+Glidden		US	Iowa	42.057	-94.729	1
+Glasgow		US	Virginia	37.634	-79.450	1
+Glasgow		US	Missouri	39.227	-92.847	1
+Glyncorrwg		GB	Wales	51.679	-3.628	1
+Glenavy		GB	Northern Ireland	54.592	-6.214	1
+Glomfjord		NO	Nordland	66.817	13.944	1
+Gliouieu		CI	Montagnes	6.631	-8.305	1
+Glommen		SE	Halland	56.933	12.350	1
+Glöthe		DE	Saxony-Anhalt	51.910	11.675	1
+Glöthe	Gloethe	DE	Saxony-Anhalt	51.910	11.675	1
+Glazebury		GB	England	53.471	-2.498	1
+Glimmen		NL	Groningen	53.139	6.629	1
+Glengarry		AU	Victoria	-38.117	146.567	1
+Glăvile		RO	Vâlcea County	44.817	24.150	1
+Glenmore		CA	British Columbia	49.362	-123.122	1
+Gleixhe		BE	Wallonia	50.614	5.390	1
+Glazovka		UA	Crimea	45.388	36.580	1
+Glowe		DE	Mecklenburg-Vorpommern	54.569	13.466	1
+Gleinstätten		AT	Styria	46.754	15.370	1
+Gleinstätten	Gleinstaetten	AT	Styria	46.754	15.370	1
+Glandorf		US	Ohio	41.029	-84.079	1
+Glasford		US	Illinois	40.573	-89.813	1
+Glogovac		RS	Central Serbia	44.042	21.313	1
+Głuchów		PL	Łódź Voivodeship	51.779	20.077	1
+Glogovac		RS	Central Serbia	44.863	19.415	1
+Glossop		AU	South Australia	-34.277	140.541	1
+Glóssa		GR	Thessaly	39.175	23.616	1
+Glasau		DE	Schleswig-Holstein	54.050	10.517	1
+Glenvar		US	Virginia	37.274	-80.134	1
+Gliganu de Sus		RO	Arges	44.658	25.003	1
+Glenrowan		AU	Victoria	-36.463	146.224	1
+Gleißenberg		DE	Bavaria	49.317	12.733	1
+Glenburn		US	Pennsylvania	41.524	-75.724	1
+Glimes		BE	Wallonia	50.680	4.837	1
+Gladstone		NZ	Wellington Region	-41.083	175.650	1
+Gledhow		AU	Western Australia	-35.006	117.827	1
+Glenden		AU	Queensland	-21.354	148.115	1
+Glodé		CI	Montagnes	7.065	-7.405	1
+Glenwillow		US	Ohio	41.362	-81.470	1
+Glisolles		FR	Normandy	48.985	1.018	1
+Glenfield		AU	Western Australia	-28.692	114.621	1
+Glos		FR	Normandy	49.122	0.281	1
+Glinka		PL	Silesia	49.463	19.162	1
+Glasin		DE	Mecklenburg-Vorpommern	53.912	11.737	1
+Gloster		US	Mississippi	31.197	-91.022	1
+Glogoveanu		RO	Dâmbovița County	44.485	25.346	1
+Gleina		DE	Saxony-Anhalt	51.258	11.720	1
+Gladbrook		US	Iowa	42.188	-92.715	1
+Globu Craiovei		RO	Caraș-Severin County	44.995	22.271	1
+Glendale		US	Oregon	42.736	-123.423	1
+Glasgow		US	West Virginia	38.215	-81.425	1
+Glénac		FR	Brittany	47.727	-2.133	1
+Glenore Grove		AU	Queensland	-27.533	152.400	1
+Glaire		FR	Grand Est	49.717	4.917	1
+Glattbrugg / Zentrum Müllacker		CH	Zurich	47.434	8.569	1
+Glattbrugg / Zentrum Müllacker	Glattbrugg / Zentrum Muellacker	CH	Zurich	47.434	8.569	1
+Glenreagh		AU	New South Wales	-30.053	152.979	1
+Glendale		AU	Queensland	-23.258	150.471	1
+Glisno		PL	Lubusz	52.476	15.242	1
+Gleiszellen-Gleishorbach		DE	Rheinland-Pfalz	49.126	8.006	1
+Glenburnie		CA	Ontario	44.321	-76.462	1
+Glorenza		IT	Trentino-Alto Adige	46.671	10.557	1
+Glâmbocelu		RO	Arges	44.840	25.140	1
+Glégouiné		CI	Montagnes	7.252	-7.530	1
+Glenochil Village		GB	Scotland	56.141	-3.814	1
+Glenties		IE	Ulster	54.797	-8.283	1
+Glandon		FR	New Aquitaine	45.480	1.226	1
+Glăvănești		RO	Iași County	47.553	27.270	1
+Glen Ellen		US	California	38.364	-122.524	1
+Głowaczów		PL	Mazovia	51.623	21.318	1
+Glanshammar		SE	Örebro	59.317	15.400	1
+Glasgow		SR	Nickerie District	5.917	-56.917	1
+Glenfarg		GB	Scotland	56.280	-3.400	1
+Glogovac		HR	Koprivnica-Križevci	46.116	16.874	1
+Glasgow		US	Oregon	43.435	-124.211	1
+Gladau		DE	Saxony-Anhalt	52.304	12.091	1
+Glabais		BE	Wallonia	50.631	4.453	1
+Glen Ullin		US	North Dakota	46.815	-101.830	1
+Glenwood		CA	Newfoundland and Labrador	48.983	-54.881	1
+Glenwood		US	Georgia	32.180	-82.670	1
+Gladstone		AU	South Australia	-33.267	138.357	1
+Gledin		RO	Bistrița-Năsăud County	46.960	24.709	1
+Głębokie		PL	Subcarpathia	49.546	21.910	1
+Gletterens		CH	Fribourg	46.895	6.937	1
+Glenealy		IE	Leinster	52.962	-6.157	1
+Gleiritsch		DE	Bavaria	49.497	12.315	1
+Glommen		SE	Halland	57.933	12.350	1
+Glorieta		MX	Durango	25.803	-103.352	1
+Glebitzsch		DE	Saxony-Anhalt	51.596	12.191	1
+Glidden		US	Texas	29.701	-96.586	1
+Glâmbocu		RO	Arges	44.894	24.793	1
+Glen Huon		AU	Tasmania	-43.033	146.967	1
+Glodeni		RO	Gorj County	45.082	23.463	1
+Glewitz		DE	Mecklenburg-Vorpommern	54.020	12.925	1
+Glinka		UA	Crimea	45.285	33.534	1
+Glanville		AU	South Australia	-34.844	138.490	1
+Glassford		GB	Scotland	55.700	-4.029	1
+Glun		FR	Auvergne-Rhône-Alpes	45.016	4.839	1
+Gliganu de Jos		RO	Arges	44.658	25.036	1
+Gleichenberg Dorf		AT	Styria	46.883	15.900	1
+Glenville		US	Minnesota	43.572	-93.281	1
+Glencoe		AU	South Australia	-37.700	140.617	1
+Glâmbocata-Deal		RO	Arges	44.782	25.178	1
+Glífa		GR	Central Greece	38.953	22.967	1
+Glencoe		US	Oklahoma	36.229	-96.926	1
+Glénic		FR	New Aquitaine	46.224	1.922	1
+Glanworth		IE	Munster	52.187	-8.357	1
+Glebovskoe		RU	Yaroslavl Oblast	56.650	38.700	1
+Glenluce		GB	Scotland	54.879	-4.810	1
+Glinádo		GR	South Aegean	37.071	25.402	1
+Glebe		AU	Tasmania	-42.875	147.328	1
+Gleris		IT	Friuli Venezia Giulia	45.896	12.875	1
+Glenaire		US	Missouri	39.221	-94.451	1
+Glin		IE	Munster	52.570	-9.283	1
+Gloriavale Christian Church		NZ	West Coast	-42.606	171.703	1
+Glos-la-Ferrière		FR	Normandy	48.857	0.601	1
+Glees		DE	Rheinland-Pfalz	50.433	7.250	1
+Glayogouin		CI	Montagnes	7.427	-7.443	1
+Glisy		FR	Hauts-de-France	49.878	2.398	1
+Glaubendorf		AT	Lower Austria	48.510	15.944	1
+Glenview		US	Kentucky	38.308	-85.650	1
+Glogleu		CI	Montagnes	6.972	-8.076	1
+Gloucester		US	North Carolina	34.726	-76.541	1
+Glil Yam		IL	Tel Aviv	32.158	34.831	1
+Gligorești		RO	Cluj County	46.448	23.976	1
+Gleisweiler		DE	Rheinland-Pfalz	49.242	8.069	1
+Glénay		FR	New Aquitaine	46.860	-0.252	1
+Glínos		GR	Thessaly	39.512	21.865	1
+Glen Park		US	New York	44.001	-75.966	1
+Glentham		GB	England	53.400	-0.495	1
+Glidden		US	Wisconsin	46.135	-90.579	1
+Glavnica Donja		HR	Zagreb	45.941	16.145	1
+Glod		RO	Sălaj County	47.290	23.652	1
+Glinzendorf		AT	Lower Austria	48.246	16.641	0
+Gladbach		DE	Rheinland-Pfalz	49.933	6.767	0
+Glödnitz		AT	Carinthia	46.874	14.119	0
+Glödnitz	Gloednitz	AT	Carinthia	46.874	14.119	0
+Gladstad		NO	Nordland	65.677	11.962	0
+Globasnitz		AT	Carinthia	46.557	14.703	0
+Glanica		XK	Pristina	42.549	21.063	0
+Glanegg		AT	Carinthia	46.723	14.199	0
+Glasehausen		DE	Thuringia	51.442	10.152	0
+Glojach		AT	Styria	46.867	15.667	0
+Glagah Krajan		ID	East Java	-8.218	114.311	0
+Glagahan		ID	East Java	-8.297	112.953	0
+Glagahdowo		ID	East Java	-8.018	112.736	0
+Glagahwero		ID	East Java	-8.177	113.619	0
+Glaisdale		GB	England	54.441	-0.809	0
+Glanggang		ID	East Java	-8.082	112.599	0
+Glatik		ID	East Java	-6.971	112.539	0
+Glembochino		RU	Pskov Oblast	56.188	28.380	0
+Glempang Tengah		ID	Central Java	-7.580	109.166	0
+Glodokan		ID	East Java	-8.127	111.910	0
+Glondong		ID	East Java	-6.792	111.892	0
+Glonggong		ID	Central Java	-6.753	111.123	0
+Glooston		GB	England	52.555	-0.896	0
+Glottertal		DE	Baden-Wurttemberg	48.051	7.963	0
+Glubokoye		RU	Pskov Oblast	56.609	29.021	0
+Gludug		ID	East Java	-8.139	113.597	0
+Glugu		ID	East Java	-7.088	112.426	0
+Glugur		ID	East Java	-6.923	112.914	0
+Glugur Krajan		ID	East Java	-7.646	114.047	0
+Glugur Tengah		ID	East Java	-7.649	114.046	0
+Glumbang		ID	South Sumatra	-3.239	104.437	0
+Glundengankrajan		ID	East Java	-8.281	113.557	0
+Glória de Dourados		BR	Mato Grosso do Sul	-22.416	-54.230	0
+Glüsing		DE	Schleswig-Holstein	54.274	9.219	0
+Glüsing	Gluesing	DE	Schleswig-Holstein	54.274	9.219	0

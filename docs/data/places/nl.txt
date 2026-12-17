@@ -1,0 +1,8 @@
+Nellore	nlwr	IN	Andhra Pradesh	14.450	79.987	548
+'s-Hertogenbosch	NL416	NL	North Brabant	51.699	5.304	161
+'s-Hertogenbosch	NL_GM0796	NL	North Brabant	51.699	5.304	161
+Mbombela	nlsprwyt	ZA	Mpumalanga	-25.475	30.969	110
+Mbombela	nlspryyt	ZA	Mpumalanga	-25.475	30.969	110
+Nelson	nlswn	NZ	Nelson Region	-41.271	173.284	54
+Nelson	nlswn  nywzlnd	NZ	Nelson Region	-41.271	173.284	54
+Nlorong		ID	Central Java	-7.001	111.463	0

@@ -1,0 +1,479 @@
+Guangzhou	Kwang-chowfu	CN	Guangdong	23.117	113.250	18677
+Guangzhou	Kwangchow	CN	Guangdong	23.117	113.250	18677
+Guangzhou	Kwangtsjou	CN	Guangdong	23.117	113.250	18677
+Guangzhou	Kwong Chau	CN	Guangdong	23.117	113.250	18677
+Guangzhou	kwang cow	CN	Guangdong	23.117	113.250	18677
+Kunming	kwnmng	CN	Yunnan	25.039	102.718	5951
+Kunming	kwnmyng	CN	Yunnan	25.039	102.718	5951
+Kunming	kwnmyngh	CN	Yunnan	25.039	102.718	5951
+Changchun	Kwan-cheng-tze	CN	Jilin	43.880	125.323	5691
+Kolkata	kwlkata	IN	West Bengal	22.563	88.363	4631
+Guiyang	Kweichu	CN	Guizhou	26.583	106.717	4506
+Guiyang	Kweiyang	CN	Guizhou	26.583	106.717	4506
+Guiyang	Kweiyangfu	CN	Guizhou	26.583	106.717	4506
+Hohhot	Kwei-hwa-cheng	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Kwei-hwa-ting	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Kweihwa	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Kweihwa-Suiyuan	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Kweisui	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Kweisui-hsien	CN	Inner Mongolia	40.811	111.652	3446
+Quito	kwytw	EC	Pichincha	-0.230	-78.525	2782
+Guayaquil	kwa yaki l	EC	Guayas	-2.196	-79.886	2724
+Kumasi	kwmasy	GH	Ashanti	6.688	-1.624	2545
+Coimbatore	kwymbatwr	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	kwymbtwr	IN	Tamil Nadu	11.006	76.966	2137
+Córdoba	kweridoba	AR	Cordoba	-31.406	-64.189	2107
+Córdoba	kwrdwba	AR	Cordoba	-31.406	-64.189	2107
+Córdoba	kwrdwba  arzhantyn	AR	Cordoba	-31.406	-64.189	2107
+Kunshan	kwnshan	CN	Jiangsu	31.378	120.954	2092
+Curitiba	kwrytyba	BR	Paraná	-25.428	-49.273	1949
+Shangqiu	Kweiteh	CN	Henan	34.414	115.656	1860
+Santiago de Querétaro	kwartarw  kwartarw	MX	Querétaro	20.588	-100.388	1594
+Guilin	Kweilin	CN	Guangxi	25.280	110.296	1572
+Guilin	Kweilin-hsien	CN	Guangxi	25.280	110.296	1572
+Quetta	Kwatah	PK	Balochistan	30.184	67.001	1566
+Quetta	Kweta	PK	Balochistan	30.184	67.001	1566
+Quetta	kwyth	PK	Balochistan	30.184	67.001	1566
+Kobe	kwbh	JP	Hyōgo	34.691	135.183	1525
+Quanzhou	kwanzhw	CN	Fujian	24.914	118.586	1469
+Kuala Lumpur	kwala lambwr	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	kwala lmpwr	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	kwalalampwr	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	kwalalmbwr	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	kwalalmpwr	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	kwalalwmpwr	MY	Kuala Lumpur	3.141	101.687	1454
+Gwangju	Kwang-choo	KR	Gwangju	35.155	126.916	1401
+Gwangju	Kwang-dschu	KR	Gwangju	35.155	126.916	1401
+Gwangju	Kwangdzu	KR	Gwangju	35.155	126.916	1401
+Gwangju	Kwangju	KR	Gwangju	35.155	126.916	1401
+Zhanjiang	Kwangchow	CN	Guangdong	21.234	110.387	1401
+Zhanjiang	Kwangchowan	CN	Guangdong	21.234	110.387	1401
+Zhanjiang	Kwangchowwan	CN	Guangdong	21.234	110.387	1401
+Guadalajara	kwa da la ha ra	MX	Jalisco	20.677	-103.347	1386
+Copenhagen	kwbnhaghn	DK	Capital Region	55.676	12.566	1154
+Copenhagen	kwpnhgn	DK	Capital Region	55.676	12.566	1154
+Shangrao	Kwangsin	CN	Jiangxi	28.452	117.943	1116
+Guigang	Kweihsien	CN	Guangxi	23.116	109.595	1086
+Köln	kwln	DE	North Rhine-Westphalia	50.933	6.950	1025
+Köln	kwlwn	DE	North Rhine-Westphalia	50.933	6.950	1025
+Köln	kwlwnya	DE	North Rhine-Westphalia	50.933	6.950	1025
+Kota	kwta	IN	Rajasthan	25.183	75.839	1002
+Columbus	kweloምbesi	US	Ohio	39.961	-82.999	913
+Columbus	kwlmbs	US	Ohio	39.961	-82.999	913
+Columbus	kwlwmbws	US	Ohio	39.961	-82.999	913
+Quzhou	kw zhw	CN	Zhejiang	28.959	118.869	903
+Quzhou	kwjaw	CN	Zhejiang	28.959	118.869	903
+Guang’an	Kwang-an-hsien	CN	Sichuan	30.474	106.637	858
+Guang’an	Kwangan	CN	Sichuan	30.474	106.637	858
+Guang’an	Kwanganchow	CN	Sichuan	30.474	106.637	858
+Cochabamba	kwchabamba	BO	Cochabamba	-17.382	-66.160	841
+Cochabamba	kwecabaምba	BO	Cochabamba	-17.382	-66.160	841
+Cochabamba	kwtshabamba	BO	Cochabamba	-17.382	-66.160	841
+Culiacán	kwlyakan	MX	Sinaloa	24.802	-107.394	808
+Culiacán	kwlyakn	MX	Sinaloa	24.802	-107.394	808
+Culiacán	kwlytakan	MX	Sinaloa	24.802	-107.394	808
+Cúcuta	kwkwta	CO	Norte de Santander Department	7.907	-72.505	777
+Cotonou	kwtwnw	BJ	Littoral	6.365	2.418	679
+Colombo	kwlmbw	LK	Western Province	6.935	79.849	648
+Colombo	kwlwmbw	LK	Western Province	6.935	79.849	648
+Cuenca	kwanka	EC	Azuay	-2.895	-78.996	637
+Cuenca	kwynka	EC	Azuay	-2.895	-78.996	637
+Comilla	kwmyla	BD	Chittagong	23.462	91.185	635
+Cuiabá	kwyaba	BR	Mato Grosso	-15.596	-56.097	618
+Cuiabá	kwyyaba	BR	Mato Grosso	-15.596	-56.097	618
+Chizhou	Kweichih	CN	Anhui	30.661	117.478	615
+Chizhou	Kweichih-hsien	CN	Anhui	30.661	117.478	615
+Chizhou	Kweighih	CN	Anhui	30.661	117.478	615
+Kota Bharu	kweta baru	MY	Kelantan	6.124	102.243	569
+Kota Bharu	kwta bharw	MY	Kelantan	6.124	102.243	569
+Kota Bharu	kwٹa bھarw	MY	Kelantan	6.124	102.243	569
+Korla	kwrla	CN	Xinjiang	41.761	86.152	549
+Kuantan	kwantan	MY	Pahang	3.808	103.326	548
+Kuantan	kwn tan	MY	Pahang	3.808	103.326	548
+Québec	Kwebek	CA	Quebec	46.812	-71.215	532
+Québec	Kwebek Shehiri	CA	Quebec	46.812	-71.215	532
+Québec	kwebeg	CA	Quebec	46.812	-71.215	532
+Québec	kwibeki	CA	Quebec	46.812	-71.215	532
+Qui Nhon	Kwinhon	VN	Gia Lai	13.776	109.224	519
+Qui Nhon	kwyh nhwn	VN	Gia Lai	13.776	109.224	519
+Qui Nhon	kwyy nhwn	VN	Gia Lai	13.776	109.224	519
+Qui Nhon	kwyy nہwn	VN	Gia Lai	13.776	109.224	519
+Guangyuan	Kwangyuan	CN	Sichuan	32.442	105.823	516
+Guangyuan	Kwangyuanhsien	CN	Sichuan	32.442	105.823	516
+Kota Kinabalu	kweta kinabalu	MY	Sabah	5.975	116.072	500
+Kota Kinabalu	kwta kynabalw	MY	Sabah	5.975	116.072	500
+Kota Kinabalu	kwٹa knabalw	MY	Sabah	5.975	116.072	500
+Kurashiki	kwrashyky  awkayama	JP	Okayama	34.583	133.767	484
+Kupang	kwpang	ID	East Nusa Tenggara	-10.171	123.607	475
+Kurnool	kwrnwwl	IN	Andhra Pradesh	15.829	78.036	460
+Colorado Springs	kwlwradw sbrynghs	US	Colorado	38.834	-104.821	457
+Kursk	kwrsk	RU	Kursk Oblast	51.727	36.185	449
+Constantine	kwenisitanitini	DZ	Constantine	36.365	6.615	448
+Korhogo	kwerihogo	CI	Savanes District	9.458	-5.630	441
+Korhogo	kwrwghw	CI	Savanes District	9.458	-5.630	441
+Korhogo	kwrwgw	CI	Savanes District	9.458	-5.630	441
+Korhogo	kwrwګw	CI	Savanes District	9.458	-5.630	441
+Cusco	kwzkw	PE	Cuzco Department	-13.532	-71.967	428
+Kuala Terengganu	kwala trnganw	MY	Terengganu	5.330	103.141	426
+Kuala Terengganu	kwala trnghanw	MY	Terengganu	5.330	103.141	426
+Kuala Terengganu	kwala trynjanw	MY	Terengganu	5.330	103.141	426
+Kuala Terengganu	kwala tyrnganw	MY	Terengganu	5.330	103.141	426
+Tseung Kwan O	Kwan O	HK	Sai Kung District	22.328	114.250	413
+Cumaná	kwmana	VE	Sucre	10.464	-64.179	406
+Gumi	Kwimi	KR	Gyeongsangbuk-do	36.114	128.336	405
+Kuching	kwchyng	MY	Sarawak	1.550	110.333	403
+Kuching	kwtshyngh	MY	Sarawak	1.550	110.333	403
+Kuching	kwtshynj	MY	Sarawak	1.550	110.333	403
+Cotabato	kwetabato	PH	Autonomous Region in Muslim Mindanao	7.224	124.246	383
+Cotabato	kwtabatw	PH	Autonomous Region in Muslim Mindanao	7.224	124.246	383
+Cotabato	kwtabaytw	PH	Autonomous Region in Muslim Mindanao	7.224	124.246	383
+Cotabato	kwٹabatw	PH	Autonomous Region in Muslim Mindanao	7.224	124.246	383
+Kollam	kwlam	IN	Kerala	8.881	76.585	367
+Kollam	kwlm	IN	Kerala	8.881	76.585	367
+Gwangmyeong	Kwangmyong	KR	Gyeonggi-do	37.477	126.866	358
+Cuíto	kwytw	AO	Bíe	-12.383	16.933	355
+Cuíto	kwyٹw	AO	Bíe	-12.383	16.933	355
+Cuíto	kwyټw	AO	Bíe	-12.383	16.933	355
+Quelimane	kwylyman	MZ	Zambezia Province	-17.879	36.888	350
+Corrientes	kweriyenitesi	AR	Corrientes	-27.468	-58.834	346
+Corrientes	kwrynts	AR	Corrientes	-27.468	-58.834	346
+Corrientes	kwryynts	AR	Corrientes	-27.468	-58.834	346
+Koshigaya	kwshygaya  saytama	JP	Saitama	35.890	139.789	345
+Koshigaya	kwshygaya  sayytama	JP	Saitama	35.890	139.789	345
+Koshigaya	kwshyghaya	JP	Saitama	35.890	139.789	345
+Coventry	kwfntry	GB	England	52.407	-1.512	345
+Kukatpally	kwkatpalh	IN	Telangana	17.485	78.414	342
+Cuernavaca	kwrnawak	MX	Morelos	18.926	-99.231	339
+Cuernavaca	kwyrnafaka	MX	Morelos	18.926	-99.231	339
+Cuernavaca	kwyrnawaka	MX	Morelos	18.926	-99.231	339
+Cuernavaca	kwyrnawka	MX	Morelos	18.926	-99.231	339
+Kwai Chung		HK	Kwai Tsing District	22.368	114.139	332
+Kōriyama	kwryama	JP	Fukushima	37.400	140.383	328
+Kōriyama	kwryama  fwkwshyma	JP	Fukushima	37.400	140.383	328
+Kōriyama	kwryyama  fwkwshyma	JP	Fukushima	37.400	140.383	328
+Córdoba	kwrdwba	ES	Andalusia	37.892	-4.773	326
+Constanţa	kwenisitanita	RO	Constanța County	44.181	28.634	318
+Constanţa	kwnstansa	RO	Constanța County	44.181	28.634	318
+Constanţa	kwnstantsa	RO	Constanța County	44.181	28.634	318
+Corpus Christi	kwrbws krysty	US	Texas	27.801	-97.396	316
+Corpus Christi	kwrps krysty	US	Texas	27.801	-97.396	316
+Al-Kut	kwt	IQ	Wasit	32.513	45.818	315
+Al-Kut	kwwt	IQ	Wasit	32.513	45.818	315
+Coatzacoalcos	kwatzakwalkws	MX	Veracruz	18.149	-94.445	311
+Kurgan	kwrgan  awblast kwrgan	RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	kwrgan  kwrgan awblast	RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	kwrghan	RU	Kurgan Oblast	55.449	65.343	309
+Kurume	kwrwmh  fwkwywka	JP	Fukuoka	33.317	130.517	304
+Kurume	kwrwmy	JP	Fukuoka	33.317	130.517	304
+Kurume	kwrwmy  fwkwka	JP	Fukuoka	33.317	130.517	304
+Quảng Ngãi	Kwang Ngai	VN	Quang Ngai	15.120	108.792	278
+Quảng Ngãi	kwang ngay	VN	Quang Ngai	15.120	108.792	278
+Quảng Ngãi	kwang ngayy	VN	Quang Ngai	15.120	108.792	278
+Quảng Ngãi	kwaniግ nigayi	VN	Quang Ngai	15.120	108.792	278
+Quảng Ngãi	kwanj njay	VN	Quang Ngai	15.120	108.792	278
+Kostroma	kwesitiroma	RU	Kostroma Oblast	57.766	40.928	277
+Kostroma	kwstrwma	RU	Kostroma Oblast	57.766	40.928	277
+Kostroma	kwsٹrwma	RU	Kostroma Oblast	57.766	40.928	277
+Quilmes	kwylms	AR	Buenos Aires	-34.721	-58.255	262
+Quilmes	kwylmys	AR	Buenos Aires	-34.721	-58.255	262
+Germiston	kwaDukathole	ZA	Gauteng	-26.215	28.164	256
+Coro	kwero	VE	Falcón	11.408	-69.678	247
+Coro	kwrw	VE	Falcón	11.408	-69.678	247
+Croix-des-Bouquets	Kwadebouke	HT	Ouest	18.577	-72.226	229
+Điện Bàn	Kwang Nam	VN	Da Nang City	15.889	108.254	227
+Košice	kweshice	SK	Košice Region	48.714	21.258	225
+Košice	kwshychh	SK	Košice Region	48.714	21.258	225
+Košice	kwshytsh	SK	Košice Region	48.714	21.258	225
+Cork	kwrk	IE	Munster	51.898	-8.471	224
+Concepción	kwnsbsywn   tshyly	CL	Biobio	-36.827	-73.050	224
+Concepción	kwnsypshywn	CL	Biobio	-36.827	-73.050	224
+Concepción	kwnsypsywn	CL	Biobio	-36.827	-73.050	224
+Concepción	kwnthbthywn  tshyly	CL	Biobio	-36.827	-73.050	224
+Kure	kwrh  hyrwshyma	JP	Hiroshima	34.232	132.567	215
+Kure	kwrshy	JP	Hiroshima	34.232	132.567	215
+Kostanay	kwesitanayi	KZ	Kostanay	53.214	63.625	210
+Kostanay	kwstnay	KZ	Kostanay	53.214	63.625	210
+Columbus	kwlmbs  jarjya	US	Georgia	32.461	-84.988	207
+Columbus	kwlwmbws	US	Georgia	32.461	-84.988	207
+Córdoba	kwrdwba  wrakrwz	MX	Veracruz	18.884	-96.926	205
+Córdoba	kwrdwba  wyrakrwz	MX	Veracruz	18.884	-96.926	205
+Koronadal	kweronadaል	PH	Soccsksargen	6.503	124.847	202
+Koronadal	kwrwnadal	PH	Soccsksargen	6.503	124.847	202
+Kumagaya	kwmagaya  saytama	JP	Saitama	36.135	139.390	195
+Kumagaya	kwmagaya  sayytama	JP	Saitama	36.135	139.390	195
+Kumagaya	kwmaghaya	JP	Saitama	36.135	139.390	195
+Kofu	kwfw	JP	Yamanashi	35.667	138.567	190
+Kofu	kwfw  yamanashy	JP	Yamanashi	35.667	138.567	190
+Kütahya	kwitahia	TR	Kütahya	39.424	29.983	185
+Kütahya	kwtahyh	TR	Kütahya	39.424	29.983	185
+Kütahya	kwtahyt	TR	Kütahya	39.424	29.983	185
+Kütahya	kwtaہya	TR	Kütahya	39.424	29.983	185
+Kushiro	kwshyrw	JP	Hokkaido	42.975	144.375	168
+Kushiro	kwshyrw  hwkaydw	JP	Hokkaido	42.975	144.375	168
+Corona	kwrwna	US	California	33.875	-117.566	164
+Corona	kwrwna  kalyfrnya	US	California	33.875	-117.566	164
+Corona	kwrwna  kalyfwrnya	US	California	33.875	-117.566	164
+Corona	kwrwna  kylyfwrnya	US	California	33.875	-117.566	164
+Coquimbo	kwkwymbw	CL	Coquimbo Region	-29.953	-71.339	161
+KwaDukuza		ZA	KwaZulu-Natal	-29.328	31.290	161
+Koudougou	kwdwghw	BF	Centre-Ouest	12.252	-2.367	160
+Koudougou	kwdwgw	BF	Centre-Ouest	12.252	-2.367	160
+Koudougou	kwdwګw	BF	Centre-Ouest	12.252	-2.367	160
+Guangshui	Kwangshia	CN	Hubei	31.620	113.998	155
+Guangshui	Kwangshui	CN	Hubei	31.620	113.998	155
+Gwangyang	Kwangyang	KR	Jeollanam-do	34.941	127.696	154
+Kovrov	kwfrwf	RU	Vladimir Oblast	56.358	41.319	154
+Kovrov	kwwrwf	RU	Vladimir Oblast	56.358	41.319	154
+Koforidua	kwfwrydwa	GH	Eastern	6.094	-0.259	151
+Koforidua	kwfwrydwya	GH	Eastern	6.094	-0.259	151
+Kokshetau	kwekishetaው	KZ	Aqmola	53.284	69.394	151
+Kokshetau	kwkshh‌taw	KZ	Aqmola	53.284	69.394	151
+Kokshetau	kwkshytaw	KZ	Aqmola	53.284	69.394	151
+Kokshetau	kwkshytw	KZ	Aqmola	53.284	69.394	151
+Komaki	kwmaky	JP	Aichi	35.283	136.917	149
+Komaki	kwmaky  aychy	JP	Aichi	35.283	136.917	149
+Komaki	kwmaky  aytshy	JP	Aichi	35.283	136.917	149
+Coquitlam	kwkwytlam	CA	British Columbia	49.285	-122.782	149
+Coquitlam	kwkytlam	CA	British Columbia	49.285	-122.782	149
+Kolomna	kwlwmna	RU	Moscow Oblast	55.071	38.784	148
+Colima	kwelima	MX	Colima	19.245	-103.713	147
+Colima	kwlyma	MX	Colima	19.245	-103.713	147
+Taozhou	Kwangteh	CN	Anhui	30.906	119.409	147
+Taozhou	Kwangteh-hsien	CN	Anhui	30.906	119.409	147
+Taozhou	Kwangtenchow	CN	Anhui	30.906	119.409	147
+Colina	kwlyna	CL	Santiago Metropolitan	-33.204	-70.675	146
+Concordia	kwenikweridiya	AR	Entre Rios	-31.392	-58.017	145
+Concordia	kwnkwrdya	AR	Entre Rios	-31.392	-58.017	145
+Concordia	kwnkwrdya  antry ryws	AR	Entre Rios	-31.392	-58.017	145
+Yong’an	Kwei-chow-fu	CN	Chongqing	31.019	109.459	144
+Yong’an	Kweichow	CN	Chongqing	31.019	109.459	144
+Columbia	kweloምbiya	US	South Carolina	34.001	-81.035	142
+Columbia	kwlmbya	US	South Carolina	34.001	-81.035	142
+Columbia	kwlmbya  jnwby kyrwlayna	US	South Carolina	34.001	-81.035	142
+Columbia	kwlwmbya	US	South Carolina	34.001	-81.035	142
+Comodoro Rivadavia	kwemodoro rivadaviya	AR	Chubut	-45.863	-67.494	141
+Comodoro Rivadavia	kwmwdwrw ryfadafya	AR	Chubut	-45.863	-67.494	141
+Comodoro Rivadavia	kwmwdwrw rywadawya	AR	Chubut	-45.863	-67.494	141
+Comodoro Rivadavia	kwmwڈwrw rywaڈawya	AR	Chubut	-45.863	-67.494	141
+Comodoro Rivadavia	kwmwډwrw rywadwya	AR	Chubut	-45.863	-67.494	141
+Coimbra	kweyiምbira	PT	Coimbra	40.207	-8.420	141
+Coimbra	kwymbra	PT	Coimbra	40.207	-8.420	141
+Korolev	kwrwlywf	RU	Moscow Oblast	55.914	37.826	140
+Korolev	kwrwlyww	RU	Moscow Oblast	55.914	37.826	140
+Koga	kwga  aybaraky	JP	Ibaraki	36.183	139.717	139
+Koga	kwgha	JP	Ibaraki	36.183	139.717	139
+Kousséri	kwsyry	CM	Far North	12.077	15.031	139
+Kolpino	kwlbynw	RU	St. Petersburg	59.751	30.589	139
+Kolpino	kwlpynw	RU	St. Petersburg	59.751	30.589	139
+Đồng Hới	Kwang Binh	VN	Quang Tri	17.469	106.622	134
+Kombolcha	kwmbwlcha	ET	Amhara	11.082	39.743	132
+Kombolcha	kwmbwlsha	ET	Amhara	11.082	39.743	132
+Kombolcha	kwmbwlz'h	ET	Amhara	11.082	39.743	132
+Colchester	kwlchstr	GB	England	51.889	0.904	130
+Colchester	kwlshystr	GB	England	51.889	0.904	130
+Colchester	kwltshystr	GB	England	51.889	0.904	130
+Coral Springs	kwral aspryngz  flwryda	US	Florida	26.271	-80.271	129
+Coral Springs	kwral sbrnghz	US	Florida	26.271	-80.271	129
+Columbia	kwlmbya  mswry	US	Missouri	38.952	-92.334	129
+Columbia	kwlwmbya	US	Missouri	38.952	-92.334	129
+Copiapó	kwbyabw	CL	Atacama	-27.367	-70.332	129
+Copiapó	kweፒyaፖ	CL	Atacama	-27.367	-70.332	129
+Copiapó	kwpyapw	CL	Atacama	-27.367	-70.332	129
+Copiapó	kwpyapw  shyly	CL	Atacama	-27.367	-70.332	129
+Kokubunji	kwkwbwnjy	JP	Tokyo	35.702	139.476	129
+Kokubunji	kwkwbwnjy  twkyw	JP	Tokyo	35.702	139.476	129
+Quibdó	kwbdw	CO	Chocó	5.692	-76.658	129
+Quibdó	kwybdw	CO	Chocó	5.692	-76.658	129
+Concord	kwnkwrd	US	California	37.978	-122.031	129
+Koidu	kwadytwn syfadw	SL	Eastern Province	8.644	-10.971	128
+Koidu	kwydw	SL	Eastern Province	8.644	-10.971	128
+Kuopio	kwwbyw	FI	North Savo	62.892	27.677	125
+Kuopio	kwwpyw	FI	North Savo	62.892	27.677	125
+Kwekwe		ZW	Midlands Province	-18.928	29.815	120
+Kwekwe	kwykwy	ZW	Midlands Province	-18.928	29.815	120
+Kwekwe	kwyykwyy	ZW	Midlands Province	-18.928	29.815	120
+Khon Kaen	kweni kaʿini	TH	Khon Kaen	16.447	102.833	114
+Costa Mesa	kwsta msa  kalyfrnya	US	California	33.641	-117.919	113
+Costa Mesa	kwsta mysa	US	California	33.641	-117.919	113
+Kufa	kwfh	IQ	Najaf	32.051	44.440	110
+Kufa	kwph	IQ	Najaf	32.051	44.440	110
+Komatsu	kwmatsw	JP	Ishikawa	36.403	136.451	109
+Komatsu	kwmatsw  ayshykawa	JP	Ishikawa	36.403	136.451	109
+College Station	kwlyj styshn	US	Texas	30.628	-96.334	108
+Coronel	kwrwnl	CL	Biobio	-37.034	-73.140	108
+Koblenz	kwblns	DE	Rheinland-Pfalz	50.354	7.579	107
+Koblenz	kwblnts	DE	Rheinland-Pfalz	50.354	7.579	107
+Koblenz	kwblnz	DE	Rheinland-Pfalz	50.354	7.579	107
+Kolda	kweልda	SN	Kolda	12.894	-14.941	104
+Kolda	kwlda	SN	Kolda	12.894	-14.941	104
+Kolda	kwlڈa	SN	Kolda	12.894	-14.941	104
+Kolda	kwlډa	SN	Kolda	12.894	-14.941	104
+Queluz	kwylwz	PT	Lisbon	38.757	-9.255	103
+Curicó	kwrykw	CL	Maule Region	-34.983	-71.239	102
+Curicó	kwrykw  shyly	CL	Maule Region	-34.983	-71.239	102
+Kot Radha Kishan	kwt radha kshn	PK	Punjab	31.171	74.101	102
+Columbia	kwlwmbya	US	Maryland	39.240	-76.839	100
+Corumbá	kwrwmba	BR	Mato Grosso do Sul	-19.009	-57.653	99
+Compton	kwmbtwn	US	California	33.896	-118.220	98
+Kâhta	kwlk	TR	Adıyaman Province	37.786	38.624	98
+Gütersloh	kwtrslwh	DE	North Rhine-Westphalia	51.907	8.379	96
+Quincy	kwinsi	US	Massachusetts	42.253	-71.002	94
+Quincy	kwynsy	US	Massachusetts	42.253	-71.002	94
+Quincy	kwynsy  masachwst	US	Massachusetts	42.253	-71.002	94
+Cuamba	Kwamba	MZ	Niassa Province	-14.803	36.537	92
+Zhongshu	Kwangsi-hsien	CN	Yunnan	24.517	103.767	92
+Zhongshu	Kwangsichow	CN	Yunnan	24.517	103.767	92
+Kuznetsk	kwzntsk	RU	Penza Oblast	53.117	46.600	90
+Kuznetsk	kwznytsk	RU	Penza Oblast	53.117	46.600	90
+Kwail-ŭp		KP	South Hwanghae	38.446	125.019	90
+Kōka	kwka	JP	Shiga	34.980	136.158	90
+Kōka	kwka  shyga	JP	Shiga	34.980	136.158	90
+Kwangyang		KR	Jeollanam-do	34.975	127.589	89
+Kūhdasht	kwhdsht	IR	Lorestan Province	33.533	47.610	89
+Concord	kwnkwrd	US	North Carolina	35.409	-80.582	88
+Santa Fe	Kwa'apoge *	US	New Mexico	35.687	-105.938	88
+Xujiang	Kwangchang	CN	Jiangxi	26.839	116.320	87
+Xujiang	Kwangchang-hsien	CN	Jiangxi	26.839	116.320	87
+Courbevoie	kwrbfwa	FR	Île-de-France	48.897	2.257	85
+Courbevoie	kwrbwa	FR	Île-de-France	48.897	2.257	85
+Konotop	kwnwtwp	UA	Sumy	51.233	33.200	85
+Cottbus	kwtbws	DE	Brandenburg	51.758	14.329	85
+Colombes	kwlwmb  aw dw syn	FR	Île-de-France	48.919	2.254	82
+Coslada	kwslada	ES	Madrid	40.424	-3.561	82
+Gwangju	Kwangdzu	KR	Gyeonggi-do	37.410	127.257	82
+Gwangju	Kwangju	KR	Gyeonggi-do	37.410	127.257	82
+Konstanz	kwnstans	DE	Baden-Wurttemberg	47.660	9.176	81
+Konin	kwnyn	PL	Greater Poland	52.223	18.251	81
+Coffs Harbour	kwfs harbwr	AU	New South Wales	-30.296	153.114	79
+Curepipe	kwrybyb	MU	Plaines Wilhems	-20.316	57.526	79
+Kouvola	kwfwla	FI	Kymenlaakso	60.867	26.700	78
+Kouvola	kwwla	FI	Kymenlaakso	60.867	26.700	78
+Kouvola	kwwwwla	FI	Kymenlaakso	60.867	26.700	78
+Colón	kweloni	PA	Colón	9.360	-79.900	78
+Colón	kwlwn	PA	Colón	9.360	-79.900	78
+Colón	kwlwn  panama	PA	Colón	9.360	-79.900	78
+Kuacjok	Kwacjok	SS	Warrap	8.303	27.980	78
+Kuacjok	Kwajok	SS	Warrap	8.303	27.980	78
+Kuacjok	kwachjwk	SS	Warrap	8.303	27.980	78
+Kuacjok	kwajwk	SS	Warrap	8.303	27.980	78
+Kuacjok	kwych jwk	SS	Warrap	8.303	27.980	78
+Kumanovo	kwmanwfw	MK	Kumanovo	42.133	21.716	75
+Kumanovo	kwmanwww	MK	Kumanovo	42.133	21.716	75
+Kortrijk	kwrtryk	BE	Flanders	50.828	3.265	74
+Huayuan	Kweiki	CN	Jiangxi	28.286	117.207	74
+Huayuan	Kweikihsien	CN	Jiangxi	28.286	117.207	74
+Huangchuan	Kwangchow	CN	Henan	32.139	115.043	73
+Wusu	Kweitun	CN	Xinjiang	44.431	84.676	73
+Guiping	Kweiping	CN	Guangxi	23.395	110.074	71
+Guiping	Kweiping-hsien	CN	Guangxi	23.395	110.074	71
+Kuandian	Kwan-tien	CN	Liaoning	40.729	124.785	71
+Koppal	kwppal	IN	Karnataka	15.345	76.155	71
+Khāsh	Kwash	IR	Sistan and Baluchestan	28.221	61.216	70
+Conroe	kwnrwy	US	Texas	30.312	-95.456	69
+Corby	kwrby	GB	England	52.496	-0.689	68
+Concepción del Uruguay	kweniseፕsiyoni deል ʿurugwayi	AR	Entre Rios	-32.485	-58.232	68
+Concepción del Uruguay	kwnsbsywn dyl awrwghway	AR	Entre Rios	-32.485	-58.232	68
+Kungur	kwnghwr	RU	Perm Krai	57.414	56.972	66
+Kungur	kwngwr	RU	Perm Krai	57.414	56.972	66
+Gwa	Kwa	MM	Rakhine	17.594	94.580	66
+Colmar	kwlmar	FR	Grand Est	48.081	7.356	65
+Colmar	kwlmr	FR	Grand Est	48.081	7.356	65
+Kumertau	kwmrtaw	RU	Bashkortostan Republic	52.765	55.788	65
+Conway	kwnwy	US	Arkansas	35.089	-92.442	65
+Koulikoro	kwlykwrw	ML	Koulikoro	12.863	-7.560	64
+Kunnamkulam	kwnamkwlm	IN	Kerala	10.647	76.067	64
+Colón	kwlwn  kywba	CU	Matanzas Province	22.721	-80.904	64
+Cosenza	kwsnza	IT	Calabria	39.299	16.253	64
+Cosenza	kwznsa	IT	Calabria	39.299	16.253	64
+Quimper	kwympr	FR	Brittany	47.996	-4.098	64
+Council Bluffs	kwnsl blfs  ayywwa	US	Iowa	41.262	-95.861	63
+Council Bluffs	kwnsyl blwfs	US	Iowa	41.262	-95.861	63
+Council Bluffs	kwnsyl blwfs  aywwa	US	Iowa	41.262	-95.861	63
+Coon Rapids	kwn rabydz	US	Minnesota	45.120	-93.288	62
+Coon Rapids	kwn rpydz	US	Minnesota	45.120	-93.288	62
+Kolding	kwldngh	DK	South Denmark	55.490	9.472	62
+Kolding	kwldyng	DK	South Denmark	55.490	9.472	62
+Korosten	kwrstyn	UA	Zhytomyr Oblast	50.951	28.639	61
+Cupertino	kwbyrtynw	US	California	37.323	-122.032	61
+Cupertino	kwprtynw  kalyfrnya	US	California	37.323	-122.032	61
+Kuwait City	kwwyt syty	KW	Al Asimah	29.367	47.974	60
+Coney Island	kwny ayland	US	New York	40.578	-73.994	60
+Coconut Creek	kwkwnat kryk  flwryda	US	Florida	26.252	-80.179	59
+Coconut Creek	kwkwnt kryk	US	Florida	26.252	-80.179	59
+Kotlas	kwtlas	RU	Arkhangelskaya	61.257	46.654	59
+Fort Beaufort	KwaMaqoma	ZA	Eastern Cape	-32.775	26.634	58
+Korçë	kwerice	AL	Korçë County	40.619	20.781	58
+Korçë	kwrchh	AL	Korçë County	40.619	20.781	58
+Korçë	kwrchې	AL	Korçë County	40.619	20.781	58
+Colón	kweloni	AR	Entre Rios	-32.223	-58.144	58
+Colón	kwlwn	AR	Entre Rios	-32.223	-58.144	58
+Kokomo	kwkwmw	US	Indiana	40.486	-86.134	58
+Kokomo	kwkwmw  ayndyana	US	Indiana	40.486	-86.134	58
+Kogalym	kwgalym	RU	Khanty-Mansia	62.265	74.479	58
+Kogalym	kwghalym	RU	Khanty-Mansia	62.265	74.479	58
+Corvallis	kwrfalys	US	Oregon	44.565	-123.262	56
+Corvallis	kwrwyls  awrygwn	US	Oregon	44.565	-123.262	56
+Kawm Ḩamādah	kwm hmadh	EG	Beheira	30.761	30.700	56
+Kottayam	kwtayam	IN	Kerala	9.587	76.521	55
+Cuenca	kwynka	ES	Castille-La Mancha	40.067	-2.133	55
+Colton	kwltwn	US	California	34.074	-117.314	55
+Colton	kwltwn  kalyfrnya	US	California	34.074	-117.314	55
+Colton	kwltwn  kalyfwrnya	US	California	34.074	-117.314	55
+Koumra	kweምra	TD	Mandoul	8.916	17.550	54
+Koumra	kwmra	TD	Mandoul	8.916	17.550	54
+Kwaggafontein		ZA	Mpumalanga	-25.327	28.942	54
+Commerce City	kwmyrk syty	US	Colorado	39.808	-104.934	54
+Kongoussi	kwenigusisi	BF	Centre-Nord	13.326	-1.535	54
+Kongoussi	kwnghwsy	BF	Centre-Nord	13.326	-1.535	54
+Kongoussi	kwngwsy	BF	Centre-Nord	13.326	-1.535	54
+Colcapirhua	kwkapyrhwa	BO	Cochabamba	-17.386	-66.238	53
+Colcapirhua	kwlkabyrhwa	BO	Cochabamba	-17.386	-66.238	53
+Colcapirhua	kwlkapyrhwa	BO	Cochabamba	-17.386	-66.238	53
+Cuxhaven	kwkshafn	DE	Lower Saxony	53.868	8.699	53
+Cuxhaven	kwkshawn	DE	Lower Saxony	53.868	8.699	53
+Coronel Oviedo	kweroneል ʿovidedo	PY	Caaguazú Department	-25.446	-56.439	51
+Coronel Oviedo	kwrwnl awwydw	PY	Caaguazú Department	-25.446	-56.439	51
+Coronel Oviedo	kwrwnyl awfyydw	PY	Caaguazú Department	-25.446	-56.439	51
+Coronel Oviedo	kwrwnyl awwydw	PY	Caaguazú Department	-25.446	-56.439	51
+Coral Gables	kwral ghyblz	US	Florida	25.721	-80.268	51
+Coral Gables	kwral gyblz  flwryda	US	Florida	25.721	-80.268	51
+Kotka	kwtka	FI	Kymenlaakso	60.466	26.946	50
+Kwidzyn		PL	Pomerania	53.725	18.931	38
+Kwinana		AU	Western Australia	-32.230	115.781	30
+Kwale		NG	Delta	5.708	6.434	20
+Kwun Tong		HK	Kwun Tong District	22.312	114.222	17
+Kwong Yuen		HK	Sha Tin	22.380	114.214	12
+Kwaksan		KP	P'yŏngan-bukto	39.688	125.083	10
+Kwale		KE	Kwale County	-4.174	39.452	10
+Kwatarkwashi		NG	Zamfara State	12.141	6.822	9
+Kwakta		IN	Manipur	24.448	93.730	9
+Kwamhlanga		ZA	Gauteng	-25.430	28.712	9
+Kwolla		NG	Plateau State	8.904	9.291	8
+Kwakoa		TZ	Kilimanjaro	-3.767	37.717	8
+KwaThandeka		ZA	Mpumalanga	-26.654	30.678	7
+Kwali		NG	FCT	8.883	7.019	6
+Kwun Lung Lau		HK	Central and Western	22.280	114.128	6
+Kwaadmechelen		BE	Flanders	51.101	5.145	6
+KwaDela		ZA	Mpumalanga	-26.464	29.666	5
+Kwintsheul		NL	South Holland	52.013	4.256	4
+KwaMbonambi		ZA	KwaZulu-Natal	-28.598	32.089	3
+Kwaluseni		SZ	Manzini Region	-26.477	31.333	3
+Kwilcz		PL	Greater Poland	52.555	16.086	3
+Kwet Thit		MM	Yangon	16.887	96.098	2
+Kwa Hnee		MM	Yangon	16.551	96.382	2
+Kwaczała		PL	Lesser Poland	50.064	19.492	2
+KwaGingindlovu		ZA	KwaZulu-Natal	-29.027	31.582	1
+Kwalé		CI	Woroba	8.286	-5.728	1
+KwaNgema		ZA	Mpumalanga	-27.011	30.486	1
+Kwadijk		NL	North Holland	52.528	4.981	1
+Kwethluk		US	Alaska	60.810	-161.425	1
+Kwaremont		BE	Flanders	50.777	3.524	1
+Kwiatonowice		PL	Lesser Poland	49.721	21.163	1
+Kwal		NG	Plateau State	9.371	9.619	0
+Kwandang		ID	Gorontalo	0.835	122.915	0
+Kwantisore		ID	Central Papua	-3.265	134.906	0
+Kware		NG	Sokoto	13.220	5.266	0
+Kwaya Kusar		NG	Borno State	10.503	11.843	0
+Kwikila		PG	Central Province	-9.818	147.660	0
+Kwirak		KP	North Hamgyong	42.493	130.321	0
+Kwoi		NG	Kaduna State	9.457	8.007	0

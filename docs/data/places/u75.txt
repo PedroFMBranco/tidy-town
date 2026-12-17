@@ -1,0 +1,44 @@
+Tangerang	當格朗	ID	Banten	-6.178	106.630	1928
+Bijie	畢節	CN	Guizhou	27.302	105.286	1137
+Bijie	畢節市	CN	Guizhou	27.302	105.286	1137
+Zhangye	甘州	CN	Gansu	38.934	100.452	507
+Machida	町田	JP	Tokyo	35.540	139.451	431
+Machida	町田市	JP	Tokyo	35.540	139.451	431
+Kanchipuram	甘吉布勒姆	IN	Tamil Nadu	12.835	79.700	222
+Nishi-Tokyo-shi	田無市	JP	Tokyo	35.725	139.538	207
+Kofu	甲府	JP	Yamanashi	35.667	138.567	190
+Kofu	甲府市	JP	Yamanashi	35.667	138.567	190
+Jieshou	界首	CN	Anhui	33.263	115.361	142
+Jieshou	界首市	CN	Anhui	33.263	115.361	142
+Shiqiao	番禺	CN	Guangdong	22.946	113.358	135
+Jiazi	甲子	CN	Guangdong	22.879	116.073	130
+Jiazi	甲子镇	CN	Guangdong	22.879	116.073	130
+Ikoma	生駒	JP	Nara	34.683	135.700	121
+Ikoma	生駒市	JP	Nara	34.683	135.700	121
+Cavite City	甲米地	PH	Calabarzon	14.484	120.899	116
+Gangu Chengguanzhen	甘古城关镇	CN	Gansu	34.736	105.326	104
+Gangu Chengguanzhen	甘谷县	CN	Gansu	34.736	105.326	104
+Gangtok	甘托克	IN	Sikkim	27.326	88.612	100
+Kōka	甲賀	JP	Shiga	34.980	136.158	90
+Kōka	甲賀市	JP	Shiga	34.980	136.158	90
+Tanashichō	田無町	JP	Tokyo	35.729	139.538	82
+Yurihonjō	由利本荘	JP	Akita	39.389	140.058	76
+Yurihonjō	由利本荘市	JP	Akita	39.389	140.058	76
+Yurihonjō	由利本莊市	JP	Akita	39.389	140.058	76
+Kai	甲斐	JP	Yamanashi	35.685	138.510	75
+Peckham	畢克漢	GB	England	51.474	-0.070	72
+Tanabe	田辺	JP	Wakayama	33.733	135.367	71
+Tanabe	田辺市	JP	Wakayama	33.733	135.367	71
+Tanabe	田邊市	JP	Wakayama	33.733	135.367	71
+Lüeyang Chengguanzhen	略阳	CN	Shaanxi	33.332	106.155	67
+Lüeyang Chengguanzhen	略阳城关镇	CN	Shaanxi	33.332	106.155	67
+Tanabe	田辺	JP	Kyoto	34.822	135.766	66
+Tianzhuang	田庄	CN	Shandong	36.796	119.737	65
+Utica	由提卡	US	New York	43.101	-75.233	61
+Tahara	田原	JP	Aichi	34.668	137.267	60
+Tahara	田原市	JP	Aichi	34.668	137.267	60
+Gannan	甘南	CN	Heilongjiang	47.920	123.500	59
+Gannan	甘南县	CN	Heilongjiang	47.920	123.500	59
+Gannan	甘南镇	CN	Heilongjiang	47.920	123.500	59
+Tagawa	田川	JP	Fukuoka	33.633	130.800	52
+Tagawa	田川市	JP	Fukuoka	33.633	130.800	52

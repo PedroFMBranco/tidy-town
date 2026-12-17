@@ -1,0 +1,146 @@
+Ecatepec de Morelos		MX	México	19.600	-99.049	1645
+Ecatepec de Morelos	Ecatepec Morelos	MX	México	19.600	-99.049	1645
+Essen	ecan	DE	North Rhine-Westphalia	51.457	7.012	593
+Hamadān	Ecbatana	IR	Hamadan Province	34.799	48.515	528
+Ajman	Əcmən	AE	Ajman	25.402	55.479	490
+Ezhou	Echeng	CN	Hubei	30.400	114.833	194
+Ezhou	Echeng-hsien	CN	Hubei	30.400	114.833	194
+Chlef	Ech Cheliff	DZ	Chlef	36.165	1.335	179
+Chlef	Ech Chlef	DZ	Chlef	36.165	1.335	179
+Ajdabiya	Ecdebiye	LY	Al Wahat	30.755	20.226	132
+Echizen		JP	Fukui	35.886	136.171	83
+Ecunna		AO	Huambo	-12.679	15.506	83
+Ecunna	Ecunha	AO	Huambo	-12.679	15.506	83
+Ech Chettia		DZ	Chlef	36.196	1.255	60
+Ech Chettia	Ech Chetia	DZ	Chlef	36.196	1.255	60
+Echo Park		US	California	34.078	-118.261	44
+Écija		ES	Andalusia	37.542	-5.083	40
+Eccles		GB	England	53.483	-2.333	37
+Échirolles		FR	Auvergne-Rhône-Alpes	45.146	5.714	33
+Echemmaia Est		MA	Marrakesh-Safi	32.081	-8.625	27
+Ecopark		VN	Hưng Yên Province	20.962	105.932	25
+Ecoporanga		BR	Espírito Santo	-18.373	-40.831	22
+Eckernförde		DE	Schleswig-Holstein	54.469	9.838	22
+Eckernförde	Eckernfoerde	DE	Schleswig-Holstein	54.469	9.838	22
+Echigawa		JP	Shiga	35.167	136.200	21
+Écully		FR	Auvergne-Rhône-Alpes	45.774	4.778	19
+Echuca		AU	Victoria	-36.141	144.752	15
+Eching		DE	Bavaria	48.300	11.617	13
+Echelon		US	New Jersey	39.848	-74.996	11
+Ecublens		CH	Vaud	46.529	6.563	10
+Écaussinnes-d'Enghien		BE	Wallonia	50.568	4.166	10
+Economy		US	Pennsylvania	40.600	-80.225	9
+Ecorse		US	Michigan	42.244	-83.146	9
+Echi		CN	Chongqing	29.138	108.590	9
+Echague		PH	Cagayan Valley	16.705	121.676	8
+Echt		NL	Limburg	51.106	5.874	8
+Écouen		FR	Île-de-France	49.021	2.383	8
+Ecatzingo de Hidalgo		MX	México	18.955	-98.752	7
+Eckbolsheim		FR	Grand Est	48.581	7.688	6
+Echaporã		BR	São Paulo	-22.429	-50.201	6
+Ecroignard		MU	Flacq	-20.229	57.743	6
+Echzell		DE	Hesse	50.389	8.886	6
+Eco Sanctuary		MY	Selangor	2.937	101.535	6
+Echallens		CH	Vaud	46.641	6.633	6
+Ečka		RS	Vojvodina	45.323	20.443	5
+Eceabat		TR	Canakkale	40.184	26.357	5
+Eckersdorf		DE	Bavaria	50.029	11.396	5
+Echternach		LU	Echternach	49.812	6.418	5
+Ecuandureo		MX	Michoacán	20.162	-102.195	5
+Eccleston		GB	England	53.642	-2.722	5
+Écommoy		FR	Pays de la Loire	47.828	0.273	5
+Écrouves		FR	Grand Est	48.680	5.843	4
+Eckart		NL	North Brabant	51.473	5.494	4
+Ecquevilly		FR	Île-de-France	48.952	1.923	4
+Écouflant		FR	Pays de la Loire	47.531	-0.528	4
+Eching		DE	Bavaria	48.500	12.067	4
+Ecséd		HU	Heves County	47.733	19.767	3
+Ecser		HU	Pest County	47.444	19.325	3
+Échillais		FR	New Aquitaine	45.899	-0.953	3
+Échiré		FR	New Aquitaine	46.390	-0.416	3
+Échenoz-la-Méline		FR	Bourgogne-Franche-Comté	47.601	6.135	3
+Écuelles		FR	Île-de-France	48.356	2.823	3
+Echínos		GR	East Macedonia and Thrace	41.276	24.972	3
+Eccleshall		GB	England	52.858	-2.250	3
+Ecilda Paullier		UY	San José Department	-34.358	-57.049	3
+Echarri-Aranaz		ES	Navarre	42.908	-2.065	2
+École-Valentin		FR	Bourgogne-Franche-Comté	47.267	5.983	2
+Écaillon		FR	Hauts-de-France	50.350	3.217	2
+Eckartsberga		DE	Saxony-Anhalt	51.124	11.560	2
+Ecques		FR	Hauts-de-France	50.670	2.286	2
+Écourt-Saint-Quentin		FR	Hauts-de-France	50.252	3.073	2
+Écuisses		FR	Bourgogne-Franche-Comté	46.756	4.538	2
+Eching		DE	Bavaria	48.080	11.113	2
+Eching		AT	Salzburg	47.973	12.888	2
+Écouché		FR	Normandy	48.718	-0.124	1
+Écueillé		FR	Centre-Val de Loire	47.085	1.347	1
+Eckwersheim		FR	Grand Est	48.682	7.697	1
+Échenevex		FR	Auvergne-Rhône-Alpes	46.309	6.040	1
+Eckington		GB	England	52.067	-2.117	1
+Échalas		FR	Auvergne-Rhône-Alpes	45.552	4.715	1
+Ecseg		HU	Nógrád	47.898	19.606	1
+Écaussinnes-Lalaing		BE	Wallonia	50.569	4.184	1
+Echunga		AU	South Australia	-35.104	138.796	1
+Ecclesiastical District		CA	Newfoundland and Labrador	47.568	-52.712	1
+Eclectic		US	Alabama	32.635	-86.034	1
+Echem		DE	Lower Saxony	53.337	10.536	1
+Eckville		CA	Alberta	52.363	-114.370	1
+Echtenerbrug		NL	Friesland	52.871	5.821	1
+Écoyeux		FR	New Aquitaine	45.822	-0.506	1
+Écrainville		FR	Normandy	49.649	0.325	1
+Echo		ES	Aragon	42.738	-0.750	1
+Ecru		US	Mississippi	34.353	-89.023	1
+Eck en Wiel		NL	Gelderland	51.969	5.457	1
+Eckerö		AX	Ålands landsbygd	60.212	19.614	1
+Eckerö	Eckeroe	AX	Ålands landsbygd	60.212	19.614	1
+Écos		FR	Normandy	49.167	1.650	1
+Eckhart Mines		US	Maryland	39.653	-78.897	1
+Eckolstädt		DE	Thuringia	51.036	11.641	1
+Eckolstädt	Eckolstaedt	DE	Thuringia	51.036	11.641	1
+Écuires		FR	Hauts-de-France	50.449	1.763	1
+Ecikler		TR	Bartın	41.427	32.308	1
+Ecclefechan		GB	Scotland	55.059	-3.267	1
+Echo Lake		US	Washington	47.784	-122.047	1
+Ecquemicourt		FR	Hauts-de-France	50.402	1.950	1
+Ecklingerode		DE	Thuringia	51.500	10.317	1
+Eckartsberg		DE	Saxony	50.925	14.803	1
+Échauffour		FR	Normandy	48.740	0.388	1
+Écouis		FR	Normandy	49.311	1.432	1
+Ecuvillens		CH	Fribourg	46.758	7.083	1
+Echsenbach		AT	Lower Austria	48.717	15.217	1
+Écrosnes		FR	Centre-Val de Loire	48.546	1.729	1
+Eclassan		FR	Auvergne-Rhône-Alpes	45.158	4.761	1
+Ecatlán (Santiago Ecatlán)		MX	Puebla	20.053	-97.557	1
+Echo		US	Oregon	45.742	-119.196	1
+Ector		US	Texas	33.577	-96.273	1
+Échenon		FR	Bourgogne-Franche-Comté	47.117	5.283	1
+Écuras		FR	New Aquitaine	45.684	0.567	1
+Eckstedt		DE	Thuringia	51.071	11.146	1
+Eck		AT	Upper Austria	47.916	13.775	1
+Écharcon		FR	Île-de-France	48.573	2.410	1
+Eclose		FR	Auvergne-Rhône-Alpes	45.499	5.299	1
+Eckelrade		NL	Limburg	50.807	5.765	1
+Economía		MX	Tabasco	17.628	-93.600	1
+Écardenville-sur-Eure		FR	Normandy	49.102	1.270	1
+Eckelsheim		DE	Rheinland-Pfalz	49.800	7.983	1
+Echternacherbrück		DE	Rheinland-Pfalz	49.817	6.433	1
+Echteld		NL	Gelderland	51.910	5.496	1
+Échouboulains		FR	Île-de-France	48.464	2.945	1
+Echuca Village		AU	Victoria	-36.133	144.817	1
+Écalles-Alix		FR	Normandy	49.617	0.823	1
+Eceler		TR	Zonguldak Province	41.332	32.011	1
+Eckartsau		AT	Lower Austria	48.145	16.797	1
+Écouviez		FR	Grand Est	49.529	5.460	1
+Eckfeld		DE	Rheinland-Pfalz	50.117	6.850	0
+Ecklak		DE	Schleswig-Holstein	53.950	9.258	0
+Eckenroth		DE	Rheinland-Pfalz	49.917	7.783	0
+Eckersweiler		DE	Rheinland-Pfalz	49.567	7.283	0
+Echtershausen		DE	Rheinland-Pfalz	50.017	6.417	0
+Eccleston		GB	England	53.150	-2.883	0
+Eccleston		GB	England	53.450	-2.783	0
+Echarate		PE	Cuzco Department	-12.735	-72.616	0
+Echarri		ES	Navarre	42.780	-1.825	0
+Echeandía		EC	Bolívar	-1.432	-79.280	0
+Echeng		CN	Shanxi	38.374	111.972	0
+Eci		ID	South Papua	-6.124	139.154	0
+Eckersdorf		DE	Bavaria	49.935	11.496	0

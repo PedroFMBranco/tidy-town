@@ -1,0 +1,92 @@
+Guiyang	貴陽	CN	Guizhou	26.583	106.717	4506
+Guiyang	貴陽市	CN	Guizhou	26.583	106.717	4506
+Nairobi	賴羅比	KE	Nairobi County	-1.283	36.817	4397
+Belo Horizonte	貝洛奥里藏特	BR	Minas Gerais	-19.921	-43.938	2722
+Beirut	貝魯特	LB	Beirut	33.893	35.502	1916
+Pimpri-Chinchwad	賓布里金傑沃德	IN	Maharashtra	18.619	73.804	1728
+Philadelphia	費城	US	Pennsylvania	39.952	-75.164	1574
+Jamshedpur	賈姆謝德布爾	IN	Jharkhand	22.803	86.185	1339
+Guigang	貴港	CN	Guangxi	23.116	109.595	1086
+Guigang	貴港市	CN	Guangxi	23.116	109.595	1086
+Raipur	賴布爾	IN	Chhattisgarh	21.233	81.633	1027
+Hezhou	賀州	CN	Guangxi	24.404	111.567	1005
+Hezhou	賀州市	CN	Guangxi	24.404	111.567	1005
+Jalandhar	賈朗達爾	IN	Punjab	31.326	75.579	869
+Guntur	貢土爾	IN	Andhra Pradesh	16.300	80.457	670
+Feira de Santana	費拉迪聖安娜	BR	Bahia	-12.267	-38.967	616
+Jamnagar	賈姆訥格爾	IN	Gujarat	22.473	70.067	601
+Sheffield	谢菲尔德	GB	England	53.383	-1.466	556
+Belford Roxo	貝爾福羅舒	BR	Rio de Janeiro	-22.764	-43.399	518
+Gonder	貢德爾	ET	Amhara	12.600	37.467	466
+Toyota	豊田	JP	Aichi	35.083	137.150	426
+Toyota	豊田市	JP	Aichi	35.083	137.150	426
+Toyonaka	豊中	JP	Osaka	34.782	135.469	402
+Bello	貝約	CO	Antioquia	6.337	-75.558	393
+Betim	貝廷	BR	Minas Gerais	-19.968	-44.198	384
+Toyohashi	豊橋	JP	Aichi	34.767	137.383	377
+Toyohashi	豊橋市	JP	Aichi	34.767	137.383	377
+Toyohashi	豐橋市	JP	Aichi	34.767	137.383	377
+Belfast	貝爾法斯特	GB	Northern Ireland	54.597	-5.925	348
+Toshima	豊島	JP	Tokyo	35.761	139.745	302
+Begusarai	貝古薩萊	IN	Bihar	25.419	86.134	252
+Fremont	費利蒙	US	California	37.548	-121.989	232
+Bnei Brak	貝內貝拉克	IL	Tel Aviv	32.081	34.834	230
+Beni Mellal	貝尼邁拉勒	MA	Beni Mellal-Khenifra	32.337	-6.350	210
+Fayetteville	費耶特維爾	US	North Carolina	35.053	-78.878	202
+Yuzhno-Sakhalinsk	豊原	RU	Sakhalin Oblast	46.954	142.736	199
+Yuzhno-Sakhalinsk	豐原	RU	Sakhalin Oblast	46.954	142.736	199
+Bhind	賓德	IN	Madhya Pradesh	26.567	78.787	198
+Janakpur	賈納克布爾	NP	Madhesh	26.729	85.926	195
+Toyokawa	豊川	JP	Aichi	34.817	137.400	185
+Toyokawa	豊川市	JP	Aichi	34.817	137.400	185
+Toyokawa	豐川市	JP	Aichi	34.817	137.400	185
+Berazategui	貝拉薩特吉	AR	Buenos Aires	-34.765	-58.213	181
+Chlef	谢利夫	DZ	Chlef	36.165	1.335	179
+Jaffna	賈夫納	LK	Northern Province	9.668	80.007	169
+Xai-Xai	賽賽	MZ	Gaza Province	-25.052	33.644	154
+Raigarh	賴格爾	IN	Chhattisgarh	21.898	83.397	150
+Guelph	貴湖	CA	Ontario	43.546	-80.256	144
+Bellevue	貝爾維尤	US	Washington	47.610	-122.201	140
+Bettiah	貝特蒂亞	IN	Bihar	26.802	84.503	132
+Foumban	豐班	CM	West	5.727	10.899	130
+Manas	賈拉拉巴德	KG	Jalal-Abad Region	40.945	72.993	123
+Fernando de la Mora	費爾南多德拉莫拉	PY	Central Department	-25.339	-57.522	120
+Fairfield	費爾菲爾德	US	California	38.249	-122.040	113
+Bender	賓傑里	MD	Bender Municipality	46.832	29.477	110
+Basingstoke	貝辛斯托克	GB	England	51.262	-1.087	108
+Serov	谢罗夫	RU	Sverdlovsk Oblast	59.597	60.586	98
+Bekobod	貝科博德	UZ	Tashkent Region	40.221	69.270	97
+Kaizuka	貝塚	JP	Osaka	34.450	135.350	93
+Kaizuka	貝塚市	JP	Osaka	34.450	135.350	93
+Houmt Souk	豪邁特蘇格	TN	Medenine Governorate	33.876	10.857	89
+Velbert	費爾貝特	DE	North Rhine-Westphalia	51.335	7.043	88
+Toyooka	豊岡	JP	Hyōgo	35.540	134.820	78
+Toyooka	豊岡市	JP	Hyōgo	35.540	134.820	78
+Toyooka	豐岡市	JP	Hyōgo	35.540	134.820	78
+Baytown	貝敦	US	Texas	29.735	-94.977	76
+Belek	貝萊克鎮	TR	Antalya	36.863	31.065	73
+Beichengqu	豊鎮	CN	Inner Mongolia	40.439	113.154	72
+Beichengqu	豊鎮市	CN	Inner Mongolia	40.439	113.154	72
+Venado Tuerto	貝納多圖埃托	AR	Santa Fe	-33.746	-61.967	72
+Gouda	豪达	NL	South Holland	52.017	4.708	72
+Sheopur	谢奥布尔	IN	Madhya Pradesh	25.665	76.696	72
+Toyoake	豊明	JP	Aichi	35.038	136.999	69
+Toyoake	豊明市	JP	Aichi	35.038	136.999	69
+Framingham	費明咸	US	Massachusetts	42.279	-71.416	68
+Bayside	貝賽	US	New York	40.768	-73.777	66
+Bayside	貝賽德	US	New York	40.768	-73.777	66
+Bayonne	貝永	US	New Jersey	40.669	-74.114	66
+Hounslow	豪恩斯洛	GB	England	51.468	-0.361	66
+Bergen op Zoom	貝亨奧普佐姆	NL	North Brabant	51.495	4.292	66
+Tomigusuku	豊見城	JP	Okinawa	26.186	127.682	65
+Bełchatów	貝烏哈圖夫	PL	Łódź Voivodeship	51.369	19.357	63
+Bury	貝利	GB	England	53.600	-2.300	61
+Bethesda	貝塞斯達	US	Maryland	38.981	-77.100	61
+Békéscsaba	貝凱什喬包	HU	Bekes County	46.683	21.100	60
+Fairfield	費爾菲爾德	US	Connecticut	41.141	-73.264	59
+Vinto	賓托	BO	Cochabamba	-17.391	-66.317	59
+Beitbridge	貝特橋	ZW	Matabeleland South Province	-22.217	30.000	59
+Bebington	貝賓頓	GB	England	53.350	-3.017	58
+Berwyn	貝溫	US	Illinois	41.851	-87.794	56
+Beledweyne	貝蘭德文	SO	Hiiraan	4.736	45.204	55
+Tiu Keng Leng	调景岭	HK	Kwun Tong District	22.299	114.251	52

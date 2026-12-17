@@ -1,0 +1,64 @@
+Ahmedabad	ᱚᱦᱢᱚᱫᱟᱵᱟᱫᱽ	IN	Gujarat	23.026	72.587	6358
+Nairobi	ᱱᱟᱭᱨᱳᱵᱤ	KE	Nairobi County	-1.283	36.817	4397
+Pune	ᱯᱩᱱᱮ ᱱᱟᱝᱜᱽᱨᱟᱦᱟ	IN	Maharashtra	18.520	73.855	3124
+Vadodara	ᱵᱚᱰᱳᱫᱚᱨᱟ	IN	Gujarat	22.299	73.208	1822
+Jamshedpur	ᱡᱟᱢᱥᱮᱫᱽᱯᱩᱨ	IN	Jharkhand	22.803	86.185	1339
+Ghāziābād	ᱜᱟᱡᱤᱭᱟᱵᱟᱫᱽ	IN	Uttar Pradesh	28.665	77.439	1199
+Amritsar	ᱟᱢᱨᱤᱛᱥᱚᱨ	IN	Punjab	31.622	74.875	1159
+Gurugram	ᱜᱩᱨᱩᱜᱟᱶ	IN	Haryana	28.460	77.026	887
+Jalandhar	ᱡᱚᱞᱚᱱᱫᱷᱚᱨ	IN	Punjab	31.326	75.579	869
+Gorakhpur	ᱜᱳᱨᱟᱠᱷᱯᱩᱨ	IN	Uttar Pradesh	26.766	83.369	674
+Guntur	ᱜᱩᱱᱴᱩᱨ	IN	Andhra Pradesh	16.300	80.457	670
+Borivli	ᱵᱚᱨᱤᱵᱷᱟᱞᱤ	IN	Maharashtra	19.235	72.860	610
+Jamnagar	ᱡᱟᱢᱱᱚᱜᱚᱨ	IN	Gujarat	22.473	70.067	601
+Ulhasnagar	ᱩᱞᱦᱟᱥᱱᱚᱜᱚᱨ	IN	Maharashtra	19.217	73.150	517
+Ujjain	ᱩᱡᱡᱮᱱ	IN	Madhya Pradesh	23.182	75.776	515
+Kurnool	ᱠᱩᱨᱱᱩᱞ	IN	Andhra Pradesh	15.829	78.036	460
+Muzaffarpur	ᱢᱩᱡᱚᱯᱷᱚᱨᱯᱩᱨ	IN	Bihar	26.123	85.391	354
+Chānda	ᱪᱚᱸᱫᱽᱨᱚᱯᱩᱨ	IN	Maharashtra	19.951	79.295	328
+Alwar	ᱟᱞᱣᱟᱨ	IN	Rajasthan	27.562	76.625	323
+Darbhanga	ᱫᱚᱨᱵᱷᱚᱝᱜᱟ	IN	Bihar	26.152	85.897	296
+Purnia	ᱯᱩᱨᱱᱤᱭᱟ	IN	Bihar	25.779	87.474	282
+Durg	ᱫᱩᱨᱜᱽ	IN	Chhattisgarh	21.191	81.276	269
+Bharatpur	ᱵᱷᱚᱨᱚᱛᱯᱩᱨ	IN	Rajasthan	27.217	77.490	253
+Begusarai	ᱵᱮᱜᱩᱥᱚᱨᱟᱭ	IN	Bihar	25.419	86.134	252
+Kanchipuram	ᱠᱟᱸᱪᱤᱯᱩᱨᱚᱢ	IN	Tamil Nadu	12.835	79.700	222
+Eluru	ᱮᱞᱩᱨᱩ	IN	Andhra Pradesh	16.713	81.104	218
+Anand	ᱟᱱᱚᱱᱫᱽ	IN	Gujarat	22.553	72.955	209
+Morena	ᱢᱩᱨᱮᱱᱟ	IN	Madhya Pradesh	26.499	77.995	200
+Bulandshahr	ᱵᱩᱞᱚᱸᱫᱽᱥᱚᱦᱚᱨ	IN	Uttar Pradesh	28.404	77.858	199
+Bhind	ᱵᱷᱤᱸᱰ	IN	Madhya Pradesh	26.567	78.787	198
+Raebareli	ᱨᱟᱭᱵᱚᱨᱮᱞᱤ	IN	Uttar Pradesh	26.231	81.233	186
+Guna	ᱜᱩᱱᱟ	IN	Madhya Pradesh	24.647	77.311	181
+Pathānkot	ᱯᱟᱴᱷᱟᱱᱠᱳᱴ	IN	Punjab	32.275	75.653	174
+Bahadurgarh	ᱵᱟᱦᱟᱫᱩᱨᱜᱟᱲ	IN	Haryana	28.693	76.936	171
+Udupi	ᱩᱰᱩᱯᱤ	IN	Karnataka	13.335	74.746	165
+Saharsa	ᱥᱚᱦᱚᱨᱥᱟ	IN	Bihar	25.875	86.596	157
+Vidisha	ᱵᱤᱫᱤᱥᱟ	IN	Madhya Pradesh	23.526	77.811	156
+Raigarh	ᱨᱟᱭ ᱜᱟᱲ	IN	Chhattisgarh	21.898	83.397	150
+Dili	ᱰᱤᱞᱤ	TL	Dili Municipality	-8.559	125.574	150
+Bhuj	ᱵᱷᱩᱡᱽ	IN	Gujarat	23.254	69.669	149
+Chhatarpur	ᱪᱷᱚᱛᱚᱨᱯᱩᱨ	IN	Madhya Pradesh	24.918	79.589	142
+Chas	ᱪᱟᱥ	IN	Jharkhand	23.636	86.167	142
+Srikakulam	ᱥᱨᱤᱠᱟᱠᱩᱞᱟᱢ	IN	Andhra Pradesh	18.299	83.898	138
+Bettiah	ᱵᱮᱛᱤᱭᱟᱦ	IN	Bihar	26.802	84.503	132
+Lalitpur	ᱞᱚᱞᱤᱛᱯᱩᱨ	IN	Uttar Pradesh	24.690	78.419	126
+Bhadrak	ᱵᱷᱚᱫᱽᱨᱚᱠ	IN	Odisha	21.054	86.516	121
+Sawai Madhopur	ᱥᱟᱣᱟᱭ ᱢᱟᱫᱷᱚᱯᱩᱨ	IN	Rajasthan	26.023	76.344	121
+Narmadapuram	ᱦᱚᱥᱟᱸᱜᱟᱵᱟᱫᱽ	IN	Madhya Pradesh	22.747	77.727	118
+Bagalkot	ᱵᱟᱜᱟᱞᱠᱚᱴ	IN	Karnataka	16.187	75.696	112
+Nandurbar	ᱱᱟᱱᱫᱩᱨᱵᱟᱨ	IN	Maharashtra	21.367	74.241	111
+Sehore	ᱥᱤᱦᱚᱨ	IN	Madhya Pradesh	23.200	77.083	109
+Kashipur	ᱠᱟᱥᱤᱯᱩᱨ	IN	Uttarakhand	29.214	78.957	103
+Malappuram	ᱢᱟᱞᱟᱯᱯᱩᱨᱚᱢ	IN	Kerala	11.042	76.082	101
+Kāsganj	ᱠᱟᱥᱜᱚᱸᱡᱽ	IN	Uttar Pradesh	27.809	78.646	99
+Mainpuri	ᱢᱮᱭᱱᱯᱩᱨᱤ	IN	Uttar Pradesh	27.229	79.029	95
+Dausa	ᱫᱳᱣᱥᱟ	IN	Rajasthan	26.890	76.336	86
+Hingoli	ᱦᱤᱝᱜᱚᱞᱤ	IN	Maharashtra	19.715	77.142	85
+Bargarh	ᱵᱚᱨᱚᱜᱚᱰ	IN	Odisha	21.333	83.619	81
+Medininagar	ᱢᱮᱫᱤᱱᱤᱱᱚᱜᱚᱨ	IN	Jharkhand	24.040	84.066	78
+Gurdaspur	ᱜᱩᱨᱫᱟᱥᱯᱩᱨ	IN	Punjab	32.039	75.403	78
+Yadgir	ᱭᱟᱫᱽᱜᱤᱨ	IN	Karnataka	16.770	77.138	74
+Kannur	ᱠᱟᱱᱱᱩᱨ	IN	Kerala	11.868	75.358	63
+North Lakhimpur	ᱠᱚᱧᱮ ᱞᱚᱠᱷᱤᱢᱯᱩᱨ	IN	Assam	27.235	94.104	60
+Kottayam	ᱠᱚᱴᱴᱟᱭᱟᱢ	IN	Kerala	9.587	76.521	55

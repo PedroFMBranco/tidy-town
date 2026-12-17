@@ -1,0 +1,284 @@
+Mumbai	bwmbay	IN	Maharashtra	19.073	72.883	12692
+Bogotá	bwghwta	CO	Bogota D.C.	4.610	-74.082	7674
+Bogotá	bwgwta	CO	Bogota D.C.	4.610	-74.082	7674
+Bogotá	bwgwth	CO	Bogota D.C.	4.610	-74.082	7674
+Bogotá	bwjwta	CO	Bogota D.C.	4.610	-74.082	7674
+Busan	bwsan	KR	Busan	35.102	129.030	3285
+Pune	bwnh	IN	Maharashtra	18.520	73.855	3124
+Bursa	bwrsa	TR	Bursa Province	40.196	29.060	3102
+Bursa	bwrsh	TR	Bursa Province	40.196	29.060	3102
+Bursa	bwrst	TR	Bursa Province	40.196	29.060	3102
+Buenos Aires	Bwenoze	AR	Buenos Aires F.D.	-34.613	-58.377	2891
+Buenos Aires	bwyns ayrs	AR	Buenos Aires F.D.	-34.613	-58.377	2891
+Buenos Aires	bwynws ayrs	AR	Buenos Aires F.D.	-34.613	-58.377	2891
+Buenos Aires	bwynws ayrys	AR	Buenos Aires F.D.	-34.613	-58.377	2891
+Port Harcourt	bwrt harkwrt	NG	Rivers State	4.777	7.013	2120
+Bucharest	bwkharst	RO	Bucharest	44.432	26.106	1877
+Bucharest	bwqrst	RO	Bucharest	44.432	26.106	1877
+Bhopal	bwbal	IN	Madhya Pradesh	23.255	77.403	1798
+Bhopal	bwpal	IN	Madhya Pradesh	23.255	77.403	1798
+Budapest	bwdabst	HU	Budapest	47.498	19.040	1741
+Budapest	bwdabyst	HU	Budapest	47.498	19.040	1741
+Budapest	bwdapst	HU	Budapest	47.498	19.040	1741
+Budapest	bwdpst	HU	Budapest	47.498	19.040	1741
+Puebla	bwybla	MX	Puebla	19.048	-98.207	1692
+Porto Alegre	bwrtw alyghry	BR	Rio Grande do Sul	-30.033	-51.230	1488
+Bozhou	bwjwa	CN	Anhui	33.877	115.770	1409
+Bozhou	bwzhw	CN	Anhui	33.877	115.770	1409
+Bozhou	bwzhww	CN	Anhui	33.877	115.770	1409
+Port-au-Prince	bwrt aw brans	HT	Ouest	18.543	-72.339	1235
+Bogor	bwgwr	ID	West Java	-6.594	106.789	1078
+Bogor	bwkwr	ID	West Java	-6.594	106.789	1078
+Gqeberha	bwrt alyzabyth	ZA	Eastern Cape	-33.961	25.615	1050
+Pointe-Noire	bwant nwar	CG	Pointe-Noire	-4.776	11.864	1032
+Bobo-Dioulasso	bwbw dywlasw	BF	Hauts-Bassins	11.181	-4.295	905
+Bobo-Dioulasso	bwbwdywlasw	BF	Hauts-Bassins	11.181	-4.295	905
+Bouaké	Bwake	CI	Vallée du Bandama District	7.694	-5.030	832
+Bouaké	bwakh	CI	Vallée du Bandama District	7.694	-5.030	832
+Bouaké	bwaky	CI	Vallée du Bandama District	7.694	-5.030	832
+Bouaké	bwakې	CI	Vallée du Bandama District	7.694	-5.030	832
+Bouaké	bwakے	CI	Vallée du Bandama District	7.694	-5.030	832
+Bukavu	bwkafw	CD	South Kivu	-2.491	28.843	817
+Bukavu	bwkaww	CD	South Kivu	-2.491	28.843	817
+Bujumbura	bwgwmbwrh	BI	Bujumbura Mairie	-3.382	29.361	769
+Bujumbura	bwjmbwra	BI	Bujumbura Mairie	-3.382	29.361	769
+Bujumbura	bwjwmbra	BI	Bujumbura Mairie	-3.382	29.361	769
+Bujumbura	bwjwmbwra	BI	Bujumbura Mairie	-3.382	29.361	769
+Pontianak	bwntyanak	ID	West Kalimantan	-0.032	109.325	686
+Bulawayo	bwlawayw	ZW	Bulawayo	-20.150	28.583	666
+Bulawayo	bwlawyw	ZW	Bulawayo	-20.150	28.583	666
+Boston	bwstn	US	Massachusetts	42.358	-71.060	654
+Boston	bwstwn	US	Massachusetts	42.358	-71.060	654
+Boston	bwsټn	US	Massachusetts	42.358	-71.060	654
+Portland	bwrtland  awryghwn	US	Oregon	45.523	-122.676	653
+Borivli	bwry waly	IN	Maharashtra	19.235	72.860	610
+Pokhara	bwkhara	NP	Gandaki Pradesh	28.267	83.969	600
+Borama	bwrama	SO	Awdal	9.936	43.183	598
+Borama	bwrmt	SO	Awdal	9.936	43.183	598
+Baltimore	bwltymwr	US	Maryland	39.290	-76.612	586
+Bucaramanga	bwkaramanga	CO	Santander Department	7.125	-73.119	581
+Bucaramanga	bwkaramnga	CO	Santander Department	7.125	-73.119	581
+Bucaramanga	bwkaramnګa	CO	Santander Department	7.125	-73.119	581
+Bucaramanga	bwkaramyanja	CO	Santander Department	7.125	-73.119	581
+Porto Velho	bwrtw falyw	BR	Rondônia	-8.762	-63.904	549
+Porto Velho	bwrtw fylyw	BR	Rondônia	-8.762	-63.904	549
+Poznań	bwznan	PL	Greater Poland	52.407	16.930	536
+Buda	bwda	HU	Budapest	47.500	19.033	510
+Port Sudan	bwr swdan	SD	Red Sea	19.617	37.216	490
+Port Sudan	bwrtswdan	SD	Red Sea	19.617	37.216	490
+Buôn Ma Thuột	bwwn ma thwt	VN	Dak Lak	12.667	108.038	434
+Buôn Ma Thuột	bwwn ma twt	VN	Dak Lak	12.667	108.038	434
+Buôn Ma Thuột	bwwn ma tھwٹ	VN	Dak Lak	12.667	108.038	434
+Bogura	bwgra	BD	Rajshahi Division	24.851	89.371	422
+Boa Vista	bwa fysta	BR	Roraima	2.820	-60.673	420
+Boa Vista	bwa wsٹa	BR	Roraima	2.820	-60.673	420
+Boa Vista	bwa wysta	BR	Roraima	2.820	-60.673	420
+Bunia	bwnya	CD	Ituri	1.559	30.252	399
+Bologna	bwlwnya	IT	Emilia-Romagna	44.494	11.339	395
+Bologna	bwlwnyh	IT	Emilia-Romagna	44.494	11.339	395
+Bochum	bwkhm	DE	North Rhine-Westphalia	51.482	7.216	386
+Bochum	bwkhwm	DE	North Rhine-Westphalia	51.482	7.216	386
+Bochum	bwkwm	DE	North Rhine-Westphalia	51.482	7.216	386
+Bawshar	bwshr	OM	Muscat	23.578	58.400	383
+Puerto La Cruz	bwyrtw la krwz	VE	Anzoátegui	10.214	-64.633	370
+Bonn	bwn	DE	North Rhine-Westphalia	50.734	7.095	331
+Pucallpa	bwkalba	PE	Ucayali	-8.379	-74.554	326
+Portoviejo	bwrtwfyykhw	EC	Manabí	-1.058	-80.451	322
+Popayán	bwbayan	CO	Cauca Department	2.438	-76.613	318
+Butuan	bwtwan	PH	Caraga	8.949	125.544	310
+Posadas	bwsadas  mysywnys	AR	Misiones	-27.392	-55.924	306
+Boma	bwma	CD	Bas-Congo	-5.851	13.054	297
+Boma	bwmh	CD	Bas-Congo	-5.851	13.054	297
+Port Moresby	bwrt mwrsby	PG	National Capital	-9.477	147.151	284
+Purnia	bwrnya	IN	Bihar	25.779	87.474	282
+Bukhara	bwkhara	UZ	Bukhara	39.770	64.431	280
+Bukhara	bwkrh	UZ	Bukhara	39.770	64.431	280
+Poltava	bwltafa	UA	Poltava	49.589	34.554	280
+Polokwane	bwlwkwan	ZA	Limpopo	-23.904	29.469	272
+Bordeaux	bwrdw	FR	New Aquitaine	44.841	-0.580	265
+Bordeaux	bwrڈw	FR	New Aquitaine	44.841	-0.580	265
+Porto-Novo	bwrtw nwfw	BJ	Ouémé	6.496	2.604	264
+Buffalo	bwfalw	US	New York	42.886	-78.878	258
+Buffalo	bwfalw  nywywrk	US	New York	42.886	-78.878	258
+Buffalo	bwfylw	US	New York	42.886	-78.878	258
+Porto	bwrtw	PT	Porto	41.148	-8.611	253
+Borūjerd	bwrwjyrd	IR	Lorestan Province	33.897	48.752	252
+Burnaby	bwrnby	CA	British Columbia	49.266	-122.953	249
+Puerto Montt	bwyrtw mwnt	CL	Los Lagos Region	-41.469	-72.942	246
+Buenaventura	bwynawntwra	CO	Valle del Cauca Department	3.880	-77.031	240
+Podgorica	bwdghwrytsa	ME	Podgorica	42.441	19.263	237
+Boise	bwysy	US	Idaho	43.614	-116.203	236
+Boise	bwyz	US	Idaho	43.614	-116.203	236
+Boise	bwyzy  aydahw	US	Idaho	43.614	-116.203	236
+Bo	bw	SL	Southern Province	7.965	-11.738	234
+Bo	bw  syralywn	SL	Southern Province	7.965	-11.738	234
+Puerto Vallarta	bwyrtw falarta	MX	Jalisco	20.617	-105.230	224
+Puerto Princesa	bwrtwbrnss	PH	Mimaropa	9.739	118.735	223
+Bukit Mertajam	bwkyt myrtajam	MY	Penang	5.363	100.467	212
+Bukit Mertajam	bwkyt myrtajm	MY	Penang	5.363	100.467	212
+Burgas	bwrgas	BG	Burgas	42.507	27.469	211
+Burgas	bwrghas	BG	Burgas	42.507	27.469	211
+Burgas	bwrgs	BG	Burgas	42.507	27.469	211
+Portsmouth	bwrtsmwth	GB	England	50.799	-1.091	208
+Bobruysk	bwbrwysq	BY	Mogilev	53.147	29.205	206
+Bulandshahr	bwlndshhr	IN	Uttar Pradesh	28.404	77.858	199
+Butwāl	bwtwal	NP	Lumbini Province	27.691	83.453	195
+Būkān	bwkan	IR	West Azerbaijan	36.521	46.209	194
+Potsdam	bwtsdam	DE	Brandenburg	52.399	13.066	185
+Bolu	bwlw	TR	Bolu	40.736	31.606	185
+Bolu	bwly	TR	Bolu	40.736	31.606	185
+Porto Seguro	bwrtw syjwrw	BR	Bahia	-16.450	-39.065	183
+Burgos	bwrgws	ES	Castille and León	42.341	-3.702	176
+Bushehr	bwshhr	IR	Bushehr	28.969	50.837	165
+Bushehr	bwshihr	IR	Bushehr	28.969	50.837	165
+Port-Gentil	bwrt jntyl	GA	Ogooué-Maritime	-0.719	8.782	164
+Bournemouth	bwrnmwth	GB	England	50.720	-1.879	164
+Port Louis	bwr lwys	MU	Port Louis	-20.162	57.499	155
+Bumba	bwmba	CD	Mongala	2.188	22.468	155
+Pomona	bwmwna	US	California	34.055	-117.752	153
+Porbandar	bwrbndr	IN	Gujarat	21.642	69.609	153
+Bhuj	bwj	IN	Gujarat	23.254	69.669	149
+Puerto Plata	bwyrtw blata	DO	Puerto Plata	19.793	-70.688	146
+Bukoba	bwkwba	TZ	Kagera	-1.332	31.812	145
+Bondoukou	bwndwkw	CI	Zanzan District	8.040	-2.800	142
+Bondoukou	bwndwqw	CI	Zanzan District	8.040	-2.800	142
+Bondoukou	bwnwdwkw	CI	Zanzan District	8.040	-2.800	142
+Bolton	bwltn	GB	England	53.583	-2.433	141
+Bolton	bwltwn	GB	England	53.583	-2.433	141
+Potosí	bwtwsy	BO	Potosí Department	-19.584	-65.753	141
+Buea	bwya	CM	South-West	4.153	9.242	141
+Buea	bwyya	CM	South-West	4.153	9.242	141
+Ponce	bwnthy	PR	Ponce	18.010	-66.624	137
+Würzburg	bwileucheubuleukeu	DE	Bavaria	49.794	9.951	134
+Puno	bwnw	PE	Puno	-15.840	-70.022	129
+Płock	bwtsk	PL	Mazovia	52.547	19.706	127
+Puerto Ayacucho	bwyrtw ayakwtshw	VE	Amazonas	5.660	-67.583	126
+Punta Arenas	bwnta aryns	CL	Region of Magallanes	-53.163	-70.909	117
+Beaumont	bwmant  tgzas	US	Texas	30.086	-94.102	115
+Beaumont	bwmwnt	US	Texas	30.086	-94.102	115
+Guadalajara de Buga	bwga	CO	Valle del Cauca Department	3.901	-76.298	114
+Bushwick	bwshwk  brwklyn	US	New York	40.694	-73.919	113
+Bushwick	bwswwyq	US	New York	40.694	-73.919	113
+Bou Saâda	bw sʿadt	DZ	M'Sila	35.209	4.174	112
+Bou Saâda	bwabt alshraʾ	DZ	M'Sila	35.209	4.174	112
+Bou Saâda	bwsʿadt	DZ	M'Sila	35.209	4.174	112
+Beau Bassin-Rose Hill	bw basn-rwz ہl	MU	Plaines Wilhems	-20.233	57.466	111
+Beau Bassin-Rose Hill	bw basyn - rwz hyl	MU	Plaines Wilhems	-20.233	57.466	111
+Beau Bassin-Rose Hill	bw basyn-rz hyl	MU	Plaines Wilhems	-20.233	57.466	111
+Pueblo	bwyblw	US	Colorado	38.254	-104.609	109
+Boulogne-Billancourt	bwlwn-blankwr	FR	Île-de-France	48.835	2.241	109
+Boulogne-Billancourt	bwlwn-byankwr	FR	Île-de-France	48.835	2.241	109
+Boulogne-Billancourt	bwlwny byankwr	FR	Île-de-France	48.835	2.241	109
+Pompano Beach	bwmbanw syty	US	Florida	26.238	-80.125	108
+Bolzano	bwlznw	IT	Trentino-Alto Adige	46.491	11.340	107
+Boulder	bwldr	US	Colorado	40.015	-105.271	107
+Boulder	bwldr  klradw	US	Colorado	40.015	-105.271	107
+Buzău	bwzaw	RO	Buzău County	45.150	26.833	103
+Buzău	bwzayw	RO	Buzău County	45.150	26.833	103
+Pushkino	bwshkynw	RU	Moscow Oblast	55.995	37.829	103
+Burao	bwrayw	SO	Togdheer	9.522	45.534	99
+Burzaco	bwrsakw	AR	Buenos Aires	-34.826	-58.395	99
+Aïn Oussera	bwl kazyl	DZ	Djelfa	35.451	2.906	98
+Portsmouth	bwrtsmwth	US	Virginia	36.835	-76.298	96
+Burdur	bwrdwr	TR	Burdur	37.720	30.291	95
+Boca Raton	bwka ratwn	US	Florida	26.359	-80.083	93
+Boca Raton	bwka ratwn  flwryda	US	Florida	26.359	-80.083	93
+Botoşani	bwtwshany	RO	Botoșani County	47.750	26.667	90
+Buzuluk	bwzwlwk	RU	Orenburg Oblast	52.778	52.259	88
+Poitiers	bwatyyh	FR	New Aquitaine	46.583	0.343	86
+Puerto Maldonado	bwyrtw maldwnadw	PE	Madre de Dios	-12.589	-69.199	85
+Buena Park	bwyna bark	US	California	33.868	-117.998	83
+Buena Park	bwyna park	US	California	33.868	-117.998	83
+Pori	bwry	FI	Satakunta	61.481	21.785	83
+Botafogo	bwtafwghw	BR	Rio de Janeiro	-22.951	-43.182	83
+Botafogo	bwtpwgw	BR	Rio de Janeiro	-22.951	-43.182	83
+Pozuelo de Alarcón	bwzwylw dy alarkwn	ES	Madrid	40.433	-3.813	82
+Būr Fu’ād	bwr fwad	EG	Port Said	31.244	32.320	82
+Buta	bwta	CD	Bas-Uele	2.786	24.730	81
+Purmerend	bwrmyrand	NL	North Holland	52.505	4.960	80
+Bwizibwera		UG	Western Region	-0.592	30.629	79
+Būmahen	bwm hind	IR	Tehran	35.730	51.869	79
+Būmahen	bwmhn	IR	Tehran	35.730	51.869	79
+Būmahen	bwmi hin	IR	Tehran	35.730	51.869	79
+Buchanan	bwkanan	LR	Grand Bassa County	5.877	-10.050	76
+Buchanan	bwkhanan	LR	Grand Bassa County	5.877	-10.050	76
+Bolingbrook	bwlygh brwk	US	Illinois	41.699	-88.068	74
+Bosaso	bwsasw	SO	Bari	11.284	49.182	74
+Bosaso	bwsysw	SO	Bari	11.284	49.182	74
+Boynton Beach	bwyntwn	US	Florida	26.525	-80.066	74
+Boynton Beach	bwyntwn bych  flwryda	US	Florida	26.525	-80.066	74
+Bocholt	bwshwlt  alman	DE	North Rhine-Westphalia	51.839	6.615	74
+Bundaberg	bwndabrg	AU	Queensland	-24.866	152.348	74
+Bundaberg	bwndabyrj	AU	Queensland	-24.866	152.348	74
+Bonao	bwnaw	DO	Monseñor Nouel	18.942	-70.411	73
+Borås	bwras	SE	Västra Götaland	57.721	12.940	72
+Borås	bwrws	SE	Västra Götaland	57.721	12.940	72
+Bouar	bwar	CF	Nana-Mambéré	5.934	15.596	72
+Pawtucket	bwtkyt	US	Rhode Island	41.879	-71.383	72
+Borongan	bwrwngan	PH	Eastern Visayas	11.608	125.432	71
+Ponferrada	bwnfyrada	ES	Castille and León	42.547	-6.596	69
+Borisoglebsk	bwryswghlybsk	RU	Voronezh Oblast	51.369	42.098	69
+Borisoglebsk	bwryswglbsk	RU	Voronezh Oblast	51.369	42.098	69
+Borisoglebsk	bwryswglybsk	RU	Voronezh Oblast	51.369	42.098	69
+Bouïra	bwyrh	DZ	Bouira	36.375	3.902	69
+Bouïra	bwyrہ	DZ	Bouira	36.375	3.902	69
+Bossier City	bwsyr syty	US	Louisiana	32.516	-93.732	68
+Bossier City	bwwzhr  lwyyzyana	US	Louisiana	32.516	-93.732	68
+Bourges	bwrjyz	FR	Centre-Val de Loire	47.083	2.400	68
+Bourges	bwrz	FR	Centre-Val de Loire	47.083	2.400	68
+Bourges	bwrzh	FR	Centre-Val de Loire	47.083	2.400	68
+Portland	bwrtland	US	Maine	43.657	-70.259	67
+Puerto Madryn	bwyrtw madryn	AR	Chubut	-42.768	-65.038	65
+Punta Alta	bwnta alta	AR	Buenos Aires	-38.880	-62.075	64
+Bongor	bwngwr	TD	Mayo-Kebbi Est	10.281	15.374	64
+Bongor	bwnګwr	TD	Mayo-Kebbi Est	10.281	15.374	64
+Bowling Green	bwlyngh ghryn	US	Kentucky	36.990	-86.444	64
+Bowling Green	bwwlyng gryn  kntaky	US	Kentucky	36.990	-86.444	64
+Buckley	Bwcle	GB	Wales	53.167	-3.083	64
+Porirua	bwryrywa	NZ	Wellington Region	-41.133	174.850	62
+Burnsville	bwrnsfyl	US	Minnesota	44.768	-93.278	61
+Bor	bwr	RU	Nizhny Novgorod Oblast	56.359	44.073	61
+Bor	bwr  astan nyzhny nwwgwrwd	RU	Nizhny Novgorod Oblast	56.359	44.073	61
+Pontiac	bwntyak	US	Michigan	42.639	-83.291	60
+Bowie	bwwy  mrylnd	US	Maryland	38.943	-76.730	58
+Port Coquitlam	bwrt kwkwytlam	CA	British Columbia	49.266	-122.769	58
+Bootle	bwtl  anglstan	GB	England	53.467	-3.017	58
+Bobbili	bwbly	IN	Andhra Pradesh	18.574	83.359	57
+Borovichi	bwrwfytshy	RU	Novgorod Oblast	58.394	33.919	57
+Borovichi	bwrwwychy	RU	Novgorod Oblast	58.394	33.919	57
+Boudouaou	bwdwaw	DZ	Boumerdes	36.727	3.410	56
+Porterville	bwrtyrfyl	US	California	36.065	-119.017	56
+Bozüyük	bwzwywk	TR	Bilecik	39.908	30.037	55
+Bossangoa	bwsangwa	CF	Ouham	6.493	17.455	55
+Bossangoa	bwsanqwa	CF	Ouham	6.493	17.455	55
+Bossangoa	bwsanګwa	CF	Ouham	6.493	17.455	55
+Port Arthur	bwrt arthr	US	Texas	29.885	-93.942	55
+Boghni	bwghny	DZ	Tizi Ouzou	36.542	3.953	55
+Pocatello	bwkatylw	US	Idaho	42.871	-112.446	54
+Portici	bwrtysh	IT	Campania	40.816	14.337	54
+Pulheim	bwlhaym	DE	North Rhine-Westphalia	51.000	6.806	54
+Buguruslan	bwghwrwslan	RU	Orenburg Oblast	53.655	52.442	54
+Buguruslan	bwgwrwslan	RU	Orenburg Oblast	53.655	52.442	54
+Beauvais	bwwh	FR	Hauts-de-France	49.433	2.083	53
+Boadilla del Monte	bwadyla dyl mwnty	ES	Madrid	40.405	-3.878	53
+Pursat	bwrsat	KH	Pursat	12.539	103.919	52
+Burlington	bwrlynjtwn	US	North Carolina	36.096	-79.438	52
+Pula	bwla	HR	Istria	44.868	13.848	52
+Port Macquarie	bwrt makwary	AU	New South Wales	-31.431	152.909	52
+Porvoo	bwrfw	FI	Uusimaa	60.392	25.665	52
+Puertollano	bwrtwlanw	ES	Castille-La Mancha	38.687	-4.107	52
+Būlāq Abū al ‘Ilā	bwlaq	EG	Cairo	30.060	31.231	52
+Bonita Springs	bwnyta aspryngz  flwryda	US	Florida	26.340	-81.779	52
+Bonita Springs	bwnyta sbrnghz	US	Florida	26.340	-81.779	52
+Bol	bwl	TD	Lac	13.467	14.714	51
+Buckeye	bwkyy  aryzwna	US	Arizona	33.370	-112.584	51
+Boende	bwyndy	CD	Tshuapa	-0.282	20.881	51
+Boende	bwynڈے	CD	Tshuapa	-0.282	20.881	51
+Burien	bwryn	US	Washington	47.470	-122.347	50
+Burien	bwryn  washynqtwn	US	Washington	47.470	-122.347	50
+Bweyogerere		UG	Central Region	0.358	32.663	11
+Bwambarangwe		BI	Kirundo	-2.583	30.333	6
+Bwiam		GM	Western	13.235	-16.086	4
+Bwangé		CI	Denguélé District	9.281	-7.045	1
+Bweeng		IE	Munster	52.045	-8.726	1
+Bwari		NG	FCT	9.280	7.380	0

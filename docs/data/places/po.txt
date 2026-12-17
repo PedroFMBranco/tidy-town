@@ -1,0 +1,3384 @@
+Mexico City	Pole tou Mexikou	MX	Mexico City	19.428	-99.128	12294
+Foshan	pocan	CN	Guangdong	23.027	113.131	9043
+Foshan	posan si	CN	Guangdong	23.027	113.131	9043
+Bogotá	pokotta	CO	Bogota D.C.	4.610	-74.082	7674
+Pudong	Pootung	CN	Shanghai	31.240	121.501	5682
+Durban	Port Natal	ZA	KwaZulu-Natal	-29.858	31.029	3338
+Pune	Poona	IN	Maharashtra	18.520	73.855	3124
+Pune	Poune	IN	Maharashtra	18.520	73.855	3124
+Baoding	Po-teng-chhi	CN	Hebei	38.873	115.462	2740
+Fortaleza	poleutalleja	BR	Ceará	-3.717	-38.543	2400
+Perth	po si	AU	Western Australia	-31.952	115.861	2384
+Port Harcourt		NG	Rivers State	4.777	7.013	2120
+Port Harcourt	Port Harkortas	NG	Rivers State	4.777	7.013	2120
+Port Harcourt	Port Harkurt	NG	Rivers State	4.777	7.013	2120
+Port Harcourt	Port Kharkurt	NG	Rivers State	4.777	7.013	2120
+Port Harcourt	Port Xarcourt	NG	Rivers State	4.777	7.013	2120
+Port Harcourt	Port-Kharkort	NG	Rivers State	4.777	7.013	2120
+Port Harcourt	porata harakorata	NG	Rivers State	4.777	7.013	2120
+Port Harcourt	porta harakorta	NG	Rivers State	4.777	7.013	2120
+Port Harcourt	poteuhakeoteu	NG	Rivers State	4.777	7.013	2120
+Port Harcourt	potohakoto	NG	Rivers State	4.777	7.013	2120
+Bhopal	popal	IN	Madhya Pradesh	23.255	77.403	1798
+Puebla	Pouempla	MX	Puebla	19.048	-98.207	1692
+Porto Alegre		BR	Rio Grande do Sul	-30.033	-51.230	1488
+Porto Alegre	Porto Alegri	BR	Rio Grande do Sul	-30.033	-51.230	1488
+Porto Alegre	Porto Alenkre	BR	Rio Grande do Sul	-30.033	-51.230	1488
+Porto Alegre	Porto de Sao Francisco dos Casaes	BR	Rio Grande do Sul	-30.033	-51.230	1488
+Porto Alegre	Porto-Alegro	BR	Rio Grande do Sul	-30.033	-51.230	1488
+Porto Alegre	Portu-Alegre	BR	Rio Grande do Sul	-30.033	-51.230	1488
+Porto Alegre	Portu-Alegri	BR	Rio Grande do Sul	-30.033	-51.230	1488
+Porto Alegre	Portu-Alegry	BR	Rio Grande do Sul	-30.033	-51.230	1488
+Porto Alegre	Portualegri	BR	Rio Grande do Sul	-30.033	-51.230	1488
+Porto Alegre	Portus Alacer	BR	Rio Grande do Sul	-30.033	-51.230	1488
+Porto Alegre	poleutuallegeuli	BR	Rio Grande do Sul	-30.033	-51.230	1488
+Porto Alegre	porato alegare	BR	Rio Grande do Sul	-30.033	-51.230	1488
+Bozhou	Po	CN	Anhui	33.877	115.770	1409
+Bozhou	Po-cou	CN	Anhui	33.877	115.770	1409
+Bozhou	Po-hsien	CN	Anhui	33.877	115.770	1409
+Bozhou	Pochow	CN	Anhui	33.877	115.770	1409
+Bozhou	Pok-chiu-chhi	CN	Anhui	33.877	115.770	1409
+Port-au-Prince		HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	Port o Prens	HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	Port o Prensas	HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	Port-o-Prehns	HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	Port-o-Prins	HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	Porto Principe	HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	Portoprensa	HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	Portoprinco	HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	Portus Principis	HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	Potoprens	HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	poleutopeulaengseu	HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	porata-o-prainsa	HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	port-o-pirins	HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	porta-a-prinsa	HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	porta-au-prinsa	HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	porta-o-prinsa	HT	Ouest	18.543	-72.339	1235
+Port-au-Prince	porutopuransu	HT	Ouest	18.543	-72.339	1235
+Gqeberha	Port Elisabeth	ZA	Eastern Cape	-33.961	25.615	1050
+Gqeberha	Port Elizabet	ZA	Eastern Cape	-33.961	25.615	1050
+Gqeberha	Port Elizabetas	ZA	Eastern Cape	-33.961	25.615	1050
+Gqeberha	Port Elizabeth	ZA	Eastern Cape	-33.961	25.615	1050
+Gqeberha	Port Elizampeth	ZA	Eastern Cape	-33.961	25.615	1050
+Gqeberha	Port-Ehlizabet	ZA	Eastern Cape	-33.961	25.615	1050
+Gqeberha	Portelizabeta	ZA	Eastern Cape	-33.961	25.615	1050
+Gqeberha	Porto Elizabeth	ZA	Eastern Cape	-33.961	25.615	1050
+Gqeberha	Portus Elisabethae	ZA	Eastern Cape	-33.961	25.615	1050
+Gqeberha	porta elijhabetha	ZA	Eastern Cape	-33.961	25.615	1050
+Gqeberha	porta elizabetha	ZA	Eastern Cape	-33.961	25.615	1050
+Gqeberha	poteuellijabeseu	ZA	Eastern Cape	-33.961	25.615	1050
+Pointe-Noire		CG	Pointe-Noire	-4.776	11.864	1032
+Pointe-Noire	po'inta-noyara	CG	Pointe-Noire	-4.776	11.864	1032
+Pointe-Noire	ponta-nu'ara	CG	Pointe-Noire	-4.776	11.864	1032
+Pointe-Noire	powantonowaru	CG	Pointe-Noire	-4.776	11.864	1032
+Pointe-Noire	poyenta-noyara	CG	Pointe-Noire	-4.776	11.864	1032
+Ashgabat	Poltoratsk	TM	Ashgabat	37.950	58.383	1030
+Fort Worth	portʼ-uerti	US	Texas	32.725	-97.321	1008
+Fort Worth	poteuwoseu	US	Texas	32.725	-97.321	1008
+Guatemala City	Pole tes Gouatemalas	GT	Guatemala	14.641	-90.513	995
+Baoshan	Po-san-chhi	CN	Yunnan	25.116	99.164	936
+Teresina	Poti	BR	Piauí	-5.089	-42.802	871
+Shangyu	Pokwan	CN	Zhejiang	30.016	120.871	840
+Port Said		EG	Port Said	31.265	32.302	781
+Port Said	PORTSAINT	EG	Port Said	31.265	32.302	781
+Port Said	Port Saidas	EG	Port Said	31.265	32.302	781
+Port Said	Porto Said	EG	Port Said	31.265	32.302	781
+San Luis Potosí	Potosí	MX	San Luis Potosí	22.152	-100.971	723
+Zanzibar	Poli tis Zanzivaris	TZ	Zanzibar Urban/West	-6.164	39.198	710
+Baise	Po-se	CN	Guangxi	23.890	106.627	686
+Baise	Poseh	CN	Guangxi	23.890	106.627	686
+Baise	Poseh-hsien	CN	Guangxi	23.890	106.627	686
+Pontianak		ID	West Kalimantan	-0.032	109.325	686
+Pontianak	Pontianakas	ID	West Kalimantan	-0.032	109.325	686
+Pontianak	Pontijanak	ID	West Kalimantan	-0.032	109.325	686
+Pontianak	pontianag	ID	West Kalimantan	-0.032	109.325	686
+Pontianak	pontianakku	ID	West Kalimantan	-0.032	109.325	686
+Puducherry	Pondicero	IN	Puducherry	11.934	79.830	657
+Puducherry	Pondicheri	IN	Puducherry	11.934	79.830	657
+Puducherry	Pondicherri	IN	Puducherry	11.934	79.830	657
+Puducherry	Pondicherry	IN	Puducherry	11.934	79.830	657
+Puducherry	Pondichery	IN	Puducherry	11.934	79.830	657
+Puducherry	Pondiseri	IN	Puducherry	11.934	79.830	657
+Puducherry	Pondisheri	IN	Puducherry	11.934	79.830	657
+Puducherry	Ponducherry	IN	Puducherry	11.934	79.830	657
+Puducherry	Pondy	IN	Puducherry	11.934	79.830	657
+Puducherry	Poudhucherry	IN	Puducherry	11.934	79.830	657
+Puducherry	pondiceri	IN	Puducherry	11.934	79.830	657
+Boston	Po-su-tun	US	Massachusetts	42.358	-71.060	654
+Boston	Pokekona	US	Massachusetts	42.358	-71.060	654
+Portland		US	Oregon	45.523	-122.676	653
+Portland	Portland i Oregon	US	Oregon	45.523	-122.676	653
+Portland	Portlandas	US	Oregon	45.523	-122.676	653
+Portland	Portlandia	US	Oregon	45.523	-122.676	653
+Portland	Portlando	US	Oregon	45.523	-122.676	653
+Portland	Portlant	US	Oregon	45.523	-122.676	653
+Portland	Portlend	US	Oregon	45.523	-122.676	653
+Portland	Portlenda	US	Oregon	45.523	-122.676	653
+Portland	port land	US	Oregon	45.523	-122.676	653
+Portland	portalainda	US	Oregon	45.523	-122.676	653
+Portland	portalanda	US	Oregon	45.523	-122.676	653
+Portland	portlendi	US	Oregon	45.523	-122.676	653
+Portland	poteullaendeu	US	Oregon	45.523	-122.676	653
+Portland	potorando	US	Oregon	45.523	-122.676	653
+Borivli	porivali	IN	Maharashtra	19.235	72.860	610
+Pokhara		NP	Gandaki Pradesh	28.267	83.969	600
+Pokhara	Pokara	NP	Gandaki Pradesh	28.267	83.969	600
+Pokhara	Pokhra	NP	Gandaki Pradesh	28.267	83.969	600
+Pokhara	Pokkhara	NP	Gandaki Pradesh	28.267	83.969	600
+Pokhara	pokala	NP	Gandaki Pradesh	28.267	83.969	600
+Pokhara	pokh ra	NP	Gandaki Pradesh	28.267	83.969	600
+Pokhara	pokhara gavisa	NP	Gandaki Pradesh	28.267	83.969	600
+Pokhara	pokhara upamahanagarapalika	NP	Gandaki Pradesh	28.267	83.969	600
+Pokhara	pokkara	NP	Gandaki Pradesh	28.267	83.969	600
+Porto Velho		BR	Rondônia	-8.762	-63.904	549
+Porto Velho	Porto Vel'o	BR	Rondônia	-8.762	-63.904	549
+Porto Velho	Porto Veljas	BR	Rondônia	-8.762	-63.904	549
+Porto Velho	Porto Velo	BR	Rondônia	-8.762	-63.904	549
+Porto Velho	Porto Velyo	BR	Rondônia	-8.762	-63.904	549
+Porto Velho	Portu-Vel'ju	BR	Rondônia	-8.762	-63.904	549
+Porto Velho	Portu-Velju	BR	Rondônia	-8.762	-63.904	549
+Porto Velho	poleutubellyu	BR	Rondônia	-8.762	-63.904	549
+Porto Velho	por tu wel yu	BR	Rondônia	-8.762	-63.904	549
+Porto Velho	porato velo	BR	Rondônia	-8.762	-63.904	549
+Porto Velho	porto bhel'ho	BR	Rondônia	-8.762	-63.904	549
+Porto Velho	porto vel'ho	BR	Rondônia	-8.762	-63.904	549
+Poznań		PL	Greater Poland	52.407	16.930	536
+Poznań	Po-tsu-nam	PL	Greater Poland	52.407	16.930	536
+Poznań	Posen	PL	Greater Poland	52.407	16.930	536
+Poznań	Posnania	PL	Greater Poland	52.407	16.930	536
+Poznań	Possen	PL	Greater Poland	52.407	16.930	536
+Poznań	Poznan' osh	PL	Greater Poland	52.407	16.930	536
+Poznań	Poznana	PL	Greater Poland	52.407	16.930	536
+Poznań	Poznane	PL	Greater Poland	52.407	16.930	536
+Poznań	Poznanj	PL	Greater Poland	52.407	16.930	536
+Poznań	Poznano	PL	Greater Poland	52.407	16.930	536
+Poznań	Poznany	PL	Greater Poland	52.407	16.930	536
+Poznań	Poznon	PL	Greater Poland	52.407	16.930	536
+Poznań	pocunan	PL	Greater Poland	52.407	16.930	536
+Poznań	pojeunan	PL	Greater Poland	52.407	16.930	536
+Poznań	pojhnana	PL	Greater Poland	52.407	16.930	536
+Poznań	pozanana	PL	Greater Poland	52.407	16.930	536
+Poznań	pozunan	PL	Greater Poland	52.407	16.930	536
+Liverpool	Poll a' Ghruthain	GB	England	53.411	-2.978	497
+Pohang		KR	Gyeongsangbuk-do	36.029	129.365	492
+Port Sudan		SD	Red Sea	19.617	37.216	490
+Port Sudan	Port Sodan	SD	Red Sea	19.617	37.216	490
+Port Sudan	Port Sudanas	SD	Red Sea	19.617	37.216	490
+Port Sudan	Port Szudan	SD	Red Sea	19.617	37.216	490
+Port Sudan	Port-Soudan	SD	Red Sea	19.617	37.216	490
+Port Sudan	Porto Sudan	SD	Red Sea	19.617	37.216	490
+Port Sudan	Porto Sudao	SD	Red Sea	19.617	37.216	490
+Port Sudan	porata sudana	SD	Red Sea	19.617	37.216	490
+Port Sudan	porta sudana	SD	Red Sea	19.617	37.216	490
+Port Sudan	poteusudan	SD	Red Sea	19.617	37.216	490
+Port Sudan	potosudan	SD	Red Sea	19.617	37.216	490
+Kenitra	Port Laoti	MA	Rabat-Salé-Kénitra	34.261	-6.580	471
+Kenitra	Port-Lyautey	MA	Rabat-Salé-Kénitra	34.261	-6.580	471
+Bratislava	Posonium	SK	Bratislava Region	48.148	17.107	424
+Bratislava	Pozsony	SK	Bratislava Region	48.148	17.107	424
+San Juan	Portorico	PR	San Juan	18.466	-66.106	418
+Jayapura	Port Numbay	ID	Papua	-2.534	140.718	411
+Jayapura	Port-Numbaj	ID	Papua	-2.534	140.718	411
+Panama City	Pole tou Panama	PA	Panamá	8.994	-79.520	408
+Sunshine Coast	Poberezh'e Solnechnogo berega	AU	Queensland	-26.657	153.080	399
+Kisumu	Port Florence	KE	Kisumu County	-0.102	34.762	398
+Iaşi	Podgoria	RO	Iași County	47.167	27.600	379
+Bharatpur	po luo duo bu er	NP	Bagmati Province	27.680	84.436	369
+Bandar Abbas	Port Comorao	IR	Hormozgan	27.186	56.281	352
+Plovdiv	Poulpoudeva	BG	Plovdiv	42.154	24.750	329
+Nantes	Portus Namnetus	FR	Pays de la Loire	47.217	-1.553	325
+Portoviejo		EC	Manabí	-1.058	-80.451	322
+Portoviejo	Portov'ekho	EC	Manabí	-1.058	-80.451	322
+Portoviejo	Portovjechas	EC	Manabí	-1.058	-80.451	322
+Portoviejo	poleutobieho	EC	Manabí	-1.058	-80.451	322
+Portoviejo	poratovi'ejo	EC	Manabí	-1.058	-80.451	322
+Portoviejo	portobhiyejo	EC	Manabí	-1.058	-80.451	322
+Portoviejo	portovi'ejo	EC	Manabí	-1.058	-80.451	322
+Portoviejo	porutobieho	EC	Manabí	-1.058	-80.451	322
+Popayán		CO	Cauca Department	2.438	-76.613	318
+Popayán	Popajan	CO	Cauca Department	2.438	-76.613	318
+Popayán	Popajanas	CO	Cauca Department	2.438	-76.613	318
+Popayán	popayana	CO	Cauca Department	2.438	-76.613	318
+Cincinnati	Porkopolis	US	Ohio	39.127	-84.514	311
+Coatzacoalcos	Port of Mexico	MX	Veracruz	18.149	-94.445	311
+Port-de-Paix		HT	Nord-Ouest	19.940	-72.830	306
+Port-de-Paix	Podepe	HT	Nord-Ouest	19.940	-72.830	306
+Port-de-Paix	Podpe	HT	Nord-Ouest	19.940	-72.830	306
+Port-de-Paix	Por-de-Pe	HT	Nord-Ouest	19.940	-72.830	306
+Port-de-Paix	Port Paix	HT	Nord-Ouest	19.940	-72.830	306
+Port-de-Paix	Porto-da-Paz	HT	Nord-Ouest	19.940	-72.830	306
+Port-de-Paix	poleudeupe	HT	Nord-Ouest	19.940	-72.830	306
+Port-de-Paix	poleudeupei	HT	Nord-Ouest	19.940	-72.830	306
+Port-de-Paix	porudope	HT	Nord-Ouest	19.940	-72.830	306
+Posadas		AR	Misiones	-27.392	-55.924	306
+Posadas	Posadasa	AR	Misiones	-27.392	-55.924	306
+Posadas	Posadasas	AR	Misiones	-27.392	-55.924	306
+Posadas	posadaseu	AR	Misiones	-27.392	-55.924	306
+Posadas	posadasu	AR	Misiones	-27.392	-55.924	306
+Foz do Iguaçu	poseudu-iguasu	BR	Paraná	-25.548	-54.588	297
+Boma	poma	CD	Bas-Congo	-5.851	13.054	297
+Ponta Grossa		BR	Paraná	-25.095	-50.162	292
+Ponta Grossa	Ponta Grosa	BR	Paraná	-25.095	-50.162	292
+Ponta Grossa	pon ta krx s sa	BR	Paraná	-25.095	-50.162	292
+Ponta Grossa	ponta grosasa	BR	Paraná	-25.095	-50.162	292
+Adıyaman	Pordonnium	TR	Adıyaman Province	37.764	38.276	291
+Anchorage	Port Woodrow	US	Alaska	61.218	-149.900	290
+Port Moresby		PG	National Capital	-9.477	147.151	284
+Port Moresby	Po Moresbi	PG	National Capital	-9.477	147.151	284
+Port Moresby	Port Moresmpi	PG	National Capital	-9.477	147.151	284
+Port Moresby	Port Morsbi	PG	National Capital	-9.477	147.151	284
+Port Moresby	Port Morsbis	PG	National Capital	-9.477	147.151	284
+Port Moresby	Port-Moresbo	PG	National Capital	-9.477	147.151	284
+Port Moresby	Portmorsbi	PG	National Capital	-9.477	147.151	284
+Port Moresby	Portus Moresbiensis	PG	National Capital	-9.477	147.151	284
+Port Moresby	Pot Mosbi	PG	National Capital	-9.477	147.151	284
+Port Moresby	porata moraisabi	PG	National Capital	-9.477	147.151	284
+Port Moresby	porta moresbi	PG	National Capital	-9.477	147.151	284
+Port Moresby	poteumoleujeubi	PG	National Capital	-9.477	147.151	284
+Port Moresby	potomoresubi	PG	National Capital	-9.477	147.151	284
+Purnia	Pournia	IN	Bihar	25.779	87.474	282
+Poltava		UA	Poltava	49.589	34.554	280
+Poltava	Pol'tova	UA	Poltava	49.589	34.554	280
+Poltava	Poltavae	UA	Poltava	49.589	34.554	280
+Poltava	Poltave	UA	Poltava	49.589	34.554	280
+Poltava	Poltavo	UA	Poltava	49.589	34.554	280
+Poltava	Poltawa	UA	Poltava	49.589	34.554	280
+Poltava	poltaba	UA	Poltava	49.589	34.554	280
+Poltava	poltarbar	UA	Poltava	49.589	34.554	280
+Poltava	porutavua	UA	Poltava	49.589	34.554	280
+Polokwane		ZA	Limpopo	-23.904	29.469	272
+Polokwane	Polokouane	ZA	Limpopo	-23.904	29.469	272
+Polokwane	Polokvane	ZA	Limpopo	-23.904	29.469	272
+Polokwane	polakvani	ZA	Limpopo	-23.904	29.469	272
+Polokwane	pollokwane	ZA	Limpopo	-23.904	29.469	272
+Polokwane	polokavane	ZA	Limpopo	-23.904	29.469	272
+Polokwane	polokoyane	ZA	Limpopo	-23.904	29.469	272
+Polokwane	porokuwane	ZA	Limpopo	-23.904	29.469	272
+Toledo	Port Lawrence	US	Ohio	41.664	-83.555	266
+Bordeaux	porto	FR	New Aquitaine	44.841	-0.580	265
+Porto-Novo		BJ	Ouémé	6.496	2.604	264
+Porto-Novo	Porta-Nova	BJ	Ouémé	6.496	2.604	264
+Porto-Novo	Porto Neuvo	BJ	Ouémé	6.496	2.604	264
+Porto-Novo	Porto Nobo	BJ	Ouémé	6.496	2.604	264
+Porto-Novo	Porto Novas	BJ	Ouémé	6.496	2.604	264
+Porto-Novo	Portonovo	BJ	Ouémé	6.496	2.604	264
+Porto-Novo	Portus Novus	BJ	Ouémé	6.496	2.604	264
+Porto-Novo	Poto-Novo	BJ	Ouémé	6.496	2.604	264
+Porto-Novo	poleutonobo	BJ	Ouémé	6.496	2.604	264
+Porto-Novo	porato-novo	BJ	Ouémé	6.496	2.604	264
+Porto-Novo	porto-novho	BJ	Ouémé	6.496	2.604	264
+Porto-Novo	porutonobo	BJ	Ouémé	6.496	2.604	264
+Jersey City	Powles Hook	US	New Jersey	40.728	-74.078	264
+Fort Wayne	Post Miami	US	Indiana	41.131	-85.129	260
+Fort Wayne	poteuwein	US	Indiana	41.131	-85.129	260
+Novo Hamburgo	Potiguara	BR	Rio Grande do Sul	-29.678	-51.131	254
+Bharatpur	po luo duo bu er	IN	Rajasthan	27.217	77.490	253
+Porto		PT	Porto	41.148	-8.611	253
+Porto	Portu	PT	Porto	41.148	-8.611	253
+Porto	Portus Cale	PT	Porto	41.148	-8.611	253
+Porto	porato	PT	Porto	41.148	-8.611	253
+Porto	poruto	PT	Porto	41.148	-8.611	253
+Al ‘Āshir min Ramaḑān	Poli 10is Ramantan	EG	Sharqia	30.296	31.746	246
+Puerto Montt	Port Montt	CL	Los Lagos Region	-41.469	-72.942	246
+Puerto Montt	Portus Monttii	CL	Los Lagos Region	-41.469	-72.942	246
+Puerto Montt	Pouerto Mont	CL	Los Lagos Region	-41.469	-72.942	246
+Puerto Montt	porato monta	CL	Los Lagos Region	-41.469	-72.942	246
+Puente de Vallecas	Ponto de Valjeko	ES	Madrid	40.394	-3.662	244
+Klang	Port Kelang	MY	Selangor	3.037	101.443	240
+Podgorica		ME	Podgorica	42.441	19.263	237
+Podgorica	Podgairitse	ME	Podgorica	42.441	19.263	237
+Podgorica	Podgoricae	ME	Podgorica	42.441	19.263	237
+Podgorica	Podgoricja	ME	Podgorica	42.441	19.263	237
+Podgorica	Podgorico	ME	Podgorica	42.441	19.263	237
+Podgorica	Podgorika	ME	Podgorica	42.441	19.263	237
+Podgorica	Podgoritsa	ME	Podgorica	42.441	19.263	237
+Podgorica	Podgoritza	ME	Podgorica	42.441	19.263	237
+Podgorica	Podgorytsa	ME	Podgorica	42.441	19.263	237
+Podgorica	Podqoritsa	ME	Podgorica	42.441	19.263	237
+Podgorica	Podugorica	ME	Podgorica	42.441	19.263	237
+Podgorica	Pontnkoritsa	ME	Podgorica	42.441	19.263	237
+Podgorica	podagorika	ME	Podgorica	42.441	19.263	237
+Podgorica	podeugolicha	ME	Podgorica	42.441	19.263	237
+Podgorica	podogoritsua	ME	Podgorica	42.441	19.263	237
+Podgorica	potkorikka	ME	Podgorica	42.441	19.263	237
+Boise	poyci	US	Idaho	43.614	-116.203	236
+Kindu	Port de Kindu	CD	Maniema	-2.944	25.922	235
+Kindu	Port-Empain	CD	Maniema	-2.944	25.922	235
+Magugpo Poblacion	Poblacion	PH	Davao Region	7.447	125.805	233
+Pemba	Porto Amelia	MZ	Cabo Delgado Province	-12.974	40.518	233
+Purwokerto	Poerwakerta	ID	Central Java	-7.421	109.234	230
+Purwokerto	Poerwokerto	ID	Central Java	-7.421	109.234	230
+Kasukabe	po bi	JP	Saitama	35.983	139.750	230
+Puerto Vallarta	Pouerto Valarta	MX	Jalisco	20.617	-105.230	224
+Puerto Vallarta	porto vallarta	MX	Jalisco	20.617	-105.230	224
+Formosa	poleumosa	AR	Formosa	-26.185	-58.173	222
+Formosa	pormosa	AR	Formosa	-26.185	-58.173	222
+Porlamar		VE	Nueva Esparta	10.958	-63.870	216
+Porlamar	Porlamaras	VE	Nueva Esparta	10.958	-63.870	216
+Fontana	pontaena	US	California	34.092	-117.435	213
+Arroyo Naranjo	Ponce	CU	Havana	23.038	-82.377	210
+Pamplona	Pompaelo	ES	Navarre	42.817	-1.643	208
+Portsmouth		GB	England	50.799	-1.091	208
+Portsmouth	Porchemue	GB	England	50.799	-1.091	208
+Portsmouth	Portsmut	GB	England	50.799	-1.091	208
+Portsmouth	Portsmuta	GB	England	50.799	-1.091	208
+Portsmouth	Portsmutas	GB	England	50.799	-1.091	208
+Portsmouth	Portsmuto	GB	England	50.799	-1.091	208
+Portsmouth	Portus Ostium	GB	England	50.799	-1.091	208
+Portsmouth	pocheumeoseu	GB	England	50.799	-1.091	208
+Portsmouth	portasmatha	GB	England	50.799	-1.091	208
+Portsmouth	potsumasu	GB	England	50.799	-1.091	208
+Punggol	Ponggol	SG		1.414	103.907	204
+Punggol	ponkol	SG		1.414	103.907	204
+Engels	Pokrovs'ka Sloboda	RU	Saratov Oblast	51.484	46.105	196
+Engels	Pokrovsk	RU	Saratov Oblast	51.484	46.105	196
+Engels	Pokrovskaya	RU	Saratov Oblast	51.484	46.105	196
+Engels	Pokrovskaya Sloboda	RU	Saratov Oblast	51.484	46.105	196
+Newport News	Point Hope	US	Virginia	36.980	-76.430	186
+Newport News	Pointe Hope	US	Virginia	36.980	-76.430	186
+Newport News	Porte Newce	US	Virginia	36.980	-76.430	186
+Poza Rica de Hidalgo		MX	Veracruz	20.533	-97.459	185
+Poza Rica de Hidalgo	Posa Rika	MX	Veracruz	20.533	-97.459	185
+Poza Rica de Hidalgo	Posa-Rika-de-Idal'go	MX	Veracruz	20.533	-97.459	185
+Poza Rica de Hidalgo	Poza Rika de Idal'go	MX	Veracruz	20.533	-97.459	185
+Poza Rica de Hidalgo	Poza Rika de Idalgo	MX	Veracruz	20.533	-97.459	185
+Potsdam		DE	Brandenburg	52.399	13.066	185
+Potsdam	Poczdam	DE	Brandenburg	52.399	13.066	185
+Potsdam	Podstupim	DE	Brandenburg	52.399	13.066	185
+Potsdam	Postupim	DE	Brandenburg	52.399	13.066	185
+Potsdam	Potsdamo	DE	Brandenburg	52.399	13.066	185
+Potsdam	Poztupimi	DE	Brandenburg	52.399	13.066	185
+Potsdam	pocheudam	DE	Brandenburg	52.399	13.066	185
+Potsdam	potasadama	DE	Brandenburg	52.399	13.066	185
+Potsdam	potsadaima	DE	Brandenburg	52.399	13.066	185
+Potsdam	potsudamu	DE	Brandenburg	52.399	13.066	185
+Cergy-Pontoise	Pontoise	FR	Île-de-France	49.039	2.078	183
+Fort Lauderdale	poteulodeodeil	US	Florida	26.122	-80.143	183
+Porto Seguro		BR	Bahia	-16.450	-39.065	183
+Porto Seguro	Portu-Seguru	BR	Bahia	-16.450	-39.065	183
+Praga Południe	Południe	PL	Mazovia	52.244	21.085	180
+Podolsk		RU	Moscow Oblast	55.424	37.555	179
+Podolsk	Podol'sk	RU	Moscow Oblast	55.424	37.555	179
+Purwakarta	Poerwakarta	ID	West Java	-6.557	107.443	179
+Potchefstroom		ZA	North West	-26.717	27.100	178
+Potchefstroom	Pochefstrum	ZA	North West	-26.717	27.100	178
+Potchefstroom	Potchefstrum	ZA	North West	-26.717	27.100	178
+Potchefstroom	pocephastruma	ZA	North West	-26.717	27.100	178
+Potchefstroom	pochefusutorumu	ZA	North West	-26.717	27.100	178
+Potchefstroom	pochepeuseuteulom	ZA	North West	-26.717	27.100	178
+Puerto Cabello	Portus Cabellensis	VE	Carabobo	10.473	-68.013	174
+Santander	Portus Victoriae Iuliobrigensium	ES	Cantabria	43.466	-3.805	174
+Tlemcen	Pomaria	DZ	Tlemcen	34.878	-1.315	174
+Poços de Caldas		BR	Minas Gerais	-21.788	-46.561	172
+Poços de Caldas	Poco Caldas	BR	Minas Gerais	-21.788	-46.561	172
+Poços de Caldas	Posus-di-Kaldas	BR	Minas Gerais	-21.788	-46.561	172
+Poços de Caldas	pokosa de kaladasa	BR	Minas Gerais	-21.788	-46.561	172
+Fort Collins	poteukollinseu	US	Colorado	40.585	-105.084	171
+Parnaíba	Porto das Barcas	BR	Piauí	-2.905	-41.777	170
+Toulon	Port-la-Montagne	FR	Provence-Alpes-Côte d'Azur	43.124	5.928	169
+Port Saint Lucie		US	Florida	27.294	-80.350	165
+Port Saint Lucie	Port Sint Lucie	US	Florida	27.294	-80.350	165
+Port Saint Lucie	Port St. Lucie	US	Florida	27.294	-80.350	165
+Port Saint Lucie	Port-Sent-Lusi	US	Florida	27.294	-80.350	165
+Nazran	Poselok Nazran'	RU	Ingushetiya Republic	43.226	44.773	164
+Port-Gentil		GA	Ogooué-Maritime	-0.719	8.782	164
+Port-Gentil	Port Zantilis	GA	Ogooué-Maritime	-0.719	8.782	164
+Port-Gentil	Port Zhantil	GA	Ogooué-Maritime	-0.719	8.782	164
+Port-Gentil	Port-Jantil	GA	Ogooué-Maritime	-0.719	8.782	164
+Port-Gentil	poleujangti	GA	Ogooué-Maritime	-0.719	8.782	164
+Port-Gentil	porujanti	GA	Ogooué-Maritime	-0.719	8.782	164
+Pouso Alegre		BR	Minas Gerais	-22.230	-45.936	162
+Pouso Alegre	Pozu-Alegri	BR	Minas Gerais	-22.230	-45.936	162
+Pouso Alegre	po su xa lek ri	BR	Minas Gerais	-22.230	-45.936	162
+Malabo	Port Clarence	GQ	Bioko Norte	3.756	8.782	156
+Port Louis		MU	Port Louis	-20.162	57.499	155
+Port Louis	Po-Loui	MU	Port Louis	-20.162	57.499	155
+Port Louis	Por Loui	MU	Port Louis	-20.162	57.499	155
+Port Louis	Port Lois	MU	Port Louis	-20.162	57.499	155
+Port Louis	Port Louis Town	MU	Port Louis	-20.162	57.499	155
+Port Louis	Port Lui	MU	Port Louis	-20.162	57.499	155
+Port Louis	Port Luis	MU	Port Louis	-20.162	57.499	155
+Port Louis	Port Luisas	MU	Port Louis	-20.162	57.499	155
+Port Louis	Port Luiz	MU	Port Louis	-20.162	57.499	155
+Port Louis	Port-Luiso	MU	Port Louis	-20.162	57.499	155
+Port Louis	Portlui	MU	Port Louis	-20.162	57.499	155
+Port Louis	Portus Ludovici	MU	Port Louis	-20.162	57.499	155
+Port Louis	porata lu'i	MU	Port Louis	-20.162	57.499	155
+Port Louis	port luyis	MU	Port Louis	-20.162	57.499	155
+Port Louis	porta lu'i	MU	Port Louis	-20.162	57.499	155
+Port Louis	porta lu'isa	MU	Port Louis	-20.162	57.499	155
+Port Louis	poteulu-iseu	MU	Port Louis	-20.162	57.499	155
+Port Louis	potoruisu	MU	Port Louis	-20.162	57.499	155
+Boshan	Po-shan	CN	Shandong	36.483	117.833	154
+Pomona		US	California	34.055	-117.752	153
+Pomona	po mo na	US	California	34.055	-117.752	153
+Porbandar		IN	Gujarat	21.642	69.609	153
+Porbandar	Poorbunder	IN	Gujarat	21.642	69.609	153
+Porbandar	Porbandarom	IN	Gujarat	21.642	69.609	153
+Porbandar	Port Porbandar	IN	Gujarat	21.642	69.609	153
+Porbandar	poleubandaleu	IN	Gujarat	21.642	69.609	153
+Porbandar	porabandara	IN	Gujarat	21.642	69.609	153
+Porbandar	porpantar	IN	Gujarat	21.642	69.609	153
+Poole		GB	England	50.714	-1.985	152
+Kamsar	Port-Kakande	GN	Boké Region	10.650	-14.617	148
+Kamsar	Port-Kamsar	GN	Boké Region	10.650	-14.617	148
+Nouadhibou	Port Etienne	MR	Dakhlet Nouadhibou	20.942	-17.038	146
+Nouadhibou	Port Ettienne	MR	Dakhlet Nouadhibou	20.942	-17.038	146
+Puerto Plata	Port Plata	DO	Puerto Plata	19.793	-70.688	146
+Puerto Cortez	Port Cortez	HN	Cortés Department	15.826	-87.930	142
+Chertanovo Yuzhnoye	Poselok Mosgazoprovod	RU	Moscow	55.591	37.595	142
+Potosí		BO	Potosí Department	-19.584	-65.753	141
+Potosí	po to si	BO	Potosí Department	-19.584	-65.753	141
+Potosí	potoshi	BO	Potosí Department	-19.584	-65.753	141
+Darwin	Port Darwin	AU	Northern Territory	-12.461	130.842	140
+Purwodadi	Poerwadadi	ID	Central Java	-7.087	110.916	139
+Purwodadi	Poerwodadi	ID	Central Java	-7.087	110.916	139
+Fuyu	Po-tu-na	CN	Jilin	45.183	124.817	139
+Fuyu	Po-tu-no	CN	Jilin	45.183	124.817	139
+Paris 11 Popincourt	Popincourt	FR	Île-de-France	48.857	2.380	138
+Ponce		PR	Ponce	18.010	-66.624	137
+Ponce	Ponce Senorial	PR	Ponce	18.010	-66.624	137
+Ponce	Ponse	PR	Ponce	18.010	-66.624	137
+Ponce	Porto 4 e Ponce	PR	Ponce	18.010	-66.624	137
+Ponce	ponase	PR	Ponce	18.010	-66.624	137
+Ponce	ponsa	PR	Ponce	18.010	-66.624	137
+Innsbruck	Pons Aeni	AT	Tyrol	47.263	11.395	132
+Puno	Pouno	PE	Puno	-15.840	-70.022	129
+Topeka	Pomme de Terre	US	Kansas	39.048	-95.678	126
+Puerto Ayacucho	Pouerto Agiakoutso	VE	Amazonas	5.660	-67.583	126
+Poblacion		PH	National Capital Region	14.379	121.025	125
+Poblacion	Poblakion	PH	National Capital Region	14.379	121.025	125
+Luoyang	Po-ch'eng-chen	CN	Guangdong	23.162	114.273	123
+Luoyang	Po-lo	CN	Guangdong	23.162	114.273	123
+Luoyang	Po-lo-hsien	CN	Guangdong	23.162	114.273	123
+Luoyang	Poklo	CN	Guangdong	23.162	114.273	123
+Luoyang	Poklohsien	CN	Guangdong	23.162	114.273	123
+Pforzheim	Porta Hercyneae	DE	Baden-Wurttemberg	48.884	8.699	119
+Pforzheim	poleucheuhaim	DE	Baden-Wurttemberg	48.884	8.699	119
+Port Dickson		MY	Negeri Sembilan	2.525	101.797	119
+Port Dickson	Port-Dikson	MY	Negeri Sembilan	2.525	101.797	119
+Santana	Porto	BR	Amapá	-0.038	-51.175	119
+Santana	Porto de Santana	BR	Amapá	-0.038	-51.175	119
+Pudukkottai	Poodoocottah	IN	Tamil Nadu	10.381	78.821	118
+Punta Arenas	Ponta Arenasos	CL	Region of Magallanes	-53.163	-70.909	117
+Punta Arenas	Pounta Arenas	CL	Region of Magallanes	-53.163	-70.909	117
+Ilebo	Port-Francqui	CD	Kasai	-4.331	20.586	117
+Pattaya	Port Phattaya	TH	Chon Buri	12.933	100.883	116
+Formosa	poleumoja	BR	Goiás	-15.537	-47.334	116
+Pleiku	Po-loi-ku	VN	Gia Lai	13.983	108.000	114
+Porz am Rhein		DE	North Rhine-Westphalia	50.886	7.058	113
+Porz am Rhein	Porc	DE	North Rhine-Westphalia	50.886	7.058	113
+City of Port Phillip	Port Fillip	AU	Victoria	-37.834	144.938	113
+City of Port Phillip	Port Phillip	AU	Victoria	-37.834	144.938	113
+Petržalka	Pozsonyligetfalu	SK	Bratislava Region	48.123	17.129	112
+Port Blair		IN	Andaman and Nicobar	11.666	92.746	112
+Port Blair	Port Bler	IN	Andaman and Nicobar	11.666	92.746	112
+Port Blair	Port Bleras	IN	Andaman and Nicobar	11.666	92.746	112
+Port Blair	Port-Blehr	IN	Andaman and Nicobar	11.666	92.746	112
+Port Blair	Portus Blairensis	IN	Andaman and Nicobar	11.666	92.746	112
+Port Blair	porata bale'ara	IN	Andaman and Nicobar	11.666	92.746	112
+Port Blair	port piler	IN	Andaman and Nicobar	11.666	92.746	112
+Port Blair	porta blera	IN	Andaman and Nicobar	11.666	92.746	112
+Port Blair	porta bleyara	IN	Andaman and Nicobar	11.666	92.746	112
+Port Blair	portableyara	IN	Andaman and Nicobar	11.666	92.746	112
+Port Blair	poteubeulleeo	IN	Andaman and Nicobar	11.666	92.746	112
+Port Blair	potoburea	IN	Andaman and Nicobar	11.666	92.746	112
+High Point	Point	US	North Carolina	35.956	-80.005	110
+Sergiyev Posad	Posad	RU	Moscow Oblast	56.312	38.139	109
+Kamyanets-Podilskyi	Podilskyi	UA	Khmelnytskyi	48.679	26.585	109
+Nehe	Po-erh-to	CN	Heilongjiang	48.479	124.870	108
+Nehe	Porto	CN	Heilongjiang	48.479	124.870	108
+Pompano Beach		US	Florida	26.238	-80.125	108
+Pompano Beach	Pompano Bich	US	Florida	26.238	-80.125	108
+Pompano Beach	Pompano Bits	US	Florida	26.238	-80.125	108
+Pompano Beach	Pompano Bycas	US	Florida	26.238	-80.125	108
+Pompano Beach	Pompanobica	US	Florida	26.238	-80.125	108
+Pompano Beach	pompano bic	US	Florida	26.238	-80.125	108
+Pompano Beach	pompano bica	US	Florida	26.238	-80.125	108
+Pompano Beach	pompano pic	US	Florida	26.238	-80.125	108
+Pompano Beach	pompanobichi	US	Florida	26.238	-80.125	108
+Pompano Beach	ponpanobichi	US	Florida	26.238	-80.125	108
+Ipojuca	Pojuca	BR	Pernambuco	-8.399	-35.064	106
+Ponnāni		IN	Kerala	10.767	75.925	106
+Ponnāni	Ponani	IN	Kerala	10.767	75.925	106
+Pozniaky		UA	Kyiv City	50.403	30.624	104
+Pozniaky	Poznjaki	UA	Kyiv City	50.403	30.624	104
+Pozniaky	Poznyaky	UA	Kyiv City	50.403	30.624	104
+Pulandian	Po-lan-te	CN	Liaoning	39.395	121.967	104
+Poá		BR	São Paulo	-23.528	-46.345	104
+Portmore		JM	Saint Catherine Parish	17.971	-76.887	103
+Pushkino	Poesjkino	RU	Moscow Oblast	55.995	37.829	103
+Pushkino	Pouchkino	RU	Moscow Oblast	55.995	37.829	103
+Mormugao	Porio	IN	Goa	15.389	73.815	102
+Pôr do Sol		BR	Federal District	-15.855	-48.124	102
+Mokopane	Potgietersrus	ZA	Limpopo	-24.194	29.010	101
+Mokopane	Potgietersrust	ZA	Limpopo	-24.194	29.010	101
+Mokopane	Potgitersrus	ZA	Limpopo	-24.194	29.010	101
+Suifenhe	Pogranichinaya	CN	Heilongjiang	44.400	131.148	100
+Suifenhe	Pogranichnaya	CN	Heilongjiang	44.400	131.148	100
+Tekstil’shchiki	Poselok Tekstil'shchiki	RU	Moscow	55.700	37.743	100
+Portsmouth Heights		US	Virginia	36.821	-76.369	99
+Portsmouth Heights	Portsmut Khajts	US	Virginia	36.821	-76.369	99
+Paoy Paet	Poipet	KH	Banteay Meanchey	13.658	102.564	99
+Paoy Paet	Pojpet	KH	Banteay Meanchey	13.658	102.564	99
+Ponta Porã		BR	Mato Grosso do Sul	-22.536	-55.726	99
+Ponta Porã	Ponta-Poran	BR	Mato Grosso do Sul	-22.536	-55.726	99
+Ventura	Poinsettia City	US	California	34.278	-119.293	97
+Ventura	Ponsettia City by the Sea	US	California	34.278	-119.293	97
+Pouytenga		BF	Centre-Est	12.252	-0.426	96
+Pouytenga	Pouitenga	BF	Centre-Est	12.252	-0.426	96
+Pouytenga	Pouitenga-Tanlili	BF	Centre-Est	12.252	-0.426	96
+Pouytenga	Pouytenga Tanlili	BF	Centre-Est	12.252	-0.426	96
+Portsmouth		US	Virginia	36.835	-76.298	96
+Portsmouth	Portsmut	US	Virginia	36.835	-76.298	96
+Portsmouth	pocheumeoseu	US	Virginia	36.835	-76.298	96
+Portsmouth	potsumasu	US	Virginia	36.835	-76.298	96
+Pūth Kalān	Pooth Kalan	IN	Delhi	28.712	77.079	96
+Burdur	Polydorion	TR	Burdur	37.720	30.291	95
+Novopolotsk	Polotskiy	BY	Vitebsk	55.526	28.593	95
+Boryeong	Poryong	KR	Chungcheongnam-do	36.349	126.598	94
+Fall River	Pocasset	US	Massachusetts	41.701	-71.155	94
+Polatlı		TR	Ankara	39.577	32.141	93
+Polatlı	Polath	TR	Ankara	39.577	32.141	93
+Polatlı	Polatly	TR	Ankara	39.577	32.141	93
+Nouméa	Port de France	NC	South Province	-22.274	166.449	93
+Porto Amboim		AO	Kwanza Sul	-10.733	13.768	92
+Porto Amboim	Port Amboim	AO	Kwanza Sul	-10.733	13.768	92
+Porto Amboim	Porto Hmboim	AO	Kwanza Sul	-10.733	13.768	92
+Porto Amboim	Portu Amboim	AO	Kwanza Sul	-10.733	13.768	92
+Pollachi		IN	Tamil Nadu	10.658	77.008	90
+Pollachi	pollacci	IN	Tamil Nadu	10.658	77.008	90
+Pollachi	pollaci	IN	Tamil Nadu	10.658	77.008	90
+Botoşani	Potʻusani	RO	Botoșani County	47.750	26.667	90
+Fort-de-France	poleudeupeulangseu	MQ	Martinique	14.604	-61.074	90
+Fort-de-France	por-de-pransi	MQ	Martinique	14.604	-61.074	90
+Ponte Rasa		BR	São Paulo	-23.516	-46.494	90
+Point Pedro		LK	Northern Province	9.817	80.233	90
+Point Pedro	Pojnt-Pedro	LK	Northern Province	9.817	80.233	90
+Polangui		PH	Bicol Region	13.292	123.486	89
+El Puerto de Santa María	Portus Sanctae Mariae	ES	Andalusia	36.594	-6.233	88
+Santa Fe	Poge *	US	New Mexico	35.687	-105.938	88
+Qaraçuxur	Poselok Imeni Kaganovicha	AZ	Baki	40.397	49.974	87
+Podilskyi		UA	Kirovohrad	48.504	32.280	87
+Podilskyi	Podil's'k	UA	Kirovohrad	48.504	32.280	87
+Podilskyi	Podil's'kij rajon	UA	Kirovohrad	48.504	32.280	87
+Podilskyi	Podilskyi District	UA	Kirovohrad	48.504	32.280	87
+Podilskyi	Podilskyi Rayon	UA	Kirovohrad	48.504	32.280	87
+Puli	Po-li-tin	TW	Taiwan	23.966	120.970	86
+Potiskum		NG	Yobe State	11.714	11.081	86
+Poitiers		FR	New Aquitaine	46.583	0.343	86
+Poitiers	Poatie	FR	New Aquitaine	46.583	0.343	86
+Poitiers	Poatje	FR	New Aquitaine	46.583	0.343	86
+Poitiers	Pouatie	FR	New Aquitaine	46.583	0.343	86
+Poitiers	Pouetiers	FR	New Aquitaine	46.583	0.343	86
+Poitiers	po'iti	FR	New Aquitaine	46.583	0.343	86
+Poitiers	powachie	FR	New Aquitaine	46.583	0.343	86
+Panevėžys	Ponewesch	LT	Panevėžys	55.732	24.360	86
+Panevėžys	Ponewiesch	LT	Panevėžys	55.732	24.360	86
+Panevėžys	Poniewesch	LT	Panevėžys	55.732	24.360	86
+Panevėžys	Poniewiesh	LT	Panevėžys	55.732	24.360	86
+Panevėžys	Poniewiez	LT	Panevėžys	55.732	24.360	86
+Puerto Maldonado	Portus Maldonatus	PE	Madre de Dios	-12.589	-69.199	85
+Pori		FI	Satakunta	61.481	21.785	83
+Pori	Poris	FI	Satakunta	61.481	21.785	83
+Pori	Pory	FI	Satakunta	61.481	21.785	83
+Pori	poli	FI	Satakunta	61.481	21.785	83
+Pontevedra		ES	Galicia	42.431	-8.644	83
+Pontevedra	Pontevedro	ES	Galicia	42.431	-8.644	83
+Pontevedra	pontebedora	ES	Galicia	42.431	-8.644	83
+Pau	po	FR	New Aquitaine	43.311	-0.356	83
+Pozuelo de Alarcón		ES	Madrid	40.433	-3.813	82
+Pozuelo de Alarcón	Posuehlo-de-Alarkon	ES	Madrid	40.433	-3.813	82
+Pozuelo de Alarcón	Posuelo-de-Alarkon	ES	Madrid	40.433	-3.813	82
+Pozuelo de Alarcón	Pozolum	ES	Madrid	40.433	-3.813	82
+Pozuelo de Alarcón	Pozuelo de Alarkon	ES	Madrid	40.433	-3.813	82
+Pozuelo de Alarcón	posuellodeallaleukon	ES	Madrid	40.433	-3.813	82
+Lüshun	Por Arthur	CN	Liaoning	38.800	121.267	82
+Lüshun	Port Arthur	CN	Liaoning	38.800	121.267	82
+Lüshun	Port-Artur	CN	Liaoning	38.800	121.267	82
+Fatsa	Polemonium	TR	Ordu	41.029	37.500	82
+Būr Fu’ād	Port Fouad	EG	Port Said	31.244	32.320	82
+Būr Fu’ād	Port Fuad	EG	Port Said	31.244	32.320	82
+Pozzuoli		IT	Campania	40.844	14.095	81
+Pozzuoli	Pocuoli	IT	Campania	40.844	14.095	81
+Pozzuoli	Pouzzoles	IT	Campania	40.844	14.095	81
+Pozzuoli	pottsuori	IT	Campania	40.844	14.095	81
+Vitry-sur-Seine	Port-de-Marat	FR	Île-de-France	48.787	2.403	81
+Paco	Poco	PH	National Capital Region	14.588	120.993	80
+Pongch’ŏn-ŭp		KP	South Hwanghae	38.124	126.205	80
+Polotsk		BY	Vitebsk	55.488	28.786	79
+Polotsk	Podolsk	BY	Vitebsk	55.488	28.786	79
+Polotsk	Polack	BY	Vitebsk	55.488	28.786	79
+Polotsk	Polatsk	BY	Vitebsk	55.488	28.786	79
+Polotsk	Polazk	BY	Vitebsk	55.488	28.786	79
+Polotsk	Poloc'k	BY	Vitebsk	55.488	28.786	79
+Polotsk	Polock	BY	Vitebsk	55.488	28.786	79
+Polotsk	Polocka	BY	Vitebsk	55.488	28.786	79
+Polotsk	Polockas	BY	Vitebsk	55.488	28.786	79
+Polotsk	Polot'sku	BY	Vitebsk	55.488	28.786	79
+Polotsk	Polotia	BY	Vitebsk	55.488	28.786	79
+Polotsk	Polotk	BY	Vitebsk	55.488	28.786	79
+Polotsk	Polozk	BY	Vitebsk	55.488	28.786	79
+Polotsk	Potolsk	BY	Vitebsk	55.488	28.786	79
+Polotsk	pollacheukeu	BY	Vitebsk	55.488	28.786	79
+Polotsk	poratsuku	BY	Vitebsk	55.488	28.786	79
+Ponorogo		ID	East Java	-7.869	111.462	79
+Ponorogo	Ponogoro	ID	East Java	-7.869	111.462	79
+Racine	Port Gilbert	US	Wisconsin	42.726	-87.783	78
+Pok Fu Lam		HK	Southern District	22.269	114.129	77
+Pok Fu Lam	Pokfolum	HK	Southern District	22.269	114.129	77
+Fort Myers	poteumaieoseu	US	Florida	26.622	-81.841	74
+Sihanoukville	Port de Sihanoukville	KH	Preah Sihanouk	10.609	103.530	73
+Port Area		PH	National Capital Region	14.589	120.967	73
+Port Area	Port District	PH	National Capital Region	14.589	120.967	73
+Ferkessédougou	Pofire	CI	Savanes District	9.593	-5.194	72
+Pawtucket	Potaket	US	Rhode Island	41.879	-71.383	72
+Pawtucket	Potaketa	US	Rhode Island	41.879	-71.383	72
+Pawtucket	Potaketas	US	Rhode Island	41.879	-71.383	72
+Pawtucket	pokatuketa	US	Rhode Island	41.879	-71.383	72
+Pawtucket	potaketto	US	Rhode Island	41.879	-71.383	72
+Pawtucket	poteokeos	US	Rhode Island	41.879	-71.383	72
+Pawtucket	potyuketa	US	Rhode Island	41.879	-71.383	72
+Pawtucket	povataketa	US	Rhode Island	41.879	-71.383	72
+Prymorskyi	Portovs'kij	UA	Donetsk	47.071	37.500	71
+Prymorskyi	Portovs'kij rajon	UA	Donetsk	47.071	37.500	71
+Prymorskyi	Portovskyi	UA	Donetsk	47.071	37.500	71
+Prymorskyi	Portovskyi District	UA	Donetsk	47.071	37.500	71
+Prymorskyi	Portovskyi rayon	UA	Donetsk	47.071	37.500	71
+Vila Nova de Gaia	Portus Cale	PT	Porto	41.124	-8.612	71
+Poyang		CN	Jiangxi	28.992	116.668	71
+Poyang	Pojankhu	CN	Jiangxi	28.992	116.668	71
+Poyang	Poyang Xian	CN	Jiangxi	28.992	116.668	71
+Poyang	Poyang Zhen	CN	Jiangxi	28.992	116.668	71
+Poyang	po yang	CN	Jiangxi	28.992	116.668	71
+Poyang	po yang xian	CN	Jiangxi	28.992	116.668	71
+Poyang	po yang zhen	CN	Jiangxi	28.992	116.668	71
+Ponferrada		ES	Castille and León	42.547	-6.596	69
+Ponferrada	Pomeriada	ES	Castille and León	42.547	-6.596	69
+Ponferrada	Ponferada	ES	Castille and León	42.547	-6.596	69
+Ponferrada	Ponferado	ES	Castille and León	42.547	-6.596	69
+Ponferrada	ponpelada	ES	Castille and León	42.547	-6.596	69
+Dothan	Poplar Head	US	Alabama	31.223	-85.390	69
+Néa Ionía	Podharadhes	GR	Attica	38.036	23.757	67
+Portland		US	Maine	43.657	-70.259	67
+Portland	Portland i Maine	US	Maine	43.657	-70.259	67
+Portland	Portlandia	US	Maine	43.657	-70.259	67
+Portland	Portlant	US	Maine	43.657	-70.259	67
+Portland	Portlend	US	Maine	43.657	-70.259	67
+Portland	Portlenda	US	Maine	43.657	-70.259	67
+Portland	portalanda	US	Maine	43.657	-70.259	67
+Portland	portalyanda	US	Maine	43.657	-70.259	67
+Portland	poteullaendeu	US	Maine	43.657	-70.259	67
+Portland	potorando	US	Maine	43.657	-70.259	67
+Point Cook		AU	Victoria	-37.915	144.751	67
+Fort McMurray	poteumaegmeoli	CA	Alberta	56.727	-111.381	67
+Aflao	Porura	GH	Volta	6.120	1.190	67
+Polewali		ID	West Sulawesi	-3.432	119.344	66
+Polevskoy		RU	Sverdlovsk Oblast	56.442	60.188	66
+Polevskoy	Polevskoj	RU	Sverdlovsk Oblast	56.442	60.188	66
+Belize City	Poli tou Beliz	BZ	Belize District	17.500	-88.198	65
+Pampatar	Pompatar	VE	Nueva Esparta	11.001	-63.793	65
+Portage Park		US	Illinois	41.958	-87.765	65
+Portage Park	Portidzh Park	US	Illinois	41.958	-87.765	65
+Puerto Madryn	Porth Madryn	AR	Chubut	-42.768	-65.038	65
+Puerto Madryn	Pouerto Madrin	AR	Chubut	-42.768	-65.038	65
+Kotlovka	Poselok ZIL	RU	Moscow	55.659	37.604	64
+Polomolok		PH	Soccsksargen	6.222	125.064	64
+Polomolok	Polomoloc	PH	Soccsksargen	6.222	125.064	64
+Kangar	Poelit	MY	Perlis	6.441	100.199	64
+Kangar	Polit	MY	Perlis	6.441	100.199	64
+Põhja-Tallinn		EE	Harjumaa	59.449	24.698	63
+Limón	Pouerto Limon	CR	Limón Province	9.991	-83.036	63
+Botou	Po-chen	CN	Hebei	38.074	116.567	63
+Botou	Po-t'ou	CN	Hebei	38.074	116.567	63
+Botou	Po-t'ou-chen	CN	Hebei	38.074	116.567	63
+Botou	Potowchen	CN	Hebei	38.074	116.567	63
+Botou	po tou	CN	Hebei	38.074	116.567	63
+Portel		BR	Pará	-1.936	-50.821	63
+Okha	Port Okha	IN	Gujarat	22.468	69.070	62
+Porirua		NZ	Wellington Region	-41.133	174.850	62
+Porirua	Poriroua	NZ	Wellington Region	-41.133	174.850	62
+Porirua	po ri ru xa	NZ	Wellington Region	-41.133	174.850	62
+Porirua	polilua	NZ	Wellington Region	-41.133	174.850	62
+Porirua	poriru'a	NZ	Wellington Region	-41.133	174.850	62
+Porirua	porirua shi	NZ	Wellington Region	-41.133	174.850	62
+Porirua	poriruva	NZ	Wellington Region	-41.133	174.850	62
+Porirua	poruru'a	NZ	Wellington Region	-41.133	174.850	62
+Aketi	Port Chaltin	CD	Bas-Uele	2.739	23.783	61
+Fort Portal	poteupoteol	UG	Western Region	0.662	30.275	61
+Poonamalle		IN	Tamil Nadu	13.049	80.115	61
+Poonamalle	Poonamallee	IN	Tamil Nadu	13.049	80.115	61
+Rosenheim	Pons Aeni	DE	Bavaria	47.856	12.122	60
+Pokrovsk		UA	Donetsk	48.280	37.177	60
+Pokrovsk	Pokrovs'k	UA	Donetsk	48.280	37.177	60
+Pokrovsk	Pokrowsk	UA	Donetsk	48.280	37.177	60
+Pokrovsk	pokuroushiku	UA	Donetsk	48.280	37.177	60
+Waterford	Port Lairge	IE	Munster	52.258	-7.112	60
+Kuwait City	Pole tou Koubeit	KW	Al Asimah	29.367	47.974	60
+Pontiac		US	Michigan	42.639	-83.291	60
+Pontiac	Pontiak	US	Michigan	42.639	-83.291	60
+Pontiac	Pontijak	US	Michigan	42.639	-83.291	60
+Pontiac	pontiaeg	US	Michigan	42.639	-83.291	60
+Pontiac	pontiakku	US	Michigan	42.639	-83.291	60
+Ponnur		IN	Andhra Pradesh	16.071	80.549	60
+Port Orange		US	Florida	29.138	-80.996	60
+Port Orange	Port Oranzh	US	Florida	29.138	-80.996	60
+Springfield	Post Town	US	Ohio	39.924	-83.809	60
+Baimajing	Po-mao-chiang	CN	Hainan	19.712	109.218	60
+Port Coquitlam		CA	British Columbia	49.266	-122.769	58
+Port Coquitlam	PoCo	CA	British Columbia	49.266	-122.769	58
+Port Coquitlam	Port Kokvitlam	CA	British Columbia	49.266	-122.769	58
+Port Coquitlam	poteukokwiteulleom	CA	British Columbia	49.266	-122.769	58
+Port Coquitlam	potokokittoramu	CA	British Columbia	49.266	-122.769	58
+Ponte Nova		BR	Minas Gerais	-20.416	-42.909	58
+Ponnūru		IN	Andhra Pradesh	16.065	80.552	57
+Purbalingga	Poerbalingga	ID	Central Java	-7.388	109.364	57
+Purbalingga	Poerbolinggo	ID	Central Java	-7.388	109.364	57
+Bobbili	poppili	IN	Andhra Pradesh	18.574	83.359	57
+Porto Ferreira		BR	São Paulo	-21.854	-47.479	57
+Porto Ferreira	Porto Ferreiro	BR	São Paulo	-21.854	-47.479	57
+Porto Ferreira	Portu-Ferrejra	BR	São Paulo	-21.854	-47.479	57
+Potenza		IT	Basilicate	40.642	15.808	56
+Potenza	Potentia	IT	Basilicate	40.642	15.808	56
+Potenza	potentsua	IT	Basilicate	40.642	15.808	56
+Pul-e Khumrī	Pol-e Khomri	AF	Baghlan	35.945	68.715	56
+Pul-e Khumrī	Poul-e Khoumri	AF	Baghlan	35.945	68.715	56
+Forest	pole	BE	Brussels Capital	50.817	4.328	56
+Porterville		US	California	36.065	-119.017	56
+Porterville	Porter's Station	US	California	36.065	-119.017	56
+Porterville	Porter's Village	US	California	36.065	-119.017	56
+Porterville	Porter'sville	US	California	36.065	-119.017	56
+Porterville	Porters Trading Post	US	California	36.065	-119.017	56
+Porterville	Portersville	US	California	36.065	-119.017	56
+Porterville	Porturvil	US	California	36.065	-119.017	56
+Porterville	portarabhila	US	California	36.065	-119.017	56
+Porterville	potabiru	US	California	36.065	-119.017	56
+Naviraí	Porto Luiza	BR	Mato Grosso do Sul	-23.065	-54.191	56
+Port Arthur		US	Texas	29.885	-93.942	55
+Port Arthur	Port Arthur i Texas	US	Texas	29.885	-93.942	55
+Port Arthur	Port Artur	US	Texas	29.885	-93.942	55
+Port Arthur	poteuaseo	US	Texas	29.885	-93.942	55
+Port Arthur	potoasa	US	Texas	29.885	-93.942	55
+Pokrovskoye-Streshnëvo		RU	Moscow	55.808	37.458	55
+Pokrovskoye-Streshnëvo	Pokrovsk-Streshnevo	RU	Moscow	55.808	37.458	55
+Pokrovskoye-Streshnëvo	Pokrovsko-Streshnevo	RU	Moscow	55.808	37.458	55
+Pokrovskoye-Streshnëvo	Pokrovskoe-Streshnjovo	RU	Moscow	55.808	37.458	55
+Pozzo Strada		IT	Piedmont	45.068	7.625	55
+Pocatello		US	Idaho	42.871	-112.446	54
+Pocatello	Pocatello Junction	US	Idaho	42.871	-112.446	54
+Pocatello	Pokatello	US	Idaho	42.871	-112.446	54
+Pocatello	Pokatelo	US	Idaho	42.871	-112.446	54
+Pocatello	Poukatelou	US	Idaho	42.871	-112.446	54
+Pocatello	pokaterro	US	Idaho	42.871	-112.446	54
+Pocatello	pokeotello	US	Idaho	42.871	-112.446	54
+Port Charlotte		US	Florida	26.976	-82.091	54
+Port Charlotte	Port Sharlot	US	Florida	26.976	-82.091	54
+Port Charlotte	Port-Sharlott	US	Florida	26.976	-82.091	54
+Port Charlotte	porta sarlota	US	Florida	26.976	-82.091	54
+Ribeira do Pombal	Pombal	BR	Bahia	-10.834	-38.536	54
+Portici		IT	Campania	40.816	14.337	54
+Portici	Portichi	IT	Campania	40.816	14.337	54
+Portici	porutichi	IT	Campania	40.816	14.337	54
+Safaga	Port Safaga	EG	Red Sea	26.749	33.939	54
+Porto Feliz		BR	São Paulo	-23.215	-47.524	53
+Porto Feliz	Portu-Felis	BR	São Paulo	-23.215	-47.524	53
+Los Polvorines	Polvorines	AR	Buenos Aires	-34.503	-58.706	53
+Porto Nacional		BR	Tocantins	-10.708	-48.417	53
+Poinciana		US	Florida	28.140	-81.458	53
+Poinciana	Poinsiana	US	Florida	28.140	-81.458	53
+Port Shepstone		ZA	KwaZulu-Natal	-30.741	30.455	53
+Saint-Brieuc	Port-Brieuc	FR	Brittany	48.515	-2.768	53
+Pursat	Porsat	KH	Pursat	12.539	103.919	52
+Pursat	Pousat	KH	Pursat	12.539	103.919	52
+Pursat	Pouthisat	KH	Pursat	12.539	103.919	52
+Ponticelli		IT	Campania	40.854	14.330	52
+Ponticelli	ponticherri	IT	Campania	40.854	14.330	52
+Pula	Pola	HR	Istria	44.868	13.848	52
+Pula	Poula	HR	Istria	44.868	13.848	52
+Fontenay-sous-Bois	pongteunesubua	FR	Île-de-France	48.854	2.483	52
+Port Macquarie		AU	New South Wales	-31.431	152.909	52
+Port Macquarie	Port Macqarie	AU	New South Wales	-31.431	152.909	52
+Port Macquarie	Port Makkuori	AU	New South Wales	-31.431	152.909	52
+Port Macquarie	Port Makvori	AU	New South Wales	-31.431	152.909	52
+Port Macquarie	Porth Macquarie	AU	New South Wales	-31.431	152.909	52
+Port Macquarie	porta makvari	AU	New South Wales	-31.431	152.909	52
+Port Macquarie	potomakkori	AU	New South Wales	-31.431	152.909	52
+Porvoo		FI	Uusimaa	60.392	25.665	52
+Porvoo	Porva	FI	Uusimaa	60.392	25.665	52
+Porvoo	Porvas	FI	Uusimaa	60.392	25.665	52
+Porvoo	poleubo	FI	Uusimaa	60.392	25.665	52
+Porvoo	poruvuo	FI	Uusimaa	60.392	25.665	52
+Vidnoye	Poselok Vidnoye	RU	Moscow Oblast	55.552	37.709	52
+Zepu	Po-ssu-ch'ia-mu	CN	Xinjiang	38.189	77.271	52
+Zepu	Po-ssu-k'an	CN	Xinjiang	38.189	77.271	52
+Zepu	Posgam	CN	Xinjiang	38.189	77.271	52
+Zepu	Poskam	CN	Xinjiang	38.189	77.271	52
+Zepu	Pozgham-bazar	CN	Xinjiang	38.189	77.271	52
+Apple Valley	Pomvalo	US	Minnesota	44.732	-93.218	51
+Pom Prap Sattru Phai		TH	Bangkok	13.758	100.513	51
+Saint-Malo	Port-Malo	FR	Brittany	48.647	-2.009	51
+Poway		US	California	32.963	-117.036	50
+Poway	Pogouei	US	California	32.963	-117.036	50
+Poway	Pouehj	US	California	32.963	-117.036	50
+Poway	Povej	US	California	32.963	-117.036	50
+Poway	Poveja	US	California	32.963	-117.036	50
+Poway	Povejus	US	California	32.963	-117.036	50
+Poway	po'oye	US	California	32.963	-117.036	50
+Poway	povay	US	California	32.963	-117.036	50
+Poway	pove	US	California	32.963	-117.036	50
+Metrogorodok	Poselok Metrostroya	RU	Moscow	55.810	37.787	50
+Polanco		MX	Mexico City	19.433	-99.199	50
+Pordenone		IT	Friuli Venezia Giulia	45.957	12.661	50
+Pobé		BJ	Plateau	6.980	2.665	49
+Poprad		SK	Prešov Region	49.061	20.298	49
+Port of Spain		TT	Port of Spain	10.667	-61.519	49
+Portage		US	Michigan	42.201	-85.580	48
+Poso		ID	Central Sulawesi	-1.396	120.752	47
+Poções		BR	Bahia	-14.530	-40.365	47
+Porur		IN	Tamil Nadu	13.036	80.158	47
+Pogradec		AL	Korçë County	40.903	20.652	46
+Portugalete		ES	Basque Country	43.321	-3.021	46
+Pontes e Lacerda		BR	Mato Grosso	-15.226	-59.335	46
+Pottuvil		LK	Eastern Province	6.876	81.827	46
+Porangatu		BR	Goiás	-13.441	-49.149	46
+Potomac		US	Maryland	39.018	-77.209	45
+Port Loko		SL	North West	8.766	-12.787	45
+Pontefract		GB	England	53.691	-1.313	45
+Ponte de Lima		PT	Viana do Castelo	41.767	-8.584	45
+Polavaram		IN	Andhra Pradesh	17.248	81.644	44
+Poldasht		IR	West Azerbaijan	39.348	45.071	42
+Porto de Moz		BR	Pará	-1.748	-52.238	42
+Požarevac		RS	Central Serbia	44.621	21.188	42
+Point Douglas		CA	Manitoba	49.913	-97.145	41
+Poti		GE	Samegrelo and Zemo Svaneti	42.143	41.674	41
+Pocito		AR	San Juan	-31.683	-68.583	41
+Poble Sec		ES	Catalonia	41.375	2.163	41
+Pontian Besar		MY	Johor	1.506	103.382	41
+Pojuca		BR	Bahia	-12.431	-38.328	40
+Porsa		IN	Madhya Pradesh	26.674	78.371	40
+Podilsk		UA	Odesa	47.750	29.531	39
+Pomigliano d'Arco		IT	Campania	40.910	14.383	39
+Políchni		GR	Central Macedonia	40.667	22.949	39
+Portimão		PT	Faro	37.139	-8.538	38
+Pontal		BR	São Paulo	-21.023	-48.037	38
+Pokrov		UA	Dnipropetrovsk	47.654	34.115	37
+Považská Bystrica		SK	Trenčín Region	49.122	18.422	37
+Porteirinha		BR	Minas Gerais	-15.743	-43.028	37
+Posse		BR	Goiás	-14.093	-46.369	37
+Portage		US	Indiana	41.576	-87.176	37
+Poissy		FR	Île-de-France	48.929	2.050	36
+Porta Westfalica		DE	North Rhine-Westphalia	52.230	8.916	36
+Port-Vila		VU	Shefa	-17.736	168.314	36
+Pontypool		GB	Wales	51.701	-3.044	36
+Porto União		BR	Santa Catarina	-26.238	-51.078	36
+Ponte Vedra Beach		US	Florida	30.240	-81.386	35
+Poço Redondo		BR	Sergipe	-9.805	-37.684	35
+Podaturpet		IN	Tamil Nadu	13.282	79.485	35
+Podujeva		XK	Pristina	42.911	21.193	35
+Pontault-Combault		FR	Île-de-France	48.798	2.607	35
+Porsgrunn		NO	Telemark	59.141	9.656	34
+Police		PL	West Pomerania	53.552	14.572	34
+Pórticos de San Antonio		MX	Baja California	32.443	-117.034	34
+Portão		BR	Rio Grande do Sul	-29.702	-51.242	34
+Pomerode		BR	Santa Catarina	-26.741	-49.177	34
+Pontevedra		AR	Buenos Aires	-34.749	-58.702	34
+Poconé		BR	Mato Grosso	-16.257	-56.623	33
+Portadown		GB	Northern Ireland	54.423	-6.444	33
+Pombal		BR	Paraíba	-6.770	-37.802	33
+Podil		UA	Poltava	49.604	34.594	32
+Ponta de Pedras		BR	Pará	-1.390	-48.871	32
+Pontypridd		GB	Wales	51.602	-3.342	31
+Podili		IN	Andhra Pradesh	15.606	79.615	31
+Pompéu		BR	Minas Gerais	-19.224	-44.935	31
+Ponneri		IN	Tamil Nadu	13.339	80.195	31
+Port Alfred		ZA	Eastern Cape	-33.586	26.883	31
+Posorja		EC	Guayas	-2.709	-80.247	31
+Post Falls		US	Idaho	47.718	-116.952	30
+Pontal do Paraná		BR	Paraná	-25.674	-48.511	30
+Poughkeepsie		US	New York	41.700	-73.921	30
+Pontoise		FR	Île-de-France	49.050	2.100	30
+Pointe-Claire		CA	Quebec	45.449	-73.817	30
+Postmasburg		ZA	Northern Cape	-28.334	23.065	30
+Port Chester		US	New York	41.002	-73.666	30
+Port Huron		US	Michigan	42.971	-82.425	29
+Ponmana		IN	Kerala	9.008	76.520	29
+Póvoa de Varzim		PT	Porto	41.383	-8.764	29
+Póvoa de Santa Iria		PT	Lisbon	38.861	-9.065	29
+Portazgo		ES	Madrid	40.391	-3.648	29
+Pomasqui		EC	Pichincha	-0.054	-78.454	29
+Porto da Folha		BR	Sergipe	-9.917	-37.278	29
+Pokhvistnevo		RU	Samara Oblast	53.652	52.127	28
+Popondetta		PG	Oro Province	-8.765	148.233	28
+Polūr		IN	Tamil Nadu	12.512	79.124	28
+Poykovskiy		RU	Khanty-Mansia	61.001	71.892	28
+Pô		BF	Centre-Sud	11.170	-1.145	28
+Polysayevo		RU	Kuzbass	54.603	86.276	28
+Pop		UZ	Namangan	40.874	71.109	28
+Porto Belo		BR	Santa Catarina	-27.158	-48.553	28
+Port Richmond		US	Pennsylvania	39.993	-75.100	28
+Pombos		BR	Pernambuco	-8.141	-35.396	28
+Port Moody		CA	British Columbia	49.281	-122.825	28
+Potrerillos		HN	Cortés Department	15.230	-87.964	27
+Portishead		GB	England	51.482	-2.770	26
+Poldokhtar		IR	Lorestan Province	33.152	47.710	26
+Poytug‘		UZ	Andijan Region	40.898	72.245	26
+Podil		UA	Kyiv City	50.469	30.516	26
+Ponmundam		IN	Kerala	10.954	75.947	26
+Poranki		IN	Andhra Pradesh	16.478	80.708	26
+Pottaneri Nallakavundanpatti		IN	Tamil Nadu	11.804	77.857	25
+Ponca City		US	Oklahoma	36.707	-97.086	25
+Porta		ES	Catalonia	41.435	2.179	25
+Poxoréu		BR	Mato Grosso	-15.837	-54.389	25
+Porto Calvo		BR	Alagoas	-9.045	-35.398	25
+Poukham Un		SN	Fatick	14.358	-16.412	24
+Poukham Un	PoukhamUn	SN	Fatick	14.358	-16.412	24
+Poppenbüttel		DE	Hamburg	53.659	10.085	24
+Poppenbüttel	Poppenbuettel	DE	Hamburg	53.659	10.085	24
+Porto Franco		BR	Maranhão	-6.338	-47.399	24
+Pompei		IT	Campania	40.746	14.497	24
+Poço Verde		BR	Sergipe	-10.708	-38.183	24
+Pout		SN	Thies	14.771	-17.061	24
+Poggioreale		IT	Campania	40.865	14.289	24
+Porto de Mós		PT	Faro	37.085	-8.684	24
+Pokaran		IN	Rajasthan	26.920	71.916	24
+Portlaoise		IE	Leinster	53.034	-7.300	23
+Podunajské Biskupice		SK	Bratislava Region	48.132	17.210	23
+Ponedera		CO	Atlántico	10.643	-74.754	23
+Pontinha		PT	Lisbon	38.768	-9.199	23
+Pontbuiten		SR	Wanica District	5.788	-55.209	23
+Ponteareas		ES	Galicia	42.175	-8.504	23
+Pooler		US	Georgia	32.115	-81.247	23
+Polasara		IN	Odisha	19.694	84.814	23
+Posillipo		IT	Campania	40.813	14.200	23
+Ponda		IN	Goa	15.403	74.015	23
+Pottstown		US	Pennsylvania	40.245	-75.650	23
+Potters Bar		GB	England	51.694	-0.178	23
+Porto Grande		BR	Amapá	0.713	-51.413	22
+Port Hueneme		US	California	34.148	-119.195	22
+Portalegre		PT	Portalegre	39.294	-7.431	22
+Pomezia		IT	Lazio	41.669	12.501	22
+Porto Sant'Elpidio		IT	The Marches	43.253	13.760	22
+Posto da Mata		BR	Bahia	-17.886	-39.859	22
+Polichalur		IN	Tamil Nadu	12.989	80.142	22
+Poggibonsi		IT	Tuscany	43.471	11.148	22
+Porac		PH	Central Luzon	15.071	120.542	22
+Porto Torres		IT	Sardinia	40.834	8.405	22
+Polkowice		PL	Lower Silesia	51.504	16.073	22
+Portsmouth		US	New Hampshire	43.077	-70.758	22
+Porte Saint-Martin		FR	Île-de-France	48.872	2.360	21
+Porto Real		BR	Rio de Janeiro	-22.420	-44.290	21
+Polonne		UA	Khmelnytskyi	50.119	27.509	21
+Port Alberni		CA	British Columbia	49.241	-124.803	21
+Portsmouth		US	Ohio	38.732	-82.998	20
+Potim		BR	São Paulo	-22.843	-45.251	20
+Pontarlier		FR	Bourgogne-Franche-Comté	46.903	6.355	20
+Pompéia		BR	São Paulo	-22.109	-50.172	20
+Porto Real do Colégio		BR	Alagoas	-10.186	-36.840	20
+Ponta Delgada		PT	Azores	37.740	-25.669	20
+Portslade		GB	England	50.843	-0.216	20
+Powai		IN	Maharashtra	19.116	72.905	20
+Poulton-le-Fylde		GB	England	53.833	-2.983	20
+Pokok Sena		MY	Kedah	6.171	100.519	20
+Podporozh’ye		RU	Leningradskaya Oblast'	60.910	34.162	20
+Poperinge		BE	Flanders	50.854	2.727	20
+Pontedera		IT	Tuscany	43.661	10.631	20
+Polonuevo		CO	Atlántico	10.777	-74.853	19
+Poggiomarino		IT	Campania	40.801	14.541	19
+Port Angeles		US	Washington	48.118	-123.431	19
+Popasna		UA	Luhansk	48.632	38.371	19
+Point Fortin		TT	Point Fortin	10.174	-61.684	19
+Porta Palazzo		IT	Piedmont	45.077	7.684	19
+Porto Acre		BR	Acre	-9.588	-67.532	19
+Pocinhos		BR	Paraíba	-7.077	-36.061	19
+Point Pleasant		US	New Jersey	40.083	-74.068	19
+Potirendaba		BR	São Paulo	-21.043	-49.377	18
+Pottanūr		IN	Tamil Nadu	11.110	77.989	18
+Port Colborne		CA	Ontario	42.900	-79.233	18
+Pozzallo		IT	Sicily	36.730	14.847	18
+Polohy		UA	Zaporizhzhia	47.479	36.255	18
+Povorino		RU	Voronezh Oblast	51.198	42.246	18
+Pontalina		BR	Goiás	-17.525	-49.447	18
+Porciúncula		BR	Rio de Janeiro	-20.963	-42.041	18
+Portsmouth		US	Rhode Island	41.602	-71.250	18
+Pozoblanco		ES	Andalusia	38.379	-4.848	18
+Port Melbourne		AU	Victoria	-37.840	144.942	18
+Porriño		ES	Galicia	42.162	-8.620	17
+Portogruaro		IT	Veneto	45.781	12.841	17
+Pombal		PT	Leiria	39.917	-8.628	17
+Polyarnyy		RU	Murmansk	69.203	33.437	17
+Poptún		GT	Petén	16.331	-89.417	17
+Poplar Bluff		US	Missouri	36.757	-90.393	17
+Pollença		ES	Balearic Islands	39.877	3.016	17
+Poção de Pedras		BR	Maranhão	-4.752	-44.944	17
+Pouso Redondo		BR	Santa Catarina	-27.258	-49.934	17
+Pokachi		RU	Khanty-Mansia	61.720	75.368	17
+Porteiras		BR	Ceará	-7.535	-39.118	17
+Poio		ES	Galicia	42.448	-8.686	17
+Polo Nord		IT	Piedmont	45.055	7.649	17
+Point Breeze		US	Pennsylvania	39.933	-75.178	17
+Pozo Almonte		CL	Tarapacá	-20.256	-69.786	17
+Požega		HR	Požega-Slavonia	45.340	17.685	17
+Porathissery		IN	Kerala	10.376	76.201	17
+Pontivy		FR	Brittany	48.068	-2.966	17
+Porta Romana		IT	Lombardy	45.450	9.205	17
+Poronaysk		RU	Sakhalin Oblast	49.220	143.091	17
+Porto Empedocle		IT	Sicily	37.289	13.525	17
+Popovo		BG	Targovishte	43.350	26.233	17
+Poço Fundo		BR	Minas Gerais	-21.781	-45.965	16
+Portland		US	Texas	27.877	-97.324	16
+Pohjois-Hervanta		FI	Pirkanmaa	61.453	23.847	16
+Port-de-Bouc		FR	Provence-Alpes-Côte d'Azur	43.407	4.981	16
+Pont-à-Celles		BE	Wallonia	50.505	4.369	16
+Pokrov		RU	Vladimir Oblast	55.918	39.172	16
+Port Washington		US	New York	40.826	-73.698	16
+Pok Hong		HK	Sha Tin	22.376	114.196	16
+Porthcawl		GB	Wales	51.479	-3.704	16
+Ponders End		GB	England	51.645	-0.047	16
+Porto San Giorgio		IT	The Marches	43.178	13.794	16
+Ponmana		IN	Tamil Nadu	8.355	77.328	16
+Port Richmond		US	New York	40.633	-74.137	15
+Pont-à-Mousson		FR	Grand Est	48.907	6.056	15
+Port Hedland		AU	Western Australia	-20.312	118.611	15
+Popeşti-Leordeni		RO	Ilfov	44.383	26.167	15
+Poděbrady		CZ	Central Bohemia	50.142	15.119	15
+Pointe-à-Pitre		GP	Guadeloupe	16.236	-61.535	15
+Pokola		CG	Sangha	1.405	16.318	15
+Pochep		RU	Bryansk Oblast	52.933	33.447	15
+Polyarnyye Zori		RU	Murmansk	67.366	32.498	15
+Porte Saint-Denis		FR	Île-de-France	48.874	2.352	15
+Poblacion, San Felipe		PH	Central Luzon	15.062	120.070	15
+Pomáz		HU	Pest County	47.642	19.028	15
+Póvoa de Santo Adrião		PT	Lisbon	38.800	-9.167	15
+Portswood		GB	England	50.927	-1.390	15
+Powder Springs		US	Georgia	33.860	-84.684	15
+Ponto Novo		BR	Bahia	-10.863	-40.134	15
+Pocking		DE	Bavaria	48.401	13.313	15
+Pôrto Barra do Ivinheima		BR	Mato Grosso do Sul	-22.967	-53.667	15
+Port Antonio		JM	Portland Parish	18.179	-76.452	14
+Pong		TH	Phayao	19.149	100.275	14
+Poynton		GB	England	53.350	-2.117	14
+Port Glasgow		GB	Scotland	55.935	-4.689	14
+Pont-Viau		CA	Quebec	45.572	-73.686	14
+Polonnaruwa		LK	North Central Province	7.940	81.003	14
+Port Pirie		AU	South Australia	-33.192	138.017	14
+Porto Salvo		PT	Lisbon	38.723	-9.305	14
+Port Lincoln		AU	South Australia	-34.726	135.874	14
+Pottsville		US	Pennsylvania	40.686	-76.195	14
+Pont-Sainte-Maxence		FR	Hauts-de-France	49.302	2.605	14
+Pointe-Saint-Charles		CA	Quebec	45.481	-73.555	14
+Pomorie		BG	Burgas	42.563	27.630	14
+Ponsacco		IT	Tuscany	43.623	10.627	14
+Poté		BR	Minas Gerais	-17.807	-41.786	14
+Porto Viro		IT	Veneto	45.027	12.218	14
+Podolí		CZ	Prague	50.055	14.420	14
+Port Orchard		US	Washington	47.540	-122.636	14
+Pospelikha		RU	Altai Krai	51.950	81.767	14
+Poncitlán		MX	Jalisco	20.381	-102.924	14
+Poortje		ZA	Gauteng	-26.460	27.767	13
+Polignano a Mare		IT	Apulia	40.992	17.221	13
+Portage la Prairie		CA	Manitoba	49.973	-98.293	13
+Port Kennedy		AU	Western Australia	-32.373	115.751	13
+Powell River		CA	British Columbia	49.833	-124.524	13
+Porcia		IT	Friuli Venezia Giulia	45.963	12.616	13
+Polazna		RU	Perm Krai	58.292	56.416	13
+Pochampalli		IN	Telangana	17.349	78.823	13
+Powell		US	Ohio	40.158	-83.075	13
+Pornic		FR	Pays de la Loire	47.116	-2.103	13
+Porto Murtinho		BR	Mato Grosso do Sul	-21.699	-57.883	13
+Port Augusta		AU	South Australia	-32.496	137.773	13
+Port Neches		US	Texas	29.991	-93.959	13
+Portland		GB	England	50.567	-2.445	13
+Ponnamarāvati		IN	Tamil Nadu	10.280	78.536	13
+Pondūru		IN	Andhra Pradesh	18.350	83.756	13
+Poiana Mare		RO	Dolj	43.917	23.067	13
+Pola de Siero		ES	Asturias	43.392	-5.663	13
+Port Hope		CA	Ontario	44.017	-78.400	13
+Pokrovskoye		RU	Rostov	47.414	38.899	13
+Porto Alegre do Norte		BR	Mato Grosso	-10.877	-51.633	13
+Poço das Trincheiras		BR	Alagoas	-9.312	-37.286	13
+Port Lavaca		US	Texas	28.615	-96.626	12
+Poço Branco		BR	Rio Grande do Norte	-5.623	-35.663	12
+Portland		US	Tennessee	36.582	-86.516	12
+Pocrí		PA	Coclé	8.256	-80.546	12
+Polāia Kalān		IN	Madhya Pradesh	23.212	76.553	12
+Port Saint John		US	Florida	28.477	-80.789	12
+Porto Walter		BR	Acre	-8.269	-72.744	12
+Port Victoria		KE	Busia County	0.098	33.972	12
+Ponte San Nicolò		IT	Veneto	45.367	11.923	12
+Potts Point		AU	New South Wales	-33.867	151.226	12
+Ponnampatti		IN	Tamil Nadu	10.367	78.396	12
+Ponthierry		FR	Île-de-France	48.534	2.544	12
+Port Royal		US	South Carolina	32.379	-80.693	12
+Powstańców Śląskich Zachód-Centrum Południow		PL	Lower Silesia	51.096	17.018	12
+Poranga		BR	Ceará	-4.745	-40.926	12
+Poquoson		US	Virginia	37.122	-76.346	12
+Porto		BR	Piauí	-3.893	-42.710	12
+Portales		US	New Mexico	34.186	-103.334	12
+Pößneck		DE	Thuringia	50.694	11.592	12
+Pößneck	Poessneck	DE	Thuringia	50.694	11.592	12
+Pogranichnyy		RU	Primorye	44.410	131.378	12
+Porkhov		RU	Pskov Oblast	57.765	29.556	12
+Pollena Trocchia		IT	Campania	40.851	14.379	12
+Porto-Vecchio		FR	Corsica	41.591	9.279	12
+Policoro		IT	Basilicate	40.213	16.678	12
+Pontiac		US	Illinois	40.881	-88.630	12
+Pochinki		RU	Nizhny Novgorod Oblast	54.701	44.858	12
+Porecatu		BR	Paraná	-22.756	-51.379	12
+Podor		SN	Saint-Louis	16.649	-14.961	12
+Poing		DE	Bavaria	48.170	11.819	12
+Port Washington		US	Wisconsin	43.387	-87.876	12
+Potreddipalli		IN	Telangana	17.588	78.080	12
+Portachuelo		BO	Santa Cruz Department	-17.354	-63.396	11
+Powstańców Śląskich Wschód		PL	Lower Silesia	51.092	17.025	11
+Poll		DE	North Rhine-Westphalia	50.913	6.991	11
+Ponte San Pietro		IT	Lombardy	45.706	9.591	11
+Pogar		RU	Bryansk Oblast	52.553	33.260	11
+Pontecagnano		IT	Campania	40.644	14.876	11
+Pompton Lakes		US	New Jersey	41.005	-74.291	11
+Poomangalam		IN	Kerala	10.311	76.193	11
+Porto Novo		CV	Porto Novo	17.020	-25.065	11
+Pola de Lena		ES	Asturias	43.161	-5.829	11
+Ponte de Sôr		PT	Portalegre	39.250	-8.010	11
+Ponto dos Volantes		BR	Minas Gerais	-16.753	-41.504	11
+Pomoca		MX	Tabasco	18.050	-92.931	11
+Porto Tolle		IT	Veneto	44.950	12.325	11
+Ponte Serrada		BR	Santa Catarina	-26.872	-52.016	11
+Pokrovka		RU	Primorye	43.951	131.638	11
+Pornichet		FR	Pays de la Loire	47.267	-2.338	11
+Porto Firme		BR	Minas Gerais	-20.673	-43.084	11
+Pozantı		TR	Adana	37.428	34.872	11
+Poção		BR	Pernambuco	-8.186	-36.705	10
+Poyya		IN	Kerala	10.210	76.255	10
+Porangaba		BR	São Paulo	-23.176	-48.125	10
+Portage		US	Wisconsin	43.539	-89.463	10
+Porto Recanati		IT	The Marches	43.433	13.662	10
+Ponzano		IT	Veneto	45.715	12.204	10
+Pototan		PH	Western Visayas	10.944	122.635	10
+Potosí		CO	Nariño	0.807	-77.572	10
+Porto Esperidião		BR	Mato Grosso	-15.853	-58.460	10
+Ponteland		GB	England	55.050	-1.745	10
+Port Salerno		US	Florida	27.144	-80.201	10
+Pogo		CI	Savanes District	10.437	-5.631	10
+Poniatowa		PL	Lublin	51.180	22.131	10
+Poulsbo		US	Washington	47.736	-122.647	10
+Pont-Saint-Esprit		FR	Occitanie	44.257	4.648	10
+Polýgyros		GR	Central Macedonia	40.377	23.441	10
+Pokotylivka		UA	Kharkiv	49.913	36.175	10
+Porto Xavier		BR	Rio Grande do Sul	-27.906	-55.138	10
+Pontassieve		IT	Tuscany	43.775	11.431	10
+Pokrovske		UA	Dnipropetrovsk	47.981	36.234	10
+Poienile de sub Munte		RO	Maramureş	47.817	24.433	10
+Portet-sur-Garonne		FR	Occitanie	43.523	1.405	10
+Pokrovsk		RU	Sakha	61.479	129.139	10
+Podu Iloaiei		RO	Iași County	47.217	27.267	10
+Portovelo		EC	El Oro	-3.716	-79.619	10
+Pohjois-Haaga		FI	Uusimaa	60.227	24.896	10
+Potsdam		US	New York	44.670	-74.981	10
+Polistena		IT	Calabria	38.405	16.073	10
+Pont-Audemer		FR	Normandy	49.350	0.517	10
+Polesworth		GB	England	52.620	-1.610	10
+Pohrebyshche		UA	Vinnytsia	49.485	29.260	10
+Porto do Son		ES	Galicia	42.725	-9.005	10
+Postojna		SI	Municipality of Postojna	45.774	14.215	10
+Poli		TZ	Arusha	-3.361	36.818	10
+Port Perry		CA	Ontario	44.107	-78.944	10
+Porto de Pedras		BR	Alagoas	-9.158	-35.295	10
+Pont-du-Château		FR	Auvergne-Rhône-Alpes	45.798	3.248	9
+Portland		AU	Victoria	-38.346	141.603	9
+Port Townsend		US	Washington	48.117	-122.761	9
+Pochinok		RU	Smolensk Oblast	54.405	32.439	9
+Portmarnock		IE	Leinster	53.423	-6.138	9
+Pokoynoye		RU	Stavropol Kray	44.810	44.252	9
+Podstrana		HR	Split-Dalmatia	43.487	16.550	9
+Pola de Laviana		ES	Asturias	43.245	-5.563	9
+Poumbly		CI	Montagnes	7.359	-7.205	9
+Portola Hills		US	California	33.679	-117.631	9
+Pontarddulais		GB	Wales	51.714	-4.039	9
+Polička		CZ	Pardubice Region	49.715	16.265	9
+Point Chevalier		NZ	Auckland	-36.863	174.705	9
+Pontonnyy		RU	St. Petersburg	59.787	30.615	9
+Povolzhskiy		RU	Samara Oblast	53.585	49.763	9
+Porto Santo Stefano		IT	Tuscany	42.438	11.115	9
+Pong Nam Ron		TH	Chanthaburi	12.905	102.264	9
+Poreč		HR	Istria	45.226	13.595	9
+Potengi		BR	Ceará	-7.091	-40.027	9
+Pomichna		UA	Kirovohrad	48.240	31.409	9
+Poteau		US	Oklahoma	35.054	-94.624	9
+Pont-Rouge		CA	Quebec	46.755	-71.696	9
+Poręba		PL	Silesia	50.488	19.339	9
+Potanino		RU	Chelyabinsk	55.179	61.622	9
+Pomuch		MX	Campeche	20.137	-90.174	9
+Połczyn-Zdrój		PL	West Pomerania	53.764	16.096	9
+Pobiedziska		PL	Greater Poland	52.478	17.288	9
+Portes-lès-Valence		FR	Auvergne-Rhône-Alpes	44.876	4.874	9
+Poste de Flacq		MU	Flacq	-20.163	57.731	9
+Ponta de Água		CV	Praia	14.936	-23.511	9
+Poponguine		SN	Thies	14.557	-17.114	9
+Port Jervis		US	New York	41.375	-74.693	9
+Podjuchy		PL	West Pomerania	53.362	14.600	9
+Pokrovka		KG	Talas Region	42.736	71.610	9
+Port-Saint-Louis-du-Rhône		FR	Provence-Alpes-Côte d'Azur	43.388	4.804	9
+Pontchâteau		FR	Pays de la Loire	47.439	-2.094	8
+Porterville		ZA	Western Cape	-33.018	18.993	8
+Portugal Cove-St. Phillip’s		CA	Newfoundland and Labrador	47.629	-52.848	8
+Ponte a Ema		IT	Tuscany	43.740	11.298	8
+Portstewart		GB	Northern Ireland	55.181	-6.714	8
+Popeşti		RO	Bihor County	47.233	22.417	8
+Pocrane		BR	Minas Gerais	-19.620	-41.637	8
+Port Mathurin		MU	Rodrigues	-19.683	63.417	8
+Polgár		HU	Hajdú-Bihar	47.867	21.117	8
+Pocklington		GB	England	53.933	-0.781	8
+Potoci		BA	Federation of B&H	43.410	17.879	8
+Potlogi		RO	Dâmbovița County	44.550	25.583	8
+Portoferraio		IT	Tuscany	42.812	10.313	8
+Pol-e Sefīd		IR	Māzandarān	36.118	53.055	8
+Portlethen		GB	Scotland	57.069	-2.132	8
+Połaniec		PL	Świętokrzyskie	50.433	21.281	8
+Policarpa		CO	Nariño	1.628	-77.460	8
+Poplar		GB	England	51.511	-0.016	8
+Pogliano Milanese		IT	Lombardy	45.538	8.994	8
+Pöytyä		FI	Southwest Finland	60.767	22.667	8
+Pöytyä	Poeytyae	FI	Southwest Finland	60.767	22.667	8
+Pontecorvo		IT	Lazio	41.459	13.666	8
+Poduri		RO	Bacău County	46.467	26.533	8
+Ponte nelle Alpi		IT	Veneto	46.181	12.283	8
+Ponte nelle Alpi	Ponte nell'Alpi	IT	Veneto	46.181	12.283	8
+Port Maria		JM	Saint Mary Parish	18.368	-76.889	8
+Podvirky		UA	Kharkiv	49.980	36.092	8
+Popcorn House		CA	Ontario	43.420	-80.299	8
+Ponte Cingoli		IT	Lombardy	45.598	10.107	8
+Pontevedra		PH	Western Visayas	10.375	122.868	8
+Poggio A Caiano		IT	Tuscany	43.814	11.052	8
+Port Elgin		CA	Ontario	44.436	-81.390	8
+Pottōr		IN	Kerala	10.579	76.203	8
+Ponte Alta do Tocantins		BR	Tocantins	-10.744	-47.536	8
+Port Jefferson		US	New York	40.946	-73.069	8
+Poddębice		PL	Łódź Voivodeship	51.893	18.957	8
+Port Jefferson Station		US	New York	40.925	-73.047	8
+Polessk		RU	Kaliningrad Oblast	54.862	21.103	8
+Portarlington		IE	Leinster	53.162	-7.191	8
+Pogoanele		RO	Buzău County	44.917	27.000	8
+Pointe-Noire		GP	Guadeloupe	16.232	-61.789	8
+Pongro		KH	Kratie	12.257	105.922	8
+Pochayiv		UA	Ternopil	50.004	25.509	8
+Podgornoye		RU	Voronezh Oblast	51.736	39.148	8
+Pope Air Force Base (historical)		US	North Carolina	35.171	-79.010	8
+Port Wentworth		US	Georgia	32.149	-81.163	8
+Powdersville		US	South Carolina	34.792	-82.493	8
+Portalegre		BR	Rio Grande do Norte	-6.024	-37.988	8
+Porto Potenza Picena		IT	The Marches	43.358	13.697	8
+Pointe aux Piments		MU	Pamplemousses	-20.065	57.523	8
+Potsdam West		DE	Brandenburg	52.388	13.023	8
+Povarovo		RU	Moscow Oblast	56.067	37.050	8
+Pont Rouge		CA	Quebec	48.883	-72.082	8
+Portomaggiore		IT	Emilia-Romagna	44.698	11.808	7
+Portico di Caserta		IT	Campania	41.056	14.280	7
+Poshnjë		AL	Berat County	40.780	19.844	7
+Posadas		ES	Andalusia	37.802	-5.107	7
+Postbauer-Heng		DE	Bavaria	49.305	11.357	7
+Porto Cristo		ES	Balearic Islands	39.540	3.333	7
+Pontal do Araguaia		BR	Mato Grosso	-15.907	-52.257	7
+Po‘loti		UZ	Qashqadaryo	39.034	65.729	7
+Pompano Beach Highlands		US	Florida	26.283	-80.107	7
+Pooraka		AU	South Australia	-34.825	138.626	7
+Pomona		US	New Jersey	39.478	-74.575	7
+Poninka		UA	Khmelnytskyi	50.184	27.528	7
+Pointe-du-Lac		CA	Quebec	48.500	-71.782	7
+Poltavka		RU	Omsk Oblast	54.363	71.762	7
+Ponchatoula		US	Louisiana	30.439	-90.441	7
+Polýkastro		GR	Central Macedonia	40.994	22.569	7
+Pótam		MX	Sonora	27.626	-110.418	7
+Ponte		PT	Braga	41.471	-8.330	7
+Pohjois-Tapiola		FI	Uusimaa	60.187	24.797	7
+Poyarkovo		RU	Amur Oblast	49.625	128.650	7
+Portage Lakes		US	Ohio	41.007	-81.527	7
+Polanica-Zdrój		PL	Lower Silesia	50.404	16.513	7
+Port Wallace		CA	Nova Scotia	44.699	-63.548	7
+Porcuna		ES	Andalusia	37.871	-4.185	7
+Pontcharra		FR	Auvergne-Rhône-Alpes	45.436	6.018	7
+Pontevico		IT	Lombardy	45.273	10.092	7
+Potiraguá		BR	Bahia	-15.595	-39.877	7
+Poshekhon’ye		RU	Yaroslavl Oblast	58.499	39.135	7
+Port Edward		ZA	KwaZulu-Natal	-31.051	30.228	7
+Pollock Pines		US	California	38.762	-120.586	7
+Porvenir		CL	Region of Magallanes	-53.296	-70.366	7
+Pont-l'Abbé		FR	Brittany	47.867	-4.224	7
+Popricani		RO	Iași County	47.300	27.517	7
+Porcari		IT	Tuscany	43.842	10.616	7
+Poiana Lacului		RO	Arges	44.817	24.733	7
+Pottsville		AU	New South Wales	-28.387	153.559	7
+Poirino		IT	Piedmont	44.920	7.845	7
+Portrush		GB	Northern Ireland	55.196	-6.649	7
+Porrentruy		CH	Jura	47.417	7.076	7
+Podzvizd		BA	Federation of B&H	45.174	15.874	7
+Ponciano Arriaga		MX	San Luis Potosí	22.262	-98.590	7
+Ponoka		CA	Alberta	52.677	-113.581	7
+Podgorenskiy		RU	Voronezh Oblast	50.410	39.642	7
+Port Haney		CA	British Columbia	49.212	-122.605	7
+Ponot		PH	Zamboanga Peninsula	8.452	123.022	7
+Pondarkanali		IN	Jharkhand	23.770	86.352	7
+Polch		DE	Rheinland-Pfalz	50.300	7.313	7
+Pouso Alto		BR	Minas Gerais	-22.194	-44.972	7
+Polgárdi		HU	Fejér	47.061	18.302	7
+Polonoling		PH	Soccsksargen	6.285	124.969	7
+Poletayevo		RU	Chelyabinsk	55.034	61.114	7
+Port-Cartier		CA	Quebec	50.033	-66.865	7
+Porkolam		IN	Kerala	10.677	76.069	7
+Ponto Belo		BR	Espírito Santo	-18.124	-40.541	6
+Ponteranica		IT	Lombardy	45.732	9.652	6
+Powell		US	Wyoming	44.754	-108.757	6
+Pocahontas		US	Arkansas	36.261	-90.971	6
+Port Arthur		FI	Southwest Finland	60.447	22.242	6
+Poretskoye		RU	Chuvash Republic	55.197	46.329	6
+Pontinia		IT	Lazio	41.411	13.043	6
+Posoltega		NI	Chinandega Department	12.544	-86.980	6
+Poisy		FR	Auvergne-Rhône-Alpes	45.921	6.064	6
+Pointe-Calumet		CA	Quebec	45.500	-73.966	6
+Pona-Vahi		CI	Montagnes	6.947	-7.161	6
+Pöttmes		DE	Bavaria	48.584	11.088	6
+Podari		RO	Dolj	44.250	23.783	6
+Poputnaya		RU	Krasnodar Krai	44.513	41.439	6
+Posušje		BA	Federation of B&H	43.473	17.326	6
+Podbořany		CZ	Ústí nad Labem Region	50.229	13.412	6
+Polanowice-Poświętne-Ligota		PL	Lower Silesia	51.160	17.039	6
+Portland		US	Indiana	40.434	-84.978	6
+Polinyà		ES	Catalonia	41.550	2.150	6
+Polyany		RU	Ryazan Oblast	54.718	39.829	6
+Pontoglio		IT	Lombardy	45.569	9.853	6
+Pontasserchio		IT	Tuscany	43.780	10.417	6
+Potiretama		BR	Ceará	-5.724	-38.156	6
+Pohořelice		CZ	South Moravian	48.981	16.524	6
+Ponnampet		IN	Karnataka	12.145	75.945	6
+Povegliano Veronese		IT	Veneto	45.347	10.881	6
+Popilnia		UA	Zhytomyr Oblast	49.953	29.453	6
+Ponte Sasso		IT	The Marches	43.799	13.095	6
+Porto de Mós		PT	Leiria	39.602	-8.818	6
+Potcoava		RO	Olt	44.483	24.650	6
+Port el Kantaoui		TN	Sousse Governorate	35.892	10.594	6
+Port-La Nouvelle		FR	Occitanie	43.018	3.050	6
+Posen		US	Illinois	41.632	-87.681	6
+Poyracık		TR	İzmir Province	39.087	27.351	6
+Poşta Câlnău		RO	Buzău County	45.233	26.850	6
+Porco		BO	Potosí Department	-21.053	-66.430	6
+Port Clinton		US	Ohio	41.512	-82.938	6
+Porto Rico do Maranhão		BR	Maranhão	-1.860	-44.586	6
+Poladpur		IN	Maharashtra	17.984	73.464	6
+Pontotoc		US	Mississippi	34.248	-88.999	6
+Pol-e Sharqī		IR	Hormozgan	27.009	55.739	6
+Port Saint John’s		ZA	Eastern Cape	-31.623	29.545	6
+Porus		JM	Manchester	18.035	-77.412	6
+Pouzauges		FR	Pays de la Loire	46.782	-0.838	6
+Podenzano		IT	Emilia-Romagna	44.955	9.683	6
+Port de Pollença		ES	Balearic Islands	39.907	3.081	6
+Post-Volynskyi		UA	Kyiv City	50.417	30.428	6
+Pobuzke		UA	Kirovohrad	48.160	30.592	6
+Ponan		CI	Montagnes	5.903	-7.477	6
+Poggiardo		IT	Apulia	40.053	18.378	6
+Portland		US	Connecticut	41.573	-72.641	6
+Podhum		BA	Federation of B&H	43.723	16.999	6
+Poeldijk		NL	South Holland	52.024	4.219	6
+Pontyclun		GB	Wales	51.522	-3.391	6
+Poggio Rusco		IT	Lombardy	44.967	11.104	6
+Pöcking		DE	Bavaria	47.967	11.300	6
+Poli		CM	North	8.476	13.241	6
+Point Vernon		AU	Queensland	-25.257	152.817	6
+Porto dos Gaúchos		BR	Mato Grosso	-11.535	-57.414	6
+Polski Trambesh		BG	Veliko Tarnovo	43.372	25.635	6
+Pontoon Beach		US	Illinois	38.732	-90.080	6
+Potomac Mills		US	Virginia	38.646	-77.294	6
+Poloni		BR	São Paulo	-20.785	-49.824	6
+Ponsonby		NZ	Auckland	-36.850	174.733	6
+Portuário do Igarapé da Fortaleza		BR	Amapá	0.051	-51.126	6
+Podoleni		RO	Neamț County	46.800	26.617	6
+Port-Louis		GP	Guadeloupe	16.417	-61.530	6
+Poiares		PT	Coimbra	40.210	-8.257	6
+Polillo		PH	Calabarzon	14.717	121.949	6
+Pottenstein		DE	Bavaria	49.771	11.408	6
+Pont-Évêque		FR	Auvergne-Rhône-Alpes	45.532	4.909	5
+Pordic		FR	Brittany	48.571	-2.817	5
+Pommelsbrunn		DE	Bavaria	49.504	11.511	5
+Pozo del Molle		AR	Cordoba	-32.021	-62.919	5
+Pozo Alcón		ES	Andalusia	37.703	-2.934	5
+Podgornyy		RU	Krasnoyarsk Krai	53.848	92.850	5
+Popoli		IT	Abruzzo	42.169	13.830	5
+Pontenure		IT	Emilia-Romagna	44.998	9.791	5
+Post		US	Texas	33.191	-101.379	5
+Point Hill		JM	Saint Catherine Parish	18.090	-77.108	5
+Pompey		FR	Grand Est	48.769	6.126	5
+Podgornaya		RU	Stavropol Kray	44.203	43.430	5
+Poland		US	Maine	44.061	-70.394	5
+Poggio Renatico		IT	Emilia-Romagna	44.766	11.487	5
+Polná		CZ	Vysocina	49.487	15.719	5
+Pos Chiquito		AW		12.465	-69.962	5
+Pojo		FI	Uusimaa	60.096	23.528	5
+Poiana Câmpina		RO	Prahova	45.127	25.711	5
+Pocora		CR	Limón Province	10.172	-83.603	5
+Porto do Mangue		BR	Rio Grande do Norte	-5.068	-36.782	5
+Potosí		NI	Rivas Department	11.494	-85.857	5
+Pozo de Gamboa		MX	Zacatecas	22.949	-102.571	5
+Pontremoli		IT	Tuscany	44.375	9.879	5
+Poolesville		US	Maryland	39.146	-77.417	5
+Polla		IT	Campania	40.514	15.497	5
+Poltár		SK	Banská Bystrica Region	48.431	19.794	5
+Pocitos		MX	Aguascalientes	21.922	-102.335	5
+Ponggae-dong		KR	Jeju-do	33.491	126.594	5
+Pont-Sainte-Marie		FR	Grand Est	48.318	4.094	5
+Poiana Teiului		RO	Neamț County	47.100	25.967	5
+Poplar Grove		US	Illinois	42.368	-88.822	5
+Poringland		GB	England	52.568	1.350	5
+Port Allen		US	Louisiana	30.452	-91.210	5
+Pottendorf		AT	Lower Austria	47.900	16.383	5
+Põlva		EE	Põlvamaa	58.060	27.069	5
+Pont-Saint-Martin		FR	Pays de la Loire	47.124	-1.585	5
+Pons		FR	New Aquitaine	45.580	-0.548	5
+Pound Ridge		US	New York	41.209	-73.575	5
+Polovinnoye		RU	Kurgan Oblast	54.791	65.990	5
+Port d'Alcúdia		ES	Balearic Islands	39.842	3.133	5
+Ponte nelle Alpi-Polpet		IT	Veneto	46.188	12.278	5
+Podu Turcului		RO	Bacău County	46.200	27.383	5
+Pokeno		NZ	Waikato Region	-37.245	175.020	5
+Pozzuolo Martesana		IT	Lombardy	45.514	9.456	5
+Polmont		GB	Scotland	55.990	-3.707	5
+Porreres		ES	Balearic Islands	39.514	3.022	5
+Podgornoye		RU	Tomsk Oblast	57.788	82.652	5
+Port Isabel		US	Texas	26.073	-97.209	5
+Pokrovo-Prigorodnoye		RU	Tambov Oblast	52.683	41.423	5
+Port Kembla		AU	New South Wales	-34.482	150.901	5
+Póvoa de Lanhoso		PT	Braga	41.576	-8.270	5
+Poindimié		NC	North Province	-20.937	165.331	5
+Pochayna		UA	Kyiv City	50.488	30.499	5
+Ponte Felcino		IT	Umbria	43.130	12.449	5
+Pototano		ID	West Nusa Tenggara	-8.413	117.481	5
+Pont-de-Roide		FR	Bourgogne-Franche-Comté	47.387	6.768	5
+Pornainen		FI	Uusimaa	60.476	25.375	5
+Potoru		SL	Southern Province	7.506	-11.479	5
+Postoloprty		CZ	Ústí nad Labem Region	50.360	13.703	5
+Porter		US	Indiana	41.616	-87.074	5
+Potton		GB	England	52.129	-0.216	5
+Poienile		RO	Iași County	46.933	27.183	5
+Ponte Buggianese		IT	Tuscany	43.846	10.748	5
+Pottschach		AT	Lower Austria	47.699	16.007	5
+Port Barton		PH	Mimaropa	10.476	119.247	5
+Poncarale		IT	Lombardy	45.461	10.180	5
+Poarta Albă		RO	Constanța County	44.217	28.400	5
+Pont-l'Évêque		FR	Normandy	49.289	0.192	5
+Porto Garibaldi		IT	Emilia-Romagna	44.681	12.237	5
+Poviglio		IT	Emilia-Romagna	44.842	10.539	5
+Polson		US	Montana	47.694	-114.163	5
+Portella di Mare		IT	Sicily	38.073	13.462	5
+Porto		IT	Campania	40.844	14.257	5
+Portland		US	New York	42.380	-79.468	5
+Povo		IT	Trentino-Alto Adige	46.067	11.155	5
+Polotnyany Zavod		RU	Kaluga Oblast	54.721	35.966	5
+Podenii Noi		RO	Prahova	45.117	26.167	5
+Porteña		AR	Cordoba	-31.014	-62.062	5
+Porotto-Cassama		IT	Emilia-Romagna	44.850	11.550	5
+Pont-de-Chéruy		FR	Auvergne-Rhône-Alpes	45.753	5.172	5
+Portola Valley		US	California	37.384	-122.235	5
+Ponyri Vtoryye		RU	Kursk Oblast	52.280	36.225	5
+Portocolom		ES	Balearic Islands	39.416	3.257	5
+Ponso		PH	Bicol Region	13.291	123.517	5
+Poussan		FR	Occitanie	43.489	3.671	5
+Ponazyrevo		RU	Kostroma Oblast	58.358	46.316	5
+Pokrovskoye		RU	Oryol oblast	52.607	36.868	5
+Pollard Meadows		CA	Alberta	53.449	-113.412	5
+Point Pleasant Beach		US	New Jersey	40.091	-74.048	5
+Poroschia		RO	Teleorman County	43.933	25.367	5
+Potrero del Llano		MX	Veracruz	21.073	-97.733	4
+Poiana Crăcăoani		RO	Neamț County	47.067	26.317	4
+Portvendres		FR	Occitanie	42.518	3.106	4
+Pont-Brimé		CI	Bas-Sassandra District	4.842	-6.565	4
+Pomabamba		PE	Ancash	-8.833	-77.467	4
+Ponich’ala		GE	Tbilisi	41.637	44.916	4
+Poplar		US	Pennsylvania	39.965	-75.154	4
+Pont-du-Casse		FR	New Aquitaine	44.230	0.677	4
+Portoscuso		IT	Sardinia	39.207	8.381	4
+Ponte Alta		BR	Santa Catarina	-27.484	-50.380	4
+Pontével		PT	Santarém	39.149	-8.839	4
+Pontirolo Nuovo		IT	Lombardy	45.569	9.569	4
+Poraj		PL	Silesia	50.678	19.215	4
+Pouébo		CI	Lacs District	7.289	-4.719	4
+Port Augusta West		AU	South Australia	-32.486	137.758	4
+Ponte da Barca		PT	Viana do Castelo	41.805	-8.416	4
+Porto Lucena		BR	Rio Grande do Sul	-27.856	-55.016	4
+Popivka		UA	Sumy	51.234	33.114	4
+Potenza Picena		IT	The Marches	43.366	13.622	4
+Polk City		US	Iowa	41.771	-93.713	4
+Poliçan		AL	Berat County	40.612	20.098	4
+Police nad Metují		CZ	Hradec Králové Region	50.537	16.233	4
+Ponte Alta do Bom Jesus		BR	Tocantins	-12.091	-46.479	4
+Ponte Galeria-La Pisana		IT	Lazio	41.846	12.339	4
+Pourrières		FR	Provence-Alpes-Côte d'Azur	43.506	5.735	4
+Pontycymer		GB	Wales	51.611	-3.584	4
+Pockau		DE	Saxony	50.700	13.233	4
+Poligny		FR	Bourgogne-Franche-Comté	46.837	5.705	4
+Point Pleasant		US	West Virginia	38.845	-82.137	4
+Porlezza		IT	Lombardy	46.037	9.129	4
+Ponte Lambro		IT	Lombardy	45.825	9.225	4
+Porto Cesareo		IT	Apulia	40.262	17.899	4
+Ponta do Sol		PT	Madeira	32.680	-17.100	4
+Poneloya		NI	León Department	12.378	-87.042	4
+Poporogi		RO	Teleorman County	44.367	25.183	4
+Poceirão		PT	Santarém	38.831	-8.794	4
+Popola		MX	Yucatán	20.733	-88.237	4
+Podlesnoye		RU	Saratov Oblast	51.816	47.009	4
+Pontorson		FR	Normandy	48.553	-1.508	4
+Popeşti		RO	Iași County	47.150	27.233	4
+Pocomoke City		US	Maryland	38.076	-75.568	4
+Pore		CO	Casanare Department	5.728	-71.993	4
+Pontalinda		BR	São Paulo	-20.441	-50.523	4
+Populina		BR	São Paulo	-19.933	-50.538	4
+Poppenhausen		DE	Bavaria	50.100	10.142	4
+Pont de Vivaux		FR	Provence-Alpes-Côte d'Azur	43.276	5.416	4
+Pozzolo Formigaro		IT	Piedmont	44.799	8.784	4
+Podosinovets		RU	Kirov Oblast	60.276	47.072	4
+Popeşti		RO	Arges	44.767	25.067	4
+Polski Filvarky		UA	Khmelnytskyi	48.676	26.568	4
+Porto Amazonas		BR	Paraná	-25.545	-49.890	4
+Portes de Fer		NC	South Province	-22.258	166.461	4
+Porteirão		BR	Goiás	-17.815	-50.164	4
+Polo		PH	Central Visayas	9.482	123.180	4
+Potrero Grande		PA	Panamá Oeste Province	8.883	-79.830	4
+Pocola		US	Oklahoma	35.231	-94.478	4
+Podbrdo		BA	Srpska	44.442	17.015	4
+Poppel		BE	Flanders	51.446	5.043	4
+Pocerski Pričinović		RS	Central Serbia	44.722	19.707	4
+Poço de José de Moura		BR	Paraíba	-6.575	-38.512	4
+Ponte dell'Olio		IT	Emilia-Romagna	44.868	9.644	4
+Porzuna		ES	Castille-La Mancha	39.146	-4.154	4
+Pollestres		FR	Occitanie	42.638	2.867	4
+Polvijärvi		FI	North Karelia	62.850	29.367	4
+Polvijärvi	Polvijaervi	FI	North Karelia	62.850	29.367	4
+Port Aransas		US	Texas	27.834	-97.061	4
+Poulx		FR	Occitanie	43.909	4.417	4
+Pozo del Tigre		AR	Formosa	-24.898	-60.324	4
+Põltsamaa		EE	Jõgevamaa	58.653	25.971	4
+Poiana		RO	Dâmbovița County	44.567	25.683	4
+Pomarico		IT	Basilicate	40.528	16.527	4
+Portland		US	Michigan	42.869	-84.903	4
+Port Hardy		CA	British Columbia	50.721	-127.492	4
+Pochuta		GT	Chimaltenango	14.544	-91.089	4
+Porąbka		PL	Silesia	49.817	19.218	4
+Podkowa Leśna		PL	Mazovia	52.122	20.727	4
+Potamós		GR	Ionian Islands	39.624	19.878	4
+Pontecurone		IT	Piedmont	44.959	8.933	4
+Poço Dantas		BR	Paraíba	-6.405	-38.497	4
+Pont-Saint-Martin		IT	Aosta Valley	45.595	7.795	4
+Pokrovskoye		RU	Dagestan	43.289	46.665	4
+Podgornoye		RU	Voronezh Oblast	50.430	39.634	4
+Port-à-Piment		HT	Sud	18.250	-74.097	4
+Potala Pastillo		PR	Juana Díaz	17.991	-66.497	4
+Port Monmouth		US	New Jersey	40.430	-74.098	4
+Polanco		PH	Zamboanga Peninsula	8.533	123.362	4
+Port Pirie South		AU	South Australia	-33.198	138.014	4
+Polanka Wielka		PL	Lesser Poland	49.985	19.326	4
+Polje		BA	Federation of B&H	43.880	18.075	4
+Podbrezová		SK	Banská Bystrica Region	48.809	19.526	4
+Podareš		MK	Radovish	41.614	22.542	4
+Pokouagui		CI	Bas-Sassandra District	5.736	-6.727	4
+Poiana		RO	Prahova	45.245	25.663	4
+Pointe La Rue		SC	Pointe La Rue	-4.673	55.513	4
+Ponto Chique		BR	Minas Gerais	-16.631	-45.066	4
+Port Vue		US	Pennsylvania	40.336	-79.870	4
+Port Reading		US	New Jersey	40.565	-74.260	4
+Porters Lake		CA	Nova Scotia	44.738	-63.313	4
+Podkumskiy		RU	Stavropol Kray	44.076	43.210	4
+Pozhva		RU	Perm Krai	59.091	56.090	4
+Point Clare		AU	New South Wales	-33.444	151.327	4
+Pourou		CI	Savanes District	10.402	-6.303	4
+Póros		GR	Attica	37.499	23.454	4
+Port Douglas		AU	Queensland	-16.484	145.467	4
+Poroshkovo		UA	Zakarpattia	48.668	22.753	4
+Popovača		HR	Sisak-Moslavina	45.570	16.625	4
+Portsmouth		DM	Saint John Parish	15.583	-61.456	4
+Porretta Terme		IT	Emilia-Romagna	44.163	10.974	4
+Ponderano		IT	Piedmont	45.538	8.056	4
+Pöchlarn		AT	Lower Austria	48.210	15.213	4
+Pöchlarn	Poechlarn	AT	Lower Austria	48.210	15.213	4
+Poienari		RO	Arges	45.217	25.050	4
+Port Hadlock-Irondale		US	Washington	48.033	-122.785	4
+Pokrovskoye		RU	Sverdlovsk Oblast	56.470	61.609	4
+Pont-Néro		CI	Bas-Sassandra District	4.750	-6.935	4
+Porto Vitória		BR	Paraná	-26.161	-51.232	4
+Pouancé		FR	Pays de la Loire	47.740	-1.176	4
+Pozo Azul		AR	Misiones	-26.346	-54.152	4
+Ponta Garça		PT	Azores	37.717	-25.367	4
+Port Ewen		US	New York	41.905	-73.976	4
+Posterholt		NL	Limburg	51.123	6.035	4
+Polovinnoye		RU	Novosibirsk Oblast	53.757	79.243	4
+Port Erin		IM	Port Erin	54.085	-4.751	4
+Port LaBelle		US	Florida	26.756	-81.405	4
+Ponte di Piave		IT	Veneto	45.719	12.462	4
+Polán		ES	Castille-La Mancha	39.788	-4.168	4
+Pokr Vedi		AM	Ararat	39.903	44.603	4
+Poronin		PL	Lesser Poland	49.338	20.003	4
+Polkton		US	North Carolina	35.008	-80.201	3
+Portarlington		AU	Victoria	-38.115	144.656	3
+Pottsgrove		US	Pennsylvania	40.265	-75.612	3
+Polling		DE	Bavaria	48.217	12.567	3
+Pownal		US	Vermont	42.766	-73.236	3
+Poko		CI	Zanzan District	7.501	-2.960	3
+Polizzi Generosa		IT	Sicily	37.812	14.003	3
+Pogwizdów		PL	Silesia	49.804	18.601	3
+Port Saint Joe		US	Florida	29.812	-85.303	3
+Polesella		IT	Veneto	44.965	11.749	3
+Polichnítos		GR	North Aegean	39.079	26.182	3
+Porosozero		RU	Karelia	62.719	32.727	3
+Poschiavo		CH	Grisons	46.324	10.058	3
+Pongol		PH	Northern Mindanao	8.279	124.748	3
+Poteet		US	Texas	29.041	-98.568	3
+Portopalo di Capo Passero		IT	Sicily	36.682	15.134	3
+Portland Hills		CA	Nova Scotia	44.664	-63.505	3
+Pongaí		BR	São Paulo	-21.736	-49.367	3
+Ponezhukay		RU	Adygeya Republic	44.888	39.386	3
+Pogana		RO	Vaslui County	46.317	27.567	3
+Ponte		IT	Lazio	41.900	12.467	3
+Polop		ES	Valencia	38.623	-0.131	3
+Porto Fuori		IT	Emilia-Romagna	44.406	12.252	3
+Poggio Mirteto		IT	Lazio	42.268	12.688	3
+Poeni		RO	Teleorman County	44.400	25.333	3
+Port Royal		JM	Kingston	17.937	-76.841	3
+Poduri		RO	Mureș County	46.617	24.067	3
+Pomponne		FR	Île-de-France	48.881	2.682	3
+Poppenricht		DE	Bavaria	49.476	11.798	3
+Poblado 10		MX	Veracruz	17.277	-94.452	3
+Poiana Mărului		RO	Brașov County	45.600	25.300	3
+Podgoria		RO	Buzău County	45.418	27.030	3
+Pomezeu		RO	Bihor County	46.783	22.283	3
+Pompiano		IT	Lombardy	45.431	9.989	3
+Ponta do Sol		CV	Ribeira Grande	17.202	-25.092	3
+Pottsville Beach		AU	New South Wales	-28.389	153.566	3
+Pontão		BR	Rio Grande do Sul	-28.059	-52.678	3
+Pofadder		ZA	Northern Cape	-29.128	19.395	3
+Port Fairy		AU	Victoria	-38.385	142.237	3
+Portelândia		BR	Goiás	-17.354	-52.679	3
+Popivka		UA	Poltava	49.452	35.178	3
+Popolnah		MX	Yucatán	20.994	-87.563	3
+Pontelongo		IT	Veneto	45.246	12.026	3
+Poienari		RO	Neamț County	46.888	27.128	3
+Pont-sur-Yonne		FR	Bourgogne-Franche-Comté	48.283	3.202	3
+Pont Canavese		IT	Piedmont	45.421	7.600	3
+Podsineye		RU	Khakasiya Republic	53.666	91.536	3
+Port Glaud		SC	Port Glaud	-4.663	55.418	3
+Pozo de Ibarra		MX	Nayarit	21.866	-105.280	3
+Ponderosa Park		US	Colorado	39.408	-104.651	3
+Polling		DE	Bavaria	47.811	11.132	3
+Ponte Alta do Norte		BR	Santa Catarina	-27.158	-50.464	3
+Port Hawkesbury		CA	Nova Scotia	45.617	-61.356	3
+Port Washington North		US	New York	40.845	-73.702	3
+Pomán		AR	Catamarca	-28.395	-66.218	3
+Pojejena		RO	Caraș-Severin County	44.774	21.579	3
+Porto Rico		BR	Paraná	-22.772	-53.267	3
+Porto Estrela		BR	Mato Grosso	-15.324	-57.227	3
+Portas		ES	Galicia	42.585	-8.656	3
+Porumbacu de Jos		RO	Sibiu County	45.750	24.450	3
+Popeşti		RO	Vâlcea County	45.006	24.077	3
+Ponce Inlet		US	Florida	29.096	-80.937	3
+Portageville		US	Missouri	36.425	-89.700	3
+Poieneşti		RO	Vaslui County	46.617	27.533	3
+Podstepki		RU	Samara Oblast	53.515	49.136	3
+Polloc		PH	Autonomous Region in Muslim Mindanao	7.353	124.221	3
+Poim		RU	Penza Oblast	53.026	43.187	3
+Pochahuizco		MX	Guerrero	17.665	-99.223	3
+Pont-Aven		FR	Brittany	47.855	-3.748	3
+Podgorodnyaya Pokrovka		RU	Orenburg Oblast	51.828	54.987	3
+Pontevedra		PH	Western Visayas	11.481	122.832	3
+Pokosnoye		RU	Irkutsk Oblast	55.526	101.054	3
+Porto Barreiro		BR	Paraná	-25.547	-52.408	3
+Pobednoye		UA	Crimea	45.701	34.448	3
+Pojorâta		RO	Suceava	47.517	25.450	3
+Portneuf		CA	Quebec	46.691	-71.890	3
+Pomona		US	New York	41.167	-74.043	3
+Podhorany		SK	Prešov Region	49.240	20.480	3
+Poyakonda		RU	Murmansk	66.594	32.821	3
+Portland Estates		CA	Nova Scotia	44.664	-63.518	3
+Polopina		PH	Western Visayas	11.207	123.166	3
+Pohlitz		DE	Thuringia	50.665	12.223	3
+Porto Azzurro		IT	Tuscany	42.768	10.397	3
+Popogo		CI	Bas-Sassandra District	4.780	-6.509	3
+Poshtove		UA	Crimea	44.835	33.962	3
+Pottsville		US	Arkansas	35.248	-93.049	3
+Postrer Río		DO	Independencia	18.544	-71.636	3
+Porais		PH	Central Luzon	15.755	121.043	3
+Podkletnoye		RU	Voronezh Oblast	51.587	39.460	3
+Port-Margot		HT	Nord	19.752	-72.430	3
+Poselki		RU	Penza Oblast	53.132	46.503	3
+Pomarance		IT	Tuscany	43.296	10.872	3
+Polong Norte		PH	Ilocos	15.903	120.421	3
+Porthleven		GB	England	50.086	-5.315	3
+Podvinje		HR	Brod-Posavina	45.190	18.027	3
+Polī Ḩājjī		IR	Golestan	37.267	55.190	3
+Podolínec		SK	Prešov Region	49.259	20.536	3
+Pove del Grappa		IT	Veneto	45.798	11.730	3
+Pokak		ID	Central Java	-7.687	110.662	3
+Port Angeles East		US	Washington	48.107	-123.372	3
+Pöttsching		AT	Burgenland	47.804	16.371	3
+Pöttsching	Poettsching	AT	Burgenland	47.804	16.371	3
+Poroszló		HU	Heves County	47.650	20.667	3
+Port-Louis		FR	Brittany	47.706	-3.353	3
+Poświętne		PL	Lower Silesia	51.157	17.029	3
+Poblete		ES	Castille-La Mancha	38.935	-3.981	3
+Pokfulam Gardens		HK	Southern District	22.258	114.138	3
+Polson Park		CA	Ontario	44.232	-76.530	3
+Porohy		UA	Ivano-Frankivsk	48.685	24.252	3
+Polel Diaoubé		SN	Saint-Louis	15.267	-13.000	3
+Point Baker		US	Florida	30.690	-87.054	3
+Potosi		US	Texas	32.329	-99.656	3
+Poplarville		US	Mississippi	30.840	-89.534	3
+Porthmadog		GB	Wales	52.929	-4.131	3
+Podyuga		RU	Arkhangelskaya	61.095	40.865	3
+Pomârla		RO	Botoșani County	48.067	26.317	3
+Polanów		PL	West Pomerania	54.119	16.685	3
+Polomka		SK	Banská Bystrica Region	48.852	19.852	3
+Porto Alegre do Tocantins		BR	Tocantins	-11.609	-47.049	3
+Pont-à-Vendin		FR	Hauts-de-France	50.474	2.889	3
+Poco Sol		CR	Alajuela Province	10.355	-84.653	3
+Portorož		SI	Municipality of Piran	45.514	13.592	3
+Pouillon		FR	New Aquitaine	43.605	-0.996	3
+Podivín		CZ	South Moravian	48.826	16.848	3
+Pontpoint		FR	Hauts-de-France	49.300	2.650	3
+Polverigi		IT	The Marches	43.529	13.383	3
+Pozzonovo		IT	Veneto	45.196	11.792	3
+Porto Ceresio		IT	Lombardy	45.913	8.897	3
+Popo		CI	Savanes District	10.314	-6.320	3
+Pont-de-Larn		FR	Occitanie	43.504	2.406	3
+Pozm-e Tīāb		IR	Sistan and Baluchestan	25.357	60.316	3
+Polovragi		RO	Gorj County	45.183	23.800	3
+Poppleton		US	Maryland	39.291	-76.633	3
+Port de Sóller		ES	Balearic Islands	39.797	2.696	3
+Ponoarele		RO	Mehedinți County	44.974	22.764	3
+Posof		TR	Ardahan	41.511	42.729	3
+Pont-de-Loup		BE	Wallonia	50.417	4.546	3
+Postřelmov		CZ	Olomouc Region	49.908	16.912	3
+Poian		RO	Covasna County	46.067	26.150	3
+Ponticella		IT	Emilia-Romagna	44.454	11.379	3
+Pozza		IT	Emilia-Romagna	44.526	10.892	3
+Polotitlán de la Ilustración		MX	México	20.224	-99.815	3
+Pommersfelden		DE	Bavaria	49.767	10.817	3
+Posio		FI	Lapland	66.109	28.172	3
+Pont-d'Ain		FR	Auvergne-Rhône-Alpes	46.056	5.340	3
+Port Noarlunga		AU	South Australia	-35.148	138.471	3
+Pocasset		US	Massachusetts	41.686	-70.616	3
+Poniec		PL	Greater Poland	51.763	16.809	3
+Polunochnoye		RU	Sverdlovsk Oblast	60.870	60.415	3
+Poederlee		BE	Flanders	51.228	4.840	3
+Podiagouiné		CI	Montagnes	7.150	-7.746	3
+Port-sur-Saône		FR	Bourgogne-Franche-Comté	47.688	6.050	3
+Polong		PH	Ilocos	15.977	120.201	3
+Pont-Scorff		FR	Brittany	47.834	-3.403	3
+Pomona		AU	Queensland	-26.367	152.856	3
+Pol-e Gardan		IR	Māzandarān	36.544	53.080	3
+Pontacq		FR	New Aquitaine	43.186	-0.115	3
+Pona-Ouinlo		CI	Montagnes	6.741	-7.060	3
+Pozzo d'Adda		IT	Lombardy	45.573	9.503	3
+Poho		CI	Woroba	8.298	-8.086	3
+Portezuelo		MX	Jalisco	20.414	-102.518	3
+Poulo		CI	Savanes District	9.657	-5.071	3
+Poiana Țapului		RO	Prahova	45.393	25.541	3
+Pouilly-sous-Charlieu		FR	Auvergne-Rhône-Alpes	46.146	4.113	3
+Poblado C-33 20 de Noviembre		MX	Tabasco	17.968	-93.565	3
+Poiana Cristei		RO	Vrancea	45.650	26.983	3
+Pokrovske		UA	Dnipropetrovsk	47.552	34.152	3
+Pohénégamook		CA	Quebec	47.463	-69.227	3
+Porcsalma		HU	Szabolcs-Szatmár-Bereg	47.883	22.567	3
+Porto Moniz		PT	Madeira	32.867	-17.167	3
+Pozuelo de Calatrava		ES	Castille-La Mancha	38.583	-3.833	3
+Polignac		FR	Auvergne-Rhône-Alpes	45.071	3.860	3
+Port Richey		US	Florida	28.272	-82.720	3
+Polskich Skrzydeł		PL	Silesia	49.812	18.999	3
+Pörtschach am Wörthersee		AT	Carinthia	46.636	14.146	3
+Pörtschach am Wörthersee	Poertschach am Woerthersee	AT	Carinthia	46.636	14.146	3
+Poggio Imperiale		IT	Apulia	41.825	15.367	3
+Polihon		UA	Mykolaiv	46.978	32.129	3
+Poiana Sibiului		RO	Sibiu County	45.800	23.733	3
+Poliana		UA	Zakarpattia	48.621	22.967	3
+Pozos		MX	Guanajuato	20.620	-100.896	3
+Pommeuse		FR	Île-de-France	48.817	3.017	3
+Ponérihouen		NC	North Province	-21.083	165.400	3
+Ponta d'Ouro		MZ	Maputo Province	-26.848	32.888	3
+Pompignac		FR	New Aquitaine	44.851	-0.437	3
+Poukoubé		CI	Zanzan District	8.403	-2.690	3
+Polahongon		PH	Eastern Visayas	10.529	124.969	3
+Pozzomaggiore		IT	Sardinia	40.398	8.659	3
+Pocsaj		HU	Hajdú-Bihar	47.283	21.817	3
+Pogórska Wola		PL	Lesser Poland	50.019	21.158	3
+Poysdorf		AT	Lower Austria	48.667	16.633	3
+Ponondougou		CI	Savanes District	9.519	-6.324	3
+Poppenhausen		DE	Hesse	50.488	9.868	3
+Pozo-Cañada		ES	Castille-La Mancha	38.803	-1.735	3
+Porto Ercole		IT	Tuscany	42.402	11.205	3
+Pottenbrunn		AT	Lower Austria	48.233	15.700	3
+Portal de las Salinas		MX	Nuevo León	25.982	-100.143	3
+Port Noarlunga South		AU	South Australia	-35.174	138.469	3
+Pokthinnyo		MM	Yangon	17.322	96.136	3
+Polañge		PH	Eastern Visayas	12.397	124.631	3
+Poproč		SK	Košice Region	48.712	20.975	3
+Potosi		US	Missouri	37.936	-90.788	3
+Pont-sur-Sambre		FR	Hauts-de-France	50.222	3.847	3
+Popeni		RO	Vaslui County	46.247	27.805	3
+Polo		PH	Soccsksargen	6.265	125.112	3
+Porcheville		FR	Île-de-France	48.973	1.780	3
+Poro		PH	Central Visayas	10.629	124.409	3
+Portillo		ES	Castille and León	41.479	-4.590	3
+Potterville		US	Michigan	42.629	-84.739	3
+Poya		NC	North Province	-21.350	165.150	3
+Pouniakélé		CI	Savanes District	10.133	-6.517	3
+Port Pirie West		AU	South Australia	-33.178	137.999	3
+Pona		CI	Montagnes	6.411	-7.548	3
+Pottenstein		AT	Lower Austria	47.958	16.095	3
+Port Ludlow		US	Washington	47.925	-122.683	3
+Pórto Chéli		GR	Peloponnese	37.328	23.144	3
+Porto da Cruz		PT	Madeira	32.767	-16.833	3
+Podensac		FR	New Aquitaine	44.651	-0.356	3
+Port-Sainte-Foy-et-Ponchapt		FR	New Aquitaine	44.844	0.210	3
+Popești		RO	Vrancea	45.595	27.079	3
+Portiragnes		FR	Occitanie	43.305	3.335	3
+Ponte a Poppi		IT	Tuscany	43.732	11.767	3
+Porcelette		FR	Grand Est	49.157	6.655	3
+Pontida		IT	Lombardy	45.731	9.511	3
+Portocannone		IT	Molise	41.914	15.008	3
+Poblado C-11 José María Morelos y Pavón		MX	Tabasco	18.174	-93.624	3
+Povenets		RU	Karelia	62.849	34.826	3
+Polleur		BE	Wallonia	50.539	5.881	3
+Postioma		IT	Veneto	45.718	12.152	3
+Poasco-Sorigherio		IT	Lombardy	45.403	9.231	3
+Potomac Park		US	Maryland	39.612	-78.806	3
+Potot		PH	Bicol Region	12.203	123.432	3
+Pommeroeul		BE	Wallonia	50.462	3.713	3
+Portaferry		GB	Northern Ireland	54.381	-5.546	3
+Porabénéfla		CI	Sassandra-Marahoue	6.559	-5.791	3
+Ponong		PH	Western Visayas	11.083	122.626	3
+Portage		US	Pennsylvania	40.389	-78.672	3
+Porto Judeu		PT	Azores	38.648	-27.119	3
+Poręba Spytkowska		PL	Lesser Poland	49.940	20.554	2
+Potelych		UA	Lviv	50.208	23.547	2
+Pougues-les-Eaux		FR	Bourgogne-Franche-Comté	47.075	3.102	2
+Połomia		PL	Silesia	49.992	18.551	2
+Poynette		US	Wisconsin	43.390	-89.403	2
+Point Lonsdale		AU	Victoria	-38.282	144.611	2
+Pontonx-sur-l'Adour		FR	New Aquitaine	43.788	-0.925	2
+Pokkinen		FI	North Ostrobothnia	65.013	25.473	2
+Poland		US	Ohio	41.024	-80.615	2
+Polígonos		MX	México	19.416	-98.991	2
+Pozzolengo		IT	Lombardy	45.405	10.630	2
+Poplar-Cotton Center		US	California	36.056	-119.149	2
+Počátky		CZ	Vysocina	49.260	15.240	2
+Poggio dei Pini		IT	Sardinia	39.147	8.971	2
+Podvirne		UA	Chernivtsi	48.298	26.620	2
+Pozořice		CZ	South Moravian	49.210	16.791	2
+Ponte San Marco		IT	Lombardy	45.477	10.413	2
+Pottenberg		NL	Limburg	50.851	5.657	2
+Ponte Taro		IT	Emilia-Romagna	44.829	10.210	2
+Postmünster		DE	Bavaria	48.417	12.900	2
+Popielów		PL	Opole Voivodeship	50.826	17.744	2
+Podwilk		PL	Lesser Poland	49.548	19.739	2
+Pouébo		NC	North Province	-20.392	164.579	2
+Poblado Lázaro Cárdenas (La Veintiocho)		MX	Baja California	32.373	-115.065	2
+Pontes Gestal		BR	São Paulo	-20.167	-49.703	2
+Poblado Dos		MX	Veracruz	18.319	-96.040	2
+Podoly		UA	Kharkiv	49.691	37.678	2
+Poudre d’Or		MU	Rivière du Rempart	-20.060	57.677	2
+Poungbè		CI	Savanes District	9.900	-5.776	2
+Poroj		MK	Tetovo	42.029	20.993	2
+Poboru		RO	Olt	44.667	24.500	2
+Porto Alegre do Piauí		BR	Piauí	-6.971	-44.198	2
+Pokrovske		UA	Poltava	49.644	34.133	2
+Ponts		ES	Catalonia	41.916	1.185	2
+Poilly-lez-Gien		FR	Centre-Val de Loire	47.677	2.597	2
+Portes Gil		MX	Jalisco	20.658	-103.938	2
+Polzela		SI	Municipality of Polzela	46.284	15.065	2
+Poydras		US	Louisiana	29.869	-89.889	2
+Polbeth		GB	Scotland	55.861	-3.549	2
+Porto Valtravaglia		IT	Lombardy	45.961	8.681	2
+Polo		PH	Ilocos	16.196	119.949	2
+Pouzigui		CI	Montagnes	7.161	-7.896	2
+Poix-de-Picardie		FR	Hauts-de-France	49.783	1.983	2
+Popua		TO	Tongatapu	-21.153	-175.179	2
+Positano		IT	Campania	40.628	14.484	2
+Poiana Maggiore		IT	Veneto	45.290	11.502	2
+Portland		AU	New South Wales	-33.357	149.981	2
+Posht-e Pīān		IR	Khuzestan	31.966	49.776	2
+Pomfret		ZA	North West	-25.816	23.524	2
+Poblado Tres		MX	Veracruz	18.290	-96.092	2
+Posatora		IT	The Marches	43.599	13.490	2
+Poiana Stampei		RO	Suceava	47.317	25.133	2
+Pomi		RO	Satu Mare County	47.700	23.317	2
+Pontian		PH	Northern Mindanao	8.281	124.900	2
+Podviryvka		UA	Chernivtsi	48.320	26.786	2
+Portree		GB	Scotland	57.413	-6.194	2
+Ponornytsia		UA	Chernihiv Oblast	51.726	32.853	2
+Port-Saint-Père		FR	Pays de la Loire	47.134	-1.749	2
+Povrly		CZ	Ústí nad Labem Region	50.673	14.160	2
+Poroani		YT	Chirongui	-12.892	45.141	2
+Poblado C-21 Licenciado Benito Juárez García		MX	Tabasco	18.068	-93.561	2
+Polverara		IT	Veneto	45.309	11.955	2
+Poggio Moiano		IT	Lazio	42.204	12.881	2
+Pontcharra-sur-Turdine		FR	Auvergne-Rhône-Alpes	45.874	4.490	2
+Pont-à-Marcq		FR	Hauts-de-France	50.522	3.114	2
+Polo		US	Illinois	41.986	-89.579	2
+Pottsboro		US	Texas	33.759	-96.669	2
+Podsosnovo		RU	Altai Krai	53.372	78.918	2
+Poctol		PH	Calabarzon	13.821	121.442	2
+Połajewo		PL	Greater Poland	52.799	16.733	2
+Port McNeill		CA	British Columbia	50.590	-127.086	2
+Pokaha		CI	Savanes District	9.409	-5.464	2
+Polinyà de Xúquer		ES	Valencia	39.200	-0.367	2
+Pordim		BG	Pleven	43.383	24.850	2
+Pola de Allande		ES	Asturias	43.273	-6.622	2
+Polliat		FR	Auvergne-Rhône-Alpes	46.248	5.127	2
+Pogonsili		PH	Ilocos	15.820	120.260	2
+Ponte di Barbarano		IT	Veneto	45.392	11.578	2
+Povedniki		RU	Moscow Oblast	55.970	37.600	2
+Portonovo		ES	Galicia	42.394	-8.826	2
+Pobra de Trives		ES	Galicia	42.339	-7.253	2
+Poelkapelle		BE	Flanders	50.918	2.957	2
+Portillo de Toledo		ES	Castille-La Mancha	40.064	-4.228	2
+Poço das Antas		BR	Rio Grande do Sul	-29.449	-51.671	2
+Poth		US	Texas	29.070	-98.082	2
+Potrero Viejo		MX	Veracruz	18.877	-96.843	2
+Portets		FR	New Aquitaine	44.697	-0.425	2
+Povoação		PT	Azores	37.750	-25.250	2
+Port Stanley		CA	Ontario	42.667	-81.216	2
+Pont-Saint-Vincent		FR	Grand Est	48.605	6.098	2
+Pondaguitan		PH	Davao Region	6.361	126.178	2
+Porto Mauá		BR	Rio Grande do Sul	-27.575	-54.668	2
+Postville		US	Iowa	43.085	-91.568	2
+Podstrana - Sita		HR	Split-Dalmatia	43.504	16.537	2
+Podersdorf am See		AT	Burgenland	47.854	16.837	2
+Point Clear		US	Alabama	30.474	-87.919	2
+Pomona		BZ	Stann Creek	16.995	-88.374	2
+Polo		DO	Barahona Province	18.079	-71.287	2
+Polo		PH	Western Visayas	11.584	122.312	2
+Port Barre		US	Louisiana	30.560	-91.954	2
+Possagno		IT	Veneto	45.848	11.885	2
+Powers Pond		CA	Newfoundland and Labrador	47.518	-52.827	2
+Port Allegany		US	Pennsylvania	41.811	-78.280	2
+Pohreby		UA	Kyiv Oblast	50.555	30.645	2
+Ponte Branca		BR	Mato Grosso	-16.764	-52.833	2
+Popova Balka		UA	Donetsk	47.809	38.291	2
+Pokr Mantash		AM	Shirak	40.640	44.047	2
+Poisat		FR	Auvergne-Rhône-Alpes	45.159	5.761	2
+Port Elliot		AU	South Australia	-35.530	138.679	2
+Pouch Cove		CA	Newfoundland and Labrador	47.767	-52.765	2
+Potrerillo		MX	Chiapas	15.631	-92.021	2
+Poix-du-Nord		FR	Hauts-de-France	50.189	3.610	2
+Pont-de-Vaux		FR	Auvergne-Rhône-Alpes	46.433	4.945	2
+Pomaretto		IT	Piedmont	45.152	8.047	2
+Porto Cervo		IT	Sardinia	41.141	9.533	2
+Polsingen		DE	Bavaria	48.921	10.711	2
+Pobershau		DE	Saxony	50.641	13.218	2
+Ponte Ronca		IT	Emilia-Romagna	44.502	11.190	2
+Posada		IT	Sardinia	40.632	9.719	2
+Poieni-Solca		RO	Suceava	47.686	25.894	2
+Pogorzela		PL	Greater Poland	51.822	17.230	2
+Podio		CI	Bas-Sassandra District	4.876	-6.496	2
+Pöllau		AT	Styria	47.300	15.833	2
+Pöllau	Poellau	AT	Styria	47.300	15.833	2
+Porches		PT	Faro	37.127	-8.402	2
+Polaveno		IT	Lombardy	45.661	10.124	2
+Pomarolo		IT	Trentino-Alto Adige	45.928	11.043	2
+Port-Katon		RU	Rostov	46.879	38.756	2
+Posëlok Voskhod		BY	Mogilev	53.777	30.350	2
+Popovo		RU	Moscow Oblast	55.075	37.667	2
+Ponteilla		FR	Occitanie	42.627	2.814	2
+Poli		IT	Lazio	41.889	12.890	2
+Port-en-Bessin-Huppain		FR	Normandy	49.345	-0.756	2
+Pontcarré		FR	Île-de-France	48.798	2.705	2
+Podłęże		PL	Lesser Poland	50.015	20.168	2
+Port Morris		US	New York	40.801	-73.910	2
+Potrerillos (Guanajal)		MX	Guanajuato	21.082	-101.870	2
+Pólis		CY	Pafos	35.034	32.425	2
+Pohreby		UA	Poltava	49.252	33.319	2
+Povoletto		IT	Friuli Venezia Giulia	46.116	13.292	2
+Pörnbach		DE	Bavaria	48.617	11.467	2
+Pokrovske		UA	Luhansk	49.738	38.225	2
+Portugués de Gálvez		MX	Sinaloa	25.727	-108.396	2
+Pogăceaua		RO	Mureș County	46.683	24.300	2
+Polyushko		UA	Sevastopol City	44.742	33.589	2
+Porech’ye-Rybnoye		RU	Yaroslavl Oblast	57.098	39.384	2
+Poiana		RO	Botoșani County	47.564	26.864	2
+Polešovice		CZ	Zlín	49.034	17.341	2
+Port-Brillet		FR	Pays de la Loire	48.113	-0.972	2
+Poltavka		UA	Crimea	45.351	34.184	2
+Pool		GB	England	53.900	-1.617	2
+Pommiers		FR	Auvergne-Rhône-Alpes	45.955	4.693	2
+Port-Sainte-Marie		FR	New Aquitaine	44.251	0.393	2
+Pombia		IT	Piedmont	45.656	8.628	2
+Pomarkku		FI	Satakunta	61.693	22.009	2
+Powakka		SR	Para District	5.445	-55.080	2
+Poddor’ye		RU	Novgorod Oblast	57.469	31.111	2
+Pomérols		FR	Occitanie	43.391	3.499	2
+Pojoaque		US	New Mexico	35.893	-106.023	2
+Polk City		US	Florida	28.183	-81.824	2
+Pompaire		FR	New Aquitaine	46.608	-0.234	2
+Portola		US	California	39.810	-120.469	2
+Podegrodzie		PL	Lesser Poland	49.577	20.589	2
+Pouldreuzic		FR	Brittany	47.955	-4.360	2
+Ponte Nossa		IT	Lombardy	45.866	9.884	2
+Port Sorell		AU	Tasmania	-41.167	146.553	2
+Point Road		CA	Manitoba	49.848	-97.148	2
+Pongala		CI	Savanes District	10.357	-5.594	2
+Pohizra		CI	Sassandra-Marahoue	7.645	-5.916	2
+Pouxeux		FR	Grand Est	48.106	6.573	2
+Podenii Vechi		RO	Prahova	45.089	26.116	2
+Pontesbury		GB	England	52.648	-2.890	2
+Ponte Pattoli		IT	Umbria	43.178	12.428	2
+Pouilley-les-Vignes		FR	Bourgogne-Franche-Comté	47.258	5.936	2
+Pontresina		CH	Grisons	46.495	9.901	2
+Poguié		CI	Lagunes District	6.061	-4.090	2
+Poręba Wielka		PL	Lesser Poland	50.011	19.284	2
+Pogórze		PL	Silesia	49.800	18.843	2
+Pont-Croix		FR	Brittany	48.041	-4.487	2
+Portariá		GR	Thessaly	39.389	22.999	2
+Point Frederick		AU	New South Wales	-33.440	151.343	2
+Pollenza		IT	The Marches	43.266	13.348	2
+Pokrovske		UA	Donetsk	47.050	37.467	2
+Portezuelo		MX	Hidalgo	20.487	-99.306	2
+Poiano		IT	Veneto	45.470	11.019	2
+Ponza		IT	Lazio	40.895	12.959	2
+Pole Ojea		PR	Cabo Rojo	17.975	-67.185	2
+Pozohondo		ES	Castille-La Mancha	38.721	-1.912	2
+Pok Pa		MM	Yangon	16.470	95.895	2
+Poulseur		BE	Wallonia	50.509	5.579	2
+Pomeroy		US	Ohio	39.028	-82.034	2
+Podenzana		IT	Tuscany	44.206	9.942	2
+Port Carbon		US	Pennsylvania	40.696	-76.169	2
+Pommerit-le-Vicomte		FR	Brittany	48.620	-3.089	2
+Ponitz		DE	Thuringia	50.858	12.423	2
+Poylu		AZ	Ağstafa	41.228	45.443	2
+Połomia		PL	Subcarpathia	49.905	21.892	2
+Pommeret		FR	Brittany	48.463	-2.627	2
+Pontian Kechil		MY	Johor	1.487	103.390	2
+Pozzilli		IT	Molise	41.511	14.063	2
+Poličná		CZ	Zlín	49.466	17.940	2
+Pont-Hébert		FR	Normandy	49.167	-1.134	2
+Poullan-sur-Mer		FR	Brittany	48.081	-4.414	2
+Potlogeni		RO	Olt	43.880	24.631	2
+Pololcingo		MX	Guerrero	18.281	-99.393	2
+Port Sulphur		US	Louisiana	29.480	-89.694	2
+Potoky		UA	Poltava	49.100	33.579	2
+Pouilly-sur-Loire		FR	Bourgogne-Franche-Comté	47.284	2.954	2
+Podlesnyy		RU	Tula Oblast	53.940	38.269	2
+Poplaca		RO	Sibiu County	45.717	24.050	2
+Pocahontas		US	Iowa	42.736	-94.669	2
+Port Edwards		US	Wisconsin	44.351	-89.865	2
+Potigny		FR	Normandy	48.969	-0.242	2
+Pouso Novo		BR	Rio Grande do Sul	-29.171	-52.208	2
+Ponton dell'Elce		IT	Lazio	42.023	12.235	2
+Ponte in Valtellina		IT	Lombardy	46.175	9.978	2
+Portsoy		GB	Scotland	57.681	-2.690	2
+Poquonock Bridge		US	Connecticut	41.345	-72.025	2
+Portbail		FR	Normandy	49.336	-1.696	2
+Portlock		US	Hawaii	21.271	-157.707	2
+Pont-Salomon		FR	Auvergne-Rhône-Alpes	45.338	4.248	2
+Poopó		BO	Oruro	-18.380	-66.969	2
+Ponte		IT	Campania	41.216	14.698	2
+Pont-l'Abbé-d'Arnoult		FR	New Aquitaine	45.828	-0.875	2
+Popivka		UA	Poltava	50.099	33.630	2
+Popkum		CA	British Columbia	49.204	-121.738	2
+Podgórzyn		PL	Lower Silesia	50.833	15.682	2
+Pont-de-Veyle		FR	Auvergne-Rhône-Alpes	46.262	4.886	2
+Portlaw		IE	Munster	52.288	-7.321	2
+Pontyberem		GB	Wales	51.778	-4.169	2
+Polianka		UA	Zhytomyr Oblast	50.258	27.688	2
+Popo		PG	Gulf Province	-8.183	146.283	2
+Podorozhnie		UA	Kirovohrad	49.049	33.067	2
+Popești		RO	Prahova	44.861	25.996	2
+Pozzuolo del Friuli		IT	Friuli Venezia Giulia	45.985	13.197	2
+Pont-de-Metz		FR	Hauts-de-France	49.878	2.243	2
+Pongola		ZA	KwaZulu-Natal	-27.378	31.619	2
+Podoué		CI	Bas-Sassandra District	4.823	-7.551	2
+Pouch		DE	Saxony-Anhalt	51.623	12.401	2
+Pohjois-Kyttälä		FI	Pirkanmaa	61.500	23.769	2
+Pohjois-Kyttälä	Pohjois-Kyttaelae	FI	Pirkanmaa	61.500	23.769	2
+Pollionnay		FR	Auvergne-Rhône-Alpes	45.765	4.661	2
+Pontisméno		GR	Central Macedonia	41.209	23.283	2
+Pozzale-Case Nuove		IT	Tuscany	43.696	10.957	2
+Pollone		IT	Piedmont	45.580	8.006	2
+Pothé		MX	México	19.474	-99.603	2
+Pouilly-les-Nonains		FR	Auvergne-Rhône-Alpes	46.045	3.982	2
+Porter Heights		US	Texas	30.152	-95.322	2
+Porspoder		FR	Brittany	48.509	-4.765	2
+Port Byron		US	Illinois	41.606	-90.335	2
+Pocola		RO	Bihor County	46.683	22.283	2
+Pontlliw		GB	Wales	51.691	-4.011	2
+Postau		DE	Bavaria	48.650	12.333	2
+Port-des-Barques		FR	New Aquitaine	45.948	-1.078	2
+Poey-de-Lescar		FR	New Aquitaine	43.351	-0.470	2
+Portavogie		GB	Northern Ireland	54.459	-5.443	2
+Poiana Ilvei		RO	Bistrița-Năsăud County	47.357	24.741	2
+Poriyya		IL	Northern District	32.744	35.539	2
+Port Willunga		AU	South Australia	-35.262	138.464	2
+Policastro Bussentino		IT	Campania	40.075	15.522	2
+Pocboc		MX	Campeche	20.237	-90.103	2
+Porano		IT	Umbria	42.681	12.103	2
+Potterne		GB	England	51.329	-2.005	2
+Pontegradella		IT	Emilia-Romagna	44.838	11.663	2
+Port Erroll		GB	Scotland	57.414	-1.846	2
+Poiana		RO	Gorj County	44.652	23.531	2
+Powers Lake		US	Wisconsin	42.554	-88.295	2
+Pomacuarán		MX	Michoacán	19.621	-102.103	2
+Posada		ES	Asturias	43.424	-4.863	2
+Pohorilivka		UA	Chernivtsi	48.547	25.964	2
+Pontlevoy		FR	Centre-Val de Loire	47.390	1.255	2
+Pontecchio Polesine		IT	Veneto	45.020	11.813	2
+Pokrówka		PL	Lublin	51.095	23.463	2
+Port Dickinson		US	New York	42.133	-75.896	2
+Potoceni		RO	Buzău County	45.197	26.776	2
+Poggetto		IT	Tuscany	43.828	11.038	2
+Porgera		PG	Enga Province	-5.463	143.148	2
+Poienarii Apostoli		RO	Prahova	44.772	26.054	2
+Pomarez		FR	New Aquitaine	43.630	-0.830	2
+Ponte Preta		BR	Rio Grande do Sul	-27.654	-52.488	2
+Polopos		ES	Andalusia	36.795	-3.298	2
+Poniky		SK	Banská Bystrica Region	48.712	19.293	2
+Powhatan Point		US	Ohio	39.860	-80.815	2
+Poříčany		CZ	Central Bohemia	50.108	14.918	2
+Pohjola		FI	Southwest Finland	60.458	22.253	2
+Poultney		US	Vermont	43.517	-73.236	2
+Polyanetske		UA	Odesa	48.073	30.122	2
+Poiana Codrului		RO	Satu Mare County	47.627	23.251	2
+Podosinki		RU	Moscow Oblast	56.208	37.547	2
+Potelu		RO	Olt	43.766	24.205	2
+Porto Vera Cruz		BR	Rio Grande do Sul	-27.736	-54.901	2
+Porumbești		RO	Satu Mare County	47.983	22.981	2
+Poiana		RO	Bacău County	46.698	27.018	2
+Poncin		FR	Auvergne-Rhône-Alpes	46.085	5.411	2
+Pond Inlet		CA	Nunavut	72.699	-77.960	2
+Postal		IT	Trentino-Alto Adige	46.609	11.193	2
+Potossou		CI	Lacs District	7.289	-4.418	2
+Ponon		CI	Vallée du Bandama District	8.458	-4.762	2
+Porpetto		IT	Friuli Venezia Giulia	45.857	13.217	2
+Potreros		MX	Guanajuato	20.254	-101.657	2
+Potrerillos		MX	Jalisco	20.338	-103.378	2
+Poběžovice		CZ	Plzeň Region	49.510	12.803	2
+Potrerillo del Norote		MX	Sinaloa	24.021	-106.974	2
+Pont-Remy		FR	Hauts-de-France	50.050	1.917	2
+Ponder		US	Texas	33.183	-97.287	2
+Poxdorf		DE	Bavaria	49.936	11.122	2
+Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische"		RU	Moscow Oblast	55.995	37.672	2
+Potter Greens		CA	Alberta	53.518	-113.672	2
+Pobrat		AL	Berat County	40.767	19.786	2
+Pogonele		RO	Buzău County	45.086	26.865	2
+Pocé-sur-Cisse		FR	Centre-Val de Loire	47.443	0.991	2
+Pont-de-Salars		FR	Occitanie	44.281	2.727	2
+Pola de Somiedo		ES	Asturias	43.093	-6.256	2
+Pouembout		NC	North Province	-21.133	164.900	2
+Poiana		RO	Botoșani County	47.601	26.608	2
+Ponticino		IT	Tuscany	43.480	11.716	2
+Pont Rhyd-y-cyff		GB	Wales	51.587	-3.636	2
+Port Barrington		US	Illinois	42.243	-88.202	2
+Polesian Quarter		UA	Kyiv Oblast	51.522	30.761	2
+Policzna		PL	Mazovia	51.455	21.627	2
+Pomary		RU	Mariy-El Republic	55.968	48.351	2
+Port Denison		AU	Western Australia	-29.274	114.921	2
+Portscatho		GB	England	50.173	-4.974	2
+Posëlok Mar’ino		RU	Moscow Oblast	55.550	37.320	2
+Politiká		GR	Central Greece	38.597	23.545	1
+Poitan		PH	Cordillera	16.904	121.081	1
+Porter		US	Maine	43.796	-70.933	1
+Pociovaliștea		RO	Gorj County	45.153	23.644	1
+Pomposo Castellanos		MX	Chiapas	16.590	-93.867	1
+Portaceli		MX	Sinaloa	24.347	-107.307	1
+Porterdale		US	Georgia	33.575	-83.894	1
+Potes		ES	Cantabria	43.155	-4.621	1
+Polo		CI	Bas-Sassandra District	5.399	-6.506	1
+Ponte Caffaro		IT	Lombardy	45.821	10.527	1
+Posada		RO	Prahova	45.287	25.619	1
+Polcenigo		IT	Friuli Venezia Giulia	46.038	12.503	1
+Porto Corsini		IT	Emilia-Romagna	44.494	12.279	1
+Pognano		IT	Lombardy	45.586	9.640	1
+Pos’yet		RU	Primorye	42.654	130.805	1
+Point of Rocks		US	Maryland	39.276	-77.539	1
+Popeştii de Sus		MD	Drochia	48.088	28.026	1
+Pogăneşti		MD	Hînceşti	46.692	28.232	1
+Potigrafu		RO	Prahova	44.785	26.100	1
+Pozza di Fassa		IT	Trentino-Alto Adige	46.428	11.687	1
+Ponterio-Pian di Porto		IT	Umbria	42.808	12.410	1
+Port Chalmers		NZ	Otago	-45.817	170.620	1
+Portalbera		IT	Lombardy	45.098	9.318	1
+Poiana		RO	Galați County	45.992	27.256	1
+Potterspury		GB	England	52.083	-0.897	1
+Pocenia		IT	Friuli Venezia Giulia	45.836	13.101	1
+Ponte della Venturina		IT	Emilia-Romagna	44.130	10.991	1
+Portumna		IE	Connacht	53.089	-8.219	1
+Polpenazze del Garda		IT	Lombardy	45.551	10.505	1
+Polzeath		GB	England	50.570	-4.918	1
+Pontyates		GB	Wales	51.752	-4.217	1
+Podravske Sesvete		HR	Koprivnica-Križevci	46.005	17.212	1
+Poblado Chulavista (El Chorizo)		MX	Baja California	30.747	-116.003	1
+Poria Illit		IL	Northern District	32.732	35.546	1
+Poříčí nad Sázavou		CZ	Central Bohemia	49.839	14.674	1
+Pontedassio		IT	Liguria	43.938	8.015	1
+Port Gibson		US	Mississippi	31.961	-90.984	1
+Pogno		IT	Piedmont	45.758	8.386	1
+Potters Village		AG	Saint John Parish	17.113	-61.820	1
+Postira		HR	Split-Dalmatia	43.376	16.631	1
+Polska Cerekiew		PL	Opole Voivodeship	50.228	18.127	1
+Pombas		CV	Paul	17.150	-25.020	1
+Pouilly-en-Auxois		FR	Bourgogne-Franche-Comté	47.262	4.556	1
+Pozharskoye		UA	Crimea	44.936	33.871	1
+Polvillos (San Bartolo Quinta Sección)		MX	México	19.236	-100.080	1
+Porcieu		FR	Auvergne-Rhône-Alpes	45.834	5.402	1
+Podolí		CZ	South Moravian	49.190	16.721	1
+Potęgowo		PL	Pomerania	54.483	17.486	1
+Pomponesco		IT	Lombardy	44.931	10.594	1
+Pochotillo		MX	Guerrero	17.021	-99.427	1
+Pocono Pines		US	Pennsylvania	41.107	-75.454	1
+Porfirio Díaz		MX	México	18.928	-99.727	1
+Pohtola		FI	Pirkanmaa	61.537	23.676	1
+Poum		NC	North Province	-20.233	164.017	1
+Poloboc		RO	Neamț County	46.761	26.550	1
+Pogorzyce		PL	Lesser Poland	50.102	19.422	1
+Pokój		PL	Opole Voivodeship	50.903	17.838	1
+Poraż		PL	Subcarpathia	49.486	22.225	1
+Porto Covo		PT	Setúbal	37.853	-8.790	1
+Pontfaverger-Moronvilliers		FR	Grand Est	49.297	4.317	1
+Point Piper		AU	New South Wales	-33.867	151.250	1
+Ponte di Nanto		IT	Veneto	45.424	11.594	1
+Pölzig		DE	Thuringia	50.950	12.200	1
+Pontailler-sur-Saône		FR	Bourgogne-Franche-Comté	47.305	5.415	1
+Portobelo		PA	Colón	9.553	-79.657	1
+Pomeroy		US	Washington	46.475	-117.603	1
+Pohrebeni		MD	Orhei	47.556	28.909	1
+Poroina Mare		RO	Mehedinți County	44.495	22.936	1
+Port Norris		US	New Jersey	39.246	-75.035	1
+Poznan		UA	Rivne Oblast	51.593	27.472	1
+Postupice		CZ	Central Bohemia	49.728	14.777	1
+Poulainville		FR	Hauts-de-France	49.947	2.314	1
+Portraine		IE	Leinster	53.497	-6.111	1
+Poruba		SK	Trenčín Region	48.832	18.591	1
+Pokrovska Bahachka		UA	Poltava	49.861	33.149	1
+Poggiorsini		IT	Apulia	40.914	16.256	1
+Poşaga de Sus		RO	Alba County	46.467	23.383	1
+Poianella		IT	Veneto	45.630	11.629	1
+Poullaouen		FR	Brittany	48.340	-3.642	1
+Pourrain		FR	Bourgogne-Franche-Comté	47.756	3.412	1
+Pollare		BE	Flanders	50.817	4.006	1
+Pompertuzat		FR	Occitanie	43.491	1.517	1
+Podhum		HR	Primorje-Gorski Kotar	45.387	14.479	1
+Ponte A Tressa		IT	Tuscany	43.252	11.395	1
+Portezuelo		MX	San Luis Potosí	22.170	-100.826	1
+Pontvallain		FR	Pays de la Loire	47.751	0.192	1
+Pouldergat		FR	Brittany	48.043	-4.327	1
+Pointe-à-la-Croix		CA	Quebec	48.016	-66.682	1
+Pomezí		CZ	Pardubice Region	49.710	16.317	1
+Potok Górny		PL	Lublin	50.385	22.562	1
+Potrerillos		HN	Comayagua Department	14.551	-87.877	1
+Pokrovske		UA	Donetsk	48.624	38.143	1
+Pöls		AT	Styria	47.217	14.583	1
+Pöls	Poels	AT	Styria	47.217	14.583	1
+Point McKay		CA	Alberta	51.058	-114.147	1
+Poblado Cinco		MX	Veracruz	17.273	-94.551	1
+Podturen		HR	Međimurje	46.465	16.543	1
+Pozezdrze		PL	Warmia-Masuria	54.141	21.860	1
+Porschdorf		DE	Saxony	50.942	14.127	1
+Powells Crossroads		US	Tennessee	35.190	-85.486	1
+Point Roberts		US	Washington	48.985	-123.078	1
+Ponte di Legno		IT	Lombardy	46.259	10.510	1
+Poiana Blenchii		RO	Sălaj County	47.300	23.750	1
+Pokolbin		AU	New South Wales	-32.800	151.283	1
+Pomichna		UA	Kirovohrad	48.217	31.438	1
+Porcellengo		IT	Veneto	45.706	12.142	1
+Pontrieux		FR	Brittany	48.698	-3.159	1
+Port-Gentil		CI	Montagnes	5.756	-7.395	1
+Port Hood		CA	Nova Scotia	46.017	-61.532	1
+Port-Olry		VU	Sanma	-15.042	167.073	1
+Portieux		FR	Grand Est	48.345	6.345	1
+Potrerillo		MX	Tabasco	18.255	-93.135	1
+Po‘ipū		US	Hawaii	21.873	-159.449	1
+Pottes		BE	Wallonia	50.733	3.407	1
+Pozo Dulce		MX	Sonora	26.845	-109.753	1
+Polenitsa		BG	Blagoevgrad	41.567	23.300	1
+Polyanetske		UA	Cherkasy	48.702	30.211	1
+Popești		RO	Giurgiu County	44.304	25.964	1
+Posedarje		HR	Zadar	44.214	15.477	1
+Popova		RU	Primorye	42.961	131.725	1
+Pöhla		DE	Saxony	50.511	12.819	1
+Pöhla	Poehla	DE	Saxony	50.511	12.819	1
+Pourgo		CI	Goh-Djiboua	6.003	-5.566	1
+Poiana Vadului		RO	Alba County	46.400	22.883	1
+Potamiá		GR	East Macedonia and Thrace	40.716	24.729	1
+Pomoriany		UA	Lviv	49.642	24.935	1
+Portknockie		GB	Scotland	57.702	-2.860	1
+Poienarii Burchii		RO	Prahova	44.750	26.017	1
+Porąbka Uszewska		PL	Lesser Poland	49.943	20.691	1
+Poljanica Bistranska		HR	Zagreb County	45.901	15.876	1
+Port O'Connor		US	Texas	28.448	-96.406	1
+Podnovlje		BA	Srpska	44.948	18.117	1
+Pochetnoye		UA	Crimea	45.995	33.766	1
+Port Byron		US	New York	43.035	-76.624	1
+Port à Binson		FR	Grand Est	49.082	3.760	1
+Powassan		CA	Ontario	46.033	-79.350	1
+Pollhagen		DE	Lower Saxony	52.385	9.188	1
+Potštát		CZ	Olomouc Region	49.637	17.652	1
+Políkhronon		GR	Central Macedonia	40.017	23.528	1
+Poiana		RO	Iași County	47.493	26.864	1
+Ponikiew		PL	Lesser Poland	49.833	19.466	1
+Poiana Mărului		RO	Suceava	47.412	26.041	1
+Pokoutou		CI	Woroba	8.172	-5.813	1
+Poieni		RO	Neamț County	46.833	26.350	1
+Portglenone		GB	Northern Ireland	54.871	-6.471	1
+Pobegi		SI	Urban Municipality of Koper	45.539	13.796	1
+Polyuc		MX	Quintana Roo	19.609	-88.561	1
+Poshteh		IR	Gilan Province	37.858	48.945	1
+Poliana		UA	Chernivtsi	48.486	26.235	1
+Polydéndri		GR	Attica	38.216	23.868	1
+Pozo de Jarillas		MX	Zacatecas	22.653	-102.198	1
+Poortvliet		NL	Zeeland	51.544	4.143	1
+Point Lookout		US	New York	40.592	-73.581	1
+Ponti sul Mincio		IT	Lombardy	45.412	10.685	1
+Pogrzebień		PL	Silesia	50.067	18.299	1
+Pozzoleone		IT	Veneto	45.650	11.671	1
+Popo Park		MX	México	19.061	-98.780	1
+Port Broughton		AU	South Australia	-33.601	137.936	1
+Porlock		GB	England	51.209	-3.596	1
+Potreritos		MX	Tabasco	18.310	-93.282	1
+Podvysoká		SK	Žilina Region	49.413	18.665	1
+Podnov’ye		RU	Nizhny Novgorod Oblast	56.306	44.092	1
+Poro		CI	Bas-Sassandra District	4.776	-6.632	1
+Polperro		GB	England	50.331	-4.522	1
+Potrero de los Sánchez (Estación Techa)		MX	Sinaloa	25.110	-107.901	1
+Porumbenii Mari		RO	Harghita County	46.275	25.136	1
+Poturo		MX	Michoacán	18.826	-101.613	1
+Pointe Michel		DM	Saint Luke Parish	15.260	-61.375	1
+Portariá		GR	Central Macedonia	40.284	23.295	1
+Pozzaglio ed Uniti		IT	Lombardy	45.200	10.051	1
+Pochutla		MX	Guerrero	17.660	-98.898	1
+Port Bannatyne		GB	Scotland	55.857	-5.065	1
+Pogonești		RO	Vaslui County	46.152	27.532	1
+Port Adelaide		AU	South Australia	-34.846	138.503	1
+Polle		DE	Lower Saxony	51.899	9.404	1
+Ponderosa Pine		US	New Mexico	34.977	-106.324	1
+Povegliano		IT	Veneto	45.759	12.209	1
+Pozlovice		CZ	Zlín	49.129	17.769	1
+Pommerit-Jaudy		FR	Brittany	48.732	-3.244	1
+Pohronský Ruskov		SK	Nitra Region	47.974	18.656	1
+Podoleni		RO	Galați County	45.748	27.447	1
+Pont-Bascule		CI	Bas-Sassandra District	4.872	-6.611	1
+Podishor		UA	Zakarpattia	48.043	23.867	1
+Polminhac		FR	Auvergne-Rhône-Alpes	44.952	2.578	1
+Potrerillos Abajo		PA	Chiriquí Province	8.645	-82.486	1
+Podgora		HR	Split-Dalmatia	43.243	17.077	1
+Polepy		CZ	Ústí nad Labem Region	50.506	14.264	1
+Polling in Tirol		AT	Tyrol	47.283	11.150	1
+Poręba		PL	Lesser Poland	49.796	20.017	1
+Powderly		US	Texas	33.811	-95.524	1
+Popovo-Lezhachi		RU	Kursk Oblast	51.301	34.339	1
+Pontenx-les-Forges		FR	New Aquitaine	44.241	-1.121	1
+Pollein		IT	Aosta Valley	45.728	7.351	1
+Pölitz		DE	Schleswig-Holstein	53.773	10.383	1
+Pölitz	Poelitz	DE	Schleswig-Holstein	53.773	10.383	1
+Poses		FR	Normandy	49.305	1.244	1
+Pochálcatl		MX	Puebla	20.003	-97.854	1
+Porvenir		UY	Paysandú Department	-32.393	-57.970	1
+Poseritz		DE	Mecklenburg-Vorpommern	54.299	13.275	1
+Pounié		CI	Bas-Sassandra District	4.538	-7.380	1
+Portobello		NZ	Otago	-45.850	170.650	1
+Pojatno		HR	Zagreb County	45.905	15.801	1
+Poljčane		SI	Municipality of Poljčane	46.314	15.578	1
+Pouru-Saint-Remy		FR	Grand Est	49.683	5.083	1
+Polutla		MX	Veracruz	20.528	-97.259	1
+Pofoun		CI	Savanes District	10.388	-5.709	1
+Poggiridenti Piano		IT	Lombardy	46.170	9.927	1
+Podeni		RO	Mehedinți County	44.881	22.543	1
+Port Henry		US	New York	44.048	-73.460	1
+Ponte A Elsa		IT	Tuscany	43.689	10.893	1
+Port Orford		US	Oregon	42.746	-124.497	1
+Popovi		BA	Srpska	44.765	19.287	1
+Povina		SK	Žilina Region	49.312	18.810	1
+Point Marion		US	Pennsylvania	39.739	-79.899	1
+Pontpierre		LU	Esch-sur-Alzette	49.536	6.029	1
+Podsolnechnoye		RU	Samara Oblast	53.150	52.019	1
+Ponderay		US	Idaho	48.305	-116.534	1
+Poldnëvoye		RU	Astrakhan Oblast	45.856	47.952	1
+Póros		GR	Ionian Islands	38.154	20.771	1
+Pobedim		SK	Trenčín Region	48.650	17.801	1
+Pogănești		RO	Vaslui County	46.692	28.168	1
+Polonghera		IT	Piedmont	44.802	7.596	1
+Potcoava Fălcoeni		RO	Olt	44.495	24.616	1
+Polje		BA	Srpska	44.987	17.958	1
+Pouzac		FR	Occitanie	43.086	0.134	1
+Pogórze		PL	Pomerania	54.564	18.482	1
+Pohan		CI	Montagnes	6.588	-8.093	1
+Portel-des-Corbières		FR	Occitanie	43.050	2.917	1
+Ponta Verde		CV	São Filipe	15.199	-23.600	1
+Potomac Heights		US	Maryland	38.609	-77.141	1
+Poltavka		UA	Zaporizhzhia	47.718	36.483	1
+Port Williams		CA	Nova Scotia	45.100	-64.415	1
+Pontebba		IT	Friuli Venezia Giulia	46.505	13.306	1
+Pocruia		RO	Gorj County	45.045	22.925	1
+Pojogeni		RO	Gorj County	44.991	23.484	1
+Potter Lake		US	Wisconsin	42.822	-88.349	1
+Poniklá		CZ	Liberec Region	50.662	15.463	1
+Ponso		IT	Veneto	45.182	11.579	1
+Porporano		IT	Emilia-Romagna	44.753	10.351	1
+Port Rowan		CA	Ontario	42.617	-80.466	1
+Postřekov		CZ	Plzeň Region	49.458	12.807	1
+Potrerillos		HN	Cortés Department	15.633	-88.300	1
+Potok Złoty		PL	Silesia	50.707	19.431	1
+Port Republic		US	New Jersey	39.521	-74.486	1
+Pohranice		SK	Nitra Region	48.331	18.179	1
+Potău		RO	Satu Mare County	47.757	23.121	1
+Pobri		HR	Primorje-Gorski Kotar	45.354	14.313	1
+Pozuelos		MX	San Luis Potosí	22.089	-101.115	1
+Podstrana - Miljevac		HR	Split-Dalmatia	43.492	16.543	1
+Pont-Saint-Pierre		FR	Normandy	49.336	1.276	1
+Polleben		DE	Saxony-Anhalt	51.580	11.599	1
+Poienile-Mogoş		RO	Alba County	46.283	23.283	1
+Ponchon		FR	Hauts-de-France	49.347	2.197	1
+Pobierowo		PL	West Pomerania	54.061	14.933	1
+Posëlok Zelënyy Gay		RU	Tambov Oblast	52.955	40.396	1
+Popivka		UA	Sumy	50.500	35.451	1
+Postiglione		IT	Campania	40.559	15.232	1
+Pohreby		UA	Cherkasy	50.092	32.190	1
+Port Hacking		AU	New South Wales	-34.068	151.126	1
+Postranje		HR	Split-Dalmatia	43.473	17.141	1
+Polje-Bijela		BA	Federation of B&H	43.633	17.972	1
+Portbou		ES	Catalonia	42.426	3.158	1
+Pompignan		FR	Occitanie	43.818	1.312	1
+Potrerillos Arriba		PA	Chiriquí Province	8.688	-82.492	1
+Ponta Verde		CV	São Filipe	14.982	-24.460	1
+Pouézra		CI	Sassandra-Marahoue	7.434	-6.221	1
+Poiana Mărului		RO	Iași County	47.380	26.892	1
+Portland		US	Wisconsin	43.769	-90.858	1
+Poggio Ellera		IT	Lazio	42.114	12.372	1
+Pocono Ranch Lands		US	Pennsylvania	41.165	-74.952	1
+Pocé-les-Bois		FR	Brittany	48.116	-1.250	1
+Porcupine		US	South Dakota	43.240	-102.331	1
+Poestenkill		US	New York	42.690	-73.565	1
+Pozuelos		MX	Hidalgo	20.494	-99.060	1
+Pondrôme		BE	Wallonia	50.099	5.010	1
+Porto d'Adda		IT	Lombardy	45.662	9.476	1
+Poieni		RO	Cluj County	46.919	22.858	1
+Polykárpi		GR	Central Macedonia	40.926	22.016	1
+Pontelandolfo		IT	Campania	41.292	14.690	1
+Potcoava		RO	Călărași County	44.263	27.132	1
+Poundiou		CI	Savanes District	9.467	-6.317	1
+Poiana		RO	Teleorman County	43.742	24.952	1
+Poggio Picenze		IT	Abruzzo	42.321	13.540	1
+Popoveni		RO	Dolj	44.288	23.782	1
+Podolenii de Sus		RO	Iași County	46.857	28.015	1
+Pontelangorino		IT	Emilia-Romagna	44.861	12.149	1
+Pottum		DE	Rheinland-Pfalz	50.600	8.000	1
+Pont-Écrepin		FR	Normandy	48.764	-0.245	1
+Poseyville		US	Indiana	38.170	-87.783	1
+Pozzuolo		IT	Umbria	43.122	11.956	1
+Pokrovka		UA	Mykolaiv	47.353	31.524	1
+Polídhrosos		GR	Central Greece	38.640	22.532	1
+Podebłocie		PL	Mazovia	51.640	21.744	1
+Portovenere		IT	Liguria	44.051	9.834	1
+Porepunkah		AU	Victoria	-36.696	146.910	1
+Poličnik		HR	Zadar	44.178	15.376	1
+Podstrana - Žminjača		HR	Split-Dalmatia	43.509	16.539	1
+Pont-d'Ouilly		FR	Normandy	48.876	-0.402	1
+Poienile Izei		RO	Maramureş	47.700	24.117	1
+Pont-en-Royans		FR	Auvergne-Rhône-Alpes	45.062	5.341	1
+Podelzig		DE	Brandenburg	52.472	14.535	1
+Poiana Copăceni		RO	Prahova	45.164	26.069	1
+Pouilly-lès-Feurs		FR	Auvergne-Rhône-Alpes	45.798	4.233	1
+Podborki		RU	Kaluga Oblast	54.181	35.931	1
+Pouligny-Saint-Pierre		FR	Centre-Val de Loire	46.681	1.039	1
+Popice		CZ	South Moravian	48.927	16.667	1
+Potrero de San Diego		MX	México	19.486	-100.082	1
+Porto Martins		PT	Azores	38.681	-27.058	1
+Podriga		RO	Botoșani County	48.005	26.834	1
+Polanco		ES	Cantabria	43.385	-4.016	1
+Polyana village		RU	Kaluga Oblast	53.856	35.542	1
+Powidz		PL	Greater Poland	52.414	17.919	1
+Porzano		IT	Lombardy	45.401	10.196	1
+Pontgouin		FR	Centre-Val de Loire	48.482	1.160	1
+Ponte di Ferro		IT	Campania	40.885	14.394	1
+Po' Bandino		IT	Umbria	43.002	11.971	1
+Popovice		CZ	Zlín	49.053	17.527	1
+Pouezra		CI	Sassandra-Marahoue	7.450	-6.064	1
+Podgorje		SI	Municipality of Kamnik	46.217	14.583	1
+Polača		HR	Zadar	44.018	15.518	1
+Poliénas		FR	Auvergne-Rhône-Alpes	45.252	5.475	1
+Pourcieux		FR	Provence-Alpes-Côte d'Azur	43.471	5.785	1
+Podstrana – Sveti Martin		HR	Split-Dalmatia	43.477	16.570	1
+Porto San Paolo		IT	Sardinia	40.875	9.627	1
+Potworów		PL	Mazovia	51.509	20.722	1
+Poca		US	West Virginia	38.472	-81.814	1
+Pont Henri		GB	Wales	51.761	-4.208	1
+Portile		IT	Emilia-Romagna	44.581	10.938	1
+Point Lookout		AU	Queensland	-27.427	153.537	1
+Povcha		UA	Rivne Oblast	50.374	25.509	1
+Poggio di Roio		IT	Abruzzo	42.332	13.377	1
+Poiana Negrii		RO	Suceava	47.322	25.221	1
+Popudinské Močidľany		SK	Trnava Region	48.779	17.216	1
+Portville		US	New York	42.039	-78.341	1
+Pomaretto		IT	Piedmont	44.956	7.181	1
+Ponzano		IT	Tuscany	43.965	10.964	1
+Poxindeje de Morelos		MX	Hidalgo	20.269	-98.996	1
+Pokrzywnica		PL	Opole Voivodeship	50.333	18.062	1
+Pomona		US	Kansas	38.596	-95.454	1
+Pösing		DE	Bavaria	49.233	12.550	1
+Ponsanooth		GB	England	50.199	-5.144	1
+Pound		US	Virginia	37.124	-82.601	1
+Poienarii-Rali		RO	Prahova	44.750	26.033	1
+Portreath		GB	England	50.261	-5.289	1
+Poroy		PE	Cuzco Department	-13.497	-72.043	1
+Poza Larga Zapotal		MX	Veracruz	20.326	-97.476	1
+Potrerillos		MX	Sinaloa	23.028	-105.945	1
+Powell		US	Alabama	34.532	-85.895	1
+Pohle		DE	Lower Saxony	52.266	9.344	1
+Poza Azul de los Reyes		MX	Veracruz	20.620	-97.686	1
+Popovec		HR	Zagreb	45.850	16.140	1
+Pómpia		GR	Crete	35.009	24.867	1
+Pont-sur-Seine		FR	Grand Est	48.518	3.596	1
+Poggio di Chiesanuova		SM	Chiesanuova	43.905	12.421	1
+Pompeya		MX	Veracruz	20.026	-97.064	1
+Poenari		RO	Giurgiu County	44.470	25.771	1
+Poquott		US	New York	40.951	-73.084	1
+Podgorje		SI	Urban Municipality of Slovenj Gradec	46.472	15.084	1
+Pomeys		FR	Auvergne-Rhône-Alpes	45.650	4.444	1
+Poggersdorf		AT	Carinthia	46.650	14.450	1
+Ponzano Romano		IT	Lazio	42.257	12.570	1
+Podgumer		BG	Sofia-Capital	42.803	23.403	1
+Pontmain		FR	Pays de la Loire	48.439	-1.059	1
+Ponca		US	Nebraska	42.562	-96.706	1
+Poroinica		RO	Dâmbovița County	44.663	25.447	1
+Pozas de Santa Ana		MX	San Luis Potosí	22.809	-100.455	1
+Pollina		IT	Sicily	37.993	14.146	1
+Pomiechówek		PL	Mazovia	52.471	20.729	1
+Postârnacu		RO	Dâmbovița County	44.817	25.883	1
+Pozolapa		MX	Guerrero	16.878	-99.104	1
+Poltva		UA	Lviv	49.870	24.496	1
+Pongafré		CI	Savanes District	9.848	-6.159	1
+Pozzolo		IT	Lombardy	45.303	10.717	1
+Popovo		UA	Zakarpattia	48.270	22.425	1
+Pomerol		FR	New Aquitaine	44.933	-0.200	1
+Popelnaste		UA	Kirovohrad	48.661	33.706	1
+Poppi		IT	Tuscany	43.721	11.766	1
+Pousset		BE	Wallonia	50.695	5.304	1
+Pocono Springs		US	Pennsylvania	41.275	-75.411	1
+Poxtla		MX	México	19.138	-98.798	1
+Pontaumur		FR	Auvergne-Rhône-Alpes	45.869	2.675	1
+Port Royal		US	Pennsylvania	40.533	-77.386	1
+Pöggstall		AT	Lower Austria	48.317	15.204	1
+Pöggstall	Poeggstall	AT	Lower Austria	48.317	15.204	1
+Potterton		GB	Scotland	57.231	-2.091	1
+Poigny-la-Forêt		FR	Île-de-France	48.680	1.756	1
+Podkonice		SK	Banská Bystrica Region	48.800	19.258	1
+Porumbacu de Sus		RO	Sibiu County	45.715	24.473	1
+Poxcuatzingo		MX	Puebla	19.959	-97.978	1
+Polaincourt-et-Clairefontaine		FR	Bourgogne-Franche-Comté	47.882	6.070	1
+Poiana Micului		RO	Suceava	47.658	25.770	1
+Poiana Seciuri		RO	Gorj County	44.992	23.725	1
+Potríes		ES	Valencia	38.916	-0.196	1
+Polintotla		MX	Hidalgo	20.765	-98.507	1
+Pobrežje		SI	Municipality of Videm	46.385	15.879	1
+Point Venture		US	Texas	30.379	-97.996	1
+Pointis-de-Rivière		FR	Occitanie	43.087	0.617	1
+Potrerillos		HN	Santa Bárbara Department	15.267	-88.433	1
+Potom		AL	Berat County	40.488	20.373	1
+Potts Hill		AU	New South Wales	-33.893	151.034	1
+Port		FR	Auvergne-Rhône-Alpes	46.164	5.568	1
+Poule-les-Écharmeaux		FR	Auvergne-Rhône-Alpes	46.149	4.457	1
+Poligny		FR	Île-de-France	48.224	2.745	1
+Pongrac		SI	Municipality of Žalec	46.217	15.133	1
+Pōhākupu		US	Hawaii	21.381	-157.752	1
+Ponte di Serravalle		IT	Tuscany	43.896	10.822	1
+Pozzaglio		IT	Lombardy	45.200	10.053	1
+Polyplátanos		GR	Central Macedonia	40.683	22.191	1
+Poniativka		UA	Odesa	46.904	30.170	1
+Polytsi		UA	Volyn	51.568	25.131	1
+Pouzolles		FR	Occitanie	43.484	3.280	1
+Poyraz		TR	Istanbul	41.206	29.134	1
+Podolí		CZ	Zlín	49.041	17.529	1
+Poienile Zagrei		RO	Bistrița-Năsăud County	47.387	24.257	1
+Poznanovec		HR	Krapina-Zagorje	46.051	16.028	1
+Pochaivka		UA	Poltava	50.132	32.559	1
+Potocelu		RO	Dâmbovița County	44.892	25.247	1
+Potângeni		RO	Iași County	47.330	27.337	1
+Poliske		UA	Zhytomyr Oblast	50.904	28.538	1
+Potrero de Tenayac		MX	México	19.042	-100.212	1
+Podgajci Posavski		HR	Vukovar-Srijem	44.951	18.831	1
+Podlesí		CZ	Central Bohemia	49.690	13.982	1
+Pozo de Aróstegui (Las Correas)		MX	Guanajuato	20.355	-101.142	1
+Pollastri		IT	Campania	40.901	14.529	1
+Ponticelli		IT	Emilia-Romagna	44.321	11.653	1
+Potštejn		CZ	Hradec Králové Region	50.082	16.309	1
+Pofi		IT	Lazio	41.565	13.415	1
+Pomona Park		US	Florida	29.500	-81.591	1
+Pontgibaud		FR	Auvergne-Rhône-Alpes	45.832	2.851	1
+Poabénéfla		CI	Sassandra-Marahoue	6.571	-5.820	1
+Poxilá		MX	Yucatán	20.818	-89.805	1
+Poiana		RO	Bacău County	46.380	26.712	1
+Polerady		CZ	Central Bohemia	50.201	14.593	1
+Potochok		UA	Zakarpattia	48.304	23.422	1
+Podmočani		MK	Resen	41.024	21.051	1
+Port de Grave		CA	Newfoundland and Labrador	47.587	-53.212	1
+Poplar		US	Montana	48.113	-105.198	1
+Port-Mort		FR	Normandy	49.165	1.415	1
+Popotlán (Barrio Santo Tomás)		MX	Morelos	18.765	-98.766	1
+Porto Mosquito		CV	Ribeira Grande de Santiago	14.951	-23.685	1
+Poiana		RO	Ialomița County	44.549	27.258	1
+Pond Creek		US	Oklahoma	36.669	-97.801	1
+Pointe-Verte		CA	New Brunswick	47.854	-65.766	1
+Popivka		UA	Poltava	49.972	34.578	1
+Portico e San Benedetto		IT	Emilia-Romagna	44.026	11.782	1
+Podeni		RO	Cluj County	46.427	23.642	1
+Poieni		RO	Iași County	47.049	27.711	1
+Poshot		IR	Sistan and Baluchestan	25.093	61.357	1
+Podyachevo		RU	Moscow Oblast	56.263	37.249	1
+Poienița		RO	Arges	45.112	24.928	1
+Portacomaro		IT	Piedmont	44.957	8.258	1
+Podvinci		SI	Urban Municipality of Ptuj	46.432	15.917	1
+Ponte A Bozzone		IT	Tuscany	43.349	11.373	1
+Ponoară		RO	Bihor County	46.886	22.658	1
+Portgordon		GB	Scotland	57.664	-3.014	1
+Podgorje		HR	Krapina-Zagorje	45.992	16.125	1
+Point Reyes Station		US	California	38.069	-122.807	1
+Polémi		CY	Pafos	34.886	32.507	1
+Poggio Bustone		IT	Lazio	42.503	12.885	1
+Pohorniceni		MD	Orhei	47.373	28.883	1
+Podu Rizii		RO	Dâmbovița County	44.707	25.583	1
+Pocono Mountain Lake Estates		US	Pennsylvania	41.081	-75.696	1
+Pocono Mountain Lake Estates		US	Pennsylvania	41.155	-74.960	1
+Pokoundougou		CI	Woroba	8.280	-5.866	1
+Poromiv		UA	Volyn	50.752	24.084	1
+Port Elizabeth		VC	Grenadines Parish	13.011	-61.235	1
+Poueyferré		FR	Occitanie	43.120	-0.078	1
+Poulaines		FR	Centre-Val de Loire	47.152	1.663	1
+Polyana		RU	Amur Oblast	51.065	128.408	1
+Podillya		UA	Mykolaiv	47.300	31.133	1
+Poix-Terron		FR	Grand Est	49.650	4.641	1
+Point		US	Texas	32.932	-95.871	1
+Pollington		GB	England	53.671	-1.072	1
+Pontestura		IT	Piedmont	45.142	8.333	1
+Pouilloux		FR	Bourgogne-Franche-Comté	46.608	4.360	1
+Polańczyk		PL	Subcarpathia	49.370	22.421	1
+Poligné		FR	Brittany	47.888	-1.686	1
+Pontrhydyfen		GB	Wales	51.634	-3.745	1
+Port Ellen		GB	Scotland	55.633	-6.183	1
+Popeni		RO	Sălaj County	47.251	23.174	1
+Potter Heigham		GB	England	52.718	1.575	1
+Posta Fibreno		IT	Lazio	41.692	13.680	1
+Pozzo della Chiana		IT	Tuscany	43.293	11.800	1
+Pohořelice		CZ	Zlín	49.177	17.538	1
+Pollutri		IT	Abruzzo	42.138	14.592	1
+Pontigny		FR	Bourgogne-Franche-Comté	47.905	3.712	1
+Poum		CI	Zanzan District	8.416	-3.498	1
+Poggio Mirteto Scalo		IT	Lazio	42.254	12.640	1
+Pointis-Inard		FR	Occitanie	43.086	0.811	1
+Pontepietra		IT	Piedmont	45.043	7.319	1
+Portezuelo		MX	México	19.526	-99.659	1
+Potós		GR	East Macedonia and Thrace	40.612	24.608	1
+Porto Santa Margherita		IT	Veneto	45.589	12.858	1
+Polkville		US	Mississippi	32.194	-89.693	1
+Pocoboch		MX	Yucatán	20.975	-88.116	1
+Pontpierre		FR	Grand Est	49.044	6.640	1
+Podljubelj		SI	Municipality of Tržič	46.412	14.275	1
+Podstrana - Grbavac		HR	Split-Dalmatia	43.482	16.559	1
+Poienari		RO	Gorj County	45.139	23.737	1
+Ponta da Achada		CV	Santa Cruz	15.133	-23.540	1
+Porullo		MX	Guanajuato	20.168	-101.097	1
+Port MacDonnell		AU	South Australia	-38.053	140.700	1
+Potlatch		US	Idaho	46.922	-116.898	1
+Poblado Francisco Santana Peralta		MX	Baja California	32.469	-115.068	1
+Podsarnie		PL	Lesser Poland	49.553	19.790	1
+Pomona		US	Kansas	38.608	-95.452	1
+Ponte San Michele		IT	Campania	40.829	14.592	1
+Poulan		US	Georgia	31.513	-83.788	1
+Poharshchyna		UA	Poltava	50.451	33.582	1
+Počitelj		BA	Federation of B&H	43.134	17.733	1
+Poganu		RO	Olt	44.661	24.319	1
+Pouillé		FR	Centre-Val de Loire	47.317	1.290	1
+Ponciano Arriaga		MX	Chiapas	16.488	-92.626	1
+Porchères		FR	New Aquitaine	45.030	0.010	1
+Porto Alegre		ST	São Tomé Island	0.034	6.534	1
+Potuga		PA	Herrera Province	8.066	-80.621	1
+Polk		US	Pennsylvania	41.367	-79.929	1
+Pollenzo		IT	Piedmont	44.687	7.895	1
+Pouzdřany		CZ	South Moravian	48.934	16.625	1
+Podbrezje		SI	Municipality of Naklo	46.300	14.283	1
+Poczesna		PL	Silesia	50.714	19.133	1
+Poggio Nativo		IT	Lazio	42.218	12.797	1
+Pokrent		DE	Mecklenburg-Vorpommern	53.649	11.146	1
+Podu Lacului		RO	Vrancea	45.643	26.990	1
+Podgorač		HR	County of Osijek-Baranja	45.459	18.223	1
+Pormpuraaw		AU	Queensland	-14.899	141.621	1
+Port Waikato		NZ	Waikato Region	-37.390	174.728	1
+Pouzay		FR	Centre-Val de Loire	47.082	0.533	1
+Posol’skoye		RU	Buryatiya Republic	52.021	106.176	1
+Pollos		ES	Castille and León	41.444	-5.125	1
+Pohan		CI	Montagnes	6.553	-7.936	1
+Popoiu		RO	Bacău County	46.542	26.117	1
+Poppino		IT	Lombardy	46.014	8.765	1
+Poiana		RO	Vrancea	45.876	26.759	1
+Polanka		PL	Lesser Poland	49.862	19.939	1
+Poncha Springs		US	Colorado	38.513	-106.077	1
+Pojezna		BA	Srpska	44.838	17.840	1
+Pólvora		PE	San Martín Department	-7.908	-76.671	1
+Pohled		CZ	Vysocina	49.604	15.648	1
+Poienii de Sus		RO	Bihor County	46.608	22.517	1
+Pompeiana		IT	Liguria	43.853	7.888	1
+Pokrovka		UA	Sumy	50.802	35.382	1
+Poucharramet		FR	Occitanie	43.417	1.173	1
+Poblado Cinco (Nuevo Villa Ojitlán)		MX	Veracruz	18.433	-96.064	1
+Port Trevorton		US	Pennsylvania	40.707	-76.866	1
+Pöckau		AT	Carinthia	46.550	13.744	1
+Pöckau	Poeckau	AT	Carinthia	46.550	13.744	1
+Poncins		FR	Auvergne-Rhône-Alpes	45.725	4.170	1
+Portopetro		ES	Balearic Islands	39.362	3.208	1
+Poblado San Felipe		MX	Sonora	30.837	-112.820	1
+Poiana		RO	Neamț County	47.298	26.361	1
+Pouilly-le-Monial		FR	Auvergne-Rhône-Alpes	45.957	4.647	1
+Ponte Arche		IT	Trentino-Alto Adige	46.035	10.873	1
+Podilske		UA	Cherkasy	49.744	31.971	1
+Podkraj pri Velenju		SI	Urban Municipality of Velenje	46.352	15.089	1
+Pognana Lario		IT	Lombardy	45.880	9.158	1
+Poblado Tierra y Libertad (Paso Piedra)		MX	Veracruz	21.855	-98.061	1
+Pontetto-Roldo		IT	Piedmont	46.152	8.321	1
+Pomoquita		MX	Michoacán	19.887	-100.367	1
+Pouce Coupe		CA	British Columbia	55.717	-120.136	1
+Poiana		RO	Caraș-Severin County	45.353	22.178	1
+Pointe-du-Chêne		CA	New Brunswick	46.236	-64.517	1
+Ponta do Pargo		PT	Madeira	32.811	-17.249	1
+Pouillé-les-Côteaux		FR	Pays de la Loire	47.456	-1.162	1
+Pöttelsdorf		AT	Burgenland	47.754	16.439	1
+Pöttelsdorf	Poettelsdorf	AT	Burgenland	47.754	16.439	1
+Podolí		CZ	South Moravian	49.050	17.200	1
+Port-de-Lanne		FR	New Aquitaine	43.565	-1.179	1
+Pocitos de Corrales		MX	Guanajuato	20.720	-100.944	1
+Poiana Largului		RO	Neamț County	47.095	25.978	1
+Pozo Hondo		MX	Guanajuato	21.406	-100.608	1
+Poussay		FR	Grand Est	48.320	6.124	1
+Poroto		PE	La Libertad	-8.011	-78.768	1
+Poza Verde		MX	Veracruz	20.572	-97.253	1
+Pozo de Guadalajara		ES	Castille-La Mancha	40.495	-3.181	1
+Pöllau bei Gleisdorf		AT	Styria	47.067	15.800	1
+Pöllau bei Gleisdorf	Poellau bei Gleisdorf	AT	Styria	47.067	15.800	1
+Polezne		UA	Odesa	47.104	29.839	1
+Port Vincent		US	Louisiana	30.334	-90.850	1
+Polykárpi		GR	West Macedonia	40.522	21.321	1
+Pomport		FR	New Aquitaine	44.780	0.418	1
+Porichchya		UA	Mykolaiv	47.386	31.117	1
+Poteč		CZ	Zlín	49.154	18.035	1
+Pocahontas		US	Illinois	38.828	-89.540	1
+Poggi Inferiore Poggi Superiore		IT	Liguria	43.870	7.984	1
+Portachuelo		PA	Chiriquí Province	8.477	-82.421	1
+Poblado Francisco I. Madero		MX	Chiapas	14.749	-92.199	1
+Port au Choix		CA	Newfoundland and Labrador	50.717	-57.365	1
+Pouilly		FR	Grand Est	49.050	6.186	1
+Poderia		IT	Campania	40.094	15.383	1
+Port Alice		CA	British Columbia	50.384	-127.451	1
+Popovac		HR	County of Osijek-Baranja	45.809	18.658	1
+Podgorje		HR	Virovitica-Podravina	45.825	17.347	1
+Pont-Noyelles		FR	Hauts-de-France	49.941	2.444	1
+Potrero Horcón		MX	Veracruz	21.606	-98.289	1
+Pozzo		IT	Friuli Venezia Giulia	45.851	12.612	1
+Pommereuil		FR	Hauts-de-France	50.112	3.596	1
+Powderly		US	Kentucky	37.237	-87.159	1
+Poincy		FR	Île-de-France	48.970	2.936	1
+Pohrebniaky		UA	Poltava	49.585	32.796	1
+Pokrovske		UA	Kirovohrad	48.279	29.816	1
+Pougny		FR	Auvergne-Rhône-Alpes	46.140	5.949	1
+Poxcautla		MX	Veracruz	18.743	-96.978	1
+Ponemah		US	Minnesota	48.021	-94.914	1
+Point Comfort		US	Texas	28.680	-96.560	1
+Pokanayevka		RU	Krasnoyarsk Krai	56.516	97.661	1
+Port Isaac		GB	England	50.593	-4.829	1
+Potomac		US	Illinois	40.305	-87.801	1
+Poieni		RO	Bacău County	46.283	26.567	1
+Polica		SI	Municipality of Grosuplje	45.982	14.705	1
+Ponchiera		IT	Lombardy	46.181	9.872	1
+Poggio-di-Venaco		FR	Corsica	42.258	9.186	1
+Pöllach		AT	Salzburg	47.783	13.350	1
+Pöllach	Poellach	AT	Salzburg	47.783	13.350	1
+Poljica		HR	Split-Dalmatia	43.521	16.135	1
+Polesine		IT	Lombardy	44.986	10.804	1
+Porum		US	Oklahoma	35.356	-95.266	1
+Pontrhydfendigaid		GB	Wales	52.283	-3.863	1
+Poughill		GB	England	50.843	-4.527	1
+Podlesie Duże		PL	Mazovia	51.629	21.154	1
+Pont-Authou		FR	Normandy	49.244	0.713	1
+Pompignan		FR	Occitanie	43.895	3.856	1
+Pozolapan (Cartagena)		MX	Veracruz	18.362	-95.094	1
+Poljica		HR	Split-Dalmatia	43.420	17.115	1
+Pontey		IT	Aosta Valley	45.739	7.588	1
+Pozzarello		IT	Tuscany	43.857	10.833	1
+Poiana lui Stângă		RO	Giurgiu County	44.511	25.586	1
+Pouzols		FR	Occitanie	43.618	3.513	1
+Porto Baixo		CV	Santa Cruz	15.140	-23.529	1
+Pomas		FR	Occitanie	43.112	2.292	1
+Ponor		RO	Alba County	46.333	23.417	1
+Pont Cassé		DM	Saint Paul Parish	15.367	-61.350	1
+Pontemaodino		IT	Emilia-Romagna	44.833	12.150	1
+Popești		RO	Prahova	45.107	26.234	1
+Point Hope		US	Alaska	68.349	-166.735	1
+Pohlitz		DE	Thuringia	50.939	12.025	1
+Port Morien		CA	Nova Scotia	46.134	-59.874	1
+Potrerillo Coapinole		MX	Guerrero	16.966	-98.706	1
+Pozhar		XK	Gjakova	42.537	20.351	1
+Pocapaglia		IT	Piedmont	44.715	7.883	1
+Potopinu		RO	Olt	44.194	24.353	1
+Počenice-Tetětice		CZ	Zlín	49.273	17.236	1
+Polesine Parmense		IT	Emilia-Romagna	45.017	10.090	1
+Posavski Bregi		HR	Zagreb County	45.680	16.354	1
+Poullítsa		GR	Peloponnese	37.959	22.771	1
+Podbrdo		SI	Municipality of Tolmin	46.210	13.964	1
+Polýmylos		GR	West Macedonia	40.371	22.067	1
+Podu Lung		RO	Prahova	45.235	25.647	1
+Ponte San Lorenzo		IT	Umbria	42.536	12.580	1
+Pontoirákleia		GR	Central Macedonia	41.104	22.622	1
+Pomacocha		PE	Apurímac Department	-14.084	-73.591	1
+Popeni		RO	Bacău County	46.172	26.935	1
+Possidente		IT	Basilicate	40.782	15.774	1
+Poilley		FR	Normandy	48.618	-1.310	1
+Portón		PA	Chiriquí Province	8.565	-82.786	1
+Potzneusiedl		AT	Burgenland	48.045	16.948	1
+Poggiofiorito		IT	Abruzzo	42.254	14.321	1
+Post Oak Bend City		US	Texas	32.632	-96.314	1
+Pömmelte		DE	Saxony-Anhalt	51.994	11.836	1
+Pömmelte	Poemmelte	DE	Saxony-Anhalt	51.994	11.836	1
+Poșta		RO	Tulcea County	45.116	28.625	1
+Potrero Nuevo		MX	México	18.899	-99.629	1
+Podevčevo		HR	Varaždin	46.210	16.294	1
+Pournoy-la-Chétive		FR	Grand Est	49.019	6.154	1
+Powerview		CA	Manitoba	50.566	-96.199	1
+Poienii de Jos		RO	Bihor County	46.608	22.501	1
+Pouydesseaux		FR	New Aquitaine	43.969	-0.325	1
+Polohy-Yanenky		UA	Kyiv Oblast	49.956	31.729	1
+Port Saunders		CA	Newfoundland and Labrador	50.650	-57.298	1
+Potosi		US	Wisconsin	42.689	-90.712	1
+Poillé-sur-Vègre		FR	Pays de la Loire	47.919	-0.266	1
+Pozuelo		ES	Castille-La Mancha	38.810	-2.101	1
+Portari		RO	Vaslui County	46.738	27.700	1
+Potok		HR	Sisak-Moslavina	45.549	16.591	1
+Poiana		RO	Constanța County	44.222	28.500	1
+Powers		US	Oregon	42.883	-124.073	1
+Policiori		RO	Buzău County	45.338	26.657	1
+Povljana		HR	Zadar	44.347	15.116	1
+Port Leyden		US	New York	43.583	-75.345	1
+Poley		DE	Saxony-Anhalt	51.775	11.821	1
+Ponte d'Oro		IT	Tuscany	43.761	10.364	1
+Poplevinskiy		RU	Ryazan Oblast	53.685	39.544	1
+Posmuș		RO	Bistrița-Năsăud County	46.983	24.583	1
+Podil		UA	Poltava	49.670	33.882	1
+Pogny		FR	Grand Est	48.858	4.484	1
+Poiana		RO	Bihor County	46.448	22.580	1
+Pont Suaz-Ampaillant		IT	Aosta Valley	45.727	7.319	1
+Pont-Melvez		FR	Brittany	48.461	-3.307	1
+Pocantla		MX	Hidalgo	20.843	-98.313	1
+Port Deposit		US	Maryland	39.605	-76.115	1
+Poľný Kesov		SK	Nitra Region	48.165	18.067	1
+Pokr Masrik		AM	Gegharkunik	40.257	45.722	1
+Pollinkhove		BE	Flanders	50.971	2.733	1
+Potrero		US	California	32.605	-116.613	1
+Podravska Moslavina		HR	County of Osijek-Baranja	45.786	17.983	1
+Pona Alta		PE	Amazonas	-5.898	-78.364	1
+Port Wakefield		AU	South Australia	-34.185	138.145	1
+Porto Carro		PT	Leiria	39.644	-8.894	1
+Pochitocal 1ra. Sección (La Palma)		MX	Tabasco	17.629	-92.744	1
+Pocitos		MX	Veracruz	18.701	-96.787	1
+Pornassio		IT	Liguria	44.071	7.870	1
+Poyably		CI	Montagnes	6.504	-8.389	1
+Pozowice		PL	Lesser Poland	49.974	19.698	1
+Poggiana		IT	Veneto	45.719	11.882	1
+Pougouvagné		CI	Zanzan District	8.086	-2.965	1
+Podgoria		RO	Prahova	45.108	26.310	1
+Pogorzela		PL	Opole Voivodeship	50.787	17.494	1
+Ponte All'Ania		IT	Tuscany	44.042	10.494	1
+Potter Valley		US	California	39.322	-123.113	1
+Poggio Terzarmata		IT	Friuli Venezia Giulia	45.888	13.519	1
+Poyentimari		PE	Cuzco Department	-12.327	-72.886	1
+Podgoreni		MD	Rezina	47.561	28.779	1
+Podsedice		CZ	Ústí nad Labem Region	50.472	13.948	1
+Port Austin		US	Michigan	44.046	-82.994	1
+Popůvky		CZ	South Moravian	49.177	16.488	1
+Potěhy		CZ	Central Bohemia	49.869	15.420	1
+Podolanka		CZ	Central Bohemia	50.163	14.605	1
+Poggio Catino		IT	Lazio	42.294	12.698	1
+Povedilla		ES	Castille-La Mancha	38.700	-2.602	1
+Pocitos		MX	Puebla	19.268	-97.284	1
+Podhorní Újezd a Vojice		CZ	Hradec Králové Region	50.391	15.514	1
+Pokrovka		UA	Odesa	47.582	30.367	1
+Pommier-de-Beaurepaire		FR	Auvergne-Rhône-Alpes	45.398	5.118	1
+Pommiers-la-Placette		FR	Auvergne-Rhône-Alpes	45.319	5.656	1
+Podgradina		HR	Zadar	44.184	15.488	1
+Podu Hagiului		RO	Iași County	46.861	28.078	1
+Poederoijen		NL	Gelderland	51.787	5.081	1
+Portosin		ES	Galicia	42.758	-8.949	1
+Podstrana - Strožanac Gornji		HR	Split-Dalmatia	43.500	16.546	1
+Portobuffolè		IT	Veneto	45.857	12.538	1
+Poyartin		FR	New Aquitaine	43.685	-0.868	1
+Poilly-sur-Tholon		FR	Bourgogne-Franche-Comté	47.865	3.394	1
+Polocote de Arriba		MX	San Luis Potosí	22.959	-101.131	1
+Pont-de-Poitte		FR	Bourgogne-Franche-Comté	46.587	5.691	1
+Pongokofikro		CI	Lacs District	7.783	-4.433	1
+Pomeroy		US	Iowa	42.551	-94.684	1
+Postomino		PL	West Pomerania	54.494	16.714	1
+Pontevès		FR	Provence-Alpes-Côte d'Azur	43.554	6.029	1
+Poljana Čička		HR	Zagreb County	45.683	16.180	1
+Pont-de-Ruan		FR	Centre-Val de Loire	47.262	0.575	1
+Ponticelli		IT	Umbria	42.931	11.975	1
+Poborszów		PL	Opole Voivodeship	50.375	18.083	1
+Poggiridenti Alto		IT	Lombardy	46.175	9.926	1
+Poiana di Granfion		IT	Veneto	45.486	11.730	1
+Poowong		AU	Victoria	-38.343	145.764	1
+Portpatrick		GB	Scotland	54.841	-5.117	1
+Powellton		US	West Virginia	38.099	-81.324	1
+Polnička		CZ	Vysocina	49.608	15.916	1
+Podișor		RO	Giurgiu County	44.390	25.714	1
+Polhov Gradec		SI	Municipality of Dobrova–Polhov Gradec	46.067	14.316	1
+Poltavka		UA	Mykolaiv	47.533	32.514	1
+Pontville		AU	Tasmania	-42.687	147.269	1
+Portal		US	Georgia	32.538	-81.932	1
+Poblado Morelos		MX	Oaxaca	17.152	-96.775	1
+Porazava		BY	Grodnenskaya	52.937	24.366	1
+Poyales del Hoyo		ES	Castille and León	40.173	-5.166	1
+Pozo de Villa		MX	Nayarit	21.832	-105.303	1
+Polianytsia		UA	Ivano-Frankivsk	48.351	24.431	1
+Ponta Figo		ST	São Tomé Island	0.346	6.544	1
+Pozo Lorente		ES	Castille-La Mancha	39.076	-1.507	1
+Podgrad		SI	Municipality of Ilirska Bistrica	45.522	14.146	1
+Polruan		GB	England	50.327	-4.631	1
+Pommerieux		FR	Pays de la Loire	47.824	-0.898	1
+Pouilly-sur-Saône		FR	Bourgogne-Franche-Comté	47.016	5.121	1
+Polje Krapinsko		HR	Krapina-Zagorje	46.141	15.882	1
+Portneuf-sur-Mer		CA	Quebec	48.668	-69.188	1
+Pommiers		FR	Hauts-de-France	49.393	3.273	1
+Porte		IT	Piedmont	44.887	7.270	1
+Pouilley-Français		FR	Bourgogne-Franche-Comté	47.206	5.845	1
+Podluhy		CZ	Central Bohemia	49.816	13.914	1
+Pohoří		CZ	Hradec Králové Region	50.292	16.099	1
+Potok Wielki		PL	Świętokrzyskie	50.601	20.227	1
+Pouligny-Notre-Dame		FR	Centre-Val de Loire	46.483	2.017	1
+Podhokhóri		GR	East Macedonia and Thrace	40.831	24.025	1
+Popești		RO	Vâlcea County	45.095	24.476	1
+Poșta		RO	Ilfov	44.378	26.312	1
+Ponte Nuovo		IT	Umbria	43.004	12.428	1
+Poullakídha		GR	Peloponnese	37.649	22.814	1
+Poggio Favaro-San Bernardo		IT	Liguria	44.383	9.079	1
+Polianivka		UA	Zaporizhzhia	46.742	35.083	1
+Port Sanilac		US	Michigan	43.431	-82.542	1
+Potrerillos		MX	San Luis Potosí	21.310	-99.074	1
+Poljanec		HR	Varaždin	46.267	16.574	1
+Ponteterra		IT	Lombardy	44.995	10.465	1
+Pournári		GR	Thessaly	39.776	22.576	1
+Poznanka Persha		UA	Odesa	47.925	29.938	1
+Ponte d'Assi		IT	Umbria	43.310	12.576	1
+Poplar		US	Wisconsin	46.584	-91.799	1
+Portula		IT	Piedmont	45.675	8.172	1
+Poruba pod Vihorlátom		SK	Košice Region	48.826	22.137	1
+Port Matilda		US	Pennsylvania	40.800	-78.054	1
+Pozuelo de Zarzón		ES	Extremadura	40.148	-6.415	1
+Poúlithra		GR	Peloponnese	37.109	22.886	1
+Podei		RO	Bacău County	46.409	26.443	1
+Pontarmé		FR	Hauts-de-France	49.153	2.550	1
+Portland North		AU	Victoria	-38.309	141.571	1
+Poscante		IT	Lombardy	45.784	9.688	1
+Pomós		CY	Pafos	35.160	32.546	1
+Poblado Janitzio		MX	Baja California	32.528	-114.854	1
+Popoyatlajco		MX	Guerrero	17.501	-99.269	1
+Portland		US	North Dakota	47.498	-97.370	1
+Pontillas		BE	Wallonia	50.549	5.021	1
+Popești		RO	Cluj County	46.824	23.535	1
+Pöllwitz		DE	Thuringia	50.624	12.038	1
+Pöllwitz	Poellwitz	DE	Thuringia	50.624	12.038	1
+Ponte Rizzoli		IT	Emilia-Romagna	44.465	11.510	1
+Polazzo		IT	Friuli Venezia Giulia	45.857	13.487	1
+Pozzillo		IT	Campania	41.203	14.195	1
+Ponte di Castegnero		IT	Veneto	45.437	11.601	1
+Porter		US	Oklahoma	35.871	-95.522	1
+Pouillé		FR	Pays de la Loire	46.507	-0.950	1
+Popivka		UA	Kirovohrad	48.912	33.517	1
+Podu Doamnei		RO	Giurgiu County	44.308	25.745	1
+Potámi		CY	Nicosia	35.104	33.030	1
+Pohulianka		UA	Volyn	51.821	25.117	1
+Podčetrtek		SI	Municipality of Podčetrtek	46.157	15.597	1
+Pogorzel		PL	Mazovia	52.114	21.587	1
+Postăvari		RO	Călărași County	44.330	26.276	1
+Pointblank		US	Texas	30.746	-95.213	1
+Pozuelo		MX	Veracruz	18.828	-96.076	1
+Point Leamington		CA	Newfoundland and Labrador	49.334	-55.400	1
+Potrero del Bordo (Santa María)		MX	Veracruz	19.538	-96.974	1
+Pozděchov		CZ	Zlín	49.233	17.955	1
+Poisson		FR	Bourgogne-Franche-Comté	46.385	4.129	1
+Portland West		AU	Victoria	-38.354	141.574	1
+Point de Bute		CA	New Brunswick	45.901	-64.242	1
+Potrerillo		PE	Piura	-4.700	-80.102	1
+Port Washington		US	Ohio	40.328	-81.521	1
+Polincove		FR	Hauts-de-France	50.848	2.091	1
+Ponova Vas		SI	Municipality of Grosuplje	45.938	14.633	1
+Pouyastruc		FR	Occitanie	43.268	0.171	1
+Poblado Puente Treviño		MX	Baja California	32.595	-114.985	1
+Podu Broșteni		RO	Arges	44.743	24.857	1
+Poiana		RO	Neamț County	47.029	25.880	1
+Port Hughes		AU	South Australia	-34.083	137.550	1
+Portesham		GB	England	50.671	-2.564	1
+Povstyn		UA	Poltava	50.170	32.631	1
+Poeke		BE	Flanders	51.039	3.445	1
+Porossan		IT	Aosta Valley	45.756	7.327	1
+Pozzale		IT	Veneto	46.436	12.365	1
+Pouillenay		FR	Bourgogne-Franche-Comté	47.507	4.468	1
+Pobyeda		UA	Donetsk	47.979	38.809	1
+Potzontepec		MX	México	18.738	-99.893	1
+Pouilly-sur-Serre		FR	Hauts-de-France	49.681	3.590	1
+Polinago		IT	Emilia-Romagna	44.345	10.726	1
+Ponte Ete-Caldarette		IT	The Marches	43.139	13.717	1
+Portinscale		GB	England	54.601	-3.162	1
+Poyanne		FR	New Aquitaine	43.756	-0.817	1
+Polkovnik Zhelyazovo		BG	Kardzhali	41.462	25.675	1
+Porrino		IT	Lazio	41.673	13.511	1
+Potoichán		MX	Guerrero	17.423	-98.719	1
+Polepy		CZ	Central Bohemia	50.005	15.206	1
+Pommard		FR	Bourgogne-Franche-Comté	47.010	4.795	1
+Potrerillos del Río		MX	Guanajuato	20.220	-101.795	1
+Poiana		RO	Suceava	47.796	26.276	1
+Pokrovske		UA	Poltava	50.050	34.377	1
+Ponthoile		FR	Hauts-de-France	50.214	1.711	1
+Poblado Alfredo V. Bonfil		MX	Baja California	32.342	-115.069	1
+Podbrest		HR	Međimurje	46.330	16.547	1
+Port Campbell		AU	Victoria	-38.619	142.996	1
+Pocreaca		RO	Iași County	46.963	27.785	1
+Poenari		RO	Vâlcea County	45.103	24.335	1
+Ponce de Leon		US	Florida	30.723	-85.937	1
+Ponlat-Taillebourg		FR	Occitanie	43.111	0.600	1
+Popești		RO	Neamț County	47.151	25.870	1
+Pongobamba		PE	Cuzco Department	-13.424	-72.038	1
+Port-de-Piles		FR	New Aquitaine	47.003	0.600	1
+Pouant		FR	New Aquitaine	47.006	0.271	1
+Poljane		HR	Primorje-Gorski Kotar	45.317	14.268	1
+Popoctepetl		MX	Veracruz	18.513	-95.316	1
+Pomachaca		PE	Junin	-11.384	-75.688	1
+Ponte Barizzo		IT	Campania	40.493	15.018	1
+Poza Verde		MX	Guerrero	16.804	-98.908	1
+Pozo Blanco		MX	Guanajuato	21.282	-100.649	1
+Police		CZ	Zlín	49.457	17.868	1
+Ponthévrard		FR	Île-de-France	48.552	1.910	1
+Podgajci Podravski		HR	County of Osijek-Baranja	45.729	18.271	1
+Podgora Krapinska		HR	Krapina-Zagorje	46.181	15.863	1
+Potmelțu		RO	Dolj	44.410	23.651	1
+Porcaro		FR	Brittany	47.910	-2.199	1
+Poșaga de Jos		RO	Alba County	46.431	23.440	1
+Polo		US	Missouri	39.552	-94.041	1
+Poltavka		UA	Mykolaiv	47.879	30.756	1
+Poręba Górna		PL	Lesser Poland	50.354	19.791	1
+Pocinovice		CZ	Plzeň Region	49.343	13.133	1
+Podvrh		HR	Zagreb County	45.834	15.686	1
+Polanco (Ranchería Mineral Polanco)		MX	Chihuahua	26.834	-107.636	1
+Pouillé		FR	New Aquitaine	46.537	0.577	1
+Pozuelo del Páramo		ES	Castille and León	42.171	-5.768	1
+Polkville		US	North Carolina	35.418	-81.643	1
+Poggio Sannita		IT	Molise	41.779	14.415	1
+Polohy		UA	Poltava	49.396	34.620	1
+Ponthaux		CH	Fribourg	46.815	7.041	1
+Ponterotto-Giustizia		IT	Veneto	45.453	11.828	1
+Posterstein		DE	Thuringia	50.867	12.267	1
+Potrerillo		MX	Tabasco	18.350	-92.838	1
+Pobladura de Pelayo García		ES	Castille and León	42.306	-5.686	1
+Pocyaxum		MX	Campeche	19.729	-90.351	1
+Pointon		GB	England	52.872	-0.343	1
+Pommérieux		FR	Grand Est	48.997	6.174	1
+Podu Oltului		RO	Brașov County	45.760	25.723	1
+Podgorci		SI	Municipality of Ormož	46.429	16.064	1
+Poienari		RO	Arges	45.070	24.531	1
+Podpeč		SI	Municipality of Brezovica	45.970	14.418	1
+Point MacKenzie		US	Alaska	61.360	-149.978	1
+Pokrovka		UA	Dnipropetrovsk	48.235	34.068	1
+Poříčí u Litomyšle		CZ	Pardubice Region	49.798	16.194	1
+Potravlje		HR	Split-Dalmatia	43.785	16.561	1
+Poiana		RO	Botoșani County	47.845	26.424	1
+Polonia		US	Wisconsin	44.570	-89.413	1
+Pozzecco		IT	Friuli Venezia Giulia	45.958	13.091	1
+Poona		AU	Queensland	-25.715	152.910	1
+Pohuantitla		MX	Hidalgo	20.869	-98.312	1
+Podreča		SI	Urban Municipality of Kranj	46.173	14.413	1
+Pomar de Valdivia		ES	Castille and León	42.774	-4.168	1
+Portezuelo		MX	Querétaro	20.595	-99.739	1
+Poiana		RO	Bacău County	46.275	27.423	1
+Police		PL	Greater Poland	52.365	18.470	1
+Pötenitz		DE	Mecklenburg-Vorpommern	53.949	10.924	1
+Pötenitz	Poetenitz	DE	Mecklenburg-Vorpommern	53.949	10.924	1
+Pohnsdorf		DE	Schleswig-Holstein	54.240	10.249	1
+Pomfret		US	Maryland	38.577	-77.031	1
+Podivka		UA	Kherson	46.656	33.816	1
+Poiana Aiudului		RO	Alba County	46.365	23.606	1
+Postkabasakal		TR	Adana	37.488	35.666	1
+Porominovo		BG	Kyustendil	42.076	23.086	1
+Pont-Trambouze		FR	Auvergne-Rhône-Alpes	46.072	4.314	1
+Port Blandford		CA	Newfoundland and Labrador	48.350	-54.165	1
+Poreiá		GR	West Macedonia	40.489	21.212	1
+Pomona		US	Missouri	36.867	-91.914	1
+Ponte Armellina Zona Residenziale		IT	The Marches	43.781	12.712	1
+Pokrovske		UA	Poltava	49.979	34.039	1
+Pokrzywnica		PL	Mazovia	52.621	21.019	1
+Portland		US	Pennsylvania	40.923	-75.097	1
+Poienari		RO	Arges	45.317	24.650	1
+Ponuga		PA	Veraguas Province	7.883	-80.977	1
+Potrero Segundo		MX	Veracruz	21.354	-98.269	1
+Pont-de-Labeaume		FR	Auvergne-Rhône-Alpes	44.667	4.290	1
+Pope		LV	Ventspils Municipality	57.398	21.852	1
+Popocatzin		MX	Guerrero	17.377	-99.021	1
+Potejámel		MX	Hidalgo	21.258	-98.596	1
+Porrera		ES	Catalonia	41.189	0.856	1
+Pozal de Gallinas		ES	Castille and León	41.318	-4.839	1
+Počepice		CZ	Central Bohemia	49.596	14.381	1
+Ponte dell'Aspio		IT	The Marches	43.529	13.499	1
+Portiglioni		IT	Tuscany	42.880	10.779	1
+Posada de Valdeón		ES	Castille and León	43.152	-4.921	1
+Postfeld		DE	Schleswig-Holstein	54.210	10.213	1
+Potok Wielki		PL	Lublin	50.791	22.216	1
+Potrerillos		MX	Sinaloa	23.453	-105.828	1
+Podu Pitarului		RO	Călărași County	44.340	26.379	1
+Portobelillo		PA	Herrera Province	8.017	-80.598	0
+Pocrí		PA	Los Santos Province	7.660	-80.119	0
+Podedwórze		PL	Lublin	51.688	23.200	0
+Pommern		DE	Rheinland-Pfalz	50.167	7.283	0
+Podbablje Gornje		HR	Split-Dalmatia	43.393	17.180	0
+Pont de Molins		ES	Catalonia	42.314	2.930	0
+Poggio San Marcello		IT	The Marches	43.511	13.074	0
+Pozorrubio		ES	Castille-La Mancha	39.816	-2.949	0
+Pomabamba		PE	Ayacucho	-13.604	-74.235	0
+Podington		GB	England	52.254	-0.625	0
+Pogeez		DE	Schleswig-Holstein	53.751	10.729	0
+Potoni		PE	Puno	-14.390	-70.105	0
+Postua		IT	Piedmont	45.714	8.229	0
+Poświętne		PL	Łódź Voivodeship	51.532	20.365	0
+Pomacocha		PE	Huancavelica	-12.874	-74.532	0
+Poyenberg		DE	Schleswig-Holstein	54.041	9.690	0
+Pórtugos		ES	Andalusia	36.942	-3.311	0
+Portofino		IT	Liguria	44.303	9.209	0
+Pozzol Groppo		IT	Piedmont	44.878	9.030	0
+Ponzano di Fermo		IT	The Marches	43.104	13.660	0
+Porkeri		FO	Suðuroy	61.481	-6.745	0
+Pollica		IT	Campania	40.191	15.057	0
+Poza de la Sal		ES	Castille and León	42.665	-3.501	0
+Poggio San Lorenzo		IT	Lazio	42.252	12.843	0
+Portaje		ES	Extremadura	39.918	-6.562	0
+Pölich		DE	Rheinland-Pfalz	49.800	6.850	0
+Podlehnik		SI	Municipality of Podlehnik	46.335	15.879	0
+Pohl		DE	Rheinland-Pfalz	50.250	7.867	0
+Podcrkavlje		HR	Brod-Posavina	45.224	18.010	0
+Pontinvrea		IT	Liguria	44.442	8.436	0
+Portigliola		IT	Calabria	38.227	16.203	0
+Poggensee		DE	Schleswig-Holstein	53.642	10.578	0
+Pozoamargo		ES	Castille-La Mancha	39.366	-2.196	0
+Polvica		IT	Campania	40.695	14.640	0
+Podvelka		SI	Municipality of Podvelka	46.588	15.328	0
+Pobladura del Valle		ES	Castille and León	42.103	-5.733	0
+Pocohuanca		PE	Apurímac Department	-14.218	-73.087	0
+Pozuelo de Aragón		ES	Aragon	41.764	-1.423	0
+Pozuelo del Rey		ES	Madrid	40.365	-3.317	0
+Portico di Romagna		IT	Emilia-Romagna	44.027	11.781	0
+Portezuelo		ES	Extremadura	39.812	-6.474	0
+Polia		IT	Calabria	38.751	16.312	0
+Postalesio		IT	Lombardy	46.174	9.777	0
+Ponti		IT	Piedmont	44.628	8.365	0
+Poveda de las Cintas		ES	Castille and León	41.046	-5.260	0
+Pomaro Monferrato		IT	Piedmont	45.062	8.596	0
+Pozoantiguo		ES	Castille and León	41.597	-5.437	0
+Poświętne		PL	Mazovia	52.330	21.421	0
+Pompu		IT	Sardinia	39.725	8.796	0
+Pometo		IT	Lombardy	44.928	9.273	0
+Poza de la Vega		ES	Castille and León	42.578	-4.798	0
+Pötting		AT	Upper Austria	48.283	13.771	0
+Pötting	Poetting	AT	Upper Austria	48.283	13.771	0
+Pontelatone		IT	Campania	41.195	14.248	0
+Poppendorf		AT	Styria	46.856	15.856	0
+Pöschendorf		DE	Schleswig-Holstein	54.037	9.488	0
+Ponte Nizza		IT	Lombardy	44.852	9.097	0
+Poleñino		ES	Aragon	41.870	-0.310	0
+Portell de Morella		ES	Valencia	40.533	-0.262	0
+Pozán de Vero		ES	Aragon	42.082	0.031	0
+Posta		IT	Lazio	42.526	13.097	0
+Pozzaglia Sabina		IT	Lazio	42.159	12.964	0
+Pochidia		RO	Vaslui County	46.043	27.587	0
+Polícar		ES	Andalusia	37.258	-3.234	0
+Posina		IT	Veneto	45.791	11.262	0
+Pörmitz		DE	Thuringia	50.617	11.817	0
+Poseștii-Pământeni		RO	Prahova	45.267	26.150	0
+Pozuelo de Tábara		ES	Castille and León	41.785	-5.895	0
+Pontós		ES	Catalonia	42.187	2.917	0
+Pontechianale		IT	Piedmont	44.621	7.030	0
+Polino		IT	Umbria	42.584	12.844	0
+Ponna Superiore		IT	Lombardy	45.990	9.094	0
+Pocsi		PE	Arequipa	-16.518	-71.390	0
+Pomster		DE	Rheinland-Pfalz	50.353	6.843	0
+Poppenbüll		DE	Schleswig-Holstein	54.361	8.761	0
+Pokupsko		HR	Zagreb County	45.487	15.993	0
+Pongrazen bei Hartberg		AT	Styria	47.342	15.910	0
+Pontestazzemese		IT	Tuscany	43.997	10.294	0
+Población de Campos		ES	Castille and León	42.270	-4.447	0
+Poveda de la Sierra		ES	Castille-La Mancha	40.643	-2.029	0
+Ponzano Monferrato		IT	Piedmont	45.085	8.266	0
+Poyraz		TR	Elazığ	38.686	39.023	0
+Ponte Gardena		IT	Trentino-Alto Adige	46.597	11.531	0
+Poggio Berni		IT	Emilia-Romagna	44.026	12.409	0
+Pozo de Almoguera		ES	Castille-La Mancha	40.340	-3.026	0
+Ponzone		IT	Piedmont	44.588	8.459	0
+Población de Cerrato		ES	Castille and León	41.793	-4.429	0
+Poggio San Vicino		IT	The Marches	43.375	13.080	0
+Pozuel del Campo		ES	Aragon	40.771	-1.506	0
+Poxdorf		DE	Thuringia	50.967	11.750	0
+Portilla		ES	Castille-La Mancha	40.290	-2.082	0
+Pozalmuro		ES	Castille and León	41.774	-2.102	0
+Pozondón		ES	Aragon	40.561	-1.470	0
+Port Nelson		BS	Rum Cay	23.650	-74.842	0
+Pont-Bozet		IT	Aosta Valley	45.607	7.686	0
+Población de Arroyo		ES	Castille and León	42.337	-4.874	0
+Poggiodomo		IT	Umbria	42.712	12.933	0
+Poveda		ES	Castille and León	40.568	-5.079	0
+Pozuelo de la Orden		ES	Castille and León	41.821	-5.259	0
+Polentinos		ES	Castille and León	42.939	-4.529	0
+Pomacancha		PE	Junin	-11.739	-75.624	0
+Pobladura de Valderaduey		ES	Castille and León	41.700	-5.542	0
+Pozos de Hinojo		ES	Castille and León	40.913	-6.411	0
+Pozanco		ES	Castille and León	40.801	-4.668	0
+Port-aux-Français		TF	Kerguelen	-49.349	70.219	0
+Pozo de Urama		ES	Castille and León	42.254	-4.894	0
+Pomer		ES	Aragon	41.638	-1.841	0
+Pozuel de Ariza		ES	Aragon	41.350	-2.150	0
+Portillo de Soria		ES	Castille and León	41.635	-2.121	0
+Podrebar		HR	Karlovac	45.398	15.288	0
+Pocangan Krajan		ID	East Java	-8.030	113.853	0
+Pocok		ID	East Java	-7.098	114.364	0
+Pocokan Satu		ID	East Java	-6.974	112.805	0
+Pocollay		PE	Tacna	-17.996	-70.220	0
+Pocpo		BO	Chuquisaca Department	-18.833	-65.367	0
+Podu		CN	Guizhou	28.754	106.826	0
+Pogag		ID	East Java	-7.064	113.519	0
+Pogalankrajan		ID	East Java	-8.054	111.738	0
+Pogan		CN	Jiangxi	28.327	116.783	0
+Pogo		ID	East Nusa Tenggara	-8.796	121.109	0
+Pohbango		ID	Central Java	-6.643	111.062	0
+Pohgajih		ID	East Java	-8.155	112.420	0
+Pohgending Kangin		ID	Bali	-8.432	115.145	0
+Pohgending Kawan		ID	Bali	-8.436	115.143	0
+Pohijo		ID	Central Java	-6.627	111.072	0
+Pohlandak		ID	Central Java	-6.714	111.452	0
+Pohonsirih		ID	East Nusa Tenggara	-8.344	122.982	0
+Poigar		ID	North Sulawesi	0.996	124.283	0
+Poigar		ID	North Sulawesi	1.021	124.309	0
+Poio		ES	Galicia	42.429	-8.661	0
+Poja		ID	East Java	-6.962	114.035	0
+Poja Nae		ID	West Nusa Tenggara	-8.502	119.039	0
+Pojan		AL	Korçë County	40.726	20.837	0
+Pojiao		CN	Hunan	28.890	109.532	0
+Pojok		ID	East Java	-8.142	111.893	0
+Pojok		ID	East Java	-8.161	111.683	0
+Pojok		ID	East Java	-8.177	112.721	0
+Pokrovskoye		RU	Pskov Oblast	56.690	28.255	0
+Pol		ES	Galicia	43.149	-7.330	0
+Pola		PH	Mimaropa	13.144	121.442	0
+Polagan Tengah		ID	East Java	-7.139	113.561	0
+Polateli		TR	Kilis	36.841	37.144	0
+Polay		ID	East Java	-6.996	114.001	0
+Polay Atas		ID	East Java	-7.066	113.596	0
+Polen		ID	East Nusa Tenggara	-9.687	124.480	0
+Poli		ID	East Nusa Tenggara	-9.768	124.703	0
+Polis-Gostimë		AL	Elbasan County	41.133	20.258	0
+Pollenfeld		DE	Bavaria	48.950	11.200	0
+Polo		ID	East Nusa Tenggara	-10.065	124.229	0
+Polo Satu		ID	East Nusa Tenggara	-9.794	124.355	0
+Polobaya		PE	Arequipa	-16.566	-71.368	0
+Polongan Daja		ID	East Java	-6.941	112.865	0
+Polos		ID	Banten	-6.700	105.649	0
+Polowat		FM	Chuuk	7.357	149.199	0
+Polyane		RU	Pskov Oblast	56.881	28.885	0
+Polytsi		UA	Rivne Oblast	51.266	26.060	0
+Pomacanchi		PE	Cuzco Department	-14.027	-71.567	0
+Pomahan		ID	Central Java	-6.814	111.413	0
+Pomahuaca		PE	Cajamarca Department	-5.932	-79.230	0
+Pomalca		PE	Lambayeque	-6.768	-79.777	0
+Pomasule		ID	East Nusa Tenggara	-8.909	120.905	0
+Pomata		PE	Puno	-16.273	-69.292	0
+Pommerby		DE	Schleswig-Holstein	54.758	9.939	0
+Pompanua		ID	South Sulawesi	-4.225	120.148	0
+Pompaples		CH	Vaud	46.667	6.510	0
+Pompongan		ID	East Java	-7.062	112.471	0
+Pompéu		BR	Minas Gerais	-19.224	-44.998	0
+Ponain		ID	East Nusa Tenggara	-10.207	123.852	0
+Poncokusumo		ID	East Java	-8.052	112.810	0
+Pondohan		ID	Central Java	-6.730	111.084	0
+Pondokaso		ID	West Java	-7.356	106.542	0
+Pondokdalem		ID	East Java	-8.147	113.430	0
+Pondokkaha Kelod		ID	Bali	-8.736	115.495	0
+Pondokrejo		ID	East Java	-8.207	113.310	0
+Pondokrejo Wetan		ID	Central Java	-6.837	111.324	0
+Pondoktelo		ID	East Java	-8.105	113.283	0
+Pondokunyur		ID	West Java	-7.389	108.676	0
+Pondokwaru		ID	Banten	-6.197	105.839	0
+Pondokwungu		ID	Central Java	-7.556	108.796	0
+Ponggeok		ID	East Nusa Tenggara	-8.723	120.415	0
+Ponggok		ID	East Java	-8.238	111.686	0
+Pongkor		ID	East Nusa Tenggara	-8.714	120.388	0
+Pongo de Caynarachi		PE	San Martín Department	-6.331	-76.284	0
+Pongpongan		ID	East Java	-6.872	111.946	0
+Ponhea Lueu		KH	Phnom Penh	11.656	104.867	0
+Ponjen		ID	Central Java	-6.837	111.386	0
+Ponomarëvka		RU	Orenburg Oblast	53.315	54.121	0
+Pont-la-Ville		CH	Fribourg	46.698	7.111	0
+Pontang Tengah		ID	East Java	-8.346	113.638	0
+Ponte Caldelas		ES	Galicia	42.389	-8.502	0
+Ponthir		GB	Wales	51.632	-2.976	0
+Pontianak Barat		ID	West Kalimantan	-0.019	109.319	0
+Pontils		ES	Catalonia	41.477	1.388	0
+Ponto		PE	Ancash	-9.326	-77.004	0
+Ponyri		RU	Kursk Oblast	52.318	36.298	0
+Poona-Piagapo		PH	Northern Mindanao	8.083	124.117	0
+Pop Shahri		UZ	Namangan	40.876	71.102	0
+Popeşti		RO	Arges	44.442	25.100	0
+Popnam		ID	East Nusa Tenggara	-9.625	124.531	0
+Poponcol		ID	West Java	-7.427	108.297	0
+Popów		PL	Silesia	51.040	18.931	0
+Pora		ID	East Nusa Tenggara	-8.709	120.384	0
+Pordapor Barat		ID	East Java	-7.050	113.636	0
+Poroçan		AL	Elbasan County	40.942	20.299	0
+Porqueira		ES	Galicia	42.017	-7.850	0
+Porqueres		ES	Catalonia	42.117	2.741	0
+Port Nolloth		ZA	Northern Cape	-29.252	16.870	0
+Port Saint Mary		IM	Port St Mary	54.074	-4.739	0
+Port Talbot		GB	Wales	51.592	-3.780	0
+Portel		PT	Évora	38.307	-7.702	0
+Porth		GB	Wales	51.613	-3.404	0
+Porto		ES	Castille and León	42.167	-6.899	0
+Portomarín		ES	Galicia	42.806	-7.616	0
+Portëz		AL	Fier County	40.699	19.574	0
+Posic		PE	San Martín Department	-6.014	-77.164	0
+Possumur		ID	East Java	-8.042	114.420	0
+Postoh		ID	East Nusa Tenggara	-8.339	122.990	0
+Pota		ID	East Nusa Tenggara	-8.341	120.761	0
+Potan		CN	Zhejiang	28.744	120.536	0
+Poteran		ID	East Java	-7.152	114.600	0
+Potet		ID	East Nusa Tenggara	-8.683	122.308	0
+Potia		PH	Cordillera	16.850	121.483	0
+Potibaun		ID	East Nusa Tenggara	-10.276	123.739	0
+Potiivka		UA	Zhytomyr Oblast	50.620	28.975	0
+Potikosin		ID	East Nusa Tenggara	-10.725	123.098	0
+Potlot		ID	Central Java	-6.975	111.407	0
+Poto		ID	East Nusa Tenggara	-9.905	124.577	0
+Poto		ID	West Nusa Tenggara	-8.499	117.478	0
+Potoci		BA	Srpska	44.393	16.620	0
+Potolo		BO	Chuquisaca Department	-19.006	-65.529	0
+Potongan		ID	West Java	-7.437	107.835	0
+Potou		CN	Guangdong	21.268	110.435	0
+Potou		CN	Shaanxi	34.853	108.895	0
+Potou		CN	Shaanxi	34.971	109.446	0
+Potrero de Caña		PA	Ngöbe-Buglé Comarca	8.291	-81.697	0
+Potsgrove		GB	England	51.959	-0.618	0
+Pott Shrigley		GB	England	53.310	-2.084	0
+Pottiga		DE	Thuringia	50.415	11.741	0
+Potulando		ID	East Nusa Tenggara	-8.847	121.652	0
+Poundstock		GB	England	50.767	-4.550	0
+Povorsk		UA	Volyn	51.268	25.134	0
+Powhatan		US	Virginia	37.542	-77.919	0
+Poxdorf		DE	Bavaria	49.663	11.071	0
+Poxi		CN	Jiangsu	32.296	119.315	0
+Poxin		CN	Guangdong	21.642	111.004	0
+Poxin		CN	Hainan	19.302	110.084	0
+Poyntington		GB	England	50.979	-2.499	0
+Pozhang		CN	Tibet	29.114	91.834	0
+Pozo Hondo		AR	Santiago del Estero	-27.167	-64.491	0
+Pozorrubio		PH	Ilocos	16.111	120.544	0
+Pozuzo		PE	Pasco	-10.067	-75.533	0
+Požega		RS	Central Serbia	43.849	20.036	0
+Póvoa e Meadas		PT	Portalegre	39.510	-7.518	0
+Pöhl		DE	Saxony	50.550	12.183	0
+Pölchow		DE	Mecklenburg-Vorpommern	54.009	12.100	0
+Pöllauberg		AT	Styria	47.317	15.850	0
+Pöllauberg	Poellauberg	AT	Styria	47.317	15.850	0

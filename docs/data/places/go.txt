@@ -1,0 +1,2084 @@
+Wuhan	Gouchan	CN	Hubei	30.583	114.267	13739
+Hong Kong	Gon Kong	HK		22.278	114.175	7396
+Hong Kong	Gonkong	HK		22.278	114.175	7396
+Guiyang	Goi-iong	CN	Guizhou	26.583	106.717	4506
+Guayaquil	Gouagiakil	EC	Guayas	-2.196	-79.886	2724
+Ganzhou	gong zhou	CN	Jiangxi	25.847	114.933	1977
+Goiânia		BR	Goiás	-16.679	-49.254	1536
+Goiânia	Goiana	BR	Goiás	-16.679	-49.254	1536
+Goiânia	Gojani	BR	Goiás	-16.679	-49.254	1536
+Goiânia	Gojanija	BR	Goiás	-16.679	-49.254	1536
+Goiânia	Gojas	BR	Goiás	-16.679	-49.254	1536
+Goiânia	Goyania	BR	Goiás	-16.679	-49.254	1536
+Goiânia	Goyaniya	BR	Goiás	-16.679	-49.254	1536
+Goiânia	go'anni'a	BR	Goiás	-16.679	-49.254	1536
+Goiânia	go'iyaniya	BR	Goiás	-16.679	-49.254	1536
+Kobe	gobe si	JP	Hyōgo	34.691	135.183	1525
+Konya	Gonea	TR	Konya	37.871	32.485	1434
+Konya	Gonia	TR	Konya	37.871	32.485	1434
+Gwangju	Gouanjou	KR	Gwangju	35.155	126.916	1401
+Gwangju	goyanju	KR	Gwangju	35.155	126.916	1401
+Guadalajara	Gouadalachara	MX	Jalisco	20.677	-103.347	1386
+Nizhniy Novgorod	Gor'kij	RU	Nizhny Novgorod Oblast	56.329	44.002	1259
+Nizhniy Novgorod	Gor'kiy	RU	Nizhny Novgorod Oblast	56.329	44.002	1259
+Nizhniy Novgorod	Gorkey	RU	Nizhny Novgorod Oblast	56.329	44.002	1259
+Nizhniy Novgorod	Gorki	RU	Nizhny Novgorod Oblast	56.329	44.002	1259
+Nizhniy Novgorod	Gorkii	RU	Nizhny Novgorod Oblast	56.329	44.002	1259
+Nizhniy Novgorod	Gorkij	RU	Nizhny Novgorod Oblast	56.329	44.002	1259
+Nizhniy Novgorod	Gorky	RU	Nizhny Novgorod Oblast	56.329	44.002	1259
+Guigang	Goi-geng	CN	Guangxi	23.116	109.595	1086
+Goyang-si		KR	Gyeonggi-do	37.656	126.835	1062
+Goyang-si	Goyang city	KR	Gyeonggi-do	37.656	126.835	1062
+Goyang-si	goyangsi	KR	Gyeonggi-do	37.656	126.835	1062
+Jodhpur	Godhpur	IN	Rajasthan	26.268	73.006	1056
+Donetsk	Gorod milliona roz	UA	Donetsk	48.023	37.802	902
+Qom	Goyman	IR	Qom Province	34.640	50.876	900
+Qom	gomu	IR	Qom Province	34.640	50.876	900
+Winnipeg	Gouinipenk	CA	Manitoba	49.884	-97.147	750
+Gorakhpur		IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	Gorakhpuras	IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	Gorakkhpur	IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	Gorakpur	IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	Gorakpura	IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	Goruckpur	IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	golakeupuleu	IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	gorakhapura	IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	gorakhapura loka sabha halaka	IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	gorakhapura loka sabha nirbacana mandali	IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	gorakhapura loka sabha nirvacana ksetra	IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	gorakhapuram	IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	goraksapura	IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	gorakupuru	IN	Uttar Pradesh	26.766	83.369	674
+Guntur	gong tu er	IN	Andhra Pradesh	16.300	80.457	670
+Golfe		AO	Luanda	-8.866	13.262	656
+Gold Coast		AU	Queensland	-28.000	153.431	641
+Gold Coast	Gold Koust	AU	Queensland	-28.000	153.431	641
+Gold Coast	gorudokosuto	AU	Queensland	-28.000	153.431	641
+Gothenburg		SE	Västra Götaland	57.707	11.967	608
+Gothenburg	Goeteborg	SE	Västra Götaland	57.707	11.967	608
+Gothenburg	Goeteborq	SE	Västra Götaland	57.707	11.967	608
+Gothenburg	Goteborg	SE	Västra Götaland	57.707	11.967	608
+Gothenburg	Goteburg	SE	Västra Götaland	57.707	11.967	608
+Gothenburg	Gotemburgo	SE	Västra Götaland	57.707	11.967	608
+Gothenburg	Gotenburg	SE	Västra Götaland	57.707	11.967	608
+Gothenburg	Gothembourg	SE	Västra Götaland	57.707	11.967	608
+Gothenburg	Gothoburgum	SE	Västra Götaland	57.707	11.967	608
+Gothenburg	Gotnburg	SE	Västra Götaland	57.707	11.967	608
+Gothenburg	Gottenborg	SE	Västra Götaland	57.707	11.967	608
+Gothenburg	Göteborq	SE	Västra Götaland	57.707	11.967	608
+Gothenburg	gothenabarga	SE	Västra Götaland	57.707	11.967	608
+Gombe		NG	Gombe State	10.290	11.167	560
+Gombe	gomabe	NG	Gombe State	10.290	11.167	560
+Gombe	gonbe	NG	Gombe State	10.290	11.167	560
+Aparecida de Goiânia	Goiânia	BR	Goiás	-16.823	-49.244	528
+Homyel'	Gomel	BY	Homyel’ Voblasc’	52.434	30.975	501
+Homyel'	Gomela	BY	Homyel’ Voblasc’	52.434	30.975	501
+Homyel'	Gomelis	BY	Homyel’ Voblasc’	52.434	30.975	501
+Homyel'	Gomelj	BY	Homyel’ Voblasc’	52.434	30.975	501
+Homyel'	gomeል	BY	Homyel’ Voblasc’	52.434	30.975	501
+Gdańsk	Gothiscandza	PL	Pomerania	54.352	18.649	487
+Campos dos Goytacazes	Goytacazes	BR	Rio de Janeiro	-21.752	-41.330	484
+Gonder		ET	Amhara	12.600	37.467	466
+Gonder	Gondar	ET	Amhara	12.600	37.467	466
+Gonder	Gondehr	ET	Amhara	12.600	37.467	466
+Gonder	Gonderas	ET	Amhara	12.600	37.467	466
+Gonder	Gondero	ET	Amhara	12.600	37.467	466
+Gonder	gondaleu	ET	Amhara	12.600	37.467	466
+Gonder	gondaru	ET	Amhara	12.600	37.467	466
+Gonder	gong de er	ET	Amhara	12.600	37.467	466
+Juba	Goba	SS	Central Equatoria	4.852	31.582	450
+Miyazaki	gong qi	JP	Miyazaki	31.917	131.417	401
+Miyazaki	gong qi shi	JP	Miyazaki	31.917	131.417	401
+Gauriganj	gouriganji	IN	Uttar Pradesh	26.208	81.693	390
+Windhoek	Gouintchouk	NA	Khomas Region	-22.559	17.083	386
+Kākināda	Godavari	IN	Andhra Pradesh	16.960	82.238	384
+6th of October City	Gorod im. 6 Oktjabrja	EG	Giza	29.817	31.050	369
+Hrodna	Goradnia	BY	Grodnenskaya	53.676	23.829	364
+Bandar Abbas	Gombroon	IR	Hormozgan	27.186	56.281	352
+Honolulu	Gonolulu	US	Hawaii	21.307	-157.858	351
+Koshigaya	gosigaya si	JP	Saitama	35.890	139.789	345
+Kōriyama	goliyama si	JP	Fukushima	37.400	140.383	328
+Qods	Gods	IR	Tehran	35.721	51.109	310
+Murmansk	Gorod Murmansk	RU	Murmansk	68.968	33.099	295
+São Gonçalo	Gonçalo	BR	Rio de Janeiro	-22.827	-43.054	285
+Governador Valadares		BR	Minas Gerais	-18.851	-41.949	267
+Governador Valadares	Gov. Valadares	BR	Minas Gerais	-18.851	-41.949	267
+Governador Valadares	Governador Valadaresas	BR	Minas Gerais	-18.851	-41.949	267
+Governador Valadares	Governador Valadaris	BR	Minas Gerais	-18.851	-41.949	267
+Governador Valadares	gobeleunadoleuballadaleseu	BR	Minas Gerais	-18.851	-41.949	267
+Governador Valadares	gobhernador bhaladaresa	BR	Minas Gerais	-18.851	-41.949	267
+Wolverhampton	Goulverchampton	GB	England	52.585	-2.123	264
+Gómez Palacio		MX	Durango	25.569	-103.500	257
+Gómez Palacio	Gomes-Palasio	MX	Durango	25.569	-103.500	257
+Gdynia	Gotenhafen	PL	Pomerania	54.519	18.532	257
+Gdynia	Gothenhafen	PL	Pomerania	54.519	18.532	257
+Hobart	Gobart	AU	Tasmania	-42.879	147.329	255
+Godomè		BJ	Atlantique	6.389	2.346	253
+Godomè	Godomey	BJ	Atlantique	6.389	2.346	253
+Gaborone	goborni	BW	Gaborone	-24.655	25.909	246
+Águas Lindas de Goiás	Goiás	BR	Goiás	-15.762	-48.282	245
+Gorgān		IR	Golestan	36.843	54.444	245
+Golestān		IR	Tehran	35.518	51.182	240
+Horlivka	Gorlauka	UA	Donetsk	48.300	38.017	240
+Horlivka	Gorlivka	UA	Donetsk	48.300	38.017	240
+Horlivka	Gorlovk	UA	Donetsk	48.300	38.017	240
+Horlivka	Gorlovka	UA	Donetsk	48.300	38.017	240
+Horlivka	Gorlovko	UA	Donetsk	48.300	38.017	240
+Horlivka	Gorlowka	UA	Donetsk	48.300	38.017	240
+Horlivka	gorlovkʼa	UA	Donetsk	48.300	38.017	240
+Horlivka	gorofuka	UA	Donetsk	48.300	38.017	240
+Nacala	Gorod-de-Nakala	MZ	Nampula	-14.563	40.685	240
+Georgetown	Gorgtauno	GY	Demerara-Mahaica	6.804	-58.155	235
+Valparaíso de Goiás	Goiás	BR	Goiás	-16.066	-47.979	218
+Gojra		PK	Punjab	31.149	72.683	214
+Gojra	Godzhra	PK	Punjab	31.149	72.683	214
+Gojra	Godzra	PK	Punjab	31.149	72.683	214
+Gojra	Gogra	PK	Punjab	31.149	72.683	214
+Gojra	Goira	PK	Punjab	31.149	72.683	214
+Gojra	Gorja	PK	Punjab	31.149	72.683	214
+Gojra	gojara	PK	Punjab	31.149	72.683	214
+Gojra	gojila	PK	Punjab	31.149	72.683	214
+Gojra	gojura	PK	Punjab	31.149	72.683	214
+Gorontalo		ID	Gorontalo	0.537	123.062	205
+Gongheyong		CN	Guangdong	22.759	113.795	205
+Gongheyong	gong he yong	CN	Guangdong	22.759	113.795	205
+Bandundu Province	Gobolka Bandundu	CD	Kwilu	-3.317	17.381	203
+Benfica	Gomes e Irmao	AO	Luanda	-8.944	13.164	192
+Kofu	gohu si	JP	Yamanashi	35.667	138.567	190
+Paris 13 Gobelins	Gobelins	FR	Île-de-France	48.832	2.356	181
+Gongzhuling		CN	Jilin	43.501	124.820	181
+Cuddalore	Gondelour	IN	Tamil Nadu	11.756	79.767	174
+Gisenyi	Gosenyi	RW	Western Province	-1.703	29.256	172
+Hollywood	Gollivud	US	California	34.098	-118.327	168
+Gölbaşı		TR	Ankara	39.790	32.809	165
+Gölbaşı	Goelbasi	TR	Ankara	39.790	32.809	165
+George Town	Gorgtauno	MY	Penang	5.411	100.335	158
+Gol’yanovo		RU	Moscow	55.823	37.813	158
+Gol’yanovo	Gol'janovo	RU	Moscow	55.823	37.813	158
+Gonbad-e Kāvūs		IR	Golestan	37.250	55.167	152
+Gonbad-e Kāvūs	Gombede-Kavus	IR	Golestan	37.250	55.167	152
+Gonbad-e Kāvūs	Gonbad Qabus	IR	Golestan	37.250	55.167	152
+Gonbad-e Kāvūs	Gonbad Qavoos	IR	Golestan	37.250	55.167	152
+Gonbad-e Kāvūs	Gonbad-e Qabus	IR	Golestan	37.250	55.167	152
+Hollywood	Gollivud	US	Florida	26.011	-80.149	150
+Komaki	gomaki si	JP	Aichi	35.283	136.917	149
+Godhra		IN	Gujarat	22.775	73.615	144
+Godhra	Godkhra	IN	Gujarat	22.775	73.615	144
+Godhra	Godkhre	IN	Gujarat	22.775	73.615	144
+Godhra	goddora	IN	Gujarat	22.775	73.615	144
+Godhra	godeula	IN	Gujarat	22.775	73.615	144
+Godhra	godhara	IN	Gujarat	22.775	73.615	144
+Godhra	godra	IN	Gujarat	22.775	73.615	144
+Bondoukou	Gontoukou	CI	Zanzan District	8.040	-2.800	142
+Koga	goga si	JP	Ibaraki	36.183	139.717	139
+Gunungsitoli	Goenoengsitoli	ID	North Sumatra	1.289	97.614	137
+Gunungsitoli	Goenoensitoli	ID	North Sumatra	1.289	97.614	137
+Warren	Gouoren	US	Michigan	42.490	-83.013	134
+Gondā City		IN	Uttar Pradesh	27.132	81.953	134
+Gondā City	Gonda Oudh	IN	Uttar Pradesh	27.132	81.953	134
+Gondiā		IN	Maharashtra	21.460	80.192	133
+Gondiā	Gondija	IN	Maharashtra	21.460	80.192	133
+Gondiā	Gondiya	IN	Maharashtra	21.460	80.192	133
+Gondiā	gonadiya	IN	Maharashtra	21.460	80.192	133
+Gondiā	gondiya jila	IN	Maharashtra	21.460	80.192	133
+Gondiā	gondiya jille	IN	Maharashtra	21.460	80.192	133
+Gondiā	gong di ye	IN	Maharashtra	21.460	80.192	133
+Kokubunji	gokubunji si	JP	Tokyo	35.702	139.476	129
+Guelmim	Goulimine	MA	Guelmim-Oued Noun	28.987	-10.057	129
+Bento Gonçalves	Gonçalves	BR	Rio Grande do Sul	-29.171	-51.519	128
+Guntakal	gong ta ka er	IN	Andhra Pradesh	15.171	77.362	126
+Topeka	Google	US	Kansas	39.048	-95.678	126
+Göttingen		DE	Lower Saxony	51.534	9.932	122
+Göttingen	Goettingen	DE	Lower Saxony	51.534	9.932	122
+Göttingen	Gotinga	DE	Lower Saxony	51.534	9.932	122
+Göttingen	Gottinga	DE	Lower Saxony	51.534	9.932	122
+Göttingen	goeting-gen	DE	Lower Saxony	51.534	9.932	122
+Gokalpur		IN	Delhi	28.703	77.290	122
+Gokalpur	Gokal Pur	IN	Delhi	28.703	77.290	122
+Ghotki	Gotki	PK	Sindh	28.004	69.316	120
+Zielona Góra	Góra	PL	Lubusz	51.935	15.506	118
+Dąbrowa Górnicza	Górnicza	PL	Silesia	50.334	19.205	117
+São Gonçalo do Amarante	Gonçalo do Amarante	BR	Rio Grande do Norte	-5.793	-35.329	116
+Gorzów Wielkopolski		PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	Gorzow Velikopolski	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	Gorzuw Wjelgopolski	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	Gozhau Vel'kapol'ski	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	Gozhov Velkopolski	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	Gozhov Vjelkopolski	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	Gozhuv-Vel'kopol's'kij	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	Gozhuv-Vel'kopol'ski	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	Gozhuv-Vel'kopol'skij	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	Gozhuv-Velikopol'skij	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	Gozova Velkopolska	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	Gozuv-Velkopolski	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	Gozuvas	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	gojupeubielkopolseuki	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	gorajo bhiyelakopalaski	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	gorajo vi'alakopolasaki	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	gorajova vi'elakopolski	PL	Lubusz	52.734	15.225	115
+Gorzów Wielkopolski	gorizoው viyiልkweፖልsiki	PL	Lubusz	52.734	15.225	115
+Costa Mesa	Goat Hill	US	California	33.641	-117.919	113
+Gondal		IN	Gujarat	21.961	70.803	112
+Qūchān	Gochan	IR	Razavi Khorasan	37.106	58.510	112
+Gò Vấp		VN	Ho Chi Minh City (HCMC)	10.817	106.683	111
+Bataysk	Gorodovikovsk	RU	Rostov	47.137	39.757	110
+Komatsu	gomasseu si	JP	Ishikawa	36.403	136.451	109
+West Bromwich	Gouest Bromits	GB	England	52.519	-1.994	103
+Mormugao	Goa	IN	Goa	15.389	73.815	102
+Gò Công		VN	Dong Thap	10.367	106.667	98
+Gongguan		CN	Guangxi	21.800	109.600	96
+Zhaoyuan	Gokhoutsi	CN	Heilongjiang	45.520	125.076	94
+Galle	goru	LK	Southern Province	6.046	80.210	93
+Guliston	Golodnaya Step'	UZ	Sirdaryo Region	40.495	68.775	90
+Guliston	Goulistan	UZ	Sirdaryo Region	40.495	68.775	90
+Kōka	goka si	JP	Shiga	34.980	136.158	90
+Toms River	Goose Creek	US	New Jersey	39.954	-74.198	89
+Gengqing	Goinqen	CN	Sichuan	31.817	98.581	89
+Hawthorne	Gotorn	US	California	33.916	-118.353	88
+Gubkin	Goubkine	RU	Belgorod Oblast	51.284	37.535	87
+Gotemba		JP	Shizuoka	35.319	138.943	87
+Gotemba	Gotenba	JP	Shizuoka	35.319	138.943	87
+Galway	Goluehj	IE	Connacht	53.272	-9.051	86
+Galway	Goluej	IE	Connacht	53.272	-9.051	86
+Galway	Golveja	IE	Connacht	53.272	-9.051	86
+Galway	Golvejus	IE	Connacht	53.272	-9.051	86
+Galway	goruuei	IE	Connacht	53.272	-9.051	86
+Guozhen	Gochzhen	CN	Shaanxi	34.366	107.359	85
+Goiana		BR	Pernambuco	-7.561	-35.002	85
+Goiana	Gojana	BR	Pernambuco	-7.561	-35.002	85
+Goiana	Goyanna	BR	Pernambuco	-7.561	-35.002	85
+Goiana	go'iyana	BR	Pernambuco	-7.561	-35.002	85
+Gonaïves		HT	Artibonite	19.448	-72.689	85
+Gonaïves	Gonayiv	HT	Artibonite	19.448	-72.689	85
+Idaiyarpālaiyam	Goundampalayam	IN	Tamil Nadu	11.039	76.924	84
+Gobindgarh		IN	Punjab	30.671	76.302	82
+Gosport		GB	England	50.795	-1.129	82
+Homestead	Gomsted	US	Florida	25.469	-80.478	81
+Gokak		IN	Karnataka	16.169	74.824	79
+Goodyear		US	Arizona	33.435	-112.358	79
+Goodyear	Goodyear Farms	US	Arizona	33.435	-112.358	79
+Goma		CD	North Kivu	-1.674	29.228	78
+Baytown	Goose Creek	US	Texas	29.735	-94.977	76
+Gobernador Gálvez		AR	Santa Fe	-33.030	-60.640	75
+Goianésia		BR	Goiás	-15.318	-49.117	74
+Koch'ang	gochang	KR	Jeollabuk-do	35.433	126.700	73
+Koch'ang	gochang-gun	KR	Jeollabuk-do	35.433	126.700	73
+Zlín	Gottvoldov	CZ	Zlín	49.226	17.671	73
+Zlín	Gottwald	CZ	Zlín	49.226	17.671	73
+Zlín	Gottwaldov	CZ	Zlín	49.226	17.671	73
+Gongju		KR	Chungcheongnam-do	36.456	127.125	72
+Gongju	gong zhou	KR	Chungcheongnam-do	36.456	127.125	72
+Gongju	gong zhou shi	KR	Chungcheongnam-do	36.456	127.125	72
+Gongju	gongjusi	KR	Chungcheongnam-do	36.456	127.125	72
+K’olīto	Golito	ET	Central Ethiopia Regional State	7.317	38.083	72
+K’olīto	Goluto	ET	Central Ethiopia Regional State	7.317	38.083	72
+Gouda		NL	South Holland	52.017	4.708	72
+Gouda	goda	NL	South Holland	52.017	4.708	72
+Qarasu	Gorgos	CN	Xinjiang	44.203	80.416	71
+Gongchangling		CN	Liaoning	41.117	123.450	71
+Goya		AR	Corrientes	-29.140	-59.263	70
+Goya	Goja	AR	Corrientes	-29.140	-59.263	70
+Goya	Gojja	AR	Corrientes	-29.140	-59.263	70
+Goya	go'a	AR	Corrientes	-29.140	-59.263	70
+Walnut Creek	Goualnout Krik	US	California	37.906	-122.065	69
+Hoorn	Gorn	NL	North Holland	52.642	5.060	69
+Wimbledon	Gouimplenton	GB	England	51.422	-0.208	68
+Gode		ET	Somali	5.951	43.552	68
+Gode	Godey	ET	Somali	5.951	43.552	68
+Gode	Godi	ET	Somali	5.951	43.552	68
+Blagoevgrad	Gorna Djoumaia	BG	Blagoevgrad	42.015	23.098	68
+Blagoevgrad	Gorna Djumaya	BG	Blagoevgrad	42.015	23.098	68
+Blagoevgrad	Gorna Dshumaja	BG	Blagoevgrad	42.015	23.098	68
+Blagoevgrad	Gorna Dzhumaja	BG	Blagoevgrad	42.015	23.098	68
+Blagoevgrad	Gorna Dzhumaya	BG	Blagoevgrad	42.015	23.098	68
+Blagoevgrad	Gorna Dzumaja	BG	Blagoevgrad	42.015	23.098	68
+Xo‘jayli Shahri	Gorod Khodzheyli	UZ	Karakalpakstan	42.409	59.445	68
+Gopālganj		IN	Bihar	26.467	84.440	67
+Goba		ET	Oromiya	7.017	39.983	66
+Goba	Gobba	ET	Oromiya	7.017	39.983	66
+Hod HaSharon	God-ga-Sharon	IL	Central District	32.159	34.893	66
+Goyerkāta		IN	West Bengal	26.700	89.026	66
+Gohāna		IN	Haryana	29.138	76.702	66
+Ārān Bīdgol	Gol Ara	IR	Isfahan	34.058	51.483	65
+Ban Khoan	Golden Triangle	LA	Bokeo	20.350	100.090	65
+Urgut Shahri	Gorod Urgut	UZ	Samarqand Region	39.419	67.261	65
+Gorno-Altaysk		RU	Altai	51.961	85.919	63
+Gorno-Altaysk	Gorno-Altaisk	RU	Altai	51.961	85.919	63
+Gorno-Altaysk	Gorno-Altaiskas	RU	Altai	51.961	85.919	63
+Gorno-Altaysk	Gorno-Altajsk	RU	Altai	51.961	85.919	63
+Gorno-Altaysk	Gorno-Altojsk	RU	Altai	51.961	85.919	63
+Gorno-Altaysk	Gornyy Altaysk	RU	Altai	51.961	85.919	63
+Gorno-Altaysk	goleunoaltaiseukeu	RU	Altai	51.961	85.919	63
+Gorno-Altaysk	gorano-alata'isaka	RU	Altai	51.961	85.919	63
+Gorno-Altaysk	gorino-ʿeልtayisiki	RU	Altai	51.961	85.919	63
+Gorno-Altaysk	gorno-altayaska	RU	Altai	51.961	85.919	63
+Gorno-Altaysk	goruno・arutaisuku	RU	Altai	51.961	85.919	63
+Godean		ID	Yogyakarta	-7.770	110.294	63
+Godean	Godejan	ID	Yogyakarta	-7.770	110.294	63
+Horad Zhodzina	Gorad Zhodzina	BY	Minsk	54.099	28.333	63
+Horad Zhodzina	Gorod Zhodino	BY	Minsk	54.099	28.333	63
+Kosong	goseong	KR	Gangwon-do	38.379	128.468	62
+Kosong	goseong-gun	KR	Gangwon-do	38.379	128.468	62
+Holosiyiv	Goloseev	UA	Kyiv City	50.344	30.552	62
+Holosiyiv	Goloseevskij Rajon	UA	Kyiv City	50.344	30.552	62
+Holosiyiv	Golosiiv	UA	Kyiv City	50.344	30.552	62
+Holosiyiv	Golosiivs'kij Rajon	UA	Kyiv City	50.344	30.552	62
+gorod Solnetchnogorsk		RU	Moscow Oblast	56.186	36.976	62
+Maqin County	Golog	CN	Qinghai	34.474	100.245	60
+Gobichettipalayam		IN	Tamil Nadu	11.455	77.442	60
+Gobichettipalayam	Gobichettipalaiyam	IN	Tamil Nadu	11.455	77.442	60
+Gobichettipalayam	Gobichettipalyam	IN	Tamil Nadu	11.455	77.442	60
+Gobichettipalayam	Gopichettipalaiyam	IN	Tamil Nadu	11.455	77.442	60
+Gobichettipalayam	gobicettipalayama	IN	Tamil Nadu	11.455	77.442	60
+Gola Gokarannāth		IN	Uttar Pradesh	28.078	80.471	59
+Goz Beida		TD	Sila	12.226	21.410	59
+Goz Beida	Goz-Bejda	TD	Sila	12.226	21.410	59
+Goz Beida	goja be'ida	TD	Sila	12.226	21.410	59
+Goz Beida	goza be'ida	TD	Sila	12.226	21.410	59
+Goz Beida	gozu・beida	TD	Sila	12.226	21.410	59
+Goz Beida	goዝ beyida	TD	Sila	12.226	21.410	59
+Gohad		IN	Madhya Pradesh	26.433	78.442	59
+Gohad	Gohadi	IN	Madhya Pradesh	26.433	78.442	59
+Gohad	Gokhad	IN	Madhya Pradesh	26.433	78.442	59
+Gohad	gohada	IN	Madhya Pradesh	26.433	78.442	59
+Gohad	gohaddo	IN	Madhya Pradesh	26.433	78.442	59
+Gohad	gohadeu	IN	Madhya Pradesh	26.433	78.442	59
+Golpāyegān		IR	Isfahan	33.454	50.288	59
+Golpāyegān	Golpayagan	IR	Isfahan	33.454	50.288	59
+Solnechnogorsk	Gomsina	RU	Moscow Oblast	56.175	36.971	59
+Solnechnogorsk	Gomzino	RU	Moscow Oblast	56.175	36.971	59
+Korçë	Goerice	AL	Korçë County	40.619	20.781	58
+Korçë	Gorica	AL	Korçë County	40.619	20.781	58
+Korçë	Goritsa	AL	Korçë County	40.619	20.781	58
+Korçë	Görice	AL	Korçë County	40.619	20.781	58
+Göppingen		DE	Baden-Wurttemberg	48.704	9.652	58
+Göppingen	Goeppingen	DE	Baden-Wurttemberg	48.704	9.652	58
+Görlitz		DE	Saxony	51.155	14.989	58
+Görlitz	Goerlitz	DE	Saxony	51.155	14.989	58
+Görlitz	Gorlicium Germaniae	DE	Saxony	51.155	14.989	58
+Görlitz	goeleullicheu	DE	Saxony	51.155	14.989	58
+El Menia	Goleja	DZ	El Menia	30.576	2.884	57
+Gölcük		TR	Kocaeli	40.715	29.818	56
+Gölcük	Goelcuek	TR	Kocaeli	40.715	29.818	56
+Gongyi		CN	Henan	34.755	113.011	56
+Waterloo	Gouoterlou	SL	Western Area	8.339	-13.071	55
+Miyakojima	gong gu dao	JP	Okinawa	24.790	125.311	55
+Miyakojima	gong gu dao shi	JP	Okinawa	24.790	125.311	55
+Goshogawara		JP	Aomori	40.804	140.441	54
+Goshogawara	Gos'ogavara	JP	Aomori	40.804	140.441	54
+Goshogawara	Goshogavara	JP	Aomori	40.804	140.441	54
+Goshogawara	Gosjogavara	JP	Aomori	40.804	140.441	54
+Goshogawara	Gosogauara	JP	Aomori	40.804	140.441	54
+Goshogawara	Gosyogawara	JP	Aomori	40.804	140.441	54
+Goshogawara	Gosyogawara-chhi	JP	Aomori	40.804	140.441	54
+Goshogawara	gosiogavara	JP	Aomori	40.804	140.441	54
+Goshogawara	gosyogawala si	JP	Aomori	40.804	140.441	54
+Goālpāra		IN	Assam	26.177	90.626	53
+Congonhas	Gongonhas	BR	Minas Gerais	-20.505	-43.859	53
+Bandar-e Genāveh	Gonaveh	IR	Bushehr	29.579	50.517	53
+Gopālganj		BD	Dhaka Division	23.223	90.060	51
+Miyako	gong gu	JP	Iwate	39.647	141.941	51
+Miyako	gong gu shi	JP	Iwate	39.647	141.941	51
+Gostivar		MK	Gostivar	41.796	20.908	51
+Gostivar	Gostivara	MK	Gostivar	41.796	20.908	51
+Gostivar	Gostivaras	MK	Gostivar	41.796	20.908	51
+Gostivar	Gostivari	MK	Gostivar	41.796	20.908	51
+Gostivar	Gostiwar	MK	Gostivar	41.796	20.908	51
+Gostivar	Gosztivar	MK	Gostivar	41.796	20.908	51
+Gostivar	gosativara	MK	Gostivar	41.796	20.908	51
+Gostivar	goseutibaleu	MK	Gostivar	41.796	20.908	51
+Gostivar	gositivari	MK	Gostivar	41.796	20.908	51
+Gostivar	gostibhara	MK	Gostivar	41.796	20.908	51
+Gostivar	gosutivuaru	MK	Gostivar	41.796	20.908	51
+Gombong		ID	Central Java	-7.607	109.514	51
+Akademgorodok	Gorod Nauki	RU	Novosibirsk Oblast	54.852	83.106	50
+Gooty		IN	Andhra Pradesh	15.118	77.638	49
+Godda		IN	Jharkhand	24.827	87.213	48
+Gosen		JP	Niigata	37.733	139.167	48
+Gongqingcheng		CN	Jiangxi	29.249	115.810	47
+Gotha		DE	Thuringia	50.948	10.702	47
+Gohlis		DE	Saxony	51.366	12.367	46
+Goianira		BR	Goiás	-16.496	-49.426	45
+Gogrial		SS	Warrap	8.533	28.100	45
+Gobārdānga		IN	West Bengal	22.877	88.755	44
+Goslar		DE	Lower Saxony	51.904	10.428	44
+Gonābād		IR	Razavi Khorasan	34.353	58.684	43
+Göyçay		AZ	Göyçay	40.651	47.742	42
+Göyçay	Goeycay	AZ	Göyçay	40.651	47.742	42
+Golāghāt		IN	Assam	26.512	93.960	42
+Gori		GE	Shida Kartli	41.985	44.113	42
+Goianésia do Pará		BR	Pará	-3.842	-49.097	41
+Gönen		TR	Balıkesir	40.105	27.654	41
+Gönen	Goenen	TR	Balıkesir	40.105	27.654	41
+Goose Creek		US	South Carolina	32.981	-80.033	41
+Gourcy		BF	Nord	13.208	-2.359	40
+Gorod Shebekino		RU	Belgorod Oblast	50.417	36.917	40
+Gondola		MZ	Manica	-19.088	33.649	39
+Gongping		CN	Chongqing	31.127	109.197	39
+Gogri Jamālpur		IN	Bihar	25.411	86.659	38
+Goes		NL	Zeeland	51.504	3.889	37
+Golbahār		IR	Razavi Khorasan	36.570	59.190	37
+Görükle		TR	Bursa Province	40.231	28.840	36
+Görükle	Goeruekle	TR	Bursa Province	40.231	28.840	36
+Goldsboro		US	North Carolina	35.385	-77.993	36
+Goya		CI	Montagnes	6.565	-7.427	35
+Goryachevodskiy		RU	Stavropol Kray	44.024	43.092	35
+Gorinchem		NL	South Holland	51.837	4.972	35
+Gorizia		IT	Friuli Venezia Giulia	45.941	13.622	34
+Gotō		JP	Nagasaki	32.684	128.807	34
+Gojō		JP	Nara	34.350	135.700	34
+Göksun		TR	Kahramanmaraş	38.021	36.497	34
+Göksun	Goeksun	TR	Kahramanmaraş	38.021	36.497	34
+Goiatuba		BR	Goiás	-18.012	-49.355	34
+Goch		DE	North Rhine-Westphalia	51.679	6.159	34
+Gökdepe		TM	Ahal	38.159	57.961	33
+Gökdepe	Goekdepe	TM	Ahal	38.159	57.961	33
+Golden Glades		US	Florida	25.912	-80.200	33
+Gokwe		ZW	Midlands Province	-18.205	28.935	33
+Goshen		US	Indiana	41.582	-85.834	33
+Gorna Oryahovitsa		BG	Veliko Tarnovo	43.128	25.702	33
+Gödöllő		HU	Pest County	47.597	19.355	32
+Gorodets		RU	Nizhny Novgorod Oblast	56.655	43.473	32
+Gomoh		IN	Jharkhand	23.874	86.152	31
+Goleta		US	California	34.436	-119.828	31
+Goré		TD	Logone Oriental	8.650	16.517	31
+Görele		TR	Giresun	41.031	39.003	30
+Görele	Goerele	TR	Giresun	41.031	39.003	30
+Goussainville		FR	Île-de-France	49.014	2.466	30
+Gounou Gaya		TD	Mayo-Kebbi Est	9.629	15.513	30
+Goya		ES	Madrid	40.425	-3.674	29
+Gorai		IN	Maharashtra	19.250	72.783	29
+Gobernador Virasora		AR	Corrientes	-28.050	-56.033	29
+Gorlice		PL	Lesser Poland	49.656	21.160	29
+Goioerê		BR	Paraná	-24.185	-53.028	28
+Goryachiy Klyuch		RU	Krasnodar Krai	44.634	39.136	28
+Gölbaşı		TR	Adıyaman Province	37.784	37.637	28
+Gölbaşı	Goelbasi	TR	Adıyaman Province	37.784	37.637	28
+Gotegaon		IN	Madhya Pradesh	23.029	79.482	28
+Gondomar		PT	Porto	41.145	-8.532	28
+Gobindpur		IN	Jharkhand	22.634	86.072	27
+Görogly		TM	Dasoguz	41.650	59.916	27
+Görogly	Goerogly	TM	Dasoguz	41.650	59.916	27
+Gonesse		FR	Île-de-France	48.987	2.449	27
+Goianinha		BR	Rio Grande do Norte	-6.266	-35.210	27
+Goseong		KR	Gyeongsangnam-do	34.976	128.324	27
+Gose		JP	Nara	34.450	135.733	27
+Gokarna		IN	Karnataka	14.550	74.317	26
+Goldasht		IR	Isfahan	32.628	51.439	25
+Gonsenheim		DE	Rheinland-Pfalz	50.002	8.197	25
+Gonaté		CI	Sassandra-Marahoue	6.904	-6.243	25
+Gohyakkoku		JP	Toyama	36.664	137.317	25
+Gouré		NE	Zinder Region	13.983	10.270	25
+Gorantla		IN	Andhra Pradesh	13.984	77.772	25
+Goulburn		AU	New South Wales	-34.752	149.721	25
+Gotvand		IR	Khuzestan	32.246	48.813	24
+Golborne		GB	England	53.477	-2.597	24
+Gōtsuchō		JP	Shimane	35.009	132.226	24
+Gornji Milanovac		RS	Central Serbia	44.026	20.462	24
+Gosforth		GB	England	55.000	-1.617	24
+Golden Gate		US	Florida	26.188	-81.695	24
+Gonubie		ZA	Eastern Cape	-32.944	28.015	24
+Gobō		JP	Wakayama	33.882	135.170	23
+Gobēsa		ET	Oromiya	7.617	39.500	23
+Governador Nunes Freire		BR	Maranhão	-2.126	-45.885	23
+Gongmen		CN	Gansu	34.941	106.296	23
+Gopavaram		IN	Andhra Pradesh	14.784	78.573	23
+Godalming		GB	England	51.186	-0.615	23
+Goirle		NL	North Brabant	51.521	5.067	23
+Gobabis		NA	Omaheke Region	-22.453	18.972	23
+Godoli		IN	Maharashtra	17.672	74.013	23
+Goleniów		PL	West Pomerania	53.564	14.829	23
+Gorelovo		RU	St. Petersburg	59.772	30.135	23
+Gongdanglegi Kulon		ID	East Java	-8.175	112.636	22
+Goiás		BR	Goiás	-15.934	-50.140	22
+Gohouo		CI	Montagnes	7.054	-7.440	22
+Goaso		GH	Ahafo	6.804	-2.517	22
+Gorongosa		MZ	Sofala	-18.676	34.073	22
+Gorbitz		DE	Saxony	51.045	13.661	22
+Golden Valley		US	Minnesota	45.010	-93.349	21
+Gordon Head		CA	British Columbia	48.483	-123.317	21
+Gosnells		AU	Western Australia	-32.081	116.005	21
+Goodlands		MU	Rivière du Rempart	-20.038	57.651	21
+Goa		PH	Bicol Region	13.698	123.489	21
+Gormi		IN	Madhya Pradesh	26.600	78.512	21
+Goole		GB	England	53.703	-0.877	21
+Gostyń		PL	Greater Poland	51.882	17.012	21
+Governador Mangabeira		BR	Bahia	-12.600	-39.042	21
+Gorseinon		GB	Wales	51.669	-4.042	21
+Gotse Delchev		BG	Blagoevgrad	41.567	23.733	21
+Golden		US	Colorado	39.756	-105.221	20
+Govardhan		IN	Uttar Pradesh	27.497	77.463	20
+Golwayn		ET	Somali	6.507	45.835	20
+Golungo Alto		AO	Cuanza Norte	-9.133	14.767	20
+Goygol		AZ	Goygol Rayon	40.586	46.319	20
+Gombi		NG	Adamawa	10.168	12.737	20
+Gorodishche		RU	Volgograd Oblast	48.803	44.475	20
+Goundam		ML	Tombouctou	16.415	-3.671	19
+Gōdo		JP	Gifu	35.417	136.600	19
+Goderich		SL	Western Area	8.428	-13.286	19
+Gombe		AO	Bengo	-8.124	14.291	19
+Gomīshān		IR	Golestan	37.072	54.077	19
+Gorgonzola		IT	Lombardy	45.531	9.405	19
+Gostynin		PL	Mazovia	52.429	19.462	19
+Golders Green		GB	England	51.576	-0.200	19
+Goodings Grove		US	Illinois	41.629	-87.931	19
+Goroka		PG	Eastern Highlands Province	-6.085	145.387	19
+Governador Edison Lobão		BR	Maranhão	-5.745	-47.364	18
+Goudomp		SN	Sédhiou	12.578	-15.872	18
+Goulmima		MA	Drâa-Tafilalet	31.692	-4.953	18
+Godfrey		US	Illinois	38.956	-90.187	18
+Gotan		IN	Rajasthan	26.656	73.737	18
+Golden Triangle		US	District of Columbia	38.905	-77.044	18
+Goražde		BA	Federation of B&H	43.668	18.976	18
+Gobu		AZ	Abşeron	40.405	49.713	18
+Goris		AM	Syunik	39.511	46.342	18
+Gongtan		CN	Chongqing	28.908	108.349	17
+Gossau		CH	Saint Gallen	47.416	9.255	17
+Goodlettsville		US	Tennessee	36.323	-86.713	17
+Gothara		IN	Rajasthan	28.066	75.818	17
+Governador Celso Ramos		BR	Santa Catarina	-27.315	-48.559	17
+Goth Radhan		PK	Sindh	27.198	67.953	17
+Gombe		UG	Central Region	0.203	32.088	17
+Gorāya		IN	Punjab	31.124	75.772	16
+Gokavaram		IN	Andhra Pradesh	17.258	81.850	16
+Golitsyno		RU	Moscow Oblast	55.609	36.982	16
+Göd		HU	Pest County	47.683	19.134	16
+Gornyak		RU	Altai Krai	50.995	81.467	16
+Gossas Village		SN	Fatick	14.484	-16.114	16
+Govlar		AZ	Tovuz District	40.946	45.732	16
+Gomboussougou		BF	Centre-Sud	11.426	-0.773	15
+Goniāna Mandi		IN	Punjab	30.317	74.913	15
+Gorjī-ye Soflá		IR	Razavi Khorasan	36.356	59.660	15
+Gorbea		CL	Araucania	-39.102	-72.676	14
+Goascorán		HN	Valle Department	13.583	-87.617	14
+Gogounou		BJ	Alibori	10.840	2.832	14
+Gorokhovets		RU	Vladimir Oblast	56.200	42.689	14
+Gönen		TR	Isparta	37.956	30.511	14
+Gönen	Goenen	TR	Isparta	37.956	30.511	14
+Gornyak		RU	Chelyabinsk	55.134	61.683	14
+Goshaingaon		IN	Assam	26.439	89.963	14
+Governador Eugênio Barros		BR	Maranhão	-5.323	-44.247	14
+Gondomar		ES	Galicia	42.112	-8.750	14
+Gołdap		PL	Warmia-Masuria	54.306	22.304	14
+Golsār		IR	Tehran	35.910	50.775	14
+Gopāmau		IN	Uttar Pradesh	27.535	80.285	14
+Golyshmanovo		RU	Tyumen Oblast	56.399	68.376	13
+Goonellabah		AU	New South Wales	-28.817	153.317	13
+Gonzalez		US	Florida	30.582	-87.291	13
+Goyty		RU	Chechnya	43.164	45.623	13
+Godella		ES	Valencia	39.533	-0.417	13
+Goshāinganj		IN	Uttar Pradesh	26.571	82.381	13
+Gorrakunta		IN	Telangana	17.976	79.645	13
+Goménébéri		CI	Bas-Sassandra District	5.379	-5.518	13
+Goiatins		BR	Tocantins	-7.710	-47.314	13
+Goresbrook		GB	England	51.536	0.136	13
+Goodmayes		GB	England	51.563	0.111	13
+Gorakhpur		IN	Haryana	29.448	75.672	13
+Gore		NZ	Southland	-46.103	168.944	13
+Golub-Dobrzyń		PL	Kujawsko-Pomorskie	53.111	19.054	13
+Gölmarmara		TR	Manisa	38.714	27.914	13
+Gölmarmara	Goelmarmara	TR	Manisa	38.714	27.914	13
+Gornozavodsk		RU	Perm Krai	58.373	58.326	13
+Gomon		CI	Lagunes District	5.724	-4.441	13
+Gölhisar		TR	Burdur	37.146	29.509	13
+Gölhisar	Goelhisar	TR	Burdur	37.146	29.509	13
+Gorē		ET	Oromiya	8.150	35.533	13
+Góra		PL	Lower Silesia	51.666	16.535	13
+Gohitafla		CI	Sassandra-Marahoue	7.491	-5.880	13
+Gorgoram		NG	Yobe State	12.640	10.704	12
+Götzis		AT	Vorarlberg	47.333	9.633	12
+Götzis	Goetzis	AT	Vorarlberg	47.333	9.633	12
+Goudi		CI	Goh-Djiboua	6.124	-5.104	12
+Gohpur		IN	Assam	26.882	93.616	12
+Goh		CI	Bas-Sassandra District	5.232	-6.636	12
+Goldenrod		US	Florida	28.610	-81.289	12
+Göle		TR	Ardahan	40.787	42.606	12
+Göle	Goele	TR	Ardahan	40.787	42.606	12
+Governador Dix-Sept Rosado		BR	Rio Grande do Norte	-5.459	-37.521	12
+Gobindapur		IN	Assam	26.163	90.593	12
+Goniri		NG	Yobe State	11.485	12.313	12
+Gobindapur		IN	West Bengal	22.593	88.091	12
+Goshen		US	Ohio	39.233	-84.161	12
+Gokunda		IN	Maharashtra	19.607	78.201	12
+Goedereede		NL	South Holland	51.818	3.981	12
+Govindgarh		IN	Rajasthan	27.504	76.999	12
+Goor		NL	Overijssel	52.233	6.586	11
+Goulds		US	Florida	25.563	-80.382	11
+Gouveia		BR	Minas Gerais	-18.454	-43.741	11
+Gorodok		BY	Vitebsk	55.462	29.985	11
+Gobindpur		IN	Jharkhand	23.836	86.519	11
+Gösting		AT	Styria	47.098	15.398	11
+Gösting	Goesting	AT	Styria	47.098	15.398	11
+Goianápolis		BR	Goiás	-16.511	-49.024	11
+González		MX	Tamaulipas	22.828	-98.427	11
+Gördes		TR	Manisa	38.933	28.289	11
+Gördes	Goerdes	TR	Manisa	38.933	28.289	11
+Governador Lindenberg		BR	Espírito Santo	-19.253	-40.460	11
+Gosselies		BE	Wallonia	50.469	4.433	11
+Gongoni		KE	Kilifi County	-3.037	40.137	11
+Gola Bāzār		IN	Uttar Pradesh	26.345	83.353	11
+Gol Tappeh Kabīr		IR	Tehran	35.487	51.565	11
+Góra Kalwaria		PL	Mazovia	51.977	21.215	11
+Governador Newton Bello		BR	Maranhão	-3.426	-45.676	11
+Gorodoviki		RU	Kalmykiya Republic	46.135	41.966	11
+Gopālasamudram		IN	Tamil Nadu	8.675	77.638	11
+Gonzales		US	Louisiana	30.239	-90.920	11
+Goundi		TD	Mandoul	9.363	17.366	11
+Govindgarh		IN	Madhya Pradesh	24.378	81.296	11
+Goronyo		NG	Sokoto	13.442	5.672	10
+Gottmadingen		DE	Baden-Wurttemberg	47.735	8.777	10
+Goodna		AU	Queensland	-27.610	152.899	10
+Governador Archer		BR	Maranhão	-5.022	-44.271	10
+Gourock		GB	Scotland	55.962	-4.818	10
+Godofredo Viana		BR	Maranhão	-1.415	-45.772	10
+Gothèye		NE	Tillabéri Region	13.856	1.567	10
+Gold Camp		US	Arizona	33.294	-111.304	10
+Gold Canyon		US	Arizona	33.371	-111.437	10
+Gobustan		AZ	Qobustan	40.534	48.928	10
+Goldbach		DE	Bavaria	50.000	9.184	10
+Gourané		CI	Montagnes	7.612	-7.299	10
+Golden Grove		AU	South Australia	-34.783	138.733	10
+Golovinskiy		RU	Moscow	55.854	37.496	10
+Golshahr		IR	Isfahan	33.507	50.463	10
+Gorey		IE	Leinster	52.675	-6.293	10
+Golaghatia Basti		IN	Assam	25.992	92.864	10
+Gorodovikovsk		RU	Kalmykiya Republic	46.088	41.933	10
+Gornyy		RU	Novosibirsk Oblast	55.115	83.906	10
+Gorom-Gorom		BF	Sahel	14.443	-0.235	10
+Gorgāb		IR	Isfahan	32.866	51.597	10
+Goshāīnganj		IN	Uttar Pradesh	26.768	81.108	10
+Gouvieux		FR	Hauts-de-France	49.187	2.414	10
+Gornyatskiy		RU	Rostov	48.296	40.924	9
+Golbāf		IR	Kerman	29.885	57.730	9
+Goranboy		AZ	Goranboy District	40.610	46.790	9
+Good Hope		US	California	33.765	-117.267	9
+Gold tai		CN	Guangdong	22.578	113.896	9
+Gökdepe obasy		TM	Ahal	38.235	57.970	9
+Gökdepe obasy	Goekdepe obasy	TM	Ahal	38.235	57.970	9
+Gondizalves		PT	Braga	41.542	-8.456	9
+Goldenstedt		DE	Lower Saxony	52.788	8.432	9
+Goldach		CH	Saint Gallen	47.474	9.467	9
+Gökçebey		TR	Zonguldak Province	41.306	32.142	9
+Gökçebey	Goekcebey	TR	Zonguldak Province	41.306	32.142	9
+Gojōnome		JP	Akita	39.933	140.117	9
+Gostagayevskaya		RU	Krasnodar Krai	45.023	37.505	9
+Gooik		BE	Flanders	50.794	4.114	9
+Gogūnda		IN	Rajasthan	24.758	73.530	9
+Golden Square		AU	Victoria	-36.773	144.253	9
+Golden Hills		US	California	35.142	-118.490	9
+Gokul Shirgaon		IN	Maharashtra	16.643	74.274	9
+Golbey		FR	Grand Est	48.198	6.440	9
+Gonzaga		IT	Lombardy	44.952	10.819	9
+Gourbeyre		GP	Guadeloupe	15.995	-61.692	9
+Gond Pīpri		IN	Maharashtra	19.715	79.686	8
+Gonzales		US	California	36.507	-121.444	8
+Gomaringen		DE	Baden-Wurttemberg	48.453	9.096	8
+Golmakān		IR	Razavi Khorasan	36.481	59.159	8
+Golden Valley		US	Arizona	35.223	-114.223	8
+Gorodishche		RU	Penza Oblast	53.278	45.702	8
+Gonié-Tahouaké		CI	Montagnes	7.132	-7.300	8
+Gorla Minore		IT	Lombardy	45.641	8.903	8
+Gonikoppal		IN	Karnataka	12.183	75.929	8
+Gözyeri		TR	Karabük Province	40.866	32.542	8
+Gözyeri	Goezyeri	TR	Karabük Province	40.866	32.542	8
+Golakganj		IN	Assam	26.102	89.823	8
+Gómez Plata		CO	Antioquia	6.682	-75.219	8
+Gorokan		AU	New South Wales	-33.258	151.510	8
+Godélilié		CI	Goh-Djiboua	6.046	-5.843	8
+Gokak Falls		IN	Karnataka	16.188	74.778	8
+Gorzyce		PL	Subcarpathia	50.667	21.840	8
+Governador Jorge Teixeira		BR	Rondônia	-10.525	-62.644	8
+Gold River		US	California	38.626	-121.247	8
+Goth Phulji		PK	Sindh	26.881	67.682	8
+Göynük		TR	Antalya	36.660	30.550	8
+Göynük	Goeynuek	TR	Antalya	36.660	30.550	8
+Gökçeada		TR	Canakkale	40.201	25.909	8
+Goudouko		CI	Goh-Djiboua	5.737	-5.616	8
+Gonzalillo		PA	Panamá	9.098	-79.513	8
+Gorelki		RU	Tula Oblast	54.256	37.611	8
+Goderich		CA	Ontario	43.742	-81.713	8
+Gogāpur		IN	Madhya Pradesh	23.557	75.517	8
+Gökçäge		TM	Dasoguz	42.017	59.855	8
+Gökçäge	Goekcaege	TM	Dasoguz	42.017	59.855	8
+Gordon		AU	New South Wales	-33.755	151.151	8
+Gorbunki		RU	Leningradskaya Oblast'	59.813	29.985	8
+Gorredijk		NL	Friesland	53.007	6.064	8
+Gogipeth		IN	Karnataka	16.735	76.744	8
+Gonzales		US	Texas	29.502	-97.452	8
+Gordon		AU	Australian Capital Territory	-35.457	149.085	7
+Gotamara		IN	Odisha	20.858	85.203	7
+Gornyi		RU	Zabaykalskiy (Transbaikal) Kray	51.548	113.039	7
+Gölpazarı		TR	Bilecik	40.285	30.317	7
+Gölpazarı	Goelpazari	TR	Bilecik	40.285	30.317	7
+Gorbella		FR	Provence-Alpes-Côte d'Azur	43.723	7.255	7
+Gohānd		IN	Uttar Pradesh	25.699	79.546	7
+Gonzaga		PH	Cagayan Valley	18.259	121.995	7
+Gopālpur		IN	Odisha	19.259	84.905	7
+Goregaon		IN	Maharashtra	18.155	73.291	7
+Gornyy		RU	Saratov Oblast	51.757	48.537	7
+Governador Luiz Rocha		BR	Maranhão	-5.469	-44.074	7
+Gorndorf		DE	Thuringia	50.655	11.394	7
+Gornji Vakuf		BA	Federation of B&H	43.938	17.588	7
+Goddelau		DE	Hesse	49.834	8.498	7
+Golem		AL	Fier County	40.968	19.685	7
+Gordonvale		AU	Queensland	-17.100	145.780	7
+Gopālpur		IN	West Bengal	22.618	88.751	7
+Gorham		US	Maine	43.680	-70.444	7
+Goudiry		SN	Tambacounda	14.181	-12.718	7
+Goth Garelo		PK	Sindh	27.435	68.076	7
+Gouméré		CI	Zanzan District	7.896	-2.980	7
+Golfito		CR	Puntarenas Province	8.603	-83.113	7
+Gökdepe		TM	Mary	37.515	62.023	7
+Gökdepe	Goekdepe	TM	Mary	37.515	62.023	7
+Gorshechnoye		RU	Kursk Oblast	51.524	38.038	7
+Goulouré		BF	Centre-Ouest	12.235	-1.934	7
+Got		IN	Uttar Pradesh	28.851	78.836	7
+Goondiwindi		AU	Queensland	-28.547	150.305	7
+Goioxim		BR	Paraná	-25.195	-51.992	7
+Gōtokuji		JP	Tokyo	35.650	139.647	7
+Godmanchester		GB	England	52.319	-0.175	7
+Gochsheim		DE	Bavaria	50.017	10.283	6
+Gournay-en-Bray		FR	Normandy	49.483	1.725	6
+Gorle		IT	Lombardy	45.701	9.714	6
+Gonnosfanadiga		IT	Sardinia	39.494	8.662	6
+Gouesnou		FR	Brittany	48.453	-4.465	6
+Goléré		SN	Saint-Louis	16.256	-14.102	6
+Gospić		HR	Lika-Senj	44.546	15.375	6
+Göreme		TR	Nevşehir Province	38.643	34.829	6
+Göreme	Goereme	TR	Nevşehir Province	38.643	34.829	6
+Gôi		VN	Ninh Binh	20.333	106.078	6
+Gorebridge		GB	Scotland	55.846	-3.046	6
+Goczałkowice Zdrój		PL	Silesia	49.945	18.969	6
+Gouriniani		CI	Sassandra-Marahoue	7.204	-6.184	6
+Gobernador Roca		AR	Misiones	-27.191	-55.469	6
+Godide		ZA	Mpumalanga	-24.729	31.237	6
+Goudoumaria		NE	Diffa	13.711	11.188	6
+Gotongouiné		CI	Montagnes	7.174	-7.750	6
+Gond-Pontouvre		FR	New Aquitaine	45.683	0.167	6
+Gorūr		IN	Karnataka	12.823	76.065	6
+Goddard		US	Maryland	38.990	-76.853	6
+Gohouo-Zarabaon		CI	Montagnes	7.004	-7.750	6
+Goulikao		CI	Goh-Djiboua	6.507	-5.524	6
+Gorjī Maḩalleh		IR	Māzandarān	36.678	53.445	6
+Gourrama		MA	Drâa-Tafilalet	32.340	-4.073	6
+Golden Beach		AU	Queensland	-26.822	153.120	6
+Gogolin		PL	Opole Voivodeship	50.492	18.020	6
+Gournay-sur-Marne		FR	Île-de-France	48.862	2.585	6
+Gossops Green		GB	England	51.111	-0.217	6
+Gommern		DE	Saxony-Anhalt	52.074	11.823	6
+Godiputamatiapara		IN	Odisha	20.139	85.703	6
+Gobroko		CI	Bas-Sassandra District	5.406	-5.905	6
+Golzār		IR	Tehran	35.452	51.711	6
+Gorleston-on-Sea		GB	England	52.573	1.731	6
+Gora		NG	Katsina State	11.913	7.665	6
+Godārbīl		BD	Chittagong	20.859	92.284	6
+Gostovići		BA	Federation of B&H	44.411	18.170	6
+Gorneşti		RO	Mureș County	46.671	24.648	6
+Górne Przedmieście		PL	Silesia	49.820	19.030	6
+Goyali		IN	Rajasthan	24.899	72.830	6
+Gouriela		CI	Sassandra-Marahoue	7.531	-6.514	6
+Good Hope		BW	Ngwaketsi	-25.467	25.439	6
+Goa Velha		IN	Goa	15.444	73.886	6
+Gogobro		CI	Goh-Djiboua	6.155	-5.321	6
+González		CO	Cesar Department	8.390	-73.380	6
+Gouabafla		CI	Sassandra-Marahoue	7.321	-6.561	6
+Göynük		TR	Bolu	40.400	30.788	6
+Göynük	Goeynuek	TR	Bolu	40.400	30.788	6
+Gornozavodsk		RU	Sakhalin Oblast	46.561	141.842	6
+Gongba		CN	Gansu	33.485	104.529	6
+Godoua		CI	Sassandra-Marahoue	6.519	-6.303	6
+Goy-Chu		RU	Chechnya	43.056	45.607	6
+Gongogi		BR	Bahia	-14.325	-39.468	6
+Goito		IT	Lombardy	45.251	10.661	6
+Gofitskoye		RU	Stavropol Kray	45.079	43.046	5
+Gorgota		RO	Prahova	44.783	26.083	5
+Golkhera		IN	Madhya Pradesh	22.438	75.660	5
+Goshen		US	New York	41.402	-74.324	5
+Golovchino		RU	Belgorod Oblast	50.535	35.806	5
+Gobernador Gregores		AR	Santa Cruz	-48.751	-70.247	5
+Gourdon		FR	Occitanie	44.736	1.381	5
+Gogoşu		RO	Mehedinți County	44.374	22.593	5
+Goldau		CH	Schwyz	47.048	8.546	5
+Gościcino		PL	Pomerania	54.605	18.155	5
+Gopināthpur		IN	Jharkhand	22.663	86.075	5
+Gonzaga		BR	Minas Gerais	-18.822	-42.479	5
+Gouménissa		GR	Central Macedonia	40.946	22.450	5
+Goazra		CI	Sassandra-Marahoue	6.944	-5.969	5
+Godech		BG	Sofia	43.017	23.049	5
+Gornyye Klyuchi		RU	Primorye	45.245	133.500	5
+Gouéda		CI	Goh-Djiboua	6.214	-5.691	5
+Gornopravdinsk		RU	Khanty-Mansia	60.050	69.900	5
+Gorla Maggiore		IT	Lombardy	45.664	8.895	5
+Götene		SE	Västra Götaland	58.528	13.495	5
+Götene	Goetene	SE	Västra Götaland	58.528	13.495	5
+Gójar		ES	Andalusia	37.105	-3.606	5
+Gourin		FR	Brittany	48.139	-3.608	5
+Goth Shams Pir		PK	Sindh	24.844	66.922	5
+Godown		TH	Bangkok	13.717	100.500	5
+Gongle Gongye		CN	Guangdong	22.585	113.872	5
+Gorodnya		RU	Tver Oblast	56.706	36.318	5
+Goth Faridabad		PK	Sindh	27.458	68.230	5
+Gosht		IR	Sistan and Baluchestan	27.787	61.955	5
+Goiandira		BR	Goiás	-18.132	-48.085	5
+Godim		PT	Vila Real	41.171	-7.803	5
+Górowo Iławeckie		PL	Warmia-Masuria	54.286	20.489	5
+Gorlago		IT	Lombardy	45.674	9.823	5
+Gosford		AU	New South Wales	-33.424	151.344	5
+Gölgelikonak		TR	Siirt	37.768	42.128	5
+Gölgelikonak	Goelgelikonak	TR	Siirt	37.768	42.128	5
+Goianorte		BR	Tocantins	-8.776	-48.932	5
+Gölova		TR	Sivas	40.062	38.607	5
+Gölova	Goelova	TR	Sivas	40.062	38.607	5
+Goragorskiy		RU	Chechnya	43.500	45.086	5
+Gökçe		TR	Mardin	37.204	40.696	5
+Gökçe	Goekce	TR	Mardin	37.204	40.696	5
+Gonçalves		BR	Minas Gerais	-22.659	-45.856	5
+Goddard		US	Kansas	37.660	-97.575	5
+Gouvy		BE	Wallonia	50.186	5.939	5
+Goutou		CN	Tianjin	39.805	117.199	5
+Goicea		RO	Dolj	43.917	23.617	5
+Godim		PT	Porto	41.155	-8.589	5
+Gornje Živinice		BA	Federation of B&H	44.429	18.617	5
+Gornyy Shchit		RU	Sverdlovsk Oblast	56.688	60.519	5
+Gorah Salathian		IN	Jammu and Kashmir	32.605	75.042	5
+Gozon		CI	Montagnes	6.893	-7.469	5
+Gornja Koprivna		BA	Federation of B&H	45.011	15.955	5
+Gozzano		IT	Piedmont	45.743	8.437	5
+Görwihl		DE	Baden-Wurttemberg	47.643	8.075	5
+Görwihl	Goerwihl	DE	Baden-Wurttemberg	47.643	8.075	5
+Gorodi		CI	Sassandra-Marahoue	6.705	-6.912	5
+Golubinci		RS	Vojvodina	44.985	20.063	5
+Göcek		TR	Muğla	36.753	28.946	4
+Göcek	Goecek	TR	Muğla	36.753	28.946	4
+Goodland		US	Kansas	39.351	-101.710	4
+Gottolengo		IT	Lombardy	45.293	10.269	4
+Goulds		CA	Newfoundland and Labrador	47.455	-52.776	4
+Govindpur		IN	Chhattisgarh	23.245	82.969	4
+Gouvelândia		BR	Goiás	-18.440	-50.135	4
+Golina		PL	Greater Poland	52.243	18.093	4
+Gömeç		TR	Balıkesir	39.390	26.841	4
+Gömeç	Goemec	TR	Balıkesir	39.390	26.841	4
+Gokul		IN	Uttar Pradesh	27.439	77.720	4
+Goliahio		CI	Sassandra-Marahoue	6.322	-6.375	4
+Gonzales		CA	British Columbia	48.416	-123.330	4
+Gossau		CH	Zurich	47.305	8.758	4
+Goma		PH	Davao Region	6.792	125.321	4
+Gouékangouiné		CI	Montagnes	7.241	-7.654	4
+Görömböly		HU	Borsod-Abaúj-Zemplén	48.050	20.783	4
+Görömböly	Goeroemboely	HU	Borsod-Abaúj-Zemplén	48.050	20.783	4
+Gouétilé		CI	Montagnes	7.012	-7.709	4
+Gonnesa		IT	Sardinia	39.265	8.470	4
+Götzens		AT	Tyrol	47.236	11.312	4
+Götzens	Goetzens	AT	Tyrol	47.236	11.312	4
+Gößweinstein		DE	Bavaria	49.769	11.338	4
+Gößweinstein	Goessweinstein	DE	Bavaria	49.769	11.338	4
+Golden Triangle		US	New Jersey	39.928	-75.039	4
+Goodview		US	Minnesota	44.062	-91.696	4
+Golubitskaya		RU	Krasnodar Krai	45.326	37.270	4
+Gonzales Ortega		MX	Zacatecas	23.181	-102.476	4
+Goubellat		TN	Béja Governorate	36.542	9.663	4
+Gouda		ZA	Western Cape	-33.300	19.040	4
+Gozée		BE	Wallonia	50.335	4.353	4
+Gößnitz		DE	Thuringia	50.889	12.433	4
+Gößnitz	Goessnitz	DE	Thuringia	50.889	12.433	4
+Goulding		US	Florida	30.443	-87.222	4
+Gómfoi		GR	Thessaly	39.464	21.693	4
+Gordon Park		AU	Queensland	-27.419	153.025	4
+Gorahun		SL	Eastern Province	7.464	-11.240	4
+Goring		GB	England	51.523	-1.133	4
+Goianá		BR	Minas Gerais	-21.537	-43.202	4
+Goulia		CI	Denguélé District	10.019	-7.201	4
+Goleszów		PL	Silesia	49.736	18.737	4
+Gordon Heights		US	New York	40.859	-72.971	4
+Golden		CA	British Columbia	51.300	-116.969	4
+Gornje Moštre		BA	Federation of B&H	44.019	18.155	4
+Gondecourt		FR	Hauts-de-France	50.545	2.984	4
+Gorgo al Monticano		IT	Veneto	45.791	12.550	4
+Gordola		CH	Ticino	46.183	8.867	4
+Golfo de Santa Clara		MX	Sonora	31.689	-114.495	4
+Gonars		IT	Friuli Venezia Giulia	45.897	13.244	4
+Goreloye		RU	Tambov Oblast	52.937	41.504	4
+Gols		AT	Burgenland	47.897	16.911	4
+Gohor		RO	Galați County	46.067	27.400	4
+Gosheim		DE	Baden-Wurttemberg	48.134	8.754	4
+Göss		AT	Styria	47.359	15.100	4
+Göss	Goess	AT	Styria	47.359	15.100	4
+Golegã		PT	Santarém	39.405	-8.486	4
+Gouélégui Béoué		CI	Montagnes	6.102	-7.489	4
+Gorskaya		RU	St. Petersburg	60.040	29.989	4
+Gouverneur		US	New York	44.337	-75.463	4
+Golden Beach		US	Maryland	38.490	-76.682	4
+Golynki		RU	Smolensk Oblast	54.870	31.386	4
+Göllheim		DE	Rheinland-Pfalz	49.595	8.051	4
+Goldberg		DE	Mecklenburg-Vorpommern	53.589	12.088	4
+Gornau		DE	Saxony	50.759	13.037	4
+Gornja Breza		BA	Federation of B&H	44.038	18.246	4
+Goldkronach		DE	Bavaria	50.011	11.688	4
+Gorin		RU	Khabarovsk	51.199	136.662	4
+Gonfaron		FR	Provence-Alpes-Côte d'Azur	43.320	6.289	4
+Golden Bay		AU	Western Australia	-32.425	115.761	4
+Gorbăneşti		RO	Botoșani County	47.783	26.850	4
+Golf Manor		US	Ohio	39.187	-84.446	4
+Gołkowice		PL	Silesia	49.914	18.514	4
+Gorodeya		BY	Minsk	53.312	26.540	4
+Gözpınar		TR	Siirt	37.977	41.458	4
+Gözpınar	Goezpinar	TR	Siirt	37.977	41.458	4
+Gostilitsy		RU	Leningradskaya Oblast'	59.748	29.622	4
+Górki Wielkie		PL	Silesia	49.780	18.831	4
+Gossolengo		IT	Emilia-Romagna	45.002	9.618	4
+Gorssel		NL	Gelderland	52.202	6.201	4
+Gobernador Juan E. Martínez		AR	Corrientes	-28.912	-58.936	4
+Gothenburg		US	Nebraska	40.929	-100.161	4
+Gooding		US	Idaho	42.939	-114.713	4
+Godega		IT	Veneto	45.929	12.397	4
+Gorbatovka		RU	Nizhny Novgorod Oblast	56.257	43.746	3
+Göda		DE	Saxony	51.178	14.320	3
+Göda	Goeda	DE	Saxony	51.178	14.320	3
+Goleşti		RO	Vrancea	45.667	27.165	3
+Gologanu		RO	Vrancea	45.610	27.271	3
+Gol Soleymānābād		IR	West Azerbaijan	36.950	46.253	3
+Goldendale		US	Washington	45.821	-120.822	3
+Goutum		NL	Friesland	53.177	5.804	3
+Gornorechenskiy		RU	Primorye	44.264	135.114	3
+Gozdnica		PL	Lubusz	51.436	15.099	3
+Gouy-lez-Piéton		BE	Wallonia	50.491	4.329	3
+Gouyave		GD	Saint John Parish	12.165	-61.730	3
+Gołańcz		PL	Greater Poland	52.943	17.300	3
+Gostavăţu		RO	Olt	44.083	24.533	3
+Göfis		AT	Vorarlberg	47.234	9.635	3
+Göfis	Goefis	AT	Vorarlberg	47.234	9.635	3
+Godeni		RO	Arges	45.233	24.983	3
+Gohifla		CI	Sassandra-Marahoue	7.305	-6.001	3
+Gopālur		IN	Telangana	16.612	77.807	3
+Gorzkowice		PL	Łódź Voivodeship	51.215	19.596	3
+Goven		FR	Brittany	48.006	-1.847	3
+Gostyń		PL	Silesia	50.105	18.882	3
+Gobowen		GB	England	52.896	-3.037	3
+Godesso		CI	Lagunes District	5.603	-4.911	3
+Gooua		CI	Sassandra-Marahoue	6.699	-5.489	3
+Gooseberry Hill		AU	Western Australia	-31.954	116.049	3
+Goffstown		US	New Hampshire	43.020	-71.600	3
+Gondelsheim		DE	Baden-Wurttemberg	49.059	8.658	3
+Gornja Radgona		SI	Municipality of Gornja Radgona	46.673	15.992	3
+Gornoye Loo		RU	Krasnodar Krai	43.713	39.605	3
+Gouénoufla		CI	Sassandra-Marahoue	7.241	-6.198	3
+Golubovci		ME	Zeta	42.335	19.231	3
+Goro		IT	Emilia-Romagna	44.852	12.297	3
+Goeferdinge		BE	Flanders	50.766	3.840	3
+Gorges		FR	Pays de la Loire	47.101	-1.303	3
+Gornet		RO	Prahova	45.117	26.067	3
+Gölköy		TR	Bolu	40.699	31.510	3
+Gölköy	Goelkoey	TR	Bolu	40.699	31.510	3
+Golden Grove		JM	Saint Thomas Parish	17.934	-76.273	3
+Gouiné		CI	Montagnes	7.716	-7.414	3
+Golema Rečica		MK	Tetovo	41.988	20.945	3
+Godoberi		RU	Dagestan	42.627	46.119	3
+Gorron		FR	Pays de la Loire	48.412	-0.813	3
+Gobéry		CI	Goh-Djiboua	5.676	-5.793	3
+Gornja Tuzla		BA	Federation of B&H	44.557	18.762	3
+Goshen		US	California	36.351	-119.420	3
+Gordeyevka		RU	Bryansk Oblast	52.957	31.970	3
+Govindapuram		IN	Andhra Pradesh	16.155	80.103	3
+Gort		IE	Connacht	53.066	-8.817	3
+Golikro		CI	Vallée du Bandama District	7.670	-5.436	3
+Gorban		RO	Iași County	46.876	28.079	3
+Golovino		RU	Vladimir Oblast	55.961	40.425	3
+Godoy Moreira		BR	Paraná	-24.193	-51.923	3
+Gowrie		AU	Australian Capital Territory	-35.412	149.109	3
+Gorki Vtoryye		RU	Moscow Oblast	55.726	37.163	3
+Gobia		CI	Goh-Djiboua	6.599	-5.419	3
+Goutroux		BE	Wallonia	50.413	4.362	3
+Gocoton		PH	Soccsksargen	7.156	124.691	3
+Goodwood		AU	South Australia	-34.951	138.592	3
+Gouétifla		CI	Sassandra-Marahoue	7.607	-6.290	3
+Gouabo		CI	Lagunes District	5.997	-4.321	3
+Gomba		HU	Pest County	47.371	19.531	3
+Gössendorf		AT	Styria	46.998	15.486	3
+Gössendorf	Goessendorf	AT	Styria	46.998	15.486	3
+Golden Village		CA	British Columbia	49.188	-123.128	3
+Gold Bar		CA	Alberta	53.546	-113.410	3
+Goiabeira		BR	Minas Gerais	-18.982	-41.222	3
+Golčův Jeníkov		CZ	Vysocina	49.816	15.477	3
+Golßen		DE	Brandenburg	51.972	13.601	3
+Gondia		CI	Zanzan District	7.921	-3.377	3
+Gokra		CI	Sassandra-Marahoue	6.686	-6.579	3
+Göynücek		TR	Amasya	40.399	35.525	3
+Göynücek	Goeynuecek	TR	Amasya	40.399	35.525	3
+Gommiswald		CH	Saint Gallen	47.231	9.024	3
+Golm		DE	Brandenburg	52.406	12.967	3
+Gowanbrae		AU	Victoria	-37.708	144.891	3
+Godou		CI	Goh-Djiboua	6.114	-5.622	3
+Goravan		AM	Ararat	39.905	44.731	3
+Goştinari-Văcăreşti		RO	Giurgiu County	44.183	26.217	3
+Gornyy		RU	Rostov	47.816	40.204	3
+Golczewo		PL	West Pomerania	53.824	14.978	3
+Goranu		RO	Vâlcea County	45.105	24.384	3
+Gosnell		US	Arkansas	35.960	-89.972	3
+Gornyy Balykley		RU	Volgograd Oblast	49.550	45.068	3
+Gornet-Cricov		RO	Prahova	45.083	26.267	3
+Googong		AU	New South Wales	-35.439	149.213	3
+Gowanda		US	New York	42.463	-78.936	3
+Gościno		PL	West Pomerania	54.051	15.653	3
+Gouderak		NL	South Holland	51.984	4.678	3
+Görbeháza		HU	Hajdú-Bihar	47.833	21.233	3
+Gorodishche		BY	Brest	53.325	26.008	3
+Godelleta		ES	Valencia	39.417	-0.683	3
+Gökçebağ		TR	Siirt	37.903	41.877	3
+Gökçebağ	Goekcebag	TR	Siirt	37.903	41.877	3
+Gorayacowl		SO	Awdal	9.869	43.227	3
+Godstone		GB	England	51.248	-0.069	3
+Gowharān		IR	West Azerbaijan	38.573	45.021	3
+Gobindpur		IN	Uttar Pradesh	28.856	77.772	3
+Góra		PL	Silesia	49.980	19.105	3
+Goulaleu		CI	Montagnes	6.703	-8.362	3
+Gopoupleu		CI	Montagnes	7.435	-8.285	3
+Gornji Breg		RS	Vojvodina	45.920	20.018	3
+Göksüncük		TR	Gaziantep	37.200	37.365	3
+Göksüncük	Goeksuencuek	TR	Gaziantep	37.200	37.365	3
+Gol		NO	Buskerud	60.701	8.946	3
+Gounga		CI	Sassandra-Marahoue	7.736	-5.999	3
+Gökçen		TR	İzmir Province	38.114	27.871	2
+Gökçen	Goekcen	TR	İzmir Province	38.114	27.871	2
+Göggingen		DE	Baden-Wurttemberg	48.861	9.884	2
+Gogoguhé		CI	Sassandra-Marahoue	6.660	-6.421	2
+Golden Grove		US	South Carolina	34.734	-82.444	2
+Gottenheim		DE	Baden-Wurttemberg	48.050	7.733	2
+Goldlauter		DE	Thuringia	50.629	10.743	2
+Goulaonfla		CI	Sassandra-Marahoue	7.677	-6.543	2
+Gorzyce		PL	Silesia	49.959	18.399	2
+Gouabouo II		CI	Bas-Sassandra District	6.219	-6.519	2
+Godineşti		RO	Gorj County	45.000	22.967	2
+Gongouiné I		CI	Montagnes	7.259	-7.619	2
+Gørlev		DK	Zealand	55.539	11.227	2
+Golasecca		IT	Lombardy	45.698	8.661	2
+Gouesnach		FR	Brittany	47.911	-4.115	2
+Gorjī-ye 'Olyā		IR	Razavi Khorasan	36.365	59.645	2
+Godarville		BE	Wallonia	50.495	4.287	2
+Golipla		CI	Woroba	7.820	-5.835	2
+Gostinu		RO	Giurgiu County	44.000	26.117	2
+Gorshkovo		RU	Moscow Oblast	56.376	37.412	2
+Goedverwag		ZA	Western Cape	-32.868	18.694	2
+Godinne		BE	Wallonia	50.348	4.874	2
+Goričan		HR	Međimurje	46.384	16.681	2
+Goderville		FR	Normandy	49.646	0.366	2
+Government Road		CA	British Columbia	49.252	-122.944	2
+Göl		TR	Ağrı	39.557	43.670	2
+Göl	Goel	TR	Ağrı	39.557	43.670	2
+Gohondo		CI	Zanzan District	8.324	-3.096	2
+Gorzów Śląski		PL	Opole Voivodeship	51.029	18.423	2
+Gogné		CI	Goh-Djiboua	6.019	-5.763	2
+Gore		CA	Quebec	45.767	-74.249	2
+Goxhill		GB	England	53.676	-0.338	2
+Good Hope		US	Alabama	34.116	-86.864	2
+Gold Beach		US	Oregon	42.407	-124.422	2
+Gondreville		FR	Grand Est	48.694	5.965	2
+Gornsdorf		DE	Saxony	50.700	12.883	2
+Gobernador Mansilla		AR	Entre Rios	-32.545	-59.357	2
+Gonnehem		FR	Hauts-de-France	50.561	2.573	2
+Gobernador López		AR	Misiones	-27.666	-55.214	2
+Gogoşari		RO	Giurgiu County	43.867	25.700	2
+Godziszów		PL	Lublin	50.749	22.498	2
+Gordes		FR	Provence-Alpes-Côte d'Azur	43.913	5.199	2
+Gol Tappeh		IR	Hamadan Province	35.219	48.206	2
+Goolwa		AU	South Australia	-35.502	138.782	2
+Godziszka		PL	Silesia	49.713	19.076	2
+Gönc		HU	Borsod-Abaúj-Zemplén	48.467	21.283	2
+Golden Point		AU	Victoria	-37.575	143.869	2
+Goueupouta		CI	Montagnes	7.490	-8.199	2
+Golcowa		PL	Subcarpathia	49.772	22.025	2
+Gomadingen		DE	Baden-Wurttemberg	48.400	9.391	2
+Gorcy		FR	Grand Est	49.535	5.685	2
+Gobernador Costa		AR	Chubut	-44.050	-70.598	2
+Gorjīābād		IR	Māzandarān	36.522	52.723	2
+Góis		PT	Coimbra	40.157	-8.110	2
+Gottfrieding		DE	Bavaria	48.637	12.536	2
+Gottignies		BE	Wallonia	50.495	4.060	2
+Golling an der Salzach		AT	Salzburg	47.600	13.167	2
+Goght		AM	Kotayk	40.135	44.783	2
+Gouéma		CI	Woroba	7.729	-6.053	2
+Gornostayevka		UA	Crimea	45.278	36.186	2
+Gorodok		RU	Krasnoyarsk Krai	53.926	91.794	2
+Gold Bar		US	Washington	47.857	-121.697	2
+Gónnoi		GR	Thessaly	39.862	22.476	2
+Goldsby		US	Oklahoma	35.141	-97.477	2
+Gorzyczki		PL	Silesia	49.949	18.403	2
+Gornji Stupnik		HR	Zagreb County	45.753	15.843	2
+Goncelin		FR	Auvergne-Rhône-Alpes	45.344	5.979	2
+Gözler		TR	Denizli	38.107	29.154	2
+Gözler	Goezler	TR	Denizli	38.107	29.154	2
+Gorzyce Wielkie		PL	Greater Poland	51.637	17.730	2
+Gowrie Junction		AU	Queensland	-27.483	151.883	2
+Gontenschwil		CH	Aargau	47.272	8.144	2
+Gorno Orizari		MK	Bitola	41.052	21.345	2
+Gommegnies		FR	Hauts-de-France	50.272	3.706	2
+Golden Meadow		US	Louisiana	29.379	-90.260	2
+Gödekli		TR	Iğdır	39.820	44.598	2
+Gödekli	Goedekli	TR	Iğdır	39.820	44.598	2
+Golden Shores		US	Arizona	34.782	-114.478	2
+González Ortega		MX	Puebla	19.343	-97.270	2
+Golianovo		SK	Nitra Region	48.272	18.192	2
+Gonzalo		DO	Monte Plata Province	18.951	-69.751	2
+Gostinari		RO	Giurgiu County	44.186	26.228	2
+Gouldsboro		US	Maine	44.478	-68.038	2
+Goostrey		GB	England	53.227	-2.339	2
+Golfo Aranci		IT	Sardinia	40.983	9.633	2
+Gon’ba		RU	Altai Krai	53.417	83.575	2
+Goradil		AZ	Abşeron	40.549	49.830	2
+Gołuchów		PL	Greater Poland	51.850	17.931	2
+Gökler		TR	Kütahya	39.012	29.545	2
+Gökler	Goekler	TR	Kütahya	39.012	29.545	2
+Gorno Orizari		MK	Veles	41.686	21.735	2
+Goliad		US	Texas	28.668	-97.388	2
+Gonderange		LU	Grevenmacher	49.695	6.246	2
+Gökçeali		TR	Istanbul	41.201	28.445	2
+Gökçeali	Goekceali	TR	Istanbul	41.201	28.445	2
+Godewaersvelde		FR	Hauts-de-France	50.794	2.645	2
+Gölormanı		TR	Düzce	40.761	31.084	2
+Gölormanı	Goelormani	TR	Düzce	40.761	31.084	2
+Golfo Aranci		IT	Sardinia	41.006	9.615	2
+Goolwa Beach		AU	South Australia	-35.517	138.767	2
+Gol Gol		AU	New South Wales	-34.179	142.221	2
+Gordon		US	Georgia	32.882	-83.332	2
+Gometz-le-Châtel		FR	Île-de-France	48.678	2.138	2
+Goniądz		PL	Podlasie	53.490	22.736	2
+Gouédié		CI	Montagnes	7.532	-7.750	2
+Golikro		CI	Sassandra-Marahoue	7.145	-6.194	2
+Gorbatov		RU	Nizhny Novgorod Oblast	56.131	43.064	2
+Godów		PL	Silesia	49.925	18.478	2
+Gotha		US	Florida	28.528	-81.523	2
+Golina		PL	Greater Poland	51.915	17.483	2
+Gomunice		PL	Łódź Voivodeship	51.169	19.493	2
+Górno		PL	Subcarpathia	50.282	22.145	2
+Gorliczyna		PL	Subcarpathia	50.092	22.488	2
+Goziogouiné I		CI	Montagnes	7.146	-7.563	2
+Gonbadlī		IR	Razavi Khorasan	36.385	60.860	2
+Goli-Kpangbassou		CI	Vallée du Bandama District	7.961	-5.507	2
+Goldthwaite		US	Texas	31.450	-98.571	2
+Goézra		CI	Sassandra-Marahoue	7.264	-6.254	2
+Gosau		AT	Upper Austria	47.584	13.534	2
+Goldbach		DE	Thuringia	51.046	11.433	2
+Goli-Maya		CI	Vallée du Bandama District	8.095	-5.457	2
+Gorgier		CH	Neuchâtel	46.901	6.780	2
+Goodrich		US	Michigan	42.917	-83.506	2
+Gold Key Lake		US	Pennsylvania	41.306	-74.939	2
+Golestānak		IR	Alborz Province	35.776	50.902	2
+Goetzenbruck		FR	Grand Est	48.978	7.380	2
+Gonazofla		CI	Sassandra-Marahoue	6.636	-6.116	2
+Gostycyn		PL	Kujawsko-Pomorskie	53.490	17.810	2
+Górki		PL	Subcarpathia	49.644	22.043	2
+Golăiești		RO	Iași County	47.233	27.700	2
+Gopinādhapatnam		IN	Andhra Pradesh	16.841	81.390	2
+Gørding		DK	South Denmark	55.475	8.797	2
+Gorno		IT	Lombardy	45.862	9.842	2
+Gottlob		RO	Timiș County	45.936	20.712	2
+Gosberton		GB	England	52.869	-0.161	2
+Gökdere		TR	Antalya	37.033	30.900	2
+Gökdere	Goekdere	TR	Antalya	37.033	30.900	2
+Gobojango		BW	Central	-21.833	28.729	2
+Gourdan-Polignan		FR	Occitanie	43.071	0.575	2
+Godaria		IN	West Bengal	22.671	88.128	2
+Gouané		CI	Montagnes	7.816	-7.420	2
+Gouville-sur-Mer		FR	Normandy	49.096	-1.579	2
+Goodwick		GB	Wales	52.005	-4.995	2
+Gorki-Leninskiye		RU	Moscow Oblast	55.509	37.776	2
+Goraj		AL	Berat County	40.812	19.948	2
+Gordo		US	Alabama	33.320	-87.903	2
+Gozi		CI	Sassandra-Marahoue	7.456	-6.343	2
+Gögerendag		TM	Balkan	38.883	54.332	2
+Gögerendag	Goegerendag	TM	Balkan	38.883	54.332	2
+Goalpota		IN	West Bengal	22.679	88.105	2
+Gornja Bistra		HR	Zagreb County	45.917	15.900	2
+Gökçek		TR	Afyonkarahisar Province	38.012	29.957	2
+Gökçek	Goekcek	TR	Afyonkarahisar Province	38.012	29.957	2
+Götzendorf an der Leitha		AT	Lower Austria	48.017	16.583	2
+Götzendorf an der Leitha	Goetzendorf an der Leitha	AT	Lower Austria	48.017	16.583	2
+Golubac		RS	Central Serbia	44.653	21.632	2
+Gornja Vrba		HR	Brod-Posavina	45.155	18.066	2
+Gornate Olona		IT	Lombardy	45.742	8.860	2
+Gobernadores		MX	Tabasco	18.247	-93.185	2
+Goldens Bridge		US	New York	41.293	-73.677	2
+Gobernador Cruz		MX	Tabasco	18.434	-92.873	2
+Goúrnes		GR	Crete	35.326	25.277	2
+Gontaud-de-Nogaret		FR	New Aquitaine	44.450	0.300	2
+Gornyy		RU	Khabarovsk	50.763	136.450	2
+Gorgo della Chiesa		IT	Veneto	45.787	12.563	2
+Gómez Poniente		MX	Puebla	19.773	-97.487	2
+Gorham		US	New Hampshire	44.388	-71.173	2
+Goshen		US	Arkansas	36.101	-93.991	2
+Gouétimba		CI	Montagnes	7.500	-7.461	2
+Gouaix		FR	Île-de-France	48.485	3.293	2
+Godo		IT	Emilia-Romagna	44.392	12.075	2
+Gordonsville		US	Virginia	38.137	-78.188	2
+Gofabo		CI	Yamoussoukro	6.824	-5.090	2
+Gotham		GB	England	52.868	-1.206	2
+Golden Valley		US	Nevada	39.615	-119.827	2
+Göçbeyli		TR	İzmir Province	39.223	27.404	2
+Göçbeyli	Goecbeyli	TR	İzmir Province	39.223	27.404	2
+Gornja Bukovica		RS	Central Serbia	44.342	19.786	2
+Górzyca		PL	Lubusz	52.494	14.655	2
+Göllersdorf		AT	Lower Austria	48.494	16.119	2
+Göllersdorf	Goellersdorf	AT	Lower Austria	48.494	16.119	2
+Goply		CI	Goh-Djiboua	5.743	-5.306	2
+Gordon		US	Nebraska	42.805	-102.203	2
+Goudswaard		NL	South Holland	51.794	4.276	2
+Görzke		DE	Brandenburg	52.172	12.375	2
+Görzke	Goerzke	DE	Brandenburg	52.172	12.375	2
+Golé		CI	Montagnes	7.250	-7.633	2
+Goudelin		FR	Brittany	48.604	-3.019	2
+Gooburrum		AU	Queensland	-24.823	152.332	2
+Goboué		CI	Goh-Djiboua	5.766	-5.774	2
+Gontepleu		CI	Montagnes	6.759	-8.259	2
+Gouakatouo		CI	Montagnes	6.976	-8.084	2
+Gorna Malina		BG	Sofia	42.693	23.707	2
+Gower		US	Missouri	39.611	-94.599	2
+Goz Béïda		TD	Ouadaï	13.946	20.547	2
+Górno		PL	Świętokrzyskie	50.848	20.825	2
+Gosné		FR	Brittany	48.247	-1.465	1
+Gönnheim		DE	Rheinland-Pfalz	49.448	8.239	1
+Gouwsluis		NL	South Holland	52.119	4.669	1
+Gouégolé		CI	Montagnes	7.235	-7.692	1
+Goetsenhoven		BE	Flanders	50.769	4.952	1
+Goda		CI	Sassandra-Marahoue	6.454	-6.604	1
+Godshill		GB	England	50.633	-1.255	1
+Golmés		ES	Catalonia	41.634	0.931	1
+Gorzano		IT	Emilia-Romagna	44.516	10.880	1
+Gökçeören		TR	Antalya	36.239	29.542	1
+Gökçeören	Goekceoeren	TR	Antalya	36.239	29.542	1
+Govilon		GB	Wales	51.819	-3.063	1
+Gossersweiler-Stein		DE	Rheinland-Pfalz	49.150	7.933	1
+Gornji Smrtići		BA	Srpska	44.991	17.741	1
+Golubinka		UA	Crimea	44.594	33.915	1
+Gornji Kneginec		HR	Varaždin	46.251	16.376	1
+Gonjān		IR	Kerman	29.343	56.940	1
+Gökköy		TR	Balıkesir	39.746	28.346	1
+Gökköy	Goekkoey	TR	Balıkesir	39.746	28.346	1
+Gorze		FR	Grand Est	49.052	6.001	1
+Gordona		IT	Lombardy	46.292	9.367	1
+Gockhausen		CH	Zurich	47.381	8.600	1
+Godefroy		CA	Quebec	51.750	-68.082	1
+Golspie		GB	Scotland	57.973	-3.978	1
+Gouzon		FR	New Aquitaine	46.192	2.239	1
+Golzow		DE	Brandenburg	52.276	12.601	1
+Gonten		CH	Appenzell Innerrhoden	47.327	9.347	1
+Godmanchester		CA	Quebec	45.126	-74.172	1
+Gozdowo		PL	Mazovia	52.725	19.685	1
+Goubétto		DJ	Ali Sabieh	11.424	43.000	1
+Gowarczów		PL	Świętokrzyskie	51.278	20.438	1
+Goosnargh		GB	England	53.822	-2.670	1
+Gondrecourt-le-Château		FR	Grand Est	48.514	5.511	1
+Gol ‘Abbās		IR	Tehran	35.365	51.661	1
+Göçbeyli		TR	Istanbul	40.976	29.459	1
+Göçbeyli	Goecbeyli	TR	Istanbul	40.976	29.459	1
+Goult		FR	Provence-Alpes-Côte d'Azur	43.863	5.244	1
+Goßwitz		DE	Thuringia	50.635	11.477	1
+Goénié		CI	Montagnes	7.105	-7.471	1
+Gochas		NA	Hardap Region	-24.858	18.801	1
+Gouéleu		CI	Montagnes	7.467	-8.303	1
+Gore		IN	Jharkhand	23.415	85.083	1
+Godby		AX	Ålands landsbygd	60.230	19.988	1
+Goritsy		RU	Vologda Oblast	59.869	38.260	1
+Golmayo		ES	Castille and León	41.766	-2.523	1
+Gorgota		RO	Dâmbovița County	44.976	25.508	1
+Gosséa		CI	Sassandra-Marahoue	6.857	-6.554	1
+Górzno		PL	Kujawsko-Pomorskie	53.198	19.643	1
+Gorenice		PL	Lesser Poland	50.208	19.620	1
+Goodwater		US	Alabama	33.066	-86.053	1
+Gondershausen		DE	Rheinland-Pfalz	50.150	7.500	1
+Goodman		US	Mississippi	32.970	-89.912	1
+Gopeng		MY	Perak	4.471	101.166	1
+Gouagonoplé		CI	Montagnes	7.299	-7.718	1
+Goodwell		US	Oklahoma	36.595	-101.637	1
+Gössenheim		DE	Bavaria	50.017	9.783	1
+Goldbeck		DE	Saxony-Anhalt	52.717	11.861	1
+Gommersheim		DE	Rheinland-Pfalz	49.291	8.266	1
+Gorzyce		PL	Subcarpathia	50.128	22.579	1
+Gouy-sous-Bellonne		FR	Hauts-de-France	50.311	3.057	1
+Gogo		CI	Zanzan District	9.771	-3.531	1
+Gornje Vratno		HR	Varaždin	46.358	16.146	1
+Görzig		DE	Saxony-Anhalt	51.664	11.998	1
+Görzig	Goerzig	DE	Saxony-Anhalt	51.664	11.998	1
+Gözlükuyu		TR	Aksaray	38.185	34.109	1
+Gözlükuyu	Goezluekuyu	TR	Aksaray	38.185	34.109	1
+Gouzeaucourt		FR	Hauts-de-France	50.056	3.124	1
+Görisried		DE	Bavaria	47.707	10.510	1
+Görisried	Goerisried	DE	Bavaria	47.707	10.510	1
+Gotteszell		DE	Bavaria	48.967	12.967	1
+Gold Hill		US	Oregon	42.432	-123.051	1
+Gömbe		TR	Antalya	36.553	29.669	1
+Gömbe	Goembe	TR	Antalya	36.553	29.669	1
+Gouimpleu I		CI	Montagnes	7.464	-7.632	1
+Göttelsberg		AT	Styria	47.217	15.600	1
+Göttelsberg	Goettelsberg	AT	Styria	47.217	15.600	1
+Gómez		PA	Chiriquí Province	8.565	-82.740	1
+Gogaran		AM	Lori	40.893	44.199	1
+Goodman		US	Missouri	36.742	-94.399	1
+Gold River		CA	British Columbia	49.781	-126.050	1
+Gohouo-Zibiao		CI	Montagnes	7.230	-7.359	1
+Göktaş		TR	Mardin	37.486	40.167	1
+Göktaş	Goektas	TR	Mardin	37.486	40.167	1
+Gonbadān		IR	Hamadan Province	35.070	48.382	1
+Gotovlje		SI	Municipality of Žalec	46.274	15.152	1
+Gosnay		FR	Hauts-de-France	50.506	2.589	1
+Gökçebağ		TR	Burdur	37.781	30.379	1
+Gökçebağ	Goekcebag	TR	Burdur	37.781	30.379	1
+Godveerdegem		BE	Flanders	50.859	3.821	1
+Goričani		ME	Podgorica	42.332	19.212	1
+Gordonsville		US	Tennessee	36.173	-85.930	1
+Gökçeler		TR	Adana	36.968	35.110	1
+Gökçeler	Goekceler	TR	Adana	36.968	35.110	1
+Göhl		DE	Schleswig-Holstein	54.284	10.941	1
+Göhl	Goehl	DE	Schleswig-Holstein	54.284	10.941	1
+Gorbio		FR	Provence-Alpes-Côte d'Azur	43.787	7.444	1
+Gouéguéni		CI	Denguélé District	10.343	-6.795	1
+Goincourt		FR	Hauts-de-France	49.426	2.036	1
+Gorenja Vas		SI	Municipality of Gorenja Vas–Poljane	46.107	14.148	1
+Goétifla		CI	Sassandra-Marahoue	7.382	-6.032	1
+Gorica		BA	Federation of B&H	43.418	17.285	1
+Gorongui		CI	Zanzan District	8.297	-3.243	1
+Gökpınar		TR	Antalya	36.750	29.955	1
+Gökpınar	Goekpinar	TR	Antalya	36.750	29.955	1
+Gogoko		CI	Goh-Djiboua	5.999	-5.694	1
+Görsbach		DE	Thuringia	51.462	10.937	1
+Goodhue		US	Minnesota	44.401	-92.624	1
+Goruna		RO	Prahova	45.087	25.942	1
+Gowravān		IR	East Azerbaijan	37.450	45.904	1
+Gonneville-la-Mallet		FR	Normandy	49.639	0.222	1
+Goești		RO	Iași County	47.157	27.137	1
+Gouléako Dioula		CI	Montagnes	5.840	-7.412	1
+Gornji Vinjani		HR	Split-Dalmatia	43.484	17.236	1
+Goșmani		RO	Neamț County	46.836	26.715	1
+Golden		CA	Ontario	51.059	-93.736	1
+Goseck		DE	Saxony-Anhalt	51.200	11.867	1
+Gona		CI	Woroba	8.279	-6.099	1
+Goruni		RO	Iași County	47.104	27.719	1
+Goudhurst		GB	England	51.113	0.456	1
+Goafla		CI	Sassandra-Marahoue	7.603	-5.877	1
+Gosfield		GB	England	51.937	0.592	1
+Gouzanfla		CI	Sassandra-Marahoue	7.558	-5.761	1
+Gouvernes		FR	Île-de-France	48.860	2.691	1
+Göçe		TR	Istanbul	41.107	29.854	1
+Göçe	Goece	TR	Istanbul	41.107	29.854	1
+Goréké		CI	Bas-Sassandra District	4.796	-6.703	1
+Gordon		AU	Victoria	-37.582	144.109	1
+Gosh		AM	Tavush	40.731	45.000	1
+Goiești		RO	Dolj	44.483	23.767	1
+Godrano		IT	Sicily	37.903	13.428	1
+Gœulzin		FR	Hauts-de-France	50.317	3.100	1
+Godziszów Pierwszy		PL	Lublin	50.758	22.484	1
+Gœrsdorf		FR	Grand Est	48.950	7.767	1
+Göçerli		TR	Afyonkarahisar Province	38.297	30.450	1
+Göçerli	Goecerli	TR	Afyonkarahisar Province	38.297	30.450	1
+Gordon Town		JM	Saint Andrew Parish	18.036	-76.718	1
+Gorganu		RO	Arges	44.842	25.038	1
+Gouessesso		CI	Montagnes	7.761	-7.653	1
+Gouarec		FR	Brittany	48.227	-3.180	1
+Gouégouiné		CI	Montagnes	7.187	-7.689	1
+Golești		RO	Arges	44.840	24.965	1
+Górażdże		PL	Opole Voivodeship	50.529	18.010	1
+Godley		US	Texas	32.449	-97.527	1
+Gökbudak		TR	Siirt	37.903	42.649	1
+Gökbudak	Goekbudak	TR	Siirt	37.903	42.649	1
+Golnik		SI	Urban Municipality of Kranj	46.333	14.333	1
+Göllüce		TR	Bursa Province	40.374	29.590	1
+Göllüce	Goelluece	TR	Bursa Province	40.374	29.590	1
+Goreville		US	Illinois	37.554	-88.972	1
+Goutro		CI	Montagnes	7.238	-8.289	1
+Gorobinci		MK	Sveti Nikole	41.875	21.876	1
+Gometz-la-Ville		FR	Île-de-France	48.672	2.129	1
+Göltepesi		TR	Bingöl	38.960	40.592	1
+Göltepesi	Goeltepesi	TR	Bingöl	38.960	40.592	1
+Gorman		US	Texas	32.214	-98.671	1
+Gondrin		FR	Occitanie	43.885	0.237	1
+Goraj		PL	Lublin	50.722	22.667	1
+Gornji Grad		SI	Municipality of Gornji Grad	46.295	14.808	1
+Gökçekoru		TR	Siirt	37.956	42.449	1
+Gökçekoru	Goekcekoru	TR	Siirt	37.956	42.449	1
+Godiasco Salice Terme		IT	Lombardy	44.896	9.057	1
+Govāreshk		IR	Razavi Khorasan	36.572	59.504	1
+Golmbach		DE	Lower Saxony	51.900	9.550	1
+Goodwood		AU	Tasmania	-42.828	147.293	1
+Goreni		RO	Mureș County	46.855	24.656	1
+Gol Chīnī		IR	Māzandarān	36.540	53.058	1
+Gouézépleu		CI	Montagnes	7.166	-7.940	1
+Gonbad-e Vāz		IR	Razavi Khorasan	36.456	59.589	1
+Gonoula		CI	Sassandra-Marahoue	7.476	-6.022	1
+Gorgoglione		IT	Basilicate	40.395	16.145	1
+Gouézec		FR	Brittany	48.169	-3.973	1
+Gökçealan		TR	İzmir Province	37.839	27.389	1
+Gökçealan	Goekcealan	TR	İzmir Province	37.839	27.389	1
+Goudargues		FR	Occitanie	44.215	4.466	1
+Gor		ES	Andalusia	37.369	-2.970	1
+Gougnies		BE	Wallonia	50.355	4.576	1
+Gohizra		CI	Sassandra-Marahoue	7.376	-6.622	1
+Gogoşu		RO	Dolj	44.417	23.367	1
+Goodland		US	Indiana	40.763	-87.294	1
+Goldingen		CH	Saint Gallen	47.265	8.962	1
+Görmin		DE	Mecklenburg-Vorpommern	53.991	13.271	1
+Görmin	Goermin	DE	Mecklenburg-Vorpommern	53.991	13.271	1
+Gorman		US	North Carolina	36.037	-78.823	1
+Goli-Nzikro		CI	Lacs District	7.340	-4.360	1
+Göta		SE	Västra Götaland	58.106	12.153	1
+Göta	Goeta	SE	Västra Götaland	58.106	12.153	1
+Goring-by-Sea		GB	England	50.812	-0.422	1
+Gongyiyong		CN	Guangdong	22.713	113.780	1
+Gökbez		TR	Adana	37.440	34.880	1
+Gökbez	Goekbez	TR	Adana	37.440	34.880	1
+Gowrie		US	Iowa	42.281	-94.291	1
+Gözekaya		TR	Diyarbakır Province	38.294	39.867	1
+Gözekaya	Goezekaya	TR	Diyarbakır Province	38.294	39.867	1
+Gotherington		GB	England	51.965	-2.055	1
+Gogołowa		PL	Silesia	49.987	18.590	1
+Golān		IR	Ilam Province	33.418	46.264	1
+Göttlesbrunn		AT	Lower Austria	48.050	16.733	1
+Göttlesbrunn	Goettlesbrunn	AT	Lower Austria	48.050	16.733	1
+Goualé		CI	Montagnes	7.475	-7.923	1
+Горно Јаболчиште	Gorno Jabolchishte	MK		41.722	21.486	1
+Goombungee		AU	Queensland	-27.307	151.851	1
+Gontrode		BE	Flanders	50.984	3.798	1
+Gouréné		CI	Montagnes	7.672	-7.386	1
+Golden Beach		US	Florida	25.965	-80.122	1
+Göcklingen		DE	Rheinland-Pfalz	49.162	8.041	1
+Gongxi		CN	Hunan	27.113	109.162	1
+González de León		MX	Chiapas	16.506	-92.057	1
+Gorgo		IT	Friuli Venezia Giulia	45.747	13.024	1
+Gogouin		CI	Montagnes	7.718	-7.619	1
+Goé		BE	Wallonia	50.607	5.956	1
+Gosforth		GB	England	54.417	-3.434	1
+Gościeradów		PL	Lublin	50.869	22.005	1
+Goolwa South		AU	South Australia	-35.515	138.781	1
+Gołków		PL	Mazovia	52.042	20.971	1
+Gödenstorf		DE	Lower Saxony	53.229	10.123	1
+Gohounfla		CI	Sassandra-Marahoue	7.612	-5.833	1
+Gourdinne		BE	Wallonia	50.291	4.454	1
+Gödre		HU	Baranya	46.286	17.973	1
+Gökkaya		TR	Aksaray	38.664	33.995	1
+Gökkaya	Goekkaya	TR	Aksaray	38.664	33.995	1
+Goolwa North		AU	South Australia	-35.491	138.813	1
+Gopleu		CI	Montagnes	7.494	-8.124	1
+Gorunești		RO	Vâlcea County	44.567	23.961	1
+Golzow		DE	Brandenburg	52.911	13.809	1
+Goodfield		US	Illinois	40.630	-89.275	1
+Gourgé		FR	New Aquitaine	46.728	-0.168	1
+Gore		US	Oklahoma	35.529	-95.117	1
+Goshen		US	Utah	39.953	-111.901	1
+Gökçe		TR	Samsun	41.169	36.489	1
+Gökçe	Goekce	TR	Samsun	41.169	36.489	1
+Gori Blénou		CI	Vallée du Bandama District	7.499	-5.322	1
+Golzow		DE	Brandenburg	52.574	14.493	1
+Goioasa		RO	Bacău County	46.447	26.298	1
+Gornji Prozor		HR	Lika-Senj	44.843	15.271	1
+Governors Bay		NZ	Canterbury	-43.623	172.647	1
+Goldsboro		US	Pennsylvania	40.153	-76.750	1
+Goshen		US	Massachusetts	42.440	-72.800	1
+Gouékan		CI	Woroba	8.034	-7.841	1
+Goleu		CI	Montagnes	7.262	-8.287	1
+Gouantouo		CI	Montagnes	6.709	-8.320	1
+Gonnostramatza		IT	Sardinia	39.683	8.833	1
+Gorabous		DJ	Dikhil	11.304	42.217	1
+Golfin		RO	Dolj	44.291	24.021	1
+Göllü		TR	Mardin	37.251	40.715	1
+Göllü	Goellue	TR	Mardin	37.251	40.715	1
+Godzianów		PL	Łódź Voivodeship	51.897	20.036	1
+Goruia		RO	Caraș-Severin County	45.187	21.779	1
+Górki Śląskie		PL	Silesia	50.141	18.388	1
+Gorodishche		BY	Minsk	53.983	27.838	1
+Goszczyn		PL	Mazovia	51.732	20.852	1
+Goyrans		FR	Occitanie	43.481	1.432	1
+Gomzé-Andoumont		BE	Wallonia	50.544	5.689	1
+Gorno Strogomište		MK	Kichevo	41.606	20.966	1
+Gouevoufla		CI	Sassandra-Marahoue	7.393	-6.039	1
+Górki		PL	Pomerania	53.729	18.962	1
+Gösterli		TR	Niğde Province	38.333	34.496	1
+Gösterli	Goesterli	TR	Niğde Province	38.333	34.496	1
+Gornja Gračenica		HR	Sisak-Moslavina	45.513	16.696	1
+Gouédéfla		CI	Sassandra-Marahoue	7.710	-6.001	1
+Goshen		US	Kentucky	38.403	-85.574	1
+Gózd		PL	Mazovia	51.378	21.379	1
+Goldsborough		AU	Queensland	-17.155	145.737	1
+Golemo Konjari		MK	Prilep	41.343	21.440	1
+Goretta		CI	Sassandra-Marahoue	7.579	-6.091	1
+Gorica		HR	Istria	45.142	14.015	1
+Goudourville		FR	Occitanie	44.115	0.928	1
+Golshan		IR	Gilan Province	37.453	49.651	1
+Gonzalo Vázquez Vela		MX	Veracruz	19.057	-97.052	1
+Gossa		DE	Saxony-Anhalt	51.669	12.444	1
+Gorran Haven		GB	England	50.241	-4.790	1
+Gourlizon		FR	Brittany	48.020	-4.267	1
+Gómez Farías		MX	Michoacán	19.921	-102.162	1
+Gouldsboro		US	Pennsylvania	41.245	-75.456	1
+Gouinhouyé		CI	Montagnes	6.920	-8.246	1
+Gourdon		FR	Bourgogne-Franche-Comté	46.642	4.446	1
+Gornji Dobrić		RS	Central Serbia	44.583	19.309	1
+Gosaldo		IT	Veneto	46.221	11.956	1
+Gornje Ladanje		HR	Varaždin	46.316	16.158	1
+Gómez Farías		MX	Tamaulipas	23.047	-99.155	1
+Gözene		TR	Hatay	36.065	36.009	1
+Gözene	Goezene	TR	Hatay	36.065	36.009	1
+Gonneville		FR	Normandy	49.640	-1.465	1
+Godiabré		CI	Goh-Djiboua	6.097	-5.885	1
+Goryachegorsk		RU	Krasnoyarsk Krai	55.402	88.916	1
+Gorgópi		GR	Central Macedonia	40.961	22.524	1
+González Ortega (Machines)		MX	Zacatecas	22.668	-102.719	1
+Gollhofen		DE	Bavaria	49.569	10.192	1
+Gô		CI	Woroba	8.031	-7.690	1
+Gouriá		GR	West Greece	38.473	21.261	1
+Goochland		US	Virginia	37.684	-77.885	1
+Göritz		DE	Brandenburg	53.406	13.916	1
+Gohoutouo		CI	Montagnes	6.943	-8.022	1
+Golonchán Viejo		MX	Chiapas	17.032	-92.385	1
+Gouvix		FR	Normandy	49.035	-0.304	1
+Gouabo		CI	Lacs District	6.978	-3.919	1
+Gökçekent		TR	Karaman	36.538	32.858	1
+Gökçekent	Goekcekent	TR	Karaman	36.538	32.858	1
+Gouviá		GR	Ionian Islands	39.653	19.843	1
+Gottesgabe		DE	Mecklenburg-Vorpommern	53.631	11.249	1
+Göllingen		DE	Thuringia	51.344	11.014	1
+Göllingen	Goellingen	DE	Thuringia	51.344	11.014	1
+Gorzyce		PL	Lesser Poland	50.184	20.861	1
+Gornji Karin		HR	Zadar	44.136	15.634	1
+Goszczanów		PL	Łódź Voivodeship	51.792	18.506	1
+Golden Rock		BQ	Sint Eustatius	17.491	-62.981	1
+Golubivka		UA	Zhytomyr Oblast	49.681	29.161	1
+Görgeshausen		DE	Rheinland-Pfalz	50.417	7.950	1
+Görgeshausen	Goergeshausen	DE	Rheinland-Pfalz	50.417	7.950	1
+Goworowo		PL	Mazovia	52.901	21.556	1
+Gordevio		CH	Ticino	46.226	8.743	1
+Gölsen		AT	Lower Austria	48.042	15.744	1
+Gölsen	Goelsen	AT	Lower Austria	48.042	15.744	1
+Govone		IT	Piedmont	44.804	8.094	1
+Gornje Nedeljice		RS	Central Serbia	44.516	19.339	1
+Gökçepınar		TR	Batman	37.589	41.521	1
+Gökçepınar	Goekcepinar	TR	Batman	37.589	41.521	1
+Golikro		CI	Lacs District	6.917	-4.484	1
+Gouopleu		CI	Montagnes	6.678	-8.335	1
+Gouy		FR	Normandy	49.354	1.149	1
+Gobles		US	Michigan	42.361	-85.879	1
+Gore Bay		CA	Ontario	45.913	-82.462	1
+Gouapoloulé		CI	Montagnes	7.455	-7.503	1
+Gowran		IE	Leinster	52.629	-7.073	1
+Gosport		US	Indiana	39.351	-86.667	1
+Golandim		BR	Rio Grande do Norte	-5.328	-35.509	1
+Gonnosnò		IT	Sardinia	39.761	8.871	1
+Gorskino		RU	Kuzbass	54.467	85.628	1
+Gostilele		RO	Călărași County	44.503	26.497	1
+Golina Wielka		PL	Greater Poland	51.700	16.784	1
+Gornji Kuršanec		HR	Međimurje	46.330	16.363	1
+Goxwiller		FR	Grand Est	48.432	7.485	1
+Goosefeld		DE	Schleswig-Holstein	54.430	9.816	1
+Gorjani		HR	County of Osijek-Baranja	45.399	18.372	1
+Goleniowy		PL	Silesia	50.634	19.877	1
+Goshen		US	New Hampshire	43.301	-72.148	1
+Gogouaguhé		CI	Sassandra-Marahoue	6.570	-6.602	1
+Gorišnica		SI	Municipality of Gorišnica	46.415	16.014	1
+Gornji Laduč		HR	Zagreb County	45.884	15.713	1
+Gormans Hill		AU	New South Wales	-33.467	149.595	1
+Gohang		PH	Cordillera	16.925	121.052	1
+Goizueta		ES	Navarre	43.172	-1.864	1
+Gozzolina		IT	Lombardy	45.359	10.486	1
+Gola		HR	Koprivnica-Križevci	46.196	17.058	1
+Gould		US	Arkansas	33.985	-91.561	1
+Gornji Hrašćan		HR	Međimurje	46.378	16.349	1
+Gonneville-sur-Honfleur		FR	Normandy	49.384	0.245	1
+Gómez Oriente		MX	Puebla	19.778	-97.481	1
+Gölbaşı		TR	Adana	36.939	35.221	1
+Gölbaşı	Goelbasi	TR	Adana	36.939	35.221	1
+Godoy		MX	Guanajuato	20.559	-101.090	1
+Gobelsburg		AT	Lower Austria	48.461	15.700	1
+Gorgast		DE	Brandenburg	52.568	14.548	1
+Gouan		CI	Goh-Djiboua	5.778	-5.334	1
+Górki Małe		PL	Silesia	49.765	18.857	1
+Godeanu		RO	Mehedinți County	44.801	22.609	1
+Goriçan		AL	Berat County	40.817	19.982	1
+Gonna		BF	Nord	13.606	-2.866	1
+Gondiswil		CH	Bern	47.147	7.871	1
+Goussainville		FR	Centre-Val de Loire	48.777	1.555	1
+Golfech		FR	Occitanie	44.114	0.851	1
+Göpfritz an der Wild		AT	Lower Austria	48.725	15.402	1
+Göpfritz an der Wild	Goepfritz an der Wild	AT	Lower Austria	48.725	15.402	1
+Gourdon		GB	Scotland	56.830	-2.286	1
+Gornăcel		RO	Gorj County	45.173	23.348	1
+Gordon		US	Pennsylvania	40.752	-76.336	1
+Gornja Stubica		HR	Krapina-Zagorje	45.975	16.019	1
+Gorma		DE	Thuringia	51.023	12.376	1
+Gouanfla		CI	Sassandra-Marahoue	7.416	-5.970	1
+Gozanvogo		CI	Savanes District	9.490	-5.697	1
+Godégouin		CI	Montagnes	7.429	-7.520	1
+Gonna		DE	Saxony-Anhalt	51.509	11.324	1
+Godall		ES	Catalonia	40.655	0.469	1
+Gonbodougou		CI	Vallée du Bandama District	8.510	-4.148	1
+Gogo-Saga		CI	Zanzan District	9.682	-3.647	1
+Gosseldange		LU	Mersch	49.726	6.117	1
+Gottsdorf		AT	Lower Austria	48.190	15.108	1
+Gorsiān Nihāl		IN	Punjab	31.026	75.580	1
+Göksu		TR	Diyarbakır Province	37.831	40.555	1
+Göksu	Goeksu	TR	Diyarbakır Province	37.831	40.555	1
+Golden City		US	Missouri	37.393	-94.094	1
+Gorgofreddo		IT	Apulia	40.886	17.263	1
+Gołotczyzna		PL	Mazovia	52.789	20.691	1
+Gómezserracín		ES	Castille and León	41.290	-4.326	1
+Gornja Bistrica		SI	Municipality of Črenšovci	46.567	16.267	1
+Gogan		RO	Mureș County	46.305	24.517	1
+Goldwörth		AT	Upper Austria	48.327	14.101	1
+Goldwörth	Goldwoerth	AT	Upper Austria	48.327	14.101	1
+Gökçeyaka		TR	Denizli	37.066	29.297	1
+Gökçeyaka	Goekceyaka	TR	Denizli	37.066	29.297	1
+Goeblange		LU	Capellen	49.670	5.965	1
+Godziesze Wielkie		PL	Greater Poland	51.645	18.173	1
+Golmsdorf		DE	Thuringia	50.967	11.667	1
+Goupillières		FR	Normandy	49.127	0.762	1
+Gökkuşağı		TR	Mersin	36.920	34.722	1
+Gökkuşağı	Goekkusagi	TR	Mersin	36.920	34.722	1
+Goncalı		TR	Ağrı	39.865	42.870	1
+Gouakpalé		CI	Montagnes	7.371	-7.606	1
+Govāz		IR	Kurdistan Province	35.110	46.656	1
+Goros Pueblo		MX	Sinaloa	25.954	-109.078	1
+Godovič		SI	Municipality of Idrija	45.958	14.094	1
+Gorelovk’a		GE	Samtskhe-Javakheti	41.217	43.693	1
+Gornea		RO	Caraș-Severin County	44.681	21.857	1
+Gołymin-Ośrodek		PL	Mazovia	52.808	20.873	1
+Gouramba		CI	Woroba	8.033	-6.980	1
+Göynükören		TR	Bolu	40.750	32.125	1
+Göynükören	Goeynuekoeren	TR	Bolu	40.750	32.125	1
+Godič		SI	Municipality of Kamnik	46.257	14.610	1
+Golenți		RO	Dolj	44.013	23.057	1
+Gorodishche		BY	Mogilev	54.190	30.619	1
+Gölhisar		TR	Aydın	37.797	27.925	1
+Gölhisar	Goelhisar	TR	Aydın	37.797	27.925	1
+Godley		US	Illinois	41.237	-88.244	1
+Goldenstädt		DE	Mecklenburg-Vorpommern	53.468	11.499	1
+Goldenstädt	Goldenstaedt	DE	Mecklenburg-Vorpommern	53.468	11.499	1
+Gökkiriş		TR	Aydın	37.979	28.075	1
+Gökkiriş	Goekkiris	TR	Aydın	37.979	28.075	1
+Gollion		CH	Vaud	46.585	6.510	1
+Gökçe		TR	Düzce	40.817	31.200	1
+Gökçe	Goekce	TR	Düzce	40.817	31.200	1
+Goanța		RO	Mehedinți County	44.233	22.962	1
+Goomeri		AU	Queensland	-26.184	152.069	1
+Gomilica		SI	Municipality of Turnišče	46.603	16.312	1
+Gond-e Vīlā		IR	West Azerbaijan	37.037	45.201	1
+Gorduno		CH	Ticino	46.216	9.031	1
+Gornje Jesenje		HR	Krapina-Zagorje	46.206	15.912	1
+Gommerville		FR	Normandy	49.556	0.368	1
+Gomo		CI	Vallée du Bandama District	7.423	-5.072	1
+Gortipohl		AT	Vorarlberg	47.011	9.999	1
+Goodwood		CA	Ontario	44.033	-79.200	1
+Golling		AT	Lower Austria	48.200	15.183	1
+Gökçekıran		TR	Bartın	41.535	32.428	1
+Gökçekıran	Goekcekiran	TR	Bartın	41.535	32.428	1
+Gostyń		PL	West Pomerania	54.028	14.947	1
+Gounpar		CI	Zanzan District	9.450	-2.917	1
+Goleț		RO	Caraș-Severin County	45.283	22.257	1
+Goldhanger		GB	England	51.748	0.752	1
+Golubić		HR	Šibenik-Knin	44.096	16.218	1
+Gorno Količani		MK	Studenichani	41.880	21.472	1
+Gouy		FR	Hauts-de-France	50.001	3.256	1
+Gondodougou		CI	Woroba	8.194	-8.132	1
+Gönnersdorf		DE	Rheinland-Pfalz	50.483	7.267	1
+Gölova		TR	Antalya	36.799	30.039	1
+Gölova	Goelova	TR	Antalya	36.799	30.039	1
+Godayo		CI	Bas-Sassandra District	5.750	-6.100	1
+Górzno		PL	Mazovia	51.847	21.709	1
+Gölenkamp		DE	Lower Saxony	52.510	6.916	1
+Gol Angūn		IR	Bushehr	29.098	51.209	1
+Gods River		CA	Manitoba	54.842	-94.090	1
+González Ortega		MX	Hidalgo	20.369	-98.986	1
+Gorino		IT	Emilia-Romagna	44.823	12.348	1
+Gouiméré		CI	Zanzan District	7.872	-3.328	1
+Gornja Jelenska		HR	Sisak-Moslavina	45.596	16.689	1
+Gökdoğan		TR	Siirt	37.953	41.405	1
+Gökdoğan	Goekdogan	TR	Siirt	37.953	41.405	1
+Golden		US	Illinois	40.109	-91.018	1
+Goornong		AU	Victoria	-36.616	144.507	1
+Gordoncillo		ES	Castille and León	42.136	-5.402	1
+Goagiu		RO	Harghita County	46.365	25.030	1
+Godéléhéri		CI	Goh-Djiboua	5.809	-5.311	1
+González 1ra. Sección (Punta Brava)		MX	Tabasco	17.977	-93.028	1
+Gornje Plavnice		HR	Bjelovar-Bilogora	45.941	16.855	1
+Gowrī		IR	Fars	28.181	52.329	1
+Gossendorf		AT	Styria	46.911	15.930	1
+Gorleben		DE	Lower Saxony	53.048	11.357	1
+Gozd–Martuljek		SI	Municipality of Kranjska Gora	46.475	13.864	1
+Golconda		US	Illinois	37.367	-88.486	1
+Gorfigliano		IT	Tuscany	44.146	10.248	1
+Gois		AT	Salzburg	47.774	12.970	1
+Góra		PL	Pomerania	54.632	18.116	1
+Godbrange		LU	Grevenmacher	49.734	6.232	1
+Gorsleben		DE	Thuringia	51.275	11.184	1
+Gösselsdorf		AT	Carinthia	46.573	14.635	1
+Gösselsdorf	Goesselsdorf	AT	Carinthia	46.573	14.635	1
+Gorham		US	New York	42.799	-77.132	1
+Goluboy Zaliv		UA	Crimea	44.411	33.986	1
+Gournay-sur-Aronde		FR	Hauts-de-France	49.492	2.675	1
+Godešič		SI	Škofja Loka	46.167	14.354	1
+Gouy-Saint-André		FR	Hauts-de-France	50.375	1.899	1
+Gorica		HR	Zadar	44.041	15.413	1
+Gottem		BE	Flanders	50.964	3.464	1
+Gojanec		HR	Varaždin	46.288	16.303	1
+Goumoens-la-Ville		CH	Vaud	46.659	6.604	1
+Goldfield		US	Iowa	42.736	-93.921	1
+Göritz		AT	Styria	47.486	15.332	1
+Göritz	Goeritz	AT	Styria	47.486	15.332	1
+Gorno-Chuyskiy		RU	Irkutsk Oblast	57.643	111.722	1
+Goldgeben		AT	Lower Austria	48.394	16.118	1
+Gorjī Sarā		IR	Māzandarān	36.700	51.185	1
+Golpilheira		PT	Leiria	39.692	-8.820	1
+Gompertshausen		DE	Thuringia	50.298	10.625	1
+Gortina		SI	Municipality of Muta	46.606	15.126	1
+Gostila		RO	Sălaj County	47.324	23.804	1
+Gornji Desinec		HR	Zagreb County	45.693	15.692	1
+Gourville		FR	New Aquitaine	45.830	-0.015	1
+Göhren-Lebbin		DE	Mecklenburg-Vorpommern	53.479	12.511	1
+Göhren-Lebbin	Goehren-Lebbin	DE	Mecklenburg-Vorpommern	53.479	12.511	1
+Gockhausen / Meisenrain		CH	Zurich	47.384	8.596	1
+Golīān		IR	North Khorasan	37.236	57.899	1
+Gonneville-sur-Mer		FR	Normandy	49.280	-0.041	1
+Gommecourt		FR	Île-de-France	49.083	1.600	1
+Goriano Sicoli		IT	Abruzzo	42.080	13.775	1
+Gournay-Loizé		FR	New Aquitaine	46.150	-0.050	1
+Golumbu		RO	Dolj	44.634	23.754	1
+Goianul Nou		MD	Chișinău Municipality	47.117	28.900	1
+Goleasca		RO	Giurgiu County	44.357	25.590	1
+Gomea		VC	Saint George Parish	13.167	-61.195	1
+Goussonville		FR	Île-de-France	48.920	1.764	1
+Gokels		DE	Schleswig-Holstein	54.111	9.469	1
+Gorrevod		FR	Auvergne-Rhône-Alpes	46.419	4.945	1
+Gorst		US	Washington	47.525	-122.705	1
+Gözer		TR	Bingöl	38.947	40.560	1
+Gözer	Goezer	TR	Bingöl	38.947	40.560	1
+Goondi Bend		AU	Queensland	-17.517	146.011	1
+Gorna Bela Crkva		MK	Resen	41.050	21.028	1
+Gouville		FR	Normandy	48.851	0.991	1
+Gölovası		TR	Adana	36.877	35.893	1
+Gölovası	Goelovasi	TR	Adana	36.877	35.893	1
+Goúmero		GR	West Greece	37.762	21.619	1
+Gonrieux		BE	Wallonia	50.037	4.426	1
+Goritschach		AT	Carinthia	46.612	13.809	1
+Govitan		CI	Zanzan District	9.867	-3.726	1
+Goès		FR	New Aquitaine	43.199	-0.592	1
+Godziszów Trzeci		PL	Lublin	50.744	22.515	1
+Gornate Superiore		IT	Lombardy	45.754	8.861	1
+Göstling an der Ybbs		AT	Lower Austria	47.807	14.938	1
+Göstling an der Ybbs	Goestling an der Ybbs	AT	Lower Austria	47.807	14.938	1
+Gornji Detlak		BA	Srpska	44.913	17.822	1
+Gombito		IT	Lombardy	45.262	9.729	1
+Good Thunder		US	Minnesota	44.005	-94.066	1
+Gökçeören		TR	Balıkesir	39.765	28.096	1
+Gökçeören	Goekceoeren	TR	Balıkesir	39.765	28.096	1
+Gorni Dlapkin Dol		MK	Kichevo	41.559	20.935	1
+Göschwitz		DE	Thuringia	50.879	11.593	1
+Göschwitz	Goeschwitz	DE	Thuringia	50.879	11.593	1
+Goodworth Clatford		GB	England	51.178	-1.484	1
+Gorgogýri		GR	Thessaly	39.548	21.588	1
+Goli		CI	Lacs District	7.060	-4.446	1
+Goux-les-Usiers		FR	Bourgogne-Franche-Comté	46.973	6.277	1
+Göllü		TR	Bitlis	38.447	42.613	1
+Göllü	Goellue	TR	Bitlis	38.447	42.613	1
+González		MX	San Luis Potosí	22.630	-100.932	1
+Gornja Šemnica		HR	Krapina-Zagorje	46.156	15.941	1
+Godinjak		HR	Brod-Posavina	45.237	17.496	1
+Gorunești		RO	Vâlcea County	45.099	23.892	1
+Goniá		GR	Crete	35.323	24.418	1
+Gökoğlu		TR	Ağrı	39.268	42.821	1
+Gökoğlu	Goekoglu	TR	Ağrı	39.268	42.821	1
+Goli		CI	Zanzan District	8.067	-2.839	1
+Gornja Greda		HR	Zagreb County	45.812	16.322	1
+Gózd		PL	Świętokrzyskie	50.984	20.766	1
+Gorica pri Šmartnem		SI	Urban Municipality of Celje	46.274	15.231	1
+Gorneni		RO	Giurgiu County	44.282	25.865	1
+Golinda		US	Texas	31.378	-97.083	1
+Gorica pri Slivnici		SI	Sentjur	46.187	15.432	1
+Goães		PT	Braga	41.659	-8.309	1
+Góra Włodowska		PL	Silesia	50.577	19.448	1
+Goetzingen		LU	Capellen	49.660	5.982	1
+Gölcük		TR	Bursa Province	40.276	29.378	1
+Gölcük	Goelcuek	TR	Bursa Province	40.276	29.378	1
+Goomalling		AU	Western Australia	-31.302	116.825	1
+Görece		TR	Diyarbakır Province	37.612	40.069	1
+Görece	Goerece	TR	Diyarbakır Province	37.612	40.069	1
+Göynükören		TR	Kütahya	38.849	29.329	1
+Göynükören	Goeynuekoeren	TR	Kütahya	38.849	29.329	1
+Gosselming		FR	Grand Est	48.792	7.002	1
+Godziszów Drugi		PL	Lublin	50.738	22.508	1
+Gökçedere		TR	Gaziantep	37.166	36.709	1
+Gökçedere	Goekcedere	TR	Gaziantep	37.166	36.709	1
+Gönnersdorf		DE	Rheinland-Pfalz	50.333	6.600	1
+Gouglersville		US	Pennsylvania	40.274	-76.019	1
+Gölköy		TR	Kastamonu	41.455	33.735	1
+Gölköy	Goelkoey	TR	Kastamonu	41.455	33.735	1
+Gornje Mrzlo Polje		HR	Karlovac	45.467	15.503	1
+Görmeli		TR	Karaman	36.544	32.978	1
+Görmeli	Goermeli	TR	Karaman	36.544	32.978	1
+Gornja Pušća		HR	Zagreb County	45.929	15.772	1
+Gouex		FR	New Aquitaine	46.366	0.690	1
+Goúves		GR	Crete	35.310	25.313	1
+Gornji Bogičevci		HR	Brod-Posavina	45.259	17.236	1
+Godoufouma		CI	Woroba	8.194	-7.677	1
+Goga		RO	Prahova	44.887	26.141	1
+Gondeville		FR	New Aquitaine	45.671	-0.150	1
+Gorafe		ES	Andalusia	37.480	-3.042	1
+Gözpınar		TR	Bartın	41.591	32.205	1
+Gözpınar	Goezpinar	TR	Bartın	41.591	32.205	1
+Gorghetto		IT	Emilia-Romagna	44.770	11.072	1
+Gökçeli		TR	Gaziantep	36.880	37.704	1
+Gökçeli	Goekceli	TR	Gaziantep	36.880	37.704	1
+Göttsbach		AT	Lower Austria	48.167	15.067	1
+Göttsbach	Goettsbach	AT	Lower Austria	48.167	15.067	1
+Görschen		DE	Saxony-Anhalt	51.112	11.902	1
+Görschen	Goerschen	DE	Saxony-Anhalt	51.112	11.902	1
+Gosdorf		AT	Styria	46.728	15.793	1
+Gossel		DE	Thuringia	50.800	10.850	1
+Göhren		DE	Thuringia	50.967	12.367	1
+Gostingen		LU	Grevenmacher	49.619	6.354	1
+Gonbach		DE	Rheinland-Pfalz	49.550	7.900	1
+Goba		CI	Montagnes	7.246	-7.833	1
+Gornji Kraljevec		HR	Međimurje	46.463	16.470	1
+Goričane		SI	Municipality of Medvode	46.139	14.394	1
+Gornovița		RO	Gorj County	45.073	22.968	1
+Gousi		BF	Boucle du Mouhoun	12.656	-2.795	1
+Goodwill		US	South Dakota	45.567	-97.070	1
+Gôtovany		SK	Žilina Region	49.060	19.504	1
+Godów		PL	Świętokrzyskie	50.968	21.187	1
+Goessel		US	Kansas	38.246	-97.349	1
+Golovanovka		UA	Crimea	44.975	34.631	1
+Gorra		IT	Liguria	44.183	8.298	1
+Gomecello		ES	Castille and León	41.043	-5.536	1
+Gomáti		GR	Central Macedonia	40.396	23.795	1
+Gökçe		TR	Aksaray	38.418	34.170	1
+Gökçe	Goekce	TR	Aksaray	38.418	34.170	1
+Gordonville		US	Pennsylvania	40.020	-76.134	1
+Golikro-Molonou		CI	Lacs District	7.445	-4.985	1
+Gotein		FR	New Aquitaine	43.191	-0.902	1
+Golf		US	Illinois	42.059	-87.793	1
+Gonnoscodina		IT	Sardinia	39.700	8.836	1
+Gondenbrett		DE	Rheinland-Pfalz	50.233	6.417	1
+Goondi Hill		AU	Queensland	-17.528	146.017	1
+Gornji Dolič		SI	Municipality of Mislinja	46.423	15.184	1
+Gödenroth		DE	Rheinland-Pfalz	50.083	7.483	1
+Gonte		IT	Piedmont	45.995	8.650	1
+Gorgorillo		PE	Ancash	-10.335	-77.126	0
+Goni		IT	Sardinia	39.579	9.285	0
+Gönnebek		DE	Schleswig-Holstein	54.049	10.197	0
+Gönnebek	Goennebek	DE	Schleswig-Holstein	54.049	10.197	0
+Gorga		IT	Lazio	41.655	13.107	0
+Goldisthal		DE	Thuringia	50.521	11.005	0
+Goddert		DE	Rheinland-Pfalz	50.549	7.747	0
+Gornji Petrovci		SI	Municipality of Gornji Petrovci	46.804	16.219	0
+Gómara		ES	Castille and León	41.623	-2.225	0
+Goldelund		DE	Schleswig-Holstein	54.683	9.100	0
+Göllnitz		DE	Thuringia	50.948	12.321	0
+Gotor		ES	Aragon	41.546	-1.649	0
+Goldebek		DE	Schleswig-Holstein	54.683	9.150	0
+Going		AT	Tyrol	47.513	12.332	0
+Góra Świętej Małgorzaty		PL	Łódź Voivodeship	52.057	19.320	0
+Gössitz		DE	Thuringia	50.622	11.586	0
+Görkwitz		DE	Thuringia	50.583	11.783	0
+Gornja Rijeka		HR	Koprivnica-Križevci	46.111	16.392	0
+Gobernador		ES	Andalusia	37.478	-3.321	0
+Gondorf		DE	Rheinland-Pfalz	49.967	6.617	0
+Gordaliza del Pino		ES	Castille and León	42.344	-5.157	0
+Gösenroth		DE	Rheinland-Pfalz	49.883	7.333	0
+Gottlieben		CH	Thurgau	47.664	9.134	0
+Göschitz		DE	Thuringia	50.633	11.867	0
+Goldfield		US	Nevada	37.709	-117.236	0
+Gorga		ES	Valencia	38.719	-0.356	0
+Gorzków		PL	Lublin	50.948	23.013	0
+Goesdorf		LU	Wiltz	49.921	5.966	0
+Goltoft		DE	Schleswig-Holstein	54.550	9.717	0
+Gösen		DE	Thuringia	50.993	11.877	0
+Gösen	Goesen	DE	Thuringia	50.993	11.877	0
+Göpfersdorf		DE	Thuringia	50.913	12.597	0
+Gornji Mihaljevec		HR	Međimurje	46.430	16.326	0
+Gósol		ES	Catalonia	42.237	1.660	0
+Gornhausen		DE	Rheinland-Pfalz	49.867	7.050	0
+Göldenitz		DE	Schleswig-Holstein	53.723	10.632	0
+Goñi		ES	Navarre	42.852	-1.904	0
+Gotarrendura		ES	Castille and León	40.827	-4.741	0
+Golpejas		ES	Castille and León	41.000	-5.907	0
+Gorzegno		IT	Piedmont	44.512	8.135	0
+Gollenberg		DE	Rheinland-Pfalz	49.667	7.167	0
+Golosalvo		ES	Castille-La Mancha	39.233	-1.633	0
+Gornjaki		HR	Krapina-Zagorje	46.112	16.241	0
+Gottasecca		IT	Piedmont	44.460	8.168	0
+Gove		US	Kansas	38.958	-100.489	0
+Golferenzo		IT	Lombardy	44.961	9.306	0
+Godojos		ES	Aragon	41.268	-1.864	0
+Gorreto		IT	Liguria	44.605	9.291	0
+Göttin		DE	Schleswig-Holstein	53.531	10.703	0
+Gormaz		ES	Castille and León	41.492	-3.005	0
+Gobang		ID	Banten	-6.372	106.007	0
+Gobea		PA	Colón	9.168	-80.254	0
+Gobernadora		PA	Veraguas Province	7.559	-81.186	0
+Gobreh		ID	Central Java	-6.756	111.594	0
+Godo		ID	West Nusa Tenggara	-8.561	118.666	0
+Godog		ID	East Java	-6.963	112.349	0
+Godong		ID	West Java	-7.004	108.541	0
+Godoy Cruz		AR	Mendoza	-32.925	-68.844	0
+Goge		ID	Central Java	-6.845	111.272	0
+Gogolatar		ID	East Java	-8.079	112.304	0
+Gogosan		ID	East Java	-8.227	113.252	0
+Gogosuket		ID	East Java	-8.090	112.294	0
+Golacir		ID	West Java	-7.330	108.126	0
+Golaj		AL	Kukës County	42.248	20.380	0
+Goldbach		DE	Thuringia	50.992	10.658	0
+Goldcliff		GB	Wales	51.542	-2.918	0
+Goldegg		AT	Salzburg	47.319	13.099	0
+Golek		ID	East Java	-8.064	112.612	0
+Golem		AL	Tirana	41.246	19.535	0
+Golmud		CN	Qinghai	36.407	94.901	0
+Golokan		ID	East Java	-6.978	112.539	0
+Golokutu		ID	East Nusa Tenggara	-8.427	121.026	0
+Golomunta		ID	East Nusa Tenggara	-8.464	120.513	0
+Golondalas		ID	East Nusa Tenggara	-8.594	120.018	0
+Golong		ID	Central Java	-6.557	111.016	0
+Golopau		ID	East Nusa Tenggara	-8.410	120.550	0
+Golug		CN	Tibet	30.830	91.621	0
+Gomang		CN	Qinghai	35.182	100.495	0
+Gombang		ID	Central Java	-6.941	111.486	0
+Gombang		ID	East Java	-8.158	111.804	0
+Gombangan		ID	East Java	-8.352	112.588	0
+Gombe		UG	Central Region	0.487	32.479	0
+Gombong		ID	West Java	-7.191	108.136	0
+Gondang		ID	Central Java	-6.758	111.428	0
+Gondang		ID	Central Java	-6.963	111.463	0
+Gondang		ID	Central Java	-7.011	111.319	0
+Gondang		ID	East Java	-8.031	111.561	0
+Gondang		ID	East Java	-8.046	111.657	0
+Gondang		ID	East Java	-8.073	111.847	0
+Gondanglegi Wetan		ID	East Java	-8.180	112.641	0
+Gondel		ID	Central Java	-7.229	111.495	0
+Gondosari		ID	Central Java	-6.524	111.021	0
+Gondosuli		ID	East Java	-8.095	111.860	0
+Gongbai		CN	Guangdong	24.279	114.954	0
+Gongbailiang		CN	Ningxia	36.375	106.308	0
+Gongbuxue		CN	Tibet	28.851	91.012	0
+Gongchang		CN	Hubei	30.055	113.096	0
+Gongchang Zhen		CN	Gansu	34.999	104.640	0
+Gongchen		CN	Beijing	39.728	116.138	0
+Gongcheng		CN	Guangxi	24.834	110.824	0
+Gongchenqiao		CN	Zhejiang	30.317	120.132	0
+Gongchuan		CN	Fujian	26.092	117.437	0
+Gongdao		CN	Jiangsu	32.589	119.348	0
+Gongdian		CN	Henan	33.663	113.435	0
+Gongeum		KR	Jeollabuk-do	35.378	126.511	0
+Gongfang		CN	Jiangxi	27.592	115.753	0
+Gonggang		ID	Central Java	-6.736	111.630	0
+Gonggong		ID	Banten	-6.388	105.898	0
+Gongguan		CN	Guangdong	21.683	110.837	0
+Gonghe		CN	Guangdong	22.581	112.877	0
+Gonghe		CN	Guizhou	28.200	108.215	0
+Gonghe		CN	Heilongjiang	44.111	130.205	0
+Gonghe		CN	Heilongjiang	47.341	126.627	0
+Gonghe		CN	Heilongjiang	47.447	123.683	0
+Gonghe		CN	Ningxia	36.070	106.367	0
+Gonghe		CN	Yunnan	25.256	101.519	0
+Gongji		CN	Gansu	33.450	105.526	0
+Gongji		CN	Jilin	42.995	126.887	0
+Gongjiahe		CN	Shaanxi	33.113	106.185	0
+Gongjiang		CN	Jiangxi	25.957	115.410	0
+Gongjing		CN	Sichuan	29.347	104.712	0
+Gongli		CN	Shaanxi	34.831	109.144	0
+Gongliu		CN	Heilongjiang	47.100	126.862	0
+Gongliu		CN	Xinjiang	43.480	82.225	0
+Gongming		CN	Guangdong	22.787	113.882	0
+Gongnong		CN	Guangdong	21.193	110.395	0
+Gongnong		CN	Heilongjiang	46.988	127.991	0
+Gongnong		CN	Heilongjiang	47.316	130.267	0
+Gongping		CN	Guangdong	23.061	115.394	0
+Gongpo		CN	Hainan	19.792	110.804	0
+Gongqian		CN	Zhejiang	29.833	122.276	0
+Gongqiao		CN	Anhui	31.571	118.184	0
+Gongqiao		CN	Fujian	25.250	117.320	0
+Gongrong		CN	Heilongjiang	47.165	126.852	0
+Gongshan		CN	Anhui	30.936	118.250	0
+Gongxi		CN	Jiangxi	27.661	115.904	0
+Gongyi		CN	Jilin	41.509	126.280	0
+Gongyi		CN	Ningxia	35.691	105.722	0
+Gongyimin		CN	Inner Mongolia	40.992	110.043	0
+Gongzhuang		CN	Guangdong	23.532	114.380	0
+Gongzishi		CN	Gansu	33.758	104.434	0
+Gontar		ID	West Nusa Tenggara	-8.511	116.978	0
+Gonzalo Pizarro		EC	Sucumbíos	0.017	-77.379	0
+Gonzalo Vásquez		PA	Panamá	8.420	-78.452	0
+Gonzanamá		EC	Loja	-4.231	-79.435	0
+Gonzol		EC	Chimborazo Province	-2.262	-78.847	0
+Gonçalves Dias		BR	Maranhão	-5.153	-44.300	0
+Gopaan		ID	East Java	-7.001	112.511	0
+Goqung		CN	Tibet	30.843	93.377	0
+Gorang		ID	East Nusa Tenggara	-8.429	123.131	0
+Gordexola		ES	Basque Country	43.179	-3.076	0
+Gorgor		PE	Lima region	-10.583	-77.033	0
+Gorichevo		BG	Razgrad	43.850	26.450	0
+Gornji Ribnik		BA	Srpska	44.418	16.817	0
+Gor’kovskoye		RU	Omsk Oblast	55.369	74.367	0
+Gosari		ID	East Java	-6.939	112.510	0
+Gosong Telaga		ID	Aceh	2.279	97.927	0
+Gostimë		AL	Elbasan County	41.146	20.240	0
+Gosë e Madhe		AL	Tirana	41.091	19.625	0
+Gotak		ID	East Java	-7.109	111.742	0
+Gotputuk		ID	Central Java	-6.989	111.306	0
+Goubangzi		CN	Liaoning	41.368	121.773	0
+Goujie		CN	Yunnan	24.789	103.142	0
+Goumori		BJ	Alibori	11.181	2.293	0
+Gouping		CN	Guizhou	28.988	108.143	0
+Gouqi		CN	Zhejiang	30.712	122.769	0
+Gourma Rharous		ML	Tombouctou	16.878	-1.923	0
+Goushan		CN	Zhejiang	29.978	122.266	0
+Goutai		CN	Henan	38.330	114.319	0
+Gouyan		CN	Liaoning	40.819	122.245	0
+Governador Jorge Teixeira		BR	Rondônia	-10.613	-62.735	0
+Governor’s Harbour		BS	Central Eleuthera	25.167	-76.233	0
+Gowa		ID	East Java	-7.049	112.405	0
+Goyllarisquizga		PE	Pasco	-10.474	-76.409	0
+Gò Dầu		VN	Tay Ninh	11.088	106.263	0
+Gò Quao		VN	An Giang	9.733	105.274	0
+Göbel		TR	Balıkesir	40.020	28.146	0
+Göbel	Goebel	TR	Balıkesir	40.020	28.146	0
+Göhrde		DE	Lower Saxony	53.115	10.855	0
+Gökdere		TR	Elazığ	38.743	40.208	0
+Gökdere		TR	Tokat Province	40.473	36.752	0
+Gökdere	Goekdere	TR	Elazığ	38.743	40.208	0
+Gökdere	Goekdere	TR	Tokat Province	40.473	36.752	0
+Göksu		TR	Erzurum	39.489	42.151	0
+Göksu	Goeksu	TR	Erzurum	39.489	42.151	0
+Göktepe		TR	Karaman	36.628	32.625	0
+Göktepe		TR	Muğla	37.419	28.559	0
+Göktepe	Goektepe	TR	Karaman	36.628	32.625	0
+Göktepe	Goektepe	TR	Muğla	37.419	28.559	0
+Gökçedağ		TR	Balıkesir	39.558	28.919	0
+Gökçedağ	Goekcedag	TR	Balıkesir	39.558	28.919	0
+Gökçekent		TR	Sivas	40.286	38.118	0
+Gökçekent	Goekcekent	TR	Sivas	40.286	38.118	0
+Gökçeli		TR	Tokat Province	40.583	36.733	0
+Gökçeli	Goekceli	TR	Tokat Province	40.583	36.733	0
+Gökçesu		TR	Bolu	40.894	31.960	0
+Gökçesu	Goekcesu	TR	Bolu	40.894	31.960	0
+Gökçeyazı		TR	Balıkesir	39.627	27.631	0
+Gökçeyazı	Goekceyazi	TR	Balıkesir	39.627	27.631	0
+Gökçeören		TR	Manisa	38.575	28.489	0
+Gökçeören	Goekceoeren	TR	Manisa	38.575	28.489	0
+Gölcük		TR	Balıkesir	39.313	27.983	0
+Gölcük		TR	Niğde Province	38.231	34.777	0
+Gölcük		TR	Şanlıurfa	37.481	39.047	0
+Gölcük	Goelcuek	TR	Balıkesir	39.313	27.983	0
+Gölcük	Goelcuek	TR	Niğde Province	38.231	34.777	0
+Gölcük	Goelcuek	TR	Şanlıurfa	37.481	39.047	0
+Göldüzü		TR	Bitlis	38.813	43.019	0
+Göldüzü	Goelduezue	TR	Bitlis	38.813	43.019	0
+Gölköy		TR	Ordu	40.687	37.615	0
+Gölköy	Goelkoey	TR	Ordu	40.687	37.615	0
+Göllü		TR	Kırşehir	39.450	34.300	0
+Göllü	Goellue	TR	Kırşehir	39.450	34.300	0
+Gölyaka		TR	Düzce	40.777	30.996	0
+Gölyaka	Goelyaka	TR	Düzce	40.777	30.996	0
+Gölören		TR	Konya	37.849	33.860	0
+Gölören	Goeloeren	TR	Konya	37.849	33.860	0
+Gössenberg		AT	Styria	47.417	13.817	0
+Gössenberg	Goessenberg	AT	Styria	47.417	13.817	0
+Göynük		TR	Bingöl	39.139	40.874	0
+Göynük	Goeynuek	TR	Bingöl	39.139	40.874	0
+Gözeli		TR	Elazığ	38.425	39.057	0
+Gözeli	Goezeli	TR	Elazığ	38.425	39.057	0
+Gözne		TR	Mersin	36.995	34.573	0
+Gözne	Goezne	TR	Mersin	36.995	34.573	0
+Gōmal Kêlay		AF	Paktika	32.510	68.856	0
+Gōshtah		AF	Nangarhar	34.358	70.763	0

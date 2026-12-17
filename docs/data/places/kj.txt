@@ -1,0 +1,27 @@
+Kyiv	Kjiv	UA	Kyiv City	50.455	30.524	2952
+Kyoto	Kjoto	JP	Kyoto	35.021	135.754	1464
+Copenhagen	Kjobenhavn	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kjopenhamn	DK	Capital Region	55.676	12.566	1154
+Köln	Kjol'n	DE	North Rhine-Westphalia	50.933	6.950	1025
+Constanţa	Kjustendzha	RO	Constanța County	44.181	28.634	318
+Xinyuan	Kjunes	CN	Xinjiang	43.426	83.250	283
+Gyeongsan-si	Kjonsan	KR	Gyeongsangbuk-do	35.823	128.738	267
+Gyeongju	Kjondzhu	KR	Gyeongsangbuk-do	35.843	129.212	245
+Gyeongju	Kjong-dschu	KR	Gyeongsangbuk-do	35.843	129.212	245
+Kielce	Kjelce	PL	Świętokrzyskie	50.870	20.628	192
+Kütahya	Kjutakh'ja	TR	Kütahya	39.424	29.983	185
+Kütahya	Kjutakhija	TR	Kütahya	39.424	29.983	185
+Kütahya	Kjutakhja	TR	Kütahya	39.424	29.983	185
+Kyaukpyu	Kjaukpju	MM	Rakhine	19.428	93.551	180
+Kyauktan	Kjauktan	MM	Yangon	16.637	96.325	133
+Körfez	Kjorfez	TR	Kocaeli	40.767	29.783	91
+Curepipe	Kjurpajp	MU	Plaines Wilhems	-20.316	57.526	79
+Curepipe	Kjurpip	MU	Plaines Wilhems	-20.316	57.526	79
+Köpenick	Kjopenik	DE	State of Berlin	52.446	13.575	67
+Kyaiklat	Kjaiklat	MM	Ayeyarwady	16.445	95.724	52
+Kyaukse	Kjaukse	MM	Mandalay Region	21.606	96.135	50
+Kjellerup		DK	Central Jutland	56.286	9.435	5
+Kjøpsvik		NO	Nordland	68.097	16.374	1
+Kjøllefjord		NO	Finnmark	70.946	27.346	1
+Kjulaås		SE	Södermanland	59.383	16.667	1
+Kjenn		NO	Akershus	59.931	10.954	0

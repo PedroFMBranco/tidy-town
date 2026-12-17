@@ -1,0 +1,160 @@
+Jinan	Czinan'	CN	Shandong	36.668	116.997	8353
+Zhengzhou	Czengczou	CN	Henan	34.758	113.649	6651
+Zibo	Czybo	CN	Shandong	36.791	118.063	4704
+Zaozhuang	Czaochzhuan	CN	Shandong	34.865	117.554	3856
+Kowloon	Czjulun	HK		22.317	114.183	2232
+Zunyi	Czun'i	CN	Guizhou	27.687	106.907	2038
+Jieyang	Czejan	CN	Guangdong	23.542	116.366	1899
+Jilin	Czilin'	CN	Jilin	43.847	126.561	1896
+Jiading	Czjadin	CN	Shanghai	31.386	121.245	1886
+Jiangmen	Czjanmehn'	CN	Guangdong	22.583	113.083	1795
+Jiangmen	Czjanmen'	CN	Guangdong	22.583	113.083	1795
+Jiangmen	Czjanmyn'	CN	Guangdong	22.583	113.083	1795
+Jiangyin	Czjanuin'	CN	Jiangsu	31.911	120.263	1780
+Jinzhou	Czin'chzhou	CN	Liaoning	41.108	121.142	1524
+Jinhua	Czin'khua	CN	Zhejiang	29.107	119.644	1464
+Xinyang	Czinan'	CN	Henan	32.123	114.066	1417
+Jinjiang	Czin'czjan	CN	Fujian	24.820	118.574	1416
+Zigong	Czygun	CN	Sichuan	29.342	104.777	1262
+Jining	Czinin	CN	Shandong	35.405	116.581	1241
+Jinzhong	Czin'chzhun	CN	Shanxi	37.684	112.755	1227
+Chelyabinsk	Czelabinsk	RU	Chelyabinsk	55.161	61.429	1202
+Jiaxing	Czjasin	CN	Zhejiang	30.752	120.750	1180
+Jiujiang	Czjuczjan	CN	Jiangxi	29.705	116.002	1164
+Zoucheng	Czouchehn	CN	Shandong	35.401	116.966	1117
+Zoucheng	Czouchen	CN	Shandong	35.401	116.966	1117
+Jingzhou	Czinchzhou	CN	Hubei	30.350	112.190	1052
+Chandigarh	Czandigarh	IN	Chandigarh	30.736	76.788	971
+Jing’an	Czinan	CN	Shanghai	31.220	121.416	936
+Ziyang	Czyjan	CN	Sichuan	30.121	104.648	906
+Jiaozuo	Czjaoczo	CN	Henan	35.239	113.239	865
+Jiaojiang	Czjaoczjan	CN	Zhejiang	28.698	121.473	826
+Jinshan	Czinshan	CN	Shanghai	30.836	121.294	823
+Jingmen	Czinmehn'	CN	Hubei	31.034	112.205	633
+Jiaozhou	Czjaochzhou	CN	Shandong	36.284	120.003	619
+Jiamusi	Czjamusy	CN	Heilongjiang	46.797	130.311	550
+Ji’an	Czian'	CN	Jiangxi	27.117	114.979	539
+Cheboksary	Czeboksary	RU	Chuvash Republic	56.132	47.246	492
+Jianshui	Czjan'shuj	CN	Yunnan	24.277	101.224	490
+Jeju City	Czedzu	KR	Jeju-do	33.510	126.522	489
+Zaoyang	Czaojan	CN	Hubei	32.127	112.754	481
+Jincheng	Czin'chehn	CN	Shanxi	35.502	112.833	477
+Jingdezhen	Czindehchzhehn'	CN	Jiangxi	29.295	117.208	474
+Jiuquan	Czjucjuan'	CN	Gansu	39.743	98.517	428
+Jixi	Czisi	CN	Heilongjiang	45.293	130.962	404
+Keelung	Czilun	TW	Taiwan	25.131	121.741	362
+Jizhou	Czichzhou	CN	Hebei	37.551	115.569	362
+Cherepovets	Czerepowiec	RU	Vologda Oblast	59.133	37.900	316
+Chernihiv	Czernihovia	UA	Chernihiv Oblast	51.505	31.287	283
+Chernihiv	Czernihow	UA	Chernihiv Oblast	51.505	31.287	283
+Cherkasy	Czerkasy	UA	Cherkasy	49.445	32.057	270
+Chernivtsi	Czerniowce	UA	Chernivtsi	48.290	25.932	264
+Chernivtsi	Czernovicum	UA	Chernivtsi	48.290	25.932	264
+Chernivtsi	Czernowitz	UA	Chernivtsi	48.290	25.932	264
+Jining	Czinin	CN	Inner Mongolia	41.028	113.106	259
+Częstochowa		PL	Silesia	50.796	19.124	248
+Częstochowa	Czenstochau	PL	Silesia	50.796	19.124	248
+Częstochowa	Czynstochowy	PL	Silesia	50.796	19.124	248
+Jiyuan	Czijuan'	CN	Henan	35.089	112.588	242
+Jiayuguan	Czjajujguan'	CN	Gansu	39.811	98.286	232
+Jinchang	Czin'chan	CN	Gansu	38.501	102.194	229
+Jingling	Czinlin	CN	Hubei	30.650	113.100	225
+Jiexiu	Czesju	CN	Shanxi	37.024	111.912	222
+Yintai	Czintai	CN	Shaanxi	35.115	109.097	218
+Jinzhou	Czin'chzhou	CN	Liaoning	39.100	121.717	215
+Yunjinghong	Czinkhun	CN	Yunnan	22.015	100.798	206
+Jijiang	Czjanczin'	CN	Chongqing	29.290	106.250	197
+Jiutai	Czjutaj	CN	Jilin	44.151	125.830	175
+Licheng	Czehnchehn	CN	Guangdong	23.295	113.825	173
+Yizhou	Czizhou	CN	Guangxi	24.500	108.667	156
+Jieshou	Czeshou	CN	Anhui	33.263	115.361	142
+Jieshi	Czieshi	CN	Guangdong	22.810	115.831	137
+Jiashan	Cziashan	CN	Zhejiang	30.849	120.926	137
+Jiawang	Cziavan	CN	Jiangsu	34.433	117.442	134
+Jiazi	Cziazi	CN	Guangdong	22.879	116.073	130
+Chiang Mai	Cziang Maj	TH	Chiang Mai	18.790	98.985	127
+Jiangyou	Czjanjou	CN	Sichuan	31.767	104.717	127
+Jinfeng	Czinfehn	CN	Jiangxi	28.238	116.601	127
+Jingzhi	Czinzhi	CN	Shandong	36.310	119.388	127
+Jiupu	Cziupu	CN	Liaoning	41.067	122.950	124
+Jiaohe	Czjaokheh	CN	Jilin	43.721	127.335	123
+Cherkessk	Czerkiesk	RU	Karachayevo-Cherkesiya Republic	44.224	42.046	122
+Yidu	Czidu	CN	Shandong	36.771	118.425	105
+Jishu	Czishu	CN	Jilin	44.317	126.800	104
+Jishou	Czishou	CN	Hunan	28.319	109.733	102
+Jinsha	Czin'sha	CN	Jiangsu	32.090	121.074	96
+České Budějovice	Czeskie Budziejowice	CZ	South Bohemian Region	48.974	14.474	93
+Chauk	Czauk	MM	Magway	20.899	94.818	91
+Chiang Rai	Cziang Raj	TH	Chiang Rai	19.909	99.832	79
+Chekhov	Czechow	RU	Moscow Oblast	55.146	37.462	76
+Chapayevsk	Czapajewsk	RU	Samara Oblast	52.977	49.709	70
+Sheptytskyi	Czerwonogrod	UA	Lviv	50.394	24.239	64
+Sheptytskyi	Czerwonohrad	UA	Lviv	50.394	24.239	64
+Chitral	Czitral	PK	Khyber Pakhtunkhwa	35.852	71.786	57
+Charikar	Czarikar	AF	Parwan	35.014	69.171	54
+Chusovoy	Czusowoj	RU	Perm Krai	58.289	57.813	50
+Czechowice-Dziedzice		PL	Silesia	49.913	19.005	35
+Czeladź		PL	Silesia	50.315	19.078	34
+Czerwionka-Leszczyny		PL	Silesia	50.150	18.678	29
+Człuchów		PL	Pomerania	53.667	17.359	13
+Czarnków		PL	Greater Poland	52.902	16.564	12
+Czarna Białostocka		PL	Podlasie	53.305	23.281	10
+Czersk		PL	Pomerania	53.796	17.976	9
+Czaplinek		PL	West Pomerania	53.558	16.233	7
+Czarne		PL	Pomerania	53.684	16.938	6
+Czaniec		PL	Silesia	49.851	19.254	6
+Czerwonak		PL	Greater Poland	52.465	16.982	5
+Czempiń		PL	Greater Poland	52.144	16.764	5
+Czarny Bór		PL	Lower Silesia	50.771	16.131	5
+Czerwieńsk		PL	Lubusz	52.013	15.423	4
+Czemierniki		PL	Lublin	51.673	22.639	4
+Czarny Dunajec		PL	Lesser Poland	49.437	19.852	4
+Czarna Woda		PL	Pomerania	53.845	18.100	3
+Czyżowice		PL	Silesia	49.985	18.404	3
+Czarnowąsy		PL	Opole Voivodeship	50.729	17.898	3
+Czudec		PL	Subcarpathia	49.945	21.841	3
+Czernikowo		PL	Kujawsko-Pomorskie	52.947	18.938	3
+Czyżew		PL	Podlasie	52.798	22.312	3
+Czeremcha		PL	Podlasie	52.517	23.350	3
+Czerniejewo		PL	Greater Poland	52.426	17.489	3
+Czarna		PL	Subcarpathia	50.067	21.256	2
+Człopa		PL	West Pomerania	53.089	16.121	2
+Czchów		PL	Lesser Poland	49.837	20.681	2
+Czernica		PL	Silesia	50.084	18.401	2
+Czarków		PL	Silesia	50.018	18.907	2
+Czernichów		PL	Lesser Poland	49.989	19.681	2
+Czarna		PL	Subcarpathia	50.110	22.182	2
+Czermin		PL	Subcarpathia	50.339	21.334	2
+Czarna Góra		PL	Lesser Poland	49.377	20.130	2
+Czaszyn		PL	Subcarpathia	49.449	22.216	1
+Czarnocin		PL	Łódź Voivodeship	51.591	19.682	1
+Czarnożyły		PL	Łódź Voivodeship	51.285	18.561	1
+Czapury		PL	Greater Poland	52.317	16.913	1
+Czarnochowice		PL	Lesser Poland	50.005	20.068	1
+Czerwińsk Nad Wisłą		PL	Mazovia	52.398	20.310	1
+Czernica		PL	Lower Silesia	51.046	17.245	1
+Czułów		PL	Lesser Poland	50.060	19.701	1
+Czarna Dąbrówka		PL	Pomerania	54.356	17.565	1
+Czajków		PL	Greater Poland	51.492	18.327	1
+Czerwonka		PL	Warmia-Masuria	53.916	20.897	1
+Czerniewice		PL	Kujawsko-Pomorskie	52.512	19.087	1
+Czastary		PL	Łódź Voivodeship	51.259	18.320	1
+Czernichów		PL	Silesia	49.754	19.209	1
+Czarnogłowy		PL	West Pomerania	53.768	14.909	1
+Czermno		PL	Świętokrzyskie	51.110	20.027	1
+Czarlin		PL	Pomerania	54.052	18.762	1
+Czarna		PL	Subcarpathia	49.331	22.659	1
+Czermin		PL	Greater Poland	51.950	17.750	1
+Czerniewice		PL	Łódź Voivodeship	51.654	20.156	1
+Czarna		PL	Mazovia	52.368	21.226	1
+Czerwin		PL	Mazovia	52.949	21.758	1
+Czarnów		PL	Mazovia	52.056	21.098	1
+Czersk		PL	Mazovia	51.959	21.231	1
+Czyże		PL	Podlasie	52.771	23.423	1
+Czyżówek		PL	Lubusz	51.509	15.161	1
+Czarnocin		PL	Podlasie	53.214	22.077	1
+Czerwonka-Parcel		PL	Mazovia	52.216	20.265	1
+Czernice Borowe		PL	Mazovia	53.032	20.719	0
+Czarnia		PL	Mazovia	53.356	21.195	0
+Czarnocin		PL	Świętokrzyskie	50.341	20.516	0
+Czerwonka		PL	Mazovia	52.893	21.215	0

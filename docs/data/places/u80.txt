@@ -1,0 +1,131 @@
+Ho Chi Minh City	胡志明市	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+São Paulo	聖保羅	BR	São Paulo	-23.547	-46.636	12400
+Jakarta	耶加達	ID	Jakarta	-6.215	106.845	8540
+Saint Petersburg	聖彼得堡	RU	St. Petersburg	59.939	30.314	5352
+Santiago	聖地亞哥	CL	Santiago Metropolitan	-33.457	-70.648	4837
+Santo Domingo	聖多明哥	DO	Nacional	18.472	-69.892	2202
+Zhaoqing	肇庆	CN	Guangdong	23.049	112.461	1553
+Zhaoqing	肇庆市	CN	Guangdong	23.049	112.461	1553
+Zhaoqing	肇慶	CN	Guangdong	23.049	112.461	1553
+Zhaoqing	肇慶市	CN	Guangdong	23.049	112.461	1553
+San Antonio	聖安東尼奧	US	Texas	29.424	-98.494	1527
+San Diego	聖地牙哥	US	California	32.716	-117.165	1404
+Yaoundé	耶溫得	CM	Centre	3.867	11.517	1299
+Liaocheng	聊城	CN	Shandong	36.451	116.002	1230
+Liaocheng	聊城市	CN	Shandong	36.451	116.002	1230
+Santiago de los Caballeros	聖地牙哥	DO	Santiago Province	19.450	-70.691	1200
+Dongying	胜利	CN	Shandong	37.463	118.492	999
+Dongying	胜利街道	CN	Shandong	37.463	118.492	999
+San Jose	聖荷西	US	California	37.339	-121.895	997
+Dnipro	聶伯城	UA	Dnipropetrovsk	48.467	35.041	975
+São José dos Campos	聖若澤多斯坎波斯	BR	São Paulo	-23.179	-45.887	727
+San Salvador	聖薩爾瓦多	SV	San Salvador Department	13.689	-89.187	526
+São João de Meriti	聖若昂迪梅里蒂	BR	Rio de Janeiro	-22.804	-43.372	467
+Jiuquan	肃州	CN	Gansu	39.743	98.517	428
+San Nicolás de los Garza	聖尼古拉斯市	MX	Nuevo León	25.742	-100.302	412
+San-Pédro	聖佩德羅	CI	Bas-Sassandra District	4.749	-6.636	391
+Santarém	聖塔倫	BR	Pará	-2.443	-54.708	361
+Kendari	肯達里	ID	Southeast Sulawesi	-3.978	122.515	351
+São José dos Pinhais	聖若澤杜斯皮尼艾斯	BR	Paraná	-25.530	-49.208	350
+Coventry	考文垂	GB	England	52.407	-1.512	345
+São Vicente	聖維森特市	BR	São Paulo	-23.963	-46.392	338
+San José	聖荷西	CR	San José	9.934	-84.085	335
+San Pablo	聖巴勃羅	PH	Calabarzon	14.068	121.326	300
+San Cristóbal	聖克里斯托瓦爾	VE	Táchira	7.766	-72.236	290
+Kaunas	考那斯	LT	Kaunas	54.902	23.909	289
+São Gonçalo	聖貢薩洛	BR	Rio de Janeiro	-22.827	-43.054	285
+Santa Maria	聖瑪麗亞	BR	Rio Grande do Sul	-29.684	-53.807	272
+São Carlos	聖卡洛斯	BR	São Paulo	-22.017	-47.891	266
+Yei	耶伊	SS	Central Equatoria	4.094	30.676	261
+San Bernardo	聖貝爾納多	CL	Santiago Metropolitan	-33.592	-70.700	250
+Coro	聖安娜德科羅	VE	Falcón	11.408	-69.678	247
+Juliaca	胡利亞卡	PE	Puno	-15.500	-70.133	246
+Laohekou	老河口	CN	Hubei	32.386	111.668	241
+San Lorenzo	聖洛倫索	PY	Central Department	-25.340	-57.509	228
+Santa Luzia	聖盧西亞	BR	Minas Gerais	-19.770	-43.851	219
+San Bernardino	聖貝納迪諾	US	California	34.108	-117.290	216
+San Felipe	聖費利佩	VE	Yaracuy	10.340	-68.743	206
+Al Khums	胡姆斯	LY	Al Marqab	32.649	14.262	202
+Santa Clarita	聖塔克拉利塔	US	California	34.392	-118.543	182
+Santa Rosa	聖羅莎	US	California	38.440	-122.714	178
+San Luis Río Colorado	聖路易斯里奧科羅拉多	MX	Sonora	32.456	-114.770	177
+Santa Ana	聖安娜	SV	Santa Ana Department	13.988	-89.557	177
+San Miguel de Allende	聖米格爾-德阿連德	MX	Guanajuato	20.915	-100.744	175
+San Miguel de Allende	聖米格爾德阿連德	MX	Guanajuato	20.915	-100.744	175
+San Luis	聖路易斯	AR	San Luis	-33.291	-66.325	170
+San Miguel	聖米格爾	AR	Buenos Aires	-34.543	-58.712	169
+Tuxtepec	聖胡安包蒂斯塔圖斯特佩克	MX	Oaxaca	18.088	-96.125	159
+Zhaodong	肇东	CN	Heilongjiang	46.052	125.955	154
+Zhaodong	肇东市	CN	Heilongjiang	46.052	125.955	154
+Zhaodong	肇东镇	CN	Heilongjiang	46.052	125.955	154
+Puerto Plata	聖斐利-銀港	DO	Puerto Plata	19.793	-70.688	146
+Shenglilu	胜利路	CN	Chongqing	29.350	105.877	134
+Shenglilu	胜利路街道	CN	Chongqing	29.350	105.877	134
+Kentron	肯特隆区	AM	Yerevan	40.178	44.513	133
+Kentron	肯特隆區	AM	Yerevan	40.178	44.513	133
+Lào Cai	老街市	VN	Lao Cai	22.486	103.971	131
+Santo António	聖安多尼堂區	CN	Guangdong	22.202	113.544	130
+Leiyang	耒阳	CN	Hunan	26.402	112.859	129
+Koidu	考度	SL	Eastern Province	8.644	-10.971	128
+Kent	肯特	US	Washington	47.381	-122.235	127
+Santa Cruz	聖克魯斯區	PH	National Capital Region	14.600	120.983	127
+Santa Tecla	聖特克拉	SV	La Libertad Department	13.677	-89.283	125
+San Pedro de la Paz	聖佩德羅德拉帕斯	CL	Biobio	-36.839	-73.100	122
+Lianhe	联合	CN	Heilongjiang	47.133	129.274	121
+Lianhe	联合街道	CN	Heilongjiang	47.133	129.274	121
+San Carlos	聖卡洛斯	VE	Cojedes	9.664	-68.587	120
+San Rafael	聖拉斐爾	AR	Mendoza	-34.615	-68.332	118
+Yelahanka	耶拉汉卡	IN	Karnataka	13.101	77.596	116
+Zhaozhou	肇州	CN	Heilongjiang	45.706	125.266	114
+St. John's	聖約翰斯	CA	Newfoundland and Labrador	47.565	-52.709	111
+Santa Maria	聖瑪麗亞	US	California	34.953	-120.436	105
+Jena	耶拿	DE	Thuringia	50.929	11.590	105
+San Mateo	聖馬刁	US	California	37.563	-122.326	104
+Santa Rosa	聖羅莎	AR	La Pampa	-36.616	-64.290	103
+São Cristóvão	聖克里斯托旺	BR	Sergipe	-11.015	-37.206	101
+San Angelo	聖安吉洛	US	Texas	31.464	-100.437	100
+Santiago de Compostela	聖地亞哥-德孔波斯特拉	ES	Galicia	42.881	-8.546	100
+Santiago de Compostela	聖地亞哥金波斯特拉	ES	Galicia	42.881	-8.546	100
+Saint-Denis	聖但尼	FR	Île-de-France	48.936	2.354	96
+Zhaoyuan	肇源	CN	Heilongjiang	45.520	125.076	94
+Santa Monica	聖塔莫尼卡	US	California	34.019	-118.491	93
+Santa Monica	聖塔蒙尼卡	US	California	34.019	-118.491	93
+Santa Monica	聖莫尼卡	US	California	34.019	-118.491	93
+San Marcos	聖馬可斯	US	California	33.143	-117.166	93
+San Marcos	聖馬科斯	US	California	33.143	-117.166	93
+San Leandro	聖利安卓	US	California	37.725	-122.156	91
+San Antonio	聖安東尼奧	CL	Valparaiso	-33.595	-71.607	88
+Junín	胡寧	AR	Buenos Aires	-34.594	-60.946	88
+Santa Fe	聖大非	US	New Mexico	35.687	-105.938	88
+Hoover	胡佛	US	Alabama	33.405	-86.811	85
+Laojunmiao	老君庙	CN	Gansu	39.833	97.733	85
+Laojunmiao	老君庙镇	CN	Gansu	39.833	97.733	85
+St Albans	聖奧爾本斯	GB	England	51.750	-0.333	85
+San Martín	聖馬丁	AR	Mendoza	-33.083	-68.473	83
+Saint-Hubert	聖宇拜	CA	Quebec	45.500	-73.416	83
+São Sebastião	聖塞巴斯蒂昂	BR	São Paulo	-23.760	-45.410	82
+Lagoa Santa	聖湖鎮	BR	Minas Gerais	-19.630	-43.901	81
+Kennewick	肯纳威克	US	Washington	46.211	-119.137	79
+Mungyeong	聞慶市	KR	Gyeongsangbuk-do	36.595	128.199	77
+San Ramon	聖拉蒙	US	California	37.780	-121.978	76
+Camden	肯頓	US	New Jersey	39.926	-75.120	76
+Gävle	耶夫勒	SE	Gävleborg	60.675	17.142	75
+Union City	聯合市	US	California	37.596	-122.019	74
+Ostrowiec Świętokrzyski	聖十字地區奧斯特羅維茨	PL	Świętokrzyskie	50.929	21.385	74
+Kenner	肯纳	US	Louisiana	29.994	-90.242	67
+Kędzierzyn-Koźle	肯傑任科茲萊	PL	Opole Voivodeship	50.350	18.226	66
+Kaposvár	考波什堡	HU	Somogy County	46.367	17.800	64
+Santa Cruz	聖塔克魯茲	US	California	36.974	-122.031	64
+Sopron	肖普朗	HU	Győr-Moson-Sopron	47.685	16.590	62
+San Marcos	聖馬科斯	US	Texas	29.883	-97.941	61
+San Francisco	聖弗朗西斯科	AR	Cordoba	-31.425	-62.084	59
+Caucasia	考卡西亞	CO	Antioquia	7.987	-75.193	58
+Kentau	肯套	KZ	Turkistan	43.517	68.505	57
+São Francisco	聖弗朗西斯科	BR	Minas Gerais	-15.949	-44.864	56
+Bonan	老街	CN	Yunnan	25.463	99.528	56
+São Tomé	聖多美	ST	São Tomé Island	0.338	6.730	53
+Noshiro	能代	JP	Akita	40.208	140.027	52
+Noshiro	能代市	JP	Akita	40.208	140.027	52
+Noshiro	能代町	JP	Akita	40.208	140.027	52
+Kentwood	肯特伍德	US	Michigan	42.869	-85.645	51
+Ness Ziona	耐斯茨奧納	IL	Central District	31.929	34.799	50

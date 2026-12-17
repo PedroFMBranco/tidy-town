@@ -1,0 +1,177 @@
+Kunming	昆明	CN	Yunnan	25.039	102.718	5951
+Kunming	昆明市	CN	Yunnan	25.039	102.718	5951
+Singapore	星架坡	SG		1.290	103.850	5639
+Bangkok	曼谷	TH	Bangkok	13.754	100.501	5104
+Pretoria	普利托利亞	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	普利托里亞	ZA	Gauteng	-25.745	28.188	2113
+Kunshan	昆山	CN	Jiangsu	31.378	120.954	2092
+Kunshan	昆山市	CN	Jiangsu	31.378	120.954	2092
+Puning	普宁	CN	Guangdong	23.311	116.169	1999
+Puning	普宁市	CN	Guangdong	23.311	116.169	1999
+Puning	普寧	CN	Guangdong	23.311	116.169	1999
+Puning	普寧市	CN	Guangdong	23.311	116.169	1999
+Minsk	明斯克	BY	Minsk City	53.900	27.567	1742
+Minsk	明斯克市	BY	Minsk City	53.900	27.567	1742
+Puebla	普埃布拉	MX	Puebla	19.048	-98.207	1692
+Manhattan	曼哈顿	US	New York	40.783	-73.966	1488
+Jinjiang	晉江	CN	Fujian	24.820	118.574	1416
+Jinjiang	晋江	CN	Fujian	24.820	118.574	1416
+Jinjiang	晋江市	CN	Fujian	24.820	118.574	1416
+Qujing	曲靖	CN	Yunnan	25.483	103.783	1408
+Qujing	曲靖市	CN	Yunnan	25.483	103.783	1408
+Putuo	普陀	CN	Shanghai	31.251	121.390	1239
+Jinzhong	晋中市	CN	Shanxi	37.684	112.755	1227
+Mandalay	曼德勒	MM	Mandalay Region	21.975	96.084	1208
+Changwon	昌原	KR	Gyeongsangnam-do	35.228	128.681	1026
+Changwon	昌原市	KR	Gyeongsangnam-do	35.228	128.681	1026
+Chandigarh	昌迪加尔	IN	Chandigarh	30.736	76.788	971
+Zhaotong	昭通	CN	Yunnan	27.317	103.717	788
+Zhaotong	昭通市	CN	Yunnan	27.317	103.717	788
+Cuenca	昆卡	EC	Azuay	-2.895	-78.996	637
+Manchester	曼彻斯特	GB	England	53.481	-2.237	569
+Pristina	普里什蒂納	XK	Pristina	42.673	21.167	550
+Pristina	普里什蒂纳	XK	Pristina	42.673	21.167	550
+São José do Rio Preto	普雷图河畔圣若泽	BR	São Paulo	-20.820	-49.379	480
+Jincheng	晉城	CN	Shanxi	35.502	112.833	477
+Jincheng	晋城	CN	Shanxi	35.502	112.833	477
+Jincheng	晋城市	CN	Shanxi	35.502	112.833	477
+Jingdezhen	景徳鎮	CN	Jiangxi	29.295	117.208	474
+Jingdezhen	景德镇	CN	Jiangxi	29.295	117.208	474
+Jingdezhen	景德镇市	CN	Jiangxi	29.295	117.208	474
+Mandaluyong City	曼达卢永市	PH	National Capital Region	14.583	121.041	466
+Mandaluyong City	曼達盧永	PH	National Capital Region	14.583	121.041	466
+Minna	明納	NG	Niger State	9.615	6.548	425
+Minneapolis	明尼亞波利斯	US	Minnesota	44.980	-93.264	411
+Minneapolis	明尼阿波利斯	US	Minnesota	44.980	-93.264	411
+Bengkulu	明古魯市	ID	Bengkulu	-3.800	102.266	397
+Mingora	明戈拉	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Mingora	明绞拉	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Plovdiv	普罗夫迪夫	BG	Plovdiv	42.154	24.750	329
+Pucallpa	普兰尔帕	PE	Ucayali	-8.379	-74.554	326
+Pucallpa	普卡尔帕	PE	Ucayali	-8.379	-74.554	326
+Preston	普雷斯顿	GB	England	53.763	-2.705	313
+Kasugai	春日井	JP	Aichi	35.248	136.972	309
+Kasugai	春日井市	JP	Aichi	35.248	136.972	309
+Münster	明斯特	DE	North Rhine-Westphalia	51.962	7.626	308
+Mannheim	曼海姆	DE	Baden-Wurttemberg	49.489	8.467	308
+Chinju	晋州	KR	Gyeongsangnam-do	35.193	128.085	307
+Chinju	晋州市	KR	Gyeongsangnam-do	35.193	128.085	307
+Akashi	明石	JP	Hyōgo	34.655	135.007	304
+Akashi	明石市	JP	Hyōgo	34.655	135.007	304
+Changyi	昌邑	CN	Shandong	36.854	119.391	302
+Pu'er	普洱市	CN	Yunnan	22.789	100.975	297
+Chuncheon	春川	KR	Gangwon-do	37.883	127.729	285
+Chuncheon	春川市	KR	Gangwon-do	37.883	127.729	285
+Plano	普莱诺	US	Texas	33.020	-96.699	284
+Purnia	普尔尼亚	IN	Bihar	25.779	87.474	282
+Purnia	普爾尼亞	IN	Bihar	25.779	87.474	282
+Manta	曼塔	EC	Manabí	-0.949	-80.731	264
+Plymouth	普利茅斯	GB	England	50.372	-4.143	260
+Presidente Prudente	普鲁登特总统城	BR	São Paulo	-22.126	-51.389	235
+Kasukabe	春日部	JP	Saitama	35.983	139.750	230
+Kasukabe	春日部市	JP	Saitama	35.983	139.750	230
+Puerto Princesa	普林塞薩港	PH	Mimaropa	9.739	118.735	223
+Sousse	昔兰尼	TN	Sousse Governorate	35.825	10.637	222
+Pskov	普斯科夫	RU	Pskov Oblast	57.819	28.332	211
+Yunjinghong	景洪	CN	Yunnan	22.015	100.798	206
+Yunjinghong	景洪市	CN	Yunnan	22.015	100.798	206
+Changji	昌吉	CN	Xinjiang	44.008	87.305	199
+Changji	昌吉市	CN	Xinjiang	44.008	87.305	199
+Prato	普拉托	IT	Tuscany	43.880	11.097	195
+Providence	普洛威頓斯	US	Rhode Island	41.824	-71.413	191
+Providence	普罗维登斯	US	Rhode Island	41.824	-71.413	191
+Changyuan	昌元	CN	Chongqing	29.405	105.588	187
+Changyuan	昌元街道	CN	Chongqing	29.405	105.588	187
+Licheng	曾城	CN	Guangdong	23.295	113.825	173
+Mansfield	曼斯菲爾德	GB	England	53.133	-1.200	172
+Prizren	普里兹伦	XK	Prizren	42.214	20.740	171
+Mansa	曼薩	ZM	Luapula Province	-11.200	28.894	171
+Angers	昂热	FR	Pays de la Loire	47.472	-0.552	168
+Kunduz	昆都士	AF	Kunduz	36.729	68.857	162
+Manzanillo	曼萨尼约	MX	Colima	19.117	-104.342	160
+Poole	普爾	GB	England	50.714	-1.985	152
+Playa del Carmen	普拉亞德爾卡曼	MX	Quintana Roo	20.627	-87.080	150
+Prenzlauer Berg	普伦茨劳贝格	DE	State of Berlin	52.539	13.424	149
+Bhuj	普傑	IN	Gujarat	23.254	69.669	149
+Bhuj	普傑市	IN	Gujarat	23.254	69.669	149
+Bhuj	普杰	IN	Gujarat	23.254	69.669	149
+Aix-en-Provence	普罗旺斯地区艾克斯	FR	Provence-Alpes-Côte d'Azur	43.528	5.450	147
+Mandsaur	曼德绍尔	IN	Madhya Pradesh	24.072	75.070	142
+Siem Reap	暹粒市	KH	Siem Reap	13.362	103.861	139
+Siem Reap	暹粒省	KH	Siem Reap	13.362	103.861	139
+Mandya	曼迪亚	IN	Karnataka	12.522	76.897	137
+Manokwari	曼諾瓦里	ID	West Papua	-0.863	134.064	132
+Puno	普诺	PE	Puno	-15.840	-70.022	129
+Manzanillo	曼薩尼約	CU	Granma Province	20.342	-77.119	128
+Płock	普沃茨克	PL	Mazovia	52.547	19.706	127
+Pforzheim	普福尔茨海姆	DE	Baden-Wurttemberg	48.884	8.699	119
+Queenstown	昆士敦	ZA	Eastern Cape	-31.898	26.875	119
+Pudukkottai	普杜科泰	IN	Tamil Nadu	10.381	78.821	118
+Provo	普若佛	US	Utah	40.234	-111.659	115
+Akishima	昭島	JP	Tokyo	35.721	139.380	114
+Akishima	昭島市	JP	Tokyo	35.721	139.380	114
+Kasuga	春日	JP	Fukuoka	33.526	130.461	111
+Kasuga	春日市	JP	Fukuoka	33.526	130.461	111
+Manzini	曼齐尼	SZ	Manzini Region	-26.499	31.380	111
+Manchester	曼彻斯特	US	New Hampshire	42.996	-71.455	110
+Manchester	曼徹斯特	US	New Hampshire	42.996	-71.455	110
+Pueblo	普韋布洛	US	Colorado	38.254	-104.609	109
+Mandurah	曼杜拉	AU	Western Australia	-32.527	115.722	108
+Mingachevir	明盖恰乌尔	AZ	Mingacevir City	40.764	47.062	106
+Pulandian	普兰店	CN	Liaoning	39.395	121.967	104
+Pushkino	普希金諾	RU	Moscow Oblast	55.995	37.829	103
+Yanjia	晏家	CN	Chongqing	29.828	106.997	100
+Yanjia	晏家街道	CN	Chongqing	29.828	106.997	100
+Manbij	曼比季	SY	Aleppo	36.528	37.955	99
+Manjeri	曼杰里	IN	Kerala	11.120	76.120	97
+Quincy	昆市	US	Massachusetts	42.253	-71.002	94
+Quincy	昆斯	US	Massachusetts	42.253	-71.002	94
+Quincy	昆西	US	Massachusetts	42.253	-71.002	94
+Changping	昌平	CN	Beijing	40.216	116.235	93
+Longquan	易门	CN	Yunnan	24.672	102.161	92
+Longquan	易门县	CN	Yunnan	24.672	102.161	92
+Pleven	普列文	BG	Pleven	43.418	24.617	90
+Chinatown	曼哈頓華埠	US	New York	40.716	-73.996	90
+Gengqing	更庆	CN	Sichuan	31.817	98.581	89
+Gengqing	更庆镇	CN	Sichuan	31.817	98.581	89
+Qamdo	昌都	CN	Tibet	31.130	97.180	86
+Qamdo	昌都市	CN	Tibet	31.130	97.180	86
+Poitiers	普瓦捷	FR	New Aquitaine	46.583	0.343	86
+Qufu	曲阜市	CN	Shandong	35.597	116.991	85
+Buena Park	普安那公园	US	California	33.868	-117.998	83
+Minden	明登	DE	North Rhine-Westphalia	52.290	8.915	83
+Pleasanton	普莱森顿	US	California	37.662	-121.875	80
+Phuket	普吉市	TH	Phuket	7.891	98.398	79
+Putney	普特尼	GB	England	51.461	-0.218	77
+Antibes	昂蒂布	FR	Provence-Alpes-Côte d'Azur	43.581	7.125	76
+Plymouth	普利矛斯	US	Minnesota	45.011	-93.456	76
+Plymouth	普利茅斯	US	Minnesota	45.011	-93.456	76
+Manteca	曼特卡	US	California	37.797	-121.216	75
+Changtu	昌图	CN	Liaoning	42.779	124.095	71
+Changtu	昌图县	CN	Liaoning	42.779	124.095	71
+Mindelo	明德盧	CV	São Vicente	16.890	-24.980	69
+Przemyśl	普热梅希尔	PL	Subcarpathia	49.785	22.767	67
+Plauen	普劳恩	DE	Saxony	50.497	12.138	66
+Kungur	昆古爾	RU	Perm Krai	57.414	56.972	66
+Changli	昌黎	CN	Hebei	39.706	119.160	64
+Kunnamkulam	昆纳姆库兰	IN	Kerala	10.647	76.067	64
+Mingshui	明水	CN	Heilongjiang	47.179	125.903	59
+Mingshui	明水县	CN	Heilongjiang	47.179	125.903	59
+Mingshui	明水镇	CN	Heilongjiang	47.179	125.903	59
+Antu	明月	CN	Jilin	43.102	128.908	59
+Pflugerville	普弗拉热维尔	US	Texas	30.439	-97.620	57
+Pflugerville	普弗拉熱維爾	US	Texas	30.439	-97.620	57
+Manhattan	曼哈頓	US	Kansas	39.184	-96.572	56
+Pruszków	普魯斯科夫	PL	Mazovia	52.171	20.812	55
+Cuenca	昆卡	ES	Castille-La Mancha	40.067	-2.133	55
+Mingcun	明村	CN	Shandong	36.754	119.641	54
+Pulheim	普爾海姆	DE	North Rhine-Westphalia	51.000	6.806	54
+Pryluky	普里盧基	UA	Chernihiv Oblast	50.595	32.384	53
+Placentia	普拉森	US	California	33.872	-117.870	52
+Xingqiao	星桥	CN	Zhejiang	30.399	120.252	52
+Xingqiao	星桥街道	CN	Zhejiang	30.399	120.252	52
+Xingqiao	星桥镇	CN	Zhejiang	30.399	120.252	52
+Pula	普拉	HR	Istria	44.868	13.848	52
+Puertollano	普埃尔托利亚诺	ES	Castille-La Mancha	38.687	-4.107	52
+Mampong	曼龐	GH	Ashanti	7.063	-1.400	52
+Minnetonka	明尼通卡	US	Minnesota	44.913	-93.503	52

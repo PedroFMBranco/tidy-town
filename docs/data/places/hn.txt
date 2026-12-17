@@ -1,0 +1,47 @@
+Nanjing	hnan cing	CN	Jiangsu	32.062	118.778	9315
+Hong Kong	hng kng	HK		22.278	114.175	7396
+Nanning	hnan hning	CN	Guangxi	22.817	108.317	5977
+Ningbo	hning paw	CN	Zhejiang	29.878	121.549	3731
+Nantong	hna nthng	CN	Jiangsu	32.030	120.875	2273
+Hengyang	hngyang	CN	Hunan	26.889	112.619	1076
+Hegang	hngang	CN	Heilongjiang	47.347	130.290	743
+Hengshui	hngshwy	CN	Hebei	37.739	115.683	522
+Hannover	hnwbr	DE	Lower Saxony	52.371	9.733	515
+Henderson	hndrswn	US	Nevada	36.040	-114.982	286
+Henderson	hndrswn  nwada	US	Nevada	36.040	-114.982	286
+Huntsville	hntsfyl	US	Alabama	34.730	-86.586	215
+Nong Chok	Hnohng Chohk	TH	Bangkok	13.856	100.862	157
+Nong Chok	Hnongchok	TH	Bangkok	13.856	100.862	157
+Nong Chok	hnxngcxk	TH	Bangkok	13.856	100.862	157
+Nong Khaem	hnxngkhæm	TH	Bangkok	13.706	100.349	150
+Hinthada	hnthada	MM	Ayeyarwady	17.649	95.457	135
+Khanty-Mansiysk	hnty-mnsysq	RU	Khanty-Mansia	61.002	69.027	101
+Nong Prue	hnxng prux	TH	Kanchanaburi	14.608	99.458	79
+General Roca	hnrl rwqh	AR	Rio Negro	-39.033	-67.583	73
+Missoula	Hnme'suuli	US	Montana	46.872	-113.994	71
+Gniezno	Hnezdno	PL	Greater Poland	52.535	17.583	70
+General Pico	hnrl pyqw	AR	La Pampa	-35.659	-63.758	67
+Nong Khai	Hnohnggai	TH	Nong Khai	17.878	102.742	64
+Nong Khai	hnxngkhay	TH	Nong Khai	17.878	102.742	64
+Hendersonville	hndrsnwyl  tnsy	US	Tennessee	36.305	-86.620	56
+Hnivan		UA	Vinnytsia	49.094	28.338	12
+Hnahthial		IN	Mizoram	22.966	92.930	7
+Hnúšťa		SK	Banská Bystrica Region	48.573	19.954	7
+Hnidyn		UA	Kyiv Oblast	50.326	30.715	5
+Hnizdychiv		UA	Lviv	49.338	24.107	4
+Hnaberd		AM	Aragatsotn	40.637	44.141	2
+Hněvotín		CZ	Olomouc Region	49.572	17.180	2
+Hnget Pyaw San		MM	Yangon	16.648	95.946	2
+Hnget Yawng		MM	Shan State	21.998	98.782	2
+Hnget Aw San		MM	Yangon	16.561	95.969	2
+Hnojník		CZ	Moravian-Silesian Region	49.682	18.541	1
+Hnget Gyi Daung		MM	Yangon	16.399	96.192	1
+Hnizdychne		UA	Ternopil	49.807	25.645	1
+Hněvošice		CZ	Moravian-Silesian Region	50.003	18.008	1
+Hnátnice		CZ	Pardubice Region	50.020	16.439	1
+Hnutove		UA	Donetsk	47.211	37.753	1
+Hnaberd		AM	Ararat	40.006	44.574	1
+Hnativka		UA	Kirovohrad	48.270	31.187	1
+Hnojice		CZ	Olomouc Region	49.716	17.224	1
+Hněvkovice		CZ	Vysocina	49.683	15.200	1
+Hnahthial		IN	Mizoram	22.910	92.760	0

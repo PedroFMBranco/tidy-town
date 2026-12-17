@@ -1,0 +1,119 @@
+Astana	Aqmola	KZ	Astana	51.180	71.446	1544
+Agra	Aqra	IN	Uttar Pradesh	27.183	78.017	1430
+Sevastopol	Aqjar	UA	Sevastopol City	44.608	33.521	548
+Sevastopol	Aqyar	UA	Sevastopol City	44.608	33.521	548
+Aqsu		CN	Xinjiang	41.184	80.279	536
+Aqsu	Aqsu New City	CN	Xinjiang	41.184	80.279	536
+Aqsu	Aqsu Shehiri	CN	Xinjiang	41.184	80.279	536
+Aqsu	Aqsu Yangi Shahr	CN	Xinjiang	41.184	80.279	536
+Aqsu	aqsw	CN	Xinjiang	41.184	80.279	536
+Aktobe	Aqtobe	KZ	Aktobe	50.280	57.207	501
+Aktobe	Aqtoebe	KZ	Aktobe	50.280	57.207	501
+Aktobe	aq‌tph  qzaqstan	KZ	Aktobe	50.280	57.207	501
+Luxor	aqsr	EG	Luxor	25.699	32.642	422
+Agartala	Aqartala	IN	Tripura	23.836	91.279	400
+Simferopol	Aq Mecit	UA	Crimea	44.957	34.111	336
+Simferopol	Aqmescit	UA	Crimea	44.957	34.111	336
+Aksaray	Aqserayiye	TR	Aksaray	38.373	34.025	328
+Aksaray	aq sray	TR	Aksaray	38.373	34.025	328
+Wiesbaden	Aquae Mattiacae	DE	Hesse	50.086	8.244	289
+Wiesbaden	Aquae Mattiacorum	DE	Hesse	50.086	8.244	289
+Wiesbaden	Aquae Matticae	DE	Hesse	50.086	8.244	289
+Aachen	Aquae Grani	DE	North Rhine-Westphalia	50.777	6.083	265
+Aachen	Aquisgra	DE	North Rhine-Westphalia	50.777	6.083	265
+Aachen	Aquisgran	DE	North Rhine-Westphalia	50.777	6.083	265
+Aachen	Aquisgrana	DE	North Rhine-Westphalia	50.777	6.083	265
+Aachen	Aquisgrano	DE	North Rhine-Westphalia	50.777	6.083	265
+Aachen	Aquisgranum	DE	North Rhine-Westphalia	50.777	6.083	265
+Aachen	Aquisgrao	DE	North Rhine-Westphalia	50.777	6.083	265
+Aktau	Aqtau	KZ	Mangystau	43.661	51.174	147
+Aktau	Aqtaw	KZ	Mangystau	43.661	51.174	147
+Aktau	aqata'u	KZ	Mangystau	43.661	51.174	147
+Aktau	aq‌taw	KZ	Mangystau	43.661	51.174	147
+Aix-en-Provence	Aquae Sextiae	FR	Provence-Alpes-Côte d'Azur	43.528	5.450	147
+Pano Aqil	Aqil	PK	Sindh	27.856	69.111	103
+Bath	Aquae Sulis	GB	England	51.375	-2.362	102
+Aguachica	Aquachia	CO	Cesar Department	8.308	-73.617	98
+Aqaba		JO	Aqaba	29.527	35.008	95
+Akhisar	Aq Hisar	TR	Manisa	38.919	27.840	85
+Wensu	Aqsu	CN	Xinjiang	41.275	80.236	83
+Wensu	Aqsu Kona Shahr	CN	Xinjiang	41.275	80.236	83
+Wensu	Aqsu Konasheher	CN	Xinjiang	41.275	80.236	83
+Wensu	Aqsu Old City	CN	Xinjiang	41.275	80.236	83
+Passaic	Aqueyquinunke	US	New Jersey	40.857	-74.128	71
+Sokhumi	Aqwa	GE	Abkhazia	43.007	40.989	65
+Aquiraz		BR	Ceará	-3.901	-38.391	65
+Baden-Baden	Aquae Aureliae	DE	Baden-Wurttemberg	48.761	8.240	57
+Eqbāliyeh	aqbalyh	IR	Qazvin Province	36.231	49.925	55
+Swedru	aqwna swydrw	GH	Central	5.537	-0.700	54
+Aquidauana		BR	Mato Grosso do Sul	-20.471	-55.787	49
+Āq Qalā		IR	Golestan	37.014	54.455	35
+Aqsay		KZ	West Kazakhstan	51.168	52.998	35
+‘Aqrah		IQ	Nineveh	36.760	43.894	23
+Aquidabã		BR	Sergipe	-10.281	-37.019	22
+Aqadyr		KZ	Karaganda	48.260	72.859	10
+Aqqan		CN	Xinjiang	36.467	81.967	8
+Āq Qāyeh		IR	Golestan	37.275	55.159	8
+‘Aqrabā		PS	West Bank	32.125	35.345	8
+Aquia Harbour		US	Virginia	38.463	-77.389	7
+Aquem		IN	Goa	15.258	73.986	7
+Aquitania		CO	Boyacá	5.519	-72.884	6
+Āqābād		IR	Golestan	37.300	55.242	6
+Aquin		HT	Sud	18.280	-73.394	5
+Aqtoghay		KZ	Abai Region	46.951	79.676	5
+Aqshataū		KZ	Karaganda	47.989	74.058	5
+Āqār		LY	Wadi ash Shati'	27.539	14.163	5
+Aquiles Serdán (San Fernando)		MX	Tabasco	17.806	-92.490	5
+‘Aqrabā		SY	Daraa	33.109	36.007	4
+Aqua Marine		HK	Sham Shui Po District	22.333	114.149	4
+Aquiles Serdán		MX	Tabasco	17.783	-92.283	4
+Aquino		IT	Lazio	41.494	13.705	4
+Aquileia		IT	Friuli Venezia Giulia	45.768	13.368	3
+Āqkand		IR	East Azerbaijan	37.258	48.065	3
+Āqdāsh		IR	Markazi	34.250	49.171	3
+Aquino		PH	Western Visayas	11.822	122.109	3
+Aquebogue		US	New York	40.945	-72.627	2
+Āqā Bābā		IR	Qazvin Province	36.339	49.766	2
+Aquismón		MX	San Luis Potosí	21.622	-99.020	2
+Aqda		IR	Yazd Province	32.441	53.630	2
+Aquila		MX	Michoacán	18.599	-103.504	2
+Aquilonia		IT	Campania	40.987	15.475	2
+Aquiles Serdán		MX	Michoacán	20.004	-102.216	1
+Aquiles Serdán 1ra. Sección		MX	Tabasco	17.825	-92.740	1
+Aquiles Serdán		MX	Veracruz	21.871	-98.151	1
+Āq Bolāgh-e Āqdāgh		IR	Hamadan Province	35.612	48.442	1
+Aquiles Córdova Morán		MX	Michoacán	19.707	-100.536	1
+Aquiles Serdán		MX	Chiapas	14.940	-92.514	1
+Āq Kahrīzak		IR	Razavi Khorasan	37.147	58.587	1
+Aquiles Serdán		MX	Tabasco	18.413	-93.013	1
+Aquiles Serdán		MX	Nayarit	21.382	-104.889	1
+Aquiles Serdán		MX	Chiapas	15.158	-92.475	1
+Aquasco		US	Maryland	38.585	-76.725	1
+Aquiles Serdán		MX	Tamaulipas	22.565	-97.905	1
+Aquixtla		MX	Puebla	19.796	-97.936	1
+Aquiles Serdán (Chuiná)		MX	Campeche	18.964	-90.714	1
+Aquilpa		MX	Guerrero	17.544	-98.709	1
+Aquia		PE	Ancash	-10.075	-77.145	1
+Aquara		IT	Campania	40.444	15.254	1
+Aquincum		HU	Budapest	47.559	19.049	1
+Aquila		MX	Veracruz	18.796	-97.308	1
+Aquiles Serdán		MX	Durango	23.943	-104.582	1
+Aquichopo		MX	Sonora	27.077	-109.560	1
+Aquilastec		MX	Hidalgo	21.018	-98.759	1
+Aquiles Serdán 2da. Sección		MX	Tabasco	17.846	-92.738	1
+Aquiles Serdán		MX	Tamaulipas	23.820	-99.132	1
+Aquiles Serdán		MX	Veracruz	20.840	-97.686	1
+Āq Kand-e Qareh Kheẕer		IR	West Azerbaijan	37.040	46.145	1
+Aquixcuatitla		MX	Hidalgo	21.109	-98.472	1
+Āq Gonbad		IR	East Azerbaijan	37.816	45.423	1
+Āqdāsh		IR	Razavi Khorasan	36.919	59.970	1
+Aquiles Serdán (La Hediondilla)		MX	Nuevo León	24.961	-100.716	1
+Aquiles Serdán		MX	Oaxaca	16.846	-97.987	1
+Aquila di Arroscia		IT	Liguria	44.086	8.005	0
+Aqal		CN	Xinjiang	40.431	79.336	0
+Aqcha		AF	Jowzjan	36.905	66.183	0
+Aqchi		CN	Xinjiang	40.935	78.400	0
+Aqmol		KZ	Aqmola	51.066	70.978	0
+Aqqik		CN	Xinjiang	39.126	76.573	0
+Aqtoghay		KZ	Pavlodar Region	53.009	75.985	0
+Āq Kupruk		AF	Balkh	36.084	66.840	0

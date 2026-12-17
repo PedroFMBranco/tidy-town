@@ -1,0 +1,61 @@
+Kafr ash Shaykh	kfr alshykh	EG	Kafr el-Sheikh	31.112	30.940	195
+Kafr ad Dawwār	kfr aldwar	EG	Beheira	31.134	30.130	129
+Kfar Saba		IL	Central District	32.175	34.907	99
+Kfar Saba	Kfar Sava	IL	Central District	32.175	34.907	99
+Kfar Saba	kfr sba	IL	Central District	32.175	34.907	99
+Kafr az Zayyāt	kfr alzyat	EG	Gharbia	30.825	30.818	83
+Kiffa	kfہ	MR	Assaba	16.621	-11.402	62
+Yavné	Kfar Yavne	IL	Central District	31.878	34.740	58
+Yavné	Kfar Yavneh	IL	Central District	31.878	34.740	58
+Kaffrine	kfryn	SN	Kaffrine	14.106	-15.551	57
+Kfar Yona		IL	Central District	32.315	34.936	30
+Kfar Yasif		IL	Northern District	32.955	35.162	11
+Kfar H̱abad		IL	Central District	31.990	34.850	7
+Kfar H̱abad	KfarHabad	IL	Central District	31.990	34.850	7
+Kfar Kila		LB	Nabatieh	33.277	35.552	6
+Kfar Vradim		IL	Northern District	32.994	35.278	6
+Kfar Tavor		IL	Northern District	32.688	35.420	4
+Kfar NaOranim		IL		31.920	35.037	2
+Kfar Shmaryahu		IL	Tel Aviv	32.185	34.821	2
+Kfar Shmaryahu	KfarShmaryahu	IL	Tel Aviv	32.185	34.821	2
+Kfar Hess		IL	Central District	32.247	34.936	2
+Kfar HaRo’e		IL	Central District	32.392	34.912	1
+Kfar HaRo’e	KfarHaRo'e	IL	Central District	32.392	34.912	1
+Kfar Sirkin		IL	Central District	32.077	34.925	1
+Kfar Menaẖem		IL	Southern District	31.731	34.835	1
+Kfar Menaẖem	KfarMenahem	IL	Southern District	31.731	34.835	1
+Kfar Rosh HaNiqra		IL	Northern District	33.086	35.116	1
+Kfar Rosh HaNiqra	KfarRoshHaNiqra	IL	Northern District	33.086	35.116	1
+Kfar Bilu		IL	Central District	31.877	34.821	1
+Kfar Bilu	KfarBilu	IL	Central District	31.877	34.821	1
+Kfar Warburg		IL	Southern District	31.719	34.724	1
+Kfar Netter		IL	Central District	32.273	34.874	1
+Kfar Netter	KfarNetter	IL	Central District	32.273	34.874	1
+Kfar H̱ittim		IL	Northern District	32.800	35.503	1
+Kfar H̱ittim	KfarHittim	IL	Northern District	32.800	35.503	1
+Kfar Pines		IL	Haifa	32.483	35.003	1
+Kfar Pines	KfarPines	IL	Haifa	32.483	35.003	1
+Kfar Shouba		LB	Nabatieh	33.328	35.693	1
+Kfar Shmu’el		IL	Central District	31.890	34.932	1
+Kfar Shmu’el	KfarShmu'el	IL	Central District	31.890	34.932	1
+Kfar Monash		IL	Central District	32.347	34.916	1
+Kfar Monash	KfarMonash	IL	Central District	32.347	34.916	1
+Kfar H̱oshen		IL	Northern District	33.012	35.438	1
+Kfar H̱oshen	KfarHoshen	IL	Northern District	33.012	35.438	1
+Kfar Masaryk		IL	Northern District	32.890	35.099	1
+Kfar Masaryk	KfarMasaryk	IL	Northern District	32.890	35.099	1
+Kfar Bialik		IL	Haifa	32.821	35.088	1
+Kfar Bialik	KfarBialik	IL	Haifa	32.821	35.088	1
+Kfar Ahim		IL	Southern District	31.745	34.757	1
+Kfar Blum		IL	Northern District	33.172	35.610	1
+Kfar Szold		IL	Northern District	33.195	35.658	1
+Kfar Bin Nun		IL	Central District	31.862	34.948	1
+Kfar Bin Nun	KfarBinNun	IL	Central District	31.862	34.948	1
+Kfar ‘Azza		IL	Southern District	31.484	34.533	1
+Kfar Gil‘adi		IL	Northern District	33.242	35.575	1
+Kfar Mordekhay		IL	Central District	31.830	34.757	1
+Kfar Mordekhay	KfarMordekhay	IL	Central District	31.830	34.757	1
+Kfar Kisch		IL	Northern District	32.667	35.449	1
+Kfar Kisch	KfarKisch	IL	Northern District	32.667	35.449	1
+Kfar Ruppin		IL	Northern District	32.458	35.556	1
+Kfar Ruppin	KfarRuppin	IL	Northern District	32.458	35.556	1

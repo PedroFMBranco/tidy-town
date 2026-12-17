@@ -1,0 +1,122 @@
+Moscow	莫斯科	RU	Moscow	55.752	37.618	10381
+Warsaw	華沙	PL	Mazovia	52.230	21.012	1702
+Putian	莆田	CN	Fujian	25.439	119.010	1539
+Putian	莆田市	CN	Fujian	25.439	119.010	1539
+Ciudad Juárez	華雷斯城	MX	Chihuahua	31.720	-106.461	1512
+Heze	菏泽	CN	Shandong	35.239	115.474	1347
+Heze	菏泽市	CN	Shandong	35.239	115.474	1347
+Heze	菏澤	CN	Shandong	35.239	115.474	1347
+Maoming	茂名	CN	Guangdong	21.666	110.914	1308
+Maoming	茂名市	CN	Guangdong	21.666	110.914	1308
+Bogor	茂物	ID	West Java	-6.594	106.789	1078
+Jingzhou	荆州市	CN	Hubei	30.350	112.190	1052
+Jingzhou	荊州	CN	Hubei	30.350	112.190	1052
+Jingzhou	荊州市	CN	Hubei	30.350	112.190	1052
+Laiwu	莱芜市	CN	Shandong	36.193	117.657	990
+Laiwu	莱蕪市	CN	Shandong	36.193	117.657	990
+Valencia	華倫西亞	ES	Valencia	39.474	-0.380	824
+Vinh	荣市	VN	Nghệ An Province	18.673	105.692	790
+Morelia	莫雷利亚	MX	Michoacán	19.701	-101.184	743
+Shah Alam	莎阿南	MY	Selangor	3.085	101.533	741
+Hwaseong-si	華城市	KR	Gyeonggi-do	37.207	126.817	641
+Jingmen	荆门市	CN	Hubei	31.034	112.205	633
+Jingmen	荊門	CN	Hubei	31.034	112.205	633
+Jingmen	荊門市	CN	Hubei	31.034	112.205	633
+Juiz de Fora	茹伊斯迪福拉	BR	Minas Gerais	-21.764	-43.350	541
+Leipzig	莱比锡	DE	Saxony	51.340	12.371	505
+Morogoro	莫罗戈罗	TZ	Morogoro	-6.821	37.661	471
+Leicester	莱斯特	GB	England	52.639	-1.132	369
+Tsuen Wan	荃灣	HK	Tsuen Wan	22.371	114.113	319
+Ibaraki	茨城市	JP	Osaka	34.816	135.568	288
+Ibaraki	茨木	JP	Osaka	34.816	135.568	288
+Ibaraki	茨木市	JP	Osaka	34.816	135.568	288
+Port Moresby	莫尔兹比港	PG	National Capital	-9.477	147.151	284
+Mossoró	莫索罗	BR	Rio Grande do Norte	-5.188	-37.344	265
+Hobart	荷巴特	AU	Tasmania	-42.879	147.329	255
+Sōka	草加	JP	Saitama	35.836	139.800	250
+Vanderbijlpark	范德拜爾帕克	ZA	Gauteng	-26.712	27.838	247
+Chigasaki	茅ケ崎	JP	Kanagawa	35.336	139.404	243
+Chigasaki	茅ヶ崎	JP	Kanagawa	35.336	139.404	243
+Chigasaki	茅ヶ崎市	JP	Kanagawa	35.336	139.404	243
+Chigasaki	茅崎市	JP	Kanagawa	35.336	139.404	243
+Moshi	莫希	TZ	Kilimanjaro	-3.350	37.333	222
+Mokotów	莫科托夫區	PL	Mazovia	52.193	21.035	218
+Arakawa	荒川	JP	Tokyo	35.738	139.780	217
+Arakawa	荒川区	JP	Tokyo	35.738	139.780	217
+Modesto	莫德斯托	US	California	37.639	-120.997	211
+Móstoles	莫斯托莱斯	ES	Madrid	40.322	-3.865	207
+Moreno Valley	莫雷諾谷	US	California	33.938	-117.231	204
+Moreno Valley	莫雷诺谷	US	California	33.938	-117.231	204
+Fianarantsoa	菲亞納蘭楚阿	MG	Upper Matsiatra	-21.453	47.086	203
+Morena	莫雷納	IN	Madhya Pradesh	26.499	77.995	200
+Morena	莫雷纳	IN	Madhya Pradesh	26.499	77.995	200
+Mocuba	莫庫巴	MZ	Zambezia Province	-16.837	36.986	196
+Laizhou	莱州	CN	Shandong	37.181	119.942	188
+Laizhou	莱州市	CN	Shandong	37.181	119.942	188
+Changyuan	荣昌县	CN	Chongqing	29.405	105.588	187
+Mopti	莫普提	ML	Mopti	14.484	-4.183	186
+Mobile	莫比尔	US	Alabama	30.694	-88.043	183
+Licheng	荔城	CN	Guangdong	23.295	113.825	173
+Licheng	荔城街道	CN	Guangdong	23.295	113.825	173
+Moratuwa	莫拉圖瓦	LK	Western Province	6.773	79.882	168
+Hollywood	荷里活	US	California	34.098	-118.327	168
+Mogi Guaçu	莫吉瓜苏	BR	São Paulo	-22.368	-46.946	160
+Lizhi	荔枝	CN	Chongqing	29.703	107.395	157
+Lizhi	荔枝街道	CN	Chongqing	29.703	107.395	157
+Moreno	莫雷諾	AR	Buenos Aires	-34.634	-58.791	148
+León	莱昂	NI	León Department	12.435	-86.879	145
+Kusatsu	草津	JP	Shiga	35.017	135.967	144
+Fürth	菲尔特	DE	Bavaria	49.476	10.989	132
+Leiden	莱顿	NL	South Holland	52.158	4.493	120
+Mostar	莫斯塔爾	BA	Federation of B&H	43.343	17.808	105
+Mazyr	莫济里	BY	Homyel’ Voblasc’	52.042	29.216	105
+Lakeland	莱克兰	US	Florida	28.039	-81.950	104
+Leme	莱米	BR	São Paulo	-22.186	-47.390	102
+Mokopane	莫科帕內	ZA	Limpopo	-24.194	29.010	101
+Morón	莫龙	AR	Buenos Aires	-34.651	-58.622	99
+Zwickau	茨维考	DE	Saxony	50.727	12.488	99
+Caotun	草屯	TW	Taiwan	23.977	120.688	97
+Leskovac	莱斯科瓦茨	RS	Central Serbia	42.998	21.946	95
+Mogi Mirim	莫吉米林	BR	São Paulo	-22.432	-46.958	94
+Monastir	莫纳斯提尔	TN	Monastir Governorate	35.778	10.826	93
+Yatou	荣成	CN	Shandong	37.157	122.438	92
+Yatou	荣成市	CN	Shandong	37.157	122.438	92
+Mobara	茂原	JP	Chiba	35.426	140.296	88
+Mobara	茂原市	JP	Chiba	35.426	140.296	88
+Mogoditshane	莫戈迪沙內	BW	Kweneng	-24.627	25.866	88
+Mogoditshane	莫戈迪沙内	BW	Kweneng	-24.627	25.866	88
+Villingen-Schwenningen	菲林根-施文宁根	DE	Baden-Wurttemberg	48.062	8.494	82
+Lakewood	莱克伍德	US	California	33.854	-118.134	82
+Lelystad	莱利斯塔德	NL	Flevoland	52.508	5.475	80
+Mossel Bay	莫塞爾貝	ZA	Western Cape	-34.183	22.146	79
+Lae	莱城	PG	Morobe Province	-6.723	146.996	76
+Viersen	菲爾森	DE	North Rhine-Westphalia	51.254	6.394	76
+Lake Charles	莱克查尔斯	US	Louisiana	30.213	-93.204	76
+Maozhou	茅洲	CN	Guangdong	22.764	113.813	75
+Molepolole	莫萊波洛萊	BW	Kweneng	-24.407	25.495	75
+Moroni	莫洛尼	KM	Grande Comore	-11.702	43.255	75
+Moroni	莫羅尼	KM	Grande Comore	-11.702	43.255	75
+Wattenscheid	華登舒特	DE	North Rhine-Westphalia	51.481	7.143	74
+Moanda	莫安达	GA	Haut-Ogooué	-1.567	13.199	71
+Moanda	莫安達	GA	Haut-Ogooué	-1.567	13.199	71
+Moquegua	莫克瓜	PE	Moquegua Department	-17.197	-70.936	70
+Hoorn	荷恩	NL	North Holland	52.642	5.060	69
+Washington	華盛頓	GB	England	54.900	-1.517	67
+Morón	莫隆	CU	Ciego de Ávila Province	22.109	-78.627	66
+Molina de Segura	莫利纳德塞古拉	ES	Murcia	38.055	-1.208	64
+Leszno	莱什诺	PL	Greater Poland	51.840	16.575	64
+Motril	莫特里尔	ES	Andalusia	36.751	-3.518	61
+Liancheng	莲峰	CN	Fujian	25.718	116.749	61
+Lakewood	莱克伍德	US	Washington	47.172	-122.518	60
+Juruti	茹魯蒂	BR	Pará	-2.152	-56.092	59
+Villach	菲拉赫	AT	Carinthia	46.610	13.856	59
+Chino	茅野	JP	Nagano	35.994	138.154	56
+Chino	茅野市	JP	Nagano	35.994	138.154	56
+Mocoa	莫科阿	CO	Putumayo Department	1.153	-76.652	56
+Meaux	莫城	FR	Île-de-France	48.960	2.879	54
+Arao	荒尾	JP	Kumamoto	32.979	130.446	54
+Levittown	莱维敦	US	New York	40.726	-73.514	52
+Levittown	莱维顿	US	New York	40.726	-73.514	52
+Morecambe	莫克姆	GB	England	54.068	-2.861	52
+Mochudi	莫丘迪	BW	Kgatleng	-24.417	26.150	50
+Moyobamba	莫約班巴	PE	San Martín Department	-6.034	-76.974	50

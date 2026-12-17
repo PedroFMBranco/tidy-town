@@ -1,0 +1,9 @@
+Ho Chi Minh City	TP Ho Chi Minh	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	TPHCM	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Tbilisi	Tpilisi	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	Tpʻgis	GE	Tbilisi	41.691	44.834	1331
+Tepic	tpyk	MX	Nayarit	21.507	-104.893	333
+Tepic	tpyq	MX	Nayarit	21.507	-104.893	333
+Teplice	tplytsh	CZ	Ústí nad Labem Region	50.640	13.825	51
+Teplice	tplyzh	CZ	Ústí nad Labem Region	50.640	13.825	51
+Tpig		RU	Dagestan	41.781	47.589	3

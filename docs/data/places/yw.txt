@@ -1,0 +1,121 @@
+Johannesburg	ywhnsbwrg	ZA	Gauteng	-26.202	28.044	9418
+Yokohama	ywkwhama	JP	Kanagawa	35.433	139.650	3777
+Yokohama	ywqwhmh	JP	Kanagawa	35.433	139.650	3777
+Osaka	ywsaka	JP	Osaka	34.694	135.501	2754
+Yunfu	ywnfw	CN	Guangdong	22.928	112.038	2613
+Houston	ywstwn	US	Texas	29.763	-95.363	2314
+Oslo	ywslw	NO	Oslo	59.913	10.746	1083
+Yulin	ywlayn	CN	Guangxi	22.631	110.147	1057
+Yulin	ywln	CN	Guangxi	22.631	110.147	1057
+Yulin	ywln  gwangshy	CN	Guangxi	22.631	110.147	1057
+Yuncheng	ywnchyng	CN	Shanxi	35.023	110.993	680
+Gothenburg	ywtbry	SE	Västra Götaland	57.707	11.967	608
+Yola	ywla	NG	Adamawa	9.208	12.481	460
+Yola	ywla  nayjyrya	NG	Adamawa	9.208	12.481	460
+Yola	ywla  nyjryh	NG	Adamawa	9.208	12.481	460
+Uyo	yww	NG	Akwa Ibom State	5.051	7.934	437
+Yokosuka	ywkwska  knagwa	JP	Kanagawa	35.284	139.667	409
+Yokosuka	ywkwswka	JP	Kanagawa	35.284	139.667	409
+Yokosuka	ywkwswka  kanagawa	JP	Kanagawa	35.284	139.667	409
+Yokosuka	ywqwswqh	JP	Kanagawa	35.284	139.667	409
+Utrecht	ywtrkht	NL	Utrecht	52.091	5.122	376
+Utrecht	ywtrykht	NL	Utrecht	52.091	5.122	376
+Yogyakarta	ywgyakarta	ID	Yogyakarta	-7.801	110.365	376
+Yogyakarta	ywjyakrta	ID	Yogyakarta	-7.801	110.365	376
+Yokkaichi	ywkaychy	JP	Mie	34.967	136.617	305
+Yokkaichi	ywkaytshy	JP	Mie	34.967	136.617	305
+Yokkaichi	ywkay‌aychy	JP	Mie	34.967	136.617	305
+Yokkaichi	ywkychy	JP	Mie	34.967	136.617	305
+Kariega	ywtynhagh	ZA	Eastern Cape	-33.756	25.401	291
+Yamoussoukro	ywmwswkrw	CI	Lacs District	6.821	-5.277	276
+Yeosu	ywsw	KR	Jeollanam-do	34.761	127.662	269
+Yonkers	ywnkrz	US	New York	40.930	-73.898	201
+Yonkers	ywnkrz  nyw yark	US	New York	40.930	-73.898	201
+Yonkers	ywnkyrs	US	New York	40.930	-73.898	201
+Yonkers	ywnqrs	US	New York	40.930	-73.898	201
+Yuzhno-Sakhalinsk	ywjnw skhalynsk	RU	Sakhalin Oblast	46.954	142.736	199
+Yuzhno-Sakhalinsk	ywjnw-sakhalynsk	RU	Sakhalin Oblast	46.954	142.736	199
+Yuzhno-Sakhalinsk	ywzhnw-sakhalynsk	RU	Sakhalin Oblast	46.954	142.736	199
+Yuzhno-Sakhalinsk	ywzhnw-skhalnsk	RU	Sakhalin Oblast	46.954	142.736	199
+Yuzhno-Sakhalinsk	ywzhnwskhalynsk	RU	Sakhalin Oblast	46.954	142.736	199
+Yuzhno-Sakhalinsk	ywznw-shlynsq	RU	Sakhalin Oblast	46.954	142.736	199
+Uji	ywjy	JP	Kyoto	34.890	135.803	193
+Eugene	ywgyn	US	Oregon	44.052	-123.087	177
+Eugene	ywjyn	US	Oregon	44.052	-123.087	177
+Eugene	ywjyn  awrgn	US	Oregon	44.052	-123.087	177
+Ube	ywby	JP	Yamaguchi	33.943	131.251	174
+Urayasu	ywrayasw  chyba	JP	Chiba	35.659	139.901	171
+Urayasu	ywraysw	JP	Chiba	35.659	139.901	171
+Yopal	ywbal	CO	Casanare Department	5.336	-72.394	168
+Yopal	ywpal	CO	Casanare Department	5.336	-72.394	168
+Ueda	ywyda	JP	Nagano	36.403	138.282	157
+York	ywrk	GB	England	53.958	-1.083	156
+York	ywrq	GB	England	53.958	-1.083	156
+Jyväskylä	ywaskwla	FI	Central Finland	62.241	25.721	149
+Jyväskylä	ywfaskwla	FI	Central Finland	62.241	25.721	149
+Yonago	ywnaghw	JP	Tottori	35.433	133.333	149
+Yonago	ywnaghw  twtwry	JP	Tottori	35.433	133.333	149
+Yonago	ywnagw  twtwry	JP	Tottori	35.433	133.333	149
+Umeå	ywmya	SE	Västerbotten	63.828	20.260	130
+Yevlakh	ywlakh	AZ	Yevlax City	40.618	47.150	127
+Uruma	ywrwma  awkynawa	JP	Okinawa	26.376	127.859	125
+Ubon Ratchathani	ywbwn ratchatany	TH	Ubon Ratchathani	15.238	104.849	123
+Jönköping	ywnshwbyngh	SE	Jönköping	57.781	14.156	113
+Jönköping	ywnshwpng	SE	Jönköping	57.781	14.156	113
+Jönköping	ywnshwpyn	SE	Jönköping	57.781	14.156	113
+Jönköping	ywnshwpyng	SE	Jönköping	57.781	14.156	113
+Universal City	ywnyfrsal syty	US	California	34.139	-118.353	105
+Universal City	ywnywrsal syty  kalyfrnya	US	California	34.139	-118.353	105
+Yuma	ywma	US	Arizona	32.725	-114.624	96
+Yuma	ywma  aryzwna	US	Arizona	32.725	-114.624	96
+Yuma	ywma  ayryzwna	US	Arizona	32.725	-114.624	96
+Yuma	ywmh	US	Arizona	32.725	-114.624	96
+Yonezawa	ywnyzawa	JP	Yamagata	37.910	140.117	94
+Yonezawa	ywnyzawa  yamagata	JP	Yamagata	37.910	140.117	94
+Yulinshi	ywln  shangzy	CN	Shaanxi	38.292	109.738	91
+Yozgat	ywzgat	TR	Yozgat	39.820	34.804	88
+Yozgat	ywzghad	TR	Yozgat	39.820	34.804	88
+Yozgat	ywzghat	TR	Yozgat	39.820	34.804	88
+Yozgat	ywzgt	TR	Yozgat	39.820	34.804	88
+Yozgat	ywzګat	TR	Yozgat	39.820	34.804	88
+Joensuu	ywynsw	FI	North Karelia	62.601	29.763	78
+Yurihonjō	ywryhwnjw	JP	Akita	39.389	140.058	76
+Yurihonjō	ywryhwnjw  akyta	JP	Akita	39.389	140.058	76
+Gävle	ywlh	SE	Gävleborg	60.675	17.142	75
+Ubud	ywbwd	ID	Bali	-8.510	115.265	75
+Union City	ywnyn syty  kalyfrnya	US	California	37.596	-122.019	74
+Union City	ywnywn syty	US	California	37.596	-122.019	74
+Yüksekova	ywksk awwa	TR	Hakkâri	37.574	44.287	72
+Yüksekova	ywkskwfa	TR	Hakkâri	37.574	44.287	72
+Yüksekova	ywksykwwa	TR	Hakkâri	37.574	44.287	72
+Yukuhashi	ywkhashy  fwkwka	JP	Fukuoka	33.729	130.983	71
+Yukuhashi	ywkwhashy	JP	Fukuoka	33.729	130.983	71
+Yukuhashi	ywkwhashy  fwkwywka	JP	Fukuoka	33.729	130.983	71
+Uwajima	ywajyma	JP	Ehime	33.224	132.560	71
+Union City	ywnywn syty	US	New Jersey	40.780	-74.024	69
+Yorba Linda	ywrba lynda	US	California	33.889	-117.813	68
+Yorba Linda	ywrba lynda  kalyfrnya	US	California	33.889	-117.813	68
+Yorba Linda	ywrba lynda  kalyfwrnya	US	California	33.889	-117.813	68
+Yorba Linda	ywrbh lyndh	US	California	33.889	-117.813	68
+Yuba City	ywba syty	US	California	39.140	-121.617	67
+Yuba City	ywba syty  kalyfrnya	US	California	39.140	-121.617	67
+Youngstown	ywnghztawn	US	Ohio	41.100	-80.650	65
+Youngstown	ywngstawn  awhayw	US	Ohio	41.100	-80.650	65
+Utica	ywtyka  nywywrk	US	New York	43.101	-75.233	61
+Utica	ywtyqh	US	New York	43.101	-75.233	61
+Euless	ywls	US	Texas	32.837	-97.082	54
+Euless	ywls  tgzas	US	Texas	32.837	-97.082	54
+Yucaipa	ywkaypa  kalyfrnya	US	California	34.034	-117.043	53
+Yucaipa	ywkaypa  kalyfwrnya	US	California	34.034	-117.043	53
+Yucaipa	ywkyba	US	California	34.034	-117.043	53
+Yucaipa	ywkypa  kyly fwrnya	US	California	34.034	-117.043	53
+Yucaipa	ywqyyph	US	California	34.034	-117.043	53
+Ubauro	ywbawrw	PK	Sindh	28.164	69.731	51
+Yūki	ywky	JP	Ibaraki	36.300	139.883	51
+Yūki	ywky  aybaraky	JP	Ibaraki	36.300	139.883	51
+Ywar Ma West		MM	Yangon	16.897	96.092	31
+Ywar Ma East		MM	Yangon	16.899	96.103	16
+Ywar Ma Middle		MM	Yangon	16.895	96.097	11
+Ywar Thit Ka Lay		MM	Yangon	16.597	96.409	3
+Ywar Thit Gyi		MM	Yangon	16.622	96.421	2
+Ywar Tan Shey		MM	Yangon	16.643	96.081	2

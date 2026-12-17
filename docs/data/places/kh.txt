@@ -1,0 +1,1702 @@
+Ho Chi Minh City	Khashymin	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Kho Shi Min	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Khoshimin	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Hangzhou	Khanchzhou	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Khandzhou	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Khangdzou	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Khangzhou	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Khanzhou	CN	Zhejiang	30.294	120.161	11936
+Harbin	Kharbin	CN	Heilongjiang	45.750	126.650	10010
+Harbin	kharbini	CN	Heilongjiang	45.750	126.650	10010
+Cairo	khiro	EG	Cairo	30.063	31.250	9607
+Hefei	Khefej	CN	Anhui	31.864	117.281	9466
+Hefei	Khehfehj	CN	Anhui	31.864	117.281	9466
+Hefei	Khufej	CN	Anhui	31.864	117.281	9466
+Hefei	khfy	CN	Anhui	31.864	117.281	9466
+Hanoi	Khanoj	VN	Hanoi	21.024	105.841	8054
+Hanoi	khanwy	VN	Hanoi	21.024	105.841	8054
+Hong Kong	Khongkong	HK		22.278	114.175	7396
+Hong Kong	Khonkong	HK		22.278	114.175	7396
+Hyderabad	Khajdarabad	IN	Telangana	17.384	78.456	6993
+Hyderabad	Khajderabad	IN	Telangana	17.384	78.456	6993
+Kunming	Khun-beng-chhi	CN	Yunnan	25.039	102.718	5951
+Kunming	khunh ming	CN	Yunnan	25.039	102.718	5951
+Cape Town	khep thawn	ZA	Western Cape	-33.926	18.423	4773
+Huai'an	Khuajan	CN	Jiangsu	33.589	119.019	4556
+Kabul	khabul	AF	Kabul	34.528	69.172	4435
+Hohhot	Khokh khot	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Khokhot	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Khukh-Khoto	CN	Inner Mongolia	40.811	111.652	3446
+Huainan	Khuajnan'	CN	Anhui	32.626	116.997	3034
+Haikou	Khajkou	CN	Hainan	20.034	110.347	3002
+Kyiv	kheiyf	UA	Kyiv City	50.455	30.524	2952
+Huizhou	Khojchzhou	CN	Guangdong	23.111	114.415	2900
+Huizhou	Khuehjchzhou	CN	Guangdong	23.111	114.415	2900
+Huizhou	Khuejchzhou	CN	Guangdong	23.111	114.415	2900
+Huizhou	Khuejdzou	CN	Guangdong	23.111	114.415	2900
+Haiphong	Khajfon	VN	Hai Phong	20.865	106.683	2625
+Houston	Kh'juston	US	Texas	29.763	-95.363	2314
+Houston	Khjustan	US	Texas	29.763	-95.363	2314
+Houston	Khjustn	US	Texas	29.763	-95.363	2314
+Houston	Khjuston	US	Texas	29.763	-95.363	2314
+Havana	Khavana	CU	Havana	23.133	-82.383	2164
+Aleppo	Khaleb	SY	Aleppo	36.201	37.161	2098
+Aleppo	Khaleb khot	SY	Aleppo	36.201	37.161	2098
+Aleppo	Khalepion	SY	Aleppo	36.201	37.161	2098
+Khartoum		SD	Khartoum	15.552	32.532	1975
+Khartoum	Khartoem	SD	Khartoum	15.552	32.532	1975
+Khartoum	Khartoun	SD	Khartoum	15.552	32.532	1975
+Khartoum	Khartum	SD	Khartoum	15.552	32.532	1975
+Khartoum	Khartun	SD	Khartoum	15.552	32.532	1975
+Khartoum	khartwm	SD	Khartoum	15.552	32.532	1975
+Khartoum	khrtwm	SD	Khartoum	15.552	32.532	1975
+Hamburg	Khamburg	DE	Hamburg	53.551	9.993	1974
+Hyderabad	Khajdarabad	PK	Sindh	25.397	68.377	1921
+Hyderabad	Khajderabad	PK	Sindh	25.397	68.377	1921
+Quetta	khewt ta	PK	Balochistan	30.184	67.001	1566
+Harare	Kharare	ZW	Harare	-17.828	31.053	1543
+Harare	Kharareh	ZW	Harare	-17.828	31.053	1543
+Kawasaki	kha wa saki	JP	Kanagawa	35.521	139.717	1538
+Kobe	kho bea	JP	Hyōgo	34.691	135.183	1525
+Khulna		BD	Khulna Division	22.810	89.564	1501
+Khulna	khulana	BD	Khulna Division	22.810	89.564	1501
+Khulna	khwlna	BD	Khulna Division	22.810	89.564	1501
+Khulna	khwlnh	BD	Khulna Division	22.810	89.564	1501
+Kyoto	kheiyw toa	JP	Kyoto	35.021	135.754	1464
+Kayseri	Khuajseri	TR	Kayseri	38.732	35.485	1452
+Kaifeng	Khai Phong	CN	Henan	34.799	114.307	1452
+Kaifeng	Khai-hong-chhi	CN	Henan	34.799	114.307	1452
+Kaifeng	khi feing	CN	Henan	34.799	114.307	1452
+Karaj	kha rac	IR	Alborz Province	35.833	50.992	1448
+Kathmandu	Khatmandu	NP	Bagmati Province	27.702	85.321	1442
+Kharkiv		UA	Kharkiv	49.982	36.255	1421
+Kharkiv	Khar'kov	UA	Kharkiv	49.982	36.255	1421
+Kharkiv	Kharkov	UA	Kharkiv	49.982	36.255	1421
+Kharkiv	kharkwf	UA	Kharkiv	49.982	36.255	1421
+Qujing	Khiok-cheng-chhi	CN	Yunnan	25.483	103.783	1408
+Qujing	Khuc Tinh	CN	Yunnan	25.483	103.783	1408
+Gwangju	kh wang cu	KR	Gwangju	35.155	126.916	1401
+Huế	Khjue	VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Huế	Khjueh	VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Huế	Khue	VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Handan	Khan'dan'	CN	Hebei	36.610	114.488	1358
+Handan	Khandan	CN	Hebei	36.610	114.488	1358
+Heze	Khece	CN	Shandong	35.239	115.474	1347
+Heze	Khehczeh	CN	Shandong	35.239	115.474	1347
+Qinzhou	Kham Chau	CN	Guangxi	21.982	108.651	1296
+Qinzhou	Khim-chiu-chhi	CN	Guangxi	21.982	108.651	1296
+Qinzhou	Khim-chu-su	CN	Guangxi	21.982	108.651	1296
+Kazan	Khuazan	RU	Tatarstan Republic	55.789	49.122	1244
+Kazan	Khusan	RU	Tatarstan Republic	55.789	49.122	1244
+Kazan	kha san	RU	Tatarstan Republic	55.789	49.122	1244
+Shubrā al Khaymah	Khaymah	EG	Qalyubia	30.125	31.251	1240
+Hiroshima	Khiroshima	JP	Hiroshima	34.400	132.450	1201
+Hiroshima	Khirosima	JP	Hiroshima	34.400	132.450	1201
+Copenhagen	khopenheken	DK	Capital Region	55.676	12.566	1154
+Kigali	khikali	RW	Kigali	-1.950	30.059	1133
+Huaibei	Khuajbehj	CN	Anhui	33.974	116.792	1113
+Huaibei	Khuajbej	CN	Anhui	33.974	116.792	1113
+Hengyang	Khehnujan	CN	Hunan	26.889	112.619	1076
+Hengyang	Khengjang	CN	Hunan	26.889	112.619	1076
+Hengyang	Khunjan	CN	Hunan	26.889	112.619	1076
+Kirkuk	khir khuk	IQ	Kirkuk	35.468	44.392	1031
+Howrah	Khaora	IN	West Bengal	22.577	88.319	1028
+Köln	kholoy	DE	North Rhine-Westphalia	50.933	6.950	1025
+Huzhou	Khuchzhou	CN	Zhejiang	30.870	120.093	1016
+Khartoum North		SD	Khartoum	15.649	32.535	1012
+Khartoum North	Khartoum Nord	SD	Khartoum	15.649	32.535	1012
+Khartoum North	Khartum Nord	SD	Khartoum	15.649	32.535	1012
+Hanzhong	Khan'chzhun	CN	Shaanxi	33.075	107.022	1007
+Hezhou	Khehchzhou	CN	Guangxi	24.404	111.567	1005
+Luzhou	Khehfehj	CN	Sichuan	28.890	105.426	999
+Huludao	Khuludao	CN	Liaoning	40.752	120.836	944
+Hubballi	Khubli-Dkharvad	IN	Karnataka	15.348	75.134	944
+Kitakyushu	khi ta kiw chu	JP	Fukuoka	33.852	130.850	941
+Columbus	kholambas	US	Ohio	39.961	-82.999	913
+Odesa	Khadjibey	UA	Odesa	46.486	30.744	907
+Odesa	Khadzhibej	UA	Odesa	46.486	30.744	907
+Gurugram	khuru khram	IN	Haryana	28.460	77.026	887
+San Francisco	Khiu-kim-san	US	California	37.775	-122.419	828
+Hamamatsu	Khamamacu	JP	Shizuoka	34.700	137.733	792
+Hondlon	Khundlun	CN	Inner Mongolia	40.648	109.794	788
+Homs	Kh'oms	SY	Homs	34.724	36.726	775
+Homs	KhIums	SY	Homs	34.724	36.726	775
+Homs	Khims	SY	Homs	34.724	36.726	775
+Homs	Khoms	SY	Homs	34.724	36.726	775
+Dera Ismail Khan	Khan	PK	Khyber Pakhtunkhwa	31.831	70.902	763
+Hegang	Khegan	CN	Heilongjiang	47.347	130.290	743
+Hegang	Khegang	CN	Heilongjiang	47.347	130.290	743
+Hegang	Khehgan	CN	Heilongjiang	47.347	130.290	743
+Hegang	Khugan	CN	Heilongjiang	47.347	130.290	743
+Zhangjiakou	Khaalgan	CN	Hebei	40.783	114.871	693
+Huangshi	Khuangshi	CN	Hubei	30.247	115.048	688
+Huangshi	Khuanshi	CN	Hubei	30.247	115.048	688
+Huangshi	Khuanshu	CN	Hubei	30.247	115.048	688
+Hlaingthaya	Khlaingtaja	MM	Yangon	16.850	96.067	688
+Hongkou	Khunkou	CN	Shanghai	31.250	121.489	688
+Gorakhpur	kho rakh pu ra	IN	Uttar Pradesh	26.766	83.369	674
+Guntur	khun tur	IN	Andhra Pradesh	16.300	80.457	670
+Helsinki	Khel'sinki	FI	Uusimaa	60.170	24.935	659
+Helsinki	Khel'sinki osh	FI	Uusimaa	60.170	24.935	659
+Helsinki	Khelsinki	FI	Uusimaa	60.170	24.935	659
+Helsinki	Khelzinki	FI	Uusimaa	60.170	24.935	659
+Dongcun	Khajjan	CN	Shandong	36.777	121.160	658
+Huangpu	Khvanpu	CN	Shanghai	31.238	121.478	656
+Colombo	kholambo	LK	Western Province	6.935	79.849	648
+Hoji ya Henda	Khoj Ja Khenda	AO	Luanda	-8.805	13.290	642
+Hwaseong-si	Khvason	KR	Gyeonggi-do	37.207	126.817	641
+Hebi	Khebi	CN	Henan	35.732	114.286	635
+Hebi	Khehbi	CN	Henan	35.732	114.286	635
+Comilla	khu mi l la	BD	Chittagong	23.462	91.185	635
+Khabarovsk		RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	Khabarausk	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	Khabarovka	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	Khabarovs'k	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	Khabarovskaj	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	Khbarovsk	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	khabarobhaska	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	khabarovasaka	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	khabarovska	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	khabarwfsk	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	khabarwwsk	RU	Khabarovsk	48.462	135.097	618
+Kawaguchi	kha wangu chi	JP	Saitama	35.805	139.711	607
+Ha'il	Khail'	SA	Ha'il Region	27.522	41.691	606
+Kryvyy Rih	kh ri wi rikh	UA	Dnipropetrovsk	47.906	33.394	604
+Huambo	Khuambo	AO	Huambo	-12.776	15.739	595
+Hachiōji	Khachiodzhi	JP	Tokyo	35.656	139.324	579
+Hachiōji	Khachiodzi	JP	Tokyo	35.656	139.324	579
+Hachiōji	Khatiodzi	JP	Tokyo	35.656	139.324	579
+Herāt	Kherat	AF	Herat	34.348	62.200	574
+Hamilton	Khamilton	CA	Ontario	43.250	-79.850	569
+Hamilton	Khamiltun	CA	Ontario	43.250	-79.850	569
+Kota Bharu	Khota Baharu	MY	Kelantan	6.124	102.243	569
+Kota Bharu	Khota Bahru	MY	Kelantan	6.124	102.243	569
+Hamhŭng	Khamkhyn	KP	South Hamgyong	39.918	127.536	559
+Huaihua	Khuajkhua	CN	Hunan	27.563	110.004	553
+Kozhikode	kho chi khod	IN	Kerala	11.248	75.780	550
+Korla	Khorol khot	CN	Xinjiang	41.761	86.152	549
+Québec	kh wibek	CA	Quebec	46.812	-71.215	532
+Himeji	Khimedzhi	JP	Hyōgo	34.817	134.700	530
+Himeji	Khimedzi	JP	Hyōgo	34.817	134.700	530
+Himeji	Khimehdzi	JP	Hyōgo	34.817	134.700	530
+Himeji	Khimeđi	JP	Hyōgo	34.817	134.700	530
+Hamadān	Khamadan	IR	Hamadan Province	34.799	48.515	528
+Hengshui	Khehnshuj	CN	Hebei	37.739	115.683	522
+Hengshui	Khengshuej	CN	Hebei	37.739	115.683	522
+Hengshui	Khenshuy	CN	Hebei	37.739	115.683	522
+Rahim Yar Khan	Khan	PK	Punjab	28.420	70.303	517
+Hannover	Khannover	DE	Lower Saxony	52.371	9.733	515
+Hannover	Khanover	DE	Lower Saxony	52.371	9.733	515
+Kikwit	khikh with	CD	Kwilu	-5.041	18.816	509
+Kirov	Khlynov	RU	Kirov Oblast	58.598	49.658	507
+Hāthazāri	Khatazari	BD	Chittagong	22.505	91.813	498
+Dera Ghazi Khan	Khan	PK	Punjab	30.046	70.640	494
+Hecun	Khekun	CN	Hebei	36.533	114.111	494
+Higashiosaka	Khigashiosaka	JP	Osaka	34.667	135.583	494
+Al Khuşūş	Khuşūş	EG	Qalyubia	30.153	31.315	489
+Kurashiki	khu ra chiki	JP	Okayama	34.583	133.767	484
+Hargeysa	Khargejsa	SO	Woqooyi Galbeed	9.560	44.065	478
+Hargeysa	Khargejse	SO	Woqooyi Galbeed	9.560	44.065	478
+Hongjiang	Khunczjan	CN	Hunan	27.110	109.996	476
+Hongjiang	Khuntszyan	CN	Hunan	27.110	109.996	476
+The Hague	Khag	NL	South Holland	52.077	4.299	474
+The Hague	Khaga	NL	South Holland	52.077	4.299	474
+Halifax	Khalifaks	CA	Nova Scotia	44.643	-63.577	472
+Kenitra	Khenifra	MA	Rabat-Salé-Kénitra	34.261	-6.580	471
+Heyuan	Khehjuan'	CN	Guangdong	23.733	114.683	464
+Huangshan	Khuanshan'	CN	Anhui	29.711	118.312	461
+Ḩamāh	Khama	SY	Hama	35.132	36.758	461
+Al Hillah	Khila	IQ	Babil	32.464	44.420	456
+Al Hillah	Khilla	IQ	Babil	32.464	44.420	456
+Kashiwa	kha chi wa	JP	Chiba	35.862	139.977	433
+Al Kharj	Kharj	SA	Riyadh Region	24.155	47.335	425
+Xalapa de Enríquez	Khalapa-de-Ehnrikes	MX	Veracruz	19.531	-96.916	425
+Xalapa de Enríquez	khalaba dy anrykyz	MX	Veracruz	19.531	-96.916	425
+Xalapa de Enríquez	khalapa d anrykz	MX	Veracruz	19.531	-96.916	425
+Xalapa de Enríquez	khalapa dy anrykyz	MX	Veracruz	19.531	-96.916	425
+Xalapa de Enríquez	khalapa ڈے anrykyz	MX	Veracruz	19.531	-96.916	425
+Al Ḩasakah	Khasaka	SY	Al-Hasakah	36.502	40.748	422
+Al Ḩasakah	Khaseke	SY	Al-Hasakah	36.502	40.748	422
+Christchurch	khi rstcheirch	NZ	Canterbury	-43.533	172.633	419
+Gujangbagh	Khotan	CN	Xinjiang	37.109	79.934	409
+Gujangbagh	khotana	CN	Xinjiang	37.109	79.934	409
+Gujangbagh	khtn	CN	Xinjiang	37.109	79.934	409
+Hirakata	Khirakata	JP	Osaka	34.814	135.649	406
+Hancheng	Khan'chehn	CN	Shaanxi	35.460	110.429	397
+Hancheng	Khanchen	CN	Shaanxi	35.460	110.429	397
+Khamis Mushait		SA	'Asir Region	18.300	42.733	388
+Khamis Mushait	Khamis Mushayt	SA	'Asir Region	18.300	42.733	388
+Khamis Mushait	Khamis-Mushajt	SA	'Asir Region	18.300	42.733	388
+Khamis Mushait	khamis musaitt	SA	'Asir Region	18.300	42.733	388
+Khamis Mushait	khamisa musa'ita	SA	'Asir Region	18.300	42.733	388
+Khamis Mushait	khamisa-musaitha	SA	'Asir Region	18.300	42.733	388
+Khamis Mushait	khmys mshyt	SA	'Asir Region	18.300	42.733	388
+Xico	Khiko	MX	México	19.279	-98.943	384
+Hechuan	Khehchuan'	CN	Chongqing	29.992	106.265	377
+Cardiff	khardif f	GB	Wales	51.480	-3.180	372
+Canberra	Kham-phi-la	AU	Australian Capital Territory	-35.283	149.128	368
+Huanggang	Khuangan	CN	Hubei	30.451	114.870	367
+Huanggang	Khuangang	CN	Hubei	30.451	114.870	367
+Huocheng	Khuochehn	CN	Xinjiang	44.053	80.872	360
+Kyzylorda	Khizilorda	KZ	Kyzylorda	44.853	65.509	355
+Kyzylorda	khuy si lxx r da	KZ	Kyzylorda	44.853	65.509	355
+Kawagoe	kha wa ngoa xea	JP	Saitama	35.909	139.485	355
+Ras Al Khaimah	Khaimah	AE	Ras Al Khaimah	25.790	55.943	352
+Honolulu	Khonolulu	US	Hawaii	21.307	-157.858	351
+Hulunbuir	Khoeloenbuir	CN	Inner Mongolia	49.211	119.756	349
+Hulunbuir	Khulunbujr	CN	Inner Mongolia	49.211	119.756	349
+Hulunbuir	Khölönbuir	CN	Inner Mongolia	49.211	119.756	349
+Hulunbuir	Khөlөnbujr	CN	Inner Mongolia	49.211	119.756	349
+Hŭngnam	Khynnam	KP	South Hamgyong	39.842	127.632	346
+Koshigaya	khoa chi nga ya	JP	Saitama	35.890	139.789	345
+Coventry	khx wen thri	GB	England	52.407	-1.512	345
+Ḩadā’iq al Qubbah	Khadaik Al Kubbakh	EG	Cairo	30.088	31.284	340
+Khorramshahr		IR	Khuzestan	30.441	48.184	331
+Khorramshahr	Khoramshahr	IR	Khuzestan	30.441	48.184	331
+Khorramshahr	Khorram Shahr Abadan	IR	Khuzestan	30.441	48.184	331
+Khorramshahr	Khorramchahre	IR	Khuzestan	30.441	48.184	331
+Khorramshahr	Khorramxahr	IR	Khuzestan	30.441	48.184	331
+Khorramshahr	Khorremshekhr	IR	Khuzestan	30.441	48.184	331
+Khorramshahr	Khunin Shahr	IR	Khuzestan	30.441	48.184	331
+Khorramshahr	Khurramshahr	IR	Khuzestan	30.441	48.184	331
+Khorramshahr	khrmshhr	IR	Khuzestan	30.441	48.184	331
+Khorramshahr	khurramasahara	IR	Khuzestan	30.441	48.184	331
+Hechi	Khechi	CN	Guangxi	24.693	108.084	330
+Khorramabad		IR	Lorestan Province	33.488	48.356	330
+Khorramabad	Khur Ramabad	IR	Lorestan Province	33.488	48.356	330
+Khorramabad	Khurramobod	IR	Lorestan Province	33.488	48.356	330
+Khorramabad	khrm abad	IR	Lorestan Province	33.488	48.356	330
+Kōriyama	kho ri ya ma	JP	Fukushima	37.400	140.383	328
+Hafizabad	Khafizabad	PK	Punjab	32.071	73.688	319
+Constanţa	khxn s tan sa	RO	Constanța County	44.181	28.634	318
+Corpus Christi	khxrpaskh ri sti	US	Texas	27.801	-97.396	316
+Hamburg-Nord	Khamburg-Nord	DE	Hamburg	53.589	9.984	316
+Kasugai	khasu ngi	JP	Aichi	35.248	136.972	309
+Hisar	Khisar	IN	Haryana	29.154	75.723	307
+Hai Bà Trưng	Khai Ba Trung	VN	Hanoi	21.013	105.848	304
+Kurume	khuru mea	JP	Fukuoka	33.317	130.517	304
+Hamburg-Mitte	Khamburg-Mite	DE	Hamburg	53.550	10.017	301
+Kaunas	khea nas	LT	Kaunas	54.902	23.909	289
+Katowice	Kha-thok-vi-chu	PL	Silesia	50.260	19.022	287
+Katowice	kha to wit se	PL	Silesia	50.260	19.022	287
+Katowice	kha to wits	PL	Silesia	50.260	19.022	287
+Cluj-Napoca	khluch-na po ka	RO	Cluj County	46.767	23.600	287
+Henderson	Khendehrsan	US	Nevada	36.040	-114.982	286
+Henderson	Khenderson	US	Nevada	36.040	-114.982	286
+Henderson	Khendersun	US	Nevada	36.040	-114.982	286
+Haifa	Khajfa	IL	Haifa	32.813	34.999	285
+Haifa	Khajfae	IL	Haifa	32.813	34.999	285
+Haifa	khaipa	IL	Haifa	32.813	34.999	285
+Qarshi	Kharsh khot	UZ	Qashqadaryo	38.861	65.789	278
+Khomeynī Shahr		IR	Isfahan	32.686	51.536	277
+Khomeynī Shahr	Khomejnishekhr	IR	Isfahan	32.686	51.536	277
+Khomeynī Shahr	Khomeynishahr	IR	Isfahan	32.686	51.536	277
+Khomeynī Shahr	khmyny shhr	IR	Isfahan	32.686	51.536	277
+Hakodate	Khakodate	JP	Hokkaido	41.776	140.737	276
+Hakodate	Khakodateh	JP	Hokkaido	41.776	140.737	276
+Linxia Chengguanzhen	Khechzhou	CN	Gansu	35.600	103.206	274
+Khmelnytskyi		UA	Khmelnytskyi	49.418	26.979	274
+Khmelnytskyi	Khmel'nic'kij	UA	Khmelnytskyi	49.418	26.979	274
+Khmelnytskyi	Khmel'nickij	UA	Khmelnytskyi	49.418	26.979	274
+Khmelnytskyi	Khmel'nyts'kyy	UA	Khmelnytskyi	49.418	26.979	274
+Gijón	Khikhon	ES	Asturias	43.536	-5.662	272
+Gijón	khi khxn	ES	Asturias	43.536	-5.662	272
+Gijón	khikhoni	ES	Asturias	43.536	-5.662	272
+Gijón	khykhn	ES	Asturias	43.536	-5.662	272
+Gijón	khykhwn	ES	Asturias	43.536	-5.662	272
+Hafar Al-Batin	Khafar Al-Batin	SA	Eastern Province	28.433	45.971	272
+Hạ Long	Khalong	VN	Quảng Ninh	20.950	107.073	270
+Mirpur Khas	Khas	PK	Sindh	25.528	69.013	268
+Hà Tĩnh	Kha Tin	VN	Hà Tĩnh Province	18.343	105.906	266
+Hà Tĩnh	Khatin'	VN	Hà Tĩnh Province	18.343	105.906	266
+Gent	khenta	BE	Flanders	51.050	3.717	265
+Gent	khnt	BE	Flanders	51.050	3.717	265
+Huayin	Khuain'	CN	Shaanxi	34.565	110.066	263
+Huayin	Khuayanchuan	CN	Shaanxi	34.565	110.066	263
+Karamay	kha ra mey	CN	Xinjiang	45.585	84.887	261
+Nianbo	Khajdun	CN	Qinghai	36.480	102.416	260
+Hiratsuka	Khiracuka	JP	Kanagawa	35.328	139.337	258
+San Salvador de Jujuy	Khukhuj	AR	Jujuy	-24.193	-65.293	258
+Kitchener	khitche nex r	CA	Ontario	43.425	-80.511	257
+Hobart	Khobart	AU	Tasmania	-42.879	147.329	255
+Hobart	Khoubart	AU	Tasmania	-42.879	147.329	255
+Hanam	Khanam	KR	Gyeonggi-do	37.540	127.206	254
+Kiel	khil	DE	Schleswig-Holstein	54.321	10.135	253
+Ḩayy Khildā	Khajj Khilda	JO	Amman	31.992	35.840	251
+Ḩayy Khildā	Khilda	JO	Amman	31.992	35.840	251
+Ḩayy Khildā	khlda	JO	Amman	31.992	35.840	251
+Częstochowa	Khim-su-thok-khok-nga	PL	Silesia	50.796	19.124	248
+Chemnitz	Khemnic	DE	Saxony	50.836	12.929	247
+Chemnitz	khe mniths	DE	Saxony	50.836	12.929	247
+Hami	Kha-mi	CN	Xinjiang	42.834	93.506	246
+Hami	Khami	CN	Xinjiang	42.834	93.506	246
+Hami	Khamil	CN	Xinjiang	42.834	93.506	246
+Juliaca	Khul'jaka	PE	Puno	-15.500	-70.133	246
+Juliaca	Khulijaka	PE	Puno	-15.500	-70.133	246
+Juliaca	khwlyaka	PE	Puno	-15.500	-70.133	246
+Groningen	khrwnyngn	NL	Groningen	53.219	6.567	245
+Hāpur	Khapur	IN	Uttar Pradesh	28.730	77.781	243
+Hải Dương	Khajzyong	VN	Hai Phong	20.941	106.333	241
+Khimki		RU	Moscow Oblast	55.900	37.428	240
+Khimki	khymky	RU	Moscow Oblast	55.900	37.428	240
+Hachinohe	Khachinokhe	JP	Aomori	40.500	141.500	239
+Hachinohe	Khacinokhe	JP	Aomori	40.500	141.500	239
+Krefeld	kher fel d	DE	North Rhine-Westphalia	51.336	6.554	238
+Halle (Saale)	Khale	DE	Saxony-Anhalt	51.482	11.979	238
+Hialeah	Khajalia	US	Florida	25.858	-80.278	237
+Hialeah	Khajalija	US	Florida	25.858	-80.278	237
+José C. Paz	Khose K. Pas	AR	Buenos Aires	-34.515	-58.768	230
+José C. Paz	khwsh sy paz	AR	Buenos Aires	-34.515	-58.768	230
+José C. Paz	khwsyh sy baz	AR	Buenos Aires	-34.515	-58.768	230
+Ḩalwān	Kheluan	EG	Cairo	29.841	31.301	230
+Kasukabe	kha suk a bea	JP	Saitama	35.983	139.750	230
+Hosūr	Khosur	IN	Tamil Nadu	12.736	77.833	230
+Hougang New Town	Khougang Novyj gorod	SG		1.357	103.891	228
+Huanggang	Khuangan	CN	Guangdong	23.677	117.000	226
+Cork	khxrk	IE	Munster	51.898	-8.471	224
+Heihe	Khehjkheh	CN	Heilongjiang	50.244	127.490	224
+Haeju	Khehdzhu	KP	South Hwanghae	38.041	125.715	222
+Sóc Trăng	Khanh Hong	VN	Can Tho City	9.600	105.972	221
+Sóc Trăng	Khanh Hung	VN	Can Tho City	9.600	105.972	221
+Kharagpur		IN	West Bengal	22.340	87.325	220
+Kharagpur	Khargpur	IN	West Bengal	22.340	87.325	220
+Kharagpur	kharagapura	IN	West Bengal	22.340	87.325	220
+Kharagpur	khargapura	IN	West Bengal	22.340	87.325	220
+Kharagpur	khragpwr	IN	West Bengal	22.340	87.325	220
+Jacobabad	Khangarh	PK	Sindh	28.282	68.438	219
+Khuzdar		PK	Balochistan	27.812	66.611	218
+Khuzdar	Khozdar	PK	Balochistan	27.812	66.611	218
+Khuzdar	khddar	PK	Balochistan	27.812	66.611	218
+Jiutepec	Kh'jutepek	MX	Morelos	18.881	-99.178	215
+Huntsville	Khantsvil	US	Alabama	34.730	-86.586	215
+Huntsville	Khantsvill	US	Alabama	34.730	-86.586	215
+Huntsville	Khuntsvil	US	Alabama	34.730	-86.586	215
+Kure	khurea	JP	Hiroshima	34.232	132.567	215
+Khouribga		MA	Beni Mellal-Khenifra	32.881	-6.906	214
+Khouribga	Khouribja	MA	Beni Mellal-Khenifra	32.881	-6.906	214
+Khouribga	Khuribga	MA	Beni Mellal-Khenifra	32.881	-6.906	214
+Khouribga	khrybkt	MA	Beni Mellal-Khenifra	32.881	-6.906	214
+Jerez de la Frontera	Kherehs-deh-la-Frantehra	ES	Andalusia	36.686	-6.136	213
+Jerez de la Frontera	Kheres de la Frontera	ES	Andalusia	36.686	-6.136	213
+Jerez de la Frontera	Kherez de la Frontera	ES	Andalusia	36.686	-6.136	213
+Hailar	Khailar	CN	Inner Mongolia	49.200	119.700	211
+Hailar	Khajlar	CN	Inner Mongolia	49.200	119.700	211
+Hangu	Khanga	CN	Tianjin	39.249	117.789	208
+Hurghada	Khurgada	EG	Red Sea	27.257	33.813	207
+Hurghada	Khurgade	EG	Red Sea	27.257	33.813	207
+Hosapete	Khospet	IN	Karnataka	15.270	76.387	206
+Al Khums	Khoms	LY	Al Marqab	32.649	14.262	202
+Al Khums	Khums	LY	Al Marqab	32.649	14.262	202
+Al Khums	khms  lybya	LY	Al Marqab	32.649	14.262	202
+Huntington Beach	Khantington Bich	US	California	33.660	-117.999	202
+Huntington Beach	Khntingtn Bijch	US	California	33.660	-117.999	202
+Khandwa		IN	Madhya Pradesh	21.824	76.351	201
+Khandwa	khandava	IN	Madhya Pradesh	21.824	76.351	201
+Khandwa	khando'oya	IN	Madhya Pradesh	21.824	76.351	201
+Khandwa	khandoraa	IN	Madhya Pradesh	21.824	76.351	201
+Khandwa	khandva	IN	Madhya Pradesh	21.824	76.351	201
+Hagen	Khagen	DE	North Rhine-Westphalia	51.361	7.472	199
+Khūy		IR	West Azerbaijan	38.550	44.952	199
+Khūy	Khoi	IR	West Azerbaijan	38.550	44.952	199
+Khūy	Khoj	IR	West Azerbaijan	38.550	44.952	199
+Khūy	Khowy	IR	West Azerbaijan	38.550	44.952	199
+Khūy	Khoy	IR	West Azerbaijan	38.550	44.952	199
+Khūy	Khvoy	IR	West Azerbaijan	38.550	44.952	199
+Khūy	khwy	IR	West Azerbaijan	38.550	44.952	199
+Khūy	khۆy	IR	West Azerbaijan	38.550	44.952	199
+Kassel	khas seil	DE	Hesse	51.317	9.500	197
+Higashihiroshima	Khigashikhiroshima	JP	Hiroshima	34.409	132.737	197
+Hanfeng	Khanfehn	CN	Chongqing	31.169	108.403	197
+Khammam		IN	Telangana	17.248	80.144	196
+Khammam	Khammamett	IN	Telangana	17.248	80.144	196
+Khammam	Khammamette	IN	Telangana	17.248	80.144	196
+Khammam	kham'mam	IN	Telangana	17.248	80.144	196
+Khammam	kham'mama	IN	Telangana	17.248	80.144	196
+Khammam	khamam	IN	Telangana	17.248	80.144	196
+Khirdalan		AZ	Abşeron	40.448	49.755	196
+Khirdalan	Khurdalan	AZ	Abşeron	40.448	49.755	196
+Khirdalan	Khyrdalan	AZ	Abşeron	40.448	49.755	196
+Khirdalan	khiradalana	AZ	Abşeron	40.448	49.755	196
+Phra Pradaeng	Khoan Khan	TH	Samut Prakan	13.659	100.534	196
+Hetauda	Khetauda	NP	Bagmati Province	27.428	85.032	196
+Hub	Khub	PK	Balochistan	25.026	66.885	196
+Kumagaya	khu ma nga ya	JP	Saitama	36.135	139.390	195
+Garhi Khairo	Khairo	PK	Sindh	28.057	67.979	193
+Bang Khae	Khae	TH	Bangkok	13.693	100.408	193
+Bang Khae	Khet Bang Khae	TH	Bangkok	13.693	100.408	193
+Bang Khae	Khwaeng Bang Khae	TH	Bangkok	13.693	100.408	193
+Hepu	Khehpu	CN	Guangxi	21.659	109.200	193
+Hyesan	Khjosan	KP	Yanggang-do	41.402	128.178	193
+Kielce	Khai-ngi-chhai	PL	Świętokrzyskie	50.870	20.628	192
+Hamilton	Khamiltn	NZ	Waikato Region	-37.783	175.283	192
+Hamilton	Khamilton	NZ	Waikato Region	-37.783	175.283	192
+Humen	Khumehn'	CN	Guangdong	22.819	113.673	192
+H̱olon	Kholon	IL	Tel Aviv	32.012	34.778	192
+Hat Yai	Khat Jai	TH	Songkhla	7.008	100.477	192
+Hat Yai	Khatujaj	TH	Songkhla	7.008	100.477	192
+Haicheng	Khajchehn	CN	Liaoning	40.852	122.748	192
+Khairpur Mir’s		PK	Sindh	27.529	68.759	191
+Khairpur Mir’s	Khaipur	PK	Sindh	27.529	68.759	191
+Khairpur Mir’s	Khairpur Mirs	PK	Sindh	27.529	68.759	191
+Khairpur Mir’s	Khajrpura	PK	Sindh	27.529	68.759	191
+Khujand		TJ	Sughd	40.283	69.622	191
+Khujand	Khodjent	TJ	Sughd	40.283	69.622	191
+Khujand	Khodyent	TJ	Sughd	40.283	69.622	191
+Khujand	Khodzhent	TJ	Sughd	40.283	69.622	191
+Khujand	Khojend	TJ	Sughd	40.283	69.622	191
+Khujand	Khudzhand	TJ	Sughd	40.283	69.622	191
+Khujand	Khuzhant	TJ	Sughd	40.283	69.622	191
+Khujand	khjnd	TJ	Sughd	40.283	69.622	191
+Khujand	khujada	TJ	Sughd	40.283	69.622	191
+Khujand	khujanda	TJ	Sughd	40.283	69.622	191
+Hino	Khino	JP	Tokyo	35.673	139.400	190
+Kofu	kho fu	JP	Yamanashi	35.667	138.567	190
+Hosa’ina	Khosayna	ET	Central Ethiopia Regional State	7.550	37.854	188
+Getafe	Khetafe	ES	Madrid	40.306	-3.733	188
+Getafe	Khetafeh	ES	Madrid	40.306	-3.733	188
+Getafe	khe tafe	ES	Madrid	40.306	-3.733	188
+Getafe	khytafy	ES	Madrid	40.306	-3.733	188
+Huixing	Khujsin	CN	Chongqing	29.684	106.615	187
+Khuraybat as Sūq		JO	Amman	31.879	35.921	186
+Khuraybat as Sūq	Kherbet Al-Souk	JO	Amman	31.879	35.921	186
+Khuraybat as Sūq	Khirbat al-Suq	JO	Amman	31.879	35.921	186
+Khuraybat as Sūq	Khirbat el-Suq	JO	Amman	31.879	35.921	186
+Khuraybat as Sūq	Khirbat es Suq	JO	Amman	31.879	35.921	186
+Khuraybat as Sūq	Khurajbat As Suk	JO	Amman	31.879	35.921	186
+Khuraybat as Sūq	Khureibat es Suq	JO	Amman	31.879	35.921	186
+Khuraybat as Sūq	khrybt alswq	JO	Amman	31.879	35.921	186
+Haridwar	Khardvar	IN	Uttarakhand	29.948	78.160	186
+Haridwar	Kharidvar	IN	Uttarakhand	29.948	78.160	186
+Le Havre	Khavur	FR	Normandy	49.493	0.108	186
+Hamm	Kham	DE	North Rhine-Westphalia	51.680	7.821	179
+Hamm	Khamm	DE	North Rhine-Westphalia	51.680	7.821	179
+Chlef	Khlef	DZ	Chlef	36.165	1.335	179
+Hugli	Khugli	IN	West Bengal	22.909	88.397	177
+Hashtsāl	Khashcal	IN	Delhi	28.634	77.058	177
+Khānaqīn		IQ	Diyala	34.348	45.391	175
+Khānaqīn	Khanakin	IQ	Diyala	34.348	45.391	175
+Khānaqīn	Khanaqeen	IQ	Diyala	34.348	45.391	175
+Khānaqīn	Khaneqeyn	IQ	Diyala	34.348	45.391	175
+Khānaqīn	Khaneqin	IQ	Diyala	34.348	45.391	175
+Khānaqīn	Khanikin	IQ	Diyala	34.348	45.391	175
+Khānaqīn	Khaniqin	IQ	Diyala	34.348	45.391	175
+Khānaqīn	khanqyn	IQ	Diyala	34.348	45.391	175
+Khānaqīn	khanەqyn	IQ	Diyala	34.348	45.391	175
+Hitachi	Khitachi	JP	Ibaraki	36.600	140.650	175
+Hitachi	Khitati	JP	Ibaraki	36.600	140.650	175
+Khān Yūnis		PS	Gaza Strip	31.340	34.306	173
+Khān Yūnis	Khan Younes	PS	Gaza Strip	31.340	34.306	173
+Khān Yūnis	Khan Younis	PS	Gaza Strip	31.340	34.306	173
+Khān Yūnis	Khan Yumus	PS	Gaza Strip	31.340	34.306	173
+Khān Yūnis	Khan Yunus	PS	Gaza Strip	31.340	34.306	173
+Khān Yūnis	Khan-Junis	PS	Gaza Strip	31.340	34.306	173
+Khān Yūnis	khan ywns	PS	Gaza Strip	31.340	34.306	173
+Kamakura	kha ma kura	JP	Kanagawa	35.311	139.547	173
+Quillacollo	khiw la khol lo	BO	Cochabamba	-17.392	-66.278	172
+Klaipėda	khil pheda	LT	Klaipėda County	55.707	21.139	172
+Herne	Kherne	DE	North Rhine-Westphalia	51.539	7.226	172
+Herne	Kherneh	DE	North Rhine-Westphalia	51.539	7.226	172
+Long Khánh	Khánh	VN	Dong Nai	10.927	107.248	171
+Haldia	Khaldija	IN	West Bengal	22.060	88.110	171
+Khlong Sam Wa		TH	Bangkok	13.871	100.737	169
+Khlong Sam Wa	Khlong Sam Va	TH	Bangkok	13.871	100.737	169
+Harburg	Kharburg	DE	Hamburg	53.461	9.984	169
+Hirosaki	Khirosaki	JP	Aomori	40.593	140.472	169
+Hoshiārpur	Khoshiarpur	IN	Punjab	31.537	75.913	169
+Piranshahr	Khaneh	IR	West Azerbaijan	36.701	45.141	168
+Hasilpur	Khasilpur	PK	Punjab	29.692	72.546	168
+Horta-Guinardó	Khorta-Ginardo	ES	Catalonia	41.418	2.168	168
+Kushiro	khu chi roa	JP	Hokkaido	42.975	144.375	168
+Hollywood	Kholivud	US	California	34.098	-118.327	168
+Reẖovot	Khirbet Deiran	IL	Central District	31.894	34.809	167
+Khobar		SA	Eastern Province	26.279	50.208	166
+Khobar	khbr	SA	Eastern Province	26.279	50.208	166
+Bang Khun Thian	Khun Thian	TH	Bangkok	13.663	100.434	165
+Hengshan	Khehnshan	CN	Heilongjiang	45.208	130.898	165
+Corona	kho ro na	US	California	33.875	-117.566	164
+Ḩawallī	Khavalli	KW	Hawalli	29.333	48.029	164
+Hadano	Khadano	JP	Kanagawa	35.371	139.224	164
+Lat Krabang	Khet Lat Krabang	TH	Bangkok	13.722	100.785	163
+Haarlem	Khaarlem	NL	North Holland	52.381	4.637	163
+Haarlem	Kharlem	NL	North Holland	52.381	4.637	163
+Hortaleza	Khortaleza	ES	Madrid	40.474	-3.641	162
+'s-Hertogenbosch	Khertogenbos	NL	North Brabant	51.699	5.304	161
+Ban Khlong Prawet	Khlong Prawet	TH	Bangkok	13.719	100.681	161
+Hebron	Khalil'	PS	West Bank	31.529	35.094	160
+Hebron	Khalil-el-Rahman	PS	West Bank	31.529	35.094	160
+Hebron	Khebron	PS	West Bank	31.529	35.094	160
+Hebron	Kheuron	PS	West Bank	31.529	35.094	160
+Hebron	Khevron	PS	West Bank	31.529	35.094	160
+Koudougou	khu du ku	BF	Centre-Ouest	12.252	-2.367	160
+Jalapa	Khalapa	GT	Jalapa	14.635	-89.991	160
+Khoroshëvo-Mnevniki		RU	Moscow	55.784	37.471	159
+Khoroshëvo-Mnevniki	Khoroshjovo	RU	Moscow	55.784	37.471	159
+Khoroshëvo-Mnevniki	Khoroshjovo-Mnjovniki	RU	Moscow	55.784	37.471	159
+George Town	Khiau-chhu-su	MY	Penang	5.411	100.335	158
+Hayward	Khejurd	US	California	37.669	-122.081	158
+Hayward	Khejvard	US	California	37.669	-122.081	158
+Harar	Kharar	ET	Harari	9.314	42.118	157
+Harar	Kharehr	ET	Harari	9.314	42.118	157
+Harar	Kharer	ET	Harari	9.314	42.118	157
+Hitachi-Naka	Khitachinaka	JP	Ibaraki	36.397	140.535	157
+Hitachi-Naka	Khitatinaka	JP	Ibaraki	36.397	140.535	157
+Hanumāngarh	Khanumangarkh	IN	Rajasthan	29.582	74.329	156
+Hassan	Khasan	IN	Karnataka	13.007	76.096	155
+Xai-Xai	Khaj-Khaj	MZ	Gaza Province	-25.052	33.644	154
+Xai-Xai	Khoj-Khoj	MZ	Gaza Province	-25.052	33.644	154
+Xai-Xai	khay khay	MZ	Gaza Province	-25.052	33.644	154
+Hazāribāgh	Khazaribag	IN	Jharkhand	23.992	85.362	154
+Higashimurayama	Khigasimurajama	JP	Tokyo	35.755	139.469	152
+Hindupur	Khindupur	IN	Andhra Pradesh	13.828	77.491	152
+Akhmīm	Khemmis	EG	Sohag	26.562	31.746	151
+Nong Khaem	Khaem	TH	Bangkok	13.706	100.349	150
+Hollywood	Kholivud	US	Florida	26.011	-80.149	150
+Hollywood	Khollivud	US	Florida	26.011	-80.149	150
+Harunabad	Kharunabad	PK	Punjab	29.612	73.138	150
+Harrow	Kharrou	GB	England	51.578	-0.332	149
+Huddersfield	Khaddersfild	GB	England	53.649	-1.784	149
+Huddersfield	Khadehrsfild	GB	England	53.649	-1.784	149
+Huddersfield	Khadersfild	GB	England	53.649	-1.784	149
+Huddersfield	Khudursfijld	GB	England	53.649	-1.784	149
+Komaki	khoa maki	JP	Aichi	35.283	136.917	149
+Honggang	Khungan	CN	Heilongjiang	46.397	124.884	148
+Hājīpur	Khadzhipur	IN	Bihar	25.685	85.210	148
+Hòa Thành	Khoa Tankh	VN	Tay Ninh	11.287	106.129	148
+Kragujevac	khra kuye wat s	RS	Central Serbia	44.017	20.917	147
+Khasnahzān		IQ	Erbil	36.201	44.142	147
+Khasnahzān	Khasnakhzan	IQ	Erbil	36.201	44.142	147
+Jutiapa	Khutiapa	GT	Jutiapa	14.285	-89.888	146
+Cambridge	khem bridc	GB	England	52.200	0.117	146
+Huyện Lâm Hà	Khuen Lam Kha	VN	Lam Dong	11.816	108.214	145
+Hailin	Khajlin	CN	Heilongjiang	44.571	129.385	144
+Khemisset		MA	Rabat-Salé-Kénitra	33.824	-6.066	144
+Heidelberg	Khajdel'berg	DE	Baden-Wurttemberg	49.408	8.691	143
+Heidelberg	Khajdelberg	DE	Baden-Wurttemberg	49.408	8.691	143
+Cai Lậy	Khiem Ich	VN	Dong Thap	10.400	106.117	143
+Khanpur		PK	Punjab	28.647	70.657	142
+Haldwani	Khaldvani	IN	Uttarakhand	29.223	79.529	139
+Siem Reap	Khett Siem Reab	KH	Siem Reap	13.362	103.861	139
+Hābra	Khabra	IN	West Bengal	22.842	88.656	139
+Huadian	Khuadjan'	CN	Jilin	42.972	126.741	139
+Hejiang	Kheczjan	CN	Sichuan	28.812	105.834	137
+Irákleion	Khandax	GR	Crete	35.328	25.143	137
+Hampton	Khamptun	US	Virginia	37.030	-76.345	137
+Hampton	Khehmpton	US	Virginia	37.030	-76.345	137
+Hampton	Khempton	US	Virginia	37.030	-76.345	137
+Kisarazu	khi sa rasu	JP	Chiba	35.383	139.933	136
+Kushtia	Khustia	BD	Khulna Division	23.903	89.119	136
+Hoàn Kiếm	Khoan Kiem	VN	Hanoi	21.029	105.851	136
+Kutaisi	Khuthaisi	GE	Imereti	42.268	42.695	135
+Hinthada	Khintada	MM	Ayeyarwady	17.649	95.457	135
+Hinthada	Khintkhada	MM	Ayeyarwady	17.649	95.457	135
+Madīnat Ḩamad	Khamad	BH	Northern	26.115	50.507	134
+High Wycombe	Khaj Uikumb	GB	England	51.629	-0.749	133
+High Wycombe	Khaj Vikam	GB	England	51.629	-0.749	133
+High Wycombe	Khaj Vikom	GB	England	51.629	-0.749	133
+High Wycombe	Khaj-Uikam	GB	England	51.629	-0.749	133
+High Wycombe	Khaj-Uikom	GB	England	51.629	-0.749	133
+Hoofddorp	Khofddorp	NL	North Holland	52.303	4.689	133
+Kombolcha	khm bxl sa	ET	Amhara	11.082	39.743	132
+Kadoma	kha doa ma	JP	Osaka	34.738	135.574	132
+Kāshmar	Khashmar	IR	Razavi Khorasan	35.238	58.466	132
+Hải Châu	Khai Chau	VN	Da Nang City	15.917	108.133	131
+Hepo	Khehpo	CN	Guangdong	23.431	115.830	131
+Rayon KhTZ	KhTZ	UA	Kharkiv	49.943	36.370	131
+Rayon KhTZ	KhTZ District	UA	Kharkiv	49.943	36.370	131
+Rayon KhTZ	KhTZ Settlement	UA	Kharkiv	49.943	36.370	131
+Ho	Kho	GH	Volta	6.601	0.471	131
+Colchester	khol ches texr	GB	England	51.889	0.904	130
+Kokubunji	khoa ku bun ci	JP	Tokyo	35.702	139.476	129
+Khardah		IN	West Bengal	22.719	88.378	128
+Khardah	Khardaha	IN	West Bengal	22.719	88.378	128
+Khardah	Khardakh	IN	West Bengal	22.719	88.378	128
+Khenifra		MA	Beni Mellal-Khenifra	32.935	-5.662	128
+Khenifra	khnyfrh	MA	Beni Mellal-Khenifra	32.935	-5.662	128
+Khenifra	khnyfrt	MA	Beni Mellal-Khenifra	32.935	-5.662	128
+Hālīsahar	Khalisakhar	IN	West Bengal	22.932	88.419	128
+Khanna		IN	Punjab	30.705	76.222	128
+Khanna	khana	IN	Punjab	30.705	76.222	128
+Koidu	khxy du thaw se fadu	SL	Eastern Province	8.644	-10.971	128
+Hāthras	Khatkhras	IN	Uttar Pradesh	27.596	78.052	127
+Khasavyurt		RU	Dagestan	43.249	46.586	127
+Khasavyurt	Khasav-jurt	RU	Dagestan	43.249	46.586	127
+Khasavyurt	Khasavjurt	RU	Dagestan	43.249	46.586	127
+Nakhon Ratchasima	Khorat	TH	Nakhon Ratchasima	14.971	102.102	126
+Hua Hin	Khua Khin	TH	Prachuap Khiri Khan	12.571	99.959	126
+Hua Hin	Khuakhin	TH	Prachuap Khiri Khan	12.571	99.959	126
+Huicheng	Khujchehn	CN	Guangdong	23.038	116.290	126
+Savannakhet	Khwaeng Savannakhet	LA	Savannakhet Province	16.570	104.762	126
+Haimen	Khaimen	CN	Guangdong	23.193	116.612	125
+Huixquilucan	Khuikskilukan	MX	México	19.360	-99.350	125
+Hagonoy	Khagonoj	PH	Central Luzon	14.834	120.733	124
+Hoima	Khoima	UG	Western Region	1.433	31.352	123
+Hardoī	Khardoj	IN	Uttar Pradesh	27.395	80.132	123
+Huangzhou	Khuanchzhou	CN	Hubei	30.450	114.800	123
+Haveli Lakha	Khaveli Lakha	PK	Punjab	30.451	73.694	122
+Hartford	Kharford	US	Connecticut	41.764	-72.685	121
+Hartford	Khartfard	US	Connecticut	41.764	-72.685	121
+Hartford	Khartford	US	Connecticut	41.764	-72.685	121
+Heilbronn	Khajl'bronn	DE	Baden-Wurttemberg	49.140	9.221	121
+Heilbronn	Khajlbron	DE	Baden-Wurttemberg	49.140	9.221	121
+Ţūz Khūrmātū	Khurmati	IQ	Salah ad Din	34.888	44.633	121
+Ţūz Khūrmātū	Khūrmātū	IQ	Salah ad Din	34.888	44.633	121
+Hòa Cường	Khoa Kuong	VN	Da Nang City	16.043	108.182	119
+Battambang	Khett Batdambang	KH	Battambang	13.103	103.198	119
+Kitami	khi ta mi	JP	Hokkaido	43.803	143.891	119
+Hưng Yên	Khungjen	VN	Hưng Yên Province	20.646	106.051	119
+Khlong Luang		TH	Pathum Thani	14.065	100.646	119
+Khlong Luang	khlxnghlwng	TH	Pathum Thani	14.065	100.646	119
+Narmadapuram	Khoshangabad	IN	Madhya Pradesh	22.747	77.727	118
+Handa	Khanda	JP	Aichi	34.883	136.933	118
+Bangkok Noi	Khet Bangkok Noi	TH	Bangkok	13.763	100.478	118
+Himamaylan	Khimamejlen	PH	Western Visayas	10.099	122.871	117
+Higashikurume	Khigashikurume	JP	Tokyo	35.752	139.512	117
+Kyzyl	Khem Belder	RU	Republic of Tyva	51.711	94.438	117
+Hōfu	Khofu	JP	Yamaguchi	34.050	131.567	117
+Thung Khru	Khru	TH	Bangkok	13.628	100.510	116
+Harlem	Kharlem	US	New York	40.808	-73.945	116
+Khargone		IN	Madhya Pradesh	21.823	75.614	116
+Xiva	Khiva	UZ	Xorazm Region	41.386	60.364	115
+Xiva	Khiwa	UZ	Xorazm Region	41.386	60.364	115
+Xiva	Khorezm	UZ	Xorazm Region	41.386	60.364	115
+Xiva	khywa	UZ	Xorazm Region	41.386	60.364	115
+Xiva	khywh	UZ	Xorazm Region	41.386	60.364	115
+Xiva	khywt	UZ	Xorazm Region	41.386	60.364	115
+Khenchela		DZ	Khenchela	35.436	7.143	114
+Khenchela	khencela	DZ	Khenchela	35.436	7.143	114
+Khenchela	khnshlh	DZ	Khenchela	35.436	7.143	114
+Khenchela	khnshlt	DZ	Khenchela	35.436	7.143	114
+Khon Kaen		TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	Khohn Ken	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	Khon Kan	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	Khon Khen	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	Khonkean	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	Khonken	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	Khonkenas	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	Khonkhaen	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	khona ka'ena	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	khona kaina	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	khona kayena	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	khwn kayn	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	khwn kayyn	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	khxnkæn	TH	Khon Kaen	16.447	102.833	114
+Tando Muhammad Khan	Khan	PK	Sindh	25.124	68.537	114
+Hatsukaichi	Khacukaichi	JP	Hiroshima	34.350	132.333	114
+Hatsukaichi	Khacukaiti	JP	Hiroshima	34.350	132.333	114
+Hikone	Khikoneh	JP	Shiga	35.250	136.250	114
+Jaén	Khaehn	ES	Andalusia	37.769	-3.790	113
+Chorzów	Khozhau	PL	Silesia	50.306	18.974	113
+Chorzów	Khozhov	PL	Silesia	50.306	18.974	113
+Chorzów	Khozhuv	PL	Silesia	50.306	18.974	113
+Chorzów	khwjwf	PL	Silesia	50.306	18.974	113
+Chorzów	khwzhwf	PL	Silesia	50.306	18.974	113
+Hoàng Mai	Khoang Mai	VN	Nghệ An Province	19.268	105.716	113
+Khwisero		KE	Kakamega County	0.171	34.595	113
+Khwisero	Khuisero	KE	Kakamega County	0.171	34.595	113
+Hammanskraal	Khammanskraal	ZA	North West	-25.409	28.287	113
+Haikou	Khaikou	CN	Yunnan	24.780	102.575	113
+Hadejia	Khadedzhija	NG	Jigawa State	12.453	10.041	111
+Cambridge	khem bridc	US	Massachusetts	42.375	-71.106	110
+High Point	Khaj Pojnt	US	North Carolina	35.956	-80.005	110
+Hailun	Khajlun'	CN	Heilongjiang	47.447	126.925	110
+Kecskemét	khechkhe met	HU	Bács-Kiskun	46.906	19.691	110
+Habikino	Khabikino	JP	Osaka	34.553	135.591	109
+Hulan	Khulan	CN	Heilongjiang	45.893	126.578	109
+Khlong Toei		TH	Bangkok	13.710	100.582	109
+Khlong Toei	khlxngtey	TH	Bangkok	13.710	100.582	109
+Handeni	Khandeni	TZ	Tanga	-5.433	38.017	109
+Girón	Khiron	CO	Santander Department	7.068	-73.170	108
+Hanjia	Khanczia	CN	Chongqing	29.295	108.161	108
+Hadera	Khadera	IL	Haifa	32.442	34.904	108
+Hadera	Khederah	IL	Haifa	32.442	34.904	108
+Hirnytskyi	Khirnijckij	UA	Donetsk	48.021	37.969	107
+Hwado	Khvado	KR	Gyeonggi-do	37.653	127.308	106
+Hammamet	Khamamet	TN	Nabeul Governorate	36.400	10.617	106
+Hammamet	Khammamet	TN	Nabeul Governorate	36.400	10.617	106
+Khurja		IN	Uttar Pradesh	28.254	77.855	106
+Khurja	Khurga	IN	Uttar Pradesh	28.254	77.855	106
+Khurja	khuraja	IN	Uttar Pradesh	28.254	77.855	106
+Hindaun	Khindaun	IN	Rajasthan	26.734	77.035	105
+Hòa Bình	Khoabin'	VN	Phu Tho	20.817	105.338	105
+Helsingborg	Khel'sinborg	SE	Skåne	56.047	12.694	104
+Helsingborg	Khel'singbarg	SE	Skåne	56.047	12.694	104
+Helsingborg	Khel'singborg	SE	Skåne	56.047	12.694	104
+Helsingborg	Khelsingborg	SE	Skåne	56.047	12.694	104
+Helsingborg	Khelsingbori	SE	Skåne	56.047	12.694	104
+Hildesheim	Khil'deskhajm	DE	Lower Saxony	52.151	9.951	103
+Hildesheim	Khildeskhajm	DE	Lower Saxony	52.151	9.951	103
+Kharian		PK	Punjab	32.816	73.887	103
+Khushāb		PK	Punjab	32.297	72.353	103
+Khushāb	Khushah	PK	Punjab	32.297	72.353	103
+Hillsboro	Khillsboro	US	Oregon	45.523	-122.990	102
+Hillsboro	Khillsborou	US	Oregon	45.523	-122.990	102
+Hillsboro	Khilsboro	US	Oregon	45.523	-122.990	102
+Hillsboro	Khilsburo	US	Oregon	45.523	-122.990	102
+Hedong	Khedun	CN	Guangdong	23.920	115.780	102
+Hinganghāt	Khingangkhat	IN	Maharashtra	20.549	78.840	102
+Khanty-Mansiysk		RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	Khanti-Mansijs'k	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	Khanti-Mansijsk	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	Khanti-Mansisk	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	Khanty Mansisk	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	Khanty-Mansiisk	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	Khanty-Mansijsk	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	khanti-manasiyaska	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	khanti-mansisaka	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	khanti-mansiyaska	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	khanty mansyysk	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	khanty mnsysk	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	khanty-mansysk	RU	Khanty-Mansia	61.002	69.027	101
+Huacheng	Khuachehn	CN	Guangdong	24.067	115.613	101
+Hồng Ngự	Khong Ngu	VN	Dong Thap	10.800	105.350	101
+Jolo	Kholo	PH	Autonomous Region in Muslim Mindanao	6.052	121.002	101
+Juan Díaz	Khuan Diaz	PA	Panamá	9.041	-79.441	101
+Nāḩiyat al Iskandarīyah	Khan Iskandariya	IQ	Babil	32.887	44.346	101
+Hà Tiên	Khat'en	VN	An Giang	10.383	104.488	101
+Girona	Kherona	ES	Catalonia	41.983	2.825	100
+Renala Khurd	Khurd	PK	Punjab	30.879	73.599	100
+Hualien City	Khualjan'	TW	Taiwan	23.977	121.604	99
+Khambhāt		IN	Gujarat	22.317	72.619	99
+Khambhāt	Khambayat	IN	Gujarat	22.317	72.619	99
+Compton	khxm ph tan	US	California	33.896	-118.220	98
+Habboûch	Khabbushe	LB	Nabatieh	33.408	35.482	98
+Kameoka	kha mea xoa ka	JP	Kyoto	35.000	135.583	97
+Kars	Khuars	TR	Kars Province	40.598	43.085	97
+Khurarianwala		PK	Punjab	31.499	73.268	97
+Khurarianwala	Khurianwala	PK	Punjab	31.499	73.268	97
+Khurarianwala	Khurrianwala	PK	Punjab	31.499	73.268	97
+Highlands Ranch	Khajlands Ranch	US	Colorado	39.554	-104.969	97
+Khōst		AF	Khowst	33.340	69.920	96
+Khōst	Khowst	AF	Khowst	33.340	69.920	96
+Khōst	khosata	AF	Khowst	33.340	69.920	96
+Khōst	khosta	AF	Khowst	33.340	69.920	96
+Khōst	khwst	AF	Khowst	33.340	69.920	96
+Hemel Hempstead	Khemel Khempsted	GB	England	51.754	-0.450	96
+Hanamaki	Khanamaki	JP	Iwate	39.383	141.117	95
+Khāmgaon		IN	Maharashtra	20.707	76.568	95
+Khương Đình		VN	Hanoi	20.984	105.815	94
+Khương Đình	Khuong GJinh	VN	Hanoi	20.984	105.815	94
+Kharkivskyi Masyv		UA	Kyiv City	50.408	30.660	94
+Kharkivskyi Masyv	Kharkivs'kij masiv	UA	Kyiv City	50.408	30.660	94
+Kharkivskyi Masyv	Kharkivskij Masiv	UA	Kyiv City	50.408	30.660	94
+Kharkivskyi Masyv	Kharkivskyy Masyv	UA	Kyiv City	50.408	30.660	94
+Harlow	Kharlau	GB	England	51.777	0.112	93
+Harlow	Kharlou	GB	England	51.777	0.112	93
+Hesperia	Khespirija	US	California	34.426	-117.301	93
+Heerlen	Kheerlen	NL	Limburg	50.884	5.982	93
+Heho	Khekho	MM	Shan State	20.723	96.823	93
+Hastings	Khejstings	GB	England	50.856	0.580	93
+Hohoe	Khokhoe	GH	Volta	7.152	0.474	92
+Meshgīn Shahr	Kheyav	IR	Ardabil Province	38.399	47.682	91
+Meshgīn Shahr	Khiav	IR	Ardabil Province	38.399	47.682	91
+Meshgīn Shahr	Khiov	IR	Ardabil Province	38.399	47.682	91
+Meshgīn Shahr	Khiyav	IR	Ardabil Province	38.399	47.682	91
+Meshgīn Shahr	Khiyov	IR	Ardabil Province	38.399	47.682	91
+Thakhèk	Khammouane	LA	Khammouane Province	17.410	104.831	91
+Hradec Králové	Khradec Kralove	CZ	Hradec Králové Region	50.209	15.833	91
+Çankırı	Khanjarah	TR	Çankırı	40.600	33.615	91
+Huaidian	Khuaydyan	CN	Henan	33.433	115.033	90
+Houmt Souk	Khumt-Suk	TN	Medenine Governorate	33.876	10.857	89
+Hongseong	Khonson	KR	Chungcheongnam-do	36.602	126.661	89
+Hede	Khede	CN	Jiangsu	33.772	120.262	89
+Harrogate	Kharrogejt	GB	England	53.991	-1.537	89
+Kholodna Hora		UA	Kharkiv	50.004	36.176	89
+Kholodna Hora	Kholodna Gora	UA	Kharkiv	50.004	36.176	89
+Kholodna Hora	Kholodnogirs'kij	UA	Kharkiv	50.004	36.176	89
+Kholodna Hora	Kholodnogirs'kij rajon	UA	Kharkiv	50.004	36.176	89
+Kholodna Hora	Kholodnohirskyi	UA	Kharkiv	50.004	36.176	89
+Kholodna Hora	Kholodnohirskyi District	UA	Kharkiv	50.004	36.176	89
+Kholodna Hora	Kholodnohirskyi rayon	UA	Kharkiv	50.004	36.176	89
+Hartlepool	Khartlpul	GB	England	54.686	-1.210	89
+Habiganj	Khabigandzh	BD	Sylhet Division	24.380	91.413	89
+Khan Na Yao		TH	Bangkok	13.826	100.677	89
+Khan Na Yao	khannayaw	TH	Bangkok	13.826	100.677	89
+Hanau am Main	Khanau	DE	Hesse	50.134	8.914	89
+Hawthorne	Khotorn	US	California	33.916	-118.353	88
+Hastings	Khejstings	NZ	Hawke's Bay Region	-39.638	176.849	88
+Heroica Ciudad de Juchitán de Zaragoza	Khuchitan-de-Saragosa	MX	Oaxaca	16.434	-95.022	88
+Junín	Khunin	AR	Buenos Aires	-34.594	-60.946	88
+Junín	khunini	AR	Buenos Aires	-34.594	-60.946	88
+Junín	khwnyn	AR	Buenos Aires	-34.594	-60.946	88
+Hānsi	Khansi	IN	Haryana	29.102	75.963	87
+Helong	Khehlune	CN	Jilin	42.540	128.997	86
+Khalifah A City		AE	Abu Dhabi	24.426	54.605	85
+Qufu	Khuc Phu	CN	Shandong	35.597	116.991	85
+Hingoli	Khingoli	IN	Maharashtra	19.715	77.142	85
+Sathon	Khet Sathon	TH	Bangkok	13.709	100.526	85
+Sathon	khet sathr	TH	Bangkok	13.709	100.526	85
+Hoover	Khuver	US	Alabama	33.405	-86.811	85
+Konotop	kho nx thxp	UA	Sumy	51.233	33.200	85
+Cottbus	khxthth bus	DE	Brandenburg	51.758	14.329	85
+Karakol	Khargol	KG	Issyk-Kul	42.490	78.392	84
+Karakol	kha ra khxl	KG	Issyk-Kul	42.490	78.392	84
+Higashiyamato	Khigasi-Jamato	JP	Tokyo	35.763	139.446	84
+Higashiyamato	Khigasijamato	JP	Tokyo	35.763	139.446	84
+Hemet	Khemet	US	California	33.748	-116.973	84
+Hilversum	Khilversjum	NL	North Holland	52.223	5.176	84
+Hilversum	Khilversum	NL	North Holland	52.223	5.176	84
+Al Khārjah	Kharga	EG	New Valley	25.451	30.547	83
+Al Khārjah	Kharga Oasis	EG	New Valley	25.451	30.547	83
+Kimitsu	khi misu	JP	Chiba	35.350	139.870	83
+Havířov	Khavirzhov	CZ	Moravian-Silesian Region	49.780	18.437	83
+Halifax	Khalifaks	GB	England	53.717	-1.850	83
+Gwangju	kh wang cu	KR	Gyeonggi-do	37.410	127.257	82
+Al Khānkah	Khanka	EG	Qalyubia	30.210	31.368	82
+Homestead	Khomsted	US	Florida	25.469	-80.478	81
+Kharghar		IN	Maharashtra	19.050	73.070	81
+Kharghar	kharaghara	IN	Maharashtra	19.050	73.070	81
+Khemis Miliana		DZ	Aïn Defla	36.261	2.220	81
+Khemis Miliana	khmys mlyant	DZ	Aïn Defla	36.261	2.220	81
+Hannō	Khanno	JP	Saitama	35.852	139.318	80
+Khewra		PK	Punjab	32.649	73.011	80
+Khrustalnyi		UA	Luhansk	48.142	38.924	80
+Khrustalnyi	Khrustal'nij	UA	Luhansk	48.142	38.924	80
+Khrustalnyi	Khrustal'nyy	UA	Luhansk	48.142	38.924	80
+Kahna Nau	Khana	PK	Punjab	31.367	74.369	79
+Coffs Harbour	khxff har bexr	AU	New South Wales	-30.296	153.114	79
+Kharakvasla		IN	Maharashtra	18.440	73.775	79
+Kharakvasla	Khadakvaslal	IN	Maharashtra	18.440	73.775	79
+Kharakvasla	Khadakwasla	IN	Maharashtra	18.440	73.775	79
+Kharakvasla	Khandakwalsa	IN	Maharashtra	18.440	73.775	79
+Honjō	Khondz'o	JP	Saitama	36.238	139.190	79
+Honjō	Khondzjo	JP	Saitama	36.238	139.190	79
+Carlisle	kharlil	GB	England	54.895	-2.938	78
+Kashiba	kha chiba	JP	Nara	34.535	135.709	78
+Castrop-Rauxel	khas thrx ph-rea seil	DE	North Rhine-Westphalia	51.557	7.312	78
+Hakkâri	Khacari	TR	Hakkâri	37.574	43.741	78
+Hakkâri	Khakkari	TR	Hakkâri	37.574	43.741	78
+Hasselt	Khaselt	BE	Flanders	50.931	5.338	78
+Hasselt	Khasselt	BE	Flanders	50.931	5.338	78
+Keningau	kheni n ko	MY	Sabah	5.338	116.160	78
+Hammond	Khammond	US	Indiana	41.583	-87.500	78
+Hammond	Khamond	US	Indiana	41.583	-87.500	78
+Khomeyn		IR	Markazi	33.639	50.080	77
+Khomeyn	Khomein	IR	Markazi	33.639	50.080	77
+Khomeyn	Khowmeyn	IR	Markazi	33.639	50.080	77
+Khomeyn	Khumain	IR	Markazi	33.639	50.080	77
+Khomeyn	khmyn	IR	Markazi	33.639	50.080	77
+Hunchun	Khun'chun'	CN	Jilin	42.867	130.357	77
+Khlong Chan		TH	Bangkok	13.781	100.645	77
+Khajoori Khas		IN	Delhi	28.710	77.259	77
+Dangkao	Khum Dangkao	KH	Phnom Penh	11.509	104.891	76
+Khadki		IN	Maharashtra	18.564	73.852	76
+Hove	Khouv	GB	England	50.831	-0.167	75
+Hove	Khov	GB	England	50.831	-0.167	75
+Helmond	Khelmond	NL	North Brabant	51.482	5.661	75
+Kharar		IN	Punjab	30.746	76.647	74
+Kharar	kharara	IN	Punjab	30.746	76.647	74
+Khalándrion		GR	Attica	38.024	23.801	74
+Khalándrion	Khalandhrion	GR	Attica	38.024	23.801	74
+Kortrijk	khxrth rikh	BE	Flanders	50.828	3.265	74
+Khlong San		TH	Bangkok	13.730	100.509	73
+Khlong San	khlxngsan	TH	Bangkok	13.730	100.509	73
+General Roca	Kheneral'	AR	Rio Negro	-39.033	-67.583	73
+General Roca	khnral rwka	AR	Rio Negro	-39.033	-67.583	73
+Hekinan	Khekinan	JP	Aichi	34.883	136.983	72
+Gouda	khawda	NL	South Holland	52.017	4.708	72
+Chernogorsk	Kharatas	RU	Khakasiya Republic	53.829	91.310	72
+Khanabad		AF	Kunduz	36.683	69.113	72
+Khanabad	Khan Abad	AF	Kunduz	36.683	69.113	72
+Khanabad	khanabada	AF	Kunduz	36.683	69.113	72
+Qarasu	Khorges	CN	Xinjiang	44.203	80.416	71
+Qarasu	Khorgos	CN	Xinjiang	44.203	80.416	71
+Khopoli		IN	Maharashtra	18.786	73.346	71
+Hala	Khala	PK	Sindh	25.815	68.422	71
+Halmstad	Khal'mstad	SE	Halland	56.674	12.857	70
+Halmstad	Khalmstad	SE	Halland	56.674	12.857	70
+Khāliş		IQ	Diyala	33.808	44.533	70
+Khāliş	khals	IQ	Diyala	33.808	44.533	70
+Linh Đàm	Khu go thi Linh GJam	VN	Hanoi	20.964	105.831	70
+Linh Đàm	Khu đô thị Linh Đàm	VN	Hanoi	20.964	105.831	70
+Kahror Pakka	Kharor	PK	Punjab	29.624	71.914	70
+Khāsh		IR	Sistan and Baluchestan	28.221	61.216	70
+Dobrich	Khadzhioglu Bazardzhik	BG	Dobrich	43.565	27.831	69
+Dobrich	Khadzhioglu Pazardzhik	BG	Dobrich	43.565	27.831	69
+Hunedoara	Khunedoara	RO	Hunedoara County	45.750	22.900	69
+Khlong Kum		TH	Bangkok	13.788	100.680	69
+Hoorn	Khorn	NL	North Holland	52.642	5.060	69
+Hämeenlinna	Khameehnlinna	FI	Kanta-Häme	60.996	24.464	68
+Hämeenlinna	Khamenlinna	FI	Kanta-Häme	60.996	24.464	68
+Hämeenlinna	Khemenlina	FI	Kanta-Häme	60.996	24.464	68
+Hämeenlinna	Khjameehnlinna	FI	Kanta-Häme	60.996	24.464	68
+Hämeenlinna	Khjamenlinna	FI	Kanta-Häme	60.996	24.464	68
+Hashima	Khasima	JP	Gifu	35.329	136.681	68
+Xo‘jayli Shahri	Khodzheili	UZ	Karakalpakstan	42.409	59.445	68
+Xo‘jayli Shahri	Khodzhejli	UZ	Karakalpakstan	42.409	59.445	68
+Xo‘jayli Shahri	Khodzheyli	UZ	Karakalpakstan	42.409	59.445	68
+Xo‘jayli Shahri	Khojeili	UZ	Karakalpakstan	42.409	59.445	68
+Xo‘jayli Shahri	Khujayli	UZ	Karakalpakstan	42.409	59.445	68
+Xo‘jayli Shahri	Khujayli Shahri	UZ	Karakalpakstan	42.409	59.445	68
+Xaçmaz	Khachmas	AZ	Xaçmaz	41.464	48.806	68
+Xaçmaz	Khachmaz	AZ	Xaçmaz	41.464	48.806	68
+Xaçmaz	Khachmos	AZ	Xaçmaz	41.464	48.806	68
+Xaçmaz	Khuachmaz	AZ	Xaçmaz	41.464	48.806	68
+Xaçmaz	khacamaja	AZ	Xaçmaz	41.464	48.806	68
+Xaçmaz	khacamaza	AZ	Xaçmaz	41.464	48.806	68
+Xaçmaz	khashmaz	AZ	Xaçmaz	41.464	48.806	68
+Xaçmaz	khchmaz	AZ	Xaçmaz	41.464	48.806	68
+Ixtapa-Zihuatanejo	khwzh azwta  gwyrrw	MX	Guerrero	17.643	-101.552	67
+Kiyosu	khi yoasu	JP	Aichi	35.217	136.833	67
+General Pico	khnral pykw	AR	La Pampa	-35.659	-63.758	67
+Karlskrona	kharl sk ru na	SE	Blekinge	56.162	15.587	67
+Hod HaSharon	Khod Khasharon	IL	Central District	32.159	34.893	66
+Hod HaSharon	Khod-kha-Sharon	IL	Central District	32.159	34.893	66
+Gwa	Khwa	MM	Rakhine	17.594	94.580	66
+Kherson		UA	Kherson	46.637	32.615	66
+Kherson	Khersonskuju	UA	Kherson	46.637	32.615	66
+Kherson	khersana	UA	Kherson	46.637	32.615	66
+Kherson	khersoni	UA	Kherson	46.637	32.615	66
+Kherson	khrswn	UA	Kherson	46.637	32.615	66
+Kherson	khyrswn	UA	Kherson	46.637	32.615	66
+Harlingen	Kharlindzen	US	Texas	26.191	-97.696	66
+Harlingen	Kharlingen	US	Texas	26.191	-97.696	66
+Herten	Kherten	DE	North Rhine-Westphalia	51.596	7.144	65
+Khulm		AF	Balkh	36.697	67.698	65
+Khulm	Kholm	AF	Balkh	36.697	67.698	65
+Khulm	khlm	AF	Balkh	36.697	67.698	65
+Khulm	khulama	AF	Balkh	36.697	67.698	65
+Khulm	khulma	AF	Balkh	36.697	67.698	65
+Herford	Kherford	DE	North Rhine-Westphalia	52.115	8.673	65
+Hita	Khita	JP	Oita	33.321	130.941	65
+Hita	Khity	JP	Oita	33.321	130.941	65
+Khatauli		IN	Uttar Pradesh	29.278	77.733	65
+Khatauli	khatawly	IN	Uttar Pradesh	29.278	77.733	65
+Khatauli	khatuyali	IN	Uttar Pradesh	29.278	77.733	65
+Ahlat	Khlat	TR	Bitlis	38.749	42.480	65
+Haskovo	Khaskava	BG	Haskovo	41.934	25.556	65
+Haskovo	Khaskovo	BG	Haskovo	41.934	25.556	65
+Haskovo	khaskww	BG	Haskovo	41.934	25.556	65
+Taloqan	Khanabad	AF	Takhar	36.736	69.535	64
+New Halfa	Khal'fa-ehl'-Dzhadida	SD	Kassala	15.330	35.599	64
+Graaff Reinet	Khraff-Rejnet	ZA	Eastern Cape	-32.252	24.531	63
+Haverhill	Khaverkhill	US	Massachusetts	42.776	-71.077	63
+Haverhill	Khejvril	US	Massachusetts	42.776	-71.077	63
+Hamilton	Khamilton	US	Ohio	39.400	-84.561	62
+Hamilton	Khamiltun	US	Ohio	39.400	-84.561	62
+Hamilton	Khehmilton	US	Ohio	39.400	-84.561	62
+Kolding	khxleng	DK	South Denmark	55.490	9.472	62
+Kesennuma	khea sen nu ma	JP	Miyagi	38.901	141.577	61
+Horsens	Khorsens	DK	Central Jutland	55.861	9.850	61
+Hashimoto	Khasimoto	JP	Wakayama	34.317	135.617	61
+Upper Gilgil	Khirgil	KE	Nyandarua County	-0.212	36.272	61
+Hereford	Khereford	GB	England	52.057	-2.715	60
+Hereford	Khereforde	GB	England	52.057	-2.715	60
+Chełm	Khehlm	PL	Lublin	51.143	23.472	60
+Chełm	Khelm	PL	Lublin	51.143	23.472	60
+Chełm	Kholm	PL	Lublin	51.143	23.472	60
+Halesowen	Khejlsoven	GB	England	52.449	-2.049	60
+Kuwait City	khuwet si ti	KW	Al Asimah	29.367	47.974	60
+Hurlingham	Khurlingem	AR	Buenos Aires	-34.590	-58.629	60
+Hwasun	Khvasun	KR	Jeollanam-do	35.061	126.987	60
+Hamden	Khamdehn	US	Connecticut	41.396	-72.897	60
+Huntington Park	Khantington Park	US	California	33.982	-118.225	59
+Huntington Park	Khantyngtan-Park	US	California	33.982	-118.225	59
+Huntington Park	Khuntingtun Park	US	California	33.982	-118.225	59
+Hezuo	Khuyankor	CN	Gansu	34.986	102.909	59
+Hezuo	Khuyankyr	CN	Gansu	34.986	102.909	59
+Chalkída	Khalkida	GR	Central Greece	38.464	23.603	59
+Chalkída	Khalkis	GR	Central Greece	38.464	23.603	59
+Kitahiroshima	Khirosima	JP	Hokkaido	42.976	141.567	59
+Kitahiroshima	khi ta hi roa chi ma	JP	Hokkaido	42.976	141.567	59
+Hanyū	Khan'juj	JP	Saitama	36.167	139.533	59
+Hanyū	Khanju	JP	Saitama	36.167	139.533	59
+Hameln	Khamel'n	DE	Lower Saxony	52.104	9.356	59
+Hameln	Khameln	DE	Lower Saxony	52.104	9.356	59
+Carson City	kharsansiti	US	Nevada	39.164	-119.767	59
+Uzlovaya	Khrushchevskaya	RU	Tula Oblast	53.984	38.160	58
+Uzlovaya	Khrushhevskaja	RU	Tula Oblast	53.984	38.160	58
+Hongqiao	Khuncjao	CN	Hunan	26.768	112.108	58
+Hardenberg	Khardenberge	NL	Overijssel	52.576	6.619	58
+Halabja	Khalabdza	IQ	Halabja	35.178	45.986	57
+Halabja	Khalabdzha	IQ	Halabja	35.178	45.986	57
+Hamada	Khamada	JP	Shimane	34.883	132.083	57
+Phra Phutthabat	Khun Khlon	TH	Saraburi	14.726	100.796	57
+Hoskote	Khoskote	IN	Karnataka	13.071	77.798	57
+Haripur	Kharipur	PK	Khyber Pakhtunkhwa	33.998	72.935	57
+Xam Nua	kham nwa	LA	Houaphan	20.416	104.045	57
+Xam Nua	khama nu'a	LA	Houaphan	20.416	104.045	57
+Xam Nua	khama nuya	LA	Houaphan	20.416	104.045	57
+Hattingen	Khatingen	DE	North Rhine-Westphalia	51.399	7.186	57
+Hattingen	Khattingen	DE	North Rhine-Westphalia	51.399	7.186	57
+Hilden	Khil'den	DE	North Rhine-Westphalia	51.168	6.931	57
+Hilden	Khilden	DE	North Rhine-Westphalia	51.168	6.931	57
+Honiara	Khoniara	SB	Honiara	-9.433	159.950	56
+Huauchinango	Khuauchinango	MX	Puebla	20.174	-98.055	56
+Khartsyzk		UA	Donetsk	48.043	38.140	56
+Khartsyzk	Kharciz'k	UA	Donetsk	48.043	38.140	56
+Khartsyzk	Kharcyzsk	UA	Donetsk	48.043	38.140	56
+Khartsyzk	Khartsysk	UA	Donetsk	48.043	38.140	56
+Khartsyzk	Khartsyz'k	UA	Donetsk	48.043	38.140	56
+Khartsyzk	Khartsyzsk	UA	Donetsk	48.043	38.140	56
+Hendersonville	Khendersonvil	US	Tennessee	36.305	-86.620	56
+Hanford	Khanford	US	California	36.327	-119.646	56
+Hanford	Khehnford	US	California	36.327	-119.646	56
+Hanford	Khenford	US	California	36.327	-119.646	56
+Hempstead	Khempsted	US	New York	40.706	-73.619	56
+Hidaka	Khidaka	JP	Saitama	35.917	139.362	55
+Jinotega	Khinotega	NI	Jinotega Department	13.091	-86.002	55
+Jinotega	khynwtyja	NI	Jinotega Department	13.091	-86.002	55
+Highland	Khajland	US	California	34.128	-117.209	55
+Huyton	Khejton	GB	England	53.411	-2.839	55
+Hürth	Khirt	DE	North Rhine-Westphalia	50.871	6.868	55
+Hürth	Khjurt	DE	North Rhine-Westphalia	50.871	6.868	55
+Hamilton	Khamiltun	GB	Scotland	55.767	-4.033	54
+Hacienda Heights	Khacijenda Khajts	US	California	33.993	-117.969	54
+Hacienda Heights	Khasienda-Khajts	US	California	33.993	-117.969	54
+Chaniá	Khan'ja	GR	Crete	35.511	24.029	54
+Chaniá	Khania	GR	Crete	35.511	24.029	54
+Jacona de Plancarte	Khakona de Plankarte	MX	Michoacán	19.956	-102.306	54
+Jardines de la Silla	Khardines de la Sil'ja	MX	Nuevo León	25.629	-100.188	54
+Hoboken	Khoboken	US	New Jersey	40.744	-74.032	54
+Hoboken	Khobouken	US	New Jersey	40.744	-74.032	54
+Hoboken	Khouboukun	US	New Jersey	40.744	-74.032	54
+Hvidovre	Khvidovre	DK	Capital Region	55.643	12.477	54
+Khanapuram Haveli		IN	Telangana	17.262	80.168	53
+Khanzhonkivskyi		UA	Donetsk	48.095	38.042	53
+Khanzhonkivskyi	Khanzhonkivs'kij	UA	Donetsk	48.095	38.042	53
+Khanzhonkivskyi	Khanzhonkivs'kij rajon	UA	Donetsk	48.095	38.042	53
+Khanzhonkivskyi	Khanzhonkivskyi rayon	UA	Donetsk	48.095	38.042	53
+Huntersville	Khantersvil	US	North Carolina	35.411	-80.843	53
+Kahnūj	khnwj	IR	Kerman	27.940	57.700	53
+Harrisonburg	Kharisonburg	US	Virginia	38.450	-78.869	53
+Jaén	Khaehn	PE	Cajamarca Department	-5.707	-78.808	52
+Hervey Bay	Kharvi Bej	AU	Queensland	-25.288	152.769	52
+Hervey Bay	khlyj hyrfy	AU	Queensland	-25.288	152.769	52
+Hoffman Estates	Khoffman Ehstejts	US	Illinois	42.043	-88.080	52
+Khagaul		IN	Bihar	25.579	85.046	52
+Khagaul	khaga'ula	IN	Bihar	25.579	85.046	52
+Khagaul	khagaula	IN	Bihar	25.579	85.046	52
+Horsham	Khorsham	GB	England	51.063	-0.328	51
+Horsham	Khorshehm	GB	England	51.063	-0.328	51
+Horsham	Khorshum	GB	England	51.063	-0.328	51
+Sūsangerd	Khafajiyah	IR	Khuzestan	31.564	48.190	51
+Sūsangerd	Khafajiyaz	IR	Khuzestan	31.564	48.190	51
+Sūsangerd	Khafajiyeh	IR	Khuzestan	31.564	48.190	51
+Haabersti	Khaabersti	EE	Harjumaa	59.426	24.646	51
+Khurai		IN	Madhya Pradesh	24.044	78.330	51
+Hikari	Khikari	JP	Yamaguchi	33.955	131.950	51
+Khalkhāl		IR	Ardabil Province	37.618	48.529	51
+Khalkhāl	khlkhal	IR	Ardabil Province	37.618	48.529	51
+The Hammocks	Khamoks	US	Florida	25.671	-80.445	51
+Hunsūr	Khunsur	IN	Karnataka	12.304	76.293	51
+Gelendzhik	Khyluehzh'yj	RU	Krasnodar Krai	44.580	38.066	51
+Hinckley	Khinkli	GB	England	52.539	-1.376	51
+Herning	Kherning	DK	Central Jutland	56.136	8.977	51
+Cumbernauld	kham bexr nx ld	GB	Scotland	55.947	-3.991	51
+Khorramdarreh		IR	Zanjan	36.208	49.195	51
+Khorramdarreh	Khorramdareh	IR	Zanjan	36.208	49.195	51
+Khorramdarreh	Khurramdarreh	IR	Zanjan	36.208	49.195	51
+Khorramdarreh	Khurramdarrekh	IR	Zanjan	36.208	49.195	51
+Khorramdarreh	khrmdrh	IR	Zanjan	36.208	49.195	51
+Havertown	Khejvertaun	US	Pennsylvania	39.981	-75.309	50
+Khagrachhari		BD	Chittagong	23.108	91.970	50
+Khagrachhari	Khabangpari	BD	Chittagong	23.108	91.970	50
+Khagrachhari	Khagrachari	BD	Chittagong	23.108	91.970	50
+Al Khābūrah	Khabura	OM	Al Batinah North	23.971	57.093	50
+Al Khābūrah	Khaburah	OM	Al Batinah North	23.971	57.093	50
+Harrisburg	Kharisburg	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	Kharrisberg	US	Pennsylvania	40.274	-76.884	50
+Heidenheim an der Brenz	Khajdenkhajm an der Brenc	DE	Baden-Wurttemberg	48.678	10.152	50
+Heidenheim an der Brenz	Khajdenkhajm na Brencu	DE	Baden-Wurttemberg	48.678	10.152	50
+Heidenheim an der Brenz	Khajdenkhajm-na-Brence	DE	Baden-Wurttemberg	48.678	10.152	50
+Hpa-An	Khpa-An	MM	Kayin State	16.890	97.635	50
+Juigalpa	Khuigal'pa	NI	Chontales Department	12.106	-85.365	50
+Juigalpa	khwyjalba	NI	Chontales Department	12.106	-85.365	50
+Khagaria		IN	Bihar	25.502	86.467	50
+Khān Shaykhūn		SY	Idlib	35.442	36.651	49
+Khemis el Khechna		DZ	Boumerdes	36.650	3.331	47
+Khordha		IN	Odisha	20.183	85.616	46
+Khalīlābād		IN	Uttar Pradesh	26.773	83.072	45
+Khashm al Qirbah		SD	Al Qaḑārif	14.967	35.917	43
+Khekra		IN	Uttar Pradesh	28.866	77.284	42
+Khairābād		IN	Uttar Pradesh	27.527	80.755	42
+Khambhāliya		IN	Gujarat	22.207	69.650	42
+Khūrmūj		IR	Bushehr	28.654	51.380	41
+Khawr Fakkān		AE	Sharjah	25.331	56.342	41
+Khairpur		PK	Sindh	28.064	69.704	40
+Khanzhonkove		UA	Donetsk	48.094	38.076	40
+Khao Saming		TH	Trat	12.354	102.434	39
+Khwaeng Bang Khae		TH	Bangkok	13.692	100.404	39
+Khairtal		IN	Rajasthan	27.804	76.639	38
+Khetsamsenok		TH	Bangkok	13.793	100.583	38
+Khlong Yai		TH	Trat	11.777	102.887	38
+Khunti		IN	Jharkhand	23.076	85.278	36
+Khangah Dogran		PK	Punjab	31.833	73.622	35
+Khāchrod		IN	Madhya Pradesh	23.423	75.282	34
+Khvāf		IR	Razavi Khorasan	34.572	60.144	33
+Kholmsk		RU	Sakhalin Oblast	47.046	142.049	33
+Khaira		IN	Maharashtra	19.787	72.762	32
+Kharagpur		IN	Bihar	25.124	86.556	31
+Khairpur Tamewah		PK	Punjab	29.581	72.238	31
+Kharan		PK	Balochistan	28.585	65.415	31
+Khorugh		TJ	Gorno-Badakhshan	37.490	71.553	30
+Khairpur Nathan Shah		PK	Sindh	27.091	67.735	30
+Khair		IN	Uttar Pradesh	27.942	77.842	30
+Khovd		MN	Hovd	48.006	91.642	30
+Khedbrahma		IN	Gujarat	24.030	73.046	29
+Khowrzūq		IR	Isfahan	32.778	51.647	29
+Khandela		IN	Rajasthan	27.605	75.502	29
+Khust		UA	Zakarpattia	48.172	23.298	28
+Khmilnyk		UA	Vinnytsia	49.558	27.957	28
+Khrestivka		UA	Donetsk	48.150	38.359	27
+Kheri		IN	Uttar Pradesh	27.904	80.798	26
+Khoni		IN	Maharashtra	19.317	73.060	26
+Khajuraho Group of Monuments		IN	Madhya Pradesh	24.848	79.934	26
+Khān Neshīn		AF	Helmand	30.549	63.789	26
+Kheda		IN	Gujarat	22.752	72.685	26
+Khātegaon		IN	Madhya Pradesh	22.596	76.913	25
+Khánh Hòa		VN	An Giang	10.683	105.167	25
+Kharkhauda		IN	Haryana	28.879	76.911	25
+Khashuri		GE	Shida Kartli	41.997	43.599	24
+Khromtau		KZ	Aktobe	50.252	58.436	24
+Khā̃dbāri̇̄		NP	Koshi	27.376	87.208	23
+Khirkiya		IN	Madhya Pradesh	22.167	76.861	23
+Khairāgarh		IN	Chhattisgarh	21.419	80.979	23
+Khanpur Mahar		PK	Sindh	27.841	69.413	22
+Khosrowshahr		IR	East Azerbaijan	37.950	46.053	22
+Khwaeng Bang Plat		TH	Bangkok	13.788	100.495	22
+Khanu Woralaksaburi		TH	Kamphaeng Phet	16.062	99.861	22
+Khānsār		IR	Isfahan	33.221	50.315	22
+Kherālu		IN	Gujarat	23.885	72.619	22
+Khadyzhensk		RU	Krasnodar Krai	44.426	39.536	22
+Khomām		IR	Gilan Province	37.390	49.658	21
+Khot'kovo		RU	Moscow Oblast	56.257	37.995	21
+Khombole		SN	Thies	14.764	-16.692	20
+Khulayş		SA	Mecca Region	22.156	39.320	20
+Khairāgarh		IN	Uttar Pradesh	26.944	77.818	20
+Khowai		IN	Tripura	24.080	91.600	20
+Khalāri		IN	Jharkhand	23.651	85.007	20
+Khosta		RU	Krasnodar Krai	43.515	39.868	20
+Khalīfān		IQ	Erbil	36.609	44.405	20
+Khangarh		PK	Punjab	29.914	71.161	20
+Khānāpur		IN	Karnataka	15.640	74.508	19
+Khonj		IR	Fars	27.891	53.434	19
+Khai Gala		PK	Azad Kashmir	33.846	73.827	19
+Khariar Road		IN	Odisha	20.899	82.509	19
+Kharsia		IN	Chhattisgarh	21.990	83.105	19
+Khilchipur		IN	Madhya Pradesh	24.039	76.578	19
+Khārupatia		IN	Assam	26.518	92.147	19
+Khon Buri		TH	Nakhon Ratchasima	14.525	102.246	19
+Khao Yoi		TH	Phetchaburi	13.240	99.824	19
+Kherāmeh		IR	Fars	29.499	53.312	18
+Khali Kachigam		IN	Dadra and Nagar Haveli and Daman and Diu	20.383	72.867	18
+Kharabali		RU	Astrakhan Oblast	47.408	47.254	18
+Khetri		IN	Rajasthan	28.001	75.786	18
+Kheri Nāngal		IN	Haryana	29.354	76.977	18
+Khasab		OM	Musandam Governorate	26.180	56.248	18
+Kherli		IN	Rajasthan	27.274	76.986	18
+Kholmskiy		RU	Krasnodar Krai	44.847	38.385	17
+Khongapani		IN	Chhattisgarh	23.191	82.163	17
+Khabarābād		IR	Tehran	35.543	51.148	17
+Khowa		ZA	Eastern Cape	-31.333	27.850	17
+Khed		IN	Maharashtra	17.719	73.397	17
+Khapat		IN	Gujarat	21.654	69.613	17
+Khātra		IN	West Bengal	22.976	86.855	16
+Khada		IN	Uttar Pradesh	27.183	83.883	16
+Khaniādhāna		IN	Madhya Pradesh	25.030	78.127	16
+Khuldābād		IN	Maharashtra	20.007	75.192	16
+Khetia		IN	Maharashtra	21.671	74.585	16
+Khusropur		IN	Bihar	25.482	85.385	16
+Khatīma		IN	Uttarakhand	28.921	79.971	16
+Khūtār		IN	Uttar Pradesh	28.203	80.270	16
+Khánh Hải		VN	Khanh Hoa	11.591	109.041	16
+Khao Wong		TH	Kalasin	16.700	104.090	15
+Khāpa		IN	Maharashtra	21.422	78.982	15
+Khāsh		AF	Nimroz	31.529	62.791	15
+Kharhiāl		IN	Odisha	20.288	82.761	15
+Khānpur		IN	Rajasthan	24.732	76.396	15
+Khargāpur		IN	Madhya Pradesh	24.823	79.144	15
+Kharkhorin		MN	Övörhangay	47.192	102.813	15
+Khānpur		IN	Uttar Pradesh	28.534	78.065	15
+Khaznah Tabah		IQ	Nineveh	36.363	43.358	14
+Khe Sanh		VN	Quang Tri	16.628	106.739	14
+Kharela		IN	Uttar Pradesh	25.543	79.812	14
+Khem Karan		IN	Punjab	31.144	74.559	13
+Khvalynsk		RU	Saratov Oblast	52.491	48.106	13
+Khadkale		IN	Maharashtra	18.761	73.558	13
+Khāga		IN	Uttar Pradesh	25.772	81.104	13
+Khailār		IN	Uttar Pradesh	25.341	78.531	13
+Khlung		TH	Chanthaburi	12.455	102.222	13
+Khāvar Shahr		IR	Tehran	35.556	51.559	13
+Kharkhauda		IN	Uttar Pradesh	28.836	77.742	13
+Khallikot		IN	Odisha	19.609	85.086	13
+Khoyniki		BY	Homyel’ Voblasc’	51.908	29.983	13
+Khreshchatyi Yar		UA	Kyiv City	50.455	30.529	13
+Khunays		TN	Monastir Governorate	35.717	10.817	13
+Khalīlābād		IR	Razavi Khorasan	35.254	58.286	13
+Khudāganj		IN	Uttar Pradesh	28.146	79.715	13
+Khorol		UA	Poltava	49.783	33.272	13
+Kherdi		IN	Maharashtra	17.519	73.557	12
+Khadki Buzurg		IN	Maharashtra	20.668	77.022	12
+Kharar		IN	West Bengal	22.722	87.678	12
+Khorixas		NA	Kunene Region	-20.377	14.962	12
+Khairābād		IN	Rajasthan	24.660	75.931	12
+Kharaghoda		IN	Gujarat	23.187	71.727	12
+Khorramābād		IR	Māzandarān	36.783	50.872	12
+Khor		RU	Khabarovsk	47.884	134.956	12
+Khanskaya		RU	Adygeya Republic	44.677	39.962	11
+Khiri Mat		TH	Sukhothai	16.833	99.800	11
+Khorol’		RU	Primorye	44.427	132.077	11
+Khenichet-sur Ouerrha		MA	Rabat-Salé-Kénitra	34.440	-5.679	11
+Kharovsk		RU	Vologda Oblast	59.964	40.191	11
+Khalīl Shahr		IR	Māzandarān	36.702	53.642	11
+Khawzawl		IN	Mizoram	23.518	93.189	11
+Kham Sakae Saeng		TH	Nakhon Ratchasima	15.332	102.173	11
+Kheri Sāmpla		IN	Haryana	28.778	76.776	11
+Khān Bebīn		IR	Golestan	37.012	54.988	11
+Khujner		IN	Madhya Pradesh	23.786	76.618	11
+Khanr		IN	Madhya Pradesh	24.181	81.286	11
+Khilok		RU	Zabaykalskiy (Transbaikal) Kray	51.359	110.462	11
+Khnach Romeas		KH	Battambang	13.264	102.950	11
+Khalīlābād		IR	Gilan Province	36.809	49.415	11
+Khánh Vĩnh Yên		VN	Hà Tĩnh Province	18.463	105.713	10
+Khaira Bari		IN	Assam	26.511	90.969	10
+Kharod		IN	Chhattisgarh	21.744	82.579	10
+Khonsa		IN	Arunachal Pradesh	27.017	95.567	10
+Khamānon Kalān		IN	Punjab	30.817	76.355	10
+Khar		PK	Khyber Pakhtunkhwa	34.736	71.527	10
+Khadro		PK	Sindh	26.147	68.718	10
+Khrystynivka		UA	Cherkasy	48.813	29.969	10
+Khreuh		IN	Jammu and Kashmir	34.019	74.999	10
+Khamaria		IN	Madhya Pradesh	23.213	80.031	10
+Khodzha-Maston		TJ	Republican Subordination	38.745	68.627	10
+Khera Khurd		IN	Delhi	28.776	77.100	10
+Khasht		IR	Fars	27.235	53.435	10
+Khargupur		IN	Uttar Pradesh	27.376	81.988	10
+Khokhamoya		ZA	Mpumalanga	-24.954	31.321	9
+Kharora		IN	Chhattisgarh	21.401	81.928	9
+Khandpara		IN	Odisha	20.264	85.177	9
+Khuzā‘ah		PS	Gaza Strip	31.307	34.361	9
+Khodoriv		UA	Lviv	49.407	24.313	9
+Khotyn		UA	Chernivtsi	48.506	26.490	9
+Khandallah		NZ	Wellington Region	-41.245	174.794	9
+Khledia		TN	Ben Arous Governorate	36.646	10.193	8
+Khera Kalān		IN	Delhi	28.774	77.117	8
+Khuiratta		PK	Azad Kashmir	33.357	74.028	8
+Khārk		IR	Bushehr	29.261	50.331	8
+Khorinsk		RU	Buryatiya Republic	52.162	109.780	8
+Khokhol’skiy		RU	Voronezh Oblast	51.570	38.771	8
+Khankala		RU	Chechnya	43.302	45.756	8
+Khondāb		IR	Markazi	34.393	49.184	8
+Khoni		GE	Imereti	42.325	42.422	8
+Khŭm Ângkôr Ban		KH	Kampong Cham	11.956	105.208	8
+Khŭm Ânsaông		KH	Prey Veng	11.129	105.544	8
+Kherwāra		IN	Rajasthan	23.986	73.595	8
+Khed		IN	Maharashtra	18.338	73.847	7
+Khūr		IR	Fars	27.646	54.344	7
+Khoroshiv		UA	Zhytomyr Oblast	50.595	28.445	7
+Kharp		RU	Yamalo-Nenets	66.801	65.808	7
+Khoshk Bījār		IR	Gilan Province	37.374	49.758	7
+Khapar		IN	Maharashtra	21.533	73.931	7
+Khūrīn		IR	Tehran	35.403	51.639	7
+Khaira		IN	Delhi	28.594	76.970	7
+Kharsāwān		IN	Jharkhand	22.791	85.831	7
+Khubāsh		SA	Najran Region	17.556	44.748	7
+Kherlīganj		IN	Rajasthan	24.881	76.668	7
+Khamharia		IN	Chhattisgarh	20.976	82.251	7
+Khan Pur Dhani		IN	Delhi	28.710	77.283	7
+Khore		IN	Jammu and Kashmir	32.823	74.511	7
+Khārās		PS	West Bank	31.615	35.042	7
+Khaliapāli		IN	Odisha	21.364	83.616	7
+Khuda Alisher		IN	Chandigarh	30.775	76.812	7
+Khemis Sahel		MA	Tanger-Tetouan-Al Hoceima	35.253	-6.080	7
+Khandyga		RU	Sakha	62.653	135.566	7
+Khamārī		IN	Maharashtra	21.427	80.234	7
+Khūr		IR	Isfahan	33.775	55.083	7
+Khorostkiv		UA	Ternopil	49.214	25.920	7
+Khaur		IN	Jammu and Kashmir	32.603	74.809	7
+Khvoynaya		RU	Novgorod Oblast	58.897	34.512	7
+Khadan Khak		PK	Balochistan	30.752	67.711	7
+Khoramdasht		IR	Qazvin Province	35.927	49.515	7
+Khān Laq		IR	North Khorasan	37.427	57.939	7
+Khāndbāra		IN	Maharashtra	21.306	74.044	7
+Khairī		IN	Madhya Pradesh	22.598	80.392	6
+Khatiguda		IN	Odisha	19.238	82.788	6
+Khu Vực Chín		VN	Can Tho City	10.063	105.763	6
+Khalmion		KG	Batken	40.212	71.633	6
+Khūmeh Zār		IR	Fars	30.009	51.578	6
+Khlevnoye		RU	Lipetsk Oblast	52.195	39.089	6
+Khet Rop Mueang		TH	Prachin Buri	14.062	101.361	6
+Khadzhalmakhi		RU	Dagestan	42.420	47.182	6
+Khori Kalān		IN	Haryana	28.215	76.881	6
+Khabary		RU	Altai Krai	53.627	79.537	6
+Khojaly		AZ	Khojaly	39.914	46.792	6
+Khabez		RU	Karachayevo-Cherkesiya Republic	44.044	41.770	6
+Khūsh Rūdpey		IR	Māzandarān	36.370	52.565	6
+Khūsf		IR	South Khorasan Province	32.781	58.890	6
+Khor		IN	Madhya Pradesh	24.592	74.815	6
+Kharkhari		IN	Jharkhand	23.778	86.239	6
+Khardi		IN	Maharashtra	19.588	73.382	6
+Kharijapikon		IN	Assam	26.033	90.667	6
+Khurba		RU	Khabarovsk	50.407	136.883	6
+Khandūd		AF	Badakhshan	36.951	72.318	6
+Khaya Mnandi		ZA	Eastern Cape	-33.826	25.454	6
+Kharjā		JO	Irbid	32.660	35.888	5
+Khambra on Nakodar Road		IN	Punjab	31.274	75.557	5
+Khrenovoye		RU	Voronezh Oblast	51.118	40.290	5
+Khātūnābād		IR	Kerman	30.008	55.421	5
+Kharach		IN	Gujarat	21.454	72.916	5
+Khpob Ateav		KH	Kandal	11.063	105.190	5
+Kharbav		IN	Maharashtra	19.297	72.996	5
+Khoshkrūd		IR	Markazi	35.399	50.334	5
+Khutir-Mykhaylivskyi		UA	Sumy	52.048	33.945	5
+Kharbathā al Mişbāḩ		PS	West Bank	31.885	35.072	5
+Khājeh Nafas		IR	Golestan	36.994	54.095	5
+Khojasan		AZ	Baki	40.413	49.769	5
+Khotran		IN	Punjab	31.201	75.801	5
+Khanbaniara		BD	Dhaka Division	23.782	90.184	5
+Khomutovka		RU	Kursk Oblast	51.921	34.562	5
+Khamamatyurt		RU	Dagestan	43.608	46.501	5
+Khomutovo		RU	Irkutsk Oblast	52.466	104.403	5
+Khvorostyanka		RU	Samara Oblast	52.611	48.960	5
+Kharājī		IR	Hormozgan	27.403	57.237	5
+Khat Hti Ya Ywar Thit		MM	Yangon	16.885	95.846	5
+Khomutovo		RU	Oryol oblast	52.852	37.441	5
+Khilchiān		IN	Punjab	31.552	75.172	5
+Khotiv		UA	Kyiv Oblast	50.331	30.468	5
+Khvastovichi		RU	Kaluga Oblast	53.468	35.093	5
+Khatukay		RU	Adygeya Republic	45.191	39.663	5
+Khislavichi		RU	Smolensk Oblast	54.187	32.158	4
+Khu Vực Hai		VN	Can Tho City	10.098	105.714	4
+Khorosheve		UA	Kharkiv	49.852	36.228	4
+Kholmogory		RU	Arkhangelskaya	64.228	41.651	4
+Khūr		IR	Alborz Province	36.015	50.706	4
+Kholm		RU	Novgorod Oblast	59.267	32.850	4
+Khokhol		RU	Voronezh Oblast	51.569	38.758	4
+Khotynets		RU	Oryol oblast	53.129	35.397	4
+Khoshk-e Sarā		IR	Māzandarān	36.632	51.457	4
+Khudādia		BD	Dhaka Division	24.099	90.568	4
+Khyriv		UA	Lviv	49.535	22.853	4
+Khāneh Zenyān		IR	Fars	29.672	52.148	4
+Kholm		RU	Novgorod Oblast	57.149	31.182	4
+Khirbat Abū Falāḩ		PS	West Bank	32.017	35.301	4
+Khunzakh		RU	Dagestan	42.543	46.706	4
+Khánh Lộc		VN	Hà Tĩnh Province	18.443	105.741	4
+Khumalag		RU	North Ossetia–Alania	43.240	44.475	4
+Khayega		KE	Kakamega County	0.209	34.771	4
+Khorlovo		RU	Moscow Oblast	55.333	38.814	4
+Khazar		RU	Dagestan	41.997	48.333	4
+Kholm-Zhirkovskiy		RU	Smolensk Oblast	55.511	33.487	4
+Khlong Khuean		TH	Chachoengsao	13.790	101.164	4
+Khojavend		AZ	Khojavend	39.795	47.112	4
+Khatassy		RU	Sakha	61.906	129.633	4
+Khovu-Aksy		RU	Republic of Tyva	51.133	93.713	4
+Khuchni		RU	Dagestan	41.951	47.949	4
+Khokhryaki		RU	Udmurtiya Republic	56.916	53.322	4
+Khūsheh Mehr-e Khūjeh Mīr		IR	East Azerbaijan	37.310	46.140	4
+Khovīs		IR	Khuzestan	32.029	48.274	4
+Kheẕerlū		IR	East Azerbaijan	37.431	45.959	4
+Khôr Angar		DJ	Obock	12.387	43.335	4
+Khursā		PS	West Bank	31.482	35.017	3
+Khsach Andaet		KH	Kratie	12.252	105.867	3
+Khomanani		ZA	Mpumalanga	-24.838	31.310	3
+Khūzī		IR	Fars	27.448	52.973	3
+Khawāsa		IN	Madhya Pradesh	21.705	79.438	3
+Khenejīn		IR	Markazi	34.756	49.532	3
+Khryashchevka		RU	Samara Oblast	53.812	49.092	3
+Khatanga		RU	Krasnoyarsk Krai	71.980	102.471	3
+Kharlu		RU	Karelia	61.809	30.938	3
+Khandagayty		RU	Republic of Tyva	50.733	92.076	3
+Kholmy		UA	Chernihiv Oblast	51.871	32.597	3
+Khambi-Irze		RU	Chechnya	43.235	45.453	3
+Khymchyn		UA	Ivano-Frankivsk	48.380	25.148	3
+Kheivani		GE	Abkhazia	43.384	40.044	3
+Khelyulya		RU	Karelia	61.739	30.689	3
+Kha Naung Ywar Ma		MM	Yangon	16.703	96.183	3
+Khodz’		RU	Adygeya Republic	44.510	40.714	3
+Khāledābād		IR	Isfahan	33.701	51.988	3
+Khānīman		IR	Fars	30.349	52.243	3
+Khimār		YE	Shabwah	14.320	46.739	3
+Kha Lauk Chaik		MM	Yangon	16.841	96.063	3
+Khobi		GE	Samegrelo and Zemo Svaneti	42.317	41.900	3
+Khoronk		AM	Armavir	40.136	44.247	3
+Kharājī		IR	Chaharmahal and Bakhtiari	32.093	50.831	3
+Kholqābād		IR	Razavi Khorasan	36.393	59.635	3
+Kholmske		UA	Odesa	45.759	29.228	3
+Khosūyeh		IR	Fars	28.543	54.388	3
+Kharbathā Banī Ḩārith		PS	West Bank	31.945	35.072	3
+Khurampur		IN	Punjab	31.051	75.471	3
+Khowy		IR	Chaharmahal and Bakhtiari	32.343	50.665	3
+Khebda		RU	Dagestan	42.445	46.552	3
+Khonmoh		IN	Jammu and Kashmir	34.058	74.950	3
+Khesht Sar		IR	Māzandarān	36.613	52.198	3
+Kha Laung Ywa Ma		MM	Yangon	16.602	95.905	3
+Khūjīn		IR	Ardabil Province	37.595	48.553	3
+Khān Sāhib		IN	Jammu and Kashmir	33.933	74.657	3
+Kholodna Balka		UA	Odesa	46.606	30.584	3
+Khlibodarske		UA	Odesa	46.485	30.594	3
+Khabarovsk Vtoroy		RU	Khabarovsk	48.438	135.130	3
+Khawhai		IN	Mizoram	23.378	93.128	3
+Kholbon		RU	Zabaykalskiy (Transbaikal) Kray	51.900	116.250	3
+Khonjesht		IR	Fars	30.653	52.671	2
+Khokhlovo		RU	Vologda Oblast	59.149	37.400	2
+Khomutets		UA	Poltava	50.061	33.720	2
+Khāneh-ye Barq-e Mojarlū		IR	East Azerbaijan	37.305	46.021	2
+Khūnān		IR	Qazvin Province	35.790	50.089	2
+Khulimsunt		RU	Khanty-Mansia	62.863	61.644	2
+Khiv		RU	Dagestan	41.755	47.931	2
+Khān Amīr		IR	East Azerbaijan	37.779	45.992	2
+Khalāzīr		IR	Tehran	35.608	51.362	2
+Khvatovka		RU	Saratov Oblast	52.352	46.563	2
+Khotin		UA	Sumy	51.080	34.773	2
+Kheyrābād		IR	Markazi	34.140	50.010	2
+Khachpar		AM	Ararat	40.125	44.406	2
+Kholmovka		UA	Crimea	44.658	33.755	2
+Khallat ad Dār		PS	West Bank	31.497	35.114	2
+Khrabrovo		RU	Kaliningrad Oblast	54.897	20.580	2
+Khakhea		BW	Ngwaketsi	-24.690	23.494	2
+Khankendi		AZ	Xankǝndi	39.818	46.753	2
+Khojārhāt		BD	Khulna Division	23.228	89.197	2
+Khalkoútsion		GR	Attica	38.333	23.732	2
+Khingansk		RU	Jewish Autonomous Oblast	49.129	131.198	2
+Khātūnābād		IR	Isfahan	32.661	51.789	2
+Khudumelapye		BW	Kweneng	-23.883	24.750	2
+Khirbat Abu Tulūl		IL	Southern District	31.142	34.914	2
+Khrebtovaya		RU	Irkutsk Oblast	56.703	104.249	2
+Khudoyelanskoye		RU	Irkutsk Oblast	54.704	99.630	2
+Khalaf-e Mosallam		IR	Khuzestan	32.117	48.242	2
+Kheyr Rūd Kenār		IR	Māzandarān	36.613	51.560	2
+Khriatska		UA	Chernivtsi	48.166	26.187	2
+Khodosy		BY	Mogilev	53.927	31.479	2
+Khosrow Shīrīn		IR	Fars	30.900	52.005	2
+Khowrābād		IR	Qom Province	34.511	50.958	2
+Khndzoresk		AM	Syunik	39.513	46.431	2
+Khomārlū		IR	East Azerbaijan	39.159	47.033	2
+Khanjyan		AM	Armavir	40.187	43.977	2
+Khashtarak		AM	Tavush	40.937	45.182	2
+Kha Yan Wa		MM	Yangon	16.840	96.002	2
+Kharagauli		GE	Imereti	42.021	43.198	2
+Khyzha		UA	Zakarpattia	48.109	23.208	2
+Kharpāda		IN	Maharashtra	18.836	73.094	2
+Khrestivka		UA	Kherson	46.401	33.718	2
+Kharmanān		IR	Isfahan	32.783	50.993	2
+Khūndāb		IR	Isfahan	33.131	50.898	2
+Khondāb		IR	Zanjan	36.264	48.493	2
+Kholodnaia-Rech’ka		GE	Abkhazia	43.359	40.152	2
+Khoroshe		UA	Luhansk	48.624	38.848	2
+Khizi		AZ	Xızı	40.908	49.075	2
+Kheyrābād		IR	Fars	29.666	52.181	2
+Khutir		UA	Kirovohrad	48.792	31.664	2
+Khonkholoy		RU	Buryatiya Republic	51.130	108.227	2
+Khvalovo		RU	Leningradskaya Oblast'	59.948	32.737	2
+Khiliomódhi		GR	Peloponnese	37.810	22.870	2
+Khoteshiv		UA	Volyn	51.718	24.802	2
+Khorramābād		IR	Razavi Khorasan	36.652	57.564	1
+Kharābeh Amīn		IR	Razavi Khorasan	36.505	59.352	1
+Khudlovo		UA	Zakarpattia	48.586	22.478	1
+Kholodne		UA	Donetsk	48.030	38.064	1
+Khrystoforivka		UA	Dnipropetrovsk	47.983	33.094	1
+Kham Pīch		IR	Isfahan	33.302	50.445	1
+Khāmesān		IR	Kurdistan Province	34.983	47.098	1
+Khantau		KZ	Zhambyl	44.226	73.794	1
+Kharitonovo		RU	Arkhangelskaya	61.401	47.498	1
+Khallat an Nu‘mān		PS	West Bank	31.717	35.242	1
+Khallat Ḩamāmah		PS	West Bank	31.722	35.192	1
+Khallat al Mayyah		PS	West Bank	31.442	35.143	1
+Kholopenichi		BY	Minsk	54.517	28.956	1
+Khāşābād		IR	East Azerbaijan	37.907	45.937	1
+Khodosivka		UA	Kyiv Oblast	50.272	30.523	1
+Kha Yaik Kha Ni		MM	Yangon	16.537	96.201	1
+Khozāq		IR	Isfahan	34.031	51.315	1
+Khalaf Ţāḩūneh		IR	Fars	30.005	52.951	1
+Khlibodarivka		UA	Donetsk	47.479	37.401	1
+Khanino		RU	Tula Oblast	54.211	36.623	1
+Khākrīz		IR	Hamadan Province	34.782	48.084	1
+Khal’ch		BY	Homyel’ Voblasc’	52.564	31.136	1
+Kholodnyy		RU	Magadan Oblast	62.713	147.910	1
+Khachaghbyur		AM	Gegharkunik	40.168	45.693	1
+Khorājpur		IN	Uttar Pradesh	28.819	77.437	1
+Khreshchatytske		UA	Donetsk	47.233	37.927	1
+Khīvalī		IR	Golestan	37.072	54.706	1
+Khrestyteleve		UA	Cherkasy	49.726	32.519	1
+Khriashchuvate		UA	Luhansk	48.517	39.425	1
+Khvāchekīn		IR	Gilan Province	37.378	49.650	1
+Kha Yan Gyi		MM	Yangon	16.825	96.004	1
+Khandowa		PK	Punjab	32.743	72.735	1
+Kholmok		UA	Zakarpattia	48.566	22.265	1
+Khindakh		RU	Dagestan	42.401	46.969	1
+Khorgos		KZ	Zhetysu Region	44.223	80.385	1
+Khatsyezhyna		BY	Minsk	53.909	27.307	1
+Khoroshe		UA	Dnipropetrovsk	48.553	36.474	1
+Khmeliv		UA	Sumy	50.887	33.483	1
+Khuzhir		RU	Irkutsk Oblast	53.194	107.340	1
+Khaliavyn		UA	Chernihiv Oblast	51.597	31.297	1
+Khānkūk		IR	South Khorasan Province	34.031	58.110	1
+Khosrowābād		IR	Tehran	35.751	51.700	1
+Khalīlābād		IR	Razavi Khorasan	34.791	59.851	1
+Khallat Şāliḩ		PS	West Bank	31.420	35.115	1
+Khoshk Esţalkh		IR	Gilan Province	37.437	49.836	1
+Khoroshe Ozero		UA	Chernihiv Oblast	51.098	32.242	1
+Khrystoforivka		UA	Mykolaiv	47.268	32.256	1
+Khāneqāh		IR	East Azerbaijan	37.625	45.822	1
+Khromove		UA	Donetsk	48.601	37.949	1
+Kholtoson		RU	Buryatiya Republic	50.298	103.310	1
+Khafr		IR	Isfahan	30.999	51.483	1
+Khāneqāh-e ‘Olyā		IR	Markazi	34.254	49.350	1
+Khānīān		IR	East Azerbaijan	37.481	45.927	1
+Khāveh		IR	Tehran	35.207	51.728	1
+Khertvisi		GE	Samtskhe-Javakheti	41.478	43.286	1
+Khachik		AM	Vayots Dzor	39.622	45.208	1
+Kholuy		RU	Ivanovo Oblast	56.577	41.867	1
+Khavīrak		IR	Yazd Province	31.800	54.508	1
+Khotianivka		UA	Kyiv Oblast	50.597	30.571	1
+Kharsiky		UA	Poltava	50.268	32.906	1
+Khersónisos		GR	Crete	35.308	25.372	1
+Khazīneh Anbār-e Jadīd		IR	West Azerbaijan	37.120	46.036	1
+Khātūnak		IR	Fars	29.532	52.518	1
+Khowsh Āb		IR	Bushehr	29.227	51.120	1
+Khorly		UA	Kherson	46.080	33.297	1
+Khot		AM	Syunik	39.444	46.337	1
+Khreshchatyk		UA	Chernivtsi	48.628	25.743	1
+Khani		RU	Sakha	57.038	121.004	1
+Kholmets		UA	Zakarpattia	48.524	22.386	1
+Khormā Zard		IR	East Azerbaijan	37.418	46.164	1
+Khāndān Qolī		IR	Kurdistan Province	35.695	47.421	1
+Khulo		GE	Adjara	41.645	42.315	1
+Khesht-e Masjed		IR	Gilan Province	37.316	49.749	1
+Khmilnyk		UA	Zakarpattia	48.277	22.885	1
+Khashchevoye		UA	Dnipropetrovsk	48.701	35.340	1
+Khet’agurovi		GE	Shida Kartli	42.208	43.893	1
+Khata Khedi		IN	Madhya Pradesh	23.872	77.290	1
+Khustets		UA	Zakarpattia	48.243	23.479	1
+Khuis		BW		-26.654	21.840	1
+Khoroshky		UA	Poltava	49.978	32.781	1
+Khoroshky		UA	Poltava	50.152	33.285	1
+Khristoforovo		RU	Kirov Oblast	60.899	47.253	1
+Khomeynī Shahr		IR	Hormozgan	26.620	58.033	1
+Kharmandeh		IR	Kerman	29.569	56.697	1
+Khutoro-Hubynykha		UA	Dnipropetrovsk	48.715	35.083	1
+Khūgān		IR	Markazi	33.805	50.157	1
+Khorishki		UA	Poltava	49.367	33.950	1
+Khorishky		UA	Poltava	49.375	33.824	1
+Khosrow Maḩalleh		IR	Gilan Province	38.313	48.845	1
+Kha Naung Upper		MM	Yangon	16.697	96.173	1
+Khnatsakh		AM	Syunik	39.606	46.392	1
+Khoreyver		RU	Nenets	67.422	58.049	1
+Khrushchivka		UA	Cherkasy	49.766	32.239	1
+Khriask		UA	Volyn	51.285	25.886	1
+Kheleturi		RU	Dagestan	42.614	46.224	1
+Khvājeh Karī		IR	Gilan Province	37.814	48.929	1
+Khvosh Havā		IR	Razavi Khorasan	36.507	59.623	1
+Khyttsi		UA	Poltava	50.404	34.001	1
+Kholmovets		UA	Zakarpattia	48.058	23.087	1
+Khartūt		IR	North Khorasan	37.923	56.660	1
+Kholodovka		UA	Crimea	45.052	34.993	1
+Khāneqāh		IR	East Azerbaijan	37.323	46.198	1
+Khylkivka		UA	Poltava	49.779	33.059	1
+Khārpū		NP	Karnali Pradesh	30.047	82.157	1
+Kha Maung		MM	Sagaing Region	25.991	95.508	1
+Kharkivtsi		UA	Poltava	50.268	32.583	1
+Khvājeh Karī Maḩalleh		IR	Gilan Province	37.881	48.919	1
+Khmelnytske		UA	Sevastopol City	44.545	33.654	1
+Khiitola		RU	Karelia	61.239	29.691	1
+Khorosnytsia		UA	Lviv	49.828	23.273	1
+Khela		IN	Punjab	31.039	75.691	1
+Khalvat		IR	West Azerbaijan	36.846	46.375	1
+Kha Naung		MM	Yangon	16.707	96.189	1
+Khāk Mardān		IR	West Azerbaijan	38.394	45.078	1
+Khalitākhāli		BD	Dhaka Division	23.831	90.256	1
+Khorintsy		RU	Sakha	60.663	121.446	1
+Khashm ad Daraj		PS	West Bank	31.416	35.239	1
+Kharaula		GE	Adjara	41.632	42.110	1
+Khāndīzaj		IR	West Azerbaijan	38.437	44.849	1
+Khallat al Lūzah		PS	West Bank	31.674	35.203	1
+Kharkivtsi		UA	Poltava	50.281	33.858	1
+Kharkivtsi		UA	Poltava	50.353	33.182	1
+Khindakh		RU	Dagestan	42.660	46.573	1
+Khoromnoye		RU	Bryansk Oblast	52.069	32.043	1
+Khobeyneh-ye Soflá		IR	Khuzestan	31.176	48.515	1
+Khvoshchivka		UA	Poltava	49.737	33.285	1
+Khāneh Sarā		IR	Gilan Province	37.005	50.465	1
+Kharkivka		UA	Cherkasy	49.017	30.309	1
+Khndzorut		AM	Vayots Dzor	39.553	45.405	1
+Khaddamari		NG	Borno State	11.926	13.231	0
+Khadīr		AF	Daykundi	33.922	65.934	0
+Khaen Dong		TH	Buriram	15.325	103.133	0
+Khairiahmandah		ID	Riau	0.021	103.498	0
+Kham Khuean Kaeo		TH	Yasothon	15.652	104.309	0
+Kham Muang		TH	Kalasin	16.929	103.635	0
+Kham Ta Kla		TH	Sakon Nakhon	17.852	103.757	0
+Kham Thale So		TH	Nakhon Ratchasima	14.961	101.948	0
+Khamcha-i		TH	Mukdahan	16.578	104.420	0
+Khamir		YE	Omran	15.988	43.954	0
+Khamyāb		AF	Jowzjan	37.528	65.758	0
+Khanewal		PK	Punjab	30.302	71.932	0
+Khanpur		IN	Gujarat	23.284	73.682	0
+Khanāşir		SY	Aleppo	35.782	37.499	0
+Khao Chaison		TH	Phatthalung	7.461	100.134	0
+Khao Chakan		TH	Sa Kaeo	13.653	102.088	0
+Khao Chamao		TH	Rayong	12.976	101.685	0
+Khao Khitchakut		TH	Chanthaburi	12.805	102.115	0
+Khao Kho		TH	Phetchabun	16.658	101.022	0
+Khao Phanom		TH	Krabi	8.265	99.051	0
+Khaplu		PK	Gilgit-Baltistan	35.162	76.334	0
+Kharytonivka		UA	Zhytomyr Oblast	50.285	29.019	0
+Khawr Maksar		YE	Aden	12.812	45.033	0
+Khawrah		YE	Shabwah	14.432	46.154	0
+Khaybar		SA	Medina Region	25.713	39.280	0
+Khayr Kōṯ		AF	Paktika	32.854	68.450	0
+Khayrān		YE	Ḩajjah	16.022	43.379	0
+Khe Tre		VN	Thừa Thiên Huế Province	16.169	107.718	0
+Khelvachauri		GE	Adjara	41.585	41.673	0
+Khemarat		TH	Ubon Ratchathani	16.043	105.218	0
+Khian Sa		TH	Surat Thani	8.843	99.199	0
+Khima		RU	Chechnya	42.655	45.853	0
+Khinj		AF	Panjshir	35.429	69.735	0
+Khinjān		AF	Baghlan	35.589	68.901	0
+Khirbat Ghazālah		SY	Daraa	32.734	36.205	0
+Khirbat Tīn Nūr		SY	Homs	34.701	36.557	0
+Khirbat al Ma‘azzah		SY	Tartus	34.805	36.001	0
+Khliehriat		IN	Meghalaya	25.358	92.366	0
+Khlong Hat		TH	Sa Kaeo	13.451	102.299	0
+Khlong Hoi Khong		TH	Songkhla	6.899	100.389	0
+Khlong Khlung		TH	Kamphaeng Phet	16.216	99.719	0
+Khlong Lan		TH	Kamphaeng Phet	16.203	99.320	0
+Khlong Thom		TH	Krabi	7.938	99.145	0
+Kho Wang		TH	Yasothon	15.370	104.352	0
+Khoa		LA	Phôngsali	21.078	102.506	0
+Khok Charoen		TH	Lopburi	15.379	100.817	0
+Khok Pho		TH	Pattani	6.731	101.096	0
+Khok Pho Chai		TH	Khon Kaen	16.084	102.399	0
+Khok Samrong		TH	Lopburi	15.066	100.722	0
+Khok Si Suphan		TH	Sakon Nakhon	17.045	104.276	0
+Khok Sung		TH	Sa Kaeo	13.839	102.622	0
+Khon San		TH	Chaiyaphum	16.613	101.919	0
+Khon Sawan		TH	Chaiyaphum	15.932	102.281	0
+Khong		TH	Nakhon Ratchasima	15.444	102.329	0
+Khong Chai		TH	Kalasin	16.260	103.458	0
+Khong Chiam		TH	Ubon Ratchathani	15.319	105.495	0
+Khonuu		RU	Sakha	66.455	143.223	0
+Khotimsk		BY	Mogilev	53.408	32.579	0
+Khovaling		TJ	Khatlon Province	38.342	69.975	0
+Khoái Châu		VN	Hưng Yên Province	20.839	105.978	0
+Khu Khan		TH	Si Sa Ket	14.714	104.198	0
+Khu Mueang		TH	Buriram	15.272	103.002	0
+Khuan Don		TH	Satun	6.788	100.078	0
+Khuan Kalong		TH	Satun	6.845	100.071	0
+Khuan Khanun		TH	Phatthalung	7.735	100.009	0
+Khuan Niang		TH	Songkhla	7.191	100.354	0
+Khudi		NP	Gandaki Pradesh	28.282	84.359	0
+Khudāydād Khēl		AF	Bamyan	35.178	67.688	0
+Khuean Ubonrat		TH	Khon Kaen	16.753	102.632	0
+Khueang Nai		TH	Ubon Ratchathani	15.390	104.551	0
+Khujirt		MN	Övörhangay	46.897	102.769	0
+Khulbisāt		AF	Khowst	33.495	70.006	0
+Khun Han		TH	Si Sa Ket	14.617	104.425	0
+Khun Tan		TH	Chiang Rai	19.834	100.259	0
+Khun Yuam		TH	Mae Hong Son	18.830	97.933	0
+Khura Buri		TH	Phang Nga	9.194	98.415	0
+Khushām		SY	Deir ez-Zor	35.301	40.289	0
+Khwao Sinarin		TH	Surin	15.002	103.592	0
+Khwājah Dū Kōh		AF	Jowzjan	36.829	65.624	0
+Khwājah Ghār		AF	Takhar	37.066	69.421	0
+Khánh Vĩnh		VN	Khanh Hoa	12.284	108.905	0
+Khâm Đức		VN	Da Nang City	15.445	107.793	0
+Khâm Đức	Kham GJuc	VN	Da Nang City	15.445	107.793	0
+Khākirān		AF	Zabul	32.839	67.074	0
+Khān Arnabah		SY	Quneitra	33.184	35.892	0
+Khānaqāh		AF	Jowzjan	36.863	66.167	0
+Khānaqāh		AF	Takhar	36.626	69.537	0
+Khōshāmand		AF	Paktika	32.686	68.238	0
+Khōshī		AF	Logar	33.999	69.216	0
+Khūgyāṉī		AF	Kandahar	31.563	66.581	0

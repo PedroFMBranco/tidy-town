@@ -1,0 +1,2474 @@
+Shanghai	Gaa Ding	CN	Shanghai	31.222	121.458	24874
+Cairo	Gahire	EG	Cairo	30.063	31.250	9607
+New York City	Ga-no-no	US	New York	40.714	-74.006	8804
+Jakarta	Gakarto	ID	Jakarta	-6.215	106.845	8540
+Hanoi	Ganoj	VN	Hanoi	21.024	105.841	8054
+Hong Kong	Gankong	HK		22.278	114.175	7396
+Singapore	Garden City	SG		1.290	103.850	5639
+Guiyang	gayiyaniግ	CN	Guizhou	26.583	106.717	4506
+Jaipur	Gajpuro	IN	Rajasthan	26.920	75.788	3046
+Kaohsiung	Gaosjun	TW	Takao	22.616	120.313	2738
+Kaohsiung	Gaosyongshih	TW	Takao	22.616	120.313	2738
+Kaohsiung	Gaoxiong	TW	Takao	22.616	120.313	2738
+Kaohsiung	Gaoxiongshi	TW	Takao	22.616	120.313	2738
+Kaohsiung	gao xiong	TW	Takao	22.616	120.313	2738
+Kaohsiung	gao xiong fu	TW	Takao	22.616	120.313	2738
+Kaohsiung	gao xiong shi	TW	Takao	22.616	120.313	2738
+Kaohsiung	gaosyung si	TW	Takao	22.616	120.313	2738
+Gazipur		BD	Dhaka Division	23.998	90.422	2675
+Gazipur	gajipura	BD	Dhaka Division	23.998	90.422	2675
+Gazipur	gajipuru	BD	Dhaka Division	23.998	90.422	2675
+Gazipur	gazipura	BD	Dhaka Division	23.998	90.422	2675
+Gazipur	gaziፑri	BD	Dhaka Division	23.998	90.422	2675
+Gujranwala	Gajranvala	PK	Punjab	32.156	74.187	2511
+Gaziantep		TR	Gaziantep	37.059	37.383	2222
+Gaziantep	Gazi-Ayintap	TR	Gaziantep	37.059	37.383	2222
+Gaziantep	Gaziantepa	TR	Gaziantep	37.059	37.383	2222
+Gaziantep	Gaziantepas	TR	Gaziantep	37.059	37.383	2222
+Gaziantep	Gaziantepo	TR	Gaziantep	37.059	37.383	2222
+Gaziantep	Gazijantehp	TR	Gaziantep	37.059	37.383	2222
+Gaziantep	Gazijantep	TR	Gaziantep	37.059	37.383	2222
+Gaziantep	gaji'antepa	TR	Gaziantep	37.059	37.383	2222
+Gaziantep	gajiantepeu	TR	Gaziantep	37.059	37.383	2222
+Gaziantep	gajiyantepa	TR	Gaziantep	37.059	37.383	2222
+Gaziantep	gaziantepi	TR	Gaziantep	37.059	37.383	2222
+Gaziantep	gaziyaniteፕ	TR	Gaziantep	37.059	37.383	2222
+Gaziantep	gaziyantepa	TR	Gaziantep	37.059	37.383	2222
+Gaziantep	gazuiantepu	TR	Gaziantep	37.059	37.383	2222
+Havana	Gavana	CU	Havana	23.133	-82.383	2164
+Havana	Gavanae	CU	Havana	23.133	-82.383	2164
+Havana	Gavane	CU	Havana	23.133	-82.383	2164
+Ganzhou		CN	Jiangxi	25.847	114.933	1977
+Ganzhou	Gan'chzhou	CN	Jiangxi	25.847	114.933	1977
+Ganzhou	Gandzou	CN	Jiangxi	25.847	114.933	1977
+Ganzhou	Gandzov	CN	Jiangxi	25.847	114.933	1977
+Ganzhou	Gang-ciu	CN	Jiangxi	25.847	114.933	1977
+Ganzhou	Gantsjou	CN	Jiangxi	25.847	114.933	1977
+Ganzhou	Ganzhou Shi	CN	Jiangxi	25.847	114.933	1977
+Ganzhou	gan zhou	CN	Jiangxi	25.847	114.933	1977
+Ganzhou	gan zhou shi	CN	Jiangxi	25.847	114.933	1977
+Ganzhou	ganjeou si	CN	Jiangxi	25.847	114.933	1977
+Ganzhou	ganzhww	CN	Jiangxi	25.847	114.933	1977
+Hamburg	Gamburg	DE	Hamburg	53.551	9.993	1974
+Philadelphia	Ga-na-ta-jen-go-na	US	Pennsylvania	39.952	-75.164	1574
+Guilin	Garadskaja akruga Gujlin'	CN	Guangxi	25.280	110.296	1572
+Isfahan	Gabai	IR	Isfahan	32.652	51.675	1547
+Isfahan	Gay	IR	Isfahan	32.652	51.675	1547
+Kawasaki	gawasaki si	JP	Kanagawa	35.521	139.717	1538
+Goiânia	gayaniya	BR	Goiás	-16.679	-49.254	1536
+Kayseri	Gayseri	TR	Kayseri	38.732	35.485	1452
+Guadalajara	gatalajara	MX	Jalisco	20.677	-103.347	1386
+Jamshedpur	Gamsedpur	IN	Jharkhand	22.803	86.185	1339
+Ghāziābād	Gaziabad	IN	Uttar Pradesh	28.665	77.439	1199
+Ghāziābād	Gaziabade	IN	Uttar Pradesh	28.665	77.439	1199
+Ghāziābād	Gaziabatʻ	IN	Uttar Pradesh	28.665	77.439	1199
+Ghāziābād	Gazijabad	IN	Uttar Pradesh	28.665	77.439	1199
+Ghāziābād	gajhiyabad	IN	Uttar Pradesh	28.665	77.439	1199
+Ghāziābād	gajhiyabada	IN	Uttar Pradesh	28.665	77.439	1199
+Ghāziābād	gajiabadeu	IN	Uttar Pradesh	28.665	77.439	1199
+Ghāziābād	gajiyabada	IN	Uttar Pradesh	28.665	77.439	1199
+Ghāziābād	gajiyabada  uttara pradesa	IN	Uttar Pradesh	28.665	77.439	1199
+Ghāziābād	gasiyabad	IN	Uttar Pradesh	28.665	77.439	1199
+Ghāziābād	gazi'abada	IN	Uttar Pradesh	28.665	77.439	1199
+Ghāziābād	gaziyabada	IN	Uttar Pradesh	28.665	77.439	1199
+Ghāziābād	gazuiyabado	IN	Uttar Pradesh	28.665	77.439	1199
+Jiaxing	Ga-hing	CN	Zhejiang	30.752	120.750	1180
+Jabalpur	Gabalpuro	IN	Madhya Pradesh	23.167	79.950	1082
+Jacksonville	Gaksonvilo	US	Florida	30.332	-81.656	1010
+Cebu City	Garin Cebu	PH	Central Visayas	10.317	123.891	965
+Guwahati	Gauhati	IN	Assam	26.184	91.746	962
+Guwahati	Gaukhati	IN	Assam	26.184	91.746	962
+Cancún	gang guan	MX	Quintana Roo	21.174	-86.847	889
+Jalandhar	Galangar	IN	Punjab	31.326	75.579	869
+Wanxian	Gaosuntang	CN	Chongqing	30.816	108.374	860
+Anqing	Ganking	CN	Anhui	30.514	117.047	804
+Okayama	gang shan	JP	Okayama	34.650	133.933	725
+Okayama	gang shan shi	JP	Okayama	34.650	133.933	725
+Zhangjiakou	Ganjakou	CN	Hebei	40.783	114.871	693
+Tabuk	Gabouk	SA	Tabuk Region	28.400	36.572	667
+Glasgow	galasago	GB	Scotland	55.865	-4.258	626
+Gothenburg	Gautaborg	SE	Västra Götaland	57.707	11.967	608
+Kawaguchi	gawaguchi si	JP	Saitama	35.805	139.711	607
+Jamnagar	Gamnagar	IN	Gujarat	22.473	70.067	601
+Kagoshima	gagosima si	JP	Kagoshima	31.567	130.550	595
+Zhangzhou	Gangou	CN	Fujian	24.513	117.656	590
+Jammu	Gamu	IN	Jammu and Kashmir	32.735	74.862	576
+Hamilton	Gamil'tan	CA	Ontario	43.250	-79.850	569
+Hamilton	Gamil'ton	CA	Ontario	43.250	-79.850	569
+Hamilton	Gamilton	CA	Ontario	43.250	-79.850	569
+Jiamusi	Ga-muk-su	CN	Heilongjiang	46.797	130.311	550
+Hannover	Gannovehr	DE	Lower Saxony	52.371	9.733	515
+Hannover	Gannover	DE	Lower Saxony	52.371	9.733	515
+Hannover	Ganover	DE	Lower Saxony	52.371	9.733	515
+Zhangye	Ganzhou	CN	Gansu	38.934	100.452	507
+Zhangye	gan zhou	CN	Gansu	38.934	100.452	507
+Gdańsk	gadanasaka	PL	Pomerania	54.352	18.649	487
+Gdańsk	gadanaska	PL	Pomerania	54.352	18.649	487
+Gdańsk	gadanska	PL	Pomerania	54.352	18.649	487
+The Hague	Gaaga	NL	South Holland	52.077	4.299	474
+Gaya		IN	Bihar	24.797	85.004	474
+Gaya	Gaja	IN	Bihar	24.797	85.004	474
+Halifax	Galifaks	CA	Nova Scotia	44.643	-63.577	472
+Kenitra	gai ni te la	MA	Rabat-Salé-Kénitra	34.261	-6.580	471
+Kanazawa	ganajawa si	JP	Ishikawa	36.600	136.617	466
+Ḩamāh	Gama	SY	Hama	35.132	36.758	461
+Jalgaon	Galgaon	IN	Maharashtra	21.003	75.566	460
+Kashiwa	gasiwa si	JP	Chiba	35.862	139.977	433
+Jiuquan	Gan'sju	CN	Gansu	39.743	98.517	428
+Takamatsu	gao song	JP	Kagawa	34.333	134.050	419
+Takamatsu	gao song shi	JP	Kagawa	34.333	134.050	419
+San Nicolás de los Garza	Garza	MX	Nuevo León	25.742	-100.302	412
+Minneapolis	Gakaabikaang	US	Minnesota	44.980	-93.264	411
+Gaza		PS	Gaza Strip	31.502	34.467	410
+Gaza	Gaaza	PS	Gaza Strip	31.502	34.467	410
+Gaza	Gaesa	PS	Gaza Strip	31.502	34.467	410
+Gaza	Gasa	PS	Gaza Strip	31.502	34.467	410
+Gaza	Gaza City	PS	Gaza Strip	31.502	34.467	410
+Gaza	Gaza by	PS	Gaza Strip	31.502	34.467	410
+Gaza	Gaza-urbo	PS	Gaza Strip	31.502	34.467	410
+Gaza	Gazae	PS	Gaza Strip	31.502	34.467	410
+Gaza	Gazza	PS	Gaza Strip	31.502	34.467	410
+Gaza	Gazze	PS	Gaza Strip	31.502	34.467	410
+Gaza	gaja	PS	Gaza Strip	31.502	34.467	410
+Gaza	gaja sahara	PS	Gaza Strip	31.502	34.467	410
+Gaza	gaja siti	PS	Gaza Strip	31.502	34.467	410
+Gaza	gajha	PS	Gaza Strip	31.502	34.467	410
+Gaza	gaza sahira	PS	Gaza Strip	31.502	34.467	410
+Gaomi		CN	Shandong	36.383	119.753	392
+Gauriganj		IN	Uttar Pradesh	26.208	81.693	390
+Gauriganj	Gaurigandzh	IN	Uttar Pradesh	26.208	81.693	390
+Gauriganj	gao li gan ni	IN	Uttar Pradesh	26.208	81.693	390
+Gauriganj	gauligeoji	IN	Uttar Pradesh	26.208	81.693	390
+Gauriganj	gauriganja	IN	Uttar Pradesh	26.208	81.693	390
+Okazaki	gang qi	JP	Aichi	34.950	137.167	385
+Okazaki	gang qi shi	JP	Aichi	34.950	137.167	385
+Iaşi	Galata	RO	Iași County	47.167	27.600	379
+Takasaki	gao qi	JP	Gunma	36.333	139.017	373
+Takasaki	gao qi shi	JP	Gunma	36.333	139.017	373
+Al Qadarif	Gadaref	SD	Al Qaḑārif	14.035	35.383	364
+Al Qadarif	Gadarif	SD	Al Qaḑārif	14.035	35.383	364
+Hrodna	Gardinas	BY	Grodnenskaya	53.676	23.829	364
+Hrodna	Garodnja	BY	Grodnenskaya	53.676	23.829	364
+Brahmapur	Ganjam	IN	Odisha	19.312	84.793	357
+Kawagoe	gawago-e si	JP	Saitama	35.909	139.485	355
+Takatsuki	gao gui	JP	Osaka	34.848	135.617	354
+Takatsuki	gao gui shi	JP	Osaka	34.848	135.617	354
+Honolulu	Gana-Rura	US	Hawaii	21.307	-157.858	351
+Honolulu	Gana-ruru	US	Hawaii	21.307	-157.858	351
+Honolulu	Ganalulu	US	Hawaii	21.307	-157.858	351
+Honolulu	Ganaruro	US	Hawaii	21.307	-157.858	351
+Honolulu	Ganaruru	US	Hawaii	21.307	-157.858	351
+Ḩadā’iq al Qubbah	Garden City	EG	Cairo	30.088	31.284	340
+Kaesŏng	Gaeseong	KP	Kaesong	37.971	126.554	338
+Kaesŏng	gaeseongsi	KP	Kaesong	37.971	126.554	338
+Kaesŏng	gaeseongteuggeubsi	KP	Kaesong	37.971	126.554	338
+Qazvin	Gazvin	IR	Qazvin Province	36.269	50.004	334
+Qazvin	gazuvuin	IR	Qazvin Province	36.269	50.004	334
+Kochi	gao zhi	JP	Kochi	33.550	133.533	332
+Kochi	gao zhi shi	JP	Kochi	33.550	133.533	332
+Ganja		AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Gaencae	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Gaendz	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Gaendzjae	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Ganca	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Gandja	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Gandza	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Gandzak	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Gandzha	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Gandzhe	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Ganga	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Ganjak	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Ganjay	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Ganzha	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Ganҷa	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Gändzjä	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Gändž	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	gaja	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	ganija	AZ	Gǝncǝ	40.682	46.361	331
+Kaech’ŏn	gaecheon	KP	South Pyongan	39.701	125.893	320
+Kasugai	gaseugai si	JP	Aichi	35.248	136.972	309
+Gatineau		CA	Quebec	45.477	-75.702	300
+Gatineau	Gatino	CA	Quebec	45.477	-75.702	300
+Gatineau	gatynw	CA	Quebec	45.477	-75.702	300
+Gandhinagar		IN	Gujarat	23.217	72.683	293
+Gandhinagar	Gandinagar	IN	Gujarat	23.217	72.683	293
+Gandhinagar	gandhinagara	IN	Gujarat	23.217	72.683	293
+Gandhinagar	gandhinagaram	IN	Gujarat	23.217	72.683	293
+Gandhinagar	gandinagaru	IN	Gujarat	23.217	72.683	293
+Gandhinagar	ganjinagaru	IN	Gujarat	23.217	72.683	293
+Gaozhou		CN	Guangdong	21.920	110.857	292
+Gaozhou	Gaochzhou	CN	Guangdong	21.920	110.857	292
+Gaozhou	gao zhou	CN	Guangdong	21.920	110.857	292
+Gebze	gai bu ze	TR	Kocaeli	40.803	29.431	281
+Gagnoa		CI	Goh-Djiboua	6.132	-5.951	277
+Gagnoa	Gan'oa	CI	Goh-Djiboua	6.132	-5.951	277
+Gagnoa	Ganjoa	CI	Goh-Djiboua	6.132	-5.951	277
+Gagnoa	gagano'a	CI	Goh-Djiboua	6.132	-5.951	277
+Gagnoa	gaganoya	CI	Goh-Djiboua	6.132	-5.951	277
+Gagnoa	gagnwa	CI	Goh-Djiboua	6.132	-5.951	277
+Gagnoa	gaigano'a	CI	Goh-Djiboua	6.132	-5.951	277
+Gagnoa	ganyoa	CI	Goh-Djiboua	6.132	-5.951	277
+Gagnoa	ganyowa	CI	Goh-Djiboua	6.132	-5.951	277
+Gagnoa	ganywa	CI	Goh-Djiboua	6.132	-5.951	277
+Guantánamo	gawanitanamo	CU	Guantánamo Province	20.144	-75.209	273
+Kakogawachō-honmachi	gakogawa si	JP	Hyōgo	34.769	134.829	272
+Gelsenkirchen	gai er sen ji xing	DE	North Rhine-Westphalia	51.505	7.097	270
+Gent	Gaent	BE	Flanders	51.050	3.717	265
+Gent	Gand	BE	Flanders	51.050	3.717	265
+Gent	Gandavum	BE	Flanders	51.050	3.717	265
+Gent	Gandawa	BE	Flanders	51.050	3.717	265
+Gent	Gande	BE	Flanders	51.050	3.717	265
+Gent	Gant	BE	Flanders	51.050	3.717	265
+Gent	Gante	BE	Flanders	51.050	3.717	265
+Gent	Ganti	BE	Flanders	51.050	3.717	265
+Minato City	gang qu	JP	Tokyo	35.658	139.751	260
+Gajuwaka		IN	Andhra Pradesh	17.700	83.217	259
+Gajuwaka	Gajuuaka	IN	Andhra Pradesh	17.700	83.217	259
+Gajuwaka	gajuraaka	IN	Andhra Pradesh	17.700	83.217	259
+Gajuwaka	gajuvaka	IN	Andhra Pradesh	17.700	83.217	259
+Gajuwaka	gajwwaka	IN	Andhra Pradesh	17.700	83.217	259
+Gasteiz / Vitoria		ES	Basque Country	42.850	-2.673	257
+Qarchak	Garchak	IR	Tehran	35.429	51.578	252
+Gāndhīdhām		IN	Gujarat	23.083	70.133	248
+Gāndhīdhām	Gandi Dham	IN	Gujarat	23.083	70.133	248
+Gāndhīdhām	Gandkhidkham	IN	Gujarat	23.083	70.133	248
+Gaborone		BW	Gaborone	-24.655	25.909	246
+Gaborone	Gabaroneh	BW	Gaborone	-24.655	25.909	246
+Gaborone	Gaberones	BW	Gaborone	-24.655	25.909	246
+Gaborone	Gaberones Village	BW	Gaborone	-24.655	25.909	246
+Gaborone	Gaberono	BW	Gaborone	-24.655	25.909	246
+Gaborone	Gaboronas	BW	Gaborone	-24.655	25.909	246
+Gaborone	gabolone	BW	Gaborone	-24.655	25.909	246
+Gaborone	gaboroni	BW	Gaborone	-24.655	25.909	246
+Gaborone	gabwrwn	BW	Gaborone	-24.655	25.909	246
+Halle (Saale)	Galle	DE	Saxony-Anhalt	51.482	11.979	238
+Sri Ganganagar	Ganganagar	IN	Rajasthan	29.920	73.875	238
+Garland		US	Texas	32.913	-96.639	237
+Garland	Garland i Texas	US	Texas	32.913	-96.639	237
+Garland	Garlanda	US	Texas	32.913	-96.639	237
+Garland	Garlandas	US	Texas	32.913	-96.639	237
+Garland	Garlend	US	Texas	32.913	-96.639	237
+Garland	gallaendeu	US	Texas	32.913	-96.639	237
+Garland	garalainda	US	Texas	32.913	-96.639	237
+Garland	garalamda	US	Texas	32.913	-96.639	237
+Garland	garalenda	US	Texas	32.913	-96.639	237
+Garland	garalyanda	US	Texas	32.913	-96.639	237
+Garland	garando	US	Texas	32.913	-96.639	237
+Garland	garlnd  tgzas	US	Texas	32.913	-96.639	237
+Garland	garlyand	US	Texas	32.913	-96.639	237
+Jiayuguan	Ga-uk-guang	CN	Gansu	39.811	98.286	232
+Kasukabe	gaseukabe si	JP	Saitama	35.983	139.750	230
+Kanchipuram	gan ji bu lei mu	IN	Tamil Nadu	12.835	79.700	222
+Galaţi		RO	Galați County	45.437	28.050	218
+Galaţi	Galac	RO	Galați County	45.437	28.050	218
+Galaţi	Galacis	RO	Galați County	45.437	28.050	218
+Galaţi	Galacz	RO	Galați County	45.437	28.050	218
+Galaţi	Galats	RO	Galați County	45.437	28.050	218
+Galaţi	Galatz	RO	Galați County	45.437	28.050	218
+Galaţi	Galaz	RO	Galați County	45.437	28.050	218
+Galaţi	galatsy	RO	Galați County	45.437	28.050	218
+Galaţi	galaty	RO	Galați County	45.437	28.050	218
+Galaţi	gallachi	RO	Galați County	45.437	28.050	218
+Galaţi	garatsui	RO	Galați County	45.437	28.050	218
+Huntsville	Gantsvill	US	Alabama	34.730	-86.586	215
+Gojra	gajara	PK	Punjab	31.149	72.683	214
+Rochester	Ga-sko-sa-ga	US	New York	43.155	-77.616	210
+Rochester	Gaskosago	US	New York	43.155	-77.616	210
+Kanggye	gang-gye	KP	Chagang	40.969	126.585	210
+Kanggye	gang-gyesi	KP	Chagang	40.969	126.585	210
+Gangneung		KR	Gangwon-do	37.753	128.872	208
+Gangneung	Gangreung	KR	Gangwon-do	37.753	128.872	208
+Gangneung	gangleung	KR	Gangwon-do	37.753	128.872	208
+Gangneung	gangleungsi	KR	Gangwon-do	37.753	128.872	208
+Gandajika		CD	Lomami	-6.745	23.953	208
+Gandajika	Gandazhika	CD	Lomami	-6.745	23.953	208
+Gaoping		CN	Sichuan	30.776	106.103	204
+Gaoping	gao ping	CN	Sichuan	30.776	106.103	204
+Huntington Beach	Gantington-Bich	US	California	33.660	-117.999	202
+Arba Minch	Gantar	ET	South Ethiopia Regional State	6.033	37.550	201
+Garhi Khairo		PK	Sindh	28.057	67.979	193
+Garhi Khairo	Garkhi Khairo	PK	Sindh	28.057	67.979	193
+Hamilton	Gamil'tan	NZ	Waikato Region	-37.783	175.283	192
+Hamilton	Gamil'ton	NZ	Waikato Region	-37.783	175.283	192
+Planaltina	gao yuan	BR	Federal District	-15.618	-47.649	189
+Le Havre	Gaur	FR	Normandy	49.493	0.108	186
+Le Havre	Gavr	FR	Normandy	49.493	0.108	186
+Guna	gana	IN	Madhya Pradesh	24.647	77.311	181
+Hamm	Gamm	DE	North Rhine-Westphalia	51.680	7.821	179
+Garden Grove		US	California	33.774	-117.941	175
+Garden Grove	Garden Grouv	US	California	33.774	-117.941	175
+Garden Grove	Garden Grovas	US	California	33.774	-117.941	175
+Garden Grove	Gardengrove	US	California	33.774	-117.941	175
+Garden Grove	Gardun Grouv	US	California	33.774	-117.941	175
+Garden Grove	gadengurobu	US	California	33.774	-117.941	175
+Garden Grove	gadeungeulobeu	US	California	33.774	-117.941	175
+Garden Grove	gardena grobha	US	California	33.774	-117.941	175
+Garden Grove	gardn grww  kalyfrnya	US	California	33.774	-117.941	175
+Karaman	Garaman	TR	Karaman	37.181	33.215	175
+Kamakura	gamakula si	JP	Kanagawa	35.311	139.547	173
+Gadag-Betageri		IN	Karnataka	15.417	75.617	173
+Gadag-Betageri	Gadag-Betigeri	IN	Karnataka	15.417	75.617	173
+Gadag		IN	Karnataka	15.430	75.630	173
+Ramat Gan	Gan	IL	Tel Aviv	32.082	34.811	172
+Takaoka	gao gang	JP	Toyama	36.750	137.017	170
+Takaoka	gao gang shi	JP	Toyama	36.750	137.017	170
+Đồng Xoài	gajaunga khu'a'i	VN	Dong Nai	11.535	106.883	168
+Đồng Xoài	gajon'ga khva'i	VN	Dong Nai	11.535	106.883	168
+Hollywood	Galivud	US	California	34.098	-118.327	168
+Garissa		KE	Garissa County	-0.453	39.646	163
+Garissa	Gaarisa	KE	Garissa County	-0.453	39.646	163
+Garissa	Garisa	KE	Garissa County	-0.453	39.646	163
+Garissa	galisa	KE	Garissa County	-0.453	39.646	163
+Garissa	garysa	KE	Garissa County	-0.453	39.646	163
+Garissa	garysa  knya	KE	Garissa County	-0.453	39.646	163
+Haarlem	Garlem	NL	North Holland	52.381	4.637	163
+Gweru	gaveru	ZW	Midlands Province	-19.450	29.817	158
+Kawanishi	gawanisi si	JP	Hyōgo	34.817	135.417	155
+Hassan	Gasan	IN	Karnataka	13.007	76.096	155
+Kariya	galiya si	JP	Aichi	34.983	136.983	154
+Garanhuns		BR	Pernambuco	-8.882	-36.502	152
+Garanhuns	Garan'juns	BR	Pernambuco	-8.882	-36.502	152
+Jaranwala	Garanvala	PK	Punjab	31.333	73.419	150
+Huddersfield	Gaddersfild	GB	England	53.649	-1.784	149
+Coquitlam	gao gui lin	CA	British Columbia	49.285	-122.782	149
+Gainesville		US	Florida	29.652	-82.325	145
+Gainesville	Gainesopolis	US	Florida	29.652	-82.325	145
+Gainesville	ga'insabhila	US	Florida	29.652	-82.325	145
+Gainesville	gai en si wei er	US	Florida	29.652	-82.325	145
+Kakamigahara	gakamigahala si	JP	Gifu	35.417	136.867	145
+Godhra	gadhara	IN	Gujarat	22.775	73.615	144
+Heidelberg	Gajdel'berg	DE	Baden-Wurttemberg	49.408	8.691	143
+Ghardaïa	Gardaia	DZ	Ghardaia	32.491	3.673	143
+Ghardaïa	Gardaja	DZ	Ghardaia	32.491	3.673	143
+Ghardaïa	Gardaya	DZ	Ghardaia	32.491	3.673	143
+Ghardaïa	gai er da ye	DZ	Ghardaia	32.491	3.673	143
+Ghardaïa	galeudaia	DZ	Ghardaia	32.491	3.673	143
+Ghardaïa	garidaya	DZ	Ghardaia	32.491	3.673	143
+Ghardaïa	garudaia	DZ	Ghardaia	32.491	3.673	143
+Ghazni	Gazna	AF	Ghazni	33.554	68.421	141
+Ghazni	Gazni	AF	Ghazni	33.554	68.421	141
+Ghazni	gazani	AF	Ghazni	33.554	68.421	141
+Ghazni	gazuni	AF	Ghazni	33.554	68.421	141
+Ghazni	gaዝni	AF	Ghazni	33.554	68.421	141
+Gama		BR	Federal District	-16.025	-48.071	139
+Bertoua	Gamane	CM	East	4.577	13.685	138
+Gao		ML	Gao	16.272	-0.045	133
+Gao	Gawo	ML	Gao	16.272	-0.045	133
+Gao	ga'o	ML	Gao	16.272	-0.045	133
+Gao	gaw	ML	Gao	16.272	-0.045	133
+Gao	gayw	ML	Gao	16.272	-0.045	133
+Gloucester	gao luo shi da	GB	England	51.866	-2.243	132
+San Pedro Garza García	García	MX	Nuevo León	25.662	-100.403	132
+San Pedro Garza García	Garza Garcia	MX	Nuevo León	25.662	-100.403	132
+Garut		ID	West Java	-7.245	107.921	132
+Garut	Garoet	ID	West Java	-7.245	107.921	132
+Kadoma	gadoma si	JP	Osaka	34.738	135.574	132
+Colchester	gao che shi da	GB	England	51.889	0.904	130
+Gapan		PH	Central Luzon	15.307	120.946	130
+Guelmim	gai lei min	MA	Guelmim-Oued Noun	28.987	-10.057	129
+Gaojing		CN	Shanghai	31.322	121.475	128
+Gaojing	Gaoczin	CN	Shanghai	31.322	121.475	128
+Gaojing	gao jing	CN	Shanghai	31.322	121.475	128
+Guntakal	gantalaka	IN	Andhra Pradesh	15.171	77.362	126
+Gashua		NG	Yobe State	12.874	11.041	126
+Kastamonu	Gastʻampol	TR	Kastamonu	41.378	33.775	126
+Kastamonu	Gastʻemuni	TR	Kastamonu	41.378	33.775	126
+Ağrı	Garagilise	TR	Ağrı	39.715	43.040	124
+Ağrı	Garakʻilise	TR	Ağrı	39.715	43.040	124
+Göttingen	gatingen	DE	Lower Saxony	51.534	9.932	122
+Hartford	Gartford	US	Connecticut	41.764	-72.685	121
+Heilbronn	Gajl'bronn	DE	Baden-Wurttemberg	49.140	9.221	121
+Gangāpur		IN	Rajasthan	26.472	76.717	120
+Guelma	Galma	DZ	Guelma	36.462	7.426	120
+Guelma	gai lei ma	DZ	Guelma	36.462	7.426	120
+Kakegawa	gakegawa si	JP	Shizuoka	34.767	138.017	118
+Karatsu	galasseu si	JP	Saga	33.443	129.970	118
+Kadoma	Gatooma	ZW	Mashonaland West	-18.333	29.915	117
+Cadiz	Gadeira	ES	Andalusia	36.527	-6.289	117
+Cadiz	Gades	ES	Andalusia	36.527	-6.289	117
+Cadiz	Gadir	ES	Andalusia	36.527	-6.289	117
+Gabela		AO	Kwanza Sul	-10.851	14.380	117
+Taldykorgan	Gavrilovka	KZ	Zhetysu Region	45.016	78.374	117
+Taldykorgan	Gavrilovskoye	KZ	Zhetysu Region	45.016	78.374	117
+Harlem	Garlem	US	New York	40.808	-73.945	116
+Gyumri	gayumari	AM	Shirak	40.793	43.846	115
+Gangavati		IN	Karnataka	15.431	76.529	115
+Gangavati	Gangawati	IN	Karnataka	15.431	76.529	115
+Miami Gardens	Gardens	US	Florida	25.942	-80.246	113
+Kazo	gajo si	JP	Saitama	36.117	139.600	113
+Kasuga	gaseuga si	JP	Fukuoka	33.526	130.461	111
+Gabès		TN	Gabès Governorate	33.881	10.098	110
+Gabès	Gabesas	TN	Gabès Governorate	33.881	10.098	110
+Gabès	Gabis	TN	Gabès Governorate	33.881	10.098	110
+Gabès	gabesa	TN	Gabès Governorate	33.881	10.098	110
+Gabès	gabeseu	TN	Gabès Governorate	33.881	10.098	110
+Gabès	gabesi	TN	Gabès Governorate	33.881	10.098	110
+Gabès	gabesu	TN	Gabès Governorate	33.881	10.098	110
+Ressano Garcia	Garcia	MZ	Maputo Province	-25.443	31.995	110
+Novo Gama	Gama	BR	Goiás	-16.059	-48.039	108
+Shaping	Gaohe	CN	Guangdong	22.770	112.958	108
+Kangnyŏng	ganglyeong	KP	South Hwanghae	37.907	125.510	107
+Sirte	Gasr Zaafran	LY	Surt	31.209	16.589	107
+Jizan	Gazan	SA	Jazan Region	16.889	42.551	105
+Gardez		AF	Paktia	33.597	69.226	104
+Gardez	Gardeyz	AF	Paktia	33.597	69.226	104
+Gardez	Gardiz	AF	Paktia	33.597	69.226	104
+Gardez	garadeza	AF	Paktia	33.597	69.226	104
+Gardez	gardeja	AF	Paktia	33.597	69.226	104
+Gardez	gardeza	AF	Paktia	33.597	69.226	104
+Gardez	garideዝ	AF	Paktia	33.597	69.226	104
+Gardez	garudezu	AF	Paktia	33.597	69.226	104
+Gangu Chengguanzhen		CN	Gansu	34.736	105.326	104
+Gangu Chengguanzhen	Gangu Xian	CN	Gansu	34.736	105.326	104
+Gangu Chengguanzhen	Ganu Chehnguan'zhen	CN	Gansu	34.736	105.326	104
+Gangu Chengguanzhen	gan gu cheng guan zhen	CN	Gansu	34.736	105.326	104
+Gangu Chengguanzhen	gan gu xian	CN	Gansu	34.736	105.326	104
+Turgutlu	Gasapa	TR	Manisa	38.495	27.700	103
+Jishou	gan zhou	CN	Hunan	28.319	109.733	102
+Kani	gani si	JP	Gifu	35.404	137.056	102
+Kallang	Ga-laahng	SG		1.333	103.867	101
+Albany	Ga-isch-ti-nic	US	New York	42.653	-73.756	101
+Albany	Gaasch-tinick	US	New York	42.653	-73.756	101
+Albany	Gaishtinic	US	New York	42.653	-73.756	101
+Kanoya	ganoya si	JP	Kagoshima	31.383	130.850	101
+Vasco da Gama	Gama	IN	Goa	15.396	73.816	100
+Gangtok		IN	Sikkim	27.326	88.612	100
+Gangtok	Gangtoka	IN	Sikkim	27.326	88.612	100
+Gangtok	Gangtokas	IN	Sikkim	27.326	88.612	100
+Gangtok	gagatoka	IN	Sikkim	27.326	88.612	100
+Gangtok	gan tuo ke	IN	Sikkim	27.326	88.612	100
+Gangtok	ganatoka	IN	Sikkim	27.326	88.612	100
+Gangtok	gangataka	IN	Sikkim	27.326	88.612	100
+Gangtok	gangatok	IN	Sikkim	27.326	88.612	100
+Gangtok	gangatoka	IN	Sikkim	27.326	88.612	100
+Gangtok	gangtokeu	IN	Sikkim	27.326	88.612	100
+Gangtok	gannteakk	IN	Sikkim	27.326	88.612	100
+Gangtok	gantoka	IN	Sikkim	27.326	88.612	100
+Gangtok	gantoku	IN	Sikkim	27.326	88.612	100
+Guercif	Garsif	MA	Fes-Meknes	34.226	-3.354	99
+Gambēla		ET	Gambela	8.250	34.583	98
+Gambēla	Gambeila	ET	Gambela	8.250	34.583	98
+Gambēla	Gambela Post	ET	Gambela	8.250	34.583	98
+Gambēla	Gambele	ET	Gambela	8.250	34.583	98
+Gambēla	Gambella	ET	Gambela	8.250	34.583	98
+Kameoka	game-oka si	JP	Kyoto	35.000	135.583	97
+Kars	Gars	TR	Kars Province	40.598	43.085	97
+Dogonbadan	Gachsaran	IR	Kohgiluyeh and Boyer-Ahmad	30.359	50.798	97
+Río Gallegos	Gallegos	AR	Santa Cruz	-51.625	-69.252	96
+Kamisu	gamiseu si	JP	Ibaraki	35.897	140.667	95
+Gafsa		TN	Gafsa	34.425	8.784	95
+Gafsa	Gafsah	TN	Gafsa	34.425	8.784	95
+Gafsa	Gafso	TN	Gafsa	34.425	8.784	95
+Gafsa	gafasa	TN	Gafsa	34.425	8.784	95
+Gafsa	gafusa	TN	Gafsa	34.425	8.784	95
+Gafsa	gapeusa	TN	Gafsa	34.425	8.784	95
+Gafsa	gaphasa	TN	Gafsa	34.425	8.784	95
+Gafsa	gaፋsa	TN	Gafsa	34.425	8.784	95
+Kanuma	ganuma si	JP	Tochigi	36.550	139.733	95
+Gjakovë	gajakobhe	XK	Gjakova	42.380	20.431	94
+Gjakovë	gajakove	XK	Gjakova	42.380	20.431	94
+Gambat		PK	Sindh	27.352	68.522	94
+Gambat	Gampat	PK	Sindh	27.352	68.522	94
+García		MX	Nuevo León	25.801	-100.586	94
+Harlow	Garlov	GB	England	51.777	0.112	93
+Modi‘in Makkabbim Re‘ut	Gane Modi'in	IL	Central District	31.894	35.015	93
+Galle		LK	Southern Province	6.046	80.210	93
+Galle	Gale	LK	Southern Province	6.046	80.210	93
+Galle	Galla	LK	Southern Province	6.046	80.210	93
+Galle	gala	LK	Southern Province	6.046	80.210	93
+Galle	gali	LK	Southern Province	6.046	80.210	93
+Galle	galy	LK	Southern Province	6.046	80.210	93
+Hastings	Gastings	GB	England	50.856	0.580	93
+Ga-Rankuwa		ZA	North West	-25.617	27.995	91
+Gaoyou		CN	Jiangsu	32.789	119.442	91
+Gaoyou	Gaoyou Shi	CN	Jiangsu	32.789	119.442	91
+Gaoyou	Gaoyou Zhen	CN	Jiangsu	32.789	119.442	91
+Gaoyou	gao you	CN	Jiangsu	32.789	119.442	91
+Gaoyou	gao you shi	CN	Jiangsu	32.789	119.442	91
+Gaoyou	gao you zhen	CN	Jiangsu	32.789	119.442	91
+Çankırı	Gangra Germanicopolis	TR	Çankırı	40.600	33.615	91
+Gatchina		RU	Leningradskaya Oblast'	59.576	30.128	90
+Gatchina	Gatchyna	RU	Leningradskaya Oblast'	59.576	30.128	90
+Gatchina	Gatcina	RU	Leningradskaya Oblast'	59.576	30.128	90
+Gatchina	Gatcsina	RU	Leningradskaya Oblast'	59.576	30.128	90
+Gatchina	Gatczyna	RU	Leningradskaya Oblast'	59.576	30.128	90
+Gatchina	Gatschina	RU	Leningradskaya Oblast'	59.576	30.128	90
+Gatchina	Gatsjina	RU	Leningradskaya Oblast'	59.576	30.128	90
+Gatchina	Gattjina	RU	Leningradskaya Oblast'	59.576	30.128	90
+Gatchina	Gattschina	RU	Leningradskaya Oblast'	59.576	30.128	90
+Gatchina	Gattsina	RU	Leningradskaya Oblast'	59.576	30.128	90
+Gatchina	Gattsjina	RU	Leningradskaya Oblast'	59.576	30.128	90
+Gatchina	gachina	RU	Leningradskaya Oblast'	59.576	30.128	90
+Gantang		CN	Hunan	27.438	111.973	89
+Gantang	Gantangpu	CN	Hunan	27.438	111.973	89
+Takayama	gao shan	JP	Gifu	36.133	137.250	88
+Takayama	gao shan shi	JP	Gifu	36.133	137.250	88
+Takasago	gao sha	JP	Hyōgo	34.763	134.792	88
+Qaraçuxur	Garachukhur	AZ	Baki	40.397	49.974	87
+Qaraçuxur	Garadzuchur	AZ	Baki	40.397	49.974	87
+Citrus Heights	gan ju gao de	US	California	38.707	-121.281	87
+Kashiwazaki	gasiwajaki si	JP	Niigata	37.367	138.550	86
+Gbarnga	gabaranaga	LR	Bong County	6.995	-9.471	86
+Galway		IE	Connacht	53.272	-9.051	86
+Galway	Gaillimh	IE	Connacht	53.272	-9.051	86
+Galway	Galway - Gaillimh	IE	Connacht	53.272	-9.051	86
+Galway	Galway city	IE	Connacht	53.272	-9.051	86
+Gamboru		NG	Borno State	12.373	14.207	85
+Gamboru	Gambaru	NG	Borno State	12.373	14.207	85
+Gamboru	Gambaru Ngala	NG	Borno State	12.373	14.207	85
+Gamboru	Gamboru Ngala	NG	Borno State	12.373	14.207	85
+Galesong		ID	South Sulawesi	-5.317	119.366	83
+Havířov	Gavirsov	CZ	Moravian-Silesian Region	49.780	18.437	83
+Havířov	Gavirzhau	CZ	Moravian-Silesian Region	49.780	18.437	83
+Havířov	Gavirzhov	CZ	Moravian-Silesian Region	49.780	18.437	83
+Halifax	Galifaks	GB	England	53.717	-1.850	83
+Gosport	gaspwrt	GB	England	50.795	-1.129	82
+Gandakha		PK	Balochistan	28.011	67.850	81
+Gandakha	Gandaka	PK	Balochistan	28.011	67.850	81
+Gandakha	Gandakna	PK	Balochistan	28.011	67.850	81
+Gamagōri		JP	Aichi	34.833	137.233	80
+Gamagōri	Gamagori-chhi	JP	Aichi	34.833	137.233	80
+Gamagōri	gamagoli si	JP	Aichi	34.833	137.233	80
+Gamagōri	gamagwry	JP	Aichi	34.833	137.233	80
+Gamagōri	gamagwry  aychy	JP	Aichi	34.833	137.233	80
+Gualeguaychú	gavelegava'icu	AR	Entre Rios	-33.008	-58.518	79
+Kashiba	gasiba si	JP	Nara	34.535	135.709	78
+Vanadzor	Garakʻlis	AM	Lori	40.807	44.497	78
+Colón	gao lang	PA	Colón	9.360	-79.900	78
+Hasselt	Gasselt	BE	Flanders	50.931	5.338	78
+Gateshead		GB	England	54.962	-1.602	78
+Gateshead	Gateshead-on-Tyne	GB	England	54.962	-1.602	78
+Gateshead	gai ci hei de	GB	England	54.962	-1.602	78
+Gary		US	Indiana	41.593	-87.346	77
+Gary	gairi	US	Indiana	41.593	-87.346	77
+Gare		FR	Île-de-France	48.833	2.375	76
+Gävle		SE	Gävleborg	60.675	17.142	75
+Gävle	Gaefle	SE	Gävleborg	60.675	17.142	75
+Gävle	Gaevle	SE	Gävleborg	60.675	17.142	75
+Gävle	Gäfle	SE	Gävleborg	60.675	17.142	75
+Gävle	gabhale	SE	Gävleborg	60.675	17.142	75
+Gävle	gawlے	SE	Gävleborg	60.675	17.142	75
+Gobernador Gálvez	Galvez	AR	Santa Fe	-33.030	-60.640	75
+Gastonia		US	North Carolina	35.262	-81.187	75
+Gastonia	Gastonija	US	North Carolina	35.262	-81.187	75
+Gastonia	gaeseutonia	US	North Carolina	35.262	-81.187	75
+Gastonia	gasutonia	US	North Carolina	35.262	-81.187	75
+Gbadolite	gabadola'ita	CD	Nord-Ubangi	4.279	21.003	74
+Gbadolite	gabadorite	CD	Nord-Ubangi	4.279	21.003	74
+Gandia		ES	Valencia	38.967	-0.183	74
+Gandia	Gandie	ES	Valencia	38.967	-0.183	74
+Gandia	Gandija	ES	Valencia	38.967	-0.183	74
+Kasama	gasama si	JP	Ibaraki	36.383	140.267	74
+Gaspar		BR	Santa Catarina	-26.931	-48.959	73
+Gaspar	gasapar	BR	Santa Catarina	-26.931	-48.959	73
+Kiryat Gat	Gat	IL	Southern District	31.610	34.764	72
+Gouda	Gauda	NL	South Holland	52.017	4.708	72
+Gouda	Gaudanum	NL	South Holland	52.017	4.708	72
+Gouda	ga'uda	NL	South Holland	52.017	4.708	72
+Gulfport	Galfport	US	Mississippi	30.367	-89.093	72
+Gulfport	Galfporta	US	Mississippi	30.367	-89.093	72
+Gulfport	galfpwrt  mysysypy	US	Mississippi	30.367	-89.093	72
+Gulfport	garufupoto	US	Mississippi	30.367	-89.093	72
+Vila Nova de Gaia	Gaia	PT	Porto	41.124	-8.612	71
+Halmstad	Gal'mstad	SE	Halland	56.674	12.857	70
+Kadirli	Gars	TR	Osmaniye	37.374	36.096	70
+Kadirli	Gars Bazar	TR	Osmaniye	37.374	36.096	70
+Kadirli	Gars Pʻazar	TR	Osmaniye	37.374	36.096	70
+Kadirli	Gars Zyulgadrie	TR	Osmaniye	37.374	36.096	70
+Kadirli	Gars-Ziwlgatrie	TR	Osmaniye	37.374	36.096	70
+Goya	gaya	AR	Corrientes	-29.140	-59.263	70
+Wenjiang	Gaoxian	CN	Sichuan	28.388	104.563	68
+Gaithersburg		US	Maryland	39.143	-77.201	67
+Gaithersburg	Gaithersburgum	US	Maryland	39.143	-77.201	67
+Gaithersburg	gai se si bao	US	Maryland	39.143	-77.201	67
+Gaoliu		CN	Shandong	36.800	118.500	67
+Gama		AO	Bengo	-8.568	13.476	66
+Gamping Lor		ID	Yogyakarta	-7.796	110.326	66
+Ganshui		CN	Chongqing	28.742	106.711	66
+Ganshui	Ganshui Zhen	CN	Chongqing	28.742	106.711	66
+Ganshui	gan shui	CN	Chongqing	28.742	106.711	66
+Ganshui	gan shui zhen	CN	Chongqing	28.742	106.711	66
+Harlingen	Garlingen	US	Texas	26.191	-97.696	66
+Gangārāmpur		IN	West Bengal	25.401	88.530	65
+Ganda		AO	Benguela	-13.016	14.635	65
+Ganta		LR	Nimba	7.235	-8.984	64
+Ganta	Gahnpa	LR	Nimba	7.235	-8.984	64
+Garbsen		DE	Lower Saxony	52.420	9.603	63
+Garbsen	Garbseno	DE	Lower Saxony	52.420	9.603	63
+Garbsen	Garbzen	DE	Lower Saxony	52.420	9.603	63
+Garbsen	garbzn	DE	Lower Saxony	52.420	9.603	63
+Gorno-Altaysk	garno-altayaska	RU	Altai	51.961	85.919	63
+Gadwāl		IN	Telangana	16.235	77.796	63
+Kélibia	Gallipia	TN	Nabeul Governorate	36.848	11.094	63
+Hamilton	Gamil'ton	US	Ohio	39.400	-84.561	62
+Gaya		NE	Dosso Region	11.884	3.449	62
+Schwäbisch Gmünd	Gamundia	DE	Baden-Wurttemberg	48.799	9.798	61
+Gaalkacyo		SO	Mudug	6.770	47.431	61
+Gaalkacyo	Gaal Kacyo	SO	Mudug	6.770	47.431	61
+Gaalkacyo	Gaalkayo	SO	Mudug	6.770	47.431	61
+Gaalkacyo	Gal'kajo	SO	Mudug	6.770	47.431	61
+Gaalkacyo	Galcaio	SO	Mudug	6.770	47.431	61
+Gaalkacyo	Galka`yo'	SO	Mudug	6.770	47.431	61
+Gaalkacyo	Galkacyo	SO	Mudug	6.770	47.431	61
+Gaalkacyo	Galkajo	SO	Mudug	6.770	47.431	61
+Gaalkacyo	Galkayo	SO	Mudug	6.770	47.431	61
+Gaalkacyo	Gallacai	SO	Mudug	6.770	47.431	61
+Gaalkacyo	Gallacaio	SO	Mudug	6.770	47.431	61
+Gaalkacyo	galakayo	SO	Mudug	6.770	47.431	61
+Gaalkacyo	galkayw	SO	Mudug	6.770	47.431	61
+Gaalkacyo	garukaiyo	SO	Mudug	6.770	47.431	61
+Gaalkacyo	gaልkayo	SO	Mudug	6.770	47.431	61
+Takaishi	gao shi	JP	Osaka	34.517	135.433	61
+Gardena		US	California	33.888	-118.309	60
+Gardena	Gardina	US	California	33.888	-118.309	60
+Gardena	gadena	US	California	33.888	-118.309	60
+Gardena	gardan	US	California	33.888	-118.309	60
+Gardena	gardana	US	California	33.888	-118.309	60
+Gardena	gardna  kalyfrnya	US	California	33.888	-118.309	60
+Gamonal		ES	Castille and León	42.357	-3.673	60
+Gamonal	Gamonal de Riopico	ES	Castille and León	42.357	-3.673	60
+Gangoh		IN	Uttar Pradesh	29.780	77.263	60
+Huntington Park	Gantington-Park	US	California	33.982	-118.225	59
+Galátsi		GR	Attica	38.017	23.750	59
+Galátsi	Galatsion	GR	Attica	38.017	23.750	59
+Gannan		CN	Heilongjiang	47.920	123.500	59
+Gannan	Gannan Xian	CN	Heilongjiang	47.920	123.500	59
+Gannan	Gannan Zhen	CN	Heilongjiang	47.920	123.500	59
+Gannan	gan nan	CN	Heilongjiang	47.920	123.500	59
+Gannan	gan nan xian	CN	Heilongjiang	47.920	123.500	59
+Gannan	gan nan zhen	CN	Heilongjiang	47.920	123.500	59
+Kamphaeng Phet	Gamphaeng Phet	TH	Kamphaeng Phet	16.483	99.522	59
+Kamphaeng Phet	Gampheang Phet	TH	Kamphaeng Phet	16.483	99.522	59
+Hameln	Gamel'n	DE	Lower Saxony	52.104	9.356	59
+Port Coquitlam	gao gui lin gang	CA	British Columbia	49.266	-122.769	58
+Hardenberg	Gardenberg	NL	Overijssel	52.576	6.619	58
+Garoowe		SO	Nugaal	8.402	48.483	57
+Garoowe	Garoe	SO	Nugaal	8.402	48.483	57
+Garoowe	Garoueh	SO	Nugaal	8.402	48.483	57
+Garoowe	Garove	SO	Nugaal	8.402	48.483	57
+Garoowe	Garoveh	SO	Nugaal	8.402	48.483	57
+Garoowe	Garoway	SO	Nugaal	8.402	48.483	57
+Garoowe	Garowe	SO	Nugaal	8.402	48.483	57
+Garoowe	Garuve	SO	Nugaal	8.402	48.483	57
+Garoowe	galowe	SO	Nugaal	8.402	48.483	57
+Garoowe	garo'oye	SO	Nugaal	8.402	48.483	57
+Garoowe	garoue	SO	Nugaal	8.402	48.483	57
+Gaogou		CN	Jiangsu	34.017	119.189	56
+Gaogou	Gaogou Zhen	CN	Jiangsu	34.017	119.189	56
+Gaogou	gao gou	CN	Jiangsu	34.017	119.189	56
+Gaogou	gao gou zhen	CN	Jiangsu	34.017	119.189	56
+Gapyeong		KR	Gyeonggi-do	37.831	127.511	55
+Gapyeong	Gapyeong County	KR	Gyeonggi-do	37.831	127.511	55
+Gapyeong	Gapyeong-gun	KR	Gyeonggi-do	37.831	127.511	55
+Hamilton	Gamil'ton	GB	Scotland	55.767	-4.033	54
+Okaya	gang gu	JP	Nagano	36.057	138.045	54
+Garhchiroli		IN	Maharashtra	20.181	80.005	54
+Garhchiroli	Gadchiroli	IN	Maharashtra	20.181	80.005	54
+Garhchiroli	Garhchiroh	IN	Maharashtra	20.181	80.005	54
+Gaddi Annaram		IN	Telangana	17.367	78.524	54
+Gaddi Annaram	Gaddiannaram	IN	Telangana	17.367	78.524	54
+Bandar-e Genāveh	Ganaveh	IR	Bushehr	29.579	50.517	53
+Tarhuna	Gasr Tarhuna	LY	Al Marqab	32.435	13.633	52
+La Crosse	Gateway City	US	Wisconsin	43.801	-91.240	52
+Gjilan	gajilana	XK	Gjilan	42.460	21.470	52
+Welwyn Garden City	Garden City	GB	England	51.802	-0.207	52
+Haabersti	Gaabersti	EE	Harjumaa	59.426	24.646	51
+Gangshang		CN	Jiangsu	34.521	118.118	51
+Gallarate		IT	Lombardy	45.660	8.792	50
+Gajraula		IN	Uttar Pradesh	28.846	78.240	50
+Harrisburg	Garrisberg	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	Garysberg	US	Pennsylvania	40.274	-76.884	50
+Galveston		US	Texas	29.301	-94.798	50
+Galveston	Galvestan	US	Texas	29.301	-94.798	50
+Galveston	gaelbeoseuteon	US	Texas	29.301	-94.798	50
+Galveston	galwstwn  tgzas	US	Texas	29.301	-94.798	50
+Galveston	garubesuton	US	Texas	29.301	-94.798	50
+Heidenheim an der Brenz	Gajdengajm-na-Brenci	DE	Baden-Wurttemberg	48.678	10.152	50
+Ghazieh	Gazije	LB	South Governorate	33.517	35.369	50
+Gangākher		IN	Maharashtra	18.970	76.749	50
+Gabú		GW	Gabú	12.280	-14.222	49
+Gaoliang		CN	Chongqing	30.824	108.302	49
+Gao’an		CN	Chongqing	30.290	107.462	49
+Gampengrejo		ID	East Java	-7.764	112.035	49
+Gatak		ID	Central Java	-7.591	110.704	49
+Garmsār		IR	Semnan	35.218	52.341	49
+Gaoliu		CN	Jiangsu	34.317	118.517	48
+Gabrovo		BG	Gabrovo	42.874	25.318	48
+Gādarwāra		IN	Madhya Pradesh	22.924	78.785	48
+Garoua Boulaï		CM	East	5.883	14.550	47
+Ganj Dundwāra		IN	Uttar Pradesh	27.733	78.941	46
+Garhwa		IN	Jharkhand	24.160	83.808	46
+Gavà		ES	Catalonia	41.306	2.001	46
+Gaoua		BF	Sud-Ouest	10.331	-3.182	45
+Gaojia		CN	Chongqing	30.020	107.860	44
+Gaozuo		CN	Jiangsu	33.903	118.040	43
+Gap		FR	Provence-Alpes-Côte d'Azur	44.559	6.079	43
+Garça		BR	São Paulo	-22.211	-49.656	42
+Gallus		DE	Hesse	50.100	8.630	42
+Gay		RU	Orenburg Oblast	51.473	58.452	42
+Gage Park		US	Illinois	41.795	-87.696	41
+Gaurnadi		BD	Barisal Division	22.974	90.224	41
+Garango		BF	Centre-Est	11.800	-0.551	40
+Gangtou		CN	Jiangsu	34.317	118.207	40
+Garges-lès-Gonesse		FR	Île-de-France	48.968	2.398	40
+Gainesville		US	Georgia	34.298	-83.824	39
+Gagny		FR	Île-de-France	48.883	2.533	38
+Gauribidanur		IN	Karnataka	13.611	77.517	38
+Garhmuktesar		IN	Uttar Pradesh	28.787	78.102	37
+Gadsden		US	Alabama	34.014	-86.006	36
+Gariadhar		IN	Gujarat	21.539	71.577	36
+Ganaur		IN	Haryana	29.130	77.018	36
+Garibaldi		BR	Rio Grande do Sul	-29.256	-51.534	35
+Garoua		CM	North	9.301	13.398	35
+Gahanna		US	Ohio	40.019	-82.879	35
+Gallatin		US	Tennessee	36.388	-86.447	34
+Gafargaon		BD	Mymensingh Division	24.432	90.558	34
+Garhākota		IN	Madhya Pradesh	23.779	79.143	33
+Gallaratese		IT	Lombardy	45.496	9.112	33
+Gajendragarh		IN	Karnataka	15.736	75.970	32
+Gandu		BR	Bahia	-13.744	-39.487	32
+Galapagar		ES	Madrid	40.578	-4.004	32
+Garfield		US	New Jersey	40.881	-74.113	32
+Gành Hào		VN	Ca Mau	9.028	105.421	32
+Galesburg		US	Illinois	40.948	-90.371	31
+Ganderkesee		DE	Lower Saxony	53.036	8.545	31
+Ganning		CN	Chongqing	30.669	108.281	31
+Gadhada		IN	Gujarat	21.970	71.578	30
+Gaggenau		DE	Baden-Wurttemberg	48.800	8.333	30
+Garzón		CO	Huila Department	2.196	-75.628	29
+Galdakao		ES	Basque Country	43.231	-2.843	29
+Garh Maharaja		PK	Punjab	30.834	71.905	29
+Gagarin		RU	Smolensk Oblast	55.553	34.997	29
+Garupá		AR	Misiones	-27.483	-55.829	29
+Gangxia		CN	Guangdong	22.540	114.061	29
+Ganderbal		IN	Jammu and Kashmir	34.226	74.775	28
+Garfield Heights		US	Ohio	41.417	-81.606	28
+Garner		US	North Carolina	35.711	-78.614	28
+Gasuba		ET	South Ethiopia Regional State	6.717	37.567	28
+Gangāpur		IN	Maharashtra	19.697	75.010	28
+Gabriel Leyva Solano		MX	Sinaloa	25.662	-108.637	28
+Gaur		NP	Madhesh	26.764	85.277	27
+Gadhinglaj		IN	Maharashtra	16.223	74.350	27
+Garden City		US	Kansas	37.972	-100.873	27
+Garden City		US	Michigan	42.326	-83.331	27
+Gamboma		CG	Plateaux	-1.876	15.864	27
+Gao		BF	Centre-Ouest	11.650	-2.178	26
+Garrafão do Norte		BR	Pará	-1.934	-47.053	26
+Garmisch-Partenkirchen		DE	Bavaria	47.492	11.096	26
+Garbagnate Milanese		IT	Lombardy	45.574	9.075	26
+Ganguwa		IN	Haryana	29.113	75.696	26
+Ganghwa-gun		KR	Incheon	37.747	126.486	26
+Ganei Tikva		IL	Central District	32.060	34.873	25
+Gadkhol		IN	Gujarat	21.644	73.012	25
+Galt		US	California	38.255	-121.300	25
+Gan Yavne		IL	Central District	31.787	34.707	25
+Gauripur		IN	Assam	26.083	89.961	25
+Gajwel		IN	Telangana	17.848	78.683	25
+Gar		CN	Tibet	32.501	80.098	25
+Ganshoren		BE	Brussels Capital	50.871	4.315	25
+Gagarin Shahri		UZ	Jizzakh Region	40.665	68.168	25
+Gądów-Popowice Południowe		PL	Lower Silesia	51.127	16.970	25
+Gaz-e Borkhar		IR	Isfahan	32.805	51.621	24
+Gampola		LK	Central Province	7.164	80.570	24
+Gáldar		ES	Canary Islands	28.147	-15.650	24
+Gantang		CN	Hunan	26.716	109.769	24
+Gaigeturi		KR	Jeju-do	33.464	126.318	24
+Gaoqiao		CN	Chongqing	31.369	108.242	24
+Garopaba		BR	Santa Catarina	-28.023	-48.613	24
+Gālīkesh		IR	Golestan	37.273	55.434	23
+Gallup		US	New Mexico	35.528	-108.743	23
+Gaztambide		ES	Madrid	40.435	-3.715	23
+Garmdarreh		IR	Alborz Province	35.748	51.069	23
+Gabiadji		CI	Bas-Sassandra District	5.023	-6.562	23
+Garden City		US	New York	40.727	-73.634	23
+Gambiran Satu		ID	East Java	-8.394	114.146	23
+Gajowice		PL	Lower Silesia	51.096	17.002	22
+Garston		GB	England	53.333	-2.900	21
+Galūgāh		IR	Māzandarān	36.727	53.809	21
+Galébré		CI	Goh-Djiboua	6.006	-6.294	21
+Garko		NG	Gombe State	10.175	11.165	21
+Gardanne		FR	Provence-Alpes-Côte d'Azur	43.455	5.469	21
+Gazojak		TM	Lebap	41.187	61.404	21
+Gaya		NG	Kano State	11.861	9.003	21
+Gardner		US	Kansas	38.811	-94.927	21
+Gazakh		AZ	Qazax	41.092	45.366	21
+Gaofeng		CN	Chongqing	30.220	107.408	21
+Gainsborough		GB	England	53.383	-0.767	21
+Gardner		US	Massachusetts	42.575	-71.998	20
+Galeras		CO	Sucre Department	9.161	-75.048	20
+Gabane		BW	Kweneng	-24.667	25.782	20
+Gawler		AU	South Australia	-34.603	138.749	20
+Ganvié		BJ	Atlantique	6.464	2.393	20
+Gaeta		IT	Lazio	41.214	13.571	20
+Gazaoua		NE	Maradi Region	13.526	7.914	20
+Galapa		CO	Atlántico	10.897	-74.886	20
+Galatina		IT	Apulia	40.174	18.170	20
+Gaofeng		CN	Chongqing	30.713	108.342	20
+Gannavaram		IN	Andhra Pradesh	16.541	80.802	19
+Gauting		DE	Bavaria	48.069	11.377	19
+Gallipoli		IT	Apulia	40.056	17.991	19
+Gaj		PL	Lower Silesia	51.080	17.040	19
+Gangjia		CN	Chongqing	30.221	107.504	19
+Garches		FR	Île-de-France	48.842	2.182	19
+Gavar		AM	Gegharkunik	40.354	45.124	19
+Gadhra		IN	Jharkhand	22.747	86.245	19
+Gangāpur		IN	Rajasthan	25.220	74.260	19
+Galich		RU	Kostroma Oblast	58.379	42.346	19
+Gautier		US	Mississippi	30.386	-88.612	19
+Garuva		BR	Santa Catarina	-26.027	-48.855	19
+Galappo		TZ	Manyara	-4.267	35.850	19
+Gálvez		AR	Santa Fe	-32.030	-61.221	18
+Gazipaşa		TR	Antalya	36.269	32.318	18
+Gandiaye		SN	Kaolack	14.244	-16.272	18
+Galaat el Andeless		TN	Ariana Governorate	37.063	10.118	18
+Gairtganj		IN	Madhya Pradesh	23.410	78.221	18
+Gaolou		CN	Gansu	34.761	104.677	18
+Gaurela		IN	Chhattisgarh	22.754	81.901	18
+Gämi		TM	Ahal	37.907	58.470	18
+Gämi	Gaemi	TM	Ahal	37.907	58.470	18
+Gatumba		BI	Bujumbura Rural	-3.333	29.250	18
+Gamla Uppsala		SE	Uppsala	59.898	17.634	18
+Gartenstadt		DE	Rheinland-Pfalz	49.459	8.404	18
+Garching		DE	Bavaria	48.249	11.651	18
+Gameleira		BR	Pernambuco	-8.584	-35.387	18
+Gadani		PK	Balochistan	25.119	66.732	18
+Garba Tula		KE	Isiolo County	0.534	38.519	17
+Gavrilov-Yam		RU	Yaroslavl Oblast	57.303	39.853	17
+Garhshankar		IN	Punjab	31.215	76.141	17
+Ga-Malakhe		ZA	KwaZulu-Natal	-30.806	30.335	17
+Gandevi		IN	Gujarat	20.812	72.998	17
+Gadouan		CI	Sassandra-Marahoue	6.656	-6.166	17
+Gargždai		LT	Klaipėda County	55.710	21.394	16
+Gainesville		US	Texas	33.626	-97.133	16
+Gansbaai		ZA	Western Cape	-34.583	19.350	16
+Garwolin		PL	Mazovia	51.897	21.615	16
+Gagny		CI	Bas-Sassandra District	5.049	-6.745	16
+Gaoulou		CI	Bas-Sassandra District	5.033	-6.151	16
+Gatesville		US	Texas	31.435	-97.744	16
+Galliate		IT	Piedmont	45.479	8.698	16
+Gaogu		CN	Chongqing	29.396	108.066	16
+Galanta		SK	Trnava Region	48.190	17.727	15
+Gangolli		IN	Karnataka	13.650	74.671	15
+Ganye		NG	Adamawa	8.435	12.051	15
+Gayéri		BF	Est	12.648	0.493	15
+Gates-North Gates		US	New York	43.165	-77.701	15
+Garot		IN	Madhya Pradesh	24.323	75.652	15
+Găeşti		RO	Dâmbovița County	44.717	25.317	15
+Gammel Virum		DK	Capital Region	55.790	12.470	15
+Gafanha		PT	Aveiro	40.636	-8.713	15
+Garforth		GB	England	53.792	-1.381	15
+Gaspé		CA	Quebec	48.833	-64.482	15
+Garhiyasin		PK	Sindh	27.906	68.512	15
+Gautampura		IN	Madhya Pradesh	22.987	75.519	15
+Gamdi		IN	Gujarat	22.572	72.968	15
+Gandhigram		IN	Tripura	23.892	91.282	15
+Gadabay		AZ	Gadabay District	40.571	45.812	14
+Garacharma		IN	Andaman and Nicobar	11.614	92.704	14
+Gassol		NG	Taraba State	8.535	10.446	14
+Gantt		US	South Carolina	34.800	-82.424	14
+Gadzhiyevo		RU	Murmansk	69.255	33.336	14
+Galatone		IT	Apulia	40.147	18.069	14
+Gaosheng		CN	Chongqing	29.718	105.578	14
+Gandi		NG	Sokoto	12.964	5.743	14
+Ganta		LR	Nimba	7.302	-8.531	14
+Gardendale		US	Alabama	33.660	-86.813	14
+Garhi		IN	Madhya Pradesh	25.045	79.688	14
+Gaotian		CN	Chongqing	28.490	108.841	14
+Gamawa		NG	Bauchi	12.134	10.538	14
+Gaoping		CN	Chongqing	29.841	105.667	14
+Galehdār		IR	Fars	27.660	52.657	13
+Garhi Pūkhta		IN	Uttar Pradesh	29.550	77.309	13
+Gambissar		GM	Upper River	13.317	-13.950	13
+Gandai		IN	Chhattisgarh	21.667	81.100	13
+Galpadar		IN	Gujarat	23.097	70.125	13
+Gamboula		CF	Mambéré-Kadéï	4.118	15.139	13
+Ga-Kgapane		ZA	Limpopo	-23.644	30.223	13
+Garbahaarrey		SO	Gedo	3.329	42.221	13
+Gázi		GR	Crete	35.325	25.067	13
+Gandhinagar		IN	Maharashtra	16.707	74.300	13
+Gaillac		FR	Occitanie	43.902	1.897	13
+Galaosiyo Shahri		UZ	Bukhara	39.857	64.446	13
+Gaildorf		DE	Baden-Wurttemberg	49.000	9.770	13
+Gaffney		US	South Carolina	35.072	-81.650	13
+Gamba		GA	Ogooué-Maritime	-2.650	10.000	13
+Galvarino		CL	Araucania	-38.414	-72.782	12
+Gamarra		CO	Cesar Department	8.323	-73.742	12
+Gardabani		GE	Kvemo Kartli	41.460	45.090	12
+Gänserndorf		AT	Lower Austria	48.339	16.720	12
+Gänserndorf	Gaenserndorf	AT	Lower Austria	48.339	16.720	12
+Gandorhun		SL	Southern Province	7.494	-11.831	12
+Gandorhun		SL	Southern Province	7.555	-11.693	12
+Garrel		DE	Lower Saxony	52.955	8.026	12
+Gangavalli		IN	Tamil Nadu	11.498	78.650	12
+Ganguvārpatti		IN	Tamil Nadu	10.169	77.697	12
+Gavere		BE	Flanders	50.929	3.662	12
+Gander		CA	Newfoundland and Labrador	48.956	-54.616	12
+Gardelegen		DE	Saxony-Anhalt	52.525	11.395	12
+Gagra		GE	Abkhazia	43.279	40.271	12
+Gärtringen		DE	Baden-Wurttemberg	48.642	8.901	12
+Ganjām		IN	Odisha	19.387	85.051	12
+Gaillard		FR	Auvergne-Rhône-Alpes	46.185	6.207	12
+Gaoyan		CN	Chongqing	31.936	108.620	12
+Ganxi		CN	Chongqing	28.981	108.960	12
+Gararu		BR	Sergipe	-9.967	-37.083	12
+Garden City		US	Idaho	43.622	-116.238	12
+Gangelt		DE	North Rhine-Westphalia	50.992	5.998	11
+Gainesville		US	Virginia	38.796	-77.614	11
+Gagarawa		NG	Jigawa State	12.408	9.529	11
+Garðabær		IS	Capital Region	64.089	-21.923	11
+Gamboa		BR	Rio de Janeiro	-22.898	-43.193	11
+Gakulnagar		IN	Tripura	23.712	91.257	11
+Gare		LU	Luxembourg	49.602	6.130	11
+Gardnerville Ranchos		US	Nevada	38.888	-119.741	11
+Gawanē		ET	Āfar	10.167	40.647	11
+Gachancipá		CO	Cundinamarca	4.991	-73.872	11
+Ganki Un		MR	Gorgol	16.214	-13.240	11
+Galena Park		US	Texas	29.734	-95.230	11
+Garagoa		CO	Boyacá	5.082	-73.363	11
+Gaitania		CO	Tolima Department	3.150	-75.817	11
+Gaimersheim		DE	Bavaria	48.807	11.368	11
+Gascoigne		GB	England	51.532	0.083	11
+Gangaikondān		IN	Tamil Nadu	8.858	77.780	11
+Garden Acres		US	California	37.964	-121.229	11
+Gardere		US	Louisiana	30.346	-91.140	11
+Garawol		GM	Upper River	13.417	-13.950	11
+Gariāband		IN	Chhattisgarh	20.633	82.062	11
+Gällivare		SE	Norrbotten	67.134	20.653	10
+Gällivare	Gaellivare	SE	Norrbotten	67.134	20.653	10
+Galmūrtī		IR	Sistan and Baluchestan	27.482	59.447	10
+Gafour		TN	Siliana Governorate	36.320	9.324	10
+Gasperich		LU	Luxembourg	49.586	6.123	10
+Gages Lake		US	Illinois	42.352	-87.983	10
+Gastown		CA	British Columbia	49.285	-123.112	10
+Gabarin		NG	Bauchi	11.109	10.444	10
+Galion		US	Ohio	40.734	-82.790	10
+Gardone Val Trompia		IT	Lombardy	45.691	10.186	10
+Garden Village		CA	British Columbia	49.233	-123.000	10
+Galashiels		GB	Scotland	55.615	-2.807	10
+Gambettola		IT	Emilia-Romagna	44.117	12.337	10
+Gavaravaram		IN	Andhra Pradesh	16.716	81.083	10
+Gahkuch		PK	Gilgit-Baltistan	36.177	73.764	10
+Garadag		SO	Sanaag	9.488	46.867	10
+Gajsinghpur		IN	Rajasthan	29.660	73.440	10
+Ganj Murādābād		IN	Uttar Pradesh	26.957	80.184	10
+Gasparillo		TT	Couva-Tabaquite-Talparo	10.317	-61.426	10
+Garliava		LT	Kaunas	54.821	23.871	10
+Gāndhī Nagar		IN	Tamil Nadu	13.006	80.254	10
+Garstang		GB	England	53.901	-2.774	10
+Garautha		IN	Uttar Pradesh	25.572	79.298	9
+Garneau		CA	Alberta	53.521	-113.513	9
+Ganquan		CN	Gansu	33.442	105.160	9
+Gampaha		LK	Western Province	7.090	79.993	9
+Gamō		JP	Saitama	35.865	139.802	9
+Gaoxin		CN	Guangdong	22.548	113.941	9
+Garden City		US	South Carolina	33.593	-79.009	9
+Gavirate		IT	Lombardy	45.837	8.726	9
+Ganeshpur		IN	Maharashtra	21.150	79.644	9
+Gaúcha do Norte		BR	Mato Grosso	-13.242	-53.080	9
+Gamay		PH	Eastern Visayas	12.385	125.298	9
+Gandhinagar		IN	Tamil Nadu	12.955	79.141	9
+Galaxia Bonito Jalisco		MX	Jalisco	20.505	-103.205	9
+Garadepe		TM	Balkan	38.032	54.034	9
+Galagany		UA	Kyiv City	50.455	30.402	9
+Garden City		US	Georgia	32.114	-81.154	9
+Gao Fa Cheng Chi Yuan		CN	Guangdong	22.523	114.058	9
+Garango		CI	Sassandra-Marahoue	6.963	-5.809	9
+Garrison		US	Maryland	39.406	-76.761	9
+Garching an der Alz		DE	Bavaria	48.135	12.582	9
+Galela		ID	North Maluku	1.823	127.789	9
+Gawān		IN	Uttar Pradesh	28.420	78.352	9
+Garaşsyzlyk		TM		37.392	60.435	9
+Garlasco		IT	Lombardy	45.195	8.923	9
+Gangsha		CN	Guangdong	22.536	114.066	8
+Gateway		US	Florida	26.578	-81.750	8
+Garni		AM	Kotayk	40.119	44.734	8
+Gavardo-Sopraponte		IT	Lombardy	45.589	10.443	8
+Gairaut		FR	Provence-Alpes-Côte d'Azur	43.739	7.262	8
+Garuhapé		AR	Misiones	-26.821	-54.958	8
+Gadamābād		IR	Golestan	37.259	55.146	8
+Gassino Torinese		IT	Piedmont	45.129	7.829	8
+Gado Bravo		BR	Paraíba	-7.583	-35.791	8
+Gastoúni		GR	West Greece	37.850	21.250	8
+Gárdony		HU	Fejér	47.209	18.636	8
+Gazli		UZ	Bukhara	40.131	63.457	8
+Gårdsten		SE	Västra Götaland	57.805	12.029	8
+Gătaia		RO	Timiș County	45.431	21.430	8
+Gattinara		IT	Piedmont	45.613	8.365	8
+Gamharia		IN	Madhya Pradesh	23.860	78.814	8
+Gatundu		KE	Kiambu County	-1.050	36.900	8
+Galmaarden		BE	Flanders	50.754	3.971	8
+Gambolò		IT	Lombardy	45.262	8.858	8
+Garhi Dupatta		PK	Azad Kashmir	34.226	73.615	8
+Gahini		RW	Eastern Province	-1.841	30.482	8
+Garhi Harsāru		IN	Haryana	28.445	76.939	8
+Garabogaz		TM	Balkan	41.540	52.573	8
+Gangadharpur		IN	West Bengal	22.760	88.220	8
+Garden City Park		US	New York	40.741	-73.663	8
+Galliano		US	Louisiana	29.442	-90.299	8
+Garhdiwāla		IN	Punjab	31.741	75.756	8
+Garnet		US	California	33.927	-116.477	8
+Gamhāria		IN	Jharkhand	22.809	86.103	8
+Garbsen-Mitte		DE	Lower Saxony	52.427	9.604	8
+Gaoual		GN	Boké Region	11.750	-13.200	7
+Gali		GE	Abkhazia	42.627	41.736	7
+Gatāb		IR	Māzandarān	36.433	52.659	7
+Ganjia		CN	Gansu	35.401	102.516	7
+Garston		GB	England	51.689	-0.395	7
+Gaoguan		CN	Chongqing	31.849	108.891	7
+Gayduk		RU	Krasnodar Krai	44.785	37.700	7
+Gabaldon		PH	Central Luzon	15.452	121.339	7
+Gandhīsāgar Colony		IN	Madhya Pradesh	24.690	75.567	7
+Garsen		KE	Tana River County	-2.266	40.110	7
+Gaé		SN	Saint-Louis	16.567	-15.450	7
+Gardiners/Meadowbrook		CA	Ontario	44.246	-76.562	7
+Gądów Mały		PL	Lower Silesia	51.119	16.986	7
+Galeana		MX	Nuevo León	24.825	-100.076	7
+Gatton		AU	Queensland	-27.559	152.276	7
+Gargenville		FR	Île-de-France	48.988	1.812	7
+Gavrilov Posad		RU	Ivanovo Oblast	56.559	40.120	7
+Galashki		RU	Ingushetiya Republic	43.117	44.991	7
+Gambetta		FR	Provence-Alpes-Côte d'Azur	43.698	7.252	7
+Garrucha		ES	Andalusia	37.181	-1.823	7
+Galax		US	Virginia	36.661	-80.924	7
+Galūgāh		IR	Māzandarān	36.310	52.626	7
+Galiākot		IN	Rajasthan	23.520	74.020	7
+Gargaliánoi		GR	Peloponnese	37.065	21.638	7
+Gaggiano		IT	Lombardy	45.405	9.035	7
+Ganjiangtou		CN	Gansu	33.927	104.522	7
+Gaillon		FR	Normandy	49.161	1.340	7
+Gangbapleu		CI	Montagnes	7.749	-7.893	7
+Gammertingen		DE	Baden-Wurttemberg	48.252	9.223	7
+Galliera Veneta		IT	Veneto	45.667	11.822	7
+Gaouroubré		CI	Bas-Sassandra District	5.281	-6.246	7
+Gallneukirchen		AT	Upper Austria	48.354	14.416	7
+Gan		CI	Montagnes	7.066	-7.894	7
+Garden Home-Whitford		US	Oregon	45.464	-122.759	7
+Gangkofen		DE	Bavaria	48.437	12.564	7
+Gau-Algesheim		DE	Rheinland-Pfalz	49.957	8.016	7
+Gaspar Hernández		DO	Espaillat Province	19.627	-70.278	7
+Gangaikondān		IN	Tamil Nadu	11.539	79.477	6
+Gangi		IT	Sicily	37.796	14.204	6
+Gália		BR	São Paulo	-22.291	-49.553	6
+Gaolou		CN	Chongqing	30.048	105.979	6
+Garrett		US	Indiana	41.349	-85.136	6
+Garayeri		AZ	Samux	40.787	46.314	6
+Garimellapadu		IN	Telangana	17.539	80.622	6
+Gandomān		IR	Chaharmahal and Bakhtiari	31.866	51.154	6
+Gahrū		IR	Chaharmahal and Bakhtiari	32.003	50.885	6
+Galiléia		BR	Minas Gerais	-18.999	-41.538	6
+Gălăneşti		RO	Suceava	47.917	25.800	6
+Garswood		GB	England	53.489	-2.672	6
+Gandipuram		IN	Tamil Nadu	8.180	77.445	6
+Gannat		FR	Auvergne-Rhône-Alpes	46.100	3.198	6
+Gaoqiao		CN	Gansu	34.095	105.949	6
+Gandra		PT	Porto	41.201	-8.434	6
+Gadebusch		DE	Mecklenburg-Vorpommern	53.702	11.117	6
+Galván		DO	Baoruco Province	18.502	-71.343	6
+Ganges		CA	British Columbia	48.853	-123.500	6
+Garachico		ES	Canary Islands	28.374	-16.763	6
+Garachico		ES	Canary Islands	28.778	-17.765	6
+Gas City		US	Indiana	40.487	-85.613	6
+Galaxia		HK	Wong Tai Sin District	22.341	114.202	6
+Garden City		CA	British Columbia	49.167	-123.122	6
+Gakem		NG	Cross River State	6.770	8.991	6
+Garibaldi Repubblica		IT	Lombardy	45.483	9.191	6
+Gazi		TR	Ağrı	39.725	43.044	6
+Gaiman		AR	Chubut	-43.291	-65.498	6
+Gāvmīshābād		IR	Khuzestan	32.014	48.848	6
+Gadeland		DE	Schleswig-Holstein	54.056	10.025	6
+Gajapatinagaram		IN	Andhra Pradesh	18.279	83.336	6
+Galaxia la Noria		MX	Jalisco	20.457	-103.419	6
+Gauchy		FR	Hauts-de-France	49.828	3.274	6
+Gaurama		BR	Rio Grande do Sul	-27.584	-52.094	6
+Gardnerville		US	Nevada	38.941	-119.750	6
+Gatteo-Sant'Angelo		IT	Emilia-Romagna	44.112	12.391	6
+Gardiner		US	Maine	44.230	-69.775	6
+Gaanderen		NL	Gelderland	51.929	6.346	6
+Gateway		US	Alaska	61.573	-149.241	6
+Gamu		PH	Cagayan Valley	17.050	121.836	6
+Gandino		IT	Lombardy	45.811	9.898	6
+Garrā		IN	Madhya Pradesh	21.809	80.141	6
+Gaboua		CI	Sassandra-Marahoue	7.062	-6.468	6
+Gananoque		CA	Ontario	44.333	-76.166	5
+Găiseni		RO	Giurgiu County	44.515	25.645	5
+Galegos		PT	Braga	41.563	-8.572	5
+Gan		FR	New Aquitaine	43.229	-0.387	5
+Gargeswari		IN	Karnataka	12.239	76.895	5
+Gartenstadt		DE	Schleswig-Holstein	54.093	9.970	5
+Gaoussoukro		CI	Comoé District	5.248	-2.971	5
+Gawler East		AU	South Australia	-34.599	138.763	5
+Galoya Toucouleur		SN	Saint-Louis	16.074	-13.859	5
+Gata de Gorgos		ES	Valencia	38.774	0.085	5
+Garéoult		FR	Provence-Alpes-Côte d'Azur	43.328	6.046	5
+Gabčíkovo		SK	Trnava Region	47.892	17.579	5
+Gârla-Mare		RO	Mehedinți County	44.209	22.775	5
+Gahai		CN	Gansu	34.259	102.368	5
+GaSekhaolelo		ZA	Limpopo	-23.955	28.983	5
+Gazi		KE	Kwale County	-4.424	39.506	5
+Gablitz		AT	Lower Austria	48.229	16.154	5
+Garhi		IN	Rajasthan	23.590	74.148	5
+Ganfeng		CN	Chongqing	29.417	107.007	5
+Gantiadi		GE	Abkhazia	43.381	40.079	5
+Gazahio		CI	Goh-Djiboua	6.244	-6.355	5
+Gaonan		CN	Chongqing	32.133	108.515	5
+Gagliano del Capo		IT	Apulia	39.843	18.370	5
+Gansing		PH	Soccsksargen	6.719	124.653	5
+Gamina		CI	Sassandra-Marahoue	6.968	-6.655	5
+Gambo		CF	Mbomou	4.648	22.263	5
+Gafanha da Encarnação		PT	Aveiro	40.618	-8.733	5
+Garchitorena		PH	Bicol Region	13.880	123.695	5
+Galten		DK	Central Jutland	56.159	9.917	5
+Gammelstad		SE	Norrbotten	65.639	22.011	5
+Gageldonk		NL	North Brabant	51.602	4.739	5
+Gateacre		GB	England	53.383	-2.861	5
+Galicea Mare		RO	Dolj	44.100	23.300	5
+Gavart		IR	Isfahan	32.657	51.818	5
+Gameleiras		BR	Minas Gerais	-15.082	-43.124	5
+Galda de Jos		RO	Alba County	46.183	23.617	5
+Gabino Barreda		MX	Veracruz	18.178	-96.092	5
+Gablingen		DE	Bavaria	48.450	10.817	5
+Gavião Peixoto		BR	São Paulo	-21.839	-48.495	5
+Galston		GB	Scotland	55.601	-4.382	5
+Garoafa		RO	Vrancea	45.783	27.200	5
+Galeville		US	New York	43.090	-76.173	5
+Gatuncillo		PA	Colón	9.245	-79.646	5
+Gabia		CI	Sassandra-Marahoue	6.409	-6.379	5
+Galt		CA	Ontario	43.356	-80.311	5
+Galbiate		IT	Lombardy	45.816	9.379	5
+Gabriola		CA	British Columbia	49.170	-123.850	4
+Gazzada Schianno		IT	Lombardy	45.780	8.833	4
+Gabicce Mare		IT	The Marches	43.965	12.756	4
+Gârbovi		RO	Ialomița County	44.783	26.767	4
+Gabuyan		PH	Davao Region	7.608	125.669	4
+Garal		IN	Assam	26.139	91.607	4
+Gardnertown		US	New York	41.535	-74.070	4
+Gamovo		RU	Perm Krai	57.865	56.106	4
+Gavião		BR	Bahia	-11.471	-39.784	4
+Garwood		US	New Jersey	40.652	-74.323	4
+Gayny		RU	Perm Krai	60.304	54.324	4
+Ga-Josepha		ZA	Mpumalanga	-24.668	31.026	4
+Găneasa		RO	Ilfov	44.492	26.286	4
+Gate Pa		NZ	Bay of Plenty	-37.716	176.139	4
+Gang Mills		US	New York	42.146	-77.112	4
+Gatlinburg		US	Tennessee	35.715	-83.512	4
+Garran		AU	Australian Capital Territory	-35.342	149.108	4
+Gavião		PT	Portalegre	39.464	-7.934	4
+Gambara		IT	Lombardy	45.254	10.294	4
+Gachetá		CO	Cundinamarca	4.819	-73.637	4
+Găneasa		RO	Olt	44.417	24.283	4
+Gambsheim		FR	Grand Est	48.692	7.883	4
+Gąbin		PL	Mazovia	52.398	19.735	4
+Galicea		RO	Vâlcea County	44.917	24.283	4
+Gazibouo		CI	Sassandra-Marahoue	6.368	-6.494	4
+Garden City South		US	New York	40.712	-73.661	4
+Garons		FR	Occitanie	43.768	4.428	4
+Gălbinaşi		RO	Buzău County	45.083	26.917	4
+Garūk		IR	Hormozgan	26.588	57.094	4
+Gádoros		HU	Bekes County	46.667	20.600	4
+Ganges		FR	Occitanie	43.934	3.708	4
+Gandara		PH	Eastern Visayas	12.013	124.812	4
+Gamewell		US	North Carolina	35.869	-81.596	4
+Gabi		PH	Davao Region	7.622	126.092	4
+Gagino		RU	Nizhny Novgorod Oblast	55.231	45.024	4
+Garchizy		FR	Bourgogne-Franche-Comté	47.048	3.096	4
+Garden Ridge		US	Texas	29.635	-98.305	4
+Gagret		IN	Himachal Pradesh	31.658	76.061	4
+Ga-Maotole		ZA	Limpopo	-24.605	30.992	4
+Garbolovo		RU	Leningradskaya Oblast'	60.341	30.496	4
+Gainfarn		AT	Lower Austria	47.963	16.194	4
+Ganztelep		HU	Budapest	47.430	19.227	4
+Gandzak		AM	Gegharkunik	40.323	45.110	4
+Gars		DE	Bavaria	48.154	12.278	4
+Gazzaniga		IT	Lombardy	45.793	9.830	4
+Gallicano nel Lazio		IT	Lazio	41.864	12.835	4
+Găneşti		RO	Mureș County	46.333	24.350	4
+Gayaman		PH	Ilocos	16.014	120.308	4
+Gau-Odernheim		DE	Rheinland-Pfalz	49.785	8.194	4
+Gancedo		AR	Chaco	-27.489	-61.675	4
+Gattières		FR	Provence-Alpes-Côte d'Azur	43.760	7.176	4
+Gay		AM	Armavir	40.084	44.305	4
+Ga-Boelang		ZA	Mpumalanga	-24.599	30.968	4
+Gaziler		TR	Antalya	37.256	31.184	4
+Ga Yet La Mi		MM	Yangon	16.635	95.854	4
+Gaylord		US	Michigan	45.028	-84.675	4
+Ganaoni		CI	Savanes District	9.285	-6.323	4
+Gamba		TZ	Zanzibar North	-5.900	39.300	4
+Gadago		CI	Bas-Sassandra District	6.152	-6.438	4
+Gallardon		FR	Centre-Val de Loire	48.526	1.693	4
+Garobo		CI	Sassandra-Marahoue	6.766	-6.858	4
+Gaziosmanpaşa		TR	Ankara	39.896	32.867	4
+Gattaran		PH	Cagayan Valley	18.062	121.644	4
+Garda		IT	Veneto	45.579	10.718	4
+Gaurain-Ramecroix		BE	Wallonia	50.589	3.488	4
+Gabao		PH	Bicol Region	12.727	123.978	4
+Garino		IT	Piedmont	44.973	7.617	4
+Gaňňaly		TM	Ahal	37.034	60.797	4
+Galbenu		RO	Brăila County	45.217	27.167	4
+Gandzakar		AM	Tavush	40.843	45.161	4
+Gaglianico		IT	Piedmont	45.537	8.078	4
+Gamut		PH	Caraga	8.532	126.241	3
+Gallipolis		US	Ohio	38.810	-82.202	3
+Gatow		DE	State of Berlin	52.483	13.183	3
+Gameleira de Goiás		BR	Goiás	-16.487	-48.646	3
+Gagatli		RU	Dagestan	42.801	46.292	3
+Gagliano Castelferrato		IT	Sicily	37.710	14.535	3
+Gacko		BA	Srpska	43.167	18.535	3
+Gäwers		TM	Ahal	37.794	58.727	3
+Gäwers	Gaewers	TM	Ahal	37.794	58.727	3
+Ganzkertváros		HU	Budapest	47.419	19.215	3
+Gambang		PH	Cordillera	16.750	120.783	3
+Gálvez		ES	Castille-La Mancha	39.702	-4.272	3
+Gang		PH	Autonomous Region in Muslim Mindanao	7.246	124.266	3
+Galyugayevskaya		RU	Stavropol Kray	43.697	44.934	3
+Gayle		JM	Saint Mary Parish	18.326	-77.010	3
+Galena		US	Illinois	42.417	-90.429	3
+Gāv Khāneh		IR	Markazi	34.146	49.724	3
+Garbatka-Letnisko		PL	Mazovia	51.483	21.611	3
+Garāb		IR	Lorestan Province	33.474	47.236	3
+Garešnica		HR	Bjelovar-Bilogora	45.574	16.941	3
+Garnett		US	Kansas	38.281	-95.242	3
+Gastão Vidigal		BR	São Paulo	-20.799	-50.187	3
+Gamlingay		GB	England	52.156	-0.193	3
+Gachnang		CH	Thurgau	47.539	8.853	3
+Gateshead		AU	New South Wales	-32.982	151.692	3
+Gajary		SK	Bratislava Region	48.467	16.933	3
+Gazéhio		CI	Sassandra-Marahoue	6.561	-6.354	3
+Galvão		BR	Santa Catarina	-26.455	-52.686	3
+Gălbinași		RO	Călărași County	44.317	26.419	3
+Gălăţeni		RO	Teleorman County	44.217	25.350	3
+Galatás		GR	Crete	35.499	23.963	3
+Gargas		FR	Provence-Alpes-Côte d'Azur	43.902	5.358	3
+Gaienhofen		DE	Baden-Wurttemberg	47.683	8.983	3
+Gama		CI	Montagnes	7.619	-7.701	3
+Gamaches		FR	Hauts-de-France	49.986	1.556	3
+Gari		RU	Sverdlovsk Oblast	59.431	62.350	3
+Gagoré		CI	Goh-Djiboua	6.049	-5.629	3
+Galston		AU	New South Wales	-33.653	151.047	3
+Gavojdia		RO	Timiș County	45.617	22.017	3
+Gama		CI	Savanes District	9.059	-6.223	3
+Garner		US	Iowa	43.102	-93.602	3
+Garapan		MP	Saipan	15.211	145.720	3
+Gaggi		IT	Sicily	37.860	15.221	3
+Gasny		FR	Normandy	49.092	1.603	3
+Galindo		MX	Querétaro	20.397	-100.098	3
+Garding		DE	Schleswig-Holstein	54.331	8.781	3
+Găiceana		RO	Bacău County	46.333	27.217	3
+Gaißach		DE	Bavaria	47.750	11.583	3
+Gámbara		MX	Michoacán	18.932	-102.113	3
+Gaozhuang		CN	Tianjin	39.269	117.976	3
+Gailingen		DE	Baden-Wurttemberg	47.697	8.756	3
+Gádor		ES	Andalusia	36.953	-2.493	3
+Gamla Stan		SE	Stockholm	59.326	18.073	3
+Gattico		IT	Piedmont	45.707	8.520	3
+Gams		CH	Saint Gallen	47.204	9.442	3
+Gângiova		RO	Dolj	43.900	23.850	3
+Galeana		MX	Michoacán	20.035	-101.572	3
+Gandesa		ES	Catalonia	41.054	0.439	3
+Gassin		FR	Provence-Alpes-Côte d'Azur	43.229	6.585	3
+Galena		US	Kansas	37.076	-94.640	3
+Gallur		ES	Aragon	41.868	-1.316	3
+Gaythorne		AU	Queensland	-27.417	152.983	3
+Gadu		PH	Cagayan Valley	17.629	121.611	3
+Garden Court		US	Pennsylvania	39.953	-75.221	3
+Găleşti		RO	Mureș County	46.517	24.750	3
+Gabon		PH	Ilocos	16.014	120.369	3
+Gaszowice		PL	Silesia	50.109	18.430	3
+Garrison Woods		CA	Alberta	51.013	-114.114	3
+Galaxia la Calera		MX	Puebla	18.999	-98.153	3
+Ganløse		DK	Capital Region	55.791	12.264	3
+Gastonville		US	Pennsylvania	40.257	-79.996	3
+Ganapi		PH	Cagayan Valley	17.202	121.865	3
+Garyville		US	Louisiana	30.056	-90.619	3
+Gambrills		US	Maryland	39.081	-76.658	3
+Galzignano		IT	Veneto	45.308	11.731	3
+Gais		CH	Appenzell Ausserrhoden	47.361	9.454	3
+Gantang		CN	Fujian	26.798	118.936	3
+Gantang		CN	Fujian	26.920	119.633	3
+Gabriel Monteiro		BR	São Paulo	-21.531	-50.555	3
+Găujani		RO	Giurgiu County	43.733	25.700	3
+Gamleby		SE	Kalmar	57.895	16.405	3
+Gazoldo degli Ippoliti		IT	Lombardy	45.200	10.578	3
+Gavoi		IT	Sardinia	40.161	9.195	3
+Gâlgău Almaşului		RO	Sălaj County	47.197	23.325	3
+Galateo		PR	Toa Alta	18.362	-66.259	3
+Gavrilovka Vtoraya		RU	Tambov Oblast	52.877	42.771	3
+Galékro		CI	Lagunes District	5.685	-3.430	3
+Garruchos		BR	Rio Grande do Sul	-28.184	-55.639	3
+Gauharpur		IN	Bihar	25.543	85.235	3
+Gârcov		RO	Olt	43.759	24.616	3
+Gägelow		DE	Mecklenburg-Vorpommern	53.686	11.896	3
+Gägelow	Gaegelow	DE	Mecklenburg-Vorpommern	53.686	11.896	3
+Gan Ner		IL	Northern District	32.529	35.337	3
+Galgon		FR	New Aquitaine	44.991	-0.272	3
+Gara		HU	Bács-Kiskun	46.032	19.043	3
+Garcia Hernandez		PH	Central Visayas	9.614	124.295	3
+Galgahévíz		HU	Pest County	47.617	19.567	3
+Gambellara		IT	Veneto	45.460	11.340	3
+Gammad		PH	Cagayan Valley	17.710	121.744	3
+Garbutt		AU	Queensland	-19.266	146.782	3
+Gălăuţaş		RO	Harghita County	46.912	25.401	3
+Garessio		IT	Piedmont	44.207	8.018	3
+Garlate		IT	Lombardy	45.812	9.400	3
+Galaxídhion		GR	Central Greece	38.381	22.380	3
+Gabi		PH	Central Visayas	10.263	123.961	3
+Gatersleben		DE	Saxony-Anhalt	51.822	11.287	3
+Ganoufla		CI	Sassandra-Marahoue	6.757	-6.104	3
+Gāvmīshābād-e Sharqī		IR	Khuzestan	32.365	48.371	3
+Gallo-Tre Re-Mezzana Corti		IT	Lombardy	45.126	9.122	3
+Gârceni		RO	Vaslui County	46.767	27.283	3
+Gallicano		IT	Tuscany	44.058	10.442	3
+Gaidar		MD	Gagauzia	46.108	28.766	3
+Galátista		GR	Central Macedonia	40.468	23.280	3
+Gaggino		IT	Lombardy	45.808	8.964	3
+Gånghester		SE	Västra Götaland	57.700	13.017	3
+Gabriel Leyva Velázquez		MX	Sinaloa	25.791	-108.563	3
+Gallargues-le-Montueux		FR	Occitanie	43.717	4.167	3
+Gartz		DE	Brandenburg	53.208	14.392	3
+Galva		US	Illinois	41.168	-90.043	3
+Gansé		CI	Zanzan District	8.620	-3.914	3
+Garden View		US	Pennsylvania	41.254	-77.046	3
+Gandrange		FR	Grand Est	49.271	6.125	3
+Gaoniang		CN	Guizhou	26.843	109.179	2
+Gardeja		PL	Pomerania	53.611	18.947	2
+Gappal		PH	Cagayan Valley	16.836	121.822	2
+Ganei Modi'in		PS	West Bank	31.929	35.017	2
+Garaköl		TM	Mary	36.848	62.477	2
+Garaköl	Garakoel	TM	Mary	36.848	62.477	2
+Galatádes		GR	Central Macedonia	40.756	22.281	2
+Galaţii Bistriţei		RO	Bistrița-Năsăud County	46.983	24.400	2
+Galgate		GB	England	53.994	-2.792	2
+Gadung		PH	Autonomous Region in Muslim Mindanao	6.803	124.020	2
+Garland		US	Utah	41.741	-112.162	2
+Gawler South		AU	South Australia	-34.607	138.744	2
+Gaiberg		DE	Baden-Wurttemberg	49.366	8.750	2
+Gambier		US	Ohio	40.376	-82.397	2
+Ganzda		MX	México	19.990	-99.847	2
+Gainneville		FR	Normandy	49.518	0.262	2
+Ganassi		PH	Autonomous Region in Muslim Mindanao	7.827	124.103	2
+Gârbou		RO	Sălaj County	47.150	23.433	2
+Gârcina		RO	Neamț County	46.977	26.346	2
+Gatbo		PH	Bicol Region	13.583	123.383	2
+Gabawan		PH	Mimaropa	12.427	122.013	2
+Garancières		FR	Île-de-France	48.823	1.755	2
+Gaeiras		PT	Leiria	39.374	-9.129	2
+Galeras		MX	Querétaro	20.618	-100.157	2
+Gazimurskiy Zavod		RU	Zabaykalskiy (Transbaikal) Kray	51.550	118.329	2
+Gabao		PH	Bicol Region	12.992	124.017	2
+Gaukönigshofen		DE	Bavaria	49.633	10.000	2
+Garrettsville		US	Ohio	41.284	-81.096	2
+Gachenbach		DE	Bavaria	48.500	11.233	2
+Gavi		IT	Piedmont	44.686	8.807	2
+Galta		IT	Veneto	45.391	12.023	2
+Galtellì		IT	Sardinia	40.385	9.612	2
+Gabas		PH	Eastern Visayas	10.730	124.796	2
+Gambalidio		PH	Bicol Region	13.620	122.891	2
+Găgeşti		RO	Vaslui County	46.333	27.967	2
+Gamut		PH	Caraga	9.004	126.170	2
+Gaylord		US	Minnesota	44.553	-94.221	2
+Gates Mills		US	Ohio	41.518	-81.403	2
+Gasan		PH	Mimaropa	13.324	121.847	2
+Gârbești		RO	Iași County	46.983	27.300	2
+Gachī		IR	Fars	29.497	52.563	2
+Gargnano		IT	Lombardy	45.686	10.659	2
+Garsten		AT	Upper Austria	48.022	14.407	2
+Gameren		NL	Gelderland	51.801	5.204	2
+Galatás		GR	Attica	37.496	23.449	2
+Gabi		PH	Western Visayas	11.596	123.338	2
+Garbagnate Monastero		IT	Lombardy	45.773	9.301	2
+Galiwinku		AU	Northern Territory	-12.028	135.565	2
+Gainza		PH	Bicol Region	13.617	123.142	2
+Gaona		AR	Salta	-25.241	-64.040	2
+Ganyangan		PH	Zamboanga Peninsula	7.679	122.909	2
+Gambais		FR	Île-de-France	48.774	1.672	2
+Gacé		FR	Normandy	48.793	0.296	2
+Gandho		MX	Hidalgo	20.545	-99.688	2
+Gattikon		CH	Zurich	47.284	8.548	2
+Gassville		US	Arkansas	36.283	-92.494	2
+Gartcosh		GB	Scotland	55.888	-4.082	2
+Gakovo		RS	Vojvodina	45.901	19.061	2
+Gau-Bickelheim		DE	Rheinland-Pfalz	49.835	8.021	2
+Găgeni		RO	Prahova	45.022	25.946	2
+Garelochhead		GB	Scotland	56.082	-4.829	2
+Galinhos		BR	Rio Grande do Norte	-5.091	-36.275	2
+Ganado		US	Texas	29.041	-96.514	2
+Gahabli		CI	Montagnes	5.939	-7.475	2
+Gaillan-en-Médoc		FR	New Aquitaine	45.325	-0.955	2
+Galeata		IT	Emilia-Romagna	43.996	11.911	2
+Gamyşlyja		TM	Balkan	38.393	54.017	2
+Galatiní		GR	West Macedonia	40.320	21.551	2
+Ganguvāda		IN	Andhra Pradesh	18.667	84.117	2
+Galgamácsa		HU	Pest County	47.696	19.387	2
+Gambassi Terme		IT	Tuscany	43.536	10.952	2
+Garbów		PL	Lublin	51.355	22.329	2
+Gardone Riviera		IT	Lombardy	45.624	10.567	2
+Galati Mamertino		IT	Sicily	38.032	14.771	2
+Gallo		IT	The Marches	43.786	12.713	2
+Garrovillas		ES	Extremadura	39.711	-6.550	2
+Galesburg		US	Michigan	42.289	-85.418	2
+Gatouo I		CI	Montagnes	6.752	-8.301	2
+Gandy		US	Florida	27.869	-82.616	2
+Galisteo		ES	Extremadura	39.976	-6.268	2
+Gayndah		AU	Queensland	-25.625	151.611	2
+Gârbova		RO	Alba County	45.867	23.733	2
+Gadstrup		DK	Zealand	55.569	12.095	2
+Ganlé		CI	Montagnes	7.666	-7.510	2
+Găinești		RO	Suceava	47.420	25.918	2
+Galșa		RO	Arad County	46.288	21.651	2
+Gallspach		AT	Upper Austria	48.210	13.810	2
+Gambo		CA	Newfoundland and Labrador	48.783	-54.215	2
+Garz		DE	Mecklenburg-Vorpommern	54.318	13.351	2
+Gau-Bischofsheim		DE	Rheinland-Pfalz	49.916	8.273	2
+Gartenstadt		DE	Lower Saxony	52.235	10.506	2
+Gabriel Esquinca		MX	Chiapas	16.941	-93.176	2
+Gate City		US	Virginia	36.638	-82.581	2
+Gablenz		DE	Saxony	51.533	14.667	2
+Gap		US	Pennsylvania	39.987	-76.021	2
+Gabbio-Cereda-Ramate		IT	Piedmont	45.910	8.421	2
+Garafía		ES	Canary Islands	28.817	-17.933	2
+Gaming		AT	Lower Austria	47.929	15.088	2
+Gatteo a Mare		IT	Emilia-Romagna	44.171	12.435	2
+Garcz		PL	Pomerania	54.348	18.102	2
+Gatifla		CI	Sassandra-Marahoue	7.372	-6.515	2
+Gaïtánion		GR	Ionian Islands	37.791	20.874	2
+Gaißau		AT	Vorarlberg	47.467	9.600	2
+Gaiarine		IT	Veneto	45.881	12.481	2
+Gaz-e Gharbī		IR	Golestan	36.741	53.959	2
+Gariepy		CA	Alberta	53.492	-113.621	2
+Garden Suburb		AU	New South Wales	-32.944	151.681	2
+Gariep Dam		ZA	Free State	-30.601	25.495	2
+Gagarin		AM	Gegharkunik	40.540	44.870	2
+Galleh Manda		GM	Central River	13.433	-14.783	2
+Gars am Kamp		AT	Lower Austria	48.598	15.661	2
+Gargallo		IT	Piedmont	45.729	8.425	2
+Gardawice		PL	Silesia	50.117	18.800	2
+Garyp		NL	Friesland	53.167	5.967	2
+Gâlâfi		DJ	Dikhil	11.716	41.836	2
+Gaucín		ES	Andalusia	36.518	-5.316	2
+Gailes		AU	Queensland	-27.611	152.913	2
+Gasca		MX	Guanajuato	20.604	-100.856	2
+Gasht		IR	Gilan Province	37.182	49.284	2
+Garmen		BG	Blagoevgrad	41.600	23.817	2
+Gagnac-sur-Garonne		FR	Occitanie	43.700	1.375	2
+Garennes-sur-Eure		FR	Normandy	48.911	1.438	2
+Gârda de Sus		RO	Alba County	46.450	22.817	2
+Gârliciu		RO	Constanța County	44.767	28.083	2
+Galena		US	Indiana	38.352	-85.942	2
+Gaba		CI	Montagnes	7.995	-8.003	2
+Gasperina		IT	Calabria	38.740	16.507	2
+Gata		ES	Extremadura	40.238	-6.597	2
+Gasselternijveen		NL	Drenthe	52.988	6.853	2
+Gal’bshtadt		RU	Altai Krai	53.227	78.987	2
+Galatro		IT	Calabria	38.461	16.108	2
+Gankoro		CI	Zanzan District	8.207	-3.019	2
+Gais		IT	Trentino-Alto Adige	46.837	11.949	2
+Gargrave		GB	England	53.984	-2.105	2
+Gârleni		RO	Bacău County	46.667	26.800	2
+Gallatin		US	Missouri	39.914	-93.962	2
+Garfield		AU	Victoria	-38.090	145.675	2
+Gay Street		US	Maryland	39.301	-76.597	2
+Garū		IR	Razavi Khorasan	37.031	59.687	2
+Gavarno-Tribulina		IT	Lombardy	45.717	9.775	2
+Garfield		US	Texas	30.187	-97.558	2
+Ganné		CI	Montagnes	7.626	-7.318	2
+Gámeza		CO	Boyacá	5.803	-72.806	2
+Gallo		IT	Emilia-Romagna	44.731	11.553	2
+Garrison Green		CA	Alberta	51.003	-114.124	2
+Gaphatshwe		BW	Kweneng	-24.574	25.834	2
+Gannaput		ZA	Northern Cape	-28.753	21.848	2
+Gârdani		RO	Maramureş	47.551	23.309	2
+Gaoqiao		CN	Hunan	26.634	110.900	2
+Galaxias Toluca		MX	México	19.398	-99.650	2
+Gâldău		RO	Călărași County	44.305	27.670	2
+Gamprin		LI	Gamprin	47.220	9.509	2
+Gachalá		CO	Cundinamarca	4.692	-73.520	2
+Gaston		US	South Carolina	33.817	-81.101	2
+Gaozeng		CN	Guizhou	25.802	108.938	2
+Gazzolo-Volpino		IT	Veneto	45.375	11.313	2
+Gadesco-Pieve Delmona		IT	Lombardy	45.158	10.116	2
+Gadsden		US	South Carolina	33.846	-80.766	2
+Gaweinstal		AT	Lower Austria	48.480	16.588	2
+Gârlenii de Sus		RO	Bacău County	46.654	26.795	2
+Garden City		US	Missouri	38.561	-94.191	2
+Galižana		HR	Istria	44.932	13.869	2
+Gaberndorf		DE	Thuringia	50.997	11.276	2
+Garphyttan		SE	Örebro	59.304	14.946	2
+Gan-Houyé		CI	Montagnes	6.749	-8.337	2
+Gaaden		AT	Lower Austria	48.054	16.200	2
+Gallitzin		US	Pennsylvania	40.482	-78.552	2
+Garaaghajli		AZ	Samux	40.940	46.379	2
+Gaumberg		AT	Upper Austria	48.281	14.269	2
+Gavia de Rionda		MX	Guanajuato	20.833	-101.617	2
+Garden Island		AU	Western Australia	-32.243	115.695	2
+Gardendale		US	Texas	32.020	-102.380	2
+Gandrup		DK	North Denmark	57.057	10.181	2
+Gabarret		FR	New Aquitaine	43.986	0.011	2
+Ganwé		CI	Woroba	8.188	-7.851	2
+Galecio Narcia		MX	Chiapas	16.588	-93.021	2
+Gatún		PA	Colón	9.289	-79.768	2
+Gaerwen		GB	Wales	53.221	-4.274	2
+Galesville		US	Wisconsin	44.082	-91.349	2
+Gać		PL	Subcarpathia	50.027	22.359	2
+Gaven		AU	Queensland	-27.957	153.335	2
+Garat		FR	New Aquitaine	45.626	0.263	2
+Gattendorf		AT	Burgenland	48.017	16.983	2
+Gallese		IT	Lazio	42.374	12.396	2
+Garrison		US	North Dakota	47.652	-101.416	2
+Gaolé-Graba		CI	Montagnes	7.580	-7.360	2
+Gavray		FR	Normandy	48.911	-1.351	2
+Gamlitz		AT	Styria	46.720	15.553	2
+Gardinovci		RS	Vojvodina	45.204	20.136	2
+Gaviotas Sur (El Cedral)		MX	Tabasco	17.954	-92.891	2
+Gazaville		CI	Goh-Djiboua	5.760	-5.321	2
+Gardonne		FR	New Aquitaine	44.836	0.333	2
+Gadaley		RU	Irkutsk Oblast	54.403	100.741	2
+Gaworzyce		PL	Lower Silesia	51.628	15.882	2
+Gaillefontaine		FR	Normandy	49.654	1.615	1
+Gasselte		NL	Drenthe	52.972	6.794	1
+Garagum		TM	Ahal	37.849	59.103	1
+Găgești		RO	Vrancea	45.856	27.055	1
+Gāmīshlī Yelqī		IR	Golestan	36.988	54.549	1
+Gaël		FR	Brittany	48.133	-2.222	1
+Gârnic		RO	Caraș-Severin County	44.753	21.791	1
+Gammelsdorf		DE	Bavaria	48.550	11.950	1
+Ganhiba		CI	Montagnes	7.311	-8.197	1
+Gallio		IT	Veneto	45.885	11.534	1
+Garstedt		DE	Lower Saxony	53.285	10.161	1
+Gałków Mały		PL	Łódź Voivodeship	51.726	19.714	1
+Gabriel Leyva Solano (Zapotillo Dos)		MX	Sinaloa	25.883	-109.009	1
+Ganznegyed		HU	Budapest	47.488	19.100	1
+Gargazzone		IT	Trentino-Alto Adige	46.585	11.202	1
+Gagebrook		AU	Tasmania	-42.748	147.270	1
+Gardner		US	Illinois	41.186	-88.310	1
+Garvăn		RO	Tulcea County	45.347	28.162	1
+Gammelshausen		DE	Baden-Wurttemberg	48.640	9.651	1
+Gaspoltshofen		AT	Upper Austria	48.143	13.736	1
+Garrett		US	Washington	46.052	-118.403	1
+Gánovce		SK	Prešov Region	49.030	20.328	1
+Gargar		AM	Lori	40.958	44.442	1
+Gato Colorado		AR	Santa Fe	-28.022	-61.187	1
+Garður		IS	Southern Peninsula	64.071	-22.651	1
+Gaggio Montano		IT	Emilia-Romagna	44.196	10.935	1
+Gandomīneh		IR	Lorestan Province	33.354	49.895	1
+Gąsawa		PL	Kujawsko-Pomorskie	52.768	17.756	1
+Gartow		DE	Lower Saxony	53.025	11.462	1
+Gampel		CH	Valais	46.316	7.742	1
+Gangdong		CN	Hunan	27.917	110.834	1
+Gatika		ES	Basque Country	43.363	-2.873	1
+Garvagh		GB	Northern Ireland	54.983	-6.667	1
+Galar		ES	Navarre	42.761	-1.699	1
+Gālesh Pol		IR	Māzandarān	36.583	52.286	1
+Gamzali		AZ	Qabala District	41.000	47.804	1
+Galera de Panales		MX	Guanajuato	20.295	-100.815	1
+Gangoro		CI	Lacs District	7.191	-5.297	1
+Garden Creek		CA	New Brunswick	45.964	-66.707	1
+Ga Ri		VN	Da Nang City	15.747	107.266	1
+Garwyn Oaks		US	Maryland	39.318	-76.679	1
+Galende		ES	Castille and León	42.104	-6.663	1
+Garsington		GB	England	51.716	-1.161	1
+Gadoutolo		CI	Woroba	8.226	-7.946	1
+Gandra		PT	Braga	41.522	-8.762	1
+Gantofta		SE	Skåne	55.987	12.805	1
+Gairo Sant'Elena		IT	Sardinia	39.850	9.505	1
+Garderen		NL	Gelderland	52.231	5.714	1
+Garm Darreh		IR	Chaharmahal and Bakhtiari	32.689	50.816	1
+Galbeni		RO	Bacău County	46.457	26.947	1
+Gara Hitrino		BG	Shumen	43.433	26.917	1
+Garbagna Novarese		IT	Piedmont	45.389	8.661	1
+Gazi		TR	Adana	37.296	35.852	1
+Gaggio		IT	Emilia-Romagna	44.635	11.013	1
+Galgologo		CI	Savanes District	10.342	-5.679	1
+Galveston		US	Indiana	40.579	-86.190	1
+Galovac		HR	Zadar	44.071	15.393	1
+Gaupne		NO	Vestland	61.405	7.295	1
+Gabriel Hernández (Mancinas)		MX	Durango	23.812	-104.024	1
+Gadheim		DE	Bavaria	49.846	9.906	1
+Garlin		FR	New Aquitaine	43.561	-0.272	1
+Gasport		US	New York	43.199	-78.576	1
+Gardendale		US	Texas	28.517	-99.216	1
+Gaowu		CN	Guizhou	25.562	108.908	1
+Gambatesa		IT	Molise	41.509	14.912	1
+Gąsocin		PL	Mazovia	52.738	20.712	1
+Găvănești		RO	Buzău County	45.088	27.065	1
+Garhi Māhān Singh		IN	Punjab	31.114	75.879	1
+Gajvān		IR	Razavi Khorasan	36.579	59.516	1
+Gazeran		FR	Île-de-France	48.633	1.771	1
+Gangloffsömmern		DE	Thuringia	51.189	10.943	1
+Gangloffsömmern	Gangloffsoemmern	DE	Thuringia	51.189	10.943	1
+Gattendorf		DE	Bavaria	50.322	11.998	1
+Ganado		US	Arizona	35.711	-109.542	1
+Garrochales		PR	Barceloneta	18.454	-66.566	1
+Garretson		US	South Dakota	43.717	-96.503	1
+Galewice		PL	Łódź Voivodeship	51.345	18.258	1
+Gagnef		SE	Dalarna	60.599	15.077	1
+Gabella		IT	Tuscany	43.724	10.497	1
+Galébo		CI	Lacs District	7.034	-4.923	1
+Gazzo		IT	Veneto	45.582	11.707	1
+Gasville-Oisème		FR	Centre-Val de Loire	48.470	1.538	1
+Garachiné		PA	Darién	8.067	-78.364	1
+Gagarzoo		IN	Jammu and Kashmir	34.108	74.770	1
+Galonogon		PH	Cordillera	16.966	121.354	1
+Gavarda		ES	Valencia	39.083	-0.550	1
+Gaoya		CI	Montagnes	7.092	-7.406	1
+Garbagnate		IT	Lombardy	45.770	9.298	1
+Gaojingzhuang		CN	Tianjin	39.416	117.630	1
+Gavarno Rinnovata		IT	Lombardy	45.725	9.763	1
+Gales Ferry		US	Connecticut	41.430	-72.082	1
+Gaschurn		AT	Vorarlberg	46.986	10.027	1
+Garganta la Olla		ES	Extremadura	40.110	-5.777	1
+Garruchos		AR	Corrientes	-28.172	-55.654	1
+Gambino		MX	Sinaloa	25.651	-108.387	1
+Ganterschwil		CH	Saint Gallen	47.381	9.092	1
+Garipçe		TR	Afyonkarahisar Province	38.771	30.351	1
+Gataivai		WS	Palauli	-13.774	-172.388	1
+Garça de Cima		CV	Ribeira Grande	17.114	-25.165	1
+Gainford		GB	England	54.547	-1.736	1
+Galeton		US	Pennsylvania	41.733	-77.642	1
+Gaillac-Toulza		FR	Occitanie	43.255	1.471	1
+Gaiole in Chianti		IT	Tuscany	43.467	11.434	1
+Galán		CO	Santander Department	6.638	-73.289	1
+Gandāb		IR	Ilam Province	33.051	47.264	1
+Galera		ES	Andalusia	37.743	-2.552	1
+Gardouch		FR	Occitanie	43.391	1.684	1
+Gaoyi		CN	Hunan	26.959	110.016	1
+Garrafe de Torío		ES	Castille and León	42.733	-5.524	1
+Galluis		FR	Île-de-France	48.797	1.794	1
+Gärsnäs		SE	Skåne	55.549	14.179	1
+Gärsnäs	Gaersnaes	SE	Skåne	55.549	14.179	1
+Găzărie		RO	Bacău County	46.489	26.519	1
+Gandié		CI	Montagnes	7.616	-7.442	1
+Gargantillo		MX	Jalisco	20.017	-105.345	1
+Gamasb		IR	Hamadan Province	34.038	48.462	1
+Galgagnano		IT	Lombardy	45.358	9.445	1
+Gaiano		IT	Emilia-Romagna	44.724	10.173	1
+Garlstorf		DE	Lower Saxony	53.237	10.101	1
+Garidech		FR	Occitanie	43.711	1.560	1
+Gaston		US	North Carolina	36.500	-77.645	1
+Gănești		RO	Galați County	46.090	27.993	1
+Galitsy		RU	Vladimir Oblast	56.178	42.846	1
+Galugnano		IT	Apulia	40.256	18.215	1
+Galatás		GR	West Greece	38.357	21.562	1
+Garrett Park		US	Maryland	39.038	-77.093	1
+Gachupines		MX	Guanajuato	21.763	-101.561	1
+Gastello		RU	Sakhalin Oblast	49.102	142.944	1
+Galliano		IT	Tuscany	44.017	11.294	1
+Gaibanella-Sant'Edigio		IT	Emilia-Romagna	44.767	11.650	1
+Garland		US	Maine	45.038	-69.160	1
+Garnay		FR	Centre-Val de Loire	48.705	1.337	1
+Gălășești		RO	Arges	44.956	24.786	1
+Gančani		SI	Municipality of Beltinci	46.633	16.251	1
+Galoșpetreu		RO	Bihor County	47.483	22.217	1
+Gaougnagbolilié		CI	Goh-Djiboua	5.884	-5.848	1
+Gauriaguet		FR	New Aquitaine	45.043	-0.397	1
+Gavaloú		GR	West Greece	38.529	21.532	1
+Gambang		MY	Pahang	3.707	103.100	1
+Garha Brahman		IN	Madhya Pradesh	23.869	77.357	1
+Gărăgău		RO	Teleorman County	44.232	25.189	1
+Gargūr		IR	Bushehr	28.871	51.047	1
+Galiakberovo		RU	Bashkortostan Republic	53.270	57.057	1
+Gagnières		FR	Occitanie	44.307	4.129	1
+Gahard		FR	Brittany	48.298	-1.520	1
+Gazzuolo		IT	Lombardy	45.062	10.572	1
+Galūgāh		IR	Fars	28.385	54.352	1
+Gaiano		IT	Campania	40.755	14.816	1
+Gan Yoshiya		IL	Central District	32.349	34.994	1
+Gać		PL	Podlasie	53.080	22.246	1
+Gaione		IT	Emilia-Romagna	44.758	10.290	1
+Ganhimi		CI	Zanzan District	8.091	-2.991	1
+Gardenvale		AU	Victoria	-37.898	145.009	1
+Garysburg		US	North Carolina	36.451	-77.559	1
+Gabino Vázquez (San Luis)		MX	Coahuila	25.483	-103.065	1
+Gamonal		ES	Castille-La Mancha	39.961	-4.962	1
+Gallikós		GR	Central Macedonia	40.858	22.876	1
+Gavello		IT	Veneto	45.025	11.914	1
+Gannot Hadar		IL	Central District	32.320	34.901	1
+Garlenda		IT	Liguria	44.033	8.095	1
+Gainesboro		US	Tennessee	36.356	-85.659	1
+Gärsnäs		SE	Värmland	59.417	12.900	1
+Garnei		AT	Salzburg	47.648	13.131	1
+Gâtelles		FR	Centre-Val de Loire	48.544	1.287	1
+Gamarde-les-Bains		FR	New Aquitaine	43.733	-0.874	1
+Garaguso		IT	Basilicate	40.549	16.228	1
+Gardiner		US	New York	41.680	-74.150	1
+Gatehouse of Fleet		GB	Scotland	54.882	-4.184	1
+Gailitz		AT	Carinthia	46.561	13.704	1
+Ganakhleba		GE	Abkhazia	42.935	41.282	1
+Galliate Lombardo		IT	Lombardy	45.785	8.770	1
+Gawler Belt		AU	South Australia	-34.578	138.728	1
+Garakel		TM	Balkan	38.428	56.332	1
+Gallignano		IT	Lombardy	45.438	9.838	1
+Gan Shmu’el		IL	Haifa	32.452	34.950	1
+Gan Shmu’el	GanShmu'el	IL	Haifa	32.452	34.950	1
+Gavilán Grande		MX	Nayarit	21.799	-105.293	1
+Gannirdup		PA	Guna Yala	8.903	-77.696	1
+Gawler West		AU	South Australia	-34.604	138.732	1
+Gärds Köpinge		SE	Skåne	55.933	14.150	1
+Gärds Köpinge	Gaerds Koepinge	SE	Skåne	55.933	14.150	1
+Gállos		GR	Crete	35.347	24.452	1
+Gahlenz		DE	Saxony	50.826	13.211	1
+Gapuwiyak		AU	Northern Territory	-12.503	135.811	1
+Galatia		US	Illinois	37.841	-88.609	1
+Gałków Duży		PL	Łódź Voivodeship	51.736	19.725	1
+Garberville		US	California	40.100	-123.795	1
+Gayle Mill		US	South Carolina	34.702	-81.240	1
+Gázoros		GR	Central Macedonia	41.026	23.776	1
+Garcíaz		ES	Extremadura	39.413	-5.628	1
+Gauriac		FR	New Aquitaine	45.068	-0.613	1
+Garlan		FR	Brittany	48.602	-3.757	1
+Gaujac		FR	Occitanie	44.079	4.579	1
+Garofano		IT	Emilia-Romagna	44.459	11.001	1
+Gassaway		US	West Virginia	38.673	-80.775	1
+Gazanbulag		AZ	Goranboy District	40.619	46.649	1
+Gabbro		IT	Tuscany	43.482	10.442	1
+Garden Plain		US	Kansas	37.658	-97.684	1
+Garrison		US	Texas	31.824	-94.491	1
+Gary		US	West Virginia	37.364	-81.550	1
+Gauciel		FR	Normandy	49.033	1.242	1
+Galva		US	Kansas	38.382	-97.538	1
+Garlyk		TM	Dasoguz	37.590	66.341	1
+Gadoni		IT	Sardinia	39.914	9.186	1
+Gardiner		US	Montana	45.032	-110.706	1
+Garrison		US	Kentucky	38.606	-83.173	1
+Galeana		MX	Chiapas	16.225	-92.001	1
+Ganhia		CI	Montagnes	6.613	-8.137	1
+Gaston		US	Indiana	40.314	-85.501	1
+Gămăcești		RO	Arges	45.251	24.931	1
+Gáň		SK	Trnava Region	48.229	17.719	1
+Galbeni		RO	Bacău County	46.742	26.843	1
+Gallatin Gateway		US	Montana	45.592	-111.198	1
+Gáfete		PT	Portalegre	39.411	-7.684	1
+Gallant		US	Alabama	33.999	-86.245	1
+Gauchin-Verloingt		FR	Hauts-de-France	50.396	2.312	1
+Gander Bay North		CA	Newfoundland and Labrador	49.350	-54.481	1
+Galiá		GR	Crete	35.078	24.870	1
+Garber		US	Oklahoma	36.437	-97.586	1
+Gariché		PA	Chiriquí Province	8.483	-82.783	1
+Gavrilovka		RU	Nizhny Novgorod Oblast	56.232	43.724	1
+Garmābsard		IR	Tehran	35.468	52.352	1
+Gavignano Sabino		IT	Lazio	42.273	12.617	1
+Găvănești		RO	Olt	44.417	24.017	1
+Galan		FR	Occitanie	43.222	0.408	1
+Gâlgău		RO	Sălaj County	47.282	23.702	1
+Gäwers bekedi		TM	Ahal	37.829	58.751	1
+Gäwers bekedi	Gaewers bekedi	TM	Ahal	37.829	58.751	1
+Ganzanigo		IT	Emilia-Romagna	44.479	11.656	1
+Galápagos		ES	Castille-La Mancha	40.693	-3.335	1
+Gazolilié		CI	Goh-Djiboua	5.913	-5.681	1
+Gallicchio		IT	Basilicate	40.292	16.136	1
+Gargantilla		MX	Hidalgo	21.265	-98.958	1
+Garnich		LU	Capellen	49.617	5.952	1
+Garrett		US	Texas	32.363	-96.655	1
+Galkinskoye		RU	Sverdlovsk Oblast	56.906	62.727	1
+Ga‘ash		IL	Central District	32.229	34.824	1
+Gallipolis Ferry		US	West Virginia	38.771	-82.199	1
+Gavignano		IT	Lazio	41.699	13.050	1
+Gâvres		FR	Brittany	47.694	-3.354	1
+San Pedro Galdames	Galdames Beitia	ES	Basque Country	43.250	-3.100	1
+Galera de la Grulla		MX	Guanajuato	20.635	-101.633	1
+Gangotri		IN	Uttarakhand	30.996	78.943	1
+Gávrio		GR	South Aegean	37.884	24.737	1
+Gauro		IT	Campania	40.714	14.964	1
+Găujani		RO	Vâlcea County	45.453	24.377	1
+Gala		HR	Split-Dalmatia	43.724	16.706	1
+Gallmersgarten		DE	Bavaria	49.450	10.267	1
+Gampern		AT	Upper Austria	47.989	13.554	1
+Gănești		RO	Iași County	47.167	27.032	1
+Ganchang		CN	Sichuan	32.405	106.925	1
+Galtür		AT	Tyrol	46.967	10.183	1
+Galtür	Galtuer	AT	Tyrol	46.967	10.183	1
+Găujani		RO	Arges	44.544	24.955	1
+Garbanzal		PE	Tumbes	-3.611	-80.435	1
+Gaggiolo		IT	Lombardy	45.838	8.910	1
+Gagetown		CA	New Brunswick	45.770	-66.162	1
+Gardinovec		HR	Međimurje	46.427	16.558	1
+Garibaldi		US	Oregon	45.560	-123.911	1
+Gaiba		IT	Veneto	44.946	11.481	1
+Gawcott		GB	England	51.981	-1.010	1
+Gabriel Leyva Velázquez (La Escalera)		MX	Sinaloa	25.449	-108.197	1
+Gabsheim		DE	Rheinland-Pfalz	49.828	8.176	1
+Gârbovăț		RO	Caraș-Severin County	44.868	22.010	1
+Gatka		RU	Khabarovsk	48.895	140.134	1
+Garešnički Brestovac		HR	Bjelovar-Bilogora	45.609	16.950	1
+Gambulaga		IT	Emilia-Romagna	44.744	11.791	1
+Gădălin		RO	Cluj County	46.840	23.848	1
+Gachupinate		MX	Puebla	20.116	-97.403	1
+Ganmain		AU	New South Wales	-34.793	147.039	1
+Garagöl		TM	Balkan	39.380	53.173	1
+Garagöl	Garagoel	TM	Balkan	39.380	53.173	1
+Gabrānī		IR	Hormozgan	27.001	57.083	1
+Gaflenz		AT	Upper Austria	47.895	14.725	1
+Gârbău		RO	Cluj County	46.833	23.352	1
+Garrapatas (Garrapata)		MX	Guerrero	17.189	-99.519	1
+Gallo Matese		IT	Campania	41.465	14.225	1
+Gabino Vázquez San Sebastián		MX	Chiapas	16.351	-91.937	1
+Gainesville		US	Missouri	36.603	-92.428	1
+Gaißau		AT	Salzburg	47.711	13.198	1
+Gârdoaia		RO	Mehedinți County	44.765	22.924	1
+Gavinana		IT	Tuscany	44.054	10.822	1
+Gällö		SE	Jämtland	62.913	15.232	1
+Gällö	Gaelloe	SE	Jämtland	62.913	15.232	1
+Gargunnock		GB	Scotland	56.125	-4.083	1
+Gabian		FR	Occitanie	43.513	3.272	1
+Garnat-sur-Engièvre		FR	Auvergne-Rhône-Alpes	46.634	3.663	1
+Gaiofana		IT	Emilia-Romagna	44.005	12.569	1
+Gavorrano		IT	Tuscany	42.925	10.907	1
+Gámbita		CO	Santander Department	5.946	-73.344	1
+Gächlingen		CH	Schaffhausen	47.703	8.499	1
+Gănești		RO	Arges	45.122	24.841	1
+Gallbrunn		AT	Lower Austria	48.050	16.633	1
+Gamstädt		DE	Thuringia	50.949	10.885	1
+Gamstädt	Gamstaedt	DE	Thuringia	50.949	10.885	1
+Garčin		HR	Brod-Posavina	45.183	18.183	1
+Gampelen		CH	Bern	47.012	7.058	1
+Gadana		IT	The Marches	43.749	12.622	1
+Gazdān		IR	Hormozgan	25.766	57.796	1
+Gârdești		RO	Vaslui County	46.550	27.450	1
+Garriguella		ES	Catalonia	42.344	3.065	1
+Garnavillo		US	Iowa	42.869	-91.236	1
+Gallegos del Río		ES	Castille and León	41.735	-6.174	1
+Garlitos		ES	Extremadura	38.880	-5.048	1
+Gastel		NL	North Brabant	51.286	5.556	1
+Galekgatshwane		BW	Kweneng	-24.519	25.808	1
+Garza-Salinas II		US	Texas	26.352	-98.760	1
+Gaotè		CI	Montagnes	7.719	-7.474	1
+Gagida		GE	Abkhazia	42.493	41.578	1
+Gara Banca		RO	Vaslui County	46.339	27.794	1
+Garaoua		CI	Zanzan District	7.702	-3.369	1
+Garden Creek		CA	Alberta	58.700	-113.886	1
+Gallzein		AT	Tyrol	47.368	11.772	1
+Gawsworth		GB	England	53.232	-2.170	1
+Gambell		US	Alaska	63.779	-171.735	1
+Gallina		IT	Sicily	36.935	15.174	1
+Gallinal		UY	Paysandú Department	-31.885	-57.480	1
+Garki		PL	Greater Poland	51.538	17.643	1
+Gawłuszowice		PL	Subcarpathia	50.414	21.383	1
+Galena		US	Ohio	40.215	-82.880	1
+Galgovo		HR	Zagreb County	45.743	15.750	1
+Ganac		FR	Occitanie	42.947	1.563	1
+Galinheiros		CV	São Filipe	14.999	-24.444	1
+Gaston		US	Oregon	45.436	-123.140	1
+Gadmeh		IR	Ilam Province	33.821	46.499	1
+Gavilanes		ES	Castille and León	40.278	-4.853	1
+Gazeley		GB	England	52.249	0.518	1
+Ganjgāh		IR	Ardabil Province	37.709	48.258	1
+Garipköy		TR	Denizli	37.472	29.009	1
+Garipköy	Garipkoey	TR	Denizli	37.472	29.009	1
+Gaberke		SI	Municipality of Šoštanj	46.397	15.079	1
+Gajan		FR	Occitanie	43.897	4.215	1
+Galesville		US	Maryland	38.843	-76.544	1
+Gabino Santillán		MX	Durango	23.981	-104.595	1
+Garzones (Santa Gertrudis)		MX	Puebla	18.278	-98.030	1
+Gau-Weinheim		DE	Rheinland-Pfalz	49.846	8.048	1
+Galáta		CY	Nicosia	34.997	32.899	1
+Gastoúri		GR	Ionian Islands	39.561	19.898	1
+Gadsden		US	Arizona	32.554	-114.785	1
+Galmsbüll		DE	Schleswig-Holstein	54.750	8.750	1
+Galmsbüll	Galmsbuell	DE	Schleswig-Holstein	54.750	8.750	1
+Gals		CH	Bern	47.028	7.052	1
+Garden Grove		US	Florida	28.480	-82.435	1
+Gattorna		IT	Liguria	44.431	9.185	1
+Gardenstown		GB	Scotland	57.672	-2.338	1
+Gagoué		CI	Goh-Djiboua	5.670	-5.763	1
+Gazzo		IT	Lombardy	45.180	10.897	1
+Gan Shlomo		IL	Central District	31.879	34.800	1
+Gālesh Kalām		IR	Gilan Province	37.208	50.250	1
+Gardíki		GR	Epirus	39.359	20.565	1
+Garéfeion		GR	Central Macedonia	41.028	22.046	1
+Gagouin		CI	Montagnes	7.461	-7.586	1
+Ganna		IT	Lombardy	45.902	8.826	1
+Gasquet		US	California	41.845	-123.970	1
+Gaillon-sur-Montcient		FR	Île-de-France	49.033	1.900	1
+Garakān		IR	Markazi	34.551	49.962	1
+Gas		FR	Centre-Val de Loire	48.567	1.667	1
+Gauldry		GB	Scotland	56.405	-3.011	1
+Gallaway		US	Tennessee	35.326	-89.616	1
+Garzeno		IT	Lombardy	46.134	9.250	1
+Gawler city centre		AU	South Australia	-34.596	138.744	1
+Gaj		SI	Municipality of Kidričevo	46.405	15.673	1
+Gauersheim		DE	Rheinland-Pfalz	49.660	8.072	1
+Gandelu		FR	Hauts-de-France	49.094	3.184	1
+Gabbadah		AU	Western Australia	-31.292	115.506	1
+Garson		CA	Manitoba	50.078	-96.707	1
+Gastins		FR	Île-de-France	48.629	3.020	1
+Gaisberg		AT	Upper Austria	47.851	13.337	1
+Galeras		MX	Veracruz	18.244	-95.427	1
+Garland		US	North Carolina	34.786	-78.394	1
+Galița		RO	Constanța County	44.100	27.491	1
+Gargyly		TM	Balkan	38.240	56.833	1
+Gates		US	Tennessee	35.838	-89.406	1
+Gabrje		SI	Urban Municipality of Novo Mesto	45.782	15.276	1
+Galeana		MX	Veracruz	21.291	-97.691	1
+Galicija		SI	Municipality of Žalec	46.299	15.196	1
+Gasselternijveenschemond		NL	Drenthe	52.995	6.898	1
+Ganzra		CI	Sassandra-Marahoue	7.416	-6.047	1
+Gardola		IT	Lombardy	45.742	10.719	1
+Garnerans		FR	Auvergne-Rhône-Alpes	46.208	4.842	1
+Garabatillo		MX	Guanajuato	21.315	-100.749	1
+Galmiz		CH	Fribourg	46.949	7.158	1
+Gawler		AU	Tasmania	-41.194	146.157	1
+Ganzon		CI	Montagnes	7.023	-7.416	1
+Gaponoroguhé		CI	Sassandra-Marahoue	6.510	-6.595	1
+Gardiner Mines		CA	Nova Scotia	46.208	-60.047	1
+Galder		NL	North Brabant	51.515	4.776	1
+Gat		HR	County of Osijek-Baranja	45.706	18.326	1
+Gallito		PE	Loreto	-3.835	-73.154	1
+Gal‘ed		IL	Northern District	32.557	35.076	1
+Gausson		FR	Brittany	48.300	-2.754	1
+Garfield		US	Washington	47.008	-117.141	1
+Garayazi		AZ	Ağstafa	41.306	45.241	1
+Gabaston		FR	New Aquitaine	43.360	-0.208	1
+Gata		HR	Split-Dalmatia	43.467	16.700	1
+Galena		US	Maryland	39.341	-75.879	1
+Galleriano		IT	Friuli Venezia Giulia	45.963	13.124	1
+Ganzlin		DE	Mecklenburg-Vorpommern	53.383	12.249	1
+Gajdë		AL	Berat County	40.847	19.819	1
+Gaziler		TR	Iğdır	40.081	43.452	1
+Gauley Bridge		US	West Virginia	38.168	-81.195	1
+Gazzadina		IT	Trentino-Alto Adige	46.129	11.128	1
+Galfingue		FR	Grand Est	47.706	7.224	1
+Gaishorn		AT	Styria	47.491	14.548	1
+Garrido Canaval		MX	Chiapas	17.074	-93.027	1
+Gassing		AT	Styria	47.473	15.344	1
+Gama		CO	Cundinamarca	4.763	-73.611	1
+Gargas		FR	Occitanie	43.757	1.468	1
+Gatteville-le-Phare		FR	Normandy	49.687	-1.285	1
+Galargues		FR	Occitanie	43.771	4.022	1
+Garden City		US	Utah	41.947	-111.394	1
+Garmouth		GB	Scotland	57.665	-3.109	1
+Garcihernández		ES	Castille and León	40.861	-5.436	1
+Gaye		FR	Grand Est	48.684	3.805	1
+Gallin		DE	Mecklenburg-Vorpommern	53.510	12.124	1
+Gackenbach		DE	Rheinland-Pfalz	50.367	7.867	1
+Garindein		FR	New Aquitaine	43.209	-0.906	1
+Galilea		MX	Chiapas	16.610	-92.510	1
+Gauville-la-Campagne		FR	Normandy	49.045	1.090	1
+Gažon		SI	Urban Municipality of Koper	45.519	13.701	1
+Gabernik		SI	Municipality of Slovenska Bistrica	46.426	15.594	1
+Garnsdorf		DE	Thuringia	50.640	11.346	1
+Gasso		CI	Woroba	7.946	-7.701	1
+Ganóchora		GR	Central Macedonia	40.309	22.496	1
+Galeșu		RO	Arges	45.272	24.764	1
+Gabino Barreda		MX	Puebla	18.169	-97.952	1
+Gamlen		DE	Rheinland-Pfalz	50.233	7.200	1
+Gareh Choghā		IR	Hamadan Province	34.340	48.099	1
+Gau-Heppenheim		DE	Rheinland-Pfalz	49.742	8.173	1
+Gaugrehweiler		DE	Rheinland-Pfalz	49.700	7.867	1
+Gaiazza		IT	Liguria	44.505	8.872	1
+Garrigues-Sainte-Eulalie		FR	Occitanie	43.983	4.317	1
+Gabūlān		IR	Sistan and Baluchestan	25.499	60.454	1
+Gammelby		DE	Schleswig-Holstein	54.500	9.793	1
+Gaberje		SI	Municipality of Lendava	46.555	16.400	1
+Gašinci		HR	County of Osijek-Baranja	45.335	18.316	1
+Gashey		RU	Buryatiya Republic	51.040	107.371	1
+Gasa		BT	Gasa	27.904	89.727	1
+Gargallo		IT	Emilia-Romagna	44.743	10.861	1
+Garboldisham		GB	England	52.395	0.947	1
+Gansbach		AT	Lower Austria	48.306	15.472	1
+Garbayuela		ES	Extremadura	39.050	-4.999	1
+Garnish		CA	Newfoundland and Labrador	47.230	-55.356	1
+Garganvillar		FR	Occitanie	43.979	1.068	1
+Gāhī		IR	Bushehr	28.546	51.088	1
+Gåvsta		SE	Uppsala	59.943	17.878	1
+Gaboltov		SK	Prešov Region	49.367	21.141	1
+Gajków		PL	Lower Silesia	51.060	17.187	1
+Galindo y Perahuy		ES	Castille and León	40.944	-5.874	1
+Gamzigrad		RS	Central Serbia	43.909	22.175	1
+Gazzane		IT	Lombardy	45.658	10.379	1
+Gällstad		SE	Västra Götaland	57.667	13.433	1
+Gällstad	Gaellstad	SE	Västra Götaland	57.667	13.433	1
+Gachantivá		CO	Boyacá	5.757	-73.540	1
+Gahapleu		CI	Montagnes	7.239	-8.342	1
+Galien		US	Michigan	41.798	-86.499	1
+Galinduste		ES	Castille and León	40.663	-5.540	1
+Garza Valdez		MX	Tamaulipas	24.518	-99.387	1
+Gays Mills		US	Wisconsin	43.317	-90.845	1
+Gądki		PL	Greater Poland	52.312	17.047	1
+Garip		TR	Bingöl	38.784	40.564	1
+Gara Berheci		RO	Galați County	45.974	27.437	1
+Garfield		US	Arkansas	36.448	-93.974	1
+Galleno		IT	Tuscany	43.775	10.721	1
+Garcelles-Secqueville		FR	Normandy	49.099	-0.290	1
+García de la Cadena		MX	Zacatecas	22.706	-102.664	1
+Gaggio		IT	Lombardy	45.745	9.256	1
+Ǵavato		MK	Bitola	41.082	21.137	1
+Garencières		FR	Normandy	48.956	1.265	1
+Gas		US	Kansas	37.924	-95.346	1
+Gavisse		FR	Grand Est	49.432	6.287	1
+Găiseanca		RO	Giurgiu County	44.457	25.588	1
+Gačnik		SI	Pesnica	46.617	15.700	1
+Gallo		IT	Campania	40.942	14.545	1
+Gazī		IR	Hormozgan	26.072	57.231	1
+Garpenberg		SE	Dalarna	60.317	16.200	1
+Ganakhleba		GE	Abkhazia	42.524	41.651	1
+Garwin		US	Iowa	42.094	-92.676	1
+Gardenia		BZ	Belize District	17.670	-88.419	1
+Galliera		IT	Emilia-Romagna	44.750	11.394	1
+Garray		ES	Castille and León	41.816	-2.446	1
+Găloiești		RO	Vrancea	45.552	26.956	1
+Ganon		CI	Savanes District	9.359	-5.812	1
+Gallese		IT	Veneto	45.224	11.332	1
+Garsten Nord		AT	Upper Austria	48.031	14.391	1
+Gavasseto		IT	Emilia-Romagna	44.654	10.676	1
+Gaytán del Refugio		MX	Guanajuato	20.148	-100.667	1
+Gandosso		IT	Lombardy	45.659	9.889	0
+Garcia		ES	Catalonia	41.133	0.650	0
+Gaiola		IT	Piedmont	44.336	7.409	0
+Gáïos		GR	Ionian Islands	39.197	20.186	0
+Gandesbergen		DE	Lower Saxony	52.760	9.226	0
+Gams bei Hieflau		AT	Styria	47.667	14.783	0
+Gandellino		IT	Lombardy	45.991	9.946	0
+Garínoain		ES	Navarre	42.600	-1.644	0
+Galisancho		ES	Castille and León	40.744	-5.555	0
+Gargantilla		ES	Extremadura	40.248	-5.921	0
+Gagliato		IT	Calabria	38.676	16.461	0
+Gamalero		IT	Piedmont	44.809	8.541	0
+Garbagna		IT	Piedmont	44.780	8.998	0
+Gaubitsch		AT	Lower Austria	48.650	16.383	0
+Gabbioneta		IT	Lombardy	45.216	10.220	0
+Galena		US	Missouri	36.805	-93.467	0
+Gabersdorf		AT	Styria	46.777	15.584	0
+Garcillán		ES	Castille and León	40.978	-4.266	0
+Gallodoro		IT	Sicily	37.902	15.294	0
+Gaby		IT	Aosta Valley	45.713	7.882	0
+Gappenach		DE	Rheinland-Pfalz	50.273	7.345	0
+Garganta de los Montes		ES	Madrid	40.920	-3.684	0
+Gallegos de Argañán		ES	Castille and León	40.631	-6.702	0
+Gaverina Terme		IT	Lombardy	45.756	9.887	0
+Gazzola		IT	Emilia-Romagna	44.960	9.549	0
+Gabiano		IT	Piedmont	45.157	8.195	0
+Gastern		AT	Lower Austria	48.894	15.220	0
+Garden City		US	Texas	31.864	-101.481	0
+Garrigàs		ES	Catalonia	42.193	2.954	0
+Gazanak		IR	Māzandarān	35.904	52.225	0
+Gallizien		AT	Carinthia	46.550	14.517	0
+Gallo		IT	Campania	41.465	14.225	0
+Galilea		ES	La Rioja	42.347	-2.236	0
+Gatesville		US	North Carolina	36.403	-76.753	0
+Gambugliano		IT	Veneto	45.588	11.439	0
+Garzigliana		IT	Piedmont	44.837	7.374	0
+Gagliano Aterno		IT	Abruzzo	42.126	13.700	0
+Gail		US	Texas	32.770	-101.445	0
+Gallinaro		IT	Lazio	41.655	13.798	0
+Garcibuey		ES	Castille and León	40.516	-5.994	0
+Garniga Nuova		IT	Trentino-Alto Adige	46.003	11.087	0
+Galenberg		DE	Rheinland-Pfalz	50.433	7.200	0
+Gallifa		ES	Catalonia	41.692	2.113	0
+Gaushorn		DE	Schleswig-Holstein	54.195	9.225	0
+Galliavola		IT	Lombardy	45.098	8.819	0
+Gaibiel		ES	Valencia	39.933	-0.483	0
+Gabaldón		ES	Castille-La Mancha	39.617	-1.933	0
+Gambarana		IT	Lombardy	45.029	8.763	0
+Garralda		ES	Navarre	42.948	-1.286	0
+Gajates		ES	Castille and León	40.783	-5.365	0
+Ganda		IT	Trentino-Alto Adige	46.555	10.780	0
+Gascones		ES	Madrid	41.018	-3.642	0
+Gallmannsegg		AT	Styria	47.183	15.067	0
+Garde		ES	Navarre	42.789	-0.926	0
+Garanas		AT	Styria	46.767	15.117	0
+Gallegos del Pan		ES	Castille and León	41.600	-5.581	0
+Gargüera		ES	Extremadura	40.061	-5.928	0
+Gauern		DE	Thuringia	50.783	12.200	0
+Gallipienzo		ES	Navarre	42.525	-1.411	0
+Gallegos de Hornija		ES	Castille and León	41.610	-5.098	0
+Gaztelu		ES	Basque Country	43.116	-2.024	0
+Gascueña		ES	Castille-La Mancha	40.299	-2.519	0
+Gallocanta		ES	Aragon	40.996	-1.508	0
+Gambasca		IT	Piedmont	44.630	7.347	0
+Galve		ES	Aragon	40.656	-0.882	0
+Galve de Sorbe		ES	Castille-La Mancha	41.217	-3.183	0
+Gasen		AT	Styria	47.383	15.567	0
+Gagliole		IT	The Marches	43.238	13.068	0
+Garaballa		ES	Castille-La Mancha	39.817	-1.367	0
+Gaal		AT	Styria	47.273	14.670	0
+Gamberale		IT	Abruzzo	41.905	14.208	0
+Ganz		AT	Styria	47.582	15.683	0
+Gargallo		ES	Aragon	40.836	-0.584	0
+Gamones		ES	Castille and León	41.467	-6.176	0
+Garvín		ES	Extremadura	39.720	-5.347	0
+Gallegos		ES	Castille and León	41.075	-3.786	0
+Garcirrey		ES	Castille and León	40.900	-6.131	0
+Gallegos de Sobrinos		ES	Castille and León	40.717	-5.112	0
+Gavazzana		IT	Piedmont	44.776	8.886	0
+Galbárruli		ES	La Rioja	42.622	-2.961	0
+Gajanejos		ES	Castille-La Mancha	40.841	-2.892	0
+Garganta del Villar		ES	Castille and León	40.450	-5.104	0
+Gascueña de Bornova		ES	Castille-La Mancha	41.142	-3.019	0
+Galluccio		IT	Campania	41.352	13.954	0
+Gatón de Campos		ES	Castille and León	42.050	-4.981	0
+Galbarros		ES	Castille and León	42.527	-3.438	0
+Garadassi		IT	Piedmont	44.754	9.154	0
+Gallinero de Cameros		ES	La Rioja	42.172	-2.618	0
+Gabahan		ID	East Java	-8.019	111.453	0
+Gabasumdo		CN	Qinghai	35.259	100.550	0
+Gabiria		ES	Basque Country	43.049	-2.280	0
+Gabrovo		BG	Kardzhali	41.800	25.267	0
+Gada		NG	Sokoto	13.754	5.657	0
+Gadang		ID	East Java	-8.012	112.628	0
+Gadhdhoo		MV	Gaafu Dhaalu Atoll	0.290	73.457	0
+Gading		ID	East Java	-8.102	112.635	0
+Gading		ID	East Java	-8.292	111.697	0
+Gading Barat		ID	Central Java	-6.880	111.560	0
+Gadingrejo		ID	East Java	-8.236	113.435	0
+Gadingrejo		ID	Lampung	-5.372	105.062	0
+Gadog		ID	West Java	-7.794	108.438	0
+Gadon		ID	East Java	-6.802	111.833	0
+Gadong		CN	Tibet	29.213	89.178	0
+Gador		ID	East Java	-8.091	111.810	0
+Gaduo		CN	Qinghai	33.675	96.697	0
+Gadžin Han		RS	Central Serbia	43.223	22.032	0
+Gagah		ID	East Java	-7.107	113.595	0
+Gahe		CN	Qinghai	38.800	97.633	0
+Gaibandha		BD	Rangpur Division	25.330	89.543	0
+Gaibei		CN	Zhejiang	30.140	120.888	0
+Gaide		CN	Fujian	25.508	118.175	0
+Gaintza		ES	Basque Country	43.053	-2.133	0
+Gaintza	Gainza	ES	Basque Country	43.053	-2.133	0
+Gaishan		CN	Fujian	26.024	119.330	0
+Gaiwei		CN	Fujian	25.352	118.807	0
+Gaiyang		CN	Fujian	25.841	118.484	0
+Gaiyang		CN	Fujian	26.439	117.061	0
+Gaizhou		CN	Liaoning	40.394	122.369	0
+Gajah		ID	East Java	-7.112	112.453	0
+Gajah		ID	East Java	-8.046	111.602	0
+Gajah		ID	East Java	-8.093	111.856	0
+Gajahmada		ID	Banten	-6.379	106.012	0
+Gajahrejo Krajan		ID	East Java	-8.341	112.649	0
+Gajiram		NG	Borno State	12.491	13.212	0
+Gajrug		ID	Banten	-6.527	106.380	0
+Gala		CN	Tibet	28.263	89.382	0
+Galanga		AO	Huambo	-12.063	15.138	0
+Galangue		AO	Huíla	-13.794	16.106	0
+Galaroza		ES	Andalusia	37.929	-6.707	0
+Galaz		MA	Fes-Meknes	34.544	-4.804	0
+Galenbeck		DE	Mecklenburg-Vorpommern	53.620	13.705	0
+Galengkou		CN	Qinghai	35.699	102.227	0
+Galera		EC	Esmeraldas	0.817	-80.046	0
+Galiciuica		RO	Dolj	44.103	23.391	0
+Galimuyod		PH	Ilocos	17.184	120.472	0
+Galis		ID	East Java	-6.967	113.221	0
+Galis		ID	East Java	-7.156	113.554	0
+Galis Dua		ID	East Java	-7.113	113.644	0
+Galtek		ID	East Java	-7.073	114.029	0
+Galubakul		ID	East Nusa Tenggara	-9.621	119.567	0
+Galuk		ID	Central Java	-7.110	111.487	0
+Galumpit		ID	West Java	-7.212	106.623	0
+Galunggalung		ID	West Sulawesi	-3.489	118.896	0
+Galutu		CN	Inner Mongolia	38.601	108.847	0
+Gamba		AO	Bíe	-11.751	17.112	0
+Gambang		ID	East Java	-8.135	111.771	0
+Gambangan		ID	East Java	-8.032	113.769	0
+Gambarjati		ID	Central Java	-7.537	109.129	0
+Gambarsari		ID	Central Java	-7.531	109.201	0
+Gambiran		ID	Central Java	-6.799	111.495	0
+Gambiran Wetan		ID	East Java	-8.155	113.809	0
+Gambirono		ID	East Java	-8.199	113.519	0
+Gambolempuk		ID	Central Java	-7.568	109.232	0
+Gambor Krajan		ID	East Java	-8.338	114.244	0
+Gambuhan Kidul		ID	East Java	-7.039	112.398	0
+Gambut		ID	South Kalimantan	-3.396	114.675	0
+Gamei		CN	Hebei	31.748	94.284	0
+Gampang		ID	East Java	-6.956	112.299	0
+Gampeng		ID	East Java	-6.936	112.453	0
+Gampingan		ID	East Java	-8.308	112.847	0
+Gampo		KR	Gyeongsangbuk-do	35.805	129.501	0
+Gamèti		CA	Northwest Territories	64.112	-117.353	0
+Ganchazi		CN	Heilongjiang	49.472	128.267	0
+Gancheng		CN	Hainan	18.852	108.640	0
+Gancheng		CN	Ningxia	36.592	106.339	0
+Ganchuan		CN	Chongqing	28.578	109.097	0
+Gandapura		ID	West Java	-7.392	108.422	0
+Gandava		PK	Balochistan	28.613	67.486	0
+Gande		CN	Fujian	25.299	117.848	0
+Gandekan		ID	East Java	-8.083	111.998	0
+Gandi		CN	Qinghai	36.399	100.361	0
+Gandik		ID	Central Java	-6.721	111.376	0
+Ganding		ID	East Java	-7.039	113.689	0
+Gandoang		ID	Central Java	-7.167	108.844	0
+Gandong		ID	East Java	-8.142	111.792	0
+Gandrungmangu		ID	Central Java	-7.520	108.854	0
+Gandrungmanis Lor		ID	Central Java	-7.529	108.857	0
+Gandu		ID	East Java	-8.089	111.603	0
+Ganduo		CN	Jiangsu	32.876	119.761	0
+Gandusari		ID	East Java	-8.046	112.303	0
+Gandusari		ID	East Java	-8.130	111.704	0
+Ganfang		CN	Jiangxi	28.643	114.866	0
+Gangba		CN	Tibet	28.217	88.474	0
+Gangbei		CN	Guangdong	24.340	115.697	0
+Gangbian		CN	Jiangxi	28.466	117.689	0
+Gangdong		CN	Jiangxi	28.116	117.662	0
+Gangdong		KR	Gangwon-do	37.729	128.954	0
+Gangdu		CN	Liaoning	40.639	122.513	0
+Ganggawang		ID	Central Java	-7.164	108.817	0
+Gangjin		KR	Jeollabuk-do	35.530	127.164	0
+Gangkou		CN	Anhui	30.733	118.911	0
+Gangkou		CN	Guangdong	22.590	113.375	0
+Gangkou		CN	Guangxi	21.656	108.374	0
+Gangkou		CN	Hubei	29.440	114.202	0
+Gangkou		CN	Jiangxi	28.190	117.339	0
+Gangkou		CN	Jiangxi	28.736	114.289	0
+Gangkou		CN	Jiangxi	29.257	114.333	0
+Gangkoujie		CN	Jiangxi	29.725	115.782	0
+Ganglie		CN	Guangdong	21.850	111.963	0
+Ganglong		CN	Qinghai	33.762	100.256	0
+Gangmei		CN	Guangdong	22.044	111.751	0
+Gangmen		CN	Guangdong	21.215	109.800	0
+Gangmian		CN	Jiangxi	26.088	115.864	0
+Gangnan		CN	Anhui	31.240	119.301	0
+Gangnan		CN	Guangxi	23.077	109.597	0
+Gangnan		CN	Hebei	38.322	114.022	0
+Gangou		CN	Jilin	41.863	125.714	0
+Gangou		CN	Yunnan	26.515	103.148	0
+Gangouyi		CN	Gansu	35.956	105.019	0
+Gangseyan		ID	East Java	-6.943	112.946	0
+Gangsha		CN	Tibet	30.977	81.287	0
+Gangshang		CN	Hebei	38.047	114.689	0
+Gangshang		CN	Jiangxi	28.417	115.863	0
+Gangshangji		CN	Jiangxi	28.116	116.520	0
+Gangtou		CN	Fujian	25.553	119.481	0
+Gangtun		CN	Liaoning	40.920	120.617	0
+Gangula		AO	Kwanza Sul	-11.005	13.913	0
+Gangwan		CN	Shandong	36.880	122.425	0
+Gangwei		CN	Fujian	24.317	118.007	0
+Gangxi		CN	Shandong	37.382	122.430	0
+Ganhe		CN	Hubei	30.377	113.420	0
+Ganhe		CN	Inner Mongolia	50.650	123.100	0
+Ganhe		CN	Shaanxi	34.158	108.514	0
+Ganhechen		CN	Henan	33.558	114.020	0
+Ganhetan		CN	Qinghai	36.502	101.504	0
+Ganhezi		CN	Xinjiang	44.461	84.528	0
+Ganjaran		ID	East Java	-8.141	112.615	0
+Ganjiachang		CN	Hubei	29.750	112.067	0
+Ganjiang		CN	Zhejiang	28.161	121.351	0
+Ganjing		CN	Shaanxi	34.721	108.064	0
+Ganjun		CN	Gansu	38.966	100.170	0
+Ganjur		ID	East Java	-6.981	113.860	0
+Ganjur Girang		ID	Banten	-6.403	105.980	0
+Ganlan		CN	Zhejiang	30.103	122.137	0
+Ganlin		CN	Zhejiang	29.521	120.714	0
+Ganlong		CN	Guizhou	28.329	108.703	0
+Ganlu		CN	Jiangxi	29.253	115.764	0
+Ganluo		CN	Jiangxi	27.208	114.586	0
+Ganping		CN	Guangdong	23.988	111.970	0
+Ganpu		CN	Zhejiang	30.393	120.890	0
+Ganq Ger		CN	Jilin	46.213	123.667	0
+Ganquan		CN	Jiangsu	32.481	119.343	0
+Ganquan		CN	Liaoning	40.964	122.854	0
+Gansa		CN	Guangdong	23.967	112.314	0
+Gansingen		CH	Aargau	47.543	8.135	0
+Gantang		CN	Anhui	30.297	118.131	0
+Gantang		CN	Beijing	39.856	116.808	0
+Ganti Dua		ID	West Nusa Tenggara	-8.769	116.395	0
+Ganting		CN	Shaanxi	34.102	108.614	0
+Gantsa		NG	Jigawa State	11.663	9.726	0
+Ganwang		CN	Liaoning	40.813	122.552	0
+Ganxi		CN	Guizhou	28.390	108.421	0
+Ganxitan		CN	Hunan	29.868	111.376	0
+Ganyan		CN	Hunan	29.279	110.779	0
+Ganyao		CN	Zhejiang	30.889	120.885	0
+Ganyesa		ZA	North West	-26.596	24.176	0
+Ganyi		CN	Hubei	30.544	113.380	0
+Ganzhou		CN	Jiangxi	28.818	115.433	0
+Ganzi		CN	Sichuan	31.627	99.994	0
+Ganziping		CN	Hunan	28.197	109.653	0
+Gaobazhou		CN	Hubei	30.438	111.418	0
+Gaobei		CN	Fujian	24.978	116.871	0
+Gaobeidian		CN	Hebei	39.325	115.869	0
+Gaobeijie		CN	Hebei	36.858	115.683	0
+Gaobu		CN	Guangdong	23.084	113.718	0
+Gaobu		CN	Zhejiang	30.009	120.664	0
+Gaocang		CN	Yunnan	24.322	102.522	0
+Gaochang		CN	Xinjiang	42.941	89.186	0
+Gaocheng		CN	Hebei	38.025	114.837	0
+Gaocheng		CN	Hubei	31.947	113.442	0
+Gaocheng		CN	Jiangsu	31.457	119.806	0
+Gaocheng		CN	Jiangxi	28.102	114.350	0
+Gaocheng		CN	Sichuan	29.988	100.269	0
+Gaochengtou		CN	Zhejiang	29.583	120.061	0
+Gaocun		CN	Guangdong	22.944	111.888	0
+Gaocun		CN	Hunan	27.877	109.785	0
+Gaocun		CN	Jiangxi	28.342	114.434	0
+Gaocun		CN	Shandong	37.084	122.193	0
+Gaodi		CN	Guangdong	21.498	110.985	0
+Gaodian		CN	Henan	32.639	113.235	0
+Gaodian		CN	Hubei	31.589	114.228	0
+Gaodianzi		CN	Liaoning	40.383	120.139	0
+Gaofeng		CN	Guangdong	22.959	112.042	0
+Gaofeng		CN	Hunan	28.667	110.183	0
+Gaofeng		CN	Hunan	29.437	110.917	0
+Gaofeng		CN	Jiangxi	29.643	115.556	0
+Gaogang		CN	Guangdong	24.021	113.580	0
+Gaogongdao		CN	Jiangsu	34.696	119.475	0
+Gaoguan		CN	Guangdong	24.258	114.718	0
+Gaohe		CN	Anhui	30.742	116.843	0
+Gaohong		CN	Zhejiang	30.320	119.721	0
+Gaohu		CN	Jiangxi	28.926	115.236	0
+Gaohu		CN	Zhejiang	28.337	120.218	0
+Gaojia		CN	Jiangsu	31.826	121.584	0
+Gaojia		CN	Jiangxi	29.001	117.382	0
+Gaojia		CN	Shaanxi	34.360	107.068	0
+Gaojia		CN	Zhejiang	29.004	119.029	0
+Gaojiabu		CN	Shanxi	39.792	112.446	0
+Gaojiacun		CN	Yunnan	25.259	104.063	0
+Gaojialing		CN	Jiangxi	29.168	116.782	0
+Gaojialing		CN	Shaanxi	32.935	107.033	0
+Gaojian		CN	Hubei	29.279	114.068	0
+Gaojiayan		CN	Hubei	30.609	111.056	0
+Gaojiazhuang		CN	Jiangsu	33.045	119.983	0
+Gaojimiao		CN	Hubei	29.642	112.426	0
+Gaokan		CN	Liaoning	40.773	122.374	0
+Gaolan		CN	Jiangxi	28.025	114.706	0
+Gaolan Chengguanzhen		CN	Gansu	36.335	103.946	0
+Gaoleshan		CN	Hubei	29.678	109.145	0
+Gaoliang		CN	Guangdong	23.283	111.942	0
+Gaoliban		CN	Inner Mongolia	44.883	121.800	0
+Gaoling		CN	Beijing	40.602	117.105	0
+Gaoling		CN	Hubei	29.735	112.311	0
+Gaoling		CN	Liaoning	40.146	120.008	0
+Gaoling		CN	Shandong	37.294	121.522	0
+Gaoliying		CN	Beijing	40.171	116.496	0
+Gaolong		CN	Hunan	26.950	113.787	0
+Gaolong		CN	Jiangxi	26.056	115.722	0
+Gaoluo		CN	Hubei	29.732	109.491	0
+Gaomiaoji		CN	Anhui	32.929	118.997	0
+Gaoming		CN	Jiangsu	32.250	120.371	0
+Gaongo		BF	Centre-Sud	12.004	-1.165	0
+Gaopai		CN	Jiangxi	25.490	115.608	0
+Gaopeng		CN	Henan	38.354	114.994	0
+Gaopi		CN	Guangdong	24.192	116.634	0
+Gaoping		CN	Hubei	30.664	110.080	0
+Gaoping		CN	Hunan	27.480	111.142	0
+Gaoping		CN	Jiangxi	27.927	116.155	0
+Gaopo		CN	Sichuan	32.092	106.338	0
+Gaopu		CN	Guangdong	23.157	115.966	0
+Gaoqiao		CN	Anhui	30.800	118.573	0
+Gaoqiao		CN	Fujian	26.560	117.775	0
+Gaoqiao		CN	Guangdong	21.609	109.764	0
+Gaoqiao		CN	Hubei	29.856	114.513	0
+Gaoqiao		CN	Hubei	31.203	114.564	0
+Gaoqiao		CN	Hubei	31.229	110.544	0
+Gaoqiao		CN	Hunan	29.175	110.987	0
+Gaoqiao		CN	Jiangsu	32.229	119.649	0
+Gaoqiao		CN	Jiangxi	28.608	114.207	0
+Gaoqiao		CN	Liaoning	40.899	120.997	0
+Gaoqiao		CN	Shaanxi	34.243	108.706	0
+Gaoqiao		CN	Sichuan	32.093	106.837	0
+Gaoqiao		CN	Zhejiang	28.589	121.228	0
+Gaoqiao		CN	Zhejiang	29.908	121.454	0
+Gaoqiao		CN	Zhejiang	30.102	119.937	0
+Gaoqiao		CN	Zhejiang	30.525	120.544	0
+Gaoqiaolou		CN	Jiangxi	27.020	114.365	0
+Gaoqiu		CN	Henan	33.159	112.076	0
+Gaosha		CN	Fujian	26.428	117.906	0
+Gaoshan		CN	Fujian	25.471	119.557	0
+Gaoshan		CN	Guangdong	21.654	110.898	0
+Gaoshan		CN	Guizhou	28.500	108.167	0
+Gaoshan		CN	Hunan	25.786	112.314	0
+Gaoshanzi		CN	Liaoning	41.548	122.049	0
+Gaoshi		CN	Jiangxi	27.033	114.204	0
+Gaoshi		CN	Zhejiang	28.264	120.126	0
+Gaoshibei		CN	Hubei	30.552	112.669	0
+Gaotai		CN	Liaoning	40.379	120.233	0
+Gaotai		CN	Ningxia	36.449	106.378	0
+Gaotai		CN	Shaanxi	33.019	106.855	0
+Gaotai Chengguanzhen		CN	Gansu	39.345	99.800	0
+Gaotaizi		CN	Heilongjiang	46.132	124.794	0
+Gaotan		CN	Guangdong	23.184	115.304	0
+Gaotang		CN	Fujian	26.803	117.587	0
+Gaotang		CN	Guangdong	23.725	116.946	0
+Gaotang		CN	Jiangxi	29.415	115.775	0
+Gaotang		CN	Shaanxi	34.407	109.652	0
+Gaotang		CN	Shandong	36.860	116.222	0
+Gaotangling		CN	Hunan	28.367	112.817	0
+Gaotian		CN	Guangdong	23.817	113.181	0
+Gaotian		CN	Jiangxi	26.471	116.470	0
+Gaotian		CN	Jiangxi	27.763	116.848	0
+Gaotieling		CN	Hubei	29.862	113.793	0
+Gaotuan		CN	Shandong	37.466	121.143	0
+Gaotun		CN	Liaoning	40.434	122.603	0
+Gaotuo		CN	Liaoning	41.134	122.660	0
+Gaoxian		CN	Shanxi	35.719	111.420	0
+Gaoxiang		CN	Zhejiang	29.928	119.591	0
+Gaoxing		CN	Jiangxi	26.433	115.282	0
+Gaoxu		CN	Jiangsu	34.333	119.008	0
+Gaoya		CN	Shaanxi	34.897	107.314	0
+Gaoyang		CN	Chongqing	31.099	108.679	0
+Gaoyang		CN	Hebei	38.691	115.772	0
+Gaoyang		CN	Hubei	30.766	112.512	0
+Gaoyang		CN	Hubei	31.231	110.762	0
+Gaoyao		CN	Guangdong	23.024	112.446	0
+Gaoyao		CN	Yunnan	24.986	102.623	0
+Gaoyi		CN	Hebei	37.604	114.604	0
+Gaoyi		CN	Henan	32.744	113.456	0
+Gaoyou		CN	Jiangsu	32.776	119.473	0
+Gaoyu		CN	Zhejiang	30.821	119.608	0
+Gaoyunshan		CN	Jiangxi	25.169	115.522	0
+Gaozhai		CN	Qinghai	36.544	101.986	0
+Gaozhou		CN	Jiangxi	28.129	118.074	0
+Gaozhuang		CN	Shaanxi	34.464	108.927	0
+Gaozi		CN	Jiangsu	32.169	119.302	0
+Gao’er		CN	Zhejiang	28.924	120.581	0
+Gaplak		ID	East Java	-8.219	114.347	0
+Gaplek		ID	East Java	-8.129	113.627	0
+Gaplokan		ID	Central Java	-6.895	111.272	0
+Gapluk		ID	East Java	-7.205	111.662	0
+Gapu		CN	Tibet	28.765	89.140	0
+Gapuk		ID	Central Java	-7.033	111.334	0
+Gapura		ID	East Java	-6.947	113.997	0
+Gapura		ID	East Java	-6.997	113.956	0
+Gapurana Daya		ID	East Java	-7.074	113.988	0
+Gar		CN	Tibet	32.119	80.056	0
+Garahaji		ID	West Java	-7.050	108.611	0
+Garahan		ID	East Java	-8.212	113.892	0
+Garaioa		ES	Navarre	42.933	-1.233	0
+Garajati		ID	West Java	-7.050	108.638	0
+Garaku		NG	Nasarawa State	8.847	8.130	0
+Garamur		IN	Assam	26.949	94.172	0
+Garang		CN	Qinghai	36.227	101.562	0
+Garang		ID	Central Java	-6.723	111.403	0
+Garawangi		ID	West Java	-6.999	108.539	0
+Garawati		ID	Banten	-6.364	106.119	0
+Garbi		ID	Central Java	-7.502	109.215	0
+Garcia de Hevia Municipality		VE	Táchira	8.317	-72.252	0
+García Moreno		EC	Carchi	0.560	-77.948	0
+Garden City		SD	Khartoum	15.611	32.565	0
+Gardu		ID	West Java	-7.076	108.385	0
+Gardutanjak		ID	Banten	-6.313	106.101	0
+Gareba		ID	West Java	-7.201	108.369	0
+Garies		ZA	Northern Cape	-30.562	17.989	0
+Garisul		ID	West Java	-6.505	106.496	0
+Garkalne		LV	Ropaži Municipality	57.045	24.420	0
+Garki		NG	Jigawa State	12.435	9.190	0
+Garko		NG	Kano State	11.650	8.803	0
+Garmeh		IR	North Khorasan	36.987	56.289	0
+Garmo		CN	Tibet	31.261	94.916	0
+Garokgek		ID	Banten	-6.311	106.032	0
+Garrigoles		ES	Catalonia	42.100	3.033	0
+Gartog		CN	Tibet	29.685	98.595	0
+Garun Malam		NG	Kano State	11.686	8.370	0
+Garunggang		ID	West Java	-7.205	108.442	0
+Garunggang		ID	West Java	-7.466	108.223	0
+Garza		AR	Santiago del Estero	-28.153	-63.539	0
+Gasi		CN	Qinghai	38.146	90.905	0
+Gaspar		CU	Ciego de Ávila Province	21.740	-78.544	0
+Gasri		ID	East Java	-8.116	113.112	0
+Gastre		AR	Chubut	-42.262	-69.221	0
+Gatú		PA	Veraguas Province	8.528	-80.957	0
+Gawanan		ID	Central Java	-6.534	111.049	0
+Gawu Babangida		NG	Niger State	9.278	6.993	0
+Gawul		ID	West Java	-7.660	108.079	0
+Gaxung		CN	Qinghai	32.067	95.657	0
+Gayabaru		ID	East Nusa Tenggara	-10.844	123.058	0
+Gayak		ID	East Nusa Tenggara	-8.377	123.296	0
+Gayam		ID	Central Java	-6.747	111.478	0
+Gayam		ID	Central Java	-7.220	111.456	0
+Gayam		ID	East Java	-7.164	114.331	0
+Gayam		ID	East Java	-7.176	111.714	0
+Gayam		ID	East Java	-8.235	111.451	0
+Gayamdesa		ID	Central Java	-6.926	111.542	0
+Gayamsari		ID	Central Java	-7.438	108.732	0
+Gayasan Kulon		ID	East Java	-8.266	113.663	0
+Gayhurst		GB	England	52.114	-0.763	0
+Gaziemir		TR	İzmir Province	38.324	27.129	0
+Gaziler		TR	Erzurum	40.422	42.348	0
+Gaúcha do Norte		BR	Mato Grosso	-13.180	-53.254	0
+Gâdinţi		RO	Neamț County	46.933	27.017	0
+Gädheim		DE	Bavaria	50.033	10.350	0

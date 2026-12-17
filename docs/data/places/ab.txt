@@ -1,0 +1,849 @@
+Abidjan		CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	Abican	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	Abidzan	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	Abidzana	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	Abidzanas	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	Abidzans	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	Abidzhan	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	Abidzhan shaary	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	Abigano	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	Abijan	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	Abiyan	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	Abizhan khot	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	abdjan	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	abidajana	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	abijana	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	abijang	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	abijani	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	abydjan	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	abyjan	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Addis Ababa	Ababa	ET	Addis Ababa	9.025	38.747	3860
+Ibadan	abadan	NG	Oyo State	7.378	3.906	3649
+Abuja		NG	FCT	9.058	7.495	2690
+Abuja	Abodza	NG	FCT	9.058	7.495	2690
+Abuja	Abouja	NG	FCT	9.058	7.495	2690
+Abuja	Abuca	NG	FCT	9.058	7.495	2690
+Abuja	Abudz	NG	FCT	9.058	7.495	2690
+Abuja	Abudza	NG	FCT	9.058	7.495	2690
+Abuja	Abudzha	NG	FCT	9.058	7.495	2690
+Abuja	Abugia	NG	FCT	9.058	7.495	2690
+Abuja	Abugo	NG	FCT	9.058	7.495	2690
+Abuja	Abuya	NG	FCT	9.058	7.495	2690
+Abuja	Abuzha	NG	FCT	9.058	7.495	2690
+Abuja	abwja	NG	FCT	9.058	7.495	2690
+Havana	Abana	CU	Havana	23.133	-82.383	2164
+Abu Dhabi		AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	Aboe Dhabi	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	Abou Dabi	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	Abu Dabi	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	Abu Dabis	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	Abu Daby	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	Abu Daibi	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	Abu Dhabi emiraat	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	Abu Zabi	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	Abu Zaby	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	Abu Zabye	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	Abu Zabyo	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	Abu-Dabi khot	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	Abu-Dabio	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	Abu-Dzabi	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	abudabi	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	abudhabi	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	abw zby	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	abwzby	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	Äbu Saby	AE	Abu Dhabi	24.451	54.397	1807
+Abobo		CI	Abidjan Autonomous District	5.416	-4.016	1340
+Abobo	Abobo-Gare	CI	Abidjan Autonomous District	5.416	-4.016	1340
+Aba		NG	Abia State	5.107	7.367	1160
+Aba	Aba i Nigeria	NG	Abia State	5.107	7.367	1160
+Aba	aba  abya	NG	Abia State	5.107	7.367	1160
+Abū Ghurayb		IQ	Baghdad	33.306	44.185	900
+Abū Ghurayb	Abou Ghraib	IQ	Baghdad	33.306	44.185	900
+Abū Ghurayb	Abu Ghraib	IQ	Baghdad	33.306	44.185	900
+Abū Ghurayb	Abu Ghraib - abw ghryb	IQ	Baghdad	33.306	44.185	900
+Abū Ghurayb	Abu Ghraib Farms	IQ	Baghdad	33.306	44.185	900
+Abū Ghurayb	Abu Ghuraib	IQ	Baghdad	33.306	44.185	900
+Abū Ghurayb	Abu-Grejb	IQ	Baghdad	33.306	44.185	900
+Abū Ghurayb	abw ghryb	IQ	Baghdad	33.306	44.185	900
+Ahvaz	abajeu	IR	Khuzestan	31.319	48.684	841
+Ibb	ab	YE	Ibb Governorate	13.967	44.183	772
+Abeokuta		NG	Ogun State	7.156	3.345	735
+Abeokuta	abe'okuta	NG	Ogun State	7.156	3.345	735
+Abeokuta	abwkata	NG	Ogun State	7.156	3.345	735
+Abeokuta	abywkwta	NG	Ogun State	7.156	3.345	735
+Ibagué	abajy	CO	Tolima Department	4.436	-75.203	530
+Ibagué	abygے	CO	Tolima Department	4.436	-75.203	530
+Abomey-Calavi		BJ	Atlantique	6.449	2.356	386
+Abomey-Calavi	Abome Calavi	BJ	Atlantique	6.449	2.356	386
+Abomey-Calavi	Abomei Kalavi	BJ	Atlantique	6.449	2.356	386
+Abomey-Calavi	Abomei Kalavis	BJ	Atlantique	6.449	2.356	386
+Abomey-Calavi	Abomej-Kalavi	BJ	Atlantique	6.449	2.356	386
+Avellaneda	abejaneda	AR	Buenos Aires	-34.660	-58.367	368
+Avellaneda	abeyaneda	AR	Buenos Aires	-34.660	-58.367	368
+Abū al-Kahṣīb		IQ	Basra	30.443	47.878	358
+Abū al-Kahṣīb	Abu Al-Kakhsib	IQ	Basra	30.443	47.878	358
+Bandar Abbas	Abbas	IR	Hormozgan	27.186	56.281	352
+Ganja	Abbasabad	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Abbasapat	AZ	Gǝncǝ	40.682	46.361	331
+Swansea	Abertawe	GB	Wales	51.621	-3.943	300
+Ibaraki	abaraky	JP	Osaka	34.816	135.568	288
+Abbottabad		PK	Khyber Pakhtunkhwa	34.146	73.212	276
+Abbottabad	Abbotabad	PK	Khyber Pakhtunkhwa	34.146	73.212	276
+Plymouth	Aberplymm	GB	England	50.372	-4.143	260
+Irvine	abain	US	California	33.669	-117.823	257
+Irving	abingu	US	Texas	32.814	-96.949	237
+Abadan		IR	Khuzestan	30.339	48.304	231
+Abadan	Abadana	IR	Khuzestan	30.339	48.304	231
+Abadan	Abadanas	IR	Khuzestan	30.339	48.304	231
+Abadan	Abadano	IR	Khuzestan	30.339	48.304	231
+Abadan	abadani	IR	Khuzestan	30.339	48.304	231
+Ibarra	abara	EC	Imbabura	0.349	-78.125	221
+Oviedo	abydw	ES	Asturias	43.360	-5.845	220
+Yamuna Nagar	Abdullahpur	IN	Haryana	30.128	77.284	217
+Yamuna Nagar	Abdullapur	IN	Haryana	30.128	77.284	217
+Xilin Hot	Abaga Pei-tzu-fu	CN	Inner Mongolia	43.967	116.033	213
+Xilin Hot	Abagnar Qi	CN	Inner Mongolia	43.967	116.033	213
+Abha		SA	'Asir Region	18.216	42.505	211
+Abha	Abga	SA	'Asir Region	18.216	42.505	211
+Abha	Abkha	SA	'Asir Region	18.216	42.505	211
+Abha	aba	SA	'Asir Region	18.216	42.505	211
+Abha	abaha	SA	'Asir Region	18.216	42.505	211
+Abha	abeuha	SA	'Asir Region	18.216	42.505	211
+Abha	abuha	SA	'Asir Region	18.216	42.505	211
+Sidi Bel Abbes	Abbes	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Turku	Abo	FI	Southwest Finland	60.451	22.269	207
+Turku	Aboa	FI	Southwest Finland	60.451	22.269	207
+Aberdeen		GB	Scotland	57.144	-2.098	199
+Aberdeen	Aberdin	GB	Scotland	57.144	-2.098	199
+Aberdeen	Aberdina	GB	Scotland	57.144	-2.098	199
+Aberdeen	Aberdino	GB	Scotland	57.144	-2.098	199
+Aberdeen	Aberdins	GB	Scotland	57.144	-2.098	199
+Aberdeen	Aberdon	GB	Scotland	57.144	-2.098	199
+Aberdeen	Aberdonia	GB	Scotland	57.144	-2.098	199
+Aberdeen	Aberdynas	GB	Scotland	57.144	-2.098	199
+Aberdeen	Aberdzin	GB	Scotland	57.144	-2.098	199
+Aberdeen	Aburdijn	GB	Scotland	57.144	-2.098	199
+Aberdeen	abadin	GB	Scotland	57.144	-2.098	199
+Aberdeen	aberdini	GB	Scotland	57.144	-2.098	199
+Aberdeen	abrdyn	GB	Scotland	57.144	-2.098	199
+Abakan		RU	Khakasiya Republic	53.715	91.426	184
+Abakan	Abakan shaary	RU	Khakasiya Republic	53.715	91.426	184
+Abakan	Abakana	RU	Khakasiya Republic	53.715	91.426	184
+Abakan	Abakanas	RU	Khakasiya Republic	53.715	91.426	184
+Abakan	Abakanskoye	RU	Khakasiya Republic	53.715	91.426	184
+Abakan	abkan	RU	Khakasiya Republic	53.715	91.426	184
+Ipswich	abswtsh	GB	England	52.059	1.155	179
+Bushehr	Abu Shahr	IR	Bushehr	28.969	50.837	165
+Bushehr	Abu Shehr	IR	Bushehr	28.969	50.837	165
+Bushehr	Abuschehr	IR	Bushehr	28.969	50.837	165
+Suleja	Abudzha	NG	Niger State	9.181	7.179	162
+Suleja	Abuja	NG	Niger State	9.181	7.179	162
+Abaetetuba		BR	Pará	-1.718	-48.883	158
+Aberdeen		HK	Southern District	22.248	114.153	157
+Aberdeen	Aberdeen Harbour	HK	Southern District	22.248	114.153	157
+Aberdeen	Aberdin	HK	Southern District	22.248	114.153	157
+Aberdeen	Aburdijn	HK	Southern District	22.248	114.153	157
+Aberdeen	abrdyn	HK	Southern District	22.248	114.153	157
+Abū Kabīr		EG	Sharqia	30.725	31.671	154
+Abū Kabīr	Abu Kebir	EG	Sharqia	30.725	31.671	154
+Abū Kabīr	Abu Kibir	EG	Sharqia	30.725	31.671	154
+Abū Kabīr	abw kbyr	EG	Sharqia	30.725	31.671	154
+Escondido	Abaʼtó	US	California	33.119	-117.086	151
+Abohar		IN	Punjab	30.145	74.196	145
+Abohar	Abokhar	IN	Punjab	30.145	74.196	145
+Abohar	abohara	IN	Punjab	30.145	74.196	145
+Abohar	abwhar	IN	Punjab	30.145	74.196	145
+Çanakkale	Abydus	TR	Canakkale	40.156	26.413	144
+Abbotsford		CA	British Columbia	49.058	-122.253	141
+Abbotsford	Abbotsford British Columbia	CA	British Columbia	49.058	-122.253	141
+Abbotsford	Abotsford	CA	British Columbia	49.058	-122.253	141
+Abbotsford	Abotsfordas	CA	British Columbia	49.058	-122.253	141
+Abbotsford	abottsufodo	CA	British Columbia	49.058	-122.253	141
+Abbotsford	abwtsfwrd	CA	British Columbia	49.058	-122.253	141
+Abbotsford	abwtsfwrd  brytysh klmbya	CA	British Columbia	49.058	-122.253	141
+Abéché		TD	Ouadaï	13.829	20.832	140
+Abéché	Abacher	TD	Ouadaï	13.829	20.832	140
+Abéché	Abecher	TD	Ouadaï	13.829	20.832	140
+Abéché	Abese	TD	Ouadaï	13.829	20.832	140
+Abéché	Abeshe	TD	Ouadaï	13.829	20.832	140
+Abéché	Abesheh	TD	Ouadaï	13.829	20.832	140
+Abéché	abesye	TD	Ouadaï	13.829	20.832	140
+Abéché	abshy	TD	Ouadaï	13.829	20.832	140
+Abéché	abyshy	TD	Ouadaï	13.829	20.832	140
+Abéché	abyshے	TD	Ouadaï	13.829	20.832	140
+Abéché	abےchے	TD	Ouadaï	13.829	20.832	140
+Apeldoorn	abldwrn	NL	Gelderland	52.210	5.969	137
+Ebina	abyna	JP	Kanagawa	35.381	139.397	137
+Ebina	abyna  kanagawa	JP	Kanagawa	35.381	139.397	137
+Abakaliki		NG	Ebonyi State	6.325	8.114	134
+Abakaliki	abakariki	NG	Ebonyi State	6.325	8.114	134
+Abakaliki	abkalky	NG	Ebonyi State	6.325	8.114	134
+Abakaliki	abkalyky	NG	Ebonyi State	6.325	8.114	134
+Ebetsu	abtsw  hwkaydw	JP	Hokkaido	43.108	141.551	134
+Ebetsu	abytsw	JP	Hokkaido	43.108	141.551	134
+Abiko		JP	Chiba	35.867	140.017	132
+Abiko	abikʼo	JP	Chiba	35.867	140.017	132
+Abiko	abykw  chyba	JP	Chiba	35.867	140.017	132
+Abengourou		CI	Comoé District	6.730	-3.496	131
+Abengourou	Abenguru	CI	Comoé District	6.730	-3.496	131
+Abengourou	abang-gulu	CI	Comoé District	6.730	-3.496	131
+Abengourou	abenaguru	CI	Comoé District	6.730	-3.496	131
+Abengourou	abengoru	CI	Comoé District	6.730	-3.496	131
+Abengourou	abenguro	CI	Comoé District	6.730	-3.496	131
+Abengourou	abngwrw	CI	Comoé District	6.730	-3.496	131
+Abengourou	abnqwrw	CI	Comoé District	6.730	-3.496	131
+Abengourou	abnګwrw	CI	Comoé District	6.730	-3.496	131
+Opole	abwlwsky	PL	Opole Voivodeship	50.671	17.926	128
+Abilene		US	Texas	32.449	-99.733	125
+Abilene	Abilenas	US	Texas	32.449	-99.733	125
+Abilene	Abilin	US	Texas	32.449	-99.733	125
+Abilene	Abilina	US	Texas	32.449	-99.733	125
+Abilene	Abulijn	US	Texas	32.449	-99.733	125
+Abilene	abirin	US	Texas	32.449	-99.733	125
+Abilene	abylyn	US	Texas	32.449	-99.733	125
+Abilene	abylyn  tgzas	US	Texas	32.449	-99.733	125
+Cabudwaaq	Abduuch	SO	Galguduud	6.246	46.225	120
+Cabudwaaq	Abduuk	SO	Galguduud	6.246	46.225	120
+Cabudwaaq	Abduwak	SO	Galguduud	6.246	46.225	120
+Cabudwaaq	Abudvak	SO	Galguduud	6.246	46.225	120
+Cabudwaaq	Abudwaaq	SO	Galguduud	6.246	46.225	120
+Cabudwaaq	Abudwak	SO	Galguduud	6.246	46.225	120
+Cabudwaaq	Abudwaq	SO	Galguduud	6.246	46.225	120
+Abomey		BJ	Zou	7.183	1.991	118
+Abomey	Abomei	BJ	Zou	7.183	1.991	118
+Abomey	Abomej	BJ	Zou	7.183	1.991	118
+Abomey	abomaya	BJ	Zou	7.183	1.991	118
+Abomey	abwmy	BJ	Zou	7.183	1.991	118
+Abomey	abwmyy	BJ	Zou	7.183	1.991	118
+Abomey	abwmے	BJ	Zou	7.183	1.991	118
+Arvada	abada	US	Colorado	39.803	-105.087	115
+Arvada	abaeda	US	Colorado	39.803	-105.087	115
+Abnūb		EG	Asyut	27.269	31.152	112
+Abnūb	abnwb	EG	Asyut	27.269	31.152	112
+Gabès	Abes	TN	Gabès Governorate	33.881	10.098	110
+Abu Gharaq		IQ	Babil	32.527	44.344	108
+Abu Gharaq	Abi Gharaq	IQ	Babil	32.527	44.344	108
+Abu Gharaq	Abu Gkharak	IQ	Babil	32.527	44.344	108
+Abu Gharaq	aby ghrq	IQ	Babil	32.527	44.344	108
+Abū Tīj		EG	Asyut	27.045	31.318	105
+Abū Tīj	Abu Tig	EG	Asyut	27.045	31.318	105
+Abū Tīj	Abu Tik	EG	Asyut	27.045	31.318	105
+Abū Tīj	abw tyj	EG	Asyut	27.045	31.318	105
+Abreu e Lima		BR	Pernambuco	-7.912	-34.903	104
+Abreu e Lima	Abreu-i-Lima	BR	Pernambuco	-7.912	-34.903	104
+Abreu e Lima	abre'u e lima	BR	Pernambuco	-7.912	-34.903	104
+Abreu e Lima	abrw a lyma  prnambwka	BR	Pernambuco	-7.912	-34.903	104
+Ébolowa	abwlwa	CM	South	2.900	11.150	101
+Ébolowa	abwlwwa	CM	South	2.900	11.150	101
+Abū Qurqāş		EG	Minya	27.930	30.838	90
+Abū Qurqāş	Abu Gurgas	EG	Minya	27.930	30.838	90
+Abū Qurqāş	Abu Kerkae	EG	Minya	27.930	30.838	90
+Abū Qurqāş	Abu Kirkas	EG	Minya	27.930	30.838	90
+Abū Qurqāş	Abu-Qirqas	EG	Minya	27.930	30.838	90
+Abū Qurqāş	abw qrqas	EG	Minya	27.930	30.838	90
+New Plymouth	Aberplymm Nowydh	NZ	Taranaki Region	-39.067	174.083	90
+Avignon	Abinion	FR	Provence-Alpes-Côte d'Azur	43.948	4.809	90
+Avignon	abinyong	FR	Provence-Alpes-Côte d'Azur	43.948	4.809	90
+Abū an Numrus		EG	Giza	29.950	31.200	87
+Abū an Numrus	Abu el-Numrus	EG	Giza	29.950	31.200	87
+Abū an Numrus	Abu en Numrus	EG	Giza	29.950	31.200	87
+Ibshawāy	abshway	EG	Faiyum	29.359	30.681	86
+Fort Abbas	Abbas	PK	Punjab	29.193	72.855	83
+Yirga ‘Alem	Abosto	ET	Sidama Region	6.750	38.417	82
+Aveiro	Abeiro	PT	Aveiro	40.646	-8.646	81
+Elbistan	Ablastan	TR	Kahramanmaraş	38.206	37.198	80
+Avilés	abilleseu	ES	Asturias	43.555	-5.925	79
+Avilés	abiresu	ES	Asturias	43.555	-5.925	79
+Avilés	abyls	ES	Asturias	43.555	-5.925	79
+Upland	abland	US	California	34.098	-117.648	76
+Mbabane	ababane	SZ	Hhohho Region	-26.317	31.133	76
+Aprilia	abrylya	IT	Lazio	41.595	12.654	75
+Ubud	abwd	ID	Bali	-8.510	115.265	75
+Appleton	ablytwn	US	Wisconsin	44.262	-88.415	74
+Abancay		PE	Apurímac Department	-13.634	-72.884	72
+Abancay	Abancai	PE	Apurímac Department	-13.634	-72.884	72
+Abancay	Abancaius	PE	Apurímac Department	-13.634	-72.884	72
+Abancay	Abankaj	PE	Apurímac Department	-13.634	-72.884	72
+Abancay	Abankajus	PE	Apurímac Department	-13.634	-72.884	72
+Abancay	Abankay	PE	Apurímac Department	-13.634	-72.884	72
+Abancay	abanaka'i	PE	Apurímac Department	-13.634	-72.884	72
+Abancay	abangkai	PE	Apurímac Department	-13.634	-72.884	72
+Abancay	abanka'i	PE	Apurímac Department	-13.634	-72.884	72
+Abancay	abankai	PE	Apurímac Department	-13.634	-72.884	72
+Abancay	abankaya	PE	Apurímac Department	-13.634	-72.884	72
+Apple Valley	abbl faly	US	California	34.501	-117.186	72
+Abhar		IR	Zanjan	36.147	49.218	70
+Abhar	Abkhar	IR	Zanjan	36.147	49.218	70
+Abhar	abhr	IR	Zanjan	36.147	49.218	70
+Abū ‘Arīsh		SA	Jazan Region	16.969	42.833	70
+Abū ‘Arīsh	Abi `Arish	SA	Jazan Region	16.969	42.833	70
+Abū ‘Arīsh	Abu al `Arish	SA	Jazan Region	16.969	42.833	70
+Ambovombe	abovombe	MG	Androy	-25.178	46.087	69
+Obonoma	Abonnema	NG	Rivers State	4.711	6.791	69
+Abū al Maţāmīr		EG	Beheira	30.910	30.174	67
+Abū al Maţāmīr	Abu `elwet-Matamir	EG	Beheira	30.910	30.174	67
+Abū al Maţāmīr	Abu el Matamir	EG	Beheira	30.910	30.174	67
+Abepura		ID	Papua	-2.596	140.632	62
+Auburn	abarna	US	Alabama	32.610	-85.481	62
+Auburn	abrn  alabama	US	Alabama	32.610	-85.481	62
+Abū Ḩummuş		EG	Beheira	31.093	30.314	61
+Abū Ḩummuş	Abou Hommos	EG	Beheira	31.093	30.314	61
+Abū Ḩummuş	Abu Huminus	EG	Beheira	31.093	30.314	61
+Abū Ḩummuş	Abu Humus	EG	Beheira	31.093	30.314	61
+Abū Ḩummuş	abw hms	EG	Beheira	31.093	30.314	61
+Apatity	abatyty	RU	Murmansk	67.583	33.413	61
+Ābyek		IR	Qazvin Province	36.040	50.531	60
+Ābyek	Abiak	IR	Qazvin Province	36.040	50.531	60
+Ābyek	Abiak Sarai	IR	Qazvin Province	36.040	50.531	60
+Ābyek	Abyek Sofla	IR	Qazvin Province	36.040	50.531	60
+Ābyek	Abyek-e Pa'in	IR	Qazvin Province	36.040	50.531	60
+Ābyek	abyiki payyn	IR	Qazvin Province	36.040	50.531	60
+Ābyek	abyk	IR	Qazvin Province	36.040	50.531	60
+Aboisso		CI	Comoé District	5.468	-3.207	59
+Aboisso	Abisso	CI	Comoé District	5.468	-3.207	59
+Aboisso	Aboisas	CI	Comoé District	5.468	-3.207	59
+Aboisso	Aboiso	CI	Comoé District	5.468	-3.207	59
+Aboisso	Aboissa	CI	Comoé District	5.468	-3.207	59
+Aboisso	Abuasso	CI	Comoé District	5.468	-3.207	59
+Aboisso	abwaysw	CI	Comoé District	5.468	-3.207	59
+Abadeh		IR	Fars	31.161	52.651	59
+Abadeh	abadh	IR	Fars	31.161	52.651	59
+Ābādeh		IR	Fars	28.832	53.173	59
+Ābādeh	abadh	IR	Fars	28.832	53.173	59
+Ávila	Abela	ES	Castille and León	40.657	-4.700	58
+Ávila	Abila	ES	Castille and León	40.657	-4.700	58
+Ávila	Abula	ES	Castille and León	40.657	-4.700	58
+Ávila	abira	ES	Castille and León	40.657	-4.700	58
+Ālbū Kamāl	Abou Kemal	SY	Deir ez-Zor	34.452	40.919	58
+Ālbū Kamāl	Abu Kamal	SY	Deir ez-Zor	34.452	40.919	58
+Ālbū Kamāl	Abu Kemal	SY	Deir ez-Zor	34.452	40.919	58
+Ālbū Kamāl	abw kmal	SY	Deir ez-Zor	34.452	40.919	58
+Ābu Road		IN	Rajasthan	24.480	72.782	56
+Abington		US	Pennsylvania	40.121	-75.118	55
+Abington	Abington Township	US	Pennsylvania	40.121	-75.118	55
+Abington	abinton	US	Pennsylvania	40.121	-75.118	55
+Ābyek		IR	Markazi	36.067	50.550	55
+Ābyek	Abiak	IR	Markazi	36.067	50.550	55
+Ābyek	abyik	IR	Markazi	36.067	50.550	55
+Les Abymes	Abeymes	GP	Guadeloupe	16.273	-61.505	54
+Les Abymes	Abymes	GP	Guadeloupe	16.273	-61.505	54
+Apple Valley	abl faly	US	Minnesota	44.732	-93.218	51
+Ubauro	abawrw	PK	Sindh	28.164	69.731	51
+Abovyan		AM	Kotayk	40.272	44.633	51
+Abovyan	Abovean	AM	Kotayk	40.272	44.633	51
+Abovyan	Abovian	AM	Kotayk	40.272	44.633	51
+Abovyan	Abovianas	AM	Kotayk	40.272	44.633	51
+Abovyan	Abovjan	AM	Kotayk	40.272	44.633	51
+Abovyan	Abowian	AM	Kotayk	40.272	44.633	51
+Abovyan	Abowjan	AM	Kotayk	40.272	44.633	51
+Abovyan	Abowyan	AM	Kotayk	40.272	44.633	51
+Abovyan	aboviani	AM	Kotayk	40.272	44.633	51
+Abovyan	abwfyan  ararat	AM	Kotayk	40.272	44.633	51
+Abovyan	abwwyan	AM	Kotayk	40.272	44.633	51
+Ambatondrazaka	abatondrajaka	MG	Alaotra Mangoro	-17.833	48.417	50
+Abu Jibeha		SD	Southern Kordofan	11.456	31.229	47
+Abū Ḩammād		EG	Sharqia	30.538	31.679	43
+Abdu Rahiman Nagar		IN	Kerala	11.070	75.939	42
+Abadan		TM	Ahal	38.054	58.197	39
+Abingdon		GB	England	51.671	-1.283	39
+Abū Qīr		EG	Alexandria	31.311	30.061	38
+Abashiri		JP	Hokkaido	44.021	144.270	36
+Abucay		PH	Central Luzon	14.733	120.534	36
+Abay		KZ	Karaganda	49.635	72.865	35
+Abinsk		RU	Krasnodar Krai	44.871	38.158	35
+Ābīy Ādī		ET	Tigray	13.561	38.974	34
+Abbiategrasso		IT	Lombardy	45.398	8.917	33
+Abu Suweir-el-Mahatta		EG	Sharqia	30.570	32.115	33
+Abrantes		ES	Madrid	40.379	-3.726	32
+Aberdare		GB	Wales	51.714	-3.449	31
+Abomsa		ET	Amhara	9.983	39.983	30
+Abalak		NE	Tahoua Region	15.451	6.279	30
+Abqaiq		SA	Eastern Province	25.934	49.669	29
+Aberdeen		US	South Dakota	45.465	-98.486	28
+Abarkūh		IR	Yazd Province	31.129	53.282	28
+Abasolo		MX	Guanajuato	20.450	-101.530	27
+Abbeville		FR	Hauts-de-France	50.105	1.835	26
+Abala		ET	Tigray	14.233	37.000	25
+Ābu		IN	Rajasthan	24.594	72.718	25
+Ābderafī		ET	Amhara	13.733	36.450	24
+Abong Mbang		CM	East	3.983	13.183	24
+Abim		UG	Northern Region	2.702	33.676	24
+Abay		KZ	Turkistan	41.347	68.950	24
+Abou el Hassan		DZ	Chlef	36.417	1.196	24
+Ābdānān		IR	Ilam Province	32.993	47.420	24
+Abū Zabad		SD	West Kordofan	12.350	29.250	23
+Abaeté		BR	Minas Gerais	-19.160	-45.446	23
+Abdulino		RU	Orenburg Oblast	53.686	53.655	21
+Abrama		IN	Gujarat	20.859	72.906	21
+Aboisso Comoé		CI	Comoé District	5.735	-3.403	21
+Abaré		BR	Bahia	-8.720	-39.114	20
+Abba		CF	Nana-Mambéré	5.334	15.152	20
+Abrīsham		IR	Isfahan	32.556	51.573	20
+Abyei		SD	West Kordofan	9.595	28.435	20
+Abadia de Goiás		BR	Goiás	-16.757	-49.438	19
+Abuko		GM	Western	13.404	-16.656	19
+Āb Pakhsh		IR	Bushehr	29.359	51.074	19
+Aberystwyth		GB	Wales	52.415	-4.083	19
+Aburi		GH	Eastern	5.848	-0.174	18
+Abano Terme		IT	Veneto	45.358	11.787	18
+Abū Ţisht		EG	Qena	26.120	32.095	18
+‘Abasān al Kabīrah		PS	Gaza Strip	31.319	34.340	18
+Abaza		RU	Khakasiya Republic	52.653	90.095	18
+Abū Hayl		AE	Dubai	25.284	55.332	18
+Abbey Wood		GB	England	51.487	0.107	18
+Abejorral		CO	Antioquia	5.789	-75.427	18
+Abelardo Luz		BR	Santa Catarina	-26.565	-52.328	17
+Abreus		CU	Cienfuegos Province	22.278	-80.569	17
+Abony		HU	Pest County	47.190	20.005	16
+Aberdeen		US	Washington	46.975	-123.816	16
+Abington		US	Massachusetts	42.105	-70.945	16
+Abhayāpuri		IN	Assam	26.323	90.685	16
+Abuyog		PH	Eastern Visayas	10.747	125.011	16
+Aboka		CI	Sassandra-Marahoue	6.539	-6.816	16
+Aberdeen		US	Maryland	39.510	-76.164	16
+Abakumova		UA	Donetsk	48.002	37.597	15
+Abala		NE	Tillabéri Region	14.937	3.434	15
+Abide		TR	Ağrı	39.720	43.046	15
+Aboudé		CI	Lagunes District	5.896	-4.563	15
+Abū Sinān		IL	Northern District	32.959	35.172	15
+Abhanpur		IN	Chhattisgarh	21.053	81.741	14
+Abū Zayyān		LY	Jabal al Gharbi	32.100	12.979	14
+Abre Campo		BR	Minas Gerais	-20.301	-42.477	14
+Abergavenny		GB	Wales	51.821	-3.017	14
+Abrantes		PT	Santarém	39.467	-8.200	14
+Abalak		RU	Tyumen Oblast	58.129	68.594	14
+Abadla		DZ	Béchar	31.019	-2.724	14
+Abongoua		CI	Comoé District	6.653	-4.102	13
+'Abās Ābād		IR	Māzandarān	36.728	51.106	13
+Abbey Road		GB	England	51.535	-0.178	13
+Abarán		ES	Murcia	38.206	-1.399	13
+Abensberg		DE	Bavaria	48.817	11.850	13
+Abak		NG	Akwa Ibom State	4.982	7.789	13
+Aberdeen		CA	British Columbia	50.650	-120.367	12
+Abbeville		US	Louisiana	29.975	-92.134	12
+Abdul Khel		PK	Khyber Pakhtunkhwa	32.400	70.913	12
+Abrera		ES	Catalonia	41.517	1.901	12
+Abū Dīs		PS	West Bank	31.762	35.262	12
+Abergele		GB	Wales	53.284	-3.582	11
+Abertillery		GB	Wales	51.730	-3.134	11
+Abongoua		CI	Lagunes District	6.247	-3.543	11
+Abrego		CO	Norte de Santander Department	8.082	-73.221	11
+Aberfoyle Park		AU	South Australia	-35.077	138.592	11
+Abou Déïa		TD	Salamat	11.448	19.279	11
+Āb Sard		IR	Tehran	35.623	52.153	11
+Abdel Begrou		ML	Bamako	15.498	-6.951	11
+Abbots Langley		GB	England	51.706	-0.418	10
+Abbaspur		IN	Jammu and Kashmir	33.817	73.976	10
+Abercarn		GB	Wales	51.647	-3.135	10
+Aberkenfig		GB	Wales	51.540	-3.596	10
+Abram		GB	England	53.509	-2.593	10
+Abaiara		BR	Ceará	-7.360	-39.049	10
+Abdurahmoni Jomí		TJ	Khatlon Province	37.946	68.809	10
+Aban		RU	Krasnoyarsk Krai	56.677	96.065	10
+Abra Pampa		AR	Jujuy	-22.723	-65.697	9
+Abraveses		PT	Viseu	40.681	-7.921	9
+Abdi		TD	Ouadaï	12.800	21.300	9
+Abū Ghaush		IL	Jerusalem	31.806	35.109	9
+Aboso		GH	Western	5.361	-1.949	9
+Aberdeen		ZA	Eastern Cape	-32.476	24.065	9
+Aberdeen Centre		HK	Southern District	22.248	114.154	8
+Abira		JP	Hokkaido	42.817	141.833	8
+Absecon		US	New Jersey	39.428	-74.496	8
+Abatskoye		RU	Tyumen Oblast	56.288	70.454	8
+Abirāmam		IN	Tamil Nadu	9.442	78.440	8
+Abingdon		US	Virginia	36.710	-81.977	8
+Ābbar		IR	Zanjan	36.926	48.958	8
+Abbotsford		AU	Victoria	-37.800	145.000	8
+Abaamang		GQ	Wele-Nzas	1.676	10.631	8
+Abtsgmünd		DE	Baden-Wurttemberg	48.895	10.002	7
+Ābādeh Ţashk		IR	Fars	29.811	53.727	7
+Absam		AT	Tyrol	47.296	11.506	7
+Aberdeen		US	North Carolina	35.132	-79.429	7
+Abaíra		BR	Bahia	-13.250	-41.664	7
+Abatiá		BR	Paraná	-23.304	-50.312	7
+Abradine		CI	Lagunes District	6.200	-3.611	7
+Abadiânia		BR	Goiás	-16.204	-48.707	7
+Abraka		NG	Delta	5.790	6.105	7
+Abcoude		NL	Utrecht	52.273	4.969	7
+Åby		SE	Östergötland	58.667	16.183	7
+Abronambué		CI	Comoé District	6.756	-3.341	7
+Ābdān		IR	Bushehr	28.080	51.768	7
+Abocho		NG	Kogi State	7.568	6.986	7
+Abilene		US	Kansas	38.917	-97.214	7
+Abagur		RU	Kuzbass	53.731	87.253	7
+Ābī Beyglū		IR	Ardabil Province	38.281	48.551	7
+Abanilla		ES	Murcia	38.205	-1.042	7
+Abertridwr		GB	Wales	51.596	-3.268	7
+Abbadia San Salvatore		IT	Tuscany	42.881	11.672	6
+Åbybro		DK	North Denmark	57.162	9.730	6
+Abié		CI	Lagunes District	5.866	-3.926	6
+Abadia dos Dourados		BR	Minas Gerais	-18.486	-47.403	6
+Abel Figueiredo		BR	Pará	-4.954	-48.393	6
+Abrud		RO	Alba County	46.274	23.063	6
+Abasolo		MX	Tamaulipas	24.059	-98.374	6
+‘Abasān al Jadīdah		PS	Gaza Strip	31.342	34.346	6
+Abercynon		GB	Wales	51.645	-3.327	6
+Abbeydale		CA	Alberta	51.059	-113.929	6
+Ablon-sur-Seine		FR	Île-de-France	48.727	2.427	6
+‘Abdolābād		IR	Razavi Khorasan	35.068	58.796	6
+Abū Ḩomeyz̧eh		IR	Khuzestan	31.529	48.220	6
+Abenberg		DE	Bavaria	49.243	10.964	5
+Abegondo		ES	Galicia	43.217	-8.283	5
+Aberdeen		US	Mississippi	33.825	-88.544	5
+Abbotsford		AU	New South Wales	-33.849	151.128	5
+Aberglasslyn		AU	New South Wales	-32.700	151.533	5
+Above Rocks		JM	Saint Catherine Parish	18.107	-76.876	5
+Abbeville		US	South Carolina	34.178	-82.379	5
+‘Abbāsābād-e Sardār		IR	Kerman	28.683	59.079	5
+Abéanou		CI	Lacs District	6.973	-4.233	5
+Abercanaid		GB	Wales	51.724	-3.366	5
+Abu Simbel		EG	Aswan	22.346	31.616	5
+Abingdon		US	Maryland	39.462	-76.279	5
+Aborlan		PH	Mimaropa	9.434	118.549	5
+Abadjin-Kouté		CI	Abidjan Autonomous District	5.330	-4.152	5
+Aba		HU	Fejér	47.029	18.522	5
+Abaga		PH	Northern Mindanao	7.938	123.772	5
+Abbotsdale		ZA	Western Cape	-33.487	18.676	5
+Abstatt		DE	Baden-Wurttemberg	49.068	9.291	4
+Abuyon		PH	Calabarzon	13.623	122.519	4
+Aby		CI	Comoé District	5.305	-3.169	4
+Abbotsbury		AU	New South Wales	-33.870	150.861	4
+Abū Mūsá		AE		25.867	55.024	4
+Abscon		FR	Hauts-de-France	50.333	3.300	4
+Abádszalók		HU	Jász-Nagykun-Szolnok	47.467	20.600	4
+Abasha		GE	Samegrelo and Zemo Svaneti	42.205	42.204	4
+Abadzekhskaya		RU	Adygeya Republic	44.394	40.221	4
+Abbadia Alpina		IT	Piedmont	44.886	7.315	4
+Abana		TR	Kastamonu	41.979	34.011	4
+Abbey		GB	England	51.540	0.078	4
+Aberfeldie		AU	Victoria	-37.760	144.897	4
+Abasolo del Valle		MX	Veracruz	17.783	-95.546	4
+Abzakovo		RU	Bashkortostan Republic	53.829	58.593	4
+Aberdeen		US	Massachusetts	42.345	-71.150	4
+Aberfan		GB	Wales	51.689	-3.342	4
+Abolikro		CI	Vallée du Bandama District	7.685	-5.333	4
+Abrigada		PT	Lisbon	39.144	-9.019	3
+Abé		CI	Lagunes District	5.660	-3.988	3
+Abramovka		RU	Voronezh Oblast	51.189	41.020	3
+Abuyog		PH	Bicol Region	12.946	124.052	3
+Abu		JP	Yamaguchi	34.500	131.467	3
+Abram		RO	Bihor County	47.317	22.383	3
+Abradinou		CI	Comoé District	6.196	-3.455	3
+Abadín		ES	Galicia	43.367	-7.483	3
+Abasár		HU	Heves County	47.797	20.003	3
+Abingdon		US	Illinois	40.804	-90.402	3
+Abaújszántó		HU	Borsod-Abaúj-Zemplén	48.283	21.200	3
+Abtar		IR	Sistan and Baluchestan	27.233	60.882	3
+‘Abdol Khān-e Pā'īn		IR	Khuzestan	31.874	48.342	3
+Abaí		PY	Caazapá	-26.038	-55.947	3
+Abrau-Dyurso		RU	Krasnodar Krai	44.700	37.601	3
+Abda		HU	Győr-Moson-Sopron	47.695	17.545	3
+Abra de Ilog		PH	Mimaropa	13.444	120.729	3
+‘Abbāsābād-e Farāmūshān		IR	Razavi Khorasan	35.056	59.470	3
+Abrămuţ		RO	Bihor County	47.317	22.250	3
+Abasolo		MX	Chiapas	16.821	-92.216	3
+Abucay		PH	Bicol Region	12.982	123.649	3
+Ablis		FR	Île-de-France	48.517	1.836	3
+‘Abr Bayt Sayf		SY	Hama	35.378	36.317	3
+Abbeville		US	Georgia	31.992	-83.307	3
+Abigui		CI	Lacs District	6.695	-4.834	3
+Ābādān		IR	Sistan and Baluchestan	27.328	60.750	3
+Āb‘alī		IR	Tehran	35.763	51.965	3
+Abbasanta		IT	Sardinia	40.128	8.818	3
+Abévé		CI	Lagunes District	5.911	-4.744	3
+Abernathy		US	Texas	33.832	-101.843	3
+Abīsh Aḩmad		IR	East Azerbaijan	39.043	47.316	3
+‘Abbāsā		IR	Māzandarān	36.546	51.992	3
+Aberdeen		US	Florida	26.551	-80.149	3
+Abreulândia		BR	Tocantins	-9.621	-49.151	3
+Aboyne		GB	Scotland	57.075	-2.780	3
+Abbeville		US	Alabama	31.572	-85.250	3
+Abbadia Lariana		IT	Lombardy	45.899	9.335	3
+Abis		PH	Central Visayas	9.717	122.944	3
+Abū ol Verdī		IR	Fars	30.216	53.158	3
+Abdon Batista		BR	Santa Catarina	-27.611	-51.023	3
+Abdipaşa		TR	Bartın	41.517	32.561	3
+Abala		CG	Pool	-3.360	15.476	3
+Absdorf		AT	Lower Austria	48.400	15.979	3
+Abrest		FR	Auvergne-Rhône-Alpes	46.099	3.445	3
+Abita Springs		US	Louisiana	30.479	-90.040	2
+Abiéhou		CI	Lagunes District	5.554	-4.531	2
+Abaca		PH	Central Visayas	9.920	124.505	2
+Abiati		CI	Comoé District	5.290	-3.171	2
+Abapó Viejo		BO	Santa Cruz Department	-18.886	-63.383	2
+Aberdare		AU	New South Wales	-32.841	151.382	2
+Abulug		PH	Cagayan Valley	18.445	121.453	2
+Abiera		PH	Western Visayas	11.575	122.090	2
+Abut		PH	Cagayan Valley	17.354	121.601	2
+Abermain		AU	New South Wales	-32.807	151.428	2
+Abbotsford		US	Wisconsin	44.946	-90.316	2
+Aboutou		CI	Comoé District	5.218	-3.341	2
+Abangay		PH	Western Visayas	10.967	122.650	2
+Abucayan		PH	Central Visayas	9.929	123.915	2
+Abilay		PH	Western Visayas	10.733	122.500	2
+Abaca		PH	Western Visayas	11.134	122.716	2
+Aboulié		CI	Comoé District	5.455	-2.923	2
+Abdenago C. García		MX	Chihuahua	29.992	-107.552	2
+Abbotts Ann		GB	England	51.190	-1.532	2
+Abata		CI	Abidjan Autonomous District	5.323	-3.914	2
+Aberdeen Proving Ground		US	Maryland	39.467	-76.131	2
+Abbekerk		NL	North Holland	52.732	5.018	2
+Abram		US	Texas	26.200	-98.411	2
+‘Ābūd		PS	West Bank	32.016	35.068	2
+Āb Bandān Sar		IR	Māzandarān	36.553	53.110	2
+Abbeyfeale		IE	Munster	52.381	-9.303	2
+Aberdeen		AU	New South Wales	-32.166	150.890	2
+Abouakro		CI	Lacs District	6.413	-5.155	2
+Abram Mys		RU	Murmansk	68.978	33.019	2
+Abasolo		MX	Nuevo León	25.947	-100.398	2
+Aberfeldy		GB	Scotland	56.622	-3.867	2
+Abtissendorf		AT	Styria	46.996	15.456	2
+Abelardo L. Rodríguez		MX	Morelos	18.738	-98.985	2
+Aberdeen		US	Idaho	42.944	-112.838	2
+Ābkenār		IR	Gilan Province	37.460	49.332	2
+Ablain-Saint-Nazaire		FR	Hauts-de-France	50.393	2.709	2
+Abalá		MX	Yucatán	20.648	-89.681	2
+‘Abbāsābād-e ‘Arab		IR	Razavi Khorasan	36.673	57.486	2
+Aberdeen		US	Indiana	41.439	-87.111	2
+Ābī-ye Soflá		IR	Zanjan	36.030	48.605	2
+Abrakunis		AZ	Nakhchivan	39.136	45.637	2
+Abadjin-Doumé		CI	Abidjan Autonomous District	5.310	-4.147	2
+Abborrberget		SE	Dalarna	60.150	14.800	2
+Abondant		FR	Centre-Val de Loire	48.786	1.440	2
+Abbottsfield		CA	Alberta	53.573	-113.392	2
+Abbeyleix		IE	Leinster	52.913	-7.345	2
+Abzac		FR	New Aquitaine	45.016	-0.129	2
+Abédéni		CI	Lacs District	7.684	-4.065	2
+Abouakakro		CI	Lacs District	6.473	-5.104	2
+‘Abbāsābād		IR	Ilam Province	33.115	47.359	2
+Abenójar		ES	Castille-La Mancha	38.880	-4.357	2
+Abazivka		UA	Poltava	49.605	34.349	2
+Aberdour		GB	Scotland	56.054	-3.301	2
+Aberporth		GB	Wales	52.132	-4.542	2
+Āb Bārīkī		IR	Lorestan Province	33.524	47.651	2
+Ābādeh Ābgarm		IR	Fars	29.136	52.857	2
+Abbaretz		FR	Pays de la Loire	47.553	-1.533	2
+Abridge		GB	England	51.650	0.120	2
+Abrobakro		CI	Comoé District	5.277	-3.513	2
+Aberdeen		US	Ohio	38.656	-83.761	2
+Abissinka		UA	Crimea	45.375	36.475	2
+Abdulvehap Küfrevi		TR	Ağrı	39.235	42.892	2
+Abdulvehap Küfrevi	Abdulvehap Kuefrevi	TR	Ağrı	39.235	42.892	2
+Abbazia		IT	Lombardy	45.748	9.842	2
+Āb Bārīk		IR	Fars	30.706	52.483	2
+Āb Ţavīl		IR	Bushehr	29.101	51.121	2
+Aberford		GB	England	53.826	-1.342	2
+Abondance		FR	Auvergne-Rhône-Alpes	46.279	6.721	1
+Aboukro		CI	Yamoussoukro	6.759	-5.326	1
+Abla		ES	Andalusia	37.142	-2.778	1
+Abernethy		GB	Scotland	56.332	-3.312	1
+Abokouma		CI	Zanzan District	7.714	-3.128	1
+Ābrīz		IR	East Azerbaijan	37.892	46.880	1
+Abtsdorf		DE	Saxony-Anhalt	51.890	12.725	1
+Ābshīneh		IR	Hamadan Province	34.780	48.613	1
+Abrevadero		MX	Veracruz	18.282	-95.214	1
+Abhaneri		IN	Rajasthan	27.007	76.608	1
+Aberaeron		GB	Wales	52.242	-4.259	1
+Abdissenbosch		NL	Limburg	50.917	6.033	1
+Abū Dabos		IR	Khuzestan	31.249	48.628	1
+Aboindoukpinkro		CI	Lacs District	7.203	-4.066	1
+Ābelū		IR	Māzandarān	36.642	53.319	1
+Abdioğlu		TR	Adana	36.909	35.569	1
+Abū Qashsh		PS	West Bank	31.949	35.184	1
+Abrotchi		CI	Lagunes District	5.543	-3.635	1
+Abrucena		ES	Andalusia	37.132	-2.797	1
+‘Abdollāhābād		IR	Māzandarān	36.502	52.127	1
+Abrud-Sat		RO	Alba County	46.282	23.061	1
+Abbots Bromley		GB	England	52.817	-1.877	1
+Abu Al Hasaniya		KW	Mubārak al Kabīr	29.191	48.114	1
+Abouakouassikro		CI	Yamoussoukro	6.825	-5.330	1
+Absberg		DE	Bavaria	49.144	10.881	1
+Abreschviller		FR	Grand Est	48.637	7.096	1
+Abcoven		NL	North Brabant	51.528	5.083	1
+Abovyan		AM	Ararat	40.049	44.547	1
+Abokro-Damé		CI	Zanzan District	7.519	-3.359	1
+Abriaquí		CO	Antioquia	6.631	-76.064	1
+Abbotskerswell		GB	England	50.508	-3.613	1
+Abtenau		AT	Salzburg	47.564	13.346	1
+Aberchirder		GB	Scotland	57.560	-2.629	1
+Abu Fatira		KW	Mubārak al Kabīr	29.197	48.103	1
+Abbey		AU	Western Australia	-33.664	115.256	1
+Abriola		IT	Basilicate	40.507	15.813	1
+Ābsard		IR	Fars	28.975	52.933	1
+Abasolo		MX	Durango	25.311	-104.655	1
+Abeilhan		FR	Occitanie	43.450	3.295	1
+Abatoulilié		CI	Goh-Djiboua	5.995	-5.606	1
+Abbazia Pisani		IT	Veneto	45.613	11.854	1
+Abbesbüttel		DE	Lower Saxony	52.352	10.556	1
+Abbesbüttel	Abbesbuettel	DE	Lower Saxony	52.352	10.556	1
+Abdigör		TR	Ağrı	39.539	44.080	1
+Abdigör	Abdigoer	TR	Ağrı	39.539	44.080	1
+Aberlady		GB	Scotland	56.009	-2.859	1
+Abwinden		AT	Upper Austria	48.259	14.426	1
+Abongnikro		CI	Lacs District	7.191	-4.442	1
+Abilly		FR	Centre-Val de Loire	46.933	0.733	1
+Absarokee		US	Montana	45.520	-109.443	1
+Abokouamikro		CI	Yamoussoukro	6.829	-5.055	1
+Abrahám		SK	Trnava Region	48.248	17.619	1
+Abelardo L. Rodríguez		MX	Campeche	18.727	-90.905	1
+Abo		TL	Baucau	-8.633	126.567	1
+Abraham		SK	Banská Bystrica Region	48.515	18.619	1
+Abercrombie		AU	New South Wales	-33.389	149.546	1
+Ablon		FR	Normandy	49.392	0.296	1
+Abrykosivka		UA	Crimea	45.108	35.101	1
+Abja-Paluoja		EE	Viljandimaa	58.125	25.350	1
+Aboumi		GA	Haut-Ogooué	-0.655	14.138	1
+Abgharkhuki		GE	Abkhazia	43.116	40.705	1
+Ableiges		FR	Île-de-France	49.089	1.982	1
+Abbottstown		US	Pennsylvania	39.886	-76.985	1
+Abbenes		NL	North Holland	52.235	4.592	1
+Abejones		MX	Oaxaca	17.437	-96.609	1
+‘Abd ol Mow’men		IR	Hamadan Province	35.432	48.349	1
+Abarsenj		IR	Semnan	36.582	54.920	1
+Abli Aloukro		CI	Lacs District	6.594	-4.995	1
+Abalar		TR	Edirne	41.546	26.742	1
+Abdullah Khaskheli		PK	Sindh	25.281	69.325	1
+Abbévillers		FR	Bourgogne-Franche-Comté	47.432	6.917	1
+Āb Shīrīn		IR	Isfahan	34.297	51.291	1
+Abengibre		ES	Castille-La Mancha	39.217	-1.533	1
+Aboim da Nóbrega		PT	Braga	41.749	-8.392	1
+Abé		CI	Lacs District	7.206	-5.330	1
+Abbenrode		DE	Saxony-Anhalt	51.929	10.626	1
+Abell		US	Maryland	39.326	-76.611	1
+Āb Garmak		IR	Bushehr	27.902	52.227	1
+Åbyggeby		SE	Gävleborg	60.733	17.117	1
+Abū Samrah		QA	Baladiyat ar Rayyan	24.744	50.832	1
+Abayuba		UY	Montevideo Department	-34.764	-56.214	1
+Abarao Village		KI	Gilbert Islands	1.363	173.110	1
+Abades		ES	Castille and León	40.916	-4.269	1
+Abermule		GB	Wales	52.543	-3.237	1
+Abokro		CI	Lacs District	7.465	-4.287	1
+Abadiano (Los Bajos)		MX	Michoacán	19.998	-102.861	1
+Abraham González		MX	Durango	24.212	-104.531	1
+‘Abbāsābād		IR	East Azerbaijan	37.164	46.105	1
+Abikro		CI	Vallée du Bandama District	7.810	-5.442	1
+Ābāndānak		IR	Māzandarān	36.619	51.525	1
+Abafadouro		CV	Porto Novo	17.019	-25.072	1
+Abakro		CI	Yamoussoukro	6.691	-5.249	1
+Abo Kouassikro		CI	Lacs District	7.169	-4.704	1
+Abelardo L. Rodríguez		MX	Chiapas	16.381	-92.239	1
+Abacılar		TR	Diyarbakır Province	38.435	40.304	1
+Abli Bonikro		CI	Lacs District	6.597	-4.994	1
+Abberton		GB	England	51.834	0.911	1
+Abertamy		CZ	Carlsbad Region	50.369	12.818	1
+Åbytorp		SE	Örebro	59.126	15.074	1
+Abelardo L. Rodríguez		MX	Chiapas	16.668	-93.801	1
+Abo Blakro		CI	Lacs District	7.093	-4.983	1
+Abtswind		DE	Bavaria	49.770	10.373	1
+Abersoch		GB	Wales	52.824	-4.506	1
+Abrikosovo		UA	Crimea	45.692	34.102	1
+Abokosso		CI	Zanzan District	7.601	-3.597	1
+Åbyggeby		SE	Gävleborg	60.917	16.650	1
+Abergement-la-Ronce		FR	Bourgogne-Franche-Comté	47.069	5.371	1
+Abūz̄arābād		IR	Fars	28.703	53.863	1
+Abbekås		SE	Skåne	55.400	13.600	1
+Aberfoyle		GB	Scotland	56.179	-4.384	1
+‘Abdolābād		IR	Tehran	35.493	51.324	1
+Abranovce		SK	Prešov Region	48.932	21.345	1
+Abasolo		MX	Coahuila	27.182	-101.428	1
+Abéma		CI	Zanzan District	8.103	-2.771	1
+Abazlı		TR	Ankara	39.547	33.024	1
+Aberdyfi		GB	Wales	52.544	-4.046	1
+Abraco		CI	Lagunes District	5.269	-4.463	1
+Abtwil		CH	Saint Gallen	47.424	9.321	1
+Abramów		PL	Lublin	51.456	22.315	1
+Ābgarm		IR	Isfahan	32.799	50.852	1
+Abang		PH	Cordillera	17.519	120.721	1
+Abbo-Kénégny		CI	Lacs District	7.161	-4.163	1
+Abaújkér		HU	Borsod-Abaúj-Zemplén	48.300	21.200	1
+‘Abbāsābād-e Bozorg		IR	Alborz Province	35.864	50.727	1
+Abjat-sur-Bandiat		FR	New Aquitaine	45.585	0.758	1
+Abraham González		MX	Chiapas	15.366	-92.900	1
+Abou-Sékakoi		CI	Lagunes District	6.159	-3.829	1
+Abfaltersbach		AT	Tyrol	46.757	12.528	1
+Abong Doum		CM	East	3.983	13.150	1
+Abaliget		HU	Baranya	46.143	18.117	1
+Aberffraw		GB	Wales	53.192	-4.465	1
+Abovce		SK	Banská Bystrica Region	48.319	20.336	1
+Abbadia		IT	The Marches	43.488	13.536	1
+Abée		BE	Wallonia	50.473	5.356	1
+Abancourt		FR	Hauts-de-France	49.696	1.765	1
+Abergwili		GB	Wales	51.866	-4.270	1
+Abranka		UA	Zakarpattia	48.735	23.098	1
+Abuya y Ceuta Segunda (Ejido Echeverría)		MX	Sinaloa	24.246	-107.144	1
+‘Abdolābād		IR	Tehran	35.381	51.644	1
+Abastumani		GE	Samtskhe-Javakheti	41.753	42.832	1
+Abtsbessingen		DE	Thuringia	51.261	10.763	1
+Abbeville-Saint-Lucien		FR	Hauts-de-France	49.516	2.169	1
+Abagaytuy		RU	Zabaykalskiy (Transbaikal) Kray	49.583	117.833	1
+Aboua-Comoékro		CI	Lacs District	7.554	-3.991	1
+Abraham González		MX	Chihuahua	28.977	-107.429	1
+Abaga		RU	Sakha	60.324	120.025	1
+Abárzuza		ES	Navarre	42.727	-2.023	1
+Aboboreiro		CV	São Salvador do Mundo	15.084	-23.648	1
+Abbasgöl		TR	Iğdır	39.831	43.613	1
+Abbasgöl	Abbasgoel	TR	Iğdır	39.831	43.613	1
+Aboyo		CI	Goh-Djiboua	5.971	-5.806	1
+Abayansi		CI	Vallée du Bandama District	7.591	-5.568	1
+Abos		FR	New Aquitaine	43.358	-0.563	1
+Absdorf		AT	Lower Austria	48.306	15.619	1
+Ābnīk		IR	Tehran	35.989	51.618	1
+Abokro		CI	Zanzan District	7.648	-2.982	1
+Abertura		ES	Extremadura	39.244	-5.814	1
+Abrykosivka		UA	Crimea	45.271	33.191	1
+Abild		DK	South Denmark	54.980	8.863	1
+Abras del Corozo		MX	San Luis Potosí	21.927	-99.274	1
+Abrego		MX	San Luis Potosí	22.639	-100.375	1
+Ábrahámhegy		HU	Veszprém	46.810	17.556	1
+Abentheuer		DE	Rheinland-Pfalz	49.650	7.100	0
+Abejar		ES	Castille and León	41.808	-2.784	0
+Ábalos		ES	La Rioja	42.572	-2.710	0
+Abiego		ES	Aragon	42.121	-0.069	0
+Abadía		ES	Extremadura	40.259	-5.978	0
+Abtweiler		DE	Rheinland-Pfalz	49.750	7.650	0
+Abusejo		ES	Castille and León	40.709	-6.141	0
+Abraham’s Bay		BS	Mayaguana	22.367	-72.967	0
+Abbadia Cerreto		IT	Lombardy	45.312	9.594	0
+Abbateggio		IT	Abruzzo	42.224	14.010	0
+Abella de la Conca		ES	Catalonia	42.162	1.092	0
+Abia de las Torres		ES	Castille and León	42.420	-4.421	0
+Abanto		ES	Aragon	41.138	-1.698	0
+Abetone		IT	Tuscany	44.146	10.664	0
+Ablanque		ES	Castille-La Mancha	40.898	-2.225	0
+Abizanda		ES	Aragon	42.242	0.197	0
+Abánades		ES	Castille-La Mancha	40.893	-2.485	0
+Abáigar		ES	Navarre	42.648	-2.142	0
+Abezames		ES	Castille and León	41.626	-5.426	0
+Ababuj		ES	Aragon	40.549	-0.808	0
+Abajas		ES	Castille and León	42.623	-3.581	0
+Aba		CN	Sichuan	32.906	101.706	0
+Abadiño		ES	Basque Country	43.151	-2.609	0
+Abadou		MA	Marrakesh-Safi	31.579	-7.313	0
+Abagana		NG	Anambra	6.190	6.994	0
+Abaji		NG	FCT	8.476	6.943	0
+Abaltzisketa		ES	Basque Country	43.047	-2.105	0
+Abaltzisketa	Abalcisqueta	ES	Basque Country	43.047	-2.105	0
+Abang		ID	Bali	-8.387	115.601	0
+Abat		NG	Akwa Ibom State	4.617	7.866	0
+Abbey Dore		GB	England	51.967	-2.900	0
+Abdón Calderón		EC	Manabí	-1.030	-80.343	0
+Abejales		VE	Táchira	7.623	-71.510	0
+Abejukolo		NG	Kogi State	7.868	7.509	0
+Aber		GB	Wales	53.233	-4.017	0
+Abernant		GB	Wales	51.881	-4.416	0
+Abeïbara		ML	Kidal	19.117	1.750	0
+Abigi		NG	Ogun State	6.487	4.395	0
+Ablitas		ES	Navarre	41.974	-1.641	0
+Aboh		NG	Delta	5.548	6.526	0
+Aboh		NG	Imo State	5.476	7.272	0
+Abonnema		NG	Rivers State	4.732	6.772	0
+Abs		YE	Ḩajjah	16.003	43.197	0
+Absouya		BF	Plateau-Central	12.641	-1.054	0
+Abua		NG	Rivers State	4.858	6.645	0
+Abudu		NG	Edo State	6.295	6.030	0
+Abudula		CN	Heilongjiang	46.846	83.276	0
+Abuochiche		NG	Cross River State	6.691	8.943	0
+Abī al Khaşīb		IQ	Basra	30.446	47.978	0
+Abū Qalqal		SY	Aleppo	36.438	38.120	0
+Abū az̧ Z̧uhūr		SY	Idlib	35.741	37.045	0
+Āb-e Kamarī		AF	Badghis	35.088	63.068	0

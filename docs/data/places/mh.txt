@@ -1,0 +1,33 @@
+Mysuru	mhaisura	IN	Karnataka	12.298	76.639	921
+Makhachkala	mhzqlh	RU	Dagestan	42.978	47.500	596
+Al Fayyum	mhafzt alfywm	EG	Faiyum	29.310	30.842	519
+Khomeynī Shahr	mhrbyn	IR	Isfahan	32.686	51.536	277
+Mohammedia	mhmdyh	MA	Casablanca-Settat	33.686	-7.383	228
+Al Muharraq	mhrq	BH	Muharraq	26.257	50.612	177
+Marsá Maţrūḩ	Mhadara	EG	Matruh	31.353	27.237	176
+Mahābād	mhabad	IR	West Azerbaijan	36.763	45.722	168
+Moḩammad Shahr	mhmd abad	IR	Alborz Province	35.763	50.917	119
+Moḩammad Shahr	mhmd shhr	IR	Alborz Province	35.763	50.917	119
+Parand	mhl ahdath shhrk mskwny prnd	IR	Tehran	35.472	50.975	97
+Moḩammadīyeh	mhmdyh	IR	Qazvin Province	36.224	50.182	91
+Mādabā	mhafzt madba	JO	Madaba	31.716	35.794	82
+Mhow		IN	Madhya Pradesh	22.559	75.765	82
+Mhow	Mhow Cantonment	IN	Madhya Pradesh	22.559	75.765	82
+Mhow	Mhow Gaon	IN	Madhya Pradesh	22.559	75.765	82
+Mhow	Mhowgaon	IN	Madhya Pradesh	22.559	75.765	82
+Mhow	mhova kyantonmenta	IN	Madhya Pradesh	22.559	75.765	82
+Mahdia	mhdyh	TN	Mahdia Governorate	35.505	11.062	52
+Maha Sarakham	mhasarkham	TH	Maha Sarakham	16.185	103.301	52
+Mharal Bk		IN	Maharashtra	19.246	73.177	29
+Mhalamba		TZ	Geita	-2.581	32.010	25
+Mhaswad		IN	Maharashtra	17.634	74.788	24
+Mhango		TZ	Shinyanga	-3.283	32.850	22
+Mhamid		MA	Drâa-Tafilalet	29.820	-5.720	10
+Mhasla		IN	Maharashtra	18.133	73.112	10
+Mhlambanyatsi		ZA	Mpumalanga	-25.662	31.516	9
+Mhāsāl		IN	Maharashtra	20.750	78.636	9
+Mhlume		SZ	Lubombo Region	-26.026	31.814	9
+Mhangura		ZW	Mashonaland West	-16.894	30.168	7
+Mhangura Mine		ZW	Mashonaland West	-16.892	30.159	3
+Mhlambanyatsi		SZ	Manzini Region	-26.452	31.052	3
+Mheer		NL	Limburg	50.780	5.792	1

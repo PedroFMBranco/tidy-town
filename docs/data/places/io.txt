@@ -1,0 +1,62 @@
+Johannesburg	Ioannesburgum	ZA	Gauteng	-26.202	28.044	9418
+Johannesburg	iohanesburgi	ZA	Gauteng	-26.202	28.044	9418
+Yangzhou	Iong-chiu-chhi	CN	Jiangsu	32.397	119.436	4560
+Yangzhou	Iong-ciu	CN	Jiangsu	32.397	119.436	4560
+Yokohama	Iokogama	JP	Kanagawa	35.433	139.650	3777
+Yangjiang	Iong-gong	CN	Guangdong	21.856	111.963	1293
+Yangjiang	Iong-kang-chhi	CN	Guangdong	21.856	111.963	1293
+San Jose	Iosephopolis	US	California	37.339	-121.895	997
+Yangquan	Iong-choan-chhi	CN	Shanxi	37.858	113.563	731
+Yangquan	Iong-ciong	CN	Shanxi	37.858	113.563	731
+Yeosu	iosu	KR	Jeollanam-do	34.761	127.662	269
+Yoshkar-Ola	Iochkar-Ola	RU	Mariy-El Republic	56.639	47.891	268
+Yoshkar-Ola	Ioshkar Ola	RU	Mariy-El Republic	56.639	47.891	268
+Yonkers	Ionkers	US	New York	40.930	-73.898	201
+Yuzhno-Sakhalinsk	Ioujno-Sakhalinsk	RU	Sakhalin Oblast	46.954	142.736	199
+Yonago	ionago	JP	Tottori	35.433	133.333	149
+Jaffa	Iope	IL	Tel Aviv	32.050	34.752	100
+Yonezawa	ionedzava	JP	Yamagata	37.910	140.117	94
+Yozgat	iozgati	TR	Yozgat	39.820	34.804	88
+Volos	Iolcus	GR	Thessaly	39.369	22.948	86
+Iowa City		US	Iowa	41.661	-91.530	74
+Imola	Iommla	IT	Emilia-Romagna	44.359	11.713	70
+Ioánnina		GR	Epirus	39.663	20.852	66
+Ioánnina	Ioaa	GR	Epirus	39.663	20.852	66
+Ioánnina	Ioanina	GR	Epirus	39.663	20.852	66
+Utica	Iotekha	US	New York	43.101	-75.233	61
+Iona		US	Florida	26.520	-81.964	15
+Ionview		CA	Ontario	43.737	-79.273	14
+Ionia		US	Michigan	42.987	-85.071	11
+Ione		US	California	38.353	-120.933	7
+Iowa Park		US	Texas	33.951	-98.669	6
+Iola		US	Kansas	37.924	-95.400	5
+Iowa Falls		US	Iowa	42.522	-93.251	5
+Ioneşti		RO	Vâlcea County	44.850	24.233	4
+Ion Roată		RO	Ialomița County	44.667	26.767	4
+Iowa		US	Louisiana	30.237	-93.014	3
+Iomerê		BR	Santa Catarina	-27.004	-51.242	3
+Ioneşti		RO	Gorj County	44.617	23.433	3
+Ion Creangă		RO	Neamț County	46.870	26.980	2
+Ion Corvin		RO	Constanța County	44.117	27.800	2
+Iona		US	Idaho	43.526	-111.933	2
+Íos		GR	South Aegean	36.723	25.282	2
+Ionești		RO	Dâmbovița County	44.694	25.278	2
+Iota		US	Louisiana	30.331	-92.496	1
+Iogach		RU	Altai	51.782	87.263	1
+Iola		US	Wisconsin	44.508	-89.131	1
+Iowa Colony		US	Texas	29.482	-95.415	1
+Ionășeni		RO	Botoșani County	47.730	26.993	1
+Iojib		RO	Satu Mare County	47.816	23.156	1
+Ionășeni		RO	Botoșani County	47.813	26.389	1
+Iorcani		RO	Iași County	47.353	26.525	1
+Iohanisfeld		RO	Timiș County	45.567	20.863	1
+Ionești		RO	Arges	44.612	24.902	1
+Ionășești		RO	Galați County	45.911	27.284	1
+Ioaniș		RO	Bihor County	46.671	22.276	1
+Iontapede		IT	Molise	41.598	14.659	1
+Iordăcheanu		RO	Prahova	45.044	26.239	1
+Iosifalău		RO	Timiș County	45.782	21.681	1
+Ionașcu		RO	Teleorman County	44.043	24.817	1
+Ion Neculce		RO	Iași County	47.203	27.053	0
+Iona		AO	Namibe	-16.883	12.570	0
+Iongo		AO	Luanda Norte	-9.206	17.749	0

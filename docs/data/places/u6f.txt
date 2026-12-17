@@ -1,0 +1,61 @@
+Weifang	潍坊	CN	Shandong	36.710	119.102	9387
+Weifang	潍坊市	CN	Shandong	36.710	119.102	9387
+Weifang	濰坊	CN	Shandong	36.710	119.102	9387
+Jinan	濟南	CN	Shandong	36.668	116.997	8353
+Jinan	濟南市	CN	Shandong	36.668	116.997	8353
+Shantou	潮汕	CN	Guangdong	23.355	116.679	3839
+Hamburg	漢堡	DE	Hamburg	53.551	9.993	1974
+Jiangyin	澄江	CN	Jiangsu	31.911	120.263	1780
+Jiangyin	澄江街道	CN	Jiangsu	31.911	120.263	1780
+Chaozhou	潮州	CN	Guangdong	23.654	116.623	1751
+Chaozhou	潮州市	CN	Guangdong	23.654	116.623	1751
+Luohe	漯河	CN	Henan	33.574	114.033	1295
+Luohe	漯河市	CN	Henan	33.574	114.033	1295
+Jining	濟寗	CN	Shandong	35.405	116.581	1241
+Jining	濟寧	CN	Shandong	35.405	116.581	1241
+Changzhi	潞安	CN	Shanxi	36.184	113.105	1215
+Changzhi	潞安府	CN	Shanxi	36.184	113.105	1215
+Hanzhong	漢中	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	漢中市	CN	Shaanxi	33.075	107.022	1007
+Binzhou	濱州	CN	Shandong	37.367	118.017	683
+Puyang	濮阳	CN	Henan	35.756	115.044	656
+Puyang	濮阳市	CN	Henan	35.756	115.044	656
+Puyang	濮陽	CN	Henan	35.756	115.044	656
+Puyang	濮陽市	CN	Henan	35.756	115.044	656
+Macau	澳門	MO		22.201	113.546	649
+Macau	澳门	MO		22.201	113.546	649
+Zhangzhou	漳州	CN	Fujian	24.513	117.656	590
+Zhangzhou	漳州市	CN	Fujian	24.513	117.656	590
+Hannover	漢諾威	DE	Lower Saxony	52.371	9.733	515
+Jeju City	濟州	KR	Jeju-do	33.510	126.522	489
+Jeju City	濟州市	KR	Jeju-do	33.510	126.522	489
+Tantou	潭头	CN	Guangdong	22.751	113.835	320
+Phan Thiết	潘切	VN	Lam Dong	10.929	108.102	229
+Zitong	潼南县	CN	Chongqing	30.178	105.830	213
+Pamplona	潘普洛納	ES	Navarre	42.817	-1.643	208
+Panvel	潘韦尔	IN	Maharashtra	18.989	73.110	195
+Chenghua	澄华	CN	Guangdong	23.461	116.770	152
+Chenghua	澄海	CN	Guangdong	23.461	116.770	152
+Hampton	漢普頓	US	Virginia	37.030	-76.345	137
+Puyang Chengguanzhen	濮阳	CN	Henan	35.706	115.028	105
+Puyang Chengguanzhen	濮阳县城关镇	CN	Henan	35.706	115.028	105
+Puyang Chengguanzhen	濮阳城关镇	CN	Henan	35.706	115.028	105
+Pandharpur	潘达尔普尔	IN	Maharashtra	17.679	75.331	99
+Hanting	潍县	CN	Shandong	36.771	119.211	91
+Pančevo	潘切沃	RS	Vojvodina	44.872	20.642	77
+Shibukawa	澀川市	JP	Gunma	36.483	139.000	76
+Suixi	濉溪	CN	Anhui	33.891	116.775	74
+Huangchuan	潢川	CN	Henan	32.139	115.043	73
+Tantou	潭头	CN	Fujian	26.030	119.597	69
+Tantou	潭头镇	CN	Fujian	26.030	119.597	69
+Jinjiang	澄迈县	CN	Hainan	19.738	110.009	69
+Caohe	漕河	CN	Hubei	30.230	115.433	67
+Caohe	漕河镇	CN	Hubei	30.230	115.433	67
+Lianyuan	漣源市	CN	Hunan	27.688	111.664	67
+Hamilton	漢密爾頓	US	Ohio	39.400	-84.561	62
+La Seyne-sur-Mer	濱海拉塞訥	FR	Provence-Alpes-Côte d'Azur	43.103	5.878	62
+Panruti	潘鲁蒂	IN	Tamil Nadu	11.777	79.553	60
+Tongchuan	潼川	CN	Sichuan	31.094	105.087	58
+Hamada	濱田市	JP	Shimane	34.883	132.083	57
+Hamilton	漢密爾頓	GB	Scotland	55.767	-4.033	54
+Chaozhou	潮洲	TW	Taiwan	22.550	120.541	53

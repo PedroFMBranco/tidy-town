@@ -1,0 +1,197 @@
+Harbin	哈尔滨	CN	Heilongjiang	45.750	126.650	10010
+Harbin	哈尔滨市	CN	Heilongjiang	45.750	126.650	10010
+Harbin	哈爾濱	CN	Heilongjiang	45.750	126.650	10010
+Hefei	合肥	CN	Anhui	31.864	117.281	9466
+Hefei	合肥市	CN	Anhui	31.864	117.281	9466
+Wuzhong	吴忠	CN	Ningxia	37.987	106.201	7203
+Wuzhong	吴忠市	CN	Ningxia	37.987	106.201	7203
+Wuzhong	吴忠镇	CN	Ningxia	37.987	106.201	7203
+Jeddah	吉达	SA	Mecca Region	21.490	39.186	4697
+Jeddah	吉達	SA	Mecca Region	21.490	39.186	4697
+Chattogram	吉大港	BD	Chittagong	22.338	91.832	3920
+Chattogram	吉大港市	BD	Chittagong	22.338	91.832	3920
+Hohhot	呼和浩特	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	呼和浩特市	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	呼市	CN	Inner Mongolia	40.811	111.652	3446
+Lüliang	吕梁市	CN	Shanxi	37.519	111.144	3346
+Nagoya	名古屋	JP	Aichi	35.181	136.906	2332
+Nagoya	名古屋市	JP	Aichi	35.181	136.906	2332
+Havana	哈瓦那	CU	Havana	23.133	-82.383	2164
+Coimbatore	哥印拜陀	IN	Tamil Nadu	11.006	76.966	2137
+Port Harcourt	哈科特港	NG	Rivers State	4.777	7.013	2120
+Jilin	吉林	CN	Jilin	43.847	126.561	1896
+Jilin	吉林市	CN	Jilin	43.847	126.561	1896
+Harare	哈拉雷	ZW	Harare	-17.828	31.053	1543
+Kuala Lumpur	吉隆坡	MY	Kuala Lumpur	3.141	101.687	1454
+Kharkiv	哈爾科夫	UA	Kharkiv	49.982	36.255	1421
+Jamshedpur	哲雪舖	IN	Jharkhand	22.803	86.185	1339
+Copenhagen	哥本哈根	DK	Capital Region	55.676	12.566	1154
+Kigali	吉佳利	RW	Kigali	-1.950	30.059	1133
+Xianyang	咸阳	CN	Shaanxi	34.338	108.703	1034
+Xianyang	咸阳市	CN	Shaanxi	34.338	108.703	1034
+Xianyang	咸陽	CN	Shaanxi	34.338	108.703	1034
+Xianyang	咸陽市	CN	Shaanxi	34.338	108.703	1034
+Huzhou	吴兴	CN	Zhejiang	30.870	120.093	1016
+Huzhou	吴兴区	CN	Zhejiang	30.870	120.093	1016
+Columbus	哥伦布	US	Ohio	39.961	-82.999	913
+Columbus	哥倫布	US	Ohio	39.961	-82.999	913
+Wuchuan	吴川	CN	Guangdong	21.457	110.766	907
+Cotonou	吉大奴	BJ	Littoral	6.365	2.418	679
+Colombo	哥林堡	LK	Western Province	6.935	79.849	648
+Djibouti	吉布地市	DJ	Djibouti	11.589	43.145	627
+Djibouti	吉布提城	DJ	Djibouti	11.589	43.145	627
+Khabarovsk	哈巴罗夫斯克	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	哈巴羅夫斯克	RU	Khabarovsk	48.462	135.097	618
+Gothenburg	哥德堡	SE	Västra Götaland	57.707	11.967	608
+Hamilton	哈密尔顿	CA	Ontario	43.250	-79.850	569
+Kota Bharu	哥打巴鲁	MY	Kelantan	6.124	102.243	569
+Hamhŭng	咸興市	KP	South Hamgyong	39.918	127.536	559
+Ji’an	吉安	CN	Jiangxi	27.117	114.979	539
+Ji’an	吉安市	CN	Jiangxi	27.117	114.979	539
+Xianning	咸宁市	CN	Hubei	29.843	114.322	513
+Zhoukou	周口	CN	Henan	33.615	114.650	505
+Zhoukou	周口市	CN	Henan	33.615	114.650	505
+Jijiga	吉吉加	ET	Somali	9.350	42.800	483
+Constantine	君士坦丁	DZ	Constantine	36.365	6.615	448
+Shinagawa	品川区	JP	Ehime	33.636	133.006	422
+Gujangbagh	和田	CN	Xinjiang	37.109	79.934	409
+Gujangbagh	和田市	CN	Xinjiang	37.109	79.934	409
+Gujangbagh	和田市古江巴格街道	CN	Xinjiang	37.109	79.934	409
+Suita	吹田	JP	Osaka	34.761	135.516	386
+Suita	吹田市	JP	Osaka	34.761	135.516	386
+Hechuan	合川	CN	Chongqing	29.992	106.265	377
+Wakayama	和歌山	JP	Wakayama	34.233	135.167	357
+Wakayama	和歌山市	JP	Wakayama	34.233	135.167	357
+Hulunbuir	呼伦贝尔	CN	Inner Mongolia	49.211	119.756	349
+Hulunbuir	呼伦贝尔市	CN	Inner Mongolia	49.211	119.756	349
+Córdoba	哥多華	ES	Andalusia	37.892	-4.773	326
+Chiniot	吉尼奧德	PK	Punjab	31.721	72.978	318
+Port-de-Paix	和平港	HT	Nord-Ouest	19.940	-72.830	306
+Rufisque	吕菲斯克	SN	Dakar	14.715	-17.273	295
+Rufisque	呂菲斯克	SN	Dakar	14.715	-17.273	295
+Geelong	吉朗	AU	Victoria	-38.147	144.361	283
+Turpan	吐鲁番	CN	Xinjiang	42.948	89.179	273
+Turpan	吐鲁番县	CN	Xinjiang	42.948	89.179	273
+Turpan	吐鲁番市	CN	Xinjiang	42.948	89.179	273
+Jimma	吉馬	ET	Oromiya	7.673	36.834	251
+Jimma	吉马	ET	Oromiya	7.673	36.834	251
+Gilbert	吉尔伯特	US	Arizona	33.353	-111.789	248
+Hami	哈密地区	CN	Xinjiang	42.834	93.506	246
+Hami	哈密市	CN	Xinjiang	42.834	93.506	246
+Colombo	哥伦布	BR	Paraná	-25.292	-49.224	232
+Gilgit	吉尔吉特	PK	Gilgit-Baltistan	35.919	74.312	217
+Kure	吳市	JP	Hiroshima	34.232	132.567	215
+Kure	呉市	JP	Hiroshima	34.232	132.567	215
+Gojra	哥吉拉	PK	Punjab	31.149	72.683	214
+Lübeck	吕贝克	DE	Schleswig-Holstein	53.869	10.687	212
+Columbus	哥伦布	US	Georgia	32.461	-84.988	207
+Hepu	合浦	CN	Guangxi	21.659	109.200	193
+Hamilton	哈密尔顿	NZ	Waikato Region	-37.783	175.283	192
+Hat Yai	合艾	TH	Songkhla	7.008	100.477	192
+Yangcheng	合阳城	CN	Chongqing	30.000	106.256	186
+Izumi	和泉	JP	Osaka	34.483	135.433	185
+Jizzax	吉扎克	UZ	Jizzakh Region	40.134	67.830	179
+Hamm	哈姆	DE	North Rhine-Westphalia	51.680	7.821	179
+Gisenyi	吉塞尼	RW	Western Province	-1.703	29.256	172
+Hasilpur	哈斯里普	PK	Punjab	29.692	72.546	168
+Haarlem	哈勒姆	NL	North Holland	52.381	4.637	163
+Harar	哈勒尔	ET	Harari	9.314	42.118	157
+Hassan	哈桑	IN	Karnataka	13.007	76.096	155
+Shūnan	周南	JP	Yamaguchi	34.081	131.826	150
+Harrow	哈羅	GB	England	51.578	-0.332	149
+Huddersfield	哈德斯菲爾德	GB	England	53.649	-1.784	149
+Kakamigahara	各务原市	JP	Gifu	35.417	136.867	145
+Kakamigahara	各務原	JP	Gifu	35.417	136.867	145
+Kakamigahara	各務原市	JP	Gifu	35.417	136.867	145
+Nanjin	合川区	CN	Chongqing	29.985	106.265	144
+Columbia	哥伦比亚	US	South Carolina	34.001	-81.035	142
+Haldwani	哈尔德瓦尼-丘姆-卡特戈达姆	IN	Uttarakhand	29.223	79.529	139
+Haldwani	哈爾德瓦尼-丘姆-卡特戈達姆	IN	Uttarakhand	29.223	79.529	139
+Hejiang	合江	CN	Sichuan	28.812	105.834	137
+Đồng Hới	同海市	VN	Quang Tri	17.469	106.622	134
+Madīnat Ḩamad	哈馬德鎮	BH	Northern	26.115	50.507	134
+Madīnat Ḩamad	哈马德镇	BH	Northern	26.115	50.507	134
+Gloucester	告羅士打	GB	England	51.866	-2.243	132
+Jijel	吉杰勒	DZ	Jijel	36.821	5.764	132
+Columbia	哥倫比亞	US	Missouri	38.952	-92.334	129
+Nakhon Ratchasima	呵叻	TH	Nakhon Ratchasima	14.971	102.102	126
+Giresun	吉雷松	TR	Giresun	40.917	38.387	126
+Yuanlin	員林	TW	Taiwan	23.957	120.576	125
+Leeuwarden	吕伐登	NL	Friesland	53.203	5.810	124
+Göttingen	哥廷根	DE	Lower Saxony	51.534	9.932	122
+Hartford	哈特福	US	Connecticut	41.764	-72.685	121
+Chittorgarh	吉多尔格尔	IN	Rajasthan	24.890	74.624	116
+Chittorgarh	吉多爾格爾	IN	Rajasthan	24.890	74.624	116
+Harlem	哈莱姆区	US	New York	40.808	-73.945	116
+Hulan	呼兰	CN	Heilongjiang	45.893	126.578	109
+Hammamet	哈马马特	TN	Nabeul Governorate	36.400	10.617	106
+Tongren	同仁	CN	Qinghai	35.515	102.016	104
+Tongren	同仁县	CN	Qinghai	35.515	102.016	104
+Tongren	同仁市	CN	Qinghai	35.515	102.016	104
+Jishou	吉首	CN	Hunan	28.319	109.733	102
+Jishou	吉首市	CN	Hunan	28.319	109.733	102
+Shuifu	向家坝	CN	Yunnan	28.632	104.408	102
+Dunhou	吉安县	CN	Jiangxi	27.050	114.900	94
+Harlow	哈勞	GB	England	51.777	0.112	93
+Harlow	哈洛	GB	England	51.777	0.112	93
+Lünen	吕嫩	DE	North Rhine-Westphalia	51.616	7.529	91
+Gießen	吉森	DE	Hesse	50.587	8.676	89
+Hede	合德	CN	Jiangsu	33.772	120.262	89
+Harrogate	哈罗盖特	GB	England	53.991	-1.537	89
+Hartlepool	哈特爾浦	GB	England	54.686	-1.210	89
+Zhoujiaba	周家坝	CN	Chongqing	30.843	108.366	88
+Zhoujiaba	周家坝街道	CN	Chongqing	30.843	108.366	88
+Gitarama	吉塔拉馬	RW	Southern Province	-2.074	29.757	88
+Helong	和龙	CN	Jilin	42.540	128.997	86
+Helong	和龙市	CN	Jilin	42.540	128.997	86
+Helong	和龙镇	CN	Jilin	42.540	128.997	86
+Wako	和光	JP	Saitama	35.789	139.623	84
+Harihar	哈里哈尔	IN	Karnataka	14.513	75.807	83
+Kimitsu	君津	JP	Chiba	35.350	139.870	83
+Kimitsu	君津市	JP	Chiba	35.350	139.870	83
+Havířov	哈维若夫	CZ	Moravian-Silesian Region	49.780	18.437	83
+Halifax	哈利法克斯	GB	England	53.717	-1.850	83
+Lüdenscheid	吕登沙伊德	DE	North Rhine-Westphalia	51.220	7.627	79
+Natori-shi	名取	JP	Miyagi	38.167	140.883	79
+Colón	告郎	PA	Colón	9.360	-79.900	78
+Luleå	呂勒奧	SE	Norrbotten	65.584	22.155	78
+Hasselt	哈瑟尔特	BE	Flanders	50.931	5.338	78
+Hammond	哈蒙德	US	Indiana	41.583	-87.500	78
+Nabari	名張	JP	Mie	34.617	136.083	77
+Nabari	名張市	JP	Mie	34.617	136.083	77
+Rueil-Malmaison	吕埃马尔梅松	FR	Île-de-France	48.877	2.190	77
+Huilong	启动	CN	Jiangsu	31.811	121.655	75
+Huilong	启动市	CN	Jiangsu	31.811	121.655	75
+Xianshuigu	咸水沽	CN	Tianjin	38.985	117.383	74
+Xianshuigu	咸水沽镇	CN	Tianjin	38.985	117.383	74
+Yoshikawa	吉川	JP	Saitama	35.892	139.842	73
+Guildford	吉爾福德	GB	England	51.235	-0.574	72
+Lüneburg	吕内堡	DE	Lower Saxony	53.251	10.415	71
+Lüneburg	吕讷堡	DE	Lower Saxony	53.251	10.415	71
+Halmstad	哈尔姆斯塔德	SE	Halland	56.674	12.857	70
+Xaçmaz	哈奇馬斯	AZ	Xaçmaz	41.464	48.806	68
+Harlingen	哈靈根	US	Texas	26.191	-97.696	66
+Hepingjie	和平街	CN	Jilin	42.060	126.916	65
+Haskovo	哈斯科沃	BG	Haskovo	41.934	25.556	65
+Nago	名護	JP	Okinawa	26.615	127.985	64
+Nago	名護市	JP	Okinawa	26.615	127.985	64
+Chidambaram	吉登伯勒姆	IN	Tamil Nadu	11.399	79.691	62
+Kōshi	合志	JP	Kumamoto	32.893	130.776	62
+Brandenburg an der Havel	哈弗尔河畔勃兰登堡	DE	Brandenburg	52.417	12.550	60
+Rüsselsheim am Main	吕塞尔斯海姆	DE	Hesse	49.990	8.423	60
+Hezuo	合作	CN	Gansu	34.986	102.909	59
+Hezuo	合作市	CN	Gansu	34.986	102.909	59
+Hezuo	合作镇	CN	Gansu	34.986	102.909	59
+Hameln	哈默爾恩	DE	Lower Saxony	52.104	9.356	59
+Hardenberg	哈登貝赫	NL	Overijssel	52.576	6.619	58
+Hardenberg	哈登贝赫	NL	Overijssel	52.576	6.619	58
+Hattingen	哈廷根	DE	North Rhine-Westphalia	51.399	7.186	57
+Mukō	向日	JP	Kyoto	34.965	135.704	57
+Hacienda Heights	哈仙达岗	US	California	33.993	-117.969	54
+Hacienda Heights	哈仙達崗	US	California	33.993	-117.969	54
+Lake Havasu City	哈瓦苏湖城	US	Arizona	34.484	-114.322	54
+Gilroy	吉尔罗伊	US	California	37.006	-121.568	53
+Harrisonburg	哈里森堡	US	Virginia	38.450	-78.869	53
+The Hammocks	哈莫克斯	US	Florida	25.671	-80.445	51
+Havertown	哈弗敦	US	Pennsylvania	39.981	-75.309	50
+Harrisburg	哈里斯堡	US	Pennsylvania	40.274	-76.884	50

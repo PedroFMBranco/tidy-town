@@ -1,0 +1,78 @@
+Tianjin	Tjan'czin'	CN	Tianjin	39.142	117.177	13866
+Tianjin	Tjandzin	CN	Tianjin	39.142	117.177	13866
+Tianjin	Tjandzina	CN	Tianjin	39.142	117.177	13866
+Tianjin	Tjangino	CN	Tianjin	39.142	117.177	13866
+Tianjin	Tjencin	CN	Tianjin	39.142	117.177	13866
+Tianshui	Tjan'shuj	CN	Gansu	34.580	105.742	1213
+Chelyabinsk	Tjeljabinsk	RU	Chelyabinsk	55.161	61.429	1202
+Tyumen	Tjoemen	RU	Tyumen Oblast	57.152	65.527	768
+Tyumen	Tjumen	RU	Tyumen Oblast	57.152	65.527	768
+Tyumen	Tjumen' khot	RU	Tyumen Oblast	57.152	65.527	768
+Tyumen	Tjumena	RU	Tyumen Oblast	57.152	65.527	768
+Tyumen	Tjumenj	RU	Tyumen Oblast	57.152	65.527	768
+Tyumen	Tjumeno	RU	Tyumen Oblast	57.152	65.527	768
+Jeonju	Tjyen-tjyou	KR	Jeollabuk-do	35.825	127.148	638
+Cimahi	Tjimahi	ID	West Java	-6.872	107.543	582
+Cimahi	Tjimaki	ID	West Java	-6.872	107.543	582
+Chợ Lớn	Tjolon	VN	Ho Chi Minh City (HCMC)	10.753	106.659	561
+Cheboksary	Tjeboksary	RU	Chuvash Republic	56.132	47.246	492
+Cilegon	Tjilegon	ID	Banten	-6.014	106.054	470
+Cibinong	Tjibinong	ID	West Java	-6.482	106.854	363
+Cirebon	Tjerebon	ID	West Java	-6.706	108.557	345
+Cirebon	Tjeribon	ID	West Java	-6.706	108.557	345
+Cirebon	Tjirebon	ID	West Java	-6.706	108.557	345
+Cherepovets	Tjerepovets	RU	Vologda Oblast	59.133	37.900	316
+Cileungsir	Tjileungsir	ID	West Java	-6.395	106.959	290
+Chernihiv	Tjernihiv	UA	Chernihiv Oblast	51.505	31.287	283
+Cherkasy	Tjerkasy	UA	Cherkasy	49.445	32.057	270
+Chernivtsi	Tjernivtsi	UA	Chernivtsi	48.290	25.932	264
+Cilacap	Tjilatjap	ID	Central Java	-7.726	109.009	257
+Citeureup	Tjiteureup	ID	West Java	-6.486	106.882	215
+Ciputat	Tjipoetat	ID	West Java	-6.237	106.696	208
+Ciputat	Tjipoetat 2	ID	West Java	-6.237	106.696	208
+Ciputat	Tjiputat	ID	West Java	-6.237	106.696	208
+Ciputat	Tjiputat 2	ID	West Java	-6.237	106.696	208
+Ciampea	Tjampea	ID	West Java	-6.555	106.701	207
+Ciampea	Tjampea 1	ID	West Java	-6.555	106.701	207
+Curug	Tjoeroeg	ID	Banten	-6.266	106.556	191
+Curug	Tjurug	ID	Banten	-6.266	106.556	191
+Cianjur	Tjandjoer	ID	West Java	-6.822	107.139	175
+Cianjur	Tjiandjoer	ID	West Java	-6.822	107.139	175
+Cianjur	Tjiandjur	ID	West Java	-6.822	107.139	175
+Tuguegarao	tjygaraw	PH	Cagayan Valley	17.616	121.723	167
+Chirchiq	Tjirtjik	UZ	Tashkent Region	41.469	69.582	163
+Cikampek	Tjikampek	ID	West Java	-6.420	107.456	127
+Tyoply Stan	Tjoplyj Stan	RU	Moscow	55.620	37.493	125
+Tianfu	Tjan'fu	CN	Shandong	37.264	122.052	115
+Cileunyi	Tjileunji	ID	West Java	-6.939	107.753	111
+Cileunyi	Tjileunji 2	ID	West Java	-6.939	107.753	111
+Ciamis	Tjiamis	ID	West Java	-7.326	108.353	110
+Cikarang	Tjikarang	ID	West Java	-6.261	107.153	106
+Tübingen	Tjubingen	DE	Baden-Wurttemberg	48.523	9.052	92
+Caringin	Tjaringin	ID	West Java	-6.706	106.821	92
+Cicurug	Tjitjoeroeg	ID	West Java	-6.781	106.782	89
+Cicurug	Tjitjurug	ID	West Java	-6.781	106.782	89
+Tajrīsh	tjrysh	IR	Tehran	35.804	51.426	86
+Tumen	Tjumenskij	CN	Jilin	42.966	129.842	79
+Ciranjang-hilir	Tjirandjang-hilir	ID	West Java	-6.820	107.257	78
+Chekhov	Tjechov	RU	Moscow Oblast	55.146	37.462	76
+Chapayevsk	Tjapajevsk	RU	Samara Oblast	52.977	49.709	70
+Tulare	Tjuleri	US	California	36.208	-119.347	62
+Baekrajan	Tjendono	ID	Central Java	-6.767	110.854	58
+Tønsberg	Tjonsberg	NO	Vestfold	59.268	10.408	55
+Cepu	Tjepoe	ID	Central Java	-7.147	111.591	55
+Cepu	Tjepu	ID	Central Java	-7.147	111.591	55
+Comal	Tjomal	ID	Central Java	-6.905	109.535	51
+Chusovoy	Tjusovoj	RU	Perm Krai	58.289	57.813	50
+Tjakastad		ZA	Mpumalanga	-25.989	30.823	13
+Tjøme		NO	Vestfold	59.111	10.393	5
+Tjæreborg		DK	South Denmark	55.465	8.580	3
+Tjudö		AX	Ålands landsbygd	60.333	19.950	3
+Tjudö	Tjudoe	AX	Ålands landsbygd	60.333	19.950	3
+Tjuvkil		SE	Västra Götaland	57.900	11.733	1
+Tjalleberd		NL	Friesland	52.997	5.944	1
+Tjörnarp		SE	Skåne	55.995	13.628	1
+Tjörnarp	Tjoernarp	SE	Skåne	55.995	13.628	1
+Tjokoronidougou		CI	Woroba	8.670	-7.375	1
+Tjällmo		SE	Östergötland	58.717	15.350	1
+Tjällmo	Tjaellmo	SE	Östergötland	58.717	15.350	1

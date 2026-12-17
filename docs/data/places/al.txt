@@ -1,0 +1,4085 @@
+Cairo	Al Qahirah	EG	Cairo	30.063	31.250	9607
+Cairo	alqahrt	EG	Cairo	30.063	31.250	9607
+Alexandria		EG	Alexandria	31.202	29.916	5264
+Alexandria	Al Iskandariyah	EG	Alexandria	31.202	29.916	5264
+Alexandria	Alegsandiri	EG	Alexandria	31.202	29.916	5264
+Alexandria	Alehandriya	EG	Alexandria	31.202	29.916	5264
+Alexandria	Aleixandria	EG	Alexandria	31.202	29.916	5264
+Alexandria	Alejandria	EG	Alexandria	31.202	29.916	5264
+Alexandria	Aleksandria	EG	Alexandria	31.202	29.916	5264
+Alexandria	Aleksandrii	EG	Alexandria	31.202	29.916	5264
+Alexandria	Aleksandrij	EG	Alexandria	31.202	29.916	5264
+Alexandria	Aleksandrija	EG	Alexandria	31.202	29.916	5264
+Alexandria	Aleksandrio	EG	Alexandria	31.202	29.916	5264
+Alexandria	Aleksandriya	EG	Alexandria	31.202	29.916	5264
+Alexandria	Aleksandrje	EG	Alexandria	31.202	29.916	5264
+Alexandria	Aleksandryja	EG	Alexandria	31.202	29.916	5264
+Alexandria	Aleksandryjo	EG	Alexandria	31.202	29.916	5264
+Alexandria	Alesandria dEgito	EG	Alexandria	31.202	29.916	5264
+Alexandria	Alessandria	EG	Alexandria	31.202	29.916	5264
+Alexandria	Alessandria d'Egitto	EG	Alexandria	31.202	29.916	5264
+Alexandria	Alessandria dEggittu	EG	Alexandria	31.202	29.916	5264
+Alexandria	Alessandria e Naggitto	EG	Alexandria	31.202	29.916	5264
+Alexandria	Alexandreia	EG	Alexandria	31.202	29.916	5264
+Alexandria	Alexandria Magna	EG	Alexandria	31.202	29.916	5264
+Alexandria	Alexandrie	EG	Alexandria	31.202	29.916	5264
+Alexandria	alaksantriya	EG	Alexandria	31.202	29.916	5264
+Alexandria	alaskndryt	EG	Alexandria	31.202	29.916	5264
+Alexandria	alegjandriya	EG	Alexandria	31.202	29.916	5264
+Alexandria	alekajandriya	EG	Alexandria	31.202	29.916	5264
+Alexandria	alekcantiriya	EG	Alexandria	31.202	29.916	5264
+Alexandria	alekjhandriya	EG	Alexandria	31.202	29.916	5264
+Alexandria	allegsandeulia	EG	Alexandria	31.202	29.916	5264
+Cape Town	Altepetl In Cabo	ZA	Western Cape	-33.926	18.423	4773
+Giza	Al Jizah	EG	Giza	30.009	31.209	4367
+Giza	aljyzt	EG	Giza	30.009	31.209	4367
+Riyadh	Al-Riad	SA	Riyadh Region	24.688	46.722	4206
+Riyadh	Al-Riyad	SA	Riyadh Region	24.688	46.722	4206
+Riyadh	alryad	SA	Riyadh Region	24.688	46.722	4206
+Casablanca	aldar albydaʾ	MA	Casablanca-Settat	33.588	-7.611	3666
+Algiers		DZ	Algiers	36.732	3.087	2364
+Algiers	Al Jazair	DZ	Algiers	36.732	3.087	2364
+Algiers	Al-jezair	DZ	Algiers	36.732	3.087	2364
+Algiers	Alcher	DZ	Algiers	36.732	3.087	2364
+Algiers	Alge	DZ	Algiers	36.732	3.087	2364
+Algiers	Algeirsborg	DZ	Algiers	36.732	3.087	2364
+Algiers	Alger	DZ	Algiers	36.732	3.087	2364
+Algiers	Algeri	DZ	Algiers	36.732	3.087	2364
+Algiers	Algero	DZ	Algiers	36.732	3.087	2364
+Algiers	Algir	DZ	Algiers	36.732	3.087	2364
+Algiers	Alg·èr	DZ	Algiers	36.732	3.087	2364
+Algiers	Alje	DZ	Algiers	36.732	3.087	2364
+Algiers	Aljer	DZ	Algiers	36.732	3.087	2364
+Algiers	Aljir	DZ	Algiers	36.732	3.087	2364
+Algiers	Alse	DZ	Algiers	36.732	3.087	2364
+Algiers	Alxer	DZ	Algiers	36.732	3.087	2364
+Algiers	Alzer	DZ	Algiers	36.732	3.087	2364
+Algiers	Alzhir	DZ	Algiers	36.732	3.087	2364
+Algiers	Alzhir khot	DZ	Algiers	36.732	3.087	2364
+Algiers	Alzhir shaary	DZ	Algiers	36.732	3.087	2364
+Algiers	Alzhyr	DZ	Algiers	36.732	3.087	2364
+Algiers	Alziir	DZ	Algiers	36.732	3.087	2364
+Algiers	Alzir	DZ	Algiers	36.732	3.087	2364
+Algiers	Alzira	DZ	Algiers	36.732	3.087	2364
+Algiers	Alzirs	DZ	Algiers	36.732	3.087	2364
+Algiers	Alzyras	DZ	Algiers	36.732	3.087	2364
+Algiers	ala-jaza'ira	DZ	Algiers	36.732	3.087	2364
+Algiers	alajiyarsa	DZ	Algiers	36.732	3.087	2364
+Algiers	alji'ersa	DZ	Algiers	36.732	3.087	2364
+Algiers	aljiyars	DZ	Algiers	36.732	3.087	2364
+Algiers	aljiyarsa	DZ	Algiers	36.732	3.087	2364
+Algiers	aljyrz	DZ	Algiers	36.732	3.087	2364
+Algiers	aljzayr	DZ	Algiers	36.732	3.087	2364
+Algiers	aljzayr (mdynt)	DZ	Algiers	36.732	3.087	2364
+Algiers	aljzayr alʿasmt	DZ	Algiers	36.732	3.087	2364
+Algiers	aljzyrh	DZ	Algiers	36.732	3.087	2364
+Algiers	alzhiri	DZ	Algiers	36.732	3.087	2364
+Mashhad	Alexandria	IR	Razavi Khorasan	36.298	59.606	2307
+Aleppo		SY	Aleppo	36.201	37.161	2098
+Aleppo	Alepas	SY	Aleppo	36.201	37.161	2098
+Aleppo	Alepo	SY	Aleppo	36.201	37.161	2098
+Aleppo	Aleppe	SY	Aleppo	36.201	37.161	2098
+Aleppo	Aleppu	SY	Aleppo	36.201	37.161	2098
+Aleppo	aleppea	SY	Aleppo	36.201	37.161	2098
+Aleppo	allepo	SY	Aleppo	36.201	37.161	2098
+Al Mawşil al Jadīdah		IQ	Nineveh	36.333	43.106	2066
+Al Mawşil al Jadīdah	Al Mavsil Al Dzhadidakh	IQ	Nineveh	36.333	43.106	2066
+Al Mawşil al Jadīdah	almwsl aljdydt	IQ	Nineveh	36.333	43.106	2066
+Almaty		KZ	Almaty	43.252	76.912	1977
+Almaty	Alma-Ata	KZ	Almaty	43.252	76.912	1977
+Almaty	Almaato	KZ	Almaty	43.252	76.912	1977
+Almaty	Almata	KZ	Almaty	43.252	76.912	1977
+Almaty	Almati	KZ	Almaty	43.252	76.912	1977
+Almaty	Almato	KZ	Almaty	43.252	76.912	1977
+Almaty	Almatʻi	KZ	Almaty	43.252	76.912	1977
+Almaty	alamati	KZ	Almaty	43.252	76.912	1977
+Almaty	almaaty	KZ	Almaty	43.252	76.912	1977
+Khartoum	Al Khartum	SD	Khartoum	15.552	32.532	1975
+Khartoum	Al Khurtum	SD	Khartoum	15.552	32.532	1975
+Sharjah	Al Sharjah	AE	Sharjah	25.334	55.412	1800
+Sharjah	alsharqt	AE	Sharjah	25.334	55.412	1800
+Mosul	Al Mawsil	IQ	Nineveh	36.335	43.119	1683
+Mosul	Al Mosul	IQ	Nineveh	36.335	43.119	1683
+Mosul	Al Musil	IQ	Nineveh	36.335	43.119	1683
+Mosul	almwsl	IQ	Nineveh	36.335	43.119	1683
+Rabat	al-Rabat	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Rabat	al-Ribat	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Rabat	alrbat	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+León de los Aldama	Aldama	MX	Guanajuato	21.122	-101.683	1580
+Damascus	Al-Sham	SY	Damascus Governorate	33.510	36.291	1569
+Isfahan	al-Yahudiya	IR	Isfahan	32.652	51.675	1547
+Ciudad Juárez	Altepetl Juarez	MX	Chihuahua	31.720	-106.461	1512
+Porto Alegre	Alegre	BR	Rio Grande do Sul	-30.033	-51.230	1488
+Basrah	Al Basrah	IQ	Basra	30.509	47.780	1327
+Basrah	Al-Basra	IQ	Basra	30.509	47.780	1327
+Basrah	albsrt	IQ	Basra	30.509	47.780	1327
+Madinah	Al Madina	SA	Medina Region	24.469	39.614	1300
+Madinah	Al Madinah	SA	Medina Region	24.469	39.614	1300
+Madinah	Al Madinah al Munawwarah	SA	Medina Region	24.469	39.614	1300
+Madinah	Al Medina	SA	Medina Region	24.469	39.614	1300
+Madinah	almdynt	SA	Medina Region	24.469	39.614	1300
+Madinah	almdynt almnwrh	SA	Medina Region	24.469	39.614	1300
+Madinah	almdynt almnwrt	SA	Medina Region	24.469	39.614	1300
+Dammam	aldmam	SA	Eastern Province	26.434	50.103	1253
+Karbala	al-Ghadiriya	IQ	Karbala	32.616	44.025	1219
+Arequipa	alekipa	PE	Arequipa	-16.399	-71.537	1196
+Ulsan	alsan	KR	Ulsan	35.539	129.312	1098
+Ulsan	alzan	KR	Ulsan	35.539	129.312	1098
+Ilorin	alwrn	NG	Kwara State	8.497	4.542	1080
+Ilorin	alwryn	NG	Kwara State	8.497	4.542	1080
+Prayagraj	Alahabadas	IN	Uttar Pradesh	25.445	81.843	1073
+Prayagraj	Alla Abba Habab	IN	Uttar Pradesh	25.445	81.843	1073
+Prayagraj	Allahabad	IN	Uttar Pradesh	25.445	81.843	1073
+Prayagraj	Allahabad - ilahabada	IN	Uttar Pradesh	25.445	81.843	1073
+Prayagraj	Allakhabad	IN	Uttar Pradesh	25.445	81.843	1073
+Prayagraj	alakapat	IN	Uttar Pradesh	25.445	81.843	1073
+Khartoum North	alkhrtwm bhry	SD	Khartoum	15.649	32.535	1012
+Jerusalem	Al Quds	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Al-Kuds	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Al-Qudis	IL	Jerusalem	31.769	35.216	972
+Chihuahua	Altepetl Chihuahuah	MX	Chihuahua	28.635	-106.089	926
+Donetsk	Aleksandrovka	UA	Donetsk	48.023	37.802	902
+El Alto	Alto	BO	La Paz Department	-16.504	-68.161	885
+Sulaymaniyah	alslymanyt	IQ	Sulaymaniyah	35.565	45.433	878
+Al Ain City		AE	Abu Dhabi	24.192	55.761	847
+Al Ain City	Al Ajn	AE	Abu Dhabi	24.192	55.761	847
+Al Ain City	Al Ayn	AE	Abu Dhabi	24.192	55.761	847
+Al Ain City	Al Ɛayn	AE	Abu Dhabi	24.192	55.761	847
+Al Ain City	Al-Ayin	AE	Abu Dhabi	24.192	55.761	847
+Al Ain City	al-aini	AE	Abu Dhabi	24.192	55.761	847
+Al Ain City	alʿyn	AE	Abu Dhabi	24.192	55.761	847
+Ahvaz	alahwaz	IR	Khuzestan	31.319	48.684	841
+Alīgarh		IN	Uttar Pradesh	27.881	78.075	753
+Alīgarh	Aligarkh	IN	Uttar Pradesh	27.881	78.075	753
+Alīgarh	aligara	IN	Uttar Pradesh	27.881	78.075	753
+Alīgarh	aligarha	IN	Uttar Pradesh	27.881	78.075	753
+Shah Alam	Alam	MY	Selangor	3.085	101.533	741
+Al Ḩudaydah		YE	Al Hudaydah	14.798	42.955	735
+Al Ḩudaydah	Al Hudaidha	YE	Al Hudaydah	14.798	42.955	735
+Al Ḩudaydah	Al Xudayda	YE	Al Hudaydah	14.798	42.955	735
+Al Ḩudaydah	Al'-Khudajda	YE	Al Hudaydah	14.798	42.955	735
+Al Ḩudaydah	ala hudayadaha	YE	Al Hudaydah	14.798	42.955	735
+Al Ḩudaydah	ala hudeda	YE	Al Hudaydah	14.798	42.955	735
+Al Ḩudaydah	alahuda'ida	YE	Al Hudaydah	14.798	42.955	735
+Al Ḩudaydah	alhdydh	YE	Al Hudaydah	14.798	42.955	735
+Al Ḩudaydah	alhdydt	YE	Al Hudaydah	14.798	42.955	735
+Al Ḩudaydah	alhdydہ	YE	Al Hudaydah	14.798	42.955	735
+Álvaro Obregón		MX	Mexico City	19.359	-99.203	727
+Álvaro Obregón	Al'varo-Obregon	MX	Mexico City	19.359	-99.203	727
+San Luis Potosí	Altepetl San Luis Potosi	MX	San Luis Potosí	22.152	-100.971	723
+Aguascalientes	Altepetl Aguascalientes	MX	Aguascalientes	21.883	-102.284	722
+Zaporizhzhya	Aleksandrovsk	UA	Zaporizhzhia	47.852	35.117	710
+Zaporizhzhya	Alessandrovia	UA	Zaporizhzhia	47.852	35.117	710
+Zaporizhzhya	Alexandrovsk	UA	Zaporizhzhia	47.852	35.117	710
+Latakia	Al Ladhiqiyah	SY	Latakia	35.531	35.791	709
+Latakia	Al-Laziqiyah	SY	Latakia	35.531	35.791	709
+Latakia	alladhqyt	SY	Latakia	35.531	35.791	709
+Suez	Al Qulzum	EG	Suez	29.974	32.526	700
+Suez	alswys	EG	Suez	29.974	32.526	700
+Ta’if	altayf	SA	Mecca Region	21.270	40.416	689
+El Paso	al basw	US	Texas	31.759	-106.487	679
+El Paso	al pasw	US	Texas	31.759	-106.487	679
+Aracaju	alakaju	BR	Sergipe	-10.911	-37.072	665
+Al Aḩmadī		KW	Al Aḩmadī	29.077	48.084	637
+Al Aḩmadī	ala ahamadi	KW	Al Aḩmadī	29.077	48.084	637
+Al Aḩmadī	alahmdy	KW	Al Aḩmadī	29.077	48.084	637
+Ulyanovsk	alyanwwsk	RU	Ulyanovsk	54.328	48.387	627
+Al Mansurah		EG	Dakahlia	31.036	31.381	622
+Al Mansurah	almnswrt	EG	Dakahlia	31.036	31.381	622
+Mukalla	Al Mukalla	YE	Muhafazat Hadramaout	14.542	49.124	595
+Mukalla	almkla	YE	Muhafazat Hadramaout	14.542	49.124	595
+Al Maḩallah al Kubrá		EG	Gharbia	30.971	31.167	593
+Al Maḩallah al Kubrá	almhlt alkbry	EG	Gharbia	30.971	31.167	593
+Puente Alto	Alto	CL	Santiago Metropolitan	-33.612	-70.576	568
+Albuquerque		US	New Mexico	35.084	-106.651	565
+Albuquerque	Al'bukerke	US	New Mexico	35.084	-106.651	565
+Albuquerque	Albakerki	US	New Mexico	35.084	-106.651	565
+Albuquerque	Albakrki	US	New Mexico	35.084	-106.651	565
+Albuquerque	Albjukuehrokju	US	New Mexico	35.084	-106.651	565
+Albuquerque	Albukerke	US	New Mexico	35.084	-106.651	565
+Albuquerque	Albukerki	US	New Mexico	35.084	-106.651	565
+Albuquerque	Albukerko	US	New Mexico	35.084	-106.651	565
+Albuquerque	Albukwer kwe	US	New Mexico	35.084	-106.651	565
+Albuquerque	Alburquerque	US	New Mexico	35.084	-106.651	565
+Albuquerque	Almpoukerki	US	New Mexico	35.084	-106.651	565
+Albuquerque	alabakarki	US	New Mexico	35.084	-106.651	565
+Albuquerque	alabukaraki	US	New Mexico	35.084	-106.651	565
+Albuquerque	albakrky	US	New Mexico	35.084	-106.651	565
+Albuquerque	albukark	US	New Mexico	35.084	-106.651	565
+Albuquerque	albukarki	US	New Mexico	35.084	-106.651	565
+Albuquerque	albukʼerkʼe	US	New Mexico	35.084	-106.651	565
+Albuquerque	albwkrk  nyw myksykw	US	New Mexico	35.084	-106.651	565
+Albuquerque	albwkrky	US	New Mexico	35.084	-106.651	565
+Albuquerque	alpukerkki	US	New Mexico	35.084	-106.651	565
+Nasiriyah	Al-Nasiriya	IQ	Dhi Qar	31.058	46.257	558
+Nasiriyah	alnasryh	IQ	Dhi Qar	31.058	46.257	558
+Nasiriyah	alnasryt	IQ	Dhi Qar	31.058	46.257	558
+Ar Raqqah	Al-Rakka	SY	Raqqa	35.953	39.008	532
+Ar Raqqah	alrqt	SY	Raqqa	35.953	39.008	532
+Québec	Altepetl Quebec	CA	Quebec	46.812	-71.215	532
+Al Fayyum		EG	Faiyum	29.310	30.842	519
+Al Fayyum	Al'-Fajum	EG	Faiyum	29.310	30.842	519
+Al Fayyum	alfywm	EG	Faiyum	29.310	30.842	519
+Buda	Altofen	HU	Budapest	47.500	19.033	510
+Ajman	Al Ajman	AE	Ajman	25.402	55.479	490
+Al Khuşūş		EG	Qalyubia	30.153	31.315	489
+Najaf	Al Najaf al Ashraf	IQ	Najaf	32.026	44.346	483
+Najaf	alnjf	IQ	Najaf	32.026	44.346	483
+Najaf	alnjf alashrf	IQ	Najaf	32.026	44.346	483
+Eldoret	aldwrt	KE	Uasin Gishu County	0.520	35.270	476
+Eldoret	aldwrt  knya	KE	Uasin Gishu County	0.520	35.270	476
+Kenitra	Al Qunaytirah	MA	Rabat-Salé-Kénitra	34.261	-6.580	471
+Kenitra	Al-Kunajtira	MA	Rabat-Salé-Kénitra	34.261	-6.580	471
+Kenitra	alqnytrt	MA	Rabat-Salé-Kénitra	34.261	-6.580	471
+Seeb	Al-Sib	OM	Muscat	23.670	58.189	471
+Seeb	alsyb	OM	Muscat	23.670	58.189	471
+Seeb	alsyb aljdydt	OM	Muscat	23.670	58.189	471
+Al Hillah		IQ	Babil	32.464	44.420	456
+Al Hillah	Al'-Khilla	IQ	Babil	32.464	44.420	456
+Al Hillah	alhlt	IQ	Babil	32.464	44.420	456
+Şanlıurfa	al-Ruha	TR	Şanlıurfa	37.167	38.794	450
+Elazığ	aladgh	TR	Elazığ	38.674	39.223	443
+Elazığ	alazygh	TR	Elazığ	38.674	39.223	443
+Zagazig	alzqazyq	EG	Sharqia	30.588	31.502	430
+Ismailia	Al Isma`iliya	EG	Ismailia	30.604	32.272	429
+Ismailia	Al Isma`iliyah	EG	Ismailia	30.604	32.272	429
+East Jerusalem	alqds alshrqyt	PS	West Bank	31.783	35.234	428
+Al Kharj		SA	Riyadh Region	24.155	47.335	425
+Al Kharj	Al Khardj	SA	Riyadh Region	24.155	47.335	425
+Al Kharj	alkhrj	SA	Riyadh Region	24.155	47.335	425
+Al Ḩasakah		SY	Al-Hasakah	36.502	40.748	422
+Al Ḩasakah	Al-Chasaka	SY	Al-Hasakah	36.502	40.748	422
+Al Ḩasakah	Al-Hasakeh	SY	Al-Hasakah	36.502	40.748	422
+Al Ḩasakah	Al-Hasakʻa	SY	Al-Hasakah	36.502	40.748	422
+Al Ḩasakah	ala hasaka	SY	Al-Hasakah	36.502	40.748	422
+Al Ḩasakah	ala hasakaha	SY	Al-Hasakah	36.502	40.748	422
+Al Ḩasakah	alhskt	SY	Al-Hasakah	36.502	40.748	422
+Luxor	Al Uqsur	EG	Luxor	25.699	32.642	422
+Luxor	al-ukcur	EG	Luxor	25.699	32.642	422
+Luxor	alaqsr	EG	Luxor	25.699	32.642	422
+Tando Allahyar	Allahyar	PK	Sindh	25.460	68.717	422
+Alor Setar		MY	Kedah	6.121	100.360	418
+Alor Setar	Alor Setaras	MY	Kedah	6.121	100.360	418
+Alor Setar	Alor Star	MY	Kedah	6.121	100.360	418
+Alor Setar	Alostar	MY	Kedah	6.121	100.360	418
+Alor Setar	Alur Setar	MY	Kedah	6.121	100.360	418
+Alor Setar	alloleuseutaleu	MY	Kedah	6.121	100.360	418
+Alor Setar	alora setara	MY	Kedah	6.121	100.360	418
+Alor Setar	alwr star	MY	Kedah	6.121	100.360	418
+Alor Setar	alwr sytar	MY	Kedah	6.121	100.360	418
+Al Hoceïma		MA	Tanger-Tetouan-Al Hoceima	35.252	-3.937	396
+Al Hoceïma	Al Huceima	MA	Tanger-Tetouan-Al Hoceima	35.252	-3.937	396
+Al Hoceïma	Al Husaymat	MA	Tanger-Tetouan-Al Hoceima	35.252	-3.937	396
+Al Hoceïma	Al-Husajma	MA	Tanger-Tetouan-Al Hoceima	35.252	-3.937	396
+Al Hoceïma	Alhacemas	MA	Tanger-Tetouan-Al Hoceima	35.252	-3.937	396
+Al Hoceïma	Alhucemas	MA	Tanger-Tetouan-Al Hoceima	35.252	-3.937	396
+Al Hoceïma	alhsymt	MA	Tanger-Tetouan-Al Hoceima	35.252	-3.937	396
+El Obeid	Al Obayyid	SD	North Kordofan	13.184	30.217	393
+El Obeid	Al Ubayd	SD	North Kordofan	13.184	30.217	393
+El Obeid	Al Ubayyid	SD	North Kordofan	13.184	30.217	393
+El Obeid	Al-`Obed	SD	North Kordofan	13.184	30.217	393
+El Obeid	ala obeda	SD	North Kordofan	13.184	30.217	393
+El Obeid	alaby	SD	North Kordofan	13.184	30.217	393
+El Obeid	alabyd	SD	North Kordofan	13.184	30.217	393
+Arlington	allingteon	US	Texas	32.736	-97.108	388
+Bakersfield	Alkali City	US	California	35.373	-119.019	374
+Alanya		TR	Antalya	36.544	32.000	364
+Alanya	Alaia	TR	Antalya	36.544	32.000	364
+Alanya	Alaiye	TR	Antalya	36.544	32.000	364
+Alanya	Alan'ja	TR	Antalya	36.544	32.000	364
+Alanya	Alanija	TR	Antalya	36.544	32.000	364
+Alanya	Alanja	TR	Antalya	36.544	32.000	364
+Alanya	Alaya	TR	Antalya	36.544	32.000	364
+Alanya	alania	TR	Antalya	36.544	32.000	364
+Alanya	alanyh	TR	Antalya	36.544	32.000	364
+Alanya	allania	TR	Antalya	36.544	32.000	364
+Al Qadarif		SD	Al Qaḑārif	14.035	35.383	364
+Al Qadarif	Al Kadarif	SD	Al Qaḑārif	14.035	35.383	364
+Al Qadarif	ala kadaripha	SD	Al Qaḑārif	14.035	35.383	364
+Al Qadarif	alqdarf	SD	Al Qaḑārif	14.035	35.383	364
+Misratah	Al Misratah	LY	Misratah	32.375	15.093	356
+Alicante		ES	Valencia	38.345	-0.481	349
+Alicante	Alacant	ES	Valencia	38.345	-0.481	349
+Alicante	Alacante	ES	Valencia	38.345	-0.481	349
+Alicante	Alacanti	ES	Valencia	38.345	-0.481	349
+Alicante	Alakanto	ES	Valencia	38.345	-0.481	349
+Alicante	Alikante	ES	Valencia	38.345	-0.481	349
+Alicante	Alikanteh	ES	Valencia	38.345	-0.481	349
+Alicante	alalaqant	ES	Valencia	38.345	-0.481	349
+Alicante	allikante	ES	Valencia	38.345	-0.481	349
+Alicante	alykant	ES	Valencia	38.345	-0.481	349
+Alicante	alykanth	ES	Valencia	38.345	-0.481	349
+Doha	aldwhh	QA	Baladiyat ad Dawhah	25.285	51.531	345
+Doha	aldwht	QA	Baladiyat ad Dawhah	25.285	51.531	345
+Ciudad Victoria	Altepetl Victoria	MX	Tamaulipas	23.741	-99.144	332
+Blida	Al-Bulajda	DZ	Blida	36.470	2.828	332
+Blida	alblydh	DZ	Blida	36.470	2.828	332
+Blida	alblydt	DZ	Blida	36.470	2.828	332
+Khorramshahr	Al-Muhammarah	IR	Khuzestan	30.441	48.184	331
+Khorramshahr	alkhrmshhr	IR	Khuzestan	30.441	48.184	331
+Ciudad Obregón	Altepetl Obregon	MX	Sonora	27.486	-109.941	329
+Al ‘Amārah		IQ	Maysan	31.836	47.145	323
+Al ‘Amārah	alʿmart	IQ	Maysan	31.836	47.145	323
+Alwar		IN	Rajasthan	27.562	76.625	323
+Alwar	Aluaro	IN	Rajasthan	27.562	76.625	323
+Alwar	Alvar	IN	Rajasthan	27.562	76.625	323
+Alwar	Alvara	IN	Rajasthan	27.562	76.625	323
+Alwar	Alvaras	IN	Rajasthan	27.562	76.625	323
+Alwar	Alwar City	IN	Rajasthan	27.562	76.625	323
+Alwar	al-wa	IN	Rajasthan	27.562	76.625	323
+Alwar	alaraara	IN	Rajasthan	27.562	76.625	323
+Alwar	alavara	IN	Rajasthan	27.562	76.625	323
+Alwar	aloyara	IN	Rajasthan	27.562	76.625	323
+Alwar	alvari	IN	Rajasthan	27.562	76.625	323
+Alwar	alwr	IN	Rajasthan	27.562	76.625	323
+Al Diwaniyah		IQ	Al-Qadisiyah	31.993	44.926	319
+Al Diwaniyah	aldywanyt	IQ	Al-Qadisiyah	31.993	44.926	319
+Eloy Alfaro	Alfaro	EC	Guayas	-2.169	-79.840	316
+Al-Kut		IQ	Wasit	32.513	45.818	315
+Al-Kut	Al Koet	IQ	Wasit	32.513	45.818	315
+Al-Kut	alkwt	IQ	Wasit	32.513	45.818	315
+Al Qāhirah al Jadīdah		EG		30.042	31.444	313
+Al Qāhirah al Jadīdah	Al Kakhirakh Al Dzhadidakh	EG		30.042	31.444	313
+Al Qāhirah al Jadīdah	alqahrt aljdydt	EG		30.042	31.444	313
+New Cairo	alqahrt aljdydt	EG	Cairo	30.030	31.470	313
+Shahrīār	Ali Shah `Iwaz	IR	Tehran	35.659	51.058	310
+Shahrīār	`Ali Shah `Avaz	IR	Tehran	35.659	51.058	310
+Alimosho		NG	Lagos	6.607	3.302	308
+Alimosho	Alimoso	NG	Lagos	6.607	3.302	308
+Pittsburgh	Allegheny	US	Pennsylvania	40.441	-79.996	304
+Al Hufūf		SA	Eastern Province	25.365	49.588	293
+Al Hufūf	Al Hofuf	SA	Eastern Province	25.365	49.588	293
+Al Hufūf	alhfwf	SA	Eastern Province	25.365	49.588	293
+Semey	Alash-kala	KZ	Abai Region	50.421	80.250	293
+Al Mubarraz		SA	Eastern Province	25.408	49.590	291
+Al Mubarraz	almbrz	SA	Eastern Province	25.408	49.590	291
+Anchorage	Alaska City	US	Alaska	61.218	-149.900	290
+Alto Barinas		VE	Barinas	8.593	-70.226	284
+Minya	Al Minya	EG	Minya	28.092	30.758	284
+Minya	almnya	EG	Minya	28.092	30.758	284
+Bukhara	Alt-Buchara	UZ	Bukhara	39.770	64.431	280
+Efon-Alaaye	Alaaye	NG	Ekiti State	7.656	4.922	279
+Ar Rayyān	Al Raiyan	QA	Baladiyat ar Rayyan	25.292	51.424	272
+Ar Rayyān	Al Rayyan	QA	Baladiyat ar Rayyan	25.292	51.424	272
+Ar Rayyān	alryan	QA	Baladiyat ar Rayyan	25.292	51.424	272
+Hafar Al-Batin	Al Hafar	SA	Eastern Province	28.433	45.971	272
+Russeifa	alrsyfh	JO	Zarqa	32.018	36.046	268
+Russeifa	alrsyft	JO	Zarqa	32.018	36.046	268
+Az-Zuhūr	Al Zohur	EG	Port Said	31.265	32.264	266
+Az-Zuhūr	alzhwr	EG	Port Said	31.265	32.264	266
+Djelfa	aljlft	DZ	Djelfa	34.673	3.263	266
+El Daein	ala daina	SD	Eastern Darfur	11.462	26.126	265
+El Daein	aldʿyn	SD	Eastern Darfur	11.462	26.126	265
+Al Madīnah		IQ	Basra	30.963	47.270	255
+Al Madīnah	Al Madinakh	IQ	Basra	30.963	47.270	255
+Al Madīnah	almdynt	IQ	Basra	30.963	47.270	255
+El Fasher	Al Fashir	SD	Northern Darfur	13.628	25.349	253
+El Fasher	Al-Faschir	SD	Northern Darfur	13.628	25.349	253
+El Fasher	Al-Fasir	SD	Northern Darfur	13.628	25.349	253
+El Fasher	ala phasara	SD	Northern Darfur	13.628	25.349	253
+El Fasher	alfashr	SD	Northern Darfur	13.628	25.349	253
+İskenderun	Alejandreta	TR	Hatay	36.587	36.173	252
+İskenderun	Aleksandretta	TR	Hatay	36.587	36.173	252
+İskenderun	Alekʻsandreak	TR	Hatay	36.587	36.173	252
+İskenderun	Alekʻsandretta	TR	Hatay	36.587	36.173	252
+İskenderun	Alekʻsandria Katison	TR	Hatay	36.587	36.173	252
+İskenderun	Alekʻsandria Skabiosa	TR	Hatay	36.587	36.173	252
+İskenderun	Alekʻsandriola	TR	Hatay	36.587	36.173	252
+İskenderun	Alekʻsantretʻ	TR	Hatay	36.587	36.173	252
+İskenderun	Alekʻsantretʻtʻe	TR	Hatay	36.587	36.173	252
+İskenderun	Alekʻsantria	TR	Hatay	36.587	36.173	252
+İskenderun	Alessandretta	TR	Hatay	36.587	36.173	252
+İskenderun	Alexandretta	TR	Hatay	36.587	36.173	252
+İskenderun	Alexandrette	TR	Hatay	36.587	36.173	252
+İskenderun	Alexandria ad Issum	TR	Hatay	36.587	36.173	252
+Altona		DE	Hamburg	53.550	9.933	250
+Altona	Al'tona	DE	Hamburg	53.550	9.933	250
+Altona	Altno	DE	Hamburg	53.550	9.933	250
+Altona	altwna  hambwrg	DE	Hamburg	53.550	9.933	250
+Thuqbah	Al Thaqbah	SA	Eastern Province	26.260	50.205	249
+Thuqbah	althqbt	SA	Eastern Province	26.260	50.205	249
+Al ‘Āshir min Ramaḑān		EG	Sharqia	30.296	31.746	246
+Arica	alika	CL	Arica y Parinacota Region	-18.476	-70.301	242
+Alappuzha		IN	Kerala	9.490	76.326	241
+Alappuzha	Alapalli	IN	Kerala	9.490	76.326	241
+Alappuzha	Alapolai	IN	Kerala	9.490	76.326	241
+Alappuzha	Alappula	IN	Kerala	9.490	76.326	241
+Alappuzha	Alapulai	IN	Kerala	9.490	76.326	241
+Alappuzha	Aleppi	IN	Kerala	9.490	76.326	241
+Alappuzha	Allapuza	IN	Kerala	9.490	76.326	241
+Alappuzha	Alleppey	IN	Kerala	9.490	76.326	241
+Alappuzha	Alleppi	IN	Kerala	9.490	76.326	241
+Almendares		CU	Havana	23.110	-82.423	240
+Al Jubayl		SA	Eastern Province	27.017	49.623	237
+Al Jubayl	Al Jubail	SA	Eastern Province	27.017	49.623	237
+Al Jubayl	Al'-Dzhubajl'	SA	Eastern Province	27.017	49.623	237
+Al Jubayl	Al-Dschubail	SA	Eastern Province	27.017	49.623	237
+Al Jubayl	Al-Dzubajl	SA	Eastern Province	27.017	49.623	237
+Al Jubayl	aljbyl	SA	Eastern Province	27.017	49.623	237
+Elche	alchh	ES	Valencia	38.262	-0.701	235
+Elche	alsh	ES	Valencia	38.262	-0.701	235
+Şabyā	Al-Sabya	SA	Jazan Region	17.149	42.625	228
+Aliayabiagba		NG	Lagos	6.450	3.333	228
+Aliayabiagba	Alaiyabiagba	NG	Lagos	6.450	3.333	228
+Aliayabiagba	Aliajabiagba	NG	Lagos	6.450	3.333	228
+Mohammedia	Al Muhammadiyah	MA	Casablanca-Settat	33.686	-7.383	228
+Mohammedia	Al-Muhammadijja	MA	Casablanca-Settat	33.686	-7.383	228
+Mohammedia	alhrawyyn	MA	Casablanca-Settat	33.686	-7.383	228
+Mohammedia	almhmdyt	MA	Casablanca-Settat	33.686	-7.383	228
+Ramadi	Al-Ramadi	IQ	Anbar	33.421	43.308	224
+Ramadi	Al-Rumadi	IQ	Anbar	33.421	43.308	224
+Ramadi	alrmady	IQ	Anbar	33.421	43.308	224
+Shakhty	Aleksandrovsk-Grushevskiy	RU	Rostov	47.719	40.216	221
+Shakhty	Aleksandrovsk-Grushevskoy	RU	Rostov	47.719	40.216	221
+Bandar Seri Alam	Alam	MY	Johor	1.504	103.875	220
+El Jadida	Al Jadida	MA	Casablanca-Settat	33.257	-8.509	213
+El Jadida	Al Yadida	MA	Casablanca-Settat	33.257	-8.509	213
+El Jadida	Al-Djadida	MA	Casablanca-Settat	33.257	-8.509	213
+El Jadida	Al-Dzadida	MA	Casablanca-Settat	33.257	-8.509	213
+El Jadida	aljdydh	MA	Casablanca-Settat	33.257	-8.509	213
+El Jadida	aljdydt	MA	Casablanca-Settat	33.257	-8.509	213
+Hurghada	Al Ghardaqah	EG	Red Sea	27.257	33.813	207
+Hurghada	Al-Ghardaqa	EG	Red Sea	27.257	33.813	207
+Hurghada	Al-Ghurdaqah	EG	Red Sea	27.257	33.813	207
+Hurghada	alghrdqh	EG	Red Sea	27.257	33.813	207
+Hurghada	alghrdqt	EG	Red Sea	27.257	33.813	207
+Qā’em Shahr	`Aliabad	IR	Māzandarān	36.467	52.868	205
+Al Khums		LY	Al Marqab	32.649	14.262	202
+Al Khums	Al Hums	LY	Al Marqab	32.649	14.262	202
+Al Khums	Al Jums	LY	Al Marqab	32.649	14.262	202
+Al Khums	Al-Chums	LY	Al Marqab	32.649	14.262	202
+Al Khums	ala khumasa	LY	Al Marqab	32.649	14.262	202
+Al Khums	ala khumsa	LY	Al Marqab	32.649	14.262	202
+Al Khums	alkhms	LY	Al Marqab	32.649	14.262	202
+Al Khums	alkhms  lyby	LY	Al Marqab	32.649	14.262	202
+Al Khums	alkhums	LY	Al Marqab	32.649	14.262	202
+Al Khums	almrqb	LY	Al Marqab	32.649	14.262	202
+Az Zāwīyah	alzawyh	LY	Az Zawiyah	32.757	12.728	200
+Az Zāwīyah	alzawyt	LY	Az Zawiyah	32.757	12.728	200
+Az Zāwīyah	alzawyہ	LY	Az Zawiyah	32.757	12.728	200
+Armavir	aleumabileu	RU	Krasnodar Krai	44.998	41.115	200
+Arīsh	Al 'Arish	EG	North Sinai	31.132	33.798	199
+Arīsh	Al-Arisch	EG	North Sinai	31.132	33.798	199
+Arīsh	Al-Arisz	EG	North Sinai	31.132	33.798	199
+Arīsh	Al-Arix	EG	North Sinai	31.132	33.798	199
+Arīsh	Alarixe	EG	North Sinai	31.132	33.798	199
+Arīsh	alisi	EG	North Sinai	31.132	33.798	199
+Almería		ES	Andalusia	36.838	-2.460	197
+Almería	Al'meri	ES	Andalusia	36.838	-2.460	197
+Almería	Al'merija	ES	Andalusia	36.838	-2.460	197
+Almería	Al'meryja	ES	Andalusia	36.838	-2.460	197
+Almería	Almerija	ES	Andalusia	36.838	-2.460	197
+Almería	Almerio	ES	Andalusia	36.838	-2.460	197
+Almería	almelia	ES	Andalusia	36.838	-2.460	197
+Almería	almeriya	ES	Andalusia	36.838	-2.460	197
+Almería	almrya	ES	Andalusia	36.838	-2.460	197
+Almería	almryt	ES	Andalusia	36.838	-2.460	197
+Almería	almyrya	ES	Andalusia	36.838	-2.460	197
+Vancouver	Alashikash	US	Washington	45.639	-122.661	196
+Laayoune	Al Ayoun	EH		27.142	-13.188	196
+Laayoune	Al-Aaiun	EH		27.142	-13.188	196
+Laayoune	Al-Ajoen	EH		27.142	-13.188	196
+Laayoune	Al-Ayun	EH		27.142	-13.188	196
+Laayoune	Al-Ujun	EH		27.142	-13.188	196
+Alcalá de Henares		ES	Madrid	40.482	-3.360	194
+Alcalá de Henares	Al'kala-de-Ehnares	ES	Madrid	40.482	-3.360	194
+Alcalá de Henares	Al'kala-de-Enares	ES	Madrid	40.482	-3.360	194
+Alcalá de Henares	Al'kala-deh-Ehnarehs	ES	Madrid	40.482	-3.360	194
+Alcalá de Henares	Alkala de Enares	ES	Madrid	40.482	-3.360	194
+Alcalá de Henares	Alkala de Henaresas	ES	Madrid	40.482	-3.360	194
+Alcalá de Henares	Alkala nte Enares	ES	Madrid	40.482	-3.360	194
+Alcalá de Henares	alkala dy aynarys	ES	Madrid	40.482	-3.360	194
+Alcalá de Henares	alkalladeenaleseu	ES	Madrid	40.482	-3.360	194
+Ciudad del Carmen	Altepetl Carmen	MX	Campeche	18.646	-91.830	191
+Jhelum	Alessandria Bucefala	PK	Punjab	32.934	73.731	190
+Al Fallūjah		IQ	Anbar	33.349	43.786	190
+Al Fallūjah	Al Falooja	IQ	Anbar	33.349	43.786	190
+Al Fallūjah	Al-Falludza	IQ	Anbar	33.349	43.786	190
+Al Fallūjah	alflwjt	IQ	Anbar	33.349	43.786	190
+Jinshanlu	Aletai	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	Aletai Zhen	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	Altai	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	Altai-Sharasume	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	Altaj	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	Altajskaja	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	Altay	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	aleotai	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	altay qalasy	CN	Xinjiang	47.850	88.133	190
+Alvorada		BR	Rio Grande do Sul	-30.000	-51.076	187
+El Oued	Al-Wadi	DZ	El Oued	33.356	6.863	187
+El Oued	ala vadi	DZ	El Oued	33.356	6.863	187
+El Oued	alwady	DZ	El Oued	33.356	6.863	187
+Zawiya	Al Harah	LY	Az Zawiyah	32.752	12.728	186
+Zawiya	alzawyt	LY	Az Zawiyah	32.752	12.728	186
+Ad-Damazin	aldmazyn	SD	Blue Nile	11.789	34.359	186
+Al Qāmishlī		SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	Al-Kamishly	SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	alqamshlw	SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	alqamshly	SY	Al-Hasakah	37.052	41.231	184
+Tirmiz	altrmdh	UZ	Surxondaryo Region	37.224	67.278	183
+Ash Shaţrah	alshtrt	IQ	Dhi Qar	31.409	46.173	182
+Alexandra		ZA	Gauteng	-26.105	28.099	180
+Alexandra	Aleksandra	ZA	Gauteng	-26.105	28.099	180
+Chlef	al-Asnam	DZ	Chlef	36.165	1.335	179
+Chlef	alasnam	DZ	Chlef	36.165	1.335	179
+Chlef	alshlf	DZ	Chlef	36.165	1.335	179
+Nador	alnazwr	MA	Oriental	35.168	-2.934	177
+Al Muharraq		BH	Muharraq	26.257	50.612	177
+Al Muharraq	Al Muharrak	BH	Muharraq	26.257	50.612	177
+Al Muharraq	Al'-Mukharrak	BH	Muharraq	26.257	50.612	177
+Almere Stad		NL	Flevoland	52.370	5.214	176
+Almere Stad	almrh astad	NL	Flevoland	52.370	5.214	176
+San Miguel de Allende	Allende	MX	Guanajuato	20.915	-100.744	175
+Albacete		ES	Castille-La Mancha	38.994	-1.856	173
+Albacete	Al'basete	ES	Castille-La Mancha	38.994	-1.856	173
+Albacete	Al'baseteh	ES	Castille-La Mancha	38.994	-1.856	173
+Albacete	Albasete	ES	Castille-La Mancha	38.994	-1.856	173
+Albacete	albasth	ES	Castille-La Mancha	38.994	-1.856	173
+Albacete	albasyty	ES	Castille-La Mancha	38.994	-1.856	173
+Albacete	albsyt	ES	Castille-La Mancha	38.994	-1.856	173
+Alcorcón		ES	Madrid	40.346	-3.825	172
+Alcorcón	Al'karkon	ES	Madrid	40.346	-3.825	172
+Alcorcón	Al'korkon	ES	Madrid	40.346	-3.825	172
+Alcorcón	Alcorconum	ES	Madrid	40.346	-3.825	172
+Alcorcón	Alkorkon	ES	Madrid	40.346	-3.825	172
+Alcorcón	Alkorkonas	ES	Madrid	40.346	-3.825	172
+Alcorcón	Alkorkono	ES	Madrid	40.346	-3.825	172
+Alcorcón	alkoleukon	ES	Madrid	40.346	-3.825	172
+Alcorcón	alkwrkwn	ES	Madrid	40.346	-3.825	172
+Olsztyn	Allenshteyn	PL	Warmia-Masuria	53.784	20.493	170
+Olsztyn	Allenstein	PL	Warmia-Masuria	53.784	20.493	170
+Olsztyn	Alnasteini	PL	Warmia-Masuria	53.784	20.493	170
+Arad	Altarad	RO	Arad County	46.183	21.317	169
+Elk Grove	al kgrww  kalyfrnya	US	California	38.409	-121.372	167
+Elk Grove	alk ghrwfy	US	California	38.409	-121.372	167
+Elk Grove	alk grww	US	California	38.409	-121.372	167
+Ashkelon	Al Majdal	IL	Southern District	31.669	34.571	167
+Khobar	Al Khobar	SA	Eastern Province	26.279	50.208	166
+Khobar	Al Khubar	SA	Eastern Province	26.279	50.208	166
+Khobar	Al-Chubar	SA	Eastern Province	26.279	50.208	166
+Khobar	Alkhobar	SA	Eastern Province	26.279	50.208	166
+Khobar	ala-khobara	SA	Eastern Province	26.279	50.208	166
+Khobar	alkhbr	SA	Eastern Province	26.279	50.208	166
+Alandur		IN	Tamil Nadu	13.002	80.206	164
+Alandur	Alandoor	IN	Tamil Nadu	13.002	80.206	164
+Ilagan	alagan	PH	Cagayan Valley	17.149	121.889	164
+Şalālah	Al Kathir	OM	Dhofar	17.015	54.092	163
+Al-Junaynah		SD	Western Darfur	13.453	22.447	163
+Al-Junaynah	Al Geneina	SD	Western Darfur	13.453	22.447	163
+Al-Junaynah	Al Jeneina	SD	Western Darfur	13.453	22.447	163
+Al-Junaynah	Al Jinena	SD	Western Darfur	13.453	22.447	163
+Al-Junaynah	Al'-Dzhunajna	SD	Western Darfur	13.453	22.447	163
+Al-Junaynah	Al-Dschunaina	SD	Western Darfur	13.453	22.447	163
+Al-Junaynah	Al-Dzunajna	SD	Western Darfur	13.453	22.447	163
+Al-Junaynah	ala-juna'inaha	SD	Western Darfur	13.453	22.447	163
+Al-Junaynah	ala-junaina	SD	Western Darfur	13.453	22.447	163
+Al-Junaynah	aljnynh	SD	Western Darfur	13.453	22.447	163
+Al-Junaynah	aljnynt	SD	Western Darfur	13.453	22.447	163
+Al-Junaynah	aljnynہ	SD	Western Darfur	13.453	22.447	163
+Arnhem	aleunheom	NL	Gelderland	51.980	5.911	162
+Pouso Alegre	Alegre	BR	Minas Gerais	-22.230	-45.936	162
+Al Maţarīyah		EG	Dakahlia	31.183	32.031	162
+Al Maţarīyah	almtryt	EG	Dakahlia	31.183	32.031	162
+Alagoinhas		BR	Bahia	-12.136	-38.419	161
+Alagoinhas	Alagoin'jas	BR	Bahia	-12.136	-38.419	161
+Alagoinhas	Alagoinjasas	BR	Bahia	-12.136	-38.419	161
+Alagoinhas	alago'inahasa	BR	Bahia	-12.136	-38.419	161
+Alagoinhas	alagoniasi	BR	Bahia	-12.136	-38.419	161
+Kalemie	Albertstad	CD	Tanganyika	-5.947	29.195	161
+Kalemie	Albertville	CD	Tanganyika	-5.947	29.195	161
+Hebron	Al Khalil	PS	West Bank	31.529	35.094	160
+Hebron	alkhlyl	PS	West Bank	31.529	35.094	160
+Ash Sharqāt	alshrqat	IQ	Salah ad Din	35.517	43.228	160
+Alexandria		US	Virginia	38.805	-77.047	159
+Alexandria	Aleksandri	US	Virginia	38.805	-77.047	159
+Alexandria	Aleksandrija	US	Virginia	38.805	-77.047	159
+Alexandria	Alexandria City	US	Virginia	38.805	-77.047	159
+Alexandria	Allexandria	US	Virginia	38.805	-77.047	159
+Alexandria	alaskndryt	US	Virginia	38.805	-77.047	159
+Alexandria	alksandrya  wyrjynya	US	Virginia	38.805	-77.047	159
+Alexandria	allegsandeulia	US	Virginia	38.805	-77.047	159
+Oldenburg	Aldenboarch	DE	Lower Saxony	53.140	8.215	159
+Oldenburg	Aldinborg	DE	Lower Saxony	53.140	8.215	159
+El Achir	alyshyr	DZ	Bordj Bou Arréridj	36.064	4.627	158
+Livorno	Alikurna	IT	Tuscany	43.544	10.326	157
+Al Miqdādīyah		IQ	Diyala	33.979	44.937	156
+Al Miqdādīyah	almqdadyt	IQ	Diyala	33.979	44.937	156
+Ar Ramthā	Al ramtha	JO	Irbid	32.559	36.008	156
+Ar Ramthā	Alramtha	JO	Irbid	32.559	36.008	156
+Ar Ramthā	alrmtha	JO	Irbid	32.559	36.008	156
+Al Ḩawāmidīyah		EG	Giza	29.900	31.250	155
+Al Ḩawāmidīyah	Al Khavamidijakh	EG	Giza	29.900	31.250	155
+Chincha Alta	Alta	PE	Ica	-13.410	-76.132	153
+As Samawah	alsmawh	IQ	Muthanna	31.332	45.294	153
+Setia Alam	Alam	MY	Selangor	3.102	101.456	150
+Aḍ-Ḍawāḥy	Al Dawahi	EG	Port Said	31.244	32.277	149
+Aḍ-Ḍawāḥy	aldwahy	EG	Port Said	31.244	32.277	149
+As Sālimīyah	Al Salmiya	KW	Hawalli	29.334	48.076	148
+As Sālimīyah	alsalmyt	KW	Hawalli	29.334	48.076	148
+Manama	Al Manama	BH	Manama	26.228	50.586	147
+Manama	Al Manamah	BH	Manama	26.228	50.586	147
+Manama	almnamh	BH	Manama	26.228	50.586	147
+Manama	almnamt	BH	Manama	26.228	50.586	147
+Médéa	Al-Madijja	DZ	Medea	36.264	2.754	145
+Médéa	almdyh  aljzayr	DZ	Medea	36.264	2.754	145
+Médéa	almdyt	DZ	Medea	36.264	2.754	145
+Khemisset	Al Khmissat	MA	Rabat-Salé-Kénitra	33.824	-6.066	144
+Aalborg	Alaborg	DK	North Denmark	57.048	9.919	143
+Aalborg	Alborg	DK	North Denmark	57.048	9.919	143
+Aalborg	Almpornk	DK	North Denmark	57.048	9.919	143
+Aalborg	alabarga	DK	North Denmark	57.048	9.919	143
+Aalborg	alaborga	DK	North Denmark	57.048	9.919	143
+Aalborg	albrg	DK	North Denmark	57.048	9.919	143
+Aalborg	albw	DK	North Denmark	57.048	9.919	143
+Aalborg	albwrg	DK	North Denmark	57.048	9.919	143
+Aalborg	albwrgh	DK	North Denmark	57.048	9.919	143
+Aalborg	albwrګ	DK	North Denmark	57.048	9.919	143
+Alto Hospicio		CL	Tarapacá	-20.269	-70.105	142
+Alto Hospicio	Al'to-Ospisio	CL	Tarapacá	-20.269	-70.105	142
+Alto Hospicio	Alto Ospisio	CL	Tarapacá	-20.269	-70.105	142
+Alto Hospicio	altooseupisio	CL	Tarapacá	-20.269	-70.105	142
+Alto Hospicio	altw haspykyw	CL	Tarapacá	-20.269	-70.105	142
+Alto Hospicio	altw hwsbykyw	CL	Tarapacá	-20.269	-70.105	142
+Al’met’yevsk		RU	Tatarstan Republic	54.904	52.318	140
+Al’met’yevsk	Al'met'evsk	RU	Tatarstan Republic	54.904	52.318	140
+Al’met’yevsk	Al'met'yevo	RU	Tatarstan Republic	54.904	52.318	140
+Al’met’yevsk	Aljmetjevsk	RU	Tatarstan Republic	54.904	52.318	140
+Al’met’yevsk	Almat	RU	Tatarstan Republic	54.904	52.318	140
+Al’met’yevsk	Almetjevsk	RU	Tatarstan Republic	54.904	52.318	140
+Al’met’yevsk	Almetjewsk	RU	Tatarstan Republic	54.904	52.318	140
+Al’met’yevsk	Almetyevsk	RU	Tatarstan Republic	54.904	52.318	140
+Al Hindīyah		IQ	Karbala	32.542	44.225	140
+Al Hindīyah	alhndyt	IQ	Karbala	32.542	44.225	140
+Kairouan	Al Qayrawan	TN	Kairouan	35.678	10.096	139
+Kairouan	Al-Kayrawan	TN	Kairouan	35.678	10.096	139
+Kairouan	alqyrwan	TN	Kairouan	35.678	10.096	139
+Kousséri	alqswr‎	CM	Far North	12.077	15.031	139
+Al-'Ubūr		EG	Qalyubia	30.229	31.481	139
+Al-'Ubūr	Al Ubour	EG	Qalyubia	30.229	31.481	139
+Al-'Ubūr	alʿbwr	EG	Qalyubia	30.229	31.481	139
+Altamira		BR	Pará	-3.203	-52.206	139
+Altamira	Al'tamira	BR	Pará	-3.203	-52.206	139
+Altamira	Altamira vald	BR	Pará	-3.203	-52.206	139
+Altamira	altmyra  para	BR	Pará	-3.203	-52.206	139
+Ksar El Kebir	Alcazarquebir	MA	Tanger-Tetouan-Al Hoceima	35.000	-5.904	138
+Ksar El Kebir	Alcazarquivir	MA	Tanger-Tetouan-Al Hoceima	35.000	-5.904	138
+Ksar El Kebir	Alcazquivir	MA	Tanger-Tetouan-Al Hoceima	35.000	-5.904	138
+Larache	Al `Ara'ish	MA	Tanger-Tetouan-Al Hoceima	35.193	-6.156	137
+Larache	Al-Araisz	MA	Tanger-Tetouan-Al Hoceima	35.193	-6.156	137
+Tyre	alswr	LB	South Governorate	33.273	35.194	135
+Laghouat	Al-Aghwat	DZ	Laghouat	33.800	2.865	134
+Laghouat	alaghwat	DZ	Laghouat	33.800	2.865	134
+Laghouat	alaghwat  aljzayr	DZ	Laghouat	33.800	2.865	134
+El Geneina Fort	Al Junaynah Fort	SD	Western Darfur	13.475	22.457	134
+Al Qurnah		IQ	Basra	31.015	47.434	134
+Al Qurnah	alqrnt	IQ	Basra	31.015	47.434	134
+Olmaliq	Almalik	UZ	Tashkent Region	40.845	69.598	133
+Olmaliq	Almaliq	UZ	Tashkent Region	40.845	69.598	133
+Olmaliq	Almalyk	UZ	Tashkent Region	40.845	69.598	133
+Olmaliq	Almalykas	UZ	Tashkent Region	40.845	69.598	133
+Olmaliq	almallikeu	UZ	Tashkent Region	40.845	69.598	133
+Olmaliq	almalyq	UZ	Tashkent Region	40.845	69.598	133
+Olmaliq	almalyq  azbkstan	UZ	Tashkent Region	40.845	69.598	133
+M'Sila	almsylt	DZ	M'Sila	35.709	4.537	133
+Al Bāb		SY	Aleppo	36.371	37.516	131
+Al Bāb	Al Balo	SY	Aleppo	36.371	37.516	131
+Al Bāb	albab	SY	Aleppo	36.371	37.516	131
+Al Ajaylat		LY	An Nuqat al Khams	32.757	12.376	131
+Al Ajaylat	Al Ajajlat	LY	An Nuqat al Khams	32.757	12.376	131
+Al Ajaylat	Al `Ujaylat	LY	An Nuqat al Khams	32.757	12.376	131
+Al Ajaylat	alnqat alkhms	LY	An Nuqat al Khams	32.757	12.376	131
+Al Ajaylat	alʿjylat	LY	An Nuqat al Khams	32.757	12.376	131
+Aley		LB	Mount Lebanon	33.805	35.600	130
+Aley	Alajkh	LB	Mount Lebanon	33.805	35.600	130
+Aley	Alayh	LB	Mount Lebanon	33.805	35.600	130
+Aley	Alei	LB	Mount Lebanon	33.805	35.600	130
+Aley	Alej	LB	Mount Lebanon	33.805	35.600	130
+Aley	Alia	LB	Mount Lebanon	33.805	35.600	130
+Aley	Aliye	LB	Mount Lebanon	33.805	35.600	130
+Aley	Alley	LB	Mount Lebanon	33.805	35.600	130
+Aley	`Aleih	LB	Mount Lebanon	33.805	35.600	130
+Aley	`Aliyah	LB	Mount Lebanon	33.805	35.600	130
+Al Bayḑā’		LY	Al Jabal al Akhdar	32.763	21.755	129
+Al Bayḑā’	Al-Baida	LY	Al Jabal al Akhdar	32.763	21.755	129
+Al Bayḑā’	ala bayada	LY	Al Jabal al Akhdar	32.763	21.755	129
+Al Bayḑā’	albydaʾ	LY	Al Jabal al Akhdar	32.763	21.755	129
+Zacatecas	Altepetl Zacatecah	MX	Zacatecas	22.768	-102.581	129
+Elizabeth	alyzabt  nywjrsy	US	New Jersey	40.664	-74.211	129
+Elizabeth	alyzabyth	US	New Jersey	40.664	-74.211	129
+Al Manāqil		SD	Al Jazirah	14.246	32.989	128
+Alhambra		US	Arizona	33.498	-112.134	128
+Alhambra	Alhambra Village	US	Arizona	33.498	-112.134	128
+Alhambra	Alkhambra	US	Arizona	33.498	-112.134	128
+Elbląg	alblng	PL	Warmia-Masuria	54.152	19.409	128
+Elbląg	alblngh	PL	Warmia-Masuria	54.152	19.409	128
+Al Manzalah		EG	Dakahlia	31.158	31.936	127
+Al Manzalah	Al Manzilah	EG	Dakahlia	31.158	31.936	127
+Al Manzalah	almnzlt	EG	Dakahlia	31.158	31.936	127
+Al Jadīd		LY	Sabha District	27.050	14.400	126
+Al Jadīd	Al'-Dzhadid	LY	Sabha District	27.050	14.400	126
+Al Jadīd	aljdyd	LY	Sabha District	27.050	14.400	126
+Ālā'ĕr		CN	Xinjiang	40.542	81.266	126
+Ālā'ĕr	Ala'er Shi	CN	Xinjiang	40.542	81.266	126
+Az Zulfī	alzulfi	SA	Riyadh Region	26.299	44.815	125
+Ağrı	ali	TR	Ağrı	39.715	43.040	124
+As Sinbillāwayn	alsnblawyn	EG	Dakahlia	30.883	31.463	124
+Samandağ	Alevisik	TR	Hatay	36.080	35.976	123
+Samandağ	alswydyt	TR	Hatay	36.080	35.976	123
+Az Zubayr	alzbyr	IQ	Basra	30.392	47.702	123
+Al Maḩmūdīyah		IQ	Baghdad	33.062	44.366	122
+Al Maḩmūdīyah	Al Makhmudijakh	IQ	Baghdad	33.062	44.366	122
+Al Maḩmūdīyah	almhmwdyt	IQ	Baghdad	33.062	44.366	122
+Alberton		ZA	Gauteng	-26.268	28.122	122
+Alberton	Al'berton	ZA	Gauteng	-26.268	28.122	122
+Alberton	albrtwn  gawtng	ZA	Gauteng	-26.268	28.122	122
+Algeciras		ES	Andalusia	36.133	-5.451	121
+Algeciras	Al Jezita	ES	Andalusia	36.133	-5.451	121
+Algeciras	Al'khesiras	ES	Andalusia	36.133	-5.451	121
+Algeciras	Alchesirasas	ES	Andalusia	36.133	-5.451	121
+Algeciras	Alchethiras	ES	Andalusia	36.133	-5.451	121
+Algeciras	Alchezira	ES	Andalusia	36.133	-5.451	121
+Algeciras	Algecires	ES	Andalusia	36.133	-5.451	121
+Algeciras	Algesiras	ES	Andalusia	36.133	-5.451	121
+Algeciras	Algesires	ES	Andalusia	36.133	-5.451	121
+Algeciras	Alkhesiras	ES	Andalusia	36.133	-5.451	121
+Algeciras	Alxeciras	ES	Andalusia	36.133	-5.451	121
+Algeciras	alghykras	ES	Andalusia	36.133	-5.451	121
+Algeciras	alhesilaseu	ES	Andalusia	36.133	-5.451	121
+Algeciras	alkhythyras	ES	Andalusia	36.133	-5.451	121
+Ulm	alm	DE	Baden-Wurttemberg	48.398	9.992	120
+Allentown		US	Pennsylvania	40.608	-75.490	120
+Allentown	Alentaun	US	Pennsylvania	40.608	-75.490	120
+Allentown	Alentaunas	US	Pennsylvania	40.608	-75.490	120
+Allentown	Alentauno	US	Pennsylvania	40.608	-75.490	120
+Allentown	Allenschteddel	US	Pennsylvania	40.608	-75.490	120
+Allentown	Allentaun	US	Pennsylvania	40.608	-75.490	120
+Allentown	Allentoun	US	Pennsylvania	40.608	-75.490	120
+Allentown	Aluntaun	US	Pennsylvania	40.608	-75.490	120
+Allentown	alyntawn	US	Pennsylvania	40.608	-75.490	120
+Nabatîyé et Tahta	alnbtyt walthta	LB	Nabatieh	33.379	35.484	120
+Rustaq	alrstaq	OM	Al Batinah South	23.391	57.424	120
+Almirante Tamandaré		BR	Paraná	-25.325	-49.310	120
+Almirante Tamandaré	Almiranti-Tamandare	BR	Paraná	-25.325	-49.310	120
+Almirante Tamandaré	alamirante tamandare	BR	Paraná	-25.325	-49.310	120
+Almirante Tamandaré	almyranth tamandarh	BR	Paraná	-25.325	-49.310	120
+Fujairah	Al Fujairah City	AE	Fujairah	25.116	56.341	119
+Fujairah	Al Fujayrah	AE	Fujairah	25.116	56.341	119
+Fujairah	Al-Fudjayra	AE	Fujairah	25.116	56.341	119
+Fujairah	Al-Fujayrah' emiraat	AE	Fujairah	25.116	56.341	119
+Fujairah	alfjyrt	AE	Fujairah	25.116	56.341	119
+Ciudad de Villa de Álvarez	Álvarez	MX	Colima	19.267	-103.738	118
+Rouiba	alrwybt	DZ	Algiers	36.738	3.281	118
+El Monte	al mwnth  kalyfrnya	US	California	34.069	-118.028	117
+El Monte	al mwnth  kalyfwrnya	US	California	34.069	-118.028	117
+El Monte	al mwnty	US	California	34.069	-118.028	117
+Al Majaz		AE	Sharjah	25.324	55.388	117
+Alcobendas		ES	Madrid	40.547	-3.642	116
+Alcobendas	Al'kobendas	ES	Madrid	40.547	-3.642	116
+Alcobendas	Alcovendae	ES	Madrid	40.547	-3.642	116
+Alcobendas	Alkobendas	ES	Madrid	40.547	-3.642	116
+Alcobendas	Alkobendasas	ES	Madrid	40.547	-3.642	116
+Alcobendas	alkobendaseu	ES	Madrid	40.547	-3.642	116
+Alcobendas	alkwbyndas	ES	Madrid	40.547	-3.642	116
+Ar Rifā‘	Al-Riffa	BH	Southern Governorate	26.130	50.555	115
+Tucuruí	Alcobaca	BR	Pará	-3.766	-49.679	115
+Gyumri	Alek'pol	AM	Shirak	40.793	43.846	115
+Gyumri	Alek'sandrapol	AM	Shirak	40.793	43.846	115
+Gyumri	Alek'sandrobol	AM	Shirak	40.793	43.846	115
+Gyumri	Aleksandrapol'	AM	Shirak	40.793	43.846	115
+Gyumri	Aleksandropol'	AM	Shirak	40.793	43.846	115
+Gyumri	Alekʻpol	AM	Shirak	40.793	43.846	115
+Gyumri	Alekʻsandrabol	AM	Shirak	40.793	43.846	115
+Gyumri	Alekʻsandrapol	AM	Shirak	40.793	43.846	115
+Gyumri	Alexandropol'	AM	Shirak	40.793	43.846	115
+Aryanah	aliana	TN	Ariana Governorate	36.860	10.193	114
+Elmhurst	alm hrst	US	New York	40.736	-73.878	113
+Al Fashn		EG	Beni Suweif	28.823	30.899	113
+Al Fashn	Al-Fashan	EG	Beni Suweif	28.823	30.899	113
+Al Fashn	Al-Faszn	EG	Beni Suweif	28.823	30.899	113
+Al Fashn	al-Faschn	EG	Beni Suweif	28.823	30.899	113
+Al Fashn	alfshn	EG	Beni Suweif	28.823	30.899	113
+Achalpur	alacapura	IN	Maharashtra	21.257	77.510	112
+Planaltina	Alta Mir	BR	Goiás	-15.453	-47.614	112
+Planaltina	Altamira	BR	Goiás	-15.453	-47.614	112
+Elgin	algn  aylynwy	US	Illinois	42.037	-88.281	112
+Elgin	aljyn	US	Illinois	42.037	-88.281	112
+Elgin	alqn  aylynwy	US	Illinois	42.037	-88.281	112
+Ciudad Guzmán	Altepetl Guzman	MX	Jalisco	19.704	-103.464	112
+Al Fqih Ben Çalah		MA	Beni Mellal-Khenifra	32.502	-6.688	111
+Al Fqih Ben Çalah	Al Fkikh Ben Kalakh	MA	Beni Mellal-Khenifra	32.502	-6.688	111
+São Pedro da Aldeia	Aldeia	BR	Rio de Janeiro	-22.839	-42.103	111
+An Nu‘mānīyah	Al Bughaylah	IQ	Wasit	32.556	45.413	110
+Kufa	Al Kufa	IQ	Najaf	32.051	44.440	110
+Kufa	Al-Kufah	IQ	Najaf	32.051	44.440	110
+Kufa	alkwfh	IQ	Najaf	32.051	44.440	110
+Kufa	alkwft	IQ	Najaf	32.051	44.440	110
+Arzamas	aleujamaseu	RU	Nizhny Novgorod Oblast	55.396	43.838	109
+Sohar	Al Sohar	OM	Al Batinah North	24.347	56.709	108
+An Nuhūd	Al Nihood	SD	West Kordofan	12.700	28.433	108
+An Nuhūd	alnhwd	SD	West Kordofan	12.700	28.433	108
+As Salţ	Al-Salt	JO	Balqa	32.039	35.727	108
+As Salţ	alslt	JO	Balqa	32.039	35.727	108
+As Suwayq	alswyq	OM	Al Batinah North	23.849	57.439	107
+Elista	alsta	RU	Kalmykiya Republic	46.308	44.255	107
+Elista	alysta	RU	Kalmykiya Republic	46.308	44.255	107
+Arlit	aleulliteu	NE	Agadez	18.737	7.385	106
+Hammamet	Al Hammamat	TN	Nabeul Governorate	36.400	10.617	106
+Hammamet	alhmamat	TN	Nabeul Governorate	36.400	10.617	106
+Dakhla	aldakhlt	EH		23.685	-15.958	106
+Alchevsk		UA	Luhansk	48.469	38.797	106
+Alchevsk	Alcevsk	UA	Luhansk	48.469	38.797	106
+Alchevsk	Alchevs'k	UA	Luhansk	48.469	38.797	106
+Alchevsk	Alchevskoe	UA	Luhansk	48.469	38.797	106
+Alchevsk	Alcsevszk	UA	Luhansk	48.469	38.797	106
+Artur Alvim	Alvim	BR	São Paulo	-23.540	-46.486	105
+Al Fāw		IQ	Basra	29.974	48.473	105
+Al Fāw	Al'-Fau	IQ	Basra	29.974	48.473	105
+Al Fāw	alfaw	IQ	Basra	29.974	48.473	105
+Ad-Damir	Al-Damir	SD	River Nile	17.599	33.972	104
+Ad-Damir	aldamr	SD	River Nile	17.599	33.972	104
+El Cajon	al kajwn	US	California	32.795	-116.963	104
+El Cajon	al kajwn  kalyfrnya	US	California	32.795	-116.963	104
+El Cajon	al kajwn  kalyfwrnya	US	California	32.795	-116.963	104
+El Cajon	ala kajhona	US	California	32.795	-116.963	104
+El Cajon	ala kajona	US	California	32.795	-116.963	104
+El Cajon	alkahwn	US	California	32.795	-116.963	104
+Qurayyat	Al Qurayyat	SA	Al Jawf Region	31.332	37.343	103
+Qurayyat	alqryat	SA	Al Jawf Region	31.332	37.343	103
+Al Jumayl		LY	An Nuqat al Khams	32.853	12.061	102
+Al Jumayl	Al Dzhumajl	LY	An Nuqat al Khams	32.853	12.061	102
+Al Jumayl	Al Jamil	LY	An Nuqat al Khams	32.853	12.061	102
+Al Jumayl	aljmyl	LY	An Nuqat al Khams	32.853	12.061	102
+Al-Musayab		IQ	Babil	32.779	44.290	102
+Al-Musayab	Al Musaiyib	IQ	Babil	32.779	44.290	102
+Al-Musayab	Al Musayyib	IQ	Babil	32.779	44.290	102
+Al-Musayab	Al'-Ehl'-Musajibe	IQ	Babil	32.779	44.290	102
+Al-Musayab	almsyb	IQ	Babil	32.779	44.290	102
+Székesfehérvár	Alba Regalis	HU	Fejér	47.190	18.410	102
+Székesfehérvár	Alba Regia	HU	Fejér	47.190	18.410	102
+Székesfehérvár	Albareale	HU	Fejér	47.190	18.410	102
+Los Puertos de Altagracia	Altagracia	VE	Zulia	10.715	-71.522	102
+Albany		US	New York	42.653	-73.756	101
+Albany	Albania	US	New York	42.653	-73.756	101
+Albany	Albanija	US	New York	42.653	-73.756	101
+Albany	Albany i New York	US	New York	42.653	-73.756	101
+Albany	Albany on Niwum Eoforwice	US	New York	42.653	-73.756	101
+Albany	alabani	US	New York	42.653	-73.756	101
+Albany	albani	US	New York	42.653	-73.756	101
+Albany	albany  nyw yark	US	New York	42.653	-73.756	101
+Albany	albany  nywywrk	US	New York	42.653	-73.756	101
+Albany	albny	US	New York	42.653	-73.756	101
+Albany	alpeni	US	New York	42.653	-73.756	101
+Elbasan	albasan	AL	Elbasan County	41.111	20.082	101
+Elbasan	albsan	AL	Elbasan County	41.111	20.082	101
+Errachidia	Al-Rashidiyya	MA	Drâa-Tafilalet	31.931	-4.427	101
+Errachidia	alrshydyt	MA	Drâa-Tafilalet	31.931	-4.427	101
+Nāḩiyat al Iskandarīyah	Al Iskandariyah	IQ	Babil	32.887	44.346	101
+Nāḩiyat al Iskandarīyah	alaskndryt	IQ	Babil	32.887	44.346	101
+Oleksiyivka	Alekseevka	UA	Kharkiv	50.045	36.193	100
+Oleksiyivka	Alekseyevka	UA	Kharkiv	50.045	36.193	100
+Alamar		CU	Havana	23.158	-82.278	100
+Alasia		NG	Lagos	6.475	3.169	100
+Sabt Alalayah	Alalayah	SA	'Asir Region	19.577	41.964	100
+al-Yarmūk		SY	Damascus Governorate	33.470	36.302	100
+al-Yarmūk	alyrmwk	SY	Damascus Governorate	33.470	36.302	100
+Al Jammālīyah		EG	Dakahlia	31.181	31.865	100
+Al Jammālīyah	Al Jamaliyah	EG	Dakahlia	31.181	31.865	100
+Al Jammālīyah	Al-Dzamalijja	EG	Dakahlia	31.181	31.865	100
+Al Jammālīyah	al-Jammaliyyah	EG	Dakahlia	31.181	31.865	100
+Al Jammālīyah	aljmalyt	EG	Dakahlia	31.181	31.865	100
+Al Qūşīyah		EG	Asyut	27.440	30.817	100
+Al Qūşīyah	Al-Qusiyyah	EG	Asyut	27.440	30.817	100
+Al Qūşīyah	alqwsyt	EG	Asyut	27.440	30.817	100
+Tucuruvi	Alcobaco	BR	São Paulo	-23.475	-46.606	100
+Dhahran	alzhran	SA	Eastern Province	26.289	50.114	100
+Alief		US	Texas	29.711	-95.596	99
+Alief	Alif	US	Texas	29.711	-95.596	99
+Al Qaţīf		SA	Eastern Province	26.565	50.009	98
+Al Qaţīf	alqtyf	SA	Eastern Province	26.565	50.009	98
+Allen		US	Texas	33.103	-96.671	98
+Allen	Alen	US	Texas	33.103	-96.671	98
+Allen	aln	US	Texas	33.103	-96.671	98
+Allen	alyn	US	Texas	33.103	-96.671	98
+Ash-Shaykh Zāyid	alshykh zayd	EG	Giza	30.020	31.000	96
+Aqaba	Al-'Aqabah	JO	Aqaba	29.527	35.008	95
+As Salamīyah	alslmyt	SY	Hama	35.011	37.053	95
+Alkmaar		NL	North Holland	52.632	4.749	95
+Alkmaar	Alkmaer	NL	North Holland	52.632	4.749	95
+Alkmaar	Alkmar	NL	North Holland	52.632	4.749	95
+Alkmaar	Alkmaras	NL	North Holland	52.632	4.749	95
+Alkmaar	alkeumaleu	NL	North Holland	52.632	4.749	95
+Al Qurayn		EG	Sharqia	30.616	31.735	95
+Al Qurayn	Al Qurayn wa Tawahin al Haysamiyah	EG	Sharqia	30.616	31.735	95
+Al Qurayn	Al'-Ehl'-Kurajn	EG	Sharqia	30.616	31.735	95
+Al Qurayn	alqryn	EG	Sharqia	30.616	31.735	95
+Allinagaram		IN	Tamil Nadu	10.027	77.478	94
+Bayan Hot	Alashanzuo Qi	CN	Inner Mongolia	38.839	105.669	94
+Bayan Hot	Alxa Zuoqi	CN	Inner Mongolia	38.839	105.669	94
+Lod	alld	IL	Central District	31.953	34.892	94
+West Albany	albany ghrby	US	New York	42.683	-73.778	94
+Al-Qāsim		IQ	Babil	32.298	44.683	94
+Al-Qāsim	Al'-Kasim	IQ	Babil	32.298	44.683	94
+Al-Qāsim	alqasm	IQ	Babil	32.298	44.683	94
+Monastir	Al Munastir	TN	Monastir Governorate	35.778	10.826	93
+Monastir	almnstyr	TN	Monastir Governorate	35.778	10.826	93
+La Marsa	Al Marsa	TN	Tunis Governorate	36.878	10.325	93
+Al Hārithah		IQ	Basra	30.585	47.761	92
+Al Hārithah	Al Harthah	IQ	Basra	30.585	47.761	92
+Al Hārithah	Al'-Kharrisa	IQ	Basra	30.585	47.761	92
+Al Hārithah	alhartht	IQ	Basra	30.585	47.761	92
+Alessandria		IT	Piedmont	44.909	8.610	92
+Alessandria	Alesandrija	IT	Piedmont	44.909	8.610	92
+Alessandria	Alessandrija	IT	Piedmont	44.909	8.610	92
+Alessandria	Alexandria	IT	Piedmont	44.909	8.610	92
+Alessandria	Alexandrie	IT	Piedmont	44.909	8.610	92
+El Shorouk	alshrwq	EG	Cairo	30.138	31.616	92
+Marl	Alt-Marl	DE	North Rhine-Westphalia	51.657	7.090	91
+Al Minshāh		EG	Sohag	26.477	31.804	91
+Al Minshāh	Al Manshah	EG	Sohag	26.477	31.804	91
+Al Minshāh	almnshat	EG	Sohag	26.477	31.804	91
+Al Badrashayn		EG	Giza	29.850	31.267	91
+Reconquista	alastrjaʿ	AR	Santa Fe	-29.150	-59.650	90
+Alabel		PH	Soccsksargen	6.102	125.290	90
+Alvand		IR	Qazvin Province	36.189	50.064	90
+Alvand	Alborz	IR	Qazvin Province	36.189	50.064	90
+Alvand	albrz	IR	Qazvin Province	36.189	50.064	90
+Alvand	alwnd	IR	Qazvin Province	36.189	50.064	90
+Alīgūdarz		IR	Lorestan Province	33.404	49.692	89
+Alīgūdarz	Aligoodarz	IR	Lorestan Province	33.404	49.692	89
+Alīgūdarz	`Ali Gudar	IR	Lorestan Province	33.404	49.692	89
+Alīgūdarz	alygwdrz	IR	Lorestan Province	33.404	49.692	89
+Alaghsas		NE	Agadez	17.019	8.017	89
+Alaghsas	Alarsas	NE	Agadez	17.019	8.017	89
+Al Bahah		SA	Al Bahah Region	20.013	41.468	88
+Al Bahah	Al'-Bakha	SA	Al Bahah Region	20.013	41.468	88
+Al Bahah	ala baha	SA	Al Bahah Region	20.013	41.468	88
+Al Bahah	albahh	SA	Al Bahah Region	20.013	41.468	88
+Al Bahah	albaht	SA	Al Bahah Region	20.013	41.468	88
+Al Bahah	albہah	SA	Al Bahah Region	20.013	41.468	88
+El Puerto de Santa María	al bwyrtw dy santa marya	ES	Andalusia	36.594	-6.233	88
+Le Kram	Al Karm	TN	Tunis Governorate	36.836	10.316	88
+Al-Tabqa		SY	Raqqa	35.838	38.548	88
+Al-Tabqa	Al Tabaqah	SY	Raqqa	35.838	38.548	88
+Al-Tabqa	Al-Tabbaqah	SY	Raqqa	35.838	38.548	88
+Al-Tabqa	Al-Thawra	SY	Raqqa	35.838	38.548	88
+Al-Tabqa	altbqt	SY	Raqqa	35.838	38.548	88
+Al-Tabqa	althwrt	SY	Raqqa	35.838	38.548	88
+Santa Fe	Alavija *	US	New Mexico	35.687	-105.938	88
+Ad Douiem	Al Dewaym	SD	White Nile	14.001	32.312	87
+Ad Douiem	aldwym	SD	White Nile	14.001	32.312	87
+Ad Douiem	aldwym (mdynt)	SD	White Nile	14.001	32.312	87
+Ad Dawādimī	Al-Dawadimi	SA	Riyadh Region	24.508	44.392	87
+Al Farwānīyah		KW	Al Farwaniyah	29.277	47.959	87
+Al Farwānīyah	Al Farvaniya	KW	Al Farwaniyah	29.277	47.959	87
+Al Farwānīyah	Al Farwania	KW	Al Farwaniyah	29.277	47.959	87
+Al Farwānīyah	Al-Farawaniyah	KW	Al Farwaniyah	29.277	47.959	87
+Al Farwānīyah	Al-Farwaniyyah	KW	Al Farwaniyah	29.277	47.959	87
+Al Farwānīyah	ala phara'oyaniyaha	KW	Al Farwaniyah	29.277	47.959	87
+Al Farwānīyah	ala pharavani'a	KW	Al Farwaniyah	29.277	47.959	87
+Al Farwānīyah	ala pharavaniya	KW	Al Farwaniyah	29.277	47.959	87
+Al Farwānīyah	alfrwanyt	KW	Al Farwaniyah	29.277	47.959	87
+Al Farwānīyah	alfrwanyہ	KW	Al Farwaniyah	29.277	47.959	87
+Ar Rumaylah	alrmylt	AE	Ajman	25.403	55.433	86
+Arauca	alauka	CO	Arauca Department	7.085	-70.759	86
+El Bayadh	ala bayada	DZ	El Bayadh	33.683	1.019	86
+El Bayadh	ala bayadha	DZ	El Bayadh	33.683	1.019	86
+El Bayadh	alblydh	DZ	El Bayadh	33.683	1.019	86
+El Bayadh	albyad	DZ	El Bayadh	33.683	1.019	86
+El Bayadh	albyd	DZ	El Bayadh	33.683	1.019	86
+Alhambra		US	California	34.095	-118.127	86
+Alhambra	Al'gambra	US	California	34.095	-118.127	86
+Alhambra	Algambra	US	California	34.095	-118.127	86
+Alhambra	Alkhambra	US	California	34.095	-118.127	86
+Alhambra	alhambra  kalyfrnya	US	California	34.095	-118.127	86
+Alhambra	alhmra  kylyfwrnya	US	California	34.095	-118.127	86
+Al Marj		LY	Al Marj	32.493	20.829	85
+Al Marj	Al'-Mardzh	LY	Al Marj	32.493	20.829	85
+Al Marj	ala maraja	LY	Al Marj	32.493	20.829	85
+Al Marj	ala marja	LY	Al Marj	32.493	20.829	85
+Al Marj	almrj	LY	Al Marj	32.493	20.829	85
+Essaouira	alswyrt	MA	Marrakesh-Safi	31.512	-9.770	85
+Rukban	alrukban	JO	Mafraq	33.314	38.703	85
+Rukban	alruqban	JO	Mafraq	33.314	38.703	85
+El Ejido	al akhydw	ES	Andalusia	36.776	-2.815	85
+El Ejido	alayjaydw	ES	Andalusia	36.776	-2.815	85
+Al-Manākh		EG	Port Said	31.268	32.285	85
+Al-Manākh	almnakh	EG	Port Said	31.268	32.285	85
+Kasserine	Al Kasrayn	TN	Kasserine Governorate	35.168	8.837	84
+Kasserine	Al Qasrayn	TN	Kasserine Governorate	35.168	8.837	84
+Kasserine	Al-Kasrajn	TN	Kasserine Governorate	35.168	8.837	84
+Kasserine	alqsryn	TN	Kasserine Governorate	35.168	8.837	84
+Al Qanāţir al Khayrīyah		EG	Qalyubia	30.193	31.137	84
+Al Qanāţir al Khayrīyah	alqnatr alkhyryt	EG	Qalyubia	30.193	31.137	84
+Al Khārjah		EG	New Valley	25.451	30.547	83
+Al Khārjah	Al Kharijah	EG	New Valley	25.451	30.547	83
+Al Khārjah	Al-Kharga	EG	New Valley	25.451	30.547	83
+Al Khārjah	alkharjt	EG	New Valley	25.451	30.547	83
+Al-Khārijah		EG	New Valley	25.250	30.550	83
+Algorta		ES	Basque Country	43.349	-3.009	83
+Ar Rass	Al Russ	SA	Al-Qassim Region	25.869	43.497	82
+Ar Rass	al laseu	SA	Al-Qassim Region	25.869	43.497	82
+Ar Rass	alras	SA	Al-Qassim Region	25.869	43.497	82
+Ar Rass	alrs	SA	Al-Qassim Region	25.869	43.497	82
+Al Khānkah		EG	Qalyubia	30.210	31.368	82
+Al Ḩurshah		LY	Az Zawiyah	32.765	12.674	81
+Al Ḩurshah	alhrsht	LY	Az Zawiyah	32.765	12.674	81
+Khemis Miliana	alkhmys	DZ	Aïn Defla	36.261	2.220	81
+Khemis Miliana	alkhmys mlyant	DZ	Aïn Defla	36.261	2.220	81
+Elbistan	Albastʻayn	TR	Kahramanmaraş	38.206	37.198	80
+Elbistan	Albistan	TR	Kahramanmaraş	38.206	37.198	80
+Elbistan	Alpistan	TR	Kahramanmaraş	38.206	37.198	80
+Elbistan	Alpstan	TR	Kahramanmaraş	38.206	37.198	80
+Elbistan	albstan	TR	Kahramanmaraş	38.206	37.198	80
+Alahabad		PK	Punjab	30.877	74.055	80
+Pleasanton	Alisal	US	California	37.662	-121.875	80
+Alfenas		BR	Minas Gerais	-21.429	-45.947	79
+Alfenas	alaphenasa	BR	Minas Gerais	-21.429	-45.947	79
+Alameda		US	California	37.771	-122.261	79
+Alameda	Alamida	US	California	37.771	-122.261	79
+Alameda	Alaminta	US	California	37.771	-122.261	79
+Alameda	alamda  kalyfrnya	US	California	37.771	-122.261	79
+Alameda	alamyda	US	California	37.771	-122.261	79
+Lins	Albuquerque Lins	BR	São Paulo	-21.679	-49.742	79
+Al Ḩayy		IQ	Wasit	32.174	46.043	78
+Al Ḩayy	Al Hai	IQ	Wasit	32.174	46.043	78
+Al Ḩayy	Al'-Khaja	IQ	Wasit	32.174	46.043	78
+Al Ḩayy	alhy	IQ	Wasit	32.174	46.043	78
+Alafaya		US	Florida	28.564	-81.211	78
+Alafaya	Alafaja	US	Florida	28.564	-81.211	78
+Alekseyevka		RU	Moscow Oblast	55.630	37.800	78
+Alekseyevka	Alekseevka	RU	Moscow Oblast	55.630	37.800	78
+Alekseyevka	Aleksejevka	RU	Moscow Oblast	55.630	37.800	78
+Alekseyevka	Alekseyevo	RU	Moscow Oblast	55.630	37.800	78
+Matala	Aldeia da Matala	AO	Huíla	-14.733	15.035	78
+Rahat	alkhdraʾ	IL	Southern District	31.395	34.757	78
+Aalst	Alost	BE	Flanders	50.936	4.035	78
+Aalst	Alosti	BE	Flanders	50.936	4.035	78
+Aalst	Alostum	BE	Flanders	50.936	4.035	78
+Aalst	Alst	BE	Flanders	50.936	4.035	78
+Aalst	Alsta	BE	Flanders	50.936	4.035	78
+Aalst	Alstas	BE	Flanders	50.936	4.035	78
+Nazareth	alnasrh	IL	Northern District	32.701	35.297	77
+Nazareth	alnasrt	IL	Northern District	32.701	35.297	77
+Aş Şuwayrah	alswyrt	IQ	Wasit	32.926	44.776	77
+Al Maţār al ‘Atīq		QA	Baladiyat ad Dawhah	25.251	51.556	77
+Al Maţār al ‘Atīq	AlMataral`Atiq	QA	Baladiyat ad Dawhah	25.251	51.556	77
+Ramla	alrmlt	IL	Central District	31.926	34.864	76
+Oleksandriya	Aleksandrija	UA	Kirovohrad	48.675	33.118	76
+Oleksandriya	Alexandria	UA	Kirovohrad	48.675	33.118	76
+Al Karama		AE	Dubai	25.240	55.301	76
+Kruševac	Alacahisar	RS	Central Serbia	43.580	21.334	75
+Kruševac	alajh hsar	RS	Central Serbia	43.580	21.334	75
+Albany		US	Georgia	31.579	-84.156	75
+Albany	Albania	US	Georgia	31.579	-84.156	75
+Albany	albani	US	Georgia	31.579	-84.156	75
+Albany	albany  jarjya	US	Georgia	31.579	-84.156	75
+Albany	albany  jwrjya	US	Georgia	31.579	-84.156	75
+Alicia		PH	Cagayan Valley	16.779	121.697	75
+Alicia	alysya  ayzabla	PH	Cagayan Valley	16.779	121.697	75
+Al Qā’im		IQ	Anbar	34.393	40.989	74
+Al Qā’im	Al Kaim	IQ	Anbar	34.393	40.989	74
+Al Qā’im	Al-Qaim	IQ	Anbar	34.393	40.989	74
+Al Qā’im	alqaym	IQ	Anbar	34.393	40.989	74
+Msalātah	Al Qasabat	LY	Al Marqab	32.583	14.036	74
+Al Buraymī		OM	Al Buraimi	24.251	55.793	74
+Al Buraymī	Al Buraimi	OM	Al Buraimi	24.251	55.793	74
+Al Buraymī	Al'-Burajmi	OM	Al Buraimi	24.251	55.793	74
+Al Buraymī	ala bura'imi	OM	Al Buraimi	24.251	55.793	74
+Al Buraymī	ala buraimi	OM	Al Buraimi	24.251	55.793	74
+Al Buraymī	albrymy	OM	Al Buraimi	24.251	55.793	74
+Tatvan	Altʻaytʻuana	TR	Bitlis	38.492	42.283	73
+Alegrete		BR	Rio Grande do Sul	-29.783	-55.792	73
+Alegrete	Alegreti	BR	Rio Grande do Sul	-29.783	-55.792	73
+Almelo		NL	Overijssel	52.357	6.662	73
+Almelo	Almeloo	NL	Overijssel	52.357	6.662	73
+Yelabuga	Alabuga	RU	Tatarstan Republic	55.762	52.044	73
+Arua	alua	UG	Northern Region	3.020	30.911	72
+K’olīto	Alaba	ET	Central Ethiopia Regional State	7.317	38.083	72
+K’olīto	Alaba K'ulito	ET	Central Ethiopia Regional State	7.317	38.083	72
+K’olīto	Alaba Kolito	ET	Central Ethiopia Regional State	7.317	38.083	72
+Ash Shafā	alshfa	SA	Mecca Region	21.073	40.318	72
+Al Līth		SA	Mecca Region	20.148	40.272	72
+Al Ghanāyim		EG	Asyut	26.875	31.330	71
+Al Ghanāyim	Al Ghana'im Qibli	EG	Asyut	26.875	31.330	71
+Al Ghanāyim	Al Ghanayim ash Sharqiyah	EG	Asyut	26.875	31.330	71
+Al Ghanāyim	alghnaym	EG	Asyut	26.875	31.330	71
+Al Ghanāyim	alghnaym alshrqyt	EG	Asyut	26.875	31.330	71
+Aïn Temouchent	Albulae	DZ	Aïn Témouchent	35.297	-1.140	71
+Al Qanāyāt		EG	Sharqia	30.619	31.462	71
+Al Qanāyāt	alqnayat	EG	Sharqia	30.619	31.462	71
+Altamura		IT	Apulia	40.827	16.550	71
+Alamata		ET	Tigray	12.416	39.560	70
+Alamata	Alamat'a	ET	Tigray	12.416	39.560	70
+Alamata	Alemata	ET	Tigray	12.416	39.560	70
+Alamata	Alomata	ET	Tigray	12.416	39.560	70
+Alamata	Alomato	ET	Tigray	12.416	39.560	70
+Alphen aan den Rijn		NL	South Holland	52.129	4.655	70
+Alphen aan den Rijn	Alfen	NL	South Holland	52.129	4.655	70
+Alphen aan den Rijn	Alphen a/d Rijn	NL	South Holland	52.129	4.655	70
+Alphen aan den Rijn	Alphen aan de Rijn	NL	South Holland	52.129	4.655	70
+Alphen aan den Rijn	Alphen aan der Rijn	NL	South Holland	52.129	4.655	70
+Şirvan	Ali Bairamly	AZ	Shirvan	39.938	48.929	70
+Şirvan	Ali Bayramli	AZ	Shirvan	39.938	48.929	70
+Şirvan	Ali-Bairamli	AZ	Shirvan	39.938	48.929	70
+Şirvan	Ali-Bajramly	AZ	Shirvan	39.938	48.929	70
+Şirvan	Ali-Bayramly	AZ	Shirvan	39.938	48.929	70
+Şirvan	Aly-Bayramly	AZ	Shirvan	39.938	48.929	70
+Alcalá de Guadaira		ES	Andalusia	37.338	-5.840	70
+Alcalá de Guadaira	Al'kala-de-Gvadaira	ES	Andalusia	37.338	-5.840	70
+Khāliş	Al Khalis	IQ	Diyala	33.808	44.533	70
+Khāliş	Al'-Khalisa	IQ	Diyala	33.808	44.533	70
+Ad Dilinjāt	aldlnjat	EG	Beheira	30.828	30.536	69
+Bouïra	albwyrt	DZ	Bouira	36.375	3.902	69
+Al Balyanā		EG	Sohag	26.236	32.004	68
+Al Balyanā	alblyna	EG	Sohag	26.236	32.004	68
+Al Faḩāḩīl		KW	Al Aḩmadī	29.082	48.130	68
+Al Faḩāḩīl	Al Fuhaihil	KW	Al Aḩmadī	29.082	48.130	68
+Al Faḩāḩīl	Al Fuhayhil	KW	Al Aḩmadī	29.082	48.130	68
+Al Faḩāḩīl	Al Ifhaihil	KW	Al Aḩmadī	29.082	48.130	68
+Al Faḩāḩīl	Al-Fahaheel	KW	Al Aḩmadī	29.082	48.130	68
+Al Faḩāḩīl	Al-Fahahhel	KW	Al Aḩmadī	29.082	48.130	68
+Al Faḩāḩīl	alfhahyl	KW	Al Aḩmadī	29.082	48.130	68
+Altagracia de Orituco		VE	Guárico	9.860	-66.381	68
+Belogorsk	Aleksandrovka	RU	Amur Oblast	50.912	128.512	68
+Belogorsk	Aleksandrovsk	RU	Amur Oblast	50.912	128.512	68
+Aalen	Ala	DE	Baden-Wurttemberg	48.838	10.093	67
+Aalen	Alen	DE	Baden-Wurttemberg	48.838	10.093	67
+Aalen	Alenas	DE	Baden-Wurttemberg	48.838	10.093	67
+Aalen	Alene	DE	Baden-Wurttemberg	48.838	10.093	67
+Aalen	allen	DE	Baden-Wurttemberg	48.838	10.093	67
+Aalen	aln	DE	Baden-Wurttemberg	48.838	10.093	67
+Aalen	alyn	DE	Baden-Wurttemberg	48.838	10.093	67
+Aleksin		RU	Tula Oblast	54.505	37.067	67
+Aleksin	Aleksinas	RU	Tula Oblast	54.505	37.067	67
+Aleksin	Aleksine	RU	Tula Oblast	54.505	37.067	67
+Aleksin	Alexin	RU	Tula Oblast	54.505	37.067	67
+Aleksin	alekasina	RU	Tula Oblast	54.505	37.067	67
+Aleksin	alksyn	RU	Tula Oblast	54.505	37.067	67
+Aleksin	allegsin	RU	Tula Oblast	54.505	37.067	67
+Aleksin	alyksn	RU	Tula Oblast	54.505	37.067	67
+Aleksin	alyksyn	RU	Tula Oblast	54.505	37.067	67
+La Mohammedia	Al Muhammadiyah	TN	Tunis Governorate	36.674	10.156	67
+Aluche		ES	Madrid	40.392	-3.757	67
+Oshkosh	Algoma	US	Wisconsin	44.025	-88.543	67
+Algueirão		PT	Lisbon	38.798	-9.344	66
+Liberdade	alhryh	BR	São Paulo	-23.563	-46.632	66
+Liberdade	alhryt	BR	São Paulo	-23.563	-46.632	66
+Ellicott City	alykt  mrylnd	US	Maryland	39.267	-76.798	66
+Al Manşūrah		QA	Baladiyat ad Dawhah	25.268	51.532	65
+Ellesmere Port Town	alzmr pwrt	GB	England	53.279	-2.901	65
+Alīpur Duār		IN	West Bengal	26.483	89.523	65
+Alīpur Duār	Alipur Duars	IN	West Bengal	26.483	89.523	65
+Alīpur Duār	Alipurduar	IN	West Bengal	26.483	89.523	65
+Belize City	Altepetl Belice	BZ	Belize District	17.500	-88.198	65
+Alba Iulia		RO	Alba County	46.067	23.583	64
+Alba Iulia	Alba Julia	RO	Alba County	46.067	23.583	64
+Alba Iulia	Alba Julija	RO	Alba County	46.067	23.583	64
+Alba Iulia	Almpa Ioulia	RO	Alba County	46.067	23.583	64
+Alba Iulia	alba aywlya	RO	Alba County	46.067	23.583	64
+Alba Iulia	alba ywlya	RO	Alba County	46.067	23.583	64
+Alba Iulia	albaiullia	RO	Alba County	46.067	23.583	64
+Alba Iulia	alpa luliya	RO	Alba County	46.067	23.583	64
+Ali Mendjeli		DZ	Constantine	36.246	6.567	64
+Aleksandrov		RU	Vladimir Oblast	56.397	38.714	64
+Aleksandrov	Aleksandrova	RU	Vladimir Oblast	56.397	38.714	64
+Aleksandrov	Aleksandrovas	RU	Vladimir Oblast	56.397	38.714	64
+Aleksandrov	Aleksandrovo	RU	Vladimir Oblast	56.397	38.714	64
+Aleksandrov	Aleksandrow	RU	Vladimir Oblast	56.397	38.714	64
+Aleksandrov	Alexandrov	RU	Vladimir Oblast	56.397	38.714	64
+Aleksandrov	Alexandrow	RU	Vladimir Oblast	56.397	38.714	64
+Aleksandrov	Aljaksandrau	RU	Vladimir Oblast	56.397	38.714	64
+Aleksandrov	alaigazaindarova	RU	Vladimir Oblast	56.397	38.714	64
+Aleksandrov	alksandrwf	RU	Vladimir Oblast	56.397	38.714	64
+Aleksandrov	allegsandeulopeu	RU	Vladimir Oblast	56.397	38.714	64
+Aleksandrov	alygzndrwf  wladymyr awblast	RU	Vladimir Oblast	56.397	38.714	64
+Aleksandrov	alyksandrwf	RU	Vladimir Oblast	56.397	38.714	64
+Palaió Fáliro	Alt Phaleron	GR	Attica	37.928	23.701	64
+As Safīrah	Al-Safira	SY	Aleppo	36.077	37.373	64
+As Safīrah	alsfyrt	SY	Aleppo	36.077	37.373	64
+‘Alemaya		ET	Oromiya	9.393	42.010	64
+‘Alemaya	Alem Maya	ET	Oromiya	9.393	42.010	64
+Alpharetta		US	Georgia	34.075	-84.294	64
+Alpharetta	Al'faretta	US	Georgia	34.075	-84.294	64
+Alpharetta	Alfareta	US	Georgia	34.075	-84.294	64
+Alpharetta	alfarta  jwrjya	US	Georgia	34.075	-84.294	64
+Alpharetta	alfaryta	US	Georgia	34.075	-84.294	64
+Alpharetta	alfaryta  jarjya	US	Georgia	34.075	-84.294	64
+Alpharetta	alphareta	US	Georgia	34.075	-84.294	64
+El Mgarsa	Al Maqarisah	TN	Medenine Governorate	33.817	10.992	64
+El Prat de Llobregat	Al-Prat-da-Ljubragat	ES	Catalonia	41.328	2.095	63
+El Prat de Llobregat	al bart dy ywbryghat	ES	Catalonia	41.328	2.095	63
+Kelaa Kebira	Al Qal`ah al Kabirah	TN	Sousse Governorate	35.873	10.537	63
+Kelaa Kebira	Al Qal`ah al Kubra	TN	Sousse Governorate	35.873	10.537	63
+Qurayyāt	Al Quraiyat	OM	Muscat	23.263	58.920	63
+Qurayyāt	Al Qurayyat	OM	Muscat	23.263	58.920	63
+Al Bājūr		EG	Monufia	30.430	31.037	63
+Al Bājūr	albajwr	EG	Monufia	30.430	31.037	63
+Moknine	Al Muknin	TN	Monastir Governorate	35.633	10.900	63
+Marechal Deodoro	Alagoas	BR	Alagoas	-9.710	-35.895	62
+Al Shamkhah City		AE	Abu Dhabi	24.393	54.708	62
+Ad Dir‘īyah	Al-Dir`iyya	SA	Riyadh Region	24.752	46.539	62
+Ad Dir‘īyah	aldrʿyt	SA	Riyadh Region	24.752	46.539	62
+Oroqen Zizhiqi	Alihe	CN	Inner Mongolia	50.567	123.717	62
+Oroqen Zizhiqi	Alihe Zhen	CN	Inner Mongolia	50.567	123.717	62
+Oroqen Zizhiqi	Alikheh	CN	Inner Mongolia	50.567	123.717	62
+Alcoy		ES	Valencia	38.705	-0.474	62
+Alcoy	Al'ka	ES	Valencia	38.705	-0.474	62
+Alcoy	Al'koj	ES	Valencia	38.705	-0.474	62
+Alcoy	Alcodium	ES	Valencia	38.705	-0.474	62
+Alcoy	Alcoi	ES	Valencia	38.705	-0.474	62
+Alcoy	Alkoj	ES	Valencia	38.705	-0.474	62
+Alcoy	Alkojus	ES	Valencia	38.705	-0.474	62
+Alcoy	alkwy	ES	Valencia	38.705	-0.474	62
+Aş Şaff	alsf	EG	Giza	29.565	31.281	62
+Mdiq	Al Mediq	MA	Tanger-Tetouan-Al Hoceima	35.683	-5.329	61
+Svobodnyy	Alekseyevsk	RU	Amur Oblast	51.375	128.140	61
+West Allis	alys ghrby  wyskansyn	US	Wisconsin	43.017	-88.007	61
+Al Burj		EG	Kafr el-Sheikh	31.582	30.981	60
+Al Burj	albrj	EG	Kafr el-Sheikh	31.582	30.981	60
+Umm el Faḥm	alfhm	IL	Haifa	32.518	35.154	60
+La Mesa	Allison Springs	US	California	32.768	-117.023	60
+Kuwait City	Al Kuwait	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Al Kuwayt	KW	Al Asimah	29.367	47.974	60
+Altamira		MX	Tamaulipas	22.393	-97.939	60
+Altamira	Al'tamira	MX	Tamaulipas	22.393	-97.939	60
+Aş Şāliḩīyah al Jadīdah	alsalhyt aljdydt	EG	Sharqia	30.631	31.939	59
+Wendo	Aleta Wendo	ET	Sidama Region	6.600	38.417	59
+Oltinko‘l	Altynkul'	UZ	Karakalpakstan	43.069	58.904	59
+Al Warqaa		AE	Dubai	25.193	55.420	59
+As-Suwayda	Al-Sueyda	SY	Suwayda	32.709	36.570	59
+As-Suwayda	alswydaʾ	SY	Suwayda	32.709	36.570	59
+Er Roseires	alrwsyrs	SD	Blue Nile	11.866	34.387	59
+Carson City	Altepetl Carson	US	Nevada	39.164	-119.767	59
+Al Ḩāmūl		EG	Kafr el-Sheikh	31.311	31.148	58
+Al Ḩāmūl	alhamwl	EG	Kafr el-Sheikh	31.311	31.148	58
+Ar Rumaythīyah	alrmythyt	KW	Hawalli	29.312	48.074	58
+Al Wāsiţah		EG	Faiyum	29.338	31.206	58
+Hagere Maryam	Alga	ET	Oromiya	5.634	38.236	58
+Hagere Maryam	Alge	ET	Oromiya	5.634	38.236	58
+Hagere Maryam	Alghe	ET	Oromiya	5.634	38.236	58
+Hagere Maryam	Algheremariam	ET	Oromiya	5.634	38.236	58
+Ash Shāmīyah	alshamyt	IQ	Al-Qadisiyah	31.963	44.601	58
+Ávila	Albicella	ES	Castille and León	40.657	-4.700	58
+Ālbū Kamāl		SY	Deir ez-Zor	34.452	40.919	58
+Ālbū Kamāl	Al-Bukamal	SY	Deir ez-Zor	34.452	40.919	58
+Ālbū Kamāl	Al-bu-Kamal	SY	Deir ez-Zor	34.452	40.919	58
+Ālbū Kamāl	albw kmal	SY	Deir ez-Zor	34.452	40.919	58
+Biała Podlaska	Alba	PL	Lublin	52.032	23.117	58
+Biała Podlaska	Alba Ducalis	PL	Lublin	52.032	23.117	58
+Myaydo	Allanmyo	MM	Magway	19.368	95.215	57
+El Menia	Al-Mania	DZ	El Menia	30.576	2.884	57
+El Menia	ala meni'a	DZ	El Menia	30.576	2.884	57
+El Menia	ala meniya	DZ	El Menia	30.576	2.884	57
+El Menia	almnyh	DZ	El Menia	30.576	2.884	57
+El Menia	almnyہ	DZ	El Menia	30.576	2.884	57
+Içara	Aliatar	BR	Santa Catarina	-28.713	-49.300	57
+Mafraq	Al Mafraq	JO	Mafraq	32.343	36.208	57
+Mafraq	Al-Mafrak	JO	Mafraq	32.343	36.208	57
+Mafraq	almfrq	JO	Mafraq	32.343	36.208	57
+Alenquer		BR	Pará	-1.942	-54.738	57
+Alenquer	Alemquer	BR	Pará	-1.942	-54.738	57
+Reyhanlı	alryhanyt	TR	Hatay	36.268	36.567	57
+Boudouaou	Alma	DZ	Boumerdes	36.727	3.410	56
+Al Badārī		EG	Asyut	26.993	31.416	56
+Al Badārī	albdary	EG	Asyut	26.993	31.416	56
+Eilat	almrshrsh	IL	Southern District	29.558	34.948	56
+Olympia	Alimpija	US	Washington	47.045	-122.902	56
+Olympia	alampiya	US	Washington	47.045	-122.902	56
+Dakhla	aldakhlt‎	MA	Souss-Massa	30.411	-9.553	56
+At Tall	Al-Tal	SY	Rif-dimashq	33.610	36.311	56
+At Tall	al-Tell	SY	Rif-dimashq	33.610	36.311	56
+At Tall	altl	SY	Rif-dimashq	33.610	36.311	56
+Ahlen	Alen	DE	North Rhine-Westphalia	51.763	7.889	55
+Ahlen	Alenas	DE	North Rhine-Westphalia	51.763	7.889	55
+Ahlen	Alene	DE	North Rhine-Westphalia	51.763	7.889	55
+Ahlen	Aleno	DE	North Rhine-Westphalia	51.763	7.889	55
+Ahlen	Alna	DE	North Rhine-Westphalia	51.763	7.889	55
+Ahlen	Alnon	DE	North Rhine-Westphalia	51.763	7.889	55
+Ahlen	allen	DE	North Rhine-Westphalia	51.763	7.889	55
+Zouérat	alzwyrat	MR	Tiris Zemmour	22.735	-12.471	55
+Elda	alda	ES	Valencia	38.478	-0.792	55
+Narail	Aladatpur	BD	Khulna Division	23.155	89.495	55
+Al Khafjī		SA	Eastern Province	28.439	48.491	55
+Al Mayādīn		SY	Deir ez-Zor	35.020	40.452	55
+Al Mayādīn	Al-Mayadeen	SY	Deir ez-Zor	35.020	40.452	55
+Al Mayādīn	almyadyn	SY	Deir ez-Zor	35.020	40.452	55
+Az̧ Z̧a‘āyin	Al Da`ain	QA	Al Daayen	25.577	51.483	54
+Az̧ Z̧a‘āyin	Al Dha'Sin	QA	Al Daayen	25.577	51.483	54
+Az̧ Z̧a‘āyin	alzʿym	QA	Al Daayen	25.577	51.483	54
+Allapattah		US	Florida	25.815	-80.224	54
+Allapattah	Alapatakh	US	Florida	25.815	-80.224	54
+Allapattah	Allapatah	US	Florida	25.815	-80.224	54
+Allapattah	alapata	US	Florida	25.815	-80.224	54
+Allapattah	alapatah	US	Florida	25.815	-80.224	54
+Eldorado	aldwradw	AR	Misiones	-26.405	-54.618	54
+As Sāḩil	alsahl	EG	Asyut	27.063	31.344	54
+Aranjuez	alanhueseu	ES	Madrid	40.031	-3.602	54
+Altuf’yevskiy		RU	Moscow	55.883	37.583	54
+Altuf’yevskiy	Altuf'evskij	RU	Moscow	55.883	37.583	54
+Al Ibrāhīmīyah		EG	Sharqia	30.719	31.563	54
+Al Ibrāhīmīyah	alabrahymyt	EG	Sharqia	30.719	31.563	54
+Elyria	alyrya	US	Ohio	41.368	-82.108	54
+Elyria	alyrya  awhayw	US	Ohio	41.368	-82.108	54
+Al Marāghah		EG	Sohag	26.700	31.605	54
+Al Marāghah	almraght	EG	Sohag	26.700	31.605	54
+El Kef	Al Kaf	TN	Kef Governorate	36.174	8.705	54
+El Kef	alkaf	TN	Kef Governorate	36.174	8.705	54
+Chystyakove	Aljakseeuka	UA	Donetsk	48.039	38.597	53
+Chystyakove	Aljakseeva-Ljavonava	UA	Donetsk	48.039	38.597	53
+Arles	aleul	FR	Provence-Alpes-Côte d'Azur	43.677	4.630	53
+Arsikere	aleusikeleu	IN	Karnataka	13.314	76.257	53
+Ar Rastan	Al-Rastan	SY	Homs	34.927	36.732	53
+Ar Rastan	alrstn	SY	Homs	34.927	36.732	53
+Al Sajaah		AE	Sharjah	25.315	55.632	53
+Alexandroupoli		GR	East Macedonia and Thrace	40.850	25.876	53
+Alexandroupoli	Alejandropolis	GR	East Macedonia and Thrace	40.850	25.876	53
+Alexandroupoli	Aleksandrupolis	GR	East Macedonia and Thrace	40.850	25.876	53
+Alexandroupoli	Alessandropoli	GR	East Macedonia and Thrace	40.850	25.876	53
+Alexandroupoli	Alexandhroupolis	GR	East Macedonia and Thrace	40.850	25.876	53
+Alexandroupoli	Alexandropolis	GR	East Macedonia and Thrace	40.850	25.876	53
+Alexandroupoli	Alexandroupolis	GR	East Macedonia and Thrace	40.850	25.876	53
+Alexandroupoli	alyksandrwbwly	GR	East Macedonia and Thrace	40.850	25.876	53
+'Alī Ābād-e Katūl		IR	Golestan	36.910	54.867	53
+'Alī Ābād-e Katūl	Aliabad	IR	Golestan	36.910	54.867	53
+'Alī Ābād-e Katūl	`Aliabad-e Katul	IR	Golestan	36.910	54.867	53
+Adilcevaz	Alcawaz	TR	Bitlis	38.799	42.732	53
+Muadamiyat al-Sham	Al Mu`addamiyah	SY	Rif-dimashq	33.465	36.202	53
+Ålesund		NO	Møre og Romsdal	62.472	6.155	53
+Ålesund	Alasund	NO	Møre og Romsdal	62.472	6.155	53
+Ålesund	alesunda	NO	Møre og Romsdal	62.472	6.155	53
+Albi		FR	Occitanie	43.930	2.148	52
+Albi	Al'bi	FR	Occitanie	43.930	2.148	52
+Albi	Albia	FR	Occitanie	43.930	2.148	52
+Albi	Alby	FR	Occitanie	43.930	2.148	52
+Albi	Almpi	FR	Occitanie	43.930	2.148	52
+Al ‘Azīzīyah		LY	Al Jafarah	32.532	13.018	52
+Al ‘Azīzīyah	ala ajijiyaha	LY	Al Jafarah	32.532	13.018	52
+Al ‘Azīzīyah	ala azizi'a	LY	Al Jafarah	32.532	13.018	52
+Al ‘Azīzīyah	ala aziziya	LY	Al Jafarah	32.532	13.018	52
+Al ‘Azīzīyah	alʿzyzyh	LY	Al Jafarah	32.532	13.018	52
+Al ‘Azīzīyah	alʿzyzyt	LY	Al Jafarah	32.532	13.018	52
+Al ‘Azīzīyah	alʿzyzyہ	LY	Al Jafarah	32.532	13.018	52
+Elkhart	alkart  ayndyana	US	Indiana	41.682	-85.977	52
+Elkhart	alkhart	US	Indiana	41.682	-85.977	52
+Albany		US	Oregon	44.637	-123.106	52
+Albany	Albani	US	Oregon	44.637	-123.106	52
+Albany	albany  awrgn	US	Oregon	44.637	-123.106	52
+Albany	albany  awrygwn	US	Oregon	44.637	-123.106	52
+Albany Park		US	Illinois	41.968	-87.723	52
+Albany Park	Albani Park	US	Illinois	41.968	-87.723	52
+Ar Riqqah	Al-Riqqah	KW	Al Aḩmadī	29.146	48.095	52
+Ar Riqqah	alrqt	KW	Al Aḩmadī	29.146	48.095	52
+Al Aaroui		MA	Oriental	35.011	-3.009	52
+Mahdia	Al Mahdiyah	TN	Mahdia Governorate	35.505	11.062	52
+Mahdia	Al Mantigia	TN	Mahdia Governorate	35.505	11.062	52
+Mahdia	Al-Mahdijja	TN	Mahdia Governorate	35.505	11.062	52
+Mahdia	almhdyh	TN	Mahdia Governorate	35.505	11.062	52
+Mahdia	almhdyt	TN	Mahdia Governorate	35.505	11.062	52
+El Nido	al nydw	PH	Mimaropa	11.186	119.396	51
+Venice	albndqyt	IT	Veneto	45.437	12.333	51
+El Bagre	al bagrh	CO	Antioquia	7.603	-74.810	51
+Az̧ Z̧ulayl	aldlyl	JO	Zarqa	32.121	36.280	51
+Az̧ Z̧ulayl	alzlyl	JO	Zarqa	32.121	36.280	51
+Al Ḩusaynīyah		EG	Sharqia	30.862	31.918	51
+Al Ḩusaynīyah	Al Huseiniya	EG	Sharqia	30.862	31.918	51
+Al Ḩusaynīyah	alhsynyt	EG	Sharqia	30.862	31.918	51
+Al Khābūrah		OM	Al Batinah North	23.971	57.093	50
+Al Khābūrah	Al-Khabourah	OM	Al Batinah North	23.971	57.093	50
+Al Khābūrah	alkhabwrt	OM	Al Batinah North	23.971	57.093	50
+Aliso Viejo		US	California	33.565	-117.727	50
+Aliso Viejo	Aliso Viekho	US	California	33.565	-117.727	50
+Aliso Viejo	Aliso Vijekho	US	California	33.565	-117.727	50
+Aliso Viejo	alysw fyjw	US	California	33.565	-117.727	50
+Aliso Viejo	alysw wyjw  kalyfrnya	US	California	33.565	-117.727	50
+Poway	Alhibidiikoohi	US	California	32.963	-117.036	50
+Alt-Hohenschönhausen		DE	State of Berlin	52.546	13.501	50
+Alt-Hohenschönhausen	Alt-Hohenschoenhausen	DE	State of Berlin	52.546	13.501	50
+Alt-Hohenschönhausen	alt-shwhynzn	DE	State of Berlin	52.546	13.501	50
+Ali Sabih		DJ	Ali Sabieh	11.156	42.712	50
+Ali Sabih	Ali Sabie	DJ	Ali Sabieh	11.156	42.712	50
+Ali Sabih	Ali Sabieh	DJ	Ali Sabieh	11.156	42.712	50
+Ali Sabih	Ali Sabiet	DJ	Ali Sabieh	11.156	42.712	50
+Ali Sabih	Ali Sabikh	DJ	Ali Sabieh	11.156	42.712	50
+Ali Sabih	ali sabiha	DJ	Ali Sabieh	11.156	42.712	50
+Al-Hamdaniya		IQ	Nineveh	36.271	43.378	50
+Al-Hamdaniya	Al Hamdaniyah	IQ	Nineveh	36.271	43.378	50
+Al-Hamdaniya	Al-Hamdaniya District	IQ	Nineveh	36.271	43.378	50
+Ghazieh	Al Ghaziyah	LB	South Governorate	33.517	35.369	50
+Ghazieh	alghazyt	LB	South Governorate	33.517	35.369	50
+Altrincham		GB	England	53.388	-2.348	50
+Aloha		US	Oregon	45.494	-122.867	49
+Alytus		LT	Alytus	54.396	24.039	49
+Alto Molocue		MZ	Zambezia Province	-15.636	37.688	49
+Al Muteena		AE	Dubai	25.274	55.323	49
+Al Badā’i‘ al Wusţá		SA	Al-Qassim Region	25.985	43.737	48
+Al Qusais 1		AE	Dubai	25.279	55.370	48
+Alaşehir		TR	Manisa	38.351	28.517	48
+Alexandria		US	Louisiana	31.311	-92.445	48
+Alajuela		CR	Alajuela Province	10.017	-84.213	47
+Altos		BR	Piauí	-5.038	-42.460	47
+Al Hasaheisa		SD	Al Jazirah	14.753	33.298	47
+Alangad		IN	Kerala	10.102	76.291	47
+Alengād		IN	Kerala	10.119	76.302	47
+Albstadt		DE	Baden-Wurttemberg	48.216	9.026	47
+Al Jubayhah		JO	Amman	32.011	35.898	47
+Alsdorf		DE	North Rhine-Westphalia	50.877	6.164	46
+Al ‘Ayyāţ		EG	Giza	29.620	31.258	46
+Al ‘Ayn as Sukhnah		EG	Suez	29.589	32.336	46
+Altoona		US	Pennsylvania	40.519	-78.395	45
+Altay		KZ	East Kazakhstan	49.736	84.254	45
+Aliağa		TR	İzmir Province	38.800	26.972	45
+Al ‘Azīzīyah		IQ	Wasit	32.909	45.064	45
+Aliwal North		ZA	Eastern Cape	-30.694	26.711	44
+Alcamo		IT	Sicily	37.978	12.965	44
+Alzira		ES	Valencia	39.150	-0.433	44
+Alapayevsk		RU	Sverdlovsk Oblast	57.850	61.694	44
+Al Bukayrīyah		SA	Al-Qassim Region	26.139	43.658	43
+Altamonte Springs		US	Florida	28.661	-81.366	43
+Altadena		US	California	34.190	-118.131	43
+Alès		FR	Occitanie	44.125	4.081	42
+Aland		IN	Karnataka	17.564	76.569	42
+Alatyr’		RU	Chuvash Republic	54.842	46.581	42
+Al Jawf		LY	Al Kufrah	24.199	23.291	42
+Álimos		GR	Attica	37.910	23.724	42
+Alsergrund		AT	Vienna	48.223	16.355	42
+Alcantarilla		ES	Murcia	37.969	-1.217	41
+Al Quşayr		SY	Homs	34.508	36.580	41
+Al Mijlad		SD	West Kordofan	11.033	27.733	40
+Alexandria		RO	Teleorman County	43.983	25.333	40
+Alta Gracia		AR	Cordoba	-31.650	-64.430	40
+Almenara		BR	Minas Gerais	-16.184	-40.694	40
+Aldershot		GB	England	51.248	-0.764	40
+Alexeyevka		RU	Belgorod Oblast	50.631	38.690	40
+Al ‘Unayzah		QA	Baladiyat ad Dawhah	25.338	51.510	40
+Al Manqaf		KW	Al Aḩmadī	29.096	48.133	39
+Aliamanu / Salt Lakes / Foster Village		US	Hawaii	21.360	-157.918	39
+Altenburg		DE	Thuringia	50.988	12.437	39
+Alderetes		AR	Tucuman	-26.818	-65.142	38
+Al Bīrah		PS	West Bank	31.910	35.216	38
+Al Bayda		YE	Al Bayda	13.985	45.573	38
+Aliança		BR	Pernambuco	-7.603	-35.231	37
+Alto De Pinheiros		BR	São Paulo	-23.548	-46.712	37
+Alfortville		FR	Île-de-France	48.806	2.420	37
+Alto Hama		AO	Huambo	-12.233	15.550	37
+Al Qunayţirah		SY	Quneitra	33.126	35.825	36
+Alhaurín de la Torre		ES	Andalusia	36.664	-4.561	35
+Albany		AU	Western Australia	-35.027	117.884	35
+Alam Damai		MY	Kuala Lumpur	3.060	101.741	35
+Al Burayj		PS	Gaza Strip	31.439	34.403	35
+Al Waqf		EG	Qena	26.087	32.423	35
+Al Maḩmūdīyah		EG	Beheira	31.184	30.524	35
+Alghero		IT	Sardinia	40.560	8.320	34
+Almeirim		BR	Pará	-1.523	-52.582	34
+Aliaga		PH	Central Luzon	15.500	120.843	34
+Almada		PT	Setúbal	38.679	-9.157	34
+Ālankōd		IN	Kerala	10.746	76.035	34
+Alipur		PK	Punjab	29.382	70.911	34
+Almendralejo		ES	Extremadura	38.683	-6.407	33
+Al Mithnab		SA	Al-Qassim Region	25.860	44.222	33
+Alcabideche		PT	Lisbon	38.734	-9.409	33
+Al Başalīyah Baḩrī		EG	Aswan	25.150	32.717	33
+Alabaster		US	Alabama	33.244	-86.816	33
+Alindao		CF	Basse-Kotto	5.027	21.209	33
+Al Abyār		LY	Al Marj	32.190	20.597	33
+Almora		IN	Uttarakhand	29.597	79.659	32
+Al-`Ula		SA	Medina Region	26.609	37.923	32
+Alto Alegre do Pindaré		BR	Maranhão	-3.671	-45.847	32
+Alvalade		PT	Lisbon	38.753	-9.144	32
+Al Qanţarah		EG	Ismailia	30.857	32.312	32
+Al Qaryatayn		SY	Homs	34.230	37.241	32
+Allanridge		ZA	Free State	-27.754	26.644	32
+Aldaia		ES	Valencia	39.466	-0.460	31
+Alaminos		PH	Calabarzon	14.064	121.246	31
+Al Burayqah		LY	Al Wahat	30.406	19.574	31
+Allapuram		IN	Tamil Nadu	12.895	79.128	31
+Al Maḩāwīl		IQ	Babil	32.661	44.409	31
+Alençon		FR	Normandy	48.435	0.093	31
+Alamogordo		US	New Mexico	32.900	-105.960	31
+Além Paraíba		BR	Minas Gerais	-21.888	-42.704	31
+Alcázar de San Juan		ES	Castille-La Mancha	39.390	-3.208	31
+Al-Fāw		SD	Al Qaḑārif	14.108	34.092	31
+Algonquin		US	Illinois	42.166	-88.294	31
+Al Ḩawātah		SD	Al Qaḑārif	13.417	34.633	30
+Albertslund		DK	Capital Region	55.657	12.364	30
+Altglienicke		DE	State of Berlin	52.411	13.536	30
+Alushta		UA	Crimea	44.677	34.410	30
+Alma		CA	Quebec	48.550	-71.649	30
+Altona-Altstadt		DE	Hamburg	53.550	9.947	29
+Alaquàs		ES	Valencia	39.456	-0.461	29
+Alegre		BR	Espírito Santo	-20.764	-41.533	29
+Aldoar		PT	Porto	41.167	-8.669	29
+Alsórákos		HU	Budapest	47.528	19.123	29
+Allston		US	Massachusetts	42.358	-71.126	29
+Alandi		IN	Maharashtra	18.678	73.899	29
+Ālangulam		IN	Tamil Nadu	8.864	77.499	29
+Alirajpur		IN	Madhya Pradesh	22.304	74.356	28
+Al Khurmah		SA	Mecca Region	21.911	42.031	28
+Álvares Machado		BR	São Paulo	-22.079	-51.472	28
+Aleysk		RU	Altai Krai	52.496	82.775	28
+Aleksandrovskoye		RU	Stavropol Kray	44.714	43.001	28
+Al Aşābi‘ah		LY	Jabal al Gharbi	32.033	12.867	28
+Allen		AR	Rio Negro	-38.977	-67.827	28
+Aleshtar		IR	Lorestan Province	33.864	48.263	28
+Almuñécar		ES	Andalusia	36.732	-3.692	28
+Altstadt Sud		DE	North Rhine-Westphalia	50.933	6.960	28
+Allen Park		US	Michigan	42.258	-83.211	27
+Algemesí		ES	Valencia	39.190	-0.436	27
+Ali		IN	Delhi	28.516	77.310	27
+Alfornelos		PT	Lisbon	38.761	-9.205	27
+Alaca		TR	Çorum	40.168	34.843	27
+Alexânia		BR	Goiás	-16.082	-48.507	27
+Alton		US	Illinois	38.891	-90.184	27
+Al Ḩamīdīyah		AE	Ajman	25.400	55.529	27
+Albania		CO	La Guajira Department	11.161	-72.592	27
+Aldridge		GB	England	52.605	-1.917	27
+Al-Quṭaynah		SD	White Nile	14.728	32.269	27
+Alattūr		IN	Kerala	10.650	76.533	27
+Albano Laziale		IT	Lazio	41.727	12.659	27
+Alīganj		IN	Uttar Pradesh	27.494	79.171	27
+Al Wajh		SA	Tabuk Region	26.231	36.465	27
+Al Wakrah		QA	Al Wakrah	25.172	51.603	26
+Alingsås		SE	Västra Götaland	57.930	12.533	26
+Al Mālikīyah		SY	Al-Hasakah	37.177	42.140	26
+Al ‘Awwāmīyah		SA	Eastern Province	26.591	49.980	26
+Altınşehir		TR	Adıyaman Province	37.741	38.229	26
+Al ‘Idwah		EG	Minya	28.699	30.767	26
+Alagoa Grande		BR	Paraíba	-7.042	-35.627	26
+Al Fūlah		SD	Southern Kordofan	11.733	28.358	26
+Al Furjan		AE	Dubai	25.027	55.146	26
+Alice Springs		AU	Northern Territory	-23.697	133.884	26
+Allerød		DK	Capital Region	55.870	12.357	26
+Almassora		ES	Valencia	39.947	-0.063	26
+Altona-Nord		DE	Hamburg	53.563	9.943	26
+Alvin		US	Texas	29.424	-95.244	26
+Almozara		ES	Aragon	41.661	-0.902	26
+Almonte		ES	Andalusia	37.265	-6.517	26
+Al-'Alam		IQ	Salah ad Din	34.709	43.695	26
+Álamo		MX	Veracruz	20.912	-97.676	25
+Alba		IT	Piedmont	44.700	8.035	25
+Alta Vista		CA	Ontario	45.386	-75.658	25
+Al Quşayr		EG	Red Sea	26.106	34.277	25
+Al Qubbah		LY	Darnah	32.757	22.241	25
+Almansa		ES	Castille-La Mancha	38.869	-1.097	25
+Aldan		RU	Sakha	58.612	125.400	24
+Al Qaşşāşīn		EG	Sharqia	30.564	31.934	24
+Al Jahrā’		KW	Al Jahra Governorate	29.337	47.658	24
+Aleksotas		LT	Kaunas	54.880	23.908	24
+Alboraya		ES	Valencia	39.500	-0.350	24
+Alot		IN	Madhya Pradesh	23.763	75.557	24
+Aluva		IN	Kerala	10.108	76.352	24
+Alto Alegre do Maranhão		BR	Maranhão	-4.213	-44.446	24
+Alotenango		GT	Sacatepéquez	14.486	-90.804	24
+Al Ḩirāk		SY	Daraa	32.749	36.306	24
+Altea		ES	Valencia	38.599	-0.052	24
+Al-Barka		PH	Autonomous Region in Muslim Mindanao	6.486	122.176	24
+Alwaye		IN	Kerala	10.106	76.355	24
+‘Alem T’ēna		ET	Oromiya	8.300	38.950	24
+Allende		MX	Veracruz	18.154	-94.394	24
+Alamaiti		CN	Xinjiang	38.582	77.476	24
+Al Bayāḑīyah		EG	Luxor	25.665	32.635	24
+Al Kiswah		SY	Rif-dimashq	33.358	36.242	24
+‘Alem Ketema		ET	Amhara	10.083	39.033	24
+Al Ghurayfah		LY	Wadi al Hayat	26.522	13.011	23
+Alhaurín el Grande		ES	Andalusia	36.643	-4.687	23
+Allada		BJ	Atlantique	6.665	2.151	23
+Aldeias Altas		BR	Maranhão	-4.628	-43.471	23
+Al Mash‘ilīyah		SA	Najran Region	17.756	44.468	23
+Al Mishkhāb		IQ	Najaf	31.804	44.489	23
+‘Ālī Shahr		IR	Bushehr	28.931	51.066	23
+Alvarado		MX	Veracruz	18.771	-95.762	23
+Al Finţās		KW	Al Aḩmadī	29.174	48.121	23
+Almenara		ES	Madrid	40.471	-3.694	23
+Almendrales		ES	Madrid	40.384	-3.699	23
+Alcalá la Real		ES	Andalusia	37.461	-3.923	23
+Alfreton		GB	England	53.098	-1.384	23
+Alcobaça		BR	Bahia	-17.519	-39.196	22
+Al Jumūm		SA	Mecca Region	21.620	39.697	22
+Al Wasl		AE	Dubai	25.199	55.256	22
+Alliance		US	Ohio	40.915	-81.106	22
+Alfter		DE	North Rhine-Westphalia	50.733	7.017	22
+Al Jazeera Aba		SD	White Nile	13.319	32.613	22
+Al Waheda		AE	Dubai	25.292	55.338	22
+Allison Park		US	Pennsylvania	40.560	-79.959	22
+Alta Floresta d'Oeste		BR	Rondônia	-11.968	-61.954	21
+Albertville		US	Alabama	34.268	-86.209	21
+Allauch		FR	Provence-Alpes-Côte d'Azur	43.336	5.482	21
+Altinho		BR	Pernambuco	-8.490	-36.059	21
+Al-Fashaqah		SD	Al Qaḑārif	14.397	35.867	21
+Alto Alegre		BR	Roraima	2.896	-61.498	21
+Alagoa Nova		BR	Paraíba	-7.071	-35.758	21
+Al Brouj		MA	Casablanca-Settat	32.505	-7.192	21
+Alaplı		TR	Zonguldak Province	41.181	31.385	21
+Altena		DE	North Rhine-Westphalia	51.295	7.673	21
+Alfafar		ES	Valencia	39.417	-0.383	21
+Alībāg		IN	Maharashtra	18.648	72.876	21
+Alīpur		IN	Delhi	28.799	77.133	21
+Allende		MX	Coahuila	28.341	-100.851	21
+Almoradí		ES	Valencia	38.109	-0.792	21
+Albardón		AR	San Juan	-31.437	-68.526	20
+Alloa		GB	Scotland	56.116	-3.790	20
+Aleksandrów Łódzki		PL	Łódź Voivodeship	51.820	19.304	20
+Ālampālaiyam		IN	Tamil Nadu	11.364	77.768	20
+Alcalde Díaz		PA	Panamá	9.123	-79.557	20
+Alcântara		PT	Lisbon	38.701	-9.171	20
+Algete		ES	Madrid	40.597	-3.497	20
+Alor Gajah		MY	Melaka	2.380	102.209	20
+Alhama de Murcia		ES	Murcia	37.851	-1.425	20
+Al Murar al Qadīm		AE	Dubai	25.276	55.307	20
+Alcúdia		ES	Balearic Islands	39.853	3.121	20
+Albany		US	California	37.887	-122.298	20
+Alhandra		BR	Paraíba	-7.439	-34.914	20
+Altotonga		MX	Veracruz	19.766	-97.245	20
+‘Alī al Gharbī		IQ	Maysan	32.462	46.688	20
+Alameda de Osuna		ES	Madrid	40.452	-3.587	20
+Alagir		RU	North Ossetia–Alania	43.043	44.220	20
+Al Qarārah		PS	Gaza Strip	31.374	34.341	20
+Alton		GB	England	51.149	-0.975	19
+Almagro		ES	Madrid	40.433	-3.694	19
+Alice		US	Texas	27.752	-98.070	19
+Alsip		US	Illinois	41.669	-87.739	19
+Algés		PT	Lisbon	38.702	-9.229	19
+Al ‘Aqīq		SA	Al Bahah Region	20.274	41.664	19
+Al ‘Aqīq		SA	Al Bahah Region	20.650	41.417	19
+Altamont		US	Oregon	42.207	-121.737	19
+Alamo		US	Texas	26.184	-98.123	19
+Altus		US	Oklahoma	34.638	-99.334	19
+Aleg		MR	Brakna	17.053	-13.913	19
+Alfeld		DE	Lower Saxony	51.984	9.820	19
+Albertville		FR	Auvergne-Rhône-Alpes	45.675	6.391	19
+Al Ghānim		QA	Baladiyat ad Dawhah	25.280	51.540	19
+Ala Moana - Kakaʻako		US	Hawaii	21.296	-157.857	19
+Ala Moana - Kakaʻako	Ala Moana - Kaka'ako	US	Hawaii	21.296	-157.857	19
+Alzenau in Unterfranken		DE	Bavaria	50.089	9.065	19
+Al Khawr		QA	Al Khor	25.684	51.506	19
+Al Fuḩayş		JO	Balqa	32.005	35.781	19
+Al Bada'a		AE	Dubai	25.225	55.269	19
+Alliston		CA	Ontario	44.150	-79.866	19
+Altônia		BR	Paraná	-23.874	-53.902	19
+Alang		IN	Gujarat	21.399	72.175	18
+Altona Meadows		AU	Victoria	-37.884	144.784	18
+Alcântara		BR	Maranhão	-2.404	-44.417	18
+Along		IN	Arunachal Pradesh	28.170	94.801	18
+Al Ḩammām		EG	Matruh	30.845	29.388	18
+Alblasserdam		NL	South Holland	51.866	4.661	18
+Alangāyam		IN	Tamil Nadu	12.622	78.752	18
+Al Qiţena		SD	White Nile	14.865	32.367	18
+Alpinópolis		BR	Minas Gerais	-20.864	-46.388	18
+Al Ḩazm		YE	Al Jawf	16.164	44.777	18
+Alzey		DE	Rheinland-Pfalz	49.747	8.115	18
+Altepexi		MX	Puebla	18.370	-97.300	18
+Allschwil		CH	Basel-Landschaft	47.551	7.536	18
+Al Mahbūlah		KW	Al Aḩmadī	29.145	48.130	18
+Alice		ZA	Eastern Cape	-32.787	26.834	18
+Al Jurf		AE	Ajman	25.418	55.508	18
+Aljaraque		ES	Andalusia	37.270	-7.023	18
+Aldrich Bay		HK	Eastern District	22.282	114.225	18
+Altstadt Nord		DE	North Rhine-Westphalia	50.939	6.958	18
+Albert Lea		US	Minnesota	43.648	-93.368	18
+Alto Araguaia		BR	Mato Grosso	-17.315	-53.215	18
+Altai		MN	Govi-Altai Province	46.372	96.258	18
+Alumínio		BR	São Paulo	-23.535	-47.262	18
+Allendale		US	Michigan	42.972	-85.954	18
+Alipur		PK	Islamabad	33.649	73.178	18
+Al Mizhar First		AE	Dubai	25.248	55.441	17
+Al-Minyā al-Jadīdah		EG	Minya	28.086	30.815	17
+Al ‘Ayzarīyah		PS	West Bank	31.771	35.269	17
+Al Hilāliyya		SD	Al Jazirah	14.940	33.234	17
+Alnāvar		IN	Karnataka	15.427	74.741	17
+Altinópolis		BR	São Paulo	-21.026	-47.374	17
+Albadéria		GN	Faranah	9.550	-10.100	17
+Al-'Alūaṣ		LY	Al Marqab	32.710	13.967	17
+Albenga		IT	Liguria	44.050	8.218	17
+Albolote		ES	Andalusia	37.231	-3.655	17
+Alfragide		PT	Lisbon	38.732	-9.219	17
+Altoona		US	Iowa	41.644	-93.465	17
+Al Khabrā’		SA	Al-Qassim Region	26.072	43.625	17
+Alvarães		BR	Amazonas	-3.221	-64.804	17
+Al Baţţālīyah		SA	Eastern Province	25.433	49.633	17
+Alpignano		IT	Piedmont	45.093	7.524	17
+Albignasego		IT	Veneto	45.347	11.868	16
+Alcañiz		ES	Aragon	41.050	-0.133	16
+Alto Paraíso		BR	Rondônia	-9.723	-63.310	16
+Al Munayzilah		SA	Eastern Province	25.383	49.667	16
+Al Yāmūn		PS	West Bank	32.486	35.230	16
+Al Quţayfah		SY	Rif-dimashq	33.738	36.601	16
+Alexandra Hills		AU	Queensland	-27.532	153.229	16
+Albemarle		US	North Carolina	35.350	-80.200	16
+Alarobia		MG	Analamanga	-18.967	47.733	16
+Alsfeld		DE	Hesse	50.752	9.271	16
+Aldine		US	Texas	29.932	-95.380	16
+Albufeira		PT	Faro	37.088	-8.250	16
+Alcobaça		PT	Leiria	39.552	-8.977	16
+Alton		US	Texas	26.287	-98.313	16
+Al Safa		AE	Dubai	25.170	55.233	16
+Al Bawīţī		EG	Giza	28.348	28.869	16
+Allerton		GB	England	53.367	-2.894	16
+Alum Rock		US	California	37.366	-121.827	16
+Albany Creek		AU	Queensland	-27.354	152.968	16
+Aleksandrovsk		RU	Perm Krai	59.158	57.571	15
+Al Hilāl al Gharbīyah		QA	Baladiyat ad Dawhah	25.259	51.531	15
+Al Hilāl ash Sharqīyah		QA	Baladiyat ad Dawhah	25.260	51.546	15
+Albal		ES	Valencia	39.400	-0.417	15
+Ala-Buka		KG	Jalal-Abad Region	41.410	71.486	15
+Altdorf bei Nürnberg		DE	Bavaria	49.386	11.357	15
+Altdorf bei Nürnberg	Altdorf bei Nuernberg	DE	Bavaria	49.386	11.357	15
+Alquízar		CU	Artemisa	22.805	-82.584	15
+Alborada Jaltenco		MX	México	19.662	-99.069	15
+Alsterdorf		DE	Hamburg	53.611	10.013	15
+Alfena		PT	Porto	41.237	-8.525	15
+Al Qawāsim		LY	Jabal al Gharbi	32.184	13.060	15
+Alta		NO	Finnmark	69.969	23.272	15
+Ālūr		IN	Tamil Nadu	8.193	77.364	15
+Alvinópolis		BR	Minas Gerais	-20.107	-43.049	15
+Alto Lucero		MX	Veracruz	20.954	-97.442	15
+ALdinigila wad dhahi		SD	White Nile	13.882	32.377	15
+AlZwya		IQ	Salah ad Din	35.261	43.407	15
+Alfredo V. Bonfil		MX	Quintana Roo	21.088	-86.847	15
+Alto Paraná		BR	Paraná	-23.129	-52.319	15
+Al Majāridah		SA	'Asir Region	19.132	41.924	15
+Al Azraq ash Shamālī		JO	Zarqa	31.882	36.830	15
+Alexander City		US	Alabama	32.944	-85.954	15
+Aleksinac		RS	Central Serbia	43.542	21.708	15
+Alamo		US	California	37.850	-122.032	15
+Alavijeh		IR	Isfahan	33.055	51.083	15
+Alapakam		IN	Tamil Nadu	12.894	80.111	14
+Alagoinha		BR	Pernambuco	-8.466	-36.776	14
+Alto Longá		BR	Piauí	-5.251	-42.210	14
+Aliyābād		IN	Tamil Nadu	12.632	79.216	14
+Alausí		EC	Chimborazo Province	-2.201	-78.848	14
+Allegheny West		US	Pennsylvania	40.008	-75.178	14
+Alpine		US	California	32.835	-116.766	14
+Al Māyah		LY	Al Jafarah	32.802	12.879	14
+Alto Santo		BR	Ceará	-5.521	-38.272	14
+Altes Lager		DE	Baden-Wurttemberg	48.418	9.536	14
+Ālampur		IN	Telangana	15.880	78.134	14
+Al Qābil		OM	Northeastern Governorate	22.571	58.695	14
+Allouez		US	Wisconsin	44.477	-88.016	14
+Alterosa		BR	Minas Gerais	-21.249	-46.143	14
+Al Hayāthim		SA	Riyadh Region	24.166	47.238	14
+Altayskoye		RU	Altai Krai	51.952	85.337	14
+Alajuelita		CR	San José	9.903	-84.100	14
+Alfredo Chaves		BR	Espírito Santo	-20.635	-40.750	14
+Allāhganj		IN	Uttar Pradesh	27.545	79.687	14
+Altınoluk		TR	Balıkesir	39.579	26.737	14
+Alagoinha		BR	Paraíba	-6.950	-35.545	14
+Alto Garças		BR	Mato Grosso	-16.944	-53.528	14
+Alexándreia		GR	Central Macedonia	40.627	22.444	14
+Aldama		MX	Tamaulipas	22.921	-98.075	14
+Altyn asyr		TM	Ahal	37.282	60.704	14
+Alexandria		BR	Rio Grande do Norte	-6.412	-38.016	14
+Alexandra Estate		SG		1.294	103.820	13
+Altunizade		TR	Istanbul	41.018	29.048	13
+Alhos Vedros		PT	Setúbal	38.655	-9.024	13
+Alsager		GB	England	53.096	-2.306	13
+Albino		IT	Lombardy	45.764	9.799	13
+Alginet		ES	Valencia	39.267	-0.467	13
+Almecatla		MX	Puebla	19.143	-98.236	13
+Alt-Treptow		DE	State of Berlin	52.489	13.459	13
+Alvorada d'Oeste		BR	Rondônia	-11.341	-62.286	13
+Altınekin		TR	Konya	38.308	32.869	13
+Albion Park		AU	New South Wales	-34.571	150.776	13
+Altona North		AU	Victoria	-37.835	144.847	13
+Alora		ES	Andalusia	36.824	-4.706	13
+Albany		NZ	Auckland	-36.717	174.700	13
+Altpınar		TR	Ankara	39.204	32.748	13
+Alpen		DE	North Rhine-Westphalia	51.583	6.517	13
+Altötting		DE	Bavaria	48.225	12.677	13
+Altötting	Altoetting	DE	Bavaria	48.225	12.677	13
+Al Qusais Second		AE	Dubai	25.271	55.386	13
+Al Ḩadd		BH	Muharraq	26.246	50.654	13
+Alpedrete		ES	Madrid	40.659	-4.025	13
+Alzano Lombardo		IT	Lombardy	45.737	9.726	13
+Allemansdrif		ZA	Mpumalanga	-25.114	28.909	13
+Alfredo Baquerizo Moreno		EC	Guayas	-1.917	-79.517	13
+Alto do Rodrigues		BR	Rio Grande do Norte	-5.288	-36.762	12
+Albert Park		CA	Saskatchewan	50.407	-104.631	12
+Altenstadt		DE	Hesse	50.287	8.944	12
+Albion		CA	British Columbia	49.188	-122.557	12
+Ālangudi		IN	Tamil Nadu	10.361	78.985	12
+Aldergrove		CA	British Columbia	49.058	-122.471	12
+Alangānallūr		IN	Tamil Nadu	10.047	78.090	12
+Almolonga		GT	Quetzaltenango	14.816	-91.495	12
+Aleksandrów Kujawski		PL	Kujawsko-Pomorskie	52.877	18.693	12
+Al Khawaneej 1		AE	Dubai	25.249	55.485	12
+Aldeia de Paio Pires		PT	Setúbal	38.617	-9.083	12
+Alaverdi		AM	Lori	41.098	44.673	12
+Altstadt		DE	Baden-Wurttemberg	47.661	9.173	12
+Al Twar First		AE	Dubai	25.271	55.362	12
+Alexandria		ZA	Eastern Cape	-33.653	26.413	12
+Alderwood		CA	Ontario	43.603	-79.546	12
+Aleksandrovsk-Sakhalinskiy		RU	Sakhalin Oblast	50.896	142.163	12
+Al Qurayn		SA	Eastern Province	25.483	49.600	12
+Al Mizhar Second		AE	Dubai	25.243	55.462	12
+Allonnes		FR	Pays de la Loire	47.967	0.160	12
+Alijó		PT	Vila Real	41.276	-7.475	12
+Albertirsa		HU	Pest County	47.243	19.617	12
+Albertfalva		HU	Pest County	47.444	19.037	12
+Alexandria		US	Minnesota	45.885	-95.378	12
+Albatera		ES	Valencia	38.179	-0.871	12
+Alépé		CI	Lagunes District	5.500	-3.663	12
+Ālārd		IR	Tehran	35.513	51.060	12
+Alto Taquari		BR	Mato Grosso	-17.836	-53.282	12
+Almeirim		PT	Santarém	39.208	-8.626	12
+Alvorada do Sul		BR	Paraná	-22.780	-51.231	12
+Altona		AU	Victoria	-37.870	144.830	11
+Alppiharju		FI	Uusimaa	60.189	24.949	11
+Alto Alegre dos Parecis		BR	Rondônia	-12.128	-61.851	11
+Al Awjām		SA	Eastern Province	26.563	49.943	11
+Alby		SE	Stockholm	59.233	17.854	11
+Alcântaras		BR	Ceará	-3.589	-40.546	11
+Altdorf		DE	Bavaria	48.154	12.184	11
+Almancil		PT	Faro	37.087	-8.031	11
+Allipur		IN	Telangana	17.676	77.629	11
+Al Markhīyah		QA	Baladiyat ad Dawhah	25.325	51.498	11
+Altensteig		DE	Baden-Wurttemberg	48.586	8.604	11
+Al Twar 3		AE	Dubai	25.252	55.394	11
+Albox		ES	Andalusia	37.389	-2.149	11
+Alberic		ES	Valencia	39.117	-0.517	11
+Alba Adriatica		IT	Abruzzo	42.832	13.926	11
+Alcaudete		ES	Andalusia	37.591	-4.082	11
+Alto Parnaíba		BR	Maranhão	-9.111	-45.930	11
+Almis du Guigou		MA	Fes-Meknes	33.387	-4.829	11
+Al Lagowa		SD	West Kordofan	11.400	29.133	11
+Al Ghayz̧ah		YE	Al Mahrah Governorate	16.208	52.176	11
+Alken		BE	Flanders	50.876	5.306	11
+Al-Mūwaffaqiyah		IQ	Nineveh	36.356	43.330	11
+Alto Rio Doce		BR	Minas Gerais	-21.026	-43.411	11
+Alcalá del Río		ES	Andalusia	37.518	-5.982	11
+Algeciras		CO	Huila Department	2.524	-75.317	11
+Allāpalli		IN	Maharashtra	19.432	80.064	11
+Alekseyevka		RU	Samara Oblast	53.248	50.491	11
+Alovera		ES	Castille-La Mancha	40.594	-3.245	11
+Alavus		FI	South Ostrobothnia	62.583	23.617	11
+Alampur		IN	Madhya Pradesh	26.025	78.797	11
+Alassio		IT	Liguria	44.004	8.167	11
+Al ‘Ubaydīyah		PS	West Bank	31.717	35.290	11
+Al Maḩwīt		YE	Al Mahwit Governorate	15.470	43.545	11
+Al’burikent		RU	Dagestan	42.974	47.471	11
+Albert		FR	Hauts-de-France	50.001	2.651	11
+Altstätten		CH	Saint Gallen	47.378	9.547	11
+Almafuerte		AR	Cordoba	-32.192	-64.256	11
+Allah Abad		PK	Punjab	28.933	70.967	11
+Ala		IN	Kerala	10.254	76.186	10
+Alaminos		PH	Ilocos	16.156	119.981	10
+Alfredo Wagner		BR	Santa Catarina	-27.700	-49.334	10
+Al Musayfirah		SY	Daraa	32.633	36.340	10
+Aldinga Beach		AU	South Australia	-35.278	138.458	10
+Alatri		IT	Lazio	41.732	13.341	10
+Älajärvi		FI	South Ostrobothnia	63.000	23.816	10
+Alto Paraíso de Goiás		BR	Goiás	-14.136	-47.522	10
+Aliade		NG	Benue State	7.296	8.483	10
+Aleksandriyskaya		RU	Stavropol Kray	44.227	43.345	10
+Aleşd		RO	Bihor County	47.058	22.399	10
+Alleroy		RU	Chechnya	43.217	46.282	10
+Alpine		US	Utah	40.453	-111.778	10
+Algarrobo		CL	Valparaiso	-33.370	-71.677	10
+Al Jazīrah al Ḩamrā’		AE	Ras Al Khaimah	25.709	55.808	10
+Alpena		US	Michigan	45.062	-83.433	10
+Alkhan-Kala		RU	Chechnya	43.259	45.539	10
+Al Kawa		SD	White Nile	13.746	32.500	10
+Altavilla Vicentina		IT	Veneto	45.513	11.469	10
+Ālwārkurichchi		IN	Tamil Nadu	8.784	77.395	10
+Algarrobo		CO	Magdalena Department	10.187	-74.575	10
+Alibon		GB	England	51.546	0.148	10
+Alotau		PG	Milne Bay Province	-10.315	150.457	10
+Al Wafrah		KW	Al Aḩmadī	28.639	47.931	10
+Altusried		DE	Bavaria	47.804	10.214	10
+Allipura		IN	Karnataka	13.488	77.459	10
+Aleksandrov Gay		RU	Saratov Oblast	50.142	48.569	10
+Alakak		CN	Xinjiang	47.745	87.498	10
+Al Barakāt		LY	Ghat	24.894	10.183	10
+Alcàsser		ES	Valencia	39.368	-0.444	10
+Al Matlīn		TN	Bizerte Governorate	37.245	10.050	10
+Alholm		DK	Zealand	54.665	11.723	10
+Alfonsine		IT	Emilia-Romagna	44.508	12.037	10
+Alamosa		US	Colorado	37.469	-105.870	10
+Alūr		IN	Kerala	10.603	76.096	10
+Altenberge		DE	North Rhine-Westphalia	52.050	7.467	10
+Al Kiremit al ‘Arakiyyīn		SD	Al Jazirah	14.348	32.944	10
+Alleur		BE	Wallonia	50.675	5.513	10
+Alachua		US	Florida	29.752	-82.425	10
+Alekseyevskoye		RU	Tatarstan Republic	55.307	50.119	10
+Altenholz		DE	Schleswig-Holstein	54.398	10.128	10
+Alto Piquiri		BR	Paraná	-24.028	-53.441	10
+Al M’aziz		MA	Rabat-Salé-Kénitra	33.671	-6.316	10
+Alcochete		PT	Setúbal	38.755	-8.961	10
+Albisola Superiore		IT	Liguria	44.339	8.510	10
+Alagappapuram		IN	Tamil Nadu	8.147	77.541	10
+Alenquer		PT	Lisbon	39.053	-9.009	10
+Alapa		NG	Oyo State	8.617	4.383	10
+Alfaro		ES	La Rioja	42.180	-1.750	10
+Al Khaḑrā’		LY	Al Marqab	32.444	13.767	10
+Almoloya del Río		MX	México	19.160	-99.489	10
+Älmhult		SE	Kronoberg	56.551	14.138	9
+Alfonso		PH	Calabarzon	14.141	120.854	9
+Altopascio		IT	Tuscany	43.816	10.677	9
+Al Ghanţū		SY	Homs	34.822	36.696	9
+Ālappākkam		IN	Tamil Nadu	12.676	79.995	9
+Alcanar		ES	Catalonia	40.543	0.481	9
+Altdorf		CH	Uri	46.880	8.644	9
+Alberobello		IT	Apulia	40.784	17.236	9
+Al Karāmah		JO	Balqa	31.954	35.580	9
+Al Mazār al Janūbī		JO	Karak	31.067	35.695	9
+Al Masallamiyya		SD	Al Jazirah	14.575	33.337	9
+Álamos		MX	Sonora	27.030	-108.939	9
+Alcoa		US	Tennessee	35.790	-83.974	9
+Alsbach-Hähnlein		DE	Hesse	49.739	8.596	9
+Alwa Tirunagari		IN	Tamil Nadu	8.606	77.940	9
+Älta		SE	Stockholm	59.267	18.183	9
+Alauca		HN	El Paraíso Department	13.850	-86.683	9
+Alberti		AR	Buenos Aires	-35.032	-60.280	9
+Al Mindak		SA	Al Bahah Region	20.159	41.283	9
+Altamirano		MX	Chiapas	16.734	-92.039	9
+Alcácer do Sal		PT	Setúbal	38.373	-8.514	9
+Aliquippa		US	Pennsylvania	40.637	-80.240	9
+‘Alāqahdārī Dīshū		AF	Helmand	30.432	63.298	9
+Alma		US	Michigan	43.379	-84.660	9
+Al Arţāwīyah		SA	Riyadh Region	26.504	45.348	9
+Al Bardīyah		LY	Al Butnan	31.756	25.085	9
+Ally Land		KY		19.341	-81.119	9
+Alcalá		CO	Valle del Cauca Department	4.675	-75.782	9
+Al Qbab		MA	Beni Mellal-Khenifra	32.741	-5.520	9
+Al Jubayl		SA	Eastern Province	25.400	49.650	9
+Al Qārah		SA	Eastern Province	25.417	49.667	9
+Aliabad		AZ	Zaqatala District	41.483	46.635	9
+Alvorada		BR	Tocantins	-12.480	-49.125	9
+Alsbach		DE	Hesse	49.741	8.623	9
+Alfredton		AU	Victoria	-37.567	143.817	9
+Alexandria		US	Kentucky	38.960	-84.388	9
+Al Khaḑir		PS	West Bank	31.694	35.167	9
+Alikherva		IN	Gujarat	22.281	73.718	9
+Alcala		PH	Ilocos	15.847	120.524	9
+Alkhan-Yurt		RU	Chechnya	43.232	45.572	9
+Alella		ES	Catalonia	41.494	2.295	9
+Álvaro Obregón		MX	Michoacán	19.825	-101.039	9
+Altlandsberg		DE	Brandenburg	52.565	13.728	9
+Alvarado		CO	Tolima Department	4.568	-74.952	9
+Alajärvi		FI	South Ostrobothnia	63.000	23.817	9
+Alajärvi	Alajaervi	FI	South Ostrobothnia	63.000	23.817	9
+Almirante		PA	Bocas del Toro Province	9.301	-82.402	9
+Al Jafr		SA	Eastern Province	25.377	49.722	9
+Al-Bi‘na		IL	Northern District	32.930	35.271	9
+Alaior		ES	Balearic Islands	39.930	4.140	9
+Al Madam		AE	Sharjah	24.974	55.778	9
+Al ‘Uyaynah		SA	Riyadh Region	24.907	46.385	9
+Aldrich Garden		HK	Eastern District	22.281	114.229	9
+Alvesta		SE	Kronoberg	56.899	14.556	9
+Alicante		PH	Western Visayas	10.897	123.019	9
+Alondra Park		US	California	33.889	-118.331	9
+Almagro		ES	Castille-La Mancha	38.889	-3.711	9
+Alfonso Castañeda		PH	Cagayan Valley	15.801	121.305	9
+Alashankou		CN	Xinjiang	45.170	82.570	9
+Alliance		US	Nebraska	42.102	-102.872	9
+Albro Lake		CA	Nova Scotia	44.684	-63.581	9
+Alpendurada		PT	Porto	41.089	-8.246	8
+Alvorada do Norte		BR	Goiás	-14.481	-46.492	8
+Alderwood Manor		US	Washington	47.808	-122.261	8
+Alnwick		GB	England	55.413	-1.706	8
+Alto Jequitibá		BR	Minas Gerais	-20.428	-41.965	8
+Al Hitmī		QA	Baladiyat ad Dawhah	25.285	51.546	8
+Al Wadī‘ah		SA	Najran Region	17.058	47.089	8
+Alagāpuram		IN	Tamil Nadu	11.887	78.918	8
+Algester		AU	Queensland	-27.613	153.032	8
+Alpuyeca		MX	Morelos	18.742	-99.260	8
+Algermissen		DE	Lower Saxony	52.253	9.969	8
+Al Abraq		LY	Al Jabal al Akhdar	32.790	22.000	8
+Almargem		PT	Lisbon	38.845	-9.273	8
+Albion		US	Michigan	42.243	-84.753	8
+Althengstett		DE	Baden-Wurttemberg	48.723	8.794	8
+Altos de San Francisco		PA	Panamá Oeste Province	8.862	-79.790	8
+Alangalang		PH	Eastern Visayas	11.206	124.847	8
+Alupka		UA	Crimea	44.420	34.045	8
+Alejal		PH	Davao Region	7.384	125.660	8
+Alexandria		AU	New South Wales	-33.900	151.200	8
+Allersberg		DE	Bavaria	49.251	11.237	8
+Alamo Heights		US	Texas	29.485	-98.466	8
+Al Jubaylah		SA	Riyadh Region	24.911	46.447	8
+Alfei Menasheh		PS	West Bank	32.173	35.012	8
+Aleksandrovskoye		RU	Tomsk Oblast	56.741	85.391	8
+Albergaria-a-Velha		PT	Aveiro	40.693	-8.480	8
+Almyrós		GR	Thessaly	39.182	22.759	8
+Alpiarça		PT	Santarém	39.257	-8.582	8
+Altar		MX	Sonora	30.716	-111.838	8
+Alvear		AR	Corrientes	-29.097	-56.550	8
+Alabat		PH	Calabarzon	14.101	122.013	8
+Alamelumangapuram		IN	Tamil Nadu	12.942	79.187	8
+Al Ritchie		CA	Saskatchewan	50.442	-104.585	8
+Alta Habana		CU	Havana	23.063	-82.395	8
+Alexander Heights		AU	Western Australia	-31.828	115.865	8
+Alāwalpur		IN	Punjab	31.432	75.656	8
+Altrip		DE	Rheinland-Pfalz	49.436	8.495	8
+Alosso-II		CI	Comoé District	5.564	-3.500	8
+Alguazas		ES	Murcia	38.054	-1.251	8
+Alto Paraguai		BR	Mato Grosso	-14.514	-56.483	8
+Al Hudaiba		AE	Dubai	25.242	55.278	8
+Albano Sant'Alessandro		IT	Lombardy	45.688	9.767	8
+Alkhan-Churt		RU	Ingushetiya Republic	43.352	44.787	8
+Albertina		ZA	Western Cape	-34.205	21.580	8
+Alik Ghund		PK	Balochistan	30.490	67.522	8
+Alīgarh		IN	Rajasthan	25.965	76.083	8
+Ali-Yurt		RU	Ingushetiya Republic	43.142	44.852	8
+Aldingen		DE	Baden-Wurttemberg	48.100	8.700	8
+Allen		PH	Eastern Visayas	12.501	124.285	8
+Almodóvar del Río		ES	Andalusia	37.811	-5.020	7
+Almussafes		ES	Valencia	39.283	-0.417	7
+Almodôvar		PT	Beja	37.513	-8.060	7
+Alto Rio Novo		BR	Espírito Santo	-19.056	-41.017	7
+Alamādi		IN	Tamil Nadu	13.209	80.110	7
+Altsasu		ES	Navarre	42.900	-2.165	7
+Al ‘Alamayn		EG	Matruh	30.830	28.955	7
+Al Jarādīyah		SA	Jazan Region	16.579	42.912	7
+Al Quwayrah		JO	Ma’an	29.800	35.312	7
+Albbruck		DE	Baden-Wurttemberg	47.591	8.130	7
+Al Muwayh		SA	Mecca Region	22.433	41.758	7
+Aldenhoven		DE	North Rhine-Westphalia	50.900	6.283	7
+Albertville		US	Minnesota	45.238	-93.654	7
+Al Mahbas		EH		27.414	-9.048	7
+Altoona		US	Wisconsin	44.805	-91.443	7
+Alimodian		PH	Western Visayas	10.821	122.431	7
+Altadore		CA	Alberta	51.017	-114.103	7
+Altomünster		DE	Bavaria	48.388	11.257	7
+Alor Merah		MY	Kedah	6.167	100.383	7
+Al Qaţrūn		LY	Murzuq District	24.951	14.649	7
+Alhandra		PT	Lisbon	38.927	-9.009	7
+Ālāndurai		IN	Tamil Nadu	10.953	76.790	7
+Alfdorf		DE	Baden-Wurttemberg	48.844	9.719	7
+Altach		AT	Vorarlberg	47.354	9.652	7
+Alpestre		BR	Rio Grande do Sul	-27.249	-53.035	7
+Altofonte		IT	Sicily	38.043	13.294	7
+Al Qaţrānah		JO	Karak	31.251	36.049	7
+Alzamay		RU	Irkutsk Oblast	55.556	98.664	7
+Allensbach		DE	Baden-Wurttemberg	47.715	9.071	7
+Alta Sierra		US	California	35.731	-118.554	7
+Alpirsbach		DE	Baden-Wurttemberg	48.345	8.402	7
+Al Mulaydā’		SA	Al-Qassim Region	26.318	43.785	7
+Alexandria		GB	Scotland	55.994	-4.586	7
+Alcester		GB	England	52.217	-1.867	7
+Alfredo Vasconcelos		BR	Minas Gerais	-21.145	-43.777	7
+Alvār-e Pā’īn		IR	East Azerbaijan	38.145	46.147	7
+Alta Sierra		US	California	39.142	-121.054	7
+Alpercata		BR	Minas Gerais	-18.990	-41.990	7
+Almodóvar del Campo		ES	Castille-La Mancha	38.709	-4.179	7
+Al Yāsīnīyah		EG	Beheira	30.950	30.067	7
+Al Hadā		SA	Mecca Region	21.359	40.280	7
+Allard		CA	Alberta	53.400	-113.527	7
+Allambie Heights		AU	New South Wales	-33.767	151.250	7
+Allendale		US	New Jersey	41.041	-74.129	7
+Alagoinha do Piauí		BR	Piauí	-7.010	-40.938	7
+Allières-et-Risset		FR	Auvergne-Rhône-Alpes	45.099	5.679	7
+Albion Park Rail		AU	New South Wales	-34.566	150.792	7
+Al Qurayyā		SY	Suwayda	32.543	36.598	7
+Allenton		NZ	Canterbury	-43.888	171.740	7
+Altaneira		BR	Ceará	-7.002	-39.741	7
+Albert Park/Radisson Heights		CA	Alberta	51.043	-113.996	7
+Alter do Chão		BR	Pará	-2.504	-54.953	7
+Al Khabaisi		AE	Dubai	25.266	55.334	7
+Alohungari		GM	Upper River	13.317	-14.233	7
+Altamirano		MX	Chiapas	16.883	-92.150	7
+Alba Posse		AR	Misiones	-27.569	-54.684	7
+Alcalà de Xivert		ES	Valencia	40.300	0.233	7
+Aldona		IN	Goa	15.593	73.875	7
+Alūr		IN	Karnataka	12.978	75.991	7
+Alberta Avenue		CA	Alberta	53.567	-113.483	7
+Albeşti		RO	Botoșani County	47.700	27.067	7
+Alifakı		TR	Mersin	36.883	34.995	7
+Almas		BR	Tocantins	-11.574	-47.170	7
+Altentreptow		DE	Mecklenburg-Vorpommern	53.693	13.256	6
+Al Markaz		SA	Eastern Province	25.400	49.733	6
+Al Mughrāqah		PS	Gaza Strip	31.466	34.412	6
+Altamira do Maranhão		BR	Maranhão	-4.166	-45.465	6
+Altbach		DE	Baden-Wurttemberg	48.723	9.381	6
+Altenkirchen		DE	Rheinland-Pfalz	50.686	7.642	6
+Algrange		FR	Grand Est	49.363	6.051	6
+Alambari		BR	São Paulo	-23.551	-47.899	6
+Almus		TR	Tokat Province	40.376	36.904	6
+Alevūr		IN	Karnataka	13.310	74.789	6
+Alakurtti		RU	Murmansk	66.967	30.349	6
+Albaida		ES	Valencia	38.838	-0.517	6
+Alpicat		ES	Catalonia	41.666	0.556	6
+Al Ḩamrā’		JO	Mafraq	32.440	36.153	6
+Alnashi		RU	Udmurtiya Republic	56.187	52.479	6
+Alūksne		LV	Alūksne Municipality	57.422	27.047	6
+Albiate		IT	Lombardy	45.655	9.250	6
+Albuñol		ES	Andalusia	36.792	-3.205	6
+Aljubarrota		PT	Leiria	39.567	-8.929	6
+Alagón		ES	Aragon	41.770	-1.119	6
+Alkimos		AU	Western Australia	-31.630	115.686	6
+Alecrim		BR	Rio Grande do Sul	-27.655	-54.764	6
+Allangbakro		CI	Lacs District	6.753	-4.412	6
+Aldana		CO	Nariño	0.883	-77.701	6
+Alhama de Granada		ES	Andalusia	37.007	-3.990	6
+Alto Horizonte		BR	Goiás	-14.196	-49.339	6
+Alsózsolca		HU	Borsod-Abaúj-Zemplén	48.070	20.880	6
+Albert Park		AU	Victoria	-37.841	144.952	6
+Albion		US	New York	43.246	-78.194	6
+Alpu		TR	Eskişehir	39.769	30.961	6
+Al Muţayrifī		SA	Eastern Province	25.479	49.558	6
+Alpine		US	Texas	30.359	-103.662	6
+Alsemberg		BE	Flanders	50.741	4.338	6
+Albavilla		IT	Lombardy	45.800	9.185	6
+Alderley		AU	Queensland	-27.426	153.001	6
+Alegria		PH	Caraga	9.467	125.577	6
+Alt-Sanitz		DE	Mecklenburg-Vorpommern	53.814	13.588	6
+Aljezur		PT	Faro	37.317	-8.801	6
+Alto Boa Vista		BR	Mato Grosso	-11.674	-51.379	6
+Alacranes		CU	Matanzas Province	22.767	-81.568	6
+Alexandra		NZ	Otago	-45.248	169.370	6
+Al Manāmah		AE	Ajman	25.330	56.022	6
+Albeştii Pământeni		RO	Arges	45.207	24.668	6
+Alegria		PH	Eastern Visayas	12.398	124.326	6
+Alto Caparaó		BR	Minas Gerais	-20.444	-41.871	6
+Almazán		ES	Castille and León	41.486	-2.531	6
+Ålsgårde		DK	Capital Region	56.076	12.540	6
+Allendorf		DE	Hesse	51.030	8.672	6
+Álvaro Obregón		MX	Chiapas	14.923	-92.378	6
+Alphington		AU	Victoria	-37.783	145.033	6
+Alness		GB	Scotland	57.696	-4.255	6
+Albeşti-Paleologu		RO	Prahova	44.950	26.217	6
+Algar		ES	Murcia	37.647	-0.867	6
+Ala-Malmi		FI	Uusimaa	60.248	25.013	6
+Altınyayla		TR	Sivas	39.272	36.751	6
+Algodonales		ES	Andalusia	36.880	-5.405	6
+Almenno San Salvatore		IT	Lombardy	45.750	9.597	6
+AlSayid Tribe		IL	Southern District	31.283	34.915	6
+Alstonville		AU	New South Wales	-28.842	153.440	6
+Almè		IT	Lombardy	45.739	9.616	6
+Allawah		AU	New South Wales	-33.973	151.114	6
+Alcalá de los Gazules		ES	Andalusia	36.462	-5.724	6
+Al Kittah		JO	Jerash	32.277	35.841	6
+Almacelles		ES	Catalonia	41.732	0.437	6
+Alburquerque		ES	Extremadura	39.221	-7.002	6
+Altenkunstadt		DE	Bavaria	50.125	11.250	6
+Ālappākkam		IN	Tamil Nadu	11.599	79.719	6
+Ala Moana		US	Hawaii	21.292	-157.843	6
+Alcantil		BR	Paraíba	-7.744	-36.056	6
+Altud		RU	Kabardino-Balkariya Republic	43.722	43.866	6
+Alma		US	Arkansas	35.478	-94.222	6
+Altkirch		FR	Grand Est	47.624	7.240	6
+Alkmaar		SR	Commewijne District	5.849	-55.018	6
+Alubarén		HN	Francisco Morazán Department	13.796	-87.469	6
+Alton North (historical)		US	Texas	26.295	-98.304	6
+Altınkum		TR	Aydın	37.358	27.288	6
+Al Ju‘aymah		SA	Eastern Province	26.750	49.905	6
+Algona		US	Iowa	43.070	-94.233	5
+Al Fukhkhārī		PS	Gaza Strip	31.293	34.331	5
+Albanvale		AU	Victoria	-37.746	144.769	5
+Alkhazurovo		RU	Chechnya	43.064	45.651	5
+Albert Falls		ZA	KwaZulu-Natal	-29.440	30.433	5
+Alezio		IT	Apulia	40.062	18.057	5
+Allariz		ES	Galicia	42.190	-7.802	5
+Albeşti		RO	Mureș County	46.233	24.850	5
+Allmannsdorf		DE	Baden-Wurttemberg	47.680	9.204	5
+Aljustrel		PT	Beja	37.878	-8.165	5
+Ala		IT	Trentino-Alto Adige	45.761	11.005	5
+Albury		AU	New South Wales	-36.075	146.924	5
+Alcalá del Valle		ES	Andalusia	36.904	-5.172	5
+Alvorada do Gurguéia		BR	Piauí	-8.448	-43.867	5
+Albissola Marina		IT	Liguria	44.329	8.503	5
+Aldergrove		CA	Alberta	53.517	-113.641	5
+Altlußheim		DE	Baden-Wurttemberg	49.302	8.499	5
+Altendorf		CH	Schwyz	47.190	8.838	5
+Alvor		PT	Faro	37.130	-8.592	5
+Albizzate		IT	Lombardy	45.727	8.803	5
+Ālūnī		IR	Chaharmahal and Bakhtiari	31.553	51.060	5
+Algyő		HU	Csongrád	46.335	20.208	5
+Alameda		ES	Andalusia	37.209	-4.659	5
+Aldama		MX	Tabasco	18.241	-93.351	5
+Al Khinzīrah		JO	Karak	31.051	35.606	5
+Aliança do Tocantins		BR	Tocantins	-11.306	-48.936	5
+Altos del Rosario		CO	Bolívar	8.792	-74.166	5
+Almadina		BR	Bahia	-14.705	-39.637	5
+Alpnach		CH	Obwalden	46.942	8.272	5
+Al Fuwayliq		SA	Al-Qassim Region	26.444	43.252	5
+Alpatovo		RU	Chechnya	43.703	45.242	5
+Alivéri		GR	Central Greece	38.417	24.033	5
+Albertson		US	New York	40.773	-73.643	5
+Alva		US	Oklahoma	36.805	-98.667	5
+Altenberg		DE	Saxony	50.766	13.753	5
+Alnif		MA	Drâa-Tafilalet	31.114	-5.172	5
+Altavilla Milicia		IT	Sicily	38.038	13.549	5
+Al Wukayr		QA	Al Wakrah	25.151	51.537	5
+Alto Vista		AW		12.570	-70.019	5
+Altenbeken		DE	North Rhine-Westphalia	51.765	8.942	5
+Alcarràs		ES	Catalonia	41.567	0.517	5
+Alae		PH	Northern Mindanao	8.424	124.813	5
+Ali Pur		PK	Punjab	28.516	70.123	5
+Ali-Berdukovskiy		RU	Karachayevo-Cherkesiya Republic	43.990	41.742	5
+Al Machouar - Stinia		MA	Fes-Meknes	33.885	-5.556	5
+Alessano		IT	Apulia	39.894	18.332	5
+Algarrobo		ES	Andalusia	36.774	-4.040	5
+Allegan		US	Michigan	42.529	-85.855	5
+AL Twar Second		AE	Dubai	25.263	55.380	5
+Alexandria		US	Indiana	40.263	-85.676	5
+Almonte		CA	Ontario	45.230	-76.196	5
+Alto del Carmen		CL	Atacama	-28.759	-70.487	5
+Almenara		ES	Valencia	39.750	-0.217	5
+Alcanede		PT	Santarém	39.415	-8.822	5
+Alto Salaverry		PE	La Libertad	-8.187	-78.986	5
+Almese-Rivera		IT	Piedmont	45.119	7.401	5
+Altınsu		TR	Hakkâri	37.322	44.552	5
+Al Madakisha		YE	Laḩij	13.237	44.406	5
+Alcocéber		ES	Valencia	40.251	0.284	5
+Alamada		PH	Soccsksargen	7.375	124.555	5
+Älvsbyn		SE	Norrbotten	65.676	21.002	5
+Alsónémedi		HU	Pest County	47.315	19.158	5
+Al Ḩulwah		SA	Riyadh Region	23.439	46.788	5
+Alcantarilha		PT	Faro	37.130	-8.346	5
+Albuera		PH	Eastern Visayas	10.916	124.695	5
+Alfacar		ES	Andalusia	37.237	-3.568	5
+Alaudiā		IN	Jharkhand	23.686	84.733	5
+Alua		PH	Central Luzon	15.312	120.894	5
+Alahärmä		FI	South Ostrobothnia	63.248	22.855	5
+Alahärmä	Alahaermae	FI	South Ostrobothnia	63.248	22.855	5
+Alveringem		BE	Flanders	51.012	2.711	5
+Allmersbach im Tal		DE	Baden-Wurttemberg	48.907	9.468	5
+Alhendín		ES	Andalusia	37.109	-3.646	5
+Álvaro de Carvalho		BR	São Paulo	-22.089	-49.719	5
+Almensilla		ES	Andalusia	37.311	-6.110	5
+Alba de Tormes		ES	Castille and León	40.827	-5.512	5
+Almadén		ES	Castille-La Mancha	38.775	-4.832	5
+Altınözü		TR	Hatay	36.116	36.248	5
+Altınözü	Altinoezue	TR	Hatay	36.116	36.248	5
+Alheim		DE	Hesse	51.033	9.667	5
+Altshausen		DE	Baden-Wurttemberg	47.933	9.533	5
+Albrighton		GB	England	52.636	-2.280	5
+Almino Afonso		BR	Rio Grande do Norte	-6.152	-37.766	5
+Almoloya		MX	Hidalgo	19.704	-98.404	5
+Altenstadt		DE	Bavaria	48.160	10.114	5
+Allahou-Bazi		CI	Sassandra-Marahoue	7.035	-5.533	5
+Altos		PY	Cordillera Department	-25.263	-57.254	5
+Alto da Maia		PT	Porto	41.211	-8.566	5
+Älvängen		SE	Västra Götaland	57.959	12.123	5
+Alto Boquete		PA	Chiriquí Province	8.736	-82.433	5
+Allershausen		DE	Bavaria	48.433	11.600	5
+Alejandro Roca		AR	Cordoba	-33.353	-63.717	5
+Alva		GB	Scotland	56.153	-3.805	5
+Alaró		ES	Balearic Islands	39.704	2.792	5
+Altenstadt an der Waldnaab		DE	Bavaria	49.716	12.160	5
+Altenmarkt im Pongau		AT	Salzburg	47.383	13.417	5
+Alto Lucero		MX	Veracruz	19.624	-96.734	5
+Al Judayyidah		PS	West Bank	32.335	35.301	5
+Alcala		PH	Cagayan Valley	17.902	121.656	5
+Alicedale		ZA	Eastern Cape	-33.319	26.091	5
+Alegrete do Piauí		BR	Piauí	-7.243	-40.860	5
+Alcains		PT	Castelo Branco	39.916	-7.457	5
+Alangilan		PH	Central Visayas	9.279	122.879	5
+Alagdiha		IN	Jharkhand	23.733	86.453	5
+Altmünster		AT	Upper Austria	47.902	13.764	5
+Altmünster	Altmuenster	AT	Upper Austria	47.902	13.764	5
+Almas		ST	São Tomé Island	0.299	6.745	5
+Alexandra Headland		AU	Queensland	-26.672	153.101	5
+Alegria		PH	Caraga	8.507	126.012	5
+Altamira		DO	Puerto Plata	19.677	-70.844	5
+Al Ḩawāmid		LY	Nalut	31.975	11.162	5
+Alfredo Marcondes		BR	São Paulo	-21.955	-51.413	5
+Allmendingen		DE	Baden-Wurttemberg	48.331	9.724	5
+Altedo		IT	Emilia-Romagna	44.671	11.490	5
+Alliste		IT	Apulia	39.948	18.090	5
+Albinea		IT	Emilia-Romagna	44.629	10.610	5
+Alcinópolis		BR	Mato Grosso do Sul	-18.324	-53.706	5
+Alpaslan		TR	Ağrı	39.230	42.860	5
+Aloja		LV	Limbaži Municipality	57.767	24.877	5
+Al Jīb		PS	West Bank	31.852	35.185	5
+Albeşti		RO	Arges	45.310	25.008	5
+Alunu		RO	Vâlcea County	45.017	23.817	4
+Alppila		FI	Uusimaa	60.190	24.943	4
+Alcantara		PH	Central Visayas	9.976	123.406	4
+Alibago		PH	Cagayan Valley	17.117	121.867	4
+Aladağ		TR	Adana	37.548	35.396	4
+Altes Hochschulviertel		DE	Lower Saxony	52.274	10.527	4
+Al Mazra‘ah ash Sharqīyah		PS	West Bank	32.000	35.282	4
+Alcover		ES	Catalonia	41.263	1.170	4
+Altdorf		DE	Baden-Wurttemberg	48.631	8.996	4
+Almenno San Bartolomeo		IT	Lombardy	45.739	9.581	4
+Alicia		PH	Central Visayas	9.895	124.442	4
+Alcanena		PT	Santarém	39.459	-8.669	4
+Alderley Edge		GB	England	53.304	-2.238	4
+Altheim		AT	Upper Austria	48.252	13.234	4
+Al Jīzah		JO	Amman	31.699	35.955	4
+Alosno		ES	Andalusia	37.549	-7.115	4
+Albion		AU	Victoria	-37.780	144.817	4
+Aldersbach		DE	Bavaria	48.590	13.090	4
+Albershausen		DE	Baden-Wurttemberg	48.691	9.565	4
+Alei Zahav		PS	West Bank	32.072	35.063	4
+Alíartos		GR	Central Greece	38.367	23.100	4
+Althütte		DE	Baden-Wurttemberg	48.916	9.570	4
+Algaida		ES	Balearic Islands	39.559	2.895	4
+Algarinejo		ES	Andalusia	37.325	-4.159	4
+Almogía		ES	Andalusia	36.825	-4.541	4
+Aleksandriya		RU	Stavropol Kray	45.095	43.246	4
+Altenmarkt		DE	Bavaria	47.780	12.136	4
+Altona		CA	Manitoba	49.105	-97.560	4
+Alanib		PH	Northern Mindanao	8.028	124.986	4
+Alekseyevskaya		RU	Volgograd Oblast	50.291	42.185	4
+Alvide		PT	Lisbon	38.715	-9.424	4
+Allston/Brighton		US	Massachusetts	42.356	-71.142	4
+Alturas		US	Florida	27.872	-81.715	4
+Aldama		MX	Guanajuato	20.817	-101.315	4
+Allendorf an der Lahn		DE	Hesse	50.551	8.620	4
+Aldan		US	Pennsylvania	39.922	-75.288	4
+Albania		CO	Caquetá	1.329	-75.878	4
+Alvorada de Minas		BR	Minas Gerais	-18.736	-43.365	4
+Altınyayla		TR	Burdur	36.997	29.546	4
+Almazna		UA	Luhansk	48.520	38.580	4
+Albese Con Cassano		IT	Lombardy	45.795	9.164	4
+Altenheim		DE	Baden-Wurttemberg	48.465	7.818	4
+Alten Buseck		DE	Hesse	50.622	8.753	4
+‘Alāmardasht		IR	Fars	27.625	52.998	4
+Al ‘Awjā		PS	West Bank	31.951	35.468	4
+Alfred		US	New York	42.254	-77.791	4
+Allendorf an der Lumda		DE	Hesse	50.677	8.821	4
+Algonac		US	Michigan	42.619	-82.532	4
+Albairate		IT	Lombardy	45.420	8.937	4
+Alpine Place		CA	Manitoba	49.853	-97.100	4
+Aldeia Nova		PT	Beja	37.926	-7.408	4
+Aleksandro-Nevskiy		RU	Ryazan Oblast	53.475	40.210	4
+Alianza Real		MX	Nuevo León	25.851	-100.383	4
+Alvarado		US	Texas	32.407	-97.212	4
+Aleksandrovka		RU	Kabardino-Balkariya Republic	43.494	43.648	4
+Algeciras		PH	Mimaropa	11.415	120.817	4
+Aleksandrovskaya		RU	St. Petersburg	60.052	29.979	4
+Albina		SR	Marowijne District	5.498	-54.055	4
+Alupay		PH	Calabarzon	13.847	121.307	4
+Álvares Florence		BR	São Paulo	-20.321	-49.911	4
+Altafulla		ES	Catalonia	41.143	1.373	4
+Alvarenga		BR	Minas Gerais	-19.417	-41.729	4
+Alekseyevka		RU	Bashkortostan Republic	54.850	55.233	4
+Alitagtag		PH	Calabarzon	13.864	121.004	4
+Alucra		TR	Giresun	40.320	38.764	4
+Alcoentre		PT	Lisbon	39.209	-8.960	4
+Alexandria		US	Alabama	33.774	-85.886	4
+Alfhausen		DE	Lower Saxony	52.502	7.955	4
+Allen Lane		US	Pennsylvania	40.056	-75.197	4
+Alquerías		ES	Murcia	38.012	-1.031	4
+Alto Alegre		BR	São Paulo	-21.581	-50.164	4
+Al ‘Awinat		LY	Ghat	25.781	10.561	4
+Altınova		TR	Yalova	40.695	29.510	4
+Alpoyeca		MX	Guerrero	17.671	-98.510	4
+Allakro		CI	Comoé District	5.294	-2.891	4
+Albota de Jos		RO	Arges	44.767	24.833	4
+Alquerías del Niño Perdido		ES	Valencia	39.895	-0.129	4
+Alfeizerão		PT	Leiria	39.500	-9.103	4
+Aldlân-Oost		NL	Friesland	53.189	5.828	4
+Altenmünster		DE	Bavaria	48.465	10.591	4
+Alékro		CI	Vallée du Bandama District	7.965	-5.530	4
+Al Qaşr		JO	Karak	31.314	35.744	4
+Alsike		SE	Uppsala	59.753	17.773	4
+Alford		GB	England	53.259	0.176	4
+Albia		US	Iowa	41.027	-92.806	4
+Aljojuca		MX	Puebla	19.099	-97.530	4
+Alibunar		RS	Vojvodina	45.081	20.966	4
+Allevard		FR	Auvergne-Rhône-Alpes	45.394	6.075	4
+Albrechtice		CZ	Moravian-Silesian Region	49.786	18.524	4
+Alhadas		PT	Coimbra	40.186	-8.791	4
+Ālanī		IR	Ardabil Province	38.440	47.728	4
+Alim		PH	Western Visayas	9.565	122.488	4
+Algood		US	Tennessee	36.196	-85.449	4
+Aluminé		AR	Neuquen	-39.237	-70.920	4
+‘Ali ‘Addé		DJ	Ali Sabieh	11.133	42.886	4
+Al Murqāb		KW	Al Asimah	29.366	47.978	4
+Alzate Brianza		IT	Lombardy	45.770	9.182	4
+Al Karmil		PS	West Bank	31.423	35.133	4
+Althofen		AT	Carinthia	46.873	14.474	4
+Aluniş		RO	Prahova	45.200	25.867	4
+Alto del Espino		PA	Panamá Oeste Province	8.847	-79.841	4
+Al Jiftlik		PS	West Bank	32.141	35.487	4
+Alaçatı		TR	İzmir Province	38.282	26.375	4
+Altunhisar		TR	Niğde Province	37.992	34.373	4
+Alferrarede		PT	Santarém	39.483	-8.167	4
+Alegria		BR	Rio Grande do Sul	-27.833	-54.061	4
+Allacapan		PH	Cagayan Valley	18.226	121.556	4
+Allumiere		IT	Lazio	42.158	11.904	4
+Alpaslan		TR	Ağrı	39.711	43.052	4
+Altamira do Paraná		BR	Paraná	-24.797	-52.713	4
+Alldays		ZA	Limpopo	-22.664	29.093	4
+Alnwick		CA	New Brunswick	47.216	-65.181	4
+Aledo		US	Illinois	41.200	-90.749	4
+Alcorisa		ES	Aragon	40.892	-0.381	4
+Álvaro Obregón		MX	Oaxaca	16.298	-95.084	4
+Al Jafr		JO	Ma’an	30.318	36.178	4
+Alakol		AZ	Tovuz District	40.907	45.770	4
+Almenar		ES	Catalonia	41.796	0.568	4
+Alma		US	Georgia	31.539	-82.462	4
+Alvechurch		GB	England	52.352	-1.965	4
+Albersdorf		DE	Schleswig-Holstein	54.145	9.287	4
+Alia		IT	Sicily	37.779	13.714	4
+Al-Juwain		SA	Jazan Region	17.538	42.850	4
+Albalat dels Sorells		ES	Valencia	39.544	-0.346	3
+Aldergrove East		CA	British Columbia	49.056	-122.455	3
+Allennes-les-Marais		FR	Hauts-de-France	50.538	2.954	3
+Altair		BR	São Paulo	-20.524	-49.059	3
+Alife		IT	Campania	41.326	14.334	3
+Allassac		FR	New Aquitaine	45.258	1.476	3
+Altavista		US	Virginia	37.112	-79.286	3
+Aldgate		AU	South Australia	-35.017	138.733	3
+Albeşti		RO	Constanța County	43.800	28.417	3
+Alfonso G. Calderón (Poblado Siete)		MX	Sinaloa	26.065	-109.020	3
+Albert Town		JM	Trelawny Parish	18.294	-77.542	3
+Albalat de la Ribera		ES	Valencia	39.200	-0.383	3
+Albuixech		ES	Valencia	39.550	-0.317	3
+Alohoré		CI	Comoé District	5.266	-3.439	3
+Alac		PH	Ilocos	15.988	120.806	3
+Allaire		FR	Brittany	47.637	-2.165	3
+Aledo		US	Texas	32.696	-97.602	3
+‘Alīābād		IR	Razavi Khorasan	36.367	59.668	3
+Alhama de Almería		ES	Andalusia	36.957	-2.569	3
+Almaguer North		PH	Cagayan Valley	16.350	121.093	3
+Alwernia		PL	Lesser Poland	50.061	19.540	3
+Alberschwende		AT	Vorarlberg	47.450	9.832	3
+Allinges		FR	Auvergne-Rhône-Alpes	46.335	6.463	3
+Altzayanca		MX	Tlaxcala	19.431	-97.796	3
+Alcolea del Río		ES	Andalusia	37.615	-5.667	3
+Al Sufouh		AE	Dubai	25.120	55.183	3
+Alfarràs		ES	Catalonia	41.817	0.583	3
+Alizai		PK	Khyber Pakhtunkhwa	33.536	70.346	3
+Alamo		US	Georgia	32.147	-82.778	3
+Alemanguan		PH	Mimaropa	10.612	119.327	3
+Alubijid		PH	Northern Mindanao	8.573	124.474	3
+Alejo Ledesma		AR	Cordoba	-33.605	-62.624	3
+Alicia		AR	Cordoba	-31.939	-62.464	3
+Alicia		PH	Zamboanga Peninsula	7.514	122.930	3
+Alekseyevskaya		RU	Krasnodar Krai	45.772	40.155	3
+Altavilla Irpina		IT	Campania	41.006	14.781	3
+Al Ḩamrīyah		AE	Sharjah	25.478	55.534	3
+Alling		DE	Bavaria	48.140	11.301	3
+Altenstadt		DE	Bavaria	47.824	10.875	3
+Albeşti		RO	Vaslui County	46.500	27.867	3
+Albertstadt		DE	Saxony	51.083	13.767	3
+Al Fandaqūmīyah		PS	West Bank	32.321	35.203	3
+Aluniş		RO	Mureș County	46.893	24.829	3
+‘Alīābād Gūneh		IR	Alborz Province	35.757	50.879	3
+Albion		MU	Black River	-20.208	57.408	3
+Altura		ES	Valencia	39.850	-0.517	3
+Ale Gyaung		MM	Yangon	16.589	95.868	3
+Alpine		CA	Ontario	43.424	-80.480	3
+Altstadt		DE	Mecklenburg-Vorpommern	53.628	11.416	3
+Alteglofsheim		DE	Bavaria	48.917	12.200	3
+Alphen		NL	North Brabant	51.482	4.958	3
+Allstedt		DE	Saxony-Anhalt	51.404	11.387	3
+Almoloya de Alquisiras		MX	México	18.867	-99.894	3
+Alon shvut		PS	West Bank	31.655	35.126	3
+Alepoú		GR	Ionian Islands	39.616	19.896	3
+Algona		US	Washington	47.279	-122.252	3
+Alexandru Vlăhuţă		RO	Vaslui County	46.417	27.633	3
+Alikalia		SL	Northern Province	9.154	-11.387	3
+Ala		CN	Gansu	34.625	102.887	3
+Aleksandrów		PL	Lublin	50.466	22.892	3
+Allouagne		FR	Hauts-de-France	50.532	2.512	3
+Allendale		US	South Carolina	33.008	-81.308	3
+Almaguer		CO	Cauca Department	1.915	-76.855	3
+Allenstown		AU	Queensland	-23.394	150.504	3
+Aloha Estates		CA	British Columbia	49.132	-122.686	3
+Algoma		US	Wisconsin	44.609	-87.433	3
+Alekseyevskaya		RU	Irkutsk Oblast	57.850	108.400	3
+Almaznyy		RU	Rostov	48.045	40.045	3
+Alfords Point		AU	New South Wales	-33.987	151.025	3
+Alabug		PH	Cagayan Valley	17.733	121.468	3
+Alto Feliz		BR	Rio Grande do Sul	-29.392	-51.312	3
+Altdöbern		DE	Brandenburg	51.650	14.033	3
+Alvignano		IT	Campania	41.244	14.337	3
+Alexandru Odobescu		RO	Călărași County	44.267	27.083	3
+Aleksandrovo		RS	Vojvodina	45.638	20.593	3
+Alcuéscar		ES	Extremadura	39.181	-6.229	3
+Alto Paraíso		BR	Paraná	-23.508	-53.728	3
+Altenglan		DE	Rheinland-Pfalz	49.550	7.467	3
+Alcoy		PH	Central Visayas	9.710	123.507	3
+Aliman		RO	Constanța County	44.183	27.850	3
+Alzingen		LU	Luxembourg	49.565	6.164	3
+Alvorninha		PT	Leiria	39.382	-9.037	3
+Alessandria della Rocca		IT	Sicily	37.568	13.453	3
+Al Ittiḩād		PS	West Bank	31.976	35.116	3
+Allendale		US	Maryland	39.290	-76.682	3
+Aldeno		IT	Trentino-Alto Adige	45.978	11.093	3
+Alicetown		NZ	Wellington Region	-41.208	174.890	3
+Almeria		PH	Eastern Visayas	11.620	124.382	3
+Aléa		GR	Peloponnese	37.455	22.421	3
+Almaş		RO	Arad County	46.283	22.233	3
+Algodão de Jandaíra		BR	Paraíba	-6.904	-36.008	3
+Albertina		BR	Minas Gerais	-22.201	-46.616	3
+Algoz		PT	Faro	37.163	-8.304	3
+Alguaire		ES	Catalonia	41.737	0.585	3
+Albinia		IT	Tuscany	42.503	11.210	3
+Albigowa		PL	Subcarpathia	50.014	22.224	3
+Alvinlândia		BR	São Paulo	-22.444	-49.763	3
+Alexandria		CA	Ontario	45.313	-74.637	3
+Alderton		US	Washington	47.170	-122.229	3
+Alikovo		RU	Chuvash Republic	55.738	46.755	3
+Alakhadzi		GE	Abkhazia	43.218	40.288	3
+Almere Duin		NL	Flevoland	52.342	5.141	3
+Álvaro Obregón		MX	Quintana Roo	18.299	-88.651	3
+Alur Pongsu		MY	Perak	5.033	100.583	3
+Albens		FR	Auvergne-Rhône-Alpes	45.788	5.945	3
+Alari-Isadan		NG	Ogun State	6.734	2.788	3
+Alrewas		GB	England	52.733	-1.750	3
+Alderholt		GB	England	50.912	-1.831	3
+Alexander		US	Arkansas	34.630	-92.441	3
+Alluminankro		CI	Lacs District	6.390	-5.073	3
+Albeni		RO	Gorj County	45.033	23.600	3
+Albigny-sur-Saône		FR	Auvergne-Rhône-Alpes	45.867	4.833	3
+Aldrans		AT	Tyrol	47.250	11.450	3
+Almaşu		RO	Sălaj County	46.945	23.130	3
+Alibunan		PH	Western Visayas	11.147	122.459	3
+Alsleben		DE	Saxony-Anhalt	51.702	11.676	3
+Albaredo d'Adige		IT	Veneto	45.319	11.278	3
+Alegria		PH	Western Visayas	10.643	123.084	3
+Alfara del Patriarca		ES	Valencia	39.550	-0.383	3
+Altagracia		NI	Rivas Department	11.566	-85.578	3
+Al Jaghbūb		LY	Al Butnan	29.743	24.517	3
+Alak		RU	Dagestan	42.618	46.146	3
+Allonnes		FR	Pays de la Loire	47.293	0.023	3
+Ålestrup		DK	North Denmark	56.695	9.493	3
+Alagoa		BR	Minas Gerais	-22.171	-44.642	3
+Alsting		FR	Grand Est	49.182	6.993	3
+Allandale A		ZA	Limpopo	-24.710	31.276	3
+Altavas		PH	Western Visayas	11.538	122.487	3
+Alabushevo		RU	Moscow Oblast	56.017	37.150	3
+Alburquerque		PH	Central Visayas	9.608	123.958	3
+Allendale		CA	Alberta	53.503	-113.505	3
+Almont		US	Michigan	42.921	-83.045	3
+Aloguinsan		PH	Central Visayas	10.222	123.548	3
+Almkerk		NL	North Brabant	51.771	4.960	3
+Alimono		PH	Western Visayas	11.185	122.713	3
+Al Raafah		AE	Umm Al Quwain	25.551	55.686	3
+Albeşti		RO	Ialomița County	44.533	27.133	3
+Alubijid		PH	Caraga	8.963	125.426	3
+Alakro		CI	Lacs District	7.064	-3.699	3
+Alison		CA	Ontario	43.365	-80.296	3
+Alsheim		DE	Rheinland-Pfalz	49.768	8.340	3
+Alhuey		MX	Sinaloa	25.378	-108.130	3
+Altayskiy		KZ	East Kazakhstan	50.246	82.363	3
+Albuccione		IT	Lazio	41.952	12.699	3
+Alimănești		RO	Olt	44.257	24.539	3
+Almoloya		MX	Hidalgo	20.023	-98.317	3
+Alveston		GB	England	51.588	-2.531	3
+Albany		US	Minnesota	45.630	-94.570	3
+Albelda de Iregua		ES	La Rioja	42.358	-2.473	3
+Aliang		PH	Calabarzon	14.283	120.883	3
+Albignano		IT	Lombardy	45.501	9.493	3
+Almendras		PH	Central Luzon	15.276	120.699	3
+Alfajayucan		MX	Querétaro	20.753	-100.220	3
+‘Alīābād		IR	Sistan and Baluchestan	27.200	60.722	3
+Alter do Chão		PT	Portalegre	39.197	-7.659	3
+Alpaco		PH	Central Visayas	10.244	123.683	3
+Alacaygan		PH	Western Visayas	10.840	123.058	3
+Altenbruch		DE	Lower Saxony	53.823	8.771	3
+Alfred		US	Maine	43.476	-70.718	3
+Alva		US	Florida	26.716	-81.610	3
+Alturas		US	California	41.487	-120.543	3
+Alden		US	New York	42.900	-78.492	3
+Alppila		FI	North Ostrobothnia	65.036	25.460	3
+Alata		FR	Corsica	41.976	8.742	3
+Alibug		PH	Mimaropa	12.229	121.228	3
+Alexandra		AU	Victoria	-37.191	145.711	3
+Ālū Kalāteh		IR	Golestan	36.894	54.488	3
+al-Kum		PS	West Bank	31.531	34.961	3
+Alcoitão		PT	Lisbon	38.734	-9.392	3
+Almedinilla		ES	Andalusia	37.439	-4.091	3
+Aldeanueva de Ebro		ES	La Rioja	42.229	-1.887	3
+Alcozauca de Guerrero		MX	Guerrero	17.463	-98.384	3
+Alad		PH	Mimaropa	12.617	122.248	3
+Alegria		PH	Central Visayas	9.729	123.340	3
+Alénya		FR	Occitanie	42.640	2.981	3
+Albias		FR	Occitanie	44.090	1.449	3
+Alchichica		MX	Puebla	19.434	-97.390	3
+All Saints		AG	Saint Peter Parish	17.067	-61.793	3
+Albat		UA	Crimea	44.629	33.869	3
+Alburtis		US	Pennsylvania	40.511	-75.603	3
+Aleksandrovskiy Zavod		RU	Zabaykalskiy (Transbaikal) Kray	50.926	117.937	3
+Al Lusaylī		AE	Dubai	24.931	55.475	3
+Alpbach		AT	Tyrol	47.399	11.944	3
+Albiolo		IT	Lombardy	45.806	8.939	3
+Alunda		SE	Uppsala	60.067	18.083	3
+Alvito		PT	Beja	38.256	-7.992	3
+Alamo		US	Tennessee	35.785	-89.117	2
+Alfred Cove		AU	Western Australia	-32.033	115.813	2
+Álftanes		IS	Capital Region	64.100	-22.017	2
+Alexeni		RO	Ialomița County	44.683	26.700	2
+Alfama		PT	Lisbon	38.711	-9.128	2
+Al Bādhān		PS	West Bank	32.259	35.332	2
+Al-Masayel		KW	Mubārak al Kabīr	29.239	48.089	2
+Alveslohe		DE	Schleswig-Holstein	53.790	9.915	2
+Alvdal		NO	Innlandet	62.108	10.631	2
+Alì Terme		IT	Sicily	38.005	15.423	2
+Al Lubban ash Sharqīyah		PS	West Bank	32.070	35.240	2
+Alyth		GB	Scotland	56.622	-3.230	2
+Alavieska		FI	North Ostrobothnia	64.167	24.300	2
+Alayao		PH	Bicol Region	14.282	122.552	2
+Almudévar		ES	Aragon	42.043	-0.581	2
+Altınüzüm		TR	Gaziantep	36.934	36.569	2
+Altınüzüm	Altinuezuem	TR	Gaziantep	36.934	36.569	2
+Aloleng		PH	Ilocos	16.131	119.782	2
+Al Burj		PS	West Bank	31.436	34.917	2
+Alfaro		MX	Guanajuato	21.147	-101.607	2
+Aliceville		US	Alabama	33.130	-88.151	2
+Aliamanu Makai		US	Hawaii	21.359	-157.919	2
+Alice River		AU	Queensland	-19.334	146.614	2
+Alangilanan		PH	Central Visayas	9.642	123.106	2
+Aldeanueva de la Vera		ES	Extremadura	40.127	-5.702	2
+Alfta		SE	Gävleborg	61.347	16.075	2
+Almásfüzitő		HU	Komárom-Esztergom	47.728	18.262	2
+Aldeburgh		GB	England	52.155	1.602	2
+Al Ghuwayrīyah		QA	Al Khor	25.829	51.246	2
+Allakro		CI	Comoé District	6.329	-4.548	2
+Altendiez		DE	Rheinland-Pfalz	50.367	7.983	2
+Al Mughayyir		PS	West Bank	32.019	35.348	2
+Alpera		ES	Castille-La Mancha	38.959	-1.231	2
+Albion		US	Indiana	41.396	-85.424	2
+Almorox		ES	Castille-La Mancha	40.234	-4.390	2
+Alfianello		IT	Lombardy	45.267	10.148	2
+Alistráti		GR	Central Macedonia	41.064	23.958	2
+Altamont		US	Illinois	39.062	-88.748	2
+‘Ālewa Heights		US	Hawaii	21.341	-157.848	2
+Alpha		US	New Jersey	40.667	-75.157	2
+Al Faqaa		AE	Abu Dhabi	24.712	55.670	2
+Alford		GB	Scotland	57.233	-2.703	2
+Alberite		ES	La Rioja	42.407	-2.439	2
+Ali Kamerli Mahallesi		TR	Iğdır	39.942	43.999	2
+Ål		NO	Buskerud	60.630	8.561	2
+Albaida del Aljarafe		ES	Andalusia	37.424	-6.167	2
+Alto de la Sierra		AR	Salta	-22.742	-62.498	2
+Albeștii Ungureni		RO	Arges	45.225	24.673	2
+Alcantara		PH	Mimaropa	12.259	122.054	2
+Alozaina		ES	Andalusia	36.727	-4.858	2
+Allex		FR	Auvergne-Rhône-Alpes	44.768	4.898	2
+Alor Janggus		MY	Kedah	6.174	100.312	2
+Alimpeşti		RO	Gorj County	45.083	23.800	2
+Alixan		FR	Auvergne-Rhône-Alpes	44.974	5.029	2
+Albuzzano		IT	Lombardy	45.187	9.274	2
+Alunda		SE	Uppsala	60.267	18.400	2
+Alderbury		GB	England	51.044	-1.734	2
+Allangigan Primero		PH	Ilocos	17.174	120.492	2
+Allhartsberg		AT	Lower Austria	48.026	14.790	2
+‘Alavīyeh		IR	Fars	28.581	53.767	2
+Ālīkūh		IR	Chaharmahal and Bakhtiari	32.130	50.502	2
+Altura		PT	Faro	37.176	-7.501	2
+Alice Castello		IT	Piedmont	45.369	8.073	2
+Alfredo V. Bonfil		MX	Tamaulipas	25.562	-98.240	2
+Aldebrő		HU	Heves County	47.789	20.230	2
+Alleins		FR	Provence-Alpes-Côte d'Azur	43.704	5.162	2
+Al Mughayyir		PS	West Bank	32.422	35.385	2
+Albac		RO	Alba County	46.452	22.952	2
+Albalate del Arzobispo		ES	Aragon	41.122	-0.511	2
+Aléria		FR	Corsica	42.104	9.513	2
+Alap		HU	Fejér	46.799	18.689	2
+Alanyurt		TR	Bursa Province	40.109	29.519	2
+Alpachiri		AR	La Pampa	-37.377	-63.773	2
+Al ‘Araqa		PS	West Bank	32.471	35.200	2
+Alijis		PH	Western Visayas	10.458	122.835	2
+Altmittweida		DE	Saxony	50.967	12.950	2
+Alugan		PH	Eastern Visayas	12.219	125.481	2
+Alpaslan		TR	Kars Province	40.598	43.108	2
+Alannay		PH	Cagayan Valley	18.061	121.586	2
+Alekseyevka		RU	Saratov Oblast	52.306	48.026	2
+Althen-des-Paluds		FR	Provence-Alpes-Côte d'Azur	44.004	4.959	2
+Altamira		CO	Huila Department	2.063	-75.787	2
+Albany		US	Indiana	40.301	-85.242	2
+Algorfa		ES	Valencia	38.086	-0.796	2
+Alpo		IT	Veneto	45.377	10.920	2
+Alimena		IT	Sicily	37.693	14.114	2
+Alawa		AU	Northern Territory	-12.380	130.873	2
+Albertshofen		DE	Bavaria	49.767	10.167	2
+Allendorf		DE	Hesse	50.749	8.184	2
+Alacskai úti lakótelep		HU	Budapest	47.414	19.204	2
+Alstead		US	New Hampshire	43.149	-72.361	2
+Almagres		MX	Veracruz	17.808	-94.918	2
+Alfredo V. Bonfil (Chacampalco)		MX	Morelos	18.655	-99.154	2
+Altare		IT	Liguria	44.336	8.334	2
+Altus Bosques		MX	Jalisco	20.568	-103.373	2
+Alajeró		ES	Canary Islands	28.062	-17.241	2
+Al Rashaydeh		PS	West Bank	31.753	35.347	2
+Alfredo V. Bonfil		MX	Campeche	19.529	-90.182	2
+Al Judayrah		PS	West Bank	31.856	35.197	2
+Altfraunhofen		DE	Bavaria	48.450	12.167	2
+Almargen		ES	Andalusia	37.002	-5.022	2
+Altenau		DE	Lower Saxony	51.801	10.441	2
+Alcoletge		ES	Catalonia	41.648	0.694	2
+Altomonte		IT	Calabria	39.699	16.130	2
+Almoharín		ES	Extremadura	39.177	-6.043	2
+Al Jalamah		PS	West Bank	32.508	35.313	2
+Alashkert		AM	Armavir	40.107	44.051	2
+Altos de Chipión		AR	Cordoba	-30.957	-62.338	2
+Aldea del Rey		ES	Castille-La Mancha	38.738	-3.840	2
+Albion		US	Maine	44.532	-69.443	2
+Alapars		AM	Kotayk	40.422	44.633	2
+Alange		ES	Extremadura	38.785	-6.246	2
+Altendorf		DE	Bavaria	50.084	11.168	2
+Albany		US	Texas	32.723	-99.297	2
+Albany		US	Kentucky	36.691	-85.135	2
+Alresford		GB	England	51.854	1.002	2
+Al Qubaybah		PS	West Bank	31.839	35.137	2
+Alattyán		HU	Jász-Nagykun-Szolnok	47.427	20.042	2
+Altata		MX	Sinaloa	24.632	-107.930	2
+Al Qabyal		YE	Laḩij	13.237	44.406	2
+Al Wiqan		AE	Abu Dhabi	23.754	55.327	2
+Al-Medy Village, قرية المدي		YE	Dhamār	14.402	43.792	2
+Al-Medy Village, قرية المدي	Al-Medy Village, qryt almdy	YE	Dhamār	14.402	43.792	2
+Altınkum		TR	Diyarbakır Province	38.264	41.062	2
+Albshausen		DE	Hesse	50.544	8.438	2
+Aldea del Fresno		ES	Madrid	40.324	-4.203	2
+Al Madu		YE	Aḑ Ḑāli‘	13.857	44.818	2
+Alconchel		ES	Extremadura	38.516	-7.072	2
+Alcara Li Fusi		IT	Sicily	38.021	14.701	2
+Aloândia		BR	Goiás	-17.727	-49.480	2
+Almirante Tamandaré do Sul		BR	Rio Grande do Sul	-28.114	-52.912	2
+Allokoa		CI	Abidjan Autonomous District	5.397	-4.149	2
+Allyn		US	Washington	47.386	-122.828	2
+Alseno		IT	Emilia-Romagna	44.898	9.964	2
+Allangouassou		CI	Lacs District	7.509	-4.582	2
+Altleiningen		DE	Rheinland-Pfalz	49.508	8.073	2
+Alorton		US	Illinois	38.590	-90.120	2
+Albion		US	Illinois	38.378	-88.056	2
+Aldeamayor de San Martín		ES	Castille and León	41.513	-4.640	2
+Albersweiler		DE	Rheinland-Pfalz	49.219	8.030	2
+Alexandria		JM	Saint Ann Parish	18.308	-77.353	2
+Alby-sur-Chéran		FR	Auvergne-Rhône-Alpes	45.817	6.017	2
+Alpine		US	New Jersey	40.956	-73.931	2
+Alfatar		BG	Silistra	43.947	27.286	2
+Almáchar		ES	Andalusia	36.809	-4.216	2
+Altukhovo		RU	Bryansk Oblast	52.676	34.367	2
+Albiano Magra		IT	Tuscany	44.176	9.916	2
+Alongo		CI	Comoé District	6.379	-4.469	2
+Al Majd		PS	West Bank	31.481	34.951	2
+Aliseda		ES	Extremadura	39.423	-6.692	2
+Altnau		CH	Thurgau	47.611	9.262	2
+Alta		US	Iowa	42.674	-95.291	2
+Al Funayţīs		KW	Mubārak al Kabīr	29.225	48.102	2
+Altewiek		DE	Lower Saxony	52.262	10.530	2
+Alt Duvenstedt		DE	Schleswig-Holstein	54.359	9.644	2
+Albota		RO	Arges	44.783	24.850	2
+Alà dei Sardi		IT	Sardinia	40.650	9.328	2
+Älvdalen		SE	Dalarna	61.228	14.039	2
+Alto Bela Vista		BR	Santa Catarina	-27.457	-51.879	2
+Alfajarín		ES	Aragon	41.614	-0.704	2
+Almendricos		ES	Murcia	37.473	-1.775	2
+Alfredo Demarchi		AR	Buenos Aires	-35.292	-61.406	2
+Alterswil		CH	Fribourg	46.796	7.259	2
+Ālādīzgeh		IR	Ardabil Province	38.284	48.588	2
+Al Muşaddar		PS	Gaza Strip	31.411	34.378	2
+Althegnenberg		DE	Bavaria	48.233	11.067	2
+Allingåbro		DK	Central Jutland	56.464	10.320	2
+Allenby Gardens		AU	South Australia	-34.898	138.554	2
+Alpuyecancingo de las Montañas		MX	Guerrero	17.671	-98.852	2
+Albadarr		GM	North Bank	13.334	-16.387	2
+Alcaraces		MX	Colima	19.365	-103.576	2
+‘Alī Beyglū		IR	East Azerbaijan	38.176	45.514	2
+Allentown		US	New Jersey	40.178	-74.583	2
+Aleksandrowice		PL	Silesia	49.811	19.013	2
+Altenriet		DE	Baden-Wurttemberg	48.591	9.222	2
+Alabama		US	New York	43.096	-78.391	2
+Alsenz		DE	Rheinland-Pfalz	49.717	7.817	2
+Almondsbury		GB	England	51.554	-2.571	2
+Allende		MX	Sonora	27.192	-109.908	2
+Alto Alegre		BR	Rio Grande do Sul	-28.774	-52.991	2
+Alligator Pond		JM	Manchester	17.869	-77.568	2
+Alberton		AU	South Australia	-34.859	138.521	2
+Albany		US	Missouri	39.223	-94.113	2
+Albareto		IT	Emilia-Romagna	44.690	10.967	2
+Álvaro Obregón		MX	Chiapas	16.095	-91.843	2
+Al Jumaylīyah		QA	Al-Shahaniya	25.611	51.091	2
+Albany		CA	Alberta	53.632	-113.550	2
+Alakylä		FI	South Karelia	61.056	28.205	2
+Alakylä	Alakylae	FI	South Karelia	61.056	28.205	2
+Alsdorf		DE	Rheinland-Pfalz	50.777	7.886	2
+Alcaraz		ES	Castille-La Mancha	38.667	-2.491	2
+Ālān		IR	East Azerbaijan	38.093	47.264	2
+Alum Creek		US	West Virginia	38.286	-81.811	2
+Allegany		US	New York	42.090	-78.494	2
+Alexander Bay		ZA	Northern Cape	-28.596	16.485	2
+Alp		ES	Catalonia	42.373	1.887	2
+Altamont		US	New York	42.701	-74.034	2
+Albisheim		DE	Rheinland-Pfalz	49.649	8.094	2
+Alcántara		ES	Extremadura	39.719	-6.884	2
+Albany		US	Missouri	40.249	-94.331	2
+Alerheim		DE	Bavaria	48.850	10.617	2
+Altenahr		DE	Rheinland-Pfalz	50.517	6.992	2
+Alhuaca		MX	Puebla	18.568	-97.166	2
+Alberche del Caudillo		ES	Castille-La Mancha	39.911	-4.930	2
+Altiaghaj		AZ	Xızı	40.858	48.935	2
+Alto Río Senguer		AR	Chubut	-45.042	-70.823	2
+Almaznyy		RU	Sakha	62.449	114.328	2
+Alcaucín		ES	Andalusia	36.903	-4.114	2
+Albia		MX	Coahuila	25.666	-103.362	2
+Alle		CH	Jura	47.425	7.130	2
+Alekšince		SK	Nitra Region	48.366	17.948	2
+Åled		SE	Halland	56.750	12.933	2
+Allhallows		GB	England	51.469	0.637	2
+Alaejos		ES	Castille and León	41.307	-5.216	2
+Albert Park		AU	South Australia	-34.872	138.520	2
+Albán		CO	Cundinamarca	4.877	-74.438	2
+Ālū’ak		IR	Tehran	35.455	51.730	2
+Alphen		NL	Gelderland	51.822	5.471	2
+Álmosd		HU	Hajdú-Bihar	47.419	21.978	2
+Albig		DE	Rheinland-Pfalz	49.774	8.121	2
+Almoines		ES	Valencia	38.943	-0.182	2
+Alpenrod		DE	Rheinland-Pfalz	50.633	7.867	2
+Aldino		IT	Trentino-Alto Adige	46.366	11.355	2
+Aldbourne		GB	England	51.481	-1.618	2
+Allangba-Konankro		CI	Sassandra-Marahoue	6.948	-5.765	2
+Almaşu Mare		RO	Alba County	46.110	23.117	2
+Álvaro Obregón		MX	Puebla	19.028	-97.902	2
+Algar		ES	Andalusia	36.657	-5.656	2
+Alcolea de Calatrava		ES	Castille-La Mancha	38.987	-4.116	2
+Allende		MX	Jalisco	20.721	-102.084	2
+Altenthann		DE	Bavaria	49.100	12.300	2
+Alto Santo Cruz		CV	Sal	16.765	-22.944	2
+Alba		RO	Botoșani County	48.159	26.477	2
+Alverna		NL	Gelderland	51.804	5.760	2
+Alland		AT	Lower Austria	48.058	16.079	2
+Almeirim		ST	São Tomé Island	0.317	6.717	2
+Albion		US	Nebraska	41.691	-98.004	2
+Altenmedingen		DE	Lower Saxony	53.130	10.602	2
+Altrich		DE	Rheinland-Pfalz	49.957	6.912	2
+Alveley		GB	England	52.457	-2.354	2
+Albaladejo		ES	Castille-La Mancha	38.619	-2.808	2
+Alconbury		GB	England	52.369	-0.260	2
+Ālqū		IR	East Azerbaijan	37.426	46.092	2
+Albiano d'Ivrea		IT	Piedmont	45.434	7.948	2
+Albaching		DE	Bavaria	48.110	12.111	2
+Albion		US	Pennsylvania	40.959	-78.947	2
+Alsóvadász		HU	Borsod-Abaúj-Zemplén	48.250	20.917	2
+Albesa		ES	Catalonia	41.753	0.659	2
+Alnyş		TM		37.261	62.385	2
+Altamira		MX	Zacatecas	23.382	-102.986	2
+Alfamén		ES	Aragon	41.439	-1.245	2
+Alabaş		TR	Diyarbakır Province	37.769	40.090	2
+Alano di Piave		IT	Veneto	45.907	11.908	2
+Allan		FR	Auvergne-Rhône-Alpes	44.497	4.791	2
+Älvkarleby		SE	Uppsala	60.571	17.449	2
+Aldeboarn		NL	Friesland	53.050	5.900	2
+Alfajayucan		MX	Hidalgo	20.409	-99.349	2
+Allendale		US	California	38.445	-121.943	2
+Albudeite		ES	Murcia	38.029	-1.387	2
+Alkoven		AT	Upper Austria	48.288	14.107	1
+Alforja		ES	Catalonia	41.211	0.975	1
+Albiano		IT	Trentino-Alto Adige	46.145	11.195	1
+Aldeadávila de la Ribera		ES	Castille and León	41.218	-6.618	1
+Albanella		IT	Campania	40.479	15.115	1
+Alta Italia		AR	La Pampa	-35.334	-64.117	1
+Allansford		AU	Victoria	-38.386	142.594	1
+Alppikylä		FI	Uusimaa	60.260	25.069	1
+Alppikylä	Alppikylae	FI	Uusimaa	60.260	25.069	1
+Alvard		IR	Tehran	35.602	51.133	1
+Alcanhões		PT	Santarém	39.296	-8.658	1
+Albion		US	Pennsylvania	41.891	-80.366	1
+Alamosa East		US	Colorado	37.477	-105.842	1
+Alcaracejos		ES	Andalusia	38.383	-4.967	1
+Al Lubban al Gharbī		PS	West Bank	32.035	35.039	1
+Alaïli Ḏaḏḏa‘		DJ	Obock	12.422	42.896	1
+Alanikro		CI	Lacs District	7.336	-4.868	1
+Algueña		ES	Valencia	38.339	-1.004	1
+Allinge		DK	Capital Region	55.276	14.802	1
+Almolonga		MX	Puebla	18.476	-97.964	1
+Alfarelos		PT	Coimbra	40.151	-8.653	1
+Alounamouénou		CI	Lacs District	7.524	-3.801	1
+Alijilán		AR	Catamarca	-28.179	-65.495	1
+Alahacı		TR	Gaziantep	37.216	37.772	1
+Alcsútdoboz		HU	Fejér	47.428	18.604	1
+Alfarnate		ES	Andalusia	36.994	-4.259	1
+Almondbank		GB	Scotland	56.417	-3.517	1
+Ålbæk		DK	South Denmark	55.487	8.642	1
+Alandskoye		RU	Orenburg Oblast	52.226	59.794	1
+Alexandria		US	New Hampshire	43.611	-71.793	1
+Albany city centre		AU	Western Australia	-35.025	117.885	1
+Altenkirchen		DE	Rheinland-Pfalz	49.443	7.321	1
+Altdorf		DE	Baden-Wurttemberg	48.594	9.272	1
+Alvord		US	Texas	33.358	-97.695	1
+Alloway		US	New Jersey	39.561	-75.362	1
+Alabashli		AZ	Samux	40.782	46.265	1
+Albersdorf		AT	Styria	47.122	15.698	1
+Alcalá del Júcar		ES	Castille-La Mancha	39.193	-1.430	1
+Altavilla Silentina		IT	Campania	40.530	15.132	1
+Allermöhe		DE	Hamburg	53.488	10.116	1
+Allermöhe	Allermoehe	DE	Hamburg	53.488	10.116	1
+Albidona		IT	Calabria	39.923	16.472	1
+Allai-Yaokro		CI	Yamoussoukro	6.977	-5.495	1
+Alcàntera de Xúquer		ES	Valencia	39.067	-0.550	1
+Ålbæk		DK	North Denmark	57.593	10.405	1
+Álamos Tepetitlán		MX	Puebla	19.196	-97.439	1
+‘Almon		PS	West Bank	31.832	35.297	1
+Älmsta		SE	Stockholm	59.967	18.800	1
+Albaredo		IT	Veneto	45.667	12.011	1
+‘Alīābād		IR	Isfahan	34.099	51.385	1
+Alanje		PA	Chiriquí Province	8.400	-82.559	1
+Aluniş		RO	Cluj County	47.033	23.750	1
+Alfarp		ES	Valencia	39.283	-0.550	1
+Altivole		IT	Veneto	45.754	11.956	1
+Altishofen		CH	Lucerne	47.199	7.970	1
+Alborada		MX	Veracruz	19.450	-96.871	1
+Álvaro Obregón		MX	Durango	25.514	-103.505	1
+Alejandro Gallinal		UY	Florida	-33.863	-55.543	1
+Almograve		PT	Beja	37.657	-8.792	1
+Alfredo V. Bonfil (Siete Ejidos)		MX	Sinaloa	25.643	-108.233	1
+Alligator Creek		AU	Queensland	-19.392	146.938	1
+Algámitas		ES	Andalusia	37.015	-5.149	1
+Alsóörs		HU	Veszprém	46.991	17.976	1
+Alsóörs	Alsooers	HU	Veszprém	46.991	17.976	1
+Aldeia de Joanes		PT	Castelo Branco	40.139	-7.517	1
+Allonne		FR	Hauts-de-France	49.409	2.114	1
+Alizay		FR	Normandy	49.322	1.179	1
+Almendral		ES	Extremadura	38.614	-6.821	1
+Almolonga		MX	Oaxaca	18.609	-96.661	1
+Albitreccia		FR	Corsica	41.863	8.943	1
+Altenbüren		DE	North Rhine-Westphalia	51.386	8.506	1
+Altenbüren	Altenbueren	DE	North Rhine-Westphalia	51.386	8.506	1
+Albeck		DE	Baden-Wurttemberg	48.484	10.059	1
+Allaha		CI	Lacs District	7.196	-5.110	1
+Al Māzim		OM	Ad Dhahirah	23.402	56.283	1
+Altona		VI	Saint Thomas Island	18.339	-64.949	1
+Altenbuch		DE	Bavaria	49.829	9.401	1
+Altlichtenberg		AT	Upper Austria	48.360	14.258	1
+Alzonne		FR	Occitanie	43.254	2.176	1
+Alikoassué		CI	Zanzan District	7.194	-2.988	1
+Almaraz		ES	Extremadura	39.814	-5.677	1
+Álvaro Obregón (Santa Cruz)		MX	Tabasco	18.394	-92.800	1
+Alek		IR	Kurdistan Province	34.803	46.845	1
+Alberton		CA	Prince Edward Island	46.817	-64.065	1
+Aleksandrovka		UA	Crimea	45.577	34.099	1
+Altefähr		DE	Mecklenburg-Vorpommern	54.330	13.126	1
+Altefähr	Altefaehr	DE	Mecklenburg-Vorpommern	54.330	13.126	1
+Ales		IT	Sardinia	39.768	8.815	1
+Algatuy		RU	Irkutsk Oblast	54.401	100.255	1
+Alt - Lehndorf		DE	Lower Saxony	52.269	10.480	1
+Alcalalí		ES	Valencia	38.750	-0.040	1
+Alcozacán		MX	Guerrero	17.504	-99.095	1
+Alignan-du-Vent		FR	Occitanie	43.470	3.341	1
+Aliminusa		IT	Sicily	37.864	13.781	1
+Allentsteig		AT	Lower Austria	48.697	15.328	1
+Almoloya		MX	Hidalgo	20.151	-98.449	1
+Albert Bridge		CA	Nova Scotia	46.017	-60.060	1
+Al Midyah		PS	West Bank	31.936	35.005	1
+Al Ḩamdī		YE	Muhafazat Hadramaout	15.947	48.780	1
+Aldama		MX	Chiapas	16.916	-92.689	1
+Alfarrasí		ES	Valencia	38.900	-0.500	1
+Altıntaş		TR	Aydın	37.619	28.309	1
+Aldbrough		GB	England	53.829	-0.115	1
+Allanton		GB	Scotland	55.783	-2.217	1
+Alfredo V. Bonfil		MX	Tamaulipas	25.206	-97.945	1
+Almáskert		HU	Budapest	47.409	19.213	1
+Alton		US	Iowa	42.987	-96.011	1
+Altınkaya		TR	Aksaray	38.617	33.781	1
+Al Ḩīlah		PS	West Bank	31.475	35.107	1
+Albano di Lucania		IT	Basilicate	40.586	16.037	1
+Alcolea de Cinca		ES	Aragon	41.719	0.117	1
+Alsópáhok		HU	Zala County	46.769	17.172	1
+‘Alī ‘Arab		IR	Isfahan	32.859	50.656	1
+Alunișu		RO	Ilfov	44.339	26.058	1
+Algonquin		US	Maryland	38.583	-76.106	1
+Alaylı		TR	Antalya	37.056	30.884	1
+Albocàsser		ES	Valencia	40.350	0.033	1
+Aloussou		CI	Lacs District	7.608	-3.798	1
+Alton Downs		AU	Queensland	-23.300	150.350	1
+Almolonga		MX	Guerrero	17.639	-99.295	1
+Alcocer		MX	Guanajuato	20.869	-100.704	1
+Alto		US	Texas	31.650	-95.073	1
+Altenfelden		AT	Upper Austria	48.486	13.970	1
+Alejo González (Bilbao)		MX	Coahuila	25.822	-103.195	1
+Aldavilla		AU	New South Wales	-31.082	152.768	1
+Alqueidão da Serra		PT	Leiria	39.615	-8.783	1
+Albrechts		DE	Thuringia	50.619	10.642	1
+Al Buq‘ah		PS	West Bank	31.542	35.143	1
+Allora		AU	Queensland	-28.035	151.981	1
+Alba-la-Romaine		FR	Auvergne-Rhône-Alpes	44.555	4.598	1
+Ālāsht		IR	Māzandarān	36.067	52.837	1
+Alámpra		CY	Nicosia	34.989	33.399	1
+Altlengbach		AT	Lower Austria	48.154	15.926	1
+Alyangula		AU	Northern Territory	-13.854	136.421	1
+Alífeira		GR	West Greece	37.539	21.863	1
+Alfonso Garzón [Granjas Familiares]		MX	Baja California	32.547	-116.617	1
+Allonzier-la-Caille		FR	Auvergne-Rhône-Alpes	46.001	6.119	1
+Álli Meriá		GR	Thessaly	39.370	22.983	1
+Allomanou Ahagnino		CI	Vallée du Bandama District	7.968	-4.838	1
+Albalate de Cinca		ES	Aragon	41.725	0.152	1
+Alderson		US	West Virginia	37.726	-80.642	1
+Alpatláhuac		MX	Veracruz	19.120	-97.094	1
+Allanton		GB	Scotland	55.799	-3.835	1
+Alt Meteln		DE	Mecklenburg-Vorpommern	53.747	11.341	1
+Alhambra		ES	Castille-La Mancha	38.899	-3.053	1
+Albers		US	Illinois	38.543	-89.612	1
+Alar del Rey		ES	Castille and León	42.660	-4.313	1
+Alía		ES	Extremadura	39.448	-5.218	1
+Alfeld		DE	Bavaria	49.433	11.550	1
+Altkirchen		DE	Thuringia	50.933	12.350	1
+Alto		US	Georgia	34.467	-83.574	1
+Altorf		FR	Grand Est	48.522	7.528	1
+‘Alīābād-e Kenār Shahr		IR	Golestan	36.898	54.521	1
+Aleksandrovskaya		RU	St. Petersburg	59.731	30.332	1
+Albania		CO	Boyacá	5.767	-73.233	1
+Alteveer		NL	Groningen	53.051	6.994	1
+Alhama de Aragón		ES	Aragon	41.297	-1.894	1
+Alaquines		MX	San Luis Potosí	22.130	-99.601	1
+Altengottern		DE	Thuringia	51.164	10.581	1
+Altenhagen Eins		DE	Lower Saxony	52.171	9.516	1
+Aldershot		AU	Queensland	-25.463	152.663	1
+Al Jāniyah		PS	West Bank	31.938	35.121	1
+Allouville-Bellefosse		FR	Normandy	49.597	0.677	1
+Alma		US	Nebraska	40.098	-99.362	1
+Al ‘Aţţārah		PS	West Bank	32.326	35.164	1
+Altenkrempe		DE	Schleswig-Holstein	54.132	10.822	1
+Aletshausen		DE	Bavaria	48.199	10.389	1
+Altenkirchen		DE	Mecklenburg-Vorpommern	54.636	13.343	1
+Alleghenyville		US	Pennsylvania	40.234	-75.989	1
+Aldea San Antonio		AR	Entre Rios	-32.623	-58.705	1
+Álvaro Obregón		MX	Chiapas	16.844	-93.193	1
+Allerheiligen bei Wildon		AT	Styria	46.914	15.554	1
+Allanche		FR	Auvergne-Rhône-Alpes	45.229	2.934	1
+Alparslan		TR	Amasya	40.807	36.342	1
+Alsószentmárton		HU	Baranya	45.790	18.306	1
+Allon HaGalil		IL	Northern District	32.758	35.221	1
+‘Alīābād-e Qeshlāq		IR	East Azerbaijan	37.232	46.069	1
+Altenfeld		DE	Thuringia	50.565	10.962	1
+Albești-Muru		RO	Prahova	44.944	26.209	1
+Alàs i Cerc		ES	Catalonia	42.350	1.517	1
+Alberi		IT	Emilia-Romagna	44.748	10.330	1
+Alberto Carrera Torres		MX	San Luis Potosí	21.772	-101.012	1
+Alista		MX	Jalisco	19.634	-103.789	1
+Alserio		IT	Lombardy	45.779	9.200	1
+Alston		GB	England	54.809	-2.439	1
+Albany		US	Louisiana	30.504	-90.582	1
+Alissas		FR	Auvergne-Rhône-Alpes	44.713	4.629	1
+Altenberg bei Linz		AT	Upper Austria	48.373	14.350	1
+AL-khashā upper		YE	Shabwah	14.340	46.714	1
+Alexandria Bay		US	New York	44.336	-75.918	1
+Alfano		IT	Campania	40.177	15.425	1
+Alt Wallmoden		DE	Lower Saxony	52.019	10.303	1
+Alakamış		TR	Şırnak	37.159	41.789	1
+Alțâna		RO	Sibiu County	45.933	24.467	1
+Aloukro Diékro		CI	Vallée du Bandama District	7.347	-5.258	1
+Alcañices		ES	Castille and León	41.699	-6.346	1
+Allo		ES	Navarre	42.567	-2.021	1
+Albanel		CA	Quebec	48.883	-72.449	1
+Alangouanou		CI		5.152	-2.935	1
+Alanjeq		IR	East Azerbaijan	38.428	46.078	1
+Almoster		ES	Catalonia	41.198	1.112	1
+Alamo		US	New Mexico	34.421	-107.511	1
+Algolsheim		FR	Grand Est	48.006	7.559	1
+Alcholoa		MX	Guerrero	17.151	-100.408	1
+Alto de La Estancia		PA	Coclé	8.592	-80.176	1
+Alamo		US	Nevada	37.365	-115.164	1
+Allambres		AL	Berat County	40.703	19.802	1
+Almedia		US	Pennsylvania	41.015	-76.381	1
+Allègre		FR	Auvergne-Rhône-Alpes	45.200	3.712	1
+Alitaşı		TR	Diyarbakır Province	37.813	39.665	1
+Al Faşāyil		PS	West Bank	32.025	35.444	1
+Allende		MX	Puebla	19.539	-97.597	1
+Altamont		CA	British Columbia	49.341	-123.203	1
+Albrechtice nad Orlicí		CZ	Hradec Králové Region	50.140	16.064	1
+Albuñuelas		ES	Andalusia	36.928	-3.632	1
+Alcı		TR	Denizli	37.146	29.191	1
+Ala-Pispala		FI	Pirkanmaa	61.505	23.703	1
+Albiș		RO	Bihor County	47.390	22.245	1
+Álvaro Obregón 2da. Sección (El Lechugal)		MX	Tabasco	18.393	-92.791	1
+Altenberg		AT	Lower Austria	48.338	16.231	1
+Alaska		PH	Ilocos	16.381	120.337	1
+Alto		US	Wisconsin	43.677	-88.795	1
+Aliamanu Mauka		US	Hawaii	21.360	-157.907	1
+Altamont		US	Kansas	37.190	-95.297	1
+Alamut		TR	Aydın	37.809	28.292	1
+Altamira de Zináparo		MX	Campeche	18.581	-90.256	1
+Altynemel		KZ	Zhetysu Region	44.336	78.448	1
+Al Hāshimīyah		PS	West Bank	32.464	35.219	1
+Alămor		RO	Sibiu County	45.930	23.994	1
+Aliaj		AL	Shkodër County	42.257	19.427	1
+Álvaro Obregón		MX	Hidalgo	20.707	-99.373	1
+Althorne		GB	England	51.657	0.761	1
+Allison		US	Iowa	42.753	-92.795	1
+Altamont		US	Tennessee	35.430	-85.723	1
+Alpaugh		US	California	35.888	-119.487	1
+Alapi Village		TV	Funafuti	-8.521	179.197	1
+Aledo		ES	Murcia	37.793	-1.574	1
+Alfonso Moguel		MX	Chiapas	16.668	-93.506	1
+Almafuerte		AR	Misiones	-27.508	-55.403	1
+Altenpleen		DE	Mecklenburg-Vorpommern	54.355	12.956	1
+Albrechtice nad Vltavou		CZ	South Bohemian Region	49.253	14.303	1
+Alto Alegre		AR	Cordoba	-32.345	-62.883	1
+Alwington		CA	Ontario	44.223	-76.505	1
+Alt Tucheband		DE	Brandenburg	52.537	14.512	1
+Albany		US	Wisconsin	42.708	-89.437	1
+Alcolea		ES	Andalusia	36.975	-2.962	1
+Alvand		AZ	Zardab	40.107	47.874	1
+Alparea		RO	Bihor County	47.031	22.048	1
+Albarracín		ES	Aragon	40.408	-1.444	1
+Alesheim		DE	Bavaria	49.046	10.865	1
+Alto Mira		CV	Porto Novo	17.100	-25.217	1
+Al Araad		AE	Abu Dhabi	23.865	55.523	1
+Al Wadan		OM	Al Buraimi	23.624	55.563	1
+Al'Arad		AE	Abu Dhabi	23.847	55.527	1
+Alipaşa		TR	Istanbul	41.112	28.220	1
+Alrmtheiah		SA	Al-Qassim Region	24.743	42.955	1
+Al Manīyah		PS	West Bank	31.619	35.221	1
+Altynzhar		RU	Astrakhan Oblast	46.275	48.506	1
+Almstedt		DE	Lower Saxony	52.032	9.962	1
+Alto de la Cruz		PE	Piura	-5.346	-80.770	1
+Alamance		US	North Carolina	36.035	-79.486	1
+Al ‘Aqrabānīyah		PS	West Bank	32.252	35.378	1
+Alvik		SE	Stockholm	59.332	17.983	1
+Almáskamarás		HU	Bekes County	46.467	21.100	1
+Alach		DE	Thuringia	50.986	10.930	1
+Aldington		GB	England	51.092	0.945	1
+Alvito		IT	Lazio	41.690	13.748	1
+Alerta		PE	Madre de Dios	-11.658	-69.235	1
+Altos de Jecopaco		MX	Sonora	27.170	-109.894	1
+Aliefendi		TR	Antalya	36.441	32.189	1
+Álvaro Obregón		MX	Chiapas	17.446	-92.547	1
+Almălău		RO	Constanța County	44.085	27.343	1
+Alexandria		US	Tennessee	36.078	-86.033	1
+Al ‘Ummāl		YE	Muhafazat Hadramaout	15.947	48.803	1
+Alta Vista		MX	Chihuahua	27.718	-105.199	1
+Almuradiel		ES	Castille-La Mancha	38.513	-3.498	1
+Alto Quiel		PA	Chiriquí Province	8.808	-82.471	1
+Alvito		PT	Braga	41.499	-8.004	1
+Alpotzonga de Lira y Ortega		MX	Tlaxcala	19.372	-98.433	1
+Alioș		RO	Timiș County	46.038	21.493	1
+Almașu Mare		RO	Bihor County	47.328	22.533	1
+Algimia de Alfara		ES	Valencia	39.750	-0.367	1
+Albești		RO	Buzău County	44.990	26.926	1
+Alice Town		BS	Bimini	25.728	-79.297	1
+Alborache		ES	Valencia	39.383	-0.767	1
+Aldouane		CA	New Brunswick	46.633	-65.065	1
+Alsunga		LV	Kuldīga Municipality	56.982	21.559	1
+Alcholoya (El Salto de Alcholoya)		MX	Hidalgo	20.225	-98.453	1
+Almăjel		RO	Mehedinți County	44.383	23.030	1
+Allen		US	Oklahoma	34.879	-96.413	1
+Algatocín		ES	Andalusia	36.574	-5.276	1
+Altkalen		DE	Mecklenburg-Vorpommern	53.899	12.740	1
+Aliefendioğlu		TR	Mersin	36.883	34.910	1
+Aluniș		RO	Arad County	46.094	21.489	1
+Alban		FR	Occitanie	43.888	2.461	1
+Älandsbro		SE	Västernorrland	62.677	17.841	1
+Altendorf		DE	Bavaria	49.406	12.282	1
+Altenmarkt bei Wies		AT	Styria	46.717	15.250	1
+Allenwood		US	New Jersey	40.142	-74.100	1
+Al Jārūshīyah		PS	West Bank	32.347	35.050	1
+Alampur		BD	Rangpur Division	25.755	88.488	1
+Altoona		US	Alabama	34.026	-86.326	1
+Alf		DE	Rheinland-Pfalz	50.055	7.123	1
+‘Alīābād		IR	Isfahan	31.107	51.426	1
+Alu		EE	Raplamaa	59.023	24.761	1
+Albondón		ES	Andalusia	36.828	-3.211	1
+Alto del Camarón		MX	Guerrero	17.051	-99.582	1
+Alekseyevka		UA	Crimea	45.582	33.630	1
+Allone Abba		IL	Northern District	32.729	35.171	1
+Albany		US	Ohio	39.228	-82.202	1
+Aldeacentenera		ES	Extremadura	39.527	-5.629	1
+Almonacid de la Sierra		ES	Aragon	41.398	-1.324	1
+Albulești		RO	Mehedinți County	44.516	23.204	1
+Allogny		FR	Centre-Val de Loire	47.225	2.320	1
+Albalá		ES	Extremadura	39.256	-6.185	1
+Alle		BE	Wallonia	49.841	4.970	1
+Alburitel		PT	Santarém	39.649	-8.520	1
+Allentown		US	Florida	30.763	-87.042	1
+Altheimer		US	Arkansas	34.319	-91.847	1
+Albany		US	Illinois	41.789	-90.219	1
+Alanşeyhi		TR	Samsun	41.108	35.131	1
+Alma		RO	Sibiu County	46.214	24.480	1
+Alfstedt		DE	Lower Saxony	53.547	9.070	1
+Alija de los Melones		ES	Castille and León	42.139	-5.835	1
+Almolonga de Ocampo (Almolonga)		MX	Guerrero	17.420	-98.354	1
+Alacska		HU	Borsod-Abaúj-Zemplén	48.217	20.650	1
+Alaçami		TR	Antalya	36.592	32.300	1
+Albelda		ES	Aragon	41.865	0.460	1
+Alton		US	Missouri	36.694	-91.399	1
+Algestrup		DK	Zealand	55.377	12.078	1
+Álvaro Obregón		MX	Veracruz	19.007	-96.869	1
+Alex		FR	Auvergne-Rhône-Alpes	45.890	6.236	1
+Aldeatejada		ES	Castille and León	40.922	-5.693	1
+Alberona		IT	Apulia	41.432	15.123	1
+Almoloya		MX	Guerrero	18.368	-100.176	1
+Alfredo V. Bonfil (Los Pérez)		MX	Querétaro	20.693	-99.878	1
+Allende		MX	Quintana Roo	18.384	-88.555	1
+‘Alīābād		IR	Tehran	35.446	51.182	1
+Álvaro Obregón		MX	Chiapas	17.029	-92.807	1
+Alikianós		GR	Crete	35.454	23.912	1
+Aldeanueva del Camino		ES	Extremadura	40.260	-5.929	1
+Alba-Penia		IT	Trentino-Alto Adige	46.458	11.797	1
+Almoloya de las Granadas		MX	México	18.970	-100.132	1
+Algutsrum		SE	Kalmar	56.683	16.527	1
+Alpuente		ES	Valencia	39.867	-1.017	1
+Alsóberecki		HU	Borsod-Abaúj-Zemplén	48.350	21.700	1
+Alt Mölln		DE	Schleswig-Holstein	53.623	10.662	1
+Alt Mölln	Alt Moelln	DE	Schleswig-Holstein	53.623	10.662	1
+Altınyurt		TR	Gaziantep	36.933	37.492	1
+Alfondeguilla		ES	Valencia	39.833	-0.267	1
+Albatana		ES	Castille-La Mancha	38.571	-1.522	1
+Alemán		MX	Oaxaca	17.193	-96.838	1
+Almolonga		MX	Veracruz	19.590	-96.783	1
+Aloukro		CI	Vallée du Bandama District	7.781	-4.801	1
+Alflen		DE	Rheinland-Pfalz	50.177	7.040	1
+Alpine		US	Wyoming	43.164	-111.018	1
+Almonacid de Toledo		ES	Castille-La Mancha	39.754	-3.852	1
+Alton		US	Maine	45.031	-68.729	1
+Alma		US	New York	42.013	-78.058	1
+Alger		US	Ohio	40.706	-83.844	1
+Allenwood Cross Roads		IE	Leinster	53.284	-6.862	1
+Alagna		IT	Lombardy	45.169	8.889	1
+Alexandru I. Cuza		RO	Iași County	47.133	26.850	1
+Alquines		FR	Hauts-de-France	50.741	1.993	1
+Alstermo		SE	Kronoberg	56.973	15.654	1
+Aldwâld		NL	Friesland	53.282	6.114	1
+Alguber		PT	Lisbon	39.277	-9.022	1
+Albarè Stazione		IT	Veneto	45.572	10.756	1
+Aldover		ES	Catalonia	40.880	0.500	1
+Alligny-Cosne		FR	Bourgogne-Franche-Comté	47.454	3.060	1
+Alfriston		GB	England	50.808	0.157	1
+Aliaguilla		ES	Castille-La Mancha	39.741	-1.326	1
+Allmannshofen		DE	Bavaria	48.613	10.809	1
+Aloko Koffikro		CI	Lacs District	7.275	-4.437	1
+Alethrikó		CY	Larnaka	34.861	33.494	1
+Allemond		FR	Auvergne-Rhône-Alpes	45.129	6.037	1
+Alesso		IT	Friuli Venezia Giulia	46.316	13.054	1
+Allende		MX	Tamaulipas	24.156	-98.414	1
+Altillac		FR	New Aquitaine	44.978	1.848	1
+Almonacid de Zorita		ES	Castille-La Mancha	40.329	-2.850	1
+Allériot		FR	Bourgogne-Franche-Comté	46.814	4.946	1
+Altınkent		TR	Kütahya	39.006	29.458	1
+Allenton		US	Wisconsin	43.421	-88.341	1
+Alcolea de Tajo		ES	Castille-La Mancha	39.810	-5.147	1
+Alsónyék		HU	Tolna County	46.202	18.734	1
+Albești		RO	Teleorman County	44.068	25.120	1
+Almunge		SE	Uppsala	59.883	18.050	1
+Alamedilla		ES	Andalusia	37.582	-3.242	1
+Algodones		US	New Mexico	35.381	-106.479	1
+Alquife		ES	Andalusia	37.180	-3.116	1
+Altica		MX	Puebla	20.088	-97.802	1
+Alto Electra		CV	Sal	16.756	-22.937	1
+Albania		CO	Santander Department	5.759	-73.914	1
+Albarradones		MX	Guanajuato	21.040	-101.504	1
+Alberone		IT	Veneto	45.690	11.848	1
+Alexis		US	Illinois	41.063	-90.556	1
+Alt Lenzing		AT	Upper Austria	47.969	13.625	1
+Alvārsī		IR	Ardabil Province	38.157	47.945	1
+Albettone		IT	Veneto	45.358	11.584	1
+Alboussière		FR	Auvergne-Rhône-Alpes	44.944	4.729	1
+Alt Krenzlin		DE	Mecklenburg-Vorpommern	53.318	11.308	1
+Alamito		MX	Coahuila	25.723	-103.304	1
+Alma		US	Kansas	39.017	-96.289	1
+AL-khashā Lower		YE	Shabwah	14.347	46.731	1
+Albalat dels Tarongers		ES	Valencia	39.700	-0.333	1
+Alissós		GR	West Greece	38.137	21.592	1
+Ålem		SE	Kalmar	56.950	16.383	1
+Alborea		ES	Castille-La Mancha	39.283	-1.383	1
+Alcublas		ES	Valencia	39.800	-0.700	1
+Allerheiligen		AT	Upper Austria	48.466	13.441	1
+Al Ma‘şarah		PS	West Bank	31.655	35.179	1
+Alcadozo		ES	Castille-La Mancha	38.649	-1.980	1
+Altamirada		MX	Puebla	19.369	-97.215	1
+Alteckendorf		FR	Grand Est	48.792	7.597	1
+Althornbach		DE	Rheinland-Pfalz	49.204	7.375	1
+Alto Perú		PE	Ancash	-8.948	-78.580	1
+Alfedena		IT	Abruzzo	41.735	14.035	1
+Alberndorf in der Riedmark		AT	Upper Austria	48.406	14.414	1
+Aleksandrovk’a		GE	Abkhazia	43.036	41.161	1
+Alvanite		IT	Campania	40.908	14.827	1
+Albalate de Zorita		ES	Castille-La Mancha	40.308	-2.843	1
+Āldāshīn		IR	Ardabil Province	38.178	48.016	1
+Algorta		UY	Río Negro Department	-32.421	-57.389	1
+Alibahadır		TR	Istanbul	41.178	29.206	1
+Alì		IT	Sicily	38.027	15.419	1
+Allerbüttel		DE	Lower Saxony	52.421	10.639	1
+Allerbüttel	Allerbuettel	DE	Lower Saxony	52.421	10.639	1
+Allouis		FR	Centre-Val de Loire	47.165	2.228	1
+Alix		CA	Alberta	52.400	-113.185	1
+Alto Perú		PE	San Martín Department	-6.299	-77.098	1
+Alligator Creek		AU	Queensland	-21.333	149.200	1
+Allhaming		AT	Upper Austria	48.152	14.170	1
+Alvik		SE	Norrbotten	65.517	21.767	1
+Alemler		TR	Aydın	37.756	28.563	1
+Alconera		ES	Extremadura	38.400	-6.467	1
+Allery		FR	Hauts-de-France	49.964	1.898	1
+Alberoni		IT	Veneto	45.348	12.318	1
+Aldtsjerk		NL	Friesland	53.266	5.887	1
+Albaro		IT	Veneto	45.353	11.192	1
+Alden		US	Iowa	42.520	-93.376	1
+Albolodúy		ES	Andalusia	37.033	-2.622	1
+Ālkalleh		IR	Māzandarān	36.770	50.969	1
+Alcester		US	South Dakota	43.021	-96.631	1
+Aliano		IT	Basilicate	40.314	16.230	1
+Albi		IT	Calabria	39.025	16.597	1
+Alster		SE	Värmland	59.399	13.614	1
+Alairac		FR	Occitanie	43.185	2.241	1
+Alanno		IT	Abruzzo	42.296	13.971	1
+Alcanadre		ES	La Rioja	42.405	-2.121	1
+Almeida		CO	Boyacá	4.971	-73.380	1
+Aluniș		RO	Sălaj County	47.385	23.276	1
+Altenbamberg		DE	Rheinland-Pfalz	49.783	7.833	1
+Älvnäs		SE	Stockholm	59.283	17.767	1
+Alowāl		IN	Punjab	31.156	75.497	1
+Alsónemesapáti		HU	Zala County	46.853	16.935	1
+Alitzé		MX	San Luis Potosí	21.559	-99.073	1
+Alliance		US	North Carolina	35.145	-76.802	1
+Altenberga		DE	Thuringia	50.833	11.533	1
+Alma		US	Wisconsin	44.320	-91.915	1
+Alpatláhuac (San Pedro Alpatláhuac)		MX	Puebla	18.934	-98.042	1
+Al Funduq		PS	West Bank	32.191	35.137	1
+Albanchez		ES	Andalusia	37.284	-2.182	1
+Alanson		US	Michigan	45.444	-84.787	1
+Aldea del Cano		ES	Extremadura	39.289	-6.318	1
+Ali Alikro		CI	Lacs District	7.382	-5.038	1
+Almilinga		MX	Veracruz	18.531	-96.790	1
+Altdorf		DE	Rheinland-Pfalz	49.287	8.216	1
+Alberndorf		AT	Lower Austria	48.700	16.100	1
+Alperstedt		DE	Thuringia	51.092	11.045	1
+Alatay		TR	Ağrı	39.263	42.959	1
+Aldeire		ES	Andalusia	37.160	-3.072	1
+Alcoba		ES	Castille-La Mancha	39.260	-4.477	1
+Alisofu		TR	Kars Province	40.343	42.680	1
+Altlichtenwarth		AT	Lower Austria	48.644	16.797	1
+Alakanuk		US	Alaska	62.689	-164.615	1
+Alix		FR	Auvergne-Rhône-Alpes	45.913	4.654	1
+Alcanterini		IT	Apulia	40.874	17.179	1
+Aldeanueva de Barbarroya		ES	Castille-La Mancha	39.759	-5.023	1
+Althüttendorf		DE	Brandenburg	52.962	13.807	1
+Altona		US	New York	44.888	-73.656	1
+Altus		US	Arkansas	35.446	-93.762	1
+Alsónána		HU	Tolna County	46.252	18.657	1
+Altenmarkt bei Sankt Gallen		AT	Styria	47.723	14.648	1
+Aleksandrowice		PL	Lesser Poland	50.082	19.765	1
+Alto del Moralito		MX	Veracruz	21.706	-97.821	1
+Alfeioúsa		GR	West Greece	37.640	21.538	1
+Allerum		SE	Skåne	56.120	12.694	1
+Alberto Villarreal		MX	Nuevo León	25.944	-100.412	1
+Alem		TR	Kars Province	40.427	43.508	1
+Alluyes		FR	Centre-Val de Loire	48.230	1.362	1
+Allègre-les-Fumades		FR	Occitanie	44.200	4.245	1
+Alcazarén		ES	Castille and León	41.371	-4.673	1
+Alejandro Carrillo Marcor		MX	Sonora	28.914	-111.334	1
+Allenbach		DE	Rheinland-Pfalz	49.754	7.167	1
+Alto		US	California	37.904	-122.526	1
+Almen		NL	Gelderland	52.158	6.300	1
+Allendale Town		GB	England	54.897	-2.257	1
+Alegría		PE	Madre de Dios	-12.119	-69.120	1
+Álvaro Obregón		MX	Sonora	30.793	-112.994	1
+Alto Lino		PA	Chiriquí Province	8.800	-82.436	1
+Allende		MX	Chiapas	16.132	-92.009	1
+Alna		US	Maine	44.106	-69.604	1
+Alise-Sainte-Reine		FR	Bourgogne-Franche-Comté	47.538	4.486	1
+Alunitdagh		AZ	Daşkǝsǝn	40.530	46.052	1
+Allrode		DE	Saxony-Anhalt	51.679	10.968	1
+Albany		US	New Hampshire	43.958	-71.168	1
+Almedina		ES	Castille-La Mancha	38.625	-2.954	1
+Alburnett		US	Iowa	42.148	-91.619	1
+Albefeuille-Lagarde		FR	Occitanie	44.048	1.262	1
+Allendorf		DE	Rheinland-Pfalz	50.268	7.999	1
+‘Ālī Changī		IR	Bushehr	28.956	51.062	1
+Álvaro Obregón (San Francisco)		MX	Puebla	19.444	-97.679	1
+Alacabük		TR	Bitlis	38.379	42.742	1
+Alacabük	Alacabuek	TR	Bitlis	38.379	42.742	1
+Alto Solarine		CV	São Vicente	16.889	-24.983	1
+Albestroff		FR	Grand Est	48.933	6.856	1
+Alonte		IT	Veneto	45.366	11.427	1
+Al Ka‘ābinah (Tajammu‘ Badawī)		PS	West Bank	31.807	35.328	1
+Albele		RO	Bacău County	46.365	26.673	1
+Albert City		US	Iowa	42.782	-94.949	1
+Albussac		FR	New Aquitaine	45.138	1.836	1
+Alcabón		ES	Castille-La Mancha	40.002	-4.369	1
+Alken		DE	Rheinland-Pfalz	50.250	7.450	1
+Alcubillas		ES	Castille-La Mancha	38.753	-3.134	1
+Al Buwayrah		PS	West Bank	31.488	35.117	1
+Alpochóri		GR	West Greece	37.734	21.375	1
+Alsószentiván		HU	Fejér	46.787	18.730	1
+Alhabia		ES	Andalusia	36.990	-2.587	1
+Alloza		ES	Aragon	40.969	-0.529	1
+Allos		FR	Provence-Alpes-Côte d'Azur	44.241	6.629	1
+Albrechtičky		CZ	Moravian-Silesian Region	49.702	18.096	1
+Alfold Crossways		GB	England	51.108	-0.515	1
+Allonne		FR	New Aquitaine	46.582	-0.383	1
+Albarreal de Tajo		ES	Castille-La Mancha	39.897	-4.229	1
+Albești		RO	Dolj	44.375	23.767	1
+Alabuğday		TR	Diyarbakır Province	37.997	39.480	1
+Alcóntar		ES	Andalusia	37.336	-2.597	1
+Alto de Ventura		MX	Guerrero	16.714	-99.256	1
+Allenhurst		US	Georgia	31.784	-81.608	1
+Alcalde Mayor		MX	Tabasco	17.716	-92.310	1
+Almenêches		FR	Normandy	48.697	0.110	1
+Almena		US	Wisconsin	45.417	-92.033	1
+Alexander Mills		US	North Carolina	35.311	-81.859	1
+Alhambra		US	Illinois	38.888	-89.731	1
+Alıçören		TR	Bolu	40.766	31.761	1
+Alıçören	Alicoeren	TR	Bolu	40.766	31.761	1
+Alfero		IT	Emilia-Romagna	43.847	12.055	1
+Algiti		GE	Abkhazia	43.124	40.570	1
+Alamul		MX	Chiapas	16.886	-92.526	1
+Alibey		TR	Mardin	37.238	40.094	1
+Allende 1ra. Sección		MX	Chiapas	17.720	-93.349	1
+Allende Esquipulas		MX	Chiapas	17.067	-92.954	1
+Alapaha		US	Georgia	31.385	-83.223	1
+Alleghe		IT	Veneto	46.407	12.023	1
+Altenhof am Hausruck		AT	Upper Austria	48.133	13.683	1
+Albina		IT	Veneto	45.883	12.514	1
+Alda		US	Nebraska	40.871	-98.468	1
+Alta Luz		MX	Veracruz	19.086	-96.950	1
+Alónia		GR	Central Macedonia	40.394	22.540	1
+Alligny-en-Morvan		FR	Bourgogne-Franche-Comté	47.200	4.177	1
+Alpington		GB	England	52.567	1.382	1
+Allenjoie		FR	Bourgogne-Franche-Comté	47.535	6.897	1
+Alokokro		CI	Vallée du Bandama District	8.082	-5.442	1
+Alfambra		ES	Aragon	40.546	-1.033	1
+Allenport		US	Pennsylvania	40.374	-77.870	1
+Alpha		US	Illinois	41.192	-90.380	1
+Alden		US	Minnesota	43.670	-93.576	1
+Albanne		FR	Auvergne-Rhône-Alpes	45.206	6.420	1
+Alvignac		FR	Occitanie	44.827	1.693	1
+Almanza		ES	Castille and León	42.658	-5.036	1
+Alpağut		TR	Bursa Province	39.879	29.214	1
+Aldbury		GB	England	51.802	-0.602	1
+Alto Verá		PY	Itapúa	-26.753	-55.768	1
+Alice Springs city centre		AU	Northern Territory	-23.697	133.882	1
+Álvaro Obregón		MX	Chiapas	17.391	-92.991	1
+Allardt		US	Tennessee	36.381	-84.884	1
+Aldești		RO	Arad County	46.395	22.042	1
+Alele		WF	Uvea	-13.247	-176.183	1
+Alibey		TR	Diyarbakır Province	37.941	40.820	1
+Allgood		US	Alabama	33.912	-86.509	1
+Almanza		MX	Veracruz	19.970	-97.041	1
+Allison		US	Pennsylvania	39.989	-79.865	1
+Alofi		NU		-19.053	-169.920	1
+Alto Bonito Colonia		US	Texas	26.304	-98.640	1
+Alexandria		US	South Dakota	43.654	-97.783	1
+Allez-et-Cazeneuve		FR	New Aquitaine	44.400	0.617	1
+Altwarp		DE	Mecklenburg-Vorpommern	53.741	14.265	1
+Almarza		ES	Castille and León	41.947	-2.469	1
+Allerey-sur-Saône		FR	Bourgogne-Franche-Comté	46.905	4.983	1
+Altwies		LU	Remich	49.511	6.257	1
+Alayo		PE	Junin	-11.886	-75.299	1
+Álamo Rustico		MX	Hidalgo	20.101	-98.716	1
+Álvaro Obregón		MX	Tabasco	17.290	-91.229	1
+Alsóújlak		HU	Vas County	47.080	16.854	1
+Alabino		RU	Moscow Oblast	55.527	37.010	1
+Alaraz		ES	Castille and León	40.749	-5.288	1
+Alta		US	California	39.207	-120.811	1
+Altmerdingsen		DE	Lower Saxony	52.464	10.130	1
+Almeida		ES	Castille and León	41.266	-6.074	1
+Aliabad-e Keshmar		IR	Razavi Khorasan	35.292	58.100	1
+Altos de Sevilla		MX	Quintana Roo	18.852	-88.677	1
+Alberoro		IT	Tuscany	43.367	11.808	1
+Alpartir		ES	Aragon	41.423	-1.381	1
+Algoma		US	Mississippi	34.176	-89.031	1
+Alt-Dietmanns		AT	Lower Austria	48.792	15.384	1
+Altamont		US	Pennsylvania	40.786	-76.225	1
+Albes		IT	Trentino-Alto Adige	46.677	11.631	1
+Alihocalı		TR	Adana	36.933	35.400	1
+Altenmarkt bei Fürstenfeld		AT	Styria	47.066	16.048	1
+Altenmarkt bei Fürstenfeld	Altenmarkt bei Fuerstenfeld	AT	Styria	47.066	16.048	1
+Alexandru Odobescu		RO	Buzău County	45.516	26.913	1
+Almagreira		PT	Azores	36.965	-25.108	1
+Al Buwayb		PS	West Bank	31.464	35.152	1
+Allahin		CI	Lagunes District	5.632	-4.196	1
+Aleksandrovka		UA	Crimea	45.026	34.528	1
+Altweerterheide		NL	Limburg	51.221	5.679	1
+Alano		IT	Campania	40.306	14.972	1
+Albești		RO	Olt	44.689	24.461	1
+Alt Schwerin		DE	Mecklenburg-Vorpommern	53.513	12.346	1
+Albeuve		CH	Fribourg	46.517	7.057	1
+‘Alīābād		IR	Fars	30.770	52.559	1
+Allanson		AU	Western Australia	-33.336	116.099	1
+Altnagelberg		AT	Lower Austria	48.850	15.000	1
+Allington		GB	England	52.953	-0.726	1
+Alatoz		ES	Castille-La Mancha	39.095	-1.361	1
+Alibeyli		TR	Mersin	37.114	34.845	1
+Alto de Capira		PA	Panamá Oeste Province	8.737	-79.883	1
+Alfonsine		IT	Emilia-Romagna	44.456	12.080	1
+Allonville		FR	Hauts-de-France	49.940	2.363	1
+Alsbach		DE	Rheinland-Pfalz	50.464	7.662	1
+Albas		FR	Occitanie	44.468	1.237	1
+Altforst		NL	Gelderland	51.849	5.565	1
+Alancık		TR	Adıyaman Province	38.040	38.559	1
+Albion		US	Washington	46.791	-117.250	1
+Alpujarras		MX	Chiapas	15.074	-92.172	1
+Alto Quiel		PA	Chiriquí Province	8.729	-82.888	1
+Albury		GB	England	51.220	-0.502	1
+Álvaro Obregón (Estación los Charcos)		MX	San Luis Potosí	23.098	-101.034	1
+Alberone		IT	Emilia-Romagna	44.965	11.827	1
+Alfonso Ugarte		PE	Loreto	-7.823	-74.828	1
+Alsópetény		HU	Nógrád	47.876	19.244	1
+Alexandru cel Bun		RO	Iași County	47.458	27.295	1
+Allemans		FR	New Aquitaine	45.288	0.309	1
+Altamirano		MX	Chiapas	17.113	-92.798	1
+Almuniente		ES	Aragon	41.949	-0.412	1
+Alne		GB	England	54.084	-1.240	1
+Altersbach		DE	Thuringia	50.700	10.533	1
+Alto Bonito		US	Texas	26.308	-98.640	1
+Aldeni		RO	Buzău County	45.319	26.757	1
+Alatepe		TR	Bingöl	39.060	40.757	1
+Alahualtitla		MX	Veracruz	20.927	-98.167	1
+Alicún de Ortega		ES	Andalusia	37.609	-3.136	1
+Alteveer		NL	Drenthe	52.675	6.486	1
+Aliköy		TR	Zonguldak Province	41.398	32.034	1
+Aliköy	Alikoey	TR	Zonguldak Province	41.398	32.034	1
+Altenmarkt an der Triesting		AT	Lower Austria	48.016	15.997	1
+Aldealengua		ES	Castille and León	40.981	-5.549	1
+Alibardak		TR	Diyarbakır Province	38.102	40.425	1
+Alt Brenz		DE	Mecklenburg-Vorpommern	53.383	11.664	1
+Allékran		CI	Sassandra-Marahoue	6.922	-5.605	1
+Almaș		RO	Neamț County	47.009	26.344	1
+Alpthal		CH	Schwyz	47.070	8.716	1
+Alberton		AU	Queensland	-27.700	153.250	1
+Albonese		IT	Lombardy	45.293	8.706	1
+Albons		ES	Catalonia	42.104	3.084	1
+Alt Bukow		DE	Mecklenburg-Vorpommern	53.998	11.607	1
+Aley		CI	Yamoussoukro	6.969	-5.499	1
+Altenroda		DE	Saxony-Anhalt	51.240	11.565	1
+Alberswil		CH	Lucerne	47.150	8.003	1
+Altviller		FR	Grand Est	49.074	6.732	1
+Alto Fontainhas		CV	Tarrafal de São Nicolau	16.561	-24.356	1
+Aldama		MX	Oaxaca	16.966	-97.596	1
+Alex		US	Oklahoma	34.915	-97.779	1
+Alto Perillo		PE	Loreto	-7.079	-75.143	1
+Alexeni		RO	Iași County	46.970	27.369	1
+Almașu Mic		RO	Bihor County	47.317	22.510	1
+Alem		NL	Gelderland	51.787	5.343	1
+Almdorf		DE	Schleswig-Holstein	54.583	9.015	1
+Alto Mayo		PE	San Martín Department	-5.698	-77.472	1
+Aldinga		AU	South Australia	-35.283	138.483	1
+Altıntaş		TR	Bursa Province	39.864	28.820	1
+Albisu		UY	Salto Department	-31.384	-57.815	1
+‘Alalūlū		IR	East Azerbaijan	39.042	47.358	1
+Alanköy		TR	Samsun	41.137	35.134	1
+Alanköy	Alankoey	TR	Samsun	41.137	35.134	1
+Allāh Verdī Kandī		IR	West Azerbaijan	38.842	45.092	1
+Albine		FR	Occitanie	43.459	2.539	1
+Allekro		CI	Comoé District	5.360	-3.206	1
+Altınova		TR	Afyonkarahisar Province	38.081	29.928	1
+Alabayır		TR	Aydın	37.540	28.158	1
+Alba		US	Missouri	37.238	-94.417	1
+Albareto		IT	Emilia-Romagna	44.447	9.702	1
+Alumma		IL	Southern District	31.652	34.743	1
+Aliceni		RO	Buzău County	45.263	26.864	1
+Alexander		US	Maine	45.089	-67.468	1
+Alzada		MX	Colima	19.259	-103.529	1
+Albares		ES	Castille-La Mancha	40.307	-3.009	1
+Algamarca		PE	Cajamarca Department	-7.607	-78.245	1
+Alterode		DE	Saxony-Anhalt	51.676	11.384	1
+‘Alī Sarā		IR	Gilan Province	37.311	49.702	1
+Allamps		FR	Grand Est	48.547	5.809	1
+Aldeaquemada		ES	Andalusia	38.412	-3.371	1
+Almăj		RO	Dolj	44.450	23.717	1
+Altha		US	Florida	30.570	-85.127	1
+Allenspark		US	Colorado	40.194	-105.526	1
+Alchenstorf		CH	Bern	47.125	7.636	1
+Allenport		US	Pennsylvania	40.098	-79.849	1
+Allondrelle		FR	Grand Est	49.512	5.562	1
+Alónia		GR	Ionian Islands	37.827	20.799	1
+Alumbres		MX	Hidalgo	20.669	-98.689	1
+Alessandria del Carretto		IT	Calabria	39.959	16.380	1
+Alexandria		US	Ohio	40.089	-82.612	1
+Almonacid del Marquesado		ES	Castille-La Mancha	39.823	-2.768	1
+Alcalá de la Selva		ES	Aragon	40.372	-0.720	1
+Altınpınar		TR	Düzce	40.813	31.233	1
+Alayhanı		TR	Aksaray	38.533	34.330	1
+Al-Shabatayn		YE	Aḑ Ḑāli‘	13.737	44.639	1
+Altneudörfl		AT	Styria	46.700	15.973	1
+Altneudörfl	Altneudoerfl	AT	Styria	46.700	15.973	1
+Alberstedt		DE	Saxony-Anhalt	51.448	11.625	1
+Aloomba		AU	Queensland	-17.110	145.833	1
+Aldeanueva de San Bartolomé		ES	Castille-La Mancha	39.636	-5.113	1
+Altlandenberg		CH	Zurich	47.372	8.868	1
+Alto San Ildefonso		PE	La Libertad	-7.144	-79.585	1
+Albrechtice		CZ	Pardubice Region	49.928	16.645	1
+Allineuc		FR	Brittany	48.312	-2.873	1
+Allonim		IL	Northern District	32.721	35.144	1
+Altlay		DE	Rheinland-Pfalz	49.988	7.272	1
+Altagracia		MX	Chiapas	17.032	-92.775	1
+Almodóvar del Pinar		ES	Castille-La Mancha	39.717	-1.883	1
+Alamor		PE	Piura	-4.480	-80.399	1
+Altona		US	Illinois	41.115	-90.165	1
+Alba		US	Texas	32.793	-95.634	1
+Aldearrubia		ES	Castille and León	41.008	-5.498	1
+Alt Tellin		DE	Mecklenburg-Vorpommern	53.845	13.244	1
+Alao		AS	Eastern District	-14.268	-170.564	1
+Aliveren		TR	Denizli	37.212	29.426	1
+Alksniupiai		LT	Siauliai	55.815	23.776	1
+Alvington		GB	England	51.704	-2.575	1
+Álvaro Obregón		MX	Tamaulipas	23.173	-99.693	1
+Alloue		FR	New Aquitaine	46.028	0.515	1
+Álvaro Obregón		MX	Puebla	18.904	-97.425	1
+Al Khuljān		PS	West Bank	32.454	35.144	1
+Alet-les-Bains		FR	Occitanie	42.994	2.256	1
+Allensville		US	Pennsylvania	40.536	-77.817	1
+Ali Oune		DJ	Ali Sabieh	11.392	43.142	1
+Alton		US	New Hampshire	43.452	-71.218	1
+Altona		US	Colorado	40.134	-105.283	1
+Altanbulag		MN	Selenge Province	50.316	106.499	0
+Algerri		ES	Catalonia	41.815	0.636	0
+Alleshausen		DE	Baden-Wurttemberg	48.104	9.622	0
+Alfara de Algimia		ES	Valencia	39.767	-0.350	0
+Algarrobo del Águila		AR	La Pampa	-36.401	-67.145	0
+Alca		PE	Arequipa	-15.135	-72.765	0
+Almegíjar		ES	Andalusia	36.903	-3.301	0
+Alianza Cristiana		PE	Loreto	-3.475	-76.434	0
+Altenburg		AT	Lower Austria	48.648	15.593	0
+Albuñán		ES	Andalusia	37.227	-3.133	0
+Altino		IT	Abruzzo	42.100	14.333	0
+Almersbach		DE	Rheinland-Pfalz	50.683	7.633	0
+Alterkülz		DE	Rheinland-Pfalz	50.033	7.467	0
+Almaraz de Duero		ES	Castille and León	41.475	-5.917	0
+Alfafara		ES	Valencia	38.773	-0.556	0
+Alacón		ES	Aragon	41.026	-0.698	0
+Alcubierre		ES	Aragon	41.808	-0.453	0
+Alatskivi		EE	Tartu	58.598	27.134	0
+Alcolea del Pinar		ES	Castille-La Mancha	41.036	-2.466	0
+Alesanco		ES	La Rioja	42.414	-2.817	0
+Alkersum		DE	Schleswig-Holstein	54.708	8.509	0
+Alıcık		TR	Amasya	40.803	35.323	0
+Alunișu		RO	Olt	44.717	24.550	0
+Alagyaz		AM	Aragatsotn	40.681	44.288	0
+Alió		ES	Catalonia	41.294	1.306	0
+Allerheiligen im Mühlkreis		AT	Upper Austria	48.302	14.651	0
+Allerheiligen im Mühlkreis	Allerheiligen im Muehlkreis	AT	Upper Austria	48.302	14.651	0
+Aldea del Obispo		ES	Castille and León	40.707	-6.793	0
+Alfarnatejo		ES	Andalusia	36.996	-4.261	0
+Aliaga		ES	Aragon	40.674	-0.703	0
+Allendorf		DE	Thuringia	50.655	11.158	0
+Allerona		IT	Umbria	42.812	11.975	0
+Alsdorf		DE	Rheinland-Pfalz	49.888	6.468	0
+Alviano		IT	Umbria	42.591	12.298	0
+Aldea Real		ES	Castille and León	41.186	-4.166	0
+Altenhausen		DE	Saxony-Anhalt	52.262	11.254	0
+Alfauir		ES	Valencia	38.933	-0.250	0
+Albalate de las Nogueras		ES	Castille-La Mancha	40.366	-2.277	0
+Albaladejo del Cuende		ES	Castille-La Mancha	39.807	-2.229	0
+Alberuela de Tubo		ES	Aragon	41.908	-0.214	0
+Almendral de la Cañada		ES	Castille-La Mancha	40.185	-4.742	0
+Alcalá del Obispo		ES	Aragon	42.077	-0.291	0
+Alto de Jesús		PA	Veraguas Province	8.262	-81.484	0
+Allai		IT	Sardinia	39.957	8.864	0
+Alice Superiore		IT	Piedmont	45.461	7.779	0
+Alkersleben		DE	Thuringia	50.850	11.033	0
+Albaredo		IT	Lombardy	46.103	9.590	0
+Altstrimmig		DE	Rheinland-Pfalz	50.100	7.300	0
+Alt Bennebek		DE	Schleswig-Holstein	54.383	9.433	0
+Altidona		IT	The Marches	43.108	13.796	0
+Altissimo		IT	Veneto	45.614	11.252	0
+Altarejos		ES	Castille-La Mancha	39.913	-2.357	0
+Almenar de Soria		ES	Castille and León	41.682	-2.201	0
+Aldehuela de la Bóveda		ES	Castille and León	40.851	-6.053	0
+Algadefe		ES	Castille and León	42.219	-5.584	0
+Allmannsweiler		DE	Baden-Wurttemberg	48.029	9.594	0
+Ala di Stura		IT	Piedmont	45.315	7.303	0
+Aldeaseca de la Frontera		ES	Castille and León	40.942	-5.207	0
+Alzano Scrivia		IT	Piedmont	45.018	8.881	0
+Altaussee		AT	Styria	47.638	13.763	0
+Alcañizo		ES	Castille-La Mancha	39.903	-5.106	0
+Alfés		ES	Catalonia	41.521	0.621	0
+Alcocer		ES	Castille-La Mancha	40.470	-2.609	0
+Aldeaseca		ES	Castille and León	41.049	-4.817	0
+Alquézar		ES	Aragon	42.173	0.026	0
+Altenhof		DE	Schleswig-Holstein	54.434	9.873	0
+Aldeanueva de Figueroa		ES	Castille and León	41.148	-5.524	0
+Alagna Valsesia		IT	Piedmont	45.852	7.938	0
+Alcollarín		ES	Extremadura	39.245	-5.739	0
+Almonacid de la Cuba		ES	Aragon	41.281	-0.793	0
+Albiztur		ES	Basque Country	43.129	-2.136	0
+Altmelon		AT	Lower Austria	48.462	14.966	0
+Alcalá de Gurrea		ES	Aragon	42.067	-0.685	0
+Alpandeire		ES	Andalusia	36.634	-5.202	0
+Albano Vercellese		IT	Piedmont	45.426	8.381	0
+Alustante		ES	Castille-La Mancha	40.614	-1.659	0
+Albagiara		IT	Sardinia	39.787	8.862	0
+Altavilla Monferrato		IT	Piedmont	44.994	8.376	0
+Altenmoor		DE	Schleswig-Holstein	53.762	9.570	0
+Aldford		GB	England	53.128	-2.868	0
+Alcalá de Ebro		ES	Aragon	41.815	-1.194	0
+Algimia de Almonacid		ES	Valencia	39.917	-0.433	0
+Almedíjar		ES	Valencia	39.867	-0.400	0
+Altenbeuthen		DE	Thuringia	50.592	11.601	0
+Alice Bel Colle		IT	Piedmont	44.726	8.451	0
+Almiserà		ES	Valencia	38.917	-0.283	0
+Altilia		IT	Calabria	39.130	16.253	0
+Almenara de Tormes		ES	Castille and León	41.064	-5.824	0
+Albalatillo		ES	Aragon	41.735	-0.151	0
+Alba de Yeltes		ES	Castille and León	40.672	-6.317	0
+Alcanó		ES	Catalonia	41.481	0.617	0
+Alicún		ES	Andalusia	36.966	-2.602	0
+Alba		ES	Aragon	40.618	-1.347	0
+Altweidelbach		DE	Rheinland-Pfalz	49.983	7.567	0
+Aljucén		ES	Extremadura	39.044	-6.331	0
+Aldehuela de Yeltes		ES	Castille and León	40.663	-6.243	0
+Almaluez		ES	Castille and León	41.289	-2.269	0
+Alhóndiga		ES	Castille-La Mancha	40.527	-2.824	0
+Alo		WF	Alo	-14.311	-178.111	0
+Alpette		IT	Piedmont	45.409	7.578	0
+Albersdorf		DE	Thuringia	50.903	11.773	0
+Alerre		ES	Aragon	42.165	-0.464	0
+Alfiano Natta		IT	Piedmont	45.049	8.207	0
+Almendra		ES	Castille and León	41.229	-6.341	0
+Altınyaka		TR	Antalya	36.559	30.348	0
+Albugnano		IT	Piedmont	45.078	7.971	0
+Alameda del Valle		ES	Madrid	40.919	-3.842	0
+Alcázar del Rey		ES	Castille-La Mancha	40.063	-2.808	0
+Albillos		ES	Castille and León	42.277	-3.789	0
+Albornos		ES	Castille and León	40.838	-4.881	0
+Aldea de San Miguel		ES	Castille and León	41.461	-4.616	0
+Altendorf		AT	Lower Austria	47.650	16.017	0
+Alcudia de Veo		ES	Valencia	39.917	-0.350	0
+Allenfeld		DE	Rheinland-Pfalz	49.867	7.667	0
+Alconada		ES	Castille and León	40.911	-5.363	0
+Aleksandrów		PL	Łódź Voivodeship	51.271	19.990	0
+Alis		PE	Lima region	-12.279	-75.787	0
+Albosaggia		IT	Lombardy	46.147	9.854	0
+Alcocer de Planes		ES	Valencia	38.795	-0.402	0
+Aldeacipreste		ES	Castille and León	40.381	-5.898	0
+Aldeanueva del Codonal		ES	Castille and León	41.082	-4.544	0
+Alcubilla de Avellaneda		ES	Castille and León	41.726	-3.305	0
+Alarcón		ES	Castille-La Mancha	39.550	-2.083	0
+Almajano		ES	Castille and León	41.851	-2.338	0
+Aldearrodrigo		ES	Castille and León	41.110	-5.807	0
+Alconaba		ES	Castille and León	41.724	-2.385	0
+Alcubilla de Nogales		ES	Castille and León	42.128	-5.922	0
+Algodre		ES	Castille and León	41.566	-5.604	0
+Alocén		ES	Castille-La Mancha	40.575	-2.750	0
+Alcudia de Monteagud		ES	Andalusia	37.235	-2.267	0
+Alconchel de la Estrella		ES	Castille-La Mancha	39.720	-2.574	0
+Alcoroches		ES	Castille-La Mancha	40.627	-1.746	0
+Almócita		ES	Andalusia	37.003	-2.791	0
+Aldeanueva de Santa Cruz		ES	Castille and León	40.382	-5.421	0
+Albeta		ES	Aragon	41.826	-1.499	0
+Albendea		ES	Castille-La Mancha	40.488	-2.417	0
+Alcalá de la Vega		ES	Castille-La Mancha	40.033	-1.517	0
+Alcalá de Moncayo		ES	Aragon	41.786	-1.695	0
+Allepuz		ES	Aragon	40.493	-0.725	0
+Alarba		ES	Aragon	41.205	-1.613	0
+Almazul		ES	Castille and León	41.574	-2.146	0
+Aldeavieja de Tormes		ES	Castille and León	40.583	-5.617	0
+Albessen		DE	Rheinland-Pfalz	49.517	7.333	0
+Alborge		ES	Aragon	41.334	-0.357	0
+Alsodux		ES	Andalusia	37.002	-2.595	0
+Alconchel de Ariza		ES	Aragon	41.204	-2.122	0
+Aldealafuente		ES	Castille and León	41.672	-2.325	0
+Alarilla		ES	Castille-La Mancha	40.847	-3.103	0
+Albero Alto		ES	Aragon	42.050	-0.337	0
+Alesón		ES	La Rioja	42.406	-2.689	0
+Alfántega		ES	Aragon	41.828	0.148	0
+Aldeanueva de Guadalajara		ES	Castille-La Mancha	40.680	-3.044	0
+Almadrones		ES	Castille-La Mancha	40.901	-2.774	0
+Aldeanueva de la Sierra		ES	Castille and León	40.616	-6.100	0
+Almudaina		ES	Valencia	38.760	-0.351	0
+Algora		ES	Castille-La Mancha	40.963	-2.667	0
+Aldeaseca de Alba		ES	Castille and León	40.819	-5.447	0
+Alberite de San Juan		ES	Aragon	41.820	-1.471	0
+Altscheid		DE	Rheinland-Pfalz	50.017	6.400	0
+Al ‘Inān		YE	Al Jawf	16.722	44.313	0
+Alba de Cerrato		ES	Castille and León	41.813	-4.365	0
+Alpanseque		ES	Castille and León	41.265	-2.671	0
+Alcantud		ES	Castille-La Mancha	40.548	-2.333	0
+Aldeonte		ES	Castille and León	41.351	-3.678	0
+Alto		IT	Piedmont	44.109	8.002	0
+Albero Bajo		ES	Aragon	42.024	-0.380	0
+Albaretto della Torre		IT	Piedmont	44.596	8.065	0
+Alobras		ES	Aragon	40.182	-1.387	0
+Alaminos		ES	Castille-La Mancha	40.863	-2.726	0
+Alcohujate		ES	Castille-La Mancha	40.418	-2.615	0
+Alforque		ES	Aragon	41.329	-0.385	0
+Aldealengua de Santa María		ES	Castille and León	41.462	-3.467	0
+Aldeasoña		ES	Castille and León	41.473	-4.057	0
+Alcubilla de las Peñas		ES	Castille and León	41.251	-2.527	0
+Algar de Mesa		ES	Castille-La Mancha	41.135	-1.960	0
+Aladrén		ES	Aragon	41.249	-1.156	0
+Albera Ligure		IT	Piedmont	44.702	9.067	0
+Allein		IT	Aosta Valley	45.807	7.273	0
+Alcaine		ES	Aragon	40.953	-0.706	0
+Altable		ES	Castille and León	42.603	-3.077	0
+Alconada de Maderuelo		ES	Castille and León	41.450	-3.486	0
+Alcocero de Mola		ES	Castille and León	42.472	-3.358	0
+Almochuel		ES	Aragon	41.280	-0.551	0
+Aldealseñor		ES	Castille and León	41.879	-2.316	0
+Alentisque		ES	Castille and León	41.421	-2.332	0
+Albsfelde		DE	Schleswig-Holstein	53.683	10.700	0
+Almenara de Adaja		ES	Castille and León	41.214	-4.678	0
+Alique		ES	Castille-La Mancha	40.587	-2.644	0
+Albendiego		ES	Castille-La Mancha	41.227	-3.052	0
+Algarra		ES	Castille-La Mancha	40.000	-1.433	0
+Aldehuela de Liestos		ES	Aragon	41.064	-1.701	0
+Aliud		ES	Castille and León	41.654	-2.253	0
+Almarza de Cameros		ES	La Rioja	42.217	-2.599	0
+Aldealpozo		ES	Castille and León	41.783	-2.204	0
+Almohaja		ES	Aragon	40.605	-1.438	0
+Alpeñés		ES	Aragon	40.800	-1.066	0
+Alcolea de las Peñas		ES	Castille-La Mancha	41.210	-2.785	0
+Aldealcorvo		ES	Castille and León	41.244	-3.791	0
+Algua		IT	Lombardy	45.826	9.722	0
+Allueva		ES	Aragon	40.985	-1.043	0
+Al Musaymīr		YE	Laḩij	13.444	44.615	0
+Al Khāniq		YE	Sanaa Governorate	15.503	44.182	0
+Al Aqţa‘		YE	Ma’rib	14.662	45.351	0
+Al Atārib		SY	Aleppo	36.139	36.825	0
+Al Aḩad		YE	Dhamār	14.258	43.642	0
+Al Bahlūlīyah		SY	Latakia	35.637	35.960	0
+Al Ba‘āj		IQ	Nineveh	36.043	41.716	0
+Al Bilād		YE	Muhafazat Hadramaout	16.138	49.292	0
+Al Burayqah		YE	Aden	12.739	44.884	0
+Al Buşayrah		SY	Deir ez-Zor	35.156	40.427	0
+Al Buţayḩah		IL	Northern District	32.909	35.632	0
+Al Bāriqīyah		SY	Tartus	34.829	36.229	0
+Al Bāţinah		YE	Muhafazat Hadramaout	15.483	48.433	0
+Al Fayşalīyah		JO	Madaba	31.749	35.769	0
+Al Furqlus		SY	Homs	34.606	37.087	0
+Al Fākhūrah		SY	Latakia	35.498	36.010	0
+Al Ghandūrah		SY	Aleppo	36.669	37.733	0
+Al Ghayl		YE	Al Jawf	16.108	44.680	0
+Al Ghaylah		YE	Al Bayda	14.596	45.583	0
+Al Ghizlānīyah		SY	Rif-dimashq	33.397	36.455	0
+Al Ghāriyah		SY	Suwayda	32.393	36.651	0
+Al Giref Gharb		SD	Khartoum	15.567	32.583	0
+Al Hijrah		YE	Şa‘dah	17.298	43.387	0
+Al Hinādī		SY	Latakia	35.513	35.874	0
+Al Hāshimīyah		IQ	Babil	32.364	44.660	0
+Al Hāshimīyah		JO	Zarqa	32.129	36.121	0
+Al Jabāyish		IQ	Dhi Qar	30.966	47.002	0
+Al Jabīn		YE	Raymah	14.704	43.599	0
+Al Jalā’		SY	Deir ez-Zor	34.633	40.841	0
+Al Jamīmah		YE	Ḩajjah	16.018	43.596	0
+Al Jarnīyah		SY	Raqqa	36.161	38.233	0
+Al Jarrāḩī		YE	Al Hudaydah	14.133	43.388	0
+Al Jawl		YE	Muhafazat Hadramaout	14.456	48.281	0
+Al Jawādīyah		SY	Al-Hasakah	36.987	41.820	0
+Al Jum‘ah		YE	Dhamār	14.738	43.965	0
+Al Jurbah		YE	Laḩij	13.791	45.159	0
+Al Juwayyidah		JO	Amman	31.887	35.931	0
+Al Jānūdīyah		SY	Idlib	35.885	36.291	0
+Al Jīzah		SY	Daraa	32.570	36.315	0
+Al Karāmah		SY	Raqqa	35.869	39.278	0
+Al Karīmah		SY	Tartus	34.669	36.075	0
+Al Kasrah		SY	Deir ez-Zor	35.567	39.920	0
+Al Kaḩlā’		IQ	Maysan	31.668	47.294	0
+Al Khafsah		SY	Aleppo	36.231	38.022	0
+Al Khamīs		YE	Al Mahwit Governorate	15.185	43.511	0
+Al Kharāb		YE	Şa‘dah	16.991	43.339	0
+Al Khawkhah		YE	Al Hudaydah	13.807	43.249	0
+Al Khirāb		YE	Al Jawf	16.554	44.290	0
+Al Khushnīyah		IL	Northern District	32.999	35.811	0
+Al Khālidīyah		JO	Mafraq	32.179	36.303	0
+Al Khāliş		IQ	Diyala	33.851	44.520	0
+Al Luḩayyah		YE	Al Hudaydah	15.703	42.691	0
+Al Madān		YE	Omran	16.224	43.644	0
+Al Madīd		YE	Sanaa Governorate	15.645	44.473	0
+Al Maghrabah		YE	Ḩajjah	15.877	43.667	0
+Al Majma‘ah		SA	Riyadh Region	25.911	45.357	0
+Al Makhādir		YE	Ibb Governorate	14.122	44.198	0
+Al Malāḩīţ		YE	Şa‘dah	16.768	43.276	0
+Al Manshiya		SD	Khartoum	15.594	32.580	0
+Al Manādhirah		IQ	Najaf	31.907	44.486	0
+Al Manşūrah		SY	Raqqa	35.839	38.743	0
+Al Manşūrah		YE	Aden	12.860	44.982	0
+Al Manşūrīyah		YE	Al Hudaydah	14.686	43.299	0
+Al Marāwi‘ah		YE	Al Hudaydah	14.831	43.154	0
+Al Mashāf		YE	Şa‘dah	16.858	43.198	0
+Al Masālīyah		YE	Ta‘izz	13.532	43.996	0
+Al Matūn		YE	Al Jawf	16.231	44.585	0
+Al Mayfa’ah		YE	Dhamār	14.464	44.549	0
+Al Maymūnah		IQ	Maysan	31.678	46.969	0
+Al Mazra‘ah		SY	Suwayda	32.782	36.478	0
+Al Mazyūnah		OM	Dhofar	17.838	52.660	0
+Al Mazār ash Shamālī		JO	Irbid	32.470	35.797	0
+Al Maşlūb		YE	Al Jawf	16.183	44.626	0
+Al Maşţabah		JO	Jerash	32.184	35.856	0
+Al Maḩfid		YE	Abyan Governorate	14.058	46.913	0
+Al Maḩjal		YE	Al Jawf	16.712	44.848	0
+Al Maḩābishah		YE	Ḩajjah	15.948	43.436	0
+Al Ma‘allā’		YE	Aden	12.790	45.002	0
+Al Ma‘baţlī		SY	Aleppo	36.562	36.743	0
+Al Miftāḩ		YE	Ḩajjah	15.974	43.464	0
+Al Mighlāf		YE	Al Hudaydah	15.288	43.189	0
+Al Milāḩ		YE	Laḩij	13.426	44.826	0
+Al Mirwāḩ		YE	Al Mahwit Governorate	15.472	43.429	0
+Al Misrākh		YE	Ta‘izz	13.461	44.020	0
+Al Mughayyir		JO	Karak	31.406	35.771	0
+Al Mulayḩah		SY	Rif-dimashq	33.485	36.376	0
+Al Munīrah		YE	Al Hudaydah	15.323	42.930	0
+Al Murayghah		JO	Ma’an	30.095	35.523	0
+Al Mushannaf		SY	Suwayda	32.744	36.776	0
+Al Muwaqqar		JO	Amman	31.815	36.109	0
+Al Muzayri‘ah		SY	Latakia	35.532	36.070	0
+Al Muzayrīb		SY	Daraa	32.711	36.028	0
+Al Māfūd		YE	Shabwah	15.343	47.252	0
+Al Nashmah		YE	Ta‘izz	13.390	43.968	0
+Al Qabw		SY	Homs	34.843	36.455	0
+Al Qadmūs		SY	Tartus	35.099	36.160	0
+Al Qaflah		YE	Omran	16.319	43.768	0
+Al Qamşīyah		SY	Tartus	35.034	36.015	0
+Al Qanāwiş		YE	Al Hudaydah	15.493	43.134	0
+Al Qardāḩah		SY	Latakia	35.456	36.059	0
+Al Qayyārah		IQ	Nineveh	35.799	43.294	0
+Al Qaţan		YE	Muhafazat Hadramaout	15.841	48.456	0
+Al Qaḩţānīyah		SY	Al-Hasakah	37.029	41.546	0
+Al Qurayshīyah		YE	Al Bayda	14.512	44.854	0
+Al Qurḩ		YE	Al Mahrah Governorate	16.733	51.483	0
+Al Quţaylibīyah		SY	Latakia	35.292	36.016	0
+Al Shirūj		YE	Muhafazat Hadramaout	14.685	47.769	0
+Al Wuday‘		YE	Abyan Governorate	13.772	46.018	0
+Al Ya‘rubīyah		SY	Al-Hasakah	36.811	42.062	0
+Al Ḩabīlayn		YE	Laḩij	13.520	44.851	0
+Al Ḩadīyah		YE	Raymah	14.526	43.570	0
+Al Ḩaffah		SY	Latakia	35.598	36.030	0
+Al Ḩajab		YE	Shabwah	14.852	45.529	0
+Al Ḩajar al Aswad		SY	Rif-dimashq	33.458	36.304	0
+Al Ḩamrā’		SY	Hama	35.315	37.086	0
+Al Ḩamzah		IQ	Al-Qadisiyah	31.724	44.977	0
+Al Ḩamīdīyah		SY	Tartus	34.715	35.952	0
+Al Ḩaqlānīyah		IQ	Anbar	34.086	42.362	0
+Al Ḩarf		YE	Omran	16.364	44.094	0
+Al Ḩarjah		YE	Ma’rib	15.489	44.666	0
+Al Ḩashwah		YE	Şa‘dah	16.906	44.276	0
+Al Ḩasā		JO	Tafielah	30.821	35.975	0
+Al Ḩawl		SY	Al-Hasakah	36.390	41.150	0
+Al Ḩawāsh		SY	Homs	34.760	36.321	0
+Al Ḩawījah		IQ	Kirkuk	35.326	43.773	0
+Al Ḩayfah		YE	Sanaa Governorate	15.735	44.238	0
+Al Ḩazm		YE	Al Bayda	14.689	45.610	0
+Al Ḩaḑar		IQ	Nineveh	35.573	42.734	0
+Al Ḩişn		JO	Irbid	32.485	35.884	0
+Al Ḩumaydāt		YE	Al Jawf	16.484	44.429	0
+Al Ḩusayn		YE	Aḑ Ḑāli‘	13.792	44.769	0
+Al Ḩusaynīyah		JO	Karak	31.026	35.723	0
+Al Ḩusaynīyah		JO	Ma’an	30.595	35.797	0
+Al Ḩuşūn		YE	Ma’rib	15.474	45.367	0
+Al Ḩājib		SY	Aleppo	35.864	37.397	0
+Al Ḩāḑir		SY	Aleppo	35.990	37.051	0
+Al ‘Abbāsī		IQ	Kirkuk	35.275	43.596	0
+Al ‘Abdallī		JO	Amman	31.965	35.908	0
+Al ‘Abr		YE	Muhafazat Hadramaout	16.138	47.235	0
+Al ‘Amādīyah		IQ	Duhok	37.092	43.488	0
+Al ‘Amūd		YE	Ma’rib	14.721	45.207	0
+Al ‘Annāzah		SY	Tartus	35.195	36.066	0
+Al ‘Aqabah		YE	Al Bayda	14.272	44.787	0
+Al ‘Arīmah		SY	Aleppo	36.473	37.721	0
+Al ‘Arīḑ		JO	Madaba	31.558	35.657	0
+Al ‘Ashshah		YE	Omran	16.257	43.855	0
+Al ‘Ashārah		SY	Deir ez-Zor	34.921	40.560	0
+Al ‘Awjah		IQ	Salah ad Din	34.533	43.733	0
+Al ‘Awābil		YE	Aḑ Ḑāli‘	13.838	44.864	0
+Al ‘Ayn		YE	Ta‘izz	13.330	44.092	0
+Al ‘Udayn		YE	Ibb Governorate	13.969	43.997	0
+Al ‘Ulayb		YE	Muhafazat Hadramaout	15.147	49.073	0
+Al ‘Urrah		YE	Sanaa Governorate	15.247	43.888	0
+Al ‘Āqir		YE	Shabwah	14.568	45.912	0
+Al-Fulah		SD	West Kordofan	11.712	28.346	0
+Ala		CN	Yunnan	24.998	102.788	0
+Alabio		ID	South Kalimantan	-2.454	115.245	0
+Alacahan		TR	Sivas	39.107	37.597	0
+Alacakaya		TR	Elazığ	38.462	39.862	0
+Alafors		SE	Västra Götaland	57.926	12.078	0
+Alage’er		CN	Xinjiang	39.343	77.901	0
+Alagoa		PT	Portalegre	39.361	-7.539	0
+Alah Sāy		AF	Kapisa	34.897	69.720	0
+Alahanpanjang		ID	West Sumatra	-1.075	100.794	0
+Alak		ID	East Nusa Tenggara	-10.197	123.533	0
+Alakaga		CN	Xinjiang	41.547	82.766	0
+Alamikambang		NI	North Caribbean Coast	13.500	-84.224	0
+Alamillo		ES	Castille-La Mancha	38.678	-4.790	0
+Alandroal		PT	Évora	38.702	-7.403	0
+Alanga		ID	East Nusa Tenggara	-9.539	119.753	0
+Alangasí		EC	Pichincha	-0.307	-78.416	0
+Alanís		ES	Andalusia	38.033	-5.717	0
+Alas Tengah Krajan		ID	East Java	-7.749	113.495	0
+Alasbuluh		ID	East Java	-8.010	114.407	0
+Alasmalang		ID	East Java	-7.139	114.590	0
+Alastaro		FI	Southwest Finland	60.950	22.850	0
+Alatan Hada		CN	Inner Mongolia	47.958	119.596	0
+Alatan'molezhen		CN	Inner Mongolia	48.664	116.811	0
+Alaçam		TR	Samsun	41.606	35.598	0
+Albasu		NG	Kano State	11.674	9.141	0
+Albayrak		TR	Van	38.143	44.201	0
+Albentosa		ES	Aragon	40.103	-0.768	0
+Albeştii de Argeş		RO	Arges	45.217	24.667	0
+Albinyana		ES	Catalonia	41.250	1.483	0
+Alcamenca		PE	Ayacucho	-13.657	-74.147	0
+Alcoutim		PT	Faro	37.474	-7.472	0
+Aldar		MN	Dzabkhan	47.642	96.537	0
+Aldehuela del Codonal		ES	Castille and León	41.055	-4.539	0
+Aldeía Nova		AO	Cuanza Norte	-8.615	15.110	0
+Alebtong		UG	Northern Region	2.245	33.255	0
+Alegia		ES	Basque Country	43.101	-2.096	0
+Alegia	Alegria de Oria	ES	Basque Country	43.101	-2.096	0
+Alegrete		PT	Portalegre	39.240	-7.323	0
+Alejandría		CO	Antioquia	6.377	-75.141	0
+Aleksandrovac		RS	Central Serbia	43.459	21.052	0
+Aleksandrovka		RU	Orenburg Oblast	52.683	54.413	0
+Aleksandrovskoye		RU	Tomsk Oblast	60.429	77.864	0
+Alekseyevka		RU	Samara Oblast	52.583	51.274	0
+Alemba		ID	East Nusa Tenggara	-8.152	124.744	0
+Aletengxire		CN	Inner Mongolia	39.580	109.758	0
+Alexander von Humboldt		PE	Ucayali	-8.828	-75.051	0
+Alfândega		AO	Uíge	-7.537	15.838	0
+Alfândega da Fé		PT	Bragança	41.343	-6.961	0
+Alga		KG	Batken	40.236	71.499	0
+Algarrobo		CO	Magdalena Department	10.186	-74.061	0
+Algha		KZ	Aktobe	49.899	57.328	0
+Aliabad		PK	Gilgit-Baltistan	36.307	74.615	0
+Aliero		NG	Kebbi	12.288	4.471	0
+Aliko		AL	Vlorë County	39.859	20.079	0
+Alilem		PH	Ilocos	16.886	120.530	0
+Aliuroba		ID	East Nusa Tenggara	-8.238	123.790	0
+Alkaleri		NG	Bauchi	10.267	10.332	0
+Alkiza		ES	Basque Country	43.173	-2.109	0
+Alkiza	Alquiza	ES	Basque Country	43.173	-2.109	0
+Allealle		ID	South Kalimantan	-3.912	116.304	0
+Allenstown		US	New Hampshire	43.157	-71.405	0
+Allerheiligen im Mürztal		AT	Styria	47.482	15.404	0
+Allerheiligen im Mürztal	Allerheiligen im Muerztal	AT	Styria	47.482	15.404	0
+Allington		GB	England	51.150	-1.700	0
+Allkaj		AL	Fier County	40.858	19.755	0
+Allu		ID	West Sulawesi	-3.425	118.991	0
+Almadén de la Plata		ES	Andalusia	37.872	-6.081	0
+Almagro		PH	Eastern Visayas	11.911	124.286	0
+Almis Marmoucha		MA	Fes-Meknes	33.320	-4.180	0
+Almoguera		ES	Castille-La Mancha	40.297	-2.982	0
+Alnmouth		GB	England	55.400	-1.600	0
+Aloindonu		ID	East Nusa Tenggara	-8.158	124.508	0
+Alongshan		CN	Inner Mongolia	51.698	121.866	0
+Alonsotegi		ES	Basque Country	43.245	-2.988	0
+Alpens		ES	Catalonia	42.119	2.101	0
+Alpköy		TR	Erzincan	39.614	39.186	0
+Alpköy	Alpkoey	TR	Erzincan	39.614	39.186	0
+Alpujarra		CO	Tolima Department	3.392	-74.933	0
+Alpurai		PK	Khyber Pakhtunkhwa	34.920	72.633	0
+Alta Floresta		BR	Mato Grosso	-9.876	-56.086	0
+Alta Floresta d'Oeste		BR	Rondônia	-11.929	-61.994	0
+Altamira		VE	Barinas	8.824	-70.502	0
+Altan		MN	Dzabkhan	48.117	95.717	0
+Altan Hil		CN	Inner Mongolia	45.200	115.500	0
+Altan Xiret		CN	Inner Mongolia	39.577	109.753	0
+Altan-Ovoo		MN	Arkhangai Province	47.447	101.755	0
+Altanbulag		MN	Central Aimak	47.700	106.400	0
+Altanbulag		MN	Dzabkhan	49.307	96.342	0
+Altanteel		MN	Hovd	47.110	92.844	0
+Altay		MN	Dzabkhan	49.703	96.359	0
+Altendorf		DE	Bavaria	49.800	11.017	0
+Altforweiler		DE	Saarland	49.274	6.706	0
+Altheim		DE	Baden-Wurttemberg	48.145	9.447	0
+Altheim		DE	Baden-Wurttemberg	48.328	9.770	0
+Alto Alegre		BR	Roraima	2.989	-61.309	0
+Alto Caballero		PA	Ngöbe-Buglé Comarca	8.293	-81.675	0
+Alto Chicapa		AO	Lunda Sul	-10.932	19.151	0
+Alto Cuito		AO	Moxico	-13.433	18.867	0
+Alto Larán		PE	Ica	-13.441	-76.087	0
+Altos de Güera		PA	Los Santos Province	7.531	-80.621	0
+Altos de Güera	Altos de Gueera	PA	Los Santos Province	7.531	-80.621	0
+Altraga		MN	Khövsgöl Province	50.179	98.972	0
+Altunemil		CN	Xinjiang	46.119	83.090	0
+Altzaga		ES	Basque Country	43.065	-2.154	0
+Altzaga	Alzaga	ES	Basque Country	43.065	-2.154	0
+Altınordu		TR	Ordu	40.984	37.873	0
+Altınova		TR	Balıkesir	39.217	26.790	0
+Altıntaş		TR	Kütahya	39.060	30.109	0
+Alue Bilie		ID	Aceh	4.005	96.560	0
+Alue Glumpang		ID	Aceh	5.079	96.765	0
+Aluhaluh		ID	South Kalimantan	-3.499	114.544	0
+Alukama		ID	East Nusa Tenggara	-10.743	123.046	0
+Alung		ID	South Kalimantan	-2.516	115.427	0
+Alurbulu		ID	Central Java	-7.512	108.840	0
+Alvaiázere		PT	Leiria	39.823	-8.380	0
+Alájar		ES	Andalusia	37.874	-6.665	0
+Al’menevo		RU	Kurgan Oblast	54.945	63.576	0
+Ålen		NO	Trøndelag	62.842	11.301	0
+Ålgård		NO	Rogaland	58.764	5.853	0
+Āl Ma‘ūdah		YE	Al Bayda	14.211	45.387	0
+ِAl Taif		SD	Khartoum	15.566	32.571	0
+‘Allān		JO	Balqa	32.118	35.744	0
+‘Alāqahdārī Aṯghar		AF	Zabul	31.735	67.357	0
+‘Alāqahdārī Gēlān		AF	Ghazni	32.727	67.637	0
+‘Alāqahdārī Saṟōbī		AF	Paktika	32.793	69.087	0
+‘Alāqahdārī Shāh Jōy		AF	Zabul	32.522	67.413	0
+‘Alāqahdārī Yōsuf Khēl		AF	Paktika	33.052	68.650	0
+‘Alāqahdārī-ye Almār		AF	Faryab	35.846	64.531	0
+‘Alī Khēl		AF	Paktia	33.943	69.719	0
+‘Alī Shēr ‘Alāqahdārī		AF	Khowst	33.436	70.067	0
+‘Alīābād		AF	Kunduz	36.521	68.900	0

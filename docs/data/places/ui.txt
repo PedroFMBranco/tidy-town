@@ -1,0 +1,88 @@
+Vienna	uin	AT	Vienna	48.208	16.372	1691
+Weinan	Ui-lam-chhi	CN	Shaanxi	34.504	109.509	1199
+Weihai	Ui-hai	CN	Shandong	37.509	122.114	844
+Weihai	Ui-hai-chhi	CN	Shandong	37.509	122.114	844
+Winnipeg	Uinipeg	CA	Manitoba	49.884	-97.147	750
+Winnipeg	Uinnipeg	CA	Manitoba	49.884	-97.147	750
+Winnipeg	uinipegu	CA	Manitoba	49.884	-97.147	750
+Uijeongbu-si		KR	Gyeonggi-do	37.742	127.047	479
+Uijeongbu-si	uijeongbusi	KR	Gyeonggi-do	37.742	127.047	479
+Wichita	Uichita	US	Kansas	37.692	-97.338	396
+Wichita	Uichito	US	Kansas	37.692	-97.338	396
+Wichita	Uichyta	US	Kansas	37.692	-97.338	396
+Wichita	uichitʼo	US	Kansas	37.692	-97.338	396
+Windhoek	uintofukku	NA	Khomas Region	-22.559	17.083	386
+Uíge		AO	Uíge	-7.609	15.061	323
+Uíge	Uije	AO	Uíge	-7.609	15.061	323
+Uíge	Uizhe	AO	Uíge	-7.609	15.061	323
+Kariega	Uitenhage	ZA	Eastern Cape	-33.756	25.401	291
+Wiesbaden	Uisibada	DE	Hesse	50.086	8.244	289
+Winston-Salem	Uinston-Sejlem	US	North Carolina	36.100	-80.244	241
+Winston-Salem	Uinstun-Sejlum	US	North Carolina	36.100	-80.244	241
+Windsor	Uindzur	CA	Ontario	42.300	-83.017	230
+Windsor	Uinsor	CA	Ontario	42.300	-83.017	230
+Windsor	uindzori	CA	Ontario	42.300	-83.017	230
+Windsor	uinza	CA	Ontario	42.300	-83.017	230
+Wigan	Uigan	GB	England	53.543	-2.637	175
+Wigan	Uigun	GB	England	53.543	-2.637	175
+Whitby	Uitbi	CA	Ontario	43.883	-78.933	139
+Whitby	uittobi	CA	Ontario	43.883	-78.933	139
+Wuyishan	Uishan'	CN	Fujian	27.760	118.031	137
+Willemstad	uiremusutatto	CW		12.122	-68.886	125
+Wilmington	Uilmington	US	North Carolina	34.236	-77.946	116
+Wilmington	Uilmingtun	US	North Carolina	34.236	-77.946	116
+Wilmington	uiruminton	US	North Carolina	34.236	-77.946	116
+Wichita Falls	Uichito Fols	US	Texas	33.914	-98.493	105
+Wichita Falls	uichitaforuzu	US	Texas	33.914	-98.493	105
+Whittier	Uitiur	US	California	33.979	-118.033	87
+Whittier	uittia	US	California	33.979	-118.033	87
+Wilmington	Uilmingtan	US	Delaware	39.746	-75.547	71
+Wilmington	Uilmington	US	Delaware	39.746	-75.547	71
+Wilmington	Uilmingtun	US	Delaware	39.746	-75.547	71
+Wilmington	uiruminton	US	Delaware	39.746	-75.547	71
+Wimbledon	Uimbldan	GB	England	51.422	-0.208	68
+Wimbledon	Uimbldon	GB	England	51.422	-0.208	68
+Wimbledon	Uimbuldun	GB	England	51.422	-0.208	68
+Wimbledon	uimbldoni	GB	England	51.422	-0.208	68
+Wimbledon	uinburudon	GB	England	51.422	-0.208	68
+Wik’ro	Uikro	ET	Tigray	13.795	39.603	64
+Uiwang		KR	Gyeonggi-do	37.365	126.948	63
+Wheaton	Uiton	US	Illinois	41.866	-88.107	54
+Uiju		KP	P'yŏngan-bukto	40.199	124.532	50
+Uiju	Ui-tsiu	KP	P'yŏngan-bukto	40.199	124.532	50
+Uiju	Uiju-up	KP	P'yŏngan-bukto	40.199	124.532	50
+Uithoorn		NL	North Holland	52.237	4.826	28
+Uiraúna		BR	Paraíba	-6.518	-38.412	15
+Uiramutã		BR	Roraima	4.596	-60.168	14
+Uitgeest		NL	North Holland	52.529	4.710	13
+Uibaí		BR	Bahia	-11.337	-42.133	13
+Uitkerke		BE	Flanders	51.307	3.137	8
+Uithuizen		NL	Groningen	53.407	6.671	5
+Uivar		RO	Timiș County	45.658	20.906	4
+Uinskoye		RU	Perm Krai	56.881	56.581	4
+Uittamo		FI	Southwest Finland	60.420	22.257	4
+Uitikon		CH	Zurich	47.369	8.457	3
+Uirapuru		BR	Goiás	-14.285	-49.922	3
+Uithuizermeeden		NL	Groningen	53.414	6.724	3
+Uitbergen		BE	Flanders	51.022	3.955	2
+Uis		NA	Erongo Region	-21.218	14.866	2
+Uichteritz		DE	Saxony-Anhalt	51.207	11.922	1
+Uioara de Jos		RO	Alba County	46.371	23.839	1
+Uintah		US	Utah	41.144	-111.923	1
+Uikhoven		BE	Flanders	50.924	5.719	1
+Uileacu de Criș		RO	Bihor County	47.082	22.214	1
+Uitikon / Waldegg		CH	Zurich	47.363	8.464	1
+Uileacu de Beiuș		RO	Bihor County	46.685	22.221	1
+Uitikon / Uitikon (Dorfkern)		CH	Zurich	47.371	8.453	1
+Uitikon / Halde		CH	Zurich	47.372	8.456	1
+Uiasca		RO	Arges	44.883	24.824	1
+Uila		RO	Mureș County	46.931	24.619	1
+Uileacu de Munte		RO	Bihor County	47.118	21.998	1
+Uitweg		NL	Utrecht	51.983	5.017	1
+Uileacu Șimleului		RO	Sălaj County	47.279	22.754	1
+Uihei		RO	Timiș County	45.912	20.862	1
+Uiasa		ID	East Nusa Tenggara	-10.154	123.463	0
+Uimbí		EC	Esmeraldas	0.958	-78.772	0
+Uitao		ID	East Nusa Tenggara	-10.191	123.407	0
+Uitiuhtuan		ID	East Nusa Tenggara	-10.283	123.318	0
+Ŭijin-dong		KP	Chagang	40.975	126.496	0

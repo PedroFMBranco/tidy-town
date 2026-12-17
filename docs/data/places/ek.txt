@@ -1,0 +1,111 @@
+Lagos	Eko	NG	Lagos	6.454	3.395	15388
+Ecatepec de Morelos	Ekatepek de Morelos	MX	México	19.600	-99.049	1645
+Ecatepec de Morelos	Ekatepeko	MX	México	19.600	-99.049	1645
+Yekaterinburg	Ekaterimburgo	RU	Sverdlovsk Oblast	56.857	60.615	1495
+Yekaterinburg	Ekaterinbourg	RU	Sverdlovsk Oblast	56.857	60.615	1495
+Yekaterinburg	Ekaterinburg	RU	Sverdlovsk Oblast	56.857	60.615	1495
+Yekaterinburg	Ekaterinburgo	RU	Sverdlovsk Oblast	56.857	60.615	1495
+Yekaterinburg	ekaterinburuku	RU	Sverdlovsk Oblast	56.857	60.615	1495
+Esenyurt	Eksinoz	TR	Istanbul	41.027	28.677	984
+Dnipro	Ekaterineslaw	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	Ekaterinoslav	UA	Dnipropetrovsk	48.467	35.041	975
+Krasnodar	Ekaterinodar	RU	Krasnodar Krai	45.045	38.982	900
+Bhubaneswar	Ekamra-Kshetra	IN	Odisha	20.272	85.834	885
+Warangal	Ekasila Nagaram	IN	Telangana	18.000	79.583	705
+Ado-Ekiti	Ekiti	NG	Ekiti State	7.623	5.221	435
+East Jerusalem	Ekialdeko Jerusalem	PS	West Bank	31.783	35.234	428
+Ikot Ekpene	Ekpene	NG	Akwa Ibom State	5.182	7.715	255
+Akron	ekran	US	Ohio	41.081	-81.519	198
+Ise-Ekiti	Ekiti	NG	Ekiti State	7.465	5.423	190
+Ijero-Ekiti	Ekiti	NG	Ekiti State	7.815	5.067	168
+Akhmīm	Ekhmin	EG	Sohag	26.562	31.746	151
+Aix-en-Provence	Eks an Provans	FR	Provence-Alpes-Côte d'Azur	43.528	5.450	147
+Aix-en-Provence	Eksanprovansa	FR	Provence-Alpes-Côte d'Azur	43.528	5.450	147
+Aix-en-Provence	ekusu=an=purovuansu	FR	Provence-Alpes-Côte d'Azur	43.528	5.450	147
+Exeter	Ekseter	GB	England	50.724	-3.528	131
+Exeter	Eksetera	GB	England	50.724	-3.528	131
+Exeter	Ekseteris	GB	England	50.724	-3.528	131
+Exeter	Eksetero	GB	England	50.724	-3.528	131
+Exeter	Eksetur	GB	England	50.724	-3.528	131
+Exeter	ekuseta	GB	England	50.724	-3.528	131
+Ekibastuz		KZ	Pavlodar Region	51.724	75.323	121
+Ekibastuz	Ekibastouz	KZ	Pavlodar Region	51.724	75.323	121
+Ekibastuz	Ekibastus	KZ	Pavlodar Region	51.724	75.323	121
+Ekibastuz	Ekibastuza	KZ	Pavlodar Region	51.724	75.323	121
+Ekibastuz	Ekibastuzas	KZ	Pavlodar Region	51.724	75.323	121
+Ekibastuz	Ekibastuzugol'	KZ	Pavlodar Region	51.724	75.323	121
+Ekibastuz	ekibaseutujeu	KZ	Pavlodar Region	51.724	75.323	121
+Ekibastuz	ekibasutosu	KZ	Pavlodar Region	51.724	75.323	121
+Queenstown	EKomani	ZA	Eastern Cape	-31.898	26.875	119
+East Harlem	Ekialdeko Harlem	US	New York	40.795	-73.942	116
+Ikere-Ekiti	Ekiti	NG	Ekiti State	7.497	5.230	103
+El Ejido	Ekhido	ES	Andalusia	36.776	-2.815	85
+Ecunna	Ekunha	AO	Huambo	-12.679	15.506	83
+Ekpé		BJ	Ouémé	6.392	2.537	75
+Extremoz	eksatremoja	BR	Rio Grande do Norte	-5.706	-35.307	62
+Ekpoma		NG	Edo State	6.743	6.140	60
+Ekangala		ZA	Gauteng	-25.668	28.730	58
+Acre	Eka	IL	Northern District	32.928	35.076	53
+Acre	ekar	IL	Northern District	32.928	35.076	53
+Acre	ekara	IL	Northern District	32.928	35.076	53
+Acre	ekare	IL	Northern District	32.928	35.076	53
+Acre	eke	IL	Northern District	32.928	35.076	53
+Acre	Əkka	IL	Northern District	32.928	35.076	53
+Eket		NG	Akwa Ibom State	4.642	7.924	26
+Ekazhevo		RU	Ingushetiya Republic	43.212	44.823	26
+Ekondo Titi		CM	South-West	4.603	9.040	24
+Ekeren		BE	Flanders	51.281	4.418	23
+Ekenäs		FI	Uusimaa	59.974	23.434	14
+Ekenäs	Ekenaes	FI	Uusimaa	59.974	23.434	14
+Ekuvukeni		ZA	KwaZulu-Natal	-28.468	30.155	14
+Ekerö		SE	Stockholm	59.291	17.812	12
+Ekerö	Ekeroe	SE	Stockholm	59.291	17.812	12
+Eksjö		SE	Jönköping	57.666	14.972	10
+Eksjö	Eksjoe	SE	Jönköping	57.666	14.972	10
+Ekma		IN	Bihar	26.054	86.612	10
+Ekhtīārābād		IR	Kerman	30.327	56.920	10
+Eklahare		IN	Maharashtra	19.980	73.882	9
+Eklahra		IN	Madhya Pradesh	22.204	78.689	8
+Ekangar Sarai		IN	Bihar	25.223	85.230	7
+Ekinözü		TR	Kahramanmaraş	38.060	37.188	6
+Ekinözü	Ekinoezue	TR	Kahramanmaraş	38.060	37.188	6
+Eksaarde		BE	Flanders	51.149	3.968	6
+Eksel		BE	Flanders	51.152	5.391	6
+Ekáli		GR	Attica	38.110	23.835	6
+Ekulindeni		ZA	Mpumalanga	-26.046	31.023	5
+Eke		BE	Flanders	50.959	3.640	5
+Ekerem		TM	Balkan	38.066	53.841	4
+Ekenrooi		NL	North Brabant	51.397	5.486	4
+Ekeby		SE	Skåne	56.000	12.967	3
+Eksochí		GR	Epirus	39.687	20.822	3
+Ekongo		NA	Ohangwena Region	-17.567	17.217	3
+Ekota		CA	Alberta	53.450	-113.442	3
+Ekängen		SE	Östergötland	58.467	15.633	2
+Ekängen	Ekaengen	SE	Östergötland	58.467	15.633	2
+Ekmul		MX	Yucatán	20.965	-89.349	2
+Ekkassa		LK	Southern Province	6.117	81.000	2
+Ekenässjön		SE	Jönköping	57.492	15.022	2
+Ekenässjön	Ekenaessjoen	SE	Jönköping	57.492	15.022	2
+Ekeby-Almby		SE	Örebro	59.260	15.330	2
+Ekinyolu		TR	Bingöl	38.907	40.574	1
+Ekpedz		MX	Yucatán	20.317	-88.430	1
+Ekimchan		RU	Amur Oblast	53.069	132.940	1
+Ekshärad		SE	Värmland	60.173	13.496	1
+Ekshärad	Ekshaerad	SE	Värmland	60.173	13.496	1
+Ekeby		SE	Stockholm	59.250	17.520	1
+Ekinciler		TR	Diyarbakır Province	38.148	39.982	1
+Ekinyazı		TR	Şanlıurfa	36.729	39.141	1
+Ekince		TR	Diyarbakır Province	37.833	39.900	1
+Eknakán		MX	Yucatán	20.759	-89.371	1
+Ekīs		IR	East Azerbaijan	37.248	46.209	1
+Ekmekçiler		TR	Siirt	37.885	42.126	1
+Ekkára		GR	Central Greece	39.154	22.197	1
+Ek-Balam		MX	Yucatán	20.123	-89.065	1
+Ekincik		TR	Ağrı	39.554	43.073	1
+Ekhabi		RU	Sakhalin Oblast	53.510	142.970	1
+Ekalaka		US	Montana	45.889	-104.553	0
+Ekasapta		ID	East Nusa Tenggara	-8.331	122.999	0
+Ekateta		ID	East Nusa Tenggara	-9.971	123.948	0
+Ekeremor		NG	Bayelsa State	5.058	5.780	0
+Ekhephini		ZA	Eastern Cape	-30.968	27.593	0
+Ekou		CN	Shanxi	39.131	113.191	0

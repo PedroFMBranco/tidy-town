@@ -1,0 +1,2045 @@
+Shanghai	hu	CN	Shanghai	31.222	121.458	24874
+Chengdu	Hua-yang	CN	Sichuan	30.667	104.067	20938
+Ho Chi Minh City	hu zhi ming shi	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Foshan	Huk-sang	CN	Guangdong	23.027	113.131	9043
+Foshan	Hut-san-chhi	CN	Guangdong	23.027	113.131	9043
+Huai'an		CN	Jiangsu	33.589	119.019	4556
+Huai'an	Huai-yin	CN	Jiangsu	33.589	119.019	4556
+Huai'an	Huai-yin-ch'eng	CN	Jiangsu	33.589	119.019	4556
+Huai'an	Huai-yin-hsien	CN	Jiangsu	33.589	119.019	4556
+Huai'an	Huai-yin-shih	CN	Jiangsu	33.589	119.019	4556
+Huai'an	Huaiyin	CN	Jiangsu	33.589	119.019	4556
+Huai'an	huai an shi	CN	Jiangsu	33.589	119.019	4556
+Hohhot	Hu-ho-hao-t'e	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Hu-ho-hao-t'e-shih	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Huhe Hoter	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Huhehaote	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Huhehot	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Huhhot	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	hu he hao te	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	hu he hao te shi	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	hu hxt	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	hu shi	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	huheohaoteo si	CN	Inner Mongolia	40.811	111.652	3446
+Huainan		CN	Anhui	32.626	116.997	3034
+Huainan	huai nan shi	CN	Anhui	32.626	116.997	3034
+Huizhou		CN	Guangdong	23.111	114.415	2900
+Huizhou	Hue Chau	CN	Guangdong	23.111	114.415	2900
+Huizhou	Hui-chiu-chhi	CN	Guangdong	23.111	114.415	2900
+Huizhou	Hui-chou	CN	Guangdong	23.111	114.415	2900
+Huizhou	Hui-chou-ch'eng	CN	Guangdong	23.111	114.415	2900
+Huizhou	Hui-chou-chen	CN	Guangdong	23.111	114.415	2900
+Huizhou	Hui-yang	CN	Guangdong	23.111	114.415	2900
+Huizhou	Huichou-fu	CN	Guangdong	23.111	114.415	2900
+Huizhou	Huitsjou	CN	Guangdong	23.111	114.415	2900
+Huizhou	Hujdzov	CN	Guangdong	23.111	114.415	2900
+Huizhou	hu-ijeou si	CN	Guangdong	23.111	114.415	2900
+Huizhou	hui zhou	CN	Guangdong	23.111	114.415	2900
+Huizhou	hui zhou shi	CN	Guangdong	23.111	114.415	2900
+Yunfu	Hun-phu-chhi	CN	Guangdong	22.928	112.038	2613
+Yunfu	Hung-pu	CN	Guangdong	22.928	112.038	2613
+Ouagadougou	Huagadugu	BF	Centre	12.366	-1.534	2415
+Houston	Hustonia	US	Texas	29.763	-95.363	2314
+Houston	Hustono	US	Texas	29.763	-95.363	2314
+Houston	husatana	US	Texas	29.763	-95.363	2314
+Zhuhai	Huengchow	CN	Guangdong	22.277	113.568	2207
+Fuyang	Hu-iong-chhi	CN	Anhui	32.900	115.817	1769
+Warsaw	hua sha	PL	Mazovia	52.230	21.012	1702
+Fukuoka	Hukuoka	JP	Fukuoka	33.600	130.417	1612
+Fukuoka	hukuoka si	JP	Fukuoka	33.600	130.417	1612
+Ciudad Juárez	Huaresa	MX	Chihuahua	31.720	-106.461	1512
+Ciudad Juárez	hua lei si cheng	MX	Chihuahua	31.720	-106.461	1512
+Khulna	Hulna	BD	Khulna Division	22.810	89.564	1501
+Cixi	Hu-shan-chen	CN	Zhejiang	30.176	121.246	1458
+Cixi	Hu-shan-so-ch'eng	CN	Zhejiang	30.176	121.246	1458
+Cixi	Hushan	CN	Zhejiang	30.176	121.246	1458
+Cixi	hu shan	CN	Zhejiang	30.176	121.246	1458
+Cixi	hu shan jie dao	CN	Zhejiang	30.176	121.246	1458
+Huế		VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Huế	Huje	VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Nouakchott	huo suo	MR		18.086	-15.979	1185
+Huaibei		CN	Anhui	33.974	116.792	1113
+Huaibei	Huai-baek	CN	Anhui	33.974	116.792	1113
+Huaibei	Huai-pei	CN	Anhui	33.974	116.792	1113
+Huaibei	Huai-pei-shih	CN	Anhui	33.974	116.792	1113
+Huaibei	Huaibejus	CN	Anhui	33.974	116.792	1113
+Huaibei	Huajbej	CN	Anhui	33.974	116.792	1113
+Huaibei	Huaybey	CN	Anhui	33.974	116.792	1113
+Huaibei	huai bei	CN	Anhui	33.974	116.792	1113
+Huaibei	huai bei shi	CN	Anhui	33.974	116.792	1113
+Huzhou		CN	Zhejiang	30.870	120.093	1016
+Huzhou	Hu-chou	CN	Zhejiang	30.870	120.093	1016
+Huzhou	Hu-chou-shih	CN	Zhejiang	30.870	120.093	1016
+Huzhou	Huchow	CN	Zhejiang	30.870	120.093	1016
+Huzhou	Huchowfu	CN	Zhejiang	30.870	120.093	1016
+Huzhou	Huhinghsien	CN	Zhejiang	30.870	120.093	1016
+Huzhou	Huzhou City	CN	Zhejiang	30.870	120.093	1016
+Huzhou	Huzhou Shi	CN	Zhejiang	30.870	120.093	1016
+Huzhou	hu zhou	CN	Zhejiang	30.870	120.093	1016
+Huzhou	hu zhou shi	CN	Zhejiang	30.870	120.093	1016
+Huludao		CN	Liaoning	40.752	120.836	944
+Huludao	Hu-lu-tao	CN	Liaoning	40.752	120.836	944
+Huludao	Hu-lu-tao-hsien	CN	Liaoning	40.752	120.836	944
+Huludao	hu lu dao	CN	Liaoning	40.752	120.836	944
+Huludao	hu lu dao shi	CN	Liaoning	40.752	120.836	944
+Hubballi		IN	Karnataka	15.348	75.134	944
+Hubballi	Hubli	IN	Karnataka	15.348	75.134	944
+Hubballi	Hubli City	IN	Karnataka	15.348	75.134	944
+Donetsk	Hughesovka	UA	Donetsk	48.023	37.802	902
+Valencia	hua lun xi ya	ES	Valencia	39.474	-0.380	824
+Anqing	Huai-ning	CN	Anhui	30.514	117.047	804
+Anqing	Huai-ning-hsien	CN	Anhui	30.514	117.047	804
+Homs	Huems	SY	Homs	34.724	36.726	775
+Homs	Hums	SY	Homs	34.724	36.726	775
+Homs	Humus	SY	Homs	34.724	36.726	775
+Homs	huo mu si	SY	Homs	34.724	36.726	775
+Al Ḩudaydah	Hudaida	YE	Al Hudaydah	14.798	42.955	735
+Al Ḩudaydah	Hudaydah	YE	Al Hudaydah	14.798	42.955	735
+Washington	hua sheng dun te qu	US	District of Columbia	38.895	-77.036	690
+Fuxin	Hu-sin-chhi	CN	Liaoning	42.016	121.659	689
+Huangshi		CN	Hubei	30.247	115.048	688
+Huangshi	Huan-shi	CN	Hubei	30.247	115.048	688
+Huangshi	Huan-shih	CN	Hubei	30.247	115.048	688
+Huangshi	Huang-shih	CN	Hubei	30.247	115.048	688
+Huangshi	Huang-shih-shih	CN	Hubei	30.247	115.048	688
+Huangshi	Huangshi Shi	CN	Hubei	30.247	115.048	688
+Huangshi	Huangsi	CN	Hubei	30.247	115.048	688
+Huangshi	Huangsji	CN	Hubei	30.247	115.048	688
+Huangshi	huang shi	CN	Hubei	30.247	115.048	688
+Huangshi	huang shi shi	CN	Hubei	30.247	115.048	688
+Hongkou	Hung-k'ou	CN	Shanghai	31.250	121.489	688
+Hongkou	Hung-k'ou-ch'u	CN	Shanghai	31.250	121.489	688
+Binzhou	Hui-min	CN	Shandong	37.367	118.017	683
+Sanmenxia	Hui-hsing	CN	Henan	34.781	111.193	669
+Huangpu		CN	Shanghai	31.238	121.478	656
+Huangpu	huang pu	CN	Shanghai	31.238	121.478	656
+Honchō	Hunabasi	JP	Chiba	35.701	139.986	645
+Honchō	Hunabasi-chhi	JP	Chiba	35.701	139.986	645
+Honchō	hunabasi si	JP	Chiba	35.701	139.986	645
+Hwaseong-si	hua cheng shi	KR	Gyeonggi-do	37.207	126.817	641
+Gold Coast	huang jin hai an	AU	Queensland	-28.000	153.431	641
+Huambo		AO	Huambo	-12.776	15.739	595
+Huambo	Huambas	AO	Huambo	-12.776	15.739	595
+Huambo	Huamdo	AO	Huambo	-12.776	15.739	595
+Huambo	hu'ambo	AO	Huambo	-12.776	15.739	595
+Huambo	huyambo	AO	Huambo	-12.776	15.739	595
+Huaihua		CN	Hunan	27.563	110.004	553
+Huaihua	Huai-hua	CN	Hunan	27.563	110.004	553
+Huaihua	huai hua shi	CN	Hunan	27.563	110.004	553
+Jiamusi	Hua-ch'uan-hsien	CN	Heilongjiang	46.797	130.311	550
+Jiamusi	Hua-chuan	CN	Heilongjiang	46.797	130.311	550
+Xinzhou	Hung-ciu	CN	Shanxi	38.409	112.733	545
+Kotō	hu dong	JP	Kumamoto	32.779	130.745	544
+Hongjiang	Hung-chiang	CN	Hunan	27.110	109.996	476
+Hongjiang	Hung-chiang-chen	CN	Hunan	27.110	109.996	476
+Hongjiang	Hung-chiang-shih	CN	Hunan	27.110	109.996	476
+Hongjiang	Hungkiang	CN	Hunan	27.110	109.996	476
+Fukuyama	Hukuyama	JP	Hiroshima	34.483	133.367	469
+Fukuyama	Hukuyama-chhi	JP	Hiroshima	34.483	133.367	469
+Fukuyama	hukuyama si	JP	Hiroshima	34.483	133.367	469
+Huangshan		CN	Anhui	29.711	118.312	461
+Huangshan	Huangshan City	CN	Anhui	29.711	118.312	461
+Huangshan	Huangshan Shi	CN	Anhui	29.711	118.312	461
+Huangshan	huang shan	CN	Anhui	29.711	118.312	461
+Huangshan	huang shan shi	CN	Anhui	29.711	118.312	461
+Huancayo		PE	Junin	-12.069	-75.210	456
+Huancayo	Huancaya	PE	Junin	-12.069	-75.210	456
+Huancayo	Huankajus	PE	Junin	-12.069	-75.210	456
+Huancayo	hu'anka'o	PE	Junin	-12.069	-75.210	456
+Huancayo	hu'ankayo	PE	Junin	-12.069	-75.210	456
+Huancayo	huyankayo	PE	Junin	-12.069	-75.210	456
+Şanlıurfa	Hustinianupolis	TR	Şanlıurfa	37.167	38.794	450
+Fujisawa	Huzisawa-chhi	JP	Kanagawa	35.349	139.477	440
+Fujisawa	hujisawa si	JP	Kanagawa	35.349	139.477	440
+Wong Tai Sin	huang da xian	HK	Wong Tai Sin District	22.350	114.183	425
+Wellington	hui ling dun	NZ	Wellington Region	-41.287	174.776	382
+Seremban	hua cheng	MY	Negeri Sembilan	2.730	101.938	373
+Huanggang		CN	Hubei	30.451	114.870	367
+Huanggang	Huanggang Shi	CN	Hubei	30.451	114.870	367
+Huanggang	huang gang	CN	Hubei	30.451	114.870	367
+Huanggang	huang gang shi	CN	Hubei	30.451	114.870	367
+Huocheng		CN	Xinjiang	44.053	80.872	360
+Huocheng	Huocheng County	CN	Xinjiang	44.053	80.872	360
+Huocheng	huo cheng	CN	Xinjiang	44.053	80.872	360
+Huocheng	huo cheng xian	CN	Xinjiang	44.053	80.872	360
+Hulunbuir		CN	Inner Mongolia	49.211	119.756	349
+Hulunbuir	hu lun bei er	CN	Inner Mongolia	49.211	119.756	349
+Hulunbuir	hu lun bei er shi	CN	Inner Mongolia	49.211	119.756	349
+Hŭngnam		KP	South Hamgyong	39.842	127.632	346
+Hŭngnam	Hungbong-ni	KP	South Hamgyong	39.842	127.632	346
+Hŭngnam	Hungdogi-dong	KP	South Hamgyong	39.842	127.632	346
+Hŭngnam	Hungdogil-tong	KP	South Hamgyong	39.842	127.632	346
+Hŭngnam	Hungdok-2-dong	KP	South Hamgyong	39.842	127.632	346
+Hŭngnam	Hungdok-tong	KP	South Hamgyong	39.842	127.632	346
+Hŭngnam	Hungdoki-dong	KP	South Hamgyong	39.842	127.632	346
+Hŭngnam	Hungdong-ni	KP	South Hamgyong	39.842	127.632	346
+Hŭngnam	Hungnam-dong	KP	South Hamgyong	39.842	127.632	346
+Hŭngnam	Hungnam-ni	KP	South Hamgyong	39.842	127.632	346
+Hŭngnam	Hungyam	KP	South Hamgyong	39.842	127.632	346
+Khorramshahr	Huerremsehr	IR	Khuzestan	30.441	48.184	331
+Khorramshahr	Hürremşehr	IR	Khuzestan	30.441	48.184	331
+Khorramshahr	huo la mu sha he er	IR	Khuzestan	30.441	48.184	331
+Xingyi	Huang-ts'ao-pa	CN	Guizhou	25.096	104.906	323
+Xingyi	Huangcaoba	CN	Guizhou	25.096	104.906	323
+Kingston upon Hull	Hull	GB	England	53.745	-0.335	314
+Kingston upon Hull	Hulo	GB	England	53.745	-0.335	314
+Fukushima	Hukusima	JP	Fukushima	37.750	140.467	294
+Al Hufūf	Huefuf	SA	Eastern Province	25.365	49.588	293
+Al Hufūf	Hufuf	SA	Eastern Province	25.365	49.588	293
+Adıyaman	Husnimansur	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	Husnumansur	TR	Adıyaman Province	37.764	38.276	291
+Dengzhou	Huazhou	CN	Henan	32.683	112.089	285
+Dengzhou	hua zhou	CN	Henan	32.683	112.089	285
+Ulanhot	Huai-yuan-chen	CN	Inner Mongolia	46.083	122.083	266
+Hulan Ergi		CN	Heilongjiang	47.204	123.633	265
+Jersey City	Hudson	US	New Jersey	40.728	-74.078	264
+Huayin		CN	Shaanxi	34.565	110.066	263
+Huayin	Hua-yin-hsien	CN	Shaanxi	34.565	110.066	263
+Huayin	Hua-yin-hsien-ch'eng	CN	Shaanxi	34.565	110.066	263
+Oaxaca	Huaxyacac Juarez	MX	Oaxaca	17.060	-96.725	255
+Hobart	huo ba te	AU	Tasmania	-42.879	147.329	255
+Juliaca	Hullaqa	PE	Puno	-15.500	-70.133	246
+Juliaca	hu li ya ka	PE	Puno	-15.500	-70.133	246
+Juliaca	hulliaka	PE	Puno	-15.500	-70.133	246
+Fuji	Huzi-chhi	JP	Shizuoka	35.167	138.683	245
+Fuji	huji si	JP	Shizuoka	35.167	138.683	245
+Ḩalwān	Hulwan	EG	Cairo	29.841	31.301	230
+Huanren		CN	Liaoning	41.265	125.367	230
+Huanren	Huai-jen	CN	Liaoning	41.265	125.367	230
+Huanren	Huan-jen	CN	Liaoning	41.265	125.367	230
+Huanren	Huan-jen-chen	CN	Liaoning	41.265	125.367	230
+Huanren	Huan-jen-hsien	CN	Liaoning	41.265	125.367	230
+Huanggang		CN	Guangdong	23.677	117.000	226
+Huanggang	Huang-kang	CN	Guangdong	23.677	117.000	226
+Huanggang	Huang-kang-ch'eng	CN	Guangdong	23.677	117.000	226
+Huanggang	Huang-kang-chen	CN	Guangdong	23.677	117.000	226
+Huanggang	Huanggang Zhen	CN	Guangdong	23.677	117.000	226
+Huanggang	huang gang	CN	Guangdong	23.677	117.000	226
+Kanchipuram	huang zhi	IN	Tamil Nadu	12.835	79.700	222
+Arakawa	huang chuan	JP	Tokyo	35.738	139.780	217
+Arakawa	huang chuan qu	JP	Tokyo	35.738	139.780	217
+Huntsville		US	Alabama	34.730	-86.586	215
+Huntsville	Hunts Spring	US	Alabama	34.730	-86.586	215
+Zhubei	Hung-mao	TW	Taiwan	24.838	121.008	213
+Hailar	Hu-lun	CN	Inner Mongolia	49.200	119.700	211
+Hurghada		EG	Red Sea	27.257	33.813	207
+Hurghada	Hurgada	EG	Red Sea	27.257	33.813	207
+Hurghada	huleugada	EG	Red Sea	27.257	33.813	207
+Hosapete	huo si pei te	IN	Karnataka	15.270	76.387	206
+Córdoba	Huilonco	MX	Veracruz	18.884	-96.926	205
+Al Khums	Humsas	LY	Al Marqab	32.649	14.262	202
+Al Khums	hu mu si	LY	Al Marqab	32.649	14.262	202
+Al Khums	humseu	LY	Al Marqab	32.649	14.262	202
+Huntington Beach		US	California	33.660	-117.999	202
+Huánuco		PE	Huánuco Department	-9.929	-76.240	197
+Huánuco	Huanukas	PE	Huánuco Department	-9.929	-76.240	197
+Huánuco	hu'anuko	PE	Huánuco Department	-9.929	-76.240	197
+Huánuco	huyanuko	PE	Huánuco Department	-9.929	-76.240	197
+Hub		PK	Balochistan	25.026	66.885	196
+Hyesan	hui shan	KP	Yanggang-do	41.402	128.178	193
+Hyesan	hui shan shi	KP	Yanggang-do	41.402	128.178	193
+Humen		CN	Guangdong	22.819	113.673	192
+Humen	Hu-men-chai	CN	Guangdong	22.819	113.673	192
+Humen	Hu-nien	CN	Guangdong	22.819	113.673	192
+Humen	Humen Zhen	CN	Guangdong	22.819	113.673	192
+Humen	hu men	CN	Guangdong	22.819	113.673	192
+Humen	hu men zhen	CN	Guangdong	22.819	113.673	192
+Khujand	Hucand	TJ	Sughd	40.283	69.622	191
+Khujand	Hudzand	TJ	Sughd	40.283	69.622	191
+Huixing		CN	Chongqing	29.684	106.615	187
+Huixing	Huanggeping	CN	Chongqing	29.684	106.615	187
+Huixing	Huixing Jiedao	CN	Chongqing	29.684	106.615	187
+Huixing	huang ge ping	CN	Chongqing	29.684	106.615	187
+Huixing	hui xing	CN	Chongqing	29.684	106.615	187
+Huixing	hui xing jie dao	CN	Chongqing	29.684	106.615	187
+Baishan	Hun-chiang	CN	Jilin	41.939	126.420	184
+Baishan	Hun-chiang-shih	CN	Jilin	41.939	126.420	184
+Baishan	Hunjiang	CN	Jilin	41.939	126.420	184
+Gongzhuling	Huai-te	CN	Jilin	43.501	124.820	181
+Gongzhuling	Huai-to-hsien	CN	Jilin	43.501	124.820	181
+Gongzhuling	Huaide	CN	Jilin	43.501	124.820	181
+Hugli		IN	West Bengal	22.909	88.397	177
+Xindi	Hung-hu	CN	Hubei	29.817	113.467	176
+Hoshiārpur	Hushiarpur	IN	Punjab	31.537	75.913	169
+Hollywood	Huolevods	US	California	34.098	-118.327	168
+Khobar	Hubar	SA	Eastern Province	26.279	50.208	166
+Huddersfield		GB	England	53.649	-1.784	149
+Huyện Lâm Hà		VN	Lam Dong	11.816	108.214	145
+Huelva		ES	Andalusia	37.266	-6.940	144
+Huadian		CN	Jilin	42.972	126.741	139
+Huadian	Hua-tien	CN	Jilin	42.972	126.741	139
+Huadian	Hua-tien-chen	CN	Jilin	42.972	126.741	139
+Huadian	Hua-tien-hsien	CN	Jilin	42.972	126.741	139
+Huadian	Huen-tien	CN	Jilin	42.972	126.741	139
+Huadian	hua dian	CN	Jilin	42.972	126.741	139
+Whitby	hui te bi	CA	Ontario	43.883	-78.933	139
+Huinong		CN	Ningxia	39.233	106.769	137
+Huinong	hui nong qu	CN	Ningxia	39.233	106.769	137
+Fujinomiya	Huzinomiya-chhi	JP	Shizuoka	35.217	138.617	133
+Fujinomiya	hujinomiya si	JP	Shizuoka	35.217	138.617	133
+Sīdī Ḥusayn	Ḥusayn	TN	Tunis Governorate	36.756	10.118	130
+Santo António	hua wang tang qu	CN	Guangdong	22.202	113.544	130
+Danshui	Huiyang Qu	CN	Guangdong	22.798	114.467	127
+Danshui	Huiyangshi	CN	Guangdong	22.798	114.467	127
+Danshui	hui yang qu	CN	Guangdong	22.798	114.467	127
+Hua Hin		TH	Prachuap Khiri Khan	12.571	99.959	126
+Hua Hin	Huahin	TH	Prachuap Khiri Khan	12.571	99.959	126
+Nossa Senhora de Fátima	hua de ma tang qu	CN	Guangdong	22.208	113.548	126
+Huicheng		CN	Guangdong	23.038	116.290	126
+Huicheng	Hui-ch'eng-chen	CN	Guangdong	23.038	116.290	126
+Huicheng	Hui-lai-hsien	CN	Guangdong	23.038	116.290	126
+Huicheng	Huilai	CN	Guangdong	23.038	116.290	126
+Huicheng	hui cheng	CN	Guangdong	23.038	116.290	126
+Huixquilucan		MX	México	19.360	-99.350	125
+Huangzhou		CN	Hubei	30.450	114.800	123
+Huangzhou	Huang-chou	CN	Hubei	30.450	114.800	123
+Huangzhou	Huang-chou-chen	CN	Hubei	30.450	114.800	123
+Huangzhou	Huang-chou-fu	CN	Hubei	30.450	114.800	123
+Huangzhou	Huang-kang	CN	Hubei	30.450	114.800	123
+Huangzhou	Huang-kang-hsien	CN	Hubei	30.450	114.800	123
+Huangzhou	Huang-kang-ku-chih	CN	Hubei	30.450	114.800	123
+Huangzhou	Huanggang	CN	Hubei	30.450	114.800	123
+Huaraz		PE	Ancash	-9.526	-77.529	119
+Huaraz	Huaras	PE	Ancash	-9.526	-77.529	119
+Huaraz	Huarasas	PE	Ancash	-9.526	-77.529	119
+Huaraz	hu'araza	PE	Ancash	-9.526	-77.529	119
+Huaraz	huraza	PE	Ancash	-9.526	-77.529	119
+Huaraz	huyaraja	PE	Ancash	-9.526	-77.529	119
+Hưng Yên		VN	Hưng Yên Province	20.646	106.051	119
+Hưng Yên	huga i'ana	VN	Hưng Yên Province	20.646	106.051	119
+Hưng Yên	hunga yena	VN	Hưng Yên Province	20.646	106.051	119
+Aizu-Wakamatsu	hui jin ruo song	JP	Fukushima	37.491	139.945	118
+Narmadapuram	Husengabad	IN	Madhya Pradesh	22.747	77.727	118
+Narmadapuram	huo si hang ge a ba de	IN	Madhya Pradesh	22.747	77.727	118
+Narmadapuram	husangabada	IN	Madhya Pradesh	22.747	77.727	118
+Dasha	Huangpu	CN	Guangdong	23.110	113.442	116
+Lower Hutt	Hutt	NZ	Wellington Region	-41.217	174.917	114
+Lower Hutt	Hutt Bawah	NZ	Wellington Region	-41.217	174.917	114
+Pingshan	Hui-tung	CN	Guangdong	22.994	114.713	114
+Pingshan	Huidong	CN	Guangdong	22.994	114.713	114
+Chorzów	huo ru fu	PL	Silesia	50.306	18.974	113
+Hulan		CN	Heilongjiang	45.893	126.578	109
+Hulan	Hu-lan-chen	CN	Heilongjiang	45.893	126.578	109
+Hulan	Hu-lan-hsien	CN	Heilongjiang	45.893	126.578	109
+Hulan	Hu-lang-ch'eng	CN	Heilongjiang	45.893	126.578	109
+Hulan	hu lan	CN	Heilongjiang	45.893	126.578	109
+Hadera	Hudeira	IL	Haifa	32.442	34.904	108
+Universal City	huan qiu shi	US	California	34.139	-118.353	105
+Waterloo	hua tie lu	CA	Ontario	43.467	-80.516	105
+Daxing	Huang-ts'un	CN	Beijing	39.740	116.327	105
+Daxing	Huang-ts'un-chen	CN	Beijing	39.740	116.327	105
+Daxing	Huangcun	CN	Beijing	39.740	116.327	105
+Pulandian	Huranten	CN	Liaoning	39.395	121.967	104
+Bashan	Hung-ch'i-chen	CN	Jiangxi	27.768	116.050	104
+Huacheng		CN	Guangdong	24.067	115.613	101
+Huacheng	Huacheng Zhen	CN	Guangdong	24.067	115.613	101
+Huacheng	hua cheng	CN	Guangdong	24.067	115.613	101
+Huacheng	hua cheng zhen	CN	Guangdong	24.067	115.613	101
+Hualien City		TW	Taiwan	23.977	121.604	99
+Hualien City	Hua Lien Kang	TW	Taiwan	23.977	121.604	99
+Hualien City	Hua-lien	TW	Taiwan	23.977	121.604	99
+Hualien City	Hua-lien-chiang	TW	Taiwan	23.977	121.604	99
+Hualien City	Hua-lien-hsien	TW	Taiwan	23.977	121.604	99
+Hualien City	Hua-lien-shih	TW	Taiwan	23.977	121.604	99
+Hualien City	Hualian	TW	Taiwan	23.977	121.604	99
+Hualien City	Hualian Shi	TW	Taiwan	23.977	121.604	99
+Hualien City	hua lian shi	TW	Taiwan	23.977	121.604	99
+Bhola	Huyen Bhola	BD	Barisal Division	22.688	90.644	99
+Penzing	Hutteldorf	AT	Vienna	48.200	16.267	98
+Hương Thủy		VN	Thừa Thiên Huế Province	16.422	107.640	95
+Wuchang	Huan-hsi-ling	CN	Heilongjiang	44.928	127.160	95
+Hanamaki	hua juan	JP	Iwate	39.383	141.117	95
+Hanamaki	hua juan shi	JP	Iwate	39.383	141.117	95
+Huazhou		CN	Guangdong	21.633	110.583	92
+Huazhou	Hua-chou	CN	Guangdong	21.633	110.583	92
+Huazhou	Hua-hsien	CN	Guangdong	21.633	110.583	92
+Huddinge		SE	Stockholm	59.237	17.982	90
+Huaidian		CN	Henan	33.433	115.033	90
+Huaidian	Huai-tien	CN	Henan	33.433	115.033	90
+Huaidian	Huai-tien-chen	CN	Henan	33.433	115.033	90
+Huaicheng		CN	Guangdong	23.920	112.176	89
+Huaicheng	Huai-ch'eng-chen	CN	Guangdong	23.920	112.176	89
+Huaicheng	Huai-chi	CN	Guangdong	23.920	112.176	89
+Huaicheng	Huai-chi-hsien	CN	Guangdong	23.920	112.176	89
+Huaicheng	Huaicheng Zhen	CN	Guangdong	23.920	112.176	89
+Huaicheng	Huaiji	CN	Guangdong	23.920	112.176	89
+Huaicheng	huai cheng	CN	Guangdong	23.920	112.176	89
+Huaicheng	huai cheng zhen	CN	Guangdong	23.920	112.176	89
+Houmt Souk	Humk-Suk	TN	Medenine Governorate	33.876	10.857	89
+Houmt Souk	Humt-Suk	TN	Medenine Governorate	33.876	10.857	89
+Val Dor	Hua Du Cun	MY	Penang	5.252	100.490	89
+Val Dor	hua dou	MY	Penang	5.252	100.490	89
+Val Dor	hua dou cun	MY	Penang	5.252	100.490	89
+Hawthorne	huo sang	US	California	33.916	-118.353	88
+Fukuroi	Hukuroi-chhi	JP	Shizuoka	34.750	137.917	88
+Fukuroi	hukuloi si	JP	Shizuoka	34.750	137.917	88
+Junín	hu ning	AR	Buenos Aires	-34.594	-60.946	88
+Santa Fe	Hulpana *	US	New Mexico	35.687	-105.938	88
+Whittier	hui ti er	US	California	33.979	-118.033	87
+Houndé	Hunde	BF	Hauts-Bassins	11.500	-3.517	87
+Hualpén		CL	Biobio	-36.789	-73.102	87
+Hoover	hu fu	US	Alabama	33.405	-86.811	85
+Hoover	hubhara	US	Alabama	33.405	-86.811	85
+Huaiyang		CN	Hebei	37.761	114.517	82
+Huaiyang	Huaiyang Zhen	CN	Hebei	37.761	114.517	82
+Huaiyang	huai yang	CN	Hebei	37.761	114.517	82
+Uman	Human	UA	Cherkasy	48.750	30.219	82
+Homestead	huo mu si te de	US	Florida	25.469	-80.478	81
+Huanglou		CN	Shandong	36.647	118.606	80
+Huehuetenango		GT	Huehuetenango	15.321	-91.470	79
+Huehuetenango	Huehuetenangas	GT	Huehuetenango	15.321	-91.470	79
+Bandar-e Emam Khomeyni	huo mei ni gang	IR	Khuzestan	30.437	49.103	78
+Huai Khwang		TH	Bangkok	13.777	100.579	78
+Huankou		CN	Jiangsu	34.870	116.670	78
+Huangmei		CN	Hubei	30.192	116.025	78
+Huangmei	Huang-mei-hsien	CN	Hubei	30.192	116.025	78
+Huangmei	huang mei	CN	Hubei	30.192	116.025	78
+Fukuchiyama	Hukutiyama	JP	Kyoto	35.300	135.117	77
+Fukuchiyama	hukuchiyama si	JP	Kyoto	35.300	135.117	77
+Hunchun		CN	Jilin	42.867	130.357	77
+Hunchun	Hui-ch'un	CN	Jilin	42.867	130.357	77
+Hunchun	Hun-ch'un-chen	CN	Jilin	42.867	130.357	77
+Hunchun	Hun-ch'un-hsien	CN	Jilin	42.867	130.357	77
+Hunchun	Hun-ch'ung	CN	Jilin	42.867	130.357	77
+Hunchun	Hunchun Shi	CN	Jilin	42.867	130.357	77
+Hunchun	Hungtschung	CN	Jilin	42.867	130.357	77
+Hunchun	hui chun	CN	Jilin	42.867	130.357	77
+Hunchun	hui chun shi	CN	Jilin	42.867	130.357	77
+Hujra Shah Muqim		PK	Punjab	30.742	73.823	76
+Furukawa	Hurukawa	JP	Miyagi	38.572	140.956	76
+Chaoyang	Huinan	CN	Jilin	42.662	126.026	75
+Wyoming	huai e ming	US	Michigan	42.913	-85.705	75
+Huilong		CN	Jiangsu	31.811	121.655	75
+Huilong	Huilong Zhen	CN	Jiangsu	31.811	121.655	75
+Huilong	hui long	CN	Jiangsu	31.811	121.655	75
+Huilong	hui long zhen	CN	Jiangsu	31.811	121.655	75
+Huicheng		CN	Anhui	29.869	118.434	74
+Huicheng	Hui-ch'eng-chen	CN	Anhui	29.869	118.434	74
+Huicheng	Hui-chou	CN	Anhui	29.869	118.434	74
+Huicheng	Huicheng Zhen	CN	Anhui	29.869	118.434	74
+Huicheng	hui cheng	CN	Anhui	29.869	118.434	74
+Huicheng	hui cheng zhen	CN	Anhui	29.869	118.434	74
+Al Qā’im	Husaybah	IQ	Anbar	34.393	40.989	74
+Wattenscheid	hua deng shu te	DE	North Rhine-Westphalia	51.481	7.143	74
+Huayuan		CN	Jiangxi	28.286	117.207	74
+Huayuan	hua yuan	CN	Jiangxi	28.286	117.207	74
+Hương Trà		VN	Thừa Thiên Huế Province	16.525	107.475	73
+Huangchuan		CN	Henan	32.139	115.043	73
+Huangchuan	Huang-ch'uan-hsien	CN	Henan	32.139	115.043	73
+Huangchuan	Huang-chou	CN	Henan	32.139	115.043	73
+Huangchuan	huang chuan	CN	Henan	32.139	115.043	73
+Qarasu	Huo'er Guosi	CN	Xinjiang	44.203	80.416	71
+Qarasu	Huo-ch'eng	CN	Xinjiang	44.203	80.416	71
+Qarasu	Huo-erh-kuo-ssu	CN	Xinjiang	44.203	80.416	71
+Qarasu	huo er guo si	CN	Xinjiang	44.203	80.416	71
+Huashan		CN	Jiangsu	34.630	116.736	71
+Eniwa	hui ting	JP	Hokkaido	42.894	141.576	70
+Hunedoara		RO	Hunedoara County	45.750	22.900	69
+Royal Tunbridge Wells	huang jia tang qiao jing	GB	England	51.133	0.263	69
+Mount Vernon	Hutchinson's	US	New York	40.913	-73.837	69
+Huamak		TH	Bangkok	13.758	100.647	68
+Huajing		CN	Shanghai	31.122	121.449	67
+Huajing	hua jing	CN	Shanghai	31.122	121.449	67
+Lushar	Huang-chung	CN	Qinghai	36.484	101.563	67
+Lushar	Huang-chung-hsien	CN	Qinghai	36.484	101.563	67
+Lushar	Huangzhong	CN	Qinghai	36.484	101.563	67
+Lushar	Huangzhong Xian	CN	Qinghai	36.484	101.563	67
+Lushar	huang zhong xian	CN	Qinghai	36.484	101.563	67
+Washington	hua sheng dun	GB	England	54.900	-1.517	67
+Rockville	Hungerford's Tavern	US	Maryland	39.084	-77.153	67
+Rockville	Hungerfords	US	Maryland	39.084	-77.153	67
+Rockville	Hungerfords Tavern	US	Maryland	39.084	-77.153	67
+North Little Rock	Huntersville	US	Arkansas	34.770	-92.267	67
+North Little Rock	Hunterville	US	Arkansas	34.770	-92.267	67
+Hod HaSharon	huo de xia sha long	IL	Central District	32.159	34.893	66
+Huinan		CN	Jilin	42.623	126.261	66
+Huinan	Hui-nan-chen	CN	Jilin	42.623	126.261	66
+Huinan	Hui-nan-hsien	CN	Jilin	42.623	126.261	66
+Huinan	Huinanzhen	CN	Jilin	42.623	126.261	66
+Huanan		CN	Heilongjiang	46.236	130.546	66
+Huanan	Hu-nan-ying	CN	Heilongjiang	46.236	130.546	66
+Huanan	Hu-nan-ying-chen	CN	Heilongjiang	46.236	130.546	66
+Huanan	Hua-ch'uan	CN	Heilongjiang	46.236	130.546	66
+Huanan	Hua-ch'uan-chen	CN	Heilongjiang	46.236	130.546	66
+Huanan	Hua-nan-chen	CN	Heilongjiang	46.236	130.546	66
+Huanan	Huanan Xian	CN	Heilongjiang	46.236	130.546	66
+Huanan	Huanan Zhen	CN	Heilongjiang	46.236	130.546	66
+Huanan	hua nan	CN	Heilongjiang	46.236	130.546	66
+Huanan	hua nan xian	CN	Heilongjiang	46.236	130.546	66
+Huanan	hua nan zhen	CN	Heilongjiang	46.236	130.546	66
+Huanghua		CN	Shandong	35.889	119.458	66
+Huanghua	Huang-hua-lien	CN	Shandong	35.889	119.458	66
+Huanghua	Huang-hua-tien	CN	Shandong	35.889	119.458	66
+Huanghua	Huanghuadian	CN	Shandong	35.889	119.458	66
+Huaiyuan Chengguanzhen		CN	Anhui	32.959	117.166	66
+Huaiyuan Chengguanzhen	Huai-yuan-hsien	CN	Anhui	32.959	117.166	66
+Huaiyuan Chengguanzhen	huai yuan cheng guan zhen	CN	Anhui	32.959	117.166	66
+Fujioka	Huzioka-chhi	JP	Gunma	36.246	139.072	65
+Fujioka	hujioka si	JP	Gunma	36.246	139.072	65
+Hull		CA	Quebec	45.428	-75.711	64
+Wellington	hui ling dun	US	Florida	26.659	-80.241	63
+Huaral		PE	Lima region	-11.495	-77.208	62
+Lake Elsinore	hu ai er xi nuo	US	California	33.668	-117.327	62
+Hushitai		CN	Liaoning	41.942	123.503	62
+Hushitai	Hu-shih-t'ai	CN	Liaoning	41.942	123.503	62
+Hushitai	hu shi tai	CN	Liaoning	41.942	123.503	62
+Huoqiu Chengguanzhen		CN	Anhui	32.355	116.294	62
+Huoqiu Chengguanzhen	Huo-ch'iu	CN	Anhui	32.355	116.294	62
+Huoqiu Chengguanzhen	huo qiu cheng guan zhen	CN	Anhui	32.355	116.294	62
+Horsens	huo er sen si	DK	Central Jutland	55.861	9.850	61
+Hurlingham		AR	Buenos Aires	-34.590	-58.629	60
+Kosai	hu xi	JP	Shizuoka	34.701	137.523	60
+Huntington Park		US	California	33.982	-118.225	59
+Huiqu		CN	Shandong	36.271	119.049	59
+Hezuo	Hu-yen-k'eng-erh	CN	Gansu	34.986	102.909	59
+Suozhen	Huantai	CN	Shandong	36.954	118.105	59
+Hongqiao	Hung-ch'iao	CN	Hunan	26.768	112.108	58
+Hongqiao	Hung-ch'iao-chen	CN	Hunan	26.768	112.108	58
+Hongqiao	Hung-ch'iao-shih	CN	Hunan	26.768	112.108	58
+Hongqiao	Hungkiao	CN	Hunan	26.768	112.108	58
+Bowie	Huntington City	US	Maryland	38.943	-76.730	58
+Bowie	Huntington Station	US	Maryland	38.943	-76.730	58
+Huangpi		CN	Hubei	30.885	114.378	58
+Huangpi	Huang-p'o	CN	Hubei	30.885	114.378	58
+Huangpi	Huang-pei	CN	Hubei	30.885	114.378	58
+Huangpi	Huang-pei-hsien	CN	Hubei	30.885	114.378	58
+Huangpi	Huangpi Qu	CN	Hubei	30.885	114.378	58
+Huangpi	huang bei	CN	Hubei	30.885	114.378	58
+Huangpi	huang bei qu	CN	Hubei	30.885	114.378	58
+Hoskote	huo si ke tai	IN	Karnataka	13.071	77.798	57
+Fussa	Hussa-chhi	JP	Tokyo	35.737	139.324	57
+Fussa	hus-sa si	JP	Tokyo	35.737	139.324	57
+Daokou	Hua-hsien	CN	Henan	35.569	114.516	57
+Daokou	Huaxian	CN	Henan	35.569	114.516	57
+Hutang		CN	Jiangsu	31.534	119.490	56
+Hutang	hu tang	CN	Jiangsu	31.534	119.490	56
+Honiara	huo ni ya la	SB	Honiara	-9.433	159.950	56
+Baidi	Huanhuaxi	CN	Chongqing	31.058	109.591	56
+Baidi	huan hua xi	CN	Chongqing	31.058	109.591	56
+Huauchinango		MX	Puebla	20.174	-98.055	56
+Humaitá		BR	Amazonas	-7.517	-63.031	56
+Humaitá	Humayta	BR	Amazonas	-7.517	-63.031	56
+Hulu Langat		MY	Selangor	3.114	101.814	55
+Waterloo	hua tie lu  sai la li ang	SL	Western Area	8.339	-13.071	55
+Huangnihe		CN	Jilin	43.558	128.024	55
+Huangnihe	Huang-ni-ho	CN	Jilin	43.558	128.024	55
+Huangnihe	Huang-ni-ho-tzu	CN	Jilin	43.558	128.024	55
+Huguo		CN	Sichuan	28.586	105.367	55
+Huguo	Hu-kuo-chen	CN	Sichuan	28.586	105.367	55
+Huguo	Huguochang	CN	Sichuan	28.586	105.367	55
+Huguo	Huguozhen	CN	Sichuan	28.586	105.367	55
+Huguo	hu guo	CN	Sichuan	28.586	105.367	55
+Huyton		GB	England	53.411	-2.839	55
+Huyton	Huyton with Roby	GB	England	53.411	-2.839	55
+Hürth		DE	North Rhine-Westphalia	50.871	6.868	55
+Hürth	Huerth	DE	North Rhine-Westphalia	50.871	6.868	55
+Konan	hu nan	JP	Shiga	34.999	136.097	55
+Huacho		PE	Lima region	-11.117	-77.606	55
+Huacho	hu'aco	PE	Lima region	-11.117	-77.606	55
+Huacho	huyaco	PE	Lima region	-11.117	-77.606	55
+Huesca		ES	Aragon	42.136	-0.409	54
+Huesca	Hueska	ES	Aragon	42.136	-0.409	54
+Wheaton	hui dun	US	Illinois	41.866	-88.107	54
+Arao	huang wei	JP	Kumamoto	32.979	130.446	54
+Hoboken	huo bo ken	US	New Jersey	40.744	-74.032	54
+Ciudad de Huajuapan de León	Huajuapam	MX	Oaxaca	17.808	-97.780	53
+Ciudad de Huajuapan de León	Huajuapam de Leon	MX	Oaxaca	17.808	-97.780	53
+Ciudad de Huajuapan de León	Huajuapan	MX	Oaxaca	17.808	-97.780	53
+Ciudad de Huajuapan de León	Huajuapan de Leon	MX	Oaxaca	17.808	-97.780	53
+Huntersville		US	North Carolina	35.411	-80.843	53
+Hualong		CN	Shandong	36.946	118.589	53
+Harrisonburg	Hub of the Valley	US	Virginia	38.450	-78.869	53
+Hoffman Estates	huo fu man zhuang yuan	US	Illinois	42.043	-88.080	52
+Huamantla		MX	Tlaxcala	19.315	-97.925	52
+Huamantla	Huamantla de Juarez	MX	Tlaxcala	19.315	-97.925	52
+Zhongxin	Hua-p'ing-chiu-chih	CN	Yunnan	26.617	101.272	52
+Zhongxin	Hua-p'ing-hsien	CN	Yunnan	26.617	101.272	52
+Zhongxin	Hua-p'ing-ku-chih	CN	Yunnan	26.617	101.272	52
+Zhongxin	Huaping	CN	Yunnan	26.617	101.272	52
+Futtsu	Huttu-chhi	JP	Chiba	35.311	139.819	52
+Futtsu	hus-sseu si	JP	Chiba	35.311	139.819	52
+Royal Leamington Spa	huang jia li ming dun wen quan	GB	England	52.285	-1.520	51
+Hunsūr		IN	Karnataka	12.304	76.293	51
+Al Ḩusaynīyah	Huseiniya	EG	Sharqia	30.862	31.918	51
+Al Ḩusaynīyah	Husseiniya	EG	Sharqia	30.862	31.918	51
+Hodal	huo da er	IN	Haryana	27.892	77.367	50
+Huancavelica		PE	Huancavelica	-12.787	-74.973	50
+Huntington		US	West Virginia	38.419	-82.445	49
+Huangji		CN	Jiangsu	34.433	116.983	43
+Hutchinson		US	Kansas	38.061	-97.930	42
+Huizen		NL	North Holland	52.299	5.242	41
+Huntsville		US	Texas	30.724	-95.551	41
+Huejutla de Reyes		MX	Hidalgo	21.140	-98.419	40
+Hückelhoven		DE	North Rhine-Westphalia	51.056	6.227	40
+Hückelhoven	Hueckelhoven	DE	North Rhine-Westphalia	51.056	6.227	40
+Huaquillas		EC	El Oro	-3.475	-80.231	40
+Huixian Chengguanzhen		CN	Gansu	33.768	106.081	40
+Hurst		US	Texas	32.823	-97.171	39
+Hưng Mỹ		VN	Ca Mau	8.900	104.983	39
+Huber Heights		US	Ohio	39.844	-84.125	38
+Humbe		AO	Cunene	-16.686	14.903	36
+Humansdorp		ZA	Eastern Cape	-34.029	24.769	35
+Huangdi		CN	Xinjiang	38.809	77.449	35
+Huntington Station		US	New York	40.853	-73.412	33
+Huzhai		CN	Jiangsu	34.669	117.008	32
+Huilong		CN	Chongqing	30.530	107.481	32
+Huixtla		MX	Chiapas	15.138	-92.466	32
+Huatusco		MX	Veracruz	19.149	-96.968	31
+Huatabampo		MX	Sonora	26.826	-109.642	30
+Humenné		SK	Prešov Region	48.937	21.916	30
+Hufeng		CN	Chongqing	29.715	106.111	30
+Huyanghe		CN	Xinjiang	44.698	84.834	30
+Hurstville		AU	New South Wales	-33.968	151.101	30
+Hucknall		GB	England	53.033	-1.200	30
+Husainābād		IN	Jharkhand	24.528	84.000	29
+Huşi		RO	Vaslui County	46.674	28.059	29
+Hupari		IN	Maharashtra	16.617	74.404	29
+Humberto de Campos		BR	Maranhão	-2.598	-43.461	29
+Hutan Melintang		MY	Perak	3.877	100.933	28
+Huruta		ET	Oromiya	8.150	39.350	28
+Huimanguillo		MX	Tabasco	17.835	-93.389	27
+Hunts Point		US	New York	40.813	-73.884	27
+Huatugou		CN	Qinghai	38.255	90.868	27
+Hualmay		PE	Lima region	-11.096	-77.614	27
+Huntley		US	Illinois	42.168	-88.428	26
+Huolu		CN	Chongqing	29.394	107.873	26
+Huejotzingo		MX	Puebla	19.159	-98.408	26
+Hŭkkyo-ri		KP	North Hwanghae	38.799	125.792	25
+Hunucmá		MX	Yucatán	21.016	-89.877	25
+Hudkeshwar Buzurg		IN	Maharashtra	21.082	79.127	24
+Hucheng		CN	Chongqing	30.815	107.542	24
+Hūn		LY	Al Jufrah	29.127	15.948	24
+Hualqui		CL	Biobio	-36.973	-72.936	24
+Huntingdon		GB	England	52.330	-0.187	24
+Hunt Valley		US	Maryland	39.500	-76.641	24
+H̱ura		IL	Southern District	31.301	34.936	23
+Huimin		CN	Chongqing	29.462	106.705	23
+Hukeri		IN	Karnataka	16.231	74.602	23
+Hutto		US	Texas	30.543	-97.547	23
+Hudson		US	Ohio	41.240	-81.441	22
+Huetamo de Núñez		MX	Michoacán	18.626	-100.900	22
+Huamachuco		PE	La Libertad	-7.800	-78.067	22
+Hulbuk		TJ	Khatlon Province	37.805	69.645	22
+Huskvarna		SE	Jönköping	57.786	14.302	22
+Hungund		IN	Karnataka	16.062	76.059	21
+Husum		DE	Schleswig-Holstein	54.486	9.052	21
+Huaura		PE	Lima region	-11.070	-77.599	21
+Humacao		PR	Humacao	18.150	-65.827	20
+Hulu Yam Lama		MY	Selangor	3.454	101.641	20
+Huangshan		CN	Yunnan	26.826	100.219	20
+Huy		BE	Wallonia	50.519	5.233	20
+Huntsville		CA	Ontario	45.333	-79.216	20
+Huissen		NL	Gelderland	51.938	5.933	20
+Humberstone		GB	England	52.647	-1.086	19
+Huby		PL	Lower Silesia	51.089	17.041	19
+Huanta		PE	Ayacucho	-12.933	-74.250	19
+Hudiyuzi		CN	Xinjiang	43.926	81.412	19
+Hutagalli		IN	Karnataka	12.342	76.586	18
+Humanes de Madrid		ES	Madrid	40.250	-3.831	18
+Huntington		US	New York	40.868	-73.426	18
+Hunting Park		US	Pennsylvania	40.017	-75.144	18
+Huercal-Overa		ES	Andalusia	37.389	-1.943	18
+Huilango		MX	México	19.681	-99.256	17
+Hummelsbüttel		DE	Hamburg	53.648	10.041	17
+Hummelsbüttel	Hummelsbuettel	DE	Hamburg	53.648	10.041	17
+Huoshilafu		CN	Xinjiang	37.866	76.696	17
+Huimin		CN	Yunnan	22.261	100.083	17
+Huntington		US	Indiana	40.883	-85.497	17
+Hukumpeta		IN	Andhra Pradesh	16.989	81.802	17
+Huwei		CN	Chongqing	29.906	107.639	17
+Huckarde		DE	North Rhine-Westphalia	51.532	7.415	17
+Huai Yot		TH	Trang	7.789	99.635	17
+Hückeswagen		DE	North Rhine-Westphalia	51.150	7.345	16
+Hückeswagen	Hueckeswagen	DE	North Rhine-Westphalia	51.150	7.345	16
+Hünfeld		DE	Hesse	50.680	9.767	16
+Hünfeld	Huenfeld	DE	Hesse	50.680	9.767	16
+Huarmey		PE	Ancash	-10.068	-78.152	16
+Hualin		CN	Gansu	34.826	104.752	16
+Hudiksvall		SE	Gävleborg	61.727	17.106	16
+Hunts Cross		GB	England	53.356	-2.866	16
+Hueytown		US	Alabama	33.451	-86.997	16
+Humble		US	Texas	29.999	-95.262	16
+Husainpur		IN	Punjab	31.312	75.322	16
+Hude		DE	Lower Saxony	53.107	8.468	16
+Humbermede		CA	Ontario	43.752	-79.544	16
+Hurricane		US	Utah	37.175	-113.290	16
+Huanuni		BO	Oruro	-18.289	-66.836	15
+Humboldtkolonie		DE	North Rhine-Westphalia	50.932	6.995	15
+Huchuan		CN	Gansu	34.926	106.147	15
+Huércal de Almería		ES	Andalusia	36.885	-2.438	15
+Hudson		US	Massachusetts	42.392	-71.566	15
+Hugo		US	Minnesota	45.160	-92.993	14
+Humewood-Cedarvale		CA	Ontario	43.691	-79.428	14
+Hunters Creek		US	Florida	28.361	-81.422	14
+Huliyār		IN	Karnataka	13.584	76.542	14
+Huangsha		CN	Chongqing	30.264	107.376	14
+Hutchinson		US	Minnesota	44.888	-94.370	14
+Hüllhorst		DE	North Rhine-Westphalia	52.275	8.669	14
+Hüllhorst	Huellhorst	DE	North Rhine-Westphalia	52.275	8.669	14
+Hung Hom		HK	Kowloon City	22.307	114.185	14
+Hünxe		DE	North Rhine-Westphalia	51.634	6.697	14
+Hünxe	Huenxe	DE	North Rhine-Westphalia	51.634	6.697	14
+Hudson		US	Wisconsin	44.975	-92.757	14
+Huangshui		CN	Chongqing	30.245	108.390	14
+Hulyaypole		UA	Zaporizhzhia	47.667	36.256	13
+Hunasamaranahalli		IN	Karnataka	13.144	77.617	13
+Huron		US	South Dakota	44.363	-98.214	13
+Huntington Hills		CA	Alberta	51.117	-114.067	13
+Huilong		CN	Chongqing	29.729	105.863	13
+Hulikal		IN	Tamil Nadu	11.321	76.773	13
+Hurstpierpoint		GB	England	50.934	-0.180	13
+Ḩukūmatī Azrah		AF	Logar	34.174	69.646	13
+Humber Summit		CA	Ontario	43.758	-79.575	12
+Huai Mek		TH	Kalasin	16.590	103.235	12
+Huangmen		CN	Gansu	34.845	106.177	12
+Hudson		US	Florida	28.364	-82.693	12
+Huixcolotla		MX	Puebla	18.921	-97.772	12
+Huehuetoca		MX	México	19.828	-99.204	12
+Huangjia		CN	Chongqing	29.124	108.057	12
+Hung Shui Kiu		HK	Yuen Long	22.432	113.988	12
+Hüyük		TR	Konya	37.954	31.596	12
+Hüyük	Hueyuek	TR	Konya	37.954	31.596	12
+Humpolec		CZ	Vysocina	49.542	15.359	11
+Humahuaca		AR	Jujuy	-23.206	-65.347	11
+Huétor Vega		ES	Andalusia	37.145	-3.570	11
+Huntington		US	Virginia	38.792	-77.071	11
+Hua Sai		TH	Nakhon Si Thammarat	8.044	100.306	11
+Huangbai		CN	Chongqing	30.913	108.582	11
+Humber Heights-Westmount		CA	Ontario	43.692	-79.522	11
+Hương Khê		VN	Hà Tĩnh Province	18.177	105.700	11
+Huangchen		CN	Gansu	33.583	105.602	11
+Huautla de Jiménez		MX	Puebla	18.131	-96.841	11
+Hull		US	Massachusetts	42.302	-70.908	10
+Huguenot		US	New York	40.537	-74.195	10
+Hutland		KY		19.349	-81.213	10
+Huitán		GT	Quetzaltenango	15.049	-91.639	10
+Huangxi		CN	Chongqing	29.768	108.600	10
+Huittinen		FI	Satakunta	61.183	22.700	10
+Huixquilucan de Degollado		MX	México	19.360	-99.352	10
+Huedin		RO	Cluj County	46.867	23.050	9
+Hunters Hill		AU	New South Wales	-33.834	151.146	9
+Hunstanton		GB	England	52.950	0.500	9
+Huaxing		CN	Chongqing	29.600	106.070	9
+Hurmantgökje		TM	Ahal	38.073	58.017	9
+Hurmantgökje	Hurmantgoekje	TM	Ahal	38.073	58.017	9
+Huron East		CA	Ontario	43.617	-81.300	9
+Huangzhu		CN	Gansu	33.968	105.683	9
+Huldenberg		BE	Flanders	50.789	4.583	9
+Huétor-Tájar		ES	Andalusia	37.198	-4.047	9
+Huepil		CL	Biobio	-37.239	-71.942	9
+Huichapan		MX	Hidalgo	20.376	-99.649	9
+Hünenberg		CH	Zug	47.175	8.425	9
+Huizum		NL	Friesland	53.192	5.811	9
+Huasco		CL	Atacama	-28.466	-71.223	9
+Humlebæk		DK	Capital Region	55.962	12.534	9
+Hurzuf		UA	Crimea	44.551	34.291	9
+Hulme		GB	England	53.466	-2.249	9
+Huangping		CN	Gansu	33.322	105.332	9
+Hungduan		PH	Cordillera	16.836	121.005	9
+Huntly		NZ	Waikato Region	-37.558	175.160	9
+Huinca Renancó		AR	Cordoba	-34.841	-64.375	9
+Hundested		DK	Capital Region	55.964	11.850	9
+Huancabamba		PE	Piura	-5.239	-79.451	9
+Huntingdale		AU	Western Australia	-32.083	115.966	9
+Hunkuyi		NG	Kaduna State	11.267	7.649	8
+Huotong		CN	Fujian	26.850	119.418	8
+Humboldt		US	Tennessee	35.820	-88.916	8
+Humberston		GB	England	53.530	-0.025	8
+Humphrey		CA	New Brunswick	46.120	-64.778	8
+Huangying		CN	Chongqing	29.214	107.685	8
+Huangtian		CN	Guangdong	22.629	113.839	8
+Huehuetán		MX	Chiapas	15.020	-92.383	8
+Hüfingen		DE	Baden-Wurttemberg	47.925	8.488	8
+Hubbard		US	Ohio	41.156	-80.569	8
+Hughesdale		AU	Victoria	-37.900	145.083	8
+Huancané		PE	Puno	-15.201	-69.763	8
+Hurbanovo		SK	Nitra Region	47.870	18.192	7
+Hughson		US	California	37.597	-120.866	7
+Huéscar		ES	Andalusia	37.811	-2.541	7
+Hudson		US	New Hampshire	42.765	-71.440	7
+Hudsonville		US	Michigan	42.871	-85.865	7
+Huanchaquito Alto		PE	La Libertad	-8.088	-79.097	7
+Hudson Falls		US	New York	43.301	-73.586	7
+Husiatyn		UA	Ternopil	49.071	26.205	7
+Huntingdon		US	Pennsylvania	40.485	-78.010	7
+Huron		US	Ohio	41.395	-82.555	7
+Ḥurfeish		IL	Northern District	33.018	35.348	7
+Huron		US	California	36.203	-120.103	7
+Huafla		CI	Sassandra-Marahoue	6.564	-5.800	7
+Huicungo		PE	San Martín Department	-7.319	-76.776	7
+Hung Hom Estate		HK	Kowloon City	22.308	114.189	7
+Huandacareo		MX	Michoacán	19.989	-101.276	7
+Huron Park		CA	Ontario	43.402	-80.479	7
+Huantuo		CN	Tianjin	39.226	117.324	7
+Hurricane		US	West Virginia	38.433	-82.020	6
+Hudson		US	New York	42.253	-73.791	6
+Hulín		CZ	Zlín	49.317	17.464	6
+Hustopeče		CZ	South Moravian	48.941	16.738	6
+Huatian		CN	Chongqing	28.954	108.705	6
+Huningue		FR	Grand Est	47.605	7.578	6
+Hudeşti		RO	Botoșani County	48.150	26.500	6
+Huntington Woods		US	Michigan	42.481	-83.167	6
+Huehuetán Estación FFCC		MX	Chiapas	15.011	-92.407	6
+Hueyapán		MX	Puebla	19.883	-97.445	6
+Huelma		ES	Andalusia	37.648	-3.460	6
+Huamuxtitlán		MX	Guerrero	17.802	-98.564	6
+Huayan		CN	Chongqing	30.257	105.642	6
+Huntingburg		US	Indiana	38.299	-86.955	6
+Hulha Negra		BR	Rio Grande do Sul	-31.404	-53.869	6
+Hutthurm		DE	Bavaria	48.673	13.471	6
+Huai Khot		TH	Uthai Thani	15.291	99.617	6
+Huayucachi		PE	Junin	-12.138	-75.223	6
+Huapinol		MX	Tabasco	17.923	-92.911	6
+Hutchins		US	Texas	32.649	-96.713	6
+Hualahuises		MX	Nuevo León	24.885	-99.674	6
+Hüttlingen		DE	Baden-Wurttemberg	48.893	10.101	6
+Ḩuwwārah		PS	West Bank	32.152	35.257	6
+Huerta Grande		AR	Cordoba	-31.075	-64.491	6
+Hualañe		CL	Maule Region	-34.975	-71.803	6
+Huwara		PS	West Bank	32.152	35.257	6
+Ḩūsān		PS	West Bank	31.709	35.135	6
+Hultsfred		SE	Kalmar	57.488	15.844	6
+Huanímaro		MX	Guanajuato	20.368	-101.499	6
+Hubynykha		UA	Dnipropetrovsk	48.808	35.258	5
+Huitel		MX	Hidalgo	20.165	-99.274	5
+Huntertown		US	Indiana	41.228	-85.172	5
+Hueytamalco		MX	Puebla	19.940	-97.288	5
+Hugo		US	Oklahoma	34.011	-95.510	5
+Hukuntsi		BW	Kgalagadi	-23.999	21.780	5
+Huayacocotla		MX	Veracruz	20.537	-98.481	5
+Hutchinson Island South		US	Florida	27.299	-80.220	5
+Hurdegaryp		NL	Friesland	53.213	5.941	5
+Hueyotlipan		MX	Puebla	18.891	-97.866	5
+Huitzila		MX	Hidalgo	19.812	-98.956	5
+Huasahuasi		PE	Junin	-11.265	-75.647	5
+Hungerford		GB	England	51.415	-1.516	5
+Hudson		CA	Quebec	45.450	-74.149	5
+Hürriyet		TR	Ağrı	39.557	44.071	5
+Hürriyet	Huerriyet	TR	Ağrı	39.557	44.071	5
+Huatai		CN	Chongqing	31.305	109.652	5
+Huanggang		CN	Guangdong	22.518	114.058	5
+Huangpu		CN	Guangdong	22.715	113.839	5
+Huayu Estate		CN	Guangdong	22.719	113.826	5
+Hulhumale		MV	Kaafu Atoll	4.212	73.540	5
+Hueyotlipan		MX	Tlaxcala	19.471	-98.348	5
+Huyền Tụng		VN	Hai Phong	20.950	106.550	5
+Humboldt		CA	Saskatchewan	52.200	-105.126	5
+Hudson		US	Texas	31.323	-94.778	5
+Huejuquilla el Alto		MX	Jalisco	22.628	-103.893	5
+Hunters Creek Village		US	Texas	29.771	-95.496	5
+Humphreys Mills		CA	New Brunswick	46.112	-64.759	5
+Huhi		MX	Yucatán	20.726	-89.161	5
+Huehuetlan el Chico		MX	Puebla	18.373	-98.690	5
+Hügelsheim		DE	Baden-Wurttemberg	48.800	8.117	5
+Humaitá		BR	Rio Grande do Sul	-27.563	-53.974	5
+Hurlstone Park		AU	New South Wales	-33.910	151.129	5
+Huttwil		CH	Bern	47.115	7.862	5
+Huarancante		PE	Arequipa	-15.768	-71.460	5
+Huber Ridge		US	Ohio	40.089	-82.917	5
+Humboldt		US	Iowa	42.721	-94.215	5
+Hutag		MN	Bulgan	49.395	102.693	5
+Hungen		DE	Hesse	50.474	8.893	5
+Huitzilac		MX	Morelos	19.029	-99.268	5
+Hummelstown		US	Pennsylvania	40.265	-76.708	5
+Huntly		GB	Scotland	57.447	-2.786	5
+Huitziltepec		MX	Guerrero	17.756	-99.479	5
+Humbeek		BE	Flanders	50.968	4.380	4
+Huarichancara		PE	Arequipa	-15.640	-71.061	4
+Humpty Doo		AU	Northern Territory	-12.575	131.103	4
+Huari		PE	Ancash	-9.347	-77.171	4
+Hurstbourne		US	Kentucky	38.238	-85.588	4
+Humniska		PL	Subcarpathia	49.675	22.054	4
+Huayna Alcalde		PE	Cuzco Department	-14.270	-71.096	4
+Hürriyet		TR	Ağrı	39.724	43.057	4
+Hürriyet	Huerriyet	TR	Ağrı	39.724	43.057	4
+Huiloapan de Cuauhtémoc		MX	Veracruz	18.817	-97.154	4
+Hudson		US	Texas	29.902	-95.502	4
+Huepetuhe		PE	Madre de Dios	-12.995	-70.525	4
+Hütschenhausen		DE	Rheinland-Pfalz	49.417	7.483	4
+Huamancaca Chico		PE	Junin	-12.080	-75.245	4
+Huntfield Heights		AU	South Australia	-35.155	138.514	4
+Hueypoxtla		MX	México	19.911	-99.076	4
+Huangyangtan		CN	Ningxia	38.250	105.983	4
+Hubbardston		US	Massachusetts	42.474	-72.006	4
+Hücheln		DE	North Rhine-Westphalia	50.927	6.804	4
+Hücheln	Huecheln	DE	North Rhine-Westphalia	50.927	6.804	4
+Hugoton		US	Kansas	37.175	-101.350	4
+Huntingdon		US	Tennessee	36.001	-88.428	4
+Huitzitzilingo		MX	Hidalgo	21.173	-98.656	4
+Huarte		ES	Navarre	42.830	-1.591	4
+Huazulco		MX	Morelos	18.753	-98.775	4
+Hunnerberg		NL	Gelderland	51.842	5.879	4
+Huautla		MX	Hidalgo	21.031	-98.287	4
+Huanghe		CN	Chongqing	29.840	108.365	4
+Huangala		PE	Piura	-4.841	-80.599	4
+Huáncito		MX	Michoacán	19.849	-102.068	4
+Hudson		US	North Carolina	35.848	-81.496	4
+Huatajata		BO	La Paz Department	-16.209	-68.700	4
+Huejúcar		MX	Jalisco	22.359	-103.211	4
+Hueyapan de Ocampo		MX	Veracruz	18.145	-95.149	4
+Hūshak		IR	Sistan and Baluchestan	27.403	62.301	4
+Huitzilan		MX	Puebla	19.968	-97.694	4
+Huxley		US	Iowa	41.895	-93.601	4
+Hugo Napoleão		BR	Piauí	-5.989	-42.556	4
+Hurley		US	New York	41.925	-74.061	3
+Hulshout		BE	Flanders	51.075	4.791	3
+Humulești		RO	Neamț County	47.198	26.353	3
+Hulubeşti		RO	Dâmbovița County	44.833	25.233	3
+Hūtak		IR	Kerman	30.578	56.930	3
+Humboldt Hill		US	California	40.726	-124.190	3
+Huévar del Aljarafe		ES	Andalusia	37.355	-6.277	3
+Huhlyne		UA	Donetsk	47.157	37.578	3
+Huixtepec		MX	Guerrero	16.655	-98.305	3
+Hurstbridge		AU	Victoria	-37.642	145.194	3
+Hunderdorf		DE	Bavaria	48.892	12.674	3
+Hulste		BE	Flanders	50.882	3.295	3
+Huatecalco		MX	Morelos	18.679	-99.144	3
+Huntingtown Town Center		US	Maryland	38.621	-76.616	3
+Ḩukūmatī Dahanah-ye Ghōrī		AF	Baghlan	35.906	68.489	3
+Hubbard		US	Oregon	45.182	-122.808	3
+Huncovce		SK	Prešov Region	49.115	20.377	3
+Ḩūr		IR	Ardabil Province	38.202	48.653	3
+Hulsberg		NL	Limburg	50.889	5.856	3
+Huizingen		BE	Flanders	50.746	4.274	3
+Huangcaotuo		CN	Tianjin	39.179	117.322	3
+Huazuntlán		MX	Veracruz	18.157	-94.793	3
+Hussigny-Godbrange		FR	Grand Est	49.494	5.867	3
+Hunmanby		GB	England	54.180	-0.320	3
+Huangzhuang		CN	Tianjin	39.482	117.514	3
+Huaqingbei		CN	Guangdong	22.547	114.087	3
+Hulluch		FR	Hauts-de-France	50.490	2.812	3
+Huiramba		MX	Michoacán	19.546	-101.437	3
+Huaquechula		MX	Puebla	18.771	-98.545	3
+Huajicori		MX	Nayarit	22.637	-105.320	3
+Hudson Bend		US	Texas	30.417	-97.929	3
+Hunuku		MX	Yucatán	20.852	-88.089	3
+Hundzukani		ZA	Limpopo	-24.919	31.415	3
+Hunterview		AU	New South Wales	-32.543	151.177	3
+Huangzhuang		CN	Tianjin	39.315	117.053	3
+Huangzhuang		CN	Tianjin	39.343	117.055	3
+Hughes		AU	Australian Capital Territory	-35.333	149.095	3
+Huiloapan		MX	Tlaxcala	19.387	-98.270	3
+Huntingdon		CA	Quebec	45.083	-74.166	3
+Huara		CL	Tarapacá	-19.996	-69.772	3
+Huitiupán		MX	Chiapas	17.172	-92.685	3
+Hülben		DE	Baden-Wurttemberg	48.520	9.408	3
+Humilladero		ES	Andalusia	37.114	-4.703	3
+Huamuchapa		MX	Guerrero	16.945	-99.317	3
+Huillapima		AR	Catamarca	-28.726	-65.979	3
+Huehuetla		MX	Hidalgo	20.461	-98.077	3
+Huangtian		CN	Fujian	26.439	118.624	3
+Hurup		DK	North Denmark	56.749	8.420	3
+Huité		GT	Zacapa	14.928	-89.716	3
+Hūyeh		IR	Isfahan	32.584	51.523	3
+Humulani		ZA	Mpumalanga	-24.710	31.347	3
+Huonville		AU	Tasmania	-43.031	147.048	3
+Hurstville Grove		AU	New South Wales	-33.980	151.090	3
+Huangqiao		CN	Hunan	27.022	110.841	3
+Hualcaltzinco		MX	Tlaxcala	19.401	-98.160	3
+Hurdon		NZ	Taranaki Region	-39.078	174.040	3
+Huntingtown		US	Maryland	38.616	-76.613	3
+Huajintepec		MX	Oaxaca	16.610	-98.230	3
+Huaniqueo de Morales		MX	Michoacán	19.899	-101.505	3
+Hūreh		IR	Chaharmahal and Bakhtiari	32.561	50.853	3
+Huguley		US	Alabama	32.835	-85.230	3
+Huitzililla		MX	Morelos	18.695	-98.897	3
+Huntsbury		NZ	Canterbury	-43.568	172.652	3
+Huesa		ES	Andalusia	37.764	-3.076	3
+Huglfing		DE	Bavaria	47.767	11.167	2
+Huahuaxtla		MX	Puebla	19.916	-97.637	2
+Huancullani		PE	Puno	-16.630	-69.322	2
+Huriel		FR	Auvergne-Rhône-Alpes	46.373	2.477	2
+Huozhuangzi		CN	Tianjin	39.291	117.314	2
+Hueytepec		MX	Veracruz	20.327	-97.027	2
+Hudson		US	Iowa	42.407	-92.455	2
+Huntsville		US	Arkansas	36.086	-93.741	2
+Huelo		US	Hawaii	20.905	-156.225	2
+Husum		DE	Lower Saxony	52.567	9.250	2
+Husasău de Tinca		RO	Bihor County	46.817	21.917	2
+Huntly		AU	Victoria	-36.665	144.334	2
+Huttenheim		FR	Grand Est	48.359	7.578	2
+Hudson Bay Park		CA	Saskatchewan	52.145	-106.689	2
+Hull		US	Iowa	43.189	-96.134	2
+Hudson		US	Michigan	41.855	-84.354	2
+Huaqiao		CN	Hunan	27.708	110.142	2
+Hukay		PH	Calabarzon	13.845	120.703	2
+Hughesville		US	Maryland	38.533	-76.784	2
+Hudson Oaks		US	Texas	32.757	-97.707	2
+Huslenky		CZ	Zlín	49.303	18.091	2
+Huacapa y Amestoy		MX	Tabasco	18.053	-93.198	2
+Huntington		US	Texas	31.278	-94.577	2
+Huklyvyi		UA	Zakarpattia	48.709	23.246	2
+Hundsangen		DE	Rheinland-Pfalz	50.450	7.983	2
+Huafu		CN	Guangdong	22.555	114.065	2
+Hunter		US	Ohio	39.493	-84.290	2
+Hughesville		US	Pennsylvania	41.241	-76.724	2
+Hurlock		US	Maryland	38.624	-75.854	2
+Humppila		FI	Kanta-Häme	60.933	23.367	2
+Huaxcaleca		MX	Puebla	19.234	-97.077	2
+Hüffenhardt		DE	Baden-Wurttemberg	49.292	9.082	2
+Huangmapu		CN	Guangdong	22.670	113.860	2
+Huete		ES	Castille-La Mancha	40.145	-2.690	2
+Huichihuayan		MX	San Luis Potosí	21.484	-98.968	2
+Hunnebostrand		SE	Västra Götaland	58.441	11.303	2
+Huziyivka		UA	Luhansk	49.128	38.605	2
+Huaxtla		MX	Jalisco	20.732	-103.662	2
+Huajúmbaro		MX	Michoacán	19.681	-100.741	2
+Hueytlalpan		MX	Puebla	20.027	-97.697	2
+Hudson		CA	Alberta	53.606	-113.551	2
+Huntington		US	Utah	39.327	-110.965	2
+Huerta Nueva		ES	Andalusia	36.753	-4.418	2
+Husów		PL	Subcarpathia	49.980	22.286	2
+Huyuklu		TR	Isparta	38.238	31.125	2
+Huangtukuang		CN	Hunan	26.915	110.408	2
+Huisseau-sur-Cosson		FR	Centre-Val de Loire	47.593	1.453	2
+Huty		UA	Kharkiv	50.133	35.343	2
+Hutisko-Solanec		CZ	Zlín	49.429	18.218	2
+Huta Stara B		PL	Silesia	50.738	19.133	2
+Huitzatarito		MX	Guanajuato	20.498	-101.567	2
+Huitchila		MX	Morelos	18.639	-98.925	2
+Hudi		CN		22.482	113.910	2
+Huomachong		CN	Hunan	27.883	110.230	2
+Hukvaldy		CZ	Moravian-Silesian Region	49.624	18.222	2
+Huajoyuca		MX	Puebla	18.512	-97.937	2
+Huanglong		CN	Hunan	26.541	110.934	2
+Huangmaoyuan		CN	Hunan	27.404	110.475	2
+Huehuetán		MX	Guerrero	16.636	-98.559	2
+Hunia		RO	Dolj	44.055	23.099	2
+Hurstbourne Acres		US	Kentucky	38.221	-85.589	2
+Humboldt		US	Kansas	37.811	-95.437	2
+Hunter		US	Tennessee	36.372	-82.159	2
+Hudson		US	Illinois	40.606	-88.987	2
+Huamúchil		MX	Oaxaca	16.369	-94.669	2
+Huntingdale		AU	Victoria	-37.908	145.108	2
+Hurezani		RO	Gorj County	44.800	23.650	2
+Huez		FR	Auvergne-Rhône-Alpes	45.082	6.059	2
+Huajintlán		MX	Morelos	18.610	-99.424	2
+Hulboaca		MD	Chișinău Municipality	47.119	28.798	2
+Huecahuasco		MX	Morelos	18.937	-98.782	2
+Hughes Springs		US	Texas	32.998	-94.631	2
+Hueycantenango		MX	Guerrero	17.449	-99.024	2
+Huise		BE	Flanders	50.901	3.591	2
+Huangxikou		CN	Hunan	27.719	110.385	2
+Huehuetla		MX	Puebla	20.106	-97.625	2
+Huelgoat		FR	Brittany	48.364	-3.746	2
+Huncote		GB	England	52.573	-1.236	2
+Huachuca City		US	Arizona	31.628	-110.334	2
+Huejonapan		MX	Puebla	18.470	-97.921	2
+Hulubești		RO	Giurgiu County	44.167	25.941	2
+Huapacal 2da. Sección (Punta Brava)		MX	Tabasco	18.197	-93.172	2
+Hustopeče Nad Bečvou		CZ	Olomouc Region	49.531	17.870	2
+Huisseau-sur-Mauves		FR	Centre-Val de Loire	47.893	1.703	2
+Hürriyet		TR	Ağrı	39.637	43.370	2
+Hürriyet	Huerriyet	TR	Ağrı	39.637	43.370	2
+Huta		UA	Volyn	51.629	24.126	2
+Huerta de Valdecarábanos		ES	Castille-La Mancha	39.863	-3.613	2
+Huixtán		MX	Chiapas	16.711	-92.454	2
+Huangjinjing		CN	Hunan	27.586	110.891	2
+Huétor Santillán		ES	Andalusia	37.221	-3.516	2
+Husnicioara		RO	Mehedinți County	44.678	22.843	2
+Hunter		US	Tennessee	36.362	-84.140	2
+Huanusco		MX	Zacatecas	21.772	-102.972	2
+Huisheim		DE	Bavaria	48.825	10.703	2
+Huijbergen		NL	North Brabant	51.432	4.376	2
+Huay-Pix		MX	Quintana Roo	18.517	-88.426	2
+Huautepec		MX	Oaxaca	18.102	-96.797	2
+Hueyitlalpan		MX	Guerrero	17.675	-99.296	2
+Huachichil		MX	Coahuila	25.211	-100.826	2
+Huarina		BO	La Paz Department	-16.191	-68.601	2
+Hurlach		DE	Bavaria	48.118	10.811	2
+Huilacapixtla		MX	Puebla	20.212	-98.082	2
+Husinec		CZ	Central Bohemia	50.174	14.375	2
+Hudson		US	Colorado	40.074	-104.643	2
+Hui		IN	Haryana	28.540	75.981	2
+Husum		SE	Västernorrland	63.333	19.167	2
+Huáscato		MX	Jalisco	20.480	-102.247	2
+Hurley		US	Mississippi	30.661	-88.494	2
+Huimilpan		MX	Querétaro	20.372	-100.277	2
+Huayuan		CN	Hunan	26.914	110.536	2
+Humber Arm South		CA	Newfoundland and Labrador	49.009	-58.135	2
+Hurigny		FR	Bourgogne-Franche-Comté	46.347	4.797	2
+Hürriyet		TR	Ağrı	39.804	42.678	2
+Hürriyet	Huerriyet	TR	Ağrı	39.804	42.678	2
+Huntsville		US	Missouri	39.441	-92.545	2
+Huazantlán del Río		MX	Oaxaca	16.218	-95.129	2
+Huitrón		MX	Durango	25.857	-103.348	2
+Hudson Bay		CA	Saskatchewan	52.850	-102.384	2
+Hurley		US	Wisconsin	46.450	-90.187	1
+Hutten		AT	Lower Austria	48.179	15.986	1
+Hueyapa		MX	Hidalgo	21.085	-98.689	1
+Huogezhuang		CN	Tianjin	39.744	117.368	1
+Huachinantla		MX	Puebla	18.282	-98.968	1
+Huismes		FR	Centre-Val de Loire	47.233	0.251	1
+Hudson		US	Maine	45.001	-68.881	1
+Hudson		US	Pennsylvania	41.275	-75.836	1
+Hundling		FR	Grand Est	49.109	6.980	1
+Huntington Bay		US	New York	40.900	-73.415	1
+Huizachal		MX	Chiapas	16.051	-93.800	1
+Huatasani		PE	Puno	-15.060	-69.802	1
+Hulst		NL	Zeeland	51.280	4.053	1
+Huitepec		MX	Hidalgo	21.055	-98.723	1
+Hüttisheim		DE	Baden-Wurttemberg	48.280	9.942	1
+Huay Max		MX	Quintana Roo	20.042	-88.526	1
+Hughestown		US	Pennsylvania	41.327	-75.773	1
+Hüttwilen		CH	Thurgau	47.607	8.873	1
+Husken		NL	Limburg	50.896	5.956	1
+Huitzmaloc		MX	Puebla	18.456	-96.941	1
+Huepaco		MX	Sinaloa	25.984	-108.861	1
+Hubbard		US	Texas	31.848	-96.797	1
+Hummels Wharf		US	Pennsylvania	40.832	-76.836	1
+Hut		UA	Zakarpattia	48.311	22.585	1
+Husarivka		UA	Kharkiv	49.360	36.819	1
+Hurst		GB	England	51.458	-0.852	1
+Huai’an Shequ		CN	Fujian	26.082	119.245	1
+Huryivka		UA	Mykolaiv	47.125	31.863	1
+Hupalivka		UA	Dnipropetrovsk	49.105	34.737	1
+Husinec		CZ	South Bohemian Region	49.055	13.987	1
+Hunting Ridge		US	Maryland	39.293	-76.702	1
+Hughes		US	Arkansas	34.949	-90.471	1
+Humuya		HN	Comayagua Department	14.250	-87.667	1
+Hundeshagen		DE	Thuringia	51.433	10.283	1
+Husiatyn		UA	Ternopil	49.070	26.223	1
+Humanes		ES	Castille-La Mancha	40.826	-3.153	1
+Hüffelsheim		DE	Rheinland-Pfalz	49.817	7.800	1
+Hüffelsheim	Hueffelsheim	DE	Rheinland-Pfalz	49.817	7.800	1
+H̱ulda		IL	Central District	31.832	34.882	1
+Hudson Lake		US	Indiana	41.710	-86.534	1
+Huentelauquén		CL	Coquimbo Region	-31.584	-71.534	1
+Huissignies		BE	Wallonia	50.566	3.756	1
+Huis ter Heide		NL	Utrecht	52.112	5.256	1
+Hüpede		DE	Lower Saxony	52.244	9.734	1
+Hüpede	Huepede	DE	Lower Saxony	52.244	9.734	1
+Huajúmbaro		MX	Michoacán	19.870	-100.605	1
+Huayacanes		MX	Veracruz	17.916	-95.279	1
+Hugenote		ZA	Western Cape	-33.907	19.118	1
+Hurt		US	Virginia	37.093	-79.296	1
+Huixcolotla		MX	Veracruz	18.666	-96.498	1
+Hurley		US	New Mexico	32.699	-108.132	1
+Hughenden		AU	Queensland	-20.844	144.200	1
+Hunwick		GB	England	54.688	-1.705	1
+Hunding		DE	Bavaria	48.842	13.177	1
+Huéneja		ES	Andalusia	37.177	-2.950	1
+Huntsville		US	Tennessee	36.410	-84.490	1
+Huntingdon		CA	British Columbia	49.008	-122.265	1
+Huerta del Rey		ES	Castille and León	41.839	-3.348	1
+Hudlice		CZ	Central Bohemia	49.961	13.971	1
+Huaqiu		CN	Guizhou	28.117	106.602	1
+Huta		UA	Ivano-Frankivsk	48.653	24.215	1
+Husarka		UA	Zaporizhzhia	47.360	36.523	1
+Huemetla		MX	México	19.715	-99.736	1
+Hüttenrode		DE	Saxony-Anhalt	51.769	10.904	1
+Hüttenrode	Huettenrode	DE	Saxony-Anhalt	51.769	10.904	1
+Huta Certeze		RO	Satu Mare County	47.926	23.487	1
+Huitzilac		MX	Puebla	20.607	-97.742	1
+Huitzila		MX	Veracruz	18.719	-97.170	1
+Hürup		DE	Schleswig-Holstein	54.750	9.533	1
+Hulyaypole		UA	Dnipropetrovsk	48.119	34.149	1
+Huapacal 1ra. Sección		MX	Tabasco	17.927	-93.766	1
+Huikas		FI	Pirkanmaa	61.498	23.838	1
+Huntspill		GB	England	51.206	-2.987	1
+Huejotitán		MX	Jalisco	20.354	-103.489	1
+Huntley		GB	England	51.872	-2.401	1
+Hustisford		US	Wisconsin	43.346	-88.601	1
+Huppaye		BE	Wallonia	50.694	4.894	1
+Hualfín		AR	Catamarca	-27.225	-66.833	1
+Huepalcalco (San Miguel)		MX	Morelos	18.909	-98.750	1
+Hülsede		DE	Lower Saxony	52.250	9.361	1
+Humele		RO	Arges	44.526	24.977	1
+Huanguitío		MX	Michoacán	19.397	-100.487	1
+Huexotitla		MX	Veracruz	20.769	-98.089	1
+Hüde		DE	Lower Saxony	52.495	8.360	1
+Hugh Town		GB	England	49.914	-6.311	1
+Humansville		US	Missouri	37.794	-93.578	1
+Hurjuieni		RO	Suceava	47.917	25.817	1
+Hushakert		AM	Armavir	40.083	43.930	1
+Hualula		MX	Hidalgo	20.709	-98.836	1
+Hubley		CA	Nova Scotia	44.673	-63.822	1
+Huajimic		MX	Nayarit	21.683	-104.316	1
+Husbands Bosworth		GB	England	52.452	-1.056	1
+Humoreni		RO	Suceava	47.652	25.992	1
+Huanchillas		AR	Cordoba	-33.667	-63.636	1
+Husseren-Wesserling		FR	Grand Est	47.884	6.990	1
+Huitzoltepec		MX	México	18.768	-99.801	1
+Hummelo		NL	Gelderland	52.004	6.233	1
+Hubbard Lake		US	Michigan	44.760	-83.544	1
+Huntsville		US	Tennessee	35.777	-84.282	1
+Hulmeville		US	Pennsylvania	40.143	-74.911	1
+Hummelsta		SE	Uppsala	59.627	16.944	1
+Huby-Saint-Leu		FR	Hauts-de-France	50.382	2.038	1
+Huštěnovice		CZ	Zlín	49.108	17.464	1
+Huhkola		FI	Southwest Finland	60.428	22.337	1
+Huccorgne		BE	Wallonia	50.567	5.160	1
+Hulsdonk		NL	North Brabant	51.525	4.443	1
+Huejotengo (San Marcos)		MX	Morelos	18.899	-98.754	1
+Hundwil		CH	Appenzell Ausserrhoden	47.365	9.318	1
+Huexca		MX	Morelos	18.805	-98.869	1
+Huaquirca		PE	Apurímac Department	-14.340	-72.895	1
+Hum na Sutli		HR	Krapina-Zagorje	46.211	15.691	1
+Hueycuatitla		MX	Veracruz	20.867	-98.175	1
+Hubbell		US	Michigan	47.173	-88.429	1
+Hương Nguyên		VN	Thừa Thiên Huế Province	16.239	107.441	1
+Huachinera		MX	Sonora	30.210	-108.959	1
+Huntington		US	Massachusetts	42.236	-72.876	1
+Huásabas		MX	Sonora	29.908	-109.301	1
+Huajojutla (El Azul)		MX	Guerrero	18.579	-99.573	1
+Huanca		PE	Arequipa	-16.033	-71.878	1
+Hugh		AU	Northern Territory	-24.294	133.561	1
+Huiloteapan (San José Huiloteapan)		MX	México	19.385	-99.347	1
+Huaja		PE	San Martín Department	-6.599	-76.738	1
+Huejotitlán		MX	Jalisco	21.391	-102.637	1
+Huanipaca		PE	Apurímac Department	-13.492	-72.934	1
+Hueytentan		MX	Puebla	19.880	-97.823	1
+Huisquilco		MX	Jalisco	21.136	-102.981	1
+Huexoapa (San Juan Huexoapa)		MX	Guerrero	17.250	-98.414	1
+Huilango		MX	Puebla	18.843	-98.582	1
+Hutami		JP	Tokyo	27.083	142.201	1
+Hueyapita		MX	Hidalgo	20.071	-98.242	1
+Huachocolpa		PE	Huancavelica	-13.032	-74.947	1
+Huitztipan		MX	Veracruz	20.837	-98.363	1
+Huacapampa		PE	Cajamarca Department	-6.925	-78.133	1
+Huércanos		ES	La Rioja	42.428	-2.696	1
+Huacao		MX	Michoacán	20.044	-101.023	1
+Huaccana		PE	Apurímac Department	-13.388	-73.690	1
+Huanal		MX	Chiapas	17.306	-92.723	1
+Huehueymico		MX	Puebla	19.841	-97.332	1
+Hullavington		GB	England	51.538	-2.152	1
+Hürm		AT	Lower Austria	48.156	15.413	1
+Hürm	Huerm	AT	Lower Austria	48.156	15.413	1
+Huazamota		MX	Durango	22.525	-104.497	1
+Husasău de Criș		RO	Bihor County	47.086	22.064	1
+Huberdeau		CA	Quebec	45.975	-74.634	1
+Huántar		PE	Ancash	-9.452	-77.175	1
+Huskisson		AU	New South Wales	-35.040	150.668	1
+Huntland		US	Tennessee	35.051	-86.270	1
+Huatlatlauca		MX	Puebla	18.681	-98.050	1
+Huanca Huanca		PE	Huancavelica	-12.917	-74.611	1
+Huautla		MX	Morelos	18.440	-99.025	1
+Humboldt		US	Nebraska	40.164	-95.945	1
+Huaynacotas		PE	Arequipa	-15.127	-72.810	1
+Huest		FR	Normandy	49.039	1.205	1
+Hüttlingen		CH	Thurgau	47.578	8.981	1
+Huapacal 2da. Sección		MX	Tabasco	17.901	-93.772	1
+Huazalingo		MX	Hidalgo	20.981	-98.508	1
+Hudson's Hope		CA	British Columbia	56.032	-121.910	1
+Huangjin Yaozuxiang		CN	Hunan	26.420	110.555	1
+Huixtac		MX	Guerrero	18.460	-99.658	1
+Hubbard		US	Iowa	42.306	-93.300	1
+Huecorio		MX	Michoacán	19.538	-101.633	1
+Huangjin’ao		CN	Hunan	27.653	109.949	1
+Huacachi		PE	Ancash	-9.316	-76.936	1
+Huiztlatzala		MX	Guerrero	17.393	-98.770	1
+Hungry Horse		US	Montana	48.386	-114.061	1
+Huta-Borovenska		UA	Volyn	51.576	25.218	1
+Huata		PE	Puno	-15.615	-69.971	1
+Hürriyet		TR	Samsun	41.325	36.639	1
+Hürriyet	Huerriyet	TR	Samsun	41.325	36.639	1
+Husain		HR	Sisak-Moslavina	45.474	16.813	1
+Huaytará		PE	Huancavelica	-13.604	-75.353	1
+Hulero		MX	San Luis Potosí	21.440	-98.803	1
+Huipiltepec		MX	Veracruz	20.170	-97.113	1
+Huancas		PE	Amazonas	-6.174	-77.865	1
+Huruiești		RO	Bacău County	46.267	27.250	1
+Hurst		US	Illinois	37.833	-89.143	1
+Humphrey		US	Nebraska	41.692	-97.484	1
+Huaristemba		MX	Nayarit	21.661	-105.157	1
+Hubkiv		UA	Rivne Oblast	50.828	27.046	1
+Huaribamba		PE	Huancavelica	-12.280	-74.938	1
+Huanacastal		MX	Oaxaca	16.474	-94.467	1
+Huertas la Joya [Fraccionamiento Campestre]		MX	Querétaro	20.623	-100.502	1
+Humptrup		DE	Schleswig-Holstein	54.867	8.867	1
+Hulshorst		NL	Gelderland	52.363	5.732	1
+Ḥuseinīya		IL	Northern District	32.900	35.321	1
+Huntleys Cove		AU	New South Wales	-33.838	151.138	1
+Huaracayo		PE	Junin	-11.352	-75.627	1
+Huecato		MX	Michoacán	19.750	-102.142	1
+Hüseyinli		TR	Adıyaman Province	38.057	38.463	1
+Hüseyinli	Hueseyinli	TR	Adıyaman Province	38.057	38.463	1
+Hundon		GB	England	52.110	0.536	1
+Huanta		PE	Loreto	-3.488	-72.052	1
+Humosu		RO	Iași County	47.457	26.734	1
+Huasimal		PE	Piura	-5.152	-80.167	1
+Huachos		PE	Huancavelica	-13.220	-75.534	1
+Huanuara		PE	Tacna	-17.314	-70.322	1
+Hülsten		DE	North Rhine-Westphalia	51.810	7.092	1
+Hülsten	Huelsten	DE	North Rhine-Westphalia	51.810	7.092	1
+Huerta Vieja		MX	Guerrero	17.680	-99.944	1
+Hugo		US	Colorado	39.136	-103.470	1
+Huasicaj		PE	Lambayeque	-6.220	-79.295	1
+Huachis		PE	Ancash	-9.410	-77.100	1
+Hulianka		UA	Odesa	47.400	29.391	1
+Huabal		PE	Cajamarca Department	-5.613	-78.900	1
+Hudimesnil		FR	Normandy	48.863	-1.493	1
+Hueyatenco		MX	México	18.887	-99.968	1
+Huichila		MX	Veracruz	19.668	-97.043	1
+Huépac		MX	Sonora	29.913	-110.212	1
+Hunting Valley		US	Ohio	41.489	-81.402	1
+Huilotla		MX	Veracruz	19.026	-97.088	1
+Ḩūrī		IR	East Azerbaijan	37.544	46.051	1
+Huntířov		CZ	Ústí nad Labem Region	50.789	14.303	1
+Huandoval		PE	Ancash	-8.331	-77.975	1
+Huppy		FR	Hauts-de-France	50.025	1.764	1
+Hurbanova Ves		SK	Bratislava Region	48.153	17.441	1
+Huncherange		LU	Esch-sur-Alzette	49.517	6.065	1
+Hüntwangen		CH	Zurich	47.596	8.491	1
+Huixtitla		MX	Veracruz	18.751	-97.194	1
+Huisurez		RO	Neamț County	46.745	25.913	1
+H̱ulata		IL	Northern District	33.051	35.609	1
+Hurdugi		RO	Vaslui County	46.508	28.055	1
+Huanchuy		PE	Ancash	-9.361	-78.154	1
+Huaypira		PE	Piura	-4.645	-80.538	1
+Huacaltzingo		MX	Puebla	18.799	-97.861	1
+Huasicancha		PE	Junin	-12.332	-75.282	1
+Huitzila		MX	Zacatecas	21.222	-103.607	1
+Huatajo		MX	Michoacán	20.179	-101.471	1
+Huasta		PE	Ancash	-10.124	-77.146	1
+Huertas		PE	Junin	-11.760	-75.469	1
+Huambo		PE	Amazonas	-6.429	-77.538	1
+Hulsen		NL	Overijssel	52.379	6.474	1
+Huayllapampa		PE	Ancash	-10.055	-77.535	1
+Huchenneville		FR	Hauts-de-France	50.051	1.800	1
+Hurstbourne Tarrant		GB	England	51.276	-1.453	1
+Huokou		CN	Fujian	26.449	119.272	1
+Hurwenen		NL	Gelderland	51.811	5.317	1
+Hull		US	Texas	30.146	-94.642	1
+Huizache Achichipic		MX	Veracruz	20.961	-98.139	1
+Hucisko		PL	Subcarpathia	50.277	22.299	1
+Hulub		RO	Botoșani County	47.826	26.965	1
+Humay		PE	Ica	-13.723	-75.887	1
+Hundsheim		AT	Lower Austria	48.117	16.936	1
+Hubbards		CA	Nova Scotia	44.642	-64.054	1
+Huarán		PE	Cuzco Department	-13.313	-72.028	1
+Humbécourt		FR	Grand Est	48.583	4.903	1
+Huautla		MX	Guerrero	17.853	-100.103	1
+Huanchar		PE	Junin	-11.874	-75.319	1
+Huehuetlán Segunda Sección		MX	Oaxaca	18.194	-96.944	1
+Huși		RO	Suceava	47.447	26.388	1
+Huantashiri		PE	Junin	-11.207	-74.523	1
+Hueso de Puerco		MX	Tabasco	17.789	-92.896	1
+Hummelshain		DE	Thuringia	50.767	11.633	1
+Huimango 3ra. Sección (Los Cerros)		MX	Tabasco	18.139	-93.190	1
+Hub		AT	Styria	47.150	15.417	1
+Huiscolco		MX	Zacatecas	21.893	-102.944	1
+Huapango		MX	Guanajuato	20.365	-100.683	1
+Hualcán		PE	Ancash	-9.256	-77.614	1
+Huancaya		PE	Lima region	-12.203	-75.799	1
+Huntington		US	Arkansas	35.082	-94.263	1
+Huarango Mocho		PE	Ica	-14.193	-75.696	1
+Huarapa		PE	Huánuco Department	-9.770	-76.207	1
+Humshaugh		GB	England	55.038	-2.128	1
+Huska		DE	Saxony	51.135	14.313	1
+Huntsville		US	Utah	41.261	-111.770	1
+Hundorp		NO	Innlandet	61.555	9.941	1
+Hukok		IL	Northern District	32.879	35.496	1
+Hundelgem		BE	Flanders	50.889	3.751	1
+Huimango 1ra. Sección (El Dren)		MX	Tabasco	18.118	-93.153	1
+Huitrón		MX	Querétaro	20.375	-100.361	1
+Huanacastal		MX	Chiapas	16.145	-93.833	1
+Huisduinen		NL	North Holland	52.953	4.726	1
+Hulbert		US	Oklahoma	35.933	-95.141	1
+Hurezu Mare		RO	Satu Mare County	47.465	22.838	1
+Huaxtla		MX	Puebla	19.846	-97.504	1
+Hurtsboro		US	Alabama	32.242	-85.416	1
+Huaylillas		PE	La Libertad	-8.187	-77.345	1
+Hüttschlag		AT	Salzburg	47.176	13.232	1
+Hüttschlag	Huettschlag	AT	Salzburg	47.176	13.232	1
+Humes-Jorquenay		FR	Grand Est	47.900	5.283	1
+Hupperath		DE	Rheinland-Pfalz	50.000	6.833	1
+Huamantanga		PE	Lima region	-11.500	-76.749	1
+Huancacarpa Alto		PE	Piura	-5.134	-79.524	1
+Hudia		UA	Zakarpattia	48.115	23.126	1
+Hunsdorf		LU	Mersch	49.697	6.132	1
+Huizotate		MX	Veracruz	20.587	-97.528	1
+Hüffler		DE	Rheinland-Pfalz	49.500	7.383	1
+Huapaque 1ra. Sección (Huapacón)		MX	Chiapas	17.747	-93.258	1
+Huitzotlaco		MX	Hidalgo	21.041	-98.377	1
+Huttoft		GB	England	53.267	0.268	1
+Huayo		PE	Pasco	-10.490	-76.372	1
+Hunting		FR	Grand Est	49.415	6.326	1
+Humboldt		US	South Dakota	43.645	-97.074	1
+Huayllahuara		PE	Huancavelica	-12.409	-75.178	1
+Huazalingo		MX	San Luis Potosí	21.245	-98.847	1
+Huia		NZ	Auckland	-36.998	174.567	1
+Huamuchititán (El Huamuchito)		MX	Guerrero	16.747	-98.956	1
+Huaylas		PE	Ancash	-8.872	-77.893	1
+Hudaýberdi		TM	Balkan	39.942	54.782	1
+Husarivka		UA	Kharkiv	48.880	37.148	1
+Huzová		CZ	Olomouc Region	49.820	17.298	1
+Huancaraylla		PE	Ayacucho	-13.719	-74.102	1
+Hulja		EE	Lääne-Virumaa	59.352	26.214	1
+Hüven		DE	Lower Saxony	52.786	7.552	1
+Hüven	Hueven	DE	Lower Saxony	52.786	7.552	1
+Huaca Rajada		PE	Lambayeque	-6.800	-79.602	1
+Huambo		PE	Ayacucho	-13.679	-74.192	1
+Hucqueliers		FR	Hauts-de-France	50.568	1.906	1
+Hulsel		NL	North Brabant	51.388	5.178	1
+Hüseyinler		TR	Mersin	36.529	34.057	1
+Hüseyinler	Hueseyinler	TR	Mersin	36.529	34.057	1
+Huttig		US	Arkansas	33.040	-92.183	1
+Huehuetlán		MX	San Luis Potosí	21.546	-98.968	1
+Humble		DK	South Denmark	54.830	10.700	1
+Huangashanga		PE	Cajamarca Department	-6.865	-78.287	1
+Huapalegcan		MX	Puebla	19.953	-97.668	1
+Hutton		GB	England	53.967	-0.433	1
+Huancas		PE	Apurímac Department	-13.477	-73.372	1
+Huacho		PE	Ancash	-9.306	-77.950	1
+Huamanguilla		PE	Ica	-14.074	-75.689	1
+Hucisko Nienadowskie		PL	Subcarpathia	49.877	22.418	1
+Hümmel		DE	Rheinland-Pfalz	50.467	6.783	1
+Hübingen		DE	Rheinland-Pfalz	50.359	7.846	1
+Hübingen	Huebingen	DE	Rheinland-Pfalz	50.359	7.846	1
+Hubske		UA	Poltava	50.095	32.828	1
+Huécija		ES	Andalusia	36.968	-2.609	1
+Huantán		PE	Lima region	-12.457	-75.812	1
+Huiyán		PE	Huánuco Department	-9.847	-76.001	1
+Huanchán		PE	Huánuco Department	-9.943	-76.492	1
+Hunterstown		US	Pennsylvania	39.882	-77.160	1
+Huazalinguillo		MX	Hidalgo	20.991	-98.247	1
+Hutsonville		US	Illinois	39.109	-87.656	1
+Huayana		PE	Apurímac Department	-14.051	-73.609	1
+Huehuetepec		MX	Guerrero	17.268	-98.591	1
+Huixolotepec (Huitzolotepec)		MX	Guerrero	17.368	-98.908	1
+Huasca de Ocampo		MX	Hidalgo	20.204	-98.576	1
+Huta-Kaminska		UA	Volyn	51.586	25.037	1
+Huaylla		PE	Huánuco Department	-10.149	-76.190	1
+Huancayoc		PE	Ancash	-9.505	-76.998	1
+Huc		RO	Vaslui County	46.829	27.407	1
+Hunawihr		FR	Grand Est	48.180	7.311	1
+Huambo		PE	Arequipa	-15.730	-72.108	1
+Huszlew		PL	Lublin	52.138	22.834	1
+Hunchy		AU	Queensland	-26.680	152.911	1
+Huecas		ES	Castille-La Mancha	40.012	-4.195	1
+Huțani		RO	Botoșani County	47.710	26.486	1
+Huayllapampa		PE	Cajamarca Department	-7.217	-78.535	1
+Humphrey		US	Arkansas	34.422	-91.706	1
+Huseni		RO	Sălaj County	47.183	22.804	1
+Huaynamota		MX	Nayarit	21.922	-104.513	1
+Hüsametli		TR	Mersin	36.664	34.157	1
+Hüsametli	Huesametli	TR	Mersin	36.664	34.157	1
+Huacoy		PE	Lima region	-11.856	-77.008	1
+Huamanquiquia		PE	Ayacucho	-13.728	-74.273	1
+Hudevycheve		UA	Odesa	46.990	30.671	1
+Hudson		US	Indiana	41.533	-85.081	1
+Huayllati		PE	Apurímac Department	-13.929	-72.485	1
+Hueynali		MX	Hidalgo	21.148	-98.456	1
+Huitzacotla		MX	Guerrero	17.559	-98.906	1
+Hüttendorf		AT	Lower Austria	48.564	16.539	1
+Hüttendorf	Huettendorf	AT	Lower Austria	48.564	16.539	1
+Huehuetecpan		MX	Puebla	19.320	-97.001	1
+Huapango		MX	México	19.976	-99.685	1
+Huitzitzilapan		MX	Puebla	19.703	-97.581	1
+Huacchis		PE	Ancash	-9.200	-76.788	0
+Huélago		ES	Andalusia	37.420	-3.262	0
+Hümpfershausen		DE	Thuringia	50.667	10.233	0
+Hümpfershausen	Huempfershausen	DE	Thuringia	50.667	10.233	0
+Hundleton		GB	Wales	51.667	-4.949	0
+Huambalpa		PE	Ayacucho	-13.750	-73.931	0
+Huayán		PE	Ancash	-9.875	-77.708	0
+Hundsdorf		DE	Rheinland-Pfalz	50.470	7.702	0
+Huancaray		PE	Apurímac Department	-13.759	-73.528	0
+Hundhaupten		DE	Thuringia	50.833	11.983	0
+Husthwaite		GB	England	54.170	-1.209	0
+Hüttau		AT	Salzburg	47.416	13.308	0
+Hüttau	Huettau	AT	Salzburg	47.416	13.308	0
+Huallanca		PE	Ancash	-8.818	-77.862	0
+Huanchay		PE	Ancash	-9.733	-77.833	0
+Hundsbach		DE	Rheinland-Pfalz	49.717	7.550	0
+Huacaña		PE	Ayacucho	-14.174	-73.886	0
+Huancano		PE	Ica	-13.600	-75.617	0
+Hüttblek		DE	Schleswig-Holstein	53.839	10.072	0
+Huaros		PE	Lima region	-11.407	-76.575	0
+Huacllán		PE	Ancash	-9.798	-77.675	0
+Huaripampa		PE	Ancash	-8.952	-77.815	0
+Hüblingen		DE	Rheinland-Pfalz	50.567	8.083	0
+Huangascar		PE	Lima region	-12.900	-75.831	0
+Huaso		PE	La Libertad	-8.225	-78.414	0
+Huje		DE	Schleswig-Holstein	53.977	9.434	0
+Hunzel		DE	Rheinland-Pfalz	50.249	7.837	0
+Hüttenberg		AT	Carinthia	46.941	14.550	0
+Hüttenberg	Huettenberg	AT	Carinthia	46.941	14.550	0
+Hungenroth		DE	Rheinland-Pfalz	50.133	7.600	0
+Hummelfeld		DE	Schleswig-Holstein	54.462	9.718	0
+Huayllacayán		PE	Ancash	-10.245	-77.435	0
+Huerto		ES	Aragon	41.931	-0.167	0
+Huayacundo Arma		PE	Huancavelica	-13.534	-75.315	0
+Huejotitán		MX	Chihuahua	27.056	-106.178	0
+Huacaschuque		PE	Ancash	-8.307	-78.005	0
+Huampara		PE	Lima region	-12.350	-76.183	0
+Huerta del Marquesado		ES	Castille-La Mancha	40.150	-1.683	0
+Huata		PE	Ancash	-9.016	-77.861	0
+Huasmín		PE	Cajamarca Department	-6.838	-78.245	0
+Hütterscheid		DE	Rheinland-Pfalz	50.000	6.383	0
+Hütten		DE	Schleswig-Holstein	54.437	9.720	0
+Husillos		ES	Castille and León	42.091	-4.527	0
+Huélaga		ES	Extremadura	40.056	-6.616	0
+Husborne Crawley		GB	England	52.016	-0.611	0
+Hude		DE	Schleswig-Holstein	54.383	9.217	0
+Huayllo		PE	Apurímac Department	-14.133	-73.269	0
+Huamatambo		PE	Huancavelica	-13.095	-75.677	0
+Humada		ES	Castille and León	42.667	-4.083	0
+Huerta de Arriba		ES	Castille and León	42.117	-3.082	0
+Huerta de la Obispalía		ES	Castille-La Mancha	39.989	-2.479	0
+Hueva		ES	Castille-La Mancha	40.462	-2.960	0
+Huérmeces		ES	Castille and León	42.523	-3.771	0
+Huélamo		ES	Castille-La Mancha	40.277	-1.810	0
+Huesa del Común		ES	Aragon	41.011	-0.919	0
+Hullo		EE	Lääne	58.990	23.244	0
+Hurtumpascual		ES	Castille and León	40.692	-5.114	0
+Huérguina		ES	Castille-La Mancha	40.033	-1.600	0
+Hurones		ES	Castille and León	42.406	-3.616	0
+Huertahernando		ES	Castille-La Mancha	40.823	-2.287	0
+Huanchay		PE	Ancash	-10.531	-77.422	0
+Huelves		ES	Castille-La Mancha	40.043	-2.884	0
+Hütten		DE	Rheinland-Pfalz	50.017	6.250	0
+Huérmeces del Cerro		ES	Castille-La Mancha	41.053	-2.797	0
+Hua Taphan		TH	Amnat Charoen	15.697	104.492	0
+Huabeitun		CN	Shanxi	38.699	112.101	0
+Huabu		CN	Zhejiang	29.018	118.348	0
+Huac Huas		PE	Ayacucho	-14.131	-74.942	0
+Huacao		CN	Shanghai	31.207	121.287	0
+Huacar		PE	Huánuco Department	-10.160	-76.237	0
+Huacaybamba		PE	Huánuco Department	-9.038	-76.953	0
+Huachac		PE	Junin	-12.020	-75.341	0
+Huachacalla		BO	Oruro	-18.793	-68.262	0
+Huacheng		CN	Yunnan	24.789	102.806	0
+Huachocolpa		PE	Huancavelica	-12.048	-74.595	0
+Huachuan		CN	Heilongjiang	47.022	130.711	0
+Huachón		PE	Pasco	-10.636	-75.949	0
+Huacrachuco		PE	Huánuco Department	-8.650	-77.083	0
+Huacrapuquio		PE	Junin	-12.174	-75.219	0
+Huacun		CN	Jiangxi	28.588	118.295	0
+Huada		CN	Fujian	26.101	119.287	0
+Huadi		CN	Guangdong	23.098	113.222	0
+Huadian		CN	Jilin	41.299	125.777	0
+Huadong		CN	Guangdong	23.436	113.323	0
+Huafeng		CN	Fujian	25.002	117.528	0
+Huagai		CN	Sichuan	31.546	104.555	0
+Huagang		CN	Jiangsu	32.610	119.863	0
+Huage		CN	Hunan	29.298	112.658	0
+Huagu		CN	Anhui	30.915	119.295	0
+Huaguang		CN	Heilongjiang	47.523	126.421	0
+Huaguo		CN	Hubei	32.643	110.674	0
+Huaguoshan		CN	Jiangsu	34.642	119.233	0
+Huahai		CN	Gansu	40.303	97.736	0
+Huahu		CN	Guangdong	23.032	116.352	0
+Huai Krachao		TH	Kanchanaburi	14.328	99.668	0
+Huai Phueng		TH	Kalasin	16.650	103.910	0
+Huai Rat		TH	Buriram	14.960	103.189	0
+Huai Thalaeng		TH	Nakhon Ratchasima	14.997	102.647	0
+Huai Thap Than		TH	Si Sa Ket	15.053	104.028	0
+Huaibei		CN	Beijing	40.392	116.695	0
+Huaibin		CN	Henan	32.467	115.412	0
+Huaidao		CN	Shanxi	38.678	112.241	0
+Huaihe		CN	Hubei	32.346	113.588	0
+Huaihelu		CN	Henan	34.711	113.630	0
+Huaikan		CN	Zhejiang	31.071	119.681	0
+Huailai		CN	Hebei	40.404	115.519	0
+Huailu		CN	Zhejiang	29.343	120.382	0
+Huainan		CN	Fujian	25.989	117.729	0
+Huaishu		CN	Henan	33.251	113.725	0
+Huaitu		CN	Fujian	26.192	116.470	0
+Huaiya		CN	Shaanxi	34.208	107.873	0
+Huaiyang		CN	Henan	33.750	114.879	0
+Huaizhong		CN	Jiangxi	27.088	114.360	0
+Huai’an		CN	Gansu	36.584	107.818	0
+Huai’an		CN	Hebei	40.680	114.377	0
+Huajiahe		CN	Hubei	31.462	114.529	0
+Huajialing		CN	Gansu	35.379	105.009	0
+Huajie		CN	Zhejiang	28.923	119.968	0
+Huajlaya		BO	Chuquisaca Department	-20.600	-64.550	0
+Huakoulongtan		CN	Yunnan	24.501	103.413	0
+Hualgayoc		PE	Cajamarca Department	-6.764	-78.607	0
+Hualhuas		PE	Junin	-11.971	-75.251	0
+Hualin		CN	Heilongjiang	44.683	129.675	0
+Hualin		CN	Jiangxi	29.369	115.951	0
+Hualingang		CN	Jiangxi	28.706	116.693	0
+Hualinsi		CN	Hubei	31.004	111.610	0
+Huallanca		PE	Ancash	-9.898	-76.941	0
+Huallhua		PE	Ayacucho	-12.420	-74.489	0
+Hualong		CN	Guangdong	23.045	113.449	0
+Hualong		CN	Sichuan	32.129	106.463	0
+Hualongyan		CN	Hubei	32.063	110.544	0
+Huama		CN	Gansu	33.737	104.540	0
+Huamachi		CN	Ningxia	37.785	107.403	0
+Huamali		PE	Junin	-11.807	-75.424	0
+Huamanguilla		PE	Ayacucho	-13.011	-74.173	0
+Huambi		EC	Morona-Santiago Province	-2.537	-78.163	0
+Huambos		PE	Cajamarca Department	-6.453	-78.961	0
+Huamboya		EC	Morona-Santiago Province	-1.946	-77.991	0
+Huameung		LA	Houaphan	20.149	103.859	0
+Huamin		CN	Heilongjiang	47.123	123.453	0
+Huaming		CN	Tianjin	39.162	117.312	0
+Huaminglou		CN	Hunan	28.053	112.614	0
+Huamu		CN	Shanghai	31.211	121.544	0
+Huancabamba		PE	Apurímac Department	-13.734	-73.350	0
+Huancabamba		PE	Pasco	-10.350	-75.533	0
+Huancaní		PE	Junin	-11.864	-75.414	0
+Huancapallac		PE	Huánuco Department	-9.894	-76.415	0
+Huancapi		PE	Ayacucho	-13.757	-74.067	0
+Huancarama		PE	Apurímac Department	-13.645	-73.086	0
+Huancarane		PE	Cuzco Department	-13.505	-71.654	0
+Huancarqui		PE	Arequipa	-16.096	-72.473	0
+Huancaspata		PE	La Libertad	-8.457	-77.298	0
+Huanchaco		PE	La Libertad	-8.081	-79.119	0
+Huancheng		CN	Gansu	36.576	107.296	0
+Huancheng		CN	Gansu	40.528	95.766	0
+Huancheng		CN	Guangdong	22.472	113.373	0
+Huancheng		CN	Henan	33.015	112.539	0
+Huancuilou		CN	Shandong	37.500	122.114	0
+Huancán		PE	Junin	-12.106	-75.217	0
+Huandiqiao		CN	Hubei	30.209	114.823	0
+Huando		PE	Huancavelica	-12.564	-74.947	0
+Huanfeng		CN	Anhui	31.717	118.100	0
+Huangbai		CN	Fujian	27.187	119.784	0
+Huangbai		CN	Jiangxi	25.955	116.006	0
+Huangban		CN	Guizhou	28.254	109.160	0
+Huangbao		CN	Hubei	31.827	111.340	0
+Huangbao		CN	Shaanxi	35.004	109.025	0
+Huangbayi		CN	Shaanxi	32.755	106.127	0
+Huangbei		CN	Guangdong	24.411	115.738	0
+Huangbei		CN	Jiangxi	26.692	115.849	0
+Huangbei		CN	Jiangxi	27.302	116.124	0
+Huangben		CN	Guangdong	24.693	112.685	0
+Huangbizhuang		CN	Hebei	38.250	114.313	0
+Huangbu		CN	Fujian	26.742	116.653	0
+Huangbu		CN	Guangdong	22.754	114.957	0
+Huangbu		CN	Guangdong	23.980	115.300	0
+Huangca		CN	Guangdong	24.172	114.224	0
+Huangcai		CN	Hunan	28.157	112.121	0
+Huangcheng		CN	Jiangxi	28.360	115.562	0
+Huangcheng		CN	Qinghai	37.609	101.201	0
+Huangchi		CN	Anhui	31.302	118.600	0
+Huangcun		CN	Anhui	30.015	118.404	0
+Huangcun		CN	Anhui	30.609	118.327	0
+Huangcun		CN	Guangdong	23.129	113.408	0
+Huangcun		CN	Guangdong	23.835	115.226	0
+Huangcun		CN	Jiangxi	29.771	116.320	0
+Huangcun		CN	Zhejiang	28.511	120.049	0
+Huangdai		CN	Jiangsu	31.436	120.556	0
+Huangdao		CN	Henan	34.068	113.159	0
+Huangdi		CN	Liaoning	40.235	120.266	0
+Huangdimiao		CN	Henan	33.768	113.986	0
+Huangdu		CN	Guizhou	28.403	107.744	0
+Huangdu		CN	Shanghai	31.277	121.208	0
+Huangduobu		CN	Ningxia	36.307	106.066	0
+Huangfang		CN	Fujian	26.980	116.879	0
+Huanggang		CN	Guangdong	23.075	112.510	0
+Huanggang		CN	Guangdong	24.133	113.499	0
+Huanggang		CN	Jiangxi	28.483	114.544	0
+Huanggang		CN	Jiangxi	28.861	114.764	0
+Huanggang		CN	Jiangxi	29.156	117.003	0
+Huanggangshan		CN	Jiangxi	28.011	117.741	0
+Huangge		CN	Guangdong	22.829	113.506	0
+Huanggexi		CN	Yunnan	27.854	103.861	0
+Huanggong		CN	Xinjiang	44.583	84.770	0
+Huanggu		CN	Jiangxi	28.581	117.981	0
+Huanggu		CN	Zhejiang	29.281	118.561	0
+Huangguan		CN	Shandong	37.443	122.147	0
+Huanghe		CN	Qinghai	34.567	98.317	0
+Huanghou		CN	Henan	33.480	112.757	0
+Huanghu		CN	Zhejiang	30.450	119.807	0
+Huanghua		CN	Guangdong	24.209	112.901	0
+Huanghua		CN	Hebei	38.372	117.348	0
+Huanghua		CN	Hubei	30.860	111.378	0
+Huanghua		CN	Jiangxi	29.863	116.595	0
+Huanghuai		CN	Guangdong	24.468	115.775	0
+Huanghuatala		CN	Inner Mongolia	42.657	120.777	0
+Huanghuatan		CN	Shanxi	39.654	113.842	0
+Huanghuatang		CN	Jiangsu	32.913	118.780	0
+Huangji		CN	Hubei	32.311	112.133	0
+Huangjiabu		CN	Zhejiang	30.144	120.956	0
+Huangjiakou		CN	Hubei	30.069	113.550	0
+Huangjiang		CN	Guangdong	22.916	114.004	0
+Huangjiapu		CN	Hunan	29.113	111.288	0
+Huangjiazhai		CN	Qinghai	36.868	101.713	0
+Huangjin		CN	Chongqing	30.379	108.002	0
+Huangjin		CN	Guangdong	23.994	116.374	0
+Huangjin		CN	Jiangxi	29.777	115.482	0
+Huangjinbu		CN	Jiangxi	28.479	116.803	0
+Huangjindong		CN	Hubei	29.952	109.077	0
+Huangjindong		CN	Hunan	28.652	114.055	0
+Huangjing		CN	Jiangsu	31.652	121.105	0
+Huangjingba		CN	Yunnan	28.014	103.999	0
+Huangkeng		CN	Guangdong	25.058	113.819	0
+Huangkeng		CN	Guangdong	25.224	114.505	0
+Huangli		CN	Fujian	25.912	117.376	0
+Huangli		CN	Jiangsu	31.636	119.712	0
+Huanglian		CN	Guizhou	28.488	107.008	0
+Huangliang		CN	Hubei	31.264	110.826	0
+Huangliang		CN	Shaanxi	34.093	108.895	0
+Huangliao		CN	Zhejiang	27.946	119.886	0
+Huanglin		CN	Jiangxi	25.918	115.621	0
+Huangling		CN	Guangdong	21.834	111.154	0
+Huangling		CN	Jiangxi	29.800	116.565	0
+Huangliu		CN	Hainan	18.503	108.789	0
+Huanglong		CN	Hubei	31.974	112.456	0
+Huanglong		CN	Hubei	32.683	110.565	0
+Huanglong		CN	Jiangxi	29.028	114.032	0
+Huangludian		CN	Henan	33.256	112.636	0
+Huangma		CN	Jiangxi	28.352	116.012	0
+Huangmao		CN	Jiangxi	28.108	114.073	0
+Huangmao		CN	Sichuan	32.092	106.397	0
+Huangmei		CN	Hubei	30.079	115.939	0
+Huangmu		CN	Anhui	31.077	118.359	0
+Huangnaihai		CN	Qinghai	35.616	102.005	0
+Huangnan		CN	Zhejiang	28.529	120.681	0
+Huangni		CN	Jilin	42.556	127.296	0
+Huangnibao		CN	Gansu	39.718	98.820	0
+Huangpo		CN	Guangdong	21.317	110.588	0
+Huangpu		CN	Guangdong	22.717	113.337	0
+Huangpu		CN	Guangdong	23.109	113.457	0
+Huangpu		CN	Guangdong	25.432	113.174	0
+Huangqi		CN	Fujian	26.324	119.884	0
+Huangqi		CN	Guangdong	24.168	114.222	0
+Huangqiang		CN	Guangdong	23.151	115.419	0
+Huangqiao		CN	Jiangsu	32.241	120.233	0
+Huangqiao		CN	Jiangxi	27.317	115.044	0
+Huangqiao		CN	Zhejiang	27.779	119.797	0
+Huangqu		CN	Gansu	40.278	94.703	0
+Huangrangping		CN	Hunan	28.683	111.000	0
+Huangsangkou		CN	Hubei	30.014	115.328	0
+Huangsha		CN	Guangdong	24.171	114.844	0
+Huangsha		CN	Jiangxi	28.923	114.671	0
+Huangsha		CN	Shaanxi	33.133	106.787	0
+Huangshagang		CN	Jiangxi	28.316	115.368	0
+Huangshaling		CN	Jiangxi	28.244	117.953	0
+Huangshan		CN	Zhejiang	29.573	120.325	0
+Huangshanguan		CN	Shandong	37.544	120.276	0
+Huangshankou		CN	Henan	33.041	113.317	0
+Huangshapu		CN	Hubei	29.742	114.680	0
+Huangshe		CN	Guangdong	24.807	115.837	0
+Huangshi		CN	Chongqing	31.000	108.719	0
+Huangshi		CN	Fujian	25.378	119.072	0
+Huangshi		CN	Guangdong	23.210	113.263	0
+Huangshi		CN	Guangdong	24.340	115.262	0
+Huangshi		CN	Hunan	29.182	111.195	0
+Huangshi		CN	Jiangxi	26.242	115.934	0
+Huangtan		CN	Fujian	26.677	117.320	0
+Huangtan		CN	Hubei	30.661	113.085	0
+Huangtan		CN	Hubei	30.904	113.571	0
+Huangtan		CN	Jiangxi	29.522	117.078	0
+Huangtan		CN	Zhejiang	29.296	121.358	0
+Huangtang		CN	Guangdong	23.692	114.991	0
+Huangtang		CN	Hunan	26.039	112.035	0
+Huangtang		CN	Jiangsu	31.784	119.689	0
+Huangtian		CN	Anhui	29.720	118.644	0
+Huangtian		CN	Guangdong	23.446	112.532	0
+Huangtian		CN	Guangdong	23.876	114.987	0
+Huangtian		CN	Zhejiang	27.766	118.933	0
+Huangtianfan		CN	Zhejiang	29.167	120.136	0
+Huangtong		CN	Hainan	19.835	109.844	0
+Huangtu		CN	Guizhou	28.704	108.264	0
+Huangtu		CN	Jiangsu	31.874	120.036	0
+Huangtudian		CN	Hunan	28.733	111.681	0
+Huangtugang		CN	Hubei	31.384	115.076	0
+Huangtugang		CN	Jiangxi	27.895	115.228	0
+Huangtuling		CN	Liaoning	40.413	122.791	0
+Huangwan		CN	Zhejiang	30.367	120.795	0
+Huangwei		CN	Anhui	29.689	118.640	0
+Huangwu		CN	Zhejiang	29.085	121.166	0
+Huangxi		CN	Jiangxi	28.334	116.877	0
+Huangxiekou		CN	Hubei	30.033	112.853	0
+Huangyang		CN	Guizhou	28.297	107.075	0
+Huangyang		CN	Sichuan	32.239	106.369	0
+Huangyang		CN	Zhejiang	28.296	120.351	0
+Huangyangcheng		CN	Inner Mongolia	41.432	112.384	0
+Huangyuan Chengguanzhen		CN	Qinghai	36.687	101.271	0
+Huangze		CN	Zhejiang	29.579	120.924	0
+Huangzhai		CN	Shanxi	38.075	112.659	0
+Huangzhai		CN	Zhejiang	29.449	119.996	0
+Huangzhan		CN	Hubei	31.579	114.498	0
+Huangzhawan		CN	Gansu	40.384	97.063	0
+Huangzhu		CN	Hainan	19.479	110.439	0
+Huangzhuang		CN	Jiangxi	28.477	116.952	0
+Huangzhuzhou		CN	Hunan	29.117	112.085	0
+Huang’ao		CN	Jiangxi	28.980	114.806	0
+Huaniao		CN	Zhejiang	30.850	122.691	0
+Huanoquite		PE	Cuzco Department	-13.683	-72.017	0
+Huanshan		CN	Heilongjiang	47.724	130.646	0
+Huanshan		CN	Zhejiang	29.931	119.925	0
+Huansheng		CN	Heilongjiang	46.812	127.321	0
+Huanshi		CN	Guangdong	22.594	113.067	0
+Huanxi		CN	Fujian	26.174	119.354	0
+Huanxi		CN	Hunan	26.564	113.601	0
+Huanza		PE	Lima region	-11.657	-76.503	0
+Huapi		CN	Hebei	38.312	114.556	0
+Huaping		CN	Guangdong	25.013	113.573	0
+Huaping		CN	Guizhou	28.039	107.793	0
+Huaping		CN	Hubei	30.443	109.988	0
+Huaqiao		CN	Anhui	31.187	118.692	0
+Huaqiao		CN	Chongqing	30.360	107.695	0
+Huaqiao		CN	Fujian	27.595	118.717	0
+Huaqiao		CN	Hubei	30.013	115.717	0
+Huaqiao		CN	Jiangsu	31.302	121.085	0
+Huaqiao		CN	Jiangxi	28.516	117.043	0
+Huaqiao		CN	Jiangxi	28.535	114.959	0
+Huaqiao		CN	Zhejiang	28.923	121.477	0
+Huaranchal		PE	La Libertad	-7.683	-78.450	0
+Huarango		PE	Cajamarca Department	-5.273	-78.776	0
+Huariaca		PE	Pasco	-10.442	-76.190	0
+Huaricolca		PE	Junin	-11.512	-75.652	0
+Huaripampa		PE	Junin	-11.808	-75.471	0
+Huarmaca		PE	Piura	-5.566	-79.522	0
+Huaro		PE	Cuzco Department	-13.688	-71.636	0
+Huarocondo		PE	Cuzco Department	-13.413	-72.206	0
+Huarong		CN	Hubei	30.533	114.733	0
+Huashan		CN	Guangdong	23.450	113.268	0
+Huashan		CN	Heilongjiang	46.227	127.366	0
+Huashan		CN	Hubei	30.543	114.514	0
+Huashan		CN	Jilin	41.884	126.866	0
+Huashanzi		CN	Inner Mongolia	41.627	112.272	0
+Huashe		CN	Zhejiang	30.113	120.482	0
+Huashi		CN	Guangdong	22.766	111.685	0
+Huashi		CN	Jiangsu	31.834	120.463	0
+Huashixia		CN	Qinghai	35.117	98.800	0
+Huashu		CN	Jilin	41.991	127.217	0
+Huata		BO	Chuquisaca Department	-19.017	-65.250	0
+Huatan		CN	Anhui	30.329	118.538	0
+Huatan		CN	Zhejiang	28.263	120.816	0
+Huatanshan		CN	Jiangxi	28.711	117.815	0
+Huating		CN	Fujian	25.382	118.888	0
+Huating		CN	Jiangxi	28.434	117.442	0
+Huating		CN	Shanghai	31.462	121.237	0
+Huaxi		CN	Hubei	31.199	113.859	0
+Huaxi		CN	Zhejiang	29.195	120.159	0
+Huaxiang		CN	Beijing	39.831	116.325	0
+Huaxijie		CN	Yunnan	24.075	103.014	0
+Huaxin		CN	Shanghai	31.247	121.218	0
+Huaxing		CN	Fujian	25.693	117.886	0
+Huaxu		CN	Shaanxi	34.225	109.182	0
+Huaya		CN	Gansu	33.657	105.653	0
+Huayang		CN	Anhui	30.071	118.590	0
+Huayang		CN	Jiangsu	31.952	119.163	0
+Huayang		CN	Shaanxi	34.416	109.994	0
+Huayhuay		PE	Junin	-11.723	-75.905	0
+Huayllabamba		PE	Ancash	-8.536	-77.568	0
+Huayllabamba		PE	Cuzco Department	-13.338	-72.065	0
+Huayllas		BO	Chuquisaca Department	-19.170	-65.326	0
+Huayllay		PE	Pasco	-11.004	-76.365	0
+Huayllay Grande		PE	Huancavelica	-12.942	-74.702	0
+Huayllán		PE	Ancash	-8.858	-77.436	0
+Huayrapata		PE	Puno	-15.321	-69.341	0
+Huayuan		CN	Gansu	33.966	103.768	0
+Huayuan		CN	Heilongjiang	46.977	124.910	0
+Huayuan		CN	Henan	32.722	113.320	0
+Huayuan		CN	Hubei	31.314	114.018	0
+Huayuan		CN	Hunan	28.588	109.476	0
+Huayuan		CN	Jiangsu	34.075	119.450	0
+Huayuan		CN	Jiangxi	29.596	115.321	0
+Huayuandao		CN	Tianjin	39.148	117.142	0
+Huayuankou		CN	Jilin	42.287	127.063	0
+Huayuanli		CN	Anhui	29.965	117.015	0
+Huayue		CN	Yunnan	24.621	102.752	0
+Huayun		CN	Jiangxi	27.576	114.135	0
+Huazangsi		CN	Gansu	36.977	103.135	0
+Huazhai		CN	Gansu	38.622	100.358	0
+Huazhaizi		CN	Gansu	38.500	101.217	0
+Huazhou		CN	Shaanxi	34.515	109.758	0
+Huazhu		CN	Shaanxi	34.786	109.196	0
+Huazhuang		CN	Jiangsu	31.483	120.343	0
+Hubei		CN	Shanxi	38.998	112.011	0
+Hubeikou		CN	Hubei	33.201	109.568	0
+Hubin		CN	Henan	34.783	111.194	0
+Huchang		CN	Hubei	30.377	113.301	0
+Hucheng		CN	Hunan	29.042	111.686	0
+Hucheng		CN	Hunan	29.045	111.659	0
+Hucun		CN	Fujian	26.350	116.846	0
+Hudai		CN	Jiangsu	31.549	120.119	0
+Hudong		CN	Gansu	36.549	106.972	0
+Hudong		CN	Guangdong	22.818	115.951	0
+Hueknutu		ID	East Nusa Tenggara	-9.858	124.022	0
+Huelkail		ID	East Nusa Tenggara	-9.624	124.002	0
+Huerta		ES	Castille and León	40.968	-5.468	0
+Huertas		EC	El Oro	-3.607	-79.632	0
+Hufang		CN	Fujian	26.218	117.229	0
+Hufang		CN	Jiangxi	28.162	117.550	0
+Hufeng		CN	Jiangxi	28.590	118.191	0
+Hugang		CN	Fujian	24.997	116.793	0
+Huguang		CN	Guangdong	21.126	110.289	0
+Huhe		CN	Anhui	31.511	118.590	0
+Huibu		CN	Jiangxi	28.294	115.252	0
+Huibu		CN	Jiangxi	28.726	115.182	0
+Huichang		CN	Jiangxi	25.601	115.778	0
+Huichang		CN	Yunnan	24.741	102.595	0
+Huicheng		CN	Guangdong	22.526	113.030	0
+Huidong		CN	Sichuan	26.637	102.576	0
+Huifa		CN	Heilongjiang	45.791	128.664	0
+Huifeng		CN	Jiangsu	31.785	121.633	0
+Huihuan		CN	Guangdong	23.033	114.367	0
+Huiji		CN	Henan	34.868	113.633	0
+Huikou		CN	Anhui	29.818	116.245	0
+Huila		AO	Huíla	-15.050	13.544	0
+Huilelot		ID	East Nusa Tenggara	-10.190	123.442	0
+Huili		CN	Shandong	37.333	121.318	0
+Huili Chengguanzhen		CN	Sichuan	26.663	102.244	0
+Huilong		CN	Fujian	27.481	118.408	0
+Huilong		CN	Guangdong	22.929	112.629	0
+Huilong		CN	Guangdong	23.187	111.690	0
+Huilong		CN	Guangdong	24.151	113.927	0
+Huilong		CN	Guangdong	24.370	115.526	0
+Huilong		CN	Hubei	30.509	113.512	0
+Huilongan		CN	Hunan	28.889	110.182	0
+Huilongba		CN	Chongqing	29.705	106.376	0
+Huilongguan		CN	Beijing	40.077	116.335	0
+Huilongshan		CN	Hubei	30.618	114.977	0
+Huimin		CN	Chongqing	29.616	107.233	0
+Huimin		CN	Zhejiang	30.839	120.970	0
+Huineno		ID	East Nusa Tenggara	-9.737	124.220	0
+Huiping		CN	Jiangsu	31.764	121.778	0
+Huipinggeng		CN	Zhejiang	29.250	118.854	0
+Huipoca		PE	Ucayali	-8.978	-75.447	0
+Huiqi		CN	Heilongjiang	47.059	126.670	0
+Huish		GB	England	51.371	-1.793	0
+Huishan		CN	Hainan	19.069	110.261	0
+Huishangang		CN	Hunan	28.289	112.239	0
+Huishi		CN	Gansu	35.692	105.049	0
+Huitang		CN	Hunan	27.990	112.330	0
+Huitong		CN	Jiangxi	26.528	116.103	0
+Huiwan		CN	Hubei	32.141	109.816	0
+Huiwen		CN	Hainan	19.463	110.725	0
+Huixi		CN	Zhejiang	28.960	121.211	0
+Huixian		CN	Henan	35.458	113.797	0
+Huiyi		CN	Yunnan	28.617	104.217	0
+Huiyuan		CN	Hunan	25.378	112.094	0
+Huiyuan		CN	Xinjiang	43.957	80.850	0
+Huize		CN	Yunnan	26.416	103.293	0
+Huizhai		CN	Guangdong	23.487	116.003	0
+Huji		CN	Hubei	31.433	112.315	0
+Huji		CN	Jiangsu	32.517	120.383	0
+Hujia		CN	Heilongjiang	49.094	129.453	0
+Hujiaba		CN	Shaanxi	32.978	106.469	0
+Hujiagou		CN	Hubei	29.574	109.323	0
+Hujiamiao		CN	Shaanxi	34.958	108.419	0
+Hujiaying		CN	Hubei	32.780	110.256	0
+Hujiaying		CN	Shaanxi	33.024	107.024	0
+Hujigou		CN	Inner Mongolia	40.843	110.069	0
+Hujil Tohom		CN	Heilongjiang	46.448	124.133	0
+Hujindian		CN	Hubei	31.072	113.658	0
+Hujirt		MN	Arkhangai Province	48.882	101.240	0
+Hujirt		MN	Central Aimak	46.600	104.583	0
+Hujirti		CN	Xinjiang	43.227	81.892	0
+Hujirti Mongolzuxiang		CN	Xinjiang	46.370	83.837	0
+Huju		CN	Hunan	26.916	113.390	0
+Hujungtiwu		ID	West Java	-7.096	108.274	0
+Hukeng		CN	Fujian	24.649	116.946	0
+Hukeng		CN	Jiangxi	27.473	114.308	0
+Hukiv		UA	Khmelnytskyi	48.846	26.237	0
+Hukou		CN	Guangdong	25.173	114.401	0
+Hukou		CN	Hunan	26.606	113.652	0
+Hukou		CN	Jiangxi	29.743	116.224	0
+Hule		CN	Anhui	30.353	118.773	0
+Hulei		CN	Fujian	24.795	116.815	0
+Huliao		CN	Guangdong	24.358	116.687	0
+Hulin		CN	Fujian	25.117	117.549	0
+Hulin		CN	Heilongjiang	45.765	132.960	0
+Hulinjia		CN	Gansu	35.725	102.938	0
+Hulitu		CN	Jilin	45.950	121.867	0
+Hulstay		MN	East Aimak	48.433	114.867	0
+Hulu		CN	Hunan	28.543	109.758	0
+Hulun		CN	Inner Mongolia	48.649	116.945	0
+Hulutao		CN	Jilin	41.793	125.940	0
+Huma		CN	Heilongjiang	51.727	126.651	0
+Humber		GB	England	52.200	-2.667	0
+Humbleton		GB	England	53.783	-0.150	0
+Humei		CN	Fujian	25.795	117.934	0
+Humentsi		UA	Khmelnytskyi	48.764	26.630	0
+Humpata		AO	Huíla	-15.010	13.377	0
+Hunan		CN	Fujian	25.971	119.646	0
+Hunderdorf		DE	Bavaria	48.950	12.733	0
+Hungiy		MN	Dzabkhan	48.517	94.294	0
+Hunt		MN	Arkhangai Province	47.867	99.467	0
+Huntington		GB	England	54.000	-1.050	0
+Huochang		CN	Hunan	28.929	110.545	0
+Huoche Xizhan		CN	Xinjiang	43.871	87.420	0
+Huocheng		CN	Gansu	38.403	101.055	0
+Huochezhan		CN	Heilongjiang	44.404	84.896	0
+Huochiyu		CN	Hunan	29.463	110.472	0
+Huodao		CN	Guangdong	22.866	112.410	0
+Huohua		CN	Sichuan	30.759	106.059	0
+Huojia		CN	Henan	35.265	113.651	0
+Huojian		CN	Heilongjiang	46.754	126.502	0
+Huoli		CN	Anhui	31.694	118.577	0
+Huolianpo		CN	Hunan	29.884	111.453	0
+Huolong		CN	Jiangsu	32.056	121.271	0
+Huolonggang		CN	Anhui	31.249	118.394	0
+Huolongmen		CN	Heilongjiang	49.802	125.778	0
+Huolongping		CN	Hubei	29.837	108.724	0
+Huolu		CN	Hebei	38.083	114.323	0
+Huoluping		CN	Hunan	28.143	109.511	0
+Huopai		CN	Hubei	32.163	112.127	0
+Huoshaodian		CN	Shaanxi	33.542	106.920	0
+Huoshaoping		CN	Hubei	30.507	110.727	0
+Huoshishan		CN	Heilongjiang	46.500	125.675	0
+Huoxian		CN	Beijing	39.775	116.784	0
+Huo’erqi		CN	Inner Mongolia	48.338	123.326	0
+Huping		CN	Jiangxi	27.193	115.748	0
+Huqiao		CN	Jiangxi	28.548	118.158	0
+Huqiu		CN	Fujian	25.004	117.989	0
+Huquan		CN	Shanxi	39.795	114.183	0
+Hurdal		NO	Akershus	60.435	11.067	0
+Hurivka		UA	Kirovohrad	48.099	33.099	0
+Hurley		GB	England	51.546	-0.809	0
+Hurworth		GB	England	54.490	-1.533	0
+Husby		DE	Schleswig-Holstein	54.767	9.583	0
+Hushaat		MN	Selenge Province	49.500	105.617	0
+Hushan		CN	Fujian	24.470	116.874	0
+Hushan		CN	Jiangxi	25.067	115.109	0
+Hushan		CN	Jiangxi	28.068	115.004	0
+Hushan		CN	Shandong	36.953	122.235	0
+Hushang		CN	Fujian	25.247	117.963	0
+Hushang		CN	Jiangxi	27.265	114.048	0
+Hushi		CN	Fujian	25.318	119.088	0
+Hushi		CN	Hubei	30.776	113.385	0
+Husøya		NO	Nordland	66.502	12.096	0
+Hutang		CN	Jiangsu	31.716	119.945	0
+Hutang		CN	Jiangxi	28.324	115.612	0
+Hutang		CN	Zhejiang	30.075	120.421	0
+Hutian		CN	Jiangxi	27.823	114.347	0
+Hutou		CN	Fujian	25.230	118.048	0
+Hutton		GB	England	51.324	-2.930	0
+Hutton Magna		GB	England	54.510	-1.806	0
+Huttons Ambo		GB	England	54.103	-0.847	0
+Hutubi		CN	Xinjiang	44.190	86.900	0
+Huurch		MN	Selenge Province	50.104	105.420	0
+Huwan		CN	Jiangxi	27.921	116.548	0
+Huwu		CN	Zhejiang	28.398	121.204	0
+Huxi		CN	Chongqing	29.599	106.306	0
+Huxi		CN	Zhejiang	29.179	120.391	0
+Huxiaoqiao		CN	Zhejiang	30.670	121.157	0
+Huxingshan		CN	Hunan	27.549	110.697	0
+Huxu		CN	Jiangxi	28.177	116.574	0
+Huya		CN	Hubei	30.571	111.395	0
+Huyang		CN	Anhui	31.386	118.823	0
+Huyang		CN	Fujian	25.043	116.320	0
+Huyang		CN	Fujian	25.406	118.423	0
+Huying		CN	Jiangsu	33.072	119.445	0
+Huyro		PE	Cuzco Department	-13.007	-72.554	0
+Huyu		CN	Shanxi	39.201	113.103	0
+Huyuan		CN	Fujian	26.129	117.770	0
+Huyuan		CN	Heilongjiang	51.752	123.566	0
+Huyuan		CN	Zhejiang	28.606	120.202	0
+Huyuan		CN	Zhejiang	29.814	119.944	0
+Huyunxiang		CN	Jiangxi	28.793	116.810	0
+Huyện Bảo Lâm		VN	Lam Dong	11.700	107.763	0
+Huze		CN	Jiangxi	27.866	114.751	0
+Huzhen		CN	Guangdong	23.247	114.150	0
+Huzhen		CN	Hubei	30.890	113.767	0
+Huzhen		CN	Zhejiang	28.808	120.253	0
+Huzhen		CN	Zhejiang	29.065	119.292	0
+Huzhuang		CN	Jiangsu	32.352	120.021	0
+Huzhuang		CN	Liaoning	40.716	122.540	0
+Huỳnh Hữu Nghĩa		VN	Can Tho City	9.635	105.812	0
+Hüremt		MN	Bulgan	48.663	102.623	0
+Hüremt		MN	Övörhangay	46.302	102.446	0
+Hüsby		DE	Schleswig-Holstein	54.498	9.485	0
+Hŭngju-dong		KP	Chagang	40.996	126.548	0
+Hưng Hà		VN	Hưng Yên Province	20.590	106.224	0
+Hưng Hóa		VN	Phu Tho	21.255	105.295	0
+Hưng Nguyên		VN	Nghệ An Province	18.672	105.629	0
+Hương Canh		VN	Phu Tho	21.279	105.647	0
+Hương Sơn		VN	Thai Nguyen	21.460	105.978	0
+Hữu Lũng		VN	Lạng Sơn Province	21.506	106.345	0
+Ḩukūmat-e Nād ‘Alī		AF	Helmand	31.643	64.240	0
+Ḩukūmat-e Shīnkaī		AF	Zabul	31.983	67.336	0
+Ḩuraytān		SY	Aleppo	36.289	37.085	0
+Ḩurayḑah		YE	Muhafazat Hadramaout	15.599	48.183	0
+Ḩūth		YE	Omran	16.231	43.969	0

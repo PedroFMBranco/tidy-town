@@ -1,0 +1,55 @@
+Bogotá	Mponkota	CO	Bogota D.C.	4.610	-74.082	7674
+Bamako	Mpamako	ML	Bamako	12.609	-7.975	4228
+Baku	Mpakou	AZ	Baki	40.378	49.892	2351
+Brasília	Mprazilia	BR	Federal District	-15.780	-47.930	2208
+Brazzaville	Mprazabil	CG	Brazzaville	-4.266	15.283	1982
+Soweto	Mpanzaville	ZA	Gauteng	-26.268	27.858	1695
+Maputo	mpwtw	MZ	Maputo City	-25.966	32.583	1255
+Birmingham	Mpermincham	GB	England	52.481	-1.900	1158
+Bishkek	Mpiskek	KG	Bishkek	42.870	74.590	900
+Bangui	Mpan'nkoui	CF	Bangui	4.361	18.555	812
+Bujumbura	Mpouzoumpoura	BI	Bujumbura Mairie	-3.382	29.361	769
+Barnaul	Mparnaoul	RU	Altai Krai	53.362	83.728	632
+Bloemfontein	Mploumphontein	ZA	Free State	-29.121	26.214	557
+Bissau	Mpissaou	GW	Bissau	11.864	-15.598	440
+Bratislava	Mpratislaba	SK	Bratislava Region	48.148	17.107	424
+Brno	Mprno	CZ	South Moravian	49.195	16.608	404
+Belfast	Mpelphast	GB	Northern Ireland	54.597	-5.925	348
+Bielefeld	Mpilephelnt	DE	North Rhine-Westphalia	52.033	8.533	332
+Bari	Mpari	IT	Apulia	41.121	16.870	316
+Biysk	Mpisk	RU	Altai Krai	52.534	85.197	215
+Burgas	Mpournkas	BG	Burgas	42.507	27.469	211
+Mpanda		TZ	Katavi	-6.344	31.070	204
+Mpanda	mpandaa	TZ	Katavi	-6.344	31.070	204
+Mpanda	mpanڈa	TZ	Katavi	-6.344	31.070	204
+Mpanda	mpanډa	TZ	Katavi	-6.344	31.070	204
+Braga	Mpranka	PT	Braga	41.551	-8.423	193
+Mpumalanga		ZA	KwaZulu-Natal	-29.813	30.636	140
+Bolzano	Mpoltzano	IT	Trentino-Alto Adige	46.491	11.340	107
+Mbabane	Mpampane	SZ	Hhohho Region	-26.317	31.133	76
+Bandar Seri Begawan	Mpantar Seri Mpenkaban	BN	Brunei-Muara District	4.890	114.940	64
+Mpika		ZM	Muchinga	-11.834	31.453	64
+Mangochi	Mponda	MW	Southern Region	-14.478	35.264	60
+Mpanda		BI	Bubanza	-3.170	29.403	59
+Mpondwe		UG	Western Region	0.040	29.725	59
+Mafraq	mprq	JO	Mafraq	32.343	36.208	57
+Mpulungu		ZM	Northern Province	-8.762	31.114	55
+Mpulungu	Mpolungu	ZM	Northern Province	-8.762	31.114	55
+Mpigi		UG	Central Region	0.225	32.314	50
+Mpophomeni		ZA	KwaZulu-Natal	-29.568	30.186	31
+Mporokoso		ZM	Northern Province	-9.373	30.125	30
+Mpwapwa		TZ	Dodoma	-6.350	36.483	30
+Mponela		MW	Central Region	-13.531	33.739	28
+Mpongwe		ZM	Copperbelt	-13.509	28.155	25
+Mpraeso		GH	Eastern	6.593	-0.735	9
+Mpeketoni		KE	Lamu	-2.389	40.698	6
+Mpossa		CI	Comoé District	5.483	-2.850	4
+Mpody		CI	Abidjan Autonomous District	5.578	-4.227	4
+Mpriti		CI	Zanzan District	7.572	-3.116	2
+Mpharane		LS		-30.017	27.550	2
+Mpungamhlophe		ZA	KwaZulu-Natal	-28.267	31.253	2
+Mphenyatsatsi		ZA	Mpumalanga	-24.838	31.044	2
+Mphaki		LS	Quthing	-30.194	28.130	2
+Mpakeni		ZA	Mpumalanga	-25.486	31.261	2
+Mpana		CI	Denguélé District	10.268	-7.496	1
+Mpala		AO	Zaire	-6.140	13.742	0

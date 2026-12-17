@@ -1,0 +1,69 @@
+Seoul	首尔	KR	Seoul	37.566	126.978	10349
+Seoul	首尔特别市	KR	Seoul	37.566	126.978	10349
+Seoul	首爾	KR	Seoul	37.566	126.978	10349
+Hong Kong	香港	HK		22.278	114.175	7396
+Madrid	馬德里	ES	Madrid	40.416	-3.703	3256
+Mashhad	馬什哈德	IR	Razavi Khorasan	36.298	59.606	2307
+Manila	馬尼拉	PH	National Capital Region	14.604	120.982	1600
+Hong Kong Island	香港岛	HK		22.263	114.184	1196
+Hong Kong Island	香港島	HK		22.263	114.184	1196
+Managua	馬拿瓜	NI	Managua Department	12.133	-86.250	973
+Managua	馬納瓜	NI	Managua Department	12.133	-86.250	973
+Muscat	馬斯喀特	OM	Muscat	23.584	58.408	797
+Malatya	馬拉蒂亞	TR	Malatya	38.350	38.317	750
+Maturín	馬圖林	VE	Monagas	9.746	-63.183	647
+Málaga	馬拉加	ES	Andalusia	36.720	-4.420	592
+Macapá	馬卡帕	BR	Amapá	0.039	-51.066	513
+Mataram	馬塔蘭	ID	West Nusa Tenggara	-8.583	116.117	441
+Manizales	馬尼薩萊斯	CO	Caldas Department	5.067	-75.507	434
+Maringá	馬林加	BR	Paraná	-23.425	-51.939	410
+Mazatlán	馬薩特蘭	MX	Sinaloa	23.222	-106.419	382
+Maseru	馬些盧	LS	Maseru District	-29.317	27.483	360
+Mardan	馬爾丹	PK	Khyber Pakhtunkhwa	34.198	72.050	300
+Machala	馬查拉	EC	El Oro	-3.259	-79.959	289
+Marília	馬里利亞	BR	São Paulo	-22.214	-49.946	238
+Ma On Shan	馬鞍山	HK	Sha Tin	22.406	114.241	215
+Ma On Shan	馬鞍山村	HK	Sha Tin	22.406	114.241	215
+Ciudad Madero	馬德羅城	MX	Tamaulipas	22.247	-97.837	197
+Maharagama	馬哈拉賈馬	LK	Western Province	6.848	79.927	195
+Shangri-La	香格里拉	CN	Yunnan	27.825	99.708	186
+Shangri-La	香格里拉市	CN	Yunnan	27.825	99.708	186
+Madanapalle	馬達納帕利	IN	Andhra Pradesh	13.550	78.503	180
+Malakal	馬拉卡爾	SS	Upper Nile	9.533	31.660	161
+Aberdeen	香港仔	HK	Southern District	22.248	114.153	157
+Malabo	馬拉博	GQ	Bioko Norte	3.756	8.782	156
+Matanzas	馬坦薩斯	CU	Matanzas Province	23.044	-81.583	147
+Masaya	馬薩亞	NI	Masaya Department	11.973	-86.096	130
+Mardin	馬爾丁	TR	Mardin	37.313	40.744	130
+Magelang	馬格朗	ID	Central Java	-7.471	110.218	129
+Maxixe	馬希謝	MZ	Inhambane Province	-23.860	35.347	126
+Magangué	馬甘格	CO	Bolívar	9.242	-74.755	124
+Malindi	馬林迪	KE	Kilifi County	-3.218	40.117	120
+Merauke	馬老奇	ID	South Papua	-8.500	140.406	117
+Mati	馬蒂	PH	Davao Region	6.955	126.217	106
+Male	馬累	MV	Kaafu Atoll	4.175	73.509	104
+Maldonado	馬爾多納多	UY	Maldonado	-34.898	-54.950	102
+Malappuram	馬拉普普拉姆	IN	Kerala	11.042	76.082	101
+Malappuram	馬拉浦南	IN	Kerala	11.042	76.082	101
+Maun	馬翁	BW	North-West	-19.983	23.417	85
+Makeni	馬卡尼	SL	Northern Province	8.886	-12.044	85
+Puerto Maldonado	馬爾多納多港	PE	Madre de Dios	-12.589	-69.199	85
+Tatebayashi	館林	JP	Gunma	36.250	139.533	81
+Tatebayashi	館林市	JP	Gunma	36.250	139.533	81
+Kashiba	香芝	JP	Nara	34.535	135.709	78
+Kashiba	香芝市	JP	Nara	34.535	135.709	78
+Mawāna	馬瓦納	IN	Uttar Pradesh	29.103	77.922	77
+Matara	馬塔拉	LK	Southern Province	5.949	80.535	76
+Katori-shi	香取	JP	Chiba	35.898	140.499	74
+Katori-shi	香取市	JP	Chiba	35.898	140.499	74
+Mayagüez	馬亞圭斯	PR	Mayagüez	18.201	-67.140	73
+Framingham	馬薩諸塞州	US	Massachusetts	42.279	-71.416	68
+Tomaszów Mazowiecki	馬佐夫舍地區托馬舒夫	PL	Łódź Voivodeship	51.531	20.009	67
+Puerto Madryn	馬德林港	AR	Chubut	-42.768	-65.038	65
+Magong	馬公	TW	Taiwan	23.565	119.586	64
+Mariana	馬里亞納	BR	Minas Gerais	-20.378	-43.416	61
+Margate	馬蓋特	US	Florida	26.245	-80.206	57
+Mafraq	馬弗拉克	JO	Mafraq	32.343	36.208	57
+Châlons-en-Champagne	香槟沙隆	FR	Grand Est	48.954	4.367	51
+Tateyama	館山	JP	Chiba	34.983	139.867	50
+Tateyama	館山市	JP	Chiba	34.983	139.867	50

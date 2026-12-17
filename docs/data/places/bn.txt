@@ -1,0 +1,89 @@
+Bengaluru	bnghalwr	IN	Karnataka	12.972	77.594	8495
+Bengaluru	bnglwr	IN	Karnataka	12.972	77.594	8495
+Bangkok	bngqwq	TH	Bangkok	13.754	100.501	5104
+Bangkok	bnkak	TH	Bangkok	13.754	100.501	5104
+Bandung	bndwng	ID	West Java	-6.922	107.607	2528
+Benin City	bnn sˌar	NG	Edo State	6.338	5.626	1782
+Benin City	bnyn	NG	Edo State	6.338	5.626	1782
+Benin City	bnyn syty	NG	Edo State	6.338	5.626	1782
+Phnom Penh	bnwm bnh	KH	Phnom Penh	11.562	104.916	1574
+Varanasi	bnars	IN	Uttar Pradesh	25.317	83.010	1164
+Bandar Lampung	bndr lampwng	ID	Lampung	-5.429	105.261	1088
+Bengbu	bngbw	CN	Anhui	32.941	117.361	973
+Benxi	bnshy	CN	Liaoning	41.289	123.765	865
+Benxi	bnsy	CN	Liaoning	41.289	123.765	865
+Benghazi	bnghazy	LY	Banghazi	32.115	20.069	757
+Binzhou	bnzhww	CN	Shandong	37.367	118.017	683
+Benguela	bnghyla	AO	Benguela	-12.577	13.403	555
+Benguela	bngwyla	AO	Benguela	-12.577	13.403	555
+Benguela	bnګwyla	AO	Benguela	-12.577	13.403	555
+Bengkulu	bngkwlw	ID	Bengkulu	-3.800	102.266	397
+Bengkulu	bngkwlw  andwnzy	ID	Bengkulu	-3.800	102.266	397
+Bengkulu	bnjkwlw	ID	Bengkulu	-3.800	102.266	397
+Bandar Abbas	bndr ʻbʼs	IR	Hormozgan	27.186	56.281	352
+Bandar Abbas	bndr ʿbas	IR	Hormozgan	27.186	56.281	352
+Khorramshahr	bndr khrmshhr	IR	Khuzestan	30.441	48.184	331
+Bonn	bn	DE	North Rhine-Westphalia	50.734	7.095	331
+Biñan	bngan	PH	Calabarzon	14.343	121.081	300
+Banī Suwayf	bny swyf	EG	Beni Suweif	29.074	31.098	273
+Bnei Brak		IL	Tel Aviv	32.081	34.834	230
+Bnei Brak	Bne Beraq	IL	Tel Aviv	32.081	34.834	230
+Bnei Brak	Bnei Berak	IL	Tel Aviv	32.081	34.834	230
+Bnei Brak	Bnej Berak	IL	Tel Aviv	32.081	34.834	230
+Bnei Brak	Bnej Brak	IL	Tel Aviv	32.081	34.834	230
+Bnei Brak	Bney Brak	IL	Tel Aviv	32.081	34.834	230
+Bnei Brak	bny brak	IL	Tel Aviv	32.081	34.834	230
+Bnei Brak	bny brq	IL	Tel Aviv	32.081	34.834	230
+Bnei Brak	bnyy brq	IL	Tel Aviv	32.081	34.834	230
+Beni Mellal	bny mlal	MA	Beni Mellal-Khenifra	32.337	-6.350	210
+Beni Mellal	bny mll	MA	Beni Mellal-Khenifra	32.337	-6.350	210
+Pamplona	bnblwnt	ES	Navarre	42.817	-1.643	208
+Banhā	bnha	EG	Qalyubia	30.460	31.184	182
+Bushehr	bndr bwshhr	IR	Bushehr	28.969	50.837	165
+Bandar-e Māhshahr	bndr mahshhr	IR	Khuzestan	30.557	49.189	163
+Bandar Tasik Puteri	bndr tasyq vwtry	MY	Selangor	3.285	101.474	150
+Bizerte	bnzrt	TN	Bizerte Governorate	37.274	9.874	138
+Bingöl	bngwl	TR	Bingöl	38.885	40.494	129
+Bến Tre	bn trh	VN	Vinh Long	10.241	106.376	124
+Bến Tre	bn try	VN	Vinh Long	10.241	106.376	124
+Bandar-e Anzalī	bndr anzly	IR	Gilan Province	37.473	49.458	119
+Banī Mazār	bny mzar	EG	Minya	28.495	30.805	116
+Bender	bndr	MD	Bender Municipality	46.832	29.477	110
+Bendigo	bndygw	AU	Victoria	-36.758	144.280	103
+Bendigo	bndyګw	AU	Victoria	-36.758	144.280	103
+Ben Arous	bn ʿrws	TN	Ben Arous Governorate	36.755	10.222	88
+Ben Gardane	bnvrdan	TN	Medenine Governorate	33.138	11.220	87
+Bend	bnd	US	Oregon	44.058	-121.315	87
+Bend	bnd  awrgn	US	Oregon	44.058	-121.315	87
+Bonāb	bnab	IR	East Azerbaijan	37.340	46.056	85
+Coffs Harbour	bndr kafs	AU	New South Wales	-30.296	153.114	79
+Bandar-e Emam Khomeyni	bndr amam khmyny	IR	Khuzestan	30.437	49.103	78
+Bandar-e Emam Khomeyni	bndr shahpwr	IR	Khuzestan	30.437	49.103	78
+Bandar-e Emam Khomeyni	bndramam khmyny	IR	Khuzestan	30.437	49.103	78
+Bunbury	bnbry	AU	Western Australia	-33.327	115.641	76
+Benidorm	bnydwrm	ES	Valencia	38.538	-0.131	70
+Bungoma	bnګwma	KE	Bungoma County	0.564	34.561	68
+Bandar Seri Begawan	bndr sry bgawan	BN	Brunei-Muara District	4.890	114.940	64
+Bandar Seri Begawan	bndr sry bkawan	BN	Brunei-Muara District	4.890	114.940	64
+Bandar Seri Begawan	bndr sry bygwan	BN	Brunei-Muara District	4.890	114.940	64
+Bongor	bnqwr	TD	Mayo-Kebbi Est	10.281	15.374	64
+Bangor	bngwr  kanty dawn	GB	Northern Ireland	54.661	-5.668	61
+Bandar-e Kangān	bndri kngan	IR	Bushehr	27.834	52.063	60
+Bensonhurst	bnswnhrst	US	New York	40.602	-73.994	60
+Benalmádena	bnalmadna	ES	Andalusia	36.596	-4.573	59
+Będzin	bndyn	PL	Silesia	50.326	19.126	58
+Bangassou	bngasw	CF	Mbomou	4.741	22.818	54
+Bandar-e Torkaman	bndr trkmn	IR	Golestan	36.901	54.072	54
+Bandar-e Torkaman	bndrtrkmn	IR	Golestan	36.901	54.072	54
+Bandar-e Genāveh	bndr gnawh	IR	Bushehr	29.579	50.517	53
+Bindura	bndwra	ZW	Mashonaland Central	-17.302	31.331	50
+Bni Bouayach		MA	Tanger-Tetouan-Al Hoceima	35.105	-3.840	20
+Bni Drar		MA	Oriental	34.860	-1.990	12
+Bni Tajjit		MA	Oriental	32.289	-3.466	9
+Bnei Ayish		IL	Central District	31.790	34.759	7
+Bni Hadifa		MA	Tanger-Tetouan-Al Hoceima	35.023	-4.140	2
+Bne Re’em		IL	Central District	31.770	34.791	1
+Bne Dror		IL	Central District	32.262	34.899	1
+Bne Tsiyon		IL	Central District	32.220	34.868	1
+Bne Darom		IL	Central District	31.820	34.692	1
+Bne ‘Atarot		IL	Central District	32.024	34.913	1

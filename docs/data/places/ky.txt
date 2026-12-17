@@ -1,0 +1,426 @@
+Kinshasa	kynshasa	CD	Kinshasa	-4.328	15.314	16000
+Cape Town	kyb tawn	ZA	Western Cape	-33.926	18.423	4773
+Kyiv		UA	Kyiv City	50.455	30.524	2952
+Kyiv	Kyev	UA	Kyiv City	50.455	30.524	2952
+Kyiv	Kyiiv	UA	Kyiv City	50.455	30.524	2952
+Kyiv	Kyiw	UA	Kyiv City	50.455	30.524	2952
+Kyiv	Kyjev	UA	Kyiv City	50.455	30.524	2952
+Kyiv	Kyjiv	UA	Kyiv City	50.455	30.524	2952
+Kyiv	Kyjiw	UA	Kyiv City	50.455	30.524	2952
+Kyiv	kyf	UA	Kyiv City	50.455	30.524	2952
+Kyiv	kyiva	UA	Kyiv City	50.455	30.524	2952
+Kyiv	kyyf	UA	Kyiv City	50.455	30.524	2952
+Quito	kytw	EC	Pichincha	-0.230	-78.525	2782
+Qingyuan	kyngwan	CN	Guangdong	23.700	113.033	1738
+Kisangani	kysangany	CD	Tshopo	0.515	25.191	1602
+Kisangani	kysanjany	CD	Tshopo	0.515	25.191	1602
+Cần Thơ	kyana tho	VN	Can Tho City	10.037	105.788	1507
+Cần Thơ	kyn tھw	VN	Can Tho City	10.037	105.788	1507
+Kyoto		JP	Kyoto	35.021	135.754	1464
+Kyoto	Kyoto-shi	JP	Kyoto	35.021	135.754	1464
+Kyoto	Kyotu	JP	Kyoto	35.021	135.754	1464
+Kyoto	Kyotum	JP	Kyoto	35.021	135.754	1464
+Kyoto	kyeattea	JP	Kyoto	35.021	135.754	1464
+Kyoto	kyouto	JP	Kyoto	35.021	135.754	1464
+Kyoto	kyoutoshi	JP	Kyoto	35.021	135.754	1464
+Kyoto	kywtw	JP	Kyoto	35.021	135.754	1464
+Karaj	kyaraji	IR	Alborz Province	35.833	50.992	1448
+Calgary	kyalgari	CA	Alberta	51.050	-114.085	1307
+Calgary	kylgry	CA	Alberta	51.050	-114.085	1307
+Qinzhou	kynzhw	CN	Guangxi	21.982	108.651	1296
+Callao	kyala'o	PE	Callao	-12.052	-77.135	1226
+Kigali	kygaly	RW	Kigali	-1.950	30.059	1133
+Kigali	kyghaly	RW	Kigali	-1.950	30.059	1133
+Kirkuk	kyrkwk	IQ	Kirkuk	35.468	44.392	1031
+Köln	Kyoln	DE	North Rhine-Westphalia	50.933	6.950	1025
+Köln	kyolna	DE	North Rhine-Westphalia	50.933	6.950	1025
+Kitakyushu	kytakywshw	JP	Fukuoka	33.852	130.850	941
+Kitakyushu	kytakywshw  fwkwywka	JP	Fukuoka	33.852	130.850	941
+Kingston	kyngstwn	JM	Kingston	17.997	-76.794	938
+Nay Pyi Taw	Kyatpyay	MM	Nay Pyi Taw	19.745	96.130	925
+Nay Pyi Taw	Kyetpyay	MM	Nay Pyi Taw	19.745	96.130	925
+Campo Grande	kyampo grande	BR	Mato Grosso do Sul	-20.443	-54.646	906
+Campo Grande	kympw grandے	BR	Mato Grosso do Sul	-20.443	-54.646	906
+Qinhuangdao	kynghwangdaw	CN	Hebei	39.941	119.589	760
+Kitwe	kytwy	ZM	Copperbelt	-12.802	28.213	666
+Chisinau	kyshynaw	MD	Chișinău Municipality	47.009	28.859	636
+Kemerovo	kymrww	RU	Kuzbass	55.354	86.104	559
+Kemerovo	kymyrwfw	RU	Kuzbass	55.354	86.104	559
+Kemerovo	kymyrww	RU	Kuzbass	55.354	86.104	559
+Québec	kybk	CA	Quebec	46.812	-71.215	532
+Québec	kyubeka nagara	CA	Quebec	46.812	-71.215	532
+Qui Nhon	kyu'i nhona	VN	Gia Lai	13.776	109.224	519
+Kikwit	kykwyt	CD	Kwilu	-5.041	18.816	509
+Kirov	kyrwf	RU	Kirov Oblast	58.598	49.658	507
+Kirov	kyrwf  kyrwf awblast	RU	Kirov Oblast	58.598	49.658	507
+Kirov	kyrww	RU	Kirov Oblast	58.598	49.658	507
+Kisumu	kyswmw  knya	KE	Kisumu County	-0.102	34.762	398
+Kisumu	kyzymw	KE	Kisumu County	-0.102	34.762	398
+Canberra	kyanabara	AU	Australian Capital Territory	-35.283	149.128	368
+Canberra	kyanabera	AU	Australian Capital Territory	-35.283	149.128	368
+Canberra	kyanbera	AU	Australian Capital Territory	-35.283	149.128	368
+Canberra	kynbra	AU	Australian Capital Territory	-35.283	149.128	368
+Keelung	ky lngh	TW	Taiwan	25.131	121.741	362
+Kyzylorda		KZ	Kyzylorda	44.853	65.509	355
+Kyzylorda	Kyzylarda	KZ	Kyzylorda	44.853	65.509	355
+Kyzylorda	kyzylwrda	KZ	Kyzylorda	44.853	65.509	355
+Quelimane	kylymany	MZ	Zambezia Province	-17.879	36.888	350
+Camagüey	kyamaguye	CU	Camagüey	21.381	-77.917	348
+Kikuyu	kykwyw  kynya	KE	Kiambu County	-1.246	36.663	324
+Constanţa	Kyustendja	RO	Constanța County	44.181	28.634	318
+Kediri	kydyry  mshrqy jawa	ID	East Java	-7.817	112.017	301
+Katowice	kyatobhisa	PL	Silesia	50.260	19.022	287
+Kyengera		UG	Central Region	0.295	32.502	285
+Gyeongsan-si	Kyongsan-si	KR	Gyeongsangbuk-do	35.823	128.738	267
+Kibaha	kybaha	TZ	Pwani	-6.767	38.917	265
+Kibaha	kybaہa	TZ	Pwani	-6.767	38.917	265
+Kibaha	kybha	TZ	Pwani	-6.767	38.917	265
+Quilmes	kylms	AR	Buenos Aires	-34.721	-58.255	262
+Kitchener	kychnr	CA	Ontario	43.425	-80.511	257
+Kitchener	kytshnr	CA	Ontario	43.425	-80.511	257
+Kenema	kynyma	SL	Eastern Province	7.877	-11.190	255
+Kiel	Kyle	DE	Schleswig-Holstein	54.321	10.135	253
+Kiel	Kylis	DE	Schleswig-Holstein	54.321	10.135	253
+Kiel	kyl	DE	Schleswig-Holstein	54.321	10.135	253
+Chemnitz	kymnts	DE	Saxony	50.836	12.929	247
+Gyeongju	Kyeng-chu	KR	Gyeongsangbuk-do	35.843	129.212	245
+Gyeongju	Kyeng-ju	KR	Gyeongsangbuk-do	35.843	129.212	245
+Gyeongju	Kyong-choo	KR	Gyeongsangbuk-do	35.843	129.212	245
+Gyeongju	Kyongju	KR	Gyeongsangbuk-do	35.843	129.212	245
+Gyeongju	Kyonju	KR	Gyeongsangbuk-do	35.843	129.212	245
+Kindu	kyndw	CD	Maniema	-2.944	25.922	235
+Kigoma	kyghwma	TZ	Kigoma	-4.877	29.627	232
+Kigoma	kygwma	TZ	Kigoma	-4.877	29.627	232
+Campeche	kyampece	MX	Campeche	19.841	-90.517	220
+Kropyvnytskyi	kyrwwhrad	UA	Kirovohrad	48.508	32.266	220
+Cape Coast	kyp kwst	GH	Central	5.105	-1.247	212
+Kassel	kysl	DE	Hesse	51.317	9.500	197
+Kayes	kyz	ML	Kayes	14.448	-11.444	195
+Kielce	kyerutsue	PL	Świętokrzyskie	50.870	20.628	192
+Kielce	kylch	PL	Świętokrzyskie	50.870	20.628	192
+Kielce	kylsy	PL	Świętokrzyskie	50.870	20.628	192
+Kielce	kylsې	PL	Świętokrzyskie	50.870	20.628	192
+Kielce	kylts	PL	Świętokrzyskie	50.870	20.628	192
+Kırıkkale	Kyrykale	TR	Kırıkkale	39.845	33.506	187
+Kırıkkale	Kyrykkale	TR	Kırıkkale	39.845	33.506	187
+Kırıkkale	kyrkaly	TR	Kırıkkale	39.845	33.506	187
+Kütahya	kyutahiya	TR	Kütahya	39.424	29.983	185
+Kyivskyi		UA	Kharkiv	50.045	36.289	183
+Kyivskyi	Kyiv District	UA	Kharkiv	50.045	36.289	183
+Kyivskyi	Kyivskyi District	UA	Kharkiv	50.045	36.289	183
+Kyivskyi	Kyivskyi rayon	UA	Kharkiv	50.045	36.289	183
+Kyaukpyu		MM	Rakhine	19.428	93.551	180
+Kyaukpyu	Kyaukpyn	MM	Rakhine	19.428	93.551	180
+Kyaukpyu	kyawkbyw	MM	Rakhine	19.428	93.551	180
+Cape Coral	kyb kwral	US	Florida	26.563	-81.950	175
+Cape Coral	kyp kwral  flwryda	US	Florida	26.563	-81.950	175
+Quillacollo	kyakwyw	BO	Cochabamba	-17.392	-66.278	172
+Carolina	kyarolina	PR	Carolina	18.381	-65.957	170
+Carolina	kyrwlyna	PR	Carolina	18.381	-65.957	170
+Kipushi	kybwshy	CD	Haut-Katanga	-11.761	27.251	170
+Berezniki	Kydzzakar	RU	Perm Krai	59.409	56.820	168
+Kitale	kytalh  knya	KE	Trans Nzoia	1.016	35.006	162
+Cary	kyry  shmaly kyrwlayna	US	North Carolina	35.792	-78.781	160
+Catamarca	kyatamarka	AR	Catamarca	-28.470	-65.785	159
+Cairns	kyrnz	AU	Queensland	-16.924	145.766	153
+Cairns	kyrnz  kwynzland	AU	Queensland	-16.924	145.766	153
+Songnim-ni	Kyomip'o	KP	North Hwanghae	38.763	125.641	152
+Kırşehir	Kyrshehkhir	TR	Kırşehir	39.146	34.164	151
+Kırşehir	Kyrshekhir	TR	Kırşehir	39.146	34.164	151
+Kırşehir	Kyryshekhir	TR	Kırşehir	39.146	34.164	151
+Kỳ Anh		VN	Hà Tĩnh Province	18.062	106.298	150
+Kızıltepe	Kyzyltepe	TR	Mardin	37.188	40.577	150
+Kerch	kyrtsh	UA	Crimea	45.357	36.475	149
+Melitopol	Kyzyl-Yar	UA	Zaporizhzhia	46.847	35.382	149
+Cambridge	kyamabrija	GB	England	52.200	0.117	146
+Cambridge	kymbrj	GB	England	52.200	0.117	146
+Kaithal	kythal	IN	Haryana	29.802	76.400	145
+Kelowna	kylwna	CA	British Columbia	49.883	-119.486	145
+Kelowna	kylwwna	CA	British Columbia	49.883	-119.486	145
+Kimberley	kymbrly	ZA	Northern Cape	-28.732	24.762	142
+Killeen	kylyn	US	Texas	31.117	-97.728	141
+Kyivskyi		UA	Donetsk	48.046	37.776	139
+Kyivskyi	Kyivskyi District	UA	Donetsk	48.046	37.776	139
+Kyivskyi	Kyivskyi Rayon	UA	Donetsk	48.046	37.776	139
+Kisarazu	kysarazw	JP	Chiba	35.383	139.933	136
+Kisarazu	kysarazw  chyba	JP	Chiba	35.383	139.933	136
+Carrollton	kyaroruton	US	Texas	32.954	-96.890	133
+Kislovodsk	kyslwfwdsk	RU	Stavropol Kray	43.913	42.721	133
+Kyauktan		MM	Yangon	16.637	96.325	133
+Kingston	kynghstwn	CA	Ontario	44.230	-76.481	132
+Kingston	kyngstwn  antaryw	CA	Ontario	44.230	-76.481	132
+Cambridge	kymbrj	CA	Ontario	43.360	-80.313	130
+Quibdó	kybdw	CO	Chocó	5.692	-76.658	129
+Kent	kynt	US	Washington	47.381	-122.235	127
+Kitami	kytamy	JP	Hokkaido	43.803	143.891	119
+Kitami	kytamy  hwkaydw	JP	Hokkaido	43.803	143.891	119
+Kyzyl		RU	Republic of Tyva	51.711	94.438	117
+Kyzyl	Kysyl	RU	Republic of Tyva	51.711	94.438	117
+Kyzyl	Kyzyl Khoro	RU	Republic of Tyva	51.711	94.438	117
+Kyzyl	Kyzyl Khoto	RU	Republic of Tyva	51.711	94.438	117
+Kyzyl	Kyzyl shaary	RU	Republic of Tyva	51.711	94.438	117
+Kyzyl	Kyzylas	RU	Republic of Tyva	51.711	94.438	117
+Kyzyl	kyzl	RU	Republic of Tyva	51.711	94.438	117
+Gyumri	Kyumayri	AM	Shirak	40.793	43.846	115
+Gyumri	Kyumri	AM	Shirak	40.793	43.846	115
+Kisii	kysy  knya	KE	Kisii County	-0.682	34.767	112
+Kisii	kysyy  kynya	KE	Kisii County	-0.682	34.767	112
+Kandy	kyandi	LK	Central Province	7.291	80.634	112
+Kilis	kyls	TR	Kilis	36.716	37.115	112
+Kilis	kylys	TR	Kilis	36.716	37.115	112
+Kyimyindine		MM	Yangon	16.809	96.124	112
+Caen	kyn	FR	Normandy	49.186	-0.359	111
+Kyivskyi		UA	Poltava	49.609	34.529	111
+Kyivskyi	Kyivskyi district	UA	Poltava	49.609	34.529	111
+Kyivskyi	Kyivskyi rayon	UA	Poltava	49.609	34.529	111
+Kiryū	kyrw	JP	Gunma	36.400	139.333	109
+Kiryū	kyryw  gwnma	JP	Gunma	36.400	139.333	109
+Castelar	kyastalar	AR	Buenos Aires	-34.651	-58.641	108
+Castelar	kyastela	AR	Buenos Aires	-34.651	-58.641	108
+Queluz	kywylz  prtghal	PT	Lisbon	38.757	-9.255	103
+Kenosha	kynwsha	US	Wisconsin	42.585	-87.821	100
+Kenosha	kynwsha  wskwnsn	US	Wisconsin	42.585	-87.821	100
+Kâhta	kyahta	TR	Adıyaman Province	37.786	38.624	98
+Cipolletti	kybwlyty	AR	Rio Negro	-38.934	-67.990	96
+Kitakami	kytakamy	JP	Iwate	39.283	141.117	93
+Kitakami	kytakamy  aywath	JP	Iwate	39.283	141.117	93
+Kineshma	kynshma	RU	Ivanovo Oblast	57.437	42.128	93
+Kineshma	kynyshma	RU	Ivanovo Oblast	57.437	42.128	93
+Kilosa	kylwza	TZ	Morogoro	-6.833	36.983	92
+Kirovo-Chepetsk	kyrwfw-chptsk	RU	Kirov Oblast	58.551	50.031	90
+Kirovo-Chepetsk	kyrwfw-tshybytsk	RU	Kirov Oblast	58.551	50.031	90
+Kirovo-Chepetsk	kyrww chpytsk	RU	Kirov Oblast	58.551	50.031	90
+Ŭndŏk	Kyonghung	KP	North Hamgyong	42.519	130.335	89
+Ŭndŏk	Kyonghung Up	KP	North Hamgyong	42.519	130.335	89
+Kirkland	kyrkland	US	Washington	47.681	-122.209	87
+Campana	kyampana	AR	Buenos Aires	-34.163	-58.959	87
+Campana	kympana	AR	Buenos Aires	-34.163	-58.959	87
+Gotemba	Kyu-gotemba	JP	Shizuoka	35.319	138.943	87
+Kimitsu	kymytsw	JP	Chiba	35.350	139.870	83
+Kimitsu	kymytsw  chyba	JP	Chiba	35.350	139.870	83
+Kairāna	kyrana	IN	Uttar Pradesh	29.395	77.205	80
+Kidapawan	kydapawan	PH	Soccsksargen	7.008	125.089	80
+Kennewick	kynwk	US	Washington	46.211	-119.137	79
+Kennewick	kynwyk	US	Washington	46.211	-119.137	79
+Curepipe	kyurupippu	MU	Plaines Wilhems	-20.316	57.526	79
+Keningau	kynynghaw	MY	Sabah	5.338	116.160	78
+Keningau	kynynjaw	MY	Sabah	5.338	116.160	78
+Kampong Chhnang	kyampam chahanam	KH	Kampong Chhnang	12.250	104.667	75
+Keren	kyryn  artrya	ER	Anseba	15.778	38.451	75
+Kilifi	kylyfy	KE	Kilifi County	-3.630	39.850	74
+Kilifi	kylyfy  knya	KE	Kilifi County	-3.630	39.850	74
+Kyōtanabe		JP	Kyoto	34.804	135.767	74
+Canary Wharf	kynry warf  lndn	GB	England	51.505	-0.021	73
+Kyosai		KR	Gyeongsangnam-do	34.850	128.589	72
+Ayvalık	Kydoniai	TR	Balıkesir	39.319	26.693	70
+Kissimmee	kysymy	US	Florida	28.305	-81.417	69
+Kissimmee	kysymy  flwryda	US	Florida	28.305	-81.417	69
+Camarillo	kyamarillo	US	California	34.216	-119.038	68
+Kiyosu	kywsw	JP	Aichi	35.217	136.833	67
+Kiyosu	kywsw  aychy	JP	Aichi	35.217	136.833	67
+Kiyosu	kyywsw  aychy	JP	Aichi	35.217	136.833	67
+Kenner	kynr  lwzyana	US	Louisiana	29.994	-90.242	67
+Kenner	kynyr	US	Louisiana	29.994	-90.242	67
+Kerpen	kyrbn	DE	North Rhine-Westphalia	50.870	6.697	64
+Kiffa	kyfa	MR	Assaba	16.621	-11.402	62
+Kiffa	kyft	MR	Assaba	16.621	-11.402	62
+Kampong Cham	kyampam cama	KH	Kampong Cham	11.993	105.463	62
+Castro Valley	kyastro bhyali	US	California	37.694	-122.086	61
+Kesennuma	kysyn-nwma  myaghy	JP	Miyagi	38.901	141.577	61
+Kinokawa	kynwkawa	JP	Wakayama	34.270	135.410	61
+Kinokawa	kynwkawa  wakayama	JP	Wakayama	34.270	135.410	61
+Cupertino	kyuparatino	US	California	37.323	-122.032	61
+Casper	kyasupa	US	Wyoming	42.867	-106.313	60
+Casper	kyspr  wayywmng	US	Wyoming	42.867	-106.313	60
+Kitahiroshima	kytahyrwshyma	JP	Hokkaido	42.976	141.567	59
+Kitahiroshima	kytahyrwshyma  hwkaydw	JP	Hokkaido	42.976	141.567	59
+Kırklareli	Kyrklareli	TR	Kırklareli	41.735	27.225	58
+Kidderminster	kydrmynstr	GB	England	52.388	-2.250	57
+Kaédi	kyhydy	MR	Gorgol	16.151	-13.506	56
+Kirishi	kyryshy	RU	Leningradskaya Oblast'	59.474	32.040	56
+Kimilili	kymylyly	KE	Bungoma County	0.788	34.716	56
+Castle Rock	kyasala raka	US	Colorado	39.372	-104.856	56
+Caxito	kyaksito	AO	Bengo	-8.578	13.664	55
+Cathedral City	kyathedrala siti	US	California	33.780	-116.465	54
+Kingsport	kynghsbwrt	US	Tennessee	36.548	-82.562	53
+Kingsport	kyngzprt  tnsy	US	Tennessee	36.548	-82.562	53
+Kyaiklat		MM	Ayeyarwady	16.445	95.724	52
+Kimry	kymry	RU	Tver Oblast	56.875	37.360	52
+Kentwood	kyntwwd	US	Michigan	42.869	-85.645	51
+Kyōtango		JP	Kyoto	35.606	135.044	51
+Kingisepp	kynghysyb	RU	Leningradskaya Oblast'	59.376	28.614	51
+Kingisepp	kyngysp	RU	Leningradskaya Oblast'	59.376	28.614	51
+Kingisepp	kyngysyp	RU	Leningradskaya Oblast'	59.376	28.614	51
+Kyaukse		MM	Mandalay Region	21.606	96.135	50
+Keighley	kyly	GB	England	53.868	-1.907	50
+Kyaikto		MM	Mon	17.309	97.011	49
+Kyaikkami		MM	Mon	16.077	97.564	48
+Kyela		TZ	Mbeya	-9.583	33.850	47
+Kyustendil		BG	Kyustendil	42.283	22.692	47
+Kyaukpadaung		MM	Mandalay Region	20.842	95.127	43
+Kyauktan		MM	Sagaing Region	24.278	95.895	43
+Kyathampalle		IN	Telangana	19.668	78.529	42
+Kyshtym		RU	Chelyabinsk	55.716	60.551	42
+Kyaukme		MM	Shan State	22.539	97.034	40
+Kyle		US	Texas	29.989	-97.877	36
+Kyŏngsŏng		KP	North Hamgyong	41.588	129.606	36
+Kyzyl-Kyya		KG	Batken	40.257	72.128	32
+Kyauktaga		MM	Mon	17.495	96.978	32
+Kyegegwa		UG	Western Region	0.502	31.041	29
+Kyenjojo		UG	Western Region	0.633	30.621	29
+Kyaka II Refugee Camp		UG	Western Region	0.367	31.108	27
+Kyrenia		CY	Keryneia	35.336	33.317	27
+Kyonpyaw		MM	Ayeyarwady	17.301	95.198	24
+Kyangwali Refugee Camp		UG	Western Region	1.188	30.783	24
+Kyeintali		MM	Rakhine	18.006	94.490	24
+Kyabé		TD	Moyen-Chari	9.451	18.945	23
+Kyauktaw		MM	Rakhine	20.845	92.975	19
+Kyurdarmir		AZ	Kurdamir District	40.343	48.156	19
+Kyakhta		RU	Buryatiya Republic	50.350	106.451	18
+Kyarusozi		UG	Western Region	0.784	30.531	16
+Kyo Kone East		MM	Yangon	16.886	96.115	16
+Kybalchych		UA	Kyiv City	50.493	30.598	16
+Kyazanga		UG	Central Region	-0.383	31.350	16
+Kyamahungu		UG	Western Region	-0.451	30.113	16
+Kyzyl-Suu		KG	Issyk-Kul	42.342	78.006	15
+Kysucké Nové Mesto		SK	Žilina Region	49.300	18.783	14
+Kyelang		IN	Himachal Pradesh	32.572	77.024	14
+Kyaka		TZ	Kagera	-1.252	31.420	14
+Kyzyl-Adyr		KG	Talas Region	42.620	71.589	14
+Kyōtamba		JP	Kyoto	35.164	135.423	13
+Kyo Kone West		MM	Yangon	16.873	96.113	12
+Kyar Inn West		MM	Yangon	17.174	96.138	11
+Kyjov		CZ	South Moravian	49.010	17.123	11
+Kyritz		DE	Brandenburg	52.942	12.397	10
+Kyōmendao		JP	Shimane	34.883	132.433	10
+Kyje		CZ	Prague	50.097	14.548	10
+Kyan Khin Su		MM	Yangon	16.895	96.142	10
+Kyun Ka Lay		MM	Yangon	17.085	96.198	9
+Kyotera		UG	Central Region	-0.616	31.517	8
+Kyzyl-Bel’		KG	Batken	40.100	70.741	7
+Kypuche		UA	Luhansk	48.441	38.732	7
+Kyabram		AU	Victoria	-36.313	145.050	7
+Kyneton		AU	Victoria	-37.244	144.451	7
+Kyaung Kone		MM	Yangon	17.001	96.083	7
+Kými		GR	Central Greece	38.635	24.103	7
+Kyurdakhany		AZ	Baki	40.548	49.922	7
+Kyzyl-Jol		KG	Batken	40.042	70.812	6
+Kyzburun Pervyy		RU	Kabardino-Balkariya Republic	43.652	43.395	6
+Kyakhulay		RU	Dagestan	42.968	47.483	6
+Kyshtovka		RU	Novosibirsk Oblast	56.556	76.630	6
+Kyaik Tha Le		MM	Yangon	16.673	96.013	6
+Kybartai		LT	Marijampolė County	54.639	22.763	6
+Kyren		RU	Buryatiya Republic	51.682	102.140	5
+Kylemore		ZA	Western Cape	-33.915	18.950	5
+Kyparissía		GR	Peloponnese	37.251	21.674	5
+Kyzyl-Mazhalyk		RU	Republic of Tyva	51.147	90.583	5
+Kytayiv		UA	Kyiv City	50.370	30.542	5
+Kyrnasivka		UA	Vinnytsia	48.592	28.979	5
+Kye		MM	Tanintharyi Region	12.798	98.723	5
+Kynšperk nad Ohří		CZ	Carlsbad Region	50.119	12.530	5
+Kyra		RU	Zabaykalskiy (Transbaikal) Kray	49.580	111.977	4
+Kyain Seikgyi		MM	Kayin State	15.823	98.253	4
+Kytmanovo		RU	Altai Krai	53.461	85.447	4
+Kyzyl-Khaya		RU	Republic of Tyva	50.050	89.878	4
+Kyun Bet		MM	Yangon	16.648	95.852	4
+Kyaik Htaw North		MM	Yangon	16.518	95.860	4
+Kyzyl-Oktyabr’		KG	Jalal-Abad Region	41.102	72.793	4
+Kyzyl-Oktyabr’skiy		RU	Karachayevo-Cherkesiya Republic	43.826	41.786	4
+Kysyl-Syr		RU	Sakha	63.895	122.765	3
+Kyrylivka		UA	Zaporizhzhia	46.372	35.370	3
+Kyttälä		FI	Pirkanmaa	61.498	23.769	3
+Kyttälä	Kyttaelae	FI	Pirkanmaa	61.498	23.769	3
+Kýmina		GR	Central Macedonia	40.614	22.693	3
+Kyrykivka		UA	Sumy	50.364	35.115	3
+Kyauk Ku Din		MM	Yangon	17.171	96.218	3
+Kyzyldzhar		UZ	Tashkent Region	41.567	70.017	3
+Kyslytsya		UA	Odesa	45.408	29.036	3
+Kyōgoku		JP	Hokkaido	42.863	140.906	3
+Kyseliv		UA	Chernivtsi	48.580	25.657	3
+Kylmäkoski		FI	Pirkanmaa	61.154	23.689	3
+Kylmäkoski	Kylmaekoski	FI	Pirkanmaa	61.154	23.689	3
+Kyinka		UA	Chernihiv Oblast	51.453	31.194	3
+Kywe Da Yut		MM	Yangon	16.890	95.927	2
+Kyrksæterøra		NO	Trøndelag	63.291	9.089	2
+Kytayhorod		UA	Dnipropetrovsk	48.900	34.447	2
+Kyaik Htaw South		MM	Yangon	16.515	95.855	2
+Kysucký Lieskovec		SK	Žilina Region	49.339	18.816	2
+Kya Khat Kone Gyi		MM	Yangon	16.390	96.177	2
+Kyzyl-Bulak		KG	Batken	40.052	71.737	2
+Kyrnychky		UA	Odesa	45.705	29.069	2
+Kyo		KM	Anjouan	-12.332	44.519	2
+Kyogle		AU	New South Wales	-28.623	152.997	2
+Kypséli		GR	Attica	37.760	23.454	2
+Kyon Kan		MM	Yangon	16.667	96.446	2
+Kyar Kan		MM	Yangon	16.677	96.353	2
+Kyi Tan		MM	Yangon	16.757	96.019	2
+Kywe Lu Aing		MM	Yangon	16.635	96.124	2
+Kyun Kone		MM	Yangon	17.075	96.264	2
+Kyriáki		GR	Central Greece	38.354	22.788	2
+Kyiv Quarter		UA	Kyiv Oblast	51.520	30.750	2
+Kyan Pin		MM	Yangon	16.624	96.393	2
+Kyzyl-Tuu		KG	Issyk-Kul	42.185	76.674	2
+Kynsilehto		FI	North Ostrobothnia	65.030	25.539	2
+Kyon Da Yei		MM	Yangon	16.571	96.214	2
+Kyperoúnta		CY	Limassol	34.938	32.976	2
+Kyun Ka Lay		MM	Yangon	16.781	96.082	2
+Kýria		GR	East Macedonia and Thrace	41.099	24.289	2
+Kyzylzhar		KZ	Karaganda	49.982	72.608	2
+Kyslychuvata		UA	Dnipropetrovsk	47.854	34.731	1
+Kyi		MM	Mandalay Region	21.696	95.374	1
+Kyaung Su		MM	Yangon	16.559	95.855	1
+Kybyntsi		UA	Poltava	49.957	33.457	1
+Kyselivka		UA	Chernihiv Oblast	51.539	31.448	1
+Kyaw		MM	Magway	21.928	94.358	1
+Kyselivka		UA	Mykolaiv	47.002	32.470	1
+Kyryakivka		UA	Mykolaiv	47.057	31.851	1
+Kylpylä		FI	South Karelia	61.060	28.191	1
+Kylpylä	Kylpylae	FI	South Karelia	61.060	28.191	1
+Kyyjärvi		FI	Central Finland	63.033	24.567	1
+Kyyjärvi	Kyyjaervi	FI	Central Finland	63.033	24.567	1
+Kyrás Vrýsi		GR	Peloponnese	37.913	22.987	1
+Kyu Taw Chaung		MM	Yangon	16.548	96.232	1
+Kyšice		CZ	Plzeň Region	49.753	13.486	1
+Kyzyl-Eshme		KG	Osh Region	39.566	72.272	1
+Kyprínos		GR	East Macedonia and Thrace	41.575	26.229	1
+Kyllíni		GR	West Greece	37.935	21.145	1
+Kyllburg		DE	Rheinland-Pfalz	50.039	6.595	1
+Kynopiástes		GR	Ionian Islands	39.568	19.884	1
+Kyon La Ta		MM	Yangon	16.431	95.876	1
+Kyle Bay		AU	New South Wales	-33.988	151.099	1
+Kyrkhult		SE	Halland	56.550	13.267	1
+Kya Man		MM	Yangon	17.198	95.803	1
+Kyrkhult		SE	Blekinge	56.350	14.583	1
+Kyselytsi		UA	Chernivtsi	48.036	25.051	1
+Kyalakhan		AZ	Lerik District	38.647	48.340	1
+Kyeemagh		AU	New South Wales	-33.951	151.162	1
+Kyzyl-Korgon		KG	Batken	40.152	71.080	1
+Kyuerdem		RU	Sakha	61.430	129.198	1
+Kytlym		RU	Sverdlovsk Oblast	59.500	59.202	1
+Kyle		US	South Dakota	43.425	-102.177	1
+Kyjovice		CZ	Moravian-Silesian Region	49.832	18.042	1
+Kybliari		UA	Zakarpattia	48.604	22.552	1
+Kykotsmovi Village		US	Arizona	35.874	-110.623	1
+Kyyanytsya		UA	Sumy	51.068	34.918	1
+Kyiashky		UA	Poltava	49.129	33.626	1
+Kyle of Lochalsh		GB	Scotland	57.284	-5.711	1
+Kybaky		UA	Chernivtsi	48.313	25.322	1
+Kyšice		CZ	Central Bohemia	50.091	14.106	1
+Kyrá Chrysikoú		GR	Ionian Islands	39.640	19.835	1
+Kyrkesund		SE	Västra Götaland	58.017	11.517	1
+Kyudyurlyu		AZ	Shaki	41.083	47.129	1
+Kyzyl-Asker		KG	Chuy Region	42.742	75.332	1
+Kyohan		CI	Vallée du Bandama District	8.527	-5.117	1
+Kypséli		GR	Central Macedonia	40.556	22.494	1
+Kyi Seik		MM	Yangon	16.855	95.987	1
+Kye Tha Yauk(Sun Par)		MM	Sagaing Region	27.108	96.374	1
+Kýthira		GR	Attica	36.150	22.990	0
+Kyllburgweiler		DE	Rheinland-Pfalz	50.050	6.617	0
+Kyankwanzi		UG	Central Region	1.201	31.801	0
+Kyinzhi		CN	Qinghai	34.147	100.188	0
+Kyrgyz-Kyshtak		KG	Batken	40.311	71.350	0
+Kyrkjebygda		NO	Agder	58.615	7.414	0
+Kyrö		FI	Southwest Finland	60.700	22.750	0
+Kyrö	Kyroe	FI	Southwest Finland	60.700	22.750	0
+Kýthnos		GR	South Aegean	37.412	24.431	0
+Kỳ Sơn		VN	Phu Tho	20.887	105.352	0

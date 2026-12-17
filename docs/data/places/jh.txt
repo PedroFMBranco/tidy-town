@@ -1,0 +1,71 @@
+Zhengzhou	jhengajho'u	CN	Henan	34.758	113.649	6651
+Zagreb	jhagreba	HR	Zagreb	45.814	15.978	664
+Jhang Sadr		PK	Punjab	31.270	72.317	607
+Jhang Sadr	Jhang Marghiana	PK	Punjab	31.270	72.317	607
+Jhang Sadr	Jhang Sadar	PK	Punjab	31.270	72.317	607
+Jhang Sadr	Jhang-Maghiana	PK	Punjab	31.270	72.317	607
+Jhang Sadr	jhanga sadara	PK	Punjab	31.270	72.317	607
+Zürich	jhyurika	CH	Zurich	47.367	8.550	415
+Jhānsi		IN	Uttar Pradesh	25.459	78.580	413
+Chak Jhumra	Jhumra	PK	Punjab	31.568	73.183	385
+Haifa	jhfyt	IL	Haifa	32.813	34.999	285
+Chang-hua	Jhanghua	TW	Taiwan	24.073	120.563	227
+Zhubei	Jhubei	TW	Taiwan	24.838	121.008	213
+Jhelum		PK	Punjab	32.934	73.731	190
+Jhelum	Jhelam	PK	Punjab	32.934	73.731	190
+Jhelum	jhelama sahara	PK	Punjab	32.934	73.731	190
+Jhelum	jhlm	PK	Punjab	32.934	73.731	190
+Jahrom	jhrm	IR	Fars	28.500	53.560	142
+Zwolle	jhvola	NL	Overijssel	52.513	6.094	130
+Jhunjhunūn		IN	Rajasthan	28.126	75.398	118
+Zhezqazghan	jhezakazagana	KZ	Ulytau Region	47.794	67.706	104
+Zhezqazghan	jhezakazaghana	KZ	Ulytau Region	47.794	67.706	104
+Jharsuguda		IN	Odisha	21.855	84.007	98
+Jharsuguda	Jharsaguda	IN	Odisha	21.855	84.007	98
+Jharsuguda	Jharsguda	IN	Odisha	21.855	84.007	98
+Jharsuguda	Jharsogra	IN	Odisha	21.855	84.007	98
+Jharsuguda	Jharsugra	IN	Odisha	21.855	84.007	98
+Jharsuguda	Jharsugude	IN	Odisha	21.855	84.007	98
+Jharsuguda	jharasugada	IN	Odisha	21.855	84.007	98
+Jharsuguda	jharasuguda	IN	Odisha	21.855	84.007	98
+Jharsuguda	jharasugura	IN	Odisha	21.855	84.007	98
+Zhudong	Jhudong	TW	Taiwan	24.732	121.091	97
+Jhumri Telaiya		IN	Jharkhand	24.435	85.530	88
+Jhumri Telaiya	Jhumri Tellaya	IN	Jharkhand	24.435	85.530	88
+Jharia		IN	Jharkhand	23.741	86.415	87
+Jharia	jhariya	IN	Jharkhand	23.741	86.415	87
+Juhaynah	jhynt	EG	Sohag	26.674	31.497	77
+Jhālāwār		IN	Rajasthan	24.596	76.165	67
+Jhārgrām		IN	West Bengal	22.454	86.995	58
+Jhārgrām	Jharagram	IN	West Bengal	22.454	86.995	58
+Jahangira	jhangyra	PK	Khyber Pakhtunkhwa	33.964	72.221	57
+Jhajjar		IN	Haryana	28.606	76.656	48
+Jhingergācha		BD	Khulna Division	23.111	89.091	42
+Jhajha		IN	Bihar	24.771	86.379	41
+Jhālrapātan		IN	Rajasthan	24.542	76.172	38
+Jhābua		IN	Madhya Pradesh	22.768	74.591	36
+Jhanjhārpur		IN	Bihar	26.265	86.280	31
+Jhālod		IN	Gujarat	23.101	74.155	29
+Jhadeshwar		IN	Gujarat	21.714	73.032	28
+Jhawarian		PK	Punjab	32.362	72.623	28
+Jhīnjhak		IN	Uttar Pradesh	26.561	79.734	23
+Jharoda Mazra Burāri		IN	Delhi	28.730	77.209	23
+Jhālu		IN	Uttar Pradesh	29.336	78.226	20
+Jhinjhāna		IN	Uttar Pradesh	29.521	77.225	20
+Jharoda Kalān		IN	Delhi	28.653	76.952	20
+Jhol		PK	Sindh	25.955	68.889	19
+Jhalidā		IN	West Bengal	23.365	85.976	18
+Jhūsi		IN	Uttar Pradesh	25.437	81.906	17
+Jhinkpani		IN	Jharkhand	22.422	85.746	13
+Jhundpura		IN	Madhya Pradesh	26.347	77.501	10
+Jhagra Pt.III		IN	Assam	26.040	89.959	9
+Jhulasan		IN	Gujarat	23.329	72.473	8
+Jhakal Mandi		IN	Haryana	29.808	75.825	8
+Jhagrakhand		IN	Chhattisgarh	23.194	82.198	8
+Jhompra		IN	Odisha	21.825	85.568	6
+Jhagarwas		IN	Rajasthan	26.915	74.314	6
+Jhinghipahari		IN	Jharkhand	23.815	86.303	5
+Jhāb		IN	Rajasthan	25.024	71.834	4
+Jhahura		IN	Bihar	26.049	86.669	3
+Jhingra		IN	West Bengal	22.699	88.108	2
+Jhang City		PK	Punjab	31.306	72.326	0

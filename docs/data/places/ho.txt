@@ -1,0 +1,2301 @@
+Ho Chi Minh City		VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Ho Chi Minh Ville	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Ho Chi Minh-borg	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Ho Chi Minh-byen	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Ho Chi Minh-staden	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Ho Chi Minhin kaupunki	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Ho Chi Minhstad	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Ho Ci Minovo Mesto	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Ho Si Min	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Ho Si Min Grad	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Ho Si Minh-varos	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Ho-Chi-Minh-Stadt	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Ho-Ci-Min-urbo	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Hociminovo Mesto	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Hosimin	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Hosimina	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	Hosiminh	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	hochimin	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	hochimin shi	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Ho Chi Minh City	hojjimin	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Hangzhou	Hong-chu-su	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hong-ciu	CN	Zhejiang	30.294	120.161	11936
+Hefei	Ho-fei	CN	Anhui	31.864	117.281	9466
+Hefei	Ho-fei-hsien	CN	Anhui	31.864	117.281	9466
+Hefei	Ho-fei-shih	CN	Anhui	31.864	117.281	9466
+Hefei	Hofej	CN	Anhui	31.864	117.281	9466
+Hefei	Hop Phi	CN	Anhui	31.864	117.281	9466
+Hefei	Hozfeiz	CN	Anhui	31.864	117.281	9466
+Foshan	Hotokeyama	CN	Guangdong	23.027	113.131	9043
+Hanoi	Ho-nui-su	VN	Hanoi	21.024	105.841	8054
+Hong Kong		HK		22.278	114.175	7396
+Hong Kong	Hongkong	HK		22.278	114.175	7396
+Hong Kong	Honkong	HK		22.278	114.175	7396
+Hong Kong	Honkongo	HK		22.278	114.175	7396
+Hong Kong	hon'ga kon'ga	HK		22.278	114.175	7396
+Hong Kong	hong-kʼongi	HK		22.278	114.175	7396
+Hong Kong	hongakonga	HK		22.278	114.175	7396
+Hong Kong	honkongu	HK		22.278	114.175	7396
+Cape Town	Hoefdaborg	ZA	Western Cape	-33.926	18.423	4773
+Cape Town	Hovdastadur	ZA	Western Cape	-33.926	18.423	4773
+Cape Town	Höfðaborg	ZA	Western Cape	-33.926	18.423	4773
+Fuzhou	Hok-chiu-chhi	CN	Fujian	26.061	119.306	4094
+Fuzhou	Hok-ciu	CN	Fujian	26.061	119.306	4094
+Hohhot		CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Hohhot Shi	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Hohhot-chhi	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Hohhot-su	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Hohotas	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Hohoto	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Hou-ho	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Hoxhot	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	hohahata	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	hohhota	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	hohihoti	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	hohota	CN	Inner Mongolia	40.811	111.652	3446
+Haikou	Hoi Hao	CN	Hainan	20.034	110.347	3002
+Haikou	Hoihau	CN	Hainan	20.034	110.347	3002
+Haikou	Hoihow	CN	Hainan	20.034	110.347	3002
+Yinchuan	Ho-lan	CN	Ningxia	38.468	106.273	2859
+Belo Horizonte	Horizonte	BR	Minas Gerais	-19.921	-43.938	2722
+Houston		US	Texas	29.763	-95.363	2314
+Houston	Houston City	US	Texas	29.763	-95.363	2314
+Houston	hou si dun	US	Texas	29.763	-95.363	2314
+Phoenix	Hoozdoh	US	Arizona	33.448	-112.074	1650
+Putian	ho tian	CN	Fujian	25.439	119.010	1539
+Putian	ho tian shi	CN	Fujian	25.439	119.010	1539
+Stockholm	Holmia	SE	Stockholm	59.329	18.069	1515
+Luoyang	Honan	CN	Henan	34.673	112.437	1391
+Luoyang	Honanfu	CN	Henan	34.673	112.437	1391
+Heze	Ho-dek	CN	Shandong	35.239	115.474	1347
+Heze	Ho-tse	CN	Shandong	35.239	115.474	1347
+Heze	Ho-tse-shih	CN	Shandong	35.239	115.474	1347
+Heze	Hotseh	CN	Shandong	35.239	115.474	1347
+Heze	Hotseh-hsien	CN	Shandong	35.239	115.474	1347
+Hong Kong Island		HK		22.263	114.184	1196
+Huaibei	Hoai Bac	CN	Anhui	33.974	116.792	1113
+Huaibei	Hoai-pak-chhi	CN	Anhui	33.974	116.792	1113
+Howrah		IN	West Bengal	22.577	88.319	1028
+Hezhou	Ho-chiu-chhi	CN	Guangxi	24.404	111.567	1005
+Hezhou	Ho-ciu	CN	Guangxi	24.404	111.567	1005
+Hezhou	Hohcouh	CN	Guangxi	24.404	111.567	1005
+Qom	Homo	IR	Qom Province	34.640	50.876	900
+João Pessoa	ho'ava peso'a	BR	Paraíba	-7.115	-34.863	818
+Hondlon		CN	Inner Mongolia	40.648	109.794	788
+Hondlon	Hondlon Qu	CN	Inner Mongolia	40.648	109.794	788
+Homs		SY	Homs	34.724	36.726	775
+Homs	Homsas	SY	Homs	34.724	36.726	775
+Homs	Homsz	SY	Homs	34.724	36.726	775
+Homs	Houmousse	SY	Homs	34.724	36.726	775
+Homs	homasa	SY	Homs	34.724	36.726	775
+Homs	homsa	SY	Homs	34.724	36.726	775
+Homs	homseu	SY	Homs	34.724	36.726	775
+Homs	homsi	SY	Homs	34.724	36.726	775
+Homs	homusu	SY	Homs	34.724	36.726	775
+Homs	hoምsi	SY	Homs	34.724	36.726	775
+Hegang	Ho-kang	CN	Heilongjiang	47.347	130.290	743
+Hegang	Hok-gong	CN	Heilongjiang	47.347	130.290	743
+Hegang	Hok-kong-chhi	CN	Heilongjiang	47.347	130.290	743
+Al Ḩudaydah	Hodaidah	YE	Al Hudaydah	14.798	42.955	735
+Al Ḩudaydah	Hodeida	YE	Al Hudaydah	14.798	42.955	735
+Huangshi	Hoang Thach	CN	Hubei	30.247	115.048	688
+Hongkou		CN	Shanghai	31.250	121.489	688
+Hongkou	Hongkew	CN	Shanghai	31.250	121.489	688
+Hongkou	hong kou	CN	Shanghai	31.250	121.489	688
+Honchō		JP	Chiba	35.701	139.986	645
+Hoji ya Henda		AO	Luanda	-8.805	13.290	642
+Hebi	Ho-pi	CN	Henan	35.732	114.286	635
+Hebi	Ho-pi-shih	CN	Henan	35.732	114.286	635
+Hebi	Hok-biah	CN	Henan	35.732	114.286	635
+Hebi	Hok-piah-chhi	CN	Henan	35.732	114.286	635
+Hebi	Hopitsi	CN	Henan	35.732	114.286	635
+Huaihua	Hoai Hoa	CN	Hunan	27.563	110.004	553
+Huaihua	Hoai-hoa-chhi	CN	Hunan	27.563	110.004	553
+Hannover	Honovere	DE	Lower Saxony	52.371	9.733	515
+Homyel'		BY	Homyel’ Voblasc’	52.434	30.975	501
+Homyel'	Homel	BY	Homyel’ Voblasc’	52.434	30.975	501
+Homyel'	Homelj	BY	Homyel’ Voblasc’	52.434	30.975	501
+Homyel'	Homiel	BY	Homyel’ Voblasc’	52.434	30.975	501
+Homyel'	homeri	BY	Homyel’ Voblasc’	52.434	30.975	501
+Hecun	Ho-ts'un	CN	Hebei	36.533	114.111	494
+Hecun	Ho-ts'un-ch'ien	CN	Hebei	36.533	114.111	494
+Hecun	Ho-ts'un-chen	CN	Hebei	36.533	114.111	494
+Pohang	Hoko	KR	Gyeongsangbuk-do	36.029	129.365	492
+Pohang	Hoko-do	KR	Gyeongsangbuk-do	36.029	129.365	492
+Hongjiang		CN	Hunan	27.110	109.996	476
+Heyuan	Ho-goan-chhi	CN	Guangdong	23.733	114.683	464
+Heyuan	Ho-ngien-su	CN	Guangdong	23.733	114.683	464
+Heyuan	Ho-yuan	CN	Guangdong	23.733	114.683	464
+Heyuan	Ho-yuan-hsien	CN	Guangdong	23.733	114.683	464
+Heyuan	Hoyun	CN	Guangdong	23.733	114.683	464
+Heyuan	Hoyunhsien	CN	Guangdong	23.733	114.683	464
+Huangshan	Hoang Son	CN	Anhui	29.711	118.312	461
+Jayapura	Hollandia	ID	Papua	-2.534	140.718	411
+Gujangbagh	Ho-t'ien	CN	Xinjiang	37.109	79.934	409
+Gujangbagh	Ho-t'ien-chen	CN	Xinjiang	37.109	79.934	409
+Gujangbagh	Ho-tien-hsien	CN	Xinjiang	37.109	79.934	409
+Gujangbagh	Hotan	CN	Xinjiang	37.109	79.934	409
+Gujangbagh	Hotanas	CN	Xinjiang	37.109	79.934	409
+Gujangbagh	Hoten	CN	Xinjiang	37.109	79.934	409
+Gujangbagh	hotan shi	CN	Xinjiang	37.109	79.934	409
+Al Hoceïma	Hoceïma	MA	Tanger-Tetouan-Al Hoceima	35.252	-3.937	396
+Hechuan	Ho-ch'uan	CN	Chongqing	29.992	106.265	377
+Hechuan	Ho-ch'uan-hsien	CN	Chongqing	29.992	106.265	377
+Hechuan	Ho-ch'uan-shih	CN	Chongqing	29.992	106.265	377
+Hechuan	Ho-chou	CN	Chongqing	29.992	106.265	377
+Hechuan	Hochow	CN	Chongqing	29.992	106.265	377
+Hechuan	Hochwan	CN	Chongqing	29.992	106.265	377
+Hechuan	Hochwan-hsien	CN	Chongqing	29.992	106.265	377
+Huanggang	Hoang Cuong	CN	Hubei	30.451	114.870	367
+Fengshan	Hōng-soaⁿ-khu	TW	Takao	22.627	120.361	356
+Honolulu		US	Hawaii	21.307	-157.858	351
+Honolulu	Honoloulou	US	Hawaii	21.307	-157.858	351
+Honolulu	Honolulo	US	Hawaii	21.307	-157.858	351
+Honolulu	Honoruru	US	Hawaii	21.307	-157.858	351
+Honolulu	honalulu	US	Hawaii	21.307	-157.858	351
+Honolulu	honollullu	US	Hawaii	21.307	-157.858	351
+Chifeng	Hongshan Qu	CN	Inner Mongolia	42.268	118.964	347
+Chifeng	hong shan qu	CN	Inner Mongolia	42.268	118.964	347
+Khorramshahr	Horamsaher	IR	Khuzestan	30.441	48.184	331
+Khorramshahr	horramushafuru	IR	Khuzestan	30.441	48.184	331
+Hoa Lư		VN	Ninh Binh	20.258	105.980	319
+Holguín		CU	Holguín Province	20.887	-76.263	319
+Holguín	Holginas	CU	Holguín Province	20.887	-76.263	319
+Holguín	Holgun	CU	Holguín Province	20.887	-76.263	319
+Holguín	Holquin	CU	Holguín Province	20.887	-76.263	319
+Holguín	holagu'ina	CU	Holguín Province	20.887	-76.263	319
+Holguín	hoልguwini	CU	Holguín Province	20.887	-76.263	319
+Sariwŏn-si	Hozan	KP	North Hwanghae	38.507	125.756	310
+Baiyin	Ho-chia-ch'uan	CN	Gansu	36.547	104.170	294
+Al Hufūf	Hofuf	SA	Eastern Province	25.365	49.588	293
+Khomeynī Shahr	Homayoon Shahr	IR	Isfahan	32.686	51.536	277
+Khomeynī Shahr	Homayunshahr	IR	Isfahan	32.686	51.536	277
+Hakodate	Hokodate	JP	Hokkaido	41.776	140.737	276
+Linxia Chengguanzhen	Ho-chou	CN	Gansu	35.600	103.206	274
+Kakogawachō-honmachi	honmachi	JP	Hyōgo	34.769	134.829	272
+Hạ Long	Hon Cay	VN	Quảng Ninh	20.950	107.073	270
+Hạ Long	Hon Gai	VN	Quảng Ninh	20.950	107.073	270
+Hạ Long	Hon Gay	VN	Quảng Ninh	20.950	107.073	270
+Hạ Long	Hon Goi	VN	Quảng Ninh	20.950	107.073	270
+Hạ Long	Hong Gai	VN	Quảng Ninh	20.950	107.073	270
+Hạ Long	Honggay	VN	Quảng Ninh	20.950	107.073	270
+Hà Tĩnh	Ho-tshin-su	VN	Hà Tĩnh Province	18.343	105.906	266
+Ulanhot	Horqin Youyi Qianqi	CN	Inner Mongolia	46.083	122.083	266
+Tongliao	Horqin Qu	CN	Inner Mongolia	43.612	122.265	261
+L'Hospitalet de Llobregat	Hospitalet de Llobregat	ES	Catalonia	41.360	2.100	257
+Hobart		AU	Tasmania	-42.879	147.329	255
+Hobart	Hobart Town	AU	Tasmania	-42.879	147.329	255
+Hobart	Hobarta	AU	Tasmania	-42.879	147.329	255
+Hobart	Hobartas	AU	Tasmania	-42.879	147.329	255
+Hobart	Hobarto	AU	Tasmania	-42.879	147.329	255
+Hobart	Hobat	AU	Tasmania	-42.879	147.329	255
+Hobart	hobarata	AU	Tasmania	-42.879	147.329	255
+Hobart	hobariti	AU	Tasmania	-42.879	147.329	255
+Hobart	hobateu	AU	Tasmania	-42.879	147.329	255
+Hobart	hobato	AU	Tasmania	-42.879	147.329	255
+Hobart	hopart	AU	Tasmania	-42.879	147.329	255
+Laohekou	Ho-k'ou-chen	CN	Hubei	32.386	111.668	241
+Horlivka		UA	Donetsk	48.300	38.017	240
+Horlivka	Horliwka	UA	Donetsk	48.300	38.017	240
+Horlivka	holeulliuka	UA	Donetsk	48.300	38.017	240
+Hortolândia		BR	São Paulo	-22.858	-47.220	237
+Hortolândia	hortolandiya	BR	São Paulo	-22.858	-47.220	237
+José C. Paz	hose si. ፓዝ	AR	Buenos Aires	-34.515	-58.768	230
+José C. Paz	hose・C・pasu	AR	Buenos Aires	-34.515	-58.768	230
+Hosūr		IN	Tamil Nadu	12.736	77.833	230
+Hougang New Town		SG		1.357	103.891	228
+Atsugi	hou mu	JP	Kanagawa	35.443	139.369	224
+Atsugi	hou mu ding	JP	Kanagawa	35.443	139.369	224
+Atsugi	hou mu shi	JP	Kanagawa	35.443	139.369	224
+Velikiy Novgorod	Holmgardur	RU	Novgorod Oblast	58.521	31.271	223
+Nishi-Tokyo-shi	Hoya	JP	Tokyo	35.725	139.538	207
+Nishi-Tokyo-shi	Hoya-shi	JP	Tokyo	35.725	139.538	207
+Hurghada	hong jia da	EG	Red Sea	27.257	33.813	207
+Hosapete		IN	Karnataka	15.270	76.387	206
+Hosapete	Hospet	IN	Karnataka	15.270	76.387	206
+Hosapete	Hoszpet	IN	Karnataka	15.270	76.387	206
+Hosapete	hosapeta	IN	Karnataka	15.270	76.387	206
+Hosapete	hospeta	IN	Karnataka	15.270	76.387	206
+Hosapete	hospete	IN	Karnataka	15.270	76.387	206
+Al Khums	Homs	LY	Al Marqab	32.649	14.262	202
+Hepu	Ho-p'u	CN	Guangxi	21.659	109.200	193
+Hepu	Ho-p'u-hsien	CN	Guangxi	21.659	109.200	193
+Hepu	Hoppo	CN	Guangxi	21.659	109.200	193
+Hepu	Hoppohsien	CN	Guangxi	21.659	109.200	193
+H̱olon		IL	Tel Aviv	32.012	34.778	192
+Khujand	Hodjent	TJ	Sughd	40.283	69.622	191
+Khujand	hojendo	TJ	Sughd	40.283	69.622	191
+Hosa’ina		ET	Central Ethiopia Regional State	7.550	37.854	188
+Hosa’ina	Hosaena	ET	Central Ethiopia Regional State	7.550	37.854	188
+Hosa’ina	Hosana	ET	Central Ethiopia Regional State	7.550	37.854	188
+Hosa’ina	Hosanna	ET	Central Ethiopia Regional State	7.550	37.854	188
+Hosa’ina	Hossana	ET	Central Ethiopia Regional State	7.550	37.854	188
+Hosa’ina	Hosseina	ET	Central Ethiopia Regional State	7.550	37.854	188
+Hugli	Hooghly	IN	West Bengal	22.909	88.397	177
+Hugli	Hooghly-Chinsura	IN	West Bengal	22.909	88.397	177
+Hugli	Hooghly-Chinsurah	IN	West Bengal	22.909	88.397	177
+Xindi	Honghu	CN	Hubei	29.817	113.467	176
+Harburg	Horborg	DE	Hamburg	53.461	9.984	169
+Hirosaki	hong qian	JP	Aomori	40.593	140.472	169
+Hirosaki	hong qian shi	JP	Aomori	40.593	140.472	169
+Hoshiārpur		IN	Punjab	31.537	75.913	169
+Hoshiārpur	Hoshiarpur Railroad Station	IN	Punjab	31.537	75.913	169
+Horta-Guinardó		ES	Catalonia	41.418	2.168	168
+Horta-Guinardó	Horta-Guinardo distritu	ES	Catalonia	41.418	2.168	168
+Hollywood		US	California	34.098	-118.327	168
+Hollywood	Holivud	US	California	34.098	-118.327	168
+Hollywood	Holivuda	US	California	34.098	-118.327	168
+Hollywood	Holivudas	US	California	34.098	-118.327	168
+Hollywood	Holivudo	US	California	34.098	-118.327	168
+Hollywood	Hollivud	US	California	34.098	-118.327	168
+Hollywood	holivudi	US	California	34.098	-118.327	168
+Hortaleza		ES	Madrid	40.474	-3.641	162
+Hortaleza	Hortaleza distritu	ES	Madrid	40.474	-3.641	162
+Hortaleza	Hortalezo	ES	Madrid	40.474	-3.641	162
+Ang Mo Kio New Town	hong mao qiao	SG		1.380	103.840	159
+Hollywood		US	Florida	26.011	-80.149	150
+Hollywood	Hollywood by the Sea	US	Florida	26.011	-80.149	150
+Honggang		CN	Heilongjiang	46.397	124.884	148
+Honggang	Honggang Jiedao	CN	Heilongjiang	46.397	124.884	148
+Honggang	Honggang Qu	CN	Heilongjiang	46.397	124.884	148
+Honggang	hong gang	CN	Heilongjiang	46.397	124.884	148
+Honggang	hong gang jie dao	CN	Heilongjiang	46.397	124.884	148
+Honggang	hong gang qu	CN	Heilongjiang	46.397	124.884	148
+Hòa Thành		VN	Tay Ninh	11.287	106.129	148
+Gainesville	Hog Town	US	Florida	29.652	-82.325	145
+Alto Hospicio	Hospicio	CL	Tarapacá	-20.269	-70.105	142
+Hejiang	Ho-chiang	CN	Sichuan	28.812	105.834	137
+Hejiang	Ho-chiang-hsien	CN	Sichuan	28.812	105.834	137
+Hejiang	Hokiang	CN	Sichuan	28.812	105.834	137
+Hejiang	Hokianghsien	CN	Sichuan	28.812	105.834	137
+Hoàn Kiếm		VN	Hanoi	21.029	105.851	136
+Barysaw	Horad Barysaw	BY	Minsk	54.228	28.505	134
+Hoofddorp		NL	North Holland	52.303	4.689	133
+Hepo	Ho-p'o	CN	Guangdong	23.431	115.830	131
+Hepo	Ho-p'o-hsu	CN	Guangdong	23.431	115.830	131
+Ho		GH	Volta	6.601	0.471	131
+Ho	Hohoe	GH	Volta	6.601	0.471	131
+Haimen	Hoimoon	CN	Guangdong	23.193	116.612	125
+Honmachi		JP	Kumamoto	32.504	130.600	123
+Hoima		UG	Western Region	1.433	31.352	123
+Hòa Cường		VN	Da Nang City	16.043	108.182	119
+Hưng Yên	Hong-Yen	VN	Hưng Yên Province	20.646	106.051	119
+Narmadapuram	Hoshangabad	IN	Madhya Pradesh	22.747	77.727	118
+Narmadapuram	hosangabad	IN	Madhya Pradesh	22.747	77.727	118
+Narmadapuram	hosangabada	IN	Madhya Pradesh	22.747	77.727	118
+Narmadapuram	hosankapat	IN	Madhya Pradesh	22.747	77.727	118
+Narmadapuram	hosyangabadeu	IN	Madhya Pradesh	22.747	77.727	118
+Hōfu		JP	Yamaguchi	34.050	131.567	117
+Kōnosu	hong chao	JP	Saitama	36.069	139.517	117
+Chorzów	Hozova	PL	Silesia	50.306	18.974	113
+Chorzów	hojufu	PL	Silesia	50.306	18.974	113
+Chorzów	hojupeu	PL	Silesia	50.306	18.974	113
+Hoàng Mai		VN	Nghệ An Province	19.268	105.716	113
+Hoàng Mai	hoanmai	VN	Nghệ An Province	19.268	105.716	113
+Xigang	Ho-lan	CN	Ningxia	38.553	106.348	112
+Xigang	Ho-lan-hsien	CN	Ningxia	38.553	106.348	112
+Hòa Bình		VN	Phu Tho	20.817	105.338	105
+Pulandian	Hou-lung-fang	CN	Liaoning	39.395	121.967	104
+Yuxi	Hongta	CN	Yunnan	24.355	102.542	104
+Yuxi	Hongta Qu	CN	Yunnan	24.355	102.542	104
+Yuxi	hong ta	CN	Yunnan	24.355	102.542	104
+Yuxi	hong ta qu	CN	Yunnan	24.355	102.542	104
+Hồng Ngự		VN	Dong Thap	10.800	105.350	101
+Jolo	hollo	PH	Autonomous Region in Muslim Mindanao	6.052	121.002	101
+Jolo	horo	PH	Autonomous Region in Muslim Mindanao	6.052	121.002	101
+Red Deer	hong lu shi	CA	Alberta	52.267	-113.802	101
+Houzhen		CN	Shandong	36.991	118.966	97
+Houzhen	Hou-chen	CN	Shandong	36.991	118.966	97
+Houzhen	Howchen	CN	Shandong	36.991	118.966	97
+Khōst	Houst	AF	Khowst	33.340	69.920	96
+Khōst	hosuto	AF	Khowst	33.340	69.920	96
+Hohoe		GH	Volta	7.152	0.474	92
+Kwail-ŭp	Hosen	KP	South Hwanghae	38.446	125.019	90
+Kwail-ŭp	Hozan	KP	South Hwanghae	38.446	125.019	90
+Ŭndŏk	Hoeam	KP	North Hamgyong	42.519	130.335	89
+Ŭndŏk	Hoeam-dong	KP	North Hamgyong	42.519	130.335	89
+Houmt Souk		TN	Medenine Governorate	33.876	10.857	89
+Houmt Souk	Houmet Es Souk	TN	Medenine Governorate	33.876	10.857	89
+Houmt Souk	Houmet Essouk	TN	Medenine Governorate	33.876	10.857	89
+Houmt Souk	Houmt El Souk	TN	Medenine Governorate	33.876	10.857	89
+Houmt Souk	Houmt Souq	TN	Medenine Governorate	33.876	10.857	89
+Hongseong		KR	Chungcheongnam-do	36.602	126.661	89
+Hongseong	Hongsong	KR	Chungcheongnam-do	36.602	126.661	89
+Hongseong	Hongsung	KR	Chungcheongnam-do	36.602	126.661	89
+Hongseong	hong cheng	KR	Chungcheongnam-do	36.602	126.661	89
+Hongseong	hongase'onga	KR	Chungcheongnam-do	36.602	126.661	89
+Hongseong	honiግseʾoniግ	KR	Chungcheongnam-do	36.602	126.661	89
+Hede	Ho-te	CN	Jiangsu	33.772	120.262	89
+Hede	Ho-te-chen	CN	Jiangsu	33.772	120.262	89
+Hede	Ho-te-kung-ssu	CN	Jiangsu	33.772	120.262	89
+Habiganj	Hobiganj	BD	Sylhet Division	24.380	91.413	89
+Honghe		CN	Shandong	36.403	118.918	88
+Hawthorne	Hotorn	US	California	33.916	-118.353	88
+Hawthorne	Hotorna	US	California	33.916	-118.353	88
+Hawthorne	Hotornas	US	California	33.916	-118.353	88
+Hawthorne	hoson	US	California	33.916	-118.353	88
+Hawthorne	hothorna	US	California	33.916	-118.353	88
+Hawthorne	hotuna	US	California	33.916	-118.353	88
+Qiongshan	Hoihow	CN	Hainan	20.009	110.354	88
+Houndé		BF	Hauts-Bassins	11.500	-3.517	87
+Houndé	honide	BF	Hauts-Bassins	11.500	-3.517	87
+Puli	Hori	TW	Taiwan	23.966	120.970	86
+Nanfeng	Hoikin	CN	Guangdong	23.727	111.797	86
+Nanfeng	Hoikin-hsien	CN	Guangdong	23.727	111.797	86
+Helong	Ho-lung	CN	Jilin	42.540	128.997	86
+Helong	Ho-lung-chen	CN	Jilin	42.540	128.997	86
+Redwood City	hong mu cheng	US	California	37.485	-122.236	85
+Hoover		US	Alabama	33.405	-86.811	85
+Hawr al ‘Anz	Hor al Anz	AE	Dubai	25.277	55.337	85
+Ḩawsh ‘Īsá	Hosh `Isa	EG	Beheira	30.913	30.290	83
+Donghe	Hongjiang	CN	Sichuan	32.233	106.301	82
+Tangping	Ho-t'ang	CN	Guangdong	22.032	111.935	82
+Homestead		US	Florida	25.469	-80.478	81
+Homestead	homasteda	US	Florida	25.469	-80.478	81
+Homestead	homusuteddo	US	Florida	25.469	-80.478	81
+Honjō		JP	Saitama	36.238	139.190	79
+Honjō	Hondyo	JP	Saitama	36.238	139.190	79
+Honjō	Honzyo-chhi	JP	Saitama	36.238	139.190	79
+Honjō	honjo si	JP	Saitama	36.238	139.190	79
+Hammond	Hohman	US	Indiana	41.583	-87.500	78
+Inowrocław	Hohensalza	PL	Kujawsko-Pomorskie	52.799	18.264	78
+Hongch’ŏn		KR	Gangwon-do	37.692	127.886	75
+Hongch’ŏn	hongcheon	KR	Gangwon-do	37.692	127.886	75
+Hongch’ŏn	hongcheongun	KR	Gangwon-do	37.692	127.886	75
+Hove		GB	England	50.831	-0.167	75
+Hove	Hove i England	GB	England	50.831	-0.167	75
+Hove	hovu	GB	England	50.831	-0.167	75
+Qarasu	Ho-ch'eng	CN	Xinjiang	44.203	80.416	71
+Qarasu	Ho-ch'eng-chen	CN	Xinjiang	44.203	80.416	71
+Qarasu	Ho-ch'eng-hsien	CN	Xinjiang	44.203	80.416	71
+Qarasu	Ho-erh-kuo-ssu	CN	Xinjiang	44.203	80.416	71
+Qarasu	Hoerkwosze	CN	Xinjiang	44.203	80.416	71
+Qarasu	Horgos	CN	Xinjiang	44.203	80.416	71
+Horizonte		BR	Ceará	-4.098	-38.486	71
+Hongwŏn		KP	South Hamgyong	40.025	127.956	71
+Hongwŏn	Hongwon-up	KP	South Hamgyong	40.025	127.956	71
+Hongwŏn	hong-won	KP	South Hamgyong	40.025	127.956	71
+Hoorn		NL	North Holland	52.642	5.060	69
+Hoorn	Hoarn	NL	North Holland	52.642	5.060	69
+Hoorn	Hoorn NH	NL	North Holland	52.642	5.060	69
+Hoorn	Horn	NL	North Holland	52.642	5.060	69
+Hoorn	holeun	NL	North Holland	52.642	5.060	69
+Hoorn	horun	NL	North Holland	52.642	5.060	69
+Saldanha	Hoedjes Bay	ZA	Western Cape	-33.012	17.944	68
+Saldanha	Hoedjesbaai	ZA	Western Cape	-33.012	17.944	68
+Saldanha	Hoetjes Bay	ZA	Western Cape	-33.012	17.944	68
+Hod HaSharon		IL	Central District	32.159	34.893	66
+Hod HaSharon	Hod HaSaron	IL	Central District	32.159	34.893	66
+Hod HaSharon	Hod Hasjaron	IL	Central District	32.159	34.893	66
+Hod HaSharon	Hod ha-Saron	IL	Central District	32.159	34.893	66
+Hod HaSharon	Hod ha-Szaron	IL	Central District	32.159	34.893	66
+Hod HaSharon	Hod haScharon	IL	Central District	32.159	34.893	66
+Hounslow		GB	England	51.468	-0.361	66
+Hounslow	Hounslow keruelet	GB	England	51.468	-0.361	66
+Hounslow	Hounslow kerület	GB	England	51.468	-0.361	66
+Babu	Ho	CN	Guangxi	24.417	111.517	66
+Babu	Ho-hsien	CN	Guangxi	24.417	111.517	66
+Horad Zhodzina		BY	Minsk	54.099	28.333	63
+Holosiyiv		UA	Kyiv City	50.344	30.552	62
+Holosiyiv	Holosiiv	UA	Kyiv City	50.344	30.552	62
+Holosiyiv	Holosiivskyi District	UA	Kyiv City	50.344	30.552	62
+Holosiyiv	Holosiivskyi Rayon	UA	Kyiv City	50.344	30.552	62
+Holosiyiv	Holoszijivszkij keruelet	UA	Kyiv City	50.344	30.552	62
+Holosiyiv	Holoszijivszkij kerület	UA	Kyiv City	50.344	30.552	62
+Holosiyiv	horoshiiu qu	UA	Kyiv City	50.344	30.552	62
+Huoqiu Chengguanzhen	Ho-ch'iu	CN	Anhui	32.355	116.294	62
+Huoqiu Chengguanzhen	Ho-ch'iu-hsien	CN	Anhui	32.355	116.294	62
+Horsens		DK	Central Jutland	55.861	9.850	61
+Horsens	Horsensas	DK	Central Jutland	55.861	9.850	61
+Horsens	holeusenseu	DK	Central Jutland	55.861	9.850	61
+Horsens	horsensi	DK	Central Jutland	55.861	9.850	61
+Horsens	hosensu	DK	Central Jutland	55.861	9.850	61
+Hezuo	Ho-tso	CN	Gansu	34.986	102.909	59
+Hongqiao		CN	Hunan	26.768	112.108	58
+Hongqiao	hong qiao	CN	Hunan	26.768	112.108	58
+Hoskote		IN	Karnataka	13.071	77.798	57
+Hoskote	Hosakote	IN	Karnataka	13.071	77.798	57
+Hoskote	hos kote	IN	Karnataka	13.071	77.798	57
+Hoskote	hoseukote	IN	Karnataka	13.071	77.798	57
+Hoskote	hoskota	IN	Karnataka	13.071	77.798	57
+Hoskote	hosukote	IN	Karnataka	13.071	77.798	57
+Honiara		SB	Honiara	-9.433	159.950	56
+Honiara	Honiaro	SB	Honiara	-9.433	159.950	56
+Honiara	ho ni xa ra	SB	Honiara	-9.433	159.950	56
+Honiara	honiala	SB	Honiara	-9.433	159.950	56
+Hoàng Liệt		VN	Hanoi	20.964	105.841	56
+Yecheon	Hosen	KR	Gyeongsangbuk-do	36.657	128.455	55
+Hoboken		US	New Jersey	40.744	-74.032	54
+Hoboken	Hobocan	US	New Jersey	40.744	-74.032	54
+Hoboken	Hobokena	US	New Jersey	40.744	-74.032	54
+Hoboken	Hoebuck	US	New Jersey	40.744	-74.032	54
+Hoboken	hobokeon	US	New Jersey	40.744	-74.032	54
+Hoffman Estates		US	Illinois	42.043	-88.080	52
+Hoffman Estates	hofuman'esutetsu	US	Illinois	42.043	-88.080	52
+Bad Homburg vor der Höhe	Homburg vor der Hohe	DE	Hesse	50.227	8.618	52
+Horsham		GB	England	51.063	-0.328	51
+Whangarei	hoyangare'i	NZ	Northland	-35.732	174.324	51
+Hodal		IN	Haryana	27.892	77.367	50
+Hodal	hodala	IN	Haryana	27.892	77.367	50
+Heidenheim an der Brenz	Hoana	DE	Baden-Wurttemberg	48.678	10.152	50
+Tateyama	Hojo	JP	Chiba	34.983	139.867	50
+Horishni Plavni		UA	Poltava	49.008	33.629	50
+Hof		DE	Bavaria	50.313	11.913	49
+Hørsholm		DK	Capital Region	55.881	12.501	48
+Hokuto		JP	Yamanashi	35.835	138.396	47
+Hokuto		JP	Hokkaido	41.816	140.635	46
+Hokota		JP	Ibaraki	36.150	140.517	46
+Homa Bay		KE	Homa Bay County	-0.527	34.457	45
+Homburg		DE	Saarland	49.326	7.339	45
+Homnābād		IN	Karnataka	17.771	77.125	44
+Hódmezővásárhely		HU	Csongrád	46.417	20.333	44
+Hoeryŏng		KP	North Hamgyong	42.441	129.746	44
+Hoàn Lão		VN	Quang Tri	17.584	106.534	44
+Holloway		GB	England	51.552	-0.125	41
+Hondomachi-hondo		JP	Kumamoto	32.460	130.167	41
+Holyoke		US	Massachusetts	42.204	-72.616	41
+Hoogeveen		NL	Drenthe	52.722	6.476	39
+Hobbs		US	New Mexico	32.703	-103.136	38
+Horn		DE	Hamburg	53.554	10.090	38
+Hofheim am Taunus		DE	Hesse	50.090	8.449	38
+Holešovice		CZ	Prague	50.105	14.449	38
+Hollister		US	California	36.852	-121.402	37
+Hoppers Crossing		AU	Victoria	-37.883	144.700	37
+Hồng Lĩnh		VN	Hà Tĩnh Province	18.529	105.706	37
+Hojāi		IN	Assam	26.003	92.856	37
+Houghton-Le-Spring		GB	England	54.840	-1.464	37
+Hövsan		AZ	Baki	40.374	50.085	36
+Hot Springs		US	Arkansas	34.504	-93.055	36
+Hoddesdon		GB	England	51.761	-0.011	35
+Hoogvliet		NL	South Holland	51.863	4.362	35
+Hötting		AT	Tyrol	47.268	11.369	35
+Hötting	Hoetting	AT	Tyrol	47.268	11.369	35
+Homagama		LK	Western Province	6.844	80.002	35
+Hoboken		BE	Flanders	51.176	4.348	34
+Houma		US	Louisiana	29.596	-90.720	34
+Holland		US	Michigan	42.788	-86.109	34
+Hotaka		JP	Nagano	36.340	137.883	33
+Hoi An		VN	Da Nang City	15.879	108.335	33
+Höxter		DE	North Rhine-Westphalia	51.775	9.382	33
+Höxter	Hoexter	DE	North Rhine-Westphalia	51.775	9.382	33
+Howick		ZA	KwaZulu-Natal	-29.478	30.231	32
+Hopkinsville		US	Kentucky	36.866	-87.491	32
+Holstebro		DK	Central Jutland	56.360	8.616	32
+Holly Springs		US	North Carolina	35.651	-78.834	31
+Houilles		FR	Île-de-France	48.922	2.193	31
+Holladay		US	Utah	40.669	-111.825	31
+Hoyerswerda		DE	Saxony	51.438	14.235	31
+Honghu		CN	Chongqing	30.000	106.952	30
+Houthalen		BE	Flanders	51.034	5.374	30
+Holenarasipura		IN	Karnataka	12.786	76.243	30
+Holbæk		DK	Zealand	55.718	11.713	30
+Hōshakuji		JP	Tochigi	36.633	139.983	29
+Horki		BY	Mogilev	54.286	30.986	29
+Honchō		JP	Hokkaido	41.894	140.694	29
+Horikiri		JP	Tokyo	35.746	139.827	28
+Hobart		US	Indiana	41.532	-87.255	28
+Hosadurga		IN	Karnataka	13.796	76.284	28
+Honda		CO	Tolima Department	5.209	-74.736	28
+Holmesburg		US	Pennsylvania	40.041	-75.028	28
+Hōjō		JP	Ehime	33.977	132.778	28
+Houqiao		CN	Yunnan	25.324	98.278	28
+Hörde		DE	North Rhine-Westphalia	51.484	7.500	28
+Hörde	Hoerde	DE	North Rhine-Westphalia	51.484	7.500	28
+Hōryūji		JP	Nara	34.612	135.738	28
+Holbrook		US	New York	40.812	-73.078	27
+Horten		NO	Vestfold	59.417	10.483	27
+Hôpital Saint-Louis		FR	Île-de-France	48.877	2.367	27
+Horn Lake		US	Mississippi	34.955	-90.035	27
+Holubivka		UA	Luhansk	48.638	38.643	27
+Horta		ES	Catalonia	41.436	2.157	27
+Hong Kah		SG		1.359	103.723	26
+Howard Beach		US	New York	40.658	-73.836	26
+Homewood		US	Alabama	33.472	-86.801	26
+Horb am Neckar		DE	Baden-Wurttemberg	48.444	8.691	26
+Hornchurch		GB	England	51.557	0.217	25
+Hoensbroek		NL	Limburg	50.924	5.925	25
+Hobaramachi		JP	Fukushima	37.817	140.550	25
+Homer Glen		US	Illinois	41.600	-87.938	24
+Holt		US	Michigan	42.641	-84.515	24
+Hopin		MM	Kachin State	24.991	96.527	23
+Hodonín		CZ	South Moravian	48.849	17.132	23
+Hoheluft-Ost		DE	Hamburg	53.584	9.976	23
+Hollola		FI	Paijat-Hame	61.000	25.500	23
+Horgen		CH	Zurich	47.260	8.598	23
+Hornsby		AU	New South Wales	-33.702	151.099	22
+Holiday		US	Florida	28.188	-82.740	22
+Hopewell		US	Virginia	37.304	-77.287	22
+Hoxtolgay		CN	Xinjiang	46.519	86.002	22
+Hohen Neuendorf		DE	Brandenburg	52.677	13.279	22
+Honglu		CN	Chongqing	29.352	105.727	22
+Hoogezand		NL	Groningen	53.162	6.761	21
+Hongzhou		CN	Guizhou	26.126	109.409	21
+Horley		GB	England	51.174	-0.159	21
+Hoeyang		KP	Kangwŏn-do	38.710	127.598	21
+Holzminden		DE	Lower Saxony	51.828	9.445	21
+Hola		KE	Tana River County	-1.483	40.033	21
+Hongbao		CN	Gansu	34.752	106.060	21
+Hockenheim		DE	Baden-Wurttemberg	49.323	8.552	21
+Hong Lok Yuen		HK	Tai Po	22.463	114.155	20
+Hollis		US	New York	40.713	-73.767	20
+Hongqiao		CN	Yunnan	27.430	100.797	20
+Hörstel		DE	North Rhine-Westphalia	52.298	7.585	20
+Hörstel	Hoerstel	DE	North Rhine-Westphalia	52.298	7.585	20
+Ho Man Tin		HK	Kowloon City	22.316	114.182	20
+Holtsville		US	New York	40.815	-73.045	20
+Hoveyzeh		IR	Khuzestan	31.462	48.074	19
+Horizontina		BR	Rio Grande do Sul	-27.626	-54.308	19
+Homewood		US	Illinois	41.557	-87.666	19
+Horsforth		GB	England	53.843	-1.638	19
+Horizon City		US	Texas	31.693	-106.207	19
+Howard		US	Wisconsin	44.544	-88.088	19
+Hoopstad		ZA	Free State	-27.833	25.908	19
+Hostivař		CZ	Prague	50.049	14.524	19
+Honnavar		IN	Karnataka	14.281	74.445	19
+Hook		GB	England	51.368	-0.306	19
+Horizon Hills		MY	Johor	1.458	103.646	19
+Horwich		GB	England	53.601	-2.550	19
+Hoogstraten		BE	Flanders	51.400	4.760	19
+Hoang Cau		VN	Hanoi	21.017	105.833	18
+Hostomel		UA	Kyiv Oblast	50.568	30.265	18
+Honjō		JP	Miyazaki	31.983	131.333	18
+Howli		IN	Assam	26.422	90.980	18
+Hong’an		CN	Chongqing	28.502	109.267	18
+Hok Yuen		HK	Kowloon City	22.310	114.188	18
+Honnāli		IN	Karnataka	14.240	75.645	18
+Holzwickede		DE	North Rhine-Westphalia	51.500	7.633	18
+Hohenems		AT	Vorarlberg	47.361	9.687	18
+Hopkins		US	Minnesota	44.925	-93.463	18
+Hopa		TR	Artvin	41.390	41.420	18
+Hongguang Qidui		CN	Ningxia	38.733	106.287	17
+Houba		CN	Chongqing	31.205	108.506	17
+Hokmali		AZ	Abşeron	40.431	49.737	17
+Horasan		TR	Erzurum	40.039	42.164	17
+Hochheim am Main		DE	Hesse	50.014	8.352	17
+Holden		US	Massachusetts	42.352	-71.863	17
+Horsham		AU	Victoria	-36.711	142.200	17
+Holzkirchen		DE	Bavaria	47.877	11.702	17
+Hohenstein-Ernstthal		DE	Saxony	50.801	12.713	17
+Hondarribia		ES	Basque Country	43.369	-1.796	16
+Hofgeismar		DE	Hesse	51.496	9.385	16
+Hough		US	Ohio	41.512	-81.637	16
+Hochfeld		DE	North Rhine-Westphalia	51.419	6.755	16
+Hopatcong Hills		US	New Jersey	40.944	-74.671	16
+Hope Mills		US	North Carolina	34.970	-78.945	16
+Hoi Lai Estate		HK	Sham Shui Po District	22.332	114.147	16
+Horodok		UA	Khmelnytskyi	49.172	26.564	16
+Hoge Vucht		NL	North Brabant	51.608	4.792	16
+Horodok		UA	Lviv	49.785	23.648	16
+Hövelhof		DE	North Rhine-Westphalia	51.817	8.650	16
+Hostafrancs		ES	Catalonia	41.377	2.143	16
+Hoyland Nether		GB	England	53.500	-1.450	16
+Holalkere		IN	Karnataka	14.043	76.185	16
+Houshan		CN	Chongqing	30.826	108.029	15
+Horní Měcholupy		CZ	Prague	50.050	14.567	15
+Houhai		CN	Guangdong	22.512	113.925	15
+Holambra		BR	São Paulo	-22.633	-47.056	15
+Hollogne-aux-Pierres		BE	Wallonia	50.641	5.472	15
+Homberg		DE	Hesse	51.030	9.403	15
+Höllviken		SE	Skåne	55.410	12.956	15
+Höllviken	Hoellviken	SE	Skåne	55.410	12.956	15
+Horsham		US	Pennsylvania	40.178	-75.129	15
+Höganäs		SE	Skåne	56.200	12.558	15
+Höganäs	Hoeganaes	SE	Skåne	56.200	12.558	15
+Hollins		US	Virginia	37.341	-79.943	15
+Hopatcong		US	New Jersey	40.933	-74.659	15
+Hongtu		CN	Chongqing	31.125	109.097	14
+Homai		NZ	Auckland	-37.017	174.883	14
+Houdeng-Goegnies		BE	Wallonia	50.490	4.175	14
+Horní Počernice		CZ	Prague	50.112	14.610	14
+Holliston		US	Massachusetts	42.200	-71.424	14
+Horizon West		US	Florida	28.434	-81.623	14
+Hockley		GB	England	52.500	-1.917	14
+Horikoshi		JP	Kagawa	34.458	134.301	14
+Höchstadt an der Aisch		DE	Bavaria	49.706	10.813	14
+Höchstadt an der Aisch	Hoechstadt an der Aisch	DE	Bavaria	49.706	10.813	14
+Hongō		JP	Chiba	35.418	140.353	14
+Homosassa Springs		US	Florida	28.804	-82.576	14
+Hønefoss		NO	Buskerud	60.168	10.256	14
+Ḩoseynābād-e Qorqī		IR	Razavi Khorasan	36.400	59.677	14
+Horodyshche		UA	Cherkasy	49.291	31.440	14
+Hola Prystan		UA	Kherson	46.530	32.524	14
+Hockessin		US	Delaware	39.788	-75.697	14
+Hojambaz		TM	Lebap	38.116	65.003	13
+Hoheluft-West		DE	Hamburg	53.581	9.967	13
+Horst		NL	Limburg	51.454	6.051	13
+Hopewell		ZA	KwaZulu-Natal	-29.792	30.396	13
+Hösbach		DE	Bavaria	50.006	9.208	13
+Holywood		GB	Northern Ireland	54.639	-5.825	13
+Holborn		GB	England	51.518	-0.120	13
+Hồ Xá		VN	Quang Tri	17.068	107.005	13
+Holiday City-Berkeley		US	New Jersey	39.964	-74.278	13
+Hot Springs Village		US	Arkansas	34.672	-92.999	13
+Hornsey		GB	England	51.588	-0.122	13
+Howick		NZ	Auckland	-36.894	174.932	13
+Hobyo		SO	Mudug	5.351	48.527	13
+Horw		CH	Lucerne	47.017	8.310	12
+Ho Man Tin Estate		HK	Kowloon City	22.315	114.183	12
+Hollinwood		GB	England	53.517	-2.133	12
+Honiton		GB	England	50.800	-3.189	12
+Höör		SE	Skåne	55.934	13.539	12
+Höör	Hoeoer	SE	Skåne	55.934	13.539	12
+Höhenberg		DE	North Rhine-Westphalia	50.941	7.027	12
+Höhenberg	Hoehenberg	DE	North Rhine-Westphalia	50.941	7.027	12
+Hōdatsushimizu		JP	Ishikawa	36.863	136.798	12
+Hobro		DK	North Denmark	56.643	9.790	12
+Holland Drive		SG		1.310	103.793	12
+Holboca		RO	Iași County	47.150	27.700	12
+Holly Hill		US	Florida	29.244	-81.038	12
+Honghe		CN	Gansu	34.410	105.390	12
+Hormigueros		PR	Hormigueros	18.140	-67.127	12
+Honmachi		JP	Hokkaido	43.911	144.667	12
+Hombruch		DE	North Rhine-Westphalia	51.473	7.441	12
+Hokowhitu		NZ	Manawatu-Wanganui	-40.363	175.634	12
+Hosakote		IN	Karnataka	14.276	77.168	12
+Hoemul-li		KP	North Hamgyong	41.434	129.670	12
+Holzgerlingen		DE	Baden-Wurttemberg	48.640	9.011	12
+Home Gardens		US	California	33.878	-117.521	12
+Holešov		CZ	Zlín	49.333	17.578	12
+Hobe Sound		US	Florida	27.059	-80.136	12
+Horodnia		UA	Chernihiv Oblast	51.891	31.596	12
+Holyhead		GB	Wales	53.306	-4.632	11
+Hoogkerk		NL	Groningen	53.211	6.501	11
+Hope Island		AU	Queensland	-27.870	153.352	11
+Houxi		CN	Chongqing	28.893	109.127	11
+Holíč		SK	Trnava Region	48.811	17.162	11
+Hœnheim		FR	Grand Est	48.622	7.755	11
+Holland Village		SG		1.312	103.793	11
+Holbrook		US	Massachusetts	42.155	-71.009	11
+Holly Springs		US	Georgia	34.174	-84.501	11
+Hoogland		NL	Utrecht	52.182	5.374	11
+Horqueta		PY	Concepción	-23.343	-57.052	11
+Hongchuan		CN	Gansu	33.751	105.891	10
+Hockaday		CA	British Columbia	49.297	-122.770	10
+Hongfa Centre		CN	Guangdong	22.555	113.889	10
+Hoeilaart		BE	Flanders	50.767	4.468	10
+Horbury		GB	England	53.661	-1.560	10
+Höchst im Odenwald		DE	Hesse	49.800	8.999	10
+Höchst im Odenwald	Hoechst im Odenwald	DE	Hesse	49.800	8.999	10
+Holywell		GB	England	51.647	-0.425	10
+Hooglede		BE	Flanders	50.983	3.083	10
+Hope		US	Arkansas	33.667	-93.592	10
+Homocea		RO	Vrancea	46.133	27.233	10
+Hohenhameln		DE	Lower Saxony	52.258	10.064	10
+Hoevelaken		NL	Gelderland	52.175	5.458	10
+Höhr-Grenzhausen		DE	Rheinland-Pfalz	50.435	7.669	10
+Höhr-Grenzhausen	Hoehr-Grenzhausen	DE	Rheinland-Pfalz	50.435	7.669	10
+Hohenmölsen		DE	Saxony-Anhalt	51.158	12.100	10
+Hohenmölsen	Hohenmoelsen	DE	Saxony-Anhalt	51.158	12.100	10
+Hombourg-Haut		FR	Grand Est	49.128	6.771	10
+Holmen		US	Wisconsin	43.963	-91.256	10
+Hoi Fu Court		HK	Yau Tsim Mong District	22.316	114.165	10
+Howell		US	Michigan	42.607	-83.929	10
+Hoon Hay		NZ	Canterbury	-43.564	172.608	10
+Horodenka		UA	Ivano-Frankivsk	48.669	25.503	10
+Höhenkirchen-Siegertsbrunn		DE	Bavaria	48.019	11.719	9
+Hoek van Holland		NL	South Holland	51.977	4.133	9
+Höchberg		DE	Bavaria	49.784	9.882	9
+Hostivice		CZ	Central Bohemia	50.082	14.259	9
+Hoeselt		BE	Flanders	50.847	5.488	9
+Hombrechtikon		CH	Zurich	47.253	8.772	9
+Houping		CN	Chongqing	28.696	108.398	9
+Holma		NG	Adamawa	9.899	13.055	9
+Ḩorr		IR	Khuzestan	32.145	48.391	9
+Hondo		US	Texas	29.347	-99.141	9
+Holsbeek		BE	Flanders	50.921	4.757	9
+Horana South		LK	Western Province	6.716	80.063	9
+Houthulst		BE	Flanders	50.978	2.950	9
+Holzen		DE	North Rhine-Westphalia	51.445	7.526	9
+Hornu		BE	Wallonia	50.433	3.827	9
+Hornby		NZ	Canterbury	-43.550	172.533	9
+Hotarele		RO	Giurgiu County	44.172	26.370	9
+Hoogkarspel		NL	North Holland	52.695	5.181	9
+Höchst		AT	Vorarlberg	47.459	9.640	9
+Höchst	Hoechst	AT	Vorarlberg	47.459	9.640	9
+Hohenbrunn		DE	Bavaria	48.048	11.702	9
+Hørning		DK	Central Jutland	56.087	10.037	9
+Hōlualoa		US	Hawaii	19.620	-155.948	9
+Homebush West		AU	New South Wales	-33.863	151.067	9
+Holmwood		CA	Saskatchewan	52.123	-106.539	8
+Hoevenen		BE	Flanders	51.306	4.402	8
+Homoíne		MZ	Inhambane Province	-23.884	35.151	8
+Horokhiv		UA	Volyn	50.502	24.757	8
+Hornsea		GB	England	53.910	-0.168	8
+Hořice		CZ	Hradec Králové Region	50.366	15.632	8
+Hoquiam		US	Washington	46.981	-123.889	8
+Hørning		DK	Central Jutland	56.412	10.200	8
+Horacio Zeballos Gamez		PE	Arequipa	-16.492	-71.507	8
+Hornell		US	New York	42.328	-77.661	8
+Howrah		AU	Tasmania	-42.887	147.406	8
+Hobart		US	Wisconsin	44.499	-88.150	8
+Howth		IE	Leinster	53.388	-6.065	8
+Hopkinton		US	Rhode Island	41.461	-71.778	8
+Hořovice		CZ	Central Bohemia	49.836	13.903	8
+Hope Valley		AU	South Australia	-34.833	138.700	8
+Hooper		US	Utah	41.164	-112.122	8
+Hochdorf		CH	Lucerne	47.168	8.292	8
+Honfleur		FR	Normandy	49.420	0.233	8
+Houplines		FR	Hauts-de-France	50.695	2.915	8
+Hozat		TR	Tunceli	39.100	39.208	8
+Horsley		AU	New South Wales	-34.488	150.778	8
+Holland Park		AU	Queensland	-27.517	153.067	8
+Honaz		TR	Denizli	37.757	29.270	8
+Houghton		US	Michigan	47.122	-88.569	8
+Hove		BE	Flanders	51.154	4.471	8
+Holbeach		GB	England	52.804	0.014	8
+Hongō		JP	Fukui	35.482	135.619	8
+Holly Springs		US	Mississippi	31.316	-89.978	8
+Homberg		DE	Hesse	50.731	8.996	8
+Hohberg		DE	Baden-Wurttemberg	48.323	7.900	8
+Hollerich		LU	Luxembourg	49.603	6.114	8
+Hollis		US	New Hampshire	42.743	-71.592	8
+Horadiz		AZ	Fuzuli District	39.450	47.335	8
+Hollymead		US	Virginia	38.117	-78.442	8
+Hood River		US	Oregon	45.705	-121.521	8
+Houdain		FR	Hauts-de-France	50.450	2.538	8
+Holly Springs		US	Mississippi	34.768	-89.449	8
+Hollabrunn		AT	Lower Austria	48.550	16.083	8
+Houdeng-Aimeries		BE	Wallonia	50.481	4.145	8
+Horawala Junction		LK	Western Province	6.481	80.127	8
+Hörby		SE	Skåne	55.852	13.661	7
+Hörby	Hoerby	SE	Skåne	55.852	13.661	7
+Hopefield		ZA	Western Cape	-33.063	18.349	7
+Honselersdijk		NL	South Holland	52.007	4.224	7
+Holle		DE	Lower Saxony	52.087	10.160	7
+Hook		GB	England	51.284	-0.960	7
+Horomui		JP	Hokkaido	43.067	141.650	7
+Hopelchén		MX	Campeche	19.747	-89.844	7
+Hoi Lok Court		HK	Sham Shui Po District	22.328	114.149	7
+Homestead Meadows South		US	Texas	31.811	-106.164	7
+Hoyo de Manzanares		ES	Madrid	40.623	-3.907	7
+Horn		DE	North Rhine-Westphalia	51.872	8.945	7
+Homécourt		FR	Grand Est	49.221	5.992	7
+Holywell		GB	Wales	53.275	-3.229	7
+Homeacre-Lyndora		US	Pennsylvania	40.872	-79.921	7
+Holm-Seppensen		DE	Lower Saxony	53.287	9.870	7
+Howard Springs		AU	Northern Territory	-12.496	131.044	7
+Horstmar		DE	North Rhine-Westphalia	52.081	7.305	7
+Horncastle		GB	England	53.208	-0.117	7
+Höchstädt an der Donau		DE	Bavaria	48.611	10.568	7
+Hornsby Bend		US	Texas	30.247	-97.583	7
+Homebush		AU	New South Wales	-33.867	151.083	7
+Holmivskyi		UA	Donetsk	48.404	38.082	7
+Horezu		RO	Vâlcea County	45.150	24.017	7
+Hörbranz		AT	Vorarlberg	47.550	9.750	7
+Hörbranz	Hoerbranz	AT	Vorarlberg	47.550	9.750	7
+Hope		CA	British Columbia	49.383	-121.441	7
+Horseheads		US	New York	42.167	-76.821	7
+Horta		PT	Azores	38.537	-28.626	7
+Holdorf		DE	Lower Saxony	52.581	8.127	7
+Hornostayivka		UA	Kherson	47.012	33.730	7
+Hornslet		DK	Central Jutland	56.316	10.320	6
+Houston		GB	Scotland	55.869	-4.552	6
+Holtville		US	California	32.811	-115.380	6
+Hofbieber		DE	Hesse	50.586	9.835	6
+Howland Center		US	Ohio	41.251	-80.745	6
+Horcajo		ES	Madrid	40.409	-3.627	6
+Homeland Park		US	South Carolina	34.471	-82.671	6
+Homedale		NZ	Wellington Region	-41.268	174.950	6
+Holland Park West		AU	Queensland	-27.526	153.060	6
+Hohenlockstedt		DE	Schleswig-Holstein	53.968	9.620	6
+Hobart		US	Washington	47.422	-121.973	6
+Holice		CZ	Pardubice Region	50.066	15.986	6
+Hornsby Heights		AU	New South Wales	-33.671	151.094	6
+Holly		US	Michigan	42.792	-83.628	6
+Homun		MX	Yucatán	20.739	-89.285	6
+Horgen / Horgen (Dorfkern)		CH	Zurich	47.256	8.602	6
+Holmestrand		NO	Vestfold	59.488	10.318	6
+Hofors		SE	Gävleborg	60.546	16.287	6
+Homeland		US	California	33.743	-117.109	6
+Holmsund		SE	Västerbotten	63.706	20.364	6
+Hofstade		BE	Flanders	50.961	4.027	6
+Hormoz		IR	Hormozgan	27.095	56.453	6
+Hongor		MN	Darhan Uul	49.230	105.897	6
+Holovanivsk		UA	Kirovohrad	48.387	30.459	6
+Hosanagara		IN	Karnataka	13.914	75.065	6
+Horní Slavkov		CZ	Carlsbad Region	50.139	12.808	6
+Howald		LU	Luxembourg	49.584	6.143	6
+Hoogerheide		NL	North Brabant	51.424	4.325	6
+Hollidaysburg		US	Pennsylvania	40.427	-78.389	6
+Hocking		AU	Western Australia	-31.770	115.818	6
+Holsworthy		AU	New South Wales	-33.983	150.967	6
+Holdenville		US	Oklahoma	35.080	-96.399	6
+Horažďovice		CZ	Plzeň Region	49.321	13.701	6
+Horažďovice	Horazgovice	CZ	Plzeň Region	49.321	13.701	6
+Hoylake		GB	England	53.390	-3.181	6
+Hotolisht		AL	Elbasan County	41.157	20.397	6
+Hommersåk		NO	Rogaland	58.926	5.851	6
+Hopkinton		US	New Hampshire	43.191	-71.675	6
+Hopfgarten im Brixental		AT	Tyrol	47.450	12.157	6
+Holmes Chapel		GB	England	53.201	-2.357	6
+Horoměřice		CZ	Central Bohemia	50.132	14.339	6
+Holdrege		US	Nebraska	40.440	-99.370	6
+Horneburg		DE	Lower Saxony	53.507	9.575	6
+Homer		US	Alaska	59.642	-151.549	6
+Holbeck		GB	England	53.784	-1.568	6
+Horn		AT	Lower Austria	48.663	15.657	5
+Hosszúpályi		HU	Hajdú-Bihar	47.393	21.733	5
+Howraghat		IN	Assam	26.109	93.033	5
+Hommelvik		NO	Trøndelag	63.411	10.794	5
+Hoo		GB	England	51.420	0.563	5
+Horbourg-Wihr		FR	Grand Est	48.081	7.394	5
+Horenka		UA	Kyiv Oblast	50.557	30.332	5
+Hohenau		PY	Itapúa	-27.073	-55.642	5
+Hönö		SE	Västra Götaland	57.690	11.650	5
+Hönö	Hoenoe	SE	Västra Götaland	57.690	11.650	5
+Horodnytsia		UA	Zhytomyr Oblast	50.807	27.314	5
+Hoopeston		US	Illinois	40.467	-87.668	5
+Hollfeld		DE	Bavaria	49.938	11.292	5
+Hofheim in Unterfranken		DE	Bavaria	50.137	10.523	5
+Hollick-Kenyon		CA	Alberta	53.622	-113.425	5
+Horst		DE	Schleswig-Holstein	53.810	9.625	5
+Houyu		CN	Fujian	26.060	119.535	5
+Horodkivka		UA	Vinnytsia	48.379	28.693	5
+Horodnic de Sus		RO	Suceava	47.840	25.824	5
+Homestead Meadows North		US	Texas	31.850	-106.173	5
+Horodnye		UA	Odesa	45.892	28.849	5
+Hohenwestedt		DE	Schleswig-Holstein	54.089	9.654	5
+Hoshcha		UA	Rivne Oblast	50.602	26.681	5
+Holytown		GB	Scotland	55.820	-3.973	5
+Howard Park		US	Maryland	39.331	-76.695	5
+Hoge Mors		NL	South Holland	52.156	4.460	5
+Honchō		JP	Hokkaido	42.811	143.653	5
+Holbrook		US	Arizona	34.902	-110.158	5
+Honchō		JP	Hokkaido	43.704	144.021	5
+Houlton		US	Maine	46.126	-67.840	5
+Hongtianxin		CN	Guangdong	22.708	113.849	5
+Hongchun		CN	Chongqing	30.852	109.712	5
+Hotton		BE	Wallonia	50.267	5.446	5
+Hollywood		US	South Carolina	32.734	-80.242	5
+Honório Serpa		BR	Paraná	-26.141	-52.387	5
+Horšovský Týn		CZ	Plzeň Region	49.530	12.944	5
+Hoeven		NL	North Brabant	51.579	4.583	5
+Hodac		RO	Mureș County	46.780	24.937	5
+Hochspeyer		DE	Rheinland-Pfalz	49.442	7.895	5
+Hoghiz		RO	Brașov County	45.983	25.300	5
+Hofstade		BE	Flanders	50.991	4.492	5
+Houping		CN	Chongqing	29.602	108.030	5
+Hosenfeld		DE	Hesse	50.505	9.480	5
+Hockinson		US	Washington	45.738	-122.487	5
+Hobhouse		ZA	Free State	-29.527	27.145	5
+Hoyvík		FO	Streymoy	62.034	-6.781	5
+Hope		GB	Wales	53.117	-3.033	5
+Hoctun		MX	Yucatán	20.865	-89.201	5
+Hornachuelos		ES	Andalusia	37.833	-5.233	5
+Hochdorf		DE	Baden-Wurttemberg	48.693	9.465	5
+Horgeşti		RO	Bacău County	46.433	27.067	5
+Horgenzell		DE	Baden-Wurttemberg	47.805	9.497	5
+Holýšov		CZ	Plzeň Region	49.594	13.101	5
+Houping		CN	Chongqing	31.740	108.937	5
+Hollis Center		US	Maine	43.605	-70.593	5
+Houffalize		BE	Wallonia	50.132	5.790	5
+Hondagua		PH	Calabarzon	13.945	122.242	5
+Houaïlou		NC	North Province	-21.283	165.617	5
+Hollandscheveld		NL	Drenthe	52.706	6.539	5
+Holt		AU	Australian Capital Territory	-35.224	149.012	5
+Houyet		BE	Wallonia	50.186	5.008	5
+Horonda		UA	Zakarpattia	48.381	22.565	4
+Hollister		US	Missouri	36.621	-93.215	4
+Honchō		JP	Hokkaido	42.128	142.918	4
+Hornberg		DE	Baden-Wurttemberg	48.211	8.233	4
+Horní Bříza		CZ	Plzeň Region	49.840	13.356	4
+Hoçisht		AL	Korçë County	40.608	20.914	4
+Hohentengen		DE	Baden-Wurttemberg	48.029	9.377	4
+Horton		US	Alabama	34.201	-86.297	4
+Hobo		CO	Huila Department	2.583	-75.450	4
+Hofmeyr		ZA	Eastern Cape	-31.653	25.804	4
+Højby		DK	South Denmark	55.332	10.437	4
+Hoholiv		UA	Kyiv Oblast	50.519	31.022	4
+Høng		DK	Zealand	55.507	11.289	4
+Hœrdt		FR	Grand Est	48.698	7.783	4
+Hometown		US	Illinois	41.734	-87.731	4
+Horní Suchá		CZ	Moravian-Silesian Region	49.798	18.482	4
+Hoxton Park		AU	New South Wales	-33.931	150.854	4
+Hokes Bluff		US	Alabama	33.998	-85.866	4
+Hovtashat		AM	Ararat	40.097	44.344	4
+Honesdale		US	Pennsylvania	41.577	-75.259	4
+Holoby		UA	Volyn	51.088	25.009	4
+Holmes Beach		US	Florida	27.495	-82.711	4
+Hombeek		BE	Flanders	51.018	4.439	4
+Ho-Ho-Kus		US	New Jersey	40.996	-74.101	4
+Horsford		GB	England	52.702	1.240	4
+Hostinné		CZ	Hradec Králové Region	50.541	15.723	4
+Hooksett		US	New Hampshire	43.097	-71.465	4
+Howden		GB	England	53.746	-0.870	4
+Horní Těrlicko		CZ	Moravian-Silesian Region	49.752	18.483	4
+Hocaba		MX	Yucatán	20.816	-89.246	4
+Holtville		US	Alabama	32.636	-86.327	4
+Holliston		CA	Saskatchewan	52.110	-106.630	4
+Hongshulin		CN	Guangdong	22.530	113.901	4
+Hotonj		BA	Federation of B&H	43.893	18.378	4
+Hohndorf		DE	Saxony	50.740	12.681	4
+Hobart city centre		AU	Tasmania	-42.883	147.326	4
+Hoya		DE	Lower Saxony	52.809	9.140	4
+Hozhuly		UA	Poltava	49.609	34.452	4
+Hohenpeißenberg		DE	Bavaria	47.800	11.000	4
+Holhol		DJ	Ali Sabieh	11.310	42.929	4
+Ḩokmābād		IR	Razavi Khorasan	36.631	57.601	4
+Hofterup		SE	Skåne	55.805	12.980	4
+Holt		GB	England	52.906	1.089	4
+Horgen / Allmend		CH	Zurich	47.247	8.607	4
+Hohnstein		DE	Saxony	50.980	14.114	4
+Hornachos		ES	Extremadura	38.554	-6.068	4
+Hort		HU	Heves County	47.691	19.789	4
+Hoedspruit		ZA	Limpopo	-24.351	30.953	4
+Horcajo de Santiago		ES	Castille-La Mancha	39.842	-2.997	4
+Hostotipaquillo		MX	Jalisco	21.058	-104.050	4
+Hongū		JP	Wakayama	33.833	135.767	4
+Horodyshche		UA	Rivne Oblast	50.640	26.366	4
+Holzheim		DE	Bavaria	48.514	10.531	4
+Hopedale		US	Massachusetts	42.131	-71.541	4
+Hondschoote		FR	Hauts-de-France	50.978	2.584	4
+Hohenthann		DE	Bavaria	48.661	12.093	4
+Horrabridge		GB	England	50.508	-4.100	4
+Hondelage		DE	Lower Saxony	52.314	10.606	4
+Hondo Valle		DO	Elías Piña	18.716	-71.695	4
+Hofkirchen		DE	Bavaria	48.678	13.119	4
+Honea Path		US	South Carolina	34.447	-82.392	4
+Horningsea Park		AU	New South Wales	-33.943	150.845	4
+Houplin-Ancoisne		FR	Hauts-de-France	50.563	3.003	4
+Hoogwoud		NL	North Holland	52.716	4.939	4
+Horodniceni		RO	Suceava	47.533	26.167	4
+Holton le Clay		GB	England	53.505	-0.063	4
+Holiday City South		US	New Jersey	39.953	-74.238	4
+Horicon		US	Wisconsin	43.451	-88.631	4
+Holden Heights		US	Florida	28.497	-81.388	4
+Hohenwald		US	Tennessee	35.548	-87.552	4
+Hof bei Salzburg		AT	Salzburg	47.819	13.215	4
+Holt		US	Alabama	33.234	-87.484	4
+Hobart		US	Oklahoma	35.029	-99.093	4
+Hornbæk		DK	Capital Region	56.090	12.457	4
+Holts Summit		US	Missouri	38.640	-92.122	4
+Hodkovičky		CZ	Prague	50.023	14.414	4
+Horseshoe Bay		US	Texas	30.544	-98.374	4
+Hòa Hợp		VN	Hà Tĩnh Province	18.311	105.910	4
+Hohentengen		DE	Baden-Wurttemberg	47.570	8.432	4
+Houston		US	Mississippi	33.898	-88.999	4
+Hohenau		DE	Bavaria	48.850	13.488	4
+Hot Springs		US	South Dakota	43.432	-103.474	4
+Hominy		US	Oklahoma	36.414	-96.395	4
+Holod		RO	Bihor County	46.783	22.133	3
+Hodász		HU	Szabolcs-Szatmár-Bereg	47.918	22.202	3
+Hourtin		FR	New Aquitaine	45.186	-1.058	3
+Hora		UA	Kyiv Oblast	50.371	30.860	3
+Hoisdorf		DE	Schleswig-Holstein	53.659	10.321	3
+Hoi Ying Estate		HK	Sham Shui Po District	22.329	114.148	3
+Hostalric		ES	Catalonia	41.750	2.633	3
+Hoosick Falls		US	New York	42.901	-73.352	3
+Houghton Lake		US	Michigan	44.315	-84.765	3
+Hoi Tat Estate		HK	Sham Shui Po District	22.330	114.149	3
+Hokendauqua		US	Pennsylvania	40.662	-75.491	3
+Hobo		PH	Bicol Region	13.510	123.179	3
+Horná Poruba		SK	Trenčín Region	48.941	18.305	3
+Hokitika		NZ	West Coast	-42.717	170.967	3
+Höpfingen		DE	Baden-Wurttemberg	49.602	9.429	3
+Hoffenheim		DE	Baden-Wurttemberg	49.272	8.841	3
+Hornstein		AT	Burgenland	47.880	16.444	3
+Holyrood		CA	Alberta	53.530	-113.451	3
+How Wood		GB	England	51.719	-0.351	3
+Hosszúhetény		HU	Baranya	46.164	18.351	3
+Hollywood Park		US	Texas	29.601	-98.487	3
+Honcharivske		UA	Chernihiv Oblast	51.299	30.920	3
+Homesteader		CA	Alberta	53.583	-113.404	3
+Horia		RO	Neamț County	46.907	26.919	3
+Hoymille		FR	Hauts-de-France	50.972	2.447	3
+Horná Súča		SK	Trenčín Region	48.973	17.977	3
+Howards Grove		US	Wisconsin	43.834	-87.820	3
+Holton		US	Kansas	39.465	-95.736	3
+Horné Saliby		SK	Trnava Region	48.123	17.759	3
+Hodgenville		US	Kentucky	37.574	-85.740	3
+Hordel		DE	North Rhine-Westphalia	51.498	7.176	3
+Holzweißig		DE	Saxony-Anhalt	51.598	12.308	3
+Höhn		DE	Rheinland-Pfalz	50.617	7.983	3
+Hoegaarden		BE	Flanders	50.776	4.890	3
+Holden Hill		AU	South Australia	-34.852	138.672	3
+Hoceni		RO	Vaslui County	46.539	28.007	3
+Homeland		US	Maryland	39.358	-76.624	3
+Homer		US	New York	42.637	-76.179	3
+Holywell Green		GB	England	53.674	-1.867	3
+Hodenhagen		DE	Lower Saxony	52.765	9.595	3
+Höckendorf		DE	Saxony	51.224	13.909	3
+Höckendorf	Hoeckendorf	DE	Saxony	51.224	13.909	3
+Holovne		UA	Volyn	51.337	24.079	3
+Houdan		FR	Île-de-France	48.790	1.600	3
+Hodod		RO	Satu Mare County	47.400	23.033	3
+Hochfelden		FR	Grand Est	48.757	7.568	3
+Homestead		US	Pennsylvania	40.406	-79.912	3
+Horleşti		RO	Iași County	47.117	27.367	3
+Hogansville		US	Georgia	33.173	-84.915	3
+Honmura		JP	Kagawa	34.461	133.997	3
+Holm		DE	Schleswig-Holstein	53.620	9.674	3
+Hollenstedt		DE	Lower Saxony	53.367	9.717	3
+Hoveton		GB	England	52.715	1.411	3
+Hovmantorp		SE	Kronoberg	56.787	15.140	3
+Hohburg		DE	Saxony	51.412	12.805	3
+Holloman Air Force Base		US	New Mexico	32.848	-106.100	3
+Hochdorf-Assenheim		DE	Rheinland-Pfalz	49.419	8.282	3
+Holsted		DK	South Denmark	55.511	8.919	3
+Hőgyész		HU	Tolna County	46.497	18.418	3
+Home Hill		AU	Queensland	-19.659	147.412	3
+Hove		AU	South Australia	-35.008	138.521	3
+Homer		US	Louisiana	32.792	-93.055	3
+Hoachanas		NA	Hardap Region	-23.921	18.053	3
+Hörnsheim		DE	Hesse	50.518	8.630	3
+Hörnsheim	Hoernsheim	DE	Hesse	50.518	8.630	3
+Hornaing		FR	Hauts-de-France	50.368	3.337	3
+Houston		CA	British Columbia	54.400	-126.670	3
+Hökåsen		SE	Västmanland	59.667	16.583	3
+Hökåsen	Hoekasen	SE	Västmanland	59.667	16.583	3
+Horbova		UA	Chernivtsi	48.200	26.167	3
+Horinchovo		UA	Zakarpattia	48.270	23.434	3
+Hongō		JP	Aichi	35.067	137.700	3
+Holden		US	Maine	44.753	-68.679	3
+Ḩoseynābād		IR	North Khorasan	37.402	57.827	3
+Holtzheim		FR	Grand Est	48.558	7.644	3
+Horiult		MN	Bayankhongor	45.200	100.767	3
+Hout-Blerick		NL	Limburg	51.358	6.131	3
+Holiday Shores		US	Illinois	38.922	-89.941	3
+Hopkins		US	South Carolina	33.904	-80.877	3
+Horseheads North		US	New York	42.193	-76.808	3
+Hovsta		SE	Örebro	59.350	15.217	3
+Hollywell		AU	Queensland	-27.901	153.396	3
+Horodok		UA	Zhytomyr Oblast	50.595	29.461	3
+Howe		US	Texas	33.509	-96.612	3
+Hoogstede		DE	Lower Saxony	52.579	6.949	3
+Horishni Sherivtsi		UA	Chernivtsi	48.398	25.948	3
+Horoatu Crasnei		RO	Sălaj County	47.133	22.883	3
+Holubyne		UA	Zakarpattia	48.569	22.972	3
+Holly Lake Ranch		US	Texas	32.713	-95.198	3
+Hohenlinden		DE	Bavaria	48.156	11.995	3
+Hoppstädten-Weiersbach		DE	Rheinland-Pfalz	49.617	7.200	3
+Hooks		US	Texas	33.466	-94.289	3
+Høruphav		DK	South Denmark	54.910	9.899	3
+Hohenau an der March		AT	Lower Austria	48.604	16.905	3
+Hoşhaber		TR	Iğdır	39.909	43.966	3
+Horodok		UA	Rivne Oblast	50.688	26.171	3
+Hollihaka		FI	North Ostrobothnia	65.008	25.455	3
+Hobartville		AU	New South Wales	-33.604	150.743	3
+Hortonville		US	Wisconsin	44.335	-88.638	3
+Honeoye Falls		US	New York	42.952	-77.590	3
+Horyniec-Zdrój		PL	Subcarpathia	50.192	23.363	3
+Howlong		AU	New South Wales	-35.982	146.632	3
+Horgen / Scheller-Stockerstrasse		CH	Zurich	47.266	8.588	3
+Hornburg		DE	Lower Saxony	52.031	10.605	3
+Hoxie		US	Arkansas	36.050	-90.975	3
+Hoym		DE	Saxony-Anhalt	51.783	11.312	3
+Horka nad Moravou		CZ	Olomouc Region	49.640	17.211	3
+Hodkovice nad Mohelkou		CZ	Liberec Region	50.666	15.090	3
+Hodgson		CA	Alberta	53.458	-113.560	3
+Horné Srnie		SK	Trenčín Region	48.992	18.100	3
+Holsworthy		GB	England	50.812	-4.354	3
+Hopton		GB	England	52.533	1.733	3
+Hoisington		US	Kansas	38.518	-98.778	3
+Hosangadi		IN	Karnataka	13.698	74.954	3
+Hooverson Heights		US	West Virginia	40.325	-80.578	3
+Hocalar		TR	Afyonkarahisar Province	38.578	29.968	3
+Horní Bludovice		CZ	Moravian-Silesian Region	49.750	18.437	3
+Homosassa		US	Florida	28.781	-82.615	3
+Hovorčovice		CZ	Central Bohemia	50.179	14.518	3
+Honaunau-Napoopoo		US	Hawaii	19.456	-155.865	3
+Homedale		US	Idaho	43.618	-116.934	3
+Hohenleipisch		DE	Brandenburg	51.500	13.550	3
+Hortelã de Cima		CV	Sal	16.754	-22.940	3
+Hopkinton		US	Massachusetts	42.229	-71.523	3
+Hollandale		US	Mississippi	33.169	-90.854	3
+Horace		US	North Dakota	46.759	-96.904	3
+Holder		AU	Australian Capital Territory	-35.334	149.046	3
+Hochkirch		DE	Saxony	51.149	14.571	3
+Horgen / Oberdorf		CH	Zurich	47.258	8.590	3
+Holly Hills		US	Colorado	39.668	-104.918	3
+Hörnefors		SE	Västerbotten	63.623	19.909	3
+Hörnefors	Hoernefors	SE	Västerbotten	63.623	19.909	3
+Hoholeve		UA	Poltava	49.921	33.822	3
+Honningsvåg		NO	Finnmark	70.982	25.970	2
+Homerville		US	Georgia	31.037	-82.747	2
+Höchenschwand		DE	Baden-Wurttemberg	47.733	8.167	2
+Hondón de las Nieves		ES	Valencia	38.308	-0.853	2
+Houppeville		FR	Normandy	49.513	1.080	2
+Holyrood		CA	Newfoundland and Labrador	47.383	-53.131	2
+Hounsfield Heights/Briar Hill		CA	Alberta	51.064	-114.105	2
+Hochstadt		DE	Rheinland-Pfalz	49.248	8.209	2
+Horgau		DE	Bavaria	48.395	10.683	2
+Hollingworth		GB	England	53.463	-1.991	2
+Hötensleben		DE	Saxony-Anhalt	52.120	11.022	2
+Hörtendorf		AT	Carinthia	46.633	14.400	2
+Hörtendorf	Hoertendorf	AT	Carinthia	46.633	14.400	2
+Hörsching		AT	Upper Austria	48.226	14.178	2
+Hörsching	Hoersching	AT	Upper Austria	48.226	14.178	2
+Höyhtyä		FI	North Ostrobothnia	64.996	25.496	2
+Höyhtyä	Hoeyhtyae	FI	North Ostrobothnia	64.996	25.496	2
+Houdemont		FR	Grand Est	48.644	6.176	2
+Honalo		US	Hawaii	19.546	-155.932	2
+Horní Bečva		CZ	Zlín	49.432	18.289	2
+Horrues		BE	Wallonia	50.608	4.043	2
+Horonobe		JP	Hokkaido	45.017	141.851	2
+Hördt		DE	Rheinland-Pfalz	49.166	8.326	2
+Horshchyk		UA	Zhytomyr Oblast	50.900	28.303	2
+Holz		NL	Limburg	50.864	6.074	2
+Horodyshche		UA	Luhansk	48.322	38.639	2
+Hørve		DK	Zealand	55.753	11.453	2
+Holloways Beach		AU	Queensland	-16.842	145.739	2
+Holiday Island		US	Arkansas	36.485	-93.732	2
+Hollenbach		DE	Bavaria	48.483	11.067	2
+Horse Shoe		US	North Carolina	35.343	-82.557	2
+Hostedde		DE	North Rhine-Westphalia	51.565	7.535	2
+Homorod		RO	Brașov County	46.050	25.267	2
+Horse Cave		US	Kentucky	37.179	-85.907	2
+Holmview		AU	Queensland	-27.716	153.170	2
+Holvasti		FI	Pirkanmaa	61.483	23.928	2
+Holtze		AU	Northern Territory	-12.448	131.006	2
+Hovězí		CZ	Zlín	49.304	18.061	2
+Hohn		DE	Schleswig-Holstein	54.300	9.505	2
+Holzhausen		DE	North Rhine-Westphalia	50.736	8.138	2
+Hošťálková		CZ	Zlín	49.355	17.869	2
+Hohenthurm		DE	Saxony-Anhalt	51.518	12.097	2
+Horn		CH	Thurgau	47.494	9.462	2
+Hoepertingen		BE	Flanders	50.812	5.284	2
+Holden		US	Missouri	38.714	-93.991	2
+Hohnhorst		DE	Lower Saxony	52.369	9.372	2
+Honoka‘a		US	Hawaii	20.079	-155.467	2
+Ḩoseynābād		IR	East Azerbaijan	37.072	46.150	2
+Hohenkammer		DE	Bavaria	48.424	11.525	2
+Holyoke		US	Colorado	40.584	-102.302	2
+Hölstein		CH	Basel-Landschaft	47.423	7.770	2
+Holtland		DE	Lower Saxony	53.281	7.576	2
+Höhenrand		DE	Baden-Wurttemberg	48.732	9.125	2
+Höhenrand	Hoehenrand	DE	Baden-Wurttemberg	48.732	9.125	2
+Hopel		NL	Limburg	50.892	6.050	2
+Horse Pasture		US	Virginia	36.628	-79.951	2
+Hotham Heights		AU	Victoria	-36.993	147.152	2
+Holovkivka		UA	Kirovohrad	48.576	33.071	2
+Horní Benešov		CZ	Moravian-Silesian Region	49.967	17.603	2
+Houston		US	Alaska	61.630	-149.818	2
+Horia		RO	Arad County	46.208	21.463	2
+Horam		GB	England	50.935	0.244	2
+Horsunlu		TR	Aydın	37.914	28.592	2
+Holubice		CZ	Central Bohemia	50.203	14.293	2
+Holzmaden		DE	Baden-Wurttemberg	48.633	9.517	2
+Hope		US	Indiana	39.304	-85.771	2
+Holcomb		US	Kansas	37.986	-100.989	2
+Horom		AM	Shirak	40.660	43.890	2
+Holice		SK	Trnava Region	47.993	17.482	2
+Hohenfels		DE	Bavaria	49.204	11.848	2
+Horoušany		CZ	Central Bohemia	50.106	14.741	2
+Hovorany		CZ	South Moravian	48.955	16.993	2
+Hồng Vân		VN	Thừa Thiên Huế Province	16.365	107.122	2
+Hohenwarth		DE	Bavaria	49.200	12.933	2
+Horná Potôň		SK	Trnava Region	48.039	17.490	2
+Hoghilag		RO	Sibiu County	46.233	24.617	2
+Houtvenne		BE	Flanders	51.042	4.809	2
+Holiday Heights		US	New Jersey	39.946	-74.254	2
+Hom		CN	Xinjiang	48.565	87.421	2
+Hoda		IN	Gujarat	24.135	72.331	2
+Holly Ridge		US	North Carolina	34.495	-77.555	2
+Horseshoe Bend		US	Arkansas	36.229	-91.764	2
+Hohenrain		CH	Lucerne	47.181	8.318	2
+Hopwood		US	Pennsylvania	39.877	-79.702	2
+Hohenaspe		DE	Schleswig-Holstein	53.989	9.528	2
+Houston		US	Missouri	37.326	-91.956	2
+Hochdorf		DE	Baden-Wurttemberg	48.026	9.788	2
+Hormiguero		MX	Coahuila	25.683	-103.342	2
+Holderness		US	New Hampshire	43.732	-71.588	2
+Hov		NO	Innlandet	60.699	10.352	2
+Horka		DE	Saxony	51.263	14.255	2
+Hosha‘ya		IL	Northern District	32.759	35.294	2
+Høyanger		NO	Vestland	61.223	6.085	2
+Howard Lake		US	Minnesota	45.061	-94.073	2
+Homorâciu		RO	Prahova	45.269	26.016	2
+Homorodu de Jos		RO	Satu Mare County	47.666	23.083	2
+Hoyt Lakes		US	Minnesota	47.520	-92.139	2
+Horodnic de Jos		RO	Suceava	47.865	25.819	2
+Hooker		US	Oklahoma	36.860	-101.213	2
+Holcá		MX	Yucatán	20.757	-88.928	2
+Holmfirth		GB	England	53.570	-1.788	2
+Holzdorf		DE	Thuringia	50.942	11.279	2
+Hochstatt		FR	Grand Est	47.704	7.277	2
+Houtain-Saint-Siméon		BE	Wallonia	50.740	5.612	2
+Hollis		US	Oklahoma	34.688	-99.912	2
+Hokuryū		JP	Hokkaido	43.783	141.917	2
+Horní Jiřetín		CZ	Ústí nad Labem Region	50.573	13.547	2
+Hoeven		NL	North Brabant	51.672	5.634	2
+Höingen		DE	Hesse	50.719	8.920	2
+Höingen	Hoeingen	DE	Hesse	50.719	8.920	2
+Hörgertshausen		DE	Bavaria	48.550	11.867	2
+Horní Planá		CZ	South Bohemian Region	48.767	14.033	2
+Horseshoe Bay		CA	British Columbia	49.374	-123.275	2
+Horné Orešany		SK	Trnava Region	48.467	17.441	2
+Houma		TO	Tongatapu	-21.170	-175.302	2
+Hopewell		US	New Jersey	40.389	-74.762	2
+Houlgate		FR	Normandy	49.299	-0.082	2
+Horion-Hozémont		BE	Wallonia	50.626	5.388	2
+Högsby		SE	Kalmar	57.166	16.026	2
+Högsby	Hoegsby	SE	Kalmar	57.166	16.026	2
+Hook Norton		GB	England	51.996	-1.483	2
+Hojagala		TM	Balkan	38.711	56.340	2
+Horhausen		DE	Rheinland-Pfalz	50.587	7.530	2
+Horoshova		UA	Ternopil	48.546	26.104	2
+Horná Kráľová		SK	Nitra Region	48.245	17.913	2
+Hopewell		US	Tennessee	35.235	-84.888	2
+Horní Cerekev		CZ	Vysocina	49.320	15.328	2
+Hoogkamp		NL	Gelderland	51.996	5.880	2
+Hodgkins		US	Illinois	41.769	-87.858	2
+Horche		ES	Castille-La Mancha	40.564	-3.061	2
+Hongyang		CN	Fujian	26.529	119.463	2
+Horcasitas		MX	Guerrero	16.889	-98.746	2
+Hohetor		DE	Lower Saxony	52.263	10.513	2
+Hohendodeleben		DE	Saxony-Anhalt	52.104	11.505	2
+Hoeleden		BE	Flanders	50.867	4.985	2
+Hojancha		CR	Guanacaste Province	10.058	-85.418	2
+Horsley Park		AU	New South Wales	-33.843	150.849	2
+Houserville		US	Pennsylvania	40.824	-77.829	2
+Hostos		DO	Duarte Province	19.180	-70.020	2
+Horní Jelení		CZ	Pardubice Region	50.049	16.084	2
+Houxiang		CN	Tianjin	39.513	117.116	2
+Horní Branná		CZ	Liberec Region	50.608	15.571	2
+Holtgast		DE	Lower Saxony	53.630	7.575	2
+Howard City		US	Michigan	43.396	-85.468	2
+Hoogeloon		NL	North Brabant	51.398	5.268	2
+Holovyne		UA	Zhytomyr Oblast	50.471	28.825	2
+Hongor		MN	East Gobi Aymag	45.800	111.200	2
+Hohenleuben		DE	Thuringia	50.711	12.054	2
+Horrenberg		DE	Baden-Wurttemberg	49.280	8.781	2
+Horodyshche		UA	Luhansk	49.055	39.649	2
+Houghton Bay		NZ	Wellington Region	-41.341	174.785	2
+Hopkins		BZ	Stann Creek	16.863	-88.284	2
+Hofstetten		DE	Bavaria	48.008	10.971	2
+Home Garden		US	California	36.303	-119.636	2
+Honey Brook		US	Pennsylvania	40.094	-75.911	2
+Holt		GB	England	51.356	-2.197	2
+Hôpital-Camfrout		FR	Brittany	48.329	-4.242	2
+Höviksnäs		SE	Västra Götaland	58.033	11.767	2
+Höviksnäs	Hoeviksnaes	SE	Västra Götaland	58.033	11.767	2
+Holzheim		DE	Bavaria	48.383	10.100	2
+Hortobágy		HU	Hajdú-Bihar	47.583	21.151	2
+Ḩoseynābād		IR	Isfahan	33.778	51.499	2
+Horní Sloupnice		CZ	Pardubice Region	49.921	16.339	2
+Holleben		DE	Saxony-Anhalt	51.440	11.899	2
+Holley		US	New York	43.226	-78.027	2
+Horný Vadičov		SK	Žilina Region	49.275	18.894	2
+Hostavice		CZ	Prague	50.093	14.558	2
+Höfen an der Enz		DE	Baden-Wurttemberg	48.800	8.583	2
+Horton		US	Kansas	39.661	-95.526	2
+Hornbach		DE	Rheinland-Pfalz	49.188	7.369	2
+Hollins Market		US	Maryland	39.287	-76.633	2
+Hornhausen		DE	Saxony-Anhalt	52.045	11.171	2
+Hopeman		GB	Scotland	57.707	-3.434	2
+Hombourg		BE	Wallonia	50.723	5.921	2
+Holliday		US	Texas	33.816	-98.695	2
+Hochstadt am Main		DE	Bavaria	50.150	11.171	2
+Hodslavice		CZ	Moravian-Silesian Region	49.539	18.024	2
+Holland		US	Ohio	41.622	-83.712	2
+Hof am Leithaberge		AT	Lower Austria	47.950	16.583	2
+Houghton		US	New York	42.423	-78.157	2
+Höfn		IS	East	64.254	-15.212	2
+Höfn	Hoefn	IS	East	64.254	-15.212	2
+Holbrook		AU	New South Wales	-35.721	147.316	2
+Hollstadt		DE	Bavaria	50.350	10.300	2
+Horní Moštěnice		CZ	Olomouc Region	49.412	17.459	2
+Hồng Thượng		VN	Thừa Thiên Huế Province	16.186	107.261	2
+Hope Bay		JM	Portland Parish	18.199	-76.565	2
+Hofstetten		DE	Baden-Wurttemberg	48.258	8.066	2
+Holiday Park		CA	Saskatchewan	52.108	-106.698	2
+Honey Grove		US	Texas	33.583	-95.910	2
+Homer City		US	Pennsylvania	40.543	-79.162	2
+Honrubia		ES	Castille-La Mancha	39.614	-2.281	2
+Houssen		FR	Grand Est	48.126	7.377	2
+Hochstetten-Dhaun		DE	Rheinland-Pfalz	49.800	7.500	2
+Hodonice		CZ	South Moravian	48.837	16.163	2
+Hormersdorf		DE	Saxony	50.674	12.882	2
+Hostouň		CZ	Central Bohemia	50.114	14.201	2
+Höhnstedt		DE	Saxony-Anhalt	51.503	11.738	2
+Höhnstedt	Hoehnstedt	DE	Saxony-Anhalt	51.503	11.738	2
+Holwert		NL	Friesland	53.368	5.901	2
+Holma		UA	Odesa	47.929	29.849	2
+Hornsyld		DK	Central Jutland	55.756	9.856	2
+Hortelã de Baixo		CV	Sal	16.758	-22.939	2
+Holley		US	Florida	30.447	-86.907	2
+Homer		US	Michigan	42.146	-84.809	2
+Hochpoint		AT	Upper Austria	48.161	14.038	2
+Horsmonden		GB	England	51.139	0.429	2
+Holubivka		UA	Luhansk	48.388	38.524	2
+Hope Valley		US	Rhode Island	41.508	-71.716	2
+Hockley Heath		GB	England	52.353	-1.778	2
+Houwaart		BE	Flanders	50.934	4.860	2
+Horndon on the Hill		GB	England	51.524	0.405	2
+Honkajoki		FI	Satakunta	61.983	22.267	2
+Hodoșa		RO	Harghita County	46.866	25.446	2
+Horia		RO	Tulcea County	45.017	28.450	2
+Howwood		GB	Scotland	55.811	-4.557	2
+Hohenberg an der Eger		DE	Bavaria	50.095	12.220	2
+Horní Stropnice		CZ	South Bohemian Region	48.761	14.735	2
+Hohenwarsleben		DE	Saxony-Anhalt	52.179	11.500	2
+Hohenburg		DE	Bavaria	49.295	11.799	2
+Homokmégy		HU	Bács-Kiskun	46.490	19.073	2
+Hoves		BE	Wallonia	50.671	4.037	2
+Houghton on the Hill		GB	England	52.627	-0.995	2
+Hönigsberg		AT	Styria	47.581	15.636	2
+Hönigsberg	Hoenigsberg	AT	Styria	47.581	15.636	2
+Hồng Bắc		VN	Thừa Thiên Huế Province	16.277	107.183	2
+Hohenfurch		DE	Bavaria	47.850	10.900	2
+Holiday Valley		US	Ohio	39.856	-83.969	2
+Holbav		RO	Brașov County	45.659	25.387	2
+Holytsya		UA	Odesa	45.749	28.986	2
+Homalin		MM	Sagaing Region	24.867	94.909	2
+Homblières		FR	Hauts-de-France	49.850	3.365	1
+Hostomice		CZ	Central Bohemia	49.825	14.046	1
+Holthausen		DE	North Rhine-Westphalia	51.566	7.440	1
+Hornoy-le-Bourg		FR	Hauts-de-France	49.850	1.900	1
+Hostěradice		CZ	South Moravian	48.950	16.259	1
+Hoogmade		NL	South Holland	52.169	4.582	1
+Horvati		HR	Zagreb	45.700	15.817	1
+Hölö		SE	Stockholm	59.017	17.533	1
+Hölö	Hoeloe	SE	Stockholm	59.017	17.533	1
+Hohenwarthe		DE	Saxony-Anhalt	52.230	11.715	1
+Hot		AL	Shkodër County	42.362	19.444	1
+Hošťka		CZ	Ústí nad Labem Region	50.489	14.335	1
+Houthem		NL	Limburg	50.873	5.793	1
+Holland		US	Massachusetts	42.064	-72.157	1
+Holoubkov		CZ	Plzeň Region	49.776	13.692	1
+Honeyville		US	Utah	41.639	-112.079	1
+Hồng Kim		VN	Thừa Thiên Huế Province	16.335	107.237	1
+Hoàng Sa		VN	Da Nang City	16.667	112.725	1
+Hochfelden		CH	Zurich	47.523	8.516	1
+Hofgeest		NL	North Holland	52.443	4.658	1
+Hoschton		US	Georgia	34.096	-83.761	1
+Housse		BE	Wallonia	50.678	5.691	1
+Holasice		CZ	South Moravian	49.076	16.608	1
+Højby		DK	Zealand	55.911	11.598	1
+Horb		UA	Zakarpattia	48.445	23.697	1
+Hohenpolding		DE	Bavaria	48.383	12.133	1
+Houtain-l'Évêque		BE	Wallonia	50.717	5.083	1
+Hohenweiler		AT	Vorarlberg	47.584	9.780	1
+Homburg		CH	Thurgau	47.635	9.008	1
+Hōfoa		TO	Tongatapu	-21.131	-175.227	1
+Horvati		HR	Zagreb	45.718	15.820	1
+Honaker		US	Virginia	37.016	-81.974	1
+Holstein		US	Iowa	42.489	-95.545	1
+Houghton		GB	England	52.333	-0.121	1
+Hodoşa		RO	Mureș County	46.633	24.817	1
+Honeybourne		GB	England	52.095	-1.831	1
+Hodora		RO	Iași County	47.337	27.020	1
+Horstedt		DE	Lower Saxony	53.178	9.232	1
+Hōji		JP	Tokushima	33.917	134.417	1
+Houlbec-Cocherel		FR	Normandy	49.074	1.366	1
+Home		US	Washington	47.275	-122.764	1
+Horokanai		JP	Hokkaido	44.012	142.152	1
+Ho‘olehua		US	Hawaii	21.168	-157.070	1
+Holasovice		CZ	Moravian-Silesian Region	49.998	17.808	1
+Hope		US	Maine	44.265	-69.159	1
+Holcomb		US	New York	42.902	-77.420	1
+Holeby		DK	Zealand	54.711	11.464	1
+Holetown		BB	Saint James	13.187	-59.638	1
+Hometown		US	Pennsylvania	40.824	-75.980	1
+Holnon		FR	Hauts-de-France	49.861	3.215	1
+Hodgson Vale		AU	Queensland	-27.665	151.933	1
+Hotinja Vas		SI	Municipality of Hoče–Slivnica	46.467	15.667	1
+Houten		NL	Utrecht	52.028	5.168	1
+Howard		AU	Queensland	-25.319	152.560	1
+Hof		AT	Upper Austria	47.867	13.317	1
+Holtsee		DE	Schleswig-Holstein	54.401	9.856	1
+Horitschon		AT	Burgenland	47.587	16.547	1
+Horjul		SI	Municipality of Horjul	46.023	14.297	1
+Holmesville		AU	New South Wales	-32.917	151.583	1
+Hollandsche Rading		NL	Utrecht	52.175	5.178	1
+Holzdorf		DE	Saxony-Anhalt	51.779	13.128	1
+Horní Lideč		CZ	Zlín	49.181	18.061	1
+Houghton Conquest		GB	England	52.062	-0.478	1
+Hörselgau		DE	Thuringia	50.920	10.584	1
+Hörselgau	Hoerselgau	DE	Thuringia	50.920	10.584	1
+Hooge Mierde		NL	North Brabant	51.388	5.129	1
+Hollum		NL	Friesland	53.439	5.638	1
+Hochfilzen		AT	Tyrol	47.467	12.617	1
+Hof		AT	Salzburg	47.350	13.317	1
+Holiatyn		UA	Zakarpattia	48.640	23.427	1
+Hostouň		CZ	Plzeň Region	49.560	12.771	1
+Hognoul		BE	Wallonia	50.682	5.454	1
+Höchheim		DE	Bavaria	50.367	10.450	1
+Hofkirchen im Traunkreis		AT	Upper Austria	48.143	14.378	1
+Holzhausen an der Haide		DE	Rheinland-Pfalz	50.219	7.910	1
+Hodgdon		US	Maine	46.054	-67.867	1
+Hof		DE	Rheinland-Pfalz	50.667	8.017	1
+Höfen		AT	Tyrol	47.467	10.683	1
+Höfen	Hoefen	AT	Tyrol	47.467	10.683	1
+Holroyd		AU	New South Wales	-33.831	150.997	1
+Horta Seca		CV	São Vicente	16.870	-24.979	1
+Hollain		BE	Wallonia	50.542	3.426	1
+Höttingen		DE	Bavaria	49.063	11.005	1
+Hornstorf		DE	Mecklenburg-Vorpommern	53.910	11.532	1
+Houston		US	Pennsylvania	40.246	-80.211	1
+Hooge Zwaluwe		NL	North Brabant	51.688	4.744	1
+Horný Bar		SK	Trnava Region	47.948	17.463	1
+Hodynivka		UA	Chernivtsi	48.183	26.133	1
+Houthem		BE	Wallonia	50.787	2.964	1
+Hodyliv		UA	Chernivtsi	48.246	25.926	1
+Hochwald		CH	Solothurn	47.454	7.645	1
+Hova		SE	Västra Götaland	58.854	14.219	1
+Höheinöd		DE	Rheinland-Pfalz	49.290	7.607	1
+Höheinöd	Hoeheinoed	DE	Rheinland-Pfalz	49.290	7.607	1
+Homyen		LA	Bokeo	20.253	100.138	1
+Horia		RO	Constanța County	44.633	28.117	1
+Holt		RO	Bacău County	46.579	26.975	1
+Hope Creek		BZ	Stann Creek	17.003	-88.313	1
+Höflein		AT	Lower Austria	48.067	16.783	1
+Höflein	Hoeflein	AT	Lower Austria	48.067	16.783	1
+Horton Kirby		GB	England	51.395	0.245	1
+Hostomice		CZ	Ústí nad Labem Region	50.588	13.808	1
+Holly Hill		US	South Carolina	33.323	-80.414	1
+Hochdonn		DE	Schleswig-Holstein	54.027	9.276	1
+Hogsback		ZA	Eastern Cape	-32.595	26.940	1
+Höslwang		DE	Bavaria	47.954	12.329	1
+Höchstädt im Fichtelgebirge		DE	Bavaria	50.102	12.087	1
+Höchstädt im Fichtelgebirge	Hoechstaedt im Fichtelgebirge	DE	Bavaria	50.102	12.087	1
+Howard		PA	Panamá	8.939	-79.591	1
+Hordain		FR	Hauts-de-France	50.263	3.314	1
+Holland		US	New York	42.641	-78.542	1
+Horred		SE	Västra Götaland	57.355	12.478	1
+Hölö		SE	Stockholm	59.283	18.667	1
+Homer		US	Illinois	40.035	-87.958	1
+Hockwold cum Wilton		GB	England	52.464	0.546	1
+Hohenbocka		DE	Brandenburg	51.431	14.010	1
+Houay Nga Na Song		LA	Phôngsali	21.150	102.717	1
+Holler		DE	Rheinland-Pfalz	50.417	7.833	1
+Hooper Bay		US	Alaska	61.531	-166.097	1
+Hostie		SK	Nitra Region	48.453	18.438	1
+Hool		MX	Campeche	19.514	-90.445	1
+Hoole		GB	England	53.200	-2.877	1
+Horsted Keynes		GB	England	51.037	-0.028	1
+Hornitos		MX	Veracruz	19.461	-96.421	1
+Hoback		US	Wyoming	43.282	-110.784	1
+Hoxie		US	Kansas	39.358	-100.442	1
+Holtum		NL	Limburg	51.047	5.822	1
+Holzgünz		DE	Bavaria	48.025	10.259	1
+Holzgünz	Holzguenz	DE	Bavaria	48.025	10.259	1
+Höf		AT	Styria	47.134	15.491	1
+Höf	Hoef	AT	Styria	47.134	15.491	1
+Holiday Lakes		US	Texas	29.210	-95.517	1
+Ḩoseynābād		IR	Sistan and Baluchestan	27.174	60.460	1
+Hofstetten		AT	Lower Austria	48.097	15.511	1
+Hököpinge		SE	Skåne	55.494	13.008	1
+Hököpinge	Hoekoepinge	SE	Skåne	55.494	13.008	1
+Hociungi		RO	Neamț County	46.813	26.776	1
+Hồng Hạ		VN	Thừa Thiên Huế Province	16.301	107.313	1
+Homer		US	Georgia	34.334	-83.499	1
+Horní Počaply		CZ	Central Bohemia	50.424	14.390	1
+Hovtashen		AM	Ararat	40.025	44.450	1
+Hodějice		CZ	South Moravian	49.141	16.914	1
+Hörden		DE	Lower Saxony	51.668	10.284	1
+Hörden	Hoerden	DE	Lower Saxony	51.668	10.284	1
+H̱osen		IL	Northern District	32.999	35.298	1
+Honey		MX	Puebla	20.239	-98.212	1
+Holland		US	Texas	30.878	-97.402	1
+Holtzwihr		FR	Grand Est	48.113	7.421	1
+Hortlax		SE	Norrbotten	65.282	21.405	1
+Horndal		SE	Dalarna	60.300	16.417	1
+Horodło		PL	Lublin	50.895	24.037	1
+Hofstetten		CH	Zurich	47.478	8.506	1
+Hone		IT	Aosta Valley	45.614	7.739	1
+Hoani		KM	Mohéli	-12.251	43.675	1
+Holving		FR	Grand Est	49.012	6.966	1
+Housatonic		US	Massachusetts	42.254	-73.366	1
+Hodoni		RO	Timiș County	45.906	21.089	1
+Holzappel		DE	Rheinland-Pfalz	50.350	7.900	1
+Howie Centre		CA	Nova Scotia	46.075	-60.268	1
+Hohenfelde		DE	Schleswig-Holstein	54.370	10.497	1
+Hoek		NL	Friesland	53.205	5.802	1
+Hornby Island		CA	British Columbia	49.534	-124.669	1
+Hotsk		BY	Minsk	52.522	27.139	1
+Horning		GB	England	52.705	1.463	1
+Howey-in-the-Hills		US	Florida	28.717	-81.773	1
+Holgate		US	Ohio	41.249	-84.133	1
+Horoshivtsi		UA	Chernivtsi	48.478	25.980	1
+Howland		US	Maine	45.239	-68.664	1
+Horssen		NL	Gelderland	51.856	5.610	1
+Holmwood		GB	England	51.180	-0.322	1
+Hotar		RO	Bihor County	47.020	22.285	1
+Holbrook		GB	England	51.983	1.159	1
+Hoogblokland		NL	South Holland	51.875	4.976	1
+Horodok		UA	Volyn	51.371	25.474	1
+Hochtregist		AT	Styria	47.100	15.133	1
+Hồng Thái		VN	Thừa Thiên Huế Province	16.184	107.207	1
+Horben		DE	Baden-Wurttemberg	47.933	7.867	1
+Hodeige		BE	Wallonia	50.696	5.342	1
+Hodošan		HR	Međimurje	46.395	16.644	1
+Hongtang		CN	Fujian	26.071	119.231	1
+Hospital de Órbigo		ES	Castille and León	42.464	-5.886	1
+Hostyntseve		UA	Lviv	49.798	23.199	1
+Hondón de los Frailes		ES	Valencia	38.274	-0.929	1
+Horatio		US	Arkansas	33.938	-94.357	1
+Hoopers Creek		US	North Carolina	35.439	-82.467	1
+Hornówek		PL	Mazovia	52.286	20.808	1
+Hobscheid		LU	Capellen	49.689	5.915	1
+Houmakpin		CI	Zanzan District	8.375	-3.166	1
+Hopferau		DE	Bavaria	47.617	10.633	1
+Hornepayne		CA	Ontario	49.215	-84.776	1
+Hoya de Cintora (La Hoya de Arriba)		MX	Guanajuato	20.364	-101.208	1
+Hope Vale		AU	Queensland	-15.296	145.111	1
+Hojeýpil		TM	Lebap	37.947	66.643	1
+Hombleux		FR	Hauts-de-France	49.739	2.986	1
+Höri		CH	Zurich	47.508	8.512	1
+Höri	Hoeri	CH	Zurich	47.508	8.512	1
+Horgues		FR	Occitanie	43.188	0.088	1
+Højer		DK	South Denmark	54.963	8.699	1
+Hornostaypil		UA	Kyiv Oblast	51.069	30.251	1
+Horton		GB	England	51.473	-0.542	1
+Houck		US	Arizona	35.283	-109.207	1
+Hovtamej		AM	Armavir	40.182	44.254	1
+Horokhivske		UA	Mykolaiv	46.957	32.704	1
+Hollingstedt		DE	Schleswig-Holstein	54.459	9.337	1
+Höheischweiler		DE	Rheinland-Pfalz	49.233	7.550	1
+Horní Čermná		CZ	Pardubice Region	49.971	16.608	1
+Horní Město		CZ	Moravian-Silesian Region	49.908	17.211	1
+Hope Valley		GB	England	53.348	-1.745	1
+Hog Harbour		VU	Sanma	-15.133	167.100	1
+Hohenschwangau		DE	Bavaria	47.556	10.741	1
+Hoyerhagen		DE	Lower Saxony	52.827	9.082	1
+Hoptivka		UA	Kharkiv	50.284	36.268	1
+Hondelange		BE	Wallonia	49.633	5.833	1
+Hoca İbrahim Güneş Mahallesi		TR	Iğdır	39.910	43.981	1
+Hoca İbrahim Güneş Mahallesi	Hoca Ibrahim Guenes Mahallesi	TR	Iğdır	39.910	43.981	1
+Hopwood		GB	England	52.371	-1.958	1
+Hope		NZ	Tasman District	-41.367	173.150	1
+Holzheim bei Oder		DE	Bavaria	49.267	12.167	1
+Horní Beřkovice		CZ	Ústí nad Labem Region	50.359	14.346	1
+Hoisești		RO	Neamț County	46.878	26.663	1
+Horodnye		UA	Kharkiv	50.114	35.237	1
+Hobaia		RO	Giurgiu County	44.390	25.776	1
+Holbeach Clough		GB	England	52.825	-0.011	1
+Hoogbraak		NL	North Brabant	51.448	4.919	1
+Höhfröschen		DE	Rheinland-Pfalz	49.250	7.567	1
+Hondeghem		FR	Hauts-de-France	50.756	2.521	1
+Hollywood		US	Alabama	34.724	-85.972	1
+Hotărani		RO	Olt	44.165	24.409	1
+Holwierde		NL	Groningen	53.358	6.874	1
+Hody-Dobrovidka		UA	Ivano-Frankivsk	48.603	25.077	1
+Höfer		DE	Lower Saxony	52.682	10.252	1
+Höfer	Hoefer	DE	Lower Saxony	52.682	10.252	1
+Houston		US	Minnesota	43.763	-91.568	1
+Holzdorf		DE	Schleswig-Holstein	54.554	9.897	1
+Homestead Base		US	Florida	25.494	-80.391	1
+Hoheneich		AT	Lower Austria	48.772	15.029	1
+Hoyos		ES	Extremadura	40.172	-6.721	1
+Holungen		DE	Thuringia	51.492	10.394	1
+Horodiștea		RO	Botoșani County	48.238	26.721	1
+Hotevilla-Bacavi		US	Arizona	35.928	-110.673	1
+Hohendorf		DE	Mecklenburg-Vorpommern	54.029	13.731	1
+Holubov		CZ	South Bohemian Region	48.890	14.321	1
+Hompré		BE	Wallonia	49.944	5.687	1
+Houtain-le-Val		BE	Wallonia	50.582	4.413	1
+Holcombe		GB	England	51.247	-2.472	1
+Hohenruppersdorf		AT	Lower Austria	48.464	16.652	1
+Houlle		FR	Hauts-de-France	50.795	2.173	1
+Horovce		SK	Trenčín Region	49.047	18.258	1
+Houtigehage		NL	Friesland	53.152	6.145	1
+Hörgas		AT	Styria	47.150	15.300	1
+Hörgas	Hoergas	AT	Styria	47.150	15.300	1
+Hoya-Gonzalo		ES	Castille-La Mancha	38.958	-1.557	1
+Hohenfelde		DE	Schleswig-Holstein	53.843	9.623	1
+Holda		RO	Suceava	47.262	25.679	1
+Houdain-lez-Bavay		FR	Hauts-de-France	50.314	3.785	1
+Hoes Heights		US	Maryland	39.340	-76.637	1
+Holgate		AU	New South Wales	-33.400	151.417	1
+Hollywood		US	Alabama	33.473	-86.783	1
+Hopedale		US	Ohio	40.325	-80.901	1
+Hollnseth		DE	Lower Saxony	53.583	9.100	1
+Holzkirchen		DE	Bavaria	49.781	9.680	1
+Homești		RO	Buzău County	45.398	26.959	1
+Holque		FR	Hauts-de-France	50.855	2.203	1
+Holzheim		DE	Rheinland-Pfalz	50.354	8.048	1
+Hörnum		DE	Schleswig-Holstein	54.757	8.288	1
+Hörnum	Hoernum	DE	Schleswig-Holstein	54.757	8.288	1
+Hogsthorpe		GB	England	53.226	0.299	1
+Hollange		BE	Wallonia	49.906	5.688	1
+Hotchkiss		US	Colorado	38.800	-107.719	1
+Hohenthann		DE	Bavaria	47.978	11.957	1
+Hope		GB	England	53.350	-1.750	1
+Hombrechtikon / Tobel		CH	Zurich	47.254	8.781	1
+Hoge Enk		NL	Gelderland	52.430	5.842	1
+Hombourg		FR	Grand Est	47.759	7.507	1
+Horní Štěpánov		CZ	Olomouc Region	49.549	16.791	1
+Homole		CZ	South Bohemian Region	48.939	14.429	1
+Ḩojjatābād		IR	Isfahan	32.716	50.797	1
+Horné Lefantovce		SK	Nitra Region	48.424	18.144	1
+Honfleur		CA	Quebec	46.654	-70.884	1
+Hodovytsya		UA	Lviv	49.767	23.917	1
+Horconcitos		PA	Chiriquí Province	8.315	-82.153	1
+Holden		US	West Virginia	37.824	-82.060	1
+Homeland		US	Georgia	30.856	-82.023	1
+Hochwolkersdorf		AT	Lower Austria	47.661	16.281	1
+H̱ogla		IL	Central District	32.388	34.928	1
+Hohwacht		DE	Schleswig-Holstein	54.321	10.670	1
+Holldorf		DE	Mecklenburg-Vorpommern	53.465	13.271	1
+Holthusen		DE	Mecklenburg-Vorpommern	53.541	11.354	1
+Hommert		NL	Limburg	50.936	5.915	1
+Hollen		DE	Lower Saxony	53.425	8.705	1
+Hoisești		RO	Iași County	47.196	27.326	1
+Holovach		UA	Poltava	49.469	34.597	1
+Holohlavy		CZ	Hradec Králové Region	50.308	15.860	1
+Hornussen		CH	Aargau	47.500	8.063	1
+Hopedale		US	Illinois	40.421	-89.415	1
+Hofmarkt		AT	Salzburg	47.312	13.303	1
+Houtaud		FR	Bourgogne-Franche-Comté	46.916	6.311	1
+Hofkirchen an der Trattnach		AT	Upper Austria	48.220	13.739	1
+Horia		RO	Ialomița County	44.537	26.803	1
+Hook		GB	Wales	51.765	-4.932	1
+Hotaru		RO	Olt	43.754	24.251	1
+Holubice		CZ	South Moravian	49.177	16.812	1
+Hostěnice		CZ	South Moravian	49.237	16.777	1
+Horbivtsi		UA	Chernivtsi	47.994	26.098	1
+Hohenweiden		DE	Saxony-Anhalt	51.419	11.939	1
+Hoornsterzwaag		NL	Friesland	52.999	6.173	1
+Hooper		US	Nebraska	41.611	-96.548	1
+Horoshyne		UA	Poltava	49.656	32.753	1
+Hönigthal		AT	Styria	47.083	15.567	1
+Hönigthal	Hoenigthal	AT	Styria	47.083	15.567	1
+Hockliffe		GB	England	51.931	-0.587	1
+Hontheim		DE	Rheinland-Pfalz	50.067	6.983	1
+Hoagland		US	Indiana	40.948	-84.992	1
+Horine		US	Missouri	38.267	-90.425	1
+Hoppenrade		DE	Mecklenburg-Vorpommern	53.728	12.273	1
+Hostun		FR	Auvergne-Rhône-Alpes	45.033	5.200	1
+Hollogne-sur-Geer		BE	Wallonia	50.677	5.204	1
+Hohenberg		AT	Lower Austria	47.907	15.620	1
+Holly Pond		US	Alabama	34.174	-86.616	1
+Hondah		US	Arizona	34.094	-109.934	1
+Horcones		MX	Veracruz	21.070	-97.745	1
+Hosingen		LU	Clervaux	50.012	6.091	1
+Hollow Creek		US	Kentucky	38.153	-85.624	1
+Hooghalen		NL	Drenthe	52.921	6.539	1
+Horgen / Käpfnach		CH	Zurich	47.254	8.613	1
+Horgen / Käpfnach	Horgen / Kaepfnach	CH	Zurich	47.254	8.613	1
+Hof		NO	Innlandet	60.553	12.022	1
+Horní Němčí		CZ	Zlín	48.933	17.624	1
+Hostens		FR	New Aquitaine	44.493	-0.640	1
+Hohenkirchen		DE	Thuringia	50.850	10.700	1
+Hon-Hergies		FR	Hauts-de-France	50.327	3.818	1
+Howe		US	Indiana	41.721	-85.421	1
+Hofkirchen im Mühlkreis		AT	Upper Austria	48.483	13.810	1
+Hofkirchen im Mühlkreis	Hofkirchen im Muehlkreis	AT	Upper Austria	48.483	13.810	1
+Homec		SI	Municipality of Domžale	46.183	14.600	1
+Ḩoseynābād-e Latkā		IR	Hamadan Province	35.023	48.585	1
+Horbanivka		UA	Poltava	49.554	34.489	1
+Horní Ředice		CZ	Pardubice Region	50.077	15.959	1
+Hörvik		SE	Blekinge	56.042	14.762	1
+Hörvik	Hoervik	SE	Blekinge	56.042	14.762	1
+Hopetoun		AU	Western Australia	-33.951	120.126	1
+Holovanivsk		UA	Kirovohrad	48.361	30.395	1
+Hopetoun Park		AU	Victoria	-37.693	144.501	1
+Horrweiler		DE	Rheinland-Pfalz	49.900	7.967	1
+Horcajo de los Montes		ES	Castille-La Mancha	39.327	-4.652	1
+Horbachevo-Mykhailivka		UA	Donetsk	47.852	38.010	1
+Horonhlab		UA	Zakarpattia	48.311	22.362	1
+Höflein an der Donau		AT	Lower Austria	48.350	16.275	1
+Höflein an der Donau	Hoeflein an der Donau	AT	Lower Austria	48.350	16.275	1
+Hörmsdorf		AT	Styria	46.693	15.263	1
+Hörmsdorf	Hoermsdorf	AT	Styria	46.693	15.263	1
+Houtkerque		FR	Hauts-de-France	50.877	2.596	1
+Howe		US	Oklahoma	34.951	-94.637	1
+Howard		US	South Dakota	44.011	-97.527	1
+Honoria		PE	Huánuco Department	-8.769	-74.709	1
+Hontoria del Pinar		ES	Castille and León	41.848	-3.162	1
+Hořice na Šumavě		CZ	South Bohemian Region	48.766	14.178	1
+Holsbybrunn		SE	Jönköping	57.433	15.200	1
+Hohensaaten		DE	Brandenburg	52.874	14.142	1
+Hommelbrink		NL	Gelderland	52.239	5.964	1
+Horringer		GB	England	52.224	0.673	1
+Högsjö		SE	Västernorrland	62.522	17.091	1
+Horbok		UA	Zakarpattia	48.309	22.875	1
+Houtzdale		US	Pennsylvania	40.825	-78.351	1
+H̱ofit		IL	Central District	32.386	34.874	1
+Hotiza		SI	Municipality of Lendava	46.549	16.360	1
+Holguera		ES	Extremadura	39.899	-6.350	1
+Holdenstedt		DE	Saxony-Anhalt	51.476	11.446	1
+Hobson City		US	Alabama	33.621	-85.844	1
+Hodice		CZ	Vysocina	49.270	15.480	1
+Homorog		RO	Bihor County	46.831	21.746	1
+Horné Dubové		SK	Trnava Region	48.519	17.564	1
+Hora		UA	Poltava	49.540	34.572	1
+Horstermeer		NL	North Holland	52.250	5.078	1
+Holm		SE	Halland	56.739	12.855	1
+Hostěrádky-Rešov		CZ	South Moravian	49.118	16.784	1
+Hosťovce		SK	Nitra Region	48.418	18.358	1
+Holly		US	Colorado	38.052	-102.123	1
+Hondouville		FR	Normandy	49.138	1.120	1
+Hoonah		US	Alaska	58.110	-135.444	1
+Hogne		BE	Wallonia	50.249	5.280	1
+Hopland		US	California	38.973	-123.116	1
+Holmesfield		GB	England	53.295	-1.518	1
+Honnecourt-sur-Escaut		FR	Hauts-de-France	50.033	3.200	1
+Horbachi		UA	Lviv	49.594	23.908	1
+Ḩowẕ Kotī		IR	Māzandarān	36.589	51.687	1
+Holzbronn		DE	Baden-Wurttemberg	48.660	8.744	1
+Höringen		DE	Rheinland-Pfalz	49.556	7.796	1
+Höringen	Hoeringen	DE	Rheinland-Pfalz	49.556	7.796	1
+Hohen Wangelin		DE	Mecklenburg-Vorpommern	53.611	12.423	1
+Hohenstadt		DE	Baden-Wurttemberg	48.544	9.664	1
+Hodoș		RO	Bihor County	47.225	21.985	1
+Houverath		DE	North Rhine-Westphalia	50.542	6.902	1
+Högsäter		SE	Värmland	59.900	11.983	1
+Högsäter	Hoegsaeter	SE	Värmland	59.900	11.983	1
+Homecroft		US	Indiana	39.670	-86.131	1
+Holzem		LU	Capellen	49.616	5.990	1
+Hojagala		TM	Balkan	38.252	56.810	1
+Hostetter		US	Pennsylvania	40.266	-79.398	1
+Hommarting		FR	Grand Est	48.739	7.144	1
+Horní Podluží		CZ	Ústí nad Labem Region	50.881	14.546	1
+Hopang		MM	Shan State	23.425	98.752	1
+Hopeland		US	Pennsylvania	40.234	-76.262	1
+Hot Springs		US	Virginia	38.000	-79.832	1
+Holčovice		CZ	Moravian-Silesian Region	50.156	17.493	1
+Horstedt		DE	Schleswig-Holstein	54.525	9.067	1
+Hoenderloo		NL	Gelderland	52.117	5.879	1
+Hommes		FR	Centre-Val de Loire	47.426	0.296	1
+Howard		US	Colorado	38.449	-105.835	1
+Hořín		CZ	Central Bohemia	50.345	14.464	1
+Hosman		RO	Sibiu County	45.833	24.430	1
+Howard		US	Pennsylvania	41.014	-77.658	1
+Hohenbucko		DE	Brandenburg	51.767	13.467	1
+Horbach		DE	Rheinland-Pfalz	50.373	7.853	1
+Hopetoun		AU	Victoria	-35.727	142.366	1
+Holycross		IE	Munster	52.640	-7.863	1
+Hospers		US	Iowa	43.072	-95.904	1
+Holdingford		US	Minnesota	45.731	-94.470	1
+Horseshoe Bay		AU	Queensland	-19.118	146.860	1
+Horcajo de las Torres		ES	Castille and León	41.065	-5.091	1
+Höchstenbach		DE	Rheinland-Pfalz	50.634	7.745	1
+Hombrechtikon / Bochslen		CH	Zurich	47.254	8.776	1
+Hochstätten		DE	Rheinland-Pfalz	49.767	7.833	1
+Honorata		UA	Odesa	47.817	29.434	1
+Hollow Rock		US	Tennessee	36.038	-88.274	1
+Hombrechtikon / Grossacher		CH	Zurich	47.251	8.777	1
+Hopfgarten		DE	Thuringia	50.986	11.223	1
+Houchin		FR	Hauts-de-France	50.482	2.620	1
+Hoßkirch		DE	Baden-Wurttemberg	47.950	9.450	1
+Hohenölsen		DE	Thuringia	50.742	12.086	1
+Hohenölsen	Hohenoelsen	DE	Thuringia	50.742	12.086	1
+Horní Blatná		CZ	Carlsbad Region	50.390	12.771	1
+Horsarrieu		FR	New Aquitaine	43.683	-0.597	1
+Holderbank		CH	Solothurn	47.333	7.753	1
+Högsjö		SE	Södermanland	59.027	15.669	1
+Högsjö	Hoegsjoe	SE	Södermanland	59.027	15.669	1
+Hofkirchen		AT	Styria	47.232	15.878	1
+Horseshoe Bend		US	Idaho	43.915	-116.198	1
+Hořiněves		CZ	Hradec Králové Region	50.310	15.767	1
+Hostašovice		CZ	Moravian-Silesian Region	49.534	17.997	1
+Hosín		CZ	South Bohemian Region	49.037	14.476	1
+Holzhausen		AT	Upper Austria	48.223	14.097	1
+Houeillès		FR	New Aquitaine	44.196	0.034	1
+Homborsund		NO	Agder	58.268	8.511	1
+Hohen Viecheln		DE	Mecklenburg-Vorpommern	53.785	11.511	1
+Hot Sulphur Springs		US	Colorado	40.073	-106.103	1
+Hottenbach		DE	Rheinland-Pfalz	49.825	7.298	1
+Hollister		US	North Carolina	36.256	-77.936	1
+Hoffman		US	Minnesota	45.829	-95.792	1
+Horstdorf		DE	Saxony-Anhalt	51.820	12.429	1
+Holzen		DE	Lower Saxony	51.933	9.667	1
+Houx		FR	Centre-Val de Loire	48.567	1.618	1
+Hohenberg-Krusemark		DE	Saxony-Anhalt	52.725	11.947	1
+Hometown		US	West Virginia	38.533	-81.861	1
+Horní Police		CZ	Liberec Region	50.704	14.404	1
+Hottviller		FR	Grand Est	49.077	7.361	1
+Horpaz		RO	Iași County	47.108	27.548	1
+Hok		SE	Jönköping	57.515	14.277	1
+Hollebeke		BE	Flanders	50.805	2.937	1
+Horta (San Antonio de Horta)		MX	Guanajuato	20.627	-101.510	1
+Howden		AU	Tasmania	-43.025	147.294	1
+Hošťálkovy		CZ	Moravian-Silesian Region	50.112	17.600	1
+Holoborodka		UA	Poltava	50.254	32.576	1
+Holoborodkivske		UA	Poltava	49.489	35.095	1
+Hopton		GB	England	52.373	0.927	1
+Hoyt		US	Kansas	39.248	-95.706	1
+Hořátev		CZ	Central Bohemia	50.150	15.040	1
+Horní Dunajovice		CZ	South Moravian	48.950	16.162	1
+Honguemare-Guenouville		FR	Normandy	49.370	0.811	1
+Hosford		US	Florida	30.387	-84.799	1
+Hondainville		FR	Hauts-de-France	49.341	2.302	1
+Hoting		SE	Jämtland	64.114	16.206	1
+Hopewell Cape		CA	New Brunswick	45.848	-64.576	1
+Hopwas		GB	England	52.642	-1.742	1
+Horno de Cal		MX	Querétaro	20.901	-99.920	1
+Hörsingen		DE	Saxony-Anhalt	52.279	11.155	1
+Hörsingen	Hoersingen	DE	Saxony-Anhalt	52.279	11.155	1
+Hökerum		SE	Västra Götaland	57.841	13.284	1
+Hökerum	Hoekerum	SE	Västra Götaland	57.841	13.284	1
+Houtem		BE	Flanders	51.011	2.609	1
+Holthausen		DE	North Rhine-Westphalia	51.594	6.904	1
+Homps		FR	Occitanie	43.268	2.720	1
+Horná Mičiná		SK	Banská Bystrica Region	48.699	19.214	1
+Hoyday		UA	Mykolaiv	47.979	30.451	1
+Horní Dubenky		CZ	Vysocina	49.260	15.317	1
+Hörup		DE	Schleswig-Holstein	54.743	9.102	1
+Hörup	Hoerup	DE	Schleswig-Holstein	54.743	9.102	1
+Holme		GB	England	52.476	-0.245	1
+Horezu		RO	Olt	44.470	23.960	1
+Hornersville		US	Missouri	36.042	-90.114	1
+Honeymoon Bay		CA	British Columbia	48.817	-124.167	1
+Holden Beach		US	North Carolina	33.914	-78.304	1
+Hospital		IE	Munster	52.473	-8.431	1
+Hohenaltheim		DE	Bavaria	48.784	10.535	1
+Hořepník		CZ	Vysocina	49.513	15.106	1
+Houtskär		FI	Southwest Finland	60.223	21.372	1
+Houtskär	Houtskaer	FI	Southwest Finland	60.223	21.372	1
+Hopedale		CA	Newfoundland and Labrador	55.467	-60.203	1
+Holme		NO	Vestland	59.651	5.161	1
+Hoort		DE	Mecklenburg-Vorpommern	53.482	11.360	1
+Horby		UA	Poltava	49.434	33.061	1
+Howard		US	Kansas	37.470	-96.264	1
+Hoštice-Heroltice		CZ	South Moravian	49.287	17.061	1
+Hornos		ES	Andalusia	37.887	-3.189	1
+Horní Třešňovec		CZ	Pardubice Region	49.939	16.603	1
+Holland		US	Indiana	38.246	-87.036	1
+Hooversville		US	Pennsylvania	40.147	-78.912	1
+Hoddles Creek		AU	Victoria	-37.833	145.583	1
+Holactun		MX	Yucatán	20.877	-89.329	1
+Hotăroasa		RO	Gorj County	44.823	23.283	1
+Houtaing		BE	Wallonia	50.638	3.682	1
+Hommerts		NL	Friesland	52.980	5.650	1
+Horbky		UA	Zakarpattia	48.152	23.185	1
+Hopkinton		US	Iowa	42.344	-91.248	1
+Ḩoseyn Mashlūsh		IR	Khuzestan	31.891	48.377	1
+Holland		US	Vermont	44.969	-72.003	1
+Hovuni		AM	Shirak	40.871	43.798	1
+Hollis Crossroads		US	Alabama	33.524	-85.637	1
+Hopkins		US	Michigan	42.624	-85.760	1
+Holcomb		US	Missouri	36.399	-90.024	1
+Hoytsville		US	Utah	40.874	-111.380	1
+Hopkins Park		US	Illinois	41.063	-87.625	1
+Hodișu		RO	Cluj County	46.909	22.913	1
+Holcomb		US	Mississippi	33.761	-89.976	1
+Hohenziatz		DE	Saxony-Anhalt	52.181	12.050	1
+Horia		RO	Botoșani County	48.122	26.975	1
+Hondol		RO	Hunedoara County	45.987	22.986	1
+Horní Bojanovice		CZ	South Moravian	48.950	16.800	1
+Hotedršica		SI	Logatec	45.930	14.142	1
+Hospital Propiedad (Dos Estrellas)		MX	México	19.423	-99.948	1
+Hovea		AU	Western Australia	-31.883	116.100	1
+Holiday Hills		US	Illinois	42.290	-88.225	1
+Horní Lhota		CZ	Moravian-Silesian Region	49.853	18.068	1
+Höfen		AT	Upper Austria	48.151	13.128	1
+Höfen	Hoefen	AT	Upper Austria	48.151	13.128	1
+Honcharne		UA	Sevastopol City	44.466	33.700	1
+Hovit		AM	Shirak	40.769	43.995	1
+Houdemont		BE	Wallonia	49.719	5.584	1
+Hovin		NO	Trøndelag	63.106	10.224	1
+Hohengandern		DE	Thuringia	51.373	9.948	1
+Hope		CA	Quebec	48.042	-65.187	1
+Hollesley		GB	England	52.050	1.431	1
+Hohen-Sülzen		DE	Rheinland-Pfalz	49.619	8.226	1
+Hose		GB	England	52.857	-0.904	1
+Honeoye		US	New York	42.790	-77.517	1
+Horăști		RO	Gorj County	44.786	23.014	1
+Hontanx		FR	New Aquitaine	43.825	-0.273	1
+Hofstätten an der Raab		AT	Styria	47.075	15.745	1
+Hofstätten an der Raab	Hofstaetten an der Raab	AT	Styria	47.075	15.745	1
+Horntown		US	Virginia	37.970	-75.464	1
+Horslunde		DK	Zealand	54.912	11.216	1
+Hoffman		US	North Carolina	35.032	-79.548	1
+Holmbury St Mary		GB	England	51.187	-0.410	1
+Hombrechtikon / Eichberg		CH	Zurich	47.250	8.772	1
+Horbach		DE	Rheinland-Pfalz	49.333	7.650	1
+Horn		AU	Queensland	-10.606	142.282	1
+Horní Domaslavice		CZ	Moravian-Silesian Region	49.696	18.459	1
+Hohenzieritz		DE	Mecklenburg-Vorpommern	53.442	13.098	1
+Hot Springs		US	North Carolina	35.893	-82.831	1
+Hokah		US	Minnesota	43.759	-91.347	1
+Hostert		LU	Luxembourg	49.657	6.233	1
+Hostre		UA	Donetsk	47.992	37.403	1
+Houdancourt		FR	Hauts-de-France	49.344	2.640	1
+Howells		US	Nebraska	41.725	-97.003	1
+Höch		AT	Salzburg	47.367	13.383	1
+Höch	Hoech	AT	Salzburg	47.367	13.383	1
+Holcá		MX	Yucatán	21.091	-88.269	1
+Houlka		US	Mississippi	34.038	-89.022	1
+Hollenstein an der Ybbs		AT	Lower Austria	47.803	14.773	1
+Hollyvilla		US	Kentucky	38.094	-85.746	1
+Horyslavtsi		UA	Poltava	49.201	33.335	1
+Hohen Sprenz		DE	Mecklenburg-Vorpommern	53.911	12.195	1
+Horn		SE	Västmanland	59.500	16.283	1
+Hot Springs		US	Montana	47.609	-114.669	1
+Holland		US	Arkansas	35.171	-92.274	1
+Holly Grove		US	Arkansas	34.596	-91.200	1
+Hollins		US	Alabama	33.118	-86.144	1
+Hoofdplaat		NL	Zeeland	51.369	3.663	1
+Holsthum		DE	Rheinland-Pfalz	49.894	6.413	1
+Horn		SE	Östergötland	57.900	15.833	1
+Horní Bělá		CZ	Plzeň Region	49.889	13.264	1
+Horní Lhota		CZ	Zlín	49.154	17.804	1
+Horodiștea		RO	Iași County	47.353	26.910	1
+Horst		DE	Mecklenburg-Vorpommern	53.882	11.992	1
+Holdița		RO	Suceava	47.255	25.699	1
+Holín		CZ	Hradec Králové Region	50.452	15.321	1
+Homer		US	Nebraska	42.322	-96.489	1
+Horodeshchyne		UA	Donetsk	48.699	37.469	1
+Hollenfels		LU	Mersch	49.713	6.051	1
+Horpmaal		BE	Flanders	50.760	5.335	1
+Hoelbeek		BE	Flanders	50.872	5.559	1
+Hohenfinow		DE	Brandenburg	52.813	13.925	1
+Hooven		US	Ohio	39.178	-84.759	1
+Hour		BE	Wallonia	50.161	5.039	1
+Holzbach		DE	Rheinland-Pfalz	49.950	7.533	1
+Hoboken		US	Georgia	31.181	-82.135	1
+Hochheim		DE	Thuringia	50.959	10.999	1
+Horsfield Bay		AU	New South Wales	-33.492	151.301	1
+Hodivoaia		RO	Giurgiu County	43.903	25.794	1
+Hohenzell		AT	Upper Austria	48.194	13.542	1
+Hospozín		CZ	Central Bohemia	50.307	14.172	1
+Hoyershausen		DE	Lower Saxony	52.019	9.753	1
+Horní Věstonice		CZ	South Moravian	48.875	16.626	1
+Hoghton		GB	England	53.735	-2.588	1
+Hoholeve		UA	Poltava	49.818	34.177	1
+Horbelev		DK	Zealand	54.823	12.058	1
+Hontiv Yar		UA	Kharkiv	49.818	35.578	1
+Holonga		TO	Tongatapu	-21.193	-175.143	1
+Holiday Beach		US	Texas	28.169	-97.010	1
+Horní Kruty		CZ	Central Bohemia	49.919	14.960	1
+Hohen Pritz		DE	Mecklenburg-Vorpommern	53.629	11.892	1
+Hombourg		FR	Grand Est	49.297	6.343	1
+Horton Bay		US	Michigan	45.284	-85.079	1
+Hotemaže		SI	Municipality of Šenčur	46.281	14.421	1
+Hobardzi		AM	Lori	40.960	44.495	1
+Honnechy		FR	Hauts-de-France	50.069	3.471	1
+Houghton		AU	South Australia	-34.829	138.762	1
+Hoyleton		US	Illinois	38.442	-89.274	1
+Honomu		US	Hawaii	19.873	-155.111	1
+Honduras de la Sierra		MX	Chiapas	15.589	-92.476	1
+Hohengœft		FR	Grand Est	48.661	7.474	1
+Horní Dvořiště		CZ	South Bohemian Region	48.604	14.406	1
+Hohenbrugg an der Raab		AT	Styria	46.949	16.071	1
+Hodister		BE	Wallonia	50.201	5.495	1
+Houston Acres		US	Kentucky	38.214	-85.614	1
+Honeywood		AU	Tasmania	-42.726	147.280	1
+Horný Lieskov		SK	Trenčín Region	49.065	18.436	1
+Hollenthon		AT	Lower Austria	47.589	16.261	0
+Hormigos		ES	Castille-La Mancha	40.098	-4.445	0
+Horath		DE	Rheinland-Pfalz	49.811	6.986	0
+Honigsee		DE	Schleswig-Holstein	54.228	10.188	0
+Hofamt Priel		AT	Lower Austria	48.196	15.077	0
+Hollersbach im Pinzgau		AT	Salzburg	47.277	12.423	0
+Högel		DE	Schleswig-Holstein	54.650	9.067	0
+Hope Town		BS	Hope Town	26.539	-76.957	0
+Högsdorf		DE	Schleswig-Holstein	54.252	10.616	0
+Hoyos del Espino		ES	Castille and León	40.356	-5.175	0
+Hohenau an der Raab		AT	Styria	47.300	15.550	0
+Hochborn		DE	Rheinland-Pfalz	49.724	8.201	0
+Hohenhorn		DE	Schleswig-Holstein	53.476	10.365	0
+Hormilla		ES	La Rioja	42.438	-2.774	0
+Hontanaya		ES	Castille-La Mancha	39.716	-2.835	0
+Holstenniendorf		DE	Schleswig-Holstein	54.042	9.348	0
+Hovden		NO	Agder	59.560	7.357	0
+Höchstberg		DE	Rheinland-Pfalz	50.250	7.000	0
+Höchstberg	Hoechstberg	DE	Rheinland-Pfalz	50.250	7.000	0
+Hopârta		RO	Alba County	46.321	23.872	0
+Högersdorf		DE	Schleswig-Holstein	53.921	10.282	0
+Holzgau		AT	Tyrol	47.260	10.344	0
+Hontalbilla		ES	Castille and León	41.346	-4.121	0
+Hohenfels-Essingen		DE	Rheinland-Pfalz	50.250	6.733	0
+Hohenfelden		DE	Thuringia	50.879	11.161	0
+Hohenöllen		DE	Rheinland-Pfalz	49.617	7.633	0
+Horn		DE	Rheinland-Pfalz	50.045	7.543	0
+Hongos		PE	Lima region	-12.811	-75.765	0
+Hohenleimbach		DE	Rheinland-Pfalz	50.417	7.067	0
+Holzbunge		DE	Schleswig-Holstein	54.380	9.706	0
+Hoyocasero		ES	Castille and León	40.399	-4.975	0
+Horbruch		DE	Rheinland-Pfalz	49.883	7.233	0
+Horton		GB	England	51.558	-2.353	0
+Hollingstedt		DE	Schleswig-Holstein	54.290	9.225	0
+Höhndorf		DE	Schleswig-Holstein	54.370	10.372	0
+Hoppstädten		DE	Rheinland-Pfalz	49.700	7.533	0
+Hollym		GB	England	53.704	0.040	0
+Hoffeld		DE	Rheinland-Pfalz	50.367	6.817	0
+Hof bei Straden		AT	Styria	46.800	15.933	0
+Hömberg		DE	Rheinland-Pfalz	50.333	7.783	0
+Horhausen		DE	Rheinland-Pfalz	50.367	7.900	0
+Holzsußra		DE	Thuringia	51.283	10.683	0
+Hohentauern		AT	Styria	47.433	14.483	0
+Horea		RO	Alba County	46.502	22.950	0
+Hollnich		DE	Rheinland-Pfalz	50.067	7.483	0
+Hontanares de Eresma		ES	Castille and León	40.983	-4.204	0
+Horschbach		DE	Rheinland-Pfalz	49.589	7.526	0
+Holzkirch		DE	Baden-Wurttemberg	48.531	9.995	0
+Hoyales de Roa		ES	Castille and León	41.659	-3.862	0
+Hontoria de Valdearados		ES	Castille and León	41.745	-3.520	0
+Hochscheid		DE	Rheinland-Pfalz	49.883	7.217	0
+Hodorf		DE	Schleswig-Holstein	53.901	9.430	0
+Hotham		GB	England	53.796	-0.643	0
+Hontoba		ES	Castille-La Mancha	40.454	-3.039	0
+Hodoš		SI	Municipality of Hodoš	46.822	16.326	0
+Hopfgarten in Defereggen		AT	Tyrol	46.919	12.536	0
+Hohenthurn		AT	Carinthia	46.558	13.660	0
+Hoverberg		SE	Jämtland	62.814	14.447	0
+Hollenegg		AT	Styria	46.791	15.213	0
+Hockweiler		DE	Rheinland-Pfalz	49.703	6.692	0
+Honerath		DE	Rheinland-Pfalz	50.383	6.900	0
+Horcajo de Montemayor		ES	Castille and León	40.423	-5.894	0
+Hosten		DE	Rheinland-Pfalz	49.900	6.617	0
+Hornbek		DE	Schleswig-Holstein	53.559	10.648	0
+Holt		DE	Schleswig-Holstein	54.817	9.150	0
+Hormilleja		ES	La Rioja	42.456	-2.732	0
+Hörschhausen		DE	Rheinland-Pfalz	50.250	6.933	0
+Hörschhausen	Hoerschhausen	DE	Rheinland-Pfalz	50.250	6.933	0
+Holtby		GB	England	53.979	-0.973	0
+Hoffeld		DE	Schleswig-Holstein	54.190	9.991	0
+Hohenwarte		DE	Thuringia	50.600	11.483	0
+Hornsömmern		DE	Thuringia	51.217	10.817	0
+Hov		FO	Suðuroy	61.507	-6.760	0
+Hontanar		ES	Castille-La Mancha	39.613	-4.497	0
+Hontoria de la Cantera		ES	Castille and León	42.189	-3.643	0
+Hörscheid		DE	Rheinland-Pfalz	50.217	6.867	0
+Horperath		DE	Rheinland-Pfalz	50.250	6.950	0
+Hontangas		ES	Castille and León	41.582	-3.796	0
+Hortigüela		ES	Castille and León	42.068	-3.426	0
+Honrubia de la Cuesta		ES	Castille and León	41.510	-3.705	0
+Hornillos de Cerrato		ES	Castille and León	41.988	-4.272	0
+Hontoria de Cerrato		ES	Castille and León	41.911	-4.442	0
+Hoyorredondo		ES	Castille and León	40.463	-5.411	0
+Hontecillas		ES	Castille-La Mancha	39.700	-2.183	0
+Hörsten		DE	Schleswig-Holstein	54.226	9.580	0
+Hornos de Moncalvillo		ES	La Rioja	42.392	-2.586	0
+Hooge		DE	Schleswig-Holstein	54.570	8.548	0
+Holm		DE	Schleswig-Holstein	54.833	8.867	0
+Hoz de Jaca		ES	Aragon	42.690	-0.306	0
+Hövede		DE	Schleswig-Holstein	54.245	9.294	0
+Hövede	Hoevede	DE	Schleswig-Holstein	54.245	9.294	0
+Hontanas		ES	Castille and León	42.313	-4.045	0
+Hornillos del Camino		ES	Castille and León	42.339	-3.926	0
+Hommerdingen		DE	Rheinland-Pfalz	49.917	6.317	0
+Hohenfelde		DE	Schleswig-Holstein	53.630	10.479	0
+Hoyos de Miguel Muñoz		ES	Castille and León	40.392	-5.067	0
+Hombrados		ES	Castille-La Mancha	40.801	-1.686	0
+Horbach		DE	Rheinland-Pfalz	49.817	7.517	0
+Hoyos del Collado		ES	Castille and León	40.359	-5.200	0
+Hornillos de Cameros		ES	La Rioja	42.210	-2.420	0
+Höfling		AT	Lower Austria	48.054	15.037	0
+Höfling	Hoefling	AT	Lower Austria	48.054	15.037	0
+Hobicha Bada		ET	South Ethiopia Regional State	6.765	37.875	0
+Hoboksar		CN	Xinjiang	46.795	85.727	0
+Hobonio		ID	East Nusa Tenggara	-8.787	121.126	0
+Hobor		CN	Inner Mongolia	41.272	112.627	0
+Hochburg-Ach		AT	Upper Austria	48.130	12.877	0
+Hochheim		DE	Thuringia	51.017	10.667	0
+Hochleithen		AT	Lower Austria	48.453	16.531	0
+Hodi		ID	East Nusa Tenggara	-9.713	119.255	0
+Hoelea		ID	East Nusa Tenggara	-8.216	123.741	0
+Hoenam		KR	North Chungcheong	36.444	127.580	0
+Hoh Ereg		CN	Inner Mongolia	41.096	111.441	0
+Hohawungo		ID	East Nusa Tenggara	-9.532	119.024	0
+Hohenroth		DE	Bavaria	50.317	10.183	0
+Hohentannen		CH	Thurgau	47.509	9.225	0
+Hohne		DE	Lower Saxony	52.587	10.376	0
+Hohnstorf		DE	Lower Saxony	53.359	10.560	0
+Hoi		ID	East Nusa Tenggara	-9.815	124.434	0
+Hoit Taria		CN	Qinghai	37.352	96.750	0
+Hokksund		NO	Buskerud	59.771	9.910	0
+Hokor		ID	East Nusa Tenggara	-8.735	122.244	0
+Hol		NO	Buskerud	60.615	8.294	0
+Holboo		MN	Dzabkhan	48.589	95.433	0
+Holenberg		DE	Lower Saxony	51.917	9.583	0
+Hollenbek		DE	Schleswig-Holstein	53.591	10.820	0
+Holmpton		GB	England	53.688	0.066	0
+Holoriang		ID	East Nusa Tenggara	-8.273	123.399	0
+Holovyn		UA	Rivne Oblast	50.894	26.291	0
+Holt		CN	Inner Mongolia	44.433	119.200	0
+Holt		GB	Wales	53.067	-2.883	0
+Holte		DK	Capital Region	55.817	12.467	0
+Holwick		GB	England	54.636	-2.144	0
+Holzerath		DE	Rheinland-Pfalz	49.680	6.761	0
+Holzheim		DE	Bavaria	48.611	10.948	0
+Hombakaripit		ID	East Nusa Tenggara	-9.521	119.033	0
+Homberg		DE	Rheinland-Pfalz	49.650	7.517	0
+Homberg		DE	Rheinland-Pfalz	50.642	8.106	0
+Homeyo		ID	Central Papua	-3.663	136.469	0
+Hong		NG	Adamawa	10.233	12.928	0
+Hongcao		CN	Guangdong	22.827	115.379	0
+Hongchang		CN	Guangdong	23.119	116.311	0
+Hongcheng		CN	Hubei	29.843	112.889	0
+Hongde		CN	Gansu	36.741	107.184	0
+Hongdu		CN	Guizhou	28.963	108.313	0
+Hongdun		CN	Fujian	26.978	117.666	0
+Hongdun		CN	Xinjiang	47.724	88.218	0
+Honggangshan		CN	Hubei	29.519	114.869	0
+Hongge’ertu		CN	Inner Mongolia	41.695	113.152	0
+Honggor		CN	Inner Mongolia	44.692	112.206	0
+Hongguan		CN	Guangdong	22.452	111.145	0
+Hongguang		CN	Heilongjiang	46.344	126.287	0
+Hongguang		CN	Heilongjiang	46.424	126.968	0
+Hongguang		CN	Heilongjiang	48.808	130.511	0
+Hongguang		CN	Jiangsu	32.063	120.106	0
+Honghai		CN	Liaoning	40.241	122.112	0
+Honghe		CN	Ningxia	35.767	106.700	0
+Honghualiangzi		CN	Inner Mongolia	48.113	123.246	0
+Honghuatao		CN	Hubei	30.515	111.403	0
+Honghua’erji		CN	Inner Mongolia	48.271	119.980	0
+Honghuxiang		CN	Jiangxi	28.220	116.918	0
+Hongjia		CN	Zhejiang	28.614	121.413	0
+Hongjiaguan		CN	Hunan	29.477	110.167	0
+Hongjiang		CN	Jiangxi	27.620	114.393	0
+Hongjiazui		CN	Jiangxi	28.699	116.658	0
+Hongkeli		CN	Heilongjiang	46.575	129.843	0
+Honglai		CN	Fujian	25.079	118.516	0
+Honglan		CN	Jiangsu	31.607	118.980	0
+Honglin		CN	Anhui	30.980	118.982	0
+Hongling		CN	Guangdong	24.471	113.957	0
+Hongliuwan		CN	Gansu	39.632	94.337	0
+Honglong		CN	Anhui	30.499	119.004	0
+Honglu		CN	Fujian	25.706	119.314	0
+Hongmao		CN	Hainan	19.026	109.665	0
+Hongmei		CN	Guangdong	22.994	113.604	0
+Hongmen		CN	Jiangxi	27.492	116.711	0
+Hongmiao		CN	Jiangsu	32.225	118.920	0
+Hongmiao		CN	Shaanxi	32.864	106.914	0
+Hongnijing		CN	Xinjiang	41.388	109.808	0
+Hongnong		KR	Jeollanam-do	35.396	126.445	0
+Hongor		MN	Sühbaatar	45.135	113.684	0
+Hongpan		CN	Inner Mongolia	41.405	112.776	0
+Hongping		CN	Hubei	31.669	110.424	0
+Hongqi		CN	Guangdong	22.148	113.343	0
+Hongqi		CN	Hainan	19.820	110.506	0
+Hongqi		CN	Heilongjiang	45.212	130.925	0
+Hongqi		CN	Heilongjiang	45.810	130.869	0
+Hongqi		CN	Heilongjiang	46.501	126.571	0
+Hongqi		CN	Heilongjiang	47.032	124.673	0
+Hongqi		CN	Heilongjiang	47.237	130.191	0
+Hongqi		CN	Heilongjiang	49.066	127.158	0
+Hongqi		CN	Henan	35.297	113.906	0
+Hongqi		CN	Hubei	30.606	114.432	0
+Hongqi		CN	Liaoning	40.141	123.876	0
+Hongqi		CN	Xinjiang	41.442	82.861	0
+Hongqi Yingzi		CN	Liaoning	40.334	123.437	0
+Hongqiao		CN	Jiangxi	28.249	117.684	0
+Hongqiao		CN	Xinjiang	44.432	84.672	0
+Hongqiao		CN	Zhejiang	28.221	121.029	0
+Hongqiao		CN	Zhejiang	30.989	119.985	0
+Hongshan		CN	Fujian	24.746	116.515	0
+Hongshan		CN	Fujian	25.278	118.591	0
+Hongshan		CN	Fujian	25.495	116.103	0
+Hongshan		CN	Fujian	26.078	119.271	0
+Hongshan		CN	Guangdong	23.103	113.466	0
+Hongshan		CN	Guangdong	25.255	113.593	0
+Hongshan		CN	Heilongjiang	47.976	129.022	0
+Hongshan		CN	Hubei	30.770	115.650	0
+Hongshan		CN	Jiangsu	31.485	120.492	0
+Hongshanyao		CN	Gansu	38.300	101.600	0
+Hongshanzui		CN	Hubei	32.455	111.660	0
+Hongsheng		CN	Heilongjiang	46.333	123.312	0
+Hongshi		CN	Chongqing	30.988	109.024	0
+Hongshi		CN	Jilin	42.956	127.101	0
+Hongshui		CN	Gansu	38.425	100.793	0
+Hongshuiquan		CN	Qinghai	36.464	101.882	0
+Hongshunli		CN	Tianjin	39.158	117.188	0
+Hongsi		CN	Guizhou	28.722	108.114	0
+Hongsihu		CN	Gansu	38.897	101.169	0
+Hongsipu		CN	Ningxia	37.399	106.060	0
+Hongtang		CN	Fujian	24.714	118.195	0
+Hongtang		CN	Jiangxi	27.905	114.289	0
+Hongtang		CN	Jiangxi	28.358	117.017	0
+Hongtang		CN	Zhejiang	29.952	121.506	0
+Hongtian		CN	Fujian	25.857	117.249	0
+Hongtoushan		CN	Liaoning	41.995	124.505	0
+Hongtu		CN	Heilongjiang	51.624	124.147	0
+Hongtu		CN	Hubei	30.264	109.907	0
+Hongwansi		CN	Gansu	38.835	99.599	0
+Hongwei		CN	Fujian	26.169	118.996	0
+Hongwei		CN	Heilongjiang	47.219	124.912	0
+Hongwei		CN	Heilongjiang	51.977	123.652	0
+Hongxi		CN	Yunnan	24.145	103.320	0
+Hongxi		CN	Zhejiang	30.911	120.838	0
+Hongxing		CN	Fujian	25.994	118.837	0
+Hongxing		CN	Heilongjiang	45.274	130.960	0
+Hongxing		CN	Heilongjiang	45.566	127.111	0
+Hongxing		CN	Heilongjiang	46.294	126.204	0
+Hongxing		CN	Heilongjiang	47.951	125.225	0
+Hongxingqiao		CN	Zhejiang	30.923	119.869	0
+Hongyan		CN	Inner Mongolia	49.510	124.974	0
+Hongyan		CN	Jiangxi	29.040	117.463	0
+Hongyang		CN	Guangdong	23.431	116.214	0
+Hongyansi		CN	Hubei	30.550	109.903	0
+Hongyanxi		CN	Hunan	29.286	109.633	0
+Hongyazi		CN	Gansu	39.154	99.302	0
+Hongyi		CN	Jiangxi	29.624	115.199	0
+Hongyuan		CN	Jiangxi	29.322	117.150	0
+Hongzhuangyang		CN	Henan	33.731	113.517	0
+Hong’an Chengguanzhen		CN	Hubei	31.362	114.637	0
+Hook		GB	England	53.721	-0.849	0
+Hoolt		MN	Övörhangay	45.533	102.983	0
+Hope under Dinmore		GB	England	52.183	-2.717	0
+Hopen		NO	Møre og Romsdal	63.465	8.014	0
+Hopetown		ZA	Northern Cape	-29.625	24.085	0
+Hoppegarten		DE	Brandenburg	52.517	13.667	0
+Hopsten		DE	North Rhine-Westphalia	52.382	7.602	0
+Hoque		AO	Huíla	-14.663	13.898	0
+Hor		CN	Qinghai	35.232	100.987	0
+Horad Krychaw		BY	Mogilev	53.699	31.714	0
+Horcajo de la Sierra		ES	Madrid	41.067	-3.585	0
+Horcajuelo de la Sierra		ES	Madrid	41.060	-3.546	0
+Horgo		MN	Arkhangai Province	48.160	99.876	0
+Horka		DE	Saxony	51.300	14.900	0
+Horn-Bad Meinberg		DE	North Rhine-Westphalia	51.886	8.962	0
+Hornindal		NO	Møre og Romsdal	61.969	6.524	0
+Horodyshche		UA	Volyn	50.582	25.082	0
+Horowura		ID	East Nusa Tenggara	-8.316	123.220	0
+Horsley		GB	England	54.983	-1.850	0
+Horta de Sant Joan		ES	Catalonia	40.950	0.317	0
+Hostenbach		DE	Saarland	49.264	6.814	0
+Hot		TH	Chiang Mai	18.193	98.610	0
+Hotamış		TR	Konya	37.640	33.319	0
+Hotont		MN	Arkhangai Province	47.363	102.468	0
+Houbai		CN	Jiangsu	31.808	119.179	0
+Houcun		CN	Shanxi	35.417	111.351	0
+Hougang		CN	Hubei	30.517	112.384	0
+Hougang		CN	Jiangsu	32.687	120.254	0
+Hougaoshizhuang		CN	Shanxi	39.827	112.080	0
+Houghton Regis		GB	England	51.904	-0.521	0
+Hougong		CN	Shanxi	35.358	111.398	0
+Houhu		CN	Hubei	30.660	114.326	0
+Houinvigue		BJ	Ouémé	6.886	2.481	0
+Houji		CN	Henan	33.670	113.705	0
+Houjia		CN	Fujian	26.037	118.549	0
+Houjia		CN	Shaanxi	34.165	108.181	0
+Houjia		CN	Shandong	37.020	122.090	0
+Houjiachuan		CN	Gansu	35.493	105.220	0
+Houjiagang		CN	Jiangxi	29.523	116.847	0
+Houjie		CN	Guangdong	22.945	113.656	0
+Houk		FM	Chuuk	6.689	149.299	0
+Houkou		CN	Hubei	30.625	113.140	0
+Houmen		CN	Guangdong	22.814	115.154	0
+Houping		CN	Hubei	31.744	111.222	0
+Houping		CN	Hunan	29.067	110.321	0
+Houren		CN	Zhejiang	29.269	119.392	0
+Housan		CN	Heilongjiang	46.925	126.352	0
+Housuo		CN	Shanxi	39.311	112.844	0
+Houtian		CN	Jiangxi	28.465	115.791	0
+Houtou		CN	Heilongjiang	47.175	127.138	0
+Houxi		CN	Fujian	24.631	118.033	0
+Houxiang		CN	Jiangsu	32.103	119.762	0
+Houxixi		CN	Fujian	23.768	117.123	0
+Houye		CN	Chongqing	31.289	108.677	0
+Houzhai		CN	Guangdong	23.425	117.021	0
+Houzhen		CN	Shaanxi	34.260	109.508	0
+Hou’an		CN	Anhui	30.549	118.052	0
+Hou’an		CN	Hainan	18.867	110.447	0
+Hou’an		CN	Liaoning	41.704	124.214	0
+Hovd		MN	Övörhangay	44.667	102.383	0
+Hoài Ân		VN	Gia Lai	14.364	108.965	0
+Hoàng Sa		VN	Da Nang City	16.835	112.339	0
+Hòa Bình		VN	Nghệ An Province	19.264	104.472	0
+Hòa Mạc		VN	Ninh Binh	20.642	105.989	0
+Hòa Vang		VN	Da Nang City	15.988	108.139	0
+Hòn Đất		VN	An Giang	10.185	104.930	0
+Hòn Đất	Hon GJat	VN	An Giang	10.185	104.930	0
+Hóc Môn		VN	Ho Chi Minh City (HCMC)	10.889	106.595	0
+Hödrögö		MN	Dzabkhan	48.873	96.963	0
+Höhbürd		MN	Bayankhongor	46.286	100.448	0
+Höhtolgoy		MN	Uvs Province	49.280	90.910	0
+Hönningen		DE	Rheinland-Pfalz	50.467	6.950	0
+Höshigiyn-Ar		MN	Central Aimak	47.557	106.963	0
+Höshööt		MN	Arkhangai Province	48.101	102.557	0
+Höshööt		MN	Bayan-Ölgii Province	48.948	89.144	0
+Höviyn Am		MN	Bayankhongor	47.231	98.571	0
+Höviyn Am	Hoeviyn Am	MN	Bayankhongor	47.231	98.571	0
+Hövsgöl		MN	East Gobi Aymag	43.606	109.638	0
+Høylandet		NO	Trøndelag	64.629	12.302	0
+Hồ		VN	Bac Ninh	21.063	106.086	0
+Hợp Hòa		VN	Phu Tho	21.375	105.543	0

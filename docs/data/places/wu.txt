@@ -1,0 +1,625 @@
+Wuhan		CN	Hubei	30.583	114.267	13739
+Wuhan	Wu-chan	CN	Hubei	30.583	114.267	13739
+Wuhan	Wu-han-shih	CN	Hubei	30.583	114.267	13739
+Wuhan	Wuhan Shi	CN	Hubei	30.583	114.267	13739
+Wuhan	wu han	CN	Hubei	30.583	114.267	13739
+Wuhan	wu han shi	CN	Hubei	30.583	114.267	13739
+Jakarta	wu jiao wei	ID	Jakarta	-6.215	106.845	8540
+Bogotá	Wukuta	CO	Bogota D.C.	4.610	-74.082	7674
+Wuzhong		CN	Ningxia	37.987	106.201	7203
+Wuzhong	Wu-chung	CN	Ningxia	37.987	106.201	7203
+Wuzhong	Wu-chung-p'u	CN	Ningxia	37.987	106.201	7203
+Wuzhong	Wu-chung-pao	CN	Ningxia	37.987	106.201	7203
+Wuzhong	Wu-chung-shih	CN	Ningxia	37.987	106.201	7203
+Wuzhong	Wuzhong Xian	CN	Ningxia	37.987	106.201	7203
+Wuzhong	Wuzhong Zhen	CN	Ningxia	37.987	106.201	7203
+Wuzhong	wu zhong	CN	Ningxia	37.987	106.201	7203
+Wuzhong	wu zhong shi	CN	Ningxia	37.987	106.201	7203
+Wuzhong	wu zhong zhen	CN	Ningxia	37.987	106.201	7203
+Suzhou	Wu-hsien	CN	Jiangsu	31.304	120.595	6716
+Wuxi		CN	Jiangsu	31.569	120.289	4397
+Wuxi	Wu-hsi	CN	Jiangsu	31.569	120.289	4397
+Wuxi	Wu-hsi-hsien	CN	Jiangsu	31.569	120.289	4397
+Wuxi	Wu-hsi-shih	CN	Jiangsu	31.569	120.289	4397
+Wuxi	Wu-si	CN	Jiangsu	31.569	120.289	4397
+Wuxi	Wusih	CN	Jiangsu	31.569	120.289	4397
+Wuxi	Wusih-hsien	CN	Jiangsu	31.569	120.289	4397
+Wuxi	Wusihsien	CN	Jiangsu	31.569	120.289	4397
+Wuxi	Wuxi Shi	CN	Jiangsu	31.569	120.289	4397
+Wuxi	wu xi	CN	Jiangsu	31.569	120.289	4397
+Wuxi	wu xi shi	CN	Jiangsu	31.569	120.289	4397
+Ürümqi	Wu-lu-mu-ch'i	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	Wu-lu-mu-ch'i-shih	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	Wulumuqi	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	Wurumch'ih	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	wu lu mu qi	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	wu lu mu qi shi	CN	Xinjiang	43.801	87.600	4054
+Changzhou	Wu-chin	CN	Jiangsu	31.774	119.954	3291
+Changzhou	Wu-chin-hsien	CN	Jiangsu	31.774	119.954	3291
+Changzhou	Wujin	CN	Jiangsu	31.774	119.954	3291
+Changzhou	Wutsin	CN	Jiangsu	31.774	119.954	3291
+Bekasi	wu jia si	ID	West Java	-6.235	106.990	2648
+Wuhu		CN	Anhui	31.353	118.429	1598
+Wuhu	Wu-chu	CN	Anhui	31.353	118.429	1598
+Wuhu	Wu-hu-hsien	CN	Anhui	31.353	118.429	1598
+Wuhu	Wu-hu-shih	CN	Anhui	31.353	118.429	1598
+Wuhu	Wuhu Shi	CN	Anhui	31.353	118.429	1598
+Wuhu	wu hu	CN	Anhui	31.353	118.429	1598
+Wuhu	wu hu shi	CN	Anhui	31.353	118.429	1598
+Changde	Wuling	CN	Hunan	29.032	111.698	1457
+Ufa	wu fa	RU	Bashkortostan Republic	54.743	55.968	1121
+Wuchang		CN	Hubei	30.543	114.301	1102
+Wuchang	Wu-ch'ang-sheng	CN	Hubei	30.543	114.301	1102
+Wuchang	Wu-ch'ang-shih	CN	Hubei	30.543	114.301	1102
+Wuchang	Wuchang Fu	CN	Hubei	30.543	114.301	1102
+Huzhou	Wu-hsing	CN	Zhejiang	30.870	120.093	1016
+Huzhou	Wu-hsing-hsien	CN	Zhejiang	30.870	120.093	1016
+Huzhou	Wu-hsing-hsien-ch'eng	CN	Zhejiang	30.870	120.093	1016
+Huzhou	Wuhing	CN	Zhejiang	30.870	120.093	1016
+Huzhou	Wuxing	CN	Zhejiang	30.870	120.093	1016
+Huzhou	Wuxing Qu	CN	Zhejiang	30.870	120.093	1016
+Huzhou	wu xing	CN	Zhejiang	30.870	120.093	1016
+Huzhou	wu xing qu	CN	Zhejiang	30.870	120.093	1016
+Wuwei		CN	Gansu	37.927	102.632	1010
+Wuwei	Wu-wei-hsien	CN	Gansu	37.927	102.632	1010
+Wuwei	Wuwei Shi	CN	Gansu	37.927	102.632	1010
+Wuwei	wu wei	CN	Gansu	37.927	102.632	1010
+Wuwei	wu wei shi	CN	Gansu	37.927	102.632	1010
+Wuchuan		CN	Guangdong	21.457	110.766	907
+Wuchuan	wu chuan	CN	Guangdong	21.457	110.766	907
+Ulan Bator	wu lan ba tuo	MN	Ulaanbaatar	47.908	106.883	845
+Wuzhou		CN	Guangxi	23.481	111.288	762
+Wuzhou	Wu-chou	CN	Guangxi	23.481	111.288	762
+Wuzhou	Wu-chou-shih	CN	Guangxi	23.481	111.288	762
+Wuzhou	Wu-cou	CN	Guangxi	23.481	111.288	762
+Wuzhou	Wuchow	CN	Guangxi	23.481	111.288	762
+Wuzhou	wu zhou	CN	Guangxi	23.481	111.288	762
+Wuzhou	wu zhou shi	CN	Guangxi	23.481	111.288	762
+Uberlândia	wu bei lan di ya	BR	Minas Gerais	-18.919	-48.277	755
+E’zhou	Wuchang	CN	Hubei	30.396	114.887	669
+Łódź	wuch	PL	Łódź Voivodeship	51.771	19.474	640
+Ulyanovsk	wu li yang nuo fu si ke	RU	Ulyanovsk	54.328	48.387	627
+Ulanqab	wu lan cha bu shi	CN	Inner Mongolia	40.993	113.133	550
+Oujda	wu ji da	MA	Oriental	34.681	-1.909	540
+Ulhasnagar	wu er ha si ne ge er	IN	Maharashtra	19.217	73.150	517
+Ujjain	wu du yan na	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	wu gu yin	IN	Madhya Pradesh	23.182	75.776	515
+Udaipur	wu dai pu	IN	Rajasthan	24.586	73.713	451
+Tongling	Wusong	CN	Anhui	30.950	117.783	402
+Tongling	wu song	CN	Anhui	30.950	117.783	402
+Utrecht	wu de lei zhi	NL	Utrecht	52.091	5.122	376
+Umuahia	wu mu a xi ya	NG	Abia State	5.525	7.495	370
+Uşak	wu sha ke	TR	Uşak	38.674	29.406	369
+Wuppertal		DE	North Rhine-Westphalia	51.256	7.148	361
+Wuppertal	Wupperdaal	DE	North Rhine-Westphalia	51.256	7.148	361
+Wuppertal	wu po ta er	DE	North Rhine-Westphalia	51.256	7.148	361
+Wuppertal	wuph phe xrthal	DE	North Rhine-Westphalia	51.256	7.148	361
+Ulan-Ude	wu lan wu de	RU	Buryatiya Republic	51.826	107.600	360
+Uberaba	wu bei la ba	BR	Minas Gerais	-19.748	-47.932	357
+Chifeng	Wu-lan-ha-ta	CN	Inner Mongolia	42.268	118.964	347
+Oral	wu la er	KZ	West Kazakhstan	51.246	51.426	330
+Butuan	wu duan shi	PH	Caraga	8.949	125.544	310
+Uruapan	wu lu a pan	MX	Michoacán	19.417	-102.058	300
+Bedok New Town	wu luo	SG		1.326	103.942	277
+Ulanhot	Wu-lan-hao-t'e	CN	Inner Mongolia	46.083	122.083	266
+Ulanhot	Wu-lan-hao-t'e-shih	CN	Inner Mongolia	46.083	122.083	266
+Ulanhot	Wulanhaote Shi	CN	Inner Mongolia	46.083	122.083	266
+Ulanhot	wu lan hao te	CN	Inner Mongolia	46.083	122.083	266
+Ulanhot	wu lan hao te shi	CN	Inner Mongolia	46.083	122.083	266
+Wolverhampton	Wulfrunehantona	GB	England	52.585	-2.123	264
+Wolverhampton	wu er fu han pu dun	GB	England	52.585	-2.123	264
+Woodlands	WuLan	SG		1.438	103.789	254
+Woodlands	wu lan	SG		1.438	103.789	254
+Osan	wu shan shi	KR	Gyeonggi-do	37.152	127.071	239
+Wuxue		CN	Hubei	29.851	115.552	221
+Wuxue	Wu-hsueh	CN	Hubei	29.851	115.552	221
+Wuxue	Wu-hsueh-chen	CN	Hubei	29.851	115.552	221
+Wuxue	Wuhiutsun	CN	Hubei	29.851	115.552	221
+Wuxue	Wusueh	CN	Hubei	29.851	115.552	221
+Wuxue	Wuxue Jiedao	CN	Hubei	29.851	115.552	221
+Wuxue	wu xue	CN	Hubei	29.851	115.552	221
+Wuxue	wu xue jie dao	CN	Hubei	29.851	115.552	221
+Wuhai		CN	Inner Mongolia	39.684	106.816	218
+Wuhai	Wu-chaj	CN	Inner Mongolia	39.684	106.816	218
+Wuhai	Wu-hai-shih	CN	Inner Mongolia	39.684	106.816	218
+Wuhai	wu hai	CN	Inner Mongolia	39.684	106.816	218
+Wuhai	wu hai shi	CN	Inner Mongolia	39.684	106.816	218
+Kure	wu	JP	Hiroshima	34.232	132.567	215
+Kure	wu shi	JP	Hiroshima	34.232	132.567	215
+Worcester	wu si te	US	Massachusetts	42.263	-71.802	207
+Ezhou	Wuchanghsien	CN	Hubei	30.400	114.833	194
+Uppsala	wu pu sa la	SE	Uppsala	59.859	17.639	177
+Udupi	wu du pi	IN	Karnataka	13.335	74.746	165
+Mthatha	wu mu ta ta	ZA	Eastern Cape	-31.589	28.784	165
+Uzhhorod	wu ri huo luo de	UA	Zakarpattia	48.624	22.295	160
+Bukit Batok New Town	wu ji ba du	SG		1.359	103.764	158
+Bukit Batok New Town	wujibadu	SG		1.359	103.764	158
+Ussuriysk	wu su li si ke	RU	Primorye	43.805	131.957	157
+Wujiaqu		CN	Xinjiang	44.163	87.522	154
+Wujiaqu	Wujiaqu Shi	CN	Xinjiang	44.163	87.522	154
+Wujiaqu	wu jia qu	CN	Xinjiang	44.163	87.522	154
+Wujiaqu	wu jia qu shi	CN	Xinjiang	44.163	87.522	154
+Musashino	wu cang ye shi	JP	Tokyo	35.706	139.559	150
+Musashino	wu zang ye	JP	Tokyo	35.706	139.559	150
+Musashino	wu zang ye shi	JP	Tokyo	35.706	139.559	150
+Pyatigorsk	wu shan cheng	RU	Stavropol Kray	44.050	43.050	143
+Shuizhai	Wuhua	CN	Guangdong	23.930	115.765	140
+Wūdān		CN	Inner Mongolia	42.934	119.024	139
+Wūdān	Wu-tan	CN	Inner Mongolia	42.934	119.024	139
+Wūdān	Wu-tan-ch'eng	CN	Inner Mongolia	42.934	119.024	139
+Wūdān	Wudan Zhen	CN	Inner Mongolia	42.934	119.024	139
+Wūdān	wu dan	CN	Inner Mongolia	42.934	119.024	139
+Wūdān	wu dan zhen	CN	Inner Mongolia	42.934	119.024	139
+Bukit Panjang New Town	Wujibanrang	SG		1.380	103.765	138
+Bukit Panjang New Town	wu ji ban rang	SG		1.380	103.765	138
+Wuyishan		CN	Fujian	27.760	118.031	137
+Wuyishan	Wuyishan City	CN	Fujian	27.760	118.031	137
+Wuyishan	wu yi shan	CN	Fujian	27.760	118.031	137
+Wuyishan	wu yi shan shi	CN	Fujian	27.760	118.031	137
+Würzburg		DE	Bavaria	49.794	9.951	134
+Würzburg	Wuerzboerj	DE	Bavaria	49.794	9.951	134
+Würzburg	Wuerzburg	DE	Bavaria	49.794	9.951	134
+Würzburg	Wurtzbourg	DE	Bavaria	49.794	9.951	134
+Würzburg	Wurtzburgo	DE	Bavaria	49.794	9.951	134
+Würzburg	Wurzburgo	DE	Bavaria	49.794	9.951	134
+Würzburg	Würzbörj	DE	Bavaria	49.794	9.951	134
+Wugang		CN	Hunan	26.728	110.632	132
+Wugang	Wu-kang	CN	Hunan	26.728	110.632	132
+Wugang	Wu-kang-hsien	CN	Hunan	26.728	110.632	132
+Wugang	Wu-kang-hsien-ch'eng	CN	Hunan	26.728	110.632	132
+Wugang	Wukangchow	CN	Hunan	26.728	110.632	132
+Wugang	wu gang	CN	Hunan	26.728	110.632	132
+Shangzhi	Wu-chi-mi-ho	CN	Heilongjiang	45.206	128.002	131
+Shangzhi	Wu-chu-ho	CN	Heilongjiang	45.206	128.002	131
+Shangzhi	Wukimichan	CN	Heilongjiang	45.206	128.002	131
+Shangzhi	Wukimiho	CN	Heilongjiang	45.206	128.002	131
+Udon Thani	wu long ta ni	TH	Udon Thani	17.416	102.786	131
+Dongyang	Wuning	CN	Zhejiang	29.268	120.225	130
+Worcester	wu si te	ZA	Western Cape	-33.647	19.449	128
+Kirishima	wu dao	JP	Kagoshima	31.741	130.763	123
+Wolfsburg	Wulfsborg	DE	Lower Saxony	52.424	10.776	123
+Wuda		CN	Inner Mongolia	39.499	106.712	123
+Wuda	Wu-ta	CN	Inner Mongolia	39.499	106.712	123
+Wuda	Wu-ta-shih	CN	Inner Mongolia	39.499	106.712	123
+Wuda	Wuda Qu	CN	Inner Mongolia	39.499	106.712	123
+Wuda	wu da	CN	Inner Mongolia	39.499	106.712	123
+Wuda	wu da qu	CN	Inner Mongolia	39.499	106.712	123
+Ubon Ratchathani	wu wen le cha ta ni	TH	Ubon Ratchathani	15.238	104.849	123
+Bukittinggi	wu ji ding yi	ID	West Sumatra	-0.309	100.371	121
+Uruguaiana	wu lu gua ya na	BR	Rio Grande do Sul	-29.755	-57.088	121
+Ulm	wu er mu	DE	Baden-Wurttemberg	48.398	9.992	120
+Wushan		CN	Chongqing	31.077	109.876	118
+Wushan	wu shan xian	CN	Chongqing	31.077	109.876	118
+Wushan	wu xia	CN	Chongqing	31.077	109.876	118
+Wushan	wu xia zhen	CN	Chongqing	31.077	109.876	118
+Wuzhishan		CN	Hainan	18.782	109.501	112
+Wuzhishan	Wuzhishan Shi	CN	Hainan	18.782	109.501	112
+Wuzhishan	wu zhi shan shi	CN	Hainan	18.782	109.501	112
+Uromi	wu luo mi	NG	Edo State	6.700	6.333	109
+Ubá	wu ba	BR	Minas Gerais	-21.120	-42.943	107
+Weldiya	Wubete	ET	Amhara	11.828	39.592	104
+Ukhta	wu he ta	RU	Komi	63.569	53.691	102
+Worcester	wu si te	GB	England	52.189	-2.220	102
+Worcester	wurs texr	GB	England	52.189	-2.220	102
+Huacheng	Wu-hua	CN	Guangdong	24.067	115.613	101
+Wuchang		CN	Heilongjiang	44.928	127.160	95
+Wuchang	Wu-ch'ang-chen	CN	Heilongjiang	44.928	127.160	95
+Wuchang	Wu-ch'ang-hsien	CN	Heilongjiang	44.928	127.160	95
+Wuchang	Wu-ch'ang-t'ing	CN	Heilongjiang	44.928	127.160	95
+Wuchang	Wuchang Shi	CN	Heilongjiang	44.928	127.160	95
+Wuchang	Wuchang Zhen	CN	Heilongjiang	44.928	127.160	95
+Wuchang	Wutschangting	CN	Heilongjiang	44.928	127.160	95
+Wuchang	wu chang	CN	Heilongjiang	44.928	127.160	95
+Wuchang	wu chang shi	CN	Heilongjiang	44.928	127.160	95
+Wuchang	wu chang zhen	CN	Heilongjiang	44.928	127.160	95
+The Woodlands	wu de lan shi	US	Texas	30.158	-95.489	94
+Wukari		NG	Taraba State	7.871	9.778	93
+Maizuru	wu he	JP	Kyoto	35.450	135.333	92
+Maizuru	wu he shi	JP	Kyoto	35.450	135.333	92
+Muan	wu an	KR	Jeollanam-do	34.990	126.479	92
+Ubatuba	wu ba tu ba	BR	São Paulo	-23.434	-45.071	92
+Chengxiang	Wuxi Xian	CN	Chongqing	31.398	109.571	89
+Chengxiang	wu xi xian	CN	Chongqing	31.398	109.571	89
+Bukit Timah	wu ji zhi ma	SG		1.328	103.791	86
+Wilhelmshaven	Wuelmshoawen	DE	Lower Saxony	53.548	8.104	84
+Wilhelmshaven	Wülmshoawen	DE	Lower Saxony	53.548	8.104	84
+Udhampur	wu da mu pu er	IN	Jammu and Kashmir	32.924	75.136	84
+Uman	wu man	UA	Cherkasy	48.750	30.219	82
+Wuyang		CN	Anhui	31.992	116.247	79
+Wuyang	Wu-yang-chi	CN	Anhui	31.992	116.247	79
+Wulong		CN	Chongqing	29.324	107.761	78
+Wulong	wu long	CN	Chongqing	29.324	107.761	78
+Songling	Wu-chiang	CN	Jiangsu	31.193	120.718	78
+Songling	Wukiang	CN	Jiangsu	31.193	120.718	78
+Takefu	wu sheng shi	JP	Fukui	35.904	136.167	76
+Ulu Tiram	wu lu de nan	MY	Johor	1.600	103.817	75
+Ulu Tiram	wu lu die nan	MY	Johor	1.600	103.817	75
+Wusu		CN	Xinjiang	44.431	84.676	73
+Wusu	Wu-su	CN	Xinjiang	44.431	84.676	73
+Wusu	Wu-su-chen	CN	Xinjiang	44.431	84.676	73
+Wusu	Wu-su-hsien	CN	Xinjiang	44.431	84.676	73
+Wusu	Wusu Shi	CN	Xinjiang	44.431	84.676	73
+Wusu	wu su shi	CN	Xinjiang	44.431	84.676	73
+Upington	wu ping tong	ZA	Northern Cape	-28.448	21.256	71
+Musashimurayama	wu cang cun shan shi	JP	Tokyo	35.742	139.426	71
+Musashimurayama	wu zang cun shan	JP	Tokyo	35.742	139.426	71
+Musashimurayama	wu zang cun shan shi	JP	Tokyo	35.742	139.426	71
+Uxbridge	wu ke si qiao	GB	England	51.549	-0.482	70
+Wushan		CN	Gansu	34.721	104.886	69
+Wushan	Wu-shan-hsien	CN	Gansu	34.721	104.886	69
+Wushan	wu shan	CN	Gansu	34.721	104.886	69
+Concepción del Uruguay	wu la gui he pan kang sai pu xi weng	AR	Entre Rios	-32.485	-58.232	68
+Wuxi		CN	Hunan	26.584	111.859	66
+Wuxi	Wuxi Zhen	CN	Hunan	26.584	111.859	66
+Wuxi	wu xi	CN	Hunan	26.584	111.859	66
+Wuxi	wu xi zhen	CN	Hunan	26.584	111.859	66
+Wufeng		TW	Taiwan	24.064	120.698	66
+Wufeng	Wu-feng	TW	Taiwan	24.064	120.698	66
+Wufeng	Wufeng District	TW	Taiwan	24.064	120.698	66
+Wufeng	Wufong	TW	Taiwan	24.064	120.698	66
+Wufeng	wu feng qu	TW	Taiwan	24.064	120.698	66
+Wik’ro	Wukro	ET	Tigray	13.795	39.603	64
+Yangcun	Wu-ch'ing	CN	Tianjin	39.364	117.060	64
+Yangcun	Wu-ch'ing-hsien	CN	Tianjin	39.364	117.060	64
+Yangcun	Wuqing	CN	Tianjin	39.364	117.060	64
+Užice	wu ri ce	RS	Central Serbia	43.859	19.849	64
+Wujing		CN	Shandong	36.450	118.400	60
+Wujing	Wu-ching	CN	Shandong	36.450	118.400	60
+Wujing	Wu-ching-chi	CN	Shandong	36.450	118.400	60
+Wucheng		CN	Anhui	29.601	118.175	60
+Wucheng	Wucheng Zhen	CN	Anhui	29.601	118.175	60
+Wucheng	wu cheng	CN	Anhui	29.601	118.175	60
+Wucheng	wu cheng zhen	CN	Anhui	29.601	118.175	60
+Wuzhen		CN	Zhejiang	30.745	120.485	60
+Wuzhen	Wu-chen	CN	Zhejiang	30.745	120.485	60
+Wuzhen	Wuzhen Zhen	CN	Zhejiang	30.745	120.485	60
+Wuzhen	wu zhen	CN	Zhejiang	30.745	120.485	60
+Wuzhen	wu zhen zhen	CN	Zhejiang	30.745	120.485	60
+Wani	Wun	IN	Maharashtra	20.055	78.953	59
+Woodland	wu de lan	US	California	38.679	-121.773	59
+Uzlovaya	wu zi luo wa ya	RU	Tula Oblast	53.984	38.160	58
+União da Vitória	wu ni ang-da wei duo li ya	BR	Paraná	-26.230	-51.086	58
+Ushuaia	wu si huai ya	AR	Tierra del Fuego	-54.811	-68.316	57
+Humaitá	wu mai ta	BR	Amazonas	-7.517	-63.031	56
+Wolfenbüttel	Wulfenbuettel	DE	Lower Saxony	52.164	10.541	55
+Wolfenbüttel	Wulfenbüttel	DE	Lower Saxony	52.164	10.541	55
+Bukit Tengah	wu ji ding ya	MY	Penang	5.346	100.439	54
+Umred	wu mu lei de	IN	Maharashtra	20.854	79.325	54
+Goshogawara	wu suo chuan yuan	JP	Aomori	40.804	140.441	54
+Goshogawara	wu suo chuan yuan shi	JP	Aomori	40.804	140.441	54
+Wulingyuan		CN	Hunan	29.349	110.544	53
+Wulingyuan	Wulingyuan Qu	CN	Hunan	29.349	110.544	53
+Wulingyuan	wu ling yuan	CN	Hunan	29.349	110.544	53
+Wulingyuan	wu ling yuan qu	CN	Hunan	29.349	110.544	53
+Usulután	wu su lu tan	SV	Usulutan	13.345	-88.440	52
+Ubauro	wu ba luo	PK	Sindh	28.164	69.731	51
+Wum		CM	North-West	6.383	10.067	42
+Wuduan		CN	Jiangsu	34.574	117.095	42
+Wunstorf		DE	Lower Saxony	52.424	9.438	41
+Würselen		DE	North Rhine-Westphalia	50.818	6.135	37
+Würselen	Wuerselen	DE	North Rhine-Westphalia	50.818	6.135	37
+Wujia		CN	Chongqing	29.635	105.391	35
+Wuying		CN	Gansu	35.015	105.899	35
+Wushan		CN	Shandong	36.247	118.838	34
+Wuhe		CN	Yunnan	24.859	98.668	33
+Wundwin		MM	Mandalay Region	21.094	96.028	33
+Wudalike		CN	Xinjiang	38.362	77.130	32
+Wutan		CN	Chongqing	29.257	106.063	29
+Wuma		CN	Chongqing	30.854	109.376	26
+Wuling		CN	Chongqing	30.506	108.259	25
+Wu Kai Sha		HK	Sha Tin	22.430	114.242	24
+Wudil		NG	Kano State	11.809	8.844	23
+Wülfrath		DE	North Rhine-Westphalia	51.282	7.038	21
+Wülfrath	Wuelfrath	DE	North Rhine-Westphalia	51.282	7.038	21
+Wuqiao		CN	Chongqing	30.780	108.455	21
+Wutongshu		CN	Ningxia	38.183	106.283	21
+Wujian		CN	Chongqing	29.182	105.834	20
+Wushan		CN	Chongqing	30.937	107.947	20
+Wushipai		CN	Guangdong	22.524	113.910	18
+Wudong		CN	Chongqing	30.210	107.341	17
+Wu'erqi		CN	Xinjiang	37.320	79.559	16
+Wujia		CN	Guangxi	21.767	109.033	16
+Wurzen		DE	Saxony	51.371	12.739	15
+Wuustwezel		BE	Flanders	51.392	4.595	15
+Wujiahe		CN	Gansu	34.672	105.244	15
+Wurno		NG	Sokoto	13.290	5.424	13
+Wu King		HK	Tuen Mun	22.376	113.965	13
+Wülflingen (Kreis 6)		CH	Zurich	47.510	8.683	13
+Wülflingen (Kreis 6)	Wuelflingen (Kreis 6)	CH	Zurich	47.510	8.683	13
+Wundanyi		KE	Taita Taveta	-3.396	38.357	13
+Wuku		CN	Gansu	33.029	105.014	11
+Wuping		CN	Chongqing	29.796	108.085	11
+Wunsiedel		DE	Bavaria	50.039	12.003	10
+Wuyo		NG	Borno State	10.385	11.697	9
+Wufu		CN	Chongqing	29.122	109.117	8
+Wugui		CN	Chongqing	29.819	105.756	8
+Wuli		CN	Chongqing	29.359	108.875	8
+Wustermark		DE	Brandenburg	52.545	12.945	8
+Wüstenrot		DE	Baden-Wurttemberg	49.081	9.461	7
+Wuma		CN	Gansu	33.063	105.443	7
+Wutöschingen		DE	Baden-Wurttemberg	47.660	8.368	7
+Wutöschingen	Wutoeschingen	DE	Baden-Wurttemberg	47.660	8.368	7
+Wusterhausen		DE	Brandenburg	52.891	12.460	7
+Wulingshan		CN	Chongqing	29.530	107.560	6
+Wulai		TW	Taipei	24.864	121.551	6
+Wulong		CN	Chongqing	31.654	109.431	6
+Wurtulla		AU	Queensland	-26.756	153.128	6
+Wuping		CN	Gansu	33.629	104.336	6
+Wuwu		CN	Guangdong	22.545	113.957	6
+Wutong		CN	Chongqing	30.890	108.057	6
+Würenlos		CH	Aargau	47.442	8.363	5
+Wulguru		AU	Queensland	-19.328	146.818	5
+Wülfel		DE	Lower Saxony	52.329	9.775	4
+Wülfel	Wuelfel	DE	Lower Saxony	52.329	9.775	4
+Wutamu		CN	Xinjiang	39.022	88.133	4
+Wülflingen (Kreis 6) / Oberfeld		CH	Zurich	47.499	8.699	4
+Wülflingen (Kreis 6) / Oberfeld	Wuelflingen (Kreis 6) / Oberfeld	CH	Zurich	47.499	8.699	4
+Wurzbach		DE	Thuringia	50.464	11.538	4
+Wurmlingen		DE	Baden-Wurttemberg	48.000	8.783	4
+Wubao		CN	Fujian	24.596	118.554	4
+Würenlingen		CH	Aargau	47.534	8.257	4
+Wurmannsquick		DE	Bavaria	48.353	12.786	4
+Wünschendorf		DE	Thuringia	50.797	12.098	3
+Wünschendorf	Wuenschendorf	DE	Thuringia	50.797	12.098	3
+Wusterwitz		DE	Brandenburg	52.367	12.385	3
+Wuyucun		CN	Fujian	24.336	118.145	3
+Wustrow		DE	Lower Saxony	52.924	11.128	3
+Wurmberg		DE	Baden-Wurttemberg	48.867	8.817	3
+Wülflingen (Kreis 6) / Härti		CH	Zurich	47.513	8.684	3
+Wülflingen (Kreis 6) / Härti	Wuelflingen (Kreis 6) / Haerti	CH	Zurich	47.513	8.684	3
+Wuyang		CN	Hunan	26.743	110.328	3
+Wülflingen (Kreis 6) / Lindenplatz		CH	Zurich	47.511	8.693	3
+Wülflingen (Kreis 6) / Lindenplatz	Wuelflingen (Kreis 6) / Lindenplatz	CH	Zurich	47.511	8.693	3
+Wulagi		AU	Northern Territory	-12.383	130.895	2
+Wulften		DE	Lower Saxony	51.660	10.174	2
+Wulsbüttel		DE	Lower Saxony	53.317	8.667	2
+Wulsbüttel	Wulsbuettel	DE	Lower Saxony	53.317	8.667	2
+Wulkaprodersdorf		AT	Burgenland	47.798	16.504	2
+Wülknitz		DE	Saxony	51.367	13.400	2
+Würgendorf		DE	North Rhine-Westphalia	50.760	8.127	2
+Würgendorf	Wuergendorf	DE	North Rhine-Westphalia	50.760	8.127	2
+Wulfsen		DE	Lower Saxony	53.302	10.143	2
+Wulkenzin		DE	Mecklenburg-Vorpommern	53.544	13.169	2
+Wurrumiyanga		AU	Northern Territory	-11.761	130.626	2
+Wülfershausen		DE	Bavaria	50.332	10.341	1
+Wülfershausen	Wuelfershausen	DE	Bavaria	50.332	10.341	1
+Wusterhusen		DE	Mecklenburg-Vorpommern	54.113	13.616	1
+Wurmsham		DE	Bavaria	48.350	12.333	1
+Wustrow		DE	Mecklenburg-Vorpommern	53.477	13.156	1
+Wundowie		AU	Western Australia	-31.762	116.380	1
+Wülflingen (Kreis 6) / Niederfeld		CH	Zurich	47.509	8.680	1
+Wülflingen (Kreis 6) / Niederfeld	Wuelflingen (Kreis 6) / Niederfeld	CH	Zurich	47.509	8.680	1
+Wulfen		DE	Saxony-Anhalt	51.819	11.931	1
+Wulkuraka		AU	Queensland	-27.614	152.722	1
+Wurtsboro		US	New York	41.577	-74.487	1
+Wurruk		AU	Victoria	-38.117	147.033	1
+Würflach		AT	Lower Austria	47.776	16.055	1
+Würflach	Wuerflach	AT	Lower Austria	47.776	16.055	1
+Wurtland		US	Kentucky	38.550	-82.778	1
+Würnitz		AT	Lower Austria	48.431	16.423	1
+Würnitz	Wuernitz	AT	Lower Austria	48.431	16.423	1
+Wülferode		DE	Lower Saxony	52.329	9.850	1
+Wülferode	Wuelferode	DE	Lower Saxony	52.329	9.850	1
+Wuppenau		CH	Thurgau	47.496	9.109	1
+Wülflingen (Kreis 6) / Weinberg		CH	Zurich	47.511	8.701	1
+Wülflingen (Kreis 6) / Weinberg	Wuelflingen (Kreis 6) / Weinberg	CH	Zurich	47.511	8.701	1
+Wünschendorf		AT	Styria	47.096	15.723	1
+Wünschendorf	Wuenschendorf	AT	Styria	47.096	15.723	1
+Wulferstedt		DE	Saxony-Anhalt	52.020	11.131	1
+Wuenheim		FR	Grand Est	47.874	7.206	1
+Wust		DE	Saxony-Anhalt	52.551	12.116	1
+Wullersdorf		AT	Lower Austria	48.628	16.101	1
+Wundschuh		AT	Styria	46.926	15.451	1
+Würmla		AT	Lower Austria	48.255	15.860	1
+Würmla	Wuermla	AT	Lower Austria	48.255	15.860	1
+Wundersleben		DE	Thuringia	51.154	11.039	1
+Wuuluman		AU	New South Wales	-32.550	149.083	1
+Wudinna		AU	South Australia	-33.050	135.464	1
+Wüstheuterode		DE	Thuringia	51.323	10.059	1
+Wüstheuterode	Wuestheuterode	DE	Thuringia	51.323	10.059	1
+Würchwitz		DE	Saxony-Anhalt	51.019	12.227	1
+Würchwitz	Wuerchwitz	DE	Saxony-Anhalt	51.019	12.227	1
+Wülperode		DE	Saxony-Anhalt	51.981	10.599	1
+Wülperode	Wuelperode	DE	Saxony-Anhalt	51.981	10.599	1
+Wurokang		GM	Lower River	13.383	-15.817	1
+Wulfsmoor		DE	Schleswig-Holstein	53.912	9.724	0
+Wüschheim		DE	Rheinland-Pfalz	50.017	7.417	0
+Würzweiler		DE	Rheinland-Pfalz	49.650	7.867	0
+Würrich		DE	Rheinland-Pfalz	49.983	7.300	0
+Wudmath		AT	Carinthia	46.596	13.981	0
+Wuaona		ID	East Nusa Tenggara	-8.304	123.235	0
+Wubao		CN	Chongqing	29.632	106.830	0
+Wuchagou		CN	Inner Mongolia	46.741	120.308	0
+Wucheng		CN	Anhui	31.284	117.902	0
+Wucheng		CN	Henan	33.450	113.754	0
+Wucheng		CN	Jiangxi	29.184	116.005	0
+Wucheng		CN	Shandong	37.211	116.088	0
+Wucheng		CN	Shanxi	39.835	113.624	0
+Wuchengzi		CN	Gansu	36.099	107.265	0
+Wuci		CN	Fujian	25.597	117.644	0
+Wucun		CN	Jiangxi	28.499	118.277	0
+Wucun		CN	Zhejiang	28.660	118.454	0
+Wudabao		CN	Zhejiang	27.608	119.169	0
+Wudalianchi		CN	Heilongjiang	48.514	126.199	0
+Wudang		CN	Jiangxi	24.640	114.752	0
+Wudanglu		CN	Hubei	32.592	110.798	0
+Wudangshan		CN	Hubei	32.514	111.077	0
+Wudian		CN	Hubei	31.928	113.642	0
+Wudian		CN	Hubei	31.983	112.771	0
+Wudong		CN	Fujian	25.109	116.246	0
+Wudong		CN	Hubei	30.582	114.455	0
+Wudu		ID	East Nusa Tenggara	-8.774	121.203	0
+Wuduhe		CN	Hubei	31.109	111.206	0
+Wudui		CN	Jiangsu	34.317	119.700	0
+Wudun		CN	Gansu	40.170	94.805	0
+Wufeng		CN	Fujian	25.392	118.241	0
+Wufeng		CN	Fujian	26.105	119.278	0
+Wufeng		CN	Hubei	30.200	110.691	0
+Wufeng		CN	Hubei	32.827	110.369	0
+Wufeng		CN	Qinghai	36.872	101.850	0
+Wufeng		CN	Yunnan	27.435	104.869	0
+Wufu		CN	Fujian	27.612	118.205	0
+Wufu		CN	Hubei	30.928	113.264	0
+Wufushan		CN	Jiangxi	28.143	118.047	0
+Wugang		CN	Henan	33.295	113.524	0
+Wugen		CN	Zhejiang	28.325	121.268	0
+Wugong		CN	Henan	33.334	113.570	0
+Wugong		CN	Shaanxi	34.258	108.207	0
+Wugong		CN	Shaanxi	34.328	108.108	0
+Wugongtai		CN	Xinjiang	44.192	86.796	0
+Wuguanyi		CN	Shaanxi	33.552	106.978	0
+Wuguishan		CN	Guangdong	22.405	113.429	0
+Wuhao		CN	Inner Mongolia	41.533	112.296	0
+Wuhe		CN	Guangdong	23.448	112.345	0
+Wuhe Chengguanzhen		CN	Anhui	33.139	117.866	0
+Wuhou		CN	Shaanxi	33.150	106.615	0
+Wuhu		CN	Anhui	31.146	118.565	0
+Wuji		CN	Hebei	38.177	114.968	0
+Wuji		CN	Jiangsu	34.201	119.043	0
+Wuji		CN	Shandong	37.066	121.484	0
+Wujia		CN	Hubei	30.646	111.347	0
+Wujia		CN	Jiangsu	32.146	121.199	0
+Wujia		CN	Liaoning	41.459	121.999	0
+Wujiabao		CN	Shaanxi	34.348	108.699	0
+Wujian		CN	Jiangsu	32.755	119.779	0
+Wujiang		CN	Anhui	31.866	118.461	0
+Wujiang		CN	Gansu	39.017	100.467	0
+Wujiang		CN	Jiangxi	27.214	115.265	0
+Wujiao		CN	Gansu	36.450	107.805	0
+Wujiao		CN	Jiangxi	29.769	115.622	0
+Wujiashan		CN	Hubei	30.617	114.132	0
+Wujiayao		CN	Shanxi	39.785	112.857	0
+Wujiaying		CN	Yunnan	24.875	102.845	0
+Wujie		CN	Jiangsu	32.087	120.681	0
+Wujimi		CN	Heilongjiang	45.219	127.836	0
+Wujin		CN	Sichuan	30.411	103.813	0
+Wujing		CN	Guangdong	25.253	114.611	0
+Wujing		CN	Shaanxi	34.316	107.825	0
+Wujing		CN	Yunnan	27.702	99.537	0
+Wujingfu		CN	Guangdong	23.567	116.070	0
+Wukang		CN	Zhejiang	30.542	119.959	0
+Wukeng		CN	Zhejiang	28.242	120.402	0
+Wukeshu		CN	Jilin	46.073	123.710	0
+Wukou		CN	Jiangxi	28.981	117.239	0
+Wulaga		CN	Heilongjiang	48.400	130.136	0
+Wulan		CN	Gansu	36.565	104.684	0
+Wulan Hada		CN	Inner Mongolia	41.630	113.186	0
+Wulan Haye		CN	Inner Mongolia	41.181	112.376	0
+Wulaocun		CN	Jiangsu	32.034	118.796	0
+Wuleixiang		CN	Jiangxi	28.582	116.841	0
+Wuli		CN	Hubei	29.220	113.781	0
+Wuli		CN	Hubei	29.896	110.345	0
+Wuliangtai		CN	Inner Mongolia	40.047	111.782	0
+Wulie		CN	Hainan	19.286	108.784	0
+Wulie		CN	Jiangsu	32.859	120.242	0
+Wulijie		CN	Fujian	25.331	118.271	0
+Wulijie		CN	Hubei	30.339	114.392	0
+Wulin		CN	Heilongjiang	44.819	129.792	0
+Wulin		CN	Hubei	29.913	113.595	0
+Wuling		CN	Fujian	25.631	117.716	0
+Wuling		CN	Shanxi	39.468	114.148	0
+Wulipai		CN	Hunan	29.369	113.118	0
+Wulipu		CN	Hubei	30.737	112.201	0
+Wulong		CN	Gansu	34.752	105.522	0
+Wulong		CN	Guangdong	23.323	112.188	0
+Wulong		CN	Zhejiang	30.707	122.518	0
+Wulu Butie		CN	Inner Mongolia	49.892	124.346	0
+Wulublolong		ID	East Nusa Tenggara	-8.439	123.042	0
+Wuluhan		ID	East Java	-8.338	113.550	0
+Wulung		ID	Central Java	-7.193	111.397	0
+Wuluo		CN	Guizhou	28.093	108.793	0
+Wuluo		CN	Hubei	30.983	113.807	0
+Wuluquele		CN	Xinjiang	40.451	80.484	0
+Wuluswālī ‘Alīngār		AF	Laghman	34.835	70.359	0
+Wulêswālī Bihsūd		AF	Maidan Wardak Province	34.344	67.906	0
+Wulêswālī Sayyid Karam		AF	Paktia	33.691	69.369	0
+Wuma		CN	Zhejiang	28.017	120.666	0
+Wumahe		CN	Heilongjiang	47.723	128.793	0
+Wumaying		CN	Shanxi	39.645	112.486	0
+Wuming		CN	Guangxi	23.161	108.273	0
+Wunat		ID	East Nusa Tenggara	-8.526	120.221	0
+Wungwung		ID	Central Java	-6.800	111.221	0
+Wuning		CN	Shandong	37.368	121.556	0
+Wuning		CN	Zhejiang	29.259	120.231	0
+Wuniu		CN	Zhejiang	28.039	120.791	0
+Wunu’er		CN	Inner Mongolia	48.864	121.240	0
+Wuping		CN	Fujian	25.098	116.095	0
+Wupo		CN	Hainan	19.184	110.067	0
+Wupu		CN	Hubei	31.040	113.801	0
+Wuqi		CN	Shaanxi	36.926	108.172	0
+Wuqia		CN	Xinjiang	39.718	75.256	0
+Wuqiang		CN	Hebei	38.035	115.957	0
+Wuqiao		CN	Jiangsu	32.435	119.755	0
+Wuqiao		CN	Jiangxi	28.585	115.242	0
+Wuqishan		CN	Hunan	28.639	111.940	0
+Wuqu		CN	Fujian	27.234	119.566	0
+Wuquan		CN	Shaanxi	34.300	107.993	0
+Wuquan		CN	Sichuan	32.332	106.643	0
+Wureh		ID	East Nusa Tenggara	-8.306	123.042	0
+Wurigelebur		ID	Highland Papua	-3.763	138.809	0
+Wushan		CN	Fujian	25.537	117.898	0
+Wushan		CN	Guangdong	23.159	113.347	0
+Wushan		CN	Guangdong	25.251	113.480	0
+Wushan		CN	Hubei	32.137	113.071	0
+Wushan		CN	Hubei	32.308	111.356	0
+Wushan		CN	Jiangxi	29.452	115.656	0
+Wushan		CN	Jiangxi	29.583	116.331	0
+Wushengguan		CN	Hubei	31.677	114.040	0
+Wushi		CN	Guangdong	20.553	109.866	0
+Wushi		CN	Guangdong	23.626	115.194	0
+Wushi		CN	Guangdong	24.575	113.596	0
+Wushi		CN	Xinjiang	41.215	79.232	0
+Wushishi		NG	Niger State	9.730	6.073	0
+Wusitang Boyi		CN	Xinjiang	39.471	75.983	0
+Wusutu		CN	Inner Mongolia	41.652	112.742	0
+Wutai		CN	Shaanxi	34.034	108.971	0
+Wutan		CN	Hunan	28.519	111.756	0
+Wutang		CN	Fujian	25.494	119.078	0
+Wutang		CN	Guangdong	21.263	110.001	0
+Wutong		CN	Fujian	25.729	118.743	0
+Wutong		CN	Zhejiang	27.890	119.510	0
+Wutongkou		CN	Hubei	30.693	114.403	0
+Wutumeiren		CN	Qinghai	36.909	93.161	0
+Wutun		CN	Shaanxi	34.638	109.295	0
+Wuwangkou		CN	Hebei	39.045	114.019	0
+Wuxi		CN	Anhui	31.309	118.656	0
+Wuxia		CN	Tianjin	39.036	117.507	0
+Wuxian		CN	Fujian	24.743	118.162	0
+Wuxiang		CN	Shaanxi	33.186	107.049	0
+Wuxiang		CN	Zhejiang	29.846	121.687	0
+Wuxihe		CN	Hunan	29.023	111.414	0
+Wuxing		CN	Anhui	31.009	118.782	0
+Wuxing		CN	Shaanxi	34.066	108.791	0
+Wuxuan		CN	Guangxi	23.597	109.659	0
+Wuxue Shi		CN	Hubei	29.915	115.414	0
+Wuxuete		CN	Heilongjiang	46.091	83.961	0
+Wuyahe		CN	Hunan	29.577	109.712	0
+Wuyang		CN	Anhui	29.847	118.652	0
+Wuyang		CN	Chongqing	30.204	107.998	0
+Wuyang		CN	Guangdong	21.348	110.688	0
+Wuyang		CN	Henan	33.439	113.610	0
+Wuyang		CN	Hubei	30.183	110.162	0
+Wuyang		CN	Jiangxi	25.769	115.918	0
+Wuyang		CN	Jiangxi	28.519	116.010	0
+Wuyangba		CN	Hubei	30.274	109.489	0
+Wuyanquan		CN	Hubei	30.355	111.322	0
+Wuyao		CN	Jiangsu	32.205	120.544	0
+Wuyapao		CN	Heilongjiang	45.976	128.847	0
+Wuyi		CN	Hebei	37.800	115.891	0
+Wuying		CN	Heilongjiang	46.938	127.228	0
+Wuyishan		CN	Jiangxi	28.005	117.811	0
+Wuyuan		CN	Jiangxi	29.250	117.855	0
+Wuyuan		CN	Zhejiang	30.515	120.949	0
+Wuyun		CN	Guangdong	23.396	115.780	0
+Wuyun		CN	Heilongjiang	49.278	129.638	0
+Wuyun		CN	Zhejiang	28.654	120.067	0
+Wuzhangyuan		CN	Shaanxi	34.284	107.613	0
+Wuzhi		CN	Guangxi	24.322	111.233	0
+Wuzhu		CN	Shaanxi	34.113	108.658	0
+Wuzu		CN	Hubei	30.173	115.936	0
+Wuṯahpūr		AF	Kunar	34.919	71.099	0
+Wu’an		CN	Fujian	24.604	117.745	0
+Wu’an		CN	Hebei	36.697	114.191	0
+Wu’erbu Baolige		CN	Inner Mongolia	48.067	119.044	0
+Wu’erke		CN	Inner Mongolia	48.536	124.293	0
+Wu’erqihan		CN	Inner Mongolia	49.578	121.389	0

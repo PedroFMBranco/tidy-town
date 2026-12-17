@@ -1,0 +1,173 @@
+Zaozhuang	棗荘市	CN	Shandong	34.865	117.554	3856
+Zaozhuang	棗莊	CN	Shandong	34.865	117.554	3856
+Medan	棉蘭	ID	North Sumatra	3.583	98.667	2486
+Guilin	桂林	CN	Guangxi	25.280	110.296	1572
+Guilin	桂林市	CN	Guangxi	25.280	110.296	1572
+Mérida	梅里达	MX	Yucatán	20.967	-89.623	1201
+Mérida	梅里達	MX	Yucatán	20.967	-89.623	1201
+Zhuzhou	株洲	CN	Hunan	27.833	113.150	1130
+Zhuzhou	株洲市	CN	Hunan	27.833	113.150	1130
+Meizhou	梅州	CN	Guangdong	24.289	116.118	992
+Meizhou	梅州市	CN	Guangdong	24.289	116.118	992
+Campo Grande	格蘭德營	BR	Mato Grosso do Sul	-20.443	-54.646	906
+Wuzhou	梧州	CN	Guangxi	23.481	111.288	762
+Wuzhou	梧州市	CN	Guangxi	23.481	111.288	762
+Zanzibar	桑给巴尔市	TZ	Zanzibar Urban/West	-6.164	39.198	710
+Subang Jaya	梳邦	MY	Selangor	3.044	101.581	708
+Subang Jaya	梳邦再也	MY	Selangor	3.044	101.581	708
+Glasgow	格拉斯哥	GB	Scotland	55.865	-4.258	626
+Luancheng	栾城	CN	Hebei	37.885	114.646	597
+Meknes	梅克内斯	MA	Fes-Meknes	33.894	-5.547	568
+Ryazan’	梁赞	RU	Ryazan Oblast	54.627	39.704	539
+Surakarta	梭罗市	ID	Central Java	-7.556	110.832	527
+Gdańsk	格但斯克	PL	Pomerania	54.352	18.649	487
+Taoyuan	桃園區	TW	Taiwan	24.994	121.297	476
+Taoyuan	桃園市	TW	Taiwan	24.994	121.297	476
+Mesa	梅薩	US	Arizona	33.422	-111.823	472
+Santos	桑托斯	BR	São Paulo	-23.961	-46.334	419
+Hrodna	格罗德诺	BY	Grodnenskaya	53.676	23.829	364
+Yangsan	梁山市	KR	Gyeongsangnam-do	35.342	129.034	358
+Graz	格拉茨	AT	Styria	47.067	15.442	303
+Mérida	梅里達市	VE	Mérida	8.579	-71.169	300
+Greensboro	格林斯伯勒	US	North Carolina	36.073	-79.792	285
+Merlo	梅洛	AR	Buenos Aires	-34.665	-58.727	269
+Gent	根特	BE	Flanders	51.050	3.717	265
+Gravataí	格拉瓦塔伊	BR	Rio Grande do Sul	-29.942	-50.993	265
+Gdynia	格丁尼亚	PL	Pomerania	54.519	18.532	257
+Menongue	梅農蓋	AO	Cubango	-14.659	17.691	251
+Groningen	格罗宁根	NL	Groningen	53.219	6.567	245
+Glendale	格蘭岱爾	US	Arizona	33.539	-112.186	240
+Granada	格拉纳达	ES	Andalusia	37.188	-3.607	234
+Granada	格林纳达	ES	Andalusia	37.188	-3.607	234
+Zitong	梓潼	CN	Chongqing	30.178	105.830	213
+Zitong	梓潼街道	CN	Chongqing	30.178	105.830	213
+Glendale	格倫代爾	US	California	34.143	-118.255	201
+Gliwice	格利维采	PL	Silesia	50.298	18.677	199
+Guixi	桂溪	CN	Chongqing	30.334	107.345	189
+Guixi	桂溪镇	CN	Chongqing	30.334	107.345	189
+Santander	桑坦德	ES	Cantabria	43.466	-3.805	174
+Sunderland	桑德兰	GB	England	54.905	-1.382	170
+Tonk	栋格	IN	Rajasthan	26.166	75.788	165
+Tonk	棟格	IN	Rajasthan	26.166	75.788	165
+Mytishchi	梅季希	RU	Moscow Oblast	55.911	37.730	161
+Tochigi	栃木	JP	Tochigi	36.383	139.733	159
+Tochigi	栃木市	JP	Tochigi	36.383	139.733	159
+Grenoble	格勒诺布尔	FR	Auvergne-Rhône-Alpes	45.179	5.715	159
+Palmdale	棕櫚谷	US	California	34.579	-118.116	158
+Sunnyvale	森尼韦尔	US	California	37.369	-122.036	156
+Lianghu	梁湖	CN	Zhejiang	29.992	120.898	155
+Lianghu	梁湖镇	CN	Zhejiang	29.992	120.898	155
+Mestre	梅斯特雷	IT	Veneto	45.492	12.245	148
+Taozhou	桃州	CN	Anhui	30.906	119.409	147
+Taozhou	桃州镇	CN	Anhui	30.906	119.409	147
+Mesquite	梅斯基特	US	Texas	32.767	-96.599	145
+Kuwana	桑名	JP	Mie	35.052	136.670	140
+Kuwana	桑名市	JP	Mie	35.052	136.670	140
+Huadian	桦甸	CN	Jilin	42.972	126.741	139
+Liangping	梁平	CN	Chongqing	30.661	107.766	138
+Thornton	桑頓	US	Colorado	39.868	-104.972	133
+Gloucester	格洛斯特	GB	England	51.866	-2.243	132
+Metz	梅斯	FR	Grand Est	49.119	6.173	124
+Palm Bay	棕榈湾	US	Florida	28.034	-80.589	120
+Dąbrowa Górnicza	栋布罗瓦古尔尼恰	PL	Silesia	50.334	19.205	117
+Qiaotou	桥头	CN	Qinghai	36.935	101.674	115
+Gresham	格雷捨姆	US	Oregon	45.498	-122.431	111
+Gresham	格雷斯罕	US	Oregon	45.498	-122.431	111
+Centennial	森特尼尔	US	Colorado	39.579	-104.877	110
+Kiryū	桐生	JP	Gunma	36.400	139.333	109
+Kiryū	桐生市	JP	Gunma	36.400	139.333	109
+Thunder Bay	桑德贝	CA	Ontario	48.382	-89.250	109
+Greeley	格里利	US	Colorado	40.423	-104.709	109
+Maidstone	梅德斯通	GB	England	51.267	0.517	108
+Sandy Springs	桑迪斯普林斯	US	Georgia	33.924	-84.379	105
+Green Bay	格林贝	US	Wisconsin	44.519	-88.020	105
+Gera	格拉	DE	Thuringia	50.880	12.082	105
+Mezhdurechensk	梅日杜列琴斯克	RU	Kuzbass	53.690	88.062	101
+Glazov	格拉佐夫	RU	Udmurtiya Republic	58.140	52.656	101
+Meihekou	梅河口	CN	Jilin	42.529	125.679	99
+Villa Mercedes	梅塞德斯鎮	AR	San Luis	-33.676	-65.458	97
+Kalaw	格劳	MM	Shan State	20.635	96.565	93
+Grudziądz	格魯瓊茲	PL	Kujawsko-Pomorskie	53.484	18.754	93
+Grahamstown	格拉罕鎮	ZA	Eastern Cape	-33.304	26.533	92
+Macon	梅肯	US	Georgia	32.841	-83.632	91
+Grays	格雷斯	GB	England	51.476	0.325	90
+Maitland	梅特兰	AU	New South Wales	-32.733	151.557	90
+Granada	格拉纳达	NI	Granada Department	11.931	-85.954	89
+Sambava	桑巴瓦	MG	Sava	-14.267	50.167	89
+Grimsby	格里姆斯比	GB	England	53.565	-0.076	86
+Melilla	梅利利亚	ES	Melilla	35.294	-2.938	86
+Sunrise	森赖斯	US	Florida	26.134	-80.113	84
+Palm Coast	棕榈海岸	US	Florida	29.585	-81.208	83
+Lake Forest	森林湖	US	California	33.647	-117.689	82
+Loushanguan	桐梓	CN	Guizhou	28.137	106.822	80
+Loushanguan	桐梓县	CN	Guizhou	28.137	106.822	80
+Medford	梅德福	US	Oregon	42.327	-122.876	80
+Zhuangyuan	栖霞市	CN	Shandong	37.306	120.827	79
+Keningau	根地咬	MY	Sabah	5.338	116.160	78
+Keningau	根地咬縣	MY	Sabah	5.338	116.160	78
+Mechelen	梅赫伦	BE	Flanders	51.026	4.478	78
+Gladbeck	格拉德貝克	DE	North Rhine-Westphalia	51.571	6.986	75
+Okegawa	桶川	JP	Saitama	36.000	139.557	75
+Okegawa	桶川市	JP	Saitama	36.000	139.557	75
+Gela	格拉	IT	Sicily	37.074	14.240	75
+Genhe	根河	CN	Inner Mongolia	50.783	121.517	74
+Genhe	根河市	CN	Inner Mongolia	50.783	121.517	74
+Mysłowice	梅斯沃維采	PL	Silesia	50.207	19.167	72
+Gulfport	格尔夫波特	US	Mississippi	30.367	-89.093	72
+Medenine	梅德寧	TN	Medenine Governorate	33.355	10.505	71
+Guiping	桂平	CN	Guangxi	23.395	110.074	71
+Guiping	桂平镇	CN	Guangxi	23.395	110.074	71
+Maidenhead	梅登黑德	GB	England	51.523	-0.720	70
+Rittō	栗東	JP	Shiga	35.027	136.000	70
+Gniezno	格涅兹诺	PL	Greater Poland	52.535	17.583	70
+Walnut Creek	核桃溪	US	California	37.906	-122.065	69
+Maple Grove	梅普尔格罗夫	US	Minnesota	45.072	-93.456	68
+Sanlúcar de Barrameda	桑卢卡尔德瓦拉梅达	ES	Andalusia	36.778	-6.351	68
+Sangamner	桑格阿姆內爾	IN	Maharashtra	19.568	74.212	67
+Sangamner	桑格阿姆内尔	IN	Maharashtra	19.568	74.212	67
+Kurihara	栗原	JP	Miyagi	38.750	141.000	67
+Qipan	棋盘村	CN	Jiangsu	34.245	118.221	66
+Tangxiang	棠香	CN	Chongqing	29.702	105.724	66
+Tangxiang	棠香街道	CN	Chongqing	29.702	105.724	66
+Granby	格兰比	CA	Quebec	45.400	-72.732	66
+Huanan	桦南	CN	Heilongjiang	46.236	130.546	66
+Huanan	桦南县	CN	Heilongjiang	46.236	130.546	66
+Huanan	桦南镇	CN	Heilongjiang	46.236	130.546	66
+Głogów	格沃古夫	PL	Lower Silesia	51.664	16.084	65
+Meleuz	梅列烏茲	RU	Bashkortostan Republic	52.965	55.933	65
+Grevenbroich	格雷文布羅伊希	DE	North Rhine-Westphalia	51.091	6.583	65
+Greenville	格林维尔	US	South Carolina	34.853	-82.394	65
+Sandefjord	桑德尔福德	NO	Vestfold	59.131	10.217	64
+Mercedes	梅塞德斯	AR	Buenos Aires	-34.651	-59.431	63
+Medicine Hat	梅迪辛哈特	CA	Alberta	50.039	-110.677	63
+Melipilla	梅利皮亞	CL	Santiago Metropolitan	-33.689	-71.215	63
+Graaff Reinet	格拉夫-里內特	ZA	Eastern Cape	-32.252	24.531	63
+Lishu	梨树	CN	Jilin	43.307	124.334	62
+Meriden	梅里登	US	Connecticut	41.538	-72.807	60
+Mielec	梅萊茨	PL	Subcarpathia	50.287	21.424	60
+Sakurai	桜井	JP	Nara	34.500	135.850	58
+Sakurai	桜井市	JP	Nara	34.500	135.850	58
+Sanford	桑福德	US	Florida	28.801	-81.273	58
+Göppingen	格平根	DE	Baden-Wurttemberg	48.704	9.652	58
+Santee	桑蒂	US	California	32.838	-116.974	58
+Görlitz	格尔利茨	DE	Saxony	51.155	14.989	58
+Medford	梅德福	US	Massachusetts	42.418	-71.106	57
+Medford	梅特福德	US	Massachusetts	42.418	-71.106	57
+Sendhwa	森德瓦	IN	Madhya Pradesh	21.686	75.096	56
+Dongola	棟古拉	SD	Northern State	19.182	30.477	56
+Melo	梅洛	UY	Cerro Largo	-32.368	-54.164	56
+Canterbury	根德伯里	GB	England	51.279	1.080	55
+Meerbusch	梅尔布施	DE	North Rhine-Westphalia	51.253	6.688	55
+Gravesend	格雷夫森德	GB	England	51.442	0.371	54
+Palm Beach Gardens	棕櫚灘花園	US	Florida	26.823	-80.139	53
+Universitäts- und Hansestadt Greifswald	格赖夫斯瓦尔德	DE	Mecklenburg-Vorpommern	54.089	13.402	53
+Methuen	梅休因	US	Massachusetts	42.726	-71.191	52
+Glendora	格伦多拉	US	California	34.136	-117.865	52
+Palm Desert	棕榈沙漠	US	California	33.723	-116.377	52
+Palm Desert	棕櫚沙漠	US	California	33.723	-116.377	52
+Grand Island	格蘭德艾蘭	US	Nebraska	40.925	-98.342	51
+Grapevine	格雷普韋恩	US	Texas	32.934	-97.078	51
+Grapevine	格雷普韦恩	US	Texas	32.934	-97.078	51
+Gelendzhik	格連吉克	RU	Krasnodar Krai	44.580	38.066	51
+Merzifon	梅爾濟豐	TR	Amasya	40.873	35.463	51
+Gronau	格羅瑙	DE	North Rhine-Westphalia	52.212	7.024	51

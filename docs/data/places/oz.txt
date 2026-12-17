@@ -1,0 +1,101 @@
+Gundupālaiyam	Ozhukarai	IN	Puducherry	11.941	79.803	300
+Ozerki		RU	St. Petersburg	60.039	30.311	95
+Ozerki	Ozierki	RU	St. Petersburg	60.039	30.311	95
+Ozamiz City		PH	Northern Mindanao	8.148	123.841	93
+Ozamiz City	Ozamis	PH	Northern Mindanao	8.148	123.841	93
+Ozamiz City	Ozamis City	PH	Northern Mindanao	8.148	123.841	93
+Ozersk		RU	Chelyabinsk	55.756	60.703	81
+Ozersk	Ozjorsk	RU	Chelyabinsk	55.756	60.703	81
+Ozersk	Ozyorsk	RU	Chelyabinsk	55.756	60.703	81
+Ozubulu		NG	Anambra	5.958	6.853	74
+Saint Cloud	Ozaagiiziibiing	US	Minnesota	45.561	-94.162	66
+Ozone Park		US	New York	40.677	-73.844	54
+Ozone Park	Ozon Park	US	New York	40.677	-73.844	54
+Ozone Park	Ozona Parko	US	New York	40.677	-73.844	54
+Ozar		IN	Maharashtra	20.095	73.928	51
+Ōzu		JP	Ehime	33.500	132.550	41
+Ōzu		JP	Kumamoto	32.880	130.872	35
+Ózd		HU	Borsod-Abaúj-Zemplén	48.217	20.300	30
+Ozëry		RU	Moscow Oblast	54.860	38.551	26
+Ozoir-la-Ferrière		FR	Île-de-France	48.767	2.669	23
+Ozorków		PL	Łódź Voivodeship	51.963	19.291	21
+Ozark		US	Missouri	37.021	-93.206	19
+Ozumba de Alzate		MX	México	19.037	-98.795	17
+Ozark		US	Alabama	31.459	-85.640	15
+Ozurgeti		GE	Guria	41.923	42.005	14
+Özdere		TR	İzmir Province	38.016	27.128	14
+Özerli		TR	Hatay	36.819	36.225	12
+Özgür Mahallesi		TR	Iğdır	39.906	44.049	11
+Ozherel’ye		RU	Moscow Oblast	54.792	38.266	11
+Ozimek		PL	Opole Voivodeship	50.679	18.214	10
+Ozerniy		RU	Tver Oblast	57.867	33.664	10
+Ōzato		JP	Osaka	34.969	135.411	9
+Ozzano dell'Emilia		IT	Emilia-Romagna	44.444	11.476	9
+Özalp		TR	Van	38.655	43.989	8
+Ożarów Mazowiecki		PL	Mazovia	52.210	20.797	8
+Ozieri		IT	Sardinia	40.586	9.003	8
+Ozora		JP	Hokkaido	43.913	144.169	7
+Ozërnyy		RU	Smolensk Oblast	55.580	32.413	6
+Ozerne		UA	Zhytomyr Oblast	50.178	28.734	6
+Ozërsk		RU	Kaliningrad Oblast	54.411	22.012	6
+Ozerne		UA	Odesa	45.406	28.669	5
+Ożarów		PL	Świętokrzyskie	50.888	21.667	5
+Ozerna		CA	Alberta	53.623	-113.449	4
+Ozun		RO	Covasna County	45.800	25.850	4
+Ozuluama de Mascareñas		MX	Veracruz	21.660	-97.850	4
+Ozatlán		SV	Usulutan	13.383	-88.500	4
+Ozark		US	Arkansas	35.487	-93.828	4
+Ozernyy		KZ	Karaganda	46.807	75.036	4
+Ozerna		UA	Ternopil	49.628	25.331	3
+Ozolnieki		LV	Jelgava Municipality	56.690	23.776	3
+Ozona		US	Texas	30.710	-101.201	3
+Ozernovskiy		RU	Kamchatka	51.496	156.501	3
+Özekli		TR	Diyarbakır Province	38.228	40.395	3
+Ozūndarreh		IR	Hamadan Province	35.540	48.345	2
+Ozhydiv		UA	Lviv	49.961	24.814	2
+Ozora		HU	Tolna County	46.751	18.400	2
+Ozouer-le-Voulgis		FR	Île-de-France	48.660	2.774	2
+Özbek		TR	İzmir Province	38.365	26.705	2
+Ozvār		IR	Isfahan	32.523	51.919	2
+Ożarowice		PL	Silesia	50.462	19.043	2
+Ozgoleh		IR	Kermanshah Province	34.832	45.843	2
+Özvatan Mahallesi		TR	Iğdır	39.889	43.983	1
+Ozelonacaxtla		MX	Puebla	20.047	-97.614	1
+Ozera		UA	Poltava	48.992	33.951	1
+Ozzero		IT	Lombardy	45.368	8.924	1
+Ozeryanivka		UA	Donetsk	48.274	37.973	1
+Ozzano Taro		IT	Emilia-Romagna	44.710	10.141	1
+Ozzano Monferrato		IT	Piedmont	45.106	8.372	1
+Ozheve		UA	Chernivtsi	48.558	27.464	1
+Ozegna		IT	Piedmont	45.348	7.745	1
+Özbek		TR	Mersin	36.968	34.944	1
+Ozalj		HR	Karlovac	45.613	15.478	1
+Ożarów		PL	Łódź Voivodeship	51.145	18.511	1
+Özbek		TR	Şırnak	37.178	41.693	1
+Oztocingo		MX	Guerrero	17.490	-98.678	1
+Ozan		TR	Adıyaman Province	37.822	37.680	1
+Özen		TR	Şırnak	37.264	41.979	1
+Ozolotepec		MX	Oaxaca	16.133	-96.371	1
+Özdemir		TR	Ağrı	39.060	42.772	1
+Ozeljan		SI	Urban Municipality of Nova Gorica	45.944	13.730	1
+Özbaşı		TR	Bartın	41.367	32.428	1
+Ozancık		TR	Aksaray	38.668	34.201	1
+Özbayat		TR	Isparta	38.259	31.224	1
+Ozomatlán		MX	Puebla	20.280	-98.037	1
+Özbek		TR	Diyarbakır Province	38.465	40.944	1
+Ozillac		FR	New Aquitaine	45.394	-0.394	1
+Ożarów		PL	Lublin	51.294	22.300	1
+Ozerne		UA	Mykolaiv	47.510	31.937	1
+Ozawkie		US	Kansas	39.233	-95.467	1
+Ozera		UA	Kirovohrad	48.883	33.183	1
+Özbilek		TR	Diyarbakır Province	38.251	39.854	1
+Ozanlar		TR	Şanlıurfa	36.945	38.899	1
+Ozanlar		TR	Düzce	40.821	31.107	1
+Özdirek		TR	Ağrı	39.482	43.102	1
+Ozan		FR	Auvergne-Rhône-Alpes	46.391	4.915	1
+Ozinki		RU	Saratov Oblast	51.199	49.726	0
+Ozoro		NG	Delta	5.547	6.226	0
+Ozërsk		RU	Chelyabinsk	55.760	60.714	0
+Özonak		TR	Nevşehir Province	38.812	34.841	0
+Özpınar		TR	Siirt	38.005	42.244	0
+Özvatan		TR	Kayseri	39.107	35.700	0

@@ -1,0 +1,165 @@
+Shenzhen	深セン市	CN	Guangdong	22.546	114.068	17494
+Shenzhen	深圳	CN	Guangdong	22.546	114.068	17494
+Shenzhen	深圳市	CN	Guangdong	22.546	114.068	17494
+Jinan	济南	CN	Shandong	36.668	116.997	8353
+Jinan	济南市	CN	Shandong	36.668	116.997	8353
+Hyderabad	海得拉巴	IN	Telangana	17.384	78.456	6993
+Puxi	浦西	CN	Shanghai	31.244	121.466	6684
+Pudong	浦东	CN	Shanghai	31.240	121.501	5682
+Pudong	浦东新区	CN	Shanghai	31.240	121.501	5682
+Pudong	浦東新区	CN	Shanghai	31.240	121.501	5682
+Zibo	淄博	CN	Shandong	36.791	118.063	4704
+Zibo	淄博市	CN	Shandong	36.791	118.063	4704
+Huai'an	淮安	CN	Jiangsu	33.589	119.019	4556
+Huai'an	淮安市	CN	Jiangsu	33.589	119.019	4556
+Los Angeles	洛杉矶	US	California	34.052	-118.244	3821
+Los Angeles	洛杉磯	US	California	34.052	-118.244	3821
+Puyang	浦阳	CN	Zhejiang	29.457	119.889	3590
+Puyang	浦阳街道	CN	Zhejiang	29.457	119.889	3590
+Pune	浦納	IN	Maharashtra	18.520	73.855	3124
+Pune	浦那	IN	Maharashtra	18.520	73.855	3124
+Huainan	淮南市	CN	Anhui	32.626	116.997	3034
+Haikou	海口	CN	Hainan	20.034	110.347	3002
+Haikou	海口市	CN	Hainan	20.034	110.347	3002
+Haiphong	海防市	VN	Hai Phong	20.865	106.683	2625
+Lomé	洛美	TG	Maritime	6.129	1.222	2188
+Hyderabad	海得拉巴	PK	Sindh	25.397	68.377	1921
+Cixi	浒山	CN	Zhejiang	30.176	121.246	1458
+Cixi	浒山街道	CN	Zhejiang	30.176	121.246	1458
+Luoyang	洛阳	CN	Henan	34.673	112.437	1391
+Luoyang	洛阳市	CN	Henan	34.673	112.437	1391
+Luoyang	洛陽	CN	Henan	34.673	112.437	1391
+Luoyang	洛陽市	CN	Henan	34.673	112.437	1391
+Guankou	浏阳	CN	Hunan	28.159	113.627	1380
+Guankou	浏阳市	CN	Hunan	28.159	113.627	1380
+Jining	济宁	CN	Shandong	35.405	116.581	1241
+Jining	济宁市	CN	Shandong	35.405	116.581	1241
+Huaibei	淮北	CN	Anhui	33.974	116.792	1113
+Huaibei	淮北市	CN	Anhui	33.974	116.792	1113
+Hamamatsu	浜松	JP	Shizuoka	34.700	137.733	792
+Hamamatsu	浜松市	JP	Shizuoka	34.700	137.733	792
+Binzhou	浜州市	CN	Shandong	37.367	118.017	683
+Vladivostok	海参崴	RU	Primorye	43.106	131.874	605
+Vladivostok	海參崴	RU	Primorye	43.106	131.874	605
+The Hague	海牙	NL	South Holland	52.077	4.299	474
+Sham Shui Po	深水埗區	HK	Sham Shui Po District	22.330	114.159	431
+Lobito	洛比托	AO	Benguela	-12.364	13.536	393
+Khamis Mushait	海米斯穆謝特	SA	'Asir Region	18.300	42.733	388
+Khamis Mushait	海米斯穆谢特	SA	'Asir Region	18.300	42.733	388
+Logan City	洛根市	AU	Queensland	-27.639	153.109	345
+Zinder	津德尔	NE	Zinder Region	13.807	8.988	319
+Haifa	海法	IL	Haifa	32.813	34.999	285
+Tsu	津市	JP	Mie	34.733	136.517	275
+Loja	洛哈	EC	Loja	-3.993	-79.204	274
+Fuling	涪陵	CN	Chongqing	29.710	107.394	269
+Nianbo	海东市	CN	Qinghai	36.480	102.416	260
+Tampines New Town	淡滨尼	SG		1.349	103.950	260
+Los Mochis	洛斯莫奇斯	MX	Sinaloa	25.791	-108.998	257
+Los Teques	洛斯特克斯	VE	Miranda	10.350	-67.043	252
+Jiyuan	济源	CN	Henan	35.089	112.588	242
+Jiyuan	济源县	CN	Henan	35.089	112.588	242
+Jiyuan	济源市	CN	Henan	35.089	112.588	242
+Hialeah	海厄利亞	US	Florida	25.858	-80.278	237
+Blagoveshchensk	海兰泡	RU	Amur Oblast	50.276	127.526	225
+Blagoveshchensk	海蘭泡	RU	Amur Oblast	50.276	127.526	225
+Haeju	海州	KP	South Hwanghae	38.041	125.715	222
+Wuhai	海勃湾	CN	Inner Mongolia	39.684	106.816	218
+Ziguinchor	济金绍尔	SN	Ziguinchor	12.568	-16.273	215
+Cape Coast	海岸角	GH	Central	5.105	-1.247	212
+Hailar	海拉尔区	CN	Inner Mongolia	49.200	119.700	211
+Hurghada	洪加達	EG	Red Sea	27.257	33.813	207
+Nagareyama	流山	JP	Chiba	35.856	139.903	200
+Nagareyama	流山市	JP	Chiba	35.856	139.903	200
+Haicheng	海城	CN	Liaoning	40.852	122.748	192
+Haicheng	海城市	CN	Liaoning	40.852	122.748	192
+Danshui	淡水	TW	Taipei	25.172	121.443	189
+Urayasu	浦安市	JP	Chiba	35.659	139.901	171
+Hayward	海沃德	US	California	37.669	-122.081	158
+Lizhi	涪陵区	CN	Chongqing	29.703	107.395	157
+Logroño	洛格罗尼奥	ES	La Rioja	42.466	-2.451	151
+Hailin	海林	CN	Heilongjiang	44.571	129.385	144
+Hailin	海林市	CN	Heilongjiang	44.571	129.385	144
+Heidelberg	海德堡	DE	Baden-Wurttemberg	49.408	8.691	143
+Lausanne	洛桑	CH	Vaud	46.516	6.633	139
+Ebina	海老名	JP	Kanagawa	35.381	139.397	137
+Ebina	海老名市	JP	Kanagawa	35.381	139.397	137
+Cap-Haïtien	海地角	HT	Nord	19.759	-72.198	135
+Nevinnomyssk	涅溫諾梅斯克	RU	Stavropol Kray	44.633	41.944	134
+High Wycombe	海威科姆	GB	England	51.629	-0.749	133
+High Wycombe	海韋甘比	GB	England	51.629	-0.749	133
+Khenifra	海尼夫拉	MA	Beni Mellal-Khenifra	32.935	-5.662	128
+Songnan	淞南	CN	Shanghai	31.350	121.482	127
+Neftekamsk	涅夫捷卡姆斯克	RU	Bashkortostan Republic	56.089	54.264	127
+Danshui	淡水	CN	Guangdong	22.798	114.467	127
+Los Ángeles	洛桑赫萊斯	CL	Biobio	-37.470	-72.354	125
+Haimen	海门	CN	Guangdong	23.193	116.612	125
+Haimen	海门镇	CN	Guangdong	23.193	116.612	125
+Heilbronn	海尔布隆	DE	Baden-Wurttemberg	49.140	9.221	121
+Urasoe	浦添	JP	Okinawa	26.259	127.730	116
+Taonan	洮南	CN	Jilin	45.333	122.785	113
+Taonan	洮南市	CN	Jilin	45.333	122.785	113
+Haikou	海口	CN	Yunnan	24.780	102.575	113
+Haikou	海口镇	CN	Yunnan	24.780	102.575	113
+Lowell	洛厄尔	US	Massachusetts	42.633	-71.316	111
+Lowell	洛厄爾	US	Massachusetts	42.633	-71.316	111
+High Point	海波因特	US	North Carolina	35.956	-80.005	110
+Hailun	海伦	CN	Heilongjiang	47.447	126.925	110
+Hailun	海伦市	CN	Heilongjiang	47.447	126.925	110
+Hailun	海伦镇	CN	Heilongjiang	47.447	126.925	110
+Lo Prado	洛普拉多	CL	Santiago Metropolitan	-33.444	-70.726	104
+Tsuyama	津山	JP	Okayama	35.052	133.999	102
+Tsuyama	津山市	JP	Okayama	35.052	133.999	102
+Hastings	海斯廷斯	GB	England	50.856	0.580	93
+Xihe	淅河	CN	Hubei	31.686	113.466	90
+Xihe	淅河镇	CN	Hubei	31.686	113.466	90
+Luomen	洛门	CN	Gansu	34.754	105.025	90
+Hongseong	洪城	KR	Chungcheongnam-do	36.602	126.661	89
+Lorena	洛雷纳	BR	São Paulo	-22.731	-45.125	89
+Hamakita	浜北市	JP	Shizuoka	34.800	137.783	87
+Lodwar	洛德瓦爾	KE	Turkana County	3.120	35.596	83
+Jinshi	津市	CN	Hunan	29.605	111.870	83
+Jinshi	津市市	CN	Hunan	29.605	111.870	83
+Paysandú	派桑杜	UY	Paysandú Department	-32.317	-58.081	82
+Rockhampton	洛坎普頓	AU	Queensland	-23.380	150.506	81
+Rockhampton	洛坎普顿	AU	Queensland	-23.380	150.506	81
+Qingquan	浠水县	CN	Hubei	30.451	115.256	76
+Helmond	海爾蒙德	NL	North Brabant	51.482	5.661	75
+Xianshuigu	津南	CN	Tianjin	38.985	117.383	74
+Xianshuigu	津南区	CN	Tianjin	38.985	117.383	74
+Lowestoft	洛斯托夫特	GB	England	52.475	1.752	71
+Hämeenlinna	海门林纳	FI	Kanta-Häme	60.996	24.464	68
+Tsushima	津島	JP	Aichi	35.167	136.717	68
+Nizhyn	涅任	UA	Chernihiv Oblast	51.048	31.888	67
+Lianyuan	涟源	CN	Hunan	27.688	111.664	67
+Lianyuan	涟源市	CN	Hunan	27.688	111.664	67
+Wuxi	浯溪	CN	Hunan	26.584	111.859	66
+Wuxi	浯溪镇	CN	Hunan	26.584	111.859	66
+Luoyang	洛阳	CN	Fujian	24.959	118.683	66
+Lodi	洛迪	US	California	38.130	-121.272	65
+Yangzhou	洋县	CN	Shaanxi	33.222	107.543	64
+Yangzhou	洋洲	CN	Shaanxi	33.222	107.543	64
+Yangzhou	洋洲镇	CN	Shaanxi	33.222	107.543	64
+Lorain	洛兰	US	Ohio	41.453	-82.182	64
+Los Andes	洛斯安第斯	CL	Valparaiso	-32.834	-70.598	63
+Asakusa	浅草	JP	Tokyo	35.717	139.796	62
+Asakusa	浅草区	JP	Tokyo	35.717	139.796	62
+Chełm	海乌姆	PL	Lublin	51.143	23.472	60
+Pucheng	浦城	CN	Fujian	27.923	118.533	60
+Pucheng	浦城县	CN	Fujian	27.923	118.533	60
+Haizhou	海州	CN	Jiangsu	34.582	119.129	59
+Langtoucun	浪头	CN	Liaoning	40.041	124.335	59
+Langtoucun	浪头村	CN	Liaoning	40.041	124.335	59
+Hongqiao	洪桥	CN	Hunan	26.768	112.108	58
+Lorient	洛里昂	FR	Brittany	47.748	-3.372	58
+Shenliu	深柳	CN	Hunan	29.414	112.164	58
+Hamada	浜田	JP	Shimane	34.883	132.083	57
+Hamada	浜田市	JP	Shimane	34.883	132.083	57
+Baidi	浣花溪	CN	Chongqing	31.058	109.591	56
+Paita	派塔	PE	Piura	-5.089	-81.114	56
+Paramount	派拉蒙	US	California	33.889	-118.160	55
+Highland	海兰	US	California	34.128	-117.209	55
+Lozova	洛佐瓦	UA	Kharkiv	48.891	36.314	54
+Herning	海宁	DK	Central Jutland	56.136	8.977	51
+Logan	洛根	US	Utah	41.735	-111.834	50
+Yanghe	洋河	CN	Shandong	36.138	119.914	50
+Heidenheim an der Brenz	海登海姆	DE	Baden-Wurttemberg	48.678	10.152	50

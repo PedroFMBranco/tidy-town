@@ -1,0 +1,1574 @@
+Chongqing	Trung Khanh	CN	Chongqing	29.560	106.558	22000
+Zhengzhou	Trinh Chau	CN	Henan	34.758	113.649	6651
+Changchun	Truong Xuan	CN	Jilin	43.880	125.323	5691
+Cape Town	Tref y Penrhyn	ZA	Western Cape	-33.926	18.423	4773
+Zibo	Truy Bac	CN	Shandong	36.791	118.063	4704
+Zhongshan	Trung Son	CN	Guangdong	22.523	113.379	3842
+Changsha	Truong Sa	CN	Hunan	28.199	112.971	3094
+Chaozhou	Trieu Chau	CN	Guangdong	23.654	116.623	1751
+Zhaoqing	Trieu Khanh	CN	Guangdong	23.049	112.461	1553
+Tirunelveli	trwnlwyly	IN	Tamil Nadu	8.727	77.684	1436
+Zhanjiang	Tram Giang	CN	Guangdong	21.234	110.387	1401
+Tbilisi	Triphelis	GE	Tbilisi	41.691	44.834	1331
+Tripoli		LY	Tripoli	32.887	13.187	1303
+Tripoli	Trables	LY	Tripoli	32.887	13.187	1303
+Tripoli	Trablus	LY	Tripoli	32.887	13.187	1303
+Tripoli	Triboli	LY	Tripoli	32.887	13.187	1303
+Tripoli	Tripili	LY	Tripoli	32.887	13.187	1303
+Tripoli	Tripole	LY	Tripoli	32.887	13.187	1303
+Tripoli	Tripolis	LY	Tripoli	32.887	13.187	1303
+Tripoli	Tripolo	LY	Tripoli	32.887	13.187	1303
+Tripoli	Tripoly	LY	Tripoli	32.887	13.187	1303
+Tripoli	Tripul	LY	Tripoli	32.887	13.187	1303
+Tripoli	Tripuli	LY	Tripoli	32.887	13.187	1303
+Tripoli	Trypali	LY	Tripoli	32.887	13.187	1303
+Tripoli	Trypolis	LY	Tripoli	32.887	13.187	1303
+Tripoli	trabls	LY	Tripoli	32.887	13.187	1303
+Tripoli	trabls  lybya	LY	Tripoli	32.887	13.187	1303
+Tripoli	trippeali	LY	Tripoli	32.887	13.187	1303
+Tripoli	trypwly	LY	Tripoli	32.887	13.187	1303
+Changzhi	Truong Tri	CN	Shanxi	36.184	113.105	1215
+Zhongwei	Trung Ve	CN	Ningxia	37.511	105.191	1175
+Zoucheng	Trau Thanh	CN	Shandong	35.401	116.966	1117
+Trujillo		PE	La Libertad	-8.116	-79.030	1068
+Trujillo	Troxillo	PE	La Libertad	-8.116	-79.030	1068
+Trujillo	Truchiljas	PE	La Libertad	-8.116	-79.030	1068
+Trujillo	Truhillu	PE	La Libertad	-8.116	-79.030	1068
+Trujillo	Trukhijo	PE	La Libertad	-8.116	-79.030	1068
+Trujillo	Trukhil'jo	PE	La Libertad	-8.116	-79.030	1068
+Trujillo	Trukhil'o	PE	La Libertad	-8.116	-79.030	1068
+Trujillo	Trukhiljo	PE	La Libertad	-8.116	-79.030	1068
+Trujillo	Trukhillo	PE	La Libertad	-8.116	-79.030	1068
+Trujillo	trujilo	PE	La Libertad	-8.116	-79.030	1068
+Trujillo	trwhyw	PE	La Libertad	-8.116	-79.030	1068
+Trujillo	trwkhyw	PE	La Libertad	-8.116	-79.030	1068
+Trujillo	trwkhyw  byrw	PE	La Libertad	-8.116	-79.030	1068
+Tiruchirappalli	Trichinapalli	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	Trichinopoli	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	Trichinopoly	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	Trichy	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	Trinchinopoly	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	tricimalaidurgam	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	trwchraply	IN	Tamil Nadu	10.816	78.697	1023
+Teresina	trysyna	BR	Piauí	-5.089	-42.802	871
+Teresina	trzynh	BR	Piauí	-5.089	-42.802	871
+Thiruvananthapuram	Trivandrum	IN	Kerala	8.486	76.949	788
+Thiruvananthapuram	tribanadrama	IN	Kerala	8.486	76.949	788
+Thiruvananthapuram	tribendrama	IN	Kerala	8.486	76.949	788
+Thiruvananthapuram	trywandrwm	IN	Kerala	8.486	76.949	788
+Thiruvananthapuram	trywwndrwm	IN	Kerala	8.486	76.949	788
+Chuzhou	Tru Chau	CN	Anhui	32.322	118.298	783
+Zhangjiakou	Truong Gia Khau	CN	Hebei	40.783	114.871	693
+Boston	Tramount	US	Massachusetts	42.358	-71.060	654
+Boston	Tremont	US	Massachusetts	42.358	-71.060	654
+Boston	Trimountain	US	Massachusetts	42.358	-71.060	654
+Boston	Trimountaine	US	Massachusetts	42.358	-71.060	654
+Dortmund	Tremonia	DE	North Rhine-Westphalia	51.515	7.466	588
+Nha Trang	Trang	VN	Khanh Hoa	12.245	109.194	579
+Zhangye	Truong Dich	CN	Gansu	38.934	100.452	507
+Ţarţūs	trtws	SY	Tartus	34.889	35.887	458
+Namp’o	Treaty Port	KP	Nampo	38.737	125.408	455
+Zhangjiajie	Truong Gia Gioi	CN	Hunan	29.129	110.478	442
+Kuala Terengganu	Trengganu	MY	Terengganu	5.330	103.141	426
+Kuala Terengganu	Tringano	MY	Terengganu	5.330	103.141	426
+Kuala Terengganu	Tringganu	MY	Terengganu	5.330	103.141	426
+Tirana	Trnava	AL	Tirana	41.327	19.819	418
+Utrecht	Traiectum ad Rhenum	NL	Utrecht	52.091	5.122	376
+Taraz	traz	KZ	Zhambyl	42.898	71.373	358
+Tarsus	trsws	TR	Mersin	36.918	34.893	351
+Tarsus	trsws  mrsyn	TR	Mersin	36.918	34.893	351
+Turmero	trmrw	VE	Aragua	10.229	-67.474	345
+Plovdiv	Trimontium	BG	Plovdiv	42.154	24.750	329
+Thrissur	Trichur	IN	Kerala	10.517	76.217	316
+Thrissur	Trichura	IN	Kerala	10.517	76.217	316
+Thrissur	trssuർ	IN	Kerala	10.517	76.217	316
+Hai Bà Trưng	Trưng	VN	Hanoi	21.013	105.848	304
+Tirupati	trwpty	IN	Andhra Pradesh	13.636	79.420	295
+Stoke-on-Trent	Trent	GB	England	53.004	-2.185	258
+Thị Trấn Đông Triều	Triều	VN	Quảng Ninh	21.082	106.514	249
+Thị Trấn Đông Triều	Trấn Đông Triều	VN	Quảng Ninh	21.082	106.514	249
+Trabzon		TR	Trabzon	41.005	39.727	244
+Trabzon	Trabzona	TR	Trabzon	41.005	39.727	244
+Trabzon	Trabzonas	TR	Trabzon	41.005	39.727	244
+Trabzon	Trapesonda	TR	Trabzon	41.005	39.727	244
+Trabzon	Trapezonte	TR	Trabzon	41.005	39.727	244
+Trabzon	Trapezounta	TR	Trabzon	41.005	39.727	244
+Trabzon	Trapezund	TR	Trabzon	41.005	39.727	244
+Trabzon	Trapezunt	TR	Trabzon	41.005	39.727	244
+Trabzon	Trapezus	TR	Trabzon	41.005	39.727	244
+Trabzon	Trapisonda	TR	Trabzon	41.005	39.727	244
+Trabzon	Trapizon	TR	Trabzon	41.005	39.727	244
+Trabzon	Trebisonda	TR	Trabzon	41.005	39.727	244
+Trabzon	Trebizond	TR	Trabzon	41.005	39.727	244
+Trabzon	Trebizonda	TR	Trabzon	41.005	39.727	244
+Trabzon	Trebizonde	TR	Trabzon	41.005	39.727	244
+Trabzon	trabajana	TR	Trabzon	41.005	39.727	244
+Trabzon	trabzwn	TR	Trabzon	41.005	39.727	244
+Trabzon	trbzwn	TR	Trabzon	41.005	39.727	244
+Trabzon	trebizona	TR	Trabzon	41.005	39.727	244
+Tri-Cities		US	Washington	46.245	-119.196	244
+Tri-Cities	Tri-Sities	US	Washington	46.245	-119.196	244
+Tri-Cities	Trije Steden	US	Washington	46.245	-119.196	244
+Vyhurivshchyna-Troyeshchyna	Troeshhina	UA	Kyiv City	50.511	30.603	240
+Vyhurivshchyna-Troyeshchyna	Troieshchyna	UA	Kyiv City	50.511	30.603	240
+Vyhurivshchyna-Troyeshchyna	Troyeshchyna	UA	Kyiv City	50.511	30.603	240
+Türkmenabat	trkman abad	TM	Lebap	39.073	63.579	231
+Türkmenabat	trkmn abad	TM	Lebap	39.073	63.579	231
+Türkmenabat	trkmynabat	TM	Lebap	39.073	63.579	231
+Tripoli		LB	North Lebanon	34.434	35.844	229
+Tripoli	Trablous	LB	North Lebanon	34.434	35.844	229
+Tripoli	Trablussam	LB	North Lebanon	34.434	35.844	229
+Tripoli	Tripole	LB	North Lebanon	34.434	35.844	229
+Tripoli	Tripoli i Libanon	LB	North Lebanon	34.434	35.844	229
+Tripoli	Tripolis	LB	North Lebanon	34.434	35.844	229
+Tripoli	Tripolo	LB	North Lebanon	34.434	35.844	229
+Tripoli	Tripuli	LB	North Lebanon	34.434	35.844	229
+Tripoli	Trypali	LB	North Lebanon	34.434	35.844	229
+Tripoli	Trypolis	LB	North Lebanon	34.434	35.844	229
+Tripoli	trabls	LB	North Lebanon	34.434	35.844	229
+Tripoli	trabls alsham	LB	North Lebanon	34.434	35.844	229
+Tripoli	trippeali	LB	North Lebanon	34.434	35.844	229
+Tripoli	trypwly	LB	North Lebanon	34.434	35.844	229
+Turkistan	trkstan	KZ	Turkistan	43.295	68.257	227
+Ternopil	trnwbl	UA	Ternopil	49.554	25.591	225
+Ternopil	trnwpwl	UA	Ternopil	49.554	25.591	225
+Sóc Trăng	Trăng	VN	Can Tho City	9.600	105.972	221
+Trondheim		NO	Trøndelag	63.430	10.395	217
+Trondheim	Troandin	NO	Trøndelag	63.430	10.395	217
+Trondheim	Trondheimas	NO	Trøndelag	63.430	10.395	217
+Trondheim	Trondhjem	NO	Trøndelag	63.430	10.395	217
+Trondheim	Trondkhajm	NO	Trøndelag	63.430	10.395	217
+Trondheim	Trondkhejm	NO	Trøndelag	63.430	10.395	217
+Trondheim	Trongejm	NO	Trøndelag	63.430	10.395	217
+Trondheim	Tronheima	NO	Trøndelag	63.430	10.395	217
+Trondheim	Tronkhejm	NO	Trøndelag	63.430	10.395	217
+Trondheim	Trontchaim	NO	Trøndelag	63.430	10.395	217
+Trondheim	Truondheims	NO	Trøndelag	63.430	10.395	217
+Trondheim	tronad'ehima	NO	Trøndelag	63.430	10.395	217
+Trondheim	troneim	NO	Trøndelag	63.430	10.395	217
+Trondheim	trwndhaym	NO	Trøndelag	63.430	10.395	217
+Trondheim	trwndhyym	NO	Trøndelag	63.430	10.395	217
+Târgu Mureş	trgw mwrs	RO	Mureș County	46.542	24.557	213
+Zhubei	Truc Bac	TW	Taiwan	24.838	121.008	213
+Turku	trkw	FI	Southwest Finland	60.451	22.269	207
+Trieste		IT	Friuli Venezia Giulia	45.650	13.777	204
+Trieste	Triestas	IT	Friuli Venezia Giulia	45.650	13.777	204
+Trieste	Triesti	IT	Friuli Venezia Giulia	45.650	13.777	204
+Trieste	Triesto	IT	Friuli Venezia Giulia	45.650	13.777	204
+Trieste	Triests	IT	Friuli Venezia Giulia	45.650	13.777	204
+Trieste	Trieszt	IT	Friuli Venezia Giulia	45.650	13.777	204
+Trieste	Trst	IT	Friuli Venezia Giulia	45.650	13.777	204
+Trieste	Tryest	IT	Friuli Venezia Giulia	45.650	13.777	204
+Trieste	tri xe s te	IT	Friuli Venezia Giulia	45.650	13.777	204
+Trieste	tri'esta	IT	Friuli Venezia Giulia	45.650	13.777	204
+Trieste	tri'este	IT	Friuli Venezia Giulia	45.650	13.777	204
+Trieste	triyesrre	IT	Friuli Venezia Giulia	45.650	13.777	204
+Trieste	triyeste	IT	Friuli Venezia Giulia	45.650	13.777	204
+Trieste	trysth	IT	Friuli Venezia Giulia	45.650	13.777	204
+Trieste	tryysty	IT	Friuli Venezia Giulia	45.650	13.777	204
+Toruń	trwny	PL	Kujawsko-Pomorskie	53.014	18.598	197
+Tirmiz	trmdh	UZ	Surxondaryo Region	37.224	67.278	183
+Tirmiz	trmz	UZ	Surxondaryo Region	37.224	67.278	183
+Thị Trấn Đại Từ	Trấn Đại Từ	VN	Thai Nguyen	21.634	105.638	179
+Tlemcen	Tremecen	DZ	Tlemcen	34.878	-1.315	174
+Aydın	Tralleis	TR	Aydın	37.845	27.840	163
+Aydın	Tralles	TR	Aydın	37.845	27.840	163
+Aydın	Tralli	TR	Aydın	37.845	27.840	163
+Trảng Bàng		VN	Tay Ninh	11.030	106.358	162
+Newport	Trefdraeth	GB	Wales	51.588	-2.998	162
+Đưc Trọng	Trọng	VN	Lam Dong	11.736	108.373	161
+Trà Vinh		VN	Vinh Long	9.947	106.342	160
+Thị Trấn Thuận Châu	Trấn Thuận Châu	VN	Sơn La Province	21.438	103.690	153
+Trois-Rivières		CA	Quebec	46.345	-72.548	144
+Trois-Rivières	Troa Rivier	CA	Quebec	46.345	-72.548	144
+Trois-Rivières	Troa Rivjer	CA	Quebec	46.345	-72.548	144
+Trois-Rivières	Trua Rivjeras	CA	Quebec	46.345	-72.548	144
+Trois-Rivières	Trua-Riv'er	CA	Quebec	46.345	-72.548	144
+Trois-Rivières	Trua-River	CA	Quebec	46.345	-72.548	144
+Trois-Rivières	Trua-Ryuer	CA	Quebec	46.345	-72.548	144
+Trois-Rivières	trw-rywyayr	CA	Quebec	46.345	-72.548	144
+Trois-Rivières	trwa ryfyyr	CA	Quebec	46.345	-72.548	144
+Trois-Rivières	trwa rywyr	CA	Quebec	46.345	-72.548	144
+Três Lagoas		BR	Mato Grosso do Sul	-20.788	-51.703	144
+Três Lagoas	tresa lagoyasa	BR	Mato Grosso do Sul	-20.788	-51.703	144
+Três Lagoas	trys laghwas	BR	Mato Grosso do Sul	-20.788	-51.703	144
+La Trinidad	Trinidad	PH	Cordillera	16.455	120.588	143
+Trindade		BR	Goiás	-16.649	-49.489	142
+Trindade	Trindadi	BR	Goiás	-16.649	-49.489	142
+Tarragona	trgwnh	ES	Catalonia	41.119	1.245	142
+Torbat-e Ḩeydarīyeh	trbt hydryh	IR	Razavi Khorasan	35.274	59.219	140
+Kāshmar	trshyz	IR	Razavi Khorasan	35.238	58.466	132
+Bến Tre	Truc Giang	VN	Vinh Long	10.241	106.376	124
+Maastricht	Traiectum Mosae	NL	Limburg	50.848	5.689	122
+Burton upon Trent	Trent	GB	England	52.807	-1.643	122
+Trento		IT	Trentino-Alto Adige	46.068	11.121	121
+Trento	Treant	IT	Trentino-Alto Adige	46.068	11.121	121
+Trento	Trehnta	IT	Trentino-Alto Adige	46.068	11.121	121
+Trento	Trent/o	IT	Trentino-Alto Adige	46.068	11.121	121
+Trento	Trentas	IT	Trentino-Alto Adige	46.068	11.121	121
+Trento	Trente	IT	Trentino-Alto Adige	46.068	11.121	121
+Trento	Trentu	IT	Trentino-Alto Adige	46.068	11.121	121
+Trento	Trident	IT	Trentino-Alto Adige	46.068	11.121	121
+Trento	Tridentum	IT	Trentino-Alto Adige	46.068	11.121	121
+Trento	Trient	IT	Trentino-Alto Adige	46.068	11.121	121
+Trento	Trionta	IT	Trentino-Alto Adige	46.068	11.121	121
+Trento	Trydent	IT	Trentino-Alto Adige	46.068	11.121	121
+Trento	trntw	IT	Trentino-Alto Adige	46.068	11.121	121
+Trento	tryntw	IT	Trentino-Alto Adige	46.068	11.121	121
+Tarnów	trnwb	PL	Lesser Poland	50.014	20.987	118
+Rivière-des-Prairies–Pointe-aux-Trembles	Trembles	CA	Quebec	45.641	-73.585	114
+Terrebonne	trbwn  kbk	CA	Quebec	45.700	-73.647	112
+Trincomalee		LK	Eastern Province	8.578	81.229	108
+Trincomalee	Trikomali	LK	Eastern Province	8.578	81.229	108
+Trincomalee	Trikunamalaja	LK	Eastern Province	8.578	81.229	108
+Trincomalee	Trincomali	LK	Eastern Province	8.578	81.229	108
+Trincomalee	Trinkomale	LK	Eastern Province	8.578	81.229	108
+Trincomalee	Trinkomalee	LK	Eastern Province	8.578	81.229	108
+Trincomalee	Trinkomali	LK	Eastern Province	8.578	81.229	108
+Trincomalee	Trinkomalis	LK	Eastern Province	8.578	81.229	108
+Trincomalee	Trinquemalay	LK	Eastern Province	8.578	81.229	108
+Trincomalee	Trynkamali	LK	Eastern Province	8.578	81.229	108
+Trincomalee	trinakomali	LK	Eastern Province	8.578	81.229	108
+Trincomalee	trnkwmaly	LK	Eastern Province	8.578	81.229	108
+Trincomalee	trynkwmaly	LK	Eastern Province	8.578	81.229	108
+Torbat-e Jām	trbt jam	IR	Razavi Khorasan	35.244	60.623	100
+Trier		DE	Rheinland-Pfalz	49.756	6.639	100
+Trier	Treier	DE	Rheinland-Pfalz	49.756	6.639	100
+Trier	Trev	DE	Rheinland-Pfalz	49.756	6.639	100
+Trier	Trevere	DE	Rheinland-Pfalz	49.756	6.639	100
+Trier	Treveri	DE	Rheinland-Pfalz	49.756	6.639	100
+Trier	Treveris	DE	Rheinland-Pfalz	49.756	6.639	100
+Trier	Treves	DE	Rheinland-Pfalz	49.756	6.639	100
+Trier	Trevir	DE	Rheinland-Pfalz	49.756	6.639	100
+Trier	Treviri	DE	Rheinland-Pfalz	49.756	6.639	100
+Trier	Treviro	DE	Rheinland-Pfalz	49.756	6.639	100
+Trier	Trewir	DE	Rheinland-Pfalz	49.756	6.639	100
+Trier	Trir	DE	Rheinland-Pfalz	49.756	6.639	100
+Trier	Trire	DE	Rheinland-Pfalz	49.756	6.639	100
+Trier	Triri	DE	Rheinland-Pfalz	49.756	6.639	100
+Trier	Tryr	DE	Rheinland-Pfalz	49.756	6.639	100
+Trier	Tryras	DE	Rheinland-Pfalz	49.756	6.639	100
+Trelew		AR	Chubut	-43.249	-65.305	98
+Trelew	Trelju	AR	Chubut	-43.249	-65.305	98
+Trelew	trlyw	AR	Chubut	-43.249	-65.305	98
+Trelew	trylyw	AR	Chubut	-43.249	-65.305	98
+Türkmenbaşy	trkman bashy	TM	Balkan	40.022	52.955	92
+Türkmenbaşy	trkmanbashy	TM	Balkan	40.022	52.955	92
+Türkmenbaşy	trkmnbashy  trkmanstan	TM	Balkan	40.022	52.955	92
+Tartu	trtw	EE	Tartu	58.381	26.725	91
+Macon	Troy	US	Georgia	32.841	-83.632	91
+Gatchina	Trock	RU	Leningradskaya Oblast'	59.576	30.128	90
+Trenton		US	New Jersey	40.217	-74.743	90
+Trenton	Trehntan	US	New Jersey	40.217	-74.743	90
+Trenton	Trehnton	US	New Jersey	40.217	-74.743	90
+Trenton	Trent Town	US	New Jersey	40.217	-74.743	90
+Trenton	Trent's Town	US	New Jersey	40.217	-74.743	90
+Trenton	Trentona	US	New Jersey	40.217	-74.743	90
+Trenton	Trentonas	US	New Jersey	40.217	-74.743	90
+Trenton	Trentonia	US	New Jersey	40.217	-74.743	90
+Trenton	Trents Town	US	New Jersey	40.217	-74.743	90
+Trenton	Trentun	US	New Jersey	40.217	-74.743	90
+Trenton	trentana	US	New Jersey	40.217	-74.743	90
+Trenton	trntwn	US	New Jersey	40.217	-74.743	90
+Trenton	tryntn	US	New Jersey	40.217	-74.743	90
+Tracy		US	California	37.740	-121.426	87
+Tracy	Trejsi	US	California	37.740	-121.426	87
+Tracy	trasay	US	California	37.740	-121.426	87
+Tracy	trasi	US	California	37.740	-121.426	87
+Tracy	trasy  kalyfwrnya	US	California	37.740	-121.426	87
+Tracy	tresi	US	California	37.740	-121.426	87
+Tracy	trysy  kalyfrnya	US	California	37.740	-121.426	87
+Tracy	tryysy	US	California	37.740	-121.426	87
+Treviso		IT	Veneto	45.667	12.242	86
+Treviso	Trevise	IT	Veneto	45.667	12.242	86
+Treviso	Trevixo	IT	Veneto	45.667	12.242	86
+Treviso	Trevizo	IT	Veneto	45.667	12.242	86
+Treviso	trwwyzw	IT	Veneto	45.667	12.242	86
+Trinidad		BO	Beni Department	-14.832	-64.903	84
+Trinidad	Trinidadas	BO	Beni Department	-14.832	-64.903	84
+Trinidad	trinidada	BO	Beni Department	-14.832	-64.903	84
+Trinidad	trynydad	BO	Beni Department	-14.832	-64.903	84
+Trinidad	trynydd	BO	Beni Department	-14.832	-64.903	84
+Troy		US	Michigan	42.606	-83.150	83
+Troy	Troj	US	Michigan	42.606	-83.150	83
+Troy	Troja	US	Michigan	42.606	-83.150	83
+Troy	Troy Corners	US	Michigan	42.606	-83.150	83
+Troy	trwy	US	Michigan	42.606	-83.150	83
+Troy	trwy  myshygan	US	Michigan	42.606	-83.150	83
+Torrevieja	trbykha	ES	Valencia	37.979	-0.682	83
+Troitsk		RU	Chelyabinsk	54.092	61.568	82
+Troitsk	Troic'k	RU	Chelyabinsk	54.092	61.568	82
+Troitsk	Troick	RU	Chelyabinsk	54.092	61.568	82
+Troitsk	Troitk	RU	Chelyabinsk	54.092	61.568	82
+Troitsk	Troitsk i Tsjeljabinsk oblast	RU	Chelyabinsk	54.092	61.568	82
+Troitsk	Troizk	RU	Chelyabinsk	54.092	61.568	82
+Troitsk	trwytsk	RU	Chelyabinsk	54.092	61.568	82
+Troitsk	trwytsk  awblast chlyabynsk	RU	Chelyabinsk	54.092	61.568	82
+Três Rios		BR	Rio de Janeiro	-22.117	-43.209	82
+Três Rios	Tres-Rius	BR	Rio de Janeiro	-22.117	-43.209	82
+Três Rios	tresa ri'osa	BR	Rio de Janeiro	-22.117	-43.209	82
+Três Corações		BR	Minas Gerais	-21.697	-45.253	80
+Três Corações	Tres Korasojns	BR	Minas Gerais	-21.697	-45.253	80
+Três Corações	tresa korakoyesa	BR	Minas Gerais	-21.697	-45.253	80
+Turbat	trbt	PK	Balochistan	26.001	63.048	76
+Trujillo Alto		PR	Trujillo Alto	18.355	-66.007	75
+Trujillo Alto	Trukhil'jo-Al'to	PR	Trujillo Alto	18.355	-66.007	75
+Trujillo Alto	Trukhil'o-Al'to	PR	Trujillo Alto	18.355	-66.007	75
+Trujillo Alto	Trukhilo Alto	PR	Trujillo Alto	18.355	-66.007	75
+Trujillo Alto	trujilo alato	PR	Trujillo Alto	18.355	-66.007	75
+Trujillo Alto	trujilo alto	PR	Trujillo Alto	18.355	-66.007	75
+Trujillo Alto	trwkhylw altw	PR	Trujillo Alto	18.355	-66.007	75
+Trujillo Alto	trwzhylw altw  pwrtwrykw	PR	Trujillo Alto	18.355	-66.007	75
+Troisdorf		DE	North Rhine-Westphalia	50.809	7.150	75
+Troisdorf	Trojsdorf	DE	North Rhine-Westphalia	50.809	7.150	75
+Troisdorf	trwysdwrf	DE	North Rhine-Westphalia	50.809	7.150	75
+Troisdorf	trwyzdwrf	DE	North Rhine-Westphalia	50.809	7.150	75
+Târgu Jiu	trgw zhy	RO	Gorj County	45.050	23.283	74
+Târgu Jiu	trgw zyw	RO	Gorj County	45.050	23.283	74
+Târgu Jiu	trjw jyw	RO	Gorj County	45.050	23.283	74
+Turlock	trlwk	US	California	37.495	-120.847	72
+Triyuga		NP	Koshi	26.792	86.699	71
+Trujillo		VE	Trujillo	9.366	-70.437	71
+Trujillo	Truchiljas	VE	Trujillo	9.366	-70.437	71
+Trujillo	Trukhil'o	VE	Trujillo	9.366	-70.437	71
+Trujillo	Truxillo	VE	Trujillo	9.366	-70.437	71
+Trujillo	trujilo	VE	Trujillo	9.366	-70.437	71
+Trujillo	trwkhyllw	VE	Trujillo	9.366	-70.437	71
+Trujillo	trwkhyw  trwkhyw	VE	Trujillo	9.366	-70.437	71
+Sougueur	Trezel	DZ	Tiaret	35.186	1.496	71
+Chapayevsk	Trotsk	RU	Samara Oblast	52.977	49.709	70
+Tripunittura		IN	Kerala	9.943	76.333	69
+Tripunittura	Tripunnittara	IN	Kerala	9.943	76.333	69
+Glen Burnie	Traceys Station	US	Maryland	39.163	-76.625	68
+Trapani		IT	Sicily	38.018	12.536	68
+Trapani	Trapena	IT	Sicily	38.018	12.536	68
+Târgovişte	Trgovisce	RO	Dâmbovița County	44.925	25.457	67
+Târgovişte	Trgoviste	RO	Dâmbovița County	44.925	25.457	67
+Târgovişte	Trhoviste	RO	Dâmbovița County	44.925	25.457	67
+Trang		TH	Trang	7.556	99.611	67
+Trang	tr a ng	TH	Trang	7.556	99.611	67
+Trang	tranga	TH	Trang	7.556	99.611	67
+Trang	trng	TH	Trang	7.556	99.611	67
+Từ Sơn	Treabong	VN	Bac Ninh	21.100	105.967	66
+Chokwé	Trigo Morais	MZ	Gaza Province	-24.533	32.983	64
+Chokwé	Trigo de Morais	MZ	Gaza Province	-24.533	32.983	64
+Trnava		SK	Trnava Region	48.378	17.586	63
+Trnava	Trnawa	SK	Trnava Region	48.378	17.586	63
+Trnava	tranabha	SK	Trnava Region	48.378	17.586	63
+Trnava	tranava	SK	Trnava Region	48.378	17.586	63
+Trnava	trnafa	SK	Trnava Region	48.378	17.586	63
+Trnava	trnbh	SK	Trnava Region	48.378	17.586	63
+Tríkala		GR	Thessaly	39.555	21.768	62
+Tríkala	Trikalon	GR	Thessaly	39.555	21.768	62
+Tríkala	Trikkaion	GR	Thessaly	39.555	21.768	62
+Tríkala	Trikkala	GR	Thessaly	39.555	21.768	62
+Tríkala	trhalh	GR	Thessaly	39.555	21.768	62
+Terre Haute	trh‌hwt  ayndyana	US	Indiana	39.467	-87.414	61
+Tartagal	trtgl	AR	Salta	-22.517	-63.806	61
+Troyes		FR	Grand Est	48.301	4.085	61
+Troyes	Trecae	FR	Grand Est	48.301	4.085	61
+Troyes	Troa	FR	Grand Est	48.301	4.085	61
+Troyes	Troias	FR	Grand Est	48.301	4.085	61
+Troyes	Troua	FR	Grand Est	48.301	4.085	61
+Troyes	Trua	FR	Grand Est	48.301	4.085	61
+Troyes	trwa	FR	Grand Est	48.301	4.085	61
+Troyes	trwa  fransh	FR	Grand Est	48.301	4.085	61
+Trinidad		CU	Sancti Spíritus Province	21.800	-79.983	60
+Trinidad	Trinidadas	CU	Sancti Spíritus Province	21.800	-79.983	60
+Trinidad	Trynidad	CU	Sancti Spíritus Province	21.800	-79.983	60
+Trinidad	trinidada	CU	Sancti Spíritus Province	21.800	-79.983	60
+Trinidad	trynydad  kwba	CU	Sancti Spíritus Province	21.800	-79.983	60
+Trinidad	trynydd	CU	Sancti Spíritus Province	21.800	-79.983	60
+Veliko Tŭrnovo	Trnova	BG	Veliko Tarnovo	43.081	25.629	59
+Veliko Tŭrnovo	Trnovo	BG	Veliko Tarnovo	43.081	25.629	59
+Trenčín		SK	Trenčín Region	48.895	18.044	58
+Trenčín	Trenchin	SK	Trenčín Region	48.895	18.044	58
+Trenčín	Trencsen	SK	Trenčín Region	48.895	18.044	58
+Trenčín	Trenczyn	SK	Trenčín Region	48.895	18.044	58
+Trenčín	Trentschin	SK	Trenčín Region	48.895	18.044	58
+Trenčín	Trentsen	SK	Trenčín Region	48.895	18.044	58
+Trenčín	traincina	SK	Trenčín Region	48.895	18.044	58
+Trenčín	trenacina	SK	Trenčín Region	48.895	18.044	58
+Trenčín	trencina	SK	Trenčín Region	48.895	18.044	58
+Trenčín	trnchyn	SK	Trenčín Region	48.895	18.044	58
+Trenčín	tryntshyn	SK	Trenčín Region	48.895	18.044	58
+Trảng Bom		VN	Dong Nai	10.954	107.006	58
+Três Pontas		BR	Minas Gerais	-21.367	-45.513	57
+Três Pontas	tresa pontasa	BR	Minas Gerais	-21.367	-45.513	57
+Trairi		BR	Ceará	-3.278	-39.269	56
+Trairi	Trahiry	BR	Ceará	-3.278	-39.269	56
+Trần Văn Thời		VN	Ca Mau	9.077	104.979	56
+Valdosta	Troupville	US	Georgia	30.833	-83.280	56
+Opava	Troppau	CZ	Moravian-Silesian Region	49.939	17.903	55
+Trani		IT	Apulia	41.277	16.410	54
+Trichardt		ZA	Mpumalanga	-26.492	29.229	53
+Tramandaí		BR	Rio Grande do Sul	-29.985	-50.134	53
+Tramandaí	Tramandahy	BR	Rio Grande do Sul	-29.985	-50.134	53
+Tres Arroyos		AR	Buenos Aires	-38.377	-60.276	52
+Tres Arroyos	Tres Arojosas	AR	Buenos Aires	-38.377	-60.276	52
+Tres Arroyos	Tres Arrojos	AR	Buenos Aires	-38.377	-60.276	52
+Tres Arroyos	tresa aro'osa	AR	Buenos Aires	-38.377	-60.276	52
+Tres Arroyos	tresa ayarayosa	AR	Buenos Aires	-38.377	-60.276	52
+Tres Arroyos	tresa eroyosa	AR	Buenos Aires	-38.377	-60.276	52
+Tres Arroyos	trs arwyws	AR	Buenos Aires	-38.377	-60.276	52
+Tres Arroyos	trys arwyws	AR	Buenos Aires	-38.377	-60.276	52
+Tarnobrzeg	trnwbzg	PL	Subcarpathia	50.573	21.679	50
+Treptow		DE	State of Berlin	52.494	13.445	50
+Troy		US	New York	42.728	-73.692	50
+Trstenik		RS	Central Serbia	43.617	21.003	49
+Trollhättan		SE	Västra Götaland	58.284	12.289	49
+Trollhättan	Trollhaettan	SE	Västra Götaland	58.284	12.289	49
+Tremembé		BR	São Paulo	-22.958	-45.549	48
+Transcona		CA	Manitoba	49.896	-97.006	43
+Tromsø		NO	Troms	69.649	18.955	42
+Tres Cantos		ES	Madrid	40.601	-3.708	42
+Trikonavattam		IN	Kerala	8.890	76.666	42
+Triprangod		IN	Kerala	10.842	75.949	41
+Trowbridge		GB	England	51.319	-2.209	41
+Trenque Lauquen		AR	Buenos Aires	-35.973	-62.733	40
+Troitsk		RU	Moscow	55.485	37.307	38
+Truganina		AU	Victoria	-37.817	144.750	36
+Trumbull		US	Connecticut	41.243	-73.201	36
+Tremblay-en-France		FR	Île-de-France	48.950	2.568	36
+Trëkhgornyy		RU	Chelyabinsk	54.817	58.448	34
+Třebíč		CZ	Vysocina	49.215	15.882	34
+Třinec		CZ	Moravian-Silesian Region	49.678	18.671	34
+Trebinje		BA	Srpska	42.712	18.344	33
+Trindade		BR	Pernambuco	-7.762	-40.268	32
+Tracuateua		BR	Pará	-1.076	-46.903	31
+Travnik		BA	Federation of B&H	44.226	17.666	31
+Trâu Quỳ		VN	Hanoi	21.020	105.937	30
+Triunfo		BR	Rio Grande do Sul	-29.943	-51.718	30
+Trutnov		CZ	Hradec Králové Region	50.561	15.913	29
+Trelleborg		SE	Skåne	55.375	13.157	29
+Trenggalek		ID	East Java	-8.076	111.706	29
+Três Marias		BR	Minas Gerais	-18.206	-45.242	29
+Trappes		FR	Île-de-France	48.774	2.018	28
+Truskavets		UA	Lviv	49.281	23.504	28
+Traipu		BR	Alagoas	-9.971	-37.003	28
+Trittāla		IN	Kerala	10.803	76.129	28
+Tristán Suárez		AR	Buenos Aires	-34.890	-58.568	28
+Traralgon		AU	Victoria	-38.195	146.542	27
+Triggiano		IT	Apulia	41.065	16.925	27
+Trípoli		GR	Peloponnese	37.510	22.379	27
+Tralee		IE	Munster	52.270	-9.703	26
+Treinta y Tres		UY	Treinta y Tres Department	-33.231	-54.386	26
+Troy		US	Ohio	40.039	-84.203	26
+Três Passos		BR	Rio Grande do Sul	-27.456	-53.932	25
+Treviglio		IT	Lombardy	45.521	9.591	25
+Três de Maio		BR	Rio Grande do Sul	-27.773	-54.240	25
+Tres Isletas		AR	Chaco	-26.341	-60.432	25
+Trafalgar		ES	Madrid	40.433	-3.701	25
+Três Coroas		BR	Rio Grande do Sul	-29.517	-50.778	24
+Triolet		MU	Pamplemousses	-20.058	57.550	24
+Trotwood		US	Ohio	39.797	-84.311	24
+Troitskaya		RU	Ingushetiya Republic	43.307	44.984	24
+Trucuk		ID	Central Java	-7.718	110.659	24
+Trångsund		SE	Stockholm	59.233	18.133	23
+Truro		GB	England	50.265	-5.054	23
+Trikarpūr South		IN	Kerala	12.116	75.185	23
+Trinidad		UY	Flores Department	-33.517	-56.900	23
+Tremont		US	New York	40.850	-73.906	23
+Trebišov		SK	Košice Region	48.629	21.720	23
+Tràm Chim		VN	Dong Thap	10.670	105.565	23
+Trizidela do Vale		BR	Maranhão	-4.572	-44.621	22
+Triparappu		IN	Tamil Nadu	8.395	77.266	22
+Trat		TH	Trat	12.244	102.515	22
+Traunreut		DE	Bavaria	47.963	12.592	21
+Troyan		BG	Lovech	42.894	24.716	21
+Trussville		US	Alabama	33.620	-86.609	21
+Trofa		PT	Porto	41.337	-8.560	21
+Trezzano sul Naviglio		IT	Lombardy	45.422	9.063	20
+Tropicana Indah		MY	Selangor	3.142	101.591	20
+Três Barras		BR	Santa Catarina	-26.106	-50.322	20
+Trostyanets		UA	Sumy	50.485	34.966	20
+Trecate		IT	Piedmont	45.434	8.736	19
+Troy		US	Alabama	31.809	-85.970	19
+Trzebinia		PL	Lesser Poland	50.159	19.470	19
+Trudovoye		RU	Primorye	43.303	132.079	18
+Traunstein		DE	Bavaria	47.868	12.643	18
+Trenton		US	Michigan	42.139	-83.178	18
+Tromsdalen		NO	Troms	69.650	19.017	18
+Trikarpūr North		IN	Kerala	12.146	75.175	18
+Tres de Mayo		MX	Morelos	18.869	-99.208	18
+Trāl		IN	Jammu and Kashmir	33.927	75.116	18
+Tres Valles		MX	Veracruz	18.239	-96.136	17
+Traiguén		CL	Araucania	-38.250	-72.670	17
+Tradate		IT	Lombardy	45.708	8.908	17
+Trentola-Ducenta		IT	Campania	40.975	14.175	17
+Trung Phụng		VN	Hanoi	21.000	105.833	17
+Trzcianka		PL	Greater Poland	53.041	16.456	17
+Trajpar		IN	Gujarat	22.816	70.867	17
+Troutdale		US	Oregon	45.539	-122.387	17
+Trinity-Bellwoods		CA	Ontario	43.648	-79.408	17
+Truckee		US	California	39.328	-120.183	16
+Tremedal		BR	Bahia	-14.976	-41.411	16
+Trubchevsk		RU	Bryansk Oblast	52.580	33.766	16
+Trudivskyi		UA	Donetsk	47.947	37.558	16
+Trento		PH	Caraga	8.046	126.064	16
+Trairão		BR	Pará	-4.574	-55.944	15
+Traverse City		US	Michigan	44.763	-85.621	15
+Trbovlje		SI	Municipality of Trbovlje	46.154	15.052	15
+Triunfo		BR	Pernambuco	-7.838	-38.102	15
+Trindade		BR	Santa Catarina	-27.586	-48.523	15
+Trossingen		DE	Baden-Wurttemberg	48.077	8.644	15
+Troon		GB	Scotland	55.544	-4.663	15
+Tredegar		GB	Wales	51.773	-3.247	15
+Trou aux Biches		MU	Pamplemousses	-20.033	57.550	15
+Tranås		SE	Jönköping	58.037	14.978	15
+Tracunhaém		BR	Pernambuco	-7.805	-35.240	14
+Troja		CZ	Prague	50.117	14.425	14
+Trepuzzi		IT	Apulia	40.405	18.076	14
+Trancoso		MX	Zacatecas	22.736	-102.366	14
+Travemünde		DE	Schleswig-Holstein	53.963	10.871	14
+Travemünde	Travemuende	DE	Schleswig-Holstein	53.963	10.871	14
+Trinitapoli		IT	Apulia	41.357	16.089	14
+Tryavna		BG	Gabrovo	42.867	25.500	14
+Tremelo		BE	Flanders	50.992	4.708	14
+Tricase		IT	Apulia	39.930	18.354	14
+Tremestieri Etneo		IT	Sicily	37.565	15.079	14
+Treuchtlingen		DE	Bavaria	48.955	10.908	13
+Trikūr		IN	Kerala	10.461	76.273	13
+Tranovaho		MG	Androy	-25.300	44.967	13
+Trastevere		IT	Lazio	41.883	12.467	13
+Truro		CA	Nova Scotia	45.367	-63.265	13
+Trebur		DE	Hesse	49.926	8.407	13
+Travagliato		IT	Lombardy	45.524	10.080	13
+Triel-sur-Seine		FR	Île-de-France	48.978	2.007	13
+Treharris		GB	Wales	51.665	-3.307	12
+Trenton		US	Ohio	39.481	-84.458	12
+Trzebnica		PL	Lower Silesia	51.311	17.063	12
+Travilah		US	Maryland	39.069	-77.263	12
+Trimbak		IN	Maharashtra	19.933	73.529	12
+Triều Khúc		VN	Hanoi	20.981	105.802	12
+Traun		AT	Upper Austria	48.221	14.238	12
+Tring		GB	England	51.795	-0.658	12
+Tranent		GB	Scotland	55.944	-2.954	12
+Tranekær		DK	South Denmark	54.998	10.844	12
+Trại Khoai		VN	Hanoi	21.132	105.345	12
+Trezzo sull'Adda		IT	Lombardy	45.605	9.514	12
+Trophy Club		US	Texas	32.998	-97.184	12
+Trélazé		FR	Pays de la Loire	47.446	-0.467	12
+Trinidad		CO	Casanare Department	5.408	-71.662	12
+Trostberg an der Alz		DE	Bavaria	48.028	12.558	12
+Troy		US	Missouri	38.979	-90.981	12
+Trapiche		PH	Western Visayas	10.684	122.432	12
+Três Barras do Paraná		BR	Paraná	-25.422	-53.183	11
+Três Cachoeiras		BR	Rio Grande do Sul	-29.456	-49.924	11
+Troitskiy		RU	Sverdlovsk Oblast	57.060	63.748	11
+Trinity		US	Florida	28.181	-82.682	11
+Troitskoye		RU	Altai Krai	52.983	84.680	11
+Trofarello		IT	Piedmont	44.982	7.747	11
+Trajano de Morais		BR	Rio de Janeiro	-22.063	-42.066	11
+Trou du Nord		HT	Nord-Est	19.617	-72.024	11
+Tres Ríos		CR	Cartago Province	9.907	-83.988	10
+Trahé		CI	Bas-Sassandra District	4.716	-7.176	10
+Trá Mhór		IE	Munster	52.162	-7.152	10
+Trzebiatów		PL	West Pomerania	54.061	15.265	10
+Trecastagni		IT	Sicily	37.615	15.078	10
+Trogir		HR	Split-Dalmatia	43.513	16.252	10
+Troy		US	Illinois	38.729	-89.883	10
+Troitskoye		RU	Kalmykiya Republic	46.413	44.258	10
+Tra Que Vegetable Village		VN	Da Nang City	15.902	108.339	10
+Triandría		GR	Central Macedonia	40.622	22.970	10
+Triunfo		BR	Paraíba	-6.567	-38.600	10
+Trets		FR	Provence-Alpes-Côte d'Azur	43.448	5.683	10
+Trujillo		HN	Colón Department	15.917	-85.953	10
+Trim		IE	Leinster	53.555	-6.792	10
+Trescine		IT	Campania	41.023	14.620	10
+Trujillo		ES	Extremadura	39.458	-5.882	9
+Trabia		IT	Sicily	38.004	13.634	9
+Treviolo		IT	Lombardy	45.674	9.612	9
+Trebbin		DE	Brandenburg	52.217	13.225	9
+Treuen		DE	Saxony	50.542	12.303	9
+Troina / Draginai		IT	Sicily	37.784	14.596	9
+Troya		CI	Montagnes	6.252	-7.495	9
+Trudobelikovskiy		RU	Krasnodar Krai	45.269	38.154	9
+Trois-Rivières		GP	Guadeloupe	15.976	-61.645	9
+Treze Tílias		BR	Santa Catarina	-27.002	-51.406	9
+Trường Sơn		VN	Hà Tĩnh Province	18.383	105.733	9
+Treuenbrietzen		DE	Brandenburg	52.098	12.873	9
+Trørød		DK	Capital Region	55.839	12.544	9
+Trescore Balneario		IT	Lombardy	45.694	9.842	8
+Trawaininkro		CI	Bas-Sassandra District	6.063	-6.881	8
+Trebisacce		IT	Calabria	39.871	16.534	8
+Trecase		IT	Campania	40.769	14.438	8
+Troitsko-Pechorsk		RU	Komi	62.719	56.172	8
+Tres Lomas		AR	Buenos Aires	-36.459	-62.862	8
+Třeboň		CZ	South Bohemian Region	49.004	14.771	8
+Tremonton		US	Utah	41.712	-112.166	8
+Triangle		US	Virginia	38.547	-77.337	8
+Trinidad		US	Colorado	37.169	-104.501	8
+Treorchy		GB	Wales	51.660	-3.506	8
+Trail		CA	British Columbia	49.100	-117.702	8
+Trebaseleghe		IT	Veneto	45.593	12.044	8
+Trzemeszno		PL	Greater Poland	52.561	17.823	8
+Tribeca		US	New York	40.715	-74.009	8
+Trittau		DE	Schleswig-Holstein	53.610	10.406	8
+Truşeni		MD	Chișinău Municipality	47.072	28.681	8
+Trostyanets		UA	Vinnytsia	48.509	29.227	8
+Trooz		BE	Wallonia	50.570	5.695	8
+Trofaiach		AT	Styria	47.425	15.007	8
+Trn		BA	Srpska	44.858	17.236	8
+Tropical Gardens		KY		19.291	-81.349	8
+Treze de Maio		BR	Santa Catarina	-28.559	-49.148	7
+Tranbjerg		DK	Central Jutland	56.095	10.136	7
+Trombudo Central		BR	Santa Catarina	-27.299	-49.790	7
+Tranqueras		UY	Rivera Department	-31.200	-55.750	7
+Trigueros		ES	Andalusia	37.386	-6.827	7
+Trumann		US	Arkansas	35.674	-90.507	7
+Troitske		UA	Luhansk	49.912	38.284	7
+Trignac		FR	Pays de la Loire	47.318	-2.189	7
+Trinidad de Copán		HN	Copán Department	14.946	-88.742	7
+Trstená		SK	Žilina Region	49.361	19.612	7
+Tres Postes		EC	Guayas	-1.987	-79.605	7
+Trévoux		FR	Auvergne-Rhône-Alpes	45.943	4.771	7
+Trino		IT	Piedmont	45.195	8.296	7
+Tremseh		SY	Hama	35.272	36.504	7
+Trust Feed		ZA	KwaZulu-Natal	-29.400	30.543	7
+Treasure Island		US	Florida	27.769	-82.769	7
+Trélissac		FR	New Aquitaine	45.196	0.783	7
+Trebujena		ES	Andalusia	36.871	-6.176	7
+Três Fronteiras		BR	São Paulo	-20.235	-50.890	7
+Trazegnies		BE	Wallonia	50.464	4.333	7
+Trégunc		FR	Brittany	47.856	-3.853	7
+Trílofos		GR	Central Macedonia	40.469	22.972	7
+Trinity		US	North Carolina	35.895	-79.991	7
+Trancas		AR	Tucuman	-26.231	-65.281	7
+Trochtelfingen		DE	Baden-Wurttemberg	48.308	9.245	7
+Tržačka Raštela		BA	Federation of B&H	44.976	15.785	7
+Troia		IT	Apulia	41.364	15.317	7
+Traiskirchen		AT	Lower Austria	48.015	16.293	7
+Treillières		FR	Pays de la Loire	47.331	-1.627	7
+Tremembé		BR	São Paulo	-23.459	-46.627	7
+Trà My		VN	Da Nang City	15.340	108.221	7
+Tropea		IT	Calabria	38.674	15.895	6
+Troitskaya		RU	Krasnodar Krai	45.135	38.125	6
+Trunovskoye		RU	Stavropol Kray	45.488	42.136	6
+Trevelin		AR	Chubut	-43.086	-71.464	6
+Trompsburg		ZA	Free State	-30.034	25.780	6
+Trith-Saint-Léger		FR	Hauts-de-France	50.317	3.483	6
+Trissino		IT	Veneto	45.560	11.377	6
+Troitskiy		RU	Belgorod Oblast	51.359	37.525	6
+Trimbach		CH	Solothurn	47.366	7.887	6
+Trebukhiv		UA	Kyiv Oblast	50.484	30.903	6
+Treffurt		DE	Thuringia	51.137	10.234	6
+Tres Marías		MX	Morelos	19.054	-99.244	6
+Trasacco		IT	Abruzzo	41.957	13.533	6
+Truth or Consequences		US	New Mexico	33.128	-107.253	6
+Trinity Beach		AU	Queensland	-16.789	145.697	6
+Traben-Trarbach		DE	Rheinland-Pfalz	49.951	7.116	6
+Trèbes		FR	Occitanie	43.210	2.442	6
+Trapeang Chan		KH	Kampong Chhnang	12.472	104.410	6
+Trenton		US	Missouri	40.079	-93.617	6
+Trujillo		CO	Valle del Cauca Department	4.213	-76.319	6
+Trial Farm		BZ	Orange Walk District	18.101	-88.566	6
+Trosa		SE	Södermanland	58.896	17.548	6
+Třešť		CZ	Vysocina	49.291	15.482	6
+Trouville-sur-Mer		FR	Normandy	49.366	0.080	6
+Trendelburg		DE	Hesse	51.574	9.421	6
+Truşeşti		RO	Botoșani County	47.767	27.017	6
+Trooper		US	Pennsylvania	40.150	-75.402	6
+Tremp		ES	Catalonia	42.167	0.895	6
+Třebechovice pod Orebem		CZ	Hradec Králové Region	50.201	15.992	6
+Trafaria		PT	Setúbal	38.672	-9.233	6
+Tricesimo		IT	Friuli Venezia Giulia	46.161	13.216	6
+Trakai		LT	Vilnius	54.638	24.934	6
+Triftern		DE	Bavaria	48.395	13.006	5
+Traversetolo		IT	Emilia-Romagna	44.642	10.380	5
+Transua		CI	Zanzan District	7.550	-3.014	5
+Tranby		NO	Buskerud	59.809	10.261	5
+Triberg		DE	Baden-Wurttemberg	48.132	8.233	5
+Tracyton		US	Washington	47.609	-122.655	5
+Trifeşti		RO	Iași County	47.450	27.517	5
+Triesen		LI	Triesen	47.108	9.528	5
+Trans-en-Provence		FR	Provence-Alpes-Côte d'Azur	43.503	6.486	5
+Trenzano		IT	Lombardy	45.477	10.011	5
+Troyitske		UA	Odesa	46.542	30.023	5
+Trappenkamp		DE	Schleswig-Holstein	54.040	10.215	5
+Trilport		FR	Île-de-France	48.957	2.951	5
+Třemošná		CZ	Plzeň Region	49.816	13.395	5
+Trifeşti		RO	Neamț County	46.917	26.817	5
+Tritenii de Jos		RO	Cluj County	46.583	24.000	5
+Tres Palos		MX	Guerrero	16.830	-99.778	5
+Tretiy Zanasyp		UA	Poltava	49.081	33.455	5
+Travelers Rest		US	South Carolina	34.968	-82.443	5
+Trevi		IT	Umbria	42.878	12.749	5
+Tricarico		IT	Basilicate	40.615	16.143	5
+Trương Xá Nội		VN	Thanh Hóa Province	19.917	105.917	5
+Três Palmeiras		BR	Rio Grande do Sul	-27.615	-52.844	5
+Trudarmeyskiy		RU	Kuzbass	54.132	86.410	5
+Trhové Sviny		CZ	South Bohemian Region	48.842	14.639	5
+Troizína		GR	Attica	37.497	23.363	5
+Traian		RO	Bacău County	46.633	27.033	5
+Trezzano Rosa		IT	Lombardy	45.582	9.486	5
+Trinidad de Viguera		MX	Oaxaca	17.131	-96.750	5
+Troitskoye		RU	Moscow Oblast	55.300	38.533	5
+Tríkomo		CY	Ammochostos	35.286	33.892	4
+Trentwood		US	Washington	47.697	-117.211	4
+Tres Picos		MX	Chiapas	15.882	-93.529	4
+Trodica		IT	The Marches	43.275	13.594	4
+Trevallyn		AU	Tasmania	-41.442	147.105	4
+Trung Lộc		VN	Hà Tĩnh Province	18.424	105.732	4
+Trapeang Sala Khang Lech		KH	Kampot	10.717	104.600	4
+Tragano		GR	West Greece	37.672	21.415	4
+Traganón		GR	Peloponnese	37.898	21.312	4
+Trinidad		HN	Santa Bárbara Department	15.142	-88.233	4
+Trebsen		DE	Saxony	51.289	12.755	4
+Triuggio		IT	Lombardy	45.661	9.267	4
+Trusetal		DE	Thuringia	50.783	10.417	4
+Triengen		CH	Lucerne	47.236	8.077	4
+Trent Woods		US	North Carolina	35.082	-77.086	4
+Tramelan		CH	Bern	47.223	7.103	4
+Tras Cerros		HN	Santa Bárbara Department	15.300	-88.667	4
+Trenton		US	Tennessee	35.981	-88.941	4
+Tramonti		IT	Campania	40.692	14.645	4
+Trachóni		CY		34.658	32.965	4
+Triptis		DE	Thuringia	50.736	11.870	4
+Trapeang Sala Khang Kaeut		KH	Kampot	10.704	104.620	4
+Triebes		DE	Thuringia	50.685	12.020	4
+Traitsching		DE	Bavaria	49.150	12.650	4
+Trévani		YT	Koungou	-12.734	45.199	4
+Troitskoye		RU	North Ossetia–Alania	43.762	44.684	4
+Transfiguración		MX	México	19.577	-99.415	4
+Trivero-Prativero-Ponzone		IT	Piedmont	45.660	8.174	4
+Trivières		BE	Wallonia	50.448	4.145	4
+Tresigallo-Final di Rero		IT	Emilia-Romagna	44.816	11.895	4
+Trenčianske Teplice		SK	Trenčín Region	48.911	18.167	4
+Tri-City		US	Oregon	42.985	-123.312	4
+Trzin		SI	Municipality of Trzin	46.136	14.562	4
+Troitsk		RU	Omsk Oblast	55.701	72.234	4
+Tregear		AU	New South Wales	-33.746	150.793	4
+Tresses		FR	New Aquitaine	44.849	-0.464	4
+Trstice		SK	Trnava Region	48.014	17.808	4
+Troistorrents		CH	Valais	46.229	6.916	4
+Treasure Lake		US	Pennsylvania	41.173	-78.716	4
+Tramagal		PT	Santarém	39.450	-8.250	4
+Trusan		MY	Sarawak	4.785	115.275	4
+Treviso		BR	Santa Catarina	-28.516	-49.458	4
+Trafalgar		AU	Victoria	-38.209	146.153	4
+Trnovec Bartolovečki		HR	Varaždin	46.295	16.399	4
+Trochu		CI	Lagunes District	6.032	-4.735	4
+Trumau		AT	Lower Austria	47.993	16.343	4
+Tranmere		AU	South Australia	-34.906	138.662	4
+Traian		RO	Brăila County	45.183	27.733	4
+Tržič		SI	Municipality of Tržič	46.364	14.310	4
+Tribuswinkel		AT	Lower Austria	48.006	16.271	4
+Trébeurden		FR	Brittany	48.769	-3.568	4
+Tregnago		IT	Veneto	45.514	11.164	4
+Trazo		ES	Galicia	43.017	-8.533	4
+Troyeshchyna		UA	Kyiv City	50.520	30.587	4
+Trappe		US	Pennsylvania	40.199	-75.476	4
+Trevose		US	Pennsylvania	40.146	-74.985	4
+Trenčianska Turná		SK	Trenčín Region	48.851	18.020	4
+Trevignano Romano		IT	Lazio	42.160	12.238	4
+Troianul		RO	Teleorman County	44.000	25.000	4
+Trebnje		SI	Trebnje	45.904	15.022	3
+Trige		DK	Central Jutland	56.253	10.148	3
+Trembleur		BE	Wallonia	50.695	5.726	3
+Tres Zapotes		MX	Veracruz	18.467	-95.438	3
+Traisen		AT	Lower Austria	48.040	15.609	3
+Troy		US	North Carolina	35.358	-79.894	3
+Trenel		AR	La Pampa	-35.698	-64.133	3
+Trierweiler		DE	Rheinland-Pfalz	49.762	6.560	3
+Traian		RO	Olt	44.017	24.450	3
+Trenčianske Stankovce		SK	Trenčín Region	48.840	17.985	3
+Tromello		IT	Lombardy	45.209	8.871	3
+Triunfo Potiguar		BR	Rio Grande do Norte	-5.867	-37.189	3
+Troarn		FR	Normandy	49.178	-0.182	3
+Trivalea-Moşteni		RO	Teleorman County	44.267	25.233	3
+Trinity		JE	Trinity	49.234	-2.093	3
+Tresserve		FR	Auvergne-Rhône-Alpes	45.676	5.899	3
+Trung Sơn		VN	Thừa Thiên Huế Province	16.325	107.161	3
+Třemošnice		CZ	Pardubice Region	49.869	15.580	3
+Tribano		IT	Veneto	45.209	11.836	3
+Trinidad		PH	Central Visayas	10.080	124.343	3
+Tranemo		SE	Västra Götaland	57.483	13.350	3
+Travedona Monate		IT	Lombardy	45.804	8.671	3
+Treeton		GB	England	53.386	-1.352	3
+Tracadie-Sheila		CA	New Brunswick	47.514	-64.918	3
+Traian		RO	Ialomița County	44.764	27.343	3
+Troitskoye		RU	Sakhalin Oblast	46.920	142.638	3
+Trafford		US	Pennsylvania	40.386	-79.759	3
+Trokpadrou		CI	Montagnes	7.322	-7.471	3
+Trombas		BR	Goiás	-13.509	-48.740	3
+Trois Pistoles		CA	Quebec	48.117	-69.167	3
+Trokolimpleu		CI	Montagnes	7.369	-8.126	3
+Tran		BG	Pernik	42.835	22.652	3
+Tribiano		IT	Lombardy	45.413	9.377	3
+Trippstadt		DE	Rheinland-Pfalz	49.359	7.775	3
+Trzebownisko		PL	Subcarpathia	50.078	22.037	3
+Trafford Park		GB	England	53.469	-2.312	3
+Trinity Park		AU	Queensland	-16.807	145.705	3
+Trouy		FR	Centre-Val de Loire	47.012	2.360	3
+Trott Park		AU	South Australia	-35.076	138.542	3
+Trashi Yangtse		BT	Trashi Yangste	27.612	91.498	3
+Tréguier		FR	Brittany	48.785	-3.232	3
+Trémentines		FR	Pays de la Loire	47.123	-0.787	3
+Trabuco Canyon		US	California	33.663	-117.590	3
+Trypillia		UA	Kyiv Oblast	50.118	30.781	3
+Tronzano Vercellese		IT	Piedmont	45.342	8.174	3
+Tres Algarrobos		AR	Buenos Aires	-35.196	-62.774	3
+Traînou		FR	Centre-Val de Loire	47.974	2.104	3
+Traismauer		AT	Lower Austria	48.350	15.733	3
+Trimdon		GB	England	54.699	-1.429	3
+Troyebratskiy		KZ	Kostanay	54.443	66.080	3
+Trianon		NC	South Province	-22.287	166.449	3
+Tribsees		DE	Mecklenburg-Vorpommern	54.096	12.757	3
+Trélon		FR	Hauts-de-France	50.058	4.102	3
+Três Ranchos		BR	Goiás	-18.354	-47.782	3
+Trappeto		IT	Sicily	38.069	13.038	3
+Trinity Ville		JM	Saint Thomas Parish	17.961	-76.514	3
+Trawniki		PL	Lublin	51.136	22.998	3
+Trmice		CZ	Ústí nad Labem Region	50.643	13.994	3
+Trinidad		PY	Itapúa	-27.131	-55.706	3
+Trimmis		CH	Grisons	46.901	9.561	3
+Trescore Cremasco		IT	Lombardy	45.403	9.623	3
+Trongsa		BT	Tongsa	27.503	90.507	3
+Três Forquilhas		BR	Rio Grande do Sul	-29.537	-50.064	3
+Trinity		US	Texas	30.945	-95.376	3
+Trudfront		RU	Astrakhan Oblast	45.935	47.669	3
+Trăisteni		RO	Prahova	45.339	25.728	3
+Trecella		IT	Lombardy	45.515	9.479	3
+Trnovec nad Váhom		SK	Nitra Region	48.149	17.931	3
+Trenton		US	Illinois	38.606	-89.682	3
+Trigg		AU	Western Australia	-31.869	115.757	3
+Trestieni		RO	Giurgiu County	44.504	25.758	3
+Troyel’ga		RU	Perm Krai	57.464	56.536	3
+Triesenberg		LI	Triesenberg	47.118	9.542	3
+Trosna		RU	Oryol oblast	52.445	35.780	3
+Transporte		MX	Durango	25.636	-103.542	3
+Três Arroios		BR	Rio Grande do Sul	-27.498	-52.149	3
+Tröstau		DE	Bavaria	50.017	11.950	3
+Tröstau	Troestau	DE	Bavaria	50.017	11.950	3
+Treize-Septiers		FR	Pays de la Loire	46.985	-1.230	3
+Travis Ranch		US	Texas	32.804	-96.473	3
+Troutman		US	North Carolina	35.701	-80.888	3
+Trafla-Gottron		CI	Sassandra-Marahoue	7.504	-6.377	3
+Trois-Ponts		BE	Wallonia	50.371	5.871	3
+Truchtersheim		FR	Grand Est	48.663	7.608	3
+Trzebież		PL	West Pomerania	53.660	14.516	2
+Trường Lộc		VN	Hà Tĩnh Province	18.466	105.693	2
+Trogleu		CI	Montagnes	7.074	-8.282	2
+Trzcińsko Zdrój		PL	West Pomerania	52.965	14.607	2
+Tranca		PH	Calabarzon	14.118	121.057	2
+Traona		IT	Lombardy	46.147	9.533	2
+Trenton		CA	Nova Scotia	45.615	-62.637	2
+Trzcinica		PL	Subcarpathia	49.743	21.418	2
+Trieben		AT	Styria	47.486	14.487	2
+Trafessou		CI	Woroba	7.753	-5.882	2
+Tramutola		IT	Basilicate	40.319	15.788	2
+Trebbo		IT	Emilia-Romagna	44.556	11.319	2
+Treffiagat		FR	Brittany	47.804	-4.264	2
+Trégastel		FR	Brittany	48.817	-3.500	2
+Trzciel		PL	Lubusz	52.365	15.873	2
+Treis-Karden		DE	Rheinland-Pfalz	50.172	7.302	2
+Tre Torri		IT	Lombardy	45.476	9.156	2
+Troyitske		UA	Odesa	47.639	30.290	2
+Trzciana		PL	Subcarpathia	50.072	21.838	2
+Treia		IT	The Marches	43.309	13.310	2
+Treffort-Cuisiat		FR	Auvergne-Rhône-Alpes	46.267	5.367	2
+Trélivan		FR	Brittany	48.434	-2.117	2
+Trichiana		IT	Veneto	46.081	12.141	2
+Trenton		US	Georgia	34.872	-85.509	2
+Trivignano		IT	Veneto	45.532	12.187	2
+Trosnyk		UA	Zakarpattia	48.095	22.949	2
+Trópaia		GR	Peloponnese	37.732	21.959	2
+Traian Vuia		RO	Timiș County	45.800	22.067	2
+Trzemeśnia		PL	Lesser Poland	49.828	20.022	2
+Trhová Hradská		SK	Trnava Region	47.990	17.761	2
+Troinex		CH	Geneva	46.163	6.147	2
+Trevignano		IT	Veneto	45.737	12.067	2
+Trowbridge Park		US	Michigan	46.557	-87.437	2
+Tremont		US	Illinois	40.528	-89.493	2
+Trudovoye		UA	Crimea	44.991	34.203	2
+Traian		RO	Teleorman County	43.767	25.000	2
+Tran		PH	Soccsksargen	6.720	124.055	2
+Trinity		US	Alabama	34.607	-87.088	2
+Tryduby		UA	Mykolaiv	48.076	30.413	2
+Travesseiro		BR	Rio Grande do Sul	-29.294	-52.055	2
+Trucksville		US	Pennsylvania	41.304	-75.932	2
+Trausdorf an der Wulka		AT	Burgenland	47.813	16.558	2
+Trąbki		PL	Mazovia	51.948	21.599	2
+Trhovište		SK	Košice Region	48.698	21.805	2
+Tretiy Severnyy		RU	Sverdlovsk Oblast	60.209	59.961	2
+Tréméven		FR	Brittany	47.898	-3.532	2
+Truro		US	Massachusetts	41.993	-70.050	2
+Tracy		US	Minnesota	44.233	-95.619	2
+Travancore		AU	Victoria	-37.781	144.935	2
+Trojanovice		CZ	Moravian-Silesian Region	49.520	18.238	2
+Tressange		FR	Grand Est	49.403	5.981	2
+Trenton		US	Florida	29.613	-82.818	2
+Trevi		IT	Lazio	41.905	12.492	2
+Trzebunia		PL	Lesser Poland	49.791	19.847	2
+Tryokhizbenka		UA	Luhansk	48.757	38.965	2
+Treponti		IT	Veneto	45.367	11.709	2
+Truskolasy		PL	Silesia	50.867	18.827	2
+Trosly-Breuil		FR	Hauts-de-France	49.400	2.967	2
+Trail Creek		US	Indiana	41.698	-86.859	2
+Trinità d'Agultu e Vignola		IT	Sardinia	40.984	8.916	2
+Transacqua		IT	Trentino-Alto Adige	46.174	11.833	2
+Trivolzio		IT	Lombardy	45.258	9.043	2
+Trykraty		UA	Mykolaiv	47.717	31.406	2
+Troubky		CZ	Olomouc Region	49.432	17.349	2
+Trexlertown		US	Pennsylvania	40.548	-75.606	2
+Träslövsläge		SE	Halland	57.054	12.279	2
+Trieux		FR	Grand Est	49.325	5.930	2
+Trodrou		CI	Montagnes	7.264	-7.283	2
+Tres Mezquites		MX	Michoacán	20.262	-101.627	2
+Troup		US	Texas	32.145	-95.121	2
+Travacò Siccomario		IT	Lombardy	45.149	9.160	2
+Tresques		FR	Occitanie	44.107	4.587	2
+Tregasio		IT	Lombardy	45.678	9.288	2
+Tromabo		CI	Lacs District	6.721	-4.708	2
+Trecasali		IT	Emilia-Romagna	44.937	10.273	2
+Trilj		HR	Split-Dalmatia	43.618	16.724	2
+Tremsbüttel		DE	Schleswig-Holstein	53.744	10.310	2
+Tresivio		IT	Lombardy	46.176	9.943	2
+Truccazzano		IT	Lombardy	45.485	9.470	2
+Tricht		NL	Gelderland	51.891	5.268	2
+Troubelice		CZ	Olomouc Region	49.817	17.081	2
+Trainer		US	Pennsylvania	39.828	-75.414	2
+Troy		US	Texas	31.207	-97.303	2
+Trevorton		US	Pennsylvania	40.781	-76.673	2
+Trumansburg		US	New York	42.542	-76.666	2
+Troubsko		CZ	South Moravian	49.170	16.511	2
+Trunkelsberg		DE	Bavaria	48.000	10.217	2
+Truyes		FR	Centre-Val de Loire	47.273	0.852	2
+Trestina		IT	Umbria	43.366	12.237	2
+Trivento		IT	Molise	41.770	14.546	2
+Trion		US	Georgia	34.544	-85.311	2
+Train		DE	Bavaria	48.733	11.833	2
+Tracy-le-Mont		FR	Hauts-de-France	49.472	3.009	2
+Trémuson		FR	Brittany	48.524	-2.850	2
+Trukhaniv		UA	Lviv	49.058	23.641	2
+Trasmiras		ES	Galicia	42.025	-7.617	2
+Trio Village		BZ	Toledo District	16.515	-88.636	2
+Trebarwith		GB	England	50.641	-4.750	2
+Traunkirchen		AT	Upper Austria	47.845	13.789	2
+Třebenice		CZ	Ústí nad Labem Region	50.476	13.990	2
+Tryon		US	North Carolina	35.340	-81.322	2
+Trzebinia		PL	Silesia	49.650	19.223	2
+Tremont		US	Pennsylvania	40.628	-76.387	2
+Tronville-en-Barrois		FR	Grand Est	48.720	5.278	2
+Tronca		IT	Calabria	39.246	17.106	2
+Triebel		DE	Saxony	50.372	12.121	2
+Trebgast		DE	Bavaria	50.067	11.550	2
+Trana		IT	Piedmont	45.039	7.421	2
+Trinity		KN	Trinity Palmetto Point	17.300	-62.776	2
+Triulzo Superiore		IT	Lombardy	45.427	9.250	2
+Trabiju		BR	São Paulo	-22.042	-48.336	2
+Trigolo		IT	Lombardy	45.330	9.814	2
+Trept		FR	Auvergne-Rhône-Alpes	45.687	5.318	2
+Tramoyes		FR	Auvergne-Rhône-Alpes	45.876	4.965	2
+Traer		US	Iowa	42.194	-92.465	2
+Trzebieszów		PL	Lublin	51.990	22.555	2
+Trinity Bay North		CA	Newfoundland and Labrador	48.522	-53.071	2
+Tranmere		AU	Tasmania	-42.922	147.417	2
+Trogen		DE	Bavaria	50.367	11.950	2
+Tryon		US	North Carolina	35.208	-82.238	2
+Troiandove		UA	Odesa	46.894	30.858	2
+Trogen		CH	Appenzell Ausserrhoden	47.408	9.465	2
+Trempealeau		US	Wisconsin	44.006	-91.442	2
+Tragliatella Campitello		IT	Lazio	42.013	12.252	2
+Trekanten		SE	Kalmar	56.700	16.117	2
+Tribunj		HR	Šibenik-Knin	43.755	15.744	2
+Tretiy Mikrorayon		UA	Zaporizhzhia	47.576	35.362	2
+Tremont		US	Maine	44.254	-68.351	2
+Trybukhivtsi		UA	Ternopil	49.046	25.447	2
+Trimsaran		GB	Wales	51.720	-4.242	2
+Tranou		CI	Lagunes District	6.230	-4.415	2
+Tremblay		FR	Brittany	48.422	-1.476	2
+Trönninge		SE	Halland	56.617	12.933	2
+Trönninge	Troenninge	SE	Halland	56.617	12.933	2
+Tršice		CZ	Olomouc Region	49.542	17.425	2
+Tragwein		AT	Upper Austria	48.333	14.622	2
+Trecenta		IT	Veneto	45.029	11.459	2
+Trouillas		FR	Occitanie	42.611	2.808	2
+Treffléan		FR	Brittany	47.682	-2.614	2
+Tricot		FR	Hauts-de-France	49.561	2.588	2
+Trie-Château		FR	Hauts-de-France	49.285	1.821	2
+Traiguera		ES	Valencia	40.525	0.290	2
+Trubschachen		CH	Bern	46.922	7.845	2
+Trabada		ES	Galicia	43.445	-7.195	2
+Tring-Jonction		CA	Quebec	46.273	-70.995	2
+Trossin		DE	Saxony	51.617	12.817	2
+Troyitske		UA	Mykolaiv	47.335	31.738	2
+Třebotov		CZ	Central Bohemia	49.972	14.291	2
+Treia		DE	Schleswig-Holstein	54.516	9.316	2
+Trudove		UA	Odesa	45.619	29.398	2
+Trub		CH	Bern	46.942	7.880	2
+Transito Tular		MX	Tabasco	18.338	-93.403	2
+Treignac		FR	New Aquitaine	45.537	1.795	2
+Tristach		AT	Tyrol	46.816	12.790	1
+Trentinara		IT	Campania	40.400	15.115	1
+Triandaíika		GR	West Greece	38.655	21.383	1
+Tres Garantías		MX	Sinaloa	25.885	-108.718	1
+Tres Estrellas		MX	México	19.587	-100.023	1
+Trzciana		PL	Lesser Poland	49.845	20.374	1
+Troisvierges		LU	Clervaux	50.121	6.000	1
+Trédrez-Locquémeau		FR	Brittany	48.700	-3.567	1
+Troy		US	Pennsylvania	40.915	-78.216	1
+Trablice		PL	Mazovia	51.352	21.129	1
+Troense		DK	South Denmark	55.033	10.644	1
+Tracy City		US	Tennessee	35.260	-85.736	1
+Truskaw		PL	Mazovia	52.301	20.782	1
+Trévol		FR	Auvergne-Rhône-Alpes	46.629	3.306	1
+Trafla		CI	Sassandra-Marahoue	7.633	-6.517	1
+Trenton		US	Maine	44.439	-68.370	1
+Tronconal		MX	Puebla	18.805	-98.484	1
+Trudovoye		UA	Crimea	45.238	33.758	1
+Tri-Lakes		US	Indiana	41.246	-85.442	1
+Trinità		IT	Piedmont	44.507	7.756	1
+Trévou-Tréguignec		FR	Brittany	48.814	-3.359	1
+Trinwillershagen		DE	Mecklenburg-Vorpommern	54.250	12.623	1
+Trąbki Wielkie		PL	Pomerania	54.171	18.540	1
+Trabitz		DE	Bavaria	49.800	11.900	1
+Trzebiel		PL	Lubusz	51.635	14.816	1
+Trejos		MX	Jalisco	20.793	-103.194	1
+Trstín		SK	Trnava Region	48.527	17.466	1
+Trip		RO	Satu Mare County	47.925	23.376	1
+Tres de Mayo		AR	Mendoza	-32.680	-68.639	1
+Trins		AT	Tyrol	47.083	11.417	1
+Trévé		FR	Brittany	48.212	-2.794	1
+Trapiche del Rosario		MX	Veracruz	19.543	-96.741	1
+Trélévern		FR	Brittany	48.809	-3.372	1
+Trecchina		IT	Basilicate	40.026	15.776	1
+Trebitz		DE	Saxony-Anhalt	51.586	11.920	1
+Treuddyn		GB	Wales	53.115	-3.120	1
+Trillo		ES	Castille-La Mancha	40.701	-2.593	1
+Triscina		IT	Sicily	37.587	12.789	1
+Treyvaux		CH	Fribourg	46.728	7.138	1
+Trautskirchen		DE	Bavaria	49.458	10.594	1
+Trujillanos		ES	Extremadura	38.952	-6.258	1
+Trun		FR	Normandy	48.843	0.033	1
+Tripoli		US	Iowa	42.808	-92.258	1
+Trulben		DE	Rheinland-Pfalz	49.139	7.544	1
+Troyitsko-Safonove		UA	Mykolaiv	47.676	32.866	1
+Trebatice		SK	Trnava Region	48.597	17.752	1
+Tryńcza		PL	Subcarpathia	50.161	22.550	1
+Troy		US	Tennessee	36.339	-89.164	1
+Tregarth		GB	Wales	53.190	-4.088	1
+Traian		RO	Tulcea County	45.029	28.235	1
+Trimdon Grange		GB	England	54.714	-1.426	1
+Trzciana		PL	Subcarpathia	50.308	21.337	1
+Trohempleu		CI	Montagnes	7.233	-8.187	1
+Trinità d'Agultu		IT	Sardinia	40.986	8.914	1
+Tréon		FR	Centre-Val de Loire	48.677	1.327	1
+Travesía		HN	Cortés Department	15.863	-87.905	1
+Trapiche de Abra		MX	Jalisco	20.540	-103.820	1
+Tritenii de Sus		RO	Cluj County	46.605	23.998	1
+Troy		US	Pennsylvania	41.786	-76.788	1
+Tre Fontane		IT	Sicily	37.570	12.724	1
+Trevenzuolo		IT	Veneto	45.270	10.934	1
+Trhový Štěpánov		CZ	Central Bohemia	49.711	15.014	1
+Tremezzo		IT	Lombardy	45.984	9.216	1
+Trun		CH	Grisons	46.743	8.987	1
+Trenčianske Jastrabie		SK	Trenčín Region	48.801	18.109	1
+Tres Capones		AR	Misiones	-28.004	-55.609	1
+Trnovlje pri Celju		SI	Urban Municipality of Celje	46.257	15.295	1
+Travers		CH	Neuchâtel	46.940	6.676	1
+Trécesson		CA	Quebec	48.652	-78.301	1
+Tres Cerros		MX	Chiapas	16.916	-92.473	1
+Tremignon		IT	Veneto	45.521	11.806	1
+Trestiana		RO	Vaslui County	46.200	27.650	1
+Troy		US	New Hampshire	42.824	-72.181	1
+Trinity Gardens		AU	South Australia	-34.914	138.641	1
+Tršić		RS	Central Serbia	44.495	19.265	1
+Tregaron		GB	Wales	52.219	-3.933	1
+Trambileno		IT	Trentino-Alto Adige	45.869	11.073	1
+Triguères		FR	Centre-Val de Loire	47.940	2.986	1
+Trizay		FR	New Aquitaine	45.882	-0.897	1
+Trąbki		PL	Lesser Poland	49.962	20.142	1
+Troissereux		FR	Hauts-de-France	49.480	2.045	1
+Trei Sate		RO	Mureș County	46.476	24.899	1
+Treasure Cay		BS	North Abaco	26.677	-77.286	1
+Tres Esquinas		CO	Tolima Department	3.865	-74.709	1
+Trassem		DE	Rheinland-Pfalz	49.578	6.525	1
+Trémery		FR	Grand Est	49.246	6.224	1
+Trincheras		MX	Sonora	30.398	-111.531	1
+Trangie		AU	New South Wales	-32.031	147.983	1
+Trzcinica		PL	Greater Poland	51.167	18.005	1
+Triginto		IT	Lombardy	45.402	9.325	1
+Trafalgar		US	Indiana	39.416	-86.151	1
+Trittenheim		DE	Rheinland-Pfalz	49.825	6.899	1
+Traplice		CZ	Zlín	49.131	17.436	1
+Trpinja		HR	Vukovar-Srijem	45.419	18.899	1
+Treppo Grande		IT	Friuli Venezia Giulia	46.200	13.153	1
+Tríkala		GR	Central Macedonia	40.598	22.557	1
+Trnava		CZ	Zlín	49.296	17.842	1
+Trarivi		IT	Emilia-Romagna	43.937	12.544	1
+Trapiche Viejo		MX	Veracruz	18.843	-96.946	1
+Trentham		AU	Victoria	-37.389	144.322	1
+Trykhaty		UA	Mykolaiv	47.140	31.821	1
+Trebendorf		DE	Saxony	51.528	14.573	1
+Treixedo		PT	Viseu	40.432	-8.094	1
+Třanovice		CZ	Moravian-Silesian Region	49.712	18.529	1
+Trélex		CH	Vaud	46.415	6.208	1
+Trangé		FR	Pays de la Loire	48.026	0.110	1
+Tres Bocas 1ra. Sección		MX	Tabasco	17.932	-93.874	1
+Troviggiano		IT	The Marches	43.379	13.250	1
+Traian		RO	Neamț County	46.833	26.577	1
+Travanca		PT	Coimbra	40.324	-8.187	1
+Trogui		CI	Montagnes	7.178	-8.014	1
+Troúlloi		CY	Larnaka	35.033	33.616	1
+Tr'Hy		VN	Da Nang City	15.796	107.366	1
+Tröbsdorf		DE	Thuringia	50.983	11.279	1
+Tröbsdorf	Troebsdorf	DE	Thuringia	50.983	11.279	1
+Trie-sur-Baïse		FR	Occitanie	43.321	0.371	1
+Tři Sekery		CZ	Carlsbad Region	49.942	12.617	1
+Trinlé		CI	Montagnes	7.207	-7.617	1
+Truman		US	Minnesota	43.828	-94.437	1
+Trachselwald		CH	Bern	47.017	7.736	1
+Trapivka		UA	Odesa	45.794	29.699	1
+Trojas		HN	Yoro Department	15.350	-86.700	1
+Trédarzec		FR	Brittany	48.787	-3.201	1
+Trollenhagen		DE	Mecklenburg-Vorpommern	53.607	13.291	1
+Trespaderne		ES	Castille and León	42.802	-3.390	1
+Trijueque		ES	Castille-La Mancha	40.774	-2.993	1
+Trechtingshausen		DE	Rheinland-Pfalz	50.010	7.847	1
+Traian		RO	Neamț County	46.991	26.904	1
+Trunding		AU	Queensland	-12.634	141.870	1
+Trappstadt		DE	Bavaria	50.319	10.570	1
+Treggiaia		IT	Tuscany	43.623	10.673	1
+Treffelstein		DE	Bavaria	49.422	12.616	1
+Triaize		FR	Pays de la Loire	46.393	-1.198	1
+Trappe		US	Maryland	38.658	-76.058	1
+Trausnitz		DE	Bavaria	49.521	12.262	1
+Tronconal		MX	Veracruz	19.565	-96.863	1
+Treznea		RO	Sălaj County	47.100	23.117	1
+Tresbœuf		FR	Brittany	47.883	-1.547	1
+Tressin		FR	Hauts-de-France	50.617	3.194	1
+Tredozio		IT	Emilia-Romagna	44.080	11.741	1
+Tresnuraghes		IT	Sardinia	40.252	8.521	1
+Tribes Hill		US	New York	42.955	-74.285	1
+Troy		US	Maine	44.665	-69.241	1
+Trial		US	Maryland	39.223	-76.753	1
+Trégourez		FR	Brittany	48.107	-3.863	1
+Treibach		AT	Carinthia	46.867	14.467	1
+Traînel		FR	Grand Est	48.417	3.450	1
+Treben		DE	Thuringia	51.050	12.417	1
+Trefnant		GB	Wales	53.225	-3.420	1
+Tríkeri		GR	Thessaly	39.101	23.077	1
+Troy		US	Kansas	39.783	-95.090	1
+Tronari		RO	Buzău County	45.219	26.438	1
+Třemešná		CZ	Moravian-Silesian Region	50.205	17.575	1
+Trinidad		MX	Chiapas	15.038	-92.118	1
+Trebel		DE	Lower Saxony	52.995	11.317	1
+Tramatza		IT	Sardinia	40.003	8.649	1
+Trassenheide		DE	Mecklenburg-Vorpommern	54.085	13.865	1
+Trevozzo		IT	Emilia-Romagna	44.950	9.395	1
+Tronget		FR	Auvergne-Rhône-Alpes	46.423	3.068	1
+Triei		IT	Sardinia	40.035	9.640	1
+Triunfo de Madero		MX	Chiapas	16.773	-93.772	1
+Trumbauersville		US	Pennsylvania	40.411	-75.378	1
+Treize-Vents		FR	Pays de la Loire	46.920	-0.849	1
+Trédion		FR	Brittany	47.793	-2.593	1
+Treynor		US	Iowa	41.233	-95.613	1
+Trévières		FR	Normandy	49.309	-0.904	1
+Trémorel		FR	Brittany	48.200	-2.288	1
+Traspinedo		ES	Castille and León	41.575	-4.476	1
+Trojes		MX	México	18.931	-100.277	1
+Tracy-sur-Loire		FR	Bourgogne-Franche-Comté	47.320	2.888	1
+Trautmannsdorf an der Leitha		AT	Lower Austria	48.024	16.633	1
+Trivignano Udinese		IT	Friuli Venezia Giulia	45.946	13.340	1
+Troitsko-Khartsyzk		UA	Donetsk	47.968	38.271	1
+Trinidad Zaachila		MX	Oaxaca	16.921	-96.764	1
+Trebnitz		DE	Saxony-Anhalt	51.094	12.066	1
+Tratalias		IT	Sardinia	39.103	8.579	1
+Trekhprudnoye		UA	Crimea	44.900	34.025	1
+Tramayes		FR	Bourgogne-Franche-Comté	46.305	4.603	1
+Tres Cabezas		MX	Puebla	19.881	-98.276	1
+Trzebiechów		PL	Lubusz	52.021	15.736	1
+Tres M (Pérez)		MX	Baja California	32.502	-116.791	1
+Třebařov		CZ	Pardubice Region	49.830	16.703	1
+Trunch		GB	England	52.862	1.397	1
+Trenta		IT	Calabria	39.285	16.321	1
+Troianivka		UA	Volyn	51.336	25.285	1
+Trebujeni		MD	Orhei	47.313	28.974	1
+Triton		CA	Newfoundland and Labrador	49.517	-55.615	1
+Trédaniel		FR	Brittany	48.358	-2.619	1
+Trstenci		BA	Srpska	45.049	17.797	1
+Tregynon		GB	Wales	52.579	-3.333	1
+Třebětín		CZ	South Moravian	49.559	16.589	1
+Tremont		US	Maryland	39.283	-76.694	1
+Trasanni		IT	The Marches	43.754	12.663	1
+Tresckow		US	Pennsylvania	40.913	-75.967	1
+Troy		US	Idaho	46.737	-116.770	1
+Treigny		FR	Bourgogne-Franche-Comté	47.550	3.183	1
+Trovo		IT	Lombardy	45.283	9.035	1
+Trinidad		US	Texas	32.144	-96.091	1
+Traonfla		CI	Sassandra-Marahoue	7.461	-6.177	1
+Troy		US	Montana	48.463	-115.890	1
+Travesio		IT	Friuli Venezia Giulia	46.197	12.867	1
+Trentels		FR	New Aquitaine	44.435	0.863	1
+Trashigang		BT	Trashigang District	27.333	91.554	1
+Tréméoc		FR	Brittany	47.906	-4.213	1
+Trent		DE	Mecklenburg-Vorpommern	54.521	13.256	1
+Troghi		IT	Tuscany	43.715	11.396	1
+Triunfo Número Dos		MX	Tamaulipas	22.533	-98.885	1
+Tréglamus		FR	Brittany	48.557	-3.275	1
+Tři Dvory		CZ	Central Bohemia	50.032	15.256	1
+Trhová Kamenice		CZ	Pardubice Region	49.787	15.816	1
+Tragána		GR	Central Greece	38.620	23.123	1
+Très-Saint-Rédempteur		CA	Quebec	45.433	-74.383	1
+Tretten		NO	Innlandet	61.314	10.301	1
+Troița		RO	Mureș County	46.484	24.770	1
+Trevi nel Lazio		IT	Lazio	41.863	13.248	1
+Troncones y Potrerillos		MX	Veracruz	20.477	-97.472	1
+Trönninge		SE	Halland	57.145	12.293	1
+Triabunna		AU	Tasmania	-42.508	147.911	1
+Traby		BY	Grodnenskaya	54.159	25.907	1
+Treffendel		FR	Brittany	48.040	-2.006	1
+Trezevant		US	Tennessee	36.011	-88.623	1
+Troitske		UA	Poltava	49.368	33.534	1
+Tranebjerg		DK	Central Jutland	55.833	10.597	1
+Trevélez		ES	Andalusia	37.000	-3.265	1
+Triovasálos		GR	South Aegean	36.745	24.433	1
+Tres Marías		MX	Michoacán	19.703	-101.116	1
+Trofors		NO	Nordland	65.533	13.406	1
+Troissy		FR	Grand Est	49.081	3.710	1
+Tröbitz		DE	Brandenburg	51.600	13.433	1
+Tresenda		IT	Lombardy	46.161	10.080	1
+Tríacastela		ES	Galicia	42.756	-7.241	1
+Trapiche Santa Cruz		MX	Oaxaca	16.762	-96.854	1
+Trílofo		GR	Central Macedonia	40.572	22.152	1
+Tracy-le-Val		FR	Hauts-de-France	49.488	3.009	1
+Tryfonivka		UA	Kherson	47.255	33.513	1
+Trnová		CZ	Plzeň Region	49.861	13.324	1
+Třebovice		CZ	Pardubice Region	49.859	16.502	1
+Troisvilles		FR	Hauts-de-France	50.105	3.470	1
+Tranquillity		US	California	36.649	-120.253	1
+Třebestovice		CZ	Central Bohemia	50.125	14.958	1
+Tréflez		FR	Brittany	48.623	-4.261	1
+Treffen		AT	Carinthia	46.670	13.859	1
+Tribune		US	Kansas	38.470	-101.753	1
+Tres Garantías		MX	Quintana Roo	18.193	-88.983	1
+Trykratne		UA	Mykolaiv	47.700	31.307	1
+Trinidad Ixtlán		MX	Oaxaca	17.267	-96.417	1
+Trodelepleu		CI	Montagnes	7.290	-8.179	1
+Tre Pontoni		IT	Lazio	42.104	12.565	1
+Trefonen		GB	England	52.833	-3.100	1
+Třebívlice		CZ	Ústí nad Labem Region	50.458	13.899	1
+Trappolone		IT	Emilia-Romagna	44.448	11.363	1
+Triadelphia		US	West Virginia	40.053	-80.628	1
+Trita		PE	Amazonas	-6.147	-78.013	1
+Trohe		DE	Hesse	50.610	8.753	1
+Trostan’		RU	Bryansk Oblast	52.526	32.015	1
+Trebitz		DE	Saxony-Anhalt	51.752	12.751	1
+Trypití		GR	South Aegean	36.737	24.428	1
+Trégomeur		FR	Brittany	48.566	-2.883	1
+Traian		RO	Mehedinți County	44.460	22.858	1
+Trautmannsdorf in Oststeiermark		AT	Styria	46.875	15.885	1
+Tron Hounien		CI	Montagnes	7.113	-8.156	1
+Troyitske		UA	Zaporizhzhia	47.056	36.866	1
+Tréveray		FR	Grand Est	48.611	5.398	1
+Trébry		FR	Brittany	48.356	-2.552	1
+Trzebielino		PL	Pomerania	54.200	17.087	1
+Trönningenäs		SE	Halland	57.138	12.226	1
+Trönningenäs	Troenningenaes	SE	Halland	57.138	12.226	1
+Trestia		RO	Maramureş	47.565	23.794	1
+Trčova		SI	Urban Municipality of Maribor	46.542	15.719	1
+Tres Cruces		MX	Guerrero	17.017	-98.926	1
+Tresdorf		AT	Lower Austria	48.383	16.350	1
+Trnovci		MK	Mogila	41.251	21.330	1
+Trans-sur-Erdre		FR	Pays de la Loire	47.477	-1.374	1
+Troshkovo		RU	Moscow Oblast	55.602	38.412	1
+Truesdale		US	Missouri	38.812	-91.130	1
+Trubaitsi		UA	Poltava	49.697	33.327	1
+Trespoux		FR	Occitanie	44.413	1.378	1
+Tresna		PL	Silesia	49.737	19.208	1
+Trzyciąż		PL	Lesser Poland	50.310	19.767	1
+Trébons		FR	Occitanie	43.102	0.120	1
+Treubach		AT	Upper Austria	48.196	13.211	1
+Tres Quebradas		PA	Los Santos Province	7.840	-80.407	1
+Trimont		US	Minnesota	43.762	-94.707	1
+Traver		US	California	36.455	-119.485	1
+Tréal		FR	Brittany	47.839	-2.224	1
+Trouville-la-Haule		FR	Normandy	49.419	0.578	1
+Travo		IT	Emilia-Romagna	44.863	9.544	1
+Trýfos		GR	West Greece	38.822	21.075	1
+Traders Cove		CA	British Columbia	49.941	-119.507	1
+Trail		US	Oregon	42.648	-122.811	1
+Triantafylliá		GR	Central Macedonia	40.984	23.348	1
+Trébrivan		FR	Brittany	48.308	-3.475	1
+Trenu		RO	Prahova	45.185	26.270	1
+Trialeti		GE	Kvemo Kartli	41.543	44.108	1
+Troncones		MX	Guerrero	17.779	-101.720	1
+Tresserre		FR	Occitanie	42.564	2.830	1
+Trnjani		HR	Brod-Posavina	45.188	18.142	1
+Trois-Palis		FR	New Aquitaine	45.641	0.056	1
+Trílofos		GR	Central Macedonia	40.371	22.459	1
+Tríbique		PA	Veraguas Province	7.995	-81.315	1
+Tranca Sasape		PE	Lambayeque	-6.493	-79.939	1
+Trévron		FR	Brittany	48.392	-2.063	1
+Tricerro		IT	Piedmont	45.236	8.327	1
+Troszyn		PL	Mazovia	53.031	21.731	1
+Trojanów		PL	Mazovia	51.692	21.811	1
+Trześń		PL	Subcarpathia	50.224	21.673	1
+Trudove		UA	Zaporizhzhia	46.956	35.167	1
+Treffieux		FR	Pays de la Loire	47.620	-1.538	1
+Trom		KH	Ratanakiri	13.691	107.181	1
+Trévignin		FR	Auvergne-Rhône-Alpes	45.706	5.955	1
+Trenkovo		HR	Požega-Slavonia	45.403	17.663	1
+Tres Álamos		MX	Chihuahua	30.825	-108.298	1
+Trnávka		CZ	Moravian-Silesian Region	49.685	18.178	1
+Trigomila		MX	Guerrero	17.584	-99.126	1
+Trud		RU	Tver Oblast	57.610	33.964	1
+Trboje		SI	Municipality of Šenčur	46.200	14.417	1
+Trizac		FR	Auvergne-Rhône-Alpes	45.253	2.539	1
+Trockenborn-Wolfersdorf		DE	Thuringia	50.783	11.700	1
+Trujillo		MX	Zacatecas	23.159	-103.181	1
+Trémeur		FR	Brittany	48.348	-2.264	1
+Trimbs		DE	Rheinland-Pfalz	50.317	7.300	1
+Trodena		IT	Trentino-Alto Adige	46.322	11.350	1
+Traryd		SE	Kronoberg	56.579	13.749	1
+Trzeszczany		PL	Lublin	50.821	23.737	1
+Trundle		AU	New South Wales	-32.925	147.711	1
+Triunfo Agrarista		MX	Chiapas	16.855	-93.071	1
+Travecy		FR	Hauts-de-France	49.687	3.359	1
+Trouhans		FR	Bourgogne-Franche-Comté	47.149	5.275	1
+Truchas		ES	Castille and León	42.261	-6.436	1
+Tréauville		FR	Normandy	49.531	-1.812	1
+Travaillan		FR	Provence-Alpes-Côte d'Azur	44.183	4.901	1
+Transcona South		CA	Manitoba	49.879	-97.004	1
+Tres		IT	Trentino-Alto Adige	46.322	11.097	1
+Trigomil		MX	Nayarit	21.394	-104.793	1
+Treglio		IT	Abruzzo	42.262	14.423	1
+Trimble		US	Missouri	39.471	-94.565	1
+Trzebiszewo		PL	Lubusz	52.628	15.400	1
+Trans-la-Forêt		FR	Brittany	48.500	-1.600	1
+Trozandepleu		CI	Montagnes	7.220	-8.178	1
+Trafford		US	Alabama	33.818	-86.743	1
+Tre Berte		IT	Tuscany	43.097	11.890	1
+Trnov		CZ	Hradec Králové Region	50.245	16.164	1
+Tripp		US	South Dakota	43.226	-97.966	1
+Trojes de Paúl		MX	Guanajuato	20.322	-101.769	1
+Troszyn		PL	West Pomerania	52.771	14.560	1
+Trawsfynydd		GB	Wales	52.902	-3.923	1
+Trenton		US	Texas	33.431	-96.339	1
+Trinidad		BZ	Orange Walk District	18.024	-88.687	1
+Tramm		DE	Mecklenburg-Vorpommern	53.522	11.648	1
+Trivigno		IT	Basilicate	40.580	15.989	1
+Trasdorf		AT	Lower Austria	48.313	15.878	1
+Trimble		US	Tennessee	36.203	-89.191	1
+Tragákion		GR	Ionian Islands	37.813	20.832	1
+Trosly-Loire		FR	Hauts-de-France	49.519	3.229	1
+Trémont-sur-Saulx		FR	Grand Est	48.749	5.060	1
+Tréveneuc		FR	Brittany	48.664	-2.871	1
+Treffrin		FR	Brittany	48.299	-3.517	1
+Tres Lagunas		MX	Querétaro	21.330	-99.205	1
+Tracy		CA	New Brunswick	45.677	-66.684	1
+Troian		RO	Vâlcea County	45.079	24.349	1
+Trzcianne		PL	Podlasie	53.346	22.683	1
+Triggianello		IT	Apulia	40.925	17.169	1
+Trnava		CZ	Vysocina	49.255	15.927	1
+Trefriw		GB	Wales	53.151	-3.826	1
+Trémolat		FR	New Aquitaine	44.876	0.830	1
+Traenheim		FR	Grand Est	48.596	7.465	1
+Triádhion		GR	Central Macedonia	40.547	23.049	1
+Treignes		BE	Wallonia	50.092	4.670	1
+Troskotovice		CZ	South Moravian	48.919	16.438	1
+Tribalj		HR	Primorje-Gorski Kotar	45.221	14.679	1
+Truttemer-le-Grand		FR	Normandy	48.781	-0.818	1
+Trpanj		HR	Dubrovnik-Neretva	43.008	17.275	1
+Trèves		FR	Auvergne-Rhône-Alpes	45.539	4.676	1
+Třebichovice		CZ	Central Bohemia	50.190	14.079	1
+Trafinello I		IT	Calabria	39.054	17.105	1
+Trapiche		MX	Veracruz	21.369	-98.280	1
+Trudolyubovka		UA	Crimea	45.217	35.152	1
+Trema		HR	Koprivnica-Križevci	45.985	16.600	1
+Trepalle		IT	Lombardy	46.527	10.176	1
+Trnava pri Laborci		SK	Košice Region	48.818	21.932	1
+Trouville		FR	Normandy	49.573	0.601	1
+Trestioara		RO	Prahova	45.142	25.946	1
+Tre Croci		IT	Abruzzo	42.358	14.087	1
+Trigaches		PT	Beja	38.091	-7.972	1
+Trüllikon		CH	Zurich	47.635	8.689	1
+Trnávka		SK	Trnava Region	48.014	17.405	1
+Trstěnice		CZ	South Moravian	48.987	16.195	1
+Trilbardou		FR	Île-de-France	48.943	2.806	1
+Trnje		SI	Municipality of Črenšovci	46.587	16.308	1
+Trévérien		FR	Brittany	48.371	-1.928	1
+Trelly		FR	Normandy	48.960	-1.427	1
+Trapiche		PE	Lima region	-11.720	-76.964	1
+Trenton		US	Nebraska	40.176	-101.013	1
+Truchas		US	New Mexico	36.044	-105.812	1
+Trute		PL	Lesser Poland	49.492	19.968	1
+Tressignaux		FR	Brittany	48.617	-2.984	1
+Trhanov		CZ	Plzeň Region	49.420	12.846	1
+Trasadingen		CH	Schaffhausen	47.669	8.430	1
+Trebiciano		IT	Friuli Venezia Giulia	45.672	13.825	1
+Tréguidel		FR	Brittany	48.602	-2.943	1
+Traisen		DE	Rheinland-Pfalz	49.821	7.820	1
+Travčice		CZ	Ústí nad Labem Region	50.503	14.190	1
+Trout Lake		US	Washington	45.997	-121.528	1
+Triglitz		DE	Brandenburg	53.211	12.102	1
+Treppo Carnico		IT	Friuli Venezia Giulia	46.533	13.043	1
+Tréméreuc		FR	Brittany	48.558	-2.064	1
+Traventhal		DE	Schleswig-Holstein	53.898	10.319	1
+Trelins		FR	Auvergne-Rhône-Alpes	45.728	4.007	1
+Tramain		FR	Brittany	48.401	-2.402	1
+Traves		IT	Piedmont	45.268	7.431	1
+Traskwood		US	Arkansas	34.449	-92.654	1
+Trifýlli		GR	Central Macedonia	40.791	22.264	1
+Trego		US	Montana	48.705	-114.869	1
+Trevões		PT	Viseu	41.081	-7.435	1
+Trestioara		RO	Gorj County	44.780	23.180	1
+Trigny		FR	Grand Est	49.303	3.896	1
+Troupoungo		CI	Savanes District	9.306	-5.741	1
+Tribogna		IT	Liguria	44.417	9.196	1
+Trongisvágur		FO	Suðuroy	61.563	-6.848	1
+Traralgon South		AU	Victoria	-38.290	146.546	1
+Trunca		IT	Calabria	38.046	15.751	1
+Trémouilles		FR	Occitanie	44.245	2.644	1
+Trout Valley		US	Illinois	42.198	-88.253	1
+Treteau		FR	Auvergne-Rhône-Alpes	46.367	3.526	1
+Triana		US	Alabama	34.586	-86.733	1
+Trnava		HR	County of Osijek-Baranja	45.261	18.253	1
+Trzcinna		PL	West Pomerania	52.882	15.011	1
+Tropovci		SI	Municipality of Tišina	46.654	16.103	1
+Truro		AU	South Australia	-34.409	139.127	1
+Tritanti		IT	Calabria	38.449	16.101	1
+Trattenbach		AT	Lower Austria	47.600	15.867	1
+Trudoliub		UA	Poltava	49.994	33.537	1
+Trumilly		FR	Hauts-de-France	49.243	2.801	1
+Tréglonou		FR	Brittany	48.551	-4.541	1
+Tres Aguas		MX	Veracruz	19.121	-97.048	1
+Tria		RO	Bihor County	47.233	22.266	1
+Trojes		MX	Zacatecas	22.821	-103.538	1
+Tropic		US	Utah	37.625	-112.082	1
+Trudolyubovka		UA	Crimea	44.787	33.994	1
+Trinidad Norte		MX	Zacatecas	22.457	-101.517	1
+Tramolé		FR	Auvergne-Rhône-Alpes	45.518	5.269	1
+Tres de Mayo		MX	Tamaulipas	22.407	-98.022	1
+Troche		FR	New Aquitaine	45.388	1.441	1
+Trondes		FR	Grand Est	48.716	5.773	1
+Trout River		CA	Newfoundland and Labrador	49.483	-58.132	1
+Trenton		US	Utah	41.918	-111.942	1
+Tribehou		FR	Normandy	49.212	-1.243	1
+Treschè Conca		IT	Veneto	45.839	11.429	1
+Trumpeter Area		CA	Alberta	53.591	-113.675	1
+Tryon		US	Oklahoma	35.870	-96.964	1
+Traboch		AT	Styria	47.377	14.986	1
+Trebarwith Strand		GB	England	50.645	-4.758	1
+Tröbnitz		DE	Thuringia	50.833	11.733	0
+Trasaghis		IT	Friuli Venezia Giulia	46.282	13.075	0
+Trontano		IT	Piedmont	46.122	8.333	0
+Trequanda		IT	Tuscany	43.187	11.668	0
+Tresjuncos		ES	Castille-La Mancha	39.701	-2.755	0
+Tröndel		DE	Schleswig-Holstein	54.333	10.517	0
+Treplin		DE	Brandenburg	52.400	14.400	0
+Trzydnik Duży		PL	Lublin	50.849	22.134	0
+Tricio		ES	La Rioja	42.402	-2.719	0
+Trnovska Vas		SI	Municipality of Trnovska Vas	46.520	15.887	0
+Tripi		IT	Sicily	38.047	15.097	0
+Trevico		IT	Campania	41.048	15.233	0
+Trebbio		IT	Lombardy	45.713	10.461	0
+Trigueros del Valle		ES	Castille and León	41.830	-4.652	0
+Trebra		DE	Thuringia	51.283	10.983	0
+Tramm		DE	Schleswig-Holstein	53.564	10.612	0
+Treglwang		AT	Styria	47.475	14.591	0
+Tröchtelborn		DE	Thuringia	51.000	10.817	0
+Trescasas		ES	Castille and León	40.964	-4.036	0
+Trimport		DE	Rheinland-Pfalz	49.917	6.583	0
+Trennewurth		DE	Schleswig-Holstein	54.000	9.029	0
+Treiso		IT	Piedmont	44.690	8.088	0
+Trenton		US	North Carolina	35.067	-77.353	0
+Trisobbio		IT	Piedmont	44.661	8.586	0
+Triora		IT	Liguria	43.993	7.764	0
+Trabanca		ES	Castille and León	41.233	-6.385	0
+Trivigliano		IT	Lazio	41.776	13.272	0
+Trössing		AT	Styria	46.817	15.817	0
+Trössing	Troessing	AT	Styria	46.817	15.817	0
+Trefacio		ES	Castille and León	42.122	-6.654	0
+Tramonti di Sopra		IT	Friuli Venezia Giulia	46.310	12.790	0
+Trinidad		PE	Cajamarca Department	-7.349	-79.030	0
+Treviana		ES	La Rioja	42.559	-3.050	0
+Troistedt		DE	Thuringia	50.933	11.250	0
+Travenhorst		DE	Schleswig-Holstein	54.019	10.458	0
+Traversella		IT	Piedmont	45.509	7.749	0
+Trezzone		IT	Lombardy	46.172	9.352	0
+Tramonti di Sotto		IT	Friuli Venezia Giulia	46.285	12.796	0
+Trarego		IT	Piedmont	46.034	8.670	0
+Trahütten		AT	Styria	46.825	15.157	0
+Trahütten	Trahuetten	AT	Styria	46.825	15.157	0
+Treville		IT	Piedmont	45.097	8.360	0
+Tremenico		IT	Lombardy	46.076	9.366	0
+Trasobares		ES	Aragon	41.643	-1.642	0
+Tronzano Lago Maggiore		IT	Lombardy	46.089	8.733	0
+Trebesing		AT	Carinthia	46.886	13.510	0
+Tryon		US	Nebraska	41.553	-100.958	0
+Trebbio		IT	The Marches	43.037	13.154	0
+Trasquera		IT	Piedmont	46.213	8.213	0
+Tramacastilla		ES	Aragon	40.431	-1.575	0
+Tribaldos		ES	Castille-La Mancha	39.973	-2.898	0
+Triebendorf		AT	Styria	47.117	14.233	0
+Tramaced		ES	Aragon	41.973	-0.298	0
+Tramacastiel		ES	Aragon	40.188	-1.241	0
+Tronchón		ES	Aragon	40.621	-0.398	0
+Tresana		IT	Tuscany	44.254	9.913	0
+Trausella		IT	Piedmont	45.490	7.763	0
+Triollo		ES	Castille and León	42.925	-4.681	0
+Trasmoz		ES	Aragon	41.826	-1.723	0
+Trierscheid		DE	Rheinland-Pfalz	50.350	6.817	0
+Trezzo Tinella		IT	Piedmont	44.677	8.108	0
+Tremedal de Tormes		ES	Castille and León	41.074	-6.182	0
+Trabadelo		ES	Castille and León	42.649	-6.880	0
+Trabazos		ES	Castille and León	41.748	-6.491	0
+Tracal		ID	East Java	-6.982	112.338	0
+Trahan Wetan		ID	Central Java	-6.637	111.482	0
+Trairão		BR	Pará	-4.700	-55.995	0
+Trakan Phut Phon		TH	Ubon Ratchathani	15.612	105.021	0
+Tram Kak		KH	Takeo	11.012	104.676	0
+Trambalan		ID	Central Java	-6.760	111.325	0
+Trancoso		PT	Guarda	40.783	-7.350	0
+Trangkil		ID	Central Java	-6.663	111.075	0
+Trantang		ID	East Java	-6.890	111.816	0
+Trapeang Prasat		KH	Ŏtâr Méanchey	14.187	104.355	0
+Trasak		ID	East Java	-7.132	113.524	0
+Trasierra		ES	Extremadura	38.183	-6.000	0
+Travesseiro		BR	Rio Grande do Sul	-29.320	-52.065	0
+Trebinjë		AL	Korçë County	40.913	20.553	0
+Trebisht-Muçinë		AL	Dibër County	41.411	20.536	0
+Trebungonjur		ID	East Java	-7.009	113.514	0
+Tregan		AL	Elbasan County	41.025	20.078	0
+Tregoney		GB	England	50.267	-4.916	0
+Treherbert		GB	Wales	51.671	-3.530	0
+Trelech		GB	Wales	51.944	-4.500	0
+Trembes		ID	Central Java	-6.810	111.490	0
+Trembulrejo		ID	Central Java	-7.020	111.307	0
+Trenggulunan		ID	Central Java	-6.720	111.515	0
+Tres Unidos		PE	San Martín Department	-6.807	-76.229	0
+Tres de Diciembre		PE	Junin	-12.110	-75.246	0
+Tresviso		ES	Cantabria	43.258	-4.668	0
+Treungen		NO	Telemark	59.021	8.520	0
+Trewen		GB	England	50.617	-4.467	0
+Trgovište		RS	Central Serbia	42.364	22.082	0
+Tri Tôn		VN	An Giang	10.420	105.001	0
+Trienggadeng		ID	Aceh	5.240	96.202	0
+Trigonco Tengah		ID	East Java	-7.751	114.218	0
+Trikora		ID	East Nusa Tenggara	-8.787	120.972	0
+Trimuris		ID	Papua	-1.958	137.837	0
+Trindade		ST	São Tomé Island	0.297	6.681	0
+Trindade do Sul		BR	Rio Grande do Sul	-27.521	-52.895	0
+Triteh		ID	Central Java	-6.959	111.362	0
+Tritunggal		ID	Central Java	-6.698	111.397	0
+Triwil		ID	Central Java	-6.720	111.099	0
+Triệu Sơn		VN	Thanh Hóa Province	19.819	105.604	0
+Trnovo		BA	Srpska	43.666	18.446	0
+Trogan Barat		ID	East Java	-6.924	112.861	0
+Troitske		UA	Dnipropetrovsk	48.410	35.868	0
+Troitskoye		RU	Khabarovsk	49.441	136.548	0
+Trolu		ID	Central Java	-6.742	111.215	0
+Trompeteros		PE	Loreto	-3.814	-75.058	0
+Tron		TH	Uttaradit	17.482	100.113	0
+Trostianets		UA	Lviv	49.550	24.007	0
+Trà Bồng		VN	Quang Ngai	15.256	108.517	0
+Trà Cú		VN	Vinh Long	9.698	106.258	0
+Trà Ôn		VN	Vinh Long	9.963	105.922	0
+Tróodos		CY	Limassol	34.923	32.880	0
+Trôi		VN	Hanoi	21.070	105.706	0
+Trøim		NO	Buskerud	60.861	8.565	0
+Trần Cao		VN	Hưng Yên Province	20.730	106.180	0
+Trới		VN	Quảng Ninh	21.031	106.991	0

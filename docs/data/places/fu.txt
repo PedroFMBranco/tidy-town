@@ -1,0 +1,956 @@
+Foshan	Fu-shan-chen	CN	Guangdong	23.027	113.131	9043
+Foshan	Fuk Shan	CN	Guangdong	23.027	113.131	9043
+Foshan	Fut Shan	CN	Guangdong	23.027	113.131	9043
+Foshan	Fut-san-su	CN	Guangdong	23.027	113.131	9043
+Foshan	fu shan	CN	Guangdong	23.027	113.131	9043
+Foshan	fu shan shi	CN	Guangdong	23.027	113.131	9043
+Fuzhou		CN	Fujian	26.061	119.306	4094
+Fuzhou	Fu-chou	CN	Fujian	26.061	119.306	4094
+Fuzhou	Fu-chou-shih	CN	Fujian	26.061	119.306	4094
+Fuzhou	Fu-cou	CN	Fujian	26.061	119.306	4094
+Fuzhou	Fuchau	CN	Fujian	26.061	119.306	4094
+Fuzhou	Fucheu	CN	Fujian	26.061	119.306	4094
+Fuzhou	Fuchzhou	CN	Fujian	26.061	119.306	4094
+Fuzhou	Fucjou	CN	Fujian	26.061	119.306	4094
+Fuzhou	Fucsou	CN	Fujian	26.061	119.306	4094
+Fuzhou	Fudzhou	CN	Fujian	26.061	119.306	4094
+Fuzhou	Fudzou	CN	Fujian	26.061	119.306	4094
+Fuzhou	Fugouo	CN	Fujian	26.061	119.306	4094
+Fuzhou	Fuk-chu-su	CN	Fujian	26.061	119.306	4094
+Fuzhou	Futsjou	CN	Fujian	26.061	119.306	4094
+Fuzhou	Fuzcouh	CN	Fujian	26.061	119.306	4094
+Fuzhou	Fuzov	CN	Fujian	26.061	119.306	4094
+Fuzhou	fu zhou	CN	Fujian	26.061	119.306	4094
+Fuzhou	fu zhou shi	CN	Fujian	26.061	119.306	4094
+Fuzhou	fuco	CN	Fujian	26.061	119.306	4094
+Fuzhou	fujho'u	CN	Fujian	26.061	119.306	4094
+Hohhot	fufuhoto	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	fufuhoto shi	CN	Inner Mongolia	40.811	111.652	3446
+Busan	Fusan	KR	Busan	35.102	129.030	3285
+Busan	Fuzan	KR	Busan	35.102	129.030	3285
+Busan	fu shan	KR	Busan	35.102	129.030	3285
+Busan	fu shan guang yu shi	KR	Busan	35.102	129.030	3285
+Busan	fu shan shi	KR	Busan	35.102	129.030	3285
+Fortaleza	fu ta lei sa	BR	Ceará	-3.717	-38.543	2400
+Fuyang		CN	Anhui	32.900	115.817	1769
+Fuyang	Fu-jang	CN	Anhui	32.900	115.817	1769
+Fuyang	Fu-yang-shih	CN	Anhui	32.900	115.817	1769
+Fuyang	Fujan	CN	Anhui	32.900	115.817	1769
+Fuyang	fu yang	CN	Anhui	32.900	115.817	1769
+Fuyang	fu yang shi	CN	Anhui	32.900	115.817	1769
+Fukuoka		JP	Fukuoka	33.600	130.417	1612
+Fukuoka	Fucuoca	JP	Fukuoka	33.600	130.417	1612
+Fukuoka	Fukuoka-shi	JP	Fukuoka	33.600	130.417	1612
+Fukuoka	Fukuokashi	JP	Fukuoka	33.600	130.417	1612
+Fukuoka	Fukuoko	JP	Fukuoka	33.600	130.417	1612
+Fukuoka	fu gang	JP	Fukuoka	33.600	130.417	1612
+Fukuoka	fu gang shi	JP	Fukuoka	33.600	130.417	1612
+Fushun		CN	Liaoning	41.887	123.944	1401
+Fushun	Fu-shan	CN	Liaoning	41.887	123.944	1401
+Fushun	Fu-shun-hsien	CN	Liaoning	41.887	123.944	1401
+Fushun	Fu-shun-shih	CN	Liaoning	41.887	123.944	1401
+Fushun	Fu-sun	CN	Liaoning	41.887	123.944	1401
+Fushun	Fushuncheng	CN	Liaoning	41.887	123.944	1401
+Fushun	Fusjun	CN	Liaoning	41.887	123.944	1401
+Fushun	Fusun	CN	Liaoning	41.887	123.944	1401
+Fushun	Fusunas	CN	Liaoning	41.887	123.944	1401
+Fushun	Fusuno	CN	Liaoning	41.887	123.944	1401
+Fushun	fu shun	CN	Liaoning	41.887	123.944	1401
+Fushun	fu shun shi	CN	Liaoning	41.887	123.944	1401
+Fushun	fusuna	CN	Liaoning	41.887	123.944	1401
+Huế	fue	VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Fuzhou		CN	Jiangxi	27.960	116.333	1090
+Fuzhou	Fu-chou	CN	Jiangxi	27.960	116.333	1090
+Fuzhou	Fu-chou-shih	CN	Jiangxi	27.960	116.333	1090
+Fuzhou	Fu-chow-fu	CN	Jiangxi	27.960	116.333	1090
+Fuzhou	Fu-cou	CN	Jiangxi	27.960	116.333	1090
+Fuzhou	Fuchow	CN	Jiangxi	27.960	116.333	1090
+Fuzhou	Fuchzhou	CN	Jiangxi	27.960	116.333	1090
+Fuzhou	Fuzhou i Jiangxi	CN	Jiangxi	27.960	116.333	1090
+Fuzhou	fu zhou	CN	Jiangxi	27.960	116.333	1090
+Fuzhou	fu zhou shi	CN	Jiangxi	27.960	116.333	1090
+Volgograd	fu er jia ge lei	RU	Volgograd Oblast	48.714	44.498	1014
+Freetown	fu li dun	SL	Western Area	8.487	-13.236	803
+Freetown	furitaun	SL	Western Area	8.487	-13.236	803
+Fuxin		CN	Liaoning	42.016	121.659	689
+Fuxin	Fu-hsin	CN	Liaoning	42.016	121.659	689
+Fuxin	Fu-sin	CN	Liaoning	42.016	121.659	689
+Fuxin	Fusin	CN	Liaoning	42.016	121.659	689
+Fuxin	Fusinas	CN	Liaoning	42.016	121.659	689
+Fuxin	fu xin	CN	Liaoning	42.016	121.659	689
+Fuxin	fu xin shi	CN	Liaoning	42.016	121.659	689
+Wrocław	fu luo ci wa fu	PL	Lower Silesia	51.103	17.030	673
+Honchō	Funabashi	JP	Chiba	35.701	139.986	645
+Honchō	Funabasi	JP	Chiba	35.701	139.986	645
+Honchō	Furabeshi	JP	Chiba	35.701	139.986	645
+Honchō	fu naba chi	JP	Chiba	35.701	139.986	645
+Vladivostok	fu la di wo si tuo ke	RU	Primorye	43.106	131.874	605
+Tucson	Fucson	US	Arizona	32.222	-110.926	543
+Fresno	fu lei si nuo	US	California	36.748	-119.772	542
+Fresno	furezuno	US	California	36.748	-119.772	542
+Florianópolis	fu luo li ya nuo bo li si	BR	Santa Catarina	-27.597	-48.549	509
+Florianópolis	furorianoporisu	BR	Santa Catarina	-27.597	-48.549	509
+Yan’an	Fu-shih	CN	Shaanxi	36.599	109.492	475
+Yan’an	Fu-shih-hsien	CN	Shaanxi	36.599	109.492	475
+Yan’an	Fushi	CN	Shaanxi	36.599	109.492	475
+Vereeniging	fu li ni xin	ZA	Gauteng	-26.673	27.926	475
+Fukuyama		JP	Hiroshima	34.483	133.367	469
+Fukuyama	Fukujama	JP	Hiroshima	34.483	133.367	469
+Fukuyama	fu ku ya ma	JP	Hiroshima	34.483	133.367	469
+Fukuyama	fu shan	JP	Hiroshima	34.483	133.367	469
+Fukuyama	fu shan shi	JP	Hiroshima	34.483	133.367	469
+Wafangdian	Fu	CN	Liaoning	39.618	122.008	454
+Wafangdian	Fu-hsien	CN	Liaoning	39.618	122.008	454
+Wafangdian	Fuxian	CN	Liaoning	39.618	122.008	454
+Fujisawa		JP	Kanagawa	35.349	139.477	440
+Fujisawa	Fudzhisava	JP	Kanagawa	35.349	139.477	440
+Fujisawa	Fudzisava	JP	Kanagawa	35.349	139.477	440
+Fujisawa	Fujisava	JP	Kanagawa	35.349	139.477	440
+Fujisawa	fu ci sa wa	JP	Kanagawa	35.349	139.477	440
+Toyama	fu shan	JP	Toyama	36.700	137.217	416
+Toyama	fu shan shi	JP	Toyama	36.700	137.217	416
+Seremban	Fu-yung-su	MY	Negeri Sembilan	2.730	101.938	373
+Seremban	fu rong shi	MY	Negeri Sembilan	2.730	101.938	373
+Florence	fu luo lun sa	IT	Tuscany	43.779	11.246	367
+Franca	fu lang ka	BR	São Paulo	-20.539	-47.401	365
+Franca	furanka	BR	São Paulo	-20.539	-47.401	365
+Hrodna	furodona	BY	Grodnenskaya	53.676	23.829	364
+Vladimir	fu la ji mi er	RU	Vladimir Oblast	56.139	40.400	357
+Fengshan	Fung-san-khi	TW	Takao	22.627	120.361	356
+Vladikavkaz	fu la ji gao jia suo	RU	North Ossetia–Alania	43.041	44.670	306
+Pu'er	Fu-hsing-chen	CN	Yunnan	22.789	100.975	297
+Phu Quoc	Fukuok	VN	An Giang	10.224	103.972	294
+Phu Quoc	fu guo dao	VN	An Giang	10.224	103.972	294
+Phu Quoc	fukokku dao	VN	An Giang	10.224	103.972	294
+Fukushima		JP	Fukushima	37.750	140.467	294
+Fukushima	Fukushima-shi	JP	Fukushima	37.750	140.467	294
+Fukushima	Fukushimashi	JP	Fukushima	37.750	140.467	294
+Fukushima	Fukusima	JP	Fukushima	37.750	140.467	294
+Fukushima	Furukawa	JP	Fukushima	37.750	140.467	294
+Fukushima	fu dao	JP	Fukushima	37.750	140.467	294
+Fukushima	fu dao shi	JP	Fukushima	37.750	140.467	294
+Phú Mỹ	Fu Mij	VN	Ho Chi Minh City (HCMC)	10.633	107.067	287
+Khmelnytskyi	fumerinitsuki	UA	Khmelnytskyi	49.418	26.979	274
+Fuling		CN	Chongqing	29.710	107.394	269
+Fuling	Fuchou	CN	Chongqing	29.710	107.394	269
+Fuling	Fuchow	CN	Chongqing	29.710	107.394	269
+Fuling	fu ling	CN	Chongqing	29.710	107.394	269
+Hulan Ergi	Fu-erh-la-chi	CN	Heilongjiang	47.204	123.633	265
+Hulan Ergi	Fu-la-erh-chi	CN	Heilongjiang	47.204	123.633	265
+Hulan Ergi	Fulaehrczi	CN	Heilongjiang	47.204	123.633	265
+Hulan Ergi	Fularki	CN	Heilongjiang	47.204	123.633	265
+Reno	Fullers Crossing	US	Nevada	39.530	-119.814	264
+Fuchū		JP	Tokyo	35.675	139.482	263
+Fuchū	fu zhong	JP	Tokyo	35.675	139.482	263
+Fukui-shi		JP	Fukui	36.064	136.223	262
+Fukui-shi	Fukuj	JP	Fukui	36.064	136.223	262
+Fukui-shi	fu jing	JP	Fukui	36.064	136.223	262
+Fukui-shi	fu jing shi	JP	Fukui	36.064	136.223	262
+Fukui-shi	fukuishi	JP	Fukui	36.064	136.223	262
+Juliaca	furiaka	PE	Puno	-15.500	-70.133	246
+Fuji		JP	Shizuoka	35.167	138.683	245
+Fuji	Fudzhi	JP	Shizuoka	35.167	138.683	245
+Fuji	Fudzi	JP	Shizuoka	35.167	138.683	245
+Fuji	Fudzis	JP	Shizuoka	35.167	138.683	245
+Fuji	fu ci	JP	Shizuoka	35.167	138.683	245
+Fuji	fu shi	JP	Shizuoka	35.167	138.683	245
+Fuji	fu shi shi	JP	Shizuoka	35.167	138.683	245
+Groningen	furoningen	NL	Groningen	53.219	6.567	245
+Groningen	furoningen shi	NL	Groningen	53.219	6.567	245
+Matsumoto	Fukase	JP	Nagano	36.233	137.967	241
+Matsumoto	Fukashi	JP	Nagano	36.233	137.967	241
+Fuencarral		ES	Madrid	40.500	-3.683	239
+Fuencarral	Fuenkarral	ES	Madrid	40.500	-3.683	239
+Freiburg	fu lai bao	DE	Baden-Wurttemberg	47.996	7.852	237
+Freiburg	furaiburuku	DE	Baden-Wurttemberg	47.996	7.852	237
+Fremont	furimonto	US	California	37.548	-121.989	232
+Formosa	fu mo sa	AR	Formosa	-26.185	-58.173	222
+Fuencarral-El Pardo		ES	Madrid	40.498	-3.731	220
+Fuencarral-El Pardo	Fuehnkarral' — Ehl'-Pardo	ES	Madrid	40.498	-3.731	220
+Passo Fundo	Fundo	BR	Rio Grande do Sul	-28.263	-52.407	215
+Hurghada	furugada	EG	Red Sea	27.257	33.813	207
+Al Khums	fumusu	LY	Al Marqab	32.649	14.262	202
+Fuding		CN	Fujian	27.327	120.214	192
+Fuding	Fu-ting	CN	Fujian	27.327	120.214	192
+Fuding	Fu-ting-hsien	CN	Fujian	27.327	120.214	192
+Fuding	fu ding	CN	Fujian	27.327	120.214	192
+Humen	Fumunchai	CN	Guangdong	22.819	113.673	192
+Humen	Fumuntschai	CN	Guangdong	22.819	113.673	192
+Fuenlabrada		ES	Madrid	40.284	-3.794	190
+Fuenlabrada	Fuehnlabrada	ES	Madrid	40.284	-3.794	190
+Fuenlabrada	fuenraburada	ES	Madrid	40.284	-3.794	190
+Phusro	Fusro	IN	Jharkhand	23.756	86.005	186
+Phúc Yên	Fuk En	VN	Phu Tho	21.237	105.705	180
+Phú Quốc	Fu Kuok	VN	An Giang	10.287	104.010	179
+Florencia	furorenshia	CO	Caquetá	1.615	-75.604	168
+Volgodonsk	fu er jia dun si ke	RU	Rostov	47.511	42.153	168
+Songcheng	Funing	CN	Fujian	26.882	120.001	166
+Songcheng	Funing-fu	CN	Fujian	26.882	120.001	166
+Lizhi	Fuling Qu	CN	Chongqing	29.703	107.395	157
+Lizhi	fu ling qu	CN	Chongqing	29.703	107.395	157
+Fu’an		CN	Fujian	27.091	119.644	154
+Fu’an	Fu'an Shi	CN	Fujian	27.091	119.644	154
+Fu’an	Fu-an-hsien	CN	Fujian	27.091	119.644	154
+Fu’an	Fuanja	CN	Fujian	27.091	119.644	154
+Frisco	furisuko	US	Texas	33.151	-96.824	154
+Pécs	Fuenfkirchen	HU	Baranya	46.076	18.228	145
+Pécs	Funfkirchen	HU	Baranya	46.076	18.228	145
+Fujieda		JP	Shizuoka	34.867	138.267	145
+Fujieda	Fudziehda	JP	Shizuoka	34.867	138.267	145
+Fresnillo	fu lei si ni yue	MX	Zacatecas	23.175	-102.868	143
+Fullerton		US	California	33.870	-117.925	141
+Fullerton	Fulerton	US	California	33.870	-117.925	141
+Fullerton	Fulertonas	US	California	33.870	-117.925	141
+Fullerton	Fulurtun	US	California	33.870	-117.925	141
+Fullerton	fu lei dun	US	California	33.870	-117.925	141
+Fullerton	furaton	US	California	33.870	-117.925	141
+Fuyu		CN	Jilin	45.183	124.817	139
+Fuyu	Fu-yu-chen	CN	Jilin	45.183	124.817	139
+Fuyu	Fu-yu-hsien	CN	Jilin	45.183	124.817	139
+Fuyu	Fuju	CN	Jilin	45.183	124.817	139
+Funtua		NG	Katsina State	11.524	7.312	137
+Phủ Lý	Fu Li	VN	Ninh Binh	20.545	105.912	137
+Phủ Lý	furi	VN	Ninh Binh	20.545	105.912	137
+Franceville	fu lang si wei er	GA	Haut-Ogooué	-1.633	13.584	133
+Franceville	furansuvuiru	GA	Haut-Ogooué	-1.633	13.584	133
+Tondabayashichō	fu tian lin	JP	Osaka	34.501	135.602	133
+Tondabayashichō	fu tian lin ding	JP	Osaka	34.501	135.602	133
+Tondabayashichō	fu tian lin shi	JP	Osaka	34.501	135.602	133
+Fujinomiya		JP	Shizuoka	35.217	138.617	133
+Fujinomiya	Fudzinomija	JP	Shizuoka	35.217	138.617	133
+Fujinomiya	Fujimiya	JP	Shizuoka	35.217	138.617	133
+Fujinomiya	Fujinomija	JP	Shizuoka	35.217	138.617	133
+Fujinomiya	fu ci noa mi ya	JP	Shizuoka	35.217	138.617	133
+Fujinomiya	fu shi gong	JP	Shizuoka	35.217	138.617	133
+Fujinomiya	fu shi gong shi	JP	Shizuoka	35.217	138.617	133
+Fürth		DE	Bavaria	49.476	10.989	132
+Fürth	Fuerth	DE	Bavaria	49.476	10.989	132
+Fürth	fuyuruto	DE	Bavaria	49.476	10.989	132
+Fuji		CN	Sichuan	29.148	105.374	132
+Fuji	Fu-chi	CN	Sichuan	29.148	105.374	132
+Fuji	Fudzhi	CN	Sichuan	29.148	105.374	132
+Fuji	fu ji	CN	Sichuan	29.148	105.374	132
+Foumban	Fumban	CM	West	5.727	10.899	130
+Acilia-Castel Fusano-Ostia Antica	Fusano Ostia Antica	IT	Lazio	41.763	12.331	129
+Hua Hin	fuwahin	TH	Prachuap Khiri Khan	12.571	99.959	126
+Luoyang	Fu-ch'eng	CN	Guangdong	23.162	114.273	123
+Luoyang	Fu-ch'eng-chen	CN	Guangdong	23.162	114.273	123
+Włocławek	fu wo ci wa wei ke	PL	Kujawsko-Pomorskie	52.648	19.068	120
+Fujairah		AE	Fujairah	25.116	56.341	119
+Fujairah	Fudschaira	AE	Fujairah	25.116	56.341	119
+Fujairah	Fudzajra	AE	Fujairah	25.116	56.341	119
+Fujairah	Fudzejra	AE	Fujairah	25.116	56.341	119
+Fujairah	Fudzhejra	AE	Fujairah	25.116	56.341	119
+Fujairah	Fueceyre	AE	Fujairah	25.116	56.341	119
+Fujairah	Fujajro	AE	Fujairah	25.116	56.341	119
+Fujairah	Fujayrah	AE	Fujairah	25.116	56.341	119
+Fujairah	Fuzhajra	AE	Fujairah	25.116	56.341	119
+Fujairah	Füceyre	AE	Fujairah	25.116	56.341	119
+Fujairah	fu ji la	AE	Fujairah	25.116	56.341	119
+Hưng Yên	fun'ien	VN	Hưng Yên Province	20.646	106.051	119
+Narmadapuram	fushangabado	IN	Madhya Pradesh	22.747	77.727	118
+Nakhon Pathom	fu tong	TH	Nakhon Pathom	13.820	100.044	118
+Funza		CO	Cundinamarca	4.716	-74.212	117
+Formosa	fu mo sa	BR	Goiás	-15.537	-47.334	116
+Phool Nagar	Ful Nagar	PK	Punjab	31.202	73.949	115
+Fujimino		JP	Saitama	35.902	139.525	114
+Fujimino	Fudzimino	JP	Saitama	35.902	139.525	114
+Fujimino	fujimi ye	JP	Saitama	35.902	139.525	114
+South Fulton	Fulton	US	Georgia	33.593	-84.673	107
+Funchal		PT	Madeira	32.666	-16.925	106
+Funchal	Funsala	PT	Madeira	32.666	-16.925	106
+Funchal	Funsalis	PT	Madeira	32.666	-16.925	106
+Funchal	Funshal	PT	Madeira	32.666	-16.925	106
+Funchal	fung chal	PT	Madeira	32.666	-16.925	106
+Funchal	funsharu	PT	Madeira	32.666	-16.925	106
+Riacho Fundo II	Fundo II	BR	Federal District	-15.898	-48.047	105
+Gangu Chengguanzhen	Fu-ch'iang	CN	Gansu	34.736	105.326	104
+Gangu Chengguanzhen	Fu-k'iang-hien	CN	Gansu	34.736	105.326	104
+Gangu Chengguanzhen	Futsyan	CN	Gansu	34.736	105.326	104
+Francistown	fu lang xi si dui	BW	City of Francistown	-21.170	27.508	103
+Francistown	furanshisutaun	BW	City of Francistown	-21.170	27.508	103
+Albany	Fuyck	US	New York	42.653	-73.756	101
+Flint	fu lin te	US	Michigan	43.013	-83.687	98
+Flint	furinto	US	Michigan	43.013	-83.687	98
+Fall River	fu er li fu	US	Massachusetts	41.701	-71.155	94
+Fuwwah		EG	Kafr el-Sheikh	31.204	30.549	93
+Fuwwah	Fuva	EG	Kafr el-Sheikh	31.204	30.549	93
+Fuwwah	Fuvva	EG	Kafr el-Sheikh	31.204	30.549	93
+Fuwwah	Fuwa	EG	Kafr el-Sheikh	31.204	30.549	93
+Fuwwah	Fuwah	EG	Kafr el-Sheikh	31.204	30.549	93
+Huazhou	Fu-ch'eng-chen	CN	Guangdong	21.633	110.583	92
+Fujin		CN	Heilongjiang	47.247	132.030	89
+Fujin	Fu-chin	CN	Heilongjiang	47.247	132.030	89
+Fujin	Fu-chin-chen	CN	Heilongjiang	47.247	132.030	89
+Fujin	Fu-chin-hsien	CN	Heilongjiang	47.247	132.030	89
+Fujin	Fu-k'o-chin	CN	Heilongjiang	47.247	132.030	89
+Fujin	Fuczin'	CN	Heilongjiang	47.247	132.030	89
+Fujin	Fukin	CN	Heilongjiang	47.247	132.030	89
+Fujin	fu jin	CN	Heilongjiang	47.247	132.030	89
+Fusagasugá		CO	Cundinamarca	4.336	-74.364	89
+Fūlād Shahr		IR	Isfahan	32.487	51.397	88
+Fukuroi		JP	Shizuoka	34.750	137.917	88
+Fukuroi	Fukuroj	JP	Shizuoka	34.750	137.917	88
+Fukuroi	fu ku roaxi	JP	Shizuoka	34.750	137.917	88
+Junín	funin	AR	Buenos Aires	-34.594	-60.946	88
+Fulham		GB	England	51.480	-0.199	87
+Fulham	Fulam	GB	England	51.480	-0.199	87
+Fulham	Fulem	GB	England	51.480	-0.199	87
+Fulham	Fulhem	GB	England	51.480	-0.199	87
+Fulham	fu lei mu	GB	England	51.480	-0.199	87
+Fulham	fu lin	GB	England	51.480	-0.199	87
+Fulham	fulahama	GB	England	51.480	-0.199	87
+Fulham	furamu	GB	England	51.480	-0.199	87
+Flensburg	fu lun si bao	DE	Schleswig-Holstein	54.788	9.437	86
+Flensburg	furensuburuku	DE	Schleswig-Holstein	54.788	9.437	86
+Hoover	fuba	US	Alabama	33.405	-86.811	85
+Fredrikstad	furedorikusuta	NO	Østfold	59.218	10.930	84
+Fukuchiyama		JP	Kyoto	35.300	135.117	77
+Fukuchiyama	Fukuchijama	JP	Kyoto	35.300	135.117	77
+Fukuchiyama	Fukucijama	JP	Kyoto	35.300	135.117	77
+Fukuchiyama	Fukutijama	JP	Kyoto	35.300	135.117	77
+Fukuchiyama	fu ku chi ya ma	JP	Kyoto	35.300	135.117	77
+Fukuchiyama	fu zhi shan	JP	Kyoto	35.300	135.117	77
+Fukuchiyama	fu zhi shan shi	JP	Kyoto	35.300	135.117	77
+Fuorigrotta		IT	Campania	40.833	14.200	77
+Fünfhaus		AT	Vienna	48.196	16.318	76
+Fünfhaus	Fuenfhaus	AT	Vienna	48.196	16.318	76
+Folsom	fu sen	US	California	38.678	-121.176	76
+Furukawa		JP	Miyagi	38.572	140.956	76
+Fuyu		CN	Heilongjiang	47.795	124.458	75
+Fuyu	Fu-yu-chen	CN	Heilongjiang	47.795	124.458	75
+Fuyu	Fuyu Xian	CN	Heilongjiang	47.795	124.458	75
+Fuyu	Fuyu Zhen	CN	Heilongjiang	47.795	124.458	75
+Fuyu	Fuyuy	CN	Heilongjiang	47.795	124.458	75
+Fuyu	fu yu	CN	Heilongjiang	47.795	124.458	75
+Fuyu	fu yu xian	CN	Heilongjiang	47.795	124.458	75
+Fuyu	fu yu zhen	CN	Heilongjiang	47.795	124.458	75
+Feriana	Furriyanah	TN	Kasserine Governorate	34.945	8.568	75
+Fuentes del Valle		MX	México	19.633	-99.139	74
+Fuentes del Valle	Fuehntes del' Val'e	MX	México	19.633	-99.139	74
+Fuentes del Valle	Fuentes del Vale	MX	México	19.633	-99.139	74
+General Roca	Fuerte General Roca	AR	Rio Negro	-39.033	-67.583	73
+Franklin	furankurin	US	Tennessee	35.925	-86.869	73
+Fuengirola		ES	Andalusia	36.540	-4.625	71
+Fuengirola	Fuehnkhirola	ES	Andalusia	36.540	-4.625	71
+Fuengirola	Fuenkhirola	ES	Andalusia	36.540	-4.625	71
+Fuengirola	fu en ji luo la	ES	Andalusia	36.540	-4.625	71
+Flagstaff	fu la ge si ta fu	US	Arizona	35.198	-111.651	70
+Flagstaff	furaggusutaffu	US	Arizona	35.198	-111.651	70
+Fuyang		CN	Zhejiang	30.053	119.952	70
+Fuyang	Fu-yang-hsien	CN	Zhejiang	30.053	119.952	70
+Fuyang	Fujan'	CN	Zhejiang	30.053	119.952	70
+Fuyang	Fuyang Shi	CN	Zhejiang	30.053	119.952	70
+Fuyang	fu yang	CN	Zhejiang	30.053	119.952	70
+Fuyang	fu yang shi	CN	Zhejiang	30.053	119.952	70
+Frederick	fu lei de li ke	US	Maryland	39.414	-77.411	69
+Frederick	furederikku	US	Maryland	39.414	-77.411	69
+Fuefuki		JP	Yamanashi	35.635	138.639	69
+Framingham	fu lei ming han	US	Massachusetts	42.279	-71.416	68
+Framingham	fu lei ming han shi	US	Massachusetts	42.279	-71.416	68
+Framingham	fureimingamu	US	Massachusetts	42.279	-71.416	68
+Al Faḩāḩīl	Fuhayhil	KW	Al Aḩmadī	29.082	48.130	68
+Formiga	fu mi jia	BR	Minas Gerais	-20.464	-45.426	68
+Fuqing		CN	Fujian	25.729	119.375	67
+Fuqing	Fu-ch'ing	CN	Fujian	25.729	119.375	67
+Fuqing	Fu-ch'ing-hsien	CN	Fujian	25.729	119.375	67
+Fuqing	Fu-ch'ing-hsien-ch'eng	CN	Fujian	25.729	119.375	67
+Fuqing	Fucin'	CN	Fujian	25.729	119.375	67
+Fuqing	Futsing	CN	Fujian	25.729	119.375	67
+Fuqing	fu qing	CN	Fujian	25.729	119.375	67
+Fukutsu		JP	Fukuoka	33.783	130.491	67
+Fukutsu	fu jin	JP	Fukuoka	33.783	130.491	67
+Tataouine	Fum Tatawin	TN	Tataouine	32.930	10.452	67
+Tataouine	Fumm Tattauin	TN	Tataouine	32.930	10.452	67
+Folkestone	fu ke si tong	GB	England	51.082	1.167	66
+Qingyang	Fu-shan-hsien	CN	Shandong	37.496	121.258	66
+Qingyang	Fushan	CN	Shandong	37.496	121.258	66
+Qingyang	Fushan Qu	CN	Shandong	37.496	121.258	66
+Qingyang	fu shan	CN	Shandong	37.496	121.258	66
+Qingyang	fu shan qu	CN	Shandong	37.496	121.258	66
+Fujioka		JP	Gunma	36.246	139.072	65
+Fujioka	Fudzioka	JP	Gunma	36.246	139.072	65
+Fulda		DE	Hesse	50.552	9.675	64
+Fulda	Ful'da	DE	Hesse	50.552	9.675	64
+Fulda	fu er da	DE	Hesse	50.552	9.675	64
+Fulda	furuda	DE	Hesse	50.552	9.675	64
+Fujiidera		JP	Osaka	34.568	135.597	64
+Florence-Graham	fu luo lun sa-ge lei e mu	US	California	33.968	-118.244	63
+Florence-Graham	furorensu=gureamu	US	California	33.968	-118.244	63
+Fredericton	fu lei de li ke dun	CA	New Brunswick	45.945	-66.666	63
+Fredericton	furederikuton	CA	New Brunswick	45.945	-66.666	63
+Floriano	fu luo li ya nu	BR	Piauí	-6.767	-43.023	62
+Pucheng	Fu-chang	CN	Fujian	27.923	118.533	60
+Buyeo	Fuyo	KR	Chungcheongnam-do	36.275	126.909	60
+Fundación		CO	Magdalena Department	10.521	-74.185	59
+Jixian	Fu-li-chen	CN	Heilongjiang	46.726	131.133	59
+Jixian	Fuli	CN	Heilongjiang	46.726	131.133	59
+Jixian	Fulitun	CN	Heilongjiang	46.726	131.133	59
+Ferencváros	fu lang ci cheng	HU	Budapest	47.478	19.091	59
+Friedrichshafen	furidorihisuhafen	DE	Baden-Wurttemberg	47.657	9.476	58
+Pflugerville	fu lu ge wei er	US	Texas	30.439	-97.620	57
+Frankfurt (Oder)	furankufuruto	DE	Brandenburg	52.347	14.551	57
+Fussa		JP	Tokyo	35.737	139.324	57
+Fussa	Fusa	JP	Tokyo	35.737	139.324	57
+Fussa	fu sheng	JP	Tokyo	35.737	139.324	57
+Fussa	fu sheng shi	JP	Tokyo	35.737	139.324	57
+Fussa	fus sa	JP	Tokyo	35.737	139.324	57
+Forest	fu lei	BE	Brussels Capital	50.817	4.328	56
+Vranje	fu la nie	RS	Central Serbia	42.551	21.900	56
+Vryburg	fu lei bao	ZA	North West	-26.957	24.728	56
+Frýdek-Místek	fu li dai ke-mi si tai ke	CZ	Moravian-Silesian Region	49.683	18.350	54
+Frýdek-Místek	furideku=misuteku	CZ	Moravian-Silesian Region	49.683	18.350	54
+Fréjus	fu lei rui si	FR	Provence-Alpes-Côte d'Azur	43.433	6.736	53
+Fréjus	furejusu	FR	Provence-Alpes-Côte d'Azur	43.433	6.736	53
+Tomiya	fu gu shi	JP	Miyagi	38.393	140.886	52
+Frechen	fu lei xing	DE	North Rhine-Westphalia	50.915	6.812	52
+Florissant	fu luo li sang te	US	Missouri	38.789	-90.323	52
+Florissant	fu luo li sen te	US	Missouri	38.789	-90.323	52
+Florissant	furorisanto	US	Missouri	38.789	-90.323	52
+Futtsu		JP	Chiba	35.311	139.819	52
+Futtsu	Fuccu	JP	Chiba	35.311	139.819	52
+Futtsu	Futtso	JP	Chiba	35.311	139.819	52
+Futtsu	fu jin	JP	Chiba	35.311	139.819	52
+Futtsu	fu jin shi	JP	Chiba	35.311	139.819	52
+Futtsu	fut su	JP	Chiba	35.311	139.819	52
+Fuchū		JP	Hiroshima	34.388	132.510	51
+Fuchūchō		JP	Hiroshima	34.574	133.235	51
+Fuchūchō	fu zhong	JP	Hiroshima	34.574	133.235	51
+Fuchūchō	fu zhong ding	JP	Hiroshima	34.574	133.235	51
+Fungurume		CD	Lualaba	-10.618	26.321	50
+Juigalpa	fuigarupa	NI	Chontales Department	12.106	-85.365	50
+Fujiyoshida		JP	Yamanashi	35.440	138.796	49
+Fundong		CM	North-West	6.280	10.283	44
+Furmanov		RU	Ivanovo Oblast	57.254	41.111	38
+Fūman		IR	Gilan Province	37.224	49.312	36
+Funaishikawa		JP	Ibaraki	36.467	140.567	35
+Fusō		JP	Aichi	35.358	136.910	34
+Fuxing		CN	Chongqing	29.819	106.557	34
+Fürstenwalde		DE	Brandenburg	52.361	14.062	34
+Fürstenwalde	Fuerstenwalde	DE	Brandenburg	52.361	14.062	34
+Fürstenfeldbruck		DE	Bavaria	48.179	11.255	34
+Fürstenfeldbruck	Fuerstenfeldbruck	DE	Bavaria	48.179	11.255	34
+Fujishiro		JP	Ibaraki	35.917	140.117	33
+Futian		CN	Chongqing	31.222	109.711	32
+Fushimi		JP	Shizuoka	35.114	138.897	32
+Fuyuan		CN	Heilongjiang	48.363	134.298	30
+Fukiage-fujimi		JP	Saitama	36.100	139.450	28
+Funabori		JP	Tokyo	35.682	139.866	27
+Fukuechō		JP	Nagasaki	32.697	128.846	27
+Fujikawaguchiko		JP	Yamanashi	35.489	138.688	27
+Fukagawa		JP	Hokkaido	43.708	142.039	26
+Fuhuan		CN	Chongqing	28.834	106.755	25
+Fuzuli		AZ	Fuzuli District	39.601	47.145	25
+Funyan Bīra		ET	Oromiya	9.402	42.318	25
+Fuquay-Varina		US	North Carolina	35.584	-78.800	24
+Fujia		CN	Gansu	33.819	105.954	24
+Funehikimachi-funehiki		JP	Fukushima	37.447	140.577	24
+Furukawa		JP	Gifu	36.233	137.183	23
+Fubang		CN	Yunnan	22.904	99.803	22
+Furano		JP	Hokkaido	43.350	142.383	21
+Fuente del Berro		ES	Madrid	40.425	-3.664	21
+Fulu		CN	Chongqing	30.654	107.968	20
+Fuyun		CN	Xinjiang	46.992	89.521	20
+Fukumitsu		JP	Toyama	36.558	136.869	20
+Fukura		JP	Hyōgo	34.258	134.715	19
+Fujioka		JP	Tochigi	36.250	139.650	18
+Fulwood		GB	England	53.350	-1.550	18
+Futog		RS	Vojvodina	45.239	19.714	18
+Fundão		BR	Espírito Santo	-19.934	-40.405	18
+Fuki		JP	Nara	34.630	135.696	18
+Fushë-Krujë		AL	Durrës County	41.478	19.718	18
+Fuyong		CN	Guangdong	22.672	113.815	17
+Fudong		CN	Yunnan	23.123	100.000	17
+Hondarribia	Fuenterrabia	ES	Basque Country	43.369	-1.796	16
+Fu Cheong Estate		HK	Sham Shui Po District	22.329	114.154	16
+Füssen		DE	Bavaria	47.571	10.702	16
+Füssen	Fuessen	DE	Bavaria	47.571	10.702	16
+Furzedown		GB	England	51.425	-0.147	16
+Fukawa		JP	Ibaraki	35.850	140.150	15
+Fullerton		US	Pennsylvania	40.632	-75.473	15
+Fujisaki		JP	Aomori	40.653	140.500	15
+Funes		AR	Santa Fe	-32.916	-60.810	15
+Fuke		JP	Osaka	34.316	135.147	15
+Fujimi		JP	Nagano	35.901	138.250	14
+Fucecchio		IT	Tuscany	43.733	10.797	14
+Furukawamen		JP	Nagasaki	33.243	129.650	14
+Futrono		CL	Los Ríos Region	-40.130	-72.385	14
+Fulu		CN	Chongqing	29.608	106.135	14
+Furaydis		IL	Haifa	32.597	34.953	14
+Fuk Loi		HK	Tsuen Wan	22.374	114.114	13
+Fuhlsbüttel		DE	Hamburg	53.635	10.016	13
+Fuhlsbüttel	Fuhlsbuettel	DE	Hamburg	53.635	10.016	13
+Fulton		US	Missouri	38.847	-91.948	13
+Fuldatal		DE	Hesse	51.383	9.567	12
+Fuguo		CN	Chongqing	29.699	106.047	12
+Fung Tak Estate		HK	Wong Tai Sin District	22.344	114.201	12
+Further Ground		KY		19.341	-81.199	12
+Futaba		JP	Tokyo	35.605	139.722	12
+Fulton		US	New York	43.323	-76.417	12
+Fürth		DE	Hesse	49.651	8.785	11
+Fulkumari		IN	Tripura	23.523	91.505	11
+Fuvahmulah		MV	Gnyaviyani Atoll	-0.299	73.424	11
+Futian		CN	Guangdong	22.522	114.056	11
+Fuensalida		ES	Castille-La Mancha	40.053	-4.207	11
+Fuente Palmera		ES	Andalusia	37.705	-5.100	11
+Fürstenau		DE	Lower Saxony	52.517	7.677	10
+Fürstenau	Fuerstenau	DE	Lower Saxony	52.517	7.677	10
+Fundão		PT	Castelo Branco	40.140	-7.501	10
+Furtwangen		DE	Baden-Wurttemberg	48.052	8.207	10
+Funado		JP	Tokyo	35.794	139.681	10
+Fuente-Álamo de Murcia		ES	Murcia	37.724	-1.170	10
+Furth im Wald		DE	Bavaria	49.310	12.842	9
+Fuzeta		PT	Faro	37.054	-7.747	9
+Fullview Garden		HK	Eastern District	22.263	114.252	9
+Fultondale		US	Alabama	33.605	-86.794	9
+Fuller Heights		US	Florida	27.909	-81.998	9
+Fujita		JP	Fukushima	37.878	140.553	9
+Füzesabony		HU	Heves County	47.750	20.417	8
+Fuyugi		JP	Ibaraki	36.096	139.745	8
+Fushou		CN	Chongqing	29.272	107.074	8
+Futian Residential District		CN	Guangdong	22.525	114.065	8
+Fukaura		JP	Aomori	40.641	139.932	8
+Fuveau		FR	Provence-Alpes-Côte d'Azur	43.456	5.561	8
+Furze Platt		GB	England	51.540	-0.737	8
+Fürstenzell		DE	Bavaria	48.522	13.317	8
+Fuentes de Andalucía		ES	Andalusia	37.464	-5.346	7
+Fuhua		CN	Guangdong	22.588	113.891	7
+Fürstenberg		DE	Brandenburg	53.185	13.146	7
+Fürstenberg	Fuerstenberg	DE	Brandenburg	53.185	13.146	7
+Fuente del Maestre		ES	Extremadura	38.527	-6.448	7
+Furnace Green		GB	England	51.107	-0.169	7
+Fubao		CN	Guangdong	22.519	114.048	7
+Fundulea		RO	Călărași County	44.467	26.517	7
+Fürstenfeld		AT	Styria	47.050	16.083	7
+Fürstenfeld	Fuerstenfeld	AT	Styria	47.050	16.083	7
+Füzesgyarmat		HU	Bekes County	47.100	21.217	6
+Funafuti		TV	Funafuti	-8.524	179.194	6
+Fusignano		IT	Emilia-Romagna	44.467	11.956	6
+Fundy Albert		CA	New Brunswick	45.803	-64.660	6
+Fulham Gardens		AU	South Australia	-34.915	138.513	6
+Fujisato		JP	Mie	35.056	136.745	6
+Fully		CH	Valais	46.139	7.115	6
+Fulshear		US	Texas	29.690	-95.900	6
+Fumel		FR	New Aquitaine	44.499	0.967	6
+Fuping		CN	Chongqing	30.772	107.880	6
+Fu Shan Estate		HK	Wong Tai Sin District	22.343	114.209	6
+Fussels Corner		US	Florida	28.054	-81.861	6
+Fuente el Saz		ES	Madrid	40.632	-3.511	6
+Fulchur		IN	Maharashtra	21.437	80.204	5
+Fulnek		CZ	Moravian-Silesian Region	49.712	17.903	5
+Fuente Obejuna		ES	Andalusia	38.267	-5.417	5
+Fundeni		RO	Călărași County	44.383	26.350	5
+Fudaba		JP	Kochi	33.450	133.200	5
+Fundy-St. Martins		CA	New Brunswick	45.408	-65.439	5
+Funagata		JP	Yamagata	38.689	140.319	5
+Fuente de Cantos		ES	Extremadura	38.250	-6.300	5
+Funilândia		BR	Minas Gerais	-19.367	-44.056	5
+Fumay		FR	Grand Est	49.991	4.708	5
+Füllinsdorf		CH	Basel-Landschaft	47.507	7.731	4
+Fukushima		JP	Hokkaido	41.480	140.253	4
+Furulund		SE	Skåne	55.774	13.090	4
+Furiani		FR	Corsica	42.658	9.414	4
+Fullarton		AU	South Australia	-34.951	138.629	4
+Fursy		UA	Kyiv Oblast	49.800	30.001	4
+Furukuchi		JP	Yamagata	38.736	140.138	4
+Fuentes de Ebro		ES	Aragon	41.513	-0.632	4
+Fundu Moldovei		RO	Suceava	47.533	25.400	4
+Fulton		US	Mississippi	34.274	-88.409	4
+Fußach		AT	Vorarlberg	47.479	9.663	4
+Fuyongzhen		CN	Guangdong	22.668	113.814	4
+Fuente Vaqueros		ES	Andalusia	37.220	-3.783	4
+Fundeni		RO	Galați County	45.541	27.541	4
+Furulund		SE	Västra Götaland	57.717	12.133	4
+Fulga de Sus		RO	Prahova	44.898	26.448	4
+Fulbourn		GB	England	52.183	0.220	4
+Funyula		KE	Busia County	0.279	34.119	4
+Fuente de Oro		CO	Meta Department	3.463	-73.622	4
+Fu Keung Court		HK	Wong Tai Sin District	22.340	114.185	4
+Futatsuimachi		JP	Akita	40.208	140.227	4
+Fubao		CN	Sichuan	28.769	106.077	4
+Fürstenstein		DE	Bavaria	48.717	13.333	3
+Fuente el Fresno		ES	Castille-La Mancha	39.228	-3.775	3
+Fulton		US	Illinois	41.867	-90.160	3
+Fung Wah Estate		HK	Eastern District	22.261	114.231	3
+Furubira		JP	Hokkaido	43.273	140.637	3
+Fulpmes		AT	Tyrol	47.152	11.349	3
+Furth		DE	Bavaria	48.406	12.381	3
+Fuensanta de Martos		ES	Andalusia	37.648	-3.908	3
+Funabashi		JP	Toyama	36.705	137.311	3
+Furci Siculo		IT	Sicily	37.962	15.378	3
+Funadhoo		MV	Shaviyani Atholhu	6.151	73.290	3
+Fujikoto		JP	Akita	40.281	140.263	3
+Fuentezuelas		MX	Querétaro	20.556	-99.982	3
+Fuenmayor		ES	La Rioja	42.467	-2.562	3
+Funagoshi		JP	Shimane	36.105	133.009	3
+Fügen		AT	Tyrol	47.347	11.849	3
+Fügen	Fuegen	AT	Tyrol	47.347	11.849	3
+Fuente-Álamo		ES	Castille-La Mancha	38.693	-1.432	3
+Fundeni		RO	Ilfov	44.459	26.166	3
+Fuentes de León		ES	Extremadura	38.069	-6.539	3
+Fulham		AU	South Australia	-34.927	138.514	3
+Fuerte		PH	Ilocos	17.534	120.370	3
+Fumane		IT	Veneto	45.542	10.885	3
+Fustiñana		ES	Navarre	42.021	-1.485	3
+Fundación		DO	Barahona Province	18.287	-71.181	3
+Funes		CO	Nariño	1.001	-77.449	3
+Fülöpszállás		HU	Bács-Kiskun	46.821	19.237	3
+Fudai		JP	Iwate	40.000	141.883	2
+Fuerte Olimpo		PY	Alto Paraguay	-21.042	-57.874	2
+Fundeni		RO	Buzău County	45.291	26.880	2
+Fushë-Arrëz		AL	Shkodër County	42.062	20.017	2
+Fußgönheim		DE	Rheinland-Pfalz	49.461	8.292	2
+Funes		ES	Navarre	42.316	-1.800	2
+Funes - Villnoess		IT	Trentino-Alto Adige	46.643	11.678	2
+Furuya-hongō		JP	Saitama	35.905	139.540	2
+Furao		PH	Cagayan Valley	17.035	121.797	2
+Fundy Heights		CA	New Brunswick	45.252	-66.072	2
+Fuglebjerg		DK	Zealand	55.306	11.548	2
+Futaleufú		CL	Los Lagos Region	-43.185	-71.867	2
+Fürstenberg		DE	Baden-Wurttemberg	47.685	9.156	2
+Fürstenberg	Fuerstenberg	DE	Baden-Wurttemberg	47.685	9.156	2
+Fulton Place		CA	Alberta	53.546	-113.425	2
+Fulton		US	Kentucky	36.504	-88.874	2
+Fürstenhausen		DE	Saarland	49.241	6.868	2
+Fürstenhausen	Fuerstenhausen	DE	Saarland	49.241	6.868	2
+Fuente de Piedra		ES	Andalusia	37.135	-4.730	2
+Fundy Shores		CA	New Brunswick	45.167	-66.392	2
+Fulton		US	Maryland	39.151	-76.923	2
+Fussy		FR	Centre-Val de Loire	47.144	2.430	2
+Furnari		IT	Sicily	38.104	15.124	2
+Fuentealbilla		ES	Castille-La Mancha	39.267	-1.550	2
+Fuenlabrada de los Montes		ES	Extremadura	39.133	-4.935	2
+Fundu Răcăciuni		RO	Bacău County	46.359	26.890	2
+Fuencaliente de la Palma		ES	Canary Islands	28.492	-17.845	2
+Fuentesaúco		ES	Castille and León	41.230	-5.497	2
+Funama		JP	Hokkaido	43.290	140.601	2
+Fulga de Jos		RO	Prahova	44.882	26.443	2
+Fuchsstadt		DE	Bavaria	50.108	9.934	2
+Fulacunda		GW	Quinara	11.777	-15.172	2
+Fuchsmühl		DE	Bavaria	49.923	12.146	2
+Furth bei Göttweig		AT	Lower Austria	48.374	15.614	2
+Furth bei Göttweig	Furth bei Goettweig	AT	Lower Austria	48.374	15.614	2
+Fuschl am See		AT	Salzburg	47.800	13.300	2
+Fua'amotu		TO	Tongatapu	-21.264	-175.139	2
+Fuentidueña de Tajo		ES	Madrid	40.116	-3.157	2
+Furukamaya		JP	Aomori	41.511	140.963	2
+Furnas		PT	Azores	37.776	-25.310	2
+Furtei		IT	Sardinia	39.563	8.948	2
+Fürfeld		DE	Rheinland-Pfalz	49.777	7.893	2
+Fürfeld	Fuerfeld	DE	Rheinland-Pfalz	49.777	7.893	2
+Fuglafjørður		FO	Eysturoy	62.244	-6.814	2
+Fulton		US	Texas	28.061	-97.041	2
+Fuentes de Oñoro		ES	Castille and León	40.591	-6.811	2
+Fulenbach		CH	Solothurn	47.271	7.831	2
+Fürnitz		AT	Carinthia	46.562	13.817	2
+Fürnitz	Fuernitz	AT	Carinthia	46.562	13.817	2
+Furmanivka		UA	Odesa	45.636	29.235	1
+Fuzhuang		CN	Tianjin	39.266	117.934	1
+Furcenii Noi		RO	Galați County	45.811	27.340	1
+Funagatōge		JP	Kochi	32.917	132.833	1
+Furculești		RO	Teleorman County	43.872	25.143	1
+Fünfstetten		DE	Bavaria	48.832	10.765	1
+Fünfstetten	Fuenfstetten	DE	Bavaria	48.832	10.765	1
+Fumone		IT	Lazio	41.735	13.270	1
+Fuwayriţ		QA	Madinat ash Shamal	26.026	51.370	1
+Fuente de Pedro Naharro		ES	Castille-La Mancha	39.924	-3.009	1
+Fürthen		DE	Rheinland-Pfalz	50.783	7.667	1
+Fullerton		US	Nebraska	41.363	-97.969	1
+Fuorni		IT	Campania	40.641	14.849	1
+Fulda		US	Minnesota	43.871	-95.600	1
+Fuencaliente		ES	Castille-La Mancha	39.186	-4.026	1
+Fubine		IT	Piedmont	44.963	8.428	1
+Fuerte del Rey		ES	Andalusia	37.875	-3.884	1
+Fuig		PR	Guánica	17.988	-66.916	1
+Furato		IT	Lombardy	45.515	8.881	1
+Fuensaldaña		ES	Castille and León	41.706	-4.765	1
+Fundy Bay		CA	New Brunswick	44.741	-66.760	1
+Fülöpjakab		HU	Bács-Kiskun	46.742	19.721	1
+Fülöpjakab	Fueloepjakab	HU	Bács-Kiskun	46.742	19.721	1
+Fulgencio Yegros		PY	Caazapá	-26.456	-56.404	1
+Fublaines		FR	Île-de-France	48.938	2.937	1
+Furtunești		RO	Buzău County	45.459	26.398	1
+Funny River		US	Alaska	60.502	-150.762	1
+Fuscaldo		IT	Calabria	39.414	16.028	1
+Full Sutton		GB	England	53.989	-0.868	1
+Fundura		CV	Santa Catarina	15.168	-23.696	1
+Fulgatore-Torretta		IT	Sicily	37.950	12.693	1
+Funzi		KE	Kwale County	-4.579	39.438	1
+Furdenheim		FR	Grand Est	48.611	7.561	1
+Fürsteneck		DE	Bavaria	48.717	13.467	1
+Fürstenberg		DE	Lower Saxony	51.733	9.400	1
+Fürstenberg	Fuerstenberg	DE	Lower Saxony	51.733	9.400	1
+Fuhlendorf		DE	Mecklenburg-Vorpommern	54.360	12.602	1
+Furnissdale		AU	Western Australia	-32.559	115.760	1
+Fuller Acres		US	California	35.300	-118.912	1
+Fundata		RO	Brașov County	45.450	25.300	1
+Fuentepelayo		ES	Castille and León	41.222	-4.176	1
+Fuerte de Guadalupe		MX	Puebla	19.080	-98.291	1
+Fumureni		RO	Vâlcea County	44.617	24.158	1
+Fulham		AU	Victoria	-38.100	146.983	1
+Funäsdalen		SE	Jämtland	62.546	12.543	1
+Funäsdalen	Funaesdalen	SE	Jämtland	62.546	12.543	1
+Fuentelapeña		ES	Castille and León	41.251	-5.383	1
+Furci		IT	Abruzzo	42.007	14.588	1
+Funtana		HR	Istria	45.175	13.605	1
+Fundición		MX	Sonora	27.329	-109.737	1
+Fughiu		RO	Bihor County	47.057	22.046	1
+Futani		IT	Campania	40.152	15.324	1
+Fünfing bei Sankt Ruprecht an der Raab		AT	Styria	47.138	15.660	1
+Fünfing bei Sankt Ruprecht an der Raab	Fuenfing bei Sankt Ruprecht an der Raab	AT	Styria	47.138	15.660	1
+Fundeanu		RO	Galați County	45.985	27.733	1
+Funkstown		US	Maryland	39.609	-77.704	1
+Fuenteguinaldo		ES	Castille and León	40.429	-6.675	1
+Furești		RO	Arges	44.933	25.109	1
+Fülöpháza		HU	Bács-Kiskun	46.883	19.417	1
+Fülöpháza	Fueloephaza	HU	Bács-Kiskun	46.883	19.417	1
+Fundenii Noi		RO	Galați County	45.575	27.550	1
+Furore		IT	Campania	40.621	14.549	1
+Fuente-Tójar		ES	Andalusia	37.511	-4.146	1
+Furnicoși		RO	Arges	45.143	25.002	1
+Fuzuli		AZ	Şǝmkir	40.821	46.132	1
+Fügenberg		AT	Tyrol	47.352	11.842	1
+Fügenberg	Fuegenberg	AT	Tyrol	47.352	11.842	1
+Fundeni		RO	Prahova	45.117	26.024	1
+Fultonville		US	New York	42.948	-74.370	1
+Fuentes de Nava		ES	Castille and León	42.083	-4.783	1
+Furceni		MD	Orhei	47.337	28.925	1
+Fusi		WS		-13.886	-171.622	1
+Fuendejalón		ES	Aragon	41.761	-1.472	1
+Fuenterrobles		ES	Valencia	39.583	-1.350	1
+Fuente del Arco		ES	Extremadura	38.150	-5.900	1
+Fundătura		RO	Cluj County	46.956	23.781	1
+Fundu Herții		RO	Botoșani County	48.113	26.314	1
+Fumo		IT	Lombardy	45.023	9.153	1
+Furuvik		SE	Gävleborg	60.650	17.333	1
+Fuerte de Anaya		MX	Veracruz	20.297	-96.967	1
+Furo das Marinhas		BR	Pará	-1.170	-48.335	1
+Futiga		AS	Western District	-14.353	-170.754	1
+Fuentespina		ES	Castille and León	41.631	-3.685	1
+Fundoaia		RO	Harghita County	46.885	25.466	1
+Fulford		GB	England	52.938	-2.072	1
+Fundătura		RO	Vaslui County	46.686	27.531	1
+Fuerte Viejo		MX	Guanajuato	21.572	-101.341	1
+Fusea		RO	Dâmbovița County	44.662	25.534	1
+Fundoaia		RO	Bacău County	46.310	27.203	1
+Fumal		BE	Wallonia	50.587	5.183	1
+Furduești		RO	Arges	44.724	25.106	1
+Fužine		HR	Primorje-Gorski Kotar	45.305	14.716	1
+Furna		CV	Brava	14.887	-24.681	1
+Fusine		IT	Lombardy	46.149	9.750	1
+Fuentes de Ropel		ES	Castille and León	42.004	-5.545	1
+Fúquene		CO	Cundinamarca	5.404	-73.796	1
+Fuentes Claras		ES	Aragon	40.864	-1.323	1
+Furneux Pelham		GB	England	51.931	0.081	1
+Fullerton Cove		AU	New South Wales	-32.840	151.838	1
+Fundătura		RO	Vaslui County	46.795	28.022	1
+Fulton		US	California	38.496	-122.770	1
+Fuentes del Sol		MX	Baja California	32.430	-117.038	1
+Fundu Tutovei		RO	Bacău County	46.696	27.188	1
+Fundres		IT	Trentino-Alto Adige	46.889	11.706	1
+Fulstow		GB	England	53.456	-0.004	1
+Furnicari		RO	Bacău County	46.508	26.998	1
+Fuentes		ES	Castille-La Mancha	39.967	-2.017	1
+Fuente la Lancha		ES	Andalusia	38.417	-5.033	0
+Fuhlendorf		DE	Schleswig-Holstein	53.944	9.887	0
+Fuentespalda		ES	Aragon	40.807	0.065	0
+Fuentenovilla		ES	Castille-La Mancha	40.362	-3.091	0
+Fuentespreadas		ES	Castille and León	41.326	-5.628	0
+Fuensanta		ES	Castille-La Mancha	39.233	-2.067	0
+Fuentelespino de Haro		ES	Castille-La Mancha	39.689	-2.669	0
+Fuentesaúco de Fuentidueña		ES	Castille and León	41.424	-4.062	0
+Fuentes de Jiloca		ES	Aragon	41.229	-1.536	0
+Fuentecén		ES	Castille and León	41.629	-3.869	0
+Fuhlenhagen		DE	Schleswig-Holstein	53.573	10.528	0
+Fuentes de Béjar		ES	Castille and León	40.508	-5.693	0
+Fuentearmegil		ES	Castille and León	41.715	-3.184	0
+Fuente el Sol		ES	Castille and León	41.176	-4.934	0
+Furth an der Triesting		AT	Lower Austria	47.973	15.973	0
+Fuenllana		ES	Castille-La Mancha	38.756	-2.958	0
+Fuenterroble de Salvatierra		ES	Castille and León	40.565	-5.734	0
+Fusine		IT	Veneto	46.376	12.125	0
+Fuentelencina		ES	Castille-La Mancha	40.518	-2.882	0
+Fuentes de Valdepero		ES	Castille and León	42.075	-4.500	0
+Fuentelcésped		ES	Castille and León	41.592	-3.641	0
+Fuipiano Valle Imagna		IT	Lombardy	45.854	9.528	0
+Fuendetodos		ES	Aragon	41.342	-0.960	0
+Fuentes de Año		ES	Castille and León	41.018	-4.899	0
+Fuentelahiguera de Albatages		ES	Castille-La Mancha	40.783	-3.305	0
+Fuentenebro		ES	Castille and León	41.529	-3.754	0
+Fuentesoto		ES	Castille and León	41.457	-3.918	0
+Fuentelespino de Moya		ES	Castille-La Mancha	39.917	-1.467	0
+Fuente de Santa Cruz		ES	Castille and León	41.210	-4.635	0
+Fuentidueña		ES	Castille and León	41.442	-3.979	0
+Fuentepinilla		ES	Castille and León	41.567	-2.763	0
+Fuentepiñel		ES	Castille and León	41.399	-4.043	0
+Fuentes Calientes		ES	Aragon	40.700	-0.967	0
+Fuentes de Rubielos		ES	Aragon	40.167	-0.617	0
+Fuente Encalada		ES	Castille and León	42.110	-5.996	0
+Fuertescusa		ES	Castille-La Mancha	40.476	-2.176	0
+Fuente el Olmo de Fuentidueña		ES	Castille and León	41.379	-4.001	0
+Fuentelsaz		ES	Castille-La Mancha	41.074	-1.831	0
+Fulleda		ES	Catalonia	41.463	1.024	0
+Fuentemolinos		ES	Castille and León	41.605	-3.850	0
+Fuentelisendo		ES	Castille and León	41.623	-3.901	0
+Fuchshofen		DE	Rheinland-Pfalz	50.428	6.851	0
+Fuencemillán		ES	Castille-La Mancha	40.921	-3.098	0
+Fuentes de Ayódar		ES	Valencia	40.033	-0.417	0
+Fuentestrún		ES	Castille and León	41.875	-2.083	0
+Fuentesecas		ES	Castille and León	41.631	-5.473	0
+Fuentes de Magaña		ES	Castille and León	41.935	-2.179	0
+Fuentebureba		ES	Castille and León	42.634	-3.235	0
+Fuentecantos		ES	Castille and León	41.849	-2.428	0
+Fuentecambrón		ES	Castille and León	41.506	-3.329	0
+Fuentelviejo		ES	Castille-La Mancha	40.526	-2.984	0
+Fuentelsaz de Soria		ES	Castille and León	41.866	-2.415	0
+Fuenferrada		ES	Aragon	40.869	-1.012	0
+Fuente la Reina		ES	Valencia	40.067	-0.600	0
+Fuembellida		ES	Castille-La Mancha	40.756	-1.999	0
+Fuan		ID	East Nusa Tenggara	-10.208	123.775	0
+Fubei		CN	Jiangxi	28.007	116.293	0
+Fubin		CN	Guangdong	23.845	116.857	0
+Fucha		CN	Jiangxi	25.541	115.432	0
+Fuchang		CN	Hubei	30.101	113.153	0
+Fucheng		CN	Gansu	35.373	103.706	0
+Fucheng		CN	Guangdong	20.923	110.095	0
+Fucheng		CN	Guangdong	22.783	111.570	0
+Fucheng		CN	Guangdong	23.644	115.162	0
+Fucheng		CN	Guangdong	24.100	115.232	0
+Fucheng		CN	Hebei	37.868	116.160	0
+Fucheng		CN	Jiangxi	25.536	115.887	0
+Fucheng		CN	Shanxi	36.147	112.234	0
+Fuchi		CN	Hubei	29.855	115.438	0
+Fuchuan		CN	Guangxi	24.814	111.291	0
+Fuchuan		CN	Shaanxi	33.002	106.690	0
+Fuchun		CN	Jiangxi	29.324	117.543	0
+Fuchunjiang		CN	Zhejiang	29.713	119.646	0
+Fucun		CN	Zhejiang	29.240	119.893	0
+Fudian		CN	Henan	33.932	112.356	0
+Fudong		CN	Jiangsu	32.719	120.558	0
+Fudong		CN	Jilin	42.574	129.148	0
+Fuencaliente		ES	Castille-La Mancha	38.406	-4.305	0
+Fuenteheridos		ES	Andalusia	37.905	-6.661	0
+Fuentes de Carbajal		ES	Castille and León	42.178	-5.446	0
+Fufang		CN	Jiangxi	26.973	116.594	0
+Fufeng		CN	Shaanxi	34.361	107.873	0
+Fufore		NG	Adamawa	9.222	12.650	0
+Fufu		NG	Kwara State	8.448	4.721	0
+Fugar		NG	Edo State	7.091	6.498	0
+Fugou		CN	Henan	34.060	114.395	0
+Fuhai		CN	Heilongjiang	47.870	124.855	0
+Fuhai		CN	Xinjiang	47.109	87.488	0
+Fuhe		CN	Hubei	31.510	113.566	0
+Fuji-yoshida		JP	Yamanashi	35.485	138.811	0
+Fujia		CN	Hubei	32.140	113.253	0
+Fujia		CN	Liaoning	43.284	123.811	0
+Fujia		CN	Sichuan	32.117	106.690	0
+Fujiang		CN	Heilongjiang	46.033	127.456	0
+Fujiayan		CN	Hubei	30.310	110.479	0
+Fujimi		JP	Saitama	35.848	139.555	0
+Fujimino		JP	Saitama	35.861	139.515	0
+Fukadale		ID	East Nusa Tenggara	-10.682	123.354	0
+Fukaya		JP	Saitama	36.177	139.260	0
+Fukou		CN	Fujian	25.763	118.468	0
+Fukou		CN	Fujian	26.449	117.690	0
+Fula’erji		CN	Heilongjiang	47.209	123.629	0
+Fuldabrück		DE	Hesse	51.267	9.483	0
+Fulford		GB	England	53.933	-1.067	0
+Fuliang		CN	Jiangxi	29.376	117.247	0
+Fuliangpengjie		CN	Yunnan	24.315	102.089	0
+Fulilu		CN	Gansu	36.102	103.616	0
+Fulin		CN	Guangdong	22.662	111.896	0
+Fuling		CN	Anhui	30.139	118.728	0
+Fuling		CN	Fujian	27.895	118.641	0
+Fulking		GB	England	50.890	-0.227	0
+Fulong		CN	Hainan	19.324	109.455	0
+Fulong		CN	Jiangxi	29.660	116.338	0
+Fulu		CN	Heilongjiang	44.936	130.581	0
+Fulu		CN	Heilongjiang	47.643	124.677	0
+Fumin		CN	Heilongjiang	47.154	126.713	0
+Fumin		CN	Jiangxi	27.573	115.211	0
+Fuming		CN	Zhejiang	29.873	121.602	0
+Fuminlu		CN	Tianjin	39.088	117.251	0
+Funabashi		JP	Chiba	35.720	140.011	0
+Funan Chengguanzhen		CN	Anhui	32.637	115.615	0
+Funarë		AL	Elbasan County	41.196	20.060	0
+Funda		AO	Bengo	-8.844	13.548	0
+Funga		ID	East Nusa Tenggara	-8.669	121.988	0
+Funing		CN	Hebei	39.884	119.236	0
+Fuping		CN	Hebei	38.850	114.193	0
+Fuqiang		CN	Heilongjiang	47.475	125.792	0
+Fuqiao		CN	Jiangsu	31.604	121.207	0
+Fuquan		CN	Fujian	25.841	118.883	0
+Fuqū‘		JO	Karak	31.368	35.702	0
+Furao		CN	Heilongjiang	47.414	125.545	0
+Furong		CN	Jiangxi	26.450	114.767	0
+Furong		CN	Zhejiang	28.299	121.032	0
+Furong		CN	Zhejiang	29.122	118.637	0
+Furong Beilu		CN	Hunan	28.237	112.981	0
+Furongdun		CN	Jiangxi	29.859	116.493	0
+Furongqiao		CN	Hunan	29.514	110.300	0
+Furth		DE	Bavaria	48.591	12.021	0
+Furudate		JP	Aomori	40.529	141.306	0
+Fusha		CN	Guangdong	22.662	113.345	0
+Fushan		CN	Guangdong	23.854	116.885	0
+Fushan		CN	Hainan	19.836	109.926	0
+Fushan		CN	Hubei	29.866	114.311	0
+Fushan		CN	Jiangxi	28.515	115.853	0
+Fushan		CN	Shandong	37.398	120.558	0
+Fushan		CN	Zhejiang	28.532	120.886	0
+Fushan		CN	Zhejiang	29.998	120.559	0
+Fushanzhuang		CN	Shanxi	39.247	112.626	0
+Fusheng		CN	Chongqing	29.647	106.792	0
+Fusheng		CN	Zhejiang	29.963	120.720	0
+Fushi		CN	Fujian	24.837	116.919	0
+Fushi		CN	Sichuan	29.184	105.001	0
+Fushui		CN	Hubei	31.336	113.692	0
+Fushui		CN	Shaanxi	34.547	109.954	0
+Fushë-Bulqizë		AL	Dibër County	41.522	20.282	0
+Fushë-Lurë		AL	Dibër County	41.806	20.232	0
+Fushë-Muhurr		AL	Dibër County	41.680	20.331	0
+Fushë-Çidhnë		AL	Dibër County	41.761	20.341	0
+Fushëkuqe		AL	Lezhë County	41.650	19.620	0
+Fuskou		ID	East Nusa Tenggara	-10.210	123.997	0
+Fusong		CN	Jilin	42.325	127.274	0
+Fusui		CN	Guangxi	22.639	107.907	0
+Futan		CN	Jiangxi	26.991	115.150	0
+Futang		CN	Guangdong	24.400	112.097	0
+Futang		CN	Hunan	25.559	111.599	0
+Futian		CN	Fujian	25.265	117.613	0
+Futian		CN	Guangdong	23.217	113.956	0
+Futian		CN	Jiangxi	26.822	115.249	0
+Futian		CN	Jiangxi	27.429	114.927	0
+Futian		CN	Jiangxi	29.268	114.959	0
+Futianhe		CN	Hubei	31.477	115.094	0
+Futiansi		CN	Hubei	29.899	113.079	0
+Futu		CN	Hubei	29.905	115.082	0
+Futun		CN	Liaoning	41.630	121.782	0
+Fuwen		CN	Hainan	19.551	110.255	0
+Fuxi		CN	Anhui	30.002	118.214	0
+Fuxi		CN	Fujian	27.190	119.824	0
+Fuxi		CN	Guangdong	25.218	113.858	0
+Fuxi		CN	Zhejiang	28.465	121.018	0
+Fuxin		CN	Shandong	37.529	121.198	0
+Fuxing		CN	Anhui	29.906	116.414	0
+Fuxing		CN	Guangdong	24.127	115.720	0
+Fuxing		CN	Guizhou	27.996	107.611	0
+Fuxing		CN	Guizhou	28.093	107.887	0
+Fuxing		CN	Hebei	36.629	114.456	0
+Fuxing		CN	Hunan	28.637	109.564	0
+Fuxing		CN	Inner Mongolia	48.199	123.257	0
+Fuxingchang		CN	Hunan	29.834	111.846	0
+Fuyang		CN	Guangdong	23.575	116.585	0
+Fuyang		CN	Guizhou	28.533	107.743	0
+Fuying		CN	Zhejiang	28.863	120.719	0
+Fuyu		CN	Anhui	30.150	116.117	0
+Fuyu		CN	Jilin	44.983	126.034	0
+Fuyuan		CN	Jiangxi	28.738	114.326	0
+Fuzhai		CN	Shaanxi	34.254	108.522	0
+Fuzhiping		CN	Hunan	28.896	109.923	0
+Fuzhou		CN	Fujian	26.077	119.292	0
+Fuzhuang		CN	Henan	32.959	113.479	0
+Fuzihe		CN	Hubei	30.958	115.025	0
+Fu’an		CN	Jiangsu	32.678	120.474	0
+Fu’an		CN	Liaoning	41.075	122.831	0
+Fu’ao		CN	Zhejiang	27.807	119.965	0
+Fu’e		CN	Anhui	29.907	118.374	0

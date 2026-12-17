@@ -1,0 +1,112 @@
+Zhengzhou	iPhone City	CN	Henan	34.758	113.649	6651
+Pretoria	IPitoli	ZA	Gauteng	-25.745	28.188	2113
+Ipoh		MY	Perak	4.584	101.083	760
+Ipoh	Ipoha	MY	Perak	4.584	101.083	760
+Ipoh	Ipohas	MY	Perak	4.584	101.083	760
+Ipoh	Ipokh	MY	Perak	4.584	101.083	760
+Ipoh	ippo	MY	Perak	4.584	101.083	760
+Ipatinga		BR	Minas Gerais	-19.468	-42.537	235
+Ipatinga	ipachinga	BR	Minas Gerais	-19.468	-42.537	235
+Ipswich		GB	England	52.059	1.155	179
+Ipswich	Ipsuich	GB	England	52.059	1.155	179
+Ipswich	Ipsvicas	GB	England	52.059	1.155	179
+Ipswich	Ipsvich	GB	England	52.059	1.155	179
+Ipswich	Ipsvico	GB	England	52.059	1.155	179
+Ipswich	ipsuichi	GB	England	52.059	1.155	179
+Ipswich	ipsvic	GB	England	52.059	1.155	179
+Ipswich	ipusuuitchi	GB	England	52.059	1.155	179
+Brăila	Iprayil	RO	Brăila County	45.272	27.974	155
+Ipiranga		BR	São Paulo	-23.600	-46.616	116
+Ipiranga	Iparanga	BR	São Paulo	-23.600	-46.616	116
+Ipojuca		BR	Pernambuco	-8.399	-35.064	106
+Ipojuca	Ipozhuka	BR	Pernambuco	-8.399	-35.064	106
+Ipoti		NG	Ekiti State	7.874	5.077	82
+Ipiales		CO	Nariño	0.825	-77.640	78
+Ipiales	Ip'jales	CO	Nariño	0.825	-77.640	78
+Ipiales	Ipijales	CO	Nariño	0.825	-77.640	78
+Ipiales	Ipjalesas	CO	Nariño	0.825	-77.640	78
+Ifrane	ipeulan	MA	Fes-Meknes	33.527	-5.110	74
+Ipixuna do Pará		BR	Pará	-2.558	-47.495	66
+Ipirá		BR	Bahia	-12.158	-39.737	59
+Ipu		BR	Ceará	-4.322	-40.711	41
+Ipiaú		BR	Bahia	-14.134	-39.739	41
+Ipanema		BR	Rio de Janeiro	-22.984	-43.203	37
+Ipueiras		BR	Ceará	-4.542	-40.719	37
+Iperó		BR	São Paulo	-23.350	-47.689	36
+Iporá		BR	Goiás	-16.442	-51.118	36
+Ipubi		BR	Pernambuco	-7.652	-40.149	31
+Ipixuna		BR	Amazonas	-7.051	-71.695	30
+Ipatovo		RU	Stavropol Kray	45.718	42.906	29
+Ippy		CF	Ouaka	6.268	21.225	28
+Ipameri		BR	Goiás	-17.722	-48.160	27
+Ipís		CR	San José	9.965	-84.018	27
+Ipanema		BR	Minas Gerais	-19.801	-41.713	20
+Ipil		PH	Zamboanga Peninsula	7.784	122.586	19
+Ipinda		TZ	Mbeya	-9.483	33.900	18
+Ipaba		BR	Minas Gerais	-19.414	-42.419	17
+Ipueiras		BR	Piauí	-7.033	-40.450	17
+Iperu		NG	Ogun State	6.910	3.666	16
+Iporã		BR	Paraná	-24.003	-53.704	16
+Ipuã		BR	São Paulo	-20.438	-48.012	14
+Ipiranga		BR	Paraná	-25.024	-50.584	14
+Ipanguaçu		BR	Rio Grande do Norte	-5.508	-36.859	14
+Ipaussu		BR	São Paulo	-23.057	-49.626	14
+Ipecaetá		BR	Bahia	-12.316	-39.307	14
+Ipaumirim		BR	Ceará	-6.790	-38.719	12
+Ipaporanga		BR	Ceará	-4.900	-40.759	12
+Ipouagui		CI	Bas-Sassandra District	5.519	-6.836	10
+Ipupiara		BR	Bahia	-11.820	-42.614	10
+Ipiranga do Piauí		BR	Piauí	-6.828	-41.741	9
+Ipuiúna		BR	Minas Gerais	-22.099	-46.190	9
+Ipiranga do Norte		BR	Mato Grosso	-12.241	-56.153	8
+İpsala		TR	Edirne	40.921	26.383	8
+Ipumirim		BR	Santa Catarina	-27.077	-52.136	8
+Ipuaçu		BR	Santa Catarina	-26.631	-52.455	8
+Ipeúna		BR	São Paulo	-22.436	-47.719	7
+Ipiguá		BR	São Paulo	-20.657	-49.387	7
+Ipê		BR	Rio Grande do Sul	-28.820	-51.279	5
+Ipala		GT	Chiquimula	14.620	-89.619	5
+Ipnari		GE	Abkhazia	43.228	40.333	5
+Ipilan		PH	Mimaropa	8.843	117.903	5
+Ipira		BR	Santa Catarina	-27.404	-51.773	5
+Ipoteşti		RO	Suceava	47.617	26.283	5
+Iphofen		DE	Bavaria	49.702	10.260	4
+Ipswich		US	Massachusetts	42.679	-70.841	4
+Iporanga		BR	São Paulo	-24.586	-48.593	4
+Ipil		PH	Eastern Visayas	10.975	124.636	4
+Ip		RO	Sălaj County	47.233	22.650	4
+Ipiaçu		BR	Minas Gerais	-18.692	-49.943	4
+Ipil		PH	Caraga	9.791	125.439	3
+Ipswich		AU	Queensland	-27.623	152.761	3
+Ipiranga de Goiás		BR	Goiás	-15.173	-49.672	3
+Ipil		PH	Mimaropa	13.513	121.984	2
+Ipsheim		DE	Bavaria	49.528	10.482	2
+Ipplepen		GB	England	50.489	-3.639	2
+Ipatele		RO	Iași County	46.917	27.417	2
+Ipueira		BR	Rio Grande do Norte	-6.814	-37.199	2
+Ipalapa		MX	Oaxaca	16.639	-98.032	2
+Ipiranga do Sul		BR	Rio Grande do Sul	-27.937	-52.426	2
+Ipueiras		BR	Tocantins	-11.239	-48.463	2
+Ipotești		RO	Olt	44.325	24.401	2
+Ippesheim		DE	Bavaria	49.602	10.226	1
+Ipswich		US	South Dakota	45.444	-99.029	1
+Ipan		GU	Talofofo	13.354	144.767	1
+Ipstones		GB	England	53.047	-1.970	1
+Ippling		FR	Grand Est	49.106	7.005	1
+Ipetí Chocó		PA	Panamá	8.970	-78.515	1
+Ipouata		CI	Montagnes	7.030	-8.263	1
+Ispaster	Ipazter	ES	Basque Country	43.367	-2.533	1
+Ipotești		RO	Botoșani County	47.766	26.558	1
+İpekköy		TR	Amasya	40.593	35.803	1
+İpekköy	Ipekkoey	TR	Amasya	40.593	35.803	1
+Ipfdorf		AT	Upper Austria	48.228	14.402	1
+Ipazoltic		MX	Jalisco	20.435	-103.988	1
+Ipplis		IT	Friuli Venezia Giulia	46.043	13.410	1
+Ippenschied		DE	Rheinland-Pfalz	49.867	7.633	0
+Iparia		PE	Ucayali	-9.305	-74.441	0
+Iperindo		NG	Osun State	7.502	4.826	0
+Ipetumodu		NG	Osun State	7.522	4.445	0
+Ipiebang		ID	East Nusa Tenggara	-8.366	123.132	0
+Ipokia		NG	Ogun State	6.525	2.842	0
+Iporã do Oeste		BR	Santa Catarina	-26.988	-53.535	0
+Ipuh		ID	Bengkulu	-3.007	101.484	0

@@ -1,0 +1,25 @@
+Wenzhou	wntshw	CN	Zhejiang	27.999	120.667	2650
+Wenzhou	wnzhw	CN	Zhejiang	27.999	120.667	2650
+Winnipeg	wny pyg	CA	Manitoba	49.884	-97.147	750
+Winnipeg	wny pyګ	CA	Manitoba	49.884	-97.147	750
+Winnipeg	wnypg	CA	Manitoba	49.884	-97.147	750
+Vancouver	wnkwwr	CA	British Columbia	49.250	-123.119	662
+Vancouver	wnkwwr  brytysh klmbya	CA	British Columbia	49.250	-123.119	662
+Vancouver	wnqwbr	CA	British Columbia	49.250	-123.119	662
+Wŏnsan	wnsan	KP	Kangwŏn-do	39.153	127.444	329
+Vantaa	wnth	FI	Uusimaa	60.294	25.041	253
+Vanderbijlpark	wndrbyjlprk	ZA	Gauteng	-26.712	27.838	247
+Windsor	wndswr	CA	Ontario	42.300	-83.017	230
+Vancouver	wnkwwr  washyngtn	US	Washington	45.639	-122.661	196
+Vancouver	wnqwbr	US	Washington	45.639	-122.661	196
+Winterthur	wntrtwr	CH	Zurich	47.506	8.724	112
+Ventura	wnchra	US	California	34.278	-119.293	97
+Ventura	wntwra  kalyfrnya	US	California	34.278	-119.293	97
+Vaniyambadi	wnymbdy	IN	Tamil Nadu	12.682	78.620	95
+North Vancouver	wnkwwr shmaly	CA	British Columbia	49.316	-123.069	88
+Vanadzor	wnadyzwr	AM	Lori	40.807	44.497	78
+Vanadzor	wndzwr	AM	Lori	40.807	44.497	78
+Vénissieux	wnysyw	FR	Auvergne-Rhône-Alpes	45.697	4.886	58
+Vannes	wns	FR	Brittany	47.657	-2.762	54
+Venice	wnyz	IT	Veneto	45.437	12.333	51
+Venice	wnzyh	IT	Veneto	45.437	12.333	51

@@ -1,0 +1,216 @@
+Shanghai	Szanghaj	CN	Shanghai	31.222	121.458	24874
+Seoul	Szoeul	KR	Seoul	37.566	126.978	10349
+Seoul	Szöul	KR	Seoul	37.566	126.978	10349
+Jinan	Szinan	CN	Shandong	36.668	116.997	8353
+Suzhou	Szucsou	CN	Jiangsu	31.304	120.595	6716
+Saint Petersburg	Szentpetervar	RU	St. Petersburg	59.939	30.314	5352
+Xiamen	Szeming-hsien	CN	Fujian	24.480	118.082	4617
+Sapporo	Szapporo	JP	Hokkaido	43.067	141.350	1974
+Sharjah	Szardza	AE	Sharjah	25.334	55.412	1800
+Stockholm	Sztokholm	SE	Stockholm	59.329	18.069	1515
+Shiraz	Sziraz	IR	Fars	29.610	52.531	1250
+Srinagar	Szrinagar	IN	Jammu and Kashmir	34.086	74.806	1206
+Shymkent	Szymkent	KZ	Shymkent	42.310	69.600	1200
+Samara	Szamara	RU	Samara Oblast	53.208	50.136	1163
+Sofia	Szofia	BG	Sofia-Capital	42.698	23.324	1153
+Salem	Szalem	IN	Tamil Nadu	11.654	78.155	917
+Saratov	Szaratov	RU	Saratov Oblast	51.540	45.990	845
+Suez	Szuez	EG	Suez	29.974	32.526	700
+Sarajevo	Szarajevo	BA	Federation of B&H	43.849	18.356	697
+Siping	Szeping	CN	Jilin	43.161	124.378	628
+Siping	Szepingkai	CN	Jilin	43.161	124.378	628
+Sukkur	Szukkur	PK	Sindh	27.703	68.859	564
+Sishui	Szeshuihsien	CN	Shandong	35.649	117.276	552
+Sevastopol	Szevasztopol	UA	Sevastopol City	44.608	33.521	548
+Skopje	Szkopje	MK	Grad Skopje	41.996	21.431	475
+Seeb	Szib	OM	Muscat	23.670	58.189	471
+Szczecin		PL	West Pomerania	53.429	14.553	396
+Szczecin	Szczetno	PL	West Pomerania	53.429	14.553	396
+Szczecin	Sztetin	PL	West Pomerania	53.429	14.553	396
+Szczecin	sz'z'yn	PL	West Pomerania	53.429	14.553	396
+Samba	Szamba	AO	Luanda	-8.880	13.196	365
+Simferopol	Szimferopol	UA	Crimea	44.957	34.111	336
+Smolensk	Szmolenszk	RU	Smolensk Oblast	54.778	32.051	330
+Saransk	Szaranszk	RU	Mordoviya Republic	54.185	45.172	319
+Surgut	Szurgut	RU	Khanty-Mansia	61.258	73.418	300
+Pu'er	Szemao	CN	Yunnan	22.789	100.975	297
+Pu'er	Szemao-hsien	CN	Yunnan	22.789	100.975	297
+Sfax	Szfaksz	TN	Sfax Governorate	34.741	10.760	281
+Sterlitamak	Sztyerlitamak	RU	Bashkortostan Republic	53.638	55.953	267
+Sumy	Szumi	UA	Sumy	50.917	34.799	256
+Sari	Szari	IR	Māzandarān	36.563	53.060	255
+Timişoara	Szabadfalu	RO	Timiș County	45.754	21.226	251
+Syktyvkar	Sziktivkar	RU	Komi	61.664	50.816	245
+Ivano-Frankivsk	Sztaniszlaviv	UA	Ivano-Frankivsk	48.923	24.712	238
+Ivano-Frankivsk	Sztanyiszlav	UA	Ivano-Frankivsk	48.923	24.712	238
+Ivano-Frankivsk	Sztanyiszlo	UA	Ivano-Frankivsk	48.923	24.712	238
+Sylhet	Szilhet	BD	Sylhet Division	24.899	91.872	237
+Sousse	Szusza	TN	Sousse Governorate	35.825	10.637	222
+Shakhty	Szachty	RU	Rostov	47.719	40.216	221
+Chlef	Szalif	DZ	Chlef	36.165	1.335	179
+Sidon	Szidon	LB	South Governorate	33.558	35.371	164
+Szeged		HU	Csongrád	46.253	20.148	161
+Szeged	Szegedin	HU	Csongrád	46.253	20.148	161
+Szeged	Szeghed	HU	Csongrád	46.253	20.148	161
+Salavat	Szalavat	RU	Bashkortostan Republic	53.383	55.911	160
+Souk Ahras	Szuk Ahrasz	DZ	Souk Ahras	36.286	7.951	153
+Siem Reap	Sziemreap	KH	Siem Reap	13.362	103.861	139
+Sibiu	Szeben	RO	Sibiu County	45.800	24.150	134
+Surat Thani	Szuratthani	TH	Surat Thani	9.140	99.333	132
+Satu Mare	Szathmar	RO	Satu Mare County	47.799	22.863	112
+Satu Mare	Szatmar	RO	Satu Mare County	47.799	22.863	112
+Satu Mare	Szatmar-Nemeti	RO	Satu Mare County	47.799	22.863	112
+Satu Mare	Szatmarnemeti	RO	Satu Mare County	47.799	22.863	112
+Sirte	Szurt	LY	Surt	31.209	16.589	107
+Székesfehérvár		HU	Fejér	47.190	18.410	102
+Solikamsk	Szolikamszk	RU	Perm Krai	59.667	56.743	101
+Subotica	Szabadka	RS	Vojvodina	46.100	19.667	100
+Subotica	Szent-Maria	RS	Vojvodina	46.100	19.667	100
+Šiauliai	Szawle	LT	Siauliai	55.933	23.317	99
+Siverskodonetsk	Sziverszkodoneck	UA	Luhansk	48.944	38.488	99
+Siverskodonetsk	Szjevjerodoneck	UA	Luhansk	48.944	38.488	99
+Sarapul	Szarapul	RU	Udmurtiya Republic	56.476	53.798	99
+Soligorsk	Szalihorszk	BY	Minsk	52.790	27.536	96
+Shkodër	Szkodra	AL	Shkodër County	42.068	19.513	96
+Sarov	Szarov	RU	Nizhny Novgorod Oblast	54.948	43.315	88
+Essaouira	Szavira	MA	Marrakesh-Safi	31.512	-9.770	85
+Suceava	Szucsava	RO	Suceava	47.633	26.250	84
+Drobeta-Turnu Severin	Szoerenyvar	RO	Mehedinți County	44.627	22.653	80
+Drobeta-Turnu Severin	Szörényvár	RO	Mehedinți County	44.627	22.653	80
+Szombathely		HU	Vas County	47.231	16.622	78
+Shirbīn	Szirbin	EG	Dakahlia	31.197	31.524	76
+Szolnok		HU	Jász-Nagykun-Szolnok	47.181	20.198	71
+Stargard	Szczecinski Stargard	PL	West Pomerania	53.337	15.050	71
+Sinnar	Szinnar	IN	Maharashtra	19.845	73.999	65
+Shendi	Szandi	SD	River Nile	16.692	33.434	64
+Smederevo	Szendro	RS	Central Serbia	44.664	20.928	62
+Stryi	Sztrij	UA	Lviv	49.261	23.848	61
+Shuya	Szuja	RU	Ivanovo Oblast	56.849	41.387	61
+Sérres	Szeresz	GR	Central Macedonia	41.085	23.548	58
+Zhongxing	Szeyang	CN	Jiangsu	33.704	118.679	57
+Snizhne	Sznizsne	UA	Donetsk	48.023	38.762	56
+Šabac	Szabacs	RS	Central Serbia	44.747	19.690	55
+Severomorsk	Szeveromorszk	RU	Murmansk	69.069	33.408	54
+Safaga	Szafaga	EG	Red Sea	26.749	33.939	54
+Svyatoshyn	Szvjatosin	UA	Kyiv City	50.463	30.346	53
+Svyatoshyn	Szvjatosinszkij keruelet	UA	Kyiv City	50.463	30.346	53
+Svyatoshyn	Szvjatosinszkij kerület	UA	Kyiv City	50.463	30.346	53
+Dunaújváros	Sztalinvaros	HU	Fejér	46.965	18.940	50
+Szczecinek		PL	West Pomerania	53.708	16.699	38
+Szekszárd		HU	Tolna County	46.347	18.712	34
+Szentes		HU	Csongrád	46.658	20.261	28
+Szczytno		PL	Warmia-Masuria	53.563	20.987	26
+Szigetszentmiklós		HU	Pest County	47.344	19.043	25
+Szentendre		HU	Pest County	47.669	19.076	24
+Szamotuły		PL	Greater Poland	52.612	16.578	19
+Szczepin		PL	Lower Silesia	51.116	17.010	18
+Szarvas		HU	Bekes County	46.867	20.550	18
+Százhalombatta		HU	Pest County	47.329	18.939	18
+Szerszenie		PL	Podlasie	52.398	22.956	14
+Szigethalom		HU	Pest County	47.322	19.003	13
+Szprotawa		PL	Lubusz	51.566	15.537	13
+Szydłowiec		PL	Mazovia	51.228	20.861	12
+Szigetvár		HU	Baranya	46.049	17.806	11
+Szerencs		HU	Borsod-Abaúj-Zemplén	48.160	21.210	10
+Szeghalom		HU	Bekes County	47.033	21.167	10
+Sztum		PL	Pomerania	53.921	19.031	10
+Szubin		PL	Kujawsko-Pomorskie	53.010	17.740	9
+Szentgotthárd		HU	Vas County	46.953	16.274	9
+Szemeretelep		HU	Budapest	47.439	19.213	7
+Szentlőrinc		HU	Baranya	46.040	17.987	7
+Szent Imre-kertváros		HU	Budapest	47.430	19.207	7
+Szklarska Poręba		PL	Lower Silesia	50.826	15.523	7
+Szabadszállás		HU	Bács-Kiskun	46.876	19.223	7
+Szécsény		HU	Nógrád	48.081	19.520	6
+Szczawnica		PL	Lesser Poland	49.424	20.485	6
+Szikszó		HU	Borsod-Abaúj-Zemplén	48.200	20.933	6
+Szczyrk		PL	Silesia	49.717	19.032	6
+Szczawno-Zdrój		PL	Lower Silesia	50.804	16.257	6
+Szczebrzeszyn		PL	Lublin	50.695	22.980	5
+Szczytna		PL	Lower Silesia	50.413	16.447	5
+Szentmártonkáta		HU	Pest County	47.454	19.701	5
+Széchenyitelep		HU	Pest County	47.586	19.008	5
+Szirmabesenyő		HU	Borsod-Abaúj-Zemplén	48.150	20.800	5
+Szabadbattyán		HU	Fejér	47.119	18.368	4
+Szegvár		HU	Csongrád	46.587	20.224	4
+Sződliget		HU	Pest County	47.733	19.147	4
+Szendrő		HU	Borsod-Abaúj-Zemplén	48.400	20.733	4
+Szamocin		PL	Greater Poland	53.028	17.127	4
+Szirma		HU	Borsod-Abaúj-Zemplén	48.067	20.833	4
+Szatymaz		HU	Csongrád	46.343	20.040	4
+Szczucin		PL	Lesser Poland	50.310	21.074	4
+Szajol		HU	Jász-Nagykun-Szolnok	47.183	20.300	4
+Szczekociny		PL	Silesia	50.627	19.825	4
+Századosnegyed		HU	Budapest	47.493	19.107	4
+Szczuczyn		PL	Podlasie	53.563	22.285	4
+Szent Lőrinc-lakótelep		HU	Budapest	47.434	19.172	4
+Szada		HU	Pest County	47.633	19.317	3
+Szczerców		PL	Łódź Voivodeship	51.333	19.110	3
+Szynwałd		PL	Lesser Poland	49.968	21.123	3
+Szob		HU	Pest County	47.819	18.870	3
+Sződ		HU	Pest County	47.724	19.170	3
+Sztutowo		PL	Pomerania	54.327	19.179	3
+Szalkszentmárton		HU	Bács-Kiskun	46.976	19.012	3
+Szabadkígyós		HU	Bekes County	46.617	21.100	3
+Szakoly		HU	Szabolcs-Szatmár-Bereg	47.767	21.917	3
+Szentgálpuszta		HU	Tolna County	46.375	18.626	3
+Szászvár		HU	Baranya	46.277	18.376	3
+Szentistván		HU	Borsod-Abaúj-Zemplén	47.767	20.667	3
+Székkutas		HU	Csongrád	46.500	20.533	3
+Szank		HU	Bács-Kiskun	46.557	19.661	3
+Szedres		HU	Tolna County	46.476	18.683	2
+Szigetcsép		HU	Pest County	47.265	18.970	2
+Szárliget		HU	Fejér	47.516	18.495	2
+Szepietowo		PL	Podlasie	52.870	22.544	2
+Szany		HU	Győr-Moson-Sopron	47.464	17.304	2
+Szerzyny		PL	Lesser Poland	49.809	21.247	2
+Szaflary		PL	Lesser Poland	49.427	20.027	2
+Szigetújfalu		HU	Pest County	47.234	18.927	2
+Szczerbice		PL	Silesia	50.094	18.449	2
+Szihalom		HU	Heves County	47.767	20.483	2
+Szamosszeg		HU	Szabolcs-Szatmár-Bereg	48.046	22.366	2
+Szentkirályszabadja		HU	Veszprém	47.058	17.971	2
+Szomód		HU	Komárom-Esztergom	47.685	18.341	2
+Szadek		PL	Łódź Voivodeship	51.692	18.975	2
+Szentlőrinckáta		HU	Pest County	47.519	19.753	2
+Szentkirály		HU	Bács-Kiskun	46.919	19.918	2
+Szurdokpüspöki		HU	Nógrád	47.859	19.692	2
+Szilvásvárad		HU	Heves County	48.100	20.400	2
+Szpetal Górny		PL	Kujawsko-Pomorskie	52.681	19.100	2
+Szczurowa		PL	Lesser Poland	50.119	20.636	2
+Szczepanów		PL	Lower Silesia	51.198	16.611	2
+Szemud		PL	Pomerania	54.487	18.223	2
+Szczaniec		PL	Lubusz	52.269	15.682	1
+Szeremle		HU	Bács-Kiskun	46.144	18.881	1
+Szlichtyngowa		PL	Lubusz	51.712	16.244	1
+Szarów		PL	Lesser Poland	49.995	20.270	1
+Szlachta		PL	Pomerania	53.768	18.114	1
+Szreńsk		PL	Mazovia	53.013	20.120	1
+Szakmár		HU	Bács-Kiskun	46.555	19.075	1
+Szelevény		HU	Jász-Nagykun-Szolnok	46.803	20.203	1
+Szumowo		PL	Podlasie	52.919	22.084	1
+Szydłów		PL	Świętokrzyskie	50.591	21.007	1
+Szirák		HU	Nógrád	47.831	19.531	1
+Szastarka		PL	Lublin	50.855	22.320	1
+Szakcs		HU	Tolna County	46.539	18.110	1
+Szczepanów		PL	Lesser Poland	50.005	20.654	1
+Szuhakálló		HU	Borsod-Abaúj-Zemplén	48.283	20.652	1
+Sztabin		PL	Podlasie	53.682	23.098	1
+Szigliget		HU	Veszprém	46.801	17.435	1
+Szydłowo		PL	Greater Poland	53.162	16.612	1
+Szczodre		PL	Lower Silesia	51.195	17.183	1
+Szczytniki		PL	Greater Poland	51.689	18.331	1
+Szymanowo		PL	Greater Poland	51.605	16.893	1
+Szudziałowo		PL	Podlasie	53.299	23.655	1
+Szczawin		PL	Łódź Voivodeship	51.900	19.488	1
+Szczutowo		PL	Mazovia	52.940	19.574	1
+Szabás		HU	Somogy County	46.289	17.448	1
+Szálka		HU	Tolna County	46.275	18.638	1
+Szczytniki		PL	Lower Silesia	51.113	17.080	1
+Szczyglice		PL	Lesser Poland	50.092	19.828	1
+Szydłowo		PL	Mazovia	53.081	20.451	1
+Szlembark		PL	Lesser Poland	49.475	20.212	1
+Szczyrzyc		PL	Lesser Poland	49.783	20.190	1
+Szczytniki		PL	Lesser Poland	49.974	20.230	1
+Szanda		HU	Nógrád	47.927	19.441	1
+Szelków		PL	Mazovia	52.835	21.218	0

@@ -1,0 +1,361 @@
+Guangzhou	广州	CN	Guangdong	23.117	113.250	18677
+Guangzhou	广州市	CN	Guangdong	23.117	113.250	18677
+Guangzhou	広州	CN	Guangdong	23.117	113.250	18677
+Guangzhou	広州市	CN	Guangdong	23.117	113.250	18677
+Guangzhou	廣州	CN	Guangdong	23.117	113.250	18677
+Guangzhou	廣州市	CN	Guangdong	23.117	113.250	18677
+Xiamen	廈門	CN	Fujian	24.480	118.082	4617
+Xiamen	廈門市	CN	Fujian	24.480	118.082	4617
+Changzhou	常州	CN	Jiangsu	31.774	119.954	3291
+Changzhou	常州市	CN	Jiangsu	31.774	119.954	3291
+Pyongyang	平壌	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	平壤	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	平壤市	KP	Pyongyang	39.034	125.754	3222
+Bursa	布尔萨	TR	Bursa Province	40.196	29.060	3102
+Buenos Aires	布宜諾斯艾利斯	AR	Buenos Aires F.D.	-34.613	-58.377	2891
+Buenos Aires	布宜诺斯艾利斯	AR	Buenos Aires F.D.	-34.613	-58.377	2891
+Brisbane	布里司班	AU	Queensland	-27.468	153.028	2780
+Brisbane	布里斯本	AU	Queensland	-27.468	153.028	2780
+Brisbane	布里斯班	AU	Queensland	-27.468	153.028	2780
+Brooklyn	布鲁克林区	US	New York	40.650	-73.950	2736
+Kumasi	库马西	GH	Ashanti	6.688	-1.624	2545
+Qingyang	庆阳	CN	Gansu	35.710	107.645	2125
+Qingyang	庆阳市	CN	Gansu	35.710	107.645	2125
+Brazzaville	布拉柴维尔	CG	Brazzaville	-4.266	15.283	1982
+Curitiba	庫里奇巴	BR	Paraná	-25.428	-49.273	1949
+Bucharest	布加勒斯特	RO	Bucharest	44.432	26.106	1877
+Budapest	布达佩斯	HU	Budapest	47.498	19.040	1741
+Khulna	库尔纳市	BD	Khulna Division	22.810	89.564	1501
+Changde	常徳	CN	Hunan	29.032	111.698	1457
+Changde	常徳市	CN	Hunan	29.032	111.698	1457
+Changde	常德	CN	Hunan	29.032	111.698	1457
+Changde	常德市	CN	Hunan	29.032	111.698	1457
+Lianjiang	廉江	CN	Guangdong	21.647	110.282	1363
+Hiroshima	広島	JP	Hiroshima	34.400	132.450	1201
+Hiroshima	広島市	JP	Hiroshima	34.400	132.450	1201
+Hiroshima	廣島市	JP	Hiroshima	34.400	132.450	1201
+Prague	布拉格	CZ	Prague	50.088	14.421	1166
+Brussels	布魯塞爾	BE	Brussels Capital	50.850	4.349	1019
+Brussels	布鲁塞尔	BE	Brussels Capital	50.850	4.349	1019
+Pingdingshan	平頂山	CN	Henan	33.731	113.316	979
+Pingdingshan	平頂山市	CN	Henan	33.731	113.316	979
+Pingdingshan	平顶山	CN	Henan	33.731	113.316	979
+Pingdingshan	平顶山市	CN	Henan	33.731	113.316	979
+Linfen	平阳	CN	Shanxi	36.089	111.519	959
+Linfen	平阳府	CN	Shanxi	36.089	111.519	959
+Blantyre	布兰太尔	MW	Southern Region	-15.785	35.009	903
+Qom	库姆	IR	Qom Province	34.640	50.876	900
+Langfang	廊坊	CN	Hebei	39.521	116.715	868
+Langfang	廊坊市	CN	Hebei	39.521	116.715	868
+Guang’an	广安市	CN	Sichuan	30.474	106.637	858
+Ulan Bator	库伦	MN	Ulaanbaatar	47.908	106.883	845
+Ulan Bator	库倫	MN	Ulaanbaatar	47.908	106.883	845
+Bouaké	布瓦凯	CI	Vallée du Bandama District	7.694	-5.030	832
+Culiacán	库利亚坎	MX	Sinaloa	24.802	-107.394	808
+Cúcuta	库库塔	CO	Norte de Santander Department	7.907	-72.505	777
+Bujumbura	布松布拉	BI	Bujumbura Mairie	-3.382	29.361	769
+Bujumbura	布琼布拉	BI	Bujumbura Mairie	-3.382	29.361	769
+Bulawayo	布拉瓦约	ZW	Bulawayo	-20.150	28.583	666
+Brampton	布兰普顿	CA	Ontario	43.683	-79.766	656
+Detroit	底特律	US	Michigan	42.331	-83.046	646
+Cuiabá	库亚巴	BR	Mato Grosso	-15.596	-56.097	618
+Bucaramanga	布卡拉曼加	CO	Santander Department	7.125	-73.119	581
+Bloemfontein	布隆方丹	ZA	Free State	-29.121	26.214	557
+Korla	库尔勒	CN	Xinjiang	41.761	86.152	549
+Korla	库尔勒市	CN	Xinjiang	41.761	86.152	549
+Pingdu	平度	CN	Shandong	36.784	119.946	542
+Guangyuan	广元	CN	Sichuan	32.442	105.823	516
+Guangyuan	广元市	CN	Sichuan	32.442	105.823	516
+Guangyuan	広元市	CN	Sichuan	32.442	105.823	516
+Guangyuan	廣元	CN	Sichuan	32.442	105.823	516
+Buda	布达	HU	Budapest	47.500	19.033	510
+Pingliang	平凉	CN	Gansu	35.539	106.686	505
+Pingliang	平凉市	CN	Gansu	35.539	106.686	505
+Pingliang	平涼	CN	Gansu	35.539	106.686	505
+Pingliang	平涼市	CN	Gansu	35.539	106.686	505
+Ichikawa	市川	JP	Chiba	35.734	139.906	497
+Bristol	布里斯托尔	GB	England	51.455	-2.597	479
+Yan’an	延安	CN	Shaanxi	36.599	109.492	475
+Yan’an	延安市	CN	Shaanxi	36.599	109.492	475
+Al Hillah	希拉	IQ	Babil	32.464	44.420	456
+Kursk	库尔斯克	RU	Kursk Oblast	51.727	36.185	449
+Kursk	庫爾斯克	RU	Kursk Oblast	51.727	36.185	449
+Palma	帕爾馬	ES	Balearic Islands	39.569	2.650	438
+Cusco	庫斯科	PE	Cuzco Department	-13.532	-71.967	428
+Bratislava	布拉迪斯拉发	SK	Bratislava Region	48.148	17.107	424
+Bratislava	布拉迪斯拉發	SK	Bratislava Region	48.148	17.107	424
+Chimoio	希莫尤	MZ	Manica	-19.116	33.483	422
+Cumaná	庫馬納	VE	Sucre	10.464	-64.179	406
+Brno	布爾諾	CZ	South Moravian	49.195	16.608	404
+Bunia	布尼亞	CD	Ituri	1.559	30.252	399
+Bradford	布拉德福德	GB	England	53.794	-1.752	366
+Blumenau	布盧梅瑙	BR	Santa Catarina	-26.919	-49.066	361
+Brahmapur	布拉赫马普尔	IN	Odisha	19.312	84.793	357
+Xilinhot	希日塔拉	CN	Inner Mongolia	43.939	116.070	350
+Xilinhot	希日塔拉街道	CN	Inner Mongolia	43.939	116.070	350
+Brest	布列斯特	BY	Brest	52.109	23.717	347
+Kukatpally	库卡特帕尔莱	IN	Telangana	17.485	78.414	342
+Kukatpally	庫卡特帕爾萊	IN	Telangana	17.485	78.414	342
+Cuernavaca	庫埃納瓦卡	MX	Morelos	18.926	-99.231	339
+Yanji	延吉	CN	Jilin	42.888	129.502	327
+Yanji	延吉市	CN	Jilin	42.888	129.502	327
+Shivamogga	希莫加	IN	Karnataka	13.932	75.568	323
+Palangkaraya	帕朗卡拉亚	ID	Central Kalimantan	-2.208	113.917	318
+Constanţa	康斯坦察	RO	Constanța County	44.181	28.634	318
+Kurgan	库尔干	RU	Kurgan Oblast	55.449	65.343	309
+Parbhani	帕尔巴尼	IN	Maharashtra	19.269	76.771	307
+Hisar	希萨尔	IN	Haryana	29.154	75.723	307
+Bahía Blanca	布兰卡港	AR	Buenos Aires	-38.718	-62.265	299
+Brighton	布赖顿	GB	England	50.828	-0.139	284
+Ichihara	市原市	JP	Chiba	35.517	140.083	284
+Bukhara	布哈拉	UZ	Bukhara	39.770	64.431	280
+Quảng Ngãi	廣義市	VN	Quang Ngai	15.120	108.792	278
+Gijón	希洪	ES	Asturias	43.536	-5.662	272
+Chengzhong	应城	CN	Hubei	30.945	113.553	266
+Fuchū	府中	JP	Tokyo	35.675	139.482	263
+Jining	平地泉镇	CN	Inner Mongolia	41.028	113.106	259
+Hiratsuka	平塚	JP	Kanagawa	35.328	139.337	258
+Hiratsuka	平塚市	JP	Kanagawa	35.328	139.337	258
+Bratsk	布拉茨克	RU	Irkutsk Oblast	56.133	101.614	257
+Pachuca de Soto	帕丘卡	MX	Hidalgo	20.117	-98.733	257
+Parakou	帕拉庫	BJ	Borgou	9.337	2.630	255
+Buenaventura	布埃納文圖拉	CO	Valle del Cauca Department	3.880	-77.031	240
+Khimki	希姆基	RU	Moscow Oblast	55.900	37.428	240
+Paarl	帕阿爾	ZA	Western Cape	-33.734	18.975	237
+Tanjung Pinang	廖都	ID	Riau Islands	0.917	104.458	228
+Quthbullapur	库特布尔拉普尔	IN	Telangana	17.501	78.458	226
+Quthbullapur	庫特布爾拉普爾	IN	Telangana	17.501	78.458	226
+Paramaribo	帕拉马里博	SR	Paramaribo District	5.866	-55.167	224
+Concepción	康塞普西翁	CL	Biobio	-36.827	-73.050	224
+Concepción	康賽普西翁	CL	Biobio	-36.827	-73.050	224
+Palhoça	帕略萨	BR	Santa Catarina	-27.645	-48.668	223
+Kanchipuram	建志補羅	IN	Tamil Nadu	12.835	79.700	222
+Koutiala	庫佳拉	ML	Sikasso	12.387	-5.465	218
+Passo Fundo	帕苏丰杜	BR	Rio Grande do Sul	-28.263	-52.407	215
+Burgas	布爾加斯	BG	Burgas	42.507	27.469	211
+Kostanay	庫斯塔奈	KZ	Kostanay	53.214	63.625	210
+Padua	帕多瓦	IT	Veneto	45.408	11.886	204
+Brescia	布雷西亚	IT	Lombardy	45.536	10.215	200
+Changji	延安北路	CN	Xinjiang	44.008	87.305	199
+Bulandshahr	布兰德舍赫尔	IN	Uttar Pradesh	28.404	77.858	199
+Bulandshahr	布蘭德斯哈赫爾	IN	Uttar Pradesh	28.404	77.858	199
+Bulandshahr	布蘭德舍赫爾	IN	Uttar Pradesh	28.404	77.858	199
+Hepu	廉州	CN	Guangxi	21.659	109.200	193
+Hepu	廉州镇	CN	Guangxi	21.659	109.200	193
+Brownsville	布朗斯維爾	US	Texas	25.902	-97.497	187
+Breda	布雷达	NL	North Brabant	51.587	4.776	184
+Breda	布雷達	NL	North Brabant	51.587	4.776	184
+Bragança Paulista	布拉干薩-保利斯塔	BR	São Paulo	-22.953	-46.544	177
+Burgos	布尔戈斯	ES	Castille and León	42.341	-3.702	176
+Rancho Cucamonga	庫卡蒙格牧場	US	California	34.106	-117.593	175
+Pathānkot	帕坦科特	IN	Punjab	32.275	75.653	174
+Pindamonhangaba	平达莫尼扬加巴	BR	São Paulo	-22.924	-45.462	173
+Pátra	帕特雷	GR	West Greece	38.246	21.735	168
+Kumbakonam	库姆巴科纳姆	IN	Tamil Nadu	10.962	79.391	167
+Obihiro	帯広	JP	Hokkaido	42.917	143.204	167
+Obihiro	帯広市	JP	Hokkaido	42.917	143.204	167
+Obihiro	帶廣市	JP	Hokkaido	42.917	143.204	167
+Anbu	庵埠	CN	Guangdong	23.449	116.681	163
+Budaun	布道恩	IN	Uttar Pradesh	28.038	79.127	162
+Hebron	希伯仑	PS	West Bank	31.529	35.094	160
+Koudougou	库杜古	BF	Centre-Ouest	12.252	-2.367	160
+Patos de Minas	帕图斯迪米纳斯	BR	Minas Gerais	-18.579	-46.518	159
+Hayward	希活	US	California	37.669	-122.081	158
+Brusque	布吕斯克	BR	Santa Catarina	-27.098	-48.913	155
+Guangshui	广水	CN	Hubei	31.620	113.998	155
+Guangshui	广水街道	CN	Hubei	31.620	113.998	155
+Pasadena	帕薩迪納	US	Texas	29.691	-95.209	154
+Dili	帝力	TL	Dili Municipality	-8.559	125.574	150
+Paterson	帕特森	US	New Jersey	40.917	-74.172	148
+Bridgeport	布里奇波特	US	Connecticut	41.179	-73.189	148
+Taozhou	广德	CN	Anhui	30.906	119.409	147
+Blackburn	布力般	GB	England	53.750	-2.483	147
+Blackburn	布莱克本	GB	England	53.750	-2.483	147
+Blackburn	布萊克本	GB	England	53.750	-2.483	147
+Concordia	康科迪亚	AR	Entre Rios	-31.392	-58.017	145
+Bukoba	布科巴	TZ	Kagera	-1.332	31.812	145
+Brest	布雷斯特	FR	Brittany	48.390	-4.486	145
+Pasadena	帕萨迪纳	US	California	34.148	-118.145	142
+Paderborn	帕德博恩	DE	North Rhine-Westphalia	51.719	8.754	142
+Buea	布埃亞	CM	South-West	4.153	9.242	141
+Shiqiao	市桥	CN	Guangdong	22.946	113.358	135
+Shiqiao	市桥街道	CN	Guangdong	22.946	113.358	135
+Palakkad	帕拉卡德	IN	Kerala	10.773	76.654	133
+Zama	座間	JP	Kanagawa	35.488	139.391	132
+Zama	座間市	JP	Kanagawa	35.488	139.391	132
+Zhalantun	布特哈旗	CN	Inner Mongolia	48.009	122.737	132
+Palwal	帕尔瓦尔	IN	Haryana	28.145	77.325	132
+Palwal	帕爾瓦爾	IN	Haryana	28.145	77.325	132
+Zugló	布达佩斯第十四区	HU	Budapest	47.518	19.105	130
+Concord	康科德	US	California	37.978	-122.031	129
+Kuopio	庫奧皮奧	FI	North Savo	62.892	27.677	125
+Pinsk	平斯克	BY	Brest	52.122	26.067	123
+Brits	布里茨	ZA	North West	-25.635	27.780	122
+Nobeoka	延岡	JP	Miyazaki	32.583	131.667	120
+Nobeoka	延岡市	JP	Miyazaki	32.583	131.667	120
+Brugge	布吕赫	BE	Flanders	51.209	3.224	119
+Brugge	布鲁日历史中心	BE	Flanders	51.209	3.224	119
+Passos	帕苏斯	BR	Minas Gerais	-20.719	-46.610	117
+Parla	帕尔拉	ES	Madrid	40.236	-3.768	116
+Cubatão	库巴唐	BR	São Paulo	-23.895	-46.425	115
+Guadalajara de Buga	布加	CO	Valle del Cauca Department	3.901	-76.298	114
+Hatsukaichi	廿日	JP	Hiroshima	34.350	132.333	114
+Hatsukaichi	廿日市市	JP	Hiroshima	34.350	132.333	114
+Pingshan	平山	CN	Guangdong	22.994	114.713	114
+Jönköping	延雪平	SE	Jönköping	57.781	14.156	113
+Bushwick	布希維克	US	New York	40.694	-73.919	113
+Port Blair	布萊爾港	IN	Andaman and Nicobar	11.666	92.746	112
+Kandy	康提	LK	Central Province	7.291	80.634	112
+Kufa	库费	IQ	Najaf	32.051	44.440	110
+Brovary	布羅瓦里	UA	Kyiv Oblast	50.511	30.791	110
+Phalaborwa	帕拉博魯瓦	ZA	Limpopo	-23.943	31.141	109
+Jianchang	建昌	CN	Jiangxi	27.558	116.640	109
+Jianchang	建昌镇	CN	Jiangxi	27.558	116.640	109
+Boulogne-Billancourt	布洛涅-比扬古	FR	Île-de-France	48.835	2.241	109
+Pompano Beach	庞帕诺比奇	US	Florida	26.238	-80.125	108
+Khurja	库尔贾	IN	Uttar Pradesh	28.254	77.855	106
+Khurja	庫爾賈	IN	Uttar Pradesh	28.254	77.855	106
+Yezhou	建始	CN	Hubei	30.604	109.723	105
+Yezhou	建始县	CN	Hubei	30.604	109.723	105
+Hidalgo del Parral	帕拉爾	MX	Chihuahua	26.930	-105.666	105
+Brantford	布兰特福德	CA	Ontario	43.133	-80.266	105
+Helsingborg	希星堡	SE	Skåne	56.047	12.694	104
+Brandon	布兰登	US	Florida	27.938	-82.286	103
+Brandon	布蘭登	US	Florida	27.938	-82.286	103
+Buzău	布澤烏	RO	Buzău County	45.150	26.833	103
+Hildesheim	希尔德斯海姆	DE	Lower Saxony	52.151	9.951	103
+Xincheng	库车	CN	Xinjiang	41.715	82.932	103
+Xincheng	库车县	CN	Xinjiang	41.715	82.932	103
+Curicó	庫里科	CL	Maule Region	-34.983	-71.239	102
+Hillsboro	希尔斯伯勒	US	Oregon	45.523	-122.990	102
+Kangding	康定市	CN	Sichuan	30.002	101.957	100
+P’yŏngsŏng	平壌	KP	South Pyongan	39.246	125.872	100
+Chanthaburi	庄他武里	TH	Chanthaburi	12.610	102.104	100
+Šiauliai	希奥利艾	LT	Siauliai	55.933	23.317	99
+Burao	布拉奧	SO	Togdheer	9.522	45.534	99
+Burzaco	布爾薩科	AR	Buenos Aires	-34.826	-58.395	99
+Thimphu	廷布	BT	Thimphu District	27.466	89.642	99
+Bridgetown	布里奇敦	BB	Saint Michael	13.107	-59.620	99
+Compton	康普頓	US	California	33.896	-118.220	98
+Compton	康普顿	US	California	33.896	-118.220	98
+Brikama	布里卡馬	GM	Western	13.271	-16.649	97
+Pará de Minas	帕拉迪米纳斯	BR	Minas Gerais	-19.860	-44.608	97
+Brockton	布罗克顿	US	Massachusetts	42.083	-71.018	95
+Brockton	布羅克頓	US	Massachusetts	42.083	-71.018	95
+Paracatu	帕拉卡图	BR	Minas Gerais	-17.222	-46.875	94
+Hesperia	希斯皮里亚	US	California	34.426	-117.301	93
+Patos	帕图斯	BR	Paraíba	-7.024	-37.280	93
+Cuamba	库安巴	MZ	Niassa Province	-14.803	36.537	92
+Patrocínio	帕特罗西尼乌	BR	Minas Gerais	-18.944	-46.992	91
+Kuznetsk	庫茲涅茨克	RU	Penza Oblast	53.117	46.600	90
+Miaohang	庙行	CN	Shanghai	31.325	121.440	90
+Lucheng	庐城	CN	Anhui	31.234	117.281	89
+Lucheng	庐江县	CN	Anhui	31.234	117.281	89
+Pardubice	帕尔杜比采	CZ	Pardubice Region	50.041	15.777	89
+Buzuluk	布祖盧克	RU	Orenburg Oblast	52.778	52.259	88
+Xujiang	广昌县	CN	Jiangxi	26.839	116.320	87
+Panevėžys	帕內韋日斯	LT	Panevėžys	55.732	24.360	86
+Courbevoie	库尔布瓦	FR	Île-de-France	48.897	2.257	85
+Pato Branco	帕图布兰库	BR	Paraná	-26.229	-52.671	85
+Timbuktu	廷巴克图	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	廷巴克圖	ML	Tombouctou	16.773	-3.007	84
+Bloomington	布卢明顿	US	Indiana	39.165	-86.526	84
+Hilversum	希爾弗瑟姆	NL	North Holland	52.223	5.176	84
+Busto Arsizio	布斯托-阿西齊奧	IT	Lombardy	45.611	8.849	83
+Bryan	布賴恩	US	Texas	30.674	-96.370	82
+Gwangju	広州市	KR	Gyeonggi-do	37.410	127.257	82
+Gwangju	廣州	KR	Gyeonggi-do	37.410	127.257	82
+Gwangju	廣州市	KR	Gyeonggi-do	37.410	127.257	82
+Konstanz	康斯坦茨	DE	Baden-Wurttemberg	47.660	9.176	81
+Curvelo	库尔韦卢	BR	Minas Gerais	-18.756	-44.431	81
+Yingjiang	平原	CN	Yunnan	24.710	97.937	80
+Brajarajnagar	布拉賈拉傑納加爾	IN	Odisha	21.817	83.917	80
+Brajarajnagar	布拉贾拉杰纳加尔	IN	Odisha	21.817	83.917	80
+Phuket	布吉市	TH	Phuket	7.891	98.398	79
+Brooklyn Park	布魯克林帕克	US	Minnesota	45.094	-93.356	79
+Zhuangyuan	庄园	CN	Shandong	37.306	120.827	79
+Palencia	帕伦西亚	ES	Castille and León	42.010	-4.524	79
+Kőbánya	布达佩斯第十区	HU	Budapest	47.484	19.139	78
+Bloomington	布卢明顿	US	Illinois	40.484	-88.994	78
+Putney	帕特尼	GB	England	51.461	-0.218	77
+Shirpur	希尔布尔	IN	Maharashtra	21.348	74.880	77
+Bracknell	布拉克內爾	GB	England	51.414	-0.751	76
+Buchanan	布坎南	LR	Grand Bassa County	5.877	-10.050	76
+Kpalimé	帕利梅	TG	Plateaux	6.900	0.633	75
+Kumanovo	库马诺沃	MK	Kumanovo	42.133	21.716	75
+Cannes	康城	FR	Provence-Alpes-Côte d'Azur	43.551	7.013	75
+Brownsville	布朗斯維爾	US	New York	40.661	-73.920	74
+Pattukkottai	帕图科泰	IN	Tamil Nadu	10.424	79.319	73
+Pattukkottai	帕圖科泰	IN	Tamil Nadu	10.424	79.319	73
+Siemianowice Śląskie	希隆斯克地區謝米亞諾維采	PL	Silesia	50.327	19.029	73
+Borås	布羅斯	SE	Västra Götaland	57.721	12.940	72
+Bouar	布阿爾	CF	Nana-Mambéré	5.934	15.596	72
+Panjim	帕纳吉	IN	Goa	15.496	73.826	71
+Pabianice	帕比亞尼采	PL	Łódź Voivodeship	51.664	19.355	71
+Palani	帕拉尼	IN	Tamil Nadu	10.450	77.521	70
+Brumado	布鲁马杜	BR	Bahia	-14.204	-41.665	70
+Pasco	帕斯科	US	Washington	46.240	-119.101	69
+Bourges	布尔日	FR	Centre-Val de Loire	47.083	2.400	68
+Blagoevgrad	布拉戈耶夫格勒	BG	Blagoevgrad	42.015	23.098	68
+Pingzhuang	平庄	CN	Inner Mongolia	42.037	119.289	67
+Pingzhuang	平庄镇	CN	Inner Mongolia	42.037	119.289	67
+Palo Alto	帕羅奧圖	US	California	37.442	-122.143	67
+Palo Alto	帕羅奧多	US	California	37.442	-122.143	67
+Brixton	布里克斯頓	GB	England	51.466	-0.107	66
+Pavia	帕維亞	IT	Lombardy	45.192	9.159	66
+Kumertau	庫梅爾套	RU	Bashkortostan Republic	52.765	55.788	65
+Busia	布西亞	UG	Eastern Region	0.466	34.092	65
+Koulikoro	庫利科羅	ML	Koulikoro	12.863	-7.560	64
+Paterna	帕特尔纳	ES	Valencia	39.503	-0.441	64
+Kuşadası	庫沙達瑟	TR	Aydın	37.860	27.257	63
+Council Bluffs	康瑟尔布拉夫斯	US	Iowa	41.262	-95.861	63
+Pingnan	平南	CN	Guangxi	23.542	110.389	62
+Pingnan	平南镇	CN	Guangxi	23.542	110.389	62
+Coon Rapids	库恩拉皮兹	US	Minnesota	45.120	-93.288	62
+Coon Rapids	庫恩拉皮茲	US	Minnesota	45.120	-93.288	62
+Jōsō	常総	JP	Ibaraki	36.036	139.961	61
+Jōsō	常総市	JP	Ibaraki	36.036	139.961	61
+Cupertino	庫比蒂諾	US	California	37.323	-122.032	61
+Bristol	布里斯托尔	US	Connecticut	41.672	-72.949	60
+Świdnica	希维德尼察	PL	Lower Silesia	50.844	16.489	60
+Coney Island	康尼島	US	New York	40.578	-73.994	60
+Pontiac	庞蒂亚克	US	Michigan	42.639	-83.291	60
+Piekary Śląskie	希隆斯克地區佩卡雷	PL	Silesia	50.380	18.927	60
+Jian’ou	建瓯	CN	Fujian	27.041	118.319	59
+Jian’ou	建瓯市	CN	Fujian	27.041	118.319	59
+Brentwood	布伦特伍德	US	California	37.932	-121.696	59
+Brookline	布碌蘭	US	Massachusetts	42.332	-71.121	59
+Brookline	布魯克萊恩	US	Massachusetts	42.332	-71.121	59
+Brookline	布鲁克莱恩	US	Massachusetts	42.332	-71.121	59
+Tokoname	常滑	JP	Aichi	34.883	136.850	59
+Tokoname	常滑市	JP	Aichi	34.883	136.850	59
+Bootle	布特爾	GB	England	53.467	-3.017	58
+Bergama	帕加马	TR	İzmir Province	39.121	27.181	57
+Qingfu	庆符	CN	Sichuan	28.437	104.516	57
+Hilden	希爾登	DE	North Rhine-Westphalia	51.168	6.931	57
+Palmares	帕尔马里斯	BR	Pernambuco	-8.683	-35.592	56
+Kandi	康迪	BJ	Alibori	11.134	2.939	56
+Świętochłowice	希维托赫洛维采	PL	Silesia	50.296	18.917	56
+Satte	幸手	JP	Saitama	36.073	139.726	55
+Pazardzhik	帕扎爾吉克	BG	Pazardzhik	42.199	24.333	55
+Bradenton	布雷登顿	US	Florida	27.499	-82.575	54
+Briarwood	布里亚伍德	US	New York	40.709	-73.815	54
+Briarwood	布里亞伍德	US	New York	40.709	-73.815	54
+Blois	布卢瓦	FR	Centre-Val de Loire	47.594	1.329	54
+Buguruslan	布古魯斯蘭	RU	Orenburg Oblast	53.655	52.442	54
+Brive-la-Gaillarde	布里夫拉盖亚尔德	FR	New Aquitaine	45.159	1.533	53
+Phaltan	帕尔坦	IN	Maharashtra	17.991	74.432	53
+Tingo María	廷戈瑪麗亞	PE	Huánuco Department	-9.295	-75.996	53
+Pantin	庞坦	FR	Île-de-France	48.894	2.409	53
+Cuxhaven	库克斯港	DE	Lower Saxony	53.868	8.699	53
+Palapye	帕拉佩	BW	Central	-22.546	27.125	53
+Dianbu	店埠	CN	Shandong	36.702	120.351	53
+Brentwood	布倫特伍德	GB	England	51.621	0.306	53
+Palmas	帕尔马斯	BR	Paraná	-26.484	-51.991	52
+Dianzi	店子	CN	Shandong	36.901	119.866	51
+Fuchūchō	府中	JP	Hiroshima	34.574	133.235	51
+Fuchūchō	府中町	JP	Hiroshima	34.574	133.235	51
+Skien	希恩	NO	Telemark	59.210	9.609	51
+Passau	帕绍	DE	Bavaria	48.566	13.431	51
+Burien	布里恩	US	Washington	47.470	-122.347	50
+Bletchley	布莱奇利	GB	England	51.993	-0.735	50

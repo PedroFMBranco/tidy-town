@@ -1,0 +1,184 @@
+Istanbul	Vyzantio	TR	Istanbul	41.014	28.950	15702
+Vienna	Vyana	AT	Vienna	48.208	16.372	1691
+Vientiane	Vyantyan	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Vyentyan	LA	Vientiane Prefecture	17.967	102.600	841
+Vilnius	vylnyws	LT	Vilnius	54.689	25.280	542
+Kirov	Vyatka	RU	Kirov Oblast	58.598	49.658	507
+East Jerusalem	Vychodni Jeruzalem	PS	West Bank	31.783	35.234	428
+Wiesbaden	Vysbadenas	DE	Hesse	50.086	8.244	289
+Vyhurivshchyna-Troyeshchyna		UA	Kyiv City	50.511	30.603	240
+Vyhurivshchyna-Troyeshchyna	Vygurivshchyna-Troieshchyna	UA	Kyiv City	50.511	30.603	240
+Vyhurivshchyna-Troyeshchyna	Vygurivshchyna-Troyeshchyna	UA	Kyiv City	50.511	30.603	240
+Vyhurivshchyna-Troyeshchyna	Vyhurivshchyna-Troieshchyna	UA	Kyiv City	50.511	30.603	240
+Vykhino-Zhulebino		RU	Moscow	55.702	37.812	216
+Würzburg	Vyurcʻburg	DE	Bavaria	49.794	9.951	134
+Vyborg		RU	Leningradskaya Oblast'	60.708	28.753	79
+Vyborg	Vybarg	RU	Leningradskaya Oblast'	60.708	28.753	79
+Vyborg	Vyborg osh	RU	Leningradskaya Oblast'	60.708	28.753	79
+Vyborg	Vyborgas	RU	Leningradskaya Oblast'	60.708	28.753	79
+Vyborg	Vyborge	RU	Leningradskaya Oblast'	60.708	28.753	79
+Weimar	Vymar	DE	Thuringia	50.980	11.329	65
+Vyksa		RU	Nizhny Novgorod Oblast	55.321	42.174	62
+Výronas		GR	Attica	37.961	23.753	61
+Vynohradar		UA	Kyiv City	50.514	30.425	58
+Vyaz’ma		RU	Smolensk Oblast	55.210	34.297	56
+Vyaz’ma	Vyasma	RU	Smolensk Oblast	55.210	34.297	56
+Vyaz’ma	Vyazma	RU	Smolensk Oblast	55.210	34.297	56
+Vyshniy Volochëk		RU	Tver Oblast	57.589	34.569	54
+Vyshniy Volochëk	Vyshnij Volochek	RU	Tver Oblast	57.589	34.569	54
+Vyshniy Volochëk	Vyshnij Volochjok	RU	Tver Oblast	57.589	34.569	54
+Vyshniy Volochëk	Vyshny Volochyok	RU	Tver Oblast	57.589	34.569	54
+Vyshniy Volochëk	Vyshnyj Volochjok	RU	Tver Oblast	57.589	34.569	54
+Vyshniy Volochëk	Vysjnij Volotsjek	RU	Tver Oblast	57.589	34.569	54
+Wiener Neustadt	Vyner Noistatas	AT	Lower Austria	47.805	16.232	50
+Vyshneve		UA	Kyiv Oblast	50.388	30.368	43
+Vyāra		IN	Gujarat	21.111	73.394	40
+Vyatskiye Polyany		RU	Kirov Oblast	56.229	51.061	40
+Vyazniki		RU	Vladimir Oblast	56.242	42.149	39
+Vyshhorodskyi Masyv		UA	Kyiv City	50.510	30.454	35
+Vyshhorod		UA	Kyiv Oblast	50.583	30.486	33
+Vyanda		BI	Bururi	-4.102	29.606	30
+Vynohradiv		UA	Zakarpattia	48.141	23.036	25
+Vypīn		IN	Kerala	9.967	76.250	24
+Vyškov		CZ	South Moravian	49.277	16.999	21
+Vynnyky		UA	Lviv	49.817	24.144	19
+Vyselki		RU	Krasnodar Krai	45.581	39.657	19
+Vysočany		CZ	Prague	50.109	14.517	17
+Vyazemskiy		RU	Khabarovsk	47.533	134.758	15
+Vychegodskiy		RU	Arkhangelskaya	61.247	46.898	13
+Vysoké Mýto		CZ	Pardubice Region	49.953	16.162	13
+Vyritsa		RU	Leningradskaya Oblast'	59.408	30.348	11
+Vytegra		RU	Vologda Oblast	61.006	36.448	11
+Vysokyi		UA	Kharkiv	49.894	36.124	11
+Vysokovsk		RU	Moscow Oblast	56.317	36.550	11
+Vyetka		BY	Homyel’ Voblasc’	52.554	31.181	9
+Vyshkovo		UA	Zakarpattia	48.049	23.420	8
+Vysokaya Gora		RU	Tatarstan Republic	55.910	49.313	8
+Vyyezdnoye		RU	Nizhny Novgorod Oblast	55.382	43.786	8
+Vylkove		UA	Odesa	45.403	29.587	8
+Vypasne		UA	Odesa	46.191	30.256	8
+Vysokiy		RU	Murmansk	68.136	33.419	7
+Vysokiy Mys		RU	Khanty-Mansia	61.227	72.137	7
+Vyalikaya Byerastavitsa		BY	Grodnenskaya	53.196	24.020	6
+Vydrino		RU	Buryatiya Republic	51.463	104.642	5
+Vygonichi		RU	Bryansk Oblast	53.100	34.067	5
+Vyshneye Dolgoye		RU	Oryol oblast	52.063	37.405	5
+Vysokaye		BY	Brest	52.371	23.371	5
+Vynohradove		UA	Kherson	46.369	32.938	4
+Vyshestebliyevskaya		RU	Krasnodar Krai	45.196	37.018	4
+Vysokopillya		UA	Kherson	47.489	33.531	4
+Vyhoda		UA	Odesa	46.617	30.403	4
+Vyzhnytsya		UA	Chernivtsi	48.245	25.181	4
+Vysokogornyy		RU	Khabarovsk	50.099	139.123	4
+Vynohradivka		UA	Odesa	45.679	28.576	4
+Vysoké Tatry		SK	Prešov Region	49.136	20.244	4
+Vyshchetarasivka		UA	Dnipropetrovsk	47.571	34.881	4
+Vynohradivka		UA	Odesa	45.828	29.382	3
+Vyshnivets		UA	Ternopil	49.901	25.744	3
+Vyartsilya		RU	Karelia	62.176	30.693	3
+Vylok		UA	Zakarpattia	48.110	22.839	3
+Vysokoye		RU	Krasnodar Krai	43.463	39.967	3
+Vysotskoye		RU	Stavropol Kray	45.025	42.906	3
+Vyshenky		UA	Kyiv Oblast	50.299	30.720	3
+Vysoká nad Kysucou		SK	Žilina Region	49.379	18.544	3
+Vyshkov		RU	Bryansk Oblast	52.476	31.687	3
+Vyšší Brod		CZ	South Bohemian Region	48.616	14.312	3
+Vyshneve		UA	Dnipropetrovsk	48.437	33.912	2
+Vyderta		UA	Volyn	51.733	25.022	2
+Vydrychka		UA	Zakarpattia	48.054	24.313	2
+Vyhoda		UA	Ivano-Frankivsk	48.932	23.909	2
+Vysoká pri Morave		SK	Bratislava Region	48.329	16.912	2
+Výčapy-Opatovce		SK	Nitra Region	48.411	18.082	2
+Vysunsk		UA	Mykolaiv	47.261	32.823	2
+Vynohradne		UA	Odesa	45.808	28.995	2
+Vyshniaky		UA	Poltava	49.761	33.312	2
+Vyazovaya		RU	Chelyabinsk	54.905	58.356	2
+Vyaliki Trastsyanets		BY	Minsk	53.851	27.714	2
+Vyshneve		UA	Odesa	45.482	29.046	2
+Vysoký Újezd		CZ	Central Bohemia	49.992	14.206	2
+Vypolzovo		RU	Tver Oblast	57.877	33.699	2
+Vysokinichi		RU	Kaluga Oblast	54.909	36.931	2
+Vyšehrad		CZ	Prague	50.065	14.417	2
+Vysotsk		RU	Leningradskaya Oblast'	60.625	28.568	2
+Vydrany		SK	Trnava Region	48.018	17.586	2
+Vyshovatyi		UA	Zakarpattia	48.096	23.767	2
+Vyrishalne		UA	Poltava	50.193	33.445	2
+Vysotsk		UA	Rivne Oblast	51.724	26.660	2
+Vynohradne		UA	Donetsk	47.094	37.686	2
+Vynohradar		UA	Odesa	46.680	30.341	2
+Vynohradivka		UA	Odesa	46.080	29.120	2
+Vyshevychi		UA	Zhytomyr Oblast	50.631	29.405	2
+Vybor		RU	Pskov Oblast	57.227	29.166	2
+Vynohradne		UA	Crimea	44.482	34.124	1
+Výborná		SK	Prešov Region	49.234	20.398	1
+Vyšné Ružbachy		SK	Prešov Region	49.304	20.566	1
+Vyshneve		UA	Odesa	45.807	29.774	1
+Vynohradivka		UA	Mykolaiv	47.193	32.265	1
+Vysoké nad Jizerou		CZ	Liberec Region	50.686	15.402	1
+Vyshneve		UA	Poltava	49.997	32.631	1
+Vynohrad		UA	Cherkasy	49.239	30.547	1
+Vynohradne		UA	Odesa	47.225	31.099	1
+Vyshniv		UA	Volyn	51.198	24.030	1
+Vyzyrka		UA	Odesa	46.686	30.999	1
+Vyshchyi Bulatets		UA	Poltava	50.030	32.900	1
+Vyshnivchyk		UA	Ternopil	49.231	25.372	1
+Vydropuzhsk		RU	Tver Oblast	57.365	34.843	1
+Vysha		RU	Mordoviya Republic	53.848	42.378	1
+Vynohradne		UA	Crimea	45.293	35.845	1
+Vytylivka		UA	Chernivtsi	48.405	25.805	1
+Vysoke		UA	Kherson	46.920	33.096	1
+Vyzhenka		UA	Chernivtsi	48.211	25.182	1
+Výprachtice		CZ	Pardubice Region	49.987	16.664	1
+Vysoká		CZ	Central Bohemia	50.413	14.538	1
+Vytína		GR	Peloponnese	37.670	22.183	1
+Vysochanske		UA	Odesa	46.486	29.042	1
+Vyshka		UA	Zakarpattia	48.945	22.694	1
+Vynohradove		UA	Crimea	45.393	33.647	1
+Vyatskoye		RU	Yaroslavl Oblast	57.867	40.265	1
+Vysoké Veselí		CZ	Hradec Králové Region	50.331	15.436	1
+Vytachiv		UA	Kyiv Oblast	50.114	30.870	1
+Vyšní Lhoty		CZ	Moravian-Silesian Region	49.636	18.457	1
+Vysoká Pec		CZ	Ústí nad Labem Region	50.520	13.470	1
+Vysoký Chlumec		CZ	Central Bohemia	49.618	14.390	1
+Výčapy		CZ	Vysocina	49.144	15.878	1
+Vysoká nad Uhom		SK	Košice Region	48.626	22.091	1
+Vysoké Pole		CZ	Zlín	49.177	17.937	1
+Vysočany		CZ	South Moravian	49.433	16.813	1
+Vyróneia		GR	Central Macedonia	41.265	23.252	1
+Vysoká nad Labem		CZ	Hradec Králové Region	50.153	15.825	1
+Vyshneve		UA	Sevastopol City	44.732	33.605	1
+Vyhon		UA	Odesa	46.142	30.297	1
+Vysoke		UA	Zaporizhzhia	47.232	35.406	1
+Vyshnii Dubovets		UA	Zakarpattia	48.178	23.898	1
+Vydrychi		UA	Volyn	51.643	24.770	1
+Vysoke		UA	Zaporizhzhia	46.810	34.982	1
+Vyšehořovice		CZ	Central Bohemia	50.118	14.774	1
+Vyskytná nad Jihlavou		CZ	Vysocina	49.419	15.508	1
+Vynnychky		UA	Lviv	49.773	24.160	1
+Vyskytná		CZ	Vysocina	49.428	15.366	1
+Vyshneve		UA	Odesa	47.192	30.088	1
+Vyshniaky		UA	Odesa	46.079	29.498	1
+Vyshneve		UA	Poltava	49.706	33.209	1
+Výšovice		CZ	Olomouc Region	49.416	17.139	1
+Vysoké Popovice		CZ	South Moravian	49.183	16.285	1
+Vyazëmka		RU	Penza Oblast	53.605	42.676	1
+Vysoka Vakulivka		UA	Poltava	49.351	33.938	1
+Vysochynivka		UA	Kharkiv	49.695	36.294	1
+Vyshneve		UA	Poltava	50.325	32.647	1
+Vyalikaya Mashchanitsa		BY	Mogilev	53.954	29.625	1
+Vyshnivchyk		UA	Lviv	49.700	24.748	1
+Vy-lès-Lure		FR	Bourgogne-Franche-Comté	47.645	6.445	1
+Vysoke		UA	Donetsk	47.945	38.057	1
+Vyshnivtsi		UA	Kirovohrad	48.816	33.470	1
+Vynohradne		UA	Donetsk	47.921	38.231	1
+Vyšný Medzev		SK	Košice Region	48.714	20.903	1
+Vyle-et-Tharoul		BE	Wallonia	50.445	5.262	1
+Vynohradne		UA	Mykolaiv	46.698	31.226	1
+Vyšný Hrušov		SK	Prešov Region	48.994	22.013	1
+Vynohradivka		UA	Odesa	46.731	30.075	1
+Vysoke		UA	Poltava	50.330	34.273	1
+Vyl’gort		RU	Komi	61.624	50.757	0
+Vyry		UA	Rivne Oblast	51.242	26.941	0
+Vysoke		UA	Chernihiv Oblast	51.332	32.556	0
+Vysoke		UA	Zhytomyr Oblast	50.406	28.807	0
+Vytvytsia		UA	Ivano-Frankivsk	48.991	23.852	0

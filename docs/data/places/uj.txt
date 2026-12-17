@@ -1,0 +1,84 @@
+Makassar	Ujungpandang	ID	South Sulawesi	-5.149	119.432	1474
+Wuzhou	ujeou si	CN	Guangxi	23.481	111.288	762
+Oujda	Ujda	MA	Oriental	34.681	-1.909	540
+Oujda	ujada	MA	Oriental	34.681	-1.909	540
+Oujda	ujida	MA	Oriental	34.681	-1.909	540
+Ujjain		IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	Ujjaini	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	Ujjayn	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	ujain	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	ujaina	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	ujaini	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	ujjaina	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	ujjayin	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	ujjayini	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	ujjeyan	IN	Madhya Pradesh	23.182	75.776	515
+Ajman	Ujman	AE	Ajman	25.402	55.479	490
+Uyo	Ujo	NG	Akwa Ibom State	5.051	7.934	437
+Novi Sad	Ujvidek	RS	Vojvodina	45.252	19.837	215
+Uji		JP	Kyoto	34.890	135.803	193
+Uji	Uji-cho	JP	Kyoto	34.890	135.803	193
+Uji	uji si	JP	Kyoto	34.890	135.803	193
+Uzhhorod	Ujgorod	UA	Zakarpattia	48.624	22.295	160
+Uzhhorod	Ujhorod	UA	Zakarpattia	48.624	22.295	160
+Uzhhorod	Ujhorodo	UA	Zakarpattia	48.624	22.295	160
+Uzhhorod	Ujqorod	UA	Zakarpattia	48.624	22.295	160
+Uzhhorod	ujuholodeu	UA	Zakarpattia	48.624	22.295	160
+Uzhhorod	ujuhorodo	UA	Zakarpattia	48.624	22.295	160
+Budapest XI. kerület	Ujbuda	HU	Budapest	47.476	19.036	139
+Ise	Uji	JP	Mie	34.483	136.700	124
+Ise	Uji-Yamada	JP	Mie	34.483	136.700	124
+Ukhta	Ujta	RU	Komi	63.569	53.691	102
+Újpest		HU	Budapest	47.569	19.085	101
+Újpest	Ujpesht	HU	Budapest	47.569	19.085	101
+Budapest IV. kerület	Ujpest	HU	Budapest	47.562	19.089	98
+Nowy Sącz	Ujszandec	PL	Lesser Poland	49.622	20.697	84
+Užice	ujiche	RS	Central Serbia	43.859	19.849	64
+Užice	ujitsue	RS	Central Serbia	43.859	19.849	64
+Uzlovaya	ujeullobaya	RU	Tula Oblast	53.984	38.160	58
+Ujhāni		IN	Uttar Pradesh	28.003	79.008	56
+Újlipótváros		HU	Budapest	47.516	19.053	37
+Újpalota		HU	Pest County	47.537	19.144	36
+Ujiie		JP	Tochigi	36.683	139.967	30
+Ujeścisko-Łostowice		PL	Pomerania	54.324	18.603	30
+Újszeged		HU		46.248	20.166	25
+Ujar		AZ	Ucar	40.519	47.654	16
+Újhegy		HU	Budapest	47.467	19.166	15
+Újfehértó		HU	Szabolcs-Szatmár-Bereg	47.800	21.683	14
+Újpéteritelep		HU	Budapest	47.407	19.190	11
+Újezd nad Lesy		CZ	Prague	50.076	14.659	10
+Ujalaiwadi		IN	Maharashtra	16.665	74.271	9
+Újlak		HU	Budapest	47.529	19.038	7
+Újpest városközpont		HU	Budapest	47.561	19.090	7
+Újpest városközpont	Ujpest varoskoezpont	HU	Budapest	47.561	19.090	7
+Újszász		HU	Jász-Nagykun-Szolnok	47.300	20.083	7
+Újkígyós		HU	Bekes County	46.583	21.033	6
+Ujalpur		BD	Khulna Division	23.806	88.624	5
+Ujście		PL	Greater Poland	53.053	16.732	4
+Újezd u Brna		CZ	South Moravian	49.105	16.756	3
+Ujong Pasir		MY	Melaka	2.189	102.273	3
+Ujan		AM	Aragatsotn	40.297	44.205	3
+Újhartyán		HU	Pest County	47.220	19.386	3
+Újszilvás		HU	Pest County	47.275	19.925	3
+Ujsoły		PL	Silesia	49.483	19.138	2
+Ujazd		PL	Łódź Voivodeship	51.598	19.922	2
+Ujazd		PL	Opole Voivodeship	50.389	18.349	2
+Újszentiván		HU	Csongrád	46.186	20.185	2
+Újezd		CZ	Olomouc Region	49.764	17.180	1
+Újezd		CZ	Zlín	49.168	17.906	1
+Ujmisht		AL	Kukës County	41.908	20.347	1
+Újezdeček		CZ	Ústí nad Labem Region	50.646	13.790	1
+Ujezna		PL	Subcarpathia	50.068	22.590	1
+Újcsanálos		HU	Borsod-Abaúj-Zemplén	48.133	21.017	1
+Újdombrád		HU	Szabolcs-Szatmár-Bereg	48.195	21.870	1
+Újezd		CZ	Central Bohemia	49.831	13.837	1
+Ujae		MH	Ujae Atoll	8.932	165.764	0
+Ujué		ES	Navarre	42.500	-1.500	0
+Ujados		ES	Castille-La Mancha	41.235	-3.005	0
+Ujoh Bilang		ID	East Kalimantan	0.550	115.250	0
+Ujudima		ID	East Nusa Tenggara	-10.608	121.609	0
+Ujung		ID	East Java	-8.214	114.382	0
+Ujung Gading		ID	West Sumatra	0.273	99.558	0
+Ujungbarang Satu		ID	Central Java	-7.220	108.784	0
+Ujungbatu		ID	North Sumatra	1.042	99.935	0
+Ujungpangkah		ID	East Java	-6.917	112.555	0

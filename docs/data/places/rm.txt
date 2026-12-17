@@ -1,0 +1,12 @@
+Rome	rm	IT	Lazio	41.892	12.511	2319
+Ramadi	rmady	IQ	Anbar	33.421	43.308	224
+Reims	rms	FR	Grand Est	49.265	4.029	197
+Ramat Gan	rmat ghan	IL	Tel Aviv	32.082	34.811	172
+Ramat Gan	rmt ghan	IL	Tel Aviv	32.082	34.811	172
+Ramat Gan	rmt gn	IL	Tel Aviv	32.082	34.811	172
+Remscheid	rmshayd	DE	North Rhine-Westphalia	51.180	7.192	117
+Remscheid	rmsyyd	DE	North Rhine-Westphalia	51.180	7.192	117
+Râmnicu Vâlcea	rmnykw wlcha	RO	Vâlcea County	45.100	24.367	93
+Râmnicu Vâlcea	rmnyqw wlzh	RO	Vâlcea County	45.100	24.367	93
+Râmnicu Vâlcea	rmynkw fyltsha	RO	Vâlcea County	45.100	24.367	93
+Ramla	rmlh	IL	Central District	31.926	34.864	76

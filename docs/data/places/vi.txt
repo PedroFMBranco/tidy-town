@@ -1,0 +1,3353 @@
+Istanbul	Vizantija (Vizantija)	TR	Istanbul	41.014	28.950	15702
+Hong Kong	Victoria	HK		22.278	114.175	7396
+Paris	Ville-Lumiere	FR	Île-de-France	48.853	2.349	2139
+Córdoba	Vila de Cordoba	AR	Cordoba	-31.406	-64.189	2107
+Almaty	Virnij	KZ	Almaty	43.252	76.912	1977
+Rasapūdipalem	Visakhapatnam	IN	Andhra Pradesh	17.733	83.316	1728
+Vienna		AT	Vienna	48.208	16.372	1691
+Vienna	Viden	AT	Vienna	48.208	16.372	1691
+Vienna	Vieden	AT	Vienna	48.208	16.372	1691
+Vienna	Viena	AT	Vienna	48.208	16.372	1691
+Vienna	Vienne	AT	Vienna	48.208	16.372	1691
+Vienna	Vieno	AT	Vienna	48.208	16.372	1691
+Vienna	Viin	AT	Vienna	48.208	16.372	1691
+Vienna	Vin	AT	Vienna	48.208	16.372	1691
+Vienna	Vinarborg	AT	Vienna	48.208	16.372	1691
+Vienna	Vindobona	AT	Vienna	48.208	16.372	1691
+Vienna	Vine	AT	Vienna	48.208	16.372	1691
+Vienna	Viyana	AT	Vienna	48.208	16.372	1691
+Novosibirsk	Vil' Sibirkar	RU	Novosibirsk Oblast	55.023	82.932	1613
+Erbil	Viloati Arbil	IQ	Erbil	36.191	44.009	1613
+Phnom Penh	Ville de Phnom Penh	KH	Phnom Penh	11.562	104.916	1574
+Port-au-Prince	Ville de Port-au-Prince	HT	Ouest	18.543	-72.339	1235
+Virār		IN	Maharashtra	19.456	72.811	1222
+Karbala	Vilojati Karbalo	IQ	Karbala	32.616	44.025	1219
+Weinan	Vi Nam	CN	Shaanxi	34.504	109.509	1199
+Matola	Vila Salazar	MZ	Maputo Province	-25.962	32.459	1199
+Gustavo Adolfo Madero	Villa Gustavo A. Madero	MX	Mexico City	19.494	-99.111	1186
+Gustavo Adolfo Madero	Villa Madero	MX	Mexico City	19.494	-99.111	1186
+Gustavo Adolfo Madero	Villa de Guadalupe	MX	Mexico City	19.494	-99.111	1186
+Gustavo Adolfo Madero	Villa de Guadalupe Hidalgo	MX	Mexico City	19.494	-99.111	1186
+Vijayawada		IN	Andhra Pradesh	16.507	80.647	1143
+Vijayawada	Vidzajavada	IN	Andhra Pradesh	16.507	80.647	1143
+Vijayawada	Vidzhajavada	IN	Andhra Pradesh	16.507	80.647	1143
+Vijayawada	Vidzsajavada	IN	Andhra Pradesh	16.507	80.647	1143
+Vijayawada	Vijajauada	IN	Andhra Pradesh	16.507	80.647	1143
+Vijayawada	Vijayavada	IN	Andhra Pradesh	16.507	80.647	1143
+Vijayawada	vicayavata	IN	Andhra Pradesh	16.507	80.647	1143
+Vijayawada	vijaiavada	IN	Andhra Pradesh	16.507	80.647	1143
+Vijayawada	vijaivara	IN	Andhra Pradesh	16.507	80.647	1143
+Vijayawada	vijayavara	IN	Andhra Pradesh	16.507	80.647	1143
+Vijayawada	vijayavata	IN	Andhra Pradesh	16.507	80.647	1143
+Visakhapatnam		IN	Andhra Pradesh	17.680	83.202	1063
+Visakhapatnam	Visakhapatnamas	IN	Andhra Pradesh	17.680	83.202	1063
+Visakhapatnam	Vishakapatnam	IN	Andhra Pradesh	17.680	83.202	1063
+Visakhapatnam	Vishakhapatanam	IN	Andhra Pradesh	17.680	83.202	1063
+Visakhapatnam	Vishakhapatnam	IN	Andhra Pradesh	17.680	83.202	1063
+Visakhapatnam	Vishakkhapatnam	IN	Andhra Pradesh	17.680	83.202	1063
+Visakhapatnam	Vizag	IN	Andhra Pradesh	17.680	83.202	1063
+Visakhapatnam	Vizag City	IN	Andhra Pradesh	17.680	83.202	1063
+Visakhapatnam	Vizagapatam	IN	Andhra Pradesh	17.680	83.202	1063
+Visakhapatnam	Vizagapatnam	IN	Andhra Pradesh	17.680	83.202	1063
+Visakhapatnam	vicakappattinam	IN	Andhra Pradesh	17.680	83.202	1063
+Visakhapatnam	visakhapatanama	IN	Andhra Pradesh	17.680	83.202	1063
+Visakhapatnam	visakhapattanam	IN	Andhra Pradesh	17.680	83.202	1063
+Visakhapatnam	visakhapattanama	IN	Andhra Pradesh	17.680	83.202	1063
+Victoria		HK	Central and Western	22.288	114.144	957
+Victoria	Victoria City	HK	Central and Western	22.288	114.144	957
+Victoria	Viktoria	HK	Central and Western	22.288	114.144	957
+Teresina	Vila Nova do Poti	BR	Piauí	-5.089	-42.802	871
+Viana		AO	Luanda	-8.906	13.375	866
+Vientiane		LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Vianchan	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Viang chan	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Viangchan	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Vien Can	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Vien Chang	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Vienciana	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Vieng Quy	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Vieng-Caen	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Vieng-Chan	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Viengchan	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Viengtjan	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Vientane	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Vientianas	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Vientijan	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Vientjan	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Vientyan	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	Vijentijan	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	vi'anga cana	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	viyancan	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	viyen tiyen	LA	Vientiane Prefecture	17.967	102.600	841
+Vinh		VN	Nghệ An Province	18.673	105.692	790
+Vinh	Vinis	VN	Nghệ An Province	18.673	105.692	790
+Vinh	vina	VN	Nghệ An Province	18.673	105.692	790
+Vinh	vinha	VN	Nghệ An Province	18.673	105.692	790
+Vinh	vinihi	VN	Nghệ An Province	18.673	105.692	790
+Benghazi	Vilojati Bengazi	LY	Banghazi	32.115	20.069	757
+Winnipeg	Vinipeg	CA	Manitoba	49.884	-97.147	750
+Winnipeg	Vinipega	CA	Manitoba	49.884	-97.147	750
+Winnipeg	Vinipegas	CA	Manitoba	49.884	-97.147	750
+Winnipeg	Vinipego	CA	Manitoba	49.884	-97.147	750
+Winnipeg	Vinnipeg	CA	Manitoba	49.884	-97.147	750
+Winnipeg	Vinnipega	CA	Manitoba	49.884	-97.147	750
+Winnipeg	Vinnipeq	CA	Manitoba	49.884	-97.147	750
+Winnipeg	vinipaiga	CA	Manitoba	49.884	-97.147	750
+Winnipeg	vinippek	CA	Manitoba	49.884	-97.147	750
+Álvaro Obregón	Villa Obregon	MX	Mexico City	19.359	-99.203	727
+Guadalupe	Villa Guadalupe	MX	Nuevo León	25.677	-100.259	674
+Guadalupe	Villa de Guadalupe	MX	Nuevo León	25.677	-100.259	674
+Wrocław	viratscahp	PL	Lower Silesia	51.103	17.030	673
+Villa Nueva		GT	Guatemala	14.525	-90.585	618
+Villa Nueva	Vil'ja-Nuehva	GT	Guatemala	14.525	-90.585	618
+Villa Nueva	Vilja Nueva	GT	Guatemala	14.525	-90.585	618
+Villa Nueva	Viljanueva	GT	Guatemala	14.525	-90.585	618
+Cuiabá	Vila Real do Senhor Bom Jesus de Cuiaba	BR	Mato Grosso	-15.596	-56.097	618
+Vladivostok	vilativostok	RU	Primorye	43.106	131.874	605
+Vilnius		LT	Vilnius	54.689	25.280	542
+Vilnius	Vil'njus	LT	Vilnius	54.689	25.280	542
+Vilnius	Vil'no	LT	Vilnius	54.689	25.280	542
+Vilnius	Vil'nyus	LT	Vilnius	54.689	25.280	542
+Vilnius	Vilna	LT	Vilnius	54.689	25.280	542
+Vilnius	Vilnia	LT	Vilnius	54.689	25.280	542
+Vilnius	Vilnias	LT	Vilnius	54.689	25.280	542
+Vilnius	Vilniaus miestas	LT	Vilnius	54.689	25.280	542
+Vilnius	Vilnious	LT	Vilnius	54.689	25.280	542
+Vilnius	Vilnis	LT	Vilnius	54.689	25.280	542
+Vilnius	Vilnjus	LT	Vilnius	54.689	25.280	542
+Vilnius	Vilno	LT	Vilnius	54.689	25.280	542
+Vilnius	Vilnues	LT	Vilnius	54.689	25.280	542
+Vilnius	Vilnus	LT	Vilnius	54.689	25.280	542
+Vilnius	Vilnyus	LT	Vilnius	54.689	25.280	542
+Vilnius	vilniusi	LT	Vilnius	54.689	25.280	542
+Vilnius	vilniyas	LT	Vilnius	54.689	25.280	542
+Québec	Vila de Quebec	CA	Quebec	46.812	-71.215	532
+Québec	Ville de Quebec	CA	Quebec	46.812	-71.215	532
+Victoria de Durango		MX	Durango	24.020	-104.658	519
+Victoria de Durango	Viktorija de Durango	MX	Durango	24.020	-104.658	519
+Niterói	Vila Real da Praia Grande	BR	Rio de Janeiro	-22.883	-43.104	515
+Niterói	Villa Real da Praia Grande	BR	Rio de Janeiro	-22.883	-43.104	515
+Kirov	Viatka	RU	Kirov Oblast	58.598	49.658	507
+Kenitra	Ville de Kenitra	MA	Rabat-Salé-Kénitra	34.261	-6.580	471
+Pereira	Villa de Robledo	CO	Risaralda Department	4.814	-75.695	467
+Nova Vida	Vida	AO	Luanda	-8.906	13.222	465
+Vũng Tàu	Ville du Cap	VN	Ho Chi Minh City (HCMC)	10.346	107.084	465
+Virginia Beach		US	Virginia	36.853	-75.978	455
+Virginia Beach	Vijini Beach	US	Virginia	36.853	-75.978	455
+Virginia Beach	Virciniya Bic	US	Virginia	36.853	-75.978	455
+Virginia Beach	Virdzhini-Bich	US	Virginia	36.853	-75.978	455
+Virginia Beach	Virdzhinija Bijch	US	Virginia	36.853	-75.978	455
+Virginia Beach	Virdzhinija-Bich	US	Virginia	36.853	-75.978	455
+Virginia Beach	Virdzhynija-Bich	US	Virginia	36.853	-75.978	455
+Virginia Beach	Virdzinija Bich	US	Virginia	36.853	-75.978	455
+Virginia Beach	Virdzinija Bycas	US	Virginia	36.853	-75.978	455
+Virginia Beach	Virdzinijabica	US	Virginia	36.853	-75.978	455
+Virginia Beach	Virginia Beach City	US	Virginia	36.853	-75.978	455
+Virginia Beach	Virginian Bch	US	Virginia	36.853	-75.978	455
+Virginia Beach	Virginija-Bich	US	Virginia	36.853	-75.978	455
+Virginia Beach	Virginijabico	US	Virginia	36.853	-75.978	455
+Virginia Beach	Virtzinia Bits	US	Virginia	36.853	-75.978	455
+Virginia Beach	virjinia-bichi	US	Virginia	36.853	-75.978	455
+Bắc Giang	Vilojati Bak Giang	VN	Bac Ninh	21.273	106.195	450
+Vinnytsya		UA	Vinnytsia	49.232	28.469	430
+Vinnytsya	Vinica	UA	Vinnytsia	49.232	28.469	430
+Vinnytsya	Vinicja	UA	Vinnytsia	49.232	28.469	430
+Vinnytsya	Vinitsa	UA	Vinnytsia	49.232	28.469	430
+Vinnytsya	Vinnica	UA	Vinnytsia	49.232	28.469	430
+Vinnytsya	Vinnicja	UA	Vinnytsia	49.232	28.469	430
+Vinnytsya	Vinniza	UA	Vinnytsia	49.232	28.469	430
+Vinnytsya	Vinnycja	UA	Vinnytsia	49.232	28.469	430
+Vinnytsya	Vinnytsia	UA	Vinnytsia	49.232	28.469	430
+Chimoio	Vila Pery	MZ	Manica	-19.116	33.483	422
+Boa Vista	Vista	BR	Roraima	2.820	-60.673	420
+San Juan	Ville de Porto-Rico	PR	San Juan	18.466	-66.106	418
+San Juan	Ville de Sainte Jean de Porto Rico	PR	San Juan	18.466	-66.106	418
+Việt Trì		VN	Phu Tho	21.323	105.402	415
+Việt Trì	Vietri	VN	Phu Tho	21.323	105.402	415
+Việt Trì	vi'eta tri	VN	Phu Tho	21.323	105.402	415
+Việt Trì	viyata tri	VN	Phu Tho	21.323	105.402	415
+Việt Trì	viyeti tiri	VN	Phu Tho	21.323	105.402	415
+Vitória da Conquista		BR	Bahia	-14.866	-40.839	397
+Vitória da Conquista	Vitorija da Konkista	BR	Bahia	-14.866	-40.839	397
+Wichita	Vichita	US	Kansas	37.692	-97.338	396
+Wichita	Vicita	US	Kansas	37.692	-97.338	396
+Wichita	Vicito	US	Kansas	37.692	-97.338	396
+Al Hoceïma	Villa Alhucemas	MA	Tanger-Tetouan-Al Hoceima	35.252	-3.937	396
+Al Hoceïma	Villa Sanjurjo	MA	Tanger-Tetouan-Al Hoceima	35.252	-3.937	396
+Vila Velha		BR	Espírito Santo	-20.330	-40.292	395
+Vila Velha	Vila Vela	BR	Espírito Santo	-20.330	-40.292	395
+Vila Velha	Vila Velja	BR	Espírito Santo	-20.330	-40.292	395
+Vila Velha	Vila-Vel'ja	BR	Espírito Santo	-20.330	-40.292	395
+Saurimo	Vila Henrique de Carvalho	AO	Lunda Sul	-9.661	20.392	393
+Windhoek	Vindguk	NA	Khomas Region	-22.559	17.083	386
+Windhoek	Vindhuk	NA	Khomas Region	-22.559	17.083	386
+Windhoek	Vindhuka	NA	Khomas Region	-22.559	17.083	386
+Windhoek	Vindhukas	NA	Khomas Region	-22.559	17.083	386
+Windhoek	Vindhuko	NA	Khomas Region	-22.559	17.083	386
+Windhoek	Vindkhuk	NA	Khomas Region	-22.559	17.083	386
+Windhoek	Vinduque	NA	Khomas Region	-22.559	17.083	386
+Windhoek	Vindxuk	NA	Khomas Region	-22.559	17.083	386
+Windhoek	Vintchouk	NA	Khomas Region	-22.559	17.083	386
+Windhoek	vindahoka	NA	Khomas Region	-22.559	17.083	386
+Windhoek	vintok	NA	Khomas Region	-22.559	17.083	386
+Pétionville	Ville de Petion-Ville	HT	Ouest	18.512	-72.285	377
+Emalahleni	Vitbank	ZA	Mpumalanga	-25.871	29.233	373
+Emalahleni	Vitbankas	ZA	Mpumalanga	-25.871	29.233	373
+Viciebsk		BY	Vitebsk	55.190	30.205	359
+Viciebsk	Vicebsk	BY	Vitebsk	55.190	30.205	359
+Viciebsk	Vicebsko	BY	Vitebsk	55.190	30.205	359
+Viciebsk	Vicebszk	BY	Vitebsk	55.190	30.205	359
+Viciebsk	Vit'b'sku	BY	Vitebsk	55.190	30.205	359
+Viciebsk	Vitebs'k	BY	Vitebsk	55.190	30.205	359
+Viciebsk	Vitebscum	BY	Vitebsk	55.190	30.205	359
+Viciebsk	Vitebsk	BY	Vitebsk	55.190	30.205	359
+Viciebsk	Vitebska	BY	Vitebsk	55.190	30.205	359
+Viciebsk	Vitebskas	BY	Vitebsk	55.190	30.205	359
+Viciebsk	Vitepsk	BY	Vitebsk	55.190	30.205	359
+Viciebsk	Vitsebsk	BY	Vitebsk	55.190	30.205	359
+Viciebsk	Vitsemp'sk	BY	Vitebsk	55.190	30.205	359
+Viciebsk	Vitsiebsk	BY	Vitebsk	55.190	30.205	359
+Viciebsk	Vitsyebsk	BY	Vitebsk	55.190	30.205	359
+Viciebsk	vitebasaka	BY	Vitebsk	55.190	30.205	359
+Viciebsk	vitebaska	BY	Vitebsk	55.190	30.205	359
+Viciebsk	vitebisiki	BY	Vitebsk	55.190	30.205	359
+Tete	Vila-de-Santiago-Maior	MZ	Tete	-16.156	33.587	357
+Cuíto	Vila Salva Porto	AO	Bíe	-12.383	16.933	355
+Villahermosa		MX	Tabasco	17.986	-92.939	354
+Villahermosa	Vil'jaehrmosa	MX	Tabasco	17.986	-92.939	354
+Villahermosa	Vil'jakhermosa	MX	Tabasco	17.986	-92.939	354
+Villahermosa	Vilaermosa	MX	Tabasco	17.986	-92.939	354
+Villahermosa	Viljaermosa	MX	Tabasco	17.986	-92.939	354
+Villahermosa	Viljahermosa	MX	Tabasco	17.986	-92.939	354
+Villahermosa	Villa Hermosa	MX	Tabasco	17.986	-92.939	354
+Villahermosa	vilaharamosa	MX	Tabasco	17.986	-92.939	354
+Villahermosa	vilaharmosa	MX	Tabasco	17.986	-92.939	354
+Villahermosa	vilaherimosa	MX	Tabasco	17.986	-92.939	354
+Villahermosa	viliaermosa	MX	Tabasco	17.986	-92.939	354
+São Vicente	Vicente	BR	São Paulo	-23.963	-46.392	338
+Viña del Mar		CL	Valparaiso	-33.025	-71.552	334
+Viña del Mar	Vin'ja-del'-Mar	CL	Valparaiso	-33.025	-71.552	334
+Viña del Mar	Vinea Maris	CL	Valparaiso	-33.025	-71.552	334
+Viña del Mar	Vinja del Mar	CL	Valparaiso	-33.025	-71.552	334
+Viña del Mar	Vinja del Maras	CL	Valparaiso	-33.025	-71.552	334
+Viña del Mar	Vinja-del-Maro	CL	Valparaiso	-33.025	-71.552	334
+Viña del Mar	Vinya del Mar	CL	Valparaiso	-33.025	-71.552	334
+Ciudad Victoria	Victoria	MX	Tamaulipas	23.741	-99.144	332
+Ciudad Victoria	Victoria llaqta	MX	Tamaulipas	23.741	-99.144	332
+Plovdiv	Vinipoppolis	BG	Plovdiv	42.154	24.750	329
+Vijayapura		IN	Karnataka	16.824	75.715	327
+Vijayapura	Vijapura	IN	Karnataka	16.824	75.715	327
+Vijayapura	Visiapur	IN	Karnataka	16.824	75.715	327
+Uíge	Vila Marchel Carmona	AO	Uíge	-7.609	15.061	323
+Villavicencio		CO	Meta Department	4.132	-73.626	322
+Villavicencio	Vijavisensio	CO	Meta Department	4.132	-73.626	322
+Villavicencio	Vil'javisensio	CO	Meta Department	4.132	-73.626	322
+Villavicencio	Viljavisensijas	CO	Meta Department	4.132	-73.626	322
+Villavicencio	Viljavisensio	CO	Meta Department	4.132	-73.626	322
+Villavicencio	vilavisenasi'o	CO	Meta Department	4.132	-73.626	322
+Villavicencio	vilavisenisiyo	CO	Meta Department	4.132	-73.626	322
+Villavicencio	viliavisensio	CO	Meta Department	4.132	-73.626	322
+Villavicencio	villavisensiyo	CO	Meta Department	4.132	-73.626	322
+Vitória		BR	Espírito Santo	-20.319	-40.338	313
+Vitória	Victoria	BR	Espírito Santo	-20.319	-40.338	313
+Vitória	Viktoriya	BR	Espírito Santo	-20.319	-40.338	313
+Vitória	Vitorija	BR	Espírito Santo	-20.319	-40.338	313
+Vitória	Vitorio	BR	Espírito Santo	-20.319	-40.338	313
+Vitória	vitori'a	BR	Espírito Santo	-20.319	-40.338	313
+Vitória	vitoriya	BR	Espírito Santo	-20.319	-40.338	313
+Ciudad Benito Juárez	Villa Juarez	MX	Nuevo León	25.647	-100.091	308
+Winejok	Vinejok	SS	Northern Bahr al Ghazal	9.012	27.571	300
+Vigo		ES	Galicia	42.233	-8.723	294
+Vigo	Viga	ES	Galicia	42.233	-8.723	294
+Vigo	Vigas	ES	Galicia	42.233	-8.723	294
+Vigo	Vigo shaary	ES	Galicia	42.233	-8.723	294
+Vigo	Vigu	ES	Galicia	42.233	-8.723	294
+Victoria		CA	British Columbia	48.436	-123.352	290
+Victoria	Viktori	CA	British Columbia	48.436	-123.352	290
+Victoria	Viktoria	CA	British Columbia	48.436	-123.352	290
+Victoria	Viktoria Vretanikis Kolomvias	CA	British Columbia	48.436	-123.352	290
+Victoria	Viktorija	CA	British Columbia	48.436	-123.352	290
+Victoria	Viktorijo	CA	British Columbia	48.436	-123.352	290
+Victoria	Viktoriya	CA	British Columbia	48.436	-123.352	290
+Victoria	vikatori'a	CA	British Columbia	48.436	-123.352	290
+Victoria	vikitoriya	CA	British Columbia	48.436	-123.352	290
+Wiesbaden	Visbadehn	DE	Hesse	50.086	8.244	289
+Wiesbaden	Visbaden	DE	Hesse	50.086	8.244	289
+Wiesbaden	Visbadene	DE	Hesse	50.086	8.244	289
+Wiesbaden	Vizmpanten	DE	Hesse	50.086	8.244	289
+Wiesbaden	visabadena	DE	Hesse	50.086	8.244	289
+Wiesbaden	visabaidana	DE	Hesse	50.086	8.244	289
+Wiesbaden	visbadeni	DE	Hesse	50.086	8.244	289
+Villa Nicolás Romero		MX	México	19.626	-99.316	282
+Lichinga	Vila Cabral	MZ	Niassa Province	-13.313	35.241	281
+Quảng Ngãi	Vilojati Kuang Ngaj	VN	Quang Ngai	15.120	108.792	278
+Luena	Vila Luso	AO	Moxico	-11.783	19.917	274
+Luena	Vila Luzo	AO	Moxico	-11.783	19.917	274
+Luena	Vila Luzu	AO	Moxico	-11.783	19.917	274
+Luena	Villa Luso	AO	Moxico	-11.783	19.917	274
+Imperatriz	Vila Nova de Imperatriz	BR	Maranhão	-5.526	-47.492	273
+Chula Vista	Vista	US	California	32.640	-117.084	266
+Toledo	Vistula	US	Ohio	41.664	-83.555	266
+Gasteiz / Vitoria	Victoriacum	ES	Basque Country	42.850	-2.673	257
+Gasteiz / Vitoria	Vitoria	ES	Basque Country	42.850	-2.673	257
+Gasteiz / Vitoria	Vitoria-Gasteiz	ES	Basque Country	42.850	-2.673	257
+Gasteiz / Vitoria	Vitorija	ES	Basque Country	42.850	-2.673	257
+Gasteiz / Vitoria	Vitorija-Gastejs	ES	Basque Country	42.850	-2.673	257
+Gasteiz / Vitoria	Vitorio	ES	Basque Country	42.850	-2.673	257
+Laredo	Villa de San Augustine de Laredo	US	Texas	27.506	-99.508	256
+Vila Flor		AO	Luanda	-8.980	13.308	256
+Menongue	Vila Serpa Pinto	AO	Cubango	-14.659	17.691	251
+Americana	Vila Americana	BR	São Paulo	-22.739	-47.331	247
+Americana	Villa Americana	BR	São Paulo	-22.739	-47.331	247
+Al ‘Āshir min Ramaḑān	Ville de 10 Ramadan	EG	Sharqia	30.296	31.746	246
+Groningen	Vilojati Groningen	NL	Groningen	53.219	6.567	245
+Biratnagar	viratanagara	NP	Koshi	26.455	87.270	245
+Winston-Salem	Vinston-Salem	US	North Carolina	36.100	-80.244	241
+Winston-Salem	Vinston-Sejlem	US	North Carolina	36.100	-80.244	241
+Winston-Salem	Vinstonas-Seilemas	US	North Carolina	36.100	-80.244	241
+Vyhurivshchyna-Troyeshchyna	Vigurivshhina-Troeshhina	UA	Kyiv City	50.511	30.603	240
+Vyhurivshchyna-Troyeshchyna	Vigurovshhina-Troeshhina	UA	Kyiv City	50.511	30.603	240
+Yongkang	Vinh Khang	TW	Taiwan	23.024	120.256	234
+Viamão		BR	Rio Grande do Sul	-30.081	-51.023	232
+Viamão	Viaman	BR	Rio Grande do Sul	-30.081	-51.023	232
+Viamão	Vijamao	BR	Rio Grande do Sul	-30.081	-51.023	232
+Neuquén	Vila de Neuquen	AR	Neuquen	-38.951	-68.059	231
+Windsor	Vindzor	CA	Ontario	42.300	-83.017	230
+Windsor	Vindzoras	CA	Ontario	42.300	-83.017	230
+Windsor	Vindzoro	CA	Ontario	42.300	-83.017	230
+Vizianagaram		IN	Andhra Pradesh	18.117	83.411	229
+Vizianagaram	Viguyanagram	IN	Andhra Pradesh	18.117	83.411	229
+Vizianagaram	Vizianagarm	IN	Andhra Pradesh	18.117	83.411	229
+Vizianagaram	Vizianagram	IN	Andhra Pradesh	18.117	83.411	229
+Vizianagaram	Vizianagram City	IN	Andhra Pradesh	18.117	83.411	229
+Vizianagaram	Vizijanagaram	IN	Andhra Pradesh	18.117	83.411	229
+Vizianagaram	vijayanagara	IN	Andhra Pradesh	18.117	83.411	229
+Vizianagaram	vijayanagaram	IN	Andhra Pradesh	18.117	83.411	229
+Vizianagaram	vijayanagarama	IN	Andhra Pradesh	18.117	83.411	229
+Vizianagaram	vijayanakaram	IN	Andhra Pradesh	18.117	83.411	229
+Điện Bàn	Vinh Dien	VN	Da Nang City	15.889	108.254	227
+Ciudad Acuña	Villa Acuna	MX	Coahuila	29.323	-100.952	216
+Biysk	Viysk	RU	Altai Krai	52.534	85.197	215
+Worcester	Vigornia	US	Massachusetts	42.263	-71.802	207
+Việt Yên		VN	Bac Ninh	21.267	106.133	206
+Việt Yên	Viet Yen District	VN	Bac Ninh	21.267	106.133	206
+Las Tunas	Victoria	CU	Las Tunas Province	20.961	-76.952	204
+Las Tunas	Victoria de Las Tunas	CU	Las Tunas Province	20.961	-76.952	204
+Las Tunas	Viktoria de las Tunas	CU	Las Tunas Province	20.961	-76.952	204
+Las Tunas	Viktorija de Las Tunas	CU	Las Tunas Province	20.961	-76.952	204
+Bandundu Province	Vilojati Bandundu	CD	Kwilu	-3.317	17.381	203
+Tallahassee	Villanueva	US	Florida	30.438	-84.281	202
+Ciudad Madero	Villa de Cecilia	MX	Tamaulipas	22.247	-97.837	197
+Mocuba	Vila de Mocuba	MZ	Zambezia Province	-16.837	36.986	196
+Vĩnh Châu		VN	Can Tho City	9.324	105.980	184
+Vĩnh Châu	Vinkh Chau	VN	Can Tho City	9.324	105.980	184
+Nador	Villa Nador	MA	Oriental	35.168	-2.934	177
+Bella Vista	Vista	DO	Nacional	18.455	-69.945	176
+Wigan	Vigan	GB	England	53.543	-2.637	175
+Wigan	Viganas	GB	England	53.543	-2.637	175
+Gurúè	Vila Junqueiro	MZ	Zambezia Province	-15.467	36.978	169
+Vila Andrade		BR	São Paulo	-23.626	-46.728	169
+Bocoio	Vila Sousa Lara	AO	Benguela	-12.470	14.137	165
+El Vigía	Vigía	VE	Mérida	8.614	-71.657	162
+N'dalatando	Vila Salazar	AO	Cuanza Norte	-9.298	14.912	162
+N'dalatando	Villa Salazar	AO	Cuanza Norte	-9.298	14.912	162
+Trà Vinh	Vinh	VN	Vinh Long	9.947	106.342	160
+Bạc Liêu	Vinh Loi	VN	Ca Mau	9.294	105.728	156
+Vidisha		IN	Madhya Pradesh	23.526	77.811	156
+Vidisha	Vidisa	IN	Madhya Pradesh	23.526	77.811	156
+Vidisha	Vintisa	IN	Madhya Pradesh	23.526	77.811	156
+Vidisha	vitisa	IN	Madhya Pradesh	23.526	77.811	156
+Villa Canales		GT	Guatemala	14.483	-90.534	155
+Villa Canales	Vil'ja Kanales	GT	Guatemala	14.483	-90.534	155
+Villa Canales	Villa Anales	GT	Guatemala	14.483	-90.534	155
+Tetuán de las Victorias	Victorias	ES	Madrid	40.460	-3.697	155
+Birendranagar	virendranagara	NP	Karnali Pradesh	28.597	81.617	155
+Birendranagar	virendranagara nagarapalika	NP	Karnali Pradesh	28.597	81.617	155
+Xai-Xai	Vila de Joao Belo	MZ	Gaza Province	-25.052	33.644	154
+Xai-Xai	Vila-Joao-Belo	MZ	Gaza Province	-25.052	33.644	154
+Viranşehir		TR	Şanlıurfa	37.223	39.755	154
+Viranşehir	Viranshekhire	TR	Şanlıurfa	37.223	39.755	154
+Puerto Plata	Vilojati Puehrto Plata	DO	Puerto Plata	19.793	-70.688	146
+Villeray–Saint-Michel–Parc-Extension		CA	Quebec	45.559	-73.605	145
+Villeray–Saint-Michel–Parc-Extension	Villerai-Saint-Mikkhel-Park-Ekstension	CA	Quebec	45.559	-73.605	145
+Vila Curuca		BR	São Paulo	-23.510	-46.416	141
+Vila Curuca	Vila Kuruka	BR	São Paulo	-23.510	-46.416	141
+Crato	Vila Real do Crato	BR	Ceará	-7.234	-39.409	139
+Whitby	Vitbi	CA	Ontario	43.883	-78.933	139
+Vĩnh Long		VN	Vinh Long	10.254	105.972	138
+Vĩnh Long	Vin' Long	VN	Vinh Long	10.254	105.972	138
+Vĩnh Long	vina langa	VN	Vinh Long	10.254	105.972	138
+Vĩnh Long	vinha langa	VN	Vinh Long	10.254	105.972	138
+Vĩnh Long	vinihi loniግ	VN	Vinh Long	10.254	105.972	138
+Tây Ninh	Vilojati Tej Nin	VN	Tay Ninh	11.310	106.098	135
+Le Vieux-Longueuil	Vieux Longueuil	CA	Quebec	45.537	-73.508	135
+Cap-Haïtien	Ville du Cap-Haitien	HT	Nord	19.759	-72.198	135
+Léogâne	Ville de Leogane	HT	Ouest	18.511	-72.633	134
+Vila Jacui		BR	São Paulo	-23.503	-46.462	134
+Vila Jacui	Vila Zhakui	BR	São Paulo	-23.503	-46.462	134
+Vitória de Santo Antão		BR	Pernambuco	-8.118	-35.291	134
+Vitória de Santo Antão	Victoria	BR	Pernambuco	-8.118	-35.291	134
+Vitória de Santo Antão	Vitorija-de-Santu-Antan	BR	Pernambuco	-8.118	-35.291	134
+Circoiscrizione VIII	VIII	IT	Piedmont	45.038	7.672	134
+Würzburg	Vircburg	DE	Bavaria	49.794	9.951	134
+Würzburg	Vircburga	DE	Bavaria	49.794	9.951	134
+Würzburg	Virteburh [a. 704]	DE	Bavaria	49.794	9.951	134
+Würzburg	Virtibriga	DE	Bavaria	49.794	9.951	134
+Würzburg	Viurcburgas	DE	Bavaria	49.794	9.951	134
+Würzburg	viurtsburgi	DE	Bavaria	49.794	9.951	134
+Villa Mercedes		CL	Biobio	-37.404	-71.979	132
+Villa Mercedes	Vil'ja Merkedes	CL	Biobio	-37.404	-71.979	132
+Villeurbanne		FR	Auvergne-Rhône-Alpes	45.766	4.880	131
+Villeurbanne	Vijjorban	FR	Auvergne-Rhône-Alpes	45.766	4.880	131
+Villeurbanne	Vijorban	FR	Auvergne-Rhône-Alpes	45.766	4.880	131
+Villeurbanne	Vilerban	FR	Auvergne-Rhône-Alpes	45.766	4.880	131
+Villeurbanne	Vilerbana	FR	Auvergne-Rhône-Alpes	45.766	4.880	131
+Villeurbanne	Vilerbanas	FR	Auvergne-Rhône-Alpes	45.766	4.880	131
+Villeurbanne	Viljurban	FR	Auvergne-Rhône-Alpes	45.766	4.880	131
+Villeurbanne	Villerbann	FR	Auvergne-Rhône-Alpes	45.766	4.880	131
+Villeurbanne	vilerbani	FR	Auvergne-Rhône-Alpes	45.766	4.880	131
+Limbe	Victoria	CM	South-West	4.024	9.206	131
+Lào Cai	Vilojati Lao Kai	VN	Lao Cai	22.486	103.971	131
+Arcahaie	Ville de l'Arcahaie	HT	Ouest	18.770	-72.512	130
+Colchester	villinton	GB	England	51.889	0.904	130
+Visalia		US	California	36.330	-119.292	130
+Visalia	Vicealia	US	California	36.330	-119.292	130
+Visalia	Visaija	US	California	36.330	-119.292	130
+Visalia	Visejlija	US	California	36.330	-119.292	130
+Caála	Vila Robert Williams	AO	Huambo	-12.852	15.561	130
+Leiria	Vieira de Leiria	PT	Leiria	39.744	-8.807	129
+Vila Mariana		BR	São Paulo	-23.588	-46.635	127
+Villaverde		ES	Madrid	40.350	-3.700	127
+Villaverde	Vil'javerde	ES	Madrid	40.350	-3.700	127
+La Victoria	Victoria	VE	Aragua	10.227	-67.331	127
+Vilkhivskyi		UA	Luhansk	48.543	39.282	126
+Vilkhivskyi	Vil'khivs'kij	UA	Luhansk	48.543	39.282	126
+Vilkhivskyi	Vil'khivs'kij rajon	UA	Luhansk	48.543	39.282	126
+Vilkhivskyi	Vilkhivskij	UA	Luhansk	48.543	39.282	126
+Vilkhivskyi	Vilkhivskyi rayon	UA	Luhansk	48.543	39.282	126
+Les Cayes	Ville des Cayes	HT	Sud	18.192	-73.749	126
+Willemstad	Vilemstad	CW		12.122	-68.886	125
+Willemstad	Vilemstadas	CW		12.122	-68.886	125
+Willemstad	Vilemstade	CW		12.122	-68.886	125
+Willemstad	Vilemstado	CW		12.122	-68.886	125
+Willemstad	Villemstad	CW		12.122	-68.886	125
+Willemstad	Villemstant	CW		12.122	-68.886	125
+Willemstad	vilemastada	CW		12.122	-68.886	125
+Willemstad	villemstatu	CW		12.122	-68.886	125
+Virginia		ZA	Free State	-28.104	26.866	123
+Virginia	Virdzhinija	ZA	Free State	-28.104	26.866	123
+Victorville		US	California	34.536	-117.291	122
+Victorville	Viktorvil	US	California	34.536	-117.291	122
+Victorville	Viktorvile	US	California	34.536	-117.291	122
+Victorville	Viktorvilis	US	California	34.536	-117.291	122
+Victorville	Viktorvill	US	California	34.536	-117.291	122
+Victorville	Vikturvil	US	California	34.536	-117.291	122
+Victorville	viktarville	US	California	34.536	-117.291	122
+Victorville	viktoravila	US	California	34.536	-117.291	122
+Victorville	viktoravile	US	California	34.536	-117.291	122
+Victorville	viktoriville	US	California	34.536	-117.291	122
+Victorville	viktorvilli	US	California	34.536	-117.291	122
+Ondjiva	Vila Pereira d'Eca	AO	Cunene	-17.067	15.733	122
+Ondjiva	Vila Pereira de Eca	AO	Cunene	-17.067	15.733	122
+Ondjiva	Vila Pereira de Eco	AO	Cunene	-17.067	15.733	122
+Gràcia	Vila de Gracia	ES	Catalonia	41.402	2.156	122
+Lafayette	Village of Saint Jean Au Vermilion	US	Louisiana	30.224	-92.020	121
+Catchiungo	Vila-Nova	AO	Huambo	-12.566	16.226	121
+Vĩnh Yên		VN	Phu Tho	21.309	105.605	119
+Vĩnh Yên	Vieh Yen	VN	Phu Tho	21.309	105.605	119
+Vĩnh Yên	Vin'jen	VN	Phu Tho	21.309	105.605	119
+Ciudad de Villa de Álvarez	Vil'ja-de-Al'vares	MX	Colima	19.267	-103.738	118
+Ciudad de Villa de Álvarez	Villa de Alvarez	MX	Colima	19.267	-103.738	118
+Tigwav	Ville de Petit Goave	HT	Ouest	18.431	-72.865	118
+Wilmington	Vilmington	US	North Carolina	34.236	-77.946	116
+Mendoza	Vila de Mendoza	AR	Mendoza	-32.889	-68.846	115
+Vila Medeiros		BR	São Paulo	-23.489	-46.578	115
+Villa Lugano		AR	Buenos Aires F.D.	-34.679	-58.473	114
+Villa Lugano	Vilja Luganas	AR	Buenos Aires F.D.	-34.679	-58.473	114
+Vihari		PK	Punjab	30.044	72.356	113
+Vihari	Vikhari	PK	Punjab	30.044	72.356	113
+Taipa	Vila da Taipa	MO	Our Lady of Carmo	22.156	113.557	112
+Vicenza		IT	Veneto	45.547	11.547	112
+Vicenza	Vicence	IT	Veneto	45.547	11.547	112
+Vicenza	Vicenzsa	IT	Veneto	45.547	11.547	112
+Vicenza	Vicetia	IT	Veneto	45.547	11.547	112
+Vicenza	Vichenca	IT	Veneto	45.547	11.547	112
+Winterthur	Vintehrtur	CH	Zurich	47.506	8.724	112
+Winterthur	Vintertour	CH	Zurich	47.506	8.724	112
+Winterthur	Vintertur	CH	Zurich	47.506	8.724	112
+Winterthur	Vintertura	CH	Zurich	47.506	8.724	112
+Winterthur	Vinterturas	CH	Zurich	47.506	8.724	112
+Winterthur	Vinterturi	CH	Zurich	47.506	8.724	112
+Winterthur	Vinterturo	CH	Zurich	47.506	8.724	112
+Winterthur	Vitudurum	CH	Zurich	47.506	8.724	112
+Beau Bassin-Rose Hill	Villes sœurs	MU	Plaines Wilhems	-20.233	57.466	111
+Perpignan	Villa Perpiniarum	FR	Occitanie	42.698	2.895	111
+Vilhena		BR	Rondônia	-12.741	-60.146	110
+Vilhena	Vilena	BR	Rondônia	-12.741	-60.146	110
+Balombo	Vila Norton de Matos	AO	Benguela	-12.354	14.772	109
+Vila Maria		BR	São Paulo	-23.514	-46.586	109
+Vila Maria	Villa Maria	BR	São Paulo	-23.514	-46.586	109
+Rijeka	Vitipolis	HR	Primorje-Gorski Kotar	45.327	14.442	108
+Yên Vinh	Vinh	VN	Nghệ An Province	18.667	105.667	107
+Sirte	Vilojati Surt	LY	Surt	31.209	16.589	107
+Dakhla	Villa Cisneras	EH		23.685	-15.958	106
+Dakhla	Villa Cisneros	EH		23.685	-15.958	106
+Vila Prudente		BR	São Paulo	-23.593	-46.573	106
+Ville-Marie		CA	Quebec	45.499	-73.570	105
+Wichita Falls	Vichita Fols	US	Texas	33.914	-98.493	105
+Wichita Falls	vicita pholsa	US	Texas	33.914	-98.493	105
+Angoche	Vila de Antonio Enes	MZ	Nampula	-16.233	39.909	105
+Vila Matilde		BR	São Paulo	-23.539	-46.518	104
+Viseu		PT	Viseu	40.662	-7.909	104
+Viseu	Vizeu	PT	Viseu	40.662	-7.909	104
+Viseu	Vizeu Celorico	PT	Viseu	40.662	-7.909	104
+Viseu	vise'u	PT	Viseu	40.662	-7.909	104
+Viseu	viseው	PT	Viseu	40.662	-7.909	104
+Viseu	visi'u	PT	Viseu	40.662	-7.909	104
+Ciutat Vella	Vieille ville de Barcelone	ES	Catalonia	41.380	2.173	102
+Wilmersdorf	Vil'mersdorf	DE	State of Berlin	52.483	13.317	102
+Worcester	Vigornia	GB	England	52.189	-2.220	102
+Vista		US	California	33.200	-117.243	101
+Villa de Cura		VE	Aragua	10.039	-67.489	100
+Saint-Laurent	Ville Saint-Laurent	CA	Quebec	45.500	-73.666	99
+Saint-Laurent	Ville St Laurent	CA	Quebec	45.500	-73.666	99
+Vĩnh Thạnh		VN	Can Tho City	10.223	105.398	98
+Villupuram		IN	Tamil Nadu	11.940	79.492	97
+Villupuram	Villapurum	IN	Tamil Nadu	11.940	79.492	97
+Villupuram	Vizhupparaiyar	IN	Tamil Nadu	11.940	79.492	97
+Villupuram	viluppuram	IN	Tamil Nadu	11.940	79.492	97
+Villa Alemana		CL	Valparaiso	-33.048	-71.373	97
+Villa Alemana	Vil'ja-Alemana	CL	Valparaiso	-33.048	-71.373	97
+Villa Alemana	Vila Alemana	CL	Valparaiso	-33.048	-71.373	97
+Vicente Pires		BR	Federal District	-15.810	-48.031	97
+Villa Mercedes		AR	San Luis	-33.676	-65.458	97
+Villa Mercedes	Vila Mersedes	AR	San Luis	-33.676	-65.458	97
+Villa Mercedes	Vilja Mersedesas	AR	San Luis	-33.676	-65.458	97
+Villa Mercedes	vilia-mersedesi	AR	San Luis	-33.676	-65.458	97
+Saint-Michel de l'Atalaye	Ville de Saint Michel	HT	Artibonite	19.371	-72.335	95
+Labuan	Victoria	MY	Labuan	5.280	115.248	95
+Labuan	Victoria Town	MY	Labuan	5.280	115.248	95
+Labuan	Viktorija	MY	Labuan	5.280	115.248	95
+Asheville	Victoria	US	North Carolina	35.601	-82.554	95
+García	Vil'ja-de-Garsia	MX	Nuevo León	25.801	-100.586	94
+García	Villa de Garcia	MX	Nuevo León	25.801	-100.586	94
+Villa María		AR	Cordoba	-32.408	-63.240	92
+Villa María	Vilja Marija	AR	Cordoba	-32.408	-63.240	92
+Villa María	Villa-Marija	AR	Cordoba	-32.408	-63.240	92
+Villa María	vila mari'a	AR	Cordoba	-32.408	-63.240	92
+Villa María	vila mariya	AR	Cordoba	-32.408	-63.240	92
+Villa María	vilia-maria	AR	Cordoba	-32.408	-63.240	92
+Serra Talhada	Vila Bela	BR	Pernambuco	-7.992	-38.298	92
+Serra Talhada	Villa Bella	BR	Pernambuco	-7.992	-38.298	92
+Vila Formosa		BR	São Paulo	-23.568	-46.546	92
+Witten	Vitehn	DE	North Rhine-Westphalia	51.444	7.353	92
+Witten	Viten	DE	North Rhine-Westphalia	51.444	7.353	92
+Witten	Vitenas	DE	North Rhine-Westphalia	51.444	7.353	92
+Witten	Vitten	DE	North Rhine-Westphalia	51.444	7.353	92
+Bethlehem	Vifleem	ZA	Free State	-28.231	28.307	91
+Cubal	Vila do Cubal	AO	Benguela	-13.039	14.245	90
+Cáceres	Vila Maria	BR	Mato Grosso	-16.071	-57.679	90
+Montero	Vibora	BO	Santa Cruz Department	-17.339	-63.251	89
+Montepuez	Vila de Montepuez	MZ	Cabo Delgado Province	-13.126	39.000	88
+Whittier	Vitir	US	California	33.979	-118.033	87
+Whittier	Vittier	US	California	33.979	-118.033	87
+Vĩnh Tuy		VN	Hanoi	21.000	105.883	87
+Victorias		PH	Western Visayas	10.902	123.070	87
+Victorias	Victorias City	PH	Western Visayas	10.902	123.070	87
+Viacha		BO	La Paz Department	-16.650	-68.300	86
+Viacha	Viaca	BO	La Paz Department	-16.650	-68.300	86
+Viacha	Vijacha	BO	La Paz Department	-16.650	-68.300	86
+Gonaïves	Ville des Gonaives	HT	Artibonite	19.448	-72.689	85
+Ciudad Mante	Villa Juarez	MX	Tamaulipas	22.743	-98.972	85
+Ciudad Mante	Villa Mante	MX	Tamaulipas	22.743	-98.972	85
+Rivera	Villa de Rivera	UY	Rivera Department	-30.905	-55.551	85
+Vīrappanchathiram		IN	Tamil Nadu	11.353	77.713	84
+Wilhelmshaven	Vil'gel'msgafen	DE	Lower Saxony	53.548	8.104	84
+Wilhelmshaven	Vil'gel'mskhafen	DE	Lower Saxony	53.548	8.104	84
+Wilhelmshaven	Vilchelmschafen	DE	Lower Saxony	53.548	8.104	84
+Wilhelmshaven	Vilhelmshafenas	DE	Lower Saxony	53.548	8.104	84
+Wilhelmshaven	Vilkhelmskhafen	DE	Lower Saxony	53.548	8.104	84
+La Villa del Rosario	Villa del Rosario	VE	Zulia	10.326	-72.313	83
+Ecunna	Vila Flor	AO	Huambo	-12.679	15.506	83
+Dondo	Vila do Dondo	MZ	Sofala	-19.609	34.743	82
+Le Tampon	Village du Tampon	RE	Reunion	-21.277	55.518	82
+Villingen-Schwenningen		DE	Baden-Wurttemberg	48.062	8.494	82
+Villingen-Schwenningen	Villingen-Shvenningen	DE	Baden-Wurttemberg	48.062	8.494	82
+Vijalpor		IN	Gujarat	20.922	72.909	81
+Baudhuinville	Virungu	CD	Tanganyika	-7.084	29.737	81
+Vitry-sur-Seine		FR	Île-de-France	48.787	2.403	81
+Vitry-sur-Seine	Vitri na Seni	FR	Île-de-France	48.787	2.403	81
+Vitry-sur-Seine	Vitri sjur Sen	FR	Île-de-France	48.787	2.403	81
+Ceará-Mirim	Vila Nova de Estremoz	BR	Rio Grande do Norte	-5.634	-35.426	79
+Vyborg	Viborg	RU	Leningradskaya Oblast'	60.708	28.753	79
+Vyborg	Viborga	RU	Leningradskaya Oblast'	60.708	28.753	79
+Vyborg	Viborgas	RU	Leningradskaya Oblast'	60.708	28.753	79
+Vyborg	Viburgum	RU	Leningradskaya Oblast'	60.708	28.753	79
+Vyborg	Viiburi	RU	Leningradskaya Oblast'	60.708	28.753	79
+Vyborg	Viipuri	RU	Leningradskaya Oblast'	60.708	28.753	79
+Vyborg	Vimpornk	RU	Leningradskaya Oblast'	60.708	28.753	79
+Vyborg	Vioborg	RU	Leningradskaya Oblast'	60.708	28.753	79
+Vyborg	Vipuri	RU	Leningradskaya Oblast'	60.708	28.753	79
+Vyborg	viborgi	RU	Leningradskaya Oblast'	60.708	28.753	79
+Ouro Preto	Vila Rica	BR	Minas Gerais	-20.395	-43.505	78
+Visnagar		IN	Gujarat	23.699	72.552	77
+Luxembourg	Ville de Luxembourg	LU	Luxembourg	49.610	6.133	77
+Vinhedo		BR	São Paulo	-23.030	-46.975	77
+Viçosa		BR	Minas Gerais	-20.754	-42.882	76
+Viçosa	Visoza	BR	Minas Gerais	-20.754	-42.882	76
+Viersen		DE	North Rhine-Westphalia	51.254	6.394	76
+Saint-Maur-des-Fossés	Vivant-sur-Marne	FR	Île-de-France	48.794	2.493	75
+Virac		PH	Bicol Region	13.585	124.237	75
+Virac	Virak	PH	Bicol Region	13.585	124.237	75
+Bethlehem	Vifleem	US	Pennsylvania	40.626	-75.370	75
+Bethlehem	Vithleem	US	Pennsylvania	40.626	-75.370	75
+Ciudad Real	Villa-Real	ES	Castille-La Mancha	38.986	-3.929	75
+Gobernador Gálvez	Villa Gobernador Galvez	AR	Santa Fe	-33.030	-60.640	75
+Virudhachalam		IN	Tamil Nadu	11.515	79.328	74
+Virudhachalam	virud'dhacalam	IN	Tamil Nadu	11.515	79.328	74
+Virudhachalam	virudhacalama	IN	Tamil Nadu	11.515	79.328	74
+Virudhachalam	viruttaccalam	IN	Tamil Nadu	11.515	79.328	74
+Viana		BR	Espírito Santo	-20.390	-40.496	73
+Viana	Vianna	BR	Espírito Santo	-20.390	-40.496	73
+Chibuto	Vila do Chibuto	MZ	Gaza Province	-24.687	33.531	73
+Virudunagar		IN	Tamil Nadu	9.585	77.958	73
+Virudunagar	Virudhupatti	IN	Tamil Nadu	9.585	77.958	73
+Virudunagar	Virudupatti	IN	Tamil Nadu	9.585	77.958	73
+Lappeenranta	VIllmanstrand	FI	South Karelia	61.059	28.189	73
+Paine	Villa Alegre de Paine	CL	Santiago Metropolitan	-33.808	-70.741	73
+Delgado	Villa Delcado	SV	San Salvador Department	13.722	-89.169	72
+Delgado	Villa Delgado	SV	San Salvador Department	13.722	-89.169	72
+Winneba	Vinnebe	GH	Central	5.351	-0.623	71
+El Pueblito	Villa del Pueblito	MX	Querétaro	20.540	-100.441	71
+Wilmington	Vilmington	US	Delaware	39.746	-75.547	71
+Wilmington	Vilmingtona	US	Delaware	39.746	-75.547	71
+Wilmington	Vilmingtonas	US	Delaware	39.746	-75.547	71
+Wilmington	Vilmingtonia	US	Delaware	39.746	-75.547	71
+Wilmington	Vilmingtono	US	Delaware	39.746	-75.547	71
+Wilmington	vilmingatana	US	Delaware	39.746	-75.547	71
+Vila Nova de Gaia		PT	Porto	41.124	-8.612	71
+Vila Nova de Gaia	Vila-Nova-de-Gajja	PT	Porto	41.124	-8.612	71
+Vikindu		TZ	Pwani	-7.007	39.298	70
+Vidradnyi		UA	Kyiv City	50.432	30.422	70
+Vidradnyi	Vidradnij	UA	Kyiv City	50.432	30.422	70
+Vidradnyi	Vidradnyy	UA	Kyiv City	50.432	30.422	70
+Las Piedras	Villa de las Piedras	UY	Canelones	-34.730	-56.219	70
+Frontera	Villa Frontera	MX	Coahuila	26.928	-101.452	69
+Villa Carlos Paz		AR	Cordoba	-31.418	-64.490	69
+Villa Carlos Paz	Vil'ja-Karlos-Pas	AR	Cordoba	-31.418	-64.490	69
+Villa Carlos Paz	Vilja Karlos Pasas	AR	Cordoba	-31.418	-64.490	69
+Villa Carlos Paz	Vilya Karlos Pas	AR	Cordoba	-31.418	-64.490	69
+Bīsalpur	visalapura	IN	Uttar Pradesh	28.293	79.805	68
+Wimbledon	Vimbldon	GB	England	51.422	-0.208	68
+Wimbledon	Vimbldonas	GB	England	51.422	-0.208	68
+Wimbledon	vimbaladana	GB	England	51.422	-0.208	68
+Wimbledon	vimbaldana	GB	England	51.422	-0.208	68
+Wimbledon	vimbuldan	GB	England	51.422	-0.208	68
+Wimbledon	vimpiltan	GB	England	51.422	-0.208	68
+Victoria		US	Texas	28.805	-97.004	68
+Victoria	Viktorija	US	Texas	28.805	-97.004	68
+Vicálvaro		ES	Madrid	40.400	-3.600	66
+Vicálvaro	Vicalvaro distritu	ES	Madrid	40.400	-3.600	66
+Vicálvaro	Vikal'varo	ES	Madrid	40.400	-3.600	66
+Vicálvaro	Vikalvaro	ES	Madrid	40.400	-3.600	66
+Viladecans		ES	Catalonia	41.314	2.014	66
+Viladecans	Viladekans	ES	Catalonia	41.314	2.014	66
+Tissemsilt	Vialar	DZ	Tissemsilt	35.607	1.811	66
+Vilanova i la Geltrú		ES	Catalonia	41.224	1.725	66
+Manhiça	Vila da Manhica	MZ	Maputo Province	-25.402	32.807	65
+Villa de Vallecas		ES	Madrid	40.367	-3.601	65
+Villa de Vallecas	Villa de Vallecas distritu	ES	Madrid	40.367	-3.601	65
+Villasis		PH	Ilocos	15.902	120.588	65
+Ganda	Vila Mariano Machado	AO	Benguela	-13.016	14.635	65
+Villa del Rosario		CO	Norte de Santander Department	7.834	-72.474	65
+Villa del Rosario	Vil'ja-del'-Rosario	CO	Norte de Santander Department	7.834	-72.474	65
+Villa del Rosario	Villa Rosario	CO	Norte de Santander Department	7.834	-72.474	65
+Tongaat	Victoria	ZA	KwaZulu-Natal	-29.574	31.116	65
+Weimar	Vimaria	DE	Thuringia	50.980	11.329	65
+Vīrarāghavapuram		IN	Tamil Nadu	13.073	80.108	65
+Villa Elisa		PY	Central Department	-25.368	-57.593	64
+Bishnupur	Vishnupur	IN	West Bengal	23.074	87.320	64
+Chokwé	Vila Trigo de Morais	MZ	Gaza Province	-24.533	32.983	64
+Vinukonda		IN	Andhra Pradesh	16.053	79.740	63
+Villeneuve-d'Ascq		FR	Hauts-de-France	50.617	3.167	62
+Villeneuve-d'Ascq	Vil'nev-d'Ask	FR	Hauts-de-France	50.617	3.167	62
+Villeneuve-d'Ascq	Vil'njov-d'Ask	FR	Hauts-de-France	50.617	3.167	62
+Villeneuve-d'Ascq	Villenyev d'Ask	FR	Hauts-de-France	50.617	3.167	62
+Villeneuve-d'Ascq	Viln'ov d'Ask	FR	Hauts-de-France	50.617	3.167	62
+Villeneuve-d'Ascq	Vilnev d'Ask	FR	Hauts-de-France	50.617	3.167	62
+Villeneuve-d'Ascq	Vilnev d'Askas	FR	Hauts-de-France	50.617	3.167	62
+Villeneuve-d'Ascq	Vilneva d'Aska	FR	Hauts-de-France	50.617	3.167	62
+Viareggio		IT	Tuscany	43.867	10.250	62
+Viareggio	Viaredzhio	IT	Tuscany	43.867	10.250	62
+Viareggio	Viareggiu	IT	Tuscany	43.867	10.250	62
+Erzsébetváros	VII. Budapester Bezirk	HU	Budapest	47.502	19.072	62
+Vyksa	Viksa	RU	Nizhny Novgorod Oblast	55.321	42.174	62
+Cortazar	Villa Cortazar	MX	Guanajuato	20.483	-100.964	62
+Widnes	Vidnes	GB	England	53.362	-2.734	61
+Viçosa do Ceará		BR	Ceará	-3.562	-41.092	61
+Výronas	Viron	GR	Attica	37.961	23.753	61
+Villa Poeta José Gálvez Barrenechea		PE	Lima region	-12.213	-76.905	61
+Vineland		US	New Jersey	39.486	-75.026	61
+Tacuarembó	Villa de San Fructuoso	UY	Tacuarembó Department	-31.719	-55.979	61
+Tacuarembó	Villa de Tacuarembo	UY	Tacuarembó Department	-31.719	-55.979	61
+Ciudad Hidalgo	Villa Hidalgo	MX	Michoacán	19.690	-100.555	61
+Villa Vicente Guerrero		MX	Tlaxcala	19.121	-98.166	60
+Villa Vicente Guerrero	Vicente Guerrero	MX	Tlaxcala	19.121	-98.166	60
+Villa Vicente Guerrero	Villa Visente Gerrero	MX	Tlaxcala	19.121	-98.166	60
+Vinhomes Ocean Park		VN	Hanoi	20.995	105.947	60
+Vinhomes Ocean Park	Vinhomes Ocean City	VN	Hanoi	20.995	105.947	60
+Camacupa	Vila General Machado	AO	Bíe	-12.017	17.483	59
+Villach		AT	Carinthia	46.610	13.856	59
+Villach	Vilac	AT	Carinthia	46.610	13.856	59
+Villach	Villaco	AT	Carinthia	46.610	13.856	59
+Villach	vilaca	AT	Carinthia	46.610	13.856	59
+Villach	vilaci	AT	Carinthia	46.610	13.856	59
+Vinto		BO	Cochabamba	-17.391	-66.317	59
+Vinto	vinato	BO	Cochabamba	-17.391	-66.317	59
+Viseu		BR	Pará	-1.197	-46.140	59
+Viseu	Vizeu	BR	Pará	-1.197	-46.140	59
+Vigevano		IT	Lombardy	45.314	8.854	58
+Vigevano	Vidzhevano	IT	Lombardy	45.314	8.854	58
+Vigevano	Vigebanum	IT	Lombardy	45.314	8.854	58
+Kawthoung	Victoria Point	MM	Tanintharyi Region	9.982	98.550	58
+Vynohradar	Vinogradar	UA	Kyiv City	50.514	30.425	58
+Villa Hayes		PY	Presidente Hayes	-25.093	-57.527	57
+Villa Hayes	Vil'ja-Ajes	PY	Presidente Hayes	-25.093	-57.527	57
+Villa Hayes	Villa Occidental	PY	Presidente Hayes	-25.093	-57.527	57
+Villa Hayes	vila hayisi	PY	Presidente Hayes	-25.093	-57.527	57
+Villa Hayes	vila heyasa	PY	Presidente Hayes	-25.093	-57.527	57
+Villa Hayes	vila heza	PY	Presidente Hayes	-25.093	-57.527	57
+Mafra	Villa de Mafra	BR	Santa Catarina	-26.111	-49.805	57
+Winterhude	Vinterkhude	DE	Hamburg	53.594	10.011	56
+Viramgām		IN	Gujarat	23.126	72.050	56
+Dakhla	Villa Cisneros	MA	Souss-Massa	30.411	-9.553	56
+Videira		BR	Santa Catarina	-27.008	-51.152	55
+Videira	Videjra	BR	Santa Catarina	-27.008	-51.152	55
+Luau	Vila Teixeira de Sousa	AO	Moxico	-10.707	22.225	55
+Luau	Vila Teixeira de Souza	AO	Moxico	-10.707	22.225	55
+Luau	Vila Teixera de Souza	AO	Moxico	-10.707	22.225	55
+Luau	Vila Texeira de Sousa	AO	Moxico	-10.707	22.225	55
+Villa Bruzual		VE	Portuguesa	9.332	-69.120	55
+Viljoenskroon		ZA	Free State	-27.208	26.949	55
+Wheaton	Viton	US	Illinois	41.866	-88.107	54
+El Viejo	Viejo	NI	Chinandega Department	12.663	-87.167	54
+Buíque	Vila Nova de Buique	BR	Pernambuco	-8.623	-37.156	53
+Weymouth	Vimutium	GB	England	50.614	-2.460	53
+Vikārābād		IN	Telangana	17.338	77.904	53
+Vikārābād	Vicarabad	IN	Telangana	17.338	77.904	53
+Wilhelmsburg	Vilkhelmsburg	DE	Hamburg	53.493	10.014	53
+Vila Guilherme		BR	São Paulo	-23.509	-46.606	53
+Victoria		PH	Mimaropa	13.177	121.278	52
+Wilmington	Vilmington	US	California	33.780	-118.263	52
+Willich	Vilikh	DE	North Rhine-Westphalia	51.264	6.547	52
+Willich	Villikh	DE	North Rhine-Westphalia	51.264	6.547	52
+Willich	Villix	DE	North Rhine-Westphalia	51.264	6.547	52
+Vidnoye		RU	Moscow Oblast	55.552	37.709	52
+Vidnoye	Vidnoe	RU	Moscow Oblast	55.552	37.709	52
+Vidnoye	Vidnoje	RU	Moscow Oblast	55.552	37.709	52
+The Villages	Vilidzes	US	Florida	28.934	-81.960	51
+Viana		BR	Maranhão	-3.220	-45.004	51
+Viana	Vianna	BR	Maranhão	-3.220	-45.004	51
+Venice	Vignesie	IT	Veneto	45.437	12.333	51
+Venice	Vinezzia	IT	Veneto	45.437	12.333	51
+Vittoria		IT	Sicily	36.952	14.528	51
+Vittoria	Vittoira	IT	Sicily	36.952	14.528	51
+Vigia		BR	Pará	-0.858	-48.142	51
+Vila-real		ES	Valencia	39.938	-0.101	51
+Vila-real	Vil'jarreal'	ES	Valencia	39.938	-0.101	51
+Vīrapāndi		IN	Tamil Nadu	11.062	77.351	50
+Villa Francisca		DO	Nacional	18.483	-69.889	50
+Wiener Neustadt	Videnske Nove Mesto	AT	Lower Austria	47.805	16.232	50
+Wiener Neustadt	Viedenske Nove Mesto	AT	Lower Austria	47.805	16.232	50
+Wiener Neustadt	Viner Noistat	AT	Lower Austria	47.805	16.232	50
+Wiener Neustadt	Viner Nojshhat	AT	Lower Austria	47.805	16.232	50
+Wiener Neustadt	Viner Nojshtat	AT	Lower Austria	47.805	16.232	50
+Wiener Neustadt	Viner-Nojshtadt	AT	Lower Austria	47.805	16.232	50
+Wiener Neustadt	Viner-Nojstadt	AT	Lower Austria	47.805	16.232	50
+Andulo	Vila Macedo de Cavaleiros	AO	Bíe	-11.487	16.697	50
+Vinhomes Smart City		VN	Hanoi	21.005	105.740	50
+Vinhomes Times City		VN	Hanoi	20.994	105.868	50
+Villarrica		CL	Araucania	-39.286	-72.228	49
+Viedma		AR	Rio Negro	-40.815	-63.000	49
+Vigan		PH	Ilocos	17.575	120.387	49
+Vite		IN	Maharashtra	17.273	74.538	48
+Villejuif		FR	Île-de-France	48.794	2.360	48
+Vista Alegre		ES	Madrid	40.384	-3.746	47
+Vikramasingapuram		IN	Tamil Nadu	8.715	77.390	47
+Viterbo		IT	Lazio	42.419	12.106	47
+Vitina		XK	Gjilan	42.321	21.358	47
+Vila Leopoldina		BR	São Paulo	-23.529	-46.734	47
+Victoria-Downtown		CA	British Columbia	48.428	-123.361	46
+Vincennes		FR	Île-de-France	48.849	2.438	46
+Vinzons		PH	Bicol Region	14.174	122.907	45
+Vishāram		IN	Tamil Nadu	12.918	79.278	45
+Villa Constitución		AR	Santa Fe	-33.228	-60.330	44
+Villa Ángela		AR	Chaco	-27.577	-60.711	44
+Villa de Mayo		AR	Buenos Aires	-34.501	-58.682	43
+Vilankulo		MZ	Inhambane Province	-22.000	35.317	43
+Virei		AO	Namibe	-15.727	12.950	43
+Viborg		DK	Central Jutland	56.453	9.402	41
+Villarrica		PY	Guairá	-25.749	-56.435	41
+Villa Altagracia		DO	San Cristóbal	18.673	-70.171	40
+Vic		ES	Catalonia	41.930	2.255	40
+Villamontes		BO	Tarija Department	-21.262	-63.469	40
+Visconde do Rio Branco		BR	Minas Gerais	-21.010	-42.841	39
+Vichuga		RU	Ivanovo Oblast	57.215	41.926	39
+Vitrolles		FR	Provence-Alpes-Côte d'Azur	43.460	5.249	39
+Vilafranca del Penedès		ES	Catalonia	41.346	1.697	38
+Vilagarcía de Arousa		ES	Galicia	42.596	-8.764	38
+Villaflores		MX	Chiapas	16.234	-93.270	37
+Villepinte		FR	Île-de-France	48.962	2.533	37
+Villeta		PY	Central Department	-25.507	-57.566	37
+Vilvoorde		BE	Flanders	50.928	4.429	37
+Vilappil		IN	Kerala	8.522	77.040	36
+Viana do Castelo		PT	Viana do Castelo	41.693	-8.833	36
+Villamaría		CO	Caldas Department	5.045	-75.512	35
+Villena		ES	Valencia	38.637	-0.866	35
+Victoria Falls		ZW	Matabeleland North	-17.933	25.831	35
+Vijāpur		IN	Gujarat	23.562	72.748	35
+Vijayapura		IN	Karnataka	13.297	77.802	35
+Vidin		BG	Vidin	43.992	22.882	35
+Villiappally		IN	Kerala	11.625	75.629	35
+Victoriaville		CA	Quebec	46.050	-71.966	34
+Villianur		IN	Puducherry	11.914	79.756	34
+Victoria		HN	Yoro Department	14.938	-87.394	34
+Villa Santa Rita		AR	Buenos Aires F.D.	-34.611	-58.481	34
+Villajoyosa		ES	Valencia	38.508	-0.233	34
+Villa Bisonó		DO	Santiago Province	19.564	-70.876	33
+Villefranche-sur-Saône		FR	Auvergne-Rhône-Alpes	45.990	4.720	33
+Vitória do Mearim		BR	Maranhão	-3.462	-44.871	33
+Víctor Rosales		MX	Zacatecas	22.949	-102.702	33
+Viernheim		DE	Hesse	49.540	8.578	33
+Vinces		EC	Los Ríos	-1.556	-79.752	32
+Victoria		CL	Araucania	-38.233	-72.333	32
+Villa de San Antonio		HN	Comayagua Department	14.326	-87.614	32
+Vienne		FR	Auvergne-Rhône-Alpes	45.526	4.875	32
+Villaguay		AR	Entre Rios	-31.868	-59.027	32
+Vilavoorkkal		IN	Kerala	8.481	77.022	32
+Viby		DK	Central Jutland	56.123	10.151	32
+Villanueva		CO	Casanare Department	5.283	-71.967	32
+Villanueva		HN	Cortés Department	15.315	-87.994	32
+Vitorino Freire		BR	Maranhão	-4.288	-45.246	32
+Villa Regina		AR	Rio Negro	-39.096	-67.084	31
+Viry-Châtillon		FR	Île-de-France	48.672	2.393	31
+Victoria-Fraserview		CA	British Columbia	49.217	-123.067	31
+Vilāngudi		IN	Tamil Nadu	9.946	78.094	31
+Villeneuve-Saint-Georges		FR	Île-de-France	48.732	2.449	31
+Ville-Émard		CA	Quebec	45.450	-73.602	30
+Villenave-d'Ornon		FR	New Aquitaine	44.779	-0.567	30
+Villazón		BO	Potosí Department	-22.087	-65.594	30
+Villiers-sur-Marne		FR	Île-de-France	48.831	2.548	30
+Vila Galvão		BR	São Paulo	-23.472	-46.579	30
+Vierzon		FR	Centre-Val de Loire	47.222	2.068	30
+Villa General San Martín		AR	San Juan	-31.440	-68.520	30
+Vijayapuram		IN	Kerala	9.591	76.561	29
+Vihti		FI	Uusimaa	60.417	24.320	29
+Villa Consuelo		DO	Nacional	18.483	-69.900	29
+Vinaròs		ES	Valencia	40.470	0.476	28
+Vinkovci		HR	Vukovar-Srijem	45.288	18.805	28
+Villa Dolores		AR	Cordoba	-31.945	-65.190	28
+Villemomble		FR	Île-de-France	48.883	2.500	28
+Vicuña		CL	Coquimbo Region	-30.035	-70.713	28
+Vila do Conde		PT	Porto	41.353	-8.745	28
+Villaviciosa de Odón		ES	Madrid	40.358	-3.904	28
+Vicência		BR	Pernambuco	-7.657	-35.327	27
+Viñales		CU	Pinar del Río	22.619	-83.707	27
+Villagrán		MX	Guanajuato	20.514	-100.996	27
+Villiers-le-Bel		FR	Île-de-France	49.009	2.398	27
+Vichy		FR	Auvergne-Rhône-Alpes	46.127	3.426	27
+Vigneux-sur-Seine		FR	Île-de-France	48.703	2.414	27
+Villarrobledo		ES	Castille-La Mancha	39.270	-2.601	27
+Vileyka		BY	Minsk	54.491	26.911	26
+Villa Nueva		AR	Cordoba	-32.433	-63.248	26
+Villeneuve-sur-Lot		FR	New Aquitaine	44.409	0.704	26
+Villanueva de la Serena		ES	Extremadura	38.977	-5.797	26
+Viswanatham		IN	Tamil Nadu	9.430	77.800	26
+Vilapicina i la Torre Llobeta		ES	Catalonia	41.429	2.174	26
+Vilyuchinsk		RU	Kamchatka	52.932	158.406	25
+Victoria		AR	Entre Rios	-32.618	-60.155	25
+Villaricca		IT	Campania	40.920	14.193	25
+Vineyard		US	California	38.464	-121.347	25
+Vittorio Veneto		IT	Veneto	45.980	12.301	25
+Vincentown		US	New Jersey	39.934	-74.748	25
+Vị Thanh		VN	Can Tho City	9.784	105.470	24
+Victoria		PH	Calabarzon	14.228	121.329	24
+Viçosa		BR	Alagoas	-9.371	-36.241	24
+Vilankurichi		IN	Tamil Nadu	11.071	77.017	24
+Villeparisis		FR	Île-de-France	48.942	2.615	24
+Vīrakeralam		IN	Tamil Nadu	11.008	76.913	24
+Visby		SE	Gotland	57.641	18.296	23
+Villa Gesell		AR	Buenos Aires	-37.264	-56.973	23
+Vicksburg		US	Mississippi	32.353	-90.878	23
+Víbora		CU	Havana	23.094	-82.372	23
+Víbora Park		CU	Havana	23.081	-82.354	23
+Victoria		SC	La Rivière Anglaise	-4.620	55.455	23
+Vícar		ES	Andalusia	36.832	-2.643	23
+Vimercate		IT	Lombardy	45.615	9.368	23
+Visitacion Valley		US	California	37.717	-122.404	23
+Vikhorevka		RU	Irkutsk Oblast	56.121	101.178	22
+Villa Ortúzar		AR	Buenos Aires F.D.	-34.580	-58.468	22
+Vilcún		CL	Araucania	-38.669	-72.226	22
+Vignola		IT	Emilia-Romagna	44.484	11.011	22
+Vilnohirsk		UA	Dnipropetrovsk	48.484	34.017	22
+Villeneuve-la-Garenne		FR	Île-de-France	48.939	2.315	22
+Villa Park		US	Illinois	41.890	-87.989	22
+Villa Allende		AR	Cordoba	-31.294	-64.298	22
+Virugambakkam		IN	Tamil Nadu	13.046	80.191	21
+Vilkpėdė		LT	Vilnius	54.670	25.248	21
+Vilar		PT	Aveiro	40.627	-8.632	21
+Vinnamāla		IN	Andhra Pradesh	13.907	79.909	21
+Vila-seca		ES	Catalonia	41.111	1.148	21
+Virú		PE	La Libertad	-8.416	-78.752	21
+Vilassar de Mar		ES	Catalonia	41.505	2.392	21
+Villiers		ZA	Free State	-27.030	28.601	21
+Villeta		CO	Cundinamarca	5.009	-74.472	21
+Viratnagar		IN	Rajasthan	27.435	76.183	21
+Villa de San Diego de Ubaté		CO	Cundinamarca	5.309	-73.816	20
+Viadana		IT	Lombardy	44.936	10.519	20
+Vinhomes Royal City		VN	Hanoi	21.003	105.815	20
+Vianen		NL	Utrecht	51.992	5.092	20
+Vila Rica		BR	Mato Grosso	-10.012	-51.116	20
+Villefontaine		FR	Auvergne-Rhône-Alpes	45.613	5.151	20
+Vīsāvadar		IN	Gujarat	21.340	70.750	20
+Vibo Valentia		IT	Calabria	38.676	16.101	19
+Villa Ocampo		AR	Santa Fe	-28.487	-59.354	19
+Villa Paula de Sarmiento		AR	San Juan	-31.493	-68.538	19
+Villabate		IT	Sicily	38.078	13.443	19
+Vilar de Andorinho		PT	Porto	41.106	-8.586	19
+Villa Rica		CO	Cauca Department	2.514	-76.849	19
+Villanueva		CO	La Guajira Department	10.608	-72.979	19
+Vila Franca de Xira		PT	Lisbon	38.955	-8.990	18
+Villa del Prado 2da Sección		MX	Baja California	32.424	-116.972	18
+Vinica		MK	Vinica	41.881	22.511	18
+Vitryani Hory		UA	Kyiv City	50.511	30.437	18
+Villa Yapacaní		BO	Santa Cruz Department	-17.400	-63.833	18
+Visaginas		LT	Utena	55.597	26.440	18
+Vincennes		US	Indiana	38.677	-87.529	18
+Visoko		BA	Federation of B&H	43.989	18.178	18
+Vittal		IN	Karnataka	12.763	75.099	18
+Villeneuve-le-Roi		FR	Île-de-France	48.737	2.401	18
+Victoria Village		CA	Ontario	43.728	-79.315	18
+Villa del Rosario		AR	Cordoba	-31.554	-63.536	17
+Villa Sarmiento		AR	Buenos Aires	-34.634	-58.570	17
+Viradouro		BR	São Paulo	-20.873	-48.297	17
+Viljandi		EE	Viljandimaa	58.363	25.592	17
+Vila Bela da Santíssima Trindade		BR	Mato Grosso	-15.008	-59.951	17
+Vitré		FR	Brittany	48.123	-1.210	17
+Vitry-le-François		FR	Grand Est	48.725	4.584	17
+Virajpet		IN	Karnataka	12.196	75.805	17
+Vimodrone		IT	Lombardy	45.515	9.288	17
+Visé		BE	Wallonia	50.738	5.699	17
+Villaquilambre		ES	Castille and León	42.647	-5.558	17
+Vila Real		PT	Vila Real	41.300	-7.743	17
+Vinateros		ES	Madrid	40.405	-3.642	17
+Villanueva de la Cañada		ES	Madrid	40.447	-4.004	17
+Vilshofen		DE	Bavaria	48.627	13.192	17
+Vīrnūr		IN	Tamil Nadu	11.844	77.847	17
+Vienna		US	Virginia	38.901	-77.265	17
+Viveiro		ES	Galicia	43.662	-7.593	16
+Viroflay		FR	Île-de-France	48.801	2.162	16
+Vialonga		PT	Lisbon	38.872	-9.078	16
+Viewpark		GB	Scotland	55.827	-4.057	16
+Vicente Guerrero		MX	Durango	23.733	-103.982	16
+Vincent		US	California	34.098	-117.924	16
+Vincent		US	California	34.501	-118.116	16
+Villers-lès-Nancy		FR	Grand Est	48.673	6.153	16
+Villafranca di Verona		IT	Veneto	45.354	10.845	16
+Vijayapuri North		IN	Telangana	16.585	79.320	16
+Vidyavihar		IN	Rajasthan	28.368	75.584	16
+Vitória do Xingu		BR	Pará	-2.880	-52.010	16
+Vişeu de Sus		RO	Maramureş	47.708	24.430	15
+Villukuri		IN	Tamil Nadu	8.223	77.373	15
+Villa Independencia		MX	Veracruz	20.055	-97.052	15
+Vilattikulam		IN	Tamil Nadu	9.132	78.166	15
+Virum		DK	Capital Region	55.795	12.451	15
+Villa Hidalgo		MX	Jalisco	21.676	-102.588	15
+Viikki		FI	Uusimaa	60.222	25.024	15
+Villanova		IT	Lazio	41.964	12.756	15
+Vidigal		BR	Rio de Janeiro	-22.995	-43.240	15
+Villanueva del Pardillo		ES	Madrid	40.490	-3.964	15
+Vicaria		IT	Campania	40.862	14.273	15
+Vilnyansk		UA	Zaporizhzhia	47.948	35.440	15
+Villa Presidente Frei		CL	Santiago Metropolitan	-33.461	-70.580	15
+Villa Rica		US	Georgia	33.732	-84.919	15
+Villa Unida		PA	Panamá	9.192	-79.624	15
+Vilar do Paraíso		PT	Porto	41.090	-8.621	15
+Villa Alegre		CL	Maule Region	-35.673	-71.744	15
+Victoria Point		AU	Queensland	-27.583	153.312	15
+Vire		FR	Normandy	48.838	-0.889	15
+Villa La Tesoriera		IT	Piedmont	45.078	7.638	15
+Villaviciosa		ES	Asturias	43.481	-5.436	14
+Villeneuve-Loubet		FR	Provence-Alpes-Côte d'Azur	43.658	7.122	14
+Vilavūr		IN	Tamil Nadu	8.267	77.305	14
+Villa de El Carmen Tequexquitla		MX	Tlaxcala	19.324	-97.653	14
+Vilalba		ES	Galicia	43.298	-7.681	14
+Vicovu de Sus		RO	Suceava	47.933	25.683	14
+Villefranche-de-Rouergue		FR	Occitanie	44.352	2.037	14
+Vianópolis		BR	Goiás	-16.742	-48.516	14
+Villa de Zaachila		MX	Oaxaca	16.950	-96.749	14
+Villa del Campo		MX	Baja California	32.508	-116.738	14
+Vigonza		IT	Veneto	45.435	11.975	14
+Vicente Guerrero		MX	Oaxaca	16.933	-96.701	14
+Villa Juárez		MX	Sonora	27.130	-109.837	14
+Villa San Giovanni		IT	Calabria	38.220	15.637	14
+Vila Valério		BR	Espírito Santo	-18.998	-40.389	14
+Vigentina		IT	Lombardy	45.450	9.193	14
+Victoria Park		HK	Eastern District	22.285	114.191	14
+Virovitica		HR	Virovitica-Podravina	45.834	17.386	13
+Village of Campton Hills		US	Illinois	41.937	-88.397	13
+Villeneuve-lès-Avignon		FR	Occitanie	43.968	4.793	13
+Villasanta		IT	Lombardy	45.606	9.308	13
+Villa Unión		MX	Sinaloa	23.190	-106.219	13
+Villafranca de los Barros		ES	Extremadura	38.561	-6.338	13
+Vikāsnagar		IN	Uttarakhand	30.469	77.773	13
+Vice		PE	Piura	-5.417	-80.783	13
+Vico Equense		IT	Campania	40.660	14.434	13
+Villanueva		CO	Bolívar	10.444	-75.273	13
+Villacidro		IT	Sardinia	39.457	8.741	13
+Vilanova del Camí		ES	Catalonia	41.572	1.638	13
+Viotá		CO	Cundinamarca	4.437	-74.522	13
+Villamartín		ES	Andalusia	36.860	-5.645	13
+Viterbo		CO	Caldas Department	5.063	-75.872	12
+Villa Tulumaya		AR	Mendoza	-32.721	-68.596	12
+Vinchia		IN	Gujarat	22.210	71.380	12
+Villa Santiago Cuautlalpan		MX	México	19.432	-98.903	12
+Villanueva		MX	Zacatecas	22.355	-102.884	12
+Villa Lázaro Cárdenas		MX	Puebla	20.462	-97.700	12
+Vipingo		KE	Kilifi County	-3.815	39.813	12
+Villa Berthet		AR	Chaco	-27.286	-60.416	12
+Villetaneuse		FR	Île-de-France	48.958	2.342	12
+Vikravāndi		IN	Tamil Nadu	12.037	79.546	12
+Villa Adriana		IT	Lazio	41.955	12.772	12
+Vitka		UA	Donetsk	48.038	37.792	12
+Villiersdorp		ZA	Western Cape	-33.991	19.292	12
+Videle		RO	Teleorman County	44.278	25.524	12
+Virgem da Lapa		BR	Minas Gerais	-16.804	-42.343	12
+Villa Vásquez		DO	Monte Cristi Province	19.741	-71.446	12
+View Royal		CA	British Columbia	48.458	-123.453	12
+Villas		US	Florida	26.550	-81.869	12
+Vila Real de Santo António		PT	Faro	37.195	-7.418	12
+Vicente Guerrero		MX	Baja California	30.731	-115.989	11
+Ville-d'Avray		FR	Île-de-France	48.824	2.193	11
+Vienenburg		DE	Lower Saxony	51.952	10.564	11
+Vilsbiburg		DE	Bavaria	48.453	12.356	11
+Villacarrillo		ES	Andalusia	38.116	-3.085	11
+Vitória do Jari		BR	Amapá	-0.807	-52.453	11
+Virton		BE	Wallonia	49.568	5.533	11
+Villa Cuauhtémoc		MX	México	19.417	-99.559	11
+Vieste		IT	Apulia	41.882	16.171	11
+Vinzili		RU	Tyumen Oblast	56.959	65.771	11
+Vinohrady		CZ	South Moravian	49.207	16.663	11
+Villarrubia de los Ojos		ES	Castille-La Mancha	39.221	-3.608	11
+Villa Media Agua		AR	San Juan	-31.983	-68.425	11
+Villa Nueva		AR	Mendoza	-32.897	-68.787	11
+Village Park		US	Hawaii	21.398	-158.030	11
+Villas de la Hacienda [Fraccionamiento]		MX	Jalisco	20.531	-103.383	11
+View Park-Windsor Hills		US	California	33.996	-118.348	11
+Vicente Noble		DO	Barahona Province	18.384	-71.180	11
+Vize		TR	Kırklareli	41.576	27.767	11
+Vidor		US	Texas	30.132	-94.015	11
+Virālimalai		IN	Tamil Nadu	10.602	78.547	11
+Vīraganūr		IN	Tamil Nadu	11.476	78.736	11
+Villa Corzo		MX	Chiapas	16.185	-93.268	11
+Villa de San Francisco		HN	Francisco Morazán Department	14.167	-86.967	11
+Visselhövede		DE	Lower Saxony	52.986	9.581	11
+Visselhövede	Visselhoevede	DE	Lower Saxony	52.986	9.581	11
+Vieux-Condé		FR	Hauts-de-France	50.459	3.567	11
+Viera East		US	Florida	28.262	-80.714	11
+Villa Unión		MX	Durango	23.975	-104.045	11
+Vista Hermosa de Negrete		MX	Michoacán	20.273	-102.474	11
+Vilanova de Arousa		ES	Galicia	42.564	-8.828	11
+Villa Carcina		IT	Lombardy	45.633	10.196	11
+Vidalia		US	Georgia	32.218	-82.413	11
+Villacañas		ES	Castille-La Mancha	39.624	-3.338	11
+Vienna		US	West Virginia	39.327	-81.548	11
+Victoria Hills		CA	Ontario	43.441	-80.521	11
+Villa de Reyes		MX	San Luis Potosí	21.803	-100.934	10
+Vila Nova dos Martírios		BR	Maranhão	-5.184	-48.140	10
+Vincent Square		GB	England	51.493	-0.132	10
+Virginópolis		BR	Minas Gerais	-18.823	-42.704	10
+Victoria		RO	Brașov County	45.730	24.703	10
+Virpur		IN	Gujarat	23.189	73.480	10
+Villa González		DO	Santiago Province	19.541	-70.789	10
+Vinovo		IT	Piedmont	44.947	7.633	10
+Villers-Cotterêts		FR	Hauts-de-France	49.253	3.090	10
+Villanueva de Córdoba		ES	Andalusia	38.323	-4.629	10
+Villa Literno		IT	Campania	41.009	14.076	10
+Villars-sur-Glâne		CH	Fribourg	46.791	7.117	10
+Villebon-sur-Yvette		FR	Île-de-France	48.706	2.240	10
+Vilyuysk		RU	Sakha	63.751	121.633	10
+Villa Zaragoza		MX	San Luis Potosí	22.037	-100.731	10
+Villa Hidalgo		MX	Nayarit	21.741	-105.231	10
+Villepreux		FR	Île-de-France	48.828	1.998	10
+Villerupt		FR	Grand Est	49.467	5.932	10
+Vinings		US	Georgia	33.865	-84.464	10
+Vitorino		BR	Paraná	-26.265	-52.781	10
+Vila Eduardo Mondlane		MZ	Gaza Province	-22.079	31.679	10
+Vitali		PH	Zamboanga Peninsula	7.371	122.289	10
+Visrampuree		IN	Chhattisgarh	20.079	81.772	10
+Vinogradovo		RU	Moscow Oblast	55.947	37.538	10
+Villers-la-Ville		BE	Wallonia	50.580	4.534	10
+Villa Guerrero		MX	México	18.961	-99.641	10
+Vila Nova de Famalicão		PT	Braga	41.408	-8.520	9
+Villas		US	New Jersey	39.029	-74.939	9
+Vilkaviskis		LT	Marijampolė County	54.652	23.032	9
+Viktring		AT	Carinthia	46.592	14.269	9
+Villa Elisa		AR	Entre Rios	-32.163	-58.401	9
+Villa Cañás		AR	Santa Fe	-34.004	-61.607	9
+Villeneuve-Tolosane		FR	Occitanie	43.523	1.341	9
+Villa Zempoala		MX	Veracruz	19.444	-96.408	9
+Villa Jaragua		DO	Baoruco Province	18.491	-71.484	9
+Visbek		DE	Lower Saxony	52.836	8.311	9
+Vinhais		PT	Bragança	41.835	-7.005	9
+Vilār		IN	Tamil Nadu	10.731	79.155	9
+Vicuña Mackenna		AR	Cordoba	-33.918	-64.391	9
+Villecresnes		FR	Île-de-France	48.720	2.539	9
+Vinsady		RU	Stavropol Kray	44.081	42.965	9
+Viale		AR	Entre Rios	-31.868	-60.008	9
+Villablino		ES	Castille and León	42.939	-6.319	9
+Vila Pavão		BR	Espírito Santo	-18.615	-40.611	9
+Virgínia		BR	Minas Gerais	-22.333	-45.092	9
+Vicam		MX	Sonora	27.643	-110.295	9
+Villalba		IT	Lazio	41.954	12.729	9
+Vignate		IT	Lombardy	45.499	9.377	9
+Villa Avila Camacho		MX	Puebla	20.386	-97.880	9
+Villa del Carbón		MX	México	19.728	-99.464	9
+Vicentinópolis		BR	Goiás	-17.735	-49.805	9
+Villanueva del Arzobispo		ES	Andalusia	38.168	-3.007	9
+Villars		FR	Auvergne-Rhône-Alpes	45.468	4.355	9
+Victoria		US	Minnesota	44.859	-93.662	9
+Vista Alegre		PA	Panamá Oeste Province	8.929	-79.700	9
+Viechtach		DE	Bavaria	49.080	12.886	9
+Villach-Innere Stadt		AT	Carinthia	46.613	13.846	9
+Virginia		US	Minnesota	47.523	-92.537	9
+Victoria Park		AU	Western Australia	-31.976	115.905	8
+Villacher Vorstadt		AT	Carinthia	46.625	14.292	8
+Victor Raul		PE	La Libertad	-8.405	-78.823	8
+Victoria West		CA	British Columbia	48.432	-123.382	8
+Villeneuve-lès-Maguelone		FR	Occitanie	43.532	3.860	8
+Vidra		RO	Ilfov	44.261	26.170	8
+Vila Viçosa		PT	Évora	38.778	-7.418	8
+Vigonovo-Fontanafredda		IT	Friuli Venezia Giulia	45.989	12.547	8
+Vilavancode		IN	Tamil Nadu	8.313	77.205	8
+Victoria West		ZA	Northern Cape	-31.404	23.115	8
+Vinton		US	Virginia	37.281	-79.897	8
+Villanova		US	Pennsylvania	40.037	-75.349	8
+Vicente Guerrero		MX	Tabasco	18.389	-92.895	8
+Vieille Chapelle		FR	Provence-Alpes-Côte d'Azur	43.245	5.378	8
+Vittuone		IT	Lombardy	45.488	8.951	8
+Vitez		BA	Federation of B&H	44.154	17.790	8
+Villafranca Tirrena		IT	Sicily	38.240	15.439	8
+Vista Alegre do Alto		BR	São Paulo	-21.171	-48.629	8
+Villalbilla		ES	Madrid	40.430	-3.299	8
+Vijaypur		IN	Jammu and Kashmir	32.565	75.019	8
+Vimperk		CZ	South Bohemian Region	49.059	13.783	8
+Vimmerby		SE	Kalmar	57.666	15.855	8
+Viertola		FI	Uusimaa	60.295	25.023	8
+Vizille		FR	Auvergne-Rhône-Alpes	45.078	5.771	8
+Visp		CH	Valais	46.294	7.881	8
+Vidauban		FR	Provence-Alpes-Côte d'Azur	43.427	6.432	8
+Vigliano Biellese		IT	Piedmont	45.563	8.105	8
+Village Green-Green Ridge		US	Pennsylvania	39.864	-75.425	8
+Villa Sandino		NI	Chontales Department	12.048	-84.994	8
+Vilāchcheri		IN	Tamil Nadu	9.894	78.060	8
+Vieux-Habitants		GP	Guadeloupe	16.059	-61.767	8
+Virinchīpuram		IN	Tamil Nadu	12.923	79.022	8
+Virudampattu		IN	Tamil Nadu	12.959	79.144	8
+Villa de San Nicolás Coatepec de las Bateas		MX	México	19.136	-99.430	8
+Villa Corona		MX	Jalisco	20.416	-103.664	8
+Villa de Arista		MX	San Luis Potosí	22.643	-100.848	8
+Villa Luvianos		MX	México	18.920	-100.298	8
+Vigerslev		DK	Capital Region	55.663	12.484	8
+Villa La Angostura		AR	Neuquen	-40.762	-71.646	8
+Villa Guardia		IT	Lombardy	45.775	9.023	7
+VI kaupunginosa		FI	Southwest Finland	60.455	22.270	7
+Villa Hills		US	Kentucky	39.063	-84.593	7
+Villa Rica		PE	Pasco	-10.739	-75.270	7
+Villongo		IT	Lombardy	45.669	9.931	7
+Vidra		RO	Vrancea	45.917	26.900	7
+Villanueva		PH	Northern Mindanao	8.589	124.776	7
+Villa del Río		ES	Andalusia	37.981	-4.290	7
+Villard-Bonnot		FR	Auvergne-Rhône-Alpes	45.235	5.883	7
+Villmar		DE	Hesse	50.393	8.193	7
+Vila Nova da Barquinha		PT	Santarém	39.461	-8.436	7
+Vila Nova de Foz Côa		PT	Guarda	41.082	-7.141	7
+Villa de Soto		AR	Cordoba	-30.855	-64.985	7
+Vielsalm		BE	Wallonia	50.284	5.915	7
+Villarejo de Salvanés		ES	Madrid	40.167	-3.273	7
+Villa de Etla		MX	Oaxaca	17.206	-96.799	7
+Vico del Gargano		IT	Apulia	41.897	15.957	7
+Ville Platte		US	Louisiana	30.688	-92.272	7
+Villa del Prado		ES	Madrid	40.279	-4.305	7
+Villemoisson-sur-Orge		FR	Île-de-France	48.666	2.337	7
+Vijayapuri		IN	Tamil Nadu	11.245	77.501	7
+Villa Comaltitlán		MX	Chiapas	15.213	-92.576	7
+Vicente Camalote		MX	Oaxaca	18.514	-96.528	7
+Viraganūr		IN	Tamil Nadu	9.904	78.155	7
+Villa del Totoral		AR	Cordoba	-30.817	-63.717	7
+Villefranche-sur-Mer		FR	Provence-Alpes-Côte d'Azur	43.704	7.311	7
+Village Saint George		US	Louisiana	30.362	-91.067	7
+Villanueva de Castellón		ES	Valencia	39.077	-0.512	7
+Villa Juárez		MX	Durango	25.492	-103.594	7
+Vidyayevo		RU	Murmansk	69.319	32.805	7
+Ville-la-Grand		FR	Auvergne-Rhône-Alpes	46.203	6.250	7
+Villagarzón		CO	Putumayo Department	1.038	-76.627	7
+Vishnyeva		BY	Grodnenskaya	54.710	26.523	7
+Villa Castelli		IT	Apulia	40.583	17.475	7
+Vilino		UA	Crimea	44.846	33.672	7
+Vikulovo		RU	Tyumen Oblast	56.817	70.606	7
+Vineuil		FR	Centre-Val de Loire	47.584	1.376	7
+Vif		FR	Auvergne-Rhône-Alpes	45.057	5.672	7
+Vigasio		IT	Veneto	45.318	10.944	7
+Villa Alberto Andrés Alvarado Arámburo		MX	Baja California Sur	27.644	-113.385	7
+Viagrande		IT	Sicily	37.610	15.098	7
+Viola		US	New York	41.136	-74.082	7
+Villanueva		MX	Puebla	19.061	-97.719	7
+Villa Borjas		AR	San Juan	-31.812	-68.328	7
+Vilholi		IN	Maharashtra	19.923	73.717	7
+Vizinga		RU	Komi	61.073	50.078	7
+Vinnytski Khutory		UA	Vinnytsia	49.207	28.555	7
+Viewbank		AU	Victoria	-37.740	145.093	7
+Villa Azueta		MX	Veracruz	18.074	-95.712	7
+Vilamarxant		ES	Valencia	39.569	-0.625	7
+Villaverde del Río		ES	Andalusia	37.589	-5.874	7
+Vilshany		UA	Kharkiv	50.054	35.882	7
+Viera West		US	Florida	28.245	-80.734	7
+Villadossola		IT	Piedmont	46.071	8.267	7
+Vişina		RO	Dâmbovița County	44.583	25.333	7
+Villasor		IT	Sardinia	39.381	8.943	7
+Victoria		MT	Victoria	36.045	14.241	7
+Vinča		RS	Central Serbia	44.759	20.617	7
+Villa Madero		MX	Michoacán	19.392	-101.279	7
+Villa Verucchio		IT	Emilia-Romagna	44.005	12.436	7
+Victorica		AR	La Pampa	-36.217	-65.437	7
+Vilseck		DE	Bavaria	49.615	11.803	7
+Vitulazio		IT	Campania	41.163	14.213	7
+Villa García		MX	Zacatecas	22.162	-101.955	7
+Villa Mariano Matamoros		MX	Tlaxcala	19.327	-98.378	7
+Villemandeur		FR	Centre-Val de Loire	47.987	2.718	6
+Vida Mejor I		MX	Chiapas	14.870	-92.308	6
+Villa di Serio		IT	Lombardy	45.723	9.735	6
+Vieille Ville		FR	Provence-Alpes-Côte d'Azur	43.697	7.277	6
+Viganello		CH	Ticino	46.013	8.969	6
+Vista Hermosa		MX	México	19.516	-99.223	6
+Vicentina		BR	Mato Grosso do Sul	-22.409	-54.436	6
+Villa Santa Rosa		AR	San Juan	-31.745	-68.314	6
+Viziru		RO	Brăila County	45.017	27.700	6
+Vinga		RO	Arad County	46.017	21.200	6
+Vigodarzere		IT	Veneto	45.458	11.886	6
+Vill'Albese		IT	Lombardy	45.797	9.189	6
+Villers-Saint-Paul		FR	Hauts-de-France	49.289	2.490	6
+Villa d'Almè		IT	Lombardy	45.748	9.617	6
+Vítkov		CZ	Moravian-Silesian Region	49.774	17.749	6
+Villaseta		IT	Sicily	37.299	13.559	6
+Vidal Ramos		BR	Santa Catarina	-27.392	-49.356	6
+Villa González Ortega		MX	Zacatecas	22.513	-101.914	6
+Virrat		FI	Pirkanmaa	62.248	23.780	6
+Villatora		IT	Veneto	45.388	11.967	6
+Village of Oak Creek (Big Park)		US	Arizona	34.781	-111.762	6
+Villa Cortese		IT	Lombardy	45.567	8.887	6
+Vito		PH	Western Visayas	10.903	123.515	6
+Vinkivtsi		UA	Khmelnytskyi	49.034	27.231	6
+Vityazevo		RU	Krasnodar Krai	45.001	37.282	6
+Villa El Salvador		AR	San Juan	-31.453	-68.404	6
+Višegrad		BA	Srpska	43.783	19.293	6
+Vila Cova		PT	Porto	41.324	-8.157	6
+Vijayanagar		IN	Gujarat	23.997	73.286	6
+Viqueque		TL	Viqueque	-8.857	126.365	6
+Villawood		AU	New South Wales	-33.884	150.980	6
+Villers-le-Bouillet		BE	Wallonia	50.577	5.259	6
+Villa de María		AR	Cordoba	-29.907	-63.723	6
+Villa Minetti		AR	Santa Fe	-28.622	-61.627	6
+Vīrapāndiyanpattanam		IN	Tamil Nadu	8.519	78.118	6
+Vila Nova da Telha		PT	Porto	41.257	-8.666	6
+Vila da Lixa		PT	Porto	41.323	-8.147	6
+Vĩnh Tường		VN	Phu Tho	21.216	105.512	6
+Vikramgad		IN	Maharashtra	19.797	73.095	6
+Villalonga		AR	Buenos Aires	-39.917	-62.619	6
+Villa Alta		MX	Tlaxcala	19.293	-98.401	6
+Vizzini		IT	Sicily	37.162	14.757	6
+Villa Park		US	California	33.814	-117.813	6
+Vicovu de Jos		RO	Suceava	47.900	25.733	6
+Vidigueira		PT	Beja	38.210	-7.801	6
+Villa General Belgrano		AR	Cordoba	-31.978	-64.556	6
+Villapinzón		CO	Cundinamarca	5.216	-73.595	6
+Višnjevac		HR	County of Osijek-Baranja	45.569	18.614	6
+Viriat		FR	Auvergne-Rhône-Alpes	46.255	5.216	6
+Vila Nova da Telha		PT	Porto	41.072	-8.641	6
+Vi		SE	Västernorrland	62.433	17.417	6
+Villa Ojo de Agua		AR	Santiago del Estero	-29.503	-63.695	6
+Villa di Briano		IT	Campania	41.000	14.161	6
+Villabona		ES	Basque Country	43.185	-2.053	6
+Vila Propício		BR	Goiás	-15.457	-48.889	6
+Vieira de Leiria		PT	Leiria	39.869	-8.932	6
+Villa de Acambay de Ruíz Castañeda		MX	México	19.956	-99.844	6
+Vishnëvogorsk		RU	Chelyabinsk	55.991	60.658	6
+Vitinia		IT	Lazio	41.791	12.408	6
+Viitasaari		FI	Central Finland	63.067	25.867	6
+Viişoara		RO	Cluj County	46.550	23.917	6
+Vine Grove		US	Kentucky	37.810	-85.981	6
+Villa de Cos		MX	Zacatecas	23.294	-102.347	6
+Vittel		FR	Grand Est	48.201	5.948	6
+Villa Emilio Carranza		MX	Veracruz	19.970	-96.612	6
+Vila do Bispo		PT	Faro	37.083	-8.911	6
+Villa Riva		DO	Duarte Province	19.181	-69.913	6
+Villa San Agustín		AR	San Juan	-30.635	-67.468	6
+Vinita		US	Oklahoma	36.639	-95.154	6
+Villeneuve-sur-Yonne		FR	Bourgogne-Franche-Comté	48.082	3.297	6
+Vigía del Fuerte		CO	Antioquia	6.589	-76.896	6
+Viken		SE	Skåne	56.151	12.574	6
+Villa Progreso		MX	Querétaro	20.642	-99.836	6
+Vicopisano		IT	Tuscany	43.693	10.584	6
+Villemur-sur-Tarn		FR	Occitanie	43.867	1.503	6
+Vieux-Montréal		CA	Quebec	45.506	-73.542	6
+Vilela		PT	Vila Real	41.225	-7.603	6
+Villmergen		CH	Aargau	47.350	8.248	5
+Viiala		FI	Pirkanmaa	61.210	23.767	5
+Villanueva del Ariscal		ES	Andalusia	37.396	-6.141	5
+Villamuriel de Cerrato		ES	Castille and León	41.949	-4.516	5
+Vilne		UA	Dnipropetrovsk	47.638	34.817	5
+Viscount Alexander Park		CA	Ontario	45.453	-75.631	5
+Villa de Arriaga		MX	San Luis Potosí	21.909	-101.382	5
+Vilppula		FI	Pirkanmaa	62.021	24.505	5
+Villas de Alcalá		MX	Nuevo León	25.915	-100.185	5
+Vielha		ES	Catalonia	42.702	0.796	5
+Vic-en-Bigorre		FR	Occitanie	43.387	0.055	5
+Villa Hernandarias		AR	Entre Rios	-31.231	-59.985	5
+Vitor Meireles		BR	Santa Catarina	-26.882	-49.835	5
+Vipiteno		IT	Trentino-Alto Adige	46.893	11.430	5
+Villa Unión		MX	Coahuila	28.222	-100.726	5
+Vidago		PT	Vila Real	41.640	-7.572	5
+Vintar		PH	Ilocos	18.228	120.647	5
+Viby		DK	Zealand	55.549	12.024	5
+Villa El Carmen		NI	Managua Department	11.980	-86.506	5
+Villanueva del Río y Minas		ES	Andalusia	37.655	-5.714	5
+Viherlaakso		FI	Uusimaa	60.229	24.741	5
+Vişeu de Jos		RO	Maramureş	47.726	24.366	5
+Villas de Irapuato		MX	Guanajuato	20.687	-101.405	5
+Villafranca de los Caballeros		ES	Castille-La Mancha	39.428	-3.361	5
+Vila Nova de Paiva		PT	Viseu	40.853	-7.728	5
+Villa Huidobro		AR	Cordoba	-34.838	-64.587	5
+Vinton		US	Iowa	42.169	-92.024	5
+Villa Union		MX	Coahuila	28.217	-100.717	5
+Villa de Leyva		CO	Boyacá	5.634	-73.524	5
+Vigneux-de-Bretagne		FR	Pays de la Loire	47.325	-1.737	5
+Villabé		FR	Île-de-France	48.589	2.451	5
+Villadose		IT	Veneto	45.072	11.899	5
+Villa Pigna		IT	The Marches	42.833	13.634	5
+Villennes-sur-Seine		FR	Île-de-France	48.941	1.991	5
+Villanueva del Trabuco		ES	Andalusia	37.028	-4.339	5
+Villanuova sul Clisi		IT	Lombardy	45.599	10.453	5
+Villa Raspa		IT	Abruzzo	42.455	14.185	5
+Vila Franca do Campo		PT	Azores	37.716	-25.432	5
+Vithal Udyognagar INA		IN	Gujarat	22.534	72.925	5
+Viişoara		RO	Neamț County	46.933	26.233	5
+Vila Meã		PT	Porto	41.251	-8.184	5
+Villa Berna		AR	Cordoba	-31.914	-64.732	5
+Vincendo		RE	Reunion	-21.371	55.670	5
+Vila Praia de Âncora		PT	Viana do Castelo	41.811	-8.853	5
+Violet		US	Louisiana	29.896	-89.898	5
+Viarmes		FR	Île-de-France	49.131	2.371	5
+Vilches		ES	Andalusia	38.207	-3.510	5
+Vias		FR	Occitanie	43.312	3.418	5
+Villanueva de la Torre		ES	Castille-La Mancha	40.582	-3.298	5
+Villa Juárez		MX	Aguascalientes	22.094	-102.070	5
+Vieirópolis		BR	Paraíba	-6.544	-38.278	5
+Vilafant		ES	Catalonia	42.247	2.938	5
+Villa Aglipay		PH	Central Luzon	15.466	120.453	5
+Vimy		FR	Hauts-de-France	50.372	2.810	5
+Viehofen		AT	Lower Austria	48.229	15.643	5
+Viadutos		BR	Rio Grande do Sul	-27.569	-52.020	5
+Vi		SE	Västernorrland	62.300	17.167	5
+Villages of Oriole		US	Florida	26.462	-80.153	5
+Vista Hermosa		PA	Panamá	9.115	-79.359	5
+Vidigulfo		IT	Lombardy	45.292	9.235	5
+Victoria		CO	Caldas Department	5.316	-74.911	5
+Vichte		BE	Flanders	50.839	3.401	5
+Vinderei		RO	Vaslui County	46.150	27.800	5
+Villa Cura Brochero		AR	Cordoba	-31.706	-65.019	5
+Vitry-en-Artois		FR	Hauts-de-France	50.327	2.980	5
+Villa Giardino		AR	Cordoba	-31.050	-64.497	5
+Vicente Dutra		BR	Rio Grande do Sul	-27.162	-53.405	5
+Villastellone		IT	Piedmont	44.922	7.744	5
+Villa Hidalgo		MX	Zacatecas	22.354	-101.713	5
+Vilshanka		UA	Kirovohrad	48.234	30.873	5
+Vic-le-Comte		FR	Auvergne-Rhône-Alpes	45.643	3.246	5
+Villars-les-Dombes		FR	Auvergne-Rhône-Alpes	46.002	5.032	5
+Villa Magna		MX	Michoacán	19.684	-101.327	5
+Vieux Fort		LC	Vieux-Fort	13.717	-60.950	5
+Villalba		PR	Villalba	18.127	-66.492	5
+Virgolândia		BR	Minas Gerais	-18.476	-42.307	5
+Visciano		IT	Campania	40.924	14.582	5
+Vingåker		SE	Södermanland	59.043	15.874	5
+Villamayor		ES	Castille and León	40.999	-5.696	5
+Villa d'Adda		IT	Lombardy	45.714	9.462	5
+Vievis		LT	Vilnius	54.773	24.811	5
+Victor Harbor		AU	South Australia	-35.550	138.622	5
+Vizovice		CZ	Zlín	49.223	17.855	5
+Village of ALAMRAH		YE	Ta‘izz	13.743	43.730	4
+Villa Licenciado Jesús Terán (Calvillito)		MX	Aguascalientes	21.825	-102.188	4
+Vila do Maio		CV	Maio	15.138	-23.212	4
+Villa Emiliano Zapata		MX	Veracruz	19.364	-96.658	4
+Villanova		IT	Veneto	45.489	11.975	4
+Vilonia		US	Arkansas	35.084	-92.208	4
+Viitivka		UA	Vinnytsia	48.423	29.545	4
+Villers-le-Lac		FR	Bourgogne-Franche-Comté	47.063	6.667	4
+Villanueva de Algaidas		ES	Andalusia	37.184	-4.450	4
+Vila Maria		BR	Rio Grande do Sul	-28.535	-52.154	4
+Vizcachane		PE	Arequipa	-15.809	-71.201	4
+Villerest		FR	Auvergne-Rhône-Alpes	45.995	4.035	4
+Vila Nova de Milfontes		PT	Beja	37.724	-8.783	4
+Villaverla		IT	Veneto	45.649	11.492	4
+Vila Verde		PT	Braga	41.647	-8.437	4
+Vijfhuizen		NL	North Holland	52.351	4.678	4
+Vitina		BA	Federation of B&H	43.237	17.484	4
+VII kaupunginosa		FI	Southwest Finland	60.451	22.259	4
+Vivegnis		BE	Wallonia	50.692	5.648	4
+Viroqua		US	Wisconsin	43.557	-90.889	4
+Villa Rosa		IT	Abruzzo	42.851	13.920	4
+Villeneuve		CH	Vaud	46.399	6.927	4
+Villas de la Loma		MX	Michoacán	19.690	-101.299	4
+Vignanello		IT	Lazio	42.379	12.278	4
+Vieques		PR	Loíza	18.425	-65.833	4
+Vickers Park		CA	Ontario	48.375	-89.261	4
+Victoria		RO	Iași County	47.283	27.583	4
+Videbæk		DK	Central Jutland	56.088	8.629	4
+Vila Chã		PT	Aveiro	40.867	-8.467	4
+Villard-de-Lans		FR	Auvergne-Rhône-Alpes	45.072	5.556	4
+Vistahermosa		CO	Meta Department	3.124	-73.752	4
+Villa Jiménez		MX	Michoacán	19.923	-101.747	4
+Vierkirchen		DE	Bavaria	48.367	11.467	4
+Vila Boa		BR	Goiás	-15.038	-47.059	4
+Vizantea-Mânăstirească		RO	Vrancea	45.983	26.783	4
+Villa de Don Fadrique		ES	Castille-La Mancha	39.615	-3.219	4
+Victory Heights		CA	British Columbia	49.235	-122.900	4
+Vilarinho		PT	Porto	41.360	-8.331	4
+Villarosa		IT	Sicily	37.588	14.171	4
+Villahermosa		CO	Tolima Department	5.031	-75.116	4
+Vighignolo		IT	Lombardy	45.495	9.043	4
+Vihiers		FR	Pays de la Loire	47.146	-0.535	4
+Vidalia		US	Louisiana	31.565	-91.426	4
+Villanova Mondovì		IT	Piedmont	44.348	7.768	4
+Viga		PH	Bicol Region	13.872	124.309	4
+Villa Alhué		CL	Santiago Metropolitan	-34.033	-71.100	4
+Villares de la Reina		ES	Castille and León	41.008	-5.649	4
+Vineland		CA	Ontario	43.151	-79.394	4
+Vijes		CO	Valle del Cauca Department	3.699	-76.442	4
+Vizela		PT	Porto	41.382	-8.249	4
+Vito		MX	Hidalgo	19.990	-99.199	4
+Villa Basilio Nievas		AR	San Juan	-31.550	-68.733	4
+Viejo Daan Banua		PH	Western Visayas	10.904	123.060	4
+Villas de la Laguna		MX	México	19.836	-99.090	4
+Vila Frescainha		PT	Braga	41.538	-8.640	4
+Villa General Guemes		AR	Formosa	-24.755	-59.489	4
+Villalonga		ES	Valencia	38.886	-0.208	4
+Villers-Bretonneux		FR	Hauts-de-France	49.868	2.517	4
+Vinslöv		SE	Skåne	56.100	13.917	4
+Vinslöv	Vinsloev	SE	Skåne	56.100	13.917	4
+Villa Paranacito		AR	Entre Rios	-33.714	-58.658	4
+Villachuato		MX	Michoacán	20.148	-101.634	4
+Villeneuve-de-la-Raho		FR	Occitanie	42.637	2.917	4
+Vimoutiers		FR	Normandy	48.928	0.198	4
+Villiers-sur-Orge		FR	Île-de-France	48.660	2.300	4
+Villamalea		ES	Castille-La Mancha	39.367	-1.583	4
+Villa Madero		MX	Campeche	19.528	-90.699	4
+Victoria de Cortazar		MX	Guanajuato	20.335	-101.032	4
+Village Shires		US	Pennsylvania	40.203	-74.970	4
+Viator		ES	Andalusia	36.890	-2.427	4
+Victoria		RO	Brăila County	44.817	27.617	4
+Vila Nova/Lombo Tanque		CV	São Vicente	16.888	-24.983	4
+Villar Perosa		IT	Piedmont	44.918	7.248	4
+Villedieu-les-Poêles		FR	Normandy	48.833	-1.217	4
+Vigarano Mainarda		IT	Emilia-Romagna	44.841	11.494	4
+Vigone		IT	Piedmont	44.842	7.498	4
+Vidoši		BA	Federation of B&H	43.771	17.028	4
+Vila Nova De Cacela		PT	Faro	37.174	-7.532	4
+Viişoara		RO	Vaslui County	46.383	27.883	4
+Village Green		US	New York	43.133	-76.313	4
+Villa Isabela		DO	Puerto Plata	19.816	-71.061	4
+Villenoy		FR	Île-de-France	48.941	2.860	4
+Villa Guerrero		MX	Jalisco	21.983	-103.595	4
+Vila Nova do Sul		BR	Rio Grande do Sul	-30.344	-53.883	4
+Vietri sul Mare		IT	Campania	40.670	14.727	4
+Villa Rosario		PA	Panamá Oeste Province	8.780	-79.874	4
+Vitim		RU	Sakha	59.443	112.570	4
+Vicksville		KY		19.378	-81.416	4
+Villa Victoria		MX	México	19.440	-99.996	4
+Vinay		FR	Auvergne-Rhône-Alpes	45.208	5.406	4
+Violetbank D		ZA	Mpumalanga	-24.737	31.016	4
+Virmond		BR	Paraná	-25.381	-52.199	4
+Villanueva de Gállego		ES	Aragon	41.769	-0.824	4
+VII Dwór		PL	Pomerania	54.393	18.574	4
+Villamediana de Iregua		ES	La Rioja	42.427	-2.419	4
+Vic-Fezensac		FR	Occitanie	43.759	0.303	4
+Villafranca de Córdoba		ES	Andalusia	37.963	-4.545	4
+Villanova d'Asti		IT	Piedmont	44.943	7.937	4
+Villamanrique de la Condesa		ES	Andalusia	37.245	-6.307	4
+Vienna		US	Georgia	32.092	-83.795	4
+Vildbjerg		DK	Central Jutland	56.200	8.767	4
+Villareal		PH	Eastern Visayas	11.566	124.928	4
+Vistas del Maguey [Fraccionamiento]		MX	Jalisco	20.528	-102.523	4
+Vine Hill		US	California	38.009	-122.096	4
+Viken		SE	Västerbotten	64.726	20.915	4
+Viuz-en-Sallaz		FR	Auvergne-Rhône-Alpes	46.147	6.408	4
+Vizbegovo		MK	Grad Skopje	42.036	21.409	4
+Vicchio		IT	Tuscany	43.934	11.460	4
+Villaputzu		IT	Sardinia	39.441	9.576	4
+Villa de la Paz		MX	San Luis Potosí	23.676	-100.712	4
+Villafranca del Bierzo		ES	Castille and León	42.606	-6.811	4
+Villaggio Snia		IT	Piedmont	45.120	7.710	4
+Violaines		FR	Hauts-de-France	50.542	2.789	4
+Villanueva		CO	Santander Department	6.672	-73.174	4
+Villefranche-de-Lauragais		FR	Occitanie	43.400	1.717	4
+Viskafors		SE	Västra Götaland	57.629	12.849	4
+Vieiras		BR	Minas Gerais	-20.866	-42.244	4
+Vichadero		UY	Rivera Department	-31.778	-54.692	4
+Viereth-Trunstadt		DE	Bavaria	49.922	10.777	4
+Villanueva de Alcardete		ES	Castille-La Mancha	39.673	-3.014	4
+Vila Flores		BR	Rio Grande do Sul	-28.863	-51.533	4
+Vista Serrana		BR	Paraíba	-6.738	-37.567	4
+Villar del Arzobispo		ES	Valencia	39.733	-0.817	4
+Vivian		US	Louisiana	32.872	-93.987	4
+Vicovaro		IT	Lazio	42.019	12.900	4
+Villa URBI del Rey		MX	México	19.841	-99.257	4
+Viviers		FR	Auvergne-Rhône-Alpes	44.483	4.689	4
+Viesca		MX	Coahuila	25.339	-102.805	4
+Villeneuve-lès-Béziers		FR	Occitanie	43.315	3.280	4
+Villa General Mitre		AR	Santiago del Estero	-29.142	-62.655	4
+Viškovo		HR	Primorje-Gorski Kotar	45.376	14.384	4
+Vipereşti		RO	Buzău County	45.233	26.467	4
+Villa d'Agri		IT	Basilicate	40.354	15.828	4
+Vilya		RU	Nizhny Novgorod Oblast	55.246	42.209	4
+Villanueva del Fresno		ES	Extremadura	38.376	-7.168	4
+Vilhelmina		SE	Västerbotten	64.624	16.656	4
+Villa Don Bosco		AR	San Juan	-31.553	-68.339	4
+Villers-Semeuse		FR	Grand Est	49.742	4.747	4
+Vigonovo		IT	Veneto	45.387	12.006	4
+Villa Atuel		AR	Mendoza	-34.830	-67.923	4
+Vieillevigne		FR	Pays de la Loire	46.972	-1.434	4
+Vila Velha de Ródão		PT	Castelo Branco	39.656	-7.677	4
+Vidor		IT	Veneto	45.867	12.045	4
+Vila Nova		CV	Praia	14.933	-23.511	4
+Vista Hermosa		MX	Jalisco	19.693	-103.340	3
+Villa del Rosario		AR	Entre Rios	-30.796	-57.912	3
+Villa Juárez		MX	San Luis Potosí	22.326	-100.267	3
+Vila de Rei		PT	Castelo Branco	39.676	-8.146	3
+Villafranca Padovana		IT	Veneto	45.492	11.793	3
+Ville Haute		LU	Luxembourg	49.612	6.126	3
+Villeneuve		FR	Provence-Alpes-Côte d'Azur	44.945	6.565	3
+Viktringer Vorstadt		AT	Carinthia	46.618	14.309	3
+Villaescusa		ES	Cantabria	42.963	-4.167	3
+Villasana de Mena		ES	Castille and León	43.100	-3.283	3
+Visthá		MX	Querétaro	20.447	-99.977	3
+Vir		SI	Municipality of Domžale	46.153	14.607	3
+Villa Santiago		MX	Morelos	18.980	-99.185	3
+Virden		US	Illinois	39.501	-89.768	3
+Villalba del Alcor		ES	Andalusia	37.397	-6.475	3
+Victor Verster		ZA	Western Cape	-33.841	18.999	3
+Vineyards		US	Florida	26.224	-81.728	3
+Viewegs Garten		DE	Lower Saxony	52.258	10.538	3
+Vilkhivtsi		UA	Zakarpattia	48.107	23.748	3
+Villanueva de la Reina		ES	Andalusia	38.004	-3.916	3
+Vintilă Vodă		RO	Buzău County	45.467	26.717	3
+Viry		FR	Auvergne-Rhône-Alpes	46.113	6.038	3
+Vivier-au-Court		FR	Grand Est	49.733	4.829	3
+Villanueva del Rosario		ES	Andalusia	36.997	-4.365	3
+Vinton		US	Louisiana	30.191	-93.581	3
+Vieremä		FI	North Savo	63.750	27.017	3
+Vieremä	Vieremae	FI	North Savo	63.750	27.017	3
+Villavieja		ES	Valencia	39.850	-0.183	3
+Villaines-la-Juhel		FR	Pays de la Loire	48.345	-0.280	3
+Vişina		RO	Olt	43.867	24.450	3
+Villeneuve		FR	Provence-Alpes-Côte d'Azur	43.894	5.863	3
+Villaviciosa de Córdoba		ES	Andalusia	38.083	-5.017	3
+Villa Aldama		MX	Veracruz	19.649	-97.223	3
+Villarejo de Órbigo		ES	Castille and León	42.446	-5.905	3
+Vinon-sur-Verdon		FR	Provence-Alpes-Côte d'Azur	43.725	5.812	3
+Vihanti		FI	North Ostrobothnia	64.485	24.992	3
+Village-Neuf		FR	Grand Est	47.607	7.570	3
+Vigliano-Bettolino		IT	Lombardy	45.433	9.344	3
+Villaba		PH	Eastern Visayas	11.213	124.392	3
+Vissenbjerg		DK	South Denmark	55.385	10.138	3
+Vitória das Missões		BR	Rio Grande do Sul	-28.351	-54.496	3
+Vinogradnyy		RU	Krasnodar Krai	45.056	37.321	3
+Villafranca Piemonte		IT	Piedmont	44.788	7.508	3
+Vikersund		NO	Buskerud	59.968	9.991	3
+Vicksburg		US	Michigan	42.120	-85.533	3
+Villingendorf		DE	Baden-Wurttemberg	48.200	8.583	3
+Vișeu de Mijloc		RO	Maramureş	47.716	24.407	3
+Villa Bartolomea		IT	Veneto	45.155	11.354	3
+Village Sodesucre		CI	Savanes District	9.606	-5.279	3
+Vindinge		DK	Zealand	55.623	12.139	3
+Vilkhivtsi-Lazy		UA	Zakarpattia	48.128	23.692	3
+Vităneşti		RO	Teleorman County	44.000	25.417	3
+Vicente Guerrero		MX	Campeche	19.579	-89.602	3
+Vineyard		US	Utah	40.297	-111.747	3
+Viile Satu Mare		RO	Satu Mare County	47.667	22.950	3
+Vila Flor		BR	Rio Grande do Norte	-6.314	-35.077	3
+Vila dos Remédios		BR	Pernambuco	-3.842	-32.411	3
+Vincentia		AU	New South Wales	-35.068	150.675	3
+Villelaure		FR	Provence-Alpes-Côte d'Azur	43.711	5.434	3
+Villamassargia		IT	Sardinia	39.275	8.641	3
+Vizzolo Predabissi		IT	Lombardy	45.356	9.348	3
+Vieux-Thann		FR	Grand Est	47.804	7.121	3
+Virden		CA	Manitoba	49.851	-100.933	3
+Villa Tapia		DO	Hermanas Mirabal	19.301	-70.422	3
+Vințu de Jos		RO	Alba County	45.995	23.486	3
+Virklund		DK	Central Jutland	56.132	9.556	3
+Vicarello		IT	Tuscany	43.612	10.465	3
+Vinderup		DK	Central Jutland	56.482	8.780	3
+Villamar		MX	Michoacán	20.020	-102.596	3
+Viggiù		IT	Lombardy	45.871	8.909	3
+Villa de Almoloya de Juárez		MX	México	19.370	-99.759	3
+Villarrica		CO	Tolima Department	3.935	-74.600	3
+Villafrati		IT	Sicily	37.906	13.485	3
+Villarta de San Juan		ES	Castille-La Mancha	39.238	-3.423	3
+Villafranca in Lunigiana		IT	Tuscany	44.298	9.953	3
+Vista Hermosa		PA	Coclé	8.527	-80.375	3
+Vivonne		FR	New Aquitaine	46.430	0.264	3
+Vilkhovets		UA	Cherkasy	49.036	30.888	3
+Vir		HR	Zadar	44.303	15.085	3
+Villers-Bocage		FR	Normandy	49.080	-0.654	3
+Vīznah		IR	Gilan Province	38.259	48.878	3
+Villarpando		DO	Azua Province	18.659	-71.039	3
+Villaconejos		ES	Madrid	40.101	-3.483	3
+Villasmundo		IT	Sicily	37.251	15.091	3
+Vĩnh Lộc		VN	Hà Tĩnh Province	18.449	105.721	3
+Villa Juárez		MX	Nayarit	21.689	-105.390	3
+Villasimius		IT	Sardinia	39.145	9.518	3
+Virginia Water		GB	England	51.403	-0.567	3
+Vitigudino		ES	Castille and León	41.009	-6.434	3
+Vilshana		UA	Cherkasy	49.217	31.218	3
+Višňové		SK	Žilina Region	49.161	18.784	3
+Viso del Marqués		ES	Castille-La Mancha	38.522	-3.563	3
+Villa Trinidad		AR	Santa Fe	-30.215	-61.876	3
+Villemoustaussou		FR	Occitanie	43.253	2.364	3
+Virgil		CA	Ontario	43.217	-79.133	3
+Vila Nova do Piauí		BR	Piauí	-7.136	-40.940	3
+Villanterio		IT	Lombardy	45.218	9.361	3
+Vista Santa Rosa		US	California	33.628	-116.218	3
+Viligili		MV	Gaafu Alif Atoll	0.759	73.433	3
+Vik		NO	Vestland	61.057	6.578	3
+Villarrubia		ES	Andalusia	37.850	-4.900	3
+Viguzzolo		IT	Piedmont	44.906	8.920	3
+Victoria		HN	Yoro Department	15.504	-87.826	3
+Victor Vlad Delamarina		RO	Timiș County	45.641	21.893	3
+Villa Emiliano Zapata		MX	Jalisco	20.166	-102.992	3
+Vista Alegre Norte		AR	Neuquen	-38.734	-68.171	3
+Villarrubia de Santiago		ES	Castille-La Mancha	39.986	-3.369	3
+Villa Constitución		UY	Salto Department	-31.069	-57.849	3
+Vinchina		AR	La Rioja	-28.760	-68.207	3
+Ville-Marie		CA	Quebec	47.333	-79.433	3
+Villa del Dique		AR	Cordoba	-32.176	-64.457	3
+Vilamoura		PT	Faro	37.087	-8.117	3
+Vişani		RO	Brăila County	45.150	27.283	3
+Viničné		SK	Bratislava Region	48.272	17.302	3
+Virje		HR	Koprivnica-Križevci	46.067	16.990	3
+Villa Ygatimí		PY	Canindeyú	-24.124	-55.644	3
+Villa Hidalgo		MX	San Luis Potosí	22.450	-100.678	3
+Villamayor de Gállego		ES	Aragon	41.686	-0.772	3
+Vighizzolo		IT	Lombardy	45.435	10.355	3
+Virolahti		FI	Kymenlaakso	60.517	27.683	3
+Villa Mugueta		AR	Santa Fe	-33.311	-61.055	3
+Villamar		IT	Sardinia	39.619	8.959	3
+Violí Charáki		GR	Crete	35.359	24.439	3
+Vista Gaúcha		BR	Rio Grande do Sul	-27.289	-53.703	3
+Victor Graeff		BR	Rio Grande do Sul	-28.562	-52.747	3
+Villafranca		ES	Navarre	42.279	-1.746	3
+Vila Chã de Ourique		PT	Santarém	39.172	-8.767	3
+Villamayor de Santiago		ES	Castille-La Mancha	39.731	-2.924	3
+Virginal-Samme		BE	Wallonia	50.640	4.206	3
+Vic-la-Gardiole		FR	Occitanie	43.491	3.797	3
+Victor		US	New York	42.983	-77.409	3
+Villarosa		PH	Cordillera	15.550	120.750	3
+Villevêque		FR	Pays de la Loire	47.561	-0.424	3
+Villa Díaz Ordaz		MX	Oaxaca	16.996	-96.433	3
+Villány		HU	Baranya	45.869	18.454	3
+Villavieja		CO	Huila Department	3.221	-75.219	3
+Victoria		PH	Eastern Visayas	12.447	124.311	3
+Vista Alegre		PH	Western Visayas	9.998	122.766	3
+Vibraye		FR	Pays de la Loire	48.060	0.735	3
+Viimsi		EE	Harjumaa	59.505	24.848	3
+Villa del Carmen		UY	Durazno Department	-33.239	-56.009	3
+Viļāni		LV	Rēzekne Municipality	56.553	26.924	3
+Villenauxe-la-Grande		FR	Grand Est	48.583	3.550	3
+Villeneuve-de-Berg		FR	Auvergne-Rhône-Alpes	44.557	4.502	3
+Villelongue-de-la-Salanque		FR	Occitanie	42.727	2.982	3
+Villeneuve-la-Guyard		FR	Bourgogne-Franche-Comté	48.341	3.062	3
+Villa Atamisqui		AR	Santiago del Estero	-28.496	-63.817	3
+Villano Beach		US	Florida	29.939	-81.302	3
+Vinstra		NO	Innlandet	61.595	9.751	3
+Vitomireşti		RO	Olt	44.867	24.400	3
+Vista Alegre		BR	Rio Grande do Sul	-27.367	-53.490	3
+Virginia		IE	Ulster	53.834	-7.076	3
+Villa Ridge		US	Missouri	38.473	-90.887	3
+Vieux-Charmont		FR	Bourgogne-Franche-Comté	47.522	6.837	3
+Villers-sur-Mer		FR	Normandy	49.323	0.000	3
+Victoria West		CA	Manitoba	49.898	-97.014	3
+Vimpeli		FI	South Ostrobothnia	63.162	23.819	3
+Villanueva de la Fuente		ES	Castille-La Mancha	38.695	-2.696	3
+Villa Nicolás Bravo		MX	Guerrero	18.215	-100.549	3
+Villanueva		PH	Ilocos	15.798	120.547	3
+Villiers-Saint-Fréderic		FR	Île-de-France	48.817	1.883	3
+Villagrande Strisaili		IT	Sardinia	39.959	9.509	3
+Vinalesa		ES	Valencia	39.533	-0.367	3
+Virginia		HN	Lempira Department	14.017	-88.567	3
+Victoria		MX	Guanajuato	21.212	-100.217	3
+Vila Cova		PT	Braga	41.551	-8.716	3
+Vicari		IT	Sicily	37.824	13.569	3
+Villefranche-sur-Cher		FR	Centre-Val de Loire	47.300	1.767	3
+Villa de las Rosas		AR	Cordoba	-31.947	-65.052	3
+Vizal Santo Niño		PH	Central Luzon	15.029	120.905	3
+Villa Valeria		AR	Cordoba	-34.341	-64.921	3
+Vilafranca de Bonany		ES	Balearic Islands	39.569	3.088	3
+Viehhausen		AT	Salzburg	47.783	12.983	3
+Vília		GR	Attica	38.167	23.337	3
+Viñas del Sol		MX	Baja California	32.627	-115.547	3
+Villa Hidalgo		MX	Chiapas	16.305	-93.155	3
+Vila Assis		BR	Rio Grande do Norte	-5.238	-35.586	2
+Villars-sur-Ollon		CH	Vaud	46.298	7.056	2
+Villeveyrac		FR	Occitanie	43.501	3.606	2
+Vidardo		IT	Lombardy	45.257	9.402	2
+Villasequilla de Yepes		ES	Castille-La Mancha	39.876	-3.731	2
+Villa Grove		US	Illinois	39.863	-88.162	2
+Villa de Ramos		MX	San Luis Potosí	22.830	-101.911	2
+Vittoriosa		MT	Il-Birgu	35.892	14.518	2
+Virginia Gardens		US	Florida	25.810	-80.302	2
+Vigo		PH	Mimaropa	13.827	120.179	2
+Viscri		RO	Brașov County	46.055	25.094	2
+Villa Chalcatongo de Hidalgo		MX	Oaxaca	17.032	-97.571	2
+Villa Morelos		MX	Michoacán	20.004	-101.413	2
+Vilgertshofen		DE	Bavaria	47.950	10.917	2
+Vinerea		RO	Alba County	45.886	23.353	2
+Villahermosa		PH	Bicol Region	13.046	123.713	2
+Villahermosa		ES	Castille-La Mancha	38.750	-2.871	2
+Villa Pedergnano		IT	Lombardy	45.585	9.994	2
+Villamor		PH	Soccsksargen	6.704	124.520	2
+Vilsheim		DE	Bavaria	48.449	12.107	2
+Vindeln		SE	Västerbotten	64.202	19.719	2
+Violetville		US	Maryland	39.268	-76.674	2
+Vitry-sur-Orne		FR	Grand Est	49.266	6.111	2
+Villedieu-sur-Indre		FR	Centre-Val de Loire	46.846	1.540	2
+Vistino		RU	Leningradskaya Oblast'	59.776	28.477	2
+Viggiano		IT	Basilicate	40.342	15.900	2
+Villa de Guadalupe		MX	Durango	25.514	-103.489	2
+Vişineşti		RO	Dâmbovița County	45.100	25.550	2
+Villahermosa Yaluma		MX	Chiapas	16.334	-92.078	2
+Villanova Monteleone		IT	Sardinia	40.503	8.471	2
+Villatobas		ES	Castille-La Mancha	39.902	-3.324	2
+Vindeby		DK	South Denmark	55.045	10.613	2
+Vipperød		DK	Zealand	55.668	11.740	2
+Villebarou		FR	Centre-Val de Loire	47.623	1.323	2
+Vinkeveen		NL	Utrecht	52.215	4.934	2
+Vikingstad		SE	Östergötland	58.383	15.432	2
+Villeneuve-Saint-Germain		FR	Hauts-de-France	49.380	3.360	2
+Vizal San Pablo		PH	Central Luzon	15.062	120.900	2
+Villa del Conte		IT	Veneto	45.585	11.859	2
+Vincent		AU	Queensland	-19.283	146.765	2
+Viesville		BE	Wallonia	50.491	4.409	2
+Villa Florida		PY	Misiones Department	-26.411	-57.121	2
+Villar Dora		IT	Piedmont	45.115	7.384	2
+Villeneuve-de-Marsan		FR	New Aquitaine	43.893	-0.307	2
+Vista Heights		CA	Alberta	51.074	-114.014	2
+Vita-Lytovska		UA	Kyiv City	50.326	30.551	2
+Viişoara		RO	Botoșani County	48.167	26.733	2
+Villa Nueva		HN	Francisco Morazán Department	14.032	-87.141	2
+Victoria		NZ	Bay of Plenty	-38.142	176.251	2
+Vilkija		LT	Kaunas	55.046	23.586	2
+Villafranca d'Asti		IT	Piedmont	44.915	8.027	2
+Villablanca		ES	Andalusia	37.302	-7.344	2
+Vintrosa		SE	Örebro	59.250	14.950	2
+Villar del Rey		ES	Extremadura	39.133	-6.848	2
+Villanova		IT	Emilia-Romagna	44.500	11.431	2
+Vitănești		RO	Olt	44.527	24.696	2
+Villaspeciosa		IT	Sardinia	39.311	8.926	2
+Villers-Outréaux		FR	Hauts-de-France	50.036	3.299	2
+Villaz		FR	Auvergne-Rhône-Alpes	45.951	6.194	2
+Victoria		GD	Saint Mark Parish	12.190	-61.707	2
+Villa Isla		PH	Central Luzon	15.770	120.867	2
+Vieux-Berquin		FR	Hauts-de-France	50.695	2.644	2
+Viişoara		RO	Teleorman County	43.783	25.167	2
+Viriato		PH	Eastern Visayas	12.290	124.353	2
+Villedieu-la-Blouère		FR	Pays de la Loire	47.147	-1.063	2
+Vizarrón de Montes		MX	Querétaro	20.832	-99.720	2
+Villafranca del Cid		ES	Valencia	40.429	-0.258	2
+Vignacourt		FR	Hauts-de-France	50.012	2.197	2
+Viernau		DE	Thuringia	50.662	10.558	2
+Vianden		LU	Vianden	49.935	6.209	2
+Vinnitsy		RU	Leningradskaya Oblast'	60.629	34.773	2
+Villa de García Márquez		MX	Jalisco	20.431	-102.495	2
+Vilablareix		ES	Catalonia	41.957	2.774	2
+Villa		IT	Lombardy	46.204	10.134	2
+Villa Raverio		IT	Lombardy	45.692	9.262	2
+Vieselbach		DE	Thuringia	50.999	11.145	2
+Vincey		FR	Grand Est	48.337	6.331	2
+Villanova d'Albenga		IT	Liguria	44.047	8.143	2
+Vișina Nouă		RO	Olt	43.874	24.418	2
+Villanueva de la Jara		ES	Castille-La Mancha	39.433	-1.933	2
+Villa Bustos		AR	La Rioja	-29.286	-67.021	2
+Virginia		AU	Queensland	-27.383	153.067	2
+Vintileasca		RO	Vrancea	45.608	26.706	2
+Vinassan		FR	Occitanie	43.204	3.075	2
+Villa Manzano		AR	Rio Negro	-38.681	-68.216	2
+Villa Musone		IT	The Marches	43.446	13.603	2
+Villa Santina		IT	Friuli Venezia Giulia	46.414	12.924	2
+Villarrasa		ES	Andalusia	37.388	-6.606	2
+Vita		IT	Sicily	37.869	12.828	2
+Vinařice		CZ	Central Bohemia	50.176	14.091	2
+Vicoforte		IT	Piedmont	44.364	7.863	2
+Villarbasse		IT	Piedmont	45.045	7.468	2
+Viljakkala		FI	Pirkanmaa	61.706	23.267	2
+Villadecanes		ES	Castille and León	42.580	-6.760	2
+Vincent		US	Alabama	33.385	-86.412	2
+Vineyard Haven		US	Massachusetts	41.454	-70.601	2
+Victory Lakes		US	New Jersey	39.633	-74.966	2
+Viforâta		RO	Dâmbovița County	44.960	25.458	2
+Villefranque		FR	New Aquitaine	43.437	-1.453	2
+Villeneuve		FR	Occitanie	44.437	2.031	2
+Vista Center		US	New Jersey	40.159	-74.318	2
+Vigrestad		NO	Rogaland	58.571	5.682	2
+Virginia		AU	Northern Territory	-12.519	131.028	2
+Villa Potenza		IT	The Marches	43.321	13.426	2
+Villa Ascasubi		AR	Cordoba	-32.163	-63.892	2
+Vila Lângaro		BR	Rio Grande do Sul	-28.107	-52.144	2
+Vilufushi		MV	Thaa Atholhu	2.503	73.309	2
+Villapiana Lido		IT	Calabria	39.812	16.488	2
+Villanova		IT	Emilia-Romagna	44.448	12.050	2
+Vilar de Figos		PT	Braga	41.476	-8.654	2
+Vikýřovice		CZ	Olomouc Region	49.978	17.012	2
+Vivy		FR	Pays de la Loire	47.326	-0.056	2
+Villalón de Campos		ES	Castille and León	42.100	-5.034	2
+Villa San Giuseppe		IT	The Marches	42.869	13.745	2
+Villapark		NL	North Brabant	51.441	5.494	2
+Vieux-Genappe		BE	Wallonia	50.608	4.441	2
+Villa Lagarina		IT	Trentino-Alto Adige	45.918	11.033	2
+Villanueva de la Vera		ES	Extremadura	40.130	-5.463	2
+Villa Burruyacú		AR	Tucuman	-26.500	-64.744	2
+Villar Focchiardo		IT	Piedmont	45.112	7.238	2
+Vireux-Wallerand		FR	Grand Est	50.082	4.730	2
+Višnjićevo		RS	Vojvodina	44.967	19.290	2
+Viga		PH	Eastern Visayas	12.516	125.053	2
+Victoria		SV	Cabanas	13.950	-88.633	2
+Villers-sous-Saint-Leu		FR	Hauts-de-France	49.212	2.395	2
+Vicente Guerrero		MX	Chiapas	16.680	-93.261	2
+Villaggio Leumann		IT	Piedmont	45.071	7.560	2
+Vicente Guerrero		MX	Chiapas	16.439	-92.712	2
+Vieil-Aklodj		CI	Lagunes District	5.419	-4.352	2
+Villa Ceccolini		IT	The Marches	43.865	12.836	2
+Vigarano Pieve		IT	Emilia-Romagna	44.861	11.509	2
+Viganò		IT	Lombardy	45.725	9.325	2
+Vitorchiano		IT	Lazio	42.466	12.172	2
+Vilaflor		ES	Canary Islands	28.156	-16.636	2
+Villaggio del Pino-Le Ginestre		IT	Sicily	37.583	15.004	2
+Vignole Borbera		IT	Piedmont	44.708	8.890	2
+Vinton		US	Texas	31.951	-106.602	2
+Viry-Noureuil		FR	Hauts-de-France	49.632	3.243	2
+Vitulano		IT	Campania	41.174	14.648	2
+Victor		US	Idaho	43.603	-111.111	2
+Vigolzone		IT	Emilia-Romagna	44.914	9.669	2
+Vista Alegre Sur		AR	Neuquen	-38.773	-68.135	2
+Villas Fundadores [Fraccionamiento]		MX	Querétaro	20.378	-99.909	2
+Viöl		DE	Schleswig-Holstein	54.571	9.180	2
+Vioño		ES	Cantabria	43.364	-3.969	2
+Viekšniai		LT	Telsiai	56.236	22.517	2
+Villa Independencia		AR	San Juan	-31.625	-68.314	2
+Vic-sur-Cère		FR	Auvergne-Rhône-Alpes	44.980	2.625	2
+Villa d'Ogna		IT	Lombardy	45.905	9.931	2
+Villa Domínguez		AR	Entre Rios	-31.986	-58.962	2
+Villa Rumipal		AR	Cordoba	-32.189	-64.479	2
+Villa Ciambra		IT	Sicily	38.061	13.320	2
+Villa de Santiago Chazumba		MX	Oaxaca	18.189	-97.680	2
+Vignoux-sur-Barangeon		FR	Centre-Val de Loire	47.201	2.173	2
+Villadiego		ES	Castille and León	42.516	-4.010	2
+Villamanta		ES	Madrid	40.299	-4.109	2
+Viloco		BO	La Paz Department	-16.950	-67.550	2
+Viane		BE	Flanders	50.742	3.925	2
+Ville-sur-Haine		BE	Wallonia	50.477	4.064	2
+Vinita Park		US	Missouri	38.690	-90.343	2
+Vietri di Potenza		IT	Basilicate	40.600	15.508	2
+Villers-l'Évêque		BE	Wallonia	50.705	5.440	2
+Vilkhivka		UA	Zakarpattia	48.265	23.067	2
+Villa Sola de Vega		MX	Oaxaca	16.518	-96.978	2
+Villa Hidalgo Yalálag		MX	Oaxaca	17.185	-96.179	2
+Visegrád		HU	Pest County	47.785	18.971	2
+Villar del Olmo		ES	Madrid	40.335	-3.234	2
+Vireux-Molhain		FR	Grand Est	50.079	4.724	2
+Villandro - Villanders		IT	Trentino-Alto Adige	46.631	11.537	2
+Vinça		FR	Occitanie	42.645	2.528	2
+Vic-sur-Aisne		FR	Hauts-de-France	49.406	3.112	2
+Villa Iris		AR	Buenos Aires	-38.172	-63.236	2
+Viçosa		BR	Rio Grande do Norte	-5.994	-37.944	2
+Villair-Amerique		IT	Aosta Valley	45.748	7.390	2
+Vitry-aux-Loges		FR	Centre-Val de Loire	47.933	2.267	2
+Villers-Écalles		FR	Normandy	49.541	0.919	2
+Vislanda		SE	Kronoberg	56.783	14.450	2
+Village of the Branch		US	New York	40.856	-73.187	2
+Virginia		AU	South Australia	-34.666	138.560	2
+Vilnius Quarter		UA	Kyiv Oblast	51.529	30.754	2
+Vişniovca		MD	Cantemir	46.333	28.448	2
+Vilaión		ES	Asturias	43.449	-6.705	2
+Viana de Cega		ES	Castille and León	41.529	-4.752	2
+Vitória Brasil		BR	São Paulo	-20.197	-50.484	2
+Viečiūnai		LT	Alytus	54.055	24.055	2
+Vittsjö		SE	Skåne	56.344	13.661	2
+Vittsjö	Vittsjoe	SE	Skåne	56.344	13.661	2
+Vigolo Vattaro		IT	Trentino-Alto Adige	46.005	11.198	2
+Vishnyakovskiye Dachi		RU	Moscow Oblast	55.765	38.133	2
+Vipava		SI	Municipality of Vipava	45.846	13.962	2
+Virserum		SE	Kalmar	57.317	15.583	2
+Villeneuve-le-Comte		FR	Île-de-France	48.814	2.830	2
+Villevaudé		FR	Île-de-France	48.918	2.652	2
+Villa San Pietro		IT	Sardinia	39.036	8.997	2
+Vishennoye		UA	Crimea	45.145	34.597	2
+Villaturiel		ES	Castille and León	42.518	-5.486	2
+Villié-Morgon		FR	Auvergne-Rhône-Alpes	46.162	4.681	2
+Visano		IT	Lombardy	45.317	10.371	2
+Villejust		FR	Île-de-France	48.683	2.236	2
+Vicques		CH	Jura	47.350	7.413	2
+Viviers-lès-Montagnes		FR	Occitanie	43.555	2.177	2
+Viile		RO	Galați County	45.807	27.947	2
+Visan		FR	Provence-Alpes-Côte d'Azur	44.315	4.950	2
+Vinningen		DE	Rheinland-Pfalz	49.156	7.552	2
+Vionnaz		CH	Valais	46.311	6.901	2
+Villanova Monferrato		IT	Piedmont	45.181	8.478	2
+Villacarriedo		ES	Cantabria	43.229	-3.811	2
+Vibble		SE	Gotland	57.605	18.256	2
+Vinchiaturo		IT	Molise	41.493	14.592	2
+Villaurbana		IT	Sardinia	39.885	8.778	2
+Visim		RU	Sverdlovsk Oblast	57.649	59.501	2
+Villanueva de Tapia		ES	Andalusia	37.183	-4.334	2
+Villalba de los Barros		ES	Extremadura	38.613	-6.509	2
+Viva México		MX	Chiapas	14.911	-92.327	2
+Vix		FR	Pays de la Loire	46.364	-0.860	2
+Villalba		IT	Sicily	37.655	13.845	2
+Vieira do Minho		PT	Braga	41.633	-8.143	2
+Villa de las Flores		MX	Veracruz	20.576	-97.434	2
+Villas del Campo		MX	México	19.180	-99.612	2
+Villé		FR	Grand Est	48.343	7.303	2
+Vilne		UA	Odesa	45.983	29.049	2
+Victoria		US	Virginia	36.995	-78.227	2
+Villamorelos		MX	Chiapas	16.480	-93.928	2
+Villa Talea de Castro		MX	Oaxaca	17.360	-96.250	2
+Village-Sodefel		CI	Savanes District	9.622	-5.315	2
+Villiers-sur-Morin		FR	Île-de-France	48.861	2.878	2
+Villaralbo		ES	Castille and León	41.492	-5.684	2
+Villanueva del Duque		ES	Andalusia	38.383	-5.000	2
+Virginia Park		CA	Newfoundland and Labrador	47.598	-52.692	2
+Villafamés		ES	Valencia	40.117	-0.050	2
+Villesse		IT	Friuli Venezia Giulia	45.865	13.444	2
+Victoria		CA	Newfoundland and Labrador	47.767	-53.231	2
+Vilcha		UA	Kharkiv	50.246	36.942	2
+Violès		FR	Provence-Alpes-Côte d'Azur	44.162	4.955	2
+Vicofertile		IT	Emilia-Romagna	44.786	10.262	2
+Villa Guerrero		MX	Querétaro	20.697	-99.761	2
+Vilna Tereshkivka		UA	Poltava	49.181	33.401	2
+Vienna		US	Illinois	37.415	-88.898	2
+Vinosady		SK	Bratislava Region	48.311	17.290	2
+Vienne-en-Val		FR	Centre-Val de Loire	47.800	2.135	2
+Villeblevin		FR	Bourgogne-Franche-Comté	48.324	3.080	2
+Viişoara		RO	Mureș County	46.283	24.600	2
+Vieux Badien		CI	Lagunes District	5.365	-4.618	2
+Vitrival		BE	Wallonia	50.393	4.658	2
+Vista Hermosa		MX	Oaxaca	17.796	-97.757	2
+Viviers-du-Lac		FR	Auvergne-Rhône-Alpes	45.650	5.900	2
+Villa Poma		IT	Lombardy	45.002	11.114	2
+Vima Mică		RO	Maramureş	47.400	23.717	2
+Villacastín		ES	Castille and León	40.780	-4.414	2
+Villa Montemorelos		MX	Durango	23.991	-104.480	2
+Vidče		CZ	Zlín	49.442	18.095	2
+Villalpando		ES	Castille and León	41.865	-5.412	2
+Vimines		FR	Auvergne-Rhône-Alpes	45.546	5.865	2
+Vinné		SK	Košice Region	48.810	21.968	2
+Villanova del Ghebbo Canton		IT	Veneto	45.059	11.643	2
+Villaseca de la Sagra		ES	Castille-La Mancha	39.962	-3.883	2
+Villersexel		FR	Bourgogne-Franche-Comté	47.551	6.433	2
+Vic-sur-Seille		FR	Grand Est	48.782	6.531	2
+Villemoirieu		FR	Auvergne-Rhône-Alpes	45.719	5.226	2
+Viamonte		AR	Cordoba	-33.746	-63.097	2
+Vikno		UA	Chernivtsi	48.571	25.972	2
+Viñuela		ES	Andalusia	36.863	-4.141	2
+Villata		IT	Piedmont	45.386	8.433	2
+Vista Alegre do Prata		BR	Rio Grande do Sul	-28.808	-51.787	2
+Vianí		CO	Cundinamarca	4.874	-74.562	2
+Villemeux-sur-Eure		FR	Centre-Val de Loire	48.673	1.465	2
+Villa Concepción del Tío		AR	Cordoba	-31.322	-62.814	2
+Vita-Poshtova		UA	Kyiv Oblast	50.319	30.381	2
+Vis		HR	Split-Dalmatia	43.062	16.183	2
+Viviez		FR	Occitanie	44.557	2.216	2
+Vilaça		PT	Braga	41.518	-8.484	2
+Villa Mercedes		AR	San Juan	-30.108	-68.703	2
+Viișoara		RO	Constanța County	44.078	28.194	2
+Vicente Guerrero		MX	Tabasco	17.513	-92.922	2
+Vicente Guerrero		MX	Hidalgo	20.171	-99.056	2
+Villa Urquiza		AR	Entre Rios	-31.648	-60.375	2
+Virazeil		FR	New Aquitaine	44.507	0.220	2
+Villeneuve-de-Rivière		FR	Occitanie	43.121	0.666	2
+Villaguattera		IT	Veneto	45.444	11.818	2
+Vilminore di Scalve		IT	Lombardy	45.998	10.094	2
+Vidzy		BY	Vitebsk	55.396	26.632	2
+Vilasantar		ES	Galicia	43.071	-8.122	2
+Vineuil-Saint-Firmin		FR	Hauts-de-France	49.200	2.496	2
+Vitrianka		UA	Chernivtsi	48.541	27.248	2
+Villar de Rena		ES	Extremadura	39.077	-5.811	2
+Victory Gardens		US	New Jersey	40.876	-74.542	2
+Viiala		FI	Pirkanmaa	61.476	23.856	2
+Villar-Saint-Pancrace		FR	Provence-Alpes-Côte d'Azur	44.873	6.627	2
+Villa Mantero		AR	Entre Rios	-32.398	-58.746	2
+Via Lippia		IT	Umbria	43.086	12.481	2
+Villanova		IT	The Marches	43.739	12.935	2
+Villa Hermosa (Las Pozas)		MX	Guerrero	17.634	-101.466	2
+Vinci		IT	Tuscany	43.781	10.924	2
+Villegailhenc		FR	Occitanie	43.269	2.355	2
+Vils		AT	Tyrol	47.550	10.633	2
+Virginia		US	Illinois	39.951	-90.212	2
+Villamanrique		ES	Castille-La Mancha	38.546	-2.997	2
+Viimsi		EE	Harjumaa	59.501	24.863	2
+Vila Punaú		BR	Rio Grande do Norte	-5.363	-35.415	2
+Vítězná		CZ	Hradec Králové Region	50.487	15.798	1
+Vieux-Boucau-les-Bains		FR	New Aquitaine	43.786	-1.404	1
+Vitznau		CH	Lucerne	47.010	8.484	1
+Villanova		IT	Abruzzo	42.383	14.123	1
+Villa de los Niños		MX	Jalisco	20.407	-103.542	1
+Vicente Guerrero		MX	Puebla	20.123	-97.654	1
+Viddalba		IT	Sardinia	40.913	8.890	1
+Villapiana		IT	Calabria	39.846	16.455	1
+Villaggio del Sole		IT	Lombardy	45.614	9.107	1
+Viesīte		LV	Jēkabpils Municipality	56.348	25.555	1
+Villa San Justo		AR	Entre Rios	-32.446	-58.435	1
+Villnachern		CH	Aargau	47.471	8.160	1
+Vigeland		NO	Agder	58.084	7.305	1
+Vimeiro		PT	Lisbon	39.178	-9.317	1
+Villa Reducción		AR	Cordoba	-33.201	-63.862	1
+Vignolo		IT	Piedmont	44.364	7.472	1
+Villers-Bocage		FR	Hauts-de-France	49.998	2.317	1
+Vilce		LV	Jelgava Municipality	56.420	23.548	1
+Villanova		IT	Lombardy	45.640	9.392	1
+Vigneulles-lès-Hattonchâtel		FR	Grand Est	48.982	5.705	1
+Villa Fontana		IT	Emilia-Romagna	44.495	11.609	1
+Villanueva de San Juan		ES	Andalusia	37.050	-5.175	1
+Vilkhivchyk		UA	Zakarpattia	48.128	23.736	1
+Villiers-en-Lieu		FR	Grand Est	48.668	4.898	1
+Vista Hermosa (Cuasinada)		MX	Querétaro	20.369	-100.013	1
+Villa Gregorio García		MX	Durango	25.753	-103.352	1
+Vignale Riotorto		IT	Tuscany	42.980	10.685	1
+Viver		ES	Valencia	39.917	-0.600	1
+Vignole-Olmi		IT	Tuscany	43.867	10.990	1
+Visperterminen		CH	Valais	46.259	7.902	1
+Vierset-Barse		BE	Wallonia	50.484	5.298	1
+Vinkt		BE	Flanders	51.009	3.479	1
+Villers-le-Temple		BE	Wallonia	50.509	5.371	1
+Viva Cárdenas		MX	Chiapas	16.836	-93.193	1
+Villimpenta		IT	Lombardy	45.141	11.032	1
+Villa d'Asolo		IT	Veneto	45.772	11.900	1
+Vila		AD	Encamp	42.532	1.567	1
+Villanovafranca		IT	Sardinia	39.644	9.002	1
+Vinalmont		BE	Wallonia	50.563	5.232	1
+Vidim		RU	Irkutsk Oblast	56.409	103.111	1
+Vissenaken		BE	Flanders	50.838	4.905	1
+Villebernier		FR	Pays de la Loire	47.254	-0.031	1
+Villa Rotaria		MX	Guerrero	17.194	-100.669	1
+Vierumäki		FI	Uusimaa	60.359	25.037	1
+Vierumäki	Vierumaeki	FI	Uusimaa	60.359	25.037	1
+Villaralto		ES	Andalusia	38.450	-4.983	1
+Villotta		IT	Friuli Venezia Giulia	45.863	12.754	1
+Vian		US	Oklahoma	35.498	-94.970	1
+Vijzelstraatbuurt		NL	North Holland	52.364	4.892	1
+Villabassa		IT	Trentino-Alto Adige	46.738	12.173	1
+Villoría		ES	Castille and León	40.994	-5.374	1
+Vicente Guerrero		MX	Chiapas	16.660	-93.583	1
+Villafranca Sicula		IT	Sicily	37.588	13.290	1
+Villigen		CH	Aargau	47.527	8.215	1
+Viničné Šumice		CZ	South Moravian	49.214	16.825	1
+Victoria		RO	Botoșani County	47.610	27.167	1
+Villers-sur-Coudun		FR	Hauts-de-France	49.483	2.805	1
+Viereck		DE	Mecklenburg-Vorpommern	53.549	14.040	1
+Villers-la-Montagne		FR	Grand Est	49.472	5.825	1
+Villa Hidalgo		MX	Sonora	30.162	-109.321	1
+Villarotta		IT	Emilia-Romagna	44.925	10.744	1
+Villapinta		IT	Lombardy	46.175	9.680	1
+Vista		CA	Manitoba	49.824	-97.108	1
+Villa Estense		IT	Veneto	45.175	11.670	1
+Violay		FR	Auvergne-Rhône-Alpes	45.853	4.360	1
+Vilkhovatyi		UA	Zakarpattia	48.012	24.170	1
+Villanubla		ES	Castille and León	41.699	-4.842	1
+Villafalletto		IT	Piedmont	44.546	7.541	1
+Villa Hermosa		MX	Guerrero	16.939	-99.330	1
+Viesly		FR	Hauts-de-France	50.153	3.462	1
+Villa Insurgentes (El Calabazal)		MX	Zacatecas	23.743	-103.843	1
+Vilaxoán		ES	Galicia	42.584	-8.794	1
+Viriville		FR	Auvergne-Rhône-Alpes	45.316	5.204	1
+Vištuk		SK	Bratislava Region	48.333	17.399	1
+Vignacastrisi		IT	Apulia	40.016	18.407	1
+Virey-le-Grand		FR	Bourgogne-Franche-Comté	46.833	4.867	1
+Villers-Perwin		BE	Wallonia	50.528	4.480	1
+Viişoara		RO	Bihor County	47.383	22.450	1
+Villagonzalo		ES	Extremadura	38.863	-6.197	1
+Višňová		CZ	Liberec Region	50.967	15.025	1
+Villagrán		MX	Tamaulipas	24.473	-99.491	1
+Villiers-en-Plaine		FR	New Aquitaine	46.409	-0.537	1
+Vigardolo		IT	Veneto	45.606	11.589	1
+Viiratsi		EE	Viljandimaa	58.360	25.637	1
+Villanova		IT	Emilia-Romagna	44.689	10.917	1
+Virojoki		FI	Kymenlaakso	60.579	27.704	1
+Villa Madero		MX	Guerrero	18.410	-100.449	1
+Villaggio Residenziale		IT	Lombardy	45.528	9.467	1
+Villefranche-d'Allier		FR	Auvergne-Rhône-Alpes	46.397	2.857	1
+Vicente Guerrero		MX	Sonora	27.538	-109.977	1
+Vigy		FR	Grand Est	49.204	6.299	1
+Viechtwang		AT	Upper Austria	47.915	13.963	1
+Vigatto		IT	Emilia-Romagna	44.720	10.330	1
+Villereversure		FR	Auvergne-Rhône-Alpes	46.185	5.383	1
+Vinco		US	Pennsylvania	40.405	-78.856	1
+Villevieille		FR	Occitanie	43.788	4.098	1
+Vignot		FR	Grand Est	48.774	5.609	1
+Viikinranta		FI	Uusimaa	60.219	24.987	1
+Villa		IT	Lombardy	45.718	10.279	1
+Villedômer		FR	Centre-Val de Loire	47.547	0.888	1
+Vitis		AT	Lower Austria	48.760	15.183	1
+Vilkhuvatka		UA	Kharkiv	50.187	37.515	1
+Ville-sous-la-Ferté		FR	Grand Est	48.121	4.790	1
+Viikin Tiedepuisto		FI	Uusimaa	60.225	25.014	1
+Viinikka		FI	Pirkanmaa	61.488	23.782	1
+Vijlen		NL	Limburg	50.788	5.965	1
+Viersel		BE	Flanders	51.188	4.649	1
+Villa Caldari		IT	Abruzzo	42.296	14.362	1
+Vilovatovo		RU	Mariy-El Republic	56.172	46.601	1
+Villeréal		FR	New Aquitaine	44.637	0.743	1
+Villers-Pol		FR	Hauts-de-France	50.285	3.614	1
+Vinalhaven		US	Maine	44.048	-68.832	1
+Villenbach		DE	Bavaria	48.509	10.615	1
+Villers-Poterie		BE	Wallonia	50.354	4.549	1
+Vianne		FR	New Aquitaine	44.197	0.321	1
+Villa Hidalgo (El Cubo)		MX	Guerrero	18.162	-100.315	1
+Vicomoscano		IT	Lombardy	44.975	10.450	1
+Villiers-le-Morhier		FR	Centre-Val de Loire	48.620	1.563	1
+Villa Vicentina		IT	Friuli Venezia Giulia	45.814	13.393	1
+Vilallonga dels Monts		FR	Occitanie	42.526	2.904	1
+Vidovci		HR	Požega-Slavonia	45.333	17.715	1
+Villette-de-Vienne		FR	Auvergne-Rhône-Alpes	45.590	4.915	1
+Villa Escolar		AR	Formosa	-26.623	-58.670	1
+Villamañán		ES	Castille and León	42.322	-5.582	1
+Vienna Bend		US	Louisiana	31.732	-93.041	1
+Villa San Giovanni in Tuscia		IT	Lazio	42.279	12.053	1
+Vinneuf		FR	Bourgogne-Franche-Comté	48.348	3.140	1
+Villaudric		FR	Occitanie	43.830	1.432	1
+Vilkhivka		UA	Kharkiv	49.988	36.514	1
+Vicente Herrera		MX	Veracruz	20.577	-97.349	1
+Villa Santa Maria		IT	Abruzzo	41.951	14.351	1
+Victoria		US	Kansas	38.853	-99.148	1
+Vilenka		RU	Ryazan Oblast	54.269	38.917	1
+Vishow		BY	Mogilev	53.980	29.992	1
+Vigeois		FR	New Aquitaine	45.379	1.517	1
+Vierpolders		NL	South Holland	51.879	4.179	1
+Villiers-sur-Loir		FR	Centre-Val de Loire	47.805	0.998	1
+Villepinte		FR	Occitanie	43.282	2.087	1
+Villa Unión		MX	Veracruz	18.854	-96.981	1
+Vistarino		IT	Lombardy	45.211	9.308	1
+Villa		IT	Piedmont	44.746	7.901	1
+Villers-en-Cauchies		FR	Hauts-de-France	50.226	3.404	1
+Viuz-la-Chiésaz		FR	Auvergne-Rhône-Alpes	45.812	6.066	1
+Vicq		FR	Hauts-de-France	50.407	3.603	1
+Villa Minozzo		IT	Emilia-Romagna	44.365	10.465	1
+Vicente Guerrero		MX	Veracruz	17.496	-94.719	1
+Virós		GR	Ionian Islands	39.583	19.883	1
+Villa Sara		UY	Treinta y Tres Department	-33.253	-54.419	1
+Vila Seca		PT	Braga	41.500	-8.685	1
+Viișoara		RO	Dâmbovița County	44.881	25.427	1
+Vineyard		AU	New South Wales	-33.650	150.853	1
+Villisca		US	Iowa	40.930	-94.976	1
+Vikarbyn		SE	Dalarna	60.917	15.017	1
+Villa Cuauhtémoc		MX	Puebla	19.778	-98.097	1
+Vidnava		CZ	Olomouc Region	50.372	17.186	1
+Vignoc		FR	Brittany	48.248	-1.782	1
+Virgen		AT	Tyrol	47.004	12.457	1
+Villeneuve-sur-Bellot		FR	Île-de-France	48.862	3.341	1
+Vinderhoute		BE	Flanders	51.088	3.642	1
+Vion		FR	Pays de la Loire	47.819	-0.239	1
+Villecroze		FR	Provence-Alpes-Côte d'Azur	43.582	6.276	1
+Villa Las Pirquitas		AR	Catamarca	-28.280	-65.732	1
+Villabrágima		ES	Castille and León	41.822	-5.115	1
+Villegouge		FR	New Aquitaine	44.967	-0.308	1
+Vinež		HR	Istria	45.098	14.107	1
+Viișoara		RO	Bacău County	46.283	26.662	1
+Villafranca		IT	Liguria	44.033	8.105	1
+Villada		ES	Castille and León	42.251	-4.967	1
+Vieille-Église		FR	Hauts-de-France	50.928	2.077	1
+Vila Verde dos Francos		PT	Lisbon	39.155	-9.115	1
+Villa Tulumba		AR	Cordoba	-30.395	-64.122	1
+Vitteaux		FR	Bourgogne-Franche-Comté	47.397	4.542	1
+Villeneuve-d'Olmes		FR	Occitanie	42.908	1.821	1
+Við Sjógv		FO	Eysturoy	62.120	-6.750	1
+Viadana		IT	Lombardy	45.372	10.336	1
+Vieille-Brioude		FR	Auvergne-Rhône-Alpes	45.265	3.405	1
+Vierlanden		ZA	Western Cape	-33.812	18.657	1
+Villardompardo		ES	Andalusia	37.837	-4.001	1
+Vidais		PT	Leiria	39.369	-9.049	1
+Villeneuve-la-Rivière		FR	Occitanie	42.694	2.801	1
+Villiers-le-Bâcle		FR	Île-de-France	48.728	2.119	1
+Villa Morelos		MX	Baja California Sur	24.930	-111.628	1
+Villalpardo		ES	Castille-La Mancha	39.467	-1.633	1
+Vineuil		FR	Centre-Val de Loire	46.900	1.635	1
+Villa Elisa		DO	Monte Cristi Province	19.686	-71.270	1
+Villasabariego		ES	Castille and León	42.533	-5.413	1
+Viļaka		LV	Balvi Municipality	57.185	27.672	1
+Viborillas		MX	Querétaro	20.608	-100.186	1
+Vitove		UA	Cherkasy	49.106	32.751	1
+Višňové		CZ	South Moravian	48.982	16.150	1
+Vintířov		CZ	Carlsbad Region	50.234	12.717	1
+Villeneuve-les-Sablons		FR	Hauts-de-France	49.238	2.078	1
+Villamanín		ES	Castille and León	42.939	-5.657	1
+Villiers-Saint-Georges		FR	Île-de-France	48.650	3.408	1
+Villanova Tulo		IT	Sardinia	39.780	9.214	1
+Viile Tecii		RO	Bistrița-Năsăud County	46.933	24.483	1
+Villagordo del Júcar		ES	Castille-La Mancha	39.300	-2.067	1
+Vilshany		UA	Zakarpattia	48.339	23.614	1
+Villa Soriano		UY	Soriano	-33.398	-58.322	1
+Virtasalmi		FI	South Savo	62.127	27.463	1
+Villeneuve-la-Comptal		FR	Occitanie	43.287	1.921	1
+Vilanova de Bellpuig		ES	Catalonia	41.614	0.964	1
+Viișoara		RO	Bistrița-Năsăud County	47.103	24.449	1
+Villandry		FR	Centre-Val de Loire	47.340	0.510	1
+Viano		IT	Emilia-Romagna	44.545	10.624	1
+Villevocance		FR	Auvergne-Rhône-Alpes	45.225	4.588	1
+Villa di Chiavenna		IT	Lombardy	46.331	9.481	1
+Vicq-sur-Breuilh		FR	New Aquitaine	45.646	1.382	1
+Vielmur-sur-Agout		FR	Occitanie	43.617	2.100	1
+Villagonzalo-Pedernales		ES	Castille and León	42.301	-3.735	1
+Viverone		IT	Piedmont	45.427	8.049	1
+Villafufre		ES	Cantabria	43.266	-3.894	1
+Villasalto		IT	Sardinia	39.492	9.390	1
+Villamagna		IT	Abruzzo	42.330	14.237	1
+Vigny		FR	Île-de-France	49.079	1.928	1
+Viking		CA	Alberta	53.096	-111.775	1
+Ville-sous-Anjou		FR	Auvergne-Rhône-Alpes	45.373	4.851	1
+Vicente Guerrero (San Javier)		MX	Hidalgo	19.950	-98.901	1
+Villanueva de Duero		ES	Castille and León	41.519	-4.867	1
+Villanova del Battista		IT	Campania	41.119	15.158	1
+Villassio		IT	Lombardy	45.863	9.845	1
+Vigliatore 2		IT	Sicily	38.122	15.131	1
+Villes-sur-Auzon		FR	Provence-Alpes-Côte d'Azur	44.057	5.234	1
+Virle Piemonte		IT	Piedmont	44.864	7.570	1
+Villefranche-d'Albigeois		FR	Occitanie	43.896	2.330	1
+Villaz-Saint-Pierre		CH	Fribourg	46.721	6.956	1
+Villa Lempa		IT	Abruzzo	42.793	13.644	1
+Villa Hidalgo		MX	Chiapas	15.107	-92.375	1
+Vilovo		RS	Vojvodina	45.249	20.155	1
+Vielle-Saint-Girons		FR	New Aquitaine	43.950	-1.300	1
+Villey-Saint-Étienne		FR	Grand Est	48.733	5.979	1
+Vidalengo		IT	Lombardy	45.522	9.641	1
+Villeneuve-lès-Bouloc		FR	Occitanie	43.769	1.426	1
+Vigonzone		IT	Lombardy	45.273	9.310	1
+Villaganzerla		IT	Veneto	45.436	11.619	1
+Vitigliano		IT	Apulia	40.040	18.412	1
+Villanueva de Valdegovía		ES	Basque Country	42.848	-3.099	1
+Vimory		FR	Centre-Val de Loire	47.948	2.687	1
+Villarino de los Aires		ES	Castille and León	41.271	-6.468	1
+Villebois		FR	Auvergne-Rhône-Alpes	45.848	5.433	1
+Villefagnan		FR	New Aquitaine	46.013	0.079	1
+Villa Ocampo		MX	Durango	26.441	-105.506	1
+Vinsobres		FR	Auvergne-Rhône-Alpes	44.333	5.062	1
+Villachiara		IT	Lombardy	45.354	9.931	1
+Viennay		FR	New Aquitaine	46.690	-0.244	1
+Villanueva del Campo		ES	Castille and León	41.985	-5.407	1
+Villa Roulet		AR	Misiones	-26.443	-54.639	1
+Vilajuïga		ES	Catalonia	42.325	3.093	1
+Vische		IT	Piedmont	45.336	7.945	1
+Villa San Filippo		IT	The Marches	43.260	13.593	1
+Villenouvelle		FR	Occitanie	43.436	1.663	1
+Vinnytske		UA	Crimea	44.981	33.739	1
+Villebret		FR	Auvergne-Rhône-Alpes	46.267	2.639	1
+Virieu-le-Grand		FR	Auvergne-Rhône-Alpes	45.848	5.651	1
+Villa Carmen		PA	Panamá Oeste Province	8.803	-79.868	1
+Villaggio Montegrappa		IT	Veneto	45.546	11.614	1
+Villavieja de Yeltes		ES	Castille and León	40.876	-6.468	1
+Viktoriia		UA	Poltava	50.241	32.284	1
+Villabruna-Umin		IT	Veneto	46.057	11.927	1
+Villilä		FI	Pirkanmaa	61.494	23.616	1
+Villilä	Villilae	FI	Pirkanmaa	61.494	23.616	1
+Vierșani		RO	Gorj County	44.879	23.531	1
+Vigo di Fassa		IT	Trentino-Alto Adige	46.419	11.674	1
+Villadangos del Páramo		ES	Castille and León	42.517	-5.767	1
+Villetelle		FR	Occitanie	43.732	4.137	1
+Vinninga		SE	Västra Götaland	58.450	13.267	1
+Vinni		EE	Lääne-Virumaa	59.296	26.432	1
+Villargondran		FR	Auvergne-Rhône-Alpes	45.264	6.377	1
+Vimbodí		ES	Catalonia	41.401	1.051	1
+Vilémov		CZ	Vysocina	49.816	15.536	1
+Viile		RO	Constanța County	44.162	27.758	1
+Villar de Olalla		ES	Castille-La Mancha	40.015	-2.196	1
+Virieu		FR	Auvergne-Rhône-Alpes	45.484	5.476	1
+Villatuerta		ES	Navarre	42.660	-1.992	1
+Villeneuve		FR	Auvergne-Rhône-Alpes	46.021	4.836	1
+Vintileanca		RO	Buzău County	44.985	26.580	1
+Vinuesa		ES	Castille and León	41.910	-2.765	1
+Viciomaggio		IT	Tuscany	43.432	11.773	1
+Viveash		AU	Western Australia	-31.879	115.997	1
+Vieille-Toulouse		FR	Occitanie	43.524	1.442	1
+Villa Tejúpam de la Unión		MX	Oaxaca	17.663	-97.471	1
+Vieru		RO	Giurgiu County	43.888	25.810	1
+Villammare		IT	Campania	40.077	15.594	1
+Villaquejida		ES	Castille and León	42.145	-5.597	1
+Vista Hermosa		MX	Veracruz	17.924	-95.061	1
+Vikeså		NO	Rogaland	58.638	6.091	1
+Vilémov		CZ	Vysocina	49.536	15.383	1
+Villagarcía de la Torre		ES	Extremadura	38.300	-6.083	1
+Viișoara		RO	Vrancea	46.052	27.096	1
+Villa Victoria		MX	Michoacán	18.758	-103.369	1
+Vintere		RO	Bihor County	46.769	22.147	1
+Villemolaque		FR	Occitanie	42.589	2.838	1
+Vilémov		CZ	Ústí nad Labem Region	50.991	14.335	1
+Vizurești		RO	Dâmbovița County	44.640	25.807	1
+Viladrau		ES	Catalonia	41.847	2.390	1
+Villanova		IT	Friuli Venezia Giulia	46.132	12.971	1
+Vigano San Martino		IT	Lombardy	45.726	9.896	1
+Villanova Canavese		IT	Piedmont	45.244	7.552	1
+Vineland		US	Minnesota	46.164	-93.757	1
+VILLA PERMATA HIJAU		ID	West Java	-6.042	106.085	1
+Vibekevang		DK	Capital Region	55.706	12.555	1
+Villanova		IT	Emilia-Romagna	45.026	9.999	1
+Vinogradovo		RU	Moscow Oblast	55.427	38.536	1
+Višnja Gora		SI	Municipality of Ivančna Gorica	45.954	14.745	1
+Vigoulet		FR	Occitanie	43.507	1.459	1
+Villedoux		FR	New Aquitaine	46.241	-1.068	1
+Villa Salina		IT	Emilia-Romagna	44.554	11.352	1
+Vishnyovka		UA	Crimea	45.960	33.953	1
+Villa Santa Lucia		IT	Lazio	41.512	13.769	1
+Villalier		FR	Occitanie	43.257	2.413	1
+Viveros de la Loma		MX	Hidalgo	20.102	-98.340	1
+Villapiana-Ronchena		IT	Veneto	46.033	12.000	1
+Vilcabamba		PE	Apurímac Department	-14.078	-72.625	1
+Villarramiel		ES	Castille and León	42.043	-4.912	1
+Vilavila		PE	Puno	-15.188	-70.660	1
+Vilshanka		UA	Odesa	48.140	30.160	1
+Viljevo		HR	County of Osijek-Baranja	45.751	18.063	1
+Villoruela		ES	Castille and León	41.009	-5.394	1
+Vitry-en-Charollais		FR	Bourgogne-Franche-Comté	46.783	4.050	1
+Villebrumier		FR	Occitanie	43.908	1.456	1
+Viré		FR	Bourgogne-Franche-Comté	46.450	4.843	1
+Viborillas de Hidalgo		MX	Puebla	18.492	-98.575	1
+Vienna		US	New Jersey	40.869	-74.889	1
+Villiers-Charlemagne		FR	Pays de la Loire	47.922	-0.676	1
+Visolaje		SK	Trenčín Region	49.067	18.363	1
+Vitice		CZ	Central Bohemia	50.031	14.915	1
+Via Pastrengo		IT	Veneto	45.476	10.829	1
+Virsac		FR	New Aquitaine	45.033	-0.450	1
+Vilamartín de Valdeorras		ES	Galicia	42.414	-7.061	1
+Villa de Guadalupe		MX	San Luis Potosí	23.374	-100.757	1
+Vista Hermosa		MX	Guanajuato	20.754	-101.519	1
+Viels-Maisons		FR	Hauts-de-France	48.897	3.396	1
+Vigonovo di Sopra		IT	Veneto	45.716	12.472	1
+Villanueva de Villaescusa		ES	Cantabria	43.367	-3.863	1
+Vierhöfen		DE	Lower Saxony	53.268	10.216	1
+Vinica		HR	Varaždin	46.336	16.149	1
+Villaggio Argentina		IT	Emilia-Romagna	43.973	12.675	1
+Villamontán de la Valduerna		ES	Castille and León	42.310	-5.997	1
+Villanueva de Perales		ES	Madrid	40.345	-4.099	1
+Villeneuve-sur-Allier		FR	Auvergne-Rhône-Alpes	46.660	3.248	1
+Villemontais		FR	Auvergne-Rhône-Alpes	45.981	3.955	1
+Villaines-les-Rochers		FR	Centre-Val de Loire	47.222	0.496	1
+Vincelles		FR	Bourgogne-Franche-Comté	47.703	3.633	1
+Viols-le-Fort		FR	Occitanie	43.743	3.704	1
+Villorceau		FR	Centre-Val de Loire	47.801	1.597	1
+Villeneuve-de-Marc		FR	Auvergne-Rhône-Alpes	45.477	5.101	1
+Villa Baldassarri		IT	Apulia	40.416	17.965	1
+Villalvernia		IT	Piedmont	44.814	8.855	1
+Virey		FR	Normandy	48.584	-1.133	1
+Villa Alta		MX	Veracruz	17.599	-94.756	1
+Vista West		US	Wyoming	42.867	-106.435	1
+Vianen		NL	North Brabant	51.718	5.857	1
+Villa Europa		CL	Los Ríos Region	-39.839	-73.235	1
+Vivistorio		HN	Copán Department	14.900	-88.733	1
+Vico		FR	Corsica	42.167	8.799	1
+Villa de Juárez		MX	Baja California	31.969	-116.655	1
+Villadosia		IT	Lombardy	45.750	8.728	1
+Vilanova de Segrià		ES	Catalonia	41.717	0.617	1
+Villarquemado		ES	Aragon	40.517	-1.265	1
+Villefargeau		FR	Bourgogne-Franche-Comté	47.780	3.503	1
+Vieux Ousrou		CI	Lagunes District	5.416	-4.536	1
+Vildé-Guingalan		FR	Brittany	48.438	-2.159	1
+Villagarcía del Llano		ES	Castille-La Mancha	39.317	-1.833	1
+Vista Marina		MX	Baja California	32.253	-116.940	1
+Viby		SE	Uppsala	60.100	17.200	1
+Villavallelonga		IT	Abruzzo	41.871	13.621	1
+Vicente Guerrero (Tepetates)		MX	Veracruz	19.611	-96.807	1
+Villasavary		FR	Occitanie	43.221	2.038	1
+Vieux-Vy-sur-Couesnon		FR	Brittany	48.342	-1.489	1
+Vista Hermosa		MX	Puebla	19.118	-97.731	1
+Vista		AU	South Australia	-34.835	138.723	1
+Vila Nova de Ceira		PT	Coimbra	40.182	-8.151	1
+Villazala		ES	Castille and León	42.361	-5.856	1
+Víchová nad Jizerou		CZ	Liberec Region	50.630	15.488	1
+Viola		US	Illinois	41.203	-90.587	1
+Villefranche-de-Lonchat		FR	New Aquitaine	44.949	0.056	1
+Vincente Guerrero		MX	Puebla	19.059	-97.817	1
+Viškovci		HR	County of Osijek-Baranja	45.345	18.462	1
+Vignone		IT	Piedmont	45.961	8.564	1
+Villers-les-Pots		FR	Bourgogne-Franche-Comté	47.217	5.350	1
+Villeret		CH	Bern	47.158	7.019	1
+Vilcabamba		PE	Huánuco Department	-9.785	-76.177	1
+Villaviciosa		PH	Cordillera	17.438	120.626	1
+Villaperuccio		IT	Sardinia	39.112	8.670	1
+Viforoasa		RO	Mureș County	46.432	24.810	1
+Villa-Campolasta		IT	Trentino-Alto Adige	46.666	11.365	1
+Villahermosa (Reymundo Enríquez)		MX	Chiapas	16.721	-93.257	1
+Vizantea Răzășească		RO	Vrancea	45.970	26.814	1
+Villa Latina		IT	Lazio	41.615	13.836	1
+Villematier		FR	Occitanie	43.829	1.509	1
+Vibonati		IT	Campania	40.099	15.584	1
+Vindelle		FR	New Aquitaine	45.720	0.121	1
+Villers-Saint-Sépulcre		FR	Hauts-de-France	49.366	2.215	1
+Viemme		BE	Wallonia	50.647	5.272	1
+Vilt		NL	Limburg	50.858	5.808	1
+Vittorito		IT	Abruzzo	42.127	13.817	1
+Virbalis		LT	Marijampolė County	54.629	22.823	1
+Visnadello		IT	Veneto	45.759	12.247	1
+Vișina		RO	Tulcea County	44.758	28.843	1
+Victor		US	Iowa	41.732	-92.298	1
+Vigantice		CZ	Zlín	49.444	18.184	1
+Vilamalla		ES	Catalonia	42.217	2.970	1
+Vitimskiy		RU	Irkutsk Oblast	58.224	113.263	1
+Viștea		RO	Cluj County	46.803	23.402	1
+Village of Cross Keys		US	Maryland	39.357	-76.647	1
+Villeneuve-Minervois		FR	Occitanie	43.315	2.462	1
+Vialoux		CA	Manitoba	49.870	-97.256	1
+Vicente Guerrero		MX	Michoacán	19.074	-102.542	1
+Villandraut		FR	New Aquitaine	44.458	-0.373	1
+Visoko		SI	Municipality of Šenčur	46.271	14.418	1
+Vîşcăuţi		MD	Dubăsari District	47.431	29.076	1
+Viglain		FR	Centre-Val de Loire	47.728	2.303	1
+Vicente Guerrero (El Aguacate)		MX	Veracruz	18.227	-95.687	1
+Villa Verde		US	Texas	26.132	-97.998	1
+Villabuena del Puente		ES	Castille and León	41.381	-5.408	1
+Villabella		IT	Veneto	45.403	11.246	1
+Virelade		FR	New Aquitaine	44.666	-0.382	1
+Vigo Meano		IT	Trentino-Alto Adige	46.134	11.134	1
+Villemaréchal		FR	Île-de-France	48.267	2.867	1
+Villamblard		FR	New Aquitaine	45.022	0.540	1
+Villastrada		IT	Lombardy	44.976	10.643	1
+Viișoara		RO	Vrancea	45.921	26.824	1
+Villa		IT	Campania	40.787	14.791	1
+Villa di Villa		IT	Veneto	45.966	12.415	1
+Vilkhy		UA	Cherkasy	49.638	31.982	1
+Villalbilla de Burgos		ES	Castille and León	42.348	-3.781	1
+Villamejil		ES	Castille and León	42.562	-6.025	1
+Victory Heights		AU	Western Australia	-30.779	121.473	1
+Viksäter		SE	Stockholm	59.241	17.615	1
+Viksäter	Viksaeter	SE	Stockholm	59.241	17.615	1
+Villa Alegría		MX	Puebla	18.529	-97.421	1
+Vitanje		SI	Municipality of Vitanje	46.383	15.297	1
+Vicente Guerrero		MX	Veracruz	19.865	-96.902	1
+Virginia City		US	Nevada	39.310	-119.650	1
+Vivoin		FR	Pays de la Loire	48.234	0.156	1
+Vista Hermosa Zayulapa		MX	Puebla	18.431	-97.098	1
+Viry		FR	Bourgogne-Franche-Comté	46.299	5.738	1
+Vigano		IT	Lombardy	45.382	9.029	1
+Villeperdue		FR	Centre-Val de Loire	47.202	0.635	1
+Vista Hermosa		MX	Puebla	20.484	-97.902	1
+Villiers-en-Désœuvre		FR	Normandy	48.950	1.500	1
+Villa Doctor Gómez (Las Lomas)		MX	Jalisco	19.430	-102.660	1
+Víniani		GR	Central Greece	38.989	21.687	1
+Villares de Órbigo		ES	Castille and León	42.470	-5.910	1
+Visimo-Utkinsk		RU	Sverdlovsk Oblast	57.684	59.358	1
+Vilabertran		ES	Catalonia	42.283	2.981	1
+Vikmanshyttan		SE	Dalarna	60.298	15.831	1
+Villefranche-du-Périgord		FR	New Aquitaine	44.631	1.076	1
+Villanova Santa Margherita		IT	Veneto	45.767	12.895	1
+Villiers-sous-Grez		FR	Île-de-France	48.319	2.648	1
+Vicente Guerrero		MX	Chiapas	16.004	-91.820	1
+Villa-Agnedo		IT	Trentino-Alto Adige	46.054	11.528	1
+Villarta		ES	Castille-La Mancha	39.450	-1.650	1
+Villanova		IT	Friuli Venezia Giulia	45.955	13.420	1
+Violet Town		AU	Victoria	-36.636	145.715	1
+Villiers-Adam		FR	Île-de-France	49.064	2.234	1
+Villa Heights		US	Virginia	37.295	-79.978	1
+Villanueva de los Castillejos		ES	Andalusia	37.499	-7.291	1
+Vitry-en-Perthois		FR	Grand Est	48.748	4.627	1
+Visone		IT	Piedmont	44.662	8.501	1
+Vista Hermosa		MX	Veracruz	18.427	-95.320	1
+Via Larga		IT	Emilia-Romagna	44.672	11.069	1
+Vicente Guerrero		MX	Chiapas	14.857	-92.206	1
+Villanueva		MX	Veracruz	20.093	-97.014	1
+Vidrasău		RO	Mureș County	46.476	24.415	1
+Villa El Milagro		PE	Lambayeque	-6.898	-79.843	1
+Viadanica		IT	Lombardy	45.685	9.961	1
+Villanueva de Bogas		ES	Castille-La Mancha	39.723	-3.657	1
+Villers-Allerand		FR	Grand Est	49.165	4.026	1
+Villareggia		IT	Piedmont	45.309	7.977	1
+Villecerf		FR	Île-de-France	48.328	2.847	1
+Vigo		IT	Trentino-Alto Adige	45.978	10.980	1
+Villas de San Marcos		MX	Hidalgo	20.029	-98.787	1
+Villa Emiliano Zapata (Extoraz)		MX	Querétaro	21.034	-99.777	1
+Viytivtsi		UA	Khmelnytskyi	49.492	26.440	1
+Vico nel Lazio		IT	Lazio	41.778	13.343	1
+Villar Pellice		IT	Piedmont	44.809	7.160	1
+Villers-aux-Tours		BE	Wallonia	50.498	5.516	1
+Vitrac		FR	New Aquitaine	44.831	1.226	1
+Villetoureix		FR	New Aquitaine	45.264	0.343	1
+Vitzenburg		DE	Saxony-Anhalt	51.302	11.568	1
+Vignieu		FR	Auvergne-Rhône-Alpes	45.634	5.427	1
+Vicente Guerrero		MX	Chiapas	15.262	-92.555	1
+Viodos		FR	New Aquitaine	43.241	-0.881	1
+Villegly		FR	Occitanie	43.287	2.440	1
+Villa Inferno		IT	Emilia-Romagna	44.231	12.318	1
+Viktorivka		UA	Odesa	47.482	30.304	1
+Villaumbrales		ES	Castille and León	42.089	-4.614	1
+Villefranche-de-Panat		FR	Occitanie	44.089	2.705	1
+Villela		MX	San Luis Potosí	21.678	-100.724	1
+Villers-le-Peuplier		BE	Wallonia	50.657	5.094	1
+Villaines-sous-Malicorne		FR	Pays de la Loire	47.764	-0.099	1
+Virginia Park		CA	Alberta	53.562	-113.452	1
+Visso		IT	The Marches	42.934	13.081	1
+Villa di Villa		IT	Veneto	46.042	12.063	1
+Vittangi		SE	Norrbotten	67.676	21.642	1
+Villar del Buey		ES	Castille and León	41.330	-6.189	1
+Villebois-Lavalette		FR	New Aquitaine	45.483	0.279	1
+Vion		FR	Auvergne-Rhône-Alpes	45.110	4.807	1
+Vicolungo		IT	Piedmont	45.475	8.461	1
+Virandeville		FR	Normandy	49.569	-1.726	1
+Vista Hermosa de Madero		MX	Veracruz	20.370	-97.432	1
+Villa Pancho		US	Texas	25.884	-97.416	1
+Vivild		DK	Central Jutland	56.484	10.445	1
+Vidrodzhennia		UA	Zaporizhzhia	47.079	35.239	1
+Vicq-sur-Nahon		FR	Centre-Val de Loire	47.106	1.539	1
+Vinețești		RO	Vaslui County	46.630	27.901	1
+Vierden		DE	Lower Saxony	53.329	9.507	1
+Villa D'Arco		IT	Friuli Venezia Giulia	46.000	12.666	1
+Villagómez		CO	Cundinamarca	5.274	-74.196	1
+Villecomtal-sur-Arros		FR	Occitanie	43.400	0.200	1
+Víboras		MX	Zacatecas	22.415	-103.172	1
+Villshärad		SE	Halland	56.695	12.696	1
+Villshärad	Villshaerad	SE	Halland	56.695	12.696	1
+Villanova		IT	Emilia-Romagna	44.247	11.981	1
+Vintrie		SE	Skåne	55.550	12.967	1
+Villeneuve-la-Comtesse		FR	New Aquitaine	46.098	-0.505	1
+Víznar		ES	Andalusia	37.231	-3.554	1
+Victórico R. Grajales (Iglesia Vieja)		MX	Chiapas	16.899	-92.886	1
+Villandro		IT	Trentino-Alto Adige	46.631	11.538	1
+Vilabella		ES	Catalonia	41.248	1.330	1
+Vilademuls		ES	Catalonia	42.139	2.888	1
+Villa		IT	Lombardy	46.331	9.484	1
+Villa Oliva		PY	Ñeembucú Department	-26.016	-57.856	1
+Villamoros		MX	Sinaloa	24.665	-107.672	1
+Villapalacios		ES	Castille-La Mancha	38.575	-2.634	1
+Vidovec		HR	Varaždin	46.283	16.241	1
+Viștea de Jos		RO	Brașov County	45.796	24.724	1
+Viktorivka		UA	Odesa	47.165	30.959	1
+Visco		IT	Friuli Venezia Giulia	45.892	13.349	1
+Vista Real y Country Club		MX	Querétaro	20.522	-100.403	1
+Vistahermosa		MX	Chiapas	16.581	-92.508	1
+Vicq-sur-Gartempe		FR	New Aquitaine	46.721	0.862	1
+Vicente Guerrero		MX	Sinaloa	25.482	-108.370	1
+Vichten		LU	Redange	49.803	6.000	1
+Villequier		FR	Normandy	49.513	0.673	1
+Villerbon		FR	Centre-Val de Loire	47.663	1.372	1
+Viborg		US	South Dakota	43.170	-97.081	1
+Vide		PT	Guarda	40.295	-7.784	1
+Vícam Pueblo		MX	Sonora	27.587	-110.322	1
+Villa d'Adige		IT	Veneto	45.109	11.436	1
+Vicente Guerrero		MX	Tabasco	17.767	-91.636	1
+Virelles		BE	Wallonia	50.064	4.335	1
+Vitolini		IT	Tuscany	43.779	10.955	1
+Via Latina Iv Km		IT	Lazio	41.735	12.962	1
+Villa Luz		MX	Chiapas	17.281	-92.718	1
+Vieille-Église-en-Yvelines		FR	Île-de-France	48.667	1.877	1
+Vignoles		FR	Bourgogne-Franche-Comté	47.029	4.888	1
+Villanova Strisaili		IT	Sardinia	39.960	9.464	1
+Villanueva de las Torres		ES	Andalusia	37.557	-3.089	1
+Villereau		FR	Hauts-de-France	50.256	3.665	1
+Vík í Mýrdal		IS	South	63.419	-19.010	1
+Vilkhovytsia		UA	Zakarpattia	48.481	22.850	1
+Vír		CZ	Vysocina	49.557	16.324	1
+Vilkhuvatka		UA	Poltava	48.947	34.193	1
+Villar del Pedroso		ES	Extremadura	39.706	-5.196	1
+Vicente Guerrero		MX	Chiapas	17.310	-92.051	1
+Visseiche		FR	Brittany	47.956	-1.302	1
+Victor		US	Montana	46.417	-114.150	1
+Ville-en-Sallaz		FR	Auvergne-Rhône-Alpes	46.145	6.421	1
+Villamontagna		IT	Trentino-Alto Adige	46.087	11.159	1
+Vicente Guerrero		MX	Hidalgo	20.204	-98.395	1
+Villa-Borgo		IT	Piedmont	44.699	7.935	1
+Villapiana Scalo		IT	Calabria	39.790	16.479	1
+Vilviestre del Pinar		ES	Castille and León	41.950	-3.078	1
+Vidja		SE	Stockholm	59.200	18.067	1
+Ville-Saint-Jacques		FR	Île-de-France	48.343	2.899	1
+Ville-en-Hesbaye		BE	Wallonia	50.617	5.117	1
+Videm		SI	Dol pri Ljubljani	46.083	14.636	1
+Vidnoye		UA	Crimea	45.502	34.337	1
+Viscas		PE	Ancash	-9.145	-76.841	1
+Viktorovka		UA	Crimea	44.791	33.803	1
+Villa Capiri		PE	Junin	-11.129	-74.673	1
+Villarejo de Fuentes		ES	Castille-La Mancha	39.788	-2.697	1
+Vischongo		PE	Ayacucho	-13.589	-73.995	1
+Villagrande		IT	Abruzzo	42.295	13.300	1
+Villalobón		ES	Castille and León	42.030	-4.503	1
+Villamaina		IT	Campania	40.971	15.089	1
+Vinzelles		FR	Bourgogne-Franche-Comté	46.273	4.768	1
+Vilque		PE	Puno	-15.767	-70.259	1
+Vinograd		BG	Veliko Tarnovo	43.333	25.833	1
+Vicente Guerrero		MX	Tlaxcala	19.422	-98.490	1
+Villeneuve-Saint-Denis		FR	Île-de-France	48.816	2.794	1
+Virignin		FR	Auvergne-Rhône-Alpes	45.719	5.713	1
+Villamuelas		ES	Castille-La Mancha	39.818	-3.735	1
+Villerot		BE	Wallonia	50.486	3.791	1
+Villamarzana		IT	Veneto	45.015	11.692	1
+Vinzier		FR	Auvergne-Rhône-Alpes	46.349	6.619	1
+Villa Margarita		MX	Hidalgo	19.980	-98.717	1
+Vitănești		RO	Vrancea	45.884	27.039	1
+Vici		US	Oklahoma	36.150	-99.298	1
+Vieille Case		DM	Saint Andrew Parish	15.614	-61.408	1
+Villamiel de Toledo		ES	Castille-La Mancha	39.965	-4.126	1
+Villethierry		FR	Bourgogne-Franche-Comté	48.264	3.074	1
+Vicente Guerrero		MX	Puebla	19.261	-97.230	1
+Villeron		FR	Île-de-France	49.058	2.542	1
+Villaggio Taunus		IT	The Marches	43.501	13.611	1
+Viișoara		RO	Arges	44.855	24.960	1
+Villargordo del Cabriel		ES	Valencia	39.533	-1.433	1
+Villa Heights		US	Virginia	36.697	-79.904	1
+Villemade		FR	Occitanie	44.075	1.288	1
+Villanova d'Ardenghi		IT	Lombardy	45.170	9.041	1
+Villas de las Lomas		MX	Michoacán	20.298	-101.989	1
+Vidiciatico		IT	Emilia-Romagna	44.170	10.876	1
+Vieille-Chapelle		FR	Hauts-de-France	50.591	2.701	1
+Vielank		DE	Mecklenburg-Vorpommern	53.235	11.140	1
+Villerville		FR	Normandy	49.401	0.128	1
+Vivaise		FR	Hauts-de-France	49.621	3.561	1
+Villemer		FR	Île-de-France	48.301	2.824	1
+Vităneștii de Sub Măgură		RO	Vrancea	45.874	27.027	1
+Vilcabamba		PE	Junin	-11.357	-75.629	1
+Vitioara de Sus		RO	Prahova	45.180	26.066	1
+Vista Alegre		PE	Cajamarca Department	-7.356	-78.549	1
+Vieux Vouzan		FR	New Aquitaine	45.599	0.345	1
+Villa Alondra		PA	Colón	9.389	-79.782	1
+Ville		FR	Hauts-de-France	49.553	2.939	1
+Vista Hermosa		MX	Querétaro	20.755	-100.172	1
+Villa de Guadalupe Victoria		MX	Oaxaca	17.070	-97.611	1
+Villagatón		ES	Castille and León	42.634	-6.162	1
+Villars		FR	Provence-Alpes-Côte d'Azur	43.923	5.406	1
+Villevieux		FR	Bourgogne-Franche-Comté	46.737	5.464	1
+Villa Eréndira		MX	Michoacán	19.174	-101.891	1
+Vista Hermosa		MX	Puebla	19.910	-97.783	1
+Vingard		RO	Alba County	46.013	23.747	1
+Vico		IT	Campania	40.873	14.569	1
+Viessoix		FR	Normandy	48.839	-0.800	1
+Villa Campanile		IT	Tuscany	43.791	10.688	1
+Villard-Saint-Sauveur		FR	Bourgogne-Franche-Comté	46.360	5.862	1
+Villard-sur-Doron		FR	Auvergne-Rhône-Alpes	45.726	6.540	1
+Villy-Bocage		FR	Normandy	49.096	-0.643	1
+Villafranca de Ebro		ES	Aragon	41.575	-0.650	1
+Villance		BE	Wallonia	49.972	5.221	1
+Vid		HR	Dubrovnik-Neretva	43.080	17.626	1
+Villa Libertad		MX	Veracruz	18.814	-96.957	1
+Villapedre		ES	Asturias	43.546	-6.649	1
+Villepot		FR	Pays de la Loire	47.776	-1.278	1
+Villa Saviola		IT	Lombardy	45.030	10.800	1
+Villaggio Gulfi		IT	Sicily	37.038	14.682	1
+Ville-sur-Jarnioux		FR	Auvergne-Rhône-Alpes	45.962	4.608	1
+Villarazzo		IT	Veneto	45.680	11.904	1
+Vista Hermosa		MX	Oaxaca	16.536	-98.176	1
+Vicente Guerrero		MX	Chiapas	16.001	-93.749	1
+Visome		IT	Veneto	46.115	12.201	1
+Vinogradi Ludbreški		HR	Varaždin	46.235	16.629	1
+Vicente Guerrero		MX	Chiapas	17.291	-93.209	1
+Viterne		FR	Grand Est	48.588	6.030	1
+Villechétif		FR	Grand Est	48.312	4.143	1
+Viola		US	Wisconsin	43.506	-90.668	1
+Villette-lès-Dole		FR	Bourgogne-Franche-Comté	47.046	5.497	1
+Viudas de Poniente		MX	Aguascalientes	22.104	-102.085	1
+Villanovaforru		IT	Sardinia	39.632	8.870	1
+Viștea de Sus		RO	Brașov County	45.746	24.742	1
+Viașu		RO	Mehedinți County	44.354	22.826	1
+Villariès		FR	Occitanie	43.751	1.491	1
+Virmaše		SI	Škofja Loka	46.183	14.333	1
+Villa San Martino		IT	Emilia-Romagna	44.416	11.867	1
+Villaverde de Iscar		ES	Castille and León	41.307	-4.528	1
+Vista Hermosa		MX	Oaxaca	18.028	-96.450	1
+Villaluenga de la Vega		ES	Castille and León	42.524	-4.765	1
+Villeconin		FR	Île-de-France	48.514	2.125	1
+Villers-au-Tertre		FR	Hauts-de-France	50.302	3.182	1
+Vinchos		PE	Ayacucho	-13.242	-74.354	1
+Vivcharove		UA	Luhansk	49.854	38.585	1
+Vignoux-sous-les-Aix		FR	Centre-Val de Loire	47.188	2.465	1
+Villamanrique de Tajo		ES	Madrid	40.066	-3.237	1
+Villefort		FR	Occitanie	44.440	3.932	1
+Višnjan - Visignano		HR	Istria	45.276	13.721	1
+Villeloin-Coulangé		FR	Centre-Val de Loire	47.141	1.223	1
+Viburnum		US	Missouri	37.715	-91.135	1
+Vieux-Manoir		FR	Normandy	49.569	1.297	1
+Viane		FR	Occitanie	43.737	2.584	1
+Villa Nueva		MX	Querétaro	20.670	-99.820	1
+Villers-le-Gambon		BE	Wallonia	50.190	4.607	1
+Villers-Saint-Ghislain		BE	Wallonia	50.430	4.040	1
+Vinišće		HR	Split-Dalmatia	43.490	16.113	1
+Vieux-Rouen-sur-Bresle		FR	Normandy	49.834	1.720	1
+Villalba de la Sierra		ES	Castille-La Mancha	40.234	-2.089	1
+Villalba del Rey		ES	Castille-La Mancha	40.347	-2.639	1
+Virey-sous-Bar		FR	Grand Est	48.140	4.311	1
+Vissefjärda		SE	Kalmar	56.533	15.583	1
+Vissefjärda	Vissefjaerda	SE	Kalmar	56.533	15.583	1
+Villa Tres Cruces		MX	Sonora	26.906	-109.668	1
+Villazanzo de Valderaduey		ES	Castille and León	42.536	-4.965	1
+Visinale		IT	Friuli Venezia Giulia	45.896	12.614	1
+Villegusien-le-Lac		FR	Grand Est	47.736	5.321	1
+Villeneuve-sur-Verberie		FR	Hauts-de-France	49.275	2.690	1
+Vilkhuvatka		UA	Poltava	49.620	35.333	1
+Villers-Guislain		FR	Hauts-de-France	50.041	3.155	1
+Vívlos		GR	South Aegean	37.058	25.408	1
+Vicente Guerrero		MX	Chiapas	16.852	-93.218	1
+Villetta Barrea		IT	Abruzzo	41.776	13.939	1
+Vinkuran		HR	Istria	44.836	13.862	1
+Vilpiano		IT	Trentino-Alto Adige	46.559	11.223	1
+Vienna Center		US	Ohio	41.234	-80.653	1
+Vinnytski Stavy		UA	Kyiv Oblast	50.010	30.122	1
+Viotto		IT	Piedmont	44.903	7.439	1
+Villa de Guadalupe		MX	Guerrero	17.396	-98.836	1
+Villaobispo de Otero		ES	Castille and León	42.501	-6.058	1
+Villechenève		FR	Auvergne-Rhône-Alpes	45.813	4.406	1
+Villiers-le-Mahieu		FR	Île-de-France	48.861	1.772	1
+Villa Pasquali		IT	Lombardy	44.999	10.515	1
+Vișea		RO	Cluj County	46.856	23.874	1
+Villaorba		IT	Friuli Venezia Giulia	46.010	13.070	1
+Vira		CH	Ticino	46.143	8.842	1
+Villentrois		FR	Centre-Val de Loire	47.194	1.463	1
+Villers-Faucon		FR	Hauts-de-France	49.978	3.102	1
+Viviers-sur-Chiers		FR	Grand Est	49.473	5.633	1
+Villas de Guadalupe		MX	Guanajuato	20.949	-101.404	1
+Viničani		MK	Gradsko	41.601	21.898	1
+Vishnyavyets		BY	Minsk	53.347	26.689	1
+Vignale Monferrato		IT	Piedmont	45.010	8.397	1
+Villers-sur-le-Roule		FR	Normandy	49.197	1.326	1
+Viișoara		RO	Bacău County	46.231	26.885	1
+Vienne-le-Château		FR	Grand Est	49.191	4.887	1
+Victoria		MX	Puebla	18.655	-97.941	1
+Via Fausto Coppi		IT	Campania	41.210	14.528	1
+Villiers-au-Bouin		FR	Centre-Val de Loire	47.575	0.313	1
+Vivaro		IT	Friuli Venezia Giulia	46.077	12.779	1
+Viehdorf		AT	Lower Austria	48.151	14.893	1
+Villemanoche		FR	Bourgogne-Franche-Comté	48.300	3.181	1
+Villeneuve-sur-Auvers		FR	Île-de-France	48.475	2.248	1
+Vippachedelhausen		DE	Thuringia	51.081	11.209	1
+Vicente Guerrero (El Mogote)		MX	Nayarit	22.003	-105.379	1
+Villares del Saz		ES	Castille-La Mancha	39.841	-2.504	1
+Villa Pesqueira		MX	Sonora	29.118	-109.967	1
+Villafáfila		ES	Castille and León	41.847	-5.615	1
+Vitino		UA	Crimea	45.217	33.160	1
+Vighizzolo d'Este		IT	Veneto	45.176	11.625	1
+Vicos		PE	Ancash	-9.328	-77.552	1
+Ville-en-Vermois		FR	Grand Est	48.615	6.254	1
+Vișinii		RO	Călărași County	44.297	27.186	1
+Vicente Guerrero		MX	Chiapas	16.385	-91.675	1
+Victory Mills		US	New York	43.088	-73.594	1
+Vieux-Moulin		FR	Hauts-de-France	49.393	2.933	1
+Villeroy		FR	Île-de-France	48.983	2.782	1
+Viile Apei		RO	Maramureş	47.781	23.291	1
+Villers-Saint-Frambourg		FR	Hauts-de-France	49.255	2.640	1
+Villamayor de Calatrava		ES	Castille-La Mancha	38.788	-4.138	1
+Villanueva (Villa Nueva)		MX	Michoacán	20.323	-102.356	1
+Vicente Guerrero		MX	Chiapas	17.132	-93.060	1
+Vicente Guerrero		MX	Veracruz	19.918	-97.267	1
+Viehhofen		AT	Salzburg	47.367	12.733	1
+Vieux		FR	Normandy	49.107	-0.434	1
+Villequier-Aumont		FR	Hauts-de-France	49.658	3.206	1
+Villa del Campo		ES	Extremadura	40.142	-6.427	1
+Villaines-sous-Bois		FR	Île-de-France	49.076	2.358	1
+Virgin Arm-Carter's Cove		CA	Newfoundland and Labrador	49.533	-54.781	1
+Villa Hidalgo		MX	Durango	26.251	-104.914	1
+Villers-Saint-Amand		BE	Wallonia	50.623	3.731	1
+Vīrā’ī		IR	Hamadan Province	34.722	48.226	1
+Vicente Guerrero		MX	Hidalgo	21.052	-99.312	1
+Villalcampo		ES	Castille and León	41.522	-6.048	1
+Villarroya de la Sierra		ES	Aragon	41.463	-1.784	1
+Villamiel		ES	Extremadura	40.186	-6.784	1
+Vins-sur-Caramy		FR	Provence-Alpes-Côte d'Azur	43.434	6.142	1
+Vieilley		FR	Bourgogne-Franche-Comté	47.336	6.080	1
+Vilminore		IT	Lombardy	45.998	10.095	1
+Villadoro		IT	Sicily	37.692	14.260	1
+Villesèquelande		FR	Occitanie	43.238	2.232	1
+Visnes		NO	Rogaland	59.357	5.238	1
+Villas del Mediterráneo		MX	Aguascalientes	21.843	-102.329	1
+Villaharta		ES	Andalusia	38.133	-4.900	1
+Vinberg		SE	Halland	56.950	12.544	1
+Vittefleur		FR	Normandy	49.821	0.637	1
+Viișoara Mică		RO	Botoșani County	48.154	26.786	1
+Vignale		IT	Emilia-Romagna	44.637	10.399	1
+Villaromagnano		IT	Piedmont	44.850	8.888	1
+Virgin		US	Utah	37.208	-113.188	1
+Villa Cárdenas		MX	Zacatecas	24.290	-103.105	1
+Villalba de Duero		ES	Castille and León	41.682	-3.744	1
+Villars-sur-Var		FR	Provence-Alpes-Côte d'Azur	43.937	7.097	1
+Villanova		IT	Emilia-Romagna	44.381	12.116	1
+Vicso		PE	Junin	-11.972	-75.355	1
+Villaverde de Medina		ES	Castille and León	41.307	-5.026	1
+Višňová		CZ	Central Bohemia	49.706	14.145	1
+Vicksburg		US	Arizona	33.744	-113.752	1
+Vienna		US	Missouri	38.187	-91.947	1
+Villahermosa		MX	Chiapas	16.017	-93.819	1
+Villaines-sous-Lucé		FR	Pays de la Loire	47.866	0.482	1
+Viñas		PE	Huancavelica	-12.416	-74.862	1
+Vicente Guerrero		MX	Chiapas	17.886	-93.139	1
+Victoria Crescent		CA	Manitoba	49.840	-97.127	1
+Videlles		FR	Île-de-France	48.465	2.430	1
+Vidov		CZ	South Bohemian Region	48.927	14.495	1
+Villaescusa de Haro		ES	Castille-La Mancha	39.599	-2.674	1
+Villa del Bosco		IT	Veneto	45.216	12.031	1
+Villefranche		IT	Aosta Valley	45.741	7.416	1
+Villons-les-Buissons		FR	Normandy	49.240	-0.410	1
+Viejo Nicapa		MX	Chiapas	17.424	-93.211	1
+Viișoara		RO	Vaslui County	46.643	27.786	1
+Videm		SI	Municipality of Dobrepolje	45.850	14.694	1
+Villafontana		IT	Veneto	45.293	11.085	1
+Villaminaya		ES	Castille-La Mancha	39.712	-3.871	1
+Vielbach		DE	Rheinland-Pfalz	50.511	7.772	1
+Viella		FR	Occitanie	43.599	-0.139	1
+Villa de Guadalupe		MX	Guanajuato	20.566	-101.382	1
+Vigo di Ton		IT	Trentino-Alto Adige	46.265	11.088	1
+Villa Hermosa		MX	Veracruz	18.971	-97.159	1
+Virolyubivka		UA	Donetsk	48.610	37.719	1
+Vilaller		ES	Catalonia	42.476	0.717	1
+Villa Oliveti		IT	Abruzzo	42.338	14.067	1
+Vignols		FR	New Aquitaine	45.320	1.390	1
+Vika		SE	Dalarna	60.513	15.716	1
+Villeneuve-sous-Dammartin		FR	Île-de-France	49.035	2.641	1
+Villalago		IT	Abruzzo	41.935	13.839	1
+Villapriolo		IT	Sicily	37.630	14.193	1
+Viñedos Rivier		MX	Aguascalientes	21.978	-102.286	1
+Vitré		FR	New Aquitaine	46.283	-0.198	1
+Vinoté		MX	Chiapas	17.148	-92.511	1
+Villa Morelos		MX	Jalisco	20.056	-103.146	1
+Vilémov		CZ	Ústí nad Labem Region	50.301	13.312	1
+Ville-Houdlémont		FR	Grand Est	49.546	5.648	1
+Vinaixa		ES	Catalonia	41.433	0.983	1
+Víceměřice		CZ	Olomouc Region	49.344	17.172	1
+Villaggio Busonera		IT	Veneto	45.147	12.096	1
+Villa di Molvena		IT	Veneto	45.727	11.625	1
+Vilne Zaporizhzhya		UA	Mykolaiv	47.573	32.620	1
+Villagrande		IT	The Marches	43.806	12.861	1
+Villa Nueva		MX	Oaxaca	16.561	-97.824	1
+Villas Fontana [Fraccionamiento]		MX	Querétaro	20.659	-100.407	1
+Villejésus		FR	New Aquitaine	45.895	0.030	1
+Vícov		CZ	Olomouc Region	49.488	16.960	1
+Vidnozhyne		UA	Zaporizhzhia	47.326	35.034	1
+Villamantilla		ES	Madrid	40.338	-4.130	1
+Villanueva		MX	Veracruz	18.692	-95.989	1
+Vittinge		SE	Uppsala	59.900	17.067	1
+Villars-Burquin		CH	Vaud	46.849	6.628	1
+Vilaplana		ES	Catalonia	41.228	1.033	1
+Villanueva del Huerva		ES	Aragon	41.353	-1.036	1
+Villemurlin		FR	Centre-Val de Loire	47.686	2.335	1
+Villers-Marmery		FR	Grand Est	49.135	4.196	1
+Visuia		RO	Bistrița-Năsăud County	46.837	24.295	1
+Villaflores		MX	Chiapas	17.356	-92.961	1
+Villanueva de la Sierra		ES	Extremadura	40.202	-6.406	1
+Villarrín de Campos		ES	Castille and León	41.795	-5.639	1
+Villers-Saint-Siméon		BE	Wallonia	50.711	5.539	1
+Viroaga		RO	Constanța County	43.872	28.089	1
+Villeneuve-les-Bordes		FR	Île-de-France	48.483	3.049	1
+Vilshynky		UA	Zakarpattia	48.778	22.649	1
+Villars		FR	New Aquitaine	45.420	0.754	1
+Villa Motta		IT	Emilia-Romagna	44.825	10.997	1
+Villamor de los Escuderos		ES	Castille and León	41.252	-5.575	1
+Villeneuve-du-Paréage		FR	Occitanie	43.154	1.637	1
+Villanueva de las Manzanas		ES	Castille and León	42.473	-5.480	1
+Vis-en-Artois		FR	Hauts-de-France	50.248	2.939	1
+Viduque		PE	Piura	-5.250	-80.661	1
+Villa Hermosa		MX	Veracruz	20.956	-97.585	1
+Viazivok		UA	Poltava	49.955	32.941	1
+Villeton		FR	New Aquitaine	44.375	0.288	1
+Via S. Giovanni		IT	Campania	41.213	14.511	1
+Vicente Guerrero		MX	Quintana Roo	20.983	-87.492	1
+Vieux-Ferrette		FR	Grand Est	47.503	7.301	1
+Villanova Solaro		IT	Piedmont	44.730	7.574	1
+Villa Vomano		IT	Abruzzo	42.613	13.764	1
+Villers-devant-Orval		BE	Wallonia	49.619	5.330	1
+Viala-du-Tarn		FR	Occitanie	44.072	2.877	1
+Villa San Leonardo		IT	Abruzzo	42.311	14.400	1
+Vicdessos		FR	Occitanie	42.770	1.498	1
+Victory		US	New York	43.197	-76.654	1
+Vienna		US	Maine	44.533	-69.985	1
+Ville-en-Tardenois		FR	Grand Est	49.181	3.800	1
+Vișinelu		RO	Mureș County	46.738	24.102	1
+Vista Alegre		PE	San Martín Department	-5.825	-77.395	1
+Villedieu		FR	Provence-Alpes-Côte d'Azur	44.284	5.035	1
+Villarodin		FR	Auvergne-Rhône-Alpes	45.208	6.710	1
+Vibeuf		FR	Normandy	49.693	0.904	1
+Villa Nueva		MX	Oaxaca	18.178	-96.981	1
+Vinchos		PE	Pasco	-10.440	-76.284	1
+Villa Hidalgo		MX	Guerrero	16.726	-98.397	1
+Vimont		FR	Normandy	49.122	-0.199	1
+Villa		IT	Trentino-Alto Adige	46.780	11.690	1
+Ville		IT	Tuscany	43.566	11.571	1
+Viracachá		CO	Boyacá	5.436	-73.296	1
+Vicalvi		IT	Lazio	41.678	13.708	1
+Vilcacoto		PE	Junin	-12.015	-75.181	1
+Villalta		IT	Veneto	45.577	11.680	1
+Virtsu		EE	Pärnumaa	58.570	23.524	1
+Visole		SI	Municipality of Slovenska Bistrica	46.404	15.528	1
+Victory Heights		AU	Queensland	-26.172	152.690	1
+Villapourçon		FR	Bourgogne-Franche-Comté	46.949	3.959	1
+Villa Grande		IT	Abruzzo	42.329	14.364	1
+Villa Hermosa		MX	Oaxaca	16.210	-95.124	1
+Villa Hermosa (San José)		MX	Puebla	19.259	-97.080	1
+Villanueva de Sigena		ES	Aragon	41.716	-0.009	1
+Villefranche		FR	Bourgogne-Franche-Comté	47.933	3.133	1
+Vista Hermosa		MX	Puebla	18.076	-98.133	1
+Vivo d'Orcia		IT	Tuscany	42.932	11.642	1
+Vitrac-Saint-Vincent		FR	New Aquitaine	45.796	0.494	1
+Vixtha de Madero		MX	Hidalgo	20.274	-99.040	1
+Villalba de los Alcores		ES	Castille and León	41.864	-4.861	1
+Vikevåg		NO	Rogaland	59.098	5.698	1
+Villedieu		FR	Auvergne-Rhône-Alpes	44.999	3.064	1
+Villeherviers		FR	Centre-Val de Loire	47.367	1.800	1
+Villa Littorio		IT	Campania	40.366	15.337	1
+Villemoyenne		FR	Grand Est	48.179	4.227	1
+Villers-la-Chèvre		FR	Grand Est	49.503	5.696	1
+Vilvestre		ES	Castille and León	41.106	-6.727	1
+Vidsel		SE	Norrbotten	65.835	20.519	1
+Viens		FR	Provence-Alpes-Côte d'Azur	43.895	5.565	1
+Villiers-le-Sec		FR	Grand Est	48.104	5.062	1
+Vitovlje		SI	Urban Municipality of Nova Gorica	45.939	13.766	1
+Vicoleni		RO	Botoșani County	47.880	26.848	1
+Villers-Canivet		FR	Normandy	48.941	-0.256	1
+Vigalfo		IT	Lombardy	45.196	9.282	1
+Villa Zaccheo		IT	Abruzzo	42.697	13.848	1
+Villers-la-Tour		BE	Wallonia	50.036	4.261	1
+Visterna		RO	Tulcea County	44.860	28.771	1
+Vigellio		IT	Piedmont	45.461	8.115	1
+Vignola		IT	Lombardy	46.088	9.275	1
+Viișoara		RO	Dolj	44.232	24.112	1
+Villers		FR	Auvergne-Rhône-Alpes	46.121	4.221	1
+Villafrechós		ES	Castille and León	41.893	-5.219	1
+Villemotier		FR	Auvergne-Rhône-Alpes	46.347	5.321	1
+Vieux-Mesnil		FR	Hauts-de-France	50.253	3.861	1
+Villa Hermosa (Villa Nueva)		MX	Veracruz	18.606	-96.844	1
+Villemoisan		FR	Pays de la Loire	47.464	-0.893	1
+Villerable		FR	Centre-Val de Loire	47.758	1.031	1
+Vielist		DE	Mecklenburg-Vorpommern	53.554	12.640	1
+Vistieru		RO	Prahova	45.223	25.702	1
+Vialas		FR	Occitanie	44.334	3.896	1
+Vicas		PE	Lima region	-11.712	-76.602	1
+Villa Felice		IT	Lazio	41.555	13.618	1
+Villardeciervos		ES	Castille and León	41.942	-6.286	1
+Villemoutiers		FR	Centre-Val de Loire	47.995	2.560	1
+Vingrau		FR	Occitanie	42.849	2.778	1
+Vignonet		FR	New Aquitaine	44.844	-0.163	1
+Villarejo-Periesteban		ES	Castille-La Mancha	39.872	-2.441	1
+Vilque Chico		PE	Puno	-15.215	-69.689	1
+Villa Hermosa		MX	Durango	24.848	-105.122	1
+Villa Nueva		MX	Veracruz	19.516	-96.663	1
+Villagrande		IT	Emilia-Romagna	43.841	12.360	1
+Villaraspa		IT	Veneto	45.718	11.626	1
+Villette		FR	Île-de-France	48.928	1.692	1
+Vinto Bajo		PE	Lima region	-10.689	-77.695	1
+Villers-Saint-Barthélemy		FR	Hauts-de-France	49.397	1.949	1
+Vilshanka		UA	Poltava	50.041	33.023	1
+Vișag		RO	Timiș County	45.550	21.812	1
+Vierves-sur-Viroin		BE	Wallonia	50.081	4.634	1
+Villers-le-Sec		FR	Bourgogne-Franche-Comté	47.599	6.220	1
+Vigolo Marchese		IT	Emilia-Romagna	44.880	9.844	1
+Vinay		FR	Grand Est	49.011	3.899	1
+Villastar		ES	Aragon	40.281	-1.151	1
+Vitis		PE	Lima region	-12.224	-75.808	1
+Vivario		FR	Corsica	42.171	9.171	1
+Vizcaíno		MX	Veracruz	20.484	-97.568	1
+Villa Darién		PA	Darién	8.545	-78.008	1
+Vīshkā-ye Bālā Maḩalleh		IR	Gilan Province	37.335	49.736	1
+Vigo Rendena		IT	Trentino-Alto Adige	46.080	10.721	1
+Vilamarín		ES	Galicia	42.465	-7.891	1
+Villalfonsina		IT	Abruzzo	42.160	14.569	0
+Villaluenga del Rosario		ES	Andalusia	36.696	-5.386	0
+Villanuova		IT	Lombardy	45.442	9.867	0
+Villasbuenas de Gata		ES	Extremadura	40.179	-6.626	0
+Villar San Costanzo		IT	Piedmont	44.485	7.382	0
+Villaconejos de Trabaque		ES	Castille-La Mancha	40.401	-2.320	0
+Villabáñez		ES	Castille and León	41.631	-4.522	0
+Viggianello		IT	Basilicate	39.972	16.085	0
+Vigolo		IT	Lombardy	45.716	10.026	0
+Villar de Cañas		ES	Castille-La Mancha	39.779	-2.564	0
+Villa Basilica		IT	Tuscany	43.926	10.645	0
+Villamayor de Campos		ES	Castille and León	41.899	-5.360	0
+Viarigi		IT	Piedmont	44.981	8.357	0
+Villarejo del Valle		ES	Castille and León	40.286	-4.997	0
+Viù		IT	Piedmont	45.238	7.373	0
+Viveros		ES	Castille-La Mancha	38.773	-2.574	0
+Videm pri Ptuju		SI	Municipality of Videm	46.369	15.906	0
+Villalmanzo		ES	Castille and León	42.048	-3.742	0
+Villanova del Sillaro		IT	Lombardy	45.238	9.482	0
+Villademor de la Vega		ES	Castille and León	42.270	-5.568	0
+Visoko		HR	Varaždin	46.090	16.325	0
+Villa Santo Stefano		IT	Lazio	41.517	13.310	0
+Vinebre		ES	Catalonia	41.185	0.589	0
+Vistrorio		IT	Piedmont	45.441	7.768	0
+Viktorsberg		AT	Vorarlberg	47.301	9.675	0
+Villalar de los Comuneros		ES	Castille and León	41.550	-5.138	0
+Villahermosa del Río		ES	Valencia	40.203	-0.420	0
+Villoldo		ES	Castille and León	42.248	-4.596	0
+Vico Canavese		IT	Piedmont	45.493	7.779	0
+Virneburg		DE	Rheinland-Pfalz	50.350	7.083	0
+Villanueva de las Cruces		ES	Andalusia	37.628	-7.024	0
+Viguera		ES	La Rioja	42.309	-2.533	0
+Vistabella del Maestrazgo		ES	Valencia	40.296	-0.294	0
+Villaseco de los Reyes		ES	Castille and León	41.163	-6.184	0
+Villagarcía de Campos		ES	Castille and León	41.780	-5.192	0
+Villanueva de San Carlos		ES	Castille-La Mancha	38.622	-3.909	0
+Villariezo		ES	Castille and León	42.270	-3.733	0
+Villaverde y Pasaconsol		ES	Castille-La Mancha	39.771	-2.266	0
+Villanueva de Oscos		ES	Asturias	43.311	-6.986	0
+Villanúa		ES	Aragon	42.680	-0.538	0
+Villa Lourdes		PA	Los Santos Province	7.810	-80.472	0
+Villaverde de Guadalimar		ES	Castille-La Mancha	38.455	-2.518	0
+Villaviudas		ES	Castille and León	41.962	-4.342	0
+Vinadio		IT	Piedmont	44.308	7.176	0
+Villota del Páramo		ES	Castille and León	42.552	-4.849	0
+Villoslada de Cameros		ES	La Rioja	42.114	-2.674	0
+Villa Rendena		IT	Trentino-Alto Adige	46.063	10.713	0
+Villafranca de Duero		ES	Castille and León	41.433	-5.302	0
+Villaflores		ES	Castille and León	41.084	-5.234	0
+Viloria		ES	Castille and León	41.446	-4.384	0
+Vilcanchos		PE	Ayacucho	-13.612	-74.532	0
+Villalengua		ES	Aragon	41.435	-1.841	0
+Viento Frío		PA	Colón	9.583	-79.407	0
+Villa Mainero		MX	Tamaulipas	24.560	-99.616	0
+Vik		NO	Nordland	65.313	12.167	0
+Vinchio		IT	Piedmont	44.811	8.321	0
+Villabrázaro		ES	Castille and León	42.054	-5.727	0
+Villanova Marchesana		IT	Veneto	44.992	11.967	0
+Villa Sant'Angelo		IT	Abruzzo	42.270	13.537	0
+Villeneuve		IT	Aosta Valley	45.702	7.207	0
+Villalazán		ES	Castille and León	41.494	-5.589	0
+Villafranca del Campo		ES	Aragon	40.695	-1.347	0
+Villa Sant'Antonio		IT	Sardinia	39.859	8.902	0
+Villel		ES	Aragon	40.235	-1.186	0
+Villamandos		ES	Castille and León	42.181	-5.594	0
+Villanázar		ES	Castille and León	41.974	-5.780	0
+Villar del Humo		ES	Castille-La Mancha	39.867	-1.633	0
+Villaescusa		ES	Castille and León	41.206	-5.464	0
+Villar de Ciervo		ES	Castille and León	40.738	-6.739	0
+Villamesías		ES	Extremadura	39.246	-5.873	0
+Viticuso		IT	Lazio	41.525	13.970	0
+Vilanova de Sau		ES	Catalonia	41.947	2.384	0
+Villahoz		ES	Castille and León	42.076	-3.913	0
+Villa Verde		IT	Sardinia	39.796	8.821	0
+Vitomarci		SI	Municipality of Sveti Andraž v Slovenskih Goricah	46.528	15.939	0
+Vilanant		ES	Catalonia	42.255	2.889	0
+Villanova Truschedu		IT	Sardinia	39.988	8.752	0
+Vidracco		IT	Piedmont	45.431	7.757	0
+Villar de Peralonso		ES	Castille and León	41.032	-6.223	0
+Villangómez		ES	Castille and León	42.180	-3.774	0
+Villamoronta		ES	Castille and León	42.403	-4.699	0
+Eskuernaga / Villabuena de Álava	Villabuena de Alava	ES	Basque Country	42.548	-2.666	0
+Villanueva de Azoague		ES	Castille and León	41.976	-5.664	0
+Viandar de la Vera		ES	Extremadura	40.122	-5.536	0
+Villa d'Oneta		IT	Lombardy	45.871	9.819	0
+Villa del Bosco		IT	Piedmont	45.617	8.278	0
+Vilamacolum		ES	Catalonia	42.196	3.057	0
+Villanueva de Alcorón		ES	Castille-La Mancha	40.680	-2.251	0
+Villarboit		IT	Piedmont	45.438	8.337	0
+Villavicencio de los Caballeros		ES	Castille and León	42.059	-5.236	0
+Vilca		PE	Huancavelica	-12.477	-75.183	0
+Villalba de la Lampreana		ES	Castille and León	41.743	-5.641	0
+Vista Alegre		PE	Amazonas	-6.151	-77.301	0
+Vigo di Cadore		IT	Veneto	46.499	12.471	0
+Villalobos		ES	Castille and León	41.946	-5.475	0
+Villanueva de Gumiel		ES	Castille and León	41.738	-3.627	0
+Villasrubias		ES	Castille and León	40.338	-6.639	0
+Villa		IT	Piedmont	44.719	7.941	0
+Villa-Nabian		IT	Aosta Valley	45.690	7.705	0
+Villar de Domingo García		ES	Castille-La Mancha	40.237	-2.291	0
+Vione		IT	Lombardy	46.248	10.448	0
+Villadepera		ES	Castille and León	41.547	-6.133	0
+Villar de la Yegua		ES	Castille and León	40.726	-6.704	0
+Villasbuenas		ES	Castille and León	41.063	-6.597	0
+Vižinada		HR	Istria	45.329	13.759	0
+Viñac		PE	Lima region	-12.931	-75.779	0
+Villavaliente		ES	Castille-La Mancha	39.126	-1.457	0
+Villette		IT	Piedmont	46.132	8.534	0
+Villaveza del Agua		ES	Castille and León	41.919	-5.679	0
+Villar de Torre		ES	La Rioja	42.371	-2.864	0
+Villaherreros		ES	Castille and León	42.390	-4.463	0
+Villarrubio		ES	Castille-La Mancha	39.945	-2.894	0
+Villalube		ES	Castille and León	41.610	-5.545	0
+Vingt Cinq		MU	Agalega Islands	-10.388	56.618	0
+Villafruela		ES	Castille and León	41.916	-3.914	0
+Villatoro		ES	Castille and León	40.556	-5.113	0
+Villanueva de los Caballeros		ES	Castille and León	41.759	-5.248	0
+Villar de Plasencia		ES	Extremadura	40.138	-6.028	0
+Villarrabé		ES	Castille and León	42.421	-4.784	0
+Villasandino		ES	Castille and León	42.371	-4.110	0
+Villa San Secondo		IT	Piedmont	45.005	8.135	0
+Villagonzalo de Tormes		ES	Castille and León	40.892	-5.497	0
+Villalba de Guardo		ES	Castille and León	42.722	-4.823	0
+Villa Celiera		IT	Abruzzo	42.382	13.859	0
+Vigliano d'Asti		IT	Piedmont	44.834	8.229	0
+Vinzaglio		IT	Piedmont	45.323	8.520	0
+Villamediana		ES	Castille and León	42.050	-4.361	0
+Viale		IT	Piedmont	45.000	8.050	0
+Videmala		ES	Castille and León	41.613	-6.041	0
+Vialfrè		IT	Piedmont	45.381	7.818	0
+Villar del Cobo		ES	Aragon	40.395	-1.673	0
+Vivaro Romano		IT	Lazio	42.101	13.006	0
+Villanueva del Conde		ES	Castille and León	40.510	-6.012	0
+Villel de Mesa		ES	Castille-La Mancha	41.126	-1.991	0
+Villaturde		ES	Castille and León	42.378	-4.671	0
+Villafeliche		ES	Aragon	41.195	-1.510	0
+Villamayor de los Montes		ES	Castille and León	42.106	-3.765	0
+Villasarracino		ES	Castille and León	42.412	-4.496	0
+Villar de la Encina		ES	Castille-La Mancha	39.637	-2.522	0
+Villamol		ES	Castille and León	42.428	-5.048	0
+Villardefrades		ES	Castille and León	41.724	-5.255	0
+Villarluengo		ES	Aragon	40.648	-0.531	0
+Villarmayor		ES	Castille and León	41.015	-5.972	0
+Villavaquerín		ES	Castille and León	41.664	-4.463	0
+Villalcázar de Sirga		ES	Castille and León	42.317	-4.543	0
+Villaseco de los Gamitos		ES	Castille and León	41.036	-6.113	0
+Villaverde de Guareña		ES	Castille and León	41.064	-5.525	0
+Virginia City		US	Montana	45.294	-111.946	0
+Villarreal de Huerva		ES	Aragon	41.190	-1.290	0
+Villatoya		ES	Castille-La Mancha	39.333	-1.300	0
+Villavendimio		ES	Castille and León	41.578	-5.343	0
+Villavieja del Lozoya		ES	Madrid	41.004	-3.669	0
+Villa General Roca		AR	San Luis	-32.666	-66.451	0
+Viola		IT	Piedmont	44.291	7.965	0
+Villadeati		IT	Piedmont	45.072	8.168	0
+Villarroya de los Pinares		ES	Aragon	40.529	-0.669	0
+Villar de Gallimazo		ES	Castille and León	40.954	-5.288	0
+Visiedo		ES	Aragon	40.686	-1.097	0
+Vilopriu		ES	Catalonia	42.100	3.000	0
+Villalba de los Llanos		ES	Castille and León	40.800	-5.976	0
+Villamartín de Don Sancho		ES	Castille and León	42.569	-5.061	0
+Villarta-Quintana		ES	La Rioja	42.430	-3.048	0
+Villaquirán de los Infantes		ES	Castille and León	42.227	-4.009	0
+Villar del Río		ES	Castille and León	42.076	-2.351	0
+Villalba de Rioja		ES	La Rioja	42.610	-2.887	0
+Villán de Tordesillas		ES	Castille and León	41.593	-4.922	0
+Villafranca de la Sierra		ES	Castille and León	40.498	-5.230	0
+Villamoratiel de las Matas		ES	Castille and León	42.398	-5.301	0
+Vilamaniscle		ES	Catalonia	42.375	3.068	0
+Vilariño		ES	Galicia	42.167	-7.183	0
+Vilanova de Prades		ES	Catalonia	41.349	0.957	0
+Villanueva de Campeán		ES	Castille and León	41.354	-5.770	0
+Vidrà		ES	Catalonia	42.123	2.310	0
+Villanueva del Campillo		ES	Castille and León	40.576	-5.180	0
+Villanueva del Aceral		ES	Castille and León	41.041	-4.854	0
+Villares de Yeltes		ES	Castille and León	40.866	-6.413	0
+Villanueva de las Peras		ES	Castille and León	41.935	-5.979	0
+Villaverde del Monte		ES	Castille and León	42.161	-3.814	0
+Villa Santa Lucia degli Abruzzi		IT	Abruzzo	42.333	13.778	0
+Villardiegua de la Ribera		ES	Castille and León	41.535	-6.183	0
+Villaferrueña		ES	Castille and León	42.098	-5.858	0
+Villalbarba		ES	Castille and León	41.604	-5.213	0
+Villaga		IT	Veneto	45.403	11.535	0
+Vicoli		IT	Abruzzo	42.341	13.897	0
+Villodrigo		ES	Castille and León	42.144	-4.095	0
+Villafuerte		ES	Castille and León	41.734	-4.324	0
+Villar de los Navarros		ES	Aragon	41.159	-1.042	0
+Villamayor de Monjardín		ES	Navarre	42.629	-2.105	0
+Villaflor		ES	Castille and León	40.759	-4.874	0
+Villanueva de Gómez		ES	Castille and León	40.883	-4.716	0
+Villabraz		ES	Castille and León	42.247	-5.446	0
+Villa Collemandina		IT	Tuscany	44.159	10.398	0
+Villa del Rey		ES	Extremadura	39.660	-6.821	0
+Villameriel		ES	Castille and León	42.528	-4.476	0
+Villeguillo		ES	Castille and León	41.253	-4.580	0
+Villalba de Perejil		ES	Aragon	41.327	-1.548	0
+Villaescusa de Roa		ES	Castille and León	41.727	-4.017	0
+Villamartín de Campos		ES	Castille and León	42.016	-4.664	0
+Villaveza de Valverde		ES	Castille and León	41.945	-5.848	0
+Villarmentero de Esgueva		ES	Castille and León	41.685	-4.546	0
+Villanueva de San Mancio		ES	Castille and León	41.928	-5.012	0
+Villanueva de Argaño		ES	Castille and León	42.380	-3.934	0
+Villar del Pozo		ES	Castille-La Mancha	38.850	-3.964	0
+Villalbilla de Gumiel		ES	Castille and León	41.806	-3.626	0
+Villardondiego		ES	Castille and León	41.585	-5.377	0
+Villahán		ES	Castille and León	42.050	-4.131	0
+Viñuelas		ES	Castille-La Mancha	40.792	-3.340	0
+Villaciervos		ES	Castille and León	41.762	-2.627	0
+Villa Faraldi		IT	Liguria	43.968	8.090	0
+Villalgordo del Marquesado		ES	Castille-La Mancha	39.682	-2.509	0
+Villar de Samaniego		ES	Castille and León	41.117	-6.433	0
+Villaco		ES	Castille and León	41.740	-4.268	0
+Villegas		ES	Castille and León	42.469	-4.018	0
+Villalonso		ES	Castille and León	41.598	-5.298	0
+Viguí		PA	Veraguas Province	8.340	-81.498	0
+Viniegra de Abajo		ES	La Rioja	42.151	-2.889	0
+Villanuño de Valdavia		ES	Castille and León	42.508	-4.519	0
+Villasexmir		ES	Castille and León	41.639	-5.065	0
+Villahermosa del Campo		ES	Aragon	41.109	-1.247	0
+Villamalur		ES	Valencia	39.967	-0.400	0
+Villanueva del Rebollar		ES	Castille and León	42.241	-4.743	0
+Villovieco		ES	Castille and León	42.295	-4.481	0
+Villanueva de Cameros		ES	La Rioja	42.167	-2.650	0
+Villaverde-Mogina		ES	Castille and León	42.160	-4.050	0
+Viganella		IT	Piedmont	46.052	8.194	0
+Villacid de Campos		ES	Castille and León	42.083	-5.125	0
+Villar del Salz		ES	Aragon	40.682	-1.500	0
+Villafrades de Campos		ES	Castille and León	42.079	-4.971	0
+Vidayanes		ES	Castille and León	41.910	-5.574	0
+Villárdiga		ES	Castille and León	41.819	-5.464	0
+Vita		ES	Castille and León	40.812	-5.006	0
+Villadoz		ES	Aragon	41.162	-1.288	0
+Vierlas		ES	Aragon	41.927	-1.681	0
+Villar de Fallaves		ES	Castille and León	41.925	-5.340	0
+Villasayas		ES	Castille and León	41.353	-2.610	0
+Villalobar de Rioja		ES	La Rioja	42.491	-2.964	0
+Villamayor de Treviño		ES	Castille and León	42.460	-4.119	0
+Villasila de Valdavia		ES	Castille and León	42.532	-4.559	0
+Villacarralón		ES	Castille and León	42.190	-5.043	0
+Villagalijo		ES	Castille and León	42.349	-3.192	0
+Villagómez la Nueva		ES	Castille and León	42.156	-5.142	0
+Villaconancio		ES	Castille and León	41.872	-4.224	0
+Villalcón		ES	Castille and León	42.293	-4.855	0
+Vivel del Río Martín		ES	Aragon	40.871	-0.939	0
+Villamuriel de Campos		ES	Castille and León	41.947	-5.207	0
+Villaprovedo		ES	Castille and León	42.517	-4.396	0
+Villarroya del Campo		ES	Aragon	41.143	-1.324	0
+Villanova Biellese		IT	Piedmont	45.482	8.194	0
+Villavellid		ES	Castille and León	41.692	-5.276	0
+Viñegra de Moraña		ES	Castille and León	40.851	-4.921	0
+Villanueva de Jiloca		ES	Aragon	41.076	-1.390	0
+Villavelayo		ES	La Rioja	42.131	-2.986	0
+Villa de Ves		ES	Castille-La Mancha	39.200	-1.233	0
+Villaverde de Rioja		ES	La Rioja	42.321	-2.814	0
+Villaseca de Uceda		ES	Castille-La Mancha	40.818	-3.349	0
+Villazopeque		ES	Castille and León	42.198	-4.017	0
+Villarejo de Montalbán		ES	Castille-La Mancha	39.769	-4.573	0
+Villalaco		ES	Castille and León	42.156	-4.259	0
+Viana de Duero		ES	Castille and León	41.534	-2.461	0
+Villa Biscossi		IT	Lombardy	45.091	8.787	0
+Villacidaler		ES	Castille and León	42.222	-4.977	0
+Villar de Corneja		ES	Castille and León	40.475	-5.433	0
+Villaeles de Valdavia		ES	Castille and León	42.566	-4.583	0
+Villoruebo		ES	Castille and León	42.169	-3.442	0
+Villaldemiro		ES	Castille and León	42.247	-3.985	0
+Villanueva de Viver		ES	Valencia	40.050	-0.650	0
+Vidra		RO	Alba County	46.368	22.888	0
+Villaescusa la Sombría		ES	Castille and León	42.415	-3.418	0
+Villatuelda		ES	Castille and León	41.815	-3.881	0
+Villamuera de la Cueza		ES	Castille and León	42.258	-4.689	0
+Viloria de Rioja		ES	Castille and León	42.426	-3.101	0
+Villageriz		ES	Castille and León	42.119	-5.956	0
+Villanueva de Teba		ES	Castille and León	42.649	-3.163	0
+Villaseca de Henares		ES	Castille-La Mancha	40.961	-2.798	0
+Villaverde de Montejo		ES	Castille and León	41.522	-3.655	0
+Villaquirán de la Puebla		ES	Castille and León	42.283	-4.100	0
+Villar del Ala		ES	Castille and León	41.916	-2.567	0
+Vizcaínos		ES	Castille and León	42.104	-3.267	0
+Villores		ES	Valencia	40.675	-0.200	0
+Villalán de Campos		ES	Castille and León	42.015	-5.236	0
+Villanueva del Rebollar de la Sierra		ES	Aragon	40.891	-1.008	0
+Villares de Jadraque		ES	Castille-La Mancha	41.102	-3.026	0
+Villarmuerto		ES	Castille and León	41.056	-6.363	0
+Villabaruz de Campos		ES	Castille and León	42.011	-4.996	0
+Villar del Infantado		ES	Castille-La Mancha	40.455	-2.479	0
+Villanueva de Argecilla		ES	Castille-La Mancha	40.903	-2.914	0
+Villamiroglio		IT	Piedmont	45.135	8.171	0
+Villalba de la Loma		ES	Castille and León	42.175	-5.190	0
+Villanueva de la Condesa		ES	Castille and León	42.149	-5.096	0
+Viniegra de Arriba		ES	La Rioja	42.095	-2.833	0
+Viana de Jadraque		ES	Castille-La Mancha	41.026	-2.770	0
+Villarejo		ES	La Rioja	42.374	-2.887	0
+Villamiel de la Sierra		ES	Castille and León	42.191	-3.418	0
+Villaseca de Arciel		ES	Castille and León	41.624	-2.162	0
+Villar del Campo		ES	Castille and León	41.789	-2.150	0
+Vizmanos		ES	Castille and León	42.023	-2.409	0
+Villarejo de la Peñuela		ES	Castille-La Mancha	40.087	-2.410	0
+Villodre		ES	Castille and León	42.212	-4.245	0
+Vistabella		ES	Aragon	41.218	-1.154	0
+Vindel		ES	Castille-La Mancha	40.587	-2.381	0
+Vileña		ES	Castille and León	42.622	-3.323	0
+Ville Sur Sarre		IT	Aosta Valley	45.733	7.259	0
+Villanueva de Carazo		ES	Castille and León	41.983	-3.324	0
+Villamedianilla		ES	Castille and León	42.161	-4.146	0
+Vizzola Ticino		IT	Lombardy	45.626	8.697	0
+Villanueva de Gormaz		ES	Castille and León	41.467	-3.062	0
+Villaespasa		ES	Castille and León	42.100	-3.404	0
+Vignola		IT	Trentino-Alto Adige	46.044	11.277	0
+Villa Fornace		IT	Lombardy	44.972	9.252	0
+Villasdardo		ES	Castille and León	41.004	-6.163	0
+Villarmentero de Campos		ES	Castille and León	42.298	-4.500	0
+Villarroya		ES	La Rioja	42.131	-2.069	0
+Ordizia	Villafranca de Ordizia	ES	Basque Country	43.054	-2.176	0
+Via Monti Lessini		IT	Veneto	45.435	11.042	0
+Viana		ES	Navarre	42.516	-2.371	0
+Viana do Alentejo		PT	Évora	38.335	-8.004	0
+Viangombe		AO	Benguela	-13.032	14.126	0
+Viangxai		LA	Houaphan	20.407	104.224	0
+Vicco		PE	Pasco	-10.841	-76.236	0
+Viche		EC	Esmeraldas	0.658	-79.541	0
+Vico		IT	Friuli Venezia Giulia	46.424	12.584	0
+Victoria		PH	Central Luzon	15.578	120.682	0
+Vidreres		ES	Catalonia	41.783	2.783	0
+Viengthong		LA	Houaphan	20.328	103.409	0
+Viengxay		LA	Houaphan	20.342	104.345	0
+Viitivtsi		UA	Vinnytsia	49.622	27.895	0
+Vik		NO	Buskerud	60.077	10.279	0
+Vikøyri		NO	Vestland	61.087	6.579	0
+Vila		PT	Viana do Castelo	42.030	-8.159	0
+Vila Baleira		PT	Madeira	33.059	-16.334	0
+Vila Flor		PT	Bragança	41.309	-7.154	0
+Vila Nova de Cerveira		PT	Viana do Castelo	41.941	-8.742	0
+Vila Pouca de Aguiar		PT	Vila Real	41.500	-7.644	0
+Vila Santa Maria		BR	Amazonas	-2.380	-56.990	0
+Vila Sarapui		BR	Rio de Janeiro	-22.752	-43.299	0
+Vila-sacra		ES	Catalonia	42.266	3.018	0
+Vilada		ES	Catalonia	42.137	1.932	0
+Viladasens		ES	Catalonia	42.083	2.933	0
+Viladecavalls		ES	Catalonia	41.550	1.950	0
+Vilalba dels Arcs		ES	Catalonia	41.117	0.417	0
+Vilanova d'Escornalbou		ES	Catalonia	41.117	0.933	0
+Vilarnaz		ES	Galicia	42.401	-7.863	0
+Vilcabamba		EC	Loja	-4.261	-79.223	0
+Vilcabamba		PE	Pasco	-10.478	-76.448	0
+Villa Aberastain		AR	San Juan	-31.658	-68.580	0
+Villa Alto Camilaca		PE	Tacna	-17.243	-70.389	0
+Villa Caro		CO	Norte de Santander Department	7.914	-72.971	0
+Villa Castelli		AR	La Rioja	-29.014	-68.223	0
+Villa Charcas		BO	Chuquisaca Department	-20.723	-64.885	0
+Villa Choferes del Chaco Sub-urbano		PY	Boquerón Department	-22.472	-60.053	0
+Villa Kintiarina		PE	Cuzco Department	-12.919	-73.528	0
+Villa Krause		AR	San Juan	-31.567	-68.533	0
+Villa La Mata		DO	Sánchez Ramírez	19.017	-70.267	0
+Villa La Unión		EC	Chimborazo Province	-1.702	-78.773	0
+Villa Rica		CO	Cauca Department	3.175	-76.462	0
+Villa Serrano		BO	Chuquisaca Department	-19.125	-64.323	0
+Villa Unión		AR	La Rioja	-29.317	-68.227	0
+Villa Unión		AR	Santiago del Estero	-29.414	-62.790	0
+Villa Verde		PH	Cagayan Valley	16.599	121.188	0
+Villa Virgen		PE	Cuzco Department	-13.002	-73.513	0
+Villanova		ES	Aragon	42.547	0.462	0
+Villanueva		CO	Casanare Department	4.612	-72.928	0
+Villanueva		NI	Chinandega Department	12.964	-86.815	0
+Villanueva de Mesía		ES	Andalusia	37.215	-4.014	0
+Villanueva de la Concepción		ES	Andalusia	36.930	-4.530	0
+Villarta de los Montes		ES	Extremadura	39.214	-4.792	0
+Villaselán		ES	Castille and León	42.561	-5.048	0
+Vilobí d'Onyar		ES	Catalonia	41.883	2.750	0
+Vilobí del Penedès		ES	Catalonia	41.383	1.650	0
+Vilshana		UA	Sumy	50.820	34.023	0
+Vilshanka		UA	Zhytomyr Oblast	50.019	28.143	0
+Vimianzo		ES	Galicia	43.110	-9.034	0
+Vimioso		PT	Bragança	41.585	-6.528	0
+Vinkkilä		FI	Southwest Finland	60.683	21.717	0
+Vinkkilä	Vinkkilae	FI	Southwest Finland	60.683	21.717	0
+Viques		PE	Junin	-12.160	-75.232	0
+Viraco		PE	Arequipa	-15.657	-72.525	0
+Viracochan		PE	Ayacucho	-12.594	-74.331	0
+Virginniyoc		PE	Cuzco Department	-15.009	-71.643	0
+Vishnëvka		RU	Kuzbass	54.412	86.397	0
+Vissati		AO	Cubango	-14.207	16.741	0
+Vista Alegre		AO	Uíge	-7.606	15.761	0
+Vitarte		PE	Lima region	-12.033	-76.933	0
+Vithkuq		AL	Gjirokastër County	40.205	20.259	0
+Vithkuq		AL	Korçë County	40.525	20.582	0
+Viti Vivali		AO	Huíla	-14.437	14.041	0
+Vitória do Jari		BR	Amapá	-0.926	-52.424	0
+Vizela		PT	Braga	41.391	-8.264	0
+Viðareiði		FO	Norðoyar	62.360	-6.531	0
+Viñas		ES	Castille and León	41.773	-6.471	0
+Vítor		PE	Arequipa	-16.466	-71.935	0
+Vĩnh An		VN	Dong Nai	11.089	107.035	0
+Vĩnh Bình		VN	Dong Thap	10.345	106.581	0
+Vĩnh Hưng		VN	Tay Ninh	10.891	105.785	0
+Vĩnh Lộc		VN	Thanh Hóa Province	20.054	105.616	0
+Vĩnh Thuận		VN	An Giang	9.508	105.257	0
+Vĩnh Thạnh		VN	Gia Lai	14.109	108.784	0
+Vĩnh Trụ		VN	Ninh Binh	20.560	106.028	0

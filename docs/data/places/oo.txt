@@ -1,0 +1,93 @@
+Osaka	oosakashi	JP	Osaka	34.694	135.501	2754
+Ōita	ooita	JP	Oita	33.233	131.600	478
+Ōita	ooitashi	JP	Oita	33.233	131.600	478
+Udaipur	Oodeypore	IN	Rajasthan	24.586	73.713	451
+East Jerusalem	Oost-Jeruzalem	PS	West Bank	31.783	35.234	428
+Oakland	Oouklant	US	California	37.804	-122.271	419
+Ōtsu	ootsu	JP	Shiga	35.000	135.867	345
+Ōtsu	ootsushi	JP	Shiga	35.000	135.867	345
+Aachen	Oochen	DE	North Rhine-Westphalia	50.777	6.083	265
+Ooty		IN	Tamil Nadu	11.413	76.695	233
+Ooty	Ootacamund	IN	Tamil Nadu	11.413	76.695	233
+Hosūr	Oossoor	IN	Tamil Nadu	12.736	77.833	230
+Oulu	Ooulou	FI	North Ostrobothnia	65.012	25.468	216
+East New York	Oostwoud	US	New York	40.667	-73.882	173
+Oldenburg	Ooldenbuurich	DE	Lower Saxony	53.140	8.215	159
+Amsterdam-Oost	Oost	NL	North Holland	52.352	4.934	136
+Uppal Kalan	Oopal	IN	Telangana	17.406	78.559	118
+Ōdate	oodate	JP	Akita	40.272	140.558	69
+Ostend	Oostende	BE	Flanders	51.216	2.927	69
+Ostend	Oostenn	BE	Flanders	51.216	2.927	69
+Oosterhout		NL	North Brabant	51.645	4.860	53
+Ōi	ooi	JP	Saitama	35.851	139.520	51
+Oostkamp		BE	Flanders	51.154	3.231	21
+Oosterzele		BE	Flanders	50.953	3.798	13
+Oosterbeek		NL	Gelderland	51.986	5.846	11
+Oosterpark		NL	Groningen	53.224	6.585	11
+Oosteinde		NL	North Holland	52.279	4.796	10
+Oost-Souburg		NL	Zeeland	51.463	3.604	10
+Oodi		BW	South-East	-24.573	26.034	10
+Oostzaan		NL	North Holland	52.439	4.876	10
+Oosterwolde		NL	Friesland	52.992	6.291	9
+Oostduinkerke		BE	Flanders	51.116	2.682	9
+Oostakker		BE	Flanders	51.101	3.769	8
+Oostrozebeke		BE	Flanders	50.921	3.338	7
+Oostmalle		BE	Flanders	51.300	4.733	7
+Oodweyne		SO	Togdheer	9.409	45.064	5
+Oostham		BE	Flanders	51.104	5.179	5
+Oostvoorne		NL	South Holland	51.913	4.099	5
+Ootmarsum		NL	Overijssel	52.408	6.901	4
+Oostburg		NL	Zeeland	51.326	3.487	4
+Oog in Al		NL	Utrecht	52.086	5.085	4
+Oosthuizen		NL	North Holland	52.572	4.996	4
+Oostnieuwkerke		BE	Flanders	50.940	3.057	4
+Ooigem		BE	Flanders	50.893	3.336	3
+Ooralea		AU	Queensland	-21.174	149.148	3
+Oostermeenthe		NL	Overijssel	52.793	6.131	3
+Oordegem		BE	Flanders	50.957	3.902	3
+Oostendorp		NL	Gelderland	52.447	5.854	3
+Oostburg		US	Wisconsin	43.623	-87.795	3
+Oosseld		NL	Gelderland	51.949	6.312	3
+Oosteeklo		BE	Flanders	51.193	3.689	3
+Oostrum		NL	Limburg	51.529	6.017	2
+Oosterhout		NL	Gelderland	51.880	5.826	2
+Ooyerhoek		NL	Gelderland	52.128	6.223	2
+Oosterhoogebrug		NL	Groningen	53.229	6.601	2
+Oosterzij		NL	North Holland	52.585	4.706	2
+Ooij		NL	Gelderland	51.855	5.939	2
+Oosterland		NL	Zeeland	51.650	4.036	2
+Oostdorp		NL	South Holland	52.150	4.393	2
+Oosterhesselen		NL	Drenthe	52.754	6.722	2
+Oonoonba		AU	Queensland	-19.297	146.821	2
+Oosterblokker		NL	North Holland	52.669	5.118	2
+Oostkapelle		NL	Zeeland	51.567	3.551	2
+Ootischenia		CA	British Columbia	49.283	-117.636	1
+Oostvleteren		BE	Flanders	50.933	2.741	1
+Oost-Vlieland		NL	Friesland	53.297	5.074	1
+Oologah		US	Oklahoma	36.447	-95.708	1
+Oosterholt		NL	Overijssel	52.559	5.956	1
+Oorbeek		BE	Flanders	50.799	4.892	1
+Oolitic		US	Indiana	38.901	-86.525	1
+Oostelbeers		NL	North Brabant	51.472	5.269	1
+Ooy		NL	Gelderland	51.919	6.058	1
+Oosteind		NL	North Brabant	51.644	4.898	1
+Oosterwolde		NL	Gelderland	52.466	5.892	1
+Oostwold		NL	Groningen	53.203	7.046	1
+Oosterend		NL	North Holland	53.085	4.875	1
+Ooievaarsnest		NL	North Brabant	51.417	5.433	1
+Oosterzee		NL	Friesland	52.874	5.776	1
+Oosterend		NL	Friesland	53.097	5.618	1
+Oostwoud		NL	North Holland	52.726	5.086	1
+Oosterhuizen		NL	Gelderland	52.157	6.006	1
+Oostwinkel		BE	Flanders	51.152	3.532	1
+Oost		NL	Limburg	50.796	5.710	1
+Ooltewah		US	Tennessee	35.075	-85.062	1
+Oostkerke		BE	Flanders	51.277	3.296	1
+Oostknollendam		NL	North Holland	52.517	4.792	1
+Oosterstreek		NL	Friesland	52.898	6.161	1
+Oosterbierum		NL	Friesland	53.234	5.511	1
+Oostdijk		NL	Zeeland	51.444	4.078	1
+Oosterdokseiland		NL	North Holland	52.377	4.907	1
+Oo		ID	West Nusa Tenggara	-8.421	118.598	0
+Oobibi		ID	East Nusa Tenggara	-9.945	124.588	0
+Oof		ID	East Nusa Tenggara	-9.971	124.452	0

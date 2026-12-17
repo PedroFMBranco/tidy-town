@@ -1,0 +1,45 @@
+Beijing	bkyn	CN	Beijing	39.907	116.397	18961
+Brooklyn	Bklyn	US	New York	40.650	-73.950	2736
+Bekasi	bkasy	ID	West Java	-6.235	106.990	2648
+Bucharest	bkharst	RO	Bucharest	44.432	26.106	1877
+Bhopal	Bkhapal	IN	Madhya Pradesh	23.255	77.403	1798
+Bhopal	Bkhopal	IN	Madhya Pradesh	23.255	77.403	1798
+Bhubaneswar	Bkhubaneshvar	IN	Odisha	20.272	85.834	885
+Bhiwandi	Bkhivandi	IN	Maharashtra	19.300	73.059	874
+Bhayandar	Bkhajandar	IN	Maharashtra	19.302	72.851	809
+Bhilai	Bkhilai	IN	Chhattisgarh	21.209	81.428	628
+Bhavnagar	Bkhavnagarom	IN	Gujarat	21.763	72.153	606
+Bhātpāra	Bkhatpara	IN	West Bengal	22.866	88.401	483
+Bhāgalpur	Bkhagalpur	IN	Bihar	25.244	86.972	400
+Bhawana	Bkhavana	PK	Punjab	31.569	72.649	374
+Bharatpur	Bkharatpur	NP	Bagmati Province	27.680	84.436	369
+Bhilwara	Bkhilvara	IN	Rajasthan	25.347	74.641	359
+Bhatara	Bkhatara	BD	Dhaka Division	23.800	90.450	324
+Bathinda	Bkhatinda	IN	Punjab	30.207	74.939	286
+Bukhara	bkhara	UZ	Bukhara	39.770	64.431	280
+Bukhara	bkhary	UZ	Bukhara	39.770	64.431	280
+Bharatpur	Bkharatpur	IN	Rajasthan	27.217	77.490	253
+Bexley	bksly	GB	England	51.442	0.149	228
+Bhind	Bkhind	IN	Madhya Pradesh	26.567	78.787	198
+Bhālswa Jahangirpur	Bkhalsua Dzhakhangirpur	IN	Delhi	28.736	77.167	197
+Bhiwāni	Bkhivani	IN	Haryana	28.793	76.140	196
+Bhusawal	Bkhusaval	IN	Maharashtra	21.044	75.785	187
+Bhetia	Bkhetia	IN	Jharkhand	22.793	86.141	174
+Bharūch	Bkharuch	IN	Gujarat	21.695	72.981	169
+Bhadrāvati	Bkhadravati	IN	Karnataka	13.848	75.705	164
+Bhuj	Bkhudzh	IN	Gujarat	23.254	69.669	149
+Bhimavaram	Bkhimavaram	IN	Andhra Pradesh	16.541	81.523	147
+Bhakkar	Bkhakkar	PK	Punjab	31.627	71.065	132
+Bhadreswar	Bkhadresuar	IN	West Bengal	22.824	88.338	122
+Bhadrak	Bkhadrak	IN	Odisha	21.054	86.516	121
+Bhadrak	Bkhadrakkh	IN	Odisha	21.054	86.516	121
+Balkh	Bkahdi	AF	Balkh	36.756	66.897	115
+Bokhtar	bkhtar	TJ	Khatlon Province	37.837	68.778	111
+Bhairab Bāzār	Bkhajrab	BD	Dhaka Division	24.052	90.976	105
+Bhiwadi	Bkhiuadi	IN	Rajasthan	28.210	76.861	105
+Bhola	Bkhola	BD	Barisal Division	22.688	90.644	99
+Bhandāra	Bkhandara	IN	Maharashtra	21.168	79.649	92
+Bhalwal	Bkhalval	PK	Punjab	32.266	72.898	75
+Beckenham	bknham	GB	England	51.409	-0.025	61
+Bhamo	Bkhamo	MM	Kachin State	24.253	97.234	55
+Buckeye	bkayy  ayryzwna	US	Arizona	33.370	-112.584	51

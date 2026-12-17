@@ -1,0 +1,21 @@
+Vijayawada	fjayawada	IN	Andhra Pradesh	16.507	80.647	1143
+Fürth	Fjurt	DE	Bavaria	49.476	10.989	132
+Fujairah	fjyrh	AE	Fujairah	25.116	56.341	119
+Fujairah	fjyrt	AE	Fujairah	25.116	56.341	119
+Fujairah	fjyrہ	AE	Fujairah	25.116	56.341	119
+Fier	Fjer	AL	Fier County	40.725	19.558	56
+Fier	Fjeri	AL	Fier County	40.725	19.558	56
+Fjerritslev		DK	North Denmark	57.088	9.266	3
+Fjärås kyrkby		SE	Halland	57.459	12.175	2
+Fjärås kyrkby	Fjaeras kyrkby	SE	Halland	57.459	12.175	2
+Fjugesta		SE	Örebro	59.174	14.872	2
+Fjälkinge		SE	Skåne	56.044	14.276	2
+Fjälkinge	Fjaelkinge	SE	Skåne	56.044	14.276	2
+Fjellfoten		NO	Akershus	60.090	11.472	1
+Fjärdhundra		SE	Uppsala	59.776	16.921	1
+Fjärdhundra	Fjaerdhundra	SE	Uppsala	59.776	16.921	1
+Fjällbacka		SE	Västra Götaland	58.600	11.283	1
+Fjällbacka	Fjaellbacka	SE	Västra Götaland	58.600	11.283	1
+Fjellstrand		NO	Akershus	59.794	10.607	1
+Fjällbacka		SE	Västra Götaland	59.050	12.567	1
+Fjerdingby		NO	Akershus	59.926	11.065	0

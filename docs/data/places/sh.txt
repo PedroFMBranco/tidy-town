@@ -1,0 +1,3828 @@
+Shanghai		CN	Shanghai	31.222	121.458	24874
+Shanghai	Shang-hai	CN	Shanghai	31.222	121.458	24874
+Shanghai	Shang-hai-shih	CN	Shanghai	31.222	121.458	24874
+Shanghai	Shangai	CN	Shanghai	31.222	121.458	24874
+Shanghai	Shangaj	CN	Shanghai	31.222	121.458	24874
+Shanghai	Shanghai City	CN	Shanghai	31.222	121.458	24874
+Shanghai	Shankhaj	CN	Shanghai	31.222	121.458	24874
+Shanghai	Shanxay	CN	Shanghai	31.222	121.458	24874
+Shanghai	Sheung Hoi	CN	Shanghai	31.222	121.458	24874
+Shanghai	shang hai shi	CN	Shanghai	31.222	121.458	24874
+Shanghai	shanghay	CN	Shanghai	31.222	121.458	24874
+Shanghai	shanghhay	CN	Shanghai	31.222	121.458	24874
+Shanghai	shanhai	CN	Shanghai	31.222	121.458	24874
+Shanghai	shaniግhayi	CN	Shanghai	31.222	121.458	24874
+Shanghai	shnghay	CN	Shanghai	31.222	121.458	24874
+Shanghai	shngھayy	CN	Shanghai	31.222	121.458	24874
+Guangzhou	Shengcheng	CN	Guangdong	23.117	113.250	18677
+Guangzhou	shynyang	CN	Guangdong	23.117	113.250	18677
+Shenzhen		CN	Guangdong	22.546	114.068	17494
+Shenzhen	Sham Chan	CN	Guangdong	22.546	114.068	17494
+Shenzhen	Sham Chun	CN	Guangdong	22.546	114.068	17494
+Shenzhen	Sham Chun Hu	CN	Guangdong	22.546	114.068	17494
+Shenzhen	Shehn'chzhehn'	CN	Guangdong	22.546	114.068	17494
+Shenzhen	Shen'chzhen'	CN	Guangdong	22.546	114.068	17494
+Shenzhen	Shen-ch'uan	CN	Guangdong	22.546	114.068	17494
+Shenzhen	Shen-ch'uan-chen	CN	Guangdong	22.546	114.068	17494
+Shenzhen	Shen-ch'uan-hsu	CN	Guangdong	22.546	114.068	17494
+Shenzhen	Shen-chen	CN	Guangdong	22.546	114.068	17494
+Shenzhen	Shen-chun	CN	Guangdong	22.546	114.068	17494
+Shenzhen	Shendzen	CN	Guangdong	22.546	114.068	17494
+Shenzhen	Shenzen	CN	Guangdong	22.546	114.068	17494
+Shenzhen	Shiem Chun	CN	Guangdong	22.546	114.068	17494
+Shenzhen	Shumchun	CN	Guangdong	22.546	114.068	17494
+Shenzhen	Shundzhun	CN	Guangdong	22.546	114.068	17494
+Shenzhen	shen zhen	CN	Guangdong	22.546	114.068	17494
+Shenzhen	shen zhen shi	CN	Guangdong	22.546	114.068	17494
+Shenzhen	shensen shi	CN	Guangdong	22.546	114.068	17494
+Shenzhen	shynzhyn	CN	Guangdong	22.546	114.068	17494
+Shenzhen	shynzyn	CN	Guangdong	22.546	114.068	17494
+Xi’an	shyan	CN	Shaanxi	34.258	108.929	12953
+São Paulo	sheng bao luo	BR	São Paulo	-23.547	-46.636	12400
+Seoul	shou er	KR	Seoul	37.566	126.978	10349
+Seoul	shou er te bie shi	KR	Seoul	37.566	126.978	10349
+Shenyang		CN	Liaoning	41.792	123.433	9070
+Shenyang	Shehn'jan	CN	Liaoning	41.792	123.433	9070
+Shenyang	Shehn'jan khot	CN	Liaoning	41.792	123.433	9070
+Shenyang	Shen'jan	CN	Liaoning	41.792	123.433	9070
+Shenyang	Shen-yang-hsien	CN	Liaoning	41.792	123.433	9070
+Shenyang	Shen-yang-shih	CN	Liaoning	41.792	123.433	9070
+Shenyang	Shengking	CN	Liaoning	41.792	123.433	9070
+Shenyang	Shenjang	CN	Liaoning	41.792	123.433	9070
+Shenyang	Shenyang Shi	CN	Liaoning	41.792	123.433	9070
+Shenyang	Shunjan	CN	Liaoning	41.792	123.433	9070
+Shenyang	shen yang	CN	Liaoning	41.792	123.433	9070
+Shenyang	shen yang shi	CN	Liaoning	41.792	123.433	9070
+Shenyang	sheniyaniግ	CN	Liaoning	41.792	123.433	9070
+Shenyang	shnyang	CN	Liaoning	41.792	123.433	9070
+Shenyang	shnyangh	CN	Liaoning	41.792	123.433	9070
+Shenyang	shyn yang	CN	Liaoning	41.792	123.433	9070
+Shenyang	shynyang	CN	Liaoning	41.792	123.433	9070
+Hong Kong	shyanggang	HK		22.278	114.175	7396
+Shijiazhuang		CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Shicziyajuan	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Shiczjachzhuan	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Shih-chia-chuang	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Shih-chia-chuang-shih	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Shih-chuang-shih	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Shih-men	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Shih-men-shih	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Shihjiazhuang	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Shihkiachwan	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Shihkiachwang	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Shijiazhuang Shi	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Shitszyachzhuan	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Shizhjazhuan	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Shudzjadzhuan	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	sh-gyʼgwwʼng	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	shi jia zhuang	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	shi jia zhuang shi	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	shidziajuani	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	shijiyawaniግ	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	shjya jھwang	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	shyjyatshwangh	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	shyjyazhwang	CN	Hebei	38.041	114.479	5758
+Pudong	shang hai pu dong	CN	Shanghai	31.240	121.501	5682
+Sydney	shidoni	AU	New South Wales	-33.868	151.207	5639
+Singapore	shingaporu	SG		1.290	103.850	5639
+Saint Petersburg	sheng bi de bao	RU	St. Petersburg	59.939	30.314	5352
+Santiago	sheng de ya ge	CL	Santiago Metropolitan	-33.457	-70.648	4837
+Zibo	shi bo shi	CN	Shandong	36.791	118.063	4704
+Xiamen	Shamen	CN	Fujian	24.480	118.082	4617
+Xiamen	sha men	CN	Fujian	24.480	118.082	4617
+Xiamen	sha men shi	CN	Fujian	24.480	118.082	4617
+Xiamen	shyamn	CN	Fujian	24.480	118.082	4617
+Xiamen	shyamyn	CN	Fujian	24.480	118.082	4617
+Chattogram	shytaghwngh	BD	Chittagong	22.338	91.832	3920
+Chattogram	shytajwnj	BD	Chittagong	22.338	91.832	3920
+Shantou		CN	Guangdong	23.355	116.679	3839
+Shantou	Shan'tou	CN	Guangdong	23.355	116.679	3839
+Shantou	Shan-t'ou-shih	CN	Guangdong	23.355	116.679	3839
+Shantou	Shantow	CN	Guangdong	23.355	116.679	3839
+Shantou	shan tou shi	CN	Guangdong	23.355	116.679	3839
+Shantou	shantw	CN	Guangdong	23.355	116.679	3839
+Shantou	shantww	CN	Guangdong	23.355	116.679	3839
+Faisalabad	Shah Faisalabad	PK	Punjab	31.416	73.090	3800
+Shiyan		CN	Hubei	32.648	110.778	3460
+Shiyan	Shih-yen	CN	Hubei	32.648	110.778	3460
+Shiyan	Shih-yen-chen	CN	Hubei	32.648	110.778	3460
+Shiyan	Shih-yen-shih	CN	Hubei	32.648	110.778	3460
+Shiyan	Shijan'	CN	Hubei	32.648	110.778	3460
+Shiyan	Shijen	CN	Hubei	32.648	110.778	3460
+Shiyan	Shiyan Shi	CN	Hubei	32.648	110.778	3460
+Shiyan	Shujen	CN	Hubei	32.648	110.778	3460
+Shiyan	shi yan	CN	Hubei	32.648	110.778	3460
+Shiyan	shi yan shi	CN	Hubei	32.648	110.778	3460
+Shiyan	shyyan	CN	Hubei	32.648	110.778	3460
+Minhang	Shang-hai	CN	Shanghai	31.109	121.375	2717
+Chicago	Shikago	US	Illinois	41.850	-87.650	2664
+Chicago	shkagw	US	Illinois	41.850	-87.650	2664
+Chicago	shykaghw	US	Illinois	41.850	-87.650	2664
+Chicago	shykagw	US	Illinois	41.850	-87.650	2664
+Chicago	shykajw	US	Illinois	41.850	-87.650	2664
+Chicago	shyqgw	US	Illinois	41.850	-87.650	2664
+Xining	Shinin	CN	Qinghai	36.626	101.757	2468
+Xining	Shining shehiri	CN	Qinghai	36.626	101.757	2468
+Xining	shynyng	CN	Qinghai	36.626	101.757	2468
+Xining	shynyngh	CN	Qinghai	36.626	101.757	2468
+Shaoxing		CN	Zhejiang	30.002	120.579	2300
+Shaoxing	Shao-hsing	CN	Zhejiang	30.002	120.579	2300
+Shaoxing	Shaohing	CN	Zhejiang	30.002	120.579	2300
+Shaoxing	Shaohingfu	CN	Zhejiang	30.002	120.579	2300
+Shaoxing	Shaosin	CN	Zhejiang	30.002	120.579	2300
+Shaoxing	Shaosing	CN	Zhejiang	30.002	120.579	2300
+Shaoxing	Shaoxing City	CN	Zhejiang	30.002	120.579	2300
+Shaoxing	Shawshin shehiri	CN	Zhejiang	30.002	120.579	2300
+Shaoxing	shao xing	CN	Zhejiang	30.002	120.579	2300
+Shaoxing	shao xing shi	CN	Zhejiang	30.002	120.579	2300
+Shaoxing	shawksynj	CN	Zhejiang	30.002	120.579	2300
+Shaoxing	shawshng	CN	Zhejiang	30.002	120.579	2300
+Shaoxing	shawshyng	CN	Zhejiang	30.002	120.579	2300
+Santo Domingo	sheng duo ming ge	DO	Nacional	18.472	-69.892	2202
+Shangqiu		CN	Henan	34.414	115.656	1860
+Shangqiu	Shanciu	CN	Henan	34.414	115.656	1860
+Shangqiu	Shang-ch'in	CN	Henan	34.414	115.656	1860
+Shangqiu	Shang-ch'iu	CN	Henan	34.414	115.656	1860
+Shangqiu	Shang-ch'iu-hsien	CN	Henan	34.414	115.656	1860
+Shangqiu	Shangkiu	CN	Henan	34.414	115.656	1860
+Shangqiu	Shangkiuhsien	CN	Henan	34.414	115.656	1860
+Shangqiu	shang qiu	CN	Henan	34.414	115.656	1860
+Shangqiu	shang qiu shi	CN	Henan	34.414	115.656	1860
+Nanchong	Shun'tsin	CN	Sichuan	30.795	106.085	1859
+Nanchong	Shun-ch'ing	CN	Sichuan	30.795	106.085	1859
+Nanchong	Shunking	CN	Sichuan	30.795	106.085	1859
+Sharjah		AE	Sharjah	25.334	55.412	1800
+Sharjah	Shardza	AE	Sharjah	25.334	55.412	1800
+Sharjah	Shardzha	AE	Sharjah	25.334	55.412	1800
+Sharjah	Shardzha kuorat	AE	Sharjah	25.334	55.412	1800
+Sharjah	Sharga	AE	Sharjah	25.334	55.412	1800
+Sharjah	Sharijah	AE	Sharjah	25.334	55.412	1800
+Sharjah	Shariqah	AE	Sharjah	25.334	55.412	1800
+Sharjah	Sharjah city	AE	Sharjah	25.334	55.412	1800
+Sharjah	sharija	AE	Sharjah	25.334	55.412	1800
+Sharjah	sharjh	AE	Sharjah	25.334	55.412	1800
+Sharjah	sharuja	AE	Sharjah	25.334	55.412	1800
+Benin City	Shakhri Benin	NG	Edo State	6.338	5.626	1782
+Daqing	Sha-erh-t'u	CN	Heilongjiang	46.583	125.000	1604
+Quetta	Shal	PK	Balochistan	30.184	67.001	1566
+Quetta	Shalkot	PK	Balochistan	30.184	67.001	1566
+Zhaoqing	Shiu Hing	CN	Guangdong	23.049	112.461	1553
+Zhaoqing	Shiuhing	CN	Guangdong	23.049	112.461	1553
+Zhaoqing	Shiuhingfu	CN	Guangdong	23.049	112.461	1553
+San Antonio	sheng an dong ni ao	US	Texas	29.424	-98.494	1527
+Kobe	shen hu	JP	Hyōgo	34.691	135.183	1525
+Kobe	shen hu shi	JP	Hyōgo	34.691	135.183	1525
+Zhangjiagang	Sha-chou	CN	Jiangsu	31.865	120.539	1432
+Zhangjiagang	Shazhou	CN	Jiangsu	31.865	120.539	1432
+Xinyang	shynyanj	CN	Henan	32.123	114.066	1417
+Xinyang	shyn‌yang	CN	Henan	32.123	114.066	1417
+San Diego	sheng de ya ge	US	California	32.716	-117.165	1404
+Huế	shun hua	VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Huế	shun hua shi	VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Lianjiang	Shih-ch'eng	CN	Guangdong	21.647	110.282	1363
+Xuzhou	shwzhw	CN	Jiangsu	34.204	117.284	1254
+Shiraz		IR	Fars	29.610	52.531	1250
+Shiraz	Sheroz	IR	Fars	29.610	52.531	1250
+Shiraz	Shyraz	IR	Fars	29.610	52.531	1250
+Shiraz	she la zi	IR	Fars	29.610	52.531	1250
+Shiraz	shirazi	IR	Fars	29.610	52.531	1250
+Shiraz	shirazu	IR	Fars	29.610	52.531	1250
+Shubrā al Khaymah		EG	Qalyubia	30.125	31.251	1240
+Shubrā al Khaymah	Shubra el-Kheima	EG	Qalyubia	30.125	31.251	1240
+Shubrā al Khaymah	Shubra-Ehl'-Khejma	EG	Qalyubia	30.125	31.251	1240
+Shubrā al Khaymah	shbra alkhymt	EG	Qalyubia	30.125	31.251	1240
+Suwon	shui yuan shi	KR	Gyeonggi-do	37.278	127.032	1235
+Karbala	Shathi'ul-Furat	IQ	Karbala	32.616	44.025	1219
+Srinagar	Shrinagar	IN	Jammu and Kashmir	34.086	74.806	1206
+Srinagar	shurinagaru	IN	Jammu and Kashmir	34.086	74.806	1206
+Santiago de los Caballeros	sheng de ya ge	DO	Santiago Province	19.450	-70.691	1200
+Shymkent		KZ	Shymkent	42.310	69.600	1200
+Shymkent	Shimkent	KZ	Shymkent	42.310	69.600	1200
+Shymkent	shimkenti	KZ	Shymkent	42.310	69.600	1200
+Shymkent	shimukento	KZ	Shymkent	42.310	69.600	1200
+Shymkent	shiምkiniti	KZ	Shymkent	42.310	69.600	1200
+Shymkent	shmknt	KZ	Shymkent	42.310	69.600	1200
+Shymkent	shmkynt	KZ	Shymkent	42.310	69.600	1200
+Shymkent	shymknt	KZ	Shymkent	42.310	69.600	1200
+Yerevan	shhr ayrwan	AM	Yerevan	40.178	44.513	1145
+Shangrao		CN	Jiangxi	28.452	117.943	1116
+Shangrao	Shang-jao	CN	Jiangxi	28.452	117.943	1116
+Shangrao	Shang-jao-hsien	CN	Jiangxi	28.452	117.943	1116
+Shangrao	Shang-jao-shih	CN	Jiangxi	28.452	117.943	1116
+Shangrao	Shangrao Shi	CN	Jiangxi	28.452	117.943	1116
+Shangrao	Shangzhao	CN	Jiangxi	28.452	117.943	1116
+Shangrao	Shanzhao	CN	Jiangxi	28.452	117.943	1116
+Shangrao	shang rao	CN	Jiangxi	28.452	117.943	1116
+Shangrao	shang rao shi	CN	Jiangxi	28.452	117.943	1116
+Shangrao	shangraw	CN	Jiangxi	28.452	117.943	1116
+Xianyang	shyanyang	CN	Shaanxi	34.338	108.703	1034
+Shaoguan		CN	Guangdong	24.800	113.583	1028
+Shaoguan	Shao-chou	CN	Guangdong	24.800	113.583	1028
+Shaoguan	Shao-kuan	CN	Guangdong	24.800	113.583	1028
+Shaoguan	Shaokwan	CN	Guangdong	24.800	113.583	1028
+Shaoguan	Shiuchow	CN	Guangdong	24.800	113.583	1028
+Shaoguan	Shiukuan	CN	Guangdong	24.800	113.583	1028
+Shaoguan	shao guan	CN	Guangdong	24.800	113.583	1028
+Shaoguan	shao guan shi	CN	Guangdong	24.800	113.583	1028
+Shaoguan	shawgwan	CN	Guangdong	24.800	113.583	1028
+Changwon	Shogen	KR	Gyeongsangnam-do	35.228	128.681	1026
+Shivaji Nagar		IN	Maharashtra	18.530	73.853	1000
+Shivaji Nagar	Shivadzhi-Nagar	IN	Maharashtra	18.530	73.853	1000
+Dongying	Shengli	CN	Shandong	37.463	118.492	999
+Dongying	Shengli Jiedao	CN	Shandong	37.463	118.492	999
+Dongying	sheng li	CN	Shandong	37.463	118.492	999
+Dongying	sheng li jie dao	CN	Shandong	37.463	118.492	999
+San Jose	sheng he xi	US	California	37.339	-121.895	997
+Sholapur		IN	Maharashtra	17.672	75.910	997
+Guatemala City	shhr gwatmala	GT	Guatemala	14.641	-90.513	995
+Ciudad Guayana	shiudaguayana	VE	Bolívar	8.351	-62.641	978
+Cebu City	Shakhri Sebu	PH	Central Visayas	10.317	123.891	965
+Cebu City	shhr sbw	PH	Central Visayas	10.317	123.891	965
+Xiangtan	shyangtan	CN	Hunan	27.850	112.900	959
+Setagaya	shi tian gu	JP	Tokyo	35.642	139.647	940
+Setagaya	shi tian gu qu	JP	Tokyo	35.642	139.647	940
+São Luís	sheng lu yi si	BR	Maranhão	-2.530	-44.303	917
+Sialkot	shiarukoto	PK	Punjab	32.493	74.531	912
+Charlotte	Sharlat	US	North Carolina	35.227	-80.843	911
+Charlotte	Sharlot	US	North Carolina	35.227	-80.843	911
+Charlotte	Sharlott	US	North Carolina	35.227	-80.843	911
+Charlotte	Sharlt	US	North Carolina	35.227	-80.843	911
+Charlotte	sharlotʼi	US	North Carolina	35.227	-80.843	911
+Charlotte	sharlwt  karwlynay shmaly	US	North Carolina	35.227	-80.843	911
+Charlotte	sharotto	US	North Carolina	35.227	-80.843	911
+Xiaogan	shyawgan	CN	Hubei	30.927	113.922	908
+Donetsk	Shakhtars'ka stolicja	UA	Donetsk	48.023	37.802	902
+Donetsk	Shakhtarska stolytsia	UA	Donetsk	48.023	37.802	902
+Donetsk	Shakhtarska stolytsya	UA	Donetsk	48.023	37.802	902
+Samarinda	sha ma lin da	ID	East Kalimantan	-0.492	117.146	865
+Shangyu		CN	Zhejiang	30.016	120.871	840
+Shangyu	Shanujuj	CN	Zhejiang	30.016	120.871	840
+Shangyu	shang yu	CN	Zhejiang	30.016	120.871	840
+Shangyu	shang yu qu	CN	Zhejiang	30.016	120.871	840
+Shangyu	shang yu shi	CN	Zhejiang	30.016	120.871	840
+Shangyu	shang yu xian	CN	Zhejiang	30.016	120.871	840
+Xinyu	shynyw	CN	Jiangxi	27.804	114.933	839
+Dandong	Sha-ho-ch'en	CN	Liaoning	40.129	124.395	816
+Dandong	Sha-ho-tzu	CN	Liaoning	40.129	124.395	816
+San Pedro Sula	sheng pei de luo su la	HN	Cortés Department	15.506	-88.026	801
+Xingtai	Shun'de	CN	Hebei	37.062	114.493	799
+Xingtai	Shun-te	CN	Hebei	37.062	114.493	799
+Xingtai	Shunteh	CN	Hebei	37.062	114.493	799
+Xingtai	Shuntehfu	CN	Hebei	37.062	114.493	799
+Xingtai	shngtayy	CN	Hebei	37.062	114.493	799
+Xingtai	shyngtay	CN	Hebei	37.062	114.493	799
+Seattle	shiatoru	US	Washington	47.606	-122.332	781
+Shaoyang		CN	Hunan	27.238	111.462	753
+Shaoyang	Shao-yang-ch'eng	CN	Hunan	27.238	111.462	753
+Shaoyang	Shao-yang-hsien	CN	Hunan	27.238	111.462	753
+Shaoyang	Shao-yang-shih	CN	Hunan	27.238	111.462	753
+Shaoyang	Shaojan	CN	Hunan	27.238	111.462	753
+Shaoyang	Shaojang	CN	Hunan	27.238	111.462	753
+Shaoyang	shao yang	CN	Hunan	27.238	111.462	753
+Shaoyang	shao yang shi	CN	Hunan	27.238	111.462	753
+Shaoyang	shawyang	CN	Hunan	27.238	111.462	753
+Shah Alam		MY	Selangor	3.085	101.533	741
+Shah Alam	Shakh Alam	MY	Selangor	3.085	101.533	741
+Shah Alam	sha a nan	MY	Selangor	3.085	101.533	741
+Shah Alam	sha ya nan	MY	Selangor	3.085	101.533	741
+Shah Alam	shah-alami	MY	Selangor	3.085	101.533	741
+Shizuishan		CN	Ningxia	38.981	106.389	739
+Shizuishan	Shizujshan	CN	Ningxia	38.981	106.389	739
+Shizuishan	shi zui shan shi	CN	Ningxia	38.981	106.389	739
+São José dos Campos	sheng ruo ze duo si kan bo si	BR	São Paulo	-23.179	-45.887	727
+San Luis Potosí	sheng lu yi si bo tuo xi shi	MX	San Luis Potosí	22.152	-100.971	723
+Subang Jaya	shu bang	MY	Selangor	3.044	101.581	708
+Subang Jaya	shu bang zai ye	MY	Selangor	3.044	101.581	708
+Changzhi	Shih-t'ou-ko-t'a	CN	Shanxi	35.209	111.739	700
+Changzhi	Shitougeta	CN	Shanxi	35.209	111.739	700
+Shizuoka		JP	Shizuoka	34.983	138.383	693
+Shizuoka	Shidzuoka	JP	Shizuoka	34.983	138.383	693
+Shizuoka	Shizuoka-shi	JP	Shizuoka	34.983	138.383	693
+Shizuoka	Shizuokashi	JP	Shizuoka	34.983	138.383	693
+Shizuoka	shyzwka	JP	Shizuoka	34.983	138.383	693
+Shizuoka	shyzwywka	JP	Shizuoka	34.983	138.383	693
+Huangshi	Shi hui yao	CN	Hubei	30.247	115.048	688
+Huangshi	Shi-hu-yao	CN	Hubei	30.247	115.048	688
+Huangshi	Shihhweiyao	CN	Hubei	30.247	115.048	688
+Huangshi	Shihpao	CN	Hubei	30.247	115.048	688
+Huangshi	Shikhoyya	CN	Hubei	30.247	115.048	688
+Sanmenxia	Shan-hsien	CN	Henan	34.781	111.193	669
+Boston	Shawmut	US	Massachusetts	42.358	-71.060	654
+Boston	Shawmutt	US	Massachusetts	42.358	-71.060	654
+Boston	Shawnnut	US	Massachusetts	42.358	-71.060	654
+Panshan	Shuang-t'ai-tzu	CN	Liaoning	41.188	122.049	625
+Stuttgart	Shhutgart	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	Shtutgart	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	Shtutgarti	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	Shtuttgart	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	shtwtgart	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	shtwtghart	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	shutouttogaruto	DE	Baden-Wurttemberg	48.782	9.177	613
+Shuangyashan		CN	Heilongjiang	46.677	131.133	600
+Shuangyashan	Shuang-ya-shan-shih	CN	Heilongjiang	46.677	131.133	600
+Shuangyashan	Shuangjashan	CN	Heilongjiang	46.677	131.133	600
+Shuangyashan	Shuanujashan'	CN	Heilongjiang	46.677	131.133	600
+Shuangyashan	shuang ya shan	CN	Heilongjiang	46.677	131.133	600
+Shuangyashan	shuang ya shan shi	CN	Heilongjiang	46.677	131.133	600
+Shuangyashan	shwangyashan	CN	Heilongjiang	46.677	131.133	600
+Shekhupura		PK	Punjab	31.713	73.986	591
+Shekhupura	Sheikhu Pura	PK	Punjab	31.713	73.986	591
+Shekhupura	Sheikhupura	PK	Punjab	31.713	73.986	591
+Shekhupura	Sheikkhupura	PK	Punjab	31.713	73.986	591
+Shekhupura	Shekkhupura	PK	Punjab	31.713	73.986	591
+Shekhupura	shykhwpwra	PK	Punjab	31.713	73.986	591
+Shekhupura	shykhwpwrh	PK	Punjab	31.713	73.986	591
+Shekhupura	shykhwpwrh  pakstan	PK	Punjab	31.713	73.986	591
+Zhangzhou	shou zhou shi	CN	Fujian	24.513	117.656	590
+Suginami	shan bing	JP	Ibaraki	36.201	140.284	588
+Orūmīyeh	shhrstan arwmyh	IR	West Azerbaijan	37.553	45.076	577
+Herāt	Shahr-e Herat	AF	Herat	34.348	62.200	574
+Shihezi		CN	Xinjiang	44.302	86.037	573
+Shihezi	Shih-ho-tzu	CN	Xinjiang	44.302	86.037	573
+Shihezi	Shih-yen-tzu	CN	Xinjiang	44.302	86.037	573
+Shihezi	Shihezi Xiang	CN	Xinjiang	44.302	86.037	573
+Shihezi	Shikhedze	CN	Xinjiang	44.302	86.037	573
+Shihezi	Shikhedzy	CN	Xinjiang	44.302	86.037	573
+Shihezi	Shikhehczy	CN	Xinjiang	44.302	86.037	573
+Shihezi	Shixenze	CN	Xinjiang	44.302	86.037	573
+Shihezi	shi he zi	CN	Xinjiang	44.302	86.037	573
+Shihezi	shi he zi shi	CN	Xinjiang	44.302	86.037	573
+Shihezi	shi he zi xiang	CN	Xinjiang	44.302	86.037	573
+Puente Alto	shang pu en te	CL	Santiago Metropolitan	-33.612	-70.576	568
+Chợ Lớn	Sholon	VN	Ho Chi Minh City (HCMC)	10.753	106.659	561
+Kemerovo	Shcheglovsk	RU	Kuzbass	55.354	86.104	559
+Sheffield		GB	England	53.383	-1.466	556
+Sheffield	Sheffild	GB	England	53.383	-1.466	556
+Sheffield	Shefild	GB	England	53.383	-1.466	556
+Sheffield	Shehfild	GB	England	53.383	-1.466	556
+Sheffield	shefirudo	GB	England	53.383	-1.466	556
+Sheffield	shepildi	GB	England	53.383	-1.466	556
+Sheffield	shfyld	GB	England	53.383	-1.466	556
+Sheffield	shyfyld	GB	England	53.383	-1.466	556
+Santiago de Cuba	sheng de ya ge-de gu ba	CU	Santiago de Cuba Province	20.023	-75.822	556
+San Miguel de Tucumán	sheng mi ge er-de tu ku man	AR	Tucuman	-26.816	-65.211	549
+Xinzhou	shnzhww	CN	Shanxi	38.409	112.733	545
+Xinzhou	shynjw	CN	Shanxi	38.409	112.733	545
+Shangluo		CN	Shaanxi	33.867	109.931	532
+Shangluo	Shanchzhou	CN	Shaanxi	33.867	109.931	532
+Shangluo	Shang-hsien	CN	Shaanxi	33.867	109.931	532
+Shangluo	Shangchow	CN	Shaanxi	33.867	109.931	532
+Shangluo	Shangxian	CN	Shaanxi	33.867	109.931	532
+Shangluo	Shangzhou	CN	Shaanxi	33.867	109.931	532
+Shangluo	Shanlo	CN	Shaanxi	33.867	109.931	532
+Shangluo	Shansyan	CN	Shaanxi	33.867	109.931	532
+Shangluo	shang luo shi	CN	Shaanxi	33.867	109.931	532
+San Salvador	sheng sa er wa duo	SV	San Salvador Department	13.689	-89.187	526
+Sacramento	sha jia mian du	US	California	38.582	-121.494	525
+Mazār-e Sharīf	Sharīf	AF	Balkh	36.709	67.111	523
+Al Fayyum	Shedit	EG	Faiyum	29.310	30.842	519
+Siliguri	Shiliguri	IN	West Bengal	26.710	88.429	516
+Kashgar	Shu-fu	CN	Xinjiang	39.467	75.987	507
+Zhoukou	Shang-shui-hsien	CN	Henan	33.615	114.650	505
+Ichikawa	shi chuan	JP	Chiba	35.734	139.906	497
+Sha Tin		HK	Sha Tin	22.383	114.183	495
+Sha Tin	Sha Tin New Town	HK	Sha Tin	22.383	114.183	495
+Sha Tin	Shatin	HK	Sha Tin	22.383	114.183	495
+Sha Tin	sha tian	HK	Sha Tin	22.383	114.183	495
+Cheboksary	Shoupashkaru	RU	Chuvash Republic	56.132	47.246	492
+Cheboksary	Shovakshehҥer	RU	Chuvash Republic	56.132	47.246	492
+Cheboksary	Shubashkar	RU	Chuvash Republic	56.132	47.246	492
+Cheboksary	Shupashkar	RU	Chuvash Republic	56.132	47.246	492
+Cheboksary	Shyvashar	RU	Chuvash Republic	56.132	47.246	492
+Shanwei		CN	Guangdong	22.782	115.347	492
+Shanwei	Shan'vehj	CN	Guangdong	22.782	115.347	492
+Shanwei	shan wei	CN	Guangdong	22.782	115.347	492
+Shanwei	shan wei shi	CN	Guangdong	22.782	115.347	492
+Shanwei	shanwy	CN	Guangdong	22.782	115.347	492
+Shanwei	shanwyy	CN	Guangdong	22.782	115.347	492
+Shanwei	shanwyyy	CN	Guangdong	22.782	115.347	492
+Port Sudan	Shaikh Barghuth	SD	Red Sea	19.617	37.216	490
+Port Sudan	Shaykh Burghuth	SD	Red Sea	19.617	37.216	490
+Port Sudan	Sheikh Barghuth	SD	Red Sea	19.617	37.216	490
+Jeju City	Shakhri Chedzhu	KR	Jeju-do	33.510	126.522	489
+Skopje	Shkup	MK	Grad Skopje	41.996	21.431	475
+Skopje	Shkupi	MK	Grad Skopje	41.996	21.431	475
+Shouguang		CN	Shandong	36.880	118.737	474
+Shouguang	Shou-kuang	CN	Shandong	36.880	118.737	474
+Shouguang	Shou-kuang-hsien	CN	Shandong	36.880	118.737	474
+Shouguang	Showkwang	CN	Shandong	36.880	118.737	474
+São João de Meriti	sheng ruo ang di mei li di	BR	Rio de Janeiro	-22.804	-43.372	467
+Longshan	Shian	CN	Jilin	42.885	125.137	465
+Eslamshahr	Shadshahr	IR	Tehran	35.552	51.235	450
+Şanlıurfa	Shanliurfa	TR	Şanlıurfa	37.167	38.794	450
+Şanlıurfa	Shanlleurfa	TR	Şanlıurfa	37.167	38.794	450
+Şanlıurfa	Shanlyurfa	TR	Şanlıurfa	37.167	38.794	450
+Şanlıurfa	shanly awrfa	TR	Şanlıurfa	37.167	38.794	450
+Şanlıurfa	shanly awrfh	TR	Şanlıurfa	37.167	38.794	450
+Şanlıurfa	shanly awrft	TR	Şanlıurfa	37.167	38.794	450
+Şanlıurfa	shanruurufa	TR	Şanlıurfa	37.167	38.794	450
+Shyamnagar		IN	West Bengal	22.833	88.367	442
+Shyamnagar	Shamnagar	IN	West Bengal	22.833	88.367	442
+Shyamnagar	Shamnagore	IN	West Bengal	22.833	88.367	442
+Shyamnagar	Shjamnagar	IN	West Bengal	22.833	88.367	442
+Sandakan	shan da gen	MY	Sabah	5.840	118.118	439
+Shuozhou		CN	Shanxi	39.316	112.422	434
+Shuozhou	Shochzhou	CN	Shanxi	39.316	112.422	434
+Shuozhou	Shohchow	CN	Shanxi	39.316	112.422	434
+Shuozhou	Shohsien	CN	Shanxi	39.316	112.422	434
+Shuozhou	Shosyan'	CN	Shanxi	39.316	112.422	434
+Shuozhou	Shou-hsien	CN	Shanxi	39.316	112.422	434
+Shuozhou	Shuo-hsien	CN	Shanxi	39.316	112.422	434
+Shuozhou	Shuoxian	CN	Shanxi	39.316	112.422	434
+Shuozhou	shuo zhou	CN	Shanxi	39.316	112.422	434
+Shuozhou	shuo zhou shi	CN	Shanxi	39.316	112.422	434
+Sham Shui Po		HK	Sham Shui Po District	22.330	114.159	431
+Sham Shui Po	Shamshuipo	HK	Sham Shui Po District	22.330	114.159	431
+Sham Shui Po	Shan Shin Po	HK	Sham Shui Po District	22.330	114.159	431
+Sham Shui Po	Shui Po	HK	Sham Shui Po District	22.330	114.159	431
+Sham Shui Po	shen shui bu qu	HK	Sham Shui Po District	22.330	114.159	431
+Shinagawa		JP	Ehime	33.636	133.006	422
+Shinagawa	Shinagava	JP	Ehime	33.636	133.006	422
+Shinagawa	Shinagawa City	JP	Ehime	33.636	133.006	422
+Chimoio	Shimojo	MZ	Manica	-19.116	33.483	422
+Chimoio	shimoio	MZ	Manica	-19.116	33.483	422
+Chimoio	shymwyw	MZ	Manica	-19.116	33.483	422
+San Juan	sheng hu an	PR	San Juan	18.466	-66.106	418
+San Nicolás de los Garza	sheng ni gu la si shi	MX	Nuevo León	25.742	-100.302	412
+Panama City	shhr panama	PA	Panamá	8.994	-79.520	408
+Szczecin	Shchechin	PL	West Pomerania	53.429	14.553	396
+Szczecin	Shchekin	PL	West Pomerania	53.429	14.553	396
+Szczecin	Shchetsin	PL	West Pomerania	53.429	14.553	396
+Szczecin	Shhechin	PL	West Pomerania	53.429	14.553	396
+Szczecin	Shhecin	PL	West Pomerania	53.429	14.553	396
+Szczecin	shchchyn	PL	West Pomerania	53.429	14.553	396
+Szczecin	shchetsini	PL	West Pomerania	53.429	14.553	396
+Szczecin	shchysyn	PL	West Pomerania	53.429	14.553	396
+Szczecin	shen qie qing	PL	West Pomerania	53.429	14.553	396
+Szczecin	shshychn	PL	West Pomerania	53.429	14.553	396
+Szczecin	shttyn	PL	West Pomerania	53.429	14.553	396
+Szczecin	shuchechin	PL	West Pomerania	53.429	14.553	396
+Sejong	shi zong	KR	Sejong-si	36.592	127.292	395
+San-Pédro	sheng pei de luo	CI	Bas-Sassandra District	4.749	-6.636	391
+Samut Prakan	sha mei ba gan fu	TH	Samut Prakan	13.598	100.597	389
+Shibganj		BD	Rajshahi Division	25.001	89.323	379
+Shibganj	Shibgandzh	BD	Rajshahi Division	25.001	89.323	379
+Minato	Shimminatocho	JP	Wakayama	34.215	135.150	375
+Minato	Shinkomachi	JP	Wakayama	34.215	135.150	375
+Seremban	Shuang Xi Wu Rong	MY	Negeri Sembilan	2.730	101.938	373
+Keelung	Shi-lun	TW	Taiwan	25.131	121.741	362
+Santarém	sheng ta lun	BR	Pará	-2.443	-54.708	361
+Lhoka	Shannan	CN	Tibet	29.243	91.772	354
+Lhoka	shan nan shi	CN	Tibet	29.243	91.772	354
+São José dos Pinhais	sheng ruo ze du si pi ni ai si	BR	Paraná	-25.530	-49.208	350
+Shinjuku		JP	Tokyo	35.691	139.709	349
+Shinjuku	Shinjuku City	JP	Tokyo	35.691	139.709	349
+Sikasso	shikaso	ML	Sikasso	11.318	-5.667	349
+Laixi	Shui-chi	CN	Shandong	36.859	120.527	341
+Laixi	Shui-kou-t'ou	CN	Shandong	36.859	120.527	341
+Laixi	Shuiji	CN	Shandong	36.859	120.527	341
+Laixi	Shuikowtow	CN	Shandong	36.859	120.527	341
+São Vicente	sheng wei sen te shi	BR	São Paulo	-23.963	-46.392	338
+Kaesŏng	Shoto	KP	Kaesong	37.971	126.554	338
+Simferopol	shinferopori	UA	Crimea	44.957	34.111	336
+San José	sheng he xi	CR	San José	9.934	-84.085	335
+Ciudad Victoria	shiudabikutoria	MX	Tamaulipas	23.741	-99.144	332
+Chānda	shandrabwr	IN	Maharashtra	19.951	79.295	328
+Shivamogga		IN	Karnataka	13.932	75.568	323
+Shivamogga	Shimoga	IN	Karnataka	13.932	75.568	323
+Shivamogga	Shimogga	IN	Karnataka	13.932	75.568	323
+Shivamogga	Shivamoggi	IN	Karnataka	13.932	75.568	323
+Shivamogga	shymwga	IN	Karnataka	13.932	75.568	323
+Shivamogga	shywamwga	IN	Karnataka	13.932	75.568	323
+Shāhjānpur		IN	Uttar Pradesh	27.882	79.909	320
+Shāhjānpur	Shahjahanpur	IN	Uttar Pradesh	27.882	79.909	320
+Shāhjānpur	Shakhdzhakhanpur	IN	Uttar Pradesh	27.882	79.909	320
+Cincinnati	shinshinati	US	Ohio	39.127	-84.514	311
+Santa Ana	sheng an na	US	California	33.746	-117.868	310
+Sariwŏn-si	Shariin	KP	North Hwanghae	38.507	125.756	310
+Sariwŏn-si	sha li yuan	KP	North Hwanghae	38.507	125.756	310
+Sariwŏn-si	sha li yuan shi	KP	North Hwanghae	38.507	125.756	310
+Shahrīār		IR	Tehran	35.659	51.058	310
+Shahrīār	Shahreyar	IR	Tehran	35.659	51.058	310
+Shahrīār	Shahriyar	IR	Tehran	35.659	51.058	310
+Shahrīār	Shakhrijar	IR	Tehran	35.659	51.058	310
+Shahrīār	shhryar	IR	Tehran	35.659	51.058	310
+Qods	Shahr-e Qods	IR	Tehran	35.721	51.109	310
+Qods	Shahrak-e Qods	IR	Tehran	35.721	51.109	310
+Qods	shhr qds	IR	Tehran	35.721	51.109	310
+Qods	shhrk qds	IR	Tehran	35.721	51.109	310
+Chinju	Shinshu	KR	Gyeongsangnam-do	35.193	128.085	307
+Stockton	shi de dun	US	California	37.958	-121.291	306
+Saint Paul	sheng bao luo	US	Minnesota	44.944	-93.093	303
+San Pablo	sheng ba bo luo	PH	Calabarzon	14.068	121.326	300
+Bihār Sharīf	Sharīf	IN	Bihar	25.201	85.524	297
+Grozny	Sholzha-GӀala	RU	Chechnya	43.312	45.689	297
+São José	sheng ruo ze	BR	Santa Catarina	-27.615	-48.627	296
+Semey	Shemej	KZ	Abai Region	50.421	80.250	293
+Morioka	sheng gang	JP	Iwate	39.700	141.150	291
+Morioka	sheng gang shi	JP	Iwate	39.700	141.150	291
+San Cristóbal	sheng ke li si tuo wa er	VE	Táchira	7.766	-72.236	290
+Anchorage	Ship Creek	US	Alaska	61.218	-149.900	290
+Sinŭiju	Shingishu	KP	P'yŏngan-bukto	40.101	124.398	288
+Tin Shui Wai	Shui Wai	HK	Yuen Long	22.457	114.002	286
+São Gonçalo	sheng gong sa luo	BR	Rio de Janeiro	-22.827	-43.054	285
+Chuncheon	Shunsen	KR	Gangwon-do	37.883	127.729	285
+Chuncheon	Shusen	KR	Gangwon-do	37.883	127.729	285
+Ichihara	shi yuan shi	JP	Chiba	35.517	140.083	284
+Chapecó	Shapeko	BR	Santa Catarina	-27.096	-52.618	283
+Chapecó	sha pei ke	BR	Santa Catarina	-27.096	-52.618	283
+St. Louis	sheng lu yi si	US	Missouri	38.627	-90.198	280
+Enshi	Shih-nan	CN	Hubei	30.300	109.483	279
+Enshi	Shihnanfu	CN	Hubei	30.300	109.483	279
+Sincelejo	shinsereho	CO	Sucre Department	9.305	-75.391	278
+Khomeynī Shahr	Shahr	IR	Isfahan	32.686	51.536	277
+Strasbourg	Shtrazburg	FR	Grand Est	48.584	7.746	275
+Santa Maria	sheng ma li ya	BR	Rio Grande do Sul	-29.684	-53.807	272
+Mito	shui hu	JP	Ibaraki	36.350	140.450	271
+Mito	shui hu shi	JP	Ibaraki	36.350	140.450	271
+Shibīn al Kawm		EG	Monufia	30.553	31.009	268
+Shibīn al Kawm	Shabin al-Kum	EG	Monufia	30.553	31.009	268
+Shibīn al Kawm	Shebin al-Kom	EG	Monufia	30.553	31.009	268
+Shibīn al Kawm	Shibin el-Kom	EG	Monufia	30.553	31.009	268
+Shibīn al Kawm	Shibin-ehl'-Kom	EG	Monufia	30.553	31.009	268
+Shibīn al Kawm	shbyn alkwm	EG	Monufia	30.553	31.009	268
+Sengkang New Town	Sheng Gang	SG		1.392	103.894	268
+São Carlos	sheng ka luo si	BR	São Paulo	-22.017	-47.891	266
+Shimonoseki		JP	Yamaguchi	33.955	130.937	266
+Shimonoseki	shymwnwsky	JP	Yamaguchi	33.955	130.937	266
+Shimonoseki	shymwnwsky  yamagwchy	JP	Yamaguchi	33.955	130.937	266
+Shimonoseki	shymwnwsyky  yamagwchy	JP	Yamaguchi	33.955	130.937	266
+Zhytomyr	Shitomir	UA	Zhytomyr Oblast	50.262	28.679	262
+Arrah	Shahabad	IN	Bihar	25.556	84.663	261
+North Shore	Shore	NZ	Auckland	-36.800	174.750	259
+Buffalo	shui niu cheng	US	New York	42.886	-78.878	258
+San Salvador de Jujuy	sheng sa er wa duo-de hu hu yi	AR	Jujuy	-24.193	-65.293	258
+Shiqi		CN	Guangdong	22.517	113.385	257
+Shiqi	Shekki	CN	Guangdong	22.517	113.385	257
+Shiqi	Shici	CN	Guangdong	22.517	113.385	257
+Shiqi	Shih-ch'i	CN	Guangdong	22.517	113.385	257
+Shiqi	Shih-ch'i-chen	CN	Guangdong	22.517	113.385	257
+Shiqi	Shiqi Jiedao	CN	Guangdong	22.517	113.385	257
+Shiqi	Shiqizhen	CN	Guangdong	22.517	113.385	257
+Shiqi	shi qi	CN	Guangdong	22.517	113.385	257
+Shiqi	shi qi jie dao	CN	Guangdong	22.517	113.385	257
+Chingola	shynghwla	ZM	Copperbelt	-12.529	27.884	257
+Sari	Shahr-i-Tajan	IR	Māzandarān	36.563	53.060	255
+Sari	Shari-i-Tajan	IR	Māzandarān	36.563	53.060	255
+Saint-Louis	sheng lu yi	SN	Saint-Louis	16.018	-16.490	254
+Santiago del Estero	sheng de ya ge-de er ai si te luo	AR	Santiago del Estero	-27.800	-64.263	252
+San Fernando	sheng fei er nan duo	PH	Central Luzon	15.034	120.684	251
+Santa Clara	sheng ke la la	CU	Villa Clara Province	22.407	-79.966	251
+Singa	shinga	SD	Sennar	13.148	33.931	250
+San Bernardo	sheng bei er na duo	CL	Santiago Metropolitan	-33.592	-70.700	250
+Yamagata	shan xing	JP	Yamagata	38.233	140.367	249
+Yamagata	shan xing shi	JP	Yamagata	38.233	140.367	249
+Shijie		CN	Guangdong	23.095	113.792	247
+Shijie	Shiczie	CN	Guangdong	23.095	113.792	247
+Shijie	Shijie (Dongguan)	CN	Guangdong	23.095	113.792	247
+Shijie	Shijie Zhen	CN	Guangdong	23.095	113.792	247
+Shijie	shi jie	CN	Guangdong	23.095	113.792	247
+Shijie	shi jie zhen	CN	Guangdong	23.095	113.792	247
+Coro	sheng an na de ke luo	VE	Falcón	11.408	-69.678	247
+Shahkot		PK	Punjab	31.571	73.485	245
+Shahkot	Shah kot	PK	Punjab	31.571	73.485	245
+Shahkot	Shakhkot	PK	Punjab	31.571	73.485	245
+Jiyuan	Shuangqiao	CN	Henan	35.089	112.588	242
+Jiyuan	Shuangqiao Jiedao	CN	Henan	35.089	112.588	242
+Jiyuan	shuang qiao	CN	Henan	35.089	112.588	242
+Jiyuan	shuang qiao jie dao	CN	Henan	35.089	112.588	242
+Matsumoto	Shonai	JP	Nagano	36.233	137.967	241
+Xiulin	Shi-shau	CN	Hubei	29.717	112.400	240
+Xiulin	Shih-shou	CN	Hubei	29.717	112.400	240
+Xiulin	Shih-shou-hsien	CN	Hubei	29.717	112.400	240
+Xiulin	Shih-show-hsien	CN	Hubei	29.717	112.400	240
+Xiulin	Shishou	CN	Hubei	29.717	112.400	240
+Xiulin	Shishow	CN	Hubei	29.717	112.400	240
+Golestān	Shahrak-e Golestan	IR	Tehran	35.518	51.182	240
+Golestān	shhrk glstan	IR	Tehran	35.518	51.182	240
+Sylhet	shiretto	BD	Sylhet Division	24.899	91.872	237
+Centurion	shan qiu en	ZA	Gauteng	-25.859	28.186	237
+Sivakasi	Shivakasi	IN	Tamil Nadu	9.450	77.798	235
+Singida	shingida	TZ	Singida	-4.816	34.744	232
+Shibuya		JP	Tokyo	35.659	139.707	231
+Shibuya	Shibuja	JP	Tokyo	35.659	139.707	231
+Shibuya	Shibuya City	JP	Tokyo	35.659	139.707	231
+San Lorenzo	sheng luo lun suo	PY	Central Department	-25.340	-57.509	228
+Upper West Side	shang xi cheng	US	New York	40.787	-73.975	227
+Ageo	shang wei	JP	Saitama	35.971	139.614	227
+Ageo	shang wei shi	JP	Saitama	35.971	139.614	227
+Ageo	shang wei xia	JP	Saitama	35.971	139.614	227
+Richmond	Shoccoe's	US	Virginia	37.554	-77.460	227
+Richmond	Shockoe	US	Virginia	37.554	-77.460	227
+Shrīrāmpur		IN	West Bengal	22.753	88.342	226
+Tongchuanshi	Shih-li-p'u	CN	Shaanxi	35.075	109.085	224
+Tongchuanshi	Shilipu	CN	Shaanxi	35.075	109.085	224
+Sóc Trăng	Shokchang	VN	Can Tho City	9.600	105.972	221
+Shakhty		RU	Rostov	47.719	40.216	221
+Shakhty	Shajty	RU	Rostov	47.719	40.216	221
+Shakhty	Shakhti	RU	Rostov	47.719	40.216	221
+Shakhty	sha he te	RU	Rostov	47.719	40.216	221
+Shakhty	shakhtay	RU	Rostov	47.719	40.216	221
+Shevchenkivskyi		UA	Kharkiv	50.020	36.225	221
+Shevchenkivskyi	Shevchenkivs'kij	UA	Kharkiv	50.020	36.225	221
+Shevchenkivskyi	Shevchenkivs'kij rajon	UA	Kharkiv	50.020	36.225	221
+Shevchenkivskyi	Shevchenkivskij	UA	Kharkiv	50.020	36.225	221
+Shevchenkivskyi	Shevchenkivskyi District	UA	Kharkiv	50.020	36.225	221
+Shevchenkivskyi	Shevchenkivskyi rayon	UA	Kharkiv	50.020	36.225	221
+Shevchenkivskyi		UA	Kyiv City	50.464	30.466	220
+Shevchenkivskyi	Shevchenkivs'kij rajon	UA	Kyiv City	50.464	30.466	220
+Shevchenkivskyi	Shevchenkivskij	UA	Kyiv City	50.464	30.466	220
+Shevchenkivskyi	Shevchenkivskyi District	UA	Kyiv City	50.464	30.466	220
+Shevchenkivskyi	Shevchenkivskyi Rayon	UA	Kyiv City	50.464	30.466	220
+Shevchenkivskyi	Shevchenko	UA	Kyiv City	50.464	30.466	220
+Shevchenkivskyi	shefuchenkofusuki de qu	UA	Kyiv City	50.464	30.466	220
+Chon Buri	shwn bwry	TH	Chon Buri	13.362	100.983	219
+Santa Luzia	sheng lu xi ya	BR	Minas Gerais	-19.770	-43.851	219
+Rybinsk	Shcherbakov	RU	Yaroslavl Oblast	58.046	38.838	217
+San Bernardino	sheng bei na di nuo	US	California	34.108	-117.290	216
+Ma On Shan	Shan	HK	Sha Tin	22.406	114.241	215
+Shagamu		NG	Ogun State	6.848	3.646	215
+Xilin Hot	Shilin-Khoto	CN	Inner Mongolia	43.967	116.033	213
+Jerez de la Frontera	shrysh	ES	Andalusia	36.686	-6.136	213
+Santa Cruz de Tenerife	sheng ke lu si-de te nei li fei	ES	Canary Islands	28.468	-16.255	211
+Daliang	Shun-te	CN	Guangdong	22.841	113.250	210
+Daliang	Shun-te-hsien	CN	Guangdong	22.841	113.250	210
+Daliang	Shunde	CN	Guangdong	22.841	113.250	210
+Daliang	Shuntak	CN	Guangdong	22.841	113.250	210
+Daliang	shun de qu	CN	Guangdong	22.841	113.250	210
+Sidi Bel Abbes	shidi・beru・abbasu	DZ	Sidi Bel Abbès	35.190	-0.631	210
+São Leopoldo	sheng li ao bo er du	BR	Rio Grande do Sul	-29.760	-51.147	209
+Shashamane		ET	Oromiya	7.200	38.600	208
+Shashamane	Shashamana	ET	Oromiya	7.200	38.600	208
+Shashamane	Shashamani	ET	Oromiya	7.200	38.600	208
+Shashamane	Shashamanna	ET	Oromiya	7.200	38.600	208
+Shashamane	Shashamanni	ET	Oromiya	7.200	38.600	208
+Shashamane	Shashehmehnne	ET	Oromiya	7.200	38.600	208
+Shashamane	Shashemene	ET	Oromiya	7.200	38.600	208
+Bila Tserkva	Shura Chirku	UA	Kyiv Oblast	49.799	30.116	207
+San Felipe	sheng fei li pei	VE	Yaracuy	10.340	-68.743	206
+Qā’em Shahr	Shahabad	IR	Māzandarān	36.467	52.868	205
+Qā’em Shahr	Shahi	IR	Māzandarān	36.467	52.868	205
+Qā’em Shahr	Shahr	IR	Māzandarān	36.467	52.868	205
+Shikarpur		PK	Sindh	27.956	68.638	205
+Secunderabad	shikandarabado	IN	Telangana	17.504	78.543	204
+Nasīm Shahr	Shahr	IR	Tehran	35.565	51.163	200
+Charleroi	Sharleroa	BE	Wallonia	50.411	4.444	200
+Charleroi	Sharlerua	BE	Wallonia	50.411	4.444	200
+Charleroi	Sharlroa	BE	Wallonia	50.411	4.444	200
+Charleroi	sha lei luo wa	BE	Wallonia	50.411	4.444	200
+Charleroi	sharlrwa	BE	Wallonia	50.411	4.444	200
+Charleroi	sharlwrwa	BE	Wallonia	50.411	4.444	200
+Charleroi	sharururowa	BE	Wallonia	50.411	4.444	200
+Sibu	shi wu	MY	Sarawak	2.300	111.817	198
+Sibu	shibu	MY	Sarawak	2.300	111.817	198
+Ahmadpur East	shrq ahmdbwr	PK	Punjab	29.143	71.258	197
+Kamirenjaku	shang lian que	JP	Tokyo	35.694	139.555	195
+Kafr ash Shaykh	Shaykh	EG	Kafr el-Sheikh	31.112	30.940	195
+Yamaguchi	shan kou	JP	Yamaguchi	34.183	131.467	194
+Yamaguchi	shan kou shi	JP	Yamaguchi	34.183	131.467	194
+Ezhou	Shou-ch'ang	CN	Hubei	30.400	114.833	194
+Jinshanlu	Shara-Sumu	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	Sharasume	CN	Xinjiang	47.850	88.133	190
+Jōetsu	shang yue	JP	Niigata	37.148	138.236	189
+Jōetsu	shang yue shi	JP	Niigata	37.148	138.236	189
+Shreveport		US	Louisiana	32.525	-93.750	188
+Shreveport	Shreve Town	US	Louisiana	32.525	-93.750	188
+Shreveport	Shreves Landing	US	Louisiana	32.525	-93.750	188
+Shreveport	Shrivport	US	Louisiana	32.525	-93.750	188
+Shreveport	shen li fu bo te	US	Louisiana	32.525	-93.750	188
+Shreveport	shryfbwrt	US	Louisiana	32.525	-93.750	188
+Shreveport	shrywpwrt  lwyyzyana	US	Louisiana	32.525	-93.750	188
+Shreveport	shuribupoto	US	Louisiana	32.525	-93.750	188
+Cienfuegos	shienfuegosu	CU	Cienfuegos Province	22.147	-80.448	187
+Shangri-La		CN	Yunnan	27.825	99.708	186
+Shangri-La	Shangelila	CN	Yunnan	27.825	99.708	186
+Donostia / San Sebastián	sheng sai wa si ti an	ES	Basque Country	43.313	-1.975	185
+Sants-Montjuïc	sheng tu-meng te hui qi	ES	Catalonia	41.373	2.155	183
+Saarbrücken	sha bo qin	DE	Saarland	49.233	7.010	183
+Santa Clarita	sheng ta ke la li ta	US	California	34.392	-118.543	182
+Ash Shaţrah	Shatra	IQ	Dhi Qar	31.409	46.173	182
+Ash Shaţrah	Shatrat al Muntafiq	IQ	Dhi Qar	31.409	46.173	182
+Ash Shaţrah	Shatreh	IQ	Dhi Qar	31.409	46.173	182
+Ash Shaţrah	Shatret el Muntefiq	IQ	Dhi Qar	31.409	46.173	182
+Ash Shaţrah	Shattra	IQ	Dhi Qar	31.409	46.173	182
+Ash Shaţrah	Shattrah el Muntifik	IQ	Dhi Qar	31.409	46.173	182
+Ash Shaţrah	Shaţrah	IQ	Dhi Qar	31.409	46.173	182
+Chandannagar	shanderunagoru	IN	West Bengal	22.862	88.368	181
+Shahuwadi		IN	Maharashtra	16.910	73.947	180
+Shahuwadi	Shakhuuadi	IN	Maharashtra	16.910	73.947	180
+Shulin		TW	Taipei	24.991	121.422	180
+Shulin	Shu-lin	TW	Taipei	24.991	121.422	180
+Shulin	Shulin District	TW	Taipei	24.991	121.422	180
+Shulin	shu lin qu	TW	Taipei	24.991	121.422	180
+Shivpuri		IN	Madhya Pradesh	25.424	77.662	180
+Saki	Shaki	NG	Oyo State	8.668	3.394	179
+Chlef	Shlef	DZ	Chlef	36.165	1.335	179
+Chlef	shlf	DZ	Chlef	36.165	1.335	179
+Chlef	shurefu	DZ	Chlef	36.165	1.335	179
+Santa Rosa	sheng luo sha	US	California	38.440	-122.714	178
+Sittwe	shi dui	MM	Rakhine	20.146	92.898	178
+Sittwe	shittoue	MM	Rakhine	20.146	92.898	178
+Bet Shemesh	Shemesh	IL	Jerusalem	31.731	34.993	177
+San Luis Río Colorado	sheng lu yi si li ao ke luo la duo	MX	Sonora	32.456	-114.770	177
+Santa Ana	sheng an na	SV	Santa Ana Department	13.988	-89.557	177
+Saint-Étienne	sheng ai di an	FR	Auvergne-Rhône-Alpes	45.434	4.390	176
+Xindi	Shin-ti	CN	Hubei	29.817	113.467	176
+Jiutai	Shachutai	CN	Jilin	44.151	125.830	175
+Tomakomai	shan xiao mu	JP	Hokkaido	42.637	141.603	175
+Tomakomai	shan xiao mu shi	JP	Hokkaido	42.637	141.603	175
+San Miguel de Allende	sheng mi ge er de a lian de	MX	Guanajuato	20.915	-100.744	175
+Shimla		IN	Himachal Pradesh	31.104	77.167	174
+Shimla	shimura	IN	Himachal Pradesh	31.104	77.167	174
+Shimla	shymla	IN	Himachal Pradesh	31.104	77.167	174
+Shāhīn Shahr		IR	Isfahan	32.858	51.553	173
+Shāhīn Shahr	Shahr	IR	Isfahan	32.858	51.553	173
+Shāhīn Shahr	Shakhinshekhr	IR	Isfahan	32.858	51.553	173
+Shāhīn Shahr	shahyn shhr	IR	Isfahan	32.858	51.553	173
+San Luis	sheng lu yi si	AR	San Luis	-33.291	-66.325	170
+San Miguel	sheng mi ge er	AR	Buenos Aires	-34.543	-58.712	169
+Shahrud		IR	Semnan	36.418	54.976	165
+Shahrud	Sharud	IR	Semnan	36.418	54.976	165
+Shahrud	shahrwd	IR	Semnan	36.418	54.976	165
+Shahrud	sharwd	IR	Semnan	36.418	54.976	165
+Corona	Shádiʼááhjí Tábąąhkin	US	California	33.875	-117.566	164
+Kunduz	Shahr-e Qondoz	AF	Kunduz	36.729	68.857	162
+Chittoor	shytwr	IN	Andhra Pradesh	13.211	79.096	161
+Ash Sharqāt	Sharqat	IQ	Salah ad Din	35.517	43.228	160
+Tuxtepec	sheng hu an bao di si ta tu si te pei ke	MX	Oaxaca	18.088	-96.125	159
+Ueda	shang tian	JP	Nagano	36.403	138.282	157
+Ueda	shang tian shi	JP	Nagano	36.403	138.282	157
+Aberdeen	Shekpaiwan	HK	Southern District	22.248	114.153	157
+Saharsa	sharsa	IN	Bihar	25.875	86.596	157
+Al Miqdādīyah	Shahraban	IQ	Diyala	33.979	44.937	156
+Al Miqdādīyah	Shahroban	IQ	Diyala	33.979	44.937	156
+Shomolu		NG	Lagos	6.539	3.374	154
+Xai-Xai	Shai-Shai	MZ	Gaza Province	-25.052	33.644	154
+Xai-Xai	shaishai	MZ	Gaza Province	-25.052	33.644	154
+Xai-Xai	shay-shay	MZ	Gaza Province	-25.052	33.644	154
+Chincha Alta	shang qin cha	PE	Ica	-13.410	-76.132	153
+Sinp’o	Shimpo	KP	South Hamgyong	40.040	128.194	153
+Sinp’o	Shinho	KP	South Hamgyong	40.040	128.194	153
+Songnim-ni	Shorin	KP	North Hwanghae	38.763	125.641	152
+Shujaabad		PK	Punjab	29.881	71.293	151
+Shujaabad	Shujabad	PK	Punjab	29.881	71.293	151
+Shāntipur		IN	West Bengal	23.247	88.433	150
+Chishtian	shshtyan shryf	PK	Punjab	29.797	72.858	150
+Shūnan		JP	Yamaguchi	34.081	131.826	150
+Savannah	sha wa na	US	Georgia	32.084	-81.100	148
+Shevchenko		UA	Poltava	49.565	34.539	148
+Shevchenko	Shevchenkivs'kij rajon	UA	Poltava	49.565	34.539	148
+Shevchenko	Shevchenkivskyi district	UA	Poltava	49.565	34.539	148
+Shevchenko	Shevchenkivskyi rayon	UA	Poltava	49.565	34.539	148
+Shevchenko	Shevchenko district	UA	Poltava	49.565	34.539	148
+Aktau	Shevchenko	KZ	Mangystau	43.661	51.174	147
+Puerto Plata	sheng fei li-yin gang	DO	Puerto Plata	19.793	-70.688	146
+Xinji	Shu-lu-hsien	CN	Hebei	37.926	115.219	146
+Xinji	Shulu	CN	Hebei	37.926	115.219	146
+Syracuse	shirakyusu	US	New York	43.048	-76.147	144
+Syracuse	shirakyuzu	US	New York	43.048	-76.147	144
+Shillong		IN	Meghalaya	25.569	91.883	143
+Shillong	Shilong	IN	Meghalaya	25.569	91.883	143
+Shillong	shilongi	IN	Meghalaya	25.569	91.883	143
+Shillong	shiron	IN	Meghalaya	25.569	91.883	143
+Shillong	shylang	IN	Meghalaya	25.569	91.883	143
+Shillong	shylwngh	IN	Meghalaya	25.569	91.883	143
+Moriguchi	shou kou	JP	Osaka	34.733	135.567	143
+Moriguchi	shou kou shi	JP	Osaka	34.733	135.567	143
+Shahrisabz		UZ	Qashqadaryo	39.058	66.834	143
+Shahrisabz	Shahri-i-Sabz	UZ	Qashqadaryo	39.058	66.834	143
+Shahrisabz	Shahrisabz na ɔkyerɛwee	UZ	Qashqadaryo	39.058	66.834	143
+Shahrisabz	Shakhrisab	UZ	Qashqadaryo	39.058	66.834	143
+Shahrisabz	Shakhrisabz	UZ	Qashqadaryo	39.058	66.834	143
+Shahrisabz	Shakhrisabzs	UZ	Qashqadaryo	39.058	66.834	143
+Shahrisabz	Shakhrisyabz	UZ	Qashqadaryo	39.058	66.834	143
+Shahrisabz	Shakhrysabz	UZ	Qashqadaryo	39.058	66.834	143
+Shahrisabz	Shaҳrisabz	UZ	Qashqadaryo	39.058	66.834	143
+Shahrisabz	sha he li sa bu zi	UZ	Qashqadaryo	39.058	66.834	143
+Shahrisabz	shafurisabusu	UZ	Qashqadaryo	39.058	66.834	143
+Shahrisabz	shahrisabzi	UZ	Qashqadaryo	39.058	66.834	143
+Shahrisabz	shhrsbz	UZ	Qashqadaryo	39.058	66.834	143
+Alto Hospicio	shang huo si pi xi ao	CL	Tarapacá	-20.269	-70.105	142
+Ciego de Ávila	shiego・de・abira	CU	Ciego de Ávila Province	21.842	-78.760	142
+Jieshou	Shou-t'ai	CN	Anhui	33.263	115.361	142
+Sinch’ŏn-ŭp	Shinsen	KP	South Hwanghae	38.353	125.484	141
+Ghazni	Shahr-e Ghazni	AF	Ghazni	33.554	68.421	141
+Shimotoda		JP	Saitama	35.815	139.685	141
+Shengavit		AM	Yerevan	40.156	44.478	141
+Shengavit	Shengavit' varch'akan shrjan	AM	Yerevan	40.156	44.478	141
+Shuizhai		CN	Guangdong	23.930	115.765	140
+Shuizhai	Shui-chai	CN	Guangdong	23.930	115.765	140
+Shuizhai	Shui-chai-chen	CN	Guangdong	23.930	115.765	140
+Shuizhai	Shui-chai-hsu	CN	Guangdong	23.930	115.765	140
+Shuizhai	Shuizhai Zhen	CN	Guangdong	23.930	115.765	140
+Shuizhai	Shujchzhaj	CN	Guangdong	23.930	115.765	140
+Shuizhai	shui zhai	CN	Guangdong	23.930	115.765	140
+Shuizhai	shui zhai zhen	CN	Guangdong	23.930	115.765	140
+Ishinomaki	shi juan	JP	Miyagi	38.417	141.300	140
+Ishinomaki	shi juan shi	JP	Miyagi	38.417	141.300	140
+Shanhaiguan		CN	Hebei	40.001	119.754	140
+Shanhaiguan	Shan'khajguan'	CN	Hebei	40.001	119.754	140
+Shanhaiguan	Shan-hai-kuan	CN	Hebei	40.001	119.754	140
+Shanhaiguan	Shanhaikwan	CN	Hebei	40.001	119.754	140
+Shanhaiguan	shan hai guan	CN	Hebei	40.001	119.754	140
+Shinyanga		TZ	Shinyanga	-3.664	33.421	140
+Shinyanga	Shin'janga	TZ	Shinyanga	-3.664	33.421	140
+Shinyanga	Shinjanga	TZ	Shinyanga	-3.664	33.421	140
+Shinyanga	shiniyaniga	TZ	Shinyanga	-3.664	33.421	140
+Shinyanga	shnyanga	TZ	Shinyanga	-3.664	33.421	140
+Shinyanga	shnyanګa	TZ	Shinyanga	-3.664	33.421	140
+Shinyanga	shynyanga	TZ	Shinyanga	-3.664	33.421	140
+Shinyanga	shynyanja	TZ	Shinyanga	-3.664	33.421	140
+Yaizu	shao jin	JP	Shizuoka	34.869	138.320	140
+Yaizu	shao jin shi	JP	Shizuoka	34.869	138.320	140
+Siem Reap	shemuriappu	KH	Siem Reap	13.362	103.861	139
+Sarh	Shar	TD	Moyen-Chari	9.146	18.383	139
+Srikakulam	Shrikakulam	IN	Andhra Pradesh	18.299	83.898	138
+St. Catharines	sheng kai se lin si	CA	Ontario	43.171	-79.243	137
+Huinong	Shiczujshan'	CN	Ningxia	39.233	106.769	137
+Shiqiao		CN	Guangdong	22.946	113.358	135
+Shiqiao	Shekkiu	CN	Guangdong	22.946	113.358	135
+Shiqiao	Shih-ch'iao	CN	Guangdong	22.946	113.358	135
+Shiqiao	Shih-ch'iao-chen	CN	Guangdong	22.946	113.358	135
+Shiqiao	Shikiu	CN	Guangdong	22.946	113.358	135
+Shiqiao	Shiqiao Jiedao	CN	Guangdong	22.946	113.358	135
+Shiqiao	shi qiao	CN	Guangdong	22.946	113.358	135
+Shiqiao	shi qiao jie dao	CN	Guangdong	22.946	113.358	135
+Shahreẕā		IR	Isfahan	32.009	51.864	135
+Shahreẕā	Shahriza	IR	Isfahan	32.009	51.864	135
+Shahreẕā	Shekhreza	IR	Isfahan	32.009	51.864	135
+Shahreẕā	shhrda	IR	Isfahan	32.009	51.864	135
+Sibiu	shibiu	RO	Sibiu County	45.800	24.150	134
+Shenglilu		CN	Chongqing	29.350	105.877	134
+Shenglilu	Shehnlilu	CN	Chongqing	29.350	105.877	134
+Shenglilu	Shenglilu Jiedao	CN	Chongqing	29.350	105.877	134
+Shenglilu	sheng li lu	CN	Chongqing	29.350	105.877	134
+Shenglilu	sheng li lu jie dao	CN	Chongqing	29.350	105.877	134
+San Nicolás de los Arroyos	sheng ni gu la si	AR	Buenos Aires	-33.334	-60.211	134
+Singaraja	shigaraja	ID	Bali	-8.112	115.088	134
+Schaerbeek	sharbyk	BE	Brussels Capital	50.869	4.377	133
+Schaerbeek	shyrbyk	BE	Brussels Capital	50.869	4.377	133
+Silifke	shirifuke	TR	Mersin	36.378	33.934	133
+Dawukou	Shih-tsui-shan	CN	Ningxia	39.042	106.396	132
+Dawukou	Shizuishan	CN	Ningxia	39.042	106.396	132
+Shangzhi		CN	Heilongjiang	45.206	128.002	131
+Shangzhi	Shanchzhi	CN	Heilongjiang	45.206	128.002	131
+Shangzhi	Shang-chih	CN	Heilongjiang	45.206	128.002	131
+Shangzhi	Shang-chih-chen	CN	Heilongjiang	45.206	128.002	131
+Shangzhi	Shangzhi Shi	CN	Heilongjiang	45.206	128.002	131
+Shangzhi	shang zhi	CN	Heilongjiang	45.206	128.002	131
+Shangzhi	shang zhi shi	CN	Heilongjiang	45.206	128.002	131
+Shuangcheng		CN	Heilongjiang	45.380	126.307	131
+Shuangcheng	Shuanchehn	CN	Heilongjiang	45.380	126.307	131
+Shuangcheng	Shuang-ch'eng-chen	CN	Heilongjiang	45.380	126.307	131
+Shuangcheng	Shuang-ch'eng-hsien	CN	Heilongjiang	45.380	126.307	131
+Shuangcheng	Shuang-ch'eng-pao	CN	Heilongjiang	45.380	126.307	131
+Shuangcheng	Shwangcheng	CN	Heilongjiang	45.380	126.307	131
+Shuangcheng	shuang cheng	CN	Heilongjiang	45.380	126.307	131
+Cedar Rapids	shidarapizzu	US	Iowa	42.008	-91.644	130
+Nablus	Shechem	PS	West Bank	32.221	35.254	130
+Nablus	Shekhem	PS	West Bank	32.221	35.254	130
+Dongxing	Shih-wan-shan	CN	Guangxi	21.550	107.967	130
+Santo António	sheng an duo ni tang qu	CN	Guangdong	22.202	113.544	130
+Sherbrooke		CA	Quebec	45.400	-71.899	129
+Sherbrooke	Shehrbruk	CA	Quebec	45.400	-71.899	129
+Sherbrooke	Sherbruk	CA	Quebec	45.400	-71.899	129
+Sherbrooke	she bu lu	CA	Quebec	45.400	-71.899	129
+Sherbrooke	she bu lu ke	CA	Quebec	45.400	-71.899	129
+Sherbrooke	sheruburukku	CA	Quebec	45.400	-71.899	129
+Sherbrooke	shrbrwk	CA	Quebec	45.400	-71.899	129
+Sherbrooke	shyrbrwk	CA	Quebec	45.400	-71.899	129
+Charlottenburg	Sharlottenburg	DE	State of Berlin	52.517	13.283	129
+Charlottenburg	sharlٹnbrg-wlmrzڈwrf	DE	State of Berlin	52.517	13.283	129
+Shahr-e Kord		IR	Chaharmahal and Bakhtiari	32.326	50.857	129
+Shahr-e Kord	Shahr Kord	IR	Chaharmahal and Bakhtiari	32.326	50.857	129
+Shahr-e Kord	Shahr Kurd	IR	Chaharmahal and Bakhtiari	32.326	50.857	129
+Shahr-e Kord	Shahrekord	IR	Chaharmahal and Bakhtiari	32.326	50.857	129
+Shahr-e Kord	Shakhre-Kord	IR	Chaharmahal and Bakhtiari	32.326	50.857	129
+Shahr-e Kord	shhr krd	IR	Chaharmahal and Bakhtiari	32.326	50.857	129
+Sātkhira	Shatkhira	BD	Khulna Division	22.708	89.072	129
+Shuanglonghu		CN	Chongqing	29.716	106.607	129
+Shuanglonghu	Shvanlunkhu	CN	Chongqing	29.716	106.607	129
+Shuanglonghu	shuang long hu	CN	Chongqing	29.716	106.607	129
+Shache		CN	Xinjiang	38.417	77.241	128
+Shajing		CN	Guangdong	22.746	113.819	127
+Shajing	Sha-ching	CN	Guangdong	22.746	113.819	127
+Shajing	Shaczin	CN	Guangdong	22.746	113.819	127
+Shajing	Shajing Jiedao	CN	Guangdong	22.746	113.819	127
+Shajing	Shatsing	CN	Guangdong	22.746	113.819	127
+Shajing	sha jing	CN	Guangdong	22.746	113.819	127
+Shajing	sha jing jie dao	CN	Guangdong	22.746	113.819	127
+Simi Valley	shimibare	US	California	34.269	-118.781	127
+Shakargarh		PK	Punjab	32.264	75.160	127
+Shakargarh	Shakargarkh	PK	Punjab	32.264	75.160	127
+Shakargarh	Shakargarr	PK	Punjab	32.264	75.160	127
+Santa Cruz	sheng ke lu si qu	PH	National Capital Region	14.600	120.983	127
+Santa Clara	sheng ke la la	US	California	37.354	-121.955	126
+Shahecheng		CN	Hebei	36.938	114.506	125
+Shahecheng	Sha-ho	CN	Hebei	36.938	114.506	125
+Shahecheng	Sha-ho-ch'eng-kuan	CN	Hebei	36.938	114.506	125
+Shahecheng	Sha-ho-hsien	CN	Hebei	36.938	114.506	125
+Shahecheng	Shahhsien	CN	Hebei	36.938	114.506	125
+Shahecheng	Shakhe	CN	Hebei	36.938	114.506	125
+Shahecheng	Shakhechehn	CN	Hebei	36.938	114.506	125
+Santa Tecla	sheng te ke la	SV	La Libertad Department	13.677	-89.283	125
+Schöneberg	Shoeneberg	DE	State of Berlin	52.498	13.344	123
+Sheepshead Bay		US	New York	40.591	-73.945	123
+Sheepshead Bay	Shipshead Bai	US	New York	40.591	-73.945	123
+Cherkessk	Shehrdzhehs kualeh	RU	Karachayevo-Cherkesiya Republic	44.224	42.046	122
+Cherkessk	Sherkesh shakhar	RU	Karachayevo-Cherkesiya Republic	44.224	42.046	122
+Shahr-e Ṣadrā		IR	Fars	29.800	52.502	122
+Shahr-e Ṣadrā	Shahre Jadide Sadra	IR	Fars	29.800	52.502	122
+Shahr-e Ṣadrā	Shahre sadra	IR	Fars	29.800	52.502	122
+Shahr-e Ṣadrā	Shakhrak-eh-Shedra	IR	Fars	29.800	52.502	122
+Shahr-e Ṣadrā	shhr jdyd sdra	IR	Fars	29.800	52.502	122
+Shahr-e Ṣadrā	shhr sdra	IR	Fars	29.800	52.502	122
+San Pedro de la Paz	sheng pei de luo de la pa si	CL	Biobio	-36.839	-73.100	122
+Siracusa	shirakusa	IT	Sicily	37.075	15.287	122
+Ikoma	sheng ju	JP	Nara	34.683	135.700	121
+Ikoma	sheng ju shi	JP	Nara	34.683	135.700	121
+Shahdad Kot		PK	Sindh	27.847	67.907	121
+Shahdad Kot	Shahdadkot	PK	Sindh	27.847	67.907	121
+Shahdad Kot	Shahdadpur	PK	Sindh	27.847	67.907	121
+Shahdad Kot	Shakhdadkot	PK	Sindh	27.847	67.907	121
+San Carlos	sheng ka luo si	VE	Cojedes	9.664	-68.587	120
+Moḩammad Shahr	Shahr	IR	Alborz Province	35.763	50.917	119
+Cheltenham	shltnham	GB	England	51.900	-2.080	119
+Nanbin	Shih-chu	CN	Chongqing	29.999	108.109	119
+Nanbin	Shih-chu-hsien	CN	Chongqing	29.999	108.109	119
+Nanbin	Shizhu Tujiazu Zizhixian	CN	Chongqing	29.999	108.109	119
+Nanbin	shi zhu tu jia zu zi zhi xian	CN	Chongqing	29.999	108.109	119
+San Rafael	sheng la fei er	AR	Mendoza	-34.615	-68.332	118
+Shaoshan		CN	Hunan	27.917	112.517	118
+Shaoshan	shao shan	CN	Hunan	27.917	112.517	118
+Shaoshan	shao shan shi	CN	Hunan	27.917	112.517	118
+Saanich	Sha ni zhi	CA	British Columbia	48.550	-123.369	118
+Shunyi		CN	Beijing	40.122	116.648	118
+Shunyi	Shun'i	CN	Beijing	40.122	116.648	118
+Shunyi	Shun-i-ch'u	CN	Beijing	40.122	116.648	118
+Shunyi	Shun-i-hsien	CN	Beijing	40.122	116.648	118
+Shunyi	shun yi	CN	Beijing	40.122	116.648	118
+Serangoon New Town	Shilonggang	SG		1.351	103.871	117
+Muktsar	Shri-Muktsar-Sakhib	IN	Punjab	30.474	74.517	117
+Chittorgarh	shytwrgharh	IN	Rajasthan	24.890	74.624	116
+Chittorgarh	shytwrjarh	IN	Rajasthan	24.890	74.624	116
+Yakeshi	Shih-k'o-ya	CN	Inner Mongolia	49.283	120.733	116
+Shahre Jadide Andisheh		IR	Tehran	35.680	51.019	116
+Shahre Jadide Andisheh	Shahrak-e Andisheh	IR	Tehran	35.680	51.019	116
+Shahre Jadide Andisheh	shhr jdyd andyshh	IR	Tehran	35.680	51.019	116
+Sri Jayewardenepura Kotte	Shri-Dzhajavardenepura-Kotte	LK	Western Province	6.883	79.907	116
+Pardīs	Shahr-e Jadid-e Pardis	IR	Tehran	35.747	51.812	114
+Pardīs	shhr jdyd prdys	IR	Tehran	35.747	51.812	114
+Shahdadpur		PK	Sindh	25.925	68.623	113
+Shahdadpur	Shakhdadpur	PK	Sindh	25.925	68.623	113
+Shahdadpur	sha he da de bu er	PK	Sindh	25.925	68.623	113
+Shahdadpur	shhdadbwr	PK	Sindh	25.925	68.623	113
+Shahdadpur	shhdadpwr	PK	Sindh	25.925	68.623	113
+Shchyolkovo		RU	Moscow Oblast	55.925	37.972	113
+Shchyolkovo	Shchelkovo	RU	Moscow Oblast	55.925	37.972	113
+Shchyolkovo	Shcholkovo	RU	Moscow Oblast	55.925	37.972	113
+Shchyolkovo	Shhelkovo	RU	Moscow Oblast	55.925	37.972	113
+Shchyolkovo	Shhjolkovo	RU	Moscow Oblast	55.925	37.972	113
+Shaowu		CN	Fujian	27.341	117.483	113
+Shaowu	Shao-wu-hsien	CN	Fujian	27.341	117.483	113
+Shaowu	Shaovu	CN	Fujian	27.341	117.483	113
+Shaowu	shao wu	CN	Fujian	27.341	117.483	113
+Chóngfú	Shih-men	CN	Zhejiang	30.531	120.431	112
+Tuscaloosa	Shelbyville	US	Alabama	33.210	-87.569	111
+Tuscaloosa	Shelleyville	US	Alabama	33.210	-87.569	111
+Tuscaloosa	Shelltown	US	Alabama	33.210	-87.569	111
+Tuscaloosa	Shellytown	US	Alabama	33.210	-87.569	111
+São Pedro da Aldeia	sheng pei de luo-da a er de ya	BR	Rio de Janeiro	-22.839	-42.103	111
+St. John's	sheng yue han si	CA	Newfoundland and Labrador	47.565	-52.709	111
+Shilong		CN	Guangdong	23.114	113.847	110
+Shilong	Shehlung	CN	Guangdong	23.114	113.847	110
+Shilong	Sheklung	CN	Guangdong	23.114	113.847	110
+Shilong	Shih-lung	CN	Guangdong	23.114	113.847	110
+Shilong	Shilong Zhen	CN	Guangdong	23.114	113.847	110
+Shilong	Shilun	CN	Guangdong	23.114	113.847	110
+Shilong	shi long	CN	Guangdong	23.114	113.847	110
+Shilong	shi long zhen	CN	Guangdong	23.114	113.847	110
+San Juan	sheng hu an	AR	San Juan	-31.537	-68.526	109
+Sehore	shwr	IN	Madhya Pradesh	23.200	77.083	109
+Sohar	shar	OM	Al Batinah North	24.347	56.709	108
+Shaping		CN	Guangdong	22.770	112.958	108
+Shaping	Sha-p'ing	CN	Guangdong	22.770	112.958	108
+Shaping	Sha-p'ing-chen	CN	Guangdong	22.770	112.958	108
+Shaping	Sha-p'ing-hsu	CN	Guangdong	22.770	112.958	108
+Shaping	Shaping Jiedao	CN	Guangdong	22.770	112.958	108
+Shaping	sha ping	CN	Guangdong	22.770	112.958	108
+Shaping	sha ping jie dao	CN	Guangdong	22.770	112.958	108
+Sherpur		BD	Mymensingh Division	25.019	90.018	107
+Sherpur	Sherpur (gorod  Bangladesh)	BD	Mymensingh Division	25.019	90.018	107
+Sơn La	shan luo shi	VN	Sơn La Province	21.326	103.919	106
+Sydney	Shidni	CA	Nova Scotia	46.135	-60.183	106
+Sydney	shidoni	CA	Nova Scotia	46.135	-60.183	106
+Robāţ Karīm	Shahriar	IR	Tehran	35.485	51.083	105
+Robāţ Karīm	Shahryar	IR	Tehran	35.485	51.083	105
+Santa Maria	sheng ma li ya	US	California	34.953	-120.436	105
+Santa Cruz do Capibaribe	sheng ke lu si-du ka pi ba li bi	BR	Pernambuco	-7.957	-36.205	105
+San Mateo	sheng ma diao	US	California	37.563	-122.326	104
+Santa Rosa	sheng luo sha	AR	La Pampa	-36.616	-64.290	103
+Shāhzādpur		BD	Rajshahi Division	24.177	89.599	102
+Shāhzādpur	Shakhdzhadpur	BD	Rajshahi Division	24.177	89.599	102
+Shabqadar		PK	Khyber Pakhtunkhwa	34.216	71.555	102
+Shabqadar	Shabgadar Fort	PK	Khyber Pakhtunkhwa	34.216	71.555	102
+Shabqadar	Shabkadar	PK	Khyber Pakhtunkhwa	34.216	71.555	102
+Shabqadar	Shapqadar	PK	Khyber Pakhtunkhwa	34.216	71.555	102
+Shuifu		CN	Yunnan	28.632	104.408	102
+Shuifu	Shuifu Shi	CN	Yunnan	28.632	104.408	102
+Shuifu	Shuifu Xian	CN	Yunnan	28.632	104.408	102
+Shuifu	shui fu	CN	Yunnan	28.632	104.408	102
+Shuifu	shui fu shi	CN	Yunnan	28.632	104.408	102
+Shuifu	shui fu xian	CN	Yunnan	28.632	104.408	102
+Shchukino		RU	Moscow	55.800	37.450	102
+Shchukino	Shhukino	RU	Moscow	55.800	37.450	102
+Shūshtar		IR	Khuzestan	32.050	48.848	102
+Shūshtar	Shooshtar	IR	Khuzestan	32.050	48.848	102
+Shūshtar	Shushtehr	IR	Khuzestan	32.050	48.848	102
+Shūshtar	Shustar	IR	Khuzestan	32.050	48.848	102
+Shūshtar	shwshtr	IR	Khuzestan	32.050	48.848	102
+Sangju	Shoshu	KR	Gyeongsangbuk-do	36.415	128.161	101
+Albany	Shaw-na-taw-ty	US	New York	42.653	-73.756	101
+São Cristóvão	sheng ke li si tuo wang	BR	Sergipe	-11.015	-37.206	101
+Inda Silasē	Shire Inda Silase	ET	Tigray	14.103	38.283	100
+P’yŏngsŏng	Shajimjo	KP	South Pyongan	39.246	125.872	100
+P’yŏngsŏng	Shajinjo	KP	South Pyongan	39.246	125.872	100
+P’yŏngsŏng	Shaninjo	KP	South Pyongan	39.246	125.872	100
+Shahrak-e Pardīsān		IR	Qom Province	34.557	50.802	100
+Shahrak-e Pardīsān	Shahrak-e Elahiyeh	IR	Qom Province	34.557	50.802	100
+Shahrak-e Pardīsān	Shakhrak-E Pardisan	IR	Qom Province	34.557	50.802	100
+Shahrak-e Pardīsān	shhrk alhyh	IR	Qom Province	34.557	50.802	100
+Shahrak-e Pardīsān	shhrk prdysan	IR	Qom Province	34.557	50.802	100
+Śródmieście	shrudmieshtsie	PL	Mazovia	52.229	21.016	100
+San Angelo	sheng an ji luo	US	Texas	31.464	-100.437	100
+Shikohābād		IN	Uttar Pradesh	27.108	78.587	100
+Wangkui	Shuang-lung	CN	Heilongjiang	46.832	126.477	100
+Santiago de Compostela	sheng de ya ge jin bo si te la	ES	Galicia	42.881	-8.546	100
+Santiago de Compostela	sheng de ya ge-de kong bo si te la	ES	Galicia	42.881	-8.546	100
+Šiauliai	Shauli	LT	Siauliai	55.933	23.317	99
+Šiauliai	Shauljaj	LT	Siauliai	55.933	23.317	99
+Šiauliai	Shaulyay	LT	Siauliai	55.933	23.317	99
+Šiauliai	Shavli	LT	Siauliai	55.933	23.317	99
+Šiauliai	Shawllay	LT	Siauliai	55.933	23.317	99
+Šiauliai	Shjaulaj	LT	Siauliai	55.933	23.317	99
+Šiauliai	Shjauljaj	LT	Siauliai	55.933	23.317	99
+Šiauliai	Shyaulyay	LT	Siauliai	55.933	23.317	99
+Šiauliai	shaurei	LT	Siauliai	55.933	23.317	99
+Šiauliai	shiauliai	LT	Siauliai	55.933	23.317	99
+Šiauliai	shiʾoልyayi	LT	Siauliai	55.933	23.317	99
+Šiauliai	shyawlyay	LT	Siauliai	55.933	23.317	99
+Šiauliai	shyawlyayy	LT	Siauliai	55.933	23.317	99
+Šiauliai	shywlyayy	LT	Siauliai	55.933	23.317	99
+Xingcheng	Shinchon	CN	Liaoning	40.617	120.717	99
+Shāmli		IN	Uttar Pradesh	29.450	77.310	98
+Parand	Shahr-e Jadid-e Parand	IR	Tehran	35.472	50.975	97
+Parand	shhr jdyd prnd	IR	Tehran	35.472	50.975	97
+Schwerin	Shverin	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Schwerin	Shverini	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Schwerin	Shveryn	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Schwerin	shen wei lin	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Schwerin	shfyryn	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Schwerin	shiwerini	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Schwerin	shuvuerin	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Schwerin	shwryn	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Schwerin	shwyryn	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Zhudong	Shu-ch'i-lin	TW	Taiwan	24.732	121.091	97
+Shibata		JP	Niigata	37.950	139.333	96
+Shibata	shybata	JP	Niigata	37.950	139.333	96
+Shibata	shybata  nygata	JP	Niigata	37.950	139.333	96
+Muroran	shi lan	JP	Hokkaido	42.317	140.988	96
+Muroran	shi lan shi	JP	Hokkaido	42.317	140.988	96
+Saint-Denis	sheng dan ni	FR	Île-de-France	48.936	2.354	96
+Ash-Shaykh Zāyid	Sheikh Zayed City	EG	Giza	30.020	31.000	96
+Shimada		JP	Shizuoka	34.817	138.183	96
+Shimada	shymada	JP	Shizuoka	34.817	138.183	96
+Shimada	shymada  shyzwywka	JP	Shizuoka	34.817	138.183	96
+Shkodër		AL	Shkodër County	42.068	19.513	96
+Shkodër	Shkodra	AL	Shkodër County	42.068	19.513	96
+Shkodër	shkwdr	AL	Shkodër County	42.068	19.513	96
+Shkodër	shkwdra	AL	Shkodër County	42.068	19.513	96
+Shkodër	shukodora	AL	Shkodër County	42.068	19.513	96
+Kamisu	shen qi	JP	Ibaraki	35.897	140.667	95
+Kamisu	shen qi shi	JP	Ibaraki	35.897	140.667	95
+Shenjiamen		CN	Zhejiang	29.958	122.298	95
+Shenjiamen	Shen-chia-men	CN	Zhejiang	29.958	122.298	95
+Shenjiamen	Shen-chia-men-chen	CN	Zhejiang	29.958	122.298	95
+Shenjiamen	Shenjiamen Jiedao	CN	Zhejiang	29.958	122.298	95
+Shenjiamen	Shenjiamenzhen	CN	Zhejiang	29.958	122.298	95
+Shenjiamen	Shenkiamen	CN	Zhejiang	29.958	122.298	95
+San Carlos de Bariloche	sheng ka luo si-de ba li luo qie	AR	Rio Negro	-41.146	-71.308	95
+San Fernando	sheng fei er nan duo	ES	Andalusia	36.476	-6.198	95
+São João del Rei	sheng ruo ang-de lei	BR	Minas Gerais	-21.136	-44.262	94
+Shuangliao		CN	Jilin	43.511	123.501	94
+Shuangliao	shuang liao	CN	Jilin	43.511	123.501	94
+Santa Monica	sheng mo ni ka	US	California	34.019	-118.491	93
+Santa Monica	sheng ta meng ni ka	US	California	34.019	-118.491	93
+Santa Monica	sheng ta mo ni ka	US	California	34.019	-118.491	93
+San Marcos	sheng ma ke si	US	California	33.143	-117.166	93
+Semenyih	shi mao yue	MY	Selangor	2.952	101.843	92
+Danjiangkou	Sha-t'o-ying	CN	Hubei	32.543	111.509	92
+Danjiangkou	Shatoin	CN	Hubei	32.543	111.509	92
+Santa Barbara	sheng ba ba la	US	California	34.421	-119.698	92
+Stevenage	shi ti fen ni zhi	GB	England	51.902	-0.203	92
+Türkmenbaşy	Shagadam	TM	Balkan	40.022	52.955	92
+Southport	shao si bo te	GB	England	53.646	-3.010	92
+Imizu	she shui	JP	Toyama	36.768	137.126	91
+Imizu	she shui ding	JP	Toyama	36.768	137.126	91
+San Leandro	sheng li an zhuo	US	California	37.725	-122.156	91
+Eslāmābād-e Gharb	Shahabad	IR	Kermanshah Province	34.109	46.530	91
+Eslāmābād-e Gharb	Shahabad-e Gharb	IR	Kermanshah Province	34.109	46.530	91
+Eslāmābād-e Gharb	shah abad ghrb	IR	Kermanshah Province	34.109	46.530	91
+Moḩammadīyeh	Shahrak-e Mohammadiyeh	IR	Qazvin Province	36.224	50.182	91
+Moḩammadīyeh	shhrk mhmdyh	IR	Qazvin Province	36.224	50.182	91
+Huaidian	Shen-ch'iu	CN	Henan	33.433	115.033	90
+Huaidian	Shenqiu	CN	Henan	33.433	115.033	90
+Shahdol		IN	Madhya Pradesh	23.294	81.362	89
+Shrirampur		IN	Maharashtra	19.622	74.657	89
+Hede	Sheyang	CN	Jiangsu	33.772	120.262	89
+Hede	she yang	CN	Jiangsu	33.772	120.262	89
+Shwebo		MM	Sagaing Region	22.569	95.698	89
+El Puerto de Santa María	sheng ma li ya gang	ES	Andalusia	36.594	-6.233	88
+Fort Smith	shi mi si bao	US	Arkansas	35.386	-94.399	88
+Sugar Land	Shugar Land	US	Texas	29.620	-95.635	88
+Sugar Land	Shugar-Lend	US	Texas	29.620	-95.635	88
+Sugar Land	shu ge lan	US	Texas	29.620	-95.635	88
+Sugar Land	shugarando	US	Texas	29.620	-95.635	88
+Sugar Land	shwgrlnd  tgzas	US	Texas	29.620	-95.635	88
+Sugar Land	shwjr land	US	Texas	29.620	-95.635	88
+San Antonio	sheng an dong ni ao	CL	Valparaiso	-33.595	-71.607	88
+Shevchenkivskyi		UA	Luhansk	48.563	39.332	88
+Shevchenkivskyi	Shevchenkivs'kij	UA	Luhansk	48.563	39.332	88
+Shevchenkivskyi	Shevchenkivs'kij rajon	UA	Luhansk	48.563	39.332	88
+Shevchenkivskyi	Shevchenkivskyi rayon	UA	Luhansk	48.563	39.332	88
+Santa Fe	sheng da fei	US	New Mexico	35.687	-105.938	88
+Santa Fe	sheng fei	US	New Mexico	35.687	-105.938	88
+Settsu	she jin	JP	Osaka	34.778	135.595	87
+Shizilu		CN	Shandong	35.171	118.829	87
+Shizilu	Shih-tzu-lu	CN	Shandong	35.171	118.829	87
+Champaign	Shampejn	US	Illinois	40.116	-88.243	86
+Champaign	shang pei en	US	Illinois	40.116	-88.243	86
+Champaign	shanpen	US	Illinois	40.116	-88.243	86
+Champaign	shmpyn  aylynwy	US	Illinois	40.116	-88.243	86
+Moriyama	shou shan	JP	Shiga	35.067	135.983	85
+Mehestan	Shahr-e Jadid-e Mehestan	IR	Alborz Province	35.989	50.745	85
+Mehestan	shhr jdyd mhstan	IR	Alborz Province	35.989	50.745	85
+Chiguayante	shyghwanty	CL	Biobio	-36.926	-73.028	85
+Chiguayante	shygwanty  shyly	CL	Biobio	-36.926	-73.028	85
+St Albans	sheng ao er ben si	GB	England	51.750	-0.333	85
+Cicero	shisero	US	Illinois	41.846	-87.754	84
+South Shields	Shields	GB	England	54.999	-1.432	84
+South Shields	Shields Theas	GB	England	54.999	-1.432	84
+San Fernando	sheng fei er nan duo	PH	Ilocos	16.616	120.317	83
+Charlesbourg	Sharl'bur	CA	Quebec	46.899	-71.305	83
+Charlesbourg	sharl sbwrgh	CA	Quebec	46.899	-71.305	83
+Shīrvān		IR	North Khorasan	37.397	57.930	83
+Shīrvān	shyrwan	IR	North Khorasan	37.397	57.930	83
+Shikokuchūō		JP	Ehime	33.975	133.549	83
+San Martín	sheng ma ding	AR	Mendoza	-33.083	-68.473	83
+Saint-Hubert	sheng yu bai	CA	Quebec	45.500	-73.416	83
+Sahand	shnd	IR	East Azerbaijan	37.951	46.110	82
+Shiwan		CN	Guangdong	23.001	113.077	82
+Shiwan	Shih-wan	CN	Guangdong	23.001	113.077	82
+Shiwan	Shiwan Jiedao	CN	Guangdong	23.001	113.077	82
+Shiwan	shi wan	CN	Guangdong	23.001	113.077	82
+Shiwan	shi wan jie dao	CN	Guangdong	23.001	113.077	82
+Warwick	Shawomet	US	Rhode Island	41.700	-71.416	82
+Salmās	Shahpoor	IR	West Azerbaijan	38.197	44.765	82
+Salmās	Shahpur	IR	West Azerbaijan	38.197	44.765	82
+Salmās	Shapur	IR	West Azerbaijan	38.197	44.765	82
+São Sebastião	sheng sai ba si di ang	BR	São Paulo	-23.760	-45.410	82
+Lagoa Santa	sheng hu zhen	BR	Minas Gerais	-19.630	-43.901	81
+Shanting		CN	Shandong	35.075	117.458	81
+Kōtari	shen zu	JP	Kyoto	34.921	135.705	81
+Mountain View	shan jing cheng	US	California	37.386	-122.084	80
+Sha Tin Wai		HK	Sha Tin	22.378	114.198	80
+Sha Tin Wai	Shatian	HK	Sha Tin	22.378	114.198	80
+Sha Tin Wai	Shatianwei	HK	Sha Tin	22.378	114.198	80
+Sha Tin Wai	Shatjan'vehj	HK	Sha Tin	22.378	114.198	80
+Sha Tin Wai	sha tian	HK	Sha Tin	22.378	114.198	80
+Sha Tin Wai	sha tian wei	HK	Sha Tin	22.378	114.198	80
+Xigazê	Sh'i-ka-tse	CN	Tibet	29.250	88.883	80
+Xigazê	Shigadze	CN	Tibet	29.250	88.883	80
+Xigazê	Shigatse	CN	Tibet	29.250	88.883	80
+Xigazê	Shigatze	CN	Tibet	29.250	88.883	80
+Xigazê	shigatsue	CN	Tibet	29.250	88.883	80
+Shadrinsk		RU	Kurgan Oblast	56.086	63.638	79
+Shadrinsk	Shadrins'k	RU	Kurgan Oblast	56.086	63.638	79
+Shadrinsk	Shadrynsk	RU	Kurgan Oblast	56.086	63.638	79
+Shadrinsk	sha de lin si ke	RU	Kurgan Oblast	56.086	63.638	79
+Shadrinsk	shadrnsk	RU	Kurgan Oblast	56.086	63.638	79
+Shadrinsk	shadrnysk	RU	Kurgan Oblast	56.086	63.638	79
+Langarūd	Shahr-e Langarud	IR	Gilan Province	37.195	50.153	79
+Yanta	Shen-hsien	CN	Shandong	36.241	115.667	79
+Yanta	Shenxian	CN	Shandong	36.241	115.667	79
+Shitanjing		CN	Ningxia	39.234	106.344	79
+Shitanjing	Shih-t'an-ching	CN	Ningxia	39.234	106.344	79
+Southall	shao suo er	GB	England	51.509	-0.371	78
+Springdale	Shiloh	US	Arkansas	36.187	-94.129	78
+Shap Pat Heung		HK	Yuen Long	22.425	114.036	78
+Santo Ângelo	sheng an re lu	BR	Rio Grande do Sul	-28.299	-54.263	78
+Shulan		CN	Jilin	44.411	126.948	77
+Shulan	Shu-lan-chen	CN	Jilin	44.411	126.948	77
+Shulan	Shu-lan-chieh	CN	Jilin	44.411	126.948	77
+Shulan	shu lan	CN	Jilin	44.411	126.948	77
+Siedlce	Shedulce	PL	Mazovia	52.168	22.290	77
+Shūsh		IR	Khuzestan	32.194	48.244	77
+Shūsh	Shoosh	IR	Khuzestan	32.194	48.244	77
+Shūsh	shwsh	IR	Khuzestan	32.194	48.244	77
+Shirpur		IN	Maharashtra	21.348	74.880	77
+Shirpur	Shirpure	IN	Maharashtra	21.348	74.880	77
+Shirpur	shi pu er	IN	Maharashtra	21.348	74.880	77
+Shirpur	shirupuru	IN	Maharashtra	21.348	74.880	77
+Shirpur	shrpwr	IN	Maharashtra	21.348	74.880	77
+Shrewsbury		GB	England	52.710	-2.752	77
+Shrewsbury	Shrjusburi	GB	England	52.710	-2.752	77
+Shrewsbury	Shrusberi	GB	England	52.710	-2.752	77
+Champigny-sur-Marne	Shampin'i-sjur-Marn	FR	Île-de-France	48.816	2.494	77
+Champigny-sur-Marne	Shampini na Marni	FR	Île-de-France	48.816	2.494	77
+Champigny-sur-Marne	Shampini sjur Marn	FR	Île-de-France	48.816	2.494	77
+Champigny-sur-Marne	shambyny swr marn	FR	Île-de-France	48.816	2.494	77
+Champigny-sur-Marne	shampayn swr mrn	FR	Île-de-France	48.816	2.494	77
+Champigny-sur-Marne	shampyny-swr-mrn	FR	Île-de-France	48.816	2.494	77
+Champigny-sur-Marne	shanpini=shuru=marunu	FR	Île-de-France	48.816	2.494	77
+Shiki		JP	Saitama	35.833	139.583	76
+Sant'Ana do Livramento	sheng an na-li fu la men tu	BR	Rio Grande do Sul	-30.891	-55.533	76
+San Ramon	sheng la meng	US	California	37.780	-121.978	76
+Shibukawa		JP	Gunma	36.483	139.000	76
+Shibukawa	Shibukava	JP	Gunma	36.483	139.000	76
+Shibukawa	shybwkawa	JP	Gunma	36.483	139.000	76
+Shibukawa	shybwkawa  gwnma	JP	Gunma	36.483	139.000	76
+Shirbīn		EG	Dakahlia	31.197	31.524	76
+Shirbīn	Sharbin	EG	Dakahlia	31.197	31.524	76
+Shirbīn	Sherbin	EG	Dakahlia	31.197	31.524	76
+Shirbīn	shrbyn	EG	Dakahlia	31.197	31.524	76
+Shirbīn	shrbyn  msr	EG	Dakahlia	31.197	31.524	76
+Shouxian		CN	Jiangsu	34.846	116.459	76
+Shouxian	Shou-hsien-chi	CN	Jiangsu	34.846	116.459	76
+Shouxian	Shouxianji	CN	Jiangsu	34.846	116.459	76
+Saint-Maur-des-Fossés	sheng mo dai fu sai	FR	Île-de-France	48.794	2.493	75
+Trujillo Alto	shang te lu xi e	PR	Trujillo Alto	18.355	-66.007	75
+Shangmei		CN	Hunan	27.743	111.296	75
+Shangmei	shang mei	CN	Hunan	27.743	111.296	75
+Schaumburg	Shaumburg	US	Illinois	42.033	-88.083	75
+Schaumburg	Shomberg	US	Illinois	42.033	-88.083	75
+Schaumburg	shambwrgh	US	Illinois	42.033	-88.083	75
+Schaumburg	shanbagu	US	Illinois	42.033	-88.083	75
+Schaumburg	shao mu bao	US	Illinois	42.033	-88.083	75
+Shancheng		CN	Shandong	34.795	116.082	74
+Shancheng	Shan-hsien	CN	Shandong	34.795	116.082	74
+Shancheng	Shanxian	CN	Shandong	34.795	116.082	74
+Huicheng	She	CN	Anhui	29.869	118.434	74
+Huicheng	She Xian	CN	Anhui	29.869	118.434	74
+Huicheng	She-hsien	CN	Anhui	29.869	118.434	74
+Huicheng	She-hsin	CN	Anhui	29.869	118.434	74
+Shelby		US	Michigan	42.671	-83.033	74
+Shelby	Shelbi	US	Michigan	42.671	-83.033	74
+Ostrowiec Świętokrzyski	sheng shi zi de qu ao si te luo wei ci	PL	Świętokrzyskie	50.929	21.385	74
+Shibīn al Qanāţir		EG	Qalyubia	30.313	31.320	74
+Shibīn al Qanāţir	Shabin al Qanatir	EG	Qalyubia	30.313	31.320	74
+Shibīn al Qanāţir	Shabir al-Kanatir	EG	Qalyubia	30.313	31.320	74
+Shibīn al Qanāţir	Shibin el-Qanatir	EG	Qalyubia	30.313	31.320	74
+Shibīn al Qanāţir	shbyn alqnatr	EG	Qalyubia	30.313	31.320	74
+Shāhābād		IN	Uttar Pradesh	27.643	79.940	74
+Shostka		UA	Sumy	51.864	33.473	73
+Shostka	shao si te ka	UA	Sumy	51.864	33.473	73
+Shostka	shostʼkʼa	UA	Sumy	51.864	33.473	73
+Shostka	shwstaka	UA	Sumy	51.864	33.473	73
+Taman Senai	shi nai	MY	Johor	1.601	103.642	73
+Southfield	shao si fei er de	US	Michigan	42.473	-83.222	73
+Siemianowice Śląskie	Shemjanovice Silezko	PL	Silesia	50.327	19.029	73
+Ishioka	shi gang	JP	Ibaraki	36.183	140.267	73
+Ishioka	shi gang shi	JP	Ibaraki	36.183	140.267	73
+Sihanoukville	shianukubiru	KH	Preah Sihanouk	10.609	103.530	73
+Shixing		CN	Guangdong	24.948	114.066	73
+Wusu	Shikho	CN	Xinjiang	44.431	84.676	73
+Wusu	Shikhu	CN	Xinjiang	44.431	84.676	73
+Wusu	Shixu	CN	Xinjiang	44.431	84.676	73
+Lanxi	Shuang-miao-tzu	CN	Heilongjiang	46.258	126.281	73
+Steglitz	Shteglic	DE	State of Berlin	52.456	13.332	72
+Shumen		BG	Shumen	43.271	26.923	72
+Shumen	Shoumen	BG	Shumen	43.271	26.923	72
+Shumen	Shumla	BG	Shumen	43.271	26.923	72
+Shumen	shumeni	BG	Shumen	43.271	26.923	72
+Shumen	shwmn	BG	Shumen	43.271	26.923	72
+Sheopur		IN	Madhya Pradesh	25.665	76.696	72
+Sheopur	Sheopur Kalan	IN	Madhya Pradesh	25.665	76.696	72
+Sheopur	sheopuru	IN	Madhya Pradesh	25.665	76.696	72
+Sheopur	shywpwr	IN	Madhya Pradesh	25.665	76.696	72
+Santa Lucía	sheng lu xi ya	ES	Canary Islands	27.912	-15.541	72
+Sunzha	Sholzha-pkh'e	RU	Ingushetiya Republic	43.321	45.049	72
+Saint John	sheng yue han	CA	New Brunswick	45.271	-66.056	72
+São Sebastião do Paraíso	sheng sai ba si di ang-du pa la yi su	BR	Minas Gerais	-20.917	-46.991	72
+Shakhtarsk		UA	Donetsk	48.057	38.438	72
+Shakhtarsk	Shakhtars'k	UA	Donetsk	48.057	38.438	72
+Shakhtarsk	Shakhtersk	UA	Donetsk	48.057	38.438	72
+Shakhtarsk	Shakhtjorsk	UA	Donetsk	48.057	38.438	72
+Fuengirola	shyl	ES	Andalusia	36.540	-4.625	71
+Shangsi		CN	Guangxi	22.156	107.980	71
+Shangsi	Shang-ssu	CN	Guangxi	22.156	107.980	71
+Shangsi	Shang-ssu-hsien	CN	Guangxi	22.156	107.980	71
+Shangsi	Shangsze	CN	Guangxi	22.156	107.980	71
+Shangsi	Shangsze-hsien	CN	Guangxi	22.156	107.980	71
+Shangsi	shang si	CN	Guangxi	22.156	107.980	71
+Silver Spring	shirubasupuringu	US	Maryland	38.991	-77.026	71
+Shahrixon		UZ	Andijan Region	40.713	72.057	71
+Shahrixon	Shahrikhon	UZ	Andijan Region	40.713	72.057	71
+Shahrixon	Shakhrikhan	UZ	Andijan Region	40.713	72.057	71
+Szolnok	shwlnwk	HU	Jász-Nagykun-Szolnok	47.181	20.198	71
+Stargard	shen qie qing jiu cheng	PL	West Pomerania	53.337	15.050	71
+Shenzhen City Centre		CN	Guangdong	22.536	114.077	71
+Yongfeng	Shuangfeng	CN	Hunan	27.455	112.169	71
+Sherwood Park		CA	Alberta	53.517	-113.319	71
+Sherwood Park	Shervud Park	CA	Alberta	53.517	-113.319	71
+Sherwood Park	Sherwoos Park	CA	Alberta	53.517	-113.319	71
+Sherwood Park	shauddopaku	CA	Alberta	53.517	-113.319	71
+Sherwood Park	she wu de gong yuan	CA	Alberta	53.517	-113.319	71
+Sherwood Park	shyrwwd bark	CA	Alberta	53.517	-113.319	71
+Sherwood Park	shyrwwd park	CA	Alberta	53.517	-113.319	71
+Shiguai		CN	Inner Mongolia	40.706	110.286	70
+Shiguai	Shiguai Jiedao	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	Shiguai Qu	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	Shiguaigou	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	Shih-kuai	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	Shih-kuai-chen	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	Shih-kuai-kou	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	Shih-kuai-kou-kung-ch'u	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	Shih-kuai-tzu	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	Shih-kuai-tzw	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	Shihkuaitsun	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	shi guai	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	shi guai jie dao	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	shi guai kuang qu	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	shi guai qu	CN	Inner Mongolia	40.706	110.286	70
+Şirvan	Shirvan	AZ	Shirvan	39.938	48.929	70
+Şirvan	shiruvuan	AZ	Shirvan	39.938	48.929	70
+Shankou		CN	Guangxi	21.600	109.717	70
+Shankou	Shan-how	CN	Guangxi	21.600	109.717	70
+Shankou	Shan-k'ou-hsu	CN	Guangxi	21.600	109.717	70
+Shankou	Shanhau	CN	Guangxi	21.600	109.717	70
+Shankou	Shanhow-hu	CN	Guangxi	21.600	109.717	70
+Shubarsu		KZ	Turkistan	42.486	69.409	70
+Shubarsu	Shұbarsu	KZ	Turkistan	42.486	69.409	70
+Shima		CN	Chongqing	28.988	105.924	70
+Shima	Shima Zhen	CN	Chongqing	28.988	105.924	70
+Shima	shi ma	CN	Chongqing	28.988	105.924	70
+Shima	shi ma zhen	CN	Chongqing	28.988	105.924	70
+Shājāpur		IN	Madhya Pradesh	23.426	76.278	69
+Chicoutimi	Shikutimi	CA	Quebec	48.420	-71.064	69
+Moriya	shou gu	JP	Ibaraki	35.933	140.000	69
+Moriya	shou gu shi	JP	Ibaraki	35.933	140.000	69
+Sheki		AZ	Shaki City	41.192	47.171	68
+Sheki	Shaki	AZ	Shaki City	41.192	47.171	68
+Sheki	shky	AZ	Shaki City	41.192	47.171	68
+Sheki	shyky	AZ	Shaki City	41.192	47.171	68
+Shima		CN	Fujian	24.446	117.812	68
+Shima	Shih-ma	CN	Fujian	24.446	117.812	68
+Shima	Shih-ma-chen	CN	Fujian	24.446	117.812	68
+Shima	shi ma	CN	Fujian	24.446	117.812	68
+Stamford Hill	shi dan fu shan	GB	England	51.569	-0.073	68
+Sanlúcar de Barrameda	shlwqt	ES	Andalusia	36.778	-6.351	68
+Shuangfengqiao		CN	Chongqing	29.719	106.627	68
+Shuangfengqiao	Shuangfengqiao Jiedao	CN	Chongqing	29.719	106.627	68
+Shuangfengqiao	shuang feng qiao	CN	Chongqing	29.719	106.627	68
+Shuangfengqiao	shuang feng qiao jie dao	CN	Chongqing	29.719	106.627	68
+Şırnak	Shirnak	TR	Şırnak	37.514	42.454	68
+Shorkot		PK	Khyber Pakhtunkhwa	31.910	70.878	67
+Omīdīyeh	Sherkat-e Naft	IR	Khuzestan	30.763	49.702	67
+Shiojiri		JP	Nagano	36.100	137.967	67
+Shiojiri	shywjyry	JP	Nagano	36.100	137.967	67
+Shiojiri	shywjyry  naganw	JP	Nagano	36.100	137.967	67
+Shajing Town		CN	Guangdong	22.738	113.808	67
+Saint-Nazaire	sheng na ze er	FR	Pays de la Loire	47.275	-2.218	67
+Shaozhuang		CN	Shandong	36.747	118.317	67
+Beruniy	Shabbaz	UZ	Karakalpakstan	41.691	60.752	66
+Beruniy	Shchabbaz	UZ	Karakalpakstan	41.691	60.752	66
+Beruniy	Sheikh Abaz Vali	UZ	Karakalpakstan	41.691	60.752	66
+Cedar Park	shidapaku	US	Texas	30.505	-97.820	66
+Shangkou		CN	Shandong	36.966	118.883	66
+Shangkou	Shang-k'ou-chieh	CN	Shandong	36.966	118.883	66
+San Clemente	sheng ke lai men te	US	California	33.427	-117.612	66
+Schenectady	Shinetadi	US	New York	42.814	-73.940	65
+Sinnar	shinaru	IN	Maharashtra	19.845	73.999	65
+Cheyenne	Shaen	US	Wyoming	41.140	-104.820	65
+Cheyenne	Shaenn	US	Wyoming	41.140	-104.820	65
+Cheyenne	Shajen	US	Wyoming	41.140	-104.820	65
+Cheyenne	Shajenn	US	Wyoming	41.140	-104.820	65
+Cheyenne	shaian	US	Wyoming	41.140	-104.820	65
+Cheyenne	shayan	US	Wyoming	41.140	-104.820	65
+Cheyenne	shayn	US	Wyoming	41.140	-104.820	65
+Cheyenne	shayn  waywmyng	US	Wyoming	41.140	-104.820	65
+Cheyenne	shayn  wayywmng	US	Wyoming	41.140	-104.820	65
+Cheyenne	shiyani	US	Wyoming	41.140	-104.820	65
+Shawnee		US	Kansas	39.042	-94.720	65
+Shawnee	Shani	US	Kansas	39.042	-94.720	65
+Shawnee	Shoni	US	Kansas	39.042	-94.720	65
+Shawnee	shany  knsas	US	Kansas	39.042	-94.720	65
+Shawnee	shawny	US	Kansas	39.042	-94.720	65
+Shawnee	shwny  kanzas	US	Kansas	39.042	-94.720	65
+Shikang		CN	Guangxi	21.767	109.317	65
+Shikang	Shekkong	CN	Guangxi	21.767	109.317	65
+Shikang	Shih-k'ang	CN	Guangxi	21.767	109.317	65
+Shikang	Shih-k'ang-hsu	CN	Guangxi	21.767	109.317	65
+Sheptytskyi		UA	Lviv	50.394	24.239	64
+Sheptytskyi	Sheptic'kij	UA	Lviv	50.394	24.239	64
+Sheptytskyi	Sheptickij	UA	Lviv	50.394	24.239	64
+Sheptytskyi	Sheptytskyy	UA	Lviv	50.394	24.239	64
+Santa Cruz	sheng ta ke lu zi	US	California	36.974	-122.031	64
+Shendi		SD	River Nile	16.692	33.434	64
+Shendi	Shandi	SD	River Nile	16.692	33.434	64
+Shendi	Shehndzi	SD	River Nile	16.692	33.434	64
+Shendi	Shindi	SD	River Nile	16.692	33.434	64
+Shendi	shndy	SD	River Nile	16.692	33.434	64
+Shimodate		JP	Ibaraki	36.300	139.983	64
+Shanwang		CN	Shandong	36.545	118.711	63
+Shanwang	shan wang	CN	Shandong	36.545	118.711	63
+Shizhai		CN	Jiangsu	34.806	116.639	63
+Sheikhpura		IN	Bihar	25.140	85.841	63
+Sheikhpura	Shaikhpura	IN	Bihar	25.140	85.841	63
+Shiroi		JP	Chiba	35.800	140.067	62
+Shiroi	shyrwy	JP	Chiba	35.800	140.067	62
+Shiroi	shyrwy  chyba	JP	Chiba	35.800	140.067	62
+Shiroi	shyrwyy  chyba	JP	Chiba	35.800	140.067	62
+Noisy-le-Grand	Shumnaja-le-Gran	FR	Île-de-France	48.850	2.563	62
+Shuikou		CN	Guangdong	23.984	115.896	62
+Shuikou	Shui-k'ou-hsu	CN	Guangdong	23.984	115.896	62
+Shuikou	Shuikou Zhen	CN	Guangdong	23.984	115.896	62
+Shuikou	shui kou	CN	Guangdong	23.984	115.896	62
+Shuikou	shui kou zhen	CN	Guangdong	23.984	115.896	62
+Kogon Shahri	shhr kagan	UZ	Bukhara	39.727	64.555	62
+Sopron	Shopron	HU	Győr-Moson-Sopron	47.685	16.590	62
+Sopron	shopuron	HU	Győr-Moson-Sopron	47.685	16.590	62
+Sopron	shprn	HU	Győr-Moson-Sopron	47.685	16.590	62
+Sopron	shwbrwn	HU	Győr-Moson-Sopron	47.685	16.590	62
+Shulyavka		UA	Kyiv City	50.454	30.453	62
+Shulyavka	Shuliavka	UA	Kyiv City	50.454	30.453	62
+Shulyavka	Shuljavka	UA	Kyiv City	50.454	30.453	62
+Shuangyang		CN	Jilin	43.523	125.659	62
+Shuangyang	Shuang-yang-chen	CN	Jilin	43.523	125.659	62
+Shuangyang	Shuang-yang-ho	CN	Jilin	43.523	125.659	62
+Shuangyang	Shuang-yang-hsien	CN	Jilin	43.523	125.659	62
+Shuangyang	Shwangyang	CN	Jilin	43.523	125.659	62
+Shuangyang	shuang yang	CN	Jilin	43.523	125.659	62
+Lār	Shahr-e Qadim-e Lar	IR	Fars	27.683	54.342	62
+Lār	shhr qdym lar	IR	Fars	27.683	54.342	62
+Svetlogorsk	Shatilki	BY	Homyel’ Voblasc’	52.633	29.739	62
+Svetlogorsk	Shatsilki	BY	Homyel’ Voblasc’	52.633	29.739	62
+Chambéry	Shamberi	FR	Auvergne-Rhône-Alpes	45.566	5.921	62
+Chambéry	Shambery	FR	Auvergne-Rhône-Alpes	45.566	5.921	62
+Chambéry	shambry	FR	Auvergne-Rhône-Alpes	45.566	5.921	62
+Chambéry	shambyry	FR	Auvergne-Rhône-Alpes	45.566	5.921	62
+Chambéry	shanberi	FR	Auvergne-Rhône-Alpes	45.566	5.921	62
+Chambéry	shang bei li	FR	Auvergne-Rhône-Alpes	45.566	5.921	62
+Ueno-ebisumachi	shang ye hui mei xu ding	JP	Mie	34.759	136.131	62
+Shāhāda		IN	Maharashtra	21.545	74.471	61
+Mizusawa	shui ze shi	JP	Iwate	39.133	141.133	61
+Schwäbisch Gmünd	Shvebish Gmind	DE	Baden-Wurttemberg	48.799	9.798	61
+Schwäbisch Gmünd	Shvebish Gmjund	DE	Baden-Wurttemberg	48.799	9.798	61
+Schwäbisch Gmünd	shfaybysh ghmwnd	DE	Baden-Wurttemberg	48.799	9.798	61
+Schwäbisch Gmünd	shi wa ben ge ming de	DE	Baden-Wurttemberg	48.799	9.798	61
+Schwäbisch Gmünd	shvebish-gmiundi	DE	Baden-Wurttemberg	48.799	9.798	61
+Schwäbisch Gmünd	shwbysh gmwnd	DE	Baden-Wurttemberg	48.799	9.798	61
+Itoman	Shionja	JP	Okinawa	26.126	127.669	61
+Itoman	Shunja	JP	Okinawa	26.126	127.669	61
+Shuya		RU	Ivanovo Oblast	56.849	41.387	61
+Shuya	Shuja	RU	Ivanovo Oblast	56.849	41.387	61
+Shuya	shu ya	RU	Ivanovo Oblast	56.849	41.387	61
+Shuya	shwaya	RU	Ivanovo Oblast	56.849	41.387	61
+Shuya	shwya	RU	Ivanovo Oblast	56.849	41.387	61
+Shchëkino		RU	Tula Oblast	54.007	37.506	61
+Shchëkino	Shchyokino	RU	Tula Oblast	54.007	37.506	61
+Shchëkino	Shehekino	RU	Tula Oblast	54.007	37.506	61
+Shchëkino	Shhekino	RU	Tula Oblast	54.007	37.506	61
+Shchëkino	Shhjokino	RU	Tula Oblast	54.007	37.506	61
+Towada	shi he tian	JP	Aomori	40.620	141.211	61
+Towada	shi he tian shi	JP	Aomori	40.620	141.211	61
+San Marcos	sheng ma ke si	US	Texas	29.883	-97.941	61
+Świdnica	Shvidnica	PL	Lower Silesia	50.844	16.489	60
+Sanyōonoda	shan yang xiao ye tian	JP	Yamaguchi	34.032	131.160	60
+Shimotsuke		JP	Tochigi	36.413	139.866	60
+Shimotsuke	shymwtswka	JP	Tochigi	36.413	139.866	60
+Shimotsuke	shymwtswkh  twchygy	JP	Tochigi	36.413	139.866	60
+Kodungallūr	Shinkli	IN	Kerala	10.233	76.195	60
+Santo Amaro	sheng a ma lu	BR	Bahia	-12.547	-38.712	60
+Zvishavane	Shabani	ZW	Masvingo Province	-20.327	30.066	60
+Zvishavane	Shavani	ZW	Masvingo Province	-20.327	30.066	60
+Shegaon		IN	Maharashtra	20.793	76.699	60
+Shirakawa		JP	Fukushima	37.120	140.262	59
+Mikhaylovsk	Shpakovskoe	RU	Stavropol Kray	45.131	42.027	59
+Mikhaylovsk	Shpakovskoye	RU	Stavropol Kray	45.131	42.027	59
+San Rafael	sheng la fei er	US	California	37.974	-122.531	59
+San Francisco	sheng fu lang xi si ke	AR	Cordoba	-31.425	-62.084	59
+Verkhnyaya Pyshma	shang pei shen ma	RU	Sverdlovsk Oblast	56.970	60.582	59
+Stralsund	Shhralzund	DE	Mecklenburg-Vorpommern	54.309	13.082	59
+Stralsund	Shtral'zund	DE	Mecklenburg-Vorpommern	54.309	13.082	59
+Stralsund	Shtralzund	DE	Mecklenburg-Vorpommern	54.309	13.082	59
+Stralsund	shi te la er song	DE	Mecklenburg-Vorpommern	54.309	13.082	59
+Stralsund	shi te la er song de	DE	Mecklenburg-Vorpommern	54.309	13.082	59
+Stralsund	shutoraruzunto	DE	Mecklenburg-Vorpommern	54.309	13.082	59
+Golpāyegān	Shahr-e Golpayegan	IR	Isfahan	33.454	50.288	59
+Cruz Alta	shang ke lu si	BR	Rio Grande do Sul	-28.644	-53.606	59
+Ishikari	shi shou	JP	Hokkaido	43.240	141.354	59
+Ishikari	shi shou shi	JP	Hokkaido	43.240	141.354	59
+Shwegu		MM	Kachin State	24.227	96.791	59
+Ṣāleḥīeh	Shahrak-e Salehabad	IR	Tehran	35.505	51.191	59
+Ṣāleḥīeh	shhrk salh abad	IR	Tehran	35.505	51.191	59
+Shiqiaozi		CN	Shandong	36.162	119.263	59
+Shiqiaozi	Shih-ch'iao	CN	Shandong	36.162	119.263	59
+Shiqiaozi	Shih-ch'iao-tzu	CN	Shandong	36.162	119.263	59
+Shiqiaozi	Shihchiaotze	CN	Shandong	36.162	119.263	59
+Shibuzi		CN	Shandong	36.124	119.103	58
+Shibuzi	Shih-pu-tzu	CN	Shandong	36.124	119.103	58
+Sillod	shiroddo	IN	Maharashtra	20.303	75.653	58
+Simpang Empat	shi zi gang	MY	Perak	4.950	100.633	58
+Shenliu		CN	Hunan	29.414	112.164	58
+Shenliu	shen liu	CN	Hunan	29.414	112.164	58
+St. Albert	sheng ai bo te	CA	Alberta	53.633	-113.635	58
+Stolberg	Shtol'berg	DE	North Rhine-Westphalia	50.774	6.226	58
+Stolberg	Shtolberg	DE	North Rhine-Westphalia	50.774	6.226	58
+Stolberg	shi tuo er bei ge	DE	North Rhine-Westphalia	50.774	6.226	58
+Stolberg	shtwlbrgh	DE	North Rhine-Westphalia	50.774	6.226	58
+Stolberg	shutoruberuku	DE	North Rhine-Westphalia	50.774	6.226	58
+Ash Shāmīyah	Shamiya	IQ	Al-Qadisiyah	31.963	44.601	58
+Shanhecun		CN	Heilongjiang	45.711	128.580	58
+Shanhecun	Shan-ho-t'un	CN	Heilongjiang	45.711	128.580	58
+Shanhecun	Shanhetun	CN	Heilongjiang	45.711	128.580	58
+Shanhecun	shan he cun	CN	Heilongjiang	45.711	128.580	58
+Sherkot		IN	Uttar Pradesh	29.327	78.574	57
+Mafraq	shhr almfrq	JO	Mafraq	32.343	36.208	57
+Chicopee	shykwby	US	Massachusetts	42.149	-72.608	57
+Chicopee	shykwpy  masachwst	US	Massachusetts	42.149	-72.608	57
+São Francisco	sheng fu lang xi si ke	BR	Minas Gerais	-15.949	-44.864	56
+Smyrna	shi mai na	US	Georgia	33.884	-84.514	56
+Sankt Augustin	sheng ao gu si ding	DE	North Rhine-Westphalia	50.775	7.197	56
+Shibirghān		AF	Jowzjan	36.668	65.753	56
+Shibirghān	Shahr-e Sheberghan	AF	Jowzjan	36.668	65.753	56
+Shibirghān	Shayurgan	AF	Jowzjan	36.668	65.753	56
+Shibirghān	Shebergan	AF	Jowzjan	36.668	65.753	56
+Shibirghān	Sheberghan	AF	Jowzjan	36.668	65.753	56
+Shibirghān	Sheberkhan	AF	Jowzjan	36.668	65.753	56
+Shibirghān	Shefrogan	AF	Jowzjan	36.668	65.753	56
+Shibirghān	Shibarghan	AF	Jowzjan	36.668	65.753	56
+Shibirghān	Shibergan	AF	Jowzjan	36.668	65.753	56
+Shibirghān	Shibirgan	AF	Jowzjan	36.668	65.753	56
+Shibirghān	Shibirgon	AF	Jowzjan	36.668	65.753	56
+Shibirghān	Shoburgon	AF	Jowzjan	36.668	65.753	56
+Shibirghān	shbrghan	AF	Jowzjan	36.668	65.753	56
+Shibirghān	shbrghn	AF	Jowzjan	36.668	65.753	56
+Shibirghān	shibirigani	AF	Jowzjan	36.668	65.753	56
+Shibirghān	shibirugan	AF	Jowzjan	36.668	65.753	56
+Świętochłowice	Shventokhlovice	PL	Silesia	50.296	18.917	56
+Świętochłowice	shfyntwkhwfytsh	PL	Silesia	50.296	18.917	56
+Świętochłowice	shifientofuuovuitsue	PL	Silesia	50.296	18.917	56
+Shoreline		US	Washington	47.756	-122.342	55
+Shoreline	Shorlajn	US	Washington	47.756	-122.342	55
+Shoreline	shoarain	US	Washington	47.756	-122.342	55
+Shoreline	shwrlayn  washyngtn	US	Washington	47.756	-122.342	55
+Shoreline	shwrlayn  washynqtwn	US	Washington	47.756	-122.342	55
+Shoreline	shwrlyn	US	Washington	47.756	-122.342	55
+Shijōnawate		JP	Osaka	34.733	135.683	55
+Šabac	Shabac	RS	Central Serbia	44.747	19.690	55
+Šabac	sha ba ci	RS	Central Serbia	44.747	19.690	55
+Šabac	shabach	RS	Central Serbia	44.747	19.690	55
+Šabac	shabas	RS	Central Serbia	44.747	19.690	55
+Šabac	shabats	RS	Central Serbia	44.747	19.690	55
+Šabac	shabatsu	RS	Central Serbia	44.747	19.690	55
+Sharifabad		PK	Punjab	33.434	73.363	55
+Shilin		CN	Yunnan	24.819	103.332	55
+Shilin	Shilin Zhen	CN	Yunnan	24.819	103.332	55
+Shilin	shi lin	CN	Yunnan	24.819	103.332	55
+Shilin	shi lin zhen	CN	Yunnan	24.819	103.332	55
+Sihor	Shihor	IN	Gujarat	21.711	71.962	55
+Shella		IN	Meghalaya	25.179	91.640	54
+Schweinfurt	Shvajnfurt	DE	Bavaria	50.049	10.222	54
+Schweinfurt	shfaynfwrt	DE	Bavaria	50.049	10.222	54
+Schweinfurt	shi wei yin fu te	DE	Bavaria	50.049	10.222	54
+Schweinfurt	shwaynfwrt	DE	Bavaria	50.049	10.222	54
+Siena	shiena	IT	Tuscany	43.318	11.331	54
+Commerce City	shang mao cheng	US	Colorado	39.808	-104.934	54
+Shiquan		CN	Shaanxi	33.041	108.236	53
+Shiquan	Shih-ch'uan	CN	Shaanxi	33.041	108.236	53
+Shiquan	Shih-ch'uan-hsien	CN	Shaanxi	33.041	108.236	53
+Shiquan	Shitsyuan	CN	Shaanxi	33.041	108.236	53
+Shāhpur		IN	Karnataka	16.696	76.842	53
+Shāhpur	Shakhpura	IN	Karnataka	16.696	76.842	53
+Tōkamachi	shi ri ding	JP	Niigata	37.133	138.767	53
+Tōkamachi	shi ri ding shi	JP	Niigata	37.133	138.767	53
+Châteauroux	Shataru	FR	Centre-Val de Loire	46.812	1.694	53
+Châteauroux	Shatoru	FR	Centre-Val de Loire	46.812	1.694	53
+Châteauroux	sha tuo lu	FR	Centre-Val de Loire	46.812	1.694	53
+Châteauroux	shatwrw	FR	Centre-Val de Loire	46.812	1.694	53
+Châteauroux	shtwrw	FR	Centre-Val de Loire	46.812	1.694	53
+São Tomé	sheng duo mei	ST	São Tomé Island	0.338	6.730	53
+Sri Dūngargarh	Shri Dungargarh	IN	Rajasthan	28.096	74.009	53
+Cholet	Shole	FR	Pays de la Loire	47.059	-0.880	53
+Cholet	shao lai	FR	Pays de la Loire	47.059	-0.880	53
+Cholet	shore	FR	Pays de la Loire	47.059	-0.880	53
+Cholet	shwlh	FR	Pays de la Loire	47.059	-0.880	53
+Cholet	shwlh  fransh	FR	Pays de la Loire	47.059	-0.880	53
+Shāhābād		IN	Karnataka	17.131	76.944	53
+Shāhābād	Shahabad Deccan	IN	Karnataka	17.131	76.944	53
+Saint-Brieuc	sheng bu li e	FR	Brittany	48.515	-2.768	53
+Sherman Oaks		US	California	34.151	-118.449	53
+Sherman Oaks	Sherman Ouks	US	California	34.151	-118.449	53
+Shiogama		JP	Miyagi	38.317	141.033	53
+Lenexa	Sherman	US	Kansas	38.954	-94.734	52
+Charleville-Mézières	Sharlevil Mezjer	FR	Grand Est	49.769	4.725	52
+Charleville-Mézières	Sharlevil'-Mez'er	FR	Grand Est	49.769	4.725	52
+Charleville-Mézières	Sharlvil Mezjer	FR	Grand Est	49.769	4.725	52
+Charleville-Mézières	sha lei wei er-mei ji ye er	FR	Grand Est	49.769	4.725	52
+Charleville-Mézières	sharlwyl-mzyr	FR	Grand Est	49.769	4.725	52
+Charleville-Mézières	sharuruvuiru=mejieru	FR	Grand Est	49.769	4.725	52
+Charleville-Mézières	shrlwyl-mzyh	FR	Grand Est	49.769	4.725	52
+Kamifukuoka	shang fu gang	JP	Saitama	35.873	139.514	52
+Kamifukuoka	shang fu gang shi	JP	Saitama	35.873	139.514	52
+Shiraoka		JP	Saitama	36.018	139.660	52
+Saint John’s	sheng yue han	AG	Saint John Parish	17.121	-61.843	52
+Saint John’s	sheng yue han shi	AG	Saint John Parish	17.121	-61.843	52
+Segovia	shqwbyt	ES	Castille and León	40.948	-4.118	52
+Shahr-e Bābak		IR	Kerman	30.116	55.119	52
+Shahr-e Bābak	Shahr Babak	IR	Kerman	30.116	55.119	52
+Shahr-e Bābak	Shahr-i-Babak	IR	Kerman	30.116	55.119	52
+Shahr-e Bābak	shhr babk	IR	Kerman	30.116	55.119	52
+Ksar Chellala	Shelala	DZ	Tiaret	35.212	2.319	51
+Shorāpur		IN	Karnataka	16.521	76.757	51
+Shorāpur	Shoratur	IN	Karnataka	16.521	76.757	51
+Châlons-en-Champagne	Shalon an Shampan	FR	Grand Est	48.954	4.367	51
+Châlons-en-Champagne	shalwn-an-shampany	FR	Grand Est	48.954	4.367	51
+Châlons-en-Champagne	sharon=an=shanpanyu	FR	Grand Est	48.954	4.367	51
+Châlons-en-Champagne	shlwnzan shampayn	FR	Grand Est	48.954	4.367	51
+Châlons-en-Champagne	shylwnz ayn shympayn	FR	Grand Est	48.954	4.367	51
+Shujālpur		IN	Madhya Pradesh	23.407	76.710	51
+Sidlaghatta	shidoragatta	IN	Karnataka	13.389	77.864	51
+Shuijiang		CN	Chongqing	29.248	107.284	51
+Shuijiang	Shui-chiang	CN	Chongqing	29.248	107.284	51
+Shuijiang	Shui-chiang-shih	CN	Chongqing	29.248	107.284	51
+Shuijiang	Shuijiang Zhen	CN	Chongqing	29.248	107.284	51
+Shuijiang	shui jiang	CN	Chongqing	29.248	107.284	51
+Shuijiang	shui jiang zhen	CN	Chongqing	29.248	107.284	51
+Saint-Malo	sheng ma luo	FR	Brittany	48.647	-2.009	51
+Shanji		CN	Jiangsu	34.205	117.596	51
+Shanji	Shan-chi	CN	Jiangsu	34.205	117.596	51
+Skien	Shien	NO	Telemark	59.210	9.609	51
+Skien	Shijen	NO	Telemark	59.210	9.609	51
+Skien	Shyen	NO	Telemark	59.210	9.609	51
+Schwerte	Shverte	DE	North Rhine-Westphalia	51.444	7.567	50
+Schwerte	shfyrth	DE	North Rhine-Westphalia	51.444	7.567	50
+Schwerte	shi wei te	DE	North Rhine-Westphalia	51.444	7.567	50
+Schwerte	shwrth	DE	North Rhine-Westphalia	51.444	7.567	50
+Speyer	Shpaer	DE	Rheinland-Pfalz	49.321	8.431	50
+Speyer	Shpajer	DE	Rheinland-Pfalz	49.321	8.431	50
+Speyer	Shpejer	DE	Rheinland-Pfalz	49.321	8.431	50
+Speyer	shi pai er	DE	Rheinland-Pfalz	49.321	8.431	50
+Speyer	shupaia	DE	Rheinland-Pfalz	49.321	8.431	50
+Saint-Gilles	sheng ji er	BE	Brussels Capital	50.828	4.344	50
+Shelādiz		IQ	Duhok	37.033	43.776	50
+Shuanghe		CN	Chongqing	29.321	105.569	49
+Sh'īarīah		SD	Eastern Darfur	12.439	25.581	49
+Sheboygan		US	Wisconsin	43.751	-87.715	49
+Shtip		MK	Shtip	41.746	22.196	48
+Shiyan		CN	Chongqing	30.083	107.172	48
+Shināş		OM	Al Batinah North	24.743	56.467	48
+Shuangfu		CN	Chongqing	29.414	106.270	48
+Shima		JP	Mie	34.333	136.833	48
+Shakiso		ET	Oromiya	5.765	38.910	48
+Shelekhov		RU	Irkutsk Oblast	52.216	104.099	47
+Shunhe		CN	Jiangsu	34.842	116.557	47
+Shchuchinsk		KZ	Aqmola	52.936	70.189	47
+Shido		JP	Kagawa	34.323	134.173	47
+Shaji		CN	Jiangsu	33.900	118.133	47
+Shime		JP	Fukuoka	33.587	130.487	46
+Shijiao		CN	Chongqing	28.924	106.756	46
+Shuanggou		CN	Jiangsu	34.035	117.578	46
+Shertallai		IN	Kerala	9.686	76.340	45
+Shebekino		RU	Belgorod Oblast	50.413	36.925	45
+Shangyun		CN	Yunnan	23.052	99.828	45
+Shinden		JP	Saitama	36.000	139.625	45
+Shuitu		CN	Chongqing	29.782	106.497	45
+Shinshiro		JP	Aichi	34.900	137.500	44
+Shuanglong		CN	Sichuan	28.452	104.345	44
+Shefar‘am		IL	Northern District	32.806	35.169	44
+Shyorongi		RW	Northern Province	-1.854	29.962	44
+Shihao		CN	Chongqing	28.541	106.681	44
+Shōranūr		IN	Kerala	10.762	76.271	44
+Shimabara		JP	Nagasaki	32.783	130.367	43
+Sharypovo		RU	Krasnoyarsk Krai	55.540	89.201	43
+Shāhābād		IN	Haryana	30.168	76.870	43
+Shimo-tsuma		JP	Ibaraki	36.183	139.967	43
+Shonē		ET	Central Ethiopia Regional State	7.133	37.950	42
+Shādegān		IR	Khuzestan	30.649	48.665	42
+Shiji		CN	Jiangsu	34.200	118.483	42
+Shakhtinsk		KZ	Karaganda	49.707	72.593	42
+Shāhīn Dezh		IR	West Azerbaijan	36.679	46.567	41
+Shirone		JP	Niigata	37.764	139.022	41
+Shamkhir		AZ	Şǝmkir	40.830	46.018	41
+Shelton		US	Connecticut	41.316	-73.093	41
+Shubrākhīt		EG	Beheira	31.028	30.715	41
+Shinjō		JP	Yamagata	38.759	140.301	41
+Shepetivka		UA	Khmelnytskyi	50.181	27.065	41
+Sherman		US	Texas	33.636	-96.609	41
+Sherghāti		IN	Bihar	24.559	84.792	41
+Shiwan		CN	Guangxi	21.750	109.200	40
+Shamakhi		AZ	Şamaxı	40.631	48.641	40
+Shwenatha		MM	Yangon	16.988	96.162	40
+Shakopee		US	Minnesota	44.798	-93.527	40
+Shuanghuai		CN	Chongqing	30.184	106.556	40
+Shu		KZ	Zhambyl	43.605	73.762	40
+Shepherds Bush		GB	England	51.505	-0.221	40
+Shichuan		CN	Chongqing	29.766	106.823	40
+Shili		CN	Gansu	33.952	105.292	39
+Sharm el-Sheikh		EG	South Sinai	27.916	34.330	38
+Shinshicho		ET	Central Ethiopia Regional State	7.206	37.778	38
+Shawinigan		CA	Quebec	46.567	-72.749	38
+Shahbazpur		IN	Bihar	26.305	87.289	38
+Shahe		CN	Guangdong	22.552	113.979	38
+Shetou		TW	Taiwan	23.898	120.588	37
+Sheybān		IR	Khuzestan	31.408	48.795	36
+Sheraro		ET	Tigray	14.401	37.934	36
+Shikaripura		IN	Karnataka	14.270	75.356	36
+Shirdi		IN	Maharashtra	19.766	74.477	36
+Shibganj		BD	Rajshahi Division	24.685	88.156	36
+Shimen		CN	Chongqing	29.100	106.033	36
+Shisō		JP	Hyōgo	34.981	134.564	36
+Sholinganallur		IN	Tamil Nadu	12.890	80.231	36
+Shidui		CN	Shandong	36.393	119.309	35
+Shumerlya		RU	Chuvash Republic	55.501	46.413	35
+Shtime		XK	Ferizaj	42.433	21.040	35
+Shu‘fāţ		PS	West Bank	31.817	35.227	35
+Shāhābād		IN	Uttar Pradesh	28.567	79.010	35
+Shikārpūr		IN	Uttar Pradesh	28.281	78.014	35
+Shāhpura		IN	Rajasthan	27.391	75.960	34
+Shrewsbury		US	Massachusetts	42.296	-71.713	34
+Shuangjiang		CN	Chongqing	30.218	105.745	34
+Shuanghekou		CN	Chongqing	30.754	108.370	34
+Shōbara		JP	Hiroshima	34.850	133.017	34
+Shetan		CN	Chongqing	29.989	107.615	33
+Shiroishi		JP	Miyagi	38.003	140.618	33
+Shuangfeng		CN	Chongqing	30.023	106.430	33
+Shawei		CN	Guangdong	22.520	114.034	33
+Shingū		JP	Fukuoka	33.714	130.431	33
+Shimoda		JP	Kochi	32.946	132.986	33
+Shaqlāwah		IQ	Erbil	36.404	44.326	33
+Shamshabad		IN	Telangana	17.252	78.418	33
+Shimada		JP	Kumamoto	32.757	130.790	33
+Shaodian		CN	Jiangsu	34.133	118.433	32
+Shaqra		SA	Riyadh Region	25.240	45.251	32
+Shunzhou		CN	Yunnan	26.621	100.554	32
+Shepparton		AU	Victoria	-36.380	145.399	32
+Shirley		GB	England	52.411	-1.820	32
+Shafi Pur Ranhola		IN	Delhi	28.657	77.040	32
+Sharqpur Sharif		PK	Punjab	31.461	74.101	32
+Shek Lei		HK	Kwai Tsing District	22.366	114.140	32
+Shawnee		US	Oklahoma	35.327	-96.925	31
+Shrīgonda		IN	Maharashtra	18.615	74.699	31
+Shambu		ET	Oromiya	9.567	37.100	31
+Shamsābād		IN	Uttar Pradesh	27.017	78.124	31
+Shuangtang		CN	Jiangsu	34.365	118.475	31
+Shaping		CN	Chongqing	30.475	107.436	31
+Sholinghur		IN	Tamil Nadu	13.118	79.420	31
+Shagang		CN	Guangxi	21.667	109.033	31
+Sherwood		US	Arkansas	34.815	-92.224	31
+Shibushi		JP	Kagoshima	31.476	131.101	30
+Shangpa		CN	Yunnan	26.919	98.952	30
+Shatura		RU	Moscow Oblast	55.573	39.534	30
+Shūrash		IQ	Sulaymaniyah	35.516	44.843	30
+Shiyeli		KZ	Kyzylorda	44.171	66.734	30
+Shar’ya		RU	Kostroma Oblast	58.368	45.516	30
+Shahrak-e Qods		IR	Tehran	35.759	51.376	30
+Shāhbāzpur Town		BD	Chittagong	24.053	91.172	30
+Shīnḏanḏ		AF	Herat	33.303	62.147	29
+Shāhpura		IN	Rajasthan	25.621	74.925	29
+Shuanglong		CN	Chongqing	29.960	107.204	29
+Shahhat		LY	Al Jabal al Akhdar	32.804	21.866	29
+Shizhi		CN	Chongqing	30.053	107.794	29
+Shiqiao		CN	Gansu	34.154	105.130	29
+Shelek		KZ	Almaty Region	43.596	78.257	29
+Shwe Lin Ban		MM	Yangon	16.897	96.068	29
+Shipley		GB	England	53.833	-1.767	29
+Shiggaon		IN	Karnataka	14.991	75.225	28
+Sheohar		IN	Bihar	26.514	85.293	28
+Shcherbinka		RU	Moscow	55.498	37.558	28
+Shangi		RW	Western Province	-2.404	29.006	28
+Sheoganj		IN	Rajasthan	25.139	73.068	28
+Shanwa		TZ	Simiyu	-3.167	33.767	28
+Shirley		US	New York	40.801	-72.868	28
+Shaker Heights		US	Ohio	41.474	-81.537	28
+Shakhtarske		UA	Dnipropetrovsk	48.348	36.396	28
+Shingū		JP	Wakayama	33.733	135.983	27
+Shalqar		KZ	Aktobe	47.832	59.619	27
+Shakaskraal		ZA	KwaZulu-Natal	-29.449	31.215	27
+Shalkar		KZ	Atyrau Oblisi	48.033	48.900	27
+Shovot		UZ	Xorazm Region	41.658	60.295	27
+Shuikou		CN	Guizhou	25.913	109.314	27
+Shenkottai		IN	Tamil Nadu	8.977	77.246	27
+Shuanglu		CN	Chongqing	29.485	105.763	27
+Shofirkon Shahri		UZ	Bukhara	40.120	64.501	27
+Shāhganj		IN	Uttar Pradesh	26.050	82.684	27
+Shoreview		US	Minnesota	45.079	-93.147	26
+Shituo		CN	Chongqing	29.716	107.136	26
+Shaykh Miskīn		SY	Daraa	32.827	36.161	26
+Sham Tseng		HK	Tsuen Wan	22.367	114.050	26
+Shimo-furano		JP	Hokkaido	43.350	142.383	26
+Shahrak-e Ţāleqānī		IR	Khuzestan	30.835	50.199	26
+Shanghuang		CN	Chongqing	31.320	109.484	26
+Shek Kip Mei Estate		HK	Sham Shui Po District	22.334	114.165	26
+Shāhedshahr		IR	Tehran	35.573	51.085	26
+Showţ		IR	West Azerbaijan	39.219	44.770	25
+Shardara		KZ	Turkistan	41.258	67.970	25
+Shamsābād		IN	Uttar Pradesh	27.537	79.438	25
+Shrīrangapattana		IN	Karnataka	12.423	76.684	25
+Shali		RU	Chechnya	43.148	45.902	25
+Shiraguppi		IN	Maharashtra	16.619	74.709	25
+Sho‘rchi		UZ	Surxondaryo Region	37.999	67.787	25
+Shahe		CN	Chongqing	30.828	108.350	25
+Shelui		TZ	Singida	-4.367	34.200	25
+Short Pump		US	Virginia	37.650	-77.612	25
+Shāmgarh		IN	Madhya Pradesh	24.188	75.639	25
+Shwegyin		MM	Bago Region	17.921	96.877	25
+Shuangshi		CN	Chongqing	29.400	105.838	24
+Shandan		CN	Gansu	34.751	104.831	24
+Shendi		ET		10.641	36.947	24
+Shoham		IL	Central District	31.999	34.946	24
+Shivpur Charcha		IN	Chhattisgarh	23.329	82.528	24
+Shīshgarh		IN	Uttar Pradesh	28.729	79.315	23
+Shirahama		JP	Wakayama	33.683	135.350	23
+Shurugwi		ZW	Midlands Province	-19.670	30.006	23
+Shirahamachō-usazakiminami		JP	Hyōgo	34.783	134.717	23
+Shahriston		TJ	Sughd	39.774	68.809	23
+Sheno		ET	Oromiya	9.329	39.293	23
+Shima		CN	Chongqing	29.631	105.831	23
+Shibao		CN	Gansu	34.108	105.316	23
+Sholavandan		IN	Tamil Nadu	10.022	77.961	23
+Shuen Wan		HK	Tai Po	22.468	114.208	22
+Shizunai-furukawachō		JP	Hokkaido	42.334	142.367	22
+Shakhun’ya		RU	Nizhny Novgorod Oblast	57.676	46.612	22
+Shabestar		IR	East Azerbaijan	38.180	45.703	22
+Shōbu		JP	Saitama	36.067	139.600	22
+Shigang		CN	Chongqing	31.136	109.364	22
+Shendurjana		IN	Maharashtra	21.525	78.284	22
+Shibetsu		JP	Hokkaido	43.659	145.132	22
+Shahrak-e ‘Alā’īn		IR	Tehran	35.582	51.456	22
+Shawan		CN	Gansu	33.627	104.564	22
+Shimanovsk		RU	Amur Oblast	52.003	127.676	21
+Shahpur Chakar		PK	Sindh	26.154	68.650	21
+Shangchong		CN	Guizhou	26.253	108.658	21
+Shimoda		JP	Shizuoka	34.677	138.945	21
+Shelbyville		US	Tennessee	35.483	-86.460	21
+Sheksna		RU	Vologda Oblast	59.210	38.511	21
+Shāzand		IR	Markazi	33.931	49.406	21
+Shin’ichi		JP	Hiroshima	34.555	133.273	21
+Shuren		CN	Chongqing	29.987	107.739	21
+Shigu		CN	Yunnan	26.869	99.956	21
+Shama Junction		GH	Western	5.018	-1.664	21
+Shonai		JP	Yamagata	38.848	139.903	21
+Shōwa		JP	Yamanashi	35.628	138.535	21
+Shisui		JP	Chiba	35.717	140.267	21
+Shek O		HK	Southern District	22.233	114.251	21
+Shanghe		CN	Chongqing	30.160	105.934	21
+Sheung Shui		HK	North District	22.517	114.117	21
+Shilong		CN	Chongqing	29.282	106.898	20
+Sharīfābād		IR	Qazvin Province	36.212	50.150	20
+Shelby		US	North Carolina	35.292	-81.536	20
+Shiozawa		JP	Niigata	37.038	138.849	20
+Shemonaikha		KZ	East Kazakhstan	50.629	81.911	20
+Shilongba		CN	Yunnan	26.579	101.363	20
+Shimosuwa		JP	Nagano	36.071	138.082	20
+Shui Chuen O		HK	Sha Tin	22.372	114.198	20
+Shāhpur		IN	Madhya Pradesh	21.237	76.226	20
+Shusha		AZ	Shusha	39.760	46.750	19
+Shitan		CN	Chongqing	30.069	106.503	19
+Sherwood		US	Oregon	45.357	-122.840	19
+Shchigry		RU	Kursk Oblast	51.876	36.905	19
+Shehera		IN	Gujarat	22.951	73.631	19
+Shoreham-by-Sea		GB	England	50.834	-0.274	19
+Shaoyun		CN	Chongqing	29.985	105.984	19
+Shelbyville		US	Indiana	39.521	-85.777	19
+Shimokizukuri		JP	Aomori	40.816	140.375	19
+Shirati		TZ	Mara	-1.133	33.983	19
+Shāhpur		IN	Uttar Pradesh	29.350	77.552	19
+Shushenskoye		RU	Krasnoyarsk Krai	53.324	91.936	19
+Shādīpur Julāna		IN	Haryana	29.124	76.405	19
+Shekou		CN	Guangdong	22.494	113.916	19
+Shuanglong		CN	Chongqing	31.195	109.881	19
+Shumikha		RU	Kurgan Oblast	55.229	63.286	18
+Shenandoah		US	Louisiana	30.401	-91.001	18
+Shafter		US	California	35.501	-119.272	18
+Shaoyu		CN	Gansu	34.064	105.365	18
+Sherrelwood		US	Colorado	39.838	-105.001	18
+Shimoigusa		JP	Tokyo	35.721	139.622	18
+Shōbudahama		JP	Miyagi	38.284	141.062	18
+Shek Kip Mei		HK	Sham Shui Po District	22.331	114.168	18
+Sheridan		US	Wyoming	44.797	-106.956	18
+Shibetsu		JP	Hokkaido	44.171	142.395	18
+Shāhpur		IN	Bihar	25.603	84.404	18
+Shiraoi		JP	Hokkaido	42.550	141.350	18
+Shaw		US	District of Columbia	38.912	-77.021	18
+Shirhatti		IN	Karnataka	15.234	75.580	18
+Shioiri		JP	Kagawa	34.156	133.851	17
+Shajing Residential District		CN	Guangdong	22.732	113.812	17
+Shaktinagar		IN	Karnataka	16.365	77.359	17
+Shenzhenwan		CN		22.487	113.940	17
+Shuangjiang		CN	Guizhou	25.967	108.924	17
+Shorewood		US	Illinois	41.520	-88.202	17
+Shimobuchi		JP	Nara	34.386	135.787	17
+Shpola		UA	Cherkasy	49.013	31.393	17
+Shintomi		JP	Miyazaki	32.063	131.487	17
+Shopian		IN	Jammu and Kashmir	33.717	74.834	16
+Shuzenji		JP	Shizuoka	34.970	138.922	16
+Shāhgarh		IN	Madhya Pradesh	24.314	79.118	16
+Shizukuishi		JP	Iwate	39.694	140.984	16
+Shahr Sultan		PK	Punjab	29.575	71.022	16
+Shilovo		RU	Ryazan Oblast	54.320	40.880	16
+Shahrak-e Mohandesī-ye Zerā‘ī		IR	Alborz Province	35.772	50.956	16
+Shiwan		CN	Chongqing	29.615	105.895	16
+Shāhi		IN	Uttar Pradesh	28.550	79.318	16
+Shahrak		AF	Ghowr	34.107	64.305	16
+Shan Chaung		MM	Yangon	16.860	96.090	16
+Shively		US	Kentucky	38.200	-85.823	16
+Shimo’ochiai		JP	Tokyo	35.720	139.702	16
+Shushary		RU	St. Petersburg	59.809	30.382	16
+Shāl		IR	Qazvin Province	35.898	49.769	15
+Shelbyville		US	Kentucky	38.212	-85.224	15
+Shihui		CN	Chongqing	29.572	108.610	15
+Shchuchyn		BY	Grodnenskaya	53.601	24.747	15
+Shrivardhan		IN	Maharashtra	18.053	73.001	15
+Shadwell		GB	England	51.511	-0.057	15
+Shanto		ET	South Ethiopia Regional State	7.024	37.861	15
+Shokat as-Sufi		PS	Gaza Strip	31.259	34.282	15
+Shek Pai Wan Estate		HK	Southern District	22.249	114.158	15
+Shelar		IN	Maharashtra	19.322	73.068	15
+Shahbā		SY	Suwayda	32.852	36.628	15
+Shklov		BY	Mogilev	54.213	30.287	15
+Shatian		CN	Guangxi	21.519	109.656	15
+Shichinohe		JP	Aomori	40.691	141.155	15
+Shāhkot		IN	Punjab	31.082	75.337	14
+Shani		NG	Borno State	10.218	12.061	14
+Shirley		GB	England	51.378	-0.050	14
+Shukugō		JP	Nagasaki	33.136	129.891	14
+Shuanglu		CN	Chongqing	29.864	107.775	14
+Shankill		IE	Leinster	53.226	-6.124	14
+Shahpur		PK	Punjab	32.268	72.469	14
+Shidi		CN	Chongqing	28.753	109.192	14
+Shijak		AL	Durrës County	41.346	19.567	14
+Shankargarh		IN	Uttar Pradesh	25.182	81.618	14
+Shilka		RU	Zabaykalskiy (Transbaikal) Kray	51.851	116.029	14
+Shergarh		IN	Uttar Pradesh	28.651	79.368	14
+Shiyu		CN	Chongqing	29.772	106.093	14
+Shumanay		UZ	Karakalpakstan	42.643	58.913	14
+Shivaji Nagar		IN	Maharashtra	20.126	79.034	14
+Shijiba		CN	Gansu	33.067	104.453	14
+Sharonville		US	Ohio	39.268	-84.413	14
+Shāhpura		IN	Madhya Pradesh	23.137	79.664	14
+Sharon		US	Pennsylvania	41.233	-80.493	14
+Shāhpur		IN	Jharkhand	24.031	84.054	14
+Shepshed		GB	England	52.766	-1.290	14
+Shaktinagar		IN	Gujarat	22.200	69.659	13
+Shau Kei Wan		HK	Eastern District	22.278	114.229	13
+Shazi		CN	Chongqing	30.028	108.408	13
+Shorewood		US	Wisconsin	43.089	-87.888	13
+Shi Yomi		IN	Arunachal Pradesh	28.530	94.373	13
+Shakhan		KZ	Karaganda	49.820	72.654	13
+Sheerness		GB	England	51.440	0.763	13
+Short Hills		US	New Jersey	40.748	-74.325	13
+Shāhpur		IN	Madhya Pradesh	23.894	79.051	13
+Shahritus		TJ	Khatlon Province	37.262	68.138	13
+Shuiyang		CN	Gansu	33.748	106.103	13
+Shadow Hills		US	California	34.262	-118.352	13
+Shaliuhe		CN	Qinghai	37.326	100.134	13
+Shiloh		US	Illinois	38.561	-89.897	13
+Shāhpur		IN	Gujarat	22.156	70.771	13
+Shimura		JP	Tokyo	35.776	139.690	13
+Shuangjinhui		CN	Guangdong	22.686	113.793	13
+Shuanghekou		CN	Chongqing	29.619	106.918	13
+Shirwal		IN	Maharashtra	18.151	73.978	13
+Shimen		TW	Taipei	25.290	121.566	13
+Shelbourne		CA	British Columbia	48.453	-123.329	13
+Shalateen		EG	Red Sea	23.132	35.591	12
+Shalātīn		EG	Red Sea	23.139	35.598	12
+Shuanglongchang		CN	Chongqing	30.132	107.721	12
+Shek Wai Kok		HK	Tsuen Wan	22.375	114.124	12
+Shlissel’burg		RU	Leningradskaya Oblast'	59.947	31.038	12
+Shepherdsville		US	Kentucky	37.988	-85.716	12
+Shetpe		KZ	Mangystau	44.139	52.153	12
+Shitāb Diāra		IN	Bihar	25.756	84.613	12
+Sharāfat		IR	Khuzestan	32.088	48.768	12
+Shatou Residential		CN	Guangdong	22.528	114.043	12
+Shiida		JP	Fukuoka	33.653	131.058	12
+Shubarkuduk		KZ	Aktobe	49.144	56.482	12
+Shaydon		TJ	Sughd	40.670	70.350	12
+Shāhāpur		IN	Maharashtra	19.452	73.326	12
+Shalushka		RU	Kabardino-Balkariya Republic	43.532	43.566	12
+Shady Hills		US	Florida	28.410	-82.543	12
+Shailer Park		AU	Queensland	-27.650	153.178	12
+Shipunovo		RU	Altai Krai	52.217	82.267	11
+Shellmont		CA	British Columbia	49.135	-123.096	11
+Shagonar		RU	Republic of Tyva	51.534	92.932	11
+Shaba		CN	Chongqing	29.482	108.639	11
+Shchastya		UA	Luhansk	48.738	39.230	11
+Shahr-e Emām		IR	Khuzestan	32.228	48.426	11
+Shichijō		JP	Tokushima	34.119	134.406	11
+Shīrūd		IR	Māzandarān	36.850	50.803	11
+Shamsābād		IN	Madhya Pradesh	23.815	77.496	11
+Shitan		CN	Chongqing	29.176	106.885	11
+Shiloh		US	Ohio	39.819	-84.229	11
+Shivatkar		IN	Maharashtra	18.102	74.214	11
+Shiloh		US	Pennsylvania	39.978	-76.797	11
+Shiloh		US	Pennsylvania	41.042	-78.291	11
+Shixia		CN	Gansu	33.783	105.388	11
+Shin’imazato		JP	Osaka	34.662	135.548	11
+Shimogamo		JP	Okayama	34.862	133.812	11
+Shirebrook		GB	England	53.203	-1.213	11
+Shimen		CN	Gansu	33.486	104.738	11
+Show Low		US	Arizona	34.254	-110.030	11
+Shamsābād		IR	Khuzestan	32.298	48.429	11
+Shi’an		CN	Chongqing	30.590	107.977	11
+Sholakkorgan		KZ	Turkistan	43.765	69.179	11
+Shcholkine		UA	Crimea	45.430	35.822	11
+Shakawe		BW	North-West	-18.365	21.842	11
+Shūkat aş Şūfī		PS	Gaza Strip	31.260	34.283	11
+Shibayama		JP	Aomori	40.612	141.335	10
+Shepton Mallet		GB	England	51.190	-2.547	10
+Shakhovskaya		RU	Moscow Oblast	56.031	35.506	10
+Shamva		ZW	Mashonaland Central	-17.312	31.576	10
+Shāpūr Jān		IR	Fars	29.532	52.467	10
+Shannon		IE	Munster	52.704	-8.864	10
+Shekhpura		IN	Bihar	26.144	85.391	10
+Shasta Lake		US	California	40.680	-122.371	10
+Shuniah		CA	Ontario	48.463	-89.207	10
+Shayu		CN	Chongqing	30.243	106.367	10
+Sheregesh		RU	Kuzbass	52.921	87.987	10
+Shaba		CN	Gansu	33.731	105.564	10
+Shepperton		GB	England	51.395	-0.449	10
+Shakhtërsk		RU	Sakhalin Oblast	49.168	142.116	10
+Sherlovaya Gora		RU	Zabaykalskiy (Transbaikal) Kray	50.534	116.318	10
+Sholokhovskiy		RU	Rostov	48.281	41.046	10
+Shchemylivka		UA	Poltava	49.076	33.400	10
+Shixi		CN	Chongqing	29.335	107.039	10
+Shildon		GB	England	54.630	-1.643	10
+Shangde		CN	Gansu	32.907	104.770	10
+Shwe Kokko		MM	Kayin State	16.821	98.531	10
+Shāhjahānpur		IN	Rajasthan	27.997	76.449	10
+Shelton		US	Washington	47.215	-123.101	10
+Shuanghe		CN	Chongqing	29.549	107.718	10
+Shimizu		JP	Hokkaido	43.006	142.885	10
+Shōlūr		IN	Tamil Nadu	11.485	76.656	10
+Shijia		CN	Chongqing	29.237	108.612	10
+Shyroke		UA	Dnipropetrovsk	47.685	33.261	10
+Shelkovskaya		RU	Chechnya	43.508	46.336	10
+Shifang		CN	Gansu	33.003	104.571	10
+Shiqian		CN	Guizhou	27.523	108.228	10
+Shayan		KZ	Turkistan	43.034	69.380	10
+Sherborne		GB	England	50.946	-2.518	10
+Shanmen		CN	Gansu	34.685	106.363	9
+Shahrak-e Ja‘farīyeh		IR	Tehran	35.663	50.997	9
+Shilin		CN	Chongqing	28.876	106.902	9
+Shāhpur		IN	Madhya Pradesh	23.024	81.004	9
+Shira		RU	Khakasiya Republic	54.494	89.970	9
+Shijiang		CN	Hunan	27.082	110.793	9
+Shinkafi		NG	Zamfara State	13.073	6.506	9
+Shortlands		GB	England	51.399	0.004	9
+Shahe Residential		CN	Guangdong	22.535	113.980	9
+Shuishi		CN	Chongqing	29.243	108.698	9
+Shatale		ZA	Mpumalanga	-24.796	31.047	9
+Shawano		US	Wisconsin	44.782	-88.609	9
+Sheffield		US	Alabama	34.765	-87.699	9
+Shar		KZ	Abai Region	49.587	81.049	9
+Shiye		CN	Chongqing	28.382	109.057	9
+Shelby		US	Ohio	40.881	-82.662	9
+Shawnessy		CA	Alberta	50.907	-114.082	9
+Sheffield Lake		US	Ohio	41.488	-82.102	9
+Shahr-e Pīr		IR	Fars	28.310	54.335	9
+Shoshong		BW	Central	-23.039	26.510	9
+Shuangquan		CN	Chongqing	29.030	108.647	9
+Shamshi		IN	Himachal Pradesh	31.866	77.147	9
+Sharīfābād		IR	Tehran	35.427	51.785	9
+Shatki		RU	Nizhny Novgorod Oblast	55.188	44.121	9
+Shijialiang		CN	Chongqing	29.788	106.472	9
+Shushicë		AL	Elbasan County	41.097	20.148	9
+Shubarshi		KZ	Aktobe	48.580	57.183	9
+Shendābād		IR	East Azerbaijan	38.144	45.630	8
+Shojihigashi		JP	Osaka	34.659	135.558	8
+Shirud		IN	Maharashtra	20.735	74.892	8
+Shaughnessy		CA	British Columbia	49.250	-123.133	8
+Shamkhal		RU	Dagestan	43.060	47.337	8
+Shuangjiang		CN	Hunan	26.155	109.714	8
+Shiprock		US	New Mexico	36.786	-108.687	8
+Shotts		GB	Scotland	55.820	-3.797	8
+Shinkoyasu		JP	Kanagawa	35.490	139.655	8
+Shlomi		IL	Northern District	33.072	35.145	8
+Shaft		IR	Gilan Province	37.170	49.400	8
+Shiqiao		CN	Chongqing	29.198	107.829	8
+Shelburne		CA	Ontario	44.079	-80.204	8
+Sheringham		GB	England	52.941	1.209	8
+Shimo-ichigi		JP	Mie	33.831	136.051	8
+Shaţḩah		SY	Hama	35.505	36.244	8
+Sharlyk		RU	Orenburg Oblast	52.926	54.741	8
+Shanklin		GB	England	50.626	-1.179	8
+Shchuch’ye		RU	Kurgan Oblast	55.364	66.093	8
+Shiranuka		JP	Hokkaido	42.963	144.089	8
+Shabānkāreh		IR	Bushehr	29.472	50.995	8
+Shangus		IN	Jammu and Kashmir	33.697	75.284	8
+Shuanghe		CN	Chongqing	31.942	108.348	8
+Sheboygan Falls		US	Wisconsin	43.732	-87.822	8
+Sharïngol		MN	Selenge Province	49.237	106.430	8
+Sha‘ab		IL	Northern District	32.890	35.239	8
+Shencang		CN	Gansu	34.735	103.380	8
+Shiliu		CN	Chongqing	29.610	108.462	8
+Shiravāgilu		IN	Kerala	12.549	74.988	8
+Shorewood		US	Minnesota	44.901	-93.589	8
+Sha'biyyat Al Hiyar		AE	Abu Dhabi	24.582	55.747	8
+Shahrak-e Goldasteh		IR	Tehran	35.604	51.271	8
+Shajin		CN	Gansu	33.988	104.812	8
+Shahbāz		IR	Markazi	33.879	49.532	8
+Shediac		CA	New Brunswick	46.220	-64.541	8
+Shinmachi		JP	Chiba	35.187	140.358	8
+Shianda		KE	Kakamega County	0.319	34.574	8
+Sharur City		AZ	Nakhchivan	39.553	44.980	8
+Shanga		NG	Kebbi	11.214	4.579	7
+Sherwood		CA	Prince Edward Island	46.268	-63.128	7
+Shiding		TW	Taipei	24.993	121.655	7
+Shuangshan		CN	Chongqing	29.821	105.829	7
+Shengli		CN	Chongqing	31.434	109.447	7
+Shaftesbury		GB	England	51.005	-2.193	7
+Shefford		GB	England	52.039	-0.334	7
+Shefford		CA	Quebec	45.345	-72.571	7
+Sherbakul’		RU	Omsk Oblast	54.631	72.397	7
+Shibecha		JP	Hokkaido	43.278	144.563	7
+Shumilino		BY	Vitebsk	55.298	29.613	7
+Shamil’kala		RU	Dagestan	42.687	46.868	7
+Shamokin		US	Pennsylvania	40.789	-76.559	7
+Shimen		CN	Gansu	34.736	103.701	7
+Shahrak-e Shāţarreh		IR	Tehran	35.588	51.287	7
+Shibayama		JP	Chiba	35.683	140.433	7
+Shabo		UA	Odesa	46.127	30.386	7
+Shevchenkove		UA	Kharkiv	49.695	37.176	7
+Sharhorod		UA	Vinnytsia	48.736	28.085	7
+Shimonita		JP	Gunma	36.217	138.783	7
+Shangxing		CN	Guangdong	22.732	113.830	7
+Shibām		YE	Muhafazat Hadramaout	15.927	48.627	7
+Shirley		NZ	Canterbury	-43.498	172.650	7
+Shortandy		KZ	Aqmola	51.699	70.991	7
+Shëngjin		AL	Lezhë County	41.814	19.594	7
+Shiromoto		JP	Kagoshima	31.241	130.789	7
+Shalamzār		IR	Chaharmahal and Bakhtiari	32.047	50.816	7
+Shiqiang		CN	Chongqing	29.274	107.204	7
+Shanyang		CN	Fujian	26.670	119.205	7
+Shchaslyve		UA	Kyiv Oblast	50.378	30.791	7
+Shevchenka		UA	Kyiv City	50.519	30.435	7
+Shangzi		CN	Guangdong	22.581	113.908	7
+Shentong		CN	Chongqing	29.179	106.931	7
+Shanling		CN	Chongqing	29.736	108.620	7
+Sharanga		RU	Nizhny Novgorod Oblast	57.177	46.538	7
+Shivrājpur		IN	Gujarat	22.423	73.609	7
+Shenzhen		TW	Taiwan	24.957	121.012	7
+Shikama		JP	Miyagi	38.548	140.857	7
+Shalya		RU	Sverdlovsk Oblast	57.247	58.730	7
+Shikhany		RU	Saratov Oblast	52.116	47.199	7
+Sherburn in Elmet		GB	England	53.795	-1.247	7
+Sheragada		IN	Odisha	19.513	84.604	7
+Shemysheyka		RU	Penza Oblast	52.892	45.393	7
+Shentala		RU	Samara Oblast	54.434	51.466	7
+Shields		US	Michigan	43.415	-84.056	7
+Shivnandanpur		IN	Chhattisgarh	23.190	82.953	7
+Shyryayeve		UA	Odesa	47.385	30.191	7
+Shanwangping		CN	Chongqing	29.147	107.312	7
+Sharkan		RU	Udmurtiya Republic	57.299	53.871	7
+Sherwood		CA	Alberta	51.160	-114.153	7
+Shakhbout City		AE	Abu Dhabi	24.367	54.637	7
+Shaffa		NG	Borno State	10.507	12.333	7
+Sheidow Park		AU	South Australia	-35.079	138.527	7
+Shahrak-e Pābedānā		IR	Kerman	31.134	56.398	7
+Sheremet’yevskiy		RU	Moscow Oblast	55.976	37.494	6
+Shahrak-e Salmān Fārsī		IR	Khuzestan	32.202	48.281	6
+Shouqiao		CN	Chongqing	29.900	105.894	6
+Shijia		CN	Chongqing	30.287	108.325	6
+Shajiang		CN	Fujian	26.782	119.967	6
+Shatrovo		RU	Kurgan Oblast	56.520	64.633	6
+Shintoku		JP	Hokkaido	43.075	142.835	6
+Shrewsbury		US	Missouri	38.590	-90.337	6
+Shifnal		GB	England	52.670	-2.372	6
+Shahe		CN	Chongqing	30.282	107.566	6
+Shankrampet		IN	Telangana	18.049	77.914	6
+Shekou Residential		CN		22.488	113.927	6
+Shyngyrlau		KZ	West Kazakhstan	51.100	54.084	6
+Shwe Pyauk		MM	Yangon	16.660	96.313	6
+Sheridan		US	Oregon	45.099	-123.395	6
+Shahrak-e Madanī		IR	Khuzestan	30.547	49.259	6
+Shklo		UA	Lviv	49.957	23.544	6
+Sheridan		US	Colorado	39.647	-105.025	6
+Shuvalovo		RU	St. Petersburg	60.047	30.300	6
+Shibli–Umm al-Ghanam		IL	Northern District	32.691	35.401	6
+Shuitian		CN	Chongqing	29.401	108.736	6
+Shirgaon		IN	Maharashtra	19.696	72.715	6
+Sharkovshchina		BY	Vitebsk	55.368	27.470	6
+Shāhpūrābād		IR	Isfahan	32.843	51.743	6
+Shashe Mooke		BW	Central	-21.188	27.379	6
+Shenkursk		RU	Arkhangelskaya	62.109	42.901	6
+Shemordan		RU	Tatarstan Republic	56.186	50.397	6
+Shirochanka		RU	Krasnodar Krai	46.656	38.337	6
+Shawmont		US	Pennsylvania	40.053	-75.236	6
+Shihoro		JP	Hokkaido	43.167	143.250	6
+Shady Side		US	Maryland	38.842	-76.512	6
+Shamkhal-Termen		RU	Dagestan	43.034	47.311	6
+Shizi		CN	Gansu	33.744	104.680	6
+Sherpura		IN	Gujarat	21.714	72.972	6
+Shchyrets		UA	Lviv	49.653	23.858	6
+Shuikou		CN	Chongqing	29.930	106.113	6
+Shahrak-e Qamşar		IR	Tehran	35.508	51.402	6
+Sharon Hill		US	Pennsylvania	39.907	-75.272	6
+Shatsk		RU	Ryazan Oblast	54.024	41.717	6
+Shangping		CN	Gansu	34.176	104.862	6
+Sherwood-McCarthy		CA	Saskatchewan	50.492	-104.681	6
+Sharon		US	Massachusetts	42.124	-71.179	6
+Shankar		IN	Punjab	31.148	75.532	6
+Shantobe		KZ	Aqmola	52.454	68.175	6
+Shevchenkove		UA	Odesa	45.555	29.334	6
+Shippensburg		US	Pennsylvania	40.051	-77.520	6
+Sharan		RU	Bashkortostan Republic	54.821	53.992	6
+Shādbād-e Mashāyekh		IR	East Azerbaijan	37.989	46.358	6
+Shupenzë		AL	Dibër County	41.530	20.424	6
+Shell Cove		AU	New South Wales	-34.590	150.862	5
+Shumsk		UA	Ternopil	50.118	26.118	5
+Shenfield		GB	England	51.632	0.332	5
+Shepley		GB	England	53.583	-1.717	5
+Shangan		CN	Chongqing	29.083	108.355	5
+Sherwood Manor		US	Connecticut	42.013	-72.564	5
+Shuangcha		CN	Gansu	34.561	102.830	5
+Shahrak-e Emām Ḩasan		IR	Tehran	35.488	51.346	5
+Shahrinav		TJ	Republican Subordination	38.571	68.335	5
+Shimoichi		JP	Nara	34.371	135.788	5
+Shotor Khār		IR	Tehran	35.461	51.114	5
+Shelley		GB	England	53.600	-1.683	5
+Shalazhi		RU	Chechnya	43.095	45.359	5
+Shiriya		IN	Kerala	12.633	74.931	5
+Shigony		RU	Samara Oblast	53.386	48.674	5
+Shatsk		UA	Volyn	51.499	23.936	5
+Shikaoi		JP	Hokkaido	43.105	142.999	5
+Shillington		US	Pennsylvania	40.308	-75.965	5
+Shoji		JP	Osaka	34.660	135.555	5
+Shkotovo		RU	Primorye	43.321	132.354	5
+Shahdād		IR	Kerman	30.417	57.707	5
+Shevington		GB	England	53.572	-2.693	5
+Shimomatsumoto		JP	Fukushima	37.253	140.242	5
+Shilian		CN	Chongqing	29.069	106.925	5
+Shimoseki		JP	Niigata	38.091	139.560	5
+Shuganu		IN	Manipur	24.295	93.874	5
+Shaqqā		SY	Suwayda	32.898	36.697	5
+Shaw Heights		US	Colorado	39.852	-105.043	5
+Shalmān		IR	Gilan Province	37.155	50.215	5
+Shohimardon		UZ	Fergana	39.983	71.805	5
+Shazui		CN	Guangdong	22.519	114.033	5
+Sheldon		US	Iowa	43.181	-95.856	5
+Shannon		CA	Quebec	46.880	-71.515	5
+Shvartsevskiy		RU	Tula Oblast	54.092	37.991	5
+Shahe Jiangong		CN	Guangdong	22.550	113.992	5
+Shanor-Northvue		US	Pennsylvania	40.910	-79.916	5
+Shipston on Stour		GB	England	52.061	-1.628	5
+Shenzhen		CN	Guangdong	22.182	111.118	5
+Shenandoah		US	Iowa	40.766	-95.372	5
+Shkurinskaya		RU	Krasnodar Krai	46.586	39.360	5
+Shady Hollow		US	Texas	30.165	-97.862	5
+Sha Tau Kok		HK	North District	22.546	114.224	5
+Shebalino		RU	Altai	51.295	85.678	5
+Shiremoor		GB	England	55.035	-1.510	5
+Sharabīān		IR	East Azerbaijan	37.882	47.101	5
+Shenandoah		US	Pennsylvania	40.820	-76.201	5
+Shahrak-e Bābā Salmān		IR	Tehran	35.664	51.115	5
+Sheridan		US	Arkansas	34.307	-92.401	5
+Shibli		IL	Northern District	32.694	35.392	5
+Shwe Hle Gyaung		MM	Yangon	16.661	95.861	5
+Sha'biyyat Milе̄hah		AE	Sharjah	25.135	55.884	5
+Sha'biyyat Milе̄hah	Sha'biyyat Milehah	AE	Sharjah	25.135	55.884	5
+Shazikou		CN	Shandong	36.115	120.537	5
+Shrivenham		GB	England	51.599	-1.655	5
+Shahr Derāz		IR	Sistan and Baluchestan	27.183	60.726	5
+Shumyachi		RU	Smolensk Oblast	53.858	32.426	5
+Sherman		US	Illinois	39.894	-89.605	5
+Shahbuz		AZ	Nakhchivan	39.407	45.574	5
+Shelbyville		US	Illinois	39.406	-88.790	5
+Shitara		JP	Aichi	35.100	137.567	5
+Shimoyuge		JP	Okayama	34.924	133.964	5
+Shenton Park		AU	Western Australia	-31.956	115.798	5
+Shyrma		UA	Kyiv City	50.402	30.492	4
+Shūrīn		IR	Hamadan Province	34.807	48.570	4
+Shingle Springs		US	California	38.666	-120.926	4
+Shām Churāsi		IN	Punjab	31.500	75.749	4
+Shelley		AU	Western Australia	-32.030	115.887	4
+Shahumyan		AM	Ararat	39.942	44.572	4
+Shaijing		CN	Gansu	33.993	105.543	4
+Shabelkivka		UA	Donetsk	48.753	37.492	4
+Shyshaky		UA	Poltava	49.876	34.006	4
+Shelley		US	Idaho	43.381	-112.123	4
+Shāhpur		IN	Madhya Pradesh	22.195	77.907	4
+Shelabolikha		RU	Altai Krai	53.415	82.613	4
+Sherborn		US	Massachusetts	42.239	-71.370	4
+Sharpsville		US	Pennsylvania	41.259	-80.472	4
+Shahrak-e Almahdī		IR	Lorestan Province	33.441	49.493	4
+Shahrak-e Shahīd Moḩammad Nūrī		IR	Khuzestan	32.006	48.830	4
+Sharafkhāneh		IR	East Azerbaijan	38.177	45.488	4
+Sheshu		CN	Gansu	33.200	104.936	4
+Shemëtovo		RU	Moscow Oblast	56.528	38.075	4
+Shalinskoye		RU	Krasnoyarsk Krai	55.717	93.752	4
+Shōyama		JP	Tottori	35.167	133.317	4
+Shipol		XK	Mitrovica	42.864	20.849	4
+Shuqbā		PS	West Bank	31.987	35.040	4
+Shimorskoye		RU	Nizhny Novgorod Oblast	55.328	42.026	4
+Shenley		GB	England	51.691	-0.281	4
+Shatalovo		RU	Smolensk Oblast	54.334	32.447	4
+Shrewsbury		US	New Jersey	40.330	-74.062	4
+Shabāb		IR	Ilam Province	33.748	46.638	4
+Shipyard		BZ	Orange Walk District	17.894	-88.655	4
+Shhriston		TJ	Republican Subordination	38.556	68.990	4
+Sharlston		GB	England	53.670	-1.413	4
+Shangwei Yuanxin		CN	Guangdong	22.603	113.854	4
+Shakar		IN	Punjab	31.972	75.064	4
+Shijing		CN	Fujian	24.620	118.424	4
+Shingli Bala		PK	Khyber Pakhtunkhwa	34.679	72.985	4
+Shallotte		US	North Carolina	33.973	-78.386	4
+Sheffield		US	Ohio	41.421	-82.096	4
+Shuangxi		CN	Fujian	27.022	119.041	4
+Shirahama		JP	Okinawa	24.361	123.748	4
+Shoalwater		AU	Western Australia	-32.291	115.711	4
+Shortland		AU	New South Wales	-32.879	151.691	4
+Shikabe		JP	Hokkaido	42.030	140.823	4
+Shuanggang		CN	Tianjin	39.044	117.310	4
+Shishkin Les		RU	Moscow	55.413	37.189	4
+Shawnigan Lake		CA	British Columbia	48.651	-123.645	4
+Shabla		BG	Dobrich	43.540	28.534	4
+Shabrovskiy		RU	Sverdlovsk Oblast	56.636	60.581	4
+Shcherbynivka		UA	Donetsk	48.395	37.791	4
+Shahjangi		IN	Bihar	25.231	86.954	4
+Shrewsbury		US	Pennsylvania	39.769	-76.680	4
+Shablykino		RU	Oryol oblast	52.856	35.197	4
+Shahrak-e Emam		IR	Fars	28.853	55.016	4
+Shinshimokawa		JP	Hokkaido	44.245	142.677	4
+Shangani		ZW	Midlands Province	-19.783	29.367	4
+Shovgenovskiy		RU	Adygeya Republic	45.019	40.226	4
+Sherman		US	Connecticut	41.579	-73.496	4
+Shalqīya		KZ	Kyzylorda	44.009	67.411	4
+Shrewsbury		US	New Jersey	40.183	-74.529	4
+Shahrabad		IR	Bushehr	29.025	51.253	4
+Shannon Hills		US	Arkansas	34.620	-92.395	4
+Shipitsyno		RU	Arkhangelskaya	61.281	46.521	4
+Shahrak-e Mohājerīn		IR	Khuzestan	32.350	48.461	4
+Shuikou		CN	Fujian	26.384	118.730	4
+Shimsk		RU	Novgorod Oblast	58.210	30.718	4
+Shīshavān		IR	East Azerbaijan	37.464	45.889	4
+Sherwood		US	Ohio	39.085	-84.361	4
+Shadyside		US	Ohio	39.971	-80.751	4
+Shark River Hills		US	New Jersey	40.194	-74.049	4
+Shemursha		RU	Chuvash Republic	54.887	47.519	4
+Shan Te Gyi Upper		MM	Yangon	17.037	96.303	4
+Shuanglong		CN	Chongqing	29.090	108.258	4
+Shamary		RU	Sverdlovsk Oblast	57.343	58.220	4
+Sheerwater		GB	England	51.336	-0.534	4
+Shunhua		CN	Guizhou	26.086	109.259	4
+Shellharbour		AU	New South Wales	-34.583	150.867	4
+Shuiche		CN	Hunan	27.687	111.000	4
+Shimojō		JP	Nagano	35.397	137.786	4
+Shavano Park		US	Texas	29.585	-98.553	4
+Shirland		GB	England	53.122	-1.405	3
+Shudayag		RU	Komi	63.527	53.606	3
+Shchebetovka		UA	Crimea	44.938	35.158	3
+Shalvey		AU	New South Wales	-33.727	150.805	3
+Shelopugino		RU	Zabaykalskiy (Transbaikal) Kray	51.652	117.562	3
+Sharpes		US	Florida	28.432	-80.760	3
+Sharpsburg		US	Pennsylvania	40.495	-79.926	3
+Sheffield		US	Massachusetts	42.110	-73.355	3
+Shuangzhucun		CN	Fujian	26.629	118.647	3
+Shackelford		US	California	37.614	-120.993	3
+Shannondale		US	West Virginia	39.217	-77.807	3
+Shilaoren Shequ		CN	Shandong	36.098	120.491	3
+Shapu		CN	Guangdong	22.781	113.825	3
+Shotorak		IR	Razavi Khorasan	36.319	59.725	3
+Shaturtorf		RU	Moscow Oblast	55.567	39.421	3
+Sha Bwa		MM	Yangon	16.609	95.938	3
+Shīrāmīn		IR	East Azerbaijan	37.640	45.869	3
+Shelby		US	Montana	48.505	-111.857	3
+Sheepmoor		ZA	Mpumalanga	-26.717	30.299	3
+Shuya		RU	Karelia	61.953	34.233	3
+Shuniah Township		CA	Ontario	48.524	-89.115	3
+Shaami-Yurt		RU	Chechnya	43.226	45.388	3
+Shabian		CN	Guangdong	22.596	113.845	3
+Shahriyar		AZ	Şamaxı	40.612	48.644	3
+Shypyntsi		UA	Chernivtsi	48.376	25.750	3
+Shalanky		UA	Zakarpattia	48.228	22.882	3
+Shepsi		RU	Krasnodar Krai	44.035	39.147	3
+Shevchenkove		UA	Mykolaiv	46.863	32.203	3
+Shedok		RU	Krasnodar Krai	44.218	40.849	3
+Sherburn		GB	England	54.776	-1.505	3
+Shanmen		CN	Hunan	27.225	110.693	3
+Shorūdān		IR	Isfahan	32.539	51.489	3
+Shangqi Village		TW	Fujian	24.411	118.216	3
+Sheshtamad		IR	Razavi Khorasan	35.960	57.767	3
+Shaumiani		GE	Kvemo Kartli	41.351	44.764	3
+Sholokhove		UA	Dnipropetrovsk	47.692	33.990	3
+Shcheglovo		RU	Leningradskaya Oblast'	60.028	30.753	3
+Shumskiy		RU	Irkutsk Oblast	54.832	99.133	3
+Shanxia		CN	Fujian	24.938	118.882	3
+Shata		ZA	Mpumalanga	-24.772	31.039	3
+Sherrill		US	New York	43.074	-75.598	3
+Sha Tin Pass Estate		HK	Wong Tai Sin District	22.350	114.195	3
+Shikhazany		RU	Chuvash Republic	55.560	47.393	3
+Sharga		MN	Bulgan	49.042	102.089	3
+Shchelkun		RU	Sverdlovsk Oblast	56.303	60.948	3
+Shenandoah Farms		US	Virginia	38.982	-78.076	3
+Shalyhyne		UA	Sumy	51.570	34.125	3
+Shamīl-e Bālā		IR	Hormozgan	28.145	56.093	3
+Shimizu		JP	Yamagata	38.704	140.226	3
+Shylivtsi		UA	Chernivtsi	48.426	26.203	3
+Shady Spring		US	West Virginia	37.706	-81.098	3
+Shoalhaven Heads		AU	New South Wales	-34.851	150.745	3
+Shpykiv		UA	Vinnytsia	48.784	28.564	3
+Sheridan		US	Indiana	40.135	-86.221	3
+Shitlu		IN	Jammu and Kashmir	34.237	74.351	3
+Shady Cove		US	Oregon	42.611	-122.813	3
+Shŭrob		TJ	Sughd	40.046	70.541	3
+Shipton under Wychwood		GB	England	51.860	-1.598	3
+Shady Shores		US	Texas	33.165	-97.029	3
+Sherwood		US	Wisconsin	44.174	-88.260	3
+Shelly Park		NZ	Auckland	-36.907	174.946	3
+Shackle Island		US	Tennessee	36.371	-86.617	3
+Shell Point		US	South Carolina	32.789	-80.107	3
+Shangecun		CN	Guangdong	22.578	113.904	3
+Shevchenkove		UA	Cherkasy	49.192	31.090	3
+Shenandoah		US	Texas	30.180	-95.456	3
+Shakhta		RU	Perm Krai	59.090	57.657	3
+Shnogh		AM	Lori	41.147	44.840	3
+Sheridan		US	Illinois	41.530	-88.680	3
+Shramkivka		UA	Cherkasy	50.138	32.126	3
+Shorewood Forest		US	Indiana	41.463	-87.145	3
+Shalakusha		RU	Arkhangelskaya	62.225	40.254	3
+Sheykh Shabān		IR	Chaharmahal and Bakhtiari	32.590	50.604	3
+Shinuhayr		AM	Syunik	39.437	46.318	3
+Shinbashi		JP	Tokyo	35.664	139.755	3
+Shafranovo		RU	Bashkortostan Republic	53.967	54.767	3
+Shamsābād		IR	Chaharmahal and Bakhtiari	32.166	50.853	3
+Shippagan		CA	New Brunswick	47.744	-64.708	3
+Shallowater		US	Texas	33.689	-101.998	3
+Shojā‘		IR	East Azerbaijan	38.900	45.644	3
+Shipan		CN	Chongqing	29.139	108.204	3
+Shimshit		IL	Northern District	32.733	35.247	3
+Shība		JP	Miyazaki	32.467	131.158	3
+Shabel’skoye		RU	Krasnodar Krai	46.853	38.473	2
+Shahumyan		AM	Lori	40.775	44.546	2
+Shieldhill		GB	Scotland	55.973	-3.768	2
+Shahrak-e Towḩīd		IR	Khuzestan	32.287	48.428	2
+Shikinejima		JP	Tokyo	34.327	139.218	2
+Sherbrooke		CA	Alberta	53.576	-113.547	2
+Shapleigh		US	Maine	43.541	-70.848	2
+Shepherd		US	Texas	30.498	-94.997	2
+Shyroke		UA	Zakarpattia	48.221	23.113	2
+Sho‘rsuv		UZ	Fergana	40.284	70.800	2
+Shuyskoye		RU	Vologda Oblast	59.374	41.030	2
+Shahrestān		IR	Gilan Province	37.421	49.811	2
+Shimoni		KE	Kwale County	-4.648	39.382	2
+Shiringushi		RU	Mordoviya Republic	53.849	42.768	2
+Shitkino		RU	Irkutsk Oblast	56.370	98.354	2
+Sharovechka		UA	Khmelnytskyi	49.417	26.920	2
+Sheragul		RU	Irkutsk Oblast	54.462	100.910	2
+Shenandoah		US	Virginia	38.485	-78.625	2
+Shell Point		US	South Carolina	32.384	-80.736	2
+Shawbury		GB	England	52.791	-2.662	2
+Shahrak-e Kheybar		IR	Khuzestan	32.152	48.530	2
+Shingletown		US	California	40.492	-121.889	2
+Shugurovo		RU	Tatarstan Republic	54.508	52.133	2
+Shādbād-e ‘Olyā		IR	East Azerbaijan	37.982	46.421	2
+Shenstone		GB	England	52.638	-1.841	2
+Shooli Bazar		PK	Balochistan	25.568	62.144	2
+Sharan		AF	Paktika	33.176	68.730	2
+Shimogotō		JP	Aomori	40.492	141.176	2
+Shumikhinskiy		RU	Perm Krai	58.745	57.693	2
+Shinnecock Hills		US	New York	40.891	-72.464	2
+Shūfah		PS	West Bank	32.276	35.081	2
+Shawnee Hills		US	Ohio	39.653	-83.787	2
+Shinnston		US	West Virginia	39.396	-80.300	2
+Shangaly		RU	Arkhangelskaya	61.128	43.334	2
+Shirakamut		AM	Lori	40.853	44.164	2
+Shiner		US	Texas	29.429	-97.171	2
+Shuangshu		CN	Tianjin	39.564	117.024	2
+Shkilne		UA	Crimea	45.058	33.897	2
+Shelby		US	Mississippi	33.951	-90.768	2
+Shtulim		IL	Southern District	31.774	34.684	2
+Shuangyang		CN	Chongqing	31.477	109.823	2
+Shil’da		RU	Orenburg Oblast	51.814	59.774	2
+Shikotan		RU	Sakhalin Oblast	43.799	146.722	2
+Shorabad		AZ	Xızı	40.820	49.468	2
+Shelburne		US	Massachusetts	42.590	-72.688	2
+Shīrvāneh		IR	Kurdistan Province	34.795	46.964	2
+Shepherdstown		US	West Virginia	39.430	-77.804	2
+Shīr Maḩalleh		IR	Māzandarān	36.630	52.499	2
+Shad Bay		CA	Nova Scotia	44.523	-63.787	2
+Shimokawauchi		JP	Fukushima	37.333	140.833	2
+Shorewood Hills		US	Wisconsin	43.078	-89.446	2
+Shivani Pisa		IN	Maharashtra	20.096	76.453	2
+Shawnee Slopes		CA	Alberta	50.926	-114.083	2
+Sha‘ar Efrayim		IL	Central District	32.290	34.997	2
+Shorewell Park		AU	Tasmania	-41.070	145.877	2
+Shavertown		US	Pennsylvania	41.320	-75.938	2
+Shelby		US	Michigan	43.609	-86.364	2
+Shrub Oak		US	New York	41.328	-73.820	2
+Sharpton/Glenvale		CA	Ontario	44.328	-76.625	2
+Sharpsburg		US	North Carolina	35.867	-77.829	2
+Shahrak-e Nahāl Va Baz̄r		IR	Alborz Province	35.790	50.950	2
+Shīrāz		IR	East Azerbaijan	37.434	45.910	2
+Sheldon		US	Texas	29.868	-95.128	2
+Shamrock		US	Texas	35.214	-100.249	2
+Sha‘alvim		IL	Central District	31.870	34.987	2
+Sheshory		UA	Ivano-Frankivsk	48.324	24.970	2
+Shyrokyi Luh		UA	Zakarpattia	48.215	23.754	2
+Shoal Bay		AU	New South Wales	-32.722	152.175	2
+Shcherbani		UA	Mykolaiv	47.520	31.749	2
+Shahrak-e Kūlūrī		IR	Khuzestan	32.353	48.471	2
+Shenavan		AM	Aragatsotn	40.483	44.383	2
+Shenorock		US	New York	41.332	-73.738	2
+Shubranets		UA	Chernivtsi	48.396	25.888	2
+Sha‘abjereh		IR	Kerman	31.047	56.207	2
+Shawnee Land		US	Virginia	39.191	-78.346	2
+Shcherbani		UA	Poltava	49.535	34.538	2
+Shannon		US	Georgia	34.337	-85.071	2
+Shipdham		GB	England	52.629	0.886	2
+Shevīr		IR	Zanjan	36.239	49.088	2
+Shorncliffe		AU	Queensland	-27.328	153.082	2
+Shutesbury		US	Massachusetts	42.456	-72.410	2
+Shaw		US	Mississippi	33.602	-90.775	2
+Shilbottle		GB	England	55.371	-1.688	2
+Shyrokolanivka		UA	Mykolaiv	47.166	31.432	2
+Shiel Hill		NZ	Otago	-45.888	170.530	2
+Shenqar		IR	Qazvin Province	36.289	50.136	2
+Shirokovskiy		RU	Perm Krai	58.841	57.785	2
+Shaowa		CN	Gansu	34.978	103.562	2
+Shyrivtsi		UA	Chernivtsi	48.424	26.297	2
+Shurdington		GB	England	51.863	-2.121	2
+Sharnbrook		GB	England	52.226	-0.544	2
+Shadeland		US	Indiana	40.374	-86.949	2
+Shahrak-e Beheshtī		IR	Golestan	37.164	54.968	2
+Shenavan		AM	Armavir	40.055	43.930	2
+Shatoy		RU	Chechnya	42.872	45.691	2
+Shamsābād		IR	Sistan and Baluchestan	27.186	60.365	2
+Shannon		US	Mississippi	34.116	-88.712	2
+Shasta		US	California	40.599	-122.492	2
+Shaganappi		CA	Alberta	51.038	-114.128	2
+Shouson Hill		HK	Southern District	22.248	114.180	2
+Shatin		AM	Vayots Dzor	39.836	45.303	2
+Shelburne Falls		US	Massachusetts	42.604	-72.739	2
+Shamrock		US	Texas	32.599	-96.888	2
+Shrewton		GB	England	51.192	-1.903	2
+Shindisi		GE	Tbilisi	41.665	44.768	2
+Shearwater		AU	Tasmania	-41.157	146.532	2
+Shoctic		MX	Chiapas	17.224	-92.488	2
+Shyāmnagar		BD	Khulna Division	23.244	89.194	2
+Shamokin Dam		US	Pennsylvania	40.849	-76.820	2
+Shamanka		RU	Irkutsk Oblast	52.072	103.824	2
+Sharivka		UA	Kharkiv	50.021	35.446	2
+Shakhi		RU	Altai Krai	53.336	83.362	2
+Sheldon		AU	Queensland	-27.584	153.200	2
+Shevlyakovo		RU	Moscow Oblast	56.397	36.860	2
+Shāhīnī		IR	Kurdistan Province	34.927	46.788	2
+Shaunavon		CA	Saskatchewan	49.650	-108.418	2
+Shannon		US	Georgia	33.405	-84.468	2
+Shevchenko		UA	Donetsk	48.222	37.145	2
+Shea Heights		CA	Newfoundland and Labrador	47.546	-52.711	2
+Shelbina		US	Missouri	39.694	-92.043	2
+Shepherdswell		GB	England	51.187	1.230	2
+Shannon		NZ	Manawatu-Wanganui	-40.548	175.420	2
+Shipka		BG	Stara Zagora	42.712	25.335	2
+Shoreacres		US	Texas	29.620	-95.010	2
+Sharalday		RU	Buryatiya Republic	51.024	107.645	2
+Shun’ga		RU	Karelia	62.594	34.946	2
+Shyshkivtsi		UA	Chernivtsi	48.550	25.632	2
+Sharakpur		IN	Punjab	31.141	75.508	2
+Sharon		US	Wisconsin	42.503	-88.729	2
+Shiremanstown		US	Pennsylvania	40.223	-76.954	2
+Shīrvāneh Deh		IR	East Azerbaijan	37.729	46.908	2
+Shanglin		TW	Fujian	24.428	118.230	2
+Shershentsi		UA	Odesa	47.988	29.009	2
+Shearwater		CA	Nova Scotia	44.627	-63.514	2
+Shturmove		UA	Sevastopol City	44.568	33.622	2
+Shabīlū-ye Soflá		IR	West Azerbaijan	37.006	46.145	2
+Shuyūkh al ‘Arrūb		PS	West Bank	31.617	35.144	2
+Shirokiy		RU	Amur Oblast	49.757	129.517	2
+Shefayim		IL	Central District	32.217	34.825	2
+Shotley Gate		GB	England	51.958	1.269	2
+Shepherd		US	Michigan	43.524	-84.695	2
+Sheberta		RU	Irkutsk Oblast	54.642	99.892	2
+shokhaibٍ		SA	Riyadh Region	24.490	46.269	2
+Sherwood Content		JM	Trelawny Parish	18.391	-77.628	1
+Shreve		US	Ohio	40.681	-82.022	1
+Shabīlū-ye ‘Olyā		IR	West Azerbaijan	37.004	46.150	1
+Shamrayeve		UA	Kirovohrad	48.299	30.217	1
+Shirokoye		UA	Crimea	45.200	34.051	1
+Sheffield		AU	Tasmania	-41.399	146.339	1
+Shoshone		US	Idaho	42.936	-114.406	1
+Shikitsu		JP	Nara	34.512	136.203	1
+Shoushan		CN	Fujian	26.964	119.162	1
+Shebutyntsi		UA	Chernivtsi	48.519	27.171	1
+Shchaslyvtseve		UA	Kherson	46.033	34.834	1
+Sheynovo		BG	Stara Zagora	42.683	25.317	1
+Sherston		GB	England	51.572	-2.213	1
+Shillington		GB	England	51.993	-0.360	1
+Shyshkivtsi		UA	Chernivtsi	48.442	27.150	1
+Shirley		US	Massachusetts	42.544	-71.650	1
+Shīveh		IR	Zanjan	36.338	48.392	1
+Shahrak-e Nāmjū		IR	Hormozgan	27.339	56.334	1
+Shcherbanka		UA	Odesa	46.695	30.189	1
+Shesh Bahreh-ye Bālā		IR	Chaharmahal and Bakhtiari	31.500	50.806	1
+Shortsville		US	New York	42.956	-77.221	1
+Shilo		CA	Manitoba	49.806	-99.646	1
+Shūrekī		IR	Bushehr	28.834	51.201	1
+Shwe Hlay Chaung Pa		MM	Yangon	16.667	96.146	1
+Sharon		US	Mississippi	31.790	-89.099	1
+Shipley Hill		US	Maryland	39.286	-76.657	1
+Sharbot Lake		CA	Ontario	44.774	-76.687	1
+Shoal Creek		US	Alabama	33.431	-86.611	1
+Shoresh		IL	Jerusalem	31.797	35.065	1
+Shīrāvand		IR	Ilam Province	33.760	47.089	1
+Shattuck		US	Oklahoma	36.276	-99.883	1
+Shell Knob		US	Missouri	36.632	-93.634	1
+Shyroke		UA	Odesa	45.965	30.090	1
+Shumeyka		RU	Saratov Oblast	51.564	46.248	1
+Shoemakersville		US	Pennsylvania	40.501	-75.970	1
+Shahr Kolā		IR	Māzandarān	36.548	51.998	1
+Sheliuhy		UA	Zaporizhzhia	46.558	35.236	1
+Sherkaly		RU	Khanty-Mansia	62.758	65.475	1
+Shybalyn		UA	Ternopil	49.440	25.000	1
+Shelkovichnoye		UA	Crimea	45.187	33.688	1
+Shadwell		GB	England	53.855	-1.473	1
+Shyroke		UA	Kherson	46.200	32.904	1
+Shorewood-Tower Hills-Harbert		US	Michigan	41.882	-86.614	1
+Shīr Kolā		IR	Māzandarān	36.517	52.218	1
+Shelū Gerd		IR	Razavi Khorasan	36.573	59.235	1
+Shelter Island		US	New York	41.068	-72.339	1
+Sherburne		US	New York	42.678	-75.499	1
+Shelburne		CA	Nova Scotia	43.763	-65.324	1
+Shell Rock		US	Iowa	42.710	-92.583	1
+Shemokmedi		GE	Guria	41.910	42.067	1
+Shave Tsiyyon		IL	Northern District	32.981	35.083	1
+Shell Lake		US	Wisconsin	45.739	-91.925	1
+Shangcang		CN	Tianjin	39.899	117.388	1
+Shawsville		US	Virginia	37.168	-80.255	1
+Shimukappu		JP	Hokkaido	43.000	142.417	1
+Sharon		AU	Queensland	-24.876	152.270	1
+Shandon		US	California	35.655	-120.375	1
+Shadoxhurst		GB	England	51.108	0.819	1
+Shtykovo		RU	Primorye	43.388	132.362	1
+Shamsābād-e Borzū		IR	Fars	29.966	52.853	1
+Shelly Beach		AU	New South Wales	-33.370	151.485	1
+Shibakōen		JP	Tokyo	35.658	139.748	1
+Shahumyan		AM	Armavir	40.214	44.300	1
+Shamsī		IR	Yazd Province	32.099	54.110	1
+Shayi Community		CN	Guangdong	22.737	113.805	1
+Shirasawa		JP	Aomori	40.590	140.284	1
+Shap		GB	England	54.531	-2.676	1
+Sharp-Leadenhall		US	Maryland	39.277	-76.618	1
+Shorapani		GE	Imereti	42.096	43.082	1
+Sherwood		CA	Alberta	53.529	-113.583	1
+Shosanbetsu		JP	Hokkaido	44.534	141.770	1
+Shubarköl		KZ	Karaganda	48.882	68.807	1
+Shimonakatsukawa		JP	Fukushima	37.337	139.607	1
+Sheridan		US	California	38.980	-121.376	1
+Shenandoah Heights		US	Pennsylvania	40.828	-76.207	1
+Shevchenkove		UA	Mykolaiv	47.544	32.528	1
+Sheshatshiu		CA	Newfoundland and Labrador	53.519	-60.146	1
+Shelburn		US	Indiana	39.178	-87.394	1
+Shullsburg		US	Wisconsin	42.573	-90.231	1
+Shawville		CA	Quebec	45.600	-76.483	1
+Sherburn Hill		GB	England	54.773	-1.480	1
+Shal’skiy		RU	Karelia	61.797	36.017	1
+Shubenka		RU	Altai Krai	52.655	85.099	1
+Shell Valley		US	North Dakota	48.798	-99.865	1
+Shellbrook		CA	Saskatchewan	53.217	-106.401	1
+Sherwood Shores		US	Texas	33.852	-96.818	1
+Sherborne St John		GB	England	51.297	-1.114	1
+Shokan		US	New York	41.973	-74.212	1
+Shyrokyne		UA	Donetsk	47.098	37.818	1
+Shakar Pur Baramad		IN	Delhi	28.621	77.279	1
+Shebunino		RU	Sakhalin Oblast	46.428	141.858	1
+Shediac Bridge-Shediac River		CA	New Brunswick	46.269	-64.600	1
+Shahīd Kāmjū		IR	Razavi Khorasan	36.385	59.644	1
+Shamiram		AM	Aragatsotn	40.277	44.098	1
+Shillingstone		GB	England	50.896	-2.245	1
+Shawneetown		US	Illinois	37.713	-88.187	1
+Shaburnovo		RU	Moscow Oblast	56.550	37.933	1
+Shaki		AM	Syunik	39.565	45.999	1
+Sherpur		IN	Punjab	31.043	75.594	1
+Shamsābād		IR	Kerman	27.439	57.903	1
+Shūrak-e Malekī		IR	Razavi Khorasan	36.070	60.224	1
+Sheffield		US	Iowa	42.893	-93.215	1
+Ship Bottom		US	New Jersey	39.643	-74.180	1
+Sheffield		US	Pennsylvania	41.704	-79.036	1
+Shenik		AM	Armavir	40.213	43.770	1
+Shirokaya Rechka		RU	Sverdlovsk Oblast	56.799	60.485	1
+Shtormovoye		UA	Crimea	45.267	33.087	1
+Shonguy		RU	Murmansk	68.743	33.158	1
+Shalīvand		IR	East Azerbaijan	37.387	46.440	1
+Shyroke		UA	Zaporizhzhia	48.096	35.649	1
+Shinpokh		PK	Khyber Pakhtunkhwa	34.330	71.179	1
+Shāhānpur		BD	Khulna Division	23.753	89.108	1
+Shehyni		UA	Lviv	49.801	22.975	1
+Shepparton East		AU	Victoria	-36.402	145.478	1
+Shul’gin Log		RU	Altai Krai	52.170	85.856	1
+Shanghua		CN	Guangdong	22.581	113.904	1
+Shinglehouse		US	Pennsylvania	41.964	-78.191	1
+Shom		UA	Zakarpattia	48.288	22.437	1
+Sherburn		US	Minnesota	43.652	-94.727	1
+Shipham		GB	England	51.314	-2.800	1
+Shestakovo		RU	Irkutsk Oblast	56.492	103.960	1
+Shuidatian		CN	Hunan	27.852	109.605	1
+Shchaslyve		UA	Mykolaiv	46.906	31.474	1
+Shuvakish		RU	Sverdlovsk Oblast	56.919	60.477	1
+Shelton		US	Nebraska	40.779	-98.731	1
+Shūmīā		IR	Māzandarān	36.559	52.256	1
+Shelter Island Heights		US	New York	41.084	-72.356	1
+Shyroke		UA	Zaporizhzhia	46.943	34.932	1
+Sheffield Estates		CA	Newfoundland and Labrador	47.534	-52.743	1
+Shelby		US	Alabama	33.110	-86.584	1
+Shuangxi		CN	Hunan	27.228	109.856	1
+Shirak		AM	Shirak	40.840	43.916	1
+Shafer		US	Minnesota	45.387	-92.748	1
+Shandryholove		UA	Donetsk	49.091	37.721	1
+Shenzhen Bay Park		CN		22.499	113.952	1
+Sharpness		GB	England	51.720	-2.478	1
+Sheldon		US	Illinois	40.769	-87.564	1
+Shūr Daraq		IR	East Azerbaijan	38.350	45.892	1
+Sheriff Hutton		GB	England	54.089	-1.006	1
+Sheltozero		RU	Karelia	61.367	35.367	1
+Sherrills Ford		US	North Carolina	35.620	-80.986	1
+Shaw		GB	England	53.567	-2.083	1
+Shyroke		UA	Donetsk	47.957	38.232	1
+Shaybah		SA	Eastern Province	22.592	54.096	1
+Shekou Wharf		CN		22.463	113.892	1
+Shima		CN	Sichuan	32.013	106.428	1
+Shiqiao		CN	Tianjin	39.691	117.296	1
+Shishintonil		MX	Chiapas	16.848	-92.484	1
+Shady Point		US	Oklahoma	35.130	-94.659	1
+Shellman		US	Georgia	31.756	-84.615	1
+Sharnford		GB	England	52.521	-1.295	1
+Shanglian		CN	Fujian	26.041	118.648	1
+Shawan		CN	Hunan	27.201	110.028	1
+Shakhtne		UA	Donetsk	47.983	38.281	1
+Sherman		US	Maine	45.871	-68.418	1
+Shaked		PS	West Bank	32.474	35.169	1
+Shīt		IR	Māzandarān	36.478	53.558	1
+Shahrak-e Dastgheyb		IR	Fars	28.712	52.701	1
+Sherington		GB	England	52.112	-0.700	1
+Shellsburg		US	Iowa	42.094	-91.869	1
+Shinjō		JP	Okayama	35.167	133.567	1
+Shyshaky		UA	Poltava	49.855	33.294	1
+Shilla		PE	Ancash	-9.231	-77.626	1
+Shahrak-e Valī‘aşr		IR	Ilam Province	33.343	46.993	1
+Shevchenkovo		UA	Crimea	44.863	33.759	1
+Shirland		US	Illinois	42.444	-89.198	1
+Shenandoah Shores		US	Virginia	38.960	-78.143	1
+Shabbona		US	Illinois	41.768	-88.877	1
+Shevchenka		UA	Kherson	46.201	32.855	1
+Shave Shomeron		PS	West Bank	32.264	35.185	1
+Shimianzhuang		CN	Tianjin	39.409	117.158	1
+Shavand		IR	Hamadan Province	35.375	49.210	1
+Shamir		IL	Northern District	33.166	35.660	1
+Shiocton		US	Wisconsin	44.445	-88.579	1
+Shafir		IL	Southern District	31.697	34.730	1
+Sharon		US	Tennessee	36.233	-88.825	1
+Shoal Point		AU	Queensland	-21.005	149.153	1
+Shakhove		UA	Donetsk	48.460	37.350	1
+Shīt		IR	Zanjan	36.978	48.699	1
+Shaghap		AM	Ararat	39.881	44.892	1
+Shyampur		BD	Mymensingh Division	24.665	91.202	1
+Shakgwe		BW	Central	-23.107	27.152	1
+Sheffield		US	Illinois	41.358	-89.737	1
+Sheering		GB	England	51.804	0.185	1
+Shubino		UA	Crimea	45.273	35.212	1
+Shenley		CA	Quebec	46.000	-70.832	1
+Shaẖar		IL	Southern District	31.619	34.724	1
+Sheykh Maḩalleh		IR	Gilan Province	37.877	48.906	1
+Shaygino		RU	Nizhny Novgorod Oblast	57.768	46.862	1
+Shtompelivka		UA	Poltava	49.798	33.190	1
+Shīzand		IR	Qazvin Province	35.736	49.524	1
+Shahsavārān		IR	Markazi	34.173	50.022	1
+Shāh Manz̧ar		IR	Fars	29.318	51.864	1
+Shemgang		BT	Zhemgang District	27.217	90.658	1
+Shelby		PE	Pasco	-10.811	-76.224	1
+Shoreham		US	Michigan	42.059	-86.516	1
+Shelomy		RU	Bryansk Oblast	52.573	31.849	1
+Shamsābād		IR	Fars	28.722	54.402	1
+Shediac Cape		CA	New Brunswick	46.233	-64.565	1
+Shelly Beach		AU	Queensland	-26.797	153.146	1
+Shabtīn		PS	West Bank	31.973	35.050	1
+Shongopovi		US	Arizona	35.818	-110.535	1
+Shotley		GB	England	51.969	1.250	1
+Shaker Church		US	Washington	48.053	-122.228	1
+Shickshinny		US	Pennsylvania	41.153	-76.150	1
+Shirley		US	Indiana	39.892	-85.577	1
+Shahrābād		IR	Tehran	35.801	52.687	1
+Sheykhān		IR	West Azerbaijan	36.972	45.060	1
+Shoval		IL	Southern District	31.413	34.744	1
+Sherwood		US	Ohio	41.287	-84.554	1
+Shekhanya		IL	Northern District	32.849	35.247	1
+Sheet Harbour		CA	Nova Scotia	44.917	-62.532	1
+Sherry		US	Wisconsin	44.584	-89.916	1
+Shikharkh		AZ	Tartar District	40.331	46.886	1
+Shoreham		GB	England	51.333	0.178	1
+Shalimar		US	Florida	30.446	-86.579	1
+Shūrāb		IR	West Azerbaijan	38.552	45.001	1
+Sheykh Valī		IR	East Azerbaijan	38.229	45.411	1
+Shoals		US	Indiana	38.666	-86.791	1
+Shangjiang		CN	Guizhou	25.943	108.108	1
+Shyroke		UA	Mykolaiv	47.099	32.674	1
+Shakhvorostivka		UA	Poltava	49.996	33.499	1
+Shilat		IL		31.919	35.018	1
+Sharon Springs		US	Kansas	38.898	-101.752	1
+Shīrāyeh		IR	Gilan Province	37.335	49.794	1
+Shareshill		GB	England	52.656	-2.081	1
+Shenhury		UA	Poltava	49.058	34.066	1
+Shimoikehara		JP	Nara	34.037	135.966	1
+Sharivka		UA	Kirovohrad	48.503	32.793	1
+Sha‘ar Ha‘Amaqim		IL	Haifa	32.723	35.111	1
+Sharīfābād		IR	Yazd Province	32.309	54.028	1
+Shawnee Hills		US	Ohio	40.158	-83.134	1
+Shylivka		UA	Poltava	50.144	34.389	1
+Shaghat		AM	Syunik	39.568	45.906	1
+Shyroka Balka		UA	Odesa	46.535	30.355	1
+Shongar		AZ	Baki	40.322	49.599	1
+Shungopavi		US	Arizona	35.806	-110.528	1
+Sharon		US	Connecticut	41.879	-73.477	1
+Shyroke		UA	Zaporizhzhia	47.421	35.405	1
+Shannon		US	Illinois	42.155	-89.740	1
+Shamlugh		AM	Lori	41.168	44.722	1
+Sharapova Okhota		RU	Moscow Oblast	55.038	37.479	1
+Shamjārān		IR	Māzandarān	36.633	51.537	1
+Shebbear		GB	England	50.863	-4.214	1
+Sharpsburg		US	Maryland	39.458	-77.749	1
+Shenandoah Junction		US	West Virginia	39.359	-77.843	1
+Shchytyn		UA	Volyn	51.784	24.865	1
+Sherman		US	New York	42.159	-79.595	1
+Shangolābād		IR	East Azerbaijan	38.142	45.657	1
+Shcherbyntsi		UA	Chernivtsi	48.306	26.433	1
+Shelekhove		UA	Odesa	47.676	30.137	1
+Shelter Cove		US	California	40.030	-124.073	1
+Shuva		IL	Southern District	31.450	34.546	1
+Shahrak-e Maskūnī-ye Gawātar		IR	Sistan and Baluchestan	25.164	61.497	1
+Sherando		US	Virginia	37.981	-78.954	1
+Shelby		US	Nebraska	41.192	-97.425	1
+Shipshewana		US	Indiana	41.673	-85.580	1
+Shadmot Dvora		IL	Northern District	32.698	35.437	1
+Shadmot Dvora	ShadmotDvora	IL	Northern District	32.698	35.437	1
+Shepit		UA	Chernivtsi	47.802	25.144	1
+Shiplake		GB	England	51.501	-0.903	1
+Shadforth		AU	Western Australia	-34.964	117.269	1
+Sheridan		US	Montana	45.455	-112.197	1
+Sherman		US	Mississippi	34.359	-88.841	1
+Shueyville		US	Iowa	41.851	-91.647	1
+Shāhvāneh		IR	West Azerbaijan	37.078	45.127	1
+Sheatown		US	Pennsylvania	41.193	-76.015	1
+Shere		GB	England	51.221	-0.466	1
+Shulvo		MX	Chiapas	16.722	-92.734	1
+Shilovo		RU	Tula Oblast	53.192	38.546	1
+She’ar Yashuv		IL	Northern District	33.230	35.648	1
+Shahrak-e Dūrak		IR	Chaharmahal and Bakhtiari	31.790	50.729	1
+Shahīd		IR	Isfahan	30.845	51.740	1
+Shatan		CN	Guizhou	28.109	106.266	1
+Shobdon		GB	England	52.251	-2.883	1
+Sho’eva		IL	Jerusalem	31.799	35.078	1
+Shāmpur		IN	Punjab	31.078	75.659	1
+Sheridan		US	Michigan	43.212	-85.074	1
+Shoal Lake		CA	Manitoba	50.438	-100.592	1
+Shrewsbury		US	West Virginia	38.206	-81.472	1
+Sherwood Heights		CA	Nova Scotia	44.675	-63.668	1
+Shaptej		XK	Gjakova	42.499	20.379	1
+Shostakove		UA	Mykolaiv	47.217	31.720	1
+Shoshoni		US	Wyoming	43.236	-108.110	1
+Shawnee		US	Ohio	39.605	-82.212	1
+Sharptown		US	Maryland	38.543	-75.719	1
+Shinrone		IE	Leinster	52.983	-7.924	1
+Shiloh		US	New Jersey	40.918	-74.931	1
+Shardlow		GB	England	52.870	-1.363	1
+Shaver Lake		US	California	37.104	-119.318	1
+Shiloh		US	Ohio	40.967	-82.600	1
+Sharkivshchyna		UA	Poltava	50.000	33.407	1
+Shirac		PE	Cajamarca Department	-7.349	-78.048	1
+Shelby		US	Iowa	41.516	-95.450	1
+Shucutón		MX	Chiapas	16.830	-92.650	1
+Shūrjestān		IR	Fars	31.377	52.426	1
+Shcherbakovo		UA	Crimea	45.483	34.350	1
+Shūfaskāj		IR	Māzandarān	36.624	51.549	1
+Shirakavan		AM	Shirak	40.652	43.745	1
+Sherrard		US	Illinois	41.319	-90.506	1
+Shalfleet		GB	England	50.701	-1.420	1
+Shouldham		GB	England	52.653	0.475	1
+Shipman		US	Illinois	39.118	-90.044	1
+Shershnivka		UA	Poltava	49.929	33.017	1
+Shangliang		CN	Sichuan	32.544	106.843	1
+Shchorsy		BY	Grodnenskaya	53.634	26.186	1
+Shāhīk		IR	South Khorasan Province	33.702	59.191	1
+Shestikhino		RU	Yaroslavl Oblast	57.936	38.239	1
+Shevchenkove		UA	Mykolaiv	46.907	32.213	1
+Shepreth		GB	England	52.112	0.033	1
+Shyroke		UA	Sevastopol City	44.480	33.768	1
+Shdema		IL	Central District	31.834	34.744	1
+Shelburne		US	Vermont	44.381	-73.228	1
+Shonto		US	Arizona	36.591	-110.661	1
+Shercock		IE	Ulster	54.000	-6.900	1
+Shindler		US	South Dakota	43.475	-96.649	1
+Sharpsville		US	Indiana	40.379	-86.089	1
+Shevchenkove		UA	Odesa	47.150	30.755	1
+Shishmaref		US	Alaska	66.256	-166.072	1
+Shomrat		IL	Northern District	32.952	35.095	1
+Shchaslyve		UA	Kirovohrad	48.569	33.328	1
+Sha‘ar Menashe		IL	Haifa	32.450	35.015	1
+Shepylove		UA	Kirovohrad	48.372	30.520	1
+Shīr Maḩalleh		IR	Gilan Province	37.093	50.369	1
+Shoreham		AU	Victoria	-38.426	145.047	1
+Sharona		IL	Northern District	32.725	35.467	1
+Sharī Marī		IR	Khuzestan	31.584	48.876	1
+Shyshkyne		UA	Kirovohrad	48.154	31.918	1
+Shānejān		IR	East Azerbaijan	38.226	45.715	1
+Shunqui		PE	Huánuco Department	-9.731	-76.783	1
+Shuakhevi		GE	Adjara	41.626	42.186	1
+Shoqeda		IL	Southern District	31.422	34.524	1
+Shepelivka		UA	Poltava	49.330	33.276	1
+Shumba Alto		PE	Cajamarca Department	-5.569	-78.815	1
+Shalbourne		GB	England	51.364	-1.551	1
+Shady Grove		US	Oklahoma	35.944	-95.095	1
+Shahrestānak		IR	Tehran	35.469	51.180	1
+Shahrestānak		IR	Tehran	35.970	51.354	1
+Sharow		GB	England	54.141	-1.505	1
+Sharon		US	South Carolina	34.951	-81.341	1
+Shevchenko		UA	Donetsk	48.382	37.108	1
+Shchaslyvka		UA	Mykolaiv	47.807	30.937	1
+Shuping		CN	Hunan	27.191	110.131	1
+Sha‘ar HaGolan		IL	Northern District	32.687	35.604	1
+Shirokiy		RU	Magadan Oblast	63.075	148.044	1
+Shlyakh		UA	Kharkiv	49.925	35.763	1
+Shelby		US	Indiana	41.195	-87.348	1
+Shanagarry		IE	Munster	51.853	-8.029	1
+Shapwick		GB	England	51.140	-2.833	1
+Shoreham		US	New York	40.957	-72.908	1
+Shaian		UA	Zakarpattia	48.058	23.341	1
+Sharānlū		IR	East Azerbaijan	37.157	46.026	1
+Shpyl’chyna		UA	Lviv	49.664	24.281	1
+Sheldon		US	Missouri	37.658	-94.293	1
+Shchaslyve		UA	Kherson	46.135	33.289	1
+Sharon Springs		US	New York	42.796	-74.617	1
+Shishkino		UA	Crimea	45.312	33.206	1
+Shelbyville		US	Missouri	39.806	-92.042	1
+Shgharshik		AM	Aragatsotn	40.406	43.967	1
+Shimbillo		PE	San Martín Department	-6.826	-76.340	1
+Shlyakhove		UA	Odesa	48.078	29.752	1
+Shaw		AU	Queensland	-19.263	146.703	1
+Shotor Khosb		IR	Razavi Khorasan	35.267	59.289	1
+Shelokhovskaya		RU	Arkhangelskaya	61.910	39.103	1
+Shenandoah Retreat		US	Virginia	39.134	-77.865	1
+Shorashim		IL	Northern District	32.893	35.260	1
+Shepherd		US	Montana	45.944	-108.342	1
+Shevchenka		UA	Zaporizhzhia	46.749	34.836	1
+Shabelnyky		UA	Cherkasy	49.688	31.771	1
+Shoghakat		AM	Gegharkunik	40.502	45.274	1
+Shekār Sarā		IR	Gilan Province	37.316	49.713	1
+Shipman		US	Virginia	37.724	-78.839	1
+Shiloh		US	New Jersey	39.459	-75.299	1
+Shoshannat Ha‘Amaqim		IL	Central District	32.354	34.857	1
+Shalva		IL	Southern District	31.565	34.769	1
+Shiptonthorpe		GB	England	53.879	-0.706	1
+Shaulykha		UA	Cherkasy	48.990	30.583	1
+Sheqef		IL	Southern District	31.517	34.938	1
+Shropham		GB	England	52.500	0.924	0
+Shirley		GB	England	52.970	-1.675	0
+Shupluy		PE	Ancash	-9.217	-77.694	0
+Sheldon		US	North Dakota	46.586	-97.491	0
+Shaba		CN	Guangdong	24.091	113.081	0
+Shaba		CN	Hunan	29.267	110.017	0
+Shaba Zhen		CN	Guangdong	21.532	111.479	0
+Shabu		CN	Zhejiang	28.564	121.194	0
+Shadaogou		CN	Hubei	29.694	109.556	0
+Shadaoguan		CN	Hubei	30.173	111.922	0
+Shadi		CN	Hubei	30.337	109.750	0
+Shadi		CN	Hunan	29.190	110.463	0
+Shadili		CN	Zhejiang	30.175	122.039	0
+Shading		CN	Tibet	31.259	94.496	0
+Shadiping		CN	Hunan	29.665	109.822	0
+Shadui		CN	Guangdong	22.305	113.146	0
+Shadui		CN	Hubei	29.305	113.898	0
+Shafton		GB	England	53.593	-1.409	0
+Shagang		CN	Hubei	30.067	112.633	0
+Shagang		CN	Liaoning	40.349	122.257	0
+Shagari		NG	Sokoto	12.627	4.993	0
+Shagedu		CN	Inner Mongolia	39.648	110.859	0
+Shagou		CN	Qinghai	35.917	100.936	0
+Shaguotun		CN	Liaoning	41.131	120.691	0
+Shahdara		IN	Delhi	28.603	77.140	0
+Shahe		CN	Beijing	40.123	116.261	0
+Shahe		CN	Gansu	39.142	100.178	0
+Shahe		CN	Guangdong	23.994	112.879	0
+Shahe		CN	Hebei	36.861	114.502	0
+Shahe		CN	Hubei	30.935	113.823	0
+Shahe		CN	Liaoning	40.274	120.246	0
+Shahe		CN	Shandong	37.039	119.770	0
+Shahe		CN	Shanxi	39.271	113.548	0
+Shahe		CN	Sichuan	32.203	106.726	0
+Shahedian		CN	Henan	32.997	113.725	0
+Shahejie		CN	Jiangxi	29.608	115.887	0
+Shaheying		CN	Liaoning	40.825	120.763	0
+Shahezi		CN	Heilongjiang	44.440	127.611	0
+Shahmīrpet		IN	Telangana	17.595	78.575	0
+Shahr-e Şafā		AF	Zabul	31.803	66.324	0
+Shahrak-e Bākharz		IR	Razavi Khorasan	34.992	60.317	0
+Shahrisabz Shahri		UZ	Qashqadaryo	39.052	66.821	0
+Shahrān		AF	Badakhshan	36.980	70.739	0
+Shahu		CN	Guangdong	22.390	112.440	0
+Shahu		CN	Hubei	30.173	113.674	0
+Shahārat al Ghīs		YE	Omran	16.184	43.702	0
+Shajiabang		CN	Jiangsu	31.549	120.848	0
+Shajia’ao		CN	Shaanxi	34.673	107.230	0
+Shajing		CN	Gansu	39.100	100.267	0
+Shajing		CN	Guangdong	23.590	114.095	0
+Shakou		CN	Guangdong	24.427	113.516	0
+Shakou		CN	Hubei	29.983	113.286	0
+Shalan		CN	Heilongjiang	44.166	128.966	0
+Shalang		CN	Guangdong	21.786	111.215	0
+Shalford		GB	England	51.212	-0.570	0
+Shalianbao		CN	Qinghai	36.010	102.111	0
+Shaliangzi		CN	Shaanxi	33.893	108.010	0
+Shaliu		CN	Zhejiang	29.150	121.400	0
+Shalizhai		CN	Liaoning	40.181	123.688	0
+Shalës		AL	Elbasan County	40.999	19.948	0
+Shamboyacu		PE	San Martín Department	-7.023	-76.133	0
+Shamen		CN	Zhejiang	28.242	121.378	0
+Shamu		CN	Hubei	30.106	115.973	0
+Shanao		PE	San Martín Department	-6.411	-76.594	0
+Shancheng		CN	Fujian	24.492	117.346	0
+Shancheng		CN	Gansu	36.957	107.027	0
+Shancheng		CN	Henan	35.897	114.181	0
+Shandang		CN	Jiangxi	27.632	115.797	0
+Shandi		CN	Zhejiang	29.243	118.438	0
+Shandongzhuang		CN	Beijing	40.191	117.159	0
+Shang Boingor		CN	Qinghai	32.900	99.583	0
+Shangba		CN	Guizhou	28.832	107.580	0
+Shangbahe		CN	Hubei	30.651	115.104	0
+Shangbaishi		CN	Fujian	27.243	119.724	0
+Shangbei		CN	Hebei	38.484	114.457	0
+Shangcai		CN	Henan	33.268	114.269	0
+Shangcai Zhongxing		CN	Fujian	25.264	116.416	0
+Shangcheng		CN	Guangdong	23.740	114.698	0
+Shangcheng		CN	Henan	31.805	115.399	0
+Shangchewan		CN	Hubei	29.807	113.009	0
+Shangchuan		CN	Guangdong	21.726	112.771	0
+Shangcun		CN	Shaanxi	34.155	108.469	0
+Shangcunba		CN	Hubei	30.282	109.968	0
+Shangdang		CN	Jiangsu	32.074	119.409	0
+Shangdian		CN	Henan	33.230	113.447	0
+Shangdongjie		CN	Hunan	29.330	109.987	0
+Shangdu		CN	Inner Mongolia	42.250	116.008	0
+Shangdundu		CN	Jiangxi	27.938	116.293	0
+Shange		CN	Guangdong	21.728	110.929	0
+Shangen		CN	Hainan	18.969	110.482	0
+Shangfang		CN	Hebei	38.528	114.459	0
+Shangfang		CN	Jiangxi	28.678	117.046	0
+Shangfang		CN	Zhejiang	29.270	118.916	0
+Shangfang Xinjie		CN	Yunnan	24.554	102.552	0
+Shangfeng		CN	Anhui	29.996	118.353	0
+Shangfeng		CN	Jiangxi	28.739	114.677	0
+Shangfu		CN	Jiangxi	28.676	115.004	0
+Shanggan		CN	Fujian	25.927	119.370	0
+Shanggan		CN	Zhejiang	30.173	119.711	0
+Shangganshan		CN	Jiangxi	28.207	114.970	0
+Shanggongma		CN	Qinghai	33.833	99.667	0
+Shanggu		CN	Jiangxi	26.802	115.583	0
+Shangguan		CN	Guangdong	24.099	114.987	0
+Shangguan		CN	Shanxi	39.069	112.929	0
+Shanghang		CN	Fujian	25.056	116.412	0
+Shanghang		CN	Jiangxi	29.107	114.438	0
+Shanghe		CN	Shandong	37.306	117.153	0
+Shanghexi		CN	Hunan	29.475	109.803	0
+Shanghu		CN	Guangdong	23.255	115.590	0
+Shanghu		CN	Jiangsu	31.669	120.628	0
+Shanghu		CN	Jiangxi	28.347	115.327	0
+Shanghu		CN	Xinjiang	46.637	83.824	0
+Shanghu		CN	Zhejiang	29.148	120.654	0
+Shanghua		CN	Guangdong	23.524	116.709	0
+Shanghuang		CN	Jiangsu	31.546	119.565	0
+Shanghudi		CN	Heilongjiang	44.532	85.873	0
+Shangji		CN	Heilongjiang	47.152	127.322	0
+Shangjia		CN	Heilongjiang	46.124	125.868	0
+Shangjiahe		CN	Liaoning	41.850	124.484	0
+Shangjiangxu		CN	Hunan	25.356	111.427	0
+Shangjie		CN	Yunnan	25.670	99.958	0
+Shangjin		CN	Hubei	33.144	110.040	0
+Shangjing		CN	Fujian	25.639	119.306	0
+Shangjing		CN	Fujian	25.723	117.667	0
+Shangjiuwu		CN	Henan	33.949	112.978	0
+Shangju		CN	Guangdong	24.788	115.985	0
+Shangkenglu		CN	Tianjin	39.127	117.255	0
+Shangkuli		CN	Inner Mongolia	50.256	120.462	0
+Shanglaxiu		CN	Qinghai	32.854	96.584	0
+Shangli		CN	Jiangxi	27.877	113.792	0
+Shanglin		CN	Guangxi	23.435	108.598	0
+Shangling		CN	Guangdong	24.601	114.990	0
+Shangliyuan		CN	Gansu	36.288	107.717	0
+Shanglu		CN	Jiangxi	28.222	117.947	0
+Shangma		CN	Liaoning	41.781	124.150	0
+Shangma		CN	Shanxi	35.590	111.342	0
+Shangma		CN	Zhejiang	29.263	119.038	0
+Shangmachang		CN	Heilongjiang	50.372	127.327	0
+Shangmatun		CN	Liaoning	40.943	123.363	0
+Shangmofang		CN	Shanxi	39.105	113.018	0
+Shangpai		CN	Anhui	31.746	117.161	0
+Shangpei		CN	Jiangsu	31.474	119.218	0
+Shangping		CN	Fujian	25.963	117.507	0
+Shangping		CN	Guangdong	24.480	114.602	0
+Shangping		CN	Guangdong	24.703	115.446	0
+Shangpu		CN	Zhejiang	29.907	120.831	0
+Shangqiao		CN	Henan	33.706	113.957	0
+Shangqing		CN	Fujian	25.110	117.964	0
+Shangqing		CN	Jiangxi	28.046	117.034	0
+Shangrao		CN	Guangdong	24.149	116.910	0
+Shangrenli		CN	Hunan	25.893	111.643	0
+Shangsanji		CN	Hebei	38.322	114.229	0
+Shangsha		CN	Guangdong	23.476	115.693	0
+Shangshaleng		CN	Shanxi	39.198	112.489	0
+Shangshan		CN	Jiangxi	28.951	114.159	0
+Shangsheng		CN	Heilongjiang	47.644	126.229	0
+Shangshi		CN	Hubei	31.942	113.232	0
+Shangshuai		CN	Guangdong	24.252	112.037	0
+Shangshui		CN	Henan	33.550	114.601	0
+Shangsong		CN	Shaanxi	34.265	107.876	0
+Shangsongfan		CN	Zhejiang	28.993	118.526	0
+Shangtang		CN	Jiangxi	27.380	116.654	0
+Shangtang		CN	Jiangxi	28.292	115.733	0
+Shangtang		CN	Jiangxi	29.313	114.641	0
+Shangtang		CN	Zhejiang	28.155	120.688	0
+Shangtang		CN	Zhejiang	30.316	120.150	0
+Shangtian		CN	Zhejiang	29.617	121.405	0
+Shangtianba		CN	Yunnan	28.031	103.862	0
+Shangtuhai		CN	Inner Mongolia	41.182	111.311	0
+Shanguang		CN	Chongqing	30.207	107.839	0
+Shangwu		CN	Sichuan	32.218	106.143	0
+Shangwuzhuang		CN	Qinghai	36.854	101.421	0
+Shangxi		CN	Jiangxi	26.909	115.763	0
+Shangxi		CN	Zhejiang	29.285	119.932	0
+Shangxian		CN	Jiangxi	27.361	114.961	0
+Shangxing		CN	Jiangsu	31.508	119.286	0
+Shangxing		CN	Jiangsu	31.529	119.248	0
+Shangxinji		CN	Hubei	31.312	114.438	0
+Shangxinzhuang		CN	Qinghai	36.412	101.570	0
+Shangyang		CN	Guangdong	21.590	111.589	0
+Shangyang		CN	Zhejiang	27.965	118.866	0
+Shangyang		CN	Zhejiang	28.520	121.002	0
+Shangyanzhuang		CN	Henan	38.581	114.264	0
+Shangyi		CN	Guangdong	23.279	114.825	0
+Shangyi		CN	Hebei	41.080	113.960	0
+Shangyi		CN	Jiangxi	26.598	115.123	0
+Shangyi		CN	Shaanxi	34.835	108.265	0
+Shangying		CN	Guangdong	22.884	115.564	0
+Shangyong		CN	Fujian	25.734	118.157	0
+Shangyou		CN	Heilongjiang	47.963	125.318	0
+Shangyuan		CN	Shanxi	35.615	111.132	0
+Shangyuan		CN	Zhejiang	29.048	118.656	0
+Shangyuzhuang		CN	Shanxi	38.908	112.206	0
+Shangzhai		CN	Hubei	29.380	109.301	0
+Shangzhang		CN	Zhejiang	28.667	120.726	0
+Shangzheng		CN	Zhejiang	28.598	120.924	0
+Shangzhuang		CN	Anhui	30.124	118.434	0
+Shangzhuang		CN	Henan	38.031	114.370	0
+Shangzhuang		CN	Jiangxi	28.255	115.682	0
+Shangzhuang		CN	Shandong	36.999	122.287	0
+Shang’an		CN	Hainan	18.878	109.833	0
+Shang’an		CN	Hebei	38.063	114.208	0
+Shanhe		CN	Gansu	35.484	108.364	0
+Shanhe		CN	Ningxia	35.517	106.150	0
+Shanhou		CN	Anhui	29.662	117.864	0
+Shanhou		CN	Anhui	31.875	118.156	0
+Shanhou		CN	Heilongjiang	46.590	127.401	0
+Shanhu		CN	Fujian	25.231	116.327	0
+Shanhu		CN	Jiangsu	32.179	120.318	0
+Shanhu		CN	Zhejiang	29.596	120.817	0
+Shanjiang		CN	Hunan	28.047	109.463	0
+Shanjiao		CN	Yunnan	27.322	103.068	0
+Shanjie		CN	Hunan	27.078	111.019	0
+Shankeng		CN	Chongqing	28.349	120.517	0
+Shankou		CN	Jiangxi	28.810	114.463	0
+Shankou		CN	Zhejiang	28.071	120.317	0
+Shanli		CN	Anhui	29.876	117.347	0
+Shanlian		CN	Zhejiang	30.697	120.308	0
+Shanmei		CN	Guangdong	21.931	110.874	0
+Shanmu		CN	Hunan	29.267	109.846	0
+Shanmuqiao		CN	Hunan	29.538	110.932	0
+Shanono		NG	Kano State	12.052	7.992	0
+Shanpan		CN	Jiangsu	32.233	118.751	0
+Shanqiandian		CN	Shandong	37.014	120.869	0
+Shanshan		CN	Xinjiang	42.867	90.205	0
+Shanshi		CN	Heilongjiang	44.576	129.095	0
+Shanshi		CN	Jiangxi	27.290	114.057	0
+Shanshu		CN	Guizhou	28.111	108.411	0
+Shantaizi		CN	Inner Mongolia	39.686	111.460	0
+Shantang		CN	Guangdong	23.637	112.956	0
+Shantang		CN	Guangdong	25.075	112.599	0
+Shantoudian		CN	Henan	33.788	113.522	0
+Shanwo		CN	Chongqing	29.611	107.568	0
+Shanxi		CN	Hunan	28.032	110.954	0
+Shanxi		CN	Liaoning	40.938	120.543	0
+Shanxia		CN	Fujian	27.799	118.301	0
+Shanxiahu		CN	Zhejiang	29.857	120.353	0
+Shanyang		CN	Henan	35.241	113.259	0
+Shanyang		CN	Shanghai	30.767	121.368	0
+Shanzao		CN	Hunan	28.469	110.097	0
+Shanzhou		CN	Henan	34.722	111.101	0
+Shanzhuang		CN	Jiangxi	27.516	114.597	0
+Shanzidi		CN	Yunnan	26.554	103.260	0
+Shaobo		CN	Jiangsu	32.531	119.507	0
+Shaochang		CN	Shanghai	30.908	121.753	0
+Shaochang Zhen		CN	Shanghai	30.908	121.753	0
+Shaogongzhuang		CN	Tianjin	39.155	117.155	0
+Shaoha		CN	Hunan	29.023	109.768	0
+Shaolian		CN	Anhui	29.704	118.463	0
+Shaowen		CN	Heilongjiang	47.535	124.897	0
+Shaoyang		CN	Jiangsu	32.923	119.808	0
+Shaoyang		CN	Jiangsu	32.930	119.836	0
+Shaozhai		CN	Gansu	34.991	107.804	0
+Shapa		CN	Guangdong	21.532	111.479	0
+Shapaja		PE	San Martín Department	-6.580	-76.263	0
+Shaping		CN	Guangdong	25.086	113.037	0
+Shaping		CN	Hubei	29.376	113.871	0
+Shaping		CN	Sichuan	29.231	103.266	0
+Shapu		CN	Fujian	25.436	119.524	0
+Shapu		CN	Guangdong	23.165	112.678	0
+Sharas		YE	Ḩajjah	15.712	43.649	0
+Sharbaqty		KZ	Pavlodar Region	52.491	78.156	0
+Sharbulag		MN	Uvs Province	48.817	93.100	0
+Share		NG	Kwara State	8.823	4.976	0
+Sharga		MN	Govi-Altai Province	46.250	95.267	0
+Sharga		MN	Khövsgöl Province	49.800	98.800	0
+Sharhulsan		MN	Ömnögovĭ	44.650	104.050	0
+Sharān		SY	Aleppo	36.623	36.937	0
+Shashi		CN	Chongqing	31.336	108.884	0
+Shashi		CN	Hubei	30.307	112.245	0
+Shashi		CN	Jiangxi	27.024	114.076	0
+Shatang		CN	Guangdong	22.458	112.587	0
+Shatang		CN	Ningxia	35.584	105.988	0
+Shataping		CN	Hunan	29.589	110.039	0
+Shatian		CN	Guangdong	21.905	110.720	0
+Shatian		CN	Guangdong	22.877	114.552	0
+Shatian		CN	Guangdong	22.924	113.612	0
+Shatian		CN	Guangdong	23.984	113.932	0
+Shatian		CN	Guangdong	24.143	116.447	0
+Shatian		CN	Jiangxi	28.338	118.281	0
+Shatoja		PE	San Martín Department	-6.528	-76.718	0
+Shatou		CN	Guangdong	22.955	113.336	0
+Shatou		CN	Jiangsu	32.309	119.522	0
+Shatou		CN	Zhejiang	28.199	120.757	0
+Shatoujiao		CN	Guangdong	22.555	114.226	0
+Shaul’der		KZ	Turkistan	42.791	68.372	0
+Shawan		CN	Guangdong	22.910	113.332	0
+Shawan		CN	Sichuan	29.411	103.543	0
+Shawan		CN	Zhejiang	27.853	119.465	0
+Shawo		CN	Hebei	38.998	114.042	0
+Shawu		CN	Fujian	26.019	116.968	0
+Shaxi		CN	Fujian	26.334	117.347	0
+Shaxi		CN	Guangdong	22.506	113.307	0
+Shaxi		CN	Guangdong	23.526	116.587	0
+Shaxi		CN	Guangdong	24.617	113.671	0
+Shaxi		CN	Guizhou	28.318	107.989	0
+Shaxi		CN	Hubei	29.910	108.736	0
+Shaxi		CN	Jiangsu	31.566	121.057	0
+Shaxi		CN	Jiangxi	26.894	115.593	0
+Shaxi		CN	Zhejiang	29.516	121.128	0
+Shaxiaba		CN	Fujian	25.322	116.500	0
+Shaxin		CN	Jiangxi	25.993	115.766	0
+Shayang		CN	Hubei	30.709	112.588	0
+Shayar		CN	Xinjiang	41.223	82.778	0
+Shaykh Amīr Kêlay		AF	Khowst	33.287	69.913	0
+Shaykh al Ḩadīd		SY	Aleppo	36.501	36.599	0
+Shayuan		CN	Guangdong	21.447	110.982	0
+Shazhenxi		CN	Hubei	30.958	110.601	0
+Shazhou		CN	Gansu	40.138	94.662	0
+Shazhou		CN	Jiangxi	27.729	116.826	0
+Shazhou		CN	Sichuan	32.670	105.483	0
+Shazhouba		CN	Jiangxi	25.885	115.993	0
+Shazhuang		CN	Guangdong	23.133	113.835	0
+Shazi		CN	Guizhou	28.549	108.539	0
+Shazipo		CN	Guizhou	28.224	108.476	0
+Shazui		CN	Hubei	30.359	113.446	0
+Shchuch’ye		RU	Kurgan Oblast	55.209	62.748	0
+Shchyborivka		UA	Khmelnytskyi	49.671	27.024	0
+She Xian		CN	Hebei	36.568	113.662	0
+Shedian		CN	Henan	33.054	112.930	0
+Shefu		CN	Jiangxi	26.167	115.365	0
+Shegeng		CN	Jiangxi	28.436	116.663	0
+Shehou		CN	Jiangxi	28.480	118.367	0
+Shejiang		CN	Guangdong	24.040	115.979	0
+Shejiaping		CN	Hunan	28.977	111.252	0
+Shekou		CN	Fujian	27.212	119.571	0
+Shekou		CN	Hubei	30.714	114.349	0
+Sheli		CN	Heilongjiang	45.564	126.928	0
+Shell		EC	Pastaza Province	-1.505	-78.063	0
+Shelleng		NG	Adamawa	9.896	12.006	0
+Shelsley Walsh		GB	England	52.264	-2.409	0
+Shenbai		CN	Shanxi	35.367	111.148	0
+Shencun		CN	Anhui	31.052	118.851	0
+Shendam		NG	Plateau State	8.879	9.535	0
+Shendang		CN	Zhejiang	30.577	120.821	0
+Shendu		CN	Anhui	29.868	118.611	0
+Shendushui		CN	Guangdong	24.820	114.088	0
+Shengang		CN	Guangdong	23.486	113.523	0
+Shengang		CN	Jiangsu	31.887	120.138	0
+Shengao		CN	Jiangsu	32.586	120.133	0
+Shengci		CN	Jiangsu	32.036	120.164	0
+Shenghuang		CN	Fujian	25.987	118.724	0
+Shengjiaba		CN	Hubei	29.985	109.219	0
+Shengjiang		CN	Guangdong	22.708	111.509	0
+Shengli		CN	Beijing	40.118	116.643	0
+Shengli		CN	Heilongjiang	45.800	128.050	0
+Shengli		CN	Heilongjiang	46.456	123.609	0
+Shengli		CN	Heilongjiang	46.822	129.999	0
+Shengli		CN	Hubei	31.132	115.462	0
+Shengli		CN	Inner Mongolia	41.157	112.861	0
+Shengli		CN	Liaoning	40.674	122.218	0
+Shengli		CN	Ningxia	37.984	106.197	0
+Shengmi		CN	Jiangxi	28.573	115.792	0
+Shengping		CN	Heilongjiang	46.214	125.267	0
+Shengping		CN	Yunnan	28.486	98.911	0
+Shengpu		CN	Jiangsu	31.305	120.817	0
+Shengrenjian		CN	Shanxi	34.844	111.191	0
+Shengshan		CN	Zhejiang	30.233	121.323	0
+Shengshan		CN	Zhejiang	30.720	122.808	0
+Shengtang		CN	Guangdong	22.291	112.378	0
+Shengxin		CN	Fujian	25.037	118.383	0
+Shengze		CN	Jiangsu	30.909	120.669	0
+Shenji		CN	Hubei	30.857	112.369	0
+Shenjia		CN	Heilongjiang	46.093	126.767	0
+Shenjian		CN	Henan	34.017	113.687	0
+Shenjiaying		CN	Beijing	40.486	116.044	0
+Shenjing		CN	Guangdong	21.982	112.489	0
+Shenkou		CN	Fujian	26.164	117.536	0
+Shenley Church End		GB	England	52.025	-0.790	0
+Shenlin		CN	Ningxia	35.580	105.925	0
+Shenlun		CN	Jiangsu	32.790	119.966	0
+Shennan		CN	Hebei	38.993	114.881	0
+Shennong		CN	Shaanxi	34.339	107.117	0
+Shenqiao		CN	Fujian	23.730	117.141	0
+Shenqiu		CN	Henan	33.402	115.078	0
+Shenquan		CN	Guangdong	22.971	116.316	0
+Shenshan		CN	Hubei	29.897	114.026	0
+Shenshu		CN	Heilongjiang	46.941	128.420	0
+Shenshuigang		CN	Hunan	28.916	111.398	0
+Shensuo		CN	Guangdong	24.921	113.976	0
+Shentang		CN	Guangdong	21.000	110.121	0
+Shentangbao		CN	Shanxi	39.118	113.923	0
+Shenwan		CN	Guangdong	22.291	113.370	0
+Shenze		CN	Hebei	38.183	115.198	0
+Shenzhai		CN	Henan	33.235	113.867	0
+Shenzhangtang		CN	Hunan	25.355	111.600	0
+Shenzhen		CN	Zhejiang	29.416	121.340	0
+Shenzhengqiao		CN	Jiangxi	27.710	115.463	0
+Shenzhong		CN	Qinghai	36.724	101.187	0
+Shenzhou		CN	Hebei	38.005	115.556	0
+Shen’ao		CN	Guangdong	23.453	117.107	0
+Shen’ao		CN	Zhejiang	29.854	119.835	0
+Sheshan		CN	Hubei	30.448	114.006	0
+Sheshan		CN	Shanghai	31.101	121.179	0
+Sheshiqiao		CN	Hunan	29.443	111.518	0
+Shetangpo		CN	Hunan	28.229	109.599	0
+Shewan		CN	Henan	32.734	113.241	0
+Shewopo		CN	Shandong	37.134	120.863	0
+Shexing		CN	Fujian	25.493	118.627	0
+Shezhu		CN	Jiangsu	31.315	119.311	0
+Shezhu		CN	Jiangsu	31.318	119.272	0
+Shezë		AL	Elbasan County	41.024	19.816	0
+Shiba		CN	Guangdong	23.536	114.572	0
+Shibajiazi		CN	Liaoning	42.669	123.756	0
+Shiban		CN	Chongqing	29.425	106.352	0
+Shiban		CN	Guangdong	22.153	110.715	0
+Shibantan		CN	Hunan	29.157	111.634	0
+Shibao		CN	Chongqing	30.424	108.192	0
+Shibaocheng		CN	Gansu	39.800	96.067	0
+Shibei		CN	Fujian	27.698	118.360	0
+Shibi		CN	Guangdong	22.977	113.276	0
+Shibi		CN	Hainan	19.165	110.303	0
+Shibi		CN	Jiangxi	28.730	115.569	0
+Shibām		YE	Al Mahwit Governorate	15.509	43.904	0
+Shicang		CN	Fujian	25.602	118.752	0
+Shicao		CN	Shaanxi	34.750	109.941	0
+Shicha		CN	Ningxia	36.008	106.550	0
+Shichao		CN	Guizhou	28.410	108.040	0
+Shicheng		CN	Beijing	40.540	116.813	0
+Shicheng		CN	Guangdong	21.597	110.274	0
+Shicheng		CN	Hubei	29.466	113.927	0
+Shichuan		CN	Anhui	29.441	118.166	0
+Shichuan		CN	Anhui	30.295	118.671	0
+Shicong		CN	Zhejiang	30.723	120.263	0
+Shide		CN	Shaanxi	34.391	108.427	0
+Shidixi		CN	Hunan	29.043	110.103	0
+Shidong		CN	Guangdong	23.621	112.067	0
+Shidu		CN	Beijing	39.642	115.586	0
+Shidu		CN	Jiangxi	29.211	114.932	0
+Shifan		CN	Zhejiang	28.193	121.022	0
+Shifang		CN	Fujian	25.035	116.224	0
+Shifo		CN	Zhejiang	29.169	119.105	0
+Shifosi		CN	Henan	33.079	112.156	0
+Shifosi		CN	Hubei	29.952	115.624	0
+Shifu		CN	Zhejiang	29.843	119.783	0
+Shigang		CN	Jiangsu	32.219	120.975	0
+Shigang		CN	Jiangxi	28.443	115.625	0
+Shigaoshan		CN	Hunan	29.514	109.465	0
+Shigar		PK	Gilgit-Baltistan	35.424	75.739	0
+Shigezhuang		CN	Tianjin	39.297	116.891	0
+Shigongqiao		CN	Hunan	29.183	111.867	0
+Shigou		CN	Guangdong	23.370	112.572	0
+Shigou		CN	Shaanxi	34.697	107.054	0
+Shigu		CN	Fujian	25.339	118.247	0
+Shigu		CN	Guangdong	21.825	110.765	0
+Shigu		CN	Hubei	32.753	111.356	0
+Shigu		CN	Shaanxi	34.352	107.143	0
+Shiguan		CN	Anhui	32.460	118.574	0
+Shigui		CN	Anhui	31.188	118.365	0
+Shigutang		CN	Guangdong	24.362	113.146	0
+Shihe		CN	Chongqing	29.731	107.051	0
+Shihe		CN	Heilongjiang	44.512	129.257	0
+Shihe		CN	Hubei	30.758	113.081	0
+Shihua		CN	Hubei	32.278	111.456	0
+Shihuajian		CN	Jiangxi	28.476	114.542	0
+Shihuang		CN	Zhejiang	29.539	120.652	0
+Shihudang		CN	Shanghai	30.985	121.114	0
+Shihuipu		CN	Guangdong	24.266	113.231	0
+Shihuiqiao		CN	Hubei	30.553	112.272	0
+Shihuiyao		CN	Liaoning	40.313	123.106	0
+Shihuiyao		CN	Qinghai	36.383	101.880	0
+Shihuiyao		CN	Shandong	37.509	121.368	0
+Shijia		CN	Shaanxi	34.818	109.383	0
+Shijian		CN	Guangdong	23.517	112.459	0
+Shijian		CN	Zhejiang	28.483	120.147	0
+Shijiang		CN	Jiangxi	27.822	115.724	0
+Shijiao		CN	Guangdong	21.879	110.310	0
+Shijiao		CN	Guangdong	23.552	112.970	0
+Shijiao		CN	Guangdong	23.869	113.528	0
+Shijiao		CN	Guangdong	24.005	114.353	0
+Shijiaying		CN	Beijing	39.857	115.664	0
+Shijiayuan		CN	Shaanxi	33.290	106.005	0
+Shijiazhai		CN	Hebei	38.924	114.266	0
+Shijiazhai		CN	Shaanxi	34.078	109.149	0
+Shijiazhuang		CN	Shanxi	38.575	112.016	0
+Shijie		CN	Anhui	30.943	119.220	0
+Shijie		CN	Yunnan	24.502	102.159	0
+Shijing		CN	Guangdong	21.699	110.023	0
+Shijing		CN	Guangdong	23.207	113.231	0
+Shijing		CN	Hebei	38.106	114.290	0
+Shijing		CN	Shaanxi	34.028	108.589	0
+Shikeng		CN	Guangdong	24.390	115.829	0
+Shikou		CN	Jiangxi	28.829	116.625	0
+Shili		CN	Gansu	34.423	103.953	0
+Shili		CN	Hubei	31.614	113.880	0
+Shiliang		CN	Anhui	32.692	118.873	0
+Shiliang		CN	Guizhou	28.173	108.752	0
+Shiliang		CN	Shandong	37.577	120.661	0
+Shiliang		CN	Zhejiang	29.020	118.783	0
+Shiliang		CN	Zhejiang	29.241	121.043	0
+Shilibu		CN	Beijing	40.359	116.796	0
+Shiligang		CN	Jiangxi	28.872	117.494	0
+Shiling		CN	Guangdong	21.651	110.127	0
+Shiling		CN	Guangdong	23.456	113.152	0
+Shiling		CN	Hainan	18.664	109.779	0
+Shiling		CN	Henan	33.397	113.819	0
+Shilipu		CN	Henan	33.882	113.431	0
+Shilipu		CN	Hubei	30.562	114.214	0
+Shilipu		CN	Hubei	30.609	112.181	0
+Shiliting		CN	Guangdong	24.848	113.565	0
+Shiliyuan		CN	Shaanxi	34.897	108.475	0
+Shilong		CN	Chongqing	29.815	107.295	0
+Shilong		CN	Henan	33.901	112.888	0
+Shilong		CN	Hubei	30.895	112.842	0
+Shilou		CN	Guangdong	22.973	113.487	0
+Shilu		CN	Hainan	19.260	109.049	0
+Shilu		CN	Jiangsu	31.312	120.594	0
+Shima		CN	Guangdong	24.286	115.826	0
+Shima		CN	Jiangxi	26.996	115.743	0
+Shimanto		JP	Kochi	33.078	132.852	0
+Shimeitang		CN	Hunan	29.194	112.070	0
+Shimen		CN	Anhui	29.630	118.432	0
+Shimen		CN	Chongqing	31.132	109.037	0
+Shimen		CN	Hebei	38.956	114.573	0
+Shimen		CN	Henan	33.289	112.485	0
+Shimen		CN	Hunan	27.227	111.030	0
+Shimen		CN	Jiangxi	27.779	116.659	0
+Shimen		CN	Jilin	43.033	129.017	0
+Shimen		CN	Shanxi	35.256	111.542	0
+Shimen		CN	Yunnan	25.890	99.369	0
+Shimen		CN	Zhejiang	30.627	120.442	0
+Shimenjie		CN	Jiangxi	29.577	116.767	0
+Shimenkou		CN	Inner Mongolia	41.372	113.301	0
+Shimenlou		CN	Jiangxi	28.971	114.854	0
+Shimenqiao		CN	Hunan	28.905	111.736	0
+Shimiaozi		CN	Liaoning	40.657	123.514	0
+Shimonoseki		JP	Yamaguchi	34.167	131.000	0
+Shinaihai		CN	Qinghai	36.982	99.629	0
+Shinan		CN	Hubei	29.279	113.713	0
+Shinao		CN	Jiangxi	28.391	115.291	0
+Shinfield		GB	England	51.405	-0.945	0
+Shiniu		CN	Shaanxi	34.508	108.073	0
+Shiniujiang		CN	Hunan	28.433	112.159	0
+Shipai		CN	Fujian	25.654	117.830	0
+Shipai		CN	Guangdong	23.088	113.947	0
+Shipai		CN	Hubei	30.986	112.501	0
+Shipaidong		CN	Hunan	29.573	109.587	0
+Shiping		CN	Guizhou	28.279	107.602	0
+Shipton		GB	England	51.867	-1.944	0
+Shipu		CN	Anhui	30.915	118.384	0
+Shipu		CN	Hubei	32.051	112.074	0
+Shiqi		CN	Guangdong	22.956	113.433	0
+Shiqi		CN	Jilin	42.956	128.527	0
+Shiqi		CN	Zhejiang	29.823	121.504	0
+Shiqiao		CN	Anhui	31.442	118.600	0
+Shiqiao		CN	Heilongjiang	45.003	84.292	0
+Shiqiao		CN	Henan	33.921	113.156	0
+Shiqiao		CN	Henan	33.925	113.898	0
+Shiqiao		CN	Hubei	32.352	111.975	0
+Shiqiao		CN	Jiangsu	31.938	118.416	0
+Shiqiao		CN	Jiangsu	32.313	119.456	0
+Shiqiao		CN	Liaoning	40.636	122.498	0
+Shiqiao		CN	Shaanxi	34.759	108.659	0
+Shiqiao		CN	Zhejiang	27.982	120.559	0
+Shiqiaotou		CN	Zhejiang	28.356	121.451	0
+Shiqiaoyi		CN	Hubei	31.258	112.218	0
+Shiqiu		CN	Jiangsu	31.649	118.909	0
+Shiquan		CN	Heilongjiang	47.683	126.620	0
+Shiran		CN	Zhejiang	28.351	120.408	0
+Shiree		MN	Dzabkhan	47.497	96.803	0
+Shiree		MN	Övörhangay	45.850	103.400	0
+Shireet		MN	Sühbaatar	45.727	112.356	0
+Shiren		CN	Heilongjiang	46.293	126.891	0
+Shiren		CN	Jiangxi	28.656	117.898	0
+Shiren		CN	Jilin	41.963	126.566	0
+Shirgjan		AL	Elbasan County	41.052	20.053	0
+Shirong		CN	Sichuan	29.351	102.652	0
+Shisandaogou		CN	Jilin	41.429	127.779	0
+Shisanli		CN	Zhejiang	29.005	118.908	0
+Shisanling		CN	Beijing	40.270	116.225	0
+Shishan		CN	Guangdong	23.124	113.009	0
+Shishan		CN	Guangdong	24.448	116.086	0
+Shishan		CN	Hainan	19.935	110.204	0
+Shishan		CN	Jiangsu	31.299	120.565	0
+Shishan		CN	Jiangxi	27.212	116.496	0
+Shishan		CN	Jiangxi	29.361	116.483	0
+Shishang		CN	Jiangxi	26.625	116.058	0
+Shishi		CN	Fujian	24.742	118.636	0
+Shishi		CN	Jiangxi	28.259	114.771	0
+Shishi		CN	Jiangxi	28.502	117.973	0
+Shishtavec		AL	Kukës County	41.980	20.606	0
+Shisidaogou		CN	Jilin	41.452	127.922	0
+Shitan		CN	Guangdong	23.175	113.786	0
+Shitan		CN	Guangdong	24.129	112.764	0
+Shitan		CN	Jiangxi	28.130	115.838	0
+Shitan		CN	Shaanxi	34.575	108.357	0
+Shitang		CN	Guangdong	25.075	113.567	0
+Shitang		CN	Jiangxi	28.114	117.845	0
+Shitang		CN	Zhejiang	28.223	119.666	0
+Shitong		CN	Henan	38.429	114.502	0
+Shitouhe		CN	Heilongjiang	46.117	130.888	0
+Shitouhezi		CN	Heilongjiang	44.870	128.685	0
+Shitouzui		CN	Hubei	30.993	115.753	0
+Shitun		CN	Fujian	27.358	118.753	0
+Shiveegovĭ		MN	Govĭ-Sumber	46.106	108.621	0
+Shiwan		CN	Guangdong	21.668	110.536	0
+Shiwan		CN	Guangdong	23.140	113.853	0
+Shiwang		CN	Guangdong	22.527	111.928	0
+Shiwei		CN	Inner Mongolia	51.333	119.900	0
+Shixi		CN	Guizhou	28.839	107.118	0
+Shixi		CN	Jiangxi	28.740	114.910	0
+Shixi		CN	Zhejiang	28.195	120.243	0
+Shixia		CN	Jiangxi	27.673	116.902	0
+Shixian		CN	Jilin	43.083	129.767	0
+Shixiang		CN	Qinghai	35.833	102.540	0
+Shixiang		CN	Zhejiang	29.688	120.085	0
+Shiyan		CN	Guangdong	22.686	113.941	0
+Shiyan		CN	Heilongjiang	44.177	129.335	0
+Shiyan		CN	Jiangsu	32.723	120.183	0
+Shiyang		CN	Anhui	31.950	118.275	0
+Shiyang		CN	Hunan	25.752	112.234	0
+Shiyang		CN	Zhejiang	27.368	119.897	0
+Shiyang		CN	Zhejiang	27.853	119.860	0
+Shiyaogou		CN	Inner Mongolia	41.288	113.070	0
+Shiye		CN	Jiangsu	32.214	119.304	0
+Shiyuan		CN	Qinghai	35.753	102.807	0
+Shiyuetian		CN	Hainan	19.329	108.949	0
+Shiyun		CN	Hainan	18.995	109.601	0
+Shizhen		CN	Jiangxi	28.854	116.966	0
+Shizheng		CN	Guangdong	24.515	115.827	0
+Shizhong		CN	Heilongjiang	47.526	125.960	0
+Shizhu		CN	Zhejiang	28.846	120.096	0
+Shizhuang		CN	Jiangsu	31.918	120.025	0
+Shizhuang		CN	Jiangsu	32.147	120.517	0
+Shizi		CN	Anhui	30.981	119.128	0
+Shizi		CN	Chongqing	30.113	108.049	0
+Shizi		CN	Hubei	30.387	115.603	0
+Shizi		CN	Hunan	25.763	112.119	0
+Shizi		CN	Jiangxi	29.603	115.836	0
+Shiziba		CN	Yunnan	27.980	104.181	0
+Shizijie		CN	Liaoning	40.062	122.489	0
+Shizikeng		CN	Guangdong	24.086	115.403	0
+Shizikou		CN	Hubei	29.987	112.013	0
+Shiziling		CN	Guangdong	21.889	110.822	0
+Shiziqiao		CN	Hunan	28.980	110.069	0
+Shizishan		CN	Hubei	30.486	114.329	0
+Shizong		CN	Jiangsu	32.193	121.122	0
+Shizui		CN	Guangdong	23.618	112.159	0
+Shiḩan as Suflá		YE	Al Mahrah Governorate	17.770	52.489	0
+Shi’ao		CN	Jiangxi	29.003	114.187	0
+Shi’erdaogou		CN	Jilin	41.464	127.544	0
+Shotton		GB	England	54.783	-1.367	0
+Shotwick		GB	England	53.239	-2.991	0
+Shouchang		CN	Zhejiang	29.360	119.218	0
+Shouchun		CN	Anhui	32.582	116.793	0
+Shoujiang		CN	Zhejiang	30.127	119.959	0
+Shoushan		CN	Fujian	26.244	119.236	0
+Shoushan		CN	Heilongjiang	45.446	128.439	0
+Shoushan		CN	Shaanxi	34.278	107.746	0
+Shouxihu		CN	Jiangsu	32.421	119.404	0
+Shouyan		CN	Hunan	25.571	111.502	0
+Shouzhan		CN	Fujian	25.938	119.480	0
+Shpaniv		UA	Rivne Oblast	50.663	26.263	0
+Shtiqën		AL	Kukës County	42.041	20.434	0
+Shuangbaiyang		CN	Shaanxi	34.574	107.031	0
+Shuangchahe		CN	Heilongjiang	47.457	127.262	0
+Shuangchao		CN	Zhejiang	28.140	120.444	0
+Shuangcun		CN	Jiangxi	27.394	115.218	0
+Shuangdian		CN	Jiangsu	32.352	120.820	0
+Shuangdong		CN	Guangdong	22.793	111.596	0
+Shuangfeng		CN	Heilongjiang	45.441	126.967	0
+Shuangfeng		CN	Heilongjiang	46.967	127.752	0
+Shuangfeng		CN	Jiangsu	31.517	121.025	0
+Shuangfeng		CN	Zhejiang	28.420	121.127	0
+Shuangfeng		CN	Zhejiang	28.925	120.458	0
+Shuanggang		CN	Jiangsu	34.267	119.667	0
+Shuanggang		CN	Jiangxi	29.075	116.616	0
+Shuanggang		CN	Jilin	45.106	122.924	0
+Shuanggou		CN	Hubei	32.190	112.381	0
+Shuanggui		CN	Chongqing	30.243	107.588	0
+Shuanghe		CN	Heilongjiang	45.978	130.277	0
+Shuanghe		CN	Heilongjiang	46.883	127.168	0
+Shuanghe		CN	Heilongjiang	47.947	125.890	0
+Shuanghe		CN	Hubei	31.281	112.271	0
+Shuanghe		CN	Hubei	31.674	112.815	0
+Shuanghejie		CN	Yunnan	24.566	102.436	0
+Shuanghejiedao		CN	Sichuan	30.374	106.773	0
+Shuanghua		CN	Guangdong	23.728	115.815	0
+Shuangjiang		CN	Chongqing	30.926	108.710	0
+Shuangjiang		CN	Guangdong	23.951	114.713	0
+Shuangjiang		CN	Yunnan	24.173	102.400	0
+Shuangjiao		CN	Guangdong	22.099	111.359	0
+Shuangjie		CN	Guangdong	21.944	111.781	0
+Shuangjie		CN	Tianjin	39.260	117.097	0
+Shuangjing		CN	Heilongjiang	46.037	126.722	0
+Shuangkou		CN	Tianjin	39.239	117.026	0
+Shuanglin		CN	Jiangxi	27.940	114.755	0
+Shuanglin		CN	Zhejiang	30.781	120.314	0
+Shuangling		CN	Zhejiang	28.025	120.602	0
+Shuangliu		CN	Hubei	30.592	114.642	0
+Shuanglong		CN	Chongqing	31.172	108.619	0
+Shuanglong		CN	Hunan	29.819	111.899	0
+Shuanglu		CN	Heilongjiang	47.631	127.047	0
+Shuangluan		CN	Hebei	40.961	117.796	0
+Shuangmiao		CN	Henan	33.907	113.634	0
+Shuangmiao		CN	Zhejiang	28.795	120.847	0
+Shuangmiaojie		CN	Henan	32.804	113.259	0
+Shuangnian		CN	Shanxi	39.635	112.101	0
+Shuangpengxi		CN	Qinghai	35.561	102.199	0
+Shuangpu		CN	Zhejiang	30.115	120.118	0
+Shuangqiao		CN	Hebei	40.980	117.934	0
+Shuangqiao		CN	Jiangxi	28.183	114.312	0
+Shuangqiao		CN	Zhejiang	29.134	118.884	0
+Shuangqiao		CN	Zhejiang	30.059	122.011	0
+Shuangqiaohe		CN	Tianjin	38.989	117.421	0
+Shuangqiaoping		CN	Hunan	29.266	111.773	0
+Shuangqing		CN	Heilongjiang	47.962	126.396	0
+Shuangshan		CN	Heilongjiang	48.879	125.246	0
+Shuangshipu		CN	Shaanxi	33.917	106.525	0
+Shuangshui		CN	Guangdong	22.435	112.994	0
+Shuangta		CN	Jiangsu	31.304	120.630	0
+Shuangtai		CN	Liaoning	40.218	122.274	0
+Shuangtang		CN	Hunan	28.194	109.706	0
+Shuangtang		CN	Jiangxi	28.036	116.732	0
+Shuangtang		CN	Tianjin	38.871	116.904	0
+Shuangtashan		CN	Hebei	40.948	117.795	0
+Shuangtian		CN	Jiangxi	29.057	117.156	0
+Shuangtou		CN	Guangdong	24.023	115.483	0
+Shuangwang		CN	Shaanxi	34.526	109.490	0
+Shuangxi		CN	Anhui	30.958	118.805	0
+Shuangxi		CN	Guangdong	24.265	116.839	0
+Shuangxi		CN	Hunan	28.615	109.881	0
+Shuangxi		CN	Jiangxi	28.863	115.352	0
+Shuangxi		CN	Zhejiang	28.594	119.873	0
+Shuangxi		CN	Zhejiang	30.406	119.826	0
+Shuangxikou		CN	Hunan	29.250	111.367	0
+Shuangxikou		CN	Zhejiang	28.638	120.258	0
+Shuangxing		CN	Heilongjiang	47.091	125.906	0
+Shuangxiqiao		CN	Hubei	29.927	114.481	0
+Shuangxiqiao		CN	Hunan	29.026	110.639	0
+Shuangyang		CN	Fujian	25.608	117.360	0
+Shuangyang		CN	Heilongjiang	47.558	125.594	0
+Shuangyu		CN	Zhejiang	28.019	120.607	0
+Shuangyuan		CN	Jiangxi	25.493	115.300	0
+Shuangyushu		CN	Heilongjiang	46.138	124.604	0
+Shuangzhao		CN	Shaanxi	34.402	108.617	0
+Shuangzhu		CN	Chongqing	29.257	105.903	0
+Shucheng		CN	Jiangsu	34.121	118.781	0
+Shucheng Chengguanzhen		CN	Anhui	31.474	116.952	0
+Shucushuyacu		PE	Loreto	-6.017	-75.850	0
+Shufeng		CN	Fujian	25.428	118.657	0
+Shuguang		CN	Heilongjiang	47.724	128.674	0
+Shuhe		CN	Jiangsu	31.992	121.614	0
+Shuhong		CN	Zhejiang	28.646	120.156	0
+Shuibatang		CN	Guizhou	28.737	107.075	0
+Shuibei		CN	Jiangxi	28.041	115.057	0
+Shuibeijie		CN	Fujian	27.694	118.570	0
+Shuibian		CN	Guangdong	24.098	113.169	0
+Shuibian		CN	Jiangxi	27.608	115.326	0
+Shuibu		CN	Guangdong	22.335	112.802	0
+Shuibuya		CN	Hubei	30.443	110.329	0
+Shuicha		CN	Jiangxi	26.523	115.066	0
+Shuiche		CN	Guangdong	24.089	116.019	0
+Shuichun		CN	Guangdong	23.315	115.738	0
+Shuidao		CN	Shandong	37.171	121.578	0
+Shuiding		CN	Xinjiang	44.051	80.875	0
+Shuidong		CN	Anhui	30.788	118.954	0
+Shuidong		CN	Guangdong	21.513	111.002	0
+Shuidun		CN	Guangdong	23.533	115.417	0
+Shuige		CN	Zhejiang	28.418	119.860	0
+Shuigou		CN	Shaanxi	34.749	107.013	0
+Shuigou		CN	Yunnan	26.938	103.040	0
+Shuiji		CN	Fujian	27.421	118.345	0
+Shuijia		CN	Yunnan	27.488	100.063	0
+Shuikou		CN	Chongqing	31.006	108.764	0
+Shuikou		CN	Fujian	25.712	118.431	0
+Shuikou		CN	Guangdong	22.250	110.914	0
+Shuikou		CN	Guangdong	22.455	112.764	0
+Shuikou		CN	Guangdong	25.142	114.479	0
+Shuikou		CN	Jiangxi	28.886	115.290	0
+Shuikou		CN	Shaanxi	34.972	107.998	0
+Shuimen		CN	Fujian	26.972	120.069	0
+Shuiming		CN	Anhui	31.033	119.148	0
+Shuimogou		CN	Xinjiang	43.836	87.655	0
+Shuinan		CN	Fujian	26.725	117.795	0
+Shuinan		CN	Guangdong	23.302	112.369	0
+Shuinan		CN	Jiangxi	26.958	115.301	0
+Shuinanxu		CN	Jiangxi	26.836	116.486	0
+Shuining		CN	Jiangsu	32.143	118.562	0
+Shuiping		CN	Hubei	32.305	109.811	0
+Shuiqian		CN	Fujian	26.467	116.743	0
+Shuiquan		CN	Gansu	33.811	105.723	0
+Shuiquan		CN	Inner Mongolia	45.495	121.814	0
+Shuishaping		CN	Hunan	29.378	109.555	0
+Shuishiying		CN	Heilongjiang	47.248	123.990	0
+Shuitai		CN	Guangdong	22.619	112.468	0
+Shuitian		CN	Jiangxi	27.422	115.148	0
+Shuitianba		CN	Hubei	31.059	110.677	0
+Shuitianba		CN	Hunan	29.453	109.721	0
+Shuitianhe		CN	Hunan	28.532	109.584	0
+Shuitianzhai		CN	Yunnan	27.764	105.252	0
+Shuitianzhuang		CN	Hunan	28.052	110.812	0
+Shuiting		CN	Zhejiang	29.179	119.273	0
+Shuitou		CN	Guangdong	23.886	113.652	0
+Shuitou		CN	Shanxi	36.973	111.209	0
+Shuixi		CN	Jiangxi	27.823	115.030	0
+Shuiyang		CN	Anhui	31.230	118.789	0
+Shuiyang		CN	Jiangsu	31.662	119.034	0
+Shuiyao		CN	Shanxi	39.906	112.881	0
+Shuiyin		CN	Hunan	28.577	109.636	0
+Shuiying		CN	Yunnan	27.810	104.798	0
+Shuiyuan		CN	Fujian	27.158	118.740	0
+Shuiyuan		CN	Jiangxi	25.126	115.638	0
+Shuiyuan		CN	Jiangxi	28.999	114.035	0
+Shuiyuan		CN	Liaoning	40.806	122.148	0
+Shuiyuesi		CN	Hubei	31.239	111.014	0
+Shuizhai		CN	Henan	33.622	113.543	0
+Shuizhulin		CN	Yunnan	27.944	103.674	0
+Shule		CN	Xinjiang	39.401	76.053	0
+Shulhynka		UA	Luhansk	49.143	38.923	0
+Shulinzhao		CN	Inner Mongolia	40.393	110.027	0
+Shumanay Shahri		UZ	Karakalpakstan	42.634	58.931	0
+Shumugou		CN	Inner Mongolia	46.167	120.800	0
+Shunchang		CN	Fujian	26.797	117.805	0
+Shunde		CN	Guangdong	22.801	113.292	0
+Shunfeng		CN	Jiangxi	26.189	115.029	0
+Shunhe		CN	Henan	34.801	114.366	0
+Shunhe		CN	Hubei	31.302	114.828	0
+Shunhua		CN	Gansu	38.469	100.714	0
+Shunling		CN	Hunan	25.592	111.930	0
+Shunping		CN	Hebei	38.844	115.133	0
+Shuntian		CN	Guangdong	24.103	114.763	0
+Shunyang		CN	Fujian	27.095	118.588	0
+Shuofang		CN	Jiangsu	31.489	120.440	0
+Shuqiao		CN	Zhejiang	28.428	120.063	0
+Shuren		CN	Heilongjiang	47.161	126.220	0
+Shushufindi		EC	Sucumbíos	-0.186	-76.645	0
+Shuyuan		CN	Heilongjiang	47.335	130.270	0
+Shuyuan		CN	Hubei	30.921	113.901	0
+Shuyuan		CN	Shanghai	30.931	121.860	0
+Shuyuan Zhen		CN	Shanghai	30.932	121.860	0
+Shuyūkh Taḩtānī		SY	Aleppo	36.751	38.077	0
+Shuzi		CN	Guangdong	21.545	111.223	0
+Shvaikivka		UA	Zhytomyr Oblast	49.994	28.511	0
+Shwāk		AF	Paktia	33.424	69.377	0
+Shyroke		UA	Zaporizhzhia	47.912	34.903	0
+Shyrokyi		UA	Luhansk	48.831	39.636	0
+Shëngjergj		AL	Tirana	41.183	19.533	0
+Shëngjin		AL	Lezhë County	41.926	20.188	0
+Shënkoll		AL	Lezhë County	41.691	19.653	0
+Shënmëri		AL	Kukës County	42.104	20.238	0
+Shērwānī-ye Bālā		AF	Kapisa	35.015	69.599	0
+Shīn		SY	Homs	34.779	36.424	0
+Shīr Gāh		IR	Māzandarān	36.299	52.890	0
+Shŭrobod		TJ	Khatlon Province	37.841	70.049	0
+S̲h̲ēwah		AF	Nangarhar	34.572	70.589	0

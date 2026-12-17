@@ -1,0 +1,34 @@
+Kyiv	qyyb	UA	Kyiv City	50.455	30.524	2952
+Quito	qytw	EC	Pichincha	-0.230	-78.525	2782
+Kyoto	qywtw	JP	Kyoto	35.021	135.754	1464
+Kayseri	qysry	TR	Kayseri	38.732	35.485	1452
+Kayseri	qysryh	TR	Kayseri	38.732	35.485	1452
+Kayseri	qysryt	TR	Kayseri	38.732	35.485	1452
+Kayseri	qyysry	TR	Kayseri	38.732	35.485	1452
+Chisinau	qysynb	MD	Chișinău Municipality	47.009	28.859	636
+Chisinau	qysynyʼww	MD	Chișinău Municipality	47.009	28.859	636
+Kikwit	qyqbyt	CD	Kwilu	-5.041	18.816	509
+Kirov	qyrwb	RU	Kirov Oblast	58.598	49.658	507
+Kyzylorda	Qysylorda	KZ	Kyzylorda	44.853	65.509	355
+Kyzylorda	Qyzylorda	KZ	Kyzylorda	44.853	65.509	355
+Kyzylorda	qyzyl arda	KZ	Kyzylorda	44.853	65.509	355
+Kyzylorda	qyzylwrda	KZ	Kyzylorda	44.853	65.509	355
+Quilmes	qylms	AR	Buenos Aires	-34.721	-58.255	262
+Kitchener	qyznr	CA	Ontario	43.425	-80.511	257
+Kiel	qyl	DE	Schleswig-Holstein	54.321	10.135	253
+Kigoma	qygwmh	TZ	Kigoma	-4.877	29.627	232
+Kropyvnytskyi	qyrwbw	UA	Kirovohrad	48.508	32.266	220
+Kropyvnytskyi	qyrwbwgrd	UA	Kirovohrad	48.508	32.266	220
+Petropavl	Qyzyljar	KZ	North Kazakhstan	54.873	69.151	201
+Kielce	qyylzh	PL	Świętokrzyskie	50.870	20.628	192
+Cape Coral	qyyp qwrl	US	Florida	26.563	-81.950	175
+Cairns	qyyrns	AU	Queensland	-16.924	145.766	153
+Cambridge	qyymbrydg'	GB	England	52.200	0.117	146
+Kimberley	qymbrly	ZA	Northern Cape	-28.732	24.762	142
+Kairouan	qyrwan	TN	Kairouan	35.678	10.096	139
+Kislovodsk	qyslwbwdsq	RU	Stavropol Kray	43.913	42.721	133
+Quibdó	qybdw	CO	Chocó	5.692	-76.658	129
+Kyzyl	qyzyl	RU	Republic of Tyva	51.711	94.438	117
+Cambridge	qyymbrydg'	US	Massachusetts	42.375	-71.106	110
+Kissimmee	qysymy	US	Florida	28.305	-81.417	69
+Kingisepp	qyngysp	RU	Leningradskaya Oblast'	59.376	28.614	51

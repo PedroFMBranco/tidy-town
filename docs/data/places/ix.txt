@@ -1,0 +1,92 @@
+Iztapalapa	Ixtapalapa	MX	Mexico City	19.355	-99.062	1835
+Iztacalco	Ixtacalco	MX	Mexico City	19.395	-99.098	384
+Ixtapaluca		MX	México	19.313	-98.884	322
+Ixelles		BE	Brussels Capital	50.833	4.367	87
+Ixelles	Ixelles - Elsene	BE	Brussels Capital	50.833	4.367	87
+Ishim	Ixim	RU	Tyumen Oblast	56.113	69.487	68
+Ixtapa-Zihuatanejo		MX	Guerrero	17.643	-101.552	67
+Paris 09 Opéra	IXe	FR	Île-de-France	48.872	2.340	57
+Ixmiquilpan		MX	Hidalgo	20.484	-99.218	35
+Ixtapa		MX	Jalisco	20.716	-105.205	29
+Ixtaczoquitlán		MX	Veracruz	18.854	-97.062	26
+Ixtepec		MX	Oaxaca	16.561	-95.104	25
+Ixtlán del Río		MX	Nayarit	21.035	-104.369	23
+Ixtapan de la Sal		MX	México	18.845	-99.676	18
+Ixopo		ZA	KwaZulu-Natal	-30.150	30.083	15
+Ixhuatlán del Sureste		MX	Veracruz	18.021	-94.389	10
+Ixtapa		MX	Guerrero	17.668	-101.642	9
+Ixtlahuaca de Rayón		MX	México	19.569	-99.767	7
+Ixtenco		MX	Tlaxcala	19.251	-97.894	7
+Ixhuatlán del Café		MX	Veracruz	19.051	-96.984	7
+Ixtlahuacán del Río		MX	Jalisco	20.864	-103.239	6
+Ixtlahuacán de los Membrillos		MX	Jalisco	20.349	-103.192	6
+Ixtapa		MX	Chiapas	16.803	-92.905	6
+Ixiamas		BO	La Paz Department	-13.768	-68.128	6
+Ixhuatlancillo		MX	Veracruz	18.898	-97.149	5
+Ixtacomitán		MX	Chiapas	17.431	-93.097	5
+Ixtlán de los Hervores		MX	Michoacán	20.168	-102.394	5
+Ixcatepec		MX	Veracruz	21.237	-98.006	4
+Ixtapa		MX	Puebla	18.716	-97.459	4
+Ixil		MX	Yucatán	21.154	-89.482	4
+Ixtahuacán		GT	Huehuetenango	15.417	-91.769	4
+Ixhuatán		MX	Chiapas	17.293	-93.008	4
+Ixtlahuaca de Cuauhtémoc		MX	México	19.881	-98.860	3
+Ixtepec		MX	Puebla	20.025	-97.646	3
+Ixtlahuaca Barrio		MX	Puebla	19.839	-98.014	3
+Ixtlán de Juárez		MX	Oaxaca	17.332	-96.488	3
+Ixtlahuacán		MX	Colima	19.001	-103.737	3
+Ixhuacán de los Reyes		MX	Veracruz	19.355	-97.118	3
+Ixcateopan de Cuauhtémoc		MX	Guerrero	18.501	-99.791	3
+Ixworth		GB	England	52.299	0.834	2
+Ixchiguán		GT	San Marcos	15.164	-91.933	2
+Ixcuinquitlapilco		MX	Hidalgo	20.111	-98.939	2
+Ixhuapán		MX	Veracruz	18.176	-94.799	2
+Ixcatlán		MX	Hidalgo	21.082	-98.534	2
+Ixonia		US	Wisconsin	43.144	-88.597	2
+Ixticpan		MX	Puebla	19.814	-97.345	2
+Ixtapa de la Concepción		MX	Nayarit	21.307	-105.157	2
+Ixcateopan		MX	Guerrero	17.618	-98.516	1
+Ixpila		MX	Veracruz	19.120	-96.964	1
+Ixtacapa el Chico		MX	Veracruz	18.490	-96.743	1
+Ixcatla		MX	Guerrero	17.422	-98.999	1
+Ixhuapan		MX	Veracruz	18.013	-94.877	1
+Ixcamilpa		MX	Puebla	18.028	-98.696	1
+Ixtlilco el Chico		MX	Morelos	18.558	-98.847	1
+Ixcapa		MX	Oaxaca	16.545	-98.145	1
+Ixtahuiata (La Legua)		MX	Puebla	19.844	-97.336	1
+Ixhuatlán de Madero		MX	Veracruz	20.689	-98.012	1
+Ixtapangajoya		MX	Chiapas	17.498	-93.002	1
+Ixtlahuaco		MX	Hidalgo	20.886	-98.704	1
+Ixcatla		MX	Veracruz	19.075	-96.919	1
+Ixtlahuaca		MX	Puebla	19.823	-97.335	1
+Ixtolco de Morelos		MX	Puebla	19.906	-97.818	1
+Ixcapantla		MX	Veracruz	19.025	-96.970	1
+Ixtla		MX	Guanajuato	20.653	-100.589	1
+Ixtapan del Oro		MX	México	19.262	-100.264	1
+Ixcanelco		MX	Veracruz	21.139	-98.195	1
+Ixtaczoquico		MX	Hidalgo	20.910	-98.264	1
+Ixteamel		MX	San Luis Potosí	21.283	-98.797	1
+Ixtlapalaco		MX	San Luis Potosí	21.268	-98.768	1
+Ixtagapa		MX	Veracruz	18.055	-94.940	1
+Ixpuichiapan		MX	México	18.933	-99.587	1
+Ixtayuca (San Nicolás)		MX	Veracruz	19.061	-97.078	1
+Ixtlahuaca		MX	México	19.738	-98.877	1
+Ixcatepec		MX	Morelos	18.978	-99.076	1
+Ixcotla		MX	Tlaxcala	19.424	-98.317	1
+Ixtlahuaca de Villada		MX	México	18.919	-99.808	1
+Ixcacuatitla		MX	Veracruz	20.908	-98.023	1
+Ixcapuzalco		MX	Guerrero	18.512	-99.887	1
+Ixtololoya		MX	Puebla	20.524	-97.965	1
+Ixpantepec Nieves		MX	Oaxaca	17.506	-98.043	1
+Ixtacuaco		MX	Veracruz	20.054	-97.091	1
+Ixtlahuaca		MX	Tlaxcala	19.317	-98.142	1
+Ixtlapala		MX	Hidalgo	21.019	-98.722	1
+Ixtapilla		MX	Chiapas	16.364	-92.431	1
+Ixtla (Ixtla Santiago)		MX	San Luis Potosí	21.202	-98.855	1
+Ixcotitlán		MX	Hidalgo	20.756	-98.530	1
+Ixcatépec		MX	Hidalgo	21.101	-98.519	1
+Ixcuicuila		MX	Hidalgo	20.962	-98.844	1
+Ixtahuata		MX	Puebla	20.023	-97.508	1
+Ixmatlaco		MX	Puebla	19.716	-97.549	1
+Ixcatlán		MX	Oaxaca	17.853	-97.193	1
+Ixtacamaxtitlán		MX	Puebla	19.624	-97.815	0

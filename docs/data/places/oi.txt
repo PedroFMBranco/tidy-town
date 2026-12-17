@@ -1,0 +1,74 @@
+Weinan	Oi-nang	CN	Shaanxi	34.504	109.509	1199
+Oyo	Oio	NG	Oyo State	7.854	3.932	736
+Ōita		JP	Oita	33.233	131.600	478
+Ōita	Oita-shi	JP	Oita	33.233	131.600	478
+Ōita	Oitashi	JP	Oita	33.233	131.600	478
+Ōita	oita si	JP	Oita	33.233	131.600	478
+Osh	Oix	KG	Osh Region	40.528	72.799	322
+Kariega	oitenhahe	ZA	Eastern Cape	-33.756	25.401	291
+Hyosha	Oicha	CD	North Kivu	0.698	29.519	75
+Hyosha	Oisha	CD	North Kivu	0.698	29.519	75
+Oyem	oiemu	GA	Woleu-Ntem	1.599	11.579	73
+Gorno-Altaysk	Oirat-Tura	RU	Altai	51.961	85.919	63
+Gorno-Altaysk	Oirot-Tura	RU	Altai	51.961	85.919	63
+Ōi		JP	Saitama	35.851	139.520	51
+Ōi	Oi-machi	JP	Saitama	35.851	139.520	51
+Ōizumi-gakuenchō		JP	Tokyo	35.765	139.589	35
+Oildale		US	California	35.420	-119.020	33
+Ōiso		JP	Kanagawa	35.316	139.316	33
+Oiapoque		BR	Amapá	3.843	-51.835	27
+Oisterwijk		NL	North Brabant	51.579	5.189	26
+Ōizumimachi		JP	Tokyo	35.765	139.602	22
+Oi Man Estate		HK	Kowloon City	22.312	114.179	17
+Oissel-sur-Seine		FR	Normandy	49.333	1.094	11
+Oignies		FR	Hauts-de-France	50.463	2.994	11
+Oirschot		NL	North Brabant	51.505	5.314	10
+Oil City		US	Pennsylvania	41.434	-79.706	10
+Oituz		RO	Bacău County	46.200	26.617	10
+Oi Tung Estate		HK	Eastern District	22.282	114.228	9
+Oinām		IN	Manipur	24.689	93.813	7
+Oiã		PT	Aveiro	40.543	-8.539	7
+Ōishida		JP	Yamagata	38.597	140.374	7
+Oinófyta		GR	Central Greece	38.312	23.640	4
+Oiba		CO	Santander Department	6.264	-73.299	4
+Oinacu		RO	Giurgiu County	43.950	26.017	4
+Oítilon		GR	Peloponnese	36.706	22.390	4
+Oirsbeek		NL	Limburg	50.951	5.908	4
+Oion / Oyón		ES	Basque Country	42.506	-2.436	3
+Oichalía		GR	Thessaly	39.608	21.980	3
+Oikawa		JP	Fukushima	37.572	139.888	3
+Oistins		BB	Christ Church	13.071	-59.546	2
+Oissery		FR	Île-de-France	49.070	2.818	2
+Oimbra		ES	Galicia	41.886	-7.472	2
+Oitti		FI	Kanta-Häme	60.783	25.033	2
+Oisquercq		BE	Wallonia	50.670	4.220	2
+Oisemont		FR	Hauts-de-France	49.956	1.767	1
+Oisy-le-Verger		FR	Hauts-de-France	50.250	3.123	1
+Oirlo		NL	Limburg	51.512	6.037	1
+Oinville-sur-Montcient		FR	Île-de-France	49.027	1.849	1
+Oisseau		FR	Pays de la Loire	48.357	-0.671	1
+Oía		GR	South Aegean	36.463	25.376	1
+Oilton		US	Oklahoma	36.085	-96.584	1
+Oil City		US	Louisiana	32.744	-93.972	1
+Oiron		FR	New Aquitaine	46.951	-0.082	1
+Oiry		FR	Grand Est	49.024	4.052	1
+Oiejdea		RO	Alba County	46.158	23.634	1
+Oignies-en-Thiérache		BE	Wallonia	50.023	4.639	1
+Oinoússes		GR	North Aegean	38.515	26.222	1
+Oizé		FR	Pays de la Loire	47.810	0.104	1
+Oizon		FR	Centre-Val de Loire	47.476	2.513	1
+Oijen		NL	North Brabant	51.824	5.503	1
+Oisseau-le-Petit		FR	Pays de la Loire	48.348	0.086	1
+Oil Springs		CA	Ontario	42.783	-82.117	1
+Oidor		PE	Tumbes	-3.722	-80.459	1
+Oituz		RO	Constanța County	44.330	28.523	1
+Oizy		BE	Wallonia	49.893	5.007	1
+Oingt		FR	Auvergne-Rhône-Alpes	45.949	4.583	1
+Oinoússa		GR	Central Macedonia	41.102	23.626	1
+Oicatá		CO	Boyacá	5.595	-73.308	0
+Oitz		ES	Navarre	43.117	-1.683	0
+Oia		ES	Galicia	42.000	-8.867	0
+Oibioin		ID	East Nusa Tenggara	-10.217	123.822	0
+Oinao		ID	West Nusa Tenggara	-8.577	118.827	0
+Oinlasi		ID	East Nusa Tenggara	-9.850	124.574	0
+Oitui		ID	West Nusa Tenggara	-8.333	118.978	0

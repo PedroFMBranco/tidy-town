@@ -1,0 +1,38 @@
+Zagreb	zghrb	HR	Zagreb	45.814	15.978	664
+Zgierz		PL	Łódź Voivodeship	51.856	19.406	58
+Zgierz	Zgeza	PL	Łódź Voivodeship	51.856	19.406	58
+Zgierz	Zgezas	PL	Łódź Voivodeship	51.856	19.406	58
+Zgierz	Zgezh	PL	Łódź Voivodeship	51.856	19.406	58
+Zgierz	Zgjezh	PL	Łódź Voivodeship	51.856	19.406	58
+Zgierz	zgyyz	PL	Łódź Voivodeship	51.856	19.406	58
+Görlitz	Zgorjelc	DE	Saxony	51.155	14.989	58
+Zgorzelec		PL	Lower Silesia	51.149	15.008	33
+Žďár nad Sázavou	Zgar nad Sazavou	CZ	Vysocina	49.563	15.939	20
+Zgorzelisko		PL	Lower Silesia	51.138	17.134	12
+Zgornji Duplek		SI	Municipality of Duplek	46.514	15.721	2
+Zgłobień		PL	Subcarpathia	50.013	21.855	2
+Zgornje Bitnje		SI	Urban Municipality of Kranj	46.220	14.337	1
+Zgornje Pirniče		SI	Municipality of Medvode	46.143	14.432	1
+Zgornja Polskava		SI	Municipality of Slovenska Bistrica	46.426	15.612	1
+Žďár	Zgar	CZ	Central Bohemia	50.544	15.080	1
+Zgornje Škofije		SI	Urban Municipality of Koper	45.566	13.799	1
+Zgornje Poljčane		SI	Municipality of Poljčane	46.303	15.582	1
+Zgornja Hajdina		SI	Hajdina	46.406	15.838	1
+Žďárná	Zgarna	CZ	South Moravian	49.469	16.759	1
+Zgornja Velka		SI	Municipality of Šentilj	46.675	15.769	1
+Zgornja Besnica		SI	Urban Municipality of Kranj	46.267	14.283	1
+Zgornji Brnik		SI	Municipality of Cerklje na Gorenjskem	46.239	14.484	1
+Zgornje Hoče		SI	Municipality of Hoče–Slivnica	46.492	15.623	1
+Zgërbonjë		AL	Berat County	40.586	20.087	1
+Žďár nad Metují	Zgar nad Metuji	CZ	Hradec Králové Region	50.540	16.214	1
+Zgripcești		RO	Arges	44.938	25.077	1
+Zgornja Voličina		SI	Municipality of Duplek	46.533	15.783	1
+Zgornje Partinje		SI	Municipality of Sveti Jurij v Slovenskih Goricah	46.596	15.759	1
+Zgornje Jezersko		SI	Municipality of Jezersko	46.394	14.507	1
+Zgornja Bistrica		SI	Municipality of Slovenska Bistrica	46.399	15.542	1
+Žďárky	Zgarky	CZ	Hradec Králové Region	50.468	16.227	1
+Zgornja Kungota		SI	Municipality of Kungota	46.639	15.615	1
+Zgornja Ščavnica		SI	Municipality of Sveta Ana	46.657	15.841	1
+Zgornje Duplje		SI	Municipality of Naklo	46.307	14.291	1
+Zgornje Gorje		SI	Gorje	46.380	14.069	0
+Zghartā		LB	North Lebanon	34.397	35.895	0

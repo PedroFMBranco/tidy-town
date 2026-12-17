@@ -1,0 +1,92 @@
+Khartoum	aaalkhrtwm	SD	Khartoum	15.552	32.532	1975
+Accra	Aakra	GH	Greater Accra	5.556	-0.197	1963
+Amritsar	aamritsar	IN	Punjab	31.622	74.875	1159
+Ottawa	AA¬²±	CA	Ontario	45.411	-75.698	1017
+Al Aḩmadī	aalaahmadi	KW	Al Aḩmadī	29.077	48.084	637
+Ardabīl	aardibyl	IR	Ardabil Province	38.250	48.293	411
+Doha	aaldawhat	QA	Baladiyat ad Dawhah	25.285	51.531	345
+Annaba	Aanavaen	DZ	Annaba	36.900	7.767	343
+Århus	Aarhus	DK	Central Jutland	56.157	10.211	285
+Petrozavodsk	Äänislinna	RU	Karelia	61.785	34.347	279
+Aachen		DE	North Rhine-Westphalia	50.777	6.083	265
+Aachen	Aakhen	DE	North Rhine-Westphalia	50.777	6.083	265
+Aachen	Aaxen	DE	North Rhine-Westphalia	50.777	6.083	265
+Aachen	aakheni	DE	North Rhine-Westphalia	50.777	6.083	265
+Gorgān	aastir abad	IR	Golestan	36.843	54.444	245
+Laayoune	Aaium	EH		27.142	-13.188	196
+Laayoune	Aaiun	EH		27.142	-13.188	196
+Al Muharraq	aalmuharaq	BH	Muharraq	26.257	50.612	177
+As Sālimīyah	aalsaalimiat	KW	Hawalli	29.334	48.076	148
+Manama	aalmanamat	BH	Manama	26.228	50.586	147
+Aalborg		DK	North Denmark	57.048	9.919	143
+Aalborg	aalabaraga	DK	North Denmark	57.048	9.919	143
+Aley	Aaley	LB	Mount Lebanon	33.805	35.600	130
+Ağrı	Aari	TR	Ağrı	39.715	43.040	124
+Behshahr	aashraf	IR	Māzandarān	36.692	53.553	95
+Al Farwānīyah	aalfarwaniat	KW	Al Farwaniyah	29.277	47.959	87
+Aalst		BE	Flanders	50.936	4.035	78
+Aïn Temouchent	aa'ina temausenta	DZ	Aïn Témouchent	35.297	-1.140	71
+Aïn Temouchent	aaina temosenta	DZ	Aïn Témouchent	35.297	-1.140	71
+Al Faḩāḩīl	aalfuhayhil	KW	Al Aḩmadī	29.082	48.130	68
+Aalen		DE	Baden-Wurttemberg	48.838	10.093	67
+Aalen	aaleni	DE	Baden-Wurttemberg	48.838	10.093	67
+I‘zāz	Aazaz	SY	Aleppo	36.587	37.047	66
+Al Manşūrah	aalmansurat	QA	Baladiyat ad Dawhah	25.268	51.532	65
+Ābyek	aabyik sufla	IR	Qazvin Province	36.040	50.531	60
+Kuwait City	aalkuayt	KW	Al Asimah	29.367	47.974	60
+Ar Rumaythīyah	aalrumaythiat	KW	Hawalli	29.312	48.074	58
+Borūjen	aamrwjan	IR	Chaharmahal and Bakhtiari	31.965	51.287	57
+Aïn Defla	aa'ina dephala	DZ	Aïn Defla	36.264	1.968	55
+Aïn Defla	aaina dephala	DZ	Aïn Defla	36.264	1.968	55
+Ålesund	Aalesund	NO	Møre og Romsdal	62.472	6.155	53
+Ar Riqqah	aalriqat	KW	Al Aḩmadī	29.146	48.095	52
+Anju	Aanshu	KP	South Pyongan	39.618	125.665	50
+Aarsâl		LB	Baalbek-Hermel Governorate	34.179	36.421	50
+‘Ayn al ‘Arab	Aarab Peunar	SY	Aleppo	36.891	38.353	50
+Aarschot		BE	Flanders	50.987	4.837	28
+Aarau		CH	Aargau	47.393	8.044	22
+Aalten		NL	Gelderland	51.925	6.581	19
+Aalter		BE	Flanders	51.090	3.447	19
+Äänekoski		FI	Central Finland	62.600	25.733	18
+Aabenraa		DK	South Denmark	55.044	9.417	16
+Aartselaar		BE	Flanders	51.134	4.387	14
+Aalsmeer		NL	North Holland	52.259	4.760	14
+Aalanden		NL	Overijssel	52.533	6.101	13
+Aajaltoûn		LB	Mount Lebanon	33.965	35.683	10
+Aars		DK	North Denmark	56.804	9.514	8
+Aadorf		CH	Thurgau	47.492	8.901	8
+Aarburg		CH	Aargau	47.321	7.900	7
+Aaïtanît		LB	Bekaa	33.561	35.670	7
+Aamadi		IN	Chhattisgarh	20.771	81.490	7
+Aalburg		NL	North Brabant	51.755	5.132	7
+Aachar Leak		KH	Kampong Thom	12.726	104.894	6
+Aarle-Rixtel		NL	North Brabant	51.510	5.638	5
+Aartrijke		BE	Flanders	51.119	3.091	5
+Aarwangen		CH	Bern	47.238	7.769	4
+Aanislag		PH	Bicol Region	13.075	123.703	4
+Aarberg		CH	Bern	47.044	7.276	4
+Aalst		NL	North Brabant	51.397	5.478	3
+Aasiaat		GL	Qeqertalik	68.709	-52.864	3
+Aarsele		BE	Flanders	50.997	3.420	3
+Aalbeke		BE	Flanders	50.778	3.230	3
+Aanjar		LB	Bekaa	33.728	35.931	2
+Aach		DE	Baden-Wurttemberg	47.842	8.854	2
+Aaigem		BE	Flanders	50.889	3.937	2
+Aardenburg		NL	Zeeland	51.273	3.447	2
+Aalden		NL	Drenthe	52.790	6.718	2
+Aalst		NL	Gelderland	51.782	5.128	2
+Aagtekerke		NL	Zeeland	51.547	3.510	1
+Aach		DE	Rheinland-Pfalz	49.783	6.600	1
+Aalma ech Chaab		LB	South Governorate	33.105	35.182	1
+Aats’i		GE	Abkhazia	43.136	40.732	1
+Aar		IN	Rajasthan	24.508	73.577	1
+Aalterbrug		BE	Flanders	51.109	3.434	1
+Aam Ghat		IN	Uttar Pradesh	26.478	83.885	1
+Aalst		BE	Flanders	50.782	5.209	1
+Ääsmäe		EE	Harjumaa	59.240	24.516	1
+Aaronsburg		US	Pennsylvania	40.900	-77.453	1
+Aakkula		FI	Pirkanmaa	61.483	23.838	1
+Aalsmeerderbrug		NL	North Holland	52.274	4.750	1
+Aagtdorp		NL	North Holland	52.690	4.704	1
+Aasbüttel		DE	Schleswig-Holstein	54.067	9.442	0
+Aas		NO	Trøndelag	63.050	11.650	0

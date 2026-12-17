@@ -1,0 +1,75 @@
+Dakar	Ndakaaru	SN	Dakar	14.694	-17.444	2647
+Damascus	Ndamako	SY	Damascus Governorate	33.510	36.291	1569
+N'Djamena	Ndjamena	TD	N’Djaména	12.107	15.044	1360
+N'Djamena	Ndjemena	TD	N’Djaména	12.107	15.044	1360
+N'Djamena	Ndzamena	TD	N’Djaména	12.107	15.044	1360
+N'Djamena	Ndzhamena	TD	N’Djaména	12.107	15.044	1360
+Ndola		ZM	Copperbelt	-12.959	28.637	628
+Ndola	ndora	ZM	Copperbelt	-12.959	28.637	628
+Ndola	ndwla	ZM	Copperbelt	-12.959	28.637	628
+Oaxaca	Ndua	MX	Oaxaca	17.060	-96.725	255
+Saint-Louis	Ndar	SN	Saint-Louis	16.018	-16.490	254
+Njeru	Ndzheru	UG	Central Region	0.442	33.179	201
+N'dalatando	Ndalatanda	AO	Cuanza Norte	-9.298	14.912	162
+N'dalatando	Ndalatando	AO	Cuanza Norte	-9.298	14.912	162
+N'dalatando	ndalatandw	AO	Cuanza Norte	-9.298	14.912	162
+N'dalatando	ndaratando	AO	Cuanza Norte	-9.298	14.912	162
+Ndera		RW	Kigali	-1.950	30.170	42
+Ndop		CM	North-West	5.988	10.439	40
+Ndouci		CI	Lagunes District	5.864	-4.761	35
+Ndibène Dahra		SN	Louga	15.334	-15.477	33
+Ndélé		CF	Bamingui-Bangoran	8.411	20.647	27
+Ndali		BJ	Borgou	9.864	2.721	23
+Ndiyona		NA	Kavango East	-18.039	20.701	21
+Ndioum		SN	Saint-Louis	16.513	-14.647	20
+Ndevana		ZA	Eastern Cape	-32.908	27.510	18
+Ndungu		TZ	Kilimanjaro	-4.367	38.050	15
+Ndago		TZ	Singida	-4.600	34.350	13
+Ndofane		SN	Kaolack	13.917	-15.933	13
+Ndiago		MR	Trarza	16.168	-16.510	8
+Ndjolé		GA	Moyen-Ogooué	-0.178	10.765	8
+Ndikiniméki		CM	Centre	4.767	10.833	8
+Ndiagne		SN	Louga	15.409	-16.071	7
+Ndendé		GA	Ngouni	-2.401	11.358	7
+Ndiamakouta		SN	Sédhiou	13.317	-15.633	7
+Ndjemin		CI	Abidjan Autonomous District	5.270	-4.239	7
+Ndom		CM	Littoral	4.498	9.563	5
+Ndelele		CM	East	4.041	14.925	5
+Ndroq		AL	Tirana	41.264	19.656	5
+Ndiandane		SN	Saint-Louis	16.592	-14.992	5
+Ndhiwa		KE	Homa Bay County	-0.731	34.368	5
+Ndunyu Njeru		KE	Nyandarua County	-0.546	36.562	4
+Ndori		KE	Siaya County	-0.079	34.363	4
+Ndénou		CI	Lagunes District	6.170	-5.030	3
+Ndorikro		CI	Comoé District	6.647	-4.340	3
+Ndébo		CI	Yamoussoukro	6.989	-5.279	3
+Ndrikro		CI	Sassandra-Marahoue	6.576	-5.846	2
+Ndjuakro		CI	Lacs District	7.314	-4.992	2
+Ndoukakro		CI	Lacs District	6.666	-5.152	2
+Ndayakro		CI	Lacs District	6.729	-4.553	2
+Nda Bloukro		CI	Lacs District	7.053	-4.433	2
+Nda Akissikro		CI	Lacs District	7.120	-4.806	1
+Ndindi		GA	Ngouni	-1.761	12.020	1
+Ndara		CI	Savanes District	9.458	-6.399	1
+Ndébo		CI	Vallée du Bandama District	7.696	-5.579	1
+Ndénou		CI	Yamoussoukro	6.970	-5.257	1
+Ndo Kouassikro		CI	Lacs District	7.035	-4.734	1
+Ndiorékro		CI	Lacs District	7.495	-4.287	1
+Ndri-Kwakoukro		CI	Vallée du Bandama District	8.000	-5.567	1
+Ndrikro		CI	Lacs District	7.462	-4.938	1
+Ndoniégé		CI	Denguélé District	9.563	-7.272	1
+Ndiékan		CI	Savanes District	10.070	-6.109	1
+Ndoumassi		CI	Zanzan District	7.852	-2.817	1
+Nda Kofi Yabouékro		CI	Sassandra-Marahoue	7.014	-5.567	1
+Ndakro		CI	Vallée du Bandama District	7.862	-5.557	1
+Ndouakro		CI	Vallée du Bandama District	7.796	-5.283	1
+Ndana		CI	Vallée du Bandama District	8.184	-5.042	1
+Ndola		CI	Denguélé District	9.728	-7.652	1
+Ndolé-Yébouékro		CI	Lacs District	7.163	-4.576	1
+Ndodougou		CI	Lacs District	7.663	-4.207	1
+Ndano		ID	West Nusa Tenggara	-8.496	118.541	0
+Ndeaboh		NG	Enugu State	6.034	7.568	0
+Ndewel		ID	East Nusa Tenggara	-8.584	120.049	0
+Ndona		ID	East Nusa Tenggara	-8.834	121.686	0
+Nduaria		ID	East Nusa Tenggara	-8.712	121.828	0
+Ndwedwe		ZA	KwaZulu-Natal	-29.517	30.927	0

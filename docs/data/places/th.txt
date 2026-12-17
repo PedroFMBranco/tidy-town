@@ -1,0 +1,1191 @@
+Shanghai	Thuong Hai	CN	Shanghai	31.222	121.458	24874
+Chengdu	Thanh Do	CN	Sichuan	30.667	104.067	20938
+Shenzhen	Tham Quyen	CN	Guangdong	22.546	114.068	17494
+Ho Chi Minh City	Thanh pho Ho Chi Minh	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Tianjin	Thien Tan	CN	Tianjin	39.142	117.177	13866
+Tianjin	Thien-tsin	CN	Tianjin	39.142	117.177	13866
+Tianjin	theiyn cin	CN	Tianjin	39.142	117.177	13866
+Dhaka	thaka	BD	Dhaka Division	23.710	90.407	10356
+Shenyang	Tham Duong	CN	Liaoning	41.792	123.433	9070
+New York City	Thanh pho New York	US	New York	40.714	-74.006	8804
+New York City	The Big Apple	US	New York	40.714	-74.006	8804
+Hanoi	Thang Long	VN	Hanoi	21.024	105.841	8054
+Taipei	thipe	TW	Taiwan	25.053	121.526	7872
+Qingdao	Thanh GJao	CN	Shandong	36.065	120.380	7172
+Qingdao	Thanh Đảo	CN	Shandong	36.065	120.380	7172
+Tehran	thran	IR	Tehran	35.694	51.422	7153
+Tehran	thrn	IR	Tehran	35.694	51.422	7153
+Tehran	thrwn	IR	Tehran	35.694	51.422	7153
+Shijiazhuang	Thach Gia Trang	CN	Hebei	38.041	114.479	5758
+Taiyuan	Thai Nguyen	CN	Shanxi	37.869	112.560	5305
+Taiyuan	Thai-goan-chhi	CN	Shanxi	37.869	112.560	5305
+Taiyuan	thayyu'ana	CN	Shanxi	37.869	112.560	5305
+Taiyuan	thi hywn	CN	Shanxi	37.869	112.560	5305
+Bangkok	The City of Angels	TH	Bangkok	13.754	100.501	5104
+Shiyan	Thap Yen	CN	Hubei	32.648	110.778	3460
+Durban	Thekong	ZA	KwaZulu-Natal	-29.858	31.029	3338
+Changzhou	Thuong Chau	CN	Jiangsu	31.774	119.954	3291
+Yinchuan	Thanh pho Ngan Xuyen	CN	Ningxia	38.468	106.273	2859
+Taichung	Thoi-chung-su	TW	Taiwan	24.147	120.684	2850
+Toronto	tho rxn to	CA	Ontario	43.653	-79.384	2794
+Chicago	The Windy City	US	Illinois	41.850	-87.650	2664
+Shaoxing	Thieu Hung	CN	Zhejiang	30.002	120.579	2300
+Tashkent	thach khen t	UZ	Tashkent	41.265	69.216	1978
+Tainan	Thoi-nam-su	TW	Taiwan	22.993	120.205	1857
+Tainan	thi hnan	TW	Taiwan	22.993	120.205	1857
+Thāne		IN	Maharashtra	19.197	72.964	1841
+Thāne	Thana	IN	Maharashtra	19.197	72.964	1841
+Thāne	thyn	IN	Maharashtra	19.197	72.964	1841
+Benin City	Thanh pho Benin	NG	Edo State	6.338	5.626	1782
+Qingyuan	Thanh Vien	CN	Guangdong	23.700	113.033	1738
+Taizhou	Thai Chau	CN	Jiangsu	32.491	119.908	1607
+Taizhou	Thai-chiu-chhi	CN	Jiangsu	32.491	119.908	1607
+Dazhou	That-chu-su	CN	Sichuan	31.211	107.463	1589
+Taizhou	Thai Chau	CN	Zhejiang	28.663	121.433	1486
+Taizhou	Thoi-chu-su	CN	Zhejiang	28.663	121.433	1486
+Changde	Thuong GJuc	CN	Hunan	29.032	111.698	1457
+Changde	Thường Đức	CN	Hunan	29.032	111.698	1457
+Daejeon	Thai-tyen	KR	Daejeon	36.350	127.385	1441
+The Bronx		US	New York	40.850	-73.866	1385
+Huế	Thanh pho Hue	VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Tbilisi	Thbilisi	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	thbi li si	GE	Tbilisi	41.691	44.834	1331
+Luohe	Thap Ha	CN	Henan	33.574	114.033	1295
+Da Nang	Thanh Thai Phien	VN	Da Nang City	16.068	108.221	1276
+Shangrao	Thuong Nhieu	CN	Jiangxi	28.452	117.943	1116
+Shaoguan	Thieu Quan	CN	Guangdong	24.800	113.583	1028
+Chengde	Thua GJuc	CN	Hebei	40.952	117.959	920
+Chengde	Thừa Đức	CN	Hebei	40.952	117.959	920
+Teresina	Theresina	BR	Piauí	-5.089	-42.802	871
+Teresina	Therezina	BR	Piauí	-5.089	-42.802	871
+Thanh Hóa		VN	Thanh Hóa Province	19.800	105.767	850
+Thanh Hóa	Than Hoa	VN	Thanh Hóa Province	19.800	105.767	850
+Thanh Hóa	thanha ho'a	VN	Thanh Hóa Province	19.800	105.767	850
+Thanh Hóa	thantha hoya	VN	Thanh Hóa Province	19.800	105.767	850
+Thiruvananthapuram		IN	Kerala	8.486	76.949	788
+Thiruvananthapuram	thyrwfananthabwram	IN	Kerala	8.486	76.949	788
+Erzurum	Theodosiopolis	TR	Erzurum	39.909	41.277	768
+Erzurum	Theodosioupoli	TR	Erzurum	39.909	41.277	768
+Erzurum	Theodosioupolis	TR	Erzurum	39.909	41.277	768
+Shaoyang	Thieu Duong	CN	Hunan	27.238	111.462	753
+Denver	The Mexican Diggings	US	Colorado	39.739	-104.985	729
+Denver	The Spanish Diggings	US	Colorado	39.739	-104.985	729
+Cheonan	Thien-on-su	KR	Chungcheongnam-do	36.806	127.152	659
+Cheonan	Thyen-an	KR	Chungcheongnam-do	36.806	127.152	659
+Portland	The City of Roses	US	Oregon	45.523	-122.676	653
+Detroit	The D	US	Michigan	42.331	-83.046	646
+Thuận An		VN	Ho Chi Minh City (HCMC)	10.924	106.714	589
+Dortmund	Throtmenni	DE	North Rhine-Westphalia	51.515	7.466	588
+Albuquerque	The Duke City	US	New Mexico	35.084	-106.651	565
+Bình Thạnh	Thạnh	VN	Ho Chi Minh City (HCMC)	10.811	106.706	552
+Mirpur Model Thana	Thana	BD	Dhaka Division	23.809	90.361	547
+Tucson	thu sxn	US	Arizona	32.222	-110.926	543
+Québec	Thanh pho Quebec	CA	Quebec	46.812	-71.215	532
+Cangzhou	Thuong Chau	CN	Hebei	38.311	116.853	528
+Van	Thospia	TR	Van	38.495	43.383	525
+Thủ Đức		VN	Ho Chi Minh City (HCMC)	10.849	106.772	525
+Thủ Đức	Thu GJuc	VN	Ho Chi Minh City (HCMC)	10.849	106.772	525
+Thembisa		ZA	Gauteng	-25.996	28.227	512
+Tonghua	Thong Hoa	CN	Jilin	41.720	125.926	510
+Tonghua	Thong-hoa-chhi	CN	Jilin	41.720	125.926	510
+Duisburg	Thuiscoburgum	DE	North Rhine-Westphalia	51.432	6.765	504
+The Hague		NL	South Holland	52.077	4.299	474
+Bắc Giang	Thuong	VN	Bac Ninh	21.273	106.195	450
+Nam Định	Thanh Pho Nam Dinh	VN	Ninh Binh	20.434	106.177	448
+Buôn Ma Thuột	Thuột	VN	Dak Lak	12.667	108.038	434
+Tel Aviv	thel xa wif	IL	Tel Aviv	32.081	34.781	433
+Toyota	thoa yoa ta	JP	Aichi	35.083	137.150	426
+Thái Nguyên		VN	Thai Nguyen	21.594	105.848	420
+Thái Nguyên	Thanh Pho Thai Nguyen	VN	Thai Nguyen	21.594	105.848	420
+Thái Nguyên	tha'i n'guyena	VN	Thai Nguyen	21.594	105.848	420
+Thái Nguyên	tha'i naguyena	VN	Thai Nguyen	21.594	105.848	420
+Takamatsu	tha ka masu	JP	Kagawa	34.333	134.050	419
+Tirana	Theranda	AL	Tirana	41.327	19.819	418
+San Juan	The City of Saint John	PR	San Juan	18.466	-66.106	418
+Alor Setar	Thai	MY	Kedah	6.121	100.360	418
+Thoothukudi		IN	Tamil Nadu	8.767	78.134	411
+Thoothukudi	Thoothukkudi	IN	Tamil Nadu	8.767	78.134	411
+Thoothukudi	thothukkuri	IN	Tamil Nadu	8.767	78.134	411
+Tallinn	thallin n	EE	Harjumaa	59.437	24.754	394
+Toyohashi	thoa yoa ha chi	JP	Aichi	34.767	137.383	377
+Thủ Dầu Một		VN	Ho Chi Minh City (HCMC)	10.980	106.652	373
+Thủ Dầu Một	Thu Dau Mot City	VN	Ho Chi Minh City (HCMC)	10.980	106.652	373
+Thủ Dầu Một	thu da'u mata	VN	Ho Chi Minh City (HCMC)	10.980	106.652	373
+Thủ Dầu Một	thu da'u mota	VN	Ho Chi Minh City (HCMC)	10.980	106.652	373
+Thủ Dầu Một	thu seiwhmt	VN	Ho Chi Minh City (HCMC)	10.980	106.652	373
+Thủ Dầu Một	thw daw mwt	VN	Ho Chi Minh City (HCMC)	10.980	106.652	373
+Takasaki	tha ka saki	JP	Gunma	36.333	139.017	373
+New Orleans	The Big Easy	US	Louisiana	29.955	-90.075	363
+Honolulu	Than-hiong-san	US	Hawaii	21.307	-157.858	351
+Honolulu	The Big Pineapple	US	Hawaii	21.307	-157.858	351
+Tokorozawa	thoa koa roa sa wa	JP	Saitama	35.799	139.469	344
+Hoa Lư	Thanh Pho Ninh Binh	VN	Ninh Binh	20.258	105.980	319
+Thessaloníki		GR	Central Macedonia	40.641	22.935	318
+Thessaloníki	THessalonika	GR	Central Macedonia	40.641	22.935	318
+Thessaloníki	Thessalonica	GR	Central Macedonia	40.641	22.935	318
+Thessaloníki	Thessalonike	GR	Central Macedonia	40.641	22.935	318
+Thessaloníki	Thessalonique	GR	Central Macedonia	40.641	22.935	318
+Thiès		SN	Thies	14.789	-16.926	318
+Thrissur		IN	Kerala	10.517	76.217	316
+Pittsburgh	The Manor of Pittsburgh	US	Pennsylvania	40.441	-79.996	304
+Darbhanga	thr phangkh a	IN	Bihar	26.152	85.897	296
+Thanh Xuân		VN	Hanoi	20.995	105.800	293
+Thanjavur		IN	Tamil Nadu	10.785	79.139	291
+Thanjavur	Thandzavur	IN	Tamil Nadu	10.785	79.139	291
+Thanjavur	than cawu r	IN	Tamil Nadu	10.785	79.139	291
+Thanjavur	thanajabura	IN	Tamil Nadu	10.785	79.139	291
+Thanjavur	thanjabara	IN	Tamil Nadu	10.785	79.139	291
+Thanjavur	thnjfwr	IN	Tamil Nadu	10.785	79.139	291
+Sfax	Thaenae	TN	Sfax Governorate	34.741	10.760	281
+Quảng Ngãi	Thanh pho Quang Ngai	VN	Quang Ngai	15.120	108.792	278
+Khomeynī Shahr	Three Castles	IR	Isfahan	32.686	51.536	277
+Hạ Long	Thanh Pho Ha Long	VN	Quảng Ninh	20.950	107.073	270
+Hà Tĩnh	Thanh Sen	VN	Hà Tĩnh Province	18.343	105.906	266
+Jersey City	Thanh pho Jersey	US	New Jersey	40.728	-74.078	264
+Tongliao	Thong Lieu	CN	Inner Mongolia	43.612	122.265	261
+Tongliao	Thong-liau-chhi	CN	Inner Mongolia	43.612	122.265	261
+Tongliao	Thung-liau-su	CN	Inner Mongolia	43.612	122.265	261
+Stoke-on-Trent	The Potteries	GB	England	53.004	-2.185	258
+Mueang Nonthaburi	thesbal nkhr nnthburi	TH	Nonthaburi	13.861	100.515	254
+Thiès Nones		SN	Thies	14.783	-16.967	252
+Thika		KE	Nairobi County	-1.033	37.069	251
+A Coruña	The Groyne	ES	Galicia	43.371	-8.396	250
+Thị Trấn Đông Triều		VN	Quảng Ninh	21.082	106.514	249
+Thị Trấn Đông Triều	Thi Tran GJong Trieu	VN	Quảng Ninh	21.082	106.514	249
+Thuqbah		SA	Eastern Province	26.260	50.205	249
+Tehuacán	thwakan	MX	Puebla	18.464	-97.397	249
+Al ‘Āshir min Ramaḑān	Thanh pho 10th of Ramadan	EG	Sharqia	30.296	31.746	246
+Hải Dương	Thanh Pho Hai Duong	VN	Hai Phong	20.941	106.333	241
+Thành Phố Bà Rịa		VN	Ho Chi Minh City (HCMC)	10.496	107.168	235
+Thành Phố Bà Rịa	than fw ba rya	VN	Ho Chi Minh City (HCMC)	10.496	107.168	235
+Thành Phố Bà Rịa	thana pho ba ri'a	VN	Ho Chi Minh City (HCMC)	10.496	107.168	235
+Thành Phố Bà Rịa	thanh fw ba rya	VN	Ho Chi Minh City (HCMC)	10.496	107.168	235
+Thành Phố Bà Rịa	thanha pho ba riya	VN	Ho Chi Minh City (HCMC)	10.496	107.168	235
+Magugpo Poblacion	thaka m	PH	Davao Region	7.447	125.805	233
+Phan Thiết	Thiết	VN	Lam Dong	10.929	108.102	229
+Takarazuka	tha ka ra suk a	JP	Hyōgo	34.799	135.357	226
+Tilburg	thi lburk	NL	North Brabant	51.556	5.091	222
+Trondheim	THrandheimur	NO	Trøndelag	63.430	10.395	217
+Trondheim	thrx nd hem	NO	Trøndelag	63.430	10.395	217
+Salt Lake City	Thanh pho Salt Lake	US	Utah	40.761	-111.891	216
+Phan Rang-Tháp Chàm	Tháp Chàm	VN	Khanh Hoa	11.564	108.989	208
+Thanh Khê		VN	Da Nang City	16.071	108.191	201
+Lạng Sơn	Thanh Pho Lang Son	VN	Lạng Sơn Province	21.853	106.761	200
+Thuận Thanh		VN	Bac Ninh	21.046	106.079	200
+Thuận Thanh	Thanh	VN	Bac Ninh	21.046	106.079	200
+Toruń	Thorn	PL	Kujawsko-Pomorskie	53.014	18.598	197
+Toruń	Thorunium	PL	Kujawsko-Pomorskie	53.014	18.598	197
+Toruń	thx run	PL	Kujawsko-Pomorskie	53.014	18.598	197
+Ahmadpur East	thsyl ahmdpwr shrqy  pakstan	PK	Punjab	29.143	71.258	197
+Tébessa	Theveste	DZ	Tébessa	35.404	8.124	194
+Tottori-shi	tht toa ri	JP	Tottori	35.500	134.233	188
+Newport News	The New Port of the Newces	US	Virginia	36.980	-76.430	186
+Toyokawa	thoa yoa kawa	JP	Aichi	34.817	137.400	185
+Shulin	Thu Lam	TW	Taipei	24.991	121.422	180
+Thị Trấn Đại Từ		VN	Thai Nguyen	21.634	105.638	179
+Thị Trấn Đại Từ	Thi Tran GJai Tu	VN	Thai Nguyen	21.634	105.638	179
+Teresópolis	Therezopolis	BR	Rio de Janeiro	-22.417	-42.978	177
+Tomakomai	thoa ma koami	JP	Hokkaido	42.637	141.603	175
+Bang Khun Thian	Thian	TH	Bangkok	13.663	100.434	165
+Thenali		IN	Andhra Pradesh	16.243	80.640	165
+Ðông Hà	Thi Xa Dong Ha	VN	Quang Tri	16.816	107.100	164
+Trà Vinh	Thanh pho Tra Vinh	VN	Vinh Long	9.947	106.342	160
+Trà Vinh	thanh fw tra fyn	VN	Vinh Long	9.947	106.342	160
+Trà Vinh	thanha pho tra vinha	VN	Vinh Long	9.947	106.342	160
+Trà Vinh	thantha pho tra bhinaha	VN	Vinh Long	9.947	106.342	160
+Thốt Nốt		VN	Can Tho City	10.272	105.534	158
+Thốt Nốt	Tho Not	VN	Can Tho City	10.272	105.534	158
+Chom Thong	Thong	TH	Bangkok	13.677	100.484	158
+Lampang	thesbal nkhr lapang	TH	Lampang	18.292	99.493	156
+Bạc Liêu	Thanh Pho Bac Lieu	VN	Ca Mau	9.294	105.728	156
+Tuy Hòa	Thanh pho Tuy Hoa	VN	Dak Lak	13.095	109.321	156
+Tuy Hòa	Thuy Hoa	VN	Dak Lak	13.095	109.321	156
+Tema	the ma	GH	Greater Accra	5.670	-0.017	156
+Thānesar		IN	Haryana	29.973	76.832	155
+Thị Trấn Thuận Châu		VN	Sơn La Province	21.438	103.690	153
+Thị Trấn Thuận Châu	Thuan Chau	VN	Sơn La Province	21.438	103.690	153
+Tama	tha ma	JP	Tokyo	35.644	139.468	148
+Rockford	The Forest City	US	Illinois	42.271	-89.094	148
+Hòa Thành	Thành	VN	Tay Ninh	11.287	106.129	148
+Cam Ranh	Thon Cam Ranh	VN	Khanh Hoa	11.921	109.159	147
+Taishan	Thoi-san-su	CN	Guangdong	22.251	112.780	145
+Guelph	The Royal City	CA	Ontario	43.546	-80.256	144
+Teófilo Otoni	Theophilo Ottoni	BR	Minas Gerais	-17.858	-41.505	143
+Mbanza-Ngungu	Thystad	CD	Bas-Congo	-5.258	14.858	143
+Mbanza-Ngungu	Thysville	CD	Bas-Congo	-5.258	14.858	143
+Tobruk	Thubruq	LY	Al Butnan	32.090	23.954	141
+Ponce	The Pearl of the 54 uth	PR	Ponce	18.010	-66.624	137
+Dawei	thway	MM	Tanintharyi Region	14.082	98.192	137
+Phủ Lý	Thanh Pho Phu Ly	VN	Ninh Binh	20.545	105.912	137
+Ţahţā	thta	EG	Sohag	26.769	31.502	134
+Thandwe		MM	Rakhine	18.465	94.366	133
+Thornton		US	Colorado	39.868	-104.972	133
+Thornton	tharnatana	US	Colorado	39.868	-104.972	133
+Thornton	thwrntwn	US	Colorado	39.868	-104.972	133
+Surat Thani	Thani	TH	Surat Thani	9.140	99.333	132
+Surat Thani	thesbal nkhr surasʹdrthani	TH	Surat Thani	9.140	99.333	132
+Quận Đức Thịnh	Thịnh	VN		10.310	105.739	132
+Udon Thani	Thani	TH	Udon Thani	17.416	102.786	131
+Udon Thani	thesbal nkhr xudrthani	TH	Udon Thani	17.416	102.786	131
+Tychy	thi khi	PL	Silesia	50.137	18.966	130
+Pingxiang	Thi xa Bang Tuong	CN	Guangxi	22.097	106.757	130
+Thousand Oaks		US	California	34.171	-118.838	129
+Thousand Oaks	tha'ujenda oksa	US	California	34.171	-118.838	129
+Thousand Oaks	thwsnd awks	US	California	34.171	-118.838	129
+Thành phố Sông Công		VN	Thai Nguyen	21.477	105.841	128
+Nakhon Ratchasima	thesbal nkhr nkhrrachsima	TH	Nakhon Ratchasima	14.971	102.102	126
+Saint Peters	Thanet	GB	England	51.367	1.417	125
+Thaton		MM	Mon	16.919	97.370	124
+Thaton	Tha-tun	MM	Mon	16.919	97.370	124
+Thaton	Thadon	MM	Mon	16.919	97.370	124
+Ubon Ratchathani	thesbal nkhr xublrachthani	TH	Ubon Ratchathani	15.238	104.849	123
+Chơn Thành	Thanh Ghon	VN	Dong Nai	11.428	106.635	121
+Chơn Thành	Thành	VN	Dong Nai	11.428	106.635	121
+Madhyapur Thimi	Thimi	NP	Bagmati Province	27.681	85.388	120
+Thon Buri		TH	Bangkok	13.725	100.485	120
+Thon Buri	Thonhuri	TH	Bangkok	13.725	100.485	120
+Thon Buri	thnburi	TH	Bangkok	13.725	100.485	120
+Nakhon Pathom	thesbal nkhr nkhrpthm	TH	Nakhon Pathom	13.820	100.044	118
+Thung Khru		TH	Bangkok	13.628	100.510	116
+Thornhill		CA	Ontario	43.815	-79.424	115
+Wang Thonglang	Thonglang	TH	Bangkok	13.785	100.612	115
+Gorzów Wielkopolski	Thai Po-lan Thi-khi Ko-yi-fu	PL	Lubusz	52.734	15.225	115
+Bình Thủy	Thủy	VN	Can Tho City	10.074	105.740	114
+Costa Mesa	Thurin	US	California	33.641	-117.919	113
+Ciudad Guzmán	thywdad jwthman	MX	Jalisco	19.704	-103.464	112
+Thới Lai		VN	Can Tho City	10.065	105.559	110
+Talisay	tha li sey	PH	Western Visayas	10.738	122.967	109
+Thunder Bay		CA	Ontario	48.382	-89.250	109
+Thunder Bay	thandr bay	CA	Ontario	48.382	-89.250	109
+Thunder Bay	thandr by	CA	Ontario	48.382	-89.250	109
+Waterbury	The Brass City	US	Connecticut	41.558	-73.052	109
+Thohoyandou		ZA	Limpopo	-22.946	30.485	107
+Rayong	thesbal nkhr rayxng	TH	Rayong	12.681	101.258	107
+Daly City	Thanh pho Daly	US	California	37.706	-122.462	107
+Sơn La	Thanh Pho Son La	VN	Sơn La Province	21.326	103.919	106
+Hòa Bình	Thanh Pho Hoa Binh	VN	Phu Tho	20.817	105.338	105
+Tuyên Quang	Thanh Pho Tuyen Quang	VN	Tuyen Quang	21.824	105.214	105
+Toride	thoa ridea	JP	Ibaraki	35.900	140.083	105
+Nakhon Si Thammarat	Thammarat	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	thesbal nkhr nkhrsrithrrmrach	TH	Nakhon Si Thammarat	8.433	99.967	102
+South Bend	The Bend	US	Indiana	41.683	-86.250	102
+Si Maha Phot	Tha Prachumchon	TH	Prachin Buri	13.966	101.514	101
+Thākurgaon		BD	Rangpur Division	26.031	88.470	100
+Thākurgaon	Thakurgaom	BD	Rangpur Division	26.031	88.470	100
+Thākurgaon	Thakus Gaon	BD	Rangpur Division	26.031	88.470	100
+Trier	the riyr	DE	Rheinland-Pfalz	49.756	6.639	100
+Roanoke	The own	US	Virginia	37.271	-79.941	100
+Subotica	Theresiopel	RS	Vojvodina	46.100	19.667	100
+Chanthaburi	thesbal meuxng canthburi	TH	Chanthaburi	12.610	102.104	100
+Thimphu		BT	Thimphu District	27.466	89.642	99
+Thimphu	Thimbu	BT	Thimphu District	27.466	89.642	99
+Thimphu	Thimfou	BT	Thimphu District	27.466	89.642	99
+Thimphu	Thimpago	BT	Thimphu District	27.466	89.642	99
+Thimphu	Thimphou	BT	Thimphu District	27.466	89.642	99
+Thimphu	Thimpu	BT	Thimphu District	27.466	89.642	99
+Thimphu	thim phu	BT	Thimphu District	27.466	89.642	99
+Thimphu	thiphu	BT	Thimphu District	27.466	89.642	99
+Thimphu	thymphw	BT	Thimphu District	27.466	89.642	99
+Bridgetown	The Bridge Town	BB	Saint Michael	13.107	-59.620	99
+Thayetmyo		MM	Magway	19.321	95.183	98
+Thayetmyo	Thayetmo	MM	Magway	19.321	95.183	98
+Thayetmyo	Thyatmyo	MM	Magway	19.321	95.183	98
+Tha Raeng		TH	Bangkok	13.868	100.645	98
+Tellicherry	Thalassery	IN	Kerala	11.748	75.493	97
+Tellicherry	thalas'serya	IN	Kerala	11.748	75.493	97
+Ventura	The Palm City	US	California	34.278	-119.293	97
+Allinagaram	Theni Allinagaram	IN	Tamil Nadu	10.027	77.478	94
+Fall River	The Border City	US	Massachusetts	41.701	-71.155	94
+The Woodlands		US	Texas	30.158	-95.489	94
+Tübingen	thu xbing ngein	DE	Baden-Wurttemberg	48.523	9.052	92
+Phú Thọ	Thi Xa Phu Tho	VN	Phu Tho	21.400	105.222	92
+Thakhèk		LA	Khammouane Province	17.410	104.831	91
+Thakhèk	Tha Khaek	LA	Khammouane Province	17.410	104.831	91
+Thakhèk	Thakhet	LA	Khammouane Province	17.410	104.831	91
+Thakhèk	Thakhok	LA	Khammouane Province	17.410	104.831	91
+Thakhèk	thakheka	LA	Khammouane Province	17.410	104.831	91
+Thakhèk	thakhyk	LA	Khammouane Province	17.410	104.831	91
+Trenton	The Falls	US	New Jersey	40.217	-74.743	90
+Thul		PK	Sindh	28.240	68.775	89
+Thul	Thul Sind	PK	Sindh	28.240	68.775	89
+Thul	thwl	PK	Sindh	28.240	68.775	89
+Norwalk	The Bridge	US	Connecticut	41.118	-73.408	88
+Norwalk	The Great Bridge	US	Connecticut	41.118	-73.408	88
+Takayama	tha ka ya ma	JP	Gifu	36.133	137.250	88
+Al-Tabqa	Thawrah	SY	Raqqa	35.838	38.548	88
+Al-Tabqa	thwrt	SY	Raqqa	35.838	38.548	88
+Thượng Cát		VN	Hanoi	21.093	105.732	87
+Dien Bien Phu	Thien-pien-fu	VN	Điện Biên Province	21.386	103.023	85
+Akhisar	Thyatira	TR	Manisa	38.919	27.840	85
+Danbury	The Hatchery	US	Connecticut	41.395	-73.454	85
+Timbuktu	thim bak tu	ML	Tombouctou	16.773	-3.007	84
+Nakhon Sawan	thesbal nkhr nkhrswrrkh	TH	Nakhon Sawan	15.705	100.137	82
+Alahabad	Thing Mor	PK	Punjab	30.877	74.055	80
+Phuket	thesbal nkhr phuket	TH	Phuket	7.891	98.398	79
+Chiang Rai	Thanh pho Chiang Rai	TH	Chiang Rai	19.909	99.832	79
+Chiang Rai	thesbal nkhr cheiyngray	TH	Chiang Rai	19.909	99.832	79
+Thanhlyin		MM	Yangon	16.782	96.247	79
+Thawi Watthana		TH	Bangkok	13.783	100.378	76
+Thawi Watthana	thwi watʹhna	TH	Bangkok	13.783	100.378	76
+Thanh Liệt		VN	Hanoi	20.967	105.817	76
+Sakon Nakhon	Thatchoengchum	TH	Sakon Nakhon	17.161	104.147	76
+Bismarck	The Crossing	US	North Dakota	46.808	-100.784	75
+Ciudad Real	thywdad ryal	ES	Castille-La Mancha	38.986	-3.929	75
+Union City	Thanh pho Union	US	California	37.596	-122.019	74
+Virudhachalam	Thirumudhukundram	IN	Tamil Nadu	11.515	79.328	74
+Cao Bằng	Thanh Pho Cao Bang	VN	Cao Bằng Province	22.666	106.258	74
+Thaba Nchu		ZA	Free State	-29.209	26.839	73
+Thaba Nchu	Thabantsjoe	ZA	Free State	-29.209	26.839	73
+Turlock	the xr lxk	US	California	37.495	-120.847	72
+Suva Reka	Theranda	XK	Prizren	42.359	20.825	72
+Thị Trấn Mạo Khê		VN	Quảng Ninh	21.059	106.593	72
+Thenkasi		IN	Tamil Nadu	8.960	77.315	71
+Thanlyin		MM	Yangon	16.769	96.245	69
+Tripunittura	Thrippunithura	IN	Kerala	9.943	76.333	69
+Feodosiya	Theodosia	UA	Crimea	45.032	35.382	69
+Feodosiya	Theodosie	UA	Crimea	45.032	35.382	69
+Wimbledon	thennis wimbeildan	GB	England	51.422	-0.208	68
+Tomaszów Mazowiecki	Thomasovia	PL	Łódź Voivodeship	51.531	20.009	67
+Yuba City	Thanh pho Yuba	US	California	39.140	-121.617	67
+Portland	The Neck	US	Maine	43.657	-70.259	67
+Tōgane	tho nganea	JP	Chiba	35.550	140.367	66
+Thái Hòa		VN	Nghệ An Province	18.920	104.974	66
+Belize City	Thanh pho Belize	BZ	Belize District	17.500	-88.198	65
+Thành Phố Uông Bí		VN	Quảng Ninh	21.034	106.770	64
+Kanchanaburi	thesbal meuxng kaycnburi	TH	Kanchanaburi	14.004	99.548	64
+Nong Khai	thesbal meuxng hnxngkhay	TH	Nong Khai	17.878	102.742	64
+Samut Sakhon	Tha Chin	TH	Samut Sakhon	13.548	100.274	63
+Kannur	Thatta	IN	Kerala	11.868	75.358	63
+Kannur	The city of Looms and Lores	IN	Kerala	11.868	75.358	63
+Kannur	The crown of Kerala	IN	Kerala	11.868	75.358	63
+Zamora	thamora	ES	Castille and León	41.506	-5.745	62
+Songkhla	Thanh pho Songkhla	TH	Songkhla	7.199	100.595	62
+Songkhla	thesbal nkhr sngkhla	TH	Songkhla	7.199	100.595	62
+Terre Haute	therre hot	US	Indiana	39.467	-87.414	61
+Troyes	thraw	FR	Grand Est	48.301	4.085	61
+Towada	thoa wa da	JP	Aomori	40.620	141.211	61
+Thiruvarur		IN	Tamil Nadu	10.773	79.637	59
+Thiruvarur	thirubarura	IN	Tamil Nadu	10.773	79.637	59
+Tokoname	thoa koa na mea	JP	Aichi	34.883	136.850	59
+Carson City	Thanh pho Carson	US	Nevada	39.164	-119.767	59
+Reston	Thornton Station	US	Virginia	38.969	-77.341	58
+Reston	Thornton's Station	US	Virginia	38.969	-77.341	58
+Uttaradit	thesbal meuxng xutrditth	TH	Uttaradit	17.626	100.094	58
+Lop Buri	Tha Hin	TH	Lopburi	14.798	100.654	58
+Tiruvalla	Thiruvalla	IN	Kerala	9.382	76.575	57
+Thanbyuzayat		MM	Mon	15.969	97.727	57
+Thanbyuzayat	Thanbyuxayat	MM	Mon	15.969	97.727	57
+Thanbyuzayat	Thanbyuzat	MM	Mon	15.969	97.727	57
+New Brunswick	The River	US	New Jersey	40.486	-74.452	57
+Tennala	Thennala	IN	Kerala	10.993	75.935	57
+Tiruvallur	Thiruvallur	IN	Tamil Nadu	13.144	79.909	56
+Tiruvallur	tharuballura	IN	Tamil Nadu	13.144	79.909	56
+Chumphon	thesbal meuxng chumphr	TH	Chumphon	10.496	99.180	56
+Klaeng	Thang Kwian	TH	Rayong	12.780	101.649	56
+Hà Giang	Thanh Pho Ha Giang	VN	Tuyen Quang	22.823	104.984	56
+Tiruttangal	Thiruthangal	IN	Tamil Nadu	9.483	77.833	55
+Tharyarwady		MM	Bago Region	17.654	95.788	54
+Tharyarwady	Tharrawaddy	MM	Bago Region	17.654	95.788	54
+Tharyarwady	Thayawadi	MM	Bago Region	17.654	95.788	54
+Tāndoni	Thanthoni	IN	Tamil Nadu	10.926	78.094	54
+Chystyakove	Thorez	UA	Donetsk	48.039	38.597	53
+Suphan Buri	Thaphi Liang	TH	Suphan Buri	14.474	100.122	53
+Thái Bình		VN	Hưng Yên Province	20.450	106.340	53
+Thái Bình	Thanh Pho Thai Binh	VN	Hưng Yên Province	20.450	106.340	53
+Tha Maka		TH	Kanchanaburi	13.900	99.767	53
+Thongwa		MM	Yangon	16.760	96.525	52
+Thongwa	Thon-Khwa	MM	Yangon	16.760	96.525	52
+Thodupuzha		IN	Kerala	9.894	76.722	52
+Thodupuzha	thodupuyha	IN	Kerala	9.894	76.722	52
+Thomazeau		HT	Ouest	18.653	-72.094	52
+Thị Trấn Phước Bửu		VN	Ho Chi Minh City (HCMC)	10.535	107.402	52
+Tachilek	Tha Chaleak	MM	Shan State	20.448	99.881	52
+Tachilek	Tha Chi Lek	MM	Shan State	20.448	99.881	52
+The Villages		US	Florida	28.934	-81.960	51
+The Villages	The Villages at Spanish Springs	US	Florida	28.934	-81.960	51
+Tigard	thi kard	US	Oregon	45.431	-122.771	51
+Tirumangalam	Thirumangalam	IN	Tamil Nadu	9.823	77.984	51
+The Trails of Frisco		US	Texas	33.161	-96.872	51
+The Hammocks		US	Florida	25.671	-80.445	51
+Phra Nakhon Si Ayutthaya	thesbal nkhr phrankhrsrixyuthya	TH	Phra Nakhon Si Ayutthaya	14.352	100.577	51
+Saint Croix	The Quiet Virgin	VI	Saint Croix Island	17.728	-64.747	51
+Çarşamba	Themiscyra	TR	Samsun	41.199	36.722	50
+Tateyama	tha tea ya ma	JP	Chiba	34.983	139.867	50
+Tirupparangunram	Thiruparangundram	IN	Tamil Nadu	9.882	78.073	50
+Tirupparangunram	Thirupparankundram	IN	Tamil Nadu	9.882	78.073	50
+Thị Trấn Ngải Giao		VN	Ho Chi Minh City (HCMC)	10.647	107.246	49
+Thị Trấn Đầm Hà		VN	Quảng Ninh	21.353	107.597	47
+Thị Trấn Đầm Hà	Thi Tran GJam Ha	VN	Quảng Ninh	21.353	107.597	47
+Thoubāl		IN	Manipur	24.639	93.996	46
+Thiruthani		IN	Tamil Nadu	13.176	79.616	45
+Thị Trấn Sao Vàng		VN	Thanh Hóa Province	19.889	105.462	45
+Thionville		FR	Grand Est	49.360	6.160	44
+Thatta		PK	Sindh	24.747	67.924	44
+Thun		CH	Bern	46.751	7.622	44
+Tha Yang		TH	Phetchaburi	12.958	99.906	43
+Thān		IN	Gujarat	22.574	71.199	43
+Thin Gan Kyun Gyi		MM	Yangon	16.957	96.155	42
+The Colony		US	Texas	33.089	-96.886	42
+Thottada		IN	Kerala	11.839	75.421	41
+Thakurdwara		IN	Uttar Pradesh	29.192	78.861	40
+The Acreage		US	Florida	26.794	-80.267	39
+Thới Bình		VN	Ca Mau	9.356	105.099	38
+Thanatpin		MM	Bago Region	17.291	96.575	38
+Tha Bo		TH	Nong Khai	17.850	102.581	35
+Theunissen		ZA	Free State	-28.411	26.701	35
+Thabazimbi		ZA	Limpopo	-24.592	27.412	35
+Throgs Neck		US	New York	40.823	-73.820	34
+Thāna Bhawan		IN	Uttar Pradesh	29.586	77.418	33
+Thị Trấn Lam Sơn		VN	Thanh Hóa Province	19.905	105.406	33
+Thị Trấn Phố Lu		VN	Lao Cai	22.319	104.187	33
+Thuraiyur		IN	Tamil Nadu	11.148	78.599	32
+Thívai		GR	Central Greece	38.325	23.319	32
+Thenhippalam		IN	Kerala	11.132	75.882	32
+Thamesmead		GB	England	51.504	0.120	32
+Thonon-les-Bains		FR	Auvergne-Rhône-Alpes	46.370	6.480	32
+Thanneermukkom		IN	Kerala	9.663	76.381	32
+Thornton-Cleveleys		GB	England	53.874	-3.022	31
+Thiais		FR	Île-de-France	48.765	2.396	30
+Thomson		SG		1.349	103.844	29
+Thal		PK	Khyber Pakhtunkhwa	35.478	72.244	29
+Thung Song		TH	Nakhon Si Thammarat	8.165	99.680	28
+Tharād		IN	Gujarat	24.396	71.626	28
+Theniet el Had		DZ	Tissemsilt	35.871	2.028	28
+Thomasville		US	North Carolina	35.883	-80.082	27
+Thuwal		SA	Mecca Region	22.283	39.112	27
+Tha Muang		TH	Kanchanaburi	13.961	99.641	27
+Thodiyoor		IN	Kerala	9.078	76.578	26
+Tha Kham		TH	Surat Thani	9.111	99.232	26
+Thetford-Mines		CA	Quebec	46.094	-71.305	26
+The Palm Jumeirah		AE	Dubai	25.116	55.135	26
+Thatcham		GB	England	51.404	-1.260	25
+Thamaga		BW	Kweneng	-24.670	25.540	25
+Thazhecode		IN	Kerala	11.323	75.976	25
+Thetford		GB	England	52.417	0.750	25
+Thirunavaya		IN	Kerala	10.875	75.985	25
+Thiruthuraipoondi		IN	Tamil Nadu	10.528	79.633	24
+Thị Trấn Na Dương		VN	Lạng Sơn Province	21.703	106.956	24
+Thị Trấn Vân Du		VN	Thanh Hóa Province	20.152	105.731	24
+Thornlie		AU	Western Australia	-32.060	115.955	24
+thị xã Quảng Trị		VN	Quang Tri	16.751	107.183	23
+Tharangambadi		IN	Tamil Nadu	11.028	79.854	23
+Thiruvankulam		IN	Kerala	9.947	76.367	23
+The Crossings		US	Florida	25.671	-80.401	23
+Tha Mai		TH	Chanthaburi	12.622	102.005	22
+Thornaby-on-Tees		GB	England	54.533	-1.300	22
+Thị Trấn Tiên Yên		VN	Quảng Ninh	21.331	107.405	22
+The Beaches		CA	Ontario	43.674	-79.295	22
+Thiene		IT	Veneto	45.709	11.480	21
+Thorncliffe Park		CA	Ontario	43.708	-79.350	21
+Thaikkattussery		IN	Kerala	9.771	76.344	21
+Thị Trấn Nước Hai		VN	Cao Bằng Province	22.737	106.152	20
+Thomastown		AU	Victoria	-37.683	145.017	20
+Thị Trấn Đất Đỏ		VN	Ho Chi Minh City (HCMC)	10.491	107.270	20
+Thị Trấn Đất Đỏ	Thi Tran GJat GJo	VN	Ho Chi Minh City (HCMC)	10.491	107.270	20
+Thiadiaye		SN	Thies	14.420	-16.703	20
+Thị Trấn Thất Khê		VN	Lạng Sơn Province	22.255	106.474	20
+Thambon Na Mueang		TH	Prachin Buri	14.056	101.372	20
+The Peak		HK	Central and Western	22.262	114.156	19
+Tha Ruea		TH	Phra Nakhon Si Ayutthaya	14.567	100.726	19
+Thornbury		AU	Victoria	-37.758	145.006	19
+Thorold		CA	Ontario	43.117	-79.200	19
+Thomasville		US	Georgia	30.837	-83.979	19
+Thoen		TH	Lampang	17.613	99.216	18
+Thākurganj		IN	Bihar	26.427	88.131	18
+Thāsra		IN	Gujarat	22.798	73.212	18
+Thala		TN	Kasserine Governorate	35.572	8.670	18
+Thara		IN	Gujarat	23.973	71.819	18
+Thị Trấn Trùng Khánh		VN	Cao Bằng Province	22.835	106.525	18
+Tharu Shah		PK	Sindh	26.942	68.118	18
+Thị Trấn Ba Chẽ		VN	Quảng Ninh	21.272	107.284	18
+Thorne		GB	England	53.611	-0.963	17
+Thaba-Tseka		LS	Thaba-Tseka	-29.522	28.608	17
+Thorapadi		IN	Tamil Nadu	12.892	79.124	17
+Thap Than		TH	Uthai Thani	15.461	99.892	17
+The Gap		AU	Queensland	-27.442	152.939	16
+Thimiri		IN	Tamil Nadu	12.828	79.308	16
+Thenia		DZ	Boumerdes	36.725	3.557	16
+Thiruvaiyaru		IN	Tamil Nadu	10.884	79.104	16
+Thị Trấn Việt Quang		VN	Tuyen Quang	22.415	104.807	16
+Thulamahashi		ZA	Limpopo	-24.725	31.199	16
+Thubelihle		ZA	Mpumalanga	-26.216	29.292	16
+Thandla		IN	Madhya Pradesh	23.010	74.577	16
+Thap Khlo		TH	Phichit	16.160	100.597	16
+The Dalles		US	Oregon	45.595	-121.179	15
+Thekkumkara		IN	Kerala	10.282	76.213	15
+Three Lakes		US	Florida	25.642	-80.398	15
+Thilogne		SN	Matam	15.924	-13.658	15
+Thompson		CA	British Columbia	49.167	-123.167	15
+Thottiyam		IN	Tamil Nadu	10.990	78.334	15
+Thiruvidaimaruthur		IN	Tamil Nadu	10.999	79.452	15
+Thuin		BE	Wallonia	50.339	4.286	15
+Thornton Heath		GB	England	51.399	-0.099	15
+Thazhakara		IN	Kerala	9.250	76.567	15
+Thibodaux		US	Louisiana	29.796	-90.823	15
+Thornlands		AU	Queensland	-27.558	153.265	14
+That Phanom		TH	Nakhon Phanom	16.936	104.710	14
+Thérmi		GR	Central Macedonia	40.547	23.020	14
+Thurayur		IN	Kerala	11.528	75.671	14
+Thị Trấn Na Sầm		VN	Lạng Sơn Province	22.056	106.615	14
+Thổ Tăng		VN	Phu Tho	21.255	105.489	14
+Thiers		FR	Auvergne-Rhône-Alpes	45.857	3.548	14
+Thompson		CA	Manitoba	55.743	-97.856	14
+Thụy Phương		VN	Hanoi	21.083	105.783	14
+Thạch Hà		VN	Hà Tĩnh Province	18.368	105.861	14
+The Boldons		GB	England	54.943	-1.453	14
+Thisted		DK	North Denmark	56.955	8.695	13
+Thale		DE	Saxony-Anhalt	51.749	11.041	13
+Thulamahashe		ZA	Mpumalanga	-24.725	31.212	13
+Thị Trấn Bình Liêu		VN	Quảng Ninh	21.524	107.398	13
+Thalwil		CH	Zurich	47.292	8.564	13
+Tholey		DE	Saarland	49.484	7.037	13
+Thônex		CH	Geneva	46.188	6.199	13
+The Glebe		CA	Ontario	45.404	-75.690	13
+Thị Trấn Ba Hàng		VN	Thai Nguyen	21.415	105.873	13
+Thonotosassa		US	Florida	28.061	-82.302	13
+Thirukattupalli		IN	Tamil Nadu	10.844	78.956	13
+Thirumittacode-II		IN	Kerala	10.732	76.161	13
+Thummalamenta		IN	Andhra Pradesh	15.028	78.023	12
+Tharīke		IN	Punjab	30.867	75.782	12
+Thị Trấn Yên Bình		VN	Lao Cai	21.726	104.963	12
+The Mountain		KY		19.331	-81.199	12
+Thornbury		GB	England	51.609	-2.520	12
+The Ponds		AU	New South Wales	-33.702	150.911	12
+Theux		BE	Wallonia	50.533	5.812	12
+Thouars		FR	New Aquitaine	46.981	-0.212	12
+Thondamuthur		IN	Tamil Nadu	10.991	76.842	11
+Thame		GB	England	51.748	-0.976	11
+The Wharf		US	District of Columbia	38.879	-77.025	11
+Thị Trấn Na Hang		VN	Tuyen Quang	22.349	105.382	11
+Thongju		IN	Manipur	24.758	93.937	11
+Thumanë		AL	Durrës County	41.547	19.678	11
+Thamarīt		OM	Dhofar	17.670	54.033	11
+The Pinery		US	Colorado	39.455	-104.734	11
+Thistletown-Beaumond Heights		CA	Ontario	43.738	-79.563	10
+Thạnh Phú		VN	Vinh Long	9.948	106.516	10
+Thirsk		GB	England	54.233	-1.344	10
+Thorigny-sur-Marne		FR	Île-de-France	48.887	2.718	10
+Thanniyam		IN	Kerala	10.417	76.133	10
+Thị Trấn Mường Khương		VN	Lao Cai	22.761	104.122	10
+Therwil		CH	Basel-Landschaft	47.499	7.557	10
+The Hamptons		CA	Alberta	53.488	-113.676	9
+The Village		US	Oklahoma	35.561	-97.551	9
+The Blue Mountains		CA	Ontario	44.558	-80.458	9
+Thompson		US	Connecticut	41.959	-71.863	9
+Thị Trấn Đông Khê		VN	Cao Bằng Province	22.429	106.432	9
+Thị Trấn Đông Khê	Thi Tran GJong Khe	VN	Cao Bằng Province	22.429	106.432	9
+Thị Trấn Bình Minh		VN	Ninh Binh	19.991	106.063	9
+Thomaston		US	Georgia	32.888	-84.327	9
+Thị Trấn Đồng Đăng		VN	Lạng Sơn Province	21.951	106.698	9
+Thị Trấn Đồng Đăng	Thi Tran GJong GJang	VN	Lạng Sơn Province	21.951	106.698	9
+Thị Trấn Phố Ràng		VN	Lao Cai	22.234	104.476	9
+Thyolo		MW	Southern Region	-16.068	35.140	9
+Thị Trấn Tân Yên		VN	Tuyen Quang	22.066	105.034	9
+Thief River Falls		US	Minnesota	48.119	-96.181	9
+Thorncliffe		CA	Alberta	51.103	-114.067	9
+Thị Trấn Cao Lộc		VN	Lạng Sơn Province	21.866	106.768	9
+Thompsonville		US	Connecticut	41.997	-72.599	9
+Thiers		FR	Provence-Alpes-Côte d'Azur	43.701	7.260	9
+Thevūr		IN	Tamil Nadu	11.524	77.754	9
+Thann		FR	Grand Est	47.808	7.103	8
+Thornleigh		AU	New South Wales	-33.732	151.079	8
+Thurgoona		AU	New South Wales	-36.036	146.996	8
+Than-Khamharia		IN	Chhattisgarh	21.800	81.338	8
+Tha Pyay Kone		MM	Yangon	16.733	96.141	8
+The Parks At Walter Reed		US	District of Columbia	38.974	-77.030	8
+Theobroma		BR	Rondônia	-10.239	-62.358	8
+Thorpe Hamlet		GB	England	52.628	1.312	8
+Thị Trấn Yên Minh		VN	Tuyen Quang	23.118	105.142	8
+Thaon-les-Vosges		FR	Grand Est	48.250	6.417	8
+Thuần Thiện		VN	Hà Tĩnh Province	18.474	105.787	8
+Thurles		IE	Munster	52.682	-7.802	8
+Thuir		FR	Occitanie	42.632	2.756	8
+Thị Trấn Đồng Văn		VN	Tuyen Quang	23.278	105.363	8
+Thị Trấn Đồng Văn	Thi Tran GJong Van	VN	Tuyen Quang	23.278	105.363	8
+Three Rivers		CA	Prince Edward Island	46.184	-62.568	8
+Thornton		AU	New South Wales	-32.783	151.633	8
+Three Rivers		US	Michigan	41.944	-85.632	8
+Thaikattussery		IN	Kerala	10.460	76.244	8
+Thousand Palms		US	California	33.820	-116.390	8
+Tholen		NL	Zeeland	51.532	4.221	7
+Tholur		IN	Kerala	10.572	76.129	7
+Tha Wun Taw		MM	Yangon	16.761	95.936	7
+Thurso		GB	Scotland	58.593	-3.526	7
+Thrakomakedónes		GR	Attica	38.130	23.758	7
+Tha Khanon		TH	Surat Thani	9.030	98.953	7
+Thamewali		PK	Punjab	32.784	71.781	7
+The Belcher's		HK	Central and Western	22.285	114.133	7
+Thenzawl		IN	Mizoram	23.317	92.750	7
+Thị Trấn Thanh Hà		VN	Phu Tho	20.595	105.679	7
+Thouaré-sur-Loire		FR	Pays de la Loire	47.270	-1.444	7
+Thames		NZ	Waikato Region	-37.138	175.540	7
+Tham Phannara		TH	Nakhon Si Thammarat	8.420	99.395	7
+Thrapston		GB	England	52.397	-0.539	7
+Thelepte		TN	Kasserine Governorate	34.978	8.593	7
+Thị Trấn Mèo Vạc		VN	Tuyen Quang	23.164	105.410	7
+Thalwil / Dorfkern		CH	Zurich	47.290	8.566	7
+Thomson		US	Georgia	33.471	-82.505	7
+Thermalito		US	California	39.511	-121.587	7
+Thornhill		GB	Wales	51.542	-3.193	7
+Thị Trấn Khánh Yên		VN	Lao Cai	22.089	104.251	7
+Thị Trấn Nguyên Bình		VN	Cao Bằng Province	22.650	105.960	7
+Thị Trấn Cái Rồng		VN	Quảng Ninh	21.071	107.421	7
+Thiên Lộc		VN	Hà Tĩnh Province	18.504	105.769	7
+Thurmont		US	Maryland	39.624	-77.411	6
+Thal		CH	Saint Gallen	47.467	9.566	6
+Thinadhoo		MV	Gaafu Dhaalu Atoll	0.531	73.000	6
+Thannhausen		DE	Bavaria	48.283	10.469	6
+Thames Ditton		GB	England	51.390	-0.339	6
+Thanh Nguyên		VN	Ninh Binh	20.415	105.926	6
+Theodore		US	Alabama	30.548	-88.175	6
+Thônes		FR	Auvergne-Rhône-Alpes	45.881	6.326	6
+Thabana Morena		LS		-29.960	27.420	6
+Thalheim		DE	Saxony	50.701	12.850	6
+Thabakgolo		ZA	Mpumalanga	-24.800	31.032	6
+Thirroul		AU	New South Wales	-34.316	150.921	6
+Thum		DE	Saxony	50.671	12.951	6
+Thornton		GB	England	53.790	-1.852	6
+Thị Trấn Tĩnh Túc		VN	Cao Bằng Province	22.654	105.885	6
+The Village of Indian Hill		US	Ohio	39.179	-84.335	6
+Thekashu Pt.-II		IN	Assam	25.982	90.788	6
+Tharandt		DE	Saxony	50.985	13.580	6
+Thị Trấn Sìn Hồ		VN	Lai Châu Province	22.366	103.234	6
+The Pacifica		HK	Sham Shui Po District	22.334	114.150	6
+Thourotte		FR	Hauts-de-France	49.476	2.882	6
+Three Points		US	Arizona	32.077	-111.314	6
+The Range		AU	Queensland	-23.392	150.496	6
+Thị Trấn Vĩnh Tuy		VN	Tuyen Quang	22.274	104.891	6
+The Pas		CA	Manitoba	53.822	-101.245	6
+Thanna Mandi		IN	Jammu and Kashmir	33.542	74.381	5
+Than Uyên		VN	Lai Châu Province	21.959	103.880	5
+Thorpe		GB	England	51.406	-0.536	5
+Thalmässing		DE	Bavaria	49.088	11.222	5
+Theix		FR	Brittany	47.629	-2.651	5
+Thyez		FR	Auvergne-Rhône-Alpes	46.082	6.538	5
+Thiers		FR	Provence-Alpes-Côte d'Azur	43.297	5.382	5
+Thariāl		IN	Punjab	32.354	75.607	5
+Thiells		US	New York	41.211	-74.018	5
+Thornhill		ZA	Eastern Cape	-33.895	25.139	5
+Thượng Lộc		VN	Hà Tĩnh Province	18.391	105.700	5
+Thatcher		US	Arizona	32.849	-109.759	5
+Thomassique		HT	Centre	19.082	-71.839	5
+Thường Nga		VN	Hà Tĩnh Province	18.450	105.667	5
+Thar Yar Kone		MM	Mandalay Region	21.857	96.063	5
+Thị Trấn Bảo Lạc		VN	Cao Bằng Province	22.949	105.680	5
+The Vines		AU	Western Australia	-31.755	116.002	5
+Thiên Cầm		VN	Hà Tĩnh Province	18.278	106.079	5
+Thedinghausen		DE	Lower Saxony	52.962	9.021	5
+Thanh Lộc		VN	Hà Tĩnh Province	18.478	105.712	5
+Thanganellūr		IN	Kerala	10.624	76.186	5
+Thalheim bei Wels		AT	Upper Austria	48.150	14.033	5
+Thị Trấn Xuân Hoà		VN	Cao Bằng Province	22.902	106.077	5
+Thurnau		DE	Bavaria	50.025	11.393	5
+The Basin		AU	Victoria	-37.850	145.317	4
+The Long Beach		HK	Yau Tsim Mong District	22.319	114.156	4
+Thoiry		FR	Auvergne-Rhône-Alpes	46.238	5.981	4
+Thekashu Pt-I		IN	Assam	25.984	90.779	4
+Thaur		AT	Tyrol	47.295	11.475	4
+Theog		IN	Himachal Pradesh	31.122	77.358	4
+Theresienfeld		AT	Lower Austria	47.850	16.233	4
+Three Kings		NZ	Auckland	-36.898	174.750	4
+Thornliebank		GB	Scotland	55.805	-4.317	4
+Thayngen		CH	Schaffhausen	47.747	8.707	4
+Thyrnau		DE	Bavaria	48.617	13.533	4
+Thorndon		NZ	Wellington Region	-41.276	174.778	4
+Thomasville		US	Alabama	31.913	-87.736	4
+Theereheide		NL	North Brabant	51.638	5.337	4
+The Entrance		AU	New South Wales	-33.339	151.498	4
+The Waterfront		HK	Yau Tsim Mong District	22.305	114.163	4
+Thôn La Vang Chinh		VN	Quang Tri	16.717	107.233	4
+The Meadows		US	Florida	27.362	-82.469	4
+Three Rivers		CA	New Brunswick	45.912	-65.152	4
+Thirlmere		AU	New South Wales	-34.205	150.568	4
+Throop		US	Pennsylvania	41.451	-75.612	4
+The Common		KY		19.379	-81.401	4
+Thallwitz		DE	Saxony	51.433	12.683	4
+The Central Park		HK	Yau Tsim Mong District	22.317	114.162	4
+Thierhaupten		DE	Bavaria	48.565	10.909	4
+Theydon Bois		GB	England	51.674	0.098	4
+Thị Trấn Đình Cả		VN	Thai Nguyen	21.752	106.075	4
+Thị Trấn Đình Cả	Thi Tran GJinh Ca	VN	Thai Nguyen	21.752	106.075	4
+Thompson's Station		US	Tennessee	35.802	-86.911	4
+Thornwood		US	New York	41.123	-73.779	4
+Thiviers		FR	New Aquitaine	45.418	0.921	4
+Theodore		AU	Australian Capital Territory	-35.450	149.120	4
+The Vale		MU	Rivière du Rempart	-20.030	57.602	4
+Thorneside		AU	Queensland	-27.488	153.198	4
+Thomonde		HT	Centre	19.017	-71.962	4
+Thompsonville		US	Massachusetts	42.315	-71.184	4
+Three Oaks		US	Florida	26.470	-81.794	4
+Thierville-sur-Meuse		FR	Grand Est	49.170	5.353	4
+Thompsonville		US	Pennsylvania	40.291	-80.108	4
+Thaleischweiler-Fröschen		DE	Rheinland-Pfalz	49.267	7.583	4
+Thorncliff		CA	Alberta	53.515	-113.624	4
+Thumeries		FR	Hauts-de-France	50.477	3.055	3
+Thorndale		US	Pennsylvania	39.993	-75.745	3
+Tha Khut Pin		MM	Yangon	16.606	96.229	3
+Thurø By		DK	South Denmark	55.047	10.664	3
+Thesprotikó		GR	Epirus	39.251	20.785	3
+Thalmassing		DE	Bavaria	48.912	12.155	3
+Thomery		FR	Île-de-France	48.407	2.789	3
+The Latitude		HK	Wong Tai Sin District	22.333	114.197	3
+Thimister		BE	Wallonia	50.655	5.864	3
+Thásos		GR	East Macedonia and Thrace	40.778	24.709	3
+Three Lakes		US	Washington	47.945	-122.012	3
+Thiensville		US	Wisconsin	43.238	-87.979	3
+Thise		FR	Bourgogne-Franche-Comté	47.285	6.081	3
+Themar		DE	Thuringia	50.505	10.615	3
+The Plains		US	Ohio	39.369	-82.132	3
+Tha Nat Pyin		MM	Yangon	17.080	96.316	3
+Three Hills		CA	Alberta	51.700	-113.269	3
+Than Pu Yar Khon		MM	Yangon	16.941	95.956	3
+Thabeban		AU	Queensland	-24.900	152.350	3
+Three Rivers		US	Oregon	43.820	-121.469	3
+The Hideout		US	Pennsylvania	41.427	-75.353	3
+Thermopolis		US	Wyoming	43.646	-108.212	3
+Thiesi		IT	Sardinia	40.524	8.720	3
+Thorngumbald		GB	England	53.721	-0.172	3
+Thurston		GB	England	52.252	0.807	3
+Thị Trấn Trạm Tấu		VN	Lao Cai	21.467	104.380	3
+Three Rivers		US	Massachusetts	42.181	-72.361	3
+Tha Yet Pin Chaung		MM	Yangon	16.913	96.339	3
+Thermal		US	California	33.640	-116.139	3
+Thuré		FR	New Aquitaine	46.832	0.459	3
+Theale		GB	England	51.437	-1.077	3
+Thorens-Glières		FR	Auvergne-Rhône-Alpes	45.995	6.246	3
+Thị Trấn Phố Bảng		VN	Tuyen Quang	23.254	105.184	3
+Thursday Island		AU	Queensland	-10.583	142.219	3
+Thio		NC	South Province	-21.617	166.217	3
+Thüngersheim		DE	Bavaria	49.878	9.849	3
+Thizy-les-Bourgs		FR	Auvergne-Rhône-Alpes	46.030	4.313	3
+Thabo Mbeki		ZA	Limpopo	-23.341	28.014	3
+Thouría		GR	Peloponnese	37.084	22.049	3
+Thomaston		US	New York	40.786	-73.714	3
+Thiant		FR	Hauts-de-France	50.305	3.448	3
+Thamesford		CA	Ontario	43.057	-80.999	3
+Thunderbolt		US	Georgia	32.034	-81.050	3
+Thalgau		AT	Salzburg	47.841	13.253	3
+Thurins		FR	Auvergne-Rhône-Alpes	45.682	4.641	3
+Thal		AT	Styria	47.076	15.361	3
+Thulin		BE	Wallonia	50.430	3.740	3
+The Hills		US	Texas	30.348	-97.985	3
+Thusis		CH	Grisons	46.697	9.439	3
+Thaxted		GB	England	51.953	0.345	3
+The Oaks		AU	New South Wales	-34.080	150.570	3
+Thornton		US	Illinois	41.568	-87.608	2
+Them		DK	Central Jutland	56.094	9.549	2
+Thurso		CA	Quebec	45.600	-75.249	2
+The Merton		HK	Central and Western	22.283	114.126	2
+Thiotte		HT	Sud-Est	18.244	-71.842	2
+Thurmansbang		DE	Bavaria	48.766	13.316	2
+Thornley		GB	England	54.750	-1.433	2
+Thomastown		IE	Leinster	52.527	-7.137	2
+Thézan-lès-Béziers		FR	Occitanie	43.422	3.169	2
+Thy-le-Château		BE	Wallonia	50.282	4.430	2
+The Mountain		CO	San Andres y Providencia	13.374	-81.361	2
+The Park		CA	Newfoundland and Labrador	47.519	-52.792	2
+Thommen		BE	Wallonia	50.219	6.074	2
+Theilheim		DE	Bavaria	49.754	10.031	2
+Thüringen		AT	Vorarlberg	47.200	9.767	2
+Thüringen	Thueringen	AT	Vorarlberg	47.200	9.767	2
+Thiendorf		DE	Saxony	51.294	13.741	2
+Thorn		NL	Limburg	51.162	5.842	2
+Than Man Chaung		MM	Yangon	16.669	96.135	2
+The Bight Settlements		TC		21.780	-72.204	2
+The Gap		AU	Northern Territory	-23.713	133.874	2
+Thalla		IN	Punjab	31.053	75.863	2
+Thayer		US	Missouri	36.525	-91.538	2
+Tha Yet Kone		MM	Kachin State	24.828	96.365	2
+Thornhill		CA	Nova Scotia	44.603	-63.611	2
+Three Rivers		US	California	36.439	-118.905	2
+Thembisile		ZA	Gauteng	-25.604	28.888	2
+Thurlby		GB	England	52.739	-0.379	2
+Thiméon		BE	Wallonia	50.490	4.429	2
+Thiersheim		DE	Bavaria	50.076	12.127	2
+Thornton		GB	Scotland	56.167	-3.150	2
+Théding		FR	Grand Est	49.128	6.892	2
+The Rocks		AU	New South Wales	-33.859	151.208	2
+Thon Gwa		MM	Yangon	16.420	95.993	2
+Thorsby		US	Alabama	32.916	-86.716	2
+Thierachern		CH	Bern	46.753	7.574	2
+Þorlákshöfn		IS	South	63.856	-21.383	2
+Þorlákshöfn	THorlakshoefn	IS	South	63.856	-21.383	2
+The Valley		AI	The Valley	18.217	-63.058	2
+Thakutpin		MM	Yangon	17.016	96.346	2
+Thegur		IN	Karnataka	13.294	75.770	2
+Thieu		BE	Wallonia	50.474	4.093	2
+Thuli		ZA	Mpumalanga	-26.371	28.915	2
+Thuillies		BE	Wallonia	50.299	4.333	2
+Theißen		DE	Saxony-Anhalt	51.087	12.107	2
+Thal		DE	Thuringia	50.917	10.392	2
+Three Rivers		US	Texas	28.460	-98.183	2
+Thornton		US	New Hampshire	43.893	-71.676	2
+Thuine		DE	Lower Saxony	52.498	7.490	2
+Thérmo		GR	West Greece	38.574	21.666	2
+Three Forks		US	Montana	45.892	-111.552	2
+The Gemfields		AU	Queensland	-23.530	147.797	2
+Thomaston		US	Connecticut	41.674	-73.073	2
+Thury-Harcourt		FR	Normandy	48.984	-0.475	2
+Thunzini		SZ	Lubombo Region	-25.958	31.727	2
+Thalwil / See		CH	Zurich	47.294	8.569	2
+Thomaston		US	Maine	44.079	-69.182	2
+Thoreau		US	New Mexico	35.403	-108.223	2
+The Hill		AU	New South Wales	-32.931	151.778	2
+Thổ Châu		VN		9.303	103.475	2
+Thulusdhoo		MV	Kaafu Atoll	4.374	73.653	2
+Thouarcé		FR	Pays de la Loire	47.267	-0.501	2
+Thalfang		DE	Rheinland-Pfalz	49.750	7.000	2
+Thornton Dale		GB	England	54.235	-0.720	2
+Thorsø		DK	Central Jutland	56.300	9.789	2
+Thalwil / Nord		CH	Zurich	47.297	8.556	2
+Thorney		GB	England	52.621	-0.108	2
+Theys		FR	Auvergne-Rhône-Alpes	45.301	5.998	2
+Thorembais-Saint-Trond		BE	Wallonia	50.635	4.784	2
+Tha Meit		MM	Yangon	16.464	95.870	2
+Thyborøn		DK	Central Jutland	56.698	8.212	2
+Three Way		US	Tennessee	35.776	-88.859	2
+Tha Yaw Tan		MM	Yangon	16.652	96.093	2
+Thiberville		FR	Normandy	49.138	0.455	2
+Thorp		US	Wisconsin	44.961	-90.800	2
+Thang		IN	Ladakh	34.927	76.793	2
+Thil		FR	Grand Est	49.473	5.908	2
+Thurmond		US	North Carolina	36.367	-80.928	2
+Thornhill		GB	Scotland	55.233	-3.767	2
+Thuellin		FR	Auvergne-Rhône-Alpes	45.640	5.508	2
+Thomson		AU	Victoria	-38.170	144.379	2
+Thrapsanón		GR	Crete	35.188	25.281	2
+Three Crosses		GB	Wales	51.629	-4.063	2
+Three Oaks		US	Michigan	41.799	-86.611	2
+Tha Byu San		MM	Yangon	16.521	95.994	2
+Thalwil / Berg		CH	Zurich	47.292	8.556	2
+Thymianá		GR	North Aegean	38.314	26.133	2
+Thorigné-sur-Dué		FR	Pays de la Loire	48.039	0.536	2
+Tha Bawt Chaung		MM	Yangon	17.085	95.932	2
+Thalheim		DE	Saxony-Anhalt	51.653	12.228	2
+Thulani		ZA	Limpopo	-24.638	31.412	2
+Thune		DE	Lower Saxony	52.333	10.510	2
+Thorp Arch		GB	England	53.916	-1.320	2
+Thoissey		FR	Auvergne-Rhône-Alpes	46.172	4.803	1
+Three Legged Cross		GB	England	50.850	-1.883	1
+Thorntown		US	Indiana	40.129	-86.607	1
+Thénezay		FR	New Aquitaine	46.720	-0.028	1
+Thembalethu		ZA	KwaZulu-Natal	-27.617	32.028	1
+Thisnes		BE	Wallonia	50.666	5.044	1
+Thür		DE	Rheinland-Pfalz	50.357	7.277	1
+Thür	Thuer	DE	Rheinland-Pfalz	50.357	7.277	1
+The Entrance North		AU	New South Wales	-33.336	151.503	1
+Thespiés		GR	Central Greece	38.303	23.150	1
+Thaon		FR	Normandy	49.258	-0.456	1
+Thebarton		AU	South Australia	-34.915	138.572	1
+Thorner		GB	England	53.861	-1.427	1
+Thorpe le Soken		GB	England	51.856	1.166	1
+Théza		FR	Occitanie	42.639	2.951	1
+Tha Nat Pin Chin		MM	Yangon	16.604	96.298	1
+Thüngen		DE	Bavaria	49.941	9.859	1
+Théoule-sur-Mer		FR	Provence-Alpes-Côte d'Azur	43.508	6.941	1
+Theillay		FR	Centre-Val de Loire	47.314	2.040	1
+Thompson Falls		US	Montana	47.595	-115.338	1
+Thairé		FR	New Aquitaine	46.074	-1.003	1
+Thorndale		US	Texas	30.614	-97.206	1
+Thorigny-sur-Oreuse		FR	Bourgogne-Franche-Comté	48.293	3.401	1
+The Moorings		KY	Sister Island	19.733	-79.783	1
+Thusang		ZA	Limpopo	-24.621	29.041	1
+Thenon		FR	New Aquitaine	45.137	1.071	1
+Thierstein		DE	Bavaria	50.106	12.102	1
+Thomasburg		DE	Lower Saxony	53.232	10.658	1
+Tha Yet Taw		MM	Yangon	16.506	96.263	1
+Theisseil		DE	Bavaria	49.690	12.227	1
+Thalwil / Süd		CH	Zurich	47.285	8.570	1
+Thalwil / Süd	Thalwil / Sued	CH	Zurich	47.285	8.570	1
+Thomas		US	Oklahoma	35.744	-98.748	1
+Thénac		FR	New Aquitaine	45.668	-0.654	1
+Thésée		FR	Centre-Val de Loire	47.323	1.309	1
+Theresa		US	Wisconsin	43.517	-88.451	1
+The Rock		AU	New South Wales	-35.273	147.114	1
+Thundorf in Unterfranken		DE	Bavaria	50.201	10.319	1
+Third Lake		US	Illinois	42.374	-88.011	1
+Thundorf		CH	Thurgau	47.546	8.964	1
+Thilouze		FR	Centre-Val de Loire	47.224	0.580	1
+Thessalon		CA	Ontario	46.250	-83.567	1
+Thiron Gardais		FR	Centre-Val de Loire	48.317	0.983	1
+Thiverny		FR	Hauts-de-France	49.252	2.436	1
+Thomasboro		US	Illinois	40.242	-88.184	1
+Theuma		DE	Saxony	50.470	12.222	1
+Thornton		US	California	38.226	-121.425	1
+Theizé		FR	Auvergne-Rhône-Alpes	45.940	4.616	1
+Thiaumont		BE	Wallonia	49.715	5.731	1
+Thilay		FR	Grand Est	49.873	4.808	1
+Thurlton		GB	England	52.529	1.556	1
+Thérouanne		FR	Hauts-de-France	50.637	2.258	1
+Thumersbach		AT	Salzburg	47.330	12.817	1
+Thun-Saint-Amand		FR	Hauts-de-France	50.473	3.451	1
+The Galena Territory		US	Illinois	42.393	-90.326	1
+Thiverval-Grignon		FR	Île-de-France	48.850	1.917	1
+Thueyts		FR	Auvergne-Rhône-Alpes	44.676	4.221	1
+Thélus		FR	Hauts-de-France	50.354	2.801	1
+Tha Min Chan		MM	Yangon	16.488	96.238	1
+Thanstein		DE	Bavaria	49.383	12.467	1
+Thomm		DE	Rheinland-Pfalz	49.741	6.805	1
+Thil		FR	Auvergne-Rhône-Alpes	45.814	5.023	1
+The Junction		AU	New South Wales	-32.938	151.759	1
+Thorigné		FR	New Aquitaine	46.291	-0.251	1
+Thieusies		BE	Wallonia	50.515	4.049	1
+Thiers-sur-Thève		FR	Hauts-de-France	49.153	2.571	1
+The Patch		AU	Victoria	-37.892	145.402	1
+Thoiry		FR	Île-de-France	48.867	1.798	1
+Thompson		US	North Dakota	47.774	-97.110	1
+Thornport		US	Ohio	39.913	-82.411	1
+Theodóriana		GR	Epirus	39.435	21.210	1
+The Palms		AU	Queensland	-26.205	152.586	1
+Thornville		US	Ohio	39.896	-82.420	1
+Thivars		FR	Centre-Val de Loire	48.379	1.452	1
+Thornton		GB	England	52.665	-1.313	1
+Thagoona		AU	Queensland	-27.633	152.633	1
+Thorsby		CA	Alberta	53.233	-114.052	1
+Théziers		FR	Occitanie	43.900	4.621	1
+The Pinehills		US	Massachusetts	41.888	-70.600	1
+The Gardens		AU	Northern Territory	-12.449	130.837	1
+Thiel-sur-Acolin		FR	Auvergne-Rhône-Alpes	46.523	3.582	1
+Thorigny		FR	Pays de la Loire	46.613	-1.241	1
+Thrall		US	Texas	30.590	-97.297	1
+Thil		FR	Occitanie	43.712	1.160	1
+Thoré-la-Rochette		FR	Centre-Val de Loire	47.787	0.964	1
+Thaining		DE	Bavaria	47.973	10.958	1
+Thorembais-les-Béguines		BE	Wallonia	50.658	4.818	1
+Thaling		AT	Upper Austria	48.175	14.471	1
+Thurton		GB	England	52.557	1.433	1
+Thenay		FR	Centre-Val de Loire	46.631	1.427	1
+Thurcaston		GB	England	52.692	-1.159	1
+Thiennes		FR	Hauts-de-France	50.651	2.467	1
+Thusy		FR	Auvergne-Rhône-Alpes	45.946	5.954	1
+Thorey-en-Plaine		FR	Bourgogne-Franche-Comté	47.216	5.133	1
+Thivencelle		FR	Hauts-de-France	50.440	3.634	1
+Thursby		GB	England	54.843	-3.051	1
+The Willows		CA	Saskatchewan	52.077	-106.650	1
+Thon		BE	Wallonia	50.464	5.014	1
+Theresa		US	New York	44.215	-75.797	1
+Thonnance-lès-Joinville		FR	Grand Est	48.455	5.173	1
+Thening		AT	Upper Austria	48.255	14.168	1
+Therdonne		FR	Hauts-de-France	49.418	2.158	1
+Thenay		FR	Centre-Val de Loire	47.388	1.291	1
+Thaung Gyi		MM	Yangon	16.636	96.367	1
+Theologòs		GR	South Aegean	36.381	28.032	1
+Thurlaston		GB	England	52.587	-1.259	1
+Thalheim		CH	Aargau	47.435	8.100	1
+Throckmorton		US	Texas	33.179	-99.178	1
+Thatcher		US	Utah	41.694	-112.294	1
+Tholós		GR	Central Macedonia	41.000	23.782	1
+Thea Kone Tan		MM	Yangon	16.461	96.205	1
+Thangool		AU	Queensland	-24.486	150.574	1
+Thieulain		BE	Wallonia	50.618	3.605	1
+Thieux		FR	Île-de-France	49.008	2.672	1
+Thýrio		GR	West Greece	38.856	20.982	1
+Thal-Marmoutier		FR	Grand Est	48.702	7.353	1
+Thèze		FR	New Aquitaine	43.476	-0.349	1
+Thalhausen		DE	Rheinland-Pfalz	50.500	7.583	1
+Thießen		DE	Saxony-Anhalt	51.956	12.299	1
+Thurageau		FR	New Aquitaine	46.769	0.242	1
+Thorndike		US	Maine	44.578	-69.276	1
+Thüringerberg		AT	Vorarlberg	47.214	9.785	1
+Thüringerberg	Thueringerberg	AT	Vorarlberg	47.214	9.785	1
+Thaya		AT	Lower Austria	48.855	15.289	1
+Thiescourt		FR	Hauts-de-France	49.567	2.883	1
+Thymári		GR	Attica	37.696	23.945	1
+Thoard		FR	Provence-Alpes-Côte d'Azur	44.150	6.148	1
+Thollon-les-Mémises		FR	Auvergne-Rhône-Alpes	46.390	6.714	1
+Thundridge		GB	England	51.836	-0.035	1
+Thuret		FR	Auvergne-Rhône-Alpes	45.969	3.259	1
+Thorée-les-Pins		FR	Pays de la Loire	47.687	0.042	1
+Thurleigh		GB	England	52.215	-0.464	1
+The Caves		AU	Queensland	-23.183	150.467	1
+Thayer		US	Illinois	39.538	-89.763	1
+Theisbergstegen		DE	Rheinland-Pfalz	49.518	7.449	1
+Thompsontown		US	Pennsylvania	40.565	-77.237	1
+Thouarsais-Bouildroux		FR	Pays de la Loire	46.620	-0.880	1
+Thorverton		GB	England	50.808	-3.528	1
+Thoury-Férottes		FR	Île-de-France	48.294	2.942	1
+Thirimont		BE	Wallonia	50.260	4.236	1
+The Lakes		US	Minnesota	44.138	-95.665	1
+Theópetra		GR	Thessaly	39.674	21.684	1
+Thonhausen		DE	Thuringia	50.833	12.317	1
+Thaxton		US	Mississippi	34.308	-89.178	1
+Thernberg		AT	Lower Austria	47.650	16.183	1
+Thorndon		GB	England	52.283	1.133	1
+Thammānwāl		IN	Punjab	31.024	75.674	1
+Tholopotámi		GR	North Aegean	38.295	26.073	1
+Thodure		FR	Auvergne-Rhône-Alpes	45.317	5.169	1
+Thornborough		GB	England	51.997	-0.918	1
+Theológos		GR	East Macedonia and Thrace	40.659	24.693	1
+Thiembronne		FR	Hauts-de-France	50.621	2.059	1
+Thury-sous-Clermont		FR	Hauts-de-France	49.358	2.329	1
+Thurlestone		GB	England	50.269	-3.863	1
+Thiézac		FR	Auvergne-Rhône-Alpes	45.015	2.665	1
+The Narrows		AU	Northern Territory	-12.426	130.860	1
+The Leap		AU	Queensland	-21.083	149.017	1
+Thuilley-aux-Groseilles		FR	Grand Est	48.574	5.973	1
+Thmei		KH	Ratanakiri	13.459	107.013	1
+Thiéblemont-Farémont		FR	Grand Est	48.690	4.730	1
+Thiéfosse		FR	Grand Est	47.970	6.731	1
+Thorntonhall		GB	Scotland	55.769	-4.246	1
+Thurston		US	Ohio	39.840	-82.546	1
+Thenneberg		AT	Lower Austria	48.017	15.966	1
+Three Lakes		US	Wisconsin	45.798	-89.163	1
+Thénioux		FR	Centre-Val de Loire	47.256	1.936	1
+Thierrens		CH	Vaud	46.704	6.755	1
+Thallichtenberg		DE	Rheinland-Pfalz	49.558	7.351	1
+Thines		BE	Wallonia	50.597	4.369	1
+Theodorákeio		GR	Central Macedonia	40.950	22.192	1
+Theil-sur-Vanne		FR	Bourgogne-Franche-Comté	48.167	3.426	1
+Thrussington		GB	England	52.736	-1.041	1
+Thourie		FR	Brittany	47.855	-1.481	1
+Thenelles		FR	Hauts-de-France	49.830	3.466	1
+The Orchards		US	Maryland	39.368	-76.629	1
+Thomas		US	West Virginia	39.149	-79.498	1
+Thomson		US	Illinois	41.959	-90.099	1
+The Ballagh		IE	Leinster	52.480	-6.421	1
+Theiss		AT	Lower Austria	48.398	15.691	1
+Thoirette		FR	Bourgogne-Franche-Comté	46.270	5.529	1
+Thézan-des-Corbières		FR	Occitanie	43.100	2.767	1
+Théhillac		FR	Brittany	47.568	-2.116	1
+Theodore		AU	Queensland	-24.946	150.074	1
+Tharang Chong		KH	Ratanakiri	13.793	106.994	1
+Thimory		FR	Centre-Val de Loire	47.923	2.601	1
+Thornhill		GB	Scotland	56.173	-4.151	1
+Thompsonville		US	Illinois	37.918	-88.762	1
+Thulendorf		DE	Mecklenburg-Vorpommern	54.095	12.303	1
+Thevenard		AU	South Australia	-32.146	133.649	1
+The Dawn		AU	Queensland	-26.242	152.679	1
+Theeßen		DE	Saxony-Anhalt	52.240	12.049	1
+Theresa Park		AU	New South Wales	-34.007	150.635	1
+Thorne		CA	Quebec	45.741	-76.390	1
+Thor		AT	Salzburg	47.422	12.843	1
+Thornton		US	Texas	31.411	-96.572	1
+Thorntonville		US	Texas	31.583	-102.921	1
+Thelkow		DE	Mecklenburg-Vorpommern	54.036	12.560	1
+Thorndale		ZA	Mpumalanga	-24.648	31.447	1
+Tharbogang		AU	New South Wales	-34.266	145.993	1
+Thankerton		GB	Scotland	55.626	-3.633	1
+Thoricourt		BE	Wallonia	50.611	3.950	1
+The Silos		US	Montana	46.389	-111.586	1
+Thumby		DE	Schleswig-Holstein	54.586	9.910	1
+The Bottom		BQ	Saba	17.627	-63.250	0
+Thomasberg		AT	Lower Austria	47.567	16.133	0
+Thalwenden		DE	Thuringia	51.350	10.050	0
+Thurn		AT	Tyrol	46.851	12.769	0
+Thaden		DE	Schleswig-Holstein	54.101	9.425	0
+Thomatal		AT	Salzburg	47.067	13.750	0
+Thörl		AT	Styria	47.520	15.223	0
+Thörl	Thoerl	AT	Styria	47.520	15.223	0
+Thedford		US	Nebraska	41.978	-100.576	0
+Thörnich		DE	Rheinland-Pfalz	49.834	6.838	0
+Thörlingen		DE	Rheinland-Pfalz	50.133	7.533	0
+Thierschneck		DE	Thuringia	51.033	11.767	0
+Tha Chana		TH	Surat Thani	9.572	99.166	0
+Tha Chang		TH	Sing Buri	14.761	100.390	0
+Tha Chang		TH	Surat Thani	9.264	99.192	0
+Tha Khantho		TH	Kalasin	16.940	103.246	0
+Tha Li		TH	Loei	17.624	101.421	0
+Tha Luang		TH	Lopburi	15.071	101.098	0
+Tha Maka		TH	Kanchanaburi	13.921	99.766	0
+Tha Phae		TH	Satun	6.790	99.970	0
+Tha Pla		TH	Uttaradit	17.791	100.376	0
+Tha Sae		TH	Chumphon	10.665	99.173	0
+Tha Sala		TH	Nakhon Si Thammarat	8.667	99.931	0
+Tha Song Yang		TH	Tak	17.227	98.226	0
+Tha Takiap		TH	Chachoengsao	13.445	101.610	0
+Tha Tako		TH	Nakhon Sawan	15.642	100.478	0
+Tha Tum		TH	Surin	15.319	103.675	0
+Tha Uthen		TH	Nakhon Phanom	17.576	104.599	0
+Tha Wang Pha		TH	Nan	19.122	100.811	0
+Tha Wung		TH	Lopburi	14.812	100.503	0
+Thai Charoen		TH	Yasothon	16.066	104.440	0
+Thai Mueang		TH	Phang Nga	8.399	98.261	0
+Thalang		TH	Phuket	8.032	98.334	0
+Thamūd		YE	Muhafazat Hadramaout	17.292	49.919	0
+Than To		TH	Yala	6.167	101.180	0
+Thanh Ba		VN	Phu Tho	21.499	105.141	0
+Thanh Bình		VN	Dong Thap	10.562	105.484	0
+Thanh Chương		VN	Nghệ An Province	18.779	105.334	0
+Thanh Hà		VN	Hai Phong	20.898	106.426	0
+Thanh Lưu		VN	Ninh Binh	20.474	105.953	0
+Thanh Miện		VN	Hai Phong	20.787	106.246	0
+Thanh Nê		VN	Hưng Yên Province	20.388	106.438	0
+Thanh Sơn		VN	Phu Tho	21.199	105.179	0
+Thanh Thủy		VN	Phu Tho	21.175	105.284	0
+Thanyaburi		TH	Pathum Thani	14.021	100.734	0
+Thap Put		TH	Phang Nga	8.516	98.640	0
+Thap Sakae		TH	Prachuap Khiri Khan	11.500	99.622	0
+Thawat Buri		TH	Roi Et	16.038	103.746	0
+The Quarter		AI	The Quarter	18.208	-63.042	0
+Thep Sathit		TH	Chaiyaphum	15.392	101.451	0
+Thepha		TH	Songkhla	6.829	100.964	0
+Thepharak		TH	Nakhon Ratchasima	15.309	101.550	0
+Thermalbad Wiesenbad		DE	Saxony	50.617	13.050	0
+Thiersee		AT	Tyrol	47.594	12.118	0
+Thimbleby		GB	England	53.213	-0.144	0
+Thixendale		GB	England	54.043	-0.718	0
+Thiên Tồn		VN	Ninh Binh	20.299	105.952	0
+Thma Bang		KH	Koh Kong	11.629	103.530	0
+Thma Puok		KH	Banteay Meanchey	13.940	103.053	0
+Thoeng		TH	Chiang Rai	19.685	100.195	0
+Thomas Magena home		KE	Kisii County	-0.770	34.751	0
+Thong Pha Phum		TH	Kanchanaburi	14.743	98.631	0
+Thong Saen Khan		TH	Uttaradit	17.471	100.331	0
+Thornbury		GB	England	52.233	-2.550	0
+Thornhaugh		GB	England	52.593	-0.424	0
+Thornton		GB	England	53.500	-3.000	0
+Thornton		GB	England	53.900	-0.850	0
+Thorpe Bassett		GB	England	54.149	-0.686	0
+Thpong		KH	Kampong Speu Province	11.754	104.427	0
+Thruxton		GB	England	52.000	-2.817	0
+Thung Chang		TH	Nan	19.388	100.876	0
+Thung Fon		TH	Udon Thani	17.472	103.260	0
+Thung Hua Chang		TH	Lamphun	18.003	99.028	0
+Thung Khao Luang		TH	Roi Et	15.994	103.863	0
+Thung Sai		TH	Kamphaeng Phet	16.315	99.833	0
+Thung Saliam		TH	Sukhothai	17.321	99.561	0
+Thung Si Udom		TH	Ubon Ratchathani	14.733	104.909	0
+Thung Tako		TH	Chumphon	10.110	99.083	0
+Thung Wa		TH	Satun	7.110	99.756	0
+Thung Yai		TH	Nakhon Si Thammarat	8.301	99.366	0
+Thung Yang Daeng		TH	Pattani	6.618	101.427	0
+Thuận Nam		VN	Lam Dong	10.850	107.879	0
+Thwing		GB	England	54.115	-0.390	0
+Thôn Phúc Hưng		VN	Lam Dong	11.772	108.186	0
+Thôn Phúc Thanh		VN	Lam Dong	11.787	108.173	0
+Thôn Phúc Tân		VN	Lam Dong	11.792	108.156	0
+Thường Tín		VN	Hanoi	20.869	105.861	0
+Thường Xuân		VN	Thanh Hóa Province	19.903	105.347	0
+Thạnh Hóa		VN	Tay Ninh	10.657	106.181	0
+Thạnh Mỹ		VN	Da Nang City	15.749	107.837	0
+Thạnh Mỹ		VN	Lam Dong	11.762	108.495	0
+Thắng		VN	Bac Ninh	21.355	105.983	0
+Thị Trấn Giá Rai		VN	Ca Mau	9.238	105.455	0
+Thị Trấn Gành Hào		VN	Ca Mau	9.032	105.421	0
+Thị Trấn Hòa Bình		VN	Ca Mau	9.285	105.629	0
+Thị Trấn Hùng Quốc		VN	Cao Bằng Province	22.829	106.323	0
+Thị Trấn Long Điền		VN	Ho Chi Minh City (HCMC)	10.486	107.212	0
+Thị Trấn Long Điền	Thi Tran Long GJien	VN	Ho Chi Minh City (HCMC)	10.486	107.212	0
+Thị Trấn Mường Tè		VN	Lai Châu Province	22.381	102.820	0
+Thị Trấn Ngan Dừa		VN	Ca Mau	9.567	105.450	0
+Thị Trấn Phú Mỹ		VN	Ho Chi Minh City (HCMC)	10.604	107.054	0
+Thị Trấn Phước Long		VN	Ca Mau	9.438	105.462	0
+Thị Trấn Quảng Uyên		VN	Cao Bằng Province	22.695	106.442	0
+Thị Trấn Tam Sơn		VN	Tuyen Quang	23.067	104.989	0
+Thị Trấn Thanh Nhật		VN	Cao Bằng Province	22.687	106.670	0
+Thị Trấn Thông Nông		VN	Cao Bằng Province	22.784	105.983	0
+Thị Trấn Tuần Giáo		VN	Điện Biên Province	21.590	103.422	0
+Thị Trấn Tà Lùng		VN	Cao Bằng Province	22.498	106.567	0
+Thị Trấn Tủa Chùa		VN	Điện Biên Province	21.858	103.343	0
+Thị Trấn Vinh Quang		VN	Tuyen Quang	22.741	104.680	0
+Thị Trấn Việt Lâm		VN	Tuyen Quang	22.625	104.960	0
+Thị Trấn Vĩnh Lộc		VN	Tuyen Quang	22.144	105.272	0
+Thị Trấn Vị Xuyên		VN	Tuyen Quang	22.668	104.982	0
+Thị Trấn Yên Thế		VN	Lao Cai	22.111	104.767	0
+Thị Trấn Điện Biên		VN	Điện Biên Province	21.260	103.034	0
+Thị Trấn Điện Biên	Thi Tran GJien Bien	VN	Điện Biên Province	21.260	103.034	0
+Thọ Xuân		VN	Thanh Hóa Province	19.931	105.522	0
+Thống Nhất		VN	Dong Nai	10.951	107.146	0
+Thủ Thừa		VN	Tay Ninh	10.602	106.402	0
+Thứ Mười Một		VN	An Giang	9.611	104.947	0
+Thứa		VN	Bac Ninh	21.019	106.200	0

@@ -1,0 +1,53 @@
+Budapest	Ofen-Pest	HU	Budapest	47.498	19.040	1741
+Buda	Ofen	HU	Budapest	47.500	19.033	510
+Århus	ofusu	DK	Central Jutland	56.157	10.211	285
+Offenbach		DE	Hesse	50.101	8.766	119
+Offenbach	Offenbach am Main	DE	Hesse	50.101	8.766	119
+Offenbach	Offenbakh	DE	Hesse	50.101	8.766	119
+Offa		NG	Kwara State	8.149	4.721	114
+Ōbu	Ofu	JP	Aichi	35.018	136.949	93
+Offenburg		DE	Baden-Wurttemberg	48.474	7.945	59
+Offenburg	Ofenburg	DE	Baden-Wurttemberg	48.474	7.945	59
+Offenburg	Offenbourg	DE	Baden-Wurttemberg	48.474	7.945	59
+Offenburg	Offenburgum	DE	Baden-Wurttemberg	48.474	7.945	59
+Offenburg	offenburuku	DE	Baden-Wurttemberg	48.474	7.945	59
+Ofaqim		IL	Southern District	31.314	34.620	40
+Ōfunato		JP	Iwate	39.072	141.717	35
+Of		TR	Trabzon	40.941	40.259	32
+Officer		AU	Victoria	-38.059	145.409	19
+Offumpo		CI	Lagunes District	5.952	-4.457	11
+Oftringen		CH	Aargau	47.314	7.925	10
+Oftersheim		DE	Baden-Wurttemberg	49.365	8.583	10
+Offenbach an der Queich		DE	Rheinland-Pfalz	49.195	8.198	6
+Offanengo		IT	Lombardy	45.379	9.742	6
+Offa		CI	Lagunes District	5.922	-4.347	6
+Offenbeek		NL	Limburg	51.282	6.095	5
+Offutt Air Force Base		US	Nebraska	41.120	-95.921	5
+Ofterdingen		DE	Baden-Wurttemberg	48.417	9.033	4
+Offemont		FR	Bourgogne-Franche-Comté	47.663	6.878	4
+Offingen		DE	Bavaria	48.483	10.362	4
+Offranville		FR	Normandy	49.872	1.048	4
+Offlaga		IT	Lombardy	45.385	10.117	3
+Offenberg		DE	Bavaria	48.862	12.863	3
+Ofra		PS	West Bank	31.956	35.260	3
+Offida		IT	The Marches	42.935	13.698	3
+Offenau		DE	Baden-Wurttemberg	49.246	9.161	3
+Ófehértó		HU	Szabolcs-Szatmár-Bereg	47.933	22.050	3
+Offoriguié		CI	Lagunes District	5.881	-4.262	2
+Ofterschwang		DE	Bavaria	47.500	10.233	2
+Ofrínion		GR	East Macedonia and Thrace	40.797	23.911	2
+Offstein		DE	Rheinland-Pfalz	49.606	8.238	2
+Offenhausen		DE	Bavaria	49.450	11.413	2
+Offenheim		FR	Grand Est	48.632	7.617	2
+Offagna		IT	The Marches	43.526	13.441	1
+Offenbach-Hundheim		DE	Rheinland-Pfalz	49.617	7.551	1
+Offenhausen		AT	Upper Austria	48.150	13.833	1
+Offekerque		FR	Hauts-de-France	50.942	2.020	1
+Offwiller		FR	Grand Est	48.911	7.544	1
+Offdilln		DE	Hesse	50.826	8.230	1
+Offenheim		DE	Rheinland-Pfalz	49.726	8.030	1
+Offagne		BE	Wallonia	49.885	5.174	1
+Ofena		IT	Abruzzo	42.325	13.759	0
+Offenbüttel		DE	Schleswig-Holstein	54.170	9.355	0
+Offenbüttel	Offenbuettel	DE	Schleswig-Holstein	54.170	9.355	0
+Ofu		AS	Manu'a	-14.171	-169.679	0

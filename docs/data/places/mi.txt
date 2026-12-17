@@ -1,0 +1,2769 @@
+Istanbul	Micklagard	TR	Istanbul	41.014	28.950	15702
+Istanbul	Mikligardur	TR	Istanbul	41.014	28.950	15702
+Ho Chi Minh City	Minh City	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Cairo	Misr	EG	Cairo	30.063	31.250	9607
+Fuzhou	Min Hsien	CN	Fujian	26.061	119.306	4094
+Fuzhou	Min-hou	CN	Fujian	26.061	119.306	4094
+Fuzhou	Min-hou-hsien	CN	Fujian	26.061	119.306	4094
+Fuzhou	Min-hou-hsien-ch'eng	CN	Fujian	26.061	119.306	4094
+Fuzhou	Minhow	CN	Fujian	26.061	119.306	4094
+Fuzhou	Minhow-hsien	CN	Fujian	26.061	119.306	4094
+Minhang		CN	Shanghai	31.109	121.375	2717
+Minhang	Min-hang-chen	CN	Shanghai	31.109	121.375	2717
+Minhang	Ming-hang	CN	Shanghai	31.109	121.375	2717
+Minhang	Minkhan	CN	Shanghai	31.109	121.375	2717
+Minhang	min xing	CN	Shanghai	31.109	121.375	2717
+Medan	mian lan	ID	North Sumatra	3.583	98.667	2486
+Nagoya	ming gu wu	JP	Aichi	35.181	136.906	2332
+Nagoya	ming gu wu shi	JP	Aichi	35.181	136.906	2332
+Minsk		BY	Minsk City	53.900	27.567	1742
+Minsk	Miensk	BY	Minsk City	53.900	27.567	1742
+Minsk	Mins'k	BY	Minsk City	53.900	27.567	1742
+Minsk	Minsc	BY	Minsk City	53.900	27.567	1742
+Minsk	Minscum	BY	Minsk City	53.900	27.567	1742
+Minsk	Minsk osh	BY	Minsk City	53.900	27.567	1742
+Minsk	Minska	BY	Minsk City	53.900	27.567	1742
+Minsk	Minskaj	BY	Minsk City	53.900	27.567	1742
+Minsk	Minskas	BY	Minsk City	53.900	27.567	1742
+Minsk	Minsko	BY	Minsk City	53.900	27.567	1742
+Minsk	Minszk	BY	Minsk City	53.900	27.567	1742
+Minsk	ming si ke	BY	Minsk City	53.900	27.567	1742
+Minsk	ming si ke shi	BY	Minsk City	53.900	27.567	1742
+Minsk	minseukeu	BY	Minsk City	53.900	27.567	1742
+Minsk	minsuku	BY	Minsk City	53.900	27.567	1742
+Minsk	min‍s‍ka	BY	Minsk City	53.900	27.567	1742
+Phoenix	Mill City	US	Arizona	33.448	-112.074	1650
+Mianyang		CN	Sichuan	31.468	104.682	1550
+Mianyang	Mianyang Shi	CN	Sichuan	31.468	104.682	1550
+Mianyang	Mien Duong	CN	Sichuan	31.468	104.682	1550
+Mianyang	Mien-chou	CN	Sichuan	31.468	104.682	1550
+Mianyang	Mien-jang	CN	Sichuan	31.468	104.682	1550
+Mianyang	Mien-yang	CN	Sichuan	31.468	104.682	1550
+Mianyang	Mien-yang-hsien	CN	Sichuan	31.468	104.682	1550
+Mianyang	Mienchow	CN	Sichuan	31.468	104.682	1550
+Mianyang	Mieng-iong	CN	Sichuan	31.468	104.682	1550
+Mianyang	Mienjan	CN	Sichuan	31.468	104.682	1550
+Mianyang	mian yang	CN	Sichuan	31.468	104.682	1550
+Mianyang	mian yang shi	CN	Sichuan	31.468	104.682	1550
+Munich	Minca	DE	Bavaria	48.137	11.575	1505
+Munich	Minche	DE	Bavaria	48.137	11.575	1505
+Munich	Minga	DE	Bavaria	48.137	11.575	1505
+Munich	Minhen	DE	Bavaria	48.137	11.575	1505
+Munich	Minhene	DE	Bavaria	48.137	11.575	1505
+Munich	Minkhen	DE	Bavaria	48.137	11.575	1505
+Munich	Miunchenas	DE	Bavaria	48.137	11.575	1505
+Munich	Miwnix	DE	Bavaria	48.137	11.575	1505
+Munich	mi wnik	DE	Bavaria	48.137	11.575	1505
+Munich	mi'unika	DE	Bavaria	48.137	11.575	1505
+Munich	mi'unikha	DE	Bavaria	48.137	11.575	1505
+Munich	miunkheni	DE	Bavaria	48.137	11.575	1505
+Munich	miyunik	DE	Bavaria	48.137	11.575	1505
+Munich	miyuniki	DE	Bavaria	48.137	11.575	1505
+Milan		IT	Lombardy	45.464	9.190	1371
+Milan	Milaan	IT	Lombardy	45.464	9.190	1371
+Milan	Milana	IT	Lombardy	45.464	9.190	1371
+Milan	Milanas	IT	Lombardy	45.464	9.190	1371
+Milan	Milano	IT	Lombardy	45.464	9.190	1371
+Milan	Milanu	IT	Lombardy	45.464	9.190	1371
+Milan	Milao	IT	Lombardy	45.464	9.190	1371
+Milan	mi lan	IT	Lombardy	45.464	9.190	1371
+Milan	milani	IT	Lombardy	45.464	9.190	1371
+Milan	millano	IT	Lombardy	45.464	9.190	1371
+Milan	mirano	IT	Lombardy	45.464	9.190	1371
+Meerut	Mirat	IN	Uttar Pradesh	28.980	77.706	1223
+Meerut	Miratas	IN	Uttar Pradesh	28.980	77.706	1223
+Meerut	Mirut	IN	Uttar Pradesh	28.980	77.706	1223
+Meerut	mi la te	IN	Uttar Pradesh	28.980	77.706	1223
+Meerut	mirarr	IN	Uttar Pradesh	28.980	77.706	1223
+Meerut	mirat nagaram	IN	Uttar Pradesh	28.980	77.706	1223
+Meerut	mirata	IN	Uttar Pradesh	28.980	77.706	1223
+Meerut	miruta	IN	Uttar Pradesh	28.980	77.706	1223
+Meishan	Mi Son	CN	Sichuan	30.044	103.837	1108
+Meishan	Mi-sang	CN	Sichuan	30.044	103.837	1108
+Donetsk	Misto mil'jona trojand	UA	Donetsk	48.023	37.802	902
+Donetsk	Misto miliona troiand	UA	Donetsk	48.023	37.802	902
+Donetsk	Misto milyona troyand	UA	Donetsk	48.023	37.802	902
+Bhayandar	Mira-Bhayandar	IN	Maharashtra	19.302	72.851	809
+Denver	Mile-High City	US	Colorado	39.739	-104.985	729
+Mississauga		CA	Ontario	43.579	-79.658	718
+Mississauga	Misisaga	CA	Ontario	43.579	-79.658	718
+Mississauga	Misisoga	CA	Ontario	43.579	-79.658	718
+Mississauga	Misisogo	CA	Ontario	43.579	-79.658	718
+Mississauga	Missisoga	CA	Ontario	43.579	-79.658	718
+Mississauga	Mississoga	CA	Ontario	43.579	-79.658	718
+Mississauga	mi xi sha jia	CA	Ontario	43.579	-79.658	718
+Mississauga	mishisaga	CA	Ontario	43.579	-79.658	718
+Mississauga	misisogeo	CA	Ontario	43.579	-79.658	718
+Mingguang		CN	Anhui	32.780	117.964	645
+Mingguang	Ming-kuang	CN	Anhui	32.780	117.964	645
+Mingguang	Ming-kuang-chen	CN	Anhui	32.780	117.964	645
+Mingguang	Mingkwang	CN	Anhui	32.780	117.964	645
+Mingguang	Minguan	CN	Anhui	32.780	117.964	645
+Milwaukee		US	Wisconsin	43.039	-87.906	564
+Milwaukee	Mil-wah-kie	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milgouoki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milioke	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Millewacki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Millicki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milo-aki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milouagui	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milouakik	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milowages	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Miluoki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Miluokʻi	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milvauchia	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milvoki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milvokio	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milvokis	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milwacky	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milwahkie	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milwalka	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milwalky	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milwarck	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milwarik	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milwaucki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Milwaukie	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Minewaki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Miniaki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	Minnawack	US	Wisconsin	43.039	-87.906	564
+Milwaukee	mi er wo ji	US	Wisconsin	43.039	-87.906	564
+Milwaukee	mil wxki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	mil-woki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	mila'oyaki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	milavoki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	miluokʼi	US	Wisconsin	43.039	-87.906	564
+Milwaukee	milvaki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	milvakki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	milvauki	US	Wisconsin	43.039	-87.906	564
+Milwaukee	miruuoki	US	Wisconsin	43.039	-87.906	564
+San Miguel de Tucumán	Miguel de Tucumán	AR	Tucuman	-26.816	-65.211	549
+Mirpur Model Thana		BD	Dhaka Division	23.809	90.361	547
+Mirpur Model Thana	Mirpur Model Tana	BD	Dhaka Division	23.809	90.361	547
+Mianzhu, Deyang, Sichuan		CN	Sichuan	31.338	104.221	510
+Zhucheng	Mizhou	CN	Shandong	35.995	119.397	499
+Zhucheng	mi zhou	CN	Shandong	35.995	119.397	499
+Miami		US	Florida	25.774	-80.194	487
+Miami	Miamia	US	Florida	25.774	-80.194	487
+Miami	Miamo	US	Florida	25.774	-80.194	487
+Miami	miyami	US	Florida	25.774	-80.194	487
+Kansas City	Milton	US	Missouri	39.100	-94.579	475
+Kenitra	Mina Hassan Tani	MA	Rabat-Salé-Kénitra	34.261	-6.580	471
+Mykolayiv	Mikolaiv	UA	Mykolaiv	46.976	31.993	470
+Mykolayiv	Mikolajiv	UA	Mykolaiv	46.976	31.993	470
+Mykolayiv	Mikolajow	UA	Mykolaiv	46.976	31.993	470
+Mixco		GT	Guatemala	14.631	-90.607	466
+Mixco	Mishko	GT	Guatemala	14.631	-90.607	466
+Minna		NG	Niger State	9.615	6.548	425
+Minna	min'na	NG	Niger State	9.615	6.548	425
+Minna	mina	NG	Niger State	9.615	6.548	425
+Minna	ming na	NG	Niger State	9.615	6.548	425
+Minneapolis		US	Minnesota	44.980	-93.264	411
+Minneapolis	Min-ni-a-po-li-su	US	Minnesota	44.980	-93.264	411
+Minneapolis	Mineapalis	US	Minnesota	44.980	-93.264	411
+Minneapolis	Mineapoli	US	Minnesota	44.980	-93.264	411
+Minneapolis	Mineapolis	US	Minnesota	44.980	-93.264	411
+Minneapolis	Mineapolisa	US	Minnesota	44.980	-93.264	411
+Minneapolis	Minyapolis	US	Minnesota	44.980	-93.264	411
+Minneapolis	mineaporisu	US	Minnesota	44.980	-93.264	411
+Minneapolis	minepolisa	US	Minnesota	44.980	-93.264	411
+Minneapolis	ming ni a bo li si	US	Minnesota	44.980	-93.264	411
+Minneapolis	ming ni ya bo li si	US	Minnesota	44.980	-93.264	411
+Minneapolis	miniaepolliseu	US	Minnesota	44.980	-93.264	411
+Minneapolis	miniyapolisa	US	Minnesota	44.980	-93.264	411
+Minneapolis	miniyappolis	US	Minnesota	44.980	-93.264	411
+Minneapolis	minniyapolis	US	Minnesota	44.980	-93.264	411
+Miyazaki		JP	Miyazaki	31.917	131.417	401
+Miyazaki	Mijadzaki	JP	Miyazaki	31.917	131.417	401
+Miyazaki	Miyazaki-shi	JP	Miyazaki	31.917	131.417	401
+Miyazaki	Miyazakishi	JP	Miyazaki	31.917	131.417	401
+Bengkulu	ming gu lu shi	ID	Bengkulu	-3.800	102.266	397
+Heliopolis	Misr al Jadidah	EG	Cairo	30.109	31.379	387
+Heliopolis	Misr el-Gedida	EG	Cairo	30.109	31.379	387
+Minato		JP	Wakayama	34.215	135.150	375
+Miguel Hidalgo		MX	Mexico City	19.434	-99.200	373
+Miguel Hidalgo	Migel Khidalgo	MX	Mexico City	19.434	-99.200	373
+Mingora		PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Mingora	Min'nkaora	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Mingora	Mingaora	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Mingora	Minqora	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Mingora	migora	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Mingora	min ko ra	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Mingora	minangora	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Mingora	ming ge la	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Mingora	ming jiao la	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Mingora	ming-gola	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Mingora	minkora	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Misratah		LY	Misratah	32.375	15.093	356
+Misratah	Misrataa	LY	Misratah	32.375	15.093	356
+Misratah	Misurata	LY	Misratah	32.375	15.093	356
+Misratah	misarata	LY	Misratah	32.375	15.093	356
+Misratah	misarataha	LY	Misratah	32.375	15.093	356
+Misratah	misiratahi	LY	Misratah	32.375	15.093	356
+Lincang	Mien-ning	CN	Yunnan	23.880	100.095	324
+Lincang	Mien-ning-hsien	CN	Yunnan	23.880	100.095	324
+Lincang	Mienningting	CN	Yunnan	23.880	100.095	324
+San Miguelito	Miguelito	PA	Panamá	9.050	-79.471	322
+Münster	Minster	DE	North Rhine-Westphalia	51.962	7.626	308
+Münster	Minstere	DE	North Rhine-Westphalia	51.962	7.626	308
+Münster	Miunsteris	DE	North Rhine-Westphalia	51.962	7.626	308
+Münster	ming si te	DE	North Rhine-Westphalia	51.962	7.626	308
+Akashi	ming shi	JP	Hyōgo	34.655	135.007	304
+Akashi	ming shi shi	JP	Hyōgo	34.655	135.007	304
+Hamburg-Mitte	Mitte	DE	Hamburg	53.550	10.017	301
+Miri		MY	Sarawak	4.399	113.992	301
+Miri	mili	MY	Sarawak	4.399	113.992	301
+Meads	mi zi	US	Kentucky	38.413	-82.709	289
+Henderson	Midway City	US	Nevada	36.040	-114.982	286
+Minya		EG	Minya	28.092	30.758	284
+Minya	Minia	EG	Minya	28.092	30.758	284
+Minya	Minieh	EG	Minya	28.092	30.758	284
+Newark	Milford	US	New Jersey	40.736	-74.172	282
+Binjai	min li	ID	North Sumatra	3.600	98.485	279
+Kaili	Miao-tsu-tzu-chih-ch'u	CN	Guizhou	26.586	107.980	276
+Mỹ Tho	Mita	VN	Dong Thap	10.360	106.360	271
+Mỹ Tho	Mitho	VN	Dong Thap	10.360	106.360	271
+Mỹ Tho	mi to	VN	Dong Thap	10.360	106.360	271
+Mỹ Tho	miso	VN	Dong Thap	10.360	106.360	271
+Mito		JP	Ibaraki	36.350	140.450	271
+Mito	Mito-shi	JP	Ibaraki	36.350	140.450	271
+Mito	Mitoshi	JP	Ibaraki	36.350	140.450	271
+Mirpur Khas		PK	Sindh	25.528	69.013	268
+Mirpur Khas	mi er bu er ha si	PK	Sindh	25.528	69.013	268
+Minato City		JP	Tokyo	35.658	139.751	260
+Fort Wayne	Miami Town	US	Indiana	41.131	-85.129	260
+Milton Keynes		GB	England	52.042	-0.756	256
+Milton Keynes	Middeltūn þǣra de Cahaignes	GB	England	52.042	-0.756	256
+Milton Keynes	Milton Keinsas	GB	England	52.042	-0.756	256
+Milton Keynes	Milton Kins	GB	England	52.042	-0.756	256
+Milton Keynes	Milton-Kinz	GB	England	52.042	-0.756	256
+Milton Keynes	mi er dun kai en si	GB	England	52.042	-0.756	256
+Milton Keynes	mil tan khiy ns	GB	England	52.042	-0.756	256
+Milton Keynes	milteonkeinseu	GB	England	52.042	-0.756	256
+San Miguel	Miguel	SV	San Miguel Department	13.483	-88.182	247
+Xiantao	Mianyang	CN	Hubei	30.371	113.443	239
+Xiantao	Mien-yang	CN	Hubei	30.371	113.443	239
+Xiantao	Mien-yang Hsien	CN	Hubei	30.371	113.443	239
+Fremont	Mission San Jose	US	California	37.548	-121.989	232
+Mymensingh	mimanasigha	BD	Mymensingh Division	24.756	90.406	225
+Mymensingh	mimenisiniግ	BD	Mymensingh Division	24.756	90.406	225
+Mymensingh	mimenshingu	BD	Mymensingh Division	24.756	90.406	225
+Minamirinkan		JP	Kanagawa	35.495	139.443	224
+Minamirinkan	Minami Rinkan Yamato	JP	Kanagawa	35.495	139.443	224
+Minamirinkan	Minami-rinkan	JP	Kanagawa	35.495	139.443	224
+Mainz	mins	DE	Rheinland-Pfalz	49.982	8.280	223
+Mirzāpur		IN	Uttar Pradesh	25.145	82.565	220
+Mirzāpur	Mirzapur-cum-Vindhyachal	IN	Uttar Pradesh	25.145	82.565	220
+Mirzāpur	Mirzapuro	IN	Uttar Pradesh	25.145	82.565	220
+Mirzāpur	Mirzarpur	IN	Uttar Pradesh	25.145	82.565	220
+Messina	Missina	IT	Sicily	38.194	15.553	220
+Arba Minch	Minch	ET	South Ethiopia Regional State	6.033	37.550	201
+Arba Minch	Minghi	ET	South Ethiopia Regional State	6.033	37.550	201
+Middelburg		ZA	Mpumalanga	-25.775	29.465	196
+Middelburg	Middelberg	ZA	Mpumalanga	-25.775	29.465	196
+Middelburg	mi de er bao	ZA	Mpumalanga	-25.775	29.465	196
+Kamirenjaku	Mitaka	JP	Tokyo	35.694	139.555	195
+Kamirenjaku	Mitaka-machi	JP	Tokyo	35.694	139.555	195
+Kamirenjaku	Mitaka-mura	JP	Tokyo	35.694	139.555	195
+Khairpur Mir’s	Mir’s	PK	Sindh	27.529	68.759	191
+Miraflores		PE	Lima region	-12.113	-77.033	187
+Meiktila	Miktila	MM	Mandalay Region	20.878	95.858	177
+San Miguel de Allende	Miguel de Allende	MX	Guanajuato	20.915	-100.744	175
+Mülheim	Milchaim	DE	North Rhine-Westphalia	51.432	6.880	173
+Arad	Micalaca	RO	Arad County	46.183	21.317	169
+Arad	Mikelaka	RO	Arad County	46.183	21.317	169
+San Miguel	Miguel	AR	Buenos Aires	-34.543	-58.712	169
+Mahābād	mih abad	IR	West Azerbaijan	36.763	45.722	168
+Miass		RU	Chelyabinsk	55.046	60.108	168
+Miass	Miasa	RU	Chelyabinsk	55.046	60.108	168
+Miass	Miasas	RU	Chelyabinsk	55.046	60.108	168
+Miass	Miassz	RU	Chelyabinsk	55.046	60.108	168
+Miass	Mijas	RU	Chelyabinsk	55.046	60.108	168
+Miass	mi a si	RU	Chelyabinsk	55.046	60.108	168
+Miass	miaseu	RU	Chelyabinsk	55.046	60.108	168
+Miass	miasu	RU	Chelyabinsk	55.046	60.108	168
+Ashkelon	Migdal Ascalon	IL	Southern District	31.669	34.571	167
+Ashkelon	Migdal Ashqelon	IL	Southern District	31.669	34.571	167
+Ashkelon	Migdal Gad	IL	Southern District	31.669	34.571	167
+Musoma	Misoma	TZ	Mara	-1.500	33.800	164
+Miyakonojō		JP	Miyazaki	31.733	131.067	161
+Miyakonojō	Mijakonodzh'o	JP	Miyazaki	31.733	131.067	161
+Miyakonojō	Mijakonodzjo	JP	Miyazaki	31.733	131.067	161
+Miyakonojō	Mijakonojo	JP	Miyazaki	31.733	131.067	161
+Miyakonojō	Mijakonođo	JP	Miyazaki	31.733	131.067	161
+Miyakonojō	Miyakonozyo	JP	Miyazaki	31.733	131.067	161
+Miyakonojō	Miyakonozyo-chhi	JP	Miyazaki	31.733	131.067	161
+Miyakonojō	mi ya koa noa co	JP	Miyazaki	31.733	131.067	161
+Miyakonojō	miyakonojo si	JP	Miyazaki	31.733	131.067	161
+Mytishchi	Mitischi	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mitisci	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mitishchi	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mitishhi	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mitisi	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mitisxi	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mityiscsi	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Miytisci	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	mitisichi	RU	Moscow Oblast	55.911	37.730	161
+San Miguel del Padrón	Miguel del Padrón	CU	Havana	23.095	-82.327	159
+Patos de Minas	Minas	BR	Minas Gerais	-18.579	-46.518	159
+Al Miqdādīyah	Miqdādīyah	IQ	Diyala	33.979	44.937	156
+Miskolc		HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Miskolc	Mishkol'c	HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Miskolc	Mishkolc	HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Miskolc	Mishkovec'	HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Miskolc	Miskolca	HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Miskolc	Miskolcas	HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Miskolc	Miskolcz	HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Miskolc	Miskole	HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Miskolc	Miskovec	HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Miskolc	Miszkolc	HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Miskolc	mi shen ke er ci	HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Miskolc	mishukorutsu	HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Miskolc	misyukolcheu	HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Mīt Ghamr		EG	Dakahlia	30.715	31.259	154
+Mīt Ghamr	Mit Ghamr and Kafr el-Batal	EG	Dakahlia	30.715	31.259	154
+Mīt Ghamr	Mit Ghamr wa Kafr al Batal	EG	Dakahlia	30.715	31.259	154
+Mīt Ghamr	Mit-Gamr	EG	Dakahlia	30.715	31.259	154
+Medinīpur	Midnapor	IN	West Bengal	22.421	87.323	153
+Medinīpur	Midnapore	IN	West Bengal	22.421	87.323	153
+Medinīpur	Midnapur	IN	West Bengal	22.421	87.323	153
+Bintulu	min dou lu	MY	Sarawak	3.167	113.033	152
+Yonago	mi zi	JP	Tottori	35.433	133.333	149
+Yonago	mi zi shi	JP	Tottori	35.433	133.333	149
+Villeray–Saint-Michel–Parc-Extension	Michel–Parc Extension	CA	Quebec	45.559	-73.605	145
+Syracuse	Milan	US	New York	43.048	-76.147	144
+Middlesbrough		GB	England	54.576	-1.235	143
+Middlesbrough	Middlebrough	GB	England	54.576	-1.235	143
+Middlesbrough	Middlesborough	GB	England	54.576	-1.235	143
+Middlesbrough	Midlsbra	GB	England	54.576	-1.235	143
+Middlesbrough	Midlsbro	GB	England	54.576	-1.235	143
+Middlesbrough	Midulzbro	GB	England	54.576	-1.235	143
+Middlesbrough	Mintlesmpro	GB	England	54.576	-1.235	143
+Middlesbrough	mi de er si bo lei	GB	England	54.576	-1.235	143
+Middlesbrough	mid deilsbe rx	GB	England	54.576	-1.235	143
+Middlesbrough	midalsabro	GB	England	54.576	-1.235	143
+Middlesbrough	mideuljeubeuleo	GB	England	54.576	-1.235	143
+Middlesbrough	midlzbro	GB	England	54.576	-1.235	143
+Middlesbrough	midoruzubura	GB	England	54.576	-1.235	143
+Misato, Saitama		JP	Saitama	35.844	139.883	142
+Misato, Saitama	Misato-chhi	JP	Saitama	35.844	139.883	142
+Misato, Saitama	misato si	JP	Saitama	35.844	139.883	142
+Myingyan	Mijngjan	MM	Mandalay Region	21.460	95.388	142
+Myingyan	min jian	MM	Mandalay Region	21.460	95.388	142
+Myingyan	mindjan	MM	Mandalay Region	21.460	95.388	142
+Myingyan	minjian	MM	Mandalay Region	21.460	95.388	142
+Mtwara	Mikindani	TZ	Mtwara	-10.267	40.183	141
+Mian Channun		PK	Punjab	30.441	72.357	140
+Metairie	mitiry  lwyyzyana	US	Louisiana	29.984	-90.153	138
+Miramar		US	Florida	25.987	-80.232	137
+Miramar	mi la ma er	US	Florida	25.987	-80.232	137
+Miramar	miramara	US	Florida	25.987	-80.232	137
+Minoh		JP	Osaka	34.827	135.471	137
+Minoh	Mino-shi	JP	Osaka	34.827	135.471	137
+Minoh	Minoh City	JP	Osaka	34.827	135.471	137
+Minoh	Minoo	JP	Osaka	34.827	135.471	137
+Mingaladon		MM	Yangon	16.924	96.098	136
+Cẩm Phả Mines	Mines	VN	Quảng Ninh	21.017	107.300	135
+Mīāndoāb		IR	West Azerbaijan	36.967	46.110	134
+Mīāndoāb	Miandow Ab	IR	West Azerbaijan	36.967	46.110	134
+Mīāndoāb	Miandowab	IR	West Azerbaijan	36.967	46.110	134
+Mīāndoāb	Mianduab	IR	West Azerbaijan	36.967	46.110	134
+Mīāndoāb	Miyandoab	IR	West Azerbaijan	36.967	46.110	134
+Mīāndoāb	Miyanduab	IR	West Azerbaijan	36.967	46.110	134
+Milagro		EC	Guayas	-2.134	-79.593	134
+Milagro	Milagras	EC	Guayas	-2.134	-79.593	134
+Milagro	Milankro	EC	Guayas	-2.134	-79.593	134
+Milagro	mi la ge luo	EC	Guayas	-2.134	-79.593	134
+Milagro	mi la kor	EC	Guayas	-2.134	-79.593	134
+Milagro	milakiro	EC	Guayas	-2.134	-79.593	134
+Milagro	millageulo	EC	Guayas	-2.134	-79.593	134
+Milagro	miraguro	EC	Guayas	-2.134	-79.593	134
+Milton		CA	Ontario	43.517	-79.883	133
+Milton	Miltan	CA	Ontario	43.517	-79.883	133
+Milton	mi er dun	CA	Ontario	43.517	-79.883	133
+Milton	miruton	CA	Ontario	43.517	-79.883	133
+Midland		US	Texas	31.997	-102.078	133
+Midland	Midlend	US	Texas	31.997	-102.078	133
+Midland	Midway	US	Texas	31.997	-102.078	133
+Midland	mi de lan	US	Texas	31.997	-102.078	133
+Midland	middorando	US	Texas	31.997	-102.078	133
+Midland	mideullaendeu	US	Texas	31.997	-102.078	133
+Mingala Tangnyunt		MM	Yangon	16.789	96.172	132
+Mingala Tangnyunt	Mingala Tangnjunt	MM	Yangon	16.789	96.172	132
+Dimitrovgrad	Mitreen' osh	RU	Ulyanovsk	54.214	49.618	132
+Mianwali		PK	Punjab	32.578	71.528	130
+Mianwali	Mianvali	PK	Punjab	32.578	71.528	130
+Mykilska Borshchahivka	Mikil's'ka Borshhagivka	UA	Kyiv City	50.426	30.374	127
+Mykilska Borshchahivka	Mikil'skaja Borshhagovka	UA	Kyiv City	50.426	30.374	127
+Topeka	Mid-Continent	US	Kansas	39.048	-95.678	126
+Munūf	MINUF	EG	Monufia	30.466	30.932	126
+New Mirpur City	Mirpur	PK	Azad Kashmir	33.148	73.752	124
+New Mirpur City	Mirpur City	PK	Azad Kashmir	33.148	73.752	124
+New Mirpur City	mi er bu er	PK	Azad Kashmir	33.148	73.752	124
+New Mirpur City	mirapura	PK	Azad Kashmir	33.148	73.752	124
+Jiaohe	Minzhu	CN	Jilin	43.721	127.335	123
+Jiaohe	min zhu	CN	Jilin	43.721	127.335	123
+Malindi	milindi	KE	Kilifi County	-3.218	40.117	120
+Miramar		MX	Tamaulipas	22.361	-97.900	119
+Tsentralno-Miskyi	Miskyi	UA	Donetsk	48.302	38.032	118
+Midsayap		PH	Soccsksargen	7.191	124.530	117
+Midsayap	Midsajap	PH	Soccsksargen	7.191	124.530	117
+Möng Yang	mineyaannmyahoet	MM	Shan State	21.848	99.677	117
+Mỹ Hào	Mij Khao	VN	Hưng Yên Province	20.917	106.083	116
+Ezeiza	Ministro Pistarini	AR	Buenos Aires	-34.854	-58.525	115
+Mingshui		CN	Shandong	36.717	117.500	115
+Mingshui	Ming-shui-chen	CN	Shandong	36.717	117.500	115
+Mingshui	Minshuj	CN	Shandong	36.717	117.500	115
+Phool Nagar	Mian-ki-Maur	PK	Punjab	31.202	73.949	115
+Phool Nagar	Mianke Mor	PK	Punjab	31.202	73.949	115
+Phool Nagar	Mianwala	PK	Punjab	31.202	73.949	115
+Elmhurst	Middeburgh	US	New York	40.736	-73.878	113
+Elmhurst	Middelburg	US	New York	40.736	-73.878	113
+Elmhurst	Middelburgh	US	New York	40.736	-73.878	113
+Miami Gardens		US	Florida	25.942	-80.246	113
+Minatitlán		MX	Veracruz	18.000	-94.557	112
+Minatitlán	mi na di te lan	MX	Veracruz	18.000	-94.557	112
+Mulhouse	Milkhauzen	FR	Grand Est	47.752	7.329	111
+Mulhouse	Miluz	FR	Grand Est	47.752	7.329	111
+Mulhouse	Miluza	FR	Grand Est	47.752	7.329	111
+Mulhouse	Miuluzas	FR	Grand Est	47.752	7.329	111
+Mulhouse	mi lu si	FR	Grand Est	47.752	7.329	111
+Mulhouse	miuluzi	FR	Grand Est	47.752	7.329	111
+Cambridge	Mishawum	US	Massachusetts	42.375	-71.106	110
+Mishima		JP	Shizuoka	35.117	138.917	108
+Mishima	Misima	JP	Shizuoka	35.117	138.917	108
+Mishima	Misima-chhi	JP	Shizuoka	35.117	138.917	108
+Mishima	Misyima	JP	Shizuoka	35.117	138.917	108
+Mishima	mi chi ma	JP	Shizuoka	35.117	138.917	108
+Mishima	misima si	JP	Shizuoka	35.117	138.917	108
+Mitrovicë		XK	Mitrovica	42.883	20.867	107
+Mitrovicë	Mitrovica	XK	Mitrovica	42.883	20.867	107
+Mitrovicë	mitirovice	XK	Mitrovica	42.883	20.867	107
+Mitrovicë	mitorovuitsue	XK	Mitrovica	42.883	20.867	107
+Mitrovicë	mitrobhice	XK	Mitrovica	42.883	20.867	107
+Mīāneh		IR	East Azerbaijan	37.421	47.715	106
+Mīāneh	Miyaneh	IR	East Azerbaijan	37.421	47.715	106
+Mingachevir		AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	Min'nkatsebir	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	Mingacevir	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	Mingaecevir	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	Mingechaur	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	Mingechaurges	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	Mingeczaur	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	Mingelchaur	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	Mingǝçevir	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	Mingəçevir	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	Miңchaevir	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	Miңchevir	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	Miңgəchevir	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	migacevira	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	ming gai qia wu er	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	mingacebhira	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	mingacevira	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	mingachevuiru	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	minigaceviri	AZ	Mingacevir City	40.764	47.062	106
+Mityana		UG	Central Region	0.417	32.023	105
+Mityana	Mit'jana	UG	Central Region	0.417	32.023	105
+Mityana	Mitiyana	UG	Central Region	0.417	32.023	105
+Nikopol	Mikitin Rig	UA	Dnipropetrovsk	47.568	34.391	105
+Nikopol	Mikitins'ka Sich	UA	Dnipropetrovsk	47.568	34.391	105
+Nikopol	Mikopil'	UA	Dnipropetrovsk	47.568	34.391	105
+Miryalaguda		IN	Telangana	16.872	79.562	105
+Miryalaguda	Mir'jalaguda	IN	Telangana	16.872	79.562	105
+Miryalaguda	Mirialguda	IN	Telangana	16.872	79.562	105
+Miryalaguda	Miriyalguda	IN	Telangana	16.872	79.562	105
+Miryalaguda	Miryalguda	IN	Telangana	16.872	79.562	105
+Mitte		DE	State of Berlin	52.520	13.405	102
+Mitte	Mite	DE	State of Berlin	52.520	13.405	102
+Mezhdurechensk	Miezdurieczensk	RU	Kuzbass	53.690	88.062	101
+Manbij	Minbej	SY	Aleppo	36.528	37.955	99
+Minyā al Qamḩ		EG	Sharqia	30.516	31.346	99
+Minyā al Qamḩ	Minin el Kombo	EG	Sharqia	30.516	31.346	99
+Minyā al Qamḩ	Minya el-Qamh	EG	Sharqia	30.516	31.346	99
+Minyā al Qamḩ	Minyet el-Qamh	EG	Sharqia	30.516	31.346	99
+Itoshima	mi dao	JP	Fukuoka	33.542	130.184	99
+Mīnāb		IR	Hormozgan	27.131	57.087	98
+Mission Viejo		US	California	33.600	-117.672	97
+Mission Viejo	Mishen-V'ekho	US	California	33.600	-117.672	97
+Mission Viejo	Mishn-Vekho	US	California	33.600	-117.672	97
+Mission Viejo	Mishon Vijekho	US	California	33.600	-117.672	97
+Mission Viejo	Mishun Viekho	US	California	33.600	-117.672	97
+Mission Viejo	mi shen wei ye huo	US	California	33.600	-117.672	97
+Mission Viejo	misana bhi'eyo	US	California	33.600	-117.672	97
+Mission Viejo	misshonbieho	US	California	33.600	-117.672	97
+Mission Viejo	misyeonbieho	US	California	33.600	-117.672	97
+Ventura	Mishkanakan	US	California	34.278	-119.293	97
+Ventura	Mitskanakan	US	California	34.278	-119.293	97
+Yonezawa	mi ze	JP	Yamagata	37.910	140.117	94
+Yonezawa	mi ze shi	JP	Yamagata	37.910	140.117	94
+Michurinsk		RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	Michurins'k	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	Michurynsk	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	Miciurinsk	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	Micurinsk	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	Miczurynsk	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	Mitchourinsk	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	Mitjurinsk	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	Mitschurinsk	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	Mitschurnisk	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	Mitsjoerinsk	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	Mitsjurinsk	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	Mitsurinsk	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	Mitxurinsk	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	mi qiu lin si ke	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	michulinseukeu	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	michurinsuku	RU	Tambov Oblast	52.908	40.482	93
+Flatbush	Middelwout	US	New York	40.652	-73.959	93
+Flatbush	Middewout	US	New York	40.652	-73.959	93
+Ozamiz City	Misamis	PH	Northern Mindanao	8.148	123.841	93
+Moa	Minas de Hierro Moa	CU	Holguín Province	20.658	-74.951	93
+Maizuru	misu ru	JP	Kyoto	35.450	135.333	92
+Miami Beach		US	Florida	25.791	-80.130	92
+Meshgīn Shahr	Mishgin	IR	Ardabil Province	38.399	47.682	91
+Myitkyina	Michina	MM	Kachin State	25.383	97.396	91
+Myitkyina	Mitkina	MM	Kachin State	25.383	97.396	91
+Myitkyina	mi zhi na	MM	Kachin State	25.383	97.396	91
+Myitkyina	mit ci na	MM	Kachin State	25.383	97.396	91
+Myitkyina	mitchina	MM	Kachin State	25.383	97.396	91
+Myitkyina	mitikina	MM	Kachin State	25.383	97.396	91
+Mihara		JP	Hiroshima	34.400	133.083	91
+Mihara	Mihama	JP	Hiroshima	34.400	133.083	91
+Mihara	Mihara-chhi	JP	Hiroshima	34.400	133.083	91
+Mihara	Mikhara	JP	Hiroshima	34.400	133.083	91
+Mihara	mihala si	JP	Hiroshima	34.400	133.083	91
+Guliston	Mirzachul'	UZ	Sirdaryo Region	40.495	68.775	90
+Trenton	Mill Hill	US	New Jersey	40.217	-74.743	90
+Miaohang		CN	Shanghai	31.325	121.440	90
+Miaohang	miao xing	CN	Shanghai	31.325	121.440	90
+Miragoâne		HT	Nippes	18.446	-73.090	89
+Micheng		CN	Yunnan	25.343	100.487	89
+Micheng	Mi-ch'eng-chen	CN	Yunnan	25.343	100.487	89
+Micheng	Mi-tu	CN	Yunnan	25.343	100.487	89
+Micheng	Mi-tu-chen	CN	Yunnan	25.343	100.487	89
+Micheng	Mi-tu-chieh	CN	Yunnan	25.343	100.487	89
+Micheng	Mi-tu-hsien	CN	Yunnan	25.343	100.487	89
+Micheng	Midu	CN	Yunnan	25.343	100.487	89
+Micheng	mi cheng	CN	Yunnan	25.343	100.487	89
+Midrand		ZA	Gauteng	-25.976	28.118	87
+Mishan		CN	Heilongjiang	45.550	131.883	87
+Mishan	Mi-shan-chen	CN	Heilongjiang	45.550	131.883	87
+Miaoli		TW	Taiwan	24.564	120.824	86
+Miaoli	Miao-li	TW	Taiwan	24.564	120.824	86
+Miaoli	Miao-li-chieh	TW	Taiwan	24.564	120.824	86
+Miaoli	Miao-li-hsien	TW	Taiwan	24.564	120.824	86
+Miaoli	Miao-li-shih	TW	Taiwan	24.564	120.824	86
+Melilla	Millela	ES	Melilla	35.294	-2.938	86
+Mianyang		CN	Shaanxi	33.157	106.694	85
+Mianyang	Mianxian	CN	Shaanxi	33.157	106.694	85
+Mianyang	Mianyang Zhen	CN	Shaanxi	33.157	106.694	85
+Mianyang	Mien	CN	Shaanxi	33.157	106.694	85
+Mianyang	Mien-hsien	CN	Shaanxi	33.157	106.694	85
+Mianyang	mian xian	CN	Shaanxi	33.157	106.694	85
+Mianyang	mian yang	CN	Shaanxi	33.157	106.694	85
+Mianyang	mian yang zhen	CN	Shaanxi	33.157	106.694	85
+Mission		US	Texas	26.216	-98.325	83
+Mission	Mishen	US	Texas	26.216	-98.325	83
+Mission	Mishn	US	Texas	26.216	-98.325	83
+Mission	Mishon	US	Texas	26.216	-98.325	83
+Mission	Missija	US	Texas	26.216	-98.325	83
+Mission	mi shen	US	Texas	26.216	-98.325	83
+Mission	misshon	US	Texas	26.216	-98.325	83
+Mid-City		US	California	34.041	-118.361	83
+Mid-City	Mid-Siti	US	California	34.041	-118.361	83
+Minden		DE	North Rhine-Westphalia	52.290	8.915	83
+Minden	Mindeno	DE	North Rhine-Westphalia	52.290	8.915	83
+Minden	Minn	DE	North Rhine-Westphalia	52.290	8.915	83
+Minden	min dein	DE	North Rhine-Westphalia	52.290	8.915	83
+Minden	ming deng	DE	North Rhine-Westphalia	52.290	8.915	83
+Minyat an Naşr		EG	Dakahlia	31.126	31.643	82
+Minyat an Naşr	Minyet el-Nasr	EG	Dakahlia	31.126	31.643	82
+Mijas		ES	Andalusia	36.596	-4.637	81
+Mijas	Mikhas	ES	Andalusia	36.596	-4.637	81
+Mijas	mi ha si	ES	Andalusia	36.596	-4.637	81
+Mijas	mihasu	ES	Andalusia	36.596	-4.637	81
+Miabi		CD	East Kasai	-6.221	23.393	80
+Natori-shi	ming qu	JP	Miyagi	38.167	140.883	79
+Milpitas		US	California	37.428	-121.907	78
+Milpitas	Milpito	US	California	37.428	-121.907	78
+Milpitas	mi er pi ta si	US	California	37.428	-121.907	78
+Milpitas	milpitaja	US	California	37.428	-121.907	78
+Milpitas	milpitasa	US	California	37.428	-121.907	78
+Milpitas	mirupitasu	US	California	37.428	-121.907	78
+Nabari	ming zhang	JP	Mie	34.617	136.083	77
+Nabari	ming zhang shi	JP	Mie	34.617	136.083	77
+Mineralnye Vody		RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineral Waters	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineral'ni Vodi	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineral'nye Vody	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineral'nyja Vody	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineral'nyye Vody	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineralized Veded	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineralne Wody	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineralnie Vodi	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineralnie Vody	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineralnije Vodi	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineralniye Vodi	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineralnoje Vodo	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineralny Vody	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineralnyje Vody	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineralnyje Wody	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Mineralnyye Vody	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Minjeralnyje Wody	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	Minvod	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	minelalniyebodi	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	minerarinuie・vuodoi	RU	Stavropol Kray	44.210	43.135	76
+Midyat		TR	Mardin	37.419	41.339	76
+Midyat	Mid'jat	TR	Mardin	37.419	41.339	76
+Midyat	Midyad	TR	Mardin	37.419	41.339	76
+Midyat	Mityat	TR	Mardin	37.419	41.339	76
+Midyat	mi di ya te	TR	Mardin	37.419	41.339	76
+Maymana	Mimana	AF	Faryab	35.921	64.784	76
+Miki		JP	Hyōgo	34.800	134.983	75
+Miki	Miki-chhi	JP	Hyōgo	34.800	134.983	75
+Miki	miki si	JP	Hyōgo	34.800	134.983	75
+Mirpur Mathelo		PK	Sindh	28.021	69.549	75
+Missouri City		US	Texas	29.619	-95.538	74
+Missouri City	Misuri Siti	US	Texas	29.619	-95.538	74
+Missouri City	mi su li cheng	US	Texas	29.619	-95.538	74
+Missouri City	misari sirri	US	Texas	29.619	-95.538	74
+Minusinsk		RU	Krasnoyarsk Krai	53.701	91.708	73
+Minusinsk	Minoesinsk	RU	Krasnoyarsk Krai	53.701	91.708	73
+Minusinsk	Minoussinsk	RU	Krasnoyarsk Krai	53.701	91.708	73
+Minusinsk	Minusinka	RU	Krasnoyarsk Krai	53.701	91.708	73
+Minusinsk	Minusins'k	RU	Krasnoyarsk Krai	53.701	91.708	73
+Minusinsk	Minusinskas	RU	Krasnoyarsk Krai	53.701	91.708	73
+Minusinsk	Minusinsko	RU	Krasnoyarsk Krai	53.701	91.708	73
+Minusinsk	Minussinsk	RU	Krasnoyarsk Krai	53.701	91.708	73
+Minusinsk	mi nu xin si ke	RU	Krasnoyarsk Krai	53.701	91.708	73
+Minusinsk	minushinsuku	RU	Krasnoyarsk Krai	53.701	91.708	73
+Minusinsk	minusinaska	RU	Krasnoyarsk Krai	53.701	91.708	73
+Minusinsk	minusinseukeu	RU	Krasnoyarsk Krai	53.701	91.708	73
+Miyang		CN	Yunnan	24.404	103.443	72
+Miyang	Mi-lo	CN	Yunnan	24.404	103.443	72
+Miyang	Mi-lo-hsien	CN	Yunnan	24.404	103.443	72
+Miyang	Mi-lo-hsien-i-tsu-tzu-chih-ch'u	CN	Yunnan	24.404	103.443	72
+Miyang	Mile	CN	Yunnan	24.404	103.443	72
+Miyang	Mile Xian	CN	Yunnan	24.404	103.443	72
+Miyang	mi lei	CN	Yunnan	24.404	103.443	72
+Miyang	mi lei xian	CN	Yunnan	24.404	103.443	72
+Miyang	mi yang	CN	Yunnan	24.404	103.443	72
+Mysłowice	Mislovice	PL	Silesia	50.207	19.167	72
+Mysłowice	miseuwobiche	PL	Silesia	50.207	19.167	72
+Migori		KE	Migori County	-1.063	34.473	72
+Minami-Alps		JP	Yamanashi	35.616	138.463	72
+Missoula		US	Montana	46.872	-113.994	71
+Missoula	Missoula Mills	US	Montana	46.872	-113.994	71
+Missoula	Missula	US	Montana	46.872	-113.994	71
+Missoula	Misula	US	Montana	46.872	-113.994	71
+Missoula	Mizula	US	Montana	46.872	-113.994	71
+Missoula	mi su la	US	Montana	46.872	-113.994	71
+Missoula	mijulla	US	Montana	46.872	-113.994	71
+Missoula	mizura	US	Montana	46.872	-113.994	71
+Mykytivskyi	Mikitivka	UA	Donetsk	48.314	38.004	70
+Mykytivskyi	Mikitivs'kij	UA	Donetsk	48.314	38.004	70
+Mykytivskyi	Mikitivs'kij rajon	UA	Donetsk	48.314	38.004	70
+Flagstaff	Milltown	US	Arizona	35.198	-111.651	70
+Mineiros		BR	Goiás	-17.569	-52.551	70
+Mira Mesa		US	California	32.916	-117.144	70
+Mīthepur		IN	Delhi	28.497	77.319	70
+Minamiarupusu		JP	Yamanashi	35.609	138.465	69
+Mindelo		CV	São Vicente	16.890	-24.980	69
+Mindelo	Mihdelo	CV	São Vicente	16.890	-24.980	69
+Mindelo	Mindelas	CV	São Vicente	16.890	-24.980	69
+Mindelo	Mindello	CV	São Vicente	16.890	-24.980	69
+Mindelo	Mindelu	CV	São Vicente	16.890	-24.980	69
+Mindelo	Mintelo	CV	São Vicente	16.890	-24.980	69
+Mindelo	midelo	CV	São Vicente	16.890	-24.980	69
+Mindelo	mindellu	CV	São Vicente	16.890	-24.980	69
+Mindelo	mindero	CV	São Vicente	16.890	-24.980	69
+Mindelo	ming de lu	CV	São Vicente	16.890	-24.980	69
+Mindelo	minidelo	CV	São Vicente	16.890	-24.980	69
+Minggang		CN	Henan	32.459	114.049	68
+Minggang	Ming-chiang	CN	Henan	32.459	114.049	68
+Minggang	Ming-kang	CN	Henan	32.459	114.049	68
+Minggang	Mingkiang	CN	Henan	32.459	114.049	68
+Minggang	Mintszyan	CN	Henan	32.459	114.049	68
+Minchinabad		PK	Punjab	30.164	73.569	67
+Minchinabad	Minchianabad	PK	Punjab	30.164	73.569	67
+Silvan	Miepherkeim	TR	Diyarbakır Province	38.137	41.008	66
+Silvan	Miyafarkin	TR	Diyarbakır Province	38.137	41.008	66
+Mitoyo		JP	Kagawa	34.211	133.675	66
+Middletown		US	New Jersey	40.394	-74.117	65
+Middletown	Middleton	US	New Jersey	40.394	-74.117	65
+Middletown	Middletown Township	US	New Jersey	40.394	-74.117	65
+Middletown	Middletowne	US	New Jersey	40.394	-74.117	65
+Middletown	Middltaun	US	New Jersey	40.394	-74.117	65
+Middletown	midorutaun	US	New Jersey	40.394	-74.117	65
+Meleuz	Mieleuz	RU	Bashkortostan Republic	52.965	55.933	65
+Skhirate	Minaret de Skhirat	MA	Rabat-Salé-Kénitra	33.853	-7.032	65
+Narutochō-mitsuishi	ming men	JP	Tokushima	34.199	134.609	64
+Narutochō-mitsuishi	ming men ding santsu shi	JP	Tokushima	34.199	134.609	64
+Nong Khai	Michai	TH	Nong Khai	17.878	102.742	64
+Nago	ming hu	JP	Okinawa	26.615	127.985	64
+Nago	ming hu shi	JP	Okinawa	26.615	127.985	64
+Mitcham		GB	England	51.403	-0.168	63
+Mila		DZ	Mila	36.450	6.264	63
+Mila	milla	DZ	Mila	36.450	6.264	63
+Mila	mira	DZ	Mila	36.450	6.264	63
+Council Bluffs	Miller's Hollow	US	Iowa	41.262	-95.861	63
+Miaojie		CN	Yunnan	25.312	100.280	63
+Millcreek		US	Utah	40.687	-111.875	62
+Millcreek	Milkrik	US	Utah	40.687	-111.875	62
+Millcreek	Millkrik	US	Utah	40.687	-111.875	62
+Millcreek	mirukuriku	US	Utah	40.687	-111.875	62
+Minglanilla		PH	Central Visayas	10.245	123.796	62
+Meshkīn Dasht	Miskinabad	IR	Tehran	35.750	50.944	62
+Meshkīn Dasht	mishgyn abad	IR	Tehran	35.750	50.944	62
+Mīzan Teferī		ET	South West Ethiopia Peoples' Region	6.999	35.589	62
+Mīzan Teferī	Mizan Tafari	ET	South West Ethiopia Peoples' Region	6.999	35.589	62
+Mīzan Teferī	Mizan Tefere	ET	South West Ethiopia Peoples' Region	6.999	35.589	62
+Mīzan Teferī	Mizan-Aman	ET	South West Ethiopia Peoples' Region	6.999	35.589	62
+Mīzan Teferī	Mizon Teferi	ET	South West Ethiopia Peoples' Region	6.999	35.589	62
+Miyoshi		JP	Aichi	35.090	137.090	62
+Mizusawa		JP	Iwate	39.133	141.133	61
+Mizusawa	Midzusava	JP	Iwate	39.133	141.133	61
+Mizusawa	Mizuzawa	JP	Iwate	39.133	141.133	61
+Itoman	mi man	JP	Okinawa	26.126	127.669	61
+Bristol	Mixville Brook	US	Connecticut	41.672	-72.949	60
+Midelt		MA	Beni Mellal-Khenifra	32.685	-4.745	60
+Mirassol		BR	São Paulo	-20.819	-49.521	60
+Mirassol	Mira Sol	BR	São Paulo	-20.819	-49.521	60
+Mirassol	Mirazol	BR	São Paulo	-20.819	-49.521	60
+Mirdif		AE	Dubai	25.224	55.414	60
+Mielec		PL	Subcarpathia	50.287	21.424	60
+Mielec	mi xe let s	PL	Subcarpathia	50.287	21.424	60
+Esfarāyen	Mianabad	IR	North Khorasan	37.076	57.510	59
+Esfarāyen	Miyanabad	IR	North Khorasan	37.076	57.510	59
+Mölndal	Miolndalas	SE	Västra Götaland	57.655	12.014	59
+Mingshui		CN	Heilongjiang	47.179	125.903	59
+Mingshui	Ming-shui-chen	CN	Heilongjiang	47.179	125.903	59
+Mingshui	Ming-shui-hsien	CN	Heilongjiang	47.179	125.903	59
+Mingshui	Mingshui Xian	CN	Heilongjiang	47.179	125.903	59
+Mingshui	Mingshui Zhen	CN	Heilongjiang	47.179	125.903	59
+Mingshui	ming shui	CN	Heilongjiang	47.179	125.903	59
+Mingshui	ming shui xian	CN	Heilongjiang	47.179	125.903	59
+Mingshui	ming shui zhen	CN	Heilongjiang	47.179	125.903	59
+Mikhaylovsk		RU	Stavropol Kray	45.131	42.027	59
+Mikhaylovsk	Michailowsk	RU	Stavropol Kray	45.131	42.027	59
+Mikhaylovsk	Mihajlovsk	RU	Stavropol Kray	45.131	42.027	59
+Mikhaylovsk	Mikhajlovsk	RU	Stavropol Kray	45.131	42.027	59
+Mikhaylovsk	Mikhaylovska	RU	Stavropol Kray	45.131	42.027	59
+Mikhaylovsk	Mikhaylovskoye	RU	Stavropol Kray	45.131	42.027	59
+Minami-Sōma		JP	Fukushima	37.629	140.979	59
+Mikhaylovka		RU	Volgograd Oblast	50.062	43.233	59
+Mikhaylovka	Michailowka	RU	Volgograd Oblast	50.062	43.233	59
+Mikhaylovka	Michajlovka	RU	Volgograd Oblast	50.062	43.233	59
+Mikhaylovka	Michajlowka	RU	Volgograd Oblast	50.062	43.233	59
+Mikhaylovka	Michalowka	RU	Volgograd Oblast	50.062	43.233	59
+Mikhaylovka	Mihailovk	RU	Volgograd Oblast	50.062	43.233	59
+Mikhaylovka	Mihailovka	RU	Volgograd Oblast	50.062	43.233	59
+Mikhaylovka	Mihajlovka	RU	Volgograd Oblast	50.062	43.233	59
+Mikhaylovka	Mihhailovka	RU	Volgograd Oblast	50.062	43.233	59
+Mikhaylovka	Mikhailovka	RU	Volgograd Oblast	50.062	43.233	59
+Mikhaylovka	Mikhajlauka	RU	Volgograd Oblast	50.062	43.233	59
+Mikhaylovka	Mikhajlovka	RU	Volgograd Oblast	50.062	43.233	59
+Mikhaylovka	mi ha yi luo fu ka	RU	Volgograd Oblast	50.062	43.233	59
+Antu	Ming-yueh-chen	CN	Jilin	43.102	128.908	59
+Antu	Ming-yueh-kou	CN	Jilin	43.102	128.908	59
+Antu	Ming-yueh-kou-chen	CN	Jilin	43.102	128.908	59
+Antu	Mingyue	CN	Jilin	43.102	128.908	59
+Antu	Mingyuegou	CN	Jilin	43.102	128.908	59
+Antu	ming yue	CN	Jilin	43.102	128.908	59
+Medford	Mistic	US	Massachusetts	42.418	-71.106	57
+Minbu		MM	Magway	20.181	94.876	57
+Minbu	min wu	MM	Magway	20.181	94.876	57
+Midwest City		US	Oklahoma	35.450	-97.397	57
+Midwest City	Miduehst-Siti	US	Oklahoma	35.450	-97.397	57
+Midwest City	Midvehst Siti	US	Oklahoma	35.450	-97.397	57
+Midwest City	Midvest Siti	US	Oklahoma	35.450	-97.397	57
+New Brunswick	Middlesex	US	New Jersey	40.486	-74.452	57
+Minokamo		JP	Gifu	35.482	137.022	57
+Minokamo	Mino-Kamo	JP	Gifu	35.482	137.022	57
+Minokamo	Minokamo-chhi	JP	Gifu	35.482	137.022	57
+Minokamo	minokamo si	JP	Gifu	35.482	137.022	57
+North Hills	Mission Acres	US	California	34.236	-118.485	57
+Mizuho		JP	Gifu	35.394	136.669	56
+Minamiuonuma		JP	Niigata	37.083	138.874	55
+Miyakojima		JP	Okinawa	24.790	125.311	55
+Miyakojima	Mijakodzhima	JP	Okinawa	24.790	125.311	55
+Miyakojima	Mijakodzima	JP	Okinawa	24.790	125.311	55
+Miyakojima	Miyakozima-chhi	JP	Okinawa	24.790	125.311	55
+Miyakojima	mi ya koa ci ma	JP	Okinawa	24.790	125.311	55
+Miyakojima	miyakojima si	JP	Okinawa	24.790	125.311	55
+Jelgava	Mitau	LV	Jelgava	56.650	23.713	55
+Jelgava	Mitava	LV	Jelgava	56.650	23.713	55
+Jelgava	Mitawa	LV	Jelgava	56.650	23.713	55
+Mingcun		CN	Shandong	36.754	119.641	54
+Mingcun	ming cun	CN	Shandong	36.754	119.641	54
+Miyoshi		JP	Hiroshima	34.800	132.850	54
+Miyoshi	Mijoshi	JP	Hiroshima	34.800	132.850	54
+Miyoshi	Mijosi	JP	Hiroshima	34.800	132.850	54
+Miyoshi	Miyosi	JP	Hiroshima	34.800	132.850	54
+Miyoshi	miyosi si	JP	Hiroshima	34.800	132.850	54
+Miryang		KR	Gyeongsangnam-do	35.493	128.749	53
+Miryang	Milbeol	KR	Gyeongsangnam-do	35.493	128.749	53
+Miryang	Milyang	KR	Gyeongsangnam-do	35.493	128.749	53
+Miryang	Mirjan	KR	Gyeongsangnam-do	35.493	128.749	53
+Miryang	Mirjang	KR	Gyeongsangnam-do	35.493	128.749	53
+Miryang	Mitsuyo	KR	Gyeongsangnam-do	35.493	128.749	53
+Miryang	mi yang shi	KR	Gyeongsangnam-do	35.493	128.749	53
+Miryang	mil-yangsi	KR	Gyeongsangnam-do	35.493	128.749	53
+Milford		US	Connecticut	41.222	-73.056	53
+Milford	Milfordas	US	Connecticut	41.222	-73.056	53
+Milford	Milfornt	US	Connecticut	41.222	-73.056	53
+Milford	Millfort	US	Connecticut	41.222	-73.056	53
+Milford	mi er fu de	US	Connecticut	41.222	-73.056	53
+Milford	milapharda	US	Connecticut	41.222	-73.056	53
+Milford	milaphorda	US	Connecticut	41.222	-73.056	53
+Milford	milpeodeu	US	Connecticut	41.222	-73.056	53
+Milford	mirufodo	US	Connecticut	41.222	-73.056	53
+Mithi		PK	Sindh	24.737	69.797	52
+Mithi	Mitti	PK	Sindh	24.737	69.797	52
+Minnetonka		US	Minnesota	44.913	-93.503	52
+Minnetonka	Minitonka	US	Minnesota	44.913	-93.503	52
+Minnetonka	minetongka	US	Minnesota	44.913	-93.503	52
+Minnetonka	minetonka	US	Minnesota	44.913	-93.503	52
+Minnetonka	ming ni tong ka	US	Minnesota	44.913	-93.503	52
+Mikkeli		FI	South Savo	61.689	27.272	52
+Mikkeli	mi kai li	FI	South Savo	61.689	27.272	52
+Mikkeli	mikkeri	FI	South Savo	61.689	27.272	52
+Miura		JP	Kanagawa	35.140	139.619	51
+Miura	Miura-chhi	JP	Kanagawa	35.140	139.619	51
+Miura	mi xura	JP	Kanagawa	35.140	139.619	51
+Miura	miula si	JP	Kanagawa	35.140	139.619	51
+Miyako		JP	Iwate	39.647	141.941	51
+Miyako	Mijakas	JP	Iwate	39.647	141.941	51
+Miyako	Mijako	JP	Iwate	39.647	141.941	51
+Miyako	Miyako-chhi	JP	Iwate	39.647	141.941	51
+Miyako	miyako si	JP	Iwate	39.647	141.941	51
+Midori		JP	Gunma	36.445	139.284	50
+Midori	Midori-chhi	JP	Gunma	36.445	139.284	50
+Midori	mi doa ri	JP	Gunma	36.445	139.284	50
+Midori	midoli si	JP	Gunma	36.445	139.284	50
+Midori	midori shi	JP	Gunma	36.445	139.284	50
+Mellit	Millit	SD	Northern Darfur	14.133	25.550	50
+Minnetonka Mills		US	Minnesota	44.941	-93.442	50
+Mihe		CN	Shandong	36.621	118.529	50
+Minot		US	North Dakota	48.233	-101.296	49
+Middletown		US	Ohio	39.515	-84.398	49
+Mishawaka		US	Indiana	41.662	-86.159	48
+Mīt Salsīl		EG	Dakahlia	31.168	31.801	48
+Mission District		US	California	37.760	-122.419	47
+Middletown		US	Connecticut	41.562	-72.651	47
+Middelburg		NL	Zeeland	51.500	3.614	46
+Mislata		ES	Valencia	39.475	-0.418	46
+Milavittan		IN	Tamil Nadu	8.819	78.091	46
+Middleton		GB	England	53.550	-2.200	46
+Misterbianco		IT	Sicily	37.518	15.009	46
+Minamiawaji		JP	Hyōgo	34.274	134.775	45
+Mieres		ES	Asturias	43.250	-5.767	44
+Miliana		DZ	Aïn Defla	36.306	2.225	43
+Miranda		CO	Cauca Department	3.250	-76.228	43
+Milas		TR	Muğla	37.316	27.784	43
+Mitsuke		JP	Niigata	37.533	138.933	43
+Misawa		JP	Aomori	40.687	141.390	43
+Minamishimabara		JP	Nagasaki	32.673	130.267	42
+Midland		US	Michigan	43.616	-84.247	42
+Missérété		BJ	Ouémé	6.559	2.591	42
+Mission		CA	British Columbia	49.133	-122.303	42
+Mirafiori Nord		IT	Piedmont	45.042	7.628	41
+Mitsukaidō		JP	Ibaraki	36.017	139.983	41
+Mirzāpur		BD	Dhaka Division	24.103	90.098	41
+Minamiashigara		JP	Kanagawa	35.319	139.110	41
+Mirny		RU	Sakha	62.535	113.961	40
+Mingguang		CN	Yunnan	25.493	98.542	40
+Mingshan		CN	Chongqing	29.878	107.699	40
+Minawa		JP	Kanagawa	35.523	139.319	40
+Mibu		JP	Tochigi	36.417	139.800	39
+Miranda de Ebro		ES	Castille and León	42.687	-2.947	39
+Minakuchichō-matoba		JP	Shiga	34.967	136.167	39
+Missira		GW	Bissau	11.861	-15.607	39
+Mikołów		PL	Silesia	50.171	18.904	39
+Minas		UY	Lavalleja	-34.376	-55.238	39
+Millerovo		RU	Rostov	48.925	40.400	39
+Mirriah		NE	Zinder Region	13.707	9.150	38
+Miyoshidai		JP	Saitama	35.833	139.544	38
+Miaozi		CN	Shandong	36.639	118.231	38
+Mizunami		JP	Gifu	35.367	137.250	38
+Milton		US	Georgia	34.132	-84.301	38
+Mińsk Mazowiecki		PL	Mazovia	52.179	21.573	37
+Missão Velha		BR	Ceará	-7.250	-39.143	37
+Mission Bend		US	Texas	29.694	-95.665	37
+Mim		GH	Ahafo	6.904	-2.561	36
+Michalovce		SK	Košice Region	48.754	21.919	36
+Miyama		JP	Fukuoka	33.121	130.500	36
+Minamibōsō		JP	Chiba	35.031	139.927	36
+Mirasierra		ES	Madrid	40.496	-3.720	36
+Misungwi		TZ	Mwanza	-2.850	33.083	36
+Milange		MZ	Zambezia Province	-16.099	35.770	35
+Miaoyu		CN	Chongqing	30.869	109.646	35
+Mirabel		CA	Quebec	45.650	-74.083	35
+Mildura		AU	Victoria	-34.186	142.163	35
+Miercurea-Ciuc		RO	Harghita County	46.350	25.800	34
+Minas de Matahambre		CU	Pinar del Río	22.587	-83.946	34
+Miramar		AR	Buenos Aires	-38.272	-57.839	34
+Miyashiro		JP	Saitama	36.022	139.730	34
+Mimico		CA	Ontario	43.616	-79.513	34
+Miguel Alves		BR	Piauí	-4.166	-42.895	34
+Mie		JP	Oita	32.967	131.583	34
+Mirafiori Sud		IT	Piedmont	45.021	7.623	34
+Minamikyushu		JP	Kagoshima	31.347	130.456	33
+Minskyi Masyv		UA	Kyiv City	50.518	30.462	33
+Miranda		VE	Carabobo	10.151	-68.393	33
+Minamisatsuma		JP	Kagoshima	31.390	130.283	33
+Mira Taglio		IT	Veneto	45.435	12.129	33
+Midvale		US	Utah	40.611	-111.900	33
+Mixia		CN	Xinjiang	38.454	77.249	32
+Midoun		TN	Medenine Governorate	33.808	10.992	32
+Milazzo		IT	Sicily	38.220	15.240	32
+Michigan City		US	Indiana	41.708	-86.895	31
+Mimarsinan		TR	Istanbul	41.015	28.561	31
+Miami Lakes		US	Florida	25.909	-80.309	31
+Minase		JP	Osaka	34.877	135.665	31
+Miguel Alemán (La Doce)		MX	Sonora	28.840	-111.478	31
+Mizque		BO	Cochabamba	-17.941	-65.340	30
+Mīnūdasht		IR	Golestan	37.230	55.372	30
+Mikhalkovo		RU	Moscow	55.683	37.433	30
+Mitú		CO	Vaupés	1.257	-70.236	30
+Mīnād		IN	Kerala	8.850	76.695	30
+Micolene		MZ	Nampula	-16.733	39.233	30
+Mīrānpur Katra		IN	Uttar Pradesh	28.030	79.668	30
+Middle Village		US	New York	40.716	-73.881	29
+Minamata		JP	Kumamoto	32.217	130.400	29
+Mioveni		RO	Arges	44.959	24.942	29
+Milford Mill		US	Maryland	39.348	-76.770	29
+Minaçu		BR	Goiás	-13.533	-48.220	29
+Mill Park		AU	Victoria	-37.667	145.067	29
+Milak		IN	Uttar Pradesh	28.610	79.170	29
+Migdal Ha‘Emeq		IL	Northern District	32.678	35.242	28
+Miracema		BR	Rio de Janeiro	-21.412	-42.197	28
+Mīnjūr		IN	Tamil Nadu	13.280	80.258	28
+Millville		US	New Jersey	39.402	-75.039	28
+Miranda		BR	Mato Grosso do Sul	-20.241	-56.378	28
+Miguel Pereira		BR	Rio de Janeiro	-22.454	-43.469	28
+Miyaodai		JP	Fukuoka	33.847	130.713	28
+Mima		JP	Tokushima	34.055	134.140	28
+Mirnyy		RU	Arkhangelskaya	62.764	40.339	28
+Mirandópolis		BR	São Paulo	-21.134	-51.102	28
+Missour		MA	Fes-Meknes	33.049	-3.989	28
+Middletown		US	New York	41.446	-74.423	28
+Mī’ēso		ET	Oromiya	9.235	40.756	28
+Mililani Town		US	Hawaii	21.450	-158.015	28
+Mirassol d'Oeste		BR	Mato Grosso	-15.676	-58.090	28
+Mīrānpur		IN	Uttar Pradesh	29.290	77.949	27
+Minami-ōi		JP	Tokyo	35.593	139.734	27
+Milton		US	Massachusetts	42.250	-71.066	27
+Miandrarivo		MG	Vakinankaratra	-19.433	46.750	27
+Misantla		MX	Veracruz	19.930	-96.852	27
+Milliken		CA	Ontario	43.825	-79.299	27
+Mitha Tiwana		PK	Punjab	32.245	72.106	26
+Miyawaka		JP	Fukuoka	33.717	130.641	26
+Mirganj		IN	Bihar	26.373	84.335	26
+Misburg		DE	Lower Saxony	52.390	9.852	26
+Milagres		BR	Ceará	-7.313	-38.946	26
+Miguel Calmon		BR	Bahia	-11.429	-40.595	26
+Mint Hill		US	North Carolina	35.180	-80.647	26
+Mixquiahuala de Juárez		MX	Hidalgo	20.230	-99.214	26
+Middle River		US	Maryland	39.334	-76.439	25
+Milford		US	Massachusetts	42.140	-71.516	25
+Mian Sahib		PK	Sindh	28.153	68.642	25
+Midstream		ZA	Gauteng	-25.918	28.199	25
+Minning		CN	Ningxia	38.249	105.971	25
+Mimoso do Sul		BR	Espírito Santo	-21.064	-41.366	24
+Minas Novas		BR	Minas Gerais	-17.219	-42.590	24
+Midland		CA	Ontario	44.750	-79.883	24
+Miramas		FR	Provence-Alpes-Côte d'Azur	43.585	5.003	24
+Mile End		CA	Quebec	45.524	-73.596	24
+Miahuatlán de Porfirio Díaz		MX	Oaxaca	16.329	-96.596	24
+Miano		IT	Campania	40.888	14.253	24
+Miranda do Norte		BR	Maranhão	-3.565	-44.580	24
+Min Ga Lar Don Zay		MM	Yangon	16.923	96.116	24
+Mikuni		JP	Fukui	36.215	136.148	23
+Misburg-Nord		DE	Lower Saxony	52.397	9.860	23
+Millau		FR	Occitanie	44.100	3.078	23
+Mine		JP	Yamaguchi	34.187	131.216	23
+Middleborough		US	Massachusetts	41.893	-70.911	23
+Millbrae		US	California	37.599	-122.387	23
+Mingda		CN	Chongqing	30.726	107.657	23
+Middelburg		ZA	Eastern Cape	-31.493	25.006	22
+Midlothian		US	Texas	32.482	-96.994	22
+Mīlē		ET	Āfar	11.422	40.763	22
+Miandrivazo		MG	Menabe	-19.529	45.456	22
+Michle		CZ	Prague	50.048	14.462	21
+Mililani Mauka		US	Hawaii	21.478	-157.995	21
+Mirador		BR	Maranhão	-6.371	-44.363	21
+Mindouli		CG	Likouala	3.103	18.511	21
+Minas		CU	Camagüey	21.488	-77.609	21
+Milwaukie		US	Oregon	45.446	-122.639	21
+Mino		JP	Gifu	35.533	136.917	21
+Michelena		VE	Táchira	7.956	-72.242	21
+Mīt Abū Ghālib		EG	Damietta	31.288	31.677	20
+Miyata		JP	Fukuoka	33.708	130.653	20
+Middletown		US	Delaware	39.450	-75.716	20
+Millburn		US	New Jersey	40.725	-74.304	20
+Mill Creek		US	Washington	47.860	-122.204	20
+Miamisburg		US	Ohio	39.643	-84.287	20
+Mikumi		TZ	Morogoro	-7.404	36.983	20
+Minamishibetsuchō		JP	Hokkaido	44.154	142.373	20
+Miracatu		BR	São Paulo	-24.281	-47.460	20
+Mishōhirajō		JP	Ehime	32.964	132.566	20
+Miguelópolis		BR	São Paulo	-20.179	-48.032	19
+Misilmeri		IT	Sicily	38.032	13.448	19
+Mineola		US	New York	40.749	-73.641	19
+Mir Pur Turk		IN	Delhi	28.705	77.264	19
+Middleton		US	Wisconsin	43.097	-89.504	19
+Milledgeville		US	Georgia	33.080	-83.232	19
+Miyako		JP	Fukuoka	33.699	130.920	19
+Mirfield		GB	England	53.673	-1.696	19
+Mission Hill		US	Massachusetts	42.334	-71.108	19
+Międzyrzecz		PL	Lubusz	52.445	15.578	19
+Mitry-Mory		FR	Île-de-France	48.983	2.617	19
+Mirangaba		BR	Bahia	-10.954	-40.576	18
+Minakami		JP	Gunma	36.688	138.986	18
+Mitake		JP	Gifu	35.417	137.133	18
+Midlothian		US	Virginia	37.506	-77.649	18
+Milpa Alta		MX	Mexico City	19.193	-99.023	18
+Mitras Poniente		MX	Nuevo León	25.776	-100.426	18
+Mignouré		CI	Sassandra-Marahoue	7.487	-6.788	18
+Mililani Mauka / Launani Valley		US	Hawaii	21.479	-157.988	18
+Miracema do Tocantins		BR	Tocantins	-9.567	-48.392	18
+Middelkerke		BE	Flanders	51.185	2.821	18
+Middelharnis		NL	South Holland	51.758	4.165	18
+Miramichi		CA	New Brunswick	47.029	-65.502	18
+Miharu		JP	Fukushima	37.433	140.483	17
+Mirandola		IT	Emilia-Romagna	44.885	11.069	17
+Middletown		US	Rhode Island	41.546	-71.291	17
+Michelstadt		DE	Hesse	49.676	9.004	17
+Międzyrzec Podlaski		PL	Lublin	51.986	22.782	17
+Minaminagareyama		JP	Chiba	35.840	139.899	17
+Miyazu		JP	Kyoto	35.536	135.199	17
+Mihona		IN	Madhya Pradesh	26.284	78.980	17
+Mifune		JP	Kumamoto	32.717	130.822	17
+Mitcham		AU	Victoria	-37.817	145.200	17
+Mizdah		LY	Jabal al Gharbi	31.449	12.985	17
+Mittweida		DE	Saxony	50.986	12.975	17
+Minamichita		JP	Aichi	34.676	137.005	17
+Midar		MA	Oriental	34.940	-3.533	16
+Middelfart		DK	South Denmark	55.506	9.731	16
+Minturno		IT	Lazio	41.263	13.746	16
+Midway		US	Florida	30.406	-87.006	16
+Mirante do Paranapanema		BR	São Paulo	-22.292	-51.906	16
+Minamiminowa		JP	Nagano	35.873	137.975	16
+Milanówek		PL	Mazovia	52.119	20.672	16
+Mill Creek East		US	Washington	47.836	-122.188	16
+Middleburg Heights		US	Ohio	41.361	-81.813	16
+Mitchell		US	South Dakota	43.709	-98.030	16
+Miyota		JP	Nagano	36.337	138.513	16
+Mizil		RO	Prahova	45.017	26.450	16
+Mile 91		SL	Northern Province	8.466	-12.215	15
+Minas de Marcona		PE	Ica	-15.212	-75.110	15
+Mid Levels		HK	Central and Western	22.284	114.150	15
+Mikuriya		JP	Tottori	35.512	133.497	15
+Mīrganj		IN	Uttar Pradesh	28.540	79.208	15
+Miguelturra		ES	Castille-La Mancha	38.964	-3.890	15
+Millbrook		US	Alabama	32.480	-86.362	15
+Mijdrecht		NL	Utrecht	52.207	4.862	15
+Minami-aoyama		JP	Tokyo	35.665	139.715	15
+Mirano		IT	Veneto	45.495	12.108	15
+Miranda		AU	New South Wales	-34.039	151.100	15
+Misrikh		IN	Uttar Pradesh	27.431	80.532	15
+Midlothian		US	Illinois	41.625	-87.718	15
+Mineral Wells		US	Texas	32.808	-98.113	15
+Mississippi Mills		CA	Ontario	45.233	-76.199	15
+Milovice		CZ	Central Bohemia	50.226	14.889	15
+Mirandiba		BR	Pernambuco	-8.120	-38.729	15
+Miami Springs		US	Florida	25.822	-80.290	14
+Mizunashi		JP	Fukushima	37.182	139.801	14
+Mill Valley		US	California	37.906	-122.545	14
+Mineros		BO	Santa Cruz Department	-17.119	-63.232	14
+Mildenhall		GB	England	52.344	0.511	14
+Misasi		TZ	Mwanza	-3.000	33.083	14
+Mīrābād		AF	Nimroz	30.436	61.838	14
+Milhã		BR	Ceará	-5.675	-39.194	14
+Mindelheim		DE	Bavaria	48.046	10.492	14
+Mirinzal		BR	Maranhão	-2.065	-44.784	14
+Misau		NG	Bauchi	11.314	10.467	14
+Middlesex		US	New Jersey	40.573	-74.493	14
+Miahuatlán		MX	Puebla	18.550	-97.440	14
+Miraíma		BR	Ceará	-3.569	-39.970	14
+Miarinarivo		MG	Itasy	-18.959	46.906	14
+Mixin		CN	Chongqing	30.380	105.768	14
+Mirabela		BR	Minas Gerais	-16.263	-44.164	14
+Miraí		BR	Minas Gerais	-21.195	-42.614	14
+Miami		US	Oklahoma	36.875	-94.877	14
+Millbury		US	Massachusetts	42.194	-71.760	14
+Middlewich		GB	England	53.193	-2.444	14
+Milford Haven		GB	Wales	51.713	-5.034	14
+Miguel Auza		MX	Zacatecas	24.294	-103.451	14
+Minalin		PH	Central Luzon	14.968	120.683	14
+Miranorte		BR	Tocantins	-9.529	-48.590	13
+Mickten		DE	Saxony	51.083	13.709	13
+Minas de Oro		HN	Comayagua Department	14.796	-87.347	13
+Mittegroßefehn		DE	Lower Saxony	53.390	7.561	13
+Middleburg		US	Florida	30.069	-81.860	13
+Midsomer Norton		GB	England	51.286	-2.486	13
+Mid-Cambridge		US	Massachusetts	42.372	-71.106	13
+Mikhaylov		RU	Ryazan Oblast	54.232	39.029	13
+Milngavie		GB	Scotland	55.941	-4.323	13
+Minden		US	Louisiana	32.615	-93.287	13
+Middle Valley		US	Tennessee	35.196	-85.185	13
+Minabe		JP	Wakayama	33.769	135.318	13
+Mirandela		PT	Bragança	41.487	-7.187	13
+Midleton		IE	Munster	51.915	-8.181	12
+Minto		AU	New South Wales	-34.033	150.850	12
+Midland Acres		KY		19.299	-81.221	12
+Miller Place		US	New York	40.960	-72.996	12
+Minamisanriku		JP	Miyagi	38.678	141.443	12
+Mirwah Gorchani		PK	Sindh	25.310	69.050	12
+Min Kone		MM	Yangon	17.352	96.210	12
+Miringa		NG	Borno State	10.731	12.146	12
+Mirontsi		KM	Anjouan	-12.160	44.410	12
+Mingyu		CN	Chongqing	29.307	107.118	12
+Minari		JP	Shimane	35.200	133.000	12
+Mikashevichy		BY	Brest	52.217	27.476	12
+Minehead		GB	England	51.205	-3.483	12
+Miechów		PL	Lesser Poland	50.356	20.028	12
+Mitai		JP	Miyazaki	32.700	131.300	12
+Mikun’		RU	Komi	62.355	50.077	12
+Mikhaylovskoye		RU	Altai Krai	51.822	79.721	11
+Mions		FR	Auvergne-Rhône-Alpes	45.663	4.953	11
+Miesbach		DE	Bavaria	47.789	11.834	11
+Milicz		PL	Lower Silesia	51.528	17.271	11
+Minooka		US	Illinois	41.455	-88.262	11
+Mineiros do Tietê		BR	São Paulo	-22.409	-48.451	11
+Missal		BR	Paraná	-25.092	-54.248	11
+Millington		US	Tennessee	35.341	-89.897	11
+Mineral del Monte		MX	Hidalgo	20.139	-98.675	11
+Międzychód		PL	Greater Poland	52.599	15.897	11
+Minamiise		JP	Mie	34.350	136.699	11
+Mitchellville		US	Maryland	38.920	-76.808	11
+Milton-Parc		CA	Quebec	45.510	-73.575	11
+Miaoxi		CN	Chongqing	29.050	108.459	11
+Miastko		PL	Pomerania	54.003	16.983	11
+Milagres		BR	Bahia	-12.870	-39.859	11
+Miami Shores		US	Florida	25.863	-80.193	11
+Mizue		JP	Tokyo	35.694	139.895	11
+Michendorf		DE	Brandenburg	52.314	13.030	11
+Minneola		US	Florida	28.574	-81.746	11
+Middlesboro		US	Kentucky	36.608	-83.717	11
+Mikhnëvo		RU	Moscow Oblast	55.127	37.955	11
+Mitte		DE	Lower Saxony	52.375	9.738	11
+Miro Khan		PK	Sindh	27.760	68.092	11
+Mindif		CM	Far North	10.398	14.436	11
+Mitzic		GA	Woleu-Ntem	0.782	11.549	11
+Mithapur		IN	Gujarat	22.414	69.009	11
+Middle Island		US	New York	40.884	-72.937	10
+Mingoyo		TZ	Lindi	-10.105	39.619	10
+Mikhaylovskoye		RU	North Ossetia–Alania	43.100	44.632	10
+Minicoy		IN	Lakshadweep	8.289	73.062	10
+Miaoba		CN	Chongqing	31.936	108.518	10
+Miajadas		ES	Extremadura	39.151	-5.908	10
+Milford		US	Delaware	38.913	-75.428	10
+Mikhaylovsk		RU	Sverdlovsk Oblast	56.436	59.120	10
+Mirante		BR	Bahia	-14.242	-40.778	10
+Mikrorayon IV		UA	Kharkiv	48.877	36.290	10
+Mīānrūd		IR	Khuzestan	32.154	48.440	10
+Mirik		IN	West Bengal	26.888	88.190	10
+Miadanandriana		MG	Analamanga	-19.033	47.783	10
+Mihail Kogălniceanu		RO	Constanța County	44.368	28.460	10
+Mirdad Muafi		PK	Punjab	30.677	72.929	10
+Mīnā’ Dabā		OM	Musandam Governorate	25.651	56.265	10
+Middleton		US	Massachusetts	42.595	-71.016	10
+Micheweni		TZ	Pemba North	-4.967	39.833	10
+Minnehaha		US	Washington	45.659	-122.627	10
+Mihalgazi		TR	Eskişehir	40.026	30.577	10
+Milton		US	Florida	30.632	-87.040	10
+Miramar		PE	La Libertad	-8.179	-78.994	10
+Miltenberg		DE	Bavaria	49.705	9.267	10
+Mizhhirya		UA	Zakarpattia	48.524	23.501	10
+Miasskoye		RU	Chelyabinsk	55.282	61.893	10
+Minamino		JP	Tokyo	35.626	139.320	10
+Minano		JP	Saitama	36.074	139.100	9
+Mission		US	Kansas	39.028	-94.656	9
+Mierlo		NL	North Brabant	51.440	5.619	9
+Mīrjāveh		IR	Sistan and Baluchestan	29.015	61.450	9
+Milevsko		CZ	South Bohemian Region	49.451	14.360	9
+Mikhaylovka		RU	Primorye	43.934	132.009	9
+Mīlājerd		IR	Markazi	34.622	49.208	9
+Mirnoye		UA	Crimea	44.983	34.062	9
+Miribel		FR	Auvergne-Rhône-Alpes	45.826	4.954	9
+Mîndreşti		MD	Teleneşti	47.505	28.277	9
+Miches		DO	El Seíbo	18.984	-69.048	9
+Minervino Murge		IT	Apulia	41.083	16.079	9
+Mirante da Serra		BR	Rondônia	-11.030	-62.675	9
+Milnrow		GB	England	53.611	-2.113	9
+Millview		CA	Nova Scotia	44.709	-63.670	9
+Middletown		US	Pennsylvania	40.200	-76.731	9
+Mirebalais		HT	Centre	18.835	-72.105	9
+Micco		US	Florida	27.881	-80.500	9
+Miyada		JP	Nagano	35.767	137.950	9
+Minnampalli		IN	Tamil Nadu	11.001	78.118	9
+Minatomirai		JP	Kanagawa	35.460	139.630	9
+Miradouro		BR	Minas Gerais	-20.891	-42.343	9
+Midland		US	Washington	47.167	-122.405	9
+Miagao		PH	Western Visayas	10.644	122.235	9
+Mirpur Bhtoro		PK	Sindh	24.729	68.260	9
+Minignan		CI	Denguélé District	9.997	-7.836	9
+Milford		US	New Hampshire	42.835	-71.649	9
+Milagres do Maranhão		BR	Maranhão	-3.581	-42.609	9
+Milaor		PH	Bicol Region	13.596	123.177	9
+Miles City		US	Montana	46.408	-105.841	9
+Miaoya		CN	Chongqing	29.446	107.320	9
+Mittenwalde		DE	Brandenburg	52.260	13.539	9
+Mishkino		RU	Kurgan Oblast	55.338	63.915	9
+Mionica		BA	Federation of B&H	44.866	18.466	9
+Milton		US	Washington	47.248	-122.313	9
+Mirto		IT	Calabria	39.601	16.774	9
+Migennes		FR	Bourgogne-Franche-Comté	47.965	3.518	9
+Midalam		IN	Tamil Nadu	8.222	77.262	9
+Miguel Ahumada		MX	Chihuahua	30.619	-106.512	9
+Milcovul		RO	Vrancea	45.650	27.250	9
+Mierzyn		PL	West Pomerania	53.430	14.465	8
+Midway City		US	California	33.745	-117.989	8
+Millersville		US	Pennsylvania	39.998	-76.354	8
+Milişăuţi		RO	Suceava	47.783	26.000	8
+Mitchelton		AU	Queensland	-27.417	152.967	8
+Mirpur Sakro		PK	Sindh	24.547	67.628	8
+Min’yar		RU	Chelyabinsk	55.073	57.555	8
+Mill Creek		US	Pennsylvania	39.966	-75.215	8
+Miraflores		CO	Boyacá	5.196	-73.145	8
+Mil’kovo		RU	Kamchatka	54.695	158.619	8
+Milići		BA	Srpska	44.170	19.092	8
+Misión San Pablo		MX	Nuevo León	25.740	-100.144	8
+Milattūr		IN	Tamil Nadu	10.858	79.239	8
+Miroslava		RO	Iași County	47.150	27.517	8
+Mirrabooka		AU	Western Australia	-31.860	115.866	8
+Mikhaylovskaya		RU	Krasnodar Krai	44.995	40.596	8
+Mikasa		JP	Hokkaido	43.256	141.888	8
+Millis		US	Massachusetts	42.168	-71.358	8
+Miranda		PH	Western Visayas	10.305	122.878	8
+Miahuatlán		MX	Puebla	18.292	-97.288	8
+Mittenwald		DE	Bavaria	47.442	11.262	8
+Minato		JP	Shizuoka	34.638	138.892	8
+Middletown		US	Kentucky	38.245	-85.539	8
+Mill Plain		US	Washington	45.643	-122.494	8
+Miranda do Corvo		PT	Coimbra	40.093	-8.333	8
+Mīnākshipuram		IN	Tamil Nadu	9.991	77.371	8
+Minas de Barroterán		MX	Coahuila	27.652	-101.284	8
+Milan		US	Tennessee	35.920	-88.759	8
+Militello in Val di Catania		IT	Sicily	37.276	14.793	8
+Minuwangoda		LK	Western Province	7.166	79.953	8
+Minuyan		PH	Western Visayas	10.514	123.105	8
+Miory		BY	Vitebsk	55.622	27.628	8
+Mill End		GB	England	51.639	-0.501	8
+Mira		PT	Coimbra	40.429	-8.737	8
+Mikulov		CZ	South Moravian	48.806	16.638	8
+Mishelevka		RU	Irkutsk Oblast	52.858	103.172	8
+Milán		CO	Caquetá	1.290	-75.508	8
+Mihăileşti		RO	Giurgiu County	44.327	25.908	8
+Minas do Leão		BR	Rio Grande do Sul	-30.140	-52.045	8
+Miranda do Douro		PT	Bragança	41.497	-6.273	7
+Middletown		US	Pennsylvania	40.644	-75.332	7
+Mikhaylovka		RU	Irkutsk Oblast	52.959	103.285	7
+Midland Beach		US	New York	40.573	-74.095	7
+Mirnyy		RU	Samara Oblast	53.506	50.277	7
+Midland Park		US	New Jersey	40.989	-74.141	7
+Mindarie		AU	Western Australia	-31.689	115.707	7
+Middleborough Center		US	Massachusetts	41.895	-70.926	7
+Minzhu		CN	Guangdong	22.721	113.777	7
+Mitterteich		DE	Bavaria	49.951	12.242	7
+Mindszent		HU	Csongrád	46.524	20.190	7
+Miacatlán		MX	Morelos	18.765	-99.359	7
+Mill Bay		CA	British Columbia	48.650	-123.550	7
+Minnetrista		US	Minnesota	44.938	-93.718	7
+Miami		AU	Queensland	-28.072	153.442	7
+Mills River		US	North Carolina	35.388	-82.567	7
+Mirjhapar		IN	Gujarat	23.219	69.634	7
+Minzhu		CN	Chongqing	29.363	107.167	7
+Mikuszowice		PL	Silesia	49.781	19.053	7
+Mims		US	Florida	28.665	-80.845	7
+Milltown		US	New Jersey	40.456	-74.443	7
+Miasteczko Śląskie		PL	Silesia	50.503	18.939	7
+Milton-Freewater		US	Oregon	45.933	-118.388	7
+Miloslavov		SK	Bratislava Region	48.106	17.300	7
+Mirecourt		FR	Grand Est	48.301	6.133	7
+Miraflores de la Sierra		ES	Madrid	40.816	-3.762	7
+Mircea Vodă		RO	Constanța County	44.283	28.167	7
+Middlebury		US	Connecticut	41.528	-73.128	7
+Mistelbach		AT	Lower Austria	48.570	16.577	7
+Middle Ridge		AU	Queensland	-27.607	151.967	7
+Milton		US	Pennsylvania	41.012	-76.848	7
+Minapasoc		PH	Western Visayas	10.699	123.349	7
+Milford		US	Ohio	39.175	-84.294	7
+Miaoquan		CN	Chongqing	28.640	109.004	7
+Mina Clavero		AR	Cordoba	-31.729	-65.005	7
+Mira Monte		US	California	34.434	-119.285	7
+Michelau		DE	Bavaria	50.162	11.112	7
+Middleton		US	Idaho	43.707	-116.620	7
+Mirceşti		RO	Iași County	47.083	26.833	7
+Milson		NZ	Manawatu-Wanganui	-40.328	175.610	7
+Milton Upper Mills		US	Massachusetts	42.261	-71.095	7
+Misión de Chichimecas		MX	Guanajuato	21.290	-100.492	7
+Millersville		US	Tennessee	36.371	-86.710	7
+Minante Segundo		PH	Cagayan Valley	16.902	121.762	7
+Millrise		CA	Alberta	50.917	-114.085	7
+Minusio		CH	Ticino	46.178	8.815	7
+Miyahara		JP	Kumamoto	33.123	131.070	7
+Middlebury (village)		US	Vermont	44.016	-73.169	7
+Minehama-menagata		JP	Akita	40.317	140.041	7
+Mimizan		FR	New Aquitaine	44.201	-1.229	7
+Miyanoura		JP	Kagoshima	30.427	130.572	7
+Milton Brandão		BR	Piauí	-4.703	-41.449	7
+Miramar		CR	Puntarenas Province	10.092	-84.730	7
+Millidgeville		CA	New Brunswick	45.302	-66.103	7
+Midhurst		GB	England	50.986	-0.740	7
+Mitrāon		IN	Delhi	28.606	76.946	7
+Midnapore		CA	Alberta	50.915	-114.059	6
+Milford		US	Michigan	42.594	-83.599	6
+Ministro Andreazza		BR	Rondônia	-11.074	-61.517	6
+Mingtong		CN	Chongqing	31.773	108.541	6
+Misasa		JP	Tottori	35.410	133.895	6
+Milliken		US	Colorado	40.329	-104.855	6
+Miyajuku		JP	Yamagata	38.301	140.141	6
+Mincivan		AZ	Zangilan District	39.030	46.723	6
+Mimoň		CZ	Liberec Region	50.659	14.725	6
+Mill		NL	North Brabant	51.688	5.779	6
+Milse		DE	North Rhine-Westphalia	52.060	8.617	6
+Mihăeşti		RO	Vâlcea County	45.033	24.250	6
+Mistrató		CO	Risaralda Department	5.296	-75.884	6
+Mila Doce		US	Texas	26.226	-97.959	6
+Milford		GB	England	51.173	-0.650	6
+Miyaly		KZ	Atyrau Oblisi	48.885	53.792	6
+Mīnākshināyakkanpatti		IN	Tamil Nadu	10.376	77.957	6
+Mihail Kogălniceanu		RO	Ialomița County	44.683	27.733	6
+Migné		FR	New Aquitaine	46.628	0.315	6
+Miramar Beach		US	Florida	30.374	-86.359	6
+Minalur		IN	Kerala	10.625	76.221	6
+Mislīyah		SA	Jazan Region	17.460	42.557	6
+Minien East		PH	Ilocos	15.977	120.481	6
+Midland		AU	Western Australia	-31.889	116.011	6
+Milano Due		IT	Lombardy	45.500	9.266	6
+Middenbeemster		NL	North Holland	52.549	4.912	6
+Milagros		PH	Bicol Region	12.218	123.510	6
+Mīrābād		IR	West Azerbaijan	36.405	45.372	6
+Milan		US	Michigan	42.085	-83.682	6
+Millom		GB	England	54.211	-3.272	6
+Mīrpur		IN	Punjab	30.612	76.853	6
+Mirchi		IN	Bihar	25.555	85.214	6
+Milharado		PT	Lisbon	38.947	-9.199	6
+Miyanshahr		IR	Fars	28.718	53.858	6
+Mittelschöntal		DE	Baden-Wurttemberg	48.946	9.395	6
+Micheldorf in Oberösterreich		AT	Upper Austria	47.878	14.134	6
+Micheldorf in Oberösterreich	Micheldorf in Oberoesterreich	AT	Upper Austria	47.878	14.134	6
+Mitzpe Ramon		IL	Southern District	30.609	34.801	6
+Miāo		IN	Arunachal Pradesh	27.493	96.181	6
+Mihăeşti		RO	Arges	45.117	25.000	6
+Minto		CA	Manitoba	49.889	-97.184	6
+Mikomeseng		GQ	Kié-Ntem	2.136	10.613	6
+Mishkino		RU	Bashkortostan Republic	54.000	59.106	6
+Missaglia		IT	Lombardy	45.707	9.335	6
+Milton Center		US	Massachusetts	42.254	-71.080	6
+Miercurea Nirajului		RO	Mureș County	46.533	24.800	6
+Mittagong		AU	New South Wales	-34.450	150.446	6
+Mihai Viteazu		RO	Cluj County	46.533	23.750	6
+Mitrofanovka		RU	Voronezh Oblast	49.971	39.694	6
+Minchinbury		AU	New South Wales	-33.787	150.830	6
+Mikrorayon III		UA	Kharkiv	48.883	36.275	6
+Minfla		CI	Sassandra-Marahoue	7.523	-6.044	6
+Milton		US	Wisconsin	42.776	-88.944	6
+Milot		HT	Nord	19.608	-72.213	6
+Mizhirah		SA	Jazan Region	16.826	42.733	6
+Minot Air Force Base		US	North Dakota	48.421	-101.339	6
+Międzyzdroje		PL	West Pomerania	53.929	14.451	6
+Mishkovo-Pohorilove		UA	Mykolaiv	46.995	32.110	5
+Milove		UA	Luhansk	49.376	40.136	5
+Mīr Bachah Kōṯ		AF	Kabul	34.750	69.119	5
+Miguel Hidalgo		MX	Tabasco	18.255	-93.306	5
+Mitchell Park		AU	South Australia	-35.010	138.563	5
+Mibrigué		CI	Savanes District	10.285	-5.795	5
+Minamida		JP	Iwate	40.215	141.418	5
+Miramar		PT	Porto	41.068	-8.650	5
+Milhaud		FR	Occitanie	43.790	4.307	5
+Ming Wah Dai Ha		HK	Eastern District	22.278	114.231	5
+Milford		NZ	Auckland	-36.772	174.766	5
+Min Ga Lun		MM	Yangon	16.578	96.462	5
+Midfield		US	Alabama	33.462	-86.909	5
+Middleton Grange		AU	New South Wales	-33.917	150.842	5
+Miba		CN	Gansu	33.543	105.782	5
+Miguel Esteban		ES	Castille-La Mancha	39.524	-3.076	5
+Miklóstelep		HU	Budapest	47.447	19.195	5
+Milton Village		US	Massachusetts	42.267	-71.072	5
+Milan		US	Illinois	41.453	-90.572	5
+Mirleft		MA	Guelmim-Oued Noun	29.578	-10.032	5
+Miño		ES	Galicia	43.350	-8.200	5
+Mirabella Imbaccari		IT	Sicily	37.327	14.446	5
+Mireşu Mare		RO	Maramureş	47.500	23.333	5
+Mihăileni		RO	Botoșani County	47.967	26.150	5
+Mittenaar		DE	Hesse	50.700	8.383	5
+Miraflores		CO	Guaviare Department	1.337	-71.951	5
+Mios		FR	New Aquitaine	44.606	-0.937	5
+Mihintale		LK	North Central Province	8.359	80.510	5
+Min’ancun		CN	Fujian	26.050	119.500	5
+Mistretta		IT	Sicily	37.928	14.358	5
+Mizusawa		JP	Yamagata	38.434	140.101	5
+Minador do Negrão		BR	Alagoas	-9.305	-36.865	5
+Minta		CM	Centre	4.583	12.800	5
+Millicent		AU	South Australia	-37.594	140.349	5
+Minerbio		IT	Emilia-Romagna	44.618	11.473	5
+Milly-la-Forêt		FR	Île-de-France	48.404	2.470	5
+Mitreni		RO	Călărași County	44.167	26.600	5
+Mitsamiouli		KM	Grande Comore	-11.385	43.284	5
+Michanovichi		BY	Minsk	53.739	27.693	5
+Mier		MX	Tamaulipas	26.430	-99.152	5
+Midway North		US	Texas	26.188	-98.017	5
+Midway		US	North Carolina	35.953	-80.218	5
+Miami Heights		US	Ohio	39.165	-84.721	5
+Minalabac		PH	Bicol Region	13.569	123.184	5
+Mirissa city		LK	Southern Province	5.947	80.458	5
+Miloslavskoye		RU	Ryazan Oblast	53.581	39.448	5
+Miskolctapolca		HU	Borsod-Abaúj-Zemplén	48.063	20.748	5
+Minatitlán		MX	Colima	19.367	-104.067	5
+Middenmeer		NL	North Holland	52.807	4.999	5
+Michigan Center		US	Michigan	42.233	-84.327	5
+Mirassolândia		BR	São Paulo	-20.617	-49.464	5
+Mintraching		DE	Bavaria	48.954	12.242	5
+Mid-Town Belvedere		US	Maryland	39.304	-76.617	5
+Mississauga Beach		CA	Ontario	43.259	-79.086	5
+Midway		US	Utah	40.512	-111.474	5
+Mica		RO	Mureș County	46.367	24.417	5
+Mineola		US	Texas	32.663	-95.488	5
+Miusynsk		UA	Luhansk	48.078	38.904	5
+Mineral de Angangueo		MX	Michoacán	19.621	-100.284	5
+Mission Bay		NZ	Auckland	-36.855	174.832	5
+Minatitlán		MX	Colima	19.387	-104.049	5
+Mineo		IT	Sicily	37.265	14.694	5
+Midlands		MU	Plaines Wilhems	-20.338	57.567	5
+Mimet		FR	Provence-Alpes-Côte d'Azur	43.414	5.506	5
+Mission		CA	Alberta	51.034	-114.070	5
+Mina		MX	Nuevo León	26.001	-100.530	4
+Mieroszów		PL	Lower Silesia	50.666	16.189	4
+Middletown		US	Maryland	39.444	-77.545	4
+Minvoul		GA	Woleu-Ntem	2.152	12.132	4
+Millinocket		US	Maine	45.657	-68.710	4
+Milówka		PL	Silesia	49.555	19.091	4
+Miraguaí		BR	Rio Grande do Sul	-27.494	-53.686	4
+Miatli		RU	Dagestan	43.082	46.829	4
+Millis-Clicquot		US	Massachusetts	42.165	-71.354	4
+Mils bei Solbad Hall		AT	Tyrol	47.283	11.533	4
+Middelplaas		ZA	Mpumalanga	-25.718	31.551	4
+Mile End		AU	South Australia	-34.927	138.570	4
+Milford on Sea		GB	England	50.726	-1.590	4
+Mikhaylovka		RU	Bashkortostan Republic	54.805	55.892	4
+Milheirós		PT	Porto	41.215	-8.588	4
+Milheirós de Poiares		PT	Aveiro	40.922	-8.468	4
+Mittelherwigsdorf		DE	Saxony	50.917	14.767	4
+Mikrorayon II		UA	Kharkiv	48.882	36.285	4
+Mission Gardens		CA	Manitoba	49.890	-97.040	4
+Middle Sackville		CA	Nova Scotia	44.817	-63.715	4
+Misano Adriatico		IT	Emilia-Romagna	43.977	12.698	4
+Miliroc		PH	Bicol Region	13.345	123.702	4
+Mironeasa		RO	Iași County	46.967	27.417	4
+Minderhout		BE	Flanders	51.417	4.763	4
+Minersville		US	Pennsylvania	40.691	-76.262	4
+Mitchell		US	Indiana	38.733	-86.474	4
+Misinto		IT	Lombardy	45.661	9.081	4
+Minlagas		PH	Northern Mindanao	8.878	125.039	4
+Migdol		ZA	North West	-26.904	25.452	4
+Millsboro		US	Delaware	38.592	-75.291	4
+Mikrorayon V		UA	Kharkiv	48.885	36.284	4
+Minnetonka		CA	Manitoba	49.820	-97.128	4
+Missillac		FR	Pays de la Loire	47.482	-2.159	4
+Mingzhong		CN	Chongqing	31.733	108.815	4
+Mirsk		PL	Lower Silesia	50.971	15.386	4
+Mirande		FR	Occitanie	43.514	0.404	4
+Miran Shah		PK	Khyber Pakhtunkhwa	33.001	70.071	4
+Minerbe		IT	Veneto	45.232	11.352	4
+Midsalip		PH	Zamboanga Peninsula	8.000	123.267	4
+Miceşti		RO	Arges	44.950	24.867	4
+Milltown		IE	Leinster	53.313	-6.245	4
+Middle Park		AU	Victoria	-37.851	144.962	4
+Middlegate		CA	British Columbia	49.217	-122.950	4
+Mietingen		DE	Baden-Wurttemberg	48.183	9.900	4
+Miravânia		BR	Minas Gerais	-14.741	-44.404	4
+Miercurea Sibiului		RO	Sibiu County	45.883	23.800	4
+Mitocu Dragomirnei		RO	Suceava	47.733	26.250	4
+Milperra		AU	New South Wales	-33.939	150.981	4
+Milton of Campsie		GB	Scotland	55.961	-4.165	4
+Miengo		ES	Cantabria	43.429	-3.999	4
+Millstadt		US	Illinois	38.461	-90.092	4
+Mineral Ridge		US	Ohio	41.140	-80.769	4
+Mizumotomachi		JP	Hokkaido	43.838	144.596	4
+Middle Park		AU	Queensland	-27.556	152.922	4
+Mistelgau		DE	Bavaria	49.913	11.466	4
+Miklavž na Dravskem Polju		SI	Municipality of Miklavž na Dravskem Polju	46.506	15.697	4
+Mikołajki		PL	Warmia-Masuria	53.803	21.570	4
+Mittelbiberach		DE	Baden-Wurttemberg	48.083	9.750	4
+Mintiu Gherlii		RO	Cluj County	47.050	23.950	4
+Mica		RO	Cluj County	47.133	23.933	4
+Misheronskiy		RU	Moscow Oblast	55.719	39.738	4
+Millas		FR	Occitanie	42.692	2.695	4
+Minas de Corrales		UY	Rivera Department	-31.574	-55.471	4
+Mills		US	Wyoming	42.841	-106.366	4
+Mignaloux-Beauvoir		FR	New Aquitaine	46.543	0.414	4
+Mira		PT	Leiria	39.543	-8.715	4
+Mildenau		DE	Saxony	50.587	13.073	4
+Minduri		BR	Minas Gerais	-21.682	-44.604	4
+Mitchelstown		IE	Munster	52.266	-8.268	4
+Mihăileşti		RO	Buzău County	44.917	26.667	4
+Mizia		BG	Vratsa	43.686	23.854	4
+Micula		RO	Satu Mare County	47.900	22.950	4
+Mildstedt		DE	Schleswig-Holstein	54.464	9.099	4
+Millvale		US	Pennsylvania	40.480	-79.978	4
+Minerva		US	Ohio	40.730	-81.105	4
+Mirrormont		US	Washington	47.462	-121.996	4
+Mill Courtland Woodside Park		CA	Ontario	43.438	-80.484	4
+Michelfeld		DE	Baden-Wurttemberg	49.097	9.679	4
+Michałowo		PL	Podlasie	53.035	23.610	4
+Miskindzha		RU	Dagestan	41.424	47.847	4
+Mirow		DE	Mecklenburg-Vorpommern	53.504	11.502	4
+Millery		FR	Auvergne-Rhône-Alpes	45.632	4.782	4
+Mihalţ		RO	Alba County	46.150	23.733	4
+Mission Hills		US	Kansas	39.018	-94.617	4
+Miggiano		IT	Apulia	39.962	18.311	4
+Mircea Vodă		RO	Brăila County	45.117	27.383	4
+Mission Hills		US	California	34.686	-120.437	4
+Middlebury		US	Indiana	41.675	-85.706	4
+Mieszkowice		PL	West Pomerania	52.787	14.493	4
+Miłosław		PL	Greater Poland	52.203	17.490	4
+Minoa		US	New York	43.076	-76.001	4
+Mifflinburg		US	Pennsylvania	40.918	-77.048	4
+Mirnyy		RU	Kirov Oblast	58.493	47.654	4
+Mikrorayon I		UA	Kharkiv	48.882	36.292	3
+Mindelo		PT	Porto	41.315	-8.721	3
+Mina México		MX	México	19.411	-99.730	3
+Mid Calder		GB	Scotland	55.893	-3.480	3
+Mindupok		PH	Soccsksargen	6.091	124.423	3
+Mikepércs		HU	Hajdú-Bihar	47.450	21.633	3
+Mireval		FR	Occitanie	43.509	3.802	3
+Micoud		LC	Micoud	13.817	-60.900	3
+Miatzin		CI	Lagunes District	6.044	-3.907	3
+Michelbach an der Bilz		DE	Baden-Wurttemberg	49.070	9.762	3
+Midland		US	North Carolina	35.227	-80.501	3
+Mizoch		UA	Rivne Oblast	50.400	26.142	3
+Miréréni		YT	Tsingoni	-12.789	45.141	3
+Missidougou		CI	Woroba	8.561	-6.072	3
+Mingo Junction		US	Ohio	40.322	-80.610	3
+Mi‘ilyā		IL	Northern District	33.028	35.256	3
+Mimongo		GA	Ngouni	-1.620	11.607	3
+Mirabello		IT	Emilia-Romagna	44.823	11.457	3
+Middleville		US	Michigan	42.713	-85.462	3
+Minde		PT	Santarém	39.516	-8.688	3
+Mitunguu		KE	Meru County	-0.109	37.783	3
+Mihai Viteazu		RO	Constanța County	44.633	28.683	3
+Midway		US	Florida	30.495	-84.454	3
+Mileto		IT	Calabria	38.608	16.068	3
+Milan		US	New Mexico	35.170	-107.891	3
+Miller		AU	New South Wales	-33.921	150.885	3
+Miramont-de-Guyenne		FR	New Aquitaine	44.602	0.361	3
+Miahuatlán		MX	Veracruz	19.708	-96.871	3
+Mihail Kogălniceanu		RO	Tulcea County	45.033	28.733	3
+Milbank		US	South Dakota	45.219	-96.636	3
+Miaray		PH	Northern Mindanao	7.575	125.044	3
+Mirnyy		RU	Ulyanovsk	54.366	48.729	3
+Miejska Górka		PL	Greater Poland	51.656	16.958	3
+Mitterndorf an der Fischa		AT	Lower Austria	47.997	16.474	3
+Międzybrodzie Bialskie		PL	Silesia	49.787	19.197	3
+Millersburg		US	Ohio	40.555	-81.918	3
+Mickleham		AU	Victoria	-37.537	144.902	3
+Millesimo		IT	Liguria	44.367	8.204	3
+Mitsoudjé		KM	Grande Comore	-11.812	43.280	3
+Mira Estrela		BR	São Paulo	-19.979	-50.137	3
+Middlebury		US	Indiana	39.264	-87.119	3
+Minchau		CA	Alberta	53.468	-113.408	3
+Mirskoy		RU	Krasnodar Krai	45.544	40.400	3
+Milton		US	New York	43.034	-73.853	3
+Michoacán de Ocampo		MX	Baja California	32.466	-115.308	3
+Mitwitz		DE	Bavaria	50.251	11.208	3
+Mikkola		FI	Uusimaa	60.341	25.100	3
+Mirepoix		FR	Occitanie	43.088	1.874	3
+Miloşeşti		RO	Ialomița County	44.733	27.233	3
+Minapan		PH	Soccsksargen	6.815	124.859	3
+Miniac-Morvan		FR	Brittany	48.514	-1.900	3
+Mianay		PH	Western Visayas	11.472	122.701	3
+Miners Rest		AU	Victoria	-37.481	143.801	3
+Milizac		FR	Brittany	48.467	-4.567	3
+Milton		US	Louisiana	30.104	-92.077	3
+Milford		US	Iowa	43.325	-95.150	3
+Miroslav		CZ	South Moravian	48.948	16.313	3
+Milagro		ES	Navarre	42.242	-1.766	3
+Mikhaylovka		RU	Kursk Oblast	52.232	35.377	3
+Minden		US	Nebraska	40.499	-98.948	3
+Minden		US	Nevada	38.954	-119.766	3
+Mileanca		RO	Botoșani County	48.083	26.700	3
+Miller		CA	Alberta	53.611	-113.413	3
+Micleşti		RO	Vaslui County	46.817	27.833	3
+Mindyak		RU	Bashkortostan Republic	54.023	58.789	3
+Midland		US	Pennsylvania	40.259	-80.218	3
+Mizur		RU	North Ossetia–Alania	42.851	44.054	3
+Millen		US	Georgia	32.804	-81.949	3
+Mineral Springs		US	North Carolina	34.938	-80.669	3
+Mikínai		GR	Peloponnese	37.719	22.746	3
+Milaca		US	Minnesota	45.756	-93.654	3
+Miratovac		RS	Central Serbia	42.258	21.665	3
+Mistissini		CA	Quebec	50.418	-73.869	3
+Miguel Hidalgo		MX	Chihuahua	28.154	-105.394	3
+Minster		US	Ohio	40.393	-84.376	3
+Middle Swan		AU	Western Australia	-31.850	116.017	3
+Milena		IT	Sicily	37.471	13.736	3
+Middlemount		AU	Queensland	-22.812	148.699	3
+Milton		US	Delaware	38.778	-75.310	3
+Minori		IT	Campania	40.650	14.627	3
+Miluvatka		UA	Luhansk	49.340	38.168	3
+Migliarino		IT	Tuscany	43.766	10.340	3
+Misano di Gera d'Adda		IT	Lombardy	45.469	9.621	3
+Milborne Port		GB	England	50.966	-2.462	3
+Miroşi		RO	Arges	44.417	24.933	3
+Mitcheldean		GB	England	51.864	-2.490	3
+Midway Point		AU	Tasmania	-42.795	147.529	3
+Millville		US	Massachusetts	42.028	-71.581	3
+Międzylesie		PL	Lower Silesia	50.148	16.667	3
+Migliarino		IT	Emilia-Romagna	44.770	11.933	3
+Mileb		PH	Autonomous Region in Muslim Mindanao	6.899	124.584	3
+Mīrābād		IR	Isfahan	32.863	51.046	3
+Misburg-Süd		DE	Lower Saxony	52.381	9.871	3
+Misburg-Süd	Misburg-Sued	DE	Lower Saxony	52.381	9.871	3
+Milyutinskaya		RU	Rostov	48.628	41.669	3
+Mirkovci		HR	Vukovar-Srijem	45.270	18.851	3
+Mintlaw		GB	Scotland	57.524	-2.001	3
+Mija		RO	Dâmbovița County	44.914	25.676	3
+Mihai Bravu		RO	Giurgiu County	44.141	26.063	3
+Middelbeers		NL	North Brabant	51.467	5.250	3
+Miami Gardens		US	Florida	25.980	-80.203	3
+Miradolo Terme		IT	Lombardy	45.171	9.444	3
+Michałowice		PL	Mazovia	52.174	20.881	3
+Missouri Valley		US	Iowa	41.556	-95.888	3
+Middlefield		US	Ohio	41.462	-81.074	3
+Miłakowo		PL	Warmia-Masuria	54.009	20.071	3
+Mierzęcice		PL	Silesia	50.445	19.129	3
+Milejów		PL	Lublin	51.232	22.924	3
+Mina		PH	Western Visayas	10.931	122.575	3
+Mikuszowice Krakowskie		PL	Silesia	49.789	19.076	3
+Milltimber		GB	Scotland	57.104	-2.241	3
+Mihai Bravu		RO	Tulcea County	44.950	28.650	3
+Milton		US	West Virginia	38.435	-82.132	3
+Mirosławiec		PL	West Pomerania	53.341	16.088	3
+Mihăileni		RO	Harghita County	46.467	25.817	3
+Mikrorayon Fabryky Banknotnoho Paperu		UA	Zhytomyr Oblast	50.756	29.227	3
+Miravci		MK	Gevgelija	41.309	22.436	3
+Midland		US	Pennsylvania	40.633	-80.446	3
+Middledrift		ZA	Eastern Cape	-32.819	26.988	3
+Minuri		PH	Cagayan Valley	16.532	121.855	3
+Millersburg		US	Pennsylvania	40.540	-76.961	3
+Miedzno		PL	Silesia	50.970	18.981	3
+Mignagola		IT	Veneto	45.689	12.322	3
+Millbank		AU	Queensland	-24.875	152.322	3
+Minyama		AU	Queensland	-26.696	153.124	3
+Millner		AU	Northern Territory	-12.392	130.863	3
+Mirim Doce		BR	Santa Catarina	-27.196	-50.077	3
+Milmort		BE	Wallonia	50.690	5.593	3
+Midwoud		NL	North Holland	52.717	5.075	2
+Mieścisko		PL	Greater Poland	52.744	17.332	2
+Minas de São Domingos		PT	Beja	37.673	-7.498	2
+Minchinhampton		GB	England	51.707	-2.185	2
+Miękinia		PL	Lower Silesia	51.188	16.736	2
+Mineral Point		US	Wisconsin	42.860	-90.180	2
+Midway		US	Tennessee	36.300	-82.424	2
+Minallo		PH	Cagayan Valley	16.987	121.854	2
+Middleport		US	Ohio	39.002	-82.049	2
+Mikulovice		CZ	Olomouc Region	50.299	17.322	2
+Mimia		CI	Sassandra-Marahoue	6.650	-6.513	2
+Miẕpé Yeriẖo		IL	Jerusalem	31.817	35.394	2
+Minnedosa		CA	Manitoba	50.245	-99.844	2
+Mihălăşeni		RO	Botoșani County	47.883	27.067	2
+Micmac Village		CA	Nova Scotia	44.684	-63.558	2
+Miguel Hidalgo		MX	Chiapas	16.104	-91.778	2
+Mikrorayon IX		UA	Kharkiv	48.882	36.298	2
+Mirebeau		FR	New Aquitaine	46.785	0.182	2
+Mitterfels		DE	Bavaria	48.976	12.678	2
+Middlestown		GB	England	53.651	-1.598	2
+Mixquiapan		MX	Veracruz	19.700	-97.279	2
+Midland City		US	Alabama	31.319	-85.494	2
+Miguel Riglos		AR	La Pampa	-36.854	-63.689	2
+Micăsasa		RO	Sibiu County	46.088	24.111	2
+Mission Canyon		US	California	34.451	-119.713	2
+Mikulášovice		CZ	Ústí nad Labem Region	50.965	14.364	2
+Mirabella Eclano		IT	Campania	41.045	15.000	2
+Miltach		DE	Bavaria	49.162	12.768	2
+Mismaloya (Fraccionamiento Pedregal de Santa Martha)		MX	Jalisco	20.607	-103.171	2
+Minolos		PH	Central Visayas	10.102	123.473	2
+Międzybórz		PL	Lower Silesia	51.396	17.666	2
+Mihla		DE	Thuringia	51.076	10.332	2
+Mire de Tibães		PT	Braga	41.556	-8.479	2
+Miglionico		IT	Basilicate	40.568	16.500	2
+Minot		US	Maine	44.086	-70.320	2
+Miłomłyn		PL	Warmia-Masuria	53.764	19.838	2
+Mieste		DE	Saxony-Anhalt	52.482	11.206	2
+Middle Island		KN	Middle Island	17.326	-62.811	2
+Mindilóglion		GR	West Greece	38.184	21.701	2
+Middlebush		US	New Jersey	40.498	-74.529	2
+Miedziana Góra		PL	Świętokrzyskie	50.937	20.551	2
+Minorca		US	Louisiana	31.579	-91.482	2
+Mitchellville		US	Iowa	41.669	-93.358	2
+Milton		AU	Queensland	-27.470	153.003	2
+Minglanilla		ES	Castille-La Mancha	39.533	-1.600	2
+Mirăslău		RO	Alba County	46.367	23.717	2
+Millbridge		AU	Western Australia	-33.306	115.735	2
+Mionnay		FR	Auvergne-Rhône-Alpes	45.898	4.928	2
+Miyake		JP	Tokyo	34.090	139.519	2
+Minervino di Lecce		IT	Apulia	40.090	18.421	2
+Middletown		US	Indiana	40.057	-85.537	2
+Międzyrzecze Górne		PL	Silesia	49.844	18.942	2
+Miserey-Salines		FR	Bourgogne-Franche-Comté	47.286	5.974	2
+Miorcani		RO	Botoșani County	48.202	26.853	2
+Mir		BY	Grodnenskaya	53.454	26.467	2
+Mirşid		RO	Sălaj County	47.233	23.133	2
+Mikhaylovka		UA	Crimea	45.528	34.641	2
+Midway South		US	Texas	26.157	-98.020	2
+Mirador		BR	Paraná	-23.258	-52.776	2
+Mirošov		CZ	Plzeň Region	49.688	13.658	2
+Minto		CA	New Brunswick	46.085	-66.062	2
+Milford		US	Maine	44.946	-68.644	2
+Mīnūshahr		IR	Khuzestan	30.352	48.222	2
+Michelbach		DE	Hesse	50.228	8.059	2
+Milnthorpe		GB	England	54.228	-2.769	2
+Michaels Park		CA	Alberta	53.478	-113.449	2
+Minanga Norte		PH	Cagayan Valley	17.452	121.785	2
+Mislīyah		PS	West Bank	32.386	35.288	2
+Mielno		PL	West Pomerania	54.261	16.062	2
+Min Ga Lun Kya Khat Kone Lay		MM	Yangon	16.359	96.125	2
+Milsons Point		AU	New South Wales	-33.846	151.212	2
+Mittel-Gründau		DE	Hesse	50.229	9.110	2
+Mittel-Gründau	Mittel-Gruendau	DE	Hesse	50.229	9.110	2
+Milot		AL	Lezhë County	41.684	19.716	2
+Mihoveni		RO	Suceava	47.680	26.182	2
+Miaga		PH	Bicol Region	12.238	123.817	2
+Mikhalkove		UA	Chernivtsi	48.567	27.297	2
+Mīāndasht		IR	Māzandarān	36.682	52.653	2
+Midway		US	Pennsylvania	39.808	-77.003	2
+Mirboo North		AU	Victoria	-38.401	146.161	2
+Millers Creek		US	North Carolina	36.189	-81.238	2
+Minanga Norte		PH	Cagayan Valley	17.760	121.729	2
+Mislea		RO	Prahova	45.097	25.824	2
+Migues		UY	Canelones	-34.488	-55.628	2
+Milford		US	Nebraska	40.774	-97.051	2
+Middelstum		NL	Groningen	53.347	6.642	2
+Mirzec		PL	Świętokrzyskie	51.135	21.057	2
+Millepini		IT	Lombardy	45.470	9.338	2
+Millswood		AU	South Australia	-34.955	138.589	2
+Mityayevo		UA	Crimea	45.234	33.702	2
+Mitterskirchen		DE	Bavaria	48.350	12.733	2
+Miliyeve		UA	Chernivtsi	48.327	25.289	2
+Miehlen		DE	Rheinland-Pfalz	50.226	7.832	2
+Miranda		PR	Vega Baja	18.387	-66.384	2
+Milsbeek		NL	Limburg	51.725	5.949	2
+Milín		CZ	Central Bohemia	49.632	14.046	2
+Minonk		US	Illinois	40.904	-89.035	2
+Mihai Vodă		RO	Giurgiu County	44.439	25.820	2
+Miles		AU	Queensland	-26.658	150.188	2
+Mitoc		RO	Botoșani County	48.100	27.033	2
+Miyajima		JP	Hiroshima	34.299	132.322	2
+Minzhucun		CN	Guangdong	22.727	113.782	2
+Mieders		AT	Tyrol	47.167	11.383	2
+Milton		NZ	Otago	-46.121	169.969	2
+Midway		US	Georgia	31.806	-81.431	2
+Mikenaungea		MM	Kayin State	15.958	98.427	2
+Miroslăvești		RO	Prahova	44.804	26.087	2
+Minneapolis		US	Kansas	39.122	-97.707	2
+Miejsce Piastowe		PL	Subcarpathia	49.634	21.787	2
+Miętne		PL	Mazovia	51.921	21.575	2
+Miłkowice		PL	Lower Silesia	51.256	16.072	2
+Mittersill		AT	Salzburg	47.283	12.483	2
+Miramichi River Valley		CA	New Brunswick	46.615	-65.902	2
+Mislesevo		MK	Struga	41.185	20.709	2
+Miane		IT	Veneto	45.943	12.092	2
+Miramar		AR	Cordoba	-30.915	-62.675	2
+Micfalău		RO	Covasna County	46.053	25.837	2
+Mikulčice		CZ	South Moravian	48.816	17.051	2
+Midreshet Ben-Gurion		IL	Southern District	30.852	34.783	2
+Międzylesie		PL	Lubusz	52.145	15.383	2
+Millville		US	Utah	41.682	-111.823	2
+Miraselva		BR	Paraná	-22.966	-51.485	2
+Misérieux		FR	Auvergne-Rhône-Alpes	45.974	4.813	2
+Mihăeşti		RO	Olt	44.133	24.783	2
+Migdal		IL	Northern District	32.839	35.502	2
+Mineral Wells		US	West Virginia	39.178	-81.512	2
+Miechów Charsznica		PL	Lesser Poland	50.396	19.950	2
+Milotice		CZ	South Moravian	48.955	17.142	2
+Miron Costin		RO	Neamț County	46.920	26.806	2
+Midlum		DE	Lower Saxony	53.731	8.617	2
+Míthymna		GR	North Aegean	39.368	26.176	2
+Mieussy		FR	Auvergne-Rhône-Alpes	46.134	6.524	2
+Mitterdorf im Mürztal		AT	Styria	47.533	15.517	2
+Mitterdorf im Mürztal	Mitterdorf im Muerztal	AT	Styria	47.533	15.517	2
+Millisle		GB	Northern Ireland	54.606	-5.530	2
+Miroslovești		RO	Iași County	47.150	26.650	2
+Milnathort		GB	Scotland	56.227	-3.419	2
+Millet		CA	Alberta	53.094	-113.471	2
+Minzapan		MX	Veracruz	18.137	-94.726	2
+Mirefleurs		FR	Auvergne-Rhône-Alpes	45.693	3.224	2
+Milan		US	Indiana	39.121	-85.131	2
+Midwolda		NL	Groningen	53.195	7.014	2
+Mirkovo		BG	Sofia	42.700	23.983	2
+Mile Square		CA	Ontario	44.237	-76.622	2
+Mill City		US	Oregon	44.754	-122.478	2
+Middleton		CA	Nova Scotia	44.943	-65.070	2
+Middle East		US	Maryland	39.302	-76.590	2
+Mignano Monte Lungo		IT	Campania	41.406	13.986	2
+Mislinja		SI	Municipality of Mislinja	46.441	15.200	2
+Misterton		GB	England	53.445	-0.850	2
+Milton		US	Vermont	44.640	-73.110	2
+Mitterndorf		AT	Tyrol	47.577	12.170	2
+Milan		US	Missouri	40.202	-93.125	2
+Miribel-les-Échelles		FR	Auvergne-Rhône-Alpes	45.432	5.708	2
+Milo		US	Maine	45.254	-68.986	2
+Mischii		RO	Dolj	44.383	23.850	2
+Mikró Déreio		GR	East Macedonia and Thrace	41.316	26.100	2
+Mikstat		PL	Greater Poland	51.532	17.974	2
+Mitcham		AU	South Australia	-34.979	138.622	2
+Milpillas		MX	Jalisco	20.501	-102.534	2
+Mio		US	Michigan	44.652	-84.130	2
+Mickle Trafford		GB	England	53.221	-2.832	2
+Middleport		US	New York	42.791	-75.560	2
+Miletino		MK	Brvenica	41.908	21.016	2
+Mircha		IN	Bihar	25.547	85.219	2
+Milmersdorf		DE	Brandenburg	53.112	13.642	2
+Michelsneukirchen		DE	Bavaria	49.123	12.553	2
+Mitoc		MD	Orhei	47.387	28.784	2
+Mitchell		AU	New South Wales	-33.427	149.557	2
+Millars Well		AU	Western Australia	-20.742	116.817	2
+Minsin		MM	Sagaing Region	25.530	95.379	2
+Middleport		US	New York	43.213	-78.476	2
+Mietoinen		FI	Southwest Finland	60.633	21.933	2
+Miandetta		AU	Tasmania	-41.196	146.353	2
+Miami		US	Arizona	33.399	-110.869	2
+Millwood		US	Washington	47.681	-117.283	2
+Middlesex		US	Vermont	44.293	-72.679	2
+Mikró Monastíri		GR	Central Macedonia	40.704	22.541	2
+Mijnsheerenland		NL	South Holland	51.797	4.487	2
+Mina Vieja		MX	México	19.552	-99.944	2
+Minga Porá		PY	Alto Paraná Department	-24.875	-54.934	2
+Miraflores		AR	Catamarca	-28.599	-65.904	2
+Michurinskoye		RU	Leningradskaya Oblast'	60.564	29.862	2
+Mittelhausbergen		FR	Grand Est	48.614	7.690	2
+Milzano		IT	Lombardy	45.274	10.199	2
+Michów		PL	Lublin	51.526	22.314	2
+Minnertsga		NL	Friesland	53.251	5.595	2
+Milton of Leys		GB	Scotland	57.451	-4.176	2
+Mijlocenii Bârgăului		RO	Bistrița-Năsăud County	47.216	24.689	2
+Miglianico		IT	Abruzzo	42.358	14.292	2
+Michelbeke		BE	Flanders	50.836	3.762	2
+Migliaro		IT	Emilia-Romagna	44.799	11.974	2
+Minamiura		JP	Oita	33.723	131.647	2
+Milpas Viejas		MX	Nayarit	22.365	-105.475	2
+Midway		US	Florida	28.790	-81.231	2
+Mireșu Mare		RO	Prahova	45.135	26.377	2
+Midway		US	Kentucky	38.151	-84.684	2
+Minaya		ES	Castille-La Mancha	39.271	-2.322	2
+Miehikkälä		FI	Kymenlaakso	60.667	27.700	2
+Miehikkälä	Miehikkaelae	FI	Kymenlaakso	60.667	27.700	2
+Mistley		GB	England	51.943	1.083	2
+Millbrook		CA	Ontario	44.150	-78.450	2
+Miramar		ES	Valencia	38.950	-0.140	2
+Millgrove		AU	Victoria	-37.755	145.653	2
+Mitchell		US	Nebraska	41.940	-103.809	2
+Mirovice		CZ	South Bohemian Region	49.516	14.036	2
+Minco		US	Oklahoma	35.313	-97.944	2
+Minyaylivka		UA	Odesa	46.378	29.520	2
+Mira Mar		AU	Western Australia	-35.015	117.901	2
+Mirebeau-sur-Bèze		FR	Bourgogne-Franche-Comté	47.398	5.321	2
+Minfeld		DE	Rheinland-Pfalz	49.072	8.145	2
+Mihai Bravu		RO	Brăila County	44.785	27.721	2
+Miske		HU	Bács-Kiskun	46.446	19.033	2
+Mittelstetten		DE	Bavaria	48.250	11.100	2
+Miremont		FR	Occitanie	43.370	1.417	2
+Milton		AU	New South Wales	-35.316	150.436	2
+Mill Hall		US	Pennsylvania	41.107	-77.484	2
+Milly-sur-Thérain		FR	Hauts-de-France	49.502	1.996	2
+Mittelberg		AT	Vorarlberg	47.351	10.172	2
+Mignanego		IT	Liguria	44.527	8.914	2
+Millen		BE	Flanders	50.786	5.556	2
+Michałowice		PL	Lesser Poland	50.159	19.980	2
+Millers Point		AU	New South Wales	-33.860	151.204	2
+Mirkah		PS	West Bank	32.396	35.238	2
+Miedźna		PL	Silesia	49.982	19.049	2
+Milis		IT	Sardinia	40.050	8.637	2
+Middle Winterslow		GB	England	51.093	-1.655	2
+Mithra		IN	Punjab	31.118	75.652	2
+Mitteleschenbach		DE	Bavaria	49.212	10.798	2
+Mitrópoli		GR	Thessaly	39.339	21.838	2
+Miquihuana		MX	Tamaulipas	23.576	-99.753	2
+Milford		US	Indiana	41.410	-85.846	2
+Millstreet		IE	Munster	52.059	-9.060	2
+Mickleton		GB	England	52.092	-1.766	2
+Millmerran		AU	Queensland	-27.879	151.271	2
+Milaş		RO	Bistrița-Năsăud County	46.817	24.433	2
+Millersburg		US	Oregon	44.681	-123.061	2
+Mirabello Sannitico		IT	Molise	41.516	14.673	2
+Mixtlán		MX	Jalisco	20.440	-104.409	2
+Minsterley		GB	England	52.640	-2.928	2
+Miguel Valdez Quintero (El Corazón)		MX	Sinaloa	24.494	-107.318	2
+Milford		CA	New Brunswick	45.266	-66.110	2
+Milano Marittima		IT	Emilia-Romagna	44.274	12.352	2
+Milanovac		HR	Virovitica-Podravina	45.800	17.387	2
+Mineri		RO	Tulcea County	45.165	28.716	2
+Mirani		AU	Queensland	-21.157	148.862	2
+Mixcum		MX	Chiapas	15.025	-92.141	2
+Micheroux		BE	Wallonia	50.625	5.718	2
+Milroy		US	Pennsylvania	40.714	-77.591	1
+Michałów		PL	Lublin	50.547	23.604	1
+Milam		US	Texas	31.432	-93.846	1
+Mircze		PL	Lublin	50.652	23.896	1
+Mitroúsi		GR	Central Macedonia	41.070	23.461	1
+Midvale		AU	Western Australia	-31.889	116.033	1
+Minieri		RO	Prahova	44.984	25.761	1
+Middelrode		NL	North Brabant	51.664	5.419	1
+Mikhmās		PS	West Bank	31.872	35.276	1
+Miren		SI	Municipality of Miren–Kostanjevica	45.895	13.608	1
+Mi Patria es Primero		MX	Sonora	28.051	-110.678	1
+Mirambeau		FR	New Aquitaine	45.373	-0.571	1
+Miyashita		JP	Fukushima	37.471	139.642	1
+Mironu		RO	Suceava	47.488	26.010	1
+Mixtla		MX	Puebla	18.905	-97.896	1
+Minabo		CI	Vallée du Bandama District	7.972	-5.454	1
+Missen-Wilhams		DE	Bavaria	47.600	10.117	1
+Mignault		BE	Wallonia	50.530	4.158	1
+Mirabel-aux-Baronnies		FR	Auvergne-Rhône-Alpes	44.310	5.100	1
+Middleburgh		US	New York	42.599	-74.333	1
+Miller		US	South Dakota	44.518	-98.988	1
+Millbrook		US	New York	41.785	-73.694	1
+Mizhlisne		UA	Zakarpattia	48.175	22.859	1
+Micești		RO	Alba County	46.101	23.556	1
+Milan		US	New Hampshire	44.573	-71.185	1
+Mieszka I		PL	Silesia	49.827	19.027	1
+Mikołajki Pomorskie		PL	Pomerania	53.851	19.166	1
+Mielkendorf		DE	Schleswig-Holstein	54.283	10.041	1
+Misión Chaqueña		AR	Salta	-23.261	-63.740	1
+Mishicot		US	Wisconsin	44.239	-87.641	1
+Milcovățu		RO	Giurgiu County	44.266	25.699	1
+Mirocin		PL	Subcarpathia	50.042	22.556	1
+Micolo		ST	São Tomé Island	0.403	6.689	1
+Millhill		US	Maryland	39.279	-76.657	1
+Michelhausen		AT	Lower Austria	48.291	15.939	1
+Milton		US	New York	41.660	-73.957	1
+Miedzna		PL	Mazovia	52.468	22.089	1
+Milheeze		NL	North Brabant	51.502	5.779	1
+Mirna		SI	Municipality of Mirna	45.952	15.062	1
+Middleton		CA	Nova Scotia	45.717	-63.179	1
+Mihovljan		HR	Međimurje	46.406	16.446	1
+Miraflores		MX	Baja California Sur	23.370	-109.774	1
+Mile and a Quarter		BB	Saint Peter	13.266	-59.622	1
+Miréréni		YT	Chirongui	-12.907	45.153	1
+Min Yan Aung		MM	Shan State	21.824	98.642	1
+Mickhausen		DE	Bavaria	48.242	10.640	1
+Mineralni Bani		BG	Haskovo	41.917	25.350	1
+Mirnaya		RU	Zabaykalskiy (Transbaikal) Kray	50.756	116.053	1
+Minneota		US	Minnesota	44.559	-95.986	1
+Mirandilla		ES	Extremadura	39.002	-6.289	1
+Midtown		US	Tennessee	35.880	-84.564	1
+Miélan		FR	Occitanie	43.429	0.308	1
+Mitchell		US	Illinois	38.762	-90.085	1
+Mihatovići		BA	Federation of B&H	44.543	18.567	1
+Michac		MX	Puebla	19.852	-98.051	1
+Milan		US	Ohio	41.298	-82.605	1
+Miguel Hidalgo 2da. Sección B (La Natividad)		MX	Tabasco	18.079	-93.351	1
+Milagros		MX	Zacatecas	22.501	-102.184	1
+Mittertreffling		AT	Upper Austria	48.339	14.365	1
+Milford		US	Utah	38.397	-113.011	1
+Milbridge		US	Maine	44.535	-67.881	1
+Milíkov		CZ	Moravian-Silesian Region	49.586	18.719	1
+Mitterberghütten		AT	Salzburg	47.400	13.217	1
+Mitterberghütten	Mitterberghuetten	AT	Salzburg	47.400	13.217	1
+Middletown		US	California	38.752	-122.615	1
+Michałów-Reginów		PL	Mazovia	52.417	20.966	1
+Miguel Leão		BR	Piauí	-5.681	-42.739	1
+Mihajlovo		RS	Vojvodina	45.471	20.415	1
+Minerva Park		US	Ohio	40.076	-82.944	1
+Middletown		US	Virginia	39.028	-78.281	1
+Miladinovci		MK	Ilinden	41.980	21.650	1
+Middleburg		US	Pennsylvania	40.786	-77.047	1
+Mikhmoret		IL	Central District	32.405	34.873	1
+Miřetice		CZ	Pardubice Region	49.841	15.885	1
+Miralcamp		ES	Catalonia	41.605	0.880	1
+Mid-Govans		US	Maryland	39.357	-76.606	1
+Middle Cove		AU	New South Wales	-33.793	151.212	1
+Mitzitón		MX	Chiapas	16.646	-92.543	1
+Mikulino		RU	Moscow Oblast	56.452	35.607	1
+Midway		US	Louisiana	31.692	-92.152	1
+Mignon		US	Alabama	33.183	-86.261	1
+Midakro		CI	Lacs District	6.882	-3.784	1
+Millport		GB	Scotland	55.753	-4.926	1
+Milingimbi		AU	Northern Territory	-12.102	134.919	1
+Milcoiu		RO	Vâlcea County	45.050	24.467	1
+Mishmar Ha‘Emeq		IL	Northern District	32.610	35.143	1
+Mission Beach		AU	Queensland	-17.869	146.104	1
+Missirikoro		CI	Woroba	8.507	-6.142	1
+Miceştii de Câmpie		RO	Bistrița-Năsăud County	46.867	24.317	1
+Mineville		US	New York	44.093	-73.518	1
+Mimosa-Poggio Verde-Nuova Comunità		IT	Molise	41.539	14.669	1
+Miamitown		US	Ohio	39.216	-84.704	1
+Mirnovka		UA	Crimea	45.691	34.310	1
+Mixtlalcingo		MX	Morelos	18.803	-98.900	1
+Midsland		NL	Friesland	53.382	5.285	1
+Mifflinville		US	Pennsylvania	41.032	-76.308	1
+Mičevec		HR	Zagreb County	45.752	16.058	1
+Millhouse Green		GB	England	53.525	-1.672	1
+Millbury		US	Ohio	41.566	-83.425	1
+Mill Woods Town Centre		CA	Alberta	53.456	-113.428	1
+Michimaloya		MX	Hidalgo	20.102	-99.397	1
+Milford		US	Illinois	40.628	-87.696	1
+Minare		TR	Şanlıurfa	36.931	39.004	1
+Mirabello Monferrato		IT	Piedmont	45.035	8.524	1
+Minster Lovell		GB	England	51.793	-1.548	1
+Miękinia		PL	Lesser Poland	50.156	19.609	1
+Migliarina		IT	Emilia-Romagna	44.810	10.836	1
+Mitrofanovka		UA	Crimea	45.451	34.679	1
+Michałów		PL	Lublin	50.737	23.023	1
+Minier		US	Illinois	40.434	-89.313	1
+Milford		US	Pennsylvania	39.953	-79.104	1
+Miravalles		MX	Puebla	19.341	-97.539	1
+Mildmay		CA	Ontario	44.043	-81.119	1
+Mission		US	South Dakota	43.306	-100.658	1
+Mier y Noriega		MX	Nuevo León	23.423	-100.119	1
+Miguel Hidalgo		MX	Puebla	19.758	-97.282	1
+Minden		AU	Queensland	-27.560	152.545	1
+Mikoma		US	Mississippi	33.950	-90.284	1
+Millthorpe		AU	New South Wales	-33.446	149.185	1
+Mira		ES	Castille-La Mancha	39.717	-1.433	1
+Midpines		US	California	37.544	-119.920	1
+Milford		US	New Jersey	40.569	-75.095	1
+Millstream		AU	Queensland	-17.653	145.414	1
+Minamidaito		JP	Okinawa	25.830	131.232	1
+Mirków		PL	Lower Silesia	51.161	17.170	1
+Mistřice		CZ	Zlín	49.087	17.536	1
+Miguel Hidalgo		MX	Chiapas	16.351	-92.629	1
+Mitchell		AU	Queensland	-26.485	147.974	1
+Mitsushima		JP	Nagano	35.267	137.850	1
+Middle Rasen		GB	England	53.387	-0.362	1
+Mitterpullendorf		AT	Burgenland	47.493	16.521	1
+Mișca		RO	Arad County	46.603	21.600	1
+Miasteczko Krajeńskie		PL	Greater Poland	53.098	17.005	1
+Millbourne		US	Pennsylvania	39.963	-75.250	1
+Mineral Springs		US	Arkansas	33.875	-93.914	1
+Mihai Bravu		RO	Bihor County	47.258	21.938	1
+Mission River		AU	Queensland	-12.595	141.958	1
+Mitterhofen		AT	Salzburg	47.383	12.800	1
+Michelau		DE	Bavaria	49.906	10.431	1
+Miquelon		PM	Miquelon-Langlade	47.097	-56.381	1
+Millers Falls		US	Massachusetts	42.582	-72.493	1
+Mīnābād		IR	Ardabil Province	38.466	48.518	1
+Mihályi		HU	Győr-Moson-Sopron	47.514	17.095	1
+Milanere		IT	Piedmont	45.104	7.434	1
+Michałów		PL	Świętokrzyskie	50.495	20.462	1
+Mittelhof		DE	Rheinland-Pfalz	50.775	7.805	1
+Minihy-Tréguier		FR	Brittany	48.775	-3.229	1
+Mitéguékaha		CI	Savanes District	9.625	-5.455	1
+Middleton		AU	South Australia	-35.510	138.704	1
+Mieleras		MX	Coahuila	25.399	-103.267	1
+Milford		US	Wisconsin	43.101	-88.847	1
+Mirotice		CZ	South Bohemian Region	49.429	14.037	1
+Miłoradz		PL	Pomerania	54.014	18.918	1
+Miguel Utrilla (Los Chorros)		MX	Chiapas	16.943	-92.480	1
+Milverton		GB	England	51.023	-3.252	1
+Milanów		PL	Lublin	51.704	22.888	1
+Miguel Hidalgo		MX	Veracruz	20.553	-97.502	1
+Ministro Ramos Mexía		AR	Rio Negro	-40.507	-67.261	1
+Milejczyce		PL	Podlasie	52.520	23.132	1
+Milesburg		US	Pennsylvania	40.942	-77.785	1
+Milford Station		CA	Nova Scotia	45.041	-63.436	1
+Midtown-Edmondson		US	Maryland	39.296	-76.650	1
+Mikrópolis		GR	East Macedonia and Thrace	41.194	23.816	1
+Minor		US	Alabama	33.537	-86.941	1
+Milz		DE	Thuringia	50.378	10.538	1
+Mirceștii Noi		RO	Vrancea	45.751	27.273	1
+Mimbaste		FR	New Aquitaine	43.649	-0.974	1
+Milton-Montford		US	Maryland	39.301	-76.583	1
+Mitspe Aviv		IL	Northern District	32.839	35.199	1
+Misija		MX	Chiapas	17.266	-92.382	1
+Midway		US	Arkansas	36.385	-92.462	1
+Mittelhausen		DE	Thuringia	51.041	11.006	1
+Mihăiești		RO	Suceava	47.516	26.217	1
+Mineville		CA	Nova Scotia	44.692	-63.375	1
+Miravalle		MX	Aguascalientes	21.973	-102.311	1
+Mittelschefflenz		DE	Baden-Wurttemberg	49.402	9.280	1
+Minetto		US	New York	43.398	-76.477	1
+Mirandol-Bourgnounac		FR	Occitanie	44.142	2.167	1
+Michal na Ostrove		SK	Trnava Region	48.017	17.517	1
+Milborne St Andrew		GB	England	50.778	-2.281	1
+Middelsluis		NL	South Holland	51.742	4.442	1
+Minlaton		AU	South Australia	-34.771	137.596	1
+Mishmeret		IL	Central District	32.227	34.919	1
+Międzyrzecze Dolne		PL	Silesia	49.855	18.954	1
+Mittelneufnach		DE	Bavaria	48.176	10.598	1
+Miguel Hidalgo		MX	Chiapas	17.906	-93.118	1
+Mīrābād		IR	West Azerbaijan	36.987	45.016	1
+Mihăileni		RO	Sibiu County	45.983	24.350	1
+Millersport		US	Ohio	39.900	-82.534	1
+Mikušovce		SK	Trenčín Region	49.064	18.207	1
+Mielen-boven-Aalst		BE	Flanders	50.756	5.214	1
+Mitterndorf im Steirischen Salzkammergut		AT	Styria	47.556	13.932	1
+Mineral de la Luz		MX	Guanajuato	21.064	-101.338	1
+Mirepeix		FR	New Aquitaine	43.189	-0.251	1
+Miðvágur		FO	Vágar	62.051	-7.194	1
+Miola di Pinè		IT	Trentino-Alto Adige	46.127	11.248	1
+Millington		US	Michigan	43.281	-83.530	1
+Mission		US	Oregon	45.670	-118.684	1
+Mixdorf		DE	Brandenburg	52.200	14.400	1
+Misentea		RO	Harghita County	46.327	25.895	1
+Mitspe Netofa		IL	Northern District	32.802	35.387	1
+Mitspe Netofa	MitspeNetofa	IL	Northern District	32.802	35.387	1
+Minturn		US	Colorado	39.586	-106.431	1
+Mihai Viteazu		RO	Călărași County	44.349	27.074	1
+Milpillas		MX	Chihuahua	27.205	-108.645	1
+Mishmarot		IL	Haifa	32.488	34.986	1
+Micondo		ST	São Tomé Island	0.171	6.677	1
+Miguel Negrete		MX	Puebla	18.952	-97.829	1
+Michapa		MX	Morelos	18.702	-99.481	1
+Miré		FR	Pays de la Loire	47.758	-0.492	1
+Mișca		RO	Bihor County	47.263	22.259	1
+Mihălceni		RO	Vrancea	45.445	27.305	1
+Mill Neck		US	New York	40.887	-73.555	1
+Milagres		PT	Leiria	39.790	-8.794	1
+Mishmar HaNegev		IL	Southern District	31.364	34.719	1
+Minyininba		CI	Woroba	8.807	-6.814	1
+Minkler		US	California	36.724	-119.458	1
+Miastkowo		PL	Podlasie	53.151	21.815	1
+Międzywodzie		PL	West Pomerania	54.005	14.697	1
+Miguelete		UY	Colonia	-34.006	-57.648	1
+Millport		US	Alabama	33.563	-88.081	1
+Miedzyświec		PL	Silesia	49.784	18.765	1
+Mikrománi		GR	Peloponnese	37.077	22.032	1
+Miguel Hidalgo		MX	Chiapas	16.866	-93.237	1
+Miranda de Arga		ES	Navarre	42.483	-1.828	1
+Mirna Peč		SI	Municipality of Mirna Peč	45.859	15.083	1
+Middle Dural		AU	New South Wales	-33.640	151.017	1
+Milledgeville		US	Illinois	41.963	-89.775	1
+Miahuatlán de Hidalgo (Santa Cruz Miahuatlán)		MX	México	19.302	-100.293	1
+Millfield		AU	New South Wales	-32.889	151.261	1
+Missiriac		FR	Brittany	47.836	-2.350	1
+Mielnik		PL	Podlasie	52.332	23.044	1
+Milford		US	Pennsylvania	41.322	-74.802	1
+Mirabeau		FR	Provence-Alpes-Côte d'Azur	43.704	5.656	1
+Midway		US	New Mexico	33.295	-104.451	1
+Millford		IE	Ulster	55.088	-7.699	1
+Miramar		MX	Tabasco	18.135	-92.760	1
+Mīāndeh		IR	Kerman	28.563	57.825	1
+Miner		US	Missouri	36.891	-89.538	1
+Miranda		IT	Molise	41.644	14.246	1
+Miguel Hidalgo (Zacalapa)		MX	Chiapas	17.132	-93.211	1
+Мирковци	Mirkovci	MK		42.094	21.406	1
+Mihovljan		HR	Krapina-Zagorje	46.133	15.972	1
+Millville		US	Pennsylvania	41.017	-79.301	1
+Mittelnkirchen		DE	Lower Saxony	53.542	9.623	1
+Milostea		RO	Vâlcea County	45.125	23.836	1
+Millville		US	Pennsylvania	41.120	-76.530	1
+Miguel Alemán		MX	Chiapas	14.559	-92.217	1
+Mishmar David		IL	Central District	31.823	34.901	1
+Mishmar David	MishmarDavid	IL	Central District	31.823	34.901	1
+Milzau		DE	Saxony-Anhalt	51.375	11.899	1
+Milton		GB	Scotland	57.339	-4.505	1
+Mi-Wuk Village		US	California	38.066	-120.185	1
+Millerton		US	New York	41.954	-73.511	1
+Mittelsinn		DE	Bavaria	50.192	9.617	1
+Miguel Hidalgo y Costilla		MX	Campeche	17.887	-90.846	1
+Mixquitepec		MX	Puebla	18.080	-98.142	1
+Millersburg		US	Indiana	41.528	-85.694	1
+Mīchān		IR	Markazi	34.315	49.631	1
+Middleton in Teesdale		GB	England	54.625	-2.082	1
+Mihăița		RO	Dolj	44.392	23.665	1
+Mifflintown		US	Pennsylvania	40.570	-77.397	1
+Miège		CH	Valais	46.311	7.547	1
+Miguel Colorado		MX	Campeche	18.785	-90.655	1
+Mieleszyn		PL	Greater Poland	52.669	17.498	1
+Misión de Arnedo		MX	Guanajuato	21.231	-100.252	1
+Mison		FR	Provence-Alpes-Côte d'Azur	44.265	5.840	1
+Milota		HU	Szabolcs-Szatmár-Bereg	48.104	22.784	1
+Mijares		ES	Castille and León	40.297	-4.837	1
+Mierlău		RO	Bihor County	46.915	22.016	1
+Miletín		CZ	Hradec Králové Region	50.404	15.682	1
+Mirabel		FR	Occitanie	44.144	1.420	1
+Mittelberg		AT	Vorarlberg	47.206	9.643	1
+Middletown		US	Michigan	42.986	-84.145	1
+Milford Square		US	Pennsylvania	40.437	-75.399	1
+Midway		US	Pennsylvania	40.369	-80.293	1
+Mirošovice		CZ	Central Bohemia	49.910	14.711	1
+Miramont-de-Comminges		FR	Occitanie	43.094	0.747	1
+Millheim		US	Pennsylvania	40.891	-77.477	1
+Millstatt		AT	Carinthia	46.804	13.581	1
+Milpoleta		MX	Chiapas	16.773	-92.661	1
+Miguel Alemán		MX	Campeche	18.242	-90.954	1
+Milembéni		KM	Anjouan	-12.198	44.264	1
+Millwood		US	South Carolina	33.913	-80.379	1
+Michery		FR	Bourgogne-Franche-Comté	48.310	3.233	1
+Miravalle		MX	Michoacán	20.142	-101.697	1
+Mismaloya		MX	Jalisco	20.160	-103.115	1
+Milltown		US	Wisconsin	45.526	-92.509	1
+Mironești		RO	Giurgiu County	44.169	26.248	1
+Mirongani		KM	Anjouan	-12.191	44.252	1
+Michelmersh		GB	England	51.032	-1.505	1
+Miličín		CZ	Central Bohemia	49.571	14.661	1
+Minkowice Oławskie		PL	Lower Silesia	51.019	17.462	1
+Mirto		IT	Sicily	38.084	14.746	1
+Missicab (La Pita)		MX	Tabasco	17.833	-91.379	1
+Misleanu		RO	Ialomița County	44.574	27.214	1
+Minersville		US	Utah	38.214	-112.924	1
+Mittelwihr		FR	Grand Est	48.151	7.319	1
+Mitrofani		RO	Vâlcea County	44.733	24.209	1
+Miles		US	Texas	31.597	-100.182	1
+Missé		FR	New Aquitaine	46.948	-0.192	1
+Mihotići		HR	Primorje-Gorski Kotar	45.361	14.306	1
+Minhe		CN	Guizhou	27.539	108.775	1
+Mirabel-et-Blacons		FR	Auvergne-Rhône-Alpes	44.713	5.108	1
+Miraflores		PE	Piura	-5.165	-80.614	1
+Mihail Kogălniceanu		RO	Iași County	47.347	27.415	1
+Mili		MH	Mili Atoll	6.082	171.735	1
+Minety		GB	England	51.617	-1.950	1
+Middleton Beach		AU	Western Australia	-35.024	117.911	1
+Miłoszyce		PL	Lower Silesia	51.050	17.313	1
+Milang		AU	South Australia	-35.408	138.971	1
+Midianytsia		UA	Zakarpattia	48.308	22.963	1
+Mikulovice		CZ	Pardubice Region	49.989	15.775	1
+Miguel Negrete		MX	Durango	25.015	-104.983	1
+Mislea		RO	Dâmbovița County	44.840	25.335	1
+Mircea Vodă		RO	Dâmbovița County	44.767	25.588	1
+Miguel Hidalgo y Costilla		MX	Chiapas	17.268	-93.448	1
+Miliá		GR	Central Macedonia	40.992	22.145	1
+Miłocice		PL	Lesser Poland	50.233	20.043	1
+Miringoni		KM	Mohéli	-12.297	43.635	1
+Mitchell Park		AU	Victoria	-37.507	143.780	1
+Milda		DE	Thuringia	50.856	11.464	1
+Mīshen		IR	Hamadan Province	34.157	48.927	1
+Michinelas		MX	Guanajuato	20.479	-100.810	1
+Milpara		AU	Western Australia	-34.987	117.865	1
+Mitselwier		NL	Friesland	53.360	6.067	1
+Middle Inlet		US	Wisconsin	45.292	-87.992	1
+Mittelreidenbach		DE	Rheinland-Pfalz	49.726	7.442	1
+Mīnaq		IR	East Azerbaijan	38.276	46.979	1
+Middleham		GB	England	54.286	-1.808	1
+Middleton on the Wolds		GB	England	53.933	-0.561	1
+Mikulůvka		CZ	Zlín	49.414	17.925	1
+Mīlās		IR	Chaharmahal and Bakhtiari	31.471	50.783	1
+Milford Center		US	Ohio	40.179	-83.435	1
+Mílos		GR	South Aegean	36.745	24.427	1
+Miangas		ID	North Sulawesi	5.551	126.579	1
+Miguel Aguilar		MX	Veracruz	18.942	-96.902	1
+Misy-sur-Yonne		FR	Île-de-France	48.361	3.090	1
+Middlesex		US	North Carolina	35.790	-78.204	1
+Mignières		FR	Centre-Val de Loire	48.359	1.425	1
+Mīrābād		IR	Razavi Khorasan	35.182	58.333	1
+Miletićevo		RS	Vojvodina	45.305	21.064	1
+Mishmar HaYarden		IL	Northern District	33.005	35.600	1
+Mitterndorf		AT	Upper Austria	47.954	13.998	1
+Mititei		RO	Bistrița-Năsăud County	47.284	24.317	1
+Middleburg		US	Virginia	38.969	-77.736	1
+Mintia		RO	Hunedoara County	45.923	22.848	1
+Misano Monte		IT	Emilia-Romagna	43.962	12.653	1
+Mieleszyn		PL	Łódź Voivodeship	51.242	18.205	1
+Minatare		US	Nebraska	41.809	-103.504	1
+Minkivka		UA	Donetsk	48.699	37.854	1
+Miglierina		IT	Calabria	38.951	16.472	1
+Miguel Hidalgo		MX	San Luis Potosí	21.890	-99.903	1
+Milltown		US	Indiana	38.342	-86.276	1
+Miraflores		PA	Coclé	8.625	-80.277	1
+Mizzole		IT	Veneto	45.479	11.060	1
+Miravet		ES	Catalonia	41.039	0.597	1
+Millersburg		US	Kentucky	38.302	-84.147	1
+Midrakh ‘Oz		IL	Northern District	32.596	35.159	1
+Miguel Alemán Valdez (Jericó)		MX	Chiapas	15.542	-93.017	1
+Milpillas de Santiago		MX	Guanajuato	21.201	-100.178	1
+Micheln		DE	Saxony-Anhalt	51.809	11.971	1
+Middlebourne		US	West Virginia	39.492	-80.904	1
+Miedniewice		PL	Łódź Voivodeship	51.956	20.197	1
+Milembéni		KM	Grande Comore	-11.662	43.266	1
+Mīr Maḩalleh		IR	Golestan	36.907	54.608	1
+Miesterhorst		DE	Saxony-Anhalt	52.461	11.141	1
+Miraflores		PA	Chiriquí Province	8.844	-82.832	1
+Miškovci		BA	Srpska	45.003	17.797	1
+Micșuneștii Mari		RO	Ilfov	44.691	26.355	1
+Miltown Malbay		IE	Munster	52.855	-9.398	1
+Mixistlán		MX	Oaxaca	17.140	-96.099	1
+Milna		HR	Split-Dalmatia	43.327	16.451	1
+Milo		US	Iowa	41.292	-93.442	1
+Mirolyubovka		UA	Crimea	45.471	34.222	1
+Mitontic		MX	Chiapas	16.867	-92.628	1
+Miguel Hidalgo		MX	Chiapas	15.514	-92.097	1
+Miaozhuang		CN	Tianjin	39.422	117.804	1
+Milan		US	Georgia	32.017	-83.063	1
+Miniș		RO	Arad County	46.136	21.606	1
+Michelbach-le-Bas		FR	Grand Est	47.592	7.466	1
+Miahuichán		MX	Guerrero	16.803	-98.809	1
+Mialet		FR	New Aquitaine	45.550	0.904	1
+Milton Ernest		GB	England	52.193	-0.511	1
+Minas Viejas		MX	San Luis Potosí	22.404	-99.336	1
+Mizra‘		IL	Northern District	32.651	35.286	1
+Mirów Stary		PL	Mazovia	51.186	21.043	1
+Mitlancingo		MX	Guerrero	17.831	-98.981	1
+Międzyrzecze		PL	Silesia	50.025	19.065	1
+Midvale		US	Ohio	40.438	-81.373	1
+Miączyn		PL	Lublin	50.738	23.501	1
+Mirepeisset		FR	Occitanie	43.284	2.897	1
+Misson		GB	England	53.448	-0.966	1
+Miskovice		CZ	Central Bohemia	49.946	15.205	1
+Mirabel		ES	Extremadura	39.862	-6.233	1
+Mitseró		CY	Nicosia	35.043	33.124	1
+Mistorf		DE	Mecklenburg-Vorpommern	53.885	12.145	1
+Milford		US	Texas	32.125	-96.945	1
+Minnamurra		AU	New South Wales	-34.623	150.850	1
+Minmi		AU	New South Wales	-32.878	151.617	1
+Mikrókampos		GR	Central Macedonia	40.841	22.775	1
+Mittelbrunn		DE	Rheinland-Pfalz	49.367	7.550	1
+Mibei		CN	Hunan	27.207	109.377	1
+Milévani		KM	Grande Comore	-11.555	43.298	1
+Millville		US	California	40.549	-122.175	1
+Milpillas		MX	Michoacán	19.794	-100.319	1
+Mirāpur		BD	Khulna Division	23.231	89.186	1
+Miguel Alemán		MX	Sinaloa	25.615	-108.804	1
+Middlezoy		GB	England	51.091	-2.893	1
+Millville		US	Ohio	39.389	-84.654	1
+Michurinskoye		UA	Crimea	45.074	34.707	1
+Mineral City		US	Ohio	40.601	-81.361	1
+Miécret		BE	Wallonia	50.367	5.252	1
+Misgav Dov		IL	Central District	31.819	34.740	1
+Mirrabooka		AU	New South Wales	-33.111	151.554	1
+Misenheimer		US	North Carolina	35.485	-80.288	1
+Mislinjska Dobrava		SI	Urban Municipality of Slovenj Gradec	46.465	15.124	1
+Middelie		NL	North Holland	52.532	5.018	1
+Mierleștii de Sus		RO	Olt	44.406	24.559	1
+Missimahana		CI	Denguélé District	10.304	-7.418	1
+Mining		AT	Upper Austria	48.277	13.162	1
+Mikoszewo		PL	Pomerania	54.333	18.967	1
+Miricharo		PE	Junin	-11.014	-75.012	1
+Minneola		US	Kansas	37.443	-100.015	1
+Mill Creek		US	West Virginia	38.731	-79.970	1
+Michapa		MX	Veracruz	19.105	-96.954	1
+Minderlittgen		DE	Rheinland-Pfalz	50.017	6.833	1
+Millançay		FR	Centre-Val de Loire	47.447	1.772	1
+Minford		US	Ohio	38.859	-82.862	1
+Mixtecapa		MX	Guerrero	17.237	-98.627	1
+Mihuacán		MX	México	19.109	-98.810	1
+Miravalles		MX	Nayarit	21.284	-104.878	1
+Milzkalne		LV	Tukums Municipality	56.978	23.226	1
+Mierczyce		PL	Lower Silesia	51.093	16.314	1
+Miguel Alemán		MX	Quintana Roo	18.914	-89.093	1
+Migron		FR	New Aquitaine	45.803	-0.397	1
+Miller		US	Missouri	37.215	-93.840	1
+Miluta		RO	Gorj County	44.703	23.173	1
+Misson		FR	New Aquitaine	43.587	-0.961	1
+Miguel Hidalgo		MX	Chiapas	16.842	-92.970	1
+Micheldorf		AT	Carinthia	46.914	14.431	1
+Miraumont		FR	Hauts-de-France	50.095	2.730	1
+Mildam		NL	Friesland	52.936	6.002	1
+Mils bei Imst		AT	Tyrol	47.206	10.675	1
+Miguel Hidalgo		MX	Chiapas	17.031	-91.712	1
+Miguel Hidalgo Número Dos (Veinte de Noviembre)		MX	Chiapas	15.951	-93.810	1
+Milpillas de Allende		MX	Zacatecas	21.327	-103.615	1
+Miguel Hidalgo y Costilla		MX	Quintana Roo	18.833	-88.344	1
+Millerstown		US	Pennsylvania	40.550	-77.155	1
+Mixquiapan		MX	Hidalgo	20.142	-98.483	1
+Missy-sur-Aisne		FR	Hauts-de-France	49.387	3.436	1
+Minyindyéni		CI	Woroba	8.865	-6.784	1
+Mignovillard		FR	Bourgogne-Franche-Comté	46.791	6.126	1
+Millenniumtelep		HU	Budapest	47.379	19.108	1
+Milltown-Head of Bay D'Espoir		CA	Newfoundland and Labrador	47.928	-55.728	1
+Miechów		PL	Greater Poland	51.257	17.779	1
+Miguel Hidalgo (Cueritos)		MX	Guanajuato	21.700	-101.280	1
+Miguel de la Madrid (El Pañuelo)		MX	Campeche	17.994	-90.408	1
+Millam		FR	Hauts-de-France	50.855	2.249	1
+Mimbres		US	New Mexico	32.856	-107.980	1
+Millsboro		US	Pennsylvania	39.987	-79.994	1
+Millington		US	Illinois	41.563	-88.598	1
+Mimballa		CI	Woroba	8.305	-7.570	1
+Misión del Mar 1ra. y 2da. Sección		MX	Baja California	32.303	-117.023	1
+Minnesota Lake		US	Minnesota	43.842	-93.832	1
+Middleton		US	Tennessee	35.065	-88.891	1
+Miniyeri		AU	Northern Territory	-15.225	134.080	1
+Mito		PE	Junin	-11.937	-75.339	1
+Miranda		MX	México	19.640	-99.426	1
+Mitocași		RO	Suceava	47.732	26.263	1
+Mittelbergheim		FR	Grand Est	48.396	7.442	1
+Miguel Hidalgo		MX	Chiapas	16.561	-93.657	1
+Mittelbronn		FR	Grand Est	48.770	7.227	1
+Miradolo		IT	Piedmont	44.874	7.304	1
+Miculești		RO	Gorj County	44.824	23.045	1
+Migojnice		SI	Municipality of Žalec	46.233	15.167	1
+Mirgas		PE	Ancash	-9.079	-77.093	1
+Middelburg		BE	Flanders	51.256	3.416	1
+Mitterhausleiten		AT	Lower Austria	48.079	14.722	1
+Midway		CA	British Columbia	49.016	-118.769	1
+Milești		RO	Dolj	44.450	23.786	1
+Miguel Hidalgo		MX	Chiapas	17.532	-91.820	1
+Milnor		US	North Dakota	46.259	-97.456	1
+Mikleuš		HR	Virovitica-Podravina	45.619	17.804	1
+Militello Rosmarino		IT	Sicily	38.046	14.676	1
+Miločani		ME	Opština Nikšić	42.829	18.904	1
+Miraflores		PE	San Martín Department	-5.910	-77.369	1
+Miłocice		PL	Lower Silesia	51.046	17.483	1
+Miracle Valley		US	Arizona	31.379	-110.153	1
+Miramar		MX	Oaxaca	17.001	-97.799	1
+Mis		IT	Veneto	46.154	12.087	1
+Mizantecatl		MX	Veracruz	20.330	-97.327	1
+Midlum		NL	Friesland	53.182	5.448	1
+Miguel Hidalgo		MX	Sonora	31.146	-110.645	1
+Miléai		GR	Thessaly	39.327	23.152	1
+Milhac-de-Nontron		FR	New Aquitaine	45.468	0.781	1
+Miraflores 3ra. Sección		MX	Tabasco	17.926	-92.726	1
+Mittelstenahe		DE	Lower Saxony	53.651	9.037	1
+Mitterlimberg		AT	Styria	46.738	15.239	1
+Millac		FR	New Aquitaine	46.190	0.687	1
+Miraflores		PE	Piura	-4.842	-80.689	1
+Miastków Kościelny		PL	Mazovia	51.884	21.825	1
+Micanopy		US	Florida	29.505	-82.280	1
+Miesenbach		AT	Lower Austria	47.840	15.982	1
+Milešovice		CZ	South Moravian	49.083	16.854	1
+Miagliano		IT	Piedmont	45.613	8.045	1
+Mifflin		US	Pennsylvania	40.570	-77.403	1
+Mihaljevci		HR	Požega-Slavonia	45.383	17.674	1
+Mitchell		AU	New South Wales	-29.683	152.117	1
+Miguel Alemán		MX	Chiapas	15.365	-92.418	1
+Millonfosse		FR	Hauts-de-France	50.434	3.398	1
+Milo		IT	Sicily	37.724	15.116	1
+Mirila		RO	Olt	44.358	24.152	1
+Millington		US	Maryland	39.258	-75.837	1
+Mishmar HaSharon		IL	Central District	32.357	34.903	1
+Mikrá Mantíneia		GR	Peloponnese	36.986	22.153	1
+Miniac-sous-Bécherel		FR	Brittany	48.285	-1.931	1
+Mittelhausen		DE	Saxony-Anhalt	51.434	11.462	1
+Mīāb		IR	East Azerbaijan	38.701	45.802	1
+Minto		US	North Dakota	48.292	-97.371	1
+Mixquitlixco		MX	Puebla	18.137	-98.082	1
+Miravegas		MX	Veracruz	22.127	-98.053	1
+Mihail Kogălniceanu		RO	Galați County	45.503	27.931	1
+Mircea Vodă		RO	Tulcea County	45.037	28.355	1
+Milroy		US	Indiana	39.497	-85.470	1
+Mirepoix-sur-Tarn		FR	Occitanie	43.814	1.571	1
+Mieuxcé		FR	Normandy	48.400	0.012	1
+Milner		US	Georgia	33.117	-84.197	1
+Millingport		US	North Carolina	35.381	-80.305	1
+Miannay		FR	Hauts-de-France	50.097	1.719	1
+Mikulovice		CZ	South Moravian	48.957	16.095	1
+Mitropolia		RO	Buzău County	44.878	26.879	1
+Minden		US	Iowa	41.467	-95.543	1
+Mirabella		IT	Veneto	45.686	11.568	1
+Miranda		MX	Guanajuato	21.079	-100.332	1
+Milawa		AU	Victoria	-36.433	146.433	1
+Milcoveni		RO	Olt	44.426	24.723	1
+Milford		US	Kansas	39.168	-96.913	1
+Mirandillas		MX	Jalisco	20.507	-102.401	1
+Millville		US	Delaware	38.550	-75.123	1
+Miami		US	Texas	35.691	-100.638	1
+Michie		US	Tennessee	35.056	-88.435	1
+Mietesheim		FR	Grand Est	48.879	7.642	1
+Milavče		CZ	Plzeň Region	49.467	12.981	1
+Mialet		FR	Occitanie	44.111	3.943	1
+Michelbach		DE	Rheinland-Pfalz	50.683	7.666	1
+Mickleham		GB	England	51.265	-0.327	1
+Mitterland		AT	Tyrol	47.587	12.096	1
+Middle Amana		US	Iowa	41.796	-91.900	1
+Middleton Tyas		GB	England	54.447	-1.650	1
+Miletin		RO	Botoșani County	47.481	27.063	1
+Milpillas		MX	San Luis Potosí	22.252	-101.130	1
+Miłki		PL	Warmia-Masuria	53.943	21.883	1
+Mikrokhórion		GR	Attica	38.234	23.893	1
+Mistrovice		CZ	Pardubice Region	50.024	16.572	1
+Mikrón Vathí		GR	Central Greece	38.440	23.593	1
+Millières		FR	Normandy	49.187	-1.461	1
+Milpillas		MX	Guerrero	16.581	-98.461	1
+Milton		US	New Hampshire	43.410	-70.988	1
+Michoacán		MX	Chiapas	16.149	-92.064	1
+Mīānābād		IR	Semnan	36.505	55.038	1
+Mihăileni		RO	Hunedoara County	46.185	22.897	1
+Mishmar Ayyalon		IL	Central District	31.871	34.941	1
+Milton		US	Kentucky	38.724	-85.369	1
+Micereces de Tera		ES	Castille and León	41.989	-5.871	1
+Miguel Hidalgo		MX	Chiapas	14.937	-92.210	1
+Minnetonka Beach		US	Minnesota	44.940	-93.577	1
+Miahuatlán (El Cuiji)		MX	Morelos	18.590	-99.353	1
+Millares		ES	Valencia	39.250	-0.767	1
+Millwood		US	Pennsylvania	40.353	-79.278	1
+Middle Point		US	Ohio	40.856	-84.447	1
+Milpillas de la Sierra		MX	Zacatecas	23.088	-103.678	1
+Mirave		PE	Tacna	-17.479	-70.549	1
+Mihovci pri Vel. Nedelji		SI	Municipality of Ormož	46.406	16.111	1
+Mileham		GB	England	52.737	0.833	1
+Micești		RO	Cluj County	46.643	23.618	1
+Milova		RO	Arad County	46.106	21.802	1
+Mittlern		AT	Carinthia	46.605	14.722	1
+Miranda del Castañar		ES	Castille and León	40.484	-5.996	1
+Mikhmannim		IL	Northern District	32.906	35.326	1
+Milochóri		GR	West Macedonia	40.504	21.537	1
+Milho Branco		CV	São Domingos	15.027	-23.521	1
+Milpillas de la Sierra		MX	Zacatecas	23.507	-102.752	1
+Michellorie		IT	Veneto	45.286	11.308	1
+Miclăușeni		RO	Iași County	47.097	26.933	1
+Mikrí Vólvi		GR	Central Macedonia	40.678	23.561	1
+Mihăieni		RO	Satu Mare County	47.562	22.737	1
+Mittersheim		FR	Grand Est	48.861	6.942	1
+Middlefield		US	Massachusetts	42.348	-73.015	1
+Mili San Pietro		IT	Sicily	38.126	15.489	1
+Minzier		FR	Auvergne-Rhône-Alpes	46.051	5.988	1
+Mirmande		FR	Auvergne-Rhône-Alpes	44.699	4.835	1
+Michałow		PL	Opole Voivodeship	50.744	17.508	1
+Mica		RO	Arges	44.885	24.758	1
+Miulești		RO	Dâmbovița County	44.600	25.515	1
+Miguel Alemán		MX	Chiapas	15.730	-92.494	1
+Mikhaylivka		UA	Mykolaiv	47.323	31.032	1
+Mishqui		PE	Ancash	-9.259	-77.660	1
+Miakenkivka		UA	Poltava	49.518	34.000	1
+Micloșoara		RO	Covasna County	46.008	25.582	1
+Millchester		AU	Queensland	-20.092	146.279	1
+Mittainville		FR	Île-de-France	48.671	1.646	1
+Mittelhausen		FR	Grand Est	48.709	7.630	1
+Mielno		PL	Warmia-Masuria	53.514	20.193	1
+Mixtán		MX	Oaxaca	17.911	-95.860	1
+Minversheim		FR	Grand Est	48.786	7.622	1
+Mitterfladnitz		AT	Styria	47.011	15.803	1
+Michelago		AU	New South Wales	-35.717	149.167	1
+Mirandillas		MX	Michoacán	20.312	-102.166	1
+Missy		FR	Normandy	49.120	-0.551	1
+Milton		GB	Scotland	55.937	-4.519	1
+Miscou		CA	New Brunswick	47.944	-64.571	1
+Minor Hill		US	Tennessee	35.055	-87.158	1
+Mitichi		CI	Lagunes District	6.175	-4.337	1
+Millaa Millaa		AU	Queensland	-17.514	145.613	1
+Millry		US	Alabama	31.634	-88.313	1
+Missanello		IT	Basilicate	40.283	16.166	1
+Miguel de la Madrid		MX	Tamaulipas	23.784	-97.754	1
+Minheim		DE	Rheinland-Pfalz	49.865	6.937	1
+Miradoux		FR	Occitanie	43.998	0.756	1
+Miranda		US	California	40.235	-123.824	1
+Mitterperwend		AT	Upper Austria	48.206	14.093	1
+Miechowice Wielkie		PL	Lesser Poland	50.191	20.744	1
+Mihai Viteazu		RO	Botoșani County	47.928	26.783	1
+Mijek		EH		23.449	-12.825	1
+Miechowice Małe		PL	Lesser Poland	50.169	20.770	1
+Mírtos		GR	Crete	35.004	25.584	1
+Misselwarden		DE	Lower Saxony	53.675	8.516	1
+Mitupampa		PE	Piura	-5.330	-79.481	1
+Miedniewice		PL	Mazovia	52.083	20.302	1
+Milcovu din Deal		RO	Olt	44.395	24.390	1
+Millendon		AU	Western Australia	-31.808	116.037	1
+Miltonvale		US	Kansas	39.348	-97.446	1
+Mirnyy		RU	Astrakhan Oblast	46.377	47.918	1
+Mireni		RO	Vaslui County	46.316	27.490	1
+Mīān Dasteh		IR	Māzandarān	36.534	52.555	1
+Mikhayilopil		UA	Odesa	47.090	30.432	1
+Mirabello		IT	Lombardy	45.150	9.614	1
+Miguel Hidalgo		MX	Puebla	19.206	-97.519	1
+Miriam Vale		AU	Queensland	-24.332	151.563	1
+Milköy		TR	Şanlıurfa	36.844	38.785	1
+Milköy	Milkoey	TR	Şanlıurfa	36.844	38.785	1
+Minong		US	Wisconsin	46.099	-91.825	1
+Misciano		IT	Campania	40.815	14.786	1
+Mingoville		US	Pennsylvania	40.932	-77.648	1
+Miserey		FR	Normandy	49.021	1.270	1
+Middleville		US	New York	43.139	-74.968	1
+Mignete		IT	Lombardy	45.394	9.431	1
+Mīrrānaq		IR	Ardabil Province	38.481	48.509	1
+Mischendorf		AT	Burgenland	47.193	16.314	0
+Milagros		ES	Castille and León	41.575	-3.699	0
+Mittenwalde		DE	Brandenburg	53.185	13.661	0
+Mineral del Chico		MX	Hidalgo	20.215	-98.731	0
+Mildenhall		GB	England	51.426	-1.700	0
+Miedzichowo		PL	Greater Poland	52.376	15.959	0
+Midsund		NO	Møre og Romsdal	62.674	6.674	0
+Mingorría		ES	Castille and León	40.752	-4.666	0
+Miellen		DE	Rheinland-Pfalz	50.333	7.667	0
+Michaelnbach		AT	Upper Austria	48.288	13.831	0
+Mixtla de Altamirano		MX	Veracruz	18.596	-96.993	0
+Mittelstrimmig		DE	Rheinland-Pfalz	50.083	7.283	0
+Michaelerberg		AT	Styria	47.411	13.893	0
+Mickleton		GB	England	54.608	-2.050	0
+Miasino		IT	Piedmont	45.802	8.430	0
+Milpuc		PE	Amazonas	-6.494	-77.435	0
+Miranda de Azán		ES	Castille and León	40.888	-5.682	0
+Miazzina		IT	Piedmont	45.976	8.523	0
+Miramar		PA	Bocas del Toro Province	8.998	-82.243	0
+Midlum		DE	Schleswig-Holstein	54.715	8.522	0
+Milland		GB	England	51.031	-0.804	0
+Mieza		ES	Castille and León	41.164	-6.691	0
+Miraflores		PE	Lima region	-12.274	-75.850	0
+Mittelpöllnitz		DE	Thuringia	50.750	11.917	0
+Miesitz		DE	Thuringia	50.733	11.833	0
+Mioglia		IT	Liguria	44.492	8.414	0
+Milles de la Polvorosa		ES	Castille and León	41.923	-5.733	0
+Mittelsömmern		DE	Thuringia	51.200	10.817	0
+Mitterlabill		AT	Styria	46.889	15.636	0
+Minnewaukan		US	North Dakota	48.071	-99.252	0
+Mitterdorf an der Raab		AT	Styria	47.167	15.600	0
+Michelbach		DE	Rheinland-Pfalz	50.017	7.450	0
+Millanes		ES	Extremadura	39.849	-5.581	0
+Miracosta		PE	Cajamarca Department	-6.405	-79.284	0
+Mitterkirchen im Machland		AT	Upper Austria	48.188	14.696	0
+Millena		ES	Valencia	38.731	-0.363	0
+Migueláñez		ES	Castille and León	41.122	-4.364	0
+Millana		ES	Castille-La Mancha	40.507	-2.571	0
+Miramar		PA	Colón	9.575	-79.336	0
+Mironcillo		ES	Castille and León	40.554	-4.824	0
+Minden		DE	Rheinland-Pfalz	49.833	6.467	0
+Mirambel		ES	Aragon	40.587	-0.343	0
+Mittelfischbach		DE	Rheinland-Pfalz	50.254	7.961	0
+Millbrook		GB	England	52.039	-0.524	0
+Micigliano		IT	Lazio	42.452	13.053	0
+Minucciano		IT	Tuscany	44.170	10.208	0
+Milmarcos		ES	Castille-La Mancha	41.086	-1.877	0
+Mirabueno		ES	Castille-La Mancha	40.945	-2.724	0
+Miedes de Atienza		ES	Castille-La Mancha	41.267	-2.964	0
+Miraveche		ES	Castille and León	42.674	-3.199	0
+Micieces de Ojeda		ES	Castille and León	42.691	-4.462	0
+Misselberg		DE	Rheinland-Pfalz	50.307	7.769	0
+Miño de San Esteban		ES	Castille and León	41.536	-3.346	0
+Miralrío		ES	Castille-La Mancha	40.889	-2.943	0
+Mirafuentes		ES	Navarre	42.623	-2.280	0
+Mianos		ES	Aragon	42.585	-0.955	0
+Mianchenghuizu		CN	Hubei	30.199	113.224	0
+Mianchi		CN	Henan	34.767	111.759	0
+Mianduhe		CN	Inner Mongolia	49.100	121.033	0
+Mianhu		CN	Guangdong	23.441	116.139	0
+Mianyang		CN	Guangdong	23.633	115.716	0
+Miaoba		CN	Shaanxi	33.169	106.320	0
+Miaocheng		CN	Beijing	40.292	116.623	0
+Miaodong		CN	Liaoning	41.281	119.436	0
+Miaodun		CN	Guangdong	24.246	113.911	0
+Miaofengshan		CN	Beijing	39.974	116.049	0
+Miaogou		CN	Inner Mongolia	40.872	110.853	0
+Miaogou		CN	Shaanxi	36.881	107.917	0
+Miaojia		CN	Hunan	29.390	109.995	0
+Miaojie		CN	Henan	33.357	113.464	0
+Miaoling		CN	Hubei	30.450	114.616	0
+Miaoling		CN	Jiangxi	29.104	114.704	0
+Miaoqian		CN	Fujian	25.330	116.680	0
+Miaoqian		CN	Hubei	30.892	111.871	0
+Miaoshi		CN	Hunan	29.544	111.242	0
+Miaoshou		CN	Anhui	30.266	118.391	0
+Miaotan		CN	Hubei	32.141	111.748	0
+Miaotang		CN	Chongqing	31.362	110.102	0
+Miaotang		CN	Guizhou	28.558	107.168	0
+Miaotou		CN	Hubei	30.593	113.780	0
+Miaoxi		CN	Zhejiang	30.782	120.004	0
+Miaoxiang		CN	Gansu	36.529	107.987	0
+Miao’ai		CN	Guizhou	28.174	109.022	0
+Miao’ergou		CN	Xinjiang	45.516	83.864	0
+Miao’ertan		CN	Hunan	28.950	109.473	0
+Micanda		AO	Malanje	-8.514	16.364	0
+Michalowo		PL	Warmia-Masuria	53.726	19.372	0
+Micheldorf in Kärnten		AT	Carinthia	46.915	14.427	0
+Micheldorf in Kärnten	Micheldorf in Kaernten	AT	Carinthia	46.915	14.427	0
+Micheng		CN	Henan	38.864	114.772	0
+Michika		NG	Adamawa	10.620	13.389	0
+Miconje		AO	Cabinda	-4.450	12.883	0
+Mieming		AT	Tyrol	47.300	10.983	0
+Mieres		ES	Catalonia	42.122	2.639	0
+Miesenbach bei Birkfeld		AT	Styria	47.370	15.760	0
+Miga		NG	Jigawa State	12.239	9.714	0
+Mignada		GN	Kankan Region	11.634	-9.633	0
+Miguel de La Borda		PA	Colón	9.154	-80.306	0
+Mihalıçcık		TR	Eskişehir	39.866	31.496	0
+Miheşu de Câmpie		RO	Mureș County	46.683	24.150	0
+Mijiang		CN	Hunan	26.792	113.556	0
+Mijiang		CN	Jilin	42.996	130.141	0
+Mijo		KR	Gyeongsangnam-do	34.713	128.046	0
+Mikhaylovskiy		RU	Saratov Oblast	51.767	48.590	0
+Milagro		AR	La Rioja	-31.008	-65.991	0
+Milagro		EC	El Oro	-3.628	-79.661	0
+Milando		AO	Malanje	-8.815	17.555	0
+Mildenberg		DE	Bavaria	48.615	12.770	0
+Miliang		CN	Hunan	28.244	109.508	0
+Miliangju		CN	Inner Mongolia	41.334	112.455	0
+Millbrook		GB	England	50.349	-4.215	0
+Millington		GB	England	53.950	-0.733	0
+Milston		GB	England	51.206	-1.769	0
+Milton Bryan		GB	England	51.950	-0.583	0
+Milunga		AO	Uíge	-6.925	16.349	0
+Miluo		CN	Hunan	28.808	113.069	0
+Milāḩ		YE	Al Bayda	14.416	44.786	0
+Mimasaka		JP	Okayama	35.041	134.224	0
+Mimbaan Timur		ID	East Java	-7.699	114.030	0
+Mimoso de Goiás		BR	Goiás	-15.059	-48.162	0
+Min Buri		TH	Bangkok	13.813	100.732	0
+Mindelstetten		DE	Bavaria	48.850	11.650	0
+Mindiptana		ID	South Papua	-5.864	140.693	0
+Mindo		EC	Pichincha	-0.052	-78.776	0
+Mingajik		AF	Jowzjan	37.028	66.128	0
+Mingcheng		CN	Guangdong	22.858	112.692	0
+Mingdu		CN	Shaanxi	34.131	109.103	0
+Mingfeng		CN	Hubei	31.062	111.643	0
+Minggang		CN	Zhejiang	29.191	121.638	0
+Minggirsari Dua		ID	East Java	-8.142	112.170	0
+Minggou		CN	Jiangsu	32.249	119.907	0
+Minghai		CN	Gansu	39.500	99.417	0
+Mingjia		CN	Chongqing	29.504	107.059	0
+Mingjing		CN	Guangdong	24.201	112.907	0
+Mingjiu		CN	Heilongjiang	46.115	125.520	0
+Mingkou		CN	Jiangxi	28.919	117.431	0
+Mingshan		CN	Heilongjiang	47.677	131.073	0
+Mingshan		CN	Heilongjiang	48.097	126.236	0
+Mingshan		CN	Hubei	30.060	114.759	0
+Mingshan		CN	Jiangxi	29.421	116.464	0
+Mingshui		CN	Liaoning	40.362	119.888	0
+Mingshuihe		CN	Inner Mongolia	46.658	120.709	0
+Mingxi		CN	Fujian	26.359	117.197	0
+Mingxikou		CN	Hunan	28.700	110.317	0
+Mingxing		CN	Hubei	29.680	109.271	0
+Mingxing		CN	Shanxi	37.426	112.544	0
+Mingyi		CN	Heilongjiang	46.445	130.433	0
+Mingyihe		CN	Yunnan	24.788	102.428	0
+Mingyuedian		CN	Hebei	38.456	114.891	0
+Mingzhou		CN	Hebei	36.980	115.262	0
+Ming’antu		CN	Inner Mongolia	42.303	114.993	0
+Ming’ao		CN	Chongqing	28.282	120.522	0
+Minh Long		VN	Quang Ngai	14.932	108.703	0
+Minh Lương		VN	An Giang	9.902	105.159	0
+Minhe		CN	Heilongjiang	45.906	127.562	0
+Minian		ID	East Java	-6.916	113.139	0
+Minj		PG	Jiwaka Province	-5.908	144.692	0
+Minji		CN	Hubei	30.841	114.130	0
+Minjian		CN	Sichuan	28.846	103.546	0
+Minjiang		CN	Fujian	25.956	119.392	0
+Minjibir		NG	Kano State	12.178	8.658	0
+Minle		CN	Guangdong	23.659	113.467	0
+Minle		CN	Heilongjiang	46.730	127.421	0
+Minle		CN	Heilongjiang	47.523	126.041	0
+Minle		CN	Hunan	28.385	109.299	0
+Minqiao		CN	Jiangsu	32.903	119.167	0
+Minqing		CN	Fujian	26.225	118.860	0
+Minquan Chengguanzhen		CN	Henan	34.664	115.133	0
+Minshan		CN	Gansu	34.437	103.976	0
+Minshan		CN	Jiangxi	29.506	115.749	0
+Mintang		CN	Qinghai	33.800	101.033	0
+Mintian		CN	Hubei	30.683	114.159	0
+Minwakh		YE	Muhafazat Hadramaout	16.800	48.109	0
+Minyi		CN	Heilongjiang	44.926	127.297	0
+Minyue		CN	Heilongjiang	45.052	127.049	0
+Minzheng		CN	Heilongjiang	46.720	126.174	0
+Minzhi		CN	Guangdong	22.624	114.038	0
+Minzhong		CN	Guangdong	22.624	113.488	0
+Minzhu		CN	Fujian	25.003	115.940	0
+Minzhu		CN	Jilin	41.132	126.202	0
+Min’an		CN	Guangdong	21.014	110.320	0
+Min’an		CN	Hunan	29.459	109.437	0
+Mio		ID	East Nusa Tenggara	-9.841	124.342	0
+Mionica		RS	Central Serbia	44.252	20.082	0
+Mira		EC	Carchi	0.551	-78.040	0
+Miraflores		PE	Arequipa	-16.398	-71.520	0
+Miraflores		PE	Huánuco Department	-9.494	-76.819	0
+Miras		AL	Korçë County	40.509	20.928	0
+Miribanteng		ID	East Java	-8.236	112.027	0
+Mirigambar		ID	East Java	-8.134	111.981	0
+Mirimire		VE	Falcón	11.160	-68.726	0
+Mirones		PA	Ngöbe-Buglé Comarca	8.557	-81.728	0
+Miryeok		KR	Jeollanam-do	34.801	127.087	0
+Mirów		PL	Mazovia	51.197	21.033	0
+Mishan		CN	Heilongjiang	45.528	131.840	0
+Mishi		CN	Hubei	30.228	112.118	0
+Mishixiang		CN	Zhejiang	30.295	120.143	0
+Mishkino		RU	Bashkortostan Republic	55.533	55.963	0
+Mislak		ID	Bangka–Belitung Islands	-1.728	105.453	0
+Mismīyah		SY	Daraa	33.129	36.394	0
+Mistelbach		DE	Bavaria	49.913	11.513	0
+Mitaka		JP	Tokyo	35.684	139.560	0
+Mitchel Troy		GB	Wales	51.787	-2.737	0
+Mitoma		UG	Western Region	-0.684	30.070	0
+Mitrabakti		ID	West Java	-7.285	107.358	0
+Mittakpheap		KH	Preah Sihanouk	10.623	103.525	0
+Mitterbach am Erlaufsee		AT	Lower Austria	47.814	15.295	0
+Miyoshi		JP	Tokushima	33.925	133.857	0
+Mizhuang		CN	Hubei	32.135	112.155	0
+Mizi		CN	Shaanxi	34.812	109.015	0
+Mi’ersi		CN	Hubei	31.037	114.536	0
+Mīdī		YE	Ḩajjah	16.321	42.813	0
+Mīray		AF	Ghazni	33.325	68.441	0
+Mīrān		AF	Maidan Wardak Province	34.220	68.313	0
+Mīzān ‘Alāqahdārī		AF	Zabul	32.176	66.513	0

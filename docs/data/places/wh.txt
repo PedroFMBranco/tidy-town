@@ -1,0 +1,265 @@
+Wuhan	whan	CN	Hubei	30.583	114.267	13739
+Casablanca	White House	MA	Casablanca-Settat	33.588	-7.611	3666
+Wenzhou	Whenzou	CN	Zhejiang	27.999	120.667	2650
+Oran	whran	DZ	Oran	35.699	-0.636	803
+Oran	whran  aljzayr	DZ	Oran	35.699	-0.636	803
+Atlanta	White Hall	US	Georgia	33.749	-84.388	511
+Atlanta	Whitehall	US	Georgia	33.749	-84.388	511
+Wellington	Whanga-nui-a-Tara	NZ	Wellington Region	-41.287	174.776	382
+Knoxville	Whites Fort	US	Tennessee	35.961	-83.921	191
+Knoxville	Whites Mill	US	Tennessee	35.961	-83.921	191
+Whitby		CA	Ontario	43.883	-78.933	139
+Al Bayḑā’	White Monastery	LY	Al Jabal al Akhdar	32.763	21.755	129
+Dasha	Whampoa	CN	Guangdong	23.110	113.442	116
+Whalley		CA	British Columbia	49.179	-122.867	103
+Whittier		US	California	33.979	-118.033	87
+San Ramón de la Nueva Orán	whran  salta	AR	Salta	-23.137	-64.324	87
+Forest Hills	Whitepot	US	New York	40.716	-73.850	68
+White Plains		US	New York	41.034	-73.763	58
+White Plains	Whiteplains	US	New York	41.034	-73.763	58
+Nelson	Whakatu	NZ	Nelson Region	-41.271	173.284	54
+Wheaton		US	Illinois	41.866	-88.107	54
+Whangarei		NZ	Northland	-35.732	174.324	51
+Whangarei	Whangarei-terenga-paraoa	NZ	Northland	-35.732	174.324	51
+Whangarei	whanjaray	NZ	Northland	-35.732	174.324	51
+Whitchurch-Stouffville		CA	Ontario	44.000	-79.316	50
+Wharton		US	Pennsylvania	39.927	-75.157	50
+Whitman		US	Pennsylvania	39.917	-75.155	50
+Whanganui		NZ	Manawatu-Wanganui	-39.933	175.050	49
+Wheaton		US	Maryland	39.040	-77.055	48
+Whampoa		HK	Kowloon City	22.305	114.190	39
+Whitney		US	Nevada	36.098	-115.036	39
+Wheeling		US	Illinois	42.139	-87.929	38
+Whitley Bay		GB	England	55.040	-1.447	38
+Whitestone		US	New York	40.795	-73.818	37
+Whittlesea		ZA	Eastern Cape	-32.176	26.824	34
+Whitstable		GB	England	51.361	1.026	32
+Wheat Ridge		US	Colorado	39.766	-105.077	31
+Whampoa Garden		HK	Kowloon City	22.305	114.189	30
+Whitehorse		CA	Yukon	60.716	-135.054	28
+Wheeling		US	West Virginia	40.064	-80.721	28
+White River		ZA	Mpumalanga	-25.332	31.012	26
+White Bear Lake		US	Minnesota	45.085	-93.010	25
+Whitehall Township		US	Pennsylvania	40.667	-75.500	25
+White Rock		CA	British Columbia	49.020	-122.795	24
+Whitefield		GB	England	53.550	-2.300	24
+Whitehaven		GB	England	54.549	-3.584	23
+Whyalla		AU	South Australia	-33.033	137.565	21
+Wheelers Hill		AU	Victoria	-37.900	145.183	21
+White Oak		US	Ohio	39.213	-84.599	19
+Whitehall		US	Ohio	39.967	-82.885	19
+Whakatane		NZ	Bay of Plenty	-37.959	176.985	19
+White Oak		US	Maryland	39.040	-76.993	17
+White Settlement		US	Texas	32.760	-97.458	17
+Whickham		GB	England	54.946	-1.676	17
+Whitechapel		GB	England	51.514	-0.066	15
+Whitewater		US	Wisconsin	42.834	-88.732	15
+Whitman		US	Massachusetts	42.081	-70.936	14
+Whitefish Bay		US	Wisconsin	43.113	-87.900	14
+Whitchurch		GB	Wales	51.512	-3.221	14
+Whitehall		US	Pennsylvania	40.361	-79.991	14
+Whalebone		GB	England	51.568	0.142	14
+Whiston		GB	England	53.420	-2.789	14
+White Center		US	Washington	47.517	-122.355	13
+Whitby		GB	England	54.488	-0.615	13
+Whittlesey		GB	England	52.558	-0.130	13
+Whitby		NZ	Wellington Region	-41.108	174.890	12
+Whitburn		GB	Scotland	55.867	-3.683	11
+White House		US	Tennessee	36.470	-86.651	11
+Whitehorn		CA	Alberta	51.083	-113.967	11
+Whitehall Estates		KY		19.313	-81.382	11
+Whatcom		CA	British Columbia	49.041	-122.240	10
+Whitchurch		GB	England	52.967	-2.683	10
+White Marsh		US	Maryland	39.384	-76.432	10
+White Horse		US	New Jersey	40.191	-74.702	9
+White Meadow Lake		US	New Jersey	40.924	-74.511	9
+Whippany		US	New Jersey	40.825	-74.417	9
+Whitecourt		CA	Alberta	54.150	-115.685	9
+Wharton		US	Texas	29.312	-96.103	9
+Whistler		CA	British Columbia	50.118	-122.954	9
+Whitehouse		US	Texas	32.227	-95.225	8
+White City		US	Oregon	42.437	-122.832	8
+White Oak		US	Pennsylvania	40.338	-79.809	8
+Whyte Ridge		CA	Manitoba	49.811	-97.208	7
+Whitefish		US	Montana	48.411	-114.338	7
+White Hills		CA	Newfoundland and Labrador	47.592	-52.693	7
+Whitemarsh Island		US	Georgia	32.029	-81.017	7
+Whyalla Norrie		AU	South Australia	-33.029	137.539	7
+Whitinsville		US	Massachusetts	42.111	-71.666	7
+Whampoa Estate		HK	Kowloon City	22.306	114.188	7
+Wharton		US	New Jersey	40.893	-74.582	7
+Whyalla Stuart		AU	South Australia	-33.025	137.525	7
+Whitmore Park		CA	Saskatchewan	50.404	-104.607	7
+Whetstone		GB	England	52.567	-1.183	7
+Wheelersburg		US	Ohio	38.730	-82.855	6
+Whitmore Lake		US	Michigan	42.440	-83.745	6
+White Oak		US	Texas	32.528	-94.861	6
+Whitianga		NZ	Waikato Region	-36.833	175.700	6
+Whittlesea		AU	Victoria	-37.512	145.118	6
+Whitestown		US	Indiana	39.997	-86.346	6
+Whalan		AU	New South Wales	-33.757	150.804	6
+Whitworth		GB	England	53.656	-2.177	6
+White Rock		US	New Mexico	35.828	-106.204	6
+Whiteville		US	North Carolina	34.339	-78.703	6
+Wheatley		GB	England	51.747	-1.139	6
+White City		US	Utah	40.566	-111.864	5
+Whitburn		GB	England	54.953	-1.369	5
+White Hall		US	Arkansas	34.274	-92.091	5
+Whaley Bridge		GB	England	53.330	-1.983	5
+White Hill		BB	Saint Andrew	13.214	-59.581	5
+Wheatley Heights		US	New York	40.764	-73.370	5
+Whiting		US	Indiana	41.680	-87.494	5
+White Rock		AU	Queensland	-16.974	145.763	5
+Whalley		GB	England	53.822	-2.407	5
+Whitfield		US	Pennsylvania	40.336	-76.006	5
+Whiskey Creek		US	Florida	26.573	-81.890	5
+Whitney Pier		CA	Nova Scotia	46.159	-60.187	5
+Whiteville		US	Tennessee	35.326	-89.150	5
+Whitmore Village		US	Hawaii	21.514	-158.025	4
+Whitsundays		AU	Queensland	-20.119	148.913	4
+Whitehouse		US	Ohio	41.519	-83.804	4
+Wheathampstead		GB	England	51.811	-0.294	4
+Whiteland		US	Indiana	39.550	-86.080	4
+Whataupoko		NZ	Gisborne	-38.648	178.020	4
+Whithorn		JM	Westmoreland	18.264	-78.033	4
+Whangamata		NZ	Waikato Region	-37.200	175.867	4
+Whitfield		AU	Queensland	-16.895	145.733	4
+Whiteriver		US	Arizona	33.837	-109.964	4
+Whitesboro		US	Texas	33.656	-96.907	4
+Whitwell		GB	England	53.283	-1.217	4
+Whittington		AU	Victoria	-38.181	144.393	4
+Whangaparaoa		NZ	Auckland	-36.633	174.767	4
+Wheatland		US	California	39.010	-121.423	4
+White City		US	Florida	27.374	-80.334	4
+Whitehead		GB	Northern Ireland	54.754	-5.709	4
+Whitesboro		US	New York	43.122	-75.292	4
+Wheatland		US	Wyoming	42.054	-104.953	4
+Whonnock		CA	British Columbia	49.183	-122.467	3
+White Bluff		US	Tennessee	36.108	-87.221	3
+Whyteleafe		GB	England	51.308	-0.084	3
+Whitehouse		JM	Westmoreland	18.093	-77.967	3
+Wheeland		TC		21.814	-72.282	3
+White Hills		AU	Victoria	-36.729	144.305	3
+Whispering Pines		US	North Carolina	35.256	-79.372	3
+White City		CA	Saskatchewan	50.433	-104.368	3
+Whitford		NZ	Auckland	-36.933	174.967	3
+Wheeler Heights		AU	New South Wales	-33.731	151.280	3
+White Gum Valley		AU	Western Australia	-32.060	115.771	3
+Whitfield		US	Florida	27.412	-82.566	3
+Whitehall		US	Michigan	43.410	-86.349	3
+Whetstone		US	Arizona	31.693	-110.350	3
+Whitehall		US	New York	43.556	-73.404	3
+Whiteman Air Force Base		US	Missouri	38.730	-93.559	3
+Whitebridge		AU	New South Wales	-32.974	151.716	3
+Whyalla Playford		AU	South Australia	-33.028	137.562	3
+Whittingham		US	New Jersey	40.330	-74.445	2
+White Sulphur Springs		US	West Virginia	37.797	-80.298	2
+Whitley		GB	England	51.395	-2.164	2
+Wheeler Army Airfield		US	Hawaii	21.475	-158.034	2
+White Hall		US	Illinois	39.437	-90.403	2
+Whitefield		US	Maine	44.170	-69.625	2
+White Salmon		US	Washington	45.728	-121.486	2
+White River Junction		US	Vermont	43.649	-72.319	2
+White River Junction VA Medical Center		US	Vermont	42.830	-72.568	2
+White Pine		US	Tennessee	36.108	-83.287	2
+White Mountain Lake		US	Arizona	34.349	-109.998	2
+Whitesboro		US	New Jersey	39.039	-74.857	2
+Whitesboro-Burleigh		US	New Jersey	39.043	-74.865	2
+Whitesboro		US	Alabama	34.163	-86.069	2
+White Island Shores		US	Massachusetts	41.800	-70.635	2
+Whitney		US	Texas	31.952	-97.321	2
+Whitehouse Station		US	New Jersey	40.615	-74.770	2
+Whittington		GB	England	52.674	-1.761	2
+Whitesburg		US	Kentucky	37.118	-82.827	2
+Wheldrake		GB	England	53.896	-0.963	2
+Wheaton Aston		GB	England	52.711	-2.221	2
+Whyalla Jenkins		AU	South Australia	-33.022	137.513	2
+White Castle		US	Louisiana	30.170	-91.147	2
+Whakarongo		NZ	Manawatu-Wanganui	-40.333	175.667	2
+Whiting		US	Wisconsin	44.494	-89.559	2
+Whitwell		US	Tennessee	35.201	-85.519	2
+Whaplode		GB	England	52.799	-0.036	2
+Wheeler		US	Texas	35.445	-100.271	2
+White Sands		US	New Mexico	32.381	-106.479	2
+Whitewright		US	Texas	33.513	-96.392	2
+Whately		US	Massachusetts	42.440	-72.635	2
+Whitehall		US	Wisconsin	44.367	-91.317	2
+Whittlesford		GB	England	52.113	0.150	2
+White Pigeon		US	Michigan	41.798	-85.643	2
+Whitland		GB	Wales	51.819	-4.615	2
+Whittington		GB	England	52.873	-3.003	1
+Whitmire		US	South Carolina	34.503	-81.611	1
+White Cloud		US	Michigan	43.550	-85.772	1
+Wheaton		US	Minnesota	45.804	-96.499	1
+Whitaker		US	Pennsylvania	40.398	-79.890	1
+Whitecraig		GB	Scotland	55.919	-3.042	1
+Whimple		GB	England	50.766	-3.357	1
+Whitley City		US	Kentucky	36.723	-84.470	1
+Whitegate		IE	Munster	51.831	-8.230	1
+Whitefield		US	New Hampshire	44.373	-71.610	1
+Whitehills		GB	Scotland	57.677	-2.579	1
+Whiteparish		GB	England	51.010	-1.649	1
+White Haven		US	Pennsylvania	41.061	-75.774	1
+Whitehall		US	Montana	45.871	-112.097	1
+White Plains		US	North Carolina	36.446	-80.633	1
+Whitbourne		CA	Newfoundland and Labrador	47.417	-53.531	1
+White Plains		US	North Carolina	35.234	-81.398	1
+White Deer		US	Texas	35.435	-101.173	1
+Whangarei Heads		NZ	Northland	-35.817	174.500	1
+Whitney Point		US	New York	42.329	-75.968	1
+Wharewaka		NZ	Waikato Region	-38.731	176.073	1
+Whitchurch		GB	England	51.882	-0.838	1
+Whitewood		US	South Dakota	44.461	-103.639	1
+White Sulphur Springs		US	Montana	46.548	-110.902	1
+Whisky Creek		CA	British Columbia	49.308	-124.506	1
+White Plains		US	Kentucky	37.184	-87.384	1
+Whycocomagh		CA	Nova Scotia	45.983	-61.115	1
+Wheatfield		US	Indiana	41.193	-87.056	1
+White Cone		US	Arizona	35.605	-110.068	1
+White Hall		US	Alabama	32.327	-86.712	1
+White Plains		US	Alabama	33.747	-85.689	1
+White Swan		US	Washington	46.383	-120.731	1
+Whithorn		GB	Scotland	54.732	-4.416	1
+White Lake		US	North Carolina	34.640	-78.484	1
+Whitecross		GB	Scotland	55.973	-3.659	1
+White Springs		US	Florida	30.330	-82.759	1
+Whiting		US	Iowa	42.127	-96.149	1
+Whitelaw		US	Wisconsin	44.145	-87.821	1
+Wheatland		US	Iowa	41.832	-90.838	1
+Whitakers		US	North Carolina	36.105	-77.713	1
+White		US	Georgia	34.283	-84.745	1
+Whiteside		AU	Queensland	-27.257	152.912	1
+Wheatland		US	Pennsylvania	40.040	-76.351	1
+Whitewater		US	Kansas	37.965	-97.148	1
+Wheaton		US	Missouri	36.763	-94.056	1
+White Oak		US	Mississippi	34.646	-90.354	1
+White Hall		US	West Virginia	39.421	-80.183	1
+White Mills		US	Pennsylvania	41.526	-75.204	1
+White Lake		CA	British Columbia	50.883	-119.302	1
+Whiting Bay		GB	Scotland	55.492	-5.097	1
+Whakatu		NZ	Hawke's Bay Region	-39.600	176.883	1
+Whitsett		US	North Carolina	36.071	-79.564	1
+What Cheer		US	Iowa	41.401	-92.355	1
+Whitwell		GB	England	50.598	-1.264	1
+Wheatland		US	Pennsylvania	41.201	-80.498	1
+Whitesburg		US	Georgia	33.494	-84.914	1
+Whittlebury		GB	England	52.090	-0.992	1
+White City		US	Kansas	38.796	-96.736	1
+White Earth		US	Minnesota	47.097	-95.843	1
+White Haven		US	Montana	48.345	-115.517	1
+White River		US	South Dakota	43.568	-100.745	1
+Whitechurch		IE	Munster	51.981	-8.514	1
+Whitby		TC		21.954	-71.966	1
+White River		CA	Ontario	48.592	-85.278	1
+Wheelwright		US	Kentucky	37.333	-82.721	1
+Whitesville		US	Kentucky	37.683	-86.871	1
+Whaddon		GB	England	52.000	-0.828	1
+White Waltham		GB	England	51.492	-0.772	0
+Whittingham		GB	England	55.401	-1.893	0
+Whaddon		GB	England	52.101	-0.034	0
+Whiston		GB	England	53.409	-1.315	0
+Whitchurch		GB	England	51.406	-2.563	0
+Whitchurch		GB	England	51.850	-2.650	0
+Whitford		GB	Wales	53.283	-3.283	0
+Whitton		GB	England	53.700	-0.633	0
+Whitton		GB	Wales	52.300	-3.067	0

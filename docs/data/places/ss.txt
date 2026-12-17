@@ -1,0 +1,42 @@
+Suzhou	ssujeou si	CN	Jiangsu	31.304	120.595	6716
+Xiamen	Ssu-ming	CN	Fujian	24.480	118.082	4617
+Xiamen	Ssu-ming-hsien	CN	Fujian	24.480	118.082	4617
+Sanya	ssan-ya si	CN	Hainan	18.254	109.509	1031
+Sanmenxia	ssanmeonsya si	CN	Henan	34.781	111.193	669
+Suining	ssu-ining si	CN	Sichuan	30.508	105.573	657
+Siping	Ssupingkai	CN	Jilin	43.161	124.378	628
+Siping	sseuping si	CN	Jilin	43.161	124.378	628
+Suizhou	ssu-ijeou si	CN	Hubei	31.711	113.363	619
+Sanming	ssanming si	CN	Fujian	26.249	117.619	602
+Sishui	Ssu-shui	CN	Shandong	35.649	117.276	552
+Sishui	Ssu-shui-hsien	CN	Shandong	35.649	117.276	552
+Sochi	Ssotschi	RU	Krasnodar Krai	43.597	39.725	328
+Pu'er	Ssu-mao	CN	Yunnan	22.789	100.975	297
+Pu'er	Ssu-mao-chen	CN	Yunnan	22.789	100.975	297
+Pu'er	Ssu-mao-hsien	CN	Yunnan	22.789	100.975	297
+Songea	Ssongea	TZ	Ruvuma	-10.683	35.650	286
+Tsu	sseu si	JP	Mie	34.733	136.517	275
+Saskatoon	ssqtwn	CA	Saskatchewan	52.132	-106.669	266
+Suihua	ssu-ihwa si	CN	Heilongjiang	46.648	126.967	252
+Sasebo	ssbw	JP	Nagasaki	33.168	129.725	243
+Tsukuba	sseukuba si	JP	Ibaraki	36.083	140.117	242
+Sujiatun	Ssu-chia-t'un	CN	Liaoning	41.659	123.339	148
+Siem Reap	ssiemlib	KH	Siem Reap	13.362	103.861	139
+Tsuruoka	sseuluoka si	JP	Yamagata	38.722	139.822	125
+Sanxia	ssansyagu	TW	Taipei	24.934	121.371	115
+Songyuan	ssung-wian si	CN	Jilin	45.129	124.828	114
+Tsuyama	sseuyama si	JP	Okayama	35.052	133.999	102
+Xigazê	ssangjujjeu gu	CN	Tibet	29.250	88.883	80
+Shulan	Ssu-chia-fang	CN	Jilin	44.411	126.948	77
+Tsubame	sseubame si	JP	Niigata	37.664	138.925	77
+San Sebastián de los Reyes	SS de los Reyes	ES	Madrid	40.556	-3.627	76
+Kadiyivka	Ssergo	UA	Luhansk	48.568	38.644	73
+Tsuruga	sseuluga si	JP	Fukui	35.653	136.063	68
+Sokhumi	Ssuchum	GE	Abkhazia	43.007	40.989	65
+Slavyansk-na-Kubani	Sslawjanskaja	RU	Krasnodar Krai	45.251	38.121	65
+Sal’sk	Ssalsk	RU	Rostov	46.475	41.542	61
+Barkam	Ssu-t'u	CN	Sichuan	31.901	102.221	58
+Zhongxing	Ssu-yang	CN	Jiangsu	33.704	118.679	57
+Zhongxing	Ssu-yang-hsien	CN	Jiangsu	33.704	118.679	57
+SS2		MY	Kuala Lumpur	3.120	101.622	26
+Ssangchi		KR	Jeollabuk-do	35.502	127.003	0

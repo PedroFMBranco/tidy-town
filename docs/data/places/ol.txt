@@ -1,0 +1,732 @@
+Delhi	Old Delhi	IN	Delhi	28.652	77.231	11035
+Alexandria	Ol'oksandrija	EG	Alexandria	31.202	29.916	5264
+Antalya	Olbia	TR	Antalya	36.908	30.696	1335
+Donetsk	Oleksandrivka	UA	Donetsk	48.023	37.802	902
+Oran	olang	DZ	Oran	35.699	-0.636	803
+Zaporizhzhya	Oleksandrivs'k	UA	Zaporizhzhia	47.852	35.117	710
+Boston	Old Boston	US	Massachusetts	42.358	-71.060	654
+Las Vegas	Old Town	US	Nevada	36.175	-115.137	642
+Baltimore	Old Town	US	Maryland	39.290	-76.612	586
+Baltimore	Oldtown	US	Maryland	39.290	-76.612	586
+Orenburg	olenbuleukeu	RU	Orenburg Oblast	51.767	55.099	565
+Lisbon	Olisipo	PT	Lisbon	38.725	-9.150	518
+Lisbon	Olissipo	PT	Lisbon	38.725	-9.150	518
+Eldoret	Olderet	KE	Uasin Gishu County	0.520	35.270	476
+Eldoret	Olteret	KE	Uasin Gishu County	0.520	35.270	476
+Olinda		BR	Pernambuco	-8.009	-34.855	365
+Olinda	ollinda	BR	Pernambuco	-8.009	-34.855	365
+Aurora	olola	US	Colorado	39.729	-104.832	359
+Orlando	ollaendo	US	Florida	28.538	-81.379	335
+Oral	olal	KZ	West Kazakhstan	51.246	51.426	330
+Holguín	Ol'gin	CU	Holguín Province	20.887	-76.263	319
+Holguín	Olgin	CU	Holguín Province	20.887	-76.263	319
+Holguín	olgini	CU	Holguín Province	20.887	-76.263	319
+Orël	olyol	RU	Oryol oblast	52.969	36.079	304
+Orsk	oleuseukeu	RU	Orenburg Oblast	51.232	58.488	247
+Ormoc	oleumokeu	PH	Eastern Visayas	11.006	124.608	239
+Oldham		GB	England	53.541	-2.118	237
+Oldham	Oldam	GB	England	53.541	-2.118	237
+Oldham	Oldamas	GB	England	53.541	-2.118	237
+Oldham	Oldem	GB	England	53.541	-2.118	237
+Oldham	Oldema	GB	England	53.541	-2.118	237
+Oldham	Oldum	GB	England	53.541	-2.118	237
+Oldham	Olntam	GB	England	53.541	-2.118	237
+Oldham	oldeom	GB	England	53.541	-2.118	237
+Olongapo		PH	Central Luzon	14.829	120.283	221
+Olongapo	Olongapo City	PH	Central Luzon	14.829	120.283	221
+Olongapo	Olongapo Lakanbalen	PH	Central Luzon	14.829	120.283	221
+Olongapo	ollong-gapo	PH	Central Luzon	14.829	120.283	221
+Oruro	olulo	BO	Oruro	-17.972	-67.093	209
+Little Rock	Old Channel	US	Arkansas	34.746	-92.290	203
+Little Rock	Old Channel Little River	US	Arkansas	34.746	-92.290	203
+Tallahassee	Old Field Town	US	Florida	30.438	-84.281	202
+Oradea	oladea	RO	Bihor County	47.046	21.918	183
+Chattanooga	Old French Store	US	Tennessee	35.046	-85.310	181
+Olsztyn		PL	Warmia-Masuria	53.784	20.493	170
+Olsztyn	Ol'shtin	PL	Warmia-Masuria	53.784	20.493	170
+Olsztyn	Ol'shtyn	PL	Warmia-Masuria	53.784	20.493	170
+Olsztyn	Olshtin	PL	Warmia-Masuria	53.784	20.493	170
+Olsztyn	Olshtyn	PL	Warmia-Masuria	53.784	20.493	170
+Olsztyn	Olstin	PL	Warmia-Masuria	53.784	20.493	170
+Olsztyn	Olstyn	PL	Warmia-Masuria	53.784	20.493	170
+Olsztyn	Olstynas	PL	Warmia-Masuria	53.784	20.493	170
+Olsztyn	olajatina	PL	Warmia-Masuria	53.784	20.493	170
+Olsztyn	olazatana	PL	Warmia-Masuria	53.784	20.493	170
+Olsztyn	olaztina	PL	Warmia-Masuria	53.784	20.493	170
+Oldenburg		DE	Lower Saxony	53.140	8.215	159
+Oldenburg	Ol'dehnburg	DE	Lower Saxony	53.140	8.215	159
+Oldenburg	Ol'denburg	DE	Lower Saxony	53.140	8.215	159
+Oldenburg	Oldemburgh	DE	Lower Saxony	53.140	8.215	159
+Oldenburg	Oldemburgo	DE	Lower Saxony	53.140	8.215	159
+Oldenburg	Oldenboerj	DE	Lower Saxony	53.140	8.215	159
+Oldenburg	Oldenbourg	DE	Lower Saxony	53.140	8.215	159
+Oldenburg	Oldenburg (Oldenburg)	DE	Lower Saxony	53.140	8.215	159
+Oldenburg	Oldenburgas	DE	Lower Saxony	53.140	8.215	159
+Oldenburg	Oldenburgo	DE	Lower Saxony	53.140	8.215	159
+Oldenburg	Oldenburgum	DE	Lower Saxony	53.140	8.215	159
+Oldenburg	Oldenbörj	DE	Lower Saxony	53.140	8.215	159
+Oldenburg	Ollnborg	DE	Lower Saxony	53.140	8.215	159
+Oldenburg	oldenbuleukeu	DE	Lower Saxony	53.140	8.215	159
+Oldenburg	oldenburgi	DE	Lower Saxony	53.140	8.215	159
+Fès al Bali	Old Fes	MA	Fes-Meknes	34.070	-4.955	156
+Aalborg	Ol'barg	DK	North Denmark	57.048	9.919	143
+Aalborg	Ol'borg	DK	North Denmark	57.048	9.919	143
+Aalborg	Olbor	DK	North Denmark	57.048	9.919	143
+Aalborg	Olborg	DK	North Denmark	57.048	9.919	143
+Aalborg	Olborga	DK	North Denmark	57.048	9.919	143
+Aalborg	Olborgas	DK	North Denmark	57.048	9.919	143
+Aalborg	olboleu	DK	North Denmark	57.048	9.919	143
+Aalborg	olborgi	DK	North Denmark	57.048	9.919	143
+Orange	olenji	US	California	33.788	-117.853	141
+Olathe		US	Kansas	38.881	-94.819	134
+Olathe	Olejt	US	Kansas	38.881	-94.819	134
+Olathe	Olejte	US	Kansas	38.881	-94.819	134
+Olmaliq		UZ	Tashkent Region	40.845	69.598	133
+Olmaliq	Olmalik	UZ	Tashkent Region	40.845	69.598	133
+Olanchito		HN	Yoro Department	15.481	-86.574	124
+Olanchito	Olanchita	HN	Yoro Department	15.481	-86.574	124
+Orekhovo-Zuyevo	olehobojuyebo	RU	Moscow Oblast	55.812	38.992	120
+Orléans	oleulleang	FR	Centre-Val de Loire	47.902	1.904	116
+San Tung Chung Hang	Old Tung Chung Hang	HK	Islands	22.279	113.943	116
+Cambridge	Old Cambridge	US	Massachusetts	42.375	-71.106	110
+Manchester	Old Harrytown	US	New Hampshire	42.996	-71.455	110
+Albany	Olbani	US	New York	42.653	-73.756	101
+Albany	Olbanis	US	New York	42.653	-73.756	101
+Albany	Olmpani	US	New York	42.653	-73.756	101
+Albany	olbeoni	US	New York	42.653	-73.756	101
+Mezhdurechensk	Ol'zheras	RU	Kuzbass	53.690	88.062	101
+Oleksiyivka		UA	Kharkiv	50.045	36.193	100
+Oleksiyivka	Oleksiivka	UA	Kharkiv	50.045	36.193	100
+Oleksandrivskyi		UA	Donetsk	47.968	37.803	100
+Oleksandrivskyi	Oleksandrivka	UA	Donetsk	47.968	37.803	100
+Oleksandrivskyi	Oleksandrivka District	UA	Donetsk	47.968	37.803	100
+Oleksandrivskyi	Oleksandrivs'kij	UA	Donetsk	47.968	37.803	100
+Oleksandrivskyi	Oleksandrivs'kij rajon	UA	Donetsk	47.968	37.803	100
+Oleksandrivskyi	Oleksandrivskij	UA	Donetsk	47.968	37.803	100
+Oleksandrivskyi	Oleksandrivskyi District	UA	Donetsk	47.968	37.803	100
+Oleksandrivskyi	Oleksandrivskyi rayon	UA	Donetsk	47.968	37.803	100
+Roanoke	Old Lick	US	Virginia	37.271	-79.941	100
+Olomouc		CZ	Olomouc Region	49.596	17.252	99
+Olomouc	Olamauc	CZ	Olomouc Region	49.596	17.252	99
+Olomouc	Olmic	CZ	Olomouc Region	49.596	17.252	99
+Olomouc	Olmuetz	CZ	Olomouc Region	49.596	17.252	99
+Olomouc	Olmütz	CZ	Olomouc Region	49.596	17.252	99
+Olomouc	Olomouca	CZ	Olomouc Region	49.596	17.252	99
+Olomouc	Olomoucas	CZ	Olomouc Region	49.596	17.252	99
+Olomouc	Olomouch	CZ	Olomouc Region	49.596	17.252	99
+Olomouc	Olomouts	CZ	Olomouc Region	49.596	17.252	99
+Olomouc	Olomucium	CZ	Olomouc Region	49.596	17.252	99
+Olomouc	Olomuniec	CZ	Olomouc Region	49.596	17.252	99
+Olomouc	ollomoucheu	CZ	Olomouc Region	49.596	17.252	99
+Olomouc	olomauka	CZ	Olomouc Region	49.596	17.252	99
+Olomouc	olomo'uka	CZ	Olomouc Region	49.596	17.252	99
+Olomouc	olomoutsi	CZ	Olomouc Region	49.596	17.252	99
+Olupona		NG	Osun State	7.600	4.193	95
+Olupona	Olupono	NG	Osun State	7.600	4.193	95
+Porto Amboim	Old Benguela	AO	Kwanza Sul	-10.733	13.768	92
+Olavarría		AR	Buenos Aires	-36.894	-60.323	90
+Olavarría	Olavarija	AR	Buenos Aires	-36.894	-60.323	90
+Olavarría	Olavarrija	AR	Buenos Aires	-36.894	-60.323	90
+Olavarría	olabharriya	AR	Buenos Aires	-36.894	-60.323	90
+Olavarría	olavari'a	AR	Buenos Aires	-36.894	-60.323	90
+Olavarría	olavaria	AR	Buenos Aires	-36.894	-60.323	90
+Olavarría	olavarriya	AR	Buenos Aires	-36.894	-60.323	90
+Wensu	Old Aksu	CN	Xinjiang	41.275	80.236	83
+Aulnay-sous-Bois	Ol'ne-su-Bua	FR	Île-de-France	48.938	2.494	81
+Aulnay-sous-Bois	Olne su Boa	FR	Île-de-France	48.938	2.494	81
+Aulnay-sous-Bois	olnesubua	FR	Île-de-France	48.938	2.494	81
+Ouro Preto	olupeuletu	BR	Minas Gerais	-20.395	-43.505	78
+Oleksandriya		UA	Kirovohrad	48.675	33.118	76
+Oleksandriya	Oleksandriia	UA	Kirovohrad	48.675	33.118	76
+Oleksandriya	Oleksandrija	UA	Kirovohrad	48.675	33.118	76
+Albany	Olbani	US	Georgia	31.579	-84.156	75
+Albany	olbeoni	US	Georgia	31.579	-84.156	75
+Oroquieta	olokieta	PH	Northern Mindanao	8.486	123.805	71
+Palaió Fáliro	Old Faliron	GR	Attica	37.928	23.701	64
+Garbsen	Olengarbsen	DE	Lower Saxony	52.420	9.603	63
+Pervomaysk	Ol'viopol'	UA	Mykolaiv	48.045	30.848	62
+Pervomaysk	Olwiopol	UA	Mykolaiv	48.045	30.848	62
+Utica	Old Fort Schuyler	US	New York	43.101	-75.233	61
+Olbia		IT	Sardinia	40.923	9.498	60
+Olbia	Ol'bija	IT	Sardinia	40.923	9.498	60
+Cogan	Old Carmen	PH	Central Visayas	10.593	124.018	60
+Oltinko‘l		UZ	Karakalpakstan	43.069	58.904	59
+Oltinko‘l	Oltinkul	UZ	Karakalpakstan	43.069	58.904	59
+Ouled Djellal	oleda jelala	DZ	Ouled Djellal	34.430	5.061	58
+Olympia		US	Washington	47.045	-122.902	56
+Olympia	Olimpeje	US	Washington	47.045	-122.902	56
+Olympia	Olimpi	US	Washington	47.045	-122.902	56
+Olympia	Olimpia	US	Washington	47.045	-122.902	56
+Olympia	Olimpija	US	Washington	47.045	-122.902	56
+Olympia	Olimpiya	US	Washington	47.045	-122.902	56
+Olympia	olampiya	US	Washington	47.045	-122.902	56
+Olympia	olapi'a	US	Washington	47.045	-122.902	56
+Olympia	ollimpia	US	Washington	47.045	-122.902	56
+Aurora	olola	CA	Ontario	44.000	-79.466	55
+Olímpia		BR	São Paulo	-20.737	-48.915	55
+Olímpia	Olimpija	BR	São Paulo	-20.737	-48.915	55
+Olímpia	Olympia	BR	São Paulo	-20.737	-48.915	55
+Chystyakove	Oleksieve-Leonove	UA	Donetsk	48.039	38.597	53
+Chystyakove	Oleksiivka	UA	Donetsk	48.039	38.597	53
+Ålesund	Olesiundas	NO	Møre og Romsdal	62.472	6.155	53
+Ålesund	Olesun	NO	Møre og Romsdal	62.472	6.155	53
+Ålesund	Olesund	NO	Møre og Romsdal	62.472	6.155	53
+Ålesund	Olesunn	NO	Møre og Romsdal	62.472	6.155	53
+Ålesund	ollesun	NO	Møre og Romsdal	62.472	6.155	53
+Albany	Olbani	US	Oregon	44.637	-123.106	52
+Palm Desert	Old McDonald Ranch	US	California	33.723	-116.377	52
+Tafo	Old Tafo	GH	Ashanti	6.732	-1.614	50
+Stare misto	Old Simferopol	UA	Crimea	44.947	34.109	50
+Stare misto	Old Town	UA	Crimea	44.947	34.109	50
+Ol Kalou		KE	Nyandarua County	-0.271	36.379	48
+Olavanna		IN	Kerala	11.218	75.832	44
+Olival		PT	Lisbon	38.771	-9.250	43
+Oliveira		BR	Minas Gerais	-20.696	-44.827	41
+Olney		US	Pennsylvania	40.041	-75.124	39
+Olkusz		PL	Lesser Poland	50.281	19.565	38
+Oleśnica		PL	Lower Silesia	51.213	17.390	37
+Olive Branch		US	Mississippi	34.962	-89.830	36
+Old City		PS	West Bank	31.777	35.234	36
+Oleiros		ES	Galicia	43.333	-8.317	36
+Oleksandrivska Slobidka		UA	Kyiv City	50.418	30.478	34
+Olney		US	Maryland	39.153	-77.067	34
+Olivais		PT	Lisbon	38.770	-9.107	34
+Olot		ES	Catalonia	42.181	2.490	34
+Oława		PL	Lower Silesia	50.947	17.293	33
+Oldenzaal		NL	Overijssel	52.313	6.929	31
+Ołbin		PL	Lower Silesia	51.121	17.053	31
+Oliver-Valdefierro		ES	Aragon	41.645	-0.933	30
+Olhão		PT	Faro	37.029	-7.841	29
+Oliva		ES	Valencia	38.920	-0.119	28
+Ölgii		MN	Bayan-Ölgii Province	48.968	89.963	28
+Olindina		BR	Bahia	-11.367	-38.333	28
+Old Harbour		JM	Saint Catherine Parish	17.941	-77.109	26
+Olpe		DE	North Rhine-Westphalia	51.029	7.851	26
+Oltiariq		UZ	Fergana	40.392	71.474	26
+Oleshky		UA	Kherson	46.626	32.724	25
+Oliveira do Douro		PT	Porto	41.125	-8.585	24
+Olching		DE	Bavaria	48.200	11.333	24
+Old Bridge		US	New Jersey	40.415	-74.365	24
+Old Shinyanga		TZ	Shinyanga	-3.550	33.400	24
+Olenegorsk		RU	Murmansk	68.143	33.253	24
+Oltu		TR	Erzurum	40.539	41.987	24
+Olesa de Montserrat		ES	Catalonia	41.544	1.894	23
+Olteniţa		RO	Călărași County	44.083	26.633	23
+Olivet		FR	Centre-Val de Loire	47.862	1.899	23
+Oliveira dos Brejinhos		BR	Bahia	-12.317	-42.896	22
+Old Trafford		GB	England	53.458	-2.288	21
+Olho d'Água das Flores		BR	Alagoas	-9.536	-37.294	21
+Olympic		HK	Yau Tsim Mong District	22.319	114.157	19
+Old Jamestown		US	Missouri	38.835	-90.285	19
+Olten		CH	Solothurn	47.350	7.903	18
+Olho d’Água das Cunhãs		BR	Maranhão	-4.139	-45.119	18
+Olari		FI	Uusimaa	60.172	24.727	17
+Olecko		PL	Warmia-Masuria	54.034	22.507	16
+Olsberg		DE	North Rhine-Westphalia	51.356	8.489	16
+Old Swan		GB	England	53.414	-2.909	16
+Oliwa		PL	Pomerania	54.407	18.554	15
+Oldsmar		US	Florida	28.034	-82.665	14
+Olpād		IN	Gujarat	21.336	72.752	14
+Ollioules		FR	Provence-Alpes-Côte d'Azur	43.140	5.848	14
+Olean		US	New York	42.078	-78.430	14
+Olivehurst		US	California	39.095	-121.552	14
+Olinda Nova do Maranhão		BR	Maranhão	-2.998	-44.997	14
+Olympia Heights		US	Florida	25.727	-80.355	13
+Ol Kalau South Settlement		KE	Nyandarua County	-0.274	36.340	13
+Olhos de Água		PT	Faro	37.090	-8.192	13
+Olot Shahri		UZ	Bukhara	39.415	63.803	13
+Oliva		AR	Cordoba	-32.038	-63.571	13
+Oluta		MX	Veracruz	17.930	-94.897	13
+Oleggio		IT	Piedmont	45.597	8.642	13
+Oloron-Sainte-Marie		FR	New Aquitaine	43.194	-0.611	13
+Olmué		CL	Valparaiso	-32.996	-71.191	12
+Olgiate Olona		IT	Lombardy	45.637	8.881	12
+Olfen		DE	North Rhine-Westphalia	51.708	7.379	12
+Old Yundum		GM	Western	13.363	-16.686	12
+Olivenza		ES	Extremadura	38.683	-7.100	12
+Oliveira de Azemeis		PT	Aveiro	40.841	-8.476	12
+Olivença		BR	Alagoas	-9.519	-37.191	12
+Olbernhau		DE	Saxony	50.659	13.342	11
+Olonne-sur-Mer		FR	Pays de la Loire	46.535	-1.773	11
+Oldbury		GB	England	52.500	-2.017	11
+Olgiate Comasco		IT	Lombardy	45.784	8.968	11
+Old Saybrook		US	Connecticut	41.292	-72.376	11
+Oloitokitok		KE	Kajiado County	-2.927	37.510	11
+Olesno		PL	Opole Voivodeship	50.877	18.421	10
+Olevsk		UA	Zhytomyr Oblast	51.225	27.652	10
+Olonets		RU	Karelia	60.981	32.973	10
+Olagadam		IN	Tamil Nadu	11.566	77.643	10
+Oldenburg in Holstein		DE	Schleswig-Holstein	54.295	10.890	10
+Olaya Herrera		CO	Nariño	1.248	-77.491	10
+Olmos		PE	Lambayeque	-5.985	-79.745	10
+Oldbawn		IE	Leinster	53.276	-6.367	10
+Old Man Bay		KY		19.344	-81.177	10
+Olaine		LV	Olaine	56.796	23.937	10
+Olympic Village		CA	British Columbia	49.270	-123.112	9
+Old East York		CA	Ontario	43.697	-79.335	9
+Olds		CA	Alberta	51.783	-114.102	9
+Old Jeswang		GM	Banjul	13.459	-16.663	9
+Olney		US	Illinois	38.731	-88.085	9
+Olmsted Falls		US	Ohio	41.375	-81.908	9
+Olyokminsk		RU	Sakha	60.374	120.420	9
+Olivares		ES	Andalusia	37.418	-6.156	9
+Old Orchard Beach		US	Maine	43.517	-70.378	9
+Olho d'Água do Casado		BR	Alagoas	-9.502	-37.834	9
+Olamzé		CM	South	2.217	11.083	9
+Olvera		ES	Andalusia	36.934	-5.267	9
+Oleksandrivka		UA	Kirovohrad	48.968	32.240	8
+Olovyannaya		RU	Zabaykalskiy (Transbaikal) Kray	50.946	115.576	8
+Old Forge		US	Pennsylvania	41.371	-75.735	8
+Oleksiyevo-Druzhkivka		UA	Donetsk	48.579	37.609	8
+Old Harbour Bay		JM	Saint Catherine Parish	17.909	-77.097	8
+Olivette		US	Missouri	38.665	-90.376	8
+Olombo		CG	Plateaux	-1.265	15.900	8
+Olingan		PH	Zamboanga Peninsula	8.538	123.322	8
+Old Town		US	Maine	44.934	-68.645	8
+Oleksandrivka		UA	Odesa	46.329	30.636	8
+Ol’gino		RU	Leningradskaya Oblast'	59.837	29.923	8
+Olsztynek		PL	Warmia-Masuria	53.584	20.285	8
+Olofström		SE	Blekinge	56.277	14.534	8
+Olofström	Olofstroem	SE	Blekinge	56.277	14.534	8
+Oliena		IT	Sardinia	40.276	9.402	7
+Old Windsor		GB	England	51.458	-0.587	7
+Olutanga		PH	Zamboanga Peninsula	7.311	122.846	7
+Old Jefferson		US	Louisiana	30.383	-91.017	7
+Olginate		IT	Lombardy	45.791	9.419	7
+Old Harlow		GB	England	51.784	0.134	7
+Ołtaszyn		PL	Lower Silesia	51.062	17.029	7
+Ollon		CH	Vaud	46.295	6.993	7
+Old Greenwich		US	Connecticut	41.023	-73.565	7
+Olney		GB	England	52.153	-0.702	6
+Oleksandrivsk		UA	Luhansk	48.586	39.189	6
+Olevano sul Tusciano		IT	Campania	40.657	15.023	6
+Ola		RU	Magadan Oblast	59.580	151.299	6
+Olocuilta		SV	La Paz Department	13.570	-89.117	6
+Olgiate Molgora		IT	Lombardy	45.730	9.403	6
+Olula del Río		ES	Andalusia	37.354	-2.298	6
+Oliveira do Bairro		PT	Aveiro	40.515	-8.494	6
+Oliveira		PT	Braga	41.478	-8.470	6
+Old City		US	Pennsylvania	39.947	-75.147	6
+Olho d'Água		BR	Paraíba	-7.228	-37.751	6
+Old Tappan		US	New Jersey	41.011	-73.991	6
+Olival Basto		PT	Lisbon	38.791	-9.166	6
+Olbersdorf		DE	Saxony	50.873	14.770	6
+Olinalá		MX	Guerrero	17.778	-98.739	6
+Oleksandrivka		UA	Donetsk	47.921	37.579	6
+Oleksandrivka		UA	Donetsk	48.707	36.913	6
+Oleiros		PT	Castelo Branco	39.919	-7.914	6
+Olival		PT	Porto	41.050	-8.544	6
+Oliva de la Frontera		ES	Extremadura	38.276	-6.919	6
+Olevano Romano		IT	Lazio	41.859	13.036	6
+Olulung’a		KE	Narok County	-1.003	35.663	6
+Olodio		CI	Bas-Sassandra District	4.716	-7.467	6
+Old Bethpage		US	New York	40.763	-73.453	6
+Olhos d'Água		BR	Minas Gerais	-17.397	-43.573	5
+Old Fig Garden		US	California	36.799	-119.805	5
+Ølstykke		DK	Capital Region	55.796	12.155	5
+Olías del Rey		ES	Castille-La Mancha	39.944	-3.987	5
+Ol’ginskaya		RU	Rostov	47.187	39.952	5
+Oleksandrivka		UA	Mykolaiv	47.690	31.278	5
+Oleszyce		PL	Subcarpathia	50.167	23.035	5
+Olyphant		US	Pennsylvania	41.468	-75.603	5
+Oliver		CA	British Columbia	49.183	-119.552	5
+Olenino		RU	Tver Oblast	56.209	33.489	5
+Olympia Fields		US	Illinois	41.513	-87.674	5
+Oliveirinha		PT	Aveiro	40.607	-8.592	5
+Ollainville		FR	Île-de-France	48.591	2.219	5
+Old Kilpatrick		GB	Scotland	55.922	-4.456	5
+Oltintopkan		TJ	Sughd	40.654	69.598	5
+Olst		NL	Overijssel	52.337	6.110	5
+Olszyna		PL	Lower Silesia	51.067	15.372	5
+Oleksandriyske		UA	Kirovohrad	48.604	32.989	5
+Oliveira do Hospital		PT	Coimbra	40.362	-7.860	5
+Oleshnyk		UA	Zakarpattia	48.165	22.962	5
+Old Westbury		US	New York	40.789	-73.600	5
+Olenivka		UA	Donetsk	47.827	37.660	5
+Ol’ginskaya		RU	Krasnodar Krai	45.946	38.549	4
+Olho d'Água Grande		BR	Alagoas	-10.058	-36.817	4
+Old Bar		AU	New South Wales	-31.969	152.588	4
+Ol’ga		RU	Primorye	43.747	135.294	4
+Ol’khovatka		RU	Voronezh Oblast	50.279	39.294	4
+Old Tuxedo		CA	Manitoba	49.871	-97.213	4
+Olléo		CI	Savanes District	9.608	-5.786	4
+Olivia		MU	Flacq	-20.288	57.731	4
+Olsene		BE	Flanders	50.934	3.464	4
+Olho d'Água do Borges		BR	Rio Grande do Norte	-5.956	-37.706	4
+Ol’gino		RU	St. Petersburg	60.009	30.116	4
+Olhopil		UA	Vinnytsia	48.180	29.489	4
+Old Basing		GB	England	51.267	-1.033	4
+Olne		BE	Wallonia	50.590	5.747	4
+Olivarez		US	Texas	26.228	-97.992	4
+Olmen		BE	Flanders	51.142	5.150	4
+Oliver		US	Maryland	39.308	-76.599	4
+Olofstorp		SE	Västra Götaland	57.804	12.171	4
+Ølgod		DK	South Denmark	55.807	8.629	4
+Old Beach		AU	Tasmania	-42.778	147.267	4
+Oleksandrivka		UA	Odesa	46.611	30.864	4
+Olmedo		IT	Sardinia	40.652	8.380	4
+Ölbronn-Dürrn		DE	Baden-Wurttemberg	48.967	8.750	4
+Olshanske		UA	Mykolaiv	47.172	31.765	4
+Olivedos		BR	Paraíba	-6.991	-36.244	4
+Olmedo		ES	Castille and León	41.287	-4.689	4
+Old Mystic		US	Connecticut	41.391	-71.962	4
+Olur		TR	Erzurum	40.822	42.131	4
+Olite-Erriberri		ES	Navarre	42.480	-1.652	3
+Ol Donyo		KE	Machakos County	-1.084	37.253	3
+Olteni		RO	Teleorman County	44.183	25.283	3
+Old Reynella		AU	South Australia	-35.104	138.534	3
+Olvega		ES	Castille and León	41.779	-1.984	3
+Olovo		BA	Federation of B&H	44.128	18.581	3
+Oldebroek		NL	Gelderland	52.445	5.901	3
+Oliver Springs		US	Tennessee	36.045	-84.344	3
+Oldmeldrum		GB	Scotland	57.335	-2.320	3
+Olen		BE	Flanders	51.144	4.860	3
+Olemps		FR	Occitanie	44.346	2.551	3
+Old Woking		GB	England	51.302	-0.542	3
+Olney		US	Texas	33.371	-98.753	3
+Olym		RU	Kursk Oblast	51.682	38.177	3
+Oligbé		CI	Goh-Djiboua	5.565	-5.247	3
+Old Toongabbie		AU	New South Wales	-33.788	150.969	3
+Olyka		UA	Volyn	50.723	25.812	3
+Olteneşti		RO	Vaslui County	46.583	27.900	3
+Oltina		RO	Constanța County	44.167	27.667	3
+Olszynka		PL	Pomerania	54.337	18.667	3
+Old Stores		KY		19.393	-81.394	3
+Oleskiw		CA	Alberta	53.498	-113.607	3
+Olhynka		UA	Donetsk	47.695	37.509	3
+Olcea		RO	Bihor County	46.683	21.983	3
+Oldendorf		DE	Lower Saxony	53.591	9.253	3
+Olenguruone		KE	Nakuru County	-0.586	35.688	3
+Olofstorp		SE	Västra Götaland	58.250	14.000	3
+Ölüdeniz		TR	Muğla	36.567	29.145	3
+Old Guildford		AU	New South Wales	-33.864	150.984	3
+Olivar		CL	O'Higgins Region	-34.210	-70.819	3
+Olho d'Água do Piauí		BR	Piauí	-5.841	-42.575	3
+Olímpio Noronha		BR	Minas Gerais	-22.068	-45.264	3
+Oliver		US	Pennsylvania	39.919	-79.718	3
+Óleo		BR	São Paulo	-22.941	-49.342	3
+Olimpo		PR	Guayama	18.002	-66.108	2
+Oldisleben		DE	Thuringia	51.310	11.171	2
+Oleksandrivka		UA	Odesa	45.891	28.947	2
+Ołpiny		PL	Lesser Poland	49.807	21.205	2
+Oldemarkt		NL	Overijssel	52.821	5.975	2
+Old Orchard		US	Pennsylvania	40.658	-75.262	2
+Olea		PH	Ilocos	15.862	120.494	2
+Oleksandriya		UA	Rivne Oblast	50.735	26.347	2
+Olmos Park		US	Texas	29.479	-98.488	2
+Old Town		US	Maryland	39.294	-76.607	2
+Olivia		US	Minnesota	44.776	-94.990	2
+Olsztyn		PL	Silesia	50.752	19.267	2
+Oleshyn		UA	Khmelnytskyi	49.471	26.938	2
+Oleksandrivka		UA	Zakarpattia	48.134	23.509	2
+Olenyok		RU	Sakha	68.505	112.448	2
+Olivella		ES	Catalonia	41.317	1.817	2
+Old Brookville		US	New York	40.832	-73.605	2
+Oltrona di San Mamette		IT	Lombardy	45.756	8.977	2
+Oliveri		IT	Sicily	38.125	15.061	2
+Olton		US	Texas	34.183	-102.135	2
+Ol Joro Orok		KE	Nyandarua County	-0.075	36.363	2
+Old Kilcullen		IE	Leinster	53.106	-6.765	2
+Oliveto Citra		IT	Campania	40.690	15.233	2
+Old Saybrook Center		US	Connecticut	41.291	-72.372	2
+Oliveira Fortes		BR	Minas Gerais	-21.339	-43.456	2
+Ollantaytambo		PE	Cuzco Department	-13.257	-72.263	2
+Olga		US	Florida	26.719	-81.712	2
+Ølsted		DK	Capital Region	55.923	12.071	2
+Olaria		BR	Minas Gerais	-21.861	-43.937	2
+Ologeni		RO	Prahova	44.734	25.951	2
+Olešná		SK	Žilina Region	49.424	18.676	2
+Olari		RO	Arad County	46.383	21.550	2
+Olintla		MX	Puebla	20.102	-97.684	2
+Oliva de Mérida		ES	Extremadura	38.791	-6.124	2
+Olšany u Prostějova		CZ	Olomouc Region	49.536	17.165	2
+Olkahinen		FI	Pirkanmaa	61.525	23.943	2
+Oleksandrivka		UA	Odesa	46.443	29.455	2
+Oleggio Castello		IT	Piedmont	45.749	8.527	2
+Olintepec		MX	Morelos	18.741	-98.987	2
+Oleksiivka		UA	Kharkiv	49.398	36.287	2
+Olhalvo		PT	Lisbon	39.099	-9.065	2
+Oleśnica		PL	Świętokrzyskie	50.454	21.065	2
+Ol’ginka		RU	Krasnodar Krai	44.208	38.891	2
+Olaszliszka		HU	Borsod-Abaúj-Zemplén	48.250	21.433	2
+Olathe		US	Colorado	38.605	-107.982	2
+Olyshivka		UA	Chernihiv Oblast	51.219	31.336	2
+Oliana		ES	Catalonia	42.069	1.314	2
+Olinda		AU	Victoria	-37.850	145.367	2
+Olm		LU	Luxembourg	49.657	6.000	2
+Olibribouo		CI	Goh-Djiboua	6.015	-5.874	2
+Olešnice		CZ	South Moravian	49.558	16.422	2
+Olcuatitán		MX	Tabasco	18.190	-92.961	2
+Olazagutía		ES	Navarre	42.876	-2.195	2
+Olesno		PL	Lesser Poland	50.202	20.926	2
+Olza		PL	Silesia	49.954	18.339	2
+Oleksiivka		UA	Odesa	46.121	30.062	2
+Olopa		GT	Chiquimula	14.692	-89.350	2
+Oltre Brenta		IT	Veneto	45.412	11.998	2
+Old Road Town		KN	Middle Island	17.322	-62.803	2
+Olonzac		FR	Occitanie	43.284	2.730	2
+Oloví		CZ	Carlsbad Region	50.251	12.559	2
+Olivet		US	Michigan	42.441	-84.924	2
+Olive Hill		US	Kentucky	38.300	-83.174	2
+Olūsjerd		IR	Markazi	34.958	50.344	2
+Ollignies		BE	Wallonia	50.688	3.862	2
+Oldersum		DE	Lower Saxony	53.328	7.342	2
+Ölper		DE	Lower Saxony	52.286	10.499	1
+Olbendorf		AT	Burgenland	47.183	16.200	1
+Olenevka		UA	Crimea	45.383	32.533	1
+Oldřišov		CZ	Moravian-Silesian Region	49.991	17.961	1
+Olszówka		PL	Lesser Poland	49.615	20.029	1
+Olănești		RO	Vâlcea County	45.182	24.260	1
+Olesko		UA	Lviv	49.962	24.893	1
+Olivet		US	New Jersey	39.548	-75.155	1
+Old Noarlunga		AU	South Australia	-35.182	138.501	1
+Oleye		BE	Wallonia	50.714	5.281	1
+Olesa de Bonesvalls		ES	Catalonia	41.354	1.849	1
+Olla		US	Louisiana	31.903	-92.243	1
+Oldcastle		IE	Leinster	53.766	-7.163	1
+‘Olesh		IL	Central District	32.332	34.986	1
+Ollolai		IT	Sardinia	40.168	9.178	1
+Olivet		US	Tennessee	35.214	-88.200	1
+Oleksandrivka		UA	Mykolaiv	46.838	32.763	1
+Oletta		FR	Corsica	42.630	9.354	1
+Olçulu		TR	Kars Province	40.565	43.247	1
+Oldehove		NL	Groningen	53.303	6.396	1
+Oltza		ES	Navarre	42.850	-1.767	1
+Olomana		US	Hawaii	21.377	-157.756	1
+Old River-Winfree		US	Texas	29.868	-94.833	1
+Oley		US	Pennsylvania	40.388	-75.790	1
+Oldenswort		DE	Schleswig-Holstein	54.372	8.940	1
+Olhivka		UA	Kherson	46.792	33.196	1
+Ola		US	Arkansas	35.032	-93.223	1
+Old Leake		GB	England	53.031	0.099	1
+Olcott		US	New York	43.338	-78.715	1
+Ollastra		IT	Sardinia	39.951	8.734	1
+Oliveira de Fátima		BR	Tocantins	-10.708	-48.907	1
+Oldendorf		DE	Schleswig-Holstein	53.953	9.459	1
+Olmito		US	Texas	26.022	-97.534	1
+Olteanca		RO	Teleorman County	43.830	24.796	1
+Oldeberkoop		NL	Friesland	52.938	6.131	1
+Olinda, CDP		US	Hawaii	20.824	-156.292	1
+Olost		ES	Catalonia	41.985	2.095	1
+Olsbrücken		DE	Rheinland-Pfalz	49.539	7.659	1
+Olsbrücken	Olsbruecken	DE	Rheinland-Pfalz	49.539	7.659	1
+Old West End		CA	Newfoundland and Labrador	47.549	-52.727	1
+Olmeto		FR	Corsica	41.717	8.918	1
+Olho Marinho		PT	Leiria	39.328	-9.232	1
+Old Montrose		VC	Saint George Parish	13.167	-61.229	1
+Oleksiyvka		UA	Chernivtsi	48.410	27.263	1
+Olocau		ES	Valencia	39.700	-0.533	1
+Olszanica		PL	Lower Silesia	51.207	15.800	1
+Ólynthos		GR	Central Macedonia	40.291	23.342	1
+Olšany		CZ	Olomouc Region	49.965	16.859	1
+Olszana		PL	Lesser Poland	49.567	20.521	1
+Olszanica		PL	Subcarpathia	49.477	22.444	1
+Oliveira do Mondego		PT	Coimbra	40.323	-8.224	1
+Oleksandrivka		UA	Kherson	46.117	33.478	1
+Olgun		TR	Diyarbakır Province	38.088	39.848	1
+Olenyne		UA	Volyn	51.537	25.310	1
+Oleksandrivka		UA	Zaporizhzhia	46.537	35.487	1
+Olbramovice		CZ	South Moravian	48.985	16.402	1
+Olloniego		ES	Asturias	43.299	-5.824	1
+Old Erowal Bay		AU	New South Wales	-35.085	150.646	1
+Oleksiivka		UA	Kherson	46.288	32.239	1
+Ol'yavidovo		RU	Moscow Oblast	56.503	37.752	1
+Olteni		RO	Ilfov	44.393	25.950	1
+Oldendorf		DE	Lower Saxony	53.156	10.215	1
+Olstorp		SE	Södermanland	58.817	16.633	1
+Olstorp		SE	Västra Götaland	57.823	12.277	1
+Olveston		GB	England	51.580	-2.578	1
+Oltedal		NO	Rogaland	58.829	6.037	1
+Ólafsvík		IS	West	64.894	-23.709	1
+Olari		RO	Olt	44.308	24.209	1
+Oleșești		RO	Vrancea	45.848	27.101	1
+Oliveto		IT	Umbria	43.124	12.369	1
+Olsobip		PG	Western Province	-5.387	141.517	1
+Olotla		MX	Hidalgo	20.979	-98.568	1
+Olomatlán		MX	Puebla	17.946	-98.269	1
+Old Sarum		GB	England	51.102	-1.785	1
+Olliergues		FR	Auvergne-Rhône-Alpes	45.675	3.637	1
+Oldeholtpade		NL	Friesland	52.893	6.048	1
+Oleksiivka		UA	Odesa	47.990	28.925	1
+Oleksandrivka		UA	Kherson	46.295	33.093	1
+Ollersdorf im Burgenland		AT	Burgenland	47.183	16.167	1
+Ölper - Holz		DE	Lower Saxony	52.282	10.475	1
+Olarii Vechi		RO	Prahova	44.792	26.203	1
+Olaberria		ES	Basque Country	43.027	-2.203	1
+Olszyny		PL	Lesser Poland	49.892	20.818	1
+Olmeneta		IT	Lombardy	45.235	10.023	1
+Olmos		MX	Hidalgo	19.879	-98.927	1
+Old Field		US	New York	40.960	-73.130	1
+Old Fort		US	North Carolina	35.629	-82.181	1
+Oleksandrivske		UA	Donetsk	47.207	38.112	1
+Olteanca		RO	Vâlcea County	44.811	24.110	1
+Olzai		IT	Sardinia	40.182	9.147	1
+Olomučany		CZ	South Moravian	49.331	16.672	1
+Ølen		NO	Rogaland	59.604	5.808	1
+Olari		RO	Gorj County	44.808	23.332	1
+Olloy-sur-Viroin		BE	Wallonia	50.073	4.608	1
+Ollersdorf		AT	Lower Austria	48.400	16.800	1
+Olextla de Juárez		MX	Tlaxcala	19.213	-98.190	1
+Olesk		UA	Volyn	51.111	24.190	1
+Oldekerk		NL	Groningen	53.219	6.340	1
+Oleška		CZ	Central Bohemia	49.972	14.917	1
+Oldřichov v Hájích		CZ	Liberec Region	50.850	15.084	1
+Old Newton		GB	England	52.223	1.000	1
+Old Pennywell Road		CA	Newfoundland and Labrador	47.557	-52.750	1
+Olimpia		IT	Piedmont	45.126	7.730	1
+Olszewo Borki		PL	Mazovia	53.068	21.536	1
+Oltingue		FR	Grand Est	47.491	7.392	1
+Old Washington		US	Kentucky	38.616	-83.809	1
+Olari		RO	Prahova	44.785	26.217	1
+Old Buckenham		GB	England	52.481	1.041	1
+Ölmanäs		SE	Halland	57.362	12.088	1
+Olbersleben		DE	Thuringia	51.150	11.333	1
+Ólafsfjörður		IS	Northeast	66.067	-18.644	1
+Ólafsfjörður	Olafsfjoerdur	IS	Northeast	66.067	-18.644	1
+Olombrada		ES	Castille and León	41.415	-4.161	1
+Olteni		RO	Vâlcea County	45.146	24.385	1
+Olympian Village		US	Missouri	38.136	-90.458	1
+Old Forge		US	New York	43.710	-74.974	1
+Olszyny		PL	Lesser Poland	50.053	19.452	1
+Olteni		RO	Prahova	45.226	26.014	1
+Olevano di Lomellina		IT	Lombardy	45.213	8.717	1
+Olukbaşı		TR	Aydın	37.665	28.486	1
+Olympiáda		GR	Central Macedonia	40.592	23.782	1
+Olešnice		CZ	South Bohemian Region	48.841	14.705	1
+Olešník		CZ	South Bohemian Region	49.107	14.364	1
+Ollersbach		AT	Lower Austria	48.187	15.844	1
+Olaya		CO	Antioquia	6.628	-75.813	1
+Olefirivka		UA	Dnipropetrovsk	48.431	36.095	1
+Olcenengo		IT	Piedmont	45.363	8.310	1
+Olle		IT	Trentino-Alto Adige	46.041	11.466	1
+Oleksovice		CZ	South Moravian	48.902	16.248	1
+Olin		US	Iowa	41.998	-91.142	1
+Oleksandrivka		UA	Kirovohrad	48.724	33.301	1
+Oleiros		ES	Galicia	42.600	-9.000	1
+Oldřiš		CZ	Pardubice Region	49.778	16.008	1
+Oldřiš		CZ	Pardubice Region	49.727	16.194	1
+Olenivka		UA	Odesa	47.953	29.506	1
+Oljato-Monument Valley		US	Utah	37.031	-110.251	1
+Oldenburg		US	Indiana	39.340	-85.204	1
+Olteț		RO	Brașov County	45.805	24.763	1
+Olhopil		UA	Mykolaiv	47.727	32.137	1
+Ölsta		SE	Stockholm	59.400	17.650	1
+Olive Branch		US	Illinois	37.169	-89.352	1
+Olustvere		EE	Viljandimaa	58.554	25.563	1
+Olargues		FR	Occitanie	43.556	2.914	1
+Oleksandrivka		UA	Kherson	46.303	32.024	1
+Olius		ES	Catalonia	42.010	1.565	1
+Oldersbek		DE	Schleswig-Holstein	54.447	9.169	1
+Ölçek		TR	Ardahan	41.126	42.856	1
+Old Road		AG	Saint Mary Parish	17.017	-61.836	1
+Oleksandrivka		UA	Poltava	49.925	32.904	1
+Olsfors		SE	Västra Götaland	57.691	12.698	1
+Old Perlican		CA	Newfoundland and Labrador	48.080	-53.007	1
+Olteni		RO	Covasna County	45.969	25.849	1
+Olustee		US	Oklahoma	34.549	-99.422	1
+Olland		NL	North Brabant	51.581	5.407	1
+Olby		FR	Auvergne-Rhône-Alpes	45.745	2.867	1
+Olosig		RO	Bihor County	47.352	22.179	1
+Olszanka		PL	Lesser Poland	49.556	20.542	1
+Olanta		US	South Carolina	33.935	-79.933	1
+Ollé		FR	Centre-Val de Loire	48.389	1.297	1
+Oldsum		DE	Schleswig-Holstein	54.731	8.445	1
+Olukkoyağı		TR	Mersin	37.230	34.688	1
+Oleksiivka		UA	Volyn	51.646	24.972	1
+Olešná		CZ	Vysocina	49.446	15.264	1
+Oleksiivka		UA	Kherson	46.066	33.447	1
+Olza-Fogarole		IT	Emilia-Romagna	45.106	9.963	1
+Ölmbrotorp		SE	Örebro	59.392	15.242	1
+Olbramice		CZ	Moravian-Silesian Region	49.790	18.089	1
+Olpe		US	Kansas	38.263	-96.167	1
+Olszanka		PL	Lublin	51.032	23.020	1
+Olteanu		RO	Gorj County	44.886	22.920	1
+Olzheim		DE	Rheinland-Pfalz	50.272	6.455	1
+Olanu		RO	Vâlcea County	44.867	24.300	1
+Ołtarzew		PL	Mazovia	52.212	20.759	1
+Oleksiyivka		UA	Odesa	47.614	30.569	1
+Olenivka		UA	Poltava	49.242	33.994	1
+Olešná		CZ	Central Bohemia	50.128	13.696	1
+Ollern		AT	Lower Austria	48.267	16.083	1
+Olbramkostel		CZ	South Moravian	48.922	15.950	1
+Öllingen		DE	Baden-Wurttemberg	48.529	10.148	1
+Olteni		RO	Dâmbovița County	44.848	25.398	1
+Olivadi		IT	Calabria	38.726	16.424	1
+Olivares de Júcar		ES	Castille-La Mancha	39.761	-2.356	1
+Olgina		EE	Ida-Virumaa	59.395	28.125	1
+Oleksandrivka		UA	Poltava	50.246	32.386	1
+Oltre Il Colle		IT	Lombardy	45.889	9.769	1
+Olingen		LU	Grevenmacher	49.680	6.314	1
+Olwisheim		FR	Grand Est	48.697	7.675	1
+Olto		PE	Amazonas	-6.103	-77.959	0
+Ollendorf		DE	Thuringia	51.033	11.183	0
+Oliete		ES	Aragon	40.998	-0.674	0
+Oliveto Lucano		IT	Basilicate	40.536	16.185	0
+Olderup		DE	Schleswig-Holstein	54.539	9.110	0
+Olszanka		PL	Opole Voivodeship	50.795	17.479	0
+Olszówka		PL	Greater Poland	52.190	18.863	0
+Olmo al Brembo		IT	Lombardy	45.970	9.650	0
+Olá		PA	Coclé	8.420	-80.651	0
+Olmillos de Castro		ES	Castille and León	41.732	-5.968	0
+Olia Speciosa		IT	Sardinia	39.278	9.525	0
+Olivares de Duero		ES	Castille and León	41.638	-4.365	0
+Olderdalen		NO	Troms	69.604	20.533	0
+Oldenbüttel		DE	Schleswig-Holstein	54.169	9.453	0
+Ollauri		ES	La Rioja	42.543	-2.834	0
+Olmos de Ojeda		ES	Castille and León	42.723	-4.424	0
+Oliva de Plasencia		ES	Extremadura	40.112	-6.086	0
+Olba		ES	Aragon	40.133	-0.617	0
+Olivetta San Michele		IT	Liguria	43.879	7.515	0
+Oldenico		IT	Piedmont	45.403	8.381	0
+Olmeda del Rey		ES	Castille-La Mancha	39.800	-2.083	0
+Olóriz		ES	Navarre	42.635	-1.613	0
+Olmos de Esgueva		ES	Castille and León	41.688	-4.523	0
+Oltressenda Alta		IT	Lombardy	45.915	9.945	0
+Olmedillo de Roa		ES	Castille and León	41.784	-3.934	0
+Olmscheid		DE	Rheinland-Pfalz	50.067	6.217	0
+Ollmuth		DE	Rheinland-Pfalz	49.667	6.717	0
+Olula de Castro		ES	Andalusia	37.175	-2.474	0
+Olmedilla de Alarcón		ES	Castille-La Mancha	39.617	-2.100	0
+Oldenhütten		DE	Schleswig-Holstein	54.158	9.739	0
+Oldenborstel		DE	Schleswig-Holstein	54.063	9.513	0
+Olmedo de Camaces		ES	Castille and León	40.880	-6.624	0
+Olocau del Rey		ES	Valencia	40.638	-0.340	0
+Olvés		ES	Aragon	41.240	-1.646	0
+Olmeda de Cobeta		ES	Castille-La Mancha	40.860	-2.183	0
+Olsdorf		DE	Rheinland-Pfalz	49.954	6.382	0
+Olleros		PE	Amazonas	-6.049	-77.646	0
+Ölsen		DE	Rheinland-Pfalz	50.733	7.600	0
+Olivola		IT	Piedmont	45.037	8.368	0
+Olmos de Peñafiel		ES	Castille and León	41.571	-4.043	0
+Olivet		US	South Dakota	43.241	-97.675	0
+Ollomont		IT	Aosta Valley	45.850	7.311	0
+Olejua		ES	Navarre	42.623	-2.142	0
+Olmeda de la Cuesta		ES	Castille-La Mancha	40.311	-2.476	0
+Olea de Boedo		ES	Castille and León	42.610	-4.450	0
+Olmillos de Muñó		ES	Castille and León	42.203	-3.939	0
+Olmedilla de Eliz		ES	Castille-La Mancha	40.302	-2.420	0
+Oliva Gessi		IT	Lombardy	45.006	9.173	0
+Olmo Gentile		IT	Piedmont	44.586	8.247	0
+Olonkinbyen		SJ	Jan Mayen	70.922	-8.719	0
+Olafulihaa		ID	East Nusa Tenggara	-10.631	123.235	0
+Oleh		NG	Delta	5.462	6.206	0
+Olehsari		ID	East Java	-8.216	114.319	0
+Olehsari Krajan		ID	East Java	-8.216	114.322	0
+Olejet		ID	West Java	-6.992	108.569	0
+Olesha		UA	Ivano-Frankivsk	48.834	25.136	0
+Oli		ID	East Nusa Tenggara	-10.816	122.669	0
+Olin		ID	East Nusa Tenggara	-9.961	124.599	0
+Olintepeque		GT	Quetzaltenango	14.886	-91.515	0
+Oliveira de Frades		PT	Viseu	40.734	-8.175	0
+Olivos		AR	Buenos Aires	-34.509	-58.480	0
+Ollachea		PE	Puno	-13.794	-70.472	0
+Olleros		PE	Ancash	-9.667	-77.466	0
+Olmedo		EC	Loja	-3.934	-79.646	0
+Olmedo		EC	Manabí	-1.395	-80.211	0
+Olo		ID	East Nusa Tenggara	-10.847	122.865	0
+Olta		AR	La Rioja	-30.630	-66.267	0
+Oltinko‘l		UZ	Andijan Region	40.801	72.173	0
+Olvan		ES	Catalonia	42.067	1.900	0
+Ol’khovka		RU	Volgograd Oblast	49.859	44.562	0
+Öldziyt		MN	Arkhangai Province	48.528	101.374	0
+Öldziyt		MN	East Gobi Aymag	44.683	109.017	0

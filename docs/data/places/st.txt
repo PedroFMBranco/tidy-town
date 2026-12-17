@@ -1,0 +1,2487 @@
+Istanbul	Stambol	TR	Istanbul	41.014	28.950	15702
+Istanbul	Stamboul	TR	Istanbul	41.014	28.950	15702
+Istanbul	Stambul	TR	Istanbul	41.014	28.950	15702
+Istanbul	Stambula	TR	Istanbul	41.014	28.950	15702
+Istanbul	stin Poli [stimˈboli]	TR	Istanbul	41.014	28.950	15702
+Delhi	Stare Deli	IN	Delhi	28.652	77.231	11035
+Saint Petersburg	St Petersburg	RU	St. Petersburg	59.939	30.314	5352
+Santiago	Stgo.	CL	Santiago Metropolitan	-33.457	-70.648	4837
+Luanda	St Paul de Loanda	AO	Luanda	-8.837	13.234	2776
+Kisangani	Stanleystad	CD	Tshopo	0.515	25.191	1602
+Kisangani	Stanleyville	CD	Tshopo	0.515	25.191	1602
+Stockholm		SE	Stockholm	59.329	18.069	1515
+Stockholm	Stakgol'm	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stjokolna	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stoccholm	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stoccolma	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stockholbma	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stockolm	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stocolm	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stocolma	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stokcholme	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stokgol'm	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stokgol'm osh	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stokgolm	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stokhol'm	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stokholm	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stokholma	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stokholmas	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stokholmi	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stokholmo	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stokkholm	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stokkholmur	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stokkolma	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stokol'ma	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stokolm	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stuculma	SE	Stockholm	59.329	18.069	1515
+Stockholm	Stuokhuolms	SE	Stockholm	59.329	18.069	1515
+Stockholm	stak'hom	SE	Stockholm	59.329	18.069	1515
+Stockholm	stakahoma	SE	Stockholm	59.329	18.069	1515
+Stockholm	stokahoma	SE	Stockholm	59.329	18.069	1515
+Stockholm	stwkhwlm	SE	Stockholm	59.329	18.069	1515
+Stockholm	stwqhwlm	SE	Stockholm	59.329	18.069	1515
+Stockholm	stxkholm	SE	Stockholm	59.329	18.069	1515
+Volgograd	Stalingrad	RU	Volgograd Oblast	48.714	44.498	1014
+Volgograd	Stalingrado	RU	Volgograd Oblast	48.714	44.498	1014
+Volgograd	Staljingrad	RU	Volgograd Oblast	48.714	44.498	1014
+Odesa	Stolica Jumora	UA	Odesa	46.486	30.744	907
+Donetsk	Stalin	UA	Donetsk	48.023	37.802	902
+Donetsk	Staline	UA	Donetsk	48.023	37.802	902
+Donetsk	Stalino	UA	Donetsk	48.023	37.802	902
+Tolyatti	Stavropol'	RU	Samara Oblast	53.530	49.346	703
+Tolyatti	Stawropol	RU	Samara Oblast	53.530	49.346	703
+Dushanbe	Stalinabad	TJ	Dushanbe	38.536	68.779	679
+Helsinki	Stadi	FI	Uusimaa	60.170	24.935	659
+Portland	Stumptown	US	Oregon	45.523	-122.676	653
+Stuttgart		DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	Stocarda	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	Stoccarda	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	Stoutnkarde	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	Stucarda	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	Stuggart	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	Stutgardia	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	Stutgartas	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	Stutgarte	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	Stutgarto	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	Stutqart	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	stutagarta	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	stwtgrt	DE	Baden-Wurttemberg	48.782	9.177	613
+Novokuznetsk	Stalinsk	RU	Kuzbass	53.758	87.136	540
+Atlanta	Standing Peachtree	US	Georgia	33.749	-84.388	511
+Staten Island		US	New York	40.562	-74.140	469
+Staten Island	Staten-Ajlend	US	New York	40.562	-74.140	469
+Vũng Tàu	St. James	VN	Ho Chi Minh City (HCMC)	10.346	107.084	465
+Stavropol		RU	Stavropol Kray	45.034	41.964	434
+Stavropol	Stauropoli	RU	Stavropol Kray	45.034	41.964	434
+Stavropol	Stawropol	RU	Stavropol Kray	45.034	41.964	434
+Stavropol	stabhropala	RU	Stavropol Kray	45.034	41.964	434
+Stavropol	stafrwbwl	RU	Stavropol Kray	45.034	41.964	434
+Stavropol	stavaropola	RU	Stavropol Kray	45.034	41.964	434
+Kassala	Statul Kassala	SD	Kassala	15.451	36.400	401
+Szczecin	Stetin	PL	West Pomerania	53.429	14.553	396
+Szczecin	Stettin	PL	West Pomerania	53.429	14.553	396
+Szczecin	Stettino	PL	West Pomerania	53.429	14.553	396
+Szczecin	Stettinum	PL	West Pomerania	53.429	14.553	396
+Szczecin	Stsetsin	PL	West Pomerania	53.429	14.553	396
+Szczecin	stacecina	PL	West Pomerania	53.429	14.553	396
+Szczecin	stecina	PL	West Pomerania	53.429	14.553	396
+Varna	Stalin	BG	Varna	43.219	27.910	319
+Stockton		US	California	37.958	-121.291	306
+Stockton	Stoktn	US	California	37.958	-121.291	306
+Stockton	Stokton	US	California	37.958	-121.291	306
+Stockton	Stoktono	US	California	37.958	-121.291	306
+Stockton	stakatana	US	California	37.958	-121.291	306
+Stockton	stwktwn	US	California	37.958	-121.291	306
+Stockton	stwqtwn	US	California	37.958	-121.291	306
+Graz	Styrsky Hradec	AT	Styria	47.067	15.442	303
+Saint Paul	St. Paul	US	Minnesota	44.944	-93.093	303
+Murmansk	stolica Arktiki	RU	Murmansk	68.968	33.099	295
+Murmansk	stolica Zapoljar'ja	RU	Murmansk	68.968	33.099	295
+Katowice	Stalinogorod	PL	Silesia	50.260	19.022	287
+Katowice	Stalinograd	PL	Silesia	50.260	19.022	287
+Katowice	Stalinogrod	PL	Silesia	50.260	19.022	287
+Bukhara	Staraya Bukhara	UZ	Bukhara	39.770	64.431	280
+St. Louis		US	Missouri	38.627	-90.198	280
+Strasbourg		FR	Grand Est	48.584	7.746	275
+Strasbourg	Straasburch	FR	Grand Est	48.584	7.746	275
+Strasbourg	Straasbuurich	FR	Grand Est	48.584	7.746	275
+Strasbourg	Straatsburg	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strasborg	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strasborgh	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strasbourgo	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strasbur	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strasbura	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strasburas	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strasburg	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strasburgo	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strasburgu	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strasburk	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strasburq	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strasbwrg	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strassborg	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strassbourg	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strassburg	FR	Grand Est	48.584	7.746	275
+Strasbourg	Straszburg	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strazbur	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strazburg	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strazburgu	FR	Grand Est	48.584	7.746	275
+Strasbourg	Stroatsburg	FR	Grand Est	48.584	7.746	275
+Strasbourg	Stroosburi	FR	Grand Est	48.584	7.746	275
+Strasbourg	Stroossbuerg	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strossburg	FR	Grand Est	48.584	7.746	275
+Strasbourg	Strǣtburg	FR	Grand Est	48.584	7.746	275
+Strasbourg	stiraspurk	FR	Grand Est	48.584	7.746	275
+Strasbourg	strasabarga	FR	Grand Est	48.584	7.746	275
+Strasbourg	strasaborga	FR	Grand Est	48.584	7.746	275
+Strasbourg	strasaburga	FR	Grand Est	48.584	7.746	275
+Strasbourg	strasbwrgh	FR	Grand Est	48.584	7.746	275
+Strasbourg	strsbwrg	FR	Grand Est	48.584	7.746	275
+Sterlitamak		RU	Bashkortostan Republic	53.638	55.953	267
+Sterlitamak	Staerletamaq	RU	Bashkortostan Republic	53.638	55.953	267
+Sterlitamak	Stehrlitamak	RU	Bashkortostan Republic	53.638	55.953	267
+Sterlitamak	Sterlitamaka	RU	Bashkortostan Republic	53.638	55.953	267
+Sterlitamak	Sterlitamakas	RU	Bashkortostan Republic	53.638	55.953	267
+Sterlitamak	Stärletamaq	RU	Bashkortostan Republic	53.638	55.953	267
+Sterlitamak	strlytamak	RU	Bashkortostan Republic	53.638	55.953	267
+Stoke-on-Trent		GB	England	53.004	-2.185	258
+Stoke-on-Trent	Stok-on-Trehnt	GB	England	53.004	-2.185	258
+Stoke-on-Trent	Stok-on-Trent	GB	England	53.004	-2.185	258
+Stoke-on-Trent	Stok-on-Trento	GB	England	53.004	-2.185	258
+Stoke-on-Trent	Stoka pie Trentas	GB	England	53.004	-2.185	258
+Stoke-on-Trent	Stokas prie Trento	GB	England	53.004	-2.185	258
+Stoke-on-Trent	Stoke-upon-Trent	GB	England	53.004	-2.185	258
+Stoke-on-Trent	Stoouk on Trent	GB	England	53.004	-2.185	258
+Stoke-on-Trent	Stouk na Trent	GB	England	53.004	-2.185	258
+Stoke-on-Trent	Stouk na Trentu	GB	England	53.004	-2.185	258
+Stoke-on-Trent	Stouk on Trent	GB	England	53.004	-2.185	258
+Stoke-on-Trent	stwk-awn-trynt	GB	England	53.004	-2.185	258
+St. Petersburg		US	Florida	27.771	-82.679	257
+Saint-Louis	St-Louis	SN	Saint-Louis	16.018	-16.490	254
+Sétif	Stif	DZ	Sétif	36.191	5.414	252
+Sétif	stf	DZ	Sétif	36.191	5.414	252
+Sétif	styf	DZ	Sétif	36.191	5.414	252
+Sétif	styp	DZ	Sétif	36.191	5.414	252
+Al ‘Āshir min Ramaḑān	Stadt des 10. Ramadan	EG	Sharqia	30.296	31.746	246
+Ivano-Frankivsk	Stanislaopoli	UA	Ivano-Frankivsk	48.923	24.712	238
+Ivano-Frankivsk	Stanislaopolis	UA	Ivano-Frankivsk	48.923	24.712	238
+Ivano-Frankivsk	Stanislau	UA	Ivano-Frankivsk	48.923	24.712	238
+Ivano-Frankivsk	Stanislav	UA	Ivano-Frankivsk	48.923	24.712	238
+Ivano-Frankivsk	Stanislavov	UA	Ivano-Frankivsk	48.923	24.712	238
+Ivano-Frankivsk	Stanislavyv	UA	Ivano-Frankivsk	48.923	24.712	238
+Ivano-Frankivsk	Stanislaw	UA	Ivano-Frankivsk	48.923	24.712	238
+Ivano-Frankivsk	Stanislawow	UA	Ivano-Frankivsk	48.923	24.712	238
+Ivano-Frankivsk	stnyslb	UA	Ivano-Frankivsk	48.923	24.712	238
+Ivano-Frankivsk	stʼnyslʼww	UA	Ivano-Frankivsk	48.923	24.712	238
+Staryy Oskol		RU	Belgorod Oblast	51.303	37.846	227
+Staryy Oskol	Stari Oskol	RU	Belgorod Oblast	51.303	37.846	227
+Staryy Oskol	Starij Oskol	RU	Belgorod Oblast	51.303	37.846	227
+Staryy Oskol	Stary Oskol	RU	Belgorod Oblast	51.303	37.846	227
+Staryy Oskol	Staryi Oskol	RU	Belgorod Oblast	51.303	37.846	227
+Staryy Oskol	Staryj Oskol	RU	Belgorod Oblast	51.303	37.846	227
+Santa Bárbara d'Oeste	Sta. Barbara do Oeste	BR	São Paulo	-22.754	-47.414	189
+St Helens		GB	England	53.450	-2.733	183
+Almere Stad	Stad	NL	Flevoland	52.370	5.214	176
+Saint-Étienne	St Etienne	FR	Auvergne-Rhône-Alpes	45.434	4.390	176
+East New York	Starrett City	US	New York	40.667	-73.882	173
+KwaDukuza	Stanger	ZA	KwaZulu-Natal	-29.328	31.290	161
+KwaDukuza	Stanger Station	ZA	KwaZulu-Natal	-29.328	31.290	161
+Settat	stat	MA	Casablanca-Settat	33.001	-7.617	155
+Saint-Denis	St. Denis	RE	Reunion	-20.882	55.450	155
+Strogino		RU	Moscow	55.818	37.412	152
+Stavanger		NO	Rogaland	58.970	5.733	152
+Stavanger	Stafangur	NO	Rogaland	58.970	5.733	152
+Stavanger	Stavangera	NO	Rogaland	58.970	5.733	152
+Stavanger	Stavenger	NO	Rogaland	58.970	5.733	152
+Stavanger	stabhanjara	NO	Rogaland	58.970	5.733	152
+Stavanger	stafanjr	NO	Rogaland	58.970	5.733	152
+Stavanger	stavenjara	NO	Rogaland	58.970	5.733	152
+Bridgeport	Stratfield	US	Connecticut	41.179	-73.189	148
+Stockport		GB	England	53.410	-2.158	139
+Stockport	Stokpart	GB	England	53.410	-2.158	139
+Stockport	Stokport	GB	England	53.410	-2.158	139
+Stockport	Stokportas	GB	England	53.410	-2.158	139
+Stockport	Stokporto	GB	England	53.410	-2.158	139
+Stockport	st xk phxrt	GB	England	53.410	-2.158	139
+Stockport	stwkbwrt	GB	England	53.410	-2.158	139
+St. Catharines		CA	Ontario	43.171	-79.243	137
+Sterling Heights		US	Michigan	42.580	-83.030	132
+Sterling Heights	Stehrling-Khajts	US	Michigan	42.580	-83.030	132
+Sterling Heights	Sterling Khajts	US	Michigan	42.580	-83.030	132
+Sterling Heights	Sterling-Gajts	US	Michigan	42.580	-83.030	132
+Sterling Heights	Sturling Khajts	US	Michigan	42.580	-83.030	132
+Sterling Heights	strlyng hyyts	US	Michigan	42.580	-83.030	132
+Sterling Heights	styrlyngh hayts	US	Michigan	42.580	-83.030	132
+Sterling Heights	styrlynj hayts	US	Michigan	42.580	-83.030	132
+Novomoskovsk	Stalinogorsk	RU	Tula Oblast	54.011	38.291	131
+Novomoskovsk	Stalinogorsk Pervyy	RU	Tula Oblast	54.011	38.291	131
+Novomoskovsk	Stalinogorsk Severnyy	RU	Tula Oblast	54.011	38.291	131
+Novomoskovsk	Stalinogorsk Vtoroy	RU	Tula Oblast	54.011	38.291	131
+Novomoskovsk	Stalinogorsk Yuzhnyy	RU	Tula Oblast	54.011	38.291	131
+Stamford		US	Connecticut	41.053	-73.539	129
+Stamford	Stamfordas	US	Connecticut	41.053	-73.539	129
+Stamford	Stehmford	US	Connecticut	41.053	-73.539	129
+Stamford	Stemford	US	Connecticut	41.053	-73.539	129
+Stamford	stamfwrd	US	Connecticut	41.053	-73.539	129
+Stamford	stemapharda	US	Connecticut	41.053	-73.539	129
+Stamford	stmpwrd	US	Connecticut	41.053	-73.539	129
+Stamford	styamapharda	US	Connecticut	41.053	-73.539	129
+Seto	stw  aychy	JP	Aichi	35.233	137.100	128
+Khasavyurt	Staro Khasav-Yurt	RU	Dagestan	43.249	46.586	127
+Tyoply Stan	Stan	RU	Moscow	55.620	37.493	125
+Stara Zagora		BG	Stara Zagora	42.432	25.643	122
+Stara Zagora	Stara Sagora	BG	Stara Zagora	42.432	25.643	122
+Stara Zagora	Stara-Zagorae	BG	Stara Zagora	42.432	25.643	122
+Stara Zagora	stara jagora	BG	Stara Zagora	42.432	25.643	122
+Stara Zagora	stara zaghwra	BG	Stara Zagora	42.432	25.643	122
+Stara Zagora	stara zagwra	BG	Stara Zagora	42.432	25.643	122
+North Stamford	Stamford	US	Connecticut	41.138	-73.543	121
+Bukit Bintang	Star Hill	MY	Kuala Lumpur	3.147	101.710	121
+Bukit Bintang	Starhill	MY	Kuala Lumpur	3.147	101.710	121
+Bremerhaven	Stadtgemeinde Bremerhaven	DE	Bremen	53.554	8.576	119
+Setúbal	stwbal	PT	Setúbal	38.524	-8.888	118
+Setúbal	stwbl	PT	Setúbal	38.524	-8.888	118
+Satu Mare	stw marh	RO	Satu Mare County	47.799	22.863	112
+St. John's		CA	Newfoundland and Labrador	47.565	-52.709	111
+St. John's	St Johns	CA	Newfoundland and Labrador	47.565	-52.709	111
+College Station	Station	US	Texas	30.628	-96.334	108
+Elista	Stepnoi	RU	Kalmykiya Republic	46.308	44.255	107
+Elista	Stepnoy	RU	Kalmykiya Republic	46.308	44.255	107
+Ciutat Vella	Staryj gorod	ES	Catalonia	41.380	2.173	102
+Székesfehérvár	Stolicny Belehrad	HU	Fejér	47.190	18.410	102
+Székesfehérvár	Stolni Beograd	HU	Fejér	47.190	18.410	102
+Székesfehérvár	Stolni Biograd	HU	Fejér	47.190	18.410	102
+Székesfehérvár	Stuhlweissenburg	HU	Fejér	47.190	18.410	102
+Standerton		ZA	Mpumalanga	-26.934	29.242	101
+Standerton	Standerston	ZA	Mpumalanga	-26.934	29.242	101
+Roanoke	Star City	US	Virginia	37.271	-79.941	100
+Roanoke	Star City of the SouMagic City	US	Virginia	37.271	-79.941	100
+Saint-Laurent	St Laurent	CA	Quebec	45.500	-73.666	99
+Zwickau	Stadt Zwickau	DE	Saxony	50.727	12.488	99
+Słupsk	Stolp	PL	Pomerania	54.464	17.029	99
+Słupsk	Stolp in Pommern	PL	Pomerania	54.464	17.029	99
+Słupsk	Stolpe	PL	Pomerania	54.464	17.029	99
+Słupsk	Stolpsk	PL	Pomerania	54.464	17.029	99
+Zhukovsky	Stakhanovo	RU	Moscow Oblast	55.595	38.120	97
+Stellenbosch		ZA	Western Cape	-33.935	18.867	96
+Lee's Summit	Strother	US	Missouri	38.911	-94.382	95
+Ozerki	Stancyja metro Azjarki	RU	St. Petersburg	60.039	30.311	95
+Stilfontein		ZA	North West	-26.845	26.768	93
+Stevenage		GB	England	51.902	-0.203	92
+Stevenage	Stiden Ac	GB	England	51.902	-0.203	92
+Stevenage	Stivehnidzh	GB	England	51.902	-0.203	92
+Stevenage	Stivenedz	GB	England	51.902	-0.203	92
+Stevenage	Stivenedzh	GB	England	51.902	-0.203	92
+Stevenage	Stiveneidzas	GB	England	51.902	-0.203	92
+Stevenage	Stiveneitz	GB	England	51.902	-0.203	92
+Stevenage	Stivenidz	GB	England	51.902	-0.203	92
+Stevenage	Stivenidzh	GB	England	51.902	-0.203	92
+Stevenage	Stivunidzh	GB	England	51.902	-0.203	92
+Stevenage	Styvenedzh	GB	England	51.902	-0.203	92
+Stevenage	stevenaj	GB	England	51.902	-0.203	92
+Stevenage	sti weni c	GB	England	51.902	-0.203	92
+Stevenage	stibheneja	GB	England	51.902	-0.203	92
+Stevenage	stivaneja	GB	England	51.902	-0.203	92
+Stevenage	stivenej	GB	England	51.902	-0.203	92
+Stevenage	stybng'	GB	England	51.902	-0.203	92
+Stevenage	styfynydj	GB	England	51.902	-0.203	92
+Stevenage	styvynydch	GB	England	51.902	-0.203	92
+Centro	Stadtzentrum	ES	Canary Islands	28.127	-15.431	89
+St Albans		GB	England	51.750	-0.333	85
+Kasongo	St Charles	CD	Maniema	-4.427	26.667	82
+Stockton-on-Tees		GB	England	54.568	-1.319	80
+Stockton-on-Tees	Stokton na Tizu	GB	England	54.568	-1.319	80
+Stockton-on-Tees	Stokton-on-Tis	GB	England	54.568	-1.319	80
+Stockton-on-Tees	Stoktun on Tijs	GB	England	54.568	-1.319	80
+Szombathely	Steinamanger	HU	Vas County	47.231	16.622	78
+Castrop-Rauxel	Stadt Castrop-Rauxel	DE	North Rhine-Westphalia	51.557	7.312	78
+Hammond	State Line	US	Indiana	41.583	-87.500	78
+Saint Joseph	St. Joseph	US	Missouri	39.769	-94.847	77
+Luxembourg	Stad Letzebuerg	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Stadt Luxemburg	LU	Luxembourg	49.610	6.133	77
+Stoney Creek		CA	Ontario	43.217	-79.766	76
+Camden	Stockton	US	New Jersey	39.926	-75.120	76
+Sankt Gallen	St. Gallen	CH	Saint Gallen	47.424	9.375	76
+Kadiyivka	Stachanov	UA	Luhansk	48.568	38.644	73
+Kadiyivka	Stachanovas	UA	Luhansk	48.568	38.644	73
+Kadiyivka	Stachanow	UA	Luhansk	48.568	38.644	73
+Kadiyivka	Stahanov	UA	Luhansk	48.568	38.644	73
+Kadiyivka	Stahanova	UA	Luhansk	48.568	38.644	73
+Kadiyivka	Stahhanov	UA	Luhansk	48.568	38.644	73
+Kadiyivka	Stajanov	UA	Luhansk	48.568	38.644	73
+Kadiyivka	Stakhanau	UA	Luhansk	48.568	38.644	73
+Kadiyivka	Stakhanov	UA	Luhansk	48.568	38.644	73
+Kadiyivka	Staxanov	UA	Luhansk	48.568	38.644	73
+Saint George	St George	US	Utah	37.104	-113.584	73
+Sitrah	strh	BH	Manama	26.155	50.621	73
+Sitrah	strt	BH	Manama	26.155	50.621	73
+Steglitz		DE	State of Berlin	52.456	13.332	72
+Steglitz	Steglitz Bezirk	DE	State of Berlin	52.456	13.332	72
+Shahrixon	Stalino	UZ	Andijan Region	40.713	72.057	71
+Stargard		PL	West Pomerania	53.337	15.050	71
+Stargard	Stargard Shchechinski	PL	West Pomerania	53.337	15.050	71
+Stargard	Stargard Szczecinski	PL	West Pomerania	53.337	15.050	71
+Stargard	Stargard-Shhecins'kij	PL	West Pomerania	53.337	15.050	71
+Stargard	Stargarda	PL	West Pomerania	53.337	15.050	71
+Stargard	Stargardas	PL	West Pomerania	53.337	15.050	71
+Stargard	Stargardia	PL	West Pomerania	53.337	15.050	71
+Stargard	Starnkarnt	PL	West Pomerania	53.337	15.050	71
+Stargard	Starogrod	PL	West Pomerania	53.337	15.050	71
+Stargard	Storgard	PL	West Pomerania	53.337	15.050	71
+Stargard	starghard ztsysynsky	PL	West Pomerania	53.337	15.050	71
+Stafford		GB	England	52.805	-2.116	70
+Stafford	Staefford	GB	England	52.805	-2.116	70
+Stafford	Staford	GB	England	52.805	-2.116	70
+Stafford	Stafordo	GB	England	52.805	-2.116	70
+Fordon	Striesau	PL	Kujawsko-Pomorskie	53.148	18.170	70
+St. Vital		CA	Manitoba	49.831	-97.099	70
+Stamford Hill		GB	England	51.569	-0.073	68
+Stamford Hill	Stamfurd Khil	GB	England	51.569	-0.073	68
+Stamford Hill	stmpwrd hyl	GB	England	51.569	-0.073	68
+Stróvolos		CY	Nicosia	35.149	33.334	68
+Stróvolos	Strovilo	CY	Nicosia	35.149	33.334	68
+Stalowa Wola		PL	Subcarpathia	50.583	22.053	66
+Stalowa Wola	Stal'ova Volja	PL	Subcarpathia	50.583	22.053	66
+Stalowa Wola	Staliova Volia	PL	Subcarpathia	50.583	22.053	66
+Stalowa Wola	Staljova-Volja	PL	Subcarpathia	50.583	22.053	66
+Stalowa Wola	Stalova Vola	PL	Subcarpathia	50.583	22.053	66
+Stalowa Wola	Stalowo Wola	PL	Subcarpathia	50.583	22.053	66
+Castellammare di Stabia	Stabiae	IT	Campania	40.702	14.487	66
+Castellammare di Stabia	Stabie	IT	Campania	40.702	14.487	66
+Saint Cloud	St. Cloud	US	Minnesota	45.561	-94.162	66
+Saint Charles	St. Charles	US	Missouri	38.784	-90.481	66
+St. Boniface		CA	Manitoba	49.861	-97.062	64
+Slatina	Striharet	RO	Olt	44.433	24.367	63
+Slatina	styya	RO	Olt	44.433	24.367	63
+Stryi		UA	Lviv	49.261	23.848	61
+Stryi	Stria	UA	Lviv	49.261	23.848	61
+Stryi	Strij	UA	Lviv	49.261	23.848	61
+Stryi	Stryj	UA	Lviv	49.261	23.848	61
+Stryi	Stryy	UA	Lviv	49.261	23.848	61
+Stupino		RU	Moscow Oblast	54.897	38.068	61
+Stupino	Stoepino	RU	Moscow Oblast	54.897	38.068	61
+Stupino	Stoupino	RU	Moscow Oblast	54.897	38.068	61
+Stupino	Stupina	RU	Moscow Oblast	54.897	38.068	61
+Stupino	stwbynw	RU	Moscow Oblast	54.897	38.068	61
+Stupino	stwpynw	RU	Moscow Oblast	54.897	38.068	61
+Stodůlky		CZ	Prague	50.050	14.317	61
+Stroud		GB	England	51.750	-2.200	60
+Stroud	Straud	GB	England	51.750	-2.200	60
+Saint Clair Shores	St. Clair Shores	US	Michigan	42.497	-82.889	60
+Stralsund		DE	Mecklenburg-Vorpommern	54.309	13.082	59
+Stralsund	Stralsunda	DE	Mecklenburg-Vorpommern	54.309	13.082	59
+Stralsund	Stralzunde	DE	Mecklenburg-Vorpommern	54.309	13.082	59
+Stralsund	Strzalowo	DE	Mecklenburg-Vorpommern	54.309	13.082	59
+Stralsund	strlzwnd	DE	Mecklenburg-Vorpommern	54.309	13.082	59
+Streatham		GB	England	51.429	-0.132	58
+Hardenberg	Stad-Hardenberg	NL	Overijssel	52.576	6.619	58
+St. Albert		CA	Alberta	53.633	-113.635	58
+Stolberg		DE	North Rhine-Westphalia	50.774	6.226	58
+Stolberg	Stolberg  Rheinland	DE	North Rhine-Westphalia	50.774	6.226	58
+Stolberg	Stolbersch	DE	North Rhine-Westphalia	50.774	6.226	58
+Stourbridge		GB	England	52.456	-2.143	57
+Stourbridge	Stauerbridz	GB	England	52.456	-2.143	57
+Stourbridge	Stauerbridzas	GB	England	52.456	-2.143	57
+Stourbridge	Staurbridzh	GB	England	52.456	-2.143	57
+Stourbridge	Stourbridzh	GB	England	52.456	-2.143	57
+Sankt Augustin	St. Augustin	DE	North Rhine-Westphalia	50.775	7.197	56
+Asenovgrad	Stanimaka	BG	Plovdiv	42.017	24.867	55
+Starachowice		PL	Świętokrzyskie	51.037	21.071	54
+Starachowice	Starachovices	PL	Świętokrzyskie	51.037	21.071	54
+Starachowice	Starachovitse	PL	Świętokrzyskie	51.037	21.071	54
+Starachowice	Starachowice-Wierzbnik	PL	Świętokrzyskie	51.037	21.071	54
+Starachowice	Starahovice	PL	Świętokrzyskie	51.037	21.071	54
+Starachowice	Starakhovice	PL	Świętokrzyskie	51.037	21.071	54
+Starachowice	strhwbyzh	PL	Świętokrzyskie	51.037	21.071	54
+Saint John’s	St John's	AG	Saint John Parish	17.121	-61.843	52
+Saint John’s	St Johns	AG	Saint John Parish	17.121	-61.843	52
+Mikkeli	St. Michel	FI	South Savo	61.689	27.272	52
+Stratford		US	Connecticut	41.185	-73.133	51
+Stratford	Strehtford	US	Connecticut	41.185	-73.133	51
+Stratford	stryatapharda	US	Connecticut	41.185	-73.133	51
+Staines		GB	England	51.431	-0.506	51
+Staines	Staines-upon-Thames	GB	England	51.431	-0.506	51
+Staines	Stejns	GB	England	51.431	-0.506	51
+Saint-Malo	St-Malo	FR	Brittany	48.647	-2.009	51
+Saint Croix	St Croix	VI	Saint Croix Island	17.728	-64.747	51
+Saint-Hyacinthe	St Hyacinthe	CA	Quebec	45.631	-72.957	50
+Dunaújváros	Stalinvaros	HU	Fejér	46.965	18.940	50
+Stare misto		UA	Crimea	44.947	34.109	50
+Stare misto	Staryj gorod	UA	Crimea	44.947	34.109	50
+Stonecrest		US	Georgia	33.708	-84.135	50
+Stonecrest	Stounkrest	US	Georgia	33.708	-84.135	50
+Stillwater		US	Oklahoma	36.116	-97.058	49
+Stuttgart-Ost		DE	Baden-Wurttemberg	48.784	9.210	48
+Starogard Gdański		PL	Pomerania	53.964	18.526	47
+Stepnogorsk		KZ	Aqmola	52.351	71.882	47
+Staaken		DE	State of Berlin	52.537	13.151	46
+Staryy Malgobek		RU	Ingushetiya Republic	43.544	44.596	46
+Staré Mesto		SK	Bratislava Region	48.150	17.090	46
+Stavroúpoli		GR	Central Macedonia	40.669	22.938	46
+Strezhevoy		RU	Tomsk Oblast	60.733	77.589	45
+Strongsville		US	Ohio	41.315	-81.836	45
+Straubing		DE	Bavaria	48.881	12.574	45
+State College		US	Pennsylvania	40.793	-77.860	42
+Stretford		GB	England	53.450	-2.317	42
+Stare Misto		UA	Kyiv City	50.448	30.526	42
+Strawberry Hill		CA	British Columbia	49.133	-122.883	41
+Stittsville		CA	Ontario	45.250	-75.916	41
+Streamwood		US	Illinois	42.026	-88.178	41
+St. Johns		US	Florida	30.081	-81.548	40
+St. Thomas		CA	Ontario	42.774	-81.180	39
+Stanton		US	California	33.803	-117.993	39
+Stirling		GB	Scotland	56.119	-3.937	38
+Steyr		AT	Upper Austria	48.043	14.421	38
+Stendal		DE	Saxony-Anhalt	52.606	11.861	38
+Staré Strašnice		CZ	Prague	50.076	14.510	38
+St Albans		AU	Victoria	-37.745	144.800	38
+Struga		MK	Struga	41.178	20.679	37
+Stouffville		CA	Ontario	43.967	-79.250	37
+Stratford		GB	England	51.533	0.000	37
+Stutterheim		ZA	Eastern Cape	-32.571	27.424	36
+Staraya Derevnya		RU	St. Petersburg	59.988	30.243	35
+Stow		US	Ohio	41.160	-81.440	35
+Steinfurt		DE	North Rhine-Westphalia	52.150	7.337	35
+Staraya Russa		RU	Novgorod Oblast	57.996	31.360	34
+Starokostyantyniv		UA	Khmelnytskyi	49.755	27.212	34
+Studio City		US	California	34.149	-118.396	34
+Strumica		MK	Strumica	41.438	22.643	34
+Strood		GB	England	51.393	0.477	33
+St. Charles		US	Maryland	38.607	-76.925	33
+St. Charles		US	Illinois	41.914	-88.309	33
+Stains		FR	Île-de-France	48.950	2.383	33
+Stuhr		DE	Lower Saxony	53.033	8.750	33
+Stratford		CA	Ontario	43.367	-80.950	31
+Stanley		GB	England	54.868	-1.698	31
+Statesboro		US	Georgia	32.449	-81.783	31
+Stratford-upon-Avon		GB	England	52.192	-1.707	30
+Stella		IT	Campania	40.860	14.252	30
+Starominskaya		RU	Krasnodar Krai	46.531	39.052	30
+Stadera		IT	Lombardy	45.429	9.179	30
+Stanford-le-Hope		GB	England	51.523	0.434	30
+Stockbridge		US	Georgia	33.544	-84.234	28
+Stuttgart Feuerbach		DE	Baden-Wurttemberg	48.809	9.157	28
+Sterling		US	Virginia	39.006	-77.429	28
+St. James-Assiniboia East		CA	Manitoba	49.890	-97.227	28
+Stoughton		US	Massachusetts	42.125	-71.102	27
+Stabat		ID	North Sumatra	3.733	98.450	27
+Stalybridge		GB	England	53.484	-2.059	27
+Strausberg		DE	Brandenburg	52.579	13.887	27
+Stantsiya Novyy Afon		GE	Abkhazia	43.081	40.838	27
+Stevens Point		US	Wisconsin	44.524	-89.575	27
+Statesville		US	North Carolina	35.783	-80.887	26
+Stuttgart Mühlhausen		DE	Baden-Wurttemberg	48.842	9.230	26
+Stuttgart Mühlhausen	Stuttgart Muehlhausen	DE	Baden-Wurttemberg	48.842	9.230	26
+Stara Darnytsya		UA	Kyiv City	50.433	30.633	26
+Strathfield		AU	New South Wales	-33.881	151.080	26
+Staveley		GB	England	53.267	-1.350	26
+Starkville		US	Mississippi	33.450	-88.820	25
+Steveston		CA	British Columbia	49.127	-123.181	25
+Stonegate-Queensway		CA	Ontario	43.636	-79.501	25
+Stung Treng		KH	Stung Treng	13.526	105.968	25
+Steeles		CA	Ontario	43.812	-79.331	25
+Staunton		US	Virginia	38.150	-79.073	24
+St Austell		GB	England	50.343	-4.774	24
+Starnberg		DE	Bavaria	48.002	11.344	24
+Strathroy		CA	Ontario	42.955	-81.622	24
+Steenbergen		NL	North Brabant	51.584	4.319	24
+Stellingen		DE	Hamburg	53.592	9.929	23
+Staßfurt		DE	Saxony-Anhalt	51.852	11.585	23
+Stadthagen		DE	Lower Saxony	52.323	9.203	23
+Starý Bohumín		CZ	Moravian-Silesian Region	49.917	18.336	23
+Strakonice		CZ	South Bohemian Region	49.261	13.902	22
+Staraya Kupavna		RU	Moscow Oblast	55.808	38.181	22
+St. Pauli		DE	Hamburg	53.557	9.964	22
+Stoneham		US	Massachusetts	42.480	-71.100	21
+Stadtallendorf		DE	Hesse	50.823	9.013	21
+Stowmarket		GB	England	52.189	0.998	21
+Stadtlohn		DE	North Rhine-Westphalia	51.994	6.919	21
+Stamford		GB	England	52.650	-0.483	21
+Stourport-on-Severn		GB	England	52.340	-2.280	21
+Stoke		NZ	Nelson Region	-41.317	173.233	20
+Strzelce Opolskie		PL	Opole Voivodeship	50.511	18.301	20
+Stebnyk		UA	Lviv	49.301	23.552	20
+Stephenville		US	Texas	32.221	-98.202	20
+Stadskanaal		NL	Groningen	52.989	6.950	20
+Stenløse		DK	Capital Region	55.768	12.197	20
+Steinhagen		DE	North Rhine-Westphalia	52.000	8.400	20
+St Clair		AU	New South Wales	-33.797	150.785	20
+Steilshoop		DE	Hamburg	53.610	10.059	19
+Strășeni		MD	Strășeni	47.142	28.608	19
+Stonegate		US	California	33.705	-117.740	19
+Stillwater		US	Minnesota	45.056	-92.806	19
+Staroshcherbinovskaya		RU	Krasnodar Krai	46.630	38.664	19
+Stroitel		RU	Belgorod Oblast	50.788	36.478	19
+Starodub		RU	Bryansk Oblast	52.585	32.763	19
+Stafford		US	Texas	29.616	-95.558	18
+Steubenville		US	Ohio	40.370	-80.634	18
+Studeničani		MK	Studenichani	41.922	21.535	18
+Stony Plain		CA	Alberta	53.533	-114.002	18
+St. Marys		US	Georgia	30.731	-81.546	18
+St. Andrew-Windfields		CA	Ontario	43.756	-79.379	18
+Stowbtsy		BY	Minsk	53.480	26.735	18
+Stevenson Ranch		US	California	34.390	-118.574	18
+Stabroek		BE	Flanders	51.332	4.371	17
+Steenwijk		NL	Overijssel	52.788	6.121	17
+Stekene		BE	Flanders	51.210	4.037	17
+Stockach		DE	Baden-Wurttemberg	47.851	9.009	17
+Stockelsdorf		DE	Schleswig-Holstein	53.892	10.647	17
+Stockerau		AT	Lower Austria	48.383	16.217	17
+Stuart		US	Florida	27.198	-80.253	16
+Stonebridge		CA	Saskatchewan	52.085	-106.623	16
+Streetsboro		US	Ohio	41.239	-81.346	16
+Straßgang		AT	Styria	47.033	15.400	16
+Stepney		GB	England	51.517	-0.043	16
+Stara Pazova		RS	Vojvodina	44.985	20.161	16
+Stadt Winterthur (Kreis 1)		CH	Zurich	47.495	8.720	16
+Stern		DE	Brandenburg	52.383	13.139	16
+Staszów		PL	Świętokrzyskie	50.563	21.166	16
+Strzegom		PL	Lower Silesia	50.963	16.350	16
+Starobilsk		UA	Luhansk	49.279	38.907	16
+Steinbach		CA	Manitoba	49.526	-96.685	16
+Strawberry Mansion		US	Pennsylvania	39.983	-75.183	16
+Staphorst		NL	Overijssel	52.645	6.211	16
+Steffisburg		CH	Bern	46.778	7.632	16
+Střížkov		CZ	Prague	50.127	14.494	16
+Stjørdalshalsen		NO	Trøndelag	63.468	10.926	16
+Stará Ľubovňa		SK	Prešov Region	49.299	20.686	16
+Strunino		RU	Vladimir Oblast	56.373	38.583	15
+Stapleford		GB	England	52.917	-1.267	15
+Staffanstorp		SE	Skåne	55.643	13.206	15
+Storrs		US	Connecticut	41.808	-72.250	15
+Straelen		DE	North Rhine-Westphalia	51.442	6.266	15
+Stallings		US	North Carolina	35.091	-80.686	15
+Sterling		US	Illinois	41.789	-89.696	15
+Stadtbergen		DE	Bavaria	48.366	10.846	15
+St. Ann's		GB	England	51.582	-0.090	15
+Stone		GB	England	52.906	-2.154	14
+Storozhynets		UA	Chernivtsi	48.159	25.721	14
+Strabane		GB	Northern Ireland	54.824	-7.469	14
+Sterling		US	Colorado	40.626	-103.208	14
+Stabłowice		PL	Lower Silesia	51.154	16.900	14
+Stepnoye		RU	Saratov Oblast	51.380	46.849	14
+Stolin		BY	Brest	51.890	26.836	14
+Stein		DE	Bavaria	49.416	11.016	14
+Statte		IT	Apulia	40.529	17.201	14
+Stanford		US	California	37.424	-122.166	14
+Steinheim		DE	North Rhine-Westphalia	51.871	9.091	14
+Stony Brook		US	New York	40.926	-73.141	14
+Strombeek-Bever		BE	Flanders	50.910	4.356	14
+Strängnäs		SE	Södermanland	59.377	17.031	14
+Strängnäs	Straengnaes	SE	Södermanland	59.377	17.031	14
+St. Georgen im Schwarzwald		DE	Baden-Wurttemberg	48.127	8.335	14
+Strathmore		CA	Alberta	51.050	-113.385	14
+Stoke Gifford		GB	England	51.517	-2.541	14
+Strand		NO	Rogaland	59.050	5.933	13
+Streetly		GB	England	52.583	-1.883	13
+Šternberk		CZ	Olomouc Region	49.730	17.299	13
+Streator		US	Illinois	41.121	-88.835	13
+Starovelichkovskaya		RU	Krasnodar Krai	45.429	38.733	13
+Stenungsund		SE	Västra Götaland	58.070	11.818	13
+Stiring-Wendel		FR	Grand Est	49.202	6.932	13
+Stocksbridge		GB	England	53.482	-1.594	13
+Stoughton		US	Wisconsin	42.917	-89.218	13
+Steinkjer		NO	Trøndelag	64.015	11.495	13
+Stjørdal		NO	Trøndelag	63.468	10.918	13
+Stahnsdorf		DE	Brandenburg	52.383	13.217	13
+Staroderevyankovskaya		RU	Krasnodar Krai	46.128	38.967	13
+Street		GB	England	51.125	-2.740	13
+Stöcken		DE	Lower Saxony	52.411	9.659	13
+Stöcken	Stoecken	DE	Lower Saxony	52.411	9.659	13
+Ştefăneşti		RO	Arges	44.865	24.950	13
+Strel'na		RU	St. Petersburg	59.852	30.036	13
+Stupava		SK	Bratislava Region	48.275	17.032	13
+Strathcona		CA	British Columbia	49.277	-123.091	13
+St Kilda East		AU	Victoria	-37.866	145.000	13
+Steamboat Springs		US	Colorado	40.485	-106.832	12
+Strzelin		PL	Lower Silesia	50.782	17.065	12
+Starotitarovskaya		RU	Krasnodar Krai	45.219	37.155	12
+Strasshof an der Nordbahn		AT	Lower Austria	48.317	16.667	12
+Stezzano		IT	Lombardy	45.650	9.652	12
+Stanytsya-Luhanska		UA	Luhansk	48.662	39.484	12
+Stony Point		US	New York	41.230	-73.987	12
+Stamboliyski		BG	Plovdiv	42.133	24.533	12
+Stafford		US	Connecticut	41.985	-72.289	12
+Stepanavan		AM	Lori	41.010	44.385	12
+St. Helier		GB	England	51.382	-0.183	12
+Storeşti		RO	Botoșani County	47.550	26.867	12
+Stroud Green		GB	England	51.575	-0.111	12
+Stokke		NO	Vestfold	59.223	10.301	12
+Strehaia		RO	Mehedinți County	44.617	23.200	12
+Starý Lískovec		CZ	South Moravian	49.164	16.561	12
+Strømmen		NO	Akershus	59.951	11.010	11
+Steinheim an der Murr		DE	Baden-Wurttemberg	48.968	9.277	11
+St. Georg		DE	Hamburg	53.555	10.012	11
+Struer		DK	Central Jutland	56.492	8.594	11
+Steinau an der Straße		DE	Hesse	50.314	9.463	11
+Stein		NL	Limburg	50.969	5.767	11
+Stanwell		GB	England	51.454	-0.478	11
+Starokamyshinsk		RU	Chelyabinsk	55.039	61.588	11
+Stonehaven		GB	Scotland	56.964	-2.212	11
+Stollberg		DE	Saxony	50.710	12.780	11
+Stelle		DE	Lower Saxony	53.384	10.111	11
+Stetten		DE	Baden-Wurttemberg	47.602	7.665	11
+Stratford		CA	Prince Edward Island	46.218	-63.079	11
+Starokorsunskaya		RU	Krasnodar Krai	45.057	39.316	11
+Steynsrus		ZA	Free State	-27.953	27.564	11
+Storm Lake		US	Iowa	42.641	-95.210	11
+Sturgis		US	Michigan	41.799	-85.419	11
+Stijena		BA	Federation of B&H	44.936	16.022	11
+Staden		BE	Flanders	50.975	3.015	11
+Stradella		IT	Lombardy	45.074	9.302	11
+Stokes Valley		NZ	Wellington Region	-41.178	174.980	11
+Staryye Dorogi		BY	Minsk	53.040	28.267	11
+Staromyshastovskaya		RU	Krasnodar Krai	45.343	39.076	11
+Stăuceni		MD	Chișinău Municipality	47.096	28.868	11
+Steenokkerzeel		BE	Flanders	50.919	4.510	11
+Stranraer		GB	Scotland	54.902	-5.027	11
+Staronizhestebliyevskaya		RU	Krasnodar Krai	45.383	38.443	10
+Struthers		US	Ohio	41.053	-80.608	10
+St James's		GB	England	51.507	-0.140	10
+Stare Misto		UA	Donetsk	48.726	37.547	10
+Staryye Atagi		RU	Chechnya	43.120	45.741	10
+Steinbach am Taunus		DE	Hesse	50.168	8.573	10
+Steinen		DE	Baden-Wurttemberg	47.644	7.739	10
+Strzelce Krajeńskie		PL	Lubusz	52.877	15.530	10
+Stropkov		SK	Prešov Region	49.202	21.652	10
+Staryye Ozinki		RU	Saratov Oblast	51.179	49.677	10
+Stakeford		GB	England	55.161	-1.575	10
+Steyning		GB	England	50.887	-0.328	10
+Stirling		AU	Western Australia	-31.883	115.810	10
+Stenhousemuir		GB	Scotland	56.027	-3.815	10
+Stephanskirchen		DE	Bavaria	47.854	12.186	10
+Storkow		DE	Brandenburg	52.257	13.933	10
+Steger		US	Illinois	41.470	-87.636	10
+Steinfeld		DE	Lower Saxony	52.585	8.211	9
+Strijen		NL	South Holland	51.745	4.551	9
+Staryi Krym		UA	Crimea	45.029	35.092	9
+Štúrovo		SK	Nitra Region	47.795	18.718	9
+Strathpine		AU	Queensland	-27.304	152.990	9
+Statenkwartier		NL	South Holland	52.093	4.276	9
+Stevenston		GB	Scotland	55.640	-4.753	9
+Stuarts Draft		US	Virginia	38.030	-79.034	9
+Studénka		CZ	Moravian-Silesian Region	49.723	18.079	9
+Stryzhavka		UA	Vinnytsia	49.310	28.472	9
+Štětí		CZ	Ústí nad Labem Region	50.453	14.374	9
+Staritsa		RU	Tver Oblast	56.505	34.934	9
+Steinbach-Hallenberg		DE	Thuringia	50.696	10.565	9
+Støvring		DK	North Denmark	56.885	9.838	9
+Stanhope Gardens		AU	New South Wales	-33.722	150.926	9
+Stuttgart		US	Arkansas	34.500	-91.553	9
+Steinheim am Albuch		DE	Baden-Wurttemberg	48.691	10.064	9
+Strathcona		CA	Alberta	53.521	-113.483	9
+Stonegate		US	Colorado	39.531	-104.804	9
+Stary Sącz		PL	Lesser Poland	49.564	20.635	9
+Sturgeon Bay		US	Wisconsin	44.834	-87.377	9
+Stare Miasto		PL	Lower Silesia	51.110	17.037	9
+Strépy-Bracquegnies		BE	Wallonia	50.473	4.120	9
+Strzyżów		PL	Subcarpathia	49.871	21.794	9
+Stembert		BE	Wallonia	50.591	5.894	9
+Steynsburg		ZA	Eastern Cape	-31.296	25.823	9
+Storrington		GB	England	50.918	-0.455	9
+Sterkstroom		ZA	Eastern Cape	-31.557	26.554	9
+Stony Hill		JM	Saint Andrew Parish	18.077	-76.790	9
+Strugi-Krasnyye		RU	Pskov Oblast	58.271	29.112	9
+Steinhausen		CH	Zug	47.195	8.486	9
+Stöckheim		DE	Lower Saxony	52.211	10.522	8
+Stöckheim	Stoeckheim	DE	Lower Saxony	52.211	10.522	8
+Stará Turá		SK	Trenčín Region	48.777	17.694	8
+Stans		CH	Nidwalden	46.958	8.366	8
+Sterrebeek		BE	Flanders	50.862	4.494	8
+Staufenberg		DE	Hesse	50.662	8.732	8
+Staraya Stanitsa		RU	Rostov	48.346	40.294	8
+Strathmore		AU	Victoria	-37.736	144.921	8
+St. Paul Parish		AG	Saint Paul Parish	17.023	-61.769	8
+St. George Parish		AG	Saint George Parish	17.117	-61.796	8
+Stilbaai		ZA	Western Cape	-34.369	21.407	8
+Storozhevaya		RU	Karachayevo-Cherkesiya Republic	43.879	41.451	8
+Stayton		US	Oregon	44.801	-122.795	8
+Sternschanze		DE	Hamburg	53.562	9.966	8
+Strullendorf		DE	Bavaria	49.844	10.972	8
+Staraya Sunzha		RU	Chechnya	43.335	45.744	8
+Stavrovo		RU	Vladimir Oblast	56.133	40.013	8
+Star		US	Idaho	43.692	-116.493	8
+Stiens		NL	Friesland	53.262	5.758	8
+Stolac		BA	Federation of B&H	43.084	17.960	8
+Ştefan Vodă		MD	Stefan-Voda	46.513	29.662	8
+Stříbro		CZ	Plzeň Region	49.756	12.997	8
+Stockstadt am Main		DE	Bavaria	49.970	9.072	8
+Striano		IT	Campania	40.815	14.575	8
+Stanmore		AU	New South Wales	-33.894	151.164	8
+St Johnsbury		US	Vermont	44.425	-72.015	8
+Stornoway		GB	Scotland	58.209	-6.386	8
+Stonehouse		GB	England	51.750	-2.283	7
+Strathaven		GB	Scotland	55.677	-4.067	7
+Stolzenau		DE	Lower Saxony	52.517	9.070	7
+St. Marys		CA	Ontario	43.250	-81.133	7
+Sturry		GB	England	51.301	1.122	7
+Sterling		US	Massachusetts	42.438	-71.761	7
+St. Mary Parish		AG	Saint Mary Parish	17.072	-61.874	7
+Strathmore		US	New Jersey	40.396	-74.213	7
+Stryn		NO	Vestland	61.903	6.718	7
+Stanley Park		CA	Ontario	43.446	-80.444	7
+Strömstad		SE	Västra Götaland	58.939	11.171	7
+Strömstad	Stroemstad	SE	Västra Götaland	58.939	11.171	7
+Staraya Stanitsa		RU	Krasnodar Krai	45.010	41.151	7
+Stewarton		GB	Scotland	55.680	-4.514	7
+Staranzano		IT	Friuli Venezia Giulia	45.802	13.502	7
+Stratford		US	New Jersey	39.827	-75.015	7
+Sturtevant		US	Wisconsin	42.698	-87.895	7
+Stratham Station		US	New Hampshire	43.053	-70.895	7
+Sturgeon Falls		CA	Ontario	46.367	-79.916	7
+Staraya Mayna		RU	Ulyanovsk	54.606	48.925	7
+Štrpce		XK	Ferizaj	42.239	21.027	7
+Staroyur’yevo		RU	Tambov Oblast	53.319	40.702	7
+Stratmoor		US	Colorado	38.774	-104.780	7
+Stare Bielsko		PL	Silesia	49.825	19.009	7
+Stotfold		GB	England	52.016	-0.232	7
+Stegaurach		DE	Bavaria	49.865	10.844	7
+Stevensville		US	Maryland	38.981	-76.314	7
+Stickney		US	Illinois	41.821	-87.783	7
+Stanwood		US	Washington	48.241	-122.371	7
+Stepps		GB	Scotland	55.889	-4.152	7
+Stafford Heights		AU	Queensland	-27.394	153.011	7
+Staryy Cherek		RU	Kabardino-Balkariya Republic	43.471	43.856	7
+Stadtroda		DE	Thuringia	50.857	11.727	7
+Sturgis		US	South Dakota	44.410	-103.509	7
+Starčevo		RS	Vojvodina	44.807	20.705	7
+Stavelot		BE	Wallonia	50.395	5.931	7
+Stromyn’		RU	Moscow Oblast	56.043	38.483	7
+Starchiojd		RO	Prahova	45.317	26.183	7
+Střešovice		CZ	Prague	50.095	14.383	7
+Staroye Arakchino		RU	Tatarstan Republic	55.804	48.971	7
+Strasburg		US	Virginia	38.989	-78.359	7
+Staré Město		CZ	Zlín	49.075	17.433	7
+St Helens Park		AU	New South Wales	-34.105	150.814	7
+Stephenville		CA	Newfoundland and Labrador	48.550	-58.582	7
+Ștei		RO	Bihor County	46.533	22.450	7
+Stainforth		GB	England	53.600	-1.033	6
+Stratford		NZ	Taranaki Region	-39.338	174.284	6
+Stafford		AU	Queensland	-27.410	153.011	6
+Stockton Heath		GB	England	53.371	-2.574	6
+Strathalbyn		AU	South Australia	-35.260	138.892	6
+St Leonards		AU	New South Wales	-33.823	151.198	6
+Storvreta		SE	Uppsala	59.959	17.706	6
+Stene		BE	Flanders	51.204	2.913	6
+Strasburg		DE	Mecklenburg-Vorpommern	53.507	13.744	6
+Stolpen		DE	Saxony	51.049	14.079	6
+Staré Město		CZ	Prague	50.087	14.420	6
+Stulpicani		RO	Suceava	47.467	25.767	6
+Steilacoom		US	Washington	47.170	-122.603	6
+Studley		GB	England	52.270	-1.892	6
+Stra		IT	Veneto	45.411	12.014	6
+Stronie Śląskie		PL	Lower Silesia	50.296	16.874	6
+St Johns Park		AU	New South Wales	-33.883	150.902	6
+Stone Mountain		US	Georgia	33.808	-84.170	6
+Stone		GB	England	51.000	0.767	6
+Stone		GB	England	51.450	0.265	6
+Strellc i Epërm		XK	Gjakova	42.578	20.294	6
+Steinenbronn		DE	Baden-Wurttemberg	48.667	9.117	6
+Stadtoldendorf		DE	Lower Saxony	51.882	9.627	6
+Stavyshche		UA	Kyiv Oblast	49.392	30.191	6
+Strensall		GB	England	54.040	-1.035	6
+Starobesheve		UA	Donetsk	47.751	38.030	6
+Stewartville		US	Minnesota	43.856	-92.489	6
+Staraya Kulatka		RU	Ulyanovsk	52.729	47.621	6
+Stride Hill		CA	British Columbia	49.210	-122.964	6
+Strassen		LU	Luxembourg	49.621	6.073	6
+Stow		US	Massachusetts	42.437	-71.506	6
+Starobin		BY	Minsk	52.727	27.461	6
+St Leonards		GB	England	50.831	-1.844	6
+Staryi Krym		UA	Donetsk	47.161	37.488	6
+Strzelno		PL	Kujawsko-Pomorskie	52.628	18.172	6
+Stąporków		PL	Świętokrzyskie	51.138	20.572	6
+Steelton		US	Pennsylvania	40.235	-76.841	6
+St Francis Bay		ZA	Eastern Cape	-34.160	24.826	6
+Stavern		NO	Vestfold	59.000	10.033	6
+Stawell		AU	Victoria	-37.056	142.781	6
+Stănileşti		RO	Vaslui County	46.618	28.171	6
+Straldzha		BG	Yambol	42.600	26.683	6
+Sterlibashevo		RU	Bashkortostan Republic	53.438	55.257	6
+Stanford		ZA	Western Cape	-34.439	19.456	6
+Stockstadt am Rhein		DE	Hesse	49.809	8.473	6
+Stäfa		CH	Zurich	47.243	8.723	6
+Staroleushkovskaya		RU	Krasnodar Krai	45.987	39.760	6
+St. Michiel		CW		12.143	-68.995	6
+St. Paul		CA	Alberta	53.983	-111.285	6
+Strazhitsa		BG	Veliko Tarnovo	43.233	25.967	6
+St Andrews		AU	New South Wales	-34.022	150.830	6
+Strelka		RU	Krasnoyarsk Krai	58.073	93.034	6
+St George's Parish		BM	Saint Georgeʼs	32.372	-64.698	6
+Starokucherganovka		RU	Astrakhan Oblast	46.325	47.956	6
+Stavnsholt		DK	Capital Region	55.815	12.405	6
+Stolniceni-Prăjescu		RO	Iași County	47.199	26.748	6
+Stella		ZA	North West	-26.553	24.867	6
+Sterling		US	Alaska	60.537	-150.765	6
+Starobaltachevo		RU	Bashkortostan Republic	56.001	55.916	6
+Ştefăneşti-Sat		RO	Botoșani County	47.795	27.195	6
+Staryi Sambir		UA	Lviv	49.440	23.001	6
+Stepnoye		RU	Stavropol Kray	44.270	44.582	6
+Staraya Vichuga		RU	Ivanovo Oblast	57.268	41.879	6
+Stęszew		PL	Greater Poland	52.284	16.701	6
+St Lawrence		JE		49.216	-2.141	6
+Strathdale		AU	Victoria	-36.766	144.315	6
+Stepnoye Ozero		RU	Altai Krai	52.779	79.856	6
+Stochov		CZ	Central Bohemia	50.146	13.963	6
+St. Matthews		CA	Manitoba	49.890	-97.167	6
+Stonehouse		GB	Scotland	55.694	-3.988	6
+Stettler		CA	Alberta	52.317	-112.719	5
+Stanišić		RS	Vojvodina	45.939	19.167	5
+Stetten am Kalten Markt		DE	Baden-Wurttemberg	48.124	9.078	5
+Stroudsburg		US	Pennsylvania	40.987	-75.195	5
+Strelka		RU	Krasnodar Krai	45.206	37.286	5
+Stockum		DE	North Rhine-Westphalia	51.470	7.368	5
+Stansted Mountfitchet		GB	England	51.900	0.200	5
+St Ives		GB	England	50.209	-5.487	5
+Starý Plzenec		CZ	Plzeň Region	49.698	13.473	5
+Starke		US	Florida	29.944	-82.110	5
+Strawberry		US	California	37.897	-122.509	5
+Stanthorpe		AU	Queensland	-28.654	151.934	5
+Steyerberg		DE	Lower Saxony	52.568	9.023	5
+Stapleton		US	New York	40.626	-74.078	5
+Stokesdale		US	North Carolina	36.237	-79.979	5
+Staromykhailivka		UA	Donetsk	47.993	37.586	5
+St. Peter Parish		AG	Saint Philip Parish	17.085	-61.712	5
+Stara Synyava		UA	Khmelnytskyi	49.597	27.615	5
+Straja		RO	Suceava	47.917	25.550	5
+Struisbaai		ZA	Western Cape	-34.804	20.055	5
+Stühlingen		DE	Baden-Wurttemberg	47.746	8.448	5
+Stockheim		DE	Bavaria	50.306	11.282	5
+Strib		DK	South Denmark	55.540	9.767	5
+Strathfieldsaye		AU	Victoria	-36.807	144.355	5
+Strážnice		CZ	South Moravian	48.901	17.317	5
+Stryszawa		PL	Lesser Poland	49.713	19.522	5
+Stadtilm		DE	Thuringia	50.776	11.083	5
+Stanovoye		RU	Lipetsk Oblast	52.761	38.344	5
+Starozhilovo		RU	Ryazan Oblast	54.233	39.909	5
+Stansbury park		US	Utah	40.638	-112.296	5
+Stornara		IT	Apulia	41.287	15.770	5
+Stolbovaya		RU	Moscow Oblast	55.250	37.492	5
+Strzałkowo		PL	Greater Poland	52.307	17.818	5
+Starokozache		UA	Odesa	46.336	29.989	5
+Stâlpeni		RO	Arges	45.050	24.967	5
+Strzyża		PL	Pomerania	54.386	18.586	5
+Stari Kuty		UA	Ivano-Frankivsk	48.279	25.163	5
+Starocherkasskaya		RU	Rostov	47.241	40.042	5
+Stara Vyzhivka		UA	Volyn	51.437	24.440	5
+Staplehurst		GB	England	51.161	0.552	5
+Staroaleyskoye		RU	Altai Krai	51.008	81.995	5
+Staunton		US	Illinois	39.012	-89.791	5
+Šturlić		BA	Federation of B&H	45.064	15.778	5
+Stepanivka		UA	Sumy	50.948	34.613	5
+Stift Quernheim		DE	North Rhine-Westphalia	52.243	8.627	5
+Star’		RU	Bryansk Oblast	53.624	34.152	5
+Stornarella		IT	Apulia	41.256	15.730	5
+Stafford Springs		US	Connecticut	41.954	-72.302	5
+Strejnicu		RO	Prahova	44.917	25.951	5
+St. Moritz		CH	Grisons	46.499	9.843	5
+Stone Park		US	Illinois	41.906	-87.884	5
+Stepnyak		KZ	Aqmola	52.835	70.789	5
+Stylída		GR	Central Greece	38.917	22.617	5
+Stadtkern		DE	Lower Saxony	52.263	10.521	5
+Sternberg		DE	Mecklenburg-Vorpommern	53.712	11.827	5
+Strachocin-Wojnów		PL	Lower Silesia	51.105	17.151	5
+Steytlerville		ZA	Eastern Cape	-33.333	24.345	5
+St James		AU	Western Australia	-32.000	115.910	5
+St Albans Park		AU	Victoria	-38.188	144.392	5
+Strelitsa		RU	Voronezh Oblast	51.605	38.906	5
+Stokesley		GB	England	54.470	-1.193	5
+Steinach		DE	Thuringia	50.431	11.159	5
+Stanislav		UA	Kherson	46.573	32.148	5
+Studina		RO	Olt	43.967	24.417	5
+Stantsionno-Oyashinskiy		RU	Novosibirsk Oblast	55.466	83.825	5
+Stănişeşti		RO	Bacău County	46.433	27.300	5
+Strambino		IT	Piedmont	45.380	7.890	5
+Steinhöfel		DE	Brandenburg	52.400	14.167	5
+Stadt Winterthur (Kreis 1) / Lind		CH	Zurich	47.506	8.734	5
+Starobachaty		RU	Kuzbass	54.242	86.207	5
+Strelcha		BG	Pazardzhik	42.500	24.317	5
+Stoeneşti		RO	Arges	45.250	25.167	5
+Stigliano		IT	Basilicate	40.402	16.230	5
+Strà-Montanara-Pieve		IT	Veneto	45.424	11.157	5
+Stramproy		NL	Limburg	51.194	5.719	5
+Strunga		RO	Iași County	47.167	26.983	5
+Stadtlauringen		DE	Bavaria	50.187	10.362	4
+Stegen		DE	Baden-Wurttemberg	47.983	7.967	4
+Stizhkivske		UA	Donetsk	48.119	38.467	4
+Stansstad		CH	Nidwalden	46.977	8.336	4
+Steißlingen		DE	Baden-Wurttemberg	47.800	8.933	4
+Staraya		RU	Leningradskaya Oblast'	59.927	30.628	4
+Stadecken-Elsheim		DE	Rheinland-Pfalz	49.912	8.125	4
+Stupari		BA		44.314	18.684	4
+Stepnohirsk		UA	Zaporizhzhia	47.590	35.364	4
+St. Stephen		CA	New Brunswick	45.180	-67.295	4
+Strátos		GR	West Greece	38.667	21.315	4
+Starosubkhangulovo		RU	Bashkortostan Republic	53.104	57.429	4
+Strengelbach		CH	Aargau	47.279	7.929	4
+Strijpen		BE	Flanders	50.868	3.788	4
+Stjepan-Polje		BA	Federation of B&H	44.716	18.258	4
+Stafford		US	Virginia	38.422	-77.408	4
+Stoileşti		RO	Vâlcea County	44.900	24.383	4
+Stowe		US	Vermont	44.465	-72.685	4
+Strasswalchen		AT	Salzburg	47.979	13.255	4
+Stretton		AU	Queensland	-27.622	153.066	4
+Strmec		HR	Zagreb County	45.817	15.790	4
+Strehla		DE	Saxony	51.352	13.227	4
+Stoke Poges		GB	England	51.544	-0.589	4
+Strážske		SK	Košice Region	48.873	21.837	4
+Steeton		GB	England	53.883	-1.950	4
+Stockton		AU	New South Wales	-32.909	151.784	4
+Strathern		NZ	Southland	-46.428	168.360	4
+Ştefăneştii de Jos		RO	Ilfov	44.533	26.200	4
+Stanmore		GB	England	51.617	-0.317	4
+Stonewall		CA	Manitoba	50.134	-97.327	4
+Steenvoorde		FR	Hauts-de-France	50.810	2.582	4
+Stuart Park		AU	Northern Territory	-12.449	130.842	4
+Strâmtura		RO	Maramureş	47.783	24.133	4
+St. Louis Heights		US	Hawaii	21.298	-157.804	4
+Старо Нагоричане	Staro Nagorichane	MK	Staro Nagorichane	42.198	21.829	4
+Starodubskoye		RU	Stavropol Kray	44.563	44.015	4
+Stepan		UA	Rivne Oblast	51.133	26.306	4
+Staraya Poltavka		RU	Volgograd Oblast	50.477	46.483	4
+Starotimoshkino		RU	Ulyanovsk	53.719	47.531	4
+Stokenchurch		GB	England	51.658	-0.897	4
+Străoane		RO	Vrancea	45.933	27.050	4
+St Agnes		AU	South Australia	-34.831	138.711	4
+Štiavnik		SK	Žilina Region	49.238	18.467	4
+Stilwell		US	Oklahoma	35.815	-94.629	4
+Stellarton		CA	Nova Scotia	45.559	-62.661	4
+Stadl-Traun		AT	Upper Austria	48.080	13.861	4
+Stresa		IT	Piedmont	45.882	8.538	4
+Stalham		GB	England	52.771	1.518	4
+Strijp		NL	South Holland	52.031	4.301	4
+Strzebiń		PL	Silesia	50.616	18.898	4
+St Martin		JE	St Martîn	49.220	-2.051	4
+Steinach		DE	Baden-Wurttemberg	48.300	8.050	4
+Stock Island		US	Florida	24.567	-81.738	4
+Stabio		CH	Ticino	45.848	8.936	4
+Strathmore Park		NZ	Wellington Region	-41.329	174.820	4
+Stützengrün		DE	Saxony	50.533	12.533	4
+Strizhi		RU	Kirov Oblast	58.465	49.261	4
+Steinwiesen		DE	Bavaria	50.294	11.463	4
+Stoeneşti		RO	Vâlcea County	45.117	24.167	4
+Strafford		US	New Hampshire	43.327	-71.184	4
+Strongoli		IT	Calabria	39.266	17.054	4
+Stăncuţa		RO	Brăila County	44.900	27.833	4
+Staryy Urukh		RU	Kabardino-Balkariya Republic	43.340	44.019	4
+Stege		DK	Zealand	54.987	12.285	4
+Strání		CZ	Zlín	48.902	17.707	4
+Stoney Stanton		GB	England	52.548	-1.279	4
+Stolnici		RO	Arges	44.567	24.783	4
+Staryi Saltiv		UA	Kharkiv	50.072	36.785	4
+Stráž pod Ralskem		CZ	Liberec Region	50.703	14.801	4
+Steinhöring		DE	Bavaria	48.087	12.031	4
+Stolwijk		NL	South Holland	51.972	4.774	4
+Stokkem		BE	Flanders	51.023	5.745	4
+Stevoort		BE	Flanders	50.919	5.253	4
+Staffelfelden		FR	Grand Est	47.826	7.252	4
+Stratfield Mortimer		GB	England	51.373	-1.035	4
+Steyl		NL	Limburg	51.332	6.119	4
+Stowe		US	Pennsylvania	40.253	-75.677	4
+Strömsund		SE	Jämtland	63.852	15.556	4
+Strömsund	Stroemsund	SE	Jämtland	63.852	15.556	4
+Stanley		US	North Carolina	35.359	-81.097	4
+Stanford		US	Kentucky	37.531	-84.662	4
+St. Veiter Vorstadt		AT	Carinthia	46.632	14.306	4
+Stavrós		GR	Central Macedonia	40.665	23.700	4
+Store Heddinge		DK	Zealand	55.310	12.389	4
+Ştefăneşti		RO	Vâlcea County	44.617	24.250	4
+Stilling		DK	Central Jutland	56.062	9.988	4
+Stolbishchi		RU	Tatarstan Republic	55.647	49.216	4
+Storobăneasa		RO	Teleorman County	43.883	25.450	4
+Stamperland		GB	Scotland	55.795	-4.273	4
+Steierdorf		RO	Caraș-Severin County	45.064	21.852	4
+Strowan		NZ	Canterbury	-43.510	172.606	4
+Štrba		SK	Prešov Region	49.059	20.080	4
+Stanari		BA	Srpska	44.745	17.827	4
+Stenhamra		SE	Stockholm	59.334	17.688	4
+Stara Kresna		BG	Blagoevgrad	41.800	23.183	4
+Stanley		US	Wisconsin	44.960	-90.937	4
+Stadtsteinach		DE	Bavaria	50.164	11.503	4
+Štěpánov		CZ	Olomouc Region	49.684	17.220	4
+Staropesterevo		RU	Kuzbass	54.500	86.409	4
+Starovirivka		UA	Kharkiv	49.555	35.748	4
+Strathfield South		AU	New South Wales	-33.893	151.083	4
+Stod		CZ	Plzeň Region	49.639	13.165	4
+Stamford Bridge		GB	England	53.989	-0.915	4
+Steinbach		DE	Bavaria	50.153	11.651	4
+Stavtrup		DK	Central Jutland	56.131	10.120	4
+Sturminster Newton		GB	England	50.927	-2.305	4
+Stromberg		DE	Rheinland-Pfalz	49.944	7.773	4
+Steendorp		BE	Flanders	51.127	4.270	3
+Storvorde		DK	North Denmark	57.004	10.101	3
+Stulovo		RU	Kirov Oblast	58.722	50.144	3
+Stammham		DE	Bavaria	48.296	11.870	3
+Štramberk		CZ	Moravian-Silesian Region	49.592	18.117	3
+Stauchitz		DE	Saxony	51.243	13.214	3
+Story City		US	Iowa	42.187	-93.596	3
+Standon		GB	England	52.917	-2.283	3
+Stari Bohorodchany		UA	Ivano-Frankivsk	48.829	24.526	3
+Steinigtwolmsdorf		DE	Saxony	51.063	14.345	3
+Strumień		PL	Silesia	49.921	18.766	3
+Stanhope		US	New Jersey	40.903	-74.709	3
+Strejeşti		RO	Olt	44.533	24.267	3
+Stari Banovci		RS	Vojvodina	44.984	20.284	3
+Ştefan cel Mare		RO	Neamț County	46.985	26.511	3
+Stillwater Lake		CA	Nova Scotia	44.699	-63.835	3
+Staromlynivka		UA	Donetsk	47.697	36.827	3
+Ştefan cel Mare		RO	Vaslui County	46.717	27.629	3
+Stokmarknes		NO	Nordland	68.565	14.911	3
+Stamullin		IE	Leinster	53.629	-6.268	3
+Stebliv		UA	Cherkasy	49.402	31.096	3
+Star Dojran		MK	Dojran	41.187	22.719	3
+Straßkirchen		DE	Bavaria	48.831	12.721	3
+St. Philip Parish		AG	Saint Philip Parish	17.054	-61.727	3
+Staroye Drozhzhanoye		RU	Tatarstan Republic	54.724	47.557	3
+Stotternheim		DE	Thuringia	51.055	11.042	3
+Strogonovka		UA	Crimea	44.950	34.179	3
+Straconka		PL	Silesia	49.797	19.095	3
+Steenwerck		FR	Hauts-de-France	50.702	2.778	3
+Štěpánov		CZ	Olomouc Region	50.162	16.917	3
+St-Jean-Port-Joli		CA	Quebec	47.214	-70.270	3
+Stryków		PL	Łódź Voivodeship	51.902	19.605	3
+Starychi		UA	Lviv	49.980	23.558	3
+Střelice		CZ	South Moravian	49.152	16.504	3
+Stratton		AU	Western Australia	-31.868	116.041	3
+Stăuceni		RO	Botoșani County	47.717	26.750	3
+St. George		CA	Ontario	43.245	-80.251	3
+Strabychovo		UA	Zakarpattia	48.390	22.549	3
+Ștefan cel Mare		RO	Călărași County	44.426	27.646	3
+St. Agathen und Perau		AT	Carinthia	46.606	13.856	3
+Steckborn		CH	Thurgau	47.667	8.983	3
+Stăneşti		RO	Giurgiu County	43.917	25.833	3
+Stein am Rhein		CH	Schaffhausen	47.659	8.860	3
+Stromberg		DE	Rheinland-Pfalz	50.458	7.600	3
+Staig		DE	Baden-Wurttemberg	48.300	9.991	3
+Stodolishche		RU	Smolensk Oblast	54.186	32.649	3
+Staroutkinsk		RU	Sverdlovsk Oblast	57.230	59.335	3
+Stâlpu		RO	Buzău County	45.083	26.717	3
+Štěpánkovice		CZ	Moravian-Silesian Region	49.957	18.037	3
+Stadt Winterthur (Kreis 1) / Neuwiesen		CH	Zurich	47.502	8.716	3
+Stegeslag		NL	Gelderland	51.942	6.062	3
+Strobl		AT	Salzburg	47.717	13.483	3
+Starza Vecchia		IT	Campania	40.890	14.401	3
+Strathcona Park		CA	Ontario	44.255	-76.524	3
+Stimpfach		DE	Baden-Wurttemberg	49.061	10.093	3
+St George		AU	Queensland	-27.948	148.610	3
+St Peters		AU	South Australia	-34.905	138.623	3
+Stenay		FR	Grand Est	49.495	5.186	3
+St Ives Chase		AU	New South Wales	-33.704	151.165	3
+Stiava		IT	Tuscany	43.897	10.318	3
+Starodzhereliyevskaya		RU	Krasnodar Krai	45.476	38.297	3
+Stara Wieś		PL	Subcarpathia	49.715	22.004	3
+St Kilda West		AU	Victoria	-37.860	144.971	3
+Staropavlovskaya		RU	Stavropol Kray	43.849	43.633	3
+Steyregg		AT	Upper Austria	48.285	14.370	3
+Stephansposching		DE	Bavaria	48.817	12.800	3
+Stetseva		UA	Ivano-Frankivsk	48.526	25.574	3
+Stroeşti		RO	Vâlcea County	45.083	23.900	3
+Staatsliedenkwartier		NL	Gelderland	52.200	5.977	3
+Stadsfenne		NL	Friesland	53.040	5.678	3
+Stara Nekrasivka		UA	Odesa	45.337	28.923	3
+Stejari		RO	Gorj County	44.767	23.683	3
+Steinen		CH	Schwyz	47.050	8.612	3
+Stadt Winterthur (Kreis 1) / Heiligberg		CH	Zurich	47.494	8.723	3
+St Mary's Bay		GB	England	51.010	0.977	3
+Staňkov		CZ	Plzeň Region	49.553	13.070	3
+Stoicăneşti		RO	Olt	44.183	24.633	3
+Steynton		GB	Wales	51.729	-5.017	3
+Stará Ves nad Ondřejnicí		CZ	Moravian-Silesian Region	49.728	18.189	3
+Stazione-Fornola		IT	Liguria	44.130	9.892	3
+Stamford		US	Texas	32.945	-99.803	3
+Steinbrunn		AT	Burgenland	47.833	16.417	3
+St. George		CA	Manitoba	49.848	-97.106	3
+Stoumont		BE	Wallonia	50.407	5.808	3
+Stranda		NO	Møre og Romsdal	62.309	6.937	3
+Stella		IT	The Marches	42.887	13.809	3
+Straszyn		PL	Pomerania	54.272	18.581	3
+Sturgeon Creek		CA	Manitoba	49.887	-97.292	3
+Steinach		DE	Bavaria	48.954	12.607	3
+Stallavena-Lugo		IT	Veneto	45.563	10.997	3
+Stanton		US	Texas	32.129	-101.788	3
+Steenhuffel		BE	Flanders	50.995	4.268	3
+Steinmauern		DE	Baden-Wurttemberg	48.901	8.197	3
+Strasburg		US	Pennsylvania	39.983	-76.184	3
+Stamáta		GR	Attica	38.125	23.880	3
+Stróża		PL	Lesser Poland	49.796	19.924	3
+Strančice		CZ	Central Bohemia	49.948	14.677	3
+Straßlach-Dingharting		DE	Bavaria	48.005	11.514	3
+Stubline		RS	Central Serbia	44.575	20.135	3
+Stanivtsi		UA	Chernivtsi	48.083	26.067	3
+Šťáhlavy		CZ	Plzeň Region	49.676	13.504	3
+Ste. Anne		CA	Manitoba	49.670	-96.650	3
+Staples		US	Minnesota	46.356	-94.792	3
+Stettlen		CH	Bern	46.958	7.525	3
+Stare Selo		UA	Rivne Oblast	51.613	27.131	3
+Stobreč		HR	Split-Dalmatia	43.502	16.522	3
+Steinheim		DE	Bavaria	48.015	10.161	3
+Stirling		AU	South Australia	-35.002	138.720	3
+Stanstead		CA	Quebec	45.015	-72.091	3
+Ştiubieni		RO	Botoșani County	47.967	26.783	3
+Strellc i Ulët		XK	Gjakova	42.581	20.316	3
+St Helena		AU	Victoria	-37.690	145.123	3
+Steinach am Brenner		AT	Tyrol	47.083	11.467	3
+Stora Höga		SE	Västra Götaland	58.017	11.833	3
+Stora Höga	Stora Hoega	SE	Västra Götaland	58.017	11.833	3
+Stanislavchyk		UA	Vinnytsia	48.969	28.105	3
+Steingaden		DE	Bavaria	47.700	10.867	3
+Strathmore		US	California	36.146	-119.061	3
+St. Georges Basin		AU	New South Wales	-35.090	150.598	3
+Sternenfels		DE	Baden-Wurttemberg	49.051	8.851	3
+Stoina		RO	Gorj County	44.683	23.633	3
+Stepojevac		RS	Central Serbia	44.513	20.295	3
+Stroud		US	Oklahoma	35.749	-96.658	3
+Staryy Nadym		RU	Yamalo-Nenets	65.612	72.684	3
+Stigler		US	Oklahoma	35.254	-95.123	3
+Stremţ		RO	Alba County	46.217	23.633	3
+Straßberg		DE	Baden-Wurttemberg	48.178	9.091	3
+Struppen		DE	Saxony	50.933	14.017	3
+Staškov		SK	Žilina Region	49.421	18.687	3
+St Marys		AU	South Australia	-35.004	138.580	3
+Stegersbach		AT	Burgenland	47.167	16.167	3
+Stepantsevo		RU	Vladimir Oblast	56.131	41.703	3
+Stará Bystrica		SK	Žilina Region	49.347	18.949	3
+Steinhagen		DE	Mecklenburg-Vorpommern	54.226	12.989	3
+Stroine		UA	Zakarpattia	48.524	23.038	3
+Strassengel		AT	Styria	47.116	15.333	3
+Strettoia		IT	Tuscany	43.990	10.194	3
+Stanley		US	North Dakota	48.317	-102.390	3
+Stoczek Łukowski		PL	Lublin	51.961	21.971	3
+State Line		US	Pennsylvania	39.725	-77.724	3
+Strøby Egede		DK	Zealand	55.414	12.245	3
+Stadtlengsfeld		DE	Thuringia	50.783	10.129	3
+Strasburg		US	Ohio	40.595	-81.527	3
+Stanton		US	Kentucky	37.846	-83.858	3
+Stanghella		IT	Veneto	45.135	11.757	3
+Stueng Chhay		KH	Koh Kong	10.942	103.797	3
+Stăneşti		RO	Gorj County	45.117	23.250	3
+St. Peter's		CA	Nova Scotia	45.657	-60.874	3
+Ştefan cel Mare		RO	Arges	44.493	25.244	3
+Strugari		RO	Bacău County	46.533	26.717	3
+Statham		US	Georgia	33.965	-83.597	3
+Stammbach		DE	Bavaria	50.146	11.691	3
+Storozhnytsia		UA	Zakarpattia	48.604	22.233	3
+Strathearn		CA	Alberta	53.534	-113.463	3
+Stirling North		AU	South Australia	-32.480	137.838	3
+Stocksfield		GB	England	54.940	-1.904	3
+Strahoninec		HR	Međimurje	46.369	16.415	3
+Stara Zburivka		UA	Kherson	46.472	32.424	3
+Stratton		GB	England	51.734	-1.980	3
+Staggia		IT	Tuscany	43.422	11.184	3
+Stoholm		DK	Central Jutland	56.485	9.146	3
+Stoeneşti		RO	Giurgiu County	44.144	25.895	3
+Steinwenden		DE	Rheinland-Pfalz	49.457	7.527	3
+Sterling		US	Georgia	31.272	-81.561	3
+Stockvik		SE	Västernorrland	62.337	17.366	3
+Stadbroek		NL	Limburg	51.002	5.877	3
+Strymonikó		GR	Central Macedonia	41.041	23.315	3
+Strandby		DK	North Denmark	57.492	10.496	3
+Stratford		AU	Victoria	-37.963	147.083	3
+Stambruges		BE	Wallonia	50.509	3.716	3
+Steimbke		DE	Lower Saxony	52.655	9.391	3
+Stein		CH	Aargau	47.544	7.953	3
+Stari Broskivtsi		UA	Chernivtsi	48.239	25.747	3
+Staryi Bilous		UA	Chernihiv Oblast	51.492	31.212	3
+Štítná nad Vláří-Popov		CZ	Zlín	49.069	17.983	2
+Stromness		GB	Scotland	58.965	-3.296	2
+Stavrós		GR	Central Greece	38.896	22.371	2
+Stallion Springs		US	California	35.089	-118.643	2
+Strömma		SE	Stockholm	59.283	18.533	2
+Strömma	Stroemma	SE	Stockholm	59.283	18.533	2
+Ştefan Vodă		RO	Călărași County	44.329	27.326	2
+Stefanaconi		IT	Calabria	38.678	16.124	2
+Studená		CZ	South Bohemian Region	49.185	15.287	2
+Sterlington		US	Louisiana	32.696	-92.086	2
+Stilton		GB	England	52.488	-0.289	2
+Strasburg		US	Colorado	39.738	-104.323	2
+Stazione		IT	The Marches	43.500	13.151	2
+Strašice		CZ	Plzeň Region	49.736	13.758	2
+Stráž nad Nisou		CZ	Liberec Region	50.791	15.027	2
+Stravaj		AL	Elbasan County	41.005	20.423	2
+Staufen		CH	Aargau	47.382	8.167	2
+Stawiski		PL	Podlasie	53.380	22.155	2
+Stange		NO	Innlandet	60.718	11.194	2
+Stroiești		RO	Suceava	47.617	26.133	2
+Starý Jičín		CZ	Moravian-Silesian Region	49.577	17.962	2
+Stoneridge		CA	Nova Scotia	44.634	-63.633	2
+Stalbridge		GB	England	50.958	-2.375	2
+Stara Zhadova		UA	Chernivtsi	48.200	25.517	2
+Stoeneşti		RO	Olt	44.117	24.500	2
+Storo		IT	Trentino-Alto Adige	45.849	10.580	2
+Stonybrook		US	Pennsylvania	39.987	-76.644	2
+Stancea		RO	Călărași County	44.137	26.812	2
+Stormstown		US	Pennsylvania	40.793	-78.017	2
+Ştefeşti		RO	Prahova	45.231	25.904	2
+Strafford		US	Missouri	37.268	-93.117	2
+Stia		IT	Tuscany	43.799	11.709	2
+Stroncone		IT	Umbria	42.512	12.648	2
+Stakčín		SK	Prešov Region	49.002	22.230	2
+Stoneville		AU	Western Australia	-31.878	116.171	2
+Stockbridge		US	Massachusetts	42.288	-73.320	2
+Sternatia		IT	Apulia	40.220	18.227	2
+Stampriet		NA	Hardap Region	-24.345	18.405	2
+Stewartstown		US	Pennsylvania	39.754	-76.591	2
+Steinfeld		DE	Bavaria	49.953	9.669	2
+Stejaru		RO	Tulcea County	44.767	28.550	2
+Starcevica		BA	Srpska	44.757	17.212	2
+Sterling		US	Kansas	38.210	-98.207	2
+Star Valley		US	Arizona	34.255	-111.258	2
+Stamsried		DE	Bavaria	49.268	12.531	2
+Štore		SI	Municipality of Štore	46.221	15.314	2
+Stanowice		PL	Silesia	50.130	18.671	2
+Sturbridge		US	Massachusetts	42.108	-72.079	2
+Storvik		SE	Västerbotten	65.150	20.733	2
+Steinabrückl		AT	Lower Austria	47.871	16.203	2
+Steinabrückl	Steinabrueckl	AT	Lower Austria	47.871	16.203	2
+Stejaru		RO	Teleorman County	44.183	24.883	2
+Starigrad		HR	Koprivnica-Križevci	46.137	16.805	2
+Strömsnäsbruk		SE	Kronoberg	56.550	13.717	2
+Strömsnäsbruk	Stroemsnaesbruk	SE	Kronoberg	56.550	13.717	2
+Staraya Toropa		RU	Tver Oblast	56.280	31.670	2
+Steblivka		UA	Zakarpattia	48.090	23.424	2
+Sturefors		SE	Östergötland	58.333	15.733	2
+Stari Troyany		UA	Odesa	45.673	29.179	2
+Steinfort		LU	Capellen	49.661	5.919	2
+Storfors		SE	Värmland	59.532	14.272	2
+Staříč		CZ	Moravian-Silesian Region	49.686	18.273	2
+Stanley		FK		-51.694	-57.857	2
+Stadt Winterthur (Kreis 1) / Tössfeld		CH	Zurich	47.493	8.715	2
+Stadt Winterthur (Kreis 1) / Tössfeld	Stadt Winterthur (Kreis 1) / Toessfeld	CH	Zurich	47.493	8.715	2
+Stubbekøbing		DK	Zealand	54.889	12.041	2
+Stayky		UA	Kyiv Oblast	50.078	30.904	2
+Stăniţa		RO	Neamț County	47.017	27.100	2
+Storvik		SE	Gävleborg	60.583	16.533	2
+Stanisławów		PL	Mazovia	52.289	21.548	2
+Stężyca		PL	Pomerania	54.206	17.956	2
+Styla		UA	Donetsk	47.696	37.846	2
+Storuman		SE	Västerbotten	65.096	17.117	2
+Štitar		RS	Central Serbia	44.794	19.595	2
+Stige		DK	South Denmark	55.439	10.409	2
+Star City		US	Arkansas	33.943	-91.843	2
+Staré Nechanice		CZ	Hradec Králové Region	50.243	15.618	2
+Stavchany		UA	Chernivtsi	48.511	25.679	2
+Stanisław Dolny		PL	Lesser Poland	49.905	19.653	2
+Staroźreby		PL	Mazovia	52.633	19.985	2
+Strada in Chianti		IT	Tuscany	43.659	11.297	2
+Stojakovo		MK	Bogdanci	41.156	22.578	2
+Stasi		UA	Poltava	49.746	34.570	2
+Stare Selo		UA	Lviv	49.708	24.193	2
+Stirling		AU	Australian Capital Territory	-35.350	149.049	2
+Stroeder		AR	Buenos Aires	-40.186	-62.620	2
+Steeple Claydon		GB	England	51.936	-0.983	2
+Stans		AT	Tyrol	47.367	11.717	2
+Stalnivtsi		UA	Chernivtsi	48.304	26.553	2
+Steele		US	Missouri	36.084	-89.829	2
+Stryszów		PL	Lesser Poland	49.826	19.618	2
+Stare Kurowo		PL	Lubusz	52.857	15.677	2
+Stara Ushytsya		UA	Khmelnytskyi	48.594	27.075	2
+Strilecha		UA	Kharkiv	50.301	36.399	2
+Stanford in the Vale		GB	England	51.640	-1.507	2
+Stonewall		US	Louisiana	32.282	-93.824	2
+Ştefan cel Mare		RO	Olt	43.811	24.220	2
+Starup		DK	South Denmark	55.241	9.535	2
+Stompetoren		NL	North Holland	52.613	4.821	2
+Stanfield		US	Oregon	45.780	-119.217	2
+Stare Selo		UA	Sumy	50.826	34.809	2
+Staré Hradiště		CZ	Pardubice Region	50.065	15.779	2
+Strait Shores		CA	New Brunswick	46.090	-64.076	2
+Straszydle		PL	Subcarpathia	49.900	21.981	2
+Stratford		US	Texas	36.336	-102.072	2
+Striletskyy Kut		UA	Chernivtsi	48.332	25.820	2
+Stepnica		PL	West Pomerania	53.652	14.626	2
+Striukove		UA	Odesa	47.374	30.576	2
+Stamate		RO	Suceava	47.606	26.517	2
+St. Anthony		CA	Newfoundland and Labrador	51.370	-55.597	2
+Stokrooie		BE	Flanders	50.966	5.281	2
+St Helens		AU	Tasmania	-41.320	148.239	2
+Strassham		AT	Upper Austria	48.283	14.145	2
+Stow on the Wold		GB	England	51.930	-1.724	2
+Staryy Vovchynets		UA	Chernivtsi	48.005	25.933	2
+Stirling		CA	Ontario	44.300	-77.549	2
+Strizivojna		HR	County of Osijek-Baranja	45.226	18.424	2
+Stará Paka		CZ	Hradec Králové Region	50.510	15.494	2
+Sturt		AU	South Australia	-35.023	138.555	2
+Stazzano		IT	Piedmont	44.727	8.868	2
+Stone		GB	England	51.802	-0.870	2
+Star City		US	West Virginia	39.658	-79.986	2
+Stein an der Donau		AT	Lower Austria	48.402	15.581	2
+Stepantsi		UA	Cherkasy	49.704	31.297	2
+Stoke-sub-Hamdon		GB	England	50.954	-2.750	2
+Staraya Ladoga		RU	Leningradskaya Oblast'	59.999	32.294	2
+Stenkullen		SE	Västra Götaland	57.795	12.317	2
+Stormsrivier		ZA	Eastern Cape	-33.970	23.882	2
+Strzegowo		PL	Mazovia	52.894	20.285	2
+Studzionka		PL	Silesia	49.962	18.773	2
+Stepanovićevo		RS	Vojvodina	45.414	19.700	2
+Steinfeld		DE	Rheinland-Pfalz	49.048	8.037	2
+Straža		SI	Municipality of Straža	45.781	15.076	2
+Stepekolk		NL	North Brabant	51.455	5.613	2
+Stajićevo		RS	Vojvodina	45.295	20.458	2
+Steeleville		US	Illinois	38.007	-89.658	2
+Stevenson		US	Alabama	34.869	-85.839	2
+Strathcona Park		CA	Alberta	51.047	-114.175	2
+Stegna		PL	Pomerania	54.327	19.113	2
+Stefanovíkeio		GR	Thessaly	39.464	22.742	2
+Stoneyburn		GB	Scotland	55.844	-3.639	2
+Storå		SE	Örebro	59.714	15.132	2
+Straußfurt		DE	Thuringia	51.167	10.983	2
+St. Jacobs		CA	Ontario	43.532	-80.557	2
+Stazione		IT	Tuscany	43.915	11.014	2
+Strathblane		GB	Scotland	55.986	-4.307	2
+St Just		GB	England	50.124	-5.681	2
+Stödtlen		DE	Baden-Wurttemberg	49.000	10.300	2
+Steenderen		NL	Gelderland	52.064	6.188	2
+Stigtomta		SE	Södermanland	58.800	16.783	2
+Stari Žednik		RS	Vojvodina	45.949	19.630	2
+Stienta		IT	Veneto	44.940	11.544	2
+Stångby		SE	Skåne	55.750	13.198	2
+St. Jean-Pla-de-Corts		FR	Occitanie	42.511	2.791	2
+Stanwick		GB	England	52.332	-0.563	2
+Stephens City		US	Virginia	39.083	-78.218	2
+Steinbourg		FR	Grand Est	48.770	7.414	2
+Stepne		UA	Poltava	49.566	34.807	2
+Standdaarbuiten		NL	North Brabant	51.613	4.514	2
+Strekov		SK	Nitra Region	47.904	18.417	2
+Stevensville		US	Montana	46.510	-114.093	2
+Stari Grad		HR	Split-Dalmatia	43.184	16.598	2
+Stewart Manor		US	New York	40.719	-73.688	2
+Sturgis		US	Kentucky	37.547	-87.984	2
+Stari Grad		HR	Zadar	44.430	15.062	2
+Stenlille		DK	Zealand	55.539	11.591	2
+Stepanhorod		UA	Rivne Oblast	51.632	26.177	2
+Stainz		AT	Styria	46.894	15.267	2
+Stoenești		RO	Giurgiu County	44.486	25.712	2
+Strejeștii de Sus		RO	Olt	44.544	24.228	2
+Stężyca		PL	Lublin	51.582	21.771	2
+Stymfalía		GR	Peloponnese	37.872	22.469	2
+Stolniceni		RO	Vâlcea County	45.039	24.306	2
+Stumm		AT	Tyrol	47.291	11.888	2
+Štíty		CZ	Olomouc Region	49.961	16.766	2
+Stattersdorf		AT	Lower Austria	48.183	15.633	2
+Stilo		IT	Calabria	38.476	16.467	2
+Stari Mikanovci		HR	Vukovar-Srijem	45.287	18.559	2
+Strumok		UA	Odesa	45.724	29.441	2
+Steinsel		LU	Luxembourg	49.677	6.124	2
+Stagecoach		US	Nevada	39.374	-119.374	2
+Stepove		UA	Mykolaiv	47.189	31.517	2
+Steinhauer		CA	Alberta	53.462	-113.510	2
+Stockton		US	Missouri	37.699	-93.796	2
+Stinnett		US	Texas	35.827	-101.443	2
+Stötten am Auerberg		DE	Bavaria	47.739	10.689	2
+Stan’kava		BY	Minsk	53.629	27.229	2
+Steenhuize-Wijnhuize		BE	Flanders	50.840	3.888	2
+Stony Point		US	Michigan	42.497	-85.427	2
+Stöttwang		DE	Bavaria	47.883	10.717	2
+Stepanivka		UA	Odesa	46.795	29.987	2
+Steinweiler		DE	Rheinland-Pfalz	49.121	8.141	2
+Steina		DE	Saxony	51.200	14.050	2
+Staryi Chortoryisk		UA	Volyn	51.225	25.879	2
+Stewkley		GB	England	51.927	-0.764	2
+Stare Pole		PL	Pomerania	54.057	19.209	2
+Stelnica		RO	Ialomița County	44.417	27.883	2
+Sturno		IT	Campania	41.022	15.112	2
+Stara Tsarychanka		UA	Odesa	46.289	29.867	2
+Stretham		GB	England	52.347	0.219	2
+Strimnica		MK	Zhelino	41.967	21.036	2
+Stenstorp		SE	Västra Götaland	58.273	13.715	2
+Ştiuca		RO	Timiș County	45.571	21.977	2
+St. Vital Perimeter South		CA	Manitoba	49.782	-97.094	2
+Stare Juchy		PL	Warmia-Masuria	53.922	22.174	2
+Stobykhivka		UA	Volyn	51.373	24.982	2
+Stainach		AT	Styria	47.533	14.109	2
+St-André		CA	New Brunswick	47.101	-67.759	2
+Stockton		US	Illinois	42.350	-90.007	2
+Stavsnäs		SE	Stockholm	59.283	18.683	2
+Stavsnäs	Stavsnaes	SE	Stockholm	59.283	18.683	2
+Strzyżowice		PL	Silesia	50.387	19.080	2
+Staad		DE	Baden-Wurttemberg	47.681	9.208	2
+Staletti		IT	Calabria	38.764	16.539	2
+Starksboro		US	Vermont	44.227	-73.057	2
+Stubičke Toplice		HR	Krapina-Zagorje	45.976	15.932	2
+Stewartville		US	Alabama	33.079	-86.244	2
+Stonewood		US	West Virginia	39.251	-80.312	2
+Stoke Prior		GB	England	52.300	-2.080	2
+Štvrtok na Ostrove		SK	Trnava Region	48.099	17.354	2
+Stowell		US	Texas	29.790	-94.383	2
+Stabbia		IT	Tuscany	43.783	10.835	2
+Studienka		SK	Bratislava Region	48.526	17.137	2
+Strandhill		IE	Connacht	54.272	-8.593	2
+Stonava		CZ	Moravian-Silesian Region	49.817	18.525	2
+Stoßdorf		DE	North Rhine-Westphalia	50.782	7.251	2
+Stiefenhofen		DE	Bavaria	47.593	10.004	2
+Starcross		GB	England	50.627	-3.448	2
+St. Norbert		CA	Manitoba	49.766	-97.146	2
+Studenec		CZ	Liberec Region	50.553	15.549	2
+Stadt Wehlen		DE	Saxony	50.958	14.031	2
+Stillwater		US	New York	42.938	-73.653	2
+Stavchany		UA	Chernivtsi	48.390	26.403	2
+Stonepark		CA	Prince Edward Island	46.269	-63.121	2
+Stony Point		US	Michigan	41.941	-83.265	2
+Steenwijkerwold		NL	Overijssel	52.804	6.064	2
+Stedesdorf		DE	Lower Saxony	53.625	7.666	2
+St Clair		AU	South Australia	-34.871	138.535	2
+Stazione Montalto-Coretto		IT	Calabria	39.407	16.243	2
+Sturgeon		US	Pennsylvania	40.385	-80.211	2
+Staryy Merchyk		UA	Kharkiv	49.981	35.759	2
+Stary Wiśnicz		PL	Lesser Poland	49.925	20.486	2
+Stadtprozelten		DE	Bavaria	49.785	9.412	2
+Strzeleczki		PL	Opole Voivodeship	50.462	17.857	2
+Steelville		US	Missouri	37.968	-91.355	2
+Stützerbach		DE	Thuringia	50.633	10.867	2
+Stützerbach	Stuetzerbach	DE	Thuringia	50.633	10.867	2
+Starkenberg		DE	Thuringia	50.984	12.310	2
+Strožanac - Donji		HR	Split-Dalmatia	43.499	16.537	2
+Stoke Golding		GB	England	52.571	-1.411	2
+Stulln		DE	Bavaria	49.417	12.133	2
+Staropyshminsk		RU	Sverdlovsk Oblast	56.939	60.903	2
+Strass		AT	Lower Austria	48.467	15.733	2
+Steenbecque		FR	Hauts-de-France	50.674	2.484	2
+Stallarholmen		SE	Södermanland	59.367	17.200	2
+Straumen		NO	Trøndelag	63.872	11.296	2
+Staré Město		CZ	Olomouc Region	50.162	16.947	2
+St Mary's		GB	England	49.917	-6.295	2
+Stainburn		GB	England	53.933	-1.617	2
+Stadt Winterthur (Kreis 1) / Altstadt		CH	Zurich	47.500	8.729	2
+Staryi Liubar		UA	Zhytomyr Oblast	49.926	27.737	2
+Straß in Steiermark		AT	Styria	46.727	15.624	2
+Stanley		US	Virginia	38.575	-78.503	2
+Steinkirchen		DE	Lower Saxony	53.566	9.611	2
+Steinway		US	New York	40.775	-73.904	2
+St Anton am Arlberg		AT	Tyrol	47.127	10.264	2
+Starosillya		UA	Odesa	46.331	29.469	2
+Stephenville Crossing		CA	Newfoundland and Labrador	48.504	-58.437	2
+Stigliano		IT	Veneto	45.524	12.044	2
+Stenstorp		SE	Östergötland	58.483	15.067	2
+Sticlăria		RO	Iași County	47.401	26.838	2
+Stěžery		CZ	Hradec Králové Region	50.216	15.748	2
+Stavne		UA	Zakarpattia	48.993	22.699	2
+Stari Kodaky		UA	Dnipropetrovsk	48.377	35.124	2
+Strudà		IT	Apulia	40.320	18.282	2
+Still		FR	Grand Est	48.550	7.404	2
+Stanhope		GB	England	54.750	-2.017	2
+Stuart		US	Iowa	41.503	-94.319	2
+Staudernheim		DE	Rheinland-Pfalz	49.777	7.689	2
+Stadtkyll		DE	Rheinland-Pfalz	50.350	6.533	2
+Stams		AT	Tyrol	47.276	10.983	2
+St Georges		AU	South Australia	-34.952	138.648	2
+Storebø		NO	Vestland	60.095	5.227	2
+Stapelfeld		DE	Schleswig-Holstein	53.606	10.215	2
+Statenice		CZ	Central Bohemia	50.143	14.319	2
+St. George		CA	New Brunswick	45.127	-66.831	2
+Stock		GB	England	51.664	0.443	2
+Stafford		US	Oregon	45.381	-122.704	2
+Stratford		US	Wisconsin	44.801	-90.079	2
+Štefanov		SK	Trnava Region	48.679	17.201	2
+Stawiszyn		PL	Greater Poland	51.918	18.112	2
+Stockdale		US	Texas	29.237	-97.960	2
+Stavráki		GR	Epirus	39.656	20.818	2
+Strelci		MK	Kichevo	41.540	21.006	2
+Stăncești		RO	Buzău County	45.127	26.923	2
+Starý Kolín		CZ	Central Bohemia	50.010	15.294	2
+Stewiacke		CA	Nova Scotia	45.133	-63.349	2
+Stepantsminda		GE	Mtskheta-Mtianeti	42.657	44.643	2
+Strande		DE	Schleswig-Holstein	54.440	10.174	2
+Štitar		HR	Vukovar-Srijem	45.096	18.640	2
+Stamps		US	Arkansas	33.365	-93.495	2
+Stare Miasto		PL	Subcarpathia	50.289	22.429	2
+Stepove		UA	Odesa	46.704	30.079	2
+Star Valley Ranch		US	Wyoming	42.971	-110.956	2
+Strée		BE	Wallonia	50.281	4.294	2
+Strada		IT	The Marches	43.403	13.221	2
+Stroyntsi		UA	Chernivtsi	48.246	26.256	2
+Stopnica		PL	Świętokrzyskie	50.440	20.938	2
+Stockton Springs		US	Maine	44.490	-68.857	2
+Štoky		CZ	Vysocina	49.502	15.589	2
+Stařeč		CZ	Vysocina	49.198	15.828	2
+Stralendorf		DE	Mecklenburg-Vorpommern	53.575	11.304	2
+Stratford		US	Oklahoma	34.797	-96.959	2
+Stantsiyne		UA	Mykolaiv	47.686	32.573	2
+Stende		LV	Talsu novads	57.145	22.535	2
+Stavrós		GR	Central Macedonia	40.589	22.309	2
+Stonesfield		GB	England	51.851	-1.430	2
+Steeden		DE	Hesse	50.415	8.127	2
+Stanton		US	Nebraska	41.950	-97.224	2
+Staré Město		CZ	Moravian-Silesian Region	49.670	18.363	2
+Stari Bar		ME	Bar	42.097	19.136	2
+Stavenisse		NL	Zeeland	51.587	4.013	2
+Stensved		DK	Zealand	54.997	12.030	2
+Stubenberg		DE	Bavaria	48.317	13.083	2
+Stare Miasto		PL	Greater Poland	52.180	18.215	2
+Staryy Togul		RU	Altai Krai	53.429	85.901	2
+Stevenson		US	Washington	45.696	-121.885	1
+Strevi		IT	Piedmont	44.700	8.525	1
+Stanfield		US	North Carolina	35.233	-80.427	1
+Sturminster Marshall		GB	England	50.800	-2.076	1
+Steinhaus		AT	Upper Austria	48.116	14.019	1
+Steventon		GB	England	51.625	-1.321	1
+Stara Kiszewa		PL	Pomerania	53.990	18.170	1
+Starobelokurikha		RU	Altai Krai	52.052	85.088	1
+Stadt Winterthur (Kreis 1) / Brühlberg		CH	Zurich	47.498	8.713	1
+Stadt Winterthur (Kreis 1) / Brühlberg	Stadt Winterthur (Kreis 1) / Bruehlberg	CH	Zurich	47.498	8.713	1
+St Morris		AU	South Australia	-34.911	138.654	1
+Stacy		US	Minnesota	45.398	-92.987	1
+State Center		US	Iowa	42.017	-93.164	1
+Stawiguda		PL	Warmia-Masuria	53.657	20.400	1
+Stithians		GB	England	50.189	-5.178	1
+Stepnoye		UA	Crimea	45.652	33.774	1
+Storslett		NO	Troms	69.768	21.025	1
+Standish		US	Michigan	43.983	-83.959	1
+Stanley		GB	Scotland	56.485	-3.452	1
+Stare Bogaczowice		PL	Lower Silesia	50.848	16.193	1
+Sterup		DE	Schleswig-Holstein	54.727	9.736	1
+Streaky Bay		AU	South Australia	-32.796	134.209	1
+Steinbergkirche		DE	Schleswig-Holstein	54.755	9.761	1
+Störnstein		DE	Bavaria	49.732	12.205	1
+Störnstein	Stoernstein	DE	Bavaria	49.732	12.205	1
+Stuart		US	Virginia	36.641	-80.266	1
+Studenok		UA	Kharkiv	49.089	37.490	1
+Steinmaur		CH	Zurich	47.497	8.452	1
+Steeple Bumpstead		GB	England	52.043	0.448	1
+Stanleytown		US	Virginia	36.744	-79.963	1
+Strée-lez-Huy		BE	Wallonia	50.490	5.323	1
+Stearns		US	Kentucky	36.699	-84.477	1
+Strilkove		UA	Kherson	45.896	34.883	1
+Stanton		US	Michigan	43.293	-85.081	1
+St. Margaret		BZ	Cayo District	17.090	-88.611	1
+Stolberg		DE	Saxony-Anhalt	51.574	10.956	1
+Stuart		AU	Queensland	-19.347	146.844	1
+Štěnovice		CZ	Plzeň Region	49.671	13.400	1
+Stubno		PL	Subcarpathia	49.898	22.956	1
+Stöckse		DE	Lower Saxony	52.641	9.340	1
+Strmilov		CZ	South Bohemian Region	49.158	15.199	1
+St. Matthew's		BZ	Cayo District	17.274	-88.644	1
+Step-Soci		MD	Orhei	47.453	28.791	1
+Steinhorst		DE	Lower Saxony	52.688	10.404	1
+Stoney Point/Pointe-aux-Roches		CA	Ontario	42.305	-82.549	1
+Studinița		RO	Olt	43.977	24.427	1
+Stoke Ferry		GB	England	52.571	0.513	1
+Stapelburg		DE	Saxony-Anhalt	51.901	10.662	1
+Staveley		GB	England	54.377	-2.818	1
+Stallwang		DE	Bavaria	48.558	12.231	1
+Stateburg		US	South Carolina	33.958	-80.535	1
+Strigno		IT	Trentino-Alto Adige	46.067	11.522	1
+Štěchovice		CZ	Central Bohemia	49.851	14.405	1
+Stottville		US	New York	42.286	-73.739	1
+Stadensen		DE	Lower Saxony	52.876	10.556	1
+Stoob		AT	Burgenland	47.528	16.478	1
+Stöpen		SE	Västra Götaland	58.478	13.866	1
+Stöpen	Stoepen	SE	Västra Götaland	58.478	13.866	1
+Stetten		AT	Lower Austria	48.367	16.383	1
+Staré Hodějovice		CZ	South Bohemian Region	48.946	14.521	1
+Stosswihr		FR	Grand Est	48.054	7.100	1
+Stetten		DE	Bavaria	48.024	10.445	1
+St. Adolphe		CA	Manitoba	49.674	-97.111	1
+Stanwell Park		AU	New South Wales	-34.226	150.986	1
+Stoenești		RO	Prahova	44.924	25.859	1
+Stanaford		US	West Virginia	37.816	-81.152	1
+Stradbally		IE	Leinster	53.016	-7.153	1
+Steimel		DE	Rheinland-Pfalz	50.617	7.633	1
+Stockton		GB	England	52.272	-1.361	1
+St. Andrews Heights		CA	Alberta	51.063	-114.124	1
+Steinbach		DE	Thuringia	50.833	10.364	1
+Stari Lec		RS	Vojvodina	45.284	20.964	1
+Strymba		UA	Zakarpattia	48.042	23.922	1
+Stanislavka		UA	Odesa	47.728	29.253	1
+Stěbořice		CZ	Moravian-Silesian Region	49.937	17.805	1
+Strážov		CZ	Plzeň Region	49.303	13.246	1
+Sturkö		SE	Blekinge	56.083	15.700	1
+Sturkö	Sturkoe	SE	Blekinge	56.083	15.700	1
+Styrsö		SE	Västra Götaland	57.616	11.786	1
+Styrsö	Styrsoe	SE	Västra Götaland	57.616	11.786	1
+St. Malo		CA	Manitoba	49.317	-96.950	1
+Steelpoort		ZA	Mpumalanga	-24.731	30.206	1
+Stockton		US	Kansas	39.438	-99.265	1
+Stolpe		DE	Schleswig-Holstein	54.127	10.221	1
+Starokrzepice		PL	Silesia	50.949	18.653	1
+Stony Point		US	North Carolina	35.863	-81.047	1
+Straja		RO	Bacău County	46.440	26.363	1
+Stallhofen		AT	Styria	47.050	15.217	1
+Steinheid		DE	Thuringia	50.465	11.083	1
+Staindrop		GB	England	54.581	-1.807	1
+Strong		US	Maine	44.808	-70.221	1
+Stryker		US	Ohio	41.504	-84.414	1
+Steinsfeld		DE	Bavaria	49.417	10.217	1
+St-Pierre-Jolys		CA	Manitoba	49.440	-96.985	1
+Stettfeld		DE	Bavaria	49.971	10.722	1
+Stanisławice		PL	Lesser Poland	49.986	20.351	1
+Starowa Góra		PL	Łódź Voivodeship	51.691	19.484	1
+Steinbach		FR	Grand Est	47.821	7.153	1
+Stella		PR	Rincón	18.322	-67.247	1
+Středokluky		CZ	Central Bohemia	50.132	14.234	1
+Stelzenberg		DE	Rheinland-Pfalz	49.378	7.738	1
+Stony Prairie		US	Ohio	41.345	-83.141	1
+Stari Sanzhary		UA	Poltava	49.425	34.453	1
+Steensel		NL	North Brabant	51.377	5.353	1
+Stânca		RO	Neamț County	47.231	26.131	1
+Staro Petrovo Selo		HR	Brod-Posavina	45.231	17.520	1
+Stratford		US	California	36.189	-119.823	1
+Steinfeld		AT	Carinthia	46.758	13.249	1
+Staffolo		IT	The Marches	43.433	13.185	1
+Stare Babice		PL	Mazovia	52.260	20.834	1
+Strai		NO	Agder	58.189	7.928	1
+Stukovo		RU	Altai Krai	53.213	83.338	1
+Strâmbeni		RO	Arges	44.469	24.973	1
+Stadelhofen		DE	Bavaria	50.003	11.198	1
+Staraya Akkermanovka		RU	Orenburg Oblast	51.247	58.239	1
+Starbuck		US	Minnesota	45.614	-95.531	1
+Ștefănești		RO	Botoșani County	47.792	27.201	1
+Stara Kamienica		PL	Lower Silesia	50.916	15.573	1
+Stäbelow		DE	Mecklenburg-Vorpommern	54.041	12.023	1
+Stäbelow	Staebelow	DE	Mecklenburg-Vorpommern	54.041	12.023	1
+Stroppiana		IT	Piedmont	45.230	8.455	1
+Stadl-Hausruck		AT	Upper Austria	48.083	13.852	1
+Staré Křečany		CZ	Ústí nad Labem Region	50.950	14.496	1
+St. Clements		CA	Ontario	43.517	-80.650	1
+St George Ranges		AU	Western Australia	-18.982	125.009	1
+Strawberry Point		US	Iowa	42.684	-91.534	1
+Stalden		CH	Valais	46.233	7.873	1
+Starcza		PL	Silesia	50.664	19.042	1
+Stockbridge		US	Michigan	42.451	-84.181	1
+Sterche		UA	Chernivtsi	48.032	26.035	1
+Strunkovice nad Blanicí		CZ	South Bohemian Region	49.084	14.055	1
+Stepanivka Persha		UA	Zaporizhzhia	46.476	35.548	1
+Stachy		CZ	South Bohemian Region	49.102	13.667	1
+Stambaugh, Iron River		US	Michigan	46.081	-88.627	1
+St. Helens		GB	England	50.697	-1.112	1
+Steene		FR	Hauts-de-France	50.952	2.368	1
+Stillington		GB	England	54.605	-1.422	1
+Strövelstorp		SE	Skåne	56.170	12.839	1
+Strövelstorp	Stroevelstorp	SE	Skåne	56.170	12.839	1
+Stanowice		PL	Lower Silesia	50.931	16.374	1
+Staryi Dobrotvir		UA	Lviv	50.232	24.377	1
+Stronie		PL	Lesser Poland	49.831	19.675	1
+Stykkishólmur		IS	West	65.075	-22.730	1
+Stonington		US	Maine	44.156	-68.667	1
+Strengen		AT	Tyrol	47.126	10.462	1
+Strathalbyn		AU	Western Australia	-28.752	114.646	1
+Stehag		SE	Skåne	55.902	13.396	1
+Stößen		DE	Saxony-Anhalt	51.114	11.924	1
+Stößen	Stoessen	DE	Saxony-Anhalt	51.114	11.924	1
+Stewartby		GB	England	52.070	-0.515	1
+Stroești		RO	Arges	45.130	24.794	1
+St. Alban's		CA	Newfoundland and Labrador	47.867	-55.848	1
+Stinatz		AT	Burgenland	47.203	16.133	1
+Store Merløse		DK	Zealand	55.544	11.713	1
+Steinkirchen		DE	Bavaria	48.383	12.083	1
+Stanberry		US	Missouri	40.218	-94.538	1
+Stavrove		UA	Odesa	47.616	29.556	1
+Ströbeck		DE	Saxony-Anhalt	51.914	10.944	1
+Ströbeck	Stroebeck	DE	Saxony-Anhalt	51.914	10.944	1
+Stanisławów Pierwszy		PL	Mazovia	52.375	21.052	1
+Stonyfell		AU	South Australia	-34.934	138.677	1
+Stone Ridge		US	New York	41.853	-74.139	1
+Straßburg-Stadt		AT	Carinthia	46.894	14.329	1
+Štítina		CZ	Moravian-Silesian Region	49.915	18.012	1
+Staudach-Egerndach		DE	Bavaria	47.783	12.483	1
+Steuben		US	Maine	44.511	-67.967	1
+Stavky		UA	Zhytomyr Oblast	50.416	29.223	1
+Stary Targ		PL	Pomerania	53.923	19.170	1
+Stintino		IT	Sardinia	40.952	8.220	1
+Stará Huť		CZ	Central Bohemia	49.782	14.197	1
+Stampersgat		NL	North Brabant	51.613	4.444	1
+Standlake		GB	England	51.727	-1.424	1
+Stârciu		RO	Sălaj County	47.087	22.920	1
+Stehelčeves		CZ	Central Bohemia	50.172	14.191	1
+Stockheim		DE	Bavaria	50.460	10.273	1
+Strâmtura		RO	Suceava	47.581	25.681	1
+St. George's		CA	Newfoundland and Labrador	48.429	-58.482	1
+Steep Falls		US	Maine	43.794	-70.653	1
+Stromsburg		US	Nebraska	41.114	-97.599	1
+Stános		GR	West Greece	38.805	21.175	1
+Stepkivka		UA	Mykolaiv	47.891	30.906	1
+Stazione Masotti		IT	Tuscany	43.910	10.854	1
+Stickney		GB	England	53.089	0.005	1
+Stal’noye		UA	Crimea	45.708	34.562	1
+Strum		US	Wisconsin	44.550	-91.393	1
+Stari Jankovci		HR	Vukovar-Srijem	45.262	18.914	1
+Stadtrandsiedlung Malchow		DE	State of Berlin	52.583	13.478	1
+Stevensville		US	Michigan	42.014	-86.519	1
+St. Lawrence		CA	Newfoundland and Labrador	46.917	-55.398	1
+Stedten		DE	Saxony-Anhalt	51.443	11.693	1
+Stimigliano		IT	Lazio	42.301	12.563	1
+Stiles		US	Pennsylvania	40.665	-75.508	1
+Steninge		SE	Halland	56.769	12.630	1
+Straškov-Vodochody		CZ	Ústí nad Labem Region	50.364	14.250	1
+Ștefan Vodă		RO	Bacău County	46.317	26.512	1
+Stazione di Allerona		IT	Umbria	42.785	12.037	1
+Stoke Gabriel		GB	England	50.403	-3.621	1
+Stuhlfelden		AT	Salzburg	47.288	12.528	1
+Stan-Bekhtemir		RU	Altai Krai	52.607	85.626	1
+Stoszowice		PL	Lower Silesia	50.600	16.739	1
+Strachocina		PL	Subcarpathia	49.608	22.088	1
+Strzelce Wielkie		PL	Łódź Voivodeship	51.139	19.145	1
+Straupitz		DE	Brandenburg	51.914	14.123	1
+Stein		NL	South Holland	52.003	4.782	1
+Stalís		GR	Crete	35.293	25.433	1
+Stradbroke		GB	England	52.318	1.273	1
+Stara Kornica		PL	Mazovia	52.182	22.938	1
+Stoney Point		CA	Ontario	44.267	-79.533	1
+St. Martin of Tennengebirge		AT	Salzburg	47.465	13.378	1
+Stolbovoye		UA	Crimea	45.363	33.496	1
+Stephanshart		AT	Lower Austria	48.150	14.817	1
+Steele		US	Alabama	33.940	-86.202	1
+Starohorozhene		UA	Mykolaiv	47.497	32.342	1
+Storsteinnes		NO	Troms	69.241	19.234	1
+Streženice		SK	Trenčín Region	49.108	18.306	1
+Stara Sil		UA	Lviv	49.489	22.966	1
+Stover		US	Missouri	38.441	-92.992	1
+Stallingborough		GB	England	53.587	-0.185	1
+Stillman Valley		US	Illinois	42.107	-89.179	1
+Stâncești		RO	Botoșani County	47.750	26.600	1
+Stamford		US	New York	42.407	-74.614	1
+Stollhofen		AT	Lower Austria	48.352	15.760	1
+Strathpeffer		GB	Scotland	57.585	-4.542	1
+Stara Kulna		UA	Odesa	47.695	29.315	1
+Stradella		IT	Lombardy	45.172	10.873	1
+Stetten		CH	Schaffhausen	47.740	8.663	1
+Stâna		RO	Satu Mare County	47.508	22.964	1
+Steinfeld		AT	Upper Austria	47.713	13.633	1
+Strzelno		PL	Pomerania	54.786	18.325	1
+St Huberts Island		AU	New South Wales	-33.496	151.346	1
+Struvenhütten		DE	Schleswig-Holstein	53.865	10.056	1
+Streatley		GB	England	51.523	-1.149	1
+Staffelbach		CH	Aargau	47.284	8.042	1
+Stadum		DE	Schleswig-Holstein	54.733	9.050	1
+Strumyani		BG	Blagoevgrad	41.633	23.200	1
+Stráž		CZ	Plzeň Region	49.669	12.775	1
+Steíri		GR	Central Greece	38.408	22.712	1
+Stantsia Staritsa		RU	Tver Oblast	56.532	34.773	1
+Stejaru		RO	Neamț County	46.919	26.180	1
+Starigrad		HR	Zadar	44.296	15.439	1
+Sterpoaia		RO	Gorj County	44.791	23.436	1
+Sterling City		US	Texas	31.836	-100.985	1
+Stornești		RO	Iași County	47.117	27.183	1
+Stettfurt		CH	Thurgau	47.526	8.953	1
+Steinhatchee		US	Florida	29.671	-83.388	1
+Stedman		US	North Carolina	35.014	-78.694	1
+Stony Creek Mills		US	Pennsylvania	40.346	-75.870	1
+Stammham		DE	Bavaria	48.250	12.883	1
+Stanbridge		GB	England	51.909	-0.598	1
+Strathmerton		AU	Victoria	-35.925	145.479	1
+Starovë		AL	Berat County	40.717	19.918	1
+Štitáre		SK	Nitra Region	48.350	18.160	1
+Statenville		US	Georgia	30.703	-83.028	1
+Stathmós Mourión		GR	Central Macedonia	41.264	22.839	1
+Stoneville		US	North Carolina	36.467	-79.907	1
+Strada in Casentino		IT	Tuscany	43.745	11.710	1
+Stratford		CA	Quebec	45.792	-71.336	1
+Sterrenberg		NL	Gelderland	51.993	5.884	1
+Staré Město		CZ	Pardubice Region	49.794	16.675	1
+Steinberg		DE	Schleswig-Holstein	54.755	9.782	1
+Stonewall		US	Mississippi	32.132	-88.793	1
+Stravignino		IT	Lombardy	45.775	10.238	1
+Stavkove		UA	Odesa	47.180	30.635	1
+Stăvaru		RO	Olt	43.864	24.259	1
+Stara Mykolayivka		UA	Rivne Oblast	50.221	25.768	1
+Străteni		RO	Botoșani County	47.937	26.297	1
+Stetson		US	Maine	44.892	-69.143	1
+Stýpsi		GR	North Aegean	39.311	26.221	1
+Stockaryd		SE	Jönköping	57.317	14.593	1
+Stanisław Górny		PL	Lesser Poland	49.912	19.629	1
+Stoneboro		US	Pennsylvania	41.339	-80.105	1
+Stazione di Padule		IT	Umbria	43.308	12.616	1
+Stotzheim		FR	Grand Est	48.379	7.492	1
+Storebro		SE	Kalmar	57.583	15.850	1
+Staryi Uhryniv		UA	Ivano-Frankivsk	48.947	24.371	1
+Stroiești		RO	Botoșani County	47.610	26.966	1
+Stratford		US	New Hampshire	44.655	-71.556	1
+Starobohdanivka		UA	Zaporizhzhia	47.115	35.489	1
+Stare Bielice		PL	West Pomerania	54.177	16.116	1
+Starý Smokovec		SK	Prešov Region	49.139	20.220	1
+Strawczyn		PL	Świętokrzyskie	50.942	20.421	1
+Stamsund		NO	Nordland	68.130	13.849	1
+Staudt		DE	Rheinland-Pfalz	50.467	7.833	1
+Stagno Lombardo		IT	Lombardy	45.075	10.089	1
+Staré Sedliště		CZ	Plzeň Region	49.744	12.694	1
+Steinsdorf		DE	Thuringia	50.750	12.050	1
+Strathmore Heights		AU	Victoria	-37.713	144.897	1
+Stratton-on-the-Fosse		GB	England	51.253	-2.492	1
+Steutz		DE	Saxony-Anhalt	51.877	12.078	1
+Stratónion		GR	Central Macedonia	40.514	23.825	1
+Starovice		CZ	South Moravian	48.952	16.707	1
+Stepanivka		UA	Cherkasy	50.119	32.249	1
+Stoddard		US	New Hampshire	43.079	-72.115	1
+Studnice		CZ	Hradec Králové Region	50.421	16.090	1
+Stafford		US	Kansas	37.962	-98.601	1
+Stazione di Pavona-Palazzo Margana		IT	Lazio	41.719	12.590	1
+Steuden		DE	Saxony-Anhalt	51.419	11.766	1
+Střítež		CZ	Moravian-Silesian Region	49.679	18.569	1
+Stimánga		GR	Peloponnese	37.910	22.701	1
+Stretti		IT	Veneto	45.637	12.688	1
+Stoicani		RO	Galați County	45.704	28.078	1
+Strachotice		CZ	South Moravian	48.796	16.172	1
+Strenči		LV	Valmiera	57.626	25.685	1
+Stânca		RO	Botoșani County	47.823	27.206	1
+Stipshausen		DE	Rheinland-Pfalz	49.850	7.283	1
+Strendur		FO	Eysturoy	62.107	-6.757	1
+Stewartstown		US	New Hampshire	45.006	-71.508	1
+Struckum		DE	Schleswig-Holstein	54.583	9.000	1
+Strawberry		US	Arizona	34.408	-111.493	1
+Stari Slatnik		HR	Brod-Posavina	45.179	17.847	1
+Staryye Bobovichi		RU	Bryansk Oblast	52.589	31.741	1
+Staraya Terizmorga		RU	Mordoviya Republic	54.260	44.532	1
+Stavrós		GR	Thessaly	39.362	21.972	1
+Steindorf		AT	Upper Austria	47.963	13.571	1
+Stetten		DE	Baden-Wurttemberg	47.690	9.299	1
+Steinau		DE	Lower Saxony	53.757	8.592	1
+Stepano-Krynka		UA	Donetsk	47.922	38.336	1
+Steeple Aston		GB	England	51.927	-1.311	1
+Stemmen		DE	Lower Saxony	53.224	9.553	1
+Steindorf		DE	Bavaria	48.217	11.000	1
+Sterley		DE	Schleswig-Holstein	53.620	10.818	1
+Stavoren		NL	Friesland	52.885	5.359	1
+Strallegg		AT	Styria	47.412	15.725	1
+Strichen		GB	Scotland	57.587	-2.091	1
+Starý Poddvorov		CZ	South Moravian	48.875	16.988	1
+Steeple Ashton		GB	England	51.310	-2.135	1
+Stříbrná Skalice		CZ	Central Bohemia	49.898	14.846	1
+Straach		DE	Saxony-Anhalt	51.954	12.598	1
+Stanós		GR	Central Macedonia	40.545	23.590	1
+Store Darum		DK	South Denmark	55.426	8.655	1
+St. Paul's		SH	Saint Helena	-15.945	-5.725	1
+Stari Perkovci		HR	Brod-Posavina	45.218	18.349	1
+Strahlungen		DE	Bavaria	50.283	10.233	1
+Stonařov		CZ	Vysocina	49.282	15.586	1
+Strážek		CZ	Vysocina	49.441	16.193	1
+Stebbing		GB	England	51.891	0.414	1
+Stamná		GR	West Greece	38.514	21.282	1
+Stara Słupia		PL	Świętokrzyskie	50.876	21.121	1
+Stedesand		DE	Schleswig-Holstein	54.739	8.928	1
+Stoke Holy Cross		GB	England	52.570	1.295	1
+Stroud		AU	New South Wales	-32.404	151.967	1
+Steigra		DE	Saxony-Anhalt	51.300	11.667	1
+Stejaru		RO	Giurgiu County	44.250	25.933	1
+Stockertown		US	Pennsylvania	40.754	-75.262	1
+Stamora Germană		RO	Timiș County	45.281	21.251	1
+Steinakirchen am Forst		AT	Lower Austria	48.070	15.048	1
+Sterksel		NL	North Brabant	51.352	5.611	1
+Staré Město		CZ	Moravian-Silesian Region	50.004	17.432	1
+Stromiec		PL	Mazovia	51.647	21.092	1
+Stonington		US	Connecticut	41.336	-71.906	1
+Sturgeon		US	Missouri	39.234	-92.281	1
+Start		US	Louisiana	32.487	-91.859	1
+Strahovice		CZ	Moravian-Silesian Region	50.002	18.087	1
+Stanovo		UA	Zakarpattia	48.422	22.858	1
+Strathmiglo		GB	Scotland	56.278	-3.271	1
+Střítež nad Bečvou		CZ	Zlín	49.459	18.051	1
+Steinerberg		CH	Schwyz	47.055	8.586	1
+Stedum		NL	Groningen	53.322	6.696	1
+Stoyba		RU	Amur Oblast	52.790	131.718	1
+Steinerkirchen an der Traun		AT	Upper Austria	48.079	13.958	1
+Stuvenborn		DE	Schleswig-Holstein	53.852	10.126	1
+Straumen		NO	Nordland	67.348	15.605	1
+Stoczek		PL	Mazovia	52.543	21.900	1
+Stonington		US	Illinois	39.640	-89.193	1
+Staro Konjarevo		MK	Novo Selo	41.367	22.956	1
+Starý Hrozenkov		CZ	Zlín	48.966	17.863	1
+Stolk		DE	Schleswig-Holstein	54.600	9.550	1
+Stejaru		RO	Neamț County	46.847	27.051	1
+Stănești		RO	Arges	45.229	24.836	1
+Staryi Kovrai		UA	Cherkasy	49.543	32.449	1
+Stavrochóri		GR	Crete	35.078	25.942	1
+Stratzing		AT	Lower Austria	48.450	15.600	1
+Střelské Hoštice		CZ	South Bohemian Region	49.298	13.756	1
+Stadel		CH	Zurich	47.529	8.464	1
+Stockton on the Forest		GB	England	53.996	-1.002	1
+Stoke Hammond		GB	England	51.957	-0.719	1
+Star		US	North Carolina	35.402	-79.784	1
+Staňkovice		CZ	Ústí nad Labem Region	50.350	13.571	1
+Stoltebüll		DE	Schleswig-Holstein	54.701	9.878	1
+Steinbach am Ziehberg		AT	Upper Austria	47.893	14.030	1
+Stepney		AU	South Australia	-34.912	138.629	1
+Strzelce		PL	Opole Voivodeship	51.066	17.861	1
+Steinbach an der Steyr		AT	Upper Austria	47.971	14.269	1
+Stojnci		SI	Municipality of Markovci	46.381	15.983	1
+Stalós		GR	Crete	35.508	23.942	1
+Stephenson		US	Michigan	45.415	-87.608	1
+Štarnov		CZ	Olomouc Region	49.686	17.273	1
+Stari Trg pri Ložu		SI	Municipality of Loška Dolina	45.715	14.471	1
+Stiege		DE	Saxony-Anhalt	51.665	10.883	1
+Starolaspa		UA	Donetsk	47.561	37.986	1
+Startex		US	South Carolina	34.928	-82.099	1
+Stein		DE	Schleswig-Holstein	54.416	10.271	1
+Stacey Street		US	Florida	26.698	-80.124	1
+Stakhanovka		UA	Crimea	45.371	33.949	1
+Stimson Crossing		US	Washington	48.123	-122.183	1
+Stružnice		CZ	Liberec Region	50.697	14.450	1
+Strathdickie		AU	Queensland	-20.333	148.617	1
+Střítež nad Ludinou		CZ	Olomouc Region	49.609	17.739	1
+Steeple Morden		GB	England	52.066	-0.125	1
+Stazione di Parlesca e Solfagnano		IT	Umbria	43.219	12.413	1
+Starovarvarivka		UA	Donetsk	48.680	37.227	1
+Steep		GB	England	51.023	-0.942	1
+Stanion		GB	England	52.475	-0.655	1
+Steinberg bei Ligist		AT	Styria	46.983	15.217	1
+Sterrenberg		NL	Utrecht	52.114	5.282	1
+Stateline		US	Nevada	38.962	-119.940	1
+Sterkowiec		PL	Lesser Poland	49.995	20.681	1
+Staromaiorske		UA	Donetsk	47.753	36.793	1
+Stotzing		AT	Burgenland	47.907	16.546	1
+Stogursey		GB	England	51.180	-3.142	1
+Strachotín		CZ	South Moravian	48.905	16.651	1
+Studstrup		DK	Central Jutland	56.259	10.342	1
+Stronghurst		US	Illinois	40.747	-90.904	1
+Stone Harbor		US	New Jersey	39.051	-74.758	1
+Stérnes		GR	Crete	35.511	24.146	1
+Štěkeň		CZ	South Bohemian Region	49.267	14.006	1
+Strass im Zillertal		AT	Tyrol	47.396	11.820	1
+Strzelce Wielkie		PL	Lesser Poland	50.094	20.581	1
+St. Sebastian		AT	Styria	47.783	15.310	1
+Straßberg		DE	Saxony-Anhalt	51.616	11.049	1
+Stara Loka		SI	Škofja Loka	46.173	14.300	1
+Steinbach am Donnersberg		DE	Rheinland-Pfalz	49.600	7.950	1
+Story		US	Wyoming	44.575	-106.887	1
+Strahwalde		DE	Saxony	51.029	14.724	1
+Statzing		AT	Upper Austria	48.275	14.430	1
+Stephens		US	Arkansas	33.411	-93.070	1
+Staithes		GB	England	54.559	-0.793	1
+Strokestown		IE	Connacht	53.783	-8.100	1
+Staševica		HR	Dubrovnik-Neretva	43.139	17.426	1
+Staudach		AT	Styria	47.314	15.947	1
+Stanin		PL	Lublin	51.870	22.202	1
+Stráž nad Nežárkou		CZ	South Bohemian Region	49.070	14.906	1
+Studzienice		PL	Pomerania	54.093	17.576	1
+Stoddard		US	Wisconsin	43.662	-91.218	1
+Stérna		GR	East Macedonia and Thrace	41.565	26.458	1
+Sterdyń		PL	Mazovia	52.580	22.294	1
+Stanhope		AU	Victoria	-36.447	144.983	1
+Steinbach		DE	Hesse	50.780	8.186	1
+Štiavnické Bane		SK	Banská Bystrica Region	48.439	18.856	1
+Steggerda		NL	Friesland	52.857	6.075	1
+Stock Yards		CA	Manitoba	49.878	-97.085	1
+Store Andst		DK	South Denmark	55.483	9.232	1
+Star Lake		US	New York	44.160	-75.032	1
+Stora Levene		SE	Västra Götaland	58.325	12.925	1
+Staicele		LV	Limbaži Municipality	57.836	24.747	1
+Stebnyi		UA	Zakarpattia	48.309	24.389	1
+Stenímachos		GR	Central Macedonia	40.604	22.126	1
+Strassen		AT	Tyrol	46.754	12.484	1
+Stuarts Point		AU	New South Wales	-30.821	152.993	1
+Starše		SI	Municipality of Starše	46.466	15.767	1
+Stavky		UA	Donetsk	49.047	37.832	1
+Sterling		US	Oklahoma	34.750	-98.172	1
+Stoke Fleming		GB	England	50.325	-3.599	1
+Stave		BE	Wallonia	50.280	4.659	1
+Stora Mellösa		SE	Örebro	59.217	15.500	1
+Stora Mellösa	Stora Melloesa	SE	Örebro	59.217	15.500	1
+Stična		SI	Municipality of Ivančna Gorica	45.961	14.810	1
+Strmec Stubički		HR	Krapina-Zagorje	45.967	15.917	1
+Stannards		US	New York	42.086	-77.922	1
+Stupina		RO	Constanța County	44.564	28.182	1
+Stantonsburg		US	North Carolina	35.607	-77.823	1
+Starodubivka		UA	Donetsk	47.104	37.040	1
+Stražica		HR	Split-Dalmatia	43.346	17.106	1
+Stupsk		PL	Mazovia	53.023	20.437	1
+Stare Davydkovo		UA	Zakarpattia	48.456	22.634	1
+Stoișești		RO	Vaslui County	46.342	27.854	1
+Stone		GB	England	52.367	-2.200	1
+Strelníky		SK	Banská Bystrica Region	48.723	19.392	1
+Stanghelle		NO	Vestland	60.552	5.736	1
+Stari Mayaky		UA	Odesa	47.351	30.309	1
+Stockleigh		AU	Queensland	-27.767	153.067	1
+Straßgräbchen		DE	Saxony	51.352	14.064	1
+Straßgräbchen	Strassgraebchen	DE	Saxony	51.352	14.064	1
+Stainton		GB	England	54.645	-2.801	1
+Steninge		SE	Stockholm	59.602	17.805	1
+Streminoasa		RO	Vâlcea County	44.685	24.179	1
+Stonewood-Pentwood-Winston		US	Maryland	39.348	-76.589	1
+Strahinj		SI	Municipality of Naklo	46.283	14.317	1
+Stará Myjava		SK	Trenčín Region	48.793	17.589	1
+Staplecross		GB	England	50.974	0.536	1
+Staré Sedlo		CZ	Carlsbad Region	50.182	12.720	1
+Steinberg an der Rabnitz		AT	Burgenland	47.474	16.488	1
+Stockbridge		GB	England	51.114	-1.488	1
+Strodes Mills		US	Pennsylvania	40.551	-77.673	1
+Strozza		IT	Lombardy	45.773	9.579	1
+Stellanello		IT	Liguria	44.000	8.060	1
+Steinefrenz		DE	Rheinland-Pfalz	50.459	7.933	1
+Stejaru		RO	Neamț County	47.159	25.824	1
+Stepanivka Druha		UA	Zaporizhzhia	46.765	35.942	1
+Stadtbredimus		LU	Remich	49.563	6.364	1
+Stuckange		FR	Grand Est	49.327	6.238	1
+Stănești-Lunca		RO	Vâlcea County	44.568	24.208	1
+Strzelce		PL	Łódź Voivodeship	52.315	19.407	1
+Stara Krasnoshora		UA	Chernivtsi	48.038	25.530	1
+Stiore		IT	Emilia-Romagna	44.474	11.117	1
+Starsiedel		DE	Saxony-Anhalt	51.217	12.139	1
+Steinebach		DE	Rheinland-Pfalz	50.610	7.806	1
+Steindorf		AT	Salzburg	47.960	13.240	1
+Stanfield		US	Arizona	32.883	-111.962	1
+Stow		GB	Scotland	55.694	-2.864	1
+Stemshorn		DE	Lower Saxony	52.453	8.360	1
+Steinfeld		DE	Schleswig-Holstein	53.832	10.427	1
+Stănești		RO	Bacău County	46.527	26.534	1
+Stari Ugljevik		BA	Srpska	44.670	19.009	1
+Stari Shompoly		UA	Odesa	46.844	30.777	1
+Starovičky		CZ	South Moravian	48.907	16.775	1
+Stewartsville		US	Missouri	39.751	-94.497	1
+Strahan		AU	Tasmania	-42.152	145.327	1
+Styrrup		GB	England	53.409	-1.089	1
+Stoke St Michael		GB	England	51.221	-2.482	1
+Stamping Ground		US	Kentucky	38.272	-84.686	1
+Stara Vrhnika		SI	Municipality of Vrhnika	45.974	14.281	1
+Stidsvig		SE	Skåne	56.200	13.133	1
+Stokkum		NL	Overijssel	52.212	6.507	1
+Stoby		SE	Skåne	56.178	13.828	1
+Stathern		GB	England	52.872	-0.855	1
+Stratford		US	Iowa	42.271	-93.927	1
+Stockum-Püschen		DE	Rheinland-Pfalz	50.605	7.904	1
+Staro Pračno		HR	Sisak-Moslavina	45.491	16.347	1
+Stockton		US	Minnesota	44.027	-91.770	1
+Staro Čiče		HR	Zagreb County	45.693	16.116	1
+Strakholissya		UA	Kyiv Oblast	51.074	30.396	1
+Stanežiče		SI	Ljubljana	46.117	14.433	1
+Stewardson		US	Illinois	39.263	-88.630	1
+Štěpánov nad Svratkou		CZ	Vysocina	49.505	16.339	1
+Stignano		IT	Calabria	38.417	16.470	1
+Stăncești		RO	Prahova	44.855	25.916	1
+Stare Polichno		PL	Lubusz	52.719	15.430	1
+Sterrett		US	Alabama	33.449	-86.480	1
+Stokkum		NL	Gelderland	51.877	6.221	1
+Stadtschlaining		AT	Burgenland	47.322	16.274	1
+Steele		US	North Dakota	46.855	-99.916	1
+Stoborăști		RO	Olt	44.341	24.786	1
+Strassoldo		IT	Friuli Venezia Giulia	45.857	13.322	1
+Străisteni		MD	Chișinău Municipality	46.906	28.858	1
+Stetchworth		GB	England	52.200	0.400	1
+Stružinec		CZ	Liberec Region	50.551	15.358	1
+Stöde		SE	Västernorrland	62.419	16.587	1
+Stöde	Stoede	SE	Västernorrland	62.419	16.587	1
+Stadhampton		GB	England	51.681	-1.131	1
+St. Day		GB	England	50.240	-5.186	1
+Stary Las		PL	Opole Voivodeship	50.383	17.406	1
+Stuartfield		GB	Scotland	57.503	-2.046	1
+Steiglitz		AU	Queensland	-27.750	153.350	1
+Strazeele		FR	Hauts-de-France	50.726	2.631	1
+Stora Vika		SE	Stockholm	58.956	17.786	1
+Stroe		NL	Gelderland	52.186	5.692	1
+Stubenberg		AT	Styria	47.245	15.800	1
+Steadfast		BZ	Stann Creek	16.999	-88.424	1
+Strachowice-Osiniec		PL	Lower Silesia	51.106	16.891	1
+Staraya Tabaga		RU	Sakha	61.821	129.634	1
+Stânceni		RO	Mureș County	46.983	25.233	1
+Staryy Biser		RU	Perm Krai	58.414	58.880	1
+Storforshei		NO	Nordland	66.405	14.529	1
+Stein-Bockenheim		DE	Rheinland-Pfalz	49.767	7.967	1
+Straja		RO	Neamț County	46.903	26.171	1
+Steffeln		DE	Rheinland-Pfalz	50.283	6.567	1
+Steineroth		DE	Rheinland-Pfalz	50.760	7.854	1
+Štefanec		HR	Međimurje	46.368	16.496	1
+Stiwoll		AT	Styria	47.100	15.217	1
+Struxdorf		DE	Schleswig-Holstein	54.631	9.639	1
+Stumsdorf		DE	Saxony-Anhalt	51.616	12.064	1
+Stokers Siding		AU	New South Wales	-28.409	153.414	1
+Stavroménos Rethýmnis		GR	Crete	35.383	24.591	1
+Stepok		UA	Zhytomyr Oblast	50.115	29.113	1
+Staryi Irzhavets		UA	Poltava	49.745	32.611	1
+Stiyke		UA	Kherson	47.066	33.206	1
+Stratham		AU	Western Australia	-33.463	115.586	1
+Startup		US	Washington	47.868	-121.740	1
+Strömsholm		SE	Västmanland	59.527	16.243	1
+Strömsholm	Stroemsholm	SE	Västmanland	59.527	16.243	1
+Stará Říše		CZ	Vysocina	49.180	15.595	1
+Steinbrunn-le-Bas		FR	Grand Est	47.675	7.367	1
+Stárkov		CZ	Hradec Králové Region	50.534	16.158	1
+Steinberg		AT	Styria	47.069	15.323	1
+St Mary Bourne		GB	England	51.254	-1.403	1
+Štítary		CZ	South Moravian	48.935	15.844	1
+Sticciano Scalo		IT	Tuscany	42.926	11.118	1
+Stignița		RO	Mehedinți County	44.493	23.001	1
+Starks		US	Louisiana	30.315	-93.662	1
+Stensjön		SE	Västerbotten	64.983	21.100	1
+Stensjön	Stensjoen	SE	Västerbotten	64.983	21.100	1
+Strathmoor Village		US	Kentucky	38.223	-85.678	1
+St. François Xavier		CA	Manitoba	49.913	-97.542	1
+Stanwood		US	Iowa	41.893	-91.151	1
+Stalhille		BE	Flanders	51.214	3.072	1
+Stratton		US	Colorado	39.303	-102.605	1
+Stare Selo		UA	Lviv	49.224	24.359	1
+Stráža		SK	Žilina Region	49.226	18.908	1
+Stepfershausen		DE	Thuringia	50.600	10.300	1
+Stanisławów		PL	Lublin	50.509	23.139	1
+Stephen		US	Minnesota	48.450	-96.873	1
+Stare Selo		UA	Lviv	49.383	23.508	1
+Steinheim		LU	Echternach	49.818	6.477	1
+Steinsoultz		FR	Grand Est	47.552	7.337	1
+Stoke Canon		GB	England	50.771	-3.508	1
+Strem		AT	Burgenland	47.045	16.414	1
+Steinheim		DE	Hesse	50.444	8.924	1
+Struhařov		CZ	Central Bohemia	49.766	14.762	1
+Stómio		GR	Thessaly	39.868	22.732	1
+Strzyżowice		PL	Lublin	51.048	22.440	1
+Strykersville		US	New York	42.705	-78.448	1
+Stetten		DE	Rheinland-Pfalz	49.669	8.092	1
+Stratton		US	Colorado	38.748	-105.150	1
+Strawn		US	Texas	32.552	-98.498	1
+Stanstead-Est		CA	Quebec	45.100	-72.049	1
+Stazione		IT	Trentino-Alto Adige	46.895	11.441	1
+Stockton		US	Utah	40.453	-112.361	1
+Stansbury		AU	South Australia	-34.911	137.799	1
+Știrbăț		RO	Suceava	47.555	26.493	1
+Stanton		US	Iowa	40.982	-95.104	1
+Stolovichi		BY	Brest	53.214	26.038	1
+Stoltenhagen		DE	Mecklenburg-Vorpommern	54.157	13.079	1
+Stromboli		IT	Sicily	38.803	15.238	1
+Stronsdorf		AT	Lower Austria	48.652	16.299	1
+Strupčice		CZ	Ústí nad Labem Region	50.471	13.531	1
+Stari Slankamen		RS	Vojvodina	45.142	20.258	1
+Stary Zamość		PL	Lublin	50.820	23.172	1
+Strengberg		AT	Lower Austria	48.143	14.652	1
+Štěpánovice		CZ	South Bohemian Region	49.002	14.653	1
+Ștefănești		RO	Călărași County	44.511	26.738	1
+Straffan		IE	Leinster	53.314	-6.614	1
+Stružná		CZ	Carlsbad Region	50.183	13.006	1
+Stublach		DE	Thuringia	50.917	12.044	1
+Stadlern		DE	Bavaria	49.507	12.612	1
+Stankovci		HR	Zadar	43.910	15.700	1
+Stazzona		IT	Lombardy	46.139	9.275	1
+Stecklenberg		DE	Saxony-Anhalt	51.733	11.088	1
+Stangental		AT	Lower Austria	48.010	15.581	1
+Stanislavchyk		UA	Mykolaiv	48.138	30.792	1
+Stinson Beach		US	California	37.900	-122.644	1
+Stockbridge		US	Wisconsin	44.072	-88.299	1
+Staple		FR	Hauts-de-France	50.749	2.454	1
+Stoetze		DE	Lower Saxony	53.067	10.785	1
+Stari Trg		SI	Urban Municipality of Slovenj Gradec	46.500	15.067	1
+Stony Rise		AU	Tasmania	-41.196	146.330	1
+Štěnovický Borek		CZ	Plzeň Region	49.650	13.427	1
+Stein		AT	Lower Austria	48.189	15.981	1
+Stazione		IT	Piedmont	44.962	7.949	1
+Stavele		BE	Flanders	50.941	2.672	1
+Stepaside		GB	Wales	51.735	-4.694	1
+Stanton Harcourt		GB	England	51.749	-1.402	1
+Stara Dąbrowa		PL	West Pomerania	53.422	15.144	1
+Stádlec		CZ	South Bohemian Region	49.380	14.495	1
+Stourpaine		GB	England	50.885	-2.198	1
+Star Junction		US	Pennsylvania	40.063	-79.764	1
+Stara Yahilnytsia		UA	Ternopil	48.978	25.710	1
+Stânca		RO	Suceava	47.821	26.271	1
+Střelná		CZ	Zlín	49.177	18.098	1
+Staré Ždánice		CZ	Pardubice Region	50.124	15.721	1
+Strâmtu		RO	Gorj County	44.776	23.113	1
+Stupărei		RO	Vâlcea County	45.017	24.280	1
+Stevens		US	Pennsylvania	40.216	-76.155	1
+Star Karaorman		MK	Shtip	41.782	22.204	1
+Stavky		UA	Mykolaiv	47.262	31.320	1
+Stambolovo		BG	Haskovo	41.767	25.650	1
+Stazione Morrovalle		IT	The Marches	43.281	13.587	1
+Stolno		PL	Kujawsko-Pomorskie	53.322	18.505	1
+Strathkinness		GB	Scotland	56.335	-2.876	1
+Storkau		DE	Saxony-Anhalt	51.228	11.924	1
+Ștubeiu		RO	Prahova	45.221	26.018	1
+Steenwijksmoer		NL	Drenthe	52.669	6.699	1
+St. Lunaire-Griquet		CA	Newfoundland and Labrador	51.517	-55.465	1
+Streisângeorgiu		RO	Hunedoara County	45.727	23.023	1
+Stará Ves		CZ	Olomouc Region	49.381	17.492	1
+Starks		US	Maine	44.731	-69.966	1
+Střílky		CZ	Zlín	49.140	17.215	1
+Střížovice		CZ	South Bohemian Region	49.140	15.157	1
+St. Claude		CA	Manitoba	49.659	-98.342	1
+Starosillia		UA	Odesa	46.891	30.090	1
+Steinmaur / Nieder-Steinmaur		CH	Zurich	47.493	8.449	1
+Stouchsburg		US	Pennsylvania	40.380	-76.232	1
+Stoúpa		GR	Peloponnese	36.844	22.260	1
+Streithausen		DE	Rheinland-Pfalz	50.694	7.815	1
+Strezeni		RO	Buzău County	45.150	26.483	1
+Strzegocice		PL	Subcarpathia	49.951	21.322	1
+Studence		SI	Municipality of Žalec	46.309	15.163	1
+Știubei		RO	Buzău County	45.378	27.143	1
+Steindorf		AT	Salzburg	47.287	12.644	1
+Stugun		SE	Jämtland	63.167	15.600	1
+Stutton		GB	England	51.970	1.132	1
+Stuart		US	Nebraska	42.599	-99.143	1
+Strienzing		AT	Upper Austria	47.979	14.103	1
+Strohanivka		UA	Zaporizhzhia	46.677	35.864	1
+Stara Fužina		SI	Municipality of Bohinj	46.288	13.893	1
+Stinstedt		DE	Lower Saxony	53.473	8.709	1
+St. Walburg		CA	Saskatchewan	53.635	-109.203	1
+Stará Červená Voda		CZ	Olomouc Region	50.329	17.201	1
+Stejaru		RO	Prahova	44.838	25.961	1
+Staldenried		CH	Valais	46.229	7.883	1
+Stampa		CH	Grisons	46.343	9.591	1
+Stanz bei Landeck		AT	Tyrol	47.148	10.553	1
+Ștefănești		RO	Gorj County	44.981	23.566	1
+Statz		AT	Tyrol	47.117	11.450	1
+Stepanshchino		RU	Moscow Oblast	55.249	38.528	1
+Store Damme		DK	Zealand	54.915	12.163	1
+Stepove		UA	Cherkasy	49.539	32.558	1
+Stummerberg		AT	Tyrol	47.283	11.917	1
+Stoof		NL	North Brabant	51.599	4.478	1
+Strmec		HR	Zagreb	45.708	15.917	1
+Štáblovice		CZ	Moravian-Silesian Region	49.880	17.819	1
+Stagecoach		US	Texas	30.145	-95.714	1
+Stallone-Talavorno		IT	Tuscany	44.317	9.917	1
+Stanford		US	Illinois	40.435	-89.218	1
+Stránecká Zhoř		CZ	Vysocina	49.380	15.927	1
+Stary Barcik		PL	Mazovia	52.379	19.835	1
+Stavrodrómi		GR	Central Macedonia	40.712	22.217	1
+Stavyshche		UA	Zhytomyr Oblast	50.400	29.527	1
+Staffhorst		DE	Lower Saxony	52.723	8.974	1
+Stare Plavnice		HR	Bjelovar-Bilogora	45.894	16.808	1
+Staro Topolje		HR	Brod-Posavina	45.190	18.248	1
+Strakhovo		RU	Tula Oblast	54.736	37.265	1
+Strunjan		SI	Municipality of Piran	45.525	13.606	1
+Stívos		GR	Central Macedonia	40.650	23.303	1
+Steyrling		AT	Upper Austria	47.806	14.131	1
+Stoke Goldington		GB	England	52.131	-0.778	1
+Stiatico		IT	Emilia-Romagna	44.619	11.361	1
+Stebbins		US	Alaska	63.520	-162.289	1
+Steinhaus am Semmering		AT	Styria	47.617	15.800	1
+Stráž nad Ohří		CZ	Carlsbad Region	50.338	13.051	1
+Star Prairie		US	Wisconsin	45.197	-92.531	1
+Stazione di Fasano		IT	Apulia	40.847	17.382	1
+Stanisławów		PL	Mazovia	52.411	20.964	1
+Stefáni		GR	Epirus	39.181	20.790	1
+Stixneusiedl		AT	Lower Austria	48.045	16.676	1
+Stoutsville		US	Ohio	39.605	-82.829	1
+Stuifakker		NL	South Holland	51.884	4.062	1
+Staroavramivka		UA	Poltava	49.816	33.392	1
+Strand		NO	Nordland	68.697	15.449	1
+Stöttera		AT	Burgenland	47.768	16.461	1
+Stöttera	Stoettera	AT	Burgenland	47.768	16.461	1
+St. Jean Baptiste		CA	Manitoba	49.266	-97.340	1
+Steinbach		DE	Thuringia	51.422	10.219	1
+Strmec Podravski		HR	Varaždin	46.363	16.183	1
+Staré Hobzí		CZ	South Bohemian Region	49.010	15.453	1
+Steinbrunn-le-Haut		FR	Grand Est	47.660	7.348	1
+Stenico		IT	Trentino-Alto Adige	46.051	10.856	1
+Stenlejsotztetic		MX	Chiapas	16.928	-92.826	1
+Stoiculești		RO	Vâlcea County	44.589	24.117	1
+Strangolagalli		IT	Lazio	41.600	13.492	1
+Stratoníki		GR	Central Macedonia	40.528	23.763	1
+Staven		DE	Mecklenburg-Vorpommern	53.628	13.404	1
+Stubička Slatina		HR	Krapina-Zagorje	45.976	15.873	1
+Stöckelsberg		DE	Bavaria	49.384	11.438	1
+Stöckelsberg	Stoeckelsberg	DE	Bavaria	49.384	11.438	1
+Streatley		GB	England	51.946	-0.444	1
+Stiago		IT	Veneto	45.776	12.889	1
+Strong		US	Arkansas	33.108	-92.335	1
+State Line		US	Mississippi	31.436	-88.474	1
+Stružec		HR	Sisak-Moslavina	45.528	16.554	1
+Stjärnhov		SE	Södermanland	59.083	17.000	1
+Stjärnhov	Stjaernhov	SE	Södermanland	59.083	17.000	1
+Studenec		CZ	Vysocina	49.200	16.065	1
+Stara Bohdanivka		UA	Mykolaiv	46.838	31.909	1
+Stuľany		SK	Prešov Region	49.143	21.404	1
+Strážovice		CZ	South Moravian	49.009	17.047	1
+Staré Hory		SK	Banská Bystrica Region	48.839	19.115	1
+Stevington		GB	England	52.168	-0.555	1
+Štědrá		CZ	Carlsbad Region	50.058	13.114	1
+St. Mary's		US	Alaska	62.053	-163.178	1
+Stark		US	New Hampshire	44.601	-71.425	1
+Stewart		US	Minnesota	44.725	-94.486	1
+Stavkove		UA	Poltava	49.967	34.333	1
+Stavkove		UA	Poltava	49.978	34.320	1
+Stanford Merthyr		AU	New South Wales	-32.825	151.494	1
+Stařechovice		CZ	Olomouc Region	49.533	17.054	1
+Steinthaleben		DE	Thuringia	51.395	11.025	1
+St. Jacques-Coomb's Cove		CA	Newfoundland and Labrador	47.467	-55.515	1
+Ştefan cel Mare		RO	Constanța County	44.301	28.077	1
+Stančić		HR	Zagreb County	45.850	16.283	1
+Steinhorst		DE	Schleswig-Holstein	53.721	10.485	1
+Stockwell		US	Indiana	40.286	-86.771	1
+Stedham		GB	England	50.994	-0.771	1
+Stow cum Quy		GB	England	52.223	0.225	1
+Strajane		MK	Gostivar	41.722	21.002	1
+Stallhof		AT	Styria	46.883	15.283	1
+Staré Hamry		CZ	Moravian-Silesian Region	49.473	18.446	1
+Stepanivka		UA	Poltava	49.526	32.926	1
+Stijena		ME	Podgorica	42.519	19.258	1
+Stroumpí		CY	Pafos	34.888	32.481	1
+Střeň		CZ	Olomouc Region	49.692	17.154	1
+Stanley		AU	Tasmania	-40.761	145.296	1
+Steige		FR	Grand Est	48.362	7.235	1
+Stari Gradac		HR	Virovitica-Podravina	45.924	17.291	1
+Stournaraíïka		GR	Thessaly	39.453	21.490	1
+Steinhäusl		AT	Lower Austria	48.157	15.952	1
+Steinhäusl	Steinhaeusl	AT	Lower Austria	48.157	15.952	1
+Strugovo		MK	Demir Hisar	41.200	21.181	1
+Steinrode		DE	Thuringia	51.502	10.493	1
+Stará Ves		CZ	Moravian-Silesian Region	49.958	17.236	1
+Stillmore		US	Georgia	32.442	-82.215	1
+Straky		CZ	Central Bohemia	50.234	14.959	1
+Stollhof		AT	Lower Austria	47.831	16.070	1
+Ștubeie Tisa		RO	Dâmbovița County	45.067	25.519	1
+Stetsonville		US	Wisconsin	45.077	-90.315	1
+Strattanville		US	Pennsylvania	41.202	-79.328	1
+Strömsfors		SE	Östergötland	58.680	16.330	1
+Strömsfors	Stroemsfors	SE	Östergötland	58.680	16.330	1
+Stetteldorf am Wagram		AT	Lower Austria	48.408	16.019	1
+Stockton		US	New Jersey	40.408	-74.978	1
+St Johnston		IE	Ulster	54.936	-7.461	1
+Stanzach		AT	Tyrol	47.383	10.567	1
+Strembo		IT	Trentino-Alto Adige	46.120	10.751	1
+Strijtem		BE	Flanders	50.842	4.117	1
+Stubbendorf		DE	Mecklenburg-Vorpommern	53.950	12.814	1
+Starbrick		US	Pennsylvania	41.840	-79.205	1
+Stio		IT	Campania	40.310	15.252	1
+Stieglitz		AU	Tasmania	-41.322	148.306	1
+Știoborăni		RO	Vaslui County	46.746	27.858	1
+Stare Czarnowo		PL	West Pomerania	53.279	14.779	1
+Stănija		RO	Hunedoara County	46.173	22.985	1
+Staunton		US	Indiana	39.488	-87.189	1
+Știnăpari		RO	Caraș-Severin County	44.846	21.735	1
+Stebni		UA	Chernivtsi	48.086	25.020	1
+Stepanivka		UA	Kirovohrad	48.047	32.465	1
+Stewart		CA	British Columbia	55.936	-129.987	1
+Storozhove		UA	Poltava	49.663	34.953	1
+Studeněves		CZ	Central Bohemia	50.224	14.044	1
+Steffenshagen		DE	Mecklenburg-Vorpommern	54.105	11.822	1
+Strömma		SE	Stockholm	59.708	19.000	1
+St-Bruno-de-Kamouraska		CA	Quebec	47.457	-69.754	1
+Stara Vodolaha		UA	Kharkiv	49.788	35.834	1
+Stanwell Tops		AU	New South Wales	-34.219	150.976	1
+Stare Grabie		PL	Mazovia	52.370	21.319	1
+Sterling		US	Michigan	44.033	-84.023	1
+Stoke by Clare		GB	England	52.062	0.538	1
+Stryhalnia		UA	Zakarpattia	48.571	23.576	1
+Stockdale		US	Pennsylvania	40.083	-79.848	1
+Stonewall		US	Texas	30.236	-98.664	1
+Standing Pine		US	Mississippi	32.674	-89.433	1
+Studnice		CZ	South Moravian	49.376	16.881	1
+Strone		GB	Scotland	55.986	-4.906	1
+Ston		HR	Dubrovnik-Neretva	42.839	17.696	0
+Strohn		DE	Rheinland-Pfalz	50.117	6.917	0
+Stein-Neukirch		DE	Rheinland-Pfalz	50.676	8.055	0
+Stângăceaua		RO	Mehedinți County	44.609	23.313	0
+Stockhausen-Illfurth		DE	Rheinland-Pfalz	50.647	7.987	0
+Steindorf am Ossiacher See		AT	Carinthia	46.698	14.009	0
+Stall		AT	Carinthia	46.891	13.037	0
+Stelle-Wittenwurth		DE	Schleswig-Holstein	54.267	9.050	0
+Stocksee		DE	Schleswig-Holstein	54.090	10.342	0
+Stakendorf		DE	Schleswig-Holstein	54.389	10.423	0
+Steinalben		DE	Rheinland-Pfalz	49.317	7.650	0
+Stein		AT	Styria	46.998	16.087	0
+Studenzen		AT	Styria	47.006	15.754	0
+Stelvio		IT	Trentino-Alto Adige	46.598	10.546	0
+Steenfeld		DE	Schleswig-Holstein	54.142	9.378	0
+Štrigova		HR	Međimurje	46.502	16.288	0
+Stannington		GB	England	55.109	-1.669	0
+Stubben		DE	Schleswig-Holstein	53.733	10.435	0
+Stadl an der Mur		AT	Styria	47.083	13.967	0
+Strachówka		PL	Mazovia	52.427	21.635	0
+Stafstedt		DE	Schleswig-Holstein	54.171	9.661	0
+Stanford		US	Montana	47.154	-110.218	0
+Stoltenberg		DE	Schleswig-Holstein	54.343	10.347	0
+Stanardsville		US	Virginia	38.297	-78.440	0
+Stanton		US	North Dakota	47.321	-101.382	0
+Strotzbüsch		DE	Rheinland-Pfalz	50.110	6.967	0
+Strotzbüsch	Strotzbuesch	DE	Rheinland-Pfalz	50.110	6.967	0
+Stahlhofen		DE	Rheinland-Pfalz	50.394	7.859	0
+Stagsden		GB	England	52.130	-0.567	0
+Stella Cilento		IT	Campania	40.232	15.093	0
+Stebach		DE	Rheinland-Pfalz	50.517	7.650	0
+Straume		NO	Nordland	68.689	14.472	0
+Strüth		DE	Rheinland-Pfalz	50.133	7.883	0
+Stapleton		US	Nebraska	41.480	-100.513	0
+Štefanje		HR	Bjelovar-Bilogora	45.805	16.720	0
+Stanghe		IT	Trentino-Alto Adige	46.882	11.378	0
+Stallehr		AT	Vorarlberg	47.140	9.856	0
+Steinheuterode		DE	Thuringia	51.383	10.067	0
+Statzendorf		AT	Lower Austria	48.308	15.641	0
+Stambach		AT	Styria	47.333	15.933	0
+Steinsberg		DE	Rheinland-Pfalz	50.333	7.950	0
+Straden		AT	Styria	46.809	15.868	0
+Staiti		IT	Calabria	38.000	16.033	0
+Stara Błotnica		PL	Mazovia	51.547	20.975	0
+Stössing		AT	Lower Austria	48.123	15.814	0
+Stössing	Stoessing	AT	Lower Austria	48.123	15.814	0
+Steinen		DE	Rheinland-Pfalz	50.583	7.800	0
+Stangheck		DE	Schleswig-Holstein	54.712	9.862	0
+Stürzelbach		DE	Rheinland-Pfalz	50.650	7.617	0
+Strukdorf		DE	Schleswig-Holstein	53.921	10.487	0
+Staffa		IT	Piedmont	45.969	7.967	0
+Starkenburg		DE	Rheinland-Pfalz	49.955	7.140	0
+Steineberg		DE	Rheinland-Pfalz	50.183	6.917	0
+Steeg		AT	Tyrol	47.244	10.294	0
+Stipsdorf		DE	Schleswig-Holstein	53.942	10.335	0
+Stainz bei Straden		AT	Styria	46.824	15.892	0
+Steinborn		DE	Rheinland-Pfalz	50.067	6.633	0
+Stockenboi		AT	Carinthia	46.724	13.492	0
+Standenbühl		DE	Rheinland-Pfalz	49.600	7.983	0
+Standenbühl	Standenbuehl	DE	Rheinland-Pfalz	49.600	7.983	0
+Stein-Wingert		DE	Rheinland-Pfalz	50.722	7.741	0
+Stenzengreith		AT	Styria	47.200	15.517	0
+Strambinello		IT	Piedmont	45.423	7.770	0
+Stara Gradiška		HR	Brod-Posavina	45.149	17.247	0
+Stahlberg		DE	Rheinland-Pfalz	49.667	7.783	0
+Steiningen		DE	Rheinland-Pfalz	50.183	6.917	0
+Steinbach am Attersee		AT	Upper Austria	47.831	13.546	0
+Steuerberg		AT	Carinthia	46.788	14.113	0
+St. Georgen am Längsee		AT	Carinthia	46.781	14.430	0
+St. Georgen am Längsee	St. Georgen am Laengsee	AT	Carinthia	46.781	14.430	0
+Stănești		RO	Vâlcea County	44.817	24.050	0
+Stanau		DE	Thuringia	50.783	11.733	0
+Stördorf		DE	Schleswig-Holstein	53.915	9.426	0
+Steinbach		DE	Rheinland-Pfalz	50.043	7.594	0
+Stroppo		IT	Piedmont	44.507	7.127	0
+Störkathen		DE	Schleswig-Holstein	53.983	9.750	0
+Strübbel		DE	Schleswig-Holstein	54.260	8.972	0
+Strübbel	Struebbel	DE	Schleswig-Holstein	54.260	8.972	0
+Stockem		DE	Rheinland-Pfalz	49.933	6.383	0
+Stazione Valmozzola		IT	Emilia-Romagna	44.579	9.943	0
+Stregna		IT	Friuli Venezia Giulia	46.127	13.578	0
+Strickscheid		DE	Rheinland-Pfalz	50.133	6.317	0
+Stockville		US	Nebraska	40.533	-100.383	0
+St Anne		GG	Alderney	49.715	-2.208	0
+St Lars		SE	Skåne	55.686	13.181	0
+St Martin		GG	St Martin	49.437	-2.555	0
+St Marys		US	Georgia	30.757	-81.572	0
+St-Légier-La Chiésaz		CH	Vaud	46.472	6.874	0
+St. Buryan		GB	England	50.074	-5.623	0
+St. Georges		GB	England	51.362	-2.898	0
+St. Peter		DE	Baden-Wurttemberg	48.016	8.033	0
+St. Ruprecht-Falkendorf		AT	Styria	47.101	14.018	0
+Staatz		AT	Lower Austria	48.676	16.487	0
+Stadl-Paura		AT	Upper Austria	48.083	13.867	0
+Stagen		ID	South Kalimantan	-3.305	116.178	0
+Stainborough		GB	England	53.526	-1.518	0
+Stainton		GB	England	53.433	-1.167	0
+Stalbe		LV	Cēsis Municipality	57.371	25.031	0
+Stallwang		DE	Bavaria	49.051	12.655	0
+Stammham		DE	Bavaria	48.856	11.455	0
+Stanton Drew		GB	England	51.367	-2.586	0
+Stanyshivka		UA	Zhytomyr Oblast	50.220	28.729	0
+Stapel		DE	Schleswig-Holstein	54.355	9.230	0
+Stapleford		GB	England	51.117	-1.900	0
+Stari Grad		RS	Central Serbia	44.818	20.462	0
+Starosiltsi		UA	Zhytomyr Oblast	50.408	28.993	0
+Staroye Shaygovo		RU	Mordoviya Republic	54.306	44.473	0
+Startforth		GB	England	54.539	-1.930	0
+Stasiun		ID	East Java	-8.041	113.279	0
+Stattegg		AT	Styria	47.133	15.417	0
+Stavenhagen		DE	Mecklenburg-Vorpommern	53.699	12.909	0
+Steblevë		AL	Elbasan County	41.337	20.470	0
+Steinau		DE	Lower Saxony	53.682	8.886	0
+Steinberg		DE	Bavaria	49.283	12.183	0
+Steinburg		DE	Schleswig-Holstein	53.844	9.575	0
+Steinfeld		DE	Schleswig-Holstein	54.600	9.745	0
+Steinhausen an der Rottum		DE	Baden-Wurttemberg	48.017	9.967	0
+Steinsdalen		NO	Trøndelag	64.299	10.513	0
+Stepanky		UA	Cherkasy	49.317	31.983	0
+Stepne		UA	Zaporizhzhia	47.797	35.306	0
+Steppingley		GB	England	52.008	-0.529	0
+Sticklberg		AT	Styria	47.530	15.779	0
+Stinstedt		DE	Lower Saxony	53.661	8.972	0
+Stockton		GB	England	51.145	-2.032	0
+Stodolichi		BY	Homyel’ Voblasc’	51.731	28.491	0
+Stoke		GB	England	53.250	-2.867	0
+Stoke upon Tern		GB	England	52.850	-2.533	0
+Stolpe		DE	Mecklenburg-Vorpommern	53.869	13.989	0
+Stondon		GB	England	52.002	-0.319	0
+Stoney Ground		AI	Stoney Ground	18.220	-63.046	0
+Stony Stratford		GB	England	52.057	-0.853	0
+Stordal		NO	Møre og Romsdal	62.382	6.986	0
+Stoung		KH	Kampong Thom	12.940	104.571	0
+Straume		NO	Vestland	60.361	5.122	0
+Stretton		GB	England	53.333	-2.567	0
+Strilky		UA	Lviv	49.332	22.979	0
+Strum		AL	Fier County	40.751	19.738	0
+Stryieva		UA	Zhytomyr Oblast	50.527	27.625	0
+Strážná		CZ	Pardubice Region	49.911	16.711	0
+Studena		UA	Vinnytsia	48.143	28.854	0
+Studenyky		UA	Kyiv Oblast	50.202	31.616	0
+Stueng Saen		KH	Kampong Thom	12.711	104.891	0
+Stueng Trang		KH	Kampong Cham	12.256	105.535	0
+Stêr Giyān		AF	Paktika	32.977	69.373	0
+Støren		NO	Trøndelag	63.039	10.285	0
+Ştefan Cel Mare		RO	Bacău County	46.205	26.855	0

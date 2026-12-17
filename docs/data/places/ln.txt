@@ -1,0 +1,29 @@
+London	lndn	GB	England	51.509	-0.126	8962
+Linyi	lnyy	CN	Shandong	35.063	118.343	2744
+London	lndn	CA	Ontario	42.983	-81.233	422
+London	lndn  antaryw	CA	Ontario	42.983	-81.233	422
+Lincoln	lnkn	US	Nebraska	40.800	-96.667	295
+Lincoln	lnkn  nybraska	US	Nebraska	40.800	-96.667	295
+Linz	lnz	AT	Upper Austria	48.306	14.286	214
+Linköping	lnkwmng	SE	Östergötland	58.411	15.622	167
+Linköping	lnkwpng	SE	Östergötland	58.411	15.622	167
+Linköping	lnshwpng	SE	Östergötland	58.411	15.622	167
+Lancaster	lnkstr  kalyfrnya	US	California	34.698	-118.137	161
+Lancaster	lnqstr	US	California	34.698	-118.137	161
+Lansing	lnsnګ	US	Michigan	42.733	-84.556	113
+Lansing	lnsyng	US	Michigan	42.733	-84.556	113
+Lansing	lnsyng  myshygan	US	Michigan	42.733	-84.556	113
+Leninsk-Kuznetsky	lnynsk-kwzntsky	RU	Kuzbass	54.657	86.174	109
+Leninsk-Kuznetsky	lnynsk-kwzntskyy	RU	Kuzbass	54.657	86.174	109
+Lincoln	lnkn  anglstan	GB	England	53.227	-0.538	104
+Lincoln	lnkwln	GB	England	53.227	-0.538	104
+Lindi	lndy	TZ	Lindi	-9.997	39.716	95
+Lankaran	lnkaran	AZ	Lənkəran	38.754	48.851	89
+Langarūd	lngrwd	IR	Gilan Province	37.195	50.153	79
+Lincoln Park	lnkn park  shkagw	US	Illinois	41.922	-87.648	67
+Leninogorsk	lnynwghwrsk	RU	Tatarstan Republic	54.597	52.451	66
+Leninogorsk	lnynwgwrsk  rwsyh	RU	Tatarstan Republic	54.597	52.451	66
+Lancaster	lnkstr  pnsylwanya	US	Pennsylvania	40.038	-76.306	59
+Lunglei	lnglyy	IN	Mizoram	22.892	92.742	57
+Lniano		PL	Kujawsko-Pomorskie	53.528	18.213	1
+Lnáře		CZ	South Bohemian Region	49.458	13.784	1

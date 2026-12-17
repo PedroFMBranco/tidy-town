@@ -1,0 +1,103 @@
+Jinan	済南	CN	Shandong	36.668	116.997	8353
+Jinan	済南市	CN	Shandong	36.668	116.997	8353
+Chennai	清奈	IN	Tamil Nadu	13.088	80.278	4681
+Wenzhou	温州	CN	Zhejiang	27.999	120.667	2650
+Wenzhou	温州市	CN	Zhejiang	27.999	120.667	2650
+Wenzhou	溫州市	CN	Zhejiang	27.999	120.667	2650
+Chengtangcun	滕县	CN	Shandong	35.084	117.191	1756
+Chengtangcun	滕州	CN	Shandong	35.084	117.191	1756
+Chengtangcun	滕州市	CN	Shandong	35.084	117.191	1756
+Qingyuan	清远	CN	Guangdong	23.700	113.033	1738
+Qingyuan	清远市	CN	Guangdong	23.700	113.033	1738
+Qingyuan	清遠	CN	Guangdong	23.700	113.033	1738
+Qingyuan	清遠市	CN	Guangdong	23.700	113.033	1738
+Zhanjiang	湛江	CN	Guangdong	21.234	110.387	1401
+Zhanjiang	湛江市	CN	Guangdong	21.234	110.387	1401
+Jining	済寧市	CN	Shandong	35.405	116.581	1241
+Weinan	渭南	CN	Shaanxi	34.504	109.509	1199
+Weinan	渭南市	CN	Shaanxi	34.504	109.509	1199
+Ottawa	渥太華	CA	Ontario	45.411	-75.698	1017
+Huzhou	湖州	CN	Zhejiang	30.870	120.093	1016
+Huzhou	湖州市	CN	Zhejiang	30.870	120.093	1016
+Xiangtan	湘潭	CN	Hunan	27.850	112.900	959
+Xiangtan	湘潭市	CN	Hunan	27.850	112.900	959
+Cancún	港觀	MX	Quintana Roo	21.174	-86.847	889
+Cheongju-si	清州市	KR	North Chungcheong	36.637	127.490	852
+Thanh Hóa	清化市	VN	Thanh Hóa Province	19.800	105.767	850
+Hamamatsu	滨松市	JP	Shizuoka	34.700	137.733	792
+Chuzhou	滁州	CN	Anhui	32.322	118.298	783
+Chuzhou	滁州市	CN	Anhui	32.322	118.298	783
+Winnipeg	温尼伯	CA	Manitoba	49.884	-97.147	750
+Binzhou	滨州市	CN	Shandong	37.367	118.017	683
+Vancouver	溫哥華	CA	British Columbia	49.250	-123.119	662
+Kotō	湖東	JP	Kumamoto	32.779	130.745	544
+Cangzhou	滄州	CN	Hebei	38.311	116.853	528
+Cangzhou	滄州市	CN	Hebei	38.311	116.853	528
+Jeju City	済州市	KR	Jeju-do	33.510	126.522	489
+Windhoek	温得和克	NA	Khomas Region	-22.559	17.083	386
+Windhoek	溫得和克	NA	Khomas Region	-22.559	17.083	386
+Windhoek	溫荷克	NA	Khomas Region	-22.559	17.083	386
+Chongjin	清津市	KP	North Hamgyong	41.796	129.776	327
+Tanghe	滨河	CN	Henan	32.685	112.832	278
+Minato City	港区	JP	Tokyo	35.658	139.751	260
+Winston-Salem	温斯顿-塞勒姆	US	North Carolina	36.100	-80.244	241
+Xiangxiang	湘乡	CN	Hunan	27.733	112.533	235
+Xiangxiang	湘乡市	CN	Hunan	27.733	112.533	235
+Xiangxiang	湘郷市	CN	Hunan	27.733	112.533	235
+Shibuya	渋谷	JP	Tokyo	35.659	139.707	231
+Shibuya	渋谷区	JP	Tokyo	35.659	139.707	231
+Windsor	温莎	CA	Ontario	42.300	-83.017	230
+Townsville	湯士威路	AU	Queensland	-19.266	146.806	201
+Vancouver	溫哥華	US	Washington	45.639	-122.661	196
+Shahrisabz	渴石	UZ	Qashqadaryo	39.058	66.834	143
+Chiang Mai	清迈	TH	Chiang Mai	18.790	98.985	127
+Chiang Mai	清邁	TH	Chiang Mai	18.790	98.985	127
+Winterthur	温特图尔	CH	Zurich	47.506	8.724	112
+Didao	滴道	CN	Heilongjiang	45.347	130.837	110
+Didao	滴道区	CN	Heilongjiang	45.347	130.837	110
+Waterloo	滑鐵盧	CA	Ontario	43.467	-80.516	105
+Wembley	温布利	GB	England	51.552	-0.297	90
+Toms River	湯姆斯河	US	New Jersey	39.954	-74.198	89
+Timbuktu	湯瀑圖	ML	Tombouctou	16.773	-3.007	84
+Wensu	温宿	CN	Xinjiang	41.275	80.236	83
+Wensu	温宿县	CN	Xinjiang	41.275	80.236	83
+Chiang Rai	清萊	TH	Chiang Rai	19.909	99.832	79
+Kiyose	清瀬	JP	Tokyo	35.780	139.530	76
+Qingquan	清泉	CN	Hubei	30.451	115.256	76
+Qingquan	清泉镇	CN	Hubei	30.451	115.256	76
+Shibukawa	渋川	JP	Gunma	36.483	139.000	76
+Shibukawa	渋川市	JP	Gunma	36.483	139.000	76
+Licheng	溧阳市	CN	Jiangsu	31.428	119.484	72
+Wimbledon	温布尔登	GB	England	51.422	-0.208	68
+Wimbledon	温布尔登网球锦标赛	GB	England	51.422	-0.208	68
+Wimbledon	溫布頓	GB	England	51.422	-0.208	68
+Eau Claire	清水市	US	Wisconsin	44.811	-91.498	68
+Shuangfengqiao	渝北区	CN	Chongqing	29.719	106.627	68
+Wenling	温岭	CN	Zhejiang	28.375	121.384	67
+Kiyosu	清須	JP	Aichi	35.217	136.833	67
+Kiyosu	清須市	JP	Aichi	35.217	136.833	67
+Lushar	湟中县	CN	Qinghai	36.484	101.563	67
+Qingyang	清洋	CN	Shandong	37.496	121.258	66
+Qingyang	清洋街道	CN	Shandong	37.496	121.258	66
+Hepingjie	湾沟	CN	Jilin	42.060	126.916	65
+Hepingjie	湾沟镇	CN	Jilin	42.060	126.916	65
+Taunton	湯頓	GB	England	51.015	-3.103	65
+Tonypandy	湯尼潘帝	GB	Wales	51.622	-3.455	63
+Lake Elsinore	湖埃尔西诺	US	California	33.668	-117.327	62
+Tenkodogo	滕科多戈	BF	Centre-Est	11.784	-0.372	62
+Kosai	湖西	JP	Shizuoka	34.701	137.523	60
+Wenxing	湘阴县	CN	Hunan	28.682	112.879	57
+Hutang	湖塘	CN	Jiangsu	31.534	119.490	56
+Yongqing	清水县	CN	Gansu	34.748	106.127	56
+Takizawa	滝沢	JP	Iwate	39.803	141.135	56
+Tønsberg	滕斯贝格	NO	Vestfold	59.268	10.408	55
+Waterloo	滑铁卢，塞拉利昂	SL	Western Area	8.339	-13.071	55
+Manzhouli	満州里	CN	Inner Mongolia	49.600	117.433	55
+Manzhouli	満州里市	CN	Inner Mongolia	49.600	117.433	55
+Manzhouli	满洲里市	CN	Inner Mongolia	49.600	117.433	55
+Konan	湖南	JP	Shiga	34.999	136.097	55
+Xihu	溪湖	TW	Taiwan	23.957	120.479	54
+Qingxichang	清溪场	CN	Chongqing	28.404	108.904	54
+Qingxichang	清溪场镇	CN	Chongqing	28.404	108.904	54
+Duzhou	渡舟	CN	Chongqing	29.878	107.078	52
+Duzhou	渡舟镇	CN	Chongqing	29.878	107.078	52

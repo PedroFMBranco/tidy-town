@@ -1,0 +1,68 @@
+Wuhan	Owhan	CN	Hubei	30.583	114.267	13739
+Ouagadougou	Owagadugu	BF	Centre	12.366	-1.534	2415
+Ufa	Owfa	RU	Bashkortostan Republic	54.743	55.968	1121
+Ulyanovsk	Owlyanovsk	RU	Ulyanovsk	54.328	48.387	627
+Owerri		NG	Imo State	5.484	7.033	545
+Owerri	Owerre	NG	Imo State	5.484	7.033	545
+Owerri	oweli	NG	Imo State	5.484	7.033	545
+Şanlıurfa	Owrfa	TR	Şanlıurfa	37.167	38.794	450
+Şanlıurfa	Owrha	TR	Şanlıurfa	37.167	38.794	450
+Ichinomiya	Owari-ichinomiya	JP	Aichi	35.300	136.800	380
+Utrecht	Owtrext	NL	Utrecht	52.091	5.122	376
+Owo		NG	Ondo State	7.196	5.587	277
+Walsall	Owolsol	GB	England	52.585	-1.984	172
+Ueda	Oweda	JP	Nagano	36.403	138.282	157
+Warren	Oworen	US	Michigan	42.490	-83.013	134
+Umeå	Owmeo	SE	Västerbotten	63.828	20.260	130
+Ulm	Owlm	DE	Baden-Wurttemberg	48.398	9.992	120
+West Bromwich	Owest Bromij	GB	England	52.519	-1.994	103
+Owendo		GA	Estuaire	0.291	9.505	95
+Owendo	Owenda	GA	Estuaire	0.291	9.505	95
+Owariasahi		JP	Aichi	35.208	137.030	83
+Uman	Owman	UA	Cherkasy	48.750	30.219	82
+Wimbledon	Owimbldon	GB	England	51.422	-0.208	68
+Rockville	Owen's Ordinary	US	Maryland	39.084	-77.153	67
+Canoga Park	Owensmouth	US	California	34.201	-118.598	61
+Owensboro		US	Kentucky	37.774	-87.113	59
+Owensboro	Owensborough	US	Kentucky	37.774	-87.113	59
+Ushuaia	Owsuaya	AR	Tierra del Fuego	-54.811	-68.316	57
+Owando		CG	Cuvette	-0.482	15.900	36
+Owasso		US	Oklahoma	36.270	-95.855	35
+Owings Mills		US	Maryland	39.420	-76.780	31
+Owatonna		US	Minnesota	44.084	-93.226	26
+Ōwa		JP	Gunma	36.199	139.495	26
+Owen Sound		CA	Ontario	44.567	-80.943	21
+Owase		JP	Mie	34.067	136.200	17
+Owosso		US	Michigan	42.998	-84.177	15
+Ōwani		JP	Aomori	40.520	140.569	9
+Ōwarino		JP	Niigata	37.012	138.655	9
+Owode		NG	Ogun State	6.949	3.506	9
+Owairaka		NZ	Auckland	-36.888	174.710	6
+Owingen		DE	Baden-Wurttemberg	47.810	9.172	4
+Owego		US	New York	42.103	-76.262	4
+Owltān		IR	Ardabil Province	39.607	47.770	4
+Owschlag		DE	Schleswig-Holstein	54.393	9.592	4
+Owen		DE	Baden-Wurttemberg	48.587	9.450	4
+Owak		PH	Central Visayas	10.550	123.700	3
+Owensville		US	Missouri	38.346	-91.502	3
+Owings		US	Maryland	38.718	-76.601	2
+Owhiro Bay		NZ	Wellington Region	-41.338	174.750	2
+Owens Cross Roads		US	Alabama	34.588	-86.459	2
+Owczarnia		PL	Mazovia	52.111	20.705	2
+Owls Head		US	Maine	44.082	-69.057	2
+Owingsville		US	Kentucky	38.145	-83.764	2
+Owghān		IR	East Azerbaijan	37.905	47.495	2
+Owenton		US	Kentucky	38.537	-84.843	2
+Owensville		US	Indiana	38.272	-87.688	1
+Owmāl		IR	Māzandarān	36.619	53.281	1
+Owston Ferry		GB	England	53.494	-0.780	1
+Owyhee		US	Nevada	41.948	-116.099	1
+Owen		US	Wisconsin	44.949	-90.564	1
+Owslebury		GB	England	51.009	-1.267	1
+Owensville		US	Ohio	39.123	-84.136	1
+Owsa		IR	Māzandarān	36.544	53.257	1
+Owlom		IR	Gilan Province	37.456	49.089	1
+Owlaq		IR	West Azerbaijan	38.152	44.746	1
+Owchūnak		IR	Tehran	35.566	52.235	1
+Owa-Oyibu		NG	Delta	6.183	6.199	0
+Owu-Isin		NG	Kwara State	8.281	5.019	0

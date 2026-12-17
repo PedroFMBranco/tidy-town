@@ -1,0 +1,194 @@
+Chengdu	成都	CN	Sichuan	30.667	104.067	20938
+Chengdu	成都市	CN	Sichuan	30.667	104.067	20938
+Lagos	拉哥斯	NG	Lagos	6.454	3.395	15388
+Lahore	拉合尔	PK	Punjab	31.558	74.351	13004
+Lahore	拉合爾	PK	Punjab	31.558	74.351	13004
+Yangzhou	扬州	CN	Jiangsu	32.397	119.436	4560
+Yangzhou	扬州市	CN	Jiangsu	32.397	119.436	4560
+Rawalpindi	拉瓦尔品第	PK	Punjab	33.597	73.048	3358
+La Paz	拉巴斯	BO	La Paz Department	-16.500	-68.150	2005
+Rabat	拉巴特	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Goiânia	戈亚尼亚	BR	Goiás	-16.679	-49.254	1536
+Fushun	抚顺市	CN	Liaoning	41.887	123.944	1401
+Nouakchott	或索	MR		18.086	-15.979	1185
+Fuzhou	抚州	CN	Jiangxi	27.960	116.333	1090
+Fuzhou	抚州市	CN	Jiangxi	27.960	116.333	1090
+Zaria	扎里亚	NG	Kaduna State	11.111	7.723	980
+Chengde	承徳市	CN	Hebei	40.952	117.959	920
+Chengde	承德	CN	Hebei	40.952	117.959	920
+Chengde	承德市	CN	Hebei	40.952	117.959	920
+Lhasa	拉萨	CN	Tibet	29.650	91.100	868
+Lhasa	拉萨市	CN	Tibet	29.650	91.100	868
+Lhasa	拉薩	CN	Tibet	29.650	91.100	868
+Lhasa	拉薩市	CN	Tibet	29.650	91.100	868
+Zarqa	扎尔卡	JO	Zarqa	32.073	36.088	793
+Torreón	托雷翁	MX	Coahuila	25.544	-103.419	735
+Zaporizhzhya	扎波罗热	UA	Zaporizhzhia	47.852	35.117	710
+Zaporizhzhya	扎波里日扎	UA	Zaporizhzhia	47.852	35.117	710
+Latakia	拉塔基亚	SY	Latakia	35.531	35.791	709
+Gorakhpur	戈勒克布尔	IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	戈勒克布爾	IN	Uttar Pradesh	26.766	83.369	674
+Las Vegas	拉斯維加斯	US	Nevada	36.175	-115.137	642
+Las Vegas	拉斯维加斯	US	Nevada	36.175	-115.137	642
+Rasht	拉什特	IR	Gilan Province	37.276	49.589	595
+Tomsk	托木斯克	RU	Tomsk Oblast	56.500	84.982	574
+Zahedan	扎黑丹	IR	Sistan and Baluchestan	29.496	60.863	552
+Rahim Yar Khan	拉希姆亞爾汗	PK	Punjab	28.420	70.303	517
+Homyel'	戈梅利	BY	Homyel’ Voblasc’	52.434	30.975	501
+Lapu-Lapu City	拉普拉普市	PH	Central Visayas	10.310	123.949	498
+Toluca	托卢卡	MX	México	19.288	-99.653	489
+Laval	拉瓦勒	CA	Quebec	45.570	-73.692	438
+Tonalá	托納拉	MX	Jalisco	20.623	-103.242	409
+Las Palmas de Gran Canaria	拉斯帕尔马斯	ES	Canary Islands	28.102	-15.416	384
+Latur	拉杜爾	IN	Maharashtra	18.397	76.568	383
+Puerto La Cruz	拉克魯斯港	VE	Anzoátegui	10.214	-64.633	370
+Tokorozawa	所沢	JP	Saitama	35.799	139.469	344
+Tokorozawa	所沢市	JP	Saitama	35.799	139.469	344
+Tokorozawa	所澤市	JP	Saitama	35.799	139.469	344
+Zaxo	扎胡	IQ	Duhok	37.149	42.686	297
+Eixample	扩展区	ES	Catalonia	41.389	2.162	266
+Toledo	托莱多	US	Ohio	41.664	-83.555	266
+Laredo	拉雷多	US	Texas	27.506	-99.508	256
+A Coruña	拉科魯尼亞	ES	Galicia	43.371	-8.396	250
+Lubbock	拉伯克	US	Texas	33.578	-101.855	249
+Ramagundam	拉马古恩达姆	IN	Telangana	18.755	79.474	243
+Horlivka	戈爾洛夫卡	UA	Donetsk	48.300	38.017	240
+Nassau	拿騷	BS	New Providence	25.058	-77.343	228
+Nassau	拿骚	BS	New Providence	25.058	-77.343	228
+Radom	拉多姆	PL	Mazovia	51.403	21.147	227
+Ramadi	拉馬迪	IQ	Anbar	33.421	43.308	224
+Tacoma	打金麻	US	Washington	47.253	-122.444	223
+La Ceiba	拉塞瓦	HN	Atlántida Department	15.760	-86.782	222
+La Ceiba	拉塞瓦	HN	Atlántida Department	15.767	-86.833	216
+Gojra	戈杰拉	PK	Punjab	31.149	72.683	214
+Lanús	拉努斯	AR	Buenos Aires	-34.708	-58.391	212
+Latacunga	拉塔昆加	EC	Cotopaxi	-0.934	-78.615	206
+La Pintana	拉平塔納	CL	Santiago Metropolitan	-33.583	-70.634	201
+Toruń	托伦	PL	Kujawsko-Pomorskie	53.014	18.598	197
+La Plata	拉普拉塔	AR	Buenos Aires	-34.921	-57.954	195
+Zabrze	扎布热	PL	Silesia	50.325	18.786	192
+Raebareli	拉埃巴雷利	IN	Uttar Pradesh	26.231	81.233	186
+La Rioja	拉里奧哈	AR	La Rioja	-29.413	-66.856	179
+Lages	拉热斯	BR	Santa Catarina	-27.816	-50.326	172
+Ramat Gan	拉馬干	IL	Tel Aviv	32.082	34.811	172
+La Serena	拉塞雷纳	CL	Coquimbo Region	-29.906	-71.250	155
+Godhra	戈德拉	IN	Gujarat	22.775	73.615	144
+Godhra	戈特拉	IN	Gujarat	22.775	73.615	144
+Torrance	托倫斯	US	California	33.836	-118.341	144
+Torrance	托兰斯	US	California	33.836	-118.341	144
+Torrance	托蘭斯	US	California	33.836	-118.341	144
+Conselheiro Lafaiete	拉法耶蒂顾问城	BR	Minas Gerais	-20.660	-43.786	139
+Larache	拉臘什	MA	Tanger-Tetouan-Al Hoceima	35.193	-6.156	137
+Tasek Glugor	打昔牛汝莪	MY	Penang	5.480	100.498	136
+Narita	成田	JP	Chiba	35.783	140.317	133
+Narita	成田市	JP	Chiba	35.783	140.317	133
+Zhalantun	扎兰屯	CN	Inner Mongolia	48.009	122.737	132
+Zhalantun	扎兰屯市	CN	Inner Mongolia	48.009	122.737	132
+Abiko	我孫子	JP	Chiba	35.867	140.017	132
+Abiko	我孫子市	JP	Chiba	35.867	140.017	132
+Tottenham	托特納姆	GB	England	51.604	-0.068	130
+Baidoa	拜多亞	SO	Bay	3.114	43.650	130
+Tokat	托卡特	TR	Tokat Province	40.314	36.554	130
+La Victoria	拉維多利亞	VE	Aragua	10.227	-67.331	127
+Rafaḩ	拉法市	PS	Gaza Strip	31.297	34.244	126
+Topeka	托皮卡	US	Kansas	39.048	-95.678	126
+Lahti	拉赫蒂	FI	Paijat-Hame	60.983	25.662	122
+Lafayette	拉法葉	US	Louisiana	30.224	-92.020	121
+Zhaoyuan	招远市	CN	Shandong	37.365	120.410	120
+Berkane	拜爾坎	MA	Oriental	34.920	-2.320	119
+Torrejón de Ardoz	托雷洪德亚尔多斯	ES	Madrid	40.455	-3.470	118
+Lavras	拉夫拉斯	BR	Minas Gerais	-21.245	-45.000	111
+Jalai Nur	扎赉诺尔	CN	Inner Mongolia	49.450	117.700	108
+Daly City	戴利城	US	California	37.706	-122.462	107
+Lahad Datu	拿笃	MY	Sabah	5.023	118.329	106
+La Vega	拉維加	DO	La Vega	19.220	-70.531	102
+Las Cruces	拉斯克鲁塞斯	US	New Mexico	32.312	-106.778	102
+Davie	戴维	US	Florida	26.063	-80.233	101
+Errachidia	拉希迪耶	MA	Drâa-Tafilalet	31.931	-4.427	101
+Dhahran	扎哈蘭	SA	Eastern Province	26.289	50.114	100
+Fangshan	房山	CN	Beijing	39.687	115.997	97
+Ramenskoye	拉緬斯科耶	RU	Moscow Oblast	55.563	38.242	96
+Las Rozas de Madrid	拉斯罗萨斯德马德里德	ES	Madrid	40.493	-3.874	96
+Lajeado	拉热阿杜	BR	Rio Grande do Sul	-29.467	-51.961	94
+Ratingen	拉廷根	DE	North Rhine-Westphalia	51.297	6.849	92
+Rafaela	拉斐拉	AR	Santa Fe	-31.253	-61.491	89
+Bais	拜斯	PH	Central Visayas	9.591	123.123	88
+Toledo	托利多	ES	Castille-La Mancha	39.858	-4.023	87
+Toledo	托萊多	ES	Castille-La Mancha	39.858	-4.023	87
+Galway	戈尔韦	IE	Connacht	53.272	-9.051	86
+Goiana	戈亚纳	BR	Pernambuco	-7.561	-35.002	85
+David	戴维	PA	Chiriquí Province	8.427	-82.431	83
+Torrevieja	托雷维耶哈	ES	Valencia	37.979	-0.682	83
+Gosport	戈斯波特	GB	England	50.795	-1.129	82
+Ar Rass	拉斯	SA	Al-Qassim Region	25.869	43.497	82
+Largo	拉哥	US	Florida	27.910	-82.788	81
+Ravenna	拉文納	IT	Emilia-Romagna	44.413	12.201	81
+Goma	戈马	CD	North Kivu	-1.674	29.228	78
+Zahlé	扎赫勒	LB	Bekaa	33.847	35.902	78
+Rugby	拉格比	GB	England	52.371	-1.264	78
+Rahat	拉哈特	IL	Southern District	31.395	34.757	78
+Racine	拉辛	US	Wisconsin	42.726	-87.783	78
+Nazareth	拿撒勒	IL	Northern District	32.701	35.297	77
+La Rochelle	拉罗歇尔	FR	New Aquitaine	46.163	-1.152	77
+La Louvière	拉卢维耶尔	BE	Wallonia	50.487	4.188	77
+Ramla	拉姆拉	IL	Central District	31.926	34.864	76
+Ratnagiri	拉特纳吉里	IN	Maharashtra	16.992	73.310	76
+Loveland	拉夫兰	US	Colorado	40.398	-105.075	75
+Cannes	戛纳	FR	Provence-Alpes-Côte d'Azur	43.551	7.013	75
+Rapid City	拉皮德城	US	South Dakota	44.081	-103.231	74
+Bayreuth	拜罗伊特	DE	Bavaria	49.948	11.579	73
+Lappeenranta	拉彭兰塔	FI	South Karelia	61.059	28.189	73
+Lappeenranta	拉普兰大	FI	South Karelia	61.059	28.189	73
+Daytona Beach	戴通納海灘	US	Florida	29.211	-81.023	73
+Radès	拉迪斯	TN	Ben Arous Governorate	36.769	10.275	72
+Larnaca	拉纳卡	CY	Larnaka	34.922	33.628	72
+Tokmok	托克马克	KG	Chuy Region	42.842	75.301	71
+Lafayette	拉斐特	US	Indiana	40.417	-86.875	71
+Koppal	戈伯尔	IN	Karnataka	15.345	76.155	71
+Koppal	戈伯爾	IN	Karnataka	15.345	76.155	71
+Baiquan	拜泉	CN	Heilongjiang	47.607	126.082	70
+Baiquan	拜泉县	CN	Heilongjiang	47.607	126.082	70
+Baiquan	拜泉镇	CN	Heilongjiang	47.607	126.082	70
+Baikonur	拜科努	KZ	Baikonur	45.617	63.317	70
+Las Piedras	拉斯彼德拉斯	UY	Canelones	-34.730	-56.219	70
+Chengxian Chengguanzhen	成县	CN	Gansu	33.748	105.733	69
+Chengxian Chengguanzhen	成县城关镇	CN	Gansu	33.748	105.733	69
+La Carlota	拉卡洛塔	PH	Western Visayas	10.424	122.921	68
+Davis	戴維斯	US	California	38.545	-121.741	68
+Zadar	扎達爾	HR	Zadar	44.116	15.225	67
+Zamość	扎莫希奇	PL	Lublin	50.723	23.252	66
+Torremolinos	托雷莫利诺斯	ES	Andalusia	36.620	-4.500	65
+Torquay	托基	GB	England	50.462	-3.525	65
+Ramanathapuram	拉马纳塔普拉姆	IN	Tamil Nadu	9.372	78.831	65
+Loughborough	拉夫堡	GB	England	52.767	-1.200	65
+Youngstown	扬斯敦	US	Ohio	41.100	-80.650	65
+La Línea de la Concepción	拉利内亚德拉孔塞普西翁	ES	Andalusia	36.168	-5.348	65
+Ras Tanura	拉斯坦努拉	SA	Eastern Province	26.707	50.067	62
+La Habra	拉哈布拉	US	California	33.932	-117.946	62
+Yangambi	扬甘比	CD	Tshopo	0.768	24.440	62
+Zhaobaoshan	招宝山	CN	Zhejiang	29.970	121.688	62
+Zhaobaoshan	招宝山街道	CN	Zhejiang	29.970	121.688	62
+Labinsk	拉賓斯克	RU	Krasnodar Krai	44.636	40.736	62
+La Mesa	拉米萨	US	California	32.768	-117.023	60
+La Mesa	拉米薩	US	California	32.768	-117.023	60
+Nag Hammâdi	拿戈瑪第	EG	Qena	26.049	32.241	60
+Gobichettipalayam	戈比切蒂帕拉耶姆	IN	Tamil Nadu	11.455	77.442	60
+Gohad	戈哈德	IN	Madhya Pradesh	26.433	78.442	59
+Racibórz	拉齐布日	PL	Silesia	50.092	18.219	58
+Raxaul	拉克奥尔巴扎尔	IN	Bihar	26.980	84.851	56
+Torrelavega	托雷拉韦加	ES	Cantabria	43.349	-4.048	55
+Huguo	护国	CN	Sichuan	28.586	105.367	55
+Tomé	托梅	CL	Biobio	-36.618	-72.956	53
+Zawiercie	扎维尔切	PL	Silesia	50.488	19.417	53
+La Crosse	拉克罗斯	US	Wisconsin	43.801	-91.240	52
+Zarinsk	扎林斯克	RU	Altai Krai	53.708	84.943	52
+Zhawa	扎瓦	CN	Xinjiang	37.214	79.629	52
+Thodupuzha	托杜普扎	IN	Kerala	9.894	76.722	52
+Tŭytepa	托伊捷帕	UZ	Tashkent Region	41.032	69.363	51
+Datong	打通	CN	Chongqing	28.596	106.667	51
+Datong	打通镇	CN	Chongqing	28.596	106.667	51
+Gostivar	戈斯蒂瓦尔	MK	Gostivar	41.796	20.908	51
+Lahr	拉尔	DE	Baden-Wurttemberg	48.340	7.869	51
+Lakewood	拉克伍德	US	Ohio	41.482	-81.798	51
+La Calera	拉卡萊拉	CL	Valparaiso	-32.787	-71.198	50
+Rawalakot	拉沃拉果德	PK	Azad Kashmir	33.858	73.760	50

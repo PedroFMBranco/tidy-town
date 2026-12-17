@@ -1,0 +1,102 @@
+New York City	Aebura	US	New York	40.714	-74.006	8804
+Abu Dhabi	AEbu Saby	AE	Abu Dhabi	24.451	54.397	1807
+Adelaide	aedeulleideu	AU	South Australia	-34.929	138.599	1469
+Tripoli	Aea	LY	Tripoli	32.887	13.187	1303
+Jerusalem	Aelia Capitolina	IL	Jerusalem	31.769	35.216	972
+Amsterdam	Aemstelredamme	NL	North Holland	52.374	4.890	742
+Amsterdam	Aemsterdam	NL	North Holland	52.374	4.890	742
+Albuquerque	aelbeokeoki	US	New Mexico	35.084	-106.651	565
+Edinburgh	Aebura	GB	Scotland	55.952	-3.196	515
+Atlanta	aeteullaenta	US	Georgia	33.749	-84.388	511
+Anaheim	aeneohaim	US	California	33.835	-117.915	351
+Anchorage	aengkeoliji	US	Alaska	61.218	-149.900	290
+Petrozavodsk	AEaenislinna	RU	Karelia	61.785	34.347	279
+Ljubljana	Aemona	SI	Ljubljana	46.051	14.505	272
+Abha	AEbha	SA	'Asir Region	18.216	42.505	211
+Amarillo	aemeolillo	US	Texas	35.222	-101.831	199
+Aberdeen	aebeodin	GB	Scotland	57.144	-2.098	199
+Akron	aekeuleon	US	Ohio	41.081	-81.519	198
+Aberdeen	aebeodin	HK	Southern District	22.248	114.153	157
+York	Aebura	GB	England	53.958	-1.083	156
+Astoria	aeseutolia	US	New York	40.772	-73.930	150
+Aix-en-Provence	AEx-in-Profentse	FR	Provence-Alpes-Côte d'Azur	43.528	5.450	147
+Abbotsford	aebeocheupeodeu	CA	British Columbia	49.058	-122.253	141
+Ajdabiya	AEcdabiya	LY	Al Wahat	30.755	20.226	132
+Athens	aeseonseu	US	Georgia	33.961	-83.378	127
+Abilene	aebillin	US	Texas	32.449	-99.733	125
+Allentown	aelleontaun	US	Pennsylvania	40.608	-75.490	120
+Ann Arbor	aen-abeo	US	Michigan	42.278	-83.741	117
+Ann Arbor	aena arbara	US	Michigan	42.278	-83.741	117
+Kecskemét	Aegopolis	HU	Bács-Kiskun	46.906	19.691	110
+Olomouc	Aebura	CZ	Olomouc Region	49.596	17.252	99
+Allen	aelleon	US	Texas	33.103	-96.671	98
+Asheville	aesyubil	US	North Carolina	35.601	-82.554	95
+Talavera de la Reina	Aebura	ES	Castille-La Mancha	39.963	-4.831	89
+Alameda	aelleomida	US	California	37.771	-122.261	79
+Aylesbury	AEgelesburg	GB	England	51.817	-0.815	75
+Aylesbury	Aelesburia	GB	England	51.817	-0.815	75
+Appleton	aepeulteon	US	Wisconsin	44.262	-88.415	74
+Apple Valley	aepeulbaelli	US	California	34.501	-117.186	72
+Aïn Temouchent	Aebura	DZ	Aïn Témouchent	35.297	-1.140	71
+Aigáleo	Aegaleo	GR	Attica	37.983	23.683	70
+Tulcea	Aegyssos	RO	Tulcea County	45.179	28.805	66
+Ashford	aesyupeodeu	GB	England	51.146	0.874	63
+Évreux	Aebura	FR	Normandy	49.024	1.151	58
+Ávila	Aebura	ES	Castille and León	40.657	-4.700	58
+Anderson	aendeoseun	US	Indiana	40.105	-85.680	55
+Évora	Aebura	PT	Évora	38.566	-7.904	54
+Apple Valley	aepeulbaelli	US	Minnesota	44.732	-93.218	51
+Änew	AEnew	TM	Ahal	37.888	58.516	29
+Ängelholm	AEngelholm	SE	Skåne	56.243	12.862	23
+Äußere Neustadt	AEussere Neustadt	DE	Saxony	51.069	13.756	18
+Äänekoski	AEaenekoski	FI	Central Finland	62.600	25.733	18
+Aerzen		DE	Lower Saxony	52.050	9.259	11
+Älajärvi	AElajaervi	FI	South Ostrobothnia	63.000	23.816	10
+Aesch		CH	Basel-Landschaft	47.471	7.597	10
+Älmhult	AElmhult	SE	Kronoberg	56.551	14.138	9
+Aerodrom		UA	Donetsk	47.132	37.559	9
+Aegina		GR	Attica	37.747	23.427	7
+Ähtäri	AEhtaeri	FI	South Ostrobothnia	62.554	24.062	5
+Älvsbyn	AElvsbyn	SE	Norrbotten	65.676	21.002	5
+Äetsä		FI	Pirkanmaa	61.295	22.705	5
+Äetsä	AEetsae	FI	Pirkanmaa	61.295	22.705	5
+Aerdenhout		NL	North Holland	52.362	4.597	5
+Älvängen	AElvaengen	SE	Västra Götaland	57.959	12.123	5
+Aérodrome		NC	South Province	-22.255	166.470	4
+Aekakpheap		KH	Ŏtâr Méanchey	14.290	104.120	3
+Aeschi b. Spiez		CH	Bern	46.658	7.697	2
+Aeropuerto		ES	Madrid	40.476	-3.559	2
+Älvdalen	AElvdalen	SE	Dalarna	61.228	14.039	2
+Aeroflotskyi		UA	Crimea	45.020	34.002	2
+Aekapheap		KH	Ratanakiri	13.748	107.096	2
+Aesch		CH	Zurich	47.330	8.654	2
+Aetós		GR	Peloponnese	37.245	21.833	2
+Älvkarleby	AElvkarleby	SE	Uppsala	60.571	17.449	2
+Älmsta	AElmsta	SE	Stockholm	59.967	18.800	1
+Ärla	AErla	SE	Södermanland	59.280	16.679	1
+Aeugst / Aeugst (Dorf)		CH	Zurich	47.269	8.485	1
+Ærøskøbing		DK	South Denmark	54.888	10.411	1
+Älandsbro	AElandsbro	SE	Västernorrland	62.677	17.841	1
+Aesch		CH	Lucerne	47.256	8.241	1
+Aegviidu		EE	Harjumaa	59.286	25.614	1
+Aérokro		CI	Lacs District	6.990	-4.549	1
+Aesch		CH	Zurich	47.337	8.441	1
+Aetna Estates		US	Colorado	39.738	-104.673	1
+Aetós		GR	West Macedonia	40.661	21.554	1
+Älvnäs	AElvnaes	SE	Stockholm	59.283	17.767	1
+Ääsmäe	AEaesmaee	EE	Harjumaa	59.240	24.516	1
+Aedermannsdorf		CH	Solothurn	47.304	7.611	1
+Aerdt		NL	Gelderland	51.894	6.085	1
+Aebtissinwisch		DE	Schleswig-Holstein	53.967	9.289	0
+Aefeo		ID	East Nusa Tenggara	-8.763	121.674	0
+Aegela		ID	East Nusa Tenggara	-8.732	121.337	0
+Aek Kanopan		ID	North Sumatra	2.570	99.653	0
+Aek Phnum		KH	Battambang	13.160	103.231	0
+Aeka		ID	East Nusa Tenggara	-10.087	124.162	0
+Aelande		ID	East Nusa Tenggara	-8.596	121.725	0
+Aemalu		ID	East Nusa Tenggara	-8.766	121.944	0
+Aemura		ID	East Nusa Tenggara	-8.809	121.668	0
+Aenganyar		ID	East Java	-7.191	113.897	0
+Aengceleng		ID	East Java	-7.718	114.074	0
+Aeteke		ID	East Nusa Tenggara	-8.800	121.978	0
+Aeugst am Albis		CH	Zurich	47.267	8.485	0

@@ -1,0 +1,544 @@
+Johannesburg	Yohannesburg	ZA	Gauteng	-26.202	28.044	9418
+Johannesburg	Yohannesburq	ZA	Gauteng	-26.202	28.044	9418
+Johannesburg	Yok-hon-ni-su-pau	ZA	Gauteng	-26.202	28.044	9418
+Johannesburg	Yoxannesburg	ZA	Gauteng	-26.202	28.044	9418
+Johannesburg	yohaneseubeogeu	ZA	Gauteng	-26.202	28.044	9418
+Johannesburg	yohanesuburugu	ZA	Gauteng	-26.202	28.044	9418
+New York City	York Berri	US	New York	40.714	-74.006	8804
+New York City	York City	US	New York	40.714	-74.006	8804
+Yokohama		JP	Kanagawa	35.433	139.650	3777
+Yokohama	Yokohama-shi	JP	Kanagawa	35.433	139.650	3777
+Yokohama	Yokohamashi	JP	Kanagawa	35.433	139.650	3777
+Yokohama	yoa koa ha ma	JP	Kanagawa	35.433	139.650	3777
+Yokohama	yokohama si	JP	Kanagawa	35.433	139.650	3777
+Wenzhou	Yongjia	CN	Zhejiang	27.999	120.667	2650
+Yangjiang	Yong-kong-su	CN	Guangdong	21.856	111.963	1293
+Yulin	Yo-ling	CN	Guangxi	22.631	110.147	1057
+Yulin	Yoglinz	CN	Guangxi	22.631	110.147	1057
+Jodhpur	yodapura	IN	Rajasthan	26.268	73.006	1056
+Jodhpur	yodhapura	IN	Rajasthan	26.268	73.006	1056
+Yongzhou		CN	Hunan	26.424	111.613	1021
+Yongzhou	yong zhou	CN	Hunan	26.424	111.613	1021
+Yongzhou	yong zhou shi	CN	Hunan	26.424	111.613	1021
+Yueyang	Yochau	CN	Hunan	29.375	113.095	991
+Yueyang	Yochow	CN	Hunan	29.375	113.095	991
+Yueyang	Youchou	CN	Hunan	29.375	113.095	991
+Yueyang	Youchow	CN	Hunan	29.375	113.095	991
+Guli	Yongkang	CN	Zhejiang	28.882	120.033	964
+Vientiane	yong zhen	LA	Vientiane Prefecture	17.967	102.600	841
+Gothenburg	yohateborya	SE	Västra Götaland	57.707	11.967	608
+Gothenburg	yotebori	SE	Västra Götaland	57.707	11.967	608
+Naberezhnyye Chelny	Yorcholli	RU	Tatarstan Republic	55.737	52.420	510
+Yola		NG	Adamawa	9.208	12.481	460
+Yola	yolla	NG	Adamawa	9.208	12.481	460
+Yola	yora	NG	Adamawa	9.208	12.481	460
+Yongji		CN	Shanxi	34.866	110.440	452
+Yongji	Yongji Shi	CN	Shanxi	34.866	110.440	452
+Yongji	yong ji	CN	Shanxi	34.866	110.440	452
+Yongji	yong ji shi	CN	Shanxi	34.866	110.440	452
+Zhangjiajie	Yongding	CN	Hunan	29.129	110.478	442
+Zhangjiajie	Yongding Qu	CN	Hunan	29.129	110.478	442
+Zhangjiajie	yong ding	CN	Hunan	29.129	110.478	442
+Zhangjiajie	yong ding qu	CN	Hunan	29.129	110.478	442
+Yokosuka		JP	Kanagawa	35.284	139.667	409
+Yokosuka	Yokosuka-chhi	JP	Kanagawa	35.284	139.667	409
+Yokosuka	yoa koa suk a	JP	Kanagawa	35.284	139.667	409
+Yokosuka	yokoseuka si	JP	Kanagawa	35.284	139.667	409
+Yogyakarta		ID	Yogyakarta	-7.801	110.365	376
+Yogyakarta	yog-yakaleuta	ID	Yogyakarta	-7.801	110.365	376
+Yokkaichi		JP	Mie	34.967	136.617	305
+Yokkaichi	Yokkaiti	JP	Mie	34.967	136.617	305
+Yokkaichi	Yokkaiti-chhi	JP	Mie	34.967	136.617	305
+Yokkaichi	Yokkaitsi	JP	Mie	34.967	136.617	305
+Yokkaichi	yoskaichi si	JP	Mie	34.967	136.617	305
+Kariega	you dan he zhi	ZA	Eastern Cape	-33.756	25.401	291
+Kariega	you tan hei ge	ZA	Eastern Cape	-33.756	25.401	291
+Newark	Youngs Point	US	New Jersey	40.736	-74.172	282
+Yeosu	Yoch'on	KR	Jeollanam-do	34.761	127.662	269
+Yeosu	Yosu	KR	Jeollanam-do	34.761	127.662	269
+Yoshkar-Ola		RU	Mariy-El Republic	56.639	47.891	268
+Yoshkar-Ola	yosikaleuolla	RU	Mariy-El Republic	56.639	47.891	268
+Yongkang		TW	Taiwan	23.024	120.256	234
+Yongkang	Yongkang District	TW	Taiwan	23.024	120.256	234
+Yongkang	yong kang	TW	Taiwan	23.024	120.256	234
+Yongkang	yong kang qu	TW	Taiwan	23.024	120.256	234
+Yonkers		US	New York	40.930	-73.898	201
+Yonkers	Yonckers	US	New York	40.930	-73.898	201
+Yonkers	yongkeoseu	US	New York	40.930	-73.898	201
+Yonkers	yonkazu	US	New York	40.930	-73.898	201
+Yongchuan		CN	Chongqing	29.354	105.894	193
+Yongchuan	Yongchang	CN	Chongqing	29.354	105.894	193
+Yongchuan	yong chuan	CN	Chongqing	29.354	105.894	193
+Yongchuan	yong chuan qu	CN	Chongqing	29.354	105.894	193
+Eugene	you jin	US	Oregon	44.052	-123.087	177
+East New York	York	US	New York	40.667	-73.882	173
+Yopal		CO	Casanare Department	5.336	-72.394	168
+Yopal	yopala	CO	Casanare Department	5.336	-72.394	168
+Yopal	yoparu	CO	Casanare Department	5.336	-72.394	168
+Yopal	yoፓል	CO	Casanare Department	5.336	-72.394	168
+York		GB	England	53.958	-1.083	156
+York	York (England)	GB	England	53.958	-1.083	156
+York	yokeu	GB	England	53.958	-1.083	156
+York	yoku	GB	England	53.958	-1.083	156
+York	yorka	GB	England	53.958	-1.083	156
+Yonago		JP	Tottori	35.433	133.333	149
+Yonago	Yonago-chhi	JP	Tottori	35.433	133.333	149
+Yonago	yonago si	JP	Tottori	35.433	133.333	149
+Yong’an		CN	Chongqing	31.019	109.459	144
+Yong’an	Yong'an Zhen	CN	Chongqing	31.019	109.459	144
+Longjing	Yonjontsuon	CN	Jilin	42.771	129.423	117
+Youkaichi		JP	Shiga	35.116	136.198	113
+Youkaichi	Yokaichi-shi	JP	Shiga	35.116	136.198	113
+Youkaichi	Yokaichicho	JP	Shiga	35.116	136.198	113
+Youkaichi	Yokkaichi	JP	Shiga	35.116	136.198	113
+Jönköping	yonshopingu shi	SE	Jönköping	57.781	14.156	113
+Yeoju	Yoju	KR	Gyeonggi-do	37.296	127.634	112
+Yeoju	Yoju-si	KR	Gyeonggi-do	37.296	127.634	112
+Xuyong	Yongning	CN	Sichuan	28.170	105.435	108
+Yono		JP	Saitama	35.883	139.633	102
+Hwasŏng	Yongan	KP	North Hamgyong	41.256	129.493	100
+Hwasŏng	Yongan-up	KP	North Hamgyong	41.256	129.493	100
+Yuma	you ma	US	Arizona	32.725	-114.624	96
+Yotsukaidō		JP	Chiba	35.650	140.167	95
+Yonezawa		JP	Yamagata	37.910	140.117	94
+Yonezawa	Yonesawa	JP	Yamagata	37.910	140.117	94
+Yonezawa	Yonezawa-chhi	JP	Yamagata	37.910	140.117	94
+Yonezawa	yoanea sa wa	JP	Yamagata	37.910	140.117	94
+Yonezawa	yonejawa si	JP	Yamagata	37.910	140.117	94
+Zhongduo	Youyang Tujiazu Miaozu Zizhixian	CN	Chongqing	28.847	108.764	94
+Zhongduo	you yang tu jia zu miao zu zi zhi xian	CN	Chongqing	28.847	108.764	94
+Yoff		SN	Dakar	14.747	-17.490	89
+Yozgat		TR	Yozgat	39.820	34.804	88
+Yozgat	Yozgad	TR	Yozgat	39.820	34.804	88
+Yozgat	Yozqat	TR	Yozgat	39.820	34.804	88
+Yozgat	yojeugateu	TR	Yozgat	39.820	34.804	88
+Yozgat	yozagata	TR	Yozgat	39.820	34.804	88
+Yozgat	yozgata	TR	Yozgat	39.820	34.804	88
+Yozgat	yozugato	TR	Yozgat	39.820	34.804	88
+Yozgat	yoዝgati	TR	Yozgat	39.820	34.804	88
+Santa Fe	Yoo'to	US	New Mexico	35.687	-105.938	88
+Santa Fe	Yooto	US	New Mexico	35.687	-105.938	88
+Santa Fe	Yotqo *	US	New Mexico	35.687	-105.938	88
+Yokote		JP	Akita	39.317	140.550	86
+Yokote	Yokotemachi	JP	Akita	39.317	140.550	86
+Yeongju	Yongju	KR	Gyeongsangbuk-do	36.822	128.631	85
+Youhao		CN	Heilongjiang	47.853	128.836	78
+Youhao	Youhao Jiedao	CN	Heilongjiang	47.853	128.836	78
+Youhao	Youhao Qu	CN	Heilongjiang	47.853	128.836	78
+Youhao	you hao	CN	Heilongjiang	47.853	128.836	78
+Youhao	you hao jie dao	CN	Heilongjiang	47.853	128.836	78
+Youhao	you hao qu	CN	Heilongjiang	47.853	128.836	78
+Joensuu	Yoensu	FI	North Karelia	62.601	29.763	78
+Yurihonjō	you li ben zhuang	JP	Akita	39.389	140.058	76
+Yurihonjō	you li ben zhuang shi	JP	Akita	39.389	140.058	76
+Yotsuya		JP	Tokyo	35.690	139.716	75
+Youssoufia		MA	Marrakesh-Safi	32.246	-8.529	74
+Warner Robins	York	US	Georgia	32.616	-83.627	73
+Yoshikawa		JP	Saitama	35.892	139.842	73
+Yongfeng		CN	Hunan	27.455	112.169	71
+Yongfeng	yong feng	CN	Hunan	27.455	112.169	71
+Yokota		JP	Tokyo	35.750	139.383	70
+Union City	you lian shi	US	New Jersey	40.780	-74.024	69
+Yorba Linda		US	California	33.889	-117.813	68
+Yorba Linda	yobeo lindeo	US	California	33.889	-117.813	68
+Yorba Linda	yobra linda	US	California	33.889	-117.813	68
+Yorba Linda	yobralinda	US	California	33.889	-117.813	68
+Yorba Linda	yoraba linda	US	California	33.889	-117.813	68
+Yorba Linda	yorpa linta	US	California	33.889	-117.813	68
+Yanghe	Yongning	CN	Ningxia	38.279	106.248	68
+Yanghe	Yongning Xian	CN	Ningxia	38.279	106.248	68
+Yanghe	yong ning xian	CN	Ningxia	38.279	106.248	68
+Yuba City	you ba cheng	US	California	39.140	-121.617	67
+Youngstown		US	Ohio	41.100	-80.650	65
+Youngstown	Youngs Town	US	Ohio	41.100	-80.650	65
+Ongjin	Yoshin	KP	South Hwanghae	37.935	125.362	64
+Youxi		CN	Chongqing	29.209	106.144	63
+Youxi	Youxi Zhen	CN	Chongqing	29.209	106.144	63
+Youxi	you xi	CN	Chongqing	29.209	106.144	63
+Youxi	you xi zhen	CN	Chongqing	29.209	106.144	63
+Yongning		CN	Guangxi	22.761	108.484	62
+Yongning	yong ning	CN	Guangxi	22.761	108.484	62
+Utica	you ti ka	US	New York	43.101	-75.233	61
+Yongbei		CN	Yunnan	26.646	100.781	60
+Yongbei	Yongsheng	CN	Yunnan	26.646	100.781	60
+Yongbei	yong bei	CN	Yunnan	26.646	100.781	60
+La Roche-sur-Yon	yong he pan la luo shen	FR	Pays de la Loire	46.670	-1.428	59
+Woodland	Yolo City	US	California	38.679	-121.773	59
+Eisen	Yongch'on	KR	Gyeongsangbuk-do	35.968	128.931	56
+Bonan	Yongping	CN	Yunnan	25.463	99.528	56
+Yongqing		CN	Gansu	34.748	106.127	56
+Yongqing	yong qing	CN	Gansu	34.748	106.127	56
+Yongjian		CN	Yunnan	25.425	100.212	54
+Yucaipa	you ka pa	US	California	34.034	-117.043	53
+Yousuo		CN	Yunnan	26.025	100.068	53
+Yokkaichi		JP	Oita	33.535	131.328	53
+Yeonggwang	Yonggwang	KR	Jeollanam-do	35.278	126.512	52
+Yeovil	yobil	GB	England	50.942	-2.632	50
+Yongxin		CN	Chongqing	28.967	106.533	50
+Yŏch’im-dong		KP	Chagang	40.362	126.659	47
+Youting		CN	Chongqing	29.431	105.738	44
+York		US	Pennsylvania	39.963	-76.728	44
+Yomitan		JP	Okinawa	26.402	127.745	41
+Yoshinogawa		JP	Tokushima	34.039	134.292	39
+Yŏnsa-ŭp		KP	North Hamgyong	41.908	129.011	38
+Yolöten		TM	Mary	37.299	62.360	38
+Yolöten	Yoloeten	TM	Mary	37.299	62.360	38
+Yongjing		TW	Taiwan	23.921	120.546	35
+Yokadouma		CM	East	3.517	15.050	33
+Yorii		JP	Saitama	36.116	139.194	33
+Yōkaichiba		JP	Chiba	35.700	140.550	33
+Yongxing		CN	Chongqing	28.990	106.176	33
+Youri Kourtéré		NE	Tillabéri Region	13.334	2.248	32
+Yoshioka		JP	Miyagi	38.441	140.876	29
+York University Heights		CA	Ontario	43.766	-79.489	28
+Yong Peng		MY	Johor	2.014	103.066	27
+Yong’an		CN	Chongqing	30.353	107.513	26
+Yoshii		JP	Gunma	36.250	138.983	26
+Yoshida-kasugachō		JP	Niigata	37.683	138.883	26
+Yŏnmu		KR	Chungcheongnam-do	36.129	127.100	25
+Yoqne‘am ‘Illit		IL	Northern District	32.647	35.092	25
+Yoyogi		JP	Tokyo	35.679	139.691	24
+Yŏnan-ŭp		KP	South Hwanghae	37.909	126.161	23
+Yongle		CN	Chongqing	31.010	109.505	22
+Yongjia		CN	Chongqing	29.572	106.001	22
+Yongxing		CN	Gansu	34.208	105.329	22
+Yokoshiba		JP	Chiba	35.650	140.483	22
+Yŏnggwang-ŭp		KP	South Hamgyong	40.018	127.455	22
+Yongning		CN	Yunnan	27.833	100.667	21
+Yotsutsuji		JP	Kyoto	35.533	135.100	20
+Yorito		HN	Yoro Department	15.067	-87.283	20
+Yomra		TR	Trabzon	40.953	39.855	20
+Yonabaru		JP	Okinawa	26.204	127.753	20
+Yoichi		JP	Hokkaido	43.204	140.770	19
+Yorkville		US	Illinois	41.641	-88.447	18
+Yongping		CN	Gansu	34.290	105.272	18
+Yono		JP	Osaka	34.922	135.495	18
+Youchou		CN	Chongqing	28.963	109.141	18
+Yongcheng		CN	Chongqing	29.021	106.820	18
+Yondó		CO	Antioquia	7.006	-73.910	18
+Yovon		TJ	Khatlon Province	38.314	69.038	17
+Yorosso		ML	Sikasso	12.358	-4.777	17
+Young		UY	Río Negro Department	-32.698	-57.627	17
+Yorkton		CA	Saskatchewan	51.217	-102.468	16
+Yōga		JP	Tokyo	35.625	139.639	16
+Yoro		HN	Yoro Department	15.138	-87.128	16
+Yongxi		CN	Chongqing	29.739	105.979	15
+Yorkdale-Glen Park		CA	Ontario	43.715	-79.457	15
+Yongrong		CN	Chongqing	29.339	105.658	14
+Yongcong		CN	Guizhou	26.042	109.131	14
+York Beach		US	Maine	43.171	-70.609	13
+Yokine		AU	Western Australia	-31.901	115.853	13
+Yongsan-dong		KR	Seoul	37.544	126.984	13
+Yonge-St.Clair		CA	Ontario	43.688	-79.398	13
+Yocón		HN	Olancho Department	15.017	-86.700	12
+Yol Cantonment		IN	Himachal Pradesh	32.184	76.382	12
+Youngsville		US	Louisiana	30.100	-91.990	12
+Yonge-Eglinton		CA	Ontario	43.705	-79.404	12
+Yol		IN	Himachal Pradesh	32.164	76.196	11
+Yorktown		US	Indiana	40.174	-85.494	11
+Yongping		CN	Chongqing	30.151	107.435	10
+Young		AU	New South Wales	-34.313	148.301	10
+Yongning		CN	Gansu	33.840	106.189	10
+Yŏngbyŏn		KP	P'yŏngan-bukto	39.813	125.804	10
+Yŏmju		KP	P'yŏngan-bukto	39.893	124.598	9
+Yoshino-chō		JP	Nara	34.396	135.858	9
+Yokokawa		JP	Tokyo	35.705	139.816	9
+Yomou		GN	Nzérékoré Region	7.567	-9.263	9
+Yongning		CN	Fujian	24.680	118.690	8
+Yotoco		CO	Valle del Cauca Department	3.860	-76.383	8
+York		US	South Carolina	34.994	-81.242	8
+Yokoze		JP	Saitama	35.984	139.095	8
+Youghal		IE	Munster	51.950	-7.851	8
+Youkounkoun		GN	Boké Region	12.531	-13.122	8
+York		US	Nebraska	40.868	-97.592	8
+Yongdong		CN	Chongqing	28.611	109.122	8
+Yorkshire		US	Virginia	38.793	-77.448	8
+Yoshitomi		JP	Fukuoka	33.602	131.176	7
+Youngtown		US	Arizona	33.594	-112.303	7
+Yorketown		US	New Jersey	40.308	-74.338	7
+Yokoboué		CI	Goh-Djiboua	5.269	-5.107	7
+Yona Village		GU	Yona	13.410	144.777	6
+Yolombó		CO	Antioquia	6.598	-75.011	6
+Yoakum		US	Texas	29.288	-97.152	6
+Yoshino		JP	Kochi	33.317	133.133	6
+Yonedacho Sendo		JP	Hyōgo	34.776	134.826	6
+Yougu		PK	Gilgit-Baltistan	35.184	76.159	6
+Yorodougou		CI	Montagnes	7.784	-7.880	6
+Yorktown		US	Pennsylvania	39.973	-75.153	6
+Yorobodi		CI	Zanzan District	8.119	-3.682	6
+Yomala		AX	Ålands landsbygd	60.167	19.933	6
+Yolbaşı		TR	Mardin	37.387	41.317	5
+Yoko		CM	Centre	5.533	12.317	5
+Yopohua		CI	Goh-Djiboua	6.396	-5.830	5
+Yosemite Lakes		US	California	37.191	-119.773	5
+Yokose		JP	Tokushima	33.933	134.483	5
+Youndouo		CI	Zanzan District	8.825	-2.957	5
+Yorii		JP	Tokushima	33.967	134.350	5
+Youorédoula		CI	Sassandra-Marahoue	7.318	-6.713	4
+Yokohama		JP	Aomori	41.083	141.250	4
+Youngstown		US	Florida	30.364	-85.438	4
+Yolmeh Sālīān		IR	Golestan	37.185	54.733	4
+Youngtown		AU	Tasmania	-41.483	147.171	4
+Youhoulil		CI	Lagunes District	5.423	-4.488	4
+York		CA	Alberta	53.604	-113.428	4
+Yogonon		CI	Sassandra-Marahoue	7.674	-6.433	4
+Yoshib		MX	Chiapas	16.845	-92.446	4
+Yokoréa II		CI	Sassandra-Marahoue	6.703	-6.646	4
+Yonibana		SL	Northern Province	8.443	-12.239	4
+Yoloxóchitl		MX	Guerrero	16.816	-98.686	3
+Yokuts Valley		US	California	36.740	-119.247	3
+Yoboki		DJ	Dikhil	11.511	42.106	3
+York Harbor		US	Maine	43.137	-70.646	3
+Yountville		US	California	38.402	-122.361	3
+Yobouessou		CI	Lacs District	6.927	-4.045	3
+Yowie Bay		AU	New South Wales	-34.051	151.102	3
+Youngwood		US	Pennsylvania	40.240	-79.577	3
+Yoya		CI	Montagnes	6.580	-8.043	3
+Yorkeys Knob		AU	Queensland	-16.803	145.721	3
+Yook		PH	Mimaropa	13.226	121.964	3
+Yomidji		CI	Lagunes District	5.539	-4.533	3
+Yomogita		JP	Aomori	40.980	140.655	3
+Yorkville		US	New York	43.113	-75.271	3
+Yolağzı		TR	Batman	37.525	41.353	3
+Yolotepec		MX	Hidalgo	20.390	-99.078	2
+York		AU	Western Australia	-31.888	116.768	2
+York		US	Alabama	32.486	-88.296	2
+Youwasso		CI	Bas-Sassandra District	4.705	-6.967	2
+Yonango		CI	Zanzan District	7.440	-3.064	2
+Yoho		CI	Sassandra-Marahoue	6.923	-5.580	2
+Yotholin		MX	Yucatán	20.328	-89.454	2
+Yordaneshty		UA	Chernivtsi	48.105	25.810	2
+Youampleu		CI	Montagnes	6.800	-8.282	2
+Yorktown		US	Texas	28.981	-97.503	2
+Yoleu		CI	Montagnes	7.195	-8.181	2
+Youkou		CI	Bas-Sassandra District	5.274	-7.312	2
+Youngstown		US	New York	43.247	-79.050	2
+Yorklyn		US	Pennsylvania	39.992	-76.646	2
+Yo Creek		BZ	Orange Walk District	18.091	-88.646	2
+Yomian Kouadiokro		CI	Vallée du Bandama District	7.833	-5.165	2
+Yobain		MX	Yucatán	21.234	-89.115	2
+Yorktown Heights		US	New York	41.271	-73.778	2
+Yobouéagui		CI	Bas-Sassandra District	5.301	-6.649	2
+Youngsville		US	Pennsylvania	40.781	-75.477	2
+Yonakuni		JP	Okinawa	24.467	123.000	2
+Youngsville		US	Pennsylvania	41.852	-79.319	2
+Yosypivka		UA	Kirovohrad	48.359	30.212	2
+Yoxall		GB	England	52.767	-1.791	2
+Youngs Crossing		CA	New Brunswick	45.967	-66.599	2
+Youguzhuang		CN	Tianjin	39.906	117.246	1
+Yosypivka		UA	Odesa	46.407	30.436	1
+Yomya		CI	Zanzan District	7.817	-2.933	1
+Yoqneam		IL	Northern District	32.655	35.114	1
+Yodolo		CI	Savanes District	8.904	-4.235	1
+Yosphí		MX	Querétaro	20.171	-99.952	1
+Yoboué-N'Zué		CI	Vallée du Bandama District	7.591	-5.480	1
+Young Harris		US	Georgia	34.933	-83.847	1
+Yolmeh Khandān		IR	Golestan	37.020	54.499	1
+Youbou		CA	British Columbia	48.866	-124.203	1
+Yonghe		CN	Tianjin	39.075	117.476	1
+Yogana		MX	Oaxaca	16.462	-96.788	1
+Yoogali		AU	New South Wales	-34.299	146.084	1
+Yomakrou		CI	Zanzan District	7.516	-3.516	1
+Youngsville		US	North Carolina	36.025	-78.474	1
+Yorkshire		US	New York	42.530	-78.473	1
+Yoman Kouahipla		CI	Woroba	7.922	-5.780	1
+Yoténéré		CI	Zanzan District	9.545	-3.325	1
+Youyupu		CN	Guizhou	27.552	109.135	1
+Yoncalla		US	Oregon	43.598	-123.283	1
+Yopi		MX	Puebla	19.827	-97.380	1
+Yorkville		US	Ohio	40.155	-80.710	1
+Youx		FR	Auvergne-Rhône-Alpes	46.145	2.799	1
+Yosemite Valley		US	California	37.741	-119.578	1
+Youlgreave		GB	England	53.174	-1.690	1
+Yoe Gwa		MM	Yangon	16.958	95.964	1
+Yoe		US	Pennsylvania	39.909	-76.637	1
+Yotsueda		JP	Kagoshima	32.014	130.736	1
+Yotta		CI	Montagnes	7.151	-8.185	1
+Yoricostio (La Villita)		MX	Michoacán	19.340	-101.411	1
+Yosypivka		UA	Odesa	47.327	29.604	1
+Yorketown		AU	South Australia	-35.018	137.605	1
+Yobouékro		CI	Lacs District	6.521	-5.111	1
+Yongxi		CN	Guizhou	27.012	108.331	1
+York Springs		US	Pennsylvania	40.009	-77.116	1
+Yontukyazı		TR	Batman	37.884	41.329	1
+Yoquivo		MX	Chihuahua	27.019	-107.537	1
+Yolindi		TR	Canakkale	40.143	27.369	1
+Yosobee		MX	Oaxaca	17.244	-97.693	1
+Yokdzonot		MX	Yucatán	20.710	-88.732	1
+Yoğunbilek		TR	Elazığ	38.505	40.189	1
+Yönlü		TR	Şanlıurfa	36.979	38.383	1
+Yönlü	Yoenlue	TR	Şanlıurfa	36.979	38.383	1
+Yoxford		GB	England	52.268	1.507	1
+Yonthe Chico		MX	Hidalgo	20.408	-99.328	1
+Yotvata		IL	Southern District	29.895	35.061	1
+Yorkville		CA	Alberta	50.870	-114.077	1
+Yomipleu		CI	Montagnes	6.688	-8.396	1
+Yocwitz		MX	Chiapas	16.985	-92.386	1
+York Haven		US	Pennsylvania	40.111	-76.716	1
+Yok Pokitiok		MX	Chiapas	17.258	-92.444	1
+Young		US	Arizona	34.101	-110.964	1
+Yolbaşı		TR	Gaziantep	36.853	36.647	1
+Yolbulan		TR	Diyarbakır Province	38.230	39.626	1
+Yöre		TR	Aydın	37.932	28.529	1
+Yöre	Yoere	TR	Aydın	37.932	28.529	1
+Yohaltún		MX	Campeche	19.013	-90.314	1
+Yolgeçen		TR	Zonguldak Province	41.452	32.153	1
+Yosypivka		UA	Odesa	48.043	29.918	1
+Yolbaşı		TR	Şanlıurfa	36.917	39.476	1
+Yosypivka		UA	Kirovohrad	48.251	30.795	1
+Yoboua-Allanikro		CI	Lacs District	6.964	-4.836	1
+Yoboué Ndolikro		CI	Lacs District	7.226	-4.669	1
+Yorogoué		CI	Montagnes	7.479	-7.391	1
+Yojuela		MX	Oaxaca	16.268	-96.411	1
+Yolbilen		TR	Mardin	37.090	41.339	1
+Yohualichan		MX	Puebla	20.062	-97.503	1
+Yoloxóchitl (Santiago Yoloxóchitl)		MX	Guerrero	17.006	-98.222	1
+Yolaltı		TR	Adıyaman Province	37.898	38.633	1
+York		US	Arizona	32.911	-109.195	1
+Yoloxóchitl 2da. Sección (San Severo)		MX	Tabasco	18.069	-93.254	1
+York Hamlet		US	New York	42.870	-77.887	1
+Yolboyu		TR	Aydın	37.630	28.028	1
+Youngs		AU	Western Australia	-35.017	117.517	1
+Yolonan		MX	Chiapas	16.830	-92.617	1
+Yoldüzü		TR	Adıyaman Province	37.585	37.907	1
+Yoldüzü	Yolduezue	TR	Adıyaman Province	37.585	37.907	1
+Yoldöndü		TR	Van	38.391	42.803	1
+Yoldöndü	Yoldoendue	TR	Van	38.391	42.803	1
+Yonah		US	Georgia	34.641	-83.754	1
+Yorktown		US	Virginia	37.239	-76.509	0
+Yoiqag		CN	Tibet	30.611	91.859	0
+Yolboyu		TR	Diyarbakır Province	37.898	40.001	0
+Yoncalı		TR	Malatya	39.009	38.253	0
+Yongan		KR	Jeollabuk-do	36.120	126.953	0
+Yongchang		CN	Sichuan	31.666	104.437	0
+Yongchang		CN	Zhejiang	29.228	119.353	0
+Yongchang		CN	Zhejiang	30.038	119.732	0
+Yongchang Chengguanzhen		CN	Gansu	38.271	102.020	0
+Yongchuan		CN	Shaanxi	34.366	107.637	0
+Yongchun		CN	Fujian	25.325	118.290	0
+Yongdeng Chengguanzhen		CN	Gansu	36.734	103.259	0
+Yongding		CN	Yunnan	25.199	102.462	0
+Yongding		CN	Yunnan	26.041	101.686	0
+Yongfa		CN	Hainan	19.748	110.195	0
+Yongfa		CN	Heilongjiang	47.021	130.239	0
+Yongfa		CN	Heilongjiang	47.155	123.043	0
+Yongfeng		CN	Anhui	32.731	118.992	0
+Yongfeng		CN	Chongqing	30.319	107.819	0
+Yongfeng		CN	Guangdong	23.340	112.120	0
+Yongfeng		CN	Heilongjiang	46.878	126.019	0
+Yongfeng		CN	Hubei	30.565	114.220	0
+Yongfeng		CN	Hunan	29.684	111.938	0
+Yongfeng		CN	Jiangxi	26.306	115.209	0
+Yongfeng		CN	Jiangxi	28.419	118.214	0
+Yongfeng		CN	Liaoning	42.741	123.850	0
+Yongfeng		CN	Shaanxi	34.999	109.859	0
+Yongfeng		CN	Shanghai	31.006	121.202	0
+Yongfeng		CN	Zhejiang	28.896	121.068	0
+Yongfu		CN	Fujian	25.065	117.303	0
+Yongfu		CN	Guangxi	24.992	109.992	0
+Yongfu		CN	Heilongjiang	47.046	126.423	0
+Yonggu		CN	Gansu	38.381	100.951	0
+Yonggu		CN	Guangdong	23.716	112.069	0
+Yonggu		CN	Shanxi	35.721	111.363	0
+Yonghan		CN	Guangdong	23.571	113.971	0
+Yonghe		CN	Guangdong	23.182	113.585	0
+Yonghe		CN	Guangdong	24.145	115.800	0
+Yonghe		CN	Guangdong	24.617	112.033	0
+Yonghe		CN	Heilongjiang	45.828	127.106	0
+Yonghe		CN	Heilongjiang	45.840	127.087	0
+Yonghe		CN	Heilongjiang	47.444	126.589	0
+Yonghe		CN	Jiangxi	27.031	115.015	0
+Yongheng		CN	Heilongjiang	46.042	130.165	0
+Yongheshi		CN	Zhejiang	29.973	121.045	0
+Yonghu		CN	Guangdong	22.950	114.488	0
+Yonghwa		KR	North Chungcheong	36.021	127.766	0
+Yongjiahe		CN	Hubei	31.155	114.708	0
+Yongjiang		CN	Hunan	25.894	111.588	0
+Yongjiang		CN	Zhejiang	29.904	121.579	0
+Yongjiu		CN	Heilongjiang	47.127	126.010	0
+Yongle		CN	Shaanxi	34.533	108.938	0
+Yongle		CN	Sichuan	33.265	104.233	0
+Yongledian		CN	Beijing	39.709	116.777	0
+Yongling		CN	Liaoning	41.708	124.821	0
+Yonglong		CN	Jiangxi	25.417	115.931	0
+Yongmao		CN	Hunan	29.015	110.275	0
+Yongning		CN	Beijing	40.525	116.157	0
+Yongning		CN	Guangdong	22.263	111.602	0
+Yongning		CN	Jiangsu	32.136	118.567	0
+Yongning		CN	Jiangxi	28.524	114.366	0
+Yongping		CN	Fujian	25.282	116.114	0
+Yongping		CN	Guangdong	23.233	113.301	0
+Yongping		CN	Hunan	28.153	110.381	0
+Yongping		CN	Jiangxi	28.216	117.778	0
+Yongping		CN	Shaanxi	34.811	108.041	0
+Yongqin		CN	Heilongjiang	47.541	125.798	0
+Yongqing		CN	Hebei	39.311	116.492	0
+Yongquan		CN	Jiangxi	29.617	115.669	0
+Yongquan		CN	Zhejiang	28.763	121.318	0
+Yongsan		KR	North Chungcheong	36.260	127.829	0
+Yongshan		CN	Jiangxi	29.150	117.315	0
+Yongshan		CN	Yunnan	28.236	103.634	0
+Yongtai		CN	Fujian	25.871	118.928	0
+Yongtai		CN	Jiangxi	27.943	115.442	0
+Yongtai		CN	Shaanxi	34.889	108.150	0
+Yongxing		CN	Fujian	27.929	118.369	0
+Yongxing		CN	Hainan	19.894	110.263	0
+Yongxing		CN	Heilongjiang	47.259	126.078	0
+Yongxing		CN	Hubei	30.965	113.231	0
+Yongxing		CN	Jiangsu	31.776	121.454	0
+Yongxing		CN	Jiangsu	31.923	120.920	0
+Yongxing Chengguanzhen		CN	Hunan	26.124	113.129	0
+Yongyang		CN	Jiangsu	31.658	119.028	0
+Yongyuan		CN	Heilongjiang	45.774	127.008	0
+Yong’an		CN	Fujian	25.964	117.360	0
+Yong’an		CN	Guangdong	23.179	112.689	0
+Yong’an		CN	Guizhou	28.115	107.582	0
+Yong’an		CN	Guizhou	28.203	106.425	0
+Yong’an		CN	Guizhou	28.242	108.675	0
+Yong’an		CN	Heilongjiang	46.550	126.655	0
+Yong’an		CN	Hubei	30.462	113.929	0
+Yong’an		CN	Inner Mongolia	45.813	121.641	0
+Yong’an		CN	Jiangsu	31.638	119.634	0
+Yong’an		CN	Jiangxi	29.765	115.790	0
+Yong’an		CN	Liaoning	40.571	122.492	0
+Yong’an		CN	Shanxi	36.658	111.566	0
+Yong’an		CN	Shanxi	39.696	113.687	0
+Yorongos		PE	San Martín Department	-6.140	-77.144	0
+Yosowilangun		ID	East Java	-8.239	113.314	0
+Yotala		BO	Chuquisaca Department	-19.159	-65.264	0
+Youchegang		CN	Zhejiang	30.829	120.748	0
+Youcheng		CN	Jiangxi	29.236	116.831	0
+Youdian		CN	Yunnan	24.829	99.592	0
+Youdunjie		CN	Jiangxi	29.377	116.637	0
+Youfang		CN	Hebei	37.011	115.770	0
+Youfang		CN	Jiangsu	32.129	119.844	0
+Youfeng		CN	Shaanxi	34.391	108.044	0
+Youganning		CN	Qinghai	34.736	101.611	0
+Youhua		CN	Anhui	30.678	118.007	0
+Youhuai		CN	Shaanxi	34.558	109.386	0
+Youjiang		CN	Guangxi	23.904	106.616	0
+Youlan		CN	Jiangxi	28.580	116.150	0
+Youlongchuan		CN	Gansu	33.889	105.882	0
+Youludu Sibage		CN	Xinjiang	41.552	82.392	0
+Youshan		CN	Guangdong	25.360	114.540	0
+Yousheng		CN	Guangdong	24.509	115.087	0
+Youshui		CN	Jiangxi	25.443	115.670	0
+Youtian		CN	Jiangxi	27.512	114.793	0
+Youwarou		ML	Mopti	15.368	-4.263	0
+Youwei		CN	Shanxi	40.163	112.346	0
+Youxi		CN	Fujian	26.174	118.179	0
+Youxi		CN	Guangdong	24.218	114.686	0
+Youxi		CN	Guangdong	24.957	113.360	0
+Youxi		CN	Zhejiang	28.740	121.099	0
+Youxian Chengguanzhen		CN	Hunan	26.992	113.361	0
+Youxikou		CN	Fujian	26.398	118.444	0
+Youxikou		CN	Zhejiang	29.124	118.197	0
+Youyang		CN	Fujian	25.625	118.807	0
+Youyi		CN	Heilongjiang	46.765	131.800	0
+Youyilu		CN	Tianjin	39.077	117.198	0
+Youyun		CN	Qinghai	34.271	99.191	0
+Youzai		CN	Shanxi	39.951	113.889	0
+Youzha		CN	Yunnan	24.466	103.275	0
+Yozyovon		UZ	Fergana	40.661	71.744	0
+Yoğun		TR	Diyarbakır Province	38.099	39.513	0
+Yoğuntaş		TR	Kırklareli	41.831	27.070	0

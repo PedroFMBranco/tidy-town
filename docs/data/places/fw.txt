@@ -1,0 +1,96 @@
+Foshan	fwshan	CN	Guangdong	23.027	113.131	9043
+Fuzhou	fw jw	CN	Fujian	26.061	119.306	4094
+Fuzhou	fwjw	CN	Fujian	26.061	119.306	4094
+Fuzhou	fwzhw	CN	Fujian	26.061	119.306	4094
+Fortaleza	fwrtalyza	BR	Ceará	-3.717	-38.543	2400
+Fortaleza	fwrtalza	BR	Ceará	-3.717	-38.543	2400
+Fuyang	fwyang	CN	Anhui	32.900	115.817	1769
+Fukuoka	fwkwka	JP	Fukuoka	33.600	130.417	1612
+Fushun	fwshwn	CN	Liaoning	41.887	123.944	1401
+N'Djamena	fwr lamy	TD	N’Djaména	12.107	15.044	1360
+Fuzhou	fwzhw  jyangshy	CN	Jiangxi	27.960	116.333	1090
+Fuzhou	fwzhwa	CN	Jiangxi	27.960	116.333	1090
+Volgograd	fwlghwghrad	RU	Volgograd Oblast	48.714	44.498	1014
+Volgograd	fwljwjrad	RU	Volgograd Oblast	48.714	44.498	1014
+Fort Worth	fwrt wwrth	US	Texas	32.725	-97.321	1008
+Fort Worth	fwrt wwrth  tgzas	US	Texas	32.725	-97.321	1008
+Fuxin	fwshn	CN	Liaoning	42.016	121.659	689
+Honchō	fwnabashy	JP	Chiba	35.701	139.986	645
+Honchō	fwnabashy  chyba	JP	Chiba	35.701	139.986	645
+Fukuyama	fwkwyama	JP	Hiroshima	34.483	133.367	469
+Fukuyama	fwkwyama  hyrwshyma	JP	Hiroshima	34.483	133.367	469
+Fujisawa	fwjysawa	JP	Kanagawa	35.349	139.477	440
+Fujisawa	fwjysawa  kanagawa	JP	Kanagawa	35.349	139.477	440
+Wuppertal	fwbrtal	DE	North Rhine-Westphalia	51.256	7.148	361
+Vologda	fwlwghda	RU	Vologda Oblast	59.224	39.884	312
+Foz do Iguaçu	fwz dw ayghwasw	BR	Paraná	-25.548	-54.588	297
+Foz do Iguaçu	fwz dw lwachw	BR	Paraná	-25.548	-54.588	297
+Fort Wayne	fwrt wayn	US	Indiana	41.131	-85.129	260
+Fort Wayne	fwrt‌wyn  ayndyana	US	Indiana	41.131	-85.129	260
+Fuji	fwjy	JP	Shizuoka	35.167	138.683	245
+Fuji	fwjy  shyzwywka	JP	Shizuoka	35.167	138.683	245
+Formosa	fwrmwza	AR	Formosa	-26.185	-58.173	222
+Fontana	fwntana	US	California	34.092	-117.435	213
+Fontana	fwntana  kalyfrnya	US	California	34.092	-117.435	213
+Fuenlabrada	fwynlabrada	ES	Madrid	40.284	-3.794	190
+Fort Lauderdale	fwrt ladrdyl  flwryda	US	Florida	26.122	-80.143	183
+Fort Lauderdale	fwrt lawdrdal	US	Florida	26.122	-80.143	183
+Fort Collins	fwrt kalynz  klradw	US	Colorado	40.585	-105.084	171
+Fort Collins	fwrt kwlnz	US	Colorado	40.585	-105.084	171
+Volgodonsk	fwlghwdwnsk	RU	Rostov	47.511	42.153	168
+Fullerton	fwlrtwn  kalyfrnya	US	California	33.870	-117.925	141
+Fullerton	fwlyrtwn	US	California	33.870	-117.925	141
+Kousséri	fwr fwrw	CM	Far North	12.077	15.031	139
+Sarh	fwr arshambw	TD	Moyen-Chari	9.146	18.383	139
+Foggia	fwdja	IT	Apulia	41.458	15.552	137
+Foggia	fwja	IT	Apulia	41.458	15.552	137
+Phủ Lý	fw ly	VN	Ninh Binh	20.545	105.912	137
+Würzburg	fwrtsbwrgh	DE	Bavaria	49.794	9.951	134
+Fujinomiya	fwjynwmya	JP	Shizuoka	35.217	138.617	133
+Fürth	fwrt	DE	Bavaria	49.476	10.989	132
+Fürth	fwrth	DE	Bavaria	49.476	10.989	132
+Wolfsburg	fwlfsbwrgh	DE	Lower Saxony	52.424	10.776	123
+Włocławek	fwtswafk	PL	Kujawsko-Pomorskie	52.648	19.068	120
+Pforzheim	fwrtshaym	DE	Baden-Wurttemberg	48.884	8.699	119
+Funchal	fwnchal	PT	Madeira	32.666	-16.925	106
+Funchal	fwnshal	PT	Madeira	32.666	-16.925	106
+Votkinsk	fwtkynsk	RU	Udmurtiya Republic	57.049	53.987	99
+Fall River	fwl ryfr	US	Massachusetts	41.701	-71.155	94
+Fuwwah	fwh	EG	Kafr el-Sheikh	31.204	30.549	93
+Fuwwah	fwt	EG	Kafr el-Sheikh	31.204	30.549	93
+Fort-de-France	fwr dw frans	MQ	Martinique	14.604	-61.074	90
+Fūlād Shahr	fwlad shhr	IR	Isfahan	32.487	51.397	88
+Fukuroi	fwkwrwyy  shyzwywka	JP	Shizuoka	34.750	137.917	88
+Fukuroi	fwkwry	JP	Shizuoka	34.750	137.917	88
+Fort Smith	fwrt asmyt	US	Arkansas	35.386	-94.399	88
+Fort Smith	fwrt smyth	US	Arkansas	35.386	-94.399	88
+Fulham	fwlam	GB	England	51.480	-0.199	87
+Vwawa	fwafa	TZ	Songwe	-9.108	32.935	85
+Worms	fwrms	DE	Rheinland-Pfalz	49.633	8.359	81
+Vorkuta	fwrkwta	RU	Komi	67.509	64.067	80
+Phuket	fwkt	TH	Phuket	7.891	98.398	79
+Phuket	fwkyt	TH	Phuket	7.891	98.398	79
+Fukuchiyama	fwkwtshyama	JP	Kyoto	35.300	135.117	77
+Voskresensk	fwskrysynsk	RU	Moscow Oblast	55.313	38.691	77
+Folsom	fwlswm	US	California	38.678	-121.176	76
+Folsom	fwlswm  kalyfrnya	US	California	38.678	-121.176	76
+Fort Myers	fwrt mayrz	US	Florida	26.622	-81.841	74
+Fort Myers	fwrt mayrz  flwryda	US	Florida	26.622	-81.841	74
+Fuengirola	fwynkhyrwla	ES	Andalusia	36.540	-4.625	71
+Focșani	fwksany	RO	Vrancea	45.700	27.183	67
+Fort McMurray	fwrt makmwray	CA	Alberta	56.727	-111.381	67
+Folkestone	fwkstwn	GB	England	51.082	1.167	66
+Folkestone	fwlkstwn	GB	England	51.082	1.167	66
+Fujioka	fwjywka	JP	Gunma	36.246	139.072	65
+Fulda	fwlda	DE	Hesse	50.552	9.675	64
+Fountain Valley	fwwntyn faly	US	California	33.709	-117.954	57
+Fussa	fwsa	JP	Tokyo	35.737	139.324	57
+Fussa	fwsa  twkyw	JP	Tokyo	35.737	139.324	57
+Forest	fwrh	BE	Brussels Capital	50.817	4.328	56
+Wolfenbüttel	fwlfnbwtl	DE	Lower Saxony	52.164	10.541	55
+Fontenay-sous-Bois	fwntnh-sw-bwa	FR	Île-de-France	48.854	2.483	52
+Fontenay-sous-Bois	fwntny sw bwa	FR	Île-de-France	48.854	2.483	52
+Fontenay-sous-Bois	fwntwny sw bwa	FR	Île-de-France	48.854	2.483	52
+Futtsu	fwtsw  chyba	JP	Chiba	35.311	139.819	52
+Futtsu	fwtsw  tshyba	JP	Chiba	35.311	139.819	52
+Fwala		CI	Woroba	8.159	-7.506	1

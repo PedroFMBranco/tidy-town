@@ -1,0 +1,52 @@
+New York City	Efrog Newydd	US	New York	40.714	-74.006	8804
+Efon-Alaaye		NG	Ekiti State	7.656	4.922	279
+Efon-Alaaye	Effon-Alaiye	NG	Ekiti State	7.656	4.922	279
+Efon-Alaaye	Efon Alaaye-Ekiti	NG	Ekiti State	7.656	4.922	279
+Efon-Alaaye	Efon Alaye	NG	Ekiti State	7.656	4.922	279
+Efon-Alaaye	Efon-Alaae	NG	Ekiti State	7.656	4.922	279
+Efon-Alaaye	Efon-Alaiye	NG	Ekiti State	7.656	4.922	279
+York	Efrog	GB	England	53.958	-1.083	156
+Effium		NG	Ebonyi State	6.631	8.058	87
+Effium	Efium	NG	Ebonyi State	6.631	8.058	87
+Kuşadası	Efes	TR	Aydın	37.860	27.257	63
+Effiduase		GH	Ashanti	6.847	-1.396	30
+Efkarpía		GR	Central Macedonia	40.688	22.953	15
+Effingham		US	Illinois	39.120	-88.543	13
+Effretikon		CH	Zurich	47.426	8.691	10
+Efrata		PS	West Bank	31.653	35.150	10
+Eforie Sud		RO	Constanța County	44.023	28.649	9
+Eft		DE	Saarland	49.476	6.447	9
+Efringen-Kirchen		DE	Baden-Wurttemberg	47.650	7.567	8
+Efpálio		GR	Central Greece	38.419	21.929	6
+Eforie Nord		RO	Constanța County	44.065	28.632	5
+Eferding		AT	Upper Austria	48.309	14.022	4
+Eflani		TR	Karabük Province	41.423	32.958	4
+Effeltrich		DE	Bavaria	49.659	11.093	3
+Efzar		IR	Fars	28.347	52.967	3
+Effretikon / Watt		CH	Zurich	47.428	8.698	3
+Effort		US	Pennsylvania	40.939	-75.435	2
+Eftimie Murgu		RO	Caraș-Severin County	44.900	22.093	2
+Effretikon / Rappenhalde-Bannhalde		CH	Zurich	47.424	8.697	2
+Effelder		DE	Thuringia	51.239	10.248	1
+Effingham		US	New Hampshire	43.761	-70.996	1
+Efeköy		TR	Afyonkarahisar Province	38.599	30.629	1
+Efeköy	Efekoey	TR	Afyonkarahisar Province	38.599	30.629	1
+Efraín A. Gutiérrez		MX	Chiapas	16.344	-92.199	1
+Effretikon / Rikon		CH	Zurich	47.431	8.686	1
+Efraín A. Gutiérrez		MX	Chiapas	15.106	-92.553	1
+Effiat		FR	Auvergne-Rhône-Alpes	46.040	3.256	1
+Effretikon / Brandenriet / Vogelsang		CH	Zurich	47.421	8.686	1
+Effretikon / Moosburg		CH	Zurich	47.421	8.692	1
+Efland		US	North Carolina	36.081	-79.169	1
+Efédron Anagénnisi		GR	Attica	38.102	23.850	1
+Efraín A. Gutiérrez		MX	Chiapas	14.812	-92.481	1
+Effingen		CH	Aargau	47.489	8.103	1
+Efraín A. Gutiérrez		MX	Chiapas	16.882	-93.297	1
+Efigenia		MX	Zacatecas	23.745	-101.874	1
+Effingham		US	Kansas	39.522	-95.401	1
+Efkarpía		GR	Central Macedonia	40.863	23.772	1
+Efkarpía		GR	Central Macedonia	41.074	22.908	1
+Efeng		CN	Jiangxi	28.112	114.452	0
+Effraya		NG	Cross River State	5.859	8.723	0
+Effurun		NG	Delta	5.556	5.785	0
+Eforie		RO	Constanța County	44.040	28.647	0

@@ -1,0 +1,49 @@
+Wuhu	蕪湖	CN	Anhui	31.353	118.429	1598
+Wuhu	蕪湖市	CN	Anhui	31.353	118.429	1598
+Samara	薩馬拉	RU	Samara Oblast	53.208	50.136	1163
+Ulsan	蔚山	KR	Ulsan	35.539	129.312	1098
+Ulsan	蔚山広域市	KR	Ulsan	35.539	129.312	1098
+Saratov	薩拉托夫	RU	Saratov Oblast	51.540	45.990	845
+Sarajevo	薩拉熱窩	BA	Federation of B&H	43.849	18.356	697
+Zagreb	薩格勒布	HR	Zagreb	45.814	15.978	664
+Sahiwal	薩希瓦爾	PK	Punjab	30.666	73.102	538
+Fujisawa	藤沢	JP	Kanagawa	35.349	139.477	440
+Fujisawa	藤沢市	JP	Kanagawa	35.349	139.477	440
+Fujisawa	藤澤市	JP	Kanagawa	35.349	139.477	440
+Samsun	薩姆松	TR	Samsun	41.280	36.336	394
+Safi	薩非	MA	Marrakesh-Safi	32.299	-9.237	337
+Sari	薩里市	IR	Māzandarān	36.563	53.060	255
+Sabzevar	薩卜澤瓦爾	IR	Razavi Khorasan	36.213	57.682	244
+Choa Chu Kang New Town	蔡厝港	SG		1.383	103.750	188
+Saarbrücken	薩爾布呂肯	DE	Saarland	49.233	7.010	183
+Sacaba	薩卡瓦	BO	Cochabamba	-17.398	-66.038	181
+Saqqez	薩蓋茲	IR	Kurdistan Province	36.250	46.273	165
+Salamanca	薩拉曼卡	MX	Guanajuato	20.570	-101.198	161
+Salavat	薩拉瓦特	RU	Bashkortostan Republic	53.383	55.911	160
+Salzburg	薩爾斯堡	AT	Salzburg	47.799	13.044	158
+Saharsa	薩哈爾薩	IN	Bihar	25.875	86.596	157
+Saguenay	薩格奈	CA	Quebec	48.417	-71.066	149
+Savannah	薩凡納	US	Georgia	32.084	-81.100	148
+Fujieda	藤枝	JP	Shizuoka	34.867	138.267	145
+Fujieda	藤枝市	JP	Shizuoka	34.867	138.267	145
+Cheras	蕉賴	MY	Selangor	3.108	101.726	136
+Satu Mare	薩圖馬雷	RO	Satu Mare County	47.799	22.863	112
+Salzgitter	薩爾茨吉特	DE	Lower Saxony	52.157	10.415	105
+Sendai	薩摩川內市	JP	Kagoshima	31.817	130.300	92
+Sendai	薩摩川内	JP	Kagoshima	31.817	130.300	92
+Suffolk	薩福克	US	Virginia	36.728	-76.585	88
+Sarov	薩羅夫	RU	Nizhny Novgorod Oblast	54.948	43.315	88
+Salina Cruz	薩利納克魯斯	MX	Oaxaca	16.175	-95.194	84
+Somerville	薩默維爾	US	Massachusetts	42.388	-71.100	80
+Zaraza	薩拉薩	VE	Guárico	9.350	-65.325	74
+Sarnia	薩尼亞市	CA	Ontario	42.979	-82.404	72
+Caidian	蔡甸	CN	Hubei	30.583	114.033	72
+Caidian	蔡甸区	CN	Hubei	30.583	114.033	72
+Caidian	蔡甸街道	CN	Hubei	30.583	114.033	72
+Fujioka	藤岡	JP	Gunma	36.246	139.072	65
+Fujioka	藤岡市	JP	Gunma	36.246	139.072	65
+Fujiidera	藤井寺	JP	Osaka	34.568	135.597	64
+Sarcelles	薩爾塞勒	FR	Île-de-France	48.997	2.378	58
+Sartrouville	薩特魯維爾	FR	Île-de-France	48.948	2.192	54
+Les Abymes	薩萊比梅	GP	Guadeloupe	16.273	-61.505	54
+Samfya	薩姆菲亞	ZM	Luapula Province	-11.365	29.557	51

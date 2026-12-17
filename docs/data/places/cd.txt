@@ -1,0 +1,9 @@
+Mexico City	Cdmx	MX	Mexico City	19.428	-99.128	12294
+Ciudad Nezahualcoyotl	Cd. Neza	MX	México	19.401	-99.015	1077
+Ciudad Nezahualcoyotl	Cd. Nezahualcoyotl	MX	México	19.401	-99.015	1077
+Ciudad Victoria	Cd. Victoria	MX	Tamaulipas	23.741	-99.144	332
+Ciudad Obregón	Cd Obregon	MX	Sonora	27.486	-109.941	329
+Ciudad Madero	Cd Madero	MX	Tamaulipas	22.247	-97.837	197
+Ciudad del Carmen	Cd Carmen	MX	Campeche	18.646	-91.830	191
+Ciudad del Carmen	Cd del Carmen	MX	Campeche	18.646	-91.830	191
+Ciudad Guzmán	Cd Guzman	MX	Jalisco	19.704	-103.464	112

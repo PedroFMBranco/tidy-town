@@ -1,0 +1,3738 @@
+Guangzhou	Kong-chu-su	CN	Guangdong	23.117	113.250	18677
+Guangzhou	Koshu	CN	Guangdong	23.117	113.250	18677
+Guangzhou	Kouan'nktsoou	CN	Guangdong	23.117	113.250	18677
+Guangzhou	Kouang-chou	CN	Guangdong	23.117	113.250	18677
+Istanbul	Konstantinapoly	TR	Istanbul	41.014	28.950	15702
+Istanbul	Konstantinopel	TR	Istanbul	41.014	28.950	15702
+Istanbul	Konstantinopol	TR	Istanbul	41.014	28.950	15702
+Istanbul	Konstantinopolo	TR	Istanbul	41.014	28.950	15702
+Istanbul	Konstantinoupoli	TR	Istanbul	41.014	28.950	15702
+Istanbul	Konstantinoupolis	TR	Istanbul	41.014	28.950	15702
+Istanbul	Kostandnupolis	TR	Istanbul	41.014	28.950	15702
+Ho Chi Minh City	Kota Ho Chi Minh	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+New York City	Kota New York	US	New York	40.714	-74.006	8804
+Jakarta	Koningin van het Oosten	ID	Jakarta	-6.215	106.845	8540
+Taipei	Kota Taipei	TW	Taiwan	25.053	121.526	7872
+Hong Kong	Kong	HK		22.278	114.175	7396
+Kunming	Kong-ming	CN	Yunnan	25.039	102.718	5951
+Kunming	Kounmink	CN	Yunnan	25.039	102.718	5951
+Kolkata		IN	West Bengal	22.563	88.363	4631
+Kolkata	Kolkate	IN	West Bengal	22.563	88.363	4631
+Kolkata	Kolkato	IN	West Bengal	22.563	88.363	4631
+Kolkata	ko l ka ta	IN	West Bengal	22.563	88.363	4631
+Kolkata	kolakata	IN	West Bengal	22.563	88.363	4631
+Kolkata	kolkatta	IN	West Bengal	22.563	88.363	4631
+Kolkata	kol‌kata	IN	West Bengal	22.563	88.363	4631
+Kolkata	korukata	IN	West Bengal	22.563	88.363	4631
+Kabul	Kobul	AF	Kabul	34.528	69.172	4435
+Hohhot	Koekxot shehiri	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Kökxot shehiri	CN	Inner Mongolia	40.811	111.652	3446
+Surabaya	Kota Surabaya	ID	East Java	-7.249	112.751	3018
+Kyiv	Ko	UA	Kyiv City	50.455	30.524	2952
+Taichung	Kota Taichung	TW	Taiwan	24.147	120.684	2850
+Bekasi	Kota Bekasi	ID	West Java	-6.235	106.990	2648
+Bandung	Kota Bandung	ID	West Java	-6.922	107.607	2528
+Medan	Kota Medan	ID	North Sumatra	3.583	98.667	2486
+Kowloon		HK		22.317	114.183	2232
+Kowloon	Koulun	HK		22.317	114.183	2232
+Depok	Kota Depok	ID	West Java	-6.400	106.819	2164
+Coimbatore	Koimbator	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	Koimbatore	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	Koimbatur	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	Kojambuttur	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	Kovai	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	Koyambattur	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	Koyamuttur	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	ko'ibatura	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	ko'imabatore	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	ko'imbatora	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	ko'imbatura	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	koimbatoleu	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	koyambattura	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	koyambatturu	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	koyambatura	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	koyampattur	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	koyamputtur	IN	Tamil Nadu	11.006	76.966	2137
+Coimbatore	koyanbuttouru	IN	Tamil Nadu	11.006	76.966	2137
+Córdoba	Kordava	AR	Cordoba	-31.406	-64.189	2107
+Córdoba	Kordoba	AR	Cordoba	-31.406	-64.189	2107
+Córdoba	Kordobo	AR	Cordoba	-31.406	-64.189	2107
+Córdoba	Kordov	AR	Cordoba	-31.406	-64.189	2107
+Córdoba	Kordova	AR	Cordoba	-31.406	-64.189	2107
+Córdoba	Kordova khot	AR	Cordoba	-31.406	-64.189	2107
+Córdoba	Kordovae	AR	Cordoba	-31.406	-64.189	2107
+Córdoba	koleudoba	AR	Cordoba	-31.406	-64.189	2107
+Córdoba	koradoba	AR	Cordoba	-31.406	-64.189	2107
+Córdoba	korudoba	AR	Cordoba	-31.406	-64.189	2107
+Ganzhou	Kong-chiu-chhi	CN	Jiangxi	25.847	114.933	1977
+Curitiba	Kouritiba	BR	Paraná	-25.428	-49.273	1949
+Curitiba	Kouritimpa	BR	Paraná	-25.428	-49.273	1949
+Conakry	Konakri	GN	Conakry	9.538	-13.677	1928
+Conakry	Konakrio	GN	Conakry	9.538	-13.677	1928
+Conakry	Konakris	GN	Conakry	9.538	-13.677	1928
+Conakry	Konakry	GN	Conakry	9.538	-13.677	1928
+Conakry	konakeuli	GN	Conakry	9.538	-13.677	1928
+Conakry	konakuri	GN	Conakry	9.538	-13.677	1928
+Tangerang	Kota Tangerang	ID	Banten	-6.178	106.630	1928
+Jilin	Kota Jilin	CN	Jilin	43.847	126.561	1896
+Tainan	Kota Tainan	TW	Taiwan	22.993	120.205	1857
+Palembang	Kota Palembang	ID	South Sumatra	-2.917	104.746	1801
+Jiangmen	Kong-mun-su	CN	Guangdong	22.583	113.083	1795
+Jiangmen	Kongmoon	CN	Guangdong	22.583	113.083	1795
+Jiangmen	Kongmoon City	CN	Guangdong	22.583	113.083	1795
+Jiangmen	Kongmun	CN	Guangdong	22.583	113.083	1795
+Benin City	Kota Benin	NG	Edo State	6.338	5.626	1782
+Semarang	Kota Semarang	ID	Central Java	-6.993	110.421	1695
+Quetta	Kotah	PK	Balochistan	30.184	67.001	1566
+Quetta	ko'ita	PK	Balochistan	30.184	67.001	1566
+Quetta	koyeta	PK	Balochistan	30.184	67.001	1566
+Zhaoqing	Koyiu	CN	Guangdong	23.049	112.461	1553
+Zhaoqing	Koyiu-hsien	CN	Guangdong	23.049	112.461	1553
+Zhaoqing	Koynihsien	CN	Guangdong	23.049	112.461	1553
+Isfahan	Kota Isfahan	IR	Isfahan	32.652	51.675	1547
+Goiânia	ko ya neiy	BR	Goiás	-16.679	-49.254	1536
+Kobe		JP	Hyōgo	34.691	135.183	1525
+Kobe	Kobe-chhi	JP	Hyōgo	34.691	135.183	1525
+Kobe	Kobe-shi	JP	Hyōgo	34.691	135.183	1525
+Kobe	Kobeh	JP	Hyōgo	34.691	135.183	1525
+Kobe	Kobeo	JP	Hyōgo	34.691	135.183	1525
+Kobe	Kompe	JP	Hyōgo	34.691	135.183	1525
+Kobe	kope	JP	Hyōgo	34.691	135.183	1525
+Kobe	koubeshi	JP	Hyōgo	34.691	135.183	1525
+Makassar	Kota Makassar	ID	South Sulawesi	-5.149	119.432	1474
+Kuala Lumpur	Kouala Loumpou	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	Kouala Loumpour	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	kolalampur	MY	Kuala Lumpur	3.141	101.687	1454
+Konya		TR	Konya	37.871	32.485	1434
+Konya	Ko'niya	TR	Konya	37.871	32.485	1434
+Konya	Kon'ja	TR	Konya	37.871	32.485	1434
+Konya	Koni	TR	Konya	37.871	32.485	1434
+Konya	Konia	TR	Konya	37.871	32.485	1434
+Konya	Konieh	TR	Konya	37.871	32.485	1434
+Konya	Konija	TR	Konya	37.871	32.485	1434
+Konya	Konja	TR	Konya	37.871	32.485	1434
+Konya	Konjao	TR	Konya	37.871	32.485	1434
+Konya	Koʻniya	TR	Konya	37.871	32.485	1434
+Konya	kon'ya	TR	Konya	37.871	32.485	1434
+Konya	koni'a	TR	Konya	37.871	32.485	1434
+Gwangju	Koshu	KR	Gwangju	35.155	126.916	1401
+Gwangju	Kosyu	KR	Gwangju	35.155	126.916	1401
+Heze	Ko-tse	CN	Shandong	35.239	115.474	1347
+Heze	Ko-tse-hsien	CN	Shandong	35.239	115.474	1347
+Batam	Kota Batam	ID	Riau	1.149	104.025	1297
+Kazan	Kozan'	RU	Tatarstan Republic	55.789	49.122	1244
+Hong Kong Island	Kong Island	HK		22.263	114.184	1196
+Pekanbaru	Kota Pekanbaru	ID	Riau	0.517	101.442	1168
+Copenhagen	Kobenhamman	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kobenhaven	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kobenhavn	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kodan	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Koebenhavn	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Koeoepenhamina	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Koepenhamn	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kopenage	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kopenchage	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kopengagen	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kopenhaagen	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kopenhag	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kopenhaga	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kopenhage	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kopenhagen	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kopenhagena	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kopenhago	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kopenkhagen	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Koppenhaga	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Köpenhamn	DK	Capital Region	55.676	12.566	1154
+Copenhagen	Kööpenhamina	DK	Capital Region	55.676	12.566	1154
+Copenhagen	kopanahagana	DK	Capital Region	55.676	12.566	1154
+Copenhagen	kopenahagena	DK	Capital Region	55.676	12.566	1154
+Copenhagen	kopenahegena	DK	Capital Region	55.676	12.566	1154
+Bandar Lampung	Kota Bandar Lampung	ID	Lampung	-5.429	105.261	1088
+Bogor	Kota Bogor	ID	West Java	-6.594	106.789	1078
+Goyang-si	Kojan	KR	Gyeonggi-do	37.656	126.835	1062
+Goyang-si	Kojango	KR	Gyeonggi-do	37.656	126.835	1062
+Rangpur	Kotwali	BD	Rangpur Division	25.747	89.252	1031
+Köln		DE	North Rhine-Westphalia	50.933	6.950	1025
+Köln	Koelle	DE	North Rhine-Westphalia	50.933	6.950	1025
+Köln	Koeln	DE	North Rhine-Westphalia	50.933	6.950	1025
+Köln	Kol'n	DE	North Rhine-Westphalia	50.933	6.950	1025
+Köln	Kolin nad Rynem	DE	North Rhine-Westphalia	50.933	6.950	1025
+Köln	Kolin nad Rynom	DE	North Rhine-Westphalia	50.933	6.950	1025
+Köln	Koloin	DE	North Rhine-Westphalia	50.933	6.950	1025
+Köln	Kolon	DE	North Rhine-Westphalia	50.933	6.950	1025
+Köln	Kolonia	DE	North Rhine-Westphalia	50.933	6.950	1025
+Köln	Kolonjo	DE	North Rhine-Westphalia	50.933	6.950	1025
+Köln	Kölle	DE	North Rhine-Westphalia	50.933	6.950	1025
+Köln	koelleun	DE	North Rhine-Westphalia	50.933	6.950	1025
+Brussels	Kota Brusel	BE	Brussels Capital	50.850	4.349	1019
+Kota		IN	Rajasthan	25.183	75.839	1002
+Kota	Kotah	IN	Rajasthan	25.183	75.839	1002
+Kota	Kotah City	IN	Rajasthan	25.183	75.839	1002
+Kota	kotta	IN	Rajasthan	25.183	75.839	1002
+Jerusalem	Kouds	IL	Jerusalem	31.769	35.216	972
+Cebu City	Kota Cebu	PH	Central Visayas	10.317	123.891	965
+Huludao	Koroto	CN	Liaoning	40.752	120.836	944
+Padang	Kota Padang	ID	West Sumatra	-0.949	100.354	943
+Columbus	Kolambus	US	Ohio	39.961	-82.999	913
+Columbus	Kolompous	US	Ohio	39.961	-82.999	913
+Columbus	Kolumbas	US	Ohio	39.961	-82.999	913
+Columbus	Kolumbo	US	Ohio	39.961	-82.999	913
+Columbus	Kolumbs	US	Ohio	39.961	-82.999	913
+Columbus	Kolumbu	US	Ohio	39.961	-82.999	913
+Columbus	Kolumbus	US	Ohio	39.961	-82.999	913
+Columbus	Kolumbusa	US	Ohio	39.961	-82.999	913
+Columbus	kolambas	US	Ohio	39.961	-82.999	913
+Columbus	kolambasa	US	Ohio	39.961	-82.999	913
+Columbus	kolampas	US	Ohio	39.961	-82.999	913
+Columbus	kolleombeoseu	US	Ohio	39.961	-82.999	913
+Columbus	koronbasu	US	Ohio	39.961	-82.999	913
+Odesa	Kocjubiiv	UA	Odesa	46.486	30.744	907
+Qom	Kom	IR	Qom Province	34.640	50.876	900
+Qom	koma	IR	Qom Province	34.640	50.876	900
+Malang	Kota Malang	ID	East Java	-7.980	112.630	889
+Samarinda	Kota Samarinda	ID	East Kalimantan	-0.492	117.146	865
+Cochabamba	Kocabamb	BO	Cochabamba	-17.382	-66.160	841
+Cochabamba	Kocabamba	BO	Cochabamba	-17.382	-66.160	841
+Cochabamba	Kochabamba	BO	Cochabamba	-17.382	-66.160	841
+Cochabamba	ko cha bam ba	BO	Cochabamba	-17.382	-66.160	841
+Cochabamba	kochabanba	BO	Cochabamba	-17.382	-66.160	841
+Kolwezi		CD	Lualaba	-10.715	25.467	790
+Kolwezi	Kolvezi	CD	Lualaba	-10.715	25.467	790
+Tasikmalaya	Kota Tasikmalaya	ID	West Java	-7.327	108.221	771
+Alīgarh	Koil	IN	Uttar Pradesh	27.881	78.075	753
+General Santos	Kota General Santos	PH	Soccsksargen	6.113	125.172	722
+Balikpapan	Kota Balikpapan	ID	East Kalimantan	-1.268	116.829	695
+Pontianak	Kota Pontianak	ID	West Kalimantan	-0.032	109.325	686
+Oklahoma City	Kota Oklahoma	US	Oklahoma	35.468	-97.516	681
+Cotonou	Kotonou	BJ	Littoral	6.365	2.418	679
+Cotonou	Kotonu	BJ	Littoral	6.365	2.418	679
+Cotonou	Kotonuo	BJ	Littoral	6.365	2.418	679
+Cotonou	kottonau	BJ	Littoral	6.365	2.418	679
+Gorakhpur	Korakhpur	IN	Uttar Pradesh	26.766	83.369	674
+Gorakhpur	korakpur	IN	Uttar Pradesh	26.766	83.369	674
+Denpasar	Kota Denpasar	ID	Bali	-8.650	115.217	670
+Athens	Kota Athena	GR	Attica	37.984	23.728	664
+Colombo	Kolombas	LK	Western Province	6.935	79.849	648
+Colombo	Kolombo	LK	Western Province	6.935	79.849	648
+Colombo	Kolompo	LK	Western Province	6.935	79.849	648
+Colombo	Kolonbo	LK	Western Province	6.935	79.849	648
+Colombo	kolabo	LK	Western Province	6.935	79.849	648
+Colombo	kolambo	LK	Western Province	6.935	79.849	648
+Colombo	kollombo	LK	Western Province	6.935	79.849	648
+Colombo	kolumpu	LK	Western Province	6.935	79.849	648
+Colombo	kolunbu	LK	Western Province	6.935	79.849	648
+Colombo	koronbo	LK	Western Province	6.935	79.849	648
+Comilla	Komila	BD	Chittagong	23.462	91.185	635
+Comilla	Komilla	BD	Chittagong	23.462	91.185	635
+Comilla	Komille	BD	Chittagong	23.462	91.185	635
+Kochi		IN	Kerala	9.940	76.260	634
+Kochi	Kochin	IN	Kerala	9.940	76.260	634
+Kochi	Koczin	IN	Kerala	9.940	76.260	634
+Kochi	kocci	IN	Kerala	9.940	76.260	634
+Kochi	koci	IN	Kerala	9.940	76.260	634
+Contagem	Kontazhen	BR	Minas Gerais	-19.932	-44.054	627
+Contagem	kong ta ren	BR	Minas Gerais	-19.932	-44.054	627
+Contagem	kontagema	BR	Minas Gerais	-19.932	-44.054	627
+Contagem	kontajen	BR	Minas Gerais	-19.932	-44.054	627
+Contagem	kontajeng	BR	Minas Gerais	-19.932	-44.054	627
+Cuiabá	Kouiampa	BR	Mato Grosso	-15.596	-56.097	618
+Coyoacán	Kojoakan	MX	Mexico City	19.347	-99.162	614
+Coyoacán	koyoakan	MX	Mexico City	19.347	-99.162	614
+Cimahi	Kota Cimahi	ID	West Java	-6.872	107.543	582
+Calamba	Kota Calamba	PH	Calabarzon	14.212	121.165	575
+Kota Bharu		MY	Kelantan	6.124	102.243	569
+Kota Bharu	Ko-ta-hap-lu-su	MY	Kelantan	6.124	102.243	569
+Kota Bharu	Kota Baharu	MY	Kelantan	6.124	102.243	569
+Kota Bharu	Kota Bahru	MY	Kelantan	6.124	102.243	569
+Kota Bharu	Kota Baru	MY	Kelantan	6.124	102.243	569
+Kota Bharu	kotabalu	MY	Kelantan	6.124	102.243	569
+Kota Bharu	kotabaru	MY	Kelantan	6.124	102.243	569
+Kozhikode		IN	Kerala	11.248	75.780	550
+Kozhikode	Kojikode	IN	Kerala	11.248	75.780	550
+Kozhikode	Kolikod	IN	Kerala	11.248	75.780	550
+Kozhikode	Kozhikkot	IN	Kerala	11.248	75.780	550
+Kozhikode	Kozikkot	IN	Kerala	11.248	75.780	550
+Kozhikode	Kozikode	IN	Kerala	11.248	75.780	550
+Kozhikode	Kozsikode	IN	Kerala	11.248	75.780	550
+Kozhikode	kojhikora	IN	Kerala	11.248	75.780	550
+Kozhikode	kojikodeu	IN	Kerala	11.248	75.780	550
+Kozhikode	kolikkot	IN	Kerala	11.248	75.780	550
+Kozhikode	kolikkota	IN	Kerala	11.248	75.780	550
+Kozhikode	kolikkotu	IN	Kerala	11.248	75.780	550
+Kozhikode	kolikoda	IN	Kerala	11.248	75.780	550
+Kozhikode	kolikora	IN	Kerala	11.248	75.780	550
+Korla		CN	Xinjiang	41.761	86.152	549
+Korla	Koria	CN	Xinjiang	41.761	86.152	549
+Korla	Korla Shi	CN	Xinjiang	41.761	86.152	549
+Korla	Kourla	CN	Xinjiang	41.761	86.152	549
+Korla	korura	CN	Xinjiang	41.761	86.152	549
+Korla	korura shi	CN	Xinjiang	41.761	86.152	549
+Kolhāpur		IN	Maharashtra	16.696	74.232	549
+Kolhāpur	Kolkhapur	IN	Maharashtra	16.696	74.232	549
+Kuantan	Koan-tan-su	MY	Pahang	3.808	103.326	548
+Kota Kuala Muda		MY	Kedah	5.588	100.371	545
+Kotō		JP	Kumamoto	32.779	130.745	544
+Kotō	Koto City	JP	Kumamoto	32.779	130.745	544
+Kotō	kotou	JP	Kumamoto	32.779	130.745	544
+Québec	Kota Quebec	CA	Quebec	46.812	-71.215	532
+Antwerp	Kota Antwerpen	BE	Flanders	51.220	4.400	529
+Surakarta	Kota Surakarta	ID	Central Java	-7.556	110.832	527
+Guangyuan	Kong-goan-chhi	CN	Sichuan	32.442	105.823	516
+Kashgar	Kona Shahr	CN	Xinjiang	39.467	75.987	507
+Homyel'	komel	BY	Homyel’ Voblasc’	52.434	30.975	501
+Kota Kinabalu		MY	Sabah	5.975	116.072	500
+Kota Kinabalu	kotakinaballu	MY	Sabah	5.975	116.072	500
+Kota Kinabalu	kotakinabalu	MY	Sabah	5.975	116.072	500
+Kota Kinabalu	kotakinabaru	MY	Sabah	5.975	116.072	500
+Kota Damansara		MY	Selangor	3.155	101.580	500
+Mangaluru	Kodial	IN	Karnataka	12.917	74.856	499
+Mangaluru	kodiyal	IN	Karnataka	12.917	74.856	499
+Jeju City	Kota Jeju	KR	Jeju-do	33.510	126.522	489
+Kansas City	Kota Kansas	US	Missouri	39.100	-94.579	475
+Kaliningrad	Koenigsbarg	RU	Kaliningrad Oblast	54.706	20.511	475
+Kaliningrad	Koenigsberg	RU	Kaliningrad Oblast	54.706	20.511	475
+Kaliningrad	Koenigsberg in Preussen	RU	Kaliningrad Oblast	54.706	20.511	475
+Kaliningrad	Korigsberg	RU	Kaliningrad Oblast	54.706	20.511	475
+Kaliningrad	Königsbarg	RU	Kaliningrad Oblast	54.706	20.511	475
+Kaliningrad	Königsberg	RU	Kaliningrad Oblast	54.706	20.511	475
+Kaliningrad	Königsberg in Preußen	RU	Kaliningrad Oblast	54.706	20.511	475
+Kupang	Koepang	ID	East Nusa Tenggara	-10.171	123.607	475
+Kupang	Kota Kupang	ID	East Nusa Tenggara	-10.171	123.607	475
+Manado	Kota Manado	ID	North Sulawesi	1.482	124.849	459
+Colorado Springs	Kolorado Springs	US	Colorado	38.834	-104.821	457
+Colorado Springs	Kolorado Springsas	US	Colorado	38.834	-104.821	457
+Colorado Springs	Kolorado Sprinqs	US	Colorado	38.834	-104.821	457
+Colorado Springs	Kolorado-Springz	US	Colorado	38.834	-104.821	457
+Colorado Springs	Koloradospringsa	US	Colorado	38.834	-104.821	457
+Colorado Springs	Koloranto Sprin'nks	US	Colorado	38.834	-104.821	457
+Colorado Springs	kolloladoseupeulingseu	US	Colorado	38.834	-104.821	457
+Colorado Springs	kolorado springja	US	Colorado	38.834	-104.821	457
+Colorado Springs	kolorryado springas	US	Colorado	38.834	-104.821	457
+Colorado Springs	kororadosupuringusu	US	Colorado	38.834	-104.821	457
+Hsinchu	Kota Hsinchu	TW	Taiwan	24.804	120.969	454
+Kursk	Koersk	RU	Kursk Oblast	51.727	36.185	449
+Kursk	Koursk	RU	Kursk Oblast	51.727	36.185	449
+Constantine	Konstantina	DZ	Constantine	36.365	6.615	448
+Constantine	Konstantini	DZ	Constantine	36.365	6.615	448
+Constantine	konasatainta'ina	DZ	Constantine	36.365	6.615	448
+Constantine	konsutantinu	DZ	Constantine	36.365	6.615	448
+Dasmariñas	Kota Dasmarinas	PH	Calabarzon	14.329	120.937	442
+Mataram	Kota Mataram	ID	West Nusa Tenggara	-8.583	116.117	441
+Korhogo		CI	Savanes District	9.458	-5.630	441
+Korhogo	Korhogas	CI	Savanes District	9.458	-5.630	441
+Korhogo	Korkhogo	CI	Savanes District	9.458	-5.630	441
+Korhogo	Korogo	CI	Savanes District	9.458	-5.630	441
+Korhogo	kologo	CI	Savanes District	9.458	-5.630	441
+Korhogo	korahogo	CI	Savanes District	9.458	-5.630	441
+Cusco	Kousko	PE	Cuzco Department	-13.532	-71.967	428
+Cusco	kosko	PE	Cuzco Department	-13.532	-71.967	428
+Toyota	Koromo	JP	Aichi	35.083	137.150	426
+Korba		IN	Chhattisgarh	22.346	82.696	419
+Korba	koraba jila	IN	Chhattisgarh	22.346	82.696	419
+Korba	korpa	IN	Chhattisgarh	22.346	82.696	419
+Kowloon City		HK	Kowloon City	22.330	114.192	419
+Kowloon City	Kovlun	HK	Kowloon City	22.330	114.192	419
+Alor Setar	Kota Setar	MY	Kedah	6.121	100.360	418
+Koumassi		CI	Abidjan Autonomous District	5.297	-3.968	412
+Jayapura	Kota Jayapura	ID	Papua	-2.534	140.718	411
+Jayapura	Kotabaru	ID	Papua	-2.534	140.718	411
+Kom Ombo		EG	Aswan	24.477	32.946	409
+Bengkulu	Kota Bengkulu	ID	Bengkulu	-3.800	102.266	397
+Tallinn	Kolyvan	EE	Harjumaa	59.437	24.754	394
+Palu	Kota Palu	ID	Central Sulawesi	-0.908	119.871	390
+Cotabato	Kota-Bato	PH	Autonomous Region in Muslim Mindanao	7.224	124.246	383
+Cotabato	Kotabato	PH	Autonomous Region in Muslim Mindanao	7.224	124.246	383
+Yogyakarta	Kota Yogyakarta	ID	Yogyakarta	-7.801	110.365	376
+Kollam		IN	Kerala	8.881	76.585	367
+Kollam	Kolam	IN	Kerala	8.881	76.585	367
+Kollam	Kolamo	IN	Kerala	8.881	76.585	367
+Kollam	Kol·lam	IN	Kerala	8.881	76.585	367
+Kollam	kollama	IN	Kerala	8.881	76.585	367
+Kollam	korramu	IN	Kerala	8.881	76.585	367
+Sukabumi	Kota Sukabumi	ID	West Java	-6.918	106.927	366
+Keelung	Kota Keelung	TW	Taiwan	25.131	121.741	362
+San Jose del Monte	Kota San Jose del Monte	PH	Central Luzon	14.814	121.045	358
+Kyzylorda	Kozolorda	KZ	Kyzylorda	44.853	65.509	355
+Kendari	Kota Kendari	ID	Southeast Sulawesi	-3.978	122.515	351
+Dumai	Kota Dumai	ID	Riau	1.667	101.443	349
+Ambon	Kota Ambon	ID	Maluku	-3.696	128.183	347
+Corrientes	Korientes	AR	Corrientes	-27.468	-58.834	346
+Corrientes	Korijentes	AR	Corrientes	-27.468	-58.834	346
+Corrientes	Korjentesas	AR	Corrientes	-27.468	-58.834	346
+Corrientes	Korrientes	AR	Corrientes	-27.468	-58.834	346
+Corrientes	kolienteseu	AR	Corrientes	-27.468	-58.834	346
+Corrientes	kori'aintasa	AR	Corrientes	-27.468	-58.834	346
+Corrientes	korientesu	AR	Corrientes	-27.468	-58.834	346
+Corrientes	koriyentesa	AR	Corrientes	-27.468	-58.834	346
+Hŭngnam	Konan	KP	South Hamgyong	39.842	127.632	346
+Koshigaya		JP	Saitama	35.890	139.789	345
+Koshigaya	Koshigaja	JP	Saitama	35.890	139.789	345
+Koshigaya	Kosigaja	JP	Saitama	35.890	139.789	345
+Koshigaya	Kosigaya-chhi	JP	Saitama	35.890	139.789	345
+Koshigaya	Kosyigaya	JP	Saitama	35.890	139.789	345
+Coventry	Koventri	GB	England	52.407	-1.512	345
+Coventry	Koventrija	GB	England	52.407	-1.512	345
+Coventry	Koventrio	GB	England	52.407	-1.512	345
+Coventry	Koventris	GB	England	52.407	-1.512	345
+Coventry	Koventry	GB	England	52.407	-1.512	345
+Coventry	Kovuntri	GB	England	52.407	-1.512	345
+Coventry	kobeonteuli	GB	England	52.407	-1.512	345
+Coventry	kovhentri	GB	England	52.407	-1.512	345
+Coventry	kovuentori	GB	England	52.407	-1.512	345
+Kosti		SD	White Nile	13.163	32.663	345
+Cirebon	Kota Cirebon	ID	West Java	-6.706	108.557	345
+Karşıyaka	Kordelio	TR	İzmir Province	38.458	27.114	340
+Konak		TR	İzmir Province	38.400	27.100	332
+Kochi		JP	Kochi	33.550	133.533	332
+Kochi	Kochi-shi	JP	Kochi	33.550	133.533	332
+Kochi	Kochin	JP	Kochi	33.550	133.533	332
+Kochi	Kochishi	JP	Kochi	33.550	133.533	332
+Kochi	Koci	JP	Kochi	33.550	133.533	332
+Kochi	Koti	JP	Kochi	33.550	133.533	332
+Kochi	kouchi	JP	Kochi	33.550	133.533	332
+Kochi	kouchishi	JP	Kochi	33.550	133.533	332
+Khorramshahr	Koramshar	IR	Khuzestan	30.441	48.184	331
+Khorramshahr	Koramsjar	IR	Khuzestan	30.441	48.184	331
+Kōriyama		JP	Fukushima	37.400	140.383	328
+Kōriyama	Korijama	JP	Fukushima	37.400	140.383	328
+Kōriyama	Koriyama-chhi	JP	Fukushima	37.400	140.383	328
+Córdoba	Kordava	ES	Andalusia	37.892	-4.773	326
+Córdoba	Kordoba	ES	Andalusia	37.892	-4.773	326
+Córdoba	Kordova	ES	Andalusia	37.892	-4.773	326
+Córdoba	Kordovo	ES	Andalusia	37.892	-4.773	326
+Córdoba	Kordowa	ES	Andalusia	37.892	-4.773	326
+Córdoba	koleudoba	ES	Andalusia	37.892	-4.773	326
+Córdoba	korudoba	ES	Andalusia	37.892	-4.773	326
+Pekalongan	Kota Pekalongan	ID	Central Java	-6.889	109.675	325
+Palangkaraya	Kota Palangka Raya	ID	Central Kalimantan	-2.208	113.917	318
+Constanţa	Koestence	RO	Constanța County	44.181	28.634	318
+Constanţa	Konstanca	RO	Constanța County	44.181	28.634	318
+Constanţa	Konstancae	RO	Constanța County	44.181	28.634	318
+Constanţa	Konstanco	RO	Constanța County	44.181	28.634	318
+Constanţa	Konstansa	RO	Constanța County	44.181	28.634	318
+Constanţa	Konstanta	RO	Constanța County	44.181	28.634	318
+Constanţa	Konstantsa	RO	Constanța County	44.181	28.634	318
+Constanţa	Konstantza	RO	Constanța County	44.181	28.634	318
+Constanţa	Konstanza	RO	Constanța County	44.181	28.634	318
+Constanţa	Köstence	RO	Constanța County	44.181	28.634	318
+Constanţa	konseutancha	RO	Constanța County	44.181	28.634	318
+Constanţa	konsutantsua	RO	Constanța County	44.181	28.634	318
+Corpus Christi	Korpous Kristi	US	Texas	27.801	-97.396	316
+Corpus Christi	Korpus Kristi	US	Texas	27.801	-97.396	316
+Corpus Christi	Korpus-Krysty	US	Texas	27.801	-97.396	316
+Corpus Christi	Korpuskristi	US	Texas	27.801	-97.396	316
+Corpus Christi	kopasukurisuti	US	Texas	27.801	-97.396	316
+Corpus Christi	kopeoseukeuliseuti	US	Texas	27.801	-97.396	316
+Corpus Christi	korpasa kristi	US	Texas	27.801	-97.396	316
+Coatzacoalcos	Koacakoal'kos	MX	Veracruz	18.149	-94.445	311
+Coatzacoalcos	Koacakoalkos	MX	Veracruz	18.149	-94.445	311
+Coatzacoalcos	Koacakoalkosas	MX	Veracruz	18.149	-94.445	311
+Coatzacoalcos	koateusakoalkoseu	MX	Veracruz	18.149	-94.445	311
+Coatzacoalcos	koatsuakoarukosu	MX	Veracruz	18.149	-94.445	311
+Butuan	Kota Butuan	PH	Caraga	8.949	125.544	310
+Kurgan	Koergan	RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	Kourgan	RU	Kurgan Oblast	55.449	65.343	309
+Ciudad del Este	Kota del Este	PY	Alto Paraná Department	-25.504	-54.651	302
+Kediri	Kota Kediri	ID	East Java	-7.817	112.017	301
+Biñan	Kota Binan	PH	Calabarzon	14.343	121.081	300
+Tegal	Kota Tegal	ID	Central Java	-6.869	109.140	297
+Phu Quoc	Koh Trol	VN	An Giang	10.224	103.972	294
+Gaozhou	Kochow	CN	Guangdong	21.920	110.857	292
+Gaozhou	Kochowfu	CN	Guangdong	21.920	110.857	292
+Kaunas	Kovno	LT	Kaunas	54.902	23.909	289
+Kaunas	Kowno	LT	Kaunas	54.902	23.909	289
+Kaunas	konasa	LT	Kaunas	54.902	23.909	289
+Cluj-Napoca	Kolosvaru	RO	Cluj County	46.767	23.600	287
+Cluj-Napoca	Koloszvar	RO	Cluj County	46.767	23.600	287
+Cluj-Napoca	Kolozsvar	RO	Cluj County	46.767	23.600	287
+Binjai	Kota Binjai	ID	North Sumatra	3.600	98.485	279
+Quảng Ngãi	Kong-ngi-su	VN	Quang Ngai	15.120	108.792	278
+Quảng Ngãi	koyam enaga'i	VN	Quang Ngai	15.120	108.792	278
+San Francisco Coacalco	Koakalko	MX	México	19.630	-99.104	278
+Kostroma		RU	Kostroma Oblast	57.766	40.928	277
+Kostroma	Kostromna	RU	Kostroma Oblast	57.766	40.928	277
+Kostroma	Kosztroma	RU	Kostroma Oblast	57.766	40.928	277
+Kostroma	kosataroma	RU	Kostroma Oblast	57.766	40.928	277
+Kostroma	koseuteuloma	RU	Kostroma Oblast	57.766	40.928	277
+Kostroma	kosutoroma	RU	Kostroma Oblast	57.766	40.928	277
+Komsomolsk-on-Amur		RU	Khabarovsk	50.550	137.010	276
+Komsomolsk-on-Amur	Komsomol's'k-na-Amuri	RU	Khabarovsk	50.550	137.010	276
+Komsomolsk-on-Amur	Komsomol'sk	RU	Khabarovsk	50.550	137.010	276
+Komsomolsk-on-Amur	Komsomol'sk-na-Amure	RU	Khabarovsk	50.550	137.010	276
+Komsomolsk-on-Amur	Komsomoljsk-na-Amuru	RU	Khabarovsk	50.550	137.010	276
+Komsomolsk-on-Amur	Komsomolsk am Amur	RU	Khabarovsk	50.550	137.010	276
+Komsomolsk-on-Amur	Komsomolsk del Amur	RU	Khabarovsk	50.550	137.010	276
+Komsomolsk-on-Amur	Komsomolsk-na-Amure	RU	Khabarovsk	50.550	137.010	276
+Komsomolsk-on-Amur	Komsomolsk-sur-l'Amour	RU	Khabarovsk	50.550	137.010	276
+Komsomolsk-on-Amur	komsomolseukeunaamule	RU	Khabarovsk	50.550	137.010	276
+Komsomolsk-on-Amur	komusomorisuku・na・amure	RU	Khabarovsk	50.550	137.010	276
+Baguio	Kota Baguio	PH	Cordillera	16.416	120.593	273
+Çorum	koruma	TR	Çorum	40.549	34.953	270
+Banda Aceh	Koetaradja	ID	Aceh	5.542	95.333	268
+Banda Aceh	Kota Banda Aceh	ID	Aceh	5.542	95.333	268
+Governador Valadares	ko wer na dor wa la da ris	BR	Minas Gerais	-18.851	-41.949	267
+Qo‘qon	Kokand	UZ	Fergana	40.529	70.942	260
+Qo‘qon	Kokandas	UZ	Fergana	40.529	70.942	260
+Qo‘qon	Kokon	UZ	Fergana	40.529	70.942	260
+Qo‘qon	kokando	UZ	Fergana	40.529	70.942	260
+Qo‘qon	kokanteu	UZ	Fergana	40.529	70.942	260
+Tacloban	Kota Tacloban	PH	Eastern Visayas	11.243	125.005	259
+Tarakan	Kota Tarakan	ID	North Kalimantan	3.313	117.592	255
+Cox’s Bāzār	Koks-Bazar	BD	Chittagong	21.440	92.010	254
+Cotia	Kotia	BR	São Paulo	-23.604	-46.919	254
+San Fernando	Kota San Fernando	PH	Central Luzon	15.034	120.684	251
+A Coruña	Koruna	ES	Galicia	43.371	-8.396	250
+A Coruña	Korunjo	ES	Galicia	43.371	-8.396	250
+Colonia del Valle	Kolonia Del Val'e	MX	Mexico City	19.386	-99.162	250
+Coro	Koro	VE	Falcón	11.408	-69.678	247
+Coro	Koro shaary	VE	Falcón	11.408	-69.678	247
+Coro	kolo	VE	Falcón	11.408	-69.678	247
+Hami	Komul	CN	Xinjiang	42.834	93.506	246
+Hami	Koumoul	CN	Xinjiang	42.834	93.506	246
+Al ‘Āshir min Ramaḑān	Kota 10 Ramadan	EG	Sharqia	30.296	31.746	246
+Probolinggo	Kota Probolinggo	ID	East Java	-7.754	113.216	244
+Ormoc	Kota Ormoc	PH	Eastern Visayas	11.006	124.608	239
+Lubuklinggau	Kota Lubuklinggau	ID	South Sumatra	-3.295	102.861	234
+Colombo	Kolombo	BR	Paraná	-25.292	-49.224	232
+Colombo	Kolombu	BR	Paraná	-25.292	-49.224	232
+Colombo	kollombu	BR	Paraná	-25.292	-49.224	232
+Colombo	kolomabo	BR	Paraná	-25.292	-49.224	232
+Colombo	koronbo	BR	Paraná	-25.292	-49.224	232
+Purwokerto	Kota Purwokerto	ID	Central Java	-7.421	109.234	230
+Ordu	Kotyora	TR	Ordu	40.978	37.890	229
+Lucena	Kota Lucena	PH	Calabarzon	13.931	121.617	229
+Meycauayan	Kota Meycauayan	PH	Central Luzon	14.737	120.961	228
+Tanjung Pinang	Kota Tanjung Pinang	ID	Riau Islands	0.917	104.458	228
+Tanjung Pinang	Kota Tanjungpinang	ID	Riau Islands	0.917	104.458	228
+Batu	Kota Batu	ID	East Java	-7.870	112.528	225
+Bitung	Kota Bitung	ID	North Sulawesi	1.441	125.128	225
+Košice		SK	Košice Region	48.714	21.258	225
+Košice	Koesice	SK	Košice Region	48.714	21.258	225
+Košice	Koshice	SK	Košice Region	48.714	21.258	225
+Košice	Koshici	SK	Košice Region	48.714	21.258	225
+Košice	Koshycy	SK	Košice Region	48.714	21.258	225
+Košice	Kositse	SK	Košice Region	48.714	21.258	225
+Košice	Koszyce	SK	Košice Region	48.714	21.258	225
+Košice	koshitsue	SK	Košice Region	48.714	21.258	225
+Košice	kosiche	SK	Košice Region	48.714	21.258	225
+Košice	kositsa	SK	Košice Region	48.714	21.258	225
+Cork	Kork	IE	Munster	51.898	-8.471	224
+Cork	Korka	IE	Munster	51.898	-8.471	224
+Cork	Korkas	IE	Munster	51.898	-8.471	224
+Cork	Korkig	IE	Munster	51.898	-8.471	224
+Cork	kokeu	IE	Munster	51.898	-8.471	224
+Cork	koku	IE	Munster	51.898	-8.471	224
+NIA Valencia	Kota Valencia	PH	Northern Mindanao	7.906	125.094	224
+Concepción	Koncepciono	CL	Biobio	-36.827	-73.050	224
+Concepción	Koncepsion	CL	Biobio	-36.827	-73.050	224
+Concepción	Konsep'sion	CL	Biobio	-36.827	-73.050	224
+Concepción	Konsepcion	CL	Biobio	-36.827	-73.050	224
+Concepción	Konseps'jon	CL	Biobio	-36.827	-73.050	224
+Concepción	Konseps'on	CL	Biobio	-36.827	-73.050	224
+Concepción	Konsepshon	CL	Biobio	-36.827	-73.050	224
+Concepción	Konsepsi	CL	Biobio	-36.827	-73.050	224
+Concepción	Konsepsion	CL	Biobio	-36.827	-73.050	224
+Concepción	Konsepsjon	CL	Biobio	-36.827	-73.050	224
+Concepción	Konsepsjona	CL	Biobio	-36.827	-73.050	224
+Concepción	Konsepsjonas	CL	Biobio	-36.827	-73.050	224
+Concepción	Konsepsjons	CL	Biobio	-36.827	-73.050	224
+Concepción	Konsepsjuons	CL	Biobio	-36.827	-73.050	224
+Concepción	Konsepsyon	CL	Biobio	-36.827	-73.050	224
+Concepción	Koνσεπσιόν	CL	Biobio	-36.827	-73.050	224
+Concepción	konsebsion	CL	Biobio	-36.827	-73.050	224
+Concepción	konsepsi'ona	CL	Biobio	-36.827	-73.050	224
+Concepción	konsepushion	CL	Biobio	-36.827	-73.050	224
+Puerto Princesa	Kota Puerto Princesa	PH	Mimaropa	9.739	118.735	223
+Olongapo	Kota Olongapo	PH	Central Luzon	14.829	120.283	221
+Sorong	Kota Sorong	ID	Southwest Papua	-0.880	131.261	220
+Koutiala		ML	Sikasso	12.387	-5.465	218
+Santa Rosa	Kota Santa Rosa	PH	Calabarzon	14.312	121.111	217
+Trondheim	Kommun Trondheim	NO	Trøndelag	63.430	10.395	217
+Salt Lake City	Kota Salt Lake	US	Utah	40.761	-111.891	216
+Commonwealth	Kommonvealt	PH	National Capital Region	14.697	121.080	215
+Khouribga	Kouriga	MA	Beni Mellal-Khenifra	32.881	-6.906	214
+Khouribga	Kourigha	MA	Beni Mellal-Khenifra	32.881	-6.906	214
+Pasuruan	Kota Pasuruan	ID	East Java	-7.645	112.907	213
+Cobán	Koban	GT	Alta Verapaz	15.470	-90.375	212
+Cobán	Kobanas	GT	Alta Verapaz	15.470	-90.375	212
+Konibodom		TJ	Sughd	40.294	70.431	211
+Konibodom	Konibodomas	TJ	Sughd	40.294	70.431	211
+Ternate	Kota Ternate	ID	North Maluku	0.791	127.384	211
+Kostanay		KZ	Kostanay	53.214	63.625	210
+Kostanay	Kostanai	KZ	Kostanay	53.214	63.625	210
+Kostanay	Kostanaj	KZ	Kostanay	53.214	63.625	210
+Kostanay	Kostanajus	KZ	Kostanay	53.214	63.625	210
+Kostanay	kosatana'e	KZ	Kostanay	53.214	63.625	210
+Kostanay	koseutanai	KZ	Kostanay	53.214	63.625	210
+Kostanay	kostanaya	KZ	Kostanay	53.214	63.625	210
+Kostanay	kosutanai	KZ	Kostanay	53.214	63.625	210
+Kanggye	Kokai	KP	Chagang	40.969	126.585	210
+Gangneung	Koryo	KR	Gangwon-do	37.753	128.872	208
+Columbus	Kolambus	US	Georgia	32.461	-84.988	207
+Columbus	Kolumbas	US	Georgia	32.461	-84.988	207
+Columbus	Kolumbus	US	Georgia	32.461	-84.988	207
+Columbus	kolambasa	US	Georgia	32.461	-84.988	207
+Columbus	kolleombeoseu	US	Georgia	32.461	-84.988	207
+Columbus	koronbasu	US	Georgia	32.461	-84.988	207
+Kon Tum		VN	Quang Ngai	14.355	108.008	206
+Kon Tum	Kontum	VN	Quang Ngai	14.355	108.008	206
+Córdoba	Kordoba	MX	Veracruz	18.884	-96.926	205
+Córdoba	Kordov	MX	Veracruz	18.884	-96.926	205
+Córdoba	Kordova	MX	Veracruz	18.884	-96.926	205
+Cabo San Lucas	kopo can lukas	MX	Baja California Sur	22.891	-109.912	203
+Madiun	Kota Madiun	ID	East Java	-7.630	111.524	203
+Koronadal		PH	Soccsksargen	6.503	124.847	202
+Koronadal	Koronadal City	PH	Soccsksargen	6.503	124.847	202
+Koronadal	Koronadal Lakanbalen	PH	Soccsksargen	6.503	124.847	202
+Koronadal	Kota Koronadal	PH	Soccsksargen	6.503	124.847	202
+Koronadal	kolonadal	PH	Soccsksargen	6.503	124.847	202
+Koronadal	koronadala	PH	Soccsksargen	6.503	124.847	202
+Koronadal	koronadaru	PH	Soccsksargen	6.503	124.847	202
+Koronadal	koronatal	PH	Soccsksargen	6.503	124.847	202
+Lhokseumawe	Kota Lhokseumawe	ID	Aceh	5.180	97.151	201
+Kodaira		JP	Tokyo	35.726	139.485	199
+İzmit	Kodja-Eli	TR	Kocaeli	40.765	29.929	197
+İzmit	Koja-Ili	TR	Kocaeli	40.765	29.929	197
+Kumarapalayam	Komarapalayam	IN	Tamil Nadu	11.445	77.711	195
+Bontang	Kota Bontang	ID	East Kalimantan	0.132	117.485	195
+Kuala Kubu Baharu	kola kupu paru	MY	Selangor	3.564	101.658	194
+Kowloon City Centre		HK	Kowloon City	22.330	114.189	194
+Kowloon City Centre	Kovlun centr goroda	HK	Kowloon City	22.330	114.189	194
+Khujand	Kojend	TJ	Sughd	40.283	69.622	191
+Kofu		JP	Yamanashi	35.667	138.567	190
+Kofu	Kofe	JP	Yamanashi	35.667	138.567	190
+Kofu	Kofu-shi	JP	Yamanashi	35.667	138.567	190
+Kofu	Kofushi	JP	Yamanashi	35.667	138.567	190
+Kofu	Kohu	JP	Yamanashi	35.667	138.567	190
+Kofu	Kohu-chhi	JP	Yamanashi	35.667	138.567	190
+Kofu	koufu	JP	Yamanashi	35.667	138.567	190
+Kofu	koufushi	JP	Yamanashi	35.667	138.567	190
+Metro	Kota Metro	ID	Lampung	-5.113	105.307	182
+Purwakarta	Kota Purwakarta	ID	West Java	-6.557	107.443	179
+Concepcion	Konseps'on	PH	Central Luzon	15.325	120.657	179
+Naga	Kota Naga	PH	Bicol Region	13.619	123.181	175
+Bata	Kokapipa	GQ	Litoral	1.864	9.766	173
+Kamakura	Komakura	JP	Kanagawa	35.311	139.547	173
+Quillacollo	Kouilakolo	BO	Cochabamba	-17.392	-66.278	172
+Dagupan	Kota Dagupan	PH	Ilocos	16.043	120.333	171
+Comitán	Komitan-de-Dominges	MX	Chiapas	16.240	-92.137	166
+Khobar	kobaleu	SA	Eastern Province	26.279	50.208	166
+Corona	Korona	US	California	33.875	-117.566	164
+Corona	kolona	US	California	33.875	-117.566	164
+Corona	korono	US	California	33.875	-117.566	164
+Nazran	Kosta-Khetagurovo	RU	Ingushetiya Republic	43.226	44.773	164
+Kunduz	Kondoz	AF	Kunduz	36.729	68.857	162
+Kunduz	Konduz	AF	Kunduz	36.729	68.857	162
+Coquimbo	Kokimbas	CL	Coquimbo Region	-29.953	-71.339	161
+Coquimbo	Kokimbo	CL	Coquimbo Region	-29.953	-71.339	161
+Coquimbo	koki m bo	CL	Coquimbo Region	-29.953	-71.339	161
+Coquimbo	kokinbo	CL	Coquimbo Region	-29.953	-71.339	161
+Blitar	Kota Blitar	ID	East Java	-8.098	112.168	161
+Koudougou		BF	Centre-Ouest	12.252	-2.367	160
+Koudougou	Kondougou	BF	Centre-Ouest	12.252	-2.367	160
+Ereğli	Konyaereglisi	TR	Konya	37.513	34.047	156
+Kovrov		RU	Vladimir Oblast	56.358	41.319	154
+Kovrov	Kovrova	RU	Vladimir Oblast	56.358	41.319	154
+Kovrov	Kovrovas	RU	Vladimir Oblast	56.358	41.319	154
+Kovrov	Kowrow	RU	Vladimir Oblast	56.358	41.319	154
+Kovrov	kobeulopeu	RU	Vladimir Oblast	56.358	41.319	154
+Kovrov	kovurofu	RU	Vladimir Oblast	56.358	41.319	154
+Kohat		PK	Khyber Pakhtunkhwa	33.582	71.449	151
+Kohat	Kokhat	PK	Khyber Pakhtunkhwa	33.582	71.449	151
+Koforidua		GH	Eastern	6.094	-0.259	151
+Koforidua	kopolidua	GH	Eastern	6.094	-0.259	151
+Kokshetau		KZ	Aqmola	53.284	69.394	151
+Kokshetau	Ko'kshetau	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Kochetayev	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Koekschetau	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Koeksetaw	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Koeksjetau	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Kokcetau	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Kokchetaou	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Kokchetar	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Kokchetau	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Kokchetav	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Kokczetaw	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Koksetau	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Koksjetau	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Kokxetau	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Koshetau	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Koʻkshetau	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Kökschetau	KZ	Aqmola	53.284	69.394	151
+Kokshetau	Kökşetaw	KZ	Aqmola	53.284	69.394	151
+Kokshetau	kogsyetau	KZ	Aqmola	53.284	69.394	151
+Kokshetau	kokaseta'u	KZ	Aqmola	53.284	69.394	151
+Kokshetau	kokseta'u	KZ	Aqmola	53.284	69.394	151
+Kokshetau	kokushetau	KZ	Aqmola	53.284	69.394	151
+Kızıltepe	Kochisar	TR	Mardin	37.188	40.577	150
+Kızıltepe	Kochkhisar	TR	Mardin	37.188	40.577	150
+Komaki		JP	Aichi	35.283	136.917	149
+Komaki	Komaki-chhi	JP	Aichi	35.283	136.917	149
+Coquitlam	Kokuitlam	CA	British Columbia	49.285	-122.782	149
+Coquitlam	Kokvitlam	CA	British Columbia	49.285	-122.782	149
+Coquitlam	kokittoramu	CA	British Columbia	49.285	-122.782	149
+Coquitlam	kokwiteulleom	CA	British Columbia	49.285	-122.782	149
+Kalaban-Koro	Koro	ML	Bamako	12.566	-8.018	148
+Kamsar	Komsar	GN	Boké Region	10.650	-14.617	148
+Mbanza Kongo	Kongo	AO	Zaire	-6.267	14.238	148
+Kolomna		RU	Moscow Oblast	55.071	38.784	148
+Kolomna	Kolom'na	RU	Moscow Oblast	55.071	38.784	148
+Kolomna	Kolomnae	RU	Moscow Oblast	55.071	38.784	148
+Kolomna	Kolomno	RU	Moscow Oblast	55.071	38.784	148
+Kolomna	kollomna	RU	Moscow Oblast	55.071	38.784	148
+Kolomna	koromuna	RU	Moscow Oblast	55.071	38.784	148
+Colima	Kolima	MX	Colima	19.245	-103.713	147
+Colima	korima	MX	Colima	19.245	-103.713	147
+Colina	Kolina	CL	Santiago Metropolitan	-33.204	-70.675	146
+Colina	kollina	CL	Santiago Metropolitan	-33.204	-70.675	146
+Colina	korina	CL	Santiago Metropolitan	-33.204	-70.675	146
+Urdaneta	Kota Urdaneta	PH	Ilocos	15.976	120.571	146
+Concordia	Konkordia	AR	Entre Rios	-31.392	-58.017	145
+Concordia	Konkordija	AR	Entre Rios	-31.392	-58.017	145
+Concordia	Konkordiya	AR	Entre Rios	-31.392	-58.017	145
+Concordia	konakoradi'a	AR	Entre Rios	-31.392	-58.017	145
+Concordia	konakordiya	AR	Entre Rios	-31.392	-58.017	145
+Concordia	kongkoleudia	AR	Entre Rios	-31.392	-58.017	145
+Concordia	konkorudia	AR	Entre Rios	-31.392	-58.017	145
+Godhra	kotara	IN	Gujarat	22.775	73.615	144
+Kovpakivskyi		UA	Sumy	50.925	34.795	142
+Kovpakivskyi	Kovpak District	UA	Sumy	50.925	34.795	142
+Kovpakivskyi	Kovpakivs'kij	UA	Sumy	50.925	34.795	142
+Kovpakivskyi	Kovpakivs'kij rajon	UA	Sumy	50.925	34.795	142
+Kovpakivskyi	Kovpakivskij	UA	Sumy	50.925	34.795	142
+Kovpakivskyi	Kovpakivskyi District	UA	Sumy	50.925	34.795	142
+Kovpakivskyi	Kovpakivskyi rayon	UA	Sumy	50.925	34.795	142
+Columbia	Kolambija	US	South Carolina	34.001	-81.035	142
+Columbia	Koloumpia	US	South Carolina	34.001	-81.035	142
+Columbia	Kolumbi	US	South Carolina	34.001	-81.035	142
+Columbia	Kolumbia	US	South Carolina	34.001	-81.035	142
+Columbia	Kolumbija	US	South Carolina	34.001	-81.035	142
+Columbia	Kolumbiya	US	South Carolina	34.001	-81.035	142
+Columbia	kolabi'a	US	South Carolina	34.001	-81.035	142
+Columbia	kolambiya	US	South Carolina	34.001	-81.035	142
+Columbia	kolampiya	US	South Carolina	34.001	-81.035	142
+Columbia	koronbia	US	South Carolina	34.001	-81.035	142
+Mojokerto	Kota Mojokerto	ID	East Java	-7.466	112.434	142
+Comodoro Rivadavia	Kommodoro Rivadavija	AR	Chubut	-45.863	-67.494	141
+Comodoro Rivadavia	Komodoro Rivadavija	AR	Chubut	-45.863	-67.494	141
+Comodoro Rivadavia	Komodoro Rivadaviya	AR	Chubut	-45.863	-67.494	141
+Comodoro Rivadavia	Komorodo Rivadavia	AR	Chubut	-45.863	-67.494	141
+Comodoro Rivadavia	komodololibadabia	AR	Chubut	-45.863	-67.494	141
+Comodoro Rivadavia	komodoro ribhadabhiya	AR	Chubut	-45.863	-67.494	141
+Comodoro Rivadavia	komodoro rivadavi'a	AR	Chubut	-45.863	-67.494	141
+Coimbra	Koimbra	PT	Coimbra	40.207	-8.420	141
+Coimbra	Koimbro	PT	Coimbra	40.207	-8.420	141
+Coimbra	Koimpra	PT	Coimbra	40.207	-8.420	141
+Coimbra	ko'imabara	PT	Coimbra	40.207	-8.420	141
+Coimbra	ko'imbra	PT	Coimbra	40.207	-8.420	141
+Coimbra	koinbura	PT	Coimbra	40.207	-8.420	141
+Korolev		RU	Moscow Oblast	55.914	37.826	140
+Korolev	Korol'ov	RU	Moscow Oblast	55.914	37.826	140
+Korolev	Koroliov	RU	Moscow Oblast	55.914	37.826	140
+Korolev	Koroliovas	RU	Moscow Oblast	55.914	37.826	140
+Korolev	Koroljov	RU	Moscow Oblast	55.914	37.826	140
+Korolev	Koroljov balһsn	RU	Moscow Oblast	55.914	37.826	140
+Korolev	Koroljow	RU	Moscow Oblast	55.914	37.826	140
+Korolev	Korolov	RU	Moscow Oblast	55.914	37.826	140
+Korolev	Korolova	RU	Moscow Oblast	55.914	37.826	140
+Korolev	Korolow	RU	Moscow Oblast	55.914	37.826	140
+Korolev	Korolyov	RU	Moscow Oblast	55.914	37.826	140
+Korolev	kolollyopeu	RU	Moscow Oblast	55.914	37.826	140
+Korolev	kororyofu	RU	Moscow Oblast	55.914	37.826	140
+Payakumbuh	Kota Payakumbuh	ID	West Sumatra	-0.216	100.633	140
+Koga		JP	Ibaraki	36.183	139.717	139
+Koga	Koga-chhi	JP	Ibaraki	36.183	139.717	139
+Huadian	Koangai	CN	Jilin	42.972	126.741	139
+Kousséri		CM	Far North	12.077	15.031	139
+Kolpino		RU	St. Petersburg	59.751	30.589	139
+Kolpino	Koljpino	RU	St. Petersburg	59.751	30.589	139
+Kolpino	Kolpina	RU	St. Petersburg	59.751	30.589	139
+Kolpino	Kolpinas	RU	St. Petersburg	59.751	30.589	139
+Kolpino	Kolppina	RU	St. Petersburg	59.751	30.589	139
+Conselheiro Lafaiete	Konsel'ejru-Lafaeti	BR	Minas Gerais	-20.660	-43.786	139
+Conselheiro Lafaiete	Konseljeiro Lafajete	BR	Minas Gerais	-20.660	-43.786	139
+Conselheiro Lafaiete	konselahe'iro lapha'iyete	BR	Minas Gerais	-20.660	-43.786	139
+Naga	Kota Naga	PH	Central Visayas	10.209	123.758	139
+Kolār		IN	Karnataka	13.138	78.130	138
+Gejiu	Ko-chiu	CN	Yunnan	23.361	103.154	136
+Gejiu	Ko-chiu-hsien	CN	Yunnan	23.361	103.154	136
+Gejiu	Ko-chiu-shih	CN	Yunnan	23.361	103.154	136
+Gejiu	Kokiu	CN	Yunnan	23.361	103.154	136
+Gejiu	Kokiu-hsien	CN	Yunnan	23.361	103.154	136
+Gejiu	Kokiuchang	CN	Yunnan	23.361	103.154	136
+Māler Kotla	Kotla	IN	Punjab	30.531	75.879	135
+Kutaisi	Koetaisi	GE	Imereti	42.268	42.695	135
+Kutaisi	Koutaissi	GE	Imereti	42.268	42.695	135
+Kombolcha		ET	Amhara	11.082	39.743	132
+Kombolcha	Kombol'cha	ET	Amhara	11.082	39.743	132
+Kombolcha	Kombolca	ET	Amhara	11.082	39.743	132
+Kombolcha	Kombolcah	ET	Amhara	11.082	39.743	132
+Kombolcha	Kompoltsa	ET	Amhara	11.082	39.743	132
+Kombolcha	komabolaca	ET	Amhara	11.082	39.743	132
+Kombolcha	kombol ca	ET	Amhara	11.082	39.743	132
+Kombolcha	kompolcca	ET	Amhara	11.082	39.743	132
+Kombolcha	komuborucha	ET	Amhara	11.082	39.743	132
+Kombolcha	kong bo lei cha	ET	Amhara	11.082	39.743	132
+Colchester	Kolcestera	GB	England	51.889	0.904	130
+Colchester	Kolcesteris	GB	England	51.889	0.904	130
+Colchester	Kolchehstehr	GB	England	51.889	0.904	130
+Colchester	Kolchester	GB	England	51.889	0.904	130
+Colchester	Kolchestr	GB	England	51.889	0.904	130
+Colchester	Koltsester	GB	England	51.889	0.904	130
+Colchester	kolacestara	GB	England	51.889	0.904	130
+Colchester	kolcheseuteo	GB	England	51.889	0.904	130
+Colchester	koruchesuta	GB	England	51.889	0.904	130
+Coral Springs	Koral Springs	US	Florida	26.271	-80.271	129
+Coral Springs	Koral Springsas	US	Florida	26.271	-80.271	129
+Coral Springs	koleolseupeulingseu	US	Florida	26.271	-80.271	129
+Coral Springs	korala springas	US	Florida	26.271	-80.271	129
+Coral Springs	korarusupuringusu	US	Florida	26.271	-80.271	129
+Columbia	Kolambija	US	Missouri	38.952	-92.334	129
+Columbia	Kolumbia	US	Missouri	38.952	-92.334	129
+Columbia	Kolumbija	US	Missouri	38.952	-92.334	129
+Columbia	koronbia	US	Missouri	38.952	-92.334	129
+Colatina	Kolatina	BR	Espírito Santo	-19.539	-40.631	129
+Copiapó	Kop'japo	CL	Atacama	-27.367	-70.332	129
+Copiapó	Kopiapo	CL	Atacama	-27.367	-70.332	129
+Copiapó	Kopijapo	CL	Atacama	-27.367	-70.332	129
+Copiapó	Kopjapo	CL	Atacama	-27.367	-70.332	129
+Copiapó	kopi'apo	CL	Atacama	-27.367	-70.332	129
+Copiapó	kopiyapo	CL	Atacama	-27.367	-70.332	129
+Kokubunji		JP	Tokyo	35.702	139.476	129
+Kokubunji	Kokubundzi	JP	Tokyo	35.702	139.476	129
+Kokubunji	Kokubundzis	JP	Tokyo	35.702	139.476	129
+Kokubunji	Kokubungi	JP	Tokyo	35.702	139.476	129
+Kokubunji	Kokubunzi-chhi	JP	Tokyo	35.702	139.476	129
+Shahr-e Kord	Kord	IR	Chaharmahal and Bakhtiari	32.326	50.857	129
+Copacabana	Kobokabana	BR	Rio de Janeiro	-22.969	-43.186	129
+Copacabana	Kopakabana	BR	Rio de Janeiro	-22.969	-43.186	129
+Magelang	Kota Magelang	ID	Central Java	-7.471	110.218	129
+Concord	Konkord	US	California	37.978	-122.031	129
+Concord	konkodo	US	California	37.978	-122.031	129
+Koidu		SL	Eastern Province	8.644	-10.971	128
+Koidu	Koidu Taunas	SL	Eastern Province	8.644	-10.971	128
+Koidu	Koidu Town	SL	Eastern Province	8.644	-10.971	128
+Koidu	Koidu-Sefadu	SL	Eastern Province	8.644	-10.971	128
+Koidu	Koidutauna	SL	Eastern Province	8.644	-10.971	128
+Koidu	Koidutown-Sefadu	SL	Eastern Province	8.644	-10.971	128
+Koidu	Kointou	SL	Eastern Province	8.644	-10.971	128
+Koidu	Kojdu-Sefadu	SL	Eastern Province	8.644	-10.971	128
+Koidu	Kojdutaun-Sefadu	SL	Eastern Province	8.644	-10.971	128
+Koidu	Koldu	SL	Eastern Province	8.644	-10.971	128
+Koidu	ko'idu	SL	Eastern Province	8.644	-10.971	128
+Koidu	ko'iduta'una-sephadu	SL	Eastern Province	8.644	-10.971	128
+Koidu	koidou	SL	Eastern Province	8.644	-10.971	128
+Koidu	koy du pattanam	SL	Eastern Province	8.644	-10.971	128
+Koidu	koyidutaun-sephud	SL	Eastern Province	8.644	-10.971	128
+Koidu	koytutaun-cepatu	SL	Eastern Province	8.644	-10.971	128
+Koidu	koyunuta'una-sephyudu	SL	Eastern Province	8.644	-10.971	128
+Nakhon Ratchasima	Korat	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	Koyat	TH	Nakhon Ratchasima	14.971	102.102	126
+Koganei		JP	Tokyo	35.700	139.511	126
+Kuopio	Kouopio	FI	North Savo	62.892	27.677	125
+Kuopio	ko peiyw	FI	North Savo	62.892	27.677	125
+Koreatown		US	California	34.058	-118.301	124
+Koreatown	Korejskij kvartal	US	California	34.058	-118.301	124
+Koreatown	koliataun	US	California	34.058	-118.301	124
+Kotamobagu		ID	North Sulawesi	0.742	124.312	122
+Kotamobagu	Kotamobago	ID	North Sulawesi	0.742	124.312	122
+Kotamobagu	Kotamobagoe	ID	North Sulawesi	0.742	124.312	122
+Kotamobagu	Kotamobogoe	ID	North Sulawesi	0.742	124.312	122
+Bukittinggi	Kota Bukittinggi	ID	West Sumatra	-0.309	100.371	121
+Pita Kotte	Kotte	LK	Western Province	6.891	79.901	118
+Kyzyl	Kozol	RU	Republic of Tyva	51.711	94.438	117
+Tacurong	Kota Tacurong	PH	Soccsksargen	6.692	124.676	117
+Kōnosu		JP	Saitama	36.069	139.517	117
+Kōnosu	kounosu	JP	Saitama	36.069	139.517	117
+Cờ Đỏ	Ko Zo	VN	Can Tho City	10.094	105.429	117
+Digos	Kota Digos	PH	Davao Region	6.750	125.357	116
+Sri Jayewardenepura Kotte	Kolompo	LK	Western Province	6.883	79.907	116
+Sri Jayewardenepura Kotte	Kotte	LK	Western Province	6.883	79.907	116
+Cubatão	Koumpatao	BR	São Paulo	-23.895	-46.425	115
+Khon Kaen	Konkahen	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	kong jing	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	konken	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	konkkaen	TH	Khon Kaen	16.447	102.833	114
+Codó	Kodo	BR	Maranhão	-4.455	-43.886	114
+Korolyov		UA	Zhytomyr Oblast	50.245	28.700	114
+Korolyov	Korol'ovs'kij rajon	UA	Zhytomyr Oblast	50.245	28.700	114
+Korolyov	Koroliov	UA	Zhytomyr Oblast	50.245	28.700	114
+Korolyov	Koroliovskyi	UA	Zhytomyr Oblast	50.245	28.700	114
+Korolyov	Koroliovskyi raion	UA	Zhytomyr Oblast	50.245	28.700	114
+Korolyov	Koroljovskij rajon	UA	Zhytomyr Oblast	50.245	28.700	114
+Korolyov	Korolyovskyi	UA	Zhytomyr Oblast	50.245	28.700	114
+Korolyov	Korolyovskyi District	UA	Zhytomyr Oblast	50.245	28.700	114
+Korolyov	Korolyovskyi rayon	UA	Zhytomyr Oblast	50.245	28.700	114
+Chorzów	Konigshutte	PL	Silesia	50.306	18.974	113
+Porz am Rhein	Koeln-Porz	DE	North Rhine-Westphalia	50.886	7.058	113
+Porz am Rhein	Köln-Porz	DE	North Rhine-Westphalia	50.886	7.058	113
+Costa Mesa	Kosta Mesa	US	California	33.641	-117.919	113
+Costa Mesa	kosutamesa	US	California	33.641	-117.919	113
+Laoag	Kota Laoag	PH	Ilocos	18.198	120.596	112
+Kuningan	Koeningan	ID	West Java	-6.976	108.483	112
+Kufa	Koefa	IQ	Najaf	32.051	44.440	110
+Kufa	Koufa	IQ	Najaf	32.051	44.440	110
+Corona	Korona	US	New York	40.747	-73.860	110
+Coronel Fabriciano	Koronel-Fabrisianu	BR	Minas Gerais	-19.519	-42.629	109
+Coronel Fabriciano	Koronelfabrisjanu	BR	Minas Gerais	-19.519	-42.629	109
+Coronel Fabriciano	koronela phabrisiyano	BR	Minas Gerais	-19.519	-42.629	109
+Komatsu		JP	Ishikawa	36.403	136.451	109
+Komatsu	Komacu	JP	Ishikawa	36.403	136.451	109
+Komatsu	Komatu-chhi	JP	Ishikawa	36.403	136.451	109
+Catbalogan	Kota Catbalogan	PH	Eastern Visayas	11.775	124.886	108
+College Station	Koledz Stejshon	US	Texas	30.628	-96.334	108
+College Station	Kolledzh-Stejshen	US	Texas	30.628	-96.334	108
+College Station	koleja stesana	US	Texas	30.628	-96.334	108
+Coronel	Koronel	CL	Biobio	-37.034	-73.140	108
+Coronel	koroneru	CL	Biobio	-37.034	-73.140	108
+Butterworth	kolappurai	MY	Penang	5.399	100.364	108
+Koszalin		PL	West Pomerania	54.194	16.172	107
+Koszalin	Koeslin	PL	West Pomerania	54.194	16.172	107
+Koszalin	Kosalina	PL	West Pomerania	54.194	16.172	107
+Koszalin	Kosalinas	PL	West Pomerania	54.194	16.172	107
+Koszalin	Koshalin	PL	West Pomerania	54.194	16.172	107
+Koszalin	Koslin	PL	West Pomerania	54.194	16.172	107
+Koszalin	Koszaleno	PL	West Pomerania	54.194	16.172	107
+Koszalin	kosharin	PL	West Pomerania	54.194	16.172	107
+Koszalin	kosyallin	PL	West Pomerania	54.194	16.172	107
+Koblenz		DE	Rheinland-Pfalz	50.354	7.579	107
+Koblenz	Koblenc	DE	Rheinland-Pfalz	50.354	7.579	107
+Koblenz	Koblencas	DE	Rheinland-Pfalz	50.354	7.579	107
+Koblenz	Koblenci	DE	Rheinland-Pfalz	50.354	7.579	107
+Koblenz	Koblencja	DE	Rheinland-Pfalz	50.354	7.579	107
+Koblenz	Koblenco	DE	Rheinland-Pfalz	50.354	7.579	107
+Koblenz	Koblentza	DE	Rheinland-Pfalz	50.354	7.579	107
+Koblenz	Komplents	DE	Rheinland-Pfalz	50.354	7.579	107
+Koblenz	kobeullencheu	DE	Rheinland-Pfalz	50.354	7.579	107
+Koblenz	koburentsu	DE	Rheinland-Pfalz	50.354	7.579	107
+Mitrovicë	Kosovska Mitrovica	XK	Mitrovica	42.883	20.867	107
+Kangnyŏng	Korei-ri	KP	South Hwanghae	37.907	125.510	107
+Kotri		PK	Sindh	25.366	68.308	107
+Kotri	Koti	PK	Sindh	25.366	68.308	107
+Alchevsk	Kommunarsk	UA	Luhansk	48.469	38.797	106
+Drammen	Kommun Drammen	NO	Buskerud	59.744	10.204	106
+Mati	Kota Mati	PH	Davao Region	6.955	126.217	106
+Coatepeque	Koatepeke	GT	Quetzaltenango	14.704	-91.864	105
+Kot Addu		PK	Punjab	30.469	70.967	104
+Kot Addu	Kot-Adu	PK	Punjab	30.469	70.967	104
+Kolda		SN	Kolda	12.894	-14.941	104
+Kolda	kolada	SN	Kolda	12.894	-14.941	104
+Kolda	koruda	SN	Kolda	12.894	-14.941	104
+Xincheng	Kocha	CN	Xinjiang	41.715	82.932	103
+Xincheng	Koutcha	CN	Xinjiang	41.715	82.932	103
+La Vega	Konsep'sion de La Vega	DO	La Vega	19.220	-70.531	102
+La Vega	Konseps'jon-de-la-Vega	DO	La Vega	19.220	-70.531	102
+La Vega	Konsepsion-de-la-Vega	DO	La Vega	19.220	-70.531	102
+Kot Radha Kishan		PK	Punjab	31.171	74.101	102
+Kot Radha Kishan	Kot Radkha Kishan	PK	Punjab	31.171	74.101	102
+Elbasan	Konukh	AL	Elbasan County	41.111	20.082	101
+Colonia Lindavista	Kolonia Lindavista	MX	México	19.492	-99.125	100
+Bislig	Kota Bislig	PH	Caraga	8.215	126.316	100
+Columbia	Kolambija	US	Maryland	39.240	-76.839	100
+Columbia	Kolumbija	US	Maryland	39.240	-76.839	100
+Columbia	koronbia	US	Maryland	39.240	-76.839	100
+Santiago de Compostela	kong bo si te la de sheng de ya ge	ES	Galicia	42.881	-8.546	100
+Novoshakhtinsk	Komintern	RU	Rostov	47.760	39.933	99
+Novoshakhtinsk	Kominternovskiy	RU	Rostov	47.760	39.933	99
+Kohima		IN	Nagaland	25.675	94.111	99
+Kohima	Kokhima	IN	Nagaland	25.675	94.111	99
+Kohima	kokima	IN	Nagaland	25.675	94.111	99
+Kontagora		NG	Niger State	10.403	5.471	99
+Corumbá	Korumba	BR	Mato Grosso do Sul	-19.009	-57.653	99
+Corumbá	kolumba	BR	Mato Grosso do Sul	-19.009	-57.653	99
+Corumbá	korumaba	BR	Mato Grosso do Sul	-19.009	-57.653	99
+Corumbá	korunba	BR	Mato Grosso do Sul	-19.009	-57.653	99
+Caldas Novas	Koldas Novas	BR	Goiás	-17.744	-48.628	99
+Compton	Komptan	US	California	33.896	-118.220	98
+Compton	Kompton	US	California	33.896	-118.220	98
+Compton	Komptona	US	California	33.896	-118.220	98
+Compton	Komptonas	US	California	33.896	-118.220	98
+Compton	Komptun	US	California	33.896	-118.220	98
+Compton	kompatana	US	California	33.896	-118.220	98
+Compton	kompeuteon	US	California	33.896	-118.220	98
+Compton	komptana	US	California	33.896	-118.220	98
+Compton	konputon	US	California	33.896	-118.220	98
+Kōnan		JP	Aichi	35.332	136.870	98
+Kâhta	Kolik	TR	Adıyaman Province	37.786	38.624	98
+Kâhta	Koluk	TR	Adıyaman Province	37.786	38.624	98
+Escalante	Kota Escalante	PH	Western Visayas	10.840	123.499	97
+Kovilpatti		IN	Tamil Nadu	9.172	77.870	95
+Kovilpatti	Koilpatti	IN	Tamil Nadu	9.172	77.870	95
+Kovilpatti	kobhilapatti	IN	Tamil Nadu	9.172	77.870	95
+Kovilpatti	kobilapatti	IN	Tamil Nadu	9.172	77.870	95
+Yilan	Kota Yilan	TW	Taiwan	24.757	121.753	94
+Quincy	Kouinsi	US	Massachusetts	42.253	-71.002	94
+Dipolog	Kota Dipolog	PH	Zamboanga Peninsula	8.567	123.335	94
+Michurinsk	Koslov	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	Kozlov	RU	Tambov Oblast	52.908	40.482	93
+Sibolga	Kota Sibolga	ID	North Sumatra	1.740	98.781	92
+Pariaman	Kota Pariaman	ID	West Sumatra	-0.619	100.120	92
+Kudus	Koedoes	ID	Central Java	-6.805	110.841	92
+Kot Kapūra		IN	Punjab	30.581	74.826	92
+Hradec Králové	Koeniggraetz	CZ	Hradec Králové Region	50.209	15.833	91
+Hradec Králové	Königgrätz	CZ	Hradec Králové Region	50.209	15.833	91
+Körfez		TR	Kocaeli	40.767	29.783	91
+Körfez	Koerfez	TR	Kocaeli	40.767	29.783	91
+Kuznetsk	Kouznetsk	RU	Penza Oblast	53.117	46.600	90
+Kōka		JP	Shiga	34.980	136.158	90
+Kōka	Koka-chhi	JP	Shiga	34.980	136.158	90
+Kwangyang	Koyo	KR	Jeollanam-do	34.975	127.589	89
+Hongseong	Kojo	KR	Chungcheongnam-do	36.602	126.661	89
+Kozan		TR	Adana	37.455	35.816	88
+Kolar		IN	Madhya Pradesh	23.165	77.419	88
+Jhumri Telaiya	Kodarma	IN	Jharkhand	24.435	85.530	88
+Concord	Konkord	US	North Carolina	35.409	-80.582	88
+Concord	konkodo	US	North Carolina	35.409	-80.582	88
+Ende	Kota Ende	ID	East Nusa Tenggara	-8.843	121.662	87
+Kongolo		CD	Tanganyika	-5.385	27.000	87
+Melilla	Korisnik:Slaven Kosanovic/Melila	ES	Melilla	35.294	-2.938	86
+Coari	Koari	BR	Amazonas	-4.085	-63.141	86
+Kosmichnyi		UA	Zaporizhzhia	47.784	35.218	86
+Kosmichnyi	Kosmichnij	UA	Zaporizhzhia	47.784	35.218	86
+Kosmichnyi	Kosmichnij mikrorajon	UA	Zaporizhzhia	47.784	35.218	86
+Kosmichnyi	Kosmichnyi Microdistrict	UA	Zaporizhzhia	47.784	35.218	86
+Kosmichnyi	Kosmichnyi mikroraion	UA	Zaporizhzhia	47.784	35.218	86
+Kosmichnyi	Kosmichnyi mikrorayon	UA	Zaporizhzhia	47.784	35.218	86
+Birni N Konni	Konni	NE	Tahoua Region	13.796	5.250	85
+Guozhen	Ko-chen	CN	Shaanxi	34.366	107.359	85
+Como	Komo	IT	Lombardy	45.808	9.083	85
+Konotop		UA	Sumy	51.233	33.200	85
+Konotop	Konotopa	UA	Sumy	51.233	33.200	85
+Konotop	Konotopas	UA	Sumy	51.233	33.200	85
+Konotop	konotopu	UA	Sumy	51.233	33.200	85
+Komae		JP	Tokyo	35.634	139.575	85
+Cottbus	Kotbus	DE	Brandenburg	51.758	14.329	85
+Cottbus	Kotbusa	DE	Brandenburg	51.758	14.329	85
+Cottbus	Kotbusas	DE	Brandenburg	51.758	14.329	85
+Cottbus	Kottbus	DE	Brandenburg	51.758	14.329	85
+Cottbus	kosbuseu	DE	Brandenburg	51.758	14.329	85
+Cottbus	kotobusu	DE	Brandenburg	51.758	14.329	85
+Qūş	Kousa	EG	Qena	25.915	32.763	84
+Komendantsky aerodrom		RU	St. Petersburg	60.004	30.275	84
+Komendantsky aerodrom	Komendantskij aehrodrom	RU	St. Petersburg	60.004	30.275	84
+Wensu	Kona Shahr	CN	Xinjiang	41.275	80.236	83
+San Fernando	Kota San Fernando	PH	Ilocos	16.616	120.317	83
+Sioux City	Kota Sioux	US	Iowa	42.500	-96.400	83
+Colombes	Kolomb	FR	Île-de-France	48.919	2.254	82
+Colombes	Kolombas	FR	Île-de-France	48.919	2.254	82
+Colombes	kollongbeu	FR	Île-de-France	48.919	2.254	82
+Colombes	koronbu	FR	Île-de-France	48.919	2.254	82
+Coslada	Koslada	ES	Madrid	40.424	-3.561	82
+Coslada	Koslado	ES	Madrid	40.424	-3.561	82
+Coslada	kosurada	ES	Madrid	40.424	-3.561	82
+Gwangju	Kong-chu-su	KR	Gyeonggi-do	37.410	127.257	82
+Konstanz		DE	Baden-Wurttemberg	47.660	9.176	81
+Konstanz	Konstanc	DE	Baden-Wurttemberg	47.660	9.176	81
+Konstanz	Konstanca	DE	Baden-Wurttemberg	47.660	9.176	81
+Konstanz	Konstancas	DE	Baden-Wurttemberg	47.660	9.176	81
+Konstanz	Konstancja	DE	Baden-Wurttemberg	47.660	9.176	81
+Konstanz	Konstanco	DE	Baden-Wurttemberg	47.660	9.176	81
+Konstanz	Konstantia	DE	Baden-Wurttemberg	47.660	9.176	81
+Konstanz	Konstantza	DE	Baden-Wurttemberg	47.660	9.176	81
+Konstanz	Kostnica	DE	Baden-Wurttemberg	47.660	9.176	81
+Konstanz	Kostnice	DE	Baden-Wurttemberg	47.660	9.176	81
+Konstanz	Kostnitz	DE	Baden-Wurttemberg	47.660	9.176	81
+Konstanz	konseutancheu	DE	Baden-Wurttemberg	47.660	9.176	81
+Konstanz	konstensa	DE	Baden-Wurttemberg	47.660	9.176	81
+Konstanz	konsutantsu	DE	Baden-Wurttemberg	47.660	9.176	81
+Konin		PL	Greater Poland	52.223	18.251	81
+Konin	Konina	PL	Greater Poland	52.223	18.251	81
+Konin	Koninas	PL	Greater Poland	52.223	18.251	81
+Kotkapura		IN	Punjab	30.582	74.833	81
+Kōtari		JP	Kyoto	34.921	135.705	81
+Kondoa		TZ	Dodoma	-4.900	35.783	80
+Kondoa	Kondoa Irangi	TZ	Dodoma	-4.900	35.783	80
+Kottagūdem		IN	Telangana	17.551	80.618	80
+Kottagūdem	Kothagudem	IN	Telangana	17.551	80.618	80
+Kidapawan	Kota Kidapawan	PH	Soccsksargen	7.008	125.089	80
+Coffs Harbour	Kofs Charmpor	AU	New South Wales	-30.296	153.114	79
+Coffs Harbour	Kofs Harbor	AU	New South Wales	-30.296	153.114	79
+Coffs Harbour	Kofs Harboras	AU	New South Wales	-30.296	153.114	79
+Coffs Harbour	Kofs Kharbor	AU	New South Wales	-30.296	153.114	79
+Coffs Harbour	Kofs-Garbor	AU	New South Wales	-30.296	153.114	79
+Coffs Harbour	Kofs-Kharbar	AU	New South Wales	-30.296	153.114	79
+Coffs Harbour	Kofsharbora	AU	New South Wales	-30.296	153.114	79
+Coffs Harbour	kofsa harbara	AU	New South Wales	-30.296	153.114	79
+Coffs Harbour	kopeuseuhabeo	AU	New South Wales	-30.296	153.114	79
+Coffs Harbour	kophsa harbara	AU	New South Wales	-30.296	153.114	79
+Koch Bihār		IN	West Bengal	26.325	89.445	79
+Kőbánya		HU	Budapest	47.484	19.139	78
+Vanadzor	Korovakan	AM	Lori	40.807	44.497	78
+Kouvola		FI	Kymenlaakso	60.867	26.700	78
+Kouvola	Kouvola linn	FI	Kymenlaakso	60.867	26.700	78
+Kouvola	Kovvola	FI	Kymenlaakso	60.867	26.700	78
+Kouvola	koubolla	FI	Kymenlaakso	60.867	26.700	78
+Kouvola	kouvuora	FI	Kymenlaakso	60.867	26.700	78
+Colón	Kolon	PA	Colón	9.360	-79.900	78
+Colón	Kolona	PA	Colón	9.360	-79.900	78
+Colón	Kolonas	PA	Colón	9.360	-79.900	78
+Colón	kolana	PA	Colón	9.360	-79.900	78
+Colón	kollon	PA	Colón	9.360	-79.900	78
+Colón	koron	PA	Colón	9.360	-79.900	78
+Keningau	konna'u	MY	Sabah	5.338	116.160	78
+Cozumel	Kosumel'	MX	Quintana Roo	20.500	-86.943	77
+Coyah	Koyah	GN	Kindia	9.706	-13.385	77
+Zhlobin	Korpilovka	BY	Homyel’ Voblasc’	52.893	30.024	76
+Konnagar		IN	West Bengal	22.705	88.344	76
+Kotido		UG	Northern Region	2.981	34.133	76
+Hongch’ŏn	Kosen	KR	Gangwon-do	37.692	127.886	75
+Kampong Chhnang	Kompon Chnang	KH	Kampong Chhnang	12.250	104.667	75
+Kampong Chhnang	Kompong Chhang	KH	Kampong Chhnang	12.250	104.667	75
+Kampong Chhnang	Kompong Chhnang	KH	Kampong Chhnang	12.250	104.667	75
+Kampong Chhnang	konponchunan	KH	Kampong Chhnang	12.250	104.667	75
+Concórdia	Konkordija	BR	Santa Catarina	-27.234	-52.028	75
+Kumanovo	Koumanovo	MK	Kumanovo	42.133	21.716	75
+Kowloon West End		HK	Kowloon City	22.328	114.185	75
+Kortrijk		BE	Flanders	50.828	3.265	74
+Kortrijk	Kortrajk	BE	Flanders	50.828	3.265	74
+Kortrijk	Kortrehjk	BE	Flanders	50.828	3.265	74
+Kortrijk	Kortreika	BE	Flanders	50.828	3.265	74
+Kortrijk	Kortreikas	BE	Flanders	50.828	3.265	74
+Kortrijk	Kortrejk	BE	Flanders	50.828	3.265	74
+Kortrijk	Kortrejko	BE	Flanders	50.828	3.265	74
+Kortrijk	Kortrik	BE	Flanders	50.828	3.265	74
+Kortrijk	Kortryk	BE	Flanders	50.828	3.265	74
+Kortrijk	koleuteuleikeu	BE	Flanders	50.828	3.265	74
+Kortrijk	korutoreiku	BE	Flanders	50.828	3.265	74
+Sihanoukville	Kom Pong Song	KH	Preah Sihanouk	10.609	103.530	73
+Sihanoukville	Kompong Som	KH	Preah Sihanouk	10.609	103.530	73
+Sihanoukville	Kompong Somville	KH	Preah Sihanouk	10.609	103.530	73
+Koch'ang		KR	Jeollabuk-do	35.433	126.700	73
+Koch'ang	Kosho	KR	Jeollabuk-do	35.433	126.700	73
+Balanga	Kota Balanga	PH	Central Luzon	14.676	120.536	73
+Gongju	Kochu	KR	Chungcheongnam-do	36.456	127.125	72
+Gongju	Kondzhu	KR	Chungcheongnam-do	36.456	127.125	72
+Gongju	Kong Tjou	KR	Chungcheongnam-do	36.456	127.125	72
+Gongju	Kong-dschu	KR	Chungcheongnam-do	36.456	127.125	72
+Gongju	Kongju	KR	Chungcheongnam-do	36.456	127.125	72
+Gongju	Koshu	KR	Chungcheongnam-do	36.456	127.125	72
+Gongju	Kosyu	KR	Chungcheongnam-do	36.456	127.125	72
+Shumen	Kolarovgrad	BG	Shumen	43.271	26.923	72
+Sagay	Kota Sagay	PH	Western Visayas	10.945	123.424	72
+Kyosai	Koje	KR	Gyeongsangnam-do	34.850	128.589	72
+Larnaca	Kozan	CY	Larnaka	34.922	33.628	72
+Koyilandy		IN	Kerala	11.438	75.693	72
+Koyilandy	Kovilkandi	IN	Kerala	11.438	75.693	72
+Koyilandy	Koyilandi	IN	Kerala	11.438	75.693	72
+Qarasu	Korgas	CN	Xinjiang	44.203	80.416	71
+Qarasu	K̩orƣas	CN	Xinjiang	44.203	80.416	71
+Borongan	Kota Borongan	PH	Eastern Visayas	11.608	125.432	71
+Oroquieta	Kota Oroquieta	PH	Northern Mindanao	8.486	123.805	71
+Hongwŏn	Kogen	KP	South Hamgyong	40.025	127.956	71
+Hongwŏn	Kogon	KP	South Hamgyong	40.025	127.956	71
+Kopeysk		RU	Chelyabinsk	55.117	61.618	71
+Kopeysk	Kopeisk	RU	Chelyabinsk	55.117	61.618	71
+Kopeysk	Kopejsk	RU	Chelyabinsk	55.117	61.618	71
+Kopeysk	Kopi	RU	Chelyabinsk	55.117	61.618	71
+Kopeysk	Kopiejsk	RU	Chelyabinsk	55.117	61.618	71
+Koppal		IN	Karnataka	15.345	76.155	71
+Koppal	Kopbal	IN	Karnataka	15.345	76.155	71
+Koppal	kopal	IN	Karnataka	15.345	76.155	71
+Koppal	kopala	IN	Karnataka	15.345	76.155	71
+Koppal	koppala	IN	Karnataka	15.345	76.155	71
+Koppal	kopparu	IN	Karnataka	15.345	76.155	71
+Kahror Pakka	Kohror Pakka	PK	Punjab	29.624	71.914	70
+Kot Malik Barkhurdar		PK	Balochistan	30.204	66.987	69
+Koson		UZ	Qashqadaryo	39.038	65.585	69
+Cordova	Kordova	US	Tennessee	35.156	-89.776	69
+Conroe	Konro	US	Texas	30.312	-95.456	69
+Tanauan	Kota Tanauan	PH	Calabarzon	14.086	121.150	68
+Corby	Korbi	GB	England	52.496	-0.689	68
+Corby	Korbis	GB	England	52.496	-0.689	68
+Corby	kobi	GB	England	52.496	-0.689	68
+Concepción del Uruguay	Konseps'jon-del'-Urugvaj	AR	Entre Rios	-32.485	-58.232	68
+Concepción del Uruguay	Konseps'on-del'-Urugvaj	AR	Entre Rios	-32.485	-58.232	68
+Concepción del Uruguay	Konsepsi del Uruguay	AR	Entre Rios	-32.485	-58.232	68
+Concepción del Uruguay	Konsepsion del Urugvajus	AR	Entre Rios	-32.485	-58.232	68
+Concepción del Uruguay	Konsepsyon del Uruguay	AR	Entre Rios	-32.485	-58.232	68
+Concepción del Uruguay	Konsepsyon del Uruguway	AR	Entre Rios	-32.485	-58.232	68
+Concepción del Uruguay	Konsepsyon del Urugvay	AR	Entre Rios	-32.485	-58.232	68
+Concepción del Uruguay	Konsepsyon del Urugway	AR	Entre Rios	-32.485	-58.232	68
+Concepción del Uruguay	Konsepsyon del Uruqvay	AR	Entre Rios	-32.485	-58.232	68
+Concepción del Uruguay	konasepasi'ona dela urugave	AR	Entre Rios	-32.485	-58.232	68
+Concepción del Uruguay	konsepsiyana dela urugve	AR	Entre Rios	-32.485	-58.232	68
+Concepción del Uruguay	konsepushion・deru・uruguai	AR	Entre Rios	-32.485	-58.232	68
+Ishim	Korkina Sloboda	RU	Tyumen Oblast	56.113	69.487	68
+Kovel		UA	Volyn	51.215	24.701	68
+Kovel	Kovelj	UA	Volyn	51.215	24.701	68
+Kovel	Kowel	UA	Volyn	51.215	24.701	68
+Kovel	koberu	UA	Volyn	51.215	24.701	68
+Kostyantynivka		UA	Donetsk	48.527	37.706	67
+Kostyantynivka	Konstantinovka	UA	Donetsk	48.527	37.706	67
+Kostyantynivka	Konstantinowka	UA	Donetsk	48.527	37.706	67
+Kostyantynivka	Kostantinovka	UA	Donetsk	48.527	37.706	67
+Kostyantynivka	Kostiantynivka	UA	Donetsk	48.527	37.706	67
+Kostyantynivka	Kostjantinivka	UA	Donetsk	48.527	37.706	67
+Kostyantynivka	Kostjantyniwka	UA	Donetsk	48.527	37.706	67
+Kostyantynivka	kosutiantinifuka	UA	Donetsk	48.527	37.706	67
+Kstovo	Kostova	RU	Nizhny Novgorod Oblast	56.148	44.199	67
+Köpenick		DE	State of Berlin	52.446	13.575	67
+Köpenick	Koepenick	DE	State of Berlin	52.446	13.575	67
+Köpenick	Kopenik	DE	State of Berlin	52.446	13.575	67
+Yuba City	Kota Yuba	US	California	39.140	-121.617	67
+Korabelna Storona		UA	Sevastopol City	44.609	33.543	67
+Korabelna Storona	Korabel'na Storona	UA	Sevastopol City	44.609	33.543	67
+Korabelna Storona	Korabel'naya	UA	Sevastopol City	44.609	33.543	67
+Korabelna Storona	Korabelnaia	UA	Sevastopol City	44.609	33.543	67
+Korabelna Storona	Korabyelo	UA	Sevastopol City	44.609	33.543	67
+Koratla		IN	Telangana	18.822	78.712	67
+Kungur	Koengoer	RU	Perm Krai	57.414	56.972	66
+Kungur	Koungour	RU	Perm Krai	57.414	56.972	66
+Calapan	Kota Calapan	PH	Mimaropa	13.412	121.180	66
+Korba		TN	Nabeul Governorate	36.579	10.859	66
+Korba	Kourba	TN	Nabeul Governorate	36.579	10.859	66
+Colmar	Koimar	FR	Grand Est	48.081	7.356	65
+Colmar	Kol'mar	FR	Grand Est	48.081	7.356	65
+Colmar	Kolmar	FR	Grand Est	48.081	7.356	65
+Colmar	Kolmara	FR	Grand Est	48.081	7.356	65
+Colmar	kolmaleu	FR	Grand Est	48.081	7.356	65
+Colmar	korumaru	FR	Grand Est	48.081	7.356	65
+Kumertau	Koumertaou	RU	Bashkortostan Republic	52.765	55.788	65
+Kopargaon		IN	Maharashtra	19.882	74.476	65
+Kopargaon	kopagaon	IN	Maharashtra	19.882	74.476	65
+Kopargaon	kopaleugaon	IN	Maharashtra	19.882	74.476	65
+Kopargaon	kopar gav	IN	Maharashtra	19.882	74.476	65
+Kopargaon	koparagamo	IN	Maharashtra	19.882	74.476	65
+Kopargaon	koparagamva	IN	Maharashtra	19.882	74.476	65
+Kopargaon	koparaganva	IN	Maharashtra	19.882	74.476	65
+Kopargaon	koparagava taluka	IN	Maharashtra	19.882	74.476	65
+Kopargaon	kopargan	IN	Maharashtra	19.882	74.476	65
+Kopargaon	koparkan	IN	Maharashtra	19.882	74.476	65
+Belize City	Kota Belize	BZ	Belize District	17.500	-88.198	65
+Conway	Konuehj	US	Arkansas	35.089	-92.442	65
+Conway	Konvej	US	Arkansas	35.089	-92.442	65
+Conway	kon-wei	US	Arkansas	35.089	-92.442	65
+Kolonnawa		LK	Western Province	6.933	79.885	65
+Crotone	kor tone	IT	Calabria	39.081	17.128	65
+Kotikawatta		LK	Western Province	6.927	79.909	65
+Koboko		UG	Northern Region	3.414	30.960	64
+Sandefjord	Kommun Sandefjord	NO	Vestfold	59.131	10.217	64
+Kodār		IN	Telangana	16.998	79.966	64
+Kodār	Kodad	IN	Telangana	16.998	79.966	64
+Koulikoro		ML	Koulikoro	12.863	-7.560	64
+Koulikoro	Koulikoro-Liberte	ML	Koulikoro	12.863	-7.560	64
+Kotlovka		RU	Moscow	55.659	37.604	64
+Colón	Kolon	CU	Matanzas Province	22.721	-80.904	64
+Colón	Kolonas	CU	Matanzas Province	22.721	-80.904	64
+Cosenza	Kozenca	IT	Calabria	39.299	16.253	64
+Cosenza	kozentsua	IT	Calabria	39.299	16.253	64
+Korydallós		GR	Attica	37.985	23.647	63
+Qurayyāt	Koriat	OM	Muscat	23.263	58.920	63
+Collado-Villalba	Kol'jado-Vil'jal'ba	ES	Madrid	40.635	-4.005	63
+Sorgun	Kohne	TR	Yozgat	39.810	35.186	63
+Council Bluffs	Konsil-Blafs	US	Iowa	41.262	-95.861	63
+Council Bluffs	Kounsl Blaffs	US	Iowa	41.262	-95.861	63
+Kosong		KR	Gangwon-do	38.379	128.468	62
+Kogon Shahri		UZ	Bukhara	39.727	64.555	62
+Korogwe		TZ	Tanga	-5.150	38.483	62
+Asker	Kommun Asker	NO	Akershus	59.833	10.437	62
+Kōshi		JP	Kumamoto	32.893	130.776	62
+Kokstad		ZA	KwaZulu-Natal	-30.547	29.424	62
+Kampong Cham	Kompon Cam	KH	Kampong Cham	11.993	105.463	62
+Kampong Cham	Kompong Cham	KH	Kampong Cham	11.993	105.463	62
+Kampong Cham	konponchamu	KH	Kampong Cham	11.993	105.463	62
+Cortazar	Kortasar	MX	Guanajuato	20.483	-100.964	62
+Kolea		DZ	Tipaza	36.639	2.768	62
+Kolding		DK	South Denmark	55.490	9.472	62
+Kolding	Kol'ding	DK	South Denmark	55.490	9.472	62
+Kolding	Kol'dyng	DK	South Denmark	55.490	9.472	62
+Kolding	Koldinga	DK	South Denmark	55.490	9.472	62
+Kolding	Koldingas	DK	South Denmark	55.490	9.472	62
+Kolding	Koldingo	DK	South Denmark	55.490	9.472	62
+Kolding	Kolling	DK	South Denmark	55.490	9.472	62
+Kolding	koringu	DK	South Denmark	55.490	9.472	62
+Malaybalay	Kota Malaybalay	PH	Northern Mindanao	8.158	125.128	62
+Korosten		UA	Zhytomyr Oblast	50.951	28.639	61
+Korosten	Koras'cen'	UA	Zhytomyr Oblast	50.951	28.639	61
+Korosten	Korascen'	UA	Zhytomyr Oblast	50.951	28.639	61
+Korosten	Korascienʹ	UA	Zhytomyr Oblast	50.951	28.639	61
+Korosten	Korastehn'	UA	Zhytomyr Oblast	50.951	28.639	61
+Korosten	Korastenʹ	UA	Zhytomyr Oblast	50.951	28.639	61
+Korosten	Korasʹcienʹ	UA	Zhytomyr Oblast	50.951	28.639	61
+Korosten	Korostena	UA	Zhytomyr Oblast	50.951	28.639	61
+Korosten	Korostenis	UA	Zhytomyr Oblast	50.951	28.639	61
+Korosten	Korostenj	UA	Zhytomyr Oblast	50.951	28.639	61
+Korosten	Koroszteny	UA	Zhytomyr Oblast	50.951	28.639	61
+Korosten	koloseuten	UA	Zhytomyr Oblast	50.951	28.639	61
+Korosten	korosuteni	UA	Zhytomyr Oblast	50.951	28.639	61
+Kolomyia		UA	Ivano-Frankivsk	48.525	25.037	61
+Kolomyia	Kolomea	UA	Ivano-Frankivsk	48.525	25.037	61
+Kolomyia	Kolomeo	UA	Ivano-Frankivsk	48.525	25.037	61
+Kolomyia	Kolomija	UA	Ivano-Frankivsk	48.525	25.037	61
+Kolomyia	Kolomyja	UA	Ivano-Frankivsk	48.525	25.037	61
+Kodungallūr		IN	Kerala	10.233	76.195	60
+Kuwait City	Koeweit	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Kota Kuwait	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Koveyit	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Koweit	KW	Al Asimah	29.367	47.974	60
+Coney Island	Koni-Ajlend	US	New York	40.578	-73.994	60
+Coney Island	koni-ailendi	US	New York	40.578	-73.994	60
+Coney Island	koniaillaendeu	US	New York	40.578	-73.994	60
+Coney Island	koniairando	US	New York	40.578	-73.994	60
+Kosai		JP	Shizuoka	34.701	137.523	60
+Berlin Köpenick	Koepenick	DE	State of Berlin	52.443	13.582	60
+Berlin Köpenick	Köpenick	DE	State of Berlin	52.443	13.582	60
+Gobichettipalayam	kopiccettippalaiyam	IN	Tamil Nadu	11.455	77.442	60
+Coconut Creek	Kokonat Krik	US	Florida	26.252	-80.179	59
+Coconut Creek	Kokonut Krik	US	Florida	26.252	-80.179	59
+Coconut Creek	kokonata krika	US	Florida	26.252	-80.179	59
+Kotlas		RU	Arkhangelskaya	61.257	46.654	59
+Kotlas	Kotlass	RU	Arkhangelskaya	61.257	46.654	59
+Kotlas	Kotlasz	RU	Arkhangelskaya	61.257	46.654	59
+Kotlas	koteullaseu	RU	Arkhangelskaya	61.257	46.654	59
+Kotlas	kotorasu	RU	Arkhangelskaya	61.257	46.654	59
+Sarpsborg	Kommun Sarpsborg	NO	Østfold	59.284	11.110	59
+Gohad	kohat	IN	Madhya Pradesh	26.433	78.442	59
+Koga		JP	Fukuoka	33.733	130.467	59
+Carson City	Kota Carson	US	Nevada	39.164	-119.767	59
+Korçë		AL	Korçë County	40.619	20.781	58
+Korçë	Korca	AL	Korçë County	40.619	20.781	58
+Korçë	Korcha	AL	Korçë County	40.619	20.781	58
+Korçë	Korche	AL	Korçë County	40.619	20.781	58
+Korçë	Korcza	AL	Korçë County	40.619	20.781	58
+Korçë	Korica	AL	Korçë County	40.619	20.781	58
+Korçë	Korice	AL	Korçë County	40.619	20.781	58
+Korçë	Koritsa	AL	Korçë County	40.619	20.781	58
+Korçë	Koritza	AL	Korçë County	40.619	20.781	58
+Korçë	Korrca	AL	Korçë County	40.619	20.781	58
+Korçë	Korrce	AL	Korçë County	40.619	20.781	58
+Korçë	Korytsa	AL	Korçë County	40.619	20.781	58
+Korçë	koleucheo	AL	Korçë County	40.619	20.781	58
+Korçë	korace	AL	Korçë County	40.619	20.781	58
+Korçë	korucha	AL	Korçë County	40.619	20.781	58
+Colón	Kolon	AR	Entre Rios	-32.223	-58.144	58
+Colón	kolana	AR	Entre Rios	-32.223	-58.144	58
+Colón	kolona	AR	Entre Rios	-32.223	-58.144	58
+Colón	koron	AR	Entre Rios	-32.223	-58.144	58
+Kokomo		US	Indiana	40.486	-86.134	58
+Kawthoung	Kodaun	MM	Tanintharyi Region	9.982	98.550	58
+Kokubu-matsuki		JP	Kagoshima	31.733	130.767	58
+Kokubu-matsuki	Kokubo	JP	Kagoshima	31.733	130.767	58
+Kokubu-matsuki	Kokubun	JP	Kagoshima	31.733	130.767	58
+Veles	Koprulu	MK	Veles	41.717	21.772	58
+Tabaco	Kota Tabaco	PH	Bicol Region	13.359	123.734	58
+Kogalym		RU	Khanty-Mansia	62.265	74.479	58
+Kogalym	Kogalim	RU	Khanty-Mansia	62.265	74.479	58
+Kogalym	Kogalom	RU	Khanty-Mansia	62.265	74.479	58
+Kogalym	Kogalymas	RU	Khanty-Mansia	62.265	74.479	58
+Kogalym	Koqalim	RU	Khanty-Mansia	62.265	74.479	58
+Kogalym	kogarimu	RU	Khanty-Mansia	62.265	74.479	58
+Kota Sambas		ID	West Kalimantan	1.363	109.301	57
+Kolaboui		GN	Boké Region	10.796	-14.400	57
+Kollegāl		IN	Karnataka	12.154	77.111	57
+Kollegāl	Kollegalam	IN	Karnataka	12.154	77.111	57
+Kobo		ET	Amhara	10.028	39.853	56
+Cuneo	Koni	IT	Piedmont	44.391	7.548	56
+Corvallis	Korvalis	US	Oregon	44.565	-123.262	56
+Corvallis	Korvallis	US	Oregon	44.565	-123.262	56
+Corvallis	Kovalis	US	Oregon	44.565	-123.262	56
+Corvallis	kobaelliseu	US	Oregon	44.565	-123.262	56
+Corvallis	kobarisu	US	Oregon	44.565	-123.262	56
+Kawm Ḩamādah	Kom Hamada	EG	Beheira	30.761	30.700	56
+Tønsberg	Kommun Tonsberg	NO	Vestfold	59.268	10.408	55
+Kottayam		IN	Kerala	9.587	76.521	55
+Kottayam	Kotayam	IN	Kerala	9.587	76.521	55
+Kottayam	Kottajam	IN	Kerala	9.587	76.521	55
+Kottayam	kottayama	IN	Kerala	9.587	76.521	55
+Kottayam	kottayamu	IN	Kerala	9.587	76.521	55
+Kavanur	Kovur	IN	Tamil Nadu	12.996	80.075	55
+Cuenca	Kouen'ka	ES	Castille-La Mancha	40.067	-2.133	55
+Colton	Kolton	US	California	34.074	-117.314	55
+Colton	Koltun	US	California	34.074	-117.314	55
+Colton	koltana	US	California	34.074	-117.314	55
+Colton	kolteon	US	California	34.074	-117.314	55
+Colton	koruton	US	California	34.074	-117.314	55
+Konan		JP	Shiga	34.999	136.097	55
+Koumra		TD	Mandoul	8.916	17.550	54
+Koumra	Koumbra	TD	Mandoul	8.916	17.550	54
+Koumra	ko'umara	TD	Mandoul	8.916	17.550	54
+Koumra	komara	TD	Mandoul	8.916	17.550	54
+Kālna	Koalna	IN	West Bengal	23.219	88.363	54
+Kotharia		IN	Gujarat	22.234	70.819	54
+Commerce City	Komers Siti	US	Colorado	39.808	-104.934	54
+Commerce City	Kommers Siti	US	Colorado	39.808	-104.934	54
+Commerce City	Kommerse Siti	US	Colorado	39.808	-104.934	54
+Kongoussi		BF	Centre-Nord	13.326	-1.535	54
+Kongoussi	Kongusi	BF	Centre-Nord	13.326	-1.535	54
+Kongoussi	kongaus'si	BF	Centre-Nord	13.326	-1.535	54
+Kongoussi	kongausi	BF	Centre-Nord	13.326	-1.535	54
+Kongoussi	kongousshi	BF	Centre-Nord	13.326	-1.535	54
+Coatepec	Koatepek	MX	Veracruz	19.452	-96.961	54
+Goshogawara	koachoa nga wa ra	JP	Aomori	40.804	140.441	54
+Congonhas	Kongon'jas	BR	Minas Gerais	-20.505	-43.859	53
+Konch		IN	Uttar Pradesh	25.995	79.151	53
+Kota Tinggi		MY	Johor	1.738	103.900	53
+Kota Tinggi	Kota Tuiggi	MY	Johor	1.738	103.900	53
+Colcapirhua	Kol'kapirua	BO	Cochabamba	-17.386	-66.238	53
+Colcapirhua	Kolkapiroua	BO	Cochabamba	-17.386	-66.238	53
+Colcapirhua	Kolkapirua	BO	Cochabamba	-17.386	-66.238	53
+Colcapirhua	ko l kapi raw	BO	Cochabamba	-17.386	-66.238	53
+Colcapirhua	kokapirahu'a	BO	Cochabamba	-17.386	-66.238	53
+Colcapirhua	kolkapileuhua	BO	Cochabamba	-17.386	-66.238	53
+Colcapirhua	kolkapirahu'a	BO	Cochabamba	-17.386	-66.238	53
+Colcapirhua	kolkapiraku'a	BO	Cochabamba	-17.386	-66.238	53
+Colcapirhua	kolkapiyaraha	BO	Cochabamba	-17.386	-66.238	53
+Colcapirhua	kolkir'huva	BO	Cochabamba	-17.386	-66.238	53
+Colcapirhua	kolphir'huha	BO	Cochabamba	-17.386	-66.238	53
+Colcapirhua	korukapiruua	BO	Cochabamba	-17.386	-66.238	53
+Ålesund	Kommun Alesund	NO	Møre og Romsdal	62.472	6.155	53
+Kosi		IN	Uttar Pradesh	27.794	77.437	52
+Kobryn		BY	Brest	52.212	24.356	52
+Kobryn	Kobrin	BY	Brest	52.212	24.356	52
+Kobryn	Kobrina	BY	Brest	52.212	24.356	52
+Kobryn	Kobriny	BY	Brest	52.212	24.356	52
+Kobryn	Kobrynas	BY	Brest	52.212	24.356	52
+Kobryn	koburuin	BY	Brest	52.212	24.356	52
+Gjilan	Komuna e Gjilanit	XK	Gjilan	42.460	21.470	52
+Qoryooley	Koriolay	SO	Lower Shabeelle	1.788	44.530	52
+Caldwell	Kolduehll	US	Idaho	43.663	-116.687	52
+Caldwell	Kolduel	US	Idaho	43.663	-116.687	52
+Caldwell	Koldvel	US	Idaho	43.663	-116.687	52
+Caldwell	koldeuwel	US	Idaho	43.663	-116.687	52
+Caldwell	korudoueru	US	Idaho	43.663	-116.687	52
+Coronel Oviedo	Koronel Ovjedas	PY	Caaguazú Department	-25.446	-56.439	51
+Coronel Oviedo	Koronel Ovyedo	PY	Caaguazú Department	-25.446	-56.439	51
+Coronel Oviedo	Koronel'-Ov'edo	PY	Caaguazú Department	-25.446	-56.439	51
+Coronel Oviedo	kolonel-obiedo	PY	Caaguazú Department	-25.446	-56.439	51
+Coronel Oviedo	koronela obhiyedo	PY	Caaguazú Department	-25.446	-56.439	51
+Coronel Oviedo	koronela ovi'edo	PY	Caaguazú Department	-25.446	-56.439	51
+Kabbasin	Koulessine	SY	Aleppo	36.433	37.569	51
+Kabbasin	Koulissine	SY	Aleppo	36.433	37.569	51
+Qulsary	Kol'sary	KZ	Atyrau Oblisi	46.953	54.020	51
+Coral Gables	Koral Gables	US	Florida	25.721	-80.268	51
+Coral Gables	Koral Gejbls	US	Florida	25.721	-80.268	51
+Coral Gables	Koral-Gejblz	US	Florida	25.721	-80.268	51
+Coral Gables	koleolgeibeuljeu	US	Florida	25.721	-80.268	51
+Coral Gables	korala gyabalsa	US	Florida	25.721	-80.268	51
+Kot Mumin		PK	Punjab	32.188	73.030	51
+Kot Mumin	Kot Mamin	PK	Punjab	32.188	73.030	51
+Kot Mumin	Kot-Moman	PK	Punjab	32.188	73.030	51
+Gostivar	Kostovon	MK	Gostivar	41.796	20.908	51
+Kosonsoy		UZ	Namangan	41.249	71.547	51
+Skien	Kommun Skien	NO	Telemark	59.210	9.609	51
+Kotka		FI	Kymenlaakso	60.466	26.946	50
+Kotka	Kotka linn	FI	Kymenlaakso	60.466	26.946	50
+Kotka	Kotko	FI	Kymenlaakso	60.466	26.946	50
+Kotka	koska	FI	Kymenlaakso	60.466	26.946	50
+Kotka	kotoka	FI	Kymenlaakso	60.466	26.946	50
+Ko Samui		TH	Surat Thani	9.536	99.936	50
+Ko Samui	Koh Samui	TH	Surat Thani	9.536	99.936	50
+Kozeyevo		RU	Moscow	55.867	37.617	50
+Kozeyevo	Kozeevo	RU	Moscow	55.867	37.617	50
+Kozhukhovo		RU	Moscow	55.706	37.676	50
+‘Ayn al ‘Arab	Kobane	SY	Aleppo	36.891	38.353	50
+‘Ayn al ‘Arab	Kobani	SY	Aleppo	36.891	38.353	50
+Koupéla		BF	Centre-Est	12.179	-0.351	49
+Kotputli		IN	Rajasthan	27.702	76.199	49
+Kolokani		ML	Koulikoro	13.574	-8.033	49
+Kokkola		FI	Central Ostrobothnia	63.838	23.131	48
+Koraput		IN	Odisha	18.812	82.710	47
+Komalapuram		IN	Kerala	9.542	76.342	47
+Kongtan		CN	Sichuan	29.144	104.675	47
+Kotli		PK	Azad Kashmir	33.518	73.902	47
+Komoro		JP	Nagano	36.317	138.433	46
+Koumbia		GN	Boké Region	11.800	-13.500	46
+Kol’chugino		RU	Vladimir Oblast	56.304	39.377	46
+Komotiní		GR	East Macedonia and Thrace	41.118	25.406	46
+Kodur		IN	Kerala	11.015	76.070	45
+Koysinceq		IQ	Erbil	36.083	44.629	45
+Koesan		KR	North Chungcheong	36.811	127.795	44
+Kottangara		IN	Kerala	8.924	76.647	44
+Kōttakkal		IN	Kerala	11.001	76.006	44
+Kołobrzeg		PL	West Pomerania	54.176	15.583	44
+Kobayashi		JP	Miyazaki	31.983	130.983	44
+Konongo		GH	Ashanti	6.617	-1.217	44
+Konārak		IR	Sistan and Baluchestan	25.360	60.400	43
+Kopali		IN	Jharkhand	22.837	86.192	43
+Kottuvalli		IN	Kerala	10.111	76.246	43
+Koryazhma		RU	Arkhangelskaya	61.312	47.148	43
+Kōta		JP	Aichi	34.875	137.171	42
+Kotabumi		ID	Lampung	-4.825	104.882	42
+Konakovo		RU	Tver Oblast	56.702	36.773	42
+Konayev		KZ	Almaty Region	43.867	77.063	42
+Köniz		CH	Bern	46.924	7.415	42
+Köniz	Koeniz	CH	Bern	46.924	7.415	42
+Korenovsk		RU	Krasnodar Krai	45.467	39.449	42
+Komono		JP	Mie	35.000	136.517	42
+Kodīnar		IN	Gujarat	20.794	70.702	41
+Königswinter		DE	North Rhine-Westphalia	50.677	7.192	41
+Königswinter	Koenigswinter	DE	North Rhine-Westphalia	50.677	7.192	41
+Kovvūr		IN	Andhra Pradesh	17.016	81.729	40
+Korkino		RU	Chelyabinsk	54.892	61.392	40
+Kópavogur		IS	Capital Region	64.112	-21.913	40
+Kolomyagi		RU	St. Petersburg	60.024	30.285	40
+Kord Kūy		IR	Golestan	36.793	54.112	40
+Kotamangalam		IN	Kerala	10.064	76.628	39
+Kondapalle		IN	Andhra Pradesh	16.620	80.542	39
+Kollancode		IN	Tamil Nadu	8.289	77.108	38
+Køge		DK	Zealand	55.458	12.182	38
+Kondli		IN	Delhi	28.612	77.327	38
+Köneürgenç		TM	Dasoguz	42.326	59.153	37
+Köneürgenç	Koeneuergenc	TM	Dasoguz	42.326	59.153	37
+Kouango		CF	Ouaka	4.993	19.962	37
+Kodaikānāl		IN	Tamil Nadu	10.239	77.489	37
+Kozáni		GR	West Macedonia	40.299	21.790	36
+Kouroussa		GN	Kankan Region	10.650	-9.883	36
+Komatsushimachō		JP	Tokushima	34.000	134.583	36
+Korem		ET	Tigray	12.506	39.523	36
+Kovūr		IN	Andhra Pradesh	14.501	79.985	36
+Kohtla-Järve		EE	Ida-Virumaa	59.399	27.273	35
+Kohtla-Järve	Kohtla-Jaerve	EE	Ida-Virumaa	59.399	27.273	35
+Korsakov		RU	Sakhalin Oblast	46.634	142.783	35
+Kondopoga		RU	Karelia	62.204	34.269	34
+Kochani		MK	Kochani	41.916	22.413	34
+Kokrajhar		IN	Assam	26.401	90.273	34
+Középső-Ferencváros		HU	Budapest	47.473	19.080	34
+Középső-Ferencváros	Koezepso-Ferencvaros	HU	Budapest	47.473	19.080	34
+Kornwestheim		DE	Baden-Wurttemberg	48.862	9.186	34
+Kopāganj		IN	Uttar Pradesh	26.019	83.566	34
+Korschenbroich		DE	North Rhine-Westphalia	51.191	6.514	33
+Kolín		CZ	Central Bohemia	50.028	15.200	33
+Kosamba		IN	Gujarat	21.462	72.958	33
+Koh Kong		KH	Koh Kong	11.615	102.984	33
+Kotovsk		RU	Tambov Oblast	52.590	41.503	33
+Königs Wusterhausen		DE	Brandenburg	52.301	13.633	33
+Königs Wusterhausen	Koenigs Wusterhausen	DE	Brandenburg	52.301	13.633	33
+Komárno		SK	Nitra Region	47.764	18.123	32
+Komárno		SK	Nitra Region	48.117	18.317	32
+Komagane		JP	Nagano	35.717	137.937	32
+Kotma		IN	Madhya Pradesh	23.204	81.979	32
+Kottaikuppam		IN	Tamil Nadu	11.961	79.839	32
+Kop’ung		KP	Chagang	40.604	125.947	32
+Kōshū		JP	Yamanashi	35.724	138.771	32
+Kolenté		GN	Kindia	10.286	-12.437	31
+Koungheul		SN	Kaffrine	13.983	-14.800	31
+Kondagaon		IN	Chhattisgarh	19.591	81.664	31
+Kostopil		UA	Rivne Oblast	50.877	26.448	31
+Koulamoutou		GA	Ogooué-Lolo	-1.137	12.464	31
+Konéfla		CI	Sassandra-Marahoue	6.652	-5.605	30
+Kórinthos		GR	Peloponnese	37.940	22.951	30
+Kostomuksha		RU	Karelia	64.571	30.577	30
+Kolomenskoye		RU	Moscow	55.667	37.683	30
+Kottārakara		IN	Kerala	9.004	76.774	30
+Kozluk		TR	Batman	38.191	41.478	30
+Komtikas		ET	South West Ethiopia Peoples' Region	6.958	35.557	29
+Koovappady		IN	Kerala	10.155	76.485	29
+Kokhma		RU	Ivanovo Oblast	56.932	41.095	29
+Kotagiri		IN	Tamil Nadu	11.421	76.860	29
+Kondotty		IN	Kerala	11.142	75.966	29
+Köthen		DE	Saxony-Anhalt	51.752	11.971	29
+Köthen	Koethen	DE	Saxony-Anhalt	51.752	11.971	29
+Kombissiri		BF	Centre-Sud	12.069	-1.336	29
+Kopargo		BJ	Donga	9.841	1.542	29
+Kochubeyevskoye		RU	Stavropol Kray	44.644	41.845	28
+Kottaikādu		IN	Tamil Nadu	12.256	79.982	28
+Koynanagar		IN	Maharashtra	17.400	73.767	28
+Kofelē		ET	Oromiya	7.067	38.783	28
+Königsbrunn		DE	Bavaria	48.275	10.892	28
+Königsbrunn	Koenigsbrunn	DE	Bavaria	48.275	10.892	28
+Kolpashevo		RU	Tomsk Oblast	58.320	82.903	28
+Kotel’nich		RU	Kirov Oblast	58.303	48.337	28
+Kouandé		BJ	Atlantique	6.400	2.067	27
+Kobylisy		CZ	Prague	50.124	14.452	27
+Kotdwāra		IN	Uttarakhand	29.746	78.522	27
+Kotovo		RU	Volgograd Oblast	50.316	44.810	27
+Komló		HU	Baranya	46.193	18.265	27
+Kottur		IN	Tamil Nadu	10.536	76.980	27
+Kottūru		IN	Karnataka	14.824	76.220	26
+Kokopo		PG	East New Britain Province	-4.343	152.269	26
+Kodoli		IN	Maharashtra	17.670	74.035	26
+Kokologo		BF	Centre-Ouest	12.194	-1.877	26
+Koregaon		IN	Maharashtra	18.646	74.059	26
+Koper		SI	Urban Municipality of Koper	45.548	13.730	26
+Kot Diji		PK	Sindh	27.342	68.708	26
+Koelwār		IN	Bihar	25.581	84.798	25
+Koothanallur		IN	Tamil Nadu	10.720	79.516	25
+Kolasib		IN	Mizoram	24.224	92.679	25
+Kosan		KP	Kangwŏn-do	38.856	127.418	25
+Koro		ML	Mopti	14.064	-3.075	25
+Koregaon		IN	Maharashtra	17.699	74.163	25
+Kodarma		IN	Jharkhand	24.468	85.594	25
+Korbach		DE	Hesse	51.276	8.873	24
+Korostyshiv		UA	Zhytomyr Oblast	50.317	29.058	24
+Kościan		PL	Greater Poland	52.088	16.649	24
+Kourou		GF	Guyane	5.163	-52.643	24
+Kogota-ekimae		JP	Miyagi	38.533	141.067	24
+Koło		PL	Greater Poland	52.200	18.639	23
+Koster		ZA	North West	-25.863	26.898	23
+Kościerzyna		PL	Pomerania	54.122	17.981	23
+Kozyatyn		UA	Vinnytsia	49.716	28.839	23
+Kouri		ML	Sikasso	12.184	-4.803	23
+Kovancılar		TR	Elazığ	38.719	39.863	23
+Kot Samaba		PK	Punjab	28.552	70.468	23
+Koz’modem’yansk		RU	Mariy-El Republic	56.332	46.561	23
+Kone Ta La Paung		MM	Yangon	17.008	96.150	23
+Koundara		GN	Boké Region	12.483	-13.300	22
+Koprivnica		HR	Koprivnica-Križevci	46.164	16.830	22
+Kozakai-chō		JP	Aichi	34.800	137.359	22
+Koekelberg		BE	Brussels Capital	50.861	4.331	22
+Koksijde		BE	Flanders	51.116	2.638	22
+Kollivāyal		IN	Tamil Nadu	11.500	76.482	22
+Kopawor		IN	Jammu and Kashmir	34.529	74.264	22
+Kodamachō-kodamaminami		JP	Saitama	36.185	139.132	22
+Kowŏn-ŭp		KP	South Hamgyong	39.438	127.243	21
+Kotli Loharan		PK	Punjab	32.589	74.495	21
+Kovylkino		RU	Mordoviya Republic	54.037	43.919	21
+Kondasamudram		IN	Tamil Nadu	12.946	78.879	21
+Kodamthuruth		IN	Kerala	9.801	76.302	21
+Kopřivnice		CZ	Moravian-Silesian Region	49.599	18.145	21
+Kottappally		IN	Kerala	11.613	75.661	21
+Koungneul Sossé		SN	Kaffrine	13.967	-14.817	21
+Kot Ghulam Muhammad		PK	Punjab	32.333	74.547	21
+Kola'a		SB	Honiara	-9.441	159.970	21
+Końskie		PL	Świętokrzyskie	51.192	20.406	21
+Koduvayur		IN	Kerala	10.687	76.659	21
+koppana Agrahara		IN	Karnataka	12.855	77.667	21
+Komatipoort		ZA	Mpumalanga	-25.433	31.955	21
+Korkuteli		TR	Antalya	37.065	30.196	20
+Korochi		IN	Maharashtra	16.719	74.445	20
+Kondalampatti		IN	Tamil Nadu	11.635	78.124	20
+Kontich		BE	Flanders	51.132	4.447	20
+Kotivakkam		IN	Tamil Nadu	12.970	80.258	20
+Kojomkul		KG	Chuy Region	42.874	74.441	20
+Kollo		NE	Tillabéri Region	13.304	2.339	20
+Kolavallúr		IN	Kerala	11.751	75.620	20
+Kolāras		IN	Madhya Pradesh	25.219	77.612	20
+Kogota		JP	Miyagi	38.550	141.050	20
+Kotu		GM	Banjul	13.459	-16.705	20
+Kotel’nikovo		RU	Volgograd Oblast	47.630	43.142	20
+Kovdor		RU	Murmansk	67.566	30.478	20
+Kozel’sk		RU	Kaluga Oblast	54.037	35.771	20
+Konnūr		IN	Karnataka	16.201	74.749	19
+Kos		GR	South Aegean	36.893	27.288	19
+Kōttayam		IN	Kerala	11.825	75.548	19
+Koropí		GR	Attica	37.899	23.872	19
+Kothakota		IN	Telangana	16.380	77.940	19
+Koāth		IN	Bihar	25.326	84.260	19
+Konstantinovsk		RU	Rostov	47.581	41.093	19
+Korsimoro		BF	Centre-Nord	12.825	-1.067	19
+Kowloon Tong		HK	Kowloon City	22.333	114.180	19
+Komárom		HU	Komárom-Esztergom	47.743	18.119	19
+Koga		JP	Fukuoka	33.864	130.687	19
+Kokyar		CN	Xinjiang	36.819	81.633	19
+Konz		DE	Rheinland-Pfalz	49.700	6.577	19
+Kolkhozobod		TJ	Khatlon Province	37.588	68.659	18
+Kotā		IN	Chhattisgarh	22.295	82.024	18
+Köping		SE	Västmanland	59.514	15.993	18
+Köping	Koeping	SE	Västmanland	59.514	15.993	18
+Konstantynów Łódzki		PL	Łódź Voivodeship	51.748	19.326	18
+Kotel’niki		RU	Moscow Oblast	55.654	37.862	18
+Koipādi		IN	Kerala	12.593	74.963	18
+Koungou		YT	Koungou	-12.734	45.204	18
+Korntal		DE	Baden-Wurttemberg	48.832	9.121	18
+Koersel		BE	Flanders	51.059	5.271	18
+Konaklı		TR	Antalya	36.593	31.895	18
+Kolbermoor		DE	Bavaria	47.850	12.067	18
+Kosaya Gora		RU	Tula Oblast	54.119	37.545	18
+Kostrzyn nad Odrą		PL	Lubusz	52.587	14.650	18
+Kortenberg		BE	Flanders	50.890	4.544	18
+Korsun-Shevchenkivskyi		UA	Cherkasy	49.418	31.252	18
+Kongsberg		NO	Buskerud	59.669	9.650	18
+Kothanallur		IN	Tamil Nadu	8.279	77.310	18
+Kobyłka		PL	Mazovia	52.340	21.196	18
+Kotsyubynske		UA	Kyiv Oblast	50.488	30.330	18
+Koratti		IN	Kerala	10.266	76.348	18
+Kobuleti		GE	Adjara	41.833	41.778	18
+Kodoli		IN	Maharashtra	16.876	74.191	18
+Komagome		JP	Tokyo	35.739	139.741	18
+Kommunar		RU	Leningradskaya Oblast'	59.621	30.390	17
+Kouka		BF	Centre-Nord	13.434	-1.614	17
+Kochkor-Ata		KG	Jalal-Abad Region	41.037	72.483	17
+Korsholm		FI	Ostrobothnia	63.114	21.682	17
+Kolaccheri		IN	Kerala	11.976	75.417	17
+Kozienice		PL	Mazovia	51.583	21.548	17
+Kokōtamangalam South		IN	Kerala	9.679	76.359	17
+Konārka		IN	Odisha	19.890	86.098	17
+Korgan		TR	Ordu	40.825	37.347	17
+Korrewegwijk		NL	Groningen	53.232	6.568	17
+Konstancin-Jeziorna		PL	Mazovia	52.094	21.118	17
+Koppies		ZA	Free State	-27.242	27.574	17
+Kōtekāra		IN	Karnataka	12.793	74.872	17
+Kochenëvo		RU	Novosibirsk Oblast	55.014	82.208	16
+Königslutter am Elm		DE	Lower Saxony	52.251	10.817	16
+Königslutter am Elm	Koenigslutter am Elm	DE	Lower Saxony	52.251	10.817	16
+Kogarah		AU	New South Wales	-33.968	151.136	16
+Kot Khaira		PK	Punjab	31.188	72.248	16
+Kotapārh		IN	Chhattisgarh	19.143	82.325	16
+Kosovo Polje		XK	Pristina	42.664	21.096	16
+Košíře		CZ	Prague	50.067	14.363	16
+Kombai		IN	Tamil Nadu	9.847	77.296	16
+Konjic		BA	Federation of B&H	43.651	17.961	16
+Koothappar		IN	Tamil Nadu	10.797	78.792	16
+Kōge		JP	Tottori	35.410	134.255	16
+Kozanów		PL	Lower Silesia	51.144	16.969	16
+Koumpentoum		SN	Tambacounda	13.983	-14.567	16
+Kolia		CI	Savanes District	9.765	-6.464	16
+Koolauloa		US	Hawaii	21.606	-157.927	16
+Kodinsk		RU	Krasnoyarsk Krai	58.606	99.174	16
+Königstein im Taunus		DE	Hesse	50.179	8.471	16
+Königstein im Taunus	Koenigstein im Taunus	DE	Hesse	50.179	8.471	16
+Kompalli		IN	Telangana	17.545	78.488	16
+Kosigi		IN	Andhra Pradesh	15.855	77.245	15
+Kouibly		CI	Montagnes	7.256	-7.235	15
+Koratagere		IN	Karnataka	13.522	77.237	15
+Kong		CI	Savanes District	9.149	-4.610	15
+Korwai		IN	Madhya Pradesh	24.118	78.040	15
+Kora		RW	Western Province	-1.610	29.445	15
+Kōzan		JP	Hiroshima	34.583	133.050	15
+Kontiolahti		FI	North Karelia	62.760	29.847	15
+Kocaali		TR	Sakarya	41.053	30.853	15
+Kompienga		BF	Est	11.082	0.724	15
+Kopoky		MG	Androy	-25.200	45.200	15
+Koźle		PL	Opole Voivodeship	50.336	18.143	15
+Kondalwādi		IN	Maharashtra	18.807	77.770	15
+Kottaiyūr		IN	Tamil Nadu	10.110	78.796	15
+Kotlai		PK	Khyber Pakhtunkhwa	34.787	72.235	15
+Kostyukovichi		BY	Mogilev	53.355	32.051	15
+Kodavasal		IN	Tamil Nadu	10.862	79.480	15
+Kota		IN	Uttar Pradesh	24.446	83.131	15
+Komatsu		JP	Yamagata	38.002	140.041	15
+Korablino		RU	Ryazan Oblast	53.927	40.024	14
+Kondrovo		RU	Kaluga Oblast	54.806	35.931	14
+Kottavalasa		IN	Andhra Pradesh	17.890	83.191	14
+Korsør		DK	Zealand	55.330	11.139	14
+Kovin		RS	Vojvodina	44.748	20.976	14
+Kouto		CI	Savanes District	9.890	-6.409	14
+Koryukivka		UA	Chernihiv Oblast	51.775	32.247	14
+Kontula		FI	Uusimaa	60.238	25.084	14
+Kozhukkallur		IN	Kerala	11.515	75.708	14
+Koror		PW	Koror	7.340	134.473	14
+Kodala		IN	Odisha	19.624	84.941	14
+Kotwa		IN	Madhya Pradesh	25.031	81.319	14
+Kopong		BW	South-East	-24.483	25.883	14
+Korneuburg		AT	Lower Austria	48.350	16.333	14
+Konduga		NG	Borno State	11.653	13.418	13
+Konédougou		CI	Bas-Sassandra District	6.040	-6.666	13
+Koluszki		PL	Łódź Voivodeship	51.739	19.820	13
+Kodumudi		IN	Tamil Nadu	11.078	77.884	13
+Kowloon Bay		HK	Kwun Tong District	22.327	114.208	13
+Kornhill		HK	Eastern District	22.282	114.216	13
+Kobakma		ID	Highland Papua	-3.664	139.065	13
+Kokofata		ML	Kayes	12.883	-9.950	13
+Koksan-ŭp		KP	North Hwanghae	38.782	126.666	13
+Komb-e Morādābād		IR	Sistan and Baluchestan	25.284	60.698	13
+Kota Belud		MY	Sabah	6.351	116.430	13
+Kot Īsa Khān		IN	Punjab	30.947	75.138	13
+Kottapeta		IN	Telangana	17.306	78.491	13
+Kota Samarahan		MY	Sarawak	1.460	110.488	13
+Kodikkulam		IN	Tamil Nadu	9.649	77.586	13
+Koror Town		PW	Koror	7.343	134.479	13
+Kota Batu		BN		4.883	114.950	13
+Korvel		NL	North Brabant	51.550	5.071	13
+Kondūr		IN	Tamil Nadu	11.754	79.704	13
+Koffiefontein		ZA	Free State	-29.407	25.003	12
+Kosuge		JP	Tokyo	35.754	139.822	12
+Konosha		RU	Arkhangelskaya	60.973	40.263	12
+Körmend		HU	Vas County	47.011	16.606	12
+Ko Chang		TH	Trat	12.045	102.300	12
+Kongsvinger		NO	Innlandet	60.190	11.998	12
+Koshksarāy		IR	East Azerbaijan	38.458	45.567	12
+Komusan Il-tong		KP	North Hamgyong	42.110	129.699	12
+Kostinbrod		BG	Sofia	42.817	23.217	12
+Kotelva		UA	Poltava	50.068	34.747	12
+Kovilpālaiyampūdur		IN	Tamil Nadu	11.508	77.363	12
+Kozhancheri		IN	Kerala	9.350	76.700	12
+Königsdorf		DE	North Rhine-Westphalia	50.939	6.773	12
+Königsdorf	Koenigsdorf	DE	North Rhine-Westphalia	50.939	6.773	12
+Kortemark		BE	Flanders	51.030	3.041	12
+Kozy		PL	Silesia	49.848	19.149	12
+Koseda		JP	Kagoshima	30.388	130.649	12
+Ko Pha Ngan		TH	Surat Thani	9.758	100.029	12
+Kongwa		TZ	Dodoma	-6.200	36.417	12
+Kozlovka		RU	Chuvash Republic	55.843	48.249	12
+Kobang		MY	Sabah	4.442	118.693	12
+Koori		JP	Fukushima	37.833	140.517	12
+Kondovo		MK	Grad Skopje	42.012	21.314	12
+Kohoutovice		CZ	South Moravian	49.194	16.541	12
+Kopervik		NO	Rogaland	59.284	5.307	12
+Kostyantynivka		UA	Zaporizhzhia	46.818	35.424	12
+Kōlazhi		IN	Kerala	10.572	76.219	12
+Kőszeg		HU	Vas County	47.389	16.541	12
+Konaje		IN	Karnataka	12.797	75.510	11
+Kozloduy		BG	Vratsa	43.777	23.730	11
+Koog aan de Zaan		NL	North Holland	52.460	4.805	11
+Kouaméfra		CI	Goh-Djiboua	6.592	-5.424	11
+Kohlu		PK	Balochistan	29.903	69.231	11
+Koshi		JP	Toyama	36.906	137.571	11
+Komsomol’skiy		RU	Mordoviya Republic	54.445	45.831	11
+Kottāram		IN	Tamil Nadu	8.119	77.524	11
+Koronowo		PL	Kujawsko-Pomorskie	53.314	17.937	11
+Kouétinfla		CI	Sassandra-Marahoue	6.612	-6.060	11
+Kowary		PL	Lower Silesia	50.793	15.836	11
+Kolyvan’		RU	Novosibirsk Oblast	55.309	82.742	11
+Kounkané		SN	Kolda	12.933	-14.083	11
+Korokaha		CI	Savanes District	9.901	-5.628	11
+Koton-Karfe		NG	Kogi State	8.088	6.799	11
+Kosum Phisai		TH	Maha Sarakham	16.249	103.067	11
+Kolno		PL	Podlasie	53.411	21.929	11
+Kola		RU	Murmansk	68.881	33.018	11
+Kongens Lyngby		DK	Capital Region	55.770	12.504	11
+Kothri Kalān		IN	Madhya Pradesh	23.072	76.830	11
+Kotūr		IN	Telangana	17.148	78.287	11
+Kondhi		IN	Maharashtra	20.015	79.286	10
+Kokoumbo		CI	Lacs District	6.542	-5.259	10
+Kolárovo		SK	Nitra Region	47.923	17.985	10
+Korb		DE	Baden-Wurttemberg	48.843	9.363	10
+Kolbuszowa		PL	Subcarpathia	50.244	21.776	10
+Konobeyevo		RU	Moscow Oblast	55.408	38.663	10
+Korolevo		UA	Zakarpattia	48.157	23.138	10
+Kondichettippatti		IN	Tamil Nadu	11.201	78.163	10
+Kouta		CI	Goh-Djiboua	5.488	-5.232	10
+Kokoszki		PL	Pomerania	54.356	18.491	10
+Kōteshwar		IN	Karnataka	13.589	74.696	10
+Kolkwitz		DE	Brandenburg	51.750	14.250	10
+Komyshova Bukhta		UA	Sevastopol City	44.584	33.441	10
+Königstädten		DE	Hesse	49.963	8.450	10
+Königstädten	Koenigstaedten	DE	Hesse	49.963	8.450	10
+Kormilovka		RU	Omsk Oblast	55.003	74.103	10
+Kouassi-Kouassikro		CI	Lacs District	7.341	-4.677	10
+Kolondiéba		ML	Sikasso	11.089	-6.893	10
+Koltushi		RU	Leningradskaya Oblast'	59.930	30.645	10
+Kot Sultan		PK	Punjab	30.774	70.931	10
+Kol’tsovo		RU	Novosibirsk Oblast	54.942	83.192	10
+Kozarska Dubica		BA	Srpska	45.177	16.809	10
+Kozhukkully		IN	Kerala	10.521	76.278	10
+Koubia		GN	Labé Region	11.586	-11.895	10
+Königsbach-Stein		DE	Baden-Wurttemberg	48.966	8.606	10
+Kottapalli		IN	Telangana	18.495	79.094	10
+Korday		KZ	Zhambyl	43.039	74.713	10
+Kokoshkino		RU	Moscow	55.599	37.171	10
+Koloniya		UA	Zaporizhzhia	46.751	36.814	10
+Kobelyaky		UA	Poltava	49.149	34.202	10
+Kopyl’		BY	Minsk	53.152	27.091	10
+Koptëvo		RU	Moscow Oblast	55.833	37.522	10
+Komga		ZA	Eastern Cape	-32.577	27.892	10
+Kolāyat		IN	Rajasthan	27.838	72.960	10
+Kondamallapally		IN	Telangana	16.718	79.002	10
+Kożuchów		PL	Lubusz	51.746	15.595	10
+Köşk		TR	Aydın	37.853	28.052	10
+Köşk	Koesk	TR	Aydın	37.853	28.052	10
+Kolappalūr		IN	Tamil Nadu	11.379	77.429	10
+Konanūr		IN	Karnataka	12.630	76.050	10
+Konde		TZ	Pemba North	-4.950	39.750	10
+Köngen		DE	Baden-Wurttemberg	48.683	9.367	9
+Kosterevo		RU	Vladimir Oblast	55.930	39.614	9
+Konganāpuram		IN	Tamil Nadu	11.571	77.900	9
+Koun Sat		KH	Kampot	10.601	104.280	9
+Köseköy		TR	Kocaeli	40.740	30.006	9
+Köseköy	Koesekoey	TR	Kocaeli	40.740	30.006	9
+Kollankoil		IN	Tamil Nadu	11.128	77.744	9
+Komono		CG	Lékoumou	-3.277	13.226	9
+Kohourou		CI	Comoé District	5.480	-3.329	9
+Kodivalasa		IN	Tamil Nadu	13.255	79.425	9
+Kozova		UA	Ternopil	49.432	25.145	9
+Kobenni		MR	Hodh El Gharbi	15.817	-9.365	9
+Komsomol’sk		RU	Ivanovo Oblast	57.029	40.376	9
+Kosmī		IN	Madhya Pradesh	21.804	80.207	9
+Kostrzyn		PL	Greater Poland	52.398	17.228	9
+Koziayo II		CI	Bas-Sassandra District	5.924	-6.344	9
+Koora		IN	Chhattisgarh	21.432	81.665	9
+Kolāksar		IR	Māzandarān	36.496	52.344	9
+Kochendorf		DE	Baden-Wurttemberg	49.223	9.220	9
+Koolimuttam		IN	Kerala	10.286	76.136	9
+Kothi		IN	Madhya Pradesh	24.753	80.778	9
+Kotobi		CI	Comoé District	6.696	-4.129	9
+Kololi		GM	Western	13.450	-16.717	9
+Köse		TR	Gümüşhane Province	40.207	39.646	9
+Köse	Koese	TR	Gümüşhane Province	40.207	39.646	9
+Kokhav Ya’ir		IL	Central District	32.226	35.001	9
+Köýtendag		TM	Lebap	37.516	66.013	9
+Köýtendag	Koeytendag	TM	Lebap	37.516	66.013	9
+Koulaéoué		CI	Montagnes	7.044	-7.886	9
+Koçarlı		TR	Aydın	37.761	27.706	9
+Kolvi		IN	Rajasthan	23.942	75.599	9
+Korukollu		IN	Andhra Pradesh	16.500	81.250	9
+Kotra		IN	Uttar Pradesh	25.808	79.309	9
+Kosiv		UA	Ivano-Frankivsk	48.321	25.091	9
+Kodyma		UA	Odesa	48.103	29.126	9
+Kodaya		CI	Bas-Sassandra District	5.995	-6.973	8
+Kotohira		JP	Kagawa	34.183	133.817	8
+Koksovyy		RU	Rostov	48.197	40.643	8
+Kolyshley		RU	Penza Oblast	52.700	44.537	8
+Kokdala		CN	Xinjiang	43.783	90.941	8
+Koekelare		BE	Flanders	51.090	2.978	8
+Konrā		IN	Jharkhand	24.310	85.422	8
+Kobatake		JP	Hiroshima	34.706	133.250	8
+Komorowice Krakowskie		PL	Silesia	49.868	19.051	8
+Kokhav Ya‘aqov		PS	West Bank	31.881	35.244	8
+Kočevje		SI	Municipality of Kočevje	45.643	14.860	8
+Koni-Djodjo		KM	Anjouan	-12.230	44.482	8
+Kong		CI	Lagunes District	6.114	-3.648	8
+Koshki		RU	Samara Oblast	54.209	50.467	8
+Korkut		TR	Muş	38.734	41.784	8
+Kolki		IN	Maharashtra	17.979	74.450	8
+Kortessem		BE	Flanders	50.859	5.390	8
+Kontcha		CM	Adamaoua	7.967	12.233	8
+Kozhevnikovo		RU	Tomsk Oblast	56.262	83.968	8
+Kouassi-Datékro		CI	Zanzan District	7.817	-3.526	8
+Kodioussou		CI	Lagunes District	5.771	-3.756	8
+Kōzu		JP	Kanagawa	35.282	139.209	8
+Kosciuszko National Park		AU	New South Wales	-36.264	148.482	8
+Kottaikavundanpatti		IN	Tamil Nadu	11.720	78.069	8
+Kornharpen		DE	North Rhine-Westphalia	51.490	7.265	8
+Koufália		GR	Central Macedonia	40.778	22.572	8
+Konuklu		TR	Şanlıurfa	37.126	38.849	8
+Korchuvate		UA	Kyiv City	50.363	30.555	8
+Koulouan		CI	Montagnes	6.953	-7.699	8
+Kokuy		RU	Zabaykalskiy (Transbaikal) Kray	52.208	117.553	8
+Kodok		SS	Upper Nile	9.889	32.109	8
+Kotkavuori		FI	Uusimaa	60.163	24.884	8
+Konkwesso		NG	Niger State	10.847	4.098	8
+Korgun		TR	Çankırı	40.735	33.518	8
+Kodannur		IN	Kerala	10.466	76.184	8
+Kozelets		UA	Chernihiv Oblast	50.912	31.117	8
+Kochpara		IN	Assam	26.089	91.532	8
+Koonimedu		IN	Tamil Nadu	12.085	79.889	8
+Kotār		IN	Madhya Pradesh	24.698	80.981	8
+Konokovo		RU	Krasnodar Krai	44.862	41.327	8
+Koujiang		CN	Guizhou	26.043	108.862	7
+Kötzting		DE	Bavaria	49.176	12.855	7
+Kolvānaq		IR	East Azerbaijan	38.100	46.989	7
+Koina		GM	Upper River	13.483	-13.867	7
+Königsbronn		DE	Baden-Wurttemberg	48.743	10.112	7
+Kot Fatah		IN	Punjab	30.113	75.087	7
+Kottingbrunn		AT	Lower Austria	47.951	16.227	7
+Kotla Mahigiran		IN	Delhi	28.537	77.281	7
+Kortenaken		BE	Flanders	50.909	5.060	7
+Korso		FI	Uusimaa	60.350	25.076	7
+Komījān		IR	Markazi	34.721	49.327	7
+Kovačica		RS	Vojvodina	45.112	20.621	7
+Koshekhabl’		RU	Adygeya Republic	44.900	40.503	7
+Komín		CZ	South Moravian	49.220	16.552	7
+Kórnik		PL	Greater Poland	52.248	17.089	7
+Kōchi		JP	Shizuoka	34.700	138.937	7
+Kosciusko		US	Mississippi	33.058	-89.590	7
+Kotake		JP	Fukuoka	33.691	130.712	7
+Koyékro		CI	Lagunes District	6.153	-4.746	7
+Konstantinovskaya		RU	Stavropol Kray	44.046	43.158	7
+Koun-Fao		CI	Zanzan District	7.488	-3.252	7
+Kounahiri		CI	Woroba	7.791	-5.835	7
+Komarichi		RU	Bryansk Oblast	52.421	34.798	7
+Kolpna		RU	Oryol oblast	52.223	37.031	7
+Koni		IN	Chhattisgarh	22.122	82.134	7
+Kodiyal		IN	Karnataka	14.517	75.790	7
+Konta		IN	Telangana	17.805	81.387	7
+Korotchaevo		RU	Yamalo-Nenets	65.910	78.209	7
+Kovernino		RU	Nizhny Novgorod Oblast	57.128	43.815	7
+Königsee		DE	Thuringia	50.661	11.097	7
+Königsee	Koenigsee	DE	Thuringia	50.661	11.097	7
+Kooringal		AU	New South Wales	-35.141	147.377	7
+Koudougou		CI	Sassandra-Marahoue	6.935	-5.666	7
+Korets		UA	Rivne Oblast	50.619	27.158	7
+Komyshany		UA	Kherson	46.640	32.503	7
+Kondamanāyakkanpatti		IN	Tamil Nadu	11.710	78.177	7
+Kosso		CI	Bas-Sassandra District	5.050	-5.779	7
+Kodiébouman		CI	Lagunes District	6.221	-4.541	7
+Kochubey		RU	Dagestan	44.386	46.583	7
+Koutouba		CN	Gansu	32.940	104.942	7
+Kotba		IN	Chhattisgarh	22.439	83.740	7
+Koīra		IN	Odisha	21.905	85.242	7
+Kottapuram		IN	Kerala	10.680	76.194	7
+Kossonoukro		CI	Comoé District	6.011	-3.389	7
+Koźmin Wielkopolski		PL	Greater Poland	51.827	17.454	7
+Kokemäki		FI	Satakunta	61.256	22.356	7
+Kokemäki	Kokemaeki	FI	Satakunta	61.256	22.356	7
+Konaklı Mahallesi		TR	Iğdır	39.894	44.066	7
+Kortenhoef		NL	North Holland	52.239	5.107	7
+Kokernag		IN	Jammu and Kashmir	33.578	75.318	7
+Kodjina		CI	Comoé District	6.735	-3.597	7
+Kopychyntsi		UA	Ternopil	49.103	25.912	7
+Kocaköy		TR	Diyarbakır Province	38.289	40.498	6
+Kocaköy	Kocakoey	TR	Diyarbakır Province	38.289	40.498	6
+Kolossi		CY	Larnaka	34.669	32.934	6
+Kondor		IR	Razavi Khorasan	35.212	58.152	6
+Koradacheri		IN	Tamil Nadu	10.770	79.492	6
+Konala		FI	Uusimaa	60.237	24.845	6
+Koréguhé		CI	Bas-Sassandra District	6.189	-6.659	6
+Kotel		BG	Sliven	42.883	26.450	6
+Kovači		BA	Federation of B&H	44.449	18.205	6
+Kouan Houlé		CI	Montagnes	7.393	-8.261	6
+Korkmaskala		RU	Dagestan	43.025	47.290	6
+Kojetín		CZ	Olomouc Region	49.352	17.302	6
+Kocakaymaz		TR	Kocaeli	40.953	30.102	6
+Kōra		JP	Shiga	35.204	136.261	6
+Korādi		IN	Maharashtra	21.248	79.106	6
+Koniecpol		PL	Silesia	50.775	19.689	6
+Kozul’ka		RU	Krasnoyarsk Krai	56.165	91.391	6
+Kodiak		US	Alaska	57.789	-152.405	6
+Korenevo		RU	Kursk Oblast	51.411	34.900	6
+Koro		CI	Woroba	8.555	-7.463	6
+Königsfeld im Schwarzwald		DE	Baden-Wurttemberg	48.138	8.420	6
+Kokoda		PG	Oro Province	-8.878	147.736	6
+Kostelec nad Orlicí		CZ	Hradec Králové Region	50.123	16.213	6
+Königsbau		DE	Baden-Wurttemberg	47.680	9.185	6
+Königsbau	Koenigsbau	DE	Baden-Wurttemberg	47.680	9.185	6
+Kokolopozo		CI	Bas-Sassandra District	5.137	-6.082	6
+Kongaso		CI	Woroba	7.815	-6.077	6
+Korczyna		PL	Subcarpathia	49.716	21.809	6
+Komádi		HU	Hajdú-Bihar	47.000	21.500	6
+Ko Lanta		TH	Krabi	7.534	99.086	6
+Kolonia		FM	Pohnpei State	6.964	158.206	6
+Komaba		JP	Nagano	35.433	137.733	6
+Kosmach		UA	Ivano-Frankivsk	48.331	24.814	6
+Konradshöhe		DE	State of Berlin	52.585	13.228	6
+Konradshöhe	Konradshoehe	DE	State of Berlin	52.585	13.228	6
+Konsoy		TJ	Sughd	40.492	69.702	6
+Koolbaai		SX		18.040	-63.084	6
+Kovalam		IN	Kerala	8.367	76.997	6
+Kouniohou		TG	Plateaux	7.667	0.800	6
+Korocha		RU	Belgorod Oblast	50.811	37.196	6
+Kōzaki		JP	Chiba	35.900	140.400	6
+Kolodeznyy		RU	Voronezh Oblast	51.333	39.183	6
+Kölleda		DE	Thuringia	51.187	11.245	6
+Kölleda	Koelleda	DE	Thuringia	51.187	11.245	6
+Konstantinovskoye		RU	Stavropol Kray	45.299	42.637	6
+Kondoros		HU	Bekes County	46.767	20.800	6
+Koumoudji		CI	Sassandra-Marahoue	6.644	-5.637	6
+Kozawa		JP	Hokkaido	42.971	140.679	6
+Kolosovka		RU	Omsk Oblast	56.469	73.617	6
+Kocahasanlı		TR	Mersin	36.584	34.274	6
+Kosh-Agach		RU	Altai	49.993	88.676	6
+Kodigenahalli		IN	Karnataka	13.721	77.386	6
+Konstantinovskiy		RU	Yaroslavl Oblast	57.830	39.590	6
+Koivukylä		FI	Uusimaa	60.322	25.059	6
+Koivukylä	Koivukylae	FI	Uusimaa	60.322	25.059	6
+Konstantinovka		RU	Amur Oblast	49.620	127.990	6
+Kolāhī		IR	Hormozgan	27.061	56.873	6
+Kolonia Town		FM	Pohnpei State	6.964	158.206	6
+Korfovskiy		RU	Khabarovsk	48.222	135.071	6
+Kotouagnoa		CI	Comoé District	5.216	-2.890	6
+Kozarë		AL	Berat County	40.831	19.901	6
+Kornhill Garden		HK	Eastern District	22.285	114.216	6
+Korand		IR	Golestan	37.959	55.517	6
+Kosikha		RU	Altai Krai	53.362	84.582	6
+Komborodougou		CI	Savanes District	9.326	-5.429	6
+Kolitzheim		DE	Bavaria	49.917	10.233	6
+Kondratovo		RU	Perm Krai	57.980	56.107	6
+Kolambe		IN	Karnataka	12.965	74.909	6
+Koréagui		CI	Bas-Sassandra District	5.543	-6.602	6
+Korenëvo		RU	Moscow Oblast	55.672	38.008	6
+Korelichi		BY	Grodnenskaya	53.565	26.141	6
+Kollum		NL	Friesland	53.277	6.153	6
+Körfez		TR	İzmir Province	38.488	27.138	6
+Körfez	Koerfez	TR	İzmir Province	38.488	27.138	6
+Koyulhisar		TR	Sivas	40.302	37.823	5
+Kouk Trab		KH	Kandal	11.405	104.846	5
+Koreyiz		UA	Crimea	44.431	34.084	5
+Kossandji		CI	Lagunes District	5.825	-3.616	5
+Kot		IN	Punjab	32.400	75.722	5
+Kotor		ME	Kotor	42.421	18.768	5
+Konacık		TR	Muğla	37.045	27.410	5
+Könnern		DE	Saxony-Anhalt	51.671	11.771	5
+Könnern	Koennern	DE	Saxony-Anhalt	51.671	11.771	5
+Köprübaşı		TR	Trabzon	40.807	40.114	5
+Köprübaşı	Koepruebasi	TR	Trabzon	40.807	40.114	5
+Kovilj		RS	Vojvodina	45.234	20.023	5
+Kolinkivtsy		UA	Chernivtsi	48.413	26.125	5
+Kolo		LS	Maseru District	-29.689	27.688	5
+Koukoguhé		CI	Sassandra-Marahoue	6.911	-6.566	5
+Kouénoufla Don		CI	Sassandra-Marahoue	7.355	-6.752	5
+Komyshuvakha		UA	Zaporizhzhia	47.715	35.524	5
+Kokpekty		KZ		48.750	82.400	5
+Komorniki		PL	Greater Poland	52.339	16.811	5
+Komorów		PL	Mazovia	52.146	20.816	5
+Koppa		IN	Karnataka	13.530	75.363	5
+Koktokay		CN	Xinjiang	47.217	89.817	5
+Komeshcheh		IR	Isfahan	32.905	51.810	5
+Komsomol’skiy		RU	Kalmykiya Republic	45.329	46.042	5
+Korop		UA	Chernihiv Oblast	51.567	32.952	5
+Kotor Varoš		BA	Srpska	44.618	17.372	5
+Kolt		DK	Central Jutland	56.108	10.070	5
+Korpilahti		FI	Central Finland	62.017	25.550	5
+Konoha		JP	Kumamoto	32.919	130.627	5
+Koshimizu		JP	Hokkaido	43.859	144.465	5
+Kovilpālaiyam		IN	Tamil Nadu	10.738	77.035	5
+Körösladány		HU	Bekes County	46.967	21.083	5
+Koblach		AT	Vorarlberg	47.333	9.600	5
+Kokoago		GH	Bono East	7.720	-2.056	5
+Kotla		IN	Himachal Pradesh	32.250	76.033	5
+Kossou		CI	Yamoussoukro	7.001	-5.481	5
+Koskinoù		GR	South Aegean	36.388	28.215	5
+Kodiang		MY	Kedah	6.396	100.308	5
+Korangarapādi		IN	Karnataka	13.310	74.761	5
+Koki		KM	Anjouan	-12.171	44.442	5
+Konini		NZ	Auckland	-36.928	174.640	5
+Korotych		UA	Kharkiv	49.947	36.037	5
+Kolochava		UA	Zakarpattia	48.426	23.698	5
+Komsomol'skoye		RU	Chuvash Republic	55.257	47.546	5
+Ko-bae		JP	Miyazaki	32.467	131.383	5
+Kokkinotrimithiá		CY	Nicosia	35.153	33.200	5
+Königsbrück		DE	Saxony	51.265	13.905	5
+Kosaka		JP	Akita	40.379	140.731	5
+Kostajnica		BA	Srpska	45.220	16.539	5
+Koulalé		CI	Montagnes	7.958	-8.069	5
+Kotla Nihang		IN	Punjab	30.953	76.538	5
+Kobiór		PL	Silesia	50.061	18.935	5
+Köprübaşı		TR	Manisa	38.750	28.405	5
+Köprübaşı	Koepruebasi	TR	Manisa	38.750	28.405	5
+Kommunarka		RU	Moscow	55.569	37.490	5
+Koçkıran		TR	Ağrı	39.540	44.065	5
+Koutoukro		CI	Lagunes District	5.617	-3.583	5
+Kössen		AT	Tyrol	47.670	12.405	5
+Kössen	Koessen	AT	Tyrol	47.670	12.405	5
+Koghb		AM	Tavush	41.182	44.976	5
+Koribundu		SL	Southern Province	7.710	-11.694	5
+Kokino		RU	Bryansk Oblast	52.498	34.779	5
+Konso		ET	South Ethiopia Regional State	5.250	37.483	5
+Koné		NC	North Province	-21.060	164.866	5
+Konolfingen		CH	Bern	46.879	7.620	5
+Koudouyou		CI	Bas-Sassandra District	5.764	-6.512	5
+Kótaj		HU	Szabolcs-Szatmár-Bereg	48.050	21.717	5
+Kossuth Ferenc-telep		HU	Budapest	47.406	19.176	5
+Korsze		PL	Warmia-Masuria	54.170	21.139	5
+Kobylnica		PL	Pomerania	54.440	16.998	4
+Kotoka		CI	Comoé District	5.543	-2.869	4
+Korokopla		CI	Woroba	7.882	-5.966	4
+Korinós		GR	Central Macedonia	40.317	22.588	4
+Kota Sarang Samut		MY	Kedah	5.946	100.365	4
+Koszęcin		PL	Silesia	50.634	18.841	4
+Kostelec nad Labem		CZ	Central Bohemia	50.227	14.586	4
+Komsomol’skoye		UA	Crimea	45.019	34.030	4
+Kord Kandī		IR	East Azerbaijan	37.957	46.956	4
+Kohimarama		NZ	Auckland	-36.858	174.840	4
+Kompaniyivka		UA	Kirovohrad	48.250	32.201	4
+Kortkeros		RU	Komi	61.813	51.577	4
+Kostrena		HR	Primorje-Gorski Kotar	45.301	14.506	4
+Kóka		HU	Pest County	47.486	19.579	4
+Környe		HU	Komárom-Esztergom	47.547	18.321	4
+Koumibara		JP	Nagano	36.056	138.478	4
+Koronadal		PH	Soccsksargen	6.245	124.987	4
+Koulikoro		CI	Montagnes	7.808	-7.157	4
+Kobyzhcha		UA	Chernihiv Oblast	50.829	31.504	4
+Kostik		CN	Xinjiang	47.787	87.331	4
+Korumburra		AU	Victoria	-38.432	145.824	4
+Kokhanovo		BY	Vitebsk	54.461	29.999	4
+Koupéro		CI	Bas-Sassandra District	5.884	-6.846	4
+Koningshooikt		BE	Flanders	51.096	4.610	4
+Kothāpet		IN	Telangana	19.352	79.483	4
+Kolchyno		UA	Zakarpattia	48.469	22.758	4
+Komchén		MX	Yucatán	21.104	-89.661	4
+Kozlovo		RU	Tver Oblast	56.510	36.273	4
+Kotiari		SN	Tambacounda	13.900	-13.450	4
+Komjatice		SK	Nitra Region	48.157	18.170	4
+Kosivska Poliana		UA	Zakarpattia	48.005	24.111	4
+Kokrek		RU	Dagestan	43.236	46.727	4
+Kochel		DE	Bavaria	47.659	11.368	4
+Kondinskoye		RU	Khanty-Mansia	59.648	67.410	4
+Koongal		AU	Queensland	-23.369	150.549	4
+Kokor		KH	Kampong Cham	11.941	105.372	4
+Kostelec nad Černými lesy		CZ	Central Bohemia	49.994	14.859	4
+Konstantinovskaya		RU	Krasnodar Krai	44.835	40.727	4
+Kolympári		GR	Crete	35.541	23.780	4
+Kostek		RU	Dagestan	43.344	46.854	4
+Köflach		AT	Styria	47.067	15.083	4
+Köflach	Koeflach	AT	Styria	47.067	15.083	4
+Kochki		RU	Novosibirsk Oblast	54.332	80.493	4
+Kozármisleny		HU	Baranya	46.030	18.292	4
+Kopernika		PL	Silesia	49.818	19.014	4
+Kosséhoa		CI	Goh-Djiboua	6.069	-6.295	4
+Kowalewo Pomorskie		PL	Kujawsko-Pomorskie	53.154	18.899	4
+Koplik		AL	Shkodër County	42.214	19.436	4
+Kotkot		PH	Central Visayas	10.425	124.001	4
+Kölliken		CH	Aargau	47.333	8.022	4
+Koyelga		RU	Chelyabinsk	54.652	60.905	4
+Kostylivka		UA	Zakarpattia	47.993	24.201	4
+Konyshëvka		RU	Kursk Oblast	51.842	35.294	4
+Kou Loab		KH	Kratie	12.541	106.062	4
+Kopanskaya		RU	Krasnodar Krai	46.279	38.480	4
+Kouakro		CI	Comoé District	5.444	-2.906	4
+Koksilah		CA	British Columbia	48.767	-123.683	4
+Kota Warisan		MY	Selangor	2.824	101.694	4
+Kol’chugino		UA	Crimea	44.944	33.789	4
+Kolonyama		LS		-29.065	27.733	4
+Koondoola		AU	Western Australia	-31.841	115.867	4
+Kolari		FI	Lapland	67.330	23.778	4
+Koria		FI	Kymenlaakso	60.846	26.608	4
+Kouego		CI	Woroba	8.043	-6.742	4
+Kouadioukro		CI	Lacs District	7.255	-3.768	4
+Kokolilié		CI	Goh-Djiboua	5.575	-5.789	4
+Korzhevskiy		RU	Krasnodar Krai	45.194	37.719	4
+Kościelisko		PL	Lesser Poland	49.291	19.889	4
+Köyiçi		TR	İzmir Province	38.497	27.062	4
+Köyiçi	Koeyici	TR	İzmir Province	38.497	27.062	4
+Kotlyarevskaya		RU	Kabardino-Balkariya Republic	43.573	44.061	4
+Kogbéra		CI	Vallée du Bandama District	8.014	-4.589	4
+Kogotyèri		CI	Savanes District	9.620	-5.622	4
+Kotara		AU	New South Wales	-32.943	151.696	4
+Koltubanovskiy		RU	Orenburg Oblast	52.941	52.027	4
+Kosmonosy		CZ	Central Bohemia	50.438	14.930	4
+Kondhar		TN	Sousse Governorate	35.933	10.302	4
+Kossuthfalva		HU	Budapest	47.439	19.123	4
+Konstantinovo		BY	Vitebsk	54.660	29.268	4
+Kostroma		UA	Poltava	49.037	33.439	4
+Kordān		IR	Alborz Province	35.931	50.831	4
+Kotimpo		CI	Lagunes District	6.178	-4.244	4
+Königswartha		DE	Saxony	51.310	14.328	4
+Kobadukrom		CI		7.291	-2.973	4
+Kozatske		UA	Kherson	46.786	33.350	4
+Koshurnikovo		RU	Krasnoyarsk Krai	54.167	93.300	4
+Kocê		CN	Gansu	34.636	102.221	4
+Komarno		UA	Lviv	49.627	23.696	4
+Komsomolets		RU	Tambov Oblast	52.769	41.287	4
+Kouléyo		CI	Sassandra-Marahoue	7.167	-6.672	4
+Kobilja Glava		BA	Federation of B&H	43.882	18.389	4
+Koza		CM	Far North	10.868	13.882	4
+Kokpekty		KZ	Abai Region	48.755	82.386	4
+Koloniya Zastav’ye		UA	Rivne Oblast	50.817	27.033	4
+Koonawarra		AU	New South Wales	-34.502	150.809	4
+Kozelshchyna		UA	Poltava	49.217	33.849	4
+Kondol’		RU	Penza Oblast	52.819	45.058	4
+Koktobe		KZ	Pavlodar Region	51.530	77.471	4
+Korbeek-Lo		BE	Flanders	50.860	4.763	4
+Kologriv		RU	Kostroma Oblast	58.827	44.318	4
+Koróni		GR	Peloponnese	36.795	21.958	4
+Kosina		PL	Subcarpathia	50.072	22.329	4
+Kozachi Laheri		UA	Kherson	46.705	32.982	4
+Koniaków		PL	Silesia	49.551	18.949	4
+Koivuhaka		FI	Uusimaa	60.298	25.004	4
+Korvensuora		FI	North Ostrobothnia	65.039	25.577	4
+Konstantinovo		RU	Moscow Oblast	56.550	38.033	4
+Koivistonkylä		FI	Pirkanmaa	61.471	23.791	4
+Koivistonkylä	Koivistonkylae	FI	Pirkanmaa	61.471	23.791	4
+Konradsreuth		DE	Bavaria	50.267	11.850	4
+Kozyn		UA	Kyiv Oblast	50.222	30.653	4
+Korbous		TN	Nabeul Governorate	36.817	10.569	4
+Kofiplé		CI	Savanes District	10.003	-5.582	4
+Kočerin		BA	Federation of B&H	43.390	17.486	4
+Komyshivka		UA	Odesa	45.519	29.124	3
+Kowal		PL	Kujawsko-Pomorskie	52.530	19.148	3
+Kock		PL	Lublin	51.640	22.444	3
+Kobyletska Polyana		UA	Zakarpattia	48.061	24.072	3
+Kochetok		UA	Kharkiv	49.880	36.737	3
+Konče		MK	Konche	41.495	22.385	3
+Kokoun		CI	Denguélé District	9.495	-7.038	3
+Kostino		RU	Kirov Oblast	58.910	53.269	3
+Kobiernice		PL	Silesia	49.855	19.216	3
+Kostychany		UA	Chernivtsi	48.226	26.515	3
+Kotlin		PL	Greater Poland	51.919	17.648	3
+Koskela		FI	North Ostrobothnia	65.045	25.445	3
+Kolon		CI	Savanes District	9.044	-4.215	3
+Koran		BA	Srpska	43.810	18.570	3
+Kossihouen		CI	Abidjan Autonomous District	5.521	-4.281	3
+Kologo		CI	Woroba	8.976	-6.887	3
+Kolonowskie		PL	Opole Voivodeship	50.653	18.385	3
+Kozhva		RU	Komi	65.107	57.046	3
+Koni		CI	Savanes District	9.588	-5.687	3
+Kohila		EE	Raplamaa	59.168	24.758	3
+Koskela		FI	Uusimaa	60.218	24.967	3
+Kokaha		CI	Savanes District	9.638	-5.736	3
+Konbolokoura		CI	Savanes District	9.331	-5.886	3
+Kozlovka		RU	Voronezh Oblast	50.862	40.452	3
+Kokpa		CI	Goh-Djiboua	5.671	-5.038	3
+Kon Wet Chaung		MM	Yangon	16.689	95.921	3
+Kobern-Gondorf		DE	Rheinland-Pfalz	50.302	7.456	3
+Kończyce Małe		PL	Silesia	49.858	18.630	3
+Koni-Ngani		KM	Anjouan	-12.216	44.480	3
+Königheim		DE	Baden-Wurttemberg	49.620	9.596	3
+Kōya		JP	Wakayama	34.213	135.622	3
+Kotzebue		US	Alaska	66.898	-162.598	3
+Kochëvo		RU	Perm Krai	59.600	54.315	3
+Koiláda		GR	Thessaly	39.574	22.304	3
+Koutsopódi		GR	Peloponnese	37.684	22.714	3
+Koffi Amoukro		CI	Lacs District	7.468	-3.961	3
+Koolkerke		BE	Flanders	51.239	3.247	3
+Korampallam		IN	Tamil Nadu	8.775	78.092	3
+Koropets		UA	Ternopil	48.932	25.178	3
+Kohak		IR	Sistan and Baluchestan	30.827	61.758	3
+Kobeřice		CZ	Moravian-Silesian Region	49.985	18.052	3
+Kochkurovo		RU	Mordoviya Republic	54.038	45.435	3
+Kozlovice		CZ	Moravian-Silesian Region	49.590	18.257	3
+Koidioblekro		CI	Lacs District	6.934	-4.317	3
+Kosh		AM	Aragatsotn	40.300	44.153	3
+Komsomolets		RU	Stavropol Kray	44.020	43.570	3
+Kovalevskoye		RU	Krasnodar Krai	45.194	40.976	3
+Kommunar		RU	Vladimir Oblast	56.112	40.447	3
+Kobylin		PL	Greater Poland	51.716	17.227	3
+Korsun		UA	Donetsk	48.204	38.083	3
+Konakridee		SL	Northern Province	8.698	-13.239	3
+Koshelovo		UA	Zakarpattia	48.238	23.335	3
+Kobadala		CI	Woroba	8.251	-5.912	3
+Koo-Wee-Rup		AU	Victoria	-38.199	145.491	3
+Kopparberg		SE	Örebro	59.876	14.994	3
+Komori		JP	Nara	33.983	135.783	3
+Koumac		NC	North Province	-20.567	164.283	3
+Kocsord		HU	Szabolcs-Szatmár-Bereg	47.939	22.383	3
+Kolodenka		UA	Rivne Oblast	50.586	26.316	3
+Koruköy		TR	Yalova	40.654	29.163	3
+Koruköy	Korukoey	TR	Yalova	40.654	29.163	3
+Kouatchienkro		CI	Comoé District	6.892	-3.612	3
+Kotīj		IR	Sistan and Baluchestan	26.723	59.135	3
+Kolbudy		PL	Pomerania	54.270	18.466	3
+Koréa		CI	Sassandra-Marahoue	6.825	-6.648	3
+Königstein		DE	Saxony	50.916	14.072	3
+Königstein	Koenigstein	DE	Saxony	50.916	14.072	3
+Kollumersweach		NL	Friesland	53.262	6.075	3
+Kopashnovo		UA	Zakarpattia	48.218	23.484	3
+Kolia		CI	Zanzan District	7.499	-3.221	3
+Koggala		LK	Southern Province	5.989	80.329	3
+Kostino		RU	Moscow Oblast	56.033	37.917	3
+Kozłowo		PL	Warmia-Masuria	53.307	20.291	3
+Kołbiel		PL	Mazovia	52.064	21.482	3
+Koroviia		UA	Chernivtsi	48.224	25.972	3
+Koteleve		UA	Chernivtsi	48.283	26.358	3
+Körle		DE	Hesse	51.173	9.512	3
+Kolašin		ME	Opština Kolašin	42.822	19.517	3
+Kordrou		CI	Montagnes	7.314	-7.338	3
+Konëvo		RU	Arkhangelskaya	62.117	39.331	3
+Kónitsa		GR	Epirus	40.049	20.757	3
+Kotoriba		HR	Međimurje	46.355	16.818	3
+Koloa-Poipu		US	Hawaii	21.894	-159.465	3
+Kollnburg		DE	Bavaria	49.047	12.861	3
+Kotiéssou		CI	Lagunes District	6.178	-5.061	3
+Koynare		BG	Pleven	43.350	24.133	3
+Kouasililié		CI	Goh-Djiboua	5.715	-5.560	3
+Koygorodok		RU	Komi	60.444	51.003	3
+Königsdorf		DE	Bavaria	47.815	11.481	3
+Koboro		CI	Zanzan District	9.735	-3.797	3
+Kohodio		CI	Zanzan District	8.522	-2.607	3
+Kolindrós		GR	Central Macedonia	40.479	22.483	3
+Kolobovo		RU	Ivanovo Oblast	56.702	41.342	3
+Kömür		TR	Adıyaman Province	37.868	38.430	3
+Kömür	Koemuer	TR	Adıyaman Province	37.868	38.430	3
+Koknese		LV	Aizkraukle Municipality	56.652	25.436	3
+Konopiska		PL	Silesia	50.727	19.008	3
+Köyliö		FI	Satakunta	61.119	22.310	3
+Köyliö	Koeylioe	FI	Satakunta	61.119	22.310	3
+Ko Kood		TH	Trat	11.656	102.541	3
+Koprivshtitsa		BG	Sofia	42.633	24.350	3
+Koudekerke		NL	Zeeland	51.482	3.554	3
+Kocherinovo		BG	Kyustendil	42.084	23.057	3
+Ko ʻOlina-Honokai Hale		US	Hawaii	21.337	-158.117	3
+Ko ʻOlina-Honokai Hale	Ko 'Olina-Honokai Hale	US	Hawaii	21.337	-158.117	3
+Kostelec na Hané		CZ	Olomouc Region	49.514	17.058	3
+Könekesir		TM	Balkan	38.220	56.925	3
+Könekesir	Koenekesir	TM	Balkan	38.220	56.925	3
+Kouakouamékrou		CI	Zanzan District	7.261	-3.054	3
+Konsou		CI	Vallée du Bandama District	7.645	-5.612	3
+Kofi Adoukro		CI	Lacs District	7.111	-4.332	3
+Kolape		PH	Autonomous Region in Muslim Mindanao	5.070	119.897	3
+Korouna		MA	Oriental	35.116	-3.642	3
+Koudum		NL	Friesland	52.916	5.448	3
+Kordlar		IR	East Azerbaijan	37.959	45.989	3
+Koktebel		UA	Crimea	44.965	35.248	3
+Kolchanovo		RU	Leningradskaya Oblast'	60.016	32.588	3
+Komprachcice		PL	Opole Voivodeship	50.637	17.826	3
+Köröstarcsa		HU	Bekes County	46.883	21.033	3
+Kottenheim		DE	Rheinland-Pfalz	50.350	7.250	3
+Košeca		SK	Trenčín Region	49.009	18.261	3
+Komsomol’skiy		RU	Dagestan	43.978	46.699	3
+Koryčany		CZ	Zlín	49.106	17.164	3
+Kommunar		RU	Khakasiya Republic	54.348	89.283	3
+Kodersdorf		DE	Saxony	51.243	14.893	3
+Kolyubakino		RU	Moscow Oblast	55.668	36.532	3
+Kongonoussou		CI	Vallée du Bandama District	7.670	-5.597	3
+Köditz		DE	Bavaria	50.333	11.850	3
+Koyima		SL	Eastern Province	8.706	-11.022	3
+Konayo		CI	Goh-Djiboua	6.123	-6.204	3
+Kouafla		CI	Sassandra-Marahoue	7.607	-5.876	3
+Košťany		CZ	Ústí nad Labem Region	50.655	13.756	3
+Korora		AU	New South Wales	-30.246	153.115	3
+Kommunisticheskiy		RU	Khanty-Mansia	61.679	64.482	3
+Kodlipet		IN	Karnataka	12.801	75.887	3
+Kokonou		CI	Comoé District	7.132	-3.617	3
+Kolomak		UA	Kharkiv	49.841	35.300	3
+Korčula		HR	Dubrovnik-Neretva	42.960	17.135	3
+Koewacht		NL	Zeeland	51.228	3.974	3
+Kocs		HU	Komárom-Esztergom	47.608	18.215	3
+Kowale		PL	Lower Silesia	51.132	17.101	3
+Kotlovyna		UA	Odesa	45.507	28.574	3
+Koroumba		CI	Denguélé District	9.816	-7.106	3
+Konice		CZ	Olomouc Region	49.590	16.889	3
+Kóny		HU	Győr-Moson-Sopron	47.631	17.357	3
+Kostryzhivka		UA	Chernivtsi	48.655	25.709	3
+Kostrovo		RU	Moscow Oblast	55.894	36.695	3
+Kongo		CI	Vallée du Bandama District	7.323	-5.541	3
+Koszyce Wielkie		PL	Lesser Poland	49.981	20.946	3
+Kouakouagui		CI	Bas-Sassandra District	5.930	-6.802	3
+Kopéragui		CI	Bas-Sassandra District	5.792	-6.662	3
+Kolumbug		PH	Soccsksargen	6.524	124.608	3
+Koslan		RU	Komi	63.460	48.897	3
+Kölln-Reisiek		DE	Schleswig-Holstein	53.757	9.698	3
+Koszarawa		PL	Silesia	49.645	19.401	3
+Kopčany		SK	Trnava Region	48.787	17.113	3
+Koprzywnica		PL	Świętokrzyskie	50.593	21.584	3
+Königstetten		AT	Lower Austria	48.302	16.145	3
+Königstetten	Koenigstetten	AT	Lower Austria	48.302	16.145	3
+Kossa		DE	Saxony	51.617	12.682	3
+Kodi		CI	Lacs District	7.283	-4.001	3
+Kotolte		MX	Chiapas	16.864	-92.461	3
+Kotuń		PL	Mazovia	52.176	22.068	3
+Konepaja		FI	Uusimaa	60.194	24.945	2
+Kongonekro		CI	Vallée du Bandama District	7.622	-5.036	2
+Kork		DE	Baden-Wurttemberg	48.568	7.870	2
+Kokoumba		CI	Vallée du Bandama District	7.968	-4.423	2
+Koziegłowy		PL	Silesia	50.600	19.163	2
+Königswalde		DE	Saxony	50.550	13.050	2
+Komorowice Śląskie		PL	Silesia	49.849	19.027	2
+Koua		CI	Montagnes	7.506	-7.270	2
+Kombara Mangorasso		CI	Vallée du Bandama District	7.998	-4.563	2
+Kobylanka		PL	Lesser Poland	49.669	21.223	2
+Kolsva		SE	Västmanland	59.600	15.833	2
+Kootstertille		NL	Friesland	53.213	6.092	2
+Korébouo		CI	Sassandra-Marahoue	6.476	-6.308	2
+Konnevesi		FI	Central Finland	62.617	26.317	2
+Kolambugan		PH	Northern Mindanao	8.114	123.897	2
+Komárov		CZ	Central Bohemia	49.806	13.856	2
+Kotokosso		CI	Comoé District	7.074	-3.126	2
+Kouata		CI	Woroba	7.893	-5.828	2
+Kokorevka		RU	Bryansk Oblast	52.587	34.276	2
+Kortesjärvi		FI	South Ostrobothnia	63.300	23.167	2
+Kortesjärvi	Kortesjaervi	FI	South Ostrobothnia	63.300	23.167	2
+Korytne		UA	Chernivtsi	48.335	25.389	2
+Konalga		TR	Van	37.872	43.051	2
+Kotdefè		HT	Sud-Est	18.189	-73.003	2
+Kotabliéoua		CI	Bas-Sassandra District	6.207	-6.517	2
+Kobleve		UA	Mykolaiv	46.665	31.208	2
+Kokterek		KZ	Turkistan	42.494	70.255	2
+Kostolište		SK	Bratislava Region	48.450	16.983	2
+Kouakou		CI	Sassandra-Marahoue	6.998	-5.512	2
+Koprulu		TR	Adana	37.013	35.335	2
+Kosd		HU	Pest County	47.808	19.178	2
+Kongolo		CI	Savanes District	9.118	-4.490	2
+Kolokaha		CI	Vallée du Bandama District	8.972	-5.193	2
+Komiékro		CI	Lacs District	7.426	-4.063	2
+Kobolchyn		UA	Chernivtsi	48.502	27.369	2
+Kolūr		IR	Ardabil Province	37.388	48.722	2
+Ko Chang Tai		TH	Trat	12.002	102.373	2
+Koloriāng		IN	Arunachal Pradesh	27.910	93.355	2
+Koson		UA	Zakarpattia	48.254	22.459	2
+Koziyivka		UA	Kharkiv	50.147	35.222	2
+Kosino		RU	Kirov Oblast	58.413	51.278	2
+Kourou		CI	Savanes District	8.833	-4.333	2
+Köfering		DE	Bavaria	48.933	12.200	2
+Kouroundiala		CI	Savanes District	9.098	-4.759	2
+Koffi Ngonankro		CI	Lacs District	6.999	-5.005	2
+Koani Ndogo		TZ	Zanzibar Central/South	-6.133	39.283	2
+Koundoudougou		CI	Vallée du Bandama District	8.395	-4.664	2
+Kohlberg		DE	Baden-Wurttemberg	48.558	9.336	2
+Köşkerler		TR	Antalya	36.281	30.001	2
+Köşkerler	Koeskerler	TR	Antalya	36.281	30.001	2
+Kopparmora		SE	Stockholm	59.333	18.583	2
+Koprinka		BG	Stara Zagora	42.633	25.333	2
+Konyár		HU	Hajdú-Bihar	47.317	21.667	2
+Kowale-Popiele		PL	Lower Silesia	51.131	17.102	2
+Kouassianiaguéné		CI	Zanzan District	7.389	-3.037	2
+Kōraku		JP	Tokyo	35.707	139.745	2
+Koolskamp		BE	Flanders	51.002	3.210	2
+Kodoum		CI	Woroba	8.405	-6.131	2
+Kop van Zuid		NL	South Holland	51.906	4.487	2
+Kord		IR	Golestan	37.018	54.646	2
+Kose		EE	Harjumaa	59.460	24.878	2
+Kopidlno		CZ	Hradec Králové Region	50.331	15.270	2
+Kondorobo		CI	Vallée du Bandama District	7.833	-5.746	2
+Koffissiokaha		CI	Vallée du Bandama District	8.137	-4.901	2
+Korzhovka-Golubovka		RU	Bryansk Oblast	52.767	32.354	2
+Koumbala		CI	Savanes District	9.521	-5.175	2
+Kotrabad		BD	Chittagong	23.194	90.653	2
+Koadguézon		CI	Montagnes	6.482	-8.199	2
+Koani		TZ	Zanzibar Central/South	-6.133	39.283	2
+Konia		CY	Pafos	34.785	32.459	2
+Kowale Oleckie		PL	Warmia-Masuria	54.164	22.417	2
+Końskowola		PL	Lublin	51.409	22.052	2
+Korobo		CI	Zanzan District	7.710	-3.102	2
+Kordel		DE	Rheinland-Pfalz	49.833	6.633	2
+Korgon		KG	Batken	39.889	69.936	2
+Kopanós		GR	Central Macedonia	40.634	22.129	2
+Kosa		RU	Perm Krai	59.945	54.992	2
+Komysh-Zorya		UA	Zaporizhzhia	47.331	36.696	2
+Köseçobanlı		TR	Mersin	36.444	33.136	2
+Köseçobanlı	Koesecobanli	TR	Mersin	36.444	33.136	2
+Kommeh		IR	Isfahan	31.067	51.594	2
+Koski Tl		FI	Southwest Finland	60.650	23.150	2
+Komati		ZA	Mpumalanga	-26.095	29.461	2
+Konankofikro		CI	Yamoussoukro	6.971	-5.245	2
+Kouakoussekro		CI	Lacs District	7.290	-4.154	2
+Kocaaliler		TR	Burdur	37.317	30.740	2
+Kokialo		CI	Montagnes	8.013	-7.414	2
+Kompolt		HU	Heves County	47.742	20.242	2
+Konandikro		CI	Lacs District	7.748	-4.021	2
+Kongola		CI	Vallée du Bandama District	7.773	-5.464	2
+Koroška Bela		SI	Municipality of Jesenice	46.449	14.111	2
+Kompóti		GR	Epirus	39.103	21.084	2
+Koto-Ganda		CI	Zanzan District	7.587	-3.234	2
+Koupéla		CI	Sassandra-Marahoue	7.061	-5.761	2
+Koloa		US	Hawaii	21.904	-159.467	2
+Kouassi-Nawa		CI	Zanzan District	8.118	-2.911	2
+Kostyantynivka		UA	Mykolaiv	47.831	31.152	2
+Kong Noy		KH	Phnom Penh	11.439	104.838	2
+Kovalivka		UA	Poltava	49.611	34.708	2
+Koda-Centre		CI	Bas-Sassandra District	5.865	-6.513	2
+Kokhav HaShaẖar		IL	Jerusalem	31.960	35.349	2
+Kolodne		UA	Zakarpattia	48.165	23.600	2
+Kotešová		SK	Žilina Region	49.241	18.599	2
+Koczała		PL	Pomerania	53.904	17.065	2
+Kohler		US	Wisconsin	43.739	-87.782	2
+Kokou		CI	Lagunes District	5.120	-5.258	2
+Korsuntsi		UA	Odesa	46.591	30.765	2
+Kongoti		CI	Lacs District	7.419	-4.075	2
+Kootingal		AU	New South Wales	-31.059	151.054	2
+Kocsér		HU	Pest County	47.002	19.921	2
+Kouakoudougou		CI	Lacs District	7.770	-4.245	2
+Kobierzyce		PL	Lower Silesia	50.971	16.935	2
+Kosów Lacki		PL	Mazovia	52.595	22.147	2
+Komyshnya		UA	Poltava	50.186	33.683	2
+Kountze		US	Texas	30.372	-94.312	2
+Kouaméagui		CI	Bas-Sassandra District	5.475	-6.473	2
+Kostakioí		GR	Epirus	39.137	20.958	2
+Koto		HT	Sud	18.206	-74.040	2
+Kouakoukrakro		CI	Zanzan District	7.474	-3.251	2
+Kosawada		JP	Akita	40.064	140.291	2
+Koshmanivka		UA	Poltava	49.528	34.981	2
+Kötzschau		DE	Saxony-Anhalt	51.312	12.130	2
+Kötzschau	Koetzschau	DE	Saxony-Anhalt	51.312	12.130	2
+Koimbani		KM	Grande Comore	-11.623	43.357	2
+Korgöz		AZ	Baki	40.304	49.624	2
+Kolbäck		SE	Västmanland	59.565	16.230	2
+Kolbäck	Kolbaeck	SE	Västmanland	59.565	16.230	2
+Kogarah Bay		AU	New South Wales	-33.980	151.121	2
+Kovalivka		UA	Mykolaiv	47.268	31.736	2
+Kopomá		MX	Yucatán	20.649	-89.900	2
+Koroit		AU	Victoria	-38.292	142.367	2
+Koffiagui		CI	Bas-Sassandra District	5.443	-6.472	2
+Kohyān		IR	Chaharmahal and Bakhtiari	31.457	50.945	2
+Koçören		TR	Hatay	36.180	36.096	2
+Koçören	Kocoeren	TR	Hatay	36.180	36.096	2
+Kourula		FI	South Karelia	61.046	28.131	2
+Kouakou-Kankrou		CI	Zanzan District	7.969	-3.628	2
+Konza		KE	Machakos County	-1.739	37.132	2
+Kobyla Góra		PL	Greater Poland	51.379	17.838	2
+Koleczkowo		PL	Pomerania	54.486	18.344	2
+Komjatná		SK	Žilina Region	49.147	19.244	2
+Komodo		ID	East Nusa Tenggara	-8.589	119.491	2
+Kontenko		RU	Krasnodar Krai	45.358	36.832	2
+Kouassiblékro		CI	Vallée du Bandama District	7.673	-4.946	2
+Korsnäs		FI	Ostrobothnia	62.783	21.200	2
+Korsnäs	Korsnaes	FI	Ostrobothnia	62.783	21.200	2
+Kobylí		CZ	South Moravian	48.933	16.892	2
+Koppigen		CH	Bern	47.131	7.605	2
+Kornyn		UA	Zhytomyr Oblast	50.097	29.539	2
+Kowale		PL	Pomerania	54.310	18.561	2
+Kodino		RU	Arkhangelskaya	63.720	39.645	2
+Kouts		US	Indiana	41.317	-87.026	2
+Konéfla		CI	Sassandra-Marahoue	6.817	-5.777	2
+Kohler		US	Wisconsin	43.496	-88.023	2
+Kœnigsmacker		FR	Grand Est	49.394	6.277	2
+Kolanukonda		IN	Andhra Pradesh	16.454	80.610	2
+Kotokou-Ayéra		CI	Zanzan District	7.298	-3.168	2
+Konradsreuth		DE	Bavaria	49.742	12.296	2
+Kochanowice		PL	Silesia	50.705	18.749	2
+Kórnos		CY	Larnaka	34.922	33.396	2
+Kößlarn		DE	Bavaria	48.371	13.121	2
+Korfantów		PL	Opole Voivodeship	50.489	17.599	2
+Kőbánya-Kertváros		HU	Budapest	47.483	19.202	2
+Kösbucağı		TR	Mersin	36.686	34.247	2
+Kösbucağı	Koesbucagi	TR	Mersin	36.686	34.247	2
+Kouvarás		GR	Attica	37.827	23.967	2
+Kostohryzove		UA	Kherson	46.499	32.859	2
+Koro		CI	Savanes District	9.895	-6.598	2
+Körner		DE	Thuringia	51.231	10.589	2
+Koti		AM	Tavush	41.132	45.130	2
+Kominapla		CI	Woroba	7.812	-5.944	2
+Koffi Akakro		CI	Lacs District	7.424	-3.823	2
+Kostomlaty nad Labem		CZ	Central Bohemia	50.187	14.956	2
+Konaklı		TR	İzmir Province	38.113	27.996	2
+Korotoyak		RU	Voronezh Oblast	50.988	39.184	2
+Kodeń		PL	Lublin	51.912	23.603	2
+Koishiwara		JP	Fukuoka	33.471	130.830	2
+Kouakro		CI	Comoé District	6.651	-4.438	2
+Konan n’drikro		CI	Lacs District	7.231	-4.471	2
+Kolut		RS	Vojvodina	45.893	18.928	2
+Koriakro		CI	Yamoussoukro	7.029	-5.217	2
+Koulaéré		CI	Montagnes	7.383	-7.206	2
+Kostice		CZ	South Moravian	48.747	16.979	2
+Kondorobango		CI	Zanzan District	8.104	-3.878	2
+Koe Taung		MM	Yangon	16.600	96.142	2
+Kouassidiotékro		CI	Lacs District	7.134	-3.958	2
+Koekenaap		ZA	Western Cape	-31.527	18.291	2
+Kotobo		CI	Lacs District	7.731	-3.827	2
+Kōzushima		JP	Tokyo	34.200	139.133	2
+Kongodian		CI	Vallée du Bandama District	7.856	-5.553	2
+Koussorokaha		CI	Savanes District	9.637	-5.123	2
+Kollbrunn		CH	Zurich	47.458	8.783	2
+Kończyce Wielkie		PL	Silesia	49.835	18.645	2
+Kouk Thlok		KH	Takeo	10.903	105.033	2
+Konossou		CI	Lacs District	7.716	-4.506	2
+Kolárovice		SK	Žilina Region	49.272	18.533	2
+Koës		NA	Karas Region	-25.931	19.128	2
+Kondé Yaokro		CI	Lacs District	7.086	-5.231	2
+Konzell		DE	Bavaria	49.072	12.711	2
+Kouroukono-Dioulasso		CI	Vallée du Bandama District	8.054	-4.446	2
+Kozmice		CZ	Moravian-Silesian Region	49.913	18.156	2
+Komariv		UA	Chernivtsi	48.561	26.989	2
+Kongotty		CI	Lacs District	6.410	-4.443	2
+Koncha-Zaspa		UA	Kyiv City	50.300	30.575	2
+Koźminek		PL	Greater Poland	51.799	18.339	2
+Ko Olina		US	Hawaii	21.340	-158.126	2
+Kollmar		DE	Schleswig-Holstein	53.729	9.479	2
+Koutiourou		CI	Montagnes	7.433	-7.350	2
+Kodimasso		CI	Lagunes District	5.892	-4.695	2
+Kozhanka		UA	Kyiv Oblast	49.972	29.764	2
+Kozliv		UA	Ternopil	49.554	25.346	2
+Kotayk		AM	Kotayk	40.278	44.664	2
+Koulotyokaha		CI	Savanes District	9.608	-5.419	2
+Kouřim		CZ	Central Bohemia	50.003	14.977	2
+Kosava		BY	Brest	52.758	25.155	2
+Königsfeld		DE	Saxony	51.067	12.750	2
+Kolchikón		GR	Central Macedonia	40.757	23.134	2
+Koserow		DE	Mecklenburg-Vorpommern	54.052	14.002	2
+Koszyce		PL	Lesser Poland	49.972	20.942	2
+Koivula		FI	Southwest Finland	60.424	22.312	2
+Königstein		DE	Bavaria	49.609	11.631	2
+Königstein	Koenigstein	DE	Bavaria	49.609	11.631	2
+Kokkíni Cháni		GR	Crete	35.328	25.258	2
+Kouadiotékro		CI	Comoé District	6.561	-4.742	2
+Korchivtsi		UA	Chernivtsi	48.011	25.772	2
+Kotoula		CI	Denguélé District	10.117	-7.395	2
+Koubi		CI	Lacs District	7.128	-5.181	2
+Kortrijk-Dutsel		BE	Flanders	50.927	4.808	2
+Könitz		DE	Thuringia	50.650	11.488	2
+Könitz	Koenitz	DE	Thuringia	50.650	11.488	2
+Kombara Bambarassou		CI	Vallée du Bandama District	7.996	-4.559	2
+Konoplyane		UA	Odesa	47.046	30.478	2
+Kooralbyn		AU	Queensland	-28.080	152.840	2
+Kościelec		PL	Silesia	50.897	19.216	2
+Komar		UA	Donetsk	47.978	36.746	2
+Korzenna		PL	Lesser Poland	49.686	20.844	2
+Koty		UA	Chernihiv Oblast	51.530	31.265	2
+Kolarovo		BG	Blagoevgrad	41.364	23.107	2
+Koffi-Kouassikro		CI	Lacs District	7.177	-5.208	2
+Ködnitz		DE	Bavaria	50.100	11.533	2
+Ködnitz	Koednitz	DE	Bavaria	50.100	11.533	2
+Kordeh Deh		IR	East Azerbaijan	37.511	46.431	2
+Kootwijkerbroek		NL	Gelderland	52.151	5.669	2
+Kofesso		CI	Lacs District	7.921	-3.997	2
+Kolsass		AT	Tyrol	47.300	11.633	2
+Kommunizm		TM	Mary	37.612	61.925	2
+Košťálov		CZ	Liberec Region	50.572	15.404	2
+Kosmynino		RU	Kostroma Oblast	57.582	40.764	2
+Kouroulingué		CI	Denguélé District	10.169	-7.291	2
+Konankro-Mizron		CI	Vallée du Bandama District	7.834	-5.079	2
+Košute		HR	Split-Dalmatia	43.631	16.695	2
+Kontokáli		GR	Ionian Islands	39.644	19.852	2
+Korytniany		UA	Zakarpattia	48.552	22.299	2
+Korūj		IR	Isfahan	32.533	51.485	2
+Kouayaguiépleu		CI	Montagnes	6.946	-8.298	2
+Koblenz		CH	Aargau	47.610	8.238	2
+Kofçaz		TR	Kırklareli	41.945	27.158	2
+Kokrica		SI	Urban Municipality of Kranj	46.270	14.361	2
+Kovalivka		UA	Kyiv Oblast	49.982	30.013	2
+Kongobanadougou		CI	Vallée du Bandama District	8.424	-4.483	2
+Kozen		BE	Flanders	50.875	5.240	2
+Kouaïsséizra		CI	Sassandra-Marahoue	7.559	-5.912	2
+Koloděje		CZ	Prague	50.063	14.643	2
+Kováčová		SK	Banská Bystrica Region	48.601	19.103	2
+Koreyt-e Borūmī		IR	Khuzestan	31.281	48.820	2
+Komoé-Noua		CI	Lacs District	7.194	-3.608	2
+Kouarabo		CI	Vallée du Bandama District	7.805	-5.698	2
+Koulopankaha		CI	Savanes District	8.820	-5.741	2
+Komarivtsi		UA	Chernivtsi	48.199	25.580	2
+Kocaköy		TR	Kars Province	40.289	43.461	2
+Kocaköy	Kocakoey	TR	Kars Province	40.289	43.461	2
+Kouassissérénou		CI	Zanzan District	7.653	-2.907	2
+Komorossou		CI	Lacs District	7.219	-5.365	2
+Kotsubaki		JP	Yamanashi	35.526	139.053	2
+Kode		SE	Västra Götaland	57.943	11.851	2
+Kotlyareve		UA	Mykolaiv	46.886	32.219	2
+Kodāri̇̄		NP	Bagmati Province	27.962	85.952	2
+Kouitongouiné II		CI	Montagnes	7.358	-7.644	2
+Kozatska Sloboda		UA	Kherson	47.119	33.856	2
+Kouadiokro		CI	Lacs District	6.615	-3.819	2
+Korenica		HR	Brod-Posavina	45.225	18.166	2
+Koulokaha		CI	Vallée du Bandama District	8.904	-5.035	2
+Korosodougou		CI	Woroba	8.346	-5.896	2
+Koboko		CI	Zanzan District	7.969	-2.944	2
+Kostomłoty Pierwsze		PL	Świętokrzyskie	50.923	20.595	2
+Kozatske		UA	Cherkasy	49.099	31.145	2
+Kodër-Vorë		AL	Tirana	41.383	19.660	2
+Konzo		CI	Vallée du Bandama District	7.462	-5.063	2
+Koromabla		CI	Woroba	8.171	-5.802	2
+Kordīchāl		IR	Māzandarān	36.530	51.229	2
+Kouamé-Lékro		CI	Lacs District	7.316	-4.073	2
+Korenica		HR	Lika-Senj	44.744	15.710	2
+Kochol		MX	Yucatán	20.619	-90.159	2
+Koko		NG	Ogun State	6.718	2.789	2
+Kouassidougou		CI	Zanzan District	8.026	-3.457	2
+Koontz Lake		US	Indiana	41.418	-86.486	2
+Kongossou		CI	Vallée du Bandama District	7.645	-5.562	2
+Kohimon		CI	Woroba	8.338	-6.886	2
+Kougbèré		CI	Woroba	8.415	-5.815	2
+Koryfí		GR	Central Macedonia	40.603	22.507	2
+Kozatske		UA	Odesa	46.349	30.045	2
+Kouban		CI	Denguélé District	10.244	-7.415	2
+Kossoyo		CI	Bas-Sassandra District	5.673	-6.055	2
+Kot Rajkour		PK	Punjab	32.412	74.629	2
+Koumokro		CI	Lacs District	7.014	-4.470	2
+Koningsbosch		NL	Limburg	51.052	5.958	2
+Korvenkylä		FI	South Karelia	61.181	28.700	2
+Korvenkylä	Korvenkylae	FI	South Karelia	61.181	28.700	2
+Kolíňany		SK	Nitra Region	48.361	18.197	2
+Kostomłoty Drugie		PL	Świętokrzyskie	50.927	20.565	2
+Kötschach		AT	Carinthia	46.682	13.007	2
+Kötschach	Koetschach	AT	Carinthia	46.682	13.007	2
+Kouamékro		CI	Lagunes District	6.192	-4.439	2
+Kosmach		UA	Ivano-Frankivsk	48.750	24.370	2
+Komarikhinskiy		RU	Perm Krai	58.098	57.116	2
+Koffina		CI	Woroba	8.847	-7.877	2
+Kongonoua		CI	Lacs District	6.826	-4.416	2
+Konieczkowa		PL	Subcarpathia	49.842	21.928	2
+Kopor’ye		RU	Leningradskaya Oblast'	59.706	29.042	2
+Kormëzhka		RU	Saratov Oblast	51.901	48.016	2
+Kotik		RU	Irkutsk Oblast	54.651	100.454	2
+Kouafo-Akidom		CI	Zanzan District	8.205	-2.849	1
+Koundé		CI	Savanes District	10.019	-6.163	1
+Kontariótissa		GR	Central Macedonia	40.228	22.461	1
+Kottgeisering		DE	Bavaria	48.117	11.133	1
+Koumouékro		CI	Zanzan District	7.851	-3.694	1
+Kobylnica		PL	Greater Poland	52.446	17.076	1
+Koréyo		CI	Bas-Sassandra District	5.921	-6.590	1
+Kokkinóchoma		GR	East Macedonia and Thrace	40.927	24.308	1
+Koma		CI	Denguélé District	10.085	-7.250	1
+Kolychivka		UA	Chernihiv Oblast	51.416	31.303	1
+Kokwo		CI	Savanes District	9.121	-5.579	1
+Kolvereid		NO	Trøndelag	64.865	11.605	1
+Korsakovo		RU	Oryol oblast	53.268	37.358	1
+Kovářov		CZ	South Bohemian Region	49.518	14.278	1
+Kokoflé		CI	Vallée du Bandama District	7.803	-5.717	1
+Kouandi-Ndakro		CI	Lacs District	7.579	-4.001	1
+Koudébo Dan		CI	Vallée du Bandama District	7.740	-5.527	1
+Kostyantynivka		UA	Kherson	46.827	33.869	1
+Koringberg		ZA	Western Cape	-33.018	18.678	1
+Kormísta		GR	Central Macedonia	40.980	24.056	1
+Korotou		CI	Woroba	8.067	-6.154	1
+Konstantynów		PL	Lublin	52.207	23.085	1
+Kottweiler-Schwanden		DE	Rheinland-Pfalz	49.483	7.533	1
+Kostolné Kračany		SK	Trnava Region	47.983	17.576	1
+Kouroukouna		CI	Vallée du Bandama District	9.289	-5.199	1
+Kovanlı		TR	Mardin	37.219	40.341	1
+Kouohara		CI	Vallée du Bandama District	8.455	-4.669	1
+Koímisi		GR	Central Macedonia	41.213	23.300	1
+Kozluçay		TR	Isparta	38.203	31.295	1
+Koutoukounou		CI	Lacs District	7.146	-4.018	1
+Koubéba		CI	Comoé District	6.263	-4.555	1
+Koba		CI	Denguélé District	9.869	-7.290	1
+Koktal		KZ	Karaganda	49.650	73.517	1
+Kouadjannikro		CI	Vallée du Bandama District	7.630	-4.750	1
+Konotop		PL	Lubusz	51.932	15.904	1
+Kotla		PL	Lower Silesia	51.745	16.036	1
+Kouassikro		CI	Lacs District	7.600	-4.350	1
+Kodra		UA	Kyiv Oblast	50.595	29.559	1
+Kouassi Kouamékro		CI	Vallée du Bandama District	7.919	-5.709	1
+Köngernheim		DE	Rheinland-Pfalz	49.846	8.247	1
+Kouépleu		CI	Montagnes	7.203	-7.937	1
+Kotouba		CI	Zanzan District	8.689	-3.194	1
+Koua		KM	Grande Comore	-11.405	43.347	1
+Kondrokro		CI	Lacs District	6.980	-4.839	1
+Kolinec		CZ	Plzeň Region	49.299	13.439	1
+Koulousson		CI	Savanes District	10.694	-6.368	1
+Koméayo		CI	Bas-Sassandra District	6.025	-6.395	1
+Kondor		IR	Qazvin Province	36.263	49.725	1
+Koh Tao		TH	Surat Thani	10.098	99.838	1
+Kosivka		UA	Kirovohrad	48.813	33.027	1
+Kožlany		CZ	Plzeň Region	49.994	13.541	1
+Kotel’nikovo		UA	Crimea	45.366	34.026	1
+Kofínou		CY	Larnaka	34.824	33.391	1
+Königsfeld		DE	Bavaria	49.946	11.165	1
+Kokotów		PL	Lesser Poland	50.013	20.078	1
+Kormovoye		UA	Crimea	45.500	33.612	1
+Koíla		GR	West Macedonia	40.331	21.791	1
+Kosova Hora		CZ	Central Bohemia	49.654	14.472	1
+Kongo		CI	Sassandra-Marahoue	6.987	-5.695	1
+Konstantinovka		UA	Crimea	44.855	34.121	1
+Koffié-Kpri		CI	Lacs District	7.579	-3.862	1
+Konispol		AL	Vlorë County	39.659	20.181	1
+Kon Pang		VN	Lam Dong	11.733	108.083	1
+Kosel		DE	Schleswig-Holstein	54.506	9.757	1
+Kodiodougou		CI	Woroba	8.761	-6.325	1
+Koninksem		BE	Flanders	50.765	5.439	1
+Kouwovogo		CI	Savanes District	9.629	-5.551	1
+Kolbingen		DE	Baden-Wurttemberg	48.052	8.890	1
+Kozinščak		HR	Zagreb County	45.812	16.258	1
+Komletinci		HR	Vukovar-Srijem	45.150	18.949	1
+Komabo		CI	Zanzan District	7.839	-3.419	1
+Koryst		UA	Rivne Oblast	50.596	26.999	1
+Kouadio-Sakassou		CI	Vallée du Bandama District	7.482	-5.576	1
+Kovanlık		TR	Antalya	37.142	30.585	1
+Kouadiokrou		CI	Zanzan District	7.095	-3.035	1
+Kovářská		CZ	Ústí nad Labem Region	50.438	13.054	1
+Konyiba		CI	Montagnes	7.348	-8.232	1
+Konékouamékro		CI	Lacs District	7.219	-3.651	1
+Kołaczyce		PL	Subcarpathia	49.807	21.434	1
+Kodaky		UA	Kyiv Oblast	50.100	30.271	1
+Kolongonoua		CI	Vallée du Bandama District	7.675	-5.162	1
+Konima		CI	Woroba	8.334	-7.293	1
+Kodiak Station		US	Alaska	57.766	-152.600	1
+Komarówka Podlaska		PL	Lublin	51.803	22.944	1
+Kouadjokro		CI	Lagunes District	6.004	-4.519	1
+Konan Kuikro		CI	Lacs District	7.122	-5.330	1
+Kongossou		CI	Vallée du Bandama District	7.890	-5.506	1
+Konawa		US	Oklahoma	34.960	-96.753	1
+Köprübaşı		TR	Mersin	36.109	32.843	1
+Köprübaşı	Koepruebasi	TR	Mersin	36.109	32.843	1
+Kofré		CI	Savanes District	10.032	-6.247	1
+Komou		CI	Savanes District	8.875	-4.120	1
+Konbalasso		CI	Vallée du Bandama District	8.062	-4.207	1
+Kouablazra		CI	Sassandra-Marahoue	7.280	-6.247	1
+Königshain		DE	Saxony	51.183	14.867	1
+Kongossou-Koidiokro		CI	Vallée du Bandama District	8.017	-5.487	1
+Kosel		MK	Ohrid	41.174	20.836	1
+Kontsovo		UA	Zakarpattia	48.571	22.248	1
+Koramanlar		TR	Zonguldak Province	41.414	32.191	1
+Kovalı		TR	Mardin	37.191	40.254	1
+Koffidjèkro		CI	Lacs District	6.710	-5.063	1
+Kolā Kūb		IR	Razavi Khorasan	36.433	59.627	1
+Kouakro-Mizron		CI	Vallée du Bandama District	7.834	-5.079	1
+Kohlberg		DE	Bavaria	49.591	12.019	1
+Koningslust		NL	Limburg	51.358	5.993	1
+Konguidougou		CI	Lacs District	7.695	-4.256	1
+Kofikokourokouro		CI	Zanzan District	7.228	-3.170	1
+Kodjan		CI	Lagunes District	6.434	-3.870	1
+Komiža		HR	Split-Dalmatia	43.043	16.093	1
+Kouadiokoto		CI	Zanzan District	7.962	-3.469	1
+Kopliku i Siperm		AL	Shkodër County	42.228	19.467	1
+Kouénoufla		CI	Sassandra-Marahoue	7.455	-6.340	1
+Kokouna		CI	Woroba	8.211	-5.775	1
+Kolta		SK	Nitra Region	48.017	18.412	1
+Köpingebro		SE	Skåne	55.455	13.935	1
+Köpingebro	Koepingebro	SE	Skåne	55.455	13.935	1
+Kotkhai		IN	Himachal Pradesh	31.117	77.539	1
+Kopaihorod		UA	Vinnytsia	48.854	27.802	1
+Koshima		JP	Kagoshima	30.235	130.535	1
+Kostyntsi		UA	Chernivtsi	48.280	25.636	1
+Kozyrevsk		RU	Kamchatka	56.049	159.871	1
+Köseli		TR	Diyarbakır Province	37.839	40.608	1
+Köseli	Koeseli	TR	Diyarbakır Province	37.839	40.608	1
+Koška		HR	County of Osijek-Baranja	45.545	18.286	1
+Kojonup		AU	Western Australia	-33.831	117.159	1
+Kołczygłowy		PL	Pomerania	54.239	17.232	1
+Kojori		GE	Kvemo Kartli	41.659	44.700	1
+Kouamé-Akaffoukro		CI	Lacs District	7.118	-4.861	1
+Kouroudoufla		CI	Sassandra-Marahoue	6.603	-6.045	1
+Komarovo		RU	St. Petersburg	60.187	29.809	1
+Korékipréa		CI	Sassandra-Marahoue	6.564	-6.554	1
+Kolikro Aouniénou		CI	Vallée du Bandama District	7.814	-5.445	1
+Kohmo		FI	Southwest Finland	60.461	22.341	1
+Kocatepe		TR	Gaziantep	37.042	37.692	1
+Kouinfla		CI	Sassandra-Marahoue	7.541	-5.967	1
+Konan		CI	Woroba	8.347	-7.993	1
+Konak		RS	Vojvodina	45.316	20.915	1
+Königswiesen		AT	Upper Austria	48.405	14.838	1
+Königswiesen	Koenigswiesen	AT	Upper Austria	48.405	14.838	1
+Kolonga		TO	Tongatapu	-21.133	-175.067	1
+Kogolo		CI	Woroba	8.048	-6.169	1
+Kobrényoa		CI	Goh-Djiboua	6.041	-5.946	1
+Kozjak		RS	Central Serbia	44.587	19.284	1
+Kolonia Opacz		PL	Mazovia	52.179	20.901	1
+Korobitsyno		RU	Leningradskaya Oblast'	60.515	29.724	1
+Kosuriq		XK	Pec	42.570	20.465	1
+Koulokakaha		CI	Savanes District	9.466	-5.574	1
+Kouyatouo		CI	Montagnes	7.055	-8.093	1
+Kozacha Lopan		UA	Kharkiv	50.332	36.198	1
+Koulinlé		CI	Montagnes	7.150	-7.521	1
+Köpmanholmen		SE	Västernorrland	63.167	18.567	1
+Köpmanholmen	Koepmanholmen	SE	Västernorrland	63.167	18.567	1
+Kohanābād		IR	Semnan	35.222	52.521	1
+Kolontayiv		UA	Kharkiv	49.980	34.960	1
+Korbielów		PL	Silesia	49.568	19.350	1
+Köstendorf		AT	Salzburg	47.950	13.200	1
+Köstendorf	Koestendorf	AT	Salzburg	47.950	13.200	1
+Koliakro		CI	Lacs District	7.002	-4.385	1
+Kofikro		CI	Vallée du Bandama District	7.461	-5.104	1
+Koeru		EE	Järvamaa	58.963	26.031	1
+Kokouezo		CI	Goh-Djiboua	6.240	-5.946	1
+Kouisra		CI	Montagnes	7.142	-7.454	1
+Kozjak		RS	Vojvodina	45.183	20.864	1
+Koilás		GR	Peloponnese	37.412	23.126	1
+Koraće		BA	Srpska	45.067	17.935	1
+Kolokaha		CI	Savanes District	9.048	-6.094	1
+Koûta Boûyya		DJ	Dikhil	11.016	41.962	1
+Kobersdorf		AT	Burgenland	47.596	16.392	1
+Kobrinskoye		RU	Leningradskaya Oblast'	59.422	30.124	1
+Kongodjan		CI	Comoé District	5.298	-3.435	1
+Kouloúra		GR	Central Macedonia	40.547	22.318	1
+Korobivka		UA	Cherkasy	49.616	31.957	1
+Komuniga		BG	Kardzhali	41.800	25.233	1
+Kodiakro		CI	Lacs District	7.294	-4.057	1
+Kop Zeedijk		NL	North Holland	52.376	4.900	1
+Koyali		IN	Maharashtra	20.029	76.491	1
+Kolonza		CI	Savanes District	10.649	-6.407	1
+Komatou		CI	Woroba	8.539	-6.611	1
+Koshulyany		UA	Chernivtsi	48.248	26.558	1
+Kout na Šumavě		CZ	Plzeň Region	49.403	13.002	1
+Koliko		CI	Denguélé District	10.185	-7.443	1
+Kocadere		TR	Yalova	40.630	29.030	1
+Korniyivka		UA	Kyiv Oblast	50.417	31.463	1
+Kongolila		CI	Denguélé District	10.325	-7.402	1
+Kouassi-Ngatakro		CI	Lacs District	7.384	-3.994	1
+Kopuaranga		NZ	Wellington Region	-40.833	175.667	1
+Kölbingen		DE	Rheinland-Pfalz	50.550	7.933	1
+Kobarid		SI	Municipality of Kobarid	46.248	13.579	1
+Komorní Lhotka		CZ	Moravian-Silesian Region	49.658	18.528	1
+Köksalan		TR	Gaziantep	37.278	37.239	1
+Köksalan	Koeksalan	TR	Gaziantep	37.278	37.239	1
+Kolkā Sarā		IR	Gilan Province	37.130	50.265	1
+Koprivnički Bregi		HR	Koprivnica-Križevci	46.139	16.906	1
+Koutselió		GR	Epirus	39.588	20.912	1
+Kopiémévogo		CI	Savanes District	9.683	-5.543	1
+Kolosky		UA	Crimea	45.271	33.300	1
+Kotara South		AU	New South Wales	-32.953	151.691	1
+Kouloukorosso		CI	Savanes District	9.474	-4.974	1
+Köklüce		TR	Gaziantep	37.469	37.621	1
+Köklüce	Koekluece	TR	Gaziantep	37.469	37.621	1
+Kouadio-Etienkro		CI	Lacs District	6.795	-4.749	1
+Kopani		UA	Donetsk	47.760	38.338	1
+Koppang		NO	Innlandet	61.572	11.047	1
+Kolhorn		NL	North Holland	52.794	4.889	1
+Konary		PL	Greater Poland	51.657	17.042	1
+Kokory		CZ	Olomouc Region	49.495	17.375	1
+Kozyrka		UA	Mykolaiv	46.810	31.880	1
+Kozinka		RU	Belgorod Oblast	50.461	35.603	1
+Kornidzor		AM	Syunik	39.548	46.530	1
+Köprüler		TR	Iğdır	39.878	44.516	1
+Köprüler	Koeprueler	TR	Iğdır	39.878	44.516	1
+Korang		IR	Semnan	37.222	55.769	1
+Korkinmäki		FI	Pirkanmaa	61.472	23.827	1
+Korkinmäki	Korkinmaeki	FI	Pirkanmaa	61.472	23.827	1
+Kouassi-Badoukro		CI	Zanzan District	7.409	-3.206	1
+Körperich		DE	Rheinland-Pfalz	49.924	6.260	1
+Körperich	Koerperich	DE	Rheinland-Pfalz	49.924	6.260	1
+Konan-Kékrékro		CI	Lacs District	6.967	-4.893	1
+Kozatske		UA	Kirovohrad	48.337	33.462	1
+Köklüce		TR	Adana	36.940	35.423	1
+Köklüce	Koekluece	TR	Adana	36.940	35.423	1
+Koekange		NL	Drenthe	52.699	6.317	1
+Kobzartsi		UA	Mykolaiv	47.144	32.766	1
+Kouréfla		CI	Sassandra-Marahoue	7.522	-5.979	1
+Kordeh Deh		IR	Ardabil Province	38.167	48.049	1
+Kohtla-Nõmme		EE	Ida-Virumaa	59.352	27.175	1
+Kossou		CI	Lacs District	6.959	-4.969	1
+Kozağacı		TR	Antalya	36.951	29.919	1
+Kofidougou		CI	Lacs District	7.743	-4.322	1
+Kondytsioner		UA	Donetsk	48.722	37.508	1
+Kortowo		PL	Warmia-Masuria	53.757	20.456	1
+Koerich		LU	Capellen	49.670	5.950	1
+Könegümmez		TM	Ahal	38.384	56.958	1
+Könegümmez	Koeneguemmez	TM	Ahal	38.384	56.958	1
+Kotolo		CI	Vallée du Bandama District	8.326	-4.412	1
+Kouléa		CI	Montagnes	7.410	-7.399	1
+Kopčevec		HR	Zagreb County	45.804	16.213	1
+Košecké Podhradie		SK	Trenčín Region	48.973	18.306	1
+Konarak-e ‘Olyā		IR	Chaharmahal and Bakhtiari	31.799	51.149	1
+Kokkónion		GR	Peloponnese	37.971	22.780	1
+Konanmoukro		CI	Vallée du Bandama District	7.504	-5.410	1
+Kokhav Michael Sobell		IL	Southern District	31.628	34.669	1
+Koffi-Kouadiokro		CI	Lacs District	7.242	-4.499	1
+Kojetice		CZ	Central Bohemia	50.238	14.508	1
+Kondoubo		CI	Vallée du Bandama District	7.751	-5.152	1
+Kot Garewāl		IN	Punjab	31.152	75.840	1
+Kökez		TR	Adana	37.581	35.287	1
+Kökez	Koekez	TR	Adana	37.581	35.287	1
+Komarów-Osada		PL	Lublin	50.629	23.477	1
+Kozluca		TR	Burdur	37.493	30.133	1
+Kollbrunn / Kollbrunn (Dorfkern)		CH	Zurich	47.457	8.774	1
+Koukkuniemi		FI	Uusimaa	60.153	24.765	1
+Koklo Kouassikro		CI	Lacs District	7.380	-4.931	1
+Korobchyne		UA	Kirovohrad	48.765	31.493	1
+Kountiguisso		CI	Woroba	8.517	-7.373	1
+Korolëv Stan		BY	Minsk	53.986	27.798	1
+Kouadioagui		CI	Bas-Sassandra District	5.347	-6.629	1
+Koyunluca		TR	Şanlıurfa	36.823	39.343	1
+Kouadio-Kissikro		CI	Zanzan District	7.441	-3.022	1
+Kosyno		UA	Zakarpattia	48.513	22.793	1
+Kotlje		SI	Municipality of Ravne na Koroškem	46.521	14.987	1
+Kouassi-Périta		CI	Sassandra-Marahoue	6.936	-5.644	1
+Kouatoutou		CI	Zanzan District	7.714	-3.070	1
+Kowala		PL	Mazovia	51.325	21.070	1
+Kouakro		CI	Vallée du Bandama District	7.797	-4.832	1
+Kozłów		PL	Lesser Poland	50.484	20.025	1
+Kořenov		CZ	Liberec Region	50.759	15.365	1
+Kosy		UA	Odesa	47.679	29.498	1
+Kozyryany		UA	Chernivtsi	48.368	26.646	1
+Koš		SK	Trenčín Region	48.741	18.586	1
+Koïtan		CI	Zanzan District	9.600	-3.767	1
+Kolsko		PL	Lubusz	51.961	15.960	1
+Kostenki		RU	Voronezh Oblast	51.396	39.038	1
+Kołaczkowo		PL	Kujawsko-Pomorskie	53.034	17.784	1
+Koukouritié		CI	Vallée du Bandama District	7.816	-5.318	1
+Korisós		GR	West Macedonia	40.505	21.377	1
+Kolodeznoye		UA	Crimea	45.227	34.337	1
+Koprivnički Ivanec		HR	Koprivnica-Križevci	46.203	16.817	1
+Kouadiodongokro		CI	Zanzan District	7.400	-3.033	1
+Kosi		HR	Primorje-Gorski Kotar	45.395	14.375	1
+Kobyła		PL	Silesia	50.092	18.304	1
+Kostryna		UA	Zakarpattia	48.942	22.593	1
+Kontovázaina		GR	Peloponnese	37.797	21.900	1
+Koumbara		CI	Woroba	8.730	-7.034	1
+Körküler		TR	Isparta	38.396	31.048	1
+Körküler	Koerkueler	TR	Isparta	38.396	31.048	1
+Kocahıdır		TR	Edirne	40.808	26.404	1
+Kosta		SE	Kronoberg	56.843	15.396	1
+Koloveč		CZ	Plzeň Region	49.487	13.109	1
+Koyuntepe		TR	Edirne	40.767	26.346	1
+Kose-Uuemõisa		EE	Harjumaa	59.200	25.105	1
+Kostiantynopil		UA	Donetsk	48.001	37.040	1
+Kozłów		PL	Silesia	50.307	18.564	1
+Kondéhinou		CI	Vallée du Bandama District	7.674	-5.245	1
+Koondrook		AU	Victoria	-35.632	144.125	1
+Kopidougou		CI	Goh-Djiboua	5.551	-5.519	1
+Kord-e Shūl		IR	Fars	30.183	53.192	1
+Kostelec u Holešova		CZ	Zlín	49.375	17.512	1
+Kowale		PL	Opole Voivodeship	51.080	18.474	1
+Kochubeivka		UA	Poltava	49.234	34.489	1
+Kochubeivka		UA	Poltava	49.753	35.117	1
+Komisarivka		UA	Dnipropetrovsk	48.462	33.798	1
+Kounouman		CI	Savanes District	9.419	-6.362	1
+Koşuboğazı		TR	Bursa Province	40.050	28.250	1
+Kowanyama		AU	Queensland	-15.474	141.746	1
+Korytná		CZ	Zlín	48.941	17.665	1
+Koongamia		AU	Western Australia	-31.907	116.042	1
+Korczyna		PL	Lesser Poland	49.712	21.251	1
+Korman		UA	Chernivtsi	48.565	27.168	1
+Koberovy		CZ	Liberec Region	50.625	15.228	1
+Korondougou		CI	Denguélé District	9.321	-7.628	1
+Kozolupy		CZ	Plzeň Region	49.764	13.252	1
+Kohui		CI	Zanzan District	8.408	-3.153	1
+Kolū Deh		IR	Māzandarān	36.554	52.305	1
+Kounice		CZ	Central Bohemia	50.108	14.856	1
+Kogbala		CI	Savanes District	9.103	-5.511	1
+Köhlen		DE	Lower Saxony	53.541	8.875	1
+Köhlen	Koehlen	DE	Lower Saxony	53.541	8.875	1
+Kolonshchyna		UA	Kyiv Oblast	50.452	29.948	1
+Komin		HR	Dubrovnik-Neretva	43.041	17.537	1
+Koronani		CI	Savanes District	10.393	-5.632	1
+Kötschlitz		DE	Saxony-Anhalt	51.355	12.171	1
+Kötschlitz	Koetschlitz	DE	Saxony-Anhalt	51.355	12.171	1
+Kofila		CI	Vallée du Bandama District	8.377	-4.595	1
+Kouadjo Ndrikro		CI	Lacs District	7.418	-4.666	1
+Kostolná pri Dunaji		SK	Bratislava Region	48.185	17.436	1
+Kouadio-Kouassikro		CI	Lagunes District	5.704	-3.423	1
+Kocabaş		TR	Denizli	37.812	29.330	1
+Kongoti		CI	Vallée du Bandama District	7.989	-5.408	1
+Kokkári		GR	North Aegean	37.779	26.892	1
+Kouassikro		CI	Lacs District	7.547	-3.957	1
+Kolā Sar		IR	Ardabil Province	38.343	48.538	1
+Komarove		UA	Volyn	51.168	25.760	1
+Koldenbüttel		DE	Schleswig-Holstein	54.383	9.067	1
+Kolová		CZ	Carlsbad Region	50.187	12.903	1
+Konursu		TR	Bayburt Province	40.394	40.254	1
+Kostychi		UA	Mykolaiv	47.289	32.224	1
+Kouyabli		CI	Montagnes	6.540	-8.414	1
+Kómara		GR	East Macedonia and Thrace	41.594	26.229	1
+Kocagür		TR	Aydın	37.840	27.906	1
+Kocagür	Kocaguer	TR	Aydın	37.840	27.906	1
+Kopanáki		GR	Peloponnese	37.289	21.819	1
+Kotvrdovice		CZ	South Moravian	49.355	16.784	1
+Konjšćina		HR	Krapina-Zagorje	46.052	16.173	1
+Konstantinovy Lázně		CZ	Plzeň Region	49.881	12.978	1
+Korniivka		UA	Zaporizhzhia	47.079	34.617	1
+Kollerschlag		AT	Upper Austria	48.605	13.841	1
+Koliadivka		UA	Luhansk	49.083	39.195	1
+Kostomlaty pod Milešovkou		CZ	Ústí nad Labem Region	50.560	13.873	1
+Kolet		IR	Māzandarān	36.675	53.383	1
+Koçyayla		TR	Erzurum	39.510	41.400	1
+Kopytkowo		PL	Pomerania	53.737	18.649	1
+Kouakro-Bovouanso		CI	Zanzan District	7.843	-3.455	1
+Koziegłówki		PL	Silesia	50.587	19.184	1
+Kopys’		BY	Vitebsk	54.321	30.288	1
+Kościelec		PL	Greater Poland	52.174	18.571	1
+Kouakou Lékikro		CI	Lacs District	6.826	-4.599	1
+Korkana		CI	Savanes District	9.588	-5.011	1
+Kovalivka		UA	Poltava	50.022	34.057	1
+Koshary		UA	Odesa	46.966	30.168	1
+Kogenheim		FR	Grand Est	48.337	7.543	1
+Kokossou		CI	Lacs District	7.331	-3.658	1
+Kotou		CI	Savanes District	10.412	-6.354	1
+Kostochkovka		UA	Crimea	45.317	34.674	1
+Kouklia		CY	Pafos	34.710	32.573	1
+Kokorénou		CI	Vallée du Bandama District	7.553	-5.173	1
+Kotolte		MX	Chiapas	16.817	-92.554	1
+Kovali		UA	Poltava	50.256	32.951	1
+Körchow		DE	Mecklenburg-Vorpommern	53.444	11.062	1
+Körchow	Koerchow	DE	Mecklenburg-Vorpommern	53.444	11.062	1
+Kohfidisch		AT	Burgenland	47.175	16.357	1
+Korotou		CI	Woroba	9.033	-6.573	1
+Kostelany nad Moravou		CZ	Zlín	49.045	17.407	1
+Koufóvouno		GR	East Macedonia and Thrace	41.355	26.437	1
+Koashva		RU	Murmansk	67.656	34.082	1
+Kolia		CI	Savanes District	10.095	-6.130	1
+Komenda		SI	Komenda	46.205	14.538	1
+Komańcza		PL	Subcarpathia	49.339	22.062	1
+Kontinkangas		FI	North Ostrobothnia	65.007	25.522	1
+Korgen		NO	Nordland	66.077	13.822	1
+Korpo		FI	Southwest Finland	60.164	21.562	1
+Košolná		SK	Trnava Region	48.425	17.465	1
+Konopiště		CZ	Central Bohemia	49.783	14.660	1
+Konārjū		IR	Hormozgan	26.741	57.105	1
+Korito		MK	Gostivar	41.806	21.027	1
+Korobchicy		BY	Grodnenskaya	53.612	23.748	1
+Kosoř		CZ	Central Bohemia	49.987	14.327	1
+Konan Lékikro		CI	Lacs District	6.901	-4.629	1
+Kora-Akissikro		CI	Lacs District	7.491	-4.503	1
+Kozluyazı		TR	Gaziantep	37.192	37.508	1
+Konéla		CI	Denguélé District	10.296	-7.611	1
+Kozłów Biskupi		PL	Mazovia	52.192	20.192	1
+Kožušany-Tážaly		CZ	Olomouc Region	49.536	17.254	1
+Köhn		DE	Schleswig-Holstein	54.344	10.456	1
+Kobyly		SK	Prešov Region	49.215	21.298	1
+Kongodian		CI	Vallée du Bandama District	8.300	-4.500	1
+Kokshi		RU	Altai Krai	52.382	85.537	1
+Koolewong		AU	New South Wales	-33.465	151.316	1
+Kolsassberg		AT	Tyrol	47.282	11.653	1
+Kojčinovac		BA	Srpska	44.690	19.239	1
+Kongora		BA	Federation of B&H	43.366	17.352	1
+Kolomiytsi		UA	Dnipropetrovsk	47.965	36.345	1
+Konanblékro		CI	Vallée du Bandama District	7.874	-5.156	1
+Kornatka		PL	Lesser Poland	49.851	20.085	1
+Korytnica		PL	Świętokrzyskie	50.658	20.515	1
+Konary		PL	Lesser Poland	49.945	19.922	1
+Kondrat’yevo		RU	Leningradskaya Oblast'	60.630	28.165	1
+Kobbegem		BE	Flanders	50.908	4.253	1
+Korovai		UA	Poltava	50.156	32.347	1
+Kovrai		UA	Cherkasy	49.812	31.934	1
+Kolham		NL	Groningen	53.182	6.744	1
+Koko		CI	Lagunes District	5.255	-4.395	1
+Konédougou		CI	Montagnes	6.800	-7.093	1
+Komyshuvate		UA	Donetsk	47.086	37.169	1
+Kogona		CI	Denguélé District	9.619	-7.920	1
+Kononivka		UA	Cherkasy	50.192	32.090	1
+Konopnica		PL	Łódź Voivodeship	51.354	18.824	1
+Kostyantynivka		UA	Mykolaiv	47.095	31.919	1
+Kognonkaha		CI	Savanes District	8.973	-6.120	1
+Kostelec		CZ	Vysocina	49.361	15.491	1
+Kollafjørður		FO	Streymoy	62.112	-6.911	1
+Konti Kunda Niji		GM	North Bank	13.567	-15.783	1
+Kostomłoty		PL	Lower Silesia	51.046	16.611	1
+Koszyce		PL	Lesser Poland	50.170	20.579	1
+Kobylnice		CZ	South Moravian	49.138	16.732	1
+Kozluören		TR	Bursa Province	40.126	29.353	1
+Kozluören	Kozluoeren	TR	Bursa Province	40.126	29.353	1
+Köttmannsdorf		AT	Carinthia	46.561	14.234	1
+Köttmannsdorf	Koettmannsdorf	AT	Carinthia	46.561	14.234	1
+Kolešovice		CZ	Central Bohemia	50.140	13.610	1
+Korbeek-Dijle		BE	Flanders	50.838	4.638	1
+Komatke		US	Arizona	33.314	-112.170	1
+Kondratowice		PL	Lower Silesia	50.773	16.935	1
+Kozłówka		PL	Lublin	51.449	22.497	1
+Kouadro Gbangakro		CI	Lacs District	7.445	-4.985	1
+Kocmyrzów		PL	Lesser Poland	50.130	20.132	1
+Kooigem		BE	Flanders	50.740	3.332	1
+Koskullskulle		SE	Norrbotten	67.183	20.750	1
+Koyunpınarı		TR	Ardahan	41.242	42.782	1
+Königerode		DE	Saxony-Anhalt	51.602	11.202	1
+Königerode	Koenigerode	DE	Saxony-Anhalt	51.602	11.202	1
+Kolomatske		UA	Poltava	49.609	34.768	1
+Konuklu		TR	Aydın	37.882	27.851	1
+Kouabo		CI	Vallée du Bandama District	7.506	-4.943	1
+Konogo		CI	Woroba	8.533	-6.936	1
+Kotokoun		CI	Vallée du Bandama District	8.168	-4.416	1
+Koumala		AU	Queensland	-21.617	149.250	1
+Kovilovo		RS	Central Serbia	44.908	20.423	1
+Kolbsheim		FR	Grand Est	48.561	7.590	1
+Kouassikouma		CI	Zanzan District	8.049	-3.099	1
+Kouadi Prikro		CI	Vallée du Bandama District	7.440	-5.120	1
+Kordī Kolā		IR	Māzandarān	36.638	51.480	1
+Kömürtaş		TR	Diyarbakır Province	38.230	39.798	1
+Kömürtaş	Koemuertas	TR	Diyarbakır Province	38.230	39.798	1
+Kondratyevo		UA	Crimea	45.631	34.474	1
+Kooyong		AU	Victoria	-37.950	145.050	1
+Kopynivtsi		UA	Zakarpattia	48.543	22.640	1
+Kömpöc		HU	Bács-Kiskun	46.464	19.867	1
+Kömpöc	Koempoec	HU	Bács-Kiskun	46.464	19.867	1
+Kobiele Wielkie		PL	Łódź Voivodeship	51.038	19.623	1
+Kolonaki		GR	Attica	37.979	23.741	1
+Kosorowice		PL	Opole Voivodeship	50.571	18.046	1
+Kožino		HR	Zadar	44.171	15.196	1
+Konankro		CI	Vallée du Bandama District	7.388	-5.338	1
+Kozçeşme		TR	Canakkale	40.266	27.031	1
+Kongofon		CI	Lagunes District	5.481	-3.851	1
+Kobenz		AT	Styria	47.250	14.850	1
+Kohka		IN	Madhya Pradesh	21.714	79.362	1
+Kolo		CI	Vallée du Bandama District	8.679	-4.772	1
+Kooyong		AU	Victoria	-37.843	145.036	1
+Konken		DE	Rheinland-Pfalz	49.509	7.354	1
+Kostelec		CZ	South Moravian	49.027	17.153	1
+Kouakou Kouadjokro		CI	Vallée du Bandama District	7.556	-4.686	1
+Koruyaka		TR	Isparta	38.144	31.224	1
+Kodogodji		CI	Lagunes District	5.424	-4.599	1
+Kostivere		EE	Harjumaa	59.427	25.097	1
+Kootenai		US	Idaho	48.310	-116.514	1
+Korlingen		DE	Rheinland-Pfalz	49.727	6.725	1
+Kovor		SI	Municipality of Tržič	46.350	14.283	1
+Kolíri		GR	West Greece	37.685	21.474	1
+Koçaklı		TR	Batman	38.075	41.342	1
+Kouadiokro		CI	Zanzan District	7.682	-3.495	1
+Kord-e Soflá		IR	Isfahan	32.896	50.787	1
+Kovyl’noye		UA	Crimea	45.690	33.528	1
+Kodo		CI	Zanzan District	9.692	-3.288	1
+Komořany		CZ	South Moravian	49.216	16.907	1
+Kovali		UA	Poltava	49.817	33.449	1
+Königsdorf		AT	Burgenland	47.002	16.168	1
+Königsdorf	Koenigsdorf	AT	Burgenland	47.002	16.168	1
+Kobylany		PL	Lesser Poland	50.150	19.761	1
+Koutsourás		GR	Crete	35.033	25.947	1
+Kouroukoro		CI	Woroba	7.949	-6.423	1
+Konaklı		TR	Hatay	36.806	36.285	1
+Kołczewo		PL	West Pomerania	53.965	14.616	1
+Kórnica		PL	Opole Voivodeship	50.404	17.906	1
+Kouadiokro		CI	Vallée du Bandama District	7.753	-5.402	1
+Koffi Yaokro		CI	Lacs District	7.470	-4.455	1
+Konakpınar		TR	Siirt	37.924	41.632	1
+Kopanka		PL	Lesser Poland	49.983	19.793	1
+Koritna		HR	County of Osijek-Baranja	45.384	18.566	1
+Kouanzra		CI	Sassandra-Marahoue	7.217	-6.177	1
+Koulomia		CI	Vallée du Bandama District	8.044	-4.186	1
+Koguinan		CI	Lacs District	6.677	-4.571	1
+Korte		SI	Municipality of Izola	45.491	13.671	1
+Konjīneh		IR	Hamadan Province	34.792	48.630	1
+Korczew		PL	Mazovia	52.353	22.613	1
+Korytne		UA	Odesa	47.992	29.690	1
+Kostomłoty		PL	Lublin	51.976	23.656	1
+Königsbrunn im Weinviertel		AT	Lower Austria	48.348	16.409	1
+Königsbrunn im Weinviertel	Koenigsbrunn im Weinviertel	AT	Lower Austria	48.348	16.409	1
+Kodiéna		CI	Zanzan District	7.083	-3.052	1
+Kołaczkowo		PL	Greater Poland	52.217	17.624	1
+Košetice		CZ	Vysocina	49.558	15.116	1
+Kosakowo		PL	Pomerania	54.589	18.485	1
+Kozubszczyzna		PL	Lublin	51.223	22.427	1
+Kornowac		PL	Silesia	50.072	18.328	1
+Korouhev		CZ	Pardubice Region	49.671	16.246	1
+Korytnica		PL	Mazovia	52.414	21.849	1
+Kozłów		PL	Świętokrzyskie	50.827	20.161	1
+Koçyiğit		TR	Mardin	37.280	40.223	1
+Kossandougou		CI	Lacs District	7.714	-4.175	1
+Kolokynthoú		GR	West Macedonia	40.505	21.211	1
+Kókkinon		GR	Central Greece	38.475	23.239	1
+Kocayaka		TR	Denizli	38.250	29.655	1
+Komméno		GR	Epirus	39.047	21.032	1
+Koppel		US	Pennsylvania	40.834	-80.322	1
+Kostelní Lhota		CZ	Central Bohemia	50.129	15.024	1
+Kožlí		CZ	Vysocina	49.670	15.253	1
+Kolomytsi		UA	Cherkasy	50.071	32.176	1
+Konopnica		PL	Lublin	51.228	22.461	1
+Kolšov		CZ	Olomouc Region	49.903	16.947	1
+Kord-e ‘Olyā		IR	Isfahan	32.915	50.757	1
+Kochanovce		SK	Prešov Region	48.953	21.942	1
+Köseler		TR	Adıyaman Province	37.700	38.625	1
+Köseler	Koeseler	TR	Adıyaman Province	37.700	38.625	1
+Koumabo		CI	Vallée du Bandama District	7.605	-5.408	1
+Kozubivka		UA	Mykolaiv	47.541	31.146	1
+Kompítsion		GR	Ionian Islands	39.605	19.867	1
+Korédidia		CI	Sassandra-Marahoue	6.515	-6.599	1
+Kouamébonikro		CI	Zanzan District	7.711	-3.366	1
+Korsberga		SE	Jönköping	57.302	15.125	1
+Kovanice		CZ	Central Bohemia	50.169	15.071	1
+Koprucu		TR	Artvin	41.471	41.559	1
+Koçköy		TR	Kars Province	40.865	43.516	1
+Koçköy	Kockoey	TR	Kars Province	40.865	43.516	1
+Kozatske		UA	Odesa	47.225	29.705	1
+Koberg		DE	Schleswig-Holstein	53.634	10.524	1
+Kofūd Mozhdeh		IR	Gilan Province	37.412	49.130	1
+Kobeřice u Brna		CZ	South Moravian	49.087	16.883	1
+Kodrąb		PL	Łódź Voivodeship	51.100	19.629	1
+Kostarowce		PL	Subcarpathia	49.586	22.114	1
+Kösetarla		TR	Batman	37.889	41.199	1
+Kösetarla	Koesetarla	TR	Batman	37.889	41.199	1
+Kouaminakro		CI	Lacs District	7.785	-4.390	1
+Kopačin Dol		MK	Zhelino	41.959	21.139	1
+Köyceğiz		TR	Şırnak	37.179	41.878	1
+Köyceğiz	Koeycegiz	TR	Şırnak	37.179	41.878	1
+Kocalar		TR	Mardin	37.266	40.643	1
+Kouassi Golikro		CI	Vallée du Bandama District	7.760	-5.194	1
+Kobylanka		PL	West Pomerania	53.345	14.871	1
+Kong Thum		KH	Ratanakiri	13.676	107.323	1
+Kopuzlu		TR	Diyarbakır Province	37.953	40.959	1
+Korakovoúni		GR	Peloponnese	37.350	22.747	1
+Kodianikro		CI	Lacs District	6.986	-4.408	1
+Kollmitzberg		AT	Lower Austria	48.178	14.865	1
+Kösedere		TR	Canakkale	39.627	26.183	1
+Kösedere	Koesedere	TR	Canakkale	39.627	26.183	1
+Koçlu		TR	Gaziantep	37.307	37.428	1
+Korūzhadeh		IR	Razavi Khorasan	36.697	57.450	1
+Kolm-e Bālā		IR	Ilam Province	33.358	46.914	1
+Konin Żagański		PL	Lubusz	51.546	15.197	1
+Kouassi Kokro		CI	Vallée du Bandama District	7.381	-5.384	1
+Kol’tsovo		UA	Crimea	45.328	33.450	1
+Kopingué		CI	Zanzan District	8.947	-3.182	1
+Koroviy Yar		UA	Donetsk	49.155	37.629	1
+Kostanjevica na Krki		SI	Municipality of Kostanjevica na Krki	45.846	15.420	1
+Končanica		HR	Bjelovar-Bilogora	45.636	17.166	1
+Korytnica		PL	Greater Poland	51.770	17.710	1
+Korlokaha		CI	Vallée du Bandama District	9.107	-5.252	1
+Kové		KM	Grande Comore	-11.876	43.472	1
+Košice		CZ	South Bohemian Region	49.325	14.751	1
+Konakbeyi		TR	Ağrı	39.147	42.862	1
+Kosagi		CI	Woroba	8.215	-8.099	1
+Kosuge		JP	Yamanashi	35.760	138.940	1
+Kosin		PL	Lublin	50.818	21.914	1
+Kościelec		PL	Kujawsko-Pomorskie	52.793	18.159	1
+Kovalovice		CZ	South Moravian	49.205	16.819	1
+Koválov		SK	Trnava Region	48.704	17.282	1
+Konyatyn		UA	Chernivtsi	48.042	24.938	1
+Koclířov		CZ	Pardubice Region	49.766	16.540	1
+Koppom		SE	Värmland	59.703	12.154	1
+Kortaş		TR	Diyarbakır Province	38.304	39.656	1
+Kostolná-Záriečie		SK	Trenčín Region	48.877	17.969	1
+Kouassi Nguessankro		CI	Lacs District	7.064	-4.851	1
+Koningbélo		CI	Woroba	8.991	-7.882	1
+Konárovice		CZ	Central Bohemia	50.041	15.284	1
+Kohara		CI	Vallée du Bandama District	8.148	-5.022	1
+Kouakou Krémékro		CI	Vallée du Bandama District	7.989	-5.292	1
+Kollow		DE	Schleswig-Holstein	53.464	10.461	1
+Komarovka		UA	Crimea	45.358	34.158	1
+Komisarivka		UA	Mykolaiv	47.024	31.309	1
+Korczowe		PL	Subcarpathia	49.956	23.080	1
+Kofi Kofikro		CI	Vallée du Bandama District	7.646	-4.853	1
+Kouéro		CI	Zanzan District	9.785	-3.458	1
+Koprivnica		SK	Prešov Region	49.157	21.394	1
+Kopstal		LU	Capellen	49.664	6.073	1
+Kouadio-Tanoukro		CI	Vallée du Bandama District	7.527	-5.075	1
+Kouadiokro		CI	Vallée du Bandama District	7.945	-5.435	1
+Kouadjo Miankro		CI	Vallée du Bandama District	7.756	-5.012	1
+Kouassiblédiékro		CI	Vallée du Bandama District	7.452	-5.098	1
+Kouakou Oussoukro		CI	Vallée du Bandama District	7.516	-5.095	1
+Kobenagalé		CI	Zanzan District	8.040	-3.870	1
+Kondoukro		CI	Vallée du Bandama District	7.461	-5.067	1
+Komen		SI	Municipality of Komen	45.816	13.748	1
+Koldingen		DE	Lower Saxony	52.273	9.796	1
+Korija		HR	Virovitica-Podravina	45.853	17.330	1
+Konchanskoye-Suvorovskoye		RU	Novgorod Oblast	58.656	34.069	1
+Koyuncular		TR	Aydın	37.655	28.416	1
+Komsomol’skoye		UA	Crimea	45.776	34.395	1
+Kouamé Yaokro		CI	Vallée du Bandama District	7.694	-5.217	1
+Korogola		CI	Savanes District	9.206	-4.820	1
+Kotzen		DE	Brandenburg	52.640	12.517	1
+Kona		CI	Denguélé District	8.865	-7.416	1
+Kourbini		CI	Zanzan District	9.263	-2.861	1
+Kolenovo		RU	Yaroslavl Oblast	56.954	39.192	1
+Kongoué Kouadjokro		CI	Lacs District	7.028	-4.843	1
+Kostel		SI	Municipality of Kostel	45.508	14.909	1
+Königseggwald		DE	Baden-Wurttemberg	47.933	9.417	1
+Kolo		CI	Savanes District	9.302	-5.545	1
+Komchén		MX	Campeche	19.594	-89.852	1
+Kouamé-Dari		CI	Zanzan District	7.671	-2.928	1
+Kozatske		UA	Odesa	47.994	29.647	1
+Kördorf		DE	Rheinland-Pfalz	50.287	7.921	1
+Kozje		SI	Municipality of Kozje	46.073	15.560	1
+Kōri		JP	Shimane	36.014	133.041	1
+Kogwéna		CI	Denguélé District	9.501	-7.974	1
+Koçaklar		TR	Ağrı	39.232	42.702	1
+Kouami-Kofikro		CI	Lacs District	7.524	-4.021	1
+Konovka		UA	Chernivtsi	48.509	26.720	1
+Korteraar		NL	South Holland	52.173	4.732	1
+Koshove		UA	Zaporizhzhia	46.718	34.803	1
+Koçkaya		TR	Erzurum	40.394	41.962	1
+Koi Kouassikro		CI	Lacs District	6.976	-5.045	1
+Kovačić		HR	Šibenik-Knin	44.048	16.224	1
+Košarovce		SK	Prešov Region	49.042	21.781	1
+Königsborn		DE	Saxony-Anhalt	52.138	11.754	1
+Königsborn	Koenigsborn	DE	Saxony-Anhalt	52.138	11.754	1
+Königsmoor		DE	Lower Saxony	53.226	9.680	1
+Kotlik		US	Alaska	63.033	-163.556	1
+Konradsheim		AT	Lower Austria	47.950	14.717	1
+Kogel		DE	Mecklenburg-Vorpommern	53.498	10.950	1
+Königsfeld		DE	Rheinland-Pfalz	50.498	7.177	1
+Königsfeld	Koenigsfeld	DE	Rheinland-Pfalz	50.498	7.177	1
+Koyunyurdu		TR	Kars Province	40.413	42.916	1
+Kozojedy		CZ	Plzeň Region	49.931	13.542	1
+Koumabo		CI	Vallée du Bandama District	7.523	-5.061	1
+Kozlu		TR	Batman	37.637	41.369	1
+Kokhanivka		UA	Odesa	47.613	30.016	1
+Kopperston		US	West Virginia	37.748	-81.570	1
+Kozarac		HR	County of Osijek-Baranja	45.719	18.676	1
+Kocayer		TR	Mersin	36.879	34.319	1
+Kokoyakro		CI	Zanzan District	7.687	-3.495	1
+Kongokro		CI	Vallée du Bandama District	7.951	-5.403	1
+Kowale		PL	Silesia	49.826	18.840	1
+Koah		AU	Queensland	-16.886	145.552	1
+Koštice		CZ	Ústí nad Labem Region	50.403	13.942	1
+Kooskia		US	Idaho	46.145	-115.978	1
+Koçtepe		TR	Şırnak	37.543	41.866	1
+Kocaeli		TR	Balıkesir	39.625	27.511	1
+Kohneh Dūn		IR	Māzandarān	36.525	52.413	1
+Kozjak nad Pesnico		SI	Municipality of Kungota	46.610	15.634	1
+Kodia-Essékro		CI	Lacs District	7.348	-4.319	1
+Kościelec		PL	Greater Poland	51.908	18.215	1
+Korucu		TR	Elazığ	38.590	39.518	1
+Kolosnykove		UA	Donetsk	48.051	38.056	1
+Konizbaltë		AL	Berat County	40.751	19.862	1
+Kokotikro		CI	Vallée du Bandama District	7.959	-5.415	1
+Koffi Sébrégbékro		CI	Lacs District	7.490	-3.703	1
+Königsberg		AT	Lower Austria	47.581	16.132	1
+Königsberg	Koenigsberg	AT	Lower Austria	47.581	16.132	1
+Kovalivka		UA	Cherkasy	50.171	32.058	1
+Konovalivka		UA	Poltava	49.201	34.795	1
+Kolno		PL	Warmia-Masuria	53.997	20.995	1
+Koshelivka		UA	Zhytomyr Oblast	50.544	28.283	1
+Koubikro		CI	Lacs District	6.932	-4.638	1
+Kopfing im Innkreis		AT	Upper Austria	48.440	13.658	1
+Kobeliachok		UA	Poltava	49.067	33.800	1
+Kozlar		TR	Denizli	37.251	29.010	1
+Kolbu		NO	Innlandet	60.650	10.745	1
+Kokkínion		GR	Ionian Islands	39.609	19.815	1
+Kothvogel		AT	Styria	46.878	15.247	1
+Komorno		PL	Opole Voivodeship	50.357	18.075	1
+Kouyafla		CI	Sassandra-Marahoue	7.486	-6.213	1
+Kow’īk		IR	Hormozgan	25.794	57.777	1
+Košnica pri Celju		SI	Urban Municipality of Celje	46.217	15.233	1
+Kosmirá		GR	Epirus	39.592	20.805	1
+Koumingékaha		CI	Savanes District	9.440	-5.513	1
+Köprübaşı Mahallesi		TR	Kars Province	40.467	42.803	1
+Köprübaşı Mahallesi	Koepruebasi Mahallesi	TR	Kars Province	40.467	42.803	1
+Kostanje		HR	Split-Dalmatia	43.441	16.833	1
+Koškovce		SK	Prešov Region	49.047	21.955	1
+Kõrveküla		EE	Tartu	58.424	26.782	1
+Kõrveküla	Korvekuela	EE	Tartu	58.424	26.782	1
+Koneck		PL	Kujawsko-Pomorskie	52.783	18.719	1
+Kongwékoro		CI	Woroba	8.312	-7.869	1
+Kouamé-Boussikro		CI	Lacs District	7.484	-4.015	1
+Kouassikrokouri		CI	Lacs District	7.564	-3.919	1
+Körsu		TR	Mardin	37.006	40.299	1
+Körsu	Koersu	TR	Mardin	37.006	40.299	1
+Kozubivka		UA	Poltava	49.723	33.182	1
+Kondo-Koffikro		CI	Lacs District	6.990	-4.447	1
+Koutsounári		GR	Crete	35.015	25.829	1
+Kork-e ‘Olyā		IR	Kerman	29.156	58.489	1
+Kozojídky		CZ	South Moravian	48.919	17.400	1
+Kořenice		CZ	Central Bohemia	49.977	15.141	1
+Königshütte		DE	Saxony-Anhalt	51.743	10.765	1
+Königshütte	Koenigshuette	DE	Saxony-Anhalt	51.743	10.765	1
+Kouassibilédougou		CI	Zanzan District	7.736	-3.727	1
+Kovačevac		HR	Brod-Posavina	45.266	17.352	1
+Kočí		CZ	Pardubice Region	49.947	15.856	1
+Kouakoublékro		CI	Vallée du Bandama District	7.689	-5.308	1
+Kocagür		TR	Canakkale	40.355	27.185	1
+Kocagür	Kocaguer	TR	Canakkale	40.355	27.185	1
+Koleč		CZ	Central Bohemia	50.199	14.223	1
+Koriani		CI	Denguélé District	10.057	-7.742	1
+Korenita		BA	Srpska	44.755	18.948	1
+Kovača Vas		SI	Municipality of Slovenska Bistrica	46.411	15.559	1
+Kopte		MX	Yucatán	21.055	-89.231	1
+Kolovai		TO	Tongatapu	-21.101	-175.338	1
+Komsyenichy		BY	Mogilev	54.150	29.879	1
+Kourtési		GR	West Greece	37.978	21.320	1
+Kocareis		TR	Bartın	41.651	32.305	1
+Komāyestān		IR	Razavi Khorasan	36.684	57.338	1
+Koyungüden		TR	Diyarbakır Province	38.074	40.362	1
+Koyungüden	Koyungueden	TR	Diyarbakır Province	38.074	40.362	1
+Kolokpo		CI	Savanes District	9.751	-5.988	1
+Koflandé		CI	Zanzan District	9.089	-3.155	1
+Komňa		CZ	Zlín	48.994	17.801	1
+Kose		EE	Võrumaa	57.813	27.037	1
+Kouffouo		CI	Zanzan District	8.025	-2.952	1
+Koosa		EE	Tartu	58.520	27.074	1
+Kostelec		CZ	Plzeň Region	49.674	13.026	1
+Kouébo-Kan		CI	Vallée du Bandama District	7.481	-5.575	1
+Koblékro		CI	Vallée du Bandama District	7.703	-4.924	1
+Korniivka		UA	Poltava	50.090	32.446	1
+Kozina		SI	Municipality of Hrpelje–Kozina	45.610	13.936	1
+Kobilje		SI	Municipality of Kobilje	46.685	16.394	1
+Kozyrshchyna		UA	Dnipropetrovsk	49.029	35.296	1
+Koffi Ahoussoukro		CI	Lacs District	6.732	-4.628	1
+Korokobango		CI	Zanzan District	7.666	-3.134	1
+Kościelec		PL	Lesser Poland	50.201	20.391	1
+Kolon		CI	Woroba	8.268	-7.217	1
+Kompotádes		GR	Central Greece	38.868	22.348	1
+Korpilombolo		SE	Norrbotten	66.852	23.055	1
+Königsheim		DE	Baden-Wurttemberg	48.100	8.867	1
+Konan-Tchimoukro		CI	Lacs District	7.020	-4.745	1
+Kostry		PL	Lublin	51.696	22.915	1
+Kouloumitan		CI	Zanzan District	9.619	-4.208	1
+Kobilić		HR	Zagreb County	45.732	16.101	1
+Korovi		BA	Srpska	45.070	17.766	1
+Korsunivka		UA	Poltava	50.248	33.499	1
+Korswandt		DE	Mecklenburg-Vorpommern	53.920	14.161	1
+Kocurany		SK	Trenčín Region	48.772	18.544	1
+Koboldo		RU	Amur Oblast	52.964	132.731	1
+Kokkinopilós		GR	Thessaly	40.096	22.253	1
+Korycin		PL	Podlasie	53.445	23.091	1
+Königsmark		DE	Saxony-Anhalt	52.800	11.842	1
+Königsmark	Koenigsmark	DE	Saxony-Anhalt	52.800	11.842	1
+Komyshuvakha		UA	Donetsk	48.641	37.453	1
+Koúmani		GR	West Greece	37.791	21.754	1
+Kolomyichykha		UA	Luhansk	49.448	37.972	1
+Kolālū		IR	Ardabil Province	38.330	48.514	1
+Kontakaíika		GR	North Aegean	37.802	26.745	1
+Koçhisar		TR	Afyonkarahisar Province	38.460	30.196	1
+Kozojedy		CZ	Central Bohemia	49.997	14.814	1
+Kolomban		SI	Urban Municipality of Koper	45.590	13.747	1
+Konarzyny		PL	Pomerania	53.823	17.379	1
+Konoplivtsi		UA	Zakarpattia	48.443	22.762	1
+Kobylnica		PL	Mazovia	51.646	21.577	1
+Kouamé-Bonou		CI	Lacs District	6.676	-5.122	1
+Kocbeře		CZ	Hradec Králové Region	50.454	15.859	1
+Komptendorf		DE	Brandenburg	51.685	14.473	1
+Korákou		CY	Nicosia	35.041	32.887	1
+Kötek		TR	Kars Province	40.218	43.002	1
+Kötek	Koetek	TR	Kars Province	40.218	43.002	1
+Koparan		TR	Ankara	39.727	32.668	1
+Köppling		AT	Styria	47.009	15.245	1
+Köppling	Koeppling	AT	Styria	47.009	15.245	1
+Kouakoutankrou		CI	Zanzan District	7.494	-3.000	1
+Kostelní Hlavno		CZ	Central Bohemia	50.257	14.699	1
+Koubi		CI	Sassandra-Marahoue	7.034	-5.636	1
+Kozlivshchyna		UA	Poltava	49.779	34.750	1
+Kœtzingue		FR	Grand Est	47.650	7.383	1
+Kochkuvate		UA	Odesa	45.803	29.876	1
+Komniná		GR	West Macedonia	40.591	21.777	1
+Kostkowice		PL	Silesia	49.795	18.701	1
+Kodisjoki		FI	Satakunta	61.029	21.700	1
+Konzié		CI	Zanzan District	9.469	-3.398	1
+Kouadio-Amanikro		CI	Lacs District	7.687	-4.353	1
+Komién Kouassikro		CI	Lacs District	6.727	-4.848	1
+Konstantía		GR	Central Macedonia	40.999	22.174	1
+Kortebo		SE	Jönköping	57.817	14.150	1
+Kouakou Ebinikro		CI	Lacs District	7.004	-4.748	1
+Koverdyna Balka		UA	Poltava	49.949	34.099	1
+Kocaköy		TR	Bartın	41.694	32.479	1
+Kocaköy	Kocakoey	TR	Bartın	41.694	32.479	1
+Körbelitz		DE	Saxony-Anhalt	52.181	11.783	1
+Körbelitz	Koerbelitz	DE	Saxony-Anhalt	52.181	11.783	1
+Kommerzijl		NL	Groningen	53.287	6.325	1
+Kostrynska Roztoka		UA	Zakarpattia	48.932	22.628	1
+Korbußen		DE	Thuringia	50.890	12.172	1
+Kouami Konlankro		CI	Lacs District	7.471	-4.790	1
+Kolodeznoye		UA	Crimea	45.022	33.832	1
+Konary		PL	Lower Silesia	51.041	16.391	1
+Kornhorn		NL	Groningen	53.182	6.243	1
+Kozachi Laheri		UA	Kherson	46.943	34.048	1
+Kočín-Lančár		SK	Trnava Region	48.595	17.651	1
+Komendantivka		UA	Poltava	49.065	33.867	1
+Kovtuny		UA	Cherkasy	49.760	32.065	1
+Kollig		DE	Rheinland-Pfalz	50.267	7.283	0
+Koçali		TR	Adıyaman Province	37.923	38.258	0
+Koppl		AT	Salzburg	47.808	13.156	0
+Kospoda		DE	Thuringia	50.719	11.740	0
+Kołbaskowo		PL	West Pomerania	53.336	14.438	0
+Kollweiler		DE	Rheinland-Pfalz	49.517	7.583	0
+Kocierzew Południowy		PL	Łódź Voivodeship	52.217	20.018	0
+Kończyce		PL	Subcarpathia	50.426	22.154	0
+Kökar		AX	Ålands skärgård	59.921	20.909	0
+Kökar	Koekar	AX	Ålands skärgård	59.921	20.909	0
+Körborn		DE	Rheinland-Pfalz	49.567	7.367	0
+Kolan		HR	Zadar	44.494	14.961	0
+Köwerich		DE	Rheinland-Pfalz	49.833	6.883	0
+Kohlberg		AT	Styria	46.900	15.783	0
+Kommen		DE	Rheinland-Pfalz	49.883	7.133	0
+Köthel		DE	Schleswig-Holstein	53.610	10.508	0
+Köthel	Koethel	DE	Schleswig-Holstein	53.610	10.508	0
+Koloni		CY	Pafos	34.749	32.466	0
+Kotzenbüll		DE	Schleswig-Holstein	54.333	8.905	0
+Kohlschwarz		AT	Styria	47.117	15.117	0
+Kopp		DE	Rheinland-Pfalz	50.183	6.583	0
+Kottenborn		DE	Rheinland-Pfalz	50.350	6.900	0
+Kowiesy		PL	Łódź Voivodeship	51.889	20.419	0
+Kolverath		DE	Rheinland-Pfalz	50.267	6.967	0
+Ködderitzsch		DE	Thuringia	51.083	11.500	0
+Ködderitzsch	Koedderitzsch	DE	Thuringia	51.083	11.500	0
+Kötterichen		DE	Rheinland-Pfalz	50.240	6.984	0
+Koxhausen		DE	Rheinland-Pfalz	49.983	6.233	0
+Köprübaşı		TR	Samsun	41.048	35.517	0
+Köprübaşı	Koepruebasi	TR	Samsun	41.048	35.517	0
+Korweiler		DE	Rheinland-Pfalz	50.100	7.417	0
+Königsau		DE	Rheinland-Pfalz	49.850	7.483	0
+Königsau	Koenigsau	DE	Rheinland-Pfalz	49.850	7.483	0
+Kolkerheide		DE	Schleswig-Holstein	54.617	9.133	0
+Kollmoor		DE	Schleswig-Holstein	53.920	9.594	0
+Ko Chan		TH	Chon Buri	13.416	101.335	0
+Ko Chang		TH	Trat	12.104	102.352	0
+Ko Kha		TH	Lampang	18.192	99.394	0
+Ko Kut		TH	Trat	11.658	102.542	0
+Ko Pha Ngan		TH	Surat Thani	9.719	99.995	0
+Ko Si Chang		TH	Chon Buri	13.164	100.805	0
+Ko Yao		TH	Phang Nga	8.110	98.592	0
+Koa		ID	East Nusa Tenggara	-9.931	124.090	0
+Koah Thum		KH	Kandal	11.124	105.057	0
+Koana		ID	East Nusa Tenggara	-9.829	124.691	0
+Koanara		ID	East Nusa Tenggara	-8.748	121.852	0
+Koas Krala		KH	Battambang	12.756	103.255	0
+Koatas Lao		ID	East Java	-7.143	114.360	0
+Koba		ID	Bangka–Belitung Islands	-2.493	106.408	0
+Koblain		ID	East Nusa Tenggara	-10.168	123.477	0
+Kocakoç		TR	Tunceli	39.117	39.659	0
+Kocapınar		TR	Van	39.096	43.196	0
+Kocasinan		TR	Kayseri	38.750	35.471	0
+Kocatepe		TR	Mardin	37.229	40.161	0
+Koceljeva		RS	Central Serbia	44.474	19.812	0
+Kochkor		KG	Naryn Region	42.216	75.757	0
+Kochubeivka		UA	Kherson	47.496	33.211	0
+Kocēni		LV	Valmiera	57.521	25.338	0
+Kodovjat		AL	Elbasan County	40.806	20.251	0
+Kofu		JP	Yamanashi	35.698	138.588	0
+Koguna		NG	Kano State	12.381	8.457	0
+Kogŏnwon		KP	North Hamgyong	42.663	130.202	0
+Koja Besar		ID	East Nusa Tenggara	-8.488	122.395	0
+Kojagete		ID	East Nusa Tenggara	-8.690	122.188	0
+Kokagax		CN	Xinjiang	47.017	87.688	0
+Kokaj		AL	Kukës County	41.878	20.505	0
+Kokang		ID	East Nusa Tenggara	-8.616	122.685	0
+Kokar		ID	East Nusa Tenggara	-8.163	124.447	0
+Kokas Kota		ID	West Papua	-2.701	132.438	0
+Kokembang		ID	East Java	-6.952	113.649	0
+Kokkedal		DK	Capital Region	55.912	12.500	0
+Koko		NG	Delta	6.001	5.455	0
+Kokop		ID	East Java	-6.942	113.030	0
+Kolaka		ID	Southeast Sulawesi	-4.060	121.606	0
+Kolay		TR	Samsun	41.418	35.801	0
+Kolbano		ID	East Nusa Tenggara	-10.035	124.522	0
+Kolbotn		NO	Akershus	59.811	10.804	0
+Kole		UG	Northern Region	2.400	32.800	0
+Kolhua		ID	East Nusa Tenggara	-10.214	123.642	0
+Kolibali		ID	East Nusa Tenggara	-8.289	123.249	0
+Kolirerek		ID	East Nusa Tenggara	-8.445	123.472	0
+Kolky		UA	Volyn	51.101	25.667	0
+Kolla		ID	East Java	-6.883	115.349	0
+Kolla		ID	East Nusa Tenggara	-10.658	123.158	0
+Kolo		ID	East Nusa Tenggara	-9.744	124.583	0
+Kolo		ID	West Nusa Tenggara	-8.372	118.719	0
+Kolobolon		ID	East Nusa Tenggara	-10.803	123.135	0
+Kolodiazhne		UA	Volyn	51.181	24.798	0
+Kolomanu		ID	East Nusa Tenggara	-10.241	123.699	0
+Kolonjë		AL	Fier County	40.824	19.604	0
+Kolonodale		ID	Central Sulawesi	-1.982	121.336	0
+Kolor		ID	East Java	-7.106	113.617	0
+Kolsh		AL	Kukës County	42.078	20.342	0
+Kolyndiany		UA	Ternopil	48.962	25.952	0
+Kolç		AL	Lezhë County	41.787	19.676	0
+Komarivka		UA	Chernihiv Oblast	51.235	32.144	0
+Komarovskiy		RU	Orenburg Oblast	51.032	59.866	0
+Kombandaru		ID	East Nusa Tenggara	-8.787	121.603	0
+Kombang		ID	East Java	-6.898	113.840	0
+Kombangan		ID	East Java	-6.989	113.406	0
+Kombapari		ID	East Nusa Tenggara	-9.786	119.938	0
+Kombësi		AL	Dibër County	41.582	19.986	0
+Komerda		ID	East Nusa Tenggara	-9.632	119.410	0
+Komes		ID	East Java	-6.977	113.633	0
+Komi		ID	East Nusa Tenggara	-9.430	119.303	0
+Komki-Ipala		BF	Centre	12.183	-1.791	0
+Kompa Satu		ID	West Java	-6.582	106.506	0
+Komsilga		BF	Centre	12.187	-1.634	0
+Komyshi		UA	Sumy	50.311	34.476	0
+Kon Dơng		VN	Gia Lai	14.039	108.250	0
+Konakpınar		TR	Balıkesir	39.434	27.836	0
+Konakpınar		TR	Sivas	38.906	37.297	0
+Koncang		ID	Banten	-6.403	106.013	0
+Kondangrege		ID	West Java	-7.272	107.890	0
+Kong Krailat		TH	Sukhothai	16.952	99.978	0
+Kong Ra		TH	Phatthalung	7.403	99.950	0
+Konga		ID	East Nusa Tenggara	-8.451	122.776	0
+Konggar		CN	Tibet	29.294	90.987	0
+Kongjiafang		CN	Hubei	30.839	115.629	0
+Kongjiang		CN	Guangdong	25.282	114.617	0
+Kongjiazhuang		CN	Hebei	40.752	114.726	0
+Kongkeshu		CN	Hunan	29.440	110.344	0
+Konglong		CN	Hubei	29.887	115.903	0
+Kongtian		CN	Jiangxi	24.924	115.305	0
+Kongwan		CN	Hubei	31.571	112.266	0
+Konimex		UZ	Navoiy Region	40.276	65.145	0
+Konkokon		ID	East Java	-7.036	113.685	0
+Konte		ID	West Nusa Tenggara	-8.545	118.234	0
+Konuralp		TR	Düzce	40.905	31.146	0
+Konyaaltı		TR	Antalya	36.866	30.630	0
+Kool Tengah		ID	East Java	-6.920	112.845	0
+Kopachivka		UA	Volyn	50.880	25.223	0
+Kopang Satu		ID	West Nusa Tenggara	-8.633	116.352	0
+Kopači		BA	Srpska	43.678	19.028	0
+Kopen		ID	East Java	-8.309	114.174	0
+Kopen		ID	East Java	-8.362	114.149	0
+Kopi		ID	Banten	-6.440	106.058	0
+Kopibaru		ID	Banten	-6.162	105.873	0
+Kopibera		ID	Banten	-6.155	105.873	0
+Kopok		ID	East Java	-6.944	113.406	0
+Kopral		ID	East Java	-8.182	112.455	0
+Kop’yëvo		RU	Khakasiya Republic	54.993	89.823	0
+Korbak		ID	East Java	-6.895	113.818	0
+Korbukor		ID	East Java	-6.923	113.193	0
+Kore		ID	West Nusa Tenggara	-8.376	118.299	0
+Kore Barat		ID	West Nusa Tenggara	-8.375	118.295	0
+Korem		ID	Papua	-0.900	136.041	0
+Kori		ID	East Nusa Tenggara	-9.508	119.035	0
+Korido		ID	Papua	-0.875	135.634	0
+Korma		BY	Homyel’ Voblasc’	53.130	30.802	0
+Kormang		CN	Tibet	31.698	92.426	0
+Kornyn		UA	Rivne Oblast	50.560	26.287	0
+Koro		ID	Central Java	-6.867	111.216	0
+Korogan Timur		ID	East Java	-6.932	113.028	0
+Koronganayam		ID	East Java	-6.978	112.941	0
+Korovyntsi		UA	Sumy	50.809	33.751	0
+Korowelang		ID	Central Java	-6.790	111.418	0
+Koroyo		ID	Central Java	-6.689	111.067	0
+Korshiv		UA	Ivano-Frankivsk	48.659	25.018	0
+Kortezubi		ES	Basque Country	43.333	-2.650	0
+Korucu		TR	Balıkesir	39.470	27.365	0
+Kosamphi Nakhon		TH	Kamphaeng Phet	16.631	99.350	0
+Kosangka		ID	West Java	-7.292	108.206	0
+Kose		EE	Harjumaa	59.179	25.173	0
+Koshi		KZ	Aqmola	50.971	71.353	0
+Kosjerić		RS	Central Serbia	43.996	19.907	0
+Koson Shahri		UZ	Qashqadaryo	39.045	65.591	0
+Kosonsoy Shahri		UZ	Namangan	41.263	71.542	0
+Kostarea Satu		ID	West Java	-7.146	108.010	0
+Kosubosu		NG	Kwara State	9.551	3.228	0
+Kota Agung		ID	Lampung	-5.503	104.645	0
+Kota Binjai		ID	Aceh	5.047	97.609	0
+Kota Pinang		ID	North Sumatra	1.891	100.092	0
+Kota Tengah		ID	Riau	1.087	100.555	0
+Kota Ternate		ID	Maluku	0.783	127.367	0
+Kota Trieng		ID	Aceh	3.598	96.962	0
+Kotaagung		ID	Lampung	-5.494	104.622	0
+Kotaagung		ID	South Sumatra	-4.069	103.432	0
+Kotabahagia		ID	Aceh	3.819	96.766	0
+Kotabaru		ID	East Nusa Tenggara	-8.510	121.991	0
+Kotabaru		ID	East Nusa Tenggara	-9.857	124.287	0
+Kotabaru		ID	South Sulawesi	-4.214	120.010	0
+Kotabaru		ID	West Java	-7.355	108.260	0
+Kotabaru		ID	West Sumatra	-1.102	101.760	0
+Kotabaru Hilir		ID	South Kalimantan	-3.243	116.225	0
+Kotabesi		ID	Central Kalimantan	-2.372	113.002	0
+Kotablolong		ID	East Nusa Tenggara	-8.299	123.266	0
+Kotabunan		ID	North Sulawesi	0.812	124.655	0
+Kotadukuh		ID	Banten	-6.597	105.904	0
+Kotafeuk		ID	East Nusa Tenggara	-10.786	122.950	0
+Kotai		ID	East Nusa Tenggara	-10.048	124.408	0
+Kotakan Selatan		ID	East Java	-7.745	114.010	0
+Kotakaya Dua		ID	East Nusa Tenggara	-8.241	123.139	0
+Kotanopan		ID	North Sumatra	0.668	99.709	0
+Kotatua		ID	West Sumatra	-0.345	100.362	0
+Kotauneng		ID	East Nusa Tenggara	-8.616	122.216	0
+Kotawaikabubak		ID	East Nusa Tenggara	-9.638	119.423	0
+Kotawaringin		ID	Central Kalimantan	-2.473	111.473	0
+Koten		ID	East Nusa Tenggara	-8.099	122.833	0
+Kotes		ID	East Java	-8.056	112.285	0
+Kotingnatagete		ID	East Nusa Tenggara	-8.682	122.193	0
+Kototujuh		ID	West Sumatra	-0.636	100.889	0
+Kotë		AL	Vlorë County	40.389	19.602	0
+Koubri		BF	Centre	12.198	-1.407	0
+Koujiahe		CN	Shaanxi	34.719	107.064	0
+Koula		ML	Koulikoro	13.114	-7.652	0
+Koumandjanbougou		GN	Kankan Region	11.447	-8.975	0
+Koun Mom		KH	Ratanakiri	13.578	106.773	0
+Kouqian		CN	Jilin	43.665	126.499	0
+Koutou		CN	Hebei	38.604	114.384	0
+Kouzhen		CN	Shaanxi	34.709	108.698	0
+Kou’an		CN	Jiangsu	32.308	119.876	0
+Kovanlık		TR	Giresun	40.755	38.112	0
+Kowang Utara		ID	East Java	-6.944	112.086	0
+Kowingir		ID	East Nusa Tenggara	-9.458	120.050	0
+Kowo		ID	West Nusa Tenggara	-8.535	119.006	0
+Kozak		TR	İzmir Province	39.251	27.090	0
+Kozaklı		TR	Nevşehir Province	39.221	34.851	0
+Kozcağız		TR	Bartın	41.483	32.333	0
+Kozielice		PL	West Pomerania	53.107	14.822	0
+Kozlu		TR	Tokat Province	40.609	36.479	0
+Kozlu		TR	Zonguldak Province	41.432	31.746	0
+Kozyn		UA	Rivne Oblast	50.268	25.461	0
+Kông Chro		VN	Gia Lai	13.775	108.526	0
+Kömürlü		TR	Erzurum	40.735	42.288	0
+Kömürlü	Koemuerlue	TR	Erzurum	40.735	42.288	0
+Königshügel		DE	Schleswig-Holstein	54.335	9.472	0
+Köprüköy		TR	Erzurum	39.966	41.868	0
+Köprüköy	Koepruekoey	TR	Erzurum	39.966	41.868	0
+Köprülü		TR	Antalya	36.732	32.185	0
+Köprülü	Koepruelue	TR	Antalya	36.732	32.185	0
+Köprüören		TR	Kütahya	39.508	29.762	0
+Köprüören	Koeprueoeren	TR	Kütahya	39.508	29.762	0
+Kösefakılı		TR	Kırşehir	39.594	34.136	0
+Kösefakılı	Koesefakili	TR	Kırşehir	39.594	34.136	0
+Kösreli		TR	Adana	37.163	35.978	0
+Kösreli	Koesreli	TR	Adana	37.163	35.978	0
+Kōnan		JP	Kochi	33.583	133.782	0
+Kōṯowāl		AF	Nangarhar	34.103	70.461	0

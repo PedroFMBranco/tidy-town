@@ -1,0 +1,731 @@
+Mumbai	Numbai	IN	Maharashtra	19.073	72.883	12692
+New York City	Nua-Eabhrac	US	New York	40.714	-74.006	8804
+New York City	Nueva York	US	New York	40.714	-74.006	8804
+New York City	Nujorka	US	New York	40.714	-74.006	8804
+New York City	Nuova York	US	New York	40.714	-74.006	8804
+New Taipei City	Nueva Taipei	TW	Taipei	25.062	121.457	4004
+New Taipei City	Nuova Taipei	TW	Taipei	25.062	121.457	4004
+La Paz	Nuestra Senora de La Paz	BO	La Paz Department	-16.500	-68.150	2005
+Astana	Nur-Soltan	KZ	Astana	51.180	71.446	1544
+Astana	Nur-Sultan	KZ	Astana	51.180	71.446	1544
+Astana	Nur-Sultano	KZ	Astana	51.180	71.446	1544
+Astana	Nursultʻan	KZ	Astana	51.180	71.446	1544
+Neijiang	Nui-kong-su	CN	Sichuan	29.584	105.062	1251
+Nouakchott	Nuakchot	MR		18.086	-15.979	1185
+Nouakchott	Nuakshot	MR		18.086	-15.979	1185
+Nouakchott	Nuaksjott	MR		18.086	-15.979	1185
+Nouakchott	Nuaksot	MR		18.086	-15.979	1185
+Nouakchott	Nuaksota	MR		18.086	-15.979	1185
+Nouakchott	Nuaksotas	MR		18.086	-15.979	1185
+Nouakchott	Nuaksoto	MR		18.086	-15.979	1185
+Nouakchott	Nuaksott	MR		18.086	-15.979	1185
+Nouakchott	Nuakxot	MR		18.086	-15.979	1185
+Nouakchott	nu wa ke xiao te	MR		18.086	-15.979	1185
+Nouakchott	nu'akacota	MR		18.086	-15.979	1185
+Nouakchott	nu'oyakasuta	MR		18.086	-15.979	1185
+Nouakchott	nuagsyoteu	MR		18.086	-15.979	1185
+Nouakchott	nuakushotto	MR		18.086	-15.979	1185
+Nouakchott	nuvakcut	MR		18.086	-15.979	1185
+Guatemala City	Nueva Guatemala	GT	Guatemala	14.641	-90.513	995
+Guatemala City	Nueva Guatemala de la Asuncion	GT	Guatemala	14.641	-90.513	995
+Villa Nueva	Nueva	GT	Guatemala	14.525	-90.585	618
+Iskandar Puteri	Nusajaya	MY	Johor	1.393	103.623	576
+Nuremberg		DE	Bavaria	49.454	11.078	516
+Nuremberg	Nuernbarg	DE	Bavaria	49.454	11.078	516
+Nuremberg	Nuernberg	DE	Bavaria	49.454	11.078	516
+Nuremberg	Nuernberq	DE	Bavaria	49.454	11.078	516
+Nuremberg	Nuremberga	DE	Bavaria	49.454	11.078	516
+Nuremberg	Nurembergo	DE	Bavaria	49.454	11.078	516
+Nuremberg	Nuremburg	DE	Bavaria	49.454	11.078	516
+Nuremberg	Nurenberg	DE	Bavaria	49.454	11.078	516
+Nuremberg	Nurenbergo	DE	Bavaria	49.454	11.078	516
+Nuremberg	Nurenburg	DE	Bavaria	49.454	11.078	516
+Nuremberg	Nurnberg	DE	Bavaria	49.454	11.078	516
+Nuremberg	Nürnbarg	DE	Bavaria	49.454	11.078	516
+Nuremberg	Nürnberq	DE	Bavaria	49.454	11.078	516
+Nuremberg	nurem beirk	DE	Bavaria	49.454	11.078	516
+Nuevo Laredo		MX	Tamaulipas	27.476	-99.516	416
+Nuevo Laredo	Nuehvo-Laredo	MX	Tamaulipas	27.476	-99.516	416
+Nuevo Laredo	Nuevo Laredas	MX	Tamaulipas	27.476	-99.516	416
+Nuevo Laredo	nuebolaledo	MX	Tamaulipas	27.476	-99.516	416
+New Orleans	Nueva Orleans	US	Louisiana	29.955	-90.075	363
+New Orleans	Nuoba Orleanes	US	Louisiana	29.955	-90.075	363
+New Orleans	Nuorleana	US	Louisiana	29.955	-90.075	363
+Nukus		UZ	Karakalpakstan	42.459	59.606	332
+Nukus	Nukusas	UZ	Karakalpakstan	42.459	59.606	332
+Nukus	nu ku si	UZ	Karakalpakstan	42.459	59.606	332
+Nukus	nu kus	UZ	Karakalpakstan	42.459	59.606	332
+Nukus	nukusa	UZ	Karakalpakstan	42.459	59.606	332
+Nukus	nukuseu	UZ	Karakalpakstan	42.459	59.606	332
+Nukus	nukusi	UZ	Karakalpakstan	42.459	59.606	332
+Nukus	nukusu	UZ	Karakalpakstan	42.459	59.606	332
+Nottingham	nuo ding han	GB	England	52.954	-1.150	324
+Nottingham	nuo ding xian	GB	England	52.954	-1.150	324
+New Delhi	Nueba Deli	IN	Delhi	28.621	77.215	318
+New Delhi	Nueva Delhi	IN	Delhi	28.621	77.215	318
+New Delhi	Nuova Delhi	IN	Delhi	28.621	77.215	318
+Newcastle upon Tyne	Nukasla pie Tainas	GB	England	54.973	-1.614	300
+Noida	nuo yi da	IN	Uttar Pradesh	28.580	77.330	294
+Newark	Nuarka	US	New Jersey	40.736	-74.172	282
+Newark	nuvark	US	New Jersey	40.736	-74.172	282
+Neihu	Nui-fu-khi	TW	Taiwan	25.081	121.588	275
+Nogales	nuo jia lai si	MX	Sonora	31.309	-110.942	265
+Ñuñoa		CL	Santiago Metropolitan	-33.447	-70.583	256
+Ñuñoa	Nun'oa	CL	Santiago Metropolitan	-33.447	-70.583	256
+Baruta	Nuestra Senora del Rosario de Baruta	VE	Miranda	10.434	-66.876	244
+Ngaoundéré	nugaundere	CM	Adamaoua	7.328	13.585	238
+Norfolk	nuo fu ke	US	Virginia	36.847	-76.285	238
+Novi Sad	nuo wei sa	RS	Vojvodina	45.252	19.837	215
+Knoxville	nuo ke si wei er	US	Tennessee	35.961	-83.921	191
+Nova Friburgo	Nueva Friburgo	BR	Rio de Janeiro	-22.282	-42.531	190
+Numazu		JP	Shizuoka	35.100	138.867	189
+Numazu	Numadu	JP	Shizuoka	35.100	138.867	189
+Numazu	Numadzu	JP	Shizuoka	35.100	138.867	189
+Numazu	Numasu	JP	Shizuoka	35.100	138.867	189
+Numazu	Numazu-chhi	JP	Shizuoka	35.100	138.867	189
+Numazu	nu masu	JP	Shizuoka	35.100	138.867	189
+Numazu	numajeu si	JP	Shizuoka	35.100	138.867	189
+Rancho Cucamonga	Nuestra Senora del Pilar de Cucamonga	US	California	34.106	-117.593	175
+Newport	Nuporta	GB	Wales	51.588	-2.998	162
+Neuss	Nuess	DE	North Rhine-Westphalia	51.198	6.685	152
+Neuss	Nueuess	DE	North Rhine-Westphalia	51.198	6.685	152
+Neuss	Nuus	DE	North Rhine-Westphalia	51.198	6.685	152
+Neuss	Nüss	DE	North Rhine-Westphalia	51.198	6.685	152
+Neuss	Nüüß	DE	North Rhine-Westphalia	51.198	6.685	152
+Neuss	nuo yi si	DE	North Rhine-Westphalia	51.198	6.685	152
+Nusantara		ID	East Kalimantan	-0.973	116.709	147
+Nusantara	Nusantara Capital City	ID	East Kalimantan	-0.973	116.709	147
+Nusantara	nu shan ta la	ID	East Kalimantan	-0.973	116.709	147
+Nouadhibou	Nuadibu	MR	Dakhlet Nouadhibou	20.942	-17.038	146
+Nouadhibou	nu'adhibu	MR	Dakhlet Nouadhibou	20.942	-17.038	146
+Nouadhibou	nuwadibu	MR	Dakhlet Nouadhibou	20.942	-17.038	146
+Nouadhibou	nuyadhibu	MR	Dakhlet Nouadhibou	20.942	-17.038	146
+Norwich	nuo li qi	GB	England	52.628	1.298	143
+Norilsk	nuo li er si ke	RU	Krasnoyarsk Krai	69.353	88.203	141
+Van Nuys	Nuys	US	California	34.187	-118.449	136
+New Haven	Nuheivena	US	Connecticut	41.308	-72.928	130
+Norman	nuo man	US	Oklahoma	35.223	-97.439	128
+Sultan Kudarat	Nuling	PH	Autonomous Region in Muslim Mindanao	7.229	124.258	125
+Santa Tecla	Nuehva-San-Sal'vador	SV	La Libertad Department	13.677	-89.283	125
+Santa Tecla	Nueva San Salvador	SV	La Libertad Department	13.677	-89.283	125
+Kitami	Nupukeushi-mura	JP	Hokkaido	43.803	143.891	119
+Noord	Nurd	NL	North Holland	52.391	4.910	117
+Noginsk	nuo jin si ke	RU	Moscow Oblast	55.865	38.449	116
+An Nu‘mānīyah	Nu‘mānīyah	IQ	Wasit	32.556	45.413	110
+An Nuhūd	Nuhūd	SD	West Kordofan	12.700	28.433	108
+Norwalk	nuo wo ke	US	California	33.902	-118.082	107
+Novara	Nuara	IT	Piedmont	45.447	8.621	102
+Novara	Nuvara	IT	Piedmont	45.447	8.621	102
+Queenstown Estate	nu huang zhen	SG		1.294	103.802	101
+Alamar	Nueva Villa Real	CU	Havana	23.158	-82.278	100
+Nouméa	Numea	NC	South Province	-22.274	166.449	93
+Nouméa	Numeja	NC	South Province	-22.274	166.449	93
+Nouméa	Numeo	NC	South Province	-22.274	166.449	93
+Nouméa	nu me xa	NC	South Province	-22.274	166.449	93
+Nouméa	nu mei a	NC	South Province	-22.274	166.449	93
+Nouméa	nume'a	NC	South Province	-22.274	166.449	93
+Nouméa	numiya	NC	South Province	-22.274	166.449	93
+New Plymouth	Nueva Plymouth	NZ	Taranaki Region	-39.067	174.083	90
+Nusaybin		TR	Mardin	37.070	41.215	89
+Nusaybin	Nuseybin	TR	Mardin	37.070	41.215	89
+Nusaybin	Nuzajbin	TR	Mardin	37.070	41.215	89
+Nuneaton		GB	England	52.523	-1.465	89
+Nuneaton	nuniton	GB	England	52.523	-1.465	89
+Chosica	Nueva Chosica	PE	Lima region	-11.943	-76.709	89
+Norwalk	nuo wo ke	US	Connecticut	41.118	-73.408	88
+Nenjiang	Nun Cheng	CN	Heilongjiang	49.174	125.220	87
+Nenjiang	Nun-ch'iang	CN	Heilongjiang	49.174	125.220	87
+Nenjiang	Nun-ch'ien	CN	Heilongjiang	49.174	125.220	87
+Nenjiang	Nunkiang	CN	Heilongjiang	49.174	125.220	87
+Nenjiang	Nunkianghsien	CN	Heilongjiang	49.174	125.220	87
+Norderstedt	nuo de shi tai te	DE	Schleswig-Holstein	53.702	9.993	83
+New Rochelle	Nueva Rochelle	US	New York	40.911	-73.782	80
+Numan		NG	Adamawa	9.464	12.031	78
+Nutana Sector		CA	Saskatchewan	52.100	-106.637	73
+Nungua		GH	Greater Accra	5.601	-0.077	70
+Nungua	Nungoa	GH	Greater Accra	5.601	-0.077	70
+Nungua	Nungwa	GH	Greater Accra	5.601	-0.077	70
+Núi Thành		VN	Da Nang City	15.432	108.659	69
+Sheki	Nucha	AZ	Shaki City	41.192	47.171	68
+Sheki	Nukha	AZ	Shaki City	41.192	47.171	68
+Sheki	Nuxa	AZ	Shaki City	41.192	47.171	68
+Neubrandenburg	Nuevo Brandeburgo	DE	Mecklenburg-Vorpommern	53.557	13.261	68
+Nunukan		ID	North Kalimantan	4.138	117.651	67
+Nunukan	Nunukan Barat	ID	North Kalimantan	4.138	117.651	67
+Nūrābād		IR	Lorestan Province	34.073	47.972	66
+Noisy-le-Grand	Nuazi-le-Gran	FR	Île-de-France	48.850	2.563	62
+Neuilly-sur-Seine	nuii=shuru=senu	FR	Île-de-France	48.885	2.270	61
+Utica	Nundadasis	US	New York	43.101	-75.233	61
+North Lakhimpur	nuo er te la ji mu pu er	IN	Assam	27.235	94.104	60
+Novi	nuo wei	US	Michigan	42.481	-83.475	59
+Nūzvīd		IN	Andhra Pradesh	16.789	80.846	59
+Villa Hayes	Nueva Burdeos	PY	Presidente Hayes	-25.093	-57.527	57
+Nūrābād		IR	Fars	30.114	51.522	57
+New Brunswick	Nuevo Brunswick	US	New Jersey	40.486	-74.452	57
+Nuevo Casas Grandes		MX	Chihuahua	30.416	-107.912	56
+Nuevo Casas Grandes	Nuehvo-Kasas-Grandes	MX	Chihuahua	30.416	-107.912	56
+Nuevo Casas Grandes	Nueva Casa Grande	MX	Chihuahua	30.416	-107.912	56
+Nuevo Casas Grandes	Nueva Casas Grandes	MX	Chihuahua	30.416	-107.912	56
+Nuevo Casas Grandes	Nuevo Kasas Grandes	MX	Chihuahua	30.416	-107.912	56
+Nuevo Casas Grandes	Nuevo Kasas Grandesas	MX	Chihuahua	30.416	-107.912	56
+Nuevo Casas Grandes	Nuevo Kasasa Grandesa	MX	Chihuahua	30.416	-107.912	56
+Nuevo Casas Grandes	nu xe bo kasas kran des	MX	Chihuahua	30.416	-107.912	56
+Nuevo Casas Grandes	nu'evo kasa grandesa	MX	Chihuahua	30.416	-107.912	56
+Nuevo Casas Grandes	nuebo kasaseu geulandeseu	MX	Chihuahua	30.416	-107.912	56
+Nuevo Casas Grandes	nuve kosa grandesa	MX	Chihuahua	30.416	-107.912	56
+Nuevo Casas Grandes	nuvevo kasas krants	MX	Chihuahua	30.416	-107.912	56
+Nuevo Casas Grandes	nuvo kasas grandes	MX	Chihuahua	30.416	-107.912	56
+Nuevo Casas Grandes	nuvo kasasa grandisa	MX	Chihuahua	30.416	-107.912	56
+Nuevo Casas Grandes	nuyebo kasasa grandesa	MX	Chihuahua	30.416	-107.912	56
+Novato	nuo wa tuo	US	California	38.107	-122.570	56
+Normal	nuo mo er	US	Illinois	40.514	-88.991	54
+Nuevitas		CU	Camagüey	21.544	-77.265	54
+Novena	nuo wei na	SG		1.317	103.844	53
+Nueva Guinea		NI	South Caribbean Coast	11.688	-84.456	53
+Nordhorn	nuo de huo en	DE	Lower Saxony	52.431	7.068	53
+Tŭytepa	Nurafshan	UZ	Tashkent Region	41.032	69.363	51
+Tŭytepa	Nurafshon	UZ	Tashkent Region	41.032	69.363	51
+Tŭytepa	Nurafson	UZ	Tashkent Region	41.032	69.363	51
+Neu-Ulm	Nuevo Ulm	DE	Bavaria	48.393	10.011	51
+Neu-Ulm	Nuova Ulma	DE	Bavaria	48.393	10.011	51
+Barriera di Lanzo	Nuova Barriera di Lanzo	IT	Piedmont	45.110	7.651	50
+Numancia		ES	Madrid	40.400	-3.659	49
+Nushki		PK	Balochistan	29.552	66.023	49
+Numata		JP	Gunma	36.633	139.050	47
+Nurmijärvi		FI	Uusimaa	60.464	24.807	45
+Nurmijärvi	Nurmijaervi	FI	Uusimaa	60.464	24.807	45
+Nueve de Julio		AR	Buenos Aires	-35.444	-60.885	42
+Nürtingen		DE	Baden-Wurttemberg	48.626	9.342	40
+Nuevo San Carlos		GT	Retalhuleu	14.593	-91.694	40
+Nūrpur		IN	Uttar Pradesh	29.150	78.408	39
+Nueva Rosita		MX	Coahuila	27.937	-101.217	38
+Nuoro		IT	Sardinia	40.320	9.326	36
+Nusle		CZ	Prague	50.065	14.440	35
+Nurlat		RU	Tatarstan Republic	54.429	50.806	34
+Nueva Italia de Ruiz		MX	Michoacán	19.025	-102.093	32
+Nuevo Imperial		PE	Lima region	-13.075	-76.317	32
+Nurota		UZ	Navoiy Region	40.561	65.689	32
+Nungwi		TZ	Zanzibar North	-5.727	39.299	31
+Nuozhadu		CN	Yunnan	22.578	100.269	30
+Nueva Imperial		CL	Araucania	-38.745	-72.950	29
+Nuevo México		MX	Jalisco	20.756	-103.443	28
+Nutley		US	New Jersey	40.822	-74.160	28
+Nuwara Eliya		LK	Central Province	6.971	80.783	28
+Nūr		IR	Māzandarān	36.572	52.015	27
+Núi Sập		VN	An Giang	10.265	105.267	26
+Nubl		SY	Aleppo	36.379	36.993	26
+Nueva España		ES	Madrid	40.463	-3.678	24
+Nueva Loja		EC	Sucumbíos	0.086	-76.895	24
+Nuevo Belén		PA	Panamá	9.089	-79.392	24
+Nuenen		NL	North Brabant	51.470	5.553	23
+Nuku‘alofa		TO	Tongatapu	-21.137	-175.201	22
+Núcleo Bandeirante		BR	Federal District	-15.871	-47.969	22
+Nueva Gerona		CU	Isla de la Juventud	21.888	-82.807	20
+Nu‘ayjah		QA	Baladiyat ad Dawhah	25.246	51.532	20
+Nueva Bolivia		VE	Mérida	9.140	-71.091	20
+Nukui		JP	Tokyo	35.740	139.631	20
+Nunspeet		NL	Gelderland	52.379	5.786	19
+Nunungan		PH	Northern Mindanao	7.824	123.965	19
+Nuofu		CN	Yunnan	22.220	99.700	19
+Nueva Granada		CO	Magdalena Department	9.802	-74.393	17
+Nümbrecht		DE	North Rhine-Westphalia	50.904	7.541	17
+Nümbrecht	Nuembrecht	DE	North Rhine-Westphalia	50.904	7.541	17
+Nūh		IN	Haryana	28.103	77.001	16
+Nuuanu - Punchbowl		US	Hawaii	21.342	-157.829	16
+Nuevo Arraiján		PA	Panamá Oeste Province	8.926	-79.720	15
+Nuuk		GL	Sermersooq	64.183	-51.722	15
+Nuevo San Juan Parangaricutiro		MX	Michoacán	19.418	-102.131	15
+Nūrmahal		IN	Punjab	31.097	75.594	15
+Numabukuro		JP	Tokyo	35.722	139.666	14
+Nules		ES	Valencia	39.854	-0.156	13
+Nurdağı		TR	Gaziantep	37.168	36.736	13
+Nueva Esperanza		PY	Canindeyú	-24.508	-54.855	13
+Nunawading		AU	Victoria	-37.820	145.173	12
+Numakunai		JP	Iwate	39.967	141.217	12
+Nuea Khlong		TH	Krabi	8.071	98.999	12
+Nūshābād		IR	Isfahan	34.080	51.437	12
+Nundah		AU	Queensland	-27.403	153.062	12
+Nubarashen		AM	Yerevan	40.091	44.552	11
+Nueva Concepción		GT	Escuintla	14.200	-91.300	11
+Nuevo Ideal		MX	Durango	24.888	-105.075	11
+Nußloch		DE	Baden-Wurttemberg	49.324	8.696	11
+Nueva Palestina		MX	Chiapas	16.817	-91.260	11
+Nūkān		IR	Kermanshah Province	34.361	47.171	10
+Nuevo Progreso		MX	Tamaulipas	26.054	-97.951	10
+Nueva Santa Rosa		GT	Santa Rosa Department	14.381	-90.276	10
+Nueva Helvecia		UY	Colonia	-34.300	-57.233	10
+Nuevo León		GT	Huehuetenango	15.794	-91.092	10
+Nueva Concepción		SV	Chalatenango Department	14.133	-89.300	10
+Nueva Palmira		UY	Colonia	-33.870	-58.412	10
+Nūrpur		IN	Himachal Pradesh	32.301	75.885	10
+Nūrpur Kalān		IN	Punjab	31.167	76.483	9
+Nueva Esperanza		PA	Panamá	9.105	-79.333	9
+Nuvem		IN	Goa	15.317	73.939	9
+Nurmes		FI	North Karelia	63.542	29.140	9
+Nueva Ocotepeque		HN	Ocotepeque Department	14.434	-89.183	9
+Nurhak		TR	Kahramanmaraş	37.964	37.440	9
+Nuwerus NC		ZA	Northern Cape	-28.474	21.270	9
+Nūshīn		IR	West Azerbaijan	37.735	45.051	8
+Nuevo Necaxa		MX	Puebla	20.210	-98.007	8
+Nuevo Progreso		GT	San Marcos	14.792	-91.919	8
+Nuevo Celilac		HN	Santa Bárbara Department	14.983	-88.333	8
+Nuapatna		IN	Odisha	20.446	85.469	8
+Nurmijärven kirkonkylä		FI	Uusimaa	60.460	24.806	8
+Nurmijärven kirkonkylä	Nurmijaerven kirkonkylae	FI	Uusimaa	60.460	24.806	8
+Nuestra Señora del Rosario de Caá Catí		AR	Corrientes	-27.752	-57.622	8
+Nuporanga		BR	São Paulo	-20.731	-47.752	7
+Numāligarh		IN	Assam	26.622	93.722	7
+Nurpur		IN	Bihar	25.424	86.044	7
+Nuevo Baztán		ES	Madrid	40.367	-3.241	7
+Nura		KZ	Karaganda	50.262	71.548	7
+Nummi		FI	Southwest Finland	60.458	22.313	7
+Nünchritz		DE	Saxony	51.300	13.386	7
+Nuevo Cuscatlán		SV	La Libertad Department	13.649	-89.265	6
+Nuevo		US	California	33.801	-117.146	6
+Nutana		CA	Saskatchewan	52.119	-106.656	6
+Nuriootpa		AU	South Australia	-34.468	138.998	6
+Nūa		IN	Rajasthan	28.044	75.272	6
+Nūāhatā		IN	Odisha	20.836	85.234	6
+Nunkiní		MX	Campeche	20.401	-90.149	6
+Nueva Guadalupe		SV	San Miguel Department	13.533	-88.350	6
+Nueva-Carteya		ES	Andalusia	37.586	-4.468	6
+Nurillo		US	Texas	26.267	-98.121	6
+Nueva Villa de Padilla		MX	Tamaulipas	24.048	-98.901	6
+Nuevo Sullana		PE	Piura	-4.921	-80.727	5
+Nueve de Julio		AR	San Juan	-31.669	-68.390	5
+Nuşfalău		RO	Sălaj County	47.200	22.733	5
+Nuits-Saint-Georges		FR	Bourgogne-Franche-Comté	47.137	4.949	5
+Nūkābād		IR	Sistan and Baluchestan	28.540	60.760	5
+Nufringen		DE	Baden-Wurttemberg	48.623	8.890	5
+Nueil-les-Aubiers		FR	New Aquitaine	46.933	-0.583	5
+Nüziders		AT	Vorarlberg	47.167	9.800	5
+Nüziders	Nueziders	AT	Vorarlberg	47.167	9.800	5
+Nuwaybi‘a		EG	South Sinai	29.047	34.663	5
+Nu‘uuli		AS	Eastern District	-14.316	-170.697	5
+Nueva Santa Rosa		MX	México	19.590	-98.960	5
+Numarán		MX	Michoacán	20.255	-101.947	5
+Nuevo Progreso		MX	Campeche	18.622	-92.292	5
+Nulti		EC	Azuay	-2.917	-78.850	5
+Nuth		NL	Limburg	50.917	5.886	5
+Nuanquan		CN	Ningxia	38.817	106.191	5
+Nuland		NL	North Brabant	51.726	5.435	5
+Numurkah		AU	Victoria	-36.088	145.442	4
+Nucet		RO	Dâmbovița County	44.783	25.550	4
+Nūbā		PS	West Bank	31.609	35.035	4
+Nueva Ciudad Guerrero		MX	Tamaulipas	26.564	-99.226	4
+Numansdorp		NL	South Holland	51.732	4.438	4
+Nüdlingen		DE	Bavaria	50.221	10.123	4
+Nuñoa		PE	Puno	-14.477	-70.636	4
+Nuova Gibellina		IT	Sicily	37.807	12.870	4
+Nueva Esperanza		MX	Chiapas	17.247	-92.455	4
+Nuevo Ixcatlán		MX	Oaxaca	17.641	-95.438	4
+Nurio		MX	Michoacán	19.656	-102.129	4
+Numancia de la Sagra		ES	Castille-La Mancha	40.074	-3.851	4
+Nuevo León		MX	Baja California	32.410	-115.189	4
+Nueva Gorgona		PA	Panamá Oeste Province	8.555	-79.874	4
+Nudgee		AU	Queensland	-27.369	153.085	4
+Nuvolento		IT	Lombardy	45.546	10.388	3
+Nueva Palestina		MX	Chiapas	15.805	-92.752	3
+Nuradilovo		RU	Dagestan	43.284	46.458	3
+Nuvolera		IT	Lombardy	45.532	10.369	3
+Nurluca		TR	Rize Province	41.033	40.908	3
+Nuevo Tampaón		MX	San Luis Potosí	22.062	-98.565	3
+Nurma		RU	Leningradskaya Oblast'	59.550	31.017	3
+Nuşeni		RO	Bistrița-Năsăud County	47.100	24.200	3
+Numata		JP	Hokkaido	43.803	141.939	3
+Nuci		RO	Ilfov	44.717	26.300	3
+Nuštar		HR	Vukovar-Srijem	45.333	18.841	3
+Nutana Park		CA	Saskatchewan	52.094	-106.630	3
+Nueva Vida Sur		PH	Central Visayas	9.785	124.174	3
+Nuevo San Miguel		MX	Sinaloa	25.963	-109.054	3
+Nutana Urban Centre		CA	Saskatchewan	52.102	-106.608	3
+Nuevo México		MX	Chiapas	16.469	-93.438	3
+Nuevo Vicente Guerrero		MX	Chiapas	16.039	-92.976	3
+Nugas		PH	Central Visayas	9.697	123.442	3
+Nueva Italia		PY	Central Department	-25.611	-57.466	3
+Nulvi		IT	Sardinia	40.784	8.744	3
+Nuevo León		MX	Chiapas	16.486	-92.571	3
+Nuquí		CO	Chocó	5.713	-77.271	3
+Nueva Valencia		PH	Western Visayas	10.511	122.531	3
+Nutfield		GB	England	51.245	-0.143	3
+Nueve de Julio		AR	Corrientes	-28.841	-58.830	3
+Nucleo Industriale di Bazzano		IT	Abruzzo	42.336	13.468	3
+Nuing		PH	Davao Region	5.633	125.435	3
+Nußdorf am Inn		DE	Bavaria	47.742	12.156	3
+Nuanangonfla		CI	Sassandra-Marahoue	7.124	-6.314	3
+Nullagine		AU	Western Australia	-21.890	120.111	3
+Nunguan		PH	Soccsksargen	7.128	124.689	3
+Nueva Esparta		SV	La Union	13.784	-87.839	3
+Nusa Dua		ID	Bali	-8.800	115.233	2
+Nueva Toltén		CL	Araucania	-39.179	-73.164	2
+Nußdorf		DE	Bavaria	47.906	12.596	2
+Nuevo Berlín		UY	Río Negro Department	-32.980	-58.059	2
+Nuevo Progreso		MX	Veracruz	20.617	-97.507	2
+Nučice		CZ	Central Bohemia	50.018	14.230	2
+Nufăru		RO	Tulcea County	45.150	28.917	2
+Nueva Apolonia		MX	Tamaulipas	22.498	-98.631	2
+Nussbach		AT	Upper Austria	47.972	14.164	2
+Nueve de Julio Kilómetro 20		AR	Misiones	-26.415	-54.496	2
+Nuraminis		IT	Sardinia	39.443	9.014	2
+Numaligarh Refinery Township		IN	Assam	26.589	93.744	2
+Nürensdorf		CH	Zurich	47.448	8.649	2
+Nunguni		KE	Makueni County	-1.793	37.363	2
+Nuevo Zirosto		MX	Michoacán	19.549	-102.348	2
+Nuevo Morelos		MX	Tamaulipas	22.536	-99.218	2
+Nuyo		PH	Autonomous Region in Muslim Mindanao	7.418	124.411	2
+Nuevo Paso Nazareno (Chichicazapa)		MX	Oaxaca	18.297	-96.347	2
+Nueva Fuerza		PH	Central Visayas	9.846	124.167	2
+Nuevo Vigía		PA	Colón	9.244	-79.609	2
+Nupaky		CZ	Central Bohemia	49.994	14.602	2
+Nueva Esperanza		HN	Yoro Department	15.267	-87.600	2
+Nurri		IT	Sardinia	39.711	9.230	2
+Nukunuku		TO	Tongatapu	-21.133	-175.300	2
+Nuevo Sitalá		MX	Chiapas	17.139	-92.483	2
+Nuevo Chamelecón		HN	Cortés Department	15.383	-88.017	2
+Nuevo Vicente Guerrero (El Chichonal)		MX	Chiapas	16.485	-92.871	2
+Nuevo Emperador		PA	Panamá Oeste Province	9.003	-79.730	2
+Nueva Independencia		MX	Chiapas	15.783	-92.209	2
+Nurzec-Stacja		PL	Podlasie	52.462	23.086	2
+Nuxco		MX	Guerrero	17.209	-100.756	2
+Nuevo Limar		MX	Chiapas	17.455	-92.399	2
+Nunningen		CH	Solothurn	47.394	7.620	2
+Nukerke		BE	Flanders	50.796	3.595	2
+Nuevo Tantoán		MX	Tamaulipas	22.427	-98.571	2
+Nus		IT	Aosta Valley	45.740	7.467	2
+Nuevo Milenio Valdivia		MX	Chiapas	15.503	-92.949	2
+Nusco		IT	Campania	40.888	15.092	2
+Nūr ‘Alī Beyg		IR	Markazi	35.053	50.290	2
+Nuevo México		MX	Puebla	19.455	-97.618	2
+Nurachi		IT	Sardinia	39.975	8.540	2
+Nuevo San Carlitos		PA	Chiriquí Province	8.462	-82.442	2
+Nuevo Balsas		MX	Guerrero	18.033	-99.759	2
+Nucşoara		RO	Arges	45.333	24.783	2
+Nuevo San Juan Chamula		MX	Chiapas	16.144	-91.444	2
+Nuino		UA	Volyn	51.546	24.910	2
+Nübbel		DE	Schleswig-Holstein	54.272	9.617	2
+Nuevo Centro de Población Agrícola el Chacón		MX	Hidalgo	20.070	-98.739	2
+Nueva Tenochtitlán (Rizo de Oro)		MX	Chiapas	16.476	-94.081	2
+Nueva División del Bayo (Guatemala)		MX	Tabasco	17.840	-92.489	2
+Nunziata		IT	Sicily	37.759	15.171	2
+Nuevo Juan del Grijalva		MX	Chiapas	17.427	-93.372	2
+Nuevo Amatenango		MX	Chiapas	15.509	-92.110	2
+Nutter Fort		US	West Virginia	39.263	-80.320	2
+Nueva Colombia		MX	Chiapas	15.697	-92.721	2
+Nuñomoral		ES	Extremadura	40.407	-6.246	2
+Nuovo Centro Urbano Poggioreale		IT	Sicily	37.764	13.036	2
+Nuevo Torno Largo		MX	Tabasco	18.432	-93.164	2
+Nucet		RO	Bihor County	46.487	22.558	2
+Nueva Jarilla		ES	Andalusia	36.758	-6.031	1
+Nuevo San Juan		PA	Colón	9.226	-79.666	1
+Nuevo León		MX	Coahuila	25.719	-103.295	1
+Nuaillé		FR	Pays de la Loire	47.095	-0.796	1
+Nuevo Pumpuapa (Cereso)		MX	Chiapas	14.926	-92.365	1
+Nule		IT	Sardinia	40.463	9.191	1
+Nuevo Michoacán (Estación Riíto)		MX	Sonora	32.166	-114.962	1
+Nuevo Francisco León		MX	Chiapas	17.030	-91.322	1
+Nuevo Guerrero		MX	Guerrero	18.226	-100.526	1
+Nuestra Señora de Talavera		AR	Salta	-25.460	-63.779	1
+Nueil-sur-Layon		FR	Pays de la Loire	47.118	-0.366	1
+Nuevo Xochimilco		MX	Chiapas	17.454	-93.369	1
+Nueva Armenia		HN	Atlántida Department	15.796	-86.498	1
+Nuevo Nicapa		MX	Chiapas	17.635	-93.072	1
+Nueva Libertad		MX	Chiapas	15.757	-92.201	1
+Nunda		US	New York	42.580	-77.942	1
+Nuevo Urecho		MX	Michoacán	19.166	-101.868	1
+Numana		IT	The Marches	43.511	13.621	1
+Nuevo Vallarta		MX	Nayarit	20.702	-105.294	1
+Nueva Independencia		MX	Chiapas	15.673	-92.576	1
+Nunchía		CO	Casanare Department	5.636	-72.195	1
+Nueva Primavera		MX	San Luis Potosí	21.913	-98.858	1
+Nurallao		IT	Sardinia	39.789	9.078	1
+Nudol’		RU	Moscow Oblast	56.100	36.517	1
+Nuijamaa		FI	South Karelia	60.960	28.551	1
+Nuevo San Martín		MX	Oaxaca	17.580	-95.523	1
+Nūrābād		IR	Fars	27.409	53.006	1
+Nuevo San José Independencia		MX	Veracruz	18.389	-96.061	1
+Nueva Libertad (El Colorado)		MX	Chiapas	15.899	-92.059	1
+Nuxis		IT	Sardinia	39.155	8.740	1
+Nützen		DE	Schleswig-Holstein	53.863	9.921	1
+Nuevo Volcán Chichonal		MX	Chiapas	17.773	-93.110	1
+Nuraxinieddu		IT	Sardinia	39.938	8.599	1
+Nuevo Cereso Regional de Altamira		MX	Tamaulipas	22.461	-98.008	1
+Nulsen		AU	Western Australia	-33.857	121.875	1
+Nuntași		RO	Constanța County	44.538	28.649	1
+Nuevo Xcán		MX	Quintana Roo	20.869	-87.603	1
+Nuevo Naranjo		MX	Chiapas	17.154	-93.433	1
+Nueva Palestina		MX	Chiapas	16.493	-93.634	1
+Nußdorf am Haunsberg		AT	Salzburg	47.959	13.009	1
+Nuillé-sur-Vicoin		FR	Pays de la Loire	47.985	-0.783	1
+Nueva Jalapa		HN	Santa Bárbara Department	14.917	-88.333	1
+Nueva Frontera		MX	Guerrero	16.888	-99.816	1
+Nueva América		MX	Chiapas	15.922	-92.306	1
+Nudersdorf		DE	Saxony-Anhalt	51.930	12.596	1
+Nueva Morelia		MX	Chiapas	15.618	-92.145	1
+Nuevo Renacer		NI	León Department	12.482	-86.478	1
+Nuevo Pacayal		MX	Chiapas	15.661	-92.315	1
+Nusse		DE	Schleswig-Holstein	53.657	10.584	1
+Nuevo Carmen Tonapac		MX	Chiapas	16.697	-92.956	1
+Nuevo Crucitas		MX	San Luis Potosí	22.108	-99.204	1
+Nueva Libertad		MX	Chiapas	16.090	-92.809	1
+Nuevo Refugio de Afuera (Nuevo Refugio)		MX	Jalisco	20.549	-102.707	1
+Nueva Ameyalco		MX	México	19.298	-99.505	1
+Nuevo Renacimiento 2000		MX	Veracruz	20.436	-97.071	1
+Nuevo Orizaba		MX	Chiapas	16.082	-90.633	1
+Nuevo Teapa		MX	Veracruz	18.075	-94.321	1
+Nucșoara de Jos		RO	Prahova	45.291	26.108	1
+Nuevo Huixtán		MX	Chiapas	16.156	-91.413	1
+Nueva Granada		HN	Cortés Department	15.117	-88.100	1
+Nuffield		GB	England	51.579	-1.035	1
+Nueva Palestina (Nandayacuti)		MX	Chiapas	16.663	-92.973	1
+Nuevo Poza Rica		MX	Chiapas	16.164	-91.409	1
+Nuevo Mieleras		MX	Coahuila	25.441	-103.335	1
+Nueva Colonia Copalillo (El Atorón)		MX	Guanajuato	20.752	-101.375	1
+Nuevo Resplandor		MX	Chiapas	15.963	-92.301	1
+Nuragus		IT	Sardinia	39.778	9.037	1
+Nuevo Pescadito de Abajo		MX	Oaxaca	18.238	-96.354	1
+Nuevo Ahuacatitla		MX	San Luis Potosí	21.926	-98.650	1
+Nuevo Momón		MX	Chiapas	16.330	-91.743	1
+Nueva Florida		HN	Yoro Department	15.467	-87.500	1
+Nueva Tenochtitlán		MX	Chiapas	15.194	-92.415	1
+Nuevo Lindero		MX	Guanajuato	20.958	-101.638	1
+Nuevo Pescadito de Abajo Dos		MX	Oaxaca	18.147	-96.401	1
+Nuevo Cuyutlán		MX	Colima	19.020	-104.118	1
+Nuevo San Miguel Mitontic (Punta de Piedad)		MX	Chiapas	16.800	-92.947	1
+Nuevo Guararé		PA	Panamá Oeste Province	8.944	-79.719	1
+Nueva Esperanza		MX	Veracruz	17.497	-94.163	1
+Nueva Victoria		MX	Chiapas	15.020	-92.472	1
+Nueva Armenia		HN	Copán Department	15.033	-89.100	1
+Nugola		IT	Tuscany	43.578	10.441	1
+Nuevo Atoyac		MX	Veracruz	17.657	-94.404	1
+Nuevo Uruapan		MX	Baja California	30.073	-115.708	1
+Ñumi		PY	Guairá	-25.951	-56.330	1
+Nuevo Colón		CO	Boyacá	5.354	-73.457	1
+Nuevo Valle de Moreno		MX	Guanajuato	21.212	-101.425	1
+Nuevo Graseros		MX	Durango	25.258	-103.743	1
+Nuevo Morelos		MX	Tamaulipas	24.001	-98.331	1
+Nuevo Pescadito de Málzaga (La Breña)		MX	Oaxaca	18.353	-96.381	1
+Nurnus		AM	Kotayk	40.346	44.603	1
+Nunney		GB	England	51.207	-2.379	1
+Nueva Galilea		MX	Chiapas	17.318	-91.853	1
+Nuevo Llano Grande		MX	Chiapas	15.822	-91.921	1
+Nucourt		FR	Île-de-France	49.159	1.853	1
+Nünschweiler		DE	Rheinland-Pfalz	49.224	7.507	1
+Nünschweiler	Nuenschweiler	DE	Rheinland-Pfalz	49.224	7.507	1
+Nuevo Centro de Población Tlachichuca		MX	Puebla	19.282	-97.569	1
+Nughedu San Nicolò		IT	Sardinia	40.557	9.021	1
+Nuevo Progreso		MX	Baja California	32.466	-116.782	1
+Núñez		MX	San Luis Potosí	22.689	-100.506	1
+Nueva Londres		PY	Caaguazú Department	-25.404	-56.549	1
+Nuevo Progreso		MX	Oaxaca	16.522	-97.894	1
+Nueva Libertad		MX	Chiapas	15.407	-92.706	1
+Nucetu		RO	Călărași County	44.395	26.900	1
+Nūrsar		IR	Māzandarān	36.687	51.325	1
+Nucșoara de Sus		RO	Prahova	45.281	26.114	1
+Nuevo Veracruz		MX	Chiapas	16.086	-90.682	1
+Nuevo Capirio		MX	Michoacán	18.864	-102.119	1
+Nuevo Miramar		MX	San Luis Potosí	21.381	-99.033	1
+Nuevo Galeana		MX	Guerrero	18.546	-100.628	1
+Nuevo Centla		MX	Tabasco	18.623	-92.525	1
+Nuevo Reque		PE	Lambayeque	-6.880	-79.815	1
+Nūq		IR	Razavi Khorasan	34.293	58.159	1
+Nuevo Chicayán		MX	Veracruz	21.763	-98.171	1
+Nuevo Santa Elena de Aceves (El Capricho)		MX	Guanajuato	20.474	-101.978	1
+Nur		PL	Mazovia	52.668	22.322	1
+Nußdorf		AT	Tyrol	46.833	12.800	1
+Nuevo Tejamanil		MX	Veracruz	20.723	-97.392	1
+Nuevo Centro de Población Ejidal el 30		MX	Sinaloa	24.610	-107.389	1
+Nuevo Progreso		MX	Oaxaca	17.138	-95.050	1
+Nuevo Cantón		MX	Veracruz	17.324	-94.527	1
+Nuevo Celedin		PE	San Martín Department	-6.586	-76.537	1
+Nusnäs		SE	Dalarna	60.967	14.633	1
+Nusnäs	Nusnaes	SE	Dalarna	60.967	14.633	1
+Nueva Vida		PE	Loreto	-5.552	-76.693	1
+Nueva Rosita		MX	Campeche	18.294	-90.738	1
+Nueva Vaquería		MX	Veracruz	19.094	-97.212	1
+Nueva Providencia		MX	Chiapas	16.379	-91.363	1
+Nuh		TR	Afyonkarahisar Province	38.596	30.332	1
+Nuevo Zoquiapan		MX	Puebla	20.438	-97.761	1
+Nulkaba		AU	New South Wales	-32.810	151.348	1
+Nuevo Chespal		MX	Chiapas	15.115	-92.211	1
+Nueva Samaria		MX	Chiapas	17.196	-91.612	1
+Nuevo Valle (Ex-Hacienda del Valle)		MX	Jalisco	20.471	-102.588	1
+Nueva Patria		MX	Oaxaca	18.313	-96.427	1
+Nucla		US	Colorado	38.269	-108.548	1
+Nueva Granada		MX	Chiapas	14.983	-92.283	1
+Nueva Sabanilla		MX	Chiapas	16.265	-91.222	1
+Nuevo Paraíso		MX	Chiapas	16.889	-92.071	1
+Nueva Esperanza		PE	Tumbes	-3.642	-80.607	1
+Nuevo Paraíso		PA	Bocas del Toro Province	9.286	-82.411	1
+Nueva Esperanza		MX	Tabasco	17.874	-92.544	1
+Nuova Conza della Campania		IT	Campania	40.859	15.336	1
+Nuevo Progreso		MX	Tamaulipas	23.176	-97.950	1
+Nucatilí		MX	Chiapas	16.685	-92.922	1
+Nueva Luz		PE	Cuzco Department	-11.468	-73.032	1
+Nuevo Carrizal		MX	Puebla	20.501	-97.895	1
+Nuis		NL	Groningen	53.151	6.306	1
+Nueva Colombia		PY	Cordillera Department	-25.188	-57.305	1
+Nuevo Chihuahua		MX	Chiapas	16.255	-90.504	1
+Nuevo Aquismón		MX	San Luis Potosí	22.326	-98.819	1
+Nueva Tabasqueña		MX	Veracruz	17.523	-93.999	1
+Nuevo Cueytzén		MX	San Luis Potosí	21.696	-98.873	1
+Nuevo Villaflores		MX	Chiapas	15.856	-91.978	1
+Nuevo México		MX	Chiapas	15.687	-92.102	1
+Nuangola		US	Pennsylvania	41.155	-75.978	1
+Nuevo Mazapa		MX	Chiapas	15.776	-92.140	1
+Nuevo Mezcalapa		MX	Chiapas	16.973	-93.448	1
+Nuevo Progreso Dos		MX	Campeche	18.620	-90.915	1
+Nuevo México		MX	Chiapas	16.569	-92.085	1
+Nuevo Rocafuerte		EC	Orellana Province	-0.926	-75.402	1
+Nunderi		AU	New South Wales	-28.322	153.460	1
+Nuevo Bosque		MX	México	19.496	-100.035	1
+Nuevo Copaltepec		MX	México	18.384	-100.287	1
+Nuevo Pescadito de Enmedio		MX	Oaxaca	18.271	-96.379	1
+Nueva Chontalpa		MX	Campeche	18.477	-91.093	1
+Nuevo Paso Nacional		MX	Oaxaca	18.243	-96.397	1
+Nußbach		DE	Rheinland-Pfalz	49.633	7.700	1
+Nuevo Mundo		MX	Zacatecas	22.734	-102.204	1
+Nubia		IT	Sicily	37.978	12.513	1
+Nuez de Ebro		ES	Aragon	41.590	-0.668	1
+Nueva Coapa (Estación Echegaray)		MX	Chiapas	15.625	-93.166	1
+Nuevo Amanecer		MX	Querétaro	20.186	-100.119	1
+Nüzhetiye		TR	Kocaeli	40.640	29.863	1
+Nüzhetiye	Nuezhetiye	TR	Kocaeli	40.640	29.863	1
+Nuevo Andoas		PE	Loreto	-2.808	-76.455	1
+Nuevo Mariscal		MX	Chiapas	16.979	-91.184	1
+Nueva Esperanza		MX	Chiapas	16.213	-93.289	1
+Nuevo Israel		MX	Jalisco	20.698	-103.267	1
+Nueva Morelia		MX	Chiapas	15.758	-92.449	1
+Nuevo Brasil		MX	Chiapas	15.198	-92.533	1
+Nueva Esperanza Uno		MX	Chiapas	15.442	-92.243	1
+Nuevo Zinacantán		MX	Chiapas	16.604	-92.521	1
+Nuevo Sonora		MX	Chiapas	17.423	-91.887	1
+Nuevo Cerro Mojarra		MX	Oaxaca	17.446	-95.329	1
+Nuevo Vicencio		MX	Puebla	19.288	-97.686	1
+Nueva Independencia (Ampliación Calera)		MX	Chiapas	15.207	-92.347	1
+Nuevo Tonosí		PA	Colón	9.556	-79.613	1
+Nuevo Ayotoxco		MX	San Luis Potosí	21.456	-98.840	1
+Nueva Costa Rica		MX	Chiapas	15.468	-92.813	1
+Nueva Libertad		MX	Chiapas	16.267	-92.280	1
+Nueva Esperanza (La Esperanza)		MX	Chiapas	17.111	-91.677	1
+Nuevo Poblado el Hato		MX	Veracruz	17.937	-94.969	1
+Nuevo San Carlos		MX	Chiapas	16.693	-91.967	1
+Nuevo San Diego (El Caballo)		MX	Durango	24.954	-105.974	1
+Nuevo Becar		MX	Quintana Roo	18.725	-89.131	1
+Nūrā’ī-ye Now		IR	Fars	27.359	53.118	1
+Nuevo Horizonte		PE	Amazonas	-5.836	-78.526	1
+Nuraxi Figus		IT	Sardinia	39.223	8.433	1
+Nuevo Potrero		MX	Veracruz	18.105	-95.608	1
+Nueva Colonia San Carlos		MX	Guanajuato	21.049	-101.593	1
+Nueva Pastoría		MX	Zacatecas	23.587	-101.912	1
+Nuevo Progreso (Casas Viejas)		MX	Michoacán	20.049	-101.651	1
+Nussdorf ob der Traisen		AT	Lower Austria	48.353	15.696	1
+Nuevo Rodulfo Figueroa		MX	Chiapas	16.221	-91.262	1
+Nutiví		PA	Ngöbe-Buglé Comarca	8.871	-81.841	1
+Nuevo Jerusalén		MX	Chiapas	16.896	-92.026	1
+Nuelles		FR	Auvergne-Rhône-Alpes	45.850	4.623	1
+Nuevo Tenancingo		MX	Puebla	20.424	-97.925	1
+Nukunonu		TK	Nukunonu	-9.200	-171.848	1
+Nueva América		MX	Chiapas	15.284	-92.443	1
+Nuevo San Gregorio		MX	Chiapas	15.845	-91.984	1
+Nussdorf am Attersee		AT	Upper Austria	47.883	13.517	1
+Nueva Reforma		MX	Chiapas	16.188	-90.586	1
+Nunapitchuk		US	Alaska	60.897	-162.459	1
+Nuevo Santo Tomás		MX	Chiapas	16.203	-91.410	1
+Nundle		AU	New South Wales	-31.465	151.126	1
+Nuevo San Joaquín		MX	Chiapas	17.278	-91.758	1
+Nueva Libertad		MX	Chiapas	17.101	-91.308	1
+Nuevo México		MX	Chiapas	17.208	-93.580	1
+Nuevo Poblado el Caracol		MX	Guerrero	17.959	-100.022	1
+Nucet		RO	Prahova	45.159	26.288	1
+Nughedu Santa Vittoria		IT	Sardinia	40.101	8.952	1
+Nuevo Jericó		MX	Chiapas	17.132	-91.543	1
+Nuevo San Juan Chamula		MX	Chiapas	16.899	-93.515	1
+Nuevo Conhuás		MX	Campeche	18.541	-89.923	1
+Nuevo Matzám		MX	Chiapas	16.123	-91.363	1
+Nueva Santa Cruz		PE	San Martín Department	-5.868	-77.422	1
+Nußbaum		DE	Rheinland-Pfalz	49.800	7.617	0
+Nusbaum		DE	Rheinland-Pfalz	49.917	6.350	0
+Nueno		ES	Aragon	42.267	-0.439	0
+Nuevo Chagres		PA	Colón	9.240	-80.083	0
+Nueva Villa de las Torres		ES	Castille and León	41.268	-5.057	0
+Nuévalos		ES	Aragon	41.212	-1.790	0
+Nureci		IT	Sardinia	39.823	8.975	0
+Nutteln		DE	Schleswig-Holstein	53.988	9.387	0
+Nueva Arenosa		PA	Panamá Oeste Province	8.870	-79.997	0
+Nucetto		IT	Piedmont	44.340	8.060	0
+Nuestro Amo		PA	Coclé	8.448	-80.594	0
+Nuño Gómez		ES	Castille-La Mancha	40.114	-4.620	0
+Nürburg		DE	Rheinland-Pfalz	50.333	6.950	0
+Nuario		PA	Los Santos Province	7.527	-80.320	0
+Nu'erbage		CN	Xinjiang	37.112	79.921	0
+Nuajena		ID	East Nusa Tenggara	-8.730	121.747	0
+Nuakota		ID	East Nusa Tenggara	-8.829	121.697	0
+Nuamuri		ID	East Nusa Tenggara	-8.587	121.861	0
+Nuamuzi		ID	East Nusa Tenggara	-8.857	121.012	0
+Nuanchitang		CN	Liaoning	41.028	120.664	0
+Nuanquan		CN	Inner Mongolia	39.698	111.733	0
+Nuanquan		CN	Liaoning	40.382	122.503	0
+Nuasepu		ID	East Nusa Tenggara	-8.796	121.635	0
+Nubma		CN	Tibet	29.464	89.636	0
+Nueva Arica		PE	Lambayeque	-6.873	-79.343	0
+Nueva Cajamarca		PE	San Martín Department	-5.941	-77.308	0
+Nueva Era		PH	Ilocos	17.916	120.664	0
+Nueva Esperanza		AR	Santiago del Estero	-26.199	-64.238	0
+Nueva Manoa		BO	Pando	-9.718	-65.395	0
+Nueva Paz		CU	Mayabeque	22.762	-81.756	0
+Nueva Providencia		PA	Colón	9.263	-79.816	0
+Nueva Requena		PE	Ucayali	-8.311	-74.862	0
+Nueva Tarqui		EC	Morona-Santiago Province	-3.459	-78.664	0
+Nuevo Lima		PE	San Martín Department	-7.100	-76.472	0
+Nuevo Occoro		PE	Huancavelica	-12.595	-75.020	0
+Nuevo Progreso		PE	Huánuco Department	-8.453	-76.324	0
+Nuga		MN	Dzabkhan	48.317	95.117	0
+Nuhawala		ID	East Nusa Tenggara	-8.375	124.239	0
+Nukuoro		FM	Pohnpei State	3.836	154.971	0
+Nularan		ID	East Nusa Tenggara	-9.614	124.666	0
+Numancia		PH	Western Visayas	11.706	122.328	0
+Numba		ID	East Nusa Tenggara	-8.807	121.526	0
+Numeto		ID	East Nusa Tenggara	-9.768	124.276	0
+Nunang		ID	East Nusa Tenggara	-8.720	120.004	0
+Nunbaki		ID	East Nusa Tenggara	-9.848	124.167	0
+Nunbaundelha		ID	East Nusa Tenggara	-10.172	123.570	0
+Nunbaunsabu		ID	East Nusa Tenggara	-10.172	123.566	0
+Nung Udoe		NG	Akwa Ibom State	4.917	7.963	0
+Nungga		ID	West Nusa Tenggara	-8.483	118.793	0
+Nunhala		ID	East Nusa Tenggara	-9.622	124.492	0
+Nunhila		ID	East Nusa Tenggara	-10.168	123.571	0
+Nunkurus		ID	East Nusa Tenggara	-10.063	123.827	0
+Nunleu		ID	East Nusa Tenggara	-9.880	124.624	0
+Nunmanu		ID	East Nusa Tenggara	-10.043	124.338	0
+Nunpo		ID	East Nusa Tenggara	-9.485	124.356	0
+Nunsena		ID	East Nusa Tenggara	-9.519	124.449	0
+Nunsena		ID	East Nusa Tenggara	-9.528	124.169	0
+Nunthorpe		GB	England	54.529	-1.184	0
+Nunukae		ID	East Nusa Tenggara	-8.801	121.153	0
+Nunumeu Timur		ID	East Nusa Tenggara	-9.863	124.299	0
+Nunutba		ID	East Nusa Tenggara	-10.218	123.627	0
+Nunutoko		ID	East Nusa Tenggara	-9.948	124.633	0
+Nuojiang		CN	Sichuan	31.916	107.243	0
+Nuomin		CN	Inner Mongolia	49.195	123.732	0
+Nuoxizhi		CN	Hubei	30.279	109.629	0
+Nur		CN	Xinjiang	36.325	81.060	0
+Nurabelen		ID	East Nusa Tenggara	-8.517	122.826	0
+Nurettin		TR	Muş	39.229	42.418	0
+Nurettin		TR	Muş	39.281	42.507	0
+Nurigai		CN	Inner Mongolia	39.494	101.080	0
+Nurobod Shahri		UZ	Samarqand Region	39.609	66.287	0
+Nurota Shahri		UZ	Navoiy Region	40.568	65.679	0
+Nusaherang		ID	West Java	-7.009	108.445	0
+Nusajaya		ID	West Nusa Tenggara	-8.482	118.306	0
+Nusplingen		DE	Baden-Wurttemberg	48.133	8.892	0
+Nuwen Muren		CN	Heilongjiang	46.751	123.601	0
+Núi Đèo		VN	Hai Phong	20.916	106.674	0
+Núi Đèo	Nui GJeo	VN	Hai Phong	20.916	106.674	0
+Núi Đối		VN	Hai Phong	20.751	106.669	0
+Núi Đối	Nui GJoi	VN	Hai Phong	20.751	106.669	0
+Nübel		DE	Schleswig-Holstein	54.563	9.586	0
+Nübu		CN	Zhejiang	29.263	119.461	0
+Nübu	Nuebu	CN	Zhejiang	29.263	119.461	0
+Nüden		MN	East Gobi Aymag	43.583	110.467	0
+Nūrgal		AF	Kunar	34.613	70.765	0
+Nūsay		AF	Badakhshan	38.444	70.804	0

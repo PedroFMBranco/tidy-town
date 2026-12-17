@@ -1,0 +1,19 @@
+Iizuka		JP	Fukuoka	33.637	130.687	126
+Iizuka	Iidzuka	JP	Fukuoka	33.637	130.687	126
+Iizuka	Iisuka	JP	Fukuoka	33.637	130.687	126
+Iizuka	Iizuka-chhi	JP	Fukuoka	33.637	130.687	126
+Budapest III. kerület	III. kerület	HU	Budapest	47.542	19.045	124
+Iğdır	Iidir	TR	Iğdır	39.924	44.045	102
+Iida		JP	Nagano	35.520	137.821	102
+Iida	Iida-chhi	JP	Nagano	35.520	137.821	102
+Iisalmi		FI	North Savo	63.559	27.191	20
+Iiyama		JP	Nagano	36.850	138.367	20
+Iijima		JP	Fukui	36.090	136.360	19
+Iitomi		JP	Yamanashi	35.433	138.433	11
+Ii		FI	North Ostrobothnia	65.317	25.373	10
+Iijima		JP	Nagano	35.667	137.933	9
+Iitti		FI	Paijat-Hame	60.895	26.339	6
+Iizakamachi		JP	Fukushima	37.833	140.450	6
+III kaupunginosa		FI	Southwest Finland	60.444	22.266	3
+Iidabashi		JP	Tokyo	35.700	139.749	3
+Iisaku		EE	Ida-Virumaa	59.101	27.308	1

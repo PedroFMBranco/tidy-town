@@ -1,0 +1,50 @@
+Kpalimé		TG	Plateaux	6.900	0.633	75
+Kpandu		GH	Volta	6.995	0.293	28
+Kpozoun		BJ	Zou	7.229	2.213	27
+Kpotè		CI	Bas-Sassandra District	4.871	-6.534	9
+Kpandae		GH	Northern	8.469	-0.011	9
+Kpada		CI	Bas-Sassandra District	5.780	-6.485	9
+Kpouébo		CI	Lacs District	6.334	-4.856	7
+Kpangban		CI	Bas-Sassandra District	5.582	-6.754	5
+Kpadagnoa		CI	Goh-Djiboua	5.576	-5.906	5
+Kpapekou		CI	Goh-Djiboua	6.251	-5.951	4
+Kpéso		CI	Woroba	8.409	-5.888	4
+Kparognoua		CI	Goh-Djiboua	5.674	-5.983	3
+Kpangouen		CI	Montagnes	7.429	-7.519	3
+Kpogrobouo		CI	Goh-Djiboua	6.253	-6.125	3
+Kpoussoussou		CI	Yamoussoukro	6.751	-5.237	2
+Kpanzaopleu		CI	Montagnes	7.415	-7.854	2
+Kpafonon		CI	Savanes District	9.689	-6.499	2
+Kpanpleu-Sin-Houyé		CI	Montagnes	7.329	-8.312	2
+Kpata		CI	Montagnes	7.719	-7.546	2
+Kpeungarikaha		CI	Savanes District	9.375	-5.498	2
+Kpogouin		CI	Montagnes	7.599	-7.941	2
+Kpoleu		CI	Montagnes	7.524	-8.326	2
+Kpatasso		CI	Goh-Djiboua	5.702	-5.059	2
+Kpantouopleu		CI	Montagnes	6.886	-8.314	2
+Kplessou		CI	Lacs District	6.554	-5.205	2
+Kpana-Ouélasso		CI	Vallée du Bandama District	8.203	-4.337	1
+Kpolessou		CI	Lacs District	7.310	-4.950	1
+Kpéfélé		CI	Vallée du Bandama District	8.143	-5.036	1
+Kpangouiné		CI	Montagnes	7.186	-7.878	1
+Kpobli		CI	Montagnes	6.547	-8.281	1
+Kpakpanou		CI	Lacs District	7.782	-4.460	1
+Kpékekro		CI	Vallée du Bandama District	7.742	-4.784	1
+Kprako		CI	Lacs District	6.795	-4.648	1
+Kpan Houyé		CI	Montagnes	7.454	-8.349	1
+Kprogouélé		CI	Montagnes	7.532	-7.338	1
+Kpokpokouédouo		CI	Zanzan District	9.004	-2.767	1
+Kpakièpleu		CI	Montagnes	7.307	-8.135	1
+Kpabli		CI	Montagnes	6.604	-8.494	1
+Kplonou		CI	Vallée du Bandama District	7.572	-4.706	1
+Kpanleu		CI	Montagnes	6.713	-8.353	1
+Kpoti-Takikro		CI	Vallée du Bandama District	7.754	-5.096	1
+Kpanzégbeupleu		CI	Montagnes	7.121	-8.171	1
+Kpobikro		CI	Lacs District	7.399	-4.536	1
+Kpéapleu		CI	Montagnes	7.103	-8.230	1
+Kpanguidouopleu		CI	Montagnes	7.309	-8.233	1
+Kpato-Djamalabo		CI	Lacs District	7.108	-5.289	1
+Kpampleu		CI	Montagnes	7.435	-7.801	1
+KPD		UA	Donetsk	48.693	37.579	1
+Kpomassè		BJ	Atlantique	6.462	1.994	0
+Kpor		NG	Rivers State	4.653	7.284	0

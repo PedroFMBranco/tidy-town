@@ -1,0 +1,2684 @@
+Beijing	Pechin	CN	Beijing	39.907	116.397	18961
+Beijing	Pechino	CN	Beijing	39.907	116.397	18961
+Beijing	Pechinu	CN	Beijing	39.907	116.397	18961
+Beijing	Pechinum	CN	Beijing	39.907	116.397	18961
+Beijing	Pecinum	CN	Beijing	39.907	116.397	18961
+Beijing	Pei-ching	CN	Beijing	39.907	116.397	18961
+Beijing	Pei-ching-shih	CN	Beijing	39.907	116.397	18961
+Beijing	Pei-p'ing	CN	Beijing	39.907	116.397	18961
+Beijing	Pei-p'ing-shih	CN	Beijing	39.907	116.397	18961
+Beijing	Peken	CN	Beijing	39.907	116.397	18961
+Beijing	Pekin	CN	Beijing	39.907	116.397	18961
+Beijing	Pekina	CN	Beijing	39.907	116.397	18961
+Beijing	Pekinas	CN	Beijing	39.907	116.397	18961
+Beijing	Peking	CN	Beijing	39.907	116.397	18961
+Beijing	Pekini	CN	Beijing	39.907	116.397	18961
+Beijing	Pekino	CN	Beijing	39.907	116.397	18961
+Beijing	Peping	CN	Beijing	39.907	116.397	18961
+Beijing	Pequim	CN	Beijing	39.907	116.397	18961
+Beijing	Pequin	CN	Beijing	39.907	116.397	18961
+Beijing	Pet-kin	CN	Beijing	39.907	116.397	18961
+Beijing	Peycing	CN	Beijing	39.907	116.397	18961
+Beijing	peyjin	CN	Beijing	39.907	116.397	18961
+Karachi	pechs	PK	Sindh	24.861	67.010	11624
+Bengaluru	penkalur	IN	Karnataka	12.972	77.594	8495
+Saint Petersburg	Peterburg	RU	St. Petersburg	59.939	30.314	5352
+Saint Petersburg	Peterburgo	RU	St. Petersburg	59.939	30.314	5352
+Saint Petersburg	Peterburi	RU	St. Petersburg	59.939	30.314	5352
+Saint Petersburg	Petersburg	RU	St. Petersburg	59.939	30.314	5352
+Saint Petersburg	Petrapilis	RU	St. Petersburg	59.939	30.314	5352
+Saint Petersburg	Petrograd	RU	St. Petersburg	59.939	30.314	5352
+Saint Petersburg	Petrogrado	RU	St. Petersburg	59.939	30.314	5352
+Saint Petersburg	Petrohrad	RU	St. Petersburg	59.939	30.314	5352
+Saint Petersburg	Petropolis	RU	St. Petersburg	59.939	30.314	5352
+Saint Petersburg	Petursborg	RU	St. Petersburg	59.939	30.314	5352
+Bangkok	penkak	TH	Bangkok	13.754	100.501	5104
+Peshawar		PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	Pesabar	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	Pesavar	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	Pesavara	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	Pesavaras	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	Pesavaro	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	Pesaver	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	Peschawar	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	Peshavar	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	Peshovar	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	Pesjawar	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	Peszawar	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	Pexauar	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	pecavar	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	pes war	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	pesa'oyara	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	peshawaru	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Peshawar	pesyawaleu	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Berlin	Perlin	DE	State of Berlin	52.524	13.411	3426
+Pyongyang	peiyngyang	KP	Pyongyang	39.034	125.754	3222
+Baoding	pea ting	CN	Hebei	38.873	115.462	2740
+Belo Horizonte	pelo aricanc	BR	Minas Gerais	-19.921	-43.938	2722
+Perth		AU	Western Australia	-31.952	115.861	2384
+Perth	Peairt	AU	Western Australia	-31.952	115.861	2384
+Perth	Perta	AU	Western Australia	-31.952	115.861	2384
+Perth	Pertas	AU	Western Australia	-31.952	115.861	2384
+Perth	Perth City	AU	Western Australia	-31.952	115.861	2384
+Perth	Perthia	AU	Western Australia	-31.952	115.861	2384
+Perth	Perto	AU	Western Australia	-31.952	115.861	2384
+Perth	Pet	AU	Western Australia	-31.952	115.861	2384
+Perth	peoseu	AU	Western Australia	-31.952	115.861	2384
+Paris	perisa	FR	Île-de-France	48.853	2.349	2139
+Pretoria	peulitolia	ZA	Gauteng	-25.745	28.188	2113
+Beirut	Peyrutʻ	LB	Beirut	33.893	35.502	1916
+Beirut	peyrut	LB	Beirut	33.893	35.502	1916
+Palembang	Pelembang	ID	South Sumatra	-2.917	104.746	1801
+Budapest	Pest	HU	Budapest	47.498	19.040	1741
+Recife	Pernambuco	BR	Pernambuco	-8.054	-34.881	1653
+Phoenix	Peniki	US	Arizona	33.448	-112.074	1650
+Phnom Penh	Penh	KH	Phnom Penh	11.562	104.916	1574
+Phnom Penh	peunompen	KH	Phnom Penh	11.562	104.916	1574
+Belgrade	pelkiret	RS	Central Serbia	44.804	20.465	1274
+Xuzhou	Pengcheng	CN	Jiangsu	34.204	117.284	1254
+Pekanbaru		ID	Riau	0.517	101.442	1168
+Pekanbaru	Pekanbaroe	ID	Riau	0.517	101.442	1168
+Pekanbaru	pekanbalu	ID	Riau	0.517	101.442	1168
+Prague	peulaha	CZ	Prague	50.088	14.421	1166
+Pest		HU	Budapest	47.500	19.083	1002
+Pest	Peshha	HU	Budapest	47.500	19.083	1002
+Pest	Pesht	HU	Budapest	47.500	19.083	1002
+Pest	Peshta	HU	Budapest	47.500	19.083	1002
+Pest	Pest i Ungarn	HU	Budapest	47.500	19.083	1002
+Pest	Pesta	HU	Budapest	47.500	19.083	1002
+Pest	Peste	HU	Budapest	47.500	19.083	1002
+Pest	Pesth	HU	Budapest	47.500	19.083	1002
+Pest	Pestinum	HU	Budapest	47.500	19.083	1002
+Pest	Pestj	HU	Budapest	47.500	19.083	1002
+Pest	Pesto	HU	Budapest	47.500	19.083	1002
+Pest	Peszt	HU	Budapest	47.500	19.083	1002
+Pest	pei si	HU	Budapest	47.500	19.083	1002
+Pest	peshuto	HU	Budapest	47.500	19.083	1002
+Pest	pesyuteu	HU	Budapest	47.500	19.083	1002
+Perm		RU	Perm Krai	58.010	56.250	982
+Perm	Perem	RU	Perm Krai	58.010	56.250	982
+Perm	Perma	RU	Perm Krai	58.010	56.250	982
+Perm	Perme	RU	Perm Krai	58.010	56.250	982
+Perm	Permia	RU	Perm Krai	58.010	56.250	982
+Perm	Permjo	RU	Perm Krai	58.010	56.250	982
+Perm	Perym	RU	Perm Krai	58.010	56.250	982
+Perm	peiy rm	RU	Perm Krai	58.010	56.250	982
+Perm	peleum	RU	Perm Krai	58.010	56.250	982
+Perm	perumi	RU	Perm Krai	58.010	56.250	982
+Pingdingshan	Peng-teng-san-chhi	CN	Henan	33.731	113.316	979
+Bengbu	Peng-pu	CN	Anhui	32.941	117.361	973
+Baoshan	pea san	CN	Yunnan	25.116	99.164	936
+Odesa	Perlina Chornogo morja	UA	Odesa	46.486	30.744	907
+Benxi	Pen Shi	CN	Liaoning	41.289	123.765	865
+Benxi	Pen-ch'i	CN	Liaoning	41.289	123.765	865
+Benxi	Pen-ch'i-hsien	CN	Liaoning	41.289	123.765	865
+Benxi	Pen-ch'i-hu	CN	Liaoning	41.289	123.765	865
+Benxi	Pen-ch'i-shih	CN	Liaoning	41.289	123.765	865
+Benxi	Pen-hsi	CN	Liaoning	41.289	123.765	865
+Benxi	Pen-hsi-shih	CN	Liaoning	41.289	123.765	865
+Benxi	Pen-si	CN	Liaoning	41.289	123.765	865
+Benxi	Penki	CN	Liaoning	41.289	123.765	865
+Benxi	Penkihu	CN	Liaoning	41.289	123.765	865
+Shangyu	Pekwan	CN	Zhejiang	30.016	120.871	840
+Pietermaritzburg	Petromaritzburgum	ZA	KwaZulu-Natal	-29.617	30.393	839
+João Pessoa	Pessoa	BR	Paraíba	-7.115	-34.863	818
+Petaling Jaya		MY	Selangor	3.107	101.607	808
+Petaling Jaya	Petaling Dzhaja	MY	Selangor	3.107	101.607	808
+Petaling Jaya	petalin jeya	MY	Selangor	3.107	101.607	808
+Petaling Jaya	peutallingjaya	MY	Selangor	3.107	101.607	808
+Freetown	peulitaun	SL	Western Area	8.487	-13.236	803
+San Pedro Sula	Pedro Sula	HN	Cortés Department	15.506	-88.026	801
+Binzhou	Pei-chen	CN	Shandong	37.367	118.017	683
+Frankfurt am Main	peulangkeupuleuteu	DE	Hesse	50.116	8.684	650
+Feira de Santana	peilajisantana	BR	Bahia	-12.267	-38.967	616
+Makhachkala	Petrovsk	RU	Dagestan	42.978	47.500	596
+Makhachkala	Petrovsk-Port	RU	Dagestan	42.978	47.500	596
+Pelentong		MY	Johor	1.524	103.824	584
+Pelentong	Pelentung	MY	Johor	1.524	103.824	584
+Pristina	peulisyutina	XK	Pristina	42.673	21.167	550
+Sungai Petani	Petani	MY	Kedah	5.647	100.488	545
+Fresno	peulejeuno	US	California	36.748	-119.772	542
+Beihai	Pei-hai	CN	Guangxi	21.483	109.115	525
+Beihai	Pei-hai-shih	CN	Guangxi	21.483	109.115	525
+Beihai	Pej-chaj	CN	Guangxi	21.483	109.115	525
+Beihai	Pet-hoi-su	CN	Guangxi	21.483	109.115	525
+Penza		RU	Penza Oblast	53.196	45.011	524
+Penza	Pensa	RU	Penza Oblast	53.196	45.011	524
+Penza	Penza osh	RU	Penza Oblast	53.196	45.011	524
+Penza	Penzae	RU	Penza Oblast	53.196	45.011	524
+Penza	Penze	RU	Penza Oblast	53.196	45.011	524
+Penza	penaja	RU	Penza Oblast	53.196	45.011	524
+Penza	penaza	RU	Penza Oblast	53.196	45.011	524
+Penza	penja	RU	Penza Oblast	53.196	45.011	524
+Erode	Periyar	IN	Tamil Nadu	11.343	77.727	522
+Florianópolis	peullolianopolliseu	BR	Santa Catarina	-27.597	-48.549	509
+Pingliang	Peng-liang-chhi	CN	Gansu	35.539	106.686	505
+Belagavi	pelkam	IN	Karnataka	15.852	74.504	490
+Vereeniging	peleinihing	ZA	Gauteng	-26.673	27.926	475
+Pereira		CO	Risaralda Department	4.814	-75.695	467
+Pereira	Perejra	CO	Risaralda Department	4.814	-75.695	467
+Pereira	pere'ira	CO	Risaralda Department	4.814	-75.695	467
+Pereira	perera	CO	Risaralda Department	4.814	-75.695	467
+Pereira	perira	CO	Risaralda Department	4.814	-75.695	467
+Longshan	Pei-feng	CN	Jilin	42.885	125.137	465
+Longshan	Pei-feng-hsien	CN	Jilin	42.885	125.137	465
+Bắc Giang	Pet-kong	VN	Bac Ninh	21.273	106.195	450
+Bei’an	Pehanchen	CN	Heilongjiang	48.267	126.600	436
+Bei’an	Pei-an	CN	Heilongjiang	48.267	126.600	436
+Bei’an	Pei-an-chen	CN	Heilongjiang	48.267	126.600	436
+Bei’an	Pei-an-hsien	CN	Heilongjiang	48.267	126.600	436
+Bei’an	Pei-an-shih	CN	Heilongjiang	48.267	126.600	436
+Taman Petaling	Petaling	MY	Kuala Lumpur	3.199	101.650	423
+Rio Branco	Penapolis	BR	Acre	-9.975	-67.810	419
+Petrolina		BR	Pernambuco	-9.399	-40.501	418
+Ballari	pellari	IN	Karnataka	15.142	76.924	410
+San-Pédro	Pédro	CI	Bas-Sassandra District	4.749	-6.636	391
+Pétionville		HT	Ouest	18.512	-72.285	377
+Pétionville	Petyon-Vil	HT	Ouest	18.512	-72.285	377
+Florence	peullolenseu	IT	Tuscany	43.779	11.246	367
+Pyeongtaek	Peongtaek	KR	Gyeonggi-do	36.995	127.089	365
+Petare		VE	Miranda	10.477	-66.808	365
+Petare	pei ta lei	VE	Miranda	10.477	-66.808	365
+Petare	petale	VE	Miranda	10.477	-66.808	365
+Fengshan	peongsan gu	TW	Takao	22.627	120.361	356
+Kyzylorda	Perovsk	KZ	Kyzylorda	44.853	65.509	355
+Pengze		CN	Jiangxi	29.899	116.546	350
+Pengze	Pehnczeh	CN	Jiangxi	29.899	116.546	350
+Pengze	Pengtsch	CN	Jiangxi	29.899	116.546	350
+Pengze	Pengtseh	CN	Jiangxi	29.899	116.546	350
+Pengze	Pengtseh-hsien	CN	Jiangxi	29.899	116.546	350
+San Pedro	Pedro	PH	Calabarzon	14.360	121.047	349
+Belfast	pelpast	GB	Northern Ireland	54.597	-5.925	348
+Pizhou	Peixian	CN	Jiangsu	34.311	117.950	343
+Pelotas		BR	Rio Grande do Sul	-31.770	-52.341	336
+Pelotas	Pelotasas	BR	Rio Grande do Sul	-31.770	-52.341	336
+Pelotas	pei luo ta si	BR	Rio Grande do Sul	-31.770	-52.341	336
+Pelotas	pellotaseu	BR	Rio Grande do Sul	-31.770	-52.341	336
+Pelotas	pelotasa	BR	Rio Grande do Sul	-31.770	-52.341	336
+Plovdiv	peullobeudipeu	BG	Plovdiv	42.154	24.750	329
+Birkenhead	Penbedw	GB	England	53.393	-3.015	325
+Pekalongan		ID	Central Java	-6.889	109.675	325
+Baicheng	Pe̍k-siâⁿ-chhī	CN	Jilin	45.618	122.833	317
+Preston	peuleseuteon	GB	England	53.763	-2.705	313
+Percut		ID	North Sumatra	3.625	98.864	311
+Percut	Perkut	ID	North Sumatra	3.625	98.864	311
+Percut	Pertjoet	ID	North Sumatra	3.625	98.864	311
+Percut	Pertjut	ID	North Sumatra	3.625	98.864	311
+Fergana	peleugana	UZ	Fergana	40.384	71.784	299
+Petrópolis		BR	Rio de Janeiro	-22.505	-43.179	295
+Petrópolis	peteulopolliseu	BR	Rio de Janeiro	-22.505	-43.179	295
+Petrópolis	petoroporisu	BR	Rio de Janeiro	-22.505	-43.179	295
+Petrópolis	petropolisa	BR	Rio de Janeiro	-22.505	-43.179	295
+Baiyin	Peh-gin-chhi	CN	Gansu	36.547	104.170	294
+Bergen	perkan	NO	Vestland	60.393	5.324	294
+Ponta Grossa	peng ta ge luo sa	BR	Paraná	-25.095	-50.162	292
+Adıyaman	Pera	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	Perre	TR	Adıyaman Province	37.764	38.276	291
+Plano	peulleino	US	Texas	33.020	-96.699	284
+Poltava	peaൾttava	UA	Poltava	49.589	34.554	280
+Pematangsiantar		ID	North Sumatra	2.959	99.069	279
+Pematangsiantar	Pematangsieantar	ID	North Sumatra	2.959	99.069	279
+Petrozavodsk		RU	Karelia	61.785	34.347	279
+Petrozavodsk	Petrazavodsk	RU	Karelia	61.785	34.347	279
+Petrozavodsk	Petrosavodsk	RU	Karelia	61.785	34.347	279
+Petrozavodsk	Petrosawodsk	RU	Karelia	61.785	34.347	279
+Petrozavodsk	Petroskoi	RU	Karelia	61.785	34.347	279
+Petrozavodsk	Petroskoj	RU	Karelia	61.785	34.347	279
+Petrozavodsk	Petroskoj osh	RU	Karelia	61.785	34.347	279
+Petrozavodsk	Petrozavods'k	RU	Karelia	61.785	34.347	279
+Petrozavodsk	Petrozavodska	RU	Karelia	61.785	34.347	279
+Petrozavodsk	Petrozavodskas	RU	Karelia	61.785	34.347	279
+Petrozavodsk	Petrozavodszk	RU	Karelia	61.785	34.347	279
+Petrozavodsk	Petrozavontsk	RU	Karelia	61.785	34.347	279
+Petrozavodsk	Petrozawodsk	RU	Karelia	61.785	34.347	279
+Petrozavodsk	Petrozawodzk	RU	Karelia	61.785	34.347	279
+Petrozavodsk	peteulojabocheukeu	RU	Karelia	61.785	34.347	279
+Petrozavodsk	petorozavuotsuku	RU	Karelia	61.785	34.347	279
+Petrozavodsk	petrojabhodaska	RU	Karelia	61.785	34.347	279
+Petrozavodsk	petrozavodasaka	RU	Karelia	61.785	34.347	279
+Komsomolsk-on-Amur	Permskoye	RU	Khabarovsk	50.550	137.010	276
+Polokwane	Petriburgum	ZA	Limpopo	-23.904	29.469	272
+Petaẖ Tiqva		IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	Pehtakh-Tikva	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	Petach Tikva	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	Petach Tikwa	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	Petah Tikva	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	Petah Tikwah	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	Petah Tiqwa	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	PetahTiqva	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	Petaj Tikva	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	Petakh Tikva	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	Petakh-Tykva	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	Pethah Tiqva	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	pei ta ti ke wa	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	perra tikva	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	pet ah tik wa	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	peta thikabha	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	peta tikva	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	petaha tikava	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	petaha tikva	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	petaha tikvaha	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	petatikeuba	IL	Central District	32.089	34.887	270
+Fuling	Pei-ling	CN	Chongqing	29.710	107.394	269
+Plymouth	peullimeoseu	GB	England	50.372	-4.143	260
+St. Petersburg	Petersburg	US	Florida	27.771	-82.679	257
+Batu Caves	Peshhery Batu	MY	Selangor	3.238	101.682	254
+Suihua	Pei-lin-tzu	CN	Heilongjiang	46.648	126.967	252
+Suihua	Pei-t'uan-lin-tzu	CN	Heilongjiang	46.648	126.967	252
+Begusarai	pekucaray	IN	Bihar	25.419	86.134	252
+Beibei	Pehpei	CN	Chongqing	29.827	106.436	248
+Beibei	Pei-p'ei-ch'ang	CN	Chongqing	29.827	106.436	248
+Beibei	Pei-p'ei-kuan-li-chu	CN	Chongqing	29.827	106.436	248
+Beibei	Pei-p'ei-shih	CN	Chongqing	29.827	106.436	248
+Bago	Pegou	MM	Bago Region	17.335	96.481	244
+Bago	Pegu	MM	Bago Region	17.335	96.481	244
+Bago	peku	MM	Bago Region	17.335	96.481	244
+Peñalolén		CL	Santiago Metropolitan	-33.468	-70.534	242
+Peñalolén	Pen'jalolen	CL	Santiago Metropolitan	-33.468	-70.534	242
+Peñalolén	pei ni ya luo lun	CL	Santiago Metropolitan	-33.468	-70.534	242
+Peñalolén	penyallollen	CL	Santiago Metropolitan	-33.468	-70.534	242
+Presidente Prudente	per sideng chi pru deng chi	BR	São Paulo	-22.126	-51.389	235
+Pemba		MZ	Cabo Delgado Province	-12.974	40.518	233
+Pemba	Pempa	MZ	Cabo Delgado Province	-12.974	40.518	233
+Pemba	penba	MZ	Cabo Delgado Province	-12.974	40.518	233
+Pemba	peng ba	MZ	Cabo Delgado Province	-12.974	40.518	233
+Fremont	peulimonteu	US	California	37.548	-121.989	232
+San Pedro de Macorís	Pedro de Macorís	DO	San Pedro de Macorís	18.454	-69.309	218
+Novi Sad	Petervarad	RS	Vojvodina	45.252	19.837	215
+Xilin Hot	Pei-tzu-fu	CN	Inner Mongolia	43.967	116.033	213
+Xilin Hot	Pei-tzu-miao	CN	Inner Mongolia	43.967	116.033	213
+Xilin Hot	Peitzemiao	CN	Inner Mongolia	43.967	116.033	213
+Panabo	penabo	PH	Davao Region	7.308	125.684	211
+Pskov	peuseukopeu	RU	Pskov Oblast	57.819	28.332	211
+Little Rock	Petit Roche	US	Arkansas	34.746	-92.290	203
+Little Rock	Petit Rochelle	US	Arkansas	34.746	-92.290	203
+Little Rock	Petit Rocher	US	Arkansas	34.746	-92.290	203
+Fayetteville	peiesbil	US	North Carolina	35.053	-78.878	202
+Petropavl		KZ	North Kazakhstan	54.873	69.151	201
+Petropavl	Petropavel	KZ	North Kazakhstan	54.873	69.151	201
+Petropavl	Petropavla	KZ	North Kazakhstan	54.873	69.151	201
+Petropavl	Petropavlas	KZ	North Kazakhstan	54.873	69.151	201
+Petropavl	Petropavlovs'k	KZ	North Kazakhstan	54.873	69.151	201
+Petropavl	Petropavlovsk	KZ	North Kazakhstan	54.873	69.151	201
+Petropavl	Petropawl	KZ	North Kazakhstan	54.873	69.151	201
+Petropavl	Petropawlowsk	KZ	North Kazakhstan	54.873	69.151	201
+Petropavl	petaropavala	KZ	North Kazakhstan	54.873	69.151	201
+Petropavl	peteulopabeul	KZ	North Kazakhstan	54.873	69.151	201
+Petropavl	petoropaburu	KZ	North Kazakhstan	54.873	69.151	201
+Petropavl	petropabhala	KZ	North Kazakhstan	54.873	69.151	201
+Petropavl	petropavala	KZ	North Kazakhstan	54.873	69.151	201
+Morena	Pech Morena	IN	Madhya Pradesh	26.499	77.995	200
+Beiliu	Pei-liu	CN	Guangxi	22.707	110.349	200
+Beiliu	Pei-liu-hsien	CN	Guangxi	22.707	110.349	200
+Parma	Perma	IT	Emilia-Romagna	44.799	10.326	198
+Peicheng		CN	Jiangsu	34.736	116.925	195
+Peicheng	Pehjsjan'	CN	Jiangsu	34.736	116.925	195
+Peicheng	Peixian	CN	Jiangsu	34.736	116.925	195
+Peoria		US	Arizona	33.581	-112.237	191
+Peoria	Peorija	US	Arizona	33.581	-112.237	191
+Peoria	Periora	US	Arizona	33.581	-112.237	191
+Peoria	pe'ori'a	US	Arizona	33.581	-112.237	191
+Peoria	pe'oriya	US	Arizona	33.581	-112.237	191
+Peoria	pe-olia	US	Arizona	33.581	-112.237	191
+Peoria	periya	US	Arizona	33.581	-112.237	191
+Peoria	peyoriya	US	Arizona	33.581	-112.237	191
+Providence	peulobideonseu	US	Rhode Island	41.824	-71.413	191
+Beipiao	Pehpiao	CN	Liaoning	41.792	120.779	190
+Beipiao	Pei-p'iao	CN	Liaoning	41.792	120.779	190
+Beipiao	Pei-p'iao-chen	CN	Liaoning	41.792	120.779	190
+Beipiao	Pei-p'iao-hsien	CN	Liaoning	41.792	120.779	190
+Pilsen	peil sen	CZ	Plzeň Region	49.747	13.378	188
+Pilsen	pelaja'ina	CZ	Plzeň Region	49.747	13.378	188
+Pilsen	peuljen	CZ	Plzeň Region	49.747	13.378	188
+Pemalang		ID	Central Java	-6.892	109.383	184
+Baishan	Pek-san-chhi	CN	Jilin	41.939	126.420	184
+Petropavlovsk-Kamchatsky		RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petrapaulausk-Kamchacki	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropaulovscum Camtschaticum	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlofsk Kamtsatski	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovs'k-Kamchats'kij	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovsk Kamcatkal	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovsk Kamcatski	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovsk Kamchatski	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovsk Kamciatki	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovsk-Kamcatskij	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovsk-Kamchatkari	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovsk-Kamchatskij	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovsk-Kamchatskiy	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovsk-Kamtchatski	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovsk-Kamtjatskij	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovsk-Kamtsatski	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovsk-Kamtsjatski	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovsk-Kamtsjatskij	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovsk-Kamtxatski	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovska-Kamcatska	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropavlovszk-Kamcsatszkij	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropawlofsk-Kamtsjatski	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	Petropawlowsk-Kamtschatski	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	petaropavalovasaka-kamacatasaki	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	peteulopabeullobseukeukamchacheuki	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	peteulopabeullopeuseukeu kamchaseuki	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	petropabhalobhaska-kamacataski	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	petropavalovaska-kamacatski	RU	Kamchatka	53.064	158.628	181
+Berazategui	perasttekuy	AR	Buenos Aires	-34.765	-58.213	181
+Potchefstroom	peaccephestrum	ZA	North West	-26.717	27.100	178
+Basel	pecel	CH	Basel-City	47.558	7.573	178
+Prizren	Perzeren	XK	Prizren	42.214	20.740	171
+Prizren	Perzerin	XK	Prizren	42.214	20.740	171
+Prizren	peulijeulen	XK	Prizren	42.214	20.740	171
+Plumbon	Pelumbon	ID	West Java	-6.705	108.473	167
+Pembroke Pines		US	Florida	26.003	-80.224	167
+Pembroke Pines	Pembrok-Pajns	US	Florida	26.003	-80.224	167
+Pembroke Pines	Pembrouk Pajns	US	Florida	26.003	-80.224	167
+Pembroke Pines	Pembruk Pajns	US	Florida	26.003	-80.224	167
+Pembroke Pines	pembeulokeupainjeu	US	Florida	26.003	-80.224	167
+Pembroke Pines	pembroka pa'insa	US	Florida	26.003	-80.224	167
+Pembroke Pines	penburokupainzu	US	Florida	26.003	-80.224	167
+Pembroke Pines	peng bu luo ke pai en si	US	Florida	26.003	-80.224	167
+Piraeus	Peiraeus	GR	Attica	37.942	23.646	164
+Piraeus	Peiraia	GR	Attica	37.942	23.646	164
+Piraeus	Peiraias	GR	Attica	37.942	23.646	164
+Piraeus	Peiraiefs	GR	Attica	37.942	23.646	164
+Piraeus	Peiraieus	GR	Attica	37.942	23.646	164
+Piraeus	Peiraievs	GR	Attica	37.942	23.646	164
+Pedreira		BR	São Paulo	-23.707	-46.650	164
+Peterborough		GB	England	52.574	-0.248	163
+Peterborough	Peterbrough	GB	England	52.574	-0.248	163
+Peterborough	Petersborough	GB	England	52.574	-0.248	163
+Peterborough	Petroburgum	GB	England	52.574	-0.248	163
+Paech’ŏn-ŭp	Peachon	KP	South Hwanghae	37.993	126.301	160
+George Town	Penang	MY	Penang	5.411	100.335	158
+Perbaungan		ID	North Sumatra	3.568	98.956	157
+Frisco	peuliseuko	US	Texas	33.151	-96.824	154
+Pomona	peameana	US	California	34.055	-117.752	153
+Pengpu		CN	Shanghai	31.285	121.437	153
+Pengpu	Pehnpu	CN	Shanghai	31.285	121.437	153
+Pengpu	peng pu	CN	Shanghai	31.285	121.437	153
+Washington Heights	Pen-a-bick	US	New York	40.850	-73.935	153
+Beining	Pechen	CN	Liaoning	41.596	121.793	152
+Beining	Pehchen	CN	Liaoning	41.596	121.793	152
+Beining	Pei-chen	CN	Liaoning	41.596	121.793	152
+Beining	Pei-chen-hsien	CN	Liaoning	41.596	121.793	152
+Playa del Carmen	peullayadelkaleumen	MX	Quintana Roo	20.627	-87.080	150
+Rosemont–La Petite-Patrie	Petite Patrie	CA	Quebec	45.537	-73.607	147
+Pécs		HU	Baranya	46.076	18.228	145
+Pécs	Peca	HU	Baranya	46.076	18.228	145
+Pécs	Pecas	HU	Baranya	46.076	18.228	145
+Pécs	Pech	HU	Baranya	46.076	18.228	145
+Pécs	Pechuj	HU	Baranya	46.076	18.228	145
+Pécs	Pechukh	HU	Baranya	46.076	18.228	145
+Pécs	Pecuh	HU	Baranya	46.076	18.228	145
+Pécs	Pecuj	HU	Baranya	46.076	18.228	145
+Pécs	Pecuy-	HU	Baranya	46.076	18.228	145
+Pécs	Pecz	HU	Baranya	46.076	18.228	145
+Pécs	Pets	HU	Baranya	46.076	18.228	145
+Pécs	pechi	HU	Baranya	46.076	18.228	145
+Pécs	pei qi	HU	Baranya	46.076	18.228	145
+Punto Fijo	peng tuo fei huo	VE	Falcón	11.692	-70.199	142
+Peristéri		GR	Attica	38.015	23.692	140
+Peristéri	Peristeri Attikes	GR	Attica	38.015	23.692	140
+Peristéri	Peristerion	GR	Attica	38.015	23.692	140
+Fuyu	Petuna	CN	Jilin	45.183	124.817	139
+Praia	pei ya	CV	Praia	14.932	-23.513	138
+Praia	peulaia	CV	Praia	14.932	-23.513	138
+Petapa		GT	Guatemala	14.502	-90.562	135
+Pyay	peulom	MM	Bago Region	18.820	95.216	135
+Pervouralsk		RU	Sverdlovsk Oblast	56.905	59.944	134
+Pervouralsk	Pervoural'sk	RU	Sverdlovsk Oblast	56.905	59.944	134
+Pervouralsk	Pervoural'skiy	RU	Sverdlovsk Oblast	56.905	59.944	134
+Pervouralsk	Pervouraljsk	RU	Sverdlovsk Oblast	56.905	59.944	134
+Pervouralsk	Pervouralszk	RU	Sverdlovsk Oblast	56.905	59.944	134
+Pervouralsk	Perwouralsk	RU	Sverdlovsk Oblast	56.905	59.944	134
+Franceville	peulangseubil	GA	Haut-Ogooué	-1.633	13.584	133
+Bettiah	petti'ah	IN	Bihar	26.802	84.503	132
+San Pedro Garza García	Pedro Garza García	MX	Nuevo León	25.662	-100.403	132
+Rio Pequeno	Pequeno	BR	São Paulo	-23.571	-46.759	132
+Petrogradka		RU	St. Petersburg	59.966	30.312	130
+Płock	peuwocheukeu	PL	Mazovia	52.547	19.706	127
+Saint Peters	Peters	GB	England	51.367	1.417	125
+Bern	pern	CH	Bern	46.948	7.447	122
+San Pedro de la Paz	Pedro de la Paz	CL	Biobio	-36.839	-73.100	122
+Ondjiva	Pereira d'Eca	AO	Cunene	-17.067	15.733	122
+Ondjiva	Pereira de Eca	AO	Cunene	-17.067	15.733	122
+Berkeley	perkli	US	California	37.872	-122.273	121
+Fernando de la Mora	pernando-de-la-mora	PY	Central Department	-25.339	-57.522	120
+Perugia		IT	Umbria	43.112	12.389	120
+Perugia	Perosa	IT	Umbria	43.112	12.389	120
+Perugia	Perouse	IT	Umbria	43.112	12.389	120
+Perugia	Perudzha	IT	Umbria	43.112	12.389	120
+Perugia	Perusa	IT	Umbria	43.112	12.389	120
+Perugia	Perusia	IT	Umbria	43.112	12.389	120
+Perugia	pei lu jia	IT	Umbria	43.112	12.389	120
+Perugia	peruja	IT	Umbria	43.112	12.389	120
+Pescara		IT	Abruzzo	42.458	14.203	120
+Pescara	Peskara	IT	Abruzzo	42.458	14.203	120
+Pescara	pesukara	IT	Abruzzo	42.458	14.203	120
+Bandar-e Anzalī	Pehlevi	IR	Gilan Province	37.473	49.458	119
+Uppal Kalan	Pedda Uppal	IN	Telangana	17.406	78.559	118
+Bairro da Penha	Penha	BR	São Paulo	-23.368	-46.311	118
+Tigwav	Petit Goave	HT	Ouest	18.431	-72.865	118
+Punta Arenas	peng ta a lei na si	CL	Region of Magallanes	-53.163	-70.909	117
+Novo-Peredelkino	Peredelkino	RU	Moscow	55.645	37.336	116
+Provo	peulobo	US	Utah	40.234	-111.659	115
+Peoria		US	Illinois	40.694	-89.589	115
+Peoria	Peorija	US	Illinois	40.694	-89.589	115
+Pleiku	pel yku	VN	Gia Lai	13.983	108.000	114
+North Peoria	Peoria	US	Illinois	40.718	-89.584	113
+Fairfield	peeopildeu	US	California	38.249	-122.040	113
+Petržalka		SK	Bratislava Region	48.123	17.129	112
+Petržalka	Petrzhalka	SK	Bratislava Region	48.123	17.129	112
+Petržalka	pei te zha er ka	SK	Bratislava Region	48.123	17.129	112
+Perpignan		FR	Occitanie	42.698	2.895	111
+Perpignan	Perpignan la Catalane	FR	Occitanie	42.698	2.895	111
+Perpignan	Perpignano	FR	Occitanie	42.698	2.895	111
+Perpignan	Perpin'jan	FR	Occitanie	42.698	2.895	111
+Perpignan	Perpinan	FR	Occitanie	42.698	2.895	111
+Perpignan	Perpinana	FR	Occitanie	42.698	2.895	111
+Perpignan	Perpinha	FR	Occitanie	42.698	2.895	111
+Perpignan	Perpinhan	FR	Occitanie	42.698	2.895	111
+Perpignan	Perpinia	FR	Occitanie	42.698	2.895	111
+Perpignan	Perpinian	FR	Occitanie	42.698	2.895	111
+Perpignan	Perpinianum	FR	Occitanie	42.698	2.895	111
+Perpignan	Perpinjan	FR	Occitanie	42.698	2.895	111
+Perpignan	Perpinjanas	FR	Occitanie	42.698	2.895	111
+Perpignan	Perpinjano	FR	Occitanie	42.698	2.895	111
+Perpignan	Perpinya	FR	Occitanie	42.698	2.895	111
+Perpignan	Perpinya la Catalana	FR	Occitanie	42.698	2.895	111
+Perpignan	Perpinyan	FR	Occitanie	42.698	2.895	111
+Perpignan	pei pi ni ang	FR	Occitanie	42.698	2.895	111
+Perpignan	peleupinyang	FR	Occitanie	42.698	2.895	111
+Perpignan	perpinam	FR	Occitanie	42.698	2.895	111
+Perpignan	perupinyan	FR	Occitanie	42.698	2.895	111
+São Pedro da Aldeia	Pedro da Aldeia	BR	Rio de Janeiro	-22.839	-42.103	111
+Pelabuhanratu		ID	West Java	-6.987	106.551	110
+Pelabuhanratu	Pelabuanratu	ID	West Java	-6.987	106.551	110
+Pelabuhanratu	Pelabukhanratu	ID	West Java	-6.987	106.551	110
+Pueblo	peblo	US	Colorado	38.254	-104.609	109
+Pearland		US	Texas	29.564	-95.286	109
+Pearland	Pehrlend	US	Texas	29.564	-95.286	109
+Pearland	Perland	US	Texas	29.564	-95.286	109
+Hanjia	Pengshui	CN	Chongqing	29.295	108.161	108
+Hanjia	Pengshui Miaozu Tujiazu Zizhixian	CN	Chongqing	29.295	108.161	108
+Hanjia	peng shui	CN	Chongqing	29.295	108.161	108
+Hanjia	peng shui miao zu tu jia zu zi zhi xian	CN	Chongqing	29.295	108.161	108
+Prabumulih	Peraboemoelih	ID	South Sumatra	-3.434	104.231	103
+Prabumulih	Perabumulih	ID	South Sumatra	-3.434	104.231	103
+Francistown	peulaensiseutaun	BW	City of Francistown	-21.170	27.508	103
+Perdizes		BR	São Paulo	-23.539	-46.681	102
+Sungai Penuh	Penuh	ID	Jambi	-2.056	101.391	102
+Perling		MY	Johor	1.481	103.684	101
+Albany	Pem-pot-a-wut-hut	US	New York	42.653	-73.756	101
+Albany	Pempotuwuthut	US	New York	42.653	-73.756	101
+Pechersk		UA	Kyiv City	50.444	30.523	101
+Pechersk	Pechers'k	UA	Kyiv City	50.444	30.523	101
+Pechersk	Pechers'kij Rajon	UA	Kyiv City	50.444	30.523	101
+Pechersk	Pechersk District	UA	Kyiv City	50.444	30.523	101
+Pechersk	Pecherskyi District	UA	Kyiv City	50.444	30.523	101
+Pechersk	Pecherskyi Rayon	UA	Kyiv City	50.444	30.523	101
+Pechersk	Pecserszkij keruelet	UA	Kyiv City	50.444	30.523	101
+Pechersk	Pecserszkij kerület	UA	Kyiv City	50.444	30.523	101
+Pechersk	pecherusuku de qu	UA	Kyiv City	50.444	30.523	101
+Flint	peullinteu	US	Michigan	43.013	-83.687	98
+Penzing		AT	Vienna	48.200	16.267	98
+Federal Way	pedeoleol-wei	US	Washington	47.322	-122.313	95
+Frederiksberg	peuledeligseubeleu	DK	Capital Region	55.679	12.535	95
+Pendang		MY	Kedah	5.995	100.479	94
+Pendang	pentan	MY	Kedah	5.995	100.479	94
+Budapest XVIII. kerület	Pestszentlorinc‑Pestszentimre	HU	Budapest	47.444	19.176	93
+Pergamino		AR	Buenos Aires	-33.891	-60.575	91
+Pergamino	peragamino	AR	Buenos Aires	-33.891	-60.575	91
+Pergamino	perugamino	AR	Buenos Aires	-33.891	-60.575	91
+Pleven	peulleben	BG	Pleven	43.418	24.617	90
+Pollachi	peallacci	IN	Tamil Nadu	10.658	77.008	90
+Prosperidad	peuloseupelidadeu	PH	Caraga	8.580	125.896	90
+Point Pedro	pei de luo jiao	LK	Northern Province	9.817	80.233	90
+Perus		BR	São Paulo	-23.405	-46.755	88
+Poitiers	Peitieus	FR	New Aquitaine	46.583	0.343	86
+Flensburg	peullenseubuleukeu	DE	Schleswig-Holstein	54.788	9.437	86
+Peterborough		CA	Ontario	44.300	-78.316	86
+Peñaflor		CL	Santiago Metropolitan	-33.606	-70.876	86
+Peñaflor	Pen'jaflor	CL	Santiago Metropolitan	-33.606	-70.876	86
+Voznesenskyi	Petrovs'kij	UA	Donetsk	47.932	37.630	85
+Voznesenskyi	Petrovs'kij rajon	UA	Donetsk	47.932	37.630	85
+Voznesenskyi	Petrovskiy	UA	Donetsk	47.932	37.630	85
+Voznesenskyi	Petrovskoye	UA	Donetsk	47.932	37.630	85
+Voznesenskyi	Petrovskyi	UA	Donetsk	47.932	37.630	85
+Voznesenskyi	Petrovskyi District	UA	Donetsk	47.932	37.630	85
+Voznesenskyi	Petrovskyi rayon	UA	Donetsk	47.932	37.630	85
+Voznesenskyi	petorofusuki de qu	UA	Donetsk	47.932	37.630	85
+Dengzhou	Pehnlaj	CN	Shandong	37.808	120.759	85
+Dengzhou	Penglai	CN	Shandong	37.808	120.759	85
+Dengzhou	Penglai Shi	CN	Shandong	37.808	120.759	85
+Dengzhou	peng lai	CN	Shandong	37.808	120.759	85
+Dengzhou	peng lai shi	CN	Shandong	37.808	120.759	85
+Feni	peni	BD	Chittagong	23.014	91.397	84
+Fayetteville	peiesbil	US	Arkansas	36.063	-94.157	83
+Sidi Kacem	Petitjean	MA	Rabat-Salé-Kénitra	34.221	-5.708	83
+Sidi Kacem	Pettijean	MA	Rabat-Salé-Kénitra	34.221	-5.708	83
+Pernik		BG	Pernik	42.597	23.033	82
+Pernik	Pernikas	BG	Pernik	42.597	23.033	82
+Pernik	pei er ni ke	BG	Pernik	42.597	23.033	82
+Pernik	peleunikeu	BG	Pernik	42.597	23.033	82
+Pernik	per nik	BG	Pernik	42.597	23.033	82
+Pernik	pernika	BG	Pernik	42.597	23.033	82
+Pernik	peruniku	BG	Pernik	42.597	23.033	82
+Piotrków Trybunalski	Petrakavas	PL	Łódź Voivodeship	51.405	19.703	80
+Piotrków Trybunalski	Petrikau	PL	Łódź Voivodeship	51.405	19.703	80
+Piotrków Trybunalski	Petrokov	PL	Łódź Voivodeship	51.405	19.703	80
+Zrenjanin	Petrovgrad	RS	Vojvodina	45.384	20.382	80
+Pleasanton	peullejeonteon	US	California	37.662	-121.875	80
+Prince George	peulinseujoji	CA	British Columbia	53.917	-122.753	79
+Milpitas	Penitencia	US	California	37.428	-121.907	78
+Paisley	Peislis	GB	Scotland	55.832	-4.433	77
+Paisley	Pejsli	GB	Scotland	55.832	-4.433	77
+Paisley	Pejzli	GB	Scotland	55.832	-4.433	77
+Paisley	Peysli	GB	Scotland	55.832	-4.433	77
+Paisley	pei si li	GB	Scotland	55.832	-4.433	77
+Paisley	peijeulli	GB	Scotland	55.832	-4.433	77
+Paisley	peizuri	GB	Scotland	55.832	-4.433	77
+Pesaro		IT	The Marches	43.909	12.916	77
+Pesaro	Pesaru	IT	The Marches	43.909	12.916	77
+Pesaro	Pezaro	IT	The Marches	43.909	12.916	77
+Plymouth	peullimeoseu	US	Minnesota	45.011	-93.456	76
+Pedro Juan Caballero		PY	Amambay Department	-22.549	-55.739	75
+Pedro Juan Caballero	Pedro Chuan Kabaljeras	PY	Amambay Department	-22.549	-55.739	75
+Pedro Juan Caballero	Pedro Huan Kabaljero	PY	Amambay Department	-22.549	-55.739	75
+Pedro Juan Caballero	Pedro Khuan Kabalero	PY	Amambay Department	-22.549	-55.739	75
+Pedro Juan Caballero	Pedro-Khuan-Kabal'ero	PY	Amambay Department	-22.549	-55.739	75
+Pedro Juan Caballero	pedaro ju'ana kaibalero	PY	Amambay Department	-22.549	-55.739	75
+Pedro Juan Caballero	pedeulohuankabayelo	PY	Amambay Department	-22.549	-55.739	75
+Pedro Juan Caballero	pedro ju'ana kaibelero	PY	Amambay Department	-22.549	-55.739	75
+Pedro Juan Caballero	pedro juyana kabalero	PY	Amambay Department	-22.549	-55.739	75
+Pedro Juan Caballero	pei de luo hu an ka wa lie luo	PY	Amambay Department	-22.549	-55.739	75
+Perris		US	California	33.783	-117.229	75
+Perris	Peris	US	California	33.783	-117.229	75
+Perris	Perys	US	California	33.783	-117.229	75
+Perris	pei li si	US	California	33.783	-117.229	75
+Perris	perisa	US	California	33.783	-117.229	75
+Perris	perisu	US	California	33.783	-117.229	75
+Bethlehem	petlahem pencilveniya	US	Pennsylvania	40.626	-75.370	75
+Beidao	Pei-tao-pu	CN	Gansu	34.569	105.893	75
+Prilep	Perlepe	MK	Prilep	41.346	21.554	74
+Prilep	Perlepes	MK	Prilep	41.346	21.554	74
+Peterhof		RU	St. Petersburg	59.883	29.900	73
+Peterhof	Pecjargof	RU	St. Petersburg	59.883	29.900	73
+Peterhof	Peterchof	RU	St. Petersburg	59.883	29.900	73
+Peterhof	Petergof	RU	St. Petersburg	59.883	29.900	73
+Peterhof	Peterhofa	RU	St. Petersburg	59.883	29.900	73
+Peterhof	Peterhofium	RU	St. Petersburg	59.883	29.900	73
+Peterhof	Peterkhof	RU	St. Petersburg	59.883	29.900	73
+Peterhof	Petrodvorec	RU	St. Petersburg	59.883	29.900	73
+Peterhof	Petrodvorets	RU	St. Petersburg	59.883	29.900	73
+Peterhof	peteleugopeu	RU	St. Petersburg	59.883	29.900	73
+Peterhof	peterugofu	RU	St. Petersburg	59.883	29.900	73
+Paine	Pejn	CL	Santiago Metropolitan	-33.808	-70.741	73
+Franklin	peulaengkeullin	US	Tennessee	35.925	-86.869	73
+Xinzhi	Pei-ts'un	CN	Shanxi	36.499	111.705	72
+Peckham		GB	England	51.474	-0.070	72
+Peckham	Pekam	GB	England	51.474	-0.070	72
+Peckham	pei ka mu	GB	England	51.474	-0.070	72
+Peckham	pekhama	GB	England	51.474	-0.070	72
+Peckham	pekkamu	GB	England	51.474	-0.070	72
+Passaic	peoseiig	US	New Jersey	40.857	-74.128	71
+Beypore	peppur	IN	Kerala	11.172	75.806	71
+Flagstaff	peullaegeuseutaepeu	US	Arizona	35.198	-111.651	70
+Frederick	peuledeolig	US	Maryland	39.414	-77.411	69
+Pasco	Pesko	US	Washington	46.240	-119.101	69
+Xiaoshi	Pen-ch'i	CN	Liaoning	41.297	124.121	69
+Xiaoshi	Pen-ch'i-hsien	CN	Liaoning	41.297	124.121	69
+Xiaoshi	Pen-hsi	CN	Liaoning	41.297	124.121	69
+Xiaoshi	Pen-hsi-hsien	CN	Liaoning	41.297	124.121	69
+Ponferrada	peng fei la da	ES	Castille and León	42.547	-6.596	69
+Feodosiya	pe-odosiya	UA	Crimea	45.032	35.382	69
+Pengcheng		CN	Hebei	36.431	114.170	68
+Pengcheng	Penchenchzhen'	CN	Hebei	36.431	114.170	68
+Peruíbe		BR	São Paulo	-24.320	-46.998	68
+Peruíbe	Peruhybe	BR	São Paulo	-24.320	-46.998	68
+Peruíbe	Peruibi	BR	São Paulo	-24.320	-46.998	68
+Peruíbe	pei lu yi bi	BR	São Paulo	-24.320	-46.998	68
+Peruíbe	peru'ibe	BR	São Paulo	-24.320	-46.998	68
+Framingham	peuleiminghaem	US	Massachusetts	42.279	-71.416	68
+Paignton	Pehjnton	GB	England	50.436	-3.568	68
+Paignton	Peintona	GB	England	50.436	-3.568	68
+Paignton	Pejnton	GB	England	50.436	-3.568	68
+Paignton	Pejntun	GB	England	50.436	-3.568	68
+Paignton	pei en dun	GB	England	50.436	-3.568	68
+Paignton	peinton	GB	England	50.436	-3.568	68
+Przemyśl	Peremishl'	PL	Subcarpathia	49.785	22.767	67
+Przemyśl	Peremyshl'	PL	Subcarpathia	49.785	22.767	67
+Przemyśl	Peremyslis	PL	Subcarpathia	49.785	22.767	67
+Przemyśl	peusyemisil	PL	Subcarpathia	49.785	22.767	67
+Plauen	peullauen	DE	Saxony	50.497	12.138	66
+Saint Charles	Petit Cotes	US	Missouri	38.784	-90.481	66
+Perai		MY	Penang	5.383	100.383	65
+Picheng	Peicheng	CN	Jiangsu	34.467	117.967	65
+Picheng	Peichow	CN	Jiangsu	34.467	117.967	65
+Picheng	Peixian	CN	Jiangsu	34.467	117.967	65
+Rossosh’	Pervaya Rossosh'	RU	Voronezh Oblast	51.121	38.512	64
+Punta Alta	peng ta a er ta	AR	Buenos Aires	-38.880	-62.075	64
+Kangar	Perlis	MY	Perlis	6.441	100.199	64
+Piripiri	Periperi	BR	Piauí	-4.273	-41.777	64
+Piripiri	Peripery	BR	Piauí	-4.273	-41.777	64
+Budapest XX. kerület	Pesterzsebet	HU	Budapest	47.437	19.101	63
+Fredericton	peuledeoligteon	CA	New Brunswick	45.945	-66.666	63
+Haverhill	Pentucket	US	Massachusetts	42.776	-71.077	63
+Haverhill	Pentuckett	US	Massachusetts	42.776	-71.077	63
+Pesqueira		BR	Pernambuco	-8.358	-36.696	63
+Phitsanulok	peng shi luo	TH	Phitsanulok	16.825	100.259	63
+Belebey	Pelepej	RU	Bashkortostan Republic	54.108	54.117	63
+Pedro Leopoldo		BR	Minas Gerais	-19.618	-44.043	63
+Pervomaysk		UA	Mykolaiv	48.045	30.848	62
+Pervomaysk	Pervomaisk	UA	Mykolaiv	48.045	30.848	62
+Pervomaysk	Pervomajs'k	UA	Mykolaiv	48.045	30.848	62
+Pervomaysk	Pervomajsk	UA	Mykolaiv	48.045	30.848	62
+Pervomaysk	Pervomays'k	UA	Mykolaiv	48.045	30.848	62
+Pervomaysk	Perwomajsk	UA	Mykolaiv	48.045	30.848	62
+Mohammadia	Perregaux	DZ	Mascara	35.589	0.069	62
+Berat	pei la te	AL	Berat County	40.706	19.952	62
+Zarechnyy	Penza-19	RU	Penza Oblast	53.133	46.583	62
+Petrodvorets		RU	St. Petersburg	59.896	29.801	62
+Petrodvorets	Petergof	RU	St. Petersburg	59.896	29.801	62
+Petrodvorets	Petrodvorec	RU	St. Petersburg	59.896	29.801	62
+Penápolis		BR	São Paulo	-21.420	-50.078	62
+Penápolis	Pennapolis	BR	São Paulo	-21.420	-50.078	62
+Pecangaan		ID	Central Java	-6.698	110.711	61
+Pecangaan	Pecangakan	ID	Central Java	-6.698	110.711	61
+Pecangaan	Petjangaan	ID	Central Java	-6.698	110.711	61
+Pecangaan	Petjangakan	ID	Central Java	-6.698	110.711	61
+Pecangaan	Petjangkan	ID	Central Java	-6.698	110.711	61
+Bethesda	petesta	US	Maryland	38.981	-77.100	61
+Tianpeng	Pengxian	CN	Sichuan	30.987	103.939	61
+Tianpeng	Pensyan'	CN	Sichuan	30.987	103.939	61
+Kertosono	Pelem	ID	East Java	-7.583	112.100	61
+Petaluma		US	California	38.232	-122.637	60
+Petaluma	Petaloma	US	California	38.232	-122.637	60
+Petaluma	Petluma	US	California	38.232	-122.637	60
+Petaluma	pei ta lu ma	US	California	38.232	-122.637	60
+Petaluma	petaruma	US	California	38.232	-122.637	60
+Fethiye	petiye	TR	Muğla	36.640	29.128	60
+Penedo		BR	Alagoas	-10.290	-36.586	60
+Piekary Śląskie	Pekarai	PL	Silesia	50.380	18.927	60
+Piekary Śląskie	Pekari Shl'onske	PL	Silesia	50.380	18.927	60
+Piekary Śląskie	Pekari Slonski	PL	Silesia	50.380	18.927	60
+Piekary Śląskie	Pekari-Shl'ons'ki	PL	Silesia	50.380	18.927	60
+Piekary Śląskie	Pekary-Shljonske	PL	Silesia	50.380	18.927	60
+Piekary Śląskie	Pekary-Sljonske	PL	Silesia	50.380	18.927	60
+Fairfield	peeopildeu	US	Connecticut	41.141	-73.264	59
+Petroúpolis		GR	Attica	38.042	23.685	59
+Pestlőrinc		HU	Budapest	47.430	19.216	59
+Pestlőrinc	Pestszentlorinc	HU	Budapest	47.430	19.216	59
+Friedrichshafen	peulideulihiseuhapen	DE	Baden-Wurttemberg	47.657	9.476	58
+Petauke		ZM	Eastern Province	-14.241	31.320	58
+Petauke	pei tao ke	ZM	Eastern Province	-14.241	31.320	58
+Pessac		FR	New Aquitaine	44.806	-0.632	58
+Pessac	Pecac	FR	New Aquitaine	44.806	-0.632	58
+Pessac	Pecac de Bordeu	FR	New Aquitaine	44.806	-0.632	58
+Pessac	Pesak	FR	New Aquitaine	44.806	-0.632	58
+Pessac	Pessac-lez-Bordeaux	FR	New Aquitaine	44.806	-0.632	58
+Pessac	Pessak	FR	New Aquitaine	44.806	-0.632	58
+Pessac	Pessake	FR	New Aquitaine	44.806	-0.632	58
+Pessac	pei sa ke	FR	New Aquitaine	44.806	-0.632	58
+Pessac	pesakeu	FR	New Aquitaine	44.806	-0.632	58
+Pessac	pesakku	FR	New Aquitaine	44.806	-0.632	58
+Bergama	Pergam	TR	İzmir Province	39.121	27.181	57
+Bergama	Pergame	TR	İzmir Province	39.121	27.181	57
+Bergama	Pergamo	TR	İzmir Province	39.121	27.181	57
+Bergama	Pergamon	TR	İzmir Province	39.121	27.181	57
+Bergama	Pergamos	TR	İzmir Province	39.121	27.181	57
+Bergama	Pergamum	TR	İzmir Province	39.121	27.181	57
+Bergama	perugamon	TR	İzmir Province	39.121	27.181	57
+Videira	Perdizes	BR	Santa Catarina	-27.008	-51.152	55
+Petlād		IN	Gujarat	22.477	72.800	55
+Periya Semūr		IN	Tamil Nadu	11.361	77.690	55
+Pirojpur	Perijpur	BD	Barisal Division	22.580	89.975	54
+Pirojpur	Perojpur Municipality	BD	Barisal Division	22.580	89.975	54
+Pemangkat		ID	West Kalimantan	1.167	108.967	54
+Pensacola		US	Florida	30.421	-87.217	54
+Pensacola	Pencocolos	US	Florida	30.421	-87.217	54
+Pensacola	Pensacola i Florida	US	Florida	30.421	-87.217	54
+Pensacola	Pensacolas	US	Florida	30.421	-87.217	54
+Pensacola	Pensakola	US	Florida	30.421	-87.217	54
+Pensacola	Pensicola	US	Florida	30.421	-87.217	54
+Pensacola	peng sa ge la	US	Florida	30.421	-87.217	54
+Pensacola	peng sa ke la	US	Florida	30.421	-87.217	54
+Pensacola	pensakora	US	Florida	30.421	-87.217	54
+Pensacola	penseokolla	US	Florida	30.421	-87.217	54
+Frýdek-Místek	peulidekeumiseutekeu	CZ	Moravian-Silesian Region	49.683	18.350	54
+Fréjus	peulejwiseu	FR	Provence-Alpes-Côte d'Azur	43.433	6.736	53
+Kingsport	Peace Island	US	Tennessee	36.548	-82.562	53
+Delmiro Gouveia	Pedra	BR	Alagoas	-9.389	-37.999	53
+Beisu	Pei-su	CN	Hebei	38.155	114.807	53
+Beisu	Pei-su-chen	CN	Hebei	38.155	114.807	53
+Perth Amboy		US	New Jersey	40.507	-74.265	53
+Perth Amboy	Pehrs Ehmboj	US	New Jersey	40.507	-74.265	53
+Perth Amboy	Pert Amboj	US	New Jersey	40.507	-74.265	53
+Perth Amboy	Perth Town	US	New Jersey	40.507	-74.265	53
+Perth Amboy	peoseuaemboi	US	New Jersey	40.507	-74.265	53
+Peabody		US	Massachusetts	42.528	-70.929	53
+Placentia	peullasentia	US	California	33.872	-117.870	52
+Ponticelli	peng di qie li	IT	Campania	40.854	14.330	52
+Pedregal		PA	Panamá	9.066	-79.426	52
+Peranāmpattu		IN	Tamil Nadu	12.934	78.719	51
+Peranāmpattu	Peranambattu	IN	Tamil Nadu	12.934	78.719	51
+Peranāmpattu	Pernambut	IN	Tamil Nadu	12.934	78.719	51
+Plainfield	peulleinpildeu	US	New Jersey	40.634	-74.407	51
+Parsippany	Percipany	US	New Jersey	40.858	-74.426	51
+Parsippany	Percipeny	US	New Jersey	40.858	-74.426	51
+Phetchabun	Pechabun	TH	Phetchabun	16.419	101.161	51
+Phetchabun	Petchabun	TH	Phetchabun	16.419	101.161	51
+Pèlèngana		ML	Ségou	13.427	-6.222	51
+Pèlèngana	Pelenguena	ML	Ségou	13.427	-6.222	51
+Pèlèngana	Pelennguena	ML	Ségou	13.427	-6.222	51
+Dunaújváros	Pentela	HU	Fejér	46.965	18.940	50
+Peine		DE	Lower Saxony	52.319	10.235	50
+Perintalmanna		IN	Kerala	10.977	76.225	50
+Perambalur		IN	Tamil Nadu	11.233	78.883	50
+Peddāpuram		IN	Andhra Pradesh	17.077	82.138	49
+Pejë		XK	Pec	42.659	20.288	49
+Pearl City		US	Hawaii	21.397	-157.975	48
+Perth		GB	Scotland	56.395	-3.431	47
+Pechora		RU	Komi	65.147	57.224	46
+Penco		CL	Biobio	-36.741	-72.995	46
+Pederneiras		BR	São Paulo	-22.352	-48.775	45
+Penn Hills		US	Pennsylvania	40.501	-79.839	45
+Peña Grande		ES	Madrid	40.475	-3.722	44
+Petroşani		RO	Hunedoara County	45.417	23.367	44
+Pedra Branca		BR	Ceará	-5.454	-39.717	43
+Pedreira		BR	São Paulo	-22.742	-46.901	43
+Perungudi		IN	Tamil Nadu	12.961	80.241	43
+Periyakulam		IN	Tamil Nadu	10.123	77.544	43
+Perumbaikad		IN	Kerala	9.618	76.531	43
+Peddapalli		IN	Telangana	18.614	79.374	41
+Peachtree Corners		US	Georgia	33.970	-84.222	41
+Peringathur		IN	Kerala	11.714	75.586	40
+Pereslavl’-Zalesskiy		RU	Yaroslavl Oblast	56.739	38.860	40
+Pénjamo		MX	Guanajuato	20.431	-101.724	40
+Pekan Bahapal		ID	North Sumatra	3.113	99.174	40
+Pehowa		IN	Haryana	29.979	76.582	39
+Pedro II		BR	Piauí	-4.425	-41.459	38
+Pen		IN	Maharashtra	18.737	73.096	38
+Pentecoste		BR	Ceará	-3.793	-39.270	38
+Perote		MX	Veracruz	19.562	-97.242	38
+Perunkalattu		IN	Tamil Nadu	12.918	80.082	37
+Péhonko		BJ	Atakora	10.227	2.002	37
+Pedreiras		BR	Maranhão	-4.569	-44.592	37
+Peringottupulam		IN	Kerala	11.027	76.099	37
+Pehuajó		AR	Buenos Aires	-35.811	-61.899	37
+Pennsauken		US	New Jersey	39.956	-75.058	36
+Petrolândia		BR	Pernambuco	-8.979	-38.219	36
+Pesterzsébet		HU	Budapest	47.433	19.117	36
+Petagas		MY	Sabah	5.912	116.050	36
+Perumanna		IN	Kerala	11.253	75.891	35
+Peachtree City		US	Georgia	33.397	-84.596	35
+Perunād		IN	Kerala	8.949	76.643	35
+Peruvallur		IN	Kerala	11.105	75.933	35
+Périgueux		FR	New Aquitaine	45.187	0.714	35
+Peng Siang		SG		1.380	103.741	34
+Penticton		CA	British Columbia	49.481	-119.586	34
+Penha		BR	Santa Catarina	-26.769	-48.646	34
+Petrovsk		RU	Saratov Oblast	52.309	45.390	34
+Peixoto de Azevedo		BR	Mato Grosso	-10.223	-54.980	34
+Pekin		US	Illinois	40.568	-89.641	33
+Penalva		BR	Maranhão	-3.294	-45.174	33
+Petersburg		US	Virginia	37.228	-77.402	32
+Pekan		MY	Pahang	3.484	103.400	32
+Petrich		BG	Blagoevgrad	41.398	23.207	31
+Pedana		IN	Andhra Pradesh	16.256	81.144	31
+Petrovskaya		RU	Moscow Oblast	55.550	37.783	30
+Pedras de Fogo		BR	Paraíba	-7.402	-35.116	30
+Peliyagoda		LK	Western Province	6.968	79.884	29
+Perry Hall		US	Maryland	39.413	-76.464	28
+Perumbavoor		IN	Kerala	10.107	76.474	28
+Peñaranda		PH	Central Luzon	15.351	121.004	27
+Permatang Kuching		MY	Penang	5.463	100.381	27
+Perumpāvūr		IN	Kerala	10.115	76.476	27
+Petershagen		DE	North Rhine-Westphalia	52.375	8.965	27
+Pedro Betancourt		CU	Matanzas Province	22.728	-81.289	27
+Pearl		US	Mississippi	32.275	-90.132	26
+Pereiaslav		UA	Kyiv Oblast	50.067	31.450	26
+Pennsport		US	Pennsylvania	39.928	-75.150	26
+Periyanayakkanpalaiyam		IN	Tamil Nadu	11.153	76.952	26
+Pérama		GR	Attica	37.968	23.572	25
+Petrila		RO	Hunedoara County	45.450	23.417	25
+Petit-Bourg		GP	Guadeloupe	16.192	-61.591	25
+Perundurai		IN	Tamil Nadu	11.276	77.588	25
+Perevalsk		UA	Luhansk	48.439	38.828	25
+Pepa		CD	Tanganyika	-7.698	29.777	25
+Pezinok		SK	Bratislava Region	48.290	17.267	24
+Pérez		AR	Santa Fe	-32.998	-60.768	24
+Pedra Azul		BR	Minas Gerais	-16.005	-41.297	24
+Pedro do Rosário		BR	Maranhão	-2.972	-45.351	24
+Pereira Barreto		BR	São Paulo	-20.638	-51.109	24
+Perico		CU	Matanzas Province	22.769	-81.018	24
+Peekskill		US	New York	41.290	-73.920	24
+Penugonda		IN	Andhra Pradesh	16.654	81.746	24
+Pethāpur		IN	Gujarat	23.263	72.674	23
+Penarth		GB	Wales	51.439	-3.173	23
+Pedro Carbo		EC	Guayas	-1.816	-80.234	23
+Pekan Nenas		MY	Johor	1.510	103.514	23
+Peringat		MY	Kelantan	6.033	102.283	23
+Pehlādpur Bāngar		IN	Delhi	28.751	77.081	23
+Pelham		US	Alabama	33.286	-86.810	23
+Pedra		BR	Pernambuco	-8.497	-36.941	23
+Pedro Meoqui		MX	Chihuahua	28.268	-105.481	23
+Peravurani		IN	Tamil Nadu	10.290	79.202	22
+Petatlán		MX	Guerrero	17.538	-101.269	22
+Pedro Canário		BR	Espírito Santo	-18.030	-40.151	22
+Perrysburg		US	Ohio	41.557	-83.627	21
+Perdões		BR	Minas Gerais	-21.091	-45.091	21
+Penja		CM	Littoral	4.639	9.680	21
+Péfki		GR	Attica	38.060	23.793	21
+Perinjanam		IN	Kerala	10.313	76.148	21
+Peritoró		BR	Maranhão	-4.383	-44.333	20
+Peterlee		GB	England	54.760	-1.336	20
+Penukonda		IN	Andhra Pradesh	14.083	77.595	20
+Pelabuhan Klang		MY	Selangor	3.000	101.393	20
+Pertuis		FR	Provence-Alpes-Côte d'Azur	43.694	5.503	20
+Penzance		GB	England	50.119	-5.537	20
+Peto		MX	Yucatán	20.126	-88.923	20
+Petrovsk-Zabaykal’skiy		RU	Zabaykalskiy (Transbaikal) Kray	51.276	108.847	20
+Pennādam		IN	Tamil Nadu	11.404	79.242	19
+Perdriel		AR	Mendoza	-33.075	-68.888	19
+Peterhead		GB	Scotland	57.505	-1.784	19
+Petworth		US	District of Columbia	38.946	-77.025	19
+Pedroso		PT	Porto	41.411	-8.749	19
+Pedra Preta		BR	Mato Grosso	-16.623	-54.474	19
+Peshtera		BG	Pazardzhik	42.034	24.300	19
+Peacehaven		GB	England	50.793	-0.007	19
+Peraía		GR	Central Macedonia	40.499	22.926	18
+Pélézi		CI	Sassandra-Marahoue	7.282	-6.814	18
+Pelahiivka		UA	Donetsk	48.108	38.613	18
+Peddanāyakkanpālaiyam		IN	Tamil Nadu	11.651	78.509	18
+Pennāgaram		IN	Tamil Nadu	12.134	77.895	17
+Peçanha		BR	Minas Gerais	-18.549	-42.557	17
+Pedregal		PA	Chiriquí Province	8.377	-82.429	17
+Petawawa		CA	Ontario	45.895	-77.280	17
+Pebane		MZ	Zambezia Province	-17.264	38.135	17
+Perdizes		BR	Minas Gerais	-19.353	-47.293	17
+Pedra Branca do Amapari		BR	Amapá	0.778	-51.944	17
+Pendleton		US	Oregon	45.672	-118.789	17
+Pendino		IT	Campania	40.847	14.263	17
+Peralassery		IN	Kerala	11.832	75.483	17
+Penrith		GB	England	54.666	-2.758	17
+Péruwelz		BE	Wallonia	50.508	3.594	17
+Peqin		AL	Elbasan County	41.046	19.751	17
+Pelileo		EC	Tungurahua Province	-1.331	-78.545	17
+Petitgoa I		CI	Bas-Sassandra District	6.120	-6.713	16
+Petersberg		DE	Hesse	50.560	9.713	16
+Penonomé		PA	Coclé	8.519	-80.357	16
+Pelhřimov		CZ	Vysocina	49.431	15.223	16
+Penicuik		GB	Scotland	55.831	-3.226	16
+Penzberg		DE	Bavaria	47.753	11.377	16
+Petit Grabo		CI	Bas-Sassandra District	5.269	-7.314	16
+Petershausen-West		DE	Baden-Wurttemberg	47.674	9.178	16
+Pecan Grove		US	Texas	29.626	-95.732	16
+Pèrèrè		BJ	Borgou	9.797	2.984	16
+Pestovo		RU	Novgorod Oblast	58.594	35.802	16
+Pearl River		US	New York	41.059	-74.022	16
+Petushki		RU	Vladimir Oblast	55.927	39.461	16
+Persianovka		RU	Rostov	47.527	39.419	16
+Periyapatti		IN	Tamil Nadu	11.205	78.151	16
+Peniche		PT	Leiria	39.356	-9.381	16
+Perry Vale		GB	England	51.436	-0.044	16
+Peer		BE	Flanders	51.130	5.460	16
+Pedregulho		BR	São Paulo	-20.257	-47.477	16
+Pengerang		MY	Johor	1.365	104.112	15
+Perry		US	Georgia	32.458	-83.732	15
+Peribán de Ramos		MX	Michoacán	19.520	-102.415	15
+Penha de França		IN	Goa	15.517	73.835	15
+Pèkon		MM	Shan State	19.868	97.007	15
+Pereiro		BR	Ceará	-6.042	-38.460	15
+Petlāwad		IN	Madhya Pradesh	23.011	74.798	15
+Peresvet		RU	Moscow Oblast	56.423	38.176	15
+Pérgamos		CY	Larnaka	35.042	33.708	15
+Petersfield		GB	England	51.005	-0.934	15
+Perole		IN	Kerala	12.257	75.139	15
+Perchtoldsdorf		AT	Lower Austria	48.119	16.266	15
+Petrov Val		RU	Volgograd Oblast	50.143	45.210	15
+Pelāwāl		IN	Jharkhand	24.016	85.338	15
+Pervomaysk		RU	Nizhny Novgorod Oblast	54.869	43.803	15
+Pefiné		GW		11.872	-15.595	15
+Pedro Afonso		BR	Tocantins	-8.967	-48.175	15
+Peshkopi		AL	Dibër County	41.685	20.429	15
+Pegnitz		DE	Bavaria	49.752	11.542	14
+Pendra		IN	Chhattisgarh	22.775	81.960	14
+Pedappai		IN	Tamil Nadu	12.885	80.022	14
+Peabiru		BR	Paraná	-23.913	-52.343	14
+Pengkalan Chepa		MY	Kelantan	6.175	102.288	14
+Pedro Alexandre		BR	Bahia	-10.013	-37.895	14
+Petrovaradin		RS	Vojvodina	45.247	19.879	14
+Pembroke		CA	Ontario	45.817	-77.116	14
+Pemagatshel		BT	Pemagatshel	27.038	91.403	14
+Pedro Velho		BR	Rio Grande do Norte	-6.439	-35.221	14
+Pennāthur		IN	Tamil Nadu	12.247	79.226	14
+Perth city centre		AU	Western Australia	-31.953	115.852	14
+Pell City		US	Alabama	33.586	-86.286	14
+Péfka		GR	Central Macedonia	40.658	22.994	13
+Perumahan Negara Panchor		BN		4.967	115.017	13
+Penrith		AU	New South Wales	-33.750	150.700	13
+Petrovskaya		RU	Krasnodar Krai	45.431	37.955	13
+Peramangalam		IN	Kerala	10.573	76.169	13
+Pechory		RU	Pskov Oblast	57.816	27.612	13
+Pé de Serra		BR	Bahia	-11.834	-39.612	13
+Pervomayskiy		RU	Tambov Oblast	53.246	40.289	13
+Pécel		HU	Pest County	47.490	19.342	13
+Peißenberg		DE	Bavaria	47.805	11.070	13
+Pervomayskiy		RU	Zabaykalskiy (Transbaikal) Kray	51.663	115.624	13
+Perleberg		DE	Brandenburg	53.075	11.857	13
+Pellaro		IT	Calabria	38.017	15.650	13
+Petrinja		HR	Sisak-Moslavina	45.438	16.290	13
+Petershagen		DE	Brandenburg	52.521	13.787	13
+Périer		FR	Provence-Alpes-Côte d'Azur	43.278	5.379	13
+Pecica		RO	Arad County	46.167	21.067	13
+Peddaboddepalle		IN	Andhra Pradesh	17.661	82.630	13
+Perehinske		UA	Ivano-Frankivsk	48.811	24.192	13
+Pelham		US	New Hampshire	42.735	-71.325	13
+Penshurst		AU	New South Wales	-33.967	151.083	13
+Pedley		US	California	33.975	-117.476	13
+Perya		IN	Kerala	11.833	75.854	13
+Petrovo-Krasnosillya		UA	Luhansk	48.297	38.879	13
+Petite-Île		RE	Reunion	-21.353	55.564	13
+Pedrouços		PT	Porto	41.189	-8.586	13
+Perafita		PT	Porto	41.183	-8.255	13
+Petukhovo		RU	Kurgan Oblast	55.069	67.902	12
+Periyakoduveri		IN	Tamil Nadu	11.478	77.299	12
+Peñal		TT	Penal/Debe	10.167	-61.467	12
+Pendências		BR	Rio Grande do Norte	-5.260	-36.722	12
+Perdigão		BR	Minas Gerais	-19.953	-45.084	12
+Petoa		HN	Santa Bárbara Department	15.269	-88.289	12
+Peiting		DE	Bavaria	47.795	10.930	12
+Pedara		IT	Sicily	37.624	15.057	12
+Pēragam		IN	Kerala	10.599	76.024	12
+Pennsville		US	New Jersey	39.653	-75.517	12
+Pendrecht		NL	South Holland	51.872	4.469	12
+Peñarroya-Pueblonuevo		ES	Andalusia	38.300	-5.267	12
+Perşembe		TR	Ordu	41.066	37.771	12
+Pedralbes		ES	Catalonia	41.390	2.110	12
+Pescantina		IT	Veneto	45.485	10.868	12
+Pescia		IT	Tuscany	43.887	10.688	12
+Penwood		JM	Saint Andrew Parish	18.010	-76.833	12
+Pengkalan Batu		BN		4.783	114.833	12
+Pergine Valsugana		IT	Trentino-Alto Adige	46.064	11.238	12
+Pelsall		GB	England	52.629	-1.967	11
+Peschanokopskoye		RU	Rostov	46.194	41.081	11
+Pedersöre		FI	Ostrobothnia	63.650	22.683	11
+Pedersöre	Pedersoere	FI	Ostrobothnia	63.650	22.683	11
+Pérola		BR	Paraná	-23.805	-53.684	11
+Pelaya		CO	Cesar Department	8.688	-73.665	11
+Pechea		RO	Galați County	45.633	27.800	11
+Pedro de Toledo		BR	São Paulo	-24.275	-47.233	11
+Pembroke Parish		BM	Pembroke	32.300	-64.792	11
+Pego		ES	Valencia	38.843	-0.117	11
+Perur		IN	Andhra Pradesh	13.619	79.383	11
+Pedro Luro		AR	Buenos Aires	-39.501	-62.680	11
+Peri Mirim		BR	Maranhão	-2.578	-44.854	11
+Pedernales		DO	Pedernales Province	18.036	-71.747	11
+Peru		US	Indiana	40.754	-86.069	11
+Perrelos		PH	Central Visayas	10.117	123.674	11
+Penistone		GB	England	53.526	-1.630	11
+Peligros		ES	Andalusia	37.232	-3.629	11
+Pervomayskiy		RU	Tula Oblast	54.045	37.509	11
+Pernes-les-Fontaines		FR	Provence-Alpes-Côte d'Azur	43.998	5.059	11
+Pedralva		BR	Minas Gerais	-22.243	-45.466	11
+Pelmo Park-Humberlea		CA	Ontario	43.718	-79.528	11
+Petal		US	Mississippi	31.347	-89.260	11
+Periyapatti		IN	Tamil Nadu	10.758	77.271	11
+Peixing		CN	Chongqing	30.126	107.518	11
+Pestújhely		HU	Budapest	47.540	19.134	11
+Penig		DE	Saxony	50.933	12.704	11
+Peakhurst		AU	New South Wales	-33.963	151.052	10
+Pedras de Maria da Cruz		BR	Minas Gerais	-15.607	-44.391	10
+Pedro		KY		19.276	-81.275	10
+Peraiyur		IN	Tamil Nadu	9.736	77.790	10
+Pella		US	Iowa	41.408	-92.916	10
+Petegem-aan-de-Leie		BE	Flanders	50.967	3.533	10
+Petrikov		BY	Homyel’ Voblasc’	52.130	28.496	10
+Pescaria Brava		BR	Santa Catarina	-28.374	-48.883	10
+Penaga		MY	Penang	5.527	100.384	10
+Petrusburg		ZA	Free State	-29.116	25.414	10
+Penetanguishene		CA	Ontario	44.783	-79.916	10
+Pedra Badejo		CV	Santa Cruz	15.137	-23.531	10
+Petite-Bourgogne		CA	Quebec	45.489	-73.568	10
+Pearsall		US	Texas	28.892	-99.095	10
+Peru		US	Illinois	41.328	-89.129	10
+Pedro Escobedo		MX	Querétaro	20.502	-100.145	10
+Pennypack		US	Pennsylvania	40.067	-75.045	10
+Petaquillas		MX	Guerrero	17.486	-99.456	10
+Periyapattinam		IN	Tamil Nadu	9.273	78.902	10
+Pereshchepyne		UA	Dnipropetrovsk	49.025	35.369	10
+Perevolotskiy		RU	Orenburg Oblast	51.878	54.190	10
+Pembroke Dock		GB	Wales	51.692	-4.940	10
+Pero		IT	Lombardy	45.510	9.087	10
+Petrolina de Goiás		BR	Goiás	-16.095	-49.338	10
+Petritor - Ost		DE	Lower Saxony	52.268	10.507	10
+Pepinster		BE	Wallonia	50.566	5.804	10
+Pervomayskiy		RU	Chelyabinsk	54.866	61.170	10
+Pecos		US	Texas	31.423	-103.493	10
+Peixe		BR	Tocantins	-12.025	-48.539	9
+Pennathur		IN	Tamil Nadu	12.847	79.111	9
+Petit Raffray		MU	Rivière du Rempart	-20.020	57.623	9
+Perl		DE	Saarland	49.472	6.381	9
+Persan		FR	Île-de-France	49.153	2.272	9
+Perryton		US	Texas	36.400	-100.803	9
+Perevoz		RU	Nizhny Novgorod Oblast	55.596	44.545	9
+Pencoed		GB	Wales	51.524	-3.500	9
+Pesthidegkút		HU	Budapest	47.558	18.964	9
+Pervomayskoye		RU	Dagestan	43.919	46.710	9
+Pélissanne		FR	Provence-Alpes-Côte d'Azur	43.633	5.152	9
+Péronne		FR	Hauts-de-France	49.932	2.936	9
+Perondi		AL	Berat County	40.779	19.923	9
+Petit Badien		CI	Lagunes District	5.257	-4.640	9
+Pervomayskoye		RU	Dagestan	42.496	47.896	9
+Pendembu		SL	Eastern Province	8.098	-10.694	9
+Petit-Couronne		FR	Normandy	49.383	1.017	9
+Pérols		FR	Occitanie	43.565	3.950	9
+Pereiras		BR	São Paulo	-23.076	-47.976	9
+Pekan Serkat		MY	Johor	1.303	103.489	9
+Peumo		CL	O'Higgins Region	-34.387	-71.176	9
+Pézenas		FR	Occitanie	43.460	3.423	9
+Perumpāndi		IN	Tamil Nadu	10.969	79.374	9
+Pease Bay		KY		19.288	-81.242	9
+Petit-Canal		GP	Guadeloupe	16.379	-61.487	9
+Pereyaslovskaya		RU	Krasnodar Krai	45.841	39.024	9
+Pessano Con Bornago		IT	Lombardy	45.549	9.381	9
+Petrie		AU	Queensland	-27.267	152.983	8
+Perkasie		US	Pennsylvania	40.372	-75.293	8
+Pervomayske		UA	Crimea	45.717	33.856	8
+Perry Heights		US	Ohio	40.795	-81.473	8
+Perryville		US	Missouri	37.724	-89.861	8
+Peebles		GB	Scotland	55.652	-3.189	8
+Petone		NZ	Wellington Region	-41.228	174.870	8
+Perūr		IN	Tamil Nadu	10.975	76.913	8
+Pelplin		PL	Pomerania	53.928	18.698	8
+Pemuco		CL	Ñuble	-36.978	-72.096	8
+Петровец	Petrovec	MK	Petrovec	41.939	21.615	8
+Peixe-Boi		BR	Pará	-1.192	-47.312	8
+Penbrooke Meadows		CA	Alberta	51.046	-113.950	8
+Peinnegon		MM	Yangon	16.882	96.103	8
+Pewaukee		US	Wisconsin	43.081	-88.261	8
+Pensilvania		CO	Caldas Department	5.383	-75.161	8
+Petit Valley		TT	Diego Martin Regional Corporation	10.700	-61.547	8
+Pesochnyy		RU	St. Petersburg	60.123	30.164	8
+Perry		US	Iowa	41.839	-94.107	8
+Penafiel		PT	Porto	41.208	-8.283	8
+Perros-Guirec		FR	Brittany	48.814	-3.444	8
+Peddikuppam		IN	Tamil Nadu	13.441	80.122	8
+Petersham		AU	New South Wales	-33.895	151.155	8
+Peresyp		UA	Odesa	46.535	30.727	8
+Përmet		AL	Gjirokastër County	40.234	20.352	8
+Pencahue		CL	Maule Region	-35.393	-71.801	8
+Periyanegamam		IN	Tamil Nadu	10.743	77.103	8
+Pervomayka		KZ	Almaty	43.374	76.940	8
+Peng Chau		HK	Islands	22.283	114.033	8
+Peretu		RO	Teleorman County	44.050	25.083	8
+Pereyaslavka		RU	Khabarovsk	47.965	135.064	8
+Perito Moreno		AR	Santa Cruz	-46.590	-70.926	8
+Penkridge		GB	England	52.726	-2.116	8
+Pedro Muñoz		ES	Castille-La Mancha	39.403	-2.947	8
+Pérenchies		FR	Hauts-de-France	50.670	2.970	8
+Peschiera del Garda		IT	Veneto	45.439	10.686	8
+Penhalonga		ZW	Manicaland	-18.891	32.698	8
+Pelarco		CL	Maule Region	-35.384	-71.445	8
+Pershore		GB	England	52.112	-2.076	8
+Pebble Creek		US	Florida	28.148	-82.346	8
+Periyākkurichchi		IN	Tamil Nadu	11.540	79.489	8
+Petropavlovka		RU	Buryatiya Republic	50.612	105.324	8
+Pembroke		GB	Wales	51.675	-4.913	8
+Pedro Osório		BR	Rio Grande do Sul	-31.866	-52.827	7
+Peymeinade		FR	Provence-Alpes-Côte d'Azur	43.642	6.876	7
+Pembroke		US	New Hampshire	43.147	-71.458	7
+Peníscola		ES	Valencia	40.357	0.407	7
+Pedrinhas		BR	Sergipe	-11.192	-37.674	7
+Perumānallūr		IN	Tamil Nadu	11.205	77.359	7
+Petřvald		CZ	Moravian-Silesian Region	49.831	18.389	7
+Penryn		GB	England	50.168	-5.104	7
+Pedra Bonita		BR	Minas Gerais	-20.521	-42.330	7
+Pestretsy		RU	Tatarstan Republic	55.754	49.651	7
+Pervomaisc		MD	Transnistria	46.733	29.962	7
+Peremyshliany		UA	Lviv	49.669	24.558	7
+Petershausen-Ost		DE	Baden-Wurttemberg	47.672	9.191	7
+Peralta		DO	Azua Province	18.582	-70.770	7
+Periş		RO	Ilfov	44.685	26.014	7
+Perungulam		IN	Tamil Nadu	8.641	77.998	7
+Pennant Hills		AU	New South Wales	-33.738	151.072	7
+Perobal		BR	Paraná	-23.896	-53.410	7
+Pétange		LU	Esch-sur-Alzette	49.558	5.881	7
+Peque		CO	Antioquia	7.021	-75.909	7
+Pettāmpālaiyam		IN	Tamil Nadu	11.350	77.571	7
+Pendle Hill		AU	New South Wales	-33.804	150.955	7
+Petrove		UA	Kirovohrad	48.338	33.265	7
+Perry		US	Florida	30.118	-83.583	7
+Pelham		US	New York	40.910	-73.808	7
+Petite-Rosselle		FR	Grand Est	49.212	6.856	7
+Petropavlivka		UA	Dnipropetrovsk	48.464	36.431	7
+Pedro Gomes		BR	Mato Grosso do Sul	-18.101	-54.552	7
+Peresichna		UA	Kharkiv	50.025	35.979	7
+Peregian Springs		AU	Queensland	-26.488	153.076	7
+Pelagiada		RU	Stavropol Kray	45.206	42.024	7
+Pedra Lavrada		BR	Paraíba	-6.758	-36.471	7
+Peñuelas		PR	Peñuelas	18.056	-66.722	7
+Perené		PE	Junin	-10.949	-75.226	7
+Peace River		CA	Alberta	56.237	-117.292	7
+Perg		AT	Upper Austria	48.250	14.633	7
+Pertek		TR	Tunceli	38.866	39.323	7
+Peguis		CA	Manitoba	49.906	-97.044	7
+Pearl City		NI	South Caribbean Coast	12.343	-83.671	7
+Petalcingo		MX	Chiapas	17.227	-92.415	7
+Petrosino		IT	Sicily	37.713	12.500	7
+Peskovka		RU	Kirov Oblast	59.045	52.361	7
+Pedda bhogili		IN	Andhra Pradesh	18.661	83.378	7
+Petrolândia		BR	Santa Catarina	-27.535	-49.698	7
+Petrovka		UA	Crimea	45.498	34.288	7
+Pecquencourt		FR	Hauts-de-France	50.379	3.213	7
+Petra-Dubrava		RU	Samara Oblast	53.296	50.366	7
+Petrova Dubrava		RU	Samara Oblast	53.300	50.367	7
+Perechyn		UA	Zakarpattia	48.735	22.477	7
+Pea Ridge		US	West Virginia	38.414	-82.320	7
+Peelo		NL	Drenthe	53.017	6.562	7
+Petropavlovskaya		RU	Krasnodar Krai	45.082	40.451	7
+Pestravka		RU	Samara Oblast	52.403	49.958	7
+Periam		RO	Timiș County	46.050	20.867	7
+Pedra Bela		BR	São Paulo	-22.793	-46.443	7
+Pearlgate		CA	Newfoundland and Labrador	47.502	-52.803	7
+Periquito		BR	Minas Gerais	-19.155	-42.241	7
+Pedreguer		ES	Valencia	38.793	0.034	7
+Pećigrad		BA	Federation of B&H	45.054	15.897	7
+Pereiro		PT	Porto	41.174	-8.655	7
+Pervomayskoye		RU	Altai Krai	52.599	85.258	6
+Petropavlivska Borshchahivka		UA	Kyiv Oblast	50.434	30.329	6
+Perumbākkam		IN	Tamil Nadu	13.039	79.813	6
+Peishi		CN	Chongqing	31.007	110.095	6
+Périgny		FR	New Aquitaine	46.154	-1.097	6
+Péronnas		FR	Auvergne-Rhône-Alpes	46.183	5.211	6
+Pedrezuela		ES	Madrid	40.743	-3.600	6
+Peetri		EE	Harjumaa	59.395	24.815	6
+Pelican Bay		US	Florida	26.231	-81.806	6
+Pericos		MX	Sinaloa	25.081	-107.700	6
+Pembroke Park		US	Florida	25.988	-80.175	6
+Pedras Rubras		PT	Porto	41.244	-8.667	6
+Peasedown Saint John		GB	England	51.317	-2.424	6
+Peñaranda de Bracamonte		ES	Castille and León	40.901	-5.200	6
+Perozinho		PT	Porto	41.065	-8.585	6
+Pedro Avelino		BR	Rio Grande do Norte	-5.522	-36.388	6
+Pedrão		BR	Bahia	-12.146	-38.643	6
+Pérola d'Oeste		BR	Paraná	-25.825	-53.741	6
+Pelican Waters		AU	Queensland	-26.834	153.100	6
+Pellegrini		AR	Buenos Aires	-36.267	-63.165	6
+Perseverance		SC		-4.604	55.464	6
+Pepper Pike		US	Ohio	41.478	-81.464	6
+Peralam		IN	Tamil Nadu	10.963	79.661	6
+Pedernales		MX	Michoacán	19.141	-101.470	6
+Pembury		GB	England	51.143	0.322	6
+Peruvila		IN	Tamil Nadu	8.185	77.396	6
+Perdekop		ZA	Mpumalanga	-27.166	29.624	6
+Peresecina		MD	Orhei	47.255	28.769	6
+Pengdong		CN	Chongqing	29.386	108.823	6
+Pégomas		FR	Provence-Alpes-Côte d'Azur	43.597	6.932	6
+Petreşti		RO	Dâmbovița County	44.650	25.333	6
+Penne		IT	Abruzzo	42.455	13.928	6
+Pedernales		EC	Manabí	0.072	-80.052	6
+Peoria Heights		US	Illinois	40.747	-89.574	6
+Pervari		TR	Siirt	37.936	42.549	6
+Petershausen		DE	Bavaria	48.410	11.471	6
+Peka		LS	Leribe	-28.969	27.763	6
+Petritor - Nord		DE	Lower Saxony	52.277	10.502	6
+Perstorp		SE	Skåne	56.138	13.395	6
+Përrenjas		AL	Elbasan County	41.073	20.549	6
+Pedemonte		IT	Liguria	44.503	8.926	6
+Pemex		MX	Tabasco	17.883	-92.479	6
+Pervomayskoye		RU	Tomsk Oblast	57.075	86.241	6
+Perniö		FI	Southwest Finland	60.200	23.133	6
+Perniö	Pernioe	FI	Southwest Finland	60.200	23.133	6
+Peranamallūr		IN	Tamil Nadu	12.571	79.433	6
+Pedrengo		IT	Lombardy	45.696	9.735	6
+Pedro Régis		BR	Paraíba	-6.640	-35.276	6
+Petrovice		CZ	Prague	50.034	14.547	6
+Peralta		ES	Navarre	42.338	-1.800	6
+Petoskey		US	Michigan	45.373	-84.955	6
+Peseux		CH	Neuchâtel	46.987	6.889	6
+Petilia Policastro		IT	Calabria	39.113	16.782	6
+Pesqueira		MX	Sonora	29.380	-110.896	6
+Penn Wynne		US	Pennsylvania	39.986	-75.275	6
+Perugorría		AR	Corrientes	-29.341	-58.608	6
+Pevely		US	Missouri	38.283	-90.395	6
+Petrolia		CA	Ontario	42.882	-82.152	6
+Perumagalur		IN	Tamil Nadu	10.198	79.192	6
+Pedro Ruiz Gallo		PE	Amazonas	-5.945	-77.980	6
+Pelham Manor		US	New York	40.895	-73.807	6
+Peddie		ZA	Eastern Cape	-33.201	27.114	6
+Petricani		RO	Neamț County	47.167	26.467	6
+Peringandūr		IN	Kerala	10.625	76.199	6
+Perth		CA	Ontario	44.900	-76.249	6
+Pernem		IN	Goa	15.723	73.795	6
+Pedro Amaro		MX	Morelos	18.596	-99.173	6
+Perelyub		RU	Saratov Oblast	51.863	50.354	6
+Petrelë		AL	Tirana	41.253	19.853	6
+Perişoru		RO	Călărași County	44.450	27.550	6
+Pentling		DE	Bavaria	48.983	12.059	5
+Pesquería		MX	Nuevo León	25.786	-100.051	5
+Peñafiel		ES	Castille and León	41.602	-4.114	5
+Pereiro de Aguiar		ES	Galicia	42.345	-7.800	5
+Pentre		GB	Wales	51.654	-3.491	5
+Peñuela		MX	Veracruz	18.864	-96.894	5
+Pearston		ZA	Eastern Cape	-32.582	25.138	5
+Perezville		US	Texas	26.225	-98.401	5
+Peel		IM	Peel	54.222	-4.691	5
+Pelton		GB	England	54.873	-1.609	5
+Perushtitsa		BG	Plovdiv	42.050	24.550	5
+Pervomayskoye		RU	Karachayevo-Cherkesiya Republic	43.938	42.476	5
+Petite Rivière		MU	Black River	-20.196	57.446	5
+Pengkalan Kundor		MY	Kedah	6.078	100.360	5
+Petrovsk		RU	Yaroslavl Oblast	57.010	39.269	5
+Pecan Plantation		US	Texas	32.360	-97.676	5
+Peal de Becerro		ES	Andalusia	37.913	-3.121	5
+Peñón Blanco		MX	Durango	24.792	-104.034	5
+Perieni		RO	Vaslui County	46.300	27.617	5
+Pea Ridge		US	Arkansas	36.454	-94.115	5
+Pechenizhyn		UA	Ivano-Frankivsk	48.517	24.883	5
+Pervomayskiy		RU	Altai Krai	52.917	81.662	5
+Pétyonara		CI	Vallée du Bandama District	8.431	-5.114	5
+Peno		RU	Tver Oblast	56.925	32.744	5
+Peitz		DE	Brandenburg	51.858	14.411	5
+Pennsylvania Avenue SE		US	District of Columbia	38.868	-76.958	5
+Pérez Millán		AR	Buenos Aires	-33.770	-60.094	5
+Peypin		FR	Provence-Alpes-Côte d'Azur	43.385	5.578	5
+Petersaurach		DE	Bavaria	49.300	10.750	5
+Pesca		CO	Boyacá	5.550	-73.050	5
+Pechenihy		UA	Kharkiv	49.869	36.939	5
+Pervomayskoye		RU	Altai Krai	53.721	84.018	5
+Perry		US	Oklahoma	36.289	-97.288	5
+Pervomayskiy		RU	Kirov Oblast	59.064	49.288	5
+Pedrera		ES	Andalusia	37.226	-4.894	5
+Peso da Régua		PT	Vila Real	41.163	-7.789	5
+Pequizeiro		BR	Tocantins	-8.594	-48.934	5
+Pervomayskaya		RU	Chechnya	43.403	45.523	5
+Peralillo		CL	O'Higgins Region	-34.478	-71.480	5
+Petite-Forêt		FR	Hauts-de-France	50.367	3.483	5
+Penn Yan		US	New York	42.661	-77.054	5
+Peachland		CA	British Columbia	49.769	-119.746	5
+Péreybère		MU	Rivière du Rempart	-19.999	57.589	5
+Petrovice u Karviné		CZ	Moravian-Silesian Region	49.896	18.548	5
+Pemulwuy		AU	New South Wales	-33.823	150.924	5
+Penns Grove		US	New Jersey	39.730	-75.468	5
+Peciu Nou		RO	Timiș County	45.606	21.058	5
+Pezze di Greco		IT	Apulia	40.810	17.413	5
+Periyagaram		IN	Tamil Nadu	12.489	78.518	5
+Petrykivka		UA	Dnipropetrovsk	48.726	34.619	5
+Peppermill Village		US	Maryland	38.895	-76.887	5
+Petit-Bondoukou		CI	Bas-Sassandra District	5.604	-6.648	5
+Peculiar		US	Missouri	38.719	-94.459	5
+Pétfürdő		HU	Veszprém	47.167	18.117	5
+Pétfürdő	Petfuerdo	HU	Veszprém	47.167	18.117	5
+Pečky		CZ	Central Bohemia	50.090	15.030	5
+Péronnes		BE	Wallonia	50.438	4.149	5
+Pentéli		GR	Attica	38.050	23.867	5
+Pevek		RU	Chukotka	69.703	170.307	5
+Peseggia-Gardigiano		IT	Veneto	45.562	12.179	5
+Pero Pinheiro		PT	Lisbon	38.858	-9.324	5
+Perez		PH	Calabarzon	14.195	121.926	5
+Pernis		NL	South Holland	51.888	4.389	5
+Pegau		DE	Saxony	51.167	12.251	5
+Penitas		US	Texas	26.231	-98.445	5
+Perry		US	Utah	41.465	-112.032	5
+Pegognaga		IT	Lombardy	44.995	10.860	5
+Peterculter		GB	Scotland	57.099	-2.266	5
+Peleduy		RU	Sakha	59.629	112.741	5
+Péhê-Zarabaon		CI	Montagnes	6.929	-7.763	5
+Pervoye Maya		RU	Voronezh Oblast	50.891	39.593	5
+Penn Estates		US	Pennsylvania	41.038	-75.240	4
+Pervomayskoye		RU	Leningradskaya Oblast'	60.359	29.742	4
+Pepel		SL	Northern Province	8.586	-13.054	4
+Perryville		US	Maryland	39.560	-76.071	4
+Pennypack Woods		US	Pennsylvania	40.054	-75.016	4
+Pekmezli		TR	Şanlıurfa	36.754	39.450	4
+Peize		NL	Drenthe	53.147	6.497	4
+Perlez		RS	Vojvodina	45.208	20.382	4
+Pedras Grandes		BR	Santa Catarina	-28.436	-49.185	4
+Pendleton		US	Indiana	39.998	-85.747	4
+Pennside		US	Pennsylvania	40.337	-75.879	4
+Pété		SN	Saint-Louis	16.108	-13.950	4
+Peredovaya		RU	Krasnodar Krai	44.117	41.476	4
+Peştişani		RO	Gorj County	45.067	23.033	4
+Pestyaki		RU	Ivanovo Oblast	56.709	42.670	4
+Pegasus		NZ	Canterbury	-43.308	172.690	4
+Perkáta		HU	Fejér	47.047	18.787	4
+Pequi		BR	Minas Gerais	-19.633	-44.659	4
+Pergola		IT	The Marches	43.555	12.836	4
+Peotone		US	Illinois	41.332	-87.785	4
+Petrești		RO	Alba County	45.921	23.561	4
+Pedra do Indaiá		BR	Minas Gerais	-20.258	-45.209	4
+Pecan Acres		US	Texas	32.970	-97.475	4
+Peyrolles-en-Provence		FR	Provence-Alpes-Côte d'Azur	43.645	5.585	4
+Pegueros		MX	Jalisco	20.953	-102.668	4
+Pécsvárad		HU	Baranya	46.160	18.423	4
+Përrenjas-Fshat		AL	Elbasan County	41.067	20.535	4
+Peremetnoe		KZ	West Kazakhstan	51.198	50.853	4
+Pechersk		RU	Smolensk Oblast	54.854	32.032	4
+Peguera		ES	Balearic Islands	39.538	2.448	4
+Perieţi		RO	Olt	44.400	24.550	4
+Pernå		FI	Uusimaa	60.449	26.032	4
+Pedrógão Grande		PT	Leiria	39.918	-8.146	4
+Petrítsi		GR	Peloponnese	37.007	21.837	4
+Perovo		UA	Crimea	44.925	34.058	4
+Pennsburg		US	Pennsylvania	40.391	-75.492	4
+Pęczniew		PL	Łódź Voivodeship	51.804	18.723	4
+Pearcedale		AU	Victoria	-38.203	145.235	4
+Peña Flores (Palo Verde)		MX	Morelos	18.867	-98.968	4
+Pepillo Salcedo		DO	Monte Cristi Province	19.698	-71.745	4
+Peregian Beach		AU	Queensland	-26.481	153.096	4
+Pembroke		MT	Pembroke	35.930	14.478	4
+Perelëshino		RU	Voronezh Oblast	51.738	40.138	4
+Perişani		RO	Vâlcea County	45.383	24.400	4
+Pembina Strip		CA	Manitoba	49.824	-97.152	4
+Pearsall		AU	Western Australia	-31.781	115.818	4
+Pejuçara		BR	Rio Grande do Sul	-28.423	-53.656	4
+Pertteli		FI	Southwest Finland	60.433	23.267	4
+Pedra Branca		BR	Paraíba	-7.427	-38.068	4
+Penguin		AU	Tasmania	-41.123	146.073	4
+Pell Lake		US	Wisconsin	42.538	-88.351	4
+Pelham		US	Georgia	31.128	-84.153	4
+Penzing		DE	Bavaria	48.075	10.927	4
+Peski		RU	Moscow Oblast	55.216	38.763	4
+Petrokamenskoye		RU	Sverdlovsk Oblast	57.716	60.648	4
+Peñaflor		ES	Andalusia	37.709	-5.345	4
+Petropavlovskaya		RU	Chechnya	43.380	45.828	4
+Pemberwick		US	Connecticut	41.026	-73.661	4
+Pedraza		CO	Magdalena Department	10.187	-74.915	4
+Perquenco		CL	Araucania	-38.422	-72.377	4
+Peći		BA	Federation of B&H	44.631	16.782	4
+Pelym		RU	Sverdlovsk Oblast	61.016	61.988	4
+Perth		US	New York	43.018	-74.194	4
+Perieţi		RO	Ialomița County	44.550	27.217	4
+Pewsey		GB	England	51.339	-1.765	4
+Pedra Grande		BR	Rio Grande do Norte	-5.150	-35.879	4
+Pearl River		US	Mississippi	32.783	-89.228	4
+Pennington		AU	South Australia	-34.858	138.532	4
+Peshkovo		RU	Rostov	47.017	39.392	4
+Peralta		US	New Mexico	34.837	-106.691	4
+Penrose		US	Colorado	38.425	-105.023	4
+Pescador		BR	Minas Gerais	-18.357	-41.598	4
+Penyffordd		GB	Wales	53.148	-3.046	4
+Peña Blanca		HN	Cortés Department	15.533	-88.050	4
+Petäjävesi		FI	Central Finland	62.250	25.200	4
+Petäjävesi	Petaejaevesi	FI	Central Finland	62.250	25.200	4
+Petsamo		FI	Pirkanmaa	61.507	23.797	4
+Pen Argyl		US	Pennsylvania	40.869	-75.255	4
+Petit-Rechain		BE	Wallonia	50.615	5.834	4
+Perry		US	New York	42.716	-78.006	4
+Petit-Pédro		CI	Bas-Sassandra District	4.773	-6.552	4
+Peras		MX	Guerrero	17.359	-98.237	4
+Petritor - West		DE	Lower Saxony	52.266	10.494	4
+Peştera		RO	Constanța County	44.183	28.133	3
+Pescina		IT	Abruzzo	42.024	13.651	3
+Petit		CI	Goh-Djiboua	5.669	-5.343	3
+Pérasma		GR	West Macedonia	40.753	21.468	3
+Petersfield		JM	Westmoreland	18.262	-78.071	3
+Pélussin		FR	Auvergne-Rhône-Alpes	45.420	4.684	3
+Peshtigo		US	Wisconsin	45.054	-87.749	3
+Peltolammi		FI	Pirkanmaa	61.454	23.748	3
+Perevalne		UA	Crimea	44.848	34.313	3
+Peyrehorade		FR	New Aquitaine	43.545	-1.101	3
+Periana		ES	Andalusia	36.929	-4.192	3
+Peschici		IT	Apulia	41.945	16.016	3
+Pernate		IT	Piedmont	45.460	8.678	3
+Penge		ZA	Limpopo	-24.387	30.288	3
+Pechbonnieu		FR	Occitanie	43.704	1.467	3
+Perehonivka		UA	Kirovohrad	48.532	30.522	3
+Penjamillo de Degollado		MX	Michoacán	20.104	-101.933	3
+Pewsum		DE	Lower Saxony	53.433	7.095	3
+Pequeri		BR	Minas Gerais	-21.834	-43.121	3
+Pedrajas de San Esteban		ES	Castille and León	41.341	-4.582	3
+Pedrinópolis		BR	Minas Gerais	-19.228	-47.462	3
+Pennington		ZA	KwaZulu-Natal	-30.368	30.703	3
+Peaceful Valley		US	Washington	48.938	-122.147	3
+Perivólia		GR	Crete	35.485	23.994	3
+Pedra do Anta		BR	Minas Gerais	-20.597	-42.714	3
+Péhé		CI	Montagnes	6.563	-8.304	3
+Pegswood		GB	England	55.179	-1.645	3
+Perham		US	Minnesota	46.594	-95.573	3
+Penhold		CA	Alberta	52.133	-113.869	3
+Petrivske		UA	Kharkiv	49.174	36.895	3
+Pettendorf		DE	Bavaria	49.355	12.359	3
+Perelëshinskiy		RU	Voronezh Oblast	51.718	40.196	3
+Penacova		PT	Coimbra	40.269	-8.282	3
+Pedavena		IT	Veneto	46.040	11.883	3
+Perranporth		GB	England	50.344	-5.156	3
+Peremyshl’		RU	Kaluga Oblast	54.264	36.160	3
+Perepravnaya		RU	Krasnodar Krai	44.337	40.785	3
+Petrignano		IT	Umbria	43.103	12.532	3
+Pello		FI	Lapland	66.774	23.963	3
+Pespire		HN	Choluteca Department	13.592	-87.362	3
+Pehlivanköy		TR	Kırklareli	41.348	26.925	3
+Pehlivanköy	Pehlivankoey	TR	Kırklareli	41.348	26.925	3
+Pendleton		US	South Carolina	34.652	-82.784	3
+Pevensey		GB	England	50.820	0.340	3
+Péhiri		CI	Bas-Sassandra District	5.781	-6.621	3
+Peresadivka		UA	Mykolaiv	47.114	32.191	3
+Pelouo		CI	Savanes District	10.035	-5.284	3
+Petrodolynske		UA	Odesa	46.434	30.404	3
+Pedemonte		IT	Veneto	45.503	10.919	3
+Peterborough		US	New Hampshire	42.871	-71.952	3
+Pervalka		LT	Klaipėda County	55.415	21.098	3
+Pegalajar		ES	Andalusia	37.740	-3.649	3
+Perce		CA	Quebec	48.488	-64.299	3
+Penparcau		GB	Wales	52.403	-4.074	3
+Petőfibánya		HU	Heves County	47.770	19.700	3
+Peynier		FR	Provence-Alpes-Côte d'Azur	43.448	5.641	3
+Pemzashen		AM	Shirak	40.586	43.943	3
+Pervomayskyi		UA	Donetsk	47.973	38.790	3
+Pecineaga		RO	Constanța County	43.900	28.500	3
+Petrykiv		UA	Ternopil	49.528	25.581	3
+Pétra		GR	North Aegean	39.327	26.176	3
+Pesochnoye		RU	Yaroslavl Oblast	58.006	39.177	3
+Pembroke		US	North Carolina	34.680	-79.195	3
+Petrivka-Romenska		UA	Poltava	50.370	33.747	3
+Pézilla-la-Rivière		FR	Occitanie	42.695	2.770	3
+Perre		BE	Flanders	50.889	3.861	3
+Peritiba		BR	Santa Catarina	-27.373	-51.904	3
+Pescarenico		IT	Lombardy	45.845	9.399	3
+Peñablanca		PH	Cagayan Valley	17.633	121.781	3
+Penbrook		US	Pennsylvania	40.275	-76.848	3
+Perlesreut		DE	Bavaria	48.782	13.438	3
+Perolândia		BR	Goiás	-17.529	-52.064	3
+Petrovirivka		UA	Odesa	47.238	30.327	3
+Penedono		PT	Viseu	40.989	-7.394	3
+Petersburg		US	Alaska	56.812	-132.956	3
+Pedrola		ES	Aragon	41.791	-1.214	3
+Pépleu II		CI	Montagnes	6.854	-8.198	3
+Petrovskiy		RU	Ivanovo Oblast	56.642	40.320	3
+Perșinari		RO	Dâmbovița County	44.802	25.499	3
+Peij		NL	Limburg	51.094	5.896	3
+Perosa Argentina		IT	Piedmont	44.959	7.192	3
+Petranka		UA	Ivano-Frankivsk	48.905	24.306	3
+Pedro Abad		ES	Andalusia	37.967	-4.456	3
+Perth		AU	Tasmania	-41.572	147.171	3
+Pervomayskoye		UA	Crimea	45.062	35.164	3
+Pea Ridge		US	Arkansas	33.921	-91.337	3
+Pediní		GR	Epirus	39.600	20.843	3
+Petrăchioaia		RO	Ilfov	44.581	26.313	3
+Pevensey Bay		GB	England	50.812	0.349	3
+Petacciato		IT	Molise	42.008	14.860	3
+Perkins		US	Oklahoma	35.974	-97.034	3
+Petrovo-Dal’neye		RU	Moscow Oblast	55.747	37.173	3
+Petropavlovskoye		RU	Altai Krai	52.073	84.109	3
+Pearl Beach		US	Michigan	42.627	-82.598	3
+Pełczyce		PL	West Pomerania	53.044	15.304	3
+Pedrinhas Paulista		BR	São Paulo	-22.815	-50.792	3
+Perk		BE	Flanders	50.936	4.496	3
+Pechenga		RU	Murmansk	69.526	31.170	3
+Pedranópolis		BR	São Paulo	-20.247	-50.110	3
+Pericei		RO	Sălaj County	47.233	22.883	3
+Pedra Mole		BR	Sergipe	-10.617	-37.687	3
+Pervomayske		UA	Mykolaiv	47.043	32.440	3
+Pedra Dourada		BR	Minas Gerais	-20.830	-42.154	3
+Perring Loch		US	Maryland	39.353	-76.585	3
+Pen Lucy		US	Maryland	39.340	-76.605	3
+Petralia Sottana		IT	Sicily	37.809	14.093	3
+Petelea		RO	Mureș County	46.729	24.707	3
+Pézoan		CI	Sassandra-Marahoue	6.459	-6.571	3
+Peaslake		GB	England	51.192	-0.447	3
+Peccioli		IT	Tuscany	43.550	10.717	3
+Petacalco		MX	Guerrero	17.981	-102.109	3
+Petrochóri		GR	East Macedonia and Thrace	41.087	24.841	3
+Pech		DE	North Rhine-Westphalia	50.653	7.112	3
+Petra		ES	Balearic Islands	39.614	3.113	3
+Petrushiv		UA	Zakarpattia	48.076	23.779	3
+Pearisburg		US	Virginia	37.327	-80.737	3
+Penta-di-Casinca		FR	Corsica	42.466	9.459	3
+Peutie		BE	Flanders	50.928	4.454	3
+Petrova		RO	Maramureş	47.830	24.215	3
+Persico Dosimo		IT	Lombardy	45.186	10.105	3
+Pellestrina		IT	Veneto	45.277	12.302	3
+Périers		FR	Normandy	49.187	-1.408	3
+Perwez		BE	Wallonia	50.624	4.814	3
+Pedregoso		MX	Zacatecas	22.253	-101.759	3
+Petit-Mars		FR	Pays de la Loire	47.394	-1.455	3
+Petlalcingo		MX	Puebla	18.085	-97.918	3
+Peveragno		IT	Piedmont	44.321	7.619	3
+Pennington		US	New Jersey	40.328	-74.791	3
+Penn-Fallsway		US	Maryland	39.298	-76.609	3
+Pervorossiyskoye		KZ	East Kazakhstan	49.717	83.849	3
+Peksimet		TR	Muğla	37.041	27.275	3
+Pemberton		CA	British Columbia	50.316	-122.803	3
+Perho		FI	Central Ostrobothnia	63.217	24.417	3
+Pétervására		HU	Heves County	48.017	20.100	3
+Pesé		PA	Herrera Province	7.909	-80.614	3
+Petalídi		GR	Peloponnese	36.958	21.927	3
+Petorca		CL	Valparaiso	-32.252	-70.935	3
+Penvénan		FR	Brittany	48.812	-3.296	3
+Petworth		GB	England	50.987	-0.610	3
+Peña		PH	Bicol Region	12.089	123.938	3
+Penmaenmawr		GB	Wales	53.267	-3.933	3
+Penzlin		DE	Mecklenburg-Vorpommern	53.504	13.085	3
+Pearl River		US	Louisiana	30.376	-89.748	3
+Penngrove		US	California	38.300	-122.667	3
+Petersburg		US	West Virginia	38.993	-79.124	3
+Pedro Laurentino		BR	Piauí	-8.068	-42.285	3
+Penrose/Fayette Street Outreach		US	Maryland	39.291	-76.657	3
+Pearce		AU	Western Australia	-31.667	116.017	3
+Pepperell		US	Massachusetts	42.666	-71.588	3
+pedda nakkalapalem		IN	Andhra Pradesh	15.867	80.162	2
+Pearce		AU	Australian Capital Territory	-35.362	149.083	2
+Petropavlivka		UA	Kharkiv	49.721	37.709	2
+Peyrins		FR	Auvergne-Rhône-Alpes	45.093	5.045	2
+Pélla		GR	Central Macedonia	40.762	22.526	2
+Perales de Tajuña		ES	Madrid	40.231	-3.350	2
+Pégeia		CY	Pafos	34.884	32.382	2
+Peik Swei		MM	Yangon	16.726	96.069	2
+Pelican Rapids		US	Minnesota	46.571	-96.083	2
+Pernitz		AT	Lower Austria	47.898	15.960	2
+Petronà		IT	Calabria	39.044	16.758	2
+Pembroke		US	Georgia	32.136	-81.623	2
+Perreux		FR	Auvergne-Rhône-Alpes	46.040	4.127	2
+Pedra Preta		BR	Rio Grande do Norte	-5.582	-36.105	2
+Pehčevo		MK	Pehchevo	41.763	22.890	2
+Permatang Pasir		MY	Penang	5.416	100.439	2
+Pedralba		ES	Valencia	39.600	-0.717	2
+Pezzano-Filetta		IT	Campania	40.698	14.870	2
+Pego		PT	Santarém	39.461	-8.150	2
+Pemberton Heights		US	New Jersey	39.963	-74.679	2
+Pennautier		FR	Occitanie	43.246	2.319	2
+Pers-Jussy		FR	Auvergne-Rhône-Alpes	46.106	6.270	2
+Pelasgía		GR	Central Greece	38.948	22.840	2
+Peyruis		FR	Provence-Alpes-Côte d'Azur	44.029	5.940	2
+Pér		HU	Győr-Moson-Sopron	47.612	17.806	2
+Perístasi		GR	Central Macedonia	40.274	22.542	2
+Péaule		FR	Brittany	47.581	-2.357	2
+Petersburg		US	Indiana	38.492	-87.279	2
+Petting		DE	Bavaria	47.912	12.815	2
+Pein Hne Kone		MM	Yangon	16.638	96.030	2
+Perryman		US	Maryland	39.470	-76.204	2
+Pernumia		IT	Veneto	45.259	11.787	2
+Petit-Guiglo		CI	Montagnes	6.352	-8.218	2
+Pellouailles-les-Vignes		FR	Pays de la Loire	47.522	-0.440	2
+Pecetto		IT	Piedmont	45.018	7.751	2
+Pensamento		CV	Praia	14.934	-23.520	2
+Pétimpé		CI	Goh-Djiboua	5.719	-5.211	2
+Peakhurst Heights		AU	New South Wales	-33.977	151.056	2
+Pérignat-lès-Sarliève		FR	Auvergne-Rhône-Alpes	45.737	3.140	2
+Perebykivtsi		UA	Chernivtsi	48.587	26.138	2
+Pentyrch		GB	Wales	51.529	-3.295	2
+Pellenberg		BE	Flanders	50.872	4.794	2
+Pedtad		PH	Soccsksargen	7.161	124.814	2
+Peggau		AT	Styria	47.200	15.350	2
+Pemfling		DE	Bavaria	49.267	12.617	2
+Pervomayskoye		UA	Crimea	45.112	34.065	2
+Pequot Lakes		US	Minnesota	46.603	-94.309	2
+Penthalaz		CH	Vaud	46.611	6.525	2
+Pershyi Zanasyp		UA	Poltava	49.065	33.433	2
+Percy		FR	Normandy	48.917	-1.189	2
+Pershagen		SE	Stockholm	59.155	17.653	2
+Pećinci		RS	Vojvodina	44.909	19.966	2
+Pefkochóri		GR	Central Macedonia	39.988	23.612	2
+Pescasseroli		IT	Abruzzo	41.803	13.787	2
+Pennfield		CA	New Brunswick	45.102	-66.739	2
+Pericos		MX	Nayarit	22.049	-105.354	2
+Penndel		US	Pennsylvania	40.152	-74.917	2
+Petkovci		BA	Srpska	44.468	19.075	2
+Pervoye Maya		RU	Nizhny Novgorod Oblast	56.416	43.652	2
+Pelayos de la Presa		ES	Madrid	40.361	-4.335	2
+Peristeróna		CY	Nicosia	35.129	33.079	2
+Petersburg		US	Illinois	40.012	-89.848	2
+Pescate		IT	Lombardy	45.833	9.394	2
+Pervoye Maya		RU	Nizhny Novgorod Oblast	56.164	44.720	2
+Perbál		HU	Pest County	47.590	18.761	2
+Peltola		FI	South Karelia	61.055	28.195	2
+Peșteana Jiu		RO	Gorj County	44.847	23.304	2
+Pedra Rolada		CV	São Vicente	16.882	-24.969	2
+Penitro		IT	Lazio	41.273	13.693	2
+Petit Trou de Nippes		HT	Nippes	18.525	-73.508	2
+Pecatonica		US	Illinois	42.314	-89.359	2
+Peille		FR	Provence-Alpes-Côte d'Azur	43.803	7.402	2
+Pescadería		DO	Barahona Province	18.268	-71.166	2
+Pedagaggi		IT	Sicily	37.192	14.937	2
+Pedalino		IT	Sicily	37.023	14.581	2
+Pearson		US	Georgia	31.298	-82.852	2
+Pearl View		CA	Newfoundland and Labrador	47.529	-52.812	2
+Peruc		CZ	Ústí nad Labem Region	50.343	13.960	2
+Pegram		US	Tennessee	36.101	-87.051	2
+Perry		US	Michigan	42.826	-84.219	2
+Perthes		FR	Île-de-France	48.478	2.555	2
+Pemberton Heights		CA	British Columbia	49.331	-123.108	2
+Pertunmaa		FI	South Savo	61.500	26.483	2
+Périgny		FR	Île-de-France	48.697	2.555	2
+Peapack		US	New Jersey	40.717	-74.657	2
+Perfugas		IT	Sardinia	40.832	8.884	2
+Penkun		DE	Mecklenburg-Vorpommern	53.298	14.237	2
+Pedro Corto		DO	San Juan Province	18.849	-71.410	2
+Pedras Altas		BR	Rio Grande do Sul	-31.717	-53.588	2
+Peschadoires		FR	Auvergne-Rhône-Alpes	45.826	3.493	2
+Petegem		BE	Flanders	50.833	3.550	2
+Petegem-aan-de-Schelde		BE	Flanders	50.833	3.556	2
+Pedro R. Fernández		AR	Corrientes	-28.751	-58.655	2
+Pegs Creek		AU	Western Australia	-20.738	116.833	2
+Peceneaga		RO	Tulcea County	45.017	28.133	2
+Perdasdefogu		IT	Sardinia	39.680	9.441	2
+Pesceana		RO	Vâlcea County	44.873	24.134	2
+Pella WC		ZA	Western Cape	-33.540	18.521	2
+Petrashivka		UA	Chernivtsi	48.100	26.100	2
+Petneháza		HU	Szabolcs-Szatmár-Bereg	48.061	22.075	2
+Pea		TO	Tongatapu	-21.172	-175.235	2
+Penz		AT	Lower Austria	48.033	14.483	2
+Petroússa		GR	East Macedonia and Thrace	41.195	24.017	2
+Pesac		RO	Timiș County	45.996	20.835	2
+Peyghambar		IR	Tehran	35.541	51.044	2
+Péteri		HU	Pest County	47.391	19.410	2
+Petit-Rocher		CA	New Brunswick	47.783	-65.717	2
+Péta		GR	Epirus	39.167	21.035	2
+Petro-Chemical Complex INA		IN	Gujarat	22.375	73.118	2
+Pêra		PT	Faro	37.123	-8.341	2
+Petrijevci		HR	County of Osijek-Baranja	45.613	18.535	2
+Pennville		US	Pennsylvania	39.790	-76.998	2
+Pelican Narrows		CA	Saskatchewan	55.167	-102.934	2
+Pen-clawdd		GB	Wales	51.640	-4.099	2
+Pellána		GR	Peloponnese	37.206	22.321	2
+Pederobba		IT	Veneto	45.876	11.950	2
+Petit Yapo		CI	Lagunes District	5.795	-4.136	2
+Pedasí		PA	Los Santos Province	7.530	-80.027	2
+Pedace-Perito		IT	Calabria	39.276	16.336	2
+Pendolo		ID	Central Sulawesi	-2.075	120.685	2
+Pedu’el		PS	West Bank	32.062	35.053	2
+Pesagot		PS	West Bank	31.899	35.224	2
+Pertegada		IT	Friuli Venezia Giulia	45.722	13.044	2
+Perches		HT	Nord-Est	19.522	-71.923	2
+Pettstadt		DE	Bavaria	49.830	10.928	2
+Peqan		XK	Prizren	42.384	20.822	2
+Pellérd		HU	Baranya	46.034	18.154	2
+Pétonkaha		CI	Vallée du Bandama District	8.808	-5.394	2
+Perivólia		CY	Larnaka	34.829	33.583	2
+Pentálofos		GR	Central Macedonia	40.743	22.853	2
+Perriers-sur-Andelle		FR	Normandy	49.415	1.371	2
+Peia		IT	Lombardy	45.799	9.899	2
+Petreştii de Jos		RO	Cluj County	46.583	23.650	2
+Pélégodi		CI	Zanzan District	8.304	-2.727	2
+Penanjong		BN	Tutong	4.838	114.680	2
+Pescopagano		IT	Basilicate	40.835	15.399	2
+Pérez de Galeana		MX	México	19.979	-99.141	2
+Petriş		RO	Arad County	46.050	22.383	2
+Pérama		GR	Epirus	39.693	20.847	2
+Pesse		NL	Drenthe	52.773	6.454	2
+Pecna		PL	Greater Poland	52.183	16.800	2
+Pedaso		IT	The Marches	43.098	13.841	2
+Pejelagartero 1ra. Sección (Plataforma)		MX	Tabasco	18.055	-93.825	2
+Pedro Teixeira		BR	Minas Gerais	-21.706	-43.746	2
+Pennington Gap		US	Virginia	36.758	-83.027	2
+Pešca		ME	Berane	42.829	19.865	2
+Petite Rivière de Nippes		HT	Nippes	18.476	-73.235	2
+Penygroes		GB	Wales	53.055	-4.285	2
+Pepeekeo		US	Hawaii	19.834	-155.107	2
+Peillac		FR	Brittany	47.713	-2.220	2
+Pétéyé		CI	Zanzan District	8.394	-3.093	2
+Peaugres		FR	Auvergne-Rhône-Alpes	45.287	4.728	2
+Pępowo		PL	Greater Poland	51.766	17.127	2
+Peregu Mare		RO	Arad County	46.233	20.900	2
+Pěnčín		CZ	Liberec Region	50.688	15.236	2
+Pelindaba		ZA	Mpumalanga	-24.608	31.012	2
+Pey Posht		IR	Hormozgan	26.880	55.927	2
+Pedriceña		MX	Durango	25.116	-103.788	2
+Peebles		US	Ohio	38.949	-83.406	2
+Perrigny		FR	Bourgogne-Franche-Comté	46.667	5.585	2
+Perelhal		PT	Braga	41.531	-8.690	2
+Perișor		RO	Dolj	44.143	23.475	2
+Perrecy-les-Forges		FR	Bourgogne-Franche-Comté	46.615	4.214	2
+Péron		FR	Auvergne-Rhône-Alpes	46.191	5.925	2
+Perryopolis		US	Pennsylvania	40.087	-79.751	2
+Petřvald		CZ	Moravian-Silesian Region	49.709	18.157	2
+Pédernec		FR	Brittany	48.597	-3.270	2
+Petersdorf		DE	Bavaria	48.517	11.033	2
+Peuerbach		AT	Upper Austria	48.345	13.772	2
+Pedroche		ES	Andalusia	38.428	-4.763	2
+Penagos		ES	Cantabria	43.352	-3.814	2
+Perrigny-lès-Dijon		FR	Bourgogne-Franche-Comté	47.266	5.006	2
+Petrivtsi		UA	Poltava	49.878	33.516	2
+Peachytown		CA	Newfoundland and Labrador	47.507	-52.994	2
+Peltola		FI	North Ostrobothnia	65.013	25.514	2
+Pervoavgustovskiy		RU	Kursk Oblast	52.226	35.055	2
+Peñuelas (El Cienegal)		MX	Aguascalientes	21.723	-102.276	2
+Pernes		FR	Hauts-de-France	50.484	2.413	2
+Pensilva		GB	England	50.503	-4.415	2
+Pérama		GR	Crete	35.370	24.703	2
+Peltre		FR	Grand Est	49.075	6.227	2
+Pénjamo		MX	Tabasco	18.434	-93.093	2
+Perieni		RO	Iași County	47.385	27.475	2
+Petzenkirchen		AT	Lower Austria	48.147	15.155	2
+Perry Park		US	Colorado	39.257	-104.992	2
+Petreşti		RO	Satu Mare County	47.600	22.367	2
+Pernocari-Presinaci		IT	Calabria	38.612	16.005	2
+Pelican Bay		US	Texas	32.921	-97.518	2
+Pejivalle		CR	Cartago Province	9.813	-83.704	2
+Peach Lake		US	New York	41.368	-73.578	2
+Perry		US	Ohio	41.760	-81.141	2
+Pénestin		FR	Brittany	47.482	-2.476	2
+Pedro Sánchez		DO	El Seíbo	18.864	-69.109	2
+Penn Valley		US	California	39.196	-121.191	2
+Petrovice		SK	Žilina Region	49.258	18.523	2
+Peosta		US	Iowa	42.451	-90.850	2
+Penn North		US	Maryland	39.312	-76.643	2
+Pezzaze		IT	Lombardy	45.776	10.236	2
+Peppermint Grove		AU	Western Australia	-31.999	115.768	2
+Peujard		FR	New Aquitaine	45.037	-0.440	2
+Pettinengo		IT	Piedmont	45.613	8.104	2
+Peru		US	New York	44.578	-73.527	2
+Petrivka		UA	Poltava	49.743	34.984	2
+Peru		US	Maine	44.507	-70.405	2
+Perth-Andover		CA	New Brunswick	46.736	-67.704	2
+Petten		NL	North Holland	52.767	4.661	2
+Peyrestortes		FR	Occitanie	42.754	2.851	2
+Pewel Ślemieńska		PL	Silesia	49.690	19.334	2
+Pewel Wielka		PL	Silesia	49.675	19.375	2
+Penrhyndeudraeth		GB	Wales	52.933	-4.067	2
+Peraleda de la Mata		ES	Extremadura	39.853	-5.461	2
+Pérdika		GR	Epirus	39.370	20.304	2
+Percoto		IT	Friuli Venezia Giulia	45.975	13.323	2
+Pettenbach		AT	Upper Austria	47.960	14.017	2
+Petite Anse		HT	Nord-Ouest	19.630	-73.155	2
+Peterborough		AU	South Australia	-32.972	138.841	2
+Pewee Valley		US	Kentucky	38.311	-85.487	2
+Perla de Acapulco		MX	Chiapas	16.796	-91.478	2
+Pervomayskiy		RU	Nizhny Novgorod Oblast	56.615	43.358	2
+Petit		CI	Montagnes	7.025	-7.434	2
+Petite Case Noyale		MU	Black River	-20.404	57.371	2
+Pencuyut		MX	Yucatán	20.293	-89.289	2
+Pekre		SI	Urban Municipality of Maribor	46.547	15.596	2
+Petreu		RO	Bihor County	47.337	22.296	2
+Perrusson		FR	Centre-Val de Loire	47.099	1.014	2
+Petit-Réderching		FR	Grand Est	49.055	7.306	2
+Perrignier		FR	Auvergne-Rhône-Alpes	46.306	6.439	2
+Pechersk Quarter		UA	Kyiv Oblast	51.528	30.767	2
+Penobsquis		CA	New Brunswick	45.776	-65.381	2
+Peremoha		UA	Kyiv City	50.439	30.392	2
+Pecq		BE	Wallonia	50.686	3.338	1
+Pechbrunn		DE	Bavaria	49.967	12.167	1
+Petrovac na Moru		ME	Budva	42.206	18.942	1
+Pencaitland		GB	Scotland	55.907	-2.895	1
+Pericotepec		MX	Puebla	18.607	-97.631	1
+Peru		US	New York	43.082	-76.408	1
+Péténou		CI	Vallée du Bandama District	7.842	-5.414	1
+Petitcodiac		CA	New Brunswick	45.939	-65.180	1
+Periyiáli		GR	Peloponnese	37.940	22.839	1
+Peștiș		RO	Bihor County	47.073	22.412	1
+Péchabou		FR	Occitanie	43.501	1.508	1
+Pedro García		DO	Santiago Province	19.592	-70.653	1
+Petőfiszállás		HU	Bács-Kiskun	46.622	19.862	1
+Peñuelas		MX	Guanajuato	20.717	-101.297	1
+Perryville		US	Arkansas	35.005	-92.803	1
+Pelivan		MD	Orhei	47.404	28.776	1
+Pelham		US	Massachusetts	42.393	-72.404	1
+Pemberville		US	Ohio	41.411	-83.461	1
+Peramoga		BY	Homyel’ Voblasc’	52.397	31.071	1
+Perkam		DE	Bavaria	48.855	12.440	1
+Petrivsk		UA	Odesa	46.447	28.970	1
+Perii Broșteni		RO	Teleorman County	44.203	25.264	1
+Perkivtsi		UA	Chernivtsi	48.447	26.651	1
+Penobscot		US	Maine	44.465	-68.711	1
+Peor Es Nada		CL	O'Higgins Region	-34.782	-71.040	1
+Pemberton		US	New Jersey	39.972	-74.683	1
+Peñalsordo		ES	Extremadura	38.820	-5.114	1
+Penola		AU	South Australia	-37.375	140.837	1
+Pezmatlán		MX	Puebla	19.847	-97.485	1
+Perdíkkas		GR	West Macedonia	40.560	21.698	1
+Pezens		FR	Occitanie	43.254	2.269	1
+Pennigsehl		DE	Lower Saxony	52.642	9.026	1
+Pesche		IT	Molise	41.606	14.276	1
+Petrovice		CZ	Central Bohemia	49.554	14.337	1
+Pettineo		IT	Sicily	37.968	14.291	1
+Pély		HU	Heves County	47.483	20.350	1
+Pelahatchie		US	Mississippi	32.313	-89.798	1
+Peachester		AU	Queensland	-26.846	152.884	1
+Peridot		US	Arizona	33.310	-110.455	1
+Petrijanec		HR	Varaždin	46.349	16.225	1
+Pegolotte		IT	Veneto	45.192	12.038	1
+Péry		CH	Bern	47.194	7.249	1
+Pearlington		US	Mississippi	30.247	-89.611	1
+Perivolákion		GR	Central Macedonia	40.744	23.036	1
+Pencran		FR	Brittany	48.438	-4.234	1
+Penguanzhuang		CN	Tianjin	39.484	117.813	1
+Pecos		US	New Mexico	35.574	-105.675	1
+Pessione		IT	Piedmont	44.965	7.841	1
+Péronnes		BE	Wallonia	50.552	3.454	1
+Perroy		CH	Vaud	46.467	6.353	1
+Petites Anses		GP	Guadeloupe	15.850	-61.645	1
+Pengakro		CI	Zanzan District	7.330	-3.261	1
+Petekkaya		TR	Diyarbakır Province	38.095	39.436	1
+Pecka		CZ	Hradec Králové Region	50.480	15.608	1
+Petro-Slavyanka		RU	St. Petersburg	59.802	30.507	1
+Pervomaisc		MD	Căuşeni	46.699	29.091	1
+Petrovskiy		RU	Lipetsk Oblast	52.242	40.650	1
+Petrov		CZ	South Moravian	48.882	17.278	1
+Pérignat-sur-Allier		FR	Auvergne-Rhône-Alpes	45.728	3.232	1
+Perfilovo		RU	Irkutsk Oblast	54.411	100.485	1
+Perivóli		GR	Ionian Islands	39.419	20.015	1
+Petriolo		IT	The Marches	43.221	13.462	1
+Peștișu Mare		RO	Hunedoara County	45.802	22.927	1
+Pelārat		IR	Isfahan	32.465	51.579	1
+Pečeneg Ilova		BA	Srpska	44.968	17.701	1
+Persenbeug		AT	Lower Austria	48.187	15.088	1
+Pezzana		IT	Piedmont	45.262	8.484	1
+Perego		IT	Lombardy	45.738	9.363	1
+Peştişu Mic		RO	Hunedoara County	45.800	22.883	1
+Peißen		DE	Saxony-Anhalt	51.743	11.758	1
+Peillon		FR	Provence-Alpes-Côte d'Azur	43.779	7.383	1
+Pelousey		FR	Bourgogne-Franche-Comté	47.275	5.923	1
+Peñas de San Pedro		ES	Castille-La Mancha	38.729	-2.005	1
+Petronell-Carnuntum		AT	Lower Austria	48.113	16.866	1
+Petit-Nado		CI	Bas-Sassandra District	4.762	-6.808	1
+Périgneux		FR	Auvergne-Rhône-Alpes	45.441	4.156	1
+Pearly Beach		ZA	Western Cape	-34.663	19.496	1
+Pedro Bernardo		ES	Castille and León	40.242	-4.910	1
+Pellezzano		IT	Campania	40.725	14.757	1
+Peteranec		HR	Koprivnica-Križevci	46.192	16.892	1
+Peléndri		CY	Limassol	34.896	32.968	1
+Petrov nad Desnou		CZ	Olomouc Region	50.006	17.044	1
+Peñuelas		MX	Guanajuato	20.880	-101.854	1
+Peñamiller		MX	Querétaro	21.054	-99.815	1
+Pettorazza Grimani		IT	Veneto	45.136	11.988	1
+Peșteana de Jos		RO	Gorj County	44.833	23.270	1
+Pedro Martínez		ES	Andalusia	37.503	-3.231	1
+Petkovica		RS	Central Serbia	44.666	19.439	1
+Perach		DE	Bavaria	48.267	12.767	1
+Penyabong		MY	Johor	1.631	104.147	1
+Peceiu		RO	Sălaj County	47.124	22.862	1
+Pérouges		FR	Auvergne-Rhône-Alpes	45.904	5.177	1
+Perranwell		GB	England	50.213	-5.121	1
+Peillonnex		FR	Auvergne-Rhône-Alpes	46.129	6.377	1
+Peremyliv		UA	Ternopil	49.257	25.929	1
+Peotillos		MX	San Luis Potosí	22.494	-100.611	1
+Peri		FR	Corsica	42.003	8.921	1
+Petrosino		IT	Sicily	37.884	14.799	1
+Pemucho		MX	San Luis Potosí	21.197	-98.830	1
+Pechucalco 2da. Sección (Las Cruces)		MX	Tabasco	18.127	-93.191	1
+Petina		IT	Campania	40.532	15.373	1
+Pedro Santana		DO	Elías Piña	19.105	-71.695	1
+Peyrat-de-Bellac		FR	New Aquitaine	46.142	1.037	1
+Penedo Gordo		PT	Beja	37.985	-7.917	1
+Pescarolo		IT	Lombardy	45.194	10.186	1
+Pentone		IT	Calabria	38.986	16.582	1
+Petrivka		UA	Mykolaiv	46.998	31.764	1
+Pellworm		DE	Schleswig-Holstein	54.516	8.645	1
+Peabody		US	Kansas	38.169	-97.107	1
+Peipin		FR	Provence-Alpes-Côte d'Azur	44.138	5.957	1
+Pennisi		IT	Sicily	37.649	15.124	1
+Perachóra		GR	Peloponnese	38.030	22.949	1
+Pettneu		AT	Tyrol	47.146	10.337	1
+Peyrat-le-Château		FR	New Aquitaine	45.814	1.773	1
+Pechucalco		MX	Tabasco	18.094	-93.166	1
+Peralta		MX	Guanajuato	20.474	-101.408	1
+Pettenasco		IT	Piedmont	45.817	8.407	1
+Petersburg		US	Michigan	41.901	-83.715	1
+Petersburg		US	Texas	33.870	-101.597	1
+Perevoloki		RU	Samara Oblast	53.246	49.179	1
+Perișoru		RO	Brăila County	45.113	27.498	1
+Pesco Sannita		IT	Campania	41.233	14.811	1
+Pettnau		AT	Tyrol	47.292	11.160	1
+Petropavlivka		UA	Odesa	46.342	29.560	1
+Pezzan		IT	Veneto	45.693	12.096	1
+Pesmes		FR	Bourgogne-Franche-Comté	47.280	5.567	1
+Pencader		GB	Wales	52.001	-4.266	1
+Peyrilhac		FR	New Aquitaine	45.951	1.134	1
+Pero		IT	Veneto	45.706	12.349	1
+Perșani		RO	Brașov County	45.782	25.213	1
+Pervomayskiy		RU	Moscow Oblast	55.067	38.665	1
+Peterhead		AU	South Australia	-34.831	138.499	1
+Petrella Tifernina		IT	Molise	41.691	14.698	1
+Peña Blanca		MX	Chihuahua	29.290	-107.711	1
+Peißen		DE	Saxony-Anhalt	51.503	12.057	1
+Petrie Terrace		AU	Queensland	-27.463	153.013	1
+Peña del Panal		MX	Michoacán	19.773	-101.189	1
+Peach Springs		US	Arizona	35.529	-113.425	1
+Petriș		RO	Bistrița-Năsăud County	47.103	24.623	1
+Petín		ES	Galicia	42.382	-7.129	1
+Petit Bordel		VC	Saint David Parish	13.287	-61.245	1
+Pembroke		US	Virginia	37.320	-80.639	1
+Petrova Ves		SK	Trnava Region	48.719	17.162	1
+Pennsboro		US	West Virginia	39.285	-80.968	1
+Pellegrue		FR	New Aquitaine	44.743	0.075	1
+Petralia Soprana		IT	Sicily	37.801	14.108	1
+Pelópi		GR	West Greece	37.674	21.593	1
+Peklenica		HR	Međimurje	46.497	16.473	1
+Pépieux		FR	Occitanie	43.298	2.678	1
+Pershozvanivka		UA	Luhansk	48.338	39.426	1
+Peyriac-Minervois		FR	Occitanie	43.291	2.566	1
+Pernau		AT	Upper Austria	48.170	14.044	1
+Peshki		RU	Moscow Oblast	56.133	37.067	1
+Pelago		IT	Tuscany	43.773	11.501	1
+Peruvian Vale		VC	Charlotte Parish	13.177	-61.144	1
+Péra		CY	Nicosia	35.033	33.254	1
+Pescocostanzo		IT	Abruzzo	41.887	14.066	1
+Pender		US	Nebraska	42.114	-96.707	1
+Petroșnița		RO	Caraș-Severin County	45.324	22.259	1
+Pelm		DE	Rheinland-Pfalz	50.232	6.691	1
+Peregu Mic		RO	Arad County	46.250	20.949	1
+Petkum		DE	Lower Saxony	53.334	7.276	1
+Péroy-les-Gombries		FR	Hauts-de-France	49.162	2.846	1
+Peremyl		UA	Volyn	50.394	25.157	1
+Pérignac		FR	New Aquitaine	45.624	-0.465	1
+Perșunari		RO	Prahova	45.057	26.448	1
+Péplos		GR	East Macedonia and Thrace	40.958	26.266	1
+Perekhrestove		UA	Odesa	47.435	29.798	1
+Petigny		BE	Wallonia	50.057	4.533	1
+Peyriac-de-Mer		FR	Occitanie	43.087	2.957	1
+Petrivka		UA	Odesa	46.313	29.953	1
+Pellingen		DE	Rheinland-Pfalz	49.676	6.671	1
+Perai		GM	Upper River	13.383	-14.033	1
+Penryn		US	Pennsylvania	40.205	-76.368	1
+Peña Pobre		PR	Naguabo	18.216	-65.822	1
+Perama		GR	Ionian Islands	39.583	19.912	1
+Perštejn		CZ	Ústí nad Labem Region	50.382	13.110	1
+Pemberton		AU	Western Australia	-34.443	116.037	1
+Pentaplátano		GR	Central Macedonia	40.819	22.419	1
+Peteinós		GR	East Macedonia and Thrace	41.101	24.898	1
+Petiville		FR	Normandy	49.461	0.587	1
+Petrești		RO	Arges	45.044	24.890	1
+Pescia Romana		IT	Lazio	42.400	11.497	1
+Peña Colorada		MX	Oaxaca	17.478	-97.794	1
+Petrivka		UA	Donetsk	48.724	37.558	1
+Péhé Kanhouébli		CI	Montagnes	6.475	-8.474	1
+Pendé		FR	Hauts-de-France	50.161	1.585	1
+Petronou		CI	Zanzan District	7.787	-3.693	1
+Petit-Noir		FR	Bourgogne-Franche-Comté	46.933	5.333	1
+Pelitalan		TR	Manisa	38.852	27.329	1
+Pemenang		ID	West Nusa Tenggara	-8.404	116.103	1
+Pesets		UA	Khmelnytskyi	48.777	27.191	1
+Petit Bel Air		MU	Grand Port	-20.400	57.695	1
+Petru Vodă		RO	Neamț County	47.119	26.001	1
+Pellio Intelvi		IT	Lombardy	45.980	9.059	1
+Peţrūd		IR	Māzandarān	36.708	52.869	1
+Pelaw Main		AU	New South Wales	-32.838	151.482	1
+Petculești		RO	Olt	44.597	24.267	1
+Petrivka		UA	Odesa	46.505	29.171	1
+Pennabilli		IT	Emilia-Romagna	43.817	12.267	1
+Perales del Puerto		ES	Extremadura	40.156	-6.682	1
+Pezou		FR	Centre-Val de Loire	47.867	1.143	1
+Petrovče		SI	Municipality of Žalec	46.242	15.190	1
+Pékaha		CI	Vallée du Bandama District	8.583	-5.303	1
+Pepeyocatitla		MX	Hidalgo	20.914	-98.396	1
+Penrose		NZ	Auckland	-36.917	174.817	1
+Pernink		CZ	Carlsbad Region	50.366	12.784	1
+Penningberg		AT	Tyrol	47.422	12.125	1
+Pępowo		PL	Pomerania	54.372	18.387	1
+Pettit		US	Oklahoma	35.765	-94.966	1
+Périssac		FR	New Aquitaine	45.019	-0.324	1
+Pergusa		IT	Sicily	37.524	14.306	1
+Petrača		HR	Dubrovnik-Neretva	42.633	18.193	1
+Petriceni		RO	Covasna County	46.068	26.087	1
+Petriccione		IT	Abruzzo	42.698	13.839	1
+Peña Limonar		MX	Chiapas	17.121	-91.707	1
+Pemoxco		MX	San Luis Potosí	21.362	-98.939	1
+Petty Harbour-Maddox Cove		CA	Newfoundland and Labrador	47.469	-52.705	1
+Peak Crossing		AU	Queensland	-27.784	152.726	1
+Petrizzi		IT	Calabria	38.702	16.472	1
+Penészlek		HU	Szabolcs-Szatmár-Bereg	47.633	22.150	1
+Pereloty		UA	Odesa	47.915	29.756	1
+Petrești		RO	Vrancea	45.731	27.227	1
+Pérouse		FR	Bourgogne-Franche-Comté	47.637	6.892	1
+Perzacco		IT	Veneto	45.364	11.186	1
+Petraía		GR	Central Macedonia	40.720	22.144	1
+Pervomayske		UA	Sevastopol City	44.539	33.619	1
+Petnic		RO	Caraș-Severin County	44.978	22.291	1
+Persac		FR	New Aquitaine	46.345	0.706	1
+Percy		US	Illinois	38.016	-89.619	1
+Pen Mar		US	Pennsylvania	39.720	-77.507	1
+Penzendorf		AT	Styria	47.300	15.967	1
+Pesche		BE	Wallonia	50.043	4.459	1
+Peppange		LU	Esch-sur-Alzette	49.524	6.130	1
+Perekhrestia		UA	Zakarpattia	48.138	22.836	1
+Pellevoisin		FR	Centre-Val de Loire	46.983	1.417	1
+Périgné		FR	New Aquitaine	46.187	-0.255	1
+Petrova		SK	Prešov Region	49.388	21.120	1
+Pelkosenniemi		FI	Lapland	67.111	27.511	1
+Pelabravo		ES	Castille and León	40.937	-5.579	1
+Perekop		UA	Crimea	46.161	33.693	1
+Petrove		UA	Odesa	46.587	30.371	1
+Pembroke		US	Maine	44.954	-67.162	1
+Pepexta		MX	Puebla	20.040	-97.461	1
+Pesnica		SI	Pesnica	46.607	15.677	1
+Perry		US	Kansas	39.076	-95.393	1
+Penna in Teverina		IT	Umbria	42.493	12.358	1
+Petruro		IT	Campania	40.867	14.753	1
+Pezzan		IT	Veneto	45.698	12.292	1
+Pernay		FR	Centre-Val de Loire	47.443	0.500	1
+Petros		RO	Hunedoara County	45.478	23.185	1
+Peroj		HR	Istria	44.952	13.797	1
+Pérni		GR	East Macedonia and Thrace	41.001	24.636	1
+Petersdorf II		AT	Styria	46.996	15.681	1
+Pernek		SK	Bratislava Region	48.367	17.144	1
+Pet Inn Ka Lay		MM	Yangon	16.982	95.930	1
+Perpezac-le-Noir		FR	New Aquitaine	45.326	1.552	1
+Pedersano		IT	Trentino-Alto Adige	45.920	11.021	1
+Pekmezli		TR	Adana	38.147	36.054	1
+Pedregoso		MX	Hidalgo	20.332	-99.643	1
+Pembroke		US	Kentucky	36.776	-87.356	1
+Pendálofon		GR	West Greece	38.485	21.247	1
+Petatlán		MX	Guerrero	17.581	-98.990	1
+Pelehake		TO	Vavau	-21.213	-175.143	1
+Penchard		FR	Île-de-France	48.987	2.861	1
+Pellegrina		IT	Veneto	45.229	11.020	1
+Perry		US	Maine	44.975	-67.076	1
+Pescadero		MX	Nayarit	22.188	-105.326	1
+Péronne-en-Mélantois		FR	Hauts-de-France	50.568	3.169	1
+Pétrola		ES	Castille-La Mancha	38.826	-1.557	1
+Pensford		GB	England	51.371	-2.547	1
+Pegola		IT	Emilia-Romagna	44.691	11.500	1
+Pexiora		FR	Occitanie	43.268	2.036	1
+Petrés		ES	Valencia	39.683	-0.300	1
+Peretoky		UA	Lviv	50.577	24.390	1
+Perkins Homes		US	Maryland	39.288	-76.597	1
+Pelican Point		AU	Western Australia	-33.318	115.693	1
+Pescolanciano		IT	Molise	41.680	14.337	1
+Pelican		AU	New South Wales	-33.072	151.645	1
+Penally		GB	Wales	51.660	-4.724	1
+Pentwater		US	Michigan	43.782	-86.433	1
+Peratáta		GR	Ionian Islands	38.136	20.564	1
+Perdaxius		IT	Sardinia	39.160	8.611	1
+Petrotó		GR	Thessaly	39.586	21.964	1
+Peru		US	Massachusetts	42.438	-73.046	1
+Petia		RO	Suceava	47.510	26.319	1
+Penryn		US	California	38.852	-121.169	1
+Pedemonte		IT	Veneto	45.908	11.309	1
+Pedali		IT	Basilicate	39.995	16.060	1
+Pellston		US	Michigan	45.553	-84.785	1
+Peștere		RO	Bihor County	47.026	22.379	1
+Perrier		FR	Auvergne-Rhône-Alpes	45.546	3.196	1
+Peschanoye		UA	Crimea	44.843	33.609	1
+Pedinó		GR	Thessaly	39.518	21.952	1
+Península de Villamoros		MX	Sinaloa	24.167	-107.223	1
+Pervijze		BE	Flanders	51.073	2.794	1
+Penney Farms		US	Florida	29.980	-81.810	1
+Peggs		US	Oklahoma	36.081	-95.099	1
+Petišovci		SI	Municipality of Lendava	46.527	16.461	1
+Peñuelas		MX	Guanajuato	21.386	-100.790	1
+Peterswald-Löffelscheid		DE	Rheinland-Pfalz	50.000	7.300	1
+Peleș		RO	Satu Mare County	47.885	22.822	1
+Pebworth		GB	England	52.120	-1.812	1
+Pearl City		US	Illinois	42.265	-89.826	1
+Pejelagarto		MX	Campeche	18.189	-90.996	1
+Peña Blanca		PA	Los Santos Province	7.720	-80.284	1
+Pepper Creek		CA	New Brunswick	45.953	-66.590	1
+Peyrelevade		FR	New Aquitaine	45.704	2.054	1
+Péré		CI	Lacs District	7.733	-3.933	1
+Penhook		US	Virginia	36.982	-79.628	1
+Perobas		BR	Rio Grande do Norte	-5.253	-35.395	1
+Perrex		FR	Auvergne-Rhône-Alpes	46.245	4.977	1
+Pechbusque		FR	Occitanie	43.528	1.459	1
+Peru		US	Nebraska	40.474	-95.734	1
+Pepin		US	Wisconsin	44.441	-92.148	1
+Peščenica		HR	Sisak-Moslavina	45.604	16.169	1
+Perná		CZ	South Moravian	48.852	16.624	1
+Peremyshel		UA	Khmelnytskyi	50.350	26.922	1
+Pérula		MX	Jalisco	19.590	-105.124	1
+Penfield		AU	South Australia	-34.695	138.640	1
+Petit-Abidjan		CI	Zanzan District	7.428	-3.188	1
+Petrești		RO	Dâmbovița County	44.558	25.448	1
+Pedro Joaquín Coldwell		MX	Quintana Roo	18.256	-88.661	1
+Péhai-Zagna		CI	Montagnes	7.052	-7.473	1
+Perișor		RO	Bistrița-Năsăud County	47.314	24.227	1
+Pereima		UA	Odesa	48.070	29.499	1
+Petritoli		IT	The Marches	43.068	13.664	1
+Petropavlivka		UA	Mykolaiv	47.680	30.908	1
+Pennwyn		US	Pennsylvania	40.294	-75.977	1
+Petryayevka		RU	Nizhny Novgorod Oblast	56.229	43.632	1
+Perafort		ES	Catalonia	41.192	1.256	1
+Perevalovka		UA	Crimea	44.977	34.983	1
+Perzów		PL	Greater Poland	51.276	17.810	1
+Pentápoli		GR	Central Macedonia	41.050	23.689	1
+Pederiva		IT	Veneto	45.423	11.466	1
+Pedregal Chico		PE	Piura	-5.301	-80.695	1
+Peristerá		GR	Central Macedonia	40.549	23.165	1
+Peak Hill		AU	New South Wales	-32.724	148.191	1
+Pernarec		CZ	Plzeň Region	49.841	13.101	1
+Perkupa		HU	Borsod-Abaúj-Zemplén	48.467	20.700	1
+Pertlstein		AT	Styria	46.941	15.962	1
+Petrovina Turopoljska		HR	Zagreb County	45.691	16.030	1
+Pelynt		GB	England	50.366	-4.523	1
+Perryville		US	Kentucky	37.650	-84.952	1
+Perušić		HR	Lika-Senj	44.649	15.383	1
+Pěnčín		CZ	Olomouc Region	49.567	17.013	1
+Peña Blanca		MX	San Luis Potosí	21.429	-98.981	1
+Pesine Bisse		IT	Veneto	45.599	10.752	1
+Pécy		FR	Île-de-France	48.656	3.082	1
+Peisching		AT	Lower Austria	47.726	16.113	1
+Peltola		FI	Southwest Finland	60.424	22.301	1
+Petricani		RO	Botoșani County	47.957	26.843	1
+Petroostriv		UA	Kirovohrad	48.746	31.303	1
+Pelves		FR	Hauts-de-France	50.291	2.914	1
+Peterchurch		GB	England	52.042	-2.956	1
+Petid		RO	Bihor County	46.718	22.077	1
+Penzano		IT	Lombardy	45.810	9.258	1
+Pessoux		BE	Wallonia	50.283	5.170	1
+Pérama		GR	North Aegean	39.043	26.505	1
+Perrysville		US	Ohio	40.658	-82.312	1
+Peterview		CA	Newfoundland and Labrador	49.117	-55.348	1
+Peñalba		ES	Aragon	41.501	-0.038	1
+Penns Creek		US	Pennsylvania	40.860	-77.055	1
+Pertisau		AT	Tyrol	47.441	11.692	1
+Perteole		IT	Friuli Venezia Giulia	45.852	13.383	1
+Pertica Bassa		IT	Lombardy	45.753	10.372	1
+Péone		FR	Provence-Alpes-Côte d'Azur	44.117	6.906	1
+Peña Blanca		US	New Mexico	35.571	-106.338	1
+Pedrógão		PT	Santarém	39.522	-8.592	1
+Penshurst		GB	England	51.173	0.183	1
+Pernegg an der Mur		AT	Styria	47.360	15.342	1
+Peumerit		FR	Brittany	47.940	-4.309	1
+Pessin		DE	Brandenburg	52.642	12.667	1
+Pelion		US	South Carolina	33.763	-81.245	1
+Pec pod Sněžkou		CZ	Hradec Králové Region	50.693	15.733	1
+Pétessou		CI	Vallée du Bandama District	7.556	-5.068	1
+Pessines		FR	New Aquitaine	45.729	-0.718	1
+Penyige		HU	Szabolcs-Szatmár-Bereg	47.996	22.564	1
+Petroman		RO	Timiș County	45.542	21.114	1
+Pellendorf		AT	Lower Austria	48.098	16.453	1
+Perry		US	Missouri	39.431	-91.675	1
+Pennville		US	Indiana	40.494	-85.148	1
+Pereto		IT	Abruzzo	42.058	13.102	1
+Petit-Roeulx-lez-Braine		BE	Wallonia	50.626	4.094	1
+Pesina Spezie		IT	Veneto	45.602	10.771	1
+Petersbach		FR	Grand Est	48.871	7.266	1
+Petrivka		UA	Poltava	49.482	33.564	1
+Petrovo-Solonykha		UA	Mykolaiv	47.072	31.860	1
+Petersberg		DE	Saxony-Anhalt	51.597	11.953	1
+Peconic		US	New York	41.048	-72.463	1
+Peștera		RO	Brașov County	45.508	25.280	1
+Pérdhika		GR	Attica	37.692	23.453	1
+Pedinó		GR	Central Macedonia	40.910	22.873	1
+Pero		IT	Liguria	44.388	8.549	1
+Petrilaca de Mureș		RO	Mureș County	46.690	24.753	1
+Petrohrad		CZ	Ústí nad Labem Region	50.128	13.446	1
+Pedernal		PA	Veraguas Province	8.145	-80.784	1
+Petrilaca		RO	Mureș County	46.411	24.147	1
+Perouládes		GR	Ionian Islands	39.786	19.673	1
+Peters		US	California	37.981	-121.048	1
+Petrești		RO	Bacău County	46.387	27.114	1
+Pessan		FR	Occitanie	43.621	0.648	1
+Petropavlivka		UA	Mykolaiv	47.734	31.499	1
+Pennsbury Village		US	Pennsylvania	40.428	-80.101	1
+Pestra		RO	Olt	44.123	24.530	1
+Petanjci		SI	Municipality of Tišina	46.653	16.066	1
+Peisey-Nancroix		FR	Auvergne-Rhône-Alpes	45.546	6.756	1
+Peralta de Alcofea		ES	Aragon	41.932	-0.068	1
+Petrití		GR	Ionian Islands	39.453	19.998	1
+Petrovice		CZ	Ústí nad Labem Region	50.789	13.976	1
+Pereruela		ES	Castille and León	41.416	-5.878	1
+Petrolia		US	Texas	34.013	-98.232	1
+Peremozhne		UA	Luhansk	48.395	39.387	1
+Pernois		FR	Hauts-de-France	50.053	2.187	1
+Pétébonou		CI	Vallée du Bandama District	7.470	-5.345	1
+Petrovice		CZ	South Moravian	49.412	16.700	1
+Pescosolido		IT	Lazio	41.749	13.657	1
+Petroasa Mare		RO	Timiș County	45.618	21.846	1
+Peletier		US	North Carolina	34.730	-77.084	1
+Pernant		FR	Hauts-de-France	49.381	3.240	1
+Perlé		LU	Redange	49.812	5.766	1
+Péran Triovasálos		GR	South Aegean	36.741	24.436	1
+Pecan Hill		US	Texas	32.487	-96.786	1
+Perasdorf		DE	Bavaria	48.950	12.800	1
+Peterstown		US	West Virginia	37.397	-80.799	1
+Peredove		UA	Sevastopol City	44.509	33.829	1
+Pescadero		US	California	37.255	-122.381	1
+Petrovcy		HR	Vukovar-Srijem	45.289	18.944	1
+Petrovice u Sušice		CZ	Plzeň Region	49.219	13.442	1
+Pecinișca		RO	Caraș-Severin County	44.860	22.405	1
+Petrichanka		UA	Chernivtsi	48.054	25.883	1
+Pemuxtitla		MX	Veracruz	20.909	-98.153	1
+Perca		IT	Trentino-Alto Adige	46.793	11.983	1
+Petroșani		RO	Constanța County	44.015	28.052	1
+Péret		FR	Occitanie	43.575	3.398	1
+Pe Ell		US	Washington	46.570	-123.297	1
+Pervomayske		UA	Donetsk	47.993	38.785	1
+Perticara		IT	Emilia-Romagna	43.906	12.242	1
+Pennewitz		DE	Thuringia	50.659	11.054	1
+Perekip		UA	Kharkiv	49.882	35.500	1
+Petin		RO	Satu Mare County	47.772	22.967	1
+Petróporo		GR	Thessaly	39.562	21.928	1
+Peilstein im Mühlviertel		AT	Upper Austria	48.617	13.895	1
+Peilstein im Mühlviertel	Peilstein im Muehlviertel	AT	Upper Austria	48.617	13.895	1
+Petit-Roeulx-lez-Nivelles		BE	Wallonia	50.554	4.314	1
+Peeramon		AU	Queensland	-17.310	145.611	1
+Petit-Landau		FR	Grand Est	47.731	7.519	1
+Penshurst		AU	Victoria	-37.875	142.291	1
+Pecqueuse		FR	Île-de-France	48.647	2.048	1
+Peissant		BE	Wallonia	50.351	4.120	1
+Petersroda		DE	Saxony-Anhalt	51.570	12.289	1
+Petersburg		US	Kentucky	39.069	-84.868	1
+Petit-Thier		BE	Wallonia	50.307	5.968	1
+Pedro Vélez		MX	Durango	24.241	-103.807	1
+Pěnčín		CZ	Liberec Region	50.595	15.076	1
+Peck		US	Michigan	43.259	-82.817	1
+Perthes		FR	Grand Est	48.656	4.823	1
+Perdiguera		ES	Aragon	41.755	-0.631	1
+Perledo		IT	Lombardy	46.015	9.296	1
+Pertica Alta		IT	Lombardy	45.742	10.344	1
+Perdreauville		FR	Île-de-France	48.797	1.681	1
+Penley		GB	Wales	52.953	-2.870	1
+Pété-Pété		ST	São Tomé Island	0.301	6.740	1
+Pelsor		US	Arkansas	35.794	-93.042	1
+Pertina		IT	Calabria	39.516	16.441	1
+Pepingen		BE	Flanders	50.759	4.160	1
+Perthville		AU	New South Wales	-33.487	149.546	1
+Pellizzano		IT	Trentino-Alto Adige	46.310	10.758	1
+Petectunich		MX	Yucatán	20.843	-89.476	1
+Petrileni		RO	Bihor County	46.555	22.448	1
+Peña de Afuera		MX	Veracruz	20.835	-97.366	1
+Pescorocchiano		IT	Lazio	42.206	13.147	1
+Petrindu		RO	Sălaj County	46.920	23.185	1
+Peuplingues		FR	Hauts-de-France	50.914	1.765	1
+Peña Prieta		PA	Ngöbe-Buglé Comarca	8.369	-81.720	1
+Penysarn		GB	Wales	53.390	-4.317	1
+Petit Palais		FR	New Aquitaine	44.981	-0.064	1
+Pentéli		GR	Epirus	39.665	20.837	1
+Pesquería Rancho Salinas		MX	Oaxaca	16.206	-94.257	1
+Pereiro da Palhacana		PT	Lisbon	39.043	-9.111	1
+Pedregal de San Francisco		MX	Hidalgo	20.066	-98.403	1
+Peñasco		US	New Mexico	36.169	-105.686	1
+Pénjamo		MX	Guerrero	17.015	-100.115	1
+Peñaranda de Duero		ES	Castille and León	41.688	-3.479	1
+Peopleton		GB	England	52.153	-2.091	1
+Peremoha		UA	Odesa	46.190	29.340	1
+Pezzalunga		IT	Campania	40.980	14.436	1
+Petros		US	Tennessee	36.096	-84.442	1
+Pey		FR	New Aquitaine	43.631	-1.202	1
+Perdido Beach		US	Alabama	30.341	-87.505	1
+Perervyntsi		UA	Cherkasy	50.005	32.303	1
+Pescopagano		IT	Campania	41.056	13.927	1
+Pefkodásos		GR	Central Macedonia	41.038	22.576	1
+Pergine Valdarno		IT	Tuscany	43.470	11.686	1
+Petit-Rocher-Nord		CA	New Brunswick	47.809	-65.732	1
+Petrcane		HR	Zadar	44.186	15.166	1
+Peninsula		US	Ohio	41.241	-81.553	1
+Pessondougou		CI	Vallée du Bandama District	8.475	-4.624	1
+Pečeňady		SK	Trnava Region	48.485	17.720	1
+Pentávryso		GR	West Macedonia	40.454	21.142	1
+Pembina		US	North Dakota	48.966	-97.244	1
+Petrivka		UA	Odesa	47.987	29.265	1
+Petreto		FR	Corsica	41.783	8.981	1
+Pedregal		PE	Piura	-5.242	-79.985	1
+Peldon		GB	England	51.813	0.886	1
+Pettus		US	Texas	28.618	-97.802	1
+Pentraeth		GB	Wales	53.284	-4.218	1
+Penna		IT	Tuscany	43.567	11.610	1
+Penna San Giovanni		IT	The Marches	43.056	13.425	1
+Perast		ME	Kotor	42.487	18.699	1
+Pershe viddilennya Zolotoyi Balky		UA	Sevastopol City	44.532	33.594	1
+Petersburg		US	Tennessee	35.320	-86.638	1
+Penne		FR	Occitanie	44.077	1.730	1
+Pesochenskiy		RU	Tula Oblast	54.174	36.110	1
+Perinaldo		IT	Liguria	43.867	7.672	1
+Peșteana		RO	Hunedoara County	45.550	22.824	1
+Pedra Barro		CV	Santa Catarina	15.099	-23.673	1
+Pesotum		US	Illinois	39.915	-88.273	1
+Petrotó		GR	West Greece	38.162	21.807	1
+Peschanka		RU	Volgograd Oblast	48.678	44.590	1
+Péyétonkaya		CI	Savanes District	8.927	-5.659	1
+Peñas Negras		MX	Oaxaca	16.226	-97.489	1
+Peicani		RO	Vaslui County	46.306	27.988	1
+Perales		MX	Zacatecas	22.543	-102.554	1
+Pesquera de Duero		ES	Castille and León	41.642	-4.156	1
+Petlovac		HR	County of Osijek-Baranja	45.758	18.528	1
+Petrivka		UA	Odesa	47.001	31.141	1
+Pejelagartero 1ra. Sección (El Arroyito)		MX	Tabasco	18.027	-93.784	1
+Pétra		GR	Epirus	39.166	21.113	1
+Peuschen		DE	Thuringia	50.659	11.645	1
+Pelageivka		UA	Kirovohrad	48.150	32.798	1
+Pertusio		IT	Piedmont	45.356	7.642	1
+Peyrus		FR	Auvergne-Rhône-Alpes	44.912	5.104	1
+Pedricktown		US	New Jersey	39.759	-75.406	1
+Pearl Beach		AU	New South Wales	-33.544	151.303	1
+Petermann		AU	Northern Territory	-24.290	131.518	1
+Petropigí		GR	East Macedonia and Thrace	40.987	24.615	1
+Peñarroya de Tastavíns		ES	Aragon	40.756	0.040	1
+Petembo		MX	Michoacán	19.122	-101.492	1
+Peduyim		IL	Southern District	31.327	34.612	1
+Peyote		MX	San Luis Potosí	22.655	-100.605	1
+Pedrera del Tanquito		MX	San Luis Potosí	22.391	-100.757	1
+Petosse		FR	Pays de la Loire	46.481	-0.909	1
+Peasenhall		GB	England	52.271	1.451	1
+Pensamiento Liberal Mexicano		MX	Oaxaca	16.925	-97.045	1
+Pennock		US	Minnesota	45.149	-95.176	1
+Pericotepec		MX	Guerrero	17.956	-100.217	1
+Perrefitte		CH	Bern	47.276	7.342	1
+Petreni		RO	Hunedoara County	45.793	23.027	1
+Pettorano sul Gizio		IT	Abruzzo	41.973	13.960	1
+Pétra		GR	Epirus	39.157	20.819	1
+Pellaines		BE	Wallonia	50.727	5.007	1
+Penachi		PE	Lambayeque	-6.169	-79.475	1
+Penyaky		UA	Lviv	49.898	25.181	1
+Peña Blanca		MX	Querétaro	21.040	-99.731	1
+Pedernales		MX	Chihuahua	28.412	-107.108	1
+Pedrito [Estación]		MX	Jalisco	21.134	-101.914	1
+Pella		IT	Piedmont	45.797	8.384	1
+Pembina		CA	Alberta	53.601	-113.551	1
+Pernovo		SI	Municipality of Žalec	46.291	15.186	1
+Pera		IT	Trentino-Alto Adige	46.441	11.693	1
+Petrișoru		RO	Buzău County	45.331	26.896	1
+Pedregal Moctezuma 2da. Sección (Leyva)		MX	Tabasco	17.635	-93.627	1
+Pescărești		RO	Olt	44.447	23.939	1
+Petrești		RO	Gorj County	44.849	23.509	1
+Peyula		MX	Hidalgo	21.039	-98.572	1
+Péault		FR	Pays de la Loire	46.502	-1.221	1
+Pegestorf		DE	Lower Saxony	51.928	9.497	0
+Pedrosa de Duero		ES	Castille and León	41.713	-3.988	0
+Pedraza		ES	Castille and León	41.131	-3.811	0
+Peñausende		ES	Castille and León	41.287	-5.868	0
+Perosa Canavese		IT	Piedmont	45.397	7.831	0
+Pezuela de las Torres		ES	Madrid	40.416	-3.174	0
+Peglio		IT	The Marches	43.696	12.498	0
+Perito		IT	Campania	40.299	15.147	0
+Pecetto di Valenza		IT	Piedmont	44.989	8.670	0
+Pessinetto		IT	Piedmont	45.287	7.415	0
+Perano		IT	Abruzzo	42.105	14.396	0
+Pertosa		IT	Campania	40.543	15.450	0
+Peñaparda		ES	Castille and León	40.321	-6.669	0
+Pedivigliano		IT	Calabria	39.110	16.305	0
+Perwang am Grabensee		AT	Upper Austria	48.007	13.083	0
+Pellegrino Parmense		IT	Emilia-Romagna	44.730	9.932	0
+Perdifumo		IT	Campania	40.267	15.017	0
+Peñaflor de Hornija		ES	Castille and León	41.712	-4.983	0
+Pedrosillo de los Aires		ES	Castille and León	40.715	-5.705	0
+Perscheid		DE	Rheinland-Pfalz	50.067	7.700	0
+Peleagonzalo		ES	Castille and León	41.482	-5.483	0
+Pelugo		IT	Trentino-Alto Adige	46.089	10.724	0
+Pelahustán		ES	Castille-La Mancha	40.176	-4.598	0
+Pedrosa de la Vega		ES	Castille and León	42.482	-4.747	0
+Peñas Chatas		PA	Herrera Province	8.018	-80.802	0
+Pettoranello del Molise		IT	Molise	41.573	14.278	0
+Pennapiedimonte		IT	Abruzzo	42.156	14.194	0
+Petriroda		DE	Thuringia	50.867	10.700	0
+Peraleda de San Román		ES	Extremadura	39.741	-5.387	0
+Peguerinos		ES	Castille and León	40.626	-4.232	0
+Pernersdorf		AT	Lower Austria	48.700	16.017	0
+Peranzanes		ES	Castille and León	42.877	-6.634	0
+Peterslahr		DE	Rheinland-Pfalz	50.613	7.483	0
+Perlsdorf		AT	Styria	46.914	15.814	0
+Penna Sant'Andrea		IT	Abruzzo	42.594	13.772	0
+Pessina Cremonese		IT	Lombardy	45.185	10.248	0
+Peissen		DE	Schleswig-Holstein	54.026	9.608	0
+Pertengo		IT	Piedmont	45.236	8.417	0
+Perales del Alfambra		ES	Aragon	40.634	-1.002	0
+Petersberg		DE	Thuringia	50.983	11.833	0
+Petriano		IT	The Marches	43.779	12.732	0
+Perchau am Sattel		AT	Styria	47.100	14.450	0
+Pescopennataro		IT	Molise	41.878	14.294	0
+Pedraza de Alba		ES	Castille and León	40.755	-5.375	0
+Percile		IT	Lazio	42.095	12.910	0
+Pennadomo		IT	Abruzzo	42.004	14.323	0
+Petrella Salto		IT	Lazio	42.294	13.068	0
+Peñarandilla		ES	Castille and León	40.883	-5.394	0
+Peleas de Abajo		ES	Castille and León	41.393	-5.690	0
+Petruro Irpino		IT	Campania	41.032	14.798	0
+Perrero		IT	Piedmont	44.938	7.113	0
+Perales		PA	Los Santos Province	7.777	-80.321	0
+Peral de Arlanza		ES	Castille and León	42.076	-4.077	0
+Perilla de Castro		ES	Castille and León	41.725	-5.876	0
+Pedrosa del Rey		ES	Castille and León	41.556	-5.205	0
+Pedrosillo de Alba		ES	Castille and León	40.823	-5.395	0
+Pennewang		AT	Upper Austria	48.133	13.850	0
+Pesoz		ES	Asturias	43.250	-6.867	0
+Pescosansonesco Nuovo		IT	Abruzzo	42.255	13.885	0
+Peffingen		DE	Rheinland-Pfalz	49.900	6.400	0
+Pescaglia		IT	Tuscany	43.965	10.413	0
+Pedrosa del Príncipe		ES	Castille and León	42.249	-4.198	0
+Pernegg		AT	Lower Austria	48.737	15.629	0
+Peñalver		ES	Castille-La Mancha	40.581	-2.889	0
+Pecco		IT	Piedmont	45.452	7.777	0
+Peglio		IT	Lombardy	46.160	9.295	0
+Petrovsko		HR	Krapina-Zagorje	46.168	15.841	0
+Pelarrodríguez		ES	Castille and León	40.887	-6.213	0
+Peralejos de Abajo		ES	Castille and León	41.005	-6.362	0
+Peñacaballera		ES	Castille and León	40.344	-5.861	0
+Peraltilla		ES	Aragon	42.054	-0.018	0
+Penango		IT	Piedmont	45.033	8.252	0
+Peque		ES	Castille and León	42.073	-6.275	0
+Pescueza		ES	Extremadura	39.918	-6.646	0
+Peralejos de las Truchas		ES	Castille-La Mancha	40.593	-1.910	0
+Peromingo		ES	Castille and León	40.464	-5.772	0
+Pecorara		IT	Emilia-Romagna	44.876	9.384	0
+Pelayos		ES	Castille and León	40.650	-5.576	0
+Perlo		IT	Piedmont	44.332	8.086	0
+Peñalba de Ávila		ES	Castille and León	40.773	-4.746	0
+Pertusa		ES	Aragon	42.002	-0.127	0
+Peñalén		ES	Castille-La Mancha	40.666	-2.070	0
+Pedrosillo el Ralo		ES	Castille and León	41.063	-5.548	0
+Pedroso de Acim		ES	Extremadura	39.825	-6.413	0
+Pedraza de Campos		ES	Castille and León	41.984	-4.735	0
+Peracense		ES	Aragon	40.641	-1.471	0
+Perales		ES	Castille and León	42.194	-4.581	0
+Peralveche		ES	Castille-La Mancha	40.611	-2.450	0
+Pedrosa del Páramo		ES	Castille and León	42.442	-3.972	0
+Pedroso		ES	La Rioja	42.300	-2.719	0
+Perarolo di Cadore		IT	Veneto	46.394	12.356	0
+Peralejos		ES	Aragon	40.484	-1.034	0
+Pesquera		ES	Cantabria	43.082	-4.079	0
+Perloz		IT	Aosta Valley	45.614	7.808	0
+Perletto		IT	Piedmont	44.599	8.213	0
+Pelayos del Arroyo		ES	Castille and León	41.051	-3.941	0
+Peralejos de Arriba		ES	Castille and León	41.004	-6.334	0
+Petit Fenis		IT	Aosta Valley	45.751	7.464	0
+Pezzolo Valle Uzzone		IT	Piedmont	44.539	8.194	0
+Pedesina		IT	Lombardy	46.082	9.549	0
+Petilla de Aragón		ES	Navarre	42.450	-1.117	0
+Perosillo		ES	Castille and León	41.393	-4.141	0
+Pelagićevo		BA	Srpska	44.901	18.592	0
+Peakirk		GB	England	52.646	-0.273	0
+Peam Chor		KH	Prey Veng	11.099	105.221	0
+Peam Ro		KH	Prey Veng	11.309	105.284	0
+Pebas		PE	Loreto	-3.329	-71.855	0
+Pecaren		ID	Central Java	-7.007	111.300	0
+Pecatu		ID	Bali	-8.832	115.125	0
+Pechina		ES	Andalusia	36.916	-2.437	0
+Pechora		RU	Komi	65.135	57.200	0
+Pechreada		KH	Mondolkiri	12.553	107.424	0
+Pecinan		ID	Central Java	-6.532	111.055	0
+Pecoro		ID	East Java	-8.209	113.591	0
+Pecuk		ID	East Java	-8.146	111.831	0
+Ped		ID	Bali	-8.674	115.506	0
+Pedak		ID	East Nusa Tenggara	-8.671	120.693	0
+Pedamaran		ID	South Sumatra	-3.488	104.838	0
+Pedaringan		ID	East Java	-6.902	113.027	0
+Pedat		ID	East Nusa Tenggara	-8.712	122.462	0
+Pedatar Timur		ID	East Java	-6.942	113.739	0
+Pedernales		VE	Delta Amacuro	9.971	-62.252	0
+Pediti		ID	West Nusa Tenggara	-8.588	116.330	0
+Pedra do Feitiço		AO	Zaire	-5.919	12.963	0
+Pedraza La Vieja		VE	Barinas	7.917	-71.059	0
+Pedregal		VE	Falcón	11.021	-70.121	0
+Pedro Canário		BR	Espírito Santo	-18.297	-39.953	0
+Pedro Pablo Gómez		EC	Manabí	-1.627	-80.561	0
+Pedro Vicente Maldonado		EC	Pichincha	0.085	-79.051	0
+Peer		ID	West Java	-7.203	107.977	0
+Pegadungan		ID	West Java	-7.593	108.371	0
+Pegasing		ID	Aceh	4.577	96.776	0
+Pegayaman		ID	Bali	-8.184	114.987	0
+Pegongan		ID	Bali	-8.486	115.227	0
+Peicheng		CN	Henan	33.707	113.789	0
+Peifeng		CN	Fujian	24.907	116.939	0
+Peimei		CN	Jiangxi	28.640	117.104	0
+Peishe		CN	Shanxi	35.297	111.319	0
+Peixoto de Azevedo		BR	Mato Grosso	-10.244	-54.992	0
+Pejek		ID	East Nusa Tenggara	-8.646	120.722	0
+Peji Satu		ID	East Java	-8.264	113.706	0
+Pejukutan		ID	Bali	-8.749	115.586	0
+Pekalongan		ID	Lampung	-5.083	105.359	0
+Pekauman Krajan Satu		ID	East Java	-8.001	113.793	0
+Pekijing		ID	Banten	-6.123	106.103	0
+Pekuncen		ID	Central Java	-7.560	109.119	0
+Pekutatan		ID	Bali	-8.421	114.823	0
+Pekuwon		ID	Central Java	-6.724	111.161	0
+Pelabuhan Dagang		ID	Jambi	-1.146	103.085	0
+Pelaihari		ID	South Kalimantan	-3.799	114.779	0
+Pelang		ID	East Java	-6.896	111.993	0
+Pelangwot		ID	East Java	-6.986	112.279	0
+Pelapuan		ID	Bali	-8.267	114.989	0
+Pelau		ID	Maluku	-3.520	128.468	0
+Pelejo		PE	San Martín Department	-6.217	-75.817	0
+Pelem		ID	Central Java	-6.982	111.258	0
+Pelem		ID	Central Java	-6.998	111.433	0
+Pelem		ID	East Java	-7.241	111.707	0
+Pelem		ID	East Java	-8.158	111.882	0
+Pelem Satu		ID	East Java	-8.044	111.458	0
+Pelemsari		ID	Central Java	-6.832	111.312	0
+Pelileo Grande		EC	Tungurahua Province	-1.330	-78.528	0
+Pemalang		ID	Central Java	-6.923	109.385	0
+Pemana		ID	East Nusa Tenggara	-8.350	122.321	0
+Pematang		ID	Banten	-6.508	105.937	0
+Pematang Raya		ID	North Sumatra	2.966	98.847	0
+Pematangluhur		ID	Banten	-6.771	105.646	0
+Pembuanghulu		ID	Central Kalimantan	-2.509	112.151	0
+Pemijian		ID	Bali	-8.450	115.219	0
+Pemongkong		ID	West Nusa Tenggara	-8.845	116.482	0
+Penaforte		BR	Ceará	-7.829	-39.075	0
+Penajam		ID	East Kalimantan	-1.249	116.770	0
+Penamacor		PT	Castelo Branco	40.169	-7.170	0
+Penambangan		ID	East Java	-6.938	112.061	0
+Penanae		ID	West Nusa Tenggara	-8.460	118.764	0
+Penang		ID	East Nusa Tenggara	-9.845	120.246	0
+Penanggal		ID	East Java	-8.142	113.043	0
+Penanggapan		ID	Central Java	-7.063	108.787	0
+Penanggungan		ID	East Java	-8.019	113.778	0
+Penaraga		ID	West Nusa Tenggara	-8.466	118.757	0
+Penaron		ID	Aceh	4.641	97.684	0
+Penarukan		ID	East Java	-8.135	112.579	0
+Penataban Krajan Satu		ID	East Java	-8.207	114.356	0
+Penatahan Kaja		ID	Bali	-8.436	115.126	0
+Penatu		ID	East Java	-7.038	113.899	0
+Pencil		ID	Central Java	-6.741	111.115	0
+Pencoyd		GB	England	51.933	-2.700	0
+Pendaleman		ID	West Nusa Tenggara	-8.684	116.240	0
+Pendawanbaru		ID	South Kalimantan	-2.530	115.242	0
+Pende		ID	West Java	-7.330	108.401	0
+Pendik		TR	Istanbul	40.877	29.273	0
+Pendiqing		CN	Inner Mongolia	39.942	112.004	0
+Pendok		ID	Central Java	-6.631	111.528	0
+Penebel		ID	Bali	-8.421	115.145	0
+Penela		PT	Coimbra	40.033	-8.383	0
+Penelles		ES	Catalonia	41.750	0.967	0
+Peneng		ID	Bali	-8.380	115.194	0
+Penengahan		ID	Lampung	-5.771	105.697	0
+Penfui		ID	East Nusa Tenggara	-10.177	123.658	0
+Pengam		GB	Wales	51.665	-3.227	0
+Pengandonan		ID	South Sumatra	-4.054	103.877	0
+Penganjuran Krajan		ID	East Java	-8.219	114.371	0
+Pengbao		CN	Ningxia	36.092	106.146	0
+Pengbu		CN	Zhejiang	30.291	120.220	0
+Pengchang		CN	Hubei	30.251	113.513	0
+Pengdian		CN	Hubei	31.534	114.364	0
+Pengembunan		ID	Bali	-8.495	115.154	0
+Pengembur Dua		ID	West Nusa Tenggara	-8.807	116.263	0
+Pengfang		CN	Jiangxi	27.234	114.317	0
+Penggakrajeng		ID	Bali	-8.324	115.618	0
+Penghu		CN	Fujian	25.383	118.152	0
+Penghua		CN	Fujian	25.195	118.194	0
+Pengilon		ID	Central Java	-6.818	111.156	0
+Pengjia Zhaizi		CN	Yunnan	27.608	103.527	0
+Pengjiazhuang		CN	Henan	38.372	114.753	0
+Pengjie		CN	Zhejiang	28.555	121.481	0
+Pengkelakmas		ID	West Nusa Tenggara	-8.734	116.499	0
+Pengkok		ID	East Java	-7.167	111.610	0
+Pengkol		ID	Central Java	-6.734	111.292	0
+Pengkol		ID	East Java	-7.235	111.593	0
+Pengkolan		ID	West Java	-7.304	108.244	0
+Pengkolrejo		ID	Central Java	-6.960	111.324	0
+Pengkou		CN	Fujian	25.531	116.684	0
+Penglai		CN	Fujian	25.132	118.091	0
+Penglai		CN	Hainan	19.538	110.536	0
+Penglai		CN	Sichuan	30.582	105.251	0
+Pengotaan		ID	East Java	-8.016	113.779	0
+Pengshi		CN	Hubei	30.453	113.183	0
+Pengsi		CN	Hubei	30.273	115.272	0
+Pengulu		ID	East Java	-6.987	112.563	0
+Pengwan		CN	Jiangxi	28.096	117.124	0
+Pengxing		CN	Hubei	30.966	113.912	0
+Pengzhai		CN	Guangdong	24.365	115.081	0
+Pengzhou		CN	Jiangxi	27.492	115.724	0
+Penikebon		ID	Banten	-6.342	106.088	0
+Penimbung Barat		ID	West Nusa Tenggara	-8.547	116.135	0
+Peninjawan		ID	South Sumatra	-3.869	104.382	0
+Penipe		EC	Chimborazo Province	-1.566	-78.532	0
+Penisihan		ID	Central Java	-7.587	109.159	0
+Penitik		ID	East Java	-8.325	113.504	0
+Penllyn		GB	Wales	51.474	-3.479	0
+Pennard		GB	Wales	51.576	-4.087	0
+Penthéréaz		CH	Vaud	46.682	6.604	0
+Pentil		ID	Central Java	-6.750	111.308	0
+Pentungan		ID	Central Java	-6.691	111.110	0
+Penunjak		ID	West Nusa Tenggara	-8.745	116.240	0
+Penyabangan		ID	Bali	-8.165	114.728	0
+Penyaring Bawah		ID	West Nusa Tenggara	-8.470	117.466	0
+Penybont		GB	Wales	52.267	-3.300	0
+Peover Superior		GB	England	53.250	-2.350	0
+Pepayan		ID	West Java	-7.367	108.022	0
+Pepe		ID	East Java	-7.402	112.769	0
+Peralada		ES	Catalonia	42.308	3.009	0
+Peranap		ID	Riau	-0.545	101.984	0
+Perante Tengah		ID	East Java	-7.759	114.220	0
+Perante Utara		ID	East Java	-7.755	114.217	0
+Perdana		ID	Banten	-6.528	105.840	0
+Pererisl		UA	Ivano-Frankivsk	48.696	24.636	0
+Peresak Barat		ID	West Nusa Tenggara	-8.658	116.552	0
+Pergan		ID	Bali	-8.427	115.195	0
+Perian Selatan		ID	West Nusa Tenggara	-8.564	116.393	0
+Pericik		ID	East Java	-6.923	112.052	0
+Pering		ID	East Nusa Tenggara	-8.323	120.396	0
+Perintis		ID	Banten	-6.528	105.803	0
+Perjuangan		ID	East Java	-8.138	113.182	0
+Perlejewo		PL	Podlasie	52.567	22.565	0
+Permanu		ID	East Java	-8.064	112.579	0
+Permas		ID	West Nusa Tenggara	-8.738	116.208	0
+Perranarworthal		GB	England	50.206	-5.120	0
+Perreng		ID	East Java	-6.876	113.969	0
+Persen		ID	East Java	-8.531	114.325	0
+Pertenhall		GB	England	52.279	-0.414	0
+Perucho		EC	Pichincha	0.110	-78.424	0
+Perum		ID	West Java	-7.170	107.897	0
+Perumahan Kopi		ID	Banten	-6.677	105.961	0
+Pervomayskiy		RU	Orenburg Oblast	51.905	51.646	0
+Perşembe		TR	Zonguldak Province	41.419	32.160	0
+Pesagen		ID	Central Java	-6.603	111.013	0
+Pesahangan		ID	Central Java	-7.279	108.828	0
+Pesanggaran		ID	East Java	-8.570	114.100	0
+Pesantren		ID	East Java	-6.815	111.844	0
+Pesantren		ID	West Java	-7.371	108.049	0
+Pesawahan		ID	Central Java	-7.524	109.168	0
+Pesek		ID	East Nusa Tenggara	-8.706	120.618	0
+Peseng		ID	West Nusa Tenggara	-8.580	116.374	0
+Pesisir		ID	East Java	-6.889	112.966	0
+Pesisir		ID	East Java	-7.109	113.672	0
+Pesisir		ID	East Java	-7.110	113.691	0
+Pesisir		ID	East Java	-7.115	113.751	0
+Pesucen		ID	Central Java	-6.854	111.483	0
+Petakan		ID	West Java	-7.691	108.128	0
+Petakbehandang		ID	Central Kalimantan	-2.078	113.436	0
+Petang		ID	Bali	-8.396	115.219	0
+Petani		ID	North Maluku	0.329	128.653	0
+Petaunan		ID	East Java	-8.004	113.977	0
+Petersberg		DE	Rheinland-Pfalz	49.233	7.567	0
+Petiga		ID	Bali	-8.436	115.177	0
+Peting		ID	Central Java	-7.181	111.460	0
+Petnjica		ME	Petnjica Municipality	42.910	19.964	0
+Petong		ID	East Java	-6.973	114.025	0
+Petoosang		ID	West Sulawesi	-3.428	118.991	0
+Petran		AL	Gjirokastër County	40.209	20.418	0
+Petro-Mykhailivka		UA	Zaporizhzhia	48.059	35.231	0
+Petropavlovka		RU	Voronezh Oblast	50.100	40.882	0
+Petrovac		RS	Central Serbia	44.377	21.419	0
+Petrovo		BA	Srpska	44.628	18.353	0
+Petrovskoye		RU	Pskov Oblast	56.698	28.645	0
+Petrovskoye		RU	Tambov Oblast	52.630	40.248	0
+Petrusville		ZA	Northern Cape	-30.081	24.659	0
+Pettendorf		DE	Bavaria	49.061	12.008	0
+Petton		GB	England	52.833	-2.833	0
+Petung		ID	East Java	-6.973	112.478	0
+Petung		ID	East Java	-8.207	113.582	0
+Peuara		ID	East Nusa Tenggara	-8.244	123.751	0
+Peucangpari		ID	Banten	-6.712	106.111	0
+Peuhaq		ID	East Nusa Tenggara	-8.177	123.797	0
+Peujeuh		ID	West Java	-7.015	107.978	0
+Peukanbada		ID	Aceh	5.536	95.228	0
+Peuleumat		ID	Aceh	3.527	97.031	0
+Peundeuy		ID	West Java	-7.304	108.101	0
+Peureulak		ID	Aceh	4.810	97.890	0
+Peusar		ID	Banten	-6.633	105.718	0
+Peuteuy		ID	Banten	-6.261	106.003	0
+Peza e Madhe		AL	Tirana	41.218	19.696	0
+Peçenek		TR	Ankara	40.419	32.308	0
+Peña Blanca		PA	Ngöbe-Buglé Comarca	8.470	-81.688	0
+Peñarrubia		PH	Cordillera	17.565	120.652	0
+Përparim		AL	Elbasan County	41.050	19.799	0

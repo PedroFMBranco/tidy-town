@@ -1,0 +1,103 @@
+Madrid	马德里	ES	Madrid	40.416	-3.703	3256
+Kaohsiung	高雄	TW	Takao	22.616	120.313	2738
+Kaohsiung	高雄巿	TW	Takao	22.616	120.313	2738
+Kaohsiung	高雄市	TW	Takao	22.616	120.313	2738
+Manaus	马瑙斯	BR	Amazonas	-3.102	-60.025	2220
+Maracaibo	马拉开波	VE	Zulia	10.642	-71.611	1753
+Manila	马尼拉	PH	National Capital Region	14.604	120.982	1600
+Madurai	马杜赖	IN	Tamil Nadu	9.919	78.120	1466
+Maputo	马普托	MZ	Maputo City	-25.966	32.583	1255
+Maceió	马塞约	BR	Alagoas	-9.666	-35.735	1032
+Marrakesh	马拉喀什	MA	Marrakesh-Safi	31.634	-8.000	996
+Marseille	马赛	FR	Provence-Alpes-Côte d'Azur	43.297	5.381	877
+Muscat	马斯喀特	OM	Muscat	23.584	58.408	797
+Ma’anshan	马鞍山	CN	Anhui	31.686	118.510	742
+Ma’anshan	马鞍山市	CN	Anhui	31.686	118.510	742
+Zhumadian	驻马店	CN	Henan	32.984	114.026	722
+Zhumadian	驻马店市	CN	Henan	32.984	114.026	722
+Mar del Plata	马德普拉塔	AR	Buenos Aires	-38.000	-57.556	593
+Málaga	马拉加	ES	Andalusia	36.720	-4.420	592
+Malacca	马六甲	MY	Melaka	2.196	102.240	579
+Maracay	马拉凯	VE	Aragua	10.250	-67.595	465
+Matadi	马塔迪	CD	Bas-Congo	-5.839	13.463	426
+Takamatsu	高松	JP	Kagawa	34.333	134.050	419
+Takamatsu	高松市	JP	Kagawa	34.333	134.050	419
+Magnitogorsk	马格尼托哥尔斯克	RU	Chelyabinsk	53.398	59.007	413
+Gauriganj	高利甘尼	IN	Uttar Pradesh	26.208	81.693	390
+Makurdi	马库尔迪	NG	Benue State	7.734	8.521	390
+Takasaki	高崎	JP	Gunma	36.333	139.017	373
+Takasaki	高崎市	JP	Gunma	36.333	139.017	373
+Malmö	马尔莫	SE	Skåne	55.606	13.001	362
+Malmö	马尔默	SE	Skåne	55.606	13.001	362
+Maseru	马塞卢	LS	Maseru District	-29.317	27.483	360
+Takatsuki	高槻	JP	Osaka	34.848	135.617	354
+Takatsuki	高槻市	JP	Osaka	34.848	135.617	354
+Makiyivka	马克耶夫卡	UA	Donetsk	48.048	37.926	339
+Kochi	高知	JP	Kochi	33.550	133.533	332
+Kochi	高知市	JP	Kochi	33.550	133.533	332
+Mathura	马图拉	IN	Uttar Pradesh	27.503	77.672	331
+Maroua	马鲁阿	CM	Far North	10.591	14.316	314
+Gaozhou	高州	CN	Guangdong	21.920	110.857	292
+Marabá	马拉巴	BR	Pará	-5.381	-49.132	284
+Macaé	马卡埃	BR	Rio de Janeiro	-22.385	-41.783	264
+Mahajanga	马哈赞加	MG	Boeny	-15.717	46.317	261
+Magdeburg	马格德堡	DE	Saxony-Anhalt	52.131	11.632	244
+Magé	马热	BR	Rio de Janeiro	-22.653	-43.041	244
+Mariupol	马里乌波尔	UA	Donetsk	47.095	37.541	230
+Ma On Shan	马鞍山	HK	Sha Tin	22.406	114.241	215
+Ma On Shan	马鞍山村	HK	Sha Tin	22.406	114.241	215
+Gaoping	高坪	CN	Sichuan	30.776	106.103	204
+Planaltina	高園	BR	Federal District	-15.618	-47.649	189
+Madanapalle	马达纳帕尔莱	IN	Andhra Pradesh	13.550	78.503	180
+Takaoka	高岡	JP	Toyama	36.750	137.017	170
+Takaoka	高岡市	JP	Toyama	36.750	137.017	170
+Mary	马雷	TM	Mary	37.594	61.830	167
+Madhyamgram	马迪亚姆格拉姆	IN	West Bengal	22.689	88.446	161
+Marbella	马贝拉	ES	Andalusia	36.515	-4.886	156
+Malkajgiri	马尔卡杰吉里	IN	Telangana	17.448	78.526	150
+Coquitlam	高貴林	CA	British Columbia	49.285	-122.782	149
+Majie	马街	CN	Yunnan	25.032	102.638	132
+Colchester	高車士打	GB	England	51.889	0.904	130
+Gaojing	高境	CN	Shanghai	31.322	121.475	128
+Mataró	马塔罗	ES	Catalonia	41.542	2.445	127
+Maastricht	马斯特里赫特	NL	Limburg	50.848	5.689	122
+Malindi	马林迪	KE	Kilifi County	-3.218	40.117	120
+Battambang	马德望	KH	Battambang	13.103	103.198	119
+Madhavaram	马达瓦拉姆	IN	Tamil Nadu	13.148	80.231	119
+Maba	马坝	CN	Guangdong	24.684	113.598	114
+Yeoju	驪州市	KR	Gyeonggi-do	37.296	127.634	112
+Male	马累	MV	Kaafu Atoll	4.175	73.509	104
+Malappuram	马拉普兰	IN	Kerala	11.042	76.082	101
+Malappuram	马拉普普拉姆	IN	Kerala	11.042	76.082	101
+Malappuram	马拉浦南	IN	Kerala	11.042	76.082	101
+Maribor	马里博尔	SI	Urban Municipality of Maribor	46.556	15.646	96
+Magadan	马加丹	RU	Magadan Oblast	59.563	150.802	93
+Manhuaçu	马纽阿苏	BR	Minas Gerais	-20.258	-42.034	92
+Marl	马尔	DE	North Rhine-Westphalia	51.657	7.090	91
+Gaoyou	高邮	CN	Jiangsu	32.789	119.442	91
+Gaoyou	高邮市	CN	Jiangsu	32.789	119.442	91
+Gaoyou	高邮镇	CN	Jiangsu	32.789	119.442	91
+Takayama	高山	JP	Gifu	36.133	137.250	88
+Takayama	高山市	JP	Gifu	36.133	137.250	88
+Takasago	高砂	JP	Hyōgo	34.763	134.792	88
+Mayiladuthurai	马伊拉杜图赖	IN	Tamil Nadu	11.104	79.655	87
+Maduravoyal	马杜拉沃耶尔	IN	Tamil Nadu	13.068	80.163	86
+Mawāna	马瓦纳	IN	Uttar Pradesh	29.103	77.922	77
+Champigny-sur-Marne	马恩河畔尚皮尼	FR	Île-de-France	48.816	2.494	77
+Majadahonda	马哈达翁达	ES	Madrid	40.474	-3.872	68
+Mannargudi	马纳尔古迪	IN	Tamil Nadu	10.666	79.451	67
+Marysville	马里斯维尔	US	Washington	48.052	-122.177	67
+Madera	马德拉	US	California	36.961	-120.061	64
+Machakos	马查科斯	KE	Machakos County	-1.522	37.265	64
+Magong	马公	TW	Taiwan	23.565	119.586	64
+Mabai	马白	CN	Yunnan	23.013	104.451	64
+Margate	马盖特	GB	England	51.381	1.386	63
+Takaishi	高石	JP	Osaka	34.517	135.433	61
+Barkam	马尔康市	CN	Sichuan	31.901	102.221	58
+Port Coquitlam	高貴林港	CA	British Columbia	49.266	-122.769	58
+Margate	马盖特	US	Florida	26.245	-80.206	57
+Mafra	马夫拉	BR	Santa Catarina	-26.111	-49.805	57
+Gaogou	高沟	CN	Jiangsu	34.017	119.189	56
+Gaogou	高沟镇	CN	Jiangsu	34.017	119.189	56
+Mahdia	马赫迪耶	TN	Mahdia Governorate	35.505	11.062	52
+Martin	马丁	SK	Žilina Region	49.067	18.924	51

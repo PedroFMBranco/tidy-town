@@ -1,0 +1,45 @@
+Shijiazhuang	石家庄	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	石家庄市	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	石家荘	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	石家荘市	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	石家莊	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	石家莊市	CN	Hebei	38.041	114.479	5758
+Meishan	眉山	CN	Sichuan	30.044	103.837	1108
+Meishan	眉山市	CN	Sichuan	30.044	103.837	1108
+Shizuishan	石嘴山市	CN	Ningxia	38.981	106.389	739
+Shihezi	石河子	CN	Xinjiang	44.302	86.037	573
+Shihezi	石河子乡	CN	Xinjiang	44.302	86.037	573
+Shihezi	石河子市	CN	Xinjiang	44.302	86.037	573
+Shiqi	石岐	CN	Guangdong	22.517	113.385	257
+Shiqi	石岐街道	CN	Guangdong	22.517	113.385	257
+Shijie	石碣	CN	Guangdong	23.095	113.792	247
+Shijie	石碣镇	CN	Guangdong	23.095	113.792	247
+Zhenzhou	真州	CN	Jiangsu	32.280	119.170	176
+Zhenzhou	真州镇	CN	Jiangsu	32.280	119.170	176
+Ishinomaki	石卷市	JP	Miyagi	38.417	141.300	140
+Ishinomaki	石巻	JP	Miyagi	38.417	141.300	140
+Ishinomaki	石巻市	JP	Miyagi	38.417	141.300	140
+Nanbin	石柱土家族自治县	CN	Chongqing	29.999	108.109	119
+Shilong	石龙	CN	Guangdong	23.114	113.847	110
+Shilong	石龙镇	CN	Guangdong	23.114	113.847	110
+Chita	知多	JP	Aichi	35.003	136.864	84
+Chita	知多市	JP	Aichi	35.003	136.864	84
+Shiwan	石湾	CN	Guangdong	23.001	113.077	82
+Shiwan	石湾街道	CN	Guangdong	23.001	113.077	82
+Mooka	真岡	JP	Tochigi	36.433	140.017	79
+Mooka	真岡市	JP	Tochigi	36.433	140.017	79
+Ishioka	石岡	JP	Ibaraki	36.183	140.267	73
+Ishioka	石岡市	JP	Ibaraki	36.183	140.267	73
+Chiryū	知立	JP	Aichi	35.000	137.033	72
+Chiryū	知立市	JP	Aichi	35.000	137.033	72
+Shiguai	石拐	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	石拐区	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	石拐矿区	CN	Inner Mongolia	40.706	110.286	70
+Shiguai	石拐街道	CN	Inner Mongolia	40.706	110.286	70
+Shima	石蟆	CN	Chongqing	28.988	105.924	70
+Shima	石蟆镇	CN	Chongqing	28.988	105.924	70
+Shima	石码	CN	Fujian	24.446	117.812	68
+Ishikari	石狩	JP	Hokkaido	43.240	141.354	59
+Ishikari	石狩市	JP	Hokkaido	43.240	141.354	59
+Shilin	石林	CN	Yunnan	24.819	103.332	55
+Shilin	石林镇	CN	Yunnan	24.819	103.332	55

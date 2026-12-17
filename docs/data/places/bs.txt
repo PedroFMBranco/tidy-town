@@ -1,0 +1,21 @@
+Basrah	bsrh	IQ	Basra	30.509	47.780	1327
+Basrah	bsrt	IQ	Basra	30.509	47.780	1327
+Pest	bsht	HU	Budapest	47.500	19.083	1002
+Bishkek	bshkyk	KG	Bishkek	42.870	74.590	900
+Bissau	bsaw	GW	Bissau	11.864	-15.598	440
+Pskov	bskwf	RU	Pskov Oblast	57.819	28.332	211
+Biskra	bskrh	DZ	Biskra	34.850	5.728	205
+Biskra	bskrt	DZ	Biskra	34.850	5.728	205
+Biskra	bskrہ	DZ	Biskra	34.850	5.728	205
+Albacete	bsyt	ES	Castille-La Mancha	38.994	-1.856	173
+Béchar	bshar	DZ	Béchar	31.617	-2.217	165
+Béchar	bshar  aljzayr	DZ	Béchar	31.617	-2.217	165
+Bushwick	bswwyq	US	New York	40.694	-73.919	113
+Bislig	bslg	PH	Caraga	8.215	126.316	100
+Bistriţa	bstrtsa	RO	Bistrița-Năsăud County	47.133	24.500	79
+Bismarck	bsmark	US	North Dakota	46.808	-100.784	75
+Basavakalyan	bswa klyan	IN	Karnataka	17.874	76.950	70
+Bīsalpur	bsalpwr	IN	Uttar Pradesh	28.293	79.805	68
+Pokrovskoye-Streshnëvo	Bsatsevo	RU	Moscow	55.808	37.458	55
+Bsharri		LB	North Lebanon	34.251	36.011	20
+Bsuch		AT	Salzburg	47.401	12.838	1

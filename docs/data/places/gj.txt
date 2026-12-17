@@ -1,0 +1,127 @@
+Dongguan	GJong Hoan	CN	Guangdong	23.018	113.749	9645
+Taipei	GJai Bac	TW	Taiwan	25.053	121.526	7872
+Tangshan	GJuong Son	CN	Hebei	39.644	118.183	3372
+Datong	GJai GJong	CN	Shanxi	40.094	113.291	3106
+Taichung	GJai Trung	TW	Taiwan	24.147	120.684	2850
+Daegu	GJai Khau	KR	Daegu	35.871	128.601	2366
+Tainan	GJai Nam	TW	Taiwan	22.993	120.205	1857
+Jiangmen	Gjanmen	CN	Guangdong	22.583	113.083	1795
+Daqing	GJai Khanh	CN	Heilongjiang	46.583	125.000	1604
+Dazhou	GJat Chau	CN	Sichuan	31.211	107.463	1589
+Jinzhou	Gjingou	CN	Liaoning	41.108	121.142	1524
+Da Nang	GJa Nang	VN	Da Nang City	16.068	108.221	1276
+Jining	Gjining	CN	Shandong	35.405	116.581	1241
+Dongying	GJong Dinh	CN	Shandong	37.463	118.492	999
+Jiaozuo	Gjaoguo	CN	Henan	35.239	113.239	865
+Dandong	GJan GJong	CN	Liaoning	40.129	124.395	816
+Deyang	GJuc Duong	CN	Sichuan	31.130	104.382	735
+Dezhou	GJuc Chau	CN	Shandong	37.447	116.367	680
+Gothenburg	Gjoteborg	SE	Västra Götaland	57.707	11.967	608
+Gothenburg	Gjotehbarg	SE	Västra Götaland	57.707	11.967	608
+Gujrat	gjrat	PK	Punjab	32.574	74.075	574
+Jiamusi	Gjamusi	CN	Heilongjiang	46.797	130.311	550
+Taoyuan	GJao Vien	TW	Taiwan	24.994	121.297	476
+East Jerusalem	GJong Jerusalem	PS	West Bank	31.783	35.234	428
+Đống Đa	GJong GJa	VN	Hanoi	21.013	105.825	372
+Ganja	Gjandzha	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Gjanzha	AZ	Gǝncǝ	40.682	46.361	331
+Điện Bàn	GJien Ban	VN	Da Nang City	15.889	108.254	227
+Tongchuanshi	GJong Xuyen	CN	Shaanxi	35.075	109.085	224
+Dunhuang	GJon Hoang	CN	Gansu	40.167	94.683	186
+Đồng Xoài	GJong Xoai	VN	Dong Nai	11.535	106.883	168
+Gölbaşı	Gjol'bashi	TR	Ankara	39.790	32.809	165
+Ðông Hà	GJong Ha	VN	Quang Tri	16.816	107.100	164
+Đưc Trọng	GJuc Trong	VN	Lam Dong	11.736	108.373	161
+Đức Phổ	GJuc Pho	VN	Quang Ngai	14.814	108.959	156
+Taishan	GJai Son	CN	Guangdong	22.251	112.780	145
+Đồng Hới	GJong Hoi	VN	Quang Tri	17.469	106.622	134
+Quận Đức Thịnh	GJuc Thinh Sa GJec	VN		10.310	105.739	132
+Dongxing	GJong Hung	CN	Guangxi	21.550	107.967	130
+Győr	GJer	HU	Győr-Moson-Sopron	47.683	17.635	129
+Győr	Gjur	HU	Győr-Moson-Sopron	47.683	17.635	129
+Göttingen	Gjottingen	DE	Lower Saxony	51.534	9.932	122
+Göttingen	Gjotyngen	DE	Lower Saxony	51.534	9.932	122
+Gyumri	Gjoemri	AM	Shirak	40.793	43.846	115
+Gyumri	Gjumri	AM	Shirak	40.793	43.846	115
+Gyumri	Gjumry	AM	Shirak	40.793	43.846	115
+Douliu	GJau Luc	TW	Taiwan	23.709	120.543	108
+Taitung	GJai GJong	TW	Taiwan	22.760	121.145	103
+Gütersloh	Gjuterslo	DE	North Rhine-Westphalia	51.907	8.379	96
+Gjakovë		XK	Gjakova	42.380	20.431	94
+Gjakovë	GJakovica	XK	Gjakova	42.380	20.431	94
+Gjakovë	Gjakova	XK	Gjakova	42.380	20.431	94
+Gjakovë	gjakwwے	XK	Gjakova	42.380	20.431	94
+Gyōda	Gjoda	JP	Saitama	36.141	139.460	86
+Định Công	GJinh Cong	VN	Hanoi	20.984	105.827	86
+Dien Bien Phu	GJien Bien Phu	VN	Điện Biên Province	21.386	103.023	85
+Đông Ngạc	GJong Ngac	VN	Hanoi	21.081	105.774	84
+Hämeenlinna	Gjameenlinna	FI	Kanta-Häme	60.996	24.464	68
+Göppingen	Gjoppingen	DE	Baden-Wurttemberg	48.704	9.652	58
+Görlitz	Gjorlic	DE	Saxony	51.155	14.989	58
+Hürth	Gjurt	DE	North Rhine-Westphalia	50.871	6.868	55
+Giurgiu	Gjurgevo	RO	Giurgiu County	43.887	25.963	55
+Gjilan		XK	Gjilan	42.460	21.470	52
+Gjilan	Gjilani	XK	Gjilan	42.460	21.470	52
+Gjilan	gjylan	XK	Gjilan	42.460	21.470	52
+Đố Sơn	GJo Son	VN	Hai Phong	20.714	106.789	51
+Gjorče Petro		MK	Grad Skopje	42.008	21.353	41
+Đan Phượng	GJan Phuong	VN	Hanoi	21.089	105.662	40
+Đông Phú	GJong Phu	VN	Da Nang City	15.674	108.220	34
+Gjirokastër		AL	Gjirokastër County	40.076	20.139	23
+Gjøvik		NO	Innlandet	60.796	10.692	18
+Đakovo	GJakovo	HR	County of Osijek-Baranja	45.308	18.411	17
+Đại Lộc	GJai Loc	VN	Da Nang City	15.882	108.121	16
+Đinh Văn	GJinh Van	VN	Lam Dong	11.786	108.243	16
+Đức Thọ	GJuc Tho	VN	Hà Tĩnh Province	18.540	105.583	12
+Gjellerup		DK	Central Jutland	56.157	10.130	11
+Đại Nghĩa	GJai Nghia	VN	Da Nang City	15.879	108.089	11
+Đại Quang	GJai Quang	VN	Da Nang City	15.867	108.050	11
+Đại Đồng	GJai GJong	VN	Da Nang City	15.874	108.021	11
+Đại Cường	GJai Cuong	VN	Da Nang City	15.850	108.083	8
+Đường Lâm	GJuong Lam	VN	Hanoi	21.153	105.471	8
+Đồng Lộc	GJong Loc	VN	Hà Tĩnh Province	18.376	105.717	6
+Đại Tân	GJai Tan	VN	Da Nang City	15.833	108.050	6
+Đurđevac	GJurgevac	HR	Koprivnica-Križevci	46.041	17.070	6
+Gjellerup		DK	Central Jutland	56.146	9.055	4
+Gjinkar		AL	Gjirokastër County	40.199	20.406	3
+Gjadër, Dajc		AL	Lezhë County	41.880	19.591	2
+Gjinoc		XK	Prizren	42.318	20.819	2
+Gjern		DK	Central Jutland	56.230	9.739	2
+Gjoa Haven		CA	Nunavut	68.626	-95.878	1
+Đông Sơn	GJong Son	VN	Thừa Thiên Huế Province	16.113	107.320	1
+Gjøl		DK	North Denmark	57.068	9.720	1
+Gjerbës		AL	Berat County	40.629	20.251	1
+Gjoroven		AL	Berat County	40.656	19.927	1
+Gjerstad		NO	Agder	58.881	9.019	0
+Gjegjan		AL	Shkodër County	41.938	20.011	0
+Gjepalaj		AL	Durrës County	41.333	19.578	0
+Gjergjan		AL	Elbasan County	41.043	20.030	0
+Gjinaj		AL	Kukës County	42.118	20.436	0
+Gjinar		AL	Elbasan County	41.023	20.189	0
+Gjorica e Sipërme		AL	Dibër County	41.534	20.450	0
+Gjoçaj		AL	Elbasan County	41.026	19.724	0
+Điện Biên Đông	GJien Bien GJong	VN	Điện Biên Province	21.297	103.220	0
+Đoan Hùng	GJoan Hung	VN	Phu Tho	21.623	105.185	0
+Đu	GJu	VN	Thai Nguyen	21.738	105.704	0
+Đà Bắc	GJa Bac	VN	Phu Tho	20.877	105.254	0
+Đình Lập	GJinh Lap	VN	Lạng Sơn Province	21.546	107.098	0
+Đông Anh	GJong Anh	VN	Hanoi	21.140	105.849	0
+Đông Hưng	GJong Hung	VN	Hưng Yên Province	20.557	106.355	0
+Đông Thành	GJong Thanh	VN	Tay Ninh	10.892	106.306	0
+Đăk Đoa	GJak GJoa	VN	Gia Lai	13.995	108.112	0
+Đạ Tẻh	GJa Teh	VN	Lam Dong	11.511	107.491	0
+Đại Nghĩa	GJai Nghia	VN	Hanoi	20.687	105.745	0
+Đầm Dơi	GJam Doi	VN	Ca Mau	8.992	105.196	0
+Đắk Glei	GJak Glei	VN	Quang Ngai	15.086	107.736	0
+Đắk Hà	GJak Ha	VN	Quang Ngai	14.513	107.921	0
+Đắk Mil	GJak Mil	VN	Lam Dong	12.450	107.622	0
+Đắk Mâm	GJak Mam	VN	Lam Dong	12.458	107.862	0
+Đắk Rve	GJak Rve	VN	Quang Ngai	14.507	108.247	0
+Đắk Song	GJak Song	VN	Lam Dong	12.255	107.609	0
+Đắk Tô	GJak To	VN	Quang Ngai	14.661	107.839	0
+Đồi Ngô	GJoi Ngo	VN	Bac Ninh	21.306	106.387	0
+Đồng Lê	GJong Le	VN	Quang Tri	17.884	106.025	0
+Đồng Mỏ	GJong Mo	VN	Lạng Sơn Province	21.657	106.578	0
+Đồng Nai	GJong Nai	VN	Lam Dong	11.580	107.365	0
+Đồng Xuân	GJong Xuan	VN	Dak Lak	13.377	109.108	0
+Đức Phong	GJuc Phong	VN	Dong Nai	11.813	107.244	0

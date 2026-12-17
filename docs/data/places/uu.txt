@@ -1,0 +1,17 @@
+Wuhan	uuxan	CN	Hubei	30.583	114.267	13739
+Wenzhou	Uundzhou	CN	Zhejiang	27.999	120.667	2650
+Juba	Uula	SS	Central Equatoria	4.852	31.582	450
+Wollongong	Uulongong	AU	New South Wales	-34.424	150.893	280
+Umeå	Uumaja	SE	Västerbotten	63.828	20.260	130
+Sosnovyy Bor	Uustia	RU	Leningradskaya Oblast'	59.900	29.086	69
+Uusikaupunki		FI	Southwest Finland	60.800	21.408	15
+Uurainen		FI	Central Finland	62.500	25.450	4
+Uus-Lavola		FI	South Karelia	61.043	28.102	2
+Uummannaq		GL	Avannaata	70.674	-52.125	1
+Uusikylä		FI	Pirkanmaa	61.495	23.829	1
+Uusikylä	Uusikylae	FI	Pirkanmaa	61.495	23.829	1
+Uuemõisa		EE	Lääne	58.939	23.589	1
+Uukuniemi		FI	South Karelia	61.787	30.008	1
+Uulu		EE	Pärnumaa	58.284	24.587	1
+Uubulan		MN	Arkhangai Province	48.609	101.934	0
+Uujim		MN	Bayan-Ölgii Province	48.900	89.617	0

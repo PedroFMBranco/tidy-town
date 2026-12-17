@@ -1,0 +1,1823 @@
+Shenzhen	xin an	CN	Guangdong	22.546	114.068	17494
+Xi’an		CN	Shaanxi	34.258	108.929	12953
+Xi’an	Xi'an - xi an	CN	Shaanxi	34.258	108.929	12953
+Xi’an	Xi'an Shi	CN	Shaanxi	34.258	108.929	12953
+Xi’an	Xian	CN	Shaanxi	34.258	108.929	12953
+Hong Kong	Xianggang	HK		22.278	114.175	7396
+Hong Kong	xiang gang	HK		22.278	114.175	7396
+Sydney	xi ni	AU	New South Wales	-33.868	151.207	5639
+Singapore	xin jia po	SG		1.290	103.850	5639
+Singapore	xing jia po	SG		1.290	103.850	5639
+Melbourne	xin jin shan	AU	Victoria	-37.814	144.963	5436
+Xiamen		CN	Fujian	24.480	118.082	4617
+Xiamen	Xiamen - sha men	CN	Fujian	24.480	118.082	4617
+Xiamen	Xiamen City	CN	Fujian	24.480	118.082	4617
+Xiamen	Xiamen Shi	CN	Fujian	24.480	118.082	4617
+New Taipei City	Xinbei City	TW	Taipei	25.062	121.457	4004
+New Taipei City	xin bei	TW	Taipei	25.062	121.457	4004
+New Taipei City	xin bei shi	TW	Taipei	25.062	121.457	4004
+New Territories	Xinjie	HK		22.424	114.111	3984
+New Territories	xin jie	HK		22.424	114.111	3984
+Zhongshan	Xiangshan	CN	Guangdong	22.523	113.379	3842
+Incheon	xin chxn	KR	Incheon	37.456	126.705	3015
+Navi Mumbai	xin meng mai	IN	Maharashtra	19.037	73.016	2600
+Xining		CN	Qinghai	36.626	101.757	2468
+Xining	Xining Shi	CN	Qinghai	36.626	101.757	2468
+Xining	xi ning	CN	Qinghai	36.626	101.757	2468
+Xining	xi ning shi	CN	Qinghai	36.626	101.757	2468
+Houston	xiu si dun	US	Texas	29.763	-95.363	2314
+Zhuhai	Xiangzhou	CN	Guangdong	22.277	113.568	2207
+Havana	xia wan na	CU	Havana	23.133	-82.383	2164
+Sharjah	xia er jia	AE	Sharjah	25.334	55.412	1800
+Novosibirsk	xin xi bo li ya	RU	Novosibirsk Oblast	55.023	82.932	1613
+Isfahan	xis fa han	IR	Isfahan	32.652	51.675	1547
+Xinyang		CN	Henan	32.123	114.066	1417
+Xinyang	xin yang	CN	Henan	32.123	114.066	1417
+Xinyang	xin yang shi	CN	Henan	32.123	114.066	1417
+Xiangyang		CN	Hubei	32.042	112.145	1295
+Xiangyang	Xiangfan	CN	Hubei	32.042	112.145	1295
+Xiangyang	Xiangfan Shi	CN	Hubei	32.042	112.145	1295
+Xiangyang	Xiangyang Shi	CN	Hubei	32.042	112.145	1295
+Xiangyang	Xiangyangfu	CN	Hubei	32.042	112.145	1295
+Xiangyang	xiang fan	CN	Hubei	32.042	112.145	1295
+Xiangyang	xiang fan shi	CN	Hubei	32.042	112.145	1295
+Xiangyang	xiang yang	CN	Hubei	32.042	112.145	1295
+Xiangyang	xiang yang fu	CN	Hubei	32.042	112.145	1295
+Xiangyang	xiang yang shi	CN	Hubei	32.042	112.145	1295
+Da Nang	xian gang	VN	Da Nang City	16.068	108.221	1276
+Shiraz	Xiraz	IR	Fars	29.610	52.531	1250
+Shymkent	Ximkent	KZ	Shymkent	42.310	69.600	1200
+Hong Kong Island	Xianggangdao	HK		22.263	114.184	1196
+Hong Kong Island	xiang gang dao	HK		22.263	114.184	1196
+Sendai	xian tai	JP	Miyagi	38.267	140.867	1097
+Sendai	xian tai shi	JP	Miyagi	38.267	140.867	1097
+Xinxiang		CN	Henan	35.190	113.802	1047
+Xinxiang	xin xiang shi	CN	Henan	35.190	113.802	1047
+Xianyang		CN	Shaanxi	34.338	108.703	1034
+Xianyang	Xianyang Shi	CN	Shaanxi	34.338	108.703	1034
+Xianyang	xian yang	CN	Shaanxi	34.338	108.703	1034
+Xianyang	xian yang shi	CN	Shaanxi	34.338	108.703	1034
+Xinyi		CN	Guangdong	22.373	110.947	1015
+Xinyi	xin yi	CN	Guangdong	22.373	110.947	1015
+Feicheng	Xincheng	CN	Shandong	36.249	116.766	968
+Xiangtan		CN	Hunan	27.850	112.900	959
+Xiangtan	Xiangtan Shi	CN	Hunan	27.850	112.900	959
+Xiangtan	xiang tan	CN	Hunan	27.850	112.900	959
+Xiangtan	xiang tan shi	CN	Hunan	27.850	112.900	959
+Sialkot	xi ya er ke te	PK	Punjab	32.493	74.531	912
+Charlotte	xia luo te	US	North Carolina	35.227	-80.843	911
+Xiaogan		CN	Hubei	30.927	113.922	908
+Xiaogan	xiao gan	CN	Hubei	30.927	113.922	908
+Xiaogan	xiao gan shi	CN	Hubei	30.927	113.922	908
+Indianapolis	xin deiy næ pho lis	US	Indiana	39.768	-86.158	888
+Ankang	Xing'an	CN	Shaanxi	32.680	109.017	870
+Johor Bahru	xin shan	MY	Johor	1.466	103.758	858
+Nova Iguaçu	xin yi gua su	BR	Rio de Janeiro	-22.759	-43.451	843
+Xinyu		CN	Jiangxi	27.804	114.933	839
+Xinyu	Xinyu Shi	CN	Jiangxi	27.804	114.933	839
+Xinyu	xin yu	CN	Jiangxi	27.804	114.933	839
+Xinyu	xin yu shi	CN	Jiangxi	27.804	114.933	839
+Xingtai		CN	Hebei	37.062	114.493	799
+Xingtai	xing tai	CN	Hebei	37.062	114.493	799
+Xingtai	xing tai shi	CN	Hebei	37.062	114.493	799
+Niigata	xin xi	JP	Niigata	37.923	139.041	798
+Niigata	xin xi shi	JP	Niigata	37.923	139.041	798
+Seattle	xi ya tu	US	Washington	47.606	-122.332	781
+Ipoh	xi poh	MY	Perak	4.584	101.083	760
+Kumamoto	xiong ben	JP	Kumamoto	32.806	130.692	739
+Kumamoto	xiong ben shi	JP	Kumamoto	32.806	130.692	739
+Aihara	xiang yuan	JP	Kanagawa	35.600	139.317	725
+Sagamihara	xiang mo yuan	JP	Kanagawa	35.567	139.242	721
+Djibouti	Xibuti	DJ	Djibouti	11.589	43.145	627
+Irkutsk	xir khut skh	RU	Irkutsk Oblast	52.296	104.291	624
+Islamabad	xislamabad	PK	Islamabad	33.721	73.043	602
+Shekhupura	xie hu bu er	PK	Punjab	31.713	73.986	591
+Shihezi	Xihənzə	CN	Xinjiang	44.302	86.037	573
+Xinmin		CN	Liaoning	41.991	122.825	566
+Hamhŭng	xian xing shi	KP	South Hamgyong	39.918	127.536	559
+Sheffield	xie fei er de	GB	England	53.383	-1.466	556
+Xinzhou		CN	Shanxi	38.409	112.733	545
+Xinzhou	Xinfu Qu	CN	Shanxi	38.409	112.733	545
+Xinzhou	Xinxian	CN	Shanxi	38.409	112.733	545
+Xinzhou	Xinzhou Shi	CN	Shanxi	38.409	112.733	545
+Xinzhou	xin fu qu	CN	Shanxi	38.409	112.733	545
+Xinzhou	xin zhou	CN	Shanxi	38.409	112.733	545
+Xinzhou	xin zhou shi	CN	Shanxi	38.409	112.733	545
+Novokuznetsk	xin ku ci nie ci ke	RU	Kuzbass	53.758	87.136	540
+Siliguri	xi li gu li	IN	West Bengal	26.710	88.429	516
+Xianning		CN	Hubei	29.843	114.322	513
+Xianning	xian ning shi	CN	Hubei	29.843	114.322	513
+Nishinomiya	xi gong	JP	Hyōgo	34.716	135.332	486
+Nishinomiya	xi gong bang	JP	Hyōgo	34.716	135.332	486
+Nishinomiya	xi gong shi	JP	Hyōgo	34.716	135.332	486
+Xichang		CN	Sichuan	27.896	102.263	482
+Xichang	xi chang	CN	Sichuan	27.896	102.263	482
+Xichang	xi chang shi	CN	Sichuan	27.896	102.263	482
+Seeb	xi bo	OM	Muscat	23.670	58.189	471
+Al Hillah	xi la	IQ	Babil	32.464	44.420	456
+Hsinchu	Xinzhu	TW	Taiwan	24.804	120.969	454
+Hsinchu	Xinzhushi	TW	Taiwan	24.804	120.969	454
+Hsinchu	xin zhu	TW	Taiwan	24.804	120.969	454
+Hsinchu	xin zhu shi	TW	Taiwan	24.804	120.969	454
+Ismailia	xis me xi li xa	EG	Ismailia	30.604	32.272	429
+Chimoio	xi mo you	MZ	Manica	-19.116	33.483	422
+Nuevo Laredo	xin la lei duo	MX	Tamaulipas	27.476	-99.516	416
+Ivanovo	xi wa no wo	RU	Ivanovo Oblast	57.000	40.973	406
+Xico		MX	México	19.279	-98.943	384
+Ichinomiya	xi chi noa mi ya	JP	Aichi	35.300	136.800	380
+Iquitos	xiki tos	PE	Loreto	-3.748	-73.253	378
+New Orleans	xin ao er liang	US	Louisiana	29.955	-90.075	363
+Iwaki	xi waki	JP	Fukushima	37.050	140.883	357
+Xilinhot		CN	Inner Mongolia	43.939	116.070	350
+Xilinhot	Xilin Hot	CN	Inner Mongolia	43.939	116.070	350
+Xilinhot	Xilinhaote Shi	CN	Inner Mongolia	43.939	116.070	350
+Xilinhot	Xiritala	CN	Inner Mongolia	43.939	116.070	350
+Xilinhot	Xiritala Jiedao	CN	Inner Mongolia	43.939	116.070	350
+Xilinhot	xi lin hao te	CN	Inner Mongolia	43.939	116.070	350
+Xilinhot	xi lin hao te shi	CN	Inner Mongolia	43.939	116.070	350
+Xilinhot	xi ri ta la	CN	Inner Mongolia	43.939	116.070	350
+Xilinhot	xi ri ta la jie dao	CN	Inner Mongolia	43.939	116.070	350
+Shinjuku	xin su	JP	Tokyo	35.691	139.709	349
+Shinjuku	xin su qu	JP	Tokyo	35.691	139.709	349
+Sikasso	xi ka suo	ML	Sikasso	11.318	-5.667	349
+Chifeng	Xich Phong	CN	Inner Mongolia	42.268	118.964	347
+Simferopol	xin fei luo bo er	UA	Crimea	44.957	34.111	336
+Xingyi		CN	Guizhou	25.096	104.906	323
+Xingyi	xing yi	CN	Guizhou	25.096	104.906	323
+Xingyi	xing yi shi	CN	Guizhou	25.096	104.906	323
+Shivamogga	xi mo jia	IN	Karnataka	13.932	75.568	323
+New Delhi	xin de li	IN	Delhi	28.621	77.215	318
+Cincinnati	xin xin na ti	US	Ohio	39.127	-84.514	311
+Hisar	xi sa er	IN	Haryana	29.154	75.723	307
+Xinyi		CN	Jiangsu	34.384	118.346	301
+Xinyi	Xin'an	CN	Jiangsu	34.384	118.346	301
+Xinyi	Xin'an Zhen	CN	Jiangsu	34.384	118.346	301
+Xinyi	xin yi	CN	Jiangsu	34.384	118.346	301
+Xiuying		CN	Hainan	20.001	110.294	290
+Xiuying	xiu ying	CN	Hainan	20.001	110.294	290
+Sinŭiju	xin yi zhou	KP	P'yŏngan-bukto	40.101	124.398	288
+Sinŭiju	xin yi zhou shi	KP	P'yŏngan-bukto	40.101	124.398	288
+Ibaraki	xiba raki	JP	Osaka	34.816	135.568	288
+Ichihara	xi chi ha ra	JP	Chiba	35.517	140.083	284
+Xinyuan		CN	Xinjiang	43.426	83.250	283
+Xinyuan	xin yuan	CN	Xinjiang	43.426	83.250	283
+Xinyuan	xin yuan xian	CN	Xinjiang	43.426	83.250	283
+Sincelejo	xin sai lai huo	CO	Sucre Department	9.305	-75.391	278
+Xingning		CN	Guangdong	24.148	115.723	274
+Xingning	Xingcheng	CN	Guangdong	24.148	115.723	274
+Xingning	Xingcheng Zhen	CN	Guangdong	24.148	115.723	274
+Xingning	Xingning Shi	CN	Guangdong	24.148	115.723	274
+Xingning	xing cheng	CN	Guangdong	24.148	115.723	274
+Xingning	xing cheng zhen	CN	Guangdong	24.148	115.723	274
+Xingning	xing ning	CN	Guangdong	24.148	115.723	274
+Xingning	xing ning shi	CN	Guangdong	24.148	115.723	274
+Gijón	Xixon	ES	Asturias	43.536	-5.662	272
+Gijón	xi hong	ES	Asturias	43.536	-5.662	272
+Hạ Long	xia long shi	VN	Quảng Ninh	20.950	107.073	270
+Shimonoseki	xia guan shi	JP	Yamaguchi	33.955	130.937	266
+Porto-Novo	xin gang	BJ	Ouémé	6.496	2.604	264
+Sivas	xi wa si	TR	Sivas	39.748	37.016	264
+Novo Hamburgo	xin han bao	BR	Rio Grande do Sul	-29.678	-51.131	254
+Nizhnevartovsk	xia wa er tuo fu si ke	RU	Khanty-Mansia	60.934	76.553	245
+Xiulin		CN	Hubei	29.717	112.400	240
+Khimki	Ximki	RU	Moscow Oblast	55.900	37.428	240
+Khimki	xi mu ji	RU	Moscow Oblast	55.900	37.428	240
+Xiantao		CN	Hubei	30.371	113.443	239
+Xiantao	Xiantaozhen	CN	Hubei	30.371	113.443	239
+Sylhet	xi er he te shi	BD	Sylhet Division	24.899	91.872	237
+Eindhoven	xind ho wen	NL	North Brabant	51.441	5.478	236
+Dali	Xiaguan	CN	Yunnan	25.585	100.212	235
+Xiangxiang		CN	Hunan	27.733	112.533	235
+Xiangxiang	xiang xiang	CN	Hunan	27.733	112.533	235
+Xiangxiang	xiang xiang shi	CN	Hunan	27.733	112.533	235
+Sivakasi	xi wa ka xi	IN	Tamil Nadu	9.450	77.798	235
+Nizhnekamsk	xia ka mu si ke	RU	Tatarstan Republic	55.638	51.815	234
+Ciudad Lineal	xiu da li nei ya er qu	ES	Madrid	40.445	-3.651	228
+Xintai		CN	Shandong	35.901	117.752	222
+Sousse	xi lan ni	TN	Sousse Governorate	35.825	10.637	222
+Singrauli	xin ge lao li	IN	Madhya Pradesh	24.200	82.675	220
+Jiutepec	Xiutepec	MX	Morelos	18.881	-99.178	215
+Xilin Hot		CN	Inner Mongolia	43.967	116.033	213
+Xilin Hot	Xilinhaote Shi	CN	Inner Mongolia	43.967	116.033	213
+Xilin Hot	Xilinhot	CN	Inner Mongolia	43.967	116.033	213
+Xilin Hot	xi lin hao te	CN	Inner Mongolia	43.967	116.033	213
+Xilin Hot	xi lin hao te shi	CN	Inner Mongolia	43.967	116.033	213
+Isesaki	xi sea saki	JP	Gunma	36.317	139.200	212
+Sidi Bel Abbes	xi di bei lei a ba si	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Novi Beograd	xin bei er ge lai de	RS	Central Serbia	44.806	20.424	210
+Nishi-Tokyo-shi	xi dong jing	JP	Tokyo	35.725	139.538	207
+Nishi-Tokyo-shi	xi dong jing shi	JP	Tokyo	35.725	139.538	207
+Xizhi		TW	Taipei	25.066	121.660	205
+Xizhi	Xizhi District	TW	Taipei	25.066	121.660	205
+Xizhi	xi zhi	TW	Taipei	25.066	121.660	205
+Xizhi	xi zhi qu	TW	Taipei	25.066	121.660	205
+Little Rock	xiao shi cheng	US	Arkansas	34.746	-92.290	203
+Little Rock	xiao yan cheng	US	Arkansas	34.746	-92.290	203
+Sirjan	xi er zhan	IR	Kerman	29.451	55.681	200
+Kodaira	xiao ping	JP	Tokyo	35.726	139.485	199
+Itami	xi ta mi	JP	Hyōgo	34.784	135.401	198
+Khirdalan	Xirdalan	AZ	Abşeron	40.448	49.755	196
+Kumagaya	xiong gu	JP	Saitama	36.135	139.390	195
+Kumagaya	xiong gu shi	JP	Saitama	36.135	139.390	195
+Kuala Kubu Baharu	xin gu mao	MY	Selangor	3.564	101.658	194
+Nova Friburgo	xin fu li bao	BR	Rio de Janeiro	-22.282	-42.531	190
+Odawara	xiao tian yuan	JP	Kanagawa	35.256	139.160	189
+Odawara	xiao tian yuan shi	JP	Kanagawa	35.256	139.160	189
+Cienfuegos	xi en fu ge si	CU	Cienfuegos Province	22.147	-80.448	187
+Shangri-La	xiang ge li la	CN	Yunnan	27.825	99.708	186
+Shangri-La	xiang ge li la shi	CN	Yunnan	27.825	99.708	186
+Le Havre	xia hua	FR	Normandy	49.493	0.108	186
+Sirsa	xi er sa	IN	Haryana	29.535	75.029	183
+Paris 13 Gobelins	XIIIe	FR	Île-de-France	48.832	2.356	181
+Silchar	xi er qia er	IN	Assam	24.827	92.798	179
+Ipswich	xips wich	GB	England	52.059	1.155	179
+Paris 19 Buttes-Chaumont	XIXe	FR	Île-de-France	48.882	2.382	179
+Chlef	xie li fu	DZ	Chlef	36.165	1.335	179
+Narashino	xi zhi ye	JP	Chiba	35.682	140.042	176
+Xindi		CN	Hubei	29.817	113.467	176
+Shimla	xi mu la	IN	Himachal Pradesh	31.104	77.167	174
+Izumo	xisu moa	JP	Shimane	35.367	132.767	173
+Nishio	xi wei	JP	Aichi	34.867	137.050	170
+Nishio	xi wei shi	JP	Aichi	34.867	137.050	170
+Oyama	xiao shan	JP	Tochigi	36.300	139.800	168
+Oyama	xiao shan shi	JP	Tochigi	36.300	139.800	168
+Novocherkassk	xin qie er ka si ke	RU	Rostov	47.422	40.094	167
+Iwata	xi wa ta	JP	Shizuoka	34.700	137.850	167
+Niiza	xin zuo	JP	Saitama	35.821	139.558	166
+Niiza	xin zuo shi	JP	Saitama	35.821	139.558	166
+Songcheng	Xiapu	CN	Fujian	26.882	120.001	166
+Sayama	xia shan	JP	Saitama	35.853	139.412	161
+Sayama	xia shan shi	JP	Saitama	35.853	139.412	161
+Hebron	xi bo lun	PS	West Bank	31.529	35.094	160
+Hayward	xi huo	US	California	37.669	-122.081	158
+Aberdeen	xiang gang zi	HK	Southern District	22.248	114.153	157
+Xinqiao		CN	Shanghai	31.065	121.308	156
+Xinqiao	Xinqiao Zhen	CN	Shanghai	31.065	121.308	156
+Xinqiao	xin qiao	CN	Shanghai	31.065	121.308	156
+Xinqiao	xin qiao zhen	CN	Shanghai	31.065	121.308	156
+Sanshui	Xinan	CN	Guangdong	23.155	112.892	154
+Komaki	xiao mu	JP	Aichi	35.283	136.917	149
+Komaki	xiao mu shi	JP	Aichi	35.283	136.917	149
+Xinji		CN	Hebei	37.926	115.219	146
+Xinji	xin ji	CN	Hebei	37.926	115.219	146
+Spanish Town	xi ban ya zhen	JM	Saint Catherine Parish	17.991	-76.957	145
+Syracuse	xi la qiu ci	US	New York	43.048	-76.147	144
+Shillong	xi long	IN	Meghalaya	25.569	91.883	143
+Shimotoda	xia hu tian	JP	Saitama	35.815	139.685	141
+Ishinomaki	xi chi noa maki	JP	Miyagi	38.417	141.300	140
+Shinyanga	xin yan jia	TZ	Shinyanga	-3.664	33.421	140
+Siem Reap	Xiem Riep	KH	Siem Reap	13.362	103.861	139
+Siem Reap	xian li sheng	KH	Siem Reap	13.362	103.861	139
+Siem Reap	xian li shi	KH	Siem Reap	13.362	103.861	139
+Paris 11 Popincourt	XIe	FR	Île-de-France	48.857	2.380	138
+Paris 12 Reuilly	XIIe	FR	Île-de-France	48.841	2.388	138
+Xiayang		CN	Shanghai	31.150	121.116	137
+Xiayang	Xiayang Jiedao	CN	Shanghai	31.150	121.116	137
+Xiayang	xia yang	CN	Shanghai	31.150	121.116	137
+Xiayang	xia yang jie dao	CN	Shanghai	31.150	121.116	137
+Paris 14 Observatoire	XIVe	FR	Île-de-France	48.833	2.326	136
+West Valley City	xi wa li cheng	US	Utah	40.692	-112.001	136
+Gejiu	xi cheng	CN	Yunnan	23.361	103.154	136
+Tây Ninh	xi ning shi	VN	Tay Ninh	11.310	106.098	135
+Hinthada	xing shi da	MM	Ayeyarwady	17.649	95.457	135
+Sibiu	xi bi wu	RO	Sibiu County	45.800	24.150	134
+Silifke	xi li fu kai	TR	Mersin	36.378	33.934	133
+Innsbruck	xin s brukh	AT	Tyrol	47.263	11.395	132
+Zhalantun	Xinghua	CN	Inner Mongolia	48.009	122.737	132
+Zhalantun	Xinghua Jiedao	CN	Inner Mongolia	48.009	122.737	132
+Zhalantun	xing hua	CN	Inner Mongolia	48.009	122.737	132
+Zhalantun	xing hua jie dao	CN	Inner Mongolia	48.009	122.737	132
+São Félix do Xingu	Xingu	BR	Pará	-6.645	-51.995	132
+Isidro Casanova	xisi dor ka sa nowa	AR	Buenos Aires	-34.700	-58.587	132
+Novomoskovsk	xin mo si ke si ke	RU	Tula Oblast	54.011	38.291	131
+Zipaquirá	xi pa ji la	CO	Cundinamarca	5.022	-74.005	130
+Cedar Rapids	xi da la pi zi	US	Iowa	42.008	-91.644	130
+Charlottenburg	xia luo teng bao	DE	State of Berlin	52.517	13.283	129
+Chiang Mai	Xieng Mai	TH	Chiang Mai	18.790	98.985	127
+Jinfeng	Xiaogang	CN	Jiangxi	28.238	116.601	127
+Simi Valley	xi mi gu	US	California	34.269	-118.781	127
+Koganei	xiao jin jing	JP	Tokyo	35.700	139.511	126
+Xiazhen		CN	Shandong	34.802	117.112	126
+Xiazhen	Xiazhencun	CN	Shandong	34.802	117.112	126
+Niihama	xin ju bang	JP	Ehime	33.960	133.305	123
+Niihama	xin ju bang shi	JP	Ehime	33.960	133.305	123
+Niihama	xin ju bin shi	JP	Ehime	33.960	133.305	123
+Xiangcheng		CN	Yunnan	25.467	100.562	122
+Xiangcheng	Xiangyun	CN	Yunnan	25.467	100.562	122
+Xiangcheng	xiang cheng	CN	Yunnan	25.467	100.562	122
+Siracusa	xi la ku zha	IT	Sicily	37.075	15.287	122
+West Palm Beach	xi zong lu tan	US	Florida	26.715	-80.053	121
+Ikoma	xi koa ma	JP	Nara	34.683	135.700	121
+Independence	xin di phen den s	US	Missouri	39.091	-94.416	117
+Yakeshi	Xingong Jiedao	CN	Inner Mongolia	49.283	120.733	116
+Yakeshi	xi gui tu qi	CN	Inner Mongolia	49.283	120.733	116
+Yakeshi	xin gong jie dao	CN	Inner Mongolia	49.283	120.733	116
+San Tung Chung Hang	Xindongchongkeng	HK	Islands	22.279	113.943	116
+San Tung Chung Hang	xin dong yong keng	HK	Islands	22.279	113.943	116
+Otaru	xiao zun	JP	Hokkaido	43.189	141.002	115
+Otaru	xiao zun shi	JP	Hokkaido	43.189	141.002	115
+Xiva		UZ	Xorazm Region	41.386	60.364	115
+Lower Hutt	xia ha te	NZ	Wellington Region	-41.217	174.917	114
+Siirt	xi er te	TR	Siirt	37.929	41.941	114
+Budapest XIII. kerület	XIII. kerület	HU	Budapest	47.530	19.081	114
+Xigang		CN	Ningxia	38.553	106.348	112
+Xigang	xi gang	CN	Ningxia	38.553	106.348	112
+West Jordan	xi qiao dan	US	Utah	40.610	-111.939	112
+Novokuybyshevsk	xin gu bi xue fu si ke	RU	Samara Oblast	53.097	49.940	112
+Inglewood	xin keilwud	US	California	33.962	-118.353	112
+Seversk	xie wei er si ke	RU	Tomsk Oblast	56.601	84.886	110
+Komatsu	xiao song	JP	Ishikawa	36.403	136.451	109
+Komatsu	xiao song shi	JP	Ishikawa	36.403	136.451	109
+West Covina	xi ke wen na	US	California	34.069	-117.939	108
+Itaperuna	xi tapi ru na	BR	Rio de Janeiro	-21.205	-41.888	107
+Novotroitsk	xin te luo yi ci ke	RU	Orenburg Oblast	51.201	58.313	106
+Sydney	xi ni	CA	Nova Scotia	46.135	-60.183	106
+Xinghua		CN	Jiangsu	32.939	119.834	106
+Xinghua	Xinxing	CN	Jiangsu	32.939	119.834	106
+Inzai	xin si	JP	Chiba	35.835	140.164	105
+Hindaun	xin dao en	IN	Rajasthan	26.734	77.035	105
+Zhonghe	Xiushan Tujiazu Miaozu Zizhixian	CN	Chongqing	28.450	108.989	105
+Zhonghe	xiu shan tu jia zu miao zu zi zhi xian	CN	Chongqing	28.450	108.989	105
+Saijō	xi tiao	JP	Ehime	33.917	133.183	105
+Saijō	xi tiao shi	JP	Ehime	33.917	133.183	105
+Pulandian	Xinjin	CN	Liaoning	39.395	121.967	104
+Helsingborg	xi xing bao	SE	Skåne	56.047	12.694	104
+West Bromwich	xi bu lang	GB	England	52.519	-1.994	103
+West Bromwich	xi bu luo mi qi	GB	England	52.519	-1.994	103
+Hildesheim	xi er de si hai mu	DE	Lower Saxony	52.151	9.951	103
+Xincheng		CN	Xinjiang	41.715	82.932	103
+Xincheng	xin cheng	CN	Xinjiang	41.715	82.932	103
+Hillsboro	xi er si bo lei	US	Oregon	45.523	-122.990	102
+Shuifu	Xiangjiaba	CN	Yunnan	28.632	104.408	102
+Shuifu	xiang jia ba	CN	Yunnan	28.632	104.408	102
+Iida	xi da	JP	Nagano	35.520	137.821	102
+New Bedford	xin bei de fu de	US	Massachusetts	41.635	-70.927	101
+Xinzhai		CN	Shandong	36.400	118.617	100
+Xixiang		CN	Shaanxi	32.987	107.764	100
+Xixiang	Xixiang Xian	CN	Shaanxi	32.987	107.764	100
+Xixiang	xi xiang	CN	Shaanxi	32.987	107.764	100
+Xixiang	xi xiang xian	CN	Shaanxi	32.987	107.764	100
+Šiauliai	xi ao li ai	LT	Siauliai	55.933	23.317	99
+Xinle		CN	Hebei	38.349	114.685	99
+Xinle	xin le	CN	Hebei	38.349	114.685	99
+Xingcheng		CN	Liaoning	40.617	120.717	99
+Serov	xie luo fu	RU	Sverdlovsk Oblast	59.597	60.586	98
+Xinshi		CN	Hubei	31.047	113.141	98
+Xinshi	xin shi	CN	Hubei	31.047	113.141	98
+Silvassa	xi er wa sa	IN	Dadra and Nagar Haveli and Daman and Diu	20.274	72.997	98
+Xishan		CN	Hunan	27.667	113.500	98
+Xishan	xi shan	CN	Hunan	27.667	113.500	98
+Xinxing		CN	Gansu	34.776	105.322	97
+Xinxing	xin xing	CN	Gansu	34.776	105.322	97
+Xinxing	xin xing zhen	CN	Gansu	34.776	105.322	97
+Shibata	xin fa tian	JP	Niigata	37.950	139.333	96
+Shibata	xin fa tian shi	JP	Niigata	37.950	139.333	96
+Cipolletti	xi bo lie di	AR	Rio Negro	-38.934	-67.990	96
+Novopolotsk	xin bo luo ci ke	BY	Vitebsk	55.526	28.593	95
+Xiaoshan		CN	Zhejiang	30.167	120.259	95
+Xiaoshan	Xiaoshan Xian	CN	Zhejiang	30.167	120.259	95
+Xiaoshan	xiao shan	CN	Zhejiang	30.167	120.259	95
+Xiaoshan	xiao shan xian	CN	Zhejiang	30.167	120.259	95
+Xingguo		CN	Gansu	34.859	105.669	95
+Xingguo	xing guo	CN	Gansu	34.859	105.669	95
+Ximeicun		CN	Fujian	24.988	118.386	94
+Ximeicun	Xizhai	CN	Fujian	24.988	118.386	94
+Ximeicun	xi mei	CN	Fujian	24.988	118.386	94
+Ximeicun	xi mei cun	CN	Fujian	24.988	118.386	94
+Hesperia	xi si pi li ya	US	California	34.426	-117.301	93
+Xingren		CN	Guizhou	25.433	105.233	92
+Xihe		CN	Hubei	31.686	113.466	90
+Xihe	Xihe Zhen	CN	Hubei	31.686	113.466	90
+Xihe	xi he	CN	Hubei	31.686	113.466	90
+Xihe	xi he zhen	CN	Hubei	31.686	113.466	90
+New Plymouth	xin pu li mao si	NZ	Taranaki Region	-39.067	174.083	90
+Xiazhuang		CN	Shandong	36.449	119.836	89
+Gyōda	xing tian	JP	Saitama	36.141	139.460	86
+Gyōda	xing tian shi	JP	Saitama	36.141	139.460	86
+Novi Pazar	xin pa zha er	RS	Central Serbia	43.137	20.512	86
+Hingoli	xin ge li	IN	Maharashtra	19.715	77.142	85
+Hingoli	xing ge ao li	IN	Maharashtra	19.715	77.142	85
+Nowy Sącz	xin song qi	PL	Lesser Poland	49.622	20.697	84
+Xiannü		CN	Jiangsu	32.428	119.560	84
+Xiannü	Xiannue	CN	Jiangsu	32.428	119.560	84
+Xiannü	Xiannumiao	CN	Jiangsu	32.428	119.560	84
+Xiannü	xian nu	CN	Jiangsu	32.428	119.560	84
+Hilversum	xi er fu se mu	NL	North Holland	52.223	5.176	84
+Xindian		CN	Shandong	36.797	118.294	83
+Xiugu		CN	Jiangxi	27.911	116.776	81
+Xiugu	Xiugu Zhen	CN	Jiangxi	27.911	116.776	81
+Xiugu	xiu gu	CN	Jiangxi	27.911	116.776	81
+Xiugu	xiu gu zhen	CN	Jiangxi	27.911	116.776	81
+Neumünster	xin ming si te	DE	Schleswig-Holstein	54.074	9.985	80
+Xichang		CN	Guangxi	21.633	108.950	80
+Xigazê		CN	Tibet	29.250	88.883	80
+New Rochelle	xin luo xie er	US	New York	40.911	-73.782	80
+Xiongzhou		CN	Guangdong	25.117	114.300	79
+Xiongzhou	xiong zhou	CN	Guangdong	25.117	114.300	79
+New Westminster	xin wei si min si te	CA	British Columbia	49.207	-122.911	79
+New Westminster	xin xi min	CA	British Columbia	49.207	-122.911	79
+Xinzhou		CN	Hubei	30.867	114.800	79
+Chiang Rai	Xieng Rai	TH	Chiang Rai	19.909	99.832	79
+Kashiba	xiang zhi	JP	Nara	34.535	135.709	78
+Kashiba	xiang zhi shi	JP	Nara	34.535	135.709	78
+Xixiang		CN	Guangdong	22.593	113.889	78
+Xixiang	Xixiang Jiedao	CN	Guangdong	22.593	113.889	78
+Xixiang	xi xiang	CN	Guangdong	22.593	113.889	78
+Xixiang	xi xiang jie dao	CN	Guangdong	22.593	113.889	78
+Inowrocław	xi nxw rxtswaf	PL	Kujawsko-Pomorskie	52.799	18.264	78
+Siedlce	xie de er cai	PL	Mazovia	52.168	22.290	77
+Shirpur	xi er bu er	IN	Maharashtra	21.348	74.880	77
+Qingquan	Xishui	CN	Hubei	30.451	115.256	76
+Qingquan	Xishui Xian	CN	Hubei	30.451	115.256	76
+Qingquan	xi shui xian	CN	Hubei	30.451	115.256	76
+Shangmei	Xinhua	CN	Hunan	27.743	111.296	75
+Xinying		TW	Taiwan	23.307	120.311	75
+Xinying	Xinying District	TW	Taiwan	23.307	120.311	75
+Xinying	xin ying	TW	Taiwan	23.307	120.311	75
+Xinying	xin ying qu	TW	Taiwan	23.307	120.311	75
+Katori-shi	xiang qu	JP	Chiba	35.898	140.499	74
+Katori-shi	xiang qu shi	JP	Chiba	35.898	140.499	74
+Xianshuigu		CN	Tianjin	38.985	117.383	74
+Xianshuigu	Xianshuigu Zhen	CN	Tianjin	38.985	117.383	74
+Xianshuigu	xian shui gu	CN	Tianjin	38.985	117.383	74
+Xianshuigu	xian shui gu zhen	CN	Tianjin	38.985	117.383	74
+Inuyama	xinu ya ma	JP	Aichi	35.380	136.943	74
+Huayuan	Xiongshi	CN	Jiangxi	28.286	117.207	74
+Sihanoukville	xi ha nu ke shi	KH	Preah Sihanouk	10.609	103.530	73
+New Britain	xin bu lie dian	US	Connecticut	41.661	-72.780	73
+Wusu	Xihu	CN	Xinjiang	44.431	84.676	73
+Xinzhi		CN	Shanxi	36.499	111.705	72
+Sobradinho	xiao lou zhen	BR	Federal District	-15.647	-47.793	72
+Sheopur	xie ao bu er	IN	Madhya Pradesh	25.665	76.696	72
+Xiuyan		CN	Liaoning	40.293	123.274	72
+Xiuyan	xiu yan	CN	Liaoning	40.293	123.274	72
+Yukuhashi	xing qiao	JP	Fukuoka	33.729	130.983	71
+Yukuhashi	xing qiao shi	JP	Fukuoka	33.729	130.983	71
+Hala	xin de sheng ha la cheng xiang	PK	Sindh	25.815	68.422	71
+New Braunfels	xin bu lang fei er si	US	Texas	29.703	-98.124	71
+Shiguai	Xiguit Kuangqu	CN	Inner Mongolia	40.706	110.286	70
+Haining	Xiashi	CN	Zhejiang	30.536	120.686	70
+Haining	Xiashi Jiedao	CN	Zhejiang	30.536	120.686	70
+Haining	xia shi	CN	Zhejiang	30.536	120.686	70
+Haining	xia shi jie dao	CN	Zhejiang	30.536	120.686	70
+Xinhe		CN	Shandong	36.925	119.593	70
+Xinhe	xin he	CN	Shandong	36.925	119.593	70
+Xininglu		CN	Xinjiang	44.340	84.904	69
+Xininglu	xi ning lu	CN	Xinjiang	44.340	84.904	69
+Xiaoshi		CN	Liaoning	41.297	124.121	69
+Xiaoshi	Xiaoshi Zhen	CN	Liaoning	41.297	124.121	69
+Xiaoshi	xiao shi	CN	Liaoning	41.297	124.121	69
+Xiaoshi	xiao shi zhen	CN	Liaoning	41.297	124.121	69
+Itō	xi to	JP	Shizuoka	34.967	139.083	69
+Ina	xin a	JP	Nagano	35.828	137.954	68
+Neubrandenburg	xin bo lan deng bao	DE	Mecklenburg-Vorpommern	53.557	13.261	68
+Ixtapa-Zihuatanejo	xi wa ta nei huo	MX	Guerrero	17.643	-101.552	67
+Xinzhou		CN	Hainan	19.714	109.311	67
+Xinzhou	Xinzhou Zhen	CN	Hainan	19.714	109.311	67
+Xinzhou	xin zhou	CN	Hainan	19.714	109.311	67
+Xinzhou	xin zhou zhen	CN	Hainan	19.714	109.311	67
+Wacheng Neighborhood	Xihua	CN	Henan	33.783	114.517	67
+Neuwied	xin wei de	DE	Rheinland-Pfalz	50.434	7.471	67
+Xiaolingwei		CN	Jiangsu	32.032	118.854	66
+Xiaolingwei	Xiaolingwei Jiedao	CN	Jiangsu	32.032	118.854	66
+Xiaolingwei	xiao ling wei	CN	Jiangsu	32.032	118.854	66
+Xiaolingwei	xiao ling wei jie dao	CN	Jiangsu	32.032	118.854	66
+Silvan	xi er wan	TR	Diyarbakır Province	38.137	41.008	66
+Niitsu-honchō	xin jin ben ding	JP	Niigata	37.800	139.122	66
+Niitsu-honchō	xin jin shi	JP	Niigata	37.800	139.122	66
+Xiangcheng		CN	Henan	33.854	113.487	66
+Xiangcheng	Xiangcheng Chengguanzhen	CN	Henan	33.854	113.487	66
+Xiangcheng	xiang cheng	CN	Henan	33.854	113.487	66
+Xiangcheng	xiang cheng cheng guan zhen	CN	Henan	33.854	113.487	66
+Dancheng	Xincheng	CN	Henan	33.644	115.182	65
+Dancheng	xin cheng	CN	Henan	33.644	115.182	65
+Sinnar	xi na er	IN	Maharashtra	19.845	73.999	65
+Cheyenne	xia yan	US	Wyoming	41.140	-104.820	65
+Sodegaura	xiuke pu	JP	Chiba	35.414	140.021	65
+West Des Moines	xi de mei yin	US	Iowa	41.577	-93.711	64
+Shimodate	xia guan shi	JP	Ibaraki	36.300	139.983	64
+Xiazhuang		CN	Shandong	34.916	118.639	63
+Sirsi	xi er xi	IN	Karnataka	14.621	74.836	63
+Semporna	xian ben na	MY	Sabah	4.482	118.611	63
+Sopron	xiao pu lang	HU	Győr-Moson-Sopron	47.685	16.590	62
+Xiangzhou		CN	Shandong	36.164	119.419	62
+Xinye		CN	Henan	32.529	112.365	62
+Xinye	xin ye	CN	Henan	32.529	112.365	62
+Xianju		CN	Zhejiang	28.855	120.732	62
+Xianju	xian ju	CN	Zhejiang	28.855	120.732	62
+Sindelfingen	xin de er fen gen	DE	Baden-Wurttemberg	48.700	9.017	61
+Xifeng		CN	Liaoning	42.737	124.722	61
+Kampong Sidam	xi tang	MY	Kedah	5.533	100.567	61
+Xiema		CN	Chongqing	29.774	106.369	61
+Xiema	Xiema Zhen	CN	Chongqing	29.774	106.369	61
+Xiema	Xiemachang	CN	Chongqing	29.774	106.369	61
+Xiema	xie ma	CN	Chongqing	29.774	106.369	61
+Xiema	xie ma zhen	CN	Chongqing	29.774	106.369	61
+Aisai	xi si	JP	Aichi	35.163	136.732	61
+Xixiang		CN	Henan	35.163	112.865	61
+Hereford	xi fu	GB	England	52.057	-2.715	60
+Świdnica	xi wei de ni cha	PL	Lower Silesia	50.844	16.489	60
+Shimotsuke	xia ye	JP	Tochigi	36.413	139.866	60
+Shimotsuke	xia ye shi	JP	Tochigi	36.413	139.866	60
+Piekary Śląskie	xi long si ke de qu pei ka lei	PL	Silesia	50.380	18.927	60
+Ogōri	xiao jun	JP	Fukuoka	33.387	130.549	59
+Eastvale	xi swa rl	US	California	33.964	-117.564	59
+Xiaoweizhai		CN	Guizhou	26.190	107.513	59
+Sayama	xia shan	JP	Osaka	34.517	135.563	58
+Xinglongshan		CN	Jilin	43.956	125.466	58
+Sillod	xi luo de	IN	Maharashtra	20.303	75.653	58
+Invercargill	xin wexr kharkill	NZ	Southland	-46.400	168.350	58
+Siu Lek Yuen	Xiaoliyuan	HK	Sha Tin	22.382	114.213	57
+Siu Lek Yuen	xiao li yuan	HK	Sha Tin	22.382	114.213	57
+Wenxing	Xiangyin	CN	Hunan	28.682	112.879	57
+Wenxing	Xiangyin Xian	CN	Hunan	28.682	112.879	57
+Wenxing	xiang yin xian	CN	Hunan	28.682	112.879	57
+New Brunswick	xin bu lang si wei ke	US	New Jersey	40.486	-74.452	57
+Mukō	xiang ri	JP	Kyoto	34.965	135.704	57
+Hilden	xi er deng	DE	North Rhine-Westphalia	51.168	6.931	57
+Changleng	Xinjian	CN	Jiangxi	28.700	115.817	56
+Gongyi	Xiaoyi	CN	Henan	34.755	113.011	56
+Kudamatsu	xia song	JP	Yamaguchi	34.010	131.866	56
+Świętochłowice	xi wei tuo he luo wei cai	PL	Silesia	50.296	18.917	56
+Nuevo Casas Grandes	xin da ka sa si	MX	Chihuahua	30.416	-107.912	56
+Xinqing		CN	Heilongjiang	48.287	129.523	55
+Xinqing	xin qing	CN	Heilongjiang	48.287	129.523	55
+Satte	xing shou	JP	Saitama	36.073	139.726	55
+West Haven	xi hei wen	US	Connecticut	41.271	-72.947	55
+Sihor	xi huo er	IN	Gujarat	21.711	71.962	55
+Sau Mau Ping	Xiumaoping	HK	Kwun Tong District	22.320	114.235	54
+Sau Mau Ping	xiu mao ping	HK	Kwun Tong District	22.320	114.235	54
+Xihu		TW	Taiwan	23.957	120.479	54
+Xihu	xi hu	TW	Taiwan	23.957	120.479	54
+Xiazhuang		CN	Yunnan	25.400	100.833	54
+Port Shepstone	xie pu si dui gang	ZA	KwaZulu-Natal	-30.741	30.455	53
+West Sacramento	xi sa ke la men tuo	US	California	38.580	-121.530	53
+Xingqiao		CN	Zhejiang	30.399	120.252	52
+Xingqiao	Xingqiao Jiedao	CN	Zhejiang	30.399	120.252	52
+Xingqiao	Xingqiao Zhen	CN	Zhejiang	30.399	120.252	52
+Xingqiao	xing qiao	CN	Zhejiang	30.399	120.252	52
+Xingqiao	xing qiao jie dao	CN	Zhejiang	30.399	120.252	52
+Xingqiao	xing qiao zhen	CN	Zhejiang	30.399	120.252	52
+Neu-Ulm	xin wu er mu	DE	Bavaria	48.393	10.011	51
+Châlons-en-Champagne	xiang bin sha long	FR	Grand Est	48.954	4.367	51
+Sidlaghatta	xi de la jia te ta	IN	Karnataka	13.389	77.864	51
+Skien	xi en	NO	Telemark	59.210	9.609	51
+Xinglou		CN	Jiangsu	34.567	117.828	50
+Xinhe		CN	Jiangsu	34.186	117.988	49
+Xianfeng		CN	Chongqing	29.210	106.300	49
+Xinguara		BR	Pará	-7.098	-49.944	45
+Xique-Xique		BR	Bahia	-10.823	-42.728	45
+Xindian		CN	Jiangsu	34.143	118.335	44
+Xinglong		CN	Chongqing	30.657	109.446	41
+Xili		CN	Guangdong	22.588	113.948	41
+Xicotepec de Juárez		MX	Puebla	20.276	-97.961	40
+Xilinji		CN	Heilongjiang	52.991	123.235	39
+Xihu		CN	Chongqing	29.100	106.395	38
+Xinxing		CN	Shandong	36.049	119.541	38
+Xiluo		TW	Taiwan	23.799	120.463	37
+Xianlong		CN	Chongqing	29.151	105.784	37
+Xinmiao		CN	Chongqing	29.655	107.050	34
+Xintian		CN	Chongqing	30.699	108.402	34
+Xiongjia		CN	Chongqing	30.902	108.434	33
+Xiasi		CN	Sichuan	32.290	105.513	32
+Xiagezhuang		CN	Shandong	36.693	120.435	31
+Xingyi		CN	Chongqing	29.956	107.816	31
+Xingang		TW	Taiwan	23.557	120.346	31
+Xirivella		ES	Valencia	39.466	-0.426	30
+Xihu		CN	Shandong	35.449	119.236	30
+Xichuan		CN	Gansu	35.031	106.063	29
+Xindian		CN	Yunnan	25.281	101.558	29
+Xizhou		TW	Taiwan	24.277	120.689	29
+Xinmin		CN	Chongqing	30.398	107.389	28
+Xinsheng		CN	Chongqing	30.844	107.724	28
+Xiaodu		CN	Chongqing	29.962	105.887	27
+Xiaomian		CN	Chongqing	30.123	106.534	27
+Xialu		CN	Chongqing	29.942	108.084	26
+Xituo		CN	Chongqing	30.408	108.217	26
+Xiasi		CN	Guizhou	26.517	107.783	25
+Xianglong		CN	Chongqing	30.261	106.576	25
+Xiyu		CN	Gansu	34.052	105.304	24
+Xingdaohu		CN	Guangxi	21.715	109.132	24
+Xingfeng		CN	Gansu	34.861	105.838	24
+Xilembene		MZ	Gaza Province	-24.689	33.258	24
+Xinlin		CN	Heilongjiang	51.667	124.400	24
+Xiaying		CN	Shandong	37.042	119.477	23
+Xiejiawan		CN	Gansu	34.812	105.171	22
+Xinmin		CN	Chongqing	30.903	109.467	22
+Xinshi		CN	Chongqing	29.960	107.104	22
+Xinyingpan		CN	Yunnan	27.168	100.920	21
+Xincheng		CN	Gansu	34.674	103.587	21
+Xinglong		CN	Chongqing	29.169	107.006	20
+Xinglong		CN	Chongqing	29.889	106.706	20
+Xinglong		CN	Gansu	34.038	105.344	20
+Xitole		GW	Bafatá	11.733	-14.817	19
+Xico		MX	Veracruz	19.422	-97.008	19
+Xintian		CN	Chongqing	29.196	108.270	18
+Xiaochuan		CN	Gansu	33.681	105.562	18
+Xiaba		CN	Chongqing	29.117	106.510	17
+Xiulin		TW	Taiwan	24.120	121.626	17
+Xiangshui		CN	Chongqing	30.655	108.193	17
+Xigaoshan		CN	Gansu	33.735	105.388	17
+Xiaojia		CN	Chongqing	30.288	106.470	16
+Xinhua		CN	Yunnan	24.753	98.483	16
+Xiaochangshan		CN	Liaoning	39.236	122.724	16
+Xinsheng		CN	Chongqing	29.957	105.751	16
+Xiping		CN	Gansu	34.606	105.115	15
+Xiabao		CN	Chongqing	31.575	109.521	14
+Xiuqi		CN	Chongqing	31.877	108.782	14
+Xinsheng		CN	Chongqing	29.105	106.633	14
+Xiannüshan		CN	Chongqing	29.422	107.761	14
+Xiannüshan	Xiannueshan	CN	Chongqing	29.422	107.761	14
+Xikhusese		ZA	Mpumalanga	-24.602	31.135	13
+Xihai		CN	Qinghai	36.875	100.961	13
+Xikou		CN	Chongqing	28.601	108.919	13
+Xihe		CN	Chongqing	29.574	105.923	13
+Xicohtzinco		MX	Tlaxcala	19.174	-98.234	12
+Xinglong		CN	Chongqing	29.258	109.037	12
+Xinavane		MZ	Maputo Province	-25.160	32.800	12
+Xinzhai		CN	Gansu	33.644	104.684	11
+Xiaohe		CN	Chongqing	28.659	108.637	11
+Xincheng		CN	Gansu	34.856	106.221	10
+Xinghua		CN	Gansu	34.080	104.584	10
+Xinzo de Limia		ES	Galicia	42.063	-7.725	10
+Xicoténcatl		MX	Tamaulipas	22.998	-98.941	10
+Xiaoxi		CN	Chongqing	28.380	108.911	9
+Xiaozhou		CN	Chongqing	30.910	108.513	9
+Xiabaishi		CN	Fujian	26.815	119.679	8
+Xindian		CN	Fujian	24.610	118.241	8
+Xianyi		CN	Chongqing	31.689	108.654	7
+Xinwucun		CN	Guangdong	22.570	113.967	7
+Xiaoliang		CN	Gansu	33.759	105.086	7
+Xihai Town		CN	Qinghai	36.955	100.900	7
+Xinhua		CN	Chongqing	29.324	108.604	7
+Xiaochang		CN	Chongqing	29.343	108.512	7
+Xixona		ES	Valencia	38.541	-0.503	7
+Xinchengzi		CN	Gansu	34.017	104.442	7
+Xiaolin		CN	Chongqing	29.788	105.852	7
+Xinxiang		CN	Chongqing	30.500	108.273	7
+Xiaonanhai		CN	Chongqing	29.661	108.763	7
+Xilitla		MX	San Luis Potosí	21.387	-98.990	7
+Xiasha		CN	Guangdong	22.654	113.817	6
+Xikou		CN	Chongqing	30.610	108.339	6
+Xitangtuo		CN	Tianjin	39.322	117.488	6
+Xiditou		CN	Tianjin	39.254	117.348	5
+Xinzhuang		CN	Tianjin	39.025	117.344	5
+Xiaodian		CN	Tianjin	39.254	117.227	5
+Xipo		CN	Gansu	33.848	106.430	5
+Xiahu		CN	Fujian	26.611	119.948	5
+Xibing		CN	Fujian	26.981	119.725	5
+Xiwule		CN	Xinjiang	36.982	81.365	4
+Xintian		CN	Guangdong	22.558	113.940	4
+Xıllı		AZ	Neftçala	39.430	49.102	4
+Xiaodongzhuang		CN	Tianjin	39.060	117.415	4
+Xinan		CN	Fujian	26.720	119.856	4
+Xiacang		CN	Tianjin	39.786	117.417	4
+Xixin		CN	Chongqing	29.919	108.395	4
+Xianlong		CN	Gansu	33.814	106.245	3
+Xinle		CN	Chongqing	29.927	108.468	3
+Xin’an		CN	Guangdong	22.573	113.916	3
+Xitlama		MX	Puebla	18.303	-97.017	3
+Xiling		CN	Fujian	26.814	119.047	3
+Xiyan		CN	Hunan	26.616	110.474	3
+Xicang		CN	Gansu	34.569	102.563	3
+Xianxi		CN	Hunan	26.335	109.643	3
+Xindian		CN	Fujian	26.122	119.302	3
+Xiropótamos		GR	East Macedonia and Thrace	41.192	24.104	3
+Xikou Village		TW	Fujian	24.443	118.236	3
+Xinzhan		CN	Guizhou	28.388	106.857	2
+Xiasha		CN	Guangdong	22.529	114.021	2
+Xiniás		GR	Central Greece	39.042	22.314	2
+Xixi		CN	Hunan	27.694	110.953	2
+Xiaoshajiang		CN	Hunan	27.521	110.748	2
+Xiancun		CN	Fujian	26.939	119.360	2
+Xinli		CN	Tianjin	39.085	117.336	2
+Xinghua		CN	Gansu	33.862	106.362	2
+Xinkaikou		CN	Tianjin	39.679	117.190	2
+Xiquila		MX	Hidalgo	21.079	-98.443	2
+Xinzhou		CN	Guangdong	22.524	114.048	2
+Xiangyun		CN	Fujian	24.971	118.160	2
+Xiawuqi		CN	Tianjin	39.614	117.053	2
+Xichú		MX	Guanajuato	21.299	-100.058	2
+Xiliguantun		CN	Shandong	37.078	115.941	2
+Xialiang		CN	Sichuan	32.077	106.772	2
+Xiaohenglong		CN	Hunan	27.605	110.517	2
+Xicoténcatl		MX	Tabasco	17.517	-92.704	1
+Xishan		CN	Guizhou	25.685	108.964	1
+Xilocuautla		MX	Puebla	20.139	-98.023	1
+Xiajiang		CN	Guizhou	25.756	108.692	1
+Xiloxochico de Rafael Ávila Camacho		MX	Puebla	20.046	-97.491	1
+Xiantan		CN	Sichuan	28.819	106.193	1
+Xiaolongmen		CN	Hunan	27.802	110.161	1
+Xianrenwan		CN	Hunan	27.754	110.330	1
+Xiteje de Zapata		MX	Hidalgo	20.099	-99.381	1
+Xiuxi		CN	Hunan	27.977	110.295	1
+Xirokámbion		GR	Peloponnese	36.959	22.452	1
+Xixingo de los Reyes		MX	Puebla	17.894	-98.406	1
+Xinó Neró		GR	West Macedonia	40.690	21.623	1
+Xilita		MX	Puebla	19.921	-97.585	1
+Xilotepec (Jilotepec Chiquito)		MX	Guerrero	17.405	-98.552	1
+Xirókampos		GR	South Aegean	37.111	26.867	1
+Xingongcun		CN	Fujian	25.380	116.155	1
+Xilokériza		GR	Peloponnese	37.882	22.942	1
+Xitopontla		MX	Guerrero	17.712	-98.843	1
+Xilocintla		MX	Guerrero	18.169	-99.384	1
+Xiaojiangkou		CN	Hunan	27.880	110.447	1
+Xilitla		MX	Hidalgo	21.071	-98.807	1
+Xifianí		GR	Central Macedonia	40.930	22.081	1
+Xiquila		MX	Veracruz	18.710	-97.194	1
+Xitzo		MX	Hidalgo	20.372	-98.946	1
+Xiujtempa		MX	Veracruz	18.525	-97.058	1
+Xin’anzhen		CN	Tianjin	39.752	117.533	1
+Xiloxuchicán		MX	Guerrero	17.473	-99.158	1
+Xilomichi		MX	Veracruz	19.134	-97.140	1
+Xicotlán		MX	Puebla	18.059	-98.525	1
+Xinglong		CN	Guizhou	26.907	109.445	1
+Xiaoping		CN	Hunan	27.364	109.711	1
+Xiteje de la Reforma		MX	Hidalgo	20.143	-99.485	1
+Xiquila		MX	Veracruz	18.955	-97.195	1
+Xilópolis		GR	Central Macedonia	40.927	23.179	1
+Xinonéri		GR	Thessaly	39.318	21.860	1
+Xironomí		GR	Central Greece	38.249	23.074	1
+Xibtla		MX	Veracruz	18.675	-97.073	1
+Xiloxúchitl		MX	Veracruz	21.346	-98.271	1
+Xirochóri		GR	Central Macedonia	40.803	22.779	1
+Xirókambos		GR	Crete	35.206	25.701	1
+Xi Ail		CN	Jilin	44.900	122.800	0
+Xi Xian		CN	Henan	32.348	114.745	0
+Xia Boingor		CN	Qinghai	32.800	99.700	0
+Xia Dawo		CN	Qinghai	35.004	99.260	0
+Xia Zanggor		CN	Qinghai	34.068	100.699	0
+Xiaba		CN	Fujian	24.880	116.037	0
+Xiaba		CN	Fujian	25.928	118.689	0
+Xiabao		CN	Zhejiang	29.689	119.489	0
+Xiabaoping		CN	Hubei	31.033	111.160	0
+Xiabeisi		CN	Henan	33.028	113.567	0
+Xiabuji		CN	Jiangxi	28.309	116.382	0
+Xiacaoqiao		CN	Zhejiang	29.184	118.839	0
+Xiache		CN	Guangdong	24.653	115.116	0
+Xiache		CN	Jiangsu	34.350	119.317	0
+Xiachen		CN	Zhejiang	28.589	121.450	0
+Xiachen		CN	Zhejiang	29.410	119.690	0
+Xiacheng		CN	Gansu	34.996	103.803	0
+Xiachengli		CN	Zhejiang	29.373	120.454	0
+Xiachengzi		CN	Heilongjiang	44.686	130.451	0
+Xiachu		CN	Shandong	37.033	121.608	0
+Xiachuan		CN	Guangdong	21.651	112.581	0
+Xiacun		CN	Jiangxi	27.923	114.949	0
+Xiadahe		CN	Liaoning	40.998	123.275	0
+Xiadang		CN	Fujian	27.408	119.305	0
+Xiadao		CN	Fujian	26.575	118.269	0
+Xiadian		CN	Hubei	31.417	114.294	0
+Xiadian		CN	Shandong	37.189	120.377	0
+Xiadingjia		CN	Shandong	37.538	120.495	0
+Xiadong		CN	Guangdong	21.733	111.110	0
+Xiadong		CN	Hunan	26.774	113.531	0
+Xiadu		CN	Anhui	30.924	118.778	0
+Xiadu		CN	Fujian	24.819	116.463	0
+Xiafan		CN	Jiangxi	29.767	115.542	0
+Xiafang		CN	Fujian	26.572	116.934	0
+Xiagang		CN	Jiangsu	31.897	120.210	0
+Xiage		CN	Fujian	23.994	117.011	0
+Xiage		CN	Zhejiang	28.860	120.846	0
+Xiagong		CN	Fujian	26.384	119.795	0
+Xiagongma		CN	Qinghai	33.796	100.168	0
+Xiaguan		CN	Zhejiang	29.844	121.031	0
+Xiagulei		CN	Qinghai	35.653	102.646	0
+Xiaguo		CN	Guangdong	21.639	110.632	0
+Xiahan		CN	Shanxi	39.725	113.614	0
+Xiahe		CN	Fujian	24.016	117.273	0
+Xiahe		CN	Hebei	38.699	114.746	0
+Xiaheqing		CN	Gansu	39.567	98.967	0
+Xiahong		CN	Zhejiang	27.515	119.869	0
+Xiahuayuan		CN	Hebei	40.501	115.281	0
+Xiaji		CN	Shaanxi	34.726	109.507	0
+Xiajiashan		CN	Guangdong	23.246	116.250	0
+Xiajin		CN	Shandong	36.959	116.000	0
+Xiakeng		CN	Anhui	29.959	118.663	0
+Xiakou		CN	Hubei	31.121	110.780	0
+Xiakou		CN	Zhejiang	29.144	118.987	0
+Xiakouyi		CN	Shaanxi	33.211	106.408	0
+Xialaba		CN	Shanxi	39.592	112.657	0
+Xialaxiu		CN	Qinghai	32.667	96.611	0
+Xiali		CN	Henan	33.531	113.212	0
+Xialiao		CN	Zhejiang	28.218	120.688	0
+Xialu		CN	Zhejiang	30.066	120.356	0
+Xiamao		CN	Fujian	26.576	117.666	0
+Xiamao		CN	Guangdong	23.419	112.660	0
+Xiamayu		CN	Shanxi	39.396	113.108	0
+Xiamazhuang		CN	Jiangsu	32.532	120.948	0
+Xiamei		CN	Fujian	24.939	118.479	0
+Xiamengxiang		CN	Sichuan	31.607	103.213	0
+Xiamiangao		CN	Shanxi	39.498	112.512	0
+Xiamiao		CN	Shaanxi	34.576	109.771	0
+Xiamujiao		CN	Shanxi	39.464	112.080	0
+Xianan		CN	Fujian	26.267	116.659	0
+Xianbao		CN	Anhui	31.275	118.529	0
+Xiancheng		CN	Guangdong	23.237	116.317	0
+Xianchiyu		CN	Hunan	29.464	110.471	0
+Xiancun		CN	Anhui	30.137	118.015	0
+Xiandu		CN	Fujian	25.023	117.648	0
+Xianfeng		CN	Jiangsu	32.010	120.979	0
+Xiangang		CN	Guangdong	22.284	112.533	0
+Xiangang		CN	Guangdong	23.044	112.668	0
+Xiangba		CN	Hubei	31.707	109.923	0
+Xiangbai		CN	Heilongjiang	46.937	126.623	0
+Xiangcheng		CN	Henan	33.447	114.896	0
+Xiangcheng		CN	Hubei	31.937	111.918	0
+Xiangcheng		CN	Jiangxi	28.199	115.162	0
+Xiangcunxiang		CN	Shaanxi	35.007	109.586	0
+Xiangdian		CN	Fujian	25.444	116.210	0
+Xiangdong		CN	Fujian	24.924	116.327	0
+Xiangdong		CN	Jiangxi	27.652	113.724	0
+Xiangdu		CN	Hebei	37.070	114.500	0
+Xiangfang		CN	Heilongjiang	45.712	126.660	0
+Xiangfeng		CN	Hubei	29.508	109.403	0
+Xiangfu		CN	Heilongjiang	47.276	126.782	0
+Xiangfu		CN	Jiangxi	28.475	115.430	0
+Xiangfu		CN	Zhejiang	30.330	120.099	0
+Xianggui		CN	Guangdong	24.079	113.761	0
+Xianghai		CN	Jilin	45.033	122.350	0
+Xianghe		CN	Hebei	39.758	116.999	0
+Xianghe		CN	Henan	33.109	113.425	0
+Xianghu		CN	Fujian	25.421	117.629	0
+Xianghu		CN	Jiangxi	25.800	116.000	0
+Xianghu		CN	Jiangxi	29.325	117.316	0
+Xianghua		CN	Fujian	25.188	117.735	0
+Xianghuaqiao		CN	Shanghai	31.175	121.117	0
+Xiangjia		CN	Qinghai	35.939	97.929	0
+Xiangjiang		CN	Hunan	25.069	111.819	0
+Xiangjiazhai		CN	Hunan	29.207	110.005	0
+Xiangkou		CN	Chongqing	29.328	107.764	0
+Xianglan		CN	Heilongjiang	46.649	129.750	0
+Xiangling		CN	Shanxi	36.027	111.400	0
+Xiangmiao		CN	Shaanxi	34.993	108.226	0
+Xiangong		CN	Shaanxi	34.527	107.068	0
+Xiangping		CN	Guangdong	24.589	112.124	0
+Xiangqian		CN	Fujian	25.942	119.386	0
+Xiangqiao		CN	Hubei	30.335	115.753	0
+Xiangqiao		CN	Shaanxi	34.615	109.366	0
+Xiangquan		CN	Anhui	31.871	118.318	0
+Xiangride		CN	Qinghai	35.993	97.886	0
+Xiangrong		CN	Heilongjiang	47.512	126.814	0
+Xiangrong		CN	Liaoning	40.141	123.117	0
+Xiangshan		CN	Anhui	31.661	118.587	0
+Xiangshan		CN	Beijing	39.993	116.201	0
+Xiangshan		CN	Guangxi	25.263	110.276	0
+Xiangshan		CN	Jiangsu	31.232	120.398	0
+Xiangshan		CN	Jiangsu	32.194	119.529	0
+Xiangshan		CN	Jiangxi	24.939	115.809	0
+Xiangshan		CN	Jiangxi	27.557	116.030	0
+Xiangshan		CN	Jiangxi	28.953	115.981	0
+Xiangshi		CN	Hunan	29.517	110.837	0
+Xiangshui		CN	Guangdong	23.269	114.219	0
+Xiangshui		CN	Hainan	18.593	109.612	0
+Xiangshui		CN	Ningxia	35.477	106.331	0
+Xiangshui		CN	Shaanxi	32.942	107.080	0
+Xiangshuitang		CN	Jiangxi	29.475	116.550	0
+Xiangshun		CN	Heilongjiang	46.065	129.125	0
+Xiangtang		CN	Jiangxi	28.426	115.963	0
+Xiangtang		CN	Liaoning	40.833	122.769	0
+Xiangtun		CN	Jiangxi	29.008	117.540	0
+Xiangxi		CN	Fujian	25.560	118.697	0
+Xiangxi		CN	Jiangxi	29.241	116.548	0
+Xiangxi		CN	Zhejiang	29.287	119.532	0
+Xiangxing		CN	Jiangxi	27.130	114.226	0
+Xiangyang		CN	Anhui	30.896	118.867	0
+Xiangyang		CN	Beijing	39.742	115.957	0
+Xiangyang		CN	Heilongjiang	44.621	127.422	0
+Xiangyang		CN	Heilongjiang	45.753	126.923	0
+Xiangyang		CN	Heilongjiang	46.806	130.357	0
+Xiangyang		CN	Heilongjiang	47.340	130.286	0
+Xiangyang		CN	Heilongjiang	49.181	129.757	0
+Xiangyang		CN	Jiangsu	31.872	121.788	0
+Xiangyang		CN	Shandong	37.532	121.394	0
+Xiangyang		CN	Yunnan	26.760	103.254	0
+Xiangyang		CN	Zhejiang	28.034	120.929	0
+Xiangyanghu		CN	Hubei	29.906	114.164	0
+Xiangyanglou		CN	Tianjin	39.135	117.241	0
+Xiangyanglu		CN	Tianjin	39.135	117.125	0
+Xiangyangpu		CN	Shanxi	39.607	112.351	0
+Xiangying		CN	Beijing	40.568	116.147	0
+Xiangzhou		CN	Guangxi	23.975	109.701	0
+Xiangzhu		CN	Zhejiang	28.990	120.082	0
+Xiangzikou		CN	Hunan	28.103	111.954	0
+Xianhe		CN	Hubei	32.237	109.903	0
+Xianjia		CN	Fujian	25.263	118.213	0
+Xianjie		CN	Yunnan	24.858	102.422	0
+Xianju		CN	Hubei	31.400	112.034	0
+Xianliang		CN	Zhejiang	27.652	119.224	0
+Xianlin		CN	Zhejiang	30.226	119.981	0
+Xiannü		CN	Hubei	30.527	111.740	0
+Xiannü	Xiannue	CN	Hubei	30.527	111.740	0
+Xiannüshan		CN	Hubei	30.643	113.829	0
+Xiannüshan	Xiannueshan	CN	Hubei	30.643	113.829	0
+Xianpudong		CN	Jilin	42.450	129.403	0
+Xianqiao		CN	Guangdong	23.497	116.348	0
+Xianqiao		CN	Zhejiang	29.150	119.694	0
+Xianren		CN	Hunan	28.619	109.745	0
+Xianren		CN	Zhejiang	27.589	119.753	0
+Xianrendu		CN	Hubei	32.257	111.714	0
+Xianrenqiao		CN	Jilin	42.172	127.232	0
+Xianshui		CN	Sichuan	30.991	101.127	0
+Xiantai		CN	Henan	33.530	113.451	0
+Xiantaiba		CN	Shaanxi	33.393	106.368	0
+Xiantang		CN	Guangdong	23.825	114.768	0
+Xianxi		CN	Hunan	28.244	111.705	0
+Xianxi		CN	Zhejiang	28.418	121.066	0
+Xianxia		CN	Jiangxi	26.113	115.563	0
+Xianxiang		CN	Zhejiang	29.588	121.843	0
+Xianxiang		CN	Zhejiang	29.690	121.779	0
+Xianyan		CN	Jiangxi	28.573	118.394	0
+Xianyan		CN	Zhejiang	29.675	120.813	0
+Xianyang		CN	Fujian	28.046	118.518	0
+Xianyang Beilu		CN	Tianjin	39.184	117.140	0
+Xianyuan		CN	Anhui	30.305	118.200	0
+Xianyuan		CN	Guizhou	28.383	106.600	0
+Xianyuan		CN	Heilongjiang	46.487	125.446	0
+Xianyuan		CN	Jiangxi	28.299	114.258	0
+Xianzong		CN	Anhui	31.801	118.008	0
+Xian’an		CN	Guangdong	23.075	116.517	0
+Xiao Surmang		CN	Qinghai	32.350	97.233	0
+Xiaobailou		CN	Tianjin	39.118	117.206	0
+Xiaoban		CN	Hubei	30.611	113.218	0
+Xiaobanqiao		CN	Yunnan	24.979	102.774	0
+Xiaobianhe		CN	Shaanxi	33.233	106.490	0
+Xiaobu		CN	Jiangxi	26.786	115.831	0
+Xiaobutou		CN	Hunan	29.461	110.098	0
+Xiaocha		CN	Ningxia	36.152	106.760	0
+Xiaocheng		CN	Fujian	26.294	119.785	0
+Xiaochengzi		CN	Liaoning	42.890	123.205	0
+Xiaochi		CN	Fujian	25.144	116.885	0
+Xiaochi		CN	Fujian	26.234	117.018	0
+Xiaochi		CN	Hubei	29.754	115.990	0
+Xiaochuan		CN	Anhui	29.810	118.654	0
+Xiaocun		CN	Hubei	29.912	108.957	0
+Xiaocun		CN	Shaanxi	34.264	108.261	0
+Xiaocun		CN	Zhejiang	27.567	119.909	0
+Xiaodian		CN	Shanxi	37.736	112.556	0
+Xiaodong		CN	Zhejiang	30.033	121.100	0
+Xiaoduchuan		CN	Hubei	30.291	109.476	0
+Xiaodukou		CN	Hunan	29.628	111.912	0
+Xiaofayi		CN	Shaanxi	34.170	107.821	0
+Xiaogang		CN	Hubei	31.077	113.934	0
+Xiaogang		CN	Jiangxi	28.247	115.863	0
+Xiaogang		CN	Zhejiang	29.950	121.743	0
+Xiaoguai		CN	Xinjiang	45.129	85.045	0
+Xiaoguan		CN	Gansu	35.584	102.892	0
+Xiaoguan		CN	Hubei	29.876	109.319	0
+Xiaoguan		CN	Shandong	36.976	121.871	0
+Xiaoguwei		CN	Guangdong	23.039	113.363	0
+Xiaohai		CN	Jiangsu	31.954	120.967	0
+Xiaohai		CN	Jiangsu	33.030	120.476	0
+Xiaohe		CN	Hubei	31.347	114.054	0
+Xiaohe		CN	Hubei	31.804	112.152	0
+Xiaohe		CN	Zhejiang	30.310	120.135	0
+Xiaohebian		CN	Yunnan	27.728	103.995	0
+Xiaohekou		CN	Hubei	29.779	112.621	0
+Xiaohemiao		CN	Shaanxi	32.959	106.665	0
+Xiaohu		CN	Fujian	27.333	118.267	0
+Xiaohuang		CN	Jiangxi	28.312	116.710	0
+Xiaohui		CN	Shaanxi	34.909	109.271	0
+Xiaoji		CN	Jiangsu	32.626	119.764	0
+Xiaojian		CN	Jiangsu	34.133	119.650	0
+Xiaojiang		CN	Guangdong	24.615	112.595	0
+Xiaojiang		CN	Guangxi	22.273	109.552	0
+Xiaojiang		CN	Zhejiang	29.383	121.115	0
+Xiaojiangba		CN	Anhui	31.285	118.062	0
+Xiaojie		CN	Yunnan	24.158	102.461	0
+Xiaojie		CN	Yunnan	24.644	102.931	0
+Xiaojie		CN	Yunnan	24.865	102.135	0
+Xiaojiezi		CN	Yunnan	24.345	102.864	0
+Xiaojin		CN	Shaanxi	34.340	109.413	0
+Xiaojing		CN	Guizhou	28.431	108.576	0
+Xiaojingzhuang		CN	Shanxi	39.886	112.652	0
+Xiaojinkou		CN	Guangdong	23.202	114.392	0
+Xiaokeng		CN	Guangdong	24.717	113.814	0
+Xiaolan		CN	Guangdong	22.678	113.231	0
+Xiaoliang		CN	Guangdong	21.493	110.891	0
+Xiaolin		CN	Hebei	38.573	114.632	0
+Xiaolin		CN	Hubei	32.315	113.722	0
+Xiaolin		CN	Zhejiang	30.173	121.306	0
+Xiaoling		CN	Gansu	35.895	102.996	0
+Xiaoling		CN	Heilongjiang	45.336	127.305	0
+Xiaoling		CN	Hubei	29.350	113.805	0
+Xiaolong		CN	Jiangxi	25.541	115.545	0
+Xiaolong		CN	Jiangxi	26.682	115.255	0
+Xiaolou		CN	Guangdong	23.387	113.826	0
+Xiaolukou		CN	Anhui	29.861	117.608	0
+Xiaomei		CN	Zhejiang	27.826	118.972	0
+Xiaomenjia		CN	Shandong	37.627	120.797	0
+Xiaomi		CN	Jiangxi	25.877	115.706	0
+Xiaomiaozi		CN	Inner Mongolia	39.918	111.654	0
+Xiaomo		CN	Guangdong	22.777	115.034	0
+Xiaomu		CN	Henan	38.679	114.647	0
+Xiaonangou		CN	Gansu	36.624	106.818	0
+Xiaopingba		CN	Yunnan	25.495	102.512	0
+Xiaopingyi		CN	Shanxi	39.385	112.481	0
+Xiaopu		CN	Hunan	25.239	111.317	0
+Xiaopu		CN	Hunan	25.281	111.344	0
+Xiaopu		CN	Zhejiang	31.030	119.831	0
+Xiaoqi		CN	Henan	33.916	113.061	0
+Xiaoqiao		CN	Fujian	26.954	118.466	0
+Xiaoqiu		CN	Shaanxi	34.909	108.771	0
+Xiaoruo		CN	Fujian	26.278	118.873	0
+Xiaosanjiang		CN	Guangdong	24.272	112.129	0
+Xiaosha		CN	Zhejiang	30.108	122.058	0
+Xiaoshahe		CN	Jilin	42.639	128.294	0
+Xiaoshanzi		CN	Heilongjiang	44.907	127.602	0
+Xiaosheng		CN	Guangdong	24.067	116.455	0
+Xiaoshi		CN	Jiangsu	32.097	118.782	0
+Xiaoshidian		CN	Henan	33.155	113.320	0
+Xiaoshiqiao		CN	Yunnan	24.447	102.618	0
+Xiaoshun		CN	Zhejiang	29.180	119.870	0
+Xiaosi		CN	Hubei	30.317	113.773	0
+Xiaosong		CN	Fujian	27.170	118.386	0
+Xiaosong		CN	Jiangxi	26.442	116.305	0
+Xiaotang		CN	Jiangxi	28.209	115.912	0
+Xiaotangshan		CN	Beijing	40.177	116.385	0
+Xiaotao		CN	Fujian	25.731	117.123	0
+Xiaotian		CN	Hunan	26.856	113.837	0
+Xiaotian		CN	Jiangxi	27.042	116.093	0
+Xiaotiechang		CN	Yunnan	26.284	103.639	0
+Xiaowangjiaying		CN	Yunnan	24.913	102.792	0
+Xiaowangmiao		CN	Zhejiang	29.701	121.356	0
+Xiaowangzhuang		CN	Tianjin	38.751	117.154	0
+Xiaowu		CN	Hubei	31.297	114.114	0
+Xiaowuzhan		CN	Heilongjiang	45.726	130.763	0
+Xiaoxi		CN	Fujian	24.352	117.291	0
+Xiaoxi		CN	Fujian	25.951	116.713	0
+Xiaoxi		CN	Jiangxi	25.770	115.330	0
+Xiaoxia		CN	Qinghai	36.531	101.967	0
+Xiaoxiang		CN	Guangdong	23.138	112.386	0
+Xiaoxita		CN	Hubei	30.771	111.321	0
+Xiaoya		CN	Guizhou	28.489	107.218	0
+Xiaoyan		CN	Hubei	31.488	111.766	0
+Xiaoyang		CN	Fujian	27.188	119.451	0
+Xiaoyangqi		CN	Heilongjiang	50.800	124.283	0
+Xiaoyi		CN	Shaanxi	34.618	109.703	0
+Xiaoying		CN	Jilin	42.912	129.521	0
+Xiaoyoucun		CN	Henan	38.471	114.847	0
+Xiaoyue		CN	Zhejiang	30.071	120.928	0
+Xiaozhai		CN	Gansu	34.639	104.013	0
+Xiaozhai		CN	Shaanxi	34.046	109.287	0
+Xiaozhan		CN	Tianjin	38.910	117.427	0
+Xiaozhang		CN	Hunan	28.127	109.885	0
+Xiaozhen		CN	Guangdong	23.985	114.026	0
+Xiaozhi		CN	Zhejiang	28.854	121.453	0
+Xiaozhou		CN	Anhui	29.772	118.579	0
+Xiaozhoushan		CN	Zhejiang	28.207	120.384	0
+Xiaozhuangzi		CN	Liaoning	40.271	120.430	0
+Xiaozuo		CN	Hebei	38.119	114.016	0
+Xiao’ao		CN	Fujian	26.221	119.649	0
+Xiaping		CN	Jiangxi	26.731	114.270	0
+Xiapu		CN	Hubei	29.514	114.464	0
+Xiapu		CN	Jiangxi	27.796	114.443	0
+Xiapu		CN	Zhejiang	29.889	121.880	0
+Xiaputule		CN	Xinjiang	39.468	76.618	0
+Xiaqiao		CN	Guangdong	20.448	110.133	0
+Xiaqiaotou		CN	Yunnan	27.185	100.043	0
+Xiaqiu		CN	Shandong	37.008	119.902	0
+Xiaqu		CN	Fujian	26.824	117.157	0
+Xiaren		CN	Zhejiang	29.570	121.027	0
+Xiaruo		CN	Yunnan	27.809	99.358	0
+Xiaruyue		CN	Shanxi	39.212	113.357	0
+Xiasanhe		CN	Jiangsu	31.982	121.419	0
+Xiasha		CN	Zhejiang	30.310	120.317	0
+Xiashan		CN	Guangdong	23.250	116.427	0
+Xiashan		CN	Zhejiang	29.332	118.406	0
+Xiashan		CN	Zhejiang	29.465	121.531	0
+Xiashe		CN	Shanxi	39.514	113.293	0
+Xiashihao		CN	Xinjiang	40.898	110.603	0
+Xiashitai		CN	Guangdong	24.020	113.422	0
+Xiashixiang		CN	Shaanxi	34.380	107.068	0
+Xiashu		CN	Jiangsu	32.173	119.186	0
+Xiashuai		CN	Guangdong	24.224	112.076	0
+Xiashuitou		CN	Shanxi	39.528	112.082	0
+Xiatang		CN	Henan	33.720	112.680	0
+Xiatang		CN	Jiangxi	28.615	118.099	0
+Xiatuanpu		CN	Shanxi	39.360	112.377	0
+Xiawa		CN	Inner Mongolia	42.586	120.539	0
+Xiawangwa		CN	Ningxia	36.106	106.636	0
+Xiaxi		CN	Anhui	30.500	118.933	0
+Xiaxi		CN	Jiangxi	28.460	118.187	0
+Xiaxihao		CN	Gansu	40.319	97.118	0
+Xiaxin		CN	Hubei	29.990	116.007	0
+Xiaxindian		CN	Hubei	30.834	113.836	0
+Xiayang		CN	Fujian	24.602	116.833	0
+Xiayang		CN	Fujian	25.496	117.998	0
+Xiayang		CN	Fujian	26.429	117.454	0
+Xiayang		CN	Fujian	26.774	117.993	0
+Xiayang		CN	Guangdong	20.513	110.503	0
+Xiayang		CN	Hunan	26.489	113.768	0
+Xiayang		CN	Zhejiang	27.878	119.805	0
+Xiayi Chengguanzhen		CN	Henan	34.237	116.116	0
+Xiaying		CN	Zhejiang	29.805	121.591	0
+Xiayingzi		CN	Liaoning	41.723	124.552	0
+Xiayong		CN	Guangdong	22.788	114.648	0
+Xiayuan		CN	Jiangsu	32.231	120.633	0
+Xiayunling		CN	Beijing	39.724	115.736	0
+Xiazhai		CN	Shaanxi	34.715	109.765	0
+Xiazhen		CN	Jiangxi	28.646	118.402	0
+Xiazhi		CN	Zhejiang	29.756	122.236	0
+Xiazhu		CN	Fujian	26.493	118.990	0
+Xiazhuang		CN	Qinghai	35.852	102.296	0
+Xiazhuang		CN	Shandong	37.232	122.453	0
+Xia’er		CN	Sichuan	29.006	101.514	0
+Xia’ertai		CN	Liaoning	42.950	124.292	0
+Xiba		CN	Gansu	40.165	98.752	0
+Xibali		CN	Hebei	40.454	115.347	0
+Xibei		CN	Jiangsu	31.658	120.432	0
+Xibeiwan		CN	Xinjiang	44.073	89.562	0
+Xibeiwang		CN	Beijing	40.046	116.254	0
+Xibian		CN	Zhejiang	27.765	118.938	0
+Xibin		CN	Fujian	24.799	118.620	0
+Xibin		CN	Fujian	26.368	118.375	0
+Xibu		CN	Anhui	31.778	118.285	0
+Xibusha		CN	Qinghai	35.030	101.699	0
+Xibër-Murrizë		AL	Dibër County	41.455	20.026	0
+Xichang		CN	Guangdong	23.613	116.326	0
+Xichang		CN	Guangdong	23.927	114.453	0
+Xichang		CN	Jiangsu	32.525	120.592	0
+Xichangfa		CN	Heilongjiang	46.423	126.692	0
+Xichangmen		CN	Jiangsu	32.224	118.758	0
+Xichehe		CN	Hunan	29.071	109.533	0
+Xicheng		CN	Fujian	26.163	118.142	0
+Xicheng		CN	Hebei	40.113	114.155	0
+Xicheng		CN	Hubei	30.359	112.180	0
+Xicheng		CN	Shaanxi	34.308	108.442	0
+Xicheng		CN	Shandong	37.315	120.753	0
+Xicheng		CN	Zhejiang	28.643	121.257	0
+Xicheng		CN	Zhejiang	28.896	120.021	0
+Xichou		CN	Zhejiang	29.244	120.438	0
+Xichuan		CN	Gansu	36.496	107.150	0
+Xichuan		CN	Henan	33.139	111.479	0
+Xicun		CN	Jiangxi	27.755	114.218	0
+Xicun		CN	Shanxi	39.151	113.115	0
+Xidagou		CN	Xinjiang	44.335	84.579	0
+Xidajie		CN	Jiangxi	27.997	116.353	0
+Xidawu		CN	Hebei	38.308	114.094	0
+Xidi		CN	Anhui	29.907	117.992	0
+Xidi		CN	Xinjiang	44.066	89.739	0
+Xidian		CN	Zhejiang	29.491	121.433	0
+Xidianzi		CN	Liaoning	40.088	119.936	0
+Xidong		CN	Fujian	27.750	118.780	0
+Xidong		CN	Gansu	39.600	98.400	0
+Xidoupu		CN	Inner Mongolia	41.225	109.798	0
+Xidu		CN	Hunan	26.956	112.368	0
+Xieba		CN	Guizhou	28.211	107.567	0
+Xiedian		CN	Shanxi	35.428	110.812	0
+Xiefang		CN	Jiangxi	25.707	115.866	0
+Xiegang		CN	Guangdong	22.961	114.141	0
+Xiehu		CN	Shaanxi	34.204	109.246	0
+Xieji		CN	Guangdong	21.917	110.983	0
+Xieji		CN	Jiangsu	32.426	119.131	0
+Xiejia		CN	Jiangsu	32.762	119.593	0
+Xiejiadian		CN	Jiangsu	32.211	118.742	0
+Xiejiaping		CN	Hubei	30.040	111.366	0
+Xiejiapu		CN	Hunan	28.833	111.800	0
+Xiejiatan		CN	Jiangxi	29.488	116.712	0
+Xiejiaya		CN	Hunan	28.983	110.667	0
+Xiekou		CN	Shaanxi	34.361	109.153	0
+Xiema		CN	Hubei	31.618	111.172	0
+Xiepu		CN	Zhejiang	30.025	121.594	0
+Xieqiao		CN	Jiangsu	32.062	120.384	0
+Xieqiao		CN	Zhejiang	30.489	120.568	0
+Xieshen		CN	Henan	38.354	114.554	0
+Xieshui		CN	Shaanxi	33.004	106.909	0
+Xietan		CN	Fujian	27.324	119.531	0
+Xietan		CN	Hubei	31.011	110.618	0
+Xietang		CN	Zhejiang	30.122	120.901	0
+Xiexiang		CN	Anhui	31.825	118.045	0
+Xiexiong		CN	Tibet	31.410	95.620	0
+Xieyang		CN	Fujian	25.554	117.756	0
+Xiezhuang		CN	Henan	33.150	112.436	0
+Xie’ertala		CN	Inner Mongolia	49.301	119.909	0
+Xifangcheng		CN	Shanxi	39.612	113.481	0
+Xifengshan		CN	Heilongjiang	50.565	126.965	0
+Xigang		CN	Jiangxi	29.092	114.402	0
+Xigangzi		CN	Heilongjiang	49.897	127.339	0
+Xigebi		CN	Xinjiang	44.055	85.517	0
+Xigemu		CN	Heilongjiang	46.748	130.265	0
+Xigong		CN	Henan	34.671	112.430	0
+Xigou		CN	Hubei	32.613	110.618	0
+Xigu		CN	Tianjin	39.165	117.169	0
+Xiguan		CN	Henan	33.867	115.467	0
+Xiguan		CN	Henan	38.274	114.796	0
+Xiguantun Muguzu Manzuxiang		CN	Liaoning	42.575	123.165	0
+Xihai		CN	Liaoning	40.434	122.313	0
+Xihanling		CN	Shanxi	40.015	113.240	0
+Xihe		CN	Anhui	30.992	118.475	0
+Xihe		CN	Guangdong	24.485	116.748	0
+Xihe		CN	Guangdong	24.803	113.561	0
+Xihe		CN	Guizhou	28.152	107.531	0
+Xihe		CN	Hubei	31.008	114.010	0
+Xiheshan		CN	Anhui	31.443	118.349	0
+Xihong Shanzi		CN	Inner Mongolia	41.195	110.681	0
+Xihongmen		CN	Beijing	39.791	116.345	0
+Xihu		CN	Gansu	36.067	103.777	0
+Xihu		CN	Gansu	40.538	94.991	0
+Xihu		CN	Jiangsu	32.426	119.394	0
+Xihu		CN	Jiangxi	29.849	117.179	0
+Xihu		CN	Xinjiang	44.534	84.627	0
+Xihu		CN	Zhejiang	30.242	120.119	0
+Xihuachi		CN	Gansu	35.816	108.013	0
+Xihuaiba		CN	Shaanxi	33.526	105.919	0
+Xiji		CN	Beijing	39.814	116.877	0
+Xiji		CN	Gansu	33.782	105.276	0
+Xiji		CN	Heilongjiang	46.149	127.171	0
+Xijia		CN	Shanxi	35.809	111.325	0
+Xijiadian		CN	Hubei	32.752	111.179	0
+Xijiang		CN	Gansu	34.566	104.003	0
+Xijiang		CN	Guangdong	24.755	112.584	0
+Xijiang		CN	Hubei	30.481	113.667	0
+Xijiang		CN	Jiangxi	25.837	115.781	0
+Xijiao		CN	Guangdong	24.315	116.101	0
+Xijiao		CN	Heilongjiang	45.320	130.947	0
+Xijiao		CN	Jiangsu	32.963	119.737	0
+Xijiao		CN	Ningxia	36.010	106.276	0
+Xijing		CN	Shaanxi	34.049	109.818	0
+Xike		CN	Fujian	24.673	118.150	0
+Xikeng		CN	Zhejiang	27.847	119.921	0
+Xikou		CN	Anhui	29.686	118.010	0
+Xikou		CN	Fujian	25.064	116.675	0
+Xikou		CN	Fujian	26.846	116.832	0
+Xikou		CN	Hunan	29.226	110.758	0
+Xikou		CN	Jiangxi	29.163	114.376	0
+Xikou		CN	Zhejiang	28.432	120.717	0
+Xikou		CN	Zhejiang	29.146	118.497	0
+Xikou		CN	Zhejiang	29.685	121.274	0
+Xilai		CN	Jiangsu	32.118	120.428	0
+Xilaiqiao		CN	Jiangsu	32.037	119.913	0
+Xilan		CN	Fujian	26.466	119.387	0
+Xilanqi		CN	Liaoning	40.223	122.145	0
+Xilei		CN	Inner Mongolia	41.284	112.921	0
+Xilian		CN	Guangdong	20.380	109.945	0
+Xilian		CN	Guangdong	24.761	113.535	0
+Xilian		CN	Hunan	29.679	110.729	0
+Xilin		CN	Guangxi	24.499	105.094	0
+Xilin		CN	Heilongjiang	47.476	129.304	0
+Xilin		CN	Jiangsu	31.769	119.886	0
+Xiling		CN	Hubei	30.716	111.284	0
+Xilinhe		CN	Jilin	42.836	129.158	0
+Xiliu		CN	Liaoning	40.849	122.624	0
+Xiliu		CN	Shaanxi	34.150	108.791	0
+Xiliu		CN	Shanxi	39.683	113.541	0
+Xiliuhe		CN	Hubei	30.309	113.690	0
+Xilong		CN	Yunnan	24.421	103.177	0
+Xilu		CN	Guangdong	23.385	116.505	0
+Xiluo		CN	Hunan	29.409	109.466	0
+Xima		CN	Hubei	30.471	115.474	0
+Ximafang		CN	Shanxi	38.664	112.017	0
+Ximapo		CN	Beijing	40.167	116.648	0
+Ximi		CN	Hunan	28.912	110.007	0
+Ximu		CN	Liaoning	40.700	122.907	0
+Ximu		CN	Zhejiang	30.742	119.585	0
+Xin Bulag		CN	Inner Mongolia	42.237	113.836	0
+Xin Xian		CN	Henan	31.633	114.874	0
+Xinan		CN	Fujian	25.400	117.574	0
+Xinan		CN	Guangdong	23.062	115.551	0
+Xinan		CN	Guangdong	23.154	112.893	0
+Xinan		CN	Guangdong	23.167	112.829	0
+Xinan		CN	Guangdong	23.547	116.808	0
+Xinba		CN	Gansu	39.158	99.407	0
+Xinba		CN	Jiangsu	32.264	119.754	0
+Xinba		CN	Jiangsu	32.279	119.607	0
+Xinba		CN	Jiangsu	34.440	119.131	0
+Xinbang		CN	Shanghai	30.935	121.061	0
+Xinbao		CN	Gansu	34.574	103.615	0
+Xinbao		CN	Guangdong	22.381	111.462	0
+Xinbaoli Gedong		CN	Inner Mongolia	48.722	118.781	0
+Xinbaoli Gexi		CN	Inner Mongolia	48.324	118.548	0
+Xinbei		CN	Guangdong	24.158	115.689	0
+Xinbei		CN	Jiangxi	25.874	115.348	0
+Xinbi		CN	Zhejiang	28.756	120.088	0
+Xinbu		CN	Guangdong	24.512	116.125	0
+Xinbu		CN	Shanxi	38.605	111.939	0
+Xinbuzi		CN	Shaanxi	34.986	108.086	0
+Xincai		CN	Henan	32.756	114.963	0
+Xincang		CN	Zhejiang	30.732	121.176	0
+Xincao		CN	Jiangsu	32.884	120.762	0
+Xinchang		CN	Hubei	29.891	112.427	0
+Xinchang		CN	Hunan	29.258	109.730	0
+Xinchang		CN	Zhejiang	29.074	118.591	0
+Xinchang Chengguanzhen		CN	Zhejiang	29.505	120.900	0
+Xinche		CN	Hunan	25.414	111.493	0
+Xincheng		CN	Guangdong	22.702	112.225	0
+Xincheng		CN	Guangxi	24.086	108.653	0
+Xincheng		CN	Hubei	31.487	114.266	0
+Xincheng		CN	Hubei	32.349	113.196	0
+Xincheng		CN	Hunan	29.462	109.458	0
+Xincheng		CN	Jiangsu	32.288	119.233	0
+Xincheng		CN	Shaanxi	34.263	108.950	0
+Xincheng		CN	Shanxi	35.300	111.664	0
+Xincheng		CN	Shanxi	35.875	111.435	0
+Xincheng		CN	Shanxi	39.987	112.461	0
+Xincheng		CN	Sichuan	28.015	102.842	0
+Xincheng		CN	Tianjin	38.983	117.556	0
+Xinchenglu		CN	Shanghai	31.389	121.263	0
+Xinchengpu		CN	Hebei	38.268	114.683	0
+Xinchengzi		CN	Beijing	40.638	117.323	0
+Xinchengzi		CN	Gansu	38.183	101.600	0
+Xinchong		CN	Hubei	30.775	114.815	0
+Xincun		CN	Beijing	39.839	116.303	0
+Xincun		CN	Chongqing	29.407	107.065	0
+Xincun		CN	Hainan	18.416	109.964	0
+Xincun		CN	Heilongjiang	46.873	125.622	0
+Xincun		CN	Yunnan	27.672	103.870	0
+Xincuo		CN	Fujian	25.514	119.251	0
+Xindai		CN	Zhejiang	30.823	121.082	0
+Xindeng		CN	Zhejiang	29.971	119.729	0
+Xindian		CN	Gansu	35.352	105.518	0
+Xindian		CN	Heilongjiang	45.918	127.826	0
+Xindian		CN	Henan	33.414	113.372	0
+Xindian		CN	Henan	33.618	113.850	0
+Xindian		CN	Hubei	29.646	113.677	0
+Xindian		CN	Jiangsu	32.272	120.924	0
+Xindian		CN	Liaoning	40.107	123.113	0
+Xindian		TW	Taipei	24.960	121.539	0
+Xindong		CN	Guangdong	21.908	111.063	0
+Xindong		CN	Zhejiang	30.306	120.173	0
+Xindou		CN	Sichuan	31.396	100.678	0
+Xindu		CN	Fujian	25.399	119.038	0
+Xindu		CN	Hebei	37.082	114.468	0
+Xindu		CN	Jiangsu	33.340	120.146	0
+Xindu		CN	Sichuan	30.822	104.157	0
+Xinfa		CN	Heilongjiang	47.838	125.470	0
+Xinfa		CN	Jiangsu	31.203	119.104	0
+Xinfa		CN	Jilin	44.583	122.450	0
+Xinfa		CN	Sichuan	28.831	104.321	0
+Xinfang		CN	Jiangxi	27.700	114.470	0
+Xinfangzi		CN	Jilin	41.555	127.360	0
+Xinfeng		CN	Anhui	30.504	118.078	0
+Xinfeng		CN	Anhui	31.135	118.679	0
+Xinfeng		CN	Anhui	31.489	118.689	0
+Xinfeng		CN	Guangdong	24.051	116.856	0
+Xinfeng		CN	Jiangsu	32.114	119.566	0
+Xinfeng		CN	Jiangsu	33.268	120.454	0
+Xinfeng		CN	Jiangxi	27.109	116.213	0
+Xinfeng		CN	Shaanxi	34.427	109.264	0
+Xinfeng		CN	Zhejiang	30.709	120.918	0
+Xinfengjie		CN	Jiangxi	27.427	116.589	0
+Xinfu		CN	Heilongjiang	50.238	127.490	0
+Xinfu		CN	Shandong	37.568	121.344	0
+Xingang		CN	Guangdong	23.782	114.638	0
+Xingang		CN	Jiangsu	31.725	120.920	0
+Xingang		CN	Jiangxi	29.754	116.097	0
+Xingang		CN	Shandong	37.794	120.872	0
+Xingangshan		CN	Jiangxi	29.105	117.943	0
+Xingao		CN	Shanxi	39.026	112.962	0
+Xingbin		CN	Fujian	24.569	118.035	0
+Xingbin		CN	Guangxi	23.708	109.182	0
+Xingcan		CN	Jilin	42.478	127.220	0
+Xingdian		CN	Jiangsu	32.040	118.435	0
+Xingdong		CN	Jiangsu	32.083	120.968	0
+Xinge		AO	Luanda Norte	-9.776	19.136	0
+Xingfeng		CN	Beijing	39.730	116.337	0
+Xingfeng		CN	Chongqing	30.465	107.946	0
+Xingfu		CN	Guangdong	24.650	116.172	0
+Xingfu		CN	Heilongjiang	46.679	127.117	0
+Xingfu		CN	Hubei	30.188	113.014	0
+Xingfu		CN	Jiangsu	32.089	120.836	0
+Xingfulu		CN	Xinjiang	43.785	87.635	0
+Xinggongxia		CN	Fujian	26.112	116.734	0
+Xingguo		CN	Heilongjiang	47.540	126.182	0
+Xingguo		CN	Hubei	29.834	115.209	0
+Xingguo		CN	Hubei	29.923	115.302	0
+Xinghai		CN	Liaoning	40.862	122.728	0
+Xinghe		CN	Heilongjiang	46.885	127.100	0
+Xinghe Chengguanzhen		CN	Inner Mongolia	40.876	113.884	0
+Xinghua		CN	Guangdong	23.400	111.717	0
+Xinghua		CN	Heilongjiang	44.221	129.163	0
+Xinghua		CN	Heilongjiang	47.037	126.181	0
+Xinghua		CN	Heilongjiang	47.696	126.054	0
+Xinghua		CN	Heilongjiang	52.131	126.016	0
+Xinghua		CN	Hubei	31.281	114.625	0
+Xinghua		CN	Inner Mongolia	48.014	122.698	0
+Xinghuo		CN	Heilongjiang	46.464	125.771	0
+Xinghuo		CN	Heilongjiang	46.911	130.603	0
+Xingjiang		CN	Jiangxi	26.491	115.772	0
+Xingkou		CN	Zhejiang	29.082	118.301	0
+Xinglin		CN	Fujian	24.566	118.038	0
+Xinglin		CN	Shaanxi	34.344	107.990	0
+Xinglin		CN	Shaanxi	34.494	109.761	0
+Xinglong		CN	Anhui	30.357	118.341	0
+Xinglong		CN	Hebei	40.419	117.490	0
+Xinglong		CN	Heilongjiang	44.540	129.602	0
+Xinglong		CN	Heilongjiang	45.300	126.900	0
+Xinglong		CN	Heilongjiang	46.441	127.101	0
+Xinglong		CN	Heilongjiang	48.032	123.657	0
+Xinglong		CN	Hubei	31.714	113.611	0
+Xinglong		CN	Hubei	32.049	112.903	0
+Xinglong		CN	Jiangsu	32.178	119.847	0
+Xinglong		CN	Jilin	42.262	127.386	0
+Xinglong		CN	Liaoning	40.306	123.285	0
+Xinglong		CN	Ningxia	35.704	105.810	0
+Xinglong		CN	Shaanxi	34.125	108.817	0
+Xinglong		CN	Shaanxi	34.648	108.693	0
+Xinglongchang		CN	Hunan	28.051	109.850	0
+Xinglongchang		CN	Yunnan	28.266	104.389	0
+Xinglongjie		CN	Hunan	29.455	109.530	0
+Xinglongquan		CN	Heilongjiang	46.219	124.616	0
+Xingma		CN	Sichuan	32.248	106.971	0
+Xingnan		CN	Tianjin	39.125	117.171	0
+Xingning		CN	Guangxi	22.876	108.420	0
+Xingnong		CN	Heilongjiang	45.501	130.946	0
+Xingnong		CN	Heilongjiang	47.800	125.957	0
+Xingong		CN	Inner Mongolia	49.290	120.706	0
+Xingou		CN	Hubei	30.132	112.953	0
+Xingou		CN	Hubei	30.638	113.982	0
+Xingping		CN	Ningxia	35.841	105.660	0
+Xingpinglu		CN	Gansu	36.728	104.814	0
+Xingqiao		CN	Jiangxi	27.140	114.874	0
+Xingquan		CN	Heilongjiang	47.371	125.959	0
+Xingren		CN	Heilongjiang	47.175	126.142	0
+Xingren		CN	Jiangsu	32.065	120.940	0
+Xingsha		CN	Hunan	28.240	113.088	0
+Xingshan		CN	Heilongjiang	47.356	130.296	0
+Xingsheng		CN	Ningxia	35.450	106.333	0
+Xingshou		CN	Beijing	40.220	116.406	0
+Xingshu		CN	Heilongjiang	45.921	130.562	0
+Xingshugang		CN	Heilongjiang	46.320	124.892	0
+Xingtai		CN	Jiangsu	32.686	120.075	0
+Xingtan		CN	Guangdong	22.784	113.145	0
+Xingtian		CN	Fujian	27.500	118.067	0
+Xinguan		CN	Hunan	29.620	111.307	0
+Xinguan		CN	Shanxi	39.455	111.530	0
+Xingxi		CN	Fujian	23.705	117.191	0
+Xingxi		CN	Fujian	27.368	118.858	0
+Xingyang		CN	Henan	34.788	113.393	0
+Xingye Xian		CN	Guangxi	22.743	109.875	0
+Xingyuan		CN	Heilongjiang	44.593	130.327	0
+Xingyuan		CN	Shanxi	39.169	113.269	0
+Xingzhe		CN	Shaanxi	34.405	109.197	0
+Xingzhen		CN	Shaanxi	34.932	109.449	0
+Xingzi		CN	Guangdong	25.000	112.550	0
+Xing’an		CN	Guangxi	25.614	110.669	0
+Xing’an		CN	Hebei	38.016	114.915	0
+Xing’an		CN	Heilongjiang	47.251	130.232	0
+Xinhang		CN	Anhui	31.071	119.560	0
+Xinhe		CN	Hebei	37.524	115.243	0
+Xinhe		CN	Hubei	30.689	113.933	0
+Xinhe		CN	Hunan	29.427	112.520	0
+Xinhe		CN	Jiangsu	31.984	121.347	0
+Xinhe		CN	Jiangxi	29.620	115.769	0
+Xinhe		CN	Shaanxi	34.419	109.100	0
+Xinhe		CN	Tianjin	39.040	117.621	0
+Xinhe		CN	Xinjiang	41.547	82.610	0
+Xinhe		CN	Zhejiang	28.481	121.451	0
+Xinhe		CN	Zhejiang	29.697	119.907	0
+Xinheng		CN	Guangdong	23.640	116.287	0
+Xinhua		CN	Anhui	30.448	118.039	0
+Xinhua		CN	Gansu	39.200	100.000	0
+Xinhua		CN	Guangdong	23.381	113.207	0
+Xinhua		CN	Hebei	38.068	114.458	0
+Xinhua		CN	Hebei	38.303	116.870	0
+Xinhua		CN	Heilongjiang	46.643	126.841	0
+Xinhua		CN	Heilongjiang	47.113	130.296	0
+Xinhua		CN	Henan	33.749	113.288	0
+Xinhua		CN	Hubei	30.915	113.909	0
+Xinhua		CN	Jilin	44.583	122.867	0
+Xinhua		CN	Yunnan	23.643	105.653	0
+Xinhua		CN	Yunnan	26.888	102.933	0
+Xinhuang		CN	Hunan	27.374	109.134	0
+Xinhuang		CN	Jiangsu	32.375	118.940	0
+Xinhuang		CN	Jiangxi	28.714	117.601	0
+Xinhuang		CN	Zhejiang	30.621	120.915	0
+Xinhui		CN	Inner Mongolia	42.284	119.898	0
+Xinhuilong		CN	Guangdong	23.757	114.383	0
+Xiniqi		CN	Inner Mongolia	50.385	121.698	0
+Xiniu		CN	Guangdong	24.163	113.112	0
+Xinji		CN	Fujian	26.338	116.555	0
+Xinji		CN	Henan	33.789	113.000	0
+Xinji		CN	Jiangsu	32.308	118.715	0
+Xinji		CN	Jiangsu	32.328	119.293	0
+Xinji		CN	Shaanxi	33.008	106.821	0
+Xinji		CN	Tibet	30.598	89.832	0
+Xinjia		CN	Qinghai	35.877	102.840	0
+Xinjia		CN	Shandong	37.657	120.485	0
+Xinjiamiao		CN	Shaanxi	34.306	108.988	0
+Xinjian		CN	Guizhou	28.190	107.673	0
+Xinjian		CN	Heilongjiang	47.802	125.662	0
+Xinjian		CN	Jiangsu	31.562	119.657	0
+Xinjian		CN	Jiangxi	29.125	117.935	0
+Xinjian		CN	Liaoning	40.850	122.359	0
+Xinjian		CN	Zhejiang	28.724	120.019	0
+Xinjiang		CN	Guangdong	24.469	113.830	0
+Xinjiang		CN	Xinjiang	40.919	110.383	0
+Xinjiayuan		CN	Shanxi	39.753	112.986	0
+Xinjie		CN	Anhui	32.632	118.845	0
+Xinjie		CN	Hubei	30.014	113.991	0
+Xinjie		CN	Hubei	31.819	113.212	0
+Xinjie		CN	Jiangsu	31.369	119.749	0
+Xinjie		CN	Jiangsu	32.337	120.110	0
+Xinjie		CN	Jiangsu	32.680	120.773	0
+Xinjie		CN	Jiangxi	28.233	115.408	0
+Xinjie		CN	Qinghai	35.717	101.373	0
+Xinjie		CN	Yunnan	24.744	102.721	0
+Xinjie		CN	Zhejiang	30.192	120.333	0
+Xinjiebu		CN	Jiangxi	28.226	115.057	0
+Xinjiezhen		CN	Jiangxi	28.233	115.408	0
+Xinjiezi		CN	Shaanxi	33.161	106.825	0
+Xinjiezi		CN	Yunnan	24.617	102.182	0
+Xinjing		CN	Guizhou	28.887	108.299	0
+Xinkai		CN	Hubei	29.812	115.810	0
+Xinkai		CN	Jiangsu	31.914	120.935	0
+Xinkaihe		CN	Tianjin	39.175	117.178	0
+Xinkou		CN	Tianjin	39.103	116.980	0
+Xinli		CN	Chongqing	30.281	107.645	0
+Xinli		CN	Inner Mongolia	39.844	108.735	0
+Xinliao		CN	Guangdong	20.620	110.463	0
+Xinlin		CN	Heilongjiang	51.700	124.333	0
+Xinlin		CN	Inner Mongolia	47.255	122.441	0
+Xinling		CN	Hubei	31.044	110.332	0
+Xinlong		CN	Guangdong	25.198	114.623	0
+Xinlong		CN	Hunan	25.787	112.351	0
+Xinlong		CN	Jiangxi	25.145	115.327	0
+Xinluoqu		CN	Fujian	25.102	117.030	0
+Xinmatou		CN	Hebei	36.815	115.171	0
+Xinmen		CN	Anhui	29.752	118.724	0
+Xinmian		CN	Sichuan	29.240	102.372	0
+Xinmiao		CN	Hubei	30.388	114.926	0
+Xinmin		CN	Fujian	24.715	118.130	0
+Xinmin		CN	Guangdong	21.525	110.195	0
+Xinmin		CN	Heilongjiang	46.319	127.816	0
+Xinming		CN	Anhui	30.336	118.244	0
+Xinminxiang		CN	Jiangxi	28.933	115.558	0
+Xinning		CN	Gansu	35.495	107.920	0
+Xinning		CN	Jiangxi	29.239	115.097	0
+Xinnong		CN	Jiangsu	32.750	120.758	0
+Xinos		GR	Peloponnese	37.057	22.006	0
+Xinpeicun		CN	Shanxi	39.618	113.529	0
+Xinpo		CN	Guangdong	21.662	110.893	0
+Xinpo		CN	Hainan	19.772	110.365	0
+Xinpu		CN	Hubei	30.982	113.980	0
+Xinpu		CN	Hunan	29.681	111.378	0
+Xinpu		CN	Shaanxi	33.100	106.450	0
+Xinpu		CN	Zhejiang	27.628	119.932	0
+Xinpu		CN	Zhejiang	30.244	121.364	0
+Xinqian		CN	Zhejiang	28.658	121.208	0
+Xinqiao		CN	Anhui	31.512	118.452	0
+Xinqiao		CN	Fujian	25.592	117.506	0
+Xinqiao		CN	Fujian	25.881	116.452	0
+Xinqiao		CN	Guangdong	22.954	112.410	0
+Xinqiao		CN	Guangdong	24.153	115.568	0
+Xinqiao		CN	Hunan	29.189	110.506	0
+Xinqiao		CN	Jiangsu	31.803	120.505	0
+Xinqiao		CN	Jiangsu	31.864	119.954	0
+Xinqiao		CN	Jiangsu	32.004	120.067	0
+Xinqiao		CN	Jiangsu	32.074	119.806	0
+Xinqiao		CN	Jiangsu	32.946	120.793	0
+Xinqiao		CN	Zhejiang	28.521	121.412	0
+Xinqiao		CN	Zhejiang	29.318	121.862	0
+Xinqiao		CN	Zhejiang	30.251	118.932	0
+Xinqiaohe		CN	Hunan	28.609	112.186	0
+Xinquan		CN	Fujian	25.355	116.612	0
+Xinquan		CN	Jiangxi	27.522	114.069	0
+Xinquansi		CN	Hunan	28.628	112.698	0
+Xinshan		CN	Jiangxi	25.138	115.386	0
+Xinshan		CN	Ningxia	36.355	106.379	0
+Xinshancun		CN	Chongqing	29.486	106.479	0
+Xinshao		CN	Guangdong	24.822	113.606	0
+Xinsheng		CN	Chongqing	30.210	107.946	0
+Xinsheng		CN	Heilongjiang	46.759	127.706	0
+Xinsheng		CN	Heilongjiang	47.439	126.157	0
+Xinsheng Elunchunzu		CN	Heilongjiang	50.510	126.791	0
+Xinshi		CN	Anhui	31.578	118.733	0
+Xinshi		CN	Fujian	26.249	116.514	0
+Xinshi		CN	Guangdong	23.201	113.253	0
+Xinshi		CN	Hubei	32.334	112.965	0
+Xinshi		CN	Shaanxi	34.538	109.180	0
+Xinshi		CN	Shaanxi	34.573	109.525	0
+Xinshi		CN	Zhejiang	30.617	120.284	0
+Xinshiba		CN	Sichuan	28.971	102.771	0
+Xinshichang		CN	Zhejiang	29.280	120.807	0
+Xinshidu		CN	Hunan	28.490	112.280	0
+Xinshui		CN	Shanxi	36.478	110.755	0
+Xinsi Zhen		CN	Gansu	34.650	104.630	0
+Xintaimen		CN	Liaoning	40.835	120.418	0
+Xintan		CN	Anhui	29.736	118.281	0
+Xintan		CN	Hubei	30.169	113.889	0
+Xintan		CN	Jiangxi	28.333	117.679	0
+Xintang		CN	Guangdong	23.115	113.608	0
+Xintang		CN	Guangdong	23.163	113.407	0
+Xintang		CN	Guangdong	23.944	116.777	0
+Xintang		CN	Hubei	30.273	109.752	0
+Xintang		CN	Hunan	29.000	113.034	0
+Xintang		CN	Jiangxi	29.619	115.714	0
+Xintang		CN	Zhejiang	30.151	120.304	0
+Xintangbian		CN	Zhejiang	28.622	118.452	0
+Xintian		CN	Anhui	30.755	118.769	0
+Xintian		CN	Gansu	38.531	100.547	0
+Xintian		CN	Guangdong	23.184	115.550	0
+Xintian		CN	Guangdong	24.457	115.519	0
+Xintian		CN	Inner Mongolia	51.204	124.209	0
+Xintian		CN	Jiangxi	25.362	115.246	0
+Xintian		CN	Jiangxi	27.825	114.258	0
+Xintian		CN	Shanxi	35.614	111.357	0
+Xintong		CN	Zhejiang	29.907	119.815	0
+Xintun		CN	Heilongjiang	47.844	125.060	0
+Xinwan		CN	Jiangxi	29.193	114.454	0
+Xinwan		CN	Zhejiang	30.279	120.539	0
+Xinwo		CN	Zhejiang	28.948	120.374	0
+Xinwu		CN	Hainan	19.649	110.187	0
+Xinxi		CN	Guangdong	23.402	116.769	0
+Xinxi		CN	Jiangxi	27.869	115.327	0
+Xinxian		CN	Fujian	25.656	119.053	0
+Xinxigang		CN	Jilin	42.065	127.356	0
+Xinxikou		CN	Anhui	29.778	118.702	0
+Xinxing		CN	Hainan	19.511	110.176	0
+Xinxing		CN	Heilongjiang	45.814	130.925	0
+Xinxing		CN	Heilongjiang	47.735	125.013	0
+Xinxing		CN	Heilongjiang	49.368	129.001	0
+Xinxing		CN	Hunan	28.957	111.823	0
+Xinxing		CN	Liaoning	39.867	124.123	0
+Xinxing		CN	Liaoning	40.718	122.256	0
+Xinxing		CN	Shaanxi	34.667	109.274	0
+Xinxing		CN	Shaanxi	34.776	108.885	0
+Xinxing		CN	Tianjin	39.104	117.181	0
+Xinxu		CN	Fujian	24.738	118.253	0
+Xinxu		CN	Guangdong	21.705	111.447	0
+Xinxu		CN	Guangdong	22.855	114.323	0
+Xinxu		CN	Guangdong	23.169	111.763	0
+Xinxu		CN	Guangdong	23.816	116.940	0
+Xinxu		CN	Guangdong	24.056	115.865	0
+Xinxu		CN	Hunan	25.422	112.373	0
+Xinxu		CN	Hunan	25.803	112.270	0
+Xinxu		CN	Jiangxi	26.906	115.134	0
+Xinyan		CN	Hubei	30.711	113.514	0
+Xinyang		CN	Fujian	26.051	117.945	0
+Xinyang		CN	Shaanxi	34.483	108.141	0
+Xinye		CN	Guizhou	28.040	108.694	0
+Xinyi		CN	Shaanxi	34.570	109.600	0
+Xinying		CN	Hainan	19.893	109.525	0
+Xinyuan		CN	Qinghai	37.300	99.000	0
+Xinyuan		CN	Shaanxi	33.125	106.981	0
+Xinzao		CN	Guangdong	23.043	113.416	0
+Xinzha		CN	Hubei	31.117	113.629	0
+Xinzha		CN	Jiangsu	31.818	119.890	0
+Xinzhai		CN	Fujian	23.720	117.149	0
+Xinzhai		CN	Shaanxi	36.943	107.948	0
+Xinzhaiping		CN	Hunan	29.134	109.892	0
+Xinzhaipo		CN	Hunan	29.285	109.422	0
+Xinzheng		CN	Chongqing	31.237	109.111	0
+Xinzheng		CN	Hainan	18.543	109.624	0
+Xinzheng		CN	Henan	34.397	113.742	0
+Xinzheng		CN	Sichuan	31.275	106.287	0
+Xinzhi		CN	Jiangxi	27.695	114.682	0
+Xinzhou		CN	Guangdong	21.858	112.280	0
+Xinzhou		CN	Guangxi	24.872	105.351	0
+Xinzhou		CN	Guizhou	28.810	107.353	0
+Xinzhou		CN	Hubei	32.179	109.966	0
+Xinzhou		CN	Hunan	29.555	111.881	0
+Xinzhu		CN	Hainan	19.622	110.207	0
+Xinzhu		CN	Shaanxi	34.385	109.055	0
+Xinzhuang		CN	Jiangsu	31.354	119.908	0
+Xinzhuang		CN	Jiangsu	31.537	120.689	0
+Xinzhuang		CN	Jiangxi	28.459	115.080	0
+Xinzhuang		CN	Qinghai	37.062	101.561	0
+Xinzhuang		CN	Shandong	37.501	120.225	0
+Xin’an		CN	Anhui	29.888	117.280	0
+Xin’an		CN	Anhui	32.438	118.409	0
+Xin’an		CN	Guangdong	21.649	110.431	0
+Xin’an		CN	Guangdong	23.121	115.191	0
+Xin’an		CN	Hebei	38.225	114.607	0
+Xin’an		CN	Heilongjiang	44.421	129.119	0
+Xin’an		CN	Henan	33.446	113.679	0
+Xin’an		CN	Henan	34.727	112.133	0
+Xin’an		CN	Hunan	29.650	111.500	0
+Xin’an		CN	Jiangsu	31.798	121.781	0
+Xin’an		CN	Jilin	44.266	127.365	0
+Xin’an		CN	Zhejiang	30.534	120.219	0
+Xin’anbu		CN	Jiangxi	28.267	117.594	0
+Xin’andu		CN	Hubei	30.744	113.927	0
+Xin’anjiang		CN	Zhejiang	29.475	119.271	0
+Xin’e		CN	Heilongjiang	49.149	127.975	0
+Xiongbei		CN	Henan	33.662	112.812	0
+Xiongchi		CN	Gansu	33.406	105.330	0
+Xiongcun		CN	Anhui	29.817	118.437	0
+Xiongguan		CN	Yunnan	24.225	102.801	0
+Xionghe		CN	Hubei	30.084	112.443	0
+Xiongji		CN	Hubei	31.956	112.655	0
+Xiongjiang		CN	Fujian	26.335	118.742	0
+Xiongkou		CN	Hubei	30.306	112.775	0
+Xiongshan		CN	Fujian	27.364	118.857	0
+Xiongyue		CN	Liaoning	40.177	122.123	0
+Xiongzhang		CN	Tibet	28.618	89.362	0
+Xiongzhou		CN	Hebei	38.992	116.101	0
+Xiongzhou		CN	Jiangsu	32.344	118.850	0
+Xiong’erzhai		CN	Beijing	40.278	117.124	0
+Xipeng		CN	Chongqing	29.294	106.321	0
+Xipi		CN	Fujian	25.092	117.011	0
+Xiping		CN	Fujian	25.025	117.940	0
+Xiping		CN	Henan	33.381	114.014	0
+Xiping		CN	Shanxi	40.040	113.605	0
+Xiping		CN	Yunnan	25.598	103.796	0
+Xipingle		CN	Henan	38.273	114.640	0
+Xipingpo		CN	Liaoning	40.448	120.171	0
+Xipu		CN	Fujian	23.699	117.425	0
+Xipu		CN	Sichuan	30.757	103.970	0
+Xipundo		AO	Cuando Province	-16.671	22.221	0
+Xiqi		CN	Hunan	28.982	109.666	0
+Xiqiao		CN	Guangdong	22.946	112.967	0
+Xiqiao		CN	Jiangsu	32.226	120.182	0
+Xiqin		CN	Fujian	26.572	118.110	0
+Xiqiuwan		CN	Hubei	31.144	110.443	0
+Xiqu		CN	Guangdong	22.521	113.357	0
+Xiqu		CN	Sichuan	26.606	101.598	0
+Xiquan		CN	Shaanxi	34.408	109.139	0
+Xireg		CN	Qinghai	36.919	98.445	0
+Xirikxiy		CN	Xinjiang	47.356	88.018	0
+Xisa		CN	Yunnan	23.450	104.708	0
+Xisaishan		CN	Hubei	30.210	115.169	0
+Xishan		CN	Guangdong	24.265	114.422	0
+Xishan		CN	Jiangsu	31.135	120.305	0
+Xishan		CN	Jiangxi	28.552	115.625	0
+Xishan		CN	Qinghai	36.776	101.849	0
+Xishanzui		CN	Inner Mongolia	40.708	108.644	0
+Xishaping		CN	Hunan	29.143	109.528	0
+Xishaqiao		CN	Yunnan	28.303	103.985	0
+Xishenba		CN	Shaanxi	32.805	106.920	0
+Xishiqiao		CN	Jiangsu	31.869	120.088	0
+Xishui		CN	Gansu	38.636	100.178	0
+Xishui		CN	Hainan	19.211	109.560	0
+Xishuijie		CN	Shanxi	39.664	112.233	0
+Xisi		CN	Liaoning	40.966	122.449	0
+Xitan		CN	Fujian	27.010	119.617	0
+Xitan		CN	Ningxia	35.884	105.742	0
+Xitang		CN	Zhejiang	30.947	120.888	0
+Xitangqiao		CN	Zhejiang	30.609	120.983	0
+Xitiangezhuang		CN	Beijing	40.404	116.766	0
+Xitianmu		CN	Zhejiang	30.266	119.472	0
+Xitianwei		CN	Fujian	25.490	119.041	0
+Xitieshan		CN	Qinghai	37.297	95.515	0
+Xiting		CN	Jiangsu	32.119	121.005	0
+Xitou		CN	Anhui	30.011	118.467	0
+Xitou		CN	Guangdong	21.655	111.752	0
+Xitou		CN	Jiangxi	29.454	118.079	0
+Xituan		CN	Jiangsu	33.110	120.418	0
+Xitumenzi		CN	Jilin	43.195	131.073	0
+Xiuduan		CN	Guangdong	24.270	114.855	0
+Xiufeng		CN	Fujian	24.330	116.982	0
+Xiufeng		CN	Guangxi	25.276	110.259	0
+Xiuma		CN	Qinghai	35.055	100.333	0
+Xiumei		CN	Hunan	29.514	111.626	0
+Xiushan		CN	Hunan	28.594	112.035	0
+Xiushan		CN	Yunnan	24.110	102.762	0
+Xiushan		CN	Zhejiang	30.189	122.169	0
+Xiushi		CN	Jiangxi	28.001	115.927	0
+Xiushui		CN	Guangdong	25.171	112.996	0
+Xiushui		CN	Shanxi	38.104	113.389	0
+Xiuwu		CN	Henan	35.229	113.440	0
+Xiuyu		CN	Fujian	25.256	119.035	0
+Xiuzhuan		CN	Fujian	24.104	116.964	0
+Xiwai		CN	Sichuan	31.217	107.475	0
+Xiwang		CN	Jiangxi	27.894	115.703	0
+Xiwang		CN	Shaanxi	34.288	109.057	0
+Xiwa’ertu		CN	Inner Mongolia	48.665	124.269	0
+Xiwei		CN	Fujian	26.190	118.374	0
+Xiwengzhuang		CN	Beijing	40.470	116.839	0
+Xiwu		CN	Anhui	29.906	117.885	0
+Xiwu		CN	Qinghai	33.130	97.347	0
+Xiwu		CN	Shaanxi	34.297	108.566	0
+Xiwu		CN	Zhejiang	29.683	121.484	0
+Xiwulan Bulang		CN	Inner Mongolia	41.119	110.969	0
+Xixi		CN	Chongqing	28.213	120.523	0
+Xixi		CN	Fujian	24.781	116.732	0
+Xixi		CN	Guangdong	22.977	116.175	0
+Xixia		CN	Henan	33.308	111.479	0
+Xixia		CN	Jiangxi	28.859	115.843	0
+Xixia		CN	Zhejiang	28.499	120.485	0
+Xixiangtang		CN	Guangxi	22.838	108.312	0
+Xixiashu		CN	Jiangsu	31.951	119.820	0
+Xixing		CN	Heilongjiang	49.410	127.271	0
+Xixing		CN	Zhejiang	30.189	120.227	0
+Xiyang		CN	Anhui	30.533	118.514	0
+Xiyang		CN	Fujian	25.814	117.434	0
+Xiyang		CN	Guangdong	24.279	116.198	0
+Xiyang		CN	Hubei	31.196	114.860	0
+Xiyang		CN	Shaanxi	34.660	109.009	0
+Xiyang		CN	Yunnan	24.464	102.291	0
+Xiyang		CN	Zhejiang	27.436	119.873	0
+Xiyangjiang		CN	Hunan	27.190	110.829	0
+Xiying		CN	Hebei	36.449	115.294	0
+Xiyuan		CN	Fujian	25.334	117.362	0
+Xiyuan		CN	Jiangxi	29.216	116.423	0
+Xiyuan		CN	Shandong	37.412	122.147	0
+Xiyuan		CN	Zhejiang	28.415	120.838	0
+Xiyuzhuang		CN	Tianjin	39.166	117.157	0
+Xizhahaqi		CN	Liaoning	42.676	122.886	0
+Xizhai		CN	Gansu	34.494	103.802	0
+Xizhai		CN	Shaanxi	34.685	110.050	0
+Xizhaizhuang		CN	Tianjin	38.770	117.002	0
+Xizhangbao		CN	Shaanxi	34.505	108.566	0
+Xizhaotong		CN	Hebei	38.072	114.597	0
+Xizhi		CN	Gansu	33.077	105.356	0
+Xizhong		CN	Henan	38.310	114.939	0
+Xizhou		CN	Zhejiang	29.479	121.673	0
+Xizhu		CN	Jiangsu	31.289	119.567	0
+Xi’an		CN	Guangdong	24.921	112.288	0
+Xi’an		CN	Heilongjiang	44.576	129.609	0
+Xi’an		CN	Hunan	28.467	111.050	0
+Xi’an		CN	Liaoning	40.923	122.235	0
+Xi’ao		CN	Chongqing	28.423	120.392	0
+Xi’ao		CN	Guangdong	24.691	115.262	0

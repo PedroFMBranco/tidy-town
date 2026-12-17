@@ -1,0 +1,3884 @@
+Hangzhou		CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hancheum	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hanchow-fu	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hanczou	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Handzou	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hang Chau	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hang-chiu-chhi	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hang-chou	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hang-chou-shih	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hang-hsien	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hangchow	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hangcsou	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hangdzou	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hanggouo	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hangtsjou	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hangzcouh	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hangzhou City	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Hangzhou Shi	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	hang cow	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	hang zhou	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	hang zhou shi	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	hangacau	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	hangajho'u	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	hanghtshw	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	hangjeou	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	hangjeou si	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	hangju	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	hangzhw	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	haniግzoው	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	hanjha	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	hannaco	CN	Zhejiang	30.294	120.161	11936
+Seoul	Hanyang	KR	Seoul	37.566	126.978	10349
+Seoul	han-yang	KR	Seoul	37.566	126.978	10349
+Seoul	hanseong	KR	Seoul	37.566	126.978	10349
+Harbin		CN	Heilongjiang	45.750	126.650	10010
+Harbin	Ha'erbin	CN	Heilongjiang	45.750	126.650	10010
+Harbin	Ha-erh-pin	CN	Heilongjiang	45.750	126.650	10010
+Harbin	Ha-erh-pin-shih	CN	Heilongjiang	45.750	126.650	10010
+Harbin	Harbin Shi	CN	Heilongjiang	45.750	126.650	10010
+Harbin	Harbin-chhi	CN	Heilongjiang	45.750	126.650	10010
+Harbin	Harbina	CN	Heilongjiang	45.750	126.650	10010
+Harbin	Harbino	CN	Heilongjiang	45.750	126.650	10010
+Harbin	Harbinq	CN	Heilongjiang	45.750	126.650	10010
+Harbin	ha er bin	CN	Heilongjiang	45.750	126.650	10010
+Harbin	ha er bin shi	CN	Heilongjiang	45.750	126.650	10010
+Harbin	ha-eolbin si	CN	Heilongjiang	45.750	126.650	10010
+Harbin	har bin	CN	Heilongjiang	45.750	126.650	10010
+Harbin	harabina	CN	Heilongjiang	45.750	126.650	10010
+Harbin	harbn	CN	Heilongjiang	45.750	126.650	10010
+Harbin	harbyn	CN	Heilongjiang	45.750	126.650	10010
+Harbin	haribini	CN	Heilongjiang	45.750	126.650	10010
+Harbin	harpina	CN	Heilongjiang	45.750	126.650	10010
+Harbin	harubin	CN	Heilongjiang	45.750	126.650	10010
+Harbin	harubin shi	CN	Heilongjiang	45.750	126.650	10010
+Hefei	Hak-bui	CN	Anhui	31.864	117.281	9466
+Hefei	Hap-pui-chhi	CN	Anhui	31.864	117.281	9466
+Hefei	haphai	CN	Anhui	31.864	117.281	9466
+Hanoi		VN	Hanoi	21.024	105.841	8054
+Hanoi	Ha Noi	VN	Hanoi	21.024	105.841	8054
+Hanoi	Ha Nui	VN	Hanoi	21.024	105.841	8054
+Hanoi	Hanoj	VN	Hanoi	21.024	105.841	8054
+Hanoi	Hanoja	VN	Hanoi	21.024	105.841	8054
+Hanoi	Hanojo	VN	Hanoi	21.024	105.841	8054
+Hanoi	Hanojus	VN	Hanoi	21.024	105.841	8054
+Hanoi	Hanoy	VN	Hanoi	21.024	105.841	8054
+Hanoi	hano'i	VN	Hanoi	21.024	105.841	8054
+Hanoi	hanwy	VN	Hanoi	21.024	105.841	8054
+Hanoi	hanxy	VN	Hanoi	21.024	105.841	8054
+Hong Kong	hamga kamga	HK		22.278	114.175	7396
+Hong Kong	hanakana	HK		22.278	114.175	7396
+Hong Kong	hang kang	HK		22.278	114.175	7396
+Hong Kong	hang kang nagaram	HK		22.278	114.175	7396
+Hong Kong	hangakanga	HK		22.278	114.175	7396
+Hong Kong	hankam	HK		22.278	114.175	7396
+Hyderabad	Haidarabadas	IN	Telangana	17.384	78.456	6993
+Hyderabad	Haiderabad	IN	Telangana	17.384	78.456	6993
+Hyderabad	Hajdarabad	IN	Telangana	17.384	78.456	6993
+Hyderabad	Hajderabad	IN	Telangana	17.384	78.456	6993
+Hyderabad	hai de la ba	IN	Telangana	17.384	78.456	6993
+Hyderabad	haidarabada	IN	Telangana	17.384	78.456	6993
+Hyderabad	haidarabadu	IN	Telangana	17.384	78.456	6993
+Hyderabad	haiderabado	IN	Telangana	17.384	78.456	6993
+Hyderabad	haitarapat	IN	Telangana	17.384	78.456	6993
+Hyderabad	hayadarabada ema. karporesana	IN	Telangana	17.384	78.456	6993
+Hyderabad	hayadrabada	IN	Telangana	17.384	78.456	6993
+Cape Town	hao wang jiao zhen	ZA	Western Cape	-33.926	18.423	4773
+Xiamen	Ha Mon	CN	Fujian	24.480	118.082	4617
+Xiamen	Ha-mun-su	CN	Fujian	24.480	118.082	4617
+Yangzhou	Han-chiang	CN	Jiangsu	32.397	119.436	4560
+Haikou		CN	Hainan	20.034	110.347	3002
+Haikou	Ha k'uo-shih	CN	Hainan	20.034	110.347	3002
+Haikou	Hai Khau	CN	Hainan	20.034	110.347	3002
+Haikou	Hai-k'ou-shih	CN	Hainan	20.034	110.347	3002
+Haikou	Hai-k'ou-so-ch'eng	CN	Hainan	20.034	110.347	3002
+Haikou	Hai-kau	CN	Hainan	20.034	110.347	3002
+Haikou	Hai-khau-chhi	CN	Hainan	20.034	110.347	3002
+Haikou	Haijgouj	CN	Hainan	20.034	110.347	3002
+Haikou	Haik-how	CN	Hainan	20.034	110.347	3002
+Haikou	Haikou Shi	CN	Hainan	20.034	110.347	3002
+Haikou	Haikow	CN	Hainan	20.034	110.347	3002
+Haikou	Hajkou	CN	Hainan	20.034	110.347	3002
+Haikou	Hajkouo	CN	Hainan	20.034	110.347	3002
+Haikou	Haykou	CN	Hainan	20.034	110.347	3002
+Haikou	ha'iko	CN	Hainan	20.034	110.347	3002
+Haikou	ha'iko'u	CN	Hainan	20.034	110.347	3002
+Haikou	hai kou	CN	Hainan	20.034	110.347	3002
+Haikou	hai kou shi	CN	Hainan	20.034	110.347	3002
+Haikou	haikeou si	CN	Hainan	20.034	110.347	3002
+Haikou	hayikwe	CN	Hainan	20.034	110.347	3002
+Haikou	haykw	CN	Hainan	20.034	110.347	3002
+Haiphong		VN	Hai Phong	20.865	106.683	2625
+Haiphong	Hai Phong	VN	Hai Phong	20.865	106.683	2625
+Haiphong	Hajfong	VN	Hai Phong	20.865	106.683	2625
+Haiphong	Hajfongo	VN	Hai Phong	20.865	106.683	2625
+Haiphong	Hayfon	VN	Hai Phong	20.865	106.683	2625
+Haiphong	ha'ipham	VN	Hai Phong	20.865	106.683	2625
+Haiphong	ha'iphanga	VN	Hai Phong	20.865	106.683	2625
+Haiphong	ha'iphaunga	VN	Hai Phong	20.865	106.683	2625
+Haiphong	hai fang shi	VN	Hai Phong	20.865	106.683	2625
+Haiphong	haifon	VN	Hai Phong	20.865	106.683	2625
+Haiphong	hayfwng	VN	Hai Phong	20.865	106.683	2625
+Haiphong	hayfwngh	VN	Hai Phong	20.865	106.683	2625
+Haiphong	hayfwnj	VN	Hai Phong	20.865	106.683	2625
+Haiphong	hayiፎniግ	VN	Hai Phong	20.865	106.683	2625
+Havana		CU	Havana	23.133	-82.383	2164
+Havana	Habana	CU	Havana	23.133	-82.383	2164
+Havana	Hafana	CU	Havana	23.133	-82.383	2164
+Havana	Hahvaxnaz	CU	Havana	23.133	-82.383	2164
+Havana	Havanna	CU	Havana	23.133	-82.383	2164
+Havana	Havano	CU	Havana	23.133	-82.383	2164
+Havana	Hawana	CU	Havana	23.133	-82.383	2164
+Havana	ha wa na	CU	Havana	23.133	-82.383	2164
+Havana	habhana	CU	Havana	23.133	-82.383	2164
+Port Harcourt	Harcourt	NG	Rivers State	4.777	7.013	2120
+Port Harcourt	ha ke te gang	NG	Rivers State	4.777	7.013	2120
+Aleppo	Halab	SY	Aleppo	36.201	37.161	2098
+Aleppo	Halapia	SY	Aleppo	36.201	37.161	2098
+Aleppo	Haleb	SY	Aleppo	36.201	37.161	2098
+Aleppo	Haleba	SY	Aleppo	36.201	37.161	2098
+Aleppo	Halep	SY	Aleppo	36.201	37.161	2098
+Aleppo	halaba	SY	Aleppo	36.201	37.161	2098
+Khartoum	Hartum	SD	Khartoum	15.552	32.532	1975
+Khartoum	Hartumo	SD	Khartoum	15.552	32.532	1975
+Khartoum	haleutum	SD	Khartoum	15.552	32.532	1975
+Khartoum	harutsumu	SD	Khartoum	15.552	32.532	1975
+Hamburg		DE	Hamburg	53.551	9.993	1974
+Hamburg	Hamboarch	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hamboerg	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hamboerj	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hamborg	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hambourg	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hamburch	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hamburga	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hamburgas	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hamburgo	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hamburgu	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hamburgum	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hamburk	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hamburq	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hambuurich	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hambörj	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hamepuka	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hammaburg [a. 832]	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hampuri	DE	Hamburg	53.551	9.993	1974
+Hamburg	Hanburgo	DE	Hamburg	53.551	9.993	1974
+Hamburg	haimabaraga	DE	Hamburg	53.551	9.993	1974
+Hamburg	haimbarga	DE	Hamburg	53.551	9.993	1974
+Hamburg	ham bur k	DE	Hamburg	53.551	9.993	1974
+Hamburg	hambuleukeu	DE	Hamburg	53.551	9.993	1974
+Hamburg	hamburgi	DE	Hamburg	53.551	9.993	1974
+Hamburg	hambwrg	DE	Hamburg	53.551	9.993	1974
+Hamburg	hambwrgh	DE	Hamburg	53.551	9.993	1974
+Hamburg	hambwrګ	DE	Hamburg	53.551	9.993	1974
+Hamburg	han bao	DE	Hamburg	53.551	9.993	1974
+Hamburg	han bao shi	DE	Hamburg	53.551	9.993	1974
+Hamburg	hanburuku	DE	Hamburg	53.551	9.993	1974
+Hamburg	haምberiግ	DE	Hamburg	53.551	9.993	1974
+Hyderabad	Haidarabad	PK	Sindh	25.397	68.377	1921
+Hyderabad	Haidarabadas	PK	Sindh	25.397	68.377	1921
+Hyderabad	Hajdarabad	PK	Sindh	25.397	68.377	1921
+Hyderabad	Hajderabad	PK	Sindh	25.397	68.377	1921
+Hyderabad	Hajderabado	PK	Sindh	25.397	68.377	1921
+Hyderabad	Haydarabad	PK	Sindh	25.397	68.377	1921
+Hyderabad	Haydarobod	PK	Sindh	25.397	68.377	1921
+Hyderabad	hai de la ba	PK	Sindh	25.397	68.377	1921
+Hyderabad	haidarabada	PK	Sindh	25.397	68.377	1921
+Hyderabad	haidarabadi	PK	Sindh	25.397	68.377	1921
+Hyderabad	haidelabadeu	PK	Sindh	25.397	68.377	1921
+Hyderabad	haiderabado	PK	Sindh	25.397	68.377	1921
+Erbil	Hawler	IQ	Erbil	36.191	44.009	1613
+Harare		ZW	Harare	-17.828	31.053	1543
+Harare	Hararensis Urbs	ZW	Harare	-17.828	31.053	1543
+Harare	Harareo	ZW	Harare	-17.828	31.053	1543
+Harare	ha la lei	ZW	Harare	-17.828	31.053	1543
+Harare	halale	ZW	Harare	-17.828	31.053	1543
+Harare	harary	ZW	Harare	-17.828	31.053	1543
+Kharkiv	Harkiv	UA	Kharkiv	49.982	36.255	1421
+Kharkiv	Harkiva	UA	Kharkiv	49.982	36.255	1421
+Kharkiv	Harkivo	UA	Kharkiv	49.982	36.255	1421
+Kharkiv	Harkov	UA	Kharkiv	49.982	36.255	1421
+Kharkiv	Harkova	UA	Kharkiv	49.982	36.255	1421
+Kharkiv	ha er ke fu	UA	Kharkiv	49.982	36.255	1421
+Kharkiv	haleukiu	UA	Kharkiv	49.982	36.255	1421
+Kharkiv	harikofu	UA	Kharkiv	49.982	36.255	1421
+Handan		CN	Hebei	36.610	114.488	1358
+Handan	Ham GJan	CN	Hebei	36.610	114.488	1358
+Handan	Han-tan	CN	Hebei	36.610	114.488	1358
+Handan	Han-tan-chhi	CN	Hebei	36.610	114.488	1358
+Handan	Han-tan-hsien	CN	Hebei	36.610	114.488	1358
+Handan	Han-tan-shih	CN	Hebei	36.610	114.488	1358
+Handan	Handanas	CN	Hebei	36.610	114.488	1358
+Handan	Handano	CN	Hebei	36.610	114.488	1358
+Handan	Hang-dang	CN	Hebei	36.610	114.488	1358
+Handan	Hàm Đan	CN	Hebei	36.610	114.488	1358
+Handan	han dan	CN	Hebei	36.610	114.488	1358
+Handan	han dan shi	CN	Hebei	36.610	114.488	1358
+Handan	handan si	CN	Hebei	36.610	114.488	1358
+Heze	Ha Trach	CN	Shandong	35.239	115.474	1347
+Heze	Ha-tek-chhi	CN	Shandong	35.239	115.474	1347
+Changzhi	Handian	CN	Shanxi	36.184	113.105	1215
+Copenhagen	Hafnia	DK	Capital Region	55.676	12.566	1154
+Hengyang	Hanh Duong	CN	Hunan	26.889	112.619	1076
+Xianyang	Ham Duong	CN	Shaanxi	34.338	108.703	1034
+Xianyang	Ham-iong-chhi	CN	Shaanxi	34.338	108.703	1034
+Xianyang	Hang-iong	CN	Shaanxi	34.338	108.703	1034
+Howrah	Haora	IN	West Bengal	22.577	88.319	1028
+Howrah	Haura	IN	West Bengal	22.577	88.319	1028
+Howrah	Hawrah	IN	West Bengal	22.577	88.319	1028
+Howrah	ha'ora	IN	West Bengal	22.577	88.319	1028
+Hanzhong		CN	Shaanxi	33.075	107.022	1007
+Hanzhong	Han Trung	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	Han-chung	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	Han-chung-fu	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	Han-chung-shih	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	Han-tiong-chhi	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	Hang-dung	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	Hantai	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	Hantai Qu	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	Hanzhong Shi	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	han tai	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	han tai qu	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	han zhong	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	han zhong shi	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	hanjung si	CN	Shaanxi	33.075	107.022	1007
+Hezhou	Ha Chau	CN	Guangxi	24.404	111.567	1005
+Xiaogan	Hau-gang	CN	Hubei	30.927	113.922	908
+Xiaogan	Hau-kam-chhi	CN	Hubei	30.927	113.922	908
+Wuchuan	Hai-lu	CN	Guangdong	21.457	110.766	907
+Jiaojiang	Hai-men-chen	CN	Zhejiang	28.698	121.473	826
+Jiaojiang	Haimen	CN	Zhejiang	28.698	121.473	826
+Hermosillo	haramosilo	MX	Sonora	29.089	-110.967	812
+Hermosillo	harmosilo	MX	Sonora	29.089	-110.967	812
+Hamamatsu		JP	Shizuoka	34.700	137.733	792
+Hamamatsu	Hamamacu	JP	Shizuoka	34.700	137.733	792
+Hamamatsu	Hamamatsu City	JP	Shizuoka	34.700	137.733	792
+Hamamatsu	Hamamatsu-shi	JP	Shizuoka	34.700	137.733	792
+Hamamatsu	Hamamatu	JP	Shizuoka	34.700	137.733	792
+Hamamatsu	Hamamatu-chhi	JP	Shizuoka	34.700	137.733	792
+Hamamatsu	ha ma masu	JP	Shizuoka	34.700	137.733	792
+Hamamatsu	hamamasseu si	JP	Shizuoka	34.700	137.733	792
+Hamamatsu	hamamatsw	JP	Shizuoka	34.700	137.733	792
+Hamamatsu	hamamatsw  shyzwywka	JP	Shizuoka	34.700	137.733	792
+Hegang	Hac Cuong	CN	Heilongjiang	47.347	130.290	743
+Hegang	Hao-kang	CN	Heilongjiang	47.347	130.290	743
+Hegang	Hao-kang-shih	CN	Heilongjiang	47.347	130.290	743
+Helsinki	hailasiki	FI	Uusimaa	60.170	24.935	659
+Dongcun	Haiyang	CN	Shandong	36.777	121.160	658
+Hebi	Hac Bich	CN	Henan	35.732	114.286	635
+Hebi	Hao-pi	CN	Henan	35.732	114.286	635
+Hebi	Hao-pi-chen	CN	Henan	35.732	114.286	635
+Hebi	Hao-pi-chi	CN	Henan	35.732	114.286	635
+Hebi	Hao-pi-shih	CN	Henan	35.732	114.286	635
+Khabarovsk	Habarovsk	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	Habarovska	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	Habarovszk	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	ha ba luo fu si ke	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	habalobseukeu	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	habarofusuku	RU	Khabarovsk	48.462	135.097	618
+Ha'il		SA	Ha'il Region	27.522	41.691	606
+Ha'il	Hael	SA	Ha'il Region	27.522	41.691	606
+Ha'il	Hail	SA	Ha'il Region	27.522	41.691	606
+Ha'il	Hajel	SA	Ha'il Region	27.522	41.691	606
+Ha'il	Hayil	SA	Ha'il Region	27.522	41.691	606
+Ha'il	haila	SA	Ha'il Region	27.522	41.691	606
+Ha'il	hairu	SA	Ha'il Region	27.522	41.691	606
+Ha'il	hayela	SA	Ha'il Region	27.522	41.691	606
+Ha'il	hayiል	SA	Ha'il Region	27.522	41.691	606
+Ha'il	hayl	SA	Ha'il Region	27.522	41.691	606
+Vladivostok	Hai-Shen-Wai	RU	Primorye	43.106	131.874	605
+Vladivostok	hai can wai	RU	Primorye	43.106	131.874	605
+Vladivostok	hai can wei	RU	Primorye	43.106	131.874	605
+Hachiōji		JP	Tokyo	35.656	139.324	579
+Hachiōji	Hachiouji	JP	Tokyo	35.656	139.324	579
+Hachiōji	Haciodzis	JP	Tokyo	35.656	139.324	579
+Hachiōji	Haciogi	JP	Tokyo	35.656	139.324	579
+Hachiōji	Hatiozi	JP	Tokyo	35.656	139.324	579
+Hachiōji	Hatiozi-chhi	JP	Tokyo	35.656	139.324	579
+Hachiōji	ha chi xo ci	JP	Tokyo	35.656	139.324	579
+Hachiōji	hachioji si	JP	Tokyo	35.656	139.324	579
+Hachiōji	hatshywwjy	JP	Tokyo	35.656	139.324	579
+Hamilton		CA	Ontario	43.250	-79.850	569
+Hamilton	Hamilton i Ontario	CA	Ontario	43.250	-79.850	569
+Hamilton	Hamiltona	CA	Ontario	43.250	-79.850	569
+Hamilton	Hamiltonas	CA	Ontario	43.250	-79.850	569
+Hamilton	Hamiltono	CA	Ontario	43.250	-79.850	569
+Hamilton	ha mi er dun	CA	Ontario	43.250	-79.850	569
+Hamilton	haemilteon	CA	Ontario	43.250	-79.850	569
+Hamilton	hamiruton	CA	Ontario	43.250	-79.850	569
+Hamilton	hamyltwn	CA	Ontario	43.250	-79.850	569
+Hamhŭng		KP	South Hamgyong	39.918	127.536	559
+Hamhŭng	Hamheung	KP	South Hamgyong	39.918	127.536	559
+Hamhŭng	Hamhungas	KP	South Hamgyong	39.918	127.536	559
+Hamhŭng	Hamhungo	KP	South Hamgyong	39.918	127.536	559
+Hamhŭng	hamahuga	KP	South Hamgyong	39.918	127.536	559
+Hamhŭng	hamahum	KP	South Hamgyong	39.918	127.536	559
+Hamhŭng	hamahunga	KP	South Hamgyong	39.918	127.536	559
+Hamhŭng	hamheungsi	KP	South Hamgyong	39.918	127.536	559
+Hamhŭng	hamhwngh	KP	South Hamgyong	39.918	127.536	559
+Hamhŭng	haምሁniግ	KP	South Hamgyong	39.918	127.536	559
+Xinzhou	Han Chau	CN	Shanxi	38.409	112.733	545
+Hamadān		IR	Hamadan Province	34.799	48.515	528
+Hamadān	Hamedan	IR	Hamadan Province	34.799	48.515	528
+Hengshui	Hanh Thuy	CN	Hebei	37.739	115.683	522
+Hannover		DE	Lower Saxony	52.371	9.733	515
+Hannover	Hannauver	DE	Lower Saxony	52.371	9.733	515
+Hannover	Hannober	DE	Lower Saxony	52.371	9.733	515
+Hannover	Hannova	DE	Lower Saxony	52.371	9.733	515
+Hannover	Hannovera	DE	Lower Saxony	52.371	9.733	515
+Hannover	Hannovere	DE	Lower Saxony	52.371	9.733	515
+Hannover	Hannower	DE	Lower Saxony	52.371	9.733	515
+Hannover	Hanobhar	DE	Lower Saxony	52.371	9.733	515
+Hannover	Hanofer	DE	Lower Saxony	52.371	9.733	515
+Hannover	Hanover	DE	Lower Saxony	52.371	9.733	515
+Hannover	Hanoveri	DE	Lower Saxony	52.371	9.733	515
+Hannover	Hanoveris	DE	Lower Saxony	52.371	9.733	515
+Hannover	Hanovra	DE	Lower Saxony	52.371	9.733	515
+Hannover	Hanovre	DE	Lower Saxony	52.371	9.733	515
+Hannover	Hanovro	DE	Lower Saxony	52.371	9.733	515
+Hannover	Hanower	DE	Lower Saxony	52.371	9.733	515
+Hannover	Hanowery	DE	Lower Saxony	52.371	9.733	515
+Hannover	hainovara	DE	Lower Saxony	52.371	9.733	515
+Hannover	han no wexr	DE	Lower Saxony	52.371	9.733	515
+Hannover	han nuo wei	DE	Lower Saxony	52.371	9.733	515
+Hannover	hanobeo	DE	Lower Saxony	52.371	9.733	515
+Hannover	hanofa	DE	Lower Saxony	52.371	9.733	515
+Hannover	hanophara	DE	Lower Saxony	52.371	9.733	515
+Hannover	hanovara	DE	Lower Saxony	52.371	9.733	515
+Hannover	hanwfr	DE	Lower Saxony	52.371	9.733	515
+Hāthazāri		BD	Chittagong	22.505	91.813	498
+Hargeysa		SO	Woqooyi Galbeed	9.560	44.065	478
+Hargeysa	Hargeisa	SO	Woqooyi Galbeed	9.560	44.065	478
+Hargeysa	Hargesa	SO	Woqooyi Galbeed	9.560	44.065	478
+Hargeysa	harage'isa	SO	Woqooyi Galbeed	9.560	44.065	478
+Hargeysa	haragesa	SO	Woqooyi Galbeed	9.560	44.065	478
+Hargeysa	harigeyisa	SO	Woqooyi Galbeed	9.560	44.065	478
+Hargeysa	harugeisa	SO	Woqooyi Galbeed	9.560	44.065	478
+The Hague	Haag	NL	South Holland	52.077	4.299	474
+The Hague	Hag	NL	South Holland	52.077	4.299	474
+The Hague	Haga	NL	South Holland	52.077	4.299	474
+The Hague	Hago	NL	South Holland	52.077	4.299	474
+The Hague	Hague	NL	South Holland	52.077	4.299	474
+The Hague	haaga	NL	South Holland	52.077	4.299	474
+The Hague	hai ya	NL	South Holland	52.077	4.299	474
+Mesa	Hayden	US	Arizona	33.422	-111.823	472
+Halifax		CA	Nova Scotia	44.643	-63.577	472
+Halifax	Halifaks	CA	Nova Scotia	44.643	-63.577	472
+Halifax	hailiphaikasa	CA	Nova Scotia	44.643	-63.577	472
+Halifax	hailiphaiksa	CA	Nova Scotia	44.643	-63.577	472
+Halifax	haliፋkisi	CA	Nova Scotia	44.643	-63.577	472
+Halifax	halyfaks	CA	Nova Scotia	44.643	-63.577	472
+Halifax	harifakkusu	CA	Nova Scotia	44.643	-63.577	472
+Heyuan	Ha Nguyen	CN	Guangdong	23.733	114.683	464
+Ḩamāh		SY	Hama	35.132	36.758	461
+Ḩamāh	Hamao	SY	Hama	35.132	36.758	461
+Ḩamāh	Hamath	SY	Hama	35.132	36.758	461
+Nazrēt	Hadama	ET	Oromiya	8.550	39.267	457
+Xalapa de Enríquez	harapa・de・enrikesu	MX	Veracruz	19.531	-96.916	425
+Al Ḩasakah	Hasaka	SY	Al-Hasakah	36.502	40.748	422
+Al Ḩasakah	Hasakah	SY	Al-Hasakah	36.502	40.748	422
+Al Ḩasakah	Hasakeh	SY	Al-Hasakah	36.502	40.748	422
+Al Ḩasakah	Haseke	SY	Al-Hasakah	36.502	40.748	422
+Al Ḩasakah	Hasijih	SY	Al-Hasakah	36.502	40.748	422
+Al Ḩasakah	Hassake	SY	Al-Hasakah	36.502	40.748	422
+Al Ḩasakah	Hassetche	SY	Al-Hasakah	36.502	40.748	422
+Al Ḩasakah	Hasskih	SY	Al-Hasakah	36.502	40.748	422
+Awasa	Hawaasa	ET	Sidama Region	7.062	38.476	422
+Awasa	Hawassa	ET	Sidama Region	7.062	38.476	422
+Awasa	hawasa	ET	Sidama Region	7.062	38.476	422
+Wandsbek	Hamburg-Wandsbek	DE	Hamburg	53.583	10.083	411
+Antakya	Hatay	TR	Hatay	36.207	36.157	399
+Hancheng		CN	Shaanxi	35.460	110.429	397
+Hancheng	Han-ch'eng-hsien	CN	Shaanxi	35.460	110.429	397
+Khamis Mushait	Hamis Musajt	SA	'Asir Region	18.300	42.733	388
+Khamis Mushait	Hamis Musayt	SA	'Asir Region	18.300	42.733	388
+Khamis Mushait	hai mi si mu xie te	SA	'Asir Region	18.300	42.733	388
+Khamis Mushait	hamiseumusyaiteu	SA	'Asir Region	18.300	42.733	388
+Honolulu	Hana-Rura	US	Hawaii	21.307	-157.858	351
+Honolulu	Hana-ruru	US	Hawaii	21.307	-157.858	351
+Honolulu	hanalulu	US	Hawaii	21.307	-157.858	351
+Honolulu	hanululu	US	Hawaii	21.307	-157.858	351
+Chifeng	Ha-ta	CN	Inner Mongolia	42.268	118.964	347
+Ḩadā’iq al Qubbah		EG	Cairo	30.088	31.284	340
+Holguín	halagu'ina	CU	Holguín Province	20.887	-76.263	319
+Hafizabad		PK	Punjab	32.071	73.688	319
+Hamburg-Nord		DE	Hamburg	53.589	9.984	316
+Hamburg-Nord	Hamborg-Noord	DE	Hamburg	53.589	9.984	316
+Hamburg-Nord	Hamburgo-Norte	DE	Hamburg	53.589	9.984	316
+Hamburg-Nord	Hamburgum Septentrionale	DE	Hamburg	53.589	9.984	316
+Hamburg-Nord	han bao bei qu	DE	Hamburg	53.589	9.984	316
+Hai Bà Trưng		VN	Hanoi	21.013	105.848	304
+Hai Bà Trưng	Hai BaTrung	VN	Hanoi	21.013	105.848	304
+Hamburg-Mitte		DE	Hamburg	53.550	10.017	301
+Hamburg-Mitte	Hamborg-Mitt	DE	Hamburg	53.550	10.017	301
+Hamburg-Mitte	Hamburg-Centru	DE	Hamburg	53.550	10.017	301
+Hamburg-Mitte	Hamburgo-Centro	DE	Hamburg	53.550	10.017	301
+Hamburg-Mitte	Hamburgum Media Urbs	DE	Hamburg	53.550	10.017	301
+Hamburg-Mitte	han bao zhong qu	DE	Hamburg	53.550	10.017	301
+Baiyin	Hao-chia-ch'uan	CN	Gansu	36.547	104.170	294
+Adıyaman	Hasan Mansur	TR	Adıyaman Province	37.764	38.276	291
+Marienthal	Hamburg-Marienthal	DE	Hamburg	53.567	10.083	287
+Haifa		IL	Haifa	32.813	34.999	285
+Haifa	Hajfa	IL	Haifa	32.813	34.999	285
+Haifa	Hajfo	IL	Haifa	32.813	34.999	285
+Haifa	Hayfa	IL	Haifa	32.813	34.999	285
+Haifa	ha'ipha	IL	Haifa	32.813	34.999	285
+Haifa	hai fa	IL	Haifa	32.813	34.999	285
+Haifa	haipa	IL	Haifa	32.813	34.999	285
+Haifa	haipha	IL	Haifa	32.813	34.999	285
+Hakodate		JP	Hokkaido	41.776	140.737	276
+Hakodate	Hakodate-chhi	JP	Hokkaido	41.776	140.737	276
+Hakodate	ha koa da tea	JP	Hokkaido	41.776	140.737	276
+Hakodate	hakodate si	JP	Hokkaido	41.776	140.737	276
+Hakodate	hakwdath	JP	Hokkaido	41.776	140.737	276
+Hakodate	hakwdath  hwkaydw	JP	Hokkaido	41.776	140.737	276
+Hakodate	han guan	JP	Hokkaido	41.776	140.737	276
+Hakodate	han guan shi	JP	Hokkaido	41.776	140.737	276
+Hafar Al-Batin		SA	Eastern Province	28.433	45.971	272
+Hafar Al-Batin	Haffar El Batin	SA	Eastern Province	28.433	45.971	272
+Hạ Long		VN	Quảng Ninh	20.950	107.073	270
+Hạ Long	ha lam	VN	Quảng Ninh	20.950	107.073	270
+Hạ Long	ha lang	VN	Quảng Ninh	20.950	107.073	270
+Hạ Long	ha langa	VN	Quảng Ninh	20.950	107.073	270
+Hạ Long	ha lon'ga	VN	Quảng Ninh	20.950	107.073	270
+Hạ Long	ha loniግ	VN	Quảng Ninh	20.950	107.073	270
+Hạ Long	ha lwng	VN	Quảng Ninh	20.950	107.073	270
+Hạ Long	hallong	VN	Quảng Ninh	20.950	107.073	270
+Hạ Long	halwnj	VN	Quảng Ninh	20.950	107.073	270
+Hạ Long	haron shi	VN	Quảng Ninh	20.950	107.073	270
+Southampton	Hantonia	GB	England	50.904	-1.404	270
+Southampton	Hantonne	GB	England	50.904	-1.404	270
+Eimsbüttel	Hambourg-Eimsbuettel	DE	Hamburg	53.574	9.957	269
+Eimsbüttel	Hambourg-Eimsbüttel	DE	Hamburg	53.574	9.957	269
+Eimsbüttel	Hamburg-Eimsbuettel	DE	Hamburg	53.574	9.957	269
+Eimsbüttel	Hamburg-Eimsbüttel	DE	Hamburg	53.574	9.957	269
+Hà Tĩnh		VN	Hà Tĩnh Province	18.343	105.906	266
+Hà Tĩnh	Ha Thin	VN	Hà Tĩnh Province	18.343	105.906	266
+Hà Tĩnh	ha tina	VN	Hà Tĩnh Province	18.343	105.906	266
+Hà Tĩnh	ha tinha	VN	Hà Tĩnh Province	18.343	105.906	266
+Hà Tĩnh	ha tinihi	VN	Hà Tĩnh Province	18.343	105.906	266
+Hà Tĩnh	ha tiy	VN	Hà Tĩnh Province	18.343	105.906	266
+Hà Tĩnh	ha tyn	VN	Hà Tĩnh Province	18.343	105.906	266
+Hà Tĩnh	ha tynh	VN	Hà Tĩnh Province	18.343	105.906	266
+Hà Tĩnh	hatin	VN	Hà Tĩnh Province	18.343	105.906	266
+Hà Tĩnh	hattin	VN	Hà Tĩnh Province	18.343	105.906	266
+Ratlām	Hatlam	IN	Madhya Pradesh	23.330	75.040	265
+Nianbo	Haidong	CN	Qinghai	36.480	102.416	260
+Nianbo	hai dong shi	CN	Qinghai	36.480	102.416	260
+Hanam		KR	Gyeonggi-do	37.540	127.206	254
+Hanam	Hanam-si	KR	Gyeonggi-do	37.540	127.206	254
+Hanam	hanamsi	KR	Gyeonggi-do	37.540	127.206	254
+Novo Hamburgo	Hamburgo	BR	Rio Grande do Sul	-29.678	-51.131	254
+Ḩayy Khildā		JO	Amman	31.992	35.840	251
+Altona	Hamburg-Altona	DE	Hamburg	53.550	9.933	250
+Altona	Hamburgo-Altona	DE	Hamburg	53.550	9.933	250
+Altona	hanburuku=arutona	DE	Hamburg	53.550	9.933	250
+Hami		CN	Xinjiang	42.834	93.506	246
+Hami	Ha-mi-ch'eng-chen	CN	Xinjiang	42.834	93.506	246
+Hami	Ha-mi-chen	CN	Xinjiang	42.834	93.506	246
+Hami	Ha-mi-hsien	CN	Xinjiang	42.834	93.506	246
+Hami	Ha-mi-shih	CN	Xinjiang	42.834	93.506	246
+Hami	ha mi de qu	CN	Xinjiang	42.834	93.506	246
+Hami	ha mi shi	CN	Xinjiang	42.834	93.506	246
+Gaborone	haborone	BW	Gaborone	-24.655	25.909	246
+Hāpur		IN	Uttar Pradesh	28.730	77.781	243
+Hải Dương		VN	Hai Phong	20.941	106.333	241
+Hải Dương	Hai Doong	VN	Hai Phong	20.941	106.333	241
+Hải Dương	Hai dzung	VN	Hai Phong	20.941	106.333	241
+Hải Dương	Hai-Doung	VN	Hai Phong	20.941	106.333	241
+Hải Dương	Haidong	VN	Hai Phong	20.941	106.333	241
+Katihar	Hafiz Saifganj	IN	Bihar	25.539	87.570	241
+Hachinohe		JP	Aomori	40.500	141.500	239
+Balıkesir	Hadrianutherae	TR	Balıkesir	39.649	27.886	238
+Halle (Saale)		DE	Saxony-Anhalt	51.482	11.979	238
+Halle (Saale)	Halle / Sachsen-Anhalt	DE	Saxony-Anhalt	51.482	11.979	238
+Halle (Saale)	Halle an der Saale	DE	Saxony-Anhalt	51.482	11.979	238
+Halle (Saale)	Halle sul Saale	DE	Saxony-Anhalt	51.482	11.979	238
+Halle (Saale)	Halle-on-the-Saale	DE	Saxony-Anhalt	51.482	11.979	238
+Halle (Saale)	hale	DE	Saxony-Anhalt	51.482	11.979	238
+Halle (Saale)	halh	DE	Saxony-Anhalt	51.482	11.979	238
+Halle (Saale)	hare	DE	Saxony-Anhalt	51.482	11.979	238
+Hialeah	Hajalija	US	Florida	25.858	-80.278	237
+Hialeah	hai e li ya	US	Florida	25.858	-80.278	237
+Hialeah	haiaria	US	Florida	25.858	-80.278	237
+Hialeah	haieollia	US	Florida	25.858	-80.278	237
+Hialeah	hayali'ah	US	Florida	25.858	-80.278	237
+Fremont	Hardscrabble	US	California	37.548	-121.989	232
+Mariupol	Hayeren	UA	Donetsk	47.095	37.541	230
+Ḩalwān		EG	Cairo	29.841	31.301	230
+Blagoveshchensk	Hailanboo	RU	Amur Oblast	50.276	127.526	225
+Blagoveshchensk	Hailanpao	RU	Amur Oblast	50.276	127.526	225
+Blagoveshchensk	hai lan pao	RU	Amur Oblast	50.276	127.526	225
+Nadiād	Hadiad	IN	Gujarat	22.694	72.862	225
+Heihe	Hac Ha	CN	Heilongjiang	50.244	127.490	224
+Heihe	Haik-o	CN	Heilongjiang	50.244	127.490	224
+Heihe	hayhy	CN	Heilongjiang	50.244	127.490	224
+Haeju		KP	South Hwanghae	38.041	125.715	222
+Haeju	Hai-dschu	KP	South Hwanghae	38.041	125.715	222
+Haeju	Hai-ju	KP	South Hwanghae	38.041	125.715	222
+Haeju	Hai-tjyou	KP	South Hwanghae	38.041	125.715	222
+Haeju	Haijuube	KP	South Hwanghae	38.041	125.715	222
+Haeju	Haitcheou	KP	South Hwanghae	38.041	125.715	222
+Haeju	hai zhou	KP	South Hwanghae	38.041	125.715	222
+Haeju	haju	KP	South Hwanghae	38.041	125.715	222
+Haeju	hajw	KP	South Hwanghae	38.041	125.715	222
+Haeju	hayu	KP	South Hwanghae	38.041	125.715	222
+Sousse	Hadrumetum	TN	Sousse Governorate	35.825	10.637	222
+Wuhai	Hai-p'o-wan-shih	CN	Inner Mongolia	39.684	106.816	218
+Wuhai	Hai-po-wan	CN	Inner Mongolia	39.684	106.816	218
+Wuhai	Haibowan	CN	Inner Mongolia	39.684	106.816	218
+Wuhai	hai bo wan	CN	Inner Mongolia	39.684	106.816	218
+Wangsa Maju	Hawthornden	MY	Kuala Lumpur	3.201	101.740	216
+Huntsville	Hantsvila	US	Alabama	34.730	-86.586	215
+Huntsville	Hantsvilis	US	Alabama	34.730	-86.586	215
+Huntsville	Hantsvill	US	Alabama	34.730	-86.586	215
+Huntsville	hantsabhila	US	Alabama	34.730	-86.586	215
+Huntsville	hantsubiru	US	Alabama	34.730	-86.586	215
+Huntsville	hantswyl  alabama	US	Alabama	34.730	-86.586	215
+Cape Coast	hai an jiao	GH	Central	5.105	-1.247	212
+Hailar		CN	Inner Mongolia	49.200	119.700	211
+Hailar	Hai-la-erh	CN	Inner Mongolia	49.200	119.700	211
+Hailar	Hai-la-erh-shih	CN	Inner Mongolia	49.200	119.700	211
+Hailar	Hailar Shi	CN	Inner Mongolia	49.200	119.700	211
+Hailar	Hairaru	CN	Inner Mongolia	49.200	119.700	211
+Hailar	hai la er qu	CN	Inner Mongolia	49.200	119.700	211
+Hailar	hairaru qu	CN	Inner Mongolia	49.200	119.700	211
+Hangu		CN	Tianjin	39.249	117.789	208
+Hangu	Han-ku	CN	Tianjin	39.249	117.789	208
+Hangu	Han-ku-shih	CN	Tianjin	39.249	117.789	208
+Debrecen	Hadhazytelep	HU	Hajdú-Bihar	47.532	21.624	202
+Debrecen	Hajduszentgyorgy	HU	Hajdú-Bihar	47.532	21.624	202
+Huntington Beach	Hantington Bycas	US	California	33.660	-117.999	202
+Huntington Beach	han ting tan bich	US	California	33.660	-117.999	202
+Huntington Beach	hantingatana bica	US	California	33.660	-117.999	202
+Huntington Beach	hantintonbichi	US	California	33.660	-117.999	202
+Huntington Beach	hantyngtwn bych  kalyfrnya	US	California	33.660	-117.999	202
+Hagen		DE	North Rhine-Westphalia	51.361	7.472	199
+Hagen	hageni	DE	North Rhine-Westphalia	51.361	7.472	199
+Hagen	haghn	DE	North Rhine-Westphalia	51.361	7.472	199
+Hagen	hagn	DE	North Rhine-Westphalia	51.361	7.472	199
+Hagen	hajn	DE	North Rhine-Westphalia	51.361	7.472	199
+Hagen	hajyn	DE	North Rhine-Westphalia	51.361	7.472	199
+Hanfeng		CN	Chongqing	31.169	108.403	197
+Hanfeng	Hanfeng Jiedao	CN	Chongqing	31.169	108.403	197
+Hanfeng	han feng	CN	Chongqing	31.169	108.403	197
+Hanfeng	han feng jie dao	CN	Chongqing	31.169	108.403	197
+Hyesan	haysan	KP	Yanggang-do	41.402	128.178	193
+Hamilton		NZ	Waikato Region	-37.783	175.283	192
+Hamilton	Hameldun	NZ	Waikato Region	-37.783	175.283	192
+Hamilton	Hamilton City	NZ	Waikato Region	-37.783	175.283	192
+Hamilton	Hamilton pa New Zealand	NZ	Waikato Region	-37.783	175.283	192
+Hamilton	Hamiltonas	NZ	Waikato Region	-37.783	175.283	192
+Hamilton	ha mi er dun	NZ	Waikato Region	-37.783	175.283	192
+Hamilton	haemilteon	NZ	Waikato Region	-37.783	175.283	192
+Hamilton	haimilatana	NZ	Waikato Region	-37.783	175.283	192
+Hamilton	haimiltana	NZ	Waikato Region	-37.783	175.283	192
+Hamilton	hamiruton	NZ	Waikato Region	-37.783	175.283	192
+Hamilton	hamiልteni	NZ	Waikato Region	-37.783	175.283	192
+Hamilton	hamltn	NZ	Waikato Region	-37.783	175.283	192
+Hamilton	hamyltwn	NZ	Waikato Region	-37.783	175.283	192
+Hat Yai		TH	Songkhla	7.008	100.477	192
+Hat Yai	Haad Yai	TH	Songkhla	7.008	100.477	192
+Hat Yai	Had Yai	TH	Songkhla	7.008	100.477	192
+Hat Yai	Hatjaj	TH	Songkhla	7.008	100.477	192
+Hat Yai	Hatjajus	TH	Songkhla	7.008	100.477	192
+Hat Yai	Hatyai	TH	Songkhla	7.008	100.477	192
+Hat Yai	has-yai	TH	Songkhla	7.008	100.477	192
+Hat Yai	hat yay	TH	Songkhla	7.008	100.477	192
+Hat Yai	hatoyai jun	TH	Songkhla	7.008	100.477	192
+Haicheng		CN	Liaoning	40.852	122.748	192
+Haicheng	Hai-ch'eng-chen	CN	Liaoning	40.852	122.748	192
+Haicheng	Hai-ch'eng-hsien	CN	Liaoning	40.852	122.748	192
+Haicheng	Haicheng Shi	CN	Liaoning	40.852	122.748	192
+Haicheng	Haitschong	CN	Liaoning	40.852	122.748	192
+Haicheng	hai cheng	CN	Liaoning	40.852	122.748	192
+Haicheng	hai cheng shi	CN	Liaoning	40.852	122.748	192
+Zawiya	Haraf Az Zawiyah	LY	Az Zawiyah	32.752	12.728	186
+Zawiya	Harat az Zawiyah	LY	Az Zawiyah	32.752	12.728	186
+Haridwar		IN	Uttarakhand	29.948	78.160	186
+Haridwar	Hardwar	IN	Uttarakhand	29.948	78.160	186
+Haridwar	Haridvar	IN	Uttarakhand	29.948	78.160	186
+Haridwar	haraduraara	IN	Uttarakhand	29.948	78.160	186
+Haridwar	haradvara	IN	Uttarakhand	29.948	78.160	186
+Haridwar	haridowaru	IN	Uttarakhand	29.948	78.160	186
+Haridwar	haridu'ara	IN	Uttarakhand	29.948	78.160	186
+Haridwar	haridvara	IN	Uttarakhand	29.948	78.160	186
+Haridwar	haridvaram	IN	Uttarakhand	29.948	78.160	186
+Le Havre	Havr	FR	Normandy	49.493	0.108	186
+Le Havre	Havra	FR	Normandy	49.493	0.108	186
+Le Havre	Havras	FR	Normandy	49.493	0.108	186
+Le Havre	Havre	FR	Normandy	49.493	0.108	186
+Le Havre	Havro	FR	Normandy	49.493	0.108	186
+Le Havre	Hawr	FR	Normandy	49.493	0.108	186
+Le Havre	havri	FR	Normandy	49.493	0.108	186
+Edirne	Hadrianople	TR	Edirne	41.677	26.556	180
+Edirne	Hadrianopolis	TR	Edirne	41.677	26.556	180
+Hamm		DE	North Rhine-Westphalia	51.680	7.821	179
+Hamm	Hamas	DE	North Rhine-Westphalia	51.680	7.821	179
+Hamm	Hammona	DE	North Rhine-Westphalia	51.680	7.821	179
+Hamm	Hamo	DE	North Rhine-Westphalia	51.680	7.821	179
+Hamm	ha mu	DE	North Rhine-Westphalia	51.680	7.821	179
+Hamm	hami	DE	North Rhine-Westphalia	51.680	7.821	179
+Hamm	hamu	DE	North Rhine-Westphalia	51.680	7.821	179
+Chlef	halepha	DZ	Chlef	36.165	1.335	179
+Ciudad Camilo Cienfuegos	Habana del Este	CU	Havana	23.161	-82.328	178
+Hashtsāl		IN	Delhi	28.634	77.058	177
+Tempe	Haydens Butte	US	Arizona	33.415	-111.909	176
+Tempe	Haydens Ferry	US	Arizona	33.415	-111.909	176
+Tempe	Haydens Mill	US	Arizona	33.415	-111.909	176
+Khān Yūnis	Hanut Yona	PS	Gaza Strip	31.340	34.306	173
+Isparta	Hamid	TR	Isparta	37.764	30.552	172
+Isparta	Hamid-Abad	TR	Isparta	37.764	30.552	172
+Isparta	Hamitabat	TR	Isparta	37.764	30.552	172
+Haldia		IN	West Bengal	22.060	88.110	171
+Harburg		DE	Hamburg	53.461	9.984	169
+Harburg	Hambourg-Harburg	DE	Hamburg	53.461	9.984	169
+Harburg	Hamburg-Harburg	DE	Hamburg	53.461	9.984	169
+Harburg	Hamburgo-Harburgo	DE	Hamburg	53.461	9.984	169
+Harburg	Harburg an Elbe	DE	Hamburg	53.461	9.984	169
+Harburg	han bao qu	DE	Hamburg	53.461	9.984	169
+Hasilpur		PK	Punjab	29.692	72.546	168
+Hasilpur	Hasilpura	PK	Punjab	29.692	72.546	168
+Hasilpur	Hasipur	PK	Punjab	29.692	72.546	168
+Hasilpur	ha si li pu	PK	Punjab	29.692	72.546	168
+Hasilpur	ha si phxr thach sil	PK	Punjab	29.692	72.546	168
+Hasilpur	hacilppur tehasil	PK	Punjab	29.692	72.546	168
+Hasilpur	haseupilleo tesil	PK	Punjab	29.692	72.546	168
+Hasilpur	hashipuru	PK	Punjab	29.692	72.546	168
+Hasilpur	hasilapora tesila	PK	Punjab	29.692	72.546	168
+Hasilpur	hasilapura tahasila	PK	Punjab	29.692	72.546	168
+Hasilpur	hasilapura tahesila	PK	Punjab	29.692	72.546	168
+Hasilpur	hasilpur tahasil	PK	Punjab	29.692	72.546	168
+Hasilpur	hasilpur tehsil	PK	Punjab	29.692	72.546	168
+Hasilpur	hasl pwr	PK	Punjab	29.692	72.546	168
+Hasilpur	hasylbwr	PK	Punjab	29.692	72.546	168
+Hollywood	hali'uda	US	California	34.098	-118.327	168
+Hollywood	halivud	US	California	34.098	-118.327	168
+Hollywood	halivut	US	California	34.098	-118.327	168
+Hollywood	halliudeu	US	California	34.098	-118.327	168
+Hollywood	halywwd	US	California	34.098	-118.327	168
+Hollywood	halywwd  ls‌anjls	US	California	34.098	-118.327	168
+Hollywood	hao lai wu	US	California	34.098	-118.327	168
+Hollywood	hariuddo	US	California	34.098	-118.327	168
+Ḩawallī		KW	Hawalli	29.333	48.029	164
+Ḩawallī	Havalli	KW	Hawalli	29.333	48.029	164
+Ḩawallī	Hawali-nogra	KW	Hawalli	29.333	48.029	164
+Ḩawallī	Hawally	KW	Hawalli	29.333	48.029	164
+Ḩawallī	Hawaly	KW	Hawalli	29.333	48.029	164
+Ḩawallī	ha'oyali	KW	Hawalli	29.333	48.029	164
+Ḩawallī	havali	KW	Hawalli	29.333	48.029	164
+Ḩawallī	hawali	KW	Hawalli	29.333	48.029	164
+Ḩawallī	hawaliy	KW	Hawalli	29.333	48.029	164
+Ḩawallī	hawari	KW	Hawalli	29.333	48.029	164
+Hadano		JP	Kanagawa	35.371	139.224	164
+Hadano	Hadano-chhi	JP	Kanagawa	35.371	139.224	164
+Hadano	Hatano	JP	Kanagawa	35.371	139.224	164
+Hadano	Hatano-machi	JP	Kanagawa	35.371	139.224	164
+Hadano	ha da noa	JP	Kanagawa	35.371	139.224	164
+Hadano	hadano si	JP	Kanagawa	35.371	139.224	164
+Hadano	hadanw	JP	Kanagawa	35.371	139.224	164
+Hadano	hadanw  kanagawa	JP	Kanagawa	35.371	139.224	164
+Haarlem		NL	North Holland	52.381	4.637	163
+Haarlem	Haarlemo	NL	North Holland	52.381	4.637	163
+Haarlem	Haarlim	NL	North Holland	52.381	4.637	163
+Haarlem	Harlem	NL	North Holland	52.381	4.637	163
+Haarlem	Harlema	NL	North Holland	52.381	4.637	163
+Haarlem	Harlemas	NL	North Holland	52.381	4.637	163
+Haarlem	Harlemum	NL	North Holland	52.381	4.637	163
+Haarlem	ha lei mu	NL	North Holland	52.381	4.637	163
+Haarlem	haarlemi	NL	North Holland	52.381	4.637	163
+Haarlem	haleulleom	NL	North Holland	52.381	4.637	163
+Haarlem	haralema	NL	North Holland	52.381	4.637	163
+Haarlem	harileም	NL	North Holland	52.381	4.637	163
+Haarlem	harlama	NL	North Holland	52.381	4.637	163
+Haarlem	harlm	NL	North Holland	52.381	4.637	163
+Haarlem	haruremu	NL	North Holland	52.381	4.637	163
+'s-Hertogenbosch	haratojanabosa	NL	North Brabant	51.699	5.304	161
+'s-Hertogenbosch	haritojeniboshi	NL	North Brabant	51.699	5.304	161
+'s-Hertogenbosch	hartojenabosa	NL	North Brabant	51.699	5.304	161
+Hebron	Habrun	PS	West Bank	31.529	35.094	160
+Paech’ŏn-ŭp	Hakusen	KP	South Hwanghae	37.993	126.301	160
+Hayward		US	California	37.669	-122.081	158
+Hayward	Hayward Station	US	California	37.669	-122.081	158
+Hayward	Hayward's	US	California	37.669	-122.081	158
+Hayward	Haywards	US	California	37.669	-122.081	158
+Hayward	Haywards Station	US	California	37.669	-122.081	158
+Hayward	Haywood	US	California	37.669	-122.081	158
+Hayward	hai wo de	US	California	37.669	-122.081	158
+Hayward	haivard	US	California	37.669	-122.081	158
+Hayward	hayward  kalyfwrnya	US	California	37.669	-122.081	158
+Centro Habana	Habana	CU	Havana	23.135	-82.369	158
+Harar		ET	Harari	9.314	42.118	157
+Harar	Harar Jugol	ET	Harari	9.314	42.118	157
+Harar	Hararas	ET	Harari	9.314	42.118	157
+Harar	Harer	ET	Harari	9.314	42.118	157
+Harar	Harrar	ET	Harari	9.314	42.118	157
+Harar	ha lei er	ET	Harari	9.314	42.118	157
+Harar	halaleu	ET	Harari	9.314	42.118	157
+Harar	harara	ET	Harari	9.314	42.118	157
+Harar	harari	ET	Harari	9.314	42.118	157
+Harar	hararu	ET	Harari	9.314	42.118	157
+Hanumāngarh		IN	Rajasthan	29.582	74.329	156
+Al Ḩawāmidīyah	Hawamidyah	EG	Giza	29.900	31.250	155
+Al Ḩawāmidīyah	Ḩawāmidīyah	EG	Giza	29.900	31.250	155
+Hassan		IN	Karnataka	13.007	76.096	155
+Hassan	Hasszan	IN	Karnataka	13.007	76.096	155
+Hassan	ha sang	IN	Karnataka	13.007	76.096	155
+Hassan	hacan	IN	Karnataka	13.007	76.096	155
+Hassan	has'sana	IN	Karnataka	13.007	76.096	155
+Hassan	hasan	IN	Karnataka	13.007	76.096	155
+Hassan	hasana	IN	Karnataka	13.007	76.096	155
+Hassan	hasanam	IN	Karnataka	13.007	76.096	155
+Fu’an	Hanyang	CN	Fujian	27.091	119.644	154
+Hazāribāgh		IN	Jharkhand	23.992	85.362	154
+Hazāribāgh	Hazarybaugh	IN	Jharkhand	23.992	85.362	154
+Hazāribāgh	hajaribaga	IN	Jharkhand	23.992	85.362	154
+Chincha Alta	Hanan Chincha	PE	Ica	-13.410	-76.132	153
+Washington Heights	Harlem Heights	US	New York	40.850	-73.935	153
+Astoria	Hallett's Cove	US	New York	40.772	-73.930	150
+Hollywood	halivuda	US	Florida	26.011	-80.149	150
+Hollywood	halliudeu	US	Florida	26.011	-80.149	150
+Hollywood	halywwd  flwryda	US	Florida	26.011	-80.149	150
+Hollywood	hao lai wu	US	Florida	26.011	-80.149	150
+Hollywood	hariuddo	US	Florida	26.011	-80.149	150
+Harunabad		PK	Punjab	29.612	73.138	150
+Harunabad	Haroonabad Municipality	PK	Punjab	29.612	73.138	150
+Harunabad	Haru Zbad	PK	Punjab	29.612	73.138	150
+Harrow		GB	England	51.578	-0.332	149
+Harrow	Harrow i London	GB	England	51.578	-0.332	149
+Harrow	ha luo	GB	England	51.578	-0.332	149
+Harrow	harou	GB	England	51.578	-0.332	149
+Harrow	harw  lndn	GB	England	51.578	-0.332	149
+Huddersfield	Haddersfild	GB	England	53.649	-1.784	149
+Huddersfield	Hadersfild	GB	England	53.649	-1.784	149
+Huddersfield	Hadersfildas	GB	England	53.649	-1.784	149
+Huddersfield	ha de si fei er de	GB	England	53.649	-1.784	149
+Huddersfield	hadasufirudo	GB	England	53.649	-1.784	149
+Huddersfield	haderzpildi	GB	England	53.649	-1.784	149
+Huddersfield	hadrzfyld	GB	England	53.649	-1.784	149
+East Hampton	Hampton	US	Virginia	37.037	-76.332	148
+Hājīpur		IN	Bihar	25.685	85.210	148
+Hailin		CN	Heilongjiang	44.571	129.385	144
+Hailin	Hai-lin-chen	CN	Heilongjiang	44.571	129.385	144
+Hailin	Hai-lin-ts'un	CN	Heilongjiang	44.571	129.385	144
+Hailin	Hailin Shi	CN	Heilongjiang	44.571	129.385	144
+Hailin	hai lin	CN	Heilongjiang	44.571	129.385	144
+Hailin	hai lin shi	CN	Heilongjiang	44.571	129.385	144
+Heidelberg	Haidlbaersch	DE	Baden-Wurttemberg	49.408	8.691	143
+Heidelberg	Haidlbärsch	DE	Baden-Wurttemberg	49.408	8.691	143
+Heidelberg	Hajdelberg	DE	Baden-Wurttemberg	49.408	8.691	143
+Heidelberg	Hajdelbergo	DE	Baden-Wurttemberg	49.408	8.691	143
+Heidelberg	hai de bao	DE	Baden-Wurttemberg	49.408	8.691	143
+Heidelberg	haidelbeleukeu	DE	Baden-Wurttemberg	49.408	8.691	143
+Heidelberg	haidelbergi	DE	Baden-Wurttemberg	49.408	8.691	143
+Heidelberg	haideruberuku	DE	Baden-Wurttemberg	49.408	8.691	143
+Heidelberg	hayadelabarga	DE	Baden-Wurttemberg	49.408	8.691	143
+Heidelberg	haydlbrg	DE	Baden-Wurttemberg	49.408	8.691	143
+Heidelberg	haydlbrgh	DE	Baden-Wurttemberg	49.408	8.691	143
+Mpumalanga	Hammarsdale	ZA	KwaZulu-Natal	-29.813	30.636	140
+Haldwani		IN	Uttarakhand	29.223	79.529	139
+Haldwani	Haldvani	IN	Uttarakhand	29.223	79.529	139
+Haldwani	Haldvanis	IN	Uttarakhand	29.223	79.529	139
+Haldwani	Haldwani-Kathgodam	IN	Uttarakhand	29.223	79.529	139
+Haldwani	Haldwani-cum-Kathgodam	IN	Uttarakhand	29.223	79.529	139
+Haldwani	ha er de wa ni-qiu mu-ka te ge da mu	IN	Uttarakhand	29.223	79.529	139
+Haldwani	haladavani	IN	Uttarakhand	29.223	79.529	139
+Haldwani	haladuraani-tilakara-kathagodama	IN	Uttarakhand	29.223	79.529	139
+Haldwani	haladwani	IN	Uttarakhand	29.223	79.529	139
+Haldwani	haldavani	IN	Uttarakhand	29.223	79.529	139
+Haldwani	haldeuwani	IN	Uttarakhand	29.223	79.529	139
+Haldwani	haldvani-kathagodama	IN	Uttarakhand	29.223	79.529	139
+Haldwani	haldvani-va-kathagodama	IN	Uttarakhand	29.223	79.529	139
+Haldwani	haldwany	IN	Uttarakhand	29.223	79.529	139
+Haldwani	haltavani	IN	Uttarakhand	29.223	79.529	139
+Haldwani	harudowani	IN	Uttarakhand	29.223	79.529	139
+Hābra		IN	West Bengal	22.842	88.656	139
+Hampton		US	Virginia	37.030	-76.345	137
+Hampton	Hampton City	US	Virginia	37.030	-76.345	137
+Hampton	Hampton Town	US	Virginia	37.030	-76.345	137
+Hampton	Hamptonas	US	Virginia	37.030	-76.345	137
+Hampton	haempeuteon	US	Virginia	37.030	-76.345	137
+Hampton	hambtwn	US	Virginia	37.030	-76.345	137
+Hampton	han pu dun	US	Virginia	37.030	-76.345	137
+Hampton	hanputon	US	Virginia	37.030	-76.345	137
+Phủ Lý	Ha-Nam	VN	Ninh Binh	20.545	105.912	137
+Ebina	hai lao ming	JP	Kanagawa	35.381	139.397	137
+Ebina	hai lao ming shi	JP	Kanagawa	35.381	139.397	137
+Cap-Haïtien	Haitia Kabo	HT	Nord	19.759	-72.198	135
+Cap-Haïtien	Haïtien	HT	Nord	19.759	-72.198	135
+Cap-Haïtien	hai de jiao	HT	Nord	19.759	-72.198	135
+Sibiu	Haermeschtat	RO	Sibiu County	45.800	24.150	134
+Sibiu	Härmeschtat	RO	Sibiu County	45.800	24.150	134
+Madīnat Ḩamad	Hamad Town	BH	Northern	26.115	50.507	134
+Madīnat Ḩamad	Hamad by	BH	Northern	26.115	50.507	134
+Madīnat Ḩamad	ha ma de zhen	BH	Northern	26.115	50.507	134
+Madīnat Ḩamad	hamada sahara	BH	Northern	26.115	50.507	134
+Madīnat Ḩamad	hamadeutaun	BH	Northern	26.115	50.507	134
+Madīnat Ḩamad	Ḩamad	BH	Northern	26.115	50.507	134
+High Wycombe	hai wei gan bi	GB	England	51.629	-0.749	133
+High Wycombe	hai wei ke mu	GB	England	51.629	-0.749	133
+High Wycombe	haiwikeom	GB	England	51.629	-0.749	133
+High Wycombe	hay waykam	GB	England	51.629	-0.749	133
+High Wycombe	hay wykam	GB	England	51.629	-0.749	133
+Hải Châu		VN	Da Nang City	15.917	108.133	131
+New Haven	Haven	US	Connecticut	41.308	-72.928	130
+Khenifra	hai ni fu la	MA	Beni Mellal-Khenifra	32.935	-5.662	128
+Hālīsahar		IN	West Bengal	22.932	88.419	128
+Hālīsahar	Halishahar	IN	West Bengal	22.932	88.419	128
+Khanna	Hanna	IN	Punjab	30.705	76.222	128
+Hāthras		IN	Uttar Pradesh	27.596	78.052	127
+Khasavyurt	Hasavjurt	RU	Dagestan	43.249	46.586	127
+Hua Hin	Hau Hin	TH	Prachuap Khiri Khan	12.571	99.959	126
+Hua Hin	hawhin-pranburi	TH	Prachuap Khiri Khan	12.571	99.959	126
+Haimen		CN	Guangdong	23.193	116.612	125
+Haimen	Hai-men-so	CN	Guangdong	23.193	116.612	125
+Haimen	Haimen Zhen	CN	Guangdong	23.193	116.612	125
+Haimen	Haimun	CN	Guangdong	23.193	116.612	125
+Haimen	Haimung	CN	Guangdong	23.193	116.612	125
+Haimen	hai men	CN	Guangdong	23.193	116.612	125
+Haimen	hai men zhen	CN	Guangdong	23.193	116.612	125
+Hagonoy		PH	Central Luzon	14.834	120.733	124
+Hagonoy	Hagony	PH	Central Luzon	14.834	120.733	124
+Hagonoy	Hagunoy	PH	Central Luzon	14.834	120.733	124
+Hardoī		IN	Uttar Pradesh	27.395	80.132	123
+Haveli Lakha		PK	Punjab	30.451	73.694	122
+Hartford		US	Connecticut	41.764	-72.685	121
+Hartford	Halakepoka	US	Connecticut	41.764	-72.685	121
+Hartford	Hartforda	US	Connecticut	41.764	-72.685	121
+Hartford	Hartfordas	US	Connecticut	41.764	-72.685	121
+Hartford	Hartfordia	US	Connecticut	41.764	-72.685	121
+Hartford	Hartfords	US	Connecticut	41.764	-72.685	121
+Hartford	ha te fu	US	Connecticut	41.764	-72.685	121
+Hartford	harataphorada	US	Connecticut	41.764	-72.685	121
+Hartford	haritiፎridi	US	Connecticut	41.764	-72.685	121
+Hartford	hartafard	US	Connecticut	41.764	-72.685	121
+Hartford	hartaforda	US	Connecticut	41.764	-72.685	121
+Hartford	hartapharda	US	Connecticut	41.764	-72.685	121
+Hartford	hartaphorda	US	Connecticut	41.764	-72.685	121
+Hartford	hartfwrd	US	Connecticut	41.764	-72.685	121
+Hartford	hartfwrd  kntykt	US	Connecticut	41.764	-72.685	121
+Hartford	hartpart	US	Connecticut	41.764	-72.685	121
+Hartford	harټ fwrډ	US	Connecticut	41.764	-72.685	121
+Hartford	hateupeodeu	US	Connecticut	41.764	-72.685	121
+Hartford	hatofodo	US	Connecticut	41.764	-72.685	121
+Heilbronn	Hailprunna	DE	Baden-Wurttemberg	49.140	9.221	121
+Heilbronn	Hajlbrono	DE	Baden-Wurttemberg	49.140	9.221	121
+Heilbronn	hai er bu long	DE	Baden-Wurttemberg	49.140	9.221	121
+Heilbronn	hailbeulon	DE	Baden-Wurttemberg	49.140	9.221	121
+Heilbronn	hailbroni	DE	Baden-Wurttemberg	49.140	9.221	121
+Heilbronn	hairuburon	DE	Baden-Wurttemberg	49.140	9.221	121
+Heilbronn	haylbrwn	DE	Baden-Wurttemberg	49.140	9.221	121
+Bergedorf	Hambourg-Bergedorf	DE	Hamburg	53.485	10.229	120
+Bergedorf	Hamburg-Bergedorf	DE	Hamburg	53.485	10.229	120
+Hưng Yên	ham iyena	VN	Hưng Yên Province	20.646	106.051	119
+Handa		JP	Aichi	34.883	136.933	118
+Handa	Handa-chhi	JP	Aichi	34.883	136.933	118
+Handa	handa  aychy	JP	Aichi	34.883	136.933	118
+Handa	handa si	JP	Aichi	34.883	136.933	118
+Harlem		US	New York	40.808	-73.945	116
+Harlem	Harlema	US	New York	40.808	-73.945	116
+Harlem	Harlemas	US	New York	40.808	-73.945	116
+Harlem	Harlemo	US	New York	40.808	-73.945	116
+Harlem	ha lai mu qu	US	New York	40.808	-73.945	116
+Harlem	hallem	US	New York	40.808	-73.945	116
+Harlem	haremu	US	New York	40.808	-73.945	116
+Harlem	harlemi	US	New York	40.808	-73.945	116
+Harlem	harlm	US	New York	40.808	-73.945	116
+Westminster	Harris Park	US	Colorado	39.837	-105.037	116
+San Tung Chung Hang	Hang	HK	Islands	22.279	113.943	116
+East Harlem	Harlem	US	New York	40.795	-73.942	116
+East Harlem	Harlem del Este	US	New York	40.795	-73.942	116
+East Harlem	harlm alshrqyt	US	New York	40.795	-73.942	116
+East Harlem	harlm shrqy	US	New York	40.795	-73.942	116
+Lower Hutt	Ha Hutt	NZ	Wellington Region	-41.217	174.917	114
+Hatsukaichi		JP	Hiroshima	34.350	132.333	114
+Hatsukaichi	Hacukaici	JP	Hiroshima	34.350	132.333	114
+Hatsukaichi	Hatukaiti	JP	Hiroshima	34.350	132.333	114
+Hatsukaichi	Hatukaiti-chhi	JP	Hiroshima	34.350	132.333	114
+Hatsukaichi	hasseukaichi si	JP	Hiroshima	34.350	132.333	114
+Hatsukaichi	hasu ki chi	JP	Hiroshima	34.350	132.333	114
+Hatsukaichi	hatswkaaychy  hyrwshyma	JP	Hiroshima	34.350	132.333	114
+Hatsukaichi	hatswkayjy	JP	Hiroshima	34.350	132.333	114
+Jaén	Haeno	ES	Andalusia	37.769	-3.790	113
+Jaén	haen	ES	Andalusia	37.769	-3.790	113
+Costa Mesa	Harper	US	California	33.641	-117.919	113
+Hammanskraal		ZA	North West	-25.409	28.287	113
+Haikou		CN	Yunnan	24.780	102.575	113
+Haikou	Haikou Zhen	CN	Yunnan	24.780	102.575	113
+Haikou	hai kou	CN	Yunnan	24.780	102.575	113
+Haikou	hai kou zhen	CN	Yunnan	24.780	102.575	113
+Hadejia		NG	Jigawa State	12.453	10.041	111
+Matsutō	Hakusan	JP	Ishikawa	36.517	136.567	110
+High Point	hai bo yin te	US	North Carolina	35.956	-80.005	110
+High Point	haipointo	US	North Carolina	35.956	-80.005	110
+High Point	hay bwynt	US	North Carolina	35.956	-80.005	110
+High Point	hay pwynt  karwlynay shmaly	US	North Carolina	35.956	-80.005	110
+Manchester	Harrytown	US	New Hampshire	42.996	-71.455	110
+Hailun		CN	Heilongjiang	47.447	126.925	110
+Hailun	Hai-lun-chen	CN	Heilongjiang	47.447	126.925	110
+Hailun	Hai-lun-hsien	CN	Heilongjiang	47.447	126.925	110
+Hailun	Hailun Shi	CN	Heilongjiang	47.447	126.925	110
+Hailun	Hailun Zhen	CN	Heilongjiang	47.447	126.925	110
+Hailun	hai lun	CN	Heilongjiang	47.447	126.925	110
+Hailun	hai lun shi	CN	Heilongjiang	47.447	126.925	110
+Hailun	hai lun zhen	CN	Heilongjiang	47.447	126.925	110
+Habikino		JP	Osaka	34.553	135.591	109
+Habikino	Habikino-chhi	JP	Osaka	34.553	135.591	109
+Habikino	ha bi ki noa	JP	Osaka	34.553	135.591	109
+Habikino	habikino si	JP	Osaka	34.553	135.591	109
+Habikino	habykynw	JP	Osaka	34.553	135.591	109
+Handeni		TZ	Tanga	-5.433	38.017	109
+Hanjia		CN	Chongqing	29.295	108.161	108
+Hanjia	Han-chia-chen	CN	Chongqing	29.295	108.161	108
+Hanjia	Hanjia Zhen	CN	Chongqing	29.295	108.161	108
+Hanjia	han jia	CN	Chongqing	29.295	108.161	108
+Hanjia	han jia zhen	CN	Chongqing	29.295	108.161	108
+Hadera		IL	Haifa	32.442	34.904	108
+Hadera	Haderah	IL	Haifa	32.442	34.904	108
+Hadera	Hadeyra	IL	Haifa	32.442	34.904	108
+Shaping	Hao-shan	CN	Guangdong	22.770	112.958	108
+Hammamet		TN	Nabeul Governorate	36.400	10.617	106
+Hammamet	Hamametas	TN	Nabeul Governorate	36.400	10.617	106
+Hammamet	ha ma ma te	TN	Nabeul Governorate	36.400	10.617	106
+Hammamet	hammameteu	TN	Nabeul Governorate	36.400	10.617	106
+Hammamet	hanmametto	TN	Nabeul Governorate	36.400	10.617	106
+Hòa Bình	Hao Binh	VN	Phu Tho	20.817	105.338	105
+Helsingborg	Haelsingborg	SE	Skåne	56.047	12.694	104
+Helsingborg	Hälsingborg	SE	Skåne	56.047	12.694	104
+Khanty-Mansiysk	Hanti-Mansiisk	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	Hanti-Mansijsk	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	Hanti-Mansiysk	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	Hanti-Manszijszk	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	Hantimansijska	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	Hanto-Mansiisk	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	Hanty-Mansijsk	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	han te-man xi si ke	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	hantimansiseukeu	RU	Khanty-Mansia	61.002	69.027	101
+Hà Tiên		VN	An Giang	10.383	104.488	101
+Hà Tiên	hatien	VN	An Giang	10.383	104.488	101
+Hāgere Hiywet		ET	Oromiya	8.983	37.850	100
+Hāgere Hiywet	Hagere Hiwot	ET	Oromiya	8.983	37.850	100
+Hāgere Hiywet	Hagere Hiywot	ET	Oromiya	8.983	37.850	100
+Hāgere Hiywet	Hagere-Hiywer	ET	Oromiya	8.983	37.850	100
+Meihekou	Hai-lung	CN	Jilin	42.529	125.679	99
+Meihekou	Hai-lung-hsien	CN	Jilin	42.529	125.679	99
+Meihekou	Hailong	CN	Jilin	42.529	125.679	99
+Habboûch		LB	Nabatieh	33.408	35.482	98
+Habboûch	Habboush	LB	Nabatieh	33.408	35.482	98
+Habboûch	Habbush	LB	Nabatieh	33.408	35.482	98
+Highlands Ranch	Hailands Rancas	US	Colorado	39.554	-104.969	97
+Highlands Ranch	ha'ilyandsa rryanca	US	Colorado	39.554	-104.969	97
+Ceyhan	Hamidiye	TR	Adana	37.025	35.818	96
+Sparks	Harriman	US	Nevada	39.535	-119.753	96
+Hanamaki		JP	Iwate	39.383	141.117	95
+Hanamaki	Hanamaki-chhi	JP	Iwate	39.383	141.117	95
+Hanamaki	Hanamakis	JP	Iwate	39.383	141.117	95
+Hanamaki	ha na maki	JP	Iwate	39.383	141.117	95
+Hanamaki	hanamaki si	JP	Iwate	39.383	141.117	95
+Hanamaki	hanamaky	JP	Iwate	39.383	141.117	95
+Hanamaki	hanamaky  aywath	JP	Iwate	39.383	141.117	95
+Boryeong	Hannae-ri	KR	Chungcheongnam-do	36.349	126.598	94
+Hayes		GB	England	51.516	-0.423	94
+Monastir	Hadrumetum	TN	Monastir Governorate	35.778	10.826	93
+Harlow		GB	England	51.777	0.112	93
+Harlow	Harlou	GB	England	51.777	0.112	93
+Harlow	Harlov	GB	England	51.777	0.112	93
+Harlow	ha lao	GB	England	51.777	0.112	93
+Harlow	ha luo	GB	England	51.777	0.112	93
+Harlow	hallo	GB	England	51.777	0.112	93
+Harlow	haralo	GB	England	51.777	0.112	93
+Harlow	harlau	GB	England	51.777	0.112	93
+Harlow	harlw	GB	England	51.777	0.112	93
+Harlow	harou	GB	England	51.777	0.112	93
+Hastings		GB	England	50.856	0.580	93
+Hastings	hai si ting si	GB	England	50.856	0.580	93
+Rahlstedt	Hamburg-Rahlstedt	DE	Hamburg	53.602	10.157	93
+Al Hārithah	Hartha	IQ	Basra	30.585	47.761	92
+Al Hārithah	Harthah	IQ	Basra	30.585	47.761	92
+Huazhou	Hau-hsien	CN	Guangdong	21.633	110.583	92
+Bạch Mai	Hanoi Bac Mai	VN	Hanoi	20.983	105.833	91
+Hanting		CN	Shandong	36.771	119.211	91
+Hanting	Han-t'ing-chen	CN	Shandong	36.771	119.211	91
+Hanting	Hanting Qu	CN	Shandong	36.771	119.211	91
+Hanting	Hantingchieh	CN	Shandong	36.771	119.211	91
+Hanting	han ting	CN	Shandong	36.771	119.211	91
+Hanting	han ting qu	CN	Shandong	36.771	119.211	91
+Hradec Králové	haradeka kra'olave	CZ	Hradec Králové Region	50.209	15.833	91
+Hradec Králové	haradeki kiralove	CZ	Hradec Králové Region	50.209	15.833	91
+Eslāmābād-e Gharb	Harunabad	IR	Kermanshah Province	34.109	46.530	91
+Cubal	Hanha	AO	Benguela	-13.039	14.245	90
+Gatchina	Hatcina	RU	Leningradskaya Oblast'	59.576	30.128	90
+Gatchina	Hatsina	RU	Leningradskaya Oblast'	59.576	30.128	90
+Houmt Souk	Hamut-es-Suk	TN	Medenine Governorate	33.876	10.857	89
+Houmt Souk	Hawmat as Suq	TN	Medenine Governorate	33.876	10.857	89
+Houmt Souk	hao mai te su ge	TN	Medenine Governorate	33.876	10.857	89
+Hongseong	hang sywng	KR	Chungcheongnam-do	36.602	126.661	89
+Hongseong	hanse'om	KR	Chungcheongnam-do	36.602	126.661	89
+Harrogate		GB	England	53.991	-1.537	89
+Harrogate	ha luo gai te	GB	England	53.991	-1.537	89
+Harrogate	harogeito	GB	England	53.991	-1.537	89
+Harrogate	harwghyt	GB	England	53.991	-1.537	89
+Hartlepool		GB	England	54.686	-1.210	89
+Hartlepool	Harlepolis	GB	England	54.686	-1.210	89
+Hartlepool	Hartlepulas	GB	England	54.686	-1.210	89
+Hartlepool	ha te er pu	GB	England	54.686	-1.210	89
+Hartlepool	har tli phul	GB	England	54.686	-1.210	89
+Hartlepool	hatorupuru	GB	England	54.686	-1.210	89
+Habiganj		BD	Sylhet Division	24.380	91.413	89
+Habiganj	Habiganj Bazar	BD	Sylhet Division	24.380	91.413	89
+Habiganj	Habiganj Sadar	BD	Sylhet Division	24.380	91.413	89
+Habiganj	habiganja	BD	Sylhet Division	24.380	91.413	89
+Hanau am Main		DE	Hesse	50.134	8.914	89
+Hanau am Main	hanaw	DE	Hesse	50.134	8.914	89
+Hanau am Main	hanw	DE	Hesse	50.134	8.914	89
+Hawthorne		US	California	33.916	-118.353	88
+Hawthorne	hahtharna	US	California	33.916	-118.353	88
+Hawthorne	hatharn	US	California	33.916	-118.353	88
+Hawthorne	hathorn	US	California	33.916	-118.353	88
+Hawthorne	havtorn	US	California	33.916	-118.353	88
+Hawthorne	hawthwrny	US	California	33.916	-118.353	88
+Hawthorne	hawtwrn  kalyfrnya	US	California	33.916	-118.353	88
+Hawthorne	hawtwrn  kalyfwrnya	US	California	33.916	-118.353	88
+Hastings		NZ	Hawke's Bay Region	-39.638	176.849	88
+Hastings	Hastings pa New Zealand	NZ	Hawke's Bay Region	-39.638	176.849	88
+Hastings	hastynjs	NZ	Hawke's Bay Region	-39.638	176.849	88
+Hanchuan		CN	Hubei	30.650	113.767	88
+Hanchuan	Han-ch'uan-hsien	CN	Hubei	30.650	113.767	88
+Hanchuan	Hanchwan	CN	Hubei	30.650	113.767	88
+Hanchuan	Hanchwanhsien	CN	Hubei	30.650	113.767	88
+Santa Fe	Hashoko *	US	New Mexico	35.687	-105.938	88
+Houndé	handy	BF	Hauts-Bassins	11.500	-3.517	87
+Houndé	haunde	BF	Hauts-Bassins	11.500	-3.517	87
+Hacienda Santa Fe		MX	Jalisco	20.518	-103.381	87
+Hānsi		IN	Haryana	29.102	75.963	87
+Hamakita		JP	Shizuoka	34.800	137.783	87
+Chino	Haltso	US	California	34.012	-117.689	86
+Al-Manākh	Hayy al Manakh	EG	Port Said	31.268	32.285	85
+Hawr al ‘Anz		AE	Dubai	25.277	55.337	85
+Cicero	Hawthorne	US	Illinois	41.846	-87.754	84
+Hamma Bouziane		DZ	Constantine	36.412	6.596	84
+Hamma Bouziane	Hamma Bouniane	DZ	Constantine	36.412	6.596	84
+Hamma Bouziane	Hamma-Plaisance	DZ	Constantine	36.412	6.596	84
+Harihar		IN	Karnataka	14.513	75.807	83
+Harihar	ha li ha er	IN	Karnataka	14.513	75.807	83
+Harihar	harihara	IN	Karnataka	14.513	75.807	83
+Ḩawsh ‘Īsá		EG	Beheira	30.913	30.290	83
+Ḩawsh ‘Īsá	Haush `Isa	EG	Beheira	30.913	30.290	83
+Havířov		CZ	Moravian-Silesian Region	49.780	18.437	83
+Havířov	Havirzova	CZ	Moravian-Silesian Region	49.780	18.437	83
+Havířov	Havirzovas	CZ	Moravian-Silesian Region	49.780	18.437	83
+Havířov	Hawierzow	CZ	Moravian-Silesian Region	49.780	18.437	83
+Havířov	ha wei ruo fu	CZ	Moravian-Silesian Region	49.780	18.437	83
+Havířov	ha weiychxf	CZ	Moravian-Silesian Region	49.780	18.437	83
+Havířov	habileujopeu	CZ	Moravian-Silesian Region	49.780	18.437	83
+Havířov	hafrwf	CZ	Moravian-Silesian Region	49.780	18.437	83
+Havířov	havirzhovi	CZ	Moravian-Silesian Region	49.780	18.437	83
+Havířov	havuijofu	CZ	Moravian-Silesian Region	49.780	18.437	83
+Havířov	hawyrzhw	CZ	Moravian-Silesian Region	49.780	18.437	83
+Halifax		GB	England	53.717	-1.850	83
+Halifax	Halifax i England	GB	England	53.717	-1.850	83
+Halifax	ha li fa ke si	GB	England	53.717	-1.850	83
+Halifax	haellipaegseu	GB	England	53.717	-1.850	83
+Halifax	harifakusu	GB	England	53.717	-1.850	83
+Hannō		JP	Saitama	35.852	139.318	80
+Hannō	Hanno-chhi	JP	Saitama	35.852	139.318	80
+Hannō	hanno si	JP	Saitama	35.852	139.318	80
+Hannō	hanw	JP	Saitama	35.852	139.318	80
+Hajiawa		IQ	Sulaymaniyah	36.236	44.795	80
+Hakkâri		TR	Hakkâri	37.574	43.741	78
+Hakkâri	Hakari	TR	Hakkâri	37.574	43.741	78
+Hasselt		BE	Flanders	50.931	5.338	78
+Hasselt	Haselt	BE	Flanders	50.931	5.338	78
+Hasselt	Haseltas	BE	Flanders	50.931	5.338	78
+Hasselt	Haselto	BE	Flanders	50.931	5.338	78
+Hasselt	ha se er te	BE	Flanders	50.931	5.338	78
+Hasselt	has sel th	BE	Flanders	50.931	5.338	78
+Hasselt	haselteu	BE	Flanders	50.931	5.338	78
+Hasselt	hasseruto	BE	Flanders	50.931	5.338	78
+Hammond		US	Indiana	41.583	-87.500	78
+Hammond	ha meng de	US	Indiana	41.583	-87.500	78
+Hammond	haemeondeu	US	Indiana	41.583	-87.500	78
+Hammond	hamondo	US	Indiana	41.583	-87.500	78
+Hammond	hamwnd	US	Indiana	41.583	-87.500	78
+Aalst	Halosta	BE	Flanders	50.936	4.035	78
+Scranton	Harrison	US	Pennsylvania	41.409	-75.665	77
+Keratsíni	Hagios Georgios Keratsiniou	GR	Attica	37.962	23.620	77
+Hassi Bahbah		DZ	Djelfa	35.071	3.030	77
+Upland	Haʼatiin Hasáanii	US	California	34.098	-117.648	76
+Perris	Haltsooitah Beesh	US	California	33.783	-117.229	75
+Haninge		SE	Stockholm	59.168	18.145	75
+Keren	Hamelmalo	ER	Anseba	15.778	38.451	75
+Helmond	hai er meng de	NL	North Brabant	51.482	5.661	75
+Évosmos	Harmankioi	GR	Central Macedonia	40.671	22.908	75
+Évosmos	Harmankoej	GR	Central Macedonia	40.671	22.908	75
+Évosmos	Harmanköj	GR	Central Macedonia	40.671	22.908	75
+Asti	Hasta Pompeia	IT	Piedmont	44.902	8.208	74
+Harda		IN	Madhya Pradesh	22.344	77.095	74
+Harda	Harda Khas	IN	Madhya Pradesh	22.344	77.095	74
+Shāhābād	Hardoi	IN	Uttar Pradesh	27.643	79.940	74
+Rapid City	Haeohemahpe	US	South Dakota	44.081	-103.231	74
+Rapid City	Hay Camp	US	South Dakota	44.081	-103.231	74
+New Britain	Hardware City	US	Connecticut	41.661	-72.780	73
+Gouda	hao da	NL	South Holland	52.017	4.708	72
+Gouda	hauda	NL	South Holland	52.017	4.708	72
+Caidian	Han-yang-hsien	CN	Hubei	30.583	114.033	72
+Caidian	Hanyang	CN	Hubei	30.583	114.033	72
+Khanabad	hanabaddo	AF	Kunduz	36.683	69.113	72
+Hala		PK	Sindh	25.815	68.422	71
+Hala	Halu	PK	Sindh	25.815	68.422	71
+Hala	hala  snd	PK	Sindh	25.815	68.422	71
+Passaic	Haquequenunck	US	New Jersey	40.857	-74.128	71
+Billstedt	Hamburg-Billstedt	DE	Hamburg	53.550	10.133	71
+Redlands	Halchiitah	US	California	34.056	-117.183	71
+Halmstad		SE	Halland	56.674	12.857	70
+Halmstad	Halmostadium	SE	Halland	56.674	12.857	70
+Halmstad	Halmstadas	SE	Halland	56.674	12.857	70
+Halmstad	Hamstad	SE	Halland	56.674	12.857	70
+Halmstad	ha er mu si ta de	SE	Halland	56.674	12.857	70
+Halmstad	halamasatada	SE	Halland	56.674	12.857	70
+Halmstad	halamastada	SE	Halland	56.674	12.857	70
+Halmstad	halleumseutadeu	SE	Halland	56.674	12.857	70
+Halmstad	halm sټad	SE	Halland	56.674	12.857	70
+Halmstad	halmastada	SE	Halland	56.674	12.857	70
+Halmstad	halms ta	SE	Halland	56.674	12.857	70
+Halmstad	harumusutaddo	SE	Halland	56.674	12.857	70
+Halmstad	haልምsitadi	SE	Halland	56.674	12.857	70
+Haining		CN	Zhejiang	30.536	120.686	70
+Haining	Hai-ning-hsien	CN	Zhejiang	30.536	120.686	70
+Izmayil	Hacidar	UA	Odesa	45.351	28.838	70
+Dobrich	Hadzi-Oghlu-Pazardzik	BG	Dobrich	43.565	27.831	69
+Hämeenlinna		FI	Kanta-Häme	60.996	24.464	68
+Hämeenlinna	Haemeenlinna	FI	Kanta-Häme	60.996	24.464	68
+Hämeenlinna	Haemenlidn	FI	Kanta-Häme	60.996	24.464	68
+Hämeenlinna	Hämenlidn	FI	Kanta-Häme	60.996	24.464	68
+Hämeenlinna	hai men lin na	FI	Kanta-Häme	60.996	24.464	68
+Hämeenlinna	hamenrin'na	FI	Kanta-Häme	60.996	24.464	68
+Hämeenlinna	hamynlyna	FI	Kanta-Häme	60.996	24.464	68
+Hashima		JP	Gifu	35.329	136.681	68
+Hashima	Hasima	JP	Gifu	35.329	136.681	68
+Hashima	Hasima-chhi	JP	Gifu	35.329	136.681	68
+Hashima	hashyma	JP	Gifu	35.329	136.681	68
+Hashima	hashyma  gyfw	JP	Gifu	35.329	136.681	68
+Hashima	hasima si	JP	Gifu	35.329	136.681	68
+Xaçmaz	Hacimaz	AZ	Xaçmaz	41.464	48.806	68
+Xaçmaz	Hacmaz	AZ	Xaçmaz	41.464	48.806	68
+Xaçmaz	ha qi ma si	AZ	Xaçmaz	41.464	48.806	68
+Xaçmaz	hachimazu	AZ	Xaçmaz	41.464	48.806	68
+Xaçmaz	hajimaዝ	AZ	Xaçmaz	41.464	48.806	68
+Hāveri		IN	Karnataka	14.794	75.404	67
+Hanyin Chengguanzhen		CN	Shaanxi	32.891	108.505	67
+Hanyin Chengguanzhen	Han-yang	CN	Shaanxi	32.891	108.505	67
+Hanyin Chengguanzhen	Han-yin-hsien	CN	Shaanxi	32.891	108.505	67
+Hanyin Chengguanzhen	Han-yin-hsien-ch'eng	CN	Shaanxi	32.891	108.505	67
+Hanyin Chengguanzhen	Hanyin Xian	CN	Shaanxi	32.891	108.505	67
+Hanyin Chengguanzhen	Hanyintang	CN	Shaanxi	32.891	108.505	67
+Hanyin Chengguanzhen	han yin cheng guan zhen	CN	Shaanxi	32.891	108.505	67
+Hanyin Chengguanzhen	han yin xian	CN	Shaanxi	32.891	108.505	67
+Qaraqash	Ha-la-k'a-shih	CN	Xinjiang	37.272	79.734	67
+Qaraqash	Ha-la-k'o-shih	CN	Xinjiang	37.272	79.734	67
+Qaraqash	Halahashih	CN	Xinjiang	37.272	79.734	67
+Hod HaSharon	Hada Ramatayim	IL	Central District	32.159	34.893	66
+Hod HaSharon	Hadar Ramataim	IL	Central District	32.159	34.893	66
+Hod HaSharon	Hadar Ramatayim	IL	Central District	32.159	34.893	66
+Hounslow	ha'unslo	GB	England	51.468	-0.361	66
+Hounslow	hao en si luo	GB	England	51.468	-0.361	66
+Hounslow	haunzuro	GB	England	51.468	-0.361	66
+Johnson City	Haynesville	US	Tennessee	36.313	-82.353	66
+Chegutu	Hartley	ZW	Mashonaland West	-18.130	30.141	66
+Harlingen		US	Texas	26.191	-97.696	66
+Harlingen	ha ling gen	US	Texas	26.191	-97.696	66
+Harlingen	hallingjeon	US	Texas	26.191	-97.696	66
+Harlingen	harinjen	US	Texas	26.191	-97.696	66
+Harlingen	harlynghn	US	Texas	26.191	-97.696	66
+Harlingen	harlynjn	US	Texas	26.191	-97.696	66
+Habirbāri		BD	Mymensingh Division	24.317	90.400	65
+Haskovo		BG	Haskovo	41.934	25.556	65
+Haskovo	Haskioj	BG	Haskovo	41.934	25.556	65
+Haskovo	Haskoy	BG	Haskovo	41.934	25.556	65
+Haskovo	ha si ke wo	BG	Haskovo	41.934	25.556	65
+Haskovo	hasakovo	BG	Haskovo	41.934	25.556	65
+Haskovo	haseukobo	BG	Haskovo	41.934	25.556	65
+Haskovo	haskobho	BG	Haskovo	41.934	25.556	65
+Haskovo	haskwfw	BG	Haskovo	41.934	25.556	65
+Haskovo	haskwww	BG	Haskovo	41.934	25.556	65
+Haskovo	hasukovuo	BG	Haskovo	41.934	25.556	65
+Hālol		IN	Gujarat	22.503	73.472	64
+‘Alemaya	Haramaya	ET	Oromiya	9.393	42.010	64
+New Halfa	Halfa Aj Jadida	SD	Kassala	15.330	35.599	64
+New Halfa	Halfa Aljadida	SD	Kassala	15.330	35.599	64
+New Halfa	Halfa al Gadidah	SD	Kassala	15.330	35.599	64
+New Halfa	Halfa al-Gedida	SD	Kassala	15.330	35.599	64
+New Halfa	Halfa el Gadida	SD	Kassala	15.330	35.599	64
+New Halfa	Halfa el Jadida	SD	Kassala	15.330	35.599	64
+New Halfa	Halfa' al Jadidah	SD	Kassala	15.330	35.599	64
+Halton Hills		CA	Ontario	43.640	-79.931	63
+Haverhill		US	Massachusetts	42.776	-71.077	63
+Haverhill	hafr hyl	US	Massachusetts	42.776	-71.077	63
+Érd	Hamzsabeg	HU	Pest County	47.395	18.914	62
+Hamilton		US	Ohio	39.400	-84.561	62
+Hamilton	haemilteon	US	Ohio	39.400	-84.561	62
+Hamilton	hamiruton	US	Ohio	39.400	-84.561	62
+Hamilton	hamltn	US	Ohio	39.400	-84.561	62
+Hamilton	han mi er dun	US	Ohio	39.400	-84.561	62
+Xinye	Hancheng	CN	Henan	32.529	112.365	62
+Xinye	han cheng	CN	Henan	32.529	112.365	62
+Hasuda		JP	Saitama	35.971	139.649	62
+Hashimoto		JP	Wakayama	34.317	135.617	61
+Hashimoto	Hasimoto	JP	Wakayama	34.317	135.617	61
+Hashimoto	Hasimoto-chhi	JP	Wakayama	34.317	135.617	61
+Hashimoto	hashymwtw	JP	Wakayama	34.317	135.617	61
+Hashimoto	hashymwtw  wakayama	JP	Wakayama	34.317	135.617	61
+Hashimoto	hasimoto si	JP	Wakayama	34.317	135.617	61
+Chełm	hai wu mu	PL	Lublin	51.143	23.472	60
+Halesowen		GB	England	52.449	-2.049	60
+Hurlingham	haralighama	AR	Buenos Aires	-34.590	-58.629	60
+Hurlingham	haringamu	AR	Buenos Aires	-34.590	-58.629	60
+Hurlingham	harlingahaima	AR	Buenos Aires	-34.590	-58.629	60
+Hurlingham	harlinhyama	AR	Buenos Aires	-34.590	-58.629	60
+Hamden		US	Connecticut	41.396	-72.897	60
+Hamden	hamdn	US	Connecticut	41.396	-72.897	60
+Hamden	hamuden	US	Connecticut	41.396	-72.897	60
+Brandenburg an der Havel	ha fu er he pan bo lan deng bao	DE	Brandenburg	52.417	12.550	60
+Huntington Park	hantingatana parka	US	California	33.982	-118.225	59
+Huntington Park	hantyngtwn park  kalyfrnya	US	California	33.982	-118.225	59
+Haizhou		CN	Jiangsu	34.582	119.129	59
+Haizhou	Hai-chou	CN	Jiangsu	34.582	119.129	59
+Haizhou	Haichow	CN	Jiangsu	34.582	119.129	59
+Haizhou	hai zhou	CN	Jiangsu	34.582	119.129	59
+Eastvale	Haʼaʼaahjí Tééh	US	California	33.964	-117.564	59
+Hanyū		JP	Saitama	36.167	139.533	59
+Hanyū	Hanyu-chhi	JP	Saitama	36.167	139.533	59
+Hanyū	hanya	JP	Saitama	36.167	139.533	59
+Hanyū	hanyu si	JP	Saitama	36.167	139.533	59
+Hanyū	hanyw	JP	Saitama	36.167	139.533	59
+Hanyū	hanyw  saytama	JP	Saitama	36.167	139.533	59
+Hameln		DE	Lower Saxony	52.104	9.356	59
+Hameln	Hamala	DE	Lower Saxony	52.104	9.356	59
+Hameln	Hamelen	DE	Lower Saxony	52.104	9.356	59
+Hameln	Hamelin	DE	Lower Saxony	52.104	9.356	59
+Hameln	ha mo er en	DE	Lower Saxony	52.104	9.356	59
+Hameln	hamelleun	DE	Lower Saxony	52.104	9.356	59
+Hameln	hamerun	DE	Lower Saxony	52.104	9.356	59
+Hameln	hamln	DE	Lower Saxony	52.104	9.356	59
+Hardenberg		NL	Overijssel	52.576	6.619	58
+Hardenberg	Hardenbarg	NL	Overijssel	52.576	6.619	58
+Hardenberg	Hardenbergas	NL	Overijssel	52.576	6.619	58
+Hardenberg	ha deng bei he	NL	Overijssel	52.576	6.619	58
+Hardenberg	haleudenbeleuheu	NL	Overijssel	52.576	6.619	58
+Hardenberg	hardnbyrkh	NL	Overijssel	52.576	6.619	58
+Hardenberg	harudenberuku	NL	Overijssel	52.576	6.619	58
+Hagere Maryam		ET	Oromiya	5.634	38.236	58
+Hagere Maryam	Hagere Mariam	ET	Oromiya	5.634	38.236	58
+Harsīn		IR	Kermanshah Province	34.272	47.586	58
+Hasanpur		IN	Uttar Pradesh	28.722	78.284	57
+Halabja		IQ	Halabja	35.178	45.986	57
+Halabja	Halabdscha	IQ	Halabja	35.178	45.986	57
+Halabja	Halabdza	IQ	Halabja	35.178	45.986	57
+Halabja	Halepce	IQ	Halabja	35.178	45.986	57
+Hamada		JP	Shimane	34.883	132.083	57
+Hamada	Hamada-chhi	JP	Shimane	34.883	132.083	57
+Hamada	hamada  shymanh	JP	Shimane	34.883	132.083	57
+Hamada	hamada si	JP	Shimane	34.883	132.083	57
+Haripur		PK	Khyber Pakhtunkhwa	33.998	72.935	57
+Hattingen		DE	North Rhine-Westphalia	51.399	7.186	57
+Hattingen	ha ting gen	DE	North Rhine-Westphalia	51.399	7.186	57
+Hattingen	hatyngn	DE	North Rhine-Westphalia	51.399	7.186	57
+Winterhude	Hamborg-Winterhuud	DE	Hamburg	53.594	10.011	56
+Winterhude	Hamburg-Winterhude	DE	Hamburg	53.594	10.011	56
+Khartsyzk	Harcizk	UA	Donetsk	48.043	38.140	56
+Khartsyzk	harutsuishusuku	UA	Donetsk	48.043	38.140	56
+Hanford		US	California	36.327	-119.646	56
+Hanford	haenpeodeu	US	California	36.327	-119.646	56
+Hanford	han fu de	US	California	36.327	-119.646	56
+Hanford	hanfodo	US	California	36.327	-119.646	56
+Hanford	hanfwrd	US	California	36.327	-119.646	56
+Hashtgerd		IR	Alborz Province	35.962	50.680	56
+Hashtgerd	Hashtjerd	IR	Alborz Province	35.962	50.680	56
+Hashtgerd	Hashtjird	IR	Alborz Province	35.962	50.680	56
+Hà Giang		VN	Tuyen Quang	22.823	104.984	56
+Hà Giang	hazan shi	VN	Tuyen Quang	22.823	104.984	56
+Port Arthur	Haveno Arturo	US	Texas	29.885	-93.942	55
+Sharifabad	Hajian ki Dhok	PK	Punjab	33.434	73.363	55
+Highland	ha'ilyanda	US	California	34.128	-117.209	55
+Highland	hai lan	US	California	34.128	-117.209	55
+Highland	haillaendeu	US	California	34.128	-117.209	55
+Highland	hayland	US	California	34.128	-117.209	55
+Highland	haylnd  kalyfrnya	US	California	34.128	-117.209	55
+Hamura		JP	Tokyo	35.762	139.320	55
+Hamilton		GB	Scotland	55.767	-4.033	54
+Hamilton	Hamaltan	GB	Scotland	55.767	-4.033	54
+Hamilton	Hamilton i Skottland	GB	Scotland	55.767	-4.033	54
+Hamilton	Hamiltonas	GB	Scotland	55.767	-4.033	54
+Hamilton	Hamiltoun	GB	Scotland	55.767	-4.033	54
+Hamilton	hamiruton	GB	Scotland	55.767	-4.033	54
+Hamilton	han mi er dun	GB	Scotland	55.767	-4.033	54
+Hacienda Heights		US	California	33.993	-117.969	54
+Hacienda Heights	ha xian da gang	US	California	33.993	-117.969	54
+Hacienda Heights	hakynda hayhts	US	California	33.993	-117.969	54
+Chaniá	Hania	GR	Crete	35.511	24.029	54
+Chaniá	Hanio	GR	Crete	35.511	24.029	54
+Chaniá	Hanya	GR	Crete	35.511	24.029	54
+Assi Bou Nif	Hassi Bou Nif	DZ	Oran	35.692	-0.499	54
+Hoboken	habwkn  nywjrsy	US	New Jersey	40.744	-74.032	54
+Lake Havasu City	ha wa su hu cheng	US	Arizona	34.484	-114.322	54
+Wilhelmsburg	Hamburg-Wilhelmsburg	DE	Hamburg	53.493	10.014	53
+Hatogaya-honchō		JP	Saitama	35.833	139.743	53
+Hatogaya-honchō	Hatagayacho	JP	Saitama	35.833	139.743	53
+Hatogaya-honchō	Hatogayamachi	JP	Saitama	35.833	139.743	53
+Hatogaya-honchō	hatogayahonchou	JP	Saitama	35.833	139.743	53
+Huntersville	hantazubiru	US	North Carolina	35.411	-80.843	53
+Huntersville	hantrsfyl	US	North Carolina	35.411	-80.843	53
+Harrisonburg		US	Virginia	38.450	-78.869	53
+Harrisonburg	Harisonburg	US	Virginia	38.450	-78.869	53
+Harrisonburg	Harrisonburg City	US	Virginia	38.450	-78.869	53
+Harrisonburg	ha li sen bao	US	Virginia	38.450	-78.869	53
+Harrisonburg	harisonbagu	US	Virginia	38.450	-78.869	53
+Harrisonburg	haryswnbwrgh	US	Virginia	38.450	-78.869	53
+Hannan		JP	Osaka	34.333	135.250	52
+Oak Park	Harlem	US	Illinois	41.885	-87.784	52
+Hervey Bay	harvi be	AU	Queensland	-25.288	152.769	52
+Hervey Bay	harwy by	AU	Queensland	-25.288	152.769	52
+Caldwell	Hamburg Siding	US	Idaho	43.663	-116.687	52
+Haabersti		EE	Harjumaa	59.426	24.646	51
+Haabersti	Haabersti linnaosa	EE	Harjumaa	59.426	24.646	51
+Khalkhāl	Harau	IR	Ardabil Province	37.618	48.529	51
+Khalkhāl	Harowabad	IR	Ardabil Province	37.618	48.529	51
+The Hammocks	ha mo ke si	US	Florida	25.671	-80.445	51
+The Hammocks	hamwks	US	Florida	25.671	-80.445	51
+The Hammocks	hamwks  flwryda	US	Florida	25.671	-80.445	51
+Jesús Menéndez	Hacienda Chaparra	CU	Las Tunas Province	21.162	-76.478	51
+Hà Đông		VN	Hanoi	20.971	105.779	51
+Hà Đông	Ha GJong	VN	Hanoi	20.971	105.779	51
+Herning	hai ning	DK	Central Jutland	56.136	8.977	51
+Hanyuan		CN	Shaanxi	32.834	106.250	50
+Hanyuan	Hanyuan Zhen	CN	Shaanxi	32.834	106.250	50
+Hanyuan	han yuan	CN	Shaanxi	32.834	106.250	50
+Hanyuan	han yuan zhen	CN	Shaanxi	32.834	106.250	50
+Havertown		US	Pennsylvania	39.981	-75.309	50
+Havertown	ha fu dui	US	Pennsylvania	39.981	-75.309	50
+Havertown	hawrtawn	US	Pennsylvania	39.981	-75.309	50
+Havertown	hawrtwwn  pnsylwanya	US	Pennsylvania	39.981	-75.309	50
+Harrisburg		US	Pennsylvania	40.274	-76.884	50
+Harrisburg	Harisberga	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	Harisburg	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	Harisburgas	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	Harisburgs	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	Harrisbarrig	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	Harrisburg (Pennsylvania)	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	Harrisburgum	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	Harrisburq	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	ha li si bao	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	haeliseubeogeu	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	hairisabaraga	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	harisbarg	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	harisiberiግ	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	harispark	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	harisubagu	US	Pennsylvania	40.274	-76.884	50
+Harrisburg	harysbrj	US	Pennsylvania	40.274	-76.884	50
+Heidenheim an der Brenz	Haidenhaim Brencal	DE	Baden-Wurttemberg	48.678	10.152	50
+Heidenheim an der Brenz	hai deng hai mu	DE	Baden-Wurttemberg	48.678	10.152	50
+Heidenheim an der Brenz	haydnhaym	DE	Baden-Wurttemberg	48.678	10.152	50
+Heidenheim an der Brenz	haydnhaym an dr brnts	DE	Baden-Wurttemberg	48.678	10.152	50
+Hpa-An	hapa-ana	MM	Kayin State	16.890	97.635	50
+Hpa-An	hapan	MM	Kayin State	16.890	97.635	50
+Hadali		PK	Punjab	32.640	74.569	50
+Habaswein		KE	Wajir County	1.017	39.491	50
+Hacienda La Calera		CL	Valparaiso	-32.783	-71.217	49
+Haiyang		CN	Anhui	29.786	118.177	49
+Hadero		ET	Central Ethiopia Regional State	7.200	37.667	48
+Hanwang		CN	Jiangsu	34.194	117.083	47
+Harpanahalli		IN	Karnataka	14.788	75.989	47
+Hattiesburg		US	Mississippi	31.327	-89.290	47
+Hansestadt Stade		DE	Lower Saxony	53.594	9.473	46
+Havant		GB	England	50.857	-0.986	46
+Hashtpar		IR	Gilan Province	37.797	48.905	45
+Hackensack		US	New Jersey	40.886	-74.043	45
+Hagi		JP	Yamaguchi	34.400	131.417	45
+Halle-Neustadt		DE	Saxony-Anhalt	51.479	11.916	45
+Hassi Messaoud		DZ	Ouargla	31.680	6.073	44
+Hājīganj		BD	Chittagong	23.252	90.855	44
+Hammam-Lif		TN	Ben Arous Governorate	36.729	10.342	44
+Haltom City		US	Texas	32.800	-97.269	44
+Ḩasanābād		IR	Tehran	35.367	51.235	44
+Hāflong		IN	Assam	25.165	93.017	44
+Han’airike		CN	Xinjiang	37.542	80.117	44
+Ḩajjah		YE	Ḩajjah	15.694	43.606	44
+Hammam Sousse		TN	Sousse Governorate	35.861	10.603	43
+Hatfield		GB	England	51.763	-0.224	41
+Hadong		KR	Gyeongsangnam-do	35.068	127.751	41
+Harderwijk		NL	Gelderland	52.342	5.621	41
+Hagerstown		US	Maryland	39.642	-77.720	40
+Haugesund		NO	Rogaland	59.414	5.268	40
+Had Soualem		MA	Casablanca-Settat	33.420	-7.852	40
+Hāsimāra		IN	West Bengal	26.747	89.354	40
+Halberstadt		DE	Saxony-Anhalt	51.896	11.056	40
+Hallandale Beach		US	Florida	25.981	-80.148	39
+Hamanoichi		JP	Kagoshima	31.717	130.733	39
+Hasaki		JP	Chiba	35.733	140.833	39
+Haguenau		FR	Grand Est	48.816	7.791	39
+Hanover Park		US	Illinois	41.999	-88.145	38
+Harbel		LR	Margibi County	6.247	-10.356	38
+Haltern am See		DE	North Rhine-Westphalia	51.743	7.182	38
+Hanover		US	Maryland	39.193	-76.724	38
+Hamm		DE	Hamburg	53.555	10.057	38
+Haedo		AR	Buenos Aires	-34.642	-58.592	38
+Havelian		PK	Khyber Pakhtunkhwa	34.053	73.160	38
+Ḩarastā		SY	Rif-dimashq	33.559	36.365	37
+Hanyuan		CN	Gansu	34.011	105.292	37
+Hanawa		JP	Akita	40.184	140.787	37
+Hang Hau		HK	Sai Kung District	22.318	114.270	37
+Haomen		CN	Qinghai	37.376	101.622	37
+Hangu		PK	Khyber Pakhtunkhwa	33.532	71.059	36
+Hato Mayor del Rey		DO	Hato Mayor Province	18.766	-69.256	36
+Harper		LR	Maryland County	4.378	-7.711	36
+Haitou		CN	Hainan	19.506	108.951	35
+Hastings-Sunrise		CA	British Columbia	49.283	-123.033	35
+Halle		BE	Flanders	50.734	4.235	34
+Hādīshahr		IR	East Azerbaijan	38.848	45.662	34
+Hamīrpur		IN	Uttar Pradesh	25.955	80.148	34
+Haywards Heath		GB	England	50.998	-0.103	34
+Hadjout		DZ	Tipaza	36.513	2.414	34
+Hailākāndi		IN	Assam	24.684	92.561	34
+Hàm Ninh		VN	An Giang	10.181	104.048	34
+Harrismith		ZA	Free State	-28.273	29.129	33
+Haojiaqiao		CN	Ningxia	38.017	106.283	33
+Hatta		IN	Madhya Pradesh	24.134	79.601	32
+Haruta		JP	Aichi	35.142	136.812	32
+Ḩayy al Quwaysimah		JO	Amman	31.910	35.950	32
+Ḩarir		IQ	Erbil	36.551	44.353	32
+Halvad		IN	Gujarat	23.015	71.180	32
+Hajdúböszörmény		HU	Hajdú-Bihar	47.667	21.517	32
+Hakonegasaki		JP	Tokyo	35.769	139.351	32
+Hayama		JP	Kanagawa	35.277	139.577	32
+Hartbeestfontein-A		ZA	North West	-25.441	27.511	32
+Hafnarfjörður		IS	Capital Region	64.067	-21.938	32
+Hafnarfjörður	Hafnarfjoerdur	IS	Capital Region	64.067	-21.938	32
+Hakenfelde		DE	State of Berlin	52.559	13.208	31
+Ḩadīthah		IQ	Anbar	34.137	42.377	31
+Ḥawṭah Banī Tamīm		SA	Riyadh Region	23.496	46.878	31
+Harpenden		GB	England	51.817	-0.357	31
+Hawai‘i Kai		US	Hawaii	21.296	-157.702	31
+Haji Zeynalabdin		AZ	Sumqayit	40.623	49.559	30
+Hamar		NO	Innlandet	60.794	11.068	29
+Haan		DE	North Rhine-Westphalia	51.194	7.013	29
+Hajīn		SY	Deir ez-Zor	34.695	40.831	29
+Harker Heights		US	Texas	31.084	-97.660	29
+Hajira		PK	Azad Kashmir	33.774	73.894	29
+Hammamet		DZ	Tébessa	35.449	7.952	29
+Hāyk’		ET	Amhara	11.300	39.683	28
+Harrison		US	New York	40.969	-73.713	28
+Hadapu Zhen		CN	Gansu	34.231	104.223	28
+Hāngal		IN	Karnataka	14.765	75.125	28
+Hadagalli		IN	Karnataka	15.020	75.932	28
+Haaga		FI	Uusimaa	60.221	24.898	28
+Hanwang		CN	Gansu	33.343	105.010	28
+Hadgāon		IN	Maharashtra	19.496	77.659	27
+Hamminkeln		DE	North Rhine-Westphalia	51.733	6.590	27
+Hayang		KR	Gyeongsangbuk-do	35.913	128.820	27
+Haverhill		GB	England	52.082	0.439	27
+Hala'ib		EG	Red Sea	22.223	36.647	27
+Hartbeespoort		ZA	North West	-25.729	27.870	27
+Hazro City		PK	Punjab	33.910	72.492	26
+Haqqulobod		UZ	Namangan	40.917	72.117	26
+Hampton Park		AU	Victoria	-38.033	145.250	26
+Harelbeke		BE	Flanders	50.853	3.309	26
+Hayashino		JP	Okayama	35.000	134.150	26
+Hammam Bou Hadjar		DZ	Aïn Témouchent	35.379	-0.968	26
+Haysyn		UA	Vinnytsia	48.813	29.379	26
+Hazelwood		US	Missouri	38.771	-90.371	26
+Ḩaql		SA	Al Jawf Region	29.286	34.947	26
+Hawarden		GB	Wales	53.185	-3.026	26
+Harūr		IN	Tamil Nadu	12.053	78.480	25
+Haludbani		IN	Jharkhand	22.751	86.210	25
+Harvey		US	Illinois	41.610	-87.647	25
+Hachimantai		JP	Iwate	39.900	141.130	25
+Hannoversch Münden		DE	Lower Saxony	51.415	9.650	25
+Hannoversch Münden	Hannoversch Muenden	DE	Lower Saxony	51.415	9.650	25
+Hattersheim		DE	Hesse	50.069	8.486	25
+Härnösand		SE	Västernorrland	62.632	17.938	25
+Härnösand	Haernoesand	SE	Västernorrland	62.632	17.938	25
+Hakha		MM	Chin State	22.645	93.611	25
+Hastings		US	Nebraska	40.586	-98.388	25
+Hazleton		US	Pennsylvania	40.958	-75.975	25
+Hatonuevo		CO	La Guajira Department	11.069	-72.767	25
+Hakui		JP	Ishikawa	36.883	136.783	25
+Harbu		ET	Amhara	10.920	39.787	24
+Haitang		CN	Chongqing	30.172	107.230	24
+Haliyal		IN	Karnataka	15.329	74.756	24
+Harsewinkel		DE	North Rhine-Westphalia	51.962	8.228	24
+Haaksbergen		NL	Overijssel	52.157	6.739	24
+Hastināpur		IN	Uttar Pradesh	29.160	78.008	24
+Haenam		KR	Jeollanam-do	34.571	126.599	24
+Hajdúszoboszló		HU	Hajdú-Bihar	47.450	21.400	24
+Hanworth		GB	England	51.433	-0.383	24
+Harappa		PK	Punjab	30.633	72.870	24
+Hadyach		UA	Poltava	50.369	33.997	23
+Hailsham		GB	England	50.862	0.258	23
+Ḩalfāyā		SY	Hama	35.260	36.606	23
+Havlíčkův Brod		CZ	Vysocina	49.607	15.579	23
+Ḩājjīābād		IR	Hormozgan	28.309	55.902	23
+Hazebrouck		FR	Hauts-de-France	50.724	2.537	23
+Hacıqabul		AZ	Hacıqabul	40.039	48.943	23
+Hanwella Ihala		LK	Western Province	6.901	80.085	23
+Hamme		BE	Flanders	51.098	4.137	23
+Haines City		US	Florida	28.114	-81.620	23
+Halifax West End		CA	Nova Scotia	44.649	-63.619	23
+Hastings		US	Minnesota	44.743	-92.852	23
+Haren		DE	Lower Saxony	52.793	7.241	23
+Hawthorn		AU	Victoria	-37.820	145.036	22
+Hartbeesfontein		ZA	North West	-26.766	26.420	22
+Hajnówka		PL	Podlasie	52.743	23.581	22
+Háje		CZ	Prague	50.036	14.527	22
+Ḥamīdiyeh		IR	Khuzestan	31.483	48.433	22
+Haderslev		DK	South Denmark	55.249	9.488	22
+Hamtramck		US	Michigan	42.393	-83.050	22
+Hartīshēk		ET	Somali	9.157	43.354	22
+Halden		NO	Østfold	59.125	11.388	22
+Ḩājjīābād		IR	Fars	28.357	54.423	22
+Hadley Wood		GB	England	51.667	-0.170	22
+Havza		TR	Samsun	40.971	35.662	22
+Halle		DE	North Rhine-Westphalia	52.060	8.361	21
+Habhab		IQ	Diyala	33.784	44.507	21
+Hafshejān		IR	Chaharmahal and Bakhtiari	32.227	50.793	21
+Haidong Zhen		CN	Yunnan	25.710	100.261	21
+Hawthorn South		AU	Victoria	-37.833	145.037	21
+Hacılar		TR	Kayseri	38.644	35.451	21
+Hays		US	Kansas	38.879	-99.327	21
+Ḩalḩūl		PS	West Bank	31.580	35.102	21
+Ha Tsuen		HK	Yuen Long	22.447	113.992	21
+Hansestadt Salzwedel		DE	Saxony-Anhalt	52.853	11.153	21
+Haney		CA	British Columbia	49.217	-122.600	21
+Harstad		NO	Troms	68.798	16.542	21
+Hauppauge		US	New York	40.826	-73.203	21
+Haßloch		DE	Rheinland-Pfalz	49.363	8.258	21
+Halaç		TM	Lebap	38.072	64.879	21
+Harwich		GB	England	51.942	1.284	21
+Hashtrūd		IR	East Azerbaijan	37.478	47.051	21
+Hammond		US	Louisiana	30.505	-90.463	20
+Haramachi		JP	Ehime	33.770	132.790	20
+Halewood		GB	England	53.360	-2.831	20
+Havelock		US	North Carolina	34.879	-76.901	20
+Harvey		US	Louisiana	29.904	-90.077	20
+Haldensleben I		DE	Saxony-Anhalt	52.289	11.410	20
+Hardi		IN	Bihar	26.078	86.681	20
+Hārij		IN	Gujarat	23.694	71.907	20
+Hatvan		HU	Heves County	47.667	19.683	20
+Haiger		DE	Hesse	50.742	8.208	20
+Halluin		FR	Hauts-de-France	50.786	3.126	20
+Hazel Grove		GB	England	53.383	-2.117	20
+Hadim		TR	Konya	36.988	32.457	20
+Haddington		US	Pennsylvania	39.966	-75.238	20
+Hampton		GB	England	51.413	-0.367	20
+Hambantota		LK	Southern Province	6.124	81.118	20
+Hayesville		US	Oregon	44.986	-122.983	20
+Halifax South End		CA	Nova Scotia	44.629	-63.577	20
+Hayrabolu		TR	Tekirdağ	41.213	27.107	20
+Hartranft		US	Pennsylvania	39.985	-75.147	20
+Hazel Dell		US	Washington	45.672	-122.663	19
+Halwan		AE	Sharjah	25.346	55.422	19
+Hässleholm		SE	Skåne	56.159	13.766	19
+Hässleholm	Haessleholm	SE	Skåne	56.159	13.766	19
+Hamina		FI	Kymenlaakso	60.570	27.198	19
+Hamīrpur		IN	Himachal Pradesh	31.684	76.525	19
+Haslett		US	Michigan	42.747	-84.401	19
+Hawthorne		US	New Jersey	40.949	-74.154	19
+Hässelby Villastad		SE	Stockholm	59.380	17.809	19
+Hässelby Villastad	Haesselby Villastad	SE	Stockholm	59.380	17.809	19
+Harmanli		BG	Haskovo	41.932	25.902	19
+Haldaur		IN	Uttar Pradesh	29.290	78.284	19
+Haji Shah		PK	Punjab	33.877	72.328	19
+Half Way Tree		JM	Saint Andrew Parish	18.012	-76.799	19
+Harpālpur		IN	Madhya Pradesh	25.288	79.333	19
+Happy Valley		US	Oregon	45.447	-122.530	18
+Haibara-akanedai		JP	Nara	34.533	135.950	18
+Hasune		JP	Tokyo	35.783	139.676	18
+Hadleigh		GB	England	51.553	0.610	18
+Hajdúnánás		HU	Hajdú-Bihar	47.850	21.433	18
+Hanahan		US	South Carolina	32.919	-80.022	18
+Hang Dong		TH	Chiang Mai	18.687	98.919	18
+Handiā		IN	Uttar Pradesh	25.364	82.187	18
+Hannibal		US	Missouri	39.708	-91.358	18
+Harvestehude		DE	Hamburg	53.578	9.989	18
+Halver		DE	North Rhine-Westphalia	51.186	7.498	18
+Hazorasp		UZ	Xorazm Region	41.319	61.074	18
+Haar		DE	Bavaria	48.109	11.727	18
+Hāt Piplia		IN	Madhya Pradesh	22.769	76.300	17
+Haydock		GB	England	53.467	-2.682	17
+Haukipudas		FI	North Ostrobothnia	65.177	25.352	17
+Haslemere		GB	England	51.090	-0.708	17
+Harlesden		GB	England	51.538	-0.250	17
+Haaltert		BE	Flanders	50.906	4.001	17
+Hausbruch		DE	Hamburg	53.474	9.883	17
+Hanover		US	Massachusetts	42.113	-70.812	17
+Hayling Island		GB	England	50.784	-0.969	17
+Hanumana		IN	Madhya Pradesh	24.779	82.096	17
+Hale		GB	England	53.378	-2.333	17
+Hazel Park		US	Michigan	42.463	-83.104	17
+Harringay		GB	England	51.582	-0.100	16
+Harpen		DE	North Rhine-Westphalia	51.498	7.288	16
+Haselhorst		DE	State of Berlin	52.544	13.237	16
+Hartley		GB	England	51.387	0.304	16
+Hatti		IN	Karnataka	16.198	76.660	16
+Halstenbek		DE	Schleswig-Holstein	53.633	9.839	16
+Harlingen		NL	Friesland	53.175	5.422	16
+Ham Lake		US	Minnesota	45.250	-93.250	16
+Hakurōmachi		JP	Aomori	40.524	141.306	16
+Hājo		IN	Assam	26.245	91.525	16
+Hayes		GB	England	51.378	0.017	16
+Haftkel		IR	Khuzestan	31.447	49.530	16
+Handlová		SK	Trenčín Region	48.728	18.760	16
+Haubourdin		FR	Hauts-de-France	50.608	2.991	16
+Harnoli		PK	Punjab	32.279	71.554	16
+Hale		GB	England	51.229	-0.789	16
+Haripād		IN	Kerala	9.284	76.455	16
+Harare Western Suburbs		ZW	Mashonaland West	-17.841	30.877	16
+Hautmont		FR	Hauts-de-France	50.251	3.921	16
+Hayange		FR	Grand Est	49.329	6.063	16
+Hanover		US	Pennsylvania	39.801	-76.983	15
+Harrison		US	New Jersey	40.746	-74.156	15
+Ḩattā		AE	Dubai	24.801	56.127	15
+Hamilton East		NZ	Waikato Region	-37.788	175.290	15
+Haslingden		GB	England	53.703	-2.324	15
+Hatton		LK	Central Province	6.892	80.596	15
+Havelock North		NZ	Hawke's Bay Region	-39.667	176.883	15
+Halifax North End		CA	Nova Scotia	44.666	-63.609	15
+Haneda		JP	Tokyo	35.549	139.746	15
+Hawthorn East		AU	Victoria	-37.825	145.046	15
+Hadley		GB	England	52.700	-2.483	15
+Hazar		TM	Balkan	39.404	53.126	15
+Hammonton		US	New Jersey	39.637	-74.802	15
+Haverfordwest		GB	Wales	51.802	-4.969	15
+Hawaiian Gardens		US	California	33.831	-118.073	15
+Harrisburg		US	North Carolina	35.324	-80.658	15
+Hayvoron		UA	Kirovohrad	48.343	29.866	15
+Hartselle		US	Alabama	34.443	-86.935	14
+Halls Head		AU	Western Australia	-32.543	115.697	14
+Hattīn		IN	Haryana	28.042	77.240	14
+Harbour Landing		CA	Saskatchewan	50.407	-104.652	14
+Hartford		US	Wisconsin	43.318	-88.379	14
+Harrow Weald		GB	England	51.611	-0.337	14
+Harnai		PK	Balochistan	30.101	67.938	14
+Hadgood		IN	Gujarat	22.528	72.979	14
+Hara-machida		JP	Kanagawa	35.533	139.450	14
+Hayden		US	Idaho	47.766	-116.787	14
+Hannut		BE	Wallonia	50.671	5.079	14
+Hazel Crest		US	Illinois	41.572	-87.694	14
+Haldībāri		IN	West Bengal	26.339	88.782	14
+Hankey		ZA	Eastern Cape	-33.833	24.884	14
+Hālawa		US	Hawaii	21.379	-157.922	14
+Hall in Tirol		AT	Tyrol	47.283	11.517	14
+Harper Woods		US	Michigan	42.433	-82.924	14
+Hatchō-muta		JP	Fukuoka	33.211	130.434	14
+Hard		AT	Vorarlberg	47.483	9.683	14
+Harran		TR	Şanlıurfa	36.860	39.031	14
+Hara		JP	Tokushima	34.043	133.927	14
+Halswell		NZ	Canterbury	-43.583	172.567	14
+Hampton Bays		US	New York	40.869	-72.518	14
+Handwāra		IN	Jammu and Kashmir	34.397	74.281	14
+Hau-ri		KP	North Hamgyong	41.201	129.470	14
+Harnes		FR	Hauts-de-France	50.446	2.905	14
+Haßfurt		DE	Bavaria	50.035	10.516	14
+Hatoyama		JP	Saitama	35.981	139.334	14
+Hampton		AU	Victoria	-37.950	145.000	14
+Hawick		GB	Scotland	55.423	-2.787	14
+Havre de Grace		US	Maryland	39.549	-76.092	14
+Hatten		DE	Lower Saxony	53.050	8.383	13
+Hamza		UZ	Fergana	40.428	71.505	13
+Hagen		DE	Lower Saxony	52.196	7.980	13
+Hālawa Heights		US	Hawaii	21.378	-157.914	13
+Havanna-lakótelep		HU	Budapest	47.440	19.167	13
+Hanımçiftliği		TR	Malatya	38.378	38.335	13
+Hamasaka		JP	Hyōgo	35.617	134.450	13
+Happy Valley		HK	Wan Chai	22.269	114.186	13
+Hājan		IN	Jammu and Kashmir	34.299	74.617	13
+Hantsavichy		BY	Brest	52.759	26.431	13
+Harrison		US	Arkansas	36.230	-93.108	13
+Harwich		US	Massachusetts	41.686	-70.076	13
+Hanover		US	New Jersey	40.805	-74.367	13
+Hajdúhadház		HU	Hajdú-Bihar	47.683	21.667	13
+Hamilton Square		US	New Jersey	40.227	-74.653	13
+Ḩabūnā		SA	Najran Region	17.847	44.021	13
+Hammond		CA	British Columbia	49.219	-122.653	13
+Hayashima		JP	Okayama	34.604	133.829	13
+Half Moon Bay		US	California	37.464	-122.429	13
+Halensee		DE	State of Berlin	52.498	13.292	13
+Haselünne		DE	Lower Saxony	52.673	7.487	13
+Haselünne	Haseluenne	DE	Lower Saxony	52.673	7.487	13
+Hansot		IN	Gujarat	21.585	72.808	13
+Hauzenberg		DE	Bavaria	48.650	13.626	13
+Hallett Cove		AU	South Australia	-35.079	138.515	13
+Hadiāya		IN	Punjab	30.328	75.502	13
+Hatne		UA	Kyiv Oblast	50.354	30.375	12
+Hartshill		GB	England	52.548	-1.522	12
+Harold Wood		GB	England	51.595	0.233	12
+Hakunila		FI	Uusimaa	60.278	25.103	12
+Harsefeld		DE	Lower Saxony	53.454	9.504	12
+Harsum		DE	Lower Saxony	52.210	9.965	12
+Harduāganj		IN	Uttar Pradesh	27.944	78.158	12
+Hatwāns		IN	Madhya Pradesh	22.768	78.346	12
+Haro		ES	La Rioja	42.576	-2.848	12
+Hasbrouck Heights		US	New Jersey	40.858	-74.081	12
+Haverstraw		US	New York	41.198	-73.965	12
+Hadamar		DE	Hesse	50.446	8.043	12
+Hagenow		DE	Mecklenburg-Vorpommern	53.432	11.192	12
+Haslev		DK	Zealand	55.323	11.964	12
+Habibpur		IN	Bihar	25.238	86.947	12
+Hātā		IN	Uttar Pradesh	26.741	83.745	12
+Havixbeck		DE	North Rhine-Westphalia	51.983	7.417	12
+Hammelburg		DE	Bavaria	50.116	9.891	12
+Halstead		GB	England	51.945	0.639	12
+Haymana		TR	Ankara	39.432	32.497	12
+Haxby		GB	England	54.014	-1.071	12
+Hattiān Bāla		PK	Azad Kashmir	34.170	73.734	12
+Hattem		NL	Gelderland	52.475	6.064	12
+Hamīrgarh		IN	Rajasthan	25.188	74.631	12
+Harrislee		DE	Schleswig-Holstein	54.800	9.383	12
+Hattane		MA	Beni Mellal-Khenifra	32.841	-6.800	12
+Hasanpur		IN	Haryana	27.969	77.495	12
+Hauterive		CA	Quebec	49.196	-68.258	12
+Handen		SE	Stockholm	59.168	18.138	12
+Hàng Trạm		VN	Phu Tho	20.395	105.622	12
+Hanyuan		CN	Gansu	33.955	104.689	11
+Hammerfest		NO	Finnmark	70.663	23.681	11
+Harding		ZA	KwaZulu-Natal	-30.576	29.884	11
+Happy Valley		AU	South Australia	-35.083	138.533	11
+Haddonfield		US	New Jersey	39.892	-75.038	11
+Hawaiian Paradise Park		US	Hawaii	19.593	-154.973	11
+Harrow Road		GB	England	51.527	-0.199	11
+Harji		IN	Rajasthan	25.292	72.860	11
+Hallam		AU	Victoria	-38.017	145.267	11
+Hamilton Hill		AU	Western Australia	-32.085	115.779	11
+Hârlău		RO	Iași County	47.433	26.900	11
+Hakone		JP	Kanagawa	35.189	139.026	11
+Hamadānak		IR	Tehran	35.543	51.140	11
+Haysville		US	Kansas	37.564	-97.352	11
+Hasir		IN	Jharkhand	23.773	85.814	11
+Ha’ergai Dadui		CN	Qinghai	37.252	100.421	11
+Haz-Zebbug		MT	Ħaż-Żebbuġ	35.872	14.441	11
+Hanūr		IN	Karnataka	12.087	77.302	11
+Hani		TR	Diyarbakır Province	38.407	40.386	11
+Havran		TR	Balıkesir	39.558	27.098	11
+Hasbergen		DE	Lower Saxony	52.238	7.961	11
+H̱atsor HaGlilit		IL	Northern District	32.982	35.545	11
+Harrai		IN	Madhya Pradesh	22.614	79.222	11
+Halapitan		PH	Northern Mindanao	7.918	125.330	11
+Haţeg		RO	Hunedoara County	45.617	22.950	11
+Hajdúsámson		HU	Hajdú-Bihar	47.600	21.767	11
+Haigerloch		DE	Baden-Wurttemberg	48.366	8.804	11
+Hanlin		CN	Gansu	33.475	104.902	11
+Hallstahammar		SE	Västmanland	59.614	16.228	11
+Halfway		US	Maryland	39.621	-77.759	11
+Hawera		NZ	Taranaki Region	-39.592	174.283	11
+Harrow on the Hill		GB	England	51.571	-0.334	11
+Hajeb el Aïoun		TN	Kairouan	35.396	9.544	11
+Halayhay		PH	Calabarzon	14.374	120.813	11
+Hanumantanpatti		IN	Tamil Nadu	9.786	77.317	11
+Hazelmere		ZA	KwaZulu-Natal	-29.597	31.044	11
+Harrington Park		AU	New South Wales	-34.024	150.735	11
+Haludpukhur		IN	Jharkhand	22.601	86.138	10
+Hātod		IN	Madhya Pradesh	22.794	75.739	10
+Hanbin		CN	Xinjiang	43.938	81.261	10
+Hachīrūd		IR	Māzandarān	36.685	51.344	10
+Hannié		CI	Bas-Sassandra District	5.194	-7.353	10
+Hämeenkyrö		FI	Pirkanmaa	61.639	23.195	10
+Hämeenkyrö	Haemeenkyroe	FI	Pirkanmaa	61.639	23.195	10
+Hamilton		AU	Victoria	-37.744	142.022	10
+Haspra		UA	Crimea	44.436	34.112	10
+Hatoudo		TL	Ainaro	-9.119	125.592	10
+Hawkesbury		CA	Ontario	45.600	-74.616	10
+Hambühren		DE	Lower Saxony	52.630	9.972	10
+Hampton Wick		GB	England	51.420	-0.315	10
+Hatert		NL	Gelderland	51.806	5.831	10
+Hanson		US	Massachusetts	42.075	-70.880	10
+Hârşova		RO	Constanța County	44.686	27.950	10
+Hampi		IN	Karnataka	15.335	76.460	10
+Hanceville		CA	British Columbia	51.919	-123.045	10
+Harrisonville		US	Missouri	38.653	-94.349	10
+Hanko		FI	Uusimaa	59.833	22.950	10
+Haelen		NL	Limburg	51.236	5.957	10
+Harrison		US	Ohio	39.262	-84.820	10
+Halsteren		NL	North Brabant	51.528	4.268	10
+Havre		US	Montana	48.550	-109.684	10
+Hatch End		GB	England	51.608	-0.374	10
+Hartford		US	Vermont	43.661	-72.338	10
+Halwāra		IN	Punjab	30.725	75.643	10
+Hacarí		CO	Norte de Santander Department	8.321	-73.146	10
+Ħamrun		MT	Il-Ħamrun	35.885	14.485	10
+Hale Barns		GB	England	53.369	-2.313	10
+Hassa		TR	Hatay	36.799	36.518	10
+Haringhāta		IN	West Bengal	22.965	88.575	10
+Hayes		JM	Clarendon	17.876	-77.237	10
+Hampton		US	New Hampshire	42.938	-70.839	10
+Hamilton Hills		US	Maryland	39.363	-76.565	10
+Haapsalu		EE	Lääne	58.939	23.541	10
+Haymarket		AU	New South Wales	-33.879	151.205	10
+Hackettstown		US	New Jersey	40.854	-74.829	10
+Hamburg		US	New York	42.716	-78.829	10
+Haolin		CN	Gansu	33.768	105.213	10
+Hajdúdorog		HU	Hajdú-Bihar	47.817	21.500	10
+Hainichen		DE	Saxony	50.970	13.123	10
+Ḩabībābād		IR	Isfahan	32.831	51.776	9
+Harbatpur		IN	Uttarakhand	30.439	77.741	9
+Haïré Lao		SN	Saint-Louis	16.397	-14.322	9
+Hastings		AU	Victoria	-38.300	145.183	9
+Halachó		MX	Yucatán	20.479	-90.082	9
+Hani i Elezit		XK	Ferizaj	42.150	21.297	9
+Haren		NL	Groningen	53.172	6.609	9
+Haram		NO	Møre og Romsdal	62.658	6.241	9
+Harahan		US	Louisiana	29.940	-90.203	9
+Halikko		FI	Southwest Finland	60.400	23.083	9
+Hajarmachi		IN	Maharashtra	17.314	74.231	9
+Hampton Village		CA	Saskatchewan	52.154	-106.718	9
+Harleysville		US	Pennsylvania	40.280	-75.387	9
+Hakuba		JP	Nagano	36.698	137.862	9
+Haiku-Pauwela		US	Hawaii	20.922	-156.305	9
+Hartland		US	Wisconsin	43.105	-88.342	9
+Harvard		US	Illinois	42.422	-88.614	9
+Haarlemmerbuurt		NL	North Holland	52.383	4.890	9
+Hawkwood		CA	Alberta	51.131	-114.174	9
+Haing Ku		MM	Yangon	17.277	96.190	9
+Hammam el Rhezez		TN	Nabeul Governorate	36.875	11.108	9
+Hagondange		FR	Grand Est	49.249	6.164	9
+Haddington		GB	Scotland	55.956	-2.783	9
+Hamont		BE	Flanders	51.253	5.547	9
+Haraiya		IN	Uttar Pradesh	26.795	82.464	9
+Haughton Green		GB	England	53.441	-2.098	9
+Hariāna		IN	Punjab	31.635	75.839	9
+Harrisdale		AU	Western Australia	-32.111	115.936	9
+Harrisburg		US	Illinois	37.738	-88.541	9
+Hałcnów		PL	Silesia	49.850	19.100	9
+Haraze		TD	Salamat	9.940	20.905	9
+Harewood		CA	British Columbia	49.147	-123.947	9
+Hamren		IN	Assam	25.847	92.574	9
+Haʻikū		US	Hawaii	20.915	-156.322	9
+Haʻikū	Ha'iku	US	Hawaii	20.915	-156.322	9
+Hampstead		US	New Hampshire	42.875	-71.181	9
+Hanover		US	New Hampshire	43.702	-72.290	9
+Harwood Heights		US	Illinois	41.967	-87.808	9
+Hatsudai		JP	Tokyo	35.677	139.686	9
+Hardegsen		DE	Lower Saxony	51.652	9.831	9
+Haibach		DE	Bavaria	49.964	9.207	9
+Havukoski		FI	Uusimaa	60.322	25.072	9
+Had Kourt		MA	Rabat-Salé-Kénitra	34.616	-5.740	9
+Halen		BE	Flanders	50.948	5.111	9
+Hadibu		YE	Soqatra	12.649	54.019	9
+Haid		AT	Upper Austria	48.205	14.251	9
+Hammam Righa		DZ	Aïn Defla	36.380	2.399	8
+Hallstadt		DE	Bavaria	49.929	10.875	8
+Haffouz		TN	Kairouan	35.632	9.676	8
+Hamilton Worcester		US	Massachusetts	42.256	-71.768	8
+Haledon		US	New Jersey	40.936	-74.186	8
+Hämeenkylä		FI	Uusimaa	60.271	24.800	8
+Hämeenkylä	Haemeenkylae	FI	Uusimaa	60.271	24.800	8
+Harristown		AU	Queensland	-27.583	151.933	8
+Harrodsburg		US	Kentucky	37.762	-84.843	8
+Hayrat		TR	Trabzon	40.885	40.365	8
+Harmelen		NL	Utrecht	52.090	4.961	8
+Hanawa		JP	Fukushima	36.947	140.416	8
+Halfeli		TR	Iğdır	39.888	43.989	8
+Half Moon		US	North Carolina	34.826	-77.459	8
+Half Moon Bay		NZ	Auckland	-36.878	174.890	8
+Harfleur		FR	Normandy	49.507	0.198	8
+Hadsten		DK	Central Jutland	56.328	10.049	8
+Hayle		GB	England	50.184	-5.421	8
+Haftvān		IR	West Azerbaijan	38.167	44.756	8
+Hausham		DE	Bavaria	47.747	11.841	8
+Hadleigh		GB	England	52.045	0.953	8
+Hallsberg		SE	Örebro	59.065	15.110	8
+Hailey		US	Idaho	43.520	-114.315	8
+Hallbergmoos		DE	Bavaria	48.327	11.751	8
+Hastings-on-Hudson		US	New York	40.995	-73.879	8
+Hawkinge		GB	England	51.113	1.162	8
+Hatava		BY	Minsk	53.783	27.641	8
+Hawthorn Woods		US	Illinois	42.217	-88.050	8
+Hānspura		IN	Bihar	25.057	84.549	8
+Hausjärvi		FI	Kanta-Häme	60.783	24.933	8
+Hausjärvi	Hausjaervi	FI	Kanta-Häme	60.783	24.933	8
+Hammarkullen		SE	Västra Götaland	57.780	12.036	8
+Hardingstone		GB	England	52.214	-0.886	8
+Hacienda Huancane		PE	Puno	-15.822	-70.886	8
+Hartsville		US	South Carolina	34.374	-80.073	8
+Harvest Hills		CA	Alberta	51.148	-114.051	8
+Harrison		US	Tennessee	35.114	-85.138	8
+Hales Corners		US	Wisconsin	42.938	-88.049	8
+Hacienda Blanca		MX	Oaxaca	17.140	-96.776	8
+Habo		SE	Jönköping	57.912	14.074	8
+Habay-la-Vieille		BE	Wallonia	49.723	5.620	8
+Hanover		CA	Ontario	44.150	-81.033	8
+Harduli		IN	Madhya Pradesh	22.928	79.903	8
+Haine-Saint-Pierre		BE	Wallonia	50.457	4.207	8
+Halifax		US	Massachusetts	41.991	-70.862	8
+Happy Valley-Goose Bay		CA	Newfoundland and Labrador	53.304	-60.326	8
+H̱arish		IL	Haifa	32.462	35.046	8
+Harrison		AU	Australian Capital Territory	-35.199	149.156	8
+Hanjiashu		CN	Tianjin	39.188	117.073	8
+Haddon Heights		US	New Jersey	39.877	-75.065	8
+Hardheim		DE	Baden-Wurttemberg	49.612	9.472	8
+Hainholz		DE	Lower Saxony	52.404	9.711	8
+Havsa		TR	Edirne	41.549	26.822	8
+Hasselager		DK	Central Jutland	56.106	10.100	7
+Harqalah		TN	Sousse Governorate	36.030	10.509	7
+Hatboro		US	Pennsylvania	40.174	-75.107	7
+Hagonoy		PH	Davao Region	6.683	125.326	7
+Hammel		DK	Central Jutland	56.258	9.863	7
+Hampton		US	Georgia	33.387	-84.283	7
+Hamptons		CA	Alberta	51.144	-114.148	7
+Hāt		IN	Haryana	29.332	76.615	7
+Hampden		US	Maryland	39.331	-76.635	7
+Haboro		JP	Hokkaido	44.358	141.702	7
+Haripur		IN	West Bengal	22.936	88.232	7
+Hanga Roa		CL	Valparaiso	-27.153	-109.424	7
+Harrison		US	Wisconsin	44.228	-88.336	7
+Hastings		US	Michigan	42.646	-85.291	7
+Haine-Saint-Paul		BE	Wallonia	50.455	4.189	7
+Haabneeme		EE	Harjumaa	59.514	24.822	7
+Harai		JP	Fukuoka	33.524	131.165	7
+Halásztelek		HU	Pest County	47.362	18.981	7
+Hartha		DE	Saxony	51.099	12.974	7
+Hachijō		JP	Tokyo	33.103	139.779	7
+Halle		BE	Flanders	51.241	4.643	7
+Halmeu		RO	Satu Mare County	47.967	23.017	7
+Hadžići		BA	Federation of B&H	43.822	18.207	7
+Hallein		AT	Salzburg	47.683	13.100	7
+Hathwa		IN	Bihar	26.355	84.298	7
+Hamilton		AU	Queensland	-27.439	153.063	7
+Harnai		IN	Maharashtra	17.813	73.097	7
+Haj Kaddour		MA	Fes-Meknes	33.825	-5.425	7
+Havelberg		DE	Saxony-Anhalt	52.831	12.076	7
+Ḩakamā		JO	Irbid	32.594	35.883	7
+Hainault		GB	England	51.608	0.107	7
+Hainburg an der Donau		AT	Lower Austria	48.146	16.945	7
+Hampstead		CA	Quebec	45.481	-73.647	7
+Hassi Chegar		MR	Guidimaka	15.366	-12.087	7
+Hassi Chegar	HassiChegar	MR	Guidimaka	15.366	-12.087	7
+Haysboro		CA	Alberta	50.967	-114.083	7
+Hasselt		NL	Overijssel	52.593	6.095	7
+Hariharpur		IN	Jharkhand	23.889	86.131	7
+Haslach im Kinzigtal		DE	Baden-Wurttemberg	48.278	8.089	7
+Haslach		DE	Baden-Wurttemberg	48.565	8.057	7
+Hacıbektaş		TR	Nevşehir Province	38.941	34.558	7
+Hamanose		JP	Wakayama	33.883	135.150	7
+Hāt Saraiyā		IN	Bihar	26.795	84.485	7
+Hassocks		GB	England	50.928	-0.166	7
+Harēkala		IN	Karnataka	12.843	74.915	7
+Hamilton		US	Alabama	34.142	-87.989	7
+Harbour Place		HK	Kowloon City	22.303	114.186	7
+Harmony Garden		HK	Eastern District	22.266	114.249	7
+Haparanda		SE	Norrbotten	65.835	24.137	7
+Hamois		BE	Wallonia	50.340	5.156	7
+Harbourview		CA	Nova Scotia	44.677	-63.585	7
+Hapeville		US	Georgia	33.660	-84.410	7
+Harjavalta		FI	Satakunta	61.317	22.133	7
+Hasankeyf		TR	Ağrı	39.560	44.088	7
+Harefield		GB	England	51.603	-0.485	7
+Haapajärvi		FI	North Ostrobothnia	63.750	25.333	6
+Haapajärvi	Haapajaervi	FI	North Ostrobothnia	63.750	25.333	6
+Haberfield		AU	New South Wales	-33.883	151.144	6
+Hamlet		US	North Carolina	34.885	-79.694	6
+Half Moon Bay		KY		19.297	-81.151	6
+Hampstead		US	Maryland	39.605	-76.850	6
+Han Chey		KH	Kratie	12.258	105.948	6
+Haapavesi		FI	North Ostrobothnia	64.133	25.367	6
+Hasanbeyli		TR	Osmaniye	37.128	36.546	6
+Haoti		CN	Gansu	33.974	104.762	6
+Hazro		TR	Diyarbakır Province	38.249	40.771	6
+Hacienda Pucala		PE	Lambayeque	-6.779	-79.603	6
+Hasparren		FR	New Aquitaine	43.384	-1.305	6
+Hamlyn Terrace		AU	New South Wales	-33.251	151.476	6
+Hammonds Plains		CA	Nova Scotia	44.734	-63.776	6
+Harriman		US	Tennessee	35.934	-84.552	6
+Harrisville		US	Utah	41.281	-111.988	6
+Havré		BE	Wallonia	50.464	4.047	6
+Haag in Oberbayern		DE	Bavaria	48.162	12.179	6
+Haworth		GB	England	53.829	-1.948	6
+Handewitt		DE	Schleswig-Holstein	54.767	9.333	6
+Hamlyn Heights		AU	Victoria	-38.121	144.328	6
+Hautes-Terres		CA	New Brunswick	47.629	-65.093	6
+Hampshire		US	Illinois	42.098	-88.530	6
+Had Oulad Zbair		MA	Fes-Meknes	34.289	-4.320	6
+Hājipur		IN	Punjab	31.977	75.754	6
+Halych		UA	Ivano-Frankivsk	49.124	24.727	6
+Harvard		US	Massachusetts	42.500	-71.583	6
+Hălchiu		RO	Brașov County	45.767	25.550	6
+Hänigsen		DE	Lower Saxony	52.485	10.085	6
+Hänigsen	Haenigsen	DE	Lower Saxony	52.485	10.085	6
+Happy Harbour		CN	Guangdong	22.547	113.887	6
+Hartford City		US	Indiana	40.451	-85.370	6
+Haag		AT	Lower Austria	48.114	14.568	6
+Ḩablah		PS	West Bank	32.165	34.977	6
+Half Way Pond		KY		19.287	-81.372	6
+Haiyang		CN	Liaoning	39.059	123.170	6
+Hazratishoh		UZ	Namangan	41.395	71.789	6
+Harrah		US	Oklahoma	35.490	-97.164	6
+Hartstown		IE	Leinster	53.393	-6.427	6
+Haukilahti		FI	Uusimaa	60.159	24.771	6
+Hamilton Parish		BM	Hamilton	32.342	-64.730	6
+Hagley		GB	England	52.426	-2.128	6
+Hage		DE	Lower Saxony	53.603	7.284	6
+Halor		IR	Hormozgan	26.967	56.083	6
+Haiterbach		DE	Baden-Wurttemberg	48.521	8.644	6
+Hălăuceşti		RO	Iași County	47.100	26.800	6
+Hafendorf		AT	Styria	47.457	15.318	6
+HafenCity		DE	Hamburg	53.542	9.993	6
+Hart		AT	Upper Austria	48.265	14.257	6
+Hasyurt		TR	Antalya	36.324	30.223	6
+Hausach		DE	Baden-Wurttemberg	48.284	8.176	6
+Harris Park		AU	New South Wales	-33.823	151.008	6
+Hashatjīn		IR	Ardabil Province	37.369	48.322	6
+Ham		FR	Hauts-de-France	49.747	3.073	6
+Harburg		DE	Bavaria	48.787	10.689	6
+Hachenburg		DE	Rheinland-Pfalz	50.660	7.823	6
+Hansaviertel		DE	State of Berlin	52.519	13.342	6
+Hatillo		PR	Hatillo	18.486	-66.825	6
+Hataitai		NZ	Wellington Region	-41.304	174.794	6
+Hadfield		AU	Victoria	-37.707	144.942	6
+Hachirougata		JP	Akita	39.933	140.083	6
+Ḩayy al Bunayyāt		JO	Amman	31.896	35.885	6
+Hart bei Graz		AT	Styria	47.043	15.515	6
+Hajira INA		IN	Gujarat	21.113	72.650	6
+Halesworth		GB	England	52.346	1.503	6
+Ḩātim		JO	Irbid	32.645	35.778	6
+Hamlin		US	New York	43.303	-77.921	6
+Harris Hill		US	New York	42.965	-78.678	6
+Hamanaka-sakuraminami		JP	Hokkaido	43.153	145.103	6
+Hamilton		CA	British Columbia	49.174	-122.974	6
+Harrisburg		US	South Dakota	43.431	-96.697	5
+Hagenbach		DE	Rheinland-Pfalz	49.017	8.250	5
+Haokou		CN	Chongqing	29.093	107.831	5
+Hambergen		DE	Lower Saxony	53.308	8.825	5
+Hawkinsville		US	Georgia	32.284	-83.472	5
+Hallanikro		CI	Sassandra-Marahoue	6.853	-5.640	5
+Harmonia		BR	Rio Grande do Sul	-29.548	-51.426	5
+Ḩalāwah		JO	Ajloun	32.384	35.662	5
+Haag		AT	Upper Austria	48.271	14.269	5
+Haiyang		CN	Chongqing	28.736	109.124	5
+Hazard		US	Kentucky	37.250	-83.193	5
+Habartov		CZ	Carlsbad Region	50.183	12.551	5
+Haong Samnam		KH	Kampong Speu Province	11.571	104.234	5
+Hambrücken		DE	Baden-Wurttemberg	49.190	8.541	5
+Hardeeville		US	South Carolina	32.287	-81.081	5
+Hartsdale		US	New York	41.019	-73.798	5
+Haute-Goulaine		FR	Pays de la Loire	47.199	-1.430	5
+Harpswell Center		US	Maine	43.802	-69.984	5
+Harvest		US	Alabama	34.856	-86.751	5
+Hampden		US	Massachusetts	42.064	-72.413	5
+Hahnbach		DE	Bavaria	49.534	11.803	5
+Hāgere Selam		ET	Sidama Region	6.483	38.517	5
+Hastière-Lavaux		BE	Wallonia	50.218	4.824	5
+Hanak		TR	Ardahan	41.233	42.840	5
+Haillicourt		FR	Hauts-de-France	50.475	2.575	5
+Hastings		SL	Western Area	8.380	-13.137	5
+Hanwell		CA	New Brunswick	45.883	-66.769	5
+Hanjiayuan		CN	Heilongjiang	52.063	125.731	5
+Havârna		RO	Botoșani County	48.067	26.650	5
+Hazyview		ZA	Mpumalanga	-25.044	31.128	5
+Hammerbrook		DE	Hamburg	53.545	10.030	5
+Hampton East		AU	Victoria	-37.937	145.029	5
+Hadsund		DK	North Denmark	56.715	10.117	5
+Hampton		US	Maryland	39.423	-76.585	5
+Hartenstein		DE	Saxony	50.662	12.670	5
+Hangha		SL	Eastern Province	7.940	-11.141	5
+Harlan		US	Iowa	41.653	-95.326	5
+Hacienda San Marcos [Fraccionamiento]		MX	Aguascalientes	21.806	-102.266	5
+Hailianting		CN	Guangdong	22.534	114.001	5
+Hal’shany		BY	Grodnenskaya	54.258	26.014	5
+Hanychi		UA	Zakarpattia	48.127	23.821	5
+Hapert		NL	North Brabant	51.368	5.257	5
+Haskell		US	New Jersey	41.028	-74.296	5
+Ḩannā		IR	Isfahan	31.199	51.723	5
+Hârtieşti		RO	Arges	45.117	25.100	5
+Hanban		CN	Gansu	33.873	104.184	5
+Hale Dharmapuri		IN	Tamil Nadu	12.159	78.164	5
+Haßmersheim		DE	Baden-Wurttemberg	49.300	9.150	5
+Han Chey		KH	Kampong Cham	12.143	105.527	5
+Hazelbrook		AU	New South Wales	-33.724	150.458	5
+Hadley		US	Massachusetts	42.342	-72.588	5
+Hana		CI	Bas-Sassandra District	5.690	-6.823	5
+Hagfors		SE	Värmland	60.024	13.672	5
+Hamersley		AU	Western Australia	-31.849	115.808	5
+Had Beni Chiker		MA	Oriental	35.277	-3.015	5
+Ham-sur-Heure		BE	Wallonia	50.323	4.388	5
+Haría		ES	Canary Islands	29.146	-13.500	5
+Harrington Park		US	New Jersey	40.984	-73.980	5
+Hamtic		PH	Western Visayas	10.702	121.982	5
+Hagetmau		FR	New Aquitaine	43.659	-0.592	5
+Havelange		BE	Wallonia	50.389	5.238	5
+Hawthorne		AU	Queensland	-27.467	153.058	5
+Hammond Park		AU	Western Australia	-32.169	115.850	5
+Hammersbach		DE	Hesse	50.217	8.983	5
+Hartmannsdorf		DE	Saxony	50.886	12.799	5
+Haputale		LK	Uva Province	6.766	80.951	5
+Hallenberg		DE	North Rhine-Westphalia	51.111	8.620	5
+Haimhausen		DE	Bavaria	48.315	11.555	5
+Haralāpura		IN	Karnataka	14.533	75.809	5
+Havutlu		TR	Adana	36.925	35.357	5
+Harina		IN	Jharkhand	23.808	86.207	5
+Hamilton		US	Montana	46.247	-114.160	5
+Havdrup		DK	Zealand	55.545	12.124	5
+Hazardville		US	Connecticut	41.987	-72.545	5
+Hawthorne		US	New York	41.107	-73.796	5
+Harbour Chines		CA	British Columbia	49.267	-122.850	5
+Hanstedt		DE	Lower Saxony	53.258	10.014	5
+Hagenburg		DE	Lower Saxony	52.434	9.325	5
+Hamaikawa		JP	Akita	39.914	140.074	5
+Harpstedt		DE	Lower Saxony	52.908	8.590	5
+Hancock		US	Michigan	47.127	-88.581	5
+Ḩājjī Qūshān		IR	Golestan	37.428	55.361	5
+Hacienda los Fresnos		MX	Jalisco	20.519	-103.393	5
+Hartheim		DE	Baden-Wurttemberg	47.933	7.633	5
+Hallstavik		SE	Stockholm	60.050	18.600	5
+Habsheim		FR	Grand Est	47.730	7.418	5
+Haverhill		US	New Hampshire	44.035	-72.064	5
+Hassall Grove		AU	New South Wales	-33.733	150.835	5
+Hartwell		US	Georgia	34.353	-82.932	5
+Haastrecht		NL	South Holland	52.001	4.776	4
+Halba		LB	Akkar	34.543	36.080	4
+Hartley Wintney		GB	England	51.304	-0.900	4
+Hankensbüttel		DE	Lower Saxony	52.729	10.606	4
+Haskell		US	Arkansas	34.501	-92.637	4
+Haralahalli		IN	Karnataka	13.041	76.106	4
+Hankasalmi		FI	Central Finland	62.383	26.433	4
+Harleston		GB	England	52.403	1.297	4
+Hattorf		DE	Lower Saxony	51.650	10.237	4
+Hällefors		SE	Örebro	59.784	14.522	4
+Hällefors	Haellefors	SE	Örebro	59.784	14.522	4
+Hawaiian Ocean View		US	Hawaii	19.069	-155.765	4
+Haisnes		FR	Hauts-de-France	50.508	2.794	4
+Harzgerode		DE	Saxony-Anhalt	51.642	11.143	4
+Hasenkamp		AR	Entre Rios	-31.512	-59.835	4
+Hamadet el Kebalou		TN	Monastir Governorate	35.500	10.867	4
+Hamburg		US	Pennsylvania	40.556	-75.982	4
+Hampton		CA	New Brunswick	45.529	-65.854	4
+Haddenham		GB	England	51.773	-0.926	4
+Harrogate		US	Tennessee	36.582	-83.657	4
+Haddow		CA	Alberta	53.456	-113.597	4
+Hara		JP	Nagano	35.967	138.550	4
+Hampden		US	Maine	44.745	-68.838	4
+Hägendorf		CH	Solothurn	47.335	7.841	4
+Harkema		NL	Friesland	53.183	6.133	4
+Haasdonk		BE	Flanders	51.182	4.241	4
+Hank		NL	North Brabant	51.735	4.897	4
+Hărman		RO	Brașov County	45.717	25.683	4
+Hampton		US	Iowa	42.742	-93.202	4
+Hawaiian Beaches		US	Hawaii	19.543	-154.916	4
+Hario		JP	Nagano	36.120	137.843	4
+Ḩavīq		IR	Gilan Province	38.148	48.891	4
+Hauraki		NZ	Auckland	-36.800	174.778	4
+Hartberg		AT	Styria	47.283	15.967	4
+Han Pijesak		BA	Srpska	44.082	18.953	4
+Harrisville		CA	New Brunswick	46.118	-64.722	4
+Hazlehurst		US	Georgia	31.870	-82.594	4
+Hamilton		AU	New South Wales	-32.922	151.747	4
+Hamilton		US	New York	42.827	-75.545	4
+Hauenstein		DE	Rheinland-Pfalz	49.192	7.855	4
+Hau‘ula		US	Hawaii	21.608	-157.909	4
+Hauteville-Lompnes		FR	Auvergne-Rhône-Alpes	45.978	5.601	4
+Haleyville		US	Alabama	34.226	-87.621	4
+Hampstead		US	North Carolina	34.368	-77.711	4
+Hallsville		US	Texas	32.504	-94.574	4
+Hangu		RO	Neamț County	47.050	26.033	4
+Haguimit		PH	Western Visayas	10.400	123.018	4
+Harlev		DK	Central Jutland	56.141	9.996	4
+Hale‘iwa		US	Hawaii	21.593	-158.103	4
+Hawkhurst		GB	England	51.048	0.511	4
+Haapiti		PF	Îles du Vent	-17.564	-149.869	4
+Hatfield Peverel		GB	England	51.776	0.595	4
+Hamble-le-Rice		GB	England	50.860	-1.324	4
+Hardwick		US	Georgia	33.068	-83.223	4
+Hagen im Bremischen		DE	Lower Saxony	53.357	8.643	4
+Hallerndorf		DE	Bavaria	49.759	10.979	4
+Hazlehurst		US	Mississippi	31.860	-90.396	4
+Hayfield		US	Virginia	38.752	-77.136	4
+Halanzy		BE	Wallonia	49.561	5.744	4
+Hackham		AU	South Australia	-35.155	138.525	4
+Hallennes-lez-Haubourdin		FR	Hauts-de-France	50.613	2.966	4
+Harittu		FI	Southwest Finland	60.414	22.306	4
+Halitpaşa		TR	Kars Province	40.594	43.102	4
+Haccourt		BE	Wallonia	50.731	5.670	4
+Hamatonbetsu		JP	Hokkaido	45.133	142.383	4
+Harbison Canyon		US	California	32.820	-116.830	4
+Haaren		NL	North Brabant	51.602	5.222	4
+Hanamā‘ulu		US	Hawaii	21.994	-159.355	4
+Halayhayin		PH	Calabarzon	14.189	121.407	4
+Hardin		US	Montana	45.732	-107.612	4
+Hacienda Santa Rosa		PH	Western Visayas	10.572	123.101	4
+Haltwhistle		GB	England	54.971	-2.457	4
+Hanušovce nad Topľou		SK	Prešov Region	49.027	21.504	4
+Happurg		DE	Bavaria	49.494	11.471	4
+Hauho		FI	Kanta-Häme	61.173	24.563	4
+Haut-Madawaska		CA	New Brunswick	47.261	-68.637	4
+Harta		HU	Bács-Kiskun	46.698	19.031	4
+Harthill		GB	Scotland	55.861	-3.752	4
+Hacienda San Pedro		MX	Nuevo León	25.915	-100.163	4
+Haidershofen		AT	Lower Austria	48.076	14.461	4
+Harrisburg		US	Oregon	44.274	-123.171	4
+Harrington		US	Delaware	38.924	-75.578	4
+Hasankeyf		TR	Batman	37.706	41.405	4
+Hainesville		US	Illinois	42.345	-88.068	4
+Hatundere		TR	İzmir Province	38.702	27.049	4
+Hatillo de Loba		CO	Bolívar	8.956	-74.078	4
+Haldenwang		DE	Bavaria	47.800	10.350	4
+Haviland		US	New York	41.767	-73.902	4
+Hazel Green		US	Alabama	34.932	-86.572	4
+Hareid		NO	Møre og Romsdal	62.370	6.029	4
+Hausen		DE	Bavaria	49.689	11.032	4
+HarbourFront		SG		1.265	103.820	4
+Halsbrücke		DE	Saxony	50.950	13.350	4
+Hārūnī		IR	Chaharmahal and Bakhtiari	32.392	50.570	4
+Hajimalik		AZ	Goygol Rayon	40.633	46.410	4
+Haghartsin		AM	Tavush	40.776	44.968	4
+Hatillo Palma		DO	Monte Cristi Province	19.663	-71.194	4
+Hadston		GB	England	55.294	-1.604	4
+Halinów		PL	Mazovia	52.229	21.355	4
+Hanover		US	Indiana	38.714	-85.474	4
+Hatalia		BD	Barisal Division	22.468	89.994	4
+Hay River		CA	Northwest Territories	60.816	-115.800	4
+Halblech		DE	Bavaria	47.632	10.820	4
+Hajós		HU	Bács-Kiskun	46.399	19.121	4
+Hatchōbori		JP	Tokyo	35.675	139.775	4
+Hălmagiu		RO	Arad County	46.267	22.583	4
+Hallaar		BE	Flanders	51.084	4.729	4
+Halinen		FI	Southwest Finland	60.469	22.313	4
+Hamoir		BE	Wallonia	50.427	5.533	4
+Haft Cheshmeh		IR	Ilam Province	33.627	46.359	3
+Hatipler		TR	Antalya	37.167	30.783	3
+Haveluloto		TO	Tongatapu	-21.152	-175.213	3
+Haworth		US	New Jersey	40.961	-73.990	3
+Hackham West		AU	South Australia	-35.143	138.514	3
+Hammondville		AU	New South Wales	-33.948	150.952	3
+Hafik		TR	Sivas	39.856	37.386	3
+Hasloh		DE	Schleswig-Holstein	53.695	9.917	3
+Havre-Saint-Pierre		CA	Quebec	50.243	-63.603	3
+Haïdra		TN	Kasserine Governorate	35.566	8.444	3
+Harkány		HU	Baranya	45.850	18.237	3
+Harskamp		NL	Gelderland	52.130	5.753	3
+Ḩājjīābād		IR	Isfahan	32.652	51.252	3
+Ham-sur-Sambre		BE	Wallonia	50.444	4.674	3
+Hausmannstätten		AT	Styria	46.991	15.511	3
+Hausmannstätten	Hausmannstaetten	AT	Styria	46.991	15.511	3
+Hacienda Nueva		MX	Zacatecas	22.825	-102.608	3
+Hamm (Sieg)		DE	Rheinland-Pfalz	50.765	7.678	3
+Haina		DE	Hesse	51.028	8.974	3
+Hagnaya		PH	Central Visayas	11.092	123.944	3
+Haczów		PL	Subcarpathia	49.662	21.898	3
+Hauʻula-Punaluʻu		US	Hawaii	21.598	-157.897	3
+Hauʻula-Punaluʻu	Hau'ula-Punalu'u	US	Hawaii	21.598	-157.897	3
+Habay-la-Neuve		BE	Wallonia	49.728	5.647	3
+Hahnville		US	Louisiana	29.977	-90.409	3
+Haughton		US	Louisiana	32.533	-93.504	3
+Had Bouhssoussen		MA	Beni Mellal-Khenifra	33.149	-6.080	3
+Harbour Green		HK	Yau Tsim Mong District	22.321	114.159	3
+Hällbybrunn		SE	Södermanland	59.392	16.422	3
+Hällbybrunn	Haellbybrunn	SE	Södermanland	59.392	16.422	3
+Háj ve Slezsku		CZ	Moravian-Silesian Region	49.899	18.095	3
+Hammar		SE	Skåne	56.017	14.217	3
+Hatfield		US	Pennsylvania	40.280	-75.299	3
+Har Adar		IL	Jerusalem	31.828	35.131	3
+Hannahs Mill		US	Georgia	32.933	-84.349	3
+Hanover		US	Minnesota	45.156	-93.666	3
+Hanceville		US	Alabama	34.061	-86.767	3
+Harvey		AU	Western Australia	-33.079	115.915	3
+Halászi		HU	Győr-Moson-Sopron	47.889	17.326	3
+Hacıpaşa		TR	Hatay	36.069	36.371	3
+Hawthorne		US	Nevada	38.525	-118.625	3
+Hauswalde		DE	Saxony	51.152	14.086	3
+Halfeti		TR	Şanlıurfa	37.245	37.869	3
+Hausen am Albis / Hausen (Dorf)		CH	Zurich	47.245	8.533	3
+Hasnon		FR	Hauts-de-France	50.425	3.387	3
+Haileybury		CA	Ontario	47.449	-79.637	3
+Hauingen		DE	Baden-Wurttemberg	47.644	7.695	3
+Haskell		US	Texas	33.158	-99.734	3
+Halhgol		MN	East Aimak	48.183	114.900	3
+Hallglen		GB	Scotland	55.986	-3.785	3
+Hashimpur		BD	Khulna Division	23.218	89.235	3
+Hadzhidimovo		BG	Blagoevgrad	41.522	23.869	3
+Hajdúszovát		HU	Hajdú-Bihar	47.383	21.483	3
+Hasselfelde		DE	Saxony-Anhalt	51.691	10.854	3
+Hawthorndene		AU	South Australia	-35.022	138.630	3
+Hamburg		US	New Jersey	41.153	-74.576	3
+Handzame		BE	Flanders	51.025	3.003	3
+Hanna		CA	Alberta	51.633	-111.902	3
+Haft Jūy		IR	Tehran	35.733	51.030	3
+Haveluy		FR	Hauts-de-France	50.353	3.404	3
+Häljarp		SE	Skåne	55.850	12.917	3
+Häljarp	Haeljarp	SE	Skåne	55.850	12.917	3
+Hat		UA	Zakarpattia	48.321	22.638	3
+Hagdan		PH	Central Visayas	11.333	123.900	3
+Hansville		US	Washington	47.919	-122.554	3
+Hashmonaim		IL	Judea and Samaria Area	31.930	35.022	3
+Hamoraon		PH	Bicol Region	12.226	123.552	3
+Hamuliakovo		SK	Bratislava Region	48.038	17.250	3
+Havana		US	Illinois	40.300	-90.061	3
+Hanerau-Hademarschen		DE	Schleswig-Holstein	54.124	9.421	3
+Halıdere		TR	Kocaeli	40.716	29.752	3
+Haoye		CN	Guangdong	22.735	113.805	3
+Haultain		CA	Saskatchewan	52.110	-106.646	3
+Harthausen		DE	Rheinland-Pfalz	49.294	8.345	3
+Havelte		NL	Drenthe	52.769	6.240	3
+Haselbach		AT	Upper Austria	48.253	13.056	3
+Hammerum		DK	Central Jutland	56.134	9.061	3
+Hartford		US	South Dakota	43.623	-96.943	3
+Hargesheim		DE	Rheinland-Pfalz	49.862	7.829	3
+Harbour Heights		US	Florida	26.991	-82.002	3
+Hazeldean		CA	Alberta	53.502	-113.480	3
+Haasrode		BE	Flanders	50.832	4.730	3
+Hartville		US	Ohio	40.964	-81.331	3
+Harlem		US	Georgia	33.415	-82.313	3
+Ḩāris		PS	West Bank	32.114	35.142	3
+Hattenhofen		DE	Baden-Wurttemberg	48.666	9.575	3
+Hawker		AU	Australian Capital Territory	-35.247	149.037	3
+Hårlev		DK	Zealand	55.349	12.234	3
+Ḩājjī Khādemī		IR	Hormozgan	27.231	57.045	3
+Hatzic		CA	British Columbia	49.150	-122.250	3
+Hautrage		BE	Wallonia	50.482	3.765	3
+Harrington		AU	New South Wales	-31.883	152.659	3
+Hatzfeld		DE	Hesse	50.993	8.546	3
+Haddenham		GB	England	52.358	0.148	3
+Hamilton		US	Texas	31.704	-98.124	3
+Haulerwijk		NL	Friesland	53.065	6.335	3
+Hănțești		RO	Suceava	47.755	26.374	3
+Hampstead		NZ	Canterbury	-43.908	171.750	3
+Haag an der Amper		DE	Bavaria	48.458	11.828	3
+Hahn		DE	Hesse	49.795	8.556	3
+Hahnstätten		DE	Rheinland-Pfalz	50.300	8.067	3
+Hahira		US	Georgia	30.991	-83.373	3
+Hatanpää		FI	Pirkanmaa	61.483	23.763	3
+Hatanpää	Hatanpaeae	FI	Pirkanmaa	61.483	23.763	3
+Hackett		AU	Australian Capital Territory	-35.249	149.164	3
+Haucourt		FR	Grand Est	49.490	5.804	3
+Halfway House		US	Pennsylvania	40.282	-75.643	3
+Hausen		CH	Aargau	47.464	8.210	3
+Harbor Bluffs		US	Florida	27.909	-82.828	3
+Hammah		DE	Lower Saxony	53.618	9.367	3
+Hamur		TR	Ağrı	39.606	42.985	3
+Hal Gharghur		MT	Ħal Għargħur	35.924	14.451	3
+Hamilton		US	Illinois	40.396	-91.339	3
+Hadlow		GB	England	51.224	0.339	3
+Haarlem		ZA	Western Cape	-33.733	23.343	3
+Hârseşti		RO	Arges	44.533	24.783	3
+Hanušovice		CZ	Olomouc Region	50.080	16.936	3
+Harmandalı		TR	İzmir Province	38.533	27.052	3
+Haspres		FR	Hauts-de-France	50.258	3.417	3
+Halfmoon Bay		CA	British Columbia	49.513	-123.909	3
+Haste		DE	Lower Saxony	52.381	9.393	3
+Harbour Grace		CA	Newfoundland and Labrador	47.686	-53.233	3
+Hajmáskér		HU	Veszprém	47.145	18.020	3
+Hamburg		US	Arkansas	33.228	-91.798	3
+Harveys Lake		US	Pennsylvania	41.383	-76.025	3
+Ham-sous-Varsberg		FR	Grand Est	49.180	6.647	3
+Hayti		US	Missouri	36.234	-89.750	3
+Halfing		DE	Bavaria	47.952	12.275	3
+Haundorf		DE	Bavaria	49.176	10.771	3
+Hartford		US	Kentucky	37.451	-86.909	3
+Hafızpaşa		TR	Kars Province	40.607	43.111	3
+Hạ Hiệu		VN	Thai Nguyen	22.433	105.850	3
+Hahndorf		AU	South Australia	-35.029	138.808	3
+Harbour Village		CA	British Columbia	49.267	-122.817	3
+Hakuninmaa		FI	Uusimaa	60.254	24.892	3
+Hawaiian Acres		US	Hawaii	19.538	-155.052	3
+Hatzenbühl		DE	Rheinland-Pfalz	49.111	8.245	3
+Hanapēpē Heights		US	Hawaii	21.916	-159.590	3
+Hafteh		IR	Markazi	33.868	49.558	3
+Hardwick		US	Massachusetts	42.350	-72.200	3
+Hallam		US	Pennsylvania	40.005	-76.604	3
+Hampton		US	South Carolina	32.878	-81.128	3
+Harlem		US	Florida	26.738	-80.951	3
+Hamme-Mille		BE	Wallonia	50.780	4.717	3
+Hărmăneasa		RO	Iași County	47.200	26.867	3
+Hartford		US	Alabama	31.102	-85.697	3
+Hanapēpē		US	Hawaii	21.907	-159.594	3
+Ha'ateiho		TO	Tongatapu	-21.178	-175.233	3
+Hartford		US	Michigan	42.207	-86.167	3
+Halfweg		NL	North Holland	52.383	4.754	3
+Haligue		PH	Calabarzon	13.667	121.117	3
+Hallum		NL	Friesland	53.307	5.784	3
+Haarbach		DE	Bavaria	48.500	13.150	3
+Hardt		DE	Baden-Wurttemberg	48.183	8.417	3
+Hallettsville		US	Texas	29.444	-96.941	3
+Hambach		FR	Grand Est	49.059	7.035	3
+Hanches		FR	Centre-Val de Loire	48.601	1.651	3
+Harlem Park		US	Maryland	39.296	-76.640	3
+Halmăşd		RO	Sălaj County	47.150	22.617	3
+Hať		CZ	Moravian-Silesian Region	49.946	18.239	3
+Harrow		CA	Ontario	42.033	-82.917	3
+Hawarden		US	Iowa	42.996	-96.485	3
+Haiming		AT	Tyrol	47.250	10.883	3
+Hacienda		PH	Ilocos	15.936	120.179	3
+Hallila		FI	Pirkanmaa	61.463	23.829	3
+Haytagh		AM	Armavir	40.180	44.233	3
+Harlaxton		AU	Queensland	-27.533	151.967	3
+Haiming		DE	Bavaria	48.217	12.900	3
+Hartley		US	California	38.417	-121.947	3
+Handeloh		DE	Lower Saxony	53.246	9.839	3
+Hajoho		KM	Anjouan	-12.124	44.489	3
+Halesite		US	New York	40.888	-73.415	2
+Halog West		PH	Ilocos	16.367	120.415	2
+Hannans		AU	Western Australia	-30.719	121.455	2
+Harkstede		NL	Groningen	53.213	6.699	2
+Hazen		US	North Dakota	47.294	-101.623	2
+Halekulani		AU	New South Wales	-33.219	151.553	2
+Hanu Conachi		RO	Galați County	45.587	27.595	2
+Handrabury		UA	Odesa	47.717	29.868	2
+Harriman		US	New York	41.308	-74.145	2
+Hairsine		CA	Alberta	53.603	-113.391	2
+Hartola		FI	Paijat-Hame	61.583	26.017	2
+Hato Candal		PR	Río Grande	18.374	-65.787	2
+Hasseldieksdamm		DE	Schleswig-Holstein	54.317	10.083	2
+Hanönü		TR	Kastamonu	41.627	34.467	2
+Hanönü	Hanoenue	TR	Kastamonu	41.627	34.467	2
+Ḩajjah		PS	West Bank	32.204	35.131	2
+Hayanist		AM	Ararat	40.120	44.373	2
+Hartsville		US	Tennessee	36.391	-86.167	2
+Haus im Ennstal		AT	Styria	47.411	13.768	2
+Hampton Manor		US	New York	42.621	-73.728	2
+Hattstedt		DE	Schleswig-Holstein	54.528	9.022	2
+Hausen		DE	Baden-Wurttemberg	47.681	7.840	2
+Harrison		US	Maine	44.110	-70.679	2
+Haw River		US	North Carolina	36.092	-79.364	2
+Haarby		DK	South Denmark	55.224	10.123	2
+Hangou		CN	Tianjin	39.291	117.090	2
+Haouza		EH		27.100	-11.010	2
+Haarlemmerbuurt-West		NL	North Holland	52.383	4.886	2
+Harsleben		DE	Saxony-Anhalt	51.867	11.100	2
+Haulchin		FR	Hauts-de-France	50.317	3.436	2
+Harbor		US	Oregon	42.053	-124.268	2
+Hals		DK	North Denmark	56.996	10.308	2
+Hawthorne		US	Pennsylvania	39.936	-75.167	2
+Hacıveliler		TR	Antalya	36.367	30.273	2
+Hacienda la Cruz [Fraccionamiento]		MX	Querétaro	20.633	-100.263	2
+Haaften		NL	Gelderland	51.816	5.211	2
+Hay		AU	New South Wales	-34.509	144.843	2
+Hayfork		US	California	40.554	-123.183	2
+Halenkov		CZ	Zlín	49.317	18.147	2
+Haag am Hausruck		AT	Upper Austria	48.184	13.644	2
+Harrison		PH	Mimaropa	13.450	120.433	2
+Hăneşti		RO	Botoșani County	47.917	26.983	2
+Hardinsburg		US	Kentucky	37.780	-86.461	2
+Hamburg-Altstadt		DE	Hamburg	53.550	10.000	2
+Halfweg		NL	North Holland	52.524	4.928	2
+Hallowell		US	Maine	44.286	-69.791	2
+Halefoğlu		TR	Kars Province	40.650	43.292	2
+Hanhofen		DE	Rheinland-Pfalz	49.317	8.341	2
+Harrisburg		US	Arkansas	35.564	-90.717	2
+Harlington		GB	England	51.963	-0.492	2
+Hayward		US	Wisconsin	46.013	-91.485	2
+Hacienda Refugio		PH	Western Visayas	10.522	123.445	2
+Hamamatsuchō		JP	Tokyo	35.655	139.755	2
+Hacienda de Márquez		MX	Guanajuato	20.781	-101.360	2
+Hampton Beach		US	New Hampshire	42.907	-70.812	2
+Hatsik		AM	Armavir	40.171	43.950	2
+Haukivuori		FI	South Savo	62.018	27.219	2
+Hadspen		AU	Tasmania	-41.501	147.074	2
+Hanlon-Longwood		US	Maryland	39.318	-76.669	2
+Hartford		US	New York	43.364	-73.394	2
+Hancock		US	Maine	44.529	-68.254	2
+Hayredin		BG	Vratsa	43.602	23.661	2
+Hayingen		DE	Baden-Wurttemberg	48.275	9.478	2
+Halton		GB	England	53.317	-2.700	2
+Halbe		DE	Brandenburg	52.117	13.700	2
+Ḩālī Ākhūnd		IR	Golestan	37.219	55.030	2
+Hârşeni		RO	Brașov County	45.750	25.017	2
+Halytsynove		UA	Mykolaiv	46.800	31.951	2
+Hautot-sur-Mer		FR	Normandy	49.898	1.029	2
+Hapao		PH	Cordillera	16.880	121.016	2
+Hadol		FR	Grand Est	48.090	6.477	2
+Hattieville		BZ	Belize District	17.448	-88.394	2
+Hägglingen		CH	Aargau	47.389	8.253	2
+Hawley		US	Minnesota	46.881	-96.317	2
+Halls		US	Tennessee	35.876	-89.396	2
+Hażlach		PL	Silesia	49.807	18.652	2
+Hăghig		RO	Covasna County	45.833	25.583	2
+Haynesville		US	Louisiana	32.962	-93.140	2
+Haps		NL	North Brabant	51.689	5.861	2
+Hakali		FI	South Karelia	61.072	28.276	2
+Haxey		GB	England	53.489	-0.840	2
+Hämeenkoski		FI	Paijat-Hame	61.022	25.154	2
+Hämeenkoski	Haemeenkoski	FI	Paijat-Hame	61.022	25.154	2
+Harbury		GB	England	52.235	-1.457	2
+Hauge i Dalane		NO	Rogaland	58.344	6.281	2
+Hacımehmetli		TR	Antalya	36.563	31.968	2
+Hasanhan		TR	Iğdır	39.957	44.347	2
+Hayborough		AU	South Australia	-35.531	138.650	2
+Hatting		DK	Central Jutland	55.853	9.769	2
+Hajangoua		YT	Dembeni	-12.866	45.199	2
+Hanley Hills		US	Missouri	38.686	-90.324	2
+Ha-Mavhunga		ZA	Limpopo	-22.925	30.117	2
+Hanköy		TR	Şanlıurfa	36.951	40.199	2
+Hanköy	Hankoey	TR	Şanlıurfa	36.951	40.199	2
+Hakuraku		JP	Kanagawa	35.489	139.628	2
+Hansbeke		BE	Flanders	51.074	3.536	2
+Hauknes		NO	Nordland	66.283	14.067	2
+Harrison		US	Michigan	44.019	-84.799	2
+Hawthorn		AU	South Australia	-34.974	138.607	2
+Hanstholm		DK	North Denmark	57.115	8.617	2
+Halkapınar		TR	Konya	37.434	34.187	2
+Haybes		FR	Grand Est	50.005	4.705	2
+Haarsteeg		NL	North Brabant	51.712	5.199	2
+Haikuotiankong		CN	Guangdong	22.529	113.940	2
+Hart		US	Michigan	43.698	-86.364	2
+Hărău		RO	Hunedoara County	45.900	22.950	2
+Hale Center		US	Texas	34.064	-101.844	2
+Halstead		US	Kansas	38.001	-97.509	2
+Hausen		DE	Bavaria	48.860	12.006	2
+Handorf		DE	Lower Saxony	53.341	10.347	2
+Harsány		HU	Borsod-Abaúj-Zemplén	47.967	20.750	2
+Halton		GB	England	54.079	-2.758	2
+Haukiluoma		FI	Pirkanmaa	61.518	23.604	2
+Hârtop		RO	Suceava	47.490	26.372	2
+Hamlin		US	Texas	32.885	-100.126	2
+Hackenheim		DE	Rheinland-Pfalz	49.825	7.899	2
+Hausen		DE	Bavaria	49.870	9.210	2
+Hagenbrunn		AT	Lower Austria	48.333	16.400	2
+Harzé		BE	Wallonia	50.441	5.667	2
+Hajdúbagos		HU	Hajdú-Bihar	47.393	21.666	2
+Harxheim		DE	Rheinland-Pfalz	49.905	8.264	2
+Haverhill		US	Florida	26.691	-80.120	2
+Hatton		GB	England	52.300	-1.633	2
+Hathersage		GB	England	53.330	-1.654	2
+Hartshorne		US	Oklahoma	34.845	-95.557	2
+Haanrade		NL	Limburg	50.880	6.074	2
+Hacienda de Cabañas		MX	Guerrero	17.097	-100.472	2
+Haut-Magenta		NC	South Province	-22.263	166.459	2
+Hausen		DE	Rheinland-Pfalz	50.542	7.407	2
+Hainfeld		AT	Lower Austria	48.034	15.774	2
+Hantsindzi		KM	Grande Comore	-11.432	43.411	2
+Haftoni		AZ	Lənkəran	38.763	48.762	2
+Hampton Falls		US	New Hampshire	42.916	-70.864	2
+Hallau		CH	Schaffhausen	47.696	8.458	2
+Harwell		GB	England	51.599	-1.292	2
+Harchegān		IR	Chaharmahal and Bakhtiari	32.459	50.714	2
+Haymarket		US	Virginia	38.812	-77.636	2
+Hapton		GB	England	53.783	-2.317	2
+Haskell		US	Oklahoma	35.820	-95.674	2
+Halle-Booienhoven		BE	Flanders	50.805	5.112	2
+Harlem Heights		US	Florida	26.516	-81.928	2
+Hautcharage		LU	Capellen	49.575	5.910	2
+Halfway Bush		NZ	Otago	-45.850	170.467	2
+Hangard		DE	Saarland	49.383	7.210	2
+Hausmening		AT	Lower Austria	48.071	14.814	2
+Handsworth		CA	British Columbia	49.355	-123.104	2
+Hatten		FR	Grand Est	48.901	7.980	2
+Hauset		BE	Wallonia	50.711	6.070	2
+Hadmersleben		DE	Saxony-Anhalt	51.993	11.303	2
+Hardricourt		FR	Île-de-France	49.008	1.894	2
+Hayfield		GB	England	53.379	-1.945	2
+Harbke		DE	Saxony-Anhalt	52.189	11.046	2
+Hassel		DE	Lower Saxony	52.697	8.832	2
+Harchies		BE	Wallonia	50.480	3.693	2
+Hanslope		GB	England	52.114	-0.827	2
+Hacienda Vieja del Castillo (Castillo Viejo)		MX	Jalisco	20.540	-103.244	2
+Haidl		AT	Upper Austria	48.173	14.053	2
+Harrison Hot Springs		CA	British Columbia	49.300	-121.786	2
+Hawthorndale		NZ	Southland	-46.398	168.380	2
+Hamjago		YT	Mtsamboro	-12.688	45.075	2
+Hammond		US	Wisconsin	44.979	-92.436	2
+Harbour Breton		CA	Newfoundland and Labrador	47.483	-55.798	2
+Harichovce		SK	Košice Region	48.962	20.583	2
+Haamstede		NL	Zeeland	51.697	3.743	2
+Hagenberg im Mühlkreis		AT	Upper Austria	48.368	14.517	2
+Hagenberg im Mühlkreis	Hagenberg im Muehlkreis	AT	Upper Austria	48.368	14.517	2
+Hardwick Village		GB	England	53.274	-1.043	2
+Hartwell		GB	England	52.146	-0.854	2
+Hacienda Tecate		MX	Baja California	32.565	-116.525	2
+Halmaj		HU	Borsod-Abaúj-Zemplén	48.250	21.000	2
+Hathern		GB	England	52.795	-1.256	2
+Had Abdallah Rhiat		MA	Marrakesh-Safi	31.519	-7.837	2
+Haldenwang		DE	Bavaria	48.438	10.448	2
+Hagelstadt		DE	Bavaria	48.900	12.217	2
+Hays		US	North Carolina	36.250	-81.116	2
+Haalderen		NL	Gelderland	51.888	5.929	2
+Halbturn		AT	Burgenland	47.870	16.975	2
+Haverigg		GB	England	54.200	-3.293	2
+Halling		GB	England	51.351	0.445	2
+Hafenlohr		DE	Bavaria	49.869	9.602	2
+Hazelwood Park		AU	South Australia	-34.939	138.659	2
+Hale		GB	England	53.333	-2.800	2
+Hampton		US	Illinois	41.556	-90.409	2
+Harly		FR	Hauts-de-France	49.838	3.310	2
+Hayden		US	Colorado	40.495	-107.257	2
+Hayuliang		IN	Arunachal Pradesh	28.073	96.543	2
+Handréma		YT	Bandraboua	-12.681	45.100	2
+Hainewalde		DE	Saxony	50.910	14.704	2
+Hartenholm		DE	Schleswig-Holstein	53.899	10.060	2
+Hällabrottet		SE	Örebro	59.117	15.200	2
+Harwich Center		US	Massachusetts	41.692	-70.069	2
+Harriston		CA	Ontario	43.912	-80.872	2
+Haslet		US	Texas	32.975	-97.348	2
+Halle		DE	Lower Saxony	51.991	9.565	2
+Harvey		US	North Dakota	47.770	-99.935	2
+Ḩājjīābād		IR	Fars	29.991	52.922	2
+Harrisville		US	West Virginia	39.210	-81.052	2
+Hāmre		IN	Jammu and Kashmir	34.211	74.511	2
+Hattert		DE	Rheinland-Pfalz	50.667	7.767	2
+Haacht		BE	Flanders	50.977	4.638	2
+Harlech		GB	Wales	52.859	-4.108	2
+Hamilton City		US	California	39.743	-122.014	2
+H̱amam		IL	Northern District	32.830	35.490	2
+Haslach an der Mühl		AT	Upper Austria	48.576	14.040	2
+Haslach an der Mühl	Haslach an der Muehl	AT	Upper Austria	48.576	14.040	2
+Hain-Gründau		DE	Hesse	50.243	9.143	2
+Hain-Gründau	Hain-Gruendau	DE	Hesse	50.243	9.143	2
+Hambleton		GB	England	53.767	-1.167	2
+Harboøre		DK	Central Jutland	56.618	8.181	2
+Haseldorf		DE	Schleswig-Holstein	53.638	9.592	2
+Haverlah		DE	Lower Saxony	52.067	10.167	2
+Halytske		UA	Lviv	49.805	24.767	2
+Hall bei Admont		AT	Styria	47.587	14.464	2
+Halls Creek		AU	Western Australia	-18.225	127.666	2
+Hacıhüseynli		AZ	Quba	41.456	48.649	2
+Harston		GB	England	52.137	0.080	2
+Hagerstown		US	Indiana	39.911	-85.162	2
+Hasle		CH	Lucerne	46.978	8.053	2
+Hatfield Heath		GB	England	51.812	0.212	2
+Hafezpur		IN	West Bengal	22.660	88.104	2
+Haines		US	Alaska	59.236	-135.445	2
+Hämevaara		FI	Uusimaa	60.248	24.808	2
+Hämevaara	Haemevaara	FI	Uusimaa	60.248	24.808	2
+Hamilton		US	Missouri	39.744	-93.998	2
+Haussy		FR	Hauts-de-France	50.218	3.477	2
+Halenkovice		CZ	Zlín	49.171	17.472	2
+Harembo		KM	Anjouan	-12.151	44.498	2
+Hästveda		SE	Skåne	56.285	13.935	2
+Hästveda	Haestveda	SE	Skåne	56.285	13.935	2
+Hampton in Arden		GB	England	52.425	-1.703	2
+Harrold		GB	England	52.201	-0.610	2
+Hanvec		FR	Brittany	48.328	-4.161	2
+Havana		US	Florida	30.624	-84.415	2
+Hamdibey		TR	Canakkale	39.849	27.248	2
+Harthill		GB	England	53.317	-1.267	2
+Haselbach		DE	Bavaria	48.646	13.390	2
+Harpersville		US	Alabama	33.344	-86.438	2
+Haverdal		SE	Halland	56.722	12.672	2
+Harvington		GB	England	52.141	-1.923	2
+Haubstadt		US	Indiana	38.205	-87.574	2
+Hannivka		UA	Kirovohrad	48.242	33.464	2
+Hazelwood		US	North Carolina	35.469	-83.004	2
+Harwich Port		US	Massachusetts	41.667	-70.079	2
+Habanero 1ra. Sección (Venustiano Carranza)		MX	Tabasco	17.968	-93.328	2
+Harlan		US	Kentucky	36.843	-83.322	2
+Harwood		US	Maryland	39.321	-76.611	2
+Harbor Beach		US	Michigan	43.845	-82.651	2
+Harlan		US	Indiana	41.196	-84.920	2
+Hălmăgel		RO	Arad County	46.267	22.617	2
+Hasle		DK	Capital Region	55.182	14.711	2
+Hamcearca		RO	Tulcea County	45.117	28.367	2
+Hälleforsnäs		SE	Södermanland	59.152	16.497	2
+Hälleforsnäs	Haelleforsnaes	SE	Södermanland	59.152	16.497	2
+Hahnheim		DE	Rheinland-Pfalz	49.861	8.237	2
+Hartley		US	Iowa	43.180	-95.477	2
+Hasancalı		TR	Kilis	36.886	36.816	2
+Hadersdorf am Kamp		AT	Lower Austria	48.458	15.721	2
+Hamburg		ZA	Eastern Cape	-33.290	27.475	2
+Haft Cheshmeh		IR	Ilam Province	32.967	47.450	2
+Hasslö		SE	Blekinge	56.117	15.483	2
+Hasslö	Hassloe	SE	Blekinge	56.117	15.483	2
+Haiden		AT	Upper Austria	47.718	13.569	2
+Harrisville		US	Rhode Island	41.966	-71.675	2
+Hatch		US	New Mexico	32.665	-107.153	2
+Haunsheim		DE	Bavaria	48.600	10.374	2
+Ḩājjī Behzād		IR	West Azerbaijan	37.021	46.093	2
+Hagen		LU	Capellen	49.649	5.932	2
+Har Gillo		PS	West Bank	31.721	35.172	2
+Hamry nad Sázavou		CZ	Vysocina	49.566	15.898	2
+Hacienda Sotavento		MX	Veracruz	19.134	-96.181	2
+Hallwang		AT	Salzburg	47.850	13.083	2
+Hacienda Arriba		MX	Guanajuato	21.231	-101.705	2
+Hacheney		DE	North Rhine-Westphalia	51.479	7.490	2
+Haßbergen		DE	Lower Saxony	52.729	9.234	2
+Harland		AT	Lower Austria	48.162	15.638	2
+Hamm		LU	Luxembourg	49.607	6.169	2
+Haydon Bridge		GB	England	54.975	-2.247	2
+Harka		HU	Győr-Moson-Sopron	47.633	16.600	2
+Hallsville		US	Missouri	39.117	-92.221	2
+Hancock		US	Maryland	39.699	-78.180	2
+Hamoud		MR	Assaba	15.640	-11.519	2
+Hällevik		SE	Blekinge	56.017	14.700	2
+Hällevik	Haellevik	SE	Blekinge	56.017	14.700	2
+Hamilton		US	Indiana	41.534	-84.913	2
+Hartenstein		DE	Bavaria	49.600	11.517	2
+Hähnichen		DE	Saxony	51.365	14.861	2
+Haft Cheshmeh		IR	East Azerbaijan	37.635	45.960	2
+Hartlebury		GB	England	52.333	-2.233	2
+Haillot		BE	Wallonia	50.442	5.154	2
+Hausleiten		AT	Lower Austria	48.383	16.100	2
+Hambanathi		ZA	KwaZulu-Natal	-29.554	31.105	2
+Hajdučica		RS	Vojvodina	45.250	20.960	2
+Harbutowice		PL	Lesser Poland	49.812	19.780	2
+Hartmannsdorf		AT	Styria	47.055	15.839	2
+Hart		AT	Lower Austria	48.153	15.616	2
+Hatherleigh		GB	England	50.821	-4.072	2
+Haarlemmerbuurt-Oost		NL	North Holland	52.380	4.892	2
+Hatton Vale		AU	Queensland	-27.567	152.467	2
+Harbor Hills		US	Ohio	39.937	-82.435	2
+Haslingfield		GB	England	52.150	0.056	2
+Hazlov		CZ	Carlsbad Region	50.156	12.272	2
+Hartington		US	Nebraska	42.623	-97.264	2
+Hameldon Hill		GB	England	53.756	-2.292	2
+Handzlówka		PL	Subcarpathia	49.995	22.223	2
+Harina Pashdal Bar		IN	West Bengal	21.902	87.706	2
+Hastings		BB	Christ Church	13.075	-59.597	2
+Hawe Ben Alean		IQ	Salah ad Din	35.271	43.378	2
+Harplinge		SE	Halland	56.745	12.728	1
+Haykavan		AM	Armavir	40.089	44.039	1
+Hawthorne		US	Florida	29.592	-82.087	1
+Haidmühle		DE	Bavaria	48.826	13.776	1
+Hackleburg		US	Alabama	34.277	-87.829	1
+Hainsfarth		DE	Bavaria	48.958	10.625	1
+Hăghiac		RO	Bacău County	46.312	26.518	1
+H̱allamish		PS	West Bank	32.004	35.124	1
+Hăbeni		RO	Dâmbovița County	44.856	25.629	1
+Haverskerque		FR	Hauts-de-France	50.641	2.542	1
+Hawthorne		US	Florida	28.761	-81.871	1
+Hadzhidimitrovo		BG	Stara Zagora	42.674	25.351	1
+Hangenbieten		FR	Grand Est	48.560	7.615	1
+Habas		FR	New Aquitaine	43.572	-0.930	1
+Harinārāyanpur		IN	West Bengal	22.600	88.112	1
+Ḩasan Rūd		IR	Gilan Province	37.446	49.622	1
+Hardwick		US	New Jersey	41.055	-74.932	1
+Hartmannsdorf		DE	Saxony	50.758	12.427	1
+Hanzā		IR	Kerman	29.301	57.190	1
+Hagestein		NL	Utrecht	51.981	5.122	1
+Hampden Sydney		US	Virginia	37.242	-78.460	1
+Ha		BT	Haa	27.387	89.281	1
+Harrietsham		GB	England	51.243	0.671	1
+Halıcılar		TR	Burdur	37.707	30.399	1
+Hagenbach		DE	Baden-Wurttemberg	49.239	9.227	1
+Hauterives		FR	Auvergne-Rhône-Alpes	45.256	5.019	1
+Hanover		ZA	Eastern Cape	-32.819	27.481	1
+Hallines		FR	Hauts-de-France	50.711	2.226	1
+Hasanbey		TR	Balıkesir	40.129	27.642	1
+Halpah’ī		IR	Bushehr	29.406	51.166	1
+Ḩasanābād-e Vosţá		IR	Isfahan	32.789	50.955	1
+Hatting		AT	Tyrol	47.279	11.168	1
+Haykashen		AM	Armavir	40.072	44.308	1
+Hattenhofen		DE	Bavaria	48.222	11.116	1
+Hasloch		DE	Bavaria	49.792	9.494	1
+Hazelwood North		AU	Victoria	-38.268	146.483	1
+Hackleton		GB	England	52.188	-0.823	1
+Hazen		US	Arkansas	34.781	-91.581	1
+Harkushyntsi		UA	Poltava	49.932	33.572	1
+Harper		US	Kansas	37.287	-98.026	1
+Hammarland		AX	Ålands landsbygd	60.217	19.750	1
+Hammerbrücke		DE	Saxony	50.435	12.415	1
+Hammerbrücke	Hammerbruecke	DE	Saxony	50.435	12.415	1
+Ḩājjīlār		IR	West Azerbaijan	38.866	45.094	1
+Harvey		US	Michigan	46.495	-87.354	1
+Hamilton West		NZ	Waikato Region	-37.788	175.270	1
+Harrachov		CZ	Liberec Region	50.772	15.431	1
+Had Hrara		MA	Marrakesh-Safi	32.441	-9.133	1
+Hangony		HU	Borsod-Abaúj-Zemplén	48.233	20.200	1
+Harewood		NZ	Canterbury	-43.483	172.583	1
+Hanaskog		SE	Skåne	56.161	14.093	1
+Hartford		US	Illinois	38.833	-90.096	1
+Haderswörth		AT	Lower Austria	47.737	16.223	1
+Haderswörth	Haderswoerth	AT	Lower Austria	47.737	16.223	1
+Ḩāshīyeh Rūd		IR	West Azerbaijan	38.571	45.067	1
+Hakendover		BE	Flanders	50.796	4.982	1
+Hampstead Gardens		AU	South Australia	-34.874	138.629	1
+Hallencourt		FR	Hauts-de-France	49.992	1.876	1
+Hampton		US	New Jersey	40.707	-74.956	1
+Hamberge		DE	Schleswig-Holstein	53.839	10.582	1
+Háj u Duchcova		CZ	Ústí nad Labem Region	50.631	13.713	1
+Hasson Heights		US	Pennsylvania	41.449	-79.677	1
+Hardwick		US	Vermont	44.505	-72.368	1
+Harpole		GB	England	52.242	-0.989	1
+Hagnau		DE	Baden-Wurttemberg	47.677	9.318	1
+Hayden		US	Alabama	33.893	-86.758	1
+Häusern		DE	Baden-Wurttemberg	47.750	8.167	1
+Hájske		SK	Nitra Region	48.250	17.867	1
+Harātom		IR	Isfahan	32.429	51.572	1
+Harristown		US	Illinois	39.854	-89.084	1
+Harbonnières		FR	Hauts-de-France	49.850	2.668	1
+Hauptstuhl		DE	Rheinland-Pfalz	49.400	7.483	1
+Hadlikon		CH	Zurich	47.288	8.857	1
+Hayfield		US	Minnesota	43.891	-92.848	1
+Hârtoape		RO	Iași County	47.322	26.725	1
+Hatfield		US	Massachusetts	42.371	-72.598	1
+Haarla		FI	Southwest Finland	60.391	22.217	1
+Hamdorf		DE	Schleswig-Holstein	54.225	9.519	1
+Handel		NL	North Brabant	51.580	5.710	1
+Habibfaki		TR	Samsun	41.168	35.194	1
+Hakkila		FI	Uusimaa	60.292	25.073	1
+Habry		CZ	Vysocina	49.756	15.485	1
+Hagavik		NO	Vestland	60.181	5.401	1
+Halsenbach		DE	Rheinland-Pfalz	50.172	7.557	1
+Harbor Isle		US	New York	40.603	-73.665	1
+Hagaman		US	New York	42.975	-74.151	1
+Hawks Nest		AU	New South Wales	-32.668	152.178	1
+Hacienda de la Bolsa		MX	Guanajuato	20.375	-101.105	1
+Haymā’		OM	Al Wusta Governorate	19.959	56.276	1
+Hawkins		US	Texas	32.588	-95.204	1
+Haughley		GB	England	52.219	0.968	1
+Hazas de Cesto		ES	Cantabria	43.397	-3.589	1
+Hamipré		BE	Wallonia	49.837	5.457	1
+Hampton		US	Arkansas	33.538	-92.470	1
+Haulchin		BE	Wallonia	50.384	4.083	1
+Hay Point		AU	Queensland	-21.296	149.274	1
+Hackberry		US	Louisiana	29.996	-93.342	1
+Hagerman		US	New Mexico	33.115	-104.327	1
+Hantsport		CA	Nova Scotia	45.067	-64.180	1
+Hagenbüchach		DE	Bavaria	49.533	10.767	1
+Havinnes		BE	Wallonia	50.617	3.463	1
+Halifax		US	Virginia	36.766	-78.928	1
+Hansen		US	Idaho	42.531	-114.301	1
+Haftshūyeh		IR	Isfahan	32.701	51.789	1
+Haswell		GB	England	54.783	-1.417	1
+Hazel Green		US	Wisconsin	42.533	-90.435	1
+Hallstead		US	Pennsylvania	41.961	-75.743	1
+Haute-Rivoire		FR	Auvergne-Rhône-Alpes	45.716	4.396	1
+Hautefort		FR	New Aquitaine	45.259	1.148	1
+Haykavan		AM	Shirak	40.803	43.752	1
+Halânga		RO	Mehedinți County	44.681	22.690	1
+Hato Montaña		PA	Panamá Oeste Province	8.919	-79.739	1
+Haven		AU	Victoria	-36.761	142.194	1
+Hawangen		DE	Bavaria	47.967	10.267	1
+Hana		US	Hawaii	20.758	-155.990	1
+Haljala		EE	Lääne-Virumaa	59.434	26.261	1
+Hanna City		US	Illinois	40.692	-89.795	1
+Haskins		US	Ohio	41.465	-83.706	1
+Haruru		NZ	Northland	-35.281	174.054	1
+Hanwood		AU	New South Wales	-34.331	146.041	1
+Haven		US	Kansas	37.899	-97.783	1
+Hastings		US	Pennsylvania	40.665	-78.712	1
+Hames-Boucres		FR	Hauts-de-France	50.882	1.843	1
+Hallow		GB	England	52.223	-2.255	1
+Hacılar		TR	Zonguldak Province	41.491	32.093	1
+Häggenschwil		CH	Saint Gallen	47.495	9.345	1
+Havaleas		AL	Berat County	40.820	19.897	1
+Harkers Island		US	North Carolina	34.695	-76.559	1
+Hartagyugh		AM	Lori	40.835	44.046	1
+HaZor‘im		IL	Northern District	32.748	35.503	1
+Harbor Springs		US	Michigan	45.432	-84.992	1
+Harper		US	Texas	30.300	-99.244	1
+Happy Camp		US	California	41.793	-123.381	1
+Haali Kolie Nzikro		CI	Lacs District	7.035	-4.390	1
+Haag (Rheintal)		CH	Saint Gallen	47.210	9.489	1
+Hanmer Springs		NZ	Canterbury	-42.517	172.817	1
+Haddon		AU	Victoria	-37.600	143.717	1
+Hauville		FR	Normandy	49.396	0.772	1
+Hamgīn		IR	Isfahan	31.911	51.472	1
+Harich		AM	Shirak	40.609	44.003	1
+Hargarten-aux-Mines		FR	Grand Est	49.224	6.615	1
+H̱agor		IL	Central District	32.139	34.949	1
+Haumoana		NZ	Hawke's Bay Region	-39.604	176.946	1
+Hamilton		US	Georgia	32.758	-84.875	1
+Haigerseelbach		DE	Hesse	50.765	8.179	1
+Hassendorf		DE	Lower Saxony	53.109	9.265	1
+Half Way Ground		KY		19.721	-79.822	1
+Hawley		US	Pennsylvania	41.476	-75.182	1
+H̱adid		IL	Central District	31.969	34.933	1
+Haghtanak		AM	Tavush	41.217	44.914	1
+Haliburton Village		CA	Ontario	45.049	-78.509	1
+Harrisville		US	New Hampshire	42.945	-72.096	1
+Hambye		FR	Normandy	48.948	-1.264	1
+Hanover		US	Ohio	40.080	-82.261	1
+Hamurana		NZ	Bay of Plenty	-38.033	176.267	1
+Harris		US	Minnesota	45.586	-92.975	1
+Haselau		DE	Schleswig-Holstein	53.662	9.620	1
+Hărmăneștii Vechi		RO	Iași County	47.277	26.814	1
+Hamlin		US	West Virginia	38.279	-82.103	1
+Hampolol		MX	Campeche	19.927	-90.389	1
+Hammoor		DE	Schleswig-Holstein	53.714	10.322	1
+Hayes Subdivision		CA	Nova Scotia	45.055	-64.588	1
+Ḩājjīābād		IR	Fars	30.361	52.217	1
+Hauteville-lès-Dijon		FR	Bourgogne-Franche-Comté	47.366	4.994	1
+Ḩājjī Yār		IR	Razavi Khorasan	35.258	59.241	1
+Habach		DE	Bavaria	47.733	11.283	1
+Hammarstrand		SE	Jämtland	63.110	16.354	1
+Hasel		DE	Baden-Wurttemberg	47.653	7.897	1
+Hayakawa		JP	Kanagawa	35.242	139.142	1
+Habach		AT	Salzburg	47.818	13.163	1
+Harleigh		US	Pennsylvania	40.981	-75.971	1
+Hărțăgani		RO	Hunedoara County	46.050	22.922	1
+Hayakawa		JP	Yamanashi	35.450	138.350	1
+Hamzabey		TR	Bursa Province	40.136	29.526	1
+Hall Park		US	Oklahoma	35.237	-97.406	1
+Haltinne		BE	Wallonia	50.451	5.077	1
+Harduf		IL	Northern District	32.763	35.175	1
+Hažlín		SK	Prešov Region	49.301	21.420	1
+Halže		CZ	Plzeň Region	49.831	12.579	1
+Haro		MX	Campeche	18.444	-90.791	1
+Hautzendorf		AT	Styria	46.983	15.400	1
+Havrylivka		UA	Zaporizhzhia	47.071	34.708	1
+Hamburg		US	Iowa	40.604	-95.658	1
+Hāwī		US	Hawaii	20.241	-155.834	1
+Haina		DE	Thuringia	50.990	10.518	1
+Harsdorf		DE	Bavaria	50.033	11.567	1
+Haliimaile		US	Hawaii	20.871	-156.346	1
+Half Berebi		CI	Bas-Sassandra District	4.559	-7.028	1
+Hauterive		FR	Auvergne-Rhône-Alpes	46.088	3.446	1
+Hartheim		AT	Upper Austria	48.281	14.114	1
+Haßleben		DE	Thuringia	51.109	10.996	1
+Harbour Main-Chapel's Cove-Lakeview		CA	Newfoundland and Labrador	47.417	-53.165	1
+Han-sur-Lesse		BE	Wallonia	50.127	5.186	1
+Hanret		BE	Wallonia	50.582	4.948	1
+Hazlerigg		GB	England	55.041	-1.639	1
+Hagåtña		GU	Hagatna	13.476	144.749	1
+Hagåtña Village		GU	Hagatna	13.473	144.758	1
+Hagenthal-le-Bas		FR	Grand Est	47.525	7.478	1
+Hamouro		YT	Bandrele	-12.881	45.215	1
+Hanzinelle		BE	Wallonia	50.296	4.556	1
+Harapainen		FI	South Karelia	61.050	28.211	1
+Hacıhalilarpaç		TR	Mersin	36.725	34.378	1
+Haarle		NL	Overijssel	52.359	6.381	1
+Hart		US	Texas	34.385	-102.116	1
+Hammerdal		SE	Jämtland	63.576	15.365	1
+Hannawa Falls		US	New York	44.612	-74.971	1
+Halbemond		DE	Lower Saxony	53.567	7.290	1
+Hachmühlen		DE	Lower Saxony	52.164	9.481	1
+Hachmühlen	Hachmuehlen	DE	Lower Saxony	52.164	9.481	1
+Hackberry		US	Texas	33.152	-96.918	1
+Haneffe		BE	Wallonia	50.638	5.320	1
+Hauptbahnhof		DE	Lower Saxony	52.250	10.550	1
+Hacıköy		TR	Edirne	40.980	26.551	1
+Hacıköy	Hacikoey	TR	Edirne	40.980	26.551	1
+Half Tree Hollow		SH	Saint Helena	-15.937	-5.720	1
+Hardinghen		FR	Hauts-de-France	50.804	1.821	1
+Hāshemābād		IR	Isfahan	32.670	52.975	1
+Handcross		GB	England	51.054	-0.201	1
+Hartkirchen		AT	Upper Austria	48.363	14.004	1
+Hattemerbroek		NL	Gelderland	52.474	6.022	1
+Haihua Park (Southwest gate)		CN	Guangdong	22.564	113.887	1
+Halkirk		GB	Scotland	58.512	-3.492	1
+Hamitabat		TR	Kırklareli	41.507	27.285	1
+Haq		IR	West Azerbaijan	36.982	45.042	1
+Hańsk		PL	Lublin	51.413	23.399	1
+Hălărești		RO	Vaslui County	46.394	27.556	1
+Hadley		US	New York	43.317	-73.848	1
+Haag		AT	Lower Austria	48.190	15.901	1
+Hanstedt Eins		DE	Lower Saxony	53.046	10.374	1
+Hartavan		AM	Aragatsotn	40.478	44.400	1
+Hacılar		TR	Bingöl	39.099	40.823	1
+Hawesville		US	Kentucky	37.900	-86.755	1
+Hartford		US	Maine	44.373	-70.347	1
+Harmony		US	Minnesota	43.555	-92.010	1
+Haute-Amance		FR	Grand Est	47.833	5.550	1
+Halsua		FI	Central Ostrobothnia	63.467	24.167	1
+Harmony		US	Maine	44.974	-69.546	1
+Harre		BE	Wallonia	50.352	5.657	1
+Hawkesbury Upton		GB	England	51.580	-2.319	1
+Harmony		US	Rhode Island	41.888	-71.597	1
+Haywards Bay		AU	New South Wales	-34.543	150.793	1
+Harvard		US	Nebraska	40.619	-98.097	1
+Hawai		IN	Arunachal Pradesh	27.887	96.802	1
+Hanzinne		BE	Wallonia	50.311	4.544	1
+Harlowton		US	Montana	46.436	-109.834	1
+Ham-en-Artois		FR	Hauts-de-France	50.589	2.458	1
+Hamilton East		AU	New South Wales	-32.926	151.753	1
+Hancock		US	New York	41.954	-75.280	1
+Haute-Aboujagane		CA	New Brunswick	46.148	-64.399	1
+Hancağız		TR	Hatay	36.154	36.083	1
+Harrison		US	Illinois	37.797	-89.337	1
+Hacıaliobası		TR	Aydın	37.833	27.709	1
+Hadâmbu		RO	Iași County	47.016	27.459	1
+Hare Bay		CA	Newfoundland and Labrador	48.850	-54.015	1
+Hawkhead		GB	Scotland	55.833	-4.383	1
+Hagan		US	Georgia	32.156	-81.934	1
+H̱annaton		IL	Northern District	32.784	35.244	1
+Haag		DE	Bavaria	50.304	12.076	1
+Hashcheh-ye Soflá		IR	Khuzestan	30.713	49.127	1
+Havetoftloit		DE	Schleswig-Holstein	54.662	9.559	1
+Havlíčkova Borová		CZ	Vysocina	49.636	15.782	1
+Hakveyis Mahallesi		TR	Iğdır	39.942	44.020	1
+Harcourt		FR	Normandy	49.167	0.785	1
+Hangest-en-Santerre		FR	Hauts-de-France	49.753	2.606	1
+Hahausen		DE	Lower Saxony	51.950	10.217	1
+Hallock		US	Minnesota	48.774	-96.946	1
+Haykıran		TR	İzmir Province	38.642	27.116	1
+Ḩamzeh Kandī		IR	West Azerbaijan	38.222	44.850	1
+Haldenstein		CH	Grisons	46.879	9.526	1
+Halsey		US	Oregon	44.384	-123.110	1
+Hăbud		RO	Prahova	44.777	25.933	1
+Hamersleben		DE	Saxony-Anhalt	52.063	11.085	1
+Haslau an der Donau		AT	Lower Austria	48.117	16.717	1
+Haynes		GB	England	52.066	-0.399	1
+Hampton		US	New York	43.525	-73.252	1
+Ḩājjī ‘Abdāl		IR	East Azerbaijan	37.983	46.457	1
+Hardin		US	Illinois	39.157	-90.618	1
+Habrovany		CZ	South Moravian	49.233	16.878	1
+HaSolelim		IL	Northern District	32.751	35.237	1
+Ḩamīdābād		IR	Qazvin Province	36.265	50.138	1
+Harby		GB	England	52.873	-0.896	1
+Hartzviller		FR	Grand Est	48.669	7.086	1
+Haxtun		US	Colorado	40.641	-102.627	1
+Ḩakān		IR	Hamadan Province	35.445	49.133	1
+Hailuoto		FI	North Ostrobothnia	65.009	24.714	1
+Habana		AU	Queensland	-21.033	149.083	1
+Hademstorf		DE	Lower Saxony	52.714	9.631	1
+Hampsthwaite		GB	England	54.024	-1.606	1
+Hartmanice		CZ	Plzeň Region	49.169	13.455	1
+Hausbrunn		AT	Lower Austria	48.626	16.828	1
+Ha‘Ogen		IL	Central District	32.362	34.923	1
+Haughton		GB	England	52.783	-2.200	1
+Harrington		US	Maine	44.619	-67.810	1
+Hållsta		SE	Södermanland	59.295	16.454	1
+Hatfield Broad Oak		GB	England	51.827	0.247	1
+HaZore‘a		IL	Northern District	32.646	35.118	1
+Harmstorf		DE	Lower Saxony	53.348	9.987	1
+Havetoft		DE	Schleswig-Holstein	54.650	9.517	1
+Hacıbeyli		TR	Afyonkarahisar Province	39.058	30.281	1
+Hakataramea		NZ	Canterbury	-44.733	170.483	1
+Hanshagen		DE	Mecklenburg-Vorpommern	54.045	13.543	1
+Hartland		GB	England	50.994	-4.481	1
+Harriston		US	Virginia	38.217	-78.832	1
+H̱anni’el		IL	Central District	32.333	34.949	1
+Hankinson		US	North Dakota	46.070	-96.902	1
+Hantay		FR	Hauts-de-France	50.534	2.867	1
+Hamilton		BM	Hamilton city	32.295	-64.783	1
+Hartland		CA	New Brunswick	46.300	-67.517	1
+Hasköy		TR	Aydın	37.958	28.297	1
+Hasköy	Haskoey	TR	Aydın	37.958	28.297	1
+Hausen / Heisch		CH	Zurich	47.250	8.530	1
+Handrup		DE	Lower Saxony	52.565	7.577	1
+Harskirchen		FR	Grand Est	48.934	7.037	1
+Harwick		US	Pennsylvania	40.557	-79.805	1
+Hajnice		CZ	Hradec Králové Region	50.475	15.912	1
+Harcourt		AU	Victoria	-37.000	144.260	1
+Haudainville		FR	Grand Est	49.127	5.422	1
+Harrington		CA	Quebec	45.842	-74.642	1
+Hatton		GB	Scotland	57.424	-1.922	1
+Hauptfriedhof		DE	Lower Saxony	52.257	10.559	1
+Hăulișca		RO	Vrancea	45.883	26.685	1
+Hawes		GB	England	54.304	-2.196	1
+Ha'asini		TO	Tongatapu	-21.248	-175.110	1
+Hainin		BE	Wallonia	50.430	3.767	1
+Harbutowice		PL	Silesia	49.779	18.808	1
+Harrisville		US	Pennsylvania	41.137	-80.009	1
+Haus		AT	Styria	47.410	13.767	1
+Hammenhög		SE	Skåne	55.500	14.150	1
+Hammenhög	Hammenhoeg	SE	Skåne	55.500	14.150	1
+Harmondsworth		GB	England	51.488	-0.478	1
+Haugsdorf		AT	Lower Austria	48.708	16.077	1
+Haut-Ittre		BE	Wallonia	50.653	4.298	1
+Ḩattā		PS	West Bank	31.619	35.024	1
+Hargill		US	Texas	26.443	-98.014	1
+Haksever		TR	Muş	39.107	41.332	1
+Haselund		DE	Schleswig-Holstein	54.593	9.183	1
+Hagby		SE	Kalmar	56.552	16.187	1
+Hart im Zillertal		AT	Tyrol	47.351	11.865	1
+Hartenfels		DE	Rheinland-Pfalz	50.574	7.787	1
+Hashtal		IR	Māzandarān	36.497	52.425	1
+Hădăreni		RO	Mureș County	46.467	23.984	1
+HaMa‘pil		IL	Central District	32.379	34.983	1
+Hacienda Nueva (San Pedro el Águila)		MX	Puebla	19.334	-97.412	1
+Hagerman		US	Idaho	42.812	-114.899	1
+Hazelmere		AU	Western Australia	-31.917	116.012	1
+Hardin		US	Texas	30.152	-94.739	1
+Hărănglab		RO	Mureș County	46.305	24.415	1
+Halberton		GB	England	50.907	-3.412	1
+Harmony		US	Pennsylvania	40.801	-80.127	1
+Hautvillers		FR	Grand Est	49.083	3.945	1
+Hamilton North		AU	New South Wales	-32.912	151.737	1
+Hamden		US	Ohio	39.160	-82.527	1
+Harasiuki		PL	Subcarpathia	50.475	22.473	1
+Harishchandrapur		BD	Rangpur Division	25.815	88.476	1
+Hayneville		US	Alabama	32.184	-86.580	1
+Hârja		RO	Buzău County	45.500	26.817	1
+Härryda		SE	Västra Götaland	57.654	12.363	1
+Härryda	Haerryda	SE	Västra Götaland	57.654	12.363	1
+Hancea		RO	Suceava	47.604	26.454	1
+Hastings Point		AU	New South Wales	-28.364	153.575	1
+Hannopil		UA	Khmelnytskyi	50.453	26.898	1
+Hauteluce		FR	Auvergne-Rhône-Alpes	45.749	6.581	1
+Havlovice		CZ	Hradec Králové Region	50.488	16.029	1
+HaH̱otrim		IL	Haifa	32.752	34.957	1
+Häuslingen		DE	Lower Saxony	52.810	9.392	1
+Hadar ‘Am		IL	Central District	32.350	34.900	1
+Hartmannsdorf		DE	Thuringia	50.961	11.976	1
+Häädemeeste		EE	Pärnumaa	58.081	24.497	1
+Häädemeeste	Haeaedemeeste	EE	Pärnumaa	58.081	24.497	1
+Harrietsfield		CA	Nova Scotia	44.570	-63.635	1
+Hassel		DE	Saxony-Anhalt	52.640	11.926	1
+Havāvarjān		IR	Yazd Province	30.316	54.205	1
+Hanyoundrou		YT	Bouéni	-12.903	45.101	1
+H̱arutsim		IL	Central District	32.228	34.865	1
+Haieu		RO	Bihor County	46.995	21.998	1
+Hayvoron		UA	Chernihiv Oblast	50.985	32.921	1
+Hardert		DE	Rheinland-Pfalz	50.517	7.517	1
+Hays		US	Montana	47.989	-108.694	1
+Hamme		BE	Flanders	50.914	4.278	1
+Harmanec		SK	Banská Bystrica Region	48.794	19.081	1
+Harkaway		AU	Victoria	-38.000	145.350	1
+Hakeborn		DE	Saxony-Anhalt	51.918	11.365	1
+Harmignies		BE	Wallonia	50.406	4.017	1
+Halifax		US	Pennsylvania	40.468	-76.932	1
+Halsbach		DE	Bavaria	48.133	12.683	1
+Hato de la Higuera		MX	Veracruz	19.243	-96.670	1
+Hasangazi		TR	Niğde Province	37.540	34.626	1
+Hardinvast		FR	Normandy	49.578	-1.649	1
+Ḩabashī		IR	West Azerbaijan	38.204	44.884	1
+Hamidiye		TR	Adana	36.992	35.996	1
+Harold		US	Florida	30.659	-86.880	1
+Ha'akame		TO	Tongatapu	-21.183	-175.285	1
+Harlem		US	Montana	48.533	-108.784	1
+Hattstatt		FR	Grand Est	48.011	7.301	1
+Hausneindorf		DE	Saxony-Anhalt	51.840	11.272	1
+Hauteville-sur-Fier		FR	Auvergne-Rhône-Alpes	45.904	5.973	1
+Ḩājjīābād		IR	West Azerbaijan	36.757	46.427	1
+HaGoshrim		IL	Northern District	33.221	35.623	1
+Hackett		US	Arkansas	35.190	-94.411	1
+Hazleton		US	Iowa	42.621	-91.900	1
+Hällevadsholm		SE	Västra Götaland	58.580	11.541	1
+Hällevadsholm	Haellevadsholm	SE	Västra Götaland	58.580	11.541	1
+Hanna		US	Wyoming	41.870	-106.562	1
+Hanover		US	Illinois	42.256	-90.280	1
+Hartland		US	Maine	44.883	-69.448	1
+Hatfield		US	Indiana	37.903	-87.224	1
+Havrylivka Druha		UA	Kherson	46.180	33.469	1
+Habère-Poche		FR	Auvergne-Rhône-Alpes	46.250	6.473	1
+Haut-Fays		BE	Wallonia	50.002	5.018	1
+H̱ad Nes		IL	Northern District	32.931	35.637	1
+Havay		BE	Wallonia	50.361	3.984	1
+Hakametsä		FI	Pirkanmaa	61.491	23.838	1
+Hakametsä	Hakametsae	FI	Pirkanmaa	61.491	23.838	1
+Hamel		US	Illinois	38.889	-89.845	1
+Hatzendorf		AT	Styria	46.977	16.001	1
+Hållsta		SE	Jämtland	63.000	14.967	1
+Haut-Mauco		FR	New Aquitaine	43.826	-0.555	1
+Hatsik		AM	Shirak	40.844	43.874	1
+Hamlet		US	Indiana	41.548	-86.582	1
+Habergy		BE	Wallonia	49.615	5.760	1
+Harbavichy		BY	Mogilev	53.818	30.700	1
+Haselbach		DE	Thuringia	51.067	12.433	1
+Ḩasanābād		IR	West Azerbaijan	37.040	46.097	1
+Haudivillers		FR	Hauts-de-France	49.488	2.244	1
+Hacienda Guadalupe		MX	Guanajuato	20.840	-101.327	1
+Haux		FR	New Aquitaine	44.736	-0.372	1
+Harwood		US	North Dakota	46.979	-96.881	1
+Havynosy		UA	Odesa	47.663	29.299	1
+Harkujärve		EE	Harjumaa	59.414	24.601	1
+Harkujärve	Harkujaerve	EE	Harjumaa	59.414	24.601	1
+Haraucourt		FR	Grand Est	49.623	4.962	1
+Hastière-par-delà		BE	Wallonia	50.215	4.829	1
+Hamzebali		TR	Aydın	37.802	28.121	1
+Harlaxton		GB	England	52.884	-0.688	1
+Hacienda los Encinos		MX	México	19.804	-99.040	1
+Harku		EE	Harjumaa	59.133	24.371	1
+Hacıekber		TR	Şanlıurfa	36.816	38.947	1
+Harlösa		SE	Skåne	55.717	13.526	1
+Harlösa	Harloesa	SE	Skåne	55.717	13.526	1
+Hayes		US	Louisiana	30.109	-92.920	1
+Haileyville		US	Oklahoma	34.855	-95.582	1
+Hamavouna		KM	Mohéli	-12.373	43.838	1
+Ḩājjīābād		IR	Isfahan	32.495	51.508	1
+Hallingby		NO	Buskerud	60.271	10.185	1
+Hausen		DE	Bavaria	50.071	10.312	1
+Hartl		AT	Styria	47.183	15.917	1
+Haslach		AT	Upper Austria	48.358	14.341	1
+Hamel		FR	Hauts-de-France	50.279	3.074	1
+Hargimont		BE	Wallonia	50.188	5.308	1
+Ḩājj Yadollāh Maḩalleh		IR	Gilan Province	38.169	48.901	1
+Hatton		US	North Dakota	47.640	-97.453	1
+Hayrenyats		AM	Shirak	40.631	43.873	1
+Hanna		PL	Lublin	51.719	23.504	1
+Ha'alalo		TO	Tongatapu	-21.185	-175.281	1
+Hacibeyli		TR	Adana	37.312	35.879	1
+Hartford		US	Iowa	41.459	-93.405	1
+Hausmanning		AT	Upper Austria	47.913	14.123	1
+Hardy		US	Arkansas	36.316	-91.483	1
+Hagenbuch		CH	Zurich	47.520	8.889	1
+Haluziia		UA	Volyn	51.401	25.603	1
+Havelock		CA	Quebec	45.044	-73.758	1
+H̱anita		IL	Northern District	33.087	35.174	1
+Hancock		US	Minnesota	45.497	-95.797	1
+Harfsen		NL	Gelderland	52.208	6.297	1
+Hălceni		RO	Iași County	47.442	27.263	1
+Hachy		BE	Wallonia	49.702	5.680	1
+Halabor		UA	Zakarpattia	48.102	22.679	1
+Haut-Sheila		CA	New Brunswick	47.746	-64.912	1
+Haynrode		DE	Thuringia	51.445	10.445	1
+Hauwert		NL	North Holland	52.708	5.100	1
+Hainzenberg		AT	Tyrol	47.218	11.900	1
+Hamwarde		DE	Schleswig-Holstein	53.452	10.421	1
+Hanno-Pokrovka		UA	Odesa	47.137	30.479	1
+Haselbury Plucknett		GB	England	50.895	-2.752	1
+Haktanır		TR	Şanlıurfa	36.855	38.866	1
+Hassel		LU	Luxembourg	49.550	6.208	1
+Hainspitz		DE	Thuringia	50.961	11.838	1
+Hazelton		US	Idaho	42.596	-114.136	1
+Ḩaq ol Khvājeh		IR	Semnan	37.149	55.990	1
+Hausen		DE	Baden-Wurttemberg	47.916	8.674	1
+Hărpășești		RO	Iași County	47.150	27.282	1
+Haniska		SK	Prešov Region	48.954	21.239	1
+Hautecourt-Romanèche		FR	Auvergne-Rhône-Alpes	46.160	5.417	1
+Hanson		US	Kentucky	37.417	-87.481	1
+Happy Valley		AU	Queensland	-20.748	139.491	1
+Harmsdorf		DE	Schleswig-Holstein	54.240	10.833	1
+Hancock		US	Massachusetts	42.543	-73.324	1
+Harzhis		AM	Syunik	39.434	46.222	1
+Haynes		AU	Western Australia	-32.154	115.977	1
+Hadle Szklarskie		PL	Subcarpathia	49.911	22.299	1
+Hato Arriba		PR	San Sebastián	18.356	-67.034	1
+Haghpat		AM	Lori	41.096	44.711	1
+Haschbach am Remigiusberg		DE	Rheinland-Pfalz	49.533	7.433	1
+Hasenmoor		DE	Schleswig-Holstein	53.901	9.982	1
+Halvesbostel		DE	Lower Saxony	53.355	9.598	1
+Hârlești		RO	Bacău County	46.817	26.883	1
+Hallgarten		DE	Rheinland-Pfalz	49.759	7.789	1
+Halle		NL	Gelderland	51.989	6.429	1
+Harku		EE	Harjumaa	59.386	24.572	1
+Hacıhalit		TR	Ağrı	39.431	43.702	1
+Hattmatt		FR	Grand Est	48.791	7.421	1
+Havre North		US	Montana	48.563	-109.671	1
+Hamzallı		TR	Aydın	37.900	28.422	1
+Harbo		SE	Uppsala	60.100	17.200	1
+HaYogev		IL	Northern District	32.612	35.204	1
+Ḩājjī Bekandeh		IR	Gilan Province	37.446	49.790	1
+Haleș		RO	Buzău County	45.191	26.561	1
+Harmston		GB	England	53.148	-0.548	1
+Hărnicești		RO	Maramureş	47.782	23.887	1
+Hatrize		FR	Grand Est	49.192	5.909	1
+Harkakötöny		HU	Bács-Kiskun	46.463	19.608	1
+Harkakötöny	Harkakoetoeny	HU	Bács-Kiskun	46.463	19.608	1
+H̱afets H̱ayyim		IL	Central District	31.788	34.800	1
+Hamburgsund		SE	Västra Götaland	58.553	11.273	1
+Hamley Bridge		AU	South Australia	-34.358	138.681	1
+Hangest-sur-Somme		FR	Hauts-de-France	49.981	2.064	1
+Habère-Lullin		FR	Auvergne-Rhône-Alpes	46.235	6.455	1
+Hartashen		AM	Syunik	39.484	46.381	1
+Hambledon		GB	England	50.932	-1.081	1
+Havenview		AU	Tasmania	-41.084	145.912	1
+Hannivka		UA	Zaporizhzhia	46.843	36.038	1
+Hastingwood		GB	England	51.748	0.151	1
+Hartpury		GB	England	51.924	-2.293	1
+Ḩājjī Beyk		IR	Alborz Province	35.894	50.650	1
+Hatumplaya		PE	San Martín Department	-5.852	-77.238	1
+Häradsbygden		SE	Dalarna	60.700	15.033	1
+Häradsbygden	Haeradsbygden	SE	Dalarna	60.700	15.033	1
+Hautefage-la-Tour		FR	New Aquitaine	44.323	0.784	1
+Haviland		US	Kansas	37.619	-99.106	1
+Harleyville		US	South Carolina	33.215	-80.448	1
+Harsin		BE	Wallonia	50.173	5.348	1
+Hartrandt		US	Wyoming	42.887	-106.348	1
+Harrodsburg		US	Indiana	39.013	-86.545	1
+Haschendorf		AT	Lower Austria	47.888	16.342	1
+Haren		NL	North Brabant	51.802	5.585	1
+Hauser		US	Idaho	47.773	-117.028	1
+Harxbüttel		DE	Lower Saxony	52.339	10.484	1
+Harxbüttel	Harxbuettel	DE	Lower Saxony	52.339	10.484	1
+Hampton		US	Minnesota	44.610	-93.002	1
+Hainfeld		DE	Rheinland-Pfalz	49.258	8.101	1
+Hanroth		DE	Rheinland-Pfalz	50.583	7.650	1
+Hambuch		DE	Rheinland-Pfalz	50.225	7.182	1
+Hällekis		SE	Västra Götaland	58.629	13.438	1
+Hällekis	Haellekis	SE	Västra Götaland	58.629	13.438	1
+Hawk Point		US	Missouri	38.971	-91.131	1
+Harbarnsen		DE	Lower Saxony	51.983	9.967	1
+Hamidiye		TR	Balıkesir	39.373	27.996	1
+Ḩarabdeh		IR	Māzandarān	36.624	52.296	1
+Hacıali		TR	Adana	36.816	35.265	1
+Hadres		AT	Lower Austria	48.710	16.130	1
+Halytsivka		UA	Chernivtsi	47.896	25.212	1
+Harīsān		IR	Markazi	34.911	50.401	1
+Hartmannswiller		FR	Grand Est	47.862	7.216	1
+Hatzenport		DE	Rheinland-Pfalz	50.233	7.417	1
+Hauxton		GB	England	52.149	0.102	1
+Hällaryd		SE	Blekinge	56.200	14.950	1
+Hällaryd	Haellaryd	SE	Blekinge	56.200	14.950	1
+Hărmăneștii Noi		RO	Iași County	47.253	26.799	1
+Hažín nad Cirochou		SK	Prešov Region	48.930	21.960	1
+Haluzyntsi		UA	Khmelnytskyi	49.169	27.551	1
+Hanover		US	Kansas	39.894	-96.879	1
+Hart bei Eggersdorf		AT	Styria	47.147	15.571	1
+Habkern		CH	Bern	46.726	7.863	1
+Habarcq		FR	Hauts-de-France	50.305	2.610	1
+Haut Divajeu		FR	Auvergne-Rhône-Alpes	44.704	5.017	1
+Hárskút		HU	Veszprém	47.188	17.817	1
+Hat Pak		KH	Ratanakiri	13.847	106.695	1
+Haggs		GB	Scotland	55.990	-3.938	1
+Halcombe		NZ	Manawatu-Wanganui	-40.143	175.494	1
+Harra		DE	Thuringia	50.417	11.683	1
+Hălmeag		RO	Brașov County	45.866	25.134	1
+Haraucourt		FR	Grand Est	48.662	6.363	1
+Haegen		FR	Grand Est	48.715	7.339	1
+Happy		US	Texas	34.744	-101.855	1
+Harmony		US	Indiana	39.537	-87.106	1
+Harts		US	West Virginia	38.031	-82.129	1
+Hârsova		RO	Vaslui County	46.671	27.546	1
+Hahnenbach		DE	Rheinland-Pfalz	49.810	7.420	1
+Hannivka		UA	Odesa	46.411	29.342	1
+Hășdate		RO	Cluj County	46.644	23.429	1
+H̱atsor Ashdod		IL	Southern District	31.772	34.721	1
+H̱atsor Ashdod	HatsorAshdod	IL	Southern District	31.772	34.721	1
+Haringsee		AT	Lower Austria	48.193	16.787	1
+Harndrup		DK	South Denmark	55.467	10.022	1
+Hagby		SE	Uppsala	59.800	17.367	1
+Hayden		US	Arizona	33.005	-110.785	1
+Hales		GB	England	52.522	1.509	1
+Hamba		RO	Sibiu County	45.863	24.197	1
+Hammondsport		US	New York	42.408	-77.224	1
+Hartford		US	Arkansas	35.023	-94.381	1
+Hato Chamí		PA	Ngöbe-Buglé Comarca	8.449	-81.770	1
+Haslen		CH	Appenzell Innerrhoden	47.369	9.368	1
+Hampton		US	Pennsylvania	39.930	-77.058	1
+Hastings		US	Florida	29.718	-81.508	1
+Habrough		GB	England	53.608	-0.266	1
+Harmannsdorf		AT	Lower Austria	48.397	16.372	1
+Ḩadb al ‘Alqah		PS	West Bank	31.456	34.995	1
+Hachelbich		DE	Thuringia	51.344	10.965	1
+Hauteville-sur-Mer		FR	Normandy	48.977	-1.541	1
+Hartwick		US	New York	42.660	-75.049	1
+Hajdoše		SI	Hajdina	46.433	15.826	1
+Hampstead Norreys		GB	England	51.484	-1.240	1
+Harrah		US	Washington	46.404	-120.544	1
+Hanley Swan		GB	England	52.084	-2.274	1
+Hadzynka		UA	Zhytomyr Oblast	50.304	28.826	1
+Haft Cheshmeh		IR	East Azerbaijan	38.189	45.466	1
+Hailesboro		US	New York	44.310	-75.446	1
+Hauskirchen		AT	Lower Austria	48.613	16.759	1
+Hacımusalı		TR	Adana	37.311	35.276	1
+Hagenbach		FR	Grand Est	47.649	7.158	1
+Harrisville		US	New York	44.152	-75.321	1
+Hacienda Santa Rosa [Fraccionamiento]		MX	Querétaro	20.767	-100.438	1
+Halle		DE	Lower Saxony	52.422	8.920	1
+H̱atseva		IL	Southern District	30.769	35.280	1
+Hantes-Wihéries		BE	Wallonia	50.306	4.177	1
+Hayn		DE	Saxony-Anhalt	51.570	11.080	1
+Hällberga		SE	Södermanland	59.317	16.600	1
+Hällberga	Haellberga	SE	Södermanland	59.317	16.600	1
+Hauteroda		DE	Thuringia	51.267	11.283	1
+Hardisleben		DE	Thuringia	51.154	11.424	1
+Hatrival		BE	Wallonia	50.006	5.348	1
+Hawley		US	Texas	32.612	-99.814	1
+Haines Junction		CA	Yukon	60.752	-137.511	1
+Harmęże		PL	Lesser Poland	50.021	19.162	1
+Harol		FR	Grand Est	48.152	6.250	1
+Hatunlu		TR	Mardin	37.139	40.754	1
+Harrisville		AU	Queensland	-27.811	152.665	1
+Hail Weston		GB	England	52.245	-0.294	1
+Halidzor		AM	Syunik	39.412	46.296	1
+Hamilton		US	Virginia	39.134	-77.662	1
+Haby		DE	Schleswig-Holstein	54.395	9.821	1
+Hatsavan		AM	Kotayk	40.137	44.652	1
+Hämelhausen		DE	Lower Saxony	52.781	9.283	1
+Halvergate		GB	England	52.606	1.576	1
+Harrisville		US	New York	42.680	-75.463	1
+Hatley		US	Wisconsin	44.887	-89.339	1
+Hārūnābād		IR	Hamadan Province	34.998	48.394	1
+Haivka		UA	Odesa	46.911	29.927	1
+Hampton		GB	England	52.467	-2.383	1
+Hail Creek		AU	Queensland	-21.568	148.416	1
+Hacketstown		IE	Leinster	52.864	-6.557	1
+Hato		CO	Santander Department	6.543	-73.308	1
+Hardin		US	Kentucky	36.765	-88.295	1
+Hayden Lake		US	Idaho	47.759	-116.757	1
+Hartford City		US	West Virginia	39.004	-81.989	1
+Hallschlag		DE	Rheinland-Pfalz	50.354	6.438	1
+Haret		RO	Vrancea	45.919	27.210	1
+Hartville		US	Missouri	37.251	-92.510	1
+Hacısekililer		TR	Antalya	36.842	30.520	1
+Hallaton		GB	England	52.561	-0.837	1
+Hasantepe		TR	Mardin	37.128	41.493	1
+Happy Valley		US	Alaska	59.947	-151.732	1
+Ḩasan Nūrān		IR	West Azerbaijan	37.005	45.213	1
+Hammon		US	Oklahoma	35.633	-99.382	1
+Harmånger		SE	Gävleborg	61.928	17.218	1
+Hașag		RO	Sibiu County	45.978	24.083	1
+Ḩasanakdar		IR	Alborz Province	36.068	51.308	1
+Harlange		LU	Wiltz	49.931	5.790	1
+Hayti Heights		US	Missouri	36.234	-89.770	1
+Hacienda Vieja		MX	Oaxaca	16.540	-96.759	1
+Halbenrain		AT	Styria	46.722	15.947	1
+Hammond		US	Oregon	46.200	-123.952	1
+Havelock		NZ	Marlborough	-41.283	173.767	1
+Haynsburg		DE	Saxony-Anhalt	51.018	12.066	1
+Hammarslund		SE	Skåne	56.018	14.194	1
+Hannivka		UA	Dnipropetrovsk	48.728	33.976	1
+Haydarlı		TR	Aydın	38.011	28.456	1
+Hälsö		SE	Västra Götaland	57.734	11.658	1
+Hälsö	Haelsoe	SE	Västra Götaland	57.734	11.658	1
+Hamba		KM	Mohéli	-12.274	43.632	1
+Hacienda del Mar		MX	Baja California	32.428	-117.094	1
+Hacıhasan		TR	Ankara	39.746	32.748	1
+Hackney		AU	South Australia	-34.914	138.616	1
+Haynecourt		FR	Hauts-de-France	50.209	3.159	1
+Haramont		FR	Hauts-de-France	49.278	3.061	1
+Haapu		PF	Leeward Islands	-16.792	-151.011	1
+Haga		NO	Akershus	60.054	11.374	1
+Hakenstedt		DE	Saxony-Anhalt	52.181	11.263	1
+Harbach		DE	Rheinland-Pfalz	50.863	7.846	1
+Haironville		FR	Grand Est	48.687	5.085	1
+Halstad		US	Minnesota	47.352	-96.829	1
+Harbor Hills		US	New York	40.791	-73.747	1
+Hautot-Saint-Sulpice		FR	Normandy	49.682	0.743	1
+Hargicourt		FR	Hauts-de-France	49.961	3.179	1
+Hacıobası		TR	Antalya	36.733	31.581	1
+Haidemühl		DE	Brandenburg	51.552	14.222	1
+Haidemühl	Haidemuehl	DE	Brandenburg	51.552	14.222	1
+Hasborn		DE	Rheinland-Pfalz	50.050	6.917	1
+Habscheid		DE	Rheinland-Pfalz	50.183	6.267	1
+Haid		AT	Salzburg	47.409	12.820	1
+Hambers		FR	Pays de la Loire	48.254	-0.418	1
+Hamler		US	Ohio	41.229	-84.034	1
+Hannivka		UA	Kirovohrad	48.596	30.945	1
+Häselgehr		AT	Tyrol	47.317	10.500	1
+Häselgehr	Haeselgehr	AT	Tyrol	47.317	10.500	1
+Hatipoğlutolu		TR	Aksaray	38.383	33.915	1
+Halalo		WF	Uvea	-13.345	-176.215	1
+Harmony		US	North Carolina	35.956	-80.772	1
+Hattenville		FR	Normandy	49.652	0.537	1
+Hampden		AU	Queensland	-21.067	148.933	1
+Hagioaica		RO	Dâmbovița County	44.668	25.541	1
+Hatipkışlası		TR	Aydın	37.511	27.829	1
+Hardivillers		FR	Hauts-de-France	49.617	2.223	1
+Hamilton Valley		AU	New South Wales	-36.038	146.918	1
+Hartvíkovice		CZ	Vysocina	49.171	16.090	1
+Hällaryd		SE	Jönköping	57.467	15.167	1
+Harangān		IR	Hormozgan	26.142	57.247	1
+Harshyne		UA	Crimea	45.215	33.592	1
+Harveysburg		US	Ohio	39.504	-84.010	1
+Hay		UA	Lviv	50.040	25.191	1
+Hammer an der Uecker		DE	Mecklenburg-Vorpommern	53.601	13.980	1
+Hanfthal		AT	Lower Austria	48.700	16.367	1
+Hay Springs		US	Nebraska	42.684	-102.690	1
+Halstock		GB	England	50.869	-2.655	1
+Hamrångefjärden		SE	Gävleborg	60.900	17.067	1
+Hacıali		TR	Ardahan	40.943	42.920	1
+Halsou		FR	New Aquitaine	43.375	-1.423	1
+Harmanlı		TR	Diyarbakır Province	37.729	40.828	1
+Hahn		DE	Rheinland-Pfalz	49.967	7.267	1
+Hararit		IL	Northern District	32.846	35.368	1
+Hardin		US	Missouri	39.271	-93.834	1
+Hasslarp		SE	Skåne	56.133	12.817	1
+Halkalı		TR	Elazığ	38.533	39.911	1
+Hartley		US	Texas	35.886	-102.397	1
+Hargelsberg		AT	Upper Austria	48.149	14.427	1
+Hannonville-sous-les-Côtes		FR	Grand Est	49.042	5.661	1
+Hallidays Point		AU	New South Wales	-32.066	152.501	1
+Hamilton Branch		US	California	40.275	-121.091	1
+Harkabuz		PL	Lesser Poland	49.538	19.836	1
+Hannibal		US	New York	43.321	-76.579	1
+Hawk Run		US	Pennsylvania	40.924	-78.206	1
+Hamersville		US	Ohio	38.918	-83.983	1
+Hammarby		SE	Gävleborg	60.544	16.569	1
+Hauconcourt		FR	Grand Est	49.219	6.190	1
+Hackås		SE	Jämtland	62.917	14.517	1
+Hacienda Blanca		MX	Querétaro	20.272	-100.102	1
+Harich		NL	Friesland	52.902	5.564	1
+Hartman		US	Arkansas	35.433	-93.615	1
+Hacıağa		TR	Iğdır	39.937	44.485	1
+Hauteville		CH	Fribourg	46.670	7.110	1
+Harmanlı		TR	Kars Province	40.717	43.207	1
+Hambach		DE	Rheinland-Pfalz	50.400	7.983	1
+Hasankendi		TR	Adıyaman Province	37.707	38.223	1
+Haskerhorne		NL	Friesland	52.954	5.829	1
+Hășmaș		RO	Sălaj County	47.192	23.607	1
+Ḩamzeh Deh-e Soflá		IR	Māzandarān	36.577	51.704	1
+Hallsburg		US	Texas	31.539	-96.956	1
+Hamzalı		TR	Adana	36.881	35.863	1
+Hasanbeyli		TR	Adana	37.050	35.533	1
+Hatzic Island		CA	British Columbia	49.164	-122.238	1
+Hayden		US	Indiana	38.983	-85.741	1
+Hănțești		RO	Galați County	45.964	27.309	1
+Hamburg		US	Minnesota	44.733	-93.967	1
+Hanvoile		FR	Hauts-de-France	49.510	1.882	1
+Hacienda Nueva		MX	Aguascalientes	21.907	-102.359	1
+Hatipliketenciler		TR	Düzce	40.920	31.176	1
+Hankovytsia		UA	Zakarpattia	48.635	23.054	1
+Haselsdorfberg		AT	Styria	46.983	15.333	1
+Hampteau		BE	Wallonia	50.258	5.472	1
+Harrison		US	Illinois	42.427	-89.192	1
+Havraň		CZ	Ústí nad Labem Region	50.450	13.599	1
+Haale		DE	Schleswig-Holstein	54.174	9.552	1
+Hallsville		AU	New South Wales	-31.011	150.874	1
+Hardebek		DE	Schleswig-Holstein	53.989	9.868	1
+Hautzendorf		AT	Lower Austria	48.439	16.492	1
+Hangen-Weisheim		DE	Rheinland-Pfalz	49.710	8.184	1
+Hamzagerek		TR	Kars Province	40.654	43.580	1
+Hasi Gueleita		EH		24.995	-12.337	1
+Hătcărău		RO	Prahova	44.810	26.322	1
+Hasan		TM	Balkan	40.180	53.534	1
+Härad		SE	Södermanland	59.361	16.903	1
+Härad	Haerad	SE	Södermanland	59.361	16.903	1
+Hargnies		FR	Grand Est	50.020	4.791	1
+Harmantepe		TR	Mardin	37.702	41.008	1
+Hasenufer		AT	Upper Austria	48.197	14.222	1
+Hayravank		AM	Gegharkunik	40.431	45.095	1
+Hackberry		US	Texas	29.578	-96.880	1
+Hacıhüseyin		TR	Balıkesir	39.693	27.652	1
+Hacıhüseyin	Hacihueseyin	TR	Balıkesir	39.693	27.652	1
+Halowchyn		BY	Mogilev	54.060	29.918	1
+Hatteras		US	North Carolina	35.219	-75.690	1
+Haliave		UA	Poltava	50.238	32.901	1
+Hankovce		SK	Prešov Region	49.026	21.947	1
+Hauterive		FR	New Aquitaine	44.430	0.581	1
+Hamweddel		DE	Schleswig-Holstein	54.191	9.620	1
+Hawthorn		GB	England	54.800	-1.350	0
+Hansnes		NO	Troms	69.967	19.628	0
+Ha'atu'a		TO	ʻEua	-21.377	-174.955	0
+Hamersen		DE	Lower Saxony	53.256	9.480	0
+Hamnvik		NO	Troms	68.779	17.172	0
+Harrisville		US	Michigan	44.656	-83.295	0
+Härtlingen		DE	Rheinland-Pfalz	50.524	7.916	0
+Härtlingen	Haertlingen	DE	Rheinland-Pfalz	50.524	7.916	0
+Hausen		DE	Thuringia	51.383	10.367	0
+Hagermarsch		DE	Lower Saxony	53.643	7.294	0
+Harschbach		DE	Rheinland-Pfalz	50.573	7.597	0
+Hășmaș		RO	Arad County	46.500	22.083	0
+Hannersdorf		AT	Burgenland	47.229	16.383	0
+Hafnerbach		AT	Lower Austria	48.217	15.488	0
+Haunoldstein		AT	Lower Austria	48.200	15.450	0
+Hackerberg		AT	Burgenland	47.198	16.106	0
+Hagen		DE	Schleswig-Holstein	53.947	9.827	0
+Hayti		US	South Dakota	44.657	-97.205	0
+Hayesville		US	North Carolina	35.046	-83.818	0
+Halbs		DE	Rheinland-Pfalz	50.591	7.965	0
+Hasenkrug		DE	Schleswig-Holstein	53.985	9.851	0
+Hammerstein		DE	Rheinland-Pfalz	50.483	7.350	0
+Hartmannsdorf		DE	Thuringia	50.909	12.006	0
+Harrisonburg		US	Louisiana	31.772	-91.822	0
+Hardbakke		NO	Vestland	61.076	4.841	0
+Hausten		DE	Rheinland-Pfalz	50.400	7.117	0
+Hato Corotú		PA	Ngöbe-Buglé Comarca	8.335	-81.970	0
+Handenberg		AT	Upper Austria	48.134	13.008	0
+Hasselbach		DE	Rheinland-Pfalz	50.717	7.517	0
+Hattstedtermarsch		DE	Schleswig-Holstein	54.550	9.000	0
+Hainersdorf		AT	Styria	47.115	15.944	0
+Haßmoor		DE	Schleswig-Holstein	54.292	9.820	0
+Hauroth		DE	Rheinland-Pfalz	50.250	7.100	0
+Hattgenstein		DE	Rheinland-Pfalz	49.700	7.150	0
+Haussömmern		DE	Thuringia	51.183	10.817	0
+Haugschlag		AT	Lower Austria	48.997	15.058	0
+Hanover		US	Virginia	37.767	-77.370	0
+Harrison		US	Nebraska	42.687	-103.883	0
+Hahnweiler		DE	Rheinland-Pfalz	49.567	7.217	0
+Harzungen		DE	Thuringia	51.556	10.807	0
+Halifax		US	North Carolina	36.328	-77.589	0
+Haserich		DE	Rheinland-Pfalz	50.033	7.333	0
+Hausbay		DE	Rheinland-Pfalz	50.107	7.559	0
+Harmsdorf		DE	Schleswig-Holstein	53.701	10.726	0
+Hayes Center		US	Nebraska	40.511	-101.020	0
+Hainichen		DE	Thuringia	51.000	11.617	0
+Hayton		GB	England	53.900	-0.750	0
+Hausen		DE	Rheinland-Pfalz	49.867	7.367	0
+Hainau		DE	Rheinland-Pfalz	50.223	7.782	0
+Hacinas		ES	Castille and León	41.985	-3.287	0
+Hasselbach		DE	Rheinland-Pfalz	50.033	7.450	0
+Haberli		TR	Mardin	37.305	41.618	0
+Hammerstedt		DE	Thuringia	50.954	11.454	0
+Harscheid		DE	Rheinland-Pfalz	50.460	6.892	0
+Havekost		DE	Schleswig-Holstein	53.542	10.476	0
+Hainsdorf im Schwarzautal		AT	Styria	46.836	15.641	0
+Hadenfeld		DE	Schleswig-Holstein	54.034	9.456	0
+Harrisburg		US	Nebraska	41.556	-103.739	0
+Hargarten		DE	Rheinland-Pfalz	50.100	6.400	0
+Harspelt		DE	Rheinland-Pfalz	50.133	6.167	0
+Halsdorf		DE	Rheinland-Pfalz	49.933	6.367	0
+Hardegg		AT	Lower Austria	48.850	15.850	0
+Haibach im Mühlkreis		AT	Upper Austria	48.444	14.344	0
+Haibach im Mühlkreis	Haibach im Muehlkreis	AT	Upper Austria	48.444	14.344	0
+Hausweiler		DE	Rheinland-Pfalz	49.650	7.567	0
+Hain		DE	Thuringia	50.707	12.083	0
+Haza		ES	Castille and León	41.617	-3.817	0
+Haag		DE	Bavaria	49.870	11.561	0
+Habahe		CN	Xinjiang	48.058	86.416	0
+Habana		PE	San Martín Department	-6.082	-77.091	0
+Habibola		ID	East Nusa Tenggara	-8.749	122.370	0
+Habighorst		DE	Lower Saxony	52.709	10.227	0
+Habingkloang		ID	East Nusa Tenggara	-8.698	122.247	0
+Habo		ID	East Nusa Tenggara	-10.311	123.837	0
+Hackney		GB	England	51.550	-0.050	0
+Hacıhamza		TR	Çorum	41.074	34.449	0
+Hada		CN	Liaoning	41.972	124.142	0
+Hadabei		CN	Liaoning	40.342	123.154	0
+Hadakewa		ID	East Nusa Tenggara	-8.370	123.547	0
+Hadayang		CN	Inner Mongolia	49.296	125.211	0
+Hadingrobi		ID	East Nusa Tenggara	-8.240	123.787	0
+Haduohe		CN	Inner Mongolia	47.229	122.005	0
+Haean		KR	Gangwon-do	38.286	128.138	0
+Haebo		KR	Jeollanam-do	35.181	126.601	0
+Haeje		KR	Jeollanam-do	35.111	126.295	0
+Haeri		KR	Jeollabuk-do	35.461	126.539	0
+Haeryong		KR	Jeollanam-do	34.914	127.538	0
+Hahn bei Marienberg		DE	Rheinland-Pfalz	50.633	7.941	0
+Hahoe-dong		KP	North Hamgyong	42.504	130.495	0
+Hai Riêng		VN	Dak Lak	12.979	108.897	0
+Haibach		DE	Bavaria	49.024	12.716	0
+Haibei		CN	Heilongjiang	47.660	126.840	0
+Haibeitou		CN	Shanxi	39.804	113.185	0
+Haibin		CN	Guangdong	21.399	110.783	0
+Haicheng		CN	Guangdong	22.971	115.335	0
+Haicheng		CN	Guangxi	21.478	109.113	0
+Haidao		CN	Fujian	26.504	120.048	0
+Haidian		CN	Beijing	39.991	116.289	0
+Haifeng		CN	Heilongjiang	46.828	126.828	0
+Haifeng		CN	Jiangsu	32.165	121.383	0
+Haifeng		CN	Jiangsu	32.903	120.449	0
+Haifu		CN	Jiangsu	31.987	121.688	0
+Haigang		CN	Hebei	39.947	119.563	0
+Haigh		GB	England	53.600	-2.583	0
+Haihui		CN	Jiangxi	29.543	116.053	0
+Haikou		CN	Fujian	25.694	119.459	0
+Haikou		CN	Jiangxi	29.107	117.807	0
+Haikou		CN	Zhejiang	28.326	120.083	0
+Haikoudajie		CN	Yunnan	24.527	102.947	0
+Hailang		CN	Heilongjiang	44.326	129.234	0
+Hailean		ID	East Nusa Tenggara	-10.621	123.362	0
+Haimen		CN	Jiangsu	31.896	121.173	0
+Haimen		CN	Zhejiang	28.681	121.424	0
+Hainan		CN	Heilongjiang	44.564	129.491	0
+Hainan		CN	Heilongjiang	47.232	126.981	0
+Hairag		CN	Qinghai	37.223	100.416	0
+Haishan		CN	Guangdong	22.557	114.212	0
+Haishan		CN	Guangdong	23.529	116.953	0
+Haishan		CN	Zhejiang	28.225	121.165	0
+Haishiwan		CN	Gansu	36.346	102.858	0
+Haitangwan		CN	Hainan	18.403	109.750	0
+Haitou		CN	Guangdong	21.201	110.386	0
+Haitou		CN	Jiangsu	34.934	119.170	0
+Haixi		CN	Zhejiang	28.399	120.088	0
+Haixing		CN	Hebei	38.140	117.492	0
+Haixing		CN	Heilongjiang	47.189	126.670	0
+Haixing		CN	Heilongjiang	47.760	126.914	0
+Haixing		CN	Liaoning	40.276	122.130	0
+Haixiu		CN	Hainan	20.011	110.276	0
+Haiyan		CN	Guangdong	21.829	112.543	0
+Haiyangsuo		CN	Shandong	36.806	121.616	0
+Haiyanmiao		CN	Zhejiang	30.227	121.399	0
+Haiyou		CN	Zhejiang	29.124	121.373	0
+Haiyu		CN	Jiangsu	31.752	120.801	0
+Haizhou		CN	Liaoning	40.849	122.742	0
+Haizhouwobao		CN	Liaoning	42.938	123.371	0
+Haizigou		CN	Qinghai	36.707	101.638	0
+Hai’an		CN	Guangdong	20.280	110.229	0
+Hai’an		CN	Jiangsu	32.544	120.450	0
+Hajeom		KR	Incheon	37.774	126.412	0
+Hajmel		AL	Shkodër County	41.953	19.638	0
+Hajuu-Us		MN	Middle Govĭ	46.050	107.490	0
+Hake		CN	Inner Mongolia	49.187	120.070	0
+Haksan		KR	North Chungcheong	36.098	127.684	0
+Hakusan		JP	Ishikawa	36.482	136.587	0
+Halahai		CN	Heilongjiang	47.429	123.402	0
+Halajun		CN	Xinjiang	40.250	76.917	0
+Halale		ET	South Ethiopia Regional State	6.752	37.342	0
+Halamendu		CN	Inner Mongolia	40.984	110.721	0
+Halasu		CN	Inner Mongolia	48.112	122.419	0
+Halat		ID	East Nusa Tenggara	-8.683	122.207	0
+Halban		MN	Khövsgöl Province	49.529	97.741	0
+Hale		CN	Inner Mongolia	41.219	111.675	0
+Hali		CN	Heilongjiang	47.327	123.654	0
+Halilçavuş		TR	Erzurum	39.247	41.793	0
+Halimaung Jaya (F-3)		ID	Central Kalimantan	-3.250	112.544	0
+Halimpu		ID	West Java	-7.433	107.667	0
+Halitpaşa		TR	Manisa	38.685	27.678	0
+Haliun		MN	Govi-Altai Province	45.930	96.162	0
+Haliut		CN	Inner Mongolia	41.556	108.520	0
+Halkyn		GB	Wales	53.226	-3.190	0
+Halle		DE	Lower Saxony	52.453	6.918	0
+Halong		ID	South Kalimantan	-2.258	115.651	0
+Halsham		GB	England	53.730	-0.074	0
+Halshaw		IQ	Sulaymaniyah	36.207	45.273	0
+Halteu		ID	West Java	-7.084	107.899	0
+Hamamözü		TR	Amasya	40.785	35.026	0
+Hamamözü	Hamamoezue	TR	Amasya	40.785	35.026	0
+Hamatang		CN	Jilin	43.423	129.499	0
+Hamberang Sabrang		ID	Banten	-6.538	106.403	0
+Hamidiye		TR	Edirne	41.151	26.664	0
+Hamm		DE	Rheinland-Pfalz	50.017	6.417	0
+Hammersmith		GB	England	51.494	-0.229	0
+Hamonggolele		ID	East Nusa Tenggara	-9.581	118.995	0
+Hampang		ID	South Kalimantan	-2.918	115.837	0
+Hamren		IN	Assam	25.934	92.617	0
+Hamsterley		GB	England	54.683	-1.817	0
+Hamyeol		KR	Jeollabuk-do	36.076	126.964	0
+Hamzalı		TR	Diyarbakır Province	38.342	41.163	0
+Han		TR	Eskişehir	39.159	30.861	0
+HanHuang		CN	Guangdong	24.269	113.125	0
+Hanbin		CN	Shaanxi	32.890	108.904	0
+Hanchang		CN	Hunan	28.704	113.578	0
+Hancheng		CN	Shaanxi	34.335	108.908	0
+Hancheolli		KR	Jeollanam-do	34.974	127.000	0
+Handaqi		CN	Heilongjiang	50.135	126.193	0
+Handayama		JP	Shizuoka	34.775	137.738	0
+Handegate		CN	Xinjiang	47.769	88.380	0
+Handeng		ID	East Nusa Tenggara	-8.530	120.135	0
+Handgai		CN	Inner Mongolia	47.500	119.400	0
+Handian		CN	Shanxi	36.046	113.044	0
+Handilenam		ID	East Kalimantan	-0.824	117.249	0
+Hane		ID	East Nusa Tenggara	-9.915	124.222	0
+Haneș Mină		RO	Alba County	46.124	23.091	0
+Hanfang		CN	Jiangxi	25.489	115.093	0
+Hanfeng		CN	Shaanxi	34.619	107.297	0
+Hang Chat		TH	Lampang	18.329	99.346	0
+Hangbu		CN	Jiangxi	27.815	116.246	0
+Hangbu		CN	Zhejiang	28.937	118.776	0
+Hanggan		PH	Calabarzon	14.189	121.300	0
+Hanghuadian		CN	Liaoning	40.557	123.469	0
+Hangji		CN	Jiangsu	32.368	119.533	0
+Hangkou		CN	Jiangxi	29.047	114.442	0
+Hangongdu		CN	Hunan	29.089	111.919	0
+Hangu Erhe		CN	Inner Mongolia	48.260	124.462	0
+Hangwula		CN	Inner Mongolia	48.469	116.462	0
+Hanhöhiy		MN	Sühbaatar	47.617	112.133	0
+Hanhöhiy	Hanhoehiy	MN	Sühbaatar	47.617	112.133	0
+Hanji		CN	Gansu	35.495	102.993	0
+Hanji		CN	Hubei	30.672	113.602	0
+Hanjia		CN	Shaanxi	34.929	107.868	0
+Hanjiaji		CN	Gansu	35.877	105.130	0
+Hanjiang		CN	Fujian	25.470	119.103	0
+Hanjianglu		CN	Hubei	32.680	110.792	0
+Hanjuang		ID	Banten	-6.579	106.276	0
+Hanjuang		ID	West Java	-7.465	107.595	0
+Hankazi		CN	Heilongjiang	44.104	86.124	0
+Hankendi		TR	Elazığ	38.569	39.057	0
+Hankerton		GB	England	51.614	-2.045	0
+Hankha		TH	Chai Nat	14.981	100.015	0
+Hanlin		CN	Hainan	19.334	110.258	0
+Hanliu		CN	Jiangsu	32.763	119.667	0
+Hannan		CN	Hubei	30.266	113.844	0
+Hannington		GB	England	51.633	-1.750	0
+Hannivka		UA	Kirovohrad	48.197	31.896	0
+Hanoi		VN	Hanoi	20.328	106.012	0
+Hanshan		CN	Hebei	36.567	114.533	0
+Hanshang		CN	Jiangsu	32.377	119.393	0
+Hanshou		CN	Hunan	28.908	111.963	0
+Hantai		CN	Hebei	38.316	114.835	0
+Hantang		CN	Jiangxi	28.153	114.789	0
+Hantara		ID	West Java	-7.058	108.455	0
+Hanting		CN	Anhui	30.919	118.548	0
+Hanwell		GB	England	52.091	-1.368	0
+Hanxian		CN	Fujian	26.360	117.290	0
+Haoba		CN	Zhejiang	29.955	120.848	0
+Haocun		CN	Fujian	27.592	118.468	0
+Haodi		CN	Gansu	35.001	105.759	0
+Haodian		CN	Hubei	31.793	113.745	0
+Haoguantun		CN	Liaoning	42.674	123.487	0
+Haokou		CN	Hubei	30.381	112.640	0
+Haolaishan		CN	Inner Mongolia	41.308	111.545	0
+Haoli		CN	Gansu	33.984	104.810	0
+Haolianghe		CN	Heilongjiang	46.727	129.630	0
+Haolibao		CN	Heilongjiang	46.712	123.265	0
+Haolibao		CN	Inner Mongolia	50.735	121.470	0
+Haoping		CN	Hubei	32.745	111.259	0
+Haoping		CN	Hunan	29.275	111.271	0
+Haoraoshan		CN	Inner Mongolia	47.210	121.635	0
+Haoshan		CN	Jiangxi	29.885	116.791	0
+Haoshui		CN	Ningxia	35.650	106.100	0
+Haoxin		CN	Heilongjiang	46.316	123.561	0
+Haoxinying		CN	Inner Mongolia	40.882	111.715	0
+Haoxue		CN	Hubei	30.048	112.468	0
+Haoyi		CN	Guangdong	23.370	114.755	0
+Haozhai		CN	Henan	33.010	113.035	0
+Haozhuang		CN	Henan	38.079	114.841	0
+Haozigang		CN	Hunan	29.272	112.057	0
+Haquira		PE	Apurímac Department	-14.213	-72.190	0
+Haquxiang		CN	Qinghai	36.431	94.823	0
+Har Huxu		CN	Inner Mongolia	40.974	110.918	0
+Har Nur		CN	Inner Mongolia	45.637	120.083	0
+Har-Us		MN	Hovd	48.483	91.433	0
+Har-Us		MN	Uvs Province	49.033	92.033	0
+Haraat		MN	Middle Govĭ	46.417	107.650	0
+Haramgai		CN	Xinjiang	46.657	87.774	0
+Harapan Jaya		ID	Riau Islands	3.875	108.303	0
+Harapankarya		ID	South Sulawesi	-3.989	119.644	0
+Harbiye		TR	Hatay	36.137	36.133	0
+Hard Bargain		BS	Moore’s Island	26.317	-77.567	0
+Hardt		DE	Rheinland-Pfalz	50.633	7.917	0
+Harhiraa		MN	Uvs Province	49.778	91.904	0
+Harian		ID	North Sumatra	2.556	98.662	0
+Hariang		ID	Banten	-6.630	106.293	0
+Haridimun		ID	East Nusa Tenggara	-8.492	123.001	0
+Harjamukti		ID	West Java	-7.220	108.514	0
+Harley		GB	England	52.600	-2.600	0
+Harmancık		TR	Bursa Province	39.676	29.155	0
+Harmanlı		TR	Adıyaman Province	37.838	37.744	0
+Harmod		MN	Uvs Province	50.341	91.606	0
+Harput		TR	Elazığ	38.704	39.242	0
+Harsiddhi Society, Ram Talavadi, Mission Road, Nadiad		IN	Gujarat	22.705	72.843	0
+Hartburn		GB	England	55.167	-1.850	0
+Hartford		GB	England	53.245	-2.551	0
+Harthill		GB	England	53.083	-2.750	0
+Hartswater		ZA	Northern Cape	-27.750	24.797	0
+Haruai		ID	South Kalimantan	-2.015	115.507	0
+Haruman		ID	West Java	-7.072	107.927	0
+Haruyan		ID	South Kalimantan	-2.692	115.350	0
+Hasan		AL	Durrës County	41.483	19.700	0
+Hasançelebi		TR	Malatya	38.951	37.881	0
+Hasayaz		TR	Ankara	40.241	33.328	0
+Hasbaya		LB	Nabatieh	33.398	35.685	0
+Hasbek		TR	Yozgat	39.549	35.548	0
+Haselbach		DE	Bavaria	49.004	12.692	0
+Haselbachtal		DE	Saxony	51.236	14.026	0
+Haseong		KR	Gyeonggi-do	37.720	126.631	0
+Hashaat		MN	Middle Govĭ	45.243	104.805	0
+Hasköy		TR	Ardahan	40.993	42.884	0
+Hasköy		TR	Edirne	41.641	26.859	0
+Hasköy		TR	Muş	38.682	41.679	0
+Hasköy	Haskoey	TR	Ardahan	40.993	42.884	0
+Hasköy	Haskoey	TR	Edirne	41.641	26.859	0
+Hasköy	Haskoey	TR	Muş	38.682	41.679	0
+Hassel		DE	Lower Saxony	52.803	9.203	0
+Hasselberg		DE	Schleswig-Holstein	54.717	9.983	0
+Hassi Berkane		MA	Oriental	34.839	-2.867	0
+Hat Samran		TH	Trang	7.240	99.576	0
+Hatansuudal		MN	Bayankhongor	44.546	100.828	0
+Hatavch		MN	Sühbaatar	46.167	112.950	0
+Hatfield		GB	England	53.578	-0.999	0
+Hatip		TR	Konya	37.754	32.422	0
+Hatne		UA	Kyiv Oblast	50.356	30.406	0
+Hato Culantro		PA	Ngöbe-Buglé Comarca	8.472	-81.862	0
+Hato Jobo		PA	Ngöbe-Buglé Comarca	8.410	-81.892	0
+Hato Julí		PA	Ngöbe-Buglé Comarca	8.353	-81.848	0
+Hato Pilón		PA	Ngöbe-Buglé Comarca	8.402	-81.868	0
+Hatsingimari		IN	Assam	25.710	89.901	0
+Hatteng		NO	Troms	69.271	19.959	0
+Hattfjelldal		NO	Nordland	65.597	13.988	0
+Hattian Bala		PK	Azad Kashmir	34.169	73.743	0
+Hatu Buh		CN	Xinjiang	44.411	84.307	0
+Hatunsaray		TR	Konya	37.588	32.348	0
+Hauhena		ID	East Nusa Tenggara	-10.232	123.918	0
+Haumeni		ID	East Nusa Tenggara	-9.885	124.656	0
+Haunubenak		ID	East Nusa Tenggara	-9.948	124.536	0
+Haurkuning		ID	West Java	-7.019	108.431	0
+Haurpanggung		ID	West Java	-7.206	107.905	0
+Hausen		DE	Bavaria	50.506	10.127	0
+Hausen am Bussen		DE	Baden-Wurttemberg	48.212	9.625	0
+Hausen am Tann		DE	Baden-Wurttemberg	48.198	8.836	0
+Hausen ob Verena		DE	Baden-Wurttemberg	48.054	8.725	0
+Hausisi		ID	East Nusa Tenggara	-10.236	123.826	0
+Haveli		IN	Maharashtra	18.430	73.882	0
+Havirga		MN	Sühbaatar	45.667	113.083	0
+Havtsal		MN	Uvs Province	50.100	91.667	0
+Hay		GB	Wales	52.070	-3.127	0
+Hayan Hudong		CN	Inner Mongolia	41.446	113.303	0
+Haydarlı		TR	Afyonkarahisar Province	38.260	30.386	0
+Haylaastay		MN	Sühbaatar	46.771	113.882	0
+Hayraw		IQ	Sulaymaniyah	36.127	45.283	0
+Hazar		TR	Elazığ	38.388	39.424	0
+Ha’erlong		CN	Xinjiang	38.556	76.075	0
+Hà Lam		VN	Da Nang City	15.739	108.351	0
+Hà Trung		VN	Thanh Hóa Province	20.013	105.853	0
+Hát Lót		VN	Sơn La Province	21.197	104.106	0
+Hạ Hòa		VN	Phu Tho	21.563	105.005	0
+Hải Lăng		VN	Quang Tri	16.693	107.251	0
+Hậu Lộc		VN	Thanh Hóa Province	19.914	105.886	0
+Hậu Nghĩa		VN	Tay Ninh	10.894	106.397	0
+Ḩabbān		YE	Shabwah	14.354	47.076	0
+Ḩabābah		YE	Omran	15.544	43.876	0
+Ḩabīl al Jabr		YE	Laḩij	13.604	44.986	0
+Ḩabīl ar Raydah		YE	Laḩij	13.644	44.851	0
+Ḩabūr		YE	Omran	16.051	43.707	0
+Ḩadādah		YE	Laḩij	13.175	44.275	0
+Ḩadīdah		SY	Homs	34.673	36.397	0
+Ḩajar al Mashā’ikh		YE	Muhafazat Hadramaout	16.140	47.832	0
+Ḩammām Damt		YE	Aḑ Ḑāli‘	14.090	44.670	0
+Ḩammām Wāşil		SY	Tartus	35.074	36.087	0
+Ḩammām ‘Alī		YE	Dhamār	14.664	44.148	0
+Ḩaraḑ		YE	Ḩajjah	16.410	43.059	0
+Ḩarbinafsah		SY	Hama	34.937	36.622	0
+Ḩarf al Musaytirah		SY	Latakia	35.388	36.134	0
+Ḩarrān al ‘Awāmīd		SY	Rif-dimashq	33.449	36.560	0
+Ḩarīb		YE	Ma’rib	14.932	45.504	0
+Ḩawf		YE	Al Mahrah Governorate	16.634	53.034	0
+Ḩawrah		YE	Ta‘izz	13.358	44.146	0
+Ḩawshā		JO	Mafraq	32.451	36.099	0
+Ḩaydān		YE	Şa‘dah	16.779	43.434	0
+Ḩayfān		YE	Ta‘izz	13.318	44.280	0
+Ḩays		YE	Al Hudaydah	13.932	43.483	0
+Ḩazm al ‘Udayn		YE	Ibb Governorate	14.027	44.005	0
+Ḩaşwayn		YE	Al Mahrah Governorate	15.590	52.101	0
+Ḩāfiz̧ Moghul		AF	Badakhshan	37.056	70.401	0
+Ḩāfiz̧ān		AF	Nangarhar	34.287	70.372	0
+Ḩājjīābād		IR	South Khorasan Province	33.605	59.993	0
+Ḩājī Khēl		AF	Kapisa	35.109	69.433	0
+Ḩārim		SY	Idlib	36.212	36.521	0

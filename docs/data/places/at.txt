@@ -1,0 +1,668 @@
+Addis Ababa	Atis Apapa	ET	Addis Ababa	9.025	38.747	3860
+Adana	Atana	TR	Adana	36.986	35.325	1817
+Adelaide	atileyit	AU	South Australia	-34.929	138.599	1469
+Guadalajara	Atemaxac	MX	Jalisco	20.677	-103.347	1386
+Antananarivo	atananarivo	MG	Analamanga	-18.914	47.536	1350
+Antalya	Atali	TR	Antalya	36.908	30.696	1335
+Antalya	Atalia	TR	Antalya	36.908	30.696	1335
+Antalya	Attalea	TR	Antalya	36.908	30.696	1335
+Antalya	Attaleia	TR	Antalya	36.908	30.696	1335
+Antalya	Attalia	TR	Antalya	36.908	30.696	1335
+Antalya	atali'a	TR	Antalya	36.908	30.696	1335
+Ottawa	Atava	CA	Ontario	45.411	-75.698	1017
+Ottawa	atawa	CA	Ontario	45.411	-75.698	1017
+Ottawa	atoya	CA	Ontario	45.411	-75.698	1017
+Ottawa	attava	CA	Ontario	45.411	-75.698	1017
+Ta’if	At Ta'if	SA	Mecca Region	21.270	40.416	689
+Athens		GR	Attica	37.984	23.728	664
+Athens	Ateena	GR	Attica	37.984	23.728	664
+Athens	Atehny	GR	Attica	37.984	23.728	664
+Athens	Aten	GR	Attica	37.984	23.728	664
+Athens	Atena	GR	Attica	37.984	23.728	664
+Athens	Atenai	GR	Attica	37.984	23.728	664
+Athens	Atenas	GR	Attica	37.984	23.728	664
+Athens	Atene	GR	Attica	37.984	23.728	664
+Athens	Atenes	GR	Attica	37.984	23.728	664
+Athens	Ateni	GR	Attica	37.984	23.728	664
+Athens	Ateno	GR	Attica	37.984	23.728	664
+Athens	Atenoj	GR	Attica	37.984	23.728	664
+Athens	Ateny	GR	Attica	37.984	23.728	664
+Athens	Athena	GR	Attica	37.984	23.728	664
+Athens	Athenae	GR	Attica	37.984	23.728	664
+Athens	Athenai	GR	Attica	37.984	23.728	664
+Athens	Athene	GR	Attica	37.984	23.728	664
+Athens	Athenes	GR	Attica	37.984	23.728	664
+Athens	Atheny	GR	Attica	37.984	23.728	664
+Athens	Athina	GR	Attica	37.984	23.728	664
+Athens	Athinai	GR	Attica	37.984	23.728	664
+Athens	Athinia	GR	Attica	37.984	23.728	664
+Athens	Atina	GR	Attica	37.984	23.728	664
+Athens	Atʻenkʻ	GR	Attica	37.984	23.728	664
+Athens	atene si	GR	Attica	37.984	23.728	664
+Athens	athensa	GR	Attica	37.984	23.728	664
+Athens	athyna	GR	Attica	37.984	23.728	664
+Athens	atn	GR	Attica	37.984	23.728	664
+Atlanta		US	Georgia	33.749	-84.388	511
+Atlanta	Atlantae	US	Georgia	33.749	-84.388	511
+Atlanta	Atlanto	US	Georgia	33.749	-84.388	511
+Atlanta	Atlonta	US	Georgia	33.749	-84.388	511
+Atlanta	atalanta	US	Georgia	33.749	-84.388	511
+Atlanta	ateullaenta	US	Georgia	33.749	-84.388	511
+Atlanta	ateullanta	US	Georgia	33.749	-84.388	511
+Atlanta	atoranta	US	Georgia	33.749	-84.388	511
+Atlanta	atʼlantʼa	US	Georgia	33.749	-84.388	511
+Ciudad López Mateos	Atizapan	MX	México	19.544	-99.234	489
+Ciudad López Mateos	Atizapan de Zaragoza	MX	México	19.544	-99.234	489
+Azcapotzalco	Atzapotzalco	MX	Mexico City	19.487	-99.186	415
+Azcapotzalco	Atzcapotzalco	MX	Mexico City	19.487	-99.186	415
+Antofagasta	atophagasata	CL	Antofagasta	-23.651	-70.398	401
+Antakya	ataki'a	TR	Hatay	36.207	36.157	399
+Ataşehir		TR	Istanbul	40.983	29.117	362
+Ataşehir	Atasekhijr	TR	Istanbul	40.983	29.117	362
+Ōtsu	atsw  shyga	JP	Shiga	35.000	135.867	345
+Adıyaman	Atiyaman	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	Atəeaman	TR	Adıyaman Province	37.764	38.276	291
+Atyrau		KZ	Atyrau Oblisi	47.105	51.884	291
+Atyrau	Aterau	KZ	Atyrau Oblisi	47.105	51.884	291
+Atyrau	Atirau	KZ	Atyrau Oblisi	47.105	51.884	291
+Atyrau	Atirav	KZ	Atyrau Oblisi	47.105	51.884	291
+Atyrau	Atiraw	KZ	Atyrau Oblisi	47.105	51.884	291
+Atyrau	Atorau	KZ	Atyrau Oblisi	47.105	51.884	291
+Atyrau	Aturau	KZ	Atyrau Oblisi	47.105	51.884	291
+Atyrau	Atyraou	KZ	Atyrau Oblisi	47.105	51.884	291
+Atyrau	Atyraw	KZ	Atyrau Oblisi	47.105	51.884	291
+Atyrau	Atyroo	KZ	Atyrau Oblisi	47.105	51.884	291
+Atyrau	atilau	KZ	Atyrau Oblisi	47.105	51.884	291
+Atyrau	atira'u	KZ	Atyrau Oblisi	47.105	51.884	291
+Atyrau	atyara'u	KZ	Atyrau Oblisi	47.105	51.884	291
+Atyrau	atyrayw  qzaqstan	KZ	Atyrau Oblisi	47.105	51.884	291
+Adapazarı	Atabazar	TR	Sakarya	40.781	30.403	287
+Adapazarı	Atapazar	TR	Sakarya	40.781	30.403	287
+Artux	Atush	CN	Xinjiang	39.708	76.180	285
+Artux	Atushi	CN	Xinjiang	39.708	76.180	285
+Artux	Atux	CN	Xinjiang	39.708	76.180	285
+Itagüí	atagwy	CO	Antioquia	6.185	-75.599	282
+Antsirabe	atasirabe	MG	Vakinankaratra	-19.866	47.033	261
+Thuqbah	Ath Thuqbah	SA	Eastern Province	26.260	50.205	249
+Trabzon	Atrabazandah	TR	Trabzon	41.005	39.727	244
+Athlone		ZA	Western Cape	-33.967	18.502	237
+Atani		NG	Anambra	6.013	6.748	230
+Atsugi		JP	Kanagawa	35.443	139.369	224
+Atsugi	Atsugicho	JP	Kanagawa	35.443	139.369	224
+Atsugi	Atsuki	JP	Kanagawa	35.443	139.369	224
+Atsugi	Atugi	JP	Kanagawa	35.443	139.369	224
+Atsugi	Atugi-chhi	JP	Kanagawa	35.443	139.369	224
+Atsugi	atswghy	JP	Kanagawa	35.443	139.369	224
+Atsugi	atswgy  kanagawa	JP	Kanagawa	35.443	139.369	224
+Atsiaman		GH	Greater Accra	5.698	-0.328	203
+Itami	atamy	JP	Hyōgo	34.784	135.401	198
+Banhā	Athribis	EG	Qalyubia	30.460	31.184	182
+Chattanooga	Atala'nuwa'	US	Tennessee	35.046	-85.310	181
+Oxford	Ath nan Damh	GB	England	51.752	-1.256	162
+Atibaia		BR	São Paulo	-23.117	-46.550	159
+Atibaia	Atibaja	BR	São Paulo	-23.117	-46.550	159
+Atibaia	atiba'iya	BR	São Paulo	-23.117	-46.550	159
+Huddersfield	attarcupiltu	GB	England	53.649	-1.784	149
+Acheng	atshngh	CN	Heilongjiang	45.546	126.952	145
+Attock City		PK	Punjab	33.767	72.360	142
+Attock City	Attok	PK	Punjab	33.767	72.360	142
+Antsiranana	atasiranana	MG	Diana	-12.317	49.292	137
+Athens		US	Georgia	33.961	-83.378	127
+Athens	Atens	US	Georgia	33.961	-83.378	127
+Athens	Atensas	US	Georgia	33.961	-83.378	127
+Athens	Athens i Georgia	US	Georgia	33.961	-83.378	127
+Athens	Athens-Clarke County	US	Georgia	33.961	-83.378	127
+Athens	Atina	US	Georgia	33.961	-83.378	127
+Athens	Atuns	US	Georgia	33.961	-83.378	127
+Athens	athensa	US	Georgia	33.961	-83.378	127
+Athens	athyna	US	Georgia	33.961	-83.378	127
+Athens	atn  jwrjya	US	Georgia	33.961	-83.378	127
+Athens	atynz  jwrjya	US	Georgia	33.961	-83.378	127
+Bern	atharvaveda	CH	Bern	46.948	7.447	122
+Ādilābād	atilapat	IN	Telangana	19.672	78.536	119
+Achinsk	Atchinsk	RU	Krasnoyarsk Krai	56.268	90.501	118
+Achinsk	Atjinsk	RU	Krasnoyarsk Krai	56.268	90.501	118
+Achinsk	Atschinsk	RU	Krasnoyarsk Krai	56.268	90.501	118
+Achinsk	Atsinsk	RU	Krasnoyarsk Krai	56.268	90.501	118
+Achinsk	Atsjinsk	RU	Krasnoyarsk Krai	56.268	90.501	118
+Achinsk	Atxinsk	RU	Krasnoyarsk Krai	56.268	90.501	118
+Achinsk	atshynsk	RU	Krasnoyarsk Krai	56.268	90.501	118
+Ichinoseki	atshynwsyky	JP	Iwate	38.917	141.133	114
+Atbara		SD	River Nile	17.702	33.986	112
+Atbara	Atbarah	SD	River Nile	17.702	33.986	112
+Atbara	Atbare	SD	River Nile	17.702	33.986	112
+Atbara	atobara	SD	River Nile	17.702	33.986	112
+Zwickau	atswkw	DE	Saxony	50.727	12.488	99
+Zheleznogorsk	Atomgrad	RU	Krasnoyarsk Krai	56.251	93.531	94
+Al-Tabqa	At Tabaqah	SY	Raqqa	35.838	38.548	88
+Al-Tabqa	At Tabqah	SY	Raqqa	35.838	38.548	88
+Al-Tabqa	Ath Thawrah	SY	Raqqa	35.838	38.548	88
+Atlixco		MX	Puebla	18.908	-98.436	87
+Atlixco	Atliksko	MX	Puebla	18.908	-98.436	87
+Atlixco	Atliskas	MX	Puebla	18.908	-98.436	87
+Atlixco	Atlisko	MX	Puebla	18.908	-98.436	87
+Atlixco	atlykskw	MX	Puebla	18.908	-98.436	87
+Atlixco	atorisuko	MX	Puebla	18.908	-98.436	87
+Adwa	atova	ET	Tigray	14.163	38.899	86
+Atlantis		ZA	Western Cape	-33.567	18.483	83
+Atlantis	Atlantida	ZA	Western Cape	-33.567	18.483	83
+Atlantis	atorantisu (xikepu zhou)	ZA	Western Cape	-33.567	18.483	83
+Atambua		ID	East Nusa Tenggara	-9.106	124.892	82
+Atambua	Atamboea	ID	East Nusa Tenggara	-9.106	124.892	82
+Atambua	Atamboewa	ID	East Nusa Tenggara	-9.106	124.892	82
+Athi River		KE	Machakos County	-1.456	36.978	81
+Atakpamé		TG	Plateaux	7.533	1.133	81
+Atakpamé	atakapame	TG	Plateaux	7.533	1.133	81
+Atakpamé	atakbamy	TG	Plateaux	7.533	1.133	81
+Atakpamé	atakeupame	TG	Plateaux	7.533	1.133	81
+Atakpamé	atakpamh	TG	Plateaux	7.533	1.133	81
+Atakpamé	atakpamې	TG	Plateaux	7.533	1.133	81
+Atakpamé	atakupame	TG	Plateaux	7.533	1.133	81
+Drobeta-Turnu Severin	atla drwbyta trnw	RO	Mehedinți County	44.627	22.653	80
+Iţsā	atsa	EG	Faiyum	29.238	30.789	74
+Itō	atw	JP	Shizuoka	34.967	139.083	69
+Attili		IN	Andhra Pradesh	16.700	81.600	68
+San Mateo Atenco	Atenco	MX	México	19.264	-99.529	68
+Oshkosh	Athens	US	Wisconsin	44.025	-88.543	67
+Atascocita		US	Texas	29.999	-95.177	66
+Atascocita	Ataskosita	US	Texas	29.999	-95.177	66
+Atascocita	ataskwkyta	US	Texas	29.999	-95.177	66
+Atascocita	atskwsyta	US	Texas	29.999	-95.177	66
+Atascocita	atskwsyta  tkzas	US	Texas	29.999	-95.177	66
+Attur		IN	Tamil Nadu	11.594	78.601	62
+Attur	Atur	IN	Tamil Nadu	11.594	78.601	62
+Attur	Atur-Salem	IN	Tamil Nadu	11.594	78.601	62
+Attur	attoo	IN	Tamil Nadu	11.594	78.601	62
+Attur	attura	IN	Tamil Nadu	11.594	78.601	62
+Attur	atturu	IN	Tamil Nadu	11.594	78.601	62
+Attur	attwr	IN	Tamil Nadu	11.594	78.601	62
+Attur	atuleu	IN	Tamil Nadu	11.594	78.601	62
+Attur	atura	IN	Tamil Nadu	11.594	78.601	62
+Uttaradit	atradyt	TH	Uttaradit	17.626	100.094	58
+At Tall		SY	Rif-dimashq	33.610	36.311	56
+Adilcevaz	Atilcevaz	TR	Bitlis	38.799	42.732	53
+Palm Desert	Atʼaʼ Yiltʼąąʼítah Kin	US	California	33.723	-116.377	52
+Athani		IN	Karnataka	16.726	75.064	48
+Atraulī		IN	Uttar Pradesh	28.030	78.286	48
+Atalaia		BR	Alagoas	-9.502	-36.023	47
+At Tall al Kabīr		EG	Sharqia	30.543	31.785	47
+Atarra		IN	Uttar Pradesh	25.286	80.572	46
+At Tāj		LY	Al Kufrah	24.205	23.286	46
+Attleboro		US	Massachusetts	41.945	-71.286	44
+Athiyannur		IN	Kerala	8.393	77.064	41
+Atlantic City		US	New Jersey	39.364	-74.423	39
+Aţ Ţārif		EG	New Valley	25.738	32.637	39
+Attingal		IN	Kerala	8.696	76.815	37
+Ataq		YE	Shabwah	14.538	46.832	37
+Atmakūr		IN	Andhra Pradesh	15.881	78.587	35
+Atbasar		KZ	Aqmola	51.809	68.358	35
+Atami		JP	Shizuoka	35.088	139.053	34
+Atebubu		GH	Bono East	7.755	-0.981	33
+Athis-Mons		FR	Île-de-France	48.705	2.391	31
+Atar		MR	Adrar	20.519	-13.046	31
+Atamaría		ES	Murcia	37.600	-0.807	30
+Ati		TD	Batha	13.214	18.339	30
+Atascadero		US	California	35.489	-120.671	30
+Atronie		GH	Bono	7.153	-2.405	30
+Atimonan		PH	Calabarzon	14.003	121.921	29
+Atwater		US	California	37.348	-120.609	29
+Ataşehir		TR	İzmir Province	38.489	27.061	29
+Atholi		IN	Kerala	11.389	75.760	28
+Atkarsk		RU	Saratov Oblast	51.881	45.006	28
+Aţfīḩ		EG	Giza	29.407	31.253	27
+Atotonilco el Alto		MX	Jalisco	20.551	-102.508	27
+Ath		BE	Wallonia	50.629	3.778	27
+Āt’aye		ET	Amhara	10.350	39.936	26
+‘Aţārūt		PS	West Bank	31.867	35.217	26
+Aţ Ţafīlah		JO	Tafielah	30.838	35.604	25
+Athens		US	Ohio	39.329	-82.101	25
+Athens		US	Alabama	34.802	-86.972	25
+Attendorn		DE	North Rhine-Westphalia	51.126	7.903	25
+Athlone		IE	Leinster	53.423	-7.937	23
+Atlacomulco de Fabela		MX	México	19.800	-99.874	23
+Ath Thumāmah Khamsūn		QA	Baladiyat ad Dawhah	25.220	51.553	22
+Ath Thumāmah Sab‘ah wa Arba‘ūn		QA	Baladiyat ad Dawhah	25.239	51.563	22
+Ath Thumāmah Sittah wa Arba‘ūn		QA	Baladiyat ad Dawhah	25.234	51.541	22
+Attimarappatti		IN	Tamil Nadu	8.740	78.105	22
+Atherton		GB	England	53.524	-2.494	22
+Atoyac de Álvarez		MX	Guerrero	17.207	-100.433	21
+Aţ Ţaraf		SA	Eastern Province	25.362	49.728	21
+Attibele		IN	Karnataka	12.778	77.773	21
+Atima		HN	Santa Bárbara Department	14.933	-88.490	18
+Atuntaqui		EC	Imbabura	0.328	-78.219	17
+Āthagarh		IN	Odisha	20.520	85.630	17
+Atalaya		PE	Ucayali	-10.731	-73.759	17
+Atsabe		TL	Ermera	-8.925	125.398	16
+Atalaia do Norte		BR	Amazonas	-4.367	-70.192	16
+Atwater Village		US	California	34.116	-118.256	15
+Atarfe		ES	Andalusia	37.225	-3.687	15
+Athiémé		BJ	Mono	6.581	1.670	15
+At-Bashi		KG	Naryn Region	41.170	75.801	15
+Aţ Ţurrah		JO	Irbid	32.640	35.989	15
+Attayampatti		IN	Tamil Nadu	11.533	78.054	14
+Ataléia		BR	Minas Gerais	-18.044	-41.110	14
+Athens		US	Tennessee	35.443	-84.593	14
+Ataco		CO	Tolima Department	3.591	-75.382	13
+Atlantic Beach		US	Florida	30.334	-81.399	13
+Atakent		KZ	Turkistan	40.848	68.506	13
+Athens		US	Texas	32.205	-95.856	13
+Atabey		TR	Isparta	37.951	30.639	13
+Atuncolla		PE	Puno	-15.689	-70.144	13
+Aţ Ţayyibah		JO	Irbid	32.543	35.718	13
+Atco		US	New Jersey	39.770	-74.887	12
+Athmallik		IN	Odisha	20.721	84.535	12
+Atmākūr		IN	Telangana	16.338	77.809	12
+Athner		IN	Madhya Pradesh	21.624	77.915	12
+Attūr		IN	Tamil Nadu	8.322	77.256	12
+Atraulia		IN	Uttar Pradesh	26.333	82.947	12
+Atlit		IL	Haifa	32.689	34.942	12
+Atescatempa		GT	Jutiapa	14.175	-89.742	12
+Attard		MT	Attard	35.890	14.443	11
+Atherstone		GB	England	52.575	-1.547	11
+Atru		IN	Rajasthan	24.877	76.661	11
+Atrobou		CI	Lagunes District	6.090	-4.059	11
+Attippattu		IN	Tamil Nadu	13.263	80.291	11
+Atlautla		MX	México	19.022	-98.779	11
+Atamanovka		RU	Zabaykalskiy (Transbaikal) Kray	51.929	113.644	11
+Atencingo		MX	Puebla	18.513	-98.605	11
+Atchison		US	Kansas	39.563	-95.122	11
+Attleborough		GB	England	52.518	1.016	11
+Atilio Vivacqua		BR	Espírito Santo	-20.914	-41.198	11
+Atarrabia		ES	Navarre	42.832	-1.607	10
+‘Attīl		PS	West Bank	32.369	35.072	10
+Atmore		US	Alabama	31.024	-87.494	10
+Attanūr		IN	Tamil Nadu	11.501	78.136	10
+Attleborough		GB	England	52.513	-1.455	10
+Athy		IE	Leinster	52.991	-6.980	10
+Attinguié		CI	Lagunes District	6.064	-4.548	10
+Atiquizaya		SV	Ahuachapan	13.977	-89.752	9
+Attinguié		CI	Abidjan Autonomous District	5.467	-4.185	9
+Atauro		TL	Dili Municipality	-8.267	125.601	9
+Atoka		US	Tennessee	35.441	-89.778	9
+Athelstone		AU	South Australia	-34.870	138.700	9
+Atripalda		IT	Campania	40.919	14.827	9
+Atzacan		MX	Veracruz	18.907	-97.083	9
+Atwell		AU	Western Australia	-32.143	115.865	9
+Attnang-Puchheim		AT	Upper Austria	48.008	13.717	9
+Aţ Ţarfah		QA	Baladiyat ad Dawhah	25.373	51.490	9
+Attāni		IN	Tamil Nadu	11.522	77.512	8
+Attippatti		IN	Tamil Nadu	9.494	78.127	8
+Atouguia da Baleia		PT	Leiria	39.338	-9.326	8
+Athol		US	Massachusetts	42.596	-72.227	8
+Atakent		TR	Mersin	36.401	34.058	8
+Atotonilco de Tula		MX	Hidalgo	20.007	-99.220	8
+Athus		BE	Wallonia	49.565	5.837	8
+Athhmuqam		PK	Azad Kashmir	34.589	73.913	8
+Atlatlahucan		MX	Morelos	18.936	-98.897	8
+At Tūbī		SA	Eastern Province	26.558	49.992	8
+Aterazawa		JP	Yamagata	38.384	140.212	8
+Ateli Mandi		IN	Haryana	28.101	76.260	8
+Atça		TR	Aydın	37.889	28.215	8
+Atherton		AU	Queensland	-17.269	145.475	8
+Atatürk		TR	Ağrı	39.234	42.859	7
+Atatürk	Atatuerk	TR	Ağrı	39.234	42.859	7
+Atotonilco el Grande		MX	Hidalgo	20.287	-98.669	7
+Atotonilquillo		MX	Jalisco	20.392	-103.124	7
+Atizapán		MX	México	19.250	-99.550	7
+Atherton		US	California	37.461	-122.198	7
+Atenas		CR	Alajuela Province	9.975	-84.379	7
+Åtvidaberg		SE	Östergötland	58.202	15.998	7
+Atayurt		TR	Mersin	36.384	34.022	7
+Atlantic		US	Iowa	41.404	-95.014	7
+Atkinson		US	New Hampshire	42.838	-71.147	7
+Atequiza		MX	Jalisco	20.395	-103.139	6
+Atempan		MX	Puebla	19.839	-97.459	6
+Atulayan		PH	Cagayan Valley	17.665	121.694	6
+Atakent		TR	İzmir Province	38.463	27.089	6
+Atitalaquia		MX	Hidalgo	20.060	-99.222	6
+Attadale		AU	Western Australia	-32.025	115.802	6
+Atoyatempan		MX	Puebla	18.819	-97.914	6
+Atliaca		MX	Guerrero	17.652	-99.375	6
+Atyashevo		RU	Mordoviya Republic	54.564	46.069	6
+Attalla		US	Alabama	34.022	-86.089	6
+Atri		IT	Abruzzo	42.576	13.989	6
+Atlanta		US	Texas	33.114	-94.164	6
+Atlántida		UY	Canelones	-34.772	-55.758	6
+Atemajac de Brizuela		MX	Jalisco	20.141	-103.728	5
+Atsipópoulo		GR	Crete	35.353	24.434	5
+‘Aţāābād		IR	Golestan	36.981	54.621	5
+Athíenou		CY	Larnaka	35.062	33.542	5
+Atoluca		MX	Puebla	19.855	-97.354	5
+Atkaracalar		TR	Çankırı	40.816	33.076	5
+Atameken		KZ	Zhetysu Region	44.213	80.206	5
+Atoyac		MX	Jalisco	20.009	-103.517	5
+Átány		HU	Heves County	47.616	20.362	5
+Atlasovo		RU	Kamchatka	55.606	159.643	5
+Atalánti		GR	Central Greece	38.651	22.999	5
+Atlatongo		MX	México	19.666	-98.905	5
+Atyrá		PY	Cordillera Department	-25.279	-57.173	5
+Attossè		CI	Sassandra-Marahoue	6.875	-5.868	5
+Atala		FI	Pirkanmaa	61.503	23.907	5
+Ātgāon		BD	Rangpur Division	25.772	88.503	5
+Attiégouakro		CI	Yamoussoukro	6.774	-5.114	5
+Atexcatzingo		MX	Tlaxcala	19.469	-98.147	5
+Attert		BE	Wallonia	49.750	5.786	4
+Athenry		IE	Connacht	53.296	-8.743	4
+Atessa		IT	Abruzzo	42.070	14.450	4
+Atatürk		TR	Ağrı	39.547	43.694	4
+Atatürk	Atatuerk	TR	Ağrı	39.547	43.694	4
+Atlantic Highlands		US	New Jersey	40.408	-74.034	4
+Attapeu		LA	Attapu	14.811	106.832	4
+At-Taybeh		JO	Ma’an	30.251	35.466	4
+Atlacholoaya		MX	Morelos	18.743	-99.226	4
+Atemar		RU	Mordoviya Republic	54.181	45.409	4
+Atalaia		BR	Paraná	-23.151	-52.054	4
+Atipuluhan		PH	Western Visayas	10.513	122.962	4
+Atamanskaya		RU	Krasnodar Krai	46.177	39.636	4
+Atan		NG	Ogun State	6.665	3.092	4
+Atig		RU	Sverdlovsk Oblast	56.693	59.423	4
+Atlzayanca		MX	Tlaxcala	19.431	-97.796	4
+Atatürk Mahallesi		TR	Iğdır	39.934	44.045	4
+Atatürk Mahallesi	Atatuerk Mahallesi	TR	Iğdır	39.934	44.045	4
+Atengo		MX	Hidalgo	20.173	-99.326	4
+Aţel		RO	Sibiu County	46.150	24.467	4
+Atlashevo		RU	Chuvash Republic	56.012	47.556	4
+Atongo		MX	Querétaro	20.771	-100.239	4
+Atul		IN	Gujarat	20.544	72.941	3
+Ateptsevo		RU	Moscow Oblast	55.324	36.750	3
+Atlixtac		MX	Guerrero	17.564	-98.934	3
+Atzingo (La Cumbre)		MX	Puebla	19.980	-97.969	3
+Atlacahualoya		MX	Morelos	18.541	-98.729	3
+Attwood		AU	Victoria	-37.670	144.887	3
+Atchegouakro		CI	Lacs District	7.353	-4.743	3
+Attnang		AT	Upper Austria	48.017	13.717	3
+Atokouadiokro		CI	Zanzan District	7.377	-3.099	3
+Atholville		CA	New Brunswick	47.989	-66.713	3
+Atecucario de la Constitución (Atecuario)		MX	Michoacán	20.064	-102.239	3
+Athens		US	Pennsylvania	41.957	-76.518	3
+Atalanta		BR	Santa Catarina	-27.420	-49.781	3
+Attiékoi		CI	Abidjan Autonomous District	5.536	-3.969	3
+Atotonilco		MX	Morelos	18.650	-98.831	3
+Atzitzintla		MX	Puebla	18.899	-97.324	3
+Attica		US	Indiana	40.294	-87.249	3
+Athlone		CA	Alberta	53.589	-113.549	3
+Atoka		US	Oklahoma	34.386	-96.128	3
+Atkins		US	Arkansas	35.246	-92.937	3
+Athabasca		CA	Alberta	54.717	-113.285	3
+Atella		IT	Basilicate	40.879	15.652	3
+Atawhai		NZ	Nelson Region	-41.233	173.317	3
+Atop-atop		PH	Central Visayas	11.232	123.760	3
+Atenango del Río		MX	Guerrero	18.104	-99.108	3
+Atid		RO	Harghita County	46.450	25.050	3
+Atoyac		MX	Veracruz	18.912	-96.779	3
+Atikokan		CA	Ontario	48.757	-91.624	3
+Atalaya		PA	Veraguas Province	8.044	-80.925	3
+Atitiasso		CI	Zanzan District	7.555	-2.991	3
+Atalar		TR	Gaziantep	37.175	37.022	3
+Athis-de-l'Orne		FR	Normandy	48.817	-0.500	3
+Attenkirchen		DE	Bavaria	48.505	11.760	3
+Atasta		MX	Campeche	18.619	-92.104	3
+Atrás do Cemitério		CV	São Vicente	16.872	-24.988	3
+Atlapexco		MX	Hidalgo	21.020	-98.346	2
+Attica		US	New York	42.864	-78.280	2
+Atotonilco el Bajo		MX	Jalisco	20.352	-103.675	2
+Athboy		IE	Leinster	53.623	-6.914	2
+Attalens		CH	Fribourg	46.506	6.850	2
+Atabayan		PH	Western Visayas	10.683	122.417	2
+Atapan		MX	Michoacán	19.650	-102.425	2
+Attiches		FR	Hauts-de-France	50.522	3.062	2
+Atzacoaloya		MX	Guerrero	17.546	-99.137	2
+Atsikí		GR	North Aegean	39.946	25.224	2
+‘Aţārah		PS	West Bank	32.001	35.205	2
+Atla		MX	Puebla	20.275	-98.125	2
+Athies-sous-Laon		FR	Hauts-de-France	49.574	3.684	2
+Aţ Ţaybah		PS	West Bank	32.515	35.186	2
+Athée-sur-Cher		FR	Centre-Val de Loire	47.320	0.917	2
+Attignat		FR	Auvergne-Rhône-Alpes	46.286	5.162	2
+Atokro		CI	Lacs District	7.833	-4.348	2
+Atlantis		US	Florida	26.591	-80.101	2
+Athol Park		AU	South Australia	-34.856	138.543	2
+Atok		PH	Cordillera	16.584	120.699	2
+Atlantic Mine		US	Michigan	47.097	-88.628	2
+Ateca		ES	Aragon	41.331	-1.794	2
+Atins		BR	Maranhão	-2.570	-42.742	2
+Atapaneo		MX	Michoacán	19.739	-101.116	2
+Attichy		FR	Hauts-de-France	49.411	3.049	2
+Atocha		ES	Madrid	40.403	-3.687	2
+Athíkia		GR	Peloponnese	37.817	22.929	2
+Atzalan		MX	Veracruz	19.789	-97.242	2
+Athens		US	Illinois	39.961	-89.724	2
+Atworth		GB	England	51.392	-2.193	2
+Atlantic Beach		US	New York	40.589	-73.729	2
+Ataköy		TR	Samsun	41.175	36.669	2
+Ataköy	Atakoey	TR	Samsun	41.175	36.669	2
+Attainville		FR	Île-de-France	49.058	2.345	2
+Atocha		BO	Potosí Department	-20.935	-66.221	2
+Atburgazı		TR	Aydın	37.636	27.246	2
+Atagay		RU	Irkutsk Oblast	55.103	99.388	2
+Atkins		US	Iowa	41.997	-91.862	2
+At’idzt’a		GE	Abkhazia	43.222	40.362	2
+Attenhoven		BE	Flanders	50.766	5.093	2
+Atenas de San Cristóbal		HN	Atlántida Department	15.683	-87.317	2
+Atenxoxola		MX	Guerrero	17.488	-99.143	2
+Atuona		PF	Marquesas Islands	-9.803	-139.042	2
+Attigliano		IT	Umbria	42.515	12.295	2
+Atalaia		PT	Portalegre	39.456	-7.873	2
+Atlı		TR	Mardin	37.191	40.144	2
+Atlamajac		MX	Guerrero	17.555	-98.547	2
+Áthyra		GR	Central Macedonia	40.826	22.593	2
+Atting		DE	Bavaria	48.894	12.488	2
+Atkár		HU	Heves County	47.721	19.891	2
+Atonalisco		MX	Nayarit	21.665	-104.839	2
+Attenweiler		DE	Baden-Wurttemberg	48.133	9.700	2
+Atmalı		TR	Adıyaman Province	37.708	37.982	2
+Atlanta		US	Illinois	40.259	-89.233	2
+Atalaya		ES	Madrid	40.464	-3.665	2
+Athens		US	New York	42.260	-73.810	2
+Atengo		MX	Jalisco	20.275	-104.238	2
+Aţintiş		RO	Mureș County	46.433	24.100	2
+Atolinga		MX	Zacatecas	21.807	-103.465	2
+Atalar		TR	Mersin	36.850	34.850	2
+Atur		FR	New Aquitaine	45.141	0.747	2
+Atzendorf		DE	Saxony-Anhalt	51.920	11.599	2
+Atti		IN	Punjab	31.087	75.810	2
+Attobro		CI	Comoé District	7.040	-3.381	2
+Aţrab		IR	Māzandarān	36.714	53.323	2
+Atlequizayan		MX	Puebla	20.012	-97.624	2
+Atenguillo		MX	Jalisco	20.415	-104.493	2
+Attinghausen		CH	Uri	46.863	8.630	2
+Atalpan		MX	Puebla	19.844	-97.560	2
+Ataun		ES	Basque Country	43.006	-2.177	2
+Atlantic Beach		US	North Carolina	34.699	-76.740	2
+Attawapiskat		CA	Ontario	52.928	-82.417	2
+Atecax		MX	Puebla	19.699	-97.367	1
+Aţ Ţaybah		PS	West Bank	31.954	35.300	1
+Attoutou		CI	Lagunes District	5.221	-4.572	1
+Atina Inferiore		IT	Lazio	41.627	13.793	1
+Atacheo de Regalado		MX	Michoacán	20.062	-102.187	1
+Atglen		US	Pennsylvania	39.949	-75.974	1
+Aticama		MX	Nayarit	21.484	-105.197	1
+Atotonilco		MX	Michoacán	19.941	-100.223	1
+Attiswil		CH	Bern	47.247	7.614	1
+Atzalán		MX	Puebla	19.825	-97.444	1
+Atlıhisar		TR	Afyonkarahisar Province	38.449	30.584	1
+Attenhofen		DE	Bavaria	48.651	11.848	1
+Atzeneta d'Albaida		ES	Valencia	38.833	-0.500	1
+Aţ Ţīrah		PS	West Bank	31.870	35.127	1
+At Taḩāluf		YE	Muhafazat Hadramaout	15.938	48.786	1
+‘Atsmon Segev		IL	Northern District	32.866	35.252	1
+Atolina		BY	Minsk	53.782	27.435	1
+Atkinson		US	Nebraska	42.531	-98.978	1
+Atlamajalcingo del Río		MX	Guerrero	17.527	-98.656	1
+Attigny		FR	Grand Est	49.478	4.578	1
+Atacco		MX	Jalisco	19.927	-103.743	1
+Atzara		IT	Sardinia	39.992	9.076	1
+Atwood		US	Illinois	39.799	-88.462	1
+Atwood		US	Kansas	39.807	-101.042	1
+Athgarvan		IE	Leinster	53.152	-6.782	1
+Atkins		US	Virginia	36.867	-81.423	1
+Athena		US	Oregon	45.812	-118.491	1
+Atwater		US	Minnesota	45.139	-94.778	1
+Atzala		MX	Puebla	18.546	-98.553	1
+Ataeymir		TR	Aydın	37.705	28.772	1
+Athens		US	Wisconsin	45.033	-90.074	1
+Atakrou		CI	Zanzan District	7.216	-3.084	1
+Atlahuilco		MX	Veracruz	18.697	-97.092	1
+Atena Lucana		IT	Campania	40.455	15.556	1
+Atoka		US	New Mexico	32.770	-104.389	1
+Attenrode		BE	Flanders	50.878	4.924	1
+Ataköy		TR	Aydın	37.740	28.698	1
+Ataköy	Atakoey	TR	Aydın	37.740	28.698	1
+Atatürk		TR	Düzce	40.964	31.452	1
+Atatürk	Atatuerk	TR	Düzce	40.964	31.452	1
+Atenguillo		MX	México	19.564	-98.876	1
+Attien Kouassikro		CI	Lacs District	7.099	-4.872	1
+Attimis		IT	Friuli Venezia Giulia	46.190	13.311	1
+Athens		US	Michigan	42.089	-85.235	1
+Atokoum		CI	Zanzan District	7.497	-2.943	1
+Attanou		CI	Lacs District	6.968	-4.304	1
+Attica		US	Michigan	43.030	-83.166	1
+Atmanai		UA	Zaporizhzhia	46.376	35.182	1
+Athens		CA	Ontario	44.633	-75.949	1
+Atlixtac		MX	Guerrero	18.202	-99.676	1
+Atexcal		MX	Puebla	18.400	-97.735	1
+Athens		US	West Virginia	37.422	-81.016	1
+Athies		FR	Hauts-de-France	50.302	2.838	1
+Atkinson		US	Illinois	41.421	-90.015	1
+Atlamajalcingo del Monte		MX	Guerrero	17.311	-98.604	1
+Atlixtac		MX	Guerrero	17.644	-99.631	1
+Ataliva Roca		AR	La Pampa	-37.031	-64.284	1
+Atacocha		PE	Pasco	-10.573	-76.215	1
+Atwood		US	Tennessee	35.973	-88.678	1
+Atlantongo		MX	Puebla	20.265	-98.119	1
+Atopixco		MX	Hidalgo	20.602	-98.608	1
+Atzala		MX	Guerrero	18.515	-99.661	1
+Attala		HU	Somogy County	46.378	18.064	1
+Atrani		IT	Campania	40.636	14.609	1
+Atlamaxátl		MX	San Luis Potosí	21.311	-98.825	1
+Atina		IT	Lazio	41.620	13.799	1
+Attenschwiller		FR	Grand Est	47.567	7.463	1
+Athens		US	Maine	44.923	-69.673	1
+Attica		US	Ohio	41.065	-82.888	1
+Atrixco		MX	Guerrero	16.634	-98.935	1
+Atlantic		US	Virginia	37.901	-75.508	1
+Atequexquitla		MX	Puebla	20.265	-97.892	1
+Atatürk		TR	Kars Province	40.623	43.112	1
+Atatürk	Atatuerk	TR	Kars Province	40.623	43.112	1
+Atlaxco		MX	Puebla	19.187	-97.090	1
+Atlanta		US	Michigan	45.005	-84.144	1
+Atotonilco		MX	Nayarit	22.388	-105.483	1
+Atlas		US	Pennsylvania	40.800	-76.428	1
+Ataquines		ES	Castille and León	41.182	-4.803	1
+Atengo		MX	Hidalgo	20.488	-99.722	1
+Atongo de Abajo		MX	Nuevo León	25.359	-99.986	1
+Atenquique		MX	Jalisco	19.530	-103.440	1
+Atimabo		CI	Lacs District	7.744	-3.841	1
+Atioyan		MX	Puebla	19.780	-97.469	1
+Athis		FR	Grand Est	49.016	4.128	1
+Atoukoukouakoukro		CI	Lacs District	6.809	-4.435	1
+Attekro		CI	Lacs District	7.166	-4.803	1
+Atwater		US	Ohio	41.024	-81.163	1
+Attre		BE	Wallonia	50.607	3.839	1
+Athol		US	New York	43.493	-73.843	1
+Atlanta		US	Indiana	40.215	-86.026	1
+Atlanca		MX	Veracruz	18.699	-97.056	1
+Atakent		TR	Adıyaman Province	37.600	38.200	1
+Atatlahuaca		MX	Oaxaca	17.535	-96.829	1
+Atehuetzin		MX	Puebla	20.013	-97.254	1
+Athée		FR	Bourgogne-Franche-Comté	47.230	5.373	1
+Attin		FR	Hauts-de-France	50.487	1.746	1
+Atton		FR	Grand Est	48.891	6.089	1
+Atlajque		MX	San Luis Potosí	21.214	-98.804	1
+Atetetla		MX	Guerrero	18.327	-99.374	1
+Athol		US	Idaho	47.948	-116.708	1
+Atzenbrugg		AT	Lower Austria	48.291	15.906	1
+Atexacapa		MX	Puebla	18.516	-96.971	1
+Atik		TR	Hatay	36.510	36.220	1
+Atempa		MX	Hidalgo	20.883	-98.490	1
+Atara		GE	Abkhazia	42.872	41.270	1
+Athies		FR	Hauts-de-France	49.854	2.983	1
+Atonihio		CI	Goh-Djiboua	6.089	-6.010	1
+Atrokro		CI	Vallée du Bandama District	7.588	-4.816	1
+Atalaya		MX	Coahuila	25.654	-103.261	1
+Ataram		CI	Zanzan District	7.937	-3.007	1
+Atempa		MX	Veracruz	20.756	-98.416	1
+Athesans-Étroitefontaine		FR	Bourgogne-Franche-Comté	47.600	6.517	1
+Atzcala		MX	Guerrero	17.977	-99.663	1
+Ataky		UA	Chernivtsi	48.542	26.482	1
+Atzelgift		DE	Rheinland-Pfalz	50.700	7.833	1
+Atexcalco		MX	Veracruz	18.714	-97.183	1
+Atahualpa		PE	Loreto	-4.846	-77.482	1
+Atecoxco		MX	Hidalgo	20.508	-98.588	1
+Atissa		CI	Vallée du Bandama District	8.311	-4.442	1
+Atotonilco		MX	Sonora	27.307	-110.174	1
+Atlapa Chico		MX	Veracruz	19.679	-97.019	1
+Átil		MX	Sonora	30.844	-111.584	1
+Ateleta		IT	Abruzzo	41.854	14.198	1
+Atayurdu		TR	Hatay	36.181	36.280	1
+Atzing		AT	Salzburg	47.357	12.800	1
+Attica		US	Kansas	37.241	-98.227	1
+Atla (Tecuautitlán Atla)		MX	México	19.749	-98.689	1
+Ataköy		TR	Ankara	39.274	32.518	1
+Ataköy	Atakoey	TR	Ankara	39.274	32.518	1
+Ath Thawrah		YE	Muhafazat Hadramaout	15.945	48.792	1
+Atchin		CI	Lacs District	7.054	-5.016	1
+Atotonilco		MX	Puebla	19.999	-98.133	1
+Atotonilco		MX	San Luis Potosí	21.993	-100.442	1
+Attunga		AU	New South Wales	-30.930	150.847	1
+Atexcac		MX	Puebla	19.813	-97.924	1
+Athenree		NZ	Bay of Plenty	-37.467	175.917	1
+Atalpa		MX	Puebla	19.854	-97.504	1
+Atka		RU	Magadan Oblast	60.834	151.790	1
+Atlalco		MX	Hidalgo	20.819	-98.286	1
+Atlantic		US	North Carolina	34.885	-76.340	1
+Atopoltitlán		MX	Puebla	18.267	-98.296	1
+Ath Thaghrah		PS	West Bank	32.330	35.390	1
+Atlizacuapan		MX	Veracruz	18.466	-96.762	1
+Atabakan		TR	Ağrı	39.558	43.969	1
+Atotonilco		MX	Zacatecas	23.287	-103.770	1
+Atafu Village		TK	Atafu	-8.542	-172.516	1
+Attienkonankro		CI	Vallée du Bandama District	7.594	-5.157	1
+Attignat-Oncin		FR	Auvergne-Rhône-Alpes	45.508	5.777	1
+Atzumpa		MX	México	18.769	-99.937	1
+Ateritz		DE	Saxony-Anhalt	51.739	12.632	1
+Athée		FR	Pays de la Loire	47.887	-0.951	1
+Atalco		MX	Hidalgo	21.091	-98.442	1
+Ateopa		MX	Veracruz	19.115	-97.106	1
+Atlangatepec		MX	Tlaxcala	19.532	-98.209	0
+Atzbach		AT	Upper Austria	48.084	13.703	0
+Attendorf		AT	Styria	47.004	15.339	0
+Atienza		ES	Castille-La Mancha	41.197	-2.871	0
+Attenhausen		DE	Rheinland-Pfalz	50.292	7.876	0
+Attersee		AT	Upper Austria	47.916	13.540	0
+Atarjea		MX	Guanajuato	21.267	-99.720	0
+Atalaya		ES	Extremadura	38.333	-6.467	0
+Atapuerca		ES	Castille and León	42.378	-3.508	0
+Atico		PE	Arequipa	-16.209	-73.622	0
+Atea		ES	Aragon	41.161	-1.555	0
+Atajate		ES	Andalusia	36.640	-5.246	0
+Atiquipa		PE	Arequipa	-15.796	-74.364	0
+Atalaya del Cañavate		ES	Castille-La Mancha	39.519	-2.252	0
+Atzesberg		AT	Upper Austria	48.540	13.869	0
+At Samat		TH	Roi Et	15.843	103.878	0
+At Tamāni‘ah		SY	Idlib	35.458	36.748	0
+At Tawāhī		YE	Aden	12.785	44.980	0
+At Tibnī		SY	Deir ez-Zor	35.612	39.818	0
+At Turbah		YE	Ta‘izz	13.213	44.124	0
+At Tuḩaytā’		YE	Al Hudaydah	14.184	43.226	0
+Atacames		EC	Esmeraldas	0.869	-79.848	0
+Atahualpa		EC	Tungurahua Province	-1.218	-78.611	0
+Atan		NG	Ogun State	6.895	4.007	0
+Atanzón		ES	Castille-La Mancha	40.667	-2.997	0
+Atap		ID	North Kalimantan	3.857	117.047	0
+Atarodangkedang		ID	East Nusa Tenggara	-8.199	123.745	0
+Atarodangwautu		ID	East Nusa Tenggara	-8.184	123.759	0
+Ataura		PE	Junin	-11.801	-75.440	0
+Atawolo		ID	East Nusa Tenggara	-8.513	123.523	0
+Atawutung		ID	East Nusa Tenggara	-8.243	123.495	0
+Atbasar		KZ	Aqmola	51.800	68.333	0
+Atengmelang		ID	East Nusa Tenggara	-8.226	124.671	0
+Athmuqam		PK	Azad Kashmir	34.572	73.897	0
+Atwick		GB	England	53.940	-0.189	0
+Atyashevo		RU	Mordoviya Republic	54.590	46.125	0
+Atyur’yevo		RU	Mordoviya Republic	54.321	43.337	0
+Atóme		AO	Kwanza Sul	-11.748	14.498	0
+Aţ Ţalḩ		YE	Shabwah	15.156	47.399	0
+Aţ Ţawāḩīn		SY	Tartus	35.128	36.214	0
+Aţ Ţawīlah		YE	Al Mahwit Governorate	15.494	43.748	0
+Aţ Ţārmīyah		IQ	Baghdad	33.674	44.396	0

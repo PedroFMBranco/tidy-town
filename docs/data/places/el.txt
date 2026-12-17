@@ -1,0 +1,2903 @@
+Cairo	El Caire	EG	Cairo	30.063	31.250	9607
+Cairo	El Cairo	EG	Cairo	30.063	31.250	9607
+Cairo	El Kahira	EG	Cairo	30.063	31.250	9607
+Cairo	El Kahirah	EG	Cairo	30.063	31.250	9607
+Cairo	El-Qahira	EG	Cairo	30.063	31.250	9607
+Alexandria	El Iskandariya	EG	Alexandria	31.202	29.916	5264
+Alexandria	elekjhandriya	EG	Alexandria	31.202	29.916	5264
+Cape Town	El Cabo	ZA	Western Cape	-33.926	18.423	4773
+Giza	El Gizeh	EG	Giza	30.009	31.209	4367
+Giza	El-Giza	EG	Giza	30.009	31.209	4367
+Los Angeles	El Pueblo del Rio de Nuestra Senora	US	California	34.052	-118.244	3821
+Los Angeles	el-ei	US	California	34.052	-118.244	3821
+Algiers	Əlcəzair	DZ	Algiers	36.732	3.087	2364
+Lubumbashi	Elisabethville	CD	Haut-Katanga	-11.661	27.479	2222
+Lubumbashi	Elizabethstad	CD	Haut-Katanga	-11.661	27.479	2222
+Lubumbashi	Elizabethville	CD	Haut-Katanga	-11.661	27.479	2222
+Ciudad Juárez	El Paso del Norte	MX	Chihuahua	31.720	-106.461	1512
+Madinah	El Medina	SA	Medina Region	24.469	39.614	1300
+Callao	El Callao	PE	Callao	-12.052	-77.135	1226
+Prayagraj	elahabada	IN	Uttar Pradesh	25.445	81.843	1073
+Jerusalem	El Kuds	IL	Jerusalem	31.769	35.216	972
+Jerusalem	El Quds esh Sherif	IL	Jerusalem	31.769	35.216	972
+El Alto		BO	La Paz Department	-16.504	-68.161	885
+Al Ain City	El Ain	AE	Abu Dhabi	24.192	55.761	847
+Al Ain City	El-Ajn	AE	Abu Dhabi	24.192	55.761	847
+Al Ain City	ela ena	AE	Abu Dhabi	24.192	55.761	847
+Hermosillo	eleumosiyo	MX	Sonora	29.089	-110.967	812
+Erzurum	eleujulum	TR	Erzurum	39.909	41.277	768
+Al Ḩudaydah	El Hudeyda	YE	Al Hudaydah	14.798	42.955	735
+Al Ḩudaydah	El-Hodeidah	YE	Al Hudaydah	14.798	42.955	735
+Al Ḩudaydah	Elhudayda	YE	Al Hudaydah	14.798	42.955	735
+Latakia	El Ladhaqiye	SY	Latakia	35.531	35.791	709
+Latakia	El Ladhiqiya	SY	Latakia	35.531	35.791	709
+Latakia	Əl-Laziqiyyə	SY	Latakia	35.531	35.791	709
+Suez	El Seweis	EG	Suez	29.974	32.526	700
+Suez	El Suweis	EG	Suez	29.974	32.526	700
+Suez	El-Qulzum	EG	Suez	29.974	32.526	700
+El Paso		US	Texas	31.759	-106.487	679
+El Paso	El Pasas	US	Texas	31.759	-106.487	679
+El Paso	Elpaso	US	Texas	31.759	-106.487	679
+El Paso	ela peso	US	Texas	31.759	-106.487	679
+El Paso	ela pyaso	US	Texas	31.759	-106.487	679
+El Paso	elpaeso	US	Texas	31.759	-106.487	679
+Madīnat an Naşr	El Nasr City	EG	Cairo	30.067	31.300	668
+Helsinki	Elsin'ki	FI	Uusimaa	60.170	24.935	659
+Helsinki	Elsinki	FI	Uusimaa	60.170	24.935	659
+Helsinki	Elzinki	FI	Uusimaa	60.170	24.935	659
+Helsinki	elcinki	FI	Uusimaa	60.170	24.935	659
+Al Aḩmadī	El Ahmedi	KW	Al Aḩmadī	29.077	48.084	637
+Al Aḩmadī	Əl-Ahmadi	KW	Al Aḩmadī	29.077	48.084	637
+Al Aḩmadī	Əl-Akhmadi	KW	Al Aḩmadī	29.077	48.084	637
+Al Mansurah	El Mansura	EG	Dakahlia	31.036	31.381	622
+Al Mansurah	El-Masura	EG	Dakahlia	31.036	31.381	622
+Mukalla	El'-Mukalla	YE	Muhafazat Hadramaout	14.542	49.124	595
+Al Maḩallah al Kubrá	El Mahalla	EG	Gharbia	30.971	31.167	593
+Al Maḩallah al Kubrá	El Mahalla el Kubra	EG	Gharbia	30.971	31.167	593
+Al Maḩallah al Kubrá	El Mehalla el Kubra	EG	Gharbia	30.971	31.167	593
+Erode	elodeu	IN	Tamil Nadu	11.343	77.727	522
+Al Fayyum	El Faiyum	EG	Faiyum	29.310	30.842	519
+Al Fayyum	El-Fayum	EG	Faiyum	29.310	30.842	519
+Al Khuşūş	El-Khusus	EG	Qalyubia	30.153	31.315	489
+Eldoret		KE	Uasin Gishu County	0.520	35.270	476
+Eldoret	Eldoretas	KE	Uasin Gishu County	0.520	35.270	476
+Eldoret	eldoleteu	KE	Uasin Gishu County	0.520	35.270	476
+Colorado Springs	El Paso	US	Colorado	38.834	-104.821	457
+Al Hillah	El-Hille	IQ	Babil	32.464	44.420	456
+Batman	Eleh	TR	Batman	37.887	41.132	452
+Batman	Elih	TR	Batman	37.887	41.132	452
+Elazığ		TR	Elazığ	38.674	39.223	443
+Elazığ	Elazii	TR	Elazığ	38.674	39.223	443
+Elazığ	Elaziz	TR	Elazığ	38.674	39.223	443
+Elazığ	Elaztig	TR	Elazığ	38.674	39.223	443
+Elazığ	Elazug	TR	Elazığ	38.674	39.223	443
+Elazığ	Eleziz	TR	Elazığ	38.674	39.223	443
+Elazığ	Eliazihas	TR	Elazığ	38.674	39.223	443
+Elazığ	Eljazg	TR	Elazığ	38.674	39.223	443
+Elazığ	Eljazig	TR	Elazığ	38.674	39.223	443
+Elazığ	elajiga	TR	Elazığ	38.674	39.223	443
+Elazığ	elaziga	TR	Elazığ	38.674	39.223	443
+Elazığ	elazighi	TR	Elazığ	38.674	39.223	443
+Elazığ	ellaji	TR	Elazığ	38.674	39.223	443
+Sandakan	Elopura	MY	Sabah	5.840	118.118	439
+Ismailia	El Ismalia	EG	Ismailia	30.604	32.272	429
+Al Kharj	El-Harc	SA	Riyadh Region	24.155	47.335	425
+Al Ḩasakah	El Haseke	SY	Al-Hasakah	36.502	40.748	422
+Luxor	El Aqsur	EG	Luxor	25.699	32.642	422
+Luxor	El Kusur	EG	Luxor	25.699	32.642	422
+Luxor	El Qusur	EG	Luxor	25.699	32.642	422
+Luxor	El Uqsor	EG	Luxor	25.699	32.642	422
+Luxor	El-Aksur	EG	Luxor	25.699	32.642	422
+Luxor	El-Uksur	EG	Luxor	25.699	32.642	422
+El Obeid		SD	North Kordofan	13.184	30.217	393
+El Obeid	El Ubeiyad	SD	North Kordofan	13.184	30.217	393
+El Obeid	ela obe'ida	SD	North Kordofan	13.184	30.217	393
+El Obeid	ela obeda	SD	North Kordofan	13.184	30.217	393
+Heliopolis	Eliopoli	EG	Cairo	30.109	31.379	387
+Al Qadarif	El Gedaref	SD	Al Qaḑārif	14.035	35.383	364
+Al Qadarif	El Kadarif	SD	Al Qaḑārif	14.035	35.383	364
+Al Qadarif	El-Gadarif	SD	Al Qaḑārif	14.035	35.383	364
+Bilbao	El Bocho	ES	Basque Country	43.263	-2.925	347
+Blida	El Bouleida	DZ	Blida	36.470	2.828	332
+Ganja	Elisavetpol	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	Elizavetpol	AZ	Gǝncǝ	40.682	46.361	331
+Al ‘Amārah	El'-Amara	IQ	Maysan	31.836	47.145	323
+Eloy Alfaro		EC	Guayas	-2.169	-79.840	316
+Al-Kut	El'-Kut	IQ	Wasit	32.513	45.818	315
+Al-Kut	Əl-Kuet	IQ	Wasit	32.513	45.818	315
+Al Hufūf	El'-Khufuf	SA	Eastern Province	25.365	49.588	293
+Minya	El Minia	EG	Minya	28.092	30.758	284
+Minya	El-Minya	EG	Minya	28.092	30.758	284
+El Daein		SD	Eastern Darfur	11.462	26.126	265
+El Daein	ela daina	SD	Eastern Darfur	11.462	26.126	265
+El Daein	ela de'ina	SD	Eastern Darfur	11.462	26.126	265
+El Fasher		SD	Northern Darfur	13.628	25.349	253
+El Fasher	El'-Fashir	SD	Northern Darfur	13.628	25.349	253
+El Fasher	ela phasara	SD	Northern Darfur	13.628	25.349	253
+El Fasher	ela phasera	SD	Northern Darfur	13.628	25.349	253
+El Fasher	Əl-Fasər	SD	Northern Darfur	13.628	25.349	253
+Al ‘Āshir min Ramaḑān	El Asher	EG	Sharqia	30.296	31.746	246
+Al ‘Āshir min Ramaḑān	El'-Ashir-min-Ramadan	EG	Sharqia	30.296	31.746	246
+Al ‘Āshir min Ramaḑān	Élʹ-Aşïr-mïn-Ramadan	EG	Sharqia	30.296	31.746	246
+Al Jubayl	El-Cuebeyl	SA	Eastern Province	27.017	49.623	237
+Al Jubayl	El-Cübeyl	SA	Eastern Province	27.017	49.623	237
+Elche		ES	Valencia	38.262	-0.701	235
+Elche	El'che	ES	Valencia	38.262	-0.701	235
+Elche	Elce	ES	Valencia	38.262	-0.701	235
+Elche	Elig	ES	Valencia	38.262	-0.701	235
+Elche	Elx	ES	Valencia	38.262	-0.701	235
+El Tigre		VE	Anzoátegui	8.889	-64.253	222
+El Tigre	eltigeule	VE	Anzoátegui	8.889	-64.253	222
+Kropyvnytskyi	Elisavet	UA	Kirovohrad	48.508	32.266	220
+Kropyvnytskyi	Elisavetgrad	UA	Kirovohrad	48.508	32.266	220
+Kropyvnytskyi	Elizabethgrad	UA	Kirovohrad	48.508	32.266	220
+Kropyvnytskyi	Elizavetgrad	UA	Kirovohrad	48.508	32.266	220
+Erfurt	eleupuleuteu	DE	Thuringia	50.977	11.035	219
+Eluru		IN	Andhra Pradesh	16.713	81.104	218
+Eluru	Ellore	IN	Andhra Pradesh	16.713	81.104	218
+Eluru	Elourou	IN	Andhra Pradesh	16.713	81.104	218
+Eluru	Eluras	IN	Andhra Pradesh	16.713	81.104	218
+Eluru	elura	IN	Andhra Pradesh	16.713	81.104	218
+El Jadida		MA	Casablanca-Settat	33.257	-8.509	213
+El Jadida	El-Yadida	MA	Casablanca-Settat	33.257	-8.509	213
+El Jadida	ela jadida	MA	Casablanca-Settat	33.257	-8.509	213
+El Jadida	eljadida	MA	Casablanca-Settat	33.257	-8.509	213
+Hurghada	El-Ghardaqa	EG	Red Sea	27.257	33.813	207
+Al Khums	El Choms	LY	Al Marqab	32.649	14.262	202
+Al Khums	El Hums	LY	Al Marqab	32.649	14.262	202
+Al Khums	El Xums	LY	Al Marqab	32.649	14.262	202
+Al Khums	el-khumsi	LY	Al Marqab	32.649	14.262	202
+Al Khums	Əl-Khums	LY	Al Marqab	32.649	14.262	202
+El Dibir		SO	Bari	11.767	51.217	200
+Arīsh	El Aris	EG	North Sinai	31.132	33.798	199
+Arīsh	El Arish	EG	North Sinai	31.132	33.798	199
+Arīsh	El-Arich	EG	North Sinai	31.132	33.798	199
+Arīsh	el-arishi	EG	North Sinai	31.132	33.798	199
+Laayoune	El Aaiun	EH		27.142	-13.188	196
+Laayoune	El Aium	EH		27.142	-13.188	196
+Laayoune	El Aiun	EH		27.142	-13.188	196
+Laayoune	El Ajun	EH		27.142	-13.188	196
+Laayoune	El Ayun	EH		27.142	-13.188	196
+El Oued		DZ	El Oued	33.356	6.863	187
+El Oued	El Qued	DZ	El Oued	33.356	6.863	187
+El Oued	ela oyeda	DZ	El Oued	33.356	6.863	187
+Zawiya	El-Hara	LY	Az Zawiyah	32.752	12.728	186
+Le Havre	El Havre	FR	Normandy	49.493	0.108	186
+Al Qāmishlī	El Qamishliye	SY	Al-Hasakah	37.052	41.231	184
+Chlef	El Asnam	DZ	Chlef	36.165	1.335	179
+Yopal	El Yopal	CO	Casanare Department	5.336	-72.394	168
+Elk Grove		US	California	38.409	-121.372	167
+Elk Grove	Elk Grouv	US	California	38.409	-121.372	167
+Elk Grove	Elkgrove	US	California	38.409	-121.372	167
+Elk Grove	elka grobha	US	California	38.409	-121.372	167
+Elk Grove	elkeugeulobeu	US	California	38.409	-121.372	167
+Ashkelon	El Majdal	IL	Southern District	31.669	34.571	167
+Ashkelon	El Medjdel	IL	Southern District	31.669	34.571	167
+Khobar	El Huber	SA	Eastern Province	26.279	50.208	166
+Khobar	El'-Khubar	SA	Eastern Province	26.279	50.208	166
+Piraeus	El Pireo	GR	Attica	37.942	23.646	164
+Piraeus	El Pireu	GR	Attica	37.942	23.646	164
+Al-Junaynah	El DZunajna	SD	Western Darfur	13.453	22.447	163
+Al-Junaynah	El Geneina	SD	Western Darfur	13.453	22.447	163
+El Vigía		VE	Mérida	8.614	-71.657	162
+Al Maţarīyah	El Mataria	EG	Dakahlia	31.183	32.031	162
+Al Maţarīyah	El-Matariya	EG	Dakahlia	31.183	32.031	162
+Hebron	El Halil	PS	West Bank	31.529	35.094	160
+Hebron	El Khalil	PS	West Bank	31.529	35.094	160
+Hebron	El Khulil	PS	West Bank	31.529	35.094	160
+Hebron	Əl Xəlil	PS	West Bank	31.529	35.094	160
+El Achir		DZ	Bordj Bou Arréridj	36.064	4.627	158
+Ar Ramthā	El Remteh	JO	Irbid	32.559	36.008	156
+Al Ḩawāmidīyah	El Hawamdeya	EG	Giza	29.900	31.250	155
+Al Ḩawāmidīyah	El-Hawamdiya	EG	Giza	29.900	31.250	155
+Erzincan	eleujinjan	TR	Erzincan	39.739	39.490	151
+Sabha	El-Gedid	LY	Sabha District	27.038	14.428	149
+El Limón		VE	Aragua	10.306	-67.632	148
+El Limón	El Limonas	VE	Aragua	10.306	-67.632	148
+El Limón	el-limoni	VE	Aragua	10.306	-67.632	148
+El Eulma		DZ	Sétif	36.153	5.690	145
+Elektrostal’		RU	Moscow Oblast	55.786	38.457	144
+Elektrostal’	Elektrostalj	RU	Moscow Oblast	55.786	38.457	144
+Īlām	Elam	IR	Ilam Province	33.637	46.423	141
+Al’met’yevsk	Əlmət	RU	Tatarstan Republic	54.904	52.318	140
+Al-'Ubūr	El Ubour	EG	Qalyubia	30.229	31.481	139
+Ksar El Kebir	El Ksar El Kbir	MA	Tanger-Tetouan-Al Hoceima	35.000	-5.904	138
+Ksar El Kebir	El Ksar El Kebir	MA	Tanger-Tetouan-Al Hoceima	35.000	-5.904	138
+Hampton	Elizabeth City	US	Virginia	37.030	-76.345	137
+Larache	El Aaraich	MA	Tanger-Tetouan-Al Hoceima	35.193	-6.156	137
+Larache	El Araish	MA	Tanger-Tetouan-Al Hoceima	35.193	-6.156	137
+El Geneina Fort		SD	Western Darfur	13.475	22.457	134
+Al Bāb	El Bab	SY	Aleppo	36.371	37.516	131
+Al Ajaylat	El Agelat	LY	An Nuqat al Khams	32.757	12.376	131
+Al Ajaylat	El Ajelat	LY	An Nuqat al Khams	32.757	12.376	131
+Al Bayḑā’	El Beida	LY	Al Jabal al Akhdar	32.763	21.755	129
+Al Bayḑā’	El Beyda	LY	Al Jabal al Akhdar	32.763	21.755	129
+Al Bayḑā’	Əl-Bajda	LY	Al Jabal al Akhdar	32.763	21.755	129
+Elizabeth		US	New Jersey	40.664	-74.211	129
+Elizabeth	Elizabetas	US	New Jersey	40.664	-74.211	129
+Elizabeth	Elizabeth Town	US	New Jersey	40.664	-74.211	129
+Elizabeth	Elizabeth Towne	US	New Jersey	40.664	-74.211	129
+Elizabeth	Elizabethtown	US	New Jersey	40.664	-74.211	129
+Elizabeth	Elizabets Towne	US	New Jersey	40.664	-74.211	129
+Elizabeth	ellijabeseu	US	New Jersey	40.664	-74.211	129
+Al Manāqil	El Managil	SD	Al Jazirah	14.246	32.989	128
+Al Manāqil	El Manaqil	SD	Al Jazirah	14.246	32.989	128
+Elbląg		PL	Warmia-Masuria	54.152	19.409	128
+Elbląg	El'bleng	PL	Warmia-Masuria	54.152	19.409	128
+Elbląg	El'blong	PL	Warmia-Masuria	54.152	19.409	128
+Elbląg	Elbing	PL	Warmia-Masuria	54.152	19.409	128
+Elbląg	Elbinga	PL	Warmia-Masuria	54.152	19.409	128
+Elbląg	Elbingas	PL	Warmia-Masuria	54.152	19.409	128
+Elbląg	Elbl'ong	PL	Warmia-Masuria	54.152	19.409	128
+Elbląg	Elblong	PL	Warmia-Masuria	54.152	19.409	128
+Elbląg	Elblonga	PL	Warmia-Masuria	54.152	19.409	128
+Elbląg	Elmplon'nk	PL	Warmia-Masuria	54.152	19.409	128
+Elbląg	Elwing	PL	Warmia-Masuria	54.152	19.409	128
+Elbląg	elbeullongkeu	PL	Warmia-Masuria	54.152	19.409	128
+Al Manzalah	El-Manzala	EG	Dakahlia	31.158	31.936	127
+Al Jadīd	El-Gedid	LY	Sabha District	27.050	14.400	126
+As Sinbillāwayn	El-Simbillawein	EG	Dakahlia	30.883	31.463	124
+Az Zubayr	El Zubair	IQ	Basra	30.392	47.702	123
+El Mourouj		TN	Ben Arous Governorate	36.714	10.210	121
+Fujairah	El'-Fudzhajra	AE	Fujairah	25.116	56.341	119
+El Monte		US	California	34.069	-118.028	117
+El Monte	El Monti	US	California	34.069	-118.028	117
+El Monte	Elmonte	US	California	34.069	-118.028	117
+El Monte	el mante	US	California	34.069	-118.028	117
+El Monte	ela mante	US	California	34.069	-118.028	117
+El Monte	ela monte	US	California	34.069	-118.028	117
+Yelahanka	Elakhanka	IN	Karnataka	13.101	77.596	116
+Yelets	Elec	RU	Lipetsk Oblast	52.614	38.509	116
+Yelets	Elecum	RU	Lipetsk Oblast	52.614	38.509	116
+Yelets	Elet	RU	Lipetsk Oblast	52.614	38.509	116
+Aryanah	El Ariana	TN	Ariana Governorate	36.860	10.193	114
+Punta Cardón	El Cardon	VE	Falcón	11.658	-70.215	114
+Elmhurst		US	New York	40.736	-73.878	113
+Elmhurst	Elmcherst	US	New York	40.736	-73.878	113
+Al Fashn	El Fashn	EG	Beni Suweif	28.823	30.899	113
+Achalpur	Ellichpur	IN	Maharashtra	21.257	77.510	112
+Elgin		US	Illinois	42.037	-88.281	112
+Elgin	Elcin	US	Illinois	42.037	-88.281	112
+Elgin	Eldzhin	US	Illinois	42.037	-88.281	112
+Elgin	Eldzin	US	Illinois	42.037	-88.281	112
+Elgin	Eldzinas	US	Illinois	42.037	-88.281	112
+Elgin	Elgina	US	Illinois	42.037	-88.281	112
+Elgin	Eltzin	US	Illinois	42.037	-88.281	112
+Elgin	elajina	US	Illinois	42.037	-88.281	112
+Elgin	elkin	US	Illinois	42.037	-88.281	112
+An Nuhūd	Elnihood	SD	West Kordofan	12.700	28.433	108
+Hadera	El Khudeira	IL	Haifa	32.442	34.904	108
+Elista		RU	Kalmykiya Republic	46.308	44.255	107
+Elista	Eliszta	RU	Kalmykiya Republic	46.308	44.255	107
+Elista	Elst	RU	Kalmykiya Republic	46.308	44.255	107
+Elista	elisata	RU	Kalmykiya Republic	46.308	44.255	107
+El Kelaa des Srarhna		MA	Marrakesh-Safi	32.051	-7.411	104
+El Kelaa des Srarhna	El Kelaa Des Srarkhna	MA	Marrakesh-Safi	32.051	-7.411	104
+El Kelaa des Srarhna	El Kelaa des Sraghna	MA	Marrakesh-Safi	32.051	-7.411	104
+El Kelaa des Srarhna	El Kelaa des Srharna	MA	Marrakesh-Safi	32.051	-7.411	104
+El Cajon		US	California	32.795	-116.963	104
+El Cajon	El Kagion	US	California	32.795	-116.963	104
+El Cajon	El Kakhon	US	California	32.795	-116.963	104
+El Cajon	Elcajon	US	California	32.795	-116.963	104
+El Cajon	Elkachona	US	California	32.795	-116.963	104
+El Cajon	Elkahona	US	California	32.795	-116.963	104
+El Cajon	el kajon	US	California	32.795	-116.963	104
+El Cajon	ela kajana	US	California	32.795	-116.963	104
+El Cajon	ela kayom	US	California	32.795	-116.963	104
+El Cajon	ela kyayom	US	California	32.795	-116.963	104
+El Cajon	elkahon	US	California	32.795	-116.963	104
+Erlangen	eleullang-gen	DE	Bavaria	49.591	11.008	103
+Al Jumayl	El-Gemil	LY	An Nuqat al Khams	32.853	12.061	102
+Albany	elbani	US	New York	42.653	-73.756	101
+Elbasan		AL	Elbasan County	41.111	20.082	101
+Elbasan	Elbasani	AL	Elbasan County	41.111	20.082	101
+Elbasan	Elbassan	AL	Elbasan County	41.111	20.082	101
+Elbasan	elabasana	AL	Elbasan County	41.111	20.082	101
+El Progreso		HN	Yoro Department	15.400	-87.800	101
+El Progreso	El Progress	HN	Yoro Department	15.400	-87.800	101
+Al Jammālīyah	El-Gamaliya	EG	Dakahlia	31.181	31.865	100
+Al Qūşīyah	El Qusiya	EG	Asyut	27.440	30.817	100
+Al Qaţīf	El Katif	SA	Eastern Province	26.565	50.009	98
+Allen	elana	US	Texas	33.103	-96.671	98
+Aïn Oussera	El Oussera	DZ	Djelfa	35.451	2.906	98
+Erdenet	eleudeneteu	MN	Orhon	49.033	104.083	98
+Ciudad Río Bravo	El Ebano	MX	Tamaulipas	25.985	-98.090	96
+Al Qurayn	El Qurein and Tawahin el Heisamiya	EG	Sharqia	30.616	31.735	95
+Al Qurayn	El-Qurein	EG	Sharqia	30.616	31.735	95
+Al Qurayn	El-Qurein wa Tawahir	EG	Sharqia	30.616	31.735	95
+Monastir	El Menstir	TN	Monastir Governorate	35.778	10.826	93
+La Marsa	El Marsa	TN	Tunis Governorate	36.878	10.325	93
+El Shorouk		EG	Cairo	30.138	31.616	92
+Al Minshāh	El Manshah	EG	Sohag	26.477	31.804	91
+Al Badrashayn	El Badrashein	EG	Giza	29.850	31.267	91
+Al Badrashayn	El-Badrshein	EG	Giza	29.850	31.267	91
+El Khroub		DZ	Constantine	36.263	6.694	90
+El Khroub	El-Kroub	DZ	Constantine	36.263	6.694	90
+Wajir	El Sadi	KE	Wajir County	1.747	40.057	90
+Talavera de la Reina	Elbora	ES	Castille-La Mancha	39.963	-4.831	89
+Al Bahah	El Baha	SA	Al Bahah Region	20.013	41.468	88
+El Puerto de Santa María		ES	Andalusia	36.594	-6.233	88
+El Puerto de Santa María	El'-Puerto-de-Santa-Marija	ES	Andalusia	36.594	-6.233	88
+El Puerto de Santa María	elpueleutodesantamalia	ES	Andalusia	36.594	-6.233	88
+Le Kram	El Kram	TN	Tunis Governorate	36.836	10.316	88
+Arecibo	El Arecibo	PR	Arecibo	18.472	-66.716	88
+Ad Douiem	El Dweim	SD	White Nile	14.001	32.312	87
+Ixelles	Elsene	BE	Brussels Capital	50.833	4.367	87
+Al Farwānīyah	El Farvaniye	KW	Al Farwaniyah	29.277	47.959	87
+Al Farwānīyah	Əl-Farvaniya	KW	Al Farwaniyah	29.277	47.959	87
+Al Farwānīyah	Əl-Farvaniə	KW	Al Farwaniyah	29.277	47.959	87
+El Bayadh		DZ	El Bayadh	33.683	1.019	86
+El Bayadh	ela bayadha	DZ	El Bayadh	33.683	1.019	86
+Alhambra	el'hambra	US	California	34.095	-118.127	86
+Al Marj	El Marj	LY	Al Marj	32.493	20.829	85
+Al Marj	El Merj	LY	Al Marj	32.493	20.829	85
+Al Marj	Əl-Marzh	LY	Al Marj	32.493	20.829	85
+Essaouira	el-suvaira	MA	Marrakesh-Safi	31.512	-9.770	85
+Ciudad Mante	El Mante	MX	Tamaulipas	22.743	-98.972	85
+El Ejido		ES	Andalusia	36.776	-2.815	85
+El Ejido	El Edzido	ES	Andalusia	36.776	-2.815	85
+El Ejido	El'-Ekhido	ES	Andalusia	36.776	-2.815	85
+Al-Manākh	El-Manakh	EG	Port Said	31.268	32.285	85
+Al Qanāţir al Khayrīyah	El-Qanatir el-Khairiya	EG	Qalyubia	30.193	31.137	84
+Al Khārjah	El Kharga	EG	New Valley	25.451	30.547	83
+Al Khārjah	El-Charge	EG	New Valley	25.451	30.547	83
+San José de Guanipa	El Tigrito	VE	Anzoátegui	8.887	-64.165	83
+Lake Forest	El Toro	US	California	33.647	-117.689	82
+Lake Forest	Eltoro	US	California	33.647	-117.689	82
+Ar Rass	El Russ	SA	Al-Qassim Region	25.869	43.497	82
+Al Khānkah	El-Khanka	EG	Qalyubia	30.210	31.368	82
+Al Khānkah	El-Khankah	EG	Qalyubia	30.210	31.368	82
+Khemis Miliana	El Khemis	DZ	Aïn Defla	36.261	2.220	81
+Khemis Miliana	El Khemis Miliana	DZ	Aïn Defla	36.261	2.220	81
+Elbistan		TR	Kahramanmaraş	38.206	37.198	80
+Elbistan	Elpistan	TR	Kahramanmaraş	38.206	37.198	80
+Alahabad	Elah Abad	PK	Punjab	30.877	74.055	80
+El Cafetal		VE	Miranda	10.465	-66.830	80
+Ītāy al Bārūd	El Barud	EG	Beheira	30.887	30.667	78
+La Louvière	El Lovire	BE	Wallonia	50.487	4.188	77
+Electronic City Phase I		IN	Karnataka	12.855	77.663	76
+Ash Shuhadā’	El Shohada	EG	Monufia	30.597	30.899	76
+Ash Shuhadā’	El-Shuhada	EG	Monufia	30.597	30.899	76
+El Tocuyo		VE	Lara	9.787	-69.793	75
+El Tocuyo	El'-Tokujo	VE	Lara	9.787	-69.793	75
+Al Qā’im	El Kaim	IQ	Anbar	34.393	40.989	74
+Al Qā’im	El Qa'im	IQ	Anbar	34.393	40.989	74
+Al Qā’im	El'-Kajm	IQ	Anbar	34.393	40.989	74
+Al Qā’im	Əl-Kəym	IQ	Anbar	34.393	40.989	74
+Msalātah	El-Gusbat	LY	Al Marqab	32.583	14.036	74
+Al Buraymī	Əl-Burajmi	OM	Al Buraimi	24.251	55.793	74
+Yelabuga	Elabuga	RU	Tatarstan Republic	55.762	52.044	73
+El Pueblito		MX	Querétaro	20.540	-100.441	71
+Al Ghanāyim	El-Ghanayim Qibli	EG	Asyut	26.875	31.330	71
+Al Qanāyāt	El-Qanayat	EG	Sharqia	30.619	31.462	71
+Cherry Hill	Ellisburg	US	New Jersey	39.935	-75.031	70
+Şirvan	Əli Bayramlı	AZ	Shirvan	39.938	48.929	70
+Ad Dilinjāt	El-Dilingat	EG	Beheira	30.828	30.536	69
+Al Balyanā	El Balyana	EG	Sohag	26.236	32.004	68
+Portland	Elbow	US	Maine	43.657	-70.259	67
+Ferrol	El Ferrol	ES	Galicia	43.485	-8.233	67
+Liberdade	Eleftheria	BR	São Paulo	-23.563	-46.632	66
+Ellicott City		US	Maryland	39.267	-76.798	66
+Ellicott City	Elikot Siti	US	Maryland	39.267	-76.798	66
+Ellicott City	Ellicott Mills	US	Maryland	39.267	-76.798	66
+Ellicott City	Ellicotts Lower Mills	US	Maryland	39.267	-76.798	66
+Ellicott City	Ellicotts Mills	US	Maryland	39.267	-76.798	66
+Ellicott City	Ellikott Siti	US	Maryland	39.267	-76.798	66
+Ellesmere Port Town		GB	England	53.279	-2.901	65
+Ellesmere Port Town	Elsmir Port	GB	England	53.279	-2.901	65
+Afula	El 'Affule	IL	Northern District	32.609	35.289	64
+El Mgarsa		TN	Medenine Governorate	33.817	10.992	64
+El Prat de Llobregat		ES	Catalonia	41.328	2.095	63
+Al Bājūr	El Baqur	EG	Monufia	30.430	31.037	63
+Al Bājūr	El-Bagur	EG	Monufia	30.430	31.037	63
+Érd	eleudeu	HU	Pest County	47.395	18.914	62
+Erzsébetváros	Elisabethstadt	HU	Budapest	47.502	19.072	62
+Lake Elsinore	Elsinore	US	California	33.668	-117.327	62
+Oroqen Zizhiqi	Elunchun Zizhiqi	CN	Inner Mongolia	50.567	123.717	62
+Aş Şaff	El-Saff	EG	Giza	29.565	31.281	62
+Mdiq	El Medik	MA	Tanger-Tetouan-Al Hoceima	35.683	-5.329	61
+Mdiq	El Rincon	MA	Tanger-Tetouan-Al Hoceima	35.683	-5.329	61
+Stupino	Elektrovoz	RU	Moscow Oblast	54.897	38.068	61
+El Wak		KE	Mandera County	2.809	40.929	61
+Al Burj	El-Burg	EG	Kafr el-Sheikh	31.582	30.981	60
+Umm el Faḥm	El Fahm	IL	Haifa	32.518	35.154	60
+Great Falls	Electric City	US	Montana	47.500	-111.301	60
+El Palomar		AR	Buenos Aires	-34.618	-58.602	59
+Al Ḩāmūl	El-Hamul	EG	Kafr el-Sheikh	31.311	31.148	58
+Larbaâ	El-Arba	DZ	Blida	36.565	3.154	58
+Al Wāsiţah	El Wasta	EG	Faiyum	29.338	31.206	58
+El Hatillo		VE	Miranda	10.424	-66.826	58
+El Hatillo	El Hatillo Municipality	VE	Miranda	10.424	-66.826	58
+El Hatillo	el-atiyo si	VE	Miranda	10.424	-66.826	58
+El Menia		DZ	El Menia	30.576	2.884	57
+El Menia	El Golea	DZ	El Menia	30.576	2.884	57
+El Menia	El Meniaa	DZ	El Menia	30.576	2.884	57
+El Menia	ElMeniaa	DZ	El Menia	30.576	2.884	57
+El Menia	ela meniya	DZ	El Menia	30.576	2.884	57
+Mafraq	El-Fedein	JO	Mafraq	32.343	36.208	57
+Espinal	El Espinal	CO	Tolima Department	4.149	-74.884	56
+Al Badārī	El Badari	EG	Asyut	26.993	31.416	56
+Eilat	Elat	IL	Southern District	29.558	34.948	56
+Eilat	Elata	IL	Southern District	29.558	34.948	56
+Eilat	Elatas	IL	Southern District	29.558	34.948	56
+Eilat	Elath	IL	Southern District	29.558	34.948	56
+San Rafael	El Mojan	VE	Zulia	10.962	-71.730	56
+Ełk		PL	Warmia-Masuria	53.828	22.365	56
+Ełk	Elka	PL	Warmia-Masuria	53.828	22.365	56
+Elda		ES	Valencia	38.478	-0.792	55
+Elda	El'da	ES	Valencia	38.478	-0.792	55
+Jelgava	Elgava	LV	Jelgava	56.650	23.713	55
+El Banco		CO	Magdalena Department	9.001	-73.976	55
+Eldorado		AR	Misiones	-26.405	-54.618	54
+Eldorado	eladorado	AR	Misiones	-26.405	-54.618	54
+As Sāḩil	El Sahil	EG	Asyut	27.063	31.344	54
+Al Ibrāhīmīyah	El-Ibrahimiya	EG	Sharqia	30.719	31.563	54
+Elyria		US	Ohio	41.368	-82.108	54
+Elyria	Elirija	US	Ohio	41.368	-82.108	54
+Al Marāghah	El Maragha	EG	Sohag	26.700	31.605	54
+El Kef		TN	Kef Governorate	36.174	8.705	54
+El Kef	ela kepha	TN	Kef Governorate	36.174	8.705	54
+Évora	Elbora	PT	Évora	38.566	-7.904	54
+El Viejo		NI	Chinandega Department	12.663	-87.167	54
+Ar Rastan	El Rastane	SY	Homs	34.927	36.732	53
+Tarhuna	El-Buerat	LY	Al Marqab	32.435	13.633	52
+Tarhuna	El-Ubberat	LY	Al Marqab	32.435	13.633	52
+Al ‘Azīzīyah	El Azizia	LY	Al Jafarah	32.532	13.018	52
+Al ‘Azīzīyah	El Aziziye	LY	Al Jafarah	32.532	13.018	52
+Al ‘Azīzīyah	Əl-Azizija	LY	Al Jafarah	32.532	13.018	52
+Elkhart		US	Indiana	41.682	-85.977	52
+Elkhart	Elkgart	US	Indiana	41.682	-85.977	52
+Elkhart	Elkkhart	US	Indiana	41.682	-85.977	52
+Elkhart	elkharta	US	Indiana	41.682	-85.977	52
+El Nido		PH	Mimaropa	11.186	119.396	51
+El Nido	El Nido Bacuit	PH	Mimaropa	11.186	119.396	51
+El Nido	elnido	PH	Mimaropa	11.186	119.396	51
+El Bagre		CO	Antioquia	7.603	-74.810	51
+El‘ad		IL	Central District	32.051	34.957	51
+Al Ḩusaynīyah	El Huseiniya	EG	Sharqia	30.862	31.918	51
+Abovyan	Elar	AM	Kotayk	40.272	44.633	51
+Abovyan	Eliar	AM	Kotayk	40.272	44.633	51
+Abovyan	Ellar	AM	Kotayk	40.272	44.633	51
+Abovyan	Ellər	AM	Kotayk	40.272	44.633	51
+El Negrito		HN	Yoro Department	15.317	-87.700	51
+Aliso Viejo	eliso bhiyo	US	California	33.565	-117.727	50
+Ghazieh	El Ghaziye	LB	South Governorate	33.517	35.369	50
+Ghazieh	El Rhaziye	LB	South Governorate	33.517	35.369	50
+Eltham		GB	England	51.451	0.052	49
+El Empalme		EC	Guayas	-1.045	-79.638	49
+Elmshorn		DE	Schleswig-Holstein	53.749	9.662	49
+El Carmen de Bolívar		CO	Bolívar	9.717	-75.120	48
+El Hamma		TN	Gabès Governorate	33.892	9.796	47
+Elmhurst		US	Illinois	41.899	-87.940	46
+El Milia		DZ	Jijel	36.755	6.272	46
+El Aïoun		MA	Oriental	34.583	-2.506	46
+el Raval		ES	Catalonia	41.380	2.169	46
+Elmina		MY	Selangor	3.185	101.525	45
+El Centro		US	California	32.792	-115.563	44
+El Ain		TN	Sfax Governorate	34.800	10.783	43
+El Dorado Hills		US	California	38.686	-121.082	42
+Eldorado do Sul		BR	Rio Grande do Sul	-30.084	-51.616	42
+El Hadjira		DZ	Ouargla	32.613	5.513	40
+El Abiodh Sidi Cheikh		DZ	El Bayadh	32.893	0.548	39
+El Meghaïer		DZ	El Mghair	33.951	5.922	39
+El Hajeb		MA	Fes-Meknes	33.688	-5.371	39
+El Cerrito		CO	Valle del Cauca Department	3.685	-76.312	38
+el Camp de l'Arpa del Clot		ES	Catalonia	41.412	2.182	38
+El-Tor		EG	South Sinai	28.242	33.622	38
+Ellenabad		IN	Haryana	29.453	74.661	38
+Elixku		CN	Xinjiang	38.709	77.371	37
+el Guinardó		ES	Catalonia	41.419	2.174	36
+El Vendrell		ES	Catalonia	41.217	1.533	36
+El Kala		DZ	El Tarf	36.896	8.443	35
+El Affroun		DZ	Blida	36.470	2.625	35
+Elmina		GH	Central	5.085	-1.351	34
+el Camp d'en Grassot i Gràcia Nova		ES	Catalonia	41.406	2.165	34
+el Poblenou		ES	Catalonia	41.404	2.204	34
+Elampalloor		IN	Kerala	8.956	76.674	34
+Eldorado dos Carajás		BR	Pará	-6.104	-49.355	34
+El Mirage		US	Arizona	33.613	-112.325	34
+Elayavur		IN	Kerala	11.889	75.412	34
+El Ksar		TN	Gafsa	34.399	8.804	34
+El Attaf		DZ	Aïn Defla	36.224	1.672	33
+Elk Grove Village		US	Illinois	42.004	-87.970	33
+Elmont		US	New York	40.701	-73.713	33
+El Arrouch		DZ	Skikda	36.653	6.836	33
+El Aouinet		DZ	Tébessa	35.867	7.887	33
+El Triunfo		EC	Guayas	-1.933	-79.967	32
+el hed		DZ	Béjaïa	36.650	4.774	32
+El Sombrero		VE	Guárico	9.386	-67.058	32
+Elūr		IN	Kerala	10.067	76.283	31
+El Carmel		ES	Catalonia	41.418	2.159	31
+Élancourt		FR	Île-de-France	48.784	1.955	31
+Eldersburg		US	Maryland	39.404	-76.950	31
+El Rosario		HN	Comayagua Department	14.579	-87.727	30
+El Idrissia		DZ	Djelfa	34.445	2.527	30
+Elizabethtown		US	Kentucky	37.694	-85.859	30
+el Putxet i el Farró		ES	Catalonia	41.407	2.144	29
+El Marsa		EH		27.096	-13.416	29
+El Charco		CO	Nariño	2.481	-78.110	29
+El Copey		CO	Cesar Department	10.150	-73.961	29
+Elburgon		KE	Nakuru County	-0.300	35.809	28
+Elmira		US	New York	42.090	-76.808	28
+El Campello		ES	Valencia	38.429	-0.398	28
+Elorza		VE	Apure	7.061	-69.498	28
+El Dabaa		EG	Matruh	31.028	28.445	28
+El Viso		ES	Madrid	40.446	-3.684	27
+Elamanchili		IN	Andhra Pradesh	17.549	82.857	27
+El Abadia		DZ	Aïn Defla	36.270	1.686	27
+Elefthério - Kordelió		GR	Central Macedonia	40.664	22.897	27
+Elamkunnapuzha		IN	Kerala	10.027	76.222	27
+el Clot		ES	Catalonia	41.410	2.191	27
+El Monte		CL	Santiago Metropolitan	-33.680	-70.985	26
+El Amria		DZ	Aïn Témouchent	35.524	-1.016	26
+Elói Mendes		BR	Minas Gerais	-21.610	-45.565	26
+El Hadjar		DZ	Annaba	36.804	7.737	26
+El Kseur		DZ	Béjaïa	36.679	4.856	26
+El Zulia		CO	Norte de Santander Department	7.932	-72.601	26
+Ellendale		US	Tennessee	35.231	-89.826	26
+el Baix Guinardó		ES	Catalonia	41.412	2.168	26
+Elmadağ		TR	Ankara	39.921	33.231	25
+El Fahs		TN	Zaghouan Governorate	36.374	9.907	25
+Elgin		GB	Scotland	57.649	-3.318	25
+Ellwangen		DE	Baden-Wurttemberg	48.962	10.132	25
+Elefsína		GR	Attica	38.041	23.543	25
+Elmwood Park		US	Illinois	41.921	-87.809	25
+Ellenbrook		AU	Western Australia	-31.767	115.969	25
+El Salto		MX	Durango	23.778	-105.360	24
+Elk River		US	Minnesota	45.304	-93.567	24
+Elubo		GH	Western	5.285	-2.767	24
+El Cerrito		US	California	37.916	-122.312	24
+Eloise		US	Florida	27.995	-81.738	23
+El Palmar		ES	Murcia	37.939	-1.161	23
+El Masnou		ES	Catalonia	41.480	2.319	23
+el Besòs i el Maresme		ES	Catalonia	41.413	2.217	23
+El Bahay		ET	Somali	6.347	45.478	23
+El ’Ayoûn		MR	Assaba	15.558	-11.180	23
+El Calafate		AR	Santa Cruz	-50.341	-72.277	23
+El Gara		MA	Casablanca-Settat	33.277	-7.232	23
+El Salto		MX	Jalisco	20.333	-104.500	23
+El Hermel		LB	Baalbek-Hermel Governorate	34.394	36.385	22
+Elsdorf		DE	North Rhine-Westphalia	50.937	6.568	22
+Elburg		NL	Gelderland	52.447	5.843	22
+El Ksiba		MA	Beni Mellal-Khenifra	32.573	-6.019	22
+El Mansouria		MA	Casablanca-Settat	33.746	-7.302	22
+El Salto		MX	Jalisco	20.519	-103.182	22
+El Jem		TN	Mahdia Governorate	35.300	10.717	22
+Eldama Ravine		KE	Baringo	0.052	35.727	21
+El Bolsón		AR	Rio Negro	-41.961	-71.533	21
+El Grullo		MX	Jalisco	19.807	-104.216	21
+Elektrogorsk		RU	Moscow Oblast	55.884	38.786	21
+Elele		NG	Rivers State	5.101	6.814	21
+Ely		GB	England	52.400	0.262	21
+El Estor		GT	Izabal Department	15.532	-89.331	20
+Elst		NL	Gelderland	51.919	5.842	20
+Elko		US	Nevada	40.832	-115.763	20
+Elmwood Park		US	New Jersey	40.904	-74.118	20
+El Pedregal		PE	Arequipa	-16.363	-72.192	20
+Elektrougli		RU	Moscow Oblast	55.724	38.209	20
+El Soberbio		AR	Misiones	-27.297	-54.198	20
+El Arahal		ES	Andalusia	37.263	-5.545	20
+El Malah		DZ	Aïn Témouchent	35.391	-1.092	19
+El Retén		CO	Magdalena Department	10.611	-74.268	19
+El Dividive		VE	Trujillo	9.475	-70.735	19
+El Viso del Alcor		ES	Andalusia	37.391	-5.720	19
+El Bauga		SD	River Nile	18.262	33.908	19
+El Goloso		ES	Madrid	40.553	-3.700	19
+Ellensburg		US	Washington	46.997	-120.548	19
+Eltham		AU	Victoria	-37.733	145.150	19
+El Paraíso		HN	El Paraíso Department	13.867	-86.550	19
+El Pao		VE	Cojedes	9.639	-68.129	19
+El Reno		US	Oklahoma	35.532	-97.955	19
+El Alia		TN	Bizerte Governorate	37.169	10.035	18
+El Dorado		US	Arkansas	33.208	-92.666	18
+El Chorrillo		PA	Panamá	8.950	-79.547	18
+El Astillero		ES	Cantabria	43.401	-3.821	18
+Elizabeth City		US	North Carolina	36.295	-76.251	18
+El Doncello		CO	Caquetá	1.678	-75.285	18
+Elias Fausto		BR	São Paulo	-23.043	-47.374	18
+El Carmen de Chucurí		CO	Santander Department	6.697	-73.511	18
+El Asintal		GT	Retalhuleu	14.596	-91.727	17
+Elbeuf		FR	Normandy	49.287	1.003	17
+Elmschenhagen		DE	Schleswig-Holstein	54.289	10.190	17
+Eloy		US	Arizona	32.756	-111.555	17
+El Segundo		US	California	33.919	-118.416	17
+Elmwood		US	Pennsylvania	39.918	-75.228	17
+El Quisco		CL	Valparaiso	-33.398	-71.694	17
+Eltville		DE	Hesse	50.029	8.118	17
+El Harhoura		MA	Rabat-Salé-Kénitra	33.945	-6.931	17
+Ellinikó		GR	Attica	37.890	23.744	17
+Elmalı		TR	Antalya	36.736	29.918	17
+El Crucero		NI	Managua Department	11.990	-86.310	16
+Ellakkudi		IN	Tamil Nadu	10.806	78.750	16
+Elandakuttai		IN	Tamil Nadu	11.406	77.775	16
+El Dorado		VE	Bolívar	6.716	-61.637	16
+El Grao		ES	Valencia	39.974	0.013	16
+El Rosario		MX	Sinaloa	22.990	-105.854	16
+El Camino Real		US	California	33.697	-117.777	16
+El Escorial		ES	Madrid	40.583	-4.128	16
+Elkton		US	Maryland	39.607	-75.833	16
+Elumalai		IN	Tamil Nadu	9.865	77.699	16
+El Tejar		GT	Chimaltenango	14.647	-90.791	16
+Elland		GB	England	53.685	-1.839	16
+Elkridge		US	Maryland	39.213	-76.714	16
+el Turó de la Peira		ES	Catalonia	41.432	2.169	16
+El Torno		BO	Santa Cruz Department	-18.000	-63.387	16
+Elghabra		MR	Assaba	16.647	-12.671	15
+El Palmar		GT	Quetzaltenango	14.651	-91.578	15
+Elwood		AU	Victoria	-37.882	144.982	15
+El Gouna		EG	Red Sea	27.394	33.678	15
+el Parc i la Llacuna del Poblenou		ES	Catalonia	41.399	2.190	15
+El Maknassi		TN	Sidi Bouzid Governorate	34.604	9.608	15
+Ellington		US	Connecticut	41.904	-72.470	15
+El Rosario		MX	Sinaloa	24.256	-107.183	15
+El Llano		MX	Hidalgo	20.057	-99.318	15
+Elk Plain		US	Washington	47.053	-122.398	14
+el Congrés i els Indians		ES	Catalonia	41.425	2.181	14
+El Guetar		TN	Gafsa	34.336	8.950	14
+Elfers		US	Florida	28.217	-82.722	14
+El Menzel		MA	Fes-Meknes	33.838	-4.545	14
+Elizabethton		US	Tennessee	36.349	-82.211	14
+Elesbão Veloso		BR	Piauí	-6.202	-42.140	14
+Elektrėnai		LT	Vilnius	54.785	24.663	14
+El Guerdane		MA	Souss-Massa	30.378	-9.020	13
+El Tarf		DZ	El Tarf	36.767	8.314	13
+Eldorado		MX	Sinaloa	24.324	-107.367	13
+El Carril		AR	Salta	-25.072	-65.493	13
+Eldorado		BR	São Paulo	-24.520	-48.108	13
+El Playón		CO	Santander Department	7.471	-73.203	13
+El Dorado		US	Kansas	37.817	-96.862	13
+Elavalli		IN	Kerala	10.566	76.091	13
+El Colorado		AR	Formosa	-26.309	-59.372	13
+el Bon Pastor		ES	Catalonia	41.437	2.202	13
+Elk City		US	Oklahoma	35.412	-99.404	13
+El Sobrante		US	California	37.977	-122.295	13
+El Fuerte		MX	Sinaloa	26.417	-108.618	13
+Elliot Lake		CA	Ontario	46.383	-82.633	13
+Elverum		NO	Innlandet	60.882	11.562	12
+El Tambo		CO	Nariño	1.408	-77.392	12
+El Carmen		CL	Biobio	-36.291	-72.037	12
+El Carmen		CL	Ñuble	-36.898	-72.026	12
+Eldas		KE	Wajir County	2.492	39.567	12
+El Quetzal		GT	San Marcos	14.769	-91.818	12
+Elandacheri		IN	Tamil Nadu	13.190	80.271	12
+El Bordo		CO	Cauca Department	2.117	-76.982	12
+Elanora		AU	Queensland	-28.136	153.449	12
+Elm Park		GB	England	51.543	0.195	12
+El Carmen		CO	Norte de Santander Department	8.511	-73.448	12
+El Coco		PA	Panamá Oeste Province	8.877	-79.808	12
+El Sauce		NI	León Department	12.887	-86.539	12
+El Rosario		MX	Oaxaca	17.043	-96.692	12
+El Arenal		MX	Jalisco	20.776	-103.694	12
+El Campo		US	Texas	29.197	-96.270	12
+Elizabethtown		US	Pennsylvania	40.153	-76.603	12
+Eldorado		BR	Mato Grosso do Sul	-23.787	-54.284	11
+El Matama		SD	River Nile	16.709	33.356	11
+El Retorno		CO	Guaviare Department	2.330	-72.628	11
+Elgoibar		ES	Basque Country	43.216	-2.413	11
+Elwood		US	New York	40.845	-73.335	11
+El Tejar		MX	Veracruz	19.075	-96.161	11
+El Empalme		PA	Bocas del Toro Province	9.415	-82.522	11
+Elsternwick		AU	Victoria	-37.886	145.002	11
+El Trébol		AR	Santa Fe	-32.199	-61.702	11
+El Parral		MX	Chiapas	16.371	-93.004	11
+Elmira		CA	Ontario	43.600	-80.550	11
+El Baúl		VE	Cojedes	8.962	-68.295	11
+Eltingville		US	New York	40.545	-74.166	11
+El Naranjo		MX	San Luis Potosí	22.526	-99.330	11
+Elhovo		BG	Yambol	42.167	26.567	10
+El Colomo		MX	Colima	19.060	-104.257	10
+El Quebrachal		AR	Salta	-25.283	-64.067	10
+El’ban		RU	Khabarovsk	50.095	136.501	10
+El Ouatia		MA	Guelmim-Oued Noun	28.496	-11.333	10
+Ellon		GB	Scotland	57.364	-2.073	10
+El Casar		ES	Extremadura	38.531	-5.925	10
+Elon		US	North Carolina	36.103	-79.507	10
+Elvas		PT	Portalegre	38.882	-7.163	10
+Elkhorn		US	Wisconsin	42.673	-88.545	10
+Elivāla		IN	Karnataka	12.358	76.541	10
+Ellerslie		NZ	Auckland	-36.898	174.810	10
+Eleşkirt		TR	Ağrı	39.798	42.676	10
+Elsterwerda		DE	Brandenburg	51.460	13.520	10
+Elze		DE	Lower Saxony	52.123	9.736	10
+El Haouaria		TN	Nabeul Governorate	37.050	11.014	10
+El Tránsito		SV	San Miguel Department	13.350	-88.350	9
+Elms-Old Rexdale		CA	Ontario	43.722	-79.549	9
+El Álamo		ES	Madrid	40.231	-3.994	9
+Elsfleth		DE	Lower Saxony	53.237	8.457	9
+El Alto		PE	Piura	-4.269	-81.217	9
+Ellisville		US	Missouri	38.593	-90.587	9
+El Tabo		CL	Valparaiso	-33.455	-71.667	9
+Elgin		US	Texas	30.350	-97.370	9
+El Niño		MX	Baja California	32.508	-116.792	9
+El Congo		SV	Santa Ana Department	13.909	-89.496	9
+El Tumbador		GT	San Marcos	14.864	-91.934	9
+El Sauzal de Rodríguez		MX	Baja California	31.895	-116.693	9
+Elimäki		FI	Kymenlaakso	60.717	26.467	9
+Elimäki	Elimaeki	FI	Kymenlaakso	60.717	26.467	9
+Elsenfeld		DE	Bavaria	49.843	9.164	9
+El Cerrillo Vista Hermosa		MX	México	19.323	-99.543	9
+El Molar		ES	Madrid	40.732	-3.580	9
+Eleftherés		GR	East Macedonia and Thrace	40.847	24.254	9
+Elsmere		US	Kentucky	39.013	-84.605	9
+El Higo		MX	Veracruz	21.767	-98.452	8
+Elwood		US	Indiana	40.277	-85.842	8
+El Quebachal		AR	Salta	-25.333	-64.018	8
+El Galpón		AR	Salta	-25.381	-64.652	8
+El Pino		MX	México	19.351	-98.948	8
+Elkhorn		US	Nebraska	41.345	-96.256	8
+El Pueblito		MX	Veracruz	18.886	-96.969	8
+El Maamoura		TN	Nabeul Governorate	36.465	10.806	8
+Elmas		IT	Sardinia	39.269	9.050	8
+Ellsworth Air Force Base		US	South Dakota	44.144	-103.075	8
+Elz		DE	Hesse	50.417	8.033	8
+El Dovio		CO	Valle del Cauca Department	4.508	-76.236	8
+El Golaa		TN	Kebili Governorate	33.485	9.007	8
+Ellsworth		US	Maine	44.543	-68.419	8
+Elattūr		IN	Tamil Nadu	11.387	77.308	8
+El Espinal		MX	Oaxaca	16.486	-95.040	8
+Elísio Medrado		BR	Bahia	-12.946	-39.522	8
+Elora		CA	Ontario	43.683	-80.433	8
+El Cuervo		ES	Andalusia	36.853	-6.038	8
+Elhāyī		IR	Khuzestan	31.654	48.595	8
+Elandskraal		ZA	Limpopo	-24.721	29.408	8
+El Paujíl		CO	Caquetá	1.570	-75.329	8
+Ellwood City		US	Pennsylvania	40.862	-80.286	8
+El Espinal		MX	Oaxaca	16.369	-94.104	8
+Ellibou		CI	Lagunes District	5.688	-4.510	8
+El Naranjito		MX	Veracruz	18.002	-94.608	8
+El Paso		ES	Canary Islands	28.650	-17.883	8
+El Plan		ES	Murcia	37.650	-1.017	7
+El Piñón		CO	Magdalena Department	10.403	-74.824	7
+El Bahira		TN	Mahdia Governorate	35.333	11.000	7
+El Águila		CO	Valle del Cauca Department	4.908	-76.042	7
+Elin Pelin		BG	Sofia	42.667	23.600	7
+El Progreso		GT	Jutiapa	14.356	-89.849	7
+el Coll		ES	Catalonia	41.417	2.147	7
+El Ghayra		MR	Tagant	17.198	-12.240	7
+El Peñón		CO	Bolívar	8.989	-73.949	7
+Elkins		US	West Virginia	38.926	-79.847	7
+Elsloo		NL	Limburg	50.949	5.771	7
+El Bordo		AR	Salta	-24.660	-65.105	7
+Elin-Yurt		RU	Chechnya	43.673	44.959	7
+El Rio		US	California	34.236	-119.164	7
+El Triunfo		HN	Choluteca Department	13.117	-87.000	7
+Elzach		DE	Baden-Wurttemberg	48.172	8.070	7
+Elassóna		GR	Thessaly	39.895	22.189	7
+Elorrio		ES	Basque Country	43.129	-2.541	7
+El Factor		DO	María Trinidad Sánchez	19.318	-69.888	7
+Elne		FR	Occitanie	42.604	2.972	7
+El Súchil		MX	Guerrero	17.227	-100.639	7
+El Campanario y Oradel		MX	Tamaulipas	27.473	-99.620	7
+El Diez		MX	Sinaloa	24.724	-107.452	7
+El Salvador		PH	Northern Mindanao	8.563	124.522	7
+Elkins Park		US	Pennsylvania	40.077	-75.127	7
+El Coacoyul		MX	Guerrero	17.640	-101.478	7
+Elāyirampannai		IN	Tamil Nadu	9.270	77.825	7
+Eltham North		AU	Victoria	-37.700	145.150	7
+Elavagnon		TG	Plateaux	7.283	0.717	7
+Elsa		US	Texas	26.293	-97.993	7
+Elmendorf Air Force Base		US	Alaska	61.257	-149.631	7
+El Sauz		MX	Querétaro	20.478	-100.115	7
+Ellettsville		US	Indiana	39.234	-86.625	7
+Eliot		US	Maine	43.153	-70.800	7
+El Rosario		CO	Nariño	1.744	-77.335	6
+El-Hamma-Djerid		TN	Tozeur Governorate	34.012	8.153	6
+El Battan		TN	Manouba	36.804	9.844	6
+Ellrich		DE	Thuringia	51.587	10.663	6
+Eldivan		TR	Çankırı	40.530	33.499	6
+El Triunfo ( El Cruce)		PE	Arequipa	-16.493	-71.853	6
+El Paso		CO	Cesar Department	9.657	-73.747	6
+El Tambo		CO	Cauca Department	2.452	-76.810	6
+El Refugio		MX	Jalisco	20.672	-103.738	6
+Eldridge		US	Iowa	41.658	-90.585	6
+El Realejo		NI	Chinandega Department	12.543	-87.165	6
+Elm Grove		US	Wisconsin	43.043	-88.079	6
+Elsmere		US	Delaware	39.739	-75.598	6
+Eldorado at Santa Fe		US	New Mexico	35.526	-105.935	6
+El Cóporo		MX	México	19.283	-99.835	6
+El Porvenir		MX	Nayarit	20.754	-105.242	6
+Elena		BG	Veliko Tarnovo	42.933	25.883	6
+Elelim		ID	Highland Papua	-3.759	139.708	6
+El Oro de Hidalgo		MX	México	19.802	-100.131	6
+Elburn		US	Illinois	41.892	-88.472	6
+Elderslie		GB	Scotland	55.833	-4.486	6
+Elexalde		ES	Basque Country	43.415	-2.937	6
+El Valle		DO	Hato Mayor Province	18.976	-69.378	6
+El Triunfo		MX	Tabasco	17.923	-91.171	6
+El Rosario		SV	La Paz Department	13.498	-89.030	6
+Elva		EE	Tartu	58.222	26.421	6
+Eltmann		DE	Bavaria	49.971	10.667	6
+El Ksour		TN	Kef Governorate	35.896	8.885	6
+Ellezelles		BE	Wallonia	50.735	3.680	6
+El Rosal		CO	Cundinamarca	4.853	-74.260	6
+Ellerslie		CA	Alberta	53.429	-113.456	6
+Eleebana		AU	New South Wales	-32.990	151.636	6
+Ellerau		DE	Schleswig-Holstein	53.756	9.931	6
+Elverta		US	California	38.714	-121.463	5
+El Triunfo		MX	Chiapas	16.202	-91.859	5
+El Granada		US	California	37.503	-122.469	5
+Elek		HU	Bekes County	46.533	21.250	5
+Elermore Vale		AU	New South Wales	-32.916	151.677	5
+El Rincón Citlaltépetl		MX	Puebla	19.156	-97.894	5
+El Altet		ES	Valencia	38.273	-0.540	5
+Elmpt		DE	North Rhine-Westphalia	51.210	6.153	5
+Elizabeth Bay		AU	New South Wales	-33.872	151.227	5
+El Molino		CO	La Guajira Department	10.653	-72.925	5
+Elewijt		BE	Flanders	50.960	4.497	5
+Elenzué		CI	Comoé District	6.808	-4.097	5
+El Bosque		MX	Chiapas	17.062	-92.721	5
+El Castillo		MX	Veracruz	19.547	-96.865	5
+Elsterberg		DE	Saxony	50.608	12.168	5
+El Cerrito Corona		US	California	33.841	-117.523	5
+Eleanor Roosevelt		PR	San Juan	18.416	-66.064	5
+El Burgo de Osma		ES	Castille and León	41.586	-3.065	5
+Elizabeth Downs		AU	South Australia	-34.700	138.691	5
+El Aargub		EH		23.609	-15.867	5
+El Coronil		ES	Andalusia	37.080	-5.634	5
+Ella Town		LK	Uva Province	6.876	81.046	5
+Elemir		RS	Vojvodina	45.443	20.300	5
+El Largo		MX	Chihuahua	29.686	-108.275	5
+Elmsford		US	New York	41.055	-73.820	5
+El Akarta		MA	Marrakesh-Safi	32.674	-9.095	5
+El Cobre		CU	Santiago de Cuba Province	20.050	-75.947	5
+Eloff		ZA	Mpumalanga	-26.166	28.607	5
+El Guamo		CO	Bolívar	10.032	-74.976	5
+El Masdour		TN	Monastir Governorate	35.682	10.727	5
+Elko New Market		US	Minnesota	44.565	-93.327	5
+El Centenario		MX	Baja California Sur	24.102	-110.414	5
+El Cerro Mission		US	New Mexico	34.762	-106.644	5
+Elmwood		US	Louisiana	29.957	-90.190	5
+El Jobo		MX	Chiapas	16.704	-93.106	5
+Eldon		US	Missouri	38.348	-92.582	5
+El Barril		MX	San Luis Potosí	23.075	-102.154	5
+El Caney		CU	Camagüey	21.300	-78.483	5
+Ellisville		US	Mississippi	31.604	-89.196	5
+El Salitre		MX	México	18.953	-99.590	5
+El Palmar		PA	Chiriquí Province	8.306	-82.851	5
+El Pedregal de Guadalupe Hidalgo		MX	México	19.253	-99.465	5
+El Carpio		ES	Andalusia	37.941	-4.497	4
+Elberton		US	Georgia	34.112	-82.869	4
+Elizabeth Vale		AU	South Australia	-34.749	138.668	4
+Ellisburg		US	New Jersey	39.914	-75.010	4
+El Salitre		MX	Querétaro	20.666	-100.423	4
+El Zapote		MX	Jalisco	21.114	-102.807	4
+Elizabeth East		AU	South Australia	-34.725	138.682	4
+Eliseu Martins		BR	Piauí	-8.097	-43.664	4
+El Rosario		MX	Hidalgo	20.243	-99.024	4
+Eleftheroúpolis		GR	East Macedonia and Thrace	40.914	24.251	4
+Elmhurst		CA	Manitoba	49.852	-97.259	4
+Elorz		ES	Navarre	42.733	-1.562	4
+Ellerbek		DE	Schleswig-Holstein	53.658	9.870	4
+El Saucejo		ES	Andalusia	37.072	-5.098	4
+Elandsgrachtbuurt		NL	North Holland	52.371	4.880	4
+El Progreso		PA	Panamá	9.257	-79.115	4
+Elanora Heights		AU	New South Wales	-33.702	151.280	4
+Ellenton		US	Florida	27.522	-82.528	4
+Elmenhorst/Lichtenhagen		DE	Mecklenburg-Vorpommern	54.156	12.011	4
+Elderslie		AU	New South Wales	-34.055	150.714	4
+El Jícaro		GT	El Progreso	14.913	-89.897	4
+El Mida		TN	Nabeul Governorate	36.726	10.855	4
+Ely		US	Nevada	39.247	-114.889	4
+El Chote		MX	Veracruz	20.402	-97.344	4
+El Verano		US	California	38.298	-122.492	4
+Elbingerode		DE	Saxony-Anhalt	51.770	10.806	4
+El Sabino		MX	Guanajuato	20.282	-101.003	4
+El Peñón		DO	Barahona Province	18.296	-71.184	4
+Ellenville		US	New York	41.717	-74.396	4
+Eldorado		US	Illinois	37.814	-88.438	4
+Elkin		US	North Carolina	36.244	-80.848	4
+El Salto de Eyipantla		MX	Veracruz	18.390	-95.203	4
+Ellenvale		CA	Nova Scotia	44.677	-63.520	4
+els Pallaresos		ES	Catalonia	41.175	1.271	4
+El Ángel		EC	Carchi	0.620	-77.941	4
+Elmira Heights		US	New York	42.130	-76.821	4
+Elifköy		TR	Gaziantep	37.378	37.881	4
+Elifköy	Elifkoey	TR	Gaziantep	37.378	37.881	4
+Elmswell		GB	England	52.236	0.912	4
+El Burrión		MX	Sinaloa	25.540	-108.410	4
+Elimbah		AU	Queensland	-27.017	152.950	4
+El Mazra‘a		IL	Northern District	32.983	35.098	4
+Elba		US	Alabama	31.415	-86.068	4
+El Medda		MR	Adrar	19.917	-13.317	4
+Elche de la Sierra		ES	Castille-La Mancha	38.451	-2.048	4
+Elroy		US	North Carolina	35.343	-77.909	4
+Elizabeth Park		AU	South Australia	-34.710	138.686	4
+Elyakhin		IL	Central District	32.408	34.925	4
+Elinso		CI	Comoé District	6.994	-3.721	4
+El Tiemblo		ES	Castille and León	40.415	-4.502	4
+El Franco		ES	Asturias	43.555	-6.866	4
+els Banys d'Arles		FR	Occitanie	42.473	2.669	4
+Elven		FR	Brittany	47.732	-2.591	4
+Elqana		PS	West Bank	32.110	35.032	4
+El Cedro		MX	Tabasco	18.027	-92.948	4
+El Jebel		US	Colorado	39.395	-107.090	4
+El Maitén		AR	Chubut	-42.050	-71.168	4
+El Cambio		MX	Coahuila	25.640	-103.329	4
+El Saucillo (Fraccionamiento)		MX	Hidalgo	20.068	-98.732	4
+Ellingen		DE	Bavaria	49.061	10.968	4
+Elim		US	Pennsylvania	40.298	-78.943	4
+els Poblets		ES	Valencia	38.854	0.021	4
+Élouges		BE	Wallonia	50.402	3.752	4
+Ellesmere		GB	England	52.908	-2.898	4
+El Paraíso		MX	Guerrero	17.344	-100.228	4
+El Pardo		ES	Madrid	40.515	-3.773	4
+El Aguilar		AR	Jujuy	-23.216	-65.680	4
+El’ton		RU	Volgograd Oblast	49.127	46.847	4
+Elizabethtown		US	North Carolina	34.629	-78.605	4
+El Dorado Springs		US	Missouri	37.877	-94.021	4
+El Rubio		ES	Andalusia	37.356	-4.989	4
+Elokaté		CI	Abidjan Autonomous District	5.294	-3.749	4
+Eleoúsa		GR	Epirus	39.706	20.793	3
+Elizabeth North		AU	South Australia	-34.707	138.676	3
+Elizondo		ES	Navarre	43.148	-1.518	3
+Ely		US	Minnesota	47.903	-91.867	3
+El Cazadero		MX	Querétaro	20.301	-99.871	3
+El Ticui		MX	Guerrero	17.216	-100.445	3
+El Amra		TN	Sidi Bouzid Governorate	35.148	9.281	3
+Éloyes		FR	Grand Est	48.098	6.607	3
+El Tarra		CO	Norte de Santander Department	8.575	-73.096	3
+El Roble		CO	Sucre Department	9.102	-75.195	3
+Ellhofen		DE	Baden-Wurttemberg	49.147	9.322	3
+El Nayar		MX	Durango	23.963	-104.696	3
+El’brus		RU	Kabardino-Balkariya Republic	43.258	42.644	3
+Eli Waters		AU	Queensland	-25.279	152.809	3
+El Alcázar		AR	Misiones	-26.714	-54.815	3
+Elbow Park		CA	Alberta	51.020	-114.084	3
+Elgg		CH	Zurich	47.497	8.865	3
+Elterlein		DE	Saxony	50.577	12.868	3
+El Puerto		DO	San Pedro de Macorís	18.783	-69.467	3
+El Ala		TN	Kairouan	35.614	9.563	3
+El Cenizo		US	Texas	27.352	-99.493	3
+El Cantón de San Pablo		CO	Chocó	5.339	-76.731	3
+El Cairo		CO	Valle del Cauca Department	4.763	-76.221	3
+El Capulín		MX	Guanajuato	21.041	-100.320	3
+El Borma		TN	Tataouine	31.692	9.206	3
+El Realito		MX	Tamaulipas	25.665	-97.876	3
+El Tuito		MX	Jalisco	20.320	-105.324	3
+Ellsworth		US	Wisconsin	44.732	-92.487	3
+El Limón de los Ramos		MX	Sinaloa	24.914	-107.523	3
+El Saucito (El Horno)		MX	Zacatecas	22.731	-102.095	3
+Elixhausen		AT	Salzburg	47.867	13.067	3
+Elk Ridge		US	Utah	40.011	-111.677	3
+Elstra		DE	Saxony	51.222	14.132	3
+El Crucero de Santa María		MX	Jalisco	20.383	-103.861	3
+Eldagsen		DE	Lower Saxony	52.171	9.659	3
+El Bonillo		ES	Castille-La Mancha	38.950	-2.540	3
+El Porvenir		HN	Francisco Morazán Department	13.762	-87.346	3
+Elmalı		TR	Istanbul	41.139	29.130	3
+Elisiário		BR	São Paulo	-21.166	-49.112	3
+Ellwood Park/Monument		US	Maryland	39.297	-76.572	3
+El Control		MX	Tamaulipas	25.961	-97.812	3
+El Blanco		MX	Querétaro	20.611	-100.102	3
+El Rosario		MX	San Luis Potosí	21.734	-100.926	3
+El Carrizal Grande		MX	Guanajuato	20.706	-101.306	3
+El Limón		MX	Jalisco	19.825	-104.154	3
+Ellison		CA	British Columbia	49.933	-119.369	3
+El Walamo		MX	Sinaloa	23.141	-106.246	3
+Elíxir		HN	Colón Department	15.483	-86.300	3
+Ellefeld		DE	Saxony	50.484	12.389	3
+El Cerro de la Sauceda		MX	Michoacán	20.094	-102.342	3
+Ellsworth		US	Kansas	38.731	-98.228	3
+El Pacayal		MX	Chiapas	15.599	-92.043	3
+El Plantío		ES	Madrid	40.469	-3.824	3
+Elma		US	Washington	47.003	-123.409	3
+El Hielo		MX	México	19.426	-99.356	3
+El Castillo		MX	Sinaloa	24.544	-107.703	3
+Elfershausen		DE	Bavaria	50.147	9.962	3
+El Pino		HN	Atlántida Department	15.700	-86.933	3
+El Rosario		NI	Carazo Department	11.778	-86.374	3
+El Ciruelo		HN	Santa Bárbara Department	15.294	-88.508	3
+Elgin		US	Oklahoma	34.780	-98.292	3
+Éleu-dit-Leauwette		FR	Hauts-de-France	50.421	2.811	3
+El Saucillo		MX	Hidalgo	20.077	-98.737	3
+Ellmau		AT	Tyrol	47.514	12.299	3
+El Cerro		US	New Mexico	34.774	-106.704	3
+Elkins		US	Arkansas	36.001	-94.008	3
+El Porvenir		HN	Cortés Department	15.833	-87.933	3
+Eloka To		CI	Lagunes District	5.301	-3.741	3
+El Arenal		MX	Hidalgo	20.224	-98.909	3
+Elliant		FR	Brittany	47.995	-3.889	3
+Ellen Grove		AU	Queensland	-27.615	152.944	3
+El Limar		MX	Chiapas	17.415	-92.403	3
+El Aroussa		TN	Siliana Governorate	36.383	9.450	3
+Elze		DE	Lower Saxony	52.582	9.735	3
+El Perelló		ES	Valencia	39.277	-0.276	3
+El Perelló		ES	Catalonia	40.874	0.711	3
+El Colorado		MX	Sinaloa	25.759	-109.315	3
+El Palmar		MX	Querétaro	20.693	-99.708	3
+El Castillo		MX	Guanajuato	20.581	-100.493	3
+El Trapiche		MX	Colima	19.278	-103.662	3
+Elizabeth South		AU	South Australia	-34.732	138.662	3
+El Guayabal		DO	Azua Province	18.750	-70.837	3
+Elena		AR	Cordoba	-32.572	-64.395	3
+Elspeet		NL	Gelderland	52.292	5.789	3
+Elkton		US	Virginia	38.408	-78.624	3
+Eláteia		GR	Central Greece	38.628	22.765	3
+El Limón		MX	Tamaulipas	22.825	-99.005	3
+El Huaxtho		MX	Hidalgo	20.234	-98.962	3
+El Paso		US	Illinois	40.739	-89.016	3
+Elliminyt		AU	Victoria	-38.371	143.580	3
+Elmstein		DE	Rheinland-Pfalz	49.367	7.933	3
+El Pardo		PH	Central Visayas	9.660	123.494	3
+El Pedregal de San José		MX	Hidalgo	20.066	-98.410	3
+Elsipogtog First Nation		CA	New Brunswick	46.585	-64.986	3
+Elvanpazarcık		TR	Zonguldak Province	41.406	31.855	3
+El Triunfo		MX	Chiapas	15.350	-92.546	3
+Elliotdale		ZA	Eastern Cape	-31.963	28.684	3
+Electra		US	Texas	34.029	-98.919	3
+El Huarache (El Guarache)		MX	Durango	25.520	-103.487	3
+El Boxtha		MX	Hidalgo	20.260	-98.974	3
+El Salitre		MX	Jalisco	20.509	-103.857	3
+El Cocuy		CO	Boyacá	6.412	-72.449	3
+El Lago		US	Texas	29.564	-95.045	3
+El Progreso		MX	Chiapas	16.877	-93.222	3
+Eldora		US	Iowa	42.361	-93.100	3
+El Tejocote		MX	Querétaro	20.619	-100.035	3
+El Tephé		MX	Hidalgo	20.449	-99.175	3
+El Cabezón		MX	Jalisco	20.496	-103.951	3
+El Almendro		NI	Río San Juan Department	11.679	-84.703	3
+El Varal (San Sebastián Número Uno)		MX	Sinaloa	25.643	-108.425	3
+El Plan		MX	Jalisco	20.418	-103.607	3
+El Provencio		ES	Castille-La Mancha	39.377	-2.574	3
+El Carril		DO	San Cristóbal	18.449	-70.028	3
+El Cerro de Andévalo		ES	Andalusia	37.735	-6.937	3
+Elster		DE	Saxony-Anhalt	51.830	12.824	3
+El Roble		MX	Sinaloa	23.246	-106.206	3
+Elmvale Acres		CA	Ontario	45.397	-75.632	3
+El Lucero		MX	Durango	25.879	-103.402	3
+El Terrero		MX	Chihuahua	29.181	-107.387	3
+Elizaveta		MD	Bălţi	47.782	28.017	3
+El Carmen Aztama		MX	Tlaxcala	19.230	-98.219	3
+Elmwood		CA	Alberta	53.517	-113.600	3
+Elgin		US	South Carolina	34.673	-80.719	3
+Elen		BE	Flanders	51.066	5.751	3
+El Rincón		MX	Jalisco	19.667	-103.402	3
+El Nigromante		MX	Veracruz	17.765	-95.757	3
+El Ámbar (El Ámbar de Echeverría)		MX	Chiapas	16.096	-92.833	3
+El Mirador		MX	Puebla	19.825	-97.516	3
+Elsbethen		AT	Salzburg	47.765	13.081	3
+Elkford		CA	British Columbia	50.015	-114.923	3
+El Castillo		CO	Meta Department	3.564	-73.795	3
+El Cid		MX	Hidalgo	19.867	-98.927	3
+El Rosario		HN	Comayagua Department	14.800	-87.767	3
+El Llano		MX	Aguascalientes	21.944	-102.323	3
+Elma Center		US	New York	42.830	-78.636	3
+Elbeyli		TR	Bursa Province	40.486	29.725	3
+El Viso		ES	Andalusia	38.483	-4.950	3
+El Huixmí		MX	Hidalgo	20.076	-98.820	3
+Elstead		GB	England	51.185	-0.705	3
+Előszállás		HU	Fejér	46.831	18.835	3
+Elginburg/Silvers Corners/Shannons Corners		CA	Ontario	44.320	-76.511	3
+Elizabeth Hills		AU	New South Wales	-33.899	150.848	3
+El Vegil		MX	Querétaro	20.431	-100.350	3
+El‘azar		IL	Jerusalem	31.660	35.143	3
+El Zapotal del Norte		HN	Cortés Department	15.517	-88.050	3
+El Salvador		MX	Jalisco	21.017	-103.716	3
+El Hoyo		AR	Chubut	-42.064	-71.519	2
+El Abadlia		TN	Sidi Bouzid Governorate	35.140	9.853	2
+El Carrizalito		MX	Guanajuato	20.703	-101.325	2
+El Portal		US	Florida	25.855	-80.193	2
+El Chico		MX	Veracruz	19.466	-96.837	2
+El Níspero		HN	Santa Bárbara Department	14.767	-88.333	2
+El Organal		MX	Querétaro	20.477	-100.054	2
+Elm Creek		US	Texas	28.774	-100.492	2
+El Porvenir Agrarista		MX	Chiapas	16.165	-91.836	2
+El Rincón (Santa Cruz del Rincón)		MX	Guerrero	16.996	-98.735	2
+El Nabo		MX	Querétaro	20.694	-100.480	2
+El Palmar		DO	Baoruco Province	18.411	-71.246	2
+El Capulín		MX	Michoacán	20.228	-102.490	2
+El Llano		DO	Elías Piña	18.817	-71.633	2
+El Burgo de Ebro		ES	Aragon	41.572	-0.741	2
+El Hoyo de Pinares		ES	Castille and León	40.501	-4.424	2
+El Refugio		MX	Jalisco	20.727	-102.898	2
+Elizabeth Grove		AU	South Australia	-34.735	138.669	2
+El Barrio de la Soledad		MX	Oaxaca	16.803	-95.112	2
+El Espino		PA	Panamá Oeste Province	8.839	-79.847	2
+El Paredón		MX	Puebla	19.867	-98.252	2
+El Recuerdo de Ancón (Xoconoxtle de Arriba)		MX	Guanajuato	20.638	-101.127	2
+Elxleben		DE	Thuringia	51.050	10.950	2
+El Chol		GT	Baja Verapaz	14.961	-90.488	2
+‘Ele‘ele		US	Hawaii	21.907	-159.583	2
+El Divisador		MX	Guanajuato	20.577	-101.158	2
+El Tecuán		MX	Jalisco	21.682	-102.022	2
+El Aguajito		MX	Sinaloa	25.959	-109.329	2
+El Cháuz		MX	Michoacán	18.892	-102.041	2
+El Tablón		CO	Nariño	1.427	-77.097	2
+El Pla de Santa Maria		ES	Catalonia	41.363	1.292	2
+El Barco de Ávila		ES	Castille and León	40.357	-5.524	2
+El Rosario		MX	Tlaxcala	19.661	-98.229	2
+Elnesvågen		NO	Møre og Romsdal	62.854	7.138	2
+Elversele		BE	Flanders	51.118	4.149	2
+El Fuerte de la Unión		MX	Puebla	19.431	-97.561	2
+El Cuervero (Cuerveros)		MX	Aguascalientes	21.861	-102.684	2
+El Pital		MX	Veracruz	20.157	-96.898	2
+El Volador		MX	Veracruz	20.643	-97.249	2
+El Abra		MX	Tamaulipas	22.620	-99.020	2
+Elgg / Städtchen und Umgebung		CH	Zurich	47.493	8.867	2
+Elgg / Städtchen und Umgebung	Elgg / Staedtchen und Umgebung	CH	Zurich	47.493	8.867	2
+El Adelanto		GT	Jutiapa	14.171	-89.827	2
+El Pescadero		MX	Baja California Sur	23.364	-110.168	2
+El Jiadi		MX	Hidalgo	20.248	-98.929	2
+El Toro		ES	Balearic Islands	39.485	2.482	2
+Eldingen		DE	Lower Saxony	52.684	10.344	2
+Elmvale		CA	Ontario	44.583	-79.866	2
+El Daxtha		MX	Hidalgo	20.280	-98.979	2
+Ellerstadt		DE	Rheinland-Pfalz	49.462	8.259	2
+El Curtidor		MX	México	19.292	-99.835	2
+El Tular		MX	Tabasco	18.150	-93.335	2
+Elden		NL	Gelderland	51.958	5.882	2
+El Peñol		CO	Nariño	1.454	-77.440	2
+El Maguey		MX	Guanajuato	20.980	-101.847	2
+El Huitusi		MX	Sinaloa	25.510	-108.779	2
+El Platanal		MX	Michoacán	20.064	-102.578	2
+Elsenham		GB	England	51.914	0.229	2
+El Bejuco		MX	Guerrero	16.825	-99.706	2
+El Porvenir		HN	Atlántida Department	15.750	-86.933	2
+El Carmen		CO	Chocó	5.888	-75.164	2
+Elwood		US	Illinois	41.404	-88.112	2
+El Vergel		MX	Durango	25.638	-103.520	2
+El Papayo		MX	Guerrero	17.037	-100.250	2
+Elmenhorst		DE	Schleswig-Holstein	53.766	10.264	2
+El Ceñidor		MX	Michoacán	19.002	-102.190	2
+Elbeyli		TR	Kilis	36.674	37.467	2
+el Pont de Suert		ES	Catalonia	42.408	0.742	2
+El Ciruelo		MX	Oaxaca	16.317	-98.257	2
+El Tigre		MX	Tabasco	18.102	-92.942	2
+El Castillo		MX	Sinaloa	23.195	-106.338	2
+El Salado		MX	Sinaloa	24.508	-107.160	2
+El Coyul		MX	Oaxaca	15.915	-95.810	2
+El Nigromante		MX	Zacatecas	22.154	-101.711	2
+Elysburg		US	Pennsylvania	40.865	-76.552	2
+Eloúnda		GR	Crete	35.265	25.721	2
+El Encanto del Cerril		MX	Puebla	18.932	-98.426	2
+El Molino		MX	Chihuahua	28.166	-105.538	2
+El Triunfo de la Cruz		HN	Atlántida Department	15.767	-87.433	2
+El Carmen (El Limón)		MX	Chiapas	17.891	-93.165	2
+El Romereño (INFONAVIT)		MX	Jalisco	20.381	-102.949	2
+El Carpio de Tajo		ES	Castille-La Mancha	39.888	-4.454	2
+El Molino		MX	Chihuahua	29.192	-107.406	2
+El Plan		HN	Cortés Department	15.326	-87.950	2
+Elkton		US	Kentucky	36.810	-87.154	2
+El Camarón		MX	Oaxaca	16.556	-96.029	2
+Elmwood Place		US	Ohio	39.187	-84.488	2
+El Hoyo		AR	Santiago del Estero	-27.015	-63.234	2
+El Carretón		MX	Guanajuato	21.630	-100.981	2
+El Diamante de Echeverría		MX	Chiapas	16.112	-92.879	2
+El Toboso		ES	Castille-La Mancha	39.513	-2.997	2
+Eltham		NZ	Taranaki Region	-39.429	174.300	2
+Elm Springs		US	Arkansas	36.206	-94.234	2
+Elvanlı		TR	Mersin	36.704	34.374	2
+Elsburg Gold Mine		ZA	Gauteng	-26.410	27.681	2
+El Salto		MX	Zacatecas	23.196	-103.067	2
+El Corte		MX	Veracruz	18.457	-95.735	2
+Elsinore		CA	Alberta	53.641	-113.497	2
+Elikesik		TR	Antalya	36.595	31.930	2
+El Rosario		MX	Querétaro	20.393	-100.067	2
+Elmwood		US	Illinois	40.778	-89.966	2
+Elsdorf		DE	Lower Saxony	53.241	9.351	2
+El Contadero de Matamoros		MX	México	19.236	-99.810	2
+Elk Point		US	South Dakota	42.683	-96.684	2
+Ely		US	Iowa	41.874	-91.585	2
+Elsendorf		DE	Bavaria	48.708	11.810	2
+Ellinwood		US	Kansas	38.356	-98.581	2
+El Guayabo		MX	Sinaloa	25.941	-109.140	2
+Ellis		US	Kansas	38.938	-99.561	2
+El Capulín		MX	San Luis Potosí	21.828	-100.037	2
+Elkhart		US	Kansas	37.008	-101.890	2
+El Copalar		MX	Chiapas	16.877	-93.214	2
+El Aguacate		MX	Veracruz	18.198	-94.970	2
+El Suyatal		HN	Francisco Morazán Department	14.517	-87.217	2
+El Corte		MX	Nayarit	21.720	-105.244	2
+El Espinal		MX	Veracruz	19.624	-96.873	2
+El Silencio		PA	Bocas del Toro Province	9.386	-82.534	2
+El Varadero		ES	Andalusia	36.725	-3.522	2
+El Cacao		DO	San Cristóbal	18.527	-70.296	2
+El Jabalí		MX	San Luis Potosí	21.884	-100.053	2
+El Viso de San Juan		ES	Castille-La Mancha	40.142	-3.918	2
+Elsberry		US	Missouri	39.167	-90.781	2
+El Bosque		ES	Andalusia	36.758	-5.505	2
+El Obraje		MX	Zacatecas	22.179	-101.590	2
+El Cortijo		MX	Guerrero	16.990	-99.149	2
+El Mangó		PR	Juncos	18.234	-65.880	2
+El Pozole		MX	Sinaloa	22.915	-105.913	2
+Elsenborn		BE	Wallonia	50.458	6.219	2
+El Mochito		HN	Santa Bárbara Department	14.867	-88.083	2
+El Gastor		ES	Andalusia	36.855	-5.323	2
+El Rincón de San Felipe (Tercera Manzana San Felipe)		MX	Michoacán	19.506	-100.373	2
+El Vellón		ES	Madrid	40.765	-3.580	2
+El Jobo		MX	Veracruz	20.015	-97.164	2
+El Zamorano		MX	Querétaro	20.808	-100.119	2
+El Triunfo		MX	Veracruz	19.421	-97.220	2
+El Jacal		MX	México	19.405	-100.089	2
+El Tular		HN	Valle Department	13.466	-87.515	2
+El Llano		HN	Cortés Department	15.179	-87.880	2
+El Espinal		MX	México	19.465	-100.060	2
+El Milagro		HN	Cortés Department	15.400	-87.967	2
+El Higueral		MX	Sinaloa	24.310	-107.348	2
+El Huizache		MX	Guanajuato	20.419	-100.960	2
+El Ocote		HN	Yoro Department	15.417	-86.567	2
+El Carmen Xalpatlahuaya		MX	Tlaxcala	19.392	-97.982	2
+El Molino		MX	Oaxaca	17.775	-97.752	2
+El Nopal		MX	Chiapas	16.912	-92.845	2
+El Cahulote de Santa Ana		MX	Michoacán	19.076	-101.582	2
+Elkenroth		DE	Rheinland-Pfalz	50.733	7.883	2
+El Nacimiento		MX	Jalisco	20.540	-102.549	2
+El Maluco		MX	Michoacán	20.144	-101.676	2
+El Lencero		MX	Veracruz	19.489	-96.816	2
+El Rodeo		GT	San Marcos	14.914	-91.976	2
+El Jicote		MX	Nayarit	21.726	-105.058	2
+Elotepec		MX	Veracruz	19.188	-97.038	2
+El Chante		MX	Jalisco	19.718	-104.201	2
+Ellaville		US	Georgia	32.238	-84.309	2
+El’-Bazhi		RU	Republic of Tyva	51.564	93.135	2
+El Chaltén		AR	Santa Cruz	-49.330	-72.886	2
+El Esclavo		MX	México	19.677	-99.371	2
+El Letrero		MX	Michoacán	18.962	-102.109	2
+Elida		US	Ohio	40.789	-84.204	2
+Elbe		DE	Lower Saxony	52.083	10.283	2
+El Mirador		MX	Hidalgo	20.030	-98.811	2
+El Pericón		MX	Guerrero	16.980	-99.324	2
+Elene		BE	Flanders	50.890	3.810	2
+El Marañón		HN	Cortés Department	15.395	-88.054	2
+El Perú		MX	Coahuila	25.603	-103.343	2
+Elboya		CA	Alberta	51.010	-114.075	2
+Elstree		GB	England	51.640	-0.297	2
+El Refugio		MX	Hidalgo	20.004	-99.188	2
+Elandsbaai		ZA	Western Cape	-32.314	18.344	2
+El Arco		MX	México	19.225	-100.132	2
+Eloxochitlán		MX	Puebla	18.500	-96.954	2
+El Jaral		MX	Querétaro	20.408	-100.456	2
+El Molino		MX	Jalisco	20.388	-103.535	2
+El Chayote		MX	Aguascalientes	22.288	-102.239	2
+El Guapinol		HN	Francisco Morazán Department	13.767	-87.467	2
+Eldorado		US	Texas	30.860	-100.601	2
+El Retiro		MX	Coahuila	25.828	-103.130	2
+El Alvareño		MX	Michoacán	20.302	-102.439	2
+El Humo		MX	Veracruz	21.175	-97.941	2
+El Mirasol		MX	México	19.202	-99.422	2
+El Lobo		MX	Querétaro	20.729	-100.204	2
+Elkland		US	Pennsylvania	41.986	-77.311	2
+Elsdorf-Westermühlen		DE	Schleswig-Holstein	54.267	9.517	2
+El Limón		MX	Guerrero	16.996	-99.377	2
+El Pozo		MX	Chiapas	16.920	-92.412	2
+El Sauz (El Sauz de Villaseñor)		MX	Guanajuato	20.411	-100.797	2
+Elverdinge		BE	Flanders	50.885	2.817	2
+El Fuerte		MX	San Luis Potosí	21.713	-100.664	2
+El Puesto		MX	Jalisco	21.624	-101.965	2
+El Bálsamo		HN	Yoro Department	15.067	-87.467	2
+El Quelite		MX	Sinaloa	23.559	-106.468	2
+Elgin		US	Oregon	45.565	-117.917	2
+El Rompido		ES	Andalusia	37.218	-7.122	2
+El Encanto		MX	Chiapas	14.731	-92.410	2
+El Carrizo		MX	Oaxaca	16.254	-98.031	2
+El Copalillo		MX	Guanajuato	20.728	-101.345	2
+El Bajío		MX	Oaxaca	16.889	-95.035	2
+El Refugio		MX	Zacatecas	22.370	-101.761	2
+El Ojo		PR	Santa Isabel	18.004	-66.392	2
+Elikístra		GR	West Greece	38.216	21.801	2
+El Ghediya		MR	Tagant	17.828	-11.579	2
+El Ghediya	ElGhediya	MR	Tagant	17.828	-11.579	2
+El Rosario de Arriba		MX	Baja California	30.060	-115.724	2
+El Obraje		HN	El Paraíso Department	14.000	-86.433	2
+El Cerrito		MX	México	19.355	-99.348	2
+El Carmen		MX	Guanajuato	20.640	-101.373	2
+Ellenberg		DE	Baden-Wurttemberg	49.017	10.217	2
+El Habillal		MX	Michoacán	18.007	-102.372	2
+Elim		ZA	Western Cape	-34.590	19.758	2
+El Gallo		MX	Querétaro	20.670	-100.046	2
+Elmendorf		US	Texas	29.256	-98.333	2
+Elsnig		DE	Saxony	51.610	12.928	2
+El Llano Santa María		MX	México	19.784	-99.086	2
+El Cocuite		MX	Veracruz	18.718	-96.087	2
+El Jazmín		MX	Querétaro	20.344	-100.047	2
+Ellijay		US	Georgia	34.695	-84.482	2
+El Congo		MX	Tabasco	17.826	-92.439	2
+El Porvenir (El Porvenir de Arriba)		MX	Coahuila	25.774	-103.325	2
+El Chichicaste		HN	El Paraíso Department	14.067	-86.300	2
+El Milagro		MX	Querétaro	20.474	-100.349	2
+El Negro		PR	Yabucoa	18.037	-65.851	2
+Elshout		NL	North Brabant	51.701	5.142	2
+Elberta		US	Alabama	30.414	-87.598	2
+El Pedernal		HN	Francisco Morazán Department	14.700	-87.117	2
+El Roble		PA	Coclé	8.169	-80.660	2
+Elmstead Market		GB	England	51.882	0.995	2
+El Paisnal		SV	San Salvador Department	13.974	-89.219	2
+El Castillo de las Guardas		ES	Andalusia	37.693	-6.315	2
+El Jardín		MX	Chiapas	17.167	-92.599	2
+El Refugio de Peñuelas		MX	Aguascalientes	21.717	-102.289	2
+El Venado		MX	Hidalgo	20.065	-98.759	2
+El Pitahayo		MX	Guerrero	16.532	-98.527	2
+Elk Rapids		US	Michigan	44.896	-85.416	2
+El Jaguey		MX	Guanajuato	20.915	-101.634	2
+El Nacimiento		MX	Guanajuato	20.536	-100.610	2
+El Tepeyac		MX	Hidalgo	20.051	-98.311	2
+El Rincón de la Candelaria		MX	México	19.790	-99.843	2
+El Tzay		MX	Chiapas	16.864	-92.312	2
+El Muey		MX	Jalisco	20.503	-103.221	2
+Eleanor		US	West Virginia	38.538	-81.932	2
+El CERESO		MX	Guanajuato	21.022	-101.689	2
+El Porvenir		MX	Oaxaca	17.474	-95.256	2
+Elitnyy		RU	Novosibirsk Oblast	54.912	82.954	2
+El Cuyo		MX	Yucatán	21.516	-87.679	2
+Elekmonar		RU	Altai	51.459	85.988	2
+El Naranjillo		MX	Guanajuato	20.714	-101.001	2
+Elkhorn		US	California	36.824	-121.740	2
+El Palmar		MX	Puebla	19.140	-97.053	2
+El Carmen		MX	Jalisco	20.654	-103.911	2
+El Estudiante		MX	Morelos	18.577	-99.297	2
+El Capulín		MX	Hidalgo	20.008	-98.276	2
+Elstertrebnitz		DE	Saxony	51.150	12.233	2
+El Tamarindo		MX	Nayarit	21.958	-105.232	2
+El Huérfano		MX	Veracruz	19.740	-96.745	2
+El Rodeo		MX	Sonora	27.017	-109.642	2
+El Acebuche		MX	Guanajuato	20.223	-100.744	2
+Elk Creek		US	Kentucky	38.100	-85.371	2
+Elkfork		US	Kentucky	37.965	-83.133	2
+Elovi		CI	Lagunes District	5.652	-4.192	2
+Éller		ES	Catalonia	42.416	1.792	2
+El Chinaco (El Pujido)		MX	Guanajuato	20.522	-100.920	2
+El Arador		MX	Oaxaca	16.541	-97.182	2
+El Pino		DO	Dajabón	19.435	-71.475	2
+El Giral		PA	Colón	9.245	-79.693	2
+El Rincón		HN	Comayagua Department	14.578	-87.928	2
+El Durazno		MX	Michoacán	19.653	-101.171	2
+El Porvenir I		MX	México	19.317	-99.729	2
+El Mezquitillo		MX	Guanajuato	20.960	-101.808	2
+El Tío		AR	Cordoba	-31.385	-62.828	2
+El Censo		MX	Chiapas	16.863	-91.560	2
+’Elb el Jmel		MR	Brakna	17.011	-13.971	2
+El Sauz		MX	Chihuahua	29.050	-106.252	1
+Elizabeth		US	Pennsylvania	40.269	-79.890	1
+El Fuerte		MX	Zacatecas	23.854	-103.121	1
+El Tule		MX	Jalisco	20.028	-105.244	1
+Elizabethville		US	Pennsylvania	40.549	-76.812	1
+El Sauz de Abajo		MX	Michoacán	20.075	-102.268	1
+El Terrero		MX	Guerrero	18.128	-100.320	1
+El Nith		MX	Hidalgo	20.488	-99.192	1
+El Sacrificio		MX	Chiapas	14.889	-92.229	1
+El Naranjo		MX	Colima	19.129	-104.416	1
+El Tepetatal		MX	México	19.346	-99.771	1
+Elvins		US	Missouri	37.837	-90.533	1
+El Rosario		MX	Querétaro	20.525	-100.309	1
+El Puente del Arzobispo		ES	Castille-La Mancha	39.802	-5.172	1
+El Palmar (San Gabriel)		MX	Chiapas	16.846	-93.016	1
+El Colomo		MX	Jalisco	20.870	-105.156	1
+Elgin		US	South Carolina	34.171	-80.794	1
+El Pintor		MX	Hidalgo	21.159	-98.413	1
+El Sibal		MX	Chiapas	16.980	-91.491	1
+El Laurel		MX	Veracruz	18.275	-95.329	1
+El Molino		MX	Puebla	19.813	-97.580	1
+El Capomal		MX	Nayarit	21.838	-105.121	1
+El Zapote Bravo		MX	Veracruz	20.662	-97.999	1
+el Torricó / Altorricon		ES	Aragon	41.803	0.414	1
+El Potrerillo (Potrerillo del Rincón)		MX	Guerrero	16.958	-98.731	1
+El Salto		MX	Guerrero	16.864	-99.766	1
+El Jicaral		NI	León Department	12.727	-86.381	1
+Eldorado		US	Wisconsin	43.825	-88.622	1
+El Valle de Arroyo Seco		US	New Mexico	35.963	-106.029	1
+El Lolo		HN	Francisco Morazán Department	14.134	-87.254	1
+Elwood		US	New Jersey	39.577	-74.717	1
+El Porvenir de Velasco Suárez		MX	Chiapas	15.458	-92.281	1
+El Tigre		HN	Cortés Department	14.933	-87.983	1
+Elm Park		CA	Manitoba	49.855	-97.118	1
+Eldena		DE	Mecklenburg-Vorpommern	53.232	11.418	1
+Elephant Butte		US	New Mexico	33.149	-107.185	1
+El Conchero		MX	Guerrero	16.943	-99.963	1
+El Sitio		MX	Zacatecas	21.963	-101.588	1
+El Carmen		MX	Chiapas	15.576	-93.129	1
+El Porvenir		MX	Baja California	32.077	-116.625	1
+El Polvorín		MX	Guerrero	16.578	-98.801	1
+El Maguey		MX	Veracruz	18.833	-96.734	1
+El Águila (La Mesa)		MX	México	19.167	-99.406	1
+El Tecolote		MX	Guanajuato	20.884	-101.925	1
+Elandshoek		ZA	Mpumalanga	-25.499	30.712	1
+El Tizate		MX	Nayarit	21.802	-105.117	1
+El Arenal		MX	Veracruz	20.268	-97.593	1
+El Mentidero		MX	Jalisco	19.770	-104.293	1
+El Guayabito		HN	Olancho Department	14.833	-86.033	1
+Elizabeth		US	Colorado	39.360	-104.597	1
+El Huecú		AR	Neuquen	-37.645	-70.581	1
+El Progreso		MX	Chiapas	16.116	-91.860	1
+Elk Point		CA	Alberta	53.900	-110.902	1
+El Botadero		MX	Nayarit	21.754	-105.286	1
+El Arañado		AR	Cordoba	-31.743	-62.890	1
+Elsau-Räterschen		CH	Zurich	47.502	8.799	1
+Elsau-Räterschen	Elsau-Raeterschen	CH	Zurich	47.502	8.799	1
+Elmore		US	Ohio	41.476	-83.296	1
+El Mirador		MX	Morelos	18.771	-99.341	1
+El Sauce		HN	Comayagua Department	14.528	-87.666	1
+El Zapotal		MX	Chiapas	16.750	-91.442	1
+El Tule		MX	Zacatecas	22.640	-102.038	1
+El Coto		MX	Querétaro	20.395	-100.134	1
+El Ronquillo		ES	Andalusia	37.726	-6.176	1
+El Refugio de Providencia (Providencia)		MX	Aguascalientes	22.347	-102.258	1
+El Diamante (La Retranca)		MX	Sonora	30.846	-112.640	1
+El Copetillo		MX	Zacatecas	22.143	-102.001	1
+El Tunal		MX	Guanajuato	20.569	-100.621	1
+Elroy		US	Wisconsin	43.741	-90.272	1
+El Embarcadero		MX	Guerrero	16.964	-100.002	1
+El Rucio		MX	Zacatecas	23.407	-102.081	1
+El Lampotal		MX	Zacatecas	22.896	-102.419	1
+El Casar de Escalona		ES	Castille-La Mancha	40.046	-4.525	1
+El Rodeo		MX	Jalisco	20.409	-103.180	1
+El Tepetate		MX	San Luis Potosí	22.013	-101.242	1
+El Venado		MX	Nayarit	21.944	-105.002	1
+El Refugio de los Sauces		MX	Guanajuato	21.015	-101.530	1
+El Mirador		MX	Veracruz	21.012	-97.944	1
+El Ciervo		MX	Querétaro	20.618	-99.872	1
+El Potrero de Sataya		MX	Sinaloa	24.690	-107.709	1
+Elm City		US	North Carolina	35.807	-77.863	1
+El Tejocote (El Domingo)		MX	Guanajuato	21.676	-100.915	1
+Elmer		US	New Jersey	39.595	-75.170	1
+El Rincón		PA	Herrera Province	8.120	-80.615	1
+El Coyote		MX	Sonora	30.829	-112.615	1
+El Porvenir		HN	Comayagua Department	14.588	-87.893	1
+El Rosario		MX	Nayarit	20.891	-104.468	1
+El Nihuil		AR	Mendoza	-35.030	-68.674	1
+El Puente		HN	Choluteca Department	13.283	-87.117	1
+El Coloso		MX	México	19.098	-99.598	1
+El Hatito		MX	Veracruz	19.277	-96.394	1
+El Quiteño		PA	Chiriquí Province	8.470	-82.394	1
+El Pochotal		MX	Sinaloa	25.995	-108.844	1
+Elkhart		US	Texas	31.625	-95.579	1
+Elverson		US	Pennsylvania	40.157	-75.833	1
+El Espino		CO	Boyacá	6.483	-72.497	1
+El Saladito		MX	Sinaloa	23.869	-106.848	1
+El Sabino		MX	Sinaloa	25.687	-108.392	1
+El Palmito		MX	México	19.918	-99.682	1
+El Progreso		MX	Puebla	20.019	-97.365	1
+Ellerhoop		DE	Schleswig-Holstein	53.726	9.769	1
+El Triunfo de las Tres Maravillas		MX	Chiapas	15.647	-92.156	1
+Ellendale		US	North Dakota	46.003	-98.527	1
+El Jagüey		MX	Hidalgo	20.241	-99.608	1
+El Jagüey	El Jagueey	MX	Hidalgo	20.241	-99.608	1
+El Corcovado		MX	Jalisco	19.846	-104.285	1
+El Moral		MX	Guanajuato	20.129	-101.288	1
+El Tulín		MX	Veracruz	18.246	-94.954	1
+El Tortuguero		NI	South Caribbean Coast	12.822	-84.196	1
+El Escondido		MX	Guerrero	18.221	-100.312	1
+El Limonar		MX	Chiapas	16.970	-91.378	1
+El Pedernoso		ES	Castille-La Mancha	39.486	-2.746	1
+El Cubolero		HN	Valle Department	13.467	-87.667	1
+El Juncal		HN	Yoro Department	15.501	-86.431	1
+El Edén		MX	Chiapas	16.292	-91.638	1
+El Carmen		MX	Guerrero	16.951	-98.237	1
+El Olivar		HN	Cortés Department	15.083	-87.883	1
+El Bajío		MX	Aguascalientes	22.245	-102.308	1
+El Rodeo		MX	Morelos	18.779	-99.322	1
+El Susto		MX	Hidalgo	20.059	-98.495	1
+El Águila		MX	Chiapas	15.093	-92.185	1
+El Terrero		MX	México	18.790	-99.645	1
+Elmore		US	Alabama	32.539	-86.315	1
+El Aguacatal		MX	Campeche	18.213	-91.511	1
+El Potrero		MX	Veracruz	18.678	-97.256	1
+Elmalı		TR	Denizli	36.950	29.233	1
+El Palacio		MX	México	19.351	-99.357	1
+El Loreto Occidental		MX	Jalisco	20.343	-102.470	1
+El Verde		MX	Sinaloa	23.364	-106.135	1
+El Calvario		MX	Chiapas	17.218	-92.557	1
+El Ranchito		MX	Jalisco	20.733	-105.151	1
+El Porvenir		MX	Chihuahua	31.239	-105.879	1
+El Capulín		MX	Guanajuato	20.275	-100.986	1
+El Puesto		MX	Guanajuato	20.469	-100.830	1
+El Mogote		MX	México	20.166	-99.914	1
+El Pitahayal		MX	Sinaloa	25.470	-108.367	1
+El Espejo		MX	Guanajuato	20.440	-100.556	1
+El Panorama		MX	Veracruz	20.289	-97.635	1
+El Terrero		MX	Veracruz	19.538	-96.800	1
+El Porvenir		MX	Veracruz	18.921	-96.926	1
+El Cayaco		MX	Guerrero	17.047	-100.267	1
+El Cortés		MX	Guerrero	16.778	-99.501	1
+Elon		IL	Northern District	33.063	35.220	1
+El Rincón		MX	Querétaro	20.741	-99.785	1
+El Carmen		MX	México	19.889	-98.957	1
+El Rosal		MX	México	20.099	-99.684	1
+Elgersburg		DE	Thuringia	50.706	10.853	1
+Eldridge		US	California	38.340	-122.509	1
+El Salero		MX	Aguascalientes	22.387	-102.323	1
+Elishama‘		IL	Central District	32.152	34.928	1
+El Fresno		MX	Guanajuato	20.273	-100.496	1
+El Remolino		MX	Veracruz	20.389	-97.212	1
+El Obraje		MX	México	19.723	-99.963	1
+El Guantillo		HN	Francisco Morazán Department	14.600	-87.300	1
+El Refugio		MX	Guerrero	17.038	-99.201	1
+Elkview		US	West Virginia	38.443	-81.480	1
+El Pozo		MX	Querétaro	20.637	-100.333	1
+Ellignies-Sainte-Anne		BE	Wallonia	50.562	3.673	1
+El Césped		MX	Michoacán	19.883	-100.140	1
+El Molino		MX	Sinaloa	24.571	-107.665	1
+Elkader		US	Iowa	42.854	-91.405	1
+El Chacal		MX	Puebla	20.222	-97.460	1
+Elliott Heads		AU	Queensland	-24.916	152.490	1
+El Achiotal		HN	Lempira Department	14.083	-88.750	1
+El Paraíso		MX	Querétaro	20.564	-100.216	1
+El Salvador (Ranchito San José del Carmen)		MX	Guanajuato	20.288	-100.877	1
+Elizówka		PL	Lublin	51.295	22.580	1
+El Rancho		US	New Mexico	35.889	-106.080	1
+El Naranjito		MX	Guerrero	17.988	-102.157	1
+El Juile		MX	Veracruz	17.743	-94.989	1
+El Mirador		MX	Puebla	19.557	-97.772	1
+El Huaco		MX	Michoacán	19.067	-102.057	1
+El Corpús		HN	Copán Department	14.698	-88.909	1
+El Carmen Ocotepec		MX	México	19.687	-99.974	1
+El Cotillo		ES	Canary Islands	28.683	-14.006	1
+El Mollejon		MX	Veracruz	20.542	-97.411	1
+El Silencio		MX	Baja California Sur	27.468	-113.300	1
+El Tule		MX	Aguascalientes	22.084	-102.091	1
+El Vicario		MX	Guanajuato	20.582	-100.671	1
+El Xhitey		MX	México	19.982	-99.528	1
+Elwood		US	Kansas	39.756	-94.872	1
+Ello		IT	Lombardy	45.786	9.365	1
+El Cazadero		MX	Zacatecas	23.673	-103.123	1
+El Llanito		MX	Guanajuato	21.123	-100.951	1
+El Marcol		MX	Sinaloa	25.497	-108.515	1
+El Molino		MX	Veracruz	21.916	-98.299	1
+El Veladero		MX	Puebla	18.964	-97.483	1
+Ellbögen		AT	Tyrol	47.167	11.450	1
+Ellbögen	Ellboegen	AT	Tyrol	47.167	11.450	1
+El Escanito		HN	Francisco Morazán Department	14.667	-87.100	1
+El Llano		MX	Nayarit	21.418	-105.179	1
+Ellikom		BE	Flanders	51.128	5.524	1
+El Colegio		MX	Michoacán	19.773	-101.177	1
+El Cuenqueño		MX	Michoacán	20.327	-102.457	1
+El Vergel		MX	Chiapas	16.580	-92.081	1
+El Copé		PA	Coclé	8.620	-80.584	1
+El Llano del Compromiso		MX	México	19.255	-99.479	1
+El Obraje		HN	Choluteca Department	13.154	-87.131	1
+El Pedregal		MX	Michoacán	19.511	-101.449	1
+El Durazno		MX	Guerrero	17.528	-99.291	1
+Ellzee		DE	Bavaria	48.340	10.319	1
+El Ocotal		MX	México	19.680	-99.470	1
+Elognékro		CI	Lacs District	7.446	-3.788	1
+El Saneal		MX	Sonora	26.911	-109.388	1
+El Escribano		MX	Tabasco	18.410	-93.222	1
+El Tequesquite		MX	Michoacán	20.301	-102.288	1
+El Carmen		MX	Querétaro	20.575	-100.288	1
+El Arenal		MX	Chiapas	15.173	-92.699	1
+El Canario		MX	Guanajuato	20.157	-101.336	1
+El Cortezo		PA	Coclé	8.346	-80.587	1
+El Ámbar		MX	Chiapas	17.025	-92.834	1
+Elst		BE	Flanders	50.830	3.739	1
+El Carmen		MX	Puebla	19.242	-97.201	1
+El Águila		MX	Veracruz	20.630	-97.456	1
+El Anono		MX	Veracruz	21.255	-97.656	1
+El Pueblito		MX	Veracruz	21.800	-98.457	1
+El Ahuacate		MX	Nayarit	21.514	-104.944	1
+El Huajote		MX	Sinaloa	23.129	-106.059	1
+El Ojuelo		MX	Jalisco	21.402	-101.838	1
+El Rincón de los Perales		MX	México	19.542	-99.828	1
+Elsegem		BE	Flanders	50.824	3.536	1
+El Barrido		MX	Hidalgo	20.450	-99.191	1
+El Chimbo		HN	Francisco Morazán Department	14.136	-87.119	1
+El Habal		MX	Sinaloa	23.350	-106.418	1
+Elbow Lake		US	Minnesota	45.994	-95.977	1
+El Consuelo		MX	Coahuila	25.571	-103.276	1
+El Mango		MX	Chiapas	17.162	-92.060	1
+El Perico		HN	Cortés Department	15.083	-88.100	1
+El Triunfo 1ra. Sección (Cardona)		MX	Chiapas	17.608	-93.233	1
+Ellport		US	Pennsylvania	40.864	-80.259	1
+El Progreso		MX	Sinaloa	25.432	-108.592	1
+El Palmarcito		MX	Chiapas	15.497	-93.214	1
+El Salitrillo		MX	Guanajuato	21.036	-101.457	1
+Elk Run Heights		US	Iowa	42.467	-92.257	1
+El Copal		MX	Chiapas	16.967	-92.926	1
+Ellicott		US	Colorado	38.838	-104.387	1
+El Cuitzillo Grande		MX	Michoacán	19.780	-101.117	1
+El Caño		PA	Coclé	8.408	-80.517	1
+El Palmar Grande		MX	Chiapas	15.501	-92.254	1
+Elton		US	Louisiana	30.481	-92.696	1
+Eljas		ES	Extremadura	40.216	-6.846	1
+El Lindero		MX	Veracruz	21.313	-98.220	1
+El Bajío		MX	Tabasco	17.982	-92.782	1
+El Tablón		HN	Francisco Morazán Department	14.033	-87.167	1
+El Blanco		MX	Veracruz	18.074	-95.281	1
+El Ejido		PA	Los Santos Province	7.917	-80.382	1
+El Recreo		MX	Tabasco	18.281	-93.093	1
+Elías		CO	Huila Department	2.012	-75.940	1
+El Bellote (Miguel de la Madrid)		MX	Tabasco	18.425	-93.151	1
+El Espino de Santa Rosa		PA	Veraguas Province	8.093	-80.824	1
+El Salitre		MX	Jalisco	20.551	-103.099	1
+El Varal		MX	Guanajuato	20.349	-101.603	1
+Elitne		UA	Kharkiv	50.012	36.583	1
+El Paraíso (La Charca)		MX	Veracruz	19.429	-96.355	1
+El Fresno		MX	Guerrero	17.432	-99.586	1
+El Salitre		MX	Morelos	18.676	-98.958	1
+Eliseni		RO	Harghita County	46.292	24.937	1
+El Benque		HN	El Paraíso Department	14.033	-86.467	1
+El Chocolate		MX	Oaxaca	16.932	-95.089	1
+El Rancho		HN	Cortés Department	15.667	-87.950	1
+El Progreso		MX	Veracruz	20.114	-97.014	1
+El Cabi		MX	México	19.190	-98.854	1
+Eleoúsa		GR	Epirus	39.153	20.962	1
+El Gallinero		MX	Guanajuato	21.181	-100.960	1
+El Puerto		MX	Chiapas	16.426	-92.431	1
+El Socorro		HN	Comayagua Department	14.627	-87.905	1
+El Arenal		MX	Veracruz	20.252	-97.515	1
+El Nilo		MX	Coahuila	25.733	-102.943	1
+El Pueblito (Garbanzal)		MX	Veracruz	19.594	-96.924	1
+Ellalong		AU	New South Wales	-32.915	151.312	1
+El Jicaral		MX	Oaxaca	17.126	-98.197	1
+El Palmar		MX	Veracruz	18.804	-96.672	1
+El Fortín		MX	Michoacán	20.179	-102.599	1
+El Terrero		HN	Francisco Morazán Department	14.064	-87.066	1
+El Peñasco		MX	San Luis Potosí	22.325	-100.950	1
+El Paracho		MX	Michoacán	20.108	-102.523	1
+El Plan		MX	México	19.375	-99.800	1
+El Rodeo		AR	Catamarca	-28.213	-65.876	1
+El Cortijo		MX	Jalisco	20.469	-103.422	1
+El Guante		HN	Francisco Morazán Department	14.550	-87.100	1
+El Metlapil		MX	Guerrero	16.842	-99.749	1
+Elmwood Park		CA	Alberta	53.580	-113.462	1
+El Carmen		MX	Jalisco	20.407	-102.420	1
+El Carrizal		MX	San Luis Potosí	22.341	-101.168	1
+El Paraíso		MX	Chiapas	17.246	-92.557	1
+El Valle de La Unión		PA	Colón	9.238	-79.660	1
+Elling		DK	North Denmark	57.477	10.480	1
+El Roble		MX	Hidalgo	20.058	-98.758	1
+Elswick		GB	England	53.838	-2.881	1
+El Colorado		MX	Hidalgo	20.215	-99.002	1
+El Palmar		MX	Veracruz	19.388	-96.431	1
+El Robledo		ES	Castille-La Mancha	39.219	-4.281	1
+El Tintal		MX	Quintana Roo	20.892	-87.466	1
+El Capulín (La Nueva Pochota)		MX	Oaxaca	18.230	-96.278	1
+El Paraíso		MX	Veracruz	17.516	-95.143	1
+Elsau-Räterschen / Räterschen		CH	Zurich	47.499	8.796	1
+Elsau-Räterschen / Räterschen	Elsau-Raeterschen / Raeterschen	CH	Zurich	47.499	8.796	1
+Elwood		US	Utah	41.690	-112.141	1
+El Escobillo		MX	Veracruz	19.515	-97.198	1
+El Jaralito		MX	San Luis Potosí	22.039	-100.821	1
+El Naranjo		MX	Campeche	18.022	-91.128	1
+El Real de San Vicente		ES	Castille-La Mancha	40.136	-4.691	1
+El Refugio		MX	Sinaloa	25.996	-109.300	1
+Elaçmaz		TR	Van	38.466	43.990	1
+El Magueyal		MX	México	19.925	-99.580	1
+El Terrero		MX	Guerrero	17.122	-99.348	1
+El Olvera		MX	Hidalgo	20.270	-99.026	1
+El Bingú		MX	Hidalgo	20.592	-99.143	1
+El Jazmín		MX	Jalisco	19.653	-103.710	1
+El Pilar		MX	Michoacán	20.241	-101.402	1
+El Zapotillo		MX	Chiapas	16.837	-92.952	1
+El Galaneño		MX	Tamaulipas	25.761	-97.544	1
+El Mesón		MX	Guerrero	16.846	-99.059	1
+Elgin		US	Minnesota	44.130	-92.252	1
+El Ramal (Porvenir)		MX	Chiapas	15.866	-92.946	1
+El Progreso		MX	Puebla	18.560	-97.858	1
+El Caracol		MX	Guanajuato	20.567	-100.983	1
+El Salto de Espejo		MX	Guanajuato	20.450	-100.506	1
+El Zapote		MX	Guanajuato	21.735	-101.049	1
+El Espinalillo		MX	Guerrero	16.985	-100.127	1
+El Barrancón del Tío Blas (El Barrancón)		MX	Tamaulipas	25.016	-97.717	1
+El Recodo		MX	Sonora	27.077	-109.528	1
+El Potrero		MX	México	19.306	-99.994	1
+El Camalote		MX	Oaxaca	15.873	-96.624	1
+El Conejo		MX	Veracruz	19.531	-97.154	1
+El Durazno		MX	Durango	25.469	-106.929	1
+El Tumbo		MX	Chiapas	17.078	-91.626	1
+El Corozal		HN	Santa Bárbara Department	15.067	-88.617	1
+El Tejocote		MX	Guerrero	17.329	-98.658	1
+El Ocotón		HN	Copán Department	15.033	-88.883	1
+El Uvito		PA	Veraguas Province	8.120	-80.984	1
+El Carricito		MX	Sinaloa	25.975	-108.932	1
+El Rincón		MX	Hidalgo	20.273	-98.905	1
+Ellös		SE	Västra Götaland	58.183	11.467	1
+Ellös	Elloes	SE	Västra Götaland	58.183	11.467	1
+Elbridge		US	New York	43.035	-76.448	1
+El Carmen (El Desierto del Carmen)		MX	México	18.920	-99.557	1
+El Recodo de San José Axalco		MX	México	19.203	-98.903	1
+El Rayo		MX	Durango	25.521	-103.608	1
+El Tigre (Segunda Manzana de Crescencio Morales)		MX	Michoacán	19.474	-100.244	1
+El Escaño de Tepale		HN	Francisco Morazán Department	14.750	-87.067	1
+El Dorado		MX	Tabasco	17.883	-93.368	1
+El Tránsito		HN	Ocotepeque Department	14.383	-88.917	1
+El Moreno (San Miguel Moreno)		MX	Hidalgo	20.301	-99.174	1
+El Colorado		MX	Jalisco	20.770	-105.156	1
+El Zarzal		MX	Oaxaca	17.013	-95.037	1
+El Salvador		MX	Zacatecas	24.521	-100.867	1
+El Siviral		MX	Sonora	27.101	-109.503	1
+El Siviral (Jigica)		MX	Sonora	27.102	-109.501	1
+El Capulo (La Quebradora)		MX	Puebla	18.949	-98.269	1
+El Agua Dulcita		HN	Comayagua Department	14.700	-87.750	1
+El Coco		PA	Coclé	8.396	-80.354	1
+El Rusio		HN	Olancho Department	14.467	-86.367	1
+El Arenal		MX	Durango	24.060	-104.431	1
+El Cuije		MX	Coahuila	25.696	-103.341	1
+Ellecom		NL	Gelderland	52.032	6.088	1
+Electric City		US	Washington	47.932	-119.038	1
+El Dorado		CO	Meta Department	2.774	-72.868	1
+El Escoplo		MX	Guanajuato	20.910	-101.511	1
+El Huidero		MX	Veracruz	18.387	-95.179	1
+El Progreso Hidalgo		MX	México	18.846	-99.614	1
+El Huexco		MX	San Luis Potosí	21.341	-98.754	1
+El Progreso		MX	Chiapas	16.303	-91.927	1
+Ellerbe		US	North Carolina	35.071	-79.761	1
+Ellgau		DE	Bavaria	48.600	10.867	1
+El Tarter		AD	Canillo	42.580	1.654	1
+El Portal		MX	Chiapas	15.677	-92.096	1
+El Bajío (La Laguna)		MX	Jalisco	21.379	-101.950	1
+El Colorado		MX	México	20.096	-99.763	1
+El Arenal		MX	Guerrero	16.788	-99.713	1
+El Médano		ES	Canary Islands	28.046	-16.536	1
+Elgiszewo		PL	Kujawsko-Pomorskie	53.064	18.924	1
+Ellora		IN	Maharashtra	20.023	75.163	1
+El Capomo		MX	Nayarit	21.114	-105.121	1
+El Caracol		MX	Sinaloa	25.493	-108.746	1
+El Horizonte		MX	Chiapas	16.881	-92.959	1
+Elaiochóri		GR	East Macedonia and Thrace	40.820	24.244	1
+Ellsworth		US	Pennsylvania	40.112	-80.017	1
+Elsoff		DE	Rheinland-Pfalz	50.576	8.116	1
+El Puerto Lázaro Cárdenas		MX	Hidalgo	20.221	-99.021	1
+El Ébano		MX	Sinaloa	25.324	-108.184	1
+El Bajío		MX	Veracruz	19.006	-96.929	1
+El Vergelito		MX	Durango	25.716	-103.437	1
+Elizabeth		AU	South Australia	-34.720	138.670	1
+El Laurel		MX	México	19.356	-99.366	1
+El Terrero Sur		MX	San Luis Potosí	22.040	-100.909	1
+Eliman		CI	Comoé District	5.238	-3.204	1
+El Bocja		MX	Hidalgo	20.211	-98.917	1
+El Carmen		PE	Ica	-13.971	-75.729	1
+El Perico		MX	Guanajuato	20.357	-101.137	1
+El Zapote		MX	Tabasco	18.150	-92.956	1
+Elliott		US	Mississippi	33.683	-89.749	1
+El Cristo		PA	Coclé	8.254	-80.620	1
+El Pacífico		MX	Veracruz	20.274	-97.571	1
+El Copal		MX	Veracruz	20.618	-97.566	1
+El Coyul		MX	Guerrero	17.058	-98.253	1
+El Paraíso		MX	Guanajuato	21.027	-101.390	1
+El Limón		MX	Nayarit	22.305	-105.448	1
+El Aguacate		MX	Jalisco	19.226	-104.643	1
+El Baluarte		MX	Zacatecas	23.403	-103.035	1
+El Llano		MX	Michoacán	20.031	-102.378	1
+El Zapotalito		MX	Oaxaca	15.984	-97.549	1
+el Port de la Selva		ES	Catalonia	42.337	3.205	1
+El Triunfo		MX	Chiapas	14.991	-92.222	1
+El Zapote		MX	Veracruz	19.004	-95.991	1
+El Camarón		MX	Oaxaca	18.109	-96.203	1
+El Tule		MX	Guanajuato	20.526	-101.597	1
+El Zapotillo		MX	Jalisco	19.634	-104.441	1
+El Arroyo Colorado		MX	Michoacán	19.349	-102.056	1
+El Encanto		MX	Chiapas	16.340	-91.949	1
+El Ñuro		PE	Piura	-4.216	-81.172	1
+El Novillero		MX	Tabasco	18.250	-93.092	1
+El Ranchito y Refugio		MX	Tamaulipas	25.841	-97.355	1
+Elsie		US	Michigan	43.089	-84.387	1
+El Opochi		MX	Sinaloa	25.818	-108.203	1
+El Zapote		HN	Cortés Department	15.017	-87.850	1
+El Fresno		MX	Veracruz	19.638	-96.983	1
+El Estribo		MX	Coahuila	25.841	-103.102	1
+El Saucillo		MX	Querétaro	20.804	-100.197	1
+El Durazno de Cuauhtémoc		MX	México	19.915	-99.606	1
+El Progreso		MX	Chiapas	15.587	-92.217	1
+Elkhart Lake		US	Wisconsin	43.833	-88.018	1
+El Rosario		HN	Olancho Department	14.900	-86.683	1
+El Mirador		MX	Jalisco	20.576	-103.273	1
+Ellington		US	Missouri	37.242	-90.969	1
+El Toro		MX	Guanajuato	20.829	-101.907	1
+El Portillo de González		HN	Yoro Department	15.283	-87.600	1
+El Sargento		MX	Baja California Sur	24.084	-109.994	1
+Elm Creek		US	Nebraska	40.719	-99.372	1
+El Perico		HN	Choluteca Department	13.139	-87.032	1
+El Triunfo		MX	Puebla	19.226	-97.171	1
+Élos		GR	Peloponnese	36.833	22.698	1
+El Epazote		MX	Guerrero	17.367	-99.055	1
+El Grande		MX	Veracruz	19.435	-96.918	1
+El Meje		MX	Hidalgo	20.260	-98.916	1
+El Edén		HN	Cortés Department	14.950	-88.017	1
+El Papayo		PE	Piura	-4.997	-80.316	1
+El Potrero		MX	Guanajuato	20.264	-100.946	1
+El Rayo		MX	Hidalgo	21.234	-99.020	1
+Elie		GB	Scotland	56.193	-2.822	1
+Elleben		DE	Thuringia	50.867	11.083	1
+El Progreso		MX	Puebla	19.164	-97.049	1
+El Ermitano		HN	Santa Bárbara Department	15.250	-88.683	1
+El Yucateco		MX	Tabasco	18.211	-94.019	1
+El Arenal		BZ	Cayo District	17.024	-89.153	1
+El Rosario y el Quemado		MX	Tabasco	17.893	-92.921	1
+El Tarral		MX	Chiapas	15.215	-92.385	1
+El Buen Pastor		HN	Comayagua Department	14.867	-87.783	1
+Elmalı		TR	Bingöl	39.029	40.765	1
+Éloie		FR	Bourgogne-Franche-Comté	47.690	6.873	1
+El Campamento		MX	Veracruz	19.950	-97.169	1
+Elgg / Neu-Elgg		CH	Zurich	47.502	8.864	1
+El Filo		MX	Nayarit	22.380	-105.459	1
+El Tejabán		MX	Guanajuato	20.889	-101.231	1
+El Tambo		PE	Piura	-4.887	-81.004	1
+Elkhorn City		US	Kentucky	37.304	-82.351	1
+El Torno		ES	Extremadura	40.136	-5.944	1
+Elvington		GB	England	53.921	-0.935	1
+El Edén		MX	Guerrero	17.378	-100.139	1
+El Pinar		MX	Chiapas	16.758	-92.606	1
+El Desengaño		MX	Campeche	17.868	-90.448	1
+El Molinito		MX	Guanajuato	20.428	-101.071	1
+El Terrero		MX	Puebla	19.787	-97.948	1
+El Derrumbo		HN	Copán Department	14.750	-88.783	1
+El Naranjo		MX	Guerrero	18.358	-100.885	1
+El Cocal		PA	Los Santos Province	7.738	-80.279	1
+El Progreso		MX	Chiapas	17.409	-92.371	1
+El Durazno		HN	Francisco Morazán Department	14.137	-87.264	1
+El Pañuelito		MX	Sonora	29.207	-111.793	1
+El Huitussi y Anexos (El Huitussito)		MX	Sinaloa	25.644	-108.692	1
+El Zapote		MX	San Luis Potosí	22.210	-100.923	1
+El Derramadero		MX	Guanajuato	20.081	-101.129	1
+El Damo		MX	Hidalgo	20.328	-98.221	1
+El Salitre de Aguilares		MX	Guanajuato	20.318	-101.443	1
+Eldon		US	Iowa	40.919	-92.223	1
+Elciego		ES	Basque Country	42.516	-2.619	1
+El Paisano		MX	Veracruz	19.574	-97.099	1
+El Pueblito		MX	Michoacán	19.820	-101.930	1
+El Tepetate		MX	San Luis Potosí	24.174	-101.000	1
+Elham		GB	England	51.152	1.111	1
+El Corralito		MX	Chiapas	16.821	-92.254	1
+El Gobernador		MX	Jalisco	20.390	-102.456	1
+El Malacate		MX	Michoacán	19.541	-100.475	1
+El Pescadero		HN	El Paraíso Department	13.933	-86.550	1
+El Picacho		MX	Querétaro	20.117	-100.112	1
+El Rodeo		MX	Jalisco	19.840	-103.436	1
+El Refugio		MX	Nayarit	21.416	-104.775	1
+Elpersbüttel		DE	Schleswig-Holstein	54.072	9.047	1
+El Alambrado		MX	Tabasco	18.161	-92.791	1
+Elkville		US	Illinois	37.910	-89.236	1
+El Huizache		MX	México	19.593	-100.169	1
+El Palmito		MX	San Luis Potosí	21.249	-98.709	1
+El Sobrado		MX	Michoacán	19.514	-101.463	1
+Elliston		US	Virginia	37.217	-80.233	1
+El Pozo Santo (Crucero del Tule)		MX	Jalisco	19.326	-103.386	1
+El Carmen		MX	Guerrero	16.813	-98.758	1
+El Mandho		MX	Hidalgo	20.502	-99.236	1
+El Mil Diez		MX	Durango	23.800	-105.388	1
+El Carmen		MX	Chiapas	17.014	-92.038	1
+El Zapote		MX	Veracruz	18.736	-95.961	1
+El Lindero		MX	Querétaro	20.100	-100.133	1
+El Refugio de Agua Zarca		MX	Aguascalientes	22.361	-102.276	1
+El Rodeo		HN	El Paraíso Department	14.283	-86.600	1
+El Burgo Ranero		ES	Castille and León	42.422	-5.219	1
+El Porvenir		MX	Oaxaca	18.155	-96.216	1
+Elstervorstadt		DE	Saxony-Anhalt	51.864	12.691	1
+El Carrizal		MX	Chiapas	17.162	-93.077	1
+El Guayabo		HN	Valle Department	13.489	-87.444	1
+El Refugio		MX	Coahuila	25.432	-103.172	1
+El Vergel		MX	Sinaloa	24.717	-107.799	1
+Elmlohe		DE	Lower Saxony	53.587	8.743	1
+El Tigre		MX	Nayarit	22.503	-105.463	1
+Elitnyy		RU	Krasnodar Krai	45.334	38.128	1
+Eláti		GR	Thessaly	39.501	21.539	1
+El Bismarck		MX	Chihuahua	31.229	-107.579	1
+El Nacimiento		MX	Guanajuato	20.839	-101.815	1
+El Trapichillo		MX	Nayarit	21.574	-104.983	1
+Eliá		GR	Crete	35.303	25.232	1
+El Carrizal		MX	Chiapas	17.349	-92.420	1
+El Porvenir		MX	Veracruz	18.666	-95.352	1
+El Popotal		MX	Veracruz	18.246	-95.304	1
+El Ramillete		MX	Guanajuato	21.040	-101.767	1
+El Valenciano		MX	Michoacán	20.149	-102.457	1
+El Derramadero		MX	Coahuila	25.290	-101.283	1
+El Porvenir		MX	Oaxaca	18.508	-96.478	1
+Elmenhorst		DE	Schleswig-Holstein	53.546	10.535	1
+El Huayal		MX	San Luis Potosí	21.482	-98.599	1
+El Tezal		MX	Baja California Sur	22.904	-109.892	1
+El Granzal		HN	Ocotepeque Department	14.400	-88.867	1
+El Mirador		MX	Veracruz	18.901	-97.120	1
+El Palmito		MX	Sinaloa	23.562	-105.837	1
+Elk Mound		US	Wisconsin	44.873	-91.691	1
+El Chavarín		MX	Colima	19.201	-104.559	1
+El Rosario Xochitiopan		MX	Puebla	18.638	-97.957	1
+El Carrizal		MX	Hidalgo	20.499	-99.205	1
+Ellern		DE	Rheinland-Pfalz	49.982	7.644	1
+El Naranjo		MX	Guerrero	18.401	-99.535	1
+El Refugio		MX	Jalisco	20.527	-103.289	1
+El Azufre		MX	Chiapas	17.204	-92.646	1
+El Quelital		MX	San Luis Potosí	22.549	-100.194	1
+El Novillo		MX	Aguascalientes	22.019	-102.001	1
+El Claro		MX	Sonora	30.453	-111.202	1
+El Salitre		MX	Hidalgo	20.714	-99.332	1
+El Vergel		MX	Oaxaca	17.207	-96.793	1
+El Pabellón		MX	Guerrero	16.676	-99.017	1
+El Tejocotal		MX	Hidalgo	20.140	-98.127	1
+El Arenal		MX	Chiapas	15.083	-92.486	1
+El Limón		MX	Veracruz	20.838	-98.050	1
+El Almendro		ES	Andalusia	37.508	-7.270	1
+El Tepozán		MX	Zacatecas	22.334	-101.868	1
+El Triunfo		MX	Chiapas	16.464	-93.752	1
+Ellenz-Poltersdorf		DE	Rheinland-Pfalz	50.100	7.233	1
+Elsinore		US	Utah	38.683	-112.148	1
+El Arrayán		MX	Nayarit	22.334	-105.410	1
+El Salto la Venta (Barrio el Salto)		MX	México	19.701	-100.139	1
+El Galomo		MX	Guanajuato	21.060	-100.434	1
+El Carmen		MX	México	18.914	-99.718	1
+El Salitre		MX	Aguascalientes	21.820	-102.771	1
+Ellenboro		US	North Carolina	35.329	-81.759	1
+El Espinal		MX	Sinaloa	24.121	-106.893	1
+El Calvario		MX	Chiapas	17.315	-92.851	1
+El Chico		MX	Jalisco	19.563	-104.557	1
+El Campanario		MX	Veracruz	18.772	-97.194	1
+El Zapote		MX	Guerrero	17.007	-100.194	1
+El Colorado		MX	Oaxaca	15.716	-96.479	1
+El Limoncillo		MX	Oaxaca	16.523	-97.509	1
+El Polvo		MX	Aguascalientes	22.133	-102.108	1
+El Valerio		MX	México	19.653	-100.101	1
+El Remolino		MX	Zacatecas	21.364	-103.125	1
+Ellingstedt		DE	Schleswig-Holstein	54.475	9.411	1
+El Carmen		MX	Hidalgo	20.305	-99.826	1
+El Campesino		MX	Sinaloa	25.696	-108.686	1
+El Mirasol		MX	México	19.350	-99.332	1
+Elizabeth		US	West Virginia	39.063	-81.395	1
+El Calvario		MX	México	19.153	-99.624	1
+El Calvario		MX	Michoacán	19.800	-101.054	1
+El Fresno		MX	Zacatecas	23.665	-103.351	1
+El Troncón		MX	Durango	23.493	-104.387	1
+El Bethí		MX	Hidalgo	20.395	-99.225	1
+El Conejal		MX	Aguascalientes	21.917	-102.208	1
+El Alberto		MX	Hidalgo	20.416	-99.228	1
+El Toreador de Abajo		MX	Guanajuato	21.324	-100.549	1
+Ellis Lane		AU	New South Wales	-34.033	150.678	1
+El Porvenir		MX	Michoacán	19.668	-100.634	1
+El Vigía		MX	Morelos	19.011	-98.960	1
+El Peñón		CO	Santander Department	6.550	-72.833	1
+El Recreo		MX	Michoacán	19.109	-102.416	1
+El Terrero		MX	Guanajuato	20.138	-100.575	1
+El Jaralito		MX	San Luis Potosí	22.200	-101.049	1
+El Camalote		MX	Sinaloa	24.378	-107.302	1
+El Vergel		MX	Morelos	18.590	-99.035	1
+el Campell / Alcampell		ES	Aragon	41.906	0.432	1
+El Álamo		MX	México	20.208	-99.794	1
+El Retiro		MX	Chiapas	15.205	-92.426	1
+Elmenhorst		DE	Mecklenburg-Vorpommern	54.214	13.075	1
+El Durazno		MX	Hidalgo	20.532	-99.220	1
+Elkesley		GB	England	53.273	-0.971	1
+El Manguito		MX	Chiapas	15.759	-93.528	1
+El Zapote		MX	Veracruz	18.959	-97.144	1
+El Chanal		MX	Colima	19.295	-103.706	1
+El Capulín		MX	Veracruz	19.737	-96.721	1
+El Naranjo		MX	México	18.384	-100.292	1
+El Progreso		MX	Chiapas	17.281	-91.869	1
+El Verde		MX	Nayarit	21.452	-104.829	1
+El Ideal		MX	Quintana Roo	20.881	-87.544	1
+El Porvenir		MX	Sinaloa	25.932	-109.097	1
+El Centinela		MX	San Luis Potosí	22.073	-98.654	1
+El Mezquital		MX	Hidalgo	20.373	-99.021	1
+El Quemado		MX	Guerrero	17.193	-100.289	1
+El Ojite		MX	San Luis Potosí	21.970	-99.116	1
+El Refugio		MX	Zacatecas	22.615	-102.327	1
+El Cerrito Itzícuaro		MX	Michoacán	19.669	-101.280	1
+El Naranjo		MX	Guerrero	17.702	-99.746	1
+El Jagüey Grande		MX	Querétaro	20.729	-99.913	1
+El Jagüey Grande	El Jagueey Grande	MX	Querétaro	20.729	-99.913	1
+El Tule		MX	Chihuahua	27.054	-106.266	1
+Eloxochitlán de Flores Magón		MX	Oaxaca	18.177	-96.876	1
+El Escobillal		MX	Veracruz	18.581	-95.424	1
+El Rito		US	New Mexico	36.343	-106.189	1
+Eldred		US	Pennsylvania	41.958	-78.385	1
+Elmwood		US	Wisconsin	44.781	-92.146	1
+El Rodeo		MX	Chiapas	15.475	-92.273	1
+Eláti		GR	West Macedonia	39.979	21.823	1
+El Chapo		MX	Veracruz	18.046	-94.351	1
+Élincourt-Sainte-Marguerite		FR	Hauts-de-France	49.525	2.817	1
+El Hato		MX	Veracruz	17.996	-94.961	1
+El Mirador		MX	Querétaro	20.441	-99.951	1
+El Real de Santa María		PA	Darién	8.108	-77.734	1
+El Tepuche		MX	Sinaloa	24.943	-107.349	1
+El Congo		PA	Coclé	8.443	-80.421	1
+El Sol		PE	Lima region	-11.044	-77.592	1
+El Pensil		MX	Tamaulipas	22.705	-99.401	1
+El Jagüey		MX	Guerrero	17.490	-99.146	1
+El Jagüey	El Jagueey	MX	Guerrero	17.490	-99.146	1
+El Peñón		MX	Guanajuato	20.628	-100.643	1
+El Piñal		MX	San Luis Potosí	21.251	-98.749	1
+El Porvenir		MX	Zacatecas	22.819	-102.226	1
+Elifoğlu		TR	Gaziantep	36.947	37.989	1
+El Pozo		MX	Puebla	20.515	-97.973	1
+El Tizatillo		HN	Francisco Morazán Department	14.002	-87.198	1
+El Zopilote		MX	Sinaloa	25.748	-108.350	1
+El Tepehuaje		MX	Michoacán	20.070	-102.398	1
+El Limón		MX	Michoacán	20.147	-102.411	1
+El Sauce (Cerro Grande)		MX	Veracruz	18.712	-96.067	1
+El Tecomate		MX	Puebla	20.771	-97.772	1
+El Triunfo		MX	Puebla	19.232	-97.037	1
+El Balzamar		MX	Guerrero	17.574	-99.809	1
+El Madrigaleño		MX	Nayarit	21.685	-105.331	1
+El Infiernillo		MX	Guanajuato	20.270	-101.843	1
+El Progreso		MX	Puebla	19.897	-97.543	1
+El Sacrificio		MX	Sinaloa	25.426	-108.630	1
+El Rosario		MX	Oaxaca	16.863	-97.978	1
+El Terrero		MX	Guerrero	16.562	-98.439	1
+El Sauce		MX	Veracruz	19.100	-96.367	1
+El Sabino		MX	Michoacán	20.002	-102.941	1
+El Garrobo		ES	Andalusia	37.626	-6.172	1
+El Naranjo		MX	Chiapas	17.461	-92.069	1
+El Prado Pacayal		MX	Chiapas	16.679	-91.668	1
+El Puente		MX	Nayarit	21.850	-105.247	1
+El Centro		MX	Zacatecas	23.390	-103.303	1
+Elota		MX	Sinaloa	23.970	-106.712	1
+El Chaparrón		MX	Chiapas	14.978	-92.245	1
+El Tigre		MX	Guanajuato	20.235	-101.269	1
+El Triunfo		MX	Veracruz	19.070	-96.871	1
+El Carmen		MX	Chiapas	15.031	-92.163	1
+El Riíto		MX	Hidalgo	20.577	-99.630	1
+El Progreso (Chintul)		MX	Chiapas	17.239	-93.582	1
+El Álamo		MX	Hidalgo	20.095	-98.711	1
+Elmalı		TR	Bursa Province	40.516	29.881	1
+El Camarón		MX	Oaxaca	18.064	-96.801	1
+El Limón		MX	Nayarit	21.358	-104.640	1
+El Perdigón		ES	Castille and León	41.413	-5.753	1
+El Picacho (San Antonio el Picacho)		MX	México	19.018	-99.470	1
+El Tesoro		MX	México	20.251	-99.871	1
+Elkton		US	Michigan	43.819	-83.181	1
+El Rosalito		MX	Guanajuato	21.376	-100.640	1
+El Tepamal		MX	Michoacán	19.241	-101.617	1
+El Zarco		MX	Guerrero	17.617	-101.408	1
+El Bejuco		MX	Guerrero	16.974	-100.103	1
+El Clavo		MX	Chiapas	17.385	-91.631	1
+El Durazno		MX	México	19.194	-100.204	1
+El Terrero		MX	Michoacán	19.052	-102.650	1
+El Espíritu		MX	Hidalgo	20.587	-99.166	1
+El Garcero		MX	Colima	19.056	-104.231	1
+El Jagüey		MX	Veracruz	17.967	-94.566	1
+El Jagüey	El Jagueey	MX	Veracruz	17.967	-94.566	1
+Éloise		FR	Auvergne-Rhône-Alpes	46.080	5.861	1
+El Rodeo		MX	Querétaro	20.351	-99.977	1
+El Salitre		MX	Zacatecas	22.403	-101.781	1
+El Sesteadero		PA	Los Santos Province	7.746	-80.251	1
+El Tule		MX	Hidalgo	20.736	-99.358	1
+El Vainillo		MX	Sinaloa	23.206	-106.261	1
+El Valle de las Delicias		MX	Aguascalientes	22.316	-102.219	1
+El Jaral		MX	México	19.521	-99.627	1
+El Recodo		MX	Nayarit	22.522	-105.343	1
+El Xothí		MX	Hidalgo	20.404	-99.173	1
+Eliaçık		TR	Ağrı	39.737	43.143	1
+Elmo		US	Texas	32.722	-96.165	1
+El Faisán		MX	Veracruz	20.185	-97.011	1
+El Palmar		MX	Guerrero	17.650	-99.603	1
+El Veinticinco		MX	Veracruz	18.022	-94.338	1
+El Pingo		AR	Entre Rios	-31.582	-59.894	1
+El Edén		MX	Chiapas	15.060	-92.300	1
+El Saltillo		MX	México	20.022	-99.669	1
+El Bejucal		MX	Veracruz	20.805	-97.658	1
+El Edén		MX	Chiapas	17.274	-91.558	1
+El Cacalote		MX	Oaxaca	15.954	-97.352	1
+El Farallón		MX	Veracruz	19.637	-96.410	1
+Elmore		AU	Victoria	-36.495	144.611	1
+El Mármol		MX	Guanajuato	20.217	-101.733	1
+El Tamarindo		MX	Guerrero	16.849	-99.515	1
+Eliaçık		TR	Diyarbakır Province	37.908	40.585	1
+Elsnigk		DE	Saxony-Anhalt	51.791	12.057	1
+El Álamo		MX	Puebla	20.374	-98.042	1
+El Cajón		MX	Hidalgo	20.385	-99.628	1
+Elsen		NL	Overijssel	52.270	6.539	1
+El Mejay		MX	Hidalgo	20.386	-99.182	1
+El Herrumblar		ES	Castille-La Mancha	39.400	-1.617	1
+El Rubio		DO	Santiago Province	19.370	-71.070	1
+El Águila		MX	Tabasco	17.654	-91.264	1
+El Coyote		MX	Sinaloa	25.673	-108.241	1
+El Pozo		MX	Chiapas	16.852	-92.572	1
+El Refugio		MX	Guanajuato	20.963	-101.897	1
+El Zapote		MX	Guerrero	16.836	-99.093	1
+El Salitral		MX	Veracruz	18.657	-95.993	1
+El Encanto		MX	Veracruz	17.994	-94.122	1
+El Quemado		MX	Durango	25.710	-103.379	1
+El Salitre		MX	Sinaloa	25.437	-108.132	1
+Elizabethtown		US	New York	44.216	-73.591	1
+El Ocotal		MX	Chiapas	17.201	-92.752	1
+El Zapotal		MX	Veracruz	21.482	-97.787	1
+El Arco		MX	Michoacán	20.254	-101.573	1
+El Cabellal		MX	Veracruz	20.250	-96.991	1
+El Carrizal		MX	San Luis Potosí	21.187	-98.836	1
+El Cedral		MX	Quintana Roo	20.951	-87.551	1
+El Gancho		MX	Chiapas	14.567	-92.259	1
+Ellibaş		TR	Bartın	41.458	32.259	1
+El Hoxton		MX	Veracruz	21.716	-98.511	1
+El Progreso		MX	Puebla	19.385	-97.289	1
+El Coyol		MX	Hidalgo	21.062	-99.001	1
+El Ocotal		MX	Chiapas	17.282	-92.504	1
+Elshof		NL	Overijssel	52.393	6.200	1
+El Cedral		MX	Oaxaca	18.019	-96.074	1
+El Paso		MX	Michoacán	19.557	-100.356	1
+El Porvenir Chopopo		MX	Veracruz	21.369	-98.173	1
+El Salitre		MX	México	18.823	-99.667	1
+Elizabeth		US	Illinois	42.318	-90.222	1
+El Platanar		MX	Chiapas	15.084	-92.162	1
+El Resbalón		MX	Nayarit	22.395	-105.301	1
+El Aguacate Terrero		MX	Veracruz	21.418	-98.427	1
+El Caracol		MX	Michoacán	19.570	-100.755	1
+El Tepec		MX	Jalisco	21.841	-103.774	1
+El Barro		MX	Durango	25.835	-103.394	1
+Elafónisos		GR	Peloponnese	36.508	22.979	1
+El Cardo		PE	Arequipa	-16.603	-72.727	1
+El Espejo		MX	Guanajuato	20.889	-101.360	1
+El Picacho		MX	Guanajuato	21.073	-100.189	1
+El Picazo		ES	Castille-La Mancha	39.450	-2.083	1
+Elkhart		US	Iowa	41.792	-93.522	1
+El Berrueco		ES	Madrid	40.886	-3.558	1
+El Progreso (Villa Esmeralda)		MX	México	19.687	-99.084	1
+El Manacal		MX	Chiapas	15.103	-92.218	1
+El Refugio		MX	Michoacán	20.279	-102.233	1
+El Cedro		MX	Veracruz	20.476	-97.209	1
+El Peral		ES	Castille-La Mancha	39.500	-1.900	1
+El Resplandor		MX	Guanajuato	21.002	-101.605	1
+El Mirador (San Francisco)		MX	Puebla	19.537	-97.662	1
+El Nuevo Encino (El Encino)		MX	Tamaulipas	23.139	-99.114	1
+El Sauzal		MX	Veracruz	18.182	-95.222	1
+Elnes		FR	Hauts-de-France	50.689	2.126	1
+El Corozal		MX	Tabasco	18.002	-92.752	1
+El Castillo de La Concepción		NI	Río San Juan Department	11.019	-84.397	1
+El Quemado		MX	Sinaloa	23.534	-106.480	1
+El Veladero (Veladero Morelos)		MX	Guerrero	16.931	-99.886	1
+El Abra (San Felipe)		MX	San Luis Potosí	21.975	-98.922	1
+El Triunfo		MX	Chiapas	17.217	-93.054	1
+El Chipilín		MX	Chiapas	15.121	-92.427	1
+Elokobabo		CI	Comoé District	5.176	-2.925	1
+El Capulín		MX	Tabasco	17.706	-91.086	1
+El Murciélago		MX	Guanajuato	20.696	-100.981	1
+El Pedregal		MX	Hidalgo	19.936	-99.235	1
+Elkton		US	South Dakota	44.236	-96.481	1
+El Carmelo		MX	Chiapas	16.932	-93.121	1
+El Pando		MX	Veracruz	19.196	-96.288	1
+El Porvenir		MX	Veracruz	18.628	-96.898	1
+Elm		CH	Glarus	46.919	9.172	1
+El Colongo		MX	Michoacán	20.104	-102.371	1
+El Peñón		CO	Cundinamarca	5.253	-74.291	1
+El Millón		MX	Chihuahua	31.456	-106.201	1
+El Palmito		MX	Michoacán	20.212	-101.946	1
+El Estanco		MX	México	18.902	-100.260	1
+Elsenheim		FR	Grand Est	48.162	7.498	1
+El Salto		MX	Guerrero	16.685	-98.996	1
+El Zapotito		MX	Veracruz	19.448	-96.438	1
+El Progreso		MX	Chiapas	15.087	-92.198	1
+El Puente		MX	Guerrero	17.155	-99.404	1
+El Maluco		MX	Jalisco	20.461	-102.303	1
+El Pozo		MX	Sinaloa	24.911	-107.254	1
+El Olivo		MX	Michoacán	19.328	-100.612	1
+El Rastrojo		MX	Oaxaca	17.158	-97.957	1
+El Romeral		MX	Guanajuato	20.582	-101.461	1
+Elzange		FR	Grand Est	49.362	6.286	1
+El Rodeo		MX	Guanajuato	19.962	-100.624	1
+El Vergel		MX	Oaxaca	16.641	-96.751	1
+El Ciervo		MX	Veracruz	20.026	-96.774	1
+El Diezmo		MX	Guanajuato	20.429	-101.016	1
+El Golán		MX	Morelos	18.941	-99.009	1
+El Matadero		MX	Sinaloa	22.997	-106.048	1
+Elmacık		TR	Düzce	40.829	30.981	1
+El Aserradero		MX	Hidalgo	19.955	-98.327	1
+El Arenal		MX	Veracruz	19.426	-96.375	1
+El Bondho		MX	Hidalgo	20.286	-99.005	1
+El Carmen		MX	Guanajuato	21.241	-100.321	1
+El Chaparral		MX	Veracruz	19.871	-96.650	1
+El Huisache (Tercera Manzana de Dexcani Alto)		MX	México	19.947	-99.488	1
+El Chamizal		MX	Hidalgo	20.169	-98.930	1
+El Jardín		MX	Chiapas	16.970	-91.531	1
+El Pinalito		MX	Hidalgo	21.023	-99.164	1
+El Pueblito (El Realito)		MX	Sinaloa	25.839	-108.142	1
+Elyashiv		IL	Central District	32.381	34.910	1
+El Chino		MX	Zacatecas	22.322	-101.659	1
+Elvange		LU	Remich	49.505	6.316	1
+El Alamito Buenavista		MX	Sonora	29.178	-110.852	1
+El Novillero		MX	Guanajuato	20.394	-101.575	1
+El Limón		MX	Nayarit	21.842	-105.320	1
+El Tepetate		MX	Zacatecas	22.393	-101.703	1
+El Gigante		MX	Michoacán	19.971	-100.450	1
+El Mirador		MX	Jalisco	21.167	-102.871	1
+El Carasol		MX	Oaxaca	16.514	-97.781	1
+El Duende		US	New Mexico	36.074	-106.120	1
+El Platanar (Santa María Guadalupe el Platanar)		MX	Guerrero	17.488	-98.506	1
+El Cabellal		MX	Veracruz	20.546	-97.361	1
+El Cambil		MX	Chiapas	15.428	-92.321	1
+El Pichi		MX	Tabasco	17.917	-91.018	1
+Elmore City		US	Oklahoma	34.623	-97.396	1
+El Chapaneal		MX	México	18.948	-99.953	1
+El Ciruelar		MX	Guerrero	17.168	-100.429	1
+El Estrecho		ES	Murcia	37.629	-0.830	1
+El Nispo		MX	Michoacán	19.887	-101.225	1
+El Palenque Palotal		MX	Veracruz	18.968	-96.979	1
+Elie		CA	Manitoba	49.905	-97.761	1
+El Aguaje		MX	Veracruz	19.416	-96.617	1
+El Cerrito		MX	San Luis Potosí	21.760	-100.689	1
+El Fresno San Agustín		MX	México	19.409	-99.983	1
+El Vigía		MX	Oaxaca	15.721	-96.470	1
+El Carricillo		MX	Guanajuato	21.316	-99.834	1
+El Centenario		MX	Nayarit	22.511	-105.364	1
+El Ejido (Ejido Guerrero)		MX	Guerrero	18.504	-99.604	1
+El Lobo		MX	Querétaro	21.292	-99.118	1
+El Súchil		MX	Veracruz	17.512	-95.027	1
+El Pocito (El Pocito de la Virgen)		MX	Guanajuato	20.401	-100.625	1
+El Zarco		MX	Morelos	18.919	-99.066	1
+El Guayabo		MX	Guerrero	16.939	-99.207	1
+El Dadhó		MX	Hidalgo	20.407	-99.235	1
+El Refugio (El Maguey)		MX	Jalisco	21.428	-101.795	1
+El Cocoyult (Coacoyul)		MX	Guerrero	16.761	-99.490	1
+El Moquetito		MX	Tamaulipas	25.492	-97.772	1
+El Huinacaxtle		MX	Sinaloa	24.384	-107.292	1
+El Correo		MX	Michoacán	19.630	-101.418	1
+El Rincón		MX	México	19.957	-99.651	1
+Ellendale		US	Minnesota	43.873	-93.301	1
+El Bonxhí		MX	México	20.075	-99.739	1
+El Paraíso		MX	Veracruz	18.030	-95.514	1
+El Barrete		MX	México	19.972	-99.617	1
+El Caro		MX	Sonora	26.868	-109.715	1
+El Golpe		MX	Tabasco	18.330	-93.534	1
+El Roble		MX	Sinaloa	23.925	-106.819	1
+El Bongo		PA	Veraguas Province	7.949	-81.048	1
+El Campanario		MX	Veracruz	18.766	-96.977	1
+El Pilar		MX	Durango	25.727	-103.363	1
+El Bule		MX	Sinaloa	25.884	-109.291	1
+El Cuarenteño		MX	Nayarit	21.457	-105.030	1
+El Fuerte		MX	Zacatecas	22.652	-102.741	1
+El Nacimiento		MX	Guanajuato	20.477	-101.070	1
+Elwood		US	Nebraska	40.590	-99.861	1
+El Manzanito Tepantepec		MX	Oaxaca	16.969	-97.031	1
+El Morro		MX	Baja California	28.043	-115.187	1
+El Palmar		MX	Tabasco	17.447	-91.038	1
+El Paraíso		MX	Querétaro	20.532	-100.395	1
+Elloree		US	South Carolina	33.531	-80.572	1
+El Crucero		MX	Chiapas	16.800	-92.566	1
+El Fortín Alto		MX	Oaxaca	17.609	-97.198	1
+El Paso		US	Wisconsin	44.770	-92.344	1
+El Potosí		MX	Durango	23.948	-104.102	1
+Élincourt		FR	Hauts-de-France	50.045	3.371	1
+Eldsberga		SE	Halland	56.600	13.000	1
+Ellingham		GB	England	52.481	1.488	1
+Elton		GB	England	52.531	-0.395	1
+El Mical		MX	Tabasco	17.832	-91.061	1
+El Nance		PA	Panamá Oeste Province	8.471	-79.966	1
+El Ahijadero		MX	Zacatecas	23.319	-103.142	1
+El Bordonal		MX	Guerrero	16.973	-100.018	1
+El Longoreño		MX	Tamaulipas	25.834	-97.396	1
+El Otate		MX	Veracruz	18.803	-96.895	1
+El Pedregal de Arriba		MX	Guanajuato	20.400	-101.706	1
+El Salto		MX	Guanajuato	20.050	-101.183	1
+El Tambor		MX	Nayarit	21.747	-105.035	1
+El Naranjito		MX	Tabasco	17.835	-91.148	1
+El Volantín		MX	Guanajuato	20.444	-101.782	1
+Eleva		US	Wisconsin	44.576	-91.470	1
+El Crucero		MX	Sonora	30.773	-110.872	1
+El Lechugal		MX	Campeche	18.602	-90.424	1
+El Nuevo Condado		MX	Guanajuato	20.931	-101.443	1
+El Batallón		MX	Sinaloa	24.765	-107.590	1
+El Pinabeto		MX	Chiapas	17.207	-92.959	1
+El Saucillo		MX	Aguascalientes	22.258	-102.298	1
+El Triunfo		MX	Sonora	28.845	-111.430	1
+Elaiónas		GR	West Greece	38.199	22.172	1
+Elmacık		TR	Aksaray	38.222	34.183	1
+El Cerrito		MX	México	19.685	-99.500	1
+El Mango		MX	Michoacán	19.477	-100.450	1
+El Romeral		MX	Querétaro	20.537	-100.495	1
+El Colorado		MX	Michoacán	20.168	-101.937	1
+El Remance		MX	Guerrero	18.178	-100.333	1
+El Rincón		MX	Veracruz	21.440	-98.302	1
+El Santiago		MX	Guerrero	16.760	-98.206	1
+Elysian		US	Minnesota	44.199	-93.674	1
+El Bebedero		MX	Chiapas	17.398	-92.648	1
+El Durazno		MX	Hidalgo	20.134	-98.859	1
+El Porvenir		MX	Oaxaca	16.649	-94.785	1
+El Refugio (El Conejo)		MX	Durango	23.975	-104.700	1
+El Saucillo		MX	Guanajuato	20.694	-101.711	1
+El Aguaje (La Albarada)		MX	Chiapas	16.687	-92.590	1
+El Limoncito		MX	Chiapas	17.884	-93.334	1
+El Carrizal		MX	San Luis Potosí	21.603	-98.745	1
+El Roble		PA	Chiriquí Province	8.508	-82.776	1
+El Rosario		MX	Chiapas	17.806	-92.100	1
+El Gigante		MX	Aguascalientes	22.208	-102.249	1
+El Hule Nuevo		MX	Veracruz	21.636	-98.556	1
+El Zapote		MX	Guanajuato	21.005	-100.301	1
+Elba		US	New York	43.077	-78.187	1
+El Bayo 1ra. Sección (Granada)		MX	Tabasco	17.836	-92.496	1
+El Coahuayote (El Arco)		MX	Jalisco	19.610	-103.356	1
+El Naranjal		MX	Quintana Roo	19.642	-88.784	1
+Elosso		CI	Lagunes District	5.768	-4.810	1
+El Flor		PA	Chiriquí Province	8.571	-82.439	1
+El Progreso		MX	Oaxaca	18.126	-96.546	1
+El Porvenir		PA	Chiriquí Province	8.232	-81.834	1
+Eláteia		GR	Thessaly	39.811	22.538	1
+El Escalanar		MX	Veracruz	19.730	-96.726	1
+El Aguaje		MX	Guerrero	18.196	-100.359	1
+El Buena		MX	Hidalgo	20.635	-99.144	1
+El Crucero (Estación Pedernales)		MX	Veracruz	22.178	-97.948	1
+El Triunfo 2da. Sección		MX	Chiapas	17.582	-93.267	1
+Elnora		US	Indiana	38.878	-87.086	1
+El Salteador		MX	Guanajuato	20.139	-101.077	1
+El Tremesino		MX	Michoacán	19.187	-100.440	1
+Eleónas		GR	Central Greece	38.363	23.443	1
+El Calvario		MX	Guerrero	18.287	-99.816	1
+Eldridgeville		BZ	Toledo District	16.138	-88.841	1
+El Capulín		MX	Guerrero	17.293	-98.798	1
+El Caulote		MX	Michoacán	19.124	-102.131	1
+El Tecorral		MX	Guerrero	16.903	-99.270	1
+Elifelet		IL	Northern District	32.947	35.548	1
+El Mango		MX	Veracruz	19.323	-96.387	1
+El Fresno de la Reforma		MX	Michoacán	19.958	-101.764	1
+El Portezuelo		MX	Jalisco	20.600	-104.046	1
+El Uno		MX	Sinaloa	25.859	-108.910	1
+Elgin		US	Iowa	42.957	-91.631	1
+El Santo		PA	Chiriquí Province	8.565	-82.678	1
+El Mamey		MX	Veracruz	20.770	-98.300	1
+El Tablón		MX	Hidalgo	20.419	-99.188	1
+El Campito		MX	Chiapas	14.676	-92.175	1
+El Tule		MX	Jalisco	20.717	-102.441	1
+El Cerrito del Arenal		MX	Guanajuato	20.971	-100.436	1
+El Ixcán		MX	Chiapas	16.087	-91.093	1
+El Lindero		MX	Querétaro	21.281	-99.501	1
+El Naranjo		MX	Veracruz	18.137	-94.771	1
+El Buzón		MX	Veracruz	19.157	-96.351	1
+El Ocotal		MX	Hidalgo	20.398	-98.094	1
+El Posquelite		MX	Guerrero	17.675	-101.566	1
+El Rincón		MX	Veracruz	21.318	-98.055	1
+Elberfeld		US	Indiana	38.160	-87.448	1
+El Tunal		MX	Coahuila	25.421	-100.636	1
+El Salto		MX	Veracruz	18.652	-96.039	1
+El Paraíso		MX	Chiapas	17.764	-93.231	1
+El Villar de Arnedo		ES	La Rioja	42.321	-2.095	1
+Elmwood		US	Nebraska	40.842	-96.294	1
+El Fuerte		MX	Tamaulipas	22.425	-98.087	1
+Elk Horn		US	Iowa	41.592	-95.060	1
+El Maluco		MX	Guanajuato	20.936	-101.289	1
+El Sauz de Cebolletas		MX	Guanajuato	20.262	-100.375	1
+Elmore		US	Minnesota	43.505	-94.088	1
+El Arco		MX	Veracruz	19.933	-97.240	1
+El Palmar		MX	Tabasco	18.104	-93.194	1
+El Soldado Anónimo		MX	Michoacán	19.600	-100.345	1
+El Zapote (Cerrito Blanco)		MX	San Luis Potosí	22.460	-101.114	1
+El Castillo		MX	Jalisco	20.369	-102.215	1
+El Cerro de las Huertas		MX	Oaxaca	16.566	-96.701	1
+El Llano		MX	Michoacán	19.152	-100.901	1
+El Retiro		MX	Chiapas	16.800	-92.458	1
+Elgin		US	North Dakota	46.404	-101.846	1
+El Lindero		MX	Veracruz	18.965	-97.169	1
+El Mocúzarit (Conicárit)		MX	Sonora	27.215	-109.097	1
+El Rosario		MX	Jalisco	21.607	-102.748	1
+El Saucillo		MX	Hidalgo	20.318	-99.708	1
+El Terrero		MX	Michoacán	19.230	-101.524	1
+Elford		GB	England	52.691	-1.721	1
+Elgin		US	Nebraska	41.983	-98.084	1
+Elmenhorst		DE	Mecklenburg-Vorpommern	53.993	11.124	1
+Elsah		US	Illinois	38.956	-90.360	1
+El Capulín Primera Sección		MX	México	19.304	-99.958	1
+El Caudillo del Sur		MX	Morelos	18.864	-99.091	1
+Elston		GB	England	53.024	-0.869	1
+El Potrero		MX	Nuevo León	26.404	-100.430	1
+El Capulín		MX	Michoacán	19.877	-100.152	1
+El Tomatal		MX	Oaxaca	15.786	-96.921	1
+El Álamo		MX	Guanajuato	21.227	-100.720	1
+El Puente		MX	Guanajuato	21.034	-101.711	1
+El Sabino		MX	Michoacán	19.292	-101.972	1
+El Cachanilla		MX	Baja California Sur	23.718	-110.282	1
+El Chaparro		MX	Michoacán	19.621	-100.613	1
+El Jabalí		MX	San Luis Potosí	21.892	-99.236	1
+El Jobo		MX	Veracruz	19.132	-96.724	1
+El Paso Real		MX	Jalisco	19.605	-103.959	1
+Elxleben		DE	Thuringia	50.867	11.050	1
+El Medineño		MX	Jalisco	20.867	-103.779	1
+El Roble		MX	Veracruz	19.412	-96.734	1
+El Huitchaca		MX	Sonora	26.881	-109.693	1
+El Paraíso		MX	Oaxaca	17.027	-96.776	1
+El Puente (Ejido Guayabos)		MX	San Luis Potosí	21.700	-99.475	1
+El Recodo		MX	Sinaloa	23.407	-106.213	1
+El Sifón		MX	México	19.177	-100.232	1
+El Charcón		MX	Guanajuato	20.736	-101.911	1
+El Coco		MX	Morelos	18.591	-99.313	1
+El Mezquite		MX	Sinaloa	25.611	-107.872	1
+El Potrero Oriental		MX	Guerrero	17.162	-99.497	1
+Élafos		GR	Central Macedonia	40.374	22.397	1
+El Barranco Azul		MX	Tamaulipas	24.400	-99.116	1
+El Espino		PA	Veraguas Province	8.195	-80.960	1
+El Tejoruco		MX	Guerrero	17.240	-99.123	1
+El Gigante		MX	Michoacán	19.850	-100.195	1
+El Retiro		MX	Chiapas	16.796	-92.362	1
+El Talayote		MX	Guanajuato	20.427	-100.633	1
+El Carrizal		MX	Baja California Sur	23.784	-110.312	1
+El Limón Guadalupe		MX	Guerrero	17.142	-98.239	1
+El Rincón		MX	Puebla	20.435	-98.006	1
+El Congreso		MX	Chiapas	16.050	-93.790	1
+El Mogote		MX	Guerrero	18.680	-99.563	1
+El Tamarindo		MX	Veracruz	18.810	-96.738	1
+El Torreón		MX	Chihuahua	28.323	-105.415	1
+El Escalón		MX	Chiapas	16.706	-92.518	1
+El Jobo Aquiche		MX	Veracruz	21.390	-98.301	1
+El Potrerito (El Potrero)		MX	México	18.972	-99.772	1
+El Tepache		MX	Veracruz	17.501	-94.821	1
+El Chamizal		MX	Tabasco	17.497	-91.055	1
+El Mirador		MX	San Luis Potosí	21.895	-100.854	1
+El Salitre		MX	Michoacán	19.898	-101.314	1
+El Alamito		MX	Sinaloa	25.844	-108.479	1
+El Costoche		MX	Oaxaca	16.402	-96.391	1
+El Guayabal		MX	Veracruz	20.171	-96.874	1
+El Pueblito		MX	Durango	23.968	-104.721	1
+El Cedral		MX	Oaxaca	18.367	-96.480	1
+El Granado		ES	Andalusia	37.520	-7.416	1
+Eloxochitlán		MX	Hidalgo	20.747	-98.808	1
+El Charco		MX	Guanajuato	20.144	-101.130	1
+El Rincón		MX	Querétaro	20.262	-100.206	1
+El Viejón Nuevo		MX	Veracruz	19.688	-96.411	1
+El Platanar		MX	México	18.830	-99.458	1
+El Potrerillo		MX	Veracruz	19.059	-97.164	1
+El Potrero		MX	México	19.184	-99.403	1
+El Tejero		MX	Michoacán	19.875	-100.391	1
+Elsbach		AT	Lower Austria	48.252	16.050	1
+El Aguacate		MX	Chiapas	14.842	-92.428	1
+El Carrizo		MX	Guerrero	16.924	-99.221	1
+El Mohón		MX	Puebla	19.908	-97.281	1
+El Guayabo		MX	Guerrero	18.159	-100.278	1
+El Cacalote		MX	Jalisco	19.844	-104.281	1
+El Cedral		MX	Veracruz	20.253	-97.336	1
+El Diamante		MX	Chiapas	17.133	-91.723	1
+El Sabino		MX	San Luis Potosí	22.027	-99.552	1
+El Zapotal		MX	Veracruz	18.281	-95.390	1
+El Sitio		MX	Hidalgo	20.364	-99.844	1
+El Granjeno		MX	Querétaro	20.422	-100.323	1
+El Amole		MX	Sinaloa	25.387	-108.439	1
+El Chirimoyo		MX	Guerrero	17.344	-98.889	1
+El Remolino		MX	Veracruz	18.296	-95.263	1
+El Amate		MX	Veracruz	18.541	-96.382	1
+El Grado		ES	Aragon	42.151	0.223	1
+El Ranchito		MX	Sinaloa	25.966	-108.949	1
+El Rosario		MX	Puebla	19.224	-97.076	1
+El Amarillo		MX	Jalisco	20.631	-103.894	1
+El Olvido (San Francisco)		MX	Veracruz	19.029	-97.114	1
+El Maguey		MX	Veracruz	18.072	-95.701	1
+El Rincón		MX	Nayarit	21.564	-104.932	1
+El Tabacal		MX	Guerrero	17.114	-99.343	1
+El Madronal		MX	Chiapas	15.283	-92.707	1
+El Salitre		MX	Michoacán	20.167	-102.375	1
+El Tepetate		MX	Puebla	20.427	-97.786	1
+Elyapan		TR	Balıkesir	39.436	28.003	1
+El Capulín		MX	Guerrero	16.921	-98.440	1
+El Nuevo Refugio		MX	Guanajuato	20.898	-101.396	1
+El Paraíso (Mecoxtla)		MX	Mexico City	19.324	-98.976	1
+El Carrizal		MX	Guerrero	16.962	-100.139	1
+El Carrizal		MX	Oaxaca	16.532	-97.443	1
+El Puente		MX	México	19.551	-100.129	1
+El Retoño		MX	Aguascalientes	21.840	-102.167	1
+El Deca		MX	Hidalgo	20.477	-99.279	1
+El Dextho		MX	Hidalgo	20.500	-99.275	1
+El Encajonado		MX	Oaxaca	18.241	-96.387	1
+El Álamo		MX	San Luis Potosí	21.735	-98.554	1
+El Rebalsito de Apazulco		MX	Jalisco	19.306	-104.887	1
+El Porvenir		MX	Aguascalientes	22.241	-102.235	1
+Eleftherochóri		GR	Thessaly	39.528	21.634	1
+El Nuevo Rumbo		MX	Querétaro	20.744	-100.033	1
+El Palmar		MX	Veracruz	20.448	-97.245	1
+El Bolillo		MX	Sinaloa	24.019	-106.820	1
+El Dontzhí (Colonia Álamos)		MX	Hidalgo	20.339	-99.237	1
+El Sinaloense		MX	Sinaloa	24.280	-107.253	1
+El Zompantle		MX	Oaxaca	16.443	-96.669	1
+Eldorado Springs		US	Colorado	39.932	-105.277	1
+Ellington		GB	England	52.333	-0.299	1
+El Cañón		MX	San Luis Potosí	21.437	-99.004	1
+El Guamúchil		MX	Guanajuato	21.325	-99.947	1
+Elsazı		TR	Burdur	37.446	30.817	1
+El Cafetal		MX	Veracruz	19.685	-96.707	1
+El Palmar		MX	Veracruz	20.606	-97.430	1
+Elend		DE	Saxony-Anhalt	51.745	10.688	1
+El Timbiriche		MX	Michoacán	18.663	-101.508	1
+El Jícaro		MX	Veracruz	18.545	-96.251	1
+El Telar		MX	México	19.001	-99.827	1
+El Castillo		MX	Durango	25.666	-103.425	1
+El Encino		MX	Michoacán	19.913	-100.169	1
+El Porvenir Tres Picos		MX	Chiapas	17.340	-92.868	1
+El Carrizal		MX	Oaxaca	18.104	-96.858	1
+El Progreso		MX	México	19.697	-99.773	1
+El Recreo		MX	Sinaloa	23.446	-106.533	1
+El Tepozán		MX	Guanajuato	20.335	-100.498	1
+El Carrizal		MX	Chiapas	15.405	-92.301	1
+El Varal		MX	Querétaro	20.113	-100.188	1
+El Zapote		MX	Guanajuato	20.428	-100.929	1
+El Paso		MX	Veracruz	18.979	-97.190	1
+El Portillo		MX	Oaxaca	16.517	-97.416	1
+El Sauce		MX	Veracruz	20.727	-97.348	1
+El Taballal		MX	Sinaloa	25.413	-108.043	1
+Ellerdorf		DE	Schleswig-Holstein	54.194	9.839	1
+El Barrero		PA	Coclé	8.156	-80.690	1
+El Cariño		MX	Durango	25.632	-103.442	1
+El Coyote		MX	Guanajuato	20.861	-101.246	1
+El Bajío		MX	Sinaloa	23.307	-106.218	1
+El Pinal		MX	Chiapas	15.219	-92.187	1
+El Barí 1ra. Sección		MX	Tabasco	18.211	-94.081	1
+El Chalahuite		MX	Veracruz	19.473	-96.373	1
+El Moral		MX	Veracruz	18.568	-96.102	1
+El Amatal		MX	Guerrero	16.878	-99.312	1
+El Zapote		MX	Veracruz	18.764	-96.126	1
+Ellerslie		US	Maryland	39.721	-78.774	1
+El Cafetal		MX	Veracruz	21.198	-97.655	1
+El Caimán		MX	Sinaloa	25.869	-108.338	1
+El Cerrito		MX	Querétaro	20.477	-99.896	1
+El Huizache		MX	Guanajuato	21.586	-101.154	1
+El Platanar		MX	Veracruz	18.328	-95.340	1
+el Pertús		FR	Occitanie	42.465	2.862	1
+El Hornito		PE	La Libertad	-7.419	-79.547	1
+El Naranjal		MX	Veracruz	21.333	-97.891	1
+El Capulín		MX	Tlaxcala	19.450	-97.907	1
+El Charquito		MX	San Luis Potosí	22.628	-100.693	1
+El Descanso		MX	Baja California	32.205	-116.903	1
+El Maguey		MX	Guanajuato	20.104	-100.686	1
+El Rodeo		MX	México	19.942	-100.077	1
+El Higo		PA	Panamá Oeste Province	8.450	-80.037	1
+El Ranchito (San Isidro)		MX	Jalisco	20.601	-103.784	1
+El Tanque de los Jiménez		MX	Aguascalientes	21.709	-102.373	1
+El Verde		PE	Lambayeque	-6.438	-79.736	1
+Elsworth		GB	England	52.255	-0.072	1
+El Mirador		MX	Veracruz	18.369	-95.895	1
+El Mosco		MX	Oaxaca	16.542	-97.656	1
+El Mármol		MX	Guanajuato	20.845	-101.579	1
+El Sabino		MX	Guanajuato	20.487	-100.591	1
+El Tizán		MX	Veracruz	20.763	-98.068	1
+Elkton		US	Tennessee	35.052	-86.889	1
+Elphin		IE	Connacht	53.850	-8.200	1
+El Gavilán		MX	Veracruz	21.211	-98.008	1
+El Nuevo Manantial		MX	Veracruz	18.266	-96.226	1
+El Porvenir		MX	Guerrero	16.776	-99.195	1
+El Crestón		MX	Hidalgo	20.062	-99.366	1
+El Crucero		MX	Veracruz	19.316	-96.522	1
+El Custodio		MX	San Luis Potosí	22.652	-99.970	1
+El Porvenir		MX	Tabasco	18.116	-93.767	1
+El Aserradero		MX	Guerrero	17.007	-98.668	1
+El Ermitaño		MX	Veracruz	20.207	-97.511	1
+El Sauz		MX	Jalisco	20.479	-102.800	1
+El Nuevo Porvenir		MX	Durango	24.855	-104.970	1
+El Tepetate		MX	Michoacán	19.373	-101.583	1
+El Zapote		MX	Puebla	19.776	-97.335	1
+Elsendorp		NL	North Brabant	51.581	5.769	1
+El Refugio		MX	México	18.830	-99.715	1
+El Remanso		MX	Veracruz	21.302	-98.352	1
+El Agua Caliente		MX	Jalisco	20.494	-102.460	1
+El Paraíso		MX	Guerrero	16.932	-99.001	1
+El Riíto de Mazaray		MX	Sonora	26.749	-109.647	1
+El Tlacuache		MX	Guanajuato	20.331	-101.737	1
+El Calvario		CO	Meta Department	4.353	-73.711	1
+El Espíritu		MX	Hidalgo	20.427	-99.361	1
+El Fraile		MX	Nuevo León	25.360	-99.934	1
+El Refugio		MX	Aguascalientes	22.171	-102.227	1
+El Llano		MX	Guerrero	16.696	-98.954	1
+El Triunfo		MX	Chiapas	16.675	-91.757	1
+Elaine		US	Arkansas	34.308	-90.852	1
+El Cuitabón		MX	Sinaloa	25.619	-108.434	1
+El Portillo		MX	Chiapas	16.869	-93.222	1
+El Refugio		MX	Michoacán	19.471	-101.491	1
+El Rosario		MX	Veracruz	19.589	-96.969	1
+El Desierto		MX	Chiapas	17.434	-91.691	1
+El Encinal		MX	Puebla	20.222	-97.849	1
+El Tesoro		MX	Veracruz	18.209	-95.430	1
+El Zapote		MX	San Luis Potosí	21.716	-100.016	1
+El Aventurero		MX	México	19.308	-100.219	1
+El Bascán (Lucha Bascán)		MX	Chiapas	17.385	-92.092	1
+El Carmen de Sánchez		MX	Guanajuato	20.789	-101.566	1
+El Serranito		MX	Sinaloa	25.558	-108.231	1
+El Tecomate de la Noria		MX	Sinaloa	23.667	-106.038	1
+Elizabeth		US	Louisiana	30.869	-92.793	1
+El Bayo 2da. Sección		MX	Tabasco	17.871	-92.475	1
+El Calabozo Segunda Fracción		MX	Michoacán	19.766	-100.348	1
+El Azotal		MX	Veracruz	19.921	-97.004	1
+El Coquillo		MX	Guerrero	16.726	-98.931	1
+El Fraile		MX	Zacatecas	22.296	-101.738	1
+El Madronal		MX	Chiapas	16.514	-92.437	1
+El Potrero		PA	Coclé	8.522	-80.521	1
+El Duraznillo		MX	Oaxaca	18.112	-96.984	1
+El Llano de los Vela		MX	Jalisco	21.000	-103.915	1
+El Macayal		MX	Veracruz	17.651	-94.655	1
+El Papalote		MX	Nayarit	21.776	-105.173	1
+El Paraíso		MX	Hidalgo	20.062	-98.742	1
+El Porvenir		MX	Chiapas	17.181	-93.392	1
+Életot		FR	Normandy	49.788	0.450	1
+El Espino Peralta		MX	México	19.375	-99.538	1
+El Reparo		MX	Guerrero	18.120	-100.506	1
+El Campamento		MX	Chiapas	16.299	-91.964	1
+El Porvenir Número Dos		MX	Veracruz	20.191	-97.156	1
+El Salto		MX	Guerrero	17.037	-99.050	1
+El Tecuán		MX	Guanajuato	20.827	-101.866	1
+El Zancudo		MX	Jalisco	20.780	-105.153	1
+Elphinstone		AU	Victoria	-37.100	144.333	1
+El Castillo		MX	Michoacán	19.786	-100.868	1
+El Naranjal		MX	Veracruz	20.730	-98.164	1
+El Tasicuri		MX	Sonora	30.665	-110.932	1
+El Anonal		MX	Chiapas	15.688	-92.129	1
+El Ejido Tablón Número Uno (Las Cruces Cuatas)		MX	Sinaloa	23.076	-105.987	1
+El Tablón		MX	Hidalgo	20.210	-98.988	1
+Ellesborough		GB	England	51.753	-0.790	1
+El Arenal		MX	Chiapas	14.810	-92.188	1
+El Banco		PA	Chiriquí Province	8.689	-82.511	1
+El Chupadero		MX	Michoacán	19.187	-101.631	1
+El Limonal		MX	San Luis Potosí	22.592	-99.455	1
+El Progreso		MX	Durango	24.640	-104.838	1
+Elko		US	Minnesota	44.565	-93.327	1
+El Marcial		MX	Veracruz	17.980	-95.683	1
+El Riíto		MX	Sonora	26.778	-109.632	1
+El Salvador		MX	Jalisco	21.602	-102.258	1
+El Vado		MX	Jalisco	20.609	-103.157	1
+El Platanito		MX	Sinaloa	25.551	-108.314	1
+Elphinstone		GB	Scotland	55.923	-2.968	1
+El Centenario		MX	San Luis Potosí	21.774	-100.946	1
+El Tepozán		MX	Aguascalientes	22.170	-102.141	1
+Elma		US	Iowa	43.247	-92.436	1
+El Capulín Chocolate		MX	Guerrero	16.666	-98.759	1
+El Charco		MX	Guerrero	17.061	-99.277	1
+El Malinal		MX	Nayarit	21.370	-105.024	1
+El Pescadito		MX	San Luis Potosí	21.875	-100.094	1
+El Santuario (Barrio Nuevo)		MX	Veracruz	19.274	-96.897	1
+El Aposento		MX	Guanajuato	21.403	-101.173	1
+El Cerrito Parado		MX	Querétaro	20.920	-99.959	1
+El Chote		MX	Veracruz	21.813	-98.468	1
+El Porvenir		MX	Oaxaca	17.530	-96.808	1
+El Coco		MX	Guerrero	18.289	-100.711	1
+El Jazmín		MX	Michoacán	19.615	-100.501	1
+Eltendorf		AT	Burgenland	47.009	16.202	1
+El Islote		MX	México	18.968	-99.659	1
+El Paraíso		MX	Chiapas	17.792	-92.043	1
+El Arenal de Abajo		MX	Guanajuato	20.974	-100.450	1
+El Campanario		MX	México	19.032	-100.416	1
+El Peñón		MX	México	19.047	-100.113	1
+El Olmo (Rancho Nuevo del Castillo)		MX	Tamaulipas	23.699	-99.086	1
+El Tepeguaje		MX	Jalisco	20.171	-103.214	1
+El Aguaje		MX	Nayarit	22.504	-105.516	1
+El Campamento		MX	Baja California Sur	23.543	-109.678	1
+El Chico		MX	Jalisco	19.341	-104.289	1
+El Chirú		PA	Coclé	8.403	-80.190	1
+El Herradón		ES	Castille and León	40.565	-4.559	1
+El Ojochal		MX	Veracruz	18.711	-96.045	1
+El Palmarcito		MX	Chiapas	15.519	-92.261	1
+El Parnaso		MX	Tabasco	18.005	-93.469	1
+El Santuario		MX	Chiapas	16.115	-92.437	1
+El Aguacate		MX	Tamaulipas	23.331	-99.765	1
+El Carmen		MX	Tabasco	18.215	-93.152	1
+El Conejo		MX	Guanajuato	20.730	-101.422	1
+El Pino		MX	Chiapas	15.455	-92.165	1
+El Sasub		MX	San Luis Potosí	21.740	-98.539	1
+El Cerrito		MX	México	19.688	-99.265	1
+El Cubo de Don Sancho		ES	Castille and León	40.891	-6.305	1
+El Tepetate		MX	Veracruz	20.581	-97.924	1
+El Capulín		MX	México	20.228	-100.364	1
+El Cerrito de Catipuato (Cerrito de Ortiz)		MX	Michoacán	20.031	-102.282	1
+El Espino		MX	Hidalgo	20.554	-99.179	1
+El Huisache		MX	San Luis Potosí	22.916	-100.397	1
+El Robalar		MX	Sinaloa	24.367	-107.531	1
+El Roblar Chishtontic		MX	Chiapas	17.065	-92.501	1
+El Tapanco		MX	Oaxaca	16.815	-97.995	1
+El Prieto		MX	Zacatecas	22.298	-102.024	1
+El Puerto		MX	México	19.882	-99.660	1
+El Recreo		MX	Chiapas	17.144	-92.385	1
+El Sabinito		MX	San Luis Potosí	22.517	-99.373	1
+El Pericón		MX	Veracruz	20.642	-98.254	1
+El Varal (La Merced)		MX	Guanajuato	21.194	-100.443	1
+El Acocul		MX	Hidalgo	20.222	-98.371	1
+El Cascalote		MX	Guerrero	18.097	-99.046	1
+El Fortín May		MX	San Luis Potosí	21.701	-98.839	1
+El Naranjito		MX	San Luis Potosí	21.850	-99.177	1
+El Potrero (Ejido Purificación)		MX	México	19.675	-98.873	1
+El Tepetate		MX	San Luis Potosí	21.293	-98.748	1
+El Azufre		MX	Oaxaca	15.988	-97.781	1
+El Bayo		MX	Veracruz	18.985	-95.971	1
+El Cerro		ES	Castille and León	40.317	-5.917	1
+El Frasno		ES	Aragon	41.414	-1.496	1
+El Fresno		MX	Puebla	19.730	-98.078	1
+El Quiza		MX	Guerrero	16.523	-98.405	1
+El Suspiro		MX	Veracruz	18.466	-96.778	1
+Elaldı		TR	Samsun	41.050	35.446	1
+El Penitente		MX	Guanajuato	21.181	-101.637	1
+El Capire		MX	Guerrero	18.335	-99.935	1
+El Saucillo de Primavera		MX	Jalisco	21.201	-101.794	1
+Elbeyli		TR	Mardin	37.185	40.642	1
+El Frutillo		MX	Oaxaca	16.494	-97.776	1
+El Buruato		MX	Nayarit	21.411	-104.554	1
+El Ramal (Las Ladrilleras)		MX	México	19.765	-99.185	1
+El Salitre (Sirapitiro)		MX	Guerrero	18.594	-100.582	1
+El Tejocote		MX	Guerrero	17.273	-98.806	1
+Ellera		IT	Liguria	44.365	8.465	1
+El Duraznal		MX	Oaxaca	17.031	-96.168	1
+El Pajarito		MX	San Luis Potosí	21.727	-99.676	1
+El Paranal (Arocha)		MX	Nayarit	21.275	-105.081	1
+El Potrero		MX	Guanajuato	21.631	-101.409	1
+El Salto		MX	Zacatecas	22.337	-102.949	1
+El Zacatal		MX	Veracruz	18.950	-96.286	1
+Elizabethtown		US	Indiana	39.135	-85.813	1
+El Carrizo		MX	San Luis Potosí	21.784	-98.782	1
+El Mirador		MX	Veracruz	21.232	-98.203	1
+El Apartadero		MX	Hidalgo	20.501	-99.556	1
+El Paraíso		MX	Chiapas	16.277	-91.742	1
+El Pig		MX	Chiapas	16.732	-92.765	1
+El Rosario		MX	Chiapas	16.219	-91.996	1
+El Terrero		MX	Veracruz	20.799	-97.546	1
+El Capulín Tercera Sección		MX	México	19.284	-99.920	1
+El Mameyal		MX	Guerrero	17.589	-100.996	1
+El Tejocote (La Loma)		MX	México	20.046	-100.146	1
+El Temblor		MX	México	18.392	-100.310	1
+El Ballestero		ES	Castille-La Mancha	38.842	-2.456	1
+El Crucero		MX	Chiapas	17.369	-92.463	1
+El Jobo		MX	Veracruz	18.727	-96.777	1
+El Polvorín		MX	Veracruz	18.439	-95.264	1
+El Pípila		MX	Tabasco	17.962	-91.599	1
+El Rancho		MX	México	18.680	-100.280	1
+El Mirador		MX	Guerrero	17.225	-98.876	1
+El Salto de la Reforma		MX	Veracruz	20.791	-97.375	1
+El Timbinal		MX	Guanajuato	20.093	-101.049	1
+El Botho		MX	Hidalgo	20.139	-98.887	1
+El Camaleón		MX	Guanajuato	20.887	-101.633	1
+El Cuy		AR	Rio Negro	-39.926	-68.343	1
+El Fraile		MX	Guanajuato	21.092	-100.592	1
+El Humo		MX	Querétaro	21.232	-99.104	1
+El Pochote		MX	Veracruz	19.220	-96.402	1
+El Porvenir Número Uno		MX	Veracruz	20.390	-97.298	1
+El Saucillo		MX	Tamaulipas	24.506	-99.154	1
+Ellsworth		US	Iowa	42.313	-93.579	1
+Elmesthorpe		GB	England	52.561	-1.311	1
+El Contento		MX	Veracruz	18.630	-96.198	1
+El Crucero		MX	Veracruz	20.218	-97.701	1
+El Carrizo		MX	Guerrero	16.638	-99.028	1
+El Conchal		MX	Sinaloa	24.242	-107.330	1
+El Pedregal		MX	Morelos	19.006	-98.984	1
+El Pinito		MX	Guanajuato	20.999	-100.397	1
+El Salado		MX	Sinaloa	23.899	-106.837	1
+Elbeyli		TR	Mersin	36.614	33.439	1
+El Porvenir		MX	Quintana Roo	21.078	-87.001	1
+El Huarumbo		MX	Oaxaca	15.992	-97.086	1
+El Huérfano (Emiliano Zapata)		MX	Michoacán	19.774	-100.304	1
+El Oriente		MX	Veracruz	20.747	-97.504	1
+El Portillo		MX	Chiapas	16.458	-93.260	1
+El Prado Estates		US	Arizona	32.706	-114.521	1
+El Cantón		MX	Guerrero	16.894	-99.597	1
+El Ciprés		MX	Veracruz	19.370	-97.207	1
+El Mirto		MX	Jalisco	20.356	-102.544	1
+El Poleo		MX	Querétaro	20.867	-100.050	1
+El Puentecito		MX	México	18.916	-99.473	1
+El Quechuleño		MX	Veracruz	18.569	-96.446	1
+El Tambor		MX	Guanajuato	20.498	-101.302	1
+El Volantín		MX	Jalisco	20.055	-103.105	1
+El Colorado		MX	Guanajuato	21.498	-100.807	1
+El Jericó		MX	Puebla	20.353	-98.002	1
+El Punto		MX	Oaxaca	17.216	-96.586	1
+El Tigre		MX	Zacatecas	22.441	-102.919	1
+Elbingerode		DE	Lower Saxony	51.659	10.278	0
+El Plateado de Joaquín Amaro		MX	Zacatecas	21.936	-103.092	0
+Elwick		GB	England	54.685	-1.296	0
+El Pedregoso		PA	Herrera Province	7.940	-80.638	0
+El Retiro		PA	Coclé	8.477	-80.157	0
+El Guacamayo		CO	Santander Department	6.245	-73.497	0
+El Ingenio		PE	Ica	-14.645	-75.058	0
+Ellerton		GB	England	53.850	-0.933	0
+Elini		IT	Sardinia	39.900	9.532	0
+Elbigenalp		AT	Tyrol	47.290	10.436	0
+Elice		IT	Abruzzo	42.523	13.971	0
+El Manantial		PA	Los Santos Province	7.784	-80.242	0
+El Guabo		PA	Colón	9.085	-80.084	0
+Ell		LU	Redange	49.764	5.857	0
+El Carate		PA	Los Santos Province	7.732	-80.295	0
+Elmen		AT	Tyrol	47.340	10.543	0
+Ellenhausen		DE	Rheinland-Pfalz	50.516	7.725	0
+El Rosario		PE	Junin	-11.785	-75.675	0
+Ellerker		GB	England	53.753	-0.604	0
+El Rincón		PA	Veraguas Province	8.184	-81.432	0
+Ellweiler		DE	Rheinland-Pfalz	49.617	7.150	0
+El Nancito		PA	Chiriquí Province	8.241	-81.732	0
+Elizabethtown		US	Illinois	37.446	-88.305	0
+El Pedregoso		PA	Los Santos Province	7.695	-80.327	0
+Ellingshausen		DE	Thuringia	50.550	10.467	0
+Ellscheid		DE	Rheinland-Pfalz	50.150	6.917	0
+El Tejar		PA	Chiriquí Province	8.432	-82.569	0
+El Cacao		PA	Los Santos Province	7.449	-80.404	0
+El Prado		PE	Cajamarca Department	-7.034	-79.011	0
+El Peñón		PA	Veraguas Province	8.351	-80.974	0
+El Cortezo		PA	Los Santos Province	7.429	-80.633	0
+Elgorriaga		ES	Navarre	43.139	-1.687	0
+El Barrito		PA	Veraguas Province	7.959	-80.948	0
+El Marañón		PA	Veraguas Province	8.036	-81.215	0
+El Hato		PA	Los Santos Province	7.796	-80.383	0
+El Copé		PA	Coclé	8.439	-80.680	0
+El Guásimo		PA	Los Santos Province	7.809	-80.527	0
+El Toro		PA	Herrera Province	7.753	-80.869	0
+El Cedro		PA	Herrera Province	7.687	-80.658	0
+El Potrero		PA	Veraguas Province	8.385	-80.801	0
+El Picador		PA	Veraguas Province	8.380	-81.255	0
+Elzweiler		DE	Rheinland-Pfalz	49.580	7.513	0
+El Muñoz		PA	Los Santos Province	7.676	-80.321	0
+Elskop		DE	Schleswig-Holstein	53.811	9.489	0
+El Cañafístulo		PA	Los Santos Province	7.621	-80.232	0
+Ellhöft		DE	Schleswig-Holstein	54.883	8.950	0
+El Calabacito		PA	Herrera Province	7.721	-80.597	0
+El Capurí		PA	Herrera Province	7.726	-80.644	0
+El Pájaro		PA	Veraguas Province	7.957	-81.118	0
+Ellenberg		DE	Rheinland-Pfalz	49.650	7.150	0
+Elchweiler		DE	Rheinland-Pfalz	49.667	7.200	0
+Elexalde		ES	Basque Country	43.150	-2.933	0
+El Pantano		PA	Veraguas Province	8.535	-81.069	0
+El María		PA	Veraguas Province	8.029	-81.444	0
+El Alto		PA	Veraguas Province	8.512	-81.036	0
+Elisabeth-Sophien-Koog		DE	Schleswig-Holstein	54.517	8.883	0
+El Algarrobal		PE	Moquegua Department	-17.623	-71.268	0
+El Macano		PA	Los Santos Province	7.688	-80.405	0
+El Cocla		PA	Veraguas Province	8.322	-80.918	0
+El Porvenir		PA	Guna Yala	9.553	-78.952	0
+El Alto		AR	Catamarca	-28.311	-65.364	0
+El Ayote		NI	South Caribbean Coast	12.500	-84.815	0
+El Bale		PA	Ngöbe-Buglé Comarca	8.346	-81.372	0
+El Barrero		PA	Herrera Province	7.934	-80.520	0
+El Bebedero		PA	Los Santos Province	7.414	-80.457	0
+El Callao		VE	Bolívar	7.347	-61.827	0
+El Cantón		VE	Barinas	7.478	-71.297	0
+El Carmen		AR	Jujuy	-24.389	-65.262	0
+El Carmen		EC	Manabí	-0.275	-79.462	0
+El Carmen		PE	Ica	-13.497	-76.057	0
+El Carmen de Atrato		CO	Chocó	5.899	-76.142	0
+El Castellar		ES	Aragon	40.365	-0.817	0
+El Chaco		EC	Napo	-0.339	-77.811	0
+El Chal		GT	Petén	16.643	-89.653	0
+El Chaparro		VE	Anzoátegui	9.152	-65.017	0
+El Chaupi		EC	Pichincha	-0.602	-78.643	0
+El Cisne		EC	Loja	-3.851	-79.426	0
+El Cobre		VE	Táchira	8.034	-72.058	0
+El Colegio		CO	Cundinamarca	4.581	-74.443	0
+El Consejo		VE	Aragua	10.238	-67.270	0
+El Coral		NI	Chontales Department	11.918	-84.648	0
+El Corazón		EC	Cotopaxi	-1.137	-79.081	0
+El Corozo		VE	Barinas	8.568	-70.358	0
+El Corozo		VE	Zulia	10.121	-71.044	0
+El Cuá		NI	Jinotega Department	13.368	-85.673	0
+El Descanso		PE	Cuzco Department	-14.534	-71.307	0
+El Difícil		CO	Magdalena Department	9.850	-74.236	0
+El Dorado		CO	Meta Department	3.739	-73.835	0
+El Eno		EC	Sucumbíos	-0.067	-76.879	0
+El Esfuerzo		EC	Santo Domingo de los Tsáchilas	-0.416	-79.276	0
+El Espinal		PA	Los Santos Province	7.867	-80.322	0
+El Espinillo		AR	Formosa	-24.981	-58.553	0
+El Espino		PA	Panamá Oeste Province	8.485	-80.021	0
+El Espino Amarillo		PA	Los Santos Province	7.676	-80.436	0
+El Guayabito		MX	Michoacán	19.950	-102.444	0
+El Güismi		EC	Zamora Chinchipe	-3.557	-78.564	0
+El Junko		VE	Vargas	10.472	-67.084	0
+El Jícaro		NI	Nueva Segovia Department	13.723	-86.139	0
+El Limón		PA	Herrera Province	8.059	-80.772	0
+El Mantaro		PE	Junin	-11.822	-75.391	0
+El Palmar		VE	Bolívar	8.011	-61.907	0
+El Palmer		VE	Bolívar	8.033	-61.883	0
+El Pangui		EC	Zamora Chinchipe	-3.626	-78.588	0
+El Paradero		VE	Trujillo	9.773	-70.615	0
+El Paraíso		EC	Orellana Province	-0.226	-76.848	0
+El Paraíso de Celén		EC	Loja	-3.601	-79.339	0
+El Parco District		PE	Amazonas	-5.624	-78.476	0
+El Peñón		CO	Santander Department	6.055	-73.815	0
+El Pilar		VE	Sucre	10.548	-63.154	0
+El Piro		PA	Ngöbe-Buglé Comarca	8.212	-81.531	0
+El Playón		VE	Portuguesa	9.100	-69.046	0
+El Porvenir		PE	La Libertad	-8.083	-79.000	0
+El Porvenir del Carmen		EC	Zamora Chinchipe	-4.547	-79.035	0
+El Prado		PA	Veraguas Province	8.237	-81.501	0
+El Puerto		PA	Chiriquí Province	8.215	-81.810	0
+El Pájaro		PA	Herrera Province	7.947	-80.574	0
+El Quinche		EC	Pichincha	-0.111	-78.297	0
+El Real		VE	Barinas	8.435	-69.996	0
+El Regalo		VE	Barinas	8.435	-69.177	0
+El Reventador		EC	Sucumbíos	-0.046	-77.529	0
+El Rosario		EC	Guayas	-1.052	-79.812	0
+El Rosario		EC	Loja	-3.785	-79.606	0
+El Rosario		NI	Carazo Department	11.833	-86.165	0
+El Salitre		EC	Guayas	-1.830	-79.818	0
+El Simbolar		AR	Santiago del Estero	-27.972	-64.895	0
+El Socorro		VE	Guárico	8.994	-65.742	0
+El Tambo		PE	Junin	-12.067	-75.217	0
+El Toro		VE	Zulia	10.954	-71.648	0
+El Triunfo		EC	Guayas	-2.333	-79.400	0
+El Triunfo		EC	Tungurahua Province	-1.305	-78.404	0
+El Valle del Espíritu Santo		VE	Nueva Esparta	10.983	-63.883	0
+Elantxobe		ES	Basque Country	43.402	-2.639	0
+Elat		ID	Maluku	-5.658	132.971	0
+Elato		FM	Yap State	7.502	146.166	0
+Elbaşı		TR	Kayseri	38.674	35.968	0
+Elben		DE	Rheinland-Pfalz	50.750	7.833	0
+Eldorado do Sul		BR	Rio Grande do Sul	-29.999	-51.308	0
+Elduain		ES	Basque Country	43.140	-2.001	0
+Elduain	Elduayen	ES	Basque Country	43.140	-2.001	0
+Eler		ID	East Java	-5.757	112.643	0
+Elgeta		ES	Basque Country	43.137	-2.489	0
+Eling		CN	Anhui	30.845	118.302	0
+Eling		CN	Guizhou	28.000	108.401	0
+Elkhotovo		RU	North Ossetia–Alania	43.340	44.205	0
+Elkhovo		BG	Stara Zagora	42.576	25.748	0
+Ellingham		GB	England	55.526	-1.736	0
+Elmalıdere		TR	Erzurum	39.637	42.320	0
+Elopada		ID	East Nusa Tenggara	-9.569	119.317	0
+Eloy Alfaro		EC	Manabí	-0.401	-80.080	0
+Eloy Alfaro		EC	Manabí	-1.471	-80.534	0
+Elstow		GB	England	52.107	-0.465	0
+Elton		GB	England	52.333	-2.800	0
+Elton		GB	England	53.267	-2.817	0
+Elton		GB	England	54.550	-1.367	0
+Elunchun Minzu		CN	Inner Mongolia	48.174	122.363	0
+Elvestad		NO	Østfold	59.624	10.951	0
+el Catllar		ES	Catalonia	41.167	1.317	0
+el Cogul		ES	Catalonia	41.467	0.683	0
+el Masroig		ES	Catalonia	41.133	0.733	0
+el Pla del Penedès		ES	Catalonia	41.417	1.717	0
+el Poal		ES	Catalonia	41.683	0.867	0
+el Pont de Bar		ES	Catalonia	42.371	1.605	0

@@ -1,0 +1,77 @@
+Zhuhai	zwhay	CN	Guangdong	22.277	113.568	2207
+Zunyi	zwnyay	CN	Guizhou	27.687	106.907	2038
+Zunyi	zwnyy	CN	Guizhou	27.687	106.907	2038
+Zunyi	zwnyyy	CN	Guizhou	27.687	106.907	2038
+João Pessoa	zwʼʼw pswʼh	BR	Paraíba	-7.115	-34.863	818
+Joinville	zwynwwyly	BR	Santa Catarina	-26.304	-48.846	664
+Zürich	zwrykh	CH	Zurich	47.367	8.550	415
+Chula Vista	zwlh wysth	US	California	32.640	-117.084	266
+Solingen	zwlynghn	DE	North Rhine-Westphalia	51.173	7.085	164
+Solingen	zwlyngn	DE	North Rhine-Westphalia	51.173	7.085	164
+Tyre	zwr	LB	South Governorate	33.273	35.194	135
+Zwolle		NL	Overijssel	52.513	6.094	130
+Zwolle	zwlې	NL	Overijssel	52.513	6.094	130
+Zwolle	zwwlh	NL	Overijssel	52.513	6.094	130
+Zomba	zwmba  malawy	MW	Southern Region	-15.386	35.319	118
+Zoetermeer	zwtrmyyr	NL	South Holland	52.057	4.493	116
+Zonguldak	zwnghwldaq	TR	Zonguldak Province	41.451	31.793	102
+Zonguldak	zwngldak	TR	Zonguldak Province	41.451	31.793	102
+Zonguldak	zwngwldagh	TR	Zonguldak Province	41.451	31.793	102
+Zonguldak	zwngwldak	TR	Zonguldak Province	41.451	31.793	102
+Zwickau		DE	Saxony	50.727	12.488	99
+Schwerin	Zwerin	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Ziway	Zwai	ET	Oromiya	7.933	38.717	90
+Ziway	Zway	ET	Oromiya	7.933	38.717	90
+Qufu	zwpw	CN	Shandong	35.597	116.991	85
+Zvyahel	Zwiahel	UA	Zhytomyr Oblast	50.591	27.609	56
+Zvyahel	Zwiahl	UA	Zhytomyr Oblast	50.591	27.609	56
+Zvyahel	zwwyl	UA	Zhytomyr Oblast	50.591	27.609	56
+Zvyahel	zwwyʼhl	UA	Zhytomyr Oblast	50.591	27.609	56
+Zvyahel	zwyahl	UA	Zhytomyr Oblast	50.591	27.609	56
+Zouérat	zwyrat	MR	Tiris Zemmour	22.735	-12.471	55
+Zawiercie	zwwyyrzh	PL	Silesia	50.488	19.417	53
+Zwijndrecht		NL	South Holland	51.818	4.633	46
+Zwedru		LR	Grand Gedeh County	6.068	-8.136	38
+Zweibrücken		DE	Rheinland-Pfalz	49.247	7.370	35
+Zweibrücken	Zweibruecken	DE	Rheinland-Pfalz	49.247	7.370	35
+Zwevegem		BE	Flanders	50.813	3.338	23
+Zwijndrecht		BE	Flanders	51.220	4.327	18
+Zwaag		NL	North Holland	52.669	5.076	18
+Zwönitz		DE	Saxony	50.630	12.810	12
+Zwönitz	Zwoenitz	DE	Saxony	50.630	12.810	12
+Zwiesel		DE	Bavaria	49.017	13.238	10
+Zwenkau		DE	Saxony	51.219	12.330	9
+Zwanenburg		NL	North Holland	52.380	4.746	8
+Zwoleń		PL	Mazovia	51.355	21.588	8
+Zwijnaarde		BE	Flanders	51.001	3.707	7
+Zwingenberg		DE	Hesse	49.724	8.611	7
+Zwevezele		BE	Flanders	51.037	3.212	6
+Zwartsluis		NL	Overijssel	52.641	6.069	5
+Zwötzen		DE	Thuringia	50.849	12.086	5
+Zwötzen	Zwoetzen	DE	Thuringia	50.849	12.086	5
+Zwettl Stadt		AT	Lower Austria	48.607	15.167	4
+Zwätzen		DE	Thuringia	50.959	11.617	4
+Zwätzen	Zwaetzen	DE	Thuringia	50.959	11.617	4
+Zwierzyniec		PL	Lublin	50.614	22.975	3
+Zweisimmen		CH	Bern	46.555	7.373	3
+Zwe Bar Kone Tan		MM	Yangon	16.532	96.358	3
+Zwaanshoek		NL	North Holland	52.312	4.617	2
+Zwingen		CH	Basel-Landschaft	47.438	7.530	2
+Zwiefalten		DE	Baden-Wurttemberg	48.234	9.462	2
+Zwolle		US	Louisiana	31.632	-93.644	2
+Zweiflingen		DE	Baden-Wurttemberg	49.256	9.518	2
+Zwölfaxing		AT	Lower Austria	48.110	16.463	2
+Zwölfaxing	Zwoelfaxing	AT	Lower Austria	48.110	16.463	2
+Zwota		DE	Saxony	50.351	12.422	2
+Zwaagdijk-Oost		NL	North Holland	52.708	5.140	1
+Zwierzyń		PL	Lubusz	52.832	15.568	1
+Zwochau		DE	Saxony	51.465	12.268	1
+Zwentendorf		AT	Lower Austria	48.345	15.910	1
+Zwardoń		PL	Silesia	49.504	18.976	1
+Zwettl an der Rodl		AT	Upper Austria	48.466	14.271	1
+Zwartebroek		NL	Gelderland	52.179	5.504	1
+Zwingenberg		DE	Baden-Wurttemberg	49.419	9.041	1
+Zwillikon		CH	Zurich	47.288	8.431	1
+Zwartewaal		NL	South Holland	51.883	4.221	1
+Zwaagdijk-West		NL	North Holland	52.675	5.054	1
+Zweifelscheid		DE	Rheinland-Pfalz	50.033	6.250	0

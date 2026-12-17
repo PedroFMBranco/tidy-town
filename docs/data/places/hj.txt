@@ -1,0 +1,14 @@
+Houston	Hjuston	US	Texas	29.763	-95.363	2314
+Houston	Hjustona	US	Texas	29.763	-95.363	2314
+Hjørring		DK	North Denmark	57.464	9.982	26
+Hjo		SE	Västra Götaland	58.301	14.288	6
+Hjärup		SE	Skåne	55.669	13.139	5
+Hjärup	Hjaerup	SE	Skåne	55.669	13.139	5
+Hjallerup		DK	North Denmark	57.165	10.146	4
+Hjuvik		SE	Västra Götaland	57.702	11.716	4
+Hjortshøj		DK	Central Jutland	56.248	10.265	4
+Hjordkær		DK	South Denmark	55.027	9.305	2
+Hjärnarp		SE	Skåne	56.317	12.917	1
+Hjärnarp	Hjaernarp	SE	Skåne	56.317	12.917	1
+Hjelset		NO	Møre og Romsdal	62.781	7.493	1
+Hjelmelandsvågen		NO	Rogaland	59.237	6.179	0

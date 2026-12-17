@@ -1,0 +1,15 @@
+Mombasa	Mvita	KE	Mombasa County	-4.055	39.664	1208
+Mwanza	Mvanza	TZ	Mwanza	-2.517	32.900	1105
+Mwanza	mvanja	TZ	Mwanza	-2.517	32.900	1105
+Mwene	Mvene	CD	Lualaba	-9.817	22.870	296
+Mwene-Ditu	Mvene-Ditu	CD	Lomami	-7.009	23.453	189
+Mweka	Mveka	CD	Kasai	-4.852	21.559	81
+Moanda	Mvanda	GA	Haut-Ogooué	-1.567	13.199	71
+Mvomero		TZ	Pwani	-6.250	38.667	31
+Mvurwi		ZW	Mashonaland Central	-17.033	30.850	16
+Mvouni		KM	Grande Comore	-11.720	43.275	5
+Mvuma		ZW	Midlands Province	-19.279	30.528	4
+Mvouti		CG	Kouilou	-4.246	12.489	2
+Mvangué		CM	South	2.967	11.517	2
+Mvelaphanda		ZA	Limpopo	-23.070	30.403	2
+Mvomero		TZ	Morogoro	-6.301	37.444	0

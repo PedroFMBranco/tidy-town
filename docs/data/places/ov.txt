@@ -1,0 +1,126 @@
+Owerri	Overi	NG	Imo State	5.484	7.033	545
+Owerri	Overri	NG	Imo State	5.484	7.033	545
+Owo	Ovo	NG	Ondo State	7.196	5.587	277
+Oviedo		ES	Asturias	43.360	-5.845	220
+Oviedo	Ov'edo	ES	Asturias	43.360	-5.845	220
+Oviedo	Ovedo	ES	Asturias	43.360	-5.845	220
+Oviedo	Ovetum	ES	Asturias	43.360	-5.845	220
+Oviedo	Oviedu	ES	Asturias	43.360	-5.845	220
+Oviedo	Ovieu	ES	Asturias	43.360	-5.845	220
+Oviedo	Ovjedas	ES	Asturias	43.360	-5.845	220
+Oviedo	Ovjedo	ES	Asturias	43.360	-5.845	220
+Oviedo	ovhiyedo	ES	Asturias	43.360	-5.845	220
+Oviedo	oviyeto	ES	Asturias	43.360	-5.845	220
+Oberhausen	Overhus	DE	North Rhine-Westphalia	51.478	6.862	219
+Oulu	Ovlu	FI	North Ostrobothnia	65.012	25.468	216
+Overland Park		US	Kansas	38.982	-94.671	187
+Overland Park	Overlend-Park	US	Kansas	38.982	-94.671	187
+Ourense	Ovrense	ES	Galicia	42.337	-7.864	105
+Owendo	Ovendo	GA	Estuaire	0.291	9.505	95
+Ovalle		CL	Coquimbo Region	-30.601	-71.199	77
+Ovalle	Oval'e	CL	Coquimbo Region	-30.601	-71.199	77
+Ovalle	Ovalje	CL	Coquimbo Region	-30.601	-71.199	77
+Owensboro	Ovensboro	US	Kentucky	37.774	-87.113	59
+Oviedo		US	Florida	28.670	-81.208	39
+Overbrook		US	Pennsylvania	39.989	-75.243	32
+Overath		DE	North Rhine-Westphalia	50.933	7.284	27
+Overijse		BE	Flanders	50.774	4.535	23
+Ovar		PT	Aveiro	40.859	-8.625	18
+Ovrīn		IR	Tehran	35.548	51.128	18
+Overland		US	Missouri	38.701	-90.362	16
+Ovruch		UA	Zhytomyr Oblast	51.327	28.802	15
+Overpelt		BE	Flanders	51.210	5.416	13
+Ovejas		CO	Sucre Department	9.527	-75.229	13
+Ovidiu		RO	Constanța County	44.258	28.561	13
+Overlea		US	Maryland	39.363	-76.521	12
+Ovidiopol		UA	Odesa	46.247	30.437	12
+Overbrook		CA	Ontario	45.427	-75.652	10
+Ovada		IT	Piedmont	44.637	8.642	10
+Overschie		NL	South Holland	51.939	4.428	7
+Ovriá		GR	West Greece	38.189	21.729	6
+Ovacık		TR	Tunceli	39.353	39.209	6
+Ovelgönne		DE	Lower Saxony	53.342	8.422	6
+Ovari Paravarnattam		IN	Tamil Nadu	8.277	77.891	6
+Overcombe		GB	England	50.635	-2.432	5
+Ovlaok		KH	Phnom Penh	11.568	104.753	5
+Overmere		BE	Flanders	51.047	3.947	5
+Overyata		RU	Perm Krai	58.084	55.867	5
+Overveen		NL	North Holland	52.392	4.614	4
+Overboelare		BE	Flanders	50.764	3.864	4
+Ovan		GA	Ogooué-Ivindo	0.311	12.182	4
+Ovilla		US	Texas	32.527	-96.886	4
+Ovsyanka		RU	Krasnoyarsk Krai	55.958	92.572	4
+Overloon		NL	North Brabant	51.572	5.947	4
+Ovsyanka		RU	Amur Oblast	53.580	126.901	4
+Overhoven		NL	Limburg	51.009	5.866	3
+Overton		GB	England	51.244	-1.262	3
+Ovacık		TR	İzmir Province	38.287	26.315	3
+Overlanders		CA	Alberta	53.578	-113.383	3
+Over		GB	England	52.317	0.017	3
+Over		GB	England	53.183	-2.550	3
+Oviedo		DO	Pedernales Province	17.801	-71.401	3
+Ovča		RS	Central Serbia	44.883	20.533	3
+Overton		US	Texas	32.275	-94.979	3
+Ovoshchi		RU	Stavropol Kray	45.366	43.323	2
+Ovakavağı		TR	Konya	37.711	32.935	2
+Oveselu		RO	Vâlcea County	44.750	24.017	2
+Overtown		GB	Scotland	55.757	-3.916	2
+Övertorneå		SE	Norrbotten	66.388	23.654	2
+Overasselt		NL	Gelderland	51.760	5.789	2
+Oviedo		MX	Veracruz	22.045	-98.401	2
+Ovodda		IT	Sardinia	40.095	9.161	2
+Ovid		US	Michigan	43.006	-84.372	2
+Over Holluf		DK	South Denmark	55.358	10.470	2
+Overberg		NL	Utrecht	52.040	5.494	1
+Ovenstädt		DE	North Rhine-Westphalia	52.415	8.974	1
+Ovenstädt	Ovenstaedt	DE	North Rhine-Westphalia	52.415	8.974	1
+Överum		SE	Kalmar	57.989	16.314	1
+Ovayenice		TR	Istanbul	41.100	28.419	1
+Overton		GB	England	54.015	-2.861	1
+Överkalix		SE	Norrbotten	66.328	22.844	1
+Overstrand		GB	England	52.916	1.339	1
+Overbrook		US	Kansas	38.781	-95.557	1
+Over Wallop		GB	England	51.146	-1.595	1
+Ovacık		TR	Mersin	36.185	33.670	1
+Overton		GB	Wales	52.967	-2.933	1
+Övündüler		TR	Diyarbakır Province	37.882	39.918	1
+Ovgort		RU	Yamalo-Nenets	64.817	63.983	1
+Ovaköy		TR	Aydın	37.852	28.022	1
+Ovaköy	Ovakoey	TR	Aydın	37.852	28.022	1
+Oviglio		IT	Piedmont	44.861	8.488	1
+Ovindoli		IT	Abruzzo	42.138	13.516	1
+Ovakozlu		TR	Erzurum	39.408	41.858	1
+Oventeni		PE	Ucayali	-10.751	-74.220	1
+Ovaro		IT	Friuli Venezia Giulia	46.484	12.867	1
+Ovsiuky		UA	Poltava	50.018	32.492	1
+Overlea		US	Maryland	39.362	-76.534	1
+Ovoshchnoye		UA	Crimea	45.755	34.338	1
+Ovčáry		CZ	Central Bohemia	50.063	15.239	1
+Ovacık		TR	Aydın	38.038	28.430	1
+Ovstug		RU	Bryansk Oblast	53.368	33.875	1
+Overrepen		BE	Flanders	50.808	5.431	1
+Ovingham		AU	South Australia	-34.899	138.585	1
+Övecek		TR	Van	37.904	42.884	1
+Ovid		US	New York	42.676	-76.823	1
+Overhespen		BE	Flanders	50.796	5.036	1
+Överhörnäs		SE	Västernorrland	63.288	18.581	1
+Over Kellet		GB	England	54.123	-2.732	1
+Overton		US	Nebraska	40.739	-99.538	1
+Overwinden		BE	Flanders	50.755	5.048	1
+Överhärde		SE	Gävleborg	60.617	16.967	1
+Överlida		SE	Västra Götaland	57.350	12.897	1
+Ovčáry		CZ	Central Bohemia	50.253	14.614	1
+Ovacık		TR	Aydın	38.067	28.544	1
+Ovabağ		TR	Diyarbakır Province	37.708	39.987	0
+Ovacuma		TR	Karabük Province	41.449	32.754	0
+Ovacık		TR	Erzurum	40.200	40.997	0
+Ovacık		TR	Karabük Province	41.077	32.920	0
+Ovacık		TR	Mersin	36.170	33.557	0
+Ovacık		TR	Şanlıurfa	37.513	38.779	0
+Ovadne		UA	Volyn	50.928	24.390	0
+Ovakent		TR	İzmir Province	38.107	28.021	0
+Ovakışla		TR	Bitlis	38.817	42.316	0
+Ovington		GB	England	54.528	-1.798	0
+Ovoot		MN	Sühbaatar	45.304	113.850	0
+Övt		MN	Övörhangay	46.817	102.250	0
+Övögdiy		MN	Dzabkhan	48.643	97.619	0

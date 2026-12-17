@@ -1,0 +1,268 @@
+Ürümqi	OEremce	CN	Xinjiang	43.801	87.600	4054
+Tripoli	Oea	LY	Tripoli	32.887	13.187	1303
+Ufa	Oefa	RU	Bashkortostan Republic	54.743	55.968	1121
+Santo Domingo Oeste	Oeste	DO	Santo Domingo Province	18.500	-70.000	701
+Ulyanovsk	Oeljanofsk	RU	Ulyanovsk	54.328	48.387	627
+Ulyanovsk	Oeljanovsk	RU	Ulyanovsk	54.328	48.387	627
+East Jerusalem	OEstra Jerusalem	PS	West Bank	31.783	35.234	428
+Ulan-Ude	Oelan-Oede	RU	Buryatiya Republic	51.826	107.600	360
+Öskemen	OEskemen	KZ	East Kazakhstan	49.971	82.606	319
+Öskemen	oeseukemen	KZ	East Kazakhstan	49.971	82.606	319
+Ungaran	Oengaran	ID	Central Java	-7.140	110.405	171
+East Helsinki	OEstra Helsingfors	FI	Uusimaa	60.210	25.083	171
+Oxford	OExnafurda	GB	England	51.752	-1.256	162
+'s-Hertogenbosch	Oeteldonk	NL	North Brabant	51.699	5.304	161
+Uzhhorod	Oezjhorod	UA	Zakarpattia	48.624	22.295	160
+Ussuriysk	Oessoeriejsk	RU	Primorye	43.805	131.957	157
+Örebro	OErebro	SE	Örebro	59.274	15.207	156
+Örebro	OErebro  Isvec	SE	Örebro	59.274	15.207	156
+Örebro	OErebro kommuna	SE	Örebro	59.274	15.207	156
+Örebro	oelebeulo	SE	Örebro	59.274	15.207	156
+Innsbruck	Oenipontum	AT	Tyrol	47.263	11.395	132
+Ukhta	Oechta	RU	Komi	63.569	53.691	102
+Uman	Oeman	UA	Cherkasy	48.750	30.219	82
+Ünye	Oenoe	TR	Ordu	41.140	37.289	78
+Ubud	Oeboed	ID	Bali	-8.510	115.265	75
+Ödemiş	OEdemis	TR	İzmir Province	38.228	27.970	67
+Seinäjoki	OEstermyra	FI	South Ostrobothnia	62.794	22.828	67
+Sopron	OEdenburg	HU	Győr-Moson-Sopron	47.685	16.590	62
+Owensboro	oenzuboro	US	Kentucky	37.774	-87.113	59
+Euskirchen	OEskerche	DE	North Rhine-Westphalia	50.661	6.787	55
+Östersund	OEstersund	SE	Jämtland	63.179	14.636	50
+Oeiras		BR	Piauí	-7.025	-42.131	37
+Östermalm	OEstermalm	SE	Stockholm	59.339	18.085	36
+Oeiras		PT	Lisbon	38.691	-9.311	35
+Oeiras do Pará		BR	Pará	-2.003	-49.854	33
+Örnsköldsvik	OErnskoeldsvik	SE	Västernorrland	63.291	18.715	32
+Oer-Erkenschwick		DE	North Rhine-Westphalia	51.642	7.265	30
+Oelde		DE	North Rhine-Westphalia	51.829	8.147	29
+Ölgii	OElgii	MN	Bayan-Ölgii Province	48.968	89.963	28
+Oegstgeest		NL	South Holland	52.180	4.469	21
+Oerlinghausen		DE	North Rhine-Westphalia	51.955	8.662	17
+Özdere	OEzdere	TR	İzmir Province	38.016	27.128	14
+Oelsnitz		DE	Saxony	50.415	12.169	13
+Özerli	OEzerli	TR	Hatay	36.819	36.225	12
+Oelsnitz		DE	Saxony	50.726	12.701	12
+Özgür Mahallesi	OEzguer Mahallesi	TR	Iğdır	39.906	44.049	11
+Özalp	OEzalp	TR	Van	38.655	43.989	8
+Oebisfelde		DE	Saxony-Anhalt	52.434	10.989	7
+Ömerli	OEmerli	TR	Mardin	37.399	40.954	7
+Oederan		DE	Saxony	50.861	13.172	7
+Oedelem		BE	Flanders	51.170	3.338	6
+Oestrich		DE	North Rhine-Westphalia	51.564	7.371	6
+Oelwein		US	Iowa	42.673	-91.913	6
+Oedheim		DE	Baden-Wurttemberg	49.240	9.253	6
+Oerlenbach		DE	Bavaria	50.150	10.133	5
+Oettingen in Bayern		DE	Bavaria	48.953	10.605	5
+Ödåkra	OEdakra	SE	Skåne	56.104	12.748	5
+Örkelljunga	OErkelljunga	SE	Skåne	56.283	13.278	5
+Ömerli	OEmerli	TR	Balıkesir	40.312	28.048	5
+Oetwil		CH	Zurich	47.270	8.720	5
+Oetwil	Oetwil am See	CH	Zurich	47.270	8.720	5
+Oelegem		BE	Flanders	51.213	4.598	5
+Östhammar	OEsthammar	SE	Uppsala	60.259	18.374	5
+Oensingen		CH	Solothurn	47.288	7.716	5
+Örnek	OErnek	TR	Kars Province	40.590	43.091	5
+Öjersjö	OEjersjoe	SE	Västra Götaland	57.699	12.134	4
+Oespel		DE	North Rhine-Westphalia	51.486	7.383	4
+Ösmo	OEsmo	SE	Stockholm	58.983	17.900	4
+Ölbronn-Dürrn	OElbronn-Duerrn	DE	Baden-Wurttemberg	48.967	8.750	4
+Oevel		BE	Flanders	51.138	4.905	4
+Öckerö	OEckeroe	SE	Västra Götaland	57.708	11.656	4
+Oedt		AT	Upper Austria	48.213	14.210	3
+Ölüdeniz	OEluedeniz	TR	Muğla	36.567	29.145	3
+Ödeshög	OEdeshoeg	SE	Östergötland	58.229	14.653	3
+Özekli	OEzekli	TR	Diyarbakır Province	38.228	40.395	3
+Öňaldy	OEnaldy	TM	Ahal	37.998	58.605	3
+Oetz		AT	Tyrol	47.200	10.900	2
+Österbybruk	OEsterbybruk	SE	Uppsala	60.200	17.900	2
+Oetingen		BE	Flanders	50.773	4.064	2
+Oentsjerk		NL	Friesland	53.250	5.900	2
+Örbyhus	OErbyhus	SE	Uppsala	60.224	17.701	2
+Oeversee		DE	Schleswig-Holstein	54.700	9.433	2
+Oerle		NL	North Brabant	51.423	5.372	2
+Œting		FR	Grand Est	49.173	6.915	2
+Oeselgem		BE	Flanders	50.938	3.432	2
+Örencik	OErencik	TR	Şanlıurfa	37.213	38.898	2
+Övertorneå	OEvertornea	SE	Norrbotten	66.388	23.654	2
+Oerel		DE	Lower Saxony	53.483	9.061	2
+Östra Ljungby	OEstra Ljungby	SE	Skåne	56.196	13.092	2
+Oelixdorf		DE	Schleswig-Holstein	53.927	9.564	2
+Östervåla	OEstervala	SE	Uppsala	60.183	17.183	2
+Oekene		BE	Flanders	50.918	3.157	2
+Özbek	OEzbek	TR	İzmir Province	38.365	26.705	2
+Oeyreluy		FR	New Aquitaine	43.672	-1.080	2
+Öregrund	OEregrund	SE	Uppsala	60.333	18.433	2
+Öncül	OEncuel	TR	Şanlıurfa	36.712	39.029	2
+Ötztal-Bahnhof	OEtztal-Bahnhof	AT	Tyrol	47.233	10.850	2
+Ölper	OElper	DE	Lower Saxony	52.286	10.499	1
+Özvatan Mahallesi	OEzvatan Mahallesi	TR	Iğdır	39.889	43.983	1
+Oeștii Pământeni		RO	Arges	45.252	24.657	1
+Ödsmål	OEdsmal	SE	Västra Götaland	58.100	11.850	1
+Önnestad	OEnnestad	SE	Skåne	56.057	14.022	1
+Oetzen		DE	Lower Saxony	52.959	9.081	1
+Österfeld	OEsterfeld	DE	Baden-Wurttemberg	48.737	9.115	1
+Örenkaya	OErenkaya	TR	Afyonkarahisar Province	38.370	30.159	1
+Oermingen		FR	Grand Est	49.000	7.129	1
+Örsundsbro	OErsundsbro	SE	Uppsala	59.733	17.300	1
+Oederquart		DE	Lower Saxony	53.803	9.237	1
+Örtülüce	OErtueluece	TR	Canakkale	40.382	27.206	1
+Oehling		AT	Lower Austria	48.100	14.800	1
+Oeynhausen		AT	Lower Austria	47.985	16.292	1
+Överum	OEverum	SE	Kalmar	57.989	16.314	1
+Özbek	OEzbek	TR	Mersin	36.968	34.944	1
+Örencik	OErencik	TR	Ankara	39.780	32.833	1
+Överkalix	OEverkalix	SE	Norrbotten	66.328	22.844	1
+Özbek	OEzbek	TR	Şırnak	37.178	41.693	1
+Öblarn	OEblarn	AT	Styria	47.459	13.990	1
+Oetrange		LU	Luxembourg	49.596	6.260	1
+Örenşehir	OErensehir	TR	Antalya	36.697	31.661	1
+Oeștii Ungureni		RO	Arges	45.253	24.649	1
+Ölper - Holz	OElper - Holz	DE	Lower Saxony	52.282	10.475	1
+Özen	OEzen	TR	Şırnak	37.264	41.979	1
+Övündüler	OEvuendueler	TR	Diyarbakır Province	37.882	39.918	1
+Özdemir	OEzdemir	TR	Ağrı	39.060	42.772	1
+Örencik	OErencik	TR	Istanbul	41.329	28.481	1
+Ötvöskónyi	OEtvoeskonyi	HU	Somogy County	46.287	17.360	1
+Österbymo	OEsterbymo	SE	Östergötland	57.825	15.274	1
+Oersdorf		DE	Schleswig-Holstein	53.839	9.991	1
+Oettersdorf		DE	Thuringia	50.600	11.817	1
+Östansjö	OEstansjoe	SE	Örebro	59.050	14.983	1
+Östra Husby	OEstra Husby	SE	Östergötland	58.583	16.550	1
+Özbaşı	OEzbasi	TR	Bartın	41.367	32.428	1
+Oeudeghien		BE	Wallonia	50.678	3.712	1
+Örencik	OErencik	TR	Kastamonu	41.689	33.643	1
+Östra Karup	OEstra Karup	SE	Skåne	56.426	12.936	1
+Öhndorf	OEhndorf	AT	Upper Austria	48.208	14.191	1
+Oed		AT	Lower Austria	48.183	14.883	1
+Özbayat	OEzbayat	TR	Isparta	38.259	31.224	1
+Öregcsertő	OEregcserto	HU	Bács-Kiskun	46.518	19.115	1
+Östra Grevie	OEstra Grevie	SE	Skåne	55.467	13.133	1
+Örentaht	OErentaht	TR	Aydın	37.531	28.359	1
+Oetwil / Zelgliacker		CH	Zurich	47.274	8.721	1
+Oedt bei Feldbach		AT	Styria	46.936	15.865	1
+Örenkuyu	OErenkuyu	TR	Diyarbakır Province	37.967	39.426	1
+Oechsen		DE	Thuringia	50.745	10.063	1
+Örençay	OErencay	TR	Elazığ	38.631	39.053	1
+Özbek	OEzbek	TR	Diyarbakır Province	38.465	40.944	1
+Övecek	OEvecek	TR	Van	37.904	42.884	1
+Ölsta	OElsta	SE	Stockholm	59.400	17.650	1
+Öbonäs	OEbonaes	SE	Östergötland	58.543	16.191	1
+Oene		NL	Gelderland	52.344	6.049	1
+Ölçek	OElcek	TR	Ardahan	41.126	42.856	1
+Oetwil / Vogelsang		CH	Zurich	47.266	8.727	1
+Ödeborg	OEdeborg	SE	Västra Götaland	58.545	11.975	1
+Ömerbeyli	OEmerbeyli	TR	Aydın	37.883	27.662	1
+Œuilly		FR	Grand Est	49.067	3.800	1
+Oechlitz		DE	Saxony-Anhalt	51.323	11.762	1
+Oencia		ES	Castille and León	42.548	-6.969	1
+Özbilek	OEzbilek	TR	Diyarbakır Province	38.251	39.854	1
+Örenlı	OErenli	TR	Şanlıurfa	36.977	39.278	1
+Özdirek	OEzdirek	TR	Ağrı	39.482	43.102	1
+Överhärde	OEverhaerde	SE	Gävleborg	60.617	16.967	1
+Öxeryd	OExeryd	SE	Västra Götaland	57.736	12.279	1
+Ölmbrotorp	OElmbrotorp	SE	Örebro	59.392	15.242	1
+Östersundom	OEstersundom	FI	Uusimaa	60.258	25.193	1
+Överlida	OEverlida	SE	Västra Götaland	57.350	12.897	1
+Oepfershausen		DE	Thuringia	50.641	10.241	1
+Österby	OEsterby	SE	Gotland	57.718	18.801	1
+Oelsberg		DE	Rheinland-Pfalz	50.199	7.837	1
+Oevenum		DE	Schleswig-Holstein	54.710	8.532	1
+Oetwil / Oetwil an der Limmat		CH	Zurich	47.428	8.395	1
+Oepping		AT	Upper Austria	48.603	13.946	0
+Oersberg		DE	Schleswig-Holstein	54.675	9.844	0
+Oesterdeichstrich		DE	Schleswig-Holstein	54.160	8.895	0
+Oesterwurth		DE	Schleswig-Holstein	54.217	8.983	0
+Oeschebüttel		DE	Schleswig-Holstein	53.989	9.721	0
+Oettern		DE	Thuringia	50.923	11.358	0
+Öğdem	OEgdem	TR	Artvin	40.917	41.636	0
+Oeana		ID	East Nusa Tenggara	-9.868	124.258	0
+Oeba		ID	East Nusa Tenggara	-10.159	123.592	0
+Oebaffok Satu		ID	East Nusa Tenggara	-10.814	122.983	0
+Oebai		ID	East Nusa Tenggara	-9.983	124.185	0
+Oebaki		ID	East Nusa Tenggara	-9.554	124.385	0
+Oebatu		ID	East Nusa Tenggara	-10.814	123.013	0
+Oebelo		ID	East Nusa Tenggara	-10.110	123.753	0
+Oebesa		ID	East Nusa Tenggara	-9.867	124.290	0
+Oebobo		ID	East Nusa Tenggara	-10.168	123.599	0
+Oebou		ID	East Nusa Tenggara	-10.899	122.943	0
+Oebubun		ID	East Nusa Tenggara	-9.859	124.601	0
+Oebufu		ID	East Nusa Tenggara	-10.179	123.621	0
+Oeekam		ID	East Nusa Tenggara	-9.709	124.589	0
+Oeekam		ID	East Nusa Tenggara	-9.948	124.514	0
+Oefatu		ID	East Nusa Tenggara	-9.854	124.415	0
+Oefau		ID	East Nusa Tenggara	-9.849	124.296	0
+Oefau		ID	East Nusa Tenggara	-9.906	124.531	0
+Oefenu		ID	East Nusa Tenggara	-9.757	124.674	0
+Oehala		ID	East Nusa Tenggara	-9.682	124.248	0
+Oehandi Utara		ID	East Nusa Tenggara	-10.852	122.954	0
+Oehani		ID	East Nusa Tenggara	-10.231	123.710	0
+Oehaunu		ID	East Nusa Tenggara	-10.057	124.129	0
+Oehumusu		ID	East Nusa Tenggara	-9.940	124.198	0
+Oekabiti		ID	East Nusa Tenggara	-10.215	123.825	0
+Oekamusa		ID	East Nusa Tenggara	-9.875	124.306	0
+Oekefan		ID	East Nusa Tenggara	-9.861	124.290	0
+Oekero		ID	East Nusa Tenggara	-10.156	124.050	0
+Oekiu		ID	East Nusa Tenggara	-10.069	124.302	0
+Oekuu		ID	East Nusa Tenggara	-10.327	123.788	0
+Oelaba		ID	East Nusa Tenggara	-10.754	122.912	0
+Oelamasi		ID	East Nusa Tenggara	-10.064	123.879	0
+Oelbanu		ID	East Nusa Tenggara	-9.706	123.899	0
+Oelbiteno		ID	East Nusa Tenggara	-9.925	123.843	0
+Oele		ID	East Nusa Tenggara	-10.785	123.159	0
+Oeleno		ID	East Nusa Tenggara	-9.621	124.738	0
+Oeleon		ID	East Nusa Tenggara	-9.791	124.577	0
+Oelet		ID	East Nusa Tenggara	-9.707	124.533	0
+Oeleu		ID	East Nusa Tenggara	-9.746	124.741	0
+Oeltua		ID	East Nusa Tenggara	-10.214	123.676	0
+Oelui		ID	East Nusa Tenggara	-9.954	124.463	0
+Oelunggu Satu		ID	East Nusa Tenggara	-10.730	123.066	0
+Oemanu		ID	East Nusa Tenggara	-9.925	124.284	0
+Oematnunu		ID	East Nusa Tenggara	-10.293	123.538	0
+Oemau		ID	East Nusa Tenggara	-10.934	122.848	0
+Oemaulain		ID	East Nusa Tenggara	-10.752	123.033	0
+Oemofa		ID	East Nusa Tenggara	-10.088	124.115	0
+Oemollo		ID	East Nusa Tenggara	-9.709	124.256	0
+Oenaek		ID	East Nusa Tenggara	-10.035	123.923	0
+Oenaek		ID	East Nusa Tenggara	-9.551	124.295	0
+Oenaik		ID	East Nusa Tenggara	-9.570	124.356	0
+Oenak		ID	East Nusa Tenggara	-9.561	124.502	0
+Oenam		ID	East Nusa Tenggara	-9.595	124.332	0
+Oenenas		ID	East Nusa Tenggara	-9.676	124.012	0
+Oenesu		ID	East Nusa Tenggara	-10.262	123.568	0
+Oenopu		ID	East Nusa Tenggara	-9.872	124.705	0
+Oenpeotnai		ID	East Nusa Tenggara	-9.852	124.571	0
+Oenuntono		ID	East Nusa Tenggara	-10.092	124.069	0
+Oenunu		ID	East Nusa Tenggara	-9.854	124.253	0
+Oeoh		ID	East Nusa Tenggara	-9.737	124.485	0
+Oepo		KR	Gyeongsangnam-do	34.940	128.717	0
+Oepuah		ID	East Nusa Tenggara	-9.871	124.302	0
+Oepula		ID	East Nusa Tenggara	-9.799	124.016	0
+Oepula		ID	East Nusa Tenggara	-9.873	124.337	0
+Oepura		ID	East Nusa Tenggara	-10.189	123.608	0
+Oering		DE	Schleswig-Holstein	53.825	10.150	0
+Oeri’u		ID	East Nusa Tenggara	-10.310	123.700	0
+Oesain		ID	East Nusa Tenggara	-10.353	123.741	0
+Oesao		ID	East Nusa Tenggara	-10.120	123.811	0
+Oesapa		ID	East Nusa Tenggara	-10.149	123.647	0
+Oesapi		ID	East Nusa Tenggara	-9.718	124.610	0
+Oesena		ID	East Nusa Tenggara	-9.555	124.291	0
+Oeseo		KR	Jeollanam-do	34.914	127.277	0
+Oesoot		ID	East Nusa Tenggara	-9.726	124.722	0
+Oesuti Dua		ID	East Nusa Tenggara	-10.616	123.309	0
+Oetaman		ID	East Nusa Tenggara	-10.046	124.181	0
+Oeteta		ID	East Nusa Tenggara	-10.013	123.756	0
+Oetete		ID	East Nusa Tenggara	-10.165	123.587	0
+Oetotom		ID	East Nusa Tenggara	-9.843	124.721	0
+Oetua		ID	East Nusa Tenggara	-9.684	124.605	0
+Oetuke		ID	East Nusa Tenggara	-9.991	124.554	0
+Oetutulul		ID	East Nusa Tenggara	-10.773	122.987	0
+Oetzen		DE	Lower Saxony	53.019	10.676	0
+Ömerköy	OEmerkoey	TR	Balıkesir	39.831	28.067	0
+Öndörhoshuu	OEndoerhoshuu	MN	East Aimak	48.000	113.933	0
+Ören	OEren	TR	Muğla	37.036	27.967	0
+Örencik	OErencik	TR	Kütahya	39.263	29.544	0
+Örenşehir	OErensehir	TR	Kayseri	38.998	36.649	0
+Özonak	OEzonak	TR	Nevşehir Province	38.812	34.841	0
+Özpınar	OEzpinar	TR	Siirt	38.005	42.244	0
+Özvatan	OEzvatan	TR	Kayseri	39.107	35.700	0

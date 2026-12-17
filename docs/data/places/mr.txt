@@ -1,0 +1,94 @@
+Mérida	mryda  ywkatan	MX	Yucatán	20.967	-89.623	1201
+Marrakesh	mraksh	MA	Marrakesh-Safi	31.634	-8.000	996
+Marseille	mrsylya	FR	Provence-Alpes-Côte d'Azur	43.297	5.381	877
+Marseille	mrsylyt	FR	Provence-Alpes-Côte d'Azur	43.297	5.381	877
+Marseille	mrsyy	FR	Provence-Alpes-Côte d'Azur	43.297	5.381	877
+Murcia	mrsyt	ES	Murcia	37.987	-1.130	472
+Morogoro	Mrogoro	TZ	Morogoro	-6.821	37.661	471
+Maradi	mrady	NE	Maradi Region	13.500	7.102	362
+Mardan	mrdan	PK	Khyber Pakhtunkhwa	34.198	72.050	300
+Mérida	mryda	VE	Mérida	8.579	-71.169	300
+Mérida	mrydh	VE	Mérida	8.579	-71.169	300
+Murmansk	mrmnsk	RU	Murmansk	68.968	33.099	295
+Merlo	mrlw	AR	Buenos Aires	-34.665	-58.727	269
+Marāgheh	mraghh	IR	East Azerbaijan	37.392	46.239	263
+Marāgheh	mraghh	IR	Razavi Khorasan	35.829	59.633	263
+Muridke	mrydky	PK	Punjab	31.803	74.258	254
+Marka	mrkh	SO	Lower Shabeelle	1.716	44.772	230
+Marka	mrkt‎	SO	Lower Shabeelle	1.716	44.772	230
+Marka	mrkہ	SO	Lower Shabeelle	1.716	44.772	230
+Mariupol	mrwpl	UA	Donetsk	47.095	37.541	230
+Mariupol	mryʼwpwl	UA	Donetsk	47.095	37.541	230
+Marsá Maţrūḩ	mrsy mtrwh	EG	Matruh	31.353	27.237	176
+Mary	mrw	TM	Mary	37.594	61.830	167
+Murfreesboro	mrprysbwrw	US	Tennessee	35.846	-86.390	165
+Marvdasht	mrwdsht	IR	Fars	29.874	52.803	149
+Khasnahzān	mrkz ksnzan	IQ	Erbil	36.201	44.142	147
+Marīvān	mrywan	IR	Kurdistan Province	35.518	46.183	137
+Baḥarkah	mrkz bhrkt	IQ	Erbil	36.316	44.035	131
+Mardin	mrdyn	TR	Mardin	37.313	40.744	130
+Marand	mrnd	IR	East Azerbaijan	38.433	45.775	124
+Dubai Marina	mrsy dby	AE	Dubai	25.085	55.146	120
+Marzahn	mrzʼn	DE	State of Berlin	52.545	13.570	112
+Meridian	mrydyan  aydahw	US	Idaho	43.612	-116.392	91
+Murādnagar	mrad ngr	IN	Uttar Pradesh	28.781	77.499	89
+Murādnagar	mradngr	IN	Uttar Pradesh	28.781	77.499	89
+Marj Al Hamam	mrj alhmam	JO	Amman	31.903	35.846	83
+Merced	mrsd  kalyfrnya	US	California	37.302	-120.483	82
+Mercedes	mrsds  bwynws ayrs	AR	Buenos Aires	-34.651	-59.431	63
+Mercedes	mrsyڈyz	AR	Buenos Aires	-34.651	-59.431	63
+Mirdif	mrdf	AE	Dubai	25.224	55.414	60
+Meriden	mrydn  kntykt	US	Connecticut	41.538	-72.807	60
+Mérida	mryda	ES	Extremadura	38.918	-6.343	60
+Mérida	mrydh	ES	Extremadura	38.918	-6.343	60
+Marietta	mryta  jwrjya	US	Georgia	33.953	-84.550	59
+Shibirghān	mrkz wlayt shbrghan	AF	Jowzjan	36.668	65.753	56
+Miryang	mryang	KR	Gyeongsangnam-do	35.493	128.749	53
+Merzifon	mrzyfwn	TR	Amasya	40.873	35.463	51
+Mrirt		MA	Beni Mellal-Khenifra	33.164	-5.567	47
+Mrauk U		MM	Rakhine	20.590	93.191	36
+Mranggen		ID	Central Java	-7.027	110.516	28
+Mrągowo		PL	Warmia-Masuria	53.864	21.305	22
+Mrkonjić Grad		BA	Srpska	44.417	17.083	15
+Mrakovo		RU	Bashkortostan Republic	52.716	56.621	8
+Mrgashat		AM	Armavir	40.123	44.066	6
+Mrémani		KM	Anjouan	-12.308	44.499	5
+Mramani		KM	Anjouan	-12.346	44.529	5
+Mrocza		PL	Kujawsko-Pomorskie	53.243	17.604	4
+Mramor		BA	Federation of B&H	44.592	18.565	4
+Mrozy		PL	Mazovia	52.166	21.803	3
+Mrgavet		AM	Ararat	40.028	44.483	3
+Mrgashen		AM	Kotayk	40.286	44.544	2
+Mrzezino		PL	Pomerania	54.654	18.430	2
+Mrgavan		AM	Ararat	39.973	44.536	2
+Mrozy		PL	Mazovia	52.020	20.367	2
+Mravince		HR	Split-Dalmatia	43.533	16.522	2
+Mrzeżyno		PL	West Pomerania	54.144	15.291	2
+Mramadoudou		YT	Chirongui	-12.928	45.153	1
+Mratín		CZ	Central Bohemia	50.203	14.551	1
+Mramor Novi		BA	Federation of B&H	44.576	18.562	1
+Mrákov		CZ	Plzeň Region	49.403	12.951	1
+Mrgastan		AM	Armavir	40.200	44.278	1
+Mrozów		PL	Lower Silesia	51.188	16.788	1
+Mrganush		AM	Ararat	40.026	44.560	1
+Mraclin		HR	Zagreb County	45.667	16.096	1
+Mrákotín		CZ	Vysocina	49.189	15.376	1
+Mrežnički Varoš		HR	Karlovac	45.442	15.512	1
+Mrowalé		YT	Tsingoni	-12.789	45.128	1
+Mroczków Gościnny		PL	Łódź Voivodeship	51.380	20.391	1
+Mrčevac		ME	Tivat	42.420	18.718	1
+Mrenești		RO	Vâlcea County	44.710	24.184	1
+Mrovska		RS	Central Serbia	44.543	19.675	1
+Мралино	Mralino	MK		41.957	21.602	1
+Mrač		CZ	Central Bohemia	49.830	14.691	1
+Mrkopalj		HR	Primorje-Gorski Kotar	45.316	14.855	1
+Mrsklesy		CZ	Olomouc Region	49.603	17.402	1
+Mronabéja		YT	Kani-Kéli	-12.979	45.124	1
+Mrzović		HR	County of Osijek-Baranja	45.326	18.593	1
+Mrežničke Poljice		HR	Karlovac	45.428	15.489	0
+Mrayun		ID	Central Java	-6.876	111.588	0
+Mrican		ID	Central Java	-6.594	111.041	0
+Mriyunan		ID	East Java	-6.990	112.566	0
+Mrongi Daja		ID	East Java	-7.097	113.659	0
+Mronjo		ID	East Java	-8.128	112.282	0
+Mryn		UA	Chernihiv Oblast	51.053	31.548	0

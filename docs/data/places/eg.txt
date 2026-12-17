@@ -1,0 +1,139 @@
+Johannesburg	EGoli	ZA	Gauteng	-26.202	28.044	9418
+Ganja	Egisabetʻupol	AZ	Gǝncǝ	40.682	46.361	331
+Aix-en-Provence	egsangpeulobangseu	FR	Provence-Alpes-Côte d'Azur	43.528	5.450	147
+Exeter	egseoteo	GB	England	50.724	-3.528	131
+Ejido	Egido	VE	Mérida	8.547	-71.241	121
+Yegor’yevsk	Egor'ev	RU	Moscow Oblast	55.380	39.041	85
+Yegor’yevsk	Egor'evsk	RU	Moscow Oblast	55.380	39.041	85
+Yegor’yevsk	Egorievsk	RU	Moscow Oblast	55.380	39.041	85
+Tefé	Ega	BR	Amazonas	-3.368	-64.721	79
+Goodyear	Egypt	US	Arizona	33.435	-112.358	79
+Aigáleo	Egaleo	GR	Attica	37.983	23.683	70
+Zalaegerszeg	Egersee	HU	Zala County	46.837	16.844	62
+Zalaegerszeg	Egerseg	HU	Zala County	46.837	16.844	62
+Saint-Quentin	Egalite-sur-Somme	FR	Hauts-de-France	49.849	3.288	55
+Eger		HU	Heves County	47.903	20.373	54
+Eger	Egera	HU	Heves County	47.903	20.373	54
+Eger	Egeris	HU	Heves County	47.903	20.373	54
+Eger	Egero	HU	Heves County	47.903	20.373	54
+Eger	Egra	HU	Heves County	47.903	20.373	54
+Eger	Egri	HU	Heves County	47.903	20.373	54
+Eger	egeleu	HU	Heves County	47.903	20.373	54
+Eger	egeri	HU	Heves County	47.903	20.373	54
+Eger	egeru	HU	Heves County	47.903	20.373	54
+Egypt Lake-Leto		US	Florida	28.018	-82.506	35
+Egra		IN	West Bengal	21.899	87.538	33
+Egham		GB	England	51.432	-0.552	30
+Eglinton East		CA	Ontario	43.739	-79.246	23
+Eggenberg		AT	Styria	47.070	15.399	21
+Égkomi		CY	Ammochostos	35.163	33.883	21
+Egbe		NG	Kogi State	8.219	5.508	18
+Eğirdir		TR	Isparta	37.875	30.850	17
+Eggenstein-Leopoldshafen		DE	Baden-Wurttemberg	49.090	8.399	15
+Eggertsville		US	New York	42.963	-78.804	15
+Éghezée		BE	Wallonia	50.591	4.912	14
+Eggenfelden		DE	Bavaria	48.405	12.758	13
+Egarkunr		IN	Jharkhand	23.751	86.769	12
+Egota		JP	Tokyo	35.726	139.665	12
+Egersund		NO	Rogaland	58.451	6.000	11
+Egelsbach		DE	Hesse	49.968	8.663	10
+Egg		CH	Zurich	47.300	8.690	9
+Egekent		TR	İzmir Province	38.505	27.064	8
+Egestorf		DE	Lower Saxony	52.286	9.517	8
+Éguilles		FR	Provence-Alpes-Côte d'Azur	43.569	5.356	7
+Eglin Village		US	Florida	30.463	-86.539	7
+Eggolsheim		DE	Bavaria	49.770	11.057	6
+Egremont		GB	England	54.479	-3.528	6
+Eggesin		DE	Mecklenburg-Vorpommern	53.678	14.085	6
+Egyek		HU	Hajdú-Bihar	47.633	20.900	6
+Égletons		FR	New Aquitaine	45.406	2.045	5
+Égly		FR	Île-de-France	48.578	2.224	5
+Eggendorf		AT	Lower Austria	47.858	16.322	5
+Egling		DE	Bavaria	47.923	11.505	5
+Egiztobe		CN	Xinjiang	47.859	87.005	5
+Eğil		TR	Diyarbakır Province	38.257	40.074	5
+Egg Harbor City		US	New Jersey	39.529	-74.648	4
+Egnach		CH	Thurgau	47.543	9.380	4
+Egeln		DE	Saxony-Anhalt	51.944	11.433	4
+Eging		DE	Bavaria	48.463	12.190	4
+Eglinton		GB	Northern Ireland	55.017	-7.183	4
+Egindiköl		KZ	Aqmola	51.052	69.475	4
+Egna		IT	Trentino-Alto Adige	46.318	11.273	3
+Egmond aan den Hoef		NL	North Holland	52.623	4.653	3
+Egenhofen		DE	Bavaria	48.283	11.167	3
+Eggenburg		AT	Lower Austria	48.639	15.819	3
+Eguia		PH	Ilocos	15.906	119.886	3
+Eglise Catholique, Centrale GIKO		RW	Southern Province	-1.937	29.806	3
+Egerkingen		CH	Solothurn	47.320	7.784	3
+Eggstätt		DE	Bavaria	47.927	12.379	3
+Egaña		PH	Western Visayas	10.747	122.010	3
+Egmond-Binnen		NL	North Holland	52.596	4.656	3
+Egg		AT	Vorarlberg	47.432	9.898	3
+Eggebek		DE	Schleswig-Holstein	54.617	9.367	3
+Egilsstaðir		IS	East	65.267	-14.395	3
+Eggiwil		CH	Bern	46.876	7.796	3
+Egmond aan Zee		NL	North Holland	52.620	4.627	3
+Egestorf		DE	Lower Saxony	53.193	10.063	2
+Egglham		DE	Bavaria	48.529	13.054	2
+Egtved		DK	South Denmark	55.616	9.308	2
+Egypt		US	Pennsylvania	40.680	-75.530	2
+Egling		DE	Bavaria	48.186	10.977	2
+Eglin Air Force Base		US	Florida	30.459	-86.550	2
+Egvekinot		RU	Chukotka	66.323	-179.118	2
+Eglinton		AU	New South Wales	-33.377	149.547	2
+Eggersriet		CH	Saint Gallen	47.442	9.469	2
+Eggersdorf bei Graz		AT	Styria	47.123	15.601	2
+Egloffstein		DE	Bavaria	49.702	11.257	2
+Egenhausen		DE	Baden-Wurttemberg	48.567	8.617	2
+Égreville		FR	Île-de-France	48.176	2.873	2
+Egmating		DE	Bavaria	48.004	11.795	2
+Egerszalók		HU	Heves County	47.867	20.333	2
+Eggermühlen		DE	Lower Saxony	52.569	7.818	2
+Eggingen		DE	Baden-Wurttemberg	47.700	8.400	2
+Eglofs		DE	Baden-Wurttemberg	47.663	9.931	2
+Eglinton		AU	Western Australia	-31.587	115.689	2
+Egem		BE	Flanders	51.015	3.259	2
+Eguisheim		FR	Grand Est	48.043	7.306	2
+Egahlou		DJ	Obock	12.125	42.937	2
+Eglington A		ZA	Mpumalanga	-24.657	31.364	1
+Egipto		MX	Chiapas	17.262	-91.972	1
+Egliswil		CH	Aargau	47.349	8.186	1
+Éguzon-Chantôme		FR	Centre-Val de Loire	46.450	1.583	1
+Eggenthal		DE	Bavaria	47.917	10.517	1
+Egglkofen		DE	Bavaria	48.400	12.450	1
+Eggendorf		AT	Lower Austria	48.131	15.620	1
+Eğercili		TR	Samsun	41.235	36.574	1
+Eggersdorf		DE	Saxony-Anhalt	51.976	11.710	1
+Egg		DE	Bavaria	48.087	10.285	1
+Eğrice		TR	Kahramanmaraş	37.362	37.332	1
+Eganville		CA	Ontario	45.533	-77.099	1
+Egebæk		DK	South Denmark	55.282	8.727	1
+Eggelsberg		AT	Upper Austria	48.079	12.990	1
+Egchel		NL	Limburg	51.314	5.972	1
+Eglington B		ZA	Mpumalanga	-24.674	31.317	1
+Égriselles-le-Bocage		FR	Bourgogne-Franche-Comté	48.121	3.182	1
+Eglisau		CH	Zurich	47.577	8.521	1
+Egoukro		CI	Lacs District	7.306	-4.130	1
+Eglfing		DE	Bavaria	47.733	11.183	1
+Egypt		US	Alabama	34.074	-86.156	1
+Egelsee		AT	Lower Austria	48.417	15.562	1
+Eggstedt		DE	Schleswig-Holstein	54.054	9.257	1
+Egg		DE	Baden-Wurttemberg	47.693	9.193	1
+Égliseneuve-près-Billom		FR	Auvergne-Rhône-Alpes	45.722	3.391	1
+Eggendorf im Traunkreis		AT	Upper Austria	48.131	14.144	1
+Eğerci		TR	Zonguldak Province	41.099	31.817	1
+Eğribucak		TR	Hatay	36.744	36.454	1
+Eggendorf		AT	Styria	47.296	16.006	1
+Egesheim		DE	Baden-Wurttemberg	48.117	8.856	1
+Egan		US	Louisiana	30.237	-92.506	1
+Égliseneuve-d'Entraigues		FR	Auvergne-Rhône-Alpes	45.408	2.827	1
+Egginton		GB	England	52.850	-1.605	1
+Egelsdorf		AT	Styria	47.117	15.817	1
+Eggern		AT	Lower Austria	48.908	15.149	0
+Eg		MN	Hentiy	48.683	110.183	0
+Eg-Uur		MN	Khövsgöl Province	50.109	101.575	0
+Egbeda		NG	Oyo State	7.377	4.050	0
+Egbema		NG	Imo State	5.544	6.761	0
+Eggleston		GB	England	54.609	-2.003	0
+Egito Praia		AO	Benguela	-11.962	13.764	0
+Egweil		DE	Bavaria	48.783	11.233	0

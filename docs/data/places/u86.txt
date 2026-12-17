@@ -1,0 +1,42 @@
+Suzhou	蘇州	CN	Jiangsu	31.304	120.595	6716
+Suzhou	蘇州市	CN	Jiangsu	31.304	120.595	6716
+Lanzhou	蘭州	CN	Gansu	36.057	103.840	4359
+Lanzhou	蘭州市	CN	Gansu	36.057	103.840	4359
+Ranchi	蘭契	IN	Jharkhand	23.343	85.309	1120
+Bengbu	蚌埠	CN	Anhui	32.941	117.361	973
+Bengbu	蚌埠市	CN	Anhui	32.941	117.361	973
+Suez	蘇伊士	EG	Suez	29.974	32.526	700
+Hongkou	虹口	CN	Shanghai	31.250	121.489	688
+Sukkur	蘇庫爾	PK	Sindh	27.703	68.859	564
+Zürich	蘇黎世	CH	Zurich	47.367	8.550	415
+Sukabumi	蘇加武眉	ID	West Java	-6.918	106.927	366
+Randburg	蘭德堡	ZA	Gauteng	-26.094	28.001	337
+Suzano	蘇扎諾	BR	São Paulo	-23.543	-46.311	320
+Surgut	蘇爾古特	RU	Khanty-Mansia	61.258	73.418	300
+Sumaré	蘇馬雷	BR	São Paulo	-22.822	-47.267	280
+Sumy	蘇梅	UA	Sumy	50.917	34.799	256
+Sucre	蘇克雷	BO	Chuquisaca Department	-19.033	-65.263	225
+Humen	虎门	CN	Guangdong	22.819	113.673	192
+Humen	虎门镇	CN	Guangdong	22.819	113.673	192
+Sioux Falls	蘇瀑	US	South Dakota	43.544	-96.728	172
+Lancaster	蘭開斯特	US	California	34.698	-118.137	161
+Sullana	蘇亞納	PE	Piura	-4.904	-80.685	161
+Randfontein	蘭德方坦	ZA	Gauteng	-26.184	27.702	134
+Langley	蘭里市	CA	British Columbia	49.101	-122.659	133
+Lambaré	蘭巴雷	PY	Central Department	-25.347	-57.606	126
+Jiaohe	蛟河	CN	Jilin	43.721	127.335	123
+Lansing	蘭辛	US	Michigan	42.733	-84.556	113
+Sirte	蘇爾特	LY	Surt	31.209	16.589	107
+Sirte	蘇特	LY	Surt	31.209	16.589	107
+Ashiya	蘆屋市	JP	Hyōgo	34.728	135.303	94
+Sunyani	蘇尼亞尼	GH	Bono	7.340	-2.327	93
+Guozhen	虢镇	CN	Shaanxi	34.366	107.359	85
+Guozhen	虢镇镇	CN	Shaanxi	34.366	107.359	85
+Suceava	蘇恰瓦	RO	Suceava	47.633	26.250	84
+Sioux City	蘇城	US	Iowa	42.500	-96.400	83
+Suva	蘇瓦	FJ	Central	-18.137	178.425	77
+Sault Ste. Marie	蘇聖瑪麗	CA	Ontario	46.517	-84.333	72
+Rancho Cordova	蘭喬科爾多瓦	US	California	38.589	-121.303	71
+Randers	蘭訥斯	DK	Central Jutland	56.461	10.036	63
+Hushitai	虎石台	CN	Liaoning	41.942	123.503	62
+Sukuta	蘇庫塔	GM	Western	13.410	-16.708	56

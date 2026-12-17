@@ -1,0 +1,87 @@
+Medellín	麦德林	CO	Antioquia	6.245	-75.572	2000
+Yancheng	鹽城	CN	Jiangsu	33.358	120.157	1616
+Makkah	麥加	SA	Mecca Region	21.427	39.826	1579
+Madinah	麥地那	SA	Medina Region	24.469	39.614	1300
+Madinah	麦地那	SA	Medina Region	24.469	39.614	1300
+Rotterdam	鹿特丹	NL	South Holland	51.922	4.479	868
+Hegang	鹤岗	CN	Heilongjiang	47.347	130.290	743
+Hegang	鹤岗市	CN	Heilongjiang	47.347	130.290	743
+Huangshi	黃石市	CN	Hubei	30.247	115.048	688
+Huangshi	黄石	CN	Hubei	30.247	115.048	688
+Huangshi	黄石市	CN	Hubei	30.247	115.048	688
+Huangpu	黄浦	CN	Shanghai	31.238	121.478	656
+Gold Coast	黃金海岸	AU	Queensland	-28.000	153.431	641
+Gold Coast	黄金海岸	AU	Queensland	-28.000	153.431	641
+Hebi	鹤壁	CN	Henan	35.732	114.286	635
+Hebi	鹤壁市	CN	Henan	35.732	114.286	635
+Kagoshima	鹿儿岛市	JP	Kagoshima	31.567	130.550	595
+Kagoshima	鹿児島	JP	Kagoshima	31.567	130.550	595
+Kagoshima	鹿児島市	JP	Kagoshima	31.567	130.550	595
+Huangshan	黃山市	CN	Anhui	29.711	118.312	461
+Huangshan	黄山	CN	Anhui	29.711	118.312	461
+Huangshan	黄山市	CN	Anhui	29.711	118.312	461
+Mek'ele	默克萊	ET	Tigray	13.497	39.475	458
+Lishui	麗水	CN	Zhejiang	28.460	119.910	451
+Lishui	麗水市	CN	Zhejiang	28.460	119.910	451
+Macheng	麻城	CN	Hubei	31.180	115.022	435
+Macheng	麻城市	CN	Hubei	31.180	115.022	435
+Wong Tai Sin	黃大仙	HK	Wong Tai Sin District	22.350	114.183	425
+Wong Tai Sin	黄大仙	HK	Wong Tai Sin District	22.350	114.183	425
+Jixi	鸡西	CN	Heilongjiang	45.293	130.962	404
+Jixi	鸡西市	CN	Heilongjiang	45.293	130.962	404
+Huanggang	黃岡	CN	Hubei	30.451	114.870	367
+Huanggang	黄冈	CN	Hubei	30.451	114.870	367
+Huanggang	黄冈市	CN	Hubei	30.451	114.870	367
+Huanggang	黄岡	CN	Hubei	30.451	114.870	367
+Huanggang	黄岡市	CN	Hubei	30.451	114.870	367
+Muar	麻坡	MY	Johor	2.044	102.569	315
+Madison	麦迪逊	US	Wisconsin	43.073	-89.401	280
+Yeosu	麗水市	KR	Jeollanam-do	34.761	127.662	269
+Huanggang	黄冈	CN	Guangdong	23.677	117.000	226
+Heihe	黑河	CN	Heilongjiang	50.244	127.490	224
+Heihe	黑河市	CN	Heilongjiang	50.244	127.490	224
+Heihe	黒河	CN	Heilongjiang	50.244	127.490	224
+Heihe	黒河市	CN	Heilongjiang	50.244	127.490	224
+Kanchipuram	黃支	IN	Tamil Nadu	12.835	79.700	222
+Salt Lake City	鹽湖城	US	Utah	40.761	-111.891	216
+Yingtan	鹰潭市	CN	Jiangxi	28.233	117.000	214
+Lijiang	麗江	CN	Yunnan	26.869	100.221	211
+Lijiang	麗江市	CN	Yunnan	26.869	100.221	211
+Hetauda	黑道達	NP	Bagmati Province	27.428	85.032	196
+Huixing	黄葛坪	CN	Chongqing	29.684	106.615	187
+Herne	黑尔讷	DE	North Rhine-Westphalia	51.539	7.226	172
+Murfreesboro	默弗里斯伯勒	US	Tennessee	35.846	-86.390	165
+McKinney	麥金尼	US	Texas	33.198	-96.615	163
+Manama	麥納瑪	BH	Manama	26.228	50.586	147
+Manama	麦纳麦	BH	Manama	26.228	50.586	147
+Médéa	麦迪亚	DZ	Medea	36.264	2.754	145
+Blackpool	黑潭	GB	England	53.817	-3.050	145
+Qianjiang	黔江区	CN	Chongqing	29.533	108.775	144
+McAllen	麦卡伦	US	Texas	26.203	-98.230	140
+Moers	默爾斯	DE	North Rhine-Westphalia	51.453	6.633	103
+Kanoya	鹿屋	JP	Kagoshima	31.383	130.850	101
+Kanoya	鹿屋市	JP	Kagoshima	31.383	130.850	101
+Kanuma	鹿沼	JP	Tochigi	36.550	139.733	95
+Kanuma	鹿沼市	JP	Tochigi	36.550	139.733	95
+Meridian	默裏迪恩	US	Idaho	43.612	-116.392	91
+Meridian	默里迪恩	US	Idaho	43.612	-116.392	91
+Mackay	麥凱	AU	Queensland	-21.153	149.166	84
+Huangmei	黄梅	CN	Hubei	30.192	116.025	78
+Beidao	麦积区	CN	Gansu	34.569	105.893	75
+Fort Myers	麥爾茲堡	US	Florida	26.622	-81.841	74
+Shiojiri	鹽尻市	JP	Nagano	36.100	137.967	67
+Kashima-shi	鹿島	JP	Ibaraki	35.965	140.645	67
+Kashima-shi	鹿島市	JP	Ibaraki	35.965	140.645	67
+Kashima-shi	鹿嶋	JP	Ibaraki	35.965	140.645	67
+Kashima-shi	鹿嶋市	JP	Ibaraki	35.965	140.645	67
+Fort McMurray	麦克默里堡	CA	Alberta	56.727	-111.381	67
+Herten	黑尔滕	DE	North Rhine-Westphalia	51.596	7.144	65
+Herford	黑爾福德	DE	North Rhine-Westphalia	52.115	8.673	65
+Haverhill	黑弗里尔	US	Massachusetts	42.776	-71.077	63
+Haverhill	黑弗里爾	US	Massachusetts	42.776	-71.077	63
+Kuroiso	黒磯市	JP	Tochigi	36.967	140.050	61
+Jidong	鸡东	CN	Heilongjiang	45.256	131.116	59
+Huangpi	黄陂	CN	Hubei	30.885	114.378	58
+Huangpi	黄陂区	CN	Hubei	30.885	114.378	58
+Port Macquarie	麥覺理港	AU	New South Wales	-31.431	152.909	52
+Port Macquarie	麦觉理港	AU	New South Wales	-31.431	152.909	52

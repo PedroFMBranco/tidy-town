@@ -1,0 +1,206 @@
+Omdurman	Umm Durman	SD	Khartoum	15.645	32.478	1850
+Ümraniye		TR	Istanbul	41.016	29.125	573
+Ümraniye	Umranie	TR	Istanbul	41.016	29.125	573
+Umuahia		NG	Abia State	5.525	7.495	370
+Umuahia	Umuahia-Ibeku	NG	Abia State	5.525	7.495	370
+Umuahia	Umuakhia	NG	Abia State	5.525	7.495	370
+Umuahia	Umuakhija	NG	Abia State	5.525	7.495	370
+Umuahia	umu'ahi'a	NG	Abia State	5.525	7.495	370
+Umuahia	umu'ahiya	NG	Abia State	5.525	7.495	370
+Mutare	Umtali	ZW	Manicaland	-18.971	32.671	225
+Mthatha	Umtata	ZA	Eastern Cape	-31.589	28.784	165
+Mthatha	umutata	ZA	Eastern Cape	-31.589	28.784	165
+Umarkot		PK	Sindh	25.363	69.742	145
+Umarkot	Umerkot	PK	Sindh	25.363	69.742	145
+Umeå		SE	Västerbotten	63.828	20.260	130
+Umeå	Uma	SE	Västerbotten	63.828	20.260	130
+Umeå	Umeo	SE	Västerbotten	63.828	20.260	130
+Umeå	ume'o	SE	Västerbotten	63.828	20.260	130
+Umeå	umi'o	SE	Västerbotten	63.828	20.260	130
+Umuarama		BR	Paraná	-23.766	-53.325	123
+Umm Qaşr		IQ	Basra	30.036	47.920	108
+Umm Qaşr	Um Kasr	IQ	Basra	30.036	47.920	108
+Umm Qaşr	Umm-Kasr	IQ	Basra	30.036	47.920	108
+‘Amrān	`Umran	YE	Omran	15.659	43.944	91
+Uman		UA	Cherkasy	48.750	30.219	82
+Uman	Uman i Ukraina	UA	Cherkasy	48.750	30.219	82
+Uman	Umana	UA	Cherkasy	48.750	30.219	82
+Uman	Umani	UA	Cherkasy	48.750	30.219	82
+Uman	Umanj	UA	Cherkasy	48.750	30.219	82
+Uman	Umanjo	UA	Cherkasy	48.750	30.219	82
+Uman	Umanʹ	UA	Cherkasy	48.750	30.219	82
+Uman	umaan	UA	Cherkasy	48.750	30.219	82
+Am Timan	Umm Timman	TD	Salamat	11.043	20.283	75
+Oum el Bouaghi	Umm al-Bawaqui	DZ	Oum el Bouaghi	35.875	7.114	67
+Oum el Bouaghi	Umm el Bawaqui	DZ	Oum el Bouaghi	35.875	7.114	67
+Oum el Bouaghi	Umm el Buvayi	DZ	Oum el Bouaghi	35.875	7.114	67
+Oum el Bouaghi	Umm-ehl'-Buvaji	DZ	Oum el Bouaghi	35.875	7.114	67
+Oum el Bouaghi	uma ela bu'aghi	DZ	Oum el Bouaghi	35.875	7.114	67
+Oum el Bouaghi	umu・eru・buagi	DZ	Oum el Bouaghi	35.875	7.114	67
+Umm el Faḥm		IL	Haifa	32.518	35.154	60
+Umm el Faḥm	Umm al Fahm	IL	Haifa	32.518	35.154	60
+Umm el Faḥm	Umm el Faham	IL	Haifa	32.518	35.154	60
+Umm Al Quwain City		AE	Umm Al Quwain	25.565	55.555	59
+Umm Al Quwain City	Um al Kawain	AE	Umm Al Quwain	25.565	55.555	59
+Umm Al Quwain City	Um al Quweim	AE	Umm Al Quwain	25.565	55.555	59
+Umm Al Quwain City	Umm al Qaiwain	AE	Umm Al Quwain	25.565	55.555	59
+Umm Al Quwain City	Umm al Qawain	AE	Umm Al Quwain	25.565	55.555	59
+Umm Al Quwain City	Umm al Qaywayn	AE	Umm Al Quwain	25.565	55.555	59
+Umm Al Quwain City	Umm-al'-Kuvejn	AE	Umm Al Quwain	25.565	55.555	59
+Umm Al Quwain City	Umm-al'-Kˌuvajn	AE	Umm Al Quwain	25.565	55.555	59
+Umm Al Quwain City	Umm-ehl'-Kajvajn	AE	Umm Al Quwain	25.565	55.555	59
+Umm Al Quwain City	Umm-əl-Kˌuvajn	AE	Umm Al Quwain	25.565	55.555	59
+Umm Al Quwain City	Umm-əl-Kˌuvejn	AE	Umm Al Quwain	25.565	55.555	59
+Umm Al Quwain City	um'ma ala ku'oya'ina	AE	Umm Al Quwain	25.565	55.555	59
+Umm Al Quwain City	um'ma ala quvaina	AE	Umm Al Quwain	25.565	55.555	59
+Umm Al Quwain City	uma ala kuvaina	AE	Umm Al Quwain	25.565	55.555	59
+Oumé	Ume	CI	Goh-Djiboua	6.383	-5.418	59
+Ash Shāmīyah	Ummal Barur	IQ	Al-Qadisiyah	31.963	44.601	58
+Umm Ruwaba		SD	North Kordofan	12.906	31.216	57
+Umm Ruwaba	Um Ruaba	SD	North Kordofan	12.906	31.216	57
+Umm Ruwaba	Um Ruwwaba	SD	North Kordofan	12.906	31.216	57
+Umm Ruwaba	Umm Ruwabah	SD	North Kordofan	12.906	31.216	57
+Umm Ruwaba	Umm-Ruvaba	SD	North Kordofan	12.906	31.216	57
+Humaitá	Umajta	BR	Amazonas	-7.517	-63.031	56
+Eilat	Umm Rashrash	IL	Southern District	29.558	34.948	56
+Eilat	Umrashash	IL	Southern District	29.558	34.948	56
+Umred		IN	Maharashtra	20.854	79.325	54
+Umred	Umrer	IN	Maharashtra	20.854	79.325	54
+Umred	umareda	IN	Maharashtra	20.854	79.325	54
+Umred	umarera	IN	Maharashtra	20.854	79.325	54
+Umred	umaret	IN	Maharashtra	20.854	79.325	54
+Umred	umleideu	IN	Maharashtra	20.854	79.325	54
+Umred	umureddo	IN	Maharashtra	20.854	79.325	54
+Umarkhed		IN	Maharashtra	19.601	77.689	47
+Umeki		JP	Kagoshima	31.667	130.383	47
+Umluj		SA	Tabuk Region	25.021	37.269	46
+Umi		JP	Fukuoka	33.568	130.510	40
+Umán		MX	Yucatán	20.881	-89.748	40
+Umm Ghuwaylīnah		QA	Al-Shahaniya	25.587	51.150	39
+Umm Hājar		TD	Batha	13.295	19.697	38
+Umarga		IN	Maharashtra	17.838	76.623	35
+Umreth		IN	Gujarat	22.699	73.116	34
+Umaria		IN	Madhya Pradesh	23.525	80.837	33
+Umm Şalāl Muḩammad		QA	Umm Salal	25.415	51.406	29
+Umarkot		IN	Chhattisgarh	19.665	82.206	29
+Umargām		IN	Gujarat	20.197	72.750	28
+Umbaúba		BR	Sergipe	-11.383	-37.658	24
+Umbria - Molise		IT	Lombardy	45.452	9.219	23
+Umarsera		IN	Maharashtra	20.371	78.123	22
+Umm Shawkah		SD	Sennar	13.317	33.767	20
+Umbri		IN	Maharashtra	20.714	77.026	20
+Umirim		BR	Ceará	-3.677	-39.350	20
+Umburanas		BR	Bahia	-10.733	-41.326	19
+Umm as Summāq		JO	Amman	31.885	35.854	18
+Umutara		RW	Eastern Province	-1.295	30.323	18
+Umm Lakhbā		QA	Baladiyat ad Dawhah	25.342	51.471	17
+Umm Suqaym		AE	Dubai	25.155	55.210	16
+Umina Beach		AU	New South Wales	-33.523	151.313	16
+Umri		IN	Maharashtra	19.039	77.645	14
+Umejima		JP	Tokyo	35.776	139.798	12
+Umurlu		TR	Aydın	37.850	27.963	12
+Umrāla		IN	Gujarat	21.844	71.803	12
+Umm as Sāhik		SA	Eastern Province	26.654	49.916	12
+Umbertide		IT	Umbria	43.303	12.337	11
+Umm Kaddadah		SD	Northern Darfur	13.602	26.688	11
+Umm al Arānib		LY	Murzuq District	26.134	14.737	10
+Umrangso		IN	Assam	25.512	92.738	10
+Umarizal		BR	Rio Grande do Norte	-5.991	-37.814	10
+Umri		IN	Madhya Pradesh	26.511	78.937	9
+Umbuzeiro		BR	Paraíba	-7.696	-35.664	9
+Um Jar Al Gharbiyya		SD	White Nile	13.801	32.408	9
+Umegaoka		JP	Tokyo	35.655	139.654	9
+Umm ar Rizam		LY	Darnah	32.533	23.009	9
+Umm Sā'ad		LY	Al Butnan	31.610	25.050	9
+Umunede		NG	Delta	6.265	6.310	8
+Umsning		IN	Meghalaya	25.736	91.888	8
+Umzimhle		ZA	North West	-26.935	26.731	7
+Umbrăreşti		RO	Galați County	45.717	27.467	7
+Umatilla		US	Oregon	45.917	-119.343	7
+Umbergaon INA		IN	Gujarat	20.169	72.775	7
+Umari		BR	Ceará	-6.648	-38.700	7
+Umag		HR	Istria	45.431	13.524	7
+Umm Dafog		SD	Southern Darfur	10.463	23.317	7
+Umm Al Sheif		AE	Dubai	25.132	55.206	6
+Umba		RU	Murmansk	66.687	34.343	6
+Umka		RS	Central Serbia	44.678	20.305	6
+Umbrete		ES	Andalusia	37.369	-6.158	6
+Umberto I		AR	Santa Fe	-30.868	-61.348	5
+Umarkhāngūda		IN	Telangana	17.265	78.673	5
+Umkirch		DE	Baden-Wurttemberg	48.033	7.767	5
+Umiray		PH	Central Luzon	15.221	121.411	5
+Umingan		PH	Ilocos	15.900	120.798	5
+Umanday Centro		PH	Ilocos	15.938	120.215	5
+Umm Qays		JO	Irbid	32.653	35.685	4
+Ummendorf		DE	Baden-Wurttemberg	48.067	9.833	4
+Umm al Qiţţayn		JO	Mafraq	32.314	36.628	4
+Umm Batin		IL	Southern District	31.277	34.882	4
+Umatilla		US	Florida	28.929	-81.666	4
+Umabay		PH	Bicol Region	12.310	123.680	3
+Umurbey		TR	Bursa Province	40.415	29.183	3
+Uminokuchi		JP	Nagano	36.000	138.500	3
+Umet		RU	Mordoviya Republic	54.116	42.697	3
+Umm an Naşr		PS	Gaza Strip	31.561	34.519	3
+Umburatiba		BR	Minas Gerais	-17.256	-40.573	3
+Umm Bāb		QA	Baladiyat ar Rayyan	25.214	50.807	2
+Umbrărești-Deal		RO	Galați County	45.700	27.467	2
+Umaganhan		PH	Eastern Visayas	11.329	124.377	2
+Umhausen		AT	Tyrol	47.135	10.928	2
+Umirzak		KZ	Mangystau	43.598	51.241	2
+Ummern		DE	Lower Saxony	52.591	10.432	2
+Umeda		JP	Osaka	34.703	135.498	1
+Úmbita		CO	Boyacá	5.220	-73.457	1
+Umanskiy		RU	Krasnodar Krai	46.236	39.267	1
+Umm el Quṭūf		IL	Haifa	32.467	35.058	1
+Umbrărești		RO	Galați County	45.848	27.918	1
+Ummendorf		DE	Saxony-Anhalt	52.156	11.182	1
+Umm at Tūt		PS	West Bank	32.432	35.344	1
+Umm Salmūnah		PS	West Bank	31.645	35.167	1
+Umatac Village		GU	Umatac	13.298	144.663	1
+Umm Laşafā		PS	West Bank	31.436	35.156	1
+Umm ad Daraj		PS	West Bank	31.445	35.201	1
+Umachiri		PE	Puno	-14.853	-70.754	1
+Umamarca		PE	Apurímac Department	-14.053	-73.566	1
+Ummanz		DE	Mecklenburg-Vorpommern	54.443	13.212	1
+Umī		IR	Razavi Khorasan	35.236	59.214	1
+Umpferstedt		DE	Thuringia	50.983	11.417	1
+Umm Şafā		PS	West Bank	32.009	35.165	1
+Umur		TR	Aydın	37.543	28.029	1
+Umm Dār		PS	West Bank	32.457	35.137	1
+Umiujaq		CA	Quebec	56.553	-76.549	1
+Ummerstadt		DE	Thuringia	50.259	10.812	1
+Umm al Khayr		PS	West Bank	31.425	35.196	1
+Umbriatico		IT	Calabria	39.353	16.918	0
+Umbe		PE	Ancash	-8.623	-77.535	0
+Umbrías		ES	Castille and León	40.315	-5.580	0
+Umraniye		TR	Afyonkarahisar Province	39.175	31.234	0
+Umakadambung		ID	East Nusa Tenggara	-10.214	120.560	0
+Umanggudang		ID	East Nusa Tenggara	-10.053	120.484	0
+Umasari Kauh		ID	Bali	-8.435	115.463	0
+Umbanyar		ID	Bali	-8.195	114.918	0
+Umbul		ID	Banten	-6.445	106.093	0
+Umbulan		ID	Banten	-6.765	105.856	0
+Umbulan Kapiak		ID	Lampung	-4.834	104.529	0
+Umbuldamar		ID	East Java	-8.180	112.356	0
+Umbulsari		ID	East Java	-8.259	113.445	0
+Umbulsari		ID	East Java	-8.307	112.950	0
+Umbultanjung		ID	Banten	-6.234	105.832	0
+Umburarameha		ID	East Nusa Tenggara	-9.664	120.245	0
+Umm al Basātīn		JO	Amman	31.825	35.878	0
+Umm al Jimāl		JO	Mafraq	32.329	36.368	0
+Umm ar Raşāş		JO	Amman	31.512	35.918	0
+Umm Şalāl ‘Alī		QA	Umm Salal	25.470	51.398	0
+Umpak		ID	East Java	-8.078	113.210	0
+Umphang		TH	Tak	16.016	98.863	0
+Umpulo		AO	Bíe	-12.704	17.691	0
+Umuelemai		NG	Imo State	5.688	7.243	0
+Umuguma		NG	Imo State	5.468	6.966	0
+Umulona		NG	Enugu State	6.508	7.097	0
+Umumma		NG	Imo State	5.757	6.946	0
+Umundugba		NG	Imo State	5.676	7.072	0
+Umuneke-Ngor		NG	Imo State	5.336	7.152	0
+Umunze		NG	Anambra	5.967	7.237	0
+Umuquena		VE	Táchira	8.266	-72.064	0
+Umurbey		TR	Canakkale	40.234	26.606	0
+Umët		RU	Tambov Oblast	52.563	42.972	0
+Ümraniye		TR	Istanbul	41.033	29.101	0

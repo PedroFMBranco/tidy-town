@@ -1,0 +1,28 @@
+Mexico City	mkzykw	MX	Mexico City	19.428	-99.128	12294
+Mexico City	mkzykwsyty	MX	Mexico City	19.428	-99.128	12294
+Makkah	mkh	SA	Mecca Region	21.427	39.826	1579
+Makkah	mkt	SA	Mecca Region	21.427	39.826	1579
+Makkah	mkt almkrmt	SA	Mecca Region	21.427	39.826	1579
+Mexicali	mkhykaly	MX	Baja California	32.628	-115.454	1033
+Mexicali	mksykaly	MX	Baja California	32.628	-115.454	1033
+Macau	mkaw	MO		22.201	113.546	649
+Mukalla	mkla	YE	Muhafazat Hadramaout	14.542	49.124	595
+Meknes	mknas	MA	Fes-Meknes	33.894	-5.547	568
+Morogoro	Mkoa wa Morogoro	TZ	Morogoro	-6.821	37.661	471
+Bandundu Province	Mkoa wa Bandundu	CD	Kwilu	-3.317	17.381	203
+Coquimbo	Mkoa wa Coquimbo	CL	Coquimbo Region	-29.953	-71.339	161
+Nkpor	Mkpor	NG	Anambra	6.150	6.830	104
+al-Yarmūk	mkhym alyrmwk	SY	Damascus Governorate	33.470	36.302	100
+Piet Retief	Mkhondo	ZA	Mpumalanga	-27.007	30.813	84
+Mackay	mkay	AU	Queensland	-21.153	149.166	84
+Mackay	mkay  kwyynzlnd	AU	Queensland	-21.153	149.166	84
+Mechelen	mkln	BE	Flanders	51.026	4.478	78
+Mkushi		ZM	Central Province	-13.620	29.394	46
+Mkhuhlu		ZA	Mpumalanga	-24.988	31.238	43
+Mkuranga		TZ	Pwani	-7.118	39.208	28
+Mkoani		TZ	Pemba South	-5.367	39.650	24
+Mkhchyan		AM	Ararat	40.022	44.492	5
+Mkokotoni		TZ	Zanzibar North	-5.875	39.255	3
+Mkukwini		ZA	Eastern Cape	-31.971	27.434	2
+Mkpat Enin		NG	Akwa Ibom State	4.735	7.749	0
+Mkuze		ZA	KwaZulu-Natal	-27.616	32.039	0

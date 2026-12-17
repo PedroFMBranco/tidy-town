@@ -1,0 +1,27 @@
+Jersey City	jrzy syty	US	New Jersey	40.728	-74.078	264
+Georgetown	jrj‌tawn	GY	Demerara-Mahaica	6.804	-58.155	235
+Granada	jranada	ES	Andalusia	37.188	-3.607	234
+Granada	jrynada	ES	Andalusia	37.188	-3.607	234
+George Town	jrj tawn pnang	MY	Penang	5.411	100.335	158
+Girga	jrja	EG	Sohag	26.337	31.893	151
+Jaranwala	jranwala	PK	Punjab	31.333	73.419	150
+Jaranwala	jranwalh  pakstan	PK	Punjab	31.333	73.419	150
+Jaramānā	jrmana	SY	Rif-dimashq	33.486	36.346	100
+Germantown	jrmantwwn  mrylnd	US	Maryland	39.173	-77.272	86
+Germantown	jrmntawn  mrylnd	US	Maryland	39.173	-77.272	86
+Zarzis	jrjys	TN	Medenine Governorate	33.504	11.112	79
+Georgetown	jrj‌tawn  tgzas	US	Texas	30.633	-97.677	64
+Jūrmala	jrmala	LV	Jūrmala	56.968	23.770	52
+Grapevine	jrabfyn	US	Texas	32.934	-97.078	51
+Jrvezh		AM	Kotayk	40.189	44.624	7
+Jrashen		AM	Lori	40.790	44.187	4
+Jrarat		AM	Armavir	40.072	44.271	3
+Jrarbi		AM	Armavir	40.087	44.240	2
+Jrashen		AM	Ararat	40.053	44.513	2
+Jraifia		EH		24.912	-14.821	1
+Jrahovit		AM	Ararat	40.047	44.475	1
+Jrarat		AM	Shirak	40.738	44.028	1
+Jrashen		AM	Armavir	40.086	44.019	1
+Jrapi		AM	Shirak	40.555	43.679	1
+Jrarat		AM	Kotayk	40.545	44.758	1
+Jrebeng		ID	East Java	-7.005	112.466	0

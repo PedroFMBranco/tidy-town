@@ -1,0 +1,578 @@
+Saint Petersburg	SPb	RU	St. Petersburg	59.939	30.314	5352
+Isfahan	Spahan	IR	Isfahan	32.652	51.675	1547
+Siping	spng  jyln	CN	Jilin	43.161	124.378	628
+Sheffield	spyld	GB	England	53.383	-1.466	556
+Colorado Springs	Springs	US	Colorado	38.834	-104.821	457
+Yogyakarta	Special Region of Yogyakarta	ID	Yogyakarta	-7.801	110.365	376
+Sfax	spaksi	TN	Sfax Governorate	34.741	10.760	281
+Sfax	sphaksa	TN	Sfax Governorate	34.741	10.760	281
+Sfax	spqs	TN	Sfax Governorate	34.741	10.760	281
+Spokane		US	Washington	47.660	-117.429	229
+Spokane	Spakan	US	Washington	47.660	-117.429	229
+Spokane	Spocanum	US	Washington	47.660	-117.429	229
+Spokane	Spokane Falls	US	Washington	47.660	-117.429	229
+Spokane	Spokein	US	Washington	47.660	-117.429	229
+Spokane	Spoken	US	Washington	47.660	-117.429	229
+Spokane	spwkyn	US	Washington	47.660	-117.429	229
+Spokane	spwqyyn	US	Washington	47.660	-117.429	229
+Springs		ZA	Gauteng	-26.250	28.400	186
+Spring Valley		US	Nevada	36.108	-115.245	178
+Spring Valley	Spring Vali	US	Nevada	36.108	-115.245	178
+Spring Valley	Spring-Vehlli	US	Nevada	36.108	-115.245	178
+Spring Valley	Spring-Velli	US	Nevada	36.108	-115.245	178
+Isparta	Sparte	TR	Isparta	37.764	30.552	172
+Isparta	sparta	TR	Isparta	37.764	30.552	172
+Springfield		US	Missouri	37.215	-93.298	170
+Springfield	Springfijld	US	Missouri	37.215	-93.298	170
+Springfield	Springfild	US	Missouri	37.215	-93.298	170
+Springfield	spryngpyld	US	Missouri	37.215	-93.298	170
+Springfield		US	Massachusetts	42.101	-72.590	154
+Springfield	Springfield City	US	Massachusetts	42.101	-72.590	154
+Springfield	Springfijld	US	Massachusetts	42.101	-72.590	154
+Springfield	Springfild	US	Massachusetts	42.101	-72.590	154
+Springfield	Springfilda	US	Massachusetts	42.101	-72.590	154
+Springfield	Springfildas	US	Massachusetts	42.101	-72.590	154
+Springfield	Spryngfild	US	Massachusetts	42.101	-72.590	154
+Springfield	spryngpyld	US	Massachusetts	42.101	-72.590	154
+Split		HR	Split-Dalmatia	43.509	16.439	150
+Split	Spalato	HR	Split-Dalmatia	43.509	16.439	150
+Split	Spalatro	HR	Split-Dalmatia	43.509	16.439	150
+Split	Spalatum	HR	Split-Dalmatia	43.509	16.439	150
+Split	Splita	HR	Split-Dalmatia	43.509	16.439	150
+Split	Splitas	HR	Split-Dalmatia	43.509	16.439	150
+Split	Spljet	HR	Split-Dalmatia	43.509	16.439	150
+Split	splyt	HR	Split-Dalmatia	43.509	16.439	150
+Spanish Town		JM	Saint Catherine Parish	17.991	-76.957	145
+Spanish Town	Spanis Taoun	JM	Saint Catherine Parish	17.991	-76.957	145
+Spanish Town	Spanis Taunas	JM	Saint Catherine Parish	17.991	-76.957	145
+Spanish Town	Spanish-Taun	JM	Saint Catherine Parish	17.991	-76.957	145
+Coral Springs	Springs	US	Florida	26.271	-80.271	129
+Sancti Spíritus	Spíritus	CU	Sancti Spíritus Province	21.934	-79.440	127
+East Harlem	Spanish Harlem	US	New York	40.795	-73.942	116
+Springfield		US	Illinois	39.802	-89.644	114
+Springfield	Sprin'nkfilnt	US	Illinois	39.802	-89.644	114
+Springfield	Sprinfield	US	Illinois	39.802	-89.644	114
+Springfield	Springfijld	US	Illinois	39.802	-89.644	114
+Springfield	Springfild	US	Illinois	39.802	-89.644	114
+Springfield	Springfilda	US	Illinois	39.802	-89.644	114
+Springfield	Springfildas	US	Illinois	39.802	-89.644	114
+Springfield	Springfilds	US	Illinois	39.802	-89.644	114
+Springfield	Sprinqfild	US	Illinois	39.802	-89.644	114
+Springfield	Spryngfild	US	Illinois	39.802	-89.644	114
+Springfield	sprimphilda	US	Illinois	39.802	-89.644	114
+Springfield	springaphilda	US	Illinois	39.802	-89.644	114
+Springfield	sprnګ fylډ	US	Illinois	39.802	-89.644	114
+Springfield	spryngpyld	US	Illinois	39.802	-89.644	114
+Sandy Springs	Springs	US	Georgia	33.924	-84.379	105
+Spring Hill		US	Florida	28.477	-82.525	99
+Spring Hill	Spring Khil	US	Florida	28.477	-82.525	99
+Spring Hill	Spring-Khill	US	Florida	28.477	-82.525	99
+Spring Hill	springa hila	US	Florida	28.477	-82.525	99
+Sparks		US	Nevada	39.535	-119.753	96
+Spokane Valley		US	Washington	47.673	-117.239	95
+Spokane Valley	Spokan Vali	US	Washington	47.673	-117.239	95
+Spokane Valley	Spokan-Valli	US	Washington	47.673	-117.239	95
+Spokane Valley	Spoken Vali	US	Washington	47.673	-117.239	95
+Spokane Valley	Spoken-Velli	US	Washington	47.673	-117.239	95
+Spokane Valley	spwkyn wyly	US	Washington	47.673	-117.239	95
+West Albany	Spencerville	US	New York	42.683	-73.778	94
+La Spezia	Specija	IT	Liguria	44.103	9.824	93
+La Spezia	Spedia	IT	Liguria	44.103	9.824	93
+La Spezia	Speza	IT	Liguria	44.103	9.824	93
+La Spezia	Spezia	IT	Liguria	44.103	9.824	93
+Springdale		US	Arkansas	36.187	-94.129	78
+Springdale	Springdejl	US	Arkansas	36.187	-94.129	78
+Springdale	springadela	US	Arkansas	36.187	-94.129	78
+Camden	Spicers	US	New Jersey	39.926	-75.120	76
+Spijkenisse		NL	South Holland	51.845	4.329	75
+Sragen	Spagen	ID	Central Java	-7.426	111.022	72
+San Clemente	Spanish Village	US	California	33.427	-117.612	66
+Springfield		US	Oregon	44.046	-123.022	61
+Springfield	Springfijld	US	Oregon	44.046	-123.022	61
+Springfield	Springfild	US	Oregon	44.046	-123.022	61
+Springfield		US	Ohio	39.924	-83.809	60
+Springfield	Springfild	US	Ohio	39.924	-83.809	60
+Springfield	spryngpyld	US	Ohio	39.924	-83.809	60
+Spring		US	Texas	30.080	-95.417	54
+Spring	Springtaun	US	Texas	30.080	-95.417	54
+Suphan Buri	spھan bry	TH	Suphan Buri	14.474	100.122	53
+Speyer		DE	Rheinland-Pfalz	49.321	8.431	50
+Speyer	Spaier	DE	Rheinland-Pfalz	49.321	8.431	50
+Speyer	Spira	DE	Rheinland-Pfalz	49.321	8.431	50
+Speyer	Spire	DE	Rheinland-Pfalz	49.321	8.431	50
+Speyer	Spires	DE	Rheinland-Pfalz	49.321	8.431	50
+Speyer	Spyr	DE	Rheinland-Pfalz	49.321	8.431	50
+Speyer	spyyr	DE	Rheinland-Pfalz	49.321	8.431	50
+Sfântu Gheorghe	sphantu gheyorghe	RO	Covasna County	45.867	25.783	50
+Spassk-Dal’niy		RU	Primorye	44.601	132.820	45
+Spandau		DE	State of Berlin	52.551	13.199	40
+Spruce Grove		CA	Alberta	53.533	-113.919	39
+Spanish Fork		US	Utah	40.115	-111.655	38
+Spartanburg		US	South Carolina	34.950	-81.932	38
+Spring Hill		US	Tennessee	35.751	-86.930	36
+Spišská Nová Ves		SK	Košice Region	48.945	20.562	35
+Spring Valley		US	New York	41.113	-74.044	33
+Springville		US	Utah	40.165	-111.611	32
+Spalding		GB	England	52.787	-0.151	31
+Springfield Gardens		US	New York	40.663	-73.762	31
+Springfield		US	Virginia	38.789	-77.187	30
+Springe		DE	Lower Saxony	52.208	9.554	30
+Spring Valley		US	California	32.745	-116.999	28
+Spanaway		US	Washington	47.104	-122.435	27
+Sprockhövel		DE	North Rhine-Westphalia	51.347	7.243	26
+Sprockhövel	Sprockhoevel	DE	North Rhine-Westphalia	51.347	7.243	26
+Springfield		US	Pennsylvania	39.928	-75.336	25
+Spinaceto		IT	Lazio	41.779	12.442	24
+Spinea-Orgnano		IT	Veneto	45.491	12.155	24
+Springfield		US	Pennsylvania	39.931	-75.320	23
+Springvale		AU	Victoria	-37.949	145.153	22
+Speke		GB	England	53.341	-2.841	21
+Sparta		US	New Jersey	41.033	-74.638	20
+Spanish Lake		US	Missouri	38.788	-90.216	20
+Spoleto		IT	Umbria	42.741	12.739	19
+Springboro		US	Ohio	39.552	-84.233	18
+Spennymoor		GB	England	54.699	-1.602	18
+Springfield		US	New Jersey	40.699	-74.326	17
+Springfield		US	Tennessee	36.509	-86.885	17
+Sparta		GR	Peloponnese	37.074	22.430	16
+Spenge		DE	North Rhine-Westphalia	52.140	8.485	16
+Springfield Lakes		AU	Queensland	-27.668	152.925	15
+Spanish Springs		US	Nevada	39.649	-119.707	15
+Spiesen-Elversberg		DE	Saarland	49.317	7.133	15
+Springdale		US	New Jersey	39.881	-74.970	15
+Spitak		AM	Lori	40.831	44.270	14
+Spring Lake		US	North Carolina	35.168	-78.973	13
+Sprimont		BE	Wallonia	50.509	5.660	13
+Springvale South		AU	Victoria	-37.967	145.150	13
+Spittal an der Drau		AT	Carinthia	46.800	13.500	13
+Spiez		CH	Bern	46.685	7.691	13
+Spaichingen		DE	Baden-Wurttemberg	48.075	8.735	12
+Spring Creek		US	Nevada	40.727	-115.586	12
+Speedway		US	Indiana	39.802	-86.267	12
+Spreitenbach		CH	Aargau	47.423	8.368	12
+Spilimbergo		IT	Friuli Venezia Giulia	46.113	12.892	12
+Spearfish		US	South Dakota	44.491	-103.859	11
+Spencer		US	Iowa	43.141	-95.144	11
+Springdale		US	Ohio	39.287	-84.485	11
+Spaoh		MY	Sarawak	1.500	111.500	11
+Spuyten Duyvil		US	New York	40.881	-73.917	11
+Spa		BE	Wallonia	50.484	5.867	11
+Springbok		ZA	Northern Cape	-29.664	17.887	10
+Spresiano		IT	Veneto	45.779	12.256	10
+Spitalfields		GB	England	51.520	-0.074	10
+Spangen		NL	South Holland	51.917	4.435	10
+Spryfield		CA	Nova Scotia	44.612	-63.618	10
+Spreydon		NZ	Canterbury	-43.557	172.617	10
+Spruce Hill		US	Pennsylvania	39.953	-75.210	10
+Spearwood		AU	Western Australia	-32.105	115.778	10
+Springbank Hill		CA	Alberta	51.033	-114.195	10
+Sparta		US	Wisconsin	43.944	-90.813	10
+Springfield		US	Florida	30.153	-85.611	9
+Spáta		GR	Attica	37.962	23.915	9
+Springwood		AU	Queensland	-27.612	153.129	9
+Spilamberto		IT	Emilia-Romagna	44.533	11.017	9
+Spassk-Ryazanskiy		RU	Ryazan Oblast	54.408	40.377	9
+Spotswood		US	New Jersey	40.392	-74.398	8
+Springwood		AU	New South Wales	-33.700	150.550	8
+Spelle		DE	Lower Saxony	52.364	7.474	8
+Spicchio-Sovigliana		IT	Tuscany	43.730	10.939	8
+Spring Valley Lake		US	California	34.494	-117.268	8
+Spanish Fort		US	Alabama	30.675	-87.915	8
+Spring Hill		US	Massachusetts	42.386	-71.109	8
+Spotts		KY		19.274	-81.313	8
+Spring Hill		AU	Queensland	-27.461	153.023	7
+Sparanise		IT	Campania	41.188	14.096	7
+Spassk		RU	Penza Oblast	53.926	43.184	7
+Spratzern		AT	Lower Austria	48.170	15.618	7
+Springfield		AU	Queensland	-27.654	152.917	7
+Spišská Belá		SK	Prešov Region	49.187	20.459	7
+Spirovo		RU	Tver Oblast	57.420	34.981	7
+Spinazzola		IT	Apulia	40.964	16.091	7
+Springs		US	New York	41.016	-72.159	7
+Spino d'Adda		IT	Lombardy	45.401	9.487	7
+Spezzano Albanese		IT	Calabria	39.669	16.309	7
+Spring Lake Park		US	Minnesota	45.108	-93.238	6
+Spinetta Marengo		IT	Piedmont	44.886	8.678	6
+Speichersdorf		DE	Bavaria	49.871	11.781	6
+Spreckelsville		US	Hawaii	20.897	-156.415	6
+Springlands		NZ	Marlborough	-41.509	173.937	6
+Spangenberg		DE	Hesse	51.116	9.663	6
+Spasskoye		RU	Primorye	44.612	132.799	6
+Spring Hill		US	Kansas	38.743	-94.826	6
+Spas-Klepiki		RU	Ryazan Oblast	55.138	40.180	6
+Spring Ridge		US	Maryland	39.401	-77.352	6
+Spring Grove		US	Illinois	42.444	-88.236	6
+Spencer		US	Massachusetts	42.244	-71.992	6
+Spirano		IT	Lombardy	45.581	9.669	6
+Spring Valley		US	Illinois	41.328	-89.200	5
+Spokoynaya		RU	Krasnodar Krai	44.247	41.401	5
+Spalt		DE	Bavaria	49.176	10.925	5
+Springfield		US	Michigan	42.326	-85.239	5
+Spas-Demensk		RU	Kaluga Oblast	54.412	34.023	5
+Springhill		US	Louisiana	33.006	-93.467	5
+Sparta		US	Tennessee	35.926	-85.464	5
+Spallumcheen		CA	British Columbia	50.401	-119.220	5
+Spirit Lake		US	Iowa	43.422	-95.102	5
+Spanbroek		NL	North Holland	52.698	4.961	5
+Sports Square		CN	Guangdong	22.724	113.831	5
+Spry		US	Pennsylvania	39.918	-76.685	5
+Spring Lake Heights		US	New Jersey	40.152	-74.039	5
+Spanţov		RO	Călărași County	44.117	26.783	5
+Spadafora		IT	Sicily	38.223	15.382	5
+Sparks		US	Texas	31.673	-106.240	5
+Spring Garden		CA	Nova Scotia	44.642	-63.582	4
+Springfontein		ZA	Free State	-30.264	25.704	4
+Sparta		US	Illinois	38.123	-89.702	4
+Spello		IT	Umbria	42.992	12.666	4
+Spiridonovka		RU	Samara Oblast	53.092	50.646	4
+Spakenburg		NL	Utrecht	52.254	5.379	4
+Specchia		IT	Apulia	39.939	18.298	4
+Springville		US	New York	42.508	-78.667	4
+Sprengenbos		NL	Gelderland	52.219	5.942	4
+Spring Park		CA	Prince Edward Island	46.250	-63.144	4
+Sparta		US	Michigan	43.161	-85.710	4
+Speedwell		US	Tennessee	36.459	-83.872	4
+Spindale		US	North Carolina	35.360	-81.929	4
+Spring Farm		AU	New South Wales	-34.069	150.712	4
+Spoorwijk		NL	South Holland	52.053	4.313	4
+Spotsylvania Courthouse		US	Virginia	38.198	-77.588	4
+Spy		BE	Wallonia	50.481	4.709	4
+Spielberg bei Knittelfeld		AT	Styria	47.217	14.783	4
+Sparks		US	Texas	30.929	-97.360	4
+Springville		US	Alabama	33.775	-86.472	4
+Spruce Cliff		CA	Alberta	51.050	-114.140	4
+Spiegelau		DE	Bavaria	48.915	13.362	4
+Spackenkill		US	New York	41.656	-73.913	4
+Spotswood		NZ	Taranaki Region	-39.072	174.034	4
+Spencer		US	Oklahoma	35.523	-97.377	4
+Spasskoye		RU	Nizhny Novgorod Oblast	55.858	45.696	4
+Sprendlingen		DE	Rheinland-Pfalz	49.867	7.983	4
+Spétses		GR	Attica	37.262	23.159	4
+Sparwood		CA	British Columbia	49.733	-114.885	4
+Speicher		CH	Appenzell Ausserrhoden	47.411	9.443	4
+Springfield		US	Vermont	43.298	-72.482	4
+Spurgeon		US	Tennessee	36.440	-82.456	4
+Spytkowice		PL	Lesser Poland	49.997	19.511	4
+Spotorno		IT	Liguria	44.226	8.416	4
+Spring House		US	Pennsylvania	40.185	-75.228	4
+Spanish Town		VG		18.448	-64.435	4
+Sprenkelaar		NL	Gelderland	52.225	5.999	4
+Spišské Podhradie		SK	Prešov Region	49.001	20.753	4
+Spoltore		IT	Abruzzo	42.455	14.140	4
+Spean Thma		KH	Phnom Penh	11.467	104.891	4
+Speightstown		BB	Saint Peter	13.251	-59.644	4
+Sprundel		NL	North Brabant	51.538	4.597	4
+Spring Valley		US	Texas	29.790	-95.504	4
+Sperone		IT	Campania	40.953	14.605	4
+Spixworth		GB	England	52.685	1.320	4
+Spencerport		US	New York	43.186	-77.804	4
+Spaarndam		NL	North Holland	52.413	4.683	4
+Spraitbach		DE	Baden-Wurttemberg	48.881	9.762	4
+Spreenhagen		DE	Brandenburg	52.343	13.877	4
+Spilsby		GB	England	53.174	0.094	3
+Spezzano della Sila		IT	Calabria	39.300	16.339	3
+Spencer Park		AU	Western Australia	-35.005	117.900	3
+Spicheren		FR	Grand Est	49.193	6.966	3
+Spytkowice		PL	Lesser Poland	49.577	19.833	3
+Spearman		US	Texas	36.198	-101.192	3
+Springdale		US	Pennsylvania	40.541	-79.784	3
+Spitsevka		RU	Stavropol Kray	45.123	42.513	3
+Špačince		SK	Trnava Region	48.440	17.607	3
+Spaubeek		NL	Limburg	50.940	5.843	3
+Spongano		IT	Apulia	40.018	18.366	3
+Spring City		US	Pennsylvania	40.177	-75.548	3
+Spišské Vlachy		SK	Košice Region	48.947	20.796	3
+Springvale		US	Maine	43.467	-70.794	3
+Spencer		US	North Carolina	35.692	-80.435	3
+Speers Point		AU	New South Wales	-32.964	151.626	3
+Spekholzerheide		NL	Limburg	50.856	6.025	3
+Spydeberg		NO	Østfold	59.617	11.086	3
+Spanish Lookout		BZ	Cayo District	17.263	-89.009	3
+Springfield		US	Kentucky	37.685	-85.222	3
+Spálené Poříčí		CZ	Plzeň Region	49.614	13.606	3
+Spaske		UA	Dnipropetrovsk	48.658	35.050	3
+Sperlonga		IT	Lazio	41.259	13.433	3
+Springs		ZA	Gauteng	-26.258	28.472	3
+Springdale		US	Maryland	38.938	-76.839	3
+Spas		UA	Ivano-Frankivsk	48.887	24.063	3
+Speicher		DE	Rheinland-Pfalz	49.933	6.633	3
+Spring Lake		US	New Jersey	40.153	-74.028	3
+Spišský Štiavnik		SK	Prešov Region	48.994	20.359	3
+Spisska Sobota		SK	Prešov Region	49.065	20.318	3
+Springfield		US	Georgia	32.372	-81.311	3
+Spring Arbor		US	Michigan	42.205	-84.553	3
+Springtown		US	Texas	32.966	-97.684	3
+Springdale		US	South Carolina	33.959	-81.109	3
+Springhill		CA	Nova Scotia	45.650	-64.049	3
+Spercheiáda		GR	Central Greece	38.907	22.128	3
+Spillern		AT	Lower Austria	48.383	16.250	3
+Spaniard's Bay		CA	Newfoundland and Labrador	47.617	-53.281	3
+Spooner		US	Wisconsin	45.822	-91.889	3
+Spotswood		AU	Victoria	-37.830	144.885	3
+Springdale		US	South Carolina	34.689	-80.786	3
+Spermezeu		RO	Bistrița-Năsăud County	47.300	24.150	3
+Spodnje Hoče		SI	Municipality of Hoče–Slivnica	46.500	15.649	3
+Spay		FR	Pays de la Loire	47.924	0.151	3
+Spence		AU	Australian Capital Territory	-35.199	149.064	3
+Şpring		RO	Alba County	45.967	23.783	2
+Spring Lake		US	Michigan	43.077	-86.197	2
+Spring Valley		US	Minnesota	43.687	-92.389	2
+Spruce Meadows		CA	Newfoundland and Labrador	47.603	-52.724	2
+Spencer		US	Indiana	39.287	-86.763	2
+Spring Mount		US	Pennsylvania	40.276	-75.457	2
+Spencerville		US	Ohio	40.709	-84.354	2
+Spencer		US	West Virginia	38.802	-81.351	2
+Spišská Stará Ves		SK	Prešov Region	49.383	20.360	2
+Sperenberg		DE	Brandenburg	52.141	13.365	2
+Spiegelberg		DE	Baden-Wurttemberg	49.041	9.444	2
+Spring Grove		US	Pennsylvania	39.875	-76.866	2
+Spiro		US	Oklahoma	35.241	-94.620	2
+Spentrup		DK	Central Jutland	56.537	10.038	2
+Spruce Pine		US	North Carolina	35.915	-82.065	2
+Spalbeek		BE	Flanders	50.949	5.224	2
+Spruce Avenue		CA	Alberta	53.563	-113.500	2
+Sparrow Bush		US	New York	41.400	-74.723	2
+Spirit Lake		US	Idaho	47.966	-116.869	2
+Springdale		CA	Newfoundland and Labrador	49.500	-56.065	2
+Springfield		US	Minnesota	44.239	-94.976	2
+Spay		DE	Rheinland-Pfalz	50.259	7.648	2
+Spalding		AU	Western Australia	-28.735	114.637	2
+Springdale Heights		AU	New South Wales	-36.031	146.948	2
+Spezzano Piccolo		IT	Calabria	39.290	16.342	2
+Sparks		US	Georgia	31.167	-83.437	2
+Spring City		US	Tennessee	35.692	-84.861	2
+Speriețeni		RO	Dâmbovița County	44.766	25.452	2
+Spetalen		NO	Innlandet	60.183	11.900	2
+Spartak		UA	Donetsk	48.081	37.769	2
+Springerville		US	Arizona	34.134	-109.288	2
+Spardorf		DE	Bavaria	49.609	11.056	2
+Springfield		US	South Dakota	42.854	-97.897	2
+Spangler		US	Pennsylvania	40.643	-78.773	2
+Spencer		US	Wisconsin	44.758	-90.297	2
+Spézet		FR	Brittany	48.192	-3.716	2
+Spinnerstown		US	Pennsylvania	40.439	-75.437	2
+Sparneck		DE	Bavaria	50.162	11.843	2
+Sparta		US	Missouri	37.001	-93.082	2
+Sparks		US	Georgia	33.088	-82.738	2
+Spechbach		DE	Baden-Wurttemberg	49.346	8.883	2
+Sparta		US	North Carolina	36.505	-81.121	2
+Spring Park		US	Minnesota	44.935	-93.632	2
+Spytihněv		CZ	Zlín	49.141	17.498	2
+Spodnji Duplek		SI	Municipality of Duplek	46.504	15.745	2
+Splendora		US	Texas	30.233	-95.161	2
+Springvale		AU	New South Wales	-35.167	147.331	2
+Spring Green		US	Wisconsin	43.175	-90.068	2
+Spencer		US	Tennessee	35.747	-85.467	2
+Spreyton		AU	Tasmania	-41.235	146.351	2
+Spiru Haret		RO	Brăila County	44.867	27.745	2
+Spierdijk		NL	North Holland	52.651	4.943	2
+Spencerville		US	Maryland	39.114	-76.978	2
+Springfield		US	Nebraska	41.082	-96.134	2
+Spandaryan		AM	Shirak	40.661	44.016	2
+Spornitz		DE	Mecklenburg-Vorpommern	53.407	11.719	2
+Sparkill		US	New York	41.031	-73.927	2
+Spassk		RU	Kuzbass	52.747	87.754	2
+Spas-Zaulok		RU	Moscow Oblast	56.483	36.567	2
+Spinadesco		IT	Lombardy	45.149	9.926	2
+Springfield Downtown		US	New Jersey	40.705	-74.317	2
+Spital am Pyhrn		AT	Upper Austria	47.665	14.340	2
+Springbrook		CA	Alberta	52.179	-113.880	2
+Spodnja Idrija		SI	Municipality of Idrija	46.032	14.027	2
+Spanish Wells		BS	Spanish Wells	25.547	-76.764	2
+Springfield Lake		CA	Nova Scotia	44.813	-63.745	2
+Speldhurst		GB	England	51.151	0.219	1
+Spinoso		IT	Basilicate	40.269	15.967	1
+Spasskoye-Lutovinovo		RU	Oryol oblast	53.370	36.623	1
+Spodnje Škofije		SI	Urban Municipality of Koper	45.572	13.793	1
+Springfield		US	Colorado	37.408	-102.614	1
+Sprâncenata		RO	Olt	44.083	24.633	1
+Springville		US	Virginia	37.197	-81.403	1
+Speelheide		NL	North Brabant	51.506	5.405	1
+Sproatley		GB	England	53.794	-0.191	1
+Spycker		FR	Hauts-de-France	50.969	2.322	1
+Spătărei		RO	Teleorman County	43.888	25.137	1
+Špišić-Bukovica		HR	Virovitica-Podravina	45.857	17.299	1
+Spring Valley		US	Wisconsin	44.845	-92.239	1
+Sparta'		IT	Sicily	38.294	15.535	1
+Sprakensehl		DE	Lower Saxony	52.767	10.492	1
+Spring Hope		US	North Carolina	35.945	-78.112	1
+Springfield		US	New York	42.836	-74.853	1
+Sparta		US	Georgia	33.276	-82.976	1
+Spring Grove		US	Minnesota	43.561	-91.636	1
+Sperry		US	Oklahoma	36.297	-95.991	1
+Springside		GB	Scotland	55.615	-4.591	1
+Spencerville		US	New Mexico	36.820	-108.058	1
+Spinimbecco		IT	Veneto	45.144	11.372	1
+Spinuş		RO	Bihor County	47.200	22.200	1
+Spiazzo		IT	Trentino-Alto Adige	46.104	10.739	1
+Spuž		ME	Danilovgrad	42.515	19.195	1
+Spijk		NL	Groningen	53.390	6.838	1
+Spabrücken		DE	Rheinland-Pfalz	49.900	7.717	1
+Spilinga		IT	Calabria	38.628	15.906	1
+Spur		US	Texas	33.476	-100.856	1
+Spicer		US	Minnesota	45.233	-94.940	1
+Speinshart		DE	Bavaria	49.790	11.819	1
+Spormaggiore		IT	Trentino-Alto Adige	46.219	11.048	1
+Spartimento		IT	Campania	40.891	14.472	1
+Spofforth		GB	England	53.954	-1.448	1
+Spirit River		CA	Alberta	55.783	-118.836	1
+Spainkbos		NL	Gelderland	52.222	5.947	1
+Spratton		GB	England	52.324	-0.954	1
+Spring Valley		US	Arizona	34.345	-112.159	1
+Springville		US	Iowa	42.059	-91.443	1
+Spitz		AT	Lower Austria	48.366	15.414	1
+Speers		US	Pennsylvania	40.125	-79.880	1
+Spring Glen		US	Utah	39.659	-110.853	1
+Sprengenweg-Noord		NL	Gelderland	52.218	5.951	1
+Springsure		AU	Queensland	-24.115	148.088	1
+Spiere		BE	Flanders	50.719	3.356	1
+Spergau		DE	Saxony-Anhalt	51.293	12.023	1
+Spianate		IT	Tuscany	43.811	10.715	1
+Špindlerův Mlýn		CZ	Hradec Králové Region	50.726	15.609	1
+Spechtenkamp		NL	Utrecht	52.139	5.018	1
+Spiesheim		DE	Rheinland-Pfalz	49.810	8.127	1
+Springfield		US	New Hampshire	43.495	-72.033	1
+Spéracèdes		FR	Provence-Alpes-Côte d'Azur	43.648	6.859	1
+Sperchógeia		GR	Peloponnese	37.074	22.062	1
+Spring Ridge		US	Pennsylvania	40.353	-75.990	1
+Spring City		US	Utah	39.482	-111.496	1
+Spodnje Gorje		SI	Gorje	46.414	14.035	1
+Spannberg		AT	Lower Austria	48.464	16.736	1
+Spatenhof		AT	Styria	46.962	15.361	1
+Spiringen		CH	Uri	46.873	8.730	1
+Springfield		GB	Scotland	56.295	-3.061	1
+Spořice		CZ	Ústí nad Labem Region	50.441	13.392	1
+Spigno Saturnia Inferiore		IT	Lazio	41.311	13.737	1
+Spiennes		BE	Wallonia	50.425	3.987	1
+Spinone al Lago		IT	Lombardy	45.765	9.922	1
+Springer		US	New Mexico	36.361	-104.595	1
+Spodnja Polskava		SI	Municipality of Slovenska Bistrica	46.411	15.639	1
+Springville		US	California	36.130	-118.818	1
+Spálov		CZ	Moravian-Silesian Region	49.704	17.722	1
+Spodnja Besnica		SI	Municipality of Naklo	46.257	14.306	1
+Sponheim		DE	Rheinland-Pfalz	49.845	7.727	1
+Spot Bay		KY		19.754	-79.746	1
+Spuhlja		SI	Urban Municipality of Ptuj	46.413	15.915	1
+Spadellata		IT	Lazio	41.525	12.612	1
+Spineda		IT	Veneto	45.750	11.878	1
+Spătaru		RO	Buzău County	45.085	26.779	1
+Spaulding		US	Illinois	39.866	-89.540	1
+Spiceland		US	Indiana	39.838	-85.439	1
+Spontin		BE	Wallonia	50.323	5.006	1
+Sprötau		DE	Thuringia	51.125	11.197	1
+Sprötau	Sproetau	DE	Thuringia	51.125	11.197	1
+Spantekow		DE	Mecklenburg-Vorpommern	53.778	13.517	1
+Spiegelbuurt		NL	North Holland	52.365	4.888	1
+Spital am Semmering		AT	Styria	47.613	15.751	1
+Sparone		IT	Piedmont	45.414	7.545	1
+Spuistraat-Noord		NL	North Holland	52.376	4.892	1
+Speewah		AU	Queensland	-16.889	145.613	1
+Spinetoli		IT	The Marches	42.890	13.765	1
+Spring Hill		US	Pennsylvania	40.376	-78.670	1
+Spangdahlem		DE	Rheinland-Pfalz	49.983	6.683	1
+Spijk		NL	North Brabant	51.769	5.121	1
+Spaske		UA	Zaporizhzhia	47.020	35.386	1
+Spatzenhausen		DE	Bavaria	47.717	11.200	1
+Spaske		UA	Odesa	45.763	29.440	1
+Spiekeroog		DE	Lower Saxony	53.770	7.695	1
+Spearville		US	Kansas	37.850	-99.757	1
+Spodnje Pirniče		SI	Municipality of Medvode	46.135	14.439	1
+Springport		US	Michigan	42.378	-84.699	1
+Spessart		DE	Rheinland-Pfalz	50.440	7.110	1
+Spankeren		NL	Gelderland	52.058	6.112	1
+Spaska		UA	Chernivtsi	48.295	25.799	1
+Spechbach-le-Bas		FR	Grand Est	47.670	7.227	1
+Sproughton		GB	England	52.062	1.095	1
+Spadola		IT	Calabria	38.604	16.337	1
+Spišské Hanušovce		SK	Prešov Region	49.331	20.345	1
+Spuistraat-Zuid		NL	North Holland	52.372	4.889	1
+Spencer		US	Ohio	41.100	-82.123	1
+Spincourt		FR	Grand Est	49.331	5.667	1
+Sporle		GB	England	52.666	0.732	1
+Špičkovina		HR	Krapina-Zagorje	46.028	15.960	1
+Sparreholm		SE	Södermanland	59.067	16.817	1
+Speluzzi		AR	La Pampa	-35.550	-63.821	1
+Spencer		US	New York	42.210	-76.493	1
+Springmont		US	Pennsylvania	40.326	-76.000	1
+Spina		IT	Calabria	38.418	15.988	1
+Springbrook		AU	Queensland	-28.192	153.263	1
+Spílion		GR	Crete	35.220	24.534	1
+Spirkelbach		DE	Rheinland-Pfalz	49.200	7.883	1
+Spielfeld		AT	Styria	46.706	15.637	1
+Springer		US	Oklahoma	34.315	-97.143	1
+Spregamore		IT	Lazio	41.736	12.552	1
+Spiczyn		PL	Lublin	51.341	22.754	1
+Spiano		IT	Campania	40.762	14.750	1
+Spinești		RO	Vrancea	45.892	26.706	1
+Spodnja Voličina		SI	Municipality of Lenart	46.544	15.815	1
+Spreckels		US	California	36.622	-121.647	1
+Spring Valley		US	Kentucky	38.297	-85.611	1
+Spoordonk		NL	North Brabant	51.517	5.271	1
+Spören		DE	Saxony-Anhalt	51.602	12.123	1
+Spören	Spoeren	DE	Saxony-Anhalt	51.602	12.123	1
+Spechbach-le-Haut		FR	Grand Est	47.682	7.216	1
+Springton		AU	South Australia	-34.707	139.089	1
+Spodnji Slemen		SI	Municipality of Selnica ob Dravi	46.567	15.533	1
+Spanish		CA	Ontario	46.200	-82.350	1
+Sporminore		IT	Trentino-Alto Adige	46.237	11.029	1
+Sparbu		NO	Trøndelag	63.919	11.433	1
+Spodnja Rečica		SI	Municipality of Laško	46.164	15.215	1
+Spârleni		RO	Vâlcea County	44.704	24.138	1
+Spaldwick		GB	England	52.342	-0.344	1
+Spodnje Jarše		SI	Municipality of Domžale	46.150	14.600	1
+Spickendorf		DE	Saxony-Anhalt	51.550	12.133	1
+Spinu		RO	Vâlcea County	45.391	24.404	1
+Spodnje Poljčane		SI	Municipality of Poljčane	46.315	15.590	1
+Springstille		DE	Thuringia	50.687	10.528	1
+Spangereid		NO	Agder	58.046	7.141	1
+Spineni		RO	Iași County	47.489	27.319	1
+Sperlinga		IT	Sicily	37.767	14.351	1
+Splietsdorf		DE	Mecklenburg-Vorpommern	54.124	12.931	1
+Spring Creek		AU	Queensland	-27.453	152.332	1
+Spaarndam gem. Haarlem		NL	North Holland	52.415	4.675	1
+Spomyšl		CZ	Central Bohemia	50.335	14.361	1
+Spodnje Gameljne		SI	Ljubljana	46.117	14.500	1
+Spančevac		RS	Central Serbia	42.363	21.856	1
+Spean Bridge		GB	Scotland	56.892	-4.920	1
+Spešov		CZ	South Moravian	49.395	16.629	1
+Spina		IT	Umbria	42.985	12.281	1
+Spring Gardens		US	Texas	27.762	-97.741	1
+Sprinkange		LU	Capellen	49.580	5.965	1
+Springdale		US	Utah	37.189	-112.999	1
+Spetisbury		GB	England	50.821	-2.125	1
+Springwater Hamlet		US	New York	42.635	-77.596	1
+Spoláïta		GR	West Greece	38.697	21.347	1
+Spodnja Slivnica		SI	Municipality of Grosuplje	45.924	14.658	1
+Spodobivka		UA	Kharkiv	49.559	37.432	1
+Spadenland		DE	Hamburg	53.486	10.054	1
+Speziale		IT	Apulia	40.791	17.458	1
+Springston		NZ	Canterbury	-43.650	172.417	1
+Spineda		IT	Lombardy	45.061	10.512	1
+Spręcowo		PL	Warmia-Masuria	53.880	20.438	1
+Spijk		NL	Gelderland	51.849	6.154	1
+Spojil		CZ	Pardubice Region	50.042	15.822	1
+Springfield		AU	South Australia	-34.978	138.632	1
+Spartýlas		GR	Ionian Islands	39.721	19.841	1
+Spodnje Duplje		SI	Municipality of Naklo	46.300	14.300	1
+Spiveys Corner		US	North Carolina	35.195	-78.487	1
+Springfield		US	South Carolina	33.497	-81.279	1
+Spulber		RO	Vrancea	45.752	26.761	0
+Spittal		GB	Wales	51.869	-4.942	0
+Spera		IT	Trentino-Alto Adige	46.070	11.509	0
+Spessa		IT	Lombardy	45.114	9.349	0
+Spigno Monferrato		IT	Piedmont	44.543	8.334	0
+Spinete		IT	Molise	41.544	14.487	0
+Spineto Scrivia		IT	Piedmont	44.837	8.874	0
+Springview		US	Nebraska	42.824	-99.749	0
+Sprakebüll		DE	Schleswig-Holstein	54.783	9.083	0
+Sprakebüll	Sprakebuell	DE	Schleswig-Holstein	54.783	9.083	0
+Spigno Saturnia Superiore		IT	Lazio	41.314	13.709	0
+Spesenroth		DE	Rheinland-Pfalz	50.050	7.450	0
+Spall		DE	Rheinland-Pfalz	49.883	7.683	0
+Spriana		IT	Lombardy	46.220	9.864	0
+Spasovo		BG	Dobrich	43.702	28.304	0
+Spotsylvania		US	Virginia	38.201	-77.589	0
+Spremberg		DE	Brandenburg	51.570	14.374	0
+Sprowston		GB	England	52.650	1.333	0
+Spērah		AF	Khowst	33.202	69.515	0
+Spīn Bōldak		AF	Kandahar	31.006	66.400	0

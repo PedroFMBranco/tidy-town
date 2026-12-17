@@ -1,0 +1,118 @@
+Guiyang	贵阳	CN	Guizhou	26.583	106.717	4506
+Guiyang	贵阳市	CN	Guizhou	26.583	106.717	4506
+Belo Horizonte	贝洛奥里藏特	BR	Minas Gerais	-19.921	-43.938	2722
+Lusaka	路沙卡	ZM	Lusaka Province	-15.407	28.287	2212
+Ganzhou	贛州	CN	Jiangxi	25.847	114.933	1977
+Ganzhou	赣州	CN	Jiangxi	25.847	114.933	1977
+Ganzhou	赣州市	CN	Jiangxi	25.847	114.933	1977
+Beirut	贝鲁特	LB	Beirut	33.893	35.502	1916
+Benin City	贝宁城	NG	Edo State	6.338	5.626	1782
+Philadelphia	费城	US	Pennsylvania	39.952	-75.164	1574
+Belém	贝伦	BR	Pará	-1.456	-48.504	1500
+Jamshedpur	贾姆谢德布尔	IN	Jharkhand	22.803	86.185	1339
+Belgrade	贝尔格莱德	RS	Central Serbia	44.804	20.465	1274
+Heshan	赫山	CN	Hunan	28.569	112.347	1250
+Heshan	赫山区	CN	Hunan	28.569	112.347	1250
+Guigang	贵港	CN	Guangxi	23.116	109.595	1086
+Guigang	贵港市	CN	Guangxi	23.116	109.595	1086
+Jabalpur	贾巴尔普尔	IN	Madhya Pradesh	23.167	79.950	1082
+Hezhou	贺州市	CN	Guangxi	24.404	111.567	1005
+Ziyang	资阳市	CN	Sichuan	30.121	104.648	906
+Jalandhar	贾朗达尔	IN	Punjab	31.326	75.579	869
+Adachi	足立	JP	Tokyo	35.763	139.808	695
+Adachi	足立区	JP	Tokyo	35.763	139.808	695
+Beira	贝拉	MZ	Sofala	-19.844	34.839	688
+Guntur	贡土尔	IN	Andhra Pradesh	16.300	80.457	670
+Helsinki	赫尔辛基	FI	Uusimaa	60.170	24.935	659
+Helsinki	赫爾辛基	FI	Uusimaa	60.170	24.935	659
+Louisville	路易維爾	US	Kentucky	38.254	-85.759	624
+Jamnagar	贾姆讷格尔	IN	Gujarat	22.473	70.067	601
+Jammu	贾姆穆	IN	Jammu and Kashmir	32.735	74.862	576
+Herāt	赫拉特	AF	Herat	34.348	62.200	574
+Belagavi	贝尔高姆	IN	Karnataka	15.852	74.504	490
+Yongji	赵伊	CN	Shanxi	34.866	110.440	452
+Ballari	贝拉里	IN	Karnataka	15.142	76.924	410
+Bakersfield	贝克斯菲尔德	US	California	35.373	-119.019	374
+Chita	赤塔	RU	Zabaykalskiy (Transbaikal) Kray	52.043	113.492	349
+Belfast	贝尔法斯特	GB	Northern Ireland	54.597	-5.925	348
+Chifeng	赤峰	CN	Inner Mongolia	42.268	118.964	347
+Chifeng	赤峰市	CN	Inner Mongolia	42.268	118.964	347
+Koshigaya	越谷	JP	Saitama	35.890	139.789	345
+Koshigaya	越谷市	JP	Saitama	35.890	139.789	345
+Kingston upon Hull	赫爾河畔京士頓	GB	England	53.745	-0.335	314
+Fergana	费尔干纳	UZ	Fergana	40.384	71.784	299
+Begusarai	贝古萨莱	IN	Bihar	25.419	86.134	252
+Begusarai	贝古萨赖	IN	Bihar	25.419	86.134	252
+Fremont	费利蒙	US	California	37.548	-121.989	232
+Bnei Brak	贝内贝拉克	IL	Tel Aviv	32.081	34.834	230
+Jerez de la Frontera	赫雷斯-德拉弗龙特拉	ES	Andalusia	36.686	-6.136	213
+Al Fallūjah	费卢杰	IQ	Anbar	33.349	43.786	190
+Getafe	赫塔费	ES	Madrid	40.306	-3.733	188
+Beersheba	贝尔谢巴	IL	Southern District	31.252	34.791	187
+Haridwar	赫尔德瓦尔	IN	Uttarakhand	29.948	78.160	186
+Berazategui	贝拉萨特吉	AR	Buenos Aires	-34.765	-58.213	181
+Béchar	贝沙尔	DZ	Béchar	31.617	-2.217	165
+Sidon	赛达	LB	South Governorate	33.558	35.371	164
+Ludwigshafen am Rhein	路德维希港	DE	Rheinland-Pfalz	49.481	8.446	163
+Port Louis	路易港	MU	Port Louis	-20.162	57.499	155
+Jaranwala	贾兰瓦拉	PK	Punjab	31.333	73.419	150
+Raigarh	赖格尔	IN	Chhattisgarh	21.898	83.397	150
+Ashikaga	足利	JP	Tochigi	36.333	139.450	145
+Ashikaga	足利市	JP	Tochigi	36.333	139.450	145
+Bellevue	贝尔维尤	US	Washington	47.610	-122.201	140
+Bertoua	贝尔图阿	CM	East	4.577	13.685	138
+Gondiā	贡迪耶	IN	Maharashtra	21.460	80.192	133
+Bettiah	贝特蒂亚	IN	Bihar	26.802	84.503	132
+Besançon	贝桑松	FR	Bourgogne-Franche-Comté	47.249	6.018	128
+Guntakal	贡塔卡尔	IN	Andhra Pradesh	15.171	77.362	126
+Jagdalpur	贾格达尔普尔	IN	Chhattisgarh	19.081	82.021	125
+Bergamo	贝尔加莫	IT	Lombardy	45.696	9.667	121
+Bergedorf	贝格多夫区	DE	Hamburg	53.485	10.229	120
+Xigang	贺兰县	CN	Ningxia	38.553	106.348	112
+Basingstoke	贝辛斯托克	GB	England	51.262	-1.087	108
+Helsingborg	赫尔辛堡	SE	Skåne	56.047	12.694	104
+Francisco Beltrão	贝尔德朗	BR	Paraná	-26.081	-53.055	102
+Jharsuguda	贾尔苏古达	IN	Odisha	21.855	84.007	98
+Hemel Hempstead	赫默尔亨普斯特德	GB	England	51.754	-0.450	96
+Hemel Hempstead	赫默爾亨普斯特德	GB	England	51.754	-0.450	96
+Federal Way	费德勒尔韦	US	Washington	47.322	-122.313	95
+Hradec Králové	赫拉德茨-克拉洛韦	CZ	Hradec Králové Region	50.209	15.833	91
+Ludwigsburg	路德维希堡	DE	Baden-Wurttemberg	48.897	9.192	88
+Jharia	贾里亚	IN	Jharkhand	23.741	86.415	87
+Louis Trichardt	路易特里哈特	ZA	Limpopo	-23.044	29.903	87
+Zhaogezhuang	赵各庄	CN	Hebei	39.765	118.412	87
+Bellingham	贝灵厄姆	US	Washington	48.760	-122.488	85
+Hemet	赫米特	US	California	33.748	-116.973	84
+Echizen	越前	JP	Fukui	35.886	136.171	83
+Fayetteville	费耶特维尔	US	Arkansas	36.063	-94.157	83
+Cyberjaya	赛城	MY	Selangor	2.923	101.657	79
+Bellflower	贝尔弗劳尔	US	California	33.882	-118.117	78
+Fishers	费希尔斯	US	Indiana	39.956	-86.014	77
+Rheine	赖内	DE	North Rhine-Westphalia	52.282	7.441	76
+Jaora	贾奥拉	IN	Madhya Pradesh	23.638	75.127	75
+Vélez-Málaga	贝莱斯-马拉加	ES	Andalusia	36.781	-4.103	74
+Béziers	贝济耶	FR	Occitanie	43.341	3.214	74
+Huayuan	贵溪	CN	Jiangxi	28.286	117.207	74
+Huayuan	贵溪市	CN	Jiangxi	28.286	117.207	74
+Belek	贝莱克镇	TR	Antalya	36.863	31.065	73
+Zaandam	赞丹	NL	North Holland	52.439	4.826	72
+Beypore	贝伊波雷	IN	Kerala	11.172	75.806	71
+Benidorm	贝尼多尔姆	ES	Valencia	38.538	-0.131	70
+Jaisalmer	贾沙梅尔	IN	Rajasthan	26.918	70.904	68
+Bergen op Zoom	贝亨奥普佐姆	NL	North Brabant	51.495	4.292	66
+Kherson	赫尔松	UA	Kherson	46.637	32.615	66
+Ganshui	赶水	CN	Chongqing	28.742	106.711	66
+Ganshui	赶水镇	CN	Chongqing	28.742	106.711	66
+Jagraon	贾格拉奥恩	IN	Punjab	30.788	75.474	65
+Bertioga	贝尔蒂奥加	BR	São Paulo	-23.854	-46.139	65
+Bethesda	贝塞斯达	US	Maryland	38.981	-77.100	61
+Fethiye	费特希耶	TR	Muğla	36.640	29.128	60
+Hereford	赫里福德	GB	England	52.057	-2.715	60
+Benalmádena	贝纳尔马德纳	ES	Andalusia	36.596	-4.573	59
+Berwyn	贝温	US	Illinois	41.851	-87.794	56
+Hermanus	赫爾馬努斯	ZA	Western Cape	-34.419	19.234	56
+Bellevue	贝尔维尤	US	Nebraska	41.137	-95.891	56
+Belfort	贝尔福	FR	Bourgogne-Franche-Comté	47.642	6.854	55
+Bergkamen	贝格卡门	DE	North Rhine-Westphalia	51.616	7.645	52
+Hervey Bay	赫維灣	AU	Queensland	-25.288	152.769	52
+Belleville	贝尔维尔	CA	Ontario	44.167	-77.383	51

@@ -1,0 +1,46 @@
+Kisangani	ksngany	CD	Tshopo	0.515	25.191	1602
+Cusco	kskw	PE	Cuzco Department	-13.532	-71.967	428
+Kassala	ksalہ	SD	Kassala	15.451	36.400	401
+Kassala	ksl	SD	Kassala	15.451	36.400	401
+Kassala	ksla	SD	Kassala	15.451	36.400	401
+Xuân Lộc	Ksuan Lok	VN	Dong Nai	10.933	107.233	253
+Kismayo	ksmayw	SO	Lower Juba	-0.358	42.545	235
+Chlef	kstlm tnjytanm	DZ	Chlef	36.165	1.335	179
+Khasnahzān	ksnzan	IQ	Erbil	36.201	44.142	147
+Ksar El Kebir		MA	Tanger-Tetouan-Al Hoceima	35.000	-5.904	138
+Kisarazu	ksarazw  chyba	JP	Chiba	35.383	139.933	136
+Kislovodsk	kslwwwdsk	RU	Stavropol Kray	43.913	42.721	133
+Andīsheh	ksht ajbary	IR	Tehran	35.747	51.277	116
+Koszalin	kshalyn	PL	West Pomerania	54.194	16.172	107
+Errachidia	Ksar es-Souk	MA	Drâa-Tafilalet	31.931	-4.427	101
+Al Qā’im	Kseba	IQ	Anbar	34.393	40.989	74
+Uxbridge	ksbridzh	GB	England	51.549	-0.482	70
+Kstovo		RU	Nizhny Novgorod Oblast	56.148	44.199	67
+Kstovo	Kstova	RU	Nizhny Novgorod Oblast	56.148	44.199	67
+Kstovo	Kstowo	RU	Nizhny Novgorod Oblast	56.148	44.199	67
+Kstovo	kstwfw	RU	Nizhny Novgorod Oblast	56.148	44.199	67
+Kstovo	kstww	RU	Nizhny Novgorod Oblast	56.148	44.199	67
+Cosenza	kshntt	IT	Calabria	39.299	16.253	64
+Casper	kspr  waywmyng	US	Wyoming	42.867	-106.313	60
+Ksar el Boukhari		DZ	Medea	35.889	2.749	60
+Ksar		MR	Nouakchott West	18.099	-15.957	58
+Ksar Hellal		TN	Monastir Governorate	35.648	10.890	55
+Ksar Chellala		DZ	Tiaret	35.212	2.319	51
+Ksour Essaf		TN	Mahdia Governorate	35.418	10.995	38
+Ksibet el Mediouni		TN	Monastir Governorate	35.686	10.843	14
+Ksiba		TN	Sousse Governorate	35.770	10.628	11
+Kshenskiy		RU	Kursk Oblast	51.841	37.714	7
+Księże		PL	Lower Silesia	51.075	17.086	6
+Ksawerów		PL	Łódź Voivodeship	51.683	19.403	6
+Księże Małe-Księże Wielkie		PL	Lower Silesia	51.073	17.089	6
+Ksamil		AL	Vlorë County	39.769	20.000	3
+Książ Wielkopolski		PL	Greater Poland	52.062	17.240	3
+Książenice		PL	Silesia	50.155	18.599	2
+Księżomierz		PL	Lublin	50.909	21.990	1
+Księżpol		PL	Lublin	50.423	22.735	1
+Ksar Kaddour		DZ	Timimoun	29.589	0.374	1
+Ksyróvrisi		GR	Central Greece	38.464	23.572	1
+Książ Wielki		PL	Lesser Poland	50.444	20.140	1
+Książnice		PL	Lesser Poland	49.950	20.295	1
+Książenice		PL	Mazovia	52.078	20.697	1
+Książki		PL	Kujawsko-Pomorskie	53.330	19.070	0

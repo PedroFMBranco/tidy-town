@@ -1,0 +1,32 @@
+Beijing	ប៉េកាំង	CN	Beijing	39.907	116.397	18961
+Seoul	សេអ៊ូល	KR	Seoul	37.566	126.978	10349
+Jakarta	ចាការតា	ID	Jakarta	-6.215	106.845	8540
+Hanoi	ទីក្រុងហានូយ	VN	Hanoi	21.024	105.841	8054
+Bogotá	ទីក្រុងបូកូតា	CO	Bogota D.C.	4.610	-74.082	7674
+Hong Kong	ហងកង	HK		22.278	114.175	7396
+Sydney	ស៊ីដនីយ៏	AU	New South Wales	-33.868	151.207	5639
+Singapore	សងហបរ	SG		1.290	103.850	5639
+Yangon	យ៉ាំងហ្គូន	MM	Yangon	16.805	96.156	4478
+Kabul	ទីក្រុងកាបូល	AF	Kabul	34.528	69.172	4435
+Paris	ប៉ារីស	FR	Île-de-France	48.853	2.349	2139
+Medellín	ទីក្រុងមេឌេយីណ	CO	Antioquia	6.245	-75.572	2000
+Philadelphia	ភីឡាដេលផ្យា	US	Pennsylvania	39.952	-75.164	1574
+Phnom Penh	ភនកពងតរាច	KH	Phnom Penh	11.562	104.916	1574
+Phnom Penh	ភនពេញ	KH	Phnom Penh	11.562	104.916	1574
+Seattle	ស៊ីតថល	US	Washington	47.606	-122.332	781
+Long Beach	ឡងបច	US	California	33.767	-118.189	474
+Phu Quoc	កោះតរល	VN	An Giang	10.224	103.972	294
+Poltava	បតាវា	UA	Poltava	49.589	34.554	280
+Kremenchuk	ករេមេនឈក	UA	Poltava	49.063	33.405	225
+Mobile	ម៉ូបាល	US	Alabama	30.694	-88.043	183
+Dili	ឌីលី	TL	Dili Municipality	-8.559	125.574	150
+Siem Reap	ក្រុងសៀមរាប	KH	Siem Reap	13.362	103.861	139
+Nakhon Ratchasima	នគររាជសីមា	TH	Nakhon Ratchasima	14.971	102.102	126
+Battambang	ករងបាតដបង	KH	Battambang	13.103	103.198	119
+Lowell	ក្រុងឡូវែល រដ្ឋម៉ាស្សាឈូស៊ែត	US	Massachusetts	42.633	-71.316	111
+Paoy Paet	ប៉ោយប៉ែត	KH	Banteay Meanchey	13.658	102.564	99
+Kampong Chhnang	ករងកពងឆនាង	KH	Kampong Chhnang	12.250	104.667	75
+Sihanoukville	ក្រុងព្រះសីហនុ	KH	Preah Sihanouk	10.609	103.530	73
+Preaek Prasab	ភូមិ ព្រែកប្រសប់	KH	Kratie	12.354	106.036	64
+Kampong Cham	ករងកពងចាម	KH	Kampong Cham	11.993	105.463	62
+Ta Khmau	កណតាល	KH	Kandal	11.483	104.950	52

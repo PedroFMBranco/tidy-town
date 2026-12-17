@@ -1,0 +1,187 @@
+Vilnius	IVilnyusi	LT	Vilnius	54.689	25.280	542
+Ivanovo		RU	Ivanovo Oblast	57.000	40.973	406
+Ivanovo	Ivanava	RU	Ivanovo Oblast	57.000	40.973	406
+Ivanovo	Ivanova	RU	Ivanovo Oblast	57.000	40.973	406
+Ivanovo	Ivanovas	RU	Ivanovo Oblast	57.000	40.973	406
+Ivanovo	Ivanovo shaary	RU	Ivanovo Oblast	57.000	40.973	406
+Ivanovo	Ivanovo-Voznesensk	RU	Ivanovo Oblast	57.000	40.973	406
+Ivanovo	ivuanovuo	RU	Ivanovo Oblast	57.000	40.973	406
+Iwaki	Ivaki	JP	Fukushima	37.050	140.883	357
+Iwo	Ivo	NG	Osun State	7.635	4.182	250
+Ivano-Frankivsk		UA	Ivano-Frankivsk	48.923	24.712	238
+Ivano-Frankivsk	Ivano-Frankivs'k	UA	Ivano-Frankivsk	48.923	24.712	238
+Ivano-Frankivsk	Ivano-Frankivszk	UA	Ivano-Frankivsk	48.923	24.712	238
+Ivano-Frankivsk	Ivano-Frankovsk	UA	Ivano-Frankivsk	48.923	24.712	238
+Ivano-Frankivsk	ivuano=furankiushiku	UA	Ivano-Frankivsk	48.923	24.712	238
+Ivory Park		ZA	Gauteng	-26.002	28.190	184
+Ivory Park	Ivori Park	ZA	Gauteng	-26.002	28.190	184
+Iwata	Ivata	JP	Shizuoka	34.700	137.850	167
+Iwakuni	Ivakuni	JP	Yamaguchi	34.163	132.220	129
+Ivanovskoye		RU	Moscow	55.767	37.833	128
+Ivanovskoye	Ivanovskoe	RU	Moscow	55.767	37.833	128
+Evansville	ivansavila	US	Indiana	37.975	-87.556	120
+Iwatsuki	Ivacuki	JP	Saitama	35.965	139.696	109
+Iwamizawa	Ivamidzava	JP	Hokkaido	43.200	141.760	85
+Iwamizawa	Ivamizava	JP	Hokkaido	43.200	141.760	85
+Evanston	ivanstan	US	Illinois	42.041	-87.690	76
+Evanston	ivhanastona	US	Illinois	42.041	-87.690	76
+Chapayevsk	Ivashchenkovo	RU	Samara Oblast	52.977	49.709	70
+Ivry-sur-Seine		FR	Île-de-France	48.816	2.385	58
+Ivry-sur-Seine	Ivri na Seni	FR	Île-de-France	48.816	2.385	58
+Ivry-sur-Seine	Ivri sjur Sen	FR	Île-de-France	48.816	2.385	58
+Ivry-sur-Seine	Ivry sobre Sena	FR	Île-de-France	48.816	2.385	58
+Ivry-sur-Seine	ivuri=shuru=senu	FR	Île-de-France	48.816	2.385	58
+Vranje	Ivranya	RS	Central Serbia	42.551	21.900	56
+Évora	ivora	PT	Évora	38.566	-7.904	54
+Ivato		MG	Analamanga	-18.800	47.483	52
+Ivanteyevka		RU	Moscow Oblast	55.971	37.921	51
+Ivanteyevka	Ivanteevka	RU	Moscow Oblast	55.971	37.921	51
+Ivanteyevka	Ivantejevka	RU	Moscow Oblast	55.971	37.921	51
+Ivanteyevka	Ivanteyevskiy	RU	Moscow Oblast	55.971	37.921	51
+Ivaiporã		BR	Paraná	-24.248	-51.685	32
+Ivoti		BR	Rio Grande do Sul	-29.591	-51.161	25
+Ivrea		IT	Piedmont	45.467	7.876	24
+Ivohibe		MG	Ihorombe	-22.483	46.883	22
+Ivatsevichi		BY	Brest	52.708	25.335	22
+Ives Estates		US	Florida	25.962	-80.177	20
+Ivdel’		RU	Sverdlovsk Oblast	60.691	60.421	19
+Ivanovka		KG	Chuy Region	42.888	75.085	18
+Ivanovo		BY	Brest	52.147	25.532	16
+Ivaí		BR	Paraná	-25.011	-50.859	14
+Ivanhoe		AU	Victoria	-37.769	145.043	12
+Ivybridge		GB	England	50.390	-3.919	12
+Ivangorod		RU	Leningradskaya Oblast'	59.372	28.216	11
+Ivankiv		UA	Kyiv Oblast	50.940	29.902	10
+Ivančice		CZ	South Moravian	49.101	16.378	10
+Ivanovskaya		RU	Krasnodar Krai	45.276	38.464	10
+Iveşti		RO	Galați County	45.683	27.517	10
+Ivanić-Grad		HR	Zagreb County	45.708	16.397	8
+Iver Heath		GB	England	51.536	-0.518	8
+Ivato		MG	Atsimo-Atsinanana	-22.417	47.267	8
+Ivins		US	Utah	37.169	-113.679	8
+Ivnya		RU	Belgorod Oblast	51.058	36.148	8
+Iver		GB	England	51.500	-0.500	7
+Ivanivka		UA	Luhansk	48.243	38.945	7
+Ivanka pri Dunaji		SK	Bratislava Region	48.187	17.255	7
+Ivolginsk		RU	Buryatiya Republic	51.745	107.284	7
+Ivanovskoye		RU	Stavropol Kray	44.580	41.876	7
+Ivaté		BR	Paraná	-23.409	-53.369	7
+Ivot		RU	Bryansk Oblast	53.675	34.189	6
+Ivano-Frankove		UA	Lviv	49.922	23.725	6
+Ivanteyevka		RU	Saratov Oblast	52.268	49.105	6
+İvrindi		TR	Balıkesir	39.584	27.486	6
+Ivoz-Ramet		BE	Wallonia	50.588	5.466	6
+Ivy City		US	District of Columbia	38.911	-76.985	5
+Ivankovo		HR	Vukovar-Srijem	45.289	18.684	5
+Ivisan		PH	Western Visayas	11.522	122.691	5
+Ivanec		HR	Varaždin	46.223	16.120	5
+Iveşti		RO	Vaslui County	46.183	27.533	5
+Ivanhoe		US	California	36.387	-119.218	4
+Ivanivka		UA	Kherson	46.713	34.550	4
+Ivyanyets		BY	Minsk	53.886	26.743	4
+Ivaniv		UA	Vinnytsia	49.488	28.345	4
+Ivalo		FI	Lapland	68.660	27.539	4
+Ivaylovgrad		BG	Haskovo	41.527	26.125	4
+Ivanivka		UA	Donetsk	48.704	37.517	4
+Ivanhoe East		AU	Victoria	-37.773	145.062	4
+Īvāowghlī		IR	West Azerbaijan	38.715	45.206	3
+Ivanivtsi		UA	Chernivtsi	48.489	27.034	3
+Ivington		GB	England	52.205	-2.773	3
+Ivanivske		UA	Luhansk	48.529	38.918	3
+Ivanovice na Hané		CZ	South Moravian	49.305	17.093	3
+Ivinghoe		GB	England	51.836	-0.630	3
+Ivanopil		UA	Zhytomyr Oblast	49.861	28.216	3
+Ivanka pri Nitre		SK	Nitra Region	48.243	18.116	3
+Iváncsa		HU	Fejér	47.157	18.820	3
+Ivatuba		BR	Paraná	-23.619	-52.221	3
+Ivolândia		BR	Goiás	-16.602	-50.794	3
+Ivry-la-Bataille		FR	Normandy	48.883	1.459	3
+Ivanivka		UA	Odesa	46.975	30.469	2
+Ivanino		RU	Kursk Oblast	51.645	35.575	2
+Ivanivka		UA	Zaporizhzhia	47.478	34.760	2
+Ivančna Gorica		SI	Municipality of Ivančna Gorica	45.937	14.805	2
+Ivanovka		RU	Primorye	43.968	132.482	2
+Ivanishchi		RU	Vladimir Oblast	55.774	40.427	2
+Ivanovka		UA	Crimea	45.072	33.661	2
+Ivanopil		UA	Zhytomyr Oblast	50.917	28.212	2
+Ivanivka		UA	Dnipropetrovsk	48.725	34.577	2
+Ivorá		BR	Rio Grande do Sul	-29.520	-53.581	2
+Ivanovec		HR	Međimurje	46.368	16.477	2
+Ivanovice		CZ	South Moravian	49.264	16.565	2
+Ivanja Reka		HR	Zagreb	45.802	16.119	2
+Ivanivs'ke		UA	Donetsk	48.572	37.917	2
+Ivanove		UA	Odesa	46.677	30.885	2
+Ivanivka		UA	Chernihiv Oblast	51.376	31.290	1
+Ivanopillya		UA	Donetsk	48.473	37.763	1
+Iverske		UA	Donetsk	48.640	36.959	1
+Ivana		PH	Cagayan Valley	20.370	121.915	1
+Ivankivtsi		UA	Chernivtsi	48.453	25.673	1
+Ivanovac		HR	County of Osijek-Baranja	45.486	18.637	1
+Ivanivka		UA	Mykolaiv	46.654	31.665	1
+Ivashkiv		UA	Odesa	48.126	29.204	1
+Ivouani		KM	Grande Comore	-11.392	43.395	1
+Ivănești		RO	Vaslui County	46.635	27.460	1
+Ivancea		MD	Orhei	47.286	28.857	1
+Iva		US	South Carolina	34.306	-82.664	1
+Ivanivtsi		UA	Zakarpattia	48.471	22.647	1
+Iván		HU	Győr-Moson-Sopron	47.444	16.906	1
+Ivanovka		RU	Bryansk Oblast	53.347	34.219	1
+Ivanivka		UA	Poltava	49.139	34.369	1
+Ivanovce		SK	Trenčín Region	48.830	17.907	1
+Ivyland		US	Pennsylvania	40.208	-75.073	1
+Īvand		IR	East Azerbaijan	38.349	46.117	1
+Ivanovo		BG	Ruse	43.686	25.956	1
+Ivankovci		MK	Veles	41.849	21.820	1
+Ivanivka		UA	Dnipropetrovsk	48.100	36.635	1
+Ivanjevci		MK	Mogila	41.206	21.359	1
+Ivenack		DE	Mecklenburg-Vorpommern	53.711	12.969	1
+Ivey		US	Georgia	32.907	-83.291	1
+Ivy		US	Virginia	38.057	-78.597	1
+Ivot		UA	Sumy	51.984	33.490	1
+Ivanovka		UA	Crimea	44.938	34.252	1
+Ivaneș		RO	Neamț County	46.825	25.901	1
+Ivanec Bistranski		HR	Zagreb County	45.847	15.831	1
+Ivalee		US	Alabama	34.035	-86.145	1
+Ivoy-le-Pré		FR	Centre-Val de Loire	47.345	2.486	1
+Ivano-Kepyne		UA	Mykolaiv	47.042	32.853	1
+Ivanaj		AL	Shkodër County	42.285	19.438	1
+Ivanovskoye		RU	Yaroslavl Oblast	56.868	39.031	1
+Ivanivka		UA	Poltava	49.534	32.850	1
+Ivanopil		UA	Vinnytsia	49.478	28.203	1
+Ivănețu		RO	Buzău County	45.459	26.492	1
+Ivaň		CZ	South Moravian	48.930	16.576	1
+Ivashky		UA	Poltava	49.595	34.406	1
+Ivanivka		UA	Mykolaiv	47.891	31.127	1
+Ivanivka		UA	Kirovohrad	48.869	32.901	1
+Ivry-le-Temple		FR	Hauts-de-France	49.229	2.031	1
+Ivánc		HU	Vas County	46.944	16.502	1
+Ívira		GR	Central Macedonia	40.895	23.699	1
+Ivăneasa		RO	Bistrița-Năsăud County	47.339	24.909	1
+Ivanovci Gorjanski		HR	County of Osijek-Baranja	45.366	18.417	1
+Ivanchanka		UA	Odesa	46.343	29.133	1
+Ivanivka		UA	Mykolaiv	46.901	31.626	1
+Ivanska		HR	Bjelovar-Bilogora	45.779	16.812	1
+Ivanove Selyshche		UA	Poltava	49.518	33.553	1
+Ivanhoe		US	Virginia	36.840	-80.967	1
+Ivanhoe		US	Minnesota	44.463	-96.247	1
+Ivanda		RO	Timiș County	45.566	20.942	1
+Ivgobahta		NO	Troms	69.391	20.267	1
+Iverny		FR	Île-de-France	49.001	2.789	1
+Ivănești		RO	Vaslui County	46.563	28.118	1
+Ivanivka		UA	Mykolaiv	47.796	31.666	1
+Ivrinezu Mare		RO	Constanța County	44.230	28.066	1
+Ivenrode		DE	Saxony-Anhalt	52.273	11.231	1
+Ivanovci Đakovački		HR	County of Osijek-Baranja	45.370	18.409	1
+Ivanovci Đakovački	Ivanovci GJakovacki	HR	County of Osijek-Baranja	45.370	18.409	1
+Ivanovka		UA	Crimea	45.374	34.720	0
+Ivane-Puste		UA	Ternopil	48.642	26.188	0
+Ivanivka		UA	Ternopil	49.278	25.824	0
+Ivanjica		RS	Central Serbia	43.580	20.231	0
+Ivanky		UA	Cherkasy	48.991	30.448	0
+Ivanovka		RU	Amur Oblast	50.361	127.997	0
+Ivanovo-Alekseyevka		KG	Talas Region	42.547	72.209	0
+Ivanychi		UA	Volyn	50.636	24.356	0
+Ivars d'Urgell		ES	Catalonia	41.680	0.987	0
+Ivinhema		BR	Mato Grosso do Sul	-22.301	-53.829	0
+Ivorra		ES	Catalonia	41.767	1.400	0
+Ivychurch		GB	England	51.013	0.889	0

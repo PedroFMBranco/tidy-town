@@ -1,0 +1,74 @@
+Belgrade	Bjalgrad	RS	Central Serbia	44.804	20.465	1274
+Belgorod	Bjelgorod	RU	Belgorod Oblast	50.603	36.581	345
+Białystok	Bjalistok	PL	Podlasie	53.133	23.164	296
+Białystok	Bjalistoka	PL	Podlasie	53.133	23.164	296
+Białystok	Bjalistoko	PL	Podlasie	53.133	23.164	296
+Białystok	Bjelostock	PL	Podlasie	53.133	23.164	296
+Białystok	Bjolystok	PL	Podlasie	53.133	23.164	296
+Bergen	Bjoergvin	NO	Vestland	60.393	5.324	294
+Bergen	Björgvin	NO	Vestland	60.393	5.324	294
+Begusarai	bjsaray	IN	Bihar	25.419	86.134	252
+Burnaby	Bjornabi	CA	British Columbia	49.266	-122.953	249
+Bojnūrd	bjnwrd	IR	North Khorasan	37.475	57.329	192
+Bielsko-Biala	Bjelsko-Bjala	PL	Silesia	49.822	19.047	177
+Bielsko-Biala	Bjylsko-Bjolo	PL	Silesia	49.822	19.047	177
+Béjaïa	bjayh	DZ	Béjaïa	36.756	5.084	176
+Béjaïa	bjayt	DZ	Béjaïa	36.756	5.084	176
+Béjaïa	bjayہ	DZ	Béjaïa	36.756	5.084	176
+Berezniki	Bjarehzniki	RU	Perm Krai	59.409	56.820	168
+Berezniki	Bjerezniki	RU	Perm Krai	59.409	56.820	168
+Białołeka	Bjalolenka	PL	Mazovia	52.321	20.972	129
+Berdsk	Bjerdsk	RU	Novosibirsk Oblast	54.754	83.096	90
+Bijnor	bjnwr	IN	Uttar Pradesh	29.373	78.136	85
+Pori	Bjoerneborg	FI	Satakunta	61.481	21.785	83
+Pori	Björneborg	FI	Satakunta	61.481	21.785	83
+Buchanan	Bjukanan	LR	Grand Bassa County	5.877	-10.050	76
+Buchanan	Bjukenen	LR	Grand Bassa County	5.877	-10.050	76
+Belovo	Bjalova	RU	Kuzbass	54.421	86.299	76
+Beloretsk	Bjelorjeck	RU	Bashkortostan Republic	53.962	58.400	70
+Biała Podlaska	Bjala Podlaska	PL	Lublin	52.032	23.117	58
+Biała Podlaska	Bjala Podljaska	PL	Lublin	52.032	23.117	58
+Biała Podlaska	Bjala-Padljaska	PL	Lublin	52.032	23.117	58
+Burlington	Bjorlington	US	North Carolina	36.096	-79.438	52
+Burien	Bjurijen	US	Washington	47.470	-122.347	50
+Burien	Bjuriun	US	Washington	47.470	-122.347	50
+Bjelovar		HR	Bjelovar-Bilogora	45.898	16.851	24
+Björlanda		SE	Västra Götaland	57.767	11.833	23
+Björlanda	Bjoerlanda	SE	Västra Götaland	57.767	11.833	23
+Bjuv		SE	Skåne	56.084	12.919	11
+Bjärred		SE	Skåne	55.717	13.017	10
+Bjärred	Bjaerred	SE	Skåne	55.717	13.017	10
+Bjerringbro		DK	Central Jutland	56.378	9.661	7
+Björkskatan		SE	Norrbotten	65.614	22.177	4
+Björkskatan	Bjoerkskatan	SE	Norrbotten	65.614	22.177	4
+Bjæverskov		DK	Zealand	55.458	12.037	3
+Björklinge		SE	Uppsala	60.030	17.552	3
+Bjni		AM	Kotayk	40.454	44.648	3
+Bjärnum		SE	Skåne	56.290	13.711	3
+Bjärnum	Bjaernum	SE	Skåne	56.290	13.711	3
+Bjørnevatn		NO	Finnmark	69.667	29.987	3
+Bjørkelangen		NO	Akershus	59.884	11.564	2
+Bjursås		SE	Dalarna	60.737	15.453	2
+Bjästa		SE	Västernorrland	63.200	18.500	2
+Bjästa	Bjaesta	SE	Västernorrland	63.200	18.500	2
+Björkö		SE	Västra Götaland	57.732	11.679	1
+Björkö	Bjoerkoe	SE	Västra Götaland	57.732	11.679	1
+Björneborg		SE	Värmland	59.241	14.249	1
+Björneborg	Bjoerneborg	SE	Värmland	59.241	14.249	1
+Bjerkvik		NO	Nordland	68.549	17.557	1
+Björboholm		SE	Västra Götaland	57.871	12.325	1
+Björboholm	Bjoerboholm	SE	Västra Götaland	57.871	12.325	1
+Bjurholm		SE	Västerbotten	63.930	19.214	1
+Björnlunda		SE	Södermanland	59.065	17.159	1
+Björnlunda	Bjoernlunda	SE	Södermanland	59.065	17.159	1
+Björnås		SE	Skåne	56.125	12.965	1
+Björnås	Bjoernas	SE	Skåne	56.125	12.965	1
+Björke		SE	Gävleborg	60.767	17.200	1
+Björke	Bjoerke	SE	Gävleborg	60.767	17.200	1
+Björbo		SE	Dalarna	60.459	14.716	1
+Björbo	Bjoerbo	SE	Dalarna	60.459	14.716	1
+Björnänge		SE	Jämtland	63.383	13.133	1
+Björnänge	Bjoernaenge	SE	Jämtland	63.383	13.133	1
+Björketorp		SE	Västra Götaland	57.426	12.525	1
+Björketorp	Bjoerketorp	SE	Västra Götaland	57.426	12.525	1
+Björkvik		SE	Västerbotten	65.500	15.567	1

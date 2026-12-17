@@ -1,0 +1,456 @@
+Ahmedabad	Achmentampant	IN	Gujarat	23.026	72.587	6358
+Accra		GH	Greater Accra	5.556	-0.197	1963
+Accra	Acra	GH	Greater Accra	5.556	-0.197	1963
+Asunción	acunciyon	PY	Asuncion	-25.286	-57.647	1482
+Ashgabat	Achgabat	TM	Ashgabat	37.950	58.383	1030
+Ashgabat	Achkhabad	TM	Ashgabat	37.950	58.383	1030
+Ashgabat	acukapat	TM	Ashgabat	37.950	58.383	1030
+Acapulco de Juárez		MX	Guerrero	16.849	-99.909	659
+Acapulco de Juárez	Acapolco Juarez	MX	Guerrero	16.849	-99.909	659
+Acapulco de Juárez	Acapulco  Acapulco de Juarez	MX	Guerrero	16.849	-99.909	659
+Acapulco de Juárez	Acapulcum	MX	Guerrero	16.849	-99.909	659
+Ajmer	Acmer	IN	Rajasthan	26.452	74.639	542
+Astrakhan	Actarkhan	RU	Astrakhan Oblast	46.350	48.041	534
+Ajman	Acman	AE	Ajman	25.402	55.479	490
+Ichinomiya	achynwmya  aychy	JP	Aichi	35.300	136.800	380
+Banda Aceh	Aceh	ID	Aceh	5.542	95.333	268
+Aachen	Achen	DE	North Rhine-Westphalia	50.777	6.083	265
+Aachen	Achenas	DE	North Rhine-Westphalia	50.777	6.083	265
+Aachen	achn	DE	North Rhine-Westphalia	50.777	6.083	265
+Afyonkarahisar	Acroenus	TR	Afyonkarahisar Province	38.757	30.543	252
+Balıkesir	Achyraus	TR	Balıkesir	39.649	27.886	238
+Atsugi	Acugi	JP	Kanagawa	35.443	139.369	224
+Ciudad Acuña	Acuna	MX	Coahuila	29.323	-100.952	216
+Atsiaman	Achiaman	GH	Greater Accra	5.698	-0.328	203
+Little Rock	Acropolis	US	Arkansas	34.746	-92.290	203
+Acarigua		VE	Portuguesa	9.555	-69.196	188
+Atibaia	achibaia shi	BR	São Paulo	-23.117	-46.550	159
+El Achir	Achir	DZ	Bordj Bou Arréridj	36.064	4.627	158
+Acheng		CN	Heilongjiang	45.546	126.952	145
+Acheng	Acheng Shi	CN	Heilongjiang	45.546	126.952	145
+Acheng	achyng	CN	Heilongjiang	45.546	126.952	145
+Sapucaia do Sul	Acapucai	BR	Rio Grande do Sul	-29.818	-51.146	132
+Ajdabiya	Äcdabiya	LY	Al Wahat	30.755	20.226	132
+Acilia-Castel Fusano-Ostia Antica		IT	Lazio	41.763	12.331	129
+Acilia-Castel Fusano-Ostia Antica	Achilia-Kastel Fusano-Ostia Antika	IT	Lazio	41.763	12.331	129
+Achinsk		RU	Krasnoyarsk Krai	56.268	90.501	118
+Achinsk	Achins'k	RU	Krasnoyarsk Krai	56.268	90.501	118
+Achinsk	Achynsk	RU	Krasnoyarsk Krai	56.268	90.501	118
+Achinsk	Acinsk	RU	Krasnoyarsk Krai	56.268	90.501	118
+Achinsk	Acinska	RU	Krasnoyarsk Krai	56.268	90.501	118
+Achinsk	Acinskas	RU	Krasnoyarsk Krai	56.268	90.501	118
+Achinsk	Aczynsk	RU	Krasnoyarsk Krai	56.268	90.501	118
+Achinsk	achinseukeu	RU	Krasnoyarsk Krai	56.268	90.501	118
+Achinsk	achinsuku	RU	Krasnoyarsk Krai	56.268	90.501	118
+Achalpur		IN	Maharashtra	21.257	77.510	112
+Achalpur	Acalpur	IN	Maharashtra	21.257	77.510	112
+Achalpur	acalapur	IN	Maharashtra	21.257	77.510	112
+Achalpur	acalapura	IN	Maharashtra	21.257	77.510	112
+Achalpur	accalpur	IN	Maharashtra	21.257	77.510	112
+Achalpur	achalpuleu	IN	Maharashtra	21.257	77.510	112
+Achalpur	acharupuru	IN	Maharashtra	21.257	77.510	112
+Achalpur	achlpwr	IN	Maharashtra	21.257	77.510	112
+Açailândia		BR	Maranhão	-4.947	-47.505	111
+New Bedford	Achushena	US	Massachusetts	41.635	-70.927	101
+New Bedford	Acushnet Village	US	Massachusetts	41.635	-70.927	101
+Acharnés		GR	Attica	38.083	23.733	99
+Acharnés	Acharnae	GR	Attica	38.083	23.733	99
+Acharnés	Acharnai	GR	Attica	38.083	23.733	99
+Asan	acan	KR	Chungcheongnam-do	36.784	127.004	98
+Ashoknagar	acok nakar	IN	Madhya Pradesh	24.576	77.731	82
+Passaic	Acquackanonk	US	New Jersey	40.857	-74.128	71
+Passaic	Acquackanonk Bridge	US	New Jersey	40.857	-74.128	71
+Passaic	Acquackanonk Landing	US	New Jersey	40.857	-74.128	71
+Skhirate	Ac Ckhirat	MA	Rabat-Salé-Kénitra	33.853	-7.032	65
+Acaraú		BR	Ceará	-2.886	-40.120	63
+Acaraú	Acarahu	BR	Ceará	-2.886	-40.120	63
+Acton		GB	England	51.509	-0.276	62
+Acton	Acton i London	GB	England	51.509	-0.276	62
+Acerra		IT	Campania	40.945	14.371	60
+Acerra	Acerrae	IT	Campania	40.945	14.371	60
+Acerra	acherra	IT	Campania	40.945	14.371	60
+Acará		BR	Pará	-1.961	-48.197	59
+Acámbaro		MX	Guanajuato	20.032	-100.724	58
+Fountain Valley	acatapat	US	California	33.709	-117.954	57
+Açu		BR	Rio Grande do Norte	-5.577	-36.909	56
+Acopiara		BR	Ceará	-6.095	-39.453	54
+Acre		IL	Northern District	32.928	35.076	53
+Acre	Accho	IL	Northern District	32.928	35.076	53
+Acre	Acco	IL	Northern District	32.928	35.076	53
+Acre	Acra	IL	Northern District	32.928	35.076	53
+Acre	Acri	IL	Northern District	32.928	35.076	53
+Acayucan		MX	Veracruz	17.950	-94.914	51
+Acireale		IT	Sicily	37.609	15.166	49
+Achaguas		VE	Apure	7.779	-68.224	45
+Acacías		CO	Meta Department	3.987	-73.758	41
+Acacias		ES	Madrid	40.401	-3.707	36
+Accrington		GB	England	53.754	-2.359	35
+Acornhoek		ZA	Limpopo	-24.588	31.095	34
+Achim		DE	Lower Saxony	53.014	9.026	33
+Actopan		MX	Hidalgo	20.269	-98.942	32
+Acari		BR	Rio de Janeiro	-22.825	-43.341	27
+Achern		DE	Baden-Wurttemberg	48.631	8.076	27
+Acocks Green		GB	England	52.450	-1.817	27
+Acatzingo		MX	Puebla	18.982	-97.784	26
+Aci Catena		IT	Sicily	37.606	15.142	25
+Acajutla		SV	Sonsonate Department	13.593	-89.828	23
+Acworth		US	Georgia	34.066	-84.678	22
+Acreúna		BR	Goiás	-17.396	-50.377	22
+Achères		FR	Île-de-France	48.961	2.069	22
+Acajete		MX	Puebla	19.112	-97.952	21
+Acton		US	Massachusetts	42.485	-71.433	21
+Achampet		IN	Telangana	16.398	78.638	21
+Acquaviva delle Fonti		IT	Apulia	40.897	16.843	21
+Achhnera		IN	Uttar Pradesh	27.178	77.757	21
+Achocalla		BO	La Paz Department	-16.574	-68.151	20
+Acatlán de Osorio		MX	Puebla	18.203	-98.049	19
+Acaponeta		MX	Nayarit	22.490	-105.361	19
+Acqui Terme		IT	Piedmont	44.676	8.469	18
+Aci Castello		IT	Sicily	37.556	15.145	18
+Achhībal		IN	Jammu and Kashmir	33.684	75.218	18
+Āchāripallam Vāniyakudi		IN	Tamil Nadu	8.174	77.385	17
+Achkhoy-Martan		RU	Chechnya	43.192	45.283	17
+Aconibe		GQ	Wele-Nzas	1.297	10.937	17
+Acajutiba		BR	Bahia	-11.662	-38.017	15
+Acarape		BR	Ceará	-4.224	-38.708	14
+Acrelândia		BR	Acre	-9.828	-66.883	14
+Acala		MX	Chiapas	16.556	-92.808	14
+Achanputtūr		IN	Tamil Nadu	9.041	77.297	14
+Acuitlapilco		MX	Tlaxcala	19.273	-98.235	13
+Acarlar		TR	Aydın	37.824	27.747	12
+Acatenango		GT	Chimaltenango	14.555	-90.944	12
+Acatic		MX	Jalisco	20.781	-102.911	12
+Acanceh		MX	Yucatán	20.813	-89.453	11
+Acıpayam		TR	Denizli	37.424	29.349	11
+Acushnet		US	Massachusetts	41.681	-70.908	11
+Achada Santo Antonio		CV	Praia	14.910	-23.517	11
+Acari		BR	Rio Grande do Norte	-6.436	-36.639	11
+Accokeek		US	Maryland	38.668	-77.028	11
+Acoyapa		NI	Chontales Department	11.970	-85.171	11
+Acatlán de Juárez		MX	Jalisco	20.422	-103.591	10
+Aci Sant'Antonio		IT	Sicily	37.605	15.123	10
+Acharapākkam		IN	Tamil Nadu	12.403	79.817	10
+Acadia		CA	Alberta	50.972	-114.057	10
+Acri		IT	Calabria	39.496	16.386	10
+Achchippatti		IN	Tamil Nadu	10.700	77.012	10
+Acton		CA	Ontario	43.630	-80.041	9
+Açucena		BR	Minas Gerais	-19.073	-42.546	9
+Acayuca		MX	Hidalgo	20.028	-98.841	8
+Achacachi		BO	La Paz Department	-16.047	-68.685	8
+Achí		CO	Bolívar	8.569	-74.557	8
+Acate		IT	Sicily	37.023	14.493	8
+Achicourt		FR	Hauts-de-France	50.274	2.758	8
+Acton Vale		CA	Quebec	45.650	-72.566	8
+Acton		US	California	34.470	-118.197	8
+Acırlı		TR	Mardin	37.456	41.295	8
+Acacoyagua		MX	Chiapas	15.342	-92.675	8
+Acacia Ridge		AU	Queensland	-27.583	153.033	7
+Achadinha		CV	Praia	14.928	-23.512	7
+Ács		HU	Komárom-Esztergom	47.712	18.011	7
+Actipan de Morelos		MX	Puebla	18.960	-97.799	7
+Achikulak		RU	Stavropol Kray	44.552	44.838	7
+Acultzingo		MX	Veracruz	18.719	-97.304	7
+Achada Eugénio Lima		CV	Praia	14.929	-23.521	7
+Acolla		PE	Junin	-11.732	-75.546	7
+Acıgöl		TR	Nevşehir Province	38.550	34.509	7
+Acıgöl	Acigoel	TR	Nevşehir Province	38.550	34.509	7
+Acuitzio del Canje		MX	Michoacán	19.496	-101.333	7
+Acauã		BR	Piauí	-8.215	-41.082	6
+Acapetahua		MX	Chiapas	15.282	-92.689	6
+Acatlán de Pérez Figueroa		MX	Oaxaca	18.539	-96.605	6
+Acigné		FR	Brittany	48.135	-1.534	6
+Acolman de Netzahualcóyotl		MX	México	19.640	-98.908	6
+Academy Garden		US	Pennsylvania	40.062	-74.996	5
+Aceuchal		ES	Extremadura	38.646	-6.486	5
+Achel		BE	Flanders	51.253	5.480	5
+Acamixtla		MX	Guerrero	18.565	-99.565	5
+Achit		RU	Sverdlovsk Oblast	56.800	57.902	5
+Aci Trezza		IT	Sicily	37.564	15.161	5
+Acitrezza		IT	Sicily	37.560	15.160	5
+Acorizal		BR	Mato Grosso	-15.205	-56.366	5
+Acandí		CO	Chocó	8.512	-77.277	5
+Acquarica del Capo		IT	Apulia	39.910	18.247	5
+Acăţari		RO	Mureș County	46.480	24.633	5
+Acquedolci		IT	Sicily	38.057	14.585	5
+Acoua		YT	Acoua	-12.724	45.058	5
+Acevedo		CO	Huila Department	1.805	-75.890	4
+Acarí		PE	Arequipa	-15.424	-74.614	4
+Acuexcomac		MX	Puebla	19.037	-98.385	4
+Acao		PH	Ilocos	16.526	120.376	4
+Achajur		AM	Tavush	40.988	45.150	4
+Aceguá		BR	Rio Grande do Sul	-31.865	-54.167	4
+Acquapendente		IT	Lazio	42.743	11.868	4
+Achada Grande Trás		CV	Praia	14.921	-23.487	4
+Actopan		MX	Veracruz	19.504	-96.617	4
+Achada Grande Frente		CV	Praia	14.918	-23.501	4
+Acaxochitlán		MX	Hidalgo	20.159	-98.201	4
+Acuitlapán		MX	Guerrero	18.602	-99.543	4
+Achstetten		DE	Baden-Wurttemberg	48.259	9.897	4
+Acaiaca		BR	Minas Gerais	-20.363	-43.145	4
+Acme		US	Pennsylvania	40.127	-79.429	4
+Acacia Gardens		AU	New South Wales	-33.732	150.916	4
+Actipan		MX	Puebla	18.937	-97.903	4
+Acatlán		MX	Guerrero	17.657	-99.169	4
+Acul du Nord		HT	Nord	19.681	-72.320	3
+Achuapa		NI	León Department	13.054	-86.590	3
+Acatepec		MX	Guerrero	16.738	-98.427	3
+Acahay		PY	Paraguarí	-25.914	-57.113	3
+Acquasparta		IT	Umbria	42.689	12.543	3
+Aci Bonaccorsi		IT	Sicily	37.596	15.107	3
+Acushnet Center		US	Massachusetts	41.685	-70.906	3
+Acatepec		MX	Puebla	18.372	-97.037	3
+Achada Mato/Covão Mendes		CV	Praia	14.928	-23.499	3
+Acres Green		US	Colorado	39.557	-104.896	3
+Acatlán		MX	Veracruz	19.697	-96.842	3
+Academy Heights		CA	Ontario	48.422	-89.244	3
+Acerno		IT	Campania	40.738	15.057	3
+Acurenam		GQ	Centro Sur	1.032	10.649	3
+Achterveld		NL	Utrecht	52.136	5.497	3
+Acula		MX	Veracruz	18.506	-95.774	3
+Acli		PH	Central Luzon	15.123	120.645	3
+Acqualagna		IT	The Marches	43.626	12.676	3
+Actangao		PH	Cordillera	17.571	120.629	3
+Achada Fazenda		CV	Santa Cruz	15.119	-23.519	2
+Acquaviva Picena		IT	The Marches	42.940	13.822	2
+Acachuén		MX	Michoacán	19.848	-102.092	2
+Acxotla del Río		MX	Tlaxcala	19.324	-98.237	2
+Achada da Água Funda		CV	Praia	14.948	-23.490	2
+Achada Limpo		CV	Praia	14.943	-23.503	2
+Acopinalco del Peñón		MX	Tlaxcala	19.659	-98.163	2
+Accusilian		PH	Cagayan Valley	17.748	121.463	2
+Acton		AU	Australian Capital Territory	-35.278	149.118	2
+Acquanegra sul Chiese		IT	Lombardy	45.164	10.433	2
+Acle		GB	England	52.637	1.548	2
+Achenheim		FR	Grand Est	48.581	7.628	2
+Achichipico		MX	Morelos	18.949	-98.826	2
+Accadia		IT	Apulia	41.158	15.331	2
+Achenkirch		AT	Tyrol	47.527	11.706	2
+Acatepec		MX	Guerrero	17.325	-98.909	2
+Acton		US	Maine	43.534	-70.910	2
+Acerenza		IT	Basilicate	40.794	15.938	2
+Aç-çahrij		MA	Marrakesh-Safi	31.805	-7.146	2
+Achiras		AR	Cordoba	-33.177	-64.994	2
+Acxotla del Monte		MX	Tlaxcala	19.252	-98.168	2
+Acteopan		MX	Puebla	18.764	-98.714	2
+Acoz		BE	Wallonia	50.359	4.533	2
+Áchna		CY	Ammochostos	35.055	33.784	2
+Acton Park		AU	Tasmania	-42.879	147.485	2
+Achada Riba		CV	Santa Catarina	15.092	-23.666	2
+Acatempa		MX	Guerrero	17.643	-99.366	2
+Achiang (1)		LA	Salavan Province	16.283	106.917	2
+Acoyotla		MX	Hidalgo	21.125	-98.777	2
+Acatzingo (Acatzingo de la Piedra)		MX	México	18.924	-99.589	2
+Accettura		IT	Basilicate	40.491	16.158	2
+Acconia		IT	Calabria	38.836	16.265	2
+Acamilpa		MX	Morelos	18.716	-99.157	2
+Acacia Bay		NZ	Waikato Region	-38.703	176.031	2
+Achada Lem		CV	Santa Catarina	15.139	-23.678	2
+Acuamanala		MX	Tlaxcala	19.224	-98.201	2
+Aculco de Espinoza		MX	México	20.100	-99.827	2
+Acquarossa		CH	Ticino	46.455	8.943	2
+Acalpican de Morelos		MX	Michoacán	18.019	-102.340	2
+Achutupo		PA	Guna Yala	9.198	-77.987	2
+Achinós		GR	Central Macedonia	40.921	23.656	2
+Aconchi		MX	Sonora	29.826	-110.225	2
+Achisu		RU	Dagestan	42.652	47.683	2
+Achau		AT	Lower Austria	48.080	16.386	2
+Acuitlapilco		MX	México	18.907	-99.785	2
+Acherítou		CY	Ammochostos	35.100	33.862	2
+Acaxtlahuacán de Albino Zertuche		MX	Puebla	18.017	-98.540	2
+Acontitla		MX	Veracruz	20.682	-97.385	2
+Aceitunas		PR	Moca	18.443	-67.065	2
+Acharbania		BD	Chittagong	20.823	92.312	2
+Acajete		MX	Veracruz	19.586	-97.010	2
+Acuto		IT	Lazio	41.791	13.174	2
+Acapetlahuaya		MX	Guerrero	18.418	-100.072	2
+Ackley		US	Iowa	42.554	-93.053	2
+Acquaro		IT	Calabria	38.557	16.188	2
+Achtrup		DE	Schleswig-Holstein	54.791	9.028	2
+Acquigny		FR	Normandy	49.173	1.177	2
+Acquaviva		SM	Acquaviva	43.946	12.418	2
+Aceguá		UY	Cerro Largo	-31.872	-54.164	2
+Achotal de Moreno		MX	Veracruz	17.737	-95.134	2
+Acsa		HU	Pest County	47.794	19.388	2
+Ackerman		US	Mississippi	33.310	-89.173	1
+Acton		GB	England	52.450	-3.017	1
+Acquafredda		IT	Lombardy	45.307	10.413	1
+Açıkdere		TR	Hatay	36.219	36.260	1
+Achada Monte		CV	São Miguel	15.235	-23.644	1
+Acatempan		MX	Guerrero	18.318	-99.883	1
+Acachapan y Colmena 3ra. Sección		MX	Tabasco	18.049	-92.778	1
+Acquaviva		IT	Tuscany	43.116	11.862	1
+Acahuasco		MX	Hidalgo	20.962	-98.596	1
+Acatla		MX	Veracruz	18.749	-97.218	1
+Acuapa		MX	Hidalgo	21.121	-98.487	1
+Achada Tenda		CV	Tarrafal	15.248	-23.660	1
+Ach’andara		GE	Abkhazia	43.189	40.719	1
+Achères-la-Forêt		FR	Île-de-France	48.355	2.570	1
+Acahuizotla		MX	Guerrero	17.361	-99.468	1
+Acquaformosa		IT	Calabria	39.723	16.091	1
+Acalanes Ridge		US	California	37.905	-122.079	1
+Achêne		BE	Wallonia	50.267	5.045	1
+Acomb		GB	England	54.992	-2.112	1
+Acalco		MX	Guerrero	17.505	-99.166	1
+Acharávi		GR	Ionian Islands	39.794	19.817	1
+Achslach		DE	Bavaria	48.972	12.935	1
+Acazónica		MX	Veracruz	19.213	-96.591	1
+Acuaco		MX	Puebla	19.762	-97.564	1
+Acoxcatlán		MX	Hidalgo	20.974	-98.778	1
+Acriș		RO	Brașov County	45.637	25.992	1
+Achigvara		GE	Abkhazia	42.684	41.637	1
+Achiet-le-Grand		FR	Hauts-de-France	50.131	2.781	1
+Acatepec		MX	Hidalgo	20.953	-98.274	1
+Achada Leitão		CV	São Salvador do Mundo	15.097	-23.618	1
+Achada Fatima		CV	Santa Cruz	15.139	-23.535	1
+Acores		BR	Santa Catarina	-27.781	-48.527	1
+Acachapan y Colmena 2da. Sección (La Arena)		MX	Tabasco	18.047	-92.825	1
+Achada Galego		CV	Santa Catarina	15.093	-23.683	1
+Achen		FR	Grand Est	49.045	7.182	1
+Acuatempa		MX	Hidalgo	21.071	-98.471	1
+Achadinha Pires		CV	Praia	14.929	-23.505	1
+Acy		FR	Hauts-de-France	49.345	3.412	1
+Acalmani		MX	Guerrero	17.088	-99.116	1
+Achterwehr		DE	Schleswig-Holstein	54.313	9.966	1
+Acarmantaş		TR	Adana	37.472	35.918	1
+Acayahualco		MX	Guerrero	18.225	-99.481	1
+Achláda		GR	Crete	35.395	24.992	1
+Achiquihuixtla		MX	Hidalgo	20.982	-98.367	1
+Acostambo		PE	Huancavelica	-12.365	-75.055	1
+Acworth		US	New Hampshire	43.218	-72.292	1
+Acehuche		ES	Extremadura	39.803	-6.634	1
+Achada Tossa		CV	Santa Catarina	15.130	-23.696	1
+Acopampa		PE	Ancash	-9.294	-77.626	1
+Achada Igreja		CV	São Salvador do Mundo	15.080	-23.629	1
+Acedera		ES	Extremadura	39.077	-5.574	1
+Achet		BE	Wallonia	50.333	5.175	1
+Acopinalco		MX	Hidalgo	19.709	-98.533	1
+Acquarica		IT	Apulia	40.306	18.316	1
+Achigca		MX	Guerrero	17.474	-99.234	1
+Achim		DE	Lower Saxony	52.059	10.611	1
+Acatilma		MX	Oaxaca	17.827	-97.810	1
+Acueducto [Fraccionamiento]		MX	Jalisco	19.479	-103.318	1
+Acquaviva Platani		IT	Sicily	37.572	13.702	1
+Achokoa		CI	Lagunes District	5.374	-3.838	1
+Accompong		JM	St. Elizabeth	18.226	-77.754	1
+Acton Trussell		GB	England	52.761	-2.097	1
+Acy-en-Multien		FR	Hauts-de-France	49.104	2.955	1
+Acıpınar		TR	Aksaray	38.527	33.852	1
+Acatitlán		MX	México	18.922	-99.949	1
+Acatitla		MX	Veracruz	20.956	-98.195	1
+Ácsteszér		HU	Komárom-Esztergom	47.405	18.006	1
+Acul Samedi		HT	Nord-Est	19.519	-71.882	1
+Achichipico		MX	Veracruz	18.543	-97.001	1
+Acocomotla		MX	Puebla	19.277	-97.217	1
+Acos		PE	Cuzco Department	-13.951	-71.739	1
+Acuautla		MX	Hidalgo	20.490	-98.034	1
+Acquaviva		IT	Lazio	42.164	12.743	1
+Acalmán		MX	Puebla	20.422	-98.059	1
+Achterberg		NL	Utrecht	51.972	5.588	1
+Acalmani		MX	Guerrero	16.816	-98.506	1
+Acquanegra Cremonese		IT	Lombardy	45.169	9.891	1
+Acultzinapa		MX	Veracruz	18.686	-97.188	1
+Acanoa		MX	Hidalgo	20.798	-98.270	1
+Acco		PE	Ayacucho	-12.929	-74.027	1
+Acayuca		MX	Hidalgo	20.965	-98.780	1
+Acatzácatl		MX	Veracruz	20.111	-97.585	1
+Acebo		ES	Extremadura	40.201	-6.717	1
+Acquavena		IT	Campania	40.084	15.446	1
+Achada Abaixo		CV	Santa Cruz	15.152	-23.562	1
+Acacia Hills		AU	Northern Territory	-12.794	131.125	1
+Acuimantla		MX	Hidalgo	21.036	-98.797	1
+Acobamba		PE	Ancash	-9.144	-77.741	1
+Acquarola		IT	Campania	40.769	14.725	1
+Acatlán de la Cruz		MX	Guerrero	18.395	-99.935	1
+Acqueville		FR	Normandy	49.609	-1.750	1
+Acatipa		MX	Hidalgo	20.917	-98.264	1
+Acciaroli		IT	Campania	40.181	15.027	1
+Acsád		HU	Vas County	47.325	16.733	1
+Achada Laje		CV	Santa Cruz	15.166	-23.576	1
+Acatitla		MX	Veracruz	18.554	-97.122	1
+Acquin-Westbécourt		FR	Hauts-de-France	50.728	2.090	1
+Accomarca		PE	Ayacucho	-13.801	-73.904	1
+Achtmaal		NL	North Brabant	51.454	4.585	1
+Ach Lum Monte Líbano		MX	Chiapas	16.900	-91.627	1
+Aceituna		ES	Extremadura	40.150	-6.333	1
+Acalapa		MX	Puebla	20.315	-98.093	1
+Acuayucan		MX	Veracruz	18.549	-97.112	1
+Acheville		FR	Hauts-de-France	50.384	2.883	1
+Ackermanville		US	Pennsylvania	40.839	-75.219	1
+Achladochóri		GR	Central Macedonia	41.320	23.540	1
+Acuitzeramo		MX	Michoacán	19.994	-101.970	1
+Acquaviva Collecroce		IT	Molise	41.866	14.747	1
+Acquoy		NL	Gelderland	51.879	5.136	1
+Achlum		NL	Friesland	53.149	5.483	1
+Acopalca		PE	Junin	-11.988	-75.102	1
+Achada Gomes		CV	Santa Catarina	15.102	-23.680	1
+Acquasanta Terme		IT	The Marches	42.771	13.414	1
+Acuentla		MX	Guerrero	17.519	-99.249	1
+Accoville		US	West Virginia	37.769	-81.837	1
+Acquavella		IT	Campania	40.209	15.118	1
+Acequia Blanca		MX	Querétaro	20.719	-100.467	1
+Acpitán		PE	Apurímac Department	-13.843	-72.416	1
+Accord		US	New York	41.786	-74.229	1
+Acalocotla		MX	Puebla	19.177	-97.111	1
+Acquaficara		IT	Sicily	38.129	15.207	1
+Acocogta		MX	Puebla	19.873	-97.476	1
+Achery		FR	Hauts-de-France	49.694	3.390	1
+Acton Burnell		GB	England	52.614	-2.695	1
+Ach'Lum Tierra Nueva		MX	Chiapas	17.009	-93.523	1
+Acocro		PE	Ayacucho	-13.219	-74.042	1
+Achichinalco		MX	Puebla	18.486	-96.991	1
+Acatipa		MX	Hidalgo	21.050	-98.575	1
+Achi-Brou		CI	Lagunes District	6.015	-4.452	1
+Achadinha		PT	Azores	37.850	-25.283	1
+Acheux-en-Amiénois		FR	Hauts-de-France	50.073	2.532	1
+Achtelsbach		DE	Rheinland-Pfalz	49.625	7.090	1
+Acq		FR	Hauts-de-France	50.347	2.657	1
+Acatlán del Río		MX	Guerrero	17.930	-99.901	1
+Acheux-en-Vimeu		FR	Hauts-de-France	50.065	1.676	1
+Achille		US	Oklahoma	33.833	-96.387	1
+Acos		PE	Lima region	-11.274	-76.821	1
+Acolihuia		MX	Puebla	19.784	-98.125	1
+Acy-Romance		FR	Grand Est	49.501	4.342	1
+Acmariu		RO	Alba County	45.966	23.363	1
+Achladochóri		GR	Central Macedonia	40.837	22.342	1
+Accomac		US	Virginia	37.720	-75.665	0
+Aczo		PE	Ancash	-9.152	-76.989	0
+Acquaviva d'Isernia		IT	Molise	41.671	14.148	0
+Acas		PE	Ancash	-10.458	-77.327	0
+Aco		PE	Ancash	-10.497	-77.241	0
+Acatlán		MX	Hidalgo	20.146	-98.439	0
+Acquappesa		IT	Calabria	39.496	15.954	0
+Achanizo		PE	Arequipa	-15.805	-73.967	0
+Aco		PE	Ancash	-9.368	-77.565	0
+Aco		PE	Ancash	-8.523	-77.878	0
+Accocunca		PE	Cuzco Department	-14.778	-71.251	0
+Acquafondata		IT	Lazio	41.543	13.953	0
+Accumoli		IT	Lazio	42.695	13.248	0
+Acciano		IT	Abruzzo	42.177	13.718	0
+Achaya		PE	Puno	-15.285	-70.161	0
+Acht		DE	Rheinland-Pfalz	50.367	7.067	0
+Acceglio		IT	Piedmont	44.475	6.991	0
+Accha		PE	Cuzco Department	-13.971	-71.832	0
+Acebedo		ES	Castille and León	43.040	-5.116	0
+Acered		ES	Aragon	41.171	-1.604	0
+Achalla		NG	Anambra	6.335	6.989	0
+Achhām		NP	Sudurpashchim Pradesh	29.050	81.300	0
+Achiote		PA	Colón	9.222	-80.019	0
+Achoma		PE	Arequipa	-15.661	-71.701	0
+Achupallas		EC	Chimborazo Province	-2.283	-78.769	0
+Acklam		GB	England	54.047	-0.804	0
+Acklington		GB	England	55.300	-1.633	0
+Aco		PE	Junin	-11.957	-75.370	0
+Acobamba		PE	Ancash	-8.326	-77.582	0
+Acobamba		PE	Huancavelica	-12.867	-74.567	0
+Acobamba		PE	Junin	-11.353	-75.662	0
+Acobambilla		PE	Huancavelica	-12.664	-75.324	0
+Acochaca		PE	Ancash	-9.115	-77.368	0
+Acomayo		PE	Cuzco Department	-13.917	-71.681	0
+Acomayo		PE	Huánuco Department	-9.801	-76.072	0
+Acopía		PE	Cuzco Department	-14.058	-71.493	0
+Acora		PE	Puno	-15.974	-69.797	0
+Acoria		PE	Huancavelica	-12.643	-74.862	0
+Acosvinchos		PE	Ayacucho	-13.113	-74.100	0
+Acraquia		PE	Huancavelica	-12.407	-74.901	0
+Acrelândia		BR	Acre	-10.074	-67.055	0
+Acâş		RO	Satu Mare County	47.533	22.783	0

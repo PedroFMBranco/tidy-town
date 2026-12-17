@@ -1,0 +1,56 @@
+Peshawar	pshawr	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Pskov		RU	Pskov Oblast	57.819	28.332	211
+Pskov	Pscovia	RU	Pskov Oblast	57.819	28.332	211
+Pskov	Pskof	RU	Pskov Oblast	57.819	28.332	211
+Pskov	Pskou	RU	Pskov Oblast	57.819	28.332	211
+Pskov	Pskov osh	RU	Pskov Oblast	57.819	28.332	211
+Pskov	Pskovas	RU	Pskov Oblast	57.819	28.332	211
+Pskov	Pskovo	RU	Pskov Oblast	57.819	28.332	211
+Pskov	Pskow	RU	Pskov Oblast	57.819	28.332	211
+Pskov	Pszkov	RU	Pskov Oblast	57.819	28.332	211
+Pskov	pskwf	RU	Pskov Oblast	57.819	28.332	211
+Pskov	psqwb	RU	Pskov Oblast	57.819	28.332	211
+Pasadena	psdynh	US	California	34.148	-118.145	142
+Pishin	pshy	PK	Balochistan	30.582	66.994	108
+Pasrur	psrwr	PK	Punjab	32.263	74.663	103
+Psie Pole		PL	Lower Silesia	51.146	17.035	96
+Przemyśl	Psemisla	PL	Subcarpathia	49.785	22.767	67
+Przemyśl	Pshemishul	PL	Subcarpathia	49.785	22.767	67
+Przemyśl	Pshemisl	PL	Subcarpathia	49.785	22.767	67
+Przemyśl	Pshemys'l'	PL	Subcarpathia	49.785	22.767	67
+Przemyśl	Pshemysl'	PL	Subcarpathia	49.785	22.767	67
+Przemyśl	psmysl	PL	Subcarpathia	49.785	22.767	67
+Passau	psaw	DE	Bavaria	48.566	13.431	51
+Psie Pole Zawidawie		PL	Lower Silesia	51.148	17.114	30
+Pszczyna		PL	Silesia	49.980	18.954	25
+Pszów		PL	Silesia	50.040	18.395	14
+Psebay		RU	Krasnodar Krai	44.123	40.811	11
+Psychikó		GR	Attica	38.013	23.772	10
+Psedakh		RU	Ingushetiya Republic	43.467	44.569	7
+Psygansu		RU	Kabardino-Balkariya Republic	43.413	43.791	7
+Psyzh		RU	Karachayevo-Cherkesiya Republic	44.233	42.018	7
+Psachná		GR	Central Greece	38.579	23.643	6
+Psie Pole Południe-Kiełczów		PL	Lower Silesia	51.148	17.127	5
+Pshekhskaya		RU	Krasnodar Krai	44.696	39.797	5
+Psáry		CZ	Central Bohemia	49.936	14.513	4
+Pszczółki		PL	Pomerania	54.173	18.698	4
+Pshada		RU	Krasnodar Krai	44.471	38.403	3
+Psary		PL	Silesia	50.380	19.115	3
+Pshatavan		AM	Armavir	40.039	44.067	2
+Pszczew		PL	Lubusz	52.477	15.782	2
+Psimolofou		CY	Nicosia	35.062	33.263	2
+Pskhu		GE	Abkhazia	43.393	40.815	2
+Psary		PL	Lesser Poland	50.172	19.530	1
+Psary		PL	Silesia	50.615	18.970	1
+Psevdás		CY	Larnaka	34.945	33.461	1
+Pstruží		CZ	Moravian-Silesian Region	49.565	18.348	1
+Psary		PL	Lower Silesia	51.187	17.032	1
+Pshenichnoye		UA	Crimea	45.646	34.838	1
+Psychikó		GR	Central Macedonia	41.004	23.630	1
+Psary		PL	Greater Poland	51.657	18.012	1
+Psathópyrgos		GR	West Greece	38.328	21.874	1
+Pšov		CZ	Carlsbad Region	50.052	13.171	1
+Psie Pole Północ		PL	Lower Silesia	51.153	17.109	1
+Psary		PL	Świętokrzyskie	50.730	19.824	1
+Psary		PL	Mazovia	52.714	21.191	1
+Psará		GR	North Aegean	38.541	25.563	0

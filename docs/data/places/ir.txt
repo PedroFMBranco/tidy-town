@@ -1,0 +1,300 @@
+Rio de Janeiro	iriyo ti ceniro	BR	Rio de Janeiro	-22.906	-43.182	6748
+Rawalpindi	iravalpinti	PK	Punjab	33.597	73.048	3358
+Erbil	Irbil	IQ	Erbil	36.191	44.009	1613
+Yerevan	Iravan	AM	Yerevan	40.178	44.513	1145
+Yerevan	İrəvan	AM	Yerevan	40.178	44.513	1145
+Ilorin	irorin	NG	Kwara State	8.497	4.542	1080
+Prayagraj	irahabado	IN	Uttar Pradesh	25.445	81.843	1073
+Jerusalem	Ir David	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Ir Ha-Qdoosha	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Ir Ha-Qodesh	IL	Jerusalem	31.769	35.216	972
+Agadir	Irhir	MA	Souss-Massa	30.420	-9.598	698
+Irkutsk		RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	Ircutia	RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	Irkoetsk	RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	Irkotsk	RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	Irkoutsk	RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	Irkuck	RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	Irkutk	RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	Irkuts'k	RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	Irkutsc	RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	Irkutska	RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	Irkutskaj	RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	Irkutskas	RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	Irkutszk	RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	irakutasaka	RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	irakutaska	RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	irakutska	RU	Irkutsk Oblast	52.296	104.291	624
+Irkutsk	irukutsuku	RU	Irkutsk Oblast	52.296	104.291	624
+Irbid		JO	Irbid	32.556	35.850	569
+Irbid	Irbidas	JO	Irbid	32.556	35.850	569
+Irbid	Irbido	JO	Irbid	32.556	35.850	569
+Irbid	irubido	JO	Irbid	32.556	35.850	569
+Erode	Irodu	IN	Tamil Nadu	11.343	77.727	522
+Erode	iread	IN	Tamil Nadu	11.343	77.727	522
+Erode	iroda	IN	Tamil Nadu	11.343	77.727	522
+Erode	irodou	IN	Tamil Nadu	11.343	77.727	522
+Erode	irotu	IN	Tamil Nadu	11.343	77.727	522
+Arāk	'Iraq	IR	Markazi	34.095	49.698	504
+Irapuato		MX	Guanajuato	20.671	-101.356	381
+Irapuato	Irapuatas	MX	Guanajuato	20.671	-101.356	381
+Irapuato	Iraputa	MX	Guanajuato	20.671	-101.356	381
+Iligan	irigan	PH	Northern Mindanao	8.229	124.243	343
+Iksan	Iri	KR	Jeollabuk-do	35.944	126.954	307
+Irvine		US	California	33.669	-117.823	257
+Irvine	Irvajn	US	California	33.669	-117.823	257
+Irvine	Irvinas	US	California	33.669	-117.823	257
+Irving		US	Texas	32.814	-96.949	237
+Irving	Irvin'nk	US	Texas	32.814	-96.949	237
+Irving	Irving i Texas	US	Texas	32.814	-96.949	237
+Irving	Irvinga	US	Texas	32.814	-96.949	237
+Irving	Irvingas	US	Texas	32.814	-96.949	237
+Irving	iravinga	US	Texas	32.814	-96.949	237
+Fremont	Irvington	US	California	37.548	-121.989	232
+Pamplona	Iruinea	ES	Navarre	42.817	-1.643	208
+Pamplona	Iruna	ES	Navarre	42.817	-1.643	208
+Pamplona	Irunea	ES	Navarre	42.817	-1.643	208
+Pamplona	iruniya	ES	Navarre	42.817	-1.643	208
+Iringa		TZ	Iringa	-7.767	35.700	202
+Iringa	Irin'nka	TZ	Iringa	-7.767	35.700	202
+Ilhéus	iryeusu	BR	Bahia	-14.799	-39.032	189
+Ilford	irufodo	GB	England	51.558	0.073	168
+Sayama	Irumagawa	JP	Saitama	35.853	139.412	161
+Iruma		JP	Saitama	35.818	139.368	147
+Iruma	Iruma-chhi	JP	Saitama	35.818	139.368	147
+Irewe		NG	Lagos	6.417	3.141	139
+Irewe	Ir'jue	NG	Lagos	6.417	3.141	139
+Irákleion		GR	Crete	35.328	25.143	137
+Irákleion	Iraclio	GR	Crete	35.328	25.143	137
+Irákleion	Iraclion	GR	Crete	35.328	25.143	137
+Irákleion	Irakleio Kritis	GR	Crete	35.328	25.143	137
+Irákleion	Iraklija	GR	Crete	35.328	25.143	137
+Irákleion	Iraklio	GR	Crete	35.328	25.143	137
+Irákleion	Iraklion	GR	Crete	35.328	25.143	137
+Irákleion	irakurion	GR	Crete	35.328	25.143	137
+Iranshahr		IR	Sistan and Baluchestan	27.202	60.685	131
+Iranshahr	Iranshekhr	IR	Sistan and Baluchestan	27.202	60.685	131
+Salerno	Irna	IT	Campania	40.675	14.793	126
+Iriga City		PH	Bicol Region	13.432	123.412	115
+Hwasŏng	Irhyang-dong	KP	North Hamgyong	41.256	129.493	100
+Erie	Iri	US	Pennsylvania	42.129	-80.085	99
+Grahamstown	IRhini	ZA	Eastern Cape	-33.304	26.533	92
+Yirga ‘Alem	Irgalem	ET	Sidama Region	6.750	38.417	82
+Inowrocław	Irownoclaw	PL	Kujawsko-Pomorskie	52.799	18.264	78
+Ratnagiri	irattinakiri	IN	Maharashtra	16.992	73.310	76
+Irecê		BR	Bahia	-11.304	-41.856	75
+Ilidža	irija	BA	Federation of B&H	43.831	18.307	71
+Ramanathapuram	iramanatapuram	IN	Tamil Nadu	9.372	78.831	65
+Irpin		UA	Kyiv Oblast	50.522	30.240	65
+Irpin	Irpen	UA	Kyiv Oblast	50.522	30.240	65
+Irpin	Irpien	UA	Kyiv Oblast	50.522	30.240	65
+Irpin	Irpina	UA	Kyiv Oblast	50.522	30.240	65
+Irpin	Irpinj	UA	Kyiv Oblast	50.522	30.240	65
+Irpin	Irpiny	UA	Kyiv Oblast	50.522	30.240	65
+Irpin	irupin	UA	Kyiv Oblast	50.522	30.240	65
+Irun		ES	Basque Country	43.339	-1.789	62
+Irun	Irun-Uranzu	ES	Basque Country	43.339	-1.789	62
+Irvington		US	New Jersey	40.732	-74.235	61
+Irati		BR	Paraná	-25.467	-50.651	59
+Irati	Iraty	BR	Paraná	-25.467	-50.651	59
+Irving Park		US	Illinois	41.953	-87.736	57
+Irondequoit		US	New York	43.213	-77.580	52
+Irondequoit	Irondikvojt	US	New York	43.213	-77.580	52
+Aarsâl	`Irsal	LB	Baalbek-Hermel Governorate	34.179	36.421	50
+Irákleio		GR	Attica	38.053	23.765	50
+Iranduba		BR	Amazonas	-3.285	-60.186	49
+Iriba		TD	Wadi Fira	15.117	22.250	48
+‘Irbīn		SY	Rif-dimashq	33.537	36.366	42
+‘Irqah		SA	Riyadh Region	24.680	46.611	42
+Irbit		RU	Sverdlovsk Oblast	57.669	63.071	42
+Irvine		GB	Scotland	55.619	-4.655	34
+Iramallūr		IN	Kerala	10.062	76.572	34
+Irituia		BR	Pará	-1.771	-47.438	33
+Irimbiliyam		IN	Kerala	10.862	76.092	31
+Irinjālakuda		IN	Kerala	10.342	76.211	29
+Irará		BR	Bahia	-12.050	-38.767	28
+Iradan		KG	Batken	40.267	72.100	26
+Iringal		IN	Kerala	11.559	75.617	26
+Irugūr		IN	Tamil Nadu	11.018	77.063	26
+Irauçuba		BR	Ceará	-3.746	-39.783	24
+Iraquara		BR	Bahia	-12.249	-41.619	24
+Iroopara		IN	Kerala	8.607	76.915	23
+Iracemápolis		BR	São Paulo	-22.581	-47.519	22
+Iriona		HN	Colón Department	15.968	-85.093	21
+Irosin		PH	Bicol Region	12.700	124.032	21
+Iryango		UG	Western Region	-0.967	30.600	20
+Irlam		GB	England	53.443	-2.423	19
+Irivēri		IN	Kerala	11.856	75.474	17
+Iracema		BR	Ceará	-5.812	-38.306	14
+Irikkūr		IN	Kerala	11.987	75.550	14
+Irupi		BR	Espírito Santo	-20.345	-41.641	14
+Irondale		US	Alabama	33.538	-86.707	12
+Iringappuram		IN	Kerala	10.610	76.052	12
+Irmo		US	South Carolina	34.086	-81.183	12
+Ironton		US	Ohio	38.537	-82.683	11
+Irineópolis		BR	Santa Catarina	-26.239	-50.800	10
+Irino		JP	Kochi	33.017	133.000	10
+Irani		BR	Santa Catarina	-27.025	-51.902	10
+Iretama		BR	Paraná	-24.424	-52.106	10
+Iracema		BR	Roraima	2.182	-61.041	10
+Irmino		UA	Luhansk	48.599	38.588	9
+Irtyshsk		KZ	Pavlodar Region	53.334	75.458	9
+Irshava		UA	Zakarpattia	48.312	23.041	9
+Irigny		FR	Auvergne-Rhône-Alpes	45.673	4.822	9
+Irvine Health and Science Complex		US	California	33.658	-117.765	9
+Iramaia		BR	Bahia	-13.286	-40.951	8
+Irymple		AU	Victoria	-34.235	142.171	8
+Irongmara		IN	Assam	24.689	92.742	8
+Iron Mountain		US	Michigan	45.820	-88.066	8
+Irthlingborough		GB	England	52.327	-0.611	8
+Iraí		BR	Rio Grande do Sul	-27.194	-53.251	7
+Irondale		US	Georgia	33.481	-84.359	7
+Iraí de Minas		BR	Minas Gerais	-18.984	-47.461	7
+Irapuru		BR	São Paulo	-21.571	-51.345	7
+Irapuã		BR	São Paulo	-21.279	-49.409	7
+Irvington		US	New York	41.039	-73.868	7
+Irshansk		UA	Zhytomyr Oblast	50.753	28.721	6
+Ironwood		CA	British Columbia	49.126	-123.095	6
+Iriya		JP	Tokyo	35.721	139.787	6
+Irajuba		BR	Bahia	-13.251	-40.084	6
+Irobo		CI	Lagunes District	5.294	-4.796	6
+Irámuco		MX	Guanajuato	19.962	-100.924	6
+Ira		CI	Lagunes District	5.354	-4.659	6
+Irbā		IN	Jharkhand	23.455	85.440	5
+Ironwood		US	Michigan	46.455	-90.171	5
+Irsina		IT	Basilicate	40.750	16.238	5
+Irig		RS	Vojvodina	45.052	19.844	5
+Irbeyskoye		RU	Krasnoyarsk Krai	55.650	95.462	5
+Iroquois Point		US	Hawaii	21.328	-157.983	5
+Irvington		US	Maryland	39.283	-76.686	5
+Irtyshskiy		RU	Tyumen Oblast	58.333	68.133	4
+Irchester		GB	England	52.281	-0.645	4
+Iroquois Falls		CA	Ontario	48.767	-80.683	4
+Irahuan		PH	Mimaropa	9.808	118.692	4
+Irgakly		RU	Stavropol Kray	44.361	44.756	4
+Iraceminha		BR	Santa Catarina	-26.823	-53.274	4
+Iraga		PH	Cagayan Valley	17.701	121.655	4
+Irirum		PH	Mimaropa	12.616	120.931	4
+Iriéfla		CI	Sassandra-Marahoue	7.686	-5.850	4
+Irwin		US	Pennsylvania	40.325	-79.701	4
+Irákleia		GR	Central Macedonia	41.182	23.282	4
+Iratéké		CI	Bas-Sassandra District	4.708	-7.259	3
+Irtyshskiy		RU	Omsk Oblast	54.814	73.587	3
+Irschenberg		DE	Bavaria	47.833	11.917	3
+Irkliyevskaya		RU	Krasnodar Krai	45.856	39.654	3
+Irimbo		MX	Michoacán	19.700	-100.479	3
+Irpa Irpa		BO	Cochabamba	-17.717	-66.267	3
+Iron River		US	Michigan	46.093	-88.642	3
+Irho La		CI	Abidjan Autonomous District	5.456	-3.848	3
+Irsta		SE	Västmanland	59.600	16.700	3
+Iraray		PH	Mimaropa	8.994	118.051	3
+Iregszemcse		HU	Tolna County	46.693	18.186	3
+Iraya		PH	Bicol Region	13.250	123.517	3
+Irsta		SE	Uppsala	59.700	16.933	3
+Irxleben		DE	Saxony-Anhalt	52.167	11.481	2
+Irabin de Baixo		TL	Viqueque	-8.749	126.697	2
+Irvine		US	Kentucky	37.701	-83.974	2
+Irogogoua		CI	Sassandra-Marahoue	6.412	-6.576	2
+Irsch		DE	Rheinland-Pfalz	49.726	6.698	2
+Iracema do Oeste		BR	Paraná	-24.428	-53.355	2
+Irganay		RU	Dagestan	42.647	46.912	2
+Iratoşu		RO	Arad County	46.317	21.200	2
+Irgoli		IT	Sardinia	40.410	9.631	2
+Irchwitz		DE	Thuringia	50.646	12.218	2
+Iribafla		CI	Sassandra-Marahoue	6.730	-6.118	2
+Irzniq		XK	Gjakova	42.520	20.347	2
+Irasan		PH	Zamboanga Peninsula	8.526	123.206	2
+Ira		US	New York	43.221	-76.556	2
+Irati		BR	Santa Catarina	-26.656	-52.892	2
+Īrānābād		IR	Ardabil Province	39.584	47.959	2
+Irindékoro		CI	Savanes District	9.463	-4.625	2
+Iruya		AR	Salta	-22.792	-65.217	2
+Irkliiv		UA	Cherkasy	49.519	32.334	2
+Īrīn		IR	Tehran	35.578	51.214	2
+Irapeo		MX	Michoacán	19.692	-101.057	2
+Irrigon		US	Oregon	45.896	-119.491	2
+Irvinestown		GB	Northern Ireland	54.467	-7.633	2
+Irolo		MX	Hidalgo	19.735	-98.598	2
+Ironbridge		GB	England	52.628	-2.485	2
+Irsch		DE	Rheinland-Pfalz	49.605	6.595	2
+Iracoubo		GF	Guyane	5.480	-53.205	2
+Irodouër		FR	Brittany	48.249	-1.950	2
+Iralaya		HN	Gracias a Dios Department	15.000	-83.233	2
+Irwindale		US	California	34.107	-117.935	1
+Irsha		RU	Krasnoyarsk Krai	55.927	94.800	1
+Īraj		IR	North Khorasan	37.124	57.406	1
+Irwin		US	South Carolina	34.694	-80.822	1
+Ironton		US	Missouri	37.597	-90.627	1
+Irsee		DE	Bavaria	47.908	10.572	1
+Irianikro		CI	Lacs District	6.851	-4.807	1
+Irrel		DE	Rheinland-Pfalz	49.845	6.457	1
+Iraan		US	Texas	30.914	-101.898	1
+Iráklion		GR	Central Macedonia	40.757	23.036	1
+Irishtown-Summerside		CA	Newfoundland and Labrador	48.983	-57.982	1
+Irrsdorf		AT	Salzburg	47.967	13.283	1
+Irricana		CA	Alberta	51.324	-113.605	1
+Irvington		US	Kentucky	37.880	-86.284	1
+Irlbach		DE	Bavaria	48.841	12.751	1
+Irchonwelz		BE	Wallonia	50.621	3.751	1
+Irura		ES	Basque Country	43.167	-2.067	1
+Irchenrieth		DE	Bavaria	49.623	12.225	1
+Irești		RO	Vrancea	45.930	26.944	1
+Irmstett		FR	Grand Est	48.588	7.478	1
+Ironbark		AU	Victoria	-36.755	144.264	1
+Irvillac		FR	Brittany	48.370	-4.213	1
+Irassuénou		CI	Vallée du Bandama District	7.715	-5.309	1
+Iratzio		MX	Michoacán	19.646	-101.412	1
+Irmaksırtı		TR	Samsun	41.229	36.592	1
+Irishtown		CA	New Brunswick	46.188	-64.792	1
+Iradougou		CI	Denguélé District	9.704	-7.796	1
+Irdning		AT	Styria	47.505	14.102	1
+Iron Ridge		US	Wisconsin	43.400	-88.533	1
+Irenental		AT	Lower Austria	48.205	16.098	1
+Iraío		GR	North Aegean	37.665	26.881	1
+Irind		AM	Aragatsotn	40.389	43.973	1
+Irmtraut		DE	Rheinland-Pfalz	50.550	8.067	1
+Irurita		ES	Navarre	43.131	-1.548	1
+Irissarry		FR	New Aquitaine	43.257	-1.233	1
+Īrafshān		IR	Sistan and Baluchestan	26.687	61.932	1
+Irdyn		UA	Cherkasy	49.375	31.692	1
+Iron River		US	Wisconsin	46.564	-91.408	1
+‘Irāq Būrīn		PS	West Bank	32.201	35.242	1
+Iron Station		US	North Carolina	35.442	-81.156	1
+Irndorf		DE	Baden-Wurttemberg	48.067	8.967	1
+Irmenach		DE	Rheinland-Pfalz	49.924	7.189	1
+Iron Mountain Lake		US	Missouri	37.693	-90.623	1
+Iroutou		CI	Bas-Sassandra District	4.677	-7.519	1
+Īrāj		IR	Isfahan	33.458	54.869	1
+Iribasso		CI	Savanes District	10.608	-6.339	1
+Irvington		US	Illinois	38.439	-89.163	1
+Irvona		US	Pennsylvania	40.775	-78.553	1
+Ireton		US	Iowa	42.975	-96.318	1
+Irade		UA	Crimea	45.549	34.222	1
+Ironbark		AU	Queensland	-27.556	152.672	1
+Irina		RO	Satu Mare County	47.553	22.403	1
+Irządze		PL	Silesia	50.627	19.685	1
+Irwinton		US	Georgia	32.811	-83.173	1
+Ironton		US	Minnesota	46.477	-93.978	1
+Iraté		CI	Bas-Sassandra District	4.757	-7.562	1
+Irnfritz		AT	Lower Austria	48.741	15.556	1
+Iraguato		MX	Sinaloa	24.625	-107.665	1
+Iragna		CH	Ticino	46.326	8.967	1
+Iron Acton		GB	England	51.549	-2.461	1
+Ironbank		AU	South Australia	-35.050	138.683	1
+Irschen		AT	Carinthia	46.757	13.025	0
+Iray		PE	Arequipa	-15.854	-72.630	0
+Irrhausen		DE	Rheinland-Pfalz	50.067	6.200	0
+Irañeta		ES	Navarre	42.923	-1.946	0
+Irma		IT	Lombardy	45.771	10.285	0
+Irueste		ES	Castille-La Mancha	40.612	-2.891	0
+Iruelos		ES	Castille and León	41.141	-6.328	0
+Iragbiji		NG	Osun State	7.904	4.687	0
+Irapa		VE	Sucre	10.570	-62.582	0
+Irarututiga		ID	West Papua	-2.537	133.442	0
+Iresa-Adu		NG	Oyo State	8.087	4.393	0
+Irig		RS	Vojvodina	45.101	19.858	0
+Irixoa		ES	Galicia	43.285	-8.059	0
+Irongganan		ID	East Java	-8.051	111.871	0
+Irrua		NG	Edo State	6.736	6.220	0
+Irurtzun		ES	Navarre	42.917	-1.833	0
+‘Irjān		JO	Ajloun	32.394	35.733	0

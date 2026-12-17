@@ -1,0 +1,1548 @@
+Kinshasa	jin sha sa	CD	Kinshasa	-4.328	15.314	16000
+Kinshasa	jin xia sha	CD	Kinshasa	-4.328	15.314	16000
+Xi’an	jiyana	CN	Shaanxi	34.258	108.929	12953
+Jinan		CN	Shandong	36.668	116.997	8353
+Jinan	Jinan Shi	CN	Shandong	36.668	116.997	8353
+Jinan	ji nan	CN	Shandong	36.668	116.997	8353
+Jinan	ji nan shi	CN	Shandong	36.668	116.997	8353
+Jinan	jinan si	CN	Shandong	36.668	116.997	8353
+Jinan	jinana	CN	Shandong	36.668	116.997	8353
+Jinan	jinani	CN	Shandong	36.668	116.997	8353
+Jeddah	Jida	SA	Mecca Region	21.490	39.186	4697
+Jeddah	Jidda	SA	Mecca Region	21.490	39.186	4697
+Jeddah	Jiddah	SA	Mecca Region	21.490	39.186	4697
+Jeddah	Jidde	SA	Mecca Region	21.490	39.186	4697
+Jeddah	ji da	SA	Mecca Region	21.490	39.186	4697
+Jeddah	jitta	SA	Mecca Region	21.490	39.186	4697
+Chennai	jin nai	IN	Tamil Nadu	13.088	80.278	4681
+Kolkata	jia er ge da	IN	West Bengal	22.563	88.363	4631
+Kolkata	jia li ji da	IN	West Bengal	22.563	88.363	4631
+Chattogram	ji da gang	BD	Chittagong	22.338	91.832	3920
+Chattogram	ji da gang shi	BD	Chittagong	22.338	91.832	3920
+Kyiv	ji fu	UA	Kyiv City	50.455	30.524	2952
+Yinchuan	Jin-cchuan	CN	Ningxia	38.468	106.273	2859
+Yinchuan	Jinchuan	CN	Ningxia	38.468	106.273	2859
+Yinchuan	Jincuan	CN	Ningxia	38.468	106.273	2859
+Quito	ji duo	EC	Pichincha	-0.230	-78.525	2782
+Xining	jinim	CN	Qinghai	36.626	101.757	2468
+Kowloon	jiu long	HK		22.317	114.183	2232
+Gaziantep	jia ji an tai pu	TR	Gaziantep	37.059	37.383	2222
+Jieyang		CN	Guangdong	23.542	116.366	1899
+Jieyang	jie yang	CN	Guangdong	23.542	116.366	1899
+Jieyang	jie yang shi	CN	Guangdong	23.542	116.366	1899
+Jieyang	jieyang si	CN	Guangdong	23.542	116.366	1899
+Jilin		CN	Jilin	43.847	126.561	1896
+Jilin	Jilin Ceety	CN	Jilin	43.847	126.561	1896
+Jilin	Jilin City	CN	Jilin	43.847	126.561	1896
+Jilin	Jilin Hiria	CN	Jilin	43.847	126.561	1896
+Jilin	Jilin Shi	CN	Jilin	43.847	126.561	1896
+Jilin	Jilin i Jilin	CN	Jilin	43.847	126.561	1896
+Jilin	Jilinstad	CN	Jilin	43.847	126.561	1896
+Jilin	ji lin	CN	Jilin	43.847	126.561	1896
+Jilin	ji lin shi	CN	Jilin	43.847	126.561	1896
+Jilin	jilin si	CN	Jilin	43.847	126.561	1896
+Jilin	jilina	CN	Jilin	43.847	126.561	1896
+Jiading		CN	Shanghai	31.386	121.245	1886
+Jiading	Jiadingzhen	CN	Shanghai	31.386	121.245	1886
+Jiading	Jiadingzhen Jiedao	CN	Shanghai	31.386	121.245	1886
+Jiading	jia ding	CN	Shanghai	31.386	121.245	1886
+Jiading	jia ding zhen	CN	Shanghai	31.386	121.245	1886
+Jiading	jia ding zhen jie dao	CN	Shanghai	31.386	121.245	1886
+Palembang	jiu gang	ID	South Sumatra	-2.917	104.746	1801
+Jiangmen		CN	Guangdong	22.583	113.083	1795
+Jiangmen	jiang men	CN	Guangdong	22.583	113.083	1795
+Jiangmen	jiang men shi	CN	Guangdong	22.583	113.083	1795
+Jiangyin		CN	Jiangsu	31.911	120.263	1780
+Jiangyin	Jiangyin Shi	CN	Jiangsu	31.911	120.263	1780
+Jiangyin	jiang yin shi	CN	Jiangsu	31.911	120.263	1780
+Caloocan	jia luo kan	PH	National Capital Region	14.650	120.968	1713
+Kisangani	ji sang jia ni	CD	Tshopo	0.515	25.191	1602
+Phnom Penh	jin bian	KH	Phnom Penh	11.562	104.916	1574
+Jinzhou		CN	Liaoning	41.108	121.142	1524
+Jinzhou	Jintsjou	CN	Liaoning	41.108	121.142	1524
+Jinzhou	jin zhou	CN	Liaoning	41.108	121.142	1524
+Jinzhou	jin zhou shi	CN	Liaoning	41.108	121.142	1524
+Jinzhou	jinjeou si	CN	Liaoning	41.108	121.142	1524
+Jinhua		CN	Zhejiang	29.107	119.644	1464
+Jinhua	Jinhua Shi	CN	Zhejiang	29.107	119.644	1464
+Jinhua	jin hua	CN	Zhejiang	29.107	119.644	1464
+Jinhua	jin hua shi	CN	Zhejiang	29.107	119.644	1464
+Jinhua	jin hua xian	CN	Zhejiang	29.107	119.644	1464
+Jinhua	jinhwa si	CN	Zhejiang	29.107	119.644	1464
+Kyoto	jing dou	JP	Kyoto	35.021	135.754	1464
+Kyoto	jing dou shi	JP	Kyoto	35.021	135.754	1464
+Kuala Lumpur	ji long po	MY	Kuala Lumpur	3.141	101.687	1454
+Kathmandu	jia de man dou	NP	Bagmati Province	27.702	85.321	1442
+Jinjiang		CN	Fujian	24.820	118.574	1416
+Jinjiang	Jinjiang Shi	CN	Fujian	24.820	118.574	1416
+Jinjiang	jin jiang	CN	Fujian	24.820	118.574	1416
+Jinjiang	jin jiang shi	CN	Fujian	24.820	118.574	1416
+Jinjiang	jinjang si	CN	Fujian	24.820	118.574	1416
+Yichang	Jicang	CN	Hubei	30.714	111.285	1350
+Yichang	Jichang	CN	Hubei	30.714	111.285	1350
+Jamshedpur	jia mu xie de bu er	IN	Jharkhand	22.803	86.185	1339
+Yangjiang	Jiangcheng	CN	Guangdong	21.856	111.963	1293
+Xuchang	Jiangguanchi	CN	Henan	34.032	113.863	1266
+Xuchang	jiang guan chi	CN	Henan	34.032	113.863	1266
+Jining		CN	Shandong	35.405	116.581	1241
+Jining	ji ning	CN	Shandong	35.405	116.581	1241
+Jining	ji ning shi	CN	Shandong	35.405	116.581	1241
+Jining	jining si	CN	Shandong	35.405	116.581	1241
+Jinzhong		CN	Shanxi	37.684	112.755	1227
+Jinzhong	jin zhong shi	CN	Shanxi	37.684	112.755	1227
+Ghāziābād	jia ji a ba de	IN	Uttar Pradesh	28.665	77.439	1199
+Jiaxing		CN	Zhejiang	30.752	120.750	1180
+Jiaxing	jia xing	CN	Zhejiang	30.752	120.750	1180
+Jiaxing	jia xing shi	CN	Zhejiang	30.752	120.750	1180
+Jiujiang		CN	Jiangxi	29.705	116.002	1164
+Jiujiang	jiu jiang	CN	Jiangxi	29.705	116.002	1164
+Jiujiang	jiu jiang shi	CN	Jiangxi	29.705	116.002	1164
+Kigali	ji jia li	RW	Kigali	-1.950	30.059	1133
+Zhuzhou	Jianning	CN	Hunan	27.833	113.150	1130
+Jodhpur	jiao te bu er	IN	Rajasthan	26.268	73.006	1056
+Jingzhou		CN	Hubei	30.350	112.190	1052
+Jingzhou	Jiangling	CN	Hubei	30.350	112.190	1052
+Jingzhou	Jingtsjou	CN	Hubei	30.350	112.190	1052
+Jingzhou	jing zhou	CN	Hubei	30.350	112.190	1052
+Jingzhou	jing zhou shi	CN	Hubei	30.350	112.190	1052
+Jingzhou	jingjeou si	CN	Hubei	30.350	112.190	1052
+Kirkuk	ji er ku ke	IQ	Kirkuk	35.468	44.392	1031
+Jacksonville	jie ke xun wei er	US	Florida	30.332	-81.656	1010
+Chiba	jiba si	JP	Chiba	35.600	140.117	980
+Cebu City	Jiji la Cebu	PH	Central Visayas	10.317	123.891	965
+Kingston	jing si dui	JM	Kingston	17.997	-76.794	938
+Jing’an		CN	Shanghai	31.220	121.416	936
+Qiqihar	Jijihaer	CN	Heilongjiang	47.339	123.962	882
+Jiaozuo		CN	Henan	35.239	113.239	865
+Jiaozuo	jiao zuo	CN	Henan	35.239	113.239	865
+Jiaozuo	jiao zuo shi	CN	Henan	35.239	113.239	865
+Yibin	Jibin	CN	Sichuan	28.759	104.640	836
+San Francisco	jiu jin shan	US	California	37.775	-122.419	828
+Sakai	jie	JP	Osaka	34.582	135.467	826
+Sakai	jie shi	JP	Osaka	34.582	135.467	826
+Jiaojiang		CN	Zhejiang	28.698	121.473	826
+Jiaojiang	Jiaojiangcun	CN	Zhejiang	28.698	121.473	826
+Jiaojiang	jiao jiang cun	CN	Zhejiang	28.698	121.473	826
+Jinshan		CN	Shanghai	30.836	121.294	823
+Jinshan	jin shan	CN	Shanghai	30.836	121.294	823
+Jinshan	jin shan qu	CN	Shanghai	30.836	121.294	823
+Edogawe	jiang hu chuan qu	JP	Tokyo	35.692	139.873	698
+Shizuoka	jing gang	JP	Shizuoka	34.983	138.383	693
+Shizuoka	jing gang shi	JP	Shizuoka	34.983	138.383	693
+Cotonou	ji da nu	BJ	Littoral	6.365	2.418	679
+Kitwe	ji te wei	ZM	Copperbelt	-12.802	28.213	666
+Rizhao	Jit-chiau-chhi	CN	Shandong	35.414	119.529	662
+Mingguang	Jiashan	CN	Anhui	32.780	117.964	645
+Jeonju	ji'onaju	KR	Jeollabuk-do	35.825	127.148	638
+Chisinau	ji xi ne wu	MD	Chișinău Municipality	47.009	28.859	636
+Jingmen		CN	Hubei	31.034	112.205	633
+Jingmen	jing men	CN	Hubei	31.034	112.205	633
+Jingmen	jing men shi	CN	Hubei	31.034	112.205	633
+Jingmen	jingmeon si	CN	Hubei	31.034	112.205	633
+Djibouti	Jiboti	DJ	Djibouti	11.589	43.145	627
+Djibouti	Jibouti	DJ	Djibouti	11.589	43.145	627
+Djibouti	Jibuti	DJ	Djibouti	11.589	43.145	627
+Djibouti	ji bu de shi	DJ	Djibouti	11.589	43.145	627
+Djibouti	ji bu ti cheng	DJ	Djibouti	11.589	43.145	627
+Djibouti	jibuchi shi	DJ	Djibouti	11.589	43.145	627
+Jiaozhou		CN	Shandong	36.284	120.003	619
+Jiaozhou	Jiaocheng	CN	Shandong	36.284	120.003	619
+Jiaozhou	Jiaoxian	CN	Shandong	36.284	120.003	619
+Jiamusi		CN	Heilongjiang	46.797	130.311	550
+Jiamusi	Jiamusi Shi	CN	Heilongjiang	46.797	130.311	550
+Jiamusi	jia mu si	CN	Heilongjiang	46.797	130.311	550
+Jiamusi	jia mu si shi	CN	Heilongjiang	46.797	130.311	550
+Kotō	jiang dong qu	JP	Kumamoto	32.779	130.745	544
+Ji’an		CN	Jiangxi	27.117	114.979	539
+Ji’an	Ji'an Shi	CN	Jiangxi	27.117	114.979	539
+Québec	Jiji la Quebec	CA	Quebec	46.812	-71.215	532
+Himeji	ji lu shi	JP	Hyōgo	34.817	134.700	530
+Qionghai	Jiaji	CN	Hainan	19.242	110.464	528
+Qionghai	Jiaji Zhen	CN	Hainan	19.242	110.464	528
+Qionghai	jia ji	CN	Hainan	19.242	110.464	528
+Guangyuan	Jialing	CN	Sichuan	32.442	105.823	516
+Kikwit	ji kui te	CD	Kwilu	-5.041	18.816	509
+Kirov	ji luo fu	RU	Kirov Oblast	58.598	49.658	507
+Jianshui		CN	Yunnan	24.277	101.224	490
+Jianshui	jian shui	CN	Yunnan	24.277	101.224	490
+Jeju City	Jiji la Jeju	KR	Jeju-do	33.510	126.522	489
+Jeju City	ji zhou	KR	Jeju-do	33.510	126.522	489
+Jeju City	ji zhou shi	KR	Jeju-do	33.510	126.522	489
+Jeju City	jiju sahara	KR	Jeju-do	33.510	126.522	489
+Jijiga		ET	Somali	9.350	42.800	483
+Jijiga	Jigjiga	ET	Somali	9.350	42.800	483
+Jijiga	Jigjigga	ET	Somali	9.350	42.800	483
+Jijiga	ji ji jia	ET	Somali	9.350	42.800	483
+Jincheng		CN	Shanxi	35.502	112.833	477
+Jincheng	Jincheng City	CN	Shanxi	35.502	112.833	477
+Jincheng	Jincheng Shi	CN	Shanxi	35.502	112.833	477
+Jincheng	jin cheng	CN	Shanxi	35.502	112.833	477
+Jincheng	jin cheng shi	CN	Shanxi	35.502	112.833	477
+Jincheng	jincheong si	CN	Shanxi	35.502	112.833	477
+Kaliningrad	jia li ning ge lei	RU	Kaliningrad Oblast	54.706	20.511	475
+Jingdezhen		CN	Jiangxi	29.295	117.208	474
+Jingdezhen	Jingdezhen Shi	CN	Jiangxi	29.295	117.208	474
+Jingdezhen	jing de zhen	CN	Jiangxi	29.295	117.208	474
+Jingdezhen	jing de zhen shi	CN	Jiangxi	29.295	117.208	474
+Kanazawa	jin ze	JP	Ishikawa	36.600	136.617	466
+Kanazawa	jin ze shi	JP	Ishikawa	36.600	136.617	466
+Jalgaon	jia er gang	IN	Maharashtra	21.003	75.566	460
+Ningde	Jiaocheng	CN	Fujian	26.662	119.523	429
+Jiuquan		CN	Gansu	39.743	98.517	428
+Jiuquan	Jiuquan Shi	CN	Gansu	39.743	98.517	428
+Jiuquan	jiu quan	CN	Gansu	39.743	98.517	428
+Jiuquan	jiu quan shi	CN	Gansu	39.743	98.517	428
+Christchurch	ji du cheng	NZ	Canterbury	-43.533	172.633	419
+Kowloon City	Jiulongcheng	HK	Kowloon City	22.330	114.192	419
+Kowloon City	jiu long cheng	HK	Kowloon City	22.330	114.192	419
+Gaza	jia sa	PS	Gaza Strip	31.502	34.467	410
+Gaza	jia sha	PS	Gaza Strip	31.502	34.467	410
+Gaza	jia sha cheng	PS	Gaza Strip	31.502	34.467	410
+Jixi		CN	Heilongjiang	45.293	130.962	404
+Jixi	Jixi Shi	CN	Heilongjiang	45.293	130.962	404
+Jixi	ji xi	CN	Heilongjiang	45.293	130.962	404
+Jixi	ji xi shi	CN	Heilongjiang	45.293	130.962	404
+Jixi	jisi si	CN	Heilongjiang	45.293	130.962	404
+Kisumu	ji su mu	KE	Kisumu County	-0.102	34.762	398
+Cardiff	jia de fu	GB	Wales	51.480	-3.180	372
+Al Qadarif	jia da li fu	SD	Al Qaḑārif	14.035	35.383	364
+Keelung	Jilong	TW	Taiwan	25.131	121.741	362
+Keelung	Jilongshi	TW	Taiwan	25.131	121.741	362
+Keelung	Jilongshih	TW	Taiwan	25.131	121.741	362
+Keelung	ji long	TW	Taiwan	25.131	121.741	362
+Keelung	ji long shi	TW	Taiwan	25.131	121.741	362
+Keelung	jilung si	TW	Taiwan	25.131	121.741	362
+Jizhou		CN	Hebei	37.551	115.569	362
+Jizhou	Jixian	CN	Hebei	37.551	115.569	362
+Jizhou	ji zhou	CN	Hebei	37.551	115.569	362
+Cirebon	jing li wen	ID	West Java	-6.706	108.557	345
+Qazvin	jia ci wen	IR	Qazvin Province	36.269	50.004	334
+Zinder	jin de er	NE	Zinder Region	13.807	8.988	319
+Zinder	jindara	NE	Zinder Region	13.807	8.988	319
+Chiniot	ji ni ao de	PK	Punjab	31.721	72.978	318
+Lianshan	Jinxi	CN	Liaoning	40.764	120.853	313
+Chinju	Jinju	KR	Gyeongsangnam-do	35.193	128.085	307
+Chinju	jin zhou	KR	Gyeongsangnam-do	35.193	128.085	307
+Chinju	jin zhou shi	KR	Gyeongsangnam-do	35.193	128.085	307
+Chinju	jinjusi	KR	Gyeongsangnam-do	35.193	128.085	307
+Kurume	jiu liu mi	JP	Fukuoka	33.317	130.517	304
+Kurume	jiu liu mi shi	JP	Fukuoka	33.317	130.517	304
+Kediri	jian yi li	ID	East Java	-7.817	112.017	301
+South Dublin	Jizni Dublin	IE	Leinster	53.290	-6.342	301
+Gatineau	jia di nuo	CA	Quebec	45.477	-75.702	300
+Gatineau	jia di nuo shi	CA	Quebec	45.477	-75.702	300
+Geelong	ji lang	AU	Victoria	-38.147	144.361	283
+Geelong	jilongi	AU	Victoria	-38.147	144.361	283
+Geelong	jirongu	AU	Victoria	-38.147	144.361	283
+Gagnoa	jia ni ao a	CI	Goh-Djiboua	6.132	-5.951	277
+Tsu	jin	JP	Mie	34.733	136.517	275
+Tsu	jin shi	JP	Mie	34.733	136.517	275
+Kakogawachō-honmachi	jia gu chuan ding ben ding	JP	Hyōgo	34.769	134.829	272
+Kakogawachō-honmachi	jia gu chuan shi	JP	Hyōgo	34.769	134.829	272
+Kapar	jia bu qu	MY	Selangor	3.133	101.383	270
+Djelfa	jiልፋ	DZ	Djelfa	34.673	3.263	266
+Chiayi City	Jiayi Shi	TW	Taiwan	23.479	120.449	263
+Chiayi City	Jiayi Shih	TW	Taiwan	23.479	120.449	263
+Chiayi City	jia yi shi	TW	Taiwan	23.479	120.449	263
+Quilmes	ji er mei si	AR	Buenos Aires	-34.721	-58.255	262
+Zhytomyr	Jitomir	UA	Zhytomyr Oblast	50.262	28.679	262
+Zhytomyr	jitomileu	UA	Zhytomyr Oblast	50.262	28.679	262
+Zhytomyr	jitomuiru	UA	Zhytomyr Oblast	50.262	28.679	262
+Gajuwaka	jia jiu wa ka	IN	Andhra Pradesh	17.700	83.217	259
+Jining		CN	Inner Mongolia	41.028	113.106	259
+Jining	Jining Qu	CN	Inner Mongolia	41.028	113.106	259
+Jining	ji ning	CN	Inner Mongolia	41.028	113.106	259
+Jining	ji ning qu	CN	Inner Mongolia	41.028	113.106	259
+Kitchener	ji qin na	CA	Ontario	43.425	-80.511	257
+Germiston	jie mi si dun	ZA	Gauteng	-26.215	28.164	256
+Kiel	ji er	DE	Schleswig-Holstein	54.321	10.135	253
+Jimma		ET	Oromiya	7.673	36.834	251
+Jimma	Jima	ET	Oromiya	7.673	36.834	251
+Jimma	ji ma	ET	Oromiya	7.673	36.834	251
+Jimma	jim'ma	ET	Oromiya	7.673	36.834	251
+Jimma	jimama	ET	Oromiya	7.673	36.834	251
+Jimma	jinma	ET	Oromiya	7.673	36.834	251
+Jimeta		NG	Adamawa	9.279	12.458	248
+Gilbert	ji er bo te	US	Arizona	33.353	-111.789	248
+Gaborone	jia bai long li	BW	Gaborone	-24.655	25.909	246
+Gaborone	jia bo long li	BW	Gaborone	-24.655	25.909	246
+Chigasaki	jigasaki si	JP	Kanagawa	35.336	139.404	243
+Jiyuan		CN	Henan	35.089	112.588	242
+Jiyuan	Jiyuan Shi	CN	Henan	35.089	112.588	242
+Jiyuan	Jiyuan Xian	CN	Henan	35.089	112.588	242
+Jiyuan	ji yuan	CN	Henan	35.089	112.588	242
+Jiyuan	ji yuan shi	CN	Henan	35.089	112.588	242
+Jiyuan	ji yuan xian	CN	Henan	35.089	112.588	242
+Khimki	Jimki	RU	Moscow Oblast	55.900	37.428	240
+Garland	jia lan	US	Texas	32.913	-96.639	237
+Kajang	Jiaying	MY	Selangor	2.994	101.789	236
+Kajang	jia ying	MY	Selangor	2.994	101.789	236
+Kindu	jin du	CD	Maniema	-2.944	25.922	235
+Dzerzhinsk	jie er ren si ke	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Kigoma	ji ge ma	TZ	Kigoma	-4.877	29.627	232
+Jiayuguan		CN	Gansu	39.811	98.286	232
+Jiayuguan	Jiayuguan Ceety	CN	Gansu	39.811	98.286	232
+Jiayuguan	Jiayuguan Lakanbalen	CN	Gansu	39.811	98.286	232
+Jiayuguan	jia yu guan shi	CN	Gansu	39.811	98.286	232
+Jinchang		CN	Gansu	38.501	102.194	229
+Jinchang	Jinchang Shi	CN	Gansu	38.501	102.194	229
+Jinchang	Jinchuan	CN	Gansu	38.501	102.194	229
+Jinchang	Jinchuanzhen	CN	Gansu	38.501	102.194	229
+Jinchang	jin chang	CN	Gansu	38.501	102.194	229
+Jinchang	jin chang shi	CN	Gansu	38.501	102.194	229
+Jinchang	jinchang si	CN	Gansu	38.501	102.194	229
+Ternopil	jie er nuo bo er	UA	Ternopil	49.554	25.591	225
+Jingling		CN	Hubei	30.650	113.100	225
+Jiexiu		CN	Shanxi	37.024	111.912	222
+Jiexiu	Jiexiu Shi	CN	Shanxi	37.024	111.912	222
+Jiexiu	jie xiu	CN	Shanxi	37.024	111.912	222
+Jiexiu	jie xiu shi	CN	Shanxi	37.024	111.912	222
+Kanchipuram	jian zhi bu luo	IN	Tamil Nadu	12.835	79.700	222
+Kropyvnytskyi	ji luo wo ge lei	UA	Kirovohrad	48.508	32.266	220
+Chon Buri	Jilburi	TH	Chon Buri	13.362	100.983	219
+Galaţi	jia la ci	RO	Galați County	45.437	28.050	218
+Gilgit	ji er ji te	PK	Gilgit-Baltistan	35.919	74.312	217
+Jinzhou		CN	Liaoning	39.100	121.717	215
+Jinzhou	Jinxian	CN	Liaoning	39.100	121.717	215
+Jiutepec		MX	Morelos	18.881	-99.178	215
+Ziguinchor	ji jin shao er	SN	Ziguinchor	12.568	-16.273	215
+Ziguinchor	jiganshoru	SN	Ziguinchor	12.568	-16.273	215
+Ziguinchor	jiginacara	SN	Ziguinchor	12.568	-16.273	215
+Ziguinchor	jiginsyoleu	SN	Ziguinchor	12.568	-16.273	215
+Yingtan	Jing-tchan	CN	Jiangxi	28.233	117.000	214
+El Jadida	jie di dai	MA	Casablanca-Settat	33.257	-8.509	213
+Quilicura	ji li ku la	CL	Santiago Metropolitan	-33.368	-70.714	210
+Kanggye	jiang jie	KP	Chagang	40.969	126.585	210
+Kanggye	jiang jie shi	KP	Chagang	40.969	126.585	210
+Gangneung	jiang ling shi	KR	Gangwon-do	37.753	128.872	208
+Yunjinghong	Jinghong	CN	Yunnan	22.015	100.798	206
+Yunjinghong	jing hong	CN	Yunnan	22.015	100.798	206
+Yunjinghong	jing hong shi	CN	Yunnan	22.015	100.798	206
+Geneva	jineva	CH	Geneva	46.202	6.146	202
+Jijiang		CN	Chongqing	29.290	106.250	197
+Jijiang	Jiangjin Qu	CN	Chongqing	29.290	106.250	197
+Jijiang	Jijiang Jiedao	CN	Chongqing	29.290	106.250	197
+Jijiang	ji jiang	CN	Chongqing	29.290	106.250	197
+Jijiang	ji jiang jie dao	CN	Chongqing	29.290	106.250	197
+Jijiang	jiang jin qu	CN	Chongqing	29.290	106.250	197
+Jhelum	jie he lei mu	PK	Punjab	32.934	73.731	190
+Cẩm Phả	jin pu shi	VN	Quảng Ninh	21.010	107.273	190
+Jinshanlu		CN	Xinjiang	47.850	88.133	190
+Jinshanlu	jin shan lu	CN	Xinjiang	47.850	88.133	190
+Kofu	jia fu	JP	Yamanashi	35.667	138.567	190
+Kofu	jia fu shi	JP	Yamanashi	35.667	138.567	190
+Jing’an		CN	Guangdong	22.211	113.292	186
+Jing’an	Jing'an Zhen	CN	Guangdong	22.211	113.292	186
+Chandannagar	jin de ne ge er	IN	West Bengal	22.862	88.368	181
+Kyaukpyu	jiao piao	MM	Rakhine	19.428	93.551	180
+Jizzax		UZ	Jizzakh Region	40.134	67.830	179
+Jizzax	Jizak	UZ	Jizzakh Region	40.134	67.830	179
+Jizzax	Jizzak	UZ	Jizzakh Region	40.134	67.830	179
+Jizzax	Jizzakh	UZ	Jizzakh Region	40.134	67.830	179
+Jizzax	Jizzaq	UZ	Jizzakh Region	40.134	67.830	179
+Jizzax	ji zha ke	UZ	Jizzakh Region	40.134	67.830	179
+Jizzax	jijaheu	UZ	Jizzakh Region	40.134	67.830	179
+Jizzax	jijjakha	UZ	Jizzakh Region	40.134	67.830	179
+Jizzax	jizafu	UZ	Jizzakh Region	40.134	67.830	179
+Jizzax	jizakha	UZ	Jizzakh Region	40.134	67.830	179
+Jizzax	jizaki	UZ	Jizzakh Region	40.134	67.830	179
+Xindi	Jingsee	CN	Hubei	29.817	113.467	176
+Garden Grove	jia deng ge luo fu	US	California	33.774	-117.941	175
+Jiutai		CN	Jilin	44.151	125.830	175
+Jiutai	jiu tai	CN	Jilin	44.151	125.830	175
+Quillacollo	ji ya ke yue	BO	Cochabamba	-17.392	-66.278	172
+Gisenyi	ji sai ni	RW	Western Province	-1.703	29.256	172
+Imabari	jin zhi	JP	Ehime	34.070	133.000	171
+Kipushi	ji pu xi	CD	Haut-Katanga	-11.761	27.251	170
+Đồng Xoài	jiyam khoya'i	VN	Dong Nai	11.535	106.883	168
+Đồng Xoài	jiʾoniግ boyi	VN	Dong Nai	11.535	106.883	168
+Jīnd		IN	Haryana	29.316	76.315	168
+Garissa	jia li sa	KE	Garissa County	-0.453	39.646	163
+Kitale	ji ta lai	KE	Trans Nzoia	1.016	35.006	162
+Diourbel	jiu er bei lei	SN	Diourbel Region	14.648	-16.244	158
+Jackson	jie ke xun	US	Mississippi	32.299	-90.185	154
+Girga	Jirja	EG	Sohag	26.337	31.893	151
+Kukichūō	jiu xi	JP	Saitama	36.067	139.675	151
+Kukichūō	jiu xi zhong yang	JP	Saitama	36.067	139.675	151
+Jaranwala	jie lan wa la	PK	Punjab	31.333	73.419	150
+Gimcheon	jin quan shi	KR	Gyeongsangbuk-do	36.122	128.120	150
+Jyväskylä	Jiveskile	FI	Central Finland	62.241	25.721	149
+Yima	Jimy	CN	Henan	34.738	111.884	148
+Cam Ranh	jin lan shi	VN	Khanh Hoa	11.921	109.159	147
+Cambridge	jian qiao	GB	England	52.200	0.117	146
+Kelowna	ji long na	CA	British Columbia	49.883	-119.486	145
+Ghardaïa	Jimbo ya Ghardaia	DZ	Ghardaia	32.491	3.673	143
+Kimberley	jin bo li	ZA	Northern Cape	-28.732	24.762	142
+Jieshou		CN	Anhui	33.263	115.361	142
+Jieshou	jie shou	CN	Anhui	33.263	115.361	142
+Jieshou	jie shou shi	CN	Anhui	33.263	115.361	142
+Killeen	ji lin	US	Texas	31.117	-97.728	141
+Ji Paraná		BR	Rondônia	-10.885	-61.952	140
+Jeongeup	jing yi shi	KR	Jeollabuk-do	35.600	126.917	140
+Jieshi		CN	Guangdong	22.810	115.831	137
+Jieshi	Jieshi Zhen	CN	Guangdong	22.810	115.831	137
+Jieshi	jie shi	CN	Guangdong	22.810	115.831	137
+Jieshi	jie shi zhen	CN	Guangdong	22.810	115.831	137
+Jiashan		CN	Zhejiang	30.849	120.926	137
+Jiagedaqi		CN	Inner Mongolia	50.417	124.117	137
+Jiagedaqi	jia ge da qi qu	CN	Inner Mongolia	50.417	124.117	137
+Minoh	ji mian	JP	Osaka	34.827	135.471	137
+Minoh	ji mian shi	JP	Osaka	34.827	135.471	137
+Cheras	jiao lai	MY	Selangor	3.108	101.726	136
+Isahaya	jian zao	JP	Nagasaki	32.841	130.043	136
+Isahaya	jian zao shi	JP	Nagasaki	32.841	130.043	136
+Ebetsu	jiang bie	JP	Hokkaido	43.108	141.551	134
+Ebetsu	jiang bie shi	JP	Hokkaido	43.108	141.551	134
+Jiawang		CN	Jiangsu	34.433	117.442	134
+Gao	jia ao	ML	Gao	16.272	-0.045	133
+Kislovodsk	ji ci luo wo ci ke	RU	Stavropol Kray	43.913	42.721	133
+Kingston	jin si dun	CA	Ontario	44.230	-76.481	132
+Kingston	jing shi dun	CA	Ontario	44.230	-76.481	132
+Dimitrovgrad	ji mi te luo fu ge lei	RU	Ulyanovsk	54.214	49.618	132
+Jijel		DZ	Jijel	36.821	5.764	132
+Jijel	Jijelli	DZ	Jijel	36.821	5.764	132
+Jijel	ji jie lei	DZ	Jijel	36.821	5.764	132
+Jijel	jijela	DZ	Jijel	36.821	5.764	132
+Jijel	jijeru	DZ	Jijel	36.821	5.764	132
+Jijel	jijeል	DZ	Jijel	36.821	5.764	132
+Hepo	Jiexi	CN	Guangdong	23.431	115.830	131
+Jīroft		IR	Kerman	28.678	57.741	130
+Jiazi		CN	Guangdong	22.879	116.073	130
+Jiazi	Jiazi Zhen	CN	Guangdong	22.879	116.073	130
+Jiazi	jia zi	CN	Guangdong	22.879	116.073	130
+Jiazi	jia zi zhen	CN	Guangdong	22.879	116.073	130
+Quilpué	ji er pu ai	CL	Valparaiso	-33.048	-71.442	130
+Cambridge	jian qiao	CA	Ontario	43.360	-80.313	130
+Győr	jie er	HU	Győr-Moson-Sopron	47.683	17.635	129
+Quibdó	ji bu duo	CO	Chocó	5.692	-76.658	129
+Jequié	Jiquie	BR	Bahia	-13.859	-40.085	127
+Jequié	Jiquy	BR	Bahia	-13.859	-40.085	127
+Jiangyou		CN	Sichuan	31.767	104.717	127
+Jinfeng		CN	Jiangxi	28.238	116.601	127
+Jinfeng	jin feng	CN	Jiangxi	28.238	116.601	127
+Jingzhi		CN	Shandong	36.310	119.388	127
+Giresun	ji lei song	TR	Giresun	40.917	38.387	126
+Kashihara-shi	jiang yuan	JP	Nara	34.509	135.793	125
+Kashihara-shi	jiang yuan shi	JP	Nara	34.509	135.793	125
+Jiupu		CN	Liaoning	41.067	122.950	124
+Jiaohe		CN	Jilin	43.721	127.335	123
+Jiaohe	jiao he	CN	Jilin	43.721	127.335	123
+Stara Zagora	jiu zha ge la	BG	Stara Zagora	42.432	25.643	122
+Zhujing	Jinshan	CN	Shanghai	30.901	121.160	120
+Zielona Góra	ji'elona gora	PL	Lubusz	51.935	15.506	118
+Zielona Góra	jiellonagula	PL	Lubusz	51.935	15.506	118
+Zielona Góra	jiyelona gora	PL	Lubusz	51.935	15.506	118
+Jetpur	jie pu er	IN	Gujarat	21.755	70.623	118
+Cadiz	jia de si	ES	Andalusia	36.527	-6.289	117
+Chittorgarh	ji duo er ge er	IN	Rajasthan	24.890	74.624	116
+Cavite City	jia mi de	PH	Calabarzon	14.484	120.899	116
+Xiva	Jiva	UZ	Xorazm Region	41.386	60.364	115
+Gyumri	jiu mu li	AM	Shirak	40.793	43.846	115
+Kazo	jia xu	JP	Saitama	36.117	139.600	113
+Kazo	jia xu shi	JP	Saitama	36.117	139.600	113
+Kaiyuan	Jih-pen-tsu-chieh-ti	CN	Liaoning	42.533	124.040	112
+Kisii	ji xi	KE	Kisii County	-0.682	34.767	112
+Kilis	ji li si	TR	Kilis	36.716	37.115	112
+Cambridge	jian qiao	US	Massachusetts	42.375	-71.106	110
+Gabès	jia bei si	TN	Gabès Governorate	33.881	10.098	110
+Dchira El Jihadia	Jihadia	MA	Souss-Massa	30.373	-9.548	110
+Jianchang		CN	Jiangxi	27.558	116.640	109
+Jianchang	Jianchang Zhen	CN	Jiangxi	27.558	116.640	109
+Jianchang	jian chang	CN	Jiangxi	27.558	116.640	109
+Jianchang	jian chang zhen	CN	Jiangxi	27.558	116.640	109
+Siegen	jigen	DE	North Rhine-Westphalia	50.875	8.024	107
+Derbent	jie er bin te	RU	Dagestan	42.066	48.288	106
+Jizan		SA	Jazan Region	16.889	42.551	105
+Jizan	Jizon	SA	Jazan Region	16.889	42.551	105
+Jizan	jijana	SA	Jazan Region	16.889	42.551	105
+Jizan	jizana	SA	Jazan Region	16.889	42.551	105
+Jizan	jizani	SA	Jazan Region	16.889	42.551	105
+Yezhou	Jianshi	CN	Hubei	30.604	109.723	105
+Yezhou	Jianshi Xian	CN	Hubei	30.604	109.723	105
+Yezhou	jian shi	CN	Hubei	30.604	109.723	105
+Yezhou	jian shi xian	CN	Hubei	30.604	109.723	105
+Jishu		CN	Jilin	44.317	126.800	104
+Kashipur	jia xi bu er	IN	Uttarakhand	29.214	78.957	103
+Ciutat Vella	jiu cheng qu	ES	Catalonia	41.380	2.173	102
+Jishou		CN	Hunan	28.319	109.733	102
+Jishou	Jishou Shi	CN	Hunan	28.319	109.733	102
+Jishou	ji shou	CN	Hunan	28.319	109.733	102
+Jishou	ji shou shi	CN	Hunan	28.319	109.733	102
+Tsuyama	jin shan	JP	Okayama	35.052	133.999	102
+Tsuyama	jin shan shi	JP	Okayama	35.052	133.999	102
+Kallang	Jialeng	SG		1.333	103.867	101
+Kallang	jia leng	SG		1.333	103.867	101
+Gillingham	jiringamu	GB	England	51.389	0.549	101
+Chikusei	jikusei si	JP	Ibaraki	36.316	139.982	101
+Sakata	jiu tian	JP	Yamagata	38.917	139.855	100
+Sakata	jiu tian shi	JP	Yamagata	38.917	139.855	100
+Girona	jirona	ES	Catalonia	41.983	2.825	100
+Ginowan	Jinon	JP	Okinawa	26.263	127.761	100
+Dschang	jiang zhen	CM	West	5.444	10.053	100
+Xinshi	Jingshan	CN	Hubei	31.047	113.141	98
+Kōnan	jiang nan	JP	Aichi	35.332	136.870	98
+Chitose	jitose si	JP	Hokkaido	42.819	141.652	98
+Jiudian		CN	Shandong	36.992	120.204	98
+Jiudian	jiu dian	CN	Shandong	36.992	120.204	98
+Jinniu		CN	Yunnan	25.801	100.574	97
+Jinniu	jin niu	CN	Yunnan	25.801	100.574	97
+Ceyhan	jie yi han	TR	Adana	37.025	35.818	96
+Jinsha		CN	Jiangsu	32.090	121.074	96
+Jinsha	Jinsha Zhen	CN	Jiangsu	32.090	121.074	96
+Jinsha	jin sha	CN	Jiangsu	32.090	121.074	96
+Jinsha	jin sha zhen	CN	Jiangsu	32.090	121.074	96
+Gafsa	jia fu sa	TN	Gafsa	34.425	8.784	95
+Dunhou	Ji'an	CN	Jiangxi	27.050	114.900	94
+Dunhou	Ji'an Xian	CN	Jiangxi	27.050	114.900	94
+Yilan	Jilanas	TW	Taiwan	24.757	121.753	94
+Jiayue		CN	Shandong	36.024	119.176	93
+Galle	jia lei	LK	Southern Province	6.046	80.210	93
+Jinja		UG	Eastern Region	0.439	33.203	93
+Jinja	Jinga	UG	Eastern Region	0.439	33.203	93
+Jinja	jija	UG	Eastern Region	0.439	33.203	93
+Jinja	jin gu	UG	Eastern Region	0.439	33.203	93
+Jinja	jinaja	UG	Eastern Region	0.439	33.203	93
+Jinja	jinija	UG	Eastern Region	0.439	33.203	93
+Kineshma	ji nie shen ma	RU	Ivanovo Oblast	57.437	42.128	93
+Jirapa		GH	Upper West	10.537	-2.702	91
+Yulinshi	Jiu-lim-chhi	CN	Shaanxi	38.292	109.738	91
+Kirovo-Chepetsk	ji luo wo-qie pei ci ke	RU	Kirov Oblast	58.551	50.031	90
+Gatchina	jia te qi na	RU	Leningradskaya Oblast'	59.576	30.128	90
+Kōka	jia he	JP	Shiga	34.980	136.158	90
+Kōka	jia he shi	JP	Shiga	34.980	136.158	90
+Gießen	ji sen	DE	Hesse	50.587	8.676	89
+Yingge	Jinge	TW	Taipei	24.956	121.351	88
+Gitarama	ji ta la ma	RW	Southern Province	-2.074	29.757	88
+Jiangshan		CN	Shandong	36.678	120.529	87
+Jiangshan	Jiangshanzhen	CN	Shandong	36.678	120.529	87
+Jiangshan	jiang shan	CN	Shandong	36.678	120.529	87
+Near North Side	jin bei qu	US	Illinois	41.900	-87.635	86
+Gia Nghĩa	jiya naghiya	VN	Lam Dong	12.004	107.691	85
+Gia Nghĩa	jiya nghiya	VN	Lam Dong	12.004	107.691	85
+Gia Nghĩa	jiya niግya	VN	Lam Dong	12.004	107.691	85
+Chita	jita si	JP	Aichi	35.003	136.864	84
+Jinxiang		CN	Zhejiang	27.433	120.606	84
+Jinxiang	Jinxiangzhen	CN	Zhejiang	27.433	120.606	84
+Jinxiang	jin xiang	CN	Zhejiang	27.433	120.606	84
+Xiannü	Jiangdu Shi	CN	Jiangsu	32.428	119.560	84
+Xiannü	jiang dou shi	CN	Jiangsu	32.428	119.560	84
+Jinshi		CN	Hunan	29.605	111.870	83
+Jinshi	Jinshi Shi	CN	Hunan	29.605	111.870	83
+Jinshi	jin shi	CN	Hunan	29.605	111.870	83
+Jinshi	jin shi shi	CN	Hunan	29.605	111.870	83
+Ōmihachiman	jin jiang ba fan	JP	Shiga	35.129	136.098	82
+Ōmihachiman	jin jiang ba fan shi	JP	Shiga	35.129	136.098	82
+Yirga ‘Alem	Jirga-Alem	ET	Sidama Region	6.750	38.417	82
+Žilina	Jilina	SK	Žilina Region	49.223	18.739	81
+Žilina	jillina	SK	Žilina Region	49.223	18.739	81
+Žilina	jirina	SK	Žilina Region	49.223	18.739	81
+Xiugu	Jinxi	CN	Jiangxi	27.911	116.776	81
+Xiugu	Jinxi Xian	CN	Jiangxi	27.911	116.776	81
+Xiugu	jin xi xian	CN	Jiangxi	27.911	116.776	81
+Xigazê	Jih-k'a-tse	CN	Tibet	29.250	88.883	80
+Xigazê	Jih-k'e-tze	CN	Tibet	29.250	88.883	80
+Xigazê	Jih-k'o-tse	CN	Tibet	29.250	88.883	80
+Zarzis	jie er ji si	TN	Medenine Governorate	33.504	11.112	79
+Goodyear	jia nian	US	Arizona	33.435	-112.358	79
+Chiang Rai	Jieng Rai	TH	Chiang Rai	19.909	99.832	79
+Xixiang	Jiujie	CN	Guangdong	22.593	113.889	78
+Jishui		CN	Henan	33.733	115.400	78
+Gebiley	Jibile	SO	Woqooyi Galbeed	9.700	43.624	77
+Gary	jia li	US	Indiana	41.593	-87.346	77
+Juhaynah	Jihaynah	EG	Sohag	26.674	31.497	77
+Kai	jia fei	JP	Yamanashi	35.685	138.510	75
+Cheektowaga	Jiik-do-waah-geh	US	New York	42.903	-78.755	75
+Katano	jiao ye	JP	Osaka	34.793	135.686	75
+Gela	jie la	IT	Sicily	37.074	14.240	75
+Jaora	jia ao la	IN	Madhya Pradesh	23.638	75.127	75
+Cannes	jia na	FR	Provence-Alpes-Côte d'Azur	43.551	7.013	75
+Gastonia	jia si tuo ni ya	US	North Carolina	35.262	-81.187	75
+Calais	jia lai	FR	Hauts-de-France	50.952	1.856	74
+Kilifi	ji li fei	KE	Kilifi County	-3.630	39.850	74
+Xianshuigu	Jinnan	CN	Tianjin	38.985	117.383	74
+Xianshuigu	Jinnan Qu	CN	Tianjin	38.985	117.383	74
+Xianshuigu	jin nan	CN	Tianjin	38.985	117.383	74
+Xianshuigu	jin nan qu	CN	Tianjin	38.985	117.383	74
+Yunyang	Jiunanzhao	CN	Henan	33.447	112.714	74
+Kyōtanabe	jing tian bian	JP	Kyoto	34.804	135.767	74
+Walvis Bay	jing wan gang	NA	Erongo Region	-22.957	14.505	74
+Târgu Jiu	Jiu	RO	Gorj County	45.050	23.283	74
+Canary Wharf	jin si que ma tou	GB	England	51.505	-0.021	73
+Yoshikawa	ji chuan	JP	Saitama	35.892	139.842	73
+Gaspar	jia si pa	BR	Santa Catarina	-26.931	-48.959	73
+Jiangzhuang		CN	Shandong	36.494	119.794	72
+Chiryū	jilyu si	JP	Aichi	35.000	137.033	72
+Channapatna	jin ne bo de na	IN	Karnataka	12.651	77.207	72
+Guildford	ji er fu de	GB	England	51.235	-0.574	72
+Jimo		CN	Shandong	36.390	120.462	71
+Jimo	ji mo	CN	Shandong	36.390	120.462	71
+Jimo	ji mo shi	CN	Shandong	36.390	120.462	71
+Jiangyan		CN	Jiangsu	32.506	120.143	70
+Jiangyan	Jiangyan Shi	CN	Jiangsu	32.506	120.143	70
+Jiangyan	Jiangyan Zhen	CN	Jiangsu	32.506	120.143	70
+Jiangyan	jiang yan	CN	Jiangsu	32.506	120.143	70
+Jiangyan	jiang yan shi	CN	Jiangsu	32.506	120.143	70
+Jiangyan	jiang yan zhen	CN	Jiangsu	32.506	120.143	70
+Jiehu		CN	Shandong	35.543	118.455	69
+Kissimmee	ji xi mi	US	Florida	28.305	-81.417	69
+Jinjiang		CN	Hainan	19.738	110.009	69
+Jinjiang	jin jiang	CN	Hainan	19.738	110.009	69
+Cadereyta Jiménez	Jimenez	MX	Nuevo León	25.591	-100.001	68
+Kaga	jia he	JP	Ishikawa	36.300	136.333	68
+Quillota	ji yue ta	CL	Valparaiso	-32.883	-71.249	68
+Jiang’an		CN	Sichuan	28.733	105.068	68
+Ji’an		CN	Jilin	41.128	126.195	68
+Ji’an	Ji'an Shi	CN	Jilin	41.128	126.195	68
+Tsushima	jin dao	JP	Aichi	35.167	136.717	68
+Jackson Heights	jie ke xun gao de	US	New York	40.756	-73.885	67
+Jackson	jie ke xun	US	Tennessee	35.615	-88.814	67
+Jidd Ḩafş		BH	Manama	26.219	50.548	67
+Jidd Ḩafş	Jid Hafs	BH	Manama	26.219	50.548	67
+Jietou		CN	Yunnan	25.427	98.653	66
+Yebaishou	Jianping	CN	Liaoning	41.398	119.641	66
+Tikhoretsk	ji huo lie ci ke	RU	Krasnodar Krai	45.853	40.119	64
+Imaichi	jin shi shi	JP	Tochigi	36.717	139.683	64
+Kangar	jia yang	MY	Perlis	6.441	100.199	64
+Jitra		MY	Kedah	6.268	100.422	63
+Jitra	jittora	MY	Kedah	6.268	100.422	63
+Garbsen	jia bu sen	DE	Lower Saxony	52.420	9.603	63
+Jinggou		CN	Shandong	36.282	119.552	63
+Chidambaram	ji deng bo lei mu	IN	Tamil Nadu	11.399	79.691	62
+Tikhvin	ji he wen	RU	Leningradskaya Oblast'	59.639	33.526	62
+Kiffa	ji fa	MR	Assaba	16.621	-11.402	62
+Jianguang		CN	Jiangxi	28.194	115.784	61
+Djibo	Jibo	BF	Sahel	14.099	-1.627	61
+Sindelfingen	jinderufingen	DE	Baden-Wurttemberg	48.700	9.017	61
+Tianchang	Jingnan	CN	Hebei	37.998	114.016	61
+Tianchang	Jingxing	CN	Hebei	37.998	114.016	61
+Tianchang	Jiujingxing	CN	Hebei	37.998	114.016	61
+Gaalkacyo	jia lei ka yue	SO	Mudug	6.770	47.431	61
+Chichibu	jichibu si	JP	Saitama	35.990	139.076	61
+Chinch'ŏn	Jincheon	KR	North Chungcheong	36.857	127.443	61
+Chinch'ŏn	jincheongun	KR	North Chungcheong	36.857	127.443	61
+Kinokawa	ji zhi chuan shi	JP	Wakayama	34.270	135.410	61
+Kinokawa	jino chuan	JP	Wakayama	34.270	135.410	61
+Kinokawa	jino chuan shi	JP	Wakayama	34.270	135.410	61
+Jiangbei		CN	Chongqing	29.728	106.635	60
+Jiangbei	jiang bei	CN	Chongqing	29.728	106.635	60
+Gardena	jia di na	US	California	33.888	-118.309	60
+Jiangkou		CN	Fujian	25.487	119.198	60
+Jiangkou	Jiangkou Zhen	CN	Fujian	25.487	119.198	60
+Jiangkou	jiang kou	CN	Fujian	25.487	119.198	60
+Jiangkou	jiang kou zhen	CN	Fujian	25.487	119.198	60
+Chikuma	jikuma si	JP	Nagano	36.527	138.089	59
+Jian’ou		CN	Fujian	27.041	118.319	59
+Jian’ou	Jian'ou Shi	CN	Fujian	27.041	118.319	59
+Jixian		CN	Heilongjiang	46.726	131.133	59
+Jixian	ji xian	CN	Heilongjiang	46.726	131.133	59
+Jidong		CN	Heilongjiang	45.256	131.116	59
+Jidong	ji dong	CN	Heilongjiang	45.256	131.116	59
+Jing'an		CN	Jiangsu	34.496	116.922	58
+Kidderminster	ji de ming si te	GB	England	52.388	-2.250	57
+Garoowe	jia luo wei	SO	Nugaal	8.402	48.483	57
+Jinji		CN	Guangxi	23.228	110.826	57
+Chino	jino si	JP	Nagano	35.994	138.154	56
+Kirishi	ji li xi	RU	Leningradskaya Oblast'	59.474	32.040	56
+Linghai	Jinxian	CN	Liaoning	41.165	121.367	56
+Gapyeong	jia ping jun	KR	Gyeonggi-do	37.831	127.511	55
+Jinotega		NI	Jinotega Department	13.091	-86.002	55
+Giurgiu	jiurujiu	RO	Giurgiu County	43.887	25.963	55
+Jinka		ET	South Ethiopia Regional State	5.650	36.650	54
+Kurihama	jiu li bang	JP	Kanagawa	35.228	139.702	54
+Jinding		CN	Yunnan	26.439	99.441	54
+Jinding	jin ding	CN	Yunnan	26.439	99.441	54
+Jinhua		CN	Yunnan	26.538	99.917	54
+Jinhua	Jianchuan	CN	Yunnan	26.538	99.917	54
+Jinhua	jin hua	CN	Yunnan	26.538	99.917	54
+Gilroy	ji er luo yi	US	California	37.006	-121.568	53
+Hatogaya-honchō	jiuke gu ben ding	JP	Saitama	35.833	139.743	53
+Kingsport	jin si bo te	US	Tennessee	36.548	-82.562	53
+Jitai		CN	Shandong	36.757	118.739	52
+Kimry	ji mu lei	RU	Tver Oblast	56.875	37.360	52
+Kariya	jia wu	JP	Hyōgo	34.751	134.387	52
+Gjilan	jiran	XK	Gjilan	42.460	21.470	52
+Kyōtango	jing dan hou	JP	Kyoto	35.606	135.044	51
+Yūki	jie cheng	JP	Ibaraki	36.300	139.883	51
+Yūki	jie cheng shi	JP	Ibaraki	36.300	139.883	51
+Kingisepp	jin ji xie pu	RU	Leningradskaya Oblast'	59.376	28.614	51
+Kyaukse	jiao ke xi	MM	Mandalay Region	21.606	96.135	50
+Galveston	jia er wei si dui	US	Texas	29.301	-94.798	50
+Keighley	ji si li	GB	England	53.868	-1.907	50
+Jihlava		CZ	Vysocina	49.396	15.591	50
+Jihlava	Jiglava	CZ	Vysocina	49.396	15.591	50
+Jihlava	Jikhlava	CZ	Vysocina	49.396	15.591	50
+Jihlava	jifuravua	CZ	Vysocina	49.396	15.591	50
+Jihlava	jihalabha	CZ	Vysocina	49.396	15.591	50
+Jihlava	jihalava	CZ	Vysocina	49.396	15.591	50
+Jihlava	jihilava	CZ	Vysocina	49.396	15.591	50
+Jinjiang		CN	Jiangxi	28.401	116.900	49
+Jiawang Zhen		CN	Jiangsu	34.422	117.468	49
+Jielong		CN	Chongqing	29.249	106.777	48
+Jieshi		CN	Chongqing	29.390	106.608	48
+Jiushan		CN	Shandong	36.196	118.465	44
+Jintūr		IN	Maharashtra	19.612	76.687	44
+Jilib		SO	Middle Juba	0.488	42.785	44
+Jingguan		CN	Chongqing	29.895	106.564	44
+Jīwanpur		IN	Uttar Pradesh	28.714	77.285	43
+Jiangping		CN	Guangxi	21.600	108.150	43
+Jiguaní		CU	Granma Province	20.368	-76.429	41
+Jisr ash Shughūr		SY	Idlib	35.814	36.320	39
+Jinzhongzi		CN	Shandong	36.335	119.258	39
+Jiachuan		CN	Sichuan	32.209	106.215	38
+Jinshan		CN	Gansu	34.811	105.434	38
+Jincheng		TW	Fujian	24.434	118.317	38
+Jipijapa		EC	Manabí	-1.348	-80.579	36
+Jiulongshan		CN	Chongqing	31.194	108.251	33
+Jiangzhuang		CN	Jiangsu	34.492	117.397	32
+Jiuxian		CN	Chongqing	29.862	106.203	31
+Jinan-gun		KR	Jeollabuk-do	35.792	127.425	31
+Jinhu		TW	Fujian	24.439	118.421	31
+Jingui		CN	Ningxia	38.500	106.417	30
+Jinotepe		NI	Carazo Department	11.848	-86.199	30
+Jinqiao		CN	Shanghai	31.271	121.593	28
+Jilādiguda		IN	Telangana	17.332	78.526	27
+Jiasi		CN	Chongqing	29.116	106.447	27
+Jiangxi		CN	Gansu	33.999	105.200	27
+Jiwani		PK	Balochistan	25.049	61.746	25
+Jiahanbage		CN	Xinjiang	37.197	79.706	25
+Jiagao		CN	Chongqing	30.889	109.176	24
+Jiquilpan de Juárez		MX	Michoacán	19.992	-102.718	24
+Jiuhe		CN	Yunnan	26.763	99.992	24
+Jiaoshi		CN	Chongqing	29.716	107.598	23
+Jirapur		IN	Madhya Pradesh	24.021	76.376	22
+Jinlong		CN	Chongqing	29.514	106.061	22
+Jiangnan		CN	Chongqing	29.793	107.037	22
+Jimaguayú		CU	Camagüey	21.242	-77.826	21
+Ji’an		CN	Chongqing	29.159	105.747	21
+Jiangkou		CN	Chongqing	29.240	107.879	21
+Jining		IN	Arunachal Pradesh	28.216	94.854	21
+Jindřichův Hradec		CZ	South Bohemian Region	49.144	15.003	20
+Jijoca de Jericoacoara		BR	Ceará	-2.895	-40.449	20
+Jiangluo		CN	Gansu	33.901	105.822	19
+Jiaogong		CN	Gansu	33.565	104.646	19
+Jirkov		CZ	Ústí nad Labem Region	50.500	13.448	19
+Jiaping		CN	Chongqing	28.992	106.348	19
+Jiuchao		CN	Guizhou	26.091	108.765	18
+Jianlong		CN	Chongqing	29.359	106.185	18
+Jiuchi		CN	Chongqing	30.798	108.371	18
+Jiayi		CN	Xinjiang	36.855	81.635	18
+Jianshan		CN	Chongqing	31.434	108.895	17
+Jirāba		BD	Dhaka Division	23.911	90.322	17
+Jigani		IN	Karnataka	12.786	77.639	17
+Jiangjia		CN	Chongqing	29.393	106.819	17
+Jifeng		CN	Gansu	33.655	105.658	16
+Jičín		CZ	Hradec Králové Region	50.437	15.352	16
+Jisr ez Zarqā		IL	Haifa	32.537	34.913	16
+Jibia		NG	Katsina State	13.094	7.226	14
+Jinqiao		CN	Chongqing	29.048	106.885	14
+Jindaoxia		CN	Chongqing	30.005	106.652	14
+Jiujing		CN	Yunnan	22.447	99.975	14
+Jindayris		SY	Aleppo	36.395	36.689	14
+Jiquiriça		BR	Bahia	-13.257	-39.572	14
+Jıbek joly		KZ	Almaty Region	43.375	76.624	14
+Jinfeng		CN	Chongqing	31.194	108.561	13
+Jinji		CN	Gansu	34.650	105.900	13
+Jinjang		MY	Kuala Lumpur	3.209	101.656	13
+Jimboomba		AU	Queensland	-27.831	153.027	13
+Jiangchi		CN	Chongqing	29.914	108.027	12
+Jilava		RO	Ilfov	44.333	26.078	12
+Jilotepec de Molina Enríquez		MX	México	19.952	-99.533	12
+Jindai		CN	Chongqing	30.602	107.698	12
+Jīran		IN	Madhya Pradesh	24.309	74.891	12
+Jibou		RO	Sălaj County	47.259	23.257	11
+Jinshan		CN	Chongqing	29.666	105.882	11
+Jijia		CN	Chongqing	29.632	105.535	11
+Jimbolia		RO	Timiș County	45.791	20.717	11
+Jitaúna		BR	Bahia	-14.013	-39.898	11
+Jinshan		CN	Chongqing	28.931	107.104	11
+Jiachuan		CN	Gansu	34.702	105.930	11
+Jitwārpur Nizāmat		IN	Bihar	25.849	85.801	11
+Jianping		CN	Chongqing	31.045	109.925	10
+Jiangzi		CN	Tibet	28.920	89.600	10
+Jialing		CN	Gansu	33.699	106.196	10
+Jiquipilas		MX	Chiapas	16.668	-93.647	10
+Jiraūn Kasba		IN	Madhya Pradesh	25.121	78.656	9
+Jitwārpur Chauth		IN	Bihar	25.850	85.807	9
+Jiquilisco		SV	Usulutan	13.317	-88.583	9
+Jiajinlong		CN	Guangdong	22.547	113.906	9
+Jinxi		CN	Chongqing	29.392	108.687	9
+Jilotzingo		MX	México	19.869	-99.062	9
+Jilong		CN	Chongqing	29.723	108.005	8
+Jiangkou		CN	Gansu	34.058	105.100	8
+Jiahe		CN	Gansu	34.092	104.380	8
+Jieshoucun		TW	Fujian	26.155	119.952	8
+Jinonice		CZ	Prague	50.050	14.378	8
+Jiyūgaoka		JP	Tokyo	35.611	139.668	8
+Jiribam		IN	Manipur	24.804	93.121	7
+Jiangtai		CN	Gansu	34.089	104.407	7
+Jindong		CN	Chongqing	29.203	108.847	7
+Jinjing		CN	Fujian	24.575	118.597	7
+Jiazhou		CN	Guangdong	22.571	113.895	7
+Jikamshi		NG	Katsina State	12.173	7.774	7
+Jimbaran		ID	Yogyakarta	-7.950	110.767	7
+Jimena de la Frontera		ES	Andalusia	36.435	-5.454	7
+Jimenez		PH	Northern Mindanao	8.336	123.838	7
+Jiegan		CN	Gansu	33.289	105.096	7
+Jimaní		DO	Independencia	18.488	-71.851	7
+Jindabyne		AU	New South Wales	-36.417	148.623	7
+Jima Abajo		DO	La Vega	19.133	-70.376	6
+Jilma		TN	Sidi Bouzid Governorate	35.273	9.424	6
+Jilemnice		CZ	Liberec Region	50.609	15.507	6
+Jijila		RO	Tulcea County	45.300	28.150	6
+Jiushixia		CN	Guangdong	22.518	114.055	6
+Jianjiang		CN	Fujian	26.550	119.755	6
+Jindong		CN	Gansu	33.906	106.309	5
+Jilikŭl		TJ	Khatlon Province	37.492	68.531	5
+Jílové		CZ	Ústí nad Labem Region	50.761	14.104	5
+Jílové u Prahy		CZ	Central Bohemia	49.895	14.493	5
+Jicaltepec Autopan		MX	México	19.372	-99.641	5
+Jindalee		AU	Queensland	-27.534	152.938	5
+Jiangpan		CN	Gansu	33.779	104.365	5
+Jiuxiangling		CN	Guangdong	22.588	113.951	5
+Jiana Veche		RO	Mehedinți County	44.391	22.669	5
+Jicang		CN	Gansu	34.717	102.825	5
+Jim Thorpe		US	Pennsylvania	40.876	-75.732	5
+Jitotol		MX	Chiapas	17.067	-92.860	4
+Jianshan		CN	Gansu	33.028	104.855	4
+Jicaltepec Cuexcontitlán		MX	México	19.373	-99.627	4
+Jimbaran		ID	Central Java	-7.156	110.470	4
+Jiawa Airikecun		CN	Xinjiang	38.168	85.510	4
+Jiquilillo		NI	Chinandega Department	12.746	-87.452	4
+Jielong		CN	Chongqing	29.596	107.895	4
+Jiabong		PH	Eastern Visayas	11.762	124.952	4
+Jina		RO	Sibiu County	45.783	23.683	4
+Jiříkov		CZ	Ústí nad Labem Region	50.995	14.569	4
+Jilotepec		MX	Veracruz	19.612	-96.952	4
+Jinhe		CN	Hunan	27.717	109.605	4
+Jilavele		RO	Ialomița County	44.767	26.533	4
+Jiming		CN	Chongqing	31.713	108.598	4
+Jirlău		RO	Brăila County	45.167	27.167	3
+Jirny		CZ	Central Bohemia	50.116	14.699	3
+Jīsh		IL	Northern District	33.022	35.447	3
+Jimalalud		PH	Central Visayas	9.980	123.200	3
+Jicolapa		MX	Puebla	19.966	-97.973	3
+Jiufen		TW	Taipei	25.110	121.844	3
+Jiaoju		CN	Guangdong	22.510	113.900	3
+Jinping		CN	Chongqing	31.208	109.935	3
+Jiangbian		CN	Guangdong	22.775	113.810	3
+Jibao-an		PH	Western Visayas	10.783	122.500	3
+Jim Brown		ZA	Mpumalanga	-24.980	31.088	3
+Jince		CZ	Central Bohemia	49.786	13.979	3
+Jingfeng		CN	Fujian	24.974	118.965	2
+Jindalee		AU	Western Australia	-31.649	115.695	2
+Jibert		RO	Brașov County	46.000	25.067	2
+Jinling		CN	Chongqing	29.993	108.495	2
+Jinočany		CZ	Central Bohemia	50.033	14.269	2
+Jīrandeh		IR	Gilan Province	36.700	49.792	2
+Jīt		PS	West Bank	32.214	35.171	2
+Jindera		AU	New South Wales	-35.955	146.889	2
+Jiblea Veche		RO	Vâlcea County	45.244	24.352	2
+Jiu-Paroșeni		RO	Hunedoara County	45.362	23.260	2
+Jinşāfūţ		PS	West Bank	32.179	35.130	2
+Jistebnice		CZ	South Bohemian Region	49.486	14.528	2
+Jiuwei		CN	Guangdong	22.650	113.857	2
+Jiangwakou		CN	Tianjin	39.523	117.703	2
+Jiquipilco		MX	México	19.558	-99.608	2
+Jīān		IR	Fars	30.017	52.283	2
+Jiménez		MX	Tabasco	18.160	-92.933	2
+Jiamaying		CN	Shandong	37.208	115.950	2
+Jiquilpan		MX	Jalisco	19.780	-103.777	2
+Jingili		AU	Northern Territory	-12.389	130.873	2
+Jimbaran		ID	Bali	-8.791	115.160	2
+Jicomé		DO	Valverde Province	19.650	-70.949	2
+Jitia		RO	Vrancea	45.583	26.717	2
+Jitoucun		CN	Fujian	26.477	119.605	2
+Jifnā		PS	West Bank	31.962	35.213	2
+Jiménez del Teul		MX	Zacatecas	23.254	-103.799	2
+Jinshiqiao		CN	Hunan	27.584	110.936	2
+Jilliby		AU	New South Wales	-33.226	151.417	2
+Jiménez		MX	Durango	25.831	-103.357	2
+Jilotlán de los Dolores		MX	Jalisco	19.371	-103.019	2
+Jiangshi		CN	Hunan	27.123	109.738	2
+Jindřichov		CZ	Moravian-Silesian Region	50.252	17.519	2
+Jimena		ES	Andalusia	37.842	-3.477	1
+Jistebník		CZ	Moravian-Silesian Region	49.754	18.131	1
+Jiangkouxu		CN	Hunan	27.694	109.736	1
+Jilotzingo		MX	Puebla	20.032	-97.903	1
+Jicayán de Tovar		MX	Guerrero	17.127	-98.236	1
+Jirov		RO	Mehedinți County	44.671	23.087	1
+Jirnsum		NL	Friesland	53.078	5.793	1
+Jícaro Galán		HN	Valle Department	13.532	-87.439	1
+Jichişu de Jos		RO	Cluj County	47.117	23.800	1
+Jieni		RO	Olt	43.951	24.593	1
+Jitzámuri		MX	Sinaloa	26.215	-109.264	1
+Jiquinlaca		HN	Intibucá Department	14.006	-88.352	1
+Jimramov		CZ	Vysocina	49.637	16.226	1
+Jiménez		MX	Coahuila	29.070	-100.679	1
+Jicarero		MX	Morelos	18.614	-99.223	1
+Jinzhu		CN	Chongqing	29.961	108.459	1
+Jiangfang		CN	Hunan	26.502	110.346	1
+Jiquilpan (Estación Bonanza)		MX	Chiapas	15.342	-92.748	1
+Jidvei		RO	Alba County	46.217	24.100	1
+Jitonhueca		MX	Sonora	27.062	-109.605	1
+Jindřichov		CZ	Olomouc Region	50.101	16.994	1
+Jidoștița		RO	Mehedinți County	44.716	22.593	1
+Jifarong		GM	Lower River	13.300	-15.867	1
+Jieznas		LT	Kaunas	54.599	24.176	1
+Jibjāt		OM	Dhofar	17.248	54.498	1
+Jiefang		CN	Guangdong	22.600	113.841	1
+Jiangtousi		CN	Hunan	26.131	110.172	1
+Jiménez		CR	Limón Province	10.168	-83.774	1
+Jīldān		IR	Gilan Province	37.389	49.843	1
+Jistrum		NL	Friesland	53.212	6.067	1
+Jiliapan		MX	Hidalgo	20.981	-99.344	1
+Jiana Mare		RO	Mehedinți County	44.411	22.689	1
+Jicacal		MX	Veracruz	18.213	-94.613	1
+Jiřice		CZ	Vysocina	49.553	15.318	1
+Jiangkou		CN	Hunan	27.191	110.404	1
+Jiblea Nouă		RO	Vâlcea County	45.223	24.358	1
+Jīgheh		IR	East Azerbaijan	38.316	46.759	1
+Jiříkovice		CZ	South Moravian	49.167	16.758	1
+Jílovice		CZ	South Bohemian Region	48.889	14.727	1
+Jilotepec		MX	Aguascalientes	22.038	-102.079	1
+Jicaltepec		MX	Veracruz	20.170	-96.849	1
+Jiu’ao		MO	Saint Francis Xavier	22.133	113.581	1
+Jiana		RO	Mehedinți County	44.402	22.713	1
+Jinačovice		CZ	South Moravian	49.268	16.528	1
+Jigrasheni		GE	Samtskhe-Javakheti	41.321	43.543	1
+Jieț		RO	Hunedoara County	45.427	23.428	1
+Jiuxijiang		CN	Hunan	27.656	110.614	1
+Jiaoxi		CN	Guizhou	27.087	108.554	1
+Jimlín		CZ	Ústí nad Labem Region	50.320	13.747	1
+Jiliapan		MX	Puebla	20.076	-97.190	1
+Jiljīlīyā		PS	West Bank	32.030	35.223	1
+Jiffin		GM	Lower River	13.417	-15.583	1
+Jitaru		RO	Olt	44.546	24.549	1
+Jiliște		RO	Vrancea	45.601	27.242	1
+Jisp		NL	North Holland	52.508	4.851	1
+Jil		AM	Gegharkunik	40.450	45.450	1
+Jilim Tantocoy Tres		MX	San Luis Potosí	21.518	-98.990	1
+Jijia		RO	Botoșani County	47.649	27.098	1
+Jiřetín pod Bukovou		CZ	Liberec Region	50.756	15.263	1
+Jiliapa Segundo		MX	Veracruz	20.686	-97.600	1
+Jívová		CZ	Olomouc Region	49.709	17.395	1
+Jigoreni		RO	Iași County	46.896	27.314	1
+Jindřichovice pod Smrkem		CZ	Liberec Region	50.961	15.250	1
+Jimbor		RO	Bistrița-Năsăud County	46.926	24.209	1
+Jiroff		GM	Lower River	13.417	-15.700	1
+Jiřetín pod Jedlovou		CZ	Ústí nad Labem Region	50.874	14.575	1
+Jiangdong		CN	Guizhou	26.987	109.456	1
+Jívka		CZ	Hradec Králové Region	50.535	16.109	1
+Jíloviště		CZ	Central Bohemia	49.928	14.343	1
+Jīrhandeh		IR	Gilan Province	37.334	49.863	1
+Jičíněves		CZ	Hradec Králové Region	50.373	15.337	1
+Jīrsar-e Vīshkā		IR	Gilan Province	37.362	49.738	1
+Jimbor		RO	Brașov County	46.110	25.388	1
+Jindřichovice		CZ	Carlsbad Region	50.283	12.602	1
+Jiquilpan		MX	Chiapas	15.320	-92.805	1
+Jilotepec		MX	Puebla	19.800	-97.629	1
+Jiménez		MX	Guanajuato	20.326	-100.549	1
+Jimera de Líbar		ES	Andalusia	36.651	-5.274	0
+Jivia		PE	Huánuco Department	-10.024	-76.679	0
+Jilili		PE	Piura	-4.583	-79.797	0
+Jircan		PE	Huánuco Department	-9.247	-76.718	0
+Jirueque		ES	Castille-La Mancha	40.964	-2.903	0
+Jiabei		CN	Zhejiang	30.780	120.712	0
+Jiabeiyan		CN	Liaoning	40.330	119.732	0
+Jiacun		CN	Shaanxi	34.453	107.204	0
+Jiadi		CN	Zhejiang	27.718	119.522	0
+Jiading		CN	Jiangxi	25.392	114.922	0
+Jiadong		CN	Guangdong	22.875	116.117	0
+Jiafa		CN	Anhui	30.993	118.251	0
+Jiahe		CN	Guangdong	23.228	113.270	0
+Jiahe		CN	Hubei	32.877	110.026	0
+Jiahe Chengguanzhen		CN	Hunan	25.559	112.364	0
+Jiahezi		CN	Heilongjiang	44.484	84.788	0
+Jiahu		CN	Jiangxi	24.710	114.653	0
+Jiajia		CN	Qinghai	35.984	101.864	0
+Jiajiaba		CN	Hunan	29.144	109.384	0
+Jiajiaying		CN	Jilin	41.789	127.189	0
+Jiajuedibu		CN	Tibet	30.933	88.633	0
+Jiakexi		CN	Tibet	28.593	89.202	0
+Jialai		CN	Hainan	19.708	109.696	0
+Jiale		CN	Hainan	19.577	110.011	0
+Jialou		CN	Henan	32.895	113.451	0
+Jialu		CN	Anhui	30.427	118.846	0
+Jialu		CN	Jiangxi	29.353	117.621	0
+Jiamachi		CN	Hubei	29.508	108.975	0
+Jiamao		CN	Hainan	18.556	109.698	0
+Jiamaogong		CN	Gansu	34.741	103.099	0
+Jiamiao		CN	Hubei	30.796	115.082	0
+Jiamu		CN	Xinjiang	41.269	80.560	0
+Jianba		CN	Guizhou	28.079	107.041	0
+Jiancha		CN	Guizhou	28.149	107.972	0
+Jianchang		CN	Jiangsu	31.821	119.494	0
+Jianchang		CN	Liaoning	41.251	124.471	0
+Jianchangdao		CN	Tianjin	39.169	117.223	0
+Jianchanggou		CN	Jilin	41.774	125.331	0
+Jiancheng		CN	Guangdong	23.137	111.539	0
+Jiancheng		CN	Sichuan	30.391	104.549	0
+Jianchi		CN	Hubei	32.870	110.331	0
+Jiandou		CN	Fujian	25.323	117.929	0
+Jianfeng		CN	Hainan	18.670	108.726	0
+Jianfeng		CN	Jiangxi	26.751	116.477	0
+Jianfeng		CN	Liaoning	40.669	122.239	0
+Jiangbazi		CN	Xinjiang	39.447	76.703	0
+Jiangbei		CN	Jiangxi	26.301	115.483	0
+Jiangbei		CN	Zhejiang	29.300	120.232	0
+Jiangbu		CN	Jiangxi	28.631	116.580	0
+Jiangchang		CN	Hubei	30.609	112.934	0
+Jiangcheng		CN	Yunnan	24.424	102.805	0
+Jiangchuan		CN	Guangdong	23.404	111.472	0
+Jiangchuanlu		CN	Shanghai	31.014	121.407	0
+Jiangcun		CN	Jiangxi	29.772	117.363	0
+Jiangcun		CN	Shaanxi	34.083	108.474	0
+Jiangcun		CN	Shaanxi	34.393	108.252	0
+Jiangcun		CN	Zhejiang	30.286	120.065	0
+Jiangdian		CN	Henan	33.528	113.662	0
+Jiangdianzi		CN	Jilin	41.469	125.713	0
+Jiangdong		CN	Guangdong	23.590	116.662	0
+Jiangdong		CN	Hunan	25.258	112.261	0
+Jiangdong		CN	Zhejiang	29.049	119.739	0
+Jiangdulu		CN	Tianjin	39.156	117.239	0
+Jiangduo		CN	Jiangsu	32.366	120.241	0
+Jiangfeng		CN	Chongqing	28.636	108.929	0
+Jianggang		CN	Jiangsu	32.740	120.846	0
+Jianggao		CN	Guangdong	23.267	113.230	0
+Jianggen		CN	Zhejiang	27.557	119.437	0
+Jianggezhuang		CN	Shandong	37.414	121.816	0
+Jianggu		CN	Guangdong	23.506	112.658	0
+Jiangguanchi		CN	Henan	34.001	113.869	0
+Jianghai		CN	Guangdong	22.575	113.119	0
+Jianghong		CN	Guangdong	21.016	109.716	0
+Jianghu		CN	Guangdong	21.871	110.605	0
+Jianghua		CN	Jiangsu	32.073	120.009	0
+Jiangjia		CN	Zhejiang	29.476	118.659	0
+Jiangjiayan		CN	Hubei	32.326	109.583	0
+Jiangjiazui		CN	Hunan	28.822	112.221	0
+Jiangjing		CN	Fujian	25.555	119.420	0
+Jiangkou		CN	Chongqing	31.222	108.794	0
+Jiangkou		CN	Guangdong	23.439	111.497	0
+Jiangkou		CN	Guangdong	23.737	113.221	0
+Jiangkou		CN	Hunan	26.657	113.797	0
+Jiangkou		CN	Jiangxi	25.957	115.133	0
+Jiangkou		CN	Shaanxi	33.731	107.050	0
+Jiangkou		CN	Sichuan	31.565	107.097	0
+Jiangkou		CN	Zhejiang	28.677	121.318	0
+Jiangkou		CN	Zhejiang	29.733	121.404	0
+Jiangle		CN	Fujian	26.742	117.465	0
+Jiangliji		CN	Henan	33.940	113.835	0
+Jiangna		CN	Yunnan	23.609	104.373	0
+Jiangnan		CN	Fujian	26.193	119.538	0
+Jiangnan		CN	Guangdong	22.591	113.097	0
+Jiangnan		CN	Guangxi	22.784	108.269	0
+Jiangnan		CN	Zhejiang	28.831	121.124	0
+Jiangnan		CN	Zhejiang	28.891	120.024	0
+Jiangning		CN	Jiangsu	31.866	118.603	0
+Jiangpu		CN	Guangdong	23.545	113.597	0
+Jiangpu		CN	Jiangsu	32.061	118.624	0
+Jiangqiao		CN	Heilongjiang	46.770	123.675	0
+Jiangqiao		CN	Jiangsu	32.159	119.460	0
+Jiangqiao		CN	Shanghai	31.239	121.325	0
+Jiangritang		CN	Qinghai	32.919	100.772	0
+Jiangshan		CN	Fujian	25.180	116.973	0
+Jiangshan		CN	Zhejiang	29.771	121.531	0
+Jiangshang		CN	Jiangxi	29.164	115.595	0
+Jiangtan		CN	Anhui	29.696	117.958	0
+Jiangti		CN	Hubei	30.523	114.238	0
+Jiangtian		CN	Fujian	25.819	119.575	0
+Jiangtou		CN	Guangdong	25.086	114.445	0
+Jiangtun		CN	Guangdong	23.720	112.618	0
+Jianguo		CN	Heilongjiang	45.993	128.067	0
+Jianguo		CN	Heilongjiang	46.876	130.548	0
+Jianguo		CN	Heilongjiang	47.821	126.081	0
+Jiangwan		CN	Guangdong	24.627	113.228	0
+Jiangwan		CN	Heilongjiang	46.158	129.609	0
+Jiangwan		CN	Heilongjiang	46.582	123.903	0
+Jiangwan		CN	Jiangxi	29.372	118.047	0
+Jiangwang		CN	Jiangsu	32.365	119.370	0
+Jiangwei		CN	Guangdong	24.431	114.126	0
+Jiangxiangzhen		CN	Jiangxi	28.761	116.017	0
+Jiangxigou		CN	Qinghai	36.633	100.267	0
+Jiangxinzhou		CN	Jiangsu	32.009	118.695	0
+Jiangya		CN	Hunan	29.504	110.764	0
+Jiangyi		CN	Jiangxi	29.212	115.773	0
+Jiangyin		CN	Fujian	25.460	119.316	0
+Jiangying		CN	Guangdong	24.499	112.840	0
+Jiangyuan		CN	Jilin	42.056	126.586	0
+Jiangzao		CN	Jiangsu	31.997	121.032	0
+Jiangzao		CN	Zhejiang	29.841	120.316	0
+Jiangzhang		CN	Shaanxi	34.260	107.922	0
+Jiangzhou		CN	Guangxi	22.412	107.342	0
+Jiangzhou		CN	Jiangxi	29.788	116.120	0
+Jiang’an		CN	Jiangsu	32.174	120.409	0
+Jiang’an Qu		CN	Hubei	30.609	114.307	0
+Jianhu		CN	Zhejiang	29.980	120.571	0
+Jianhua		CN	Heilongjiang	47.358	123.960	0
+Jianjiapo		CN	Hunan	29.553	109.956	0
+Jianjun		CN	Shaanxi	34.691	108.140	0
+Jianli		CN	Liaoning	40.877	122.329	0
+Jianling		CN	Shaanxi	34.640	108.415	0
+Jianmin		CN	Heilongjiang	46.769	127.553	0
+Jiannan		CN	Hubei	30.439	108.534	0
+Jiannan		CN	Sichuan	31.344	104.196	0
+Jianning		CN	Fujian	26.834	116.838	0
+Jianping		CN	Guizhou	28.517	107.491	0
+Jianqiao		CN	Zhejiang	30.320	120.215	0
+Jianrao		CN	Guangdong	24.019	116.910	0
+Jianshan		CN	Heilongjiang	46.645	131.151	0
+Jianshan		CN	Hubei	29.703	108.999	0
+Jianshan		CN	Jiangxi	28.130	115.190	0
+Jianshan		CN	Tianjin	39.087	117.224	0
+Jianshan		CN	Zhejiang	29.225	120.716	0
+Jianshe		CN	Fujian	25.981	117.782	0
+Jianshe		CN	Heilongjiang	46.760	125.847	0
+Jianshe		CN	Inner Mongolia	49.255	119.774	0
+Jianshe		CN	Qinghai	33.683	99.400	0
+Jiantang		CN	Heilongjiang	45.678	130.046	0
+Jiantang		CN	Yunnan	27.822	99.769	0
+Jiantian		CN	Jiangxi	26.274	115.019	0
+Jiantianjie		CN	Jiangxi	29.423	116.986	0
+Jiantiao		CN	Zhejiang	29.044	121.627	0
+Jiantou		CN	Guangdong	24.051	114.701	0
+Jianxi		CN	Fujian	26.815	117.951	0
+Jianxi		CN	Henan	34.659	112.387	0
+Jianxin		CN	Fujian	26.070	119.230	0
+Jianxin		CN	Guangdong	21.116	110.202	0
+Jianxin		CN	Hunan	29.145	110.551	0
+Jianxincun		CN	Yunnan	25.839	104.120	0
+Jianyangping		CN	Hubei	31.133	110.831	0
+Jianyi		CN	Liaoning	40.482	122.864	0
+Jianzhatan		CN	Qinghai	35.767	101.866	0
+Jianzhu		CN	Jiangxi	28.264	117.326	0
+Jiao		CN	Heilongjiang	46.807	130.319	0
+Jiaoba		CN	Guizhou	28.807	108.091	0
+Jiaobei		CN	Guangdong	22.597	113.103	0
+Jiaocha		CN	Ningxia	36.147	106.510	0
+Jiaocheng		CN	Guangdong	24.657	116.167	0
+Jiaocun		CN	Anhui	30.192	118.067	0
+Jiaodai		CN	Shaanxi	34.059	109.246	0
+Jiaodian		CN	Henan	33.767	113.223	0
+Jiaohu		CN	Jiangxi	28.258	114.383	0
+Jiaojie		CN	Heilongjiang	45.347	127.089	0
+Jiaokeng		CN	Jiangxi	27.756	115.816	0
+Jiaokou		CN	Shaanxi	34.550	109.297	0
+Jiaokui		CN	Yunnan	27.594	104.005	0
+Jiaomingsi		CN	Hubei	30.783	114.411	0
+Jiaoqi		CN	Hunan	29.648	112.082	0
+Jiaoqiao		CN	Jiangxi	28.746	115.859	0
+Jiaoqu		CN	Heilongjiang	46.535	83.629	0
+Jiaoshanhe		CN	Hubei	29.656	112.566	0
+Jiaotan		CN	Jiangxi	29.550	117.212	0
+Jiaotang		CN	Guangdong	22.911	112.589	0
+Jiaotang		CN	Jiangxi	29.310	115.924	0
+Jiaotou		CN	Guangdong	22.575	113.093	0
+Jiaowei		CN	Fujian	25.307	118.830	0
+Jiaoweixiang		CN	Guangdong	20.268	109.961	0
+Jiaoxie		CN	Jiangsu	32.572	120.784	0
+Jiaoxie		CN	Shaanxi	34.665	109.686	0
+Jiaoxiyakou		CN	Yunnan	26.128	102.450	0
+Jiaoyang		CN	Fujian	25.228	116.737	0
+Jiaoyuan		CN	Hubei	30.021	109.442	0
+Jiaoziya		CN	Hunan	29.289	110.322	0
+Jiapeng		CN	Anhui	30.240	118.809	0
+Jiapu		CN	Zhejiang	31.105	119.939	0
+Jiaqiao		CN	Hunan	29.167	111.497	0
+Jiaqin		CN	Tibet	31.645	94.274	0
+Jiaqiong		CN	Tibet	31.656	90.576	0
+Jiaqu		CN	Shaanxi	34.918	109.542	0
+Jiashan		CN	Hunan	29.509	111.439	0
+Jiashi		CN	Guizhou	28.333	108.331	0
+Jiashi		CN	Hunan	28.971	109.402	0
+Jiatou		CN	Fujian	26.037	118.608	0
+Jiawu		CN	Qinghai	35.492	102.048	0
+Jiaxian		CN	Henan	33.968	113.208	0
+Jiaxiang		CN	Shandong	35.408	116.352	0
+Jiaxin		CN	Heilongjiang	45.667	128.710	0
+Jiaxuan		CN	Jiangxi	28.188	117.825	0
+Jiayi		CN	Guangdong	22.707	111.150	0
+Jiayin		CN	Heilongjiang	48.887	130.394	0
+Jiaze		CN	Jiangsu	31.687	119.786	0
+Jiazhi		CN	Zhejiang	28.674	121.378	0
+Jiazhuang		CN	Hebei	38.099	114.039	0
+Jiazhuang		CN	Shanxi	39.242	112.533	0
+Jiazhuyuan		CN	Hubei	29.991	112.111	0
+Jiazi		CN	Hainan	19.609	110.494	0
+Jia’an		CN	Gansu	33.262	105.722	0
+Jia’erduo		CN	Sichuan	33.013	101.575	0
+Jibenggang		CN	Tibet	29.658	91.128	0
+Jiblah		YE	Ibb Governorate	13.922	44.147	0
+Jibu		CN	Jiangxi	26.021	115.157	0
+Jibu Hulangtu		CN	Inner Mongolia	48.966	117.760	0
+Jichang		CN	Shanxi	36.101	110.673	0
+Jicheng		CN	Shanxi	37.064	112.958	0
+Jichuan		CN	Gansu	35.151	105.465	0
+Jicun		CN	Hunan	25.957	112.154	0
+Jida		CN	Guangdong	22.255	113.570	0
+Jidian		CN	Hubei	31.287	113.903	0
+Jiding		CN	Tibet	29.367	88.250	0
+Jido		KR	Jeollanam-do	35.061	126.208	0
+Jiebu		CN	Jiangxi	27.769	115.379	0
+Jiecun		CN	Jiangxi	26.219	115.436	0
+Jiecun		CN	Yunnan	27.356	102.983	0
+Jiedu		CN	Jiangxi	28.950	117.167	0
+Jieduo		CN	Qinghai	32.601	95.304	0
+Jiefang		CN	Heilongjiang	47.650	125.492	0
+Jiefang		CN	Henan	35.238	113.217	0
+Jiefang		CN	Zhejiang	30.778	120.763	0
+Jiefanglu		CN	Anhui	31.709	118.509	0
+Jiefangyan		CN	Hunan	28.129	109.738	0
+Jiefu		CN	Fujian	25.431	118.310	0
+Jieguan		CN	Hubei	31.435	113.754	0
+Jieguanting		CN	Shaanxi	33.268	106.252	0
+Jieheshi		CN	Hubei	30.013	111.715	0
+Jiejiazhuang		CN	Shandong	37.393	121.488	0
+Jiekeng		CN	Zhejiang	28.447	120.404	0
+Jiekou		CN	Guangdong	23.550	113.581	0
+Jiele		CN	Fujian	25.728	116.783	0
+Jielin		CN	Fujian	26.401	118.769	0
+Jiepai		CN	Anhui	32.698	119.152	0
+Jiepai		CN	Jiangsu	32.073	119.853	0
+Jiepao		CN	Guangdong	21.397	109.960	0
+Jieshan		CN	Fujian	25.223	118.854	0
+Jiesheng		CN	Guangdong	22.718	115.448	0
+Jieshi		CN	Shandong	37.274	121.867	0
+Jieshipu		CN	Gansu	35.611	105.538	0
+Jieshou		CN	Hunan	26.607	113.406	0
+Jieshui		CN	Jiangxi	27.785	114.759	0
+Jieting		CN	Zhejiang	29.644	120.271	0
+Jietou		CN	Zhejiang	29.116	120.804	0
+Jiewen		CN	Liaoning	40.709	123.008	0
+Jiezhi		CN	Guangdong	25.243	114.716	0
+Jiezi		CN	Yunnan	26.789	102.992	0
+Jifeng		CN	Shanxi	35.613	110.959	0
+Jiguan		CN	Heilongjiang	45.303	130.974	0
+Jiguan		CN	Jilin	43.474	129.861	0
+Jiguan		CN	Zhejiang	29.880	122.296	0
+Jiguanshan		CN	Liaoning	40.520	123.915	0
+Jiguanshi		CN	Chongqing	29.595	106.605	0
+Jigun Tala		CN	Inner Mongolia	41.797	112.948	0
+Jihui		CN	Fujian	26.851	117.898	0
+Jihuluntu Sumu		CN	Xinjiang	40.785	110.309	0
+Jiji		CN	Gansu	40.146	99.398	0
+Jijia		CN	Guangdong	20.953	109.795	0
+Jijiazhuang		CN	Shanxi	39.849	113.454	0
+Jiling		CN	Tibet	30.728	94.371	0
+Jilong		CN	Guangdong	22.800	114.917	0
+Jilue		CN	Hunan	28.363	109.710	0
+Jimai		CN	Qinghai	33.752	99.648	0
+Jimbe		PE	Ancash	-9.013	-78.138	0
+Jimsar		CN	Xinjiang	43.997	89.190	0
+Jimusa’er		CN	Heilongjiang	43.993	89.170	0
+Jinan		CN	Hubei	30.447	112.200	0
+Jinanten		ID	Central Java	-6.876	111.573	0
+Jinba		CN	Anhui	30.879	118.670	0
+Jinbi		CN	Yunnan	25.709	101.337	0
+Jinbo		CN	Hainan	19.241	109.170	0
+Jincang		CN	Jilin	43.363	130.480	0
+Jinchang		CN	Gansu	33.617	104.896	0
+Jinchang		CN	Shanxi	38.498	112.924	0
+Jincheng		CN	Jiangsu	31.744	119.574	0
+Jincheng		CN	Shandong	37.420	120.106	0
+Jincheng		CN	Sichuan	28.266	103.568	0
+Jincheng		CN	Sichuan	30.997	105.882	0
+Jincheng		CN	Yunnan	24.702	102.744	0
+Jincheng		CN	Yunnan	25.501	102.401	0
+Jinchuan		CN	Anhui	29.979	118.846	0
+Jinchuan		CN	Jiangxi	27.760	115.388	0
+Jinchuan		CN	Sichuan	31.476	102.059	0
+Jincun		CN	Henan	33.951	112.262	0
+Jincun		CN	Shanxi	35.502	112.906	0
+Jincun		CN	Zhejiang	29.182	118.472	0
+Jindong		CN	Guangdong	22.462	110.781	0
+Jindong		CN	Tibet	28.971	93.383	0
+Jindou		CN	Fujian	25.432	118.102	0
+Jindou		CN	Jilin	41.705	125.691	0
+Jindu		CN	Guangdong	23.051	112.515	0
+Jindui		CN	Shaanxi	34.334	109.967	0
+Jinfeng		CN	Chongqing	29.506	106.326	0
+Jinfeng		CN	Fujian	25.979	119.623	0
+Jinfeng		CN	Jiangsu	31.962	120.647	0
+Jinfosi		CN	Gansu	39.400	98.817	0
+Jing		CN	Xinjiang	44.599	82.893	0
+Jingang		CN	Henan	33.015	112.496	0
+Jingang		CN	Jiangsu	31.955	120.401	0
+Jingbaoshan		CN	Fujian	23.809	117.096	0
+Jingcheng		CN	Fujian	25.297	117.408	0
+Jingcheng		CN	Jiangxi	29.284	117.218	0
+Jingchuan		CN	Anhui	30.689	118.404	0
+Jingchuan Chengguanzhen		CN	Gansu	35.332	107.361	0
+Jingdang		CN	Shaanxi	34.490	107.823	0
+Jingdu		CN	Guangdong	23.191	116.551	0
+Jinggan		CN	Shaanxi	34.530	108.834	0
+Jinggonglu		CN	Jiangxi	27.996	116.355	0
+Jinggongqiao		CN	Jiangxi	29.748	117.213	0
+Jinghai		CN	Guangdong	23.011	116.528	0
+Jinghai		CN	Tianjin	38.934	116.927	0
+Jinghu		CN	Anhui	31.348	118.368	0
+Jingjian		CN	Heilongjiang	45.817	127.622	0
+Jingjiang		CN	Jiangsu	32.014	120.263	0
+Jingjiang		CN	Zhejiang	30.233	120.462	0
+Jingjiao		CN	Guizhou	28.367	108.183	0
+Jingkou		CN	Guangdong	23.508	112.825	0
+Jingkou		CN	Jiangxi	28.651	116.161	0
+Jingling		CN	Hubei	30.647	113.160	0
+Jingling		CN	Zhejiang	29.373	120.783	0
+Jinglong		ID	East Java	-8.166	112.231	0
+Jinglongqiao		CN	Hunan	29.303	111.097	0
+Jinglou		CN	Jiangxi	28.100	115.426	0
+Jingmao		CN	Shanxi	35.882	111.356	0
+Jingmen		CN	Guangdong	24.071	116.360	0
+Jingnan		CN	Guangdong	24.192	115.919	0
+Jingnan		CN	Zhejiang	27.761	119.644	0
+Jingnao		CN	Jiangxi	25.006	115.027	0
+Jingning Chengguanzhen		CN	Gansu	35.520	105.723	0
+Jingouhe		CN	Xinjiang	44.314	85.685	0
+Jingpeng		CN	Inner Mongolia	43.250	117.517	0
+Jingping		CN	Shanxi	39.520	112.284	0
+Jingqiao		CN	Anhui	30.315	118.588	0
+Jingqiao		CN	Jiangsu	31.534	119.061	0
+Jingshan		CN	Anhui	31.313	118.449	0
+Jingshan		CN	Beijing	39.925	116.404	0
+Jingshi		CN	Jiangxi	25.669	115.497	0
+Jingtailu		CN	Jiangsu	32.505	119.972	0
+Jingtan		CN	Hubei	30.656	113.391	0
+Jingtou		CN	Guangdong	23.970	113.677	0
+Jingu		CN	Fujian	25.172	118.116	0
+Jinguoping		CN	Hubei	30.292	110.222	0
+Jingurudo		PA	Embera	7.877	-78.084	0
+Jingxi		CN	Fujian	26.129	119.176	0
+Jingxi		CN	Fujian	26.195	117.545	0
+Jingxi		CN	Guangxi	23.137	106.413	0
+Jingxin		CN	Guangdong	24.228	115.934	0
+Jingxing		CN	Heilongjiang	47.070	123.030	0
+Jingxiu		CN	Hebei	38.877	115.454	0
+Jingxiyuan		CN	Guangdong	23.528	116.056	0
+Jingyang		CN	Anhui	30.292	118.543	0
+Jingyang		CN	Hubei	30.368	110.003	0
+Jingyang		CN	Hubei	32.945	109.797	0
+Jingyang		CN	Qinghai	36.817	101.651	0
+Jingyang		CN	Shaanxi	32.517	107.883	0
+Jingyao		CN	Shaanxi	34.845	109.444	0
+Jingyu		CN	Jilin	42.387	126.810	0
+Jingzhou		CN	Anhui	30.193	118.862	0
+Jingzhou		CN	Guangdong	23.633	116.932	0
+Jingzhou		CN	Hebei	37.691	116.254	0
+Jingzhu		CN	Hunan	25.122	111.982	0
+Jingzhuang		CN	Beijing	40.463	116.091	0
+Jingzi		CN	Guangdong	23.631	115.411	0
+Jing’an		CN	Gansu	39.104	100.411	0
+Jing’an		CN	Jiangsu	32.229	119.143	0
+Jinhai		CN	Jiangsu	31.918	121.779	0
+Jinhaihu		CN	Beijing	40.181	117.274	0
+Jinhe		CN	Guangdong	20.571	110.411	0
+Jinhe		CN	Guangdong	23.431	116.052	0
+Jinhe		CN	Heilongjiang	46.736	127.152	0
+Jinhe		CN	Inner Mongolia	51.338	121.489	0
+Jinhe		CN	Shaanxi	34.441	107.131	0
+Jinhe		CN	Yunnan	22.767	103.250	0
+Jinhu		CN	Jiangxi	29.290	115.815	0
+Jinhua		CN	Jilin	41.428	128.028	0
+Jinhua		CN	Zhejiang	30.013	120.289	0
+Jinhui		CN	Shaanxi	34.431	109.700	0
+Jinhui		CN	Shanghai	30.990	121.493	0
+Jinisai		CN	Qinghai	32.067	96.002	0
+Jinjam		KR	Daejeon	36.300	127.317	0
+Jinjeop		KR	Gyeonggi-do	37.727	127.190	0
+Jinji		CN	Anhui	32.558	119.067	0
+Jinji		CN	Chongqing	30.477	107.731	0
+Jinji		CN	Guangdong	22.167	112.483	0
+Jinji		CN	Guangdong	22.714	111.821	0
+Jinjia		CN	Liaoning	42.801	123.705	0
+Jinjiadian		CN	Jilin	42.344	126.889	0
+Jinjiahe		CN	Shaanxi	33.341	105.967	0
+Jinjiang		CN	Jiangxi	27.586	114.986	0
+Jinjiang		CN	Jiangxi	28.233	114.901	0
+Jinjiao		CN	Liaoning	40.745	120.847	0
+Jinjiapu		CN	Hubei	30.892	115.636	0
+Jinjiazhuang		CN	Anhui	31.720	118.490	0
+Jinkou		CN	Hubei	30.340	114.130	0
+Jinli		CN	Guangdong	23.079	112.777	0
+Jinling		CN	Shaanxi	34.369	107.150	0
+Jinling		CN	Shandong	37.398	120.297	0
+Jinlong		CN	Heilongjiang	45.577	84.992	0
+Jinlong		CN	Jiangxi	24.751	114.533	0
+Jinluo		CN	Hunan	29.810	111.598	0
+Jinma		CN	Jilin	44.611	127.421	0
+Jinnan		CN	Jiangsu	32.955	119.039	0
+Jinpanling		CN	Jiangxi	29.335	116.996	0
+Jinpen		CN	Inner Mongolia	41.040	112.477	0
+Jinping		CN	Gansu	33.406	104.782	0
+Jinping		CN	Gansu	35.314	107.029	0
+Jinping		CN	Hunan	29.247	110.958	0
+Jinping		CN	Jiangsu	34.517	119.117	0
+Jinping		CN	Yunnan	24.031	104.227	0
+Jinping		CN	Yunnan	24.434	100.820	0
+Jinping		CN	Zhejiang	29.663	121.402	0
+Jinpu		CN	Guangdong	23.250	116.548	0
+Jinqiao		CN	Jiangxi	28.970	115.909	0
+Jinqiao		CN	Liaoning	40.633	122.482	0
+Jinqu		CN	Shaanxi	34.212	107.779	0
+Jinquan		CN	Shaanxi	33.146	106.844	0
+Jinrongjie		CN	Beijing	39.912	116.356	0
+Jinrui		CN	Jiangxi	27.927	114.202	0
+Jinsang		KR	Jeollanam-do	35.021	127.720	0
+Jinsanjiao		CN	Zhejiang	29.989	120.527	0
+Jinsha		CN	Anhui	30.264	118.730	0
+Jinsha		CN	Fujian	24.748	116.685	0
+Jinsha		CN	Fujian	26.182	118.709	0
+Jinshan		CN	Guangdong	21.835	110.837	0
+Jinshan		CN	Hainan	19.998	110.690	0
+Jinshan		CN	Heilongjiang	52.146	126.507	0
+Jinshan		CN	Inner Mongolia	41.033	110.052	0
+Jinshan		CN	Inner Mongolia	41.917	118.667	0
+Jinshan		CN	Shaanxi	34.290	109.381	0
+Jinshan		CN	Yunnan	25.115	102.098	0
+Jinshandian		CN	Hubei	30.143	114.864	0
+Jinshanpu		CN	Shanxi	39.295	113.679	0
+Jinshanwei		CN	Shanghai	30.723	121.315	0
+Jinshanzui		CN	Jiangxi	28.734	116.560	0
+Jinsheng		CN	Chongqing	30.525	107.989	0
+Jinshi		CN	Guangdong	23.533	116.616	0
+Jinshi		CN	Hunan	26.418	110.800	0
+Jinsong		CN	Inner Mongolia	51.071	124.188	0
+Jinta		CN	Gansu	39.983	98.867	0
+Jinta		CN	Gansu	39.992	98.902	0
+Jintan		CN	Guangdong	24.059	112.808	0
+Jintan		CN	Jiangxi	27.272	115.119	0
+Jintang		CN	Guangdong	21.752	110.842	0
+Jintang		CN	Hubei	29.314	114.170	0
+Jintang		CN	Zhejiang	30.006	121.866	0
+Jintao		CN	Fujian	25.120	118.353	0
+Jintian		CN	Jiangxi	27.150	114.439	0
+Jintun		CN	Jiangxi	28.126	117.228	0
+Jinwol		KR	Jeollanam-do	34.979	127.758	0
+Jinxi		CN	Anhui	30.432	116.292	0
+Jinxi		CN	Jiangsu	31.179	120.893	0
+Jinxi		CN	Sichuan	32.287	106.658	0
+Jinxiang		CN	Guangdong	22.862	115.728	0
+Jinxiu		CN	Guangxi	24.133	110.185	0
+Jinyuan		CN	Shanxi	37.727	112.471	0
+Jinzao		CN	Guangdong	23.454	116.390	0
+Jinze		CN	Shanghai	31.037	120.915	0
+Jinzhan		CN	Beijing	40.005	116.570	0
+Jinzhou		CN	Hebei	38.029	115.038	0
+Jinzhu		CN	Jiangxi	27.022	115.891	0
+Jinzhuang		CN	Guangdong	23.801	111.865	0
+Jinzipai		CN	Anhui	29.846	117.808	0
+Jin’an		CN	Sichuan	32.639	103.597	0
+Jin’e		CN	Sichuan	29.343	105.284	0
+Jiput		ID	Banten	-6.344	105.901	0
+Jiqu		CN	Qinghai	31.950	96.117	0
+Jirigalangtu		CN	Inner Mongolia	41.944	101.129	0
+Jirin Gol		CN	Inner Mongolia	44.467	117.067	0
+Jirmeng		CN	Qinghai	37.152	99.569	0
+Jiru		CN	Tibet	28.178	89.049	0
+Jisegumen		CN	Tibet	34.064	80.771	0
+Jishan		CN	Anhui	30.921	118.330	0
+Jishan		CN	Fujian	25.957	117.318	0
+Jishan		CN	Hubei	30.539	112.177	0
+Jishan		CN	Zhejiang	28.108	121.366	0
+Jishan		CN	Zhejiang	29.970	120.605	0
+Jishi		CN	Jiangsu	32.135	120.306	0
+Jishi		CN	Qinghai	35.846	102.482	0
+Jishigang		CN	Zhejiang	29.870	121.431	0
+Jishui		CN	Guangdong	21.673	110.245	0
+Jitan		CN	Jiangxi	24.949	115.744	0
+Jitapanda		ID	East Nusa Tenggara	-8.777	121.957	0
+Jitian		CN	Guangdong	24.572	112.075	0
+Jiubao		CN	Jiangxi	25.946	115.900	0
+Jiubao		CN	Zhejiang	30.319	120.266	0
+Jiubei		CN	Guangdong	24.669	112.366	0
+Jiubing		CN	Liaoning	41.642	124.110	0
+Jiucaigou		CN	Liaoning	40.591	123.374	0
+Jiucaizhuang		CN	Inner Mongolia	39.842	111.902	0
+Jiucheng		CN	Guizhou	28.741	107.680	0
+Jiuchenggong		CN	Shaanxi	34.679	107.788	0
+Jiudian		CN	Chongqing	29.644	107.340	0
+Jiudian		CN	Henan	33.260	113.661	0
+Jiudu		CN	Fujian	25.205	118.454	0
+Jiuduhe		CN	Beijing	40.361	116.462	0
+Jiufang		CN	Shaanxi	34.815	107.393	0
+Jiufeng		CN	Guangdong	25.350	113.367	0
+Jiufeng		CN	Shaanxi	34.101	108.427	0
+Jiugong		CN	Beijing	39.803	116.451	0
+Jiugongshan		CN	Hubei	29.519	114.681	0
+Jiuguan		CN	Zhejiang	30.838	120.277	0
+Jiuhe		CN	Guangdong	23.496	115.061	0
+Jiuhe		CN	Jiangxi	29.056	115.818	0
+Jiuheyuan		CN	Hubei	29.606	112.379	0
+Jiuhu		CN	Hubei	31.463	110.098	0
+Jiuhua		CN	Jiangsu	32.137	120.653	0
+Jiuhua		CN	Zhejiang	29.048	118.844	0
+Jiujia		CN	Gansu	35.190	102.535	0
+Jiujianfang		CN	Jilin	42.965	126.855	0
+Jiujianfang		CN	Shaanxi	34.186	109.515	0
+Jiujiang		CN	Guangdong	22.836	113.007	0
+Jiujiang		CN	Guizhou	28.168	109.128	0
+Jiujianlou		CN	Xinjiang	44.541	84.833	0
+Jiujie		CN	Heilongjiang	44.389	129.086	0
+Jiujie		CN	Henan	33.551	113.765	0
+Jiujie		CN	Hubei	30.835	114.921	0
+Jiujie		CN	Yunnan	24.114	102.687	0
+Jiukeng		CN	Zhejiang	29.680	118.743	0
+Jiukou		CN	Hubei	30.864	112.666	0
+Jiukouzi		CN	Hebei	38.645	114.356	0
+Jiuli		CN	Hunan	29.695	111.586	0
+Jiuli		CN	Jiangsu	34.293	117.137	0
+Jiulian		CN	Anhui	30.956	118.382	0
+Jiulian		CN	Guangdong	24.368	114.705	0
+Jiulong		CN	Guangdong	23.362	113.511	0
+Jiulong		CN	Guangdong	24.139	112.906	0
+Jiulong		CN	Jiangsu	31.908	121.571	0
+Jiulong		CN	Jiangsu	32.487	119.843	0
+Jiulong		CN	Jiangxi	28.521	116.633	0
+Jiulong		CN	Jilin	43.107	129.517	0
+Jiulong		CN	Sichuan	30.535	106.449	0
+Jiulong		CN	Yunnan	24.694	102.980	0
+Jiulongdi		CN	Liaoning	40.153	122.106	0
+Jiulonggang		CN	Anhui	32.620	117.080	0
+Jiulonghu		CN	Zhejiang	30.043	121.560	0
+Jiulongshan		CN	Jiangxi	27.645	114.839	0
+Jiumen		CN	Henan	38.107	114.731	0
+Jiupu		CN	Jiangsu	32.814	118.678	0
+Jiushe		CN	Guangdong	23.779	114.959	0
+Jiusheng		CN	Heilongjiang	46.878	127.384	0
+Jiushi		CN	Guangdong	23.137	111.970	0
+Jiushu		CN	Guangdong	23.456	115.182	0
+Jiusi		CN	Hubei	29.434	109.255	0
+Jiusuo		CN	Hainan	18.444	108.910	0
+Jiuting		CN	Shanghai	31.131	121.316	0
+Jiuxi		CN	Hunan	29.181	111.272	0
+Jiuxian		CN	Beijing	40.551	116.089	0
+Jiuxian		CN	Fujian	25.224	116.498	0
+Jiuxian		CN	Fujian	27.605	118.856	0
+Jiuxian		CN	Henan	33.495	113.300	0
+Jiuxian		CN	Hubei	31.121	111.607	0
+Jiuxian		CN	Zhejiang	29.802	119.624	0
+Jiuyi		CN	Hunan	25.365	111.989	0
+Jiuyuan		CN	Hunan	29.566	111.920	0
+Jiuzhai		CN	Liaoning	40.091	122.104	0
+Jiuzhen		CN	Hubei	30.747	113.215	0
+Jiuzhongjin		CN	Shaanxi	33.525	106.216	0
+Jiuzhou		CN	Hainan	19.771	110.405	0
+Jiuzhou		CN	Hebei	38.207	117.025	0
+Jiuzihe		CN	Hubei	31.141	115.671	0
+Jiwei		CN	Hunan	28.333	109.418	0
+Jiwen		CN	Inner Mongolia	50.574	123.186	0
+Jiworejo		ID	Central Java	-6.981	111.508	0
+Jiwu		CN	Chongqing	31.714	108.598	0
+Jiwuwu		ID	East Nusa Tenggara	-10.464	121.960	0
+Jixian		CN	Shaanxi	34.089	108.398	0
+Jixiang		CN	Fujian	26.673	118.912	0
+Jixiang		CN	Heilongjiang	47.032	130.390	0
+Jixin		CN	Hunan	28.108	109.606	0
+Jixing		CN	Heilongjiang	45.994	130.429	0
+Jixing		CN	Heilongjiang	46.006	127.912	0
+Jixinggang		CN	Heilongjiang	46.627	125.786	0
+Jiyang		CN	Fujian	25.537	117.958	0
+Jiyang		CN	Fujian	27.139	118.132	0
+Jiyang		CN	Shandong	36.975	117.169	0
+Jiyizhuang		CN	Shanxi	39.237	113.479	0
+Jiyuanlu		CN	Henan	34.808	113.286	0
+Jiyukou		CN	Hubei	30.455	112.590	0
+Jize		CN	Hebei	36.920	114.870	0
+Jizhong		CN	Henan	33.636	112.678	0
+Jizhou		CN	Jiangxi	27.144	114.996	0
+Jiḩānah		YE	Sanaa Governorate	15.226	44.482	0
+Ji’ergele Teguoleng		CN	Heilongjiang	44.355	84.179	0

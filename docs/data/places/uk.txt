@@ -1,0 +1,43 @@
+Wuhan	Ukhan	CN	Hubei	30.583	114.267	13739
+Wuhan	ukhani	CN	Hubei	30.583	114.267	13739
+Wuhu	Ukhu	CN	Anhui	31.353	118.429	1598
+Aktobe	Ukhtiubinskii	KZ	Aktobe	50.280	57.207	501
+Ashdod	Ukreir	IL	Southern District	31.792	34.650	229
+Wuhai	Ukhaj	CN	Inner Mongolia	39.684	106.816	218
+Whalley	Ukhallei	CA	British Columbia	49.179	-122.867	103
+Ukhta		RU	Komi	63.569	53.691	102
+Ukhta	Ukva	RU	Komi	63.569	53.691	102
+Wukari	Ukari	NG	Taraba State	7.871	9.778	93
+Uccle	Ukel	BE	Brussels Capital	50.802	4.339	83
+Uccle	Ukkel	BE	Brussels Capital	50.802	4.339	83
+Ukunda		KE	Kwale County	-4.293	39.564	78
+Ukunda	Ukundu	KE	Kwale County	-4.293	39.564	78
+Uki		JP	Kumamoto	32.622	130.662	60
+Ukiha		JP	Fukuoka	33.356	130.750	28
+Ukhrul		IN	Manipur	25.120	94.364	27
+Ukima		JP	Tokyo	35.791	139.698	24
+Ukmerge		LT	Vilnius	55.250	24.750	20
+Ukiah		US	California	39.150	-123.208	16
+Ukrainian Village		US	Illinois	41.899	-87.685	15
+Ukrayinka		UA	Kyiv Oblast	50.143	30.746	14
+Uklāna		IN	Haryana	29.511	75.878	13
+Ukrayinsk		UA	Donetsk	48.098	37.365	11
+Ukal		IN	Gujarat	21.237	73.578	7
+Ukwā		IN	Madhya Pradesh	21.971	80.466	7
+Ukata		NG	Niger State	10.831	5.825	6
+Ukholovo		RU	Ryazan Oblast	53.792	40.487	6
+Ukromnoye		UA	Crimea	45.043	34.003	5
+Ukrainka		UA	Crimea	44.886	34.141	3
+Uk		RU	Irkutsk Oblast	55.079	98.859	2
+Ukhimath		IN	Uttarakhand	30.516	79.092	2
+Ukum		MX	Campeche	19.242	-89.335	2
+Uken		JP	Kagoshima	28.300	129.233	2
+Ukrayinka		UA	Mykolaiv	46.826	32.142	1
+Ukaly		UA	Donetsk	47.996	37.086	1
+Ukumtic		MX	Chiapas	16.791	-92.731	1
+Ukrayinka		UA	Mykolaiv	46.732	31.187	1
+Uki		AU	New South Wales	-28.414	153.337	1
+Ukir		ID	Central Java	-6.804	111.512	0
+Ukpo		NG	Anambra	6.214	6.967	0
+Ukpor		NG	Anambra	5.942	6.929	0
+Ukrainske		UA	Dnipropetrovsk	48.500	36.570	0

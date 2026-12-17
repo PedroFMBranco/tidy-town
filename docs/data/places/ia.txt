@@ -1,0 +1,70 @@
+Jakarta	Iacarta	ID	Jakarta	-6.215	106.845	8540
+Yantai	Ian-tai-chhi	CN	Shandong	37.476	121.441	7102
+Yangon	iangoni	MM	Yangon	16.805	96.156	4478
+Jaipur	Iaipura	IN	Rajasthan	26.920	75.788	3046
+Yancheng	Iâm-siâⁿ-chhī	CN	Jiangsu	33.358	120.157	1616
+Yaoundé	iaunde	CM	Centre	3.867	11.517	1299
+Jacksonville	Iacsoniapolis	US	Florida	30.332	-81.656	1010
+Jacksonville	Iacsonvilla	US	Florida	30.332	-81.656	1010
+Jerusalem	Ia-lo-sak-leng	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Ia-lo-sat-leng	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Iarusaileim	IL	Jerusalem	31.769	35.216	972
+Yaroslavl	Iaroslavia	RU	Yaroslavl Oblast	57.630	39.874	609
+Yaroslavl	Iaroslavl	RU	Yaroslavl Oblast	57.630	39.874	609
+Yaroslavl	iaroslavli	RU	Yaroslavl Oblast	57.630	39.874	609
+Yokosuka	Iakosuka	JP	Kanagawa	35.284	139.667	409
+Iaşi		RO	Iași County	47.167	27.600	379
+Iaşi	Iasio	RO	Iași County	47.167	27.600	379
+Iaşi	Iassium	RO	Iași County	47.167	27.600	379
+Yakutsk	Iakoutsk	RU	Sakha	62.031	129.723	236
+Győr	Iaurinum	HU	Győr-Moson-Sopron	47.683	17.635	129
+Honmachi	iatsusiro	JP	Kumamoto	32.504	130.600	123
+Yalta	Ialta	UA	Crimea	44.502	34.166	77
+Yalova	ialova	TR	Yalova	40.655	29.277	71
+Zadar	Iader	HR	Zadar	44.116	15.225	67
+Zadar	Iadera	HR	Zadar	44.116	15.225	67
+Yambol	Iambol	BG	Yambol	42.482	26.500	64
+Iaçu		BR	Bahia	-12.767	-40.212	25
+Iapala		MZ	Nampula	-15.025	38.042	20
+Iati		BR	Pernambuco	-9.046	-36.846	18
+Ialoveni		MD	Ialoveni	46.944	28.782	15
+Iaciara		BR	Goiás	-14.096	-46.632	14
+Ialysós		GR	South Aegean	36.414	28.155	13
+Iapu		BR	Minas Gerais	-19.437	-42.218	12
+Ianca		RO	Brăila County	45.133	27.450	11
+Iacanga		BR	São Paulo	-21.890	-49.025	10
+Iāwar		IN	Madhya Pradesh	23.009	76.501	8
+Iaras		BR	São Paulo	-22.871	-49.163	8
+Ialibu		PG	Southern Highlands Province	-6.282	143.994	7
+Iacri		BR	São Paulo	-21.858	-50.689	6
+Iargara		MD	Cantemir	46.425	28.427	6
+Iara		RO	Cluj County	46.550	23.517	5
+Iancu Jianu		RO	Olt	44.500	24.033	4
+Ianca		RO	Olt	43.783	24.183	4
+Iana		RO	Vaslui County	46.383	27.550	4
+Iacobeni		RO	Suceava	47.433	25.317	4
+Iaslovăț		RO	Suceava	47.759	25.977	3
+Iacobeni		RO	Sibiu County	46.050	24.717	3
+Íasmos		GR	East Macedonia and Thrace	41.127	25.186	3
+Iablaniţa		RO	Caraș-Severin County	44.950	22.314	3
+Iazu		RO	Dâmbovița County	44.718	25.831	2
+Iapa		RO	Maramureş	47.925	23.825	2
+Iazu		RO	Ialomița County	44.731	27.421	1
+Ialmicco		IT	Friuli Venezia Giulia	45.913	13.346	1
+Iazu Nou		RO	Iași County	47.483	27.209	1
+Iazurile		RO	Tulcea County	45.022	28.943	1
+Ianoșda		RO	Bihor County	46.838	21.808	1
+Iacobeni		RO	Botoșani County	47.861	26.913	1
+Iadăra		RO	Maramureş	47.479	23.399	1
+Iași-Gorj		RO	Gorj County	44.993	23.248	1
+Iannassi-Bosco Perrotta		IT	Campania	41.091	14.834	1
+Ianova		RO	Timiș County	45.839	21.420	1
+Iacobeni		RO	Cluj County	46.670	24.029	1
+Iaz		RO	Caraș-Severin County	45.465	22.234	1
+Iaz		RO	Sălaj County	47.119	22.688	1
+Iazu		RO	Prahova	45.081	26.020	1
+Iacobești		RO	Suceava	47.766	26.085	1
+Iablanița		RO	Mehedinți County	44.465	22.989	1
+Ia Kha		VN	Gia Lai	13.962	107.845	0
+Ia Pa		VN	Gia Lai	13.534	108.455	0
+Iambala		AO	Benguela	-13.366	14.503	0

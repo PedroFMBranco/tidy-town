@@ -1,0 +1,54 @@
+Ho Chi Minh City	mdynt hw tshy mynh	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Mexico City	mdynt mksykw	MX	Mexico City	19.428	-99.128	12294
+Madrid	mdryd	ES	Madrid	40.416	-3.703	3256
+Yinchuan	mdynt ynshwan	CN	Ningxia	38.468	106.273	2859
+Medan	mdan	ID	North Sumatra	3.583	98.667	2486
+Algiers	mdynt aljzayr	DZ	Algiers	36.732	3.087	2364
+Medellín	mdlyn	CO	Antioquia	6.245	-75.572	2000
+Medellín	mdyyn	CO	Antioquia	6.245	-75.572	2000
+Sharjah	mdynt alsharqt	AE	Sharjah	25.334	55.412	1800
+Madurai	mdwray	IN	Tamil Nadu	9.919	78.120	1466
+Madurai	mdwrayy	IN	Tamil Nadu	9.919	78.120	1466
+Madinah	mdynh	SA	Medina Region	24.469	39.614	1300
+Sadr City	mdynt alsdr	IQ	Baghdad	33.389	44.458	1212
+Guatemala City	mdynt ghwatymala	GT	Guatemala	14.641	-90.513	995
+Cebu City	mdynt sybw	PH	Central Visayas	10.317	123.891	965
+Al Ain City	mdynt alʿyn	AE	Abu Dhabi	24.192	55.761	847
+Homs	mdynt hms	SY	Homs	34.724	36.726	775
+Zanzibar	mdynt znjbar	TZ	Zanzibar Urban/West	-6.164	39.198	710
+Bremen	mdynt brymn	DE	Bremen	53.076	8.807	547
+Québec	mdynt kybk	CA	Quebec	46.812	-71.215	532
+Madison	mdysn  wyskansyn	US	Wisconsin	43.073	-89.401	280
+Madison	mdyswn	US	Wisconsin	43.073	-89.401	280
+Mdantsane		ZA	Eastern Cape	-32.933	27.777	206
+Middelburg	mdlbwrkh	ZA	Mpumalanga	-25.775	29.465	196
+Madanapalle	mdnply	IN	Andhra Pradesh	13.550	78.503	180
+Okinawa	mdynt awkynawa	JP	Okinawa	26.336	127.801	143
+Madīnat Ḩamad	mdynh hmd	BH	Northern	26.115	50.507	134
+Madīnat Ḩamad	mdynt hmd	BH	Northern	26.115	50.507	134
+Midland	mdland	US	Texas	31.997	-102.078	133
+Fujairah	mdynt alfjyrt	AE	Fujairah	25.116	56.341	119
+Bou Saâda	mdynt alʿzmaʾ	DZ	M'Sila	35.209	4.174	112
+Khalifah A City	mdynt khlyft a	AE	Abu Dhabi	24.426	54.605	85
+Khalifah A City	mdynt khlyft a/ mtar abwzby aldwly	AE	Abu Dhabi	24.426	54.605	85
+Bani Yas City	mdynt bny yas	AE	Abu Dhabi	24.310	54.629	80
+Medford	mdfwd  awrgn	US	Oregon	42.327	-122.876	80
+Medford	mdpwrd	US	Oregon	42.327	-122.876	80
+Midyat	mdyad	TR	Mardin	37.419	41.339	76
+Midyat	mdyat	TR	Mardin	37.419	41.339	76
+Midyat	mdyd	TR	Mardin	37.419	41.339	76
+Medenine	mdnyn	TN	Medenine Governorate	33.355	10.505	71
+Belize City	mdynt blyz	BZ	Belize District	17.500	-88.198	65
+Zayed City	mdynt zayd	AE	Abu Dhabi	23.654	53.705	63
+Medicine Hat	mdsyn hat	CA	Alberta	50.039	-110.677	63
+Medicine Hat	mdysyn ht	CA	Alberta	50.039	-110.677	63
+Al Shamkhah City	mdynt alshamkht	AE	Abu Dhabi	24.393	54.708	62
+Mdiq		MA	Tanger-Tetouan-Al Hoceima	35.683	-5.329	61
+Mdiq	Mdic	MA	Tanger-Tetouan-Al Hoceima	35.683	-5.329	61
+Mdiq	Mdik	MA	Tanger-Tetouan-Al Hoceima	35.683	-5.329	61
+Kuwait City	mdyntalkwyt	KW	Al Asimah	29.367	47.974	60
+Umm Al Quwain City	mdynt am alqywyn	AE	Umm Al Quwain	25.565	55.555	59
+Medford	mdfwrd  masachwst	US	Massachusetts	42.418	-71.106	57
+Medford	mdpwrd	US	Massachusetts	42.418	-71.106	57
+Anderson	mdynt andrswn	US	Indiana	40.105	-85.680	55
+Mdjoyézi		KM	Grande Comore	-11.836	43.314	1

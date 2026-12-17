@@ -1,0 +1,19 @@
+Yantai	煙台市	CN	Shandong	37.476	121.441	7102
+Yantai	煙臺	CN	Shandong	37.476	121.441	7102
+Wuxi	無錫	CN	Jiangsu	31.569	120.289	4397
+Wuxi	無錫市	CN	Jiangsu	31.569	120.289	4397
+Jodhpur	焦特布尔	IN	Rajasthan	26.268	73.006	1056
+Jiaozuo	焦作	CN	Henan	35.239	113.239	865
+Jiaozuo	焦作市	CN	Henan	35.239	113.239	865
+Kumamoto	熊本	JP	Kumamoto	32.806	130.692	739
+Kumamoto	熊本市	JP	Kumamoto	32.806	130.692	739
+Jaboatão dos Guararapes	熱博阿陶	BR	Pernambuco	-8.113	-35.015	644
+Yingkou	營口	CN	Liaoning	40.665	122.232	591
+Eindhoven	燕豪芬	NL	North Brabant	51.441	5.478	236
+Kumagaya	熊谷	JP	Saitama	36.135	139.390	195
+Kumagaya	熊谷市	JP	Saitama	36.135	139.390	195
+Yaizu	焼津	JP	Shizuoka	34.869	138.320	140
+Yaizu	焼津市	JP	Shizuoka	34.869	138.320	140
+Yaizu	燒津市	JP	Shizuoka	34.869	138.320	140
+Jérémie	熱雷米	HT	Grand'Anse	18.650	-74.117	98
+Tsubame	燕市	JP	Niigata	37.664	138.925	77

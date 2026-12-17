@@ -1,0 +1,8 @@
+Phnom Penh	fnwm pn	KH	Phnom Penh	11.562	104.916	1574
+Phnom Penh	fnwm pېn	KH	Phnom Penh	11.562	104.916	1574
+Funchal	fnchal  prtgal	PT	Madeira	32.666	-16.925	106
+Funchal	fnchl	PT	Madeira	32.666	-16.925	106
+Venlo	fnlw	NL	Limburg	51.370	6.168	102
+Fnidek		MA	Tanger-Tetouan-Al Hoceima	35.849	-5.357	85
+Fnidek	Fnideq	MA	Tanger-Tetouan-Al Hoceima	35.849	-5.357	85
+Fnidek	Fnides	MA	Tanger-Tetouan-Al Hoceima	35.849	-5.357	85

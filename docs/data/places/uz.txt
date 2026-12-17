@@ -1,0 +1,73 @@
+Oujda	Uzhda	MA	Oriental	34.681	-1.909	540
+New Orleans	Uz Orlean	US	Louisiana	29.955	-90.075	363
+Gundupālaiyam	Uzhavarkarai	IN	Puducherry	11.941	79.803	300
+Uji	Uzi-chhi	JP	Kyoto	34.890	135.803	193
+Uzhhorod		UA	Zakarpattia	48.624	22.295	160
+Uzhhorod	Uzgorod	UA	Zakarpattia	48.624	22.295	160
+Uzhhorod	Uzhgarad	UA	Zakarpattia	48.624	22.295	160
+Uzhhorod	Uzhgorod	UA	Zakarpattia	48.624	22.295	160
+Uzhhorod	Uzhorod	UA	Zakarpattia	48.624	22.295	160
+Uzhhorod	Uzhorodas	UA	Zakarpattia	48.624	22.295	160
+Uzhhorod	Uzhorodum	UA	Zakarpattia	48.624	22.295	160
+Uzhhorod	Uzjhorod	UA	Zakarpattia	48.624	22.295	160
+Uzhhorod	uzhgorodi	UA	Zakarpattia	48.624	22.295	160
+Ise	Uziyamada	JP	Mie	34.483	136.700	124
+Užice		RS	Central Serbia	43.859	19.849	64
+Užice	Uzhice	RS	Central Serbia	43.859	19.849	64
+Užice	Uzhycy	RS	Central Serbia	43.859	19.849	64
+Uzlovaya		RU	Tula Oblast	53.984	38.160	58
+Uzlovaya	Uzlovaia	RU	Tula Oblast	53.984	38.160	58
+Uzlovaya	Uzlovaja	RU	Tula Oblast	53.984	38.160	58
+Uzlovaya	Uzlowaja	RU	Tula Oblast	53.984	38.160	58
+Uzlovaya	uzurovuaya	RU	Tula Oblast	53.984	38.160	58
+Uzgen		KG	Osh Region	40.770	73.301	49
+Uzumlu		TR	Erzincan	39.709	39.700	40
+Uzunköprü		TR	Edirne	41.269	26.686	36
+Uzunköprü	Uzunkoeprue	TR	Edirne	41.269	26.686	36
+Uzhur		RU	Krasnoyarsk Krai	55.318	89.831	16
+Uzwil		CH	Saint Gallen	47.437	9.134	13
+Uzyn		UA	Kyiv Oblast	49.825	30.425	12
+Uzda		BY	Minsk	53.463	27.214	10
+Uzès		FR	Occitanie	44.013	4.420	8
+Uzungeçit		TR	Şırnak	37.494	42.993	6
+Uznach		CH	Saint Gallen	47.224	8.983	6
+Uzundere		TR	Erzurum	40.532	41.538	6
+Uzdin		RS	Vojvodina	45.205	20.623	4
+‘Uzayr		IL	Northern District	32.791	35.325	4
+Uzunovo		RU	Moscow Oblast	54.539	38.617	3
+Uzerche		FR	New Aquitaine	45.425	1.563	3
+Uzunbağ		TR	Hatay	36.140	36.036	3
+Uznovë		AL	Berat County	40.697	19.980	3
+Uzunyalı		TR	Artvin	41.491	41.536	2
+Uzeta		MX	Nayarit	21.115	-104.601	2
+Uzunu		RO	Giurgiu County	44.147	25.967	2
+Uzveće		RS	Central Serbia	44.879	19.604	1
+Uzein		FR	New Aquitaine	43.400	-0.433	1
+Uzemain		FR	Grand Est	48.086	6.344	1
+Uzunkavak		TR	Hatay	36.352	36.420	1
+Uzel		FR	Brittany	48.280	-2.841	1
+Uzuncaburç		TR	Mersin	36.584	33.926	1
+Užventis		LT	Siauliai	55.783	22.651	1
+Uzunkuyu		TR	Adıyaman Province	37.626	37.706	1
+Uzhok		UA	Zakarpattia	48.989	22.870	1
+Uzunoluk		TR	Denizli	37.228	28.945	1
+Uzos		FR	New Aquitaine	43.270	-0.343	1
+Úžice		CZ	Central Bohemia	50.253	14.379	1
+Uzboý		TM	Balkan	39.338	54.149	1
+Uzunlar		TR	Diyarbakır Province	38.414	40.455	1
+Uzunyazı		TR	Ağrı	39.456	44.343	1
+Úžice		CZ	Central Bohemia	49.872	14.973	1
+Uzunöz		TR	Ağrı	39.617	42.603	1
+Uzunöz	Uzunoez	TR	Ağrı	39.617	42.603	1
+Uzunlar		TR	Aydın	37.949	28.203	1
+Uzumlu		TR	Aydın	37.827	27.570	1
+Uznezya		RU	Altai	51.527	85.939	1
+Uzzano		IT	Tuscany	43.897	10.704	0
+Uzhcurrumi		EC	El Oro	-3.323	-79.595	0
+Uzunagach		KZ	Almaty Region	43.223	76.319	0
+Uzungöl		TR	Trabzon	40.616	40.289	0
+Uzungöl	Uzungoel	TR	Trabzon	40.616	40.289	0
+Uzunisa		TR	Ordu	40.924	37.861	0
+Uzunkuyu		TR	İzmir Province	38.279	26.543	0
+Uzynköl		KZ	Kostanay	54.038	65.335	0
+Üzümlü		TR	Konya	37.541	31.604	0

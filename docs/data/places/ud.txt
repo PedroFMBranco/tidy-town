@@ -1,0 +1,797 @@
+Chongqing	ചോങ്ചിങ്	CN	Chongqing	29.560	106.558	22000
+Beijing	ബെയ്‌ജിങ്ങ്‌	CN	Beijing	39.907	116.397	18961
+Beijing	බෙයිජිං	CN	Beijing	39.907	116.397	18961
+Guangzhou	ഗ്വാങ്ജോ	CN	Guangdong	23.117	113.250	18677
+Kinshasa	കിൻഷസ	CD	Kinshasa	-4.328	15.314	16000
+Lagos	ലാഗോസ്	NG	Lagos	6.454	3.395	15388
+Tianjin	ടിയാൻജിൻ	CN	Tianjin	39.142	117.177	13866
+Wuhan	വൂഹാൻ	CN	Hubei	30.583	114.267	13739
+Lahore	ലാഹോർ	PK	Punjab	31.558	74.351	13004
+Mumbai	മുംബൈ	IN	Maharashtra	19.073	72.883	12692
+São Paulo	സാവോ പോളോ	BR	São Paulo	-23.547	-46.636	12400
+Hangzhou	ഹാങ്ഝൗ	CN	Zhejiang	30.294	120.161	11936
+Karachi	കറാച്ചി	PK	Sindh	24.861	67.010	11624
+Delhi	ഡെൽഹി	IN	Delhi	28.652	77.231	11035
+Dhaka	ഢാക്ക	BD	Dhaka Division	23.710	90.407	10356
+Dhaka	ඩකා	BD	Dhaka Division	23.710	90.407	10356
+Seoul	സോൾ	KR	Seoul	37.566	126.978	10349
+Johannesburg	ജൊഹാനസ്‌ബർഗ്	ZA	Gauteng	-26.202	28.044	9418
+Nanjing	നാൻജിങ്	CN	Jiangsu	32.062	118.778	9315
+Shenyang	ഷെന്യാങ്	CN	Liaoning	41.792	123.433	9070
+London	ലണ്ടൻ	GB	England	51.509	-0.126	8962
+London	ලන්ඩන්	GB	England	51.509	-0.126	8962
+Jakarta	ജക്കാർത്ത	ID	Jakarta	-6.215	106.845	8540
+Bengaluru	ബെംഗളൂരു	IN	Karnataka	12.972	77.594	8495
+Bengaluru	බැංගලෝර්	IN	Karnataka	12.972	77.594	8495
+Hanoi	හැනෝයි	VN	Hanoi	21.024	105.841	8054
+Lima	ലിമ	PE	Lima Province	-12.043	-77.028	7737
+Bogotá	ബൊഗോട്ട	CO	Bogota D.C.	4.610	-74.082	7674
+Hong Kong	ഹോങ്കോങ്	HK		22.278	114.175	7396
+Hong Kong	හොංකොං	HK		22.278	114.175	7396
+Rio de Janeiro	റിയോ ഡി ജനീറോ	BR	Rio de Janeiro	-22.906	-43.182	6748
+Ahmedabad	അഹമ്മദാബാദ്	IN	Gujarat	23.026	72.587	6358
+Ahmedabad	අහ්මදාබාද්	IN	Gujarat	23.026	72.587	6358
+Abidjan	അബിജാൻ	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Changchun	ചാങ്ചൻ	CN	Jilin	43.880	125.323	5691
+Sydney	സിഡ്നി	AU	New South Wales	-33.868	151.207	5639
+Sydney	සිඩ්නි	AU	New South Wales	-33.868	151.207	5639
+Alexandria	അലക്സാണ്ട്രിയ	EG	Alexandria	31.202	29.916	5264
+Bangkok	ബാങ്കോക്ക്	TH	Bangkok	13.754	100.501	5104
+Bangkok	බැංකොක්	TH	Bangkok	13.754	100.501	5104
+Cape Town	കേപ് ടൗൺ	ZA	Western Cape	-33.926	18.423	4773
+Peshawar	പെഷവാർ	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Jeddah	ജിദ്ദ	SA	Mecca Region	21.490	39.186	4697
+Chennai	ചെന്നൈ	IN	Tamil Nadu	13.088	80.278	4681
+Chennai	චෙන්නායි	IN	Tamil Nadu	13.088	80.278	4681
+Kolkata	കൊൽക്കത്ത	IN	West Bengal	22.563	88.363	4631
+Yangon	യംഗോൺ	MM	Yangon	16.805	96.156	4478
+Kabul	കാബൂൾ	AF	Kabul	34.528	69.172	4435
+Kabul	කාබුල්	AF	Kabul	34.528	69.172	4435
+Nairobi	നയ്റോബി	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	නයිරෝබි	KE	Nairobi County	-1.283	36.817	4397
+Riyadh	റിയാദ്	SA	Riyadh Region	24.688	46.722	4206
+Chattogram	ചിറ്റഗോങ്	BD	Chittagong	22.338	91.832	3920
+Los Angeles	ലോസ് ആഞ്ചെലെസ്	US	California	34.052	-118.244	3821
+Dubai	ദുബായ്	AE	Dubai	25.077	55.309	3790
+Casablanca	കാസബ്ലങ്ക	MA	Casablanca-Settat	33.588	-7.611	3666
+Ankara	അങ്കാറ	TR	Ankara	39.920	32.854	3517
+Tangshan	ടാങ്ഷാൻ	CN	Hebei	39.644	118.183	3372
+Rawalpindi	റാവൽപിണ്ടി	PK	Punjab	33.597	73.048	3358
+Durban	ഡർബൻ	ZA	KwaZulu-Natal	-29.858	31.029	3338
+Madrid	മാഡ്രിഡ്	ES	Madrid	40.416	-3.703	3256
+Pune	പൂണെ	IN	Maharashtra	18.520	73.855	3124
+Pune	පූන්	IN	Maharashtra	18.520	73.855	3124
+Jaipur	ജയ്‌പൂർ	IN	Rajasthan	26.920	75.788	3046
+Caracas	കാരക്കാസ്	VE	Distrito Federal	10.488	-66.879	3000
+Kyiv	കീവ്	UA	Kyiv City	50.455	30.524	2952
+Buenos Aires	ബ്യൂണസ് അയേഴ്സ്	AR	Buenos Aires F.D.	-34.613	-58.377	2891
+Yinchuan	യിഞ്ചുവാൻ	CN	Ningxia	38.468	106.273	2859
+Toronto	ടോറോണ്ടോ	CA	Ontario	43.653	-79.384	2794
+Quito	ക്വിറ്റോ	EC	Pichincha	-0.230	-78.525	2782
+Brisbane	ബ്രിസ്ബെയ്ൻ	AU	Queensland	-27.468	153.028	2780
+Abuja	അബുജ	NG	FCT	9.058	7.495	2690
+Chicago	ഷിക്കാഗോ	US	Illinois	41.850	-87.650	2664
+Dakar	ഡാക്കർ	SN	Dakar	14.694	-17.444	2647
+Navi Mumbai	നവി മുംബൈ	IN	Maharashtra	19.037	73.016	2600
+Mogadishu	മൊഗാദിഷു	SO	Banaadir	2.037	45.344	2587
+Mogadishu	මොගඩිෂු	SO	Banaadir	2.037	45.344	2587
+Lucknow	ലഖ്‌നൗ	IN	Uttar Pradesh	26.839	80.923	2472
+Nagpur	നാഗ്‌പൂർ	IN	Maharashtra	21.146	79.085	2406
+Perth	പെർത്ത്	AU	Western Australia	-31.952	115.861	2384
+Daegu	ദേഗു	KR	Daegu	35.871	128.601	2366
+Algiers	അൾജിയേഴ്സ്	DZ	Algiers	36.732	3.087	2364
+Baku	ബക്കു	AZ	Baki	40.378	49.892	2351
+Houston	ഹ്യൂസ്റ്റൺ	US	Texas	29.763	-95.363	2314
+Mashhad	മശ്‌ഹദ്	IR	Razavi Khorasan	36.298	59.606	2307
+Brasília	ബ്രസീലിയ	BR	Federal District	-15.780	-47.930	2208
+Havana	ഹവാന	CU	Havana	23.133	-82.383	2164
+Paris	പാരിസ്	FR	Île-de-France	48.853	2.349	2139
+Coimbatore	കോയമ്പത്തൂർ	IN	Tamil Nadu	11.006	76.966	2137
+Pretoria	പ്രിട്ടോറിയ	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	ප්‍රිටෝරියා	ZA	Gauteng	-25.745	28.188	2113
+Aleppo	അലെപ്പോ	SY	Aleppo	36.201	37.161	2098
+La Paz	ലാ പാസ്	BO	La Paz Department	-16.500	-68.150	2005
+Indore	ഇൻ‌ഡോർ	IN	Madhya Pradesh	22.718	75.833	1994
+Tashkent	താഷ്കന്റ്	UZ	Tashkent	41.265	69.216	1978
+Accra	അക്ര	GH	Greater Accra	5.556	-0.197	1963
+Tijuana	ടീഹ്വാന	MX	Baja California	32.503	-117.004	1923
+Beirut	ബെയ്‌റൂത്ത്	LB	Beirut	33.893	35.502	1916
+Vadodara	വഡോദര	IN	Gujarat	22.299	73.208	1822
+Vadodara	වඩොඩරා	IN	Gujarat	22.299	73.208	1822
+Abu Dhabi	അബുദാബി	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	අබුඩාබි	AE	Abu Dhabi	24.451	54.397	1807
+Sharjah	ഷാർജ	AE	Sharjah	25.334	55.412	1800
+Bhopal	ഭോപ്പാൽ	IN	Madhya Pradesh	23.255	77.403	1798
+Minsk	മിൻസ്ക്	BY	Minsk City	53.900	27.567	1742
+Budapest	ബുഡാപെസ്റ്റ്	HU	Budapest	47.498	19.040	1741
+Soweto	සොවෙටෝ	ZA	Gauteng	-26.268	27.858	1695
+Barcelona	ബാഴ്സലോണ	ES	Catalonia	41.389	2.159	1686
+Patna	പട്ന	IN	Bihar	25.594	85.136	1684
+Mosul	മൊസൂൾ	IQ	Nineveh	36.335	43.119	1683
+Phoenix	ഫീനിക്സ്	US	Arizona	33.448	-112.074	1650
+Manila	මැනිලා	PH	National Capital Region	14.604	120.982	1600
+Philadelphia	ഫിലഡെൽഫിയ	US	Pennsylvania	39.952	-75.164	1574
+Damascus	ദമാസ്കസ്	SY	Damascus Governorate	33.510	36.291	1569
+Quetta	ക്വെറ്റ	PK	Balochistan	30.184	67.001	1566
+Quetta	ක්වේටා‍	PK	Balochistan	30.184	67.001	1566
+Auckland	ഓക്‌ലൻഡ്	NZ	Auckland	-36.849	174.763	1547
+San Antonio	സാൻ അന്റോണിയോ	US	Texas	29.424	-98.494	1527
+Stockholm	സ്റ്റോക്ക്‌ഹോം	SE	Stockholm	59.329	18.069	1515
+Makassar	Udjung Pandang	ID	South Sulawesi	-5.149	119.432	1474
+Adelaide	അഡിലെയ്‌ഡ്	AU	South Australia	-34.929	138.599	1469
+Madurai	മധുര	IN	Tamil Nadu	9.919	78.120	1466
+Kyoto	ക്യോത്തോ	JP	Kyoto	35.021	135.754	1464
+Kyoto	ක්යෝතෝ	JP	Kyoto	35.021	135.754	1464
+Kuala Lumpur	കോലാലമ്പൂർ	MY	Kuala Lumpur	3.141	101.687	1454
+Kathmandu	കാഠ്മണ്ഡു	NP	Bagmati Province	27.702	85.321	1442
+Kathmandu	කත්මන්ඩු	NP	Bagmati Province	27.702	85.321	1442
+Tirunelveli	തിരുനെൽ‌വേലി	IN	Tamil Nadu	8.727	77.684	1436
+Konya	കോന്യ	TR	Konya	37.871	32.485	1434
+Tabriz	ടാബ്രിസ്	IR	East Azerbaijan	38.080	46.292	1425
+Guadalajara	ഗൗതലജാറ	MX	Jalisco	20.677	-103.347	1386
+Antananarivo	ആന്റനനറീവൊ	MG	Analamanga	-18.914	47.536	1350
+Jamshedpur	ജംഷദ്‌പൂര്‍	IN	Jharkhand	22.803	86.185	1339
+Jamshedpur	ජම්ශෙඩ්පුර්	IN	Jharkhand	22.803	86.185	1339
+Dallas	ഡാളസ്	US	Texas	32.783	-96.807	1326
+Tripoli	ട്രിപ്പോളി	LY	Tripoli	32.887	13.187	1303
+Madinah	മദീന	SA	Medina Region	24.469	39.614	1300
+Amman	അമ്മാൻ	JO	Amman	31.955	35.945	1276
+Montevideo	മൊണ്ടേവീഡിയോ	UY	Montevideo Department	-34.903	-56.188	1271
+Dammam	ദമാം	SA	Eastern Province	26.434	50.103	1253
+Port-au-Prince	പോർട്ട്-ഔ-പ്രിൻസ്	HT	Ouest	18.543	-72.339	1235
+Meerut	മീററ്റ്	IN	Uttar Pradesh	28.980	77.706	1223
+Karbala	കർബല	IQ	Karbala	32.616	44.025	1219
+Srinagar	ശ്രീനഗർ	IN	Jammu and Kashmir	34.086	74.806	1206
+Ghāziābād	ഗാസിയാബാദ്	IN	Uttar Pradesh	28.665	77.439	1199
+Amritsar	അമൃത്‌സർ	IN	Punjab	31.622	74.875	1159
+Amritsar	අම්රිට්සාර්	IN	Punjab	31.622	74.875	1159
+Sofia	സോഫിയ	BG	Sofia-Capital	42.698	23.324	1153
+Anyang	അൻയാങ്	CN	Henan	36.096	114.383	1147
+Vijayawada	വിജയവാഡ	IN	Andhra Pradesh	16.507	80.647	1143
+Kigali	කිගාලි	RW	Kigali	-1.950	30.059	1133
+Ranchi	റാഞ്ചി	IN	Jharkhand	23.343	85.309	1120
+Oslo	ഓസ്ലൊ	NO	Oslo	59.913	10.746	1083
+Jabalpur	ജബൽ‌പൂർ	IN	Madhya Pradesh	23.167	79.950	1082
+Visakhapatnam	വിശാഖപട്ടണം	IN	Andhra Pradesh	17.680	83.202	1063
+Kirkuk	കിർകുക്ക്	IQ	Kirkuk	35.468	44.392	1031
+Ashgabat	അഷ്ഗാബാദ്	TM	Ashgabat	37.950	58.383	1030
+Raipur	റായ്‌പൂർ	IN	Chhattisgarh	21.233	81.633	1027
+Dublin	ഡബ്ലിൻ	IE	Leinster	53.333	-6.249	1024
+Tiruchirappalli	തിരുച്ചിറപ്പള്ളി	IN	Tamil Nadu	10.816	78.697	1023
+Ottawa	ഓട്ടവ	CA	Ontario	45.411	-75.698	1017
+Volgograd	වොල්ගාග්‍රාද්	RU	Volgograd Oblast	48.714	44.498	1014
+Fort Worth	ഫോർട്ട് വർത്ത്	US	Texas	32.725	-97.321	1008
+Austin	ഓസ്റ്റിൻ	US	Texas	30.267	-97.743	974
+Chandigarh	ചണ്ഢീഗഡ്	IN	Chandigarh	30.736	76.788	971
+Tiruppur	തിരുപ്പൂർ	IN	Tamil Nadu	11.115	77.355	963
+Guwahati	ഗുവഹാത്തി	IN	Assam	26.184	91.746	962
+Mysuru	മൈസൂരു	IN	Karnataka	12.298	76.639	921
+Mysuru	මයිසූර්	IN	Karnataka	12.298	76.639	921
+Salem	സേലം	IN	Tamil Nadu	11.654	78.155	917
+Sialkot	സിയാൽകോട്ട്	PK	Punjab	32.493	74.531	912
+Odesa	Udessa	UA	Odesa	46.486	30.744	907
+Donetsk	ഡൊണെറ്റ്സ്ക്	UA	Donetsk	48.023	37.802	902
+Bishkek	ബിഷ്കെക്ക്	KG	Bishkek	42.870	74.590	900
+Gurugram	ഗുഡ്‌ഗാവ്	IN	Haryana	28.460	77.026	887
+Gurugram	ගර්ජෝන්	IN	Haryana	28.460	77.026	887
+Jalandhar	ജലന്ധർ	IN	Punjab	31.326	75.579	869
+Jalandhar	ජලන්ධර්	IN	Punjab	31.326	75.579	869
+Tegucigalpa	ടെഗൂസിഗാൽപ	HN	Francisco Morazán Department	14.082	-87.207	851
+Al Ain City	അൽ ഐൻ	AE	Abu Dhabi	24.192	55.761	847
+Vientiane	വിയന്റിയൻ	LA	Vientiane Prefecture	17.967	102.600	841
+San Francisco	സാൻ ഫ്രാൻസിസ്കോ	US	California	37.775	-122.419	828
+San Francisco	සැන් ෆ්‍රැන්සිස්කෝ	US	California	37.775	-122.419	828
+Dandong	ഡാൻദോങ്	CN	Liaoning	40.129	124.395	816
+Muscat	മസ്കറ്റ്	OM	Muscat	23.584	58.408	797
+Thiruvananthapuram	തിരുവനന്തപുരം	IN	Kerala	8.486	76.949	788
+Bareilly	ബറേലി	IN	Uttar Pradesh	28.367	79.432	745
+Amsterdam	ആംസ്റ്റർഡാം	NL	North Holland	52.374	4.890	742
+Amsterdam	ඈම්ස්ටර්ඩෑම්	NL	North Holland	52.374	4.890	742
+Shah Alam	ഷാ ആലം	MY	Selangor	3.085	101.533	741
+Shah Alam	ශා ඇලම්	MY	Selangor	3.085	101.533	741
+Denver	ഡെൻവർ	US	Colorado	39.739	-104.985	729
+Mississauga	මිසිසාගා	CA	Ontario	43.579	-79.658	718
+Warangal	വാറങ്കൽ	IN	Telangana	18.000	79.583	705
+Sarajevo	സരയാവോ	BA	Federation of B&H	43.849	18.356	697
+Tunis	ടൂണിസ്സ്	TN	Tunis Governorate	36.819	10.166	693
+Ta’if	താഇഫ്	SA	Mecca Region	21.270	40.416	689
+Ta’if	ටායිෆ්	SA	Mecca Region	21.270	40.416	689
+Gorakhpur	ഗോരഖ്പൂർ	IN	Uttar Pradesh	26.766	83.369	674
+Guntur	ഗുണ്ടൂർ	IN	Andhra Pradesh	16.300	80.457	670
+Guntur	ගන්ටර්	IN	Andhra Pradesh	16.300	80.457	670
+Tabuk	തബൂക്ക്	SA	Tabuk Region	28.400	36.572	667
+Zagreb	സാഗ്രെബ്	HR	Zagreb	45.814	15.978	664
+Helsinki	ഹെൽസിങ്കി	FI	Uusimaa	60.170	24.935	659
+Acapulco de Juárez	അക്കാപുൽകോ	MX	Guerrero	16.849	-99.909	659
+Brampton	ബ്രംപ്ടൺ	CA	Ontario	43.683	-79.766	656
+Brampton	බ්‍රැම්ටන්	CA	Ontario	43.683	-79.766	656
+Boston	ബോസ്റ്റൺ	US	Massachusetts	42.358	-71.060	654
+Macau	മകൗ	MO		22.201	113.546	649
+Colombo	കൊളംബോ	LK	Western Province	6.935	79.849	648
+Colombo	කොළඹ	LK	Western Province	6.935	79.849	648
+Colombo	ෙකාළඹ	LK	Western Province	6.935	79.849	648
+Las Vegas	ലാസ് വെയ്ഗസ്	US	Nevada	36.175	-115.137	642
+Likasi	ලිකසි	CD	Haut-Katanga	-10.983	26.738	636
+Kochi	കൊച്ചി	IN	Kerala	9.940	76.260	634
+Düsseldorf	ഡൂസൽഡോർഫ്	DE	North Rhine-Westphalia	51.223	6.779	619
+Stuttgart	സ്റ്റുട്ട്ഗാർട്ട്	DE	Baden-Wurttemberg	48.782	9.177	613
+Cuttack	കട്ടക്	IN	Odisha	20.465	85.879	610
+Jhang Sadr	ජන්ග් සදර්	PK	Punjab	31.270	72.317	607
+Benoni	ബെനോനി	ZA	Gauteng	-26.188	28.321	605
+Islamabad	ഇസ്ലാമബാദ്	PK	Islamabad	33.721	73.043	602
+Jamnagar	ජම්නගර්	IN	Gujarat	22.473	70.067	601
+Baltimore	ബാൾട്ടിമോർ	US	Maryland	39.290	-76.612	586
+Jammu	ജമ്മു	IN	Jammu and Kashmir	32.735	74.862	576
+Hamilton	හැමිල්ටන්	CA	Ontario	43.250	-79.850	569
+Manchester	മാഞ്ചസ്റ്റർ	GB	England	53.481	-2.237	569
+Asmara	അസ്മാറ	ER	Maekel	15.338	38.932	564
+Bloemfontein	ബ്ലൂംഫൗണ്ടെയിൻ	ZA	Free State	-29.121	26.214	557
+Kozhikode	കോഴിക്കോട്	IN	Kerala	11.248	75.780	550
+Kozhikode	കോഴിക്കോട് ജില്ല	IN	Kerala	11.248	75.780	550
+Kalaburagi	ഗുൽബർഗ	IN	Karnataka	17.336	76.838	543
+Ajmer	അജ്മീർ	IN	Rajasthan	26.452	74.639	542
+Oujda	Udzda	MA	Oriental	34.681	-1.909	540
+Oujda	Udzhda	MA	Oriental	34.681	-1.909	540
+Antwerp	ആന്റ്‌വെർപ്	BE	Flanders	51.220	4.400	529
+Dehradun	ഡെറാഡൂൺ	IN	Uttarakhand	30.324	78.034	522
+Erode	ഈറോഡ്	IN	Tamil Nadu	11.343	77.727	522
+Durgapur	ദുർഗാപൂർ	IN	West Bengal	23.516	87.308	519
+Durgapur	ദുർഗാപൂർ  പശ്ചിമ ബംഗാൾ	IN	West Bengal	23.516	87.308	519
+Ulhasnagar	උල්හාස්නගර්	IN	Maharashtra	19.217	73.150	517
+Ujjain	Uddzhajn	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	Uddzsain	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	Udzaina	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	Udzainas	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	Udzajin	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	Udzdzain	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	Udzhdzhajn	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	ഉജ്ജയിൻ	IN	Madhya Pradesh	23.182	75.776	515
+Ujjain	උජ්ජයින්	IN	Madhya Pradesh	23.182	75.776	515
+Edinburgh	എഡിൻബറോ	GB	Scotland	55.952	-3.196	515
+Toulouse	ടൂളൂസ്	FR	Occitanie	43.604	1.444	512
+Atlanta	അറ്റ്‌ലാന്റാ നഗരം	US	Georgia	33.749	-84.388	511
+Kikwit	කික්විට්	CD	Kwilu	-5.041	18.816	509
+Mangaluru	മംഗളൂരു	IN	Karnataka	12.917	74.856	499
+Liverpool	ലിവർപൂൾ	GB	England	53.411	-2.978	497
+Belagavi	ബെൽഗാം	IN	Karnataka	15.852	74.504	490
+Vellore	വെല്ലൂർ	IN	Tamil Nadu	12.918	79.133	485
+Najaf	നജഫ്‌	IQ	Najaf	32.026	44.346	483
+Mandaluyong City	මණ්ඩලුයෝන්ග්	PH	National Capital Region	14.583	121.041	466
+Udaipur		IN	Rajasthan	24.586	73.713	451
+Udaipur	Udajpur	IN	Rajasthan	24.586	73.713	451
+Udaipur	udaipuleu	IN	Rajasthan	24.586	73.713	451
+Udaipur	udaipura	IN	Rajasthan	24.586	73.713	451
+Udaipur	udaipuru	IN	Rajasthan	24.586	73.713	451
+Udaipur	udayapur	IN	Rajasthan	24.586	73.713	451
+Udaipur	udayapura	IN	Rajasthan	24.586	73.713	451
+Udaipur	udayapuram	IN	Rajasthan	24.586	73.713	451
+Udaipur	ഉദയ്‌പൂർ	IN	Rajasthan	24.586	73.713	451
+Sandakan	ശാന്തകൻ	MY	Sabah	5.840	118.118	439
+Tel Aviv	ടെൽ അവീവ്	IL	Tel Aviv	32.081	34.781	433
+East Jerusalem	കിഴക്കൻ ജറൂസലേം	PS	West Bank	31.783	35.234	428
+Bratislava	ബ്രാട്ടിസ്‌ലാവ	SK	Bratislava Region	48.148	17.107	424
+Christchurch	ക്രൈസ്റ്റ്‌ചർച്ച്‍	NZ	Canterbury	-43.533	172.633	419
+Tirana	ടിറാന	AL	Tirana	41.327	19.819	418
+Zürich	സൂറിച്ച്	CH	Zurich	47.367	8.550	415
+Thoothukudi	തൂത്തുക്കുടി തുറമുഖം	IN	Tamil Nadu	8.767	78.134	411
+Agartala	അഗർത്തല	IN	Tripura	23.836	91.279	400
+Tallinn	ടാലിൻ	EE	Harjumaa	59.437	24.754	394
+Lobito	ලොබිටෝ	AO	Benguela	-12.364	13.536	393
+Arlington	ആർലിങ്ടൺ	US	Texas	32.736	-97.108	388
+Khamis Mushait	ഖമീസ് മുശൈത്ത്	SA	'Asir Region	18.300	42.733	388
+Wellington	വെല്ലിംഗ്ടൺ	NZ	Wellington Region	-41.287	174.776	382
+Bhawana	භාවානා	PK	Punjab	31.569	72.649	374
+Seremban	സിരമ്പാൻ	MY	Negeri Sembilan	2.730	101.938	373
+Cardiff	കാർഡിഫ്	GB	Wales	51.480	-3.180	372
+Bharatpur	ഭരത്പൂർ	NP	Bagmati Province	27.680	84.436	369
+Bharatpur	භාරත්පුර්	NP	Bagmati Province	27.680	84.436	369
+Cascavel	റാറ്റിൽസ്നേക്	BR	Paraná	-24.956	-53.455	368
+Canberra	കാൻബറ	AU	Australian Capital Territory	-35.283	149.128	368
+Canberra	කැන්බරා	AU	Australian Capital Territory	-35.283	149.128	368
+Florence	ഫ്ലോറൻസ്	IT	Tuscany	43.779	11.246	367
+Kollam	കൊല്ലം	IN	Kerala	8.881	76.585	367
+Mingora	මින්ගෝරා	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Muzaffarpur	මුසෆර්පුර්	IN	Bihar	26.123	85.391	354
+Doha	ദോഹ	QA	Baladiyat ad Dawhah	25.285	51.531	345
+Cuernavaca	കെർണവാക്കാ	MX	Morelos	18.926	-99.231	339
+Randburg	රැන්ඩ්බර්ග්	ZA	Gauteng	-26.094	28.001	337
+Mathura	മഥുര	IN	Uttar Pradesh	27.503	77.672	331
+Chānda	චන්ද්‍රපුර්	IN	Maharashtra	19.951	79.295	328
+Vijayapura	ബിജാപ്പൂർ	IN	Karnataka	16.824	75.715	327
+Roodepoort	රූඩේපූර්ට්	ZA	Gauteng	-26.163	27.872	326
+Birkenhead	ബ്രിക്കൻഹെഡ്	GB	England	53.393	-3.015	325
+Shivamogga	ഷിമോഗ	IN	Karnataka	13.932	75.568	323
+Alwar	අල්වාර්	IN	Rajasthan	27.562	76.625	323
+Lexington	ലെക്സിങ്ടൺ	US	Kentucky	37.989	-84.478	320
+Thrissur	തൃശ്ശൂർ	IN	Kerala	10.517	76.217	316
+Miri	മിറി	MY	Sarawak	4.399	113.992	301
+San Pablo	සැන් පැබ්ලෝ	PH	Calabarzon	14.068	121.326	300
+Fergana	ഫെർഗാന	UZ	Fergana	40.384	71.784	299
+Boma	බොමා	CD	Bas-Congo	-5.851	13.054	297
+Darbhanga	දර්භංගා	IN	Bihar	26.152	85.897	296
+Rufisque	රුෆිස්ක්	SN	Dakar	14.715	-17.273	295
+Greater Noida	මහා නොයිඩා	IN	Uttar Pradesh	28.496	77.536	294
+Noida	നോയ്ഡ	IN	Uttar Pradesh	28.580	77.330	294
+Aizawl	ഐസോൾ	IN	Mizoram	23.729	92.718	293
+Dindigul	ദിണ്ടിഗൽ	IN	Tamil Nadu	10.369	77.980	293
+Thanjavur	തഞ്ചാവൂർ	IN	Tamil Nadu	10.785	79.139	291
+Thanjavur	තැන්ජවුර්	IN	Tamil Nadu	10.785	79.139	291
+Anchorage	ആങ്കറേജ്	US	Alaska	61.218	-149.900	290
+Bathinda	ബഠിംഡാ	IN	Punjab	30.207	74.939	286
+Haifa	ഹൈഫ	IL	Haifa	32.813	34.999	285
+Plano	പ്ലേനോ	US	Texas	33.020	-96.699	284
+Valparaíso	വൽപറാസിയോ	CL	Valparaiso	-33.036	-71.630	282
+Valparaíso	වල්පරයිසෝ	CL	Valparaiso	-33.036	-71.630	282
+Purnia	පුමියා	IN	Bihar	25.779	87.474	282
+Bukhara	ബുഖാറ	UZ	Bukhara	39.770	64.431	280
+Poltava	പോൾട്ടാവ	UA	Poltava	49.589	34.554	280
+Strasbourg	സ്ട്രാസ്ബർഗ്	FR	Grand Est	48.584	7.746	275
+Rourkela	റൂർക്കേല	IN	Odisha	22.225	84.864	273
+Petaẖ Tiqva	പെറ്റ ടിക്വ	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	පෙටා ටික්වා	IL	Central District	32.089	34.887	270
+Dessie	දෙස්සී	ET	Amhara	11.133	39.633	270
+Durg	ඩර්ග්	IN	Chhattisgarh	21.191	81.276	269
+Russeifa	റുസെയ്ഫ	JO	Zarqa	32.018	36.046	268
+Aachen	ആക്കൻ	DE	North Rhine-Westphalia	50.777	6.083	265
+Chandler	චන්ද්ලර්	US	Arizona	33.306	-111.841	261
+Hobart	හෝබාර්ට්	AU	Tasmania	-42.879	147.329	255
+Bharatpur	ഭരത്പൂർ	IN	Rajasthan	27.217	77.490	253
+Bharatpur	භාරත්පුර්	IN	Rajasthan	27.217	77.490	253
+Begusarai	බෙගුසරයි	IN	Bihar	25.419	86.134	252
+Jimma	ජිම්මා	ET	Oromiya	7.673	36.834	251
+Al ‘Āshir min Ramaḑān	දසවන රාමදාන් නගරය	EG	Sharqia	30.296	31.746	246
+Northampton	നോർത്താംപ്റ്റൺ	GB	England	52.250	-0.883	246
+Alappuzha	ആലപ്പുഴ	IN	Kerala	9.490	76.326	241
+Temuco	ടെമ്യൂകോ	CL	Araucania	-38.736	-72.597	238
+Sylhet	സിൽഹെറ്റ്	BD	Sylhet Division	24.899	91.872	237
+Garland	ഗാർലന്റ്	US	Texas	32.913	-96.639	237
+Garland	ගාලන්ඩ්	US	Texas	32.913	-96.639	237
+Irving	എർവിങ്	US	Texas	32.814	-96.949	237
+Irving	අර්වින්ග්	US	Texas	32.814	-96.949	237
+Centurion	സെഞ്ചൂറിയൻ	ZA	Gauteng	-25.859	28.186	237
+Georgetown	ജോർജ്ജ് ടൗൺ	GY	Demerara-Mahaica	6.804	-58.155	235
+Sivakasi	ശിവകാശി	IN	Tamil Nadu	9.450	77.798	235
+Karur	കരൂർ	IN	Tamil Nadu	10.958	78.081	234
+Ooty	Udagamandalam	IN	Tamil Nadu	11.413	76.695	233
+Ooty	Udakamandalam	IN	Tamil Nadu	11.413	76.695	233
+Ooty	Udhagai	IN	Tamil Nadu	11.413	76.695	233
+Ooty	Udhagamandalam	IN	Tamil Nadu	11.413	76.695	233
+Ooty	udagamandalama	IN	Tamil Nadu	11.413	76.695	233
+Ooty	udakamandaramu	IN	Tamil Nadu	11.413	76.695	233
+Ooty	udhagamandalama	IN	Tamil Nadu	11.413	76.695	233
+Magugpo Poblacion	ටගුම්	PH	Davao Region	7.447	125.805	233
+Fremont	ഫ്രിമോണ്ട്	US	California	37.548	-121.989	232
+Fremont	ෆ්‍රිමන්ට්	US	California	37.548	-121.989	232
+Tripoli	ട്രിപ്പൊളി	LB	North Lebanon	34.434	35.844	229
+Ashdod	അഷ്ദോദ്	IL	Southern District	31.792	34.650	229
+Netanya	නෙටන්යා	IL	Central District	32.333	34.859	228
+Nassau	നാസോ	BS	New Providence	25.058	-77.343	228
+Puerto Vallarta	පුවර්ටෝ වල්ලර්ටා	MX	Jalisco	20.617	-105.230	224
+Ramadi	റമാദി	IQ	Anbar	33.421	43.308	224
+Kanchipuram	കാഞ്ചീപുരം	IN	Tamil Nadu	12.835	79.700	222
+Dehiwala-Mount Lavinia	දෙහිවල-ගල්කිස්ස	LK	Western Province	6.840	79.871	220
+Eluru	එලුරු	IN	Andhra Pradesh	16.713	81.104	218
+Gojra	ගොජ්රා	PK	Punjab	31.149	72.683	214
+Bukit Mertajam	බුකිට් මෙර්ටජාම්	MY	Penang	5.363	100.467	212
+Panabo	පැනබෝ	PH	Davao Region	7.308	125.684	211
+Abha	അബഹ	SA	'Asir Region	18.216	42.505	211
+Anand	ആനന്ദ്	IN	Gujarat	22.553	72.955	209
+Ongole	ഓങ്‌ഗോൾ	IN	Andhra Pradesh	15.504	80.045	208
+Oxnard	ഓക്സ്നാർഡ്	US	California	34.197	-119.177	207
+Oxnard	ඔක්ස්නර්ඩ්	US	California	34.197	-119.177	207
+Trieste	ട്രിയെസ്റ്റെ	IT	Friuli Venezia Giulia	45.650	13.777	204
+Moreno Valley	මොරේනෝ වැලි	US	California	33.938	-117.231	204
+Secunderabad	സെക്കന്ദ്രാബാദ്	IN	Telangana	17.504	78.543	204
+Deoghar	ദേവ്ഘർ	IN	Jharkhand	24.490	86.699	203
+Cabo San Lucas	කබෝ සැන් ලුකස්	MX	Baja California Sur	22.891	-109.912	203
+Little Rock	ලිට්ල් රොක්	US	Arkansas	34.746	-92.290	203
+Tallahassee	ടലഹാസി	US	Florida	30.438	-84.281	202
+Nicosia	നിക്കോഷ്യ	CY	Nicosia	35.173	33.354	200
+Bulandshahr	බුලන්ඩ්ශාර්	IN	Uttar Pradesh	28.404	77.858	199
+Aberdeen	അബർഡീൻ	GB	Scotland	57.144	-2.098	199
+Akron	അക്രോൺ	US	Ohio	41.081	-81.519	198
+Ahmadpur East	නැගෙනහිර ඇහැමඩ්පූර්	PK	Punjab	29.143	71.258	197
+Maharagama	මහරගම	LK	Western Province	6.848	79.927	195
+Bago City	බැගෝ	PH	Western Visayas	10.533	122.833	193
+Uji	Udyi	JP	Kyoto	34.890	135.803	193
+Uji	Udzhi	JP	Kyoto	34.890	135.803	193
+Uji	Udzi	JP	Kyoto	34.890	135.803	193
+Uji	Udzis	JP	Kyoto	34.890	135.803	193
+Uji	Uđi	JP	Kyoto	34.890	135.803	193
+Hamilton	ഹാമിൽടൺ	NZ	Waikato Region	-37.783	175.283	192
+Peoria	പിയോറിയ	US	Arizona	33.581	-112.237	191
+Peoria	පියෝරියා	US	Arizona	33.581	-112.237	191
+Ashaiman	අසහියාමන්	GH	Greater Accra	5.700	-0.035	191
+Grand Prairie	ഗ്രാൻഡ് പ്രയറി	US	Texas	32.746	-96.998	188
+Raebareli	റായ്ബറേലി	IN	Uttar Pradesh	26.231	81.233	186
+Haridwar	ഹരിദ്വാർ	IN	Uttarakhand	29.948	78.160	186
+Breda	බ්‍රෙදා	NL	North Brabant	51.587	4.776	184
+Sacaba	සකබා	BO	Cochabamba	-17.398	-66.038	181
+Chandannagar	ചന്ദൻനഗർ	IN	West Bengal	22.862	88.368	181
+Berazategui	බෙරසටෙගුයි	AR	Buenos Aires	-34.765	-58.213	181
+Neyveli	നെയ്‌വേലി	IN	Tamil Nadu	11.609	79.499	179
+Potchefstroom	പൊച്ചെഫെസ്ട്രൂം	ZA	North West	-26.717	27.100	178
+Pathānkot	പത്താൻകോട്ട്	IN	Punjab	32.275	75.653	174
+Cuddalore	കടലൂർ	IN	Tamil Nadu	11.756	79.767	174
+Shimla	ഷിംല	IN	Himachal Pradesh	31.104	77.167	174
+Myeik	ම්යෙක්	MM	Tanintharyi Region	12.440	98.600	173
+Quillacollo	ක්විලාකොල්ලෝ	BO	Cochabamba	-17.392	-66.278	172
+Jaffna	ജാഫ്ന	LK	Northern Province	9.668	80.007	169
+Jaffna	යාපනය	LK	Northern Province	9.668	80.007	169
+Toulon	ടൂളാൻ	FR	Provence-Alpes-Côte d'Azur	43.124	5.928	169
+Moratuwa	මොරටුව	LK	Western Province	6.773	79.882	168
+Hasilpur	හැසිල්පුර් ටෙහ්සිල්	PK	Punjab	29.692	72.546	168
+Hollywood	ഹോളിവുഡ്	US	California	34.098	-118.327	168
+Kumbakonam	കുംഭകോണം	IN	Tamil Nadu	10.962	79.391	167
+Khobar	ഖോബാർ	SA	Eastern Province	26.279	50.208	166
+Udupi		IN	Karnataka	13.335	74.746	165
+Udupi	Udipi	IN	Karnataka	13.335	74.746	165
+Udupi	Udupis	IN	Karnataka	13.335	74.746	165
+Udupi	Udupisa	IN	Karnataka	13.335	74.746	165
+Udupi	uddapi	IN	Karnataka	13.335	74.746	165
+Udupi	udoupi	IN	Karnataka	13.335	74.746	165
+Udupi	udpi	IN	Karnataka	13.335	74.746	165
+Udupi	udupimandalam	IN	Karnataka	13.335	74.746	165
+Udupi	uduppi	IN	Karnataka	13.335	74.746	165
+Udupi	ഉഡുപ്പി	IN	Karnataka	13.335	74.746	165
+Udupi	උඩුපි	IN	Karnataka	13.335	74.746	165
+Corona	කොරෝනා	US	California	33.875	-117.566	164
+McKinney	മക്കിന്നി	US	Texas	33.198	-96.615	163
+Kunduz	കുന്ദൂസ്	AF	Kunduz	36.729	68.857	162
+Tauranga	ടൗരാംഗ	NZ	Bay of Plenty	-37.686	176.167	161
+George Town	ജോർജ്ജ് ടൗൺ	MY	Penang	5.411	100.335	158
+Hayward	ഹേവാർഡ്	US	California	37.669	-122.081	158
+Hayward	හේවර්ඩ්	US	California	37.669	-122.081	158
+Vidisha	വിദിഷ	IN	Madhya Pradesh	23.526	77.811	156
+Tema	ටෙමා	GH	Greater Accra	5.670	-0.017	156
+Port Louis	പോർട്ട് ലൂയിസ്	MU	Port Louis	-20.162	57.499	155
+Bumba	බම්බා	CD	Mongala	2.188	22.468	155
+Frisco	ഫ്രിസ്കോ	US	Texas	33.151	-96.824	154
+Limassol	ലിമസ്സോൾ	CY	Limassol	34.684	33.038	154
+Pomona	പൊമോന	US	California	34.055	-117.752	153
+Pomona	පොමෝනා	US	California	34.055	-117.752	153
+Cairns	කෙයාන්ස්	AU	Queensland	-16.924	145.766	153
+Porbandar	പോർബന്തർ	IN	Gujarat	21.642	69.609	153
+Escondido	എസ്കോണ്ടിഡോ	US	California	33.119	-117.086	151
+Escondido	එස්කොන්ඩිඩෝ	US	California	33.119	-117.086	151
+Anantnag	അനന്ത്നാഗ്	IN	Jammu and Kashmir	33.731	75.154	151
+Jaranwala	ජරන්වලා	PK	Punjab	31.333	73.419	150
+Dili	ദിലി	TL	Dili Municipality	-8.559	125.574	150
+Dili	දිලි	TL	Dili Municipality	-8.559	125.574	150
+Playa del Carmen	ප්ලයා දෙල් කර්මෙන්	MX	Quintana Roo	20.627	-87.080	150
+Ciudad Delicias	ඩෙලිසියාස්	MX	Chihuahua	28.190	-105.470	148
+Manama	മനാമ	BH	Manama	26.228	50.586	147
+Debre Birhan	දෙබ්රේ බර්හාන්	ET	Amhara	9.680	39.533	147
+Cambridge	കേംബ്രിഡ്ജ്	GB	England	52.200	0.117	146
+Dibrugarh	ദിബ്രുഗഢ്	IN	Assam	27.480	94.908	145
+Mesquite	മെസ്ക്വിറ്റ്	US	Texas	32.767	-96.599	145
+Torrance	ටොරන්ස්	US	California	33.836	-118.341	144
+Shillong	ഷില്ലോങ്ങ്	IN	Meghalaya	25.569	91.883	143
+Okinawa	ඔකිනාවා	JP	Okinawa	26.336	127.801	143
+Shahrisabz	ഷാഹ്രിസാബ്‍സ്	UZ	Qashqadaryo	39.058	66.834	143
+Myingyan	මින්යැන්	MM	Mandalay Region	21.460	95.388	142
+Darwin	ഡാർവിൻ	AU	Northern Territory	-12.461	130.842	140
+Damoh	ദമോഹ്	IN	Madhya Pradesh	23.833	79.442	140
+Haldwani	හල්ඩ්වානි	IN	Uttarakhand	29.223	79.529	139
+Srikakulam	ශ්‍රීකකුලම්	IN	Andhra Pradesh	18.299	83.898	138
+Negombo	මීගමුව	LK	Western Province	7.208	79.836	137
+Hinthada	හින්තාදා	MM	Ayeyarwady	17.649	95.457	135
+Warren	වොරන්	US	Michigan	42.490	-83.013	134
+Milagro	මිලාග්රෝ	EC	Guayas	-2.134	-79.593	134
+Carrollton	കരോൾട്ടൺ	US	Texas	32.954	-96.890	133
+Palakkad	പാലക്കാട്	IN	Kerala	10.773	76.654	133
+Kombolcha	කොම්බෝල්චා	ET	Amhara	11.082	39.743	132
+Isidro Casanova	ඉසිද්‍රෝ කැසනොවා	AR	Buenos Aires	-34.700	-58.587	132
+Denton	ഡെന്റൺ	US	Texas	33.215	-97.133	131
+Lashio	ලශියෝ	MM	Shan State	22.936	97.750	131
+Udon Thani		TH	Udon Thani	17.416	102.786	131
+Udon Thani	Udaun Thani	TH	Udon Thani	17.416	102.786	131
+Udon Thani	Udon Tani	TH	Udon Thani	17.416	102.786	131
+Udon Thani	Udon-Tkhani	TH	Udon Thani	17.416	102.786	131
+Udon Thani	Udonthani	TH	Udon Thani	17.416	102.786	131
+Udon Thani	Udonthanis	TH	Udon Thani	17.416	102.786	131
+Udon Thani	Udontkhani	TH	Udon Thani	17.416	102.786	131
+Udon Thani	Udorn	TH	Udon Thani	17.416	102.786	131
+Udon Thani	Udorndhani	TH	Udon Thani	17.416	102.786	131
+Udon Thani	Udornthani	TH	Udon Thani	17.416	102.786	131
+Udon Thani	udana thani	TH	Udon Thani	17.416	102.786	131
+Udon Thani	udona thani	TH	Udon Thani	17.416	102.786	131
+Udon Thani	udontani	TH	Udon Thani	17.416	102.786	131
+New Haven	නිව් හේවන්	US	Connecticut	41.308	-72.928	130
+Roseville	റോസ്‍വില്ലെ	US	California	38.752	-121.288	130
+Nankana Sahib	නන්කනා සාහිබ්	PK	Punjab	31.450	73.707	130
+Sakakah	സകാക	SA	Al Jawf Region	29.970	40.206	128
+Koidu	කොඉඩු ටවුන් සෙෆාදු	SL	Eastern Province	8.644	-10.971	128
+Bayawan	බයාවන්	PH	Central Visayas	9.365	122.804	127
+Maxixe	මැක්සික්සේ	MZ	Inhambane Province	-23.860	35.347	126
+Ise	Udiyamada	JP	Mie	34.483	136.700	124
+Wuda	Ud	CN	Inner Mongolia	39.499	106.712	123
+Wuda	Uda	CN	Inner Mongolia	39.499	106.712	123
+Victorville	വിക്ടർവില്ലെ	US	California	34.536	-117.291	122
+Victorville	වික්ටර්විල්	US	California	34.536	-117.291	122
+Bern	ബേൺ	CH	Bern	46.948	7.447	122
+Berkeley	ബർക്കിലി	US	California	37.872	-122.273	121
+Berkeley	බර්කර්ලි	US	California	37.872	-122.273	121
+Malindi	මලින්ඩි	KE	Kilifi County	-3.218	40.117	120
+Reykjavík	റെയിക്യാവിക്	IS	Capital Region	64.135	-21.895	119
+Independence	ඉන්ඩිපෙන්ඩන්ස්	US	Missouri	39.091	-94.416	117
+El Monte	എൽ മോണ്ടെ	US	California	34.069	-118.028	117
+El Monte	එල් මොන්ටේ	US	California	34.069	-118.028	117
+Round Rock	රවුන්ඩ්රොක්	US	Texas	30.508	-97.679	116
+Ar Rifā‘	රිෆා	BH	Southern Governorate	26.130	50.555	115
+Balkh	ബൽഖ്	AF	Balkh	36.756	66.897	115
+Downey	ഡൌനി	US	California	33.940	-118.133	114
+Downey	ඩවුනි	US	California	33.940	-118.133	114
+Lower Hutt	ලෝවර් හට්	NZ	Wellington Region	-41.217	174.917	114
+Dumaguete	ඩුමගුටේ	PH	Central Visayas	9.306	123.308	114
+Elgin	එල්ගිජ්	US	Illinois	42.037	-88.281	112
+Port Blair	പോർട്ട് ബ്ലെയർ	IN	Andaman and Nicobar	11.666	92.746	112
+Ballarat	බැලරට්	AU	Victoria	-37.566	143.850	112
+Bagalkot	බගල්කොට්	IN	Karnataka	16.187	75.696	112
+Kandy	കണ്ടി	LK	Central Province	7.291	80.634	112
+Kandy	මහනවර	LK	Central Province	7.291	80.634	112
+Inglewood	ഇങ്കിൾവുഡ്	US	California	33.962	-118.353	112
+Inglewood	ඉංග්ල්වුඩ්	US	California	33.962	-118.353	112
+Tuscaloosa	ടസ്കലൂസ	US	Alabama	33.210	-87.569	111
+Richardson	റിച്ചാർഡ്സൺ	US	Texas	32.948	-96.730	111
+Lowell	ලෝවෙල්	US	Massachusetts	42.633	-71.316	111
+Antioch	ആൻറിയോക്ക്	US	California	38.005	-121.806	111
+Antioch	ඇන්ටිඔක්	US	California	38.005	-121.806	111
+Manchester	മാഞ്ചസ്റ്റർ	US	New Hampshire	42.996	-71.455	110
+Manchester	මැන්චෙස්ටර්	US	New Hampshire	42.996	-71.455	110
+Kufa	കൂഫ	IQ	Najaf	32.051	44.440	110
+Richmond	റിച്ച്മണ്ട്	US	California	37.936	-122.348	110
+Richmond	රිච්මන්ඩ්	US	California	37.936	-122.348	110
+Talisay	ටලිසේ	PH	Western Visayas	10.738	122.967	109
+Thunder Bay	തണ്ടർ ബേ	CA	Ontario	48.382	-89.250	109
+Trincomalee	തിരുക്കോണമല	LK	Eastern Province	8.578	81.229	108
+Trincomalee	ත්‍රිකුණාමලය	LK	Eastern Province	8.578	81.229	108
+An Nuhūd	එන් නාහුඩ්	SD	West Kordofan	12.700	28.433	108
+Castelar	කැස්ටෙලා	AR	Buenos Aires	-34.651	-58.641	108
+Pompano Beach	පැම්පානෝ බීච්	US	Florida	26.238	-80.125	108
+Norwalk	නොර්වොක්	US	California	33.902	-118.082	107
+Sydney	සිඩ්නි	CA	Nova Scotia	46.135	-60.183	106
+Santa Maria	സാന്താ മരിയ	US	California	34.953	-120.436	105
+Santa Maria	සැන්ටා මරියා	US	California	34.953	-120.436	105
+Lakeland	ලේක්ලන්ඩ්	US	Florida	28.039	-81.950	104
+Clovis	ക്ലോവിസ്	US	California	36.825	-119.703	104
+Lewisville	ലൂയിസ്‌വിൽ	US	Texas	33.046	-96.994	104
+Roorkee	රූර්කි	IN	Uttarakhand	29.866	77.891	104
+El Cajon	എൽ കാജൻ	US	California	32.795	-116.963	104
+El Cajon	එල් කැජොන්	US	California	32.795	-116.963	104
+Udgīr		IN	Maharashtra	18.393	77.118	104
+Brandon	බ්‍රැන්ඩන්	US	Florida	27.938	-82.286	103
+Iğdır	udouru	TR	Iğdır	39.924	44.045	102
+Malappuram	മലപ്പുറം	IN	Kerala	11.042	76.082	101
+Malappuram	මලප්පුරම්	IN	Kerala	11.042	76.082	101
+Dartmouth	ഡാർട്മൗത്	CA	Nova Scotia	44.671	-63.577	101
+Dartmouth	ඩාට්මවුත්	CA	Nova Scotia	44.671	-63.577	101
+Vista	විස්ටා	US	California	33.200	-117.243	101
+Red Deer	റെഡ് ഡീർ	CA	Alberta	52.267	-113.802	101
+Red Deer	රෙඩ් දියර	CA	Alberta	52.267	-113.802	101
+Gangtok	ഗങ്ങ്ടോക്ക്	IN	Sikkim	27.326	88.612	100
+Kalmunai	කලමනෙ	LK	Eastern Province	7.409	81.835	100
+Udine		IT	Friuli Venezia Giulia	46.069	13.237	100
+Renala Khurd	රෙනාලා කුර්ඩ්	PK	Punjab	30.879	73.599	100
+Dhahran	ദഹ്റാൻ	SA	Eastern Province	26.289	50.114	100
+Santiago de Compostela	සන්තියාගෝ ඩි කොම්පොස්ටෙලා	ES	Galicia	42.881	-8.546	100
+Kohima	കൊഹിമ	IN	Nagaland	25.675	94.111	99
+Kapurthala Town	കപൂർത്തല	IN	Punjab	31.380	75.381	99
+Thimphu	തിംഫു	BT	Thimphu District	27.466	89.642	99
+Thimphu	තිම්පු	BT	Thimphu District	27.466	89.642	99
+Compton	കോംറ്റൺ	US	California	33.896	-118.220	98
+Compton	කොම්ප්ටන්	US	California	33.896	-118.220	98
+Silvassa	സിൽവാസ്സ	IN	Dadra and Nagar Haveli and Daman and Diu	20.274	72.997	98
+Allen	അല്ലെൻ	US	Texas	33.103	-96.671	98
+Tellicherry	തലശ്ശേരി	IN	Kerala	11.748	75.493	97
+Manjeri	മഞ്ചേരി	IN	Kerala	11.120	76.120	97
+Brockton	බ්‍රොක්ටන්	US	Massachusetts	42.083	-71.018	95
+Lod	ലുദ്ദ്	IL	Central District	31.953	34.892	94
+Santa Monica	සැන්ටා මොනිකා	US	California	34.019	-118.491	93
+Galle	ഗാലെ	LK	Southern Province	6.046	80.210	93
+Galle	ගාල්ල	LK	Southern Province	6.046	80.210	93
+Stevenage	സ്റ്റീവനേജ്	GB	England	51.902	-0.203	92
+San Leandro	സാൻ ലിയാൻഡ്രോ	US	California	37.725	-122.156	91
+Pollachi	പൊള്ളാച്ചി	IN	Tamil Nadu	10.658	77.008	90
+Point Pedro	පේදුරු තුඩුව	LK	Northern Province	9.817	80.233	90
+Hawthorne	ഹാവ്‍തോൺ	US	California	33.916	-118.353	88
+Hawthorne	හොතෝම්	US	California	33.916	-118.353	88
+Sugar Land	ഷുഗർലാൻഡ്	US	Texas	29.620	-95.635	88
+Livermore	ലിവർമോർ	US	California	37.682	-121.768	88
+Tagaytay	ක්රිසිඋමා	PH	Calabarzon	14.095	120.934	88
+Dapitan	ඩපිටන්	PH	Zamboanga Peninsula	8.656	123.423	88
+Tracy	ട്രാസി	US	California	37.740	-121.426	87
+Batticaloa	මඩකලපව	LK	Eastern Province	7.710	81.692	87
+Batticaloa	මඩකලපව නගරය	LK	Eastern Province	7.710	81.692	87
+Puli	പുലി	TW	Taiwan	23.966	120.970	86
+Adwa	අද්වා	ET	Tigray	14.163	38.899	86
+Chino	ഛൂലാ വിസ്റ്റ	US	California	34.012	-117.689	86
+Chino	චයිනෝ	US	California	34.012	-117.689	86
+Qufu	ചൂഫു	CN	Shandong	35.597	116.991	85
+St Albans	සෙන්ට් ඇල්බන්ස්	GB	England	51.750	-0.333	85
+Timbuktu	റ്റിംബക്റ്റൂ	ML	Tombouctou	16.773	-3.007	84
+Udhampur		IN	Jammu and Kashmir	32.924	75.136	84
+Udhampur	Udkhampur	IN	Jammu and Kashmir	32.924	75.136	84
+Udhampur	udamapura	IN	Jammu and Kashmir	32.924	75.136	84
+Udhampur	udhamapura	IN	Jammu and Kashmir	32.924	75.136	84
+Udhampur	udhamapuram	IN	Jammu and Kashmir	32.924	75.136	84
+Lake Forest	ലേക്ക് ഫോറസ്റ്റ്	US	California	33.647	-117.689	82
+Ratodero	රටෝදෙරෝ	PK	Sindh	27.802	68.289	82
+Ar Rass	അൽ റാസ്	SA	Al-Qassim Region	25.869	43.497	82
+Ar Rass	ආර් රස්	SA	Al-Qassim Region	25.869	43.497	82
+Rockhampton	රොක්හැම්ප්ටන්	AU	Queensland	-23.380	150.506	81
+Largo	ලාර්ගෝ	US	Florida	27.910	-82.788	81
+Lawrence	ലോറൻസ്	US	Massachusetts	42.707	-71.163	80
+Coffs Harbour	කොෆ්ස් හාර්බර්	AU	New South Wales	-30.296	153.114	79
+Valvedditturai	වලවෙටටතරෙය	LK	Northern Province	9.817	80.167	78
+Vanadzor	വനാഡ്‌സോർ	AM	Lori	40.807	44.497	78
+Gurdaspur	ഗുർദാസ്പൂർ	IN	Punjab	32.039	75.403	78
+Keningau	කෙනින්ගෞ	MY	Sabah	5.338	116.160	78
+Baldwin Park	ബാൾഡ്‍വിൻ പാർക്ക്	US	California	34.085	-117.961	77
+Badagara	വടകര	IN	Kerala	11.598	75.581	76
+Upland	അപ്ലാൻറ്	US	California	34.098	-117.648	76
+Matara	මාතර	LK	Southern Province	5.949	80.535	76
+San Ramon	സാൻ റമോൺ	US	California	37.780	-121.978	76
+Battaramulla South	බත්තරමුල්ල	LK	Western Province	6.896	79.918	76
+Evanston	എവൻസ്റ്റൺ	US	Illinois	42.041	-87.690	76
+Evanston	එවන්ස්ටන්	US	Illinois	42.041	-87.690	76
+Perris	പെരീസ്	US	California	33.783	-117.229	75
+Bethlehem	ബെത്‌ലഹേം	US	Pennsylvania	40.626	-75.370	75
+Bethlehem	බෙත්ලෙහෙම	US	Pennsylvania	40.626	-75.370	75
+Bhalwal	භාල්වල්	PK	Punjab	32.266	72.898	75
+Missouri City	മിസൗറി സിറ്റി	US	Texas	29.619	-95.538	74
+Taliparamba	തളിപ്പറമ്പ്	IN	Kerala	12.042	75.359	72
+Channapatna	ചന്നപട്ടണം	IN	Karnataka	12.651	77.207	72
+Koyilandy	കൊയിലാണ്ടി	IN	Kerala	11.438	75.693	72
+Pawtucket	පටෝකෙට්	US	Rhode Island	41.879	-71.383	72
+Redlands	රෙඩ්ලන්ඩ්ස්	US	California	34.056	-117.183	71
+Rancho Cordova	റാഞ്ചോ കൊർഡോവ	US	California	38.589	-121.303	71
+Panjim	പനജി	IN	Goa	15.496	73.826	71
+Beypore	ബേപ്പൂർ	IN	Kerala	11.172	75.806	71
+Koppal	കൊപ്പൽ	IN	Karnataka	15.345	76.155	71
+Sherwood Park	ෂර්වුඩ් පාර්ක්	CA	Alberta	53.517	-113.319	71
+Palani	പഴനി	IN	Tamil Nadu	10.450	77.521	70
+Basavakalyan	ബാസവകല്യാൺ	IN	Karnataka	17.874	76.950	70
+Walnut Creek	വാൽനട്ട് ക്രീക്ക്	US	California	37.906	-122.065	69
+Munnar	മൂന്നാർ	IN	Kerala	10.088	77.062	68
+Yorba Linda	യോർബ ലിൻഡ	US	California	33.889	-117.813	68
+Yorba Linda	යෝබ්‍රා ලින්ඩා	US	California	33.889	-117.813	68
+Woodbury	udeubeli	US	Minnesota	44.924	-92.959	68
+La Carlota	ලා කාර්ලොටා	PH	Western Visayas	10.424	122.921	68
+Jaisalmer	ജയ്സാൽമീർ	IN	Rajasthan	26.918	70.904	68
+Dambulla	ദംബുള്ള	LK	Central Province	7.860	80.652	67
+Dambulla	දඹුල්ල	LK	Central Province	7.860	80.652	67
+Napier	നേപ്പിയർ	NZ	Hawke's Bay Region	-39.493	176.912	66
+Lodi	ലോദി	US	California	38.130	-121.272	65
+Afula	අෆුලා	IL	Northern District	32.609	35.289	64
+Celina	സെലീന	US	Texas	33.325	-96.784	64
+Bandar Seri Begawan	ബന്ദർ സെരി ബെഗവൻ	BN	Brunei-Muara District	4.890	114.940	64
+Pico Rivera	පිකෝ රිවෙරා	US	California	33.983	-118.097	64
+Kunnamkulam	കുന്നംകുളം	IN	Kerala	10.647	76.067	64
+Shendi	ෂෙන්ඩි	SD	River Nile	16.692	33.434	64
+Lugano	ലുഗാനോ	CH	Ticino	46.010	8.960	63
+Medicine Hat	මෙඩිසින් හැට්	CA	Alberta	50.039	-110.677	63
+Kannur	കണ്ണൂർ	IN	Kerala	11.868	75.358	63
+Kannur	කන්නුර්	IN	Kerala	11.868	75.358	63
+Tulare	ടുലയർ	US	California	36.208	-119.347	62
+Ras Tanura	രാസ് തനൂറ	SA	Eastern Province	26.707	50.067	62
+Ras Tanura	රස් ටනුර	SA	Eastern Province	26.707	50.067	62
+Chidambaram	ചിദംബരം	IN	Tamil Nadu	11.399	79.691	62
+La Habra	ലാ ഹബ്രാ	US	California	33.932	-117.946	62
+La Habra	ලා හාබ්‍රා	US	California	33.932	-117.946	62
+Porirua	පොරිරුවා	NZ	Wellington Region	-41.133	174.850	62
+Udumalaippettai		IN	Tamil Nadu	10.588	77.248	61
+Udumalaippettai	Udamalpet	IN	Tamil Nadu	10.588	77.248	61
+National City	നാഷണൽ സിറ്റി	US	California	32.678	-117.099	61
+Anuradhapura	അനുരാധപുരം	LK	North Central Province	8.312	80.413	61
+Anuradhapura	අනුරාධපුර පෞරාණික නගරය	LK	North Central Province	8.312	80.413	61
+Bethesda	බෙතේස්ඩා	US	Maryland	38.981	-77.100	61
+Gardena	ഗാർഡെന	US	California	33.888	-118.309	60
+Gardena	ගර්ඩෙනා	US	California	33.888	-118.309	60
+Vavuniya	වවුනියාව	LK	Northern Province	8.751	80.497	60
+La Mesa	ലാ മെസ	US	California	32.768	-117.023	60
+Huntington Park	ഹണ്ടിങ്ടൺ പാർക്ക്	US	California	33.982	-118.225	59
+Eastvale	ഈസ്റ്റ്‍വെയിൽ	US	California	33.964	-117.564	59
+Eastvale	ඊස්ට්වලේ	US	California	33.964	-117.564	59
+Brentwood	ബ്രെൻറ്‍വുഡ്	US	California	37.932	-121.696	59
+Vinto	වින්ටෝ	BO	Cochabamba	-17.391	-66.317	59
+Woodland	Udlend	US	California	38.679	-121.773	59
+Woodland	uddorando	US	California	38.679	-121.773	59
+Woodland	udeullaendeu	US	California	38.679	-121.773	59
+Arcadia	അർക്കാഡിയ	US	California	34.140	-118.035	58
+Arcadia	ආර්කේඩියා	US	California	34.140	-118.035	58
+Fountain Valley	ഫൌണ്ടൻ വാലി	US	California	33.709	-117.954	57
+Fountain Valley	ෆෞන්ටන් වැලි	US	California	33.709	-117.954	57
+Tirur	തിരൂർ	IN	Kerala	10.914	75.921	56
+Nuevo Casas Grandes	නුඉවෝ කසාස් ග්‍රන්ඩිස්	MX	Chihuahua	30.416	-107.912	56
+Novato	നൊവാറ്റോ	US	California	38.107	-122.570	56
+Kottayam	കോട്ടയം	IN	Kerala	9.587	76.521	55
+Luang Prabang	ലുവാങ് പ്രബാങ്	LA	Luang Prabang Province	19.893	102.153	55
+Waterloo	වෝටර්ලු	SL	Western Area	8.339	-13.071	55
+Colton	കോൾട്ടൺ	US	California	34.074	-117.314	55
+Nelson	നെൽസൺ	NZ	Nelson Region	-41.271	173.284	54
+Richland	රිච්ලන්ඩ්	US	Washington	46.286	-119.284	54
+Ottapalam	ഒറ്റപ്പാലം	IN	Kerala	10.774	76.378	54
+Safaga	සෆාගා	EG	Red Sea	26.749	33.939	54
+Yucaipa	യൂകൈപ്പ	US	California	34.034	-117.043	53
+São Tomé	സാവോ ടോം	ST	São Tomé Island	0.338	6.730	53
+Ayodhya	അയോദ്ധ്യ	IN	Uttar Pradesh	26.799	82.205	53
+Acre	ഏക്കർ	IL	Northern District	32.928	35.076	53
+Acre	ඇක්රි	IL	Northern District	32.928	35.076	53
+Delano	ഡെലാനോ	US	California	35.769	-119.247	53
+Colcapirhua	කොල්කපිරුආ	BO	Cochabamba	-17.386	-66.238	53
+DeSoto	ഡെസോട്ടൊ	US	Texas	32.590	-96.857	52
+Burlington	බර්ලින්ග්ටන්	US	North Carolina	36.096	-79.438	52
+Thodupuzha	തൊടുപുഴ	IN	Kerala	9.894	76.722	52
+Palm Desert	പാം ഡെസർട്ട്	US	California	33.723	-116.377	52
+Palm Desert	පාම් කාන්තාරය	US	California	33.723	-116.377	52
+Joplin	ජෝප්ලින්	US	Missouri	37.084	-94.513	52
+Grapevine	ഗ്രേപ്പ്‌വൈൻ	US	Texas	32.934	-97.078	51
+Buckeye	බකියේ	US	Arizona	33.370	-112.584	51
+Galveston	ഗാൽ‌വെസ്റ്റൺ	US	Texas	29.301	-94.798	50
+Poway	පොවේ	US	California	32.963	-117.036	50
+Uddevalla		SE	Västra Götaland	58.348	11.942	35
+Uden		NL	North Brabant	51.661	5.619	35
+Udaipur		IN	Tripura	23.533	91.483	33
+Udomlya		RU	Tver Oblast	57.876	35.007	32
+Udaipur		IN	Rajasthan	27.723	75.472	30
+Udaipurwati		IN	Rajasthan	27.730	75.472	29
+Udangudi		IN	Tamil Nadu	8.429	78.030	20
+Udaipura		IN	Madhya Pradesh	23.074	78.511	18
+Udalguri		IN	Assam	26.754	92.102	16
+Udachny		RU	Sakha	66.430	112.402	15
+Udi		NG	Enugu State	6.316	7.421	15
+Udayendram		IN	Tamil Nadu	12.696	78.623	14
+Udel’naya		RU	Moscow Oblast	55.636	38.045	13
+Udala		IN	Odisha	21.578	86.567	13
+Udaiyārpālaiyam		IN	Tamil Nadu	11.187	79.293	13
+Udiyāvara		IN	Karnataka	13.302	74.739	12
+Udayagiri		IN	Odisha	20.124	84.369	11
+Udono		JP	Mie	33.737	136.011	10
+Udpura		IN	Rajasthan	24.734	75.975	10
+Uduma		IN	Kerala	12.436	75.018	8
+Udenhout		NL	North Brabant	51.609	5.143	8
+Udeşti		RO	Suceava	47.567	26.417	7
+Uddingston		GB	Scotland	55.820	-4.084	6
+Udobnaya		RU	Krasnodar Krai	44.193	41.553	6
+Udel’naya		RU	Leningradskaya Oblast'	60.016	30.318	5
+Udiana		IN	Assam	26.461	91.606	5
+UDistrict		CA	British Columbia	49.031	-122.294	4
+Udarnyy		RU	Mordoviya Republic	54.341	42.861	4
+Uddiawan		PH	Cagayan Valley	16.559	121.151	3
+Udimskiy		RU	Arkhangelskaya	61.142	45.914	3
+Uda		RO	Arges	44.917	24.567	3
+Uder		DE	Thuringia	51.362	10.072	3
+Udligenswil		CH	Lucerne	47.090	8.403	2
+Udobne		UA	Odesa	46.378	30.045	2
+Udupu		RO	Teleorman County	44.397	25.145	2
+Uddel		NL	Gelderland	52.259	5.781	2
+Udachne		UA	Donetsk	48.241	36.992	2
+Uda		RO	Iași County	47.336	26.572	2
+Udy		UA	Kharkiv	50.391	36.055	1
+Udim		IL	Central District	32.265	34.845	1
+Udhailiyah		SA	Eastern Province	25.141	49.300	1
+Udenheim		DE	Rheinland-Pfalz	49.865	8.172	1
+Uda-Paciurea		RO	Teleorman County	43.880	24.724	1
+Udavské		SK	Prešov Region	48.976	21.965	1
+Üdersdorf		DE	Rheinland-Pfalz	50.150	6.800	1
+Udenhausen		DE	Hesse	51.464	9.463	1
+Udarnyy		RU	Karachayevo-Cherkesiya Republic	44.349	42.505	1
+Ūdalah		PS	West Bank	32.154	35.276	1
+Uda-Clocociov		RO	Teleorman County	43.888	24.714	1
+Údlice		CZ	Ústí nad Labem Region	50.441	13.457	1
+Udanin		PL	Lower Silesia	51.037	16.455	1
+Udanapur		IN	Maharashtra	20.051	76.491	1
+Uderns		AT	Tyrol	47.317	11.867	1
+Udachnoye		UA	Crimea	45.389	34.282	1
+Udestedt		DE	Thuringia	51.050	11.133	1
+Udbina		HR	Lika-Senj	44.531	15.766	1
+Udeni		RO	Teleorman County	44.464	25.430	1
+Udall		US	Kansas	37.388	-97.114	1
+Udidgaon		IN	Chhattisgarh	19.702	81.438	1
+Uddeholm		SE	Värmland	60.017	13.617	1
+Udeni-Zăvoi		RO	Arges	44.829	24.999	1
+Udovychenky		UA	Poltava	50.328	34.367	1
+Udarnyy		RU	Sakhalin Oblast	49.115	142.139	1
+Udler		DE	Rheinland-Pfalz	50.133	6.883	0
+Udënisht		AL	Korçë County	40.963	20.639	0

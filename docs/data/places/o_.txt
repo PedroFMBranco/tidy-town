@@ -1,0 +1,56 @@
+Cairo	O Cairo	EG	Cairo	30.063	31.250	9607
+Ürümqi	O'rumchi	CN	Xinjiang	43.801	87.600	4054
+Macau	O-muong	MO		22.201	113.546	649
+Heyuan	O-nguong	CN	Guangdong	23.733	114.683	464
+Oral	O'ral	KZ	West Kazakhstan	51.246	51.426	330
+Osh	O'sh	KG	Osh Region	40.528	72.799	322
+Wuhai	O Hai	CN	Inner Mongolia	39.684	106.816	218
+Wuhai	O-hai-chhi	CN	Inner Mongolia	39.684	106.816	218
+Novi Sad	O-petervaradja	RS	Vojvodina	45.252	19.837	215
+Laayoune	O Aaiun	EH		27.142	-13.188	196
+Ezhou	O-ch'eng	CN	Hubei	30.400	114.833	194
+Ezhou	O-ch'eng-hsien	CN	Hubei	30.400	114.833	194
+Le Havre	O Havre	FR	Normandy	49.493	0.108	186
+Arad	O-Arad	RO	Arad County	46.183	21.317	169
+Piraeus	O Pireo	GR	Attica	37.942	23.646	164
+Ô Môn		VN	Can Tho City	10.110	105.623	130
+Ouahigouya	o'ahigoya	BF	Nord	13.577	-2.418	125
+Jiaohe	O-mu-hsien	CN	Jilin	43.721	127.335	123
+O'Fallon		US	Missouri	38.811	-90.700	85
+O'Fallon	O'Fallon Station	US	Missouri	38.811	-90.700	85
+Genhe	O-erh-ku-na-ch'i	CN	Inner Mongolia	50.783	121.517	74
+Genhe	O-erh-ku-na-tso-ch'i	CN	Inner Mongolia	50.783	121.517	74
+Genhe	O-tso-ch'i	CN	Inner Mongolia	50.783	121.517	74
+Eau Claire	O Kler	US	Wisconsin	44.811	-91.498	68
+Eau Claire	O Kleras	US	Wisconsin	44.811	-91.498	68
+Eau Claire	O-Klehr	US	Wisconsin	44.811	-91.498	68
+Benslimane	O Ben Slimane	MA	Casablanca-Settat	33.616	-7.122	62
+Oroqen Zizhiqi	O-lun-ch'un-tsu-tzu-chih-ch'i	CN	Inner Mongolia	50.567	123.717	62
+Oroqen Zizhiqi	O-lun-ch'un-tzu-chih-ch'i	CN	Inner Mongolia	50.567	123.717	62
+Owensboro	o-eonjeubeoleo	US	Kentucky	37.774	-87.113	59
+Ouled Djellal	o'uleda jelala	DZ	Ouled Djellal	34.430	5.061	58
+Ouled Djellal	o'uleda jellala	DZ	Ouled Djellal	34.430	5.061	58
+Emin	O-min	CN	Xinjiang	46.526	83.634	58
+Emin	O-min-ho-shih	CN	Xinjiang	46.526	83.634	58
+Emin	O-min-hsien	CN	Xinjiang	46.526	83.634	58
+Ô Chợ Dừa		VN	Hanoi	21.021	105.825	36
+O'Fallon		US	Illinois	38.592	-89.911	29
+O'Connor-Parkview		CA	Ontario	43.707	-79.312	19
+O Carballiño		ES	Galicia	42.432	-8.079	14
+O Barco de Valdeorras		ES	Galicia	42.416	-6.990	13
+Ō-zanuki		JP	Gunma	36.200	139.517	11
+O Grove		ES	Galicia	42.494	-8.865	11
+O Rosal		ES	Galicia	41.935	-8.837	6
+O'Connor		AU	Australian Capital Territory	-35.256	149.112	5
+O'Leary's		CA	Newfoundland and Labrador	47.562	-52.773	4
+O'Neill		US	Nebraska	42.458	-98.648	4
+O’Halloran Hill		AU	South Australia	-35.067	138.550	3
+O.C.L. Industrial Township		IN	Odisha	22.206	84.592	2
+O Incio		ES	Galicia	42.633	-7.350	2
+O Páramo		ES	Galicia	42.947	-7.296	2
+O'Sullivan Beach		AU	South Australia	-35.119	138.473	2
+O'Donnell Heights		US	Maryland	39.276	-76.542	1
+O'Malley		AU	Australian Capital Territory	-35.353	149.113	1
+O'Leary		CA	Prince Edward Island	46.717	-64.232	1
+O'Donnell		US	Texas	32.964	-101.833	1
+O'Brien		US	Oregon	42.067	-123.703	1

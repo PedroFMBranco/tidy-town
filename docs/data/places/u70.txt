@@ -1,0 +1,45 @@
+Shenyang	瀋陽	CN	Liaoning	41.792	123.433	9070
+Shenyang	瀋陽市	CN	Liaoning	41.792	123.433	9070
+Yantai	烟台	CN	Shandong	37.476	121.441	7102
+Yantai	烟台市	CN	Shandong	37.476	121.441	7102
+Ürümqi	烏魯木齊	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	烏魯木齊市	CN	Xinjiang	43.801	87.600	4054
+Anyang	灯塔路	CN	Henan	36.096	114.383	1147
+Ufa	烏法	RU	Bashkortostan Republic	54.743	55.968	1121
+Luzhou	瀘州	CN	Sichuan	28.890	105.426	999
+Luzhou	瀘州市	CN	Sichuan	28.890	105.426	999
+Uberlândia	烏貝蘭迪亞	BR	Minas Gerais	-18.919	-48.277	755
+Genoa	热那亚	IT	Liguria	44.405	8.944	580
+Ulhasnagar	烏爾哈斯訥格爾	IN	Maharashtra	19.217	73.150	517
+Ujjain	烏賈因	IN	Madhya Pradesh	23.182	75.776	515
+Udaipur	烏代浦	IN	Rajasthan	24.586	73.713	451
+Utrecht	烏德勒支	NL	Utrecht	52.091	5.122	376
+Uşak	烏沙克	TR	Uşak	38.674	29.406	369
+Ulan-Ude	烏蘭烏德	RU	Buryatiya Republic	51.826	107.600	360
+Uberaba	烏貝拉巴	BR	Minas Gerais	-19.748	-47.932	357
+Oral	烏拉爾	KZ	West Kazakhstan	51.246	51.426	330
+Uruapan	烏魯阿潘	MX	Michoacán	19.417	-102.058	300
+Osan	烏山市	KR	Gyeonggi-do	37.152	127.071	239
+Wuhai	烏海	CN	Inner Mongolia	39.684	106.816	218
+Wuhai	烏海市	CN	Inner Mongolia	39.684	106.816	218
+Richmond Hill	烈治文山	CA	Ontario	43.871	-79.437	202
+Rzeszów	热舒夫	PL	Subcarpathia	50.041	21.999	198
+Wan Chai	灣仔	HK	Wan Chai	22.281	114.173	167
+Udupi	烏杜皮	IN	Karnataka	13.335	74.746	165
+Mthatha	烏姆塔塔	ZA	Eastern Cape	-31.589	28.784	165
+Nakhodka	烂沟崴	RU	Primorye	42.844	132.918	147
+Seto	瀨戶市	JP	Aichi	35.233	137.100	128
+Seto	瀬戸	JP	Aichi	35.233	137.100	128
+Seto	瀬戸市	JP	Aichi	35.233	137.100	128
+Jequié	热基耶	BR	Bahia	-13.859	-40.085	127
+Uman	烏曼	UA	Cherkasy	48.750	30.219	82
+Ulu Tiram	烏魯哋南	MY	Johor	1.600	103.817	75
+Ulu Tiram	烏魯地南	MY	Johor	1.600	103.817	75
+Upington	烏平通	ZA	Northern Cape	-28.448	21.256	71
+Uxbridge	烏克斯橋	GB	England	51.549	-0.482	70
+Uzlovaya	烏茲洛瓦亞	RU	Tula Oblast	53.984	38.160	58
+Humaitá	烏邁塔	BR	Amazonas	-7.517	-63.031	56
+Umred	烏姆雷德	IN	Maharashtra	20.854	79.325	54
+Jette	热特	BE	Brussels Capital	50.873	4.334	52
+Usulután	烏蘇盧坦	SV	Usulutan	13.345	-88.440	52
+Ubauro	烏巴羅	PK	Sindh	28.164	69.731	51

@@ -1,0 +1,1607 @@
+Delhi	prany dہly	IN	Delhi	28.652	77.231	11035
+Singapore	prathes singkhpor	SG		1.290	103.850	5639
+Bursa	Prousa	TR	Bursa Province	40.196	29.060	3102
+Bursa	Prusa	TR	Bursa Province	40.196	29.060	3102
+Bursa	Prusa ad Olympum	TR	Bursa Province	40.196	29.060	3102
+Baoding	Prefettura di Baoding	CN	Hebei	38.873	115.462	2740
+Perth	prt	AU	Western Australia	-31.952	115.861	2384
+Perth	prtھ	AU	Western Australia	-31.952	115.861	2384
+Perth	prtھ  asٹrylya	AU	Western Australia	-31.952	115.861	2384
+Paris	pryz	FR	Île-de-France	48.853	2.349	2139
+Pretoria		ZA	Gauteng	-25.745	28.188	2113
+Pretoria	Praetoria	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	Prehtoryja	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	Pretooriyaa	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	Pretoria/Pole tou Akroteriou	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	Pretoriae	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	Pretorie	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	Pretorii	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	Pretorija	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	Pretorio	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	Pretoriya	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	Pretoriye	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	Pretourii	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	Priturya	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	pritori'a	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	pritoriya	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	pritteariya	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	prtwrya	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	prtwryh	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	prytwrya	ZA	Gauteng	-25.745	28.188	2113
+Faridabad	prydʼbʼd	IN	Haryana	28.411	77.313	1414
+Port-au-Prince	Prince	HT	Ouest	18.543	-72.339	1235
+Prague		CZ	Prague	50.088	14.421	1166
+Prague	Praag	CZ	Prague	50.088	14.421	1166
+Prague	Praga	CZ	Prague	50.088	14.421	1166
+Prague	Pragae	CZ	Prague	50.088	14.421	1166
+Prague	Prago	CZ	Prague	50.088	14.421	1166
+Prague	Praha	CZ	Prague	50.088	14.421	1166
+Prague	prak	CZ	Prague	50.088	14.421	1166
+Prague	prg	CZ	Prague	50.088	14.421	1166
+Bijie	Prefecture de Bijie	CN	Guizhou	27.302	105.286	1137
+Prayagraj		IN	Uttar Pradesh	25.445	81.843	1073
+Perm	prm	RU	Perm Krai	58.010	56.250	982
+Takeo	Prasat	KH	Takeo	10.991	104.785	844
+Ribeirão Preto	Preto	BR	São Paulo	-21.177	-47.810	699
+Wrocław	Prezlaw	PL	Lower Silesia	51.103	17.030	673
+Frankfurt am Main	prnqpwrt	DE	Hesse	50.116	8.684	650
+Kermanshah	Province de Kermanshah	IR	Kermanshah Province	34.314	47.065	621
+Kermanshah	Provincia de Kermanshah	IR	Kermanshah Province	34.314	47.065	621
+Kermanshah	Provinco Kermansah	IR	Kermanshah Province	34.314	47.065	621
+Pristina		XK	Pristina	42.673	21.167	550
+Pristina	Prestena	XK	Pristina	42.673	21.167	550
+Pristina	Prishhina	XK	Pristina	42.673	21.167	550
+Pristina	Prishtina	XK	Pristina	42.673	21.167	550
+Pristina	Prishtinae	XK	Pristina	42.673	21.167	550
+Pristina	Prishtine	XK	Pristina	42.673	21.167	550
+Pristina	Prisjtina	XK	Pristina	42.673	21.167	550
+Pristina	Pristine	XK	Pristina	42.673	21.167	550
+Pristina	Pristino	XK	Pristina	42.673	21.167	550
+Pristina	Prisztina	XK	Pristina	42.673	21.167	550
+Pristina	Prixtina	XK	Pristina	42.673	21.167	550
+Pristina	Pryshcina	XK	Pristina	42.673	21.167	550
+Pristina	prisatina	XK	Pristina	42.673	21.167	550
+Pristina	pryshtyna	XK	Pristina	42.673	21.167	550
+Pristina	prystynh	XK	Pristina	42.673	21.167	550
+Pristina	prysٹyna	XK	Pristina	42.673	21.167	550
+Fresno	presno	US	California	36.748	-119.772	542
+Fresno	prznw	US	California	36.748	-119.772	542
+São José do Rio Preto	Preto	BR	São Paulo	-20.820	-49.379	480
+Pereira	pryra	CO	Risaralda Department	4.814	-75.695	467
+Jardim Presidente Dutra	Presidente Dutra	BR	São Paulo	-23.431	-46.426	465
+Bratislava	Presbourg	SK	Bratislava Region	48.148	17.107	424
+Bratislava	Presburg	SK	Bratislava Region	48.148	17.107	424
+Bratislava	Presporok	SK	Bratislava Region	48.148	17.107	424
+Bratislava	Prespurk	SK	Bratislava Region	48.148	17.107	424
+Bratislava	Pressburg	SK	Bratislava Region	48.148	17.107	424
+Bratislava	Preszburg	SK	Bratislava Region	48.148	17.107	424
+San Juan	Prico	PR	San Juan	18.466	-66.106	418
+Samut Prakan	Prakan	TH	Samut Prakan	13.598	100.597	389
+Praia Grande		BR	São Paulo	-24.006	-46.403	367
+Praia Grande	Praja Grande	BR	São Paulo	-24.006	-46.403	367
+Praia Grande	Praja-Grandi	BR	São Paulo	-24.006	-46.403	367
+Praia Grande	Prajja-Grandi	BR	São Paulo	-24.006	-46.403	367
+Praia Grande	pra'iya grande	BR	São Paulo	-24.006	-46.403	367
+Preston		GB	England	53.763	-2.705	313
+Preston	Prehstan	GB	England	53.763	-2.705	313
+Preston	Prestonas	GB	England	53.763	-2.705	313
+Preston	Prestun	GB	England	53.763	-2.705	313
+Preston	prestana	GB	England	53.763	-2.705	313
+Preston	prstwn	GB	England	53.763	-2.705	313
+Parbhani	prbany	IN	Maharashtra	19.269	76.771	307
+Ciudad del Este	Presidente Stroessner	PY	Alto Paraná Department	-25.504	-54.651	302
+Fergana	prgnh	UZ	Fergana	40.384	71.784	299
+Khmelnytskyi	Proscurovia	UA	Khmelnytskyi	49.418	26.979	274
+Santiago del Estero	Provincia de Santiago del Estero	AR	Santiago del Estero	-27.800	-64.263	252
+Paraná	prnh	AR	Entre Rios	-31.733	-60.529	247
+Puerto Montt	prtw mwnt	CL	Los Lagos Region	-41.469	-72.942	246
+Probolinggo		ID	East Java	-7.754	113.216	244
+Probolinggo	Prabalingga	ID	East Java	-7.754	113.216	244
+Probolinggo	Probalingga	ID	East Java	-7.754	113.216	244
+Probolinggo	Probalinggo	ID	East Java	-7.754	113.216	244
+Probolinggo	Probolingo	ID	East Java	-7.754	113.216	244
+Presidente Prudente		BR	São Paulo	-22.126	-51.389	235
+Presidente Prudente	Prezidente Prudente	BR	São Paulo	-22.126	-51.389	235
+Presidente Prudente	Prezidenti-Prudenti	BR	São Paulo	-22.126	-51.389	235
+Presidente Prudente	Prudente	BR	São Paulo	-22.126	-51.389	235
+Fremont	prmwnt	US	California	37.548	-121.989	232
+Paramaribo	prmrybw	SR	Paramaribo District	5.866	-55.167	224
+Puerto Princesa	Princesa	PH	Mimaropa	9.739	118.735	223
+Prokop’yevsk		RU	Kuzbass	53.915	86.719	219
+Prokop’yevsk	Prokop'evsk	RU	Kuzbass	53.915	86.719	219
+Prokop’yevsk	Prokop'yevo	RU	Kuzbass	53.915	86.719	219
+Prokop’yevsk	Prokop'yevskiy	RU	Kuzbass	53.915	86.719	219
+Prokop’yevsk	Prokopjevsk	RU	Kuzbass	53.915	86.719	219
+Prokop’yevsk	Prokopjewsk	RU	Kuzbass	53.915	86.719	219
+Prokop’yevsk	Prokopyevsk	RU	Kuzbass	53.915	86.719	219
+Prokop’yevsk	Prokoyevsk	RU	Kuzbass	53.915	86.719	219
+Bandundu Province	Pravincyja Bandundu	CD	Kwilu	-3.317	17.381	203
+Bandundu Province	Province	CD	Kwilu	-3.317	17.381	203
+Bandundu Province	Provincia de Bandundu	CD	Kwilu	-3.317	17.381	203
+Bandundu Province	Provincia di Bandundu	CD	Kwilu	-3.317	17.381	203
+Bandundu Province	Provinco Bandundu	CD	Kwilu	-3.317	17.381	203
+Bandundu Province	Provinsi Bandundu	CD	Kwilu	-3.317	17.381	203
+Bandundu Province	Provinz Bandundu	CD	Kwilu	-3.317	17.381	203
+Phra Pradaeng	Pra Pradaeng	TH	Samut Prakan	13.659	100.534	196
+Phra Pradaeng	Pradaeng	TH	Samut Prakan	13.659	100.534	196
+Prato		IT	Tuscany	43.880	11.097	195
+Prato	Pratu	IT	Tuscany	43.880	11.097	195
+Prato	Pre	IT	Tuscany	43.880	11.097	195
+Providence		US	Rhode Island	41.824	-71.413	191
+Providence	Provans	US	Rhode Island	41.824	-71.413	191
+Providence	Provedensos	US	Rhode Island	41.824	-71.413	191
+Providence	Providehns	US	Rhode Island	41.824	-71.413	191
+Providence	Providenco	US	Rhode Island	41.824	-71.413	191
+Providence	Providens	US	Rhode Island	41.824	-71.413	191
+Providence	Providensa	US	Rhode Island	41.824	-71.413	191
+Providence	Providensas	US	Rhode Island	41.824	-71.413	191
+Providence	Providentia	US	Rhode Island	41.824	-71.413	191
+Providence	Providns	US	Rhode Island	41.824	-71.413	191
+Providence	Provintens	US	Rhode Island	41.824	-71.413	191
+Providence	prabhidensa	US	Rhode Island	41.824	-71.413	191
+Providence	pravidens	US	Rhode Island	41.824	-71.413	191
+Providence	prawydns	US	Rhode Island	41.824	-71.413	191
+Providence	probhidensa	US	Rhode Island	41.824	-71.413	191
+Providence	provhidansa	US	Rhode Island	41.824	-71.413	191
+Providence	providainsa	US	Rhode Island	41.824	-71.413	191
+Providence	prwbydns	US	Rhode Island	41.824	-71.413	191
+Providence	prwwydns	US	Rhode Island	41.824	-71.413	191
+Providence	prwwyڈns  rwڈ aylynڈ	US	Rhode Island	41.824	-71.413	191
+Grand Prairie	Prairie	US	Texas	32.746	-96.998	188
+Praga Południe		PL	Mazovia	52.244	21.085	180
+Praga Południe	Praga-Poludne	PL	Mazovia	52.244	21.085	180
+Spring Valley	Printempa Valo	US	Nevada	36.108	-115.245	178
+Proddatūr		IN	Andhra Pradesh	14.750	78.548	178
+Proddatūr	prodduturu	IN	Andhra Pradesh	14.750	78.548	178
+Prizren		XK	Prizren	42.214	20.740	171
+Prizren	Prizrena	XK	Prizren	42.214	20.740	171
+Prizren	Prizrenas	XK	Prizren	42.214	20.740	171
+Prizren	Prizreni	XK	Prizren	42.214	20.740	171
+Prizren	prijarena	XK	Prizren	42.214	20.740	171
+Prizren	prizarena	XK	Prizren	42.214	20.740	171
+Prizren	pryzrn	XK	Prizren	42.214	20.740	171
+Ban Khlong Prawet	Prawet	TH	Bangkok	13.719	100.681	161
+Brăila	Proilabum	RO	Brăila County	45.272	27.974	155
+Prenzlauer Berg		DE	State of Berlin	52.539	13.424	149
+Prenzlauer Berg	Prenclauehr-Berg	DE	State of Berlin	52.539	13.424	149
+Prenzlauer Berg	Prenclauer-Berg	DE	State of Berlin	52.539	13.424	149
+Prenzlauer Berg	Prenzlauer Berg Bezirk	DE	State of Berlin	52.539	13.424	149
+Aix-en-Provence	Provanso Eksas	FR	Provence-Alpes-Côte d'Azur	43.528	5.450	147
+Aix-en-Provence	Provence	FR	Provence-Alpes-Côte d'Azur	43.528	5.450	147
+Praia		CV	Praia	14.932	-23.513	138
+Praia	Pragia	CV	Praia	14.932	-23.513	138
+Praia	Praja	CV	Praia	14.932	-23.513	138
+Praia	Praje	CV	Praia	14.932	-23.513	138
+Praia	Prajo	CV	Praia	14.932	-23.513	138
+Praia	Praya	CV	Praia	14.932	-23.513	138
+Praia	pra'i'a	CV	Praia	14.932	-23.513	138
+Praia	pra'iya	CV	Praia	14.932	-23.513	138
+Praia	prayya	CV	Praia	14.932	-23.513	138
+Pyay	Prome	MM	Bago Region	18.820	95.216	135
+Pyay	proma	MM	Bago Region	18.820	95.216	135
+Tokat	Provincia de Tokat	TR	Tokat Province	40.314	36.554	130
+Ağrı	Provinsi Agri	TR	Ağrı	39.715	43.040	124
+Relizane	Prowincja Relizane	DZ	Relizane	35.737	0.556	123
+Presnenskiy		RU	Moscow	55.759	37.558	122
+Presnenskiy	Presnenskij	RU	Moscow	55.759	37.558	122
+Perugia	prwg'h	IT	Umbria	43.112	12.389	120
+Rize	Provinsi Rize	TR	Rize Province	41.021	40.522	120
+Zielona Góra	Prasia Elysiorum	PL	Lubusz	51.935	15.506	118
+Itabira	Presidente Vargas	BR	Minas Gerais	-19.619	-43.227	118
+Friedrichshain	prydrykshyyn	DE	State of Berlin	52.516	13.455	118
+Punta Arenas	Promontorium Arenosum	CL	Region of Magallanes	-53.163	-70.909	117
+Provo		US	Utah	40.234	-111.659	115
+Provo	Provas	US	Utah	40.234	-111.659	115
+Provo	Provo City	US	Utah	40.234	-111.659	115
+Provo	Provou	US	Utah	40.234	-111.659	115
+Provo	prwbw	US	Utah	40.234	-111.659	115
+Provo	prwww	US	Utah	40.234	-111.659	115
+Provo	prwww  ywta	US	Utah	40.234	-111.659	115
+Pardīs	prdys	IR	Tehran	35.747	51.812	114
+Rivière-des-Prairies–Pointe-aux-Trembles	Prairies–Pointe aux Trembles	CA	Quebec	45.641	-73.585	114
+Perpignan	prpynan	FR	Occitanie	42.698	2.895	111
+Perpignan	prpynya	FR	Occitanie	42.698	2.895	111
+Perpignan	prpynyan	FR	Occitanie	42.698	2.895	111
+Vila Prudente	Prudente	BR	São Paulo	-23.593	-46.573	106
+Lo Prado	Prado	CL	Santiago Metropolitan	-33.444	-70.726	104
+Prabumulih		ID	South Sumatra	-3.434	104.231	103
+Prabumulih	Praboemoelih	ID	South Sumatra	-3.434	104.231	103
+Prabumulih	Prabumulikh	ID	South Sumatra	-3.434	104.231	103
+Chumakivskyi	Proletars'kij	UA	Donetsk	47.957	37.942	103
+Chumakivskyi	Proletars'kij rajon	UA	Donetsk	47.957	37.942	103
+Chumakivskyi	Proletarskyi	UA	Donetsk	47.957	37.942	103
+Chumakivskyi	Proletarskyi District	UA	Donetsk	47.957	37.942	103
+Chumakivskyi	Proletarskyi Rayon	UA	Donetsk	47.957	37.942	103
+Twifu Praso	Praso	GH	Central	5.614	-1.550	101
+El Progreso	Progreso	HN	Yoro Department	15.400	-87.800	101
+Frederiksberg	prederikʼsbergi	DK	Capital Region	55.679	12.535	95
+Praga Północ		PL	Mazovia	52.254	21.035	93
+Praga Północ	Praga-North	PL	Mazovia	52.254	21.035	93
+Pergamino	prgamynw	AR	Buenos Aires	-33.891	-60.575	91
+Phra Khanong	Prakanong	TH	Bangkok	13.702	100.602	90
+Prosperidad		PH	Caraga	8.580	125.896	90
+Prosperidad	prwsprydad	PH	Caraga	8.580	125.896	90
+Prosperidad	prwsprydad  agwsan jnwby	PH	Caraga	8.580	125.896	90
+Pardubice	prdwbyzh	CZ	Pardubice Region	50.041	15.777	89
+El Bayadh	Prowincja El Bayadh	DZ	El Bayadh	33.683	1.019	86
+Karakol	Prjeval'sk	KG	Issyk-Kul	42.490	78.392	84
+Karakol	Przheval'sk	KG	Issyk-Kul	42.490	78.392	84
+Prešov		SK	Prešov Region	48.999	21.235	83
+Prešov	Prasiv	SK	Prešov Region	48.999	21.235	83
+Prešov	Preschau	SK	Prešov Region	48.999	21.235	83
+Prešov	Preshov	SK	Prešov Region	48.999	21.235	83
+Prešov	Presova	SK	Prešov Region	48.999	21.235	83
+Prešov	Preszow	SK	Prešov Region	48.999	21.235	83
+Prešov	Prjashev	SK	Prešov Region	48.999	21.235	83
+Prešov	presabha	SK	Prešov Region	48.999	21.235	83
+Prešov	prswb	SK	Prešov Region	48.999	21.235	83
+Prešov	pryshwf	SK	Prešov Region	48.999	21.235	83
+Pernik	prnk	BG	Pernik	42.597	23.033	82
+Pernik	prnyk	BG	Pernik	42.597	23.033	82
+Pernik	prnyq	BG	Pernik	42.597	23.033	82
+Presidencia Roque Sáenz Peña		AR	Chaco	-26.791	-60.441	82
+Presidencia Roque Sáenz Peña	Presidensija Roke Saens Penja	AR	Chaco	-26.791	-60.441	82
+Presidencia Roque Sáenz Peña	Presidente Roque Saenz Pena	AR	Chaco	-26.791	-60.441	82
+Presidencia Roque Sáenz Peña	Prezidensija Rok'e Saehns Penja	AR	Chaco	-26.791	-60.441	82
+Presidencia Roque Sáenz Peña	praisidainsi'a roke sa'enaza pena	AR	Chaco	-26.791	-60.441	82
+Presidencia Roque Sáenz Peña	presidenasiya roka sa'inaja pena	AR	Chaco	-26.791	-60.441	82
+Presidencia Roque Sáenz Peña	presidensiya roka sa'enza pena	AR	Chaco	-26.791	-60.441	82
+Balqash	Pribalkhash	KZ	Karaganda	46.845	74.982	81
+Balqash	Pribalkhashstroy	KZ	Karaganda	46.845	74.982	81
+Farmington Hills	prmyngtwn hyls	US	Michigan	42.485	-83.377	81
+Mountain View	Prospectus Montis	US	California	37.386	-122.084	80
+Prince George		CA	British Columbia	53.917	-122.753	79
+Prince George	Prins DZordz	CA	British Columbia	53.917	-122.753	79
+Prince George	Prins-Dzhordzh	CA	British Columbia	53.917	-122.753	79
+Prince George	prns jrj  brytysh klmbya	CA	British Columbia	53.917	-122.753	79
+Prince George	pryns gwrg	CA	British Columbia	53.917	-122.753	79
+Chiang Rai	Propinsi Chiang Rai	TH	Chiang Rai	19.909	99.832	79
+La Rochelle	Proclamation	FR	New Aquitaine	46.163	-1.152	77
+Crateús	Principe Imperial	BR	Ceará	-5.178	-40.669	75
+Perris	prys  kalyfrnya	US	California	33.783	-117.229	75
+Perris	prys  kalyfwrnya	US	California	33.783	-117.229	75
+Bela	Pratapgarh	IN	Uttar Pradesh	25.921	81.996	74
+Prilep		MK	Prilep	41.346	21.554	74
+Prilep	Prilepa	MK	Prilep	41.346	21.554	74
+Prilep	Prilepas	MK	Prilep	41.346	21.554	74
+Prilep	prylp	MK	Prilep	41.346	21.554	74
+Sihanoukville	Preah Seihanouk	KH	Preah Sihanouk	10.609	103.530	73
+Sihanoukville	Preah Sihanouk	KH	Preah Sihanouk	10.609	103.530	73
+Waukesha	Prairieville	US	Wisconsin	43.012	-88.231	72
+Prymorskyi		UA	Donetsk	47.071	37.500	71
+Prymorskyi	Primors'kij	UA	Donetsk	47.071	37.500	71
+Prymorskyi	Primors'kij rajon	UA	Donetsk	47.071	37.500	71
+Prymorskyi	Primorskij	UA	Donetsk	47.071	37.500	71
+Prymorskyi	Prymorskyi District	UA	Donetsk	47.071	37.500	71
+Prymorskyi	Prymorskyi rayon	UA	Donetsk	47.071	37.500	71
+Budyonnovsk	Prikumsk	RU	Stavropol Kray	44.784	44.166	68
+Przemyśl		PL	Subcarpathia	49.785	22.767	67
+Przemyśl	Premislia	PL	Subcarpathia	49.785	22.767	67
+Przemyśl	Premysl	PL	Subcarpathia	49.785	22.767	67
+Perai	Prai	MY	Penang	5.383	100.383	65
+Park Slope	Prospect Hill	US	New York	40.670	-73.986	65
+Preaek Prasab		KH	Kratie	12.354	106.036	64
+El Prat de Llobregat	Prat de LJobregat	ES	Catalonia	41.328	2.095	63
+El Prat de Llobregat	Prat de Llobregat	ES	Catalonia	41.328	2.095	63
+El Prat de Llobregat	Prat del Llobregat	ES	Catalonia	41.328	2.095	63
+Fredericton	prdryqtwn	CA	New Brunswick	45.945	-66.666	63
+Limón	Provincia de Limon	CR	Limón Province	9.991	-83.036	63
+Limón	Provinsi Limon	CR	Limón Province	9.991	-83.036	63
+Prokhladnyy		RU	Kabardino-Balkariya Republic	43.757	44.030	61
+Prokhladnyy	Prochladnaja	RU	Kabardino-Balkariya Republic	43.757	44.030	61
+Prokhladnyy	Prochladnyj	RU	Kabardino-Balkariya Republic	43.757	44.030	61
+Prokhladnyy	Prohladnyi	RU	Kabardino-Balkariya Republic	43.757	44.030	61
+Prokhladnyy	Prokhladneh	RU	Kabardino-Balkariya Republic	43.757	44.030	61
+Prokhladnyy	Prokhladnyj	RU	Kabardino-Balkariya Republic	43.757	44.030	61
+Parkent	prknd	UZ	Tashkent Region	41.294	69.676	60
+Parkent	prqnd	UZ	Tashkent Region	41.294	69.676	60
+Prachantakham		TH	Prachin Buri	14.064	101.516	60
+Prachantakham	Prachan Tagam	TH	Prachin Buri	14.064	101.516	60
+Prachantakham	pracantkham	TH	Prachin Buri	14.064	101.516	60
+Friedrichshafen	pridrikhshapeni	DE	Baden-Wurttemberg	47.657	9.476	58
+Bergama	prgamwn	TR	İzmir Province	39.121	27.181	57
+Bergama	prgmwn	TR	İzmir Province	39.121	27.181	57
+Pruszków		PL	Mazovia	52.171	20.812	55
+Pruszków	Prushkov	PL	Mazovia	52.171	20.812	55
+Pruszków	Prushkova	PL	Mazovia	52.171	20.812	55
+Pruszków	Prushkuv	PL	Mazovia	52.171	20.812	55
+Pruszków	Pruskova	PL	Mazovia	52.171	20.812	55
+Pruszków	Pruskuvas	PL	Mazovia	52.171	20.812	55
+Presidente Franco		PY	Alto Paraná Department	-25.564	-54.611	54
+Perth Amboy	prth ambwy  nywjrsy	US	New Jersey	40.507	-74.265	53
+Pryluky		UA	Chernihiv Oblast	50.595	32.384	53
+Pryluky	Priluki	UA	Chernihiv Oblast	50.595	32.384	53
+Pryluky	Pryluki	UA	Chernihiv Oblast	50.595	32.384	53
+Pursat	prsat	KH	Pursat	12.539	103.919	52
+La Crosse	Prairie La Crosse	US	Wisconsin	43.801	-91.240	52
+Prudentópolis		BR	Paraná	-25.213	-50.978	49
+Pran Buri		TH	Prachuap Khiri Khan	12.385	99.902	47
+Presidente Dutra		BR	Maranhão	-5.290	-44.490	45
+Pradera		CO	Valle del Cauca Department	3.420	-76.242	45
+Prievidza		SK	Trenčín Region	48.774	18.628	44
+Prostějov		CZ	Olomouc Region	49.472	17.112	43
+Prescott Valley		US	Arizona	34.610	-112.316	42
+Pratāpgarh		IN	Rajasthan	24.032	74.782	42
+Prescott		US	Arizona	34.540	-112.469	42
+Prescot		GB	England	53.429	-2.800	41
+Přerov		CZ	Olomouc Region	49.455	17.451	40
+Presidente Epitácio		BR	São Paulo	-21.763	-52.116	40
+Princeton		US	Florida	25.538	-80.409	39
+Progreso		MX	Yucatán	21.282	-89.663	37
+Protvino		RU	Moscow Oblast	54.868	37.216	37
+Presidente Figueiredo		BR	Amazonas	-2.034	-60.025	37
+Priorka		UA	Kyiv City	50.510	30.458	36
+Prijedor		BA	Srpska	44.980	16.714	36
+Prosperidad		ES	Madrid	40.444	-3.669	36
+Prestea		GH	Western	5.434	-2.143	36
+Prattville		US	Alabama	32.464	-86.460	35
+Presidente Venceslau		BR	São Paulo	-21.876	-51.844	35
+Praya		ID	West Nusa Tenggara	-8.705	116.270	35
+Promissão		BR	São Paulo	-21.537	-49.858	35
+Prince Albert		CA	Saskatchewan	53.200	-105.768	35
+Prado		BR	Bahia	-17.341	-39.221	35
+Pradl		AT	Tyrol	47.265	11.415	34
+Preston		AU	Victoria	-37.750	145.017	34
+Prachuap Khiri Khan		TH	Prachuap Khiri Khan	11.821	99.784	34
+Primorsko-Akhtarsk		RU	Krasnodar Krai	46.048	38.179	33
+Prey Veng		KH	Prey Veng	11.487	105.325	33
+Příbram		CZ	Central Bohemia	49.690	14.010	33
+Prachin Buri		TH	Prachin Buri	14.050	101.369	33
+Privolzhskiy		RU	Saratov Oblast	51.409	46.048	32
+Prestwich		GB	England	53.533	-2.283	32
+Prainha		BR	Pará	-1.800	-53.480	30
+Princeton		US	New Jersey	40.349	-74.659	30
+Prata		BR	Minas Gerais	-19.307	-48.924	28
+Presidente Tancredo Neves		BR	Bahia	-13.453	-39.421	28
+Prokuplje		RS	Central Serbia	43.234	21.588	28
+Premià de Mar		ES	Catalonia	41.492	2.365	27
+Prairieville		US	Louisiana	30.303	-90.972	27
+Praktiseer		ZA	Limpopo	-24.584	30.317	27
+Propriá		BR	Sergipe	-10.211	-36.840	27
+Prince Edward		CA	Ontario	44.000	-77.249	25
+Profesor Salvador Mazza		AR	Salta	-22.049	-63.691	25
+Prior Lake		US	Minnesota	44.713	-93.423	25
+Prachin Buri Town		TH	Prachin Buri	14.055	101.373	25
+Przymorze Wielkie		PL	Pomerania	54.412	18.598	24
+Prigen		ID	East Java	-7.683	112.617	24
+Providenciales		TC		21.783	-72.252	24
+Pruszcz Gdański		PL	Pomerania	54.262	18.636	24
+Prāntij		IN	Gujarat	23.436	72.845	24
+Princesa Isabel		BR	Paraíba	-7.737	-37.993	24
+Prudnik		PL	Opole Voivodeship	50.321	17.575	23
+Priego de Córdoba		ES	Andalusia	37.438	-4.195	23
+Primer Ensanche		ES	Navarre	42.815	-1.649	23
+Prichard		US	Alabama	30.739	-88.079	22
+Prairie Village		US	Kansas	38.992	-94.634	22
+Prenzlau		DE	Brandenburg	53.317	13.864	21
+Priyutovo		RU	Bashkortostan Republic	53.900	53.933	21
+Przedmieście Oławskie		PL	Lower Silesia	51.102	17.048	20
+Provenals del Poblenou		ES	Catalonia	41.411	2.203	20
+Protaras		CY	Ammochostos	35.013	34.058	20
+Presidente Getúlio		BR	Santa Catarina	-27.051	-49.623	20
+Proletarsk		RU	Rostov	46.702	41.725	19
+Presidente Médici		BR	Rondônia	-11.175	-61.901	19
+Prestatyn		GB	Wales	53.337	-3.408	19
+Pruzhany		BY	Brest	52.555	24.455	19
+Presidente Olegário		BR	Minas Gerais	-18.418	-46.418	19
+Priozërsk		RU	Leningradskaya Oblast'	61.040	30.139	18
+Primero de Enero		CU	Ciego de Ávila Province	21.945	-78.429	18
+Pradolongo		ES	Madrid	40.378	-3.707	18
+Privolzhsk		RU	Ivanovo Oblast	57.384	41.292	18
+Prunedale		US	California	36.776	-121.670	18
+Presidente Sarney		BR	Maranhão	-2.591	-45.364	18
+Progreso de Obregón		MX	Hidalgo	20.249	-99.190	17
+Préveza		GR	Epirus	38.956	20.750	17
+Promyshlennaya		RU	Kuzbass	54.914	85.640	17
+Primrose Place		GB	England	52.561	-0.109	17
+Pradópolis		BR	São Paulo	-21.359	-48.066	17
+Pridonskoy		RU	Voronezh Oblast	51.683	39.068	17
+Prosek		CZ	Prague	50.119	14.499	17
+Przasnysz		PL	Mazovia	53.019	20.880	17
+Proletar		TJ	Sughd	40.167	69.502	16
+Prospect Heights		US	Illinois	42.095	-87.938	16
+Progreso		UY	Canelones	-34.667	-56.218	16
+Prosper		US	Texas	33.236	-96.801	16
+Przeworsk		PL	Subcarpathia	50.059	22.494	16
+Preetz		DE	Schleswig-Holstein	54.236	10.279	16
+Prakhon Chai		TH	Buriram	14.606	103.121	16
+Prince Edward		HK	Kowloon City	22.324	114.179	15
+Primeira Cruz		BR	Maranhão	-2.510	-43.438	15
+Prestons		AU	New South Wales	-33.942	150.872	15
+Presidente Dutra		BR	Bahia	-11.295	-41.986	15
+Przymorze Małe		PL	Pomerania	54.410	18.578	15
+Prestwick		GB	Scotland	55.483	-4.617	15
+Pratteln		CH	Basel-Landschaft	47.521	7.694	15
+Prydniprovsk		UA	Dnipropetrovsk	48.413	35.130	15
+Prince Rupert		CA	British Columbia	54.315	-130.321	15
+Prati		IT	Lazio	41.909	12.468	15
+Prospect		AU	South Australia	-34.882	138.593	15
+Progreso		MX	Morelos	18.880	-99.153	15
+Presidente Bernardes		BR	São Paulo	-22.006	-51.553	14
+Prenton		GB	England	53.368	-3.055	14
+Prinzenpark		DE	Lower Saxony	52.265	10.550	14
+Prasadampadu		IN	Andhra Pradesh	16.612	80.684	14
+Przedmieście Świdnickie		PL	Lower Silesia	51.101	17.035	14
+Primavera		BR	Pernambuco	-8.331	-35.354	14
+Princeton Meadows		US	New Jersey	40.332	-74.564	14
+Provadia		BG	Varna	43.179	27.442	14
+Presidente Kennedy		BR	Espírito Santo	-21.099	-41.047	14
+Pratāpgarh		IN	Uttar Pradesh	25.895	81.942	14
+Pritzwalk		DE	Brandenburg	53.149	12.174	13
+Priozersk		KZ	Karaganda	46.031	73.702	13
+Preußisch Oldendorf		DE	North Rhine-Westphalia	52.306	8.493	13
+Prince Albert		ZA	Western Cape	-33.225	22.027	13
+Presidente Juscelino		BR	Maranhão	-2.928	-44.065	13
+Pratapsasan		IN	Odisha	20.205	85.872	13
+Probishtip		MK	Probishtip	42.003	22.179	13
+Provins		FR	Île-de-France	48.559	3.299	13
+Project 6		PH	National Capital Region	14.659	121.040	13
+Prymorskyi		UA	Crimea	45.112	35.479	13
+Progreso		MX	Baja California	32.582	-115.584	13
+Progresso		IT	Emilia-Romagna	44.569	11.364	12
+Presidencia de la Plaza		AR	Chaco	-27.002	-59.845	12
+Prahran		AU	Victoria	-37.851	144.993	12
+Presidente Jânio Quadros		BR	Bahia	-14.689	-41.678	12
+Prudhoe		GB	England	54.962	-1.852	12
+Proton City		MY	Perak	3.743	101.535	12
+Principe		ES	Ceuta	35.879	-5.347	12
+Promontory		CA	British Columbia	49.104	-121.935	12
+Priolo Gargallo		IT	Sicily	37.155	15.182	12
+Pribrezhnyy		RU	Samara Oblast	53.487	49.858	12
+Prudente de Morais		BR	Minas Gerais	-19.482	-44.155	11
+Prairie Ridge		US	Washington	47.138	-122.149	11
+Praskoveya		RU	Stavropol Kray	44.744	44.203	11
+Profondeville		BE	Wallonia	50.376	4.865	11
+Progreso Industrial		MX	México	19.634	-99.356	11
+Presidente Vargas		BR	Maranhão	-3.407	-44.024	11
+Prieska		ZA	Northern Cape	-29.668	22.743	11
+Prymorsk		UA	Zaporizhzhia	46.734	36.346	11
+Primeiro de Maio		BR	Paraná	-22.851	-51.028	11
+Princess-Rosethorn		CA	Ontario	43.666	-79.545	11
+Prachatice		CZ	South Bohemian Region	49.013	13.998	11
+Prien am Chiemsee		DE	Bavaria	47.856	12.346	11
+President Roxas		PH	Soccsksargen	7.154	125.056	11
+Primavera		BR	Pará	-0.940	-47.116	11
+Pratāp Singhwāla		IN	Punjab	30.928	75.779	11
+Prinsenbeek		NL	North Brabant	51.598	4.713	11
+Prilly		CH	Vaud	46.537	6.605	11
+Preston Centre		CA	Ontario	43.394	-80.359	10
+Premià de Dalt		ES	Catalonia	41.500	2.350	10
+Profesor Carlos Hank González		MX	México	19.372	-98.939	10
+Pravdinskiy		RU	Moscow Oblast	56.060	37.863	10
+Prozor		BA	Federation of B&H	43.822	17.609	10
+Prothrapur		IN	Andaman and Nicobar	11.618	92.724	10
+Procida		IT	Campania	40.756	14.015	10
+Přelouč		CZ	Pardubice Region	50.040	15.560	10
+Prokhorovka		RU	Belgorod Oblast	51.036	36.731	10
+Prévost		CA	Quebec	45.867	-74.083	10
+Premnitz		DE	Brandenburg	52.530	12.342	10
+Priverno		IT	Lazio	41.470	13.179	10
+Princes Town		TT	Princes Town	10.272	-61.371	10
+Prikro		CI	Lacs District	7.647	-3.996	10
+Progress		RU	Amur Oblast	49.745	129.672	10
+Progress		US	Pennsylvania	40.285	-76.831	10
+Preaek Khsay Kha		KH	Prey Veng	11.262	105.286	10
+Principe Real		PT	Lisbon	38.718	-9.152	10
+Prados de Santa Rosa		MX	Nuevo León	25.798	-100.227	10
+Preiļi		LV	Preiļu novads	56.294	26.725	10
+Privas		FR	Auvergne-Rhône-Alpes	44.735	4.599	10
+Prineville		US	Oregon	44.300	-120.834	10
+Prestonpans		GB	Scotland	55.959	-2.980	9
+Prospect		US	Connecticut	41.502	-72.979	9
+Pryor Creek		US	Oklahoma	36.309	-95.318	9
+Praia Norte		BR	Tocantins	-5.393	-47.811	9
+Presque Isle		US	Maine	46.681	-68.016	9
+Preobrazheniye		RU	Primorye	42.901	133.904	9
+Praia Bebe		AO	Benguela	-12.410	13.503	9
+Prados		BR	Minas Gerais	-21.058	-44.080	9
+Preuteşti		RO	Suceava	47.450	26.417	9
+Princeton		US	Texas	33.180	-96.498	9
+Preaek Saman		KH	Kratie	12.284	106.027	9
+Příbor		CZ	Moravian-Silesian Region	49.641	18.145	9
+Proletarskiy		RU	Belgorod Oblast	50.791	35.773	9
+Pryor		US	Oklahoma	36.308	-95.317	9
+Princeton		US	Indiana	38.355	-87.568	9
+Prienai		LT	Kaunas	54.636	23.946	9
+Princenhage		NL	North Brabant	51.576	4.739	9
+Prabuty		PL	Pomerania	53.755	19.205	8
+Prairie View		CA	Saskatchewan	50.477	-104.686	8
+Pratápolis		BR	Minas Gerais	-20.745	-46.861	8
+Price		US	Utah	39.599	-110.811	8
+Praia Grande		BR	Santa Catarina	-29.197	-49.950	8
+Princes Risborough		GB	England	51.725	-0.831	8
+Priol		IN	Goa	15.417	73.983	8
+Prince Alfred Hamlet		ZA	Western Cape	-33.304	19.325	8
+Praszka		PL	Opole Voivodeship	51.054	18.453	8
+Prejmer		RO	Brașov County	45.717	25.767	8
+Prazeres		PT	Lisbon	38.708	-9.168	8
+Prospect Park		KY		19.281	-81.330	8
+Priargunsk		RU	Zabaykalskiy (Transbaikal) Kray	50.365	119.095	8
+Prien		US	Louisiana	30.182	-93.274	8
+Pragal		PT	Setúbal	38.675	-9.170	8
+Prado		CO	Tolima Department	3.751	-74.930	8
+Princeton		US	Illinois	41.368	-89.465	8
+Pregassona		CH	Ticino	46.020	8.974	8
+Priob’ye		RU	Khanty-Mansia	62.521	65.596	7
+President Roxas		PH	Western Visayas	11.431	122.928	7
+Providence		US	Utah	41.706	-111.817	7
+Prnjavor		BA	Srpska	44.870	17.663	7
+Probstheida		DE	Saxony	51.306	12.429	7
+Pratola Peligna		IT	Abruzzo	42.097	13.875	7
+Presas		MX	Hidalgo	20.160	-99.253	7
+Prospect		KY		19.280	-81.333	7
+Pratt		US	Kansas	37.644	-98.738	7
+Prades		FR	Occitanie	42.618	2.422	7
+Priula-Colfosco		IT	Veneto	45.820	12.258	7
+Praid		RO	Harghita County	46.550	25.133	7
+Pregnana Milanese		IT	Lombardy	45.516	9.007	7
+Preganziol		IT	Veneto	45.601	12.237	7
+Pregradnaya		RU	Karachayevo-Cherkesiya Republic	43.952	41.191	7
+Pressbaum		AT	Lower Austria	48.183	16.083	7
+Pryazovske		UA	Zaporizhzhia	46.731	35.641	7
+Pryvillia		UA	Luhansk	49.006	38.299	7
+Prior Velho		PT	Lisbon	38.792	-9.121	6
+Przemków		PL	Lower Silesia	51.525	15.794	6
+Prospect Park		US	Pennsylvania	39.888	-75.308	6
+Prevalle		IT	Lombardy	45.551	10.422	6
+Praia a Mare		IT	Calabria	39.894	15.784	6
+Prairie View		US	Texas	30.093	-95.988	6
+Přeštice		CZ	Plzeň Region	49.573	13.334	6
+Primorsk		RU	Leningradskaya Oblast'	60.366	28.606	6
+Proshyan		AM	Kotayk	40.247	44.419	6
+Przysucha		PL	Mazovia	51.359	20.629	6
+Princeton		US	Kentucky	37.109	-87.882	6
+Promyshlennovskiy		RU	Kuzbass	55.483	86.200	6
+Proszowice		PL	Lesser Poland	50.193	20.289	6
+Praia da Vitória		PT	Azores	38.733	-27.067	6
+Prokudskoye		RU	Novosibirsk Oblast	55.009	82.457	6
+Princeton		US	West Virginia	37.366	-81.103	6
+Prospect Park		US	New Jersey	40.937	-74.174	6
+Progreso		US	Texas	26.092	-97.957	6
+Provaglio d'Iseo		IT	Lombardy	45.635	10.045	6
+Prosser		US	Washington	46.207	-119.769	6
+Prado del Rey		ES	Andalusia	36.788	-5.556	6
+Prospect Park		US	New Jersey	40.240	-74.766	6
+Prairie du Chien		US	Wisconsin	43.052	-91.141	6
+Prebbleton		NZ	Canterbury	-43.583	172.517	6
+Pranchita		BR	Paraná	-26.020	-53.740	6
+Princeville		CA	Quebec	46.172	-71.875	6
+Priyutnoye		RU	Kalmykiya Republic	46.101	43.511	6
+Predeal		RO	Brașov County	45.500	25.567	6
+Princeville		CA	Nova Scotia	45.767	-61.299	6
+Presicce		IT	Apulia	39.901	18.263	5
+Preobrazhenskaya		RU	Volgograd Oblast	50.741	43.053	5
+Prüm		DE	Rheinland-Pfalz	50.208	6.420	5
+Prüm	Pruem	DE	Rheinland-Pfalz	50.208	6.420	5
+Pristen’		RU	Kursk Oblast	51.237	36.698	5
+Progress Village		US	Florida	27.900	-82.365	5
+Preesall		GB	England	53.918	-2.966	5
+Progresso		BR	Rio Grande do Sul	-29.244	-52.312	5
+Prayon		BE	Wallonia	50.578	5.675	5
+Proletariy		RU	Novgorod Oblast	58.434	31.705	5
+Preston		US	Idaho	42.096	-111.877	5
+Prairie Grove		US	Arkansas	35.976	-94.318	5
+Priladozhskiy		RU	Leningradskaya Oblast'	59.872	31.318	5
+Prisal		IN	Jammu and Kashmir	33.756	75.042	5
+Pratânia		BR	São Paulo	-22.808	-48.666	5
+Pryamitsyno		RU	Kursk Oblast	51.656	35.937	5
+Pravokumskoye		RU	Stavropol Kray	44.769	44.647	5
+Prigrevica		RS	Vojvodina	45.676	19.088	5
+Primero de Mayo		MX	Veracruz	22.228	-97.820	5
+Pravyi Bereh		UA	Donetsk	47.115	37.585	5
+Preston City		US	Connecticut	41.529	-71.974	5
+Presidencia Roca		AR	Chaco	-26.142	-59.596	5
+Prospect Vale		AU	Tasmania	-41.481	147.104	5
+Primo Tapia		MX	Baja California	32.221	-116.916	5
+Presezzo		IT	Lombardy	45.692	9.570	5
+Prochnookopskaya		RU	Krasnodar Krai	45.067	41.117	5
+Prechistoye		RU	Yaroslavl Oblast	58.424	40.328	5
+Prnjavor		RS	Central Serbia	44.701	19.387	5
+Prades-le-Lez		FR	Occitanie	43.699	3.865	5
+Prospect		US	Kentucky	38.345	-85.616	5
+Primalkinskoye		RU	Kabardino-Balkariya Republic	43.747	44.008	5
+Provident Centre		HK	Eastern District	22.292	114.196	5
+Prigorodnoye		RU	Chechnya	43.256	45.759	5
+Presidente Bernardes		BR	Minas Gerais	-20.769	-43.188	5
+Prosyana		UA	Dnipropetrovsk	48.114	36.372	5
+Prado-Sevilla		CO	Magdalena Department	10.763	-74.139	5
+Providence Village		US	Texas	33.233	-96.962	5
+Protivín		CZ	South Bohemian Region	49.199	14.217	5
+Prospect		AU	New South Wales	-33.802	150.914	5
+Prundu		RO	Giurgiu County	44.095	26.227	5
+Presidente Médici		BR	Maranhão	-2.387	-45.820	5
+Préverenges		CH	Vaud	46.519	6.527	5
+Princeton		US	Minnesota	45.570	-93.582	5
+Pressath		DE	Bavaria	49.769	11.940	5
+Prevalje		SI	Municipality of Prevalje	46.547	14.920	5
+Primera		US	Texas	26.226	-97.758	5
+Prata di Pordenone		IT	Friuli Venezia Giulia	45.894	12.588	5
+Prundeni		RO	Vâlcea County	44.733	24.267	5
+Proença-a-Nova		PT	Castelo Branco	39.752	-7.924	5
+President Quirino		PH	Soccsksargen	6.704	124.737	5
+Pradalunga		IT	Lombardy	45.746	9.782	5
+Prado		PT	Braga	41.602	-8.463	5
+Pravdinsk		RU	Kaliningrad Oblast	54.443	21.018	5
+Prizzi		IT	Sicily	37.721	13.434	5
+Providencia		MX	Sonora	27.512	-109.989	5
+Prosperidad		PH	Western Visayas	10.516	123.308	4
+Prescott		CA	Ontario	44.717	-75.516	4
+Pretzschendorf		DE	Saxony	50.874	13.525	4
+Prairie Heights		US	Washington	47.149	-122.105	4
+Pravets		BG	Sofia	42.892	23.915	4
+Priboj		BA	Srpska	44.602	18.932	4
+Prundu Bârgăului		RO	Bistrița-Năsăud County	47.220	24.741	4
+Presidente Castelo Branco		BR	Paraná	-23.278	-52.154	4
+Pressig		DE	Bavaria	50.352	11.310	4
+Pritomskiy		RU	Kuzbass	53.772	87.608	4
+Prairie du Sac		US	Wisconsin	43.287	-89.724	4
+Predazzo		IT	Trentino-Alto Adige	46.311	11.600	4
+Pronsk		RU	Ryazan Oblast	54.114	39.599	4
+Prigonrieux		FR	New Aquitaine	44.855	0.403	4
+Prescott		US	Wisconsin	44.749	-92.802	4
+Pryazha		RU	Karelia	61.698	33.629	4
+Privolzhskiy		RU	Mariy-El Republic	55.961	48.415	4
+Prosperous Garden		HK	Yau Tsim Mong District	22.310	114.168	4
+Prao		VN	Da Nang City	15.924	107.648	4
+Proletarskiy		RU	Moscow Oblast	55.022	37.390	4
+Prelog		HR	Međimurje	46.335	16.616	4
+Præstø		DK	Zealand	55.124	12.045	4
+Prosotsáni		GR	East Macedonia and Thrace	41.183	23.967	4
+Přibyslav		CZ	Vysocina	49.577	15.739	4
+Przeciszów		PL	Lesser Poland	50.006	19.376	4
+Pramaggiore		IT	Veneto	45.815	12.739	4
+Przysietnica		PL	Subcarpathia	49.730	22.053	4
+Prata		BR	Paraíba	-7.691	-37.080	4
+Presidio		US	Texas	29.561	-104.372	4
+Prylymanske		UA	Odesa	46.424	30.614	4
+Prymorske		UA	Zaporizhzhia	47.645	35.291	4
+Prudy		RU	Nizhny Novgorod Oblast	57.574	46.272	4
+Presidente Alves		BR	São Paulo	-22.100	-49.438	4
+Pracuúba		BR	Amapá	1.743	-50.791	4
+Praxédis Guerrero		MX	Chihuahua	31.367	-106.017	4
+Primorka		RU	Rostov	47.279	39.053	4
+Przedbórz		PL	Łódź Voivodeship	51.088	19.874	4
+Provin		FR	Hauts-de-France	50.514	2.908	4
+Prochowice		PL	Lower Silesia	51.273	16.365	4
+Prinza		PH	Calabarzon	13.997	120.654	4
+Primero de Mayo		MX	Sinaloa	25.740	-108.935	4
+Prado Ferreira		BR	Paraná	-23.039	-51.442	4
+Pruchnik		PL	Subcarpathia	49.906	22.516	4
+Prychornomorske		UA	Odesa	46.744	30.915	4
+Probota		RO	Iași County	47.383	27.500	4
+Pregradnoye		RU	Stavropol Kray	45.822	41.747	4
+Prolisne		UA	Kharkiv	49.716	36.930	4
+Preddvor		SI	Municipality of Preddvor	46.303	14.422	4
+Professor Jamil		BR	Goiás	-17.249	-49.242	4
+Proserpine		AU	Queensland	-20.401	148.580	4
+Proville		FR	Hauts-de-France	50.161	3.206	4
+Priestewitz		DE	Saxony	51.250	13.517	4
+Prado Siongco		PH	Central Luzon	14.879	120.513	4
+Przeróbka		PL	Pomerania	54.367	18.683	4
+Priboieni		RO	Arges	44.883	25.083	4
+Prisăcani		RO	Iași County	47.083	27.883	4
+Prigorodnoye		KZ	Karaganda	49.692	75.584	4
+Priamurskiy		RU	Jewish Autonomous Oblast	48.527	134.907	4
+Pratinha		BR	Minas Gerais	-19.751	-46.378	4
+Pribinić		BA	Srpska	44.610	17.690	4
+Prignano sulla Secchia		IT	Emilia-Romagna	44.438	10.692	4
+Preobrazhenka		UA	Zaporizhzhia	47.581	35.801	4
+Pradejón		ES	La Rioja	42.334	-2.069	4
+Produleşti		RO	Dâmbovița County	44.700	25.500	4
+Primorsko		BG	Burgas	42.268	27.756	4
+Providence		US	Kentucky	38.575	-85.221	3
+Prigoria		RO	Gorj County	45.067	23.683	3
+Prairiewood		AU	New South Wales	-33.863	150.905	3
+Predeşti		RO	Dolj	44.350	23.600	3
+PRI Chacón		MX	Hidalgo	20.081	-98.737	3
+Princeton		US	Massachusetts	42.449	-71.877	3
+Przecław		PL	West Pomerania	53.374	14.473	3
+Pryborzhavske		UA	Zakarpattia	48.345	23.225	3
+Prestonsburg		US	Kentucky	37.666	-82.772	3
+Prakovce		SK	Košice Region	48.816	20.896	3
+Prestbury		GB	England	53.283	-2.150	3
+Providencia		CO	Nariño	1.570	-77.464	3
+Priupskiy		RU	Tula Oblast	53.910	37.736	3
+Pressou		CI	Zanzan District	7.172	-3.135	3
+Propriano		FR	Corsica	41.676	8.904	3
+Princess Anne		US	Maryland	38.203	-75.692	3
+Pregarten		AT	Upper Austria	48.355	14.532	3
+Prăjeni		RO	Botoșani County	47.517	27.017	3
+Prato Perillo		IT	Campania	40.397	15.525	3
+Précy-sur-Oise		FR	Hauts-de-France	49.208	2.373	3
+Primorsk		RU	Volgograd Oblast	49.265	45.029	3
+Preston		CA	Nova Scotia	44.716	-63.434	3
+Prábis		GW	Biombo	11.803	-15.739	3
+Prigorodnyy		RU	Orenburg Oblast	51.766	55.266	3
+Prichsenstadt		DE	Bavaria	49.819	10.348	3
+Pretty Bayou		US	Florida	30.197	-85.697	3
+Przyszowice		PL	Silesia	50.248	18.746	3
+Priceville		US	Alabama	34.525	-86.895	3
+Prangins		CH	Vaud	46.395	6.250	3
+Prikubanskiy		RU	Krasnodar Krai	45.002	41.179	3
+Pradines		FR	Occitanie	44.479	1.404	3
+Pryyutivka		UA	Kirovohrad	48.729	33.066	3
+Prigorodka		RU	Lipetsk Oblast	52.064	39.708	3
+Privodino		RU	Arkhangelskaya	61.076	46.502	3
+Pryvitne		UA	Crimea	45.120	35.060	3
+Prescott		US	Arkansas	33.803	-93.381	3
+Providence		MU	Moka	-20.245	57.612	3
+Probstzella		DE	Thuringia	50.533	11.383	3
+Pradamano		IT	Friuli Venezia Giulia	46.034	13.302	3
+Pryshyb		UA	Zaporizhzhia	47.256	35.324	3
+Progreso		PH	Calabarzon	13.908	122.091	3
+Presidente Echeverría (Laja Tendida)		MX	Chiapas	16.336	-92.669	3
+Prados de San Juan		MX	México	19.640	-98.975	3
+Presidente Lucena		BR	Rio Grande do Sul	-29.519	-51.178	3
+Primavera de Rondônia		BR	Rondônia	-11.817	-61.323	3
+Proctor		US	Minnesota	46.747	-92.225	3
+Pratantico-Indicatore		IT	Tuscany	43.481	11.805	3
+Providence		US	Kentucky	37.398	-87.763	3
+Primera Fracción de Crespo		MX	Guanajuato	20.496	-100.854	3
+Presidente Kennedy		BR	Tocantins	-8.539	-48.506	3
+Pruna		ES	Andalusia	36.972	-5.222	3
+Prata do Piauí		BR	Piauí	-5.667	-42.207	3
+Priozyornoye		UA	Crimea	45.270	36.334	3
+Przygodzice		PL	Greater Poland	51.592	17.824	3
+Prunelli-di-Fiumorbo		FR	Corsica	42.010	9.325	3
+Pravokubanskiy		RU	Karachayevo-Cherkesiya Republic	43.907	41.883	3
+Princesa		BR	Santa Catarina	-26.442	-53.598	3
+Pribislavec		HR	Međimurje	46.392	16.483	3
+Priel		AT	Carinthia	46.828	14.833	3
+Prosvet		RU	Kurgan Oblast	55.570	65.082	3
+Pringy		FR	Auvergne-Rhône-Alpes	45.946	6.126	3
+Pratole		IT	Campania	40.626	14.926	3
+Prinza		PH	Calabarzon	14.196	121.137	3
+Prawdzinski		BY	Minsk	53.525	27.830	3
+Prigor		RO	Caraș-Severin County	44.938	22.113	3
+Preston Heights		CA	Ontario	43.397	-80.377	3
+Průhonice		CZ	Central Bohemia	50.000	14.550	3
+Princeton		CA	British Columbia	49.458	-120.511	3
+Przechlewo		PL	Pomerania	53.798	17.252	3
+Pralboino		IT	Lombardy	45.267	10.218	3
+Précigné		FR	Pays de la Loire	47.766	-0.325	3
+Predappio		IT	Emilia-Romagna	44.103	11.984	3
+Prata Camportaccio		IT	Lombardy	46.307	9.395	3
+Proboštov		CZ	Ústí nad Labem Region	50.668	13.836	3
+Praticello		IT	Emilia-Romagna	44.804	10.473	3
+Prószków		PL	Opole Voivodeship	50.577	17.871	3
+Prackenbach		DE	Bavaria	49.095	12.826	3
+Prylisne		UA	Volyn	51.376	25.523	3
+Pribeta		SK	Nitra Region	47.900	18.315	3
+Premont		US	Texas	27.361	-98.124	3
+Pryvilne		UA	Mykolaiv	47.493	32.297	3
+Provincetown		US	Massachusetts	42.053	-70.186	3
+Prato Allo Stelvio		IT	Trentino-Alto Adige	46.619	10.591	3
+Prados San Francisco		MX	México	19.722	-99.084	3
+Pramaggiore Blessaglia		IT	Veneto	45.805	12.725	3
+Pracinha		BR	São Paulo	-21.851	-51.087	3
+Preston Heights		US	Illinois	41.492	-88.082	3
+Priponeşti		RO	Galați County	46.083	27.433	3
+Prajila		RO	Vâlcea County	45.083	24.169	3
+Pringy		FR	Île-de-France	48.518	2.563	3
+Prügy		HU	Borsod-Abaúj-Zemplén	48.083	21.250	3
+Przytkowice		PL	Lesser Poland	49.918	19.686	3
+Prayssac		FR	Occitanie	44.504	1.188	3
+Prostki		PL	Warmia-Masuria	53.699	22.432	3
+Prince Frederick		US	Maryland	38.540	-76.584	3
+Provideniya		RU	Chukotka	64.423	-173.226	3
+Prunişor		RO	Mehedinți County	44.609	22.915	3
+Proviţa de Jos		RO	Prahova	45.117	25.650	3
+Prikro-Ouellé		CI	Lacs District	7.303	-4.097	3
+Prilep		XK	Gjakova	42.508	20.318	2
+Pretzfeld		DE	Bavaria	49.755	11.174	2
+Prykolotne		UA	Kharkiv	50.163	37.345	2
+Přezletice		CZ	Central Bohemia	50.155	14.575	2
+Prăjești		RO	Bacău County	46.655	26.976	2
+Prouvy		FR	Hauts-de-France	50.318	3.451	2
+Progreso de Zaragoza		MX	Veracruz	20.275	-97.712	2
+Princeton Junction		US	New Jersey	40.317	-74.620	2
+Progreso		MX	Hidalgo	20.020	-99.239	2
+Prague		US	Oklahoma	35.487	-96.685	2
+Pruchna		PL	Silesia	49.865	18.682	2
+Primero de Mayo		MX	Tamaulipas	22.962	-98.954	2
+Presidio (Plan de Libres)		MX	Veracruz	18.681	-96.772	2
+Prydniprovske		UA	Dnipropetrovsk	47.620	34.459	2
+Protopopivka		UA	Kirovohrad	48.746	33.042	2
+Pravda		RU	Sakhalin Oblast	46.941	142.008	2
+Przytoczna		PL	Lubusz	52.578	15.679	2
+Presidential Lakes Estates		US	New Jersey	39.914	-74.565	2
+Privateer		US	South Carolina	33.833	-80.414	2
+Price Town		GB	Wales	51.618	-3.537	2
+Prittriching		DE	Bavaria	48.201	10.928	2
+Proviţa de Sus		RO	Prahova	45.133	25.633	2
+Prutting		DE	Bavaria	47.893	12.202	2
+Presidente Nereu		BR	Santa Catarina	-27.277	-49.390	2
+Pruszcz		PL	Kujawsko-Pomorskie	53.330	18.199	2
+Pruské		SK	Trenčín Region	49.026	18.213	2
+Prisdorf		DE	Schleswig-Holstein	53.677	9.766	2
+Przystajń		PL	Silesia	50.885	18.692	2
+Pruniers-en-Sologne		FR	Centre-Val de Loire	47.317	1.667	2
+Prata di Principato Ultra		IT	Campania	40.986	14.838	2
+Prairie Pointe		CA	Manitoba	49.778	-97.196	2
+Prosperous		IE	Leinster	53.290	-6.754	2
+Prinquiau		FR	Pays de la Loire	47.363	-2.012	2
+Primero de Mayo		MX	Sonora	27.389	-110.122	2
+Primorsk		RU	Kaliningrad Oblast	54.739	20.006	2
+Progreso		PA	Chiriquí Province	8.447	-82.839	2
+Presles		BE	Wallonia	50.384	4.578	2
+Prypruttya		UA	Chernivtsi	48.255	26.168	2
+Prémery		FR	Bourgogne-Franche-Comté	47.170	3.327	2
+Premana		IT	Lombardy	46.052	9.421	2
+Prusice		PL	Lower Silesia	51.371	16.960	2
+Preignac		FR	New Aquitaine	44.585	-0.295	2
+Privlaka		HR	Vukovar-Srijem	45.195	18.837	2
+Prušánky		CZ	South Moravian	48.828	16.981	2
+Prudhoe Bay		US	Alaska	70.255	-148.337	2
+Presseck		DE	Bavaria	50.228	11.555	2
+Princeville		US	Hawaii	22.218	-159.479	2
+Pratovecchio		IT	Tuscany	43.787	11.724	2
+Pratola Serra		IT	Campania	40.987	14.851	2
+Progreso		MX	San Luis Potosí	22.228	-100.128	2
+Proseč		CZ	Pardubice Region	49.806	16.116	2
+Priekuļi		LV	Cēsis Municipality	57.315	25.361	2
+Pré-en-Pail		FR	Pays de la Loire	48.460	-0.198	2
+Praxedis G. Guerrero		MX	Chihuahua	31.370	-106.006	2
+Prettin		DE	Saxony-Anhalt	51.661	12.924	2
+Privlaka		HR	Zadar	44.262	15.117	2
+Prémilhat		FR	Auvergne-Rhône-Alpes	46.313	2.536	2
+Primaluna		IT	Lombardy	45.984	9.438	2
+Pružina		SK	Trenčín Region	49.016	18.480	2
+Protección		HN	Santa Bárbara Department	15.028	-88.647	2
+Preston		US	Texas	33.882	-96.633	2
+Przeginia		PL	Lesser Poland	50.238	19.689	2
+Praiano		IT	Campania	40.612	14.525	2
+Provost		CA	Alberta	52.350	-110.268	2
+Preturo		IT	Abruzzo	42.378	13.296	2
+Presidio		MX	Veracruz	19.069	-96.972	2
+Princes Hill		AU	Victoria	-37.782	144.967	2
+Prairie Creek		US	Arkansas	36.342	-94.062	2
+Prince George		US	Virginia	37.220	-77.288	2
+Presteigne		GB	Wales	52.272	-3.006	2
+Predivinsk		RU	Krasnoyarsk Krai	57.063	93.437	2
+Protásio Alves		BR	Rio Grande do Sul	-28.757	-51.473	2
+Prybuzhany		UA	Mykolaiv	47.530	31.325	2
+Prophetstown		US	Illinois	41.671	-89.936	2
+Progreso de Juárez		MX	Puebla	18.962	-97.756	2
+Pryvol’ny		BY	Minsk	53.797	27.797	2
+Przybyszówka		PL	Subcarpathia	50.048	21.926	2
+Pršovce		MK	Tearce	42.083	21.060	2
+Prosecco-Contovello		IT	Friuli Venezia Giulia	45.708	13.734	2
+Princeville		US	North Carolina	35.890	-77.532	2
+Prybuzhzhya		UA	Mykolaiv	47.673	31.234	2
+Prohn		DE	Mecklenburg-Vorpommern	54.369	13.024	2
+Prémesques		FR	Hauts-de-France	50.656	2.952	2
+Preara-Moraro-Levà Nord		IT	Veneto	45.680	11.543	2
+Próchoma		GR	Central Macedonia	40.798	22.667	2
+Prudianka		UA	Kharkiv	50.236	36.168	2
+Priseaca		RO	Olt	44.517	24.450	2
+Praslin		LC	Micoud	13.875	-60.897	2
+Probus		GB	England	50.293	-4.954	2
+Presles-en-Brie		FR	Île-de-France	48.715	2.741	2
+Probsteierhagen		DE	Schleswig-Holstein	54.362	10.288	2
+Préseau		FR	Hauts-de-France	50.311	3.574	2
+Prutz		AT	Tyrol	47.083	10.667	2
+Presa Blanca		MX	Guanajuato	20.642	-100.794	2
+Prudy		UA	Crimea	45.239	34.702	2
+Pregrada		HR	Krapina-Zagorje	46.164	15.751	2
+Prairie Grove		US	Illinois	42.279	-88.261	2
+Privetnoye		UA	Crimea	44.821	34.679	2
+Pralungo		IT	Piedmont	45.590	8.040	2
+Pratau		DE	Saxony-Anhalt	51.842	12.644	2
+Prolisky		UA	Kyiv Oblast	50.391	30.780	2
+Prymiske		UA	Dnipropetrovsk	47.607	34.342	2
+Predore		IT	Lombardy	45.681	10.013	2
+Priekule		LV	South Kurzeme Municipality	56.447	21.590	2
+Prymorske		UA	Odesa	45.690	29.797	2
+Preljina		RS	Central Serbia	43.915	20.407	2
+Prostřední Bečva		CZ	Zlín	49.436	18.252	2
+Przędzel		PL	Subcarpathia	50.495	22.219	2
+Probota		RO	Suceava	47.376	26.624	2
+Presquille		US	Louisiana	29.564	-90.646	2
+Przyborów		PL	Silesia	49.621	19.387	2
+Preobrazhenka		UA	Kherson	46.188	33.599	2
+Prapor		RO	Dolj	43.945	24.175	2
+Przedecz		PL	Greater Poland	52.334	18.899	2
+Pryozerne		UA	Odesa	45.610	29.164	2
+Pristol		RO	Mehedinți County	44.225	22.709	2
+Priest River		US	Idaho	48.181	-116.912	2
+Przyborów		PL	Lesser Poland	50.030	20.663	2
+Premariacco		IT	Friuli Venezia Giulia	46.061	13.395	2
+Prislonica		RS	Central Serbia	43.952	20.435	2
+Price		CA	Quebec	48.604	-68.130	2
+Princeville		US	Illinois	40.930	-89.758	2
+Prissé		FR	Bourgogne-Franche-Comté	46.321	4.745	2
+Prestbury		US	Illinois	41.783	-88.418	2
+Prahecq		FR	New Aquitaine	46.259	-0.346	2
+Prydnipryanske		UA	Poltava	48.778	34.286	2
+Priekulė		LT	Klaipėda County	55.554	21.319	2
+Prairie City		US	Iowa	41.599	-93.235	2
+Prebold		SI	Prebold	46.237	15.093	2
+Praia do Ribatejo		PT	Santarém	39.467	-8.350	2
+Prinzersdorf		AT	Lower Austria	48.200	15.517	2
+Przybiernów		PL	West Pomerania	53.758	14.785	2
+Primorsk		RU	Krasnoyarsk Krai	55.206	91.883	2
+Pronstorf		DE	Schleswig-Holstein	53.957	10.470	2
+Presidente Castelo Branco		BR	Santa Catarina	-27.223	-51.807	2
+Pretzsch		DE	Saxony-Anhalt	51.715	12.807	2
+Prudenville		US	Michigan	44.298	-84.652	2
+Prymorske		UA	Kherson	46.177	33.026	2
+Przywidz		PL	Pomerania	54.195	18.321	2
+Préaux		FR	Normandy	49.491	1.216	2
+Priocca		IT	Piedmont	44.786	8.064	2
+Prómachoi		GR	Central Macedonia	41.025	22.004	2
+Pradoluengo		ES	Castille and León	42.325	-3.203	2
+Primbee		AU	New South Wales	-34.504	150.880	2
+Předměřice nad Labem		CZ	Hradec Králové Region	50.256	15.816	2
+Priti-Ahingro		CI	Zanzan District	7.545	-3.075	2
+Primero de Mayo		MX	Coahuila	27.237	-101.224	2
+Prymors’ke		UA	Odesa	45.518	29.605	2
+Przemęt		PL	Greater Poland	52.008	16.301	2
+Primero de Mayo		MX	Puebla	19.082	-98.098	2
+Przecław		PL	Subcarpathia	50.193	21.480	2
+Pratissolo		IT	Emilia-Romagna	44.604	10.674	2
+Premenugo		IT	Lombardy	45.468	9.385	2
+Progresu		RO	Călărași County	44.359	26.461	2
+Prato Sesia		IT	Piedmont	45.651	8.373	2
+Priiskovyy		RU	Zabaykalskiy (Transbaikal) Kray	51.919	116.621	2
+Praxedis de Guerrero		MX	Oaxaca	16.720	-96.640	2
+Progetto Case Bazzano		IT	Abruzzo	42.336	13.444	2
+Prakro		CI	Comoé District	6.507	-3.406	2
+Pracht		DE	Rheinland-Pfalz	50.760	7.649	2
+Primošten		HR	Šibenik-Knin	43.586	15.923	2
+Přimda		CZ	Plzeň Region	49.675	12.674	2
+Primera de Analco		MX	México	18.902	-99.776	2
+Priesendorf		DE	Bavaria	49.907	10.712	2
+Preserje pri Radomljah		SI	Municipality of Mengeš	46.169	14.597	2
+Prato di Coppola		IT	Lazio	41.417	12.882	2
+Pritchard		CA	British Columbia	50.683	-119.819	2
+Prosperity		US	West Virginia	37.837	-81.202	1
+Profítis Ilías		GR	Crete	35.206	25.100	1
+Preseglie		IT	Lombardy	45.668	10.397	1
+Primer Cantón		MX	Chiapas	15.121	-92.440	1
+Pravda		UA	Crimea	45.779	33.846	1
+Přáslavice		CZ	Olomouc Region	49.586	17.382	1
+Předklášteří		CZ	South Moravian	49.353	16.402	1
+Předboj		CZ	Central Bohemia	50.225	14.477	1
+Proukro		CI	Lacs District	6.972	-4.314	1
+Prachovice		CZ	Pardubice Region	49.894	15.629	1
+Prybuzske		UA	Mykolaiv	46.780	32.097	1
+Prix-lès-Mézières		FR	Grand Est	49.755	4.691	1
+Proástio		GR	Thessaly	39.487	21.903	1
+Progar		RS	Central Serbia	44.717	20.160	1
+Prottes		AT	Lower Austria	48.387	16.739	1
+Proziblanfla		CI	Sassandra-Marahoue	6.686	-5.876	1
+Providencia de Nápoles		MX	Guanajuato	21.023	-101.458	1
+Pray		IT	Piedmont	45.675	8.210	1
+Prymorske		UA	Donetsk	47.315	37.945	1
+Progresso		BZ	Corozal District	18.231	-88.411	1
+Princetown		GB	England	50.544	-3.989	1
+Predmier		SK	Žilina Region	49.199	18.533	1
+Pridraga		HR	Zadar	44.151	15.584	1
+Prăjani		RO	Prahova	45.204	25.952	1
+Prigorje Brdovečko		HR	Zagreb County	45.879	15.738	1
+Princes Lakes		US	Indiana	39.354	-86.098	1
+Prínos		GR	East Macedonia and Thrace	40.741	24.578	1
+Privolzhskoye		RU	Saratov Oblast	51.692	46.724	1
+Pribylina		SK	Žilina Region	49.099	19.794	1
+Prince Rupert		CA	Alberta	53.563	-113.524	1
+Progreso		MX	Puebla	19.488	-97.677	1
+Příkazy		CZ	Olomouc Region	49.644	17.143	1
+Pretzier		DE	Saxony-Anhalt	52.833	11.261	1
+Priziac ( Priziac )		FR	Brittany	48.060	-3.410	1
+Pribești		RO	Vaslui County	46.910	27.797	1
+Prarostino		IT	Piedmont	44.866	7.268	1
+Pronunciamiento		AR	Entre Rios	-32.345	-58.443	1
+Preston		US	Minnesota	43.670	-92.083	1
+Pravenec		SK	Trenčín Region	48.856	18.649	1
+Progetto Case Coppito 3		IT	Abruzzo	42.370	13.320	1
+Przodkowo		PL	Pomerania	54.380	18.288	1
+Princeton		US	North Carolina	35.466	-78.161	1
+Pryvoroky		UA	Chernivtsi	48.106	26.035	1
+Pruillé-le-Chétif		FR	Pays de la Loire	47.994	0.107	1
+Pravisdomini		IT	Friuli Venezia Giulia	45.820	12.695	1
+Příšovice		CZ	Liberec Region	50.578	15.084	1
+Prince Charles		CA	Alberta	53.578	-113.535	1
+Premosello-Chiovenda		IT	Piedmont	46.004	8.330	1
+Prvačina		SI	Urban Municipality of Nova Gorica	45.890	13.718	1
+Priay		FR	Auvergne-Rhône-Alpes	46.002	5.287	1
+Privada del Álamo		MX	Hidalgo	20.098	-98.700	1
+Przeworno		PL	Lower Silesia	50.686	17.166	1
+Presa de Rayas		MX	Querétaro	20.806	-100.223	1
+Protopopivka		UA	Kharkiv	49.243	36.914	1
+Preko		HR	Zadar	44.081	15.188	1
+Prambachkirchen		AT	Upper Austria	48.317	13.904	1
+Prčanj		ME	Kotor	42.458	18.742	1
+Prollo		CI	Bas-Sassandra District	4.434	-7.534	1
+Predosa		IT	Piedmont	44.750	8.656	1
+Profítis Ilías		GR	Central Macedonia	40.814	22.162	1
+Provodov-Šonov		CZ	Hradec Králové Region	50.387	16.108	1
+Prata Centro		IT	Lombardy	46.308	9.396	1
+Praroman		CH	Fribourg	46.751	7.178	1
+Przyrów		PL	Silesia	50.801	19.528	1
+Prato		IT	Emilia-Romagna	44.716	10.748	1
+Přemyslovice		CZ	Olomouc Region	49.556	16.956	1
+Praderas de San Francisco		MX	Nuevo León	25.818	-100.403	1
+Prestestranda		NO	Telemark	59.098	9.059	1
+Presa del Rosario		MX	Michoacán	19.067	-102.409	1
+Prosselsheim		DE	Bavaria	49.863	10.127	1
+Proven		BE	Flanders	50.890	2.657	1
+Primero de Mayo (Chupaderos)		MX	Jalisco	21.466	-101.827	1
+Prados del Rosario		MX	Guanajuato	21.022	-100.392	1
+Prötzel		DE	Brandenburg	52.637	13.988	1
+Prosperity		US	South Carolina	34.209	-81.533	1
+Przyborów		PL	Lubusz	51.800	15.769	1
+Praz-sur-Arly		FR	Auvergne-Rhône-Alpes	45.837	6.573	1
+Primorskiy		RU	Primorye	43.100	131.589	1
+Principal		CV	São Miguel	15.203	-23.673	1
+Prats de Molló		FR	Occitanie	42.404	2.479	1
+Precenicco		IT	Friuli Venezia Giulia	45.797	13.076	1
+Princeton		US	Wisconsin	43.851	-89.122	1
+Préfailles		FR	Pays de la Loire	47.128	-2.216	1
+Prusinovice		CZ	Zlín	49.379	17.587	1
+Progetto Case Sassa Nsi		IT	Abruzzo	42.366	13.315	1
+Pracze Odrzańskie-Janówek		PL	Lower Silesia	51.188	16.908	1
+Próti		GR	Central Macedonia	40.944	24.001	1
+Profesor Roberto Barrios		MX	Chiapas	17.326	-91.926	1
+Providencia		MX	Guanajuato	20.355	-101.019	1
+Progreso (Campo 47)		MX	Sonora	27.340	-110.094	1
+Pravohettinskiy		RU	Yamalo-Nenets	65.450	73.531	1
+Provezze		IT	Lombardy	45.631	10.073	1
+Przecieszyn		PL	Lesser Poland	49.978	19.170	1
+Pragersko		SI	Municipality of Slovenska Bistrica	46.397	15.660	1
+Prebitz		DE	Bavaria	49.833	11.683	1
+Proura		CI	Zanzan District	9.890	-3.386	1
+Prelipca		RO	Suceava	47.611	26.354	1
+Predavac		HR	Bjelovar-Bilogora	45.936	16.783	1
+Pradelle		IT	Veneto	45.283	10.871	1
+Pricaz		RO	Hunedoara County	45.859	23.173	1
+Prámanta		GR	Epirus	39.523	21.101	1
+Pranoi		CI	Lacs District	6.868	-4.963	1
+Prospect		US	Pennsylvania	40.905	-80.046	1
+Princeton		US	Missouri	40.401	-93.581	1
+Prellenkirchen		AT	Lower Austria	48.074	16.952	1
+Pragoulin		FR	Auvergne-Rhône-Alpes	46.054	3.393	1
+Prade		SI	Urban Municipality of Koper	45.540	13.776	1
+Preuilly-sur-Claise		FR	Centre-Val de Loire	46.854	0.930	1
+Progreso		MX	Puebla	18.037	-98.311	1
+Premolo		IT	Lombardy	45.870	9.875	1
+Promyshlennyy		RU	Komi	67.583	63.917	1
+Prokópi		GR	Central Greece	38.734	23.491	1
+Prieta		HN	Colón Department	15.581	-86.137	1
+Préchac		FR	New Aquitaine	44.400	-0.354	1
+Przedmieście Dubieckie		PL	Subcarpathia	49.837	22.372	1
+Przytoczno		PL	Lublin	51.620	22.271	1
+Protivanov		CZ	Olomouc Region	49.484	16.836	1
+Priboiu		RO	Dâmbovița County	45.030	25.258	1
+Pržno		CZ	Moravian-Silesian Region	49.614	18.362	1
+Prepezzano		IT	Campania	40.728	14.891	1
+Pryamobalka		UA	Odesa	45.891	29.302	1
+Progreso		MX	Oaxaca	17.045	-97.570	1
+Prospect		US	Ohio	40.450	-83.189	1
+Přerov nad Labem		CZ	Central Bohemia	50.160	14.825	1
+Praderas del Potrero		MX	Hidalgo	19.885	-99.230	1
+Prices Fork		US	Virginia	37.210	-80.490	1
+Prato Carnico		IT	Friuli Venezia Giulia	46.520	12.809	1
+Prundu		RO	Teleorman County	43.824	24.692	1
+Proleb		AT	Styria	47.400	15.133	1
+Priego		ES	Castille-La Mancha	40.449	-2.314	1
+Prat		FR	Brittany	48.677	-3.298	1
+Prittitz		DE	Saxony-Anhalt	51.150	11.930	1
+Preajba		RO	Dolj	44.265	23.850	1
+Preetz		DE	Mecklenburg-Vorpommern	54.350	12.989	1
+Prohozești		RO	Bacău County	46.482	26.552	1
+Pressana		IT	Veneto	45.283	11.407	1
+Précieux		FR	Auvergne-Rhône-Alpes	45.587	4.152	1
+Preston		US	Iowa	42.050	-90.414	1
+Preising		AT	Upper Austria	47.995	13.707	1
+Prudovoye		UA	Crimea	44.904	33.781	1
+Presidente Juárez		MX	Quintana Roo	19.328	-88.562	1
+Preeceville		CA	Saskatchewan	51.950	-102.668	1
+Preignan		FR	Occitanie	43.713	0.628	1
+Prentiss		US	Mississippi	31.599	-89.867	1
+Primero de Mayo		AR	Mendoza	-32.267	-68.417	1
+Przheval’skoye		RU	Smolensk Oblast	55.509	31.848	1
+Przybędza		PL	Silesia	49.631	19.125	1
+Przychojec		PL	Subcarpathia	50.298	22.401	1
+Prydniprovske		UA	Cherkasy	49.504	32.375	1
+Primrose Sands		AU	Tasmania	-42.886	147.669	1
+Prosto		IT	Lombardy	46.329	9.421	1
+Pryshyb		UA	Poltava	49.048	33.729	1
+Providencia de Pérez		MX	Guanajuato	20.606	-101.426	1
+Pródromos		GR	Thessaly	39.376	21.975	1
+Přibice		CZ	South Moravian	48.962	16.573	1
+Priechod		SK	Banská Bystrica Region	48.783	19.235	1
+Przytyk		PL	Mazovia	51.466	20.906	1
+Predoslje		SI	Urban Municipality of Kranj	46.266	14.386	1
+Prospect		US	North Carolina	34.733	-79.230	1
+Příchovice		CZ	Plzeň Region	49.562	13.339	1
+Prisches		FR	Hauts-de-France	50.079	3.768	1
+Prekopakra		HR	Požega-Slavonia	45.442	17.185	1
+Pringle		US	Pennsylvania	41.278	-75.897	1
+Przeginia Duchowna		PL	Lesser Poland	50.021	19.654	1
+Preglovo		MK	Plasnica	41.465	21.119	1
+Prati		IT	Trentino-Alto Adige	46.900	11.465	1
+Prnjavor		ME	Opština Plav	42.598	19.951	1
+Pronsfeld		DE	Rheinland-Pfalz	50.160	6.340	1
+Przybysławice		PL	Greater Poland	51.706	17.713	1
+Pretzien		DE	Saxony-Anhalt	52.045	11.827	1
+Pryazovske		UA	Donetsk	47.153	37.373	1
+Provinciale Gasparona		IT	Veneto	45.736	11.636	1
+Prakšice		CZ	Zlín	49.069	17.633	1
+Prees		GB	England	52.897	-2.664	1
+Prata Sannita Centro		IT	Campania	41.433	14.203	1
+Prayssas		FR	New Aquitaine	44.273	0.472	1
+Prinés		GR	Crete	35.346	24.425	1
+Profítis		GR	Central Macedonia	40.688	23.277	1
+Priora		IT	Campania	40.618	14.367	1
+Pródromos		GR	Central Macedonia	40.551	22.397	1
+Prievaly		SK	Trnava Region	48.557	17.349	1
+Prades		FR	Auvergne-Rhône-Alpes	44.638	4.314	1
+Preding		AT	Styria	46.859	15.410	1
+Preuschdorf		FR	Grand Est	48.945	7.801	1
+Princeton		US	Iowa	41.675	-90.340	1
+Princeton		US	Maine	45.223	-67.572	1
+Praskačka		CZ	Hradec Králové Region	50.173	15.743	1
+Provaglio Val Sabbia		IT	Lombardy	45.689	10.434	1
+Preissac		CA	Quebec	48.400	-78.366	1
+Prignano Cilento		IT	Campania	40.333	15.067	1
+Prisaca Dornei		RO	Suceava	47.542	25.658	1
+Prunay-le-Gillon		FR	Centre-Val de Loire	48.364	1.635	1
+Pristava		SI	Municipality of Tržič	46.349	14.300	1
+Priboiu		RO	Dâmbovița County	45.027	25.423	1
+Pressins		FR	Auvergne-Rhône-Alpes	45.524	5.628	1
+Priporu		RO	Vâlcea County	45.125	24.275	1
+Przybysławice		PL	Lublin	51.369	22.281	1
+Preaek Khsach		KH	Koh Kong	11.251	103.069	1
+Pražmo		CZ	Moravian-Silesian Region	49.609	18.486	1
+Pralormo		IT	Piedmont	44.860	7.904	1
+Prem		DE	Bavaria	47.683	10.800	1
+Presa Allende		MX	Guanajuato	20.848	-100.827	1
+Přišimasy		CZ	Central Bohemia	50.050	14.764	1
+Preluci		RO	Bacău County	46.456	26.276	1
+Praia Baixo		CV	São Domingos	15.059	-23.472	1
+Profa		RO	Olt	44.742	24.579	1
+Promokro		CI	Lacs District	7.790	-3.996	1
+Prairie City		US	Oregon	44.463	-118.710	1
+Prilipeț		RO	Caraș-Severin County	44.930	22.063	1
+Primghar		US	Iowa	43.087	-95.627	1
+Přísnotice		CZ	South Moravian	49.003	16.614	1
+Prystantsiine		UA	Poltava	49.392	34.494	1
+Prštice		CZ	South Moravian	49.115	16.471	1
+Prekvršje		HR	Zagreb	45.896	16.110	1
+Priseaca		RO	Dâmbovița County	44.924	25.403	1
+Presberg		DE	Hesse	50.052	7.891	1
+Pruggern		AT	Styria	47.425	13.871	1
+Progreso		MX	Chiapas	15.600	-93.145	1
+Prunay		FR	Grand Est	49.196	4.184	1
+Prat-Bonrepaux		FR	Occitanie	43.033	1.017	1
+Prace		CZ	South Moravian	49.141	16.765	1
+Prajoaia		RO	Bacău County	46.406	26.719	1
+Presa de Bravo		MX	Querétaro	20.429	-100.425	1
+Přepeře		CZ	Liberec Region	50.583	15.113	1
+Pronozivka		UA	Poltava	49.293	33.009	1
+Prilog		RO	Satu Mare County	47.851	23.319	1
+Pryslip		UA	Zakarpattia	48.690	23.536	1
+Przewóz		PL	Lubusz	51.481	14.952	1
+Priaranza del Bierzo		ES	Castille and León	42.510	-6.670	1
+Prokatnykiv		UA	Donetsk	48.714	37.542	1
+Primero de Marzo		PY	Cordillera Department	-25.153	-56.928	1
+Praia		PT	Azores	39.052	-27.971	1
+Přílepy		CZ	Zlín	49.320	17.616	1
+Presidio de los Reyes		MX	Nayarit	22.038	-104.927	1
+Prozor		HR	Lika-Senj	44.848	15.269	1
+Provatás		GR	Central Macedonia	41.068	23.390	1
+Przerośl		PL	Podlasie	54.252	22.658	1
+Preux-au-Bois		FR	Hauts-de-France	50.165	3.658	1
+Pranzac		FR	New Aquitaine	45.669	0.354	1
+Proserpio		IT	Lombardy	45.828	9.246	1
+Pryhorodok		UA	Chernivtsi	48.532	26.407	1
+Premantura		HR	Istria	44.801	13.909	1
+Providencia		MX	San Luis Potosí	23.167	-102.010	1
+Primera Manzana del Pueblo de Rincón de Bucio		MX	México	19.876	-99.689	1
+Pralognan-la-Vanoise		FR	Auvergne-Rhône-Alpes	45.383	6.719	1
+Proissans		FR	New Aquitaine	44.935	1.253	1
+Providencia de Guadalupe (Estancia)		MX	Guanajuato	21.814	-101.409	1
+Praskolesy		CZ	Central Bohemia	49.866	13.933	1
+Prosenice		CZ	Olomouc Region	49.492	17.485	1
+Prebensdorf		AT	Styria	47.133	15.783	1
+Pralea		RO	Bacău County	46.109	26.866	1
+Přibyslavice		CZ	Vysocina	49.261	15.778	1
+Prüzen		DE	Mecklenburg-Vorpommern	53.754	12.034	1
+Prüzen	Pruezen	DE	Mecklenburg-Vorpommern	53.754	12.034	1
+Protasiv Yar		UA	Kyiv City	50.425	30.500	1
+Prahovo		RS	Central Serbia	44.294	22.583	1
+Presenzano		IT	Campania	41.378	14.092	1
+Priest Point		US	Washington	48.037	-122.251	1
+Pradipozzo		IT	Veneto	45.780	12.759	1
+Práče		CZ	South Moravian	48.877	16.201	1
+Prémontré		FR	Hauts-de-France	49.540	3.414	1
+Preußlitz		DE	Saxony-Anhalt	51.733	11.811	1
+Progreso Bajo		PE	Piura	-4.955	-80.516	1
+Progreso		MX	Coahuila	27.428	-100.989	1
+Probstdorf		AT	Lower Austria	48.171	16.616	1
+Presečno		HR	Varaždin	46.200	16.345	1
+Pressagny-le-Val		FR	Normandy	49.163	1.444	1
+Prosetín		CZ	Pardubice Region	49.833	15.958	1
+Prey		FR	Normandy	48.963	1.209	1
+Proaza		ES	Asturias	43.252	-6.016	1
+Preguiça		CV	Sal	16.758	-22.947	1
+Przybyszew		PL	Mazovia	51.663	20.852	1
+Przyłęk		PL	Lower Silesia	50.519	16.778	1
+Přítluky		CZ	South Moravian	48.855	16.774	1
+Przelewice		PL	West Pomerania	53.104	15.076	1
+Preist		DE	Rheinland-Pfalz	49.907	6.632	1
+Preoteasa		RO	Sălaj County	47.079	22.732	1
+Provenchères-sur-Fave		FR	Grand Est	48.307	7.079	1
+Provatónas		GR	East Macedonia and Thrace	41.027	26.259	1
+Provodov		CZ	Zlín	49.160	17.737	1
+Praia Formosa		CV	São Domingos	15.039	-23.514	1
+Praia do Baixio		BR	Bahia	-12.106	-37.694	1
+Preding		AT	Styria	47.183	15.650	1
+Przyborów		PL	Subcarpathia	50.028	21.341	1
+Primelin		FR	Brittany	48.028	-4.609	1
+Prylypche		UA	Chernivtsi	48.650	25.678	1
+Prusinowice		PL	Opole Voivodeship	50.537	17.407	1
+Précy-sous-Thil		FR	Bourgogne-Franche-Comté	47.390	4.308	1
+Presa de Valenzuela		MX	Zacatecas	22.348	-101.673	1
+Prissac		FR	Centre-Val de Loire	46.510	1.309	1
+Prey Chan		KH	Banteay Meanchey	13.815	102.746	1
+Prosiměřice		CZ	South Moravian	48.903	16.192	1
+Privolnoye		AM	Lori	41.146	44.446	1
+Protopopești		RO	Vaslui County	46.965	27.640	1
+Pribilești		RO	Maramureş	47.565	23.373	1
+Promysla		RU	Perm Krai	58.564	59.153	1
+Pravčice		CZ	Zlín	49.324	17.495	1
+Przybynów		PL	Silesia	50.653	19.317	1
+Prémont		FR	Hauts-de-France	50.015	3.392	1
+Prevoje pri Šentvidu		SI	Lukovica	46.167	14.667	1
+Providencia		MX	Zacatecas	22.357	-101.831	1
+Pręgowo		PL	Pomerania	54.254	18.480	1
+Priké Somolo		CI	Vallée du Bandama District	7.935	-5.215	1
+Předín		CZ	Vysocina	49.198	15.674	1
+Prinzhöfte		DE	Lower Saxony	52.950	8.564	1
+Privadas de San Javier		MX	Hidalgo	20.098	-98.720	1
+Pratolino		IT	Tuscany	43.862	11.299	1
+Prusy-Boškůvky		CZ	South Moravian	49.258	17.064	1
+Prásino		GR	West Greece	37.714	21.424	1
+Prudhomat		FR	Occitanie	44.899	1.826	1
+Próspero Pineda		MX	Veracruz	18.745	-97.252	1
+Prestranek		SI	Municipality of Postojna	45.730	14.186	1
+Progreso		PE	Apurímac Department	-14.072	-72.477	1
+Preston		US	Maryland	38.713	-75.910	1
+Pryshyb		UA	Poltava	49.874	34.141	1
+Prăjești		RO	Bacău County	46.506	26.526	1
+Předslav		CZ	Plzeň Region	49.447	13.354	1
+Prylisne		UA	Donetsk	48.833	37.296	1
+Progresu		RO	Ialomița County	44.580	27.869	1
+Praxedis Guerrero (Kilómetro 18)		MX	Veracruz	20.800	-97.312	1
+Pruchten		DE	Mecklenburg-Vorpommern	54.378	12.674	1
+Primošten Burnji		HR	Šibenik-Knin	43.610	15.973	1
+Présilly		FR	Auvergne-Rhône-Alpes	46.092	6.078	1
+Pralong		FR	Auvergne-Rhône-Alpes	45.666	4.030	1
+Primorski Dolac		HR	Split-Dalmatia	43.641	16.165	1
+Praia Morro Peixe		ST	São Tomé Island	0.406	6.638	1
+Pryyut		UA	Kirovohrad	48.715	31.059	1
+Prémanon		FR	Bourgogne-Franche-Comté	46.463	6.019	1
+Provodín		CZ	Liberec Region	50.618	14.601	1
+Prezza		IT	Abruzzo	42.058	13.836	1
+Prosika		UA	Chernivtsi	48.077	25.849	1
+Praxedis G. Guerrero Nuevo (La Loma)		MX	Durango	23.941	-104.566	1
+Pray		US	Montana	45.380	-110.682	1
+Pretty Prairie		US	Kansas	37.780	-98.020	1
+Promano		IT	Umbria	43.368	12.268	1
+Presina		IT	Veneto	45.561	11.752	1
+Pratdip		ES	Catalonia	41.052	0.871	1
+Primarette		FR	Auvergne-Rhône-Alpes	45.401	5.029	1
+Proponou		CI	Lacs District	7.131	-5.275	1
+Préveranges		FR	Centre-Val de Loire	46.433	2.255	1
+Pratsdorf		AT	Upper Austria	47.955	14.046	1
+Prazeres		PT	Madeira	32.751	-17.204	1
+Procopoaia		RO	Vâlcea County	44.779	24.235	1
+Pribrezhnoye		UA	Crimea	45.146	33.520	1
+Primo Verdad		MX	Veracruz	20.821	-98.216	1
+Przesmyki		PL	Mazovia	52.268	22.584	1
+Presa del Rey		MX	México	19.861	-98.904	1
+Prisăceaua		RO	Mehedinți County	44.317	23.095	1
+Progreso del Majahual		MX	Veracruz	18.682	-95.324	1
+Prospect		US	Maine	44.553	-68.865	1
+Providencia		MX	Guanajuato	21.429	-100.765	1
+Pryhid		UA	Zakarpattia	48.262	23.738	1
+Pryvitne		UA	Cherkasy	49.805	32.419	1
+Pradelles		FR	Auvergne-Rhône-Alpes	44.770	3.882	1
+Prikro		CI	Vallée du Bandama District	8.102	-5.489	1
+Prisăcani		RO	Botoșani County	47.558	26.949	1
+Predești		RO	Prahova	44.804	25.995	1
+Prigoreni		RO	Iași County	47.207	27.068	1
+Primera de Santa Ana		MX	México	18.938	-99.768	1
+Prunella		IT	Calabria	37.941	15.795	1
+Prattsburgh		US	New York	42.524	-77.289	1
+Prelog		SI	Municipality of Domžale	46.127	14.612	1
+Pržno		CZ	Zlín	49.387	17.943	1
+Primero de Mayo		MX	Durango	24.028	-104.349	1
+Prudnice		HR	Zagreb County	45.872	15.734	1
+Protyven		UA	Zakarpattia	48.361	23.567	1
+Przedmość		PL	Opole Voivodeship	51.093	18.436	1
+Předměřice nad Jizerou		CZ	Central Bohemia	50.255	14.781	1
+Prezid		HR	Primorje-Gorski Kotar	45.637	14.578	1
+Příbram na Moravě		CZ	South Moravian	49.197	16.300	1
+Prisannewitz		DE	Mecklenburg-Vorpommern	53.985	12.221	1
+Pratora		IT	Calabria	38.912	16.535	1
+Pradilla de Ebro		ES	Aragon	41.861	-1.263	1
+Prenčov		SK	Banská Bystrica Region	48.358	18.925	1
+Prailles		FR	New Aquitaine	46.322	-0.219	1
+Presa de los Serna		MX	Aguascalientes	21.806	-102.840	1
+Prostornoye		UA	Crimea	45.656	34.698	1
+Przejazdowo		PL	Pomerania	54.327	18.744	1
+Pram		AT	Upper Austria	48.235	13.606	1
+Prunay-Cassereau		FR	Centre-Val de Loire	47.695	0.920	1
+Prentice		US	Wisconsin	45.546	-90.287	1
+Prislich		DE	Mecklenburg-Vorpommern	53.272	11.622	1
+Presinge		CH	Geneva	46.220	6.255	1
+Pradines		FR	Auvergne-Rhône-Alpes	45.997	4.175	1
+Profesor Caparroso 1ra. Sección		MX	Tabasco	17.623	-92.499	1
+Prokhladnoye		UA	Crimea	44.757	33.992	1
+Prevalec		MK	Veles	41.698	21.755	1
+Prunișor		RO	Arad County	46.419	22.122	1
+Pryor		US	Montana	45.430	-108.533	1
+Pressac		FR	New Aquitaine	46.116	0.570	1
+Primero de Mayo		MX	Coahuila	25.818	-103.168	1
+Premilcuore		IT	Emilia-Romagna	43.981	11.782	1
+Preajba Mare		RO	Gorj County	45.064	23.350	1
+Presgaux		BE	Wallonia	50.025	4.420	1
+Provencal		US	Louisiana	31.653	-93.202	1
+Providencia de Cacalote		MX	Guanajuato	20.346	-100.790	1
+Prignano		IT	Emilia-Romagna	44.438	10.691	1
+Pringi		EE	Harjumaa	59.535	24.797	1
+Prissé-la-Charrière		FR	New Aquitaine	46.150	-0.500	1
+Protonotaro		IT	Sicily	38.121	15.192	1
+Przyłęk		PL	Subcarpathia	50.276	21.606	1
+Primero de Mayo		MX	Chiapas	16.284	-92.031	1
+Préval		FR	Pays de la Loire	48.235	0.624	1
+Prgomelje		HR	Bjelovar-Bilogora	45.891	16.752	1
+Prydorozhnye		UA	Donetsk	47.852	37.971	1
+Přepychy		CZ	Hradec Králové Region	50.236	16.107	1
+Pria		RO	Sălaj County	47.049	22.890	1
+Pryvitne		UA	Cherkasy	49.801	32.168	1
+Proaspeți		RO	Olt	44.460	24.338	1
+Prypiat		UA	Volyn	51.496	24.118	1
+Protopopivka		UA	Kharkiv	50.029	35.837	1
+Prósimna		GR	Peloponnese	37.713	22.840	1
+Predeal		RO	Prahova	45.187	26.103	1
+Preutești		RO	Neamț County	47.256	26.515	1
+Pratt		US	West Virginia	38.210	-81.384	1
+Preston		AU	Queensland	-27.660	151.987	1
+Prugovac		HR	Koprivnica-Križevci	45.971	17.120	1
+Prata		IT	Tuscany	43.083	10.985	1
+Préty		FR	Bourgogne-Franche-Comté	46.543	4.942	1
+Primera Sección		MX	Puebla	19.962	-97.693	1
+Přehýsov		CZ	Plzeň Region	49.703	13.127	1
+Prato del Mare		IT	Lazio	42.048	11.830	1
+Providencia de Calera		MX	Guanajuato	20.184	-101.390	1
+Priors Marston		GB	England	52.214	-1.286	1
+Prasek		CZ	Hradec Králové Region	50.239	15.549	1
+Pratz		FR	Bourgogne-Franche-Comté	46.377	5.762	1
+Presa Brockman		MX	México	19.766	-100.133	1
+Prairie du Rocher		US	Illinois	38.083	-90.096	1
+Presaca		RO	Sibiu County	45.976	23.889	1
+Přídolí		CZ	South Bohemian Region	48.781	14.352	1
+Prossedi		IT	Lazio	41.517	13.261	1
+Prugovo		HR	Split-Dalmatia	43.633	16.481	1
+Prümzurlay		DE	Rheinland-Pfalz	49.867	6.433	1
+Prince Henry Heights		AU	Queensland	-27.551	151.991	1
+Presika		HR	Istria	45.080	14.119	1
+Primulacco		IT	Friuli Venezia Giulia	46.144	13.276	1
+Proctorville		US	Ohio	38.437	-82.377	1
+Prouilly		FR	Grand Est	49.301	3.853	1
+Przyłęk		PL	Mazovia	51.309	21.747	1
+Pródromos		GR	Thessaly	39.565	21.589	1
+Preguiça		CV	Ribeira Brava	16.563	-24.281	1
+Prisco-Sandrin Piccolo		IT	Veneto	45.487	11.859	1
+Przybysławice		PL	Lesser Poland	50.161	20.803	1
+Predești		RO	Vâlcea County	44.969	24.364	1
+Presil		MK	Krushevo	41.296	21.314	1
+Pruillé		FR	Pays de la Loire	47.578	-0.662	1
+Pridorozhnoye		UA	Crimea	45.792	34.438	1
+Promin		UA	Mykolaiv	46.895	32.738	1
+Prietržka		SK	Trnava Region	48.805	17.197	1
+Prisaca		RO	Bacău County	46.465	26.717	1
+Presidente Cárdenas		MX	Tamaulipas	25.906	-97.798	1
+Prvča		HR	Brod-Posavina	45.244	17.359	1
+Predushchel’noye		UA	Crimea	44.707	33.871	1
+Pretetinec		HR	Međimurje	46.392	16.369	1
+Prosigk		DE	Saxony-Anhalt	51.700	12.055	1
+Pragsdorf		DE	Mecklenburg-Vorpommern	53.539	13.395	1
+Pravonín		CZ	Central Bohemia	49.636	14.943	1
+Pratella		IT	Campania	41.406	14.179	1
+Prato Comune		IT	Campania	40.277	15.687	1
+Pruneni		RO	Buzău County	45.334	26.844	1
+Préaux-du-Perche		FR	Normandy	48.333	0.717	1
+Pretoro		IT	Abruzzo	42.219	14.142	1
+Prunaru		RO	Teleorman County	44.124	25.680	1
+Pratz		LU	Redange	49.802	5.939	1
+Prisaca		RO	Bihor County	46.711	22.228	1
+Protsenky		UA	Poltava	50.185	34.458	1
+Przeginia Narodowa		PL	Lesser Poland	50.010	19.659	1
+Primorsk		RU	Orenburg Oblast	51.886	58.889	1
+Przecza		PL	Opole Voivodeship	50.729	17.660	1
+Prislopu Mare		RO	Arges	44.903	24.734	1
+Proyart		FR	Hauts-de-France	49.887	2.706	1
+Prádena		ES	Castille and León	41.139	-3.688	1
+Prati		IT	Liguria	44.383	9.376	1
+Prackovice nad Labem		CZ	Ústí nad Labem Region	50.569	14.032	1
+Prahuda		RO	Vrancea	45.785	26.757	1
+Prepolje		SI	Municipality of Starše	46.444	15.764	1
+Pressano		IT	Trentino-Alto Adige	46.152	11.106	1
+Pruniers		FR	Centre-Val de Loire	46.789	2.051	1
+Prędocin		PL	Mazovia	51.148	21.327	1
+Progreso de Allende		MX	Puebla	20.620	-97.896	1
+Prosečné		CZ	Hradec Králové Region	50.562	15.687	1
+Praputnjak		HR	Primorje-Gorski Kotar	45.299	14.574	1
+Prozi		CI	Sassandra-Marahoue	7.477	-6.776	1
+Prislop		RO	Maramureş	47.412	23.553	1
+Prínos		GR	Thessaly	39.570	21.612	1
+Prichard		US	West Virginia	38.240	-82.598	1
+Précy-sur-Marne		FR	Île-de-France	48.931	2.774	1
+Prlov		CZ	Zlín	49.248	17.961	1
+Prokovske		UA	Mykolaiv	47.742	30.570	1
+Pry		BE	Wallonia	50.272	4.439	1
+Praxedis Guerrero		MX	Tamaulipas	22.608	-99.055	1
+Provesano		IT	Friuli Venezia Giulia	46.067	12.885	1
+Prunet		FR	Auvergne-Rhône-Alpes	44.820	2.463	1
+Przykona		PL	Greater Poland	51.982	18.612	1
+Pratolongo		IT	Lombardy	45.709	9.514	1
+Pritzier		DE	Mecklenburg-Vorpommern	53.379	11.078	1
+Privada Quinta Bonita		MX	Hidalgo	20.064	-98.771	1
+Proveysieux		FR	Auvergne-Rhône-Alpes	45.260	5.697	1
+Progreso		MX	Veracruz	19.000	-96.831	1
+Présentevillers		FR	Bourgogne-Franche-Comté	47.501	6.730	1
+Prikraj		HR	Zagreb County	45.826	16.315	1
+Prouzel		FR	Hauts-de-France	49.818	2.202	1
+Promised Land		US	South Carolina	34.128	-82.240	1
+Pravlov		CZ	South Moravian	49.056	16.488	1
+Prelo		IT	Liguria	44.508	8.914	1
+Preston Candover		GB	England	51.171	-1.134	1
+Preixens		ES	Catalonia	41.796	1.051	1
+Pradelle		IT	Lombardy	46.486	10.314	1
+Prezelle		DE	Lower Saxony	52.967	11.400	1
+Prätis		AT	Styria	47.346	15.812	1
+Prätis	Praetis	AT	Styria	47.346	15.812	1
+Preures		FR	Hauts-de-France	50.573	1.880	1
+Prato Lauro		IT	Lazio	41.966	12.603	1
+Presa Nueva		MX	Zacatecas	22.132	-101.676	1
+Presho		US	South Dakota	43.910	-100.059	1
+Pratolungo		IT	Lazio	41.956	12.613	1
+Prauthoy		FR	Grand Est	47.680	5.294	1
+Premeno		IT	Piedmont	45.978	8.596	0
+Prestfoss		NO	Buskerud	60.043	9.635	0
+Prasdorf		DE	Schleswig-Holstein	54.379	10.296	0
+Pramet		AT	Upper Austria	48.143	13.488	0
+Prioro		ES	Castille and León	42.895	-4.963	0
+Prato		IT	Friuli Venezia Giulia	46.374	13.307	0
+Preston		US	Georgia	32.066	-84.537	0
+Proceno		IT	Lazio	42.757	11.829	0
+Prażmów		PL	Mazovia	51.940	20.955	0
+Pragelato-Ruà		IT	Piedmont	45.014	6.942	0
+Prinzapolka		NI	North Caribbean Coast	13.407	-83.565	0
+Premia		IT	Piedmont	46.268	8.338	0
+Priero		IT	Piedmont	44.376	8.093	0
+Preore		IT	Trentino-Alto Adige	46.047	10.760	0
+Predoi		IT	Trentino-Alto Adige	47.040	12.107	0
+Promna		PL	Mazovia	51.680	20.959	0
+Prata d'Ansidonia		IT	Abruzzo	42.278	13.608	0
+Prath		DE	Rheinland-Pfalz	50.196	7.684	0
+Pratiglione		IT	Piedmont	45.353	7.596	0
+Prarolo		IT	Piedmont	45.281	8.478	0
+Praso		IT	Trentino-Alto Adige	45.950	10.636	0
+Preci		IT	Umbria	42.881	13.037	0
+Proves - Proveis		IT	Trentino-Alto Adige	46.477	11.022	0
+Prali		IT	Piedmont	44.889	7.051	0
+Preone		IT	Friuli Venezia Giulia	46.394	12.866	0
+Providencia		PE	Amazonas	-6.298	-78.240	0
+Prascorsano		IT	Piedmont	45.367	7.617	0
+Pramollo		IT	Piedmont	44.908	7.191	0
+Prigglitz		AT	Lower Austria	47.703	15.928	0
+Prè Saint Didier		IT	Aosta Valley	45.764	6.986	0
+Preitenegg		AT	Carinthia	46.940	14.926	0
+Priola		IT	Piedmont	44.245	8.021	0
+Pradleves		IT	Piedmont	44.418	7.281	0
+Priston		GB	England	51.343	-2.439	0
+Pradosegar		ES	Castille and León	40.550	-5.070	0
+Presencio		ES	Castille and León	42.187	-3.901	0
+Prezzo		IT	Trentino-Alto Adige	45.935	10.633	0
+Prádanos de Ojeda		ES	Castille and León	42.682	-4.347	0
+Préjano		ES	La Rioja	42.186	-2.180	0
+Prinzenmoor		DE	Schleswig-Holstein	54.217	9.454	0
+Preischeid		DE	Rheinland-Pfalz	50.033	6.150	0
+Prados Redondos		ES	Castille-La Mancha	40.785	-1.793	0
+Provvidenti		IT	Molise	41.718	14.823	0
+Prado de la Guzpeña		ES	Castille and León	42.783	-5.026	0
+Prepotto		IT	Friuli Venezia Giulia	46.045	13.479	0
+Prunetto		IT	Piedmont	44.489	8.144	0
+Prádena del Rincón		ES	Madrid	41.044	-3.541	0
+Prgomet		HR	Split-Dalmatia	43.606	16.229	0
+Prosinec		HR	Zagreb County	45.969	15.716	0
+Preseka		HR	Zagreb County	45.976	16.387	0
+Prasco		IT	Piedmont	44.639	8.552	0
+Pradillo		ES	La Rioja	42.177	-2.642	0
+Prádanos de Bureba		ES	Castille and León	42.503	-3.348	0
+Prazzo Superiore		IT	Piedmont	44.483	7.055	0
+Pradales		ES	Castille and León	41.456	-3.708	0
+Prádena de Atienza		ES	Castille-La Mancha	41.172	-3.007	0
+Propata		IT	Liguria	44.565	9.186	0
+Pregola		IT	Lombardy	44.751	9.282	0
+Prelà Castello		IT	Liguria	43.940	7.944	0
+Priboj		RS	Central Serbia	43.583	19.525	0
+Prijepolje		RS	Central Serbia	43.390	19.649	0
+Prachamtakham		TH	Prachin Buri	14.064	101.515	0
+Prades		ES	Catalonia	41.310	0.989	0
+Prado		ES	Castille and León	41.921	-5.420	0
+Pragaan		ID	East Java	-7.111	113.660	0
+Pragen Selatan		ID	Central Java	-6.790	111.465	0
+Pragu		ID	Central Java	-6.753	111.336	0
+Prailangina		ID	East Nusa Tenggara	-9.649	119.745	0
+Praimarada		ID	East Nusa Tenggara	-9.891	120.622	0
+Praimutung		ID	East Nusa Tenggara	-9.723	119.456	0
+Praingkareha		ID	East Nusa Tenggara	-10.013	120.045	0
+Praiyawang		ID	East Nusa Tenggara	-9.935	120.670	0
+Prakhon Chai		TH	Buriram	14.611	103.079	0
+Prambatan		ID	East Java	-6.900	112.094	0
+Prambonkrajan		ID	East Java	-8.025	111.669	0
+Prang Ku		TH	Si Sa Ket	14.857	104.040	0
+Prangi		ID	East Java	-7.187	111.584	0
+Prantaan		ID	Central Java	-6.946	111.498	0
+Pranti		ID	Central Java	-6.761	111.355	0
+Prapagan		ID	Central Java	-7.566	109.003	0
+Prapen		ID	East Java	-7.315	112.757	0
+Prasat		TH	Surin	14.640	103.404	0
+Prata di Sotto		IT	Friuli Venezia Giulia	45.891	12.596	0
+Prathai		TH	Nakhon Ratchasima	15.533	102.723	0
+Praticello di Gattatico		IT	Emilia-Romagna	44.805	10.475	0
+Prats de Lluçanès		ES	Catalonia	42.017	2.033	0
+Pravia		ES	Asturias	43.489	-6.112	0
+Prawira		ID	West Nusa Tenggara	-8.361	116.144	0
+Prayan		ID	East Java	-8.079	111.895	0
+Prača		BA	Federation of B&H	43.764	18.765	0
+Preah Netr Preah		KH	Banteay Meanchey	13.624	103.182	0
+Preah Sdach		KH	Prey Veng	11.095	105.384	0
+Pregi		ID	East Java	-6.981	113.540	0
+Pregonero		VE	Táchira	8.019	-71.766	0
+Prengbatu		ID	East Java	-7.145	114.344	0
+Prengtale		ID	East Java	-7.097	113.640	0
+Presidente Juscelino		BR	Minas Gerais	-18.639	-44.060	0
+Presidente Kubitschek		BR	Minas Gerais	-18.615	-43.562	0
+Presnovka		KZ	North Kazakhstan	54.669	67.149	0
+Presto		BO	Chuquisaca Department	-18.929	-64.939	0
+Preston		GB	England	52.613	-0.714	0
+Preston		GB	England	53.757	-0.198	0
+Pretana		ID	East Nusa Tenggara	-9.616	119.644	0
+Prey Chhor		KH	Kampong Cham	12.058	105.257	0
+Prey Nob		KH	Preah Sihanouk	10.709	103.821	0
+Prey Veaeng		KH	Prey Veng	11.571	105.421	0
+Prezë		AL	Tirana	41.427	19.673	0
+Preševo		RS	Central Serbia	42.309	21.649	0
+Prieto Diaz		PH	Bicol Region	13.042	124.194	0
+Prigi		ID	East Java	-8.272	111.715	0
+Prijek		ID	East Java	-6.972	112.325	0
+Primavera do Leste		BR	Mato Grosso	-15.552	-54.302	0
+Pringalot		ID	Bali	-8.427	115.419	0
+Pringgabaya		ID	West Nusa Tenggara	-8.557	116.632	0
+Pringgoboyo		ID	East Java	-6.981	112.297	0
+Pringgodanikrajan		ID	East Java	-8.274	112.561	0
+Pringgondani		ID	East Java	-8.031	113.898	0
+Pringgowirawan		ID	East Java	-8.123	113.413	0
+Pringsewu		ID	Lampung	-5.358	104.974	0
+Pringu		ID	East Java	-8.095	112.684	0
+Prioso Barat		ID	East Java	-7.049	112.489	0
+Privolzh’ye		RU	Samara Oblast	52.859	48.598	0
+Progonat		AL	Gjirokastër County	40.213	19.945	0
+Progër		AL	Korçë County	40.694	20.940	0
+Promontogno		CH	Grisons	46.339	9.558	0
+Proptisht		AL	Korçë County	40.986	20.503	0
+Providencia		CL	Santiago Metropolitan	-33.431	-70.605	0
+Providencia		CO	Nariño	1.239	-77.597	0
+Prumpung		ID	Central Java	-7.463	108.763	0
+Pruntusan		ID	Central Java	-7.004	111.347	0
+Prupuh		ID	East Java	-6.913	112.458	0
+Prägraten		AT	Tyrol	47.017	12.383	0
+Prägraten	Praegraten	AT	Tyrol	47.017	12.383	0

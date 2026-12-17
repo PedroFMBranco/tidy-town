@@ -1,0 +1,249 @@
+Shenzhen	新安	CN	Guangdong	22.546	114.068	17494
+Dalian	旅大	CN	Liaoning	38.912	121.602	7451
+Singapore	新加坡	SG		1.290	103.850	5639
+Melbourne	新金山	AU	Victoria	-37.814	144.963	5436
+Wuxi	无锡	CN	Jiangsu	31.569	120.289	4397
+Wuxi	无锡市	CN	Jiangsu	31.569	120.289	4397
+New Taipei City	新北	TW	Taipei	25.062	121.457	4004
+New Taipei City	新北市	TW	Taipei	25.062	121.457	4004
+New Territories	新界	HK		22.424	114.111	3984
+Navi Mumbai	新孟買	IN	Maharashtra	19.037	73.016	2600
+Palembang	旧港	ID	South Sumatra	-2.917	104.746	1801
+Novosibirsk	新西伯利亚	RU	Novosibirsk Oblast	55.023	82.932	1613
+Novosibirsk	新西伯利亞	RU	Novosibirsk Oblast	55.023	82.932	1613
+Stockholm	斯德哥尔摩	SE	Stockholm	59.329	18.069	1515
+Stockholm	斯德哥爾摩	SE	Stockholm	59.329	18.069	1515
+Srinagar	斯利那加	IN	Jammu and Kashmir	34.086	74.806	1206
+Xinxiang	新乡市	CN	Henan	35.190	113.802	1047
+Odesa	敖德薩	UA	Odesa	46.486	30.744	907
+Johor Bahru	新山	MY	Johor	1.466	103.758	858
+Nova Iguaçu	新伊瓜蘇	BR	Rio de Janeiro	-22.759	-43.451	843
+Xinyu	新余	CN	Jiangxi	27.804	114.933	839
+Xinyu	新余市	CN	Jiangxi	27.804	114.933	839
+Xinyu	新喻	CN	Jiangxi	27.804	114.933	839
+San Francisco	旧金山	US	California	37.775	-122.419	828
+Niigata	新潟	JP	Niigata	37.923	139.041	798
+Niigata	新潟市	JP	Niigata	37.923	139.041	798
+Panzhihua	攀枝花	CN	Sichuan	26.585	101.713	787
+Panzhihua	攀枝花市	CN	Sichuan	26.585	101.713	787
+Rizhao	日照	CN	Shandong	35.414	119.529	662
+Rizhao	日照市	CN	Shandong	35.414	119.529	662
+Stuttgart	斯图加特	DE	Baden-Wurttemberg	48.782	9.177	613
+Wenchang	文城	CN	Hainan	19.552	110.803	561
+Wenchang	文城镇	CN	Hainan	19.552	110.803	561
+Wenchang	文昌	CN	Hainan	19.552	110.803	561
+Wenchang	文昌市	CN	Hainan	19.552	110.803	561
+Novokuznetsk	新库兹涅茨克	RU	Kuzbass	53.758	87.136	540
+Skopje	斯科普里	MK	Grad Skopje	41.996	21.431	475
+Hsinchu	新竹	TW	Taiwan	24.804	120.969	454
+Hsinchu	新竹市	TW	Taiwan	24.804	120.969	454
+Wenshan City	文山	CN	Yunnan	23.363	104.250	450
+Wenshan City	文山市	CN	Yunnan	23.363	104.250	450
+Vinnytsya	文尼察	UA	Vinnytsia	49.232	28.469	430
+Nuevo Laredo	新拉雷多	MX	Tamaulipas	27.476	-99.516	416
+Yogyakarta	日惹	ID	Yogyakarta	-7.801	110.365	376
+Tawau	斗湖	MY	Sabah	4.245	117.891	373
+New Orleans	新奥尔良	US	Louisiana	29.955	-90.075	363
+Shinjuku	新宿	JP	Tokyo	35.691	139.709	349
+Shinjuku	新宿区	JP	Tokyo	35.691	139.709	349
+Asahikawa	旭川	JP	Hokkaido	43.771	142.365	334
+Asahikawa	旭川市	JP	Hokkaido	43.771	142.365	334
+Smolensk	斯摩棱斯克	RU	Smolensk Oblast	54.778	32.051	330
+Vaughan	旺市	CA	Ontario	43.836	-79.498	323
+New Delhi	新德里	IN	Delhi	28.621	77.215	318
+Stockton	斯托克顿	US	California	37.958	-121.291	306
+Xinyi	新安	CN	Jiangsu	34.384	118.346	301
+Xinyi	新安镇	CN	Jiangsu	34.384	118.346	301
+Xinyi	新沂	CN	Jiangsu	34.384	118.346	301
+Swansea	斯旺西	GB	Wales	51.621	-3.943	300
+Sinŭiju	新义州	KP	P'yŏngan-bukto	40.101	124.398	288
+Sinŭiju	新義州市	KP	P'yŏngan-bukto	40.101	124.398	288
+Xinyuan	新源	CN	Xinjiang	43.426	83.250	283
+Xinyuan	新源县	CN	Xinjiang	43.426	83.250	283
+Sfax	斯法克斯	TN	Sfax Governorate	34.741	10.760	281
+Strasbourg	斯特拉斯堡	FR	Grand Est	48.584	7.746	275
+Sterlitamak	斯捷尔利塔马克	RU	Bashkortostan Republic	53.638	55.953	267
+Porto-Novo	新港	BJ	Ouémé	6.496	2.604	264
+Zhytomyr	日托米尔	UA	Zhytomyr Oblast	50.262	28.679	262
+Skardu	斯卡杜	PK	Gilgit-Baltistan	35.298	75.634	260
+Novo Hamburgo	新漢堡	BR	Rio Grande do Sul	-29.678	-51.131	254
+Al ‘Āshir min Ramaḑān	斋月十日城	EG	Sharqia	30.296	31.746	246
+Al ‘Āshir min Ramaḑān	斋月市第十	EG	Sharqia	30.296	31.746	246
+Bunkyo	文京	JP	Kanagawa	35.533	139.422	240
+Scottsdale	斯科茨代爾	US	Arizona	33.509	-111.899	237
+Mariupol	日本語	UA	Donetsk	47.095	37.541	230
+Spokane	斯波坎	US	Washington	47.660	-117.429	229
+Fontana	方塔納	US	California	34.092	-117.435	213
+Novi Beograd	新贝尔格莱德	RS	Central Serbia	44.806	20.424	210
+Geneva	日内瓦	CH	Geneva	46.202	6.146	202
+Swindon	斯温顿	GB	England	51.558	-1.781	202
+Kuala Kubu Baharu	新古毛	MY	Selangor	3.564	101.658	194
+Hino	日野	JP	Tokyo	35.673	139.400	190
+Hino	日野市	JP	Tokyo	35.673	139.400	190
+Nova Friburgo	新弗里堡	BR	Rio de Janeiro	-22.282	-42.531	190
+Laizhou	文昌路	CN	Shandong	37.181	119.942	188
+Laizhou	文昌路街道	CN	Shandong	37.181	119.942	188
+Dunhuang	敦煌	CN	Gansu	40.167	94.683	186
+Dunhuang	敦煌市	CN	Gansu	40.167	94.683	186
+Skikda	斯基克达	DZ	Skikda	36.876	6.909	183
+Shivpuri	斯希沃普里	IN	Madhya Pradesh	25.424	77.662	180
+Spring Valley	斯普林瓦利	US	Nevada	36.108	-115.245	178
+Hitachi	日立	JP	Ibaraki	36.600	140.650	175
+Hitachi	日立市	JP	Ibaraki	36.600	140.650	175
+Springfield	斯普林菲尔德	US	Missouri	37.215	-93.298	170
+Novocherkassk	新切爾卡斯克	RU	Rostov	47.422	40.094	167
+Niiza	新座	JP	Saitama	35.821	139.558	166
+Niiza	新座市	JP	Saitama	35.821	139.558	166
+Xinqiao	新桥	CN	Shanghai	31.065	121.308	156
+Xinqiao	新桥镇	CN	Shanghai	31.065	121.308	156
+Springfield	斯普林菲尔德	US	Massachusetts	42.101	-72.590	154
+Split	斯普利特	HR	Split-Dalmatia	43.509	16.439	150
+Dunhua	敦化	CN	Jilin	43.370	128.229	149
+Myingyan	敏建	MM	Mandalay Region	21.460	95.388	142
+Stockport	斯托克波特	GB	England	53.410	-2.158	139
+Srikakulam	斯里加古兰	IN	Andhra Pradesh	18.299	83.898	138
+Srikakulam	斯里加古蘭	IN	Andhra Pradesh	18.299	83.898	138
+Schaerbeek	斯哈尔贝克	BE	Brussels Capital	50.869	4.377	133
+Sterling Heights	斯特灵海茨	US	Michigan	42.580	-83.030	132
+Sterling Heights	斯特靈海茨	US	Michigan	42.580	-83.030	132
+Ferrara	斐拉拉	IT	Emilia-Romagna	44.838	11.621	132
+Novomoskovsk	新莫斯科斯克	RU	Tula Oblast	54.011	38.291	131
+Baidoa	日本語	SO	Bay	3.114	43.650	130
+Stamford	斯坦福	US	Connecticut	41.053	-73.539	129
+Sunset Park	日落公园	US	New York	40.645	-74.012	126
+Niihama	新居浜	JP	Ehime	33.960	133.305	123
+Niihama	新居浜市	JP	Ehime	33.960	133.305	123
+Niihama	新居濱市	JP	Ehime	33.960	133.305	123
+Yakeshi	新工街道	CN	Inner Mongolia	49.283	120.733	116
+San Tung Chung Hang	新东涌坑	HK	Islands	22.279	113.943	116
+San Tung Chung Hang	新東涌坑	HK	Islands	22.279	113.943	116
+Tianfu	文登	CN	Shandong	37.264	122.052	115
+Tianfu	文登市	CN	Shandong	37.264	122.052	115
+Odessa	敖德薩	US	Texas	31.846	-102.368	114
+Springfield	斯普林菲尔德	US	Illinois	39.802	-89.644	114
+Novokuybyshevsk	新古比雪夫斯克	RU	Samara Oblast	53.097	49.940	112
+Douliu	斗六	TW	Taiwan	23.709	120.543	108
+Douliu	斗六市	TW	Taiwan	23.709	120.543	108
+Novotroitsk	新特羅伊茨克	RU	Orenburg Oblast	51.201	58.313	106
+Xincheng	新城	CN	Xinjiang	41.715	82.932	103
+Ciutat Vella	旧城区	ES	Catalonia	41.380	2.173	102
+New Bedford	新贝德福德	US	Massachusetts	41.635	-70.927	101
+Seri Manjung	斯里曼絨	MY	Perak	4.199	100.670	100
+Seri Manjung	斯里曼绒	MY	Perak	4.199	100.670	100
+Xinle	新乐	CN	Hebei	38.349	114.685	99
+Słupsk	斯武普斯克	PL	Pomerania	54.464	17.029	99
+Xinshi	新市	CN	Hubei	31.047	113.141	98
+Jiudian	旧店	CN	Shandong	36.992	120.204	98
+Xinxing	新兴	CN	Gansu	34.776	105.322	97
+Xinxing	新兴镇	CN	Gansu	34.776	105.322	97
+Ventura	文图拉	US	California	34.278	-119.293	97
+Shibata	新発田	JP	Niigata	37.950	139.333	96
+Shibata	新発田市	JP	Niigata	37.950	139.333	96
+Shibata	新發田市	JP	Niigata	37.950	139.333	96
+Stellenbosch	斯泰倫博斯	ZA	Western Cape	-33.935	18.867	96
+Novopolotsk	新波洛茨克	BY	Vitebsk	55.526	28.593	95
+Spokane Valley	斯波坎谷	US	Washington	47.673	-117.239	95
+Dunhou	敦厚	CN	Jiangxi	27.050	114.900	94
+Dunhou	敦厚镇	CN	Jiangxi	27.050	114.900	94
+Fangcheng	方城	CN	Henan	33.257	113.001	94
+Fangcheng	方城城关镇	CN	Henan	33.257	113.001	94
+Nisshin	日进市	JP	Aichi	35.137	137.052	92
+Nisshin	日進	JP	Aichi	35.137	137.052	92
+Nisshin	日進市	JP	Aichi	35.137	137.052	92
+Stevenage	斯蒂夫尼奇	GB	England	51.902	-0.203	92
+New Plymouth	新普利茅斯	NZ	Taranaki Region	-39.067	174.083	90
+Shahdol	斯哈赫多尔	IN	Madhya Pradesh	23.294	81.362	89
+Xujiang	旴江	CN	Jiangxi	26.839	116.320	87
+Xujiang	旴江镇	CN	Jiangxi	26.839	116.320	87
+Settsu	攝津	JP	Osaka	34.778	135.595	87
+Germantown	日耳曼鎮	US	Maryland	39.173	-77.272	86
+Germantown	日耳曼镇	US	Maryland	39.173	-77.272	86
+Dunkirk	敦刻尔克	FR	Hauts-de-France	51.034	2.377	86
+Novi Pazar	新帕扎爾	RS	Central Serbia	43.137	20.512	86
+Nowy Sącz	新松奇	PL	Lesser Poland	49.622	20.697	84
+Sliven	斯利文	BG	Sliven	42.686	26.326	84
+Lüshun	旅順	CN	Liaoning	38.800	121.267	82
+Lüshun	旅顺口区	CN	Liaoning	38.800	121.267	82
+Donghe	旺苍	CN	Sichuan	32.233	106.301	82
+Donghe	旺苍县	CN	Sichuan	32.233	106.301	82
+Ratodero	日多地尔	PK	Sindh	27.802	68.289	82
+Scunthorpe	斯肯索普	GB	England	53.579	-0.654	82
+Žilina	日利納	SK	Žilina Region	49.223	18.739	81
+Neumünster	新明斯特	DE	Schleswig-Holstein	54.074	9.985	80
+Srikalahasti	斯里卡拉哈斯蒂	IN	Andhra Pradesh	13.755	79.701	80
+Xigazê	日喀则	CN	Tibet	29.250	88.883	80
+Xigazê	日喀则市	CN	Tibet	29.250	88.883	80
+New Rochelle	新羅謝爾	US	New York	40.911	-73.782	80
+New Westminster	新威斯敏斯特	CA	British Columbia	49.207	-122.911	79
+New Westminster	新西敏	CA	British Columbia	49.207	-122.911	79
+Nikkō	日光	JP	Tochigi	36.750	139.617	78
+Nikkō	日光市	JP	Tochigi	36.750	139.617	78
+Scranton	斯克蘭頓	US	Pennsylvania	41.409	-75.665	77
+Schiedam	斯希丹	NL	South Holland	51.919	4.389	75
+Srivilliputhur	斯里維利普圖爾	IN	Tamil Nadu	9.513	77.634	75
+Srivilliputhur	斯里维利普图尔	IN	Tamil Nadu	9.513	77.634	75
+Xinying	新営区	TW	Taiwan	23.307	120.311	75
+Xinying	新營	TW	Taiwan	23.307	120.311	75
+Xinying	新營區	TW	Taiwan	23.307	120.311	75
+Kadiyivka	斯達漢諾夫	UA	Luhansk	48.568	38.644	73
+New Britain	新不列颠	US	Connecticut	41.661	-72.780	73
+Sheopur	斯赫奧普爾	IN	Madhya Pradesh	25.665	76.696	72
+New Braunfels	新布朗費爾斯	US	Texas	29.703	-98.124	71
+Stafford	斯塔福德	GB	England	52.805	-2.116	70
+Xinhe	新河	CN	Shandong	36.925	119.593	70
+Tsuruga	敦賀	JP	Fukui	35.653	136.063	68
+Tsuruga	敦賀市	JP	Fukui	35.653	136.063	68
+Wenjiang	文江	CN	Sichuan	28.388	104.563	68
+Neubrandenburg	新勃兰登堡	DE	Mecklenburg-Vorpommern	53.557	13.261	68
+Xinzhou	新州	CN	Hainan	19.714	109.311	67
+Xinzhou	新州镇	CN	Hainan	19.714	109.311	67
+Neuwied	新維德	DE	Rheinland-Pfalz	50.434	7.471	67
+Stalowa Wola	斯塔洛瓦沃拉	PL	Subcarpathia	50.583	22.053	66
+Smila	斯米拉	UA	Cherkasy	49.233	31.884	66
+Cedar Park	斯德伯克	US	Texas	30.505	-97.820	66
+Niitsu-honchō	新津市	JP	Niigata	37.800	139.122	66
+Niitsu-honchō	新津本町	JP	Niigata	37.800	139.122	66
+Dancheng	新城	CN	Henan	33.644	115.182	65
+Schenectady	斯克内克塔迪	US	New York	42.814	-73.940	65
+Hita	日田	JP	Oita	33.321	130.941	65
+Hita	日田市	JP	Oita	33.321	130.941	65
+Asahi	旭市	JP	Chiba	35.717	140.650	65
+Bandar Seri Begawan	斯里巴加湾市	BN	Brunei-Muara District	4.890	114.940	64
+Bandar Seri Begawan	斯里巴加灣	BN	Brunei-Muara District	4.890	114.940	64
+Bandar Seri Begawan	斯里巴加灣市	BN	Brunei-Muara District	4.890	114.940	64
+Jitra	日得拉	MY	Kedah	6.268	100.422	63
+Slatina	斯拉蒂納	RO	Olt	44.433	24.367	63
+Mong Kok	旺角	HK	Yau Tsim Mong District	22.319	114.171	63
+Smederevo	斯梅代雷沃	RS	Central Serbia	44.664	20.928	62
+Scarborough	斯卡布羅	GB	England	54.280	-0.404	62
+Xinye	新野	CN	Henan	32.529	112.365	62
+Schwäbisch Gmünd	施瓦本格明德	DE	Baden-Wurttemberg	48.799	9.798	61
+Stupino	斯图皮诺	RU	Moscow Oblast	54.897	38.068	61
+Springfield	斯普林菲尔德	US	Oregon	44.046	-123.022	61
+Hyūga	日向	JP	Miyazaki	32.423	131.641	60
+Springfield	斯普林菲尔德	US	Ohio	39.924	-83.809	60
+Shegaon	斯赫加奥恩	IN	Maharashtra	20.793	76.699	60
+Slutsk	斯盧茨克	BY	Minsk	53.015	27.542	59
+Stralsund	施特拉尔松	DE	Mecklenburg-Vorpommern	54.309	13.082	59
+Stralsund	施特拉爾松德	DE	Mecklenburg-Vorpommern	54.309	13.082	59
+Streatham	斯特里漢姆	GB	England	51.429	-0.132	58
+Stolberg	施托尔贝格	DE	North Rhine-Westphalia	50.774	6.226	58
+Minbu	敏巫	MM	Magway	20.181	94.876	57
+Wenxing	文星	CN	Hunan	28.682	112.879	57
+New Brunswick	新布朗斯维克	US	New Jersey	40.486	-74.452	57
+Fountain Valley	方廷瓦利	US	California	33.709	-117.954	57
+Nuevo Casas Grandes	新大卡萨斯	MX	Chihuahua	30.416	-107.912	56
+Xinqing	新青	CN	Heilongjiang	48.287	129.523	55
+Hidaka	日高	JP	Saitama	35.917	139.362	55
+Hidaka	日高市	JP	Saitama	35.917	139.362	55
+Schweinfurt	施韦因富特	DE	Bavaria	50.049	10.222	54
+Starachowice	斯塔拉霍維采	PL	Świętokrzyskie	51.037	21.071	54
+Swakopmund	斯瓦科普蒙德	NA	Erongo Region	-22.678	14.527	53
+Neu-Ulm	新乌尔姆	DE	Bavaria	48.393	10.011	51
+Nichinan	日南	JP	Miyazaki	31.600	131.367	51
+Nichinan	日南市	JP	Miyazaki	31.600	131.367	51
+Staines	斯坦斯	GB	England	51.431	-0.506	51
+Whangarei	旺阿雷	NZ	Northland	-35.732	174.324	51
+Schwerte	施韦特	DE	North Rhine-Westphalia	51.444	7.567	50
+Speyer	施派尔	DE	Rheinland-Pfalz	49.321	8.431	50
+Snezhinsk	斯涅任斯克	RU	Chelyabinsk	56.078	60.748	50

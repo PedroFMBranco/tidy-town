@@ -1,0 +1,2409 @@
+Jakarta	Sunda Kelapa	ID	Jakarta	-6.215	106.845	8540
+Jakarta	Sundapura	ID	Jakarta	-6.215	106.845	8540
+Suzhou		CN	Jiangsu	31.304	120.595	6716
+Suzhou	Su-chou	CN	Jiangsu	31.304	120.595	6716
+Suzhou	Su-chu-su	CN	Jiangsu	31.304	120.595	6716
+Suzhou	Su-ciu	CN	Jiangsu	31.304	120.595	6716
+Suzhou	Su-cou	CN	Jiangsu	31.304	120.595	6716
+Suzhou	Suchjou	CN	Jiangsu	31.304	120.595	6716
+Suzhou	Suchzhou	CN	Jiangsu	31.304	120.595	6716
+Suzhou	Sudzhou	CN	Jiangsu	31.304	120.595	6716
+Suzhou	Sudzou	CN	Jiangsu	31.304	120.595	6716
+Suzhou	Sugouo	CN	Jiangsu	31.304	120.595	6716
+Suzhou	Sutsjou	CN	Jiangsu	31.304	120.595	6716
+Suzhou	Suzhou Shi	CN	Jiangsu	31.304	120.595	6716
+Suzhou	Suzhou i Jiangsu	CN	Jiangsu	31.304	120.595	6716
+Suzhou	su cow	CN	Jiangsu	31.304	120.595	6716
+Suzhou	su zhou	CN	Jiangsu	31.304	120.595	6716
+Suzhou	su zhou shi	CN	Jiangsu	31.304	120.595	6716
+Suzhou	sujho'u	CN	Jiangsu	31.304	120.595	6716
+Suzhou	suzu	CN	Jiangsu	31.304	120.595	6716
+Surat		IN	Gujarat	21.196	72.830	4591
+Surat	Suratas	IN	Gujarat	21.196	72.830	4591
+Surat	Surate	IN	Gujarat	21.196	72.830	4591
+Surat	Surato	IN	Gujarat	21.196	72.830	4591
+Surat	su la te	IN	Gujarat	21.196	72.830	4591
+Surat	surata	IN	Gujarat	21.196	72.830	4591
+Hohhot	Suiyuan	CN	Inner Mongolia	40.811	111.652	3446
+Surabaya		ID	East Java	-7.249	112.751	3018
+Surabaya	Surabaia	ID	East Java	-7.249	112.751	3018
+Surabaya	Surabaja	ID	East Java	-7.249	112.751	3018
+Surabaya	Surabajo	ID	East Java	-7.249	112.751	3018
+Surabaya	sulabaya	ID	East Java	-7.249	112.751	3018
+Surabaya	sura ba ya	ID	East Java	-7.249	112.751	3018
+Songjiang	Sunchiang	CN	Shanghai	31.034	121.223	1974
+Songjiang	Sunczjan	CN	Shanghai	31.034	121.223	1974
+Songjiang	Sung-chiang	CN	Shanghai	31.034	121.223	1974
+Songjiang	Sung-chiang-hsien	CN	Shanghai	31.034	121.223	1974
+Songjiang	Sungkiang	CN	Shanghai	31.034	121.223	1974
+Songjiang	Sungkiang-hsien	CN	Shanghai	31.034	121.223	1974
+Songjiang	Sunkiang	CN	Shanghai	31.034	121.223	1974
+Songjiang	Sunkiangfu	CN	Shanghai	31.034	121.223	1974
+Jiangmen	Sunwui	CN	Guangdong	22.583	113.083	1795
+Soweto	suo wei tuo	ZA	Gauteng	-26.268	27.858	1695
+Semarang	sumaran	ID	Central Java	-6.993	110.421	1695
+Suzhou		CN	Anhui	33.636	116.979	1648
+Suzhou	Su-hsien	CN	Anhui	33.636	116.979	1648
+Suzhou	Suchow	CN	Anhui	33.636	116.979	1648
+Suzhou	Suchzhou	CN	Anhui	33.636	116.979	1648
+Suzhou	Suxian	CN	Anhui	33.636	116.979	1648
+Suzhou	su zhou shi	CN	Anhui	33.636	116.979	1648
+Dazhou	Sui-ting	CN	Sichuan	31.211	107.463	1589
+Dazhou	Sui-ting-fu	CN	Sichuan	31.211	107.463	1589
+Dazhou	Suting	CN	Sichuan	31.211	107.463	1589
+Dazhou	Suydin	CN	Sichuan	31.211	107.463	1589
+Stockholm	sutokkuhorumu	SE	Stockholm	59.329	18.069	1515
+Suqian		CN	Jiangsu	33.949	118.296	1438
+Suqian	Su-ch'eng-chen	CN	Jiangsu	33.949	118.296	1438
+Suqian	Su-ch'ien	CN	Jiangsu	33.949	118.296	1438
+Suqian	Su-ch'ien-ch'eng	CN	Jiangsu	33.949	118.296	1438
+Suqian	Su-ch'ien-hsien	CN	Jiangsu	33.949	118.296	1438
+Suqian	Sucjan'	CN	Jiangsu	33.949	118.296	1438
+Suqian	Sutsien	CN	Jiangsu	33.949	118.296	1438
+Suqian	Sutsienhsien	CN	Jiangsu	33.949	118.296	1438
+Suqian	su qian shi	CN	Jiangsu	33.949	118.296	1438
+Huế	Sun-fa-su	VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Suwon		KR	Gyeonggi-do	37.278	127.032	1235
+Suwon	Suigen	KR	Gyeonggi-do	37.278	127.032	1235
+Suwon	Suvon	KR	Gyeonggi-do	37.278	127.032	1235
+Suwon	Suwon-si	KR	Gyeonggi-do	37.278	127.032	1235
+Suwon	su'oyana	KR	Gyeonggi-do	37.278	127.032	1235
+Suwon	suvona	KR	Gyeonggi-do	37.278	127.032	1235
+Suwon	suwoni	KR	Gyeonggi-do	37.278	127.032	1235
+Suwon	suwonsi	KR	Gyeonggi-do	37.278	127.032	1235
+Suwon	suwxn	KR	Gyeonggi-do	37.278	127.032	1235
+Srinagar	Suryanagar	IN	Jammu and Kashmir	34.086	74.806	1206
+Sofia	Suofeje	BG	Sofia-Capital	42.698	23.324	1153
+Sofia	suo fei ya	BG	Sofia-Capital	42.698	23.324	1153
+Huaibei	Sui-hsi-shih	CN	Anhui	33.974	116.792	1113
+Xuhui	Sukhuj	CN	Shanghai	31.196	121.447	1110
+Sokoto	suo ke tuo	NG	Sokoto	13.063	5.243	1040
+Sanhe	Sunhohsien	CN	Hebei	39.980	117.069	965
+Sulţānah		SA	Medina Region	24.493	39.586	947
+Sulţānah	Sultanakh	SA	Medina Region	24.493	39.586	947
+Sulaymaniyah		IQ	Sulaymaniyah	35.565	45.433	878
+Sulaymaniyah	Sueleymaniye	IQ	Sulaymaniyah	35.565	45.433	878
+Sulaymaniyah	Sueleymaniyyə	IQ	Sulaymaniyah	35.565	45.433	878
+Sulaymaniyah	Sulaimaniya	IQ	Sulaymaniyah	35.565	45.433	878
+Sulaymaniyah	Sulaimaniyya	IQ	Sulaymaniyah	35.565	45.433	878
+Sulaymaniyah	Sulaymaniyya	IQ	Sulaymaniyah	35.565	45.433	878
+Sulaymaniyah	Suleimania	IQ	Sulaymaniyah	35.565	45.433	878
+Sulaymaniyah	Suleimaniya	IQ	Sulaymaniyah	35.565	45.433	878
+Sulaymaniyah	Suleimaniyah	IQ	Sulaymaniyah	35.565	45.433	878
+Sulaymaniyah	Sulejmanie	IQ	Sulaymaniyah	35.565	45.433	878
+Sulaymaniyah	Sulejmanija	IQ	Sulaymaniyah	35.565	45.433	878
+Sulaymaniyah	Suleymania	IQ	Sulaymaniyah	35.565	45.433	878
+Sulaymaniyah	Süleymaniye	IQ	Sulaymaniyah	35.565	45.433	878
+Sulaymaniyah	Süleymaniyyə	IQ	Sulaymaniyah	35.565	45.433	878
+Yibin	Suchow	CN	Sichuan	28.759	104.640	836
+Yibin	Suifu	CN	Sichuan	28.759	104.640	836
+Kampung Baru Subang	Subang	MY	Selangor	3.150	101.533	834
+San Pedro Sula	Sula	HN	Cortés Department	15.506	-88.026	801
+Xuancheng	Suan'chehn	CN	Anhui	30.953	118.755	774
+Xuancheng	Suancheng	CN	Anhui	30.953	118.755	774
+Xuancheng	Suancheng-hsien	CN	Anhui	30.953	118.755	774
+Sorocaba	suo luo ka ba	BR	São Paulo	-23.502	-47.458	762
+Subang Jaya		MY	Selangor	3.044	101.581	708
+Subang Jaya	Subang Dzhaja	MY	Selangor	3.044	101.581	708
+Subang Jaya	subangjaya	MY	Selangor	3.044	101.581	708
+Suez		EG	Suez	29.974	32.526	700
+Suez	Suais	EG	Suez	29.974	32.526	700
+Suez	Suec	EG	Suez	29.974	32.526	700
+Suez	Suecas	EG	Suez	29.974	32.526	700
+Suez	Suehc	EG	Suez	29.974	32.526	700
+Suez	Suehckij	EG	Suez	29.974	32.526	700
+Suez	Sues	EG	Suez	29.974	32.526	700
+Suez	Suesia	EG	Suez	29.974	32.526	700
+Suez	Suess	EG	Suez	29.974	32.526	700
+Suez	Sueveys	EG	Suez	29.974	32.526	700
+Suez	Suezi	EG	Suez	29.974	32.526	700
+Suez	Suezo	EG	Suez	29.974	32.526	700
+Suez	Suvajs	EG	Suez	29.974	32.526	700
+Suez	Süveyş	EG	Suez	29.974	32.526	700
+Suez	su yi shi	EG	Suez	29.974	32.526	700
+Suez	su'ejha	EG	Suez	29.974	32.526	700
+Suez	suejeu	EG	Suez	29.974	32.526	700
+Suez	suetsi	EG	Suez	29.974	32.526	700
+Suez	suezu	EG	Suez	29.974	32.526	700
+Suining		CN	Sichuan	30.508	105.573	657
+Suining	Suej-ning	CN	Sichuan	30.508	105.573	657
+Suining	Sui-leng-chhi	CN	Sichuan	30.508	105.573	657
+Suining	Sui-nen-su	CN	Sichuan	30.508	105.573	657
+Suining	Sui-ning-hsien	CN	Sichuan	30.508	105.573	657
+Suining	Sujnin	CN	Sichuan	30.508	105.573	657
+Suining	Suynin	CN	Sichuan	30.508	105.573	657
+Suining	sui ning	CN	Sichuan	30.508	105.573	657
+Suining	sui ning shi	CN	Sichuan	30.508	105.573	657
+Siping	Su-peng-chhi	CN	Jilin	43.161	124.378	628
+Siping	Supin	CN	Jilin	43.161	124.378	628
+Suizhou		CN	Hubei	31.711	113.363	619
+Suizhou	Suej-cou	CN	Hubei	31.711	113.363	619
+Suizhou	Suejdzou	CN	Hubei	31.711	113.363	619
+Suizhou	Sui-chiu-chhi	CN	Hubei	31.711	113.363	619
+Suizhou	Sui-ciu	CN	Hubei	31.711	113.363	619
+Suizhou	Sui-hsien	CN	Hubei	31.711	113.363	619
+Suizhou	Suichow	CN	Hubei	31.711	113.363	619
+Suizhou	Suixian	CN	Hubei	31.711	113.363	619
+Suizhou	Sujchzhou	CN	Hubei	31.711	113.363	619
+Suizhou	sui zhou	CN	Hubei	31.711	113.363	619
+Suizhou	sui zhou shi	CN	Hubei	31.711	113.363	619
+Shuangyashan	Suang-ja-san	CN	Heilongjiang	46.677	131.133	600
+Suginami		JP	Ibaraki	36.201	140.284	588
+Suginami	Suginami City	JP	Ibaraki	36.201	140.284	588
+Surrey		CA	British Columbia	49.106	-122.825	568
+Surrey	Suri	CA	British Columbia	49.106	-122.825	568
+Surrey	Surrej	CA	British Columbia	49.106	-122.825	568
+Surrey	su li	CA	British Columbia	49.106	-122.825	568
+Sukkur		PK	Sindh	27.703	68.859	564
+Sukkur	Sukur	PK	Sindh	27.703	68.859	564
+Sukkur	Sukuras	PK	Sindh	27.703	68.859	564
+Sukkur	su ku er	PK	Sindh	27.703	68.859	564
+Sukkur	sukuleu	PK	Sindh	27.703	68.859	564
+Sungai Petani		MY	Kedah	5.647	100.488	545
+Sungai Petani	Sungai Patani	MY	Kedah	5.647	100.488	545
+Sungai Petani	Sungaj Petani	MY	Kedah	5.647	100.488	545
+Sungai Petani	Sungei Patani	MY	Kedah	5.647	100.488	545
+Surakarta		ID	Central Java	-7.556	110.832	527
+Surakarta	Surakarte	ID	Central Java	-7.556	110.832	527
+Surakarta	sulakaleuta	ID	Central Java	-7.556	110.832	527
+Surakarta	suo luo	ID	Central Java	-7.556	110.832	527
+Surakarta	suo luo shi	ID	Central Java	-7.556	110.832	527
+Surakarta	surakaruta	ID	Central Java	-7.556	110.832	527
+Kashgar	Su-fu	CN	Xinjiang	39.467	75.987	507
+Arāk	Sultanabad	IR	Markazi	34.095	49.698	504
+Arāk	sultan abad	IR	Markazi	34.095	49.698	504
+Cheboksary	Supaskar	RU	Chuvash Republic	56.132	47.246	492
+Port Sudan	Sudan	SD	Red Sea	19.617	37.216	490
+Port Sudan	Sudanhavenurbo	SD	Red Sea	19.617	37.216	490
+Port Sudan	su dan gang	SD	Red Sea	19.617	37.216	490
+Skopje	sukopie	MK	Grad Skopje	41.996	21.431	475
+Paju	Suhuhyon	KR	Gyeonggi-do	37.761	126.773	466
+Paju	Suyuhyon	KR	Gyeonggi-do	37.761	126.773	466
+Sunch’ŏn		KP	South Pyongan	39.432	125.933	437
+Sunch’ŏn	Sunch'on-dong	KP	South Pyongan	39.432	125.933	437
+Sunch’ŏn	Sunch'on-up	KP	South Pyongan	39.432	125.933	437
+Sunch’ŏn	Sunchon	KP	South Pyongan	39.432	125.933	437
+Sultangazi		TR	Istanbul	41.107	28.868	437
+Sultangazi	Sultangazij	TR	Istanbul	41.107	28.868	437
+Stavropol	sutavuropori	RU	Stavropol Kray	45.034	41.964	434
+Jiuquan	Su-chou	CN	Gansu	39.743	98.517	428
+Jiuquan	Suchow	CN	Gansu	39.743	98.517	428
+Jiuquan	Suchzhou	CN	Gansu	39.743	98.517	428
+Jiuquan	Suzhou	CN	Gansu	39.743	98.517	428
+Jiuquan	su zhou	CN	Gansu	39.743	98.517	428
+Sumgayit		AZ	Sumqayit	40.590	49.669	427
+Sumgayit	Sumgait	AZ	Sumqayit	40.590	49.669	427
+Sumgayit	Sumgajyt	AZ	Sumqayit	40.590	49.669	427
+Sumgayit	Sumgjajet	AZ	Sumqayit	40.590	49.669	427
+Sumgayit	Sumgojit	AZ	Sumqayit	40.590	49.669	427
+Sumgayit	Sumqayit	AZ	Sumqayit	40.590	49.669	427
+Sumgayit	Sumqayyt	AZ	Sumqayit	40.590	49.669	427
+Sumgayit	Sumqoyit	AZ	Sumqayit	40.590	49.669	427
+Sumgayit	sumaga'ita	AZ	Sumqayit	40.590	49.669	427
+Sumgayit	sumugaito	AZ	Sumqayit	40.590	49.669	427
+Sumgayit	suምgayiti	AZ	Sumqayit	40.590	49.669	427
+Zürich	Su-la-sie	CH	Zurich	47.367	8.550	415
+Zürich	Suerix	CH	Zurich	47.367	8.550	415
+Zürich	Sürix	CH	Zurich	47.367	8.550	415
+Zürich	su li shi	CH	Zurich	47.367	8.550	415
+Zürich	su rik	CH	Zurich	47.367	8.550	415
+Zürich	suricc	CH	Zurich	47.367	8.550	415
+Jayapura	Sukarnapura	ID	Papua	-2.534	140.718	411
+Jayapura	Sukarnopura	ID	Papua	-2.534	140.718	411
+Sunshine Coast		AU	Queensland	-26.657	153.080	399
+Suita		JP	Osaka	34.761	135.516	386
+Suita	Suika	JP	Osaka	34.761	135.516	386
+Suita	Suita-chhi	JP	Osaka	34.761	135.516	386
+Suita	Sujta	JP	Osaka	34.761	135.516	386
+Suita	suxi ta	JP	Osaka	34.761	135.516	386
+Xuanhua	Suan'khua	CN	Hebei	40.612	115.065	373
+Xuanhua	Suanhwa	CN	Hebei	40.612	115.065	373
+Seremban	Sungai Ujong	MY	Negeri Sembilan	2.730	101.938	373
+Seremban	surenban	MY	Negeri Sembilan	2.730	101.938	373
+Sukabumi		ID	West Java	-6.918	106.927	366
+Sukabumi	su jia wu mei	ID	West Java	-6.918	106.927	366
+Sultanbeyli		TR	Istanbul	40.961	29.271	358
+Sultanbeyli	Sultanbejlij	TR	Istanbul	40.961	29.271	358
+Tokorozawa	suo ze	JP	Saitama	35.799	139.469	344
+Tokorozawa	suo ze shi	JP	Saitama	35.799	139.469	344
+Smolensk	sumorensuku	RU	Smolensk Oblast	54.778	32.051	330
+Soyapango	suo ya pan ge	SV	San Salvador Department	13.710	-89.140	330
+Tongshan	Suchow	CN	Jiangsu	34.180	117.157	330
+Tongshan	Suchow-fu	CN	Jiangsu	34.180	117.157	330
+Sochi	suo qi	RU	Krasnodar Krai	43.597	39.725	328
+Suzano		BR	São Paulo	-23.543	-46.311	320
+Suzano	Susano	BR	São Paulo	-23.543	-46.311	320
+Suzano	Suzanu	BR	São Paulo	-23.543	-46.311	320
+Suzano	su zha nuo	BR	São Paulo	-23.543	-46.311	320
+Suzano	sujano	BR	São Paulo	-23.543	-46.311	320
+Stockton	sutokkuton	US	California	37.958	-121.291	306
+Sumbawanga		TZ	Rukwa	-7.967	31.617	304
+Sumbawanga	Sumbauanga	TZ	Rukwa	-7.967	31.617	304
+Sumbawanga	Sumbavanga	TZ	Rukwa	-7.967	31.617	304
+Sumbawanga	sumba'oyanga	TZ	Rukwa	-7.967	31.617	304
+Sumbawanga	sumbawang-ga	TZ	Rukwa	-7.967	31.617	304
+Sumbawanga	sunbawanga	TZ	Rukwa	-7.967	31.617	304
+Sumbawanga	suምbawaniga	TZ	Rukwa	-7.967	31.617	304
+Solwezi	suo lu wei qi	ZM	North-Western	-12.169	26.389	301
+Surgut		RU	Khanty-Mansia	61.258	73.418	300
+Surgut	Surguta	RU	Khanty-Mansia	61.258	73.418	300
+Surgut	Surgutas	RU	Khanty-Mansia	61.258	73.418	300
+Surgut	Surguto	RU	Khanty-Mansia	61.258	73.418	300
+Surgut	Surgutum	RU	Khanty-Mansia	61.258	73.418	300
+Surgut	Surqut	RU	Khanty-Mansia	61.258	73.418	300
+Surgut	su er gu te	RU	Khanty-Mansia	61.258	73.418	300
+Surgut	suleuguteu	RU	Khanty-Mansia	61.258	73.418	300
+Surgut	suruguto	RU	Khanty-Mansia	61.258	73.418	300
+Swansea	Suonsi	GB	Wales	51.621	-3.943	300
+Swansea	Suonzi	GB	Wales	51.621	-3.943	300
+Swansea	suuaeonji	GB	Wales	51.621	-3.943	300
+Swansea	suuonji	GB	Wales	51.621	-3.943	300
+Sumida		JP	Tokyo	35.733	139.821	288
+Sumida	Sumida City	JP	Tokyo	35.733	139.821	288
+Sumida	Sumidacho	JP	Tokyo	35.733	139.821	288
+Sumida	Sumidamachi	JP	Tokyo	35.733	139.821	288
+Kirāri Sulemānnagar	Sulemānnagar	IN	Delhi	28.697	77.065	283
+Sfax	sufakkusu	TN	Sfax Governorate	34.741	10.760	281
+Sumaré		BR	São Paulo	-22.822	-47.267	280
+Sumaré	su ma lei	BR	São Paulo	-22.822	-47.267	280
+Suncheon		KR	Jeollanam-do	34.950	127.488	276
+Suncheon	Sunch'on	KR	Jeollanam-do	34.950	127.488	276
+Suncheon	Sunchkhon	KR	Jeollanam-do	34.950	127.488	276
+Suncheon	Sunchun	KR	Jeollanam-do	34.950	127.488	276
+Strasbourg	sutorasuburu	FR	Grand Est	48.584	7.746	275
+Banī Suwayf	Suwayf	EG	Beni Suweif	29.074	31.098	273
+Nagar Naluākot	Sutoria	BD	Dhaka Division	24.156	90.773	273
+Nagar Naluākot	Sutria	BD	Dhaka Division	24.156	90.773	273
+Nagar Naluākot	sutariya	BD	Dhaka Division	24.156	90.773	273
+Sterlitamak	suteruritamaku	RU	Bashkortostan Republic	53.638	55.953	267
+Sohag	Suhag	EG	Sohag	26.557	31.695	267
+Sohag	Suhaj	EG	Sohag	26.557	31.695	267
+Sohag	Suwhaj	EG	Sohag	26.557	31.695	267
+Sohag	suhagi	EG	Sohag	26.557	31.695	267
+Sohag	suo ha jie	EG	Sohag	26.557	31.695	267
+Sivas	suivuasu	TR	Sivas	39.748	37.016	264
+Plymouth	Suthtun on Defnum	GB	England	50.372	-4.143	260
+Suicheng		CN	Jiangsu	33.896	117.933	257
+Suicheng	Sui-ch'eng-chen	CN	Jiangsu	33.896	117.933	257
+Suicheng	Sui-ning-ch'eng	CN	Jiangsu	33.896	117.933	257
+Suicheng	Sui-ning-hsien	CN	Jiangsu	33.896	117.933	257
+Suicheng	Suining	CN	Jiangsu	33.896	117.933	257
+Suicheng	Sujchehn	CN	Jiangsu	33.896	117.933	257
+Sumy		UA	Sumy	50.917	34.799	256
+Sumy	Sumad	UA	Sumy	50.917	34.799	256
+Sumy	Sumae	UA	Sumy	50.917	34.799	256
+Sumy	Sumai	UA	Sumy	50.917	34.799	256
+Sumy	Sumi	UA	Sumy	50.917	34.799	256
+Sumy	Sumio	UA	Sumy	50.917	34.799	256
+Sumy	Sumo	UA	Sumy	50.917	34.799	256
+Sumy	su mei	UA	Sumy	50.917	34.799	256
+Sumy	sumui	UA	Sumy	50.917	34.799	256
+Sumy	suume	UA	Sumy	50.917	34.799	256
+Suihua		CN	Heilongjiang	46.648	126.967	252
+Suihua	Suej-chua	CN	Heilongjiang	46.648	126.967	252
+Suihua	Suejkhua	CN	Heilongjiang	46.648	126.967	252
+Suihua	Sui-hoa-chhi	CN	Heilongjiang	46.648	126.967	252
+Suihua	Sui-hua-chen	CN	Heilongjiang	46.648	126.967	252
+Suihua	Sui-hua-hsien	CN	Heilongjiang	46.648	126.967	252
+Suihua	Sui-hwa	CN	Heilongjiang	46.648	126.967	252
+Suihua	Suihua Shi	CN	Heilongjiang	46.648	126.967	252
+Suihua	Sujkhua	CN	Heilongjiang	46.648	126.967	252
+Suihua	sui hua	CN	Heilongjiang	46.648	126.967	252
+Suihua	sui hua shi	CN	Heilongjiang	46.648	126.967	252
+Santiago de Surco	Surco	PE	Lima region	-12.136	-77.007	252
+Syktyvkar	suikutifukaru	RU	Komi	61.664	50.816	245
+Syktyvkar	sukh tuf khar	RU	Komi	61.664	50.816	245
+Tsukuba	suku ba	JP	Ibaraki	36.083	140.117	242
+Tŏkch’ŏn	Sudokch'on	KP	South Pyongan	39.753	126.258	237
+Scottsdale	sukottsuderu	US	Arizona	33.509	-111.899	237
+Spokane	supoken	US	Washington	47.660	-117.429	229
+Sucre		BO	Chuquisaca Department	-19.033	-65.263	225
+Sucre	Sucre toertenelmi ovarosa	BO	Chuquisaca Department	-19.033	-65.263	225
+Sucre	Sucre történelmi óvárosa	BO	Chuquisaca Department	-19.033	-65.263	225
+Sucre	Sukre	BO	Chuquisaca Department	-19.033	-65.263	225
+Sucre	Sukreh	BO	Chuquisaca Department	-19.033	-65.263	225
+Sucre	Sukri	BO	Chuquisaca Department	-19.033	-65.263	225
+Sucre	Sukro	BO	Chuquisaca Department	-19.033	-65.263	225
+Sucre	su ke lei	BO	Chuquisaca Department	-19.033	-65.263	225
+Sucre	su ker	BO	Chuquisaca Department	-19.033	-65.263	225
+Sucre	sukare	BO	Chuquisaca Department	-19.033	-65.263	225
+Sucre	sukeule	BO	Chuquisaca Department	-19.033	-65.263	225
+Sucre	sukure	BO	Chuquisaca Department	-19.033	-65.263	225
+Velikiy Novgorod	Suuri Novgorodi	RU	Novgorod Oblast	58.521	31.271	223
+Sungai Buloh		MY	Selangor	3.210	101.561	223
+Sungai Buloh	Sungai Bulokh	MY	Selangor	3.210	101.561	223
+Sungai Buloh	Sungai Buluh	MY	Selangor	3.210	101.561	223
+Sousse	Sus	TN	Sousse Governorate	35.825	10.637	222
+Sousse	Susa	TN	Sousse Governorate	35.825	10.637	222
+Sousse	Susah	TN	Sousse Governorate	35.825	10.637	222
+Sousse	Susas	TN	Sousse Governorate	35.825	10.637	222
+Sousse	Suss	TN	Sousse Governorate	35.825	10.637	222
+Sousse	Sussa	TN	Sousse Governorate	35.825	10.637	222
+Sousse	su sai	TN	Sousse Governorate	35.825	10.637	222
+Sousse	suseu	TN	Sousse Governorate	35.825	10.637	222
+Sousse	susi	TN	Sousse Governorate	35.825	10.637	222
+Sousse	susu	TN	Sousse Governorate	35.825	10.637	222
+Sumbe		AO	Kwanza Sul	-11.206	13.844	206
+Sumbe	sube	AO	Kwanza Sul	-11.206	13.844	206
+Sumbe	sun bei	AO	Kwanza Sul	-11.206	13.844	206
+Sumbe	sunbe	AO	Kwanza Sul	-11.206	13.844	206
+Sumbe	suምbe	AO	Kwanza Sul	-11.206	13.844	206
+Zliten	Subgoli	LY	Misratah	32.467	14.569	204
+Swindon	Suindon	GB	England	51.558	-1.781	202
+Swindon	Suindun	GB	England	51.558	-1.781	202
+Swindon	suuindon	GB	England	51.558	-1.781	202
+Bandar Sunway	Sunway	MY	Selangor	3.069	101.607	200
+Bandar Sunway	Sunway City	MY	Selangor	3.069	101.607	200
+Sumedang		ID	West Java	-6.859	107.916	200
+Yuzhno-Sakhalinsk	Suvisahalinsk	RU	Sakhalin Oblast	46.954	142.736	199
+Akron	Summitville	US	Ohio	41.081	-81.519	198
+Suzuka		JP	Mie	34.883	136.583	196
+Suzuka	Sudzuka	JP	Mie	34.883	136.583	196
+Suzuka	Susuka	JP	Mie	34.883	136.583	196
+Suzuka	Suzuka-chhi	JP	Mie	34.883	136.583	196
+Liège	Suguru	BE	Wallonia	50.634	5.567	195
+Severodvinsk	Sudostroy	RU	Arkhangelskaya	64.558	39.830	194
+Surulere		NG	Lagos	6.502	3.358	192
+Surulere	Sufu-Lere	NG	Lagos	6.502	3.358	192
+Surulere	Suru-Lere	NG	Lagos	6.502	3.358	192
+Sunrise Manor		US	Nevada	36.211	-115.073	189
+Sutton		GB	England	51.350	-0.200	188
+Sutton	Sutton keruelet	GB	England	51.350	-0.200	188
+Sutton	Sutton kerület	GB	England	51.350	-0.200	188
+Sūjāngarh		IN	Rajasthan	27.700	74.467	184
+Sūjāngarh	Sudzhangarkh	IN	Rajasthan	27.700	74.467	184
+Skikda	Sukaikida	DZ	Skikda	36.876	6.909	183
+Skikda	Sukajkida	DZ	Skikda	36.876	6.909	183
+Skikda	Sukaykida	DZ	Skikda	36.876	6.909	183
+Skikda	sukikuda	DZ	Skikda	36.876	6.909	183
+Sultan Pur Majra		IN	Delhi	28.690	77.076	182
+Shulin	Su-na-khi	TW	Taipei	24.991	121.422	180
+Shulin	Sulin	TW	Taipei	24.991	121.422	180
+Shulin	Sulinas	TW	Taipei	24.991	121.422	180
+Shulin	sulin gu	TW	Taipei	24.991	121.422	180
+Surendranagar		IN	Gujarat	22.727	71.649	180
+Surendranagar	Surendranagar Dudhrej	IN	Gujarat	22.727	71.649	180
+Spring Valley	supuringubare	US	Nevada	36.108	-115.245	178
+Siverek	Suverek	TR	Şanlıurfa	37.755	39.317	175
+Sioux Falls	Su Fols	US	South Dakota	43.544	-96.728	172
+Sioux Falls	Sufolsa	US	South Dakota	43.544	-96.728	172
+Sioux Falls	su fxls	US	South Dakota	43.544	-96.728	172
+Sioux Falls	su pholsa	US	South Dakota	43.544	-96.728	172
+Sioux Falls	su pu	US	South Dakota	43.544	-96.728	172
+Sioux Falls	suforuzu	US	South Dakota	43.544	-96.728	172
+Sioux Falls	supolseu	US	South Dakota	43.544	-96.728	172
+Springfield	supuringufirudo	US	Missouri	37.215	-93.298	170
+Sunderland		GB	England	54.905	-1.382	170
+Sunderland	Sundurland	GB	England	54.905	-1.382	170
+Greater Sudbury	Sudbury	CA	Ontario	46.490	-80.990	166
+Songcheng	Sunchehn	CN	Fujian	26.882	120.001	166
+Solingen	suo lin gen	DE	North Rhine-Westphalia	51.173	7.085	164
+Suleja		NG	Niger State	9.181	7.179	162
+Suleja	Sulaija	NG	Niger State	9.181	7.179	162
+Suleja	Suleija	NG	Niger State	9.181	7.179	162
+Sullana		PE	Piura	-4.904	-80.685	161
+Sullana	Sul'jana	PE	Piura	-4.904	-80.685	161
+Sullana	Sulana	PE	Piura	-4.904	-80.685	161
+Sullana	su ya na	PE	Piura	-4.904	-80.685	161
+Sullana	suliana	PE	Piura	-4.904	-80.685	161
+Sukrah		TN	Ariana Governorate	36.877	10.247	160
+Newton	Surrey Newton	CA	British Columbia	49.133	-122.850	159
+Sunggal		ID	North Sumatra	3.576	98.615	158
+Sunggal	Sungal	ID	North Sumatra	3.576	98.615	158
+Tuy Hòa	sui he shi	VN	Dak Lak	13.095	109.321	156
+Sunnyvale		US	California	37.369	-122.036	156
+Springfield	supuringufirudo	US	Massachusetts	42.101	-72.590	154
+Souk Ahras	Suk Aharas	DZ	Souk Ahras	36.286	7.951	153
+Souk Ahras	Suk Ahras	DZ	Souk Ahras	36.286	7.951	153
+Souk Ahras	Suk Ahrasas	DZ	Souk Ahras	36.286	7.951	153
+Souk Ahras	Suk Aras	DZ	Souk Ahras	36.286	7.951	153
+Souk Ahras	Suk-Akhras	DZ	Souk Ahras	36.286	7.951	153
+Souk Ahras	Suq Ahras	DZ	Souk Ahras	36.286	7.951	153
+Souk Ahras	su ge ai he la si	DZ	Souk Ahras	36.286	7.951	153
+Souk Ahras	sukeualaseu	DZ	Souk Ahras	36.286	7.951	153
+Souk Ahras	suku・aharasu	DZ	Souk Ahras	36.286	7.951	153
+Sumayl		IQ	Duhok	36.858	42.848	153
+Sumayl	Sumajl	IQ	Duhok	36.858	42.848	153
+Sumayl	Sumel	IQ	Duhok	36.858	42.848	153
+Sumayl	Summail	IQ	Duhok	36.858	42.848	153
+Sumayl	Summayl	IQ	Duhok	36.858	42.848	153
+Sumayl	Summel	IQ	Duhok	36.858	42.848	153
+Stavanger	sutavuangeru	NO	Rogaland	58.970	5.733	152
+Ṣuwayliḥ		JO	Balqa	32.022	35.844	151
+Ṣuwayliḥ	Suvajlikh	JO	Balqa	32.022	35.844	151
+Split	supurito	HR	Split-Dalmatia	43.509	16.439	150
+Sujiatun		CN	Liaoning	41.659	123.339	148
+Sujiatun	Su-chia-t'un	CN	Liaoning	41.659	123.339	148
+Sujiatun	Suczjatun'	CN	Liaoning	41.659	123.339	148
+Sujiatun	Sukiatun	CN	Liaoning	41.659	123.339	148
+Kampung Sungai Glugur	Sungai Glugur	MY	Penang	5.370	100.314	146
+Taishan	Sunning	CN	Guangdong	22.251	112.780	145
+Taishan	Sunninghsien	CN	Guangdong	22.251	112.780	145
+Kusatsu	Susatsu	JP	Shiga	35.017	135.967	144
+Surprise		US	Arizona	33.631	-112.333	143
+Surprise	Surprajz	US	Arizona	33.631	-112.333	143
+Kampung Sungai Ara	Sungai Ara	MY	Penang	5.327	100.273	141
+Kampung Sungai Ara	Sungei Ara	MY	Penang	5.327	100.273	141
+Stockport	sutokkupoto	GB	England	53.410	-2.158	139
+Srikakulam	surikakuramu	IN	Andhra Pradesh	18.299	83.898	138
+Subang		ID	West Java	-6.570	107.757	137
+Tyre	Sur	LB	South Governorate	33.273	35.194	135
+Tyre	Surru	LB	South Governorate	33.273	35.194	135
+Schaerbeek	sukarubeku	BE	Brussels Capital	50.869	4.377	133
+Sterling Heights	sutaringuhaitsu	US	Michigan	42.580	-83.030	132
+Surat Thani		TH	Surat Thani	9.140	99.333	132
+Surat Thani	Suras	TH	Surat Thani	9.140	99.333	132
+Surat Thani	Surashtradhani	TH	Surat Thani	9.140	99.333	132
+Surat Thani	Surat Tani	TH	Surat Thani	9.140	99.333	132
+Surat Thani	Surathanis	TH	Surat Thani	9.140	99.333	132
+Surat Thani	Surattkhani	TH	Surat Thani	9.140	99.333	132
+Surat Thani	su le ta ni	TH	Surat Thani	9.140	99.333	132
+Surat Thani	sulastani	TH	Surat Thani	9.140	99.333	132
+Surat Thani	surasʹdrthani	TH	Surat Thani	9.140	99.333	132
+Surat Thani	surata thani	TH	Surat Thani	9.140	99.333	132
+Surat Thani	surati tani	TH	Surat Thani	9.140	99.333	132
+Surat Thani	suratotani	TH	Surat Thani	9.140	99.333	132
+Soubré	Subre	CI	Bas-Sassandra District	5.784	-6.594	131
+Salford	suo er fu de	GB	England	53.488	-2.290	130
+Stamford	sutanfodo	US	Connecticut	41.053	-73.539	129
+Songnan	Sunnan	CN	Shanghai	31.350	121.482	127
+Solihull	suo li he er	GB	England	52.414	-1.781	127
+Sunset Park		US	New York	40.645	-74.012	126
+Savannakhet	Suvannakhet	LA	Savannakhet Province	16.570	104.762	126
+Savannakhet	Suwanakhet	LA	Savannakhet Province	16.570	104.762	126
+Sukawati		ID	Bali	-8.491	115.046	125
+Sukawati	Sukavati	ID	Bali	-8.491	115.046	125
+Sultan Kudarat		PH	Autonomous Region in Muslim Mindanao	7.229	124.258	125
+Samandağ	Suwaydiyah	TR	Hatay	36.080	35.976	123
+Ambikāpur	Surguja	IN	Chhattisgarh	23.119	83.195	121
+Ambikāpur	Surquja	IN	Chhattisgarh	23.119	83.195	121
+Hartford	Suckiag	US	Connecticut	41.764	-72.685	121
+Xunchang	Sunchan	CN	Sichuan	28.454	104.715	119
+Setúbal	sux tu bal	PT	Setúbal	38.524	-8.888	118
+Sokodé	suo ke de	TG	Centrale	8.983	1.133	118
+Smolyanskyi	sumoryansuki de qu	UA	Donetsk	48.014	37.736	117
+Sri Jayewardenepura Kotte	surijayawarudanapurakotte	LK	Western Province	6.883	79.907	116
+Suan Luang		TH	Bangkok	13.730	100.651	116
+Springfield	supuringufirudo	US	Illinois	39.802	-89.644	114
+Siirt	Sugert	TR	Siirt	37.929	41.941	114
+Siirt	suiiruto	TR	Siirt	37.929	41.941	114
+Songyuan	Sunujuan'	CN	Jilin	45.129	124.828	114
+Kaiyuan	Sun-chia-t'ai	CN	Liaoning	42.533	124.040	112
+Suriāpet		IN	Telangana	17.141	79.620	112
+Suriāpet	Suryapet	IN	Telangana	17.141	79.620	112
+Sogamoso	suo jia mo suo	CO	Boyacá	5.714	-72.934	111
+Sultānpur		IN	Uttar Pradesh	26.258	82.073	110
+Qal‘at Sukkar	Sukkar	IQ	Dhi Qar	31.863	46.073	110
+Sutton Coldfield		GB	England	52.567	-1.817	110
+Sutton Coldfield	Sutton Magna	GB	England	52.567	-1.817	110
+Sutton Coldfield	suttan kold phild	GB	England	52.567	-1.817	110
+Sutton Coldfield	suttan koldphild	GB	England	52.567	-1.817	110
+Pangkalanbuun	Sukabumi	ID	Central Kalimantan	-2.683	111.626	109
+Xuyong	Sujong	CN	Sichuan	28.170	105.435	108
+Xuyong	Suyung	CN	Sichuan	28.170	105.435	108
+Xuyong	Suyung-hsien	CN	Sichuan	28.170	105.435	108
+Sohar	Suhar	OM	Al Batinah North	24.347	56.709	108
+Sohar	Sukhar	OM	Al Batinah North	24.347	56.709	108
+Sohar	su ha er	OM	Al Batinah North	24.347	56.709	108
+Thohoyandou	suo he yan du	ZA	Limpopo	-22.946	30.485	107
+As Suwayq	Suvejk	OM	Al Batinah North	23.849	57.439	107
+As Suwayq	Suwaik	OM	Al Batinah North	23.849	57.439	107
+As Suwayq	Suwayq	OM	Al Batinah North	23.849	57.439	107
+Sirte	Surt	LY	Surt	31.209	16.589	107
+Sirte	Surtaen	LY	Surt	31.209	16.589	107
+Sirte	Surtas	LY	Surt	31.209	16.589	107
+Sirte	Surtiaen	LY	Surt	31.209	16.589	107
+Sirte	Surtiän	LY	Surt	31.209	16.589	107
+Sirte	Surtän	LY	Surt	31.209	16.589	107
+Sirte	su er te	LY	Surt	31.209	16.589	107
+Sirte	su te	LY	Surt	31.209	16.589	107
+Sirte	surti	LY	Surt	31.209	16.589	107
+Sirte	suruto	LY	Surt	31.209	16.589	107
+Subulussalam		ID	Aceh	2.662	97.883	106
+Sungai Penuh		ID	Jambi	-2.056	101.391	102
+Sungai Penuh	Sungajpenukh	ID	Jambi	-2.056	101.391	102
+Sungai Penuh	Sungeipenu	ID	Jambi	-2.056	101.391	102
+Zonguldak	Sungul	TR	Zonguldak Province	41.451	31.793	102
+Suruç		TR	Şanlıurfa	36.976	38.425	101
+Suruç	Suruch	TR	Şanlıurfa	36.976	38.425	101
+Jolo	Sug	PH	Autonomous Region in Muslim Mindanao	6.052	121.002	101
+Jolo	Sulu	PH	Autonomous Region in Muslim Mindanao	6.052	121.002	101
+Jolo	Suluk	PH	Autonomous Region in Muslim Mindanao	6.052	121.002	101
+Solikamsk	suo li ka mu si ke	RU	Perm Krai	59.667	56.743	101
+Sungailiat		ID	Bangka–Belitung Islands	-1.854	106.122	101
+Sungailiat	Sungajliat	ID	Bangka–Belitung Islands	-1.854	106.122	101
+Subotica		RS	Vojvodina	46.100	19.667	100
+Subotica	Subotiza	RS	Vojvodina	46.100	19.667	100
+Suifenhe		CN	Heilongjiang	44.400	131.148	100
+Suifenhe	Sui-fen-ho	CN	Heilongjiang	44.400	131.148	100
+Suifenhe	Sui-fen-ho-shih	CN	Heilongjiang	44.400	131.148	100
+Suifenhe	Sujfyn'kheh	CN	Heilongjiang	44.400	131.148	100
+Suifenhe	sui fen he	CN	Heilongjiang	44.400	131.148	100
+Sumedang Utara		ID	West Java	-6.850	107.917	100
+Soma	suo ma	TR	Manisa	39.186	27.609	99
+Słupsk	suupusuku	PL	Pomerania	54.464	17.029	99
+Silvassa	suiruvuasa	IN	Dadra and Nagar Haveli and Daman and Diu	20.274	72.997	98
+Sumber		ID	West Java	-6.760	108.483	97
+Schwerin	Suerinum	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Soligorsk	suo li ge er si ke	BY	Minsk	52.790	27.536	96
+Stellenbosch	suterenbosshu	ZA	Western Cape	-33.935	18.867	96
+Asheville	Sunset Park	US	North Carolina	35.601	-82.554	95
+Pushkin	Suari	RU	St. Petersburg	59.714	30.396	93
+Sunyani		GH	Bono	7.340	-2.327	93
+Sunyani	Sun'jani	GH	Bono	7.340	-2.327	93
+Sunyani	Sunjanis	GH	Bono	7.340	-2.327	93
+Sunyani	su ni ya ni	GH	Bono	7.340	-2.327	93
+Sunyani	suniani	GH	Bono	7.340	-2.327	93
+Stevenage	sutibunijji	GB	England	51.902	-0.203	92
+Surallah		PH	Soccsksargen	6.375	124.745	91
+Surallah	Surala	PH	Soccsksargen	6.375	124.745	91
+Suffolk		US	Virginia	36.728	-76.585	88
+Suffolk	Suffolk City	US	Virginia	36.728	-76.585	88
+Sugar Land		US	Texas	29.620	-95.635	88
+Surigao		PH	Caraga	9.789	125.495	88
+Surigao	Surigao City	PH	Caraga	9.789	125.495	88
+Surigao	Surigao Lakanbalen	PH	Caraga	9.789	125.495	88
+Surigao	su li gao	PH	Caraga	9.789	125.495	88
+Surigao	suligao	PH	Caraga	9.789	125.495	88
+Essaouira	Suira	MA	Marrakesh-Safi	31.512	-9.770	85
+Essaouira	Suvayr	MA	Marrakesh-Safi	31.512	-9.770	85
+Essaouira	suo wei la	MA	Marrakesh-Safi	31.512	-9.770	85
+Sumenep		ID	East Java	-7.012	113.860	85
+Sunrise		US	Florida	26.134	-80.113	84
+Suceava		RO	Suceava	47.633	26.250	84
+Suceava	Sucava	RO	Suceava	47.633	26.250	84
+Suceava	Sucha	RO	Suceava	47.633	26.250	84
+Suceava	Suchava	RO	Suceava	47.633	26.250	84
+Suceava	Suczawa	RO	Suceava	47.633	26.250	84
+Suceava	su qia wa	RO	Suceava	47.633	26.250	84
+Suceava	sucabha	RO	Suceava	47.633	26.250	84
+Suceava	suchavua	RO	Suceava	47.633	26.250	84
+Suceava	sucheaba	RO	Suceava	47.633	26.250	84
+Sliven	surivuen	BG	Sliven	42.686	26.326	84
+Xucheng	Suwen	CN	Guangdong	20.330	110.166	83
+Xucheng	Suwenyun	CN	Guangdong	20.330	110.166	83
+Sioux City	Su Siti	US	Iowa	42.500	-96.400	83
+Sioux City	su cheng	US	Iowa	42.500	-96.400	83
+Sioux City	sushiti	US	Iowa	42.500	-96.400	83
+Sioux City	susiti	US	Iowa	42.500	-96.400	83
+Anzhero-Sudzhensk	Sudzhenka	RU	Kuzbass	56.076	86.024	83
+Scunthorpe	sukansopu	GB	England	53.579	-0.654	82
+Samā’il	Sumayil	OM	Ad Dakhiliyah	23.298	57.953	81
+Somerville	Sumurvil	US	Massachusetts	42.388	-71.100	80
+Stockton-on-Tees	sutokkuton=on=tizu	GB	England	54.568	-1.319	80
+Xixiang	Sunon	CN	Guangdong	22.593	113.889	78
+Springdale	supuringuderu	US	Arkansas	36.187	-94.129	78
+Songling	Sunlin	CN	Jiangsu	31.193	120.718	78
+Suva		FJ	Central	-18.137	178.425	77
+Suva	Sufa	FJ	Central	-18.137	178.425	77
+Suva	Suva City	FJ	Central	-18.137	178.425	77
+Suva	Suvae	FJ	Central	-18.137	178.425	77
+Suva	Suvo	FJ	Central	-18.137	178.425	77
+Suva	Suwa	FJ	Central	-18.137	178.425	77
+Suva	su wa	FJ	Central	-18.137	178.425	77
+Suva	suba	FJ	Central	-18.137	178.425	77
+Suva	subha	FJ	Central	-18.137	178.425	77
+Aş Şuwayrah	Suvajra	IQ	Wasit	32.926	44.776	77
+Aş Şuwayrah	Suwaira	IQ	Wasit	32.926	44.776	77
+Aş Şuwayrah	Suweireh	IQ	Wasit	32.926	44.776	77
+Aş Şuwayrah	Suweiri	IQ	Wasit	32.926	44.776	77
+Shūsh	Susa	IR	Khuzestan	32.194	48.244	77
+Shūsh	Suse	IR	Khuzestan	32.194	48.244	77
+Shūsh	Susy	IR	Khuzestan	32.194	48.244	77
+Shūsh	Suza	IR	Khuzestan	32.194	48.244	77
+Shūsh	Suzo	IR	Khuzestan	32.194	48.244	77
+Shūsh	Suzy	IR	Khuzestan	32.194	48.244	77
+Scranton	sukuranton	US	Pennsylvania	41.409	-75.665	77
+Şurmān		LY	Az Zawiyah	32.757	12.572	77
+Sukagawa		JP	Fukushima	37.283	140.383	75
+Sunāmganj		BD	Sylhet Division	25.069	91.402	75
+Seosan	Suisan	KR	Chungcheongnam-do	36.782	126.452	74
+Suixi		CN	Anhui	33.891	116.775	74
+Suixi	Sui-ch'i	CN	Anhui	33.891	116.775	74
+Suixi	Sui-ch'i-k'ou	CN	Anhui	33.891	116.775	74
+Suixi	Sui-ch'i-shih	CN	Anhui	33.891	116.775	74
+Suixi	Sui-chi-chen	CN	Anhui	33.891	116.775	74
+Suixi	Sui-hsi	CN	Anhui	33.891	116.775	74
+Suixi	sui xi	CN	Anhui	33.891	116.775	74
+Shumen	Sumen	BG	Shumen	43.271	26.923	72
+Shumen	Sumla	BG	Shumen	43.271	26.923	72
+Shumen	Sumnu	BG	Shumen	43.271	26.923	72
+Shumen	sumena	BG	Shumen	43.271	26.923	72
+Suva Reka		XK	Prizren	42.359	20.825	72
+Suva Reka	Suha Reka	XK	Prizren	42.359	20.825	72
+Suva Reka	Suhareka	XK	Prizren	42.359	20.825	72
+Suva Reka	Suhareke	XK	Prizren	42.359	20.825	72
+Suva Reka	Suharjeka	XK	Prizren	42.359	20.825	72
+Suva Reka	Sukareke	XK	Prizren	42.359	20.825	72
+Suva Reka	Suva Reki	XK	Prizren	42.359	20.825	72
+Sault Ste. Marie	Su Sent Mari	CA	Ontario	46.517	-84.333	72
+Sault Ste. Marie	su sent ma ri	CA	Ontario	46.517	-84.333	72
+Sault Ste. Marie	su sheng ma li	CA	Ontario	46.517	-84.333	72
+Sault Ste. Marie	suseinteumali	CA	Ontario	46.517	-84.333	72
+Sault Ste. Marie	susentomari	CA	Ontario	46.517	-84.333	72
+Sunzha		RU	Ingushetiya Republic	43.321	45.049	72
+Sunzha	Sunja	RU	Ingushetiya Republic	43.321	45.049	72
+Sunzha	Sunscha	RU	Ingushetiya Republic	43.321	45.049	72
+Sunzha	Sunschenskaja	RU	Ingushetiya Republic	43.321	45.049	72
+Sunzha	Sunza	RU	Ingushetiya Republic	43.321	45.049	72
+Sunzha	Sunzhae	RU	Ingushetiya Republic	43.321	45.049	72
+Sunzha	Sunzhenskaja	RU	Ingushetiya Republic	43.321	45.049	72
+Sunzha	Sunzhenskaya	RU	Ingushetiya Republic	43.321	45.049	72
+Sunzha	Sunzja	RU	Ingushetiya Republic	43.321	45.049	72
+Szolnok	suo er nuo ke	HU	Jász-Nagykun-Szolnok	47.181	20.198	71
+Stargard	sutarugaruto	PL	West Pomerania	53.337	15.050	71
+Sur		OM	Southeastern Governorate	22.567	59.529	71
+Sur	Suras	OM	Southeastern Governorate	22.567	59.529	71
+Sur	su er	OM	Southeastern Governorate	22.567	59.529	71
+Sur	suleu	OM	Southeastern Governorate	22.567	59.529	71
+Sur	sura	OM	Southeastern Governorate	22.567	59.529	71
+Sur	suri	OM	Southeastern Governorate	22.567	59.529	71
+Sur	suru	OM	Southeastern Governorate	22.567	59.529	71
+Guiping	Sun-chow-fu	CN	Guangxi	23.395	110.074	71
+Guiping	Sunchow	CN	Guangxi	23.395	110.074	71
+Guiping	Sunshow	CN	Guangxi	23.395	110.074	71
+Suratgarh		IN	Rajasthan	29.322	73.900	71
+Suratgarh	Suratgarkh	IN	Rajasthan	29.322	73.900	71
+Stafford	sutaffodo	GB	England	52.805	-2.116	70
+Suwałki		PL	Podlasie	54.112	22.931	69
+Suwałki	Suvalkai	PL	Podlasie	54.112	22.931	69
+Suwałki	Suvalki	PL	Podlasie	54.112	22.931	69
+Suwałki	Suwalkie	PL	Podlasie	54.112	22.931	69
+Suwałki	su wa wu ji	PL	Podlasie	54.112	22.931	69
+Suwałki	subauki	PL	Podlasie	54.112	22.931	69
+Suwałki	suvuauki	PL	Podlasie	54.112	22.931	69
+Sunām		IN	Punjab	30.129	75.799	69
+Lupon	Sumlog	PH	Davao Region	6.898	126.010	69
+Sanlúcar de Barrameda	Sunlucar de Barrameda	ES	Andalusia	36.778	-6.351	68
+Xunyang	Sunyang-hsien	CN	Shaanxi	32.824	109.365	68
+Songjianghe	Sung-chiang-ho	CN	Jilin	42.186	127.479	68
+Subic		PH	Central Luzon	14.879	120.232	68
+Sokaraja	Sukaradja	ID	Central Java	-7.458	109.288	66
+Sokaraja	Sukaraja	ID	Central Java	-7.458	109.288	66
+Sokhumi	Suchum	GE	Abkhazia	43.007	40.989	65
+Sokhumi	Suchumi	GE	Abkhazia	43.007	40.989	65
+Sokhumi	Suhhumi	GE	Abkhazia	43.007	40.989	65
+Sokhumi	Suhumi	GE	Abkhazia	43.007	40.989	65
+Sokhumi	Suhumo	GE	Abkhazia	43.007	40.989	65
+Sokhumi	Sujumi	GE	Abkhazia	43.007	40.989	65
+Sokhumi	Sukhum	GE	Abkhazia	43.007	40.989	65
+Sokhumi	Sukhumi	GE	Abkhazia	43.007	40.989	65
+Sokhumi	su hu mi	GE	Abkhazia	43.007	40.989	65
+Sokhumi	sufumi	GE	Abkhazia	43.007	40.989	65
+Supaul		IN	Bihar	26.115	86.595	65
+Suyangshan		CN	Jiangsu	34.393	117.756	65
+Suyangshan	Su-yang-shan-hsu	CN	Jiangsu	34.393	117.756	65
+Suyangshan	Su-yang-shan-wei	CN	Jiangsu	34.393	117.756	65
+Suyangshan	Su-yang-shan-yu	CN	Jiangsu	34.393	117.756	65
+Schenectady	sukenekutadi	US	New York	42.814	-73.940	65
+Sumusţā al Waqf		EG	Beni Suweif	28.921	30.854	65
+Sumusţā al Waqf	Sumusta el Waqf	EG	Beni Suweif	28.921	30.854	65
+Siuri	Suri	IN	West Bengal	23.908	87.528	65
+Picheng	Sunpeichow	CN	Jiangsu	34.467	117.967	65
+Santa Cruz	Surf City	US	California	36.974	-122.031	64
+Surubim		BR	Pernambuco	-7.833	-35.755	64
+Slatina	suratina	RO	Olt	44.433	24.367	63
+Sumbawa Besar		ID	West Nusa Tenggara	-8.493	117.420	63
+Dovzhansk	suvuerudorofusuku	UA	Luhansk	48.076	39.647	63
+Shuangyang	Suan-yang-ho	CN	Jilin	43.523	125.659	62
+Smederevo	sumederevuo	RS	Central Serbia	44.664	20.928	62
+Songkhla	Sung Kla	TH	Songkhla	7.199	100.595	62
+Scarborough	sukabura	GB	England	54.280	-0.404	62
+Stryi	sutorui	UA	Lviv	49.261	23.848	61
+Itoman	Sunja	JP	Okinawa	26.126	127.669	61
+Itoman	Sunza	JP	Okinawa	26.126	127.669	61
+Soroti	suo luo ti	UG	Eastern Region	1.715	33.611	61
+Springfield	supuringufirudo	US	Oregon	44.046	-123.022	61
+Shuya	Suia	RU	Ivanovo Oblast	56.849	41.387	61
+Shuya	Suja	RU	Ivanovo Oblast	56.849	41.387	61
+Shuya	Suya	RU	Ivanovo Oblast	56.849	41.387	61
+Springfield	supuringufirudo	US	Ohio	39.924	-83.809	60
+As-Suwayda	Sueveyda	SY	Suwayda	32.709	36.570	59
+As-Suwayda	Suvaida	SY	Suwayda	32.709	36.570	59
+As-Suwayda	Suvajda	SY	Suwayda	32.709	36.570	59
+As-Suwayda	Suvejda	SY	Suwayda	32.709	36.570	59
+As-Suwayda	Suwayda	SY	Suwayda	32.709	36.570	59
+As-Suwayda	Suweida	SY	Suwayda	32.709	36.570	59
+As-Suwayda	Süveyda	SY	Suwayda	32.709	36.570	59
+As-Suwayda	su wei da	SY	Suwayda	32.709	36.570	59
+As-Suwayda	suwaida	SY	Suwayda	32.709	36.570	59
+Slutsk	suutsuku	BY	Minsk	53.015	27.542	59
+Solnechnogorsk	suo er nie qi nuo ge er si ke	RU	Moscow Oblast	56.175	36.971	59
+Suozhen		CN	Shandong	36.954	118.105	59
+Suozhen	Suozhencun	CN	Shandong	36.954	118.105	59
+Sundsvall		SE	Västernorrland	62.391	17.306	58
+Sundsvall	Sundsval FA	SE	Västernorrland	62.391	17.306	58
+Sundsvall	Sundsvalis	SE	Västernorrland	62.391	17.306	58
+Sundsvall	sundsvali	SE	Västernorrland	62.391	17.306	58
+Sundsvall	sunseubal	SE	Västernorrland	62.391	17.306	58
+Sundsvall	suntsuvuaru	SE	Västernorrland	62.391	17.306	58
+Palm Harbor	Sutherland	US	Florida	28.078	-82.764	57
+Suiling		CN	Heilongjiang	47.235	127.108	57
+Suiling	Sui-leng Hsien	CN	Heilongjiang	47.235	127.108	57
+Suiling	Sui-leng-chen	CN	Heilongjiang	47.235	127.108	57
+Suiling	Suileng	CN	Heilongjiang	47.235	127.108	57
+Suiling	Suileng Xian	CN	Heilongjiang	47.235	127.108	57
+Suiling	Suileng Zhen	CN	Heilongjiang	47.235	127.108	57
+Suiling	sui leng	CN	Heilongjiang	47.235	127.108	57
+Suiling	sui leng xian	CN	Heilongjiang	47.235	127.108	57
+Suiling	sui leng zhen	CN	Heilongjiang	47.235	127.108	57
+Sukuta		GM	Western	13.410	-16.708	56
+Sukuta	Sukuto	GM	Western	13.410	-16.708	56
+Sukuta	Sukutta	GM	Western	13.410	-16.708	56
+Sukuta	su ku ta	GM	Western	13.410	-16.708	56
+Sleman	Suleman	ID	Yogyakarta	-7.716	110.356	56
+Snizhne	sunijine	UA	Donetsk	48.023	38.762	56
+Eqbāliyeh	Sultanabad	IR	Qazvin Province	36.231	49.925	55
+Jalor	Suvarngiri	IN	Rajasthan	25.346	72.616	54
+Suzaka		JP	Nagano	36.650	138.317	54
+Suzaka	Susaka	JP	Nagano	36.650	138.317	54
+Schweinfurt	Suevofortum	DE	Bavaria	50.049	10.222	54
+Watsonville	Sugar City	US	California	36.910	-121.757	54
+Suphan Buri		TH	Suphan Buri	14.474	100.122	53
+Suphan Buri	Subhan Buri	TH	Suphan Buri	14.474	100.122	53
+Suphan Buri	Subharn	TH	Suphan Buri	14.474	100.122	53
+Suphan Buri	Sufan Buri	TH	Suphan Buri	14.474	100.122	53
+Suphan Buri	Supan	TH	Suphan Buri	14.474	100.122	53
+Suphan Buri	Supanburi	TH	Suphan Buri	14.474	100.122	53
+Suphan Buri	Supham Buri	TH	Suphan Buri	14.474	100.122	53
+Suphan Buri	Supkhan-Buri	TH	Suphan Buri	14.474	100.122	53
+Suphan Buri	supana buri	TH	Suphan Buri	14.474	100.122	53
+Suphan Buri	suphana buri	TH	Suphan Buri	14.474	100.122	53
+Suphan Buri	suphrrnburi	TH	Suphan Buri	14.474	100.122	53
+Suphan Buri	suፋni buri	TH	Suphan Buri	14.474	100.122	53
+Swakopmund	suwakopumunto	NA	Erongo Region	-22.678	14.527	53
+Svyatoshyn	suvuyatoshin	UA	Kyiv City	50.463	30.346	53
+Svyatoshyn	suvuyatoshin de qu	UA	Kyiv City	50.463	30.346	53
+Sultānganj		IN	Bihar	25.238	86.736	53
+Songlingcun	Sung-ling	CN	Hebei	40.294	118.271	52
+Sūsangerd		IR	Khuzestan	31.564	48.190	51
+Sūsangerd	Susangird	IR	Khuzestan	31.564	48.190	51
+Sūsangerd	Susangurd	IR	Khuzestan	31.564	48.190	51
+Jendouba	Suq al Arba`a'	TN	Jendouba Governorate	36.501	8.780	51
+Shorāpur	Surapur	IN	Karnataka	16.521	76.757	51
+Shorāpur	Suratur	IN	Karnataka	16.521	76.757	51
+Neu-Ulm	Subdistrikto Neu-Ulm	DE	Bavaria	48.393	10.011	51
+Stratford	sutoratofodo	US	Connecticut	41.185	-73.133	51
+Susono		JP	Shizuoka	35.174	138.907	51
+Susono	Susono-chhi	JP	Shizuoka	35.174	138.907	51
+Susono	susonoshi	JP	Shizuoka	35.174	138.907	51
+Suhum		GH	Eastern	6.041	-0.450	51
+Suhum	Sukhum	GH	Eastern	6.041	-0.450	51
+Suhum	sufumu	GH	Eastern	6.041	-0.450	51
+Sunabeda		IN	Odisha	18.728	82.829	50
+Sfântu Gheorghe	sufantou・georuge	RO	Covasna County	45.867	25.783	50
+Sunnyside		US	New York	40.740	-73.935	50
+Sungai Siput		MY	Perak	4.394	101.195	49
+Suwa		JP	Nagano	36.038	138.113	49
+Summerville		US	South Carolina	33.019	-80.176	49
+Sungai Raya		ID	West Kalimantan	0.700	108.900	48
+Sufālat Samā’il		OM	Ad Dakhiliyah	23.317	58.017	48
+Suluova		TR	Amasya	40.831	35.648	48
+Sunlou		CN	Jiangsu	34.667	116.583	47
+Surin		TH	Surin	14.882	103.494	47
+Sundergarh		IN	Odisha	22.117	84.033	45
+Suresnes		FR	Île-de-France	48.871	2.229	45
+Sugito		JP	Saitama	36.031	139.726	44
+Sudoeste/Octagonal		BR	Federal District	-15.802	-47.927	44
+Suhl		DE	Thuringia	50.609	10.694	44
+Su-ngai Kolok		TH	Narathiwat	6.030	101.966	43
+Sukheke Mandi		PK	Punjab	31.865	73.509	43
+Suakin		SD	Red Sea	19.106	37.332	42
+Sumoto		JP	Hyōgo	34.343	134.889	42
+Sūrampatti		IN	Tamil Nadu	11.327	77.711	42
+Sumter		US	South Carolina	33.920	-80.341	41
+Südstadt		DE	Lower Saxony	52.360	9.751	41
+Südstadt	Suedstadt	DE	Lower Saxony	52.360	9.751	41
+Sŭngho 1-tong		KP	Pyongyang	38.991	125.978	40
+Sultan sa Barongis		PH	Autonomous Region in Muslim Mindanao	6.800	124.637	39
+Sumerpur		IN	Rajasthan	25.154	73.082	39
+Sunbury		AU	Victoria	-37.577	144.726	39
+Surbiton		GB	England	51.391	-0.298	38
+Sūlūru		IN	Andhra Pradesh	13.700	80.017	38
+Sungurlu		TR	Çorum	40.167	34.374	38
+Sun City		US	Arizona	33.598	-112.272	37
+Sumusţā as Sulţānī		EG	Beni Suweif	28.917	30.850	37
+Sukhothai		TH	Sukhothai	17.008	99.823	37
+Sunan		KP	Pyongyang	39.203	125.693	37
+Sunset		CA	British Columbia	49.221	-123.095	36
+Sutton in Ashfield		GB	England	53.125	-1.261	36
+Sukhoy Log		RU	Sverdlovsk Oblast	56.908	62.034	36
+Sugai		JP	Kyoto	34.755	135.797	36
+Sumberpucung		ID	East Java	-8.159	112.483	35
+Sūrandai		IN	Tamil Nadu	8.976	77.419	35
+Sungai Lalang		MY	Kedah	5.700	100.514	35
+Sundbyberg		SE	Stockholm	59.361	17.971	35
+Surrey City Centre		CA	British Columbia	49.185	-122.847	34
+Suitland-Silver Hill		US	Maryland	38.847	-76.926	34
+Sungkai		MY	Perak	4.000	101.317	33
+Sun Prairie		US	Wisconsin	43.184	-89.214	32
+Surfers Paradise		AU	Queensland	-28.003	153.430	31
+Şūrān		SY	Hama	35.292	36.748	31
+Suzak		KG	Jalal-Abad Region	40.898	72.905	31
+Suong		KH	Tboung Khmum	11.912	105.658	30
+Suār		IN	Uttar Pradesh	29.028	79.057	29
+Sumiyoshi		JP	Shizuoka	34.750	138.250	29
+Sueca		ES	Valencia	39.203	-0.311	29
+Sue		JP	Fukuoka	33.591	130.504	29
+Sūryampālaiyam		IN	Tamil Nadu	11.404	77.712	29
+Sumpango		GT	Sacatepéquez	14.646	-90.734	28
+Sujānpur		IN	Punjab	32.316	75.607	28
+Sursuru		TR	Elazığ	38.662	39.196	28
+Suisun		US	California	38.238	-122.040	28
+Sungai Dua		MY	Penang	5.443	100.430	28
+Sulur		IN	Tamil Nadu	11.024	77.126	28
+Sunbury-on-Thames		GB	England	51.404	-0.418	28
+Sundern		DE	North Rhine-Westphalia	51.328	8.004	28
+Sungai Besar		MY	Selangor	3.675	100.987	27
+Superior		US	Wisconsin	46.721	-92.104	27
+Supía		CO	Caldas Department	5.452	-75.651	27
+Susaki		JP	Kochi	33.395	133.291	26
+Sutrāpāra		IN	Gujarat	20.844	70.483	26
+Sungai Udang		MY	Melaka	2.269	102.143	26
+Suitland		US	Maryland	38.849	-76.924	26
+Suşehri		TR	Sivas	40.160	38.084	26
+Subaykhān		SY	Deir ez-Zor	34.853	40.600	26
+Sundarnagar		IN	Himachal Pradesh	31.535	76.905	25
+Surif City		PS	West Bank	31.651	35.064	25
+Sucy-en-Brie		FR	Île-de-France	48.769	2.535	25
+Susurluk		TR	Balıkesir	39.914	28.158	25
+Sun City West		US	Arizona	33.662	-112.341	25
+Šumperk		CZ	Olomouc Region	49.965	16.971	24
+Suryaraopeta		IN	Andhra Pradesh	17.000	82.223	24
+Summerlin South		US	Nevada	36.117	-115.330	24
+Sudbury		GB	England	52.039	0.731	24
+Sucre		CO	Sucre Department	8.811	-74.721	23
+Sühbaatar		MN	Selenge Province	50.231	106.208	23
+Sühbaatar	Suehbaatar	MN	Selenge Province	50.231	106.208	23
+Suket		IN	Rajasthan	24.646	76.042	22
+Sunny Isles Beach		US	Florida	25.951	-80.123	22
+Summit		US	New Jersey	40.716	-74.365	22
+Sugar Hill		US	Georgia	34.106	-84.034	22
+Sūrajgarh		IN	Rajasthan	28.310	75.733	22
+Suai		TL	Cova Lima	-9.313	125.256	22
+Sugita		JP	Kanagawa	35.376	139.617	21
+Sulmona		IT	Abruzzo	42.049	13.926	21
+Suvorov		RU	Tula Oblast	54.122	36.497	21
+Šuto Orizare		MK	Grad Skopje	42.040	21.425	21
+Suntu		ET	Oromiya	8.100	36.950	21
+Surovikino		RU	Volgograd Oblast	48.610	42.857	21
+Suibara		JP	Niigata	37.846	139.230	20
+Sukhodilsk		UA	Luhansk	48.351	39.726	20
+Sulphur		US	Louisiana	30.237	-93.377	20
+Surajpur		IN	Chhattisgarh	23.213	82.868	20
+Sūleswaranpatti		IN	Tamil Nadu	10.639	77.008	20
+Sunagawa		JP	Hokkaido	43.486	141.906	20
+Sürmene		TR	Trabzon	40.906	40.128	20
+Sürmene	Suermene	TR	Trabzon	40.906	40.128	20
+Sultonobod		UZ	Andijan Region	40.765	72.976	20
+Sungai Simpang		SG		1.438	103.827	20
+Surian		IR	Fars	30.455	53.651	20
+Surkhpur		PK	Punjab	32.718	74.448	20
+Sueyoshichō-ninokata		JP	Kagoshima	31.650	131.017	20
+Sullya		IN	Karnataka	12.561	75.387	20
+Suutarila		FI	Uusimaa	60.280	25.018	20
+Suárez		CO	Cauca Department	2.954	-76.696	20
+Sungai Jawi		MY	Penang	5.198	100.492	20
+Sun City		US	California	33.709	-117.197	20
+Sulzbach-Rosenberg		DE	Bavaria	49.501	11.746	19
+Sun Valley		US	Nevada	39.596	-119.776	19
+Sukumo		JP	Kochi	32.933	132.733	19
+Sun City Center		US	Florida	27.718	-82.352	19
+Suriānwān		IN	Uttar Pradesh	25.464	82.419	19
+Sung Wong Toi		HK	Kowloon City	22.325	114.191	19
+Suhe		CN	Gansu	34.062	105.222	19
+Sunchales		AR	Santa Fe	-30.945	-61.560	19
+Sumag		PH	Western Visayas	10.601	122.919	19
+Suwanee		US	Georgia	34.051	-84.071	19
+Sugamo		JP	Tokyo	35.735	139.733	19
+Sunshine West		AU	Victoria	-37.791	144.816	19
+Sulejówek		PL	Mazovia	52.252	21.269	18
+Sulaco		HN	Yoro Department	14.917	-87.267	18
+Sulechów		PL	Lubusz	52.084	15.625	18
+Sunnybank Hills		AU	Queensland	-27.610	153.054	18
+Sudbury		US	Massachusetts	42.383	-71.416	17
+Suvorovskaya		RU	Stavropol Kray	44.190	42.660	17
+Sumé		BR	Paraíba	-7.672	-36.880	17
+Sultanpur		IN	Punjab	31.215	75.196	17
+Suchiapa		MX	Chiapas	16.625	-93.099	17
+Sun Tin Wai		HK	Sha Tin	22.371	114.187	17
+Sudak		UA	Crimea	44.849	34.975	17
+Suzzara		IT	Lombardy	44.992	10.744	17
+Sundakkāmpālaiyam		IN	Tamil Nadu	10.567	77.214	16
+Suurmetsä		FI	Uusimaa	60.270	25.054	16
+Suurmetsä	Suurmetsae	FI	Uusimaa	60.270	25.054	16
+Susner		IN	Madhya Pradesh	23.947	76.088	16
+Sunset		US	Florida	25.706	-80.352	16
+Sulzbach		DE	Saarland	49.299	7.057	16
+Sunnyside		US	Washington	46.324	-120.009	16
+Surkhakhi		RU	Ingushetiya Republic	43.188	44.902	16
+Sudley		US	Virginia	38.793	-77.497	16
+Sukhinichi		RU	Kaluga Oblast	54.100	35.343	16
+Sulphur Springs		US	Texas	33.138	-95.601	16
+Sunland Park		US	New Mexico	31.797	-106.580	16
+Sunel		IN	Rajasthan	24.371	75.957	16
+Surry Hills		AU	New South Wales	-33.884	151.213	16
+Sumidouro		BR	Rio de Janeiro	-22.050	-42.675	16
+Suzun		RU	Novosibirsk Oblast	53.785	82.316	15
+Sunland		US	California	34.267	-118.302	15
+Sucre		EC	Manabí	-1.280	-80.418	15
+Susanville		US	California	40.416	-120.653	15
+Sultan Pur		IN	Delhi	28.496	77.161	15
+Sumbal		IN	Jammu and Kashmir	34.231	74.647	15
+Suluktu		KG	Batken	39.937	69.568	15
+Suffolk Downs Station		US	Massachusetts	42.390	-70.998	15
+Şūr Bāhir		PS	West Bank	31.737	35.233	15
+Sudbury		GB	England	51.555	-0.324	15
+Summerside		CA	Prince Edward Island	46.391	-63.789	15
+Suhāgi		IN	Madhya Pradesh	23.221	79.957	15
+Sudnā		IN	Jharkhand	24.053	84.072	15
+Sung Noen		TH	Nakhon Ratchasima	14.899	101.821	14
+Sukhodol		RU	Samara Oblast	53.901	51.212	14
+Sun Lakes		US	Arizona	33.211	-111.875	14
+Sukma		IN	Chhattisgarh	18.327	81.626	14
+Şuhut		TR	Afyonkarahisar Province	38.531	30.546	14
+Sungai Pelek New Village		MY	Selangor	2.650	101.700	14
+Supe		PE	Lima region	-10.797	-77.713	14
+Surrey Hills		AU	Victoria	-37.817	145.100	14
+Sukth		AL	Durrës County	41.381	19.538	13
+Sungai Koyan		MY	Pahang	4.219	101.802	13
+Suwāsra		IN	Madhya Pradesh	24.070	75.652	13
+Sukhpar		IN	Gujarat	23.216	69.609	13
+Sudogda		RU	Vladimir Oblast	55.952	40.874	13
+Sukayama		JP	Chiba	35.833	140.667	13
+Suchindram		IN	Tamil Nadu	8.154	77.467	13
+Surab		PK	Balochistan	28.493	66.260	13
+Superior		US	Colorado	39.953	-105.169	13
+Sūf		JO	Jerash	32.314	35.837	13
+Suzu		JP	Ishikawa	37.435	137.260	13
+Sulingen		DE	Lower Saxony	52.683	8.813	13
+Sulz am Neckar		DE	Baden-Wurttemberg	48.362	8.633	13
+Surčin		RS	Central Serbia	44.793	20.280	13
+Sundumbili		ZA	KwaZulu-Natal	-29.134	31.398	12
+Sūreshjān		IR	Chaharmahal and Bakhtiari	32.316	50.677	12
+Suwannaphum		TH	Roi Et	15.603	103.802	12
+Suamico		US	Wisconsin	44.632	-88.039	12
+Sūknah		LY	Al Jufrah	29.069	15.783	12
+Sunshine North		AU	Victoria	-37.770	144.828	12
+Surazh		RU	Bryansk Oblast	53.017	32.392	12
+Suối Nghệ		VN	Ho Chi Minh City (HCMC)	10.592	107.216	12
+Sugarland Run		US	Virginia	39.038	-77.375	12
+Sŭngjibaegam		KP	Yanggang-do	41.243	128.799	12
+Summerland		CA	British Columbia	49.600	-119.669	12
+Sunninghill		GB	England	51.401	-0.656	12
+Sun Village		US	California	34.560	-117.957	12
+Sunzha		RU	North Ossetia–Alania	43.059	44.823	12
+Supe Puerto		PE	Lima region	-10.801	-77.743	11
+Sŭngam-nodongjagu		KP	North Hamgyong	41.670	129.669	11
+Summit		US	Illinois	41.788	-87.810	11
+Surrey Centre		CA	British Columbia	49.117	-122.750	11
+Surbo		IT	Apulia	40.394	18.135	11
+Suzdal’		RU	Vladimir Oblast	56.424	40.450	11
+Suffern		US	New York	41.115	-74.150	11
+Suyo		PH	Ilocos	16.976	120.525	11
+Summerfield		US	Maryland	38.905	-76.868	11
+Summerfield		US	North Carolina	36.209	-79.905	11
+Suoyarvi		RU	Karelia	62.088	32.373	11
+Sungai Sumun		MY	Perak	3.892	100.853	11
+Sussex		US	Wisconsin	43.134	-88.222	11
+Sušice		CZ	Plzeň Region	49.231	13.520	11
+Sutherland		AU	New South Wales	-34.031	151.055	11
+Sucupira do Norte		BR	Maranhão	-6.477	-44.192	11
+Surinam		MU	Savanne	-20.510	57.505	11
+Suthālia		IN	Madhya Pradesh	23.996	77.140	11
+Sūrappattu		IN	Tamil Nadu	13.143	80.192	10
+Suan		CO	Atlántico	10.333	-74.880	10
+Subukia		KE	Nakuru County	-0.016	36.209	10
+Sukhpur Solhani		IN	Bihar	26.064	86.544	10
+Sultānpur		IN	Madhya Pradesh	23.138	77.934	10
+Süßen		DE	Baden-Wurttemberg	48.679	9.755	10
+Sulęcin		PL	Lesser Poland	52.444	15.117	10
+Şūfīān		IR	East Azerbaijan	38.278	45.981	10
+Sursee		CH	Lucerne	47.171	8.111	10
+Success		AU	Western Australia	-32.143	115.850	10
+Sunshine Hills		CA	British Columbia	49.117	-122.900	10
+Sucha Beskidzka		PL	Lesser Poland	49.742	19.594	10
+Sunjia		CN	Chongqing	30.730	108.014	10
+Sumner		US	Washington	47.203	-122.240	10
+Subiaco		AU	Western Australia	-31.948	115.827	10
+Sunbury		US	Pennsylvania	40.863	-76.794	10
+Suipacha		AR	Buenos Aires	-34.769	-59.687	10
+Sundance		CA	Alberta	50.900	-114.039	10
+Suchanino		PL	Pomerania	54.355	18.604	10
+Sūlibele		IN	Karnataka	13.184	77.801	10
+Sunshine		AU	Victoria	-37.783	144.833	10
+Sugar Grove		US	Illinois	41.761	-88.444	10
+Sülldorf		DE	Hamburg	53.579	9.800	9
+Sülldorf	Suelldorf	DE	Hamburg	53.579	9.800	9
+Sufipind		IN	Punjab	31.277	75.639	9
+Suzëmka		RU	Bryansk Oblast	52.318	34.079	9
+Suhr		CH	Aargau	47.372	8.080	9
+Šurany		SK	Nitra Region	48.086	18.184	9
+Sutton		US	Massachusetts	42.150	-71.763	9
+Sūrak		IR	Māzandarān	36.595	53.208	9
+Suchedniów		PL	Świętokrzyskie	51.048	20.829	9
+Sugahama		JP	Fukui	35.656	135.973	9
+Succasunna		US	New Jersey	40.868	-74.640	9
+Suochi		CN	Gansu	33.646	105.514	9
+Subtanjalla		PE	Ica	-14.019	-75.758	9
+Südlohn		DE	North Rhine-Westphalia	51.945	6.867	9
+Subic		PH	Calabarzon	13.949	120.940	9
+Sulzbach		DE	Hesse	50.134	8.528	9
+Sultan Hamud		KE	Makueni County	-2.020	37.372	9
+Sultanpur		IN	Maharashtra	20.087	76.519	9
+Suntar		RU	Sakha	62.161	117.655	9
+Sunnybank		AU	Queensland	-27.580	153.061	9
+Sunset Hills		US	Missouri	38.539	-90.407	9
+Sultānpur		IN	Uttarakhand	29.755	78.110	9
+Şuwayr		SA	Al Jawf Region	30.117	40.389	9
+Sundarapāndiyam		IN	Tamil Nadu	9.613	77.674	9
+Sulebhāvi		IN	Karnataka	15.896	74.655	9
+Su-ay		PH	Western Visayas	10.053	122.842	8
+Sugarmill Woods		US	Florida	28.732	-82.506	8
+Suksun		RU	Perm Krai	57.145	57.395	8
+Sülysáp		HU	Pest County	47.452	19.534	8
+Sülysáp	Suelysap	HU	Pest County	47.452	19.534	8
+Succivo		IT	Campania	40.968	14.256	8
+Suvani		IN	Odisha	19.133	84.715	8
+Summit		US	Washington	47.162	-122.357	8
+Summerside		CA	Alberta	53.417	-113.461	8
+Suya		NG	Kwara State	9.469	3.183	8
+Sutherlin		US	Oregon	43.390	-123.313	8
+Südliche Innenstadt		DE	Brandenburg	52.392	13.070	8
+Südliche Innenstadt	Suedliche Innenstadt	DE	Brandenburg	52.392	13.070	8
+Suponevo		RU	Bryansk Oblast	53.210	34.307	8
+Sukasada		ID	Bali	-8.139	115.103	8
+Summit Park		US	Utah	40.746	-111.612	8
+Suraia		RO	Vrancea	45.683	27.400	8
+Sursk		RU	Penza Oblast	53.075	45.685	8
+Sukekawa		JP	Yamagata	38.752	139.860	8
+Sultandağı		TR	Afyonkarahisar Province	38.531	31.228	8
+Sunāri Kalān		IN	Haryana	28.861	76.569	8
+Surami		GE	Shida Kartli	42.024	43.556	7
+Sunbury-York South		CA	New Brunswick	45.838	-66.610	7
+Sucúa		EC	Morona-Santiago Province	-2.457	-78.171	7
+Sumpong		PH	Northern Mindanao	8.163	125.118	7
+Susuman		RU	Magadan Oblast	62.780	148.154	7
+Sud Mennucci		BR	São Paulo	-20.691	-50.924	7
+Surskoye		RU	Ulyanovsk	54.480	46.721	7
+Suyuan		CN	Gansu	33.673	105.453	7
+Summer Hill		AU	New South Wales	-33.891	151.138	7
+Sūsah		LY	Al Jabal al Akhdar	32.897	21.966	7
+Sucaf Ci Village		CI	Vallée du Bandama District	9.298	-5.293	7
+Summit View		US	Washington	47.136	-122.352	7
+Suyan		PH	Soccsksargen	6.060	125.385	7
+Suardi		AR	Santa Fe	-30.534	-61.960	7
+Sullivan		US	Missouri	38.208	-91.160	7
+Sumbuya		SL	Southern Province	7.648	-11.961	7
+Sulzbach am Main		DE	Bavaria	49.911	9.153	7
+Suomussalmi		FI	Kainuu	64.887	28.908	7
+Suances		ES	Cantabria	43.433	-4.043	7
+Sudzha		RU	Kursk Oblast	51.191	35.271	7
+Sunderbani		IN	Jammu and Kashmir	33.048	74.488	7
+Subusub		PH	Ilocos	16.227	120.495	7
+Suchdol		CZ	Prague	50.141	14.384	7
+Sundar		MY	Sarawak	4.890	115.208	7
+Sulak		RU	Dagestan	43.273	47.515	7
+Surankōt		IN	Jammu and Kashmir	33.627	74.275	7
+Sümeg		HU	Veszprém	46.977	17.282	7
+Sunnyvale		NZ	Auckland	-36.888	174.630	7
+Supsekh		RU	Krasnodar Krai	44.863	37.366	7
+Suonenjoki		FI	North Savo	62.617	27.133	7
+Sulakyurt		TR	Kırıkkale	40.157	33.716	7
+Sulop		PH	Davao Region	6.599	125.344	7
+Surgāna		IN	Maharashtra	20.560	73.637	7
+Sudova Vyshnia		UA	Lviv	49.787	23.374	6
+Sudden Valley		US	Washington	48.723	-122.347	6
+Supaul		IN	Bihar	25.825	85.851	6
+Sutaşı		TR	Hatay	36.082	36.006	6
+Sułkowice		PL	Lesser Poland	49.841	19.801	6
+Sucé-sur-Erdre		FR	Pays de la Loire	47.333	-1.533	6
+Sulejów		PL	Łódź Voivodeship	51.354	19.885	6
+Sunākhala		IN	Odisha	20.167	85.332	6
+Sully-sur-Loire		FR	Centre-Val de Loire	47.764	2.372	6
+Surahammar		SE	Västmanland	59.707	16.222	6
+Sultanhisar		TR	Aydın	37.890	28.154	6
+Súria		ES	Catalonia	41.833	1.750	6
+Sussuapara		BR	Piauí	-7.012	-41.384	6
+Sungai Hanching		BN	Brunei-Muara District	4.968	114.978	6
+Suciu de Sus		RO	Maramureş	47.433	24.033	6
+Surhuisterveen		NL	Friesland	53.185	6.170	6
+Suncho Corral		AR	Santiago del Estero	-27.932	-63.430	6
+Sunnyvale		US	Texas	32.797	-96.561	6
+Sutysky		UA	Vinnytsia	49.039	28.420	6
+Subiaco		IT	Lazio	41.926	13.089	6
+Surfside		US	Florida	25.878	-80.126	6
+Surte		SE	Västra Götaland	57.825	12.016	6
+Sultan Naga Dimaporo		PH	Northern Mindanao	7.796	123.715	6
+Sukhobezvodnoye		RU	Nizhny Novgorod Oblast	57.049	44.889	6
+Surgères		FR	New Aquitaine	46.108	-0.751	6
+Sunnyhills		NZ	Auckland	-36.898	174.880	6
+Suga-inadazutsumi		JP	Kanagawa	35.635	139.540	6
+Sungai Kob		MY	Kedah	5.430	100.645	6
+Sutherland		CA	Saskatchewan	52.139	-106.604	6
+Suchitoto		SV	Cuscatlan	13.938	-89.028	6
+Suklayin		PH	Central Luzon	15.757	121.550	6
+Sūzā		IR	Hormozgan	26.781	56.063	6
+Sulucan		PH	Central Luzon	14.794	120.926	6
+Sutton		IE	Leinster	53.389	-6.111	6
+Subkhankulovo		RU	Bashkortostan Republic	54.557	53.812	6
+Sunnyside		CA	Ontario	44.233	-76.508	6
+Sumirago		IT	Lombardy	45.737	8.784	6
+Susa		IT	Piedmont	45.137	7.058	6
+Susz		PL	Warmia-Masuria	53.717	19.336	6
+Suda		RU	Vologda Oblast	59.153	37.558	6
+Sūd Jān		IR	Chaharmahal and Bakhtiari	32.522	50.399	6
+Sulzbach an der Murr		DE	Baden-Wurttemberg	49.003	9.500	5
+Suéfla		CI	Sassandra-Marahoue	6.852	-5.715	5
+Suwayḩān		AE	Abu Dhabi	24.462	55.337	5
+Suolahti		FI	Central Finland	62.564	25.854	5
+Suncook		US	New Hampshire	43.131	-71.453	5
+Summit		US	Arizona	32.067	-110.951	5
+Suharău		RO	Botoșani County	48.133	26.417	5
+Sumilao		PH	Northern Mindanao	8.287	124.946	5
+Süsel		DE	Schleswig-Holstein	54.081	10.702	5
+Süsel	Suesel	DE	Schleswig-Holstein	54.081	10.702	5
+Sussex		CA	New Brunswick	45.723	-65.507	5
+Sual		PH	Ilocos	16.067	120.094	5
+Sudislavl’		RU	Kostroma Oblast	57.882	41.707	5
+Sunset Beach-Pūpūkea		US	Hawaii	21.662	-158.054	5
+Sunset		US	Utah	41.136	-112.031	5
+Sumiswald		CH	Bern	47.027	7.745	5
+Sunnyslope		US	California	34.012	-117.433	5
+Survepalle Bit ? II		IN	Andhra Pradesh	14.269	79.962	5
+Sugarcreek		US	Pennsylvania	41.421	-79.881	5
+Sulphur		US	Oklahoma	34.508	-96.968	5
+Sunbury		US	Ohio	40.243	-82.859	5
+Summerside		US	Ohio	39.105	-84.288	5
+Suseni		RO	Harghita County	46.667	25.550	5
+Subulia		IN	Odisha	20.896	84.169	5
+Sumiyoshi		JP	Tokyo	35.689	139.815	5
+Sury-le-Comtal		FR	Auvergne-Rhône-Alpes	45.537	4.186	5
+Sunne		SE	Värmland	59.838	13.143	5
+Sulit		PH	Soccsksargen	6.236	125.021	5
+Sūleqān		IR	Tehran	35.822	51.265	5
+Sungai Lembing		MY	Pahang	3.918	103.036	5
+Šumatac		BA	Federation of B&H	45.097	15.858	5
+Sucupira do Riachão		BR	Maranhão	-6.411	-43.546	5
+Suibun		JP	Osaka	34.465	135.626	5
+Suesca		CO	Cundinamarca	5.103	-73.798	5
+Sułkowice		PL	Lesser Poland	49.819	19.360	5
+Sumampa		AR	Santiago del Estero	-29.382	-63.477	5
+Sultan		US	Washington	47.863	-121.817	5
+Suderburg		DE	Lower Saxony	52.896	10.451	5
+Suhaia		RO	Teleorman County	43.733	25.250	5
+Şuţeşti		RO	Brăila County	45.217	27.433	5
+Sučany		SK	Žilina Region	49.100	18.991	5
+Suranga		IN	Jharkhand	23.709	86.461	5
+Surgut		RU	Samara Oblast	53.925	51.203	5
+Sulat		PH	Eastern Visayas	11.810	125.454	5
+Sulzfeld		DE	Baden-Wurttemberg	49.105	8.856	5
+Surovatikha		RU	Nizhny Novgorod Oblast	55.765	43.898	5
+Sutton Mills		CA	Ontario	44.254	-76.579	5
+Supuru de Jos		RO	Satu Mare County	47.467	22.800	5
+Sulzberg		DE	Bavaria	47.660	10.350	5
+Sulangan		PH	Central Visayas	11.137	123.723	5
+Suluca		TR	Adana	36.978	35.575	5
+Suvorovo		BG	Varna	43.331	27.599	5
+Sukhobuzimskoye		RU	Krasnoyarsk Krai	56.501	93.273	5
+Surjya Narayanpur		BD	Dhaka Division	24.118	90.521	5
+Supraśl		PL	Podlasie	53.205	23.339	5
+Sullivan		US	Illinois	39.599	-88.608	4
+Supino		IT	Lazio	41.621	13.235	4
+Summerville		US	Georgia	34.481	-85.348	4
+Suchitlán		MX	Colima	19.375	-103.710	4
+Sulina		RO	Tulcea County	45.156	29.654	4
+Surwold		DE	Lower Saxony	52.978	7.515	4
+Suncoast Estates		US	Florida	26.712	-81.869	4
+Suchy Las		PL	Greater Poland	52.473	16.877	4
+Su Planu		IT	Sardinia	39.255	9.107	4
+Sumabnit		PH	Ilocos	16.030	120.583	4
+Surfside Beach		US	South Carolina	33.606	-78.973	4
+Sursko-Lytovske		UA	Dnipropetrovsk	48.338	34.937	4
+Suippes		FR	Grand Est	49.129	4.534	4
+Sunnyside		US	California	36.731	-119.695	4
+Sułoszowa		PL	Lesser Poland	50.268	19.733	4
+Sullivan City		US	Texas	26.278	-98.564	4
+Sumkino		RU	Tyumen Oblast	58.111	68.324	4
+Suszec		PL	Silesia	50.030	18.792	4
+Sutri		IT	Lazio	42.246	12.217	4
+Supersano		IT	Apulia	40.017	18.242	4
+Sullivan		US	Indiana	39.095	-87.406	4
+Suquamish		US	Washington	47.731	-122.552	4
+Súchil		MX	Durango	23.622	-103.922	4
+Subachoque		CO	Cundinamarca	4.926	-74.173	4
+Sunndalsøra		NO	Møre og Romsdal	62.675	8.563	4
+Sulusaray		TR	Tokat Province	39.994	36.084	4
+Sulbiate		IT	Lombardy	45.640	9.428	4
+Sundarapāndiyanpattanam		IN	Tamil Nadu	9.841	79.098	4
+Sungai Bakap		MY	Penang	5.222	100.495	4
+Sunnyside		CA	Alberta	51.058	-114.077	4
+Sükösd		HU	Bács-Kiskun	46.282	18.995	4
+Suprunivka		UA	Poltava	49.578	34.440	4
+Susanino		RU	Kostroma Oblast	58.150	41.594	4
+Sumidero		MX	Veracruz	18.904	-97.022	4
+Surduc		RO	Sălaj County	47.250	23.350	4
+Sutton		CA	Quebec	45.100	-72.616	4
+Süderbrarup		DE	Schleswig-Holstein	54.637	9.775	4
+Sutton Bridge		GB	England	52.770	0.185	4
+Şuşani		RO	Vâlcea County	44.583	24.100	4
+Survilliers		FR	Île-de-France	49.097	2.544	4
+Sunderland		US	Massachusetts	42.245	-71.772	4
+Sungurlare		BG	Burgas	42.767	26.783	4
+Suisio		IT	Lombardy	45.657	9.502	4
+Sutton		GB	England	52.388	0.119	4
+Suffolk Park		AU	New South Wales	-28.688	153.610	4
+Sunset Beach		US	North Carolina	33.881	-78.512	4
+Sucilá		MX	Yucatán	21.157	-88.315	4
+Sumisip		PH	Autonomous Region in Muslim Mindanao	6.420	121.971	4
+Subiakro		CI	Yamoussoukro	6.700	-5.272	4
+Süleymanlı		TR	Manisa	38.984	27.776	4
+Süleymanlı	Sueleymanli	TR	Manisa	38.984	27.776	4
+Susami		JP	Wakayama	33.550	135.500	4
+Sulţān		LY	Banghazi	31.094	20.223	4
+Suchdol nad Lužnicí		CZ	South Bohemian Region	48.890	14.877	4
+Sukpak		RU	Republic of Tyva	51.646	94.267	4
+Sumerganj Mandi		IN	Rajasthan	25.730	76.231	4
+Subbiano		IT	Tuscany	43.578	11.871	4
+Sukhovolya		UA	Lviv	49.824	23.838	4
+Suslonger		RU	Mariy-El Republic	56.316	48.253	4
+Sultepec de Pedro Ascencio de Alquisiras		MX	México	18.859	-99.966	4
+Sukhaya Buyvola		RU	Stavropol Kray	45.153	42.996	4
+Sunds		DK	Central Jutland	56.207	9.014	4
+Sumner		NZ	Canterbury	-43.568	172.760	4
+Sussex Inlet		AU	New South Wales	-35.157	150.585	4
+Suntikoppa		IN	Karnataka	12.456	75.830	4
+Sumagui		PH	Mimaropa	12.795	121.474	3
+Suseni		RO	Arges	44.717	24.950	3
+Summersville		US	West Virginia	38.281	-80.853	3
+Şuncuiuş		RO	Bihor County	46.933	22.533	3
+Sulina		BR	Paraná	-25.702	-52.722	3
+Sütçüler		TR	Isparta	37.497	30.977	3
+Sütçüler	Suetcueler	TR	Isparta	37.497	30.977	3
+Sula		PH	Central Luzon	15.457	120.396	3
+Supetar		HR	Split-Dalmatia	43.384	16.551	3
+Susegana		IT	Veneto	45.856	12.257	3
+Suveren		TR	Iğdır	39.805	44.062	3
+Suzanápolis		BR	São Paulo	-20.501	-51.025	3
+Sunrise Beach		AU	Queensland	-26.416	153.103	3
+Sütlü Pınar		TR	Ağrı	39.243	42.866	3
+Sütlü Pınar	Suetlue Pinar	TR	Ağrı	39.243	42.866	3
+Sulgen		CH	Thurgau	47.540	9.186	3
+Sülfeld		DE	Schleswig-Holstein	53.801	10.231	3
+Sugar Creek		US	Missouri	39.110	-94.445	3
+Sunapee		US	New Hampshire	43.388	-72.088	3
+Şura Mare		RO	Sibiu County	45.850	24.167	3
+Sugi		JP	Kochi	33.753	133.662	3
+Sunnyslope		US	Washington	47.473	-120.337	3
+Sundby		DK	Zealand	54.767	11.850	3
+Surrey Downs		AU	South Australia	-34.800	138.712	3
+Suvorovskoye		UA	Crimea	45.252	33.372	3
+Sumner		US	Illinois	38.717	-87.861	3
+Surberg		DE	Bavaria	47.867	12.700	3
+Şugag		RO	Alba County	45.767	23.633	3
+Sua		BW	Central	-20.050	26.200	3
+Surok		RU	Mariy-El Republic	56.447	48.121	3
+Sumalig		PH	Zamboanga Peninsula	7.999	123.663	3
+Suttsu		JP	Hokkaido	42.788	140.226	3
+Subottsi		UA	Kirovohrad	48.655	32.520	3
+Sug-Aksy		RU	Republic of Tyva	51.404	91.279	3
+Summerhill		AU	Tasmania	-41.467	147.128	3
+Sulangan		PH	Eastern Visayas	10.936	125.826	3
+Sugcad		PH	Bicol Region	13.367	123.700	3
+Sukošan		HR	Zadar	44.050	15.317	3
+Suslovo		RU	Kuzbass	56.217	88.117	3
+Sunset		US	Louisiana	30.411	-92.068	3
+Suba		PH	Mimaropa	10.825	121.007	3
+Summit Hill		US	Pennsylvania	40.825	-75.871	3
+Superior		US	Arizona	33.294	-111.096	3
+Suz-on		PH	Davao Region	7.663	125.638	3
+Sūlam		IL	Northern District	32.606	35.334	3
+Sutter		US	California	39.160	-121.753	3
+Suchdol nad Odrou		CZ	Moravian-Silesian Region	49.657	17.927	3
+Şuici		RO	Arges	45.250	24.533	3
+Sublimity		US	Oregon	44.830	-122.795	3
+Subingen		CH	Solothurn	47.199	7.619	3
+Sul Brasil		BR	Santa Catarina	-26.736	-52.965	3
+Sulmierzyce		PL	Greater Poland	51.606	17.531	3
+Suder Greens		CA	Alberta	53.525	-113.679	3
+Subirats		ES	Catalonia	41.400	1.833	3
+Suplacu de Barcău		RO	Bihor County	47.257	22.532	3
+Südstadt		DE	Lower Saxony	52.233	10.558	3
+Südstadt	Suedstadt	DE	Lower Saxony	52.233	10.558	3
+Sugal		PH	Davao Region	5.662	125.462	3
+Sunset Acres		CA	Nova Scotia	44.694	-63.487	3
+Surdila-Găiseanca		RO	Brăila County	45.067	27.333	3
+Sulzburg		DE	Baden-Wurttemberg	47.841	7.708	3
+Sulice		CZ	Central Bohemia	49.926	14.557	3
+Sulz		AT	Vorarlberg	47.287	9.652	3
+Sultanköy		TR	Tekirdağ	41.021	27.989	3
+Sultanköy	Sultankoey	TR	Tekirdağ	41.021	27.989	3
+Suurbraak		ZA	Western Cape	-34.004	20.654	3
+Surenavan		AM	Ararat	39.794	44.775	3
+Sutukoba		GM	Upper River	13.500	-14.017	3
+Suaita		CO	Santander Department	6.101	-73.440	3
+Subok		BN	Brunei-Muara District	4.893	114.966	3
+Sundre		CA	Alberta	51.800	-114.635	3
+Susleni		MD	Orhei	47.412	28.990	3
+Suhlendorf		DE	Lower Saxony	52.927	10.766	3
+Surzur		FR	Brittany	47.579	-2.630	3
+Suceviţa		RO	Suceava	47.783	25.717	3
+Sunshine Beach		AU	Queensland	-26.406	153.108	3
+Sū Kahrīz		IR	Zanjan	36.207	49.084	3
+Sucre		CO	Cauca Department	2.038	-76.924	3
+Sursko-Mykhaylivka		UA	Dnipropetrovsk	48.274	34.727	3
+Şuletea		RO	Vaslui County	46.289	27.912	3
+Šušanj		ME	Bar	42.116	19.088	3
+Sulzemoos		DE	Bavaria	48.291	11.264	3
+Sula		HN	Santa Bárbara Department	15.248	-88.560	3
+Sugbongkogon		PH	Northern Mindanao	8.957	124.791	2
+Sutter Creek		US	California	38.393	-120.802	2
+Suchilapan del Río		MX	Veracruz	17.386	-94.988	2
+Sutton		AU	New South Wales	-35.167	149.250	2
+Suaza		CO	Huila Department	1.976	-75.795	2
+Sutton Courtenay		GB	England	51.641	-1.277	2
+Summerland Point		AU	New South Wales	-33.141	151.566	2
+Sumiton		US	Alabama	33.756	-87.050	2
+Suna		RU	Kirov Oblast	57.832	50.059	2
+Sun Valley		US	Pennsylvania	40.982	-75.466	2
+Sun Valley		US	Pennsylvania	41.011	-75.470	2
+Sugenheim		DE	Bavaria	49.603	10.436	2
+Sulniac		FR	Brittany	47.676	-2.572	2
+Suhindol		BG	Veliko Tarnovo	43.192	25.181	2
+Sumulicë		RS	Central Serbia	42.387	21.734	2
+Suplac		RO	Mureș County	46.396	24.517	2
+Sucaf Cité		CI	Vallée du Bandama District	9.303	-5.320	2
+Suguta		KE	Samburu County	0.825	36.689	2
+Sulkava		FI	South Savo	61.787	28.373	2
+Sussargues		FR	Occitanie	43.712	4.003	2
+Suchá nad Parnou		SK	Trnava Region	48.411	17.487	2
+Sudoverf’		RU	Yaroslavl Oblast	58.117	38.642	2
+Şura Mică		RO	Sibiu County	45.833	24.067	2
+Suseni		RO	Mureș County	46.814	24.732	2
+Sudiţi		RO	Ialomița County	44.583	27.600	2
+Suso		PH	Ilocos	17.359	120.461	2
+Suárez		PR	Loíza	18.430	-65.853	2
+Sura		RU	Penza Oblast	53.888	45.742	2
+Susquehanna Trails		US	Pennsylvania	39.759	-76.368	2
+Sulangan		PH	Western Visayas	10.830	122.690	2
+Sungai Durian		MY	Perak	4.317	101.050	2
+Süderlügum		DE	Schleswig-Holstein	54.874	8.911	2
+Süderlügum	Suederluegum	DE	Schleswig-Holstein	54.874	8.911	2
+Sunset Acres		CA	New Brunswick	45.978	-66.679	2
+Summerset		US	South Dakota	44.190	-103.344	2
+Suhopolje		HR	Virovitica-Podravina	45.800	17.499	2
+Sugarcreek		US	Ohio	40.503	-81.641	2
+Sugarcreek Police Dept		US	Ohio	40.503	-81.642	2
+Suchowola		PL	Podlasie	53.578	23.106	2
+Surf City		US	North Carolina	34.427	-77.546	2
+Sunset		AU	Queensland	-20.710	139.508	2
+Suceveni		RO	Galați County	46.012	28.018	2
+Sutjeska		RS	Vojvodina	45.383	20.696	2
+Sungai Chenaam		MY	Penang	5.146	100.409	2
+Sunny Brae		CA	New Brunswick	46.104	-64.777	2
+Surup		PH	Davao Region	6.390	126.146	2
+Sürekli		TR	Mardin	37.196	40.398	2
+Sürekli	Suerekli	TR	Mardin	37.196	40.398	2
+Suvereto		IT	Tuscany	43.077	10.677	2
+Sundsbruk		SE	Västernorrland	62.458	17.349	2
+Sungai		PH	Northern Mindanao	8.451	124.403	2
+Süphan Dağı		TR	Ağrı	39.212	42.844	2
+Süphan Dağı	Suephan Dagi	TR	Ağrı	39.212	42.844	2
+Sugod		PH	Bicol Region	12.987	124.081	2
+Subcetate		RO	Harghita County	46.850	25.450	2
+Summerlea		CA	Alberta	53.525	-113.622	2
+Sussex		US	New Jersey	41.210	-74.608	2
+Sundhoffen		FR	Grand Est	48.043	7.413	2
+Sulików		PL	Lower Silesia	51.076	15.068	2
+Sulzheim		DE	Bavaria	49.950	10.333	2
+Sumner		US	Iowa	42.847	-92.092	2
+Sunset Beach		ZA	Western Cape	-33.854	18.492	2
+Susuz		TR	Kars Province	40.779	43.128	2
+Süttő		HU	Komárom-Esztergom	47.759	18.449	2
+Sūhā		IR	Ardabil Province	38.258	48.649	2
+Subkowy		PL	Pomerania	54.002	18.769	2
+Sušica		MK	Novo Selo	41.440	22.837	2
+Sünching		DE	Bavaria	48.879	12.351	2
+Sunray		US	Texas	36.017	-101.825	2
+Suatu		RO	Cluj County	46.767	23.967	2
+Subteniente López		MX	Quintana Roo	18.495	-88.391	2
+Sunalta		CA	Alberta	51.041	-114.099	2
+Supatá		CO	Cundinamarca	5.061	-74.237	2
+Sunshine Ranches		US	Florida	26.046	-80.329	2
+Superior		US	Nebraska	40.021	-98.070	2
+Sukhoverkhiv		UA	Chernivtsi	48.462	25.754	2
+Sukha		UA	Zakarpattia	48.432	23.301	2
+Suma de Hidalgo		MX	Yucatán	21.086	-89.148	2
+Süleymanobası		TR	Gaziantep	37.252	37.551	2
+Süleymanobası	Sueleymanobasi	TR	Gaziantep	37.252	37.551	2
+Süpplingen		DE	Lower Saxony	52.228	10.904	2
+Sukkozero		RU	Karelia	63.170	32.344	2
+Sulligent		US	Alabama	33.902	-88.134	2
+Surani		RO	Prahova	45.200	26.167	2
+Suvarlı		TR	Adıyaman Province	37.539	37.632	2
+Sutomore		ME	Bar	42.143	19.047	2
+Susquehanna		US	Pennsylvania	41.943	-75.600	2
+Sulzfeld		DE	Bavaria	50.260	10.405	2
+Sülzbach		DE	Baden-Wurttemberg	49.147	9.340	2
+Sülzbach	Suelzbach	DE	Baden-Wurttemberg	49.147	9.340	2
+Sullivans Island		US	South Carolina	32.763	-79.837	2
+Sudbrooke		GB	England	53.267	-0.450	2
+Surgoinsville		US	Tennessee	36.471	-82.852	2
+Šumice		CZ	Zlín	49.029	17.722	2
+Sun Valley		US	Arizona	34.254	-111.261	2
+Sur Les		CI	Goh-Djiboua	5.711	-5.281	2
+Sumrall		US	Mississippi	31.417	-89.542	2
+Sukko		RU	Krasnodar Krai	44.799	37.421	2
+Suno		IT	Piedmont	45.631	8.544	2
+Suncrest		CA	British Columbia	49.217	-123.017	2
+Summit		US	Mississippi	31.284	-90.468	2
+Suze-la-Rousse		FR	Auvergne-Rhône-Alpes	44.288	4.842	2
+Suchitlán		MX	Guanajuato	20.533	-101.023	2
+Suello		IT	Lombardy	45.817	9.312	2
+Sucheveny		UA	Chernivtsi	48.056	25.840	2
+Surdo		IT	Calabria	39.328	16.201	2
+Sutton		US	New Hampshire	43.334	-71.951	2
+Šumvald		CZ	Olomouc Region	49.831	17.133	2
+Surdila-Greci		RO	Brăila County	45.067	27.267	2
+Sun Prairie		US	Montana	47.537	-111.481	2
+Surbourg		FR	Grand Est	48.910	7.847	2
+Sumène		FR	Occitanie	43.981	3.716	2
+Sulzano		IT	Lombardy	45.687	10.100	2
+Summaga		IT	Veneto	45.774	12.798	2
+Susa		CO	Cundinamarca	5.452	-73.814	2
+Şūfīān		IR	Golestan	37.472	55.502	2
+Sucupira		BR	Tocantins	-11.993	-48.971	2
+Südergellersen		DE	Lower Saxony	53.211	10.295	2
+Sun Village		ZA	North West	-25.359	27.103	2
+Surano		IT	Apulia	40.028	18.346	2
+Sunnyside-Tahoe City		US	California	39.150	-120.161	2
+Sun City		ZA	North West	-25.340	27.097	2
+Sungai Baharu		MY	Kedah	6.164	100.334	2
+Sūrā Posht		IR	Gilan Province	37.800	48.930	2
+Süstedt		DE	Lower Saxony	52.862	8.922	2
+Süstedt	Suestedt	DE	Lower Saxony	52.862	8.922	2
+Sussex Corner		CA	New Brunswick	45.710	-65.483	2
+Sucopó		MX	Yucatán	21.162	-88.047	2
+Sutukung		GM	Lower River	13.467	-15.267	2
+Sukow		DE	Mecklenburg-Vorpommern	53.544	11.562	2
+Suho Polje		BA	Srpska	44.691	19.110	2
+Sudowol		GM	Upper River	13.367	-13.967	2
+Sulęczyno		PL	Pomerania	54.233	17.773	2
+Susenii Bârgăului		RO	Bistrița-Năsăud County	47.223	24.707	1
+Suhurlui		RO	Galați County	45.729	27.827	1
+Subaşı		TR	Istanbul	41.227	28.459	1
+Suspiro Picacho		MX	San Luis Potosí	22.211	-101.086	1
+Suciu de Jos		RO	Maramureş	47.446	23.983	1
+Suarlée		BE	Wallonia	50.481	4.779	1
+Suskovo		UA	Zakarpattia	48.542	22.915	1
+Suchań		PL	West Pomerania	53.280	15.325	1
+Sucullu		TR	Isparta	38.350	31.155	1
+Sunset Beach		AU	Western Australia	-28.719	114.623	1
+Sulsted		DK	North Denmark	57.163	9.957	1
+Sulzberg		AT	Vorarlberg	47.522	9.914	1
+Sudiți		RO	Buzău County	45.269	26.872	1
+Șurdești		RO	Maramureş	47.602	23.769	1
+Summerland		US	California	34.421	-119.597	1
+Sutton-Alpine		US	Alaska	61.710	-148.894	1
+Sutton		US	Nebraska	40.606	-97.859	1
+Suèvres		FR	Centre-Val de Loire	47.667	1.462	1
+Sulak		TR	Şırnak	37.295	42.134	1
+Sulak		TR	Şırnak	37.414	41.962	1
+Sutamarchán		CO	Boyacá	5.615	-73.617	1
+Sun Valley		US	Idaho	43.697	-114.352	1
+Sundown		US	Texas	33.456	-102.489	1
+Surry		US	Maine	44.496	-68.502	1
+Sutera		IT	Sicily	37.525	13.733	1
+Sułów		PL	Lower Silesia	51.500	17.168	1
+Sulmierzyce		PL	Łódź Voivodeship	51.185	19.196	1
+Sultanahmet		TR	Istanbul	41.004	28.979	1
+Sun Peaks		CA	British Columbia	50.876	-119.911	1
+Suhuleț		RO	Iași County	46.904	27.258	1
+Sunriver		US	Oregon	43.884	-121.439	1
+Sunrise Lake		US	Pennsylvania	41.310	-74.967	1
+Sublette		US	Kansas	37.482	-100.844	1
+Sūbāshī		IR	Hamadan Province	35.164	48.240	1
+Sundridge		GB	England	51.278	0.122	1
+Sumar		NL	Friesland	53.183	6.000	1
+Sumas		US	Washington	49.000	-122.265	1
+Sutterton		GB	England	52.903	-0.092	1
+Sukuta		GM	Central River	13.617	-14.917	1
+Subirana		HN	Yoro Department	15.200	-87.450	1
+Surrey		US	North Dakota	48.236	-101.133	1
+Sulița		RO	Botoșani County	47.650	26.917	1
+Suvorove		UA	Crimea	46.088	33.688	1
+Summerville		CA	Newfoundland and Labrador	47.566	-52.743	1
+Surfside		AU	New South Wales	-35.695	150.199	1
+Sutherland		US	Nebraska	41.157	-101.126	1
+Šumiac		SK	Banská Bystrica Region	48.840	20.130	1
+Surduk		RS	Vojvodina	45.071	20.325	1
+Sutatausa		CO	Cundinamarca	5.248	-73.852	1
+Sugar City		US	Idaho	43.873	-111.748	1
+Súr		HU	Komárom-Esztergom	47.369	18.030	1
+Suffield Depot		US	Connecticut	41.981	-72.650	1
+Sukhanivka		UA	Donetsk	48.818	37.550	1
+Suomusjärvi		FI	Southwest Finland	60.350	23.650	1
+Suomusjärvi	Suomusjaervi	FI	Southwest Finland	60.350	23.650	1
+Sumacàrcer		ES	Valencia	39.100	-0.633	1
+Sun Kunda		GM	Upper River	13.383	-13.850	1
+Sunnyside		US	Georgia	31.239	-82.342	1
+Suseya		PS	West Bank	31.391	35.114	1
+Susiec		PL	Lublin	50.420	23.196	1
+Sulzfeld am Main		DE	Bavaria	49.707	10.132	1
+Sussu Yakro		CI	Lacs District	7.145	-4.523	1
+Sulzdorf		DE	Bavaria	49.650	9.904	1
+Sukhyi Lyman		UA	Odesa	46.392	30.646	1
+Suodenniemi		FI	Pirkanmaa	61.558	22.785	1
+Sundance		US	Wyoming	44.406	-104.376	1
+Sudzal		MX	Yucatán	20.872	-88.989	1
+Susitna North		US	Alaska	62.161	-149.851	1
+Sustrum		DE	Lower Saxony	52.911	7.282	1
+Surhuizum		NL	Friesland	53.205	6.180	1
+Sumiainen		FI	Central Finland	62.657	26.046	1
+Sustinente		IT	Lombardy	45.071	11.022	1
+Sudoměřice		CZ	South Moravian	48.867	17.257	1
+Sulz		CH	Zurich	47.540	8.789	1
+Suykbulak		KZ	Abai Region	49.708	81.049	1
+Suárez		CO	Tolima Department	4.049	-74.832	1
+Sudiivka		UA	Poltava	49.501	34.422	1
+Sullivan		US	Maine	44.520	-68.197	1
+Sundhouse		FR	Grand Est	48.251	7.604	1
+Sudugunu		TR	Bingöl	39.047	40.432	1
+Sun Valley		AU	Queensland	-23.875	151.258	1
+Sunshine Bay		AU	New South Wales	-35.745	150.208	1
+Sutton Bonington		GB	England	52.821	-1.250	1
+Sulz		CH	Aargau	47.536	8.096	1
+Surdulești		RO	Arges	44.392	24.958	1
+Susacón		CO	Boyacá	6.230	-72.690	1
+Surf City		US	New Jersey	39.662	-74.165	1
+Sudkov		CZ	Olomouc Region	49.919	16.945	1
+Suc-Tuc		MX	Campeche	19.712	-90.037	1
+Suure-Jaani		EE	Viljandimaa	58.536	25.471	1
+Sutton on Trent		GB	England	53.184	-0.811	1
+Suceagu		RO	Cluj County	46.784	23.465	1
+Sucha		PL	Mazovia	51.620	20.949	1
+Sunja		HR	Sisak-Moslavina	45.368	16.567	1
+Sudwalde		DE	Lower Saxony	52.793	8.836	1
+Sultan		TR	Edirne	41.025	26.452	1
+Sumidero		PR	Aguas Buenas	18.219	-66.129	1
+Susques		AR	Jujuy	-23.399	-66.368	1
+Sultana		RO	Călărași County	44.261	26.854	1
+Summerdale		US	Alabama	30.488	-87.700	1
+Sukholuzhzhia		UA	Odesa	46.217	30.264	1
+Sutrio		IT	Friuli Venezia Giulia	46.512	12.993	1
+Suelli		IT	Sardinia	39.563	9.132	1
+Sułów		PL	Lublin	50.907	22.361	1
+Suni		IT	Sardinia	40.281	8.549	1
+Suseni		RO	Arges	44.901	25.144	1
+Suchdol		CZ	Central Bohemia	49.952	15.167	1
+Sudche		UA	Volyn	51.735	25.585	1
+Sülek		TR	Antalya	36.820	31.480	1
+Sülek	Suelek	TR	Antalya	36.820	31.480	1
+Sulphur Springs		US	Arkansas	34.181	-92.123	1
+Sułkowice		PL	Mazovia	51.923	21.089	1
+Sucre		CO	Santander Department	5.918	-73.791	1
+Surtainville		FR	Normandy	49.460	-1.813	1
+Suddendorf		DE	Lower Saxony	52.301	7.226	1
+Suchá Loz		CZ	Zlín	48.970	17.714	1
+Suaqui Grande		MX	Sonora	28.394	-109.888	1
+Sülekler		TR	Antalya	37.133	30.083	1
+Sülekler	Suelekler	TR	Antalya	37.133	30.083	1
+Sunflower		US	Mississippi	33.543	-90.537	1
+Süplingen		DE	Saxony-Anhalt	52.288	11.325	1
+Süplingen	Sueplingen	DE	Saxony-Anhalt	52.288	11.325	1
+Suseni Socetu		RO	Dâmbovița County	44.756	25.798	1
+Sulzheim		DE	Rheinland-Pfalz	49.843	8.092	1
+Süderstapel		DE	Schleswig-Holstein	54.350	9.219	1
+Süderstapel	Suederstapel	DE	Schleswig-Holstein	54.350	9.219	1
+Supreme		US	Louisiana	29.859	-90.981	1
+Șupitca		RO	Botoșani County	47.609	26.784	1
+Sugar Factory		AG	Saint John Parish	17.088	-61.818	1
+Sutton Benger		GB	England	51.507	-2.080	1
+Sunār Khurd		IN	Punjab	31.157	75.703	1
+Sunman		US	Indiana	39.237	-85.095	1
+Sumbatan-diza		AZ	Nakhchivan	38.948	45.826	1
+Suamékro		CI	Lacs District	7.021	-4.664	1
+Surdā		PS	West Bank	31.937	35.203	1
+Sund		AX	Ålands landsbygd	60.250	20.117	1
+Sulbiny Górne		PL	Mazovia	51.873	21.632	1
+Sülstorf		DE	Mecklenburg-Vorpommern	53.510	11.376	1
+Sülstorf	Suelstorf	DE	Mecklenburg-Vorpommern	53.510	11.376	1
+Suchohrdly		CZ	South Moravian	48.868	16.095	1
+Sukhyi Yelanets		UA	Mykolaiv	47.370	31.987	1
+Sŭqoq		UZ	Tashkent Region	41.249	69.797	1
+Sukhyi Tashlyk		UA	Kirovohrad	48.230	30.684	1
+Sukhorabivka		UA	Poltava	49.487	33.830	1
+Šula		ME	Pljevlja	43.385	19.073	1
+Suraż		PL	Podlasie	52.949	22.957	1
+Summitville		US	Indiana	40.339	-85.644	1
+Suyo		PE	Piura	-4.514	-80.002	1
+Sutton		US	West Virginia	38.665	-80.710	1
+Sugar Notch		US	Pennsylvania	41.197	-75.928	1
+Sunset Beach		US	California	33.716	-118.069	1
+Surco		PE	Lima region	-11.884	-76.440	1
+Súľov-Hradná		SK	Žilina Region	49.148	18.590	1
+Summitview		US	Washington	46.597	-120.642	1
+Subincancab		MX	Yucatán	20.738	-89.582	1
+Summerton		US	South Carolina	33.608	-80.351	1
+Surazh		BY	Vitebsk	55.409	30.725	1
+Sulzer Siedlung		DE	Thuringia	51.027	11.041	1
+Sülzfeld		DE	Thuringia	50.523	10.360	1
+Sülzfeld	Suelzfeld	DE	Thuringia	50.523	10.360	1
+Sulzthal		DE	Bavaria	50.132	10.035	1
+Susuz		TR	Burdur	37.379	30.544	1
+Sundridge		CA	Ontario	45.767	-79.400	1
+Supetarska Draga		HR	Primorje-Gorski Kotar	44.797	14.725	1
+Sutivan		HR	Split-Dalmatia	43.386	16.477	1
+Susticacán		MX	Zacatecas	22.611	-103.099	1
+Sundborn		SE	Dalarna	60.650	15.767	1
+Sudan		US	Texas	34.068	-102.524	1
+Sunshine Acres		AU	Queensland	-25.358	152.788	1
+Sulakyurt		TR	Ardahan	41.162	42.623	1
+Sunol		US	California	37.594	-121.889	1
+Sundar Basti		NP	Gandaki Pradesh	27.883	83.933	1
+Suomenlinna		FI	Uusimaa	60.148	24.986	1
+Suclumpa		MX	Chiapas	17.411	-92.164	1
+Șuța Seacă		RO	Dâmbovița County	44.830	25.409	1
+Sütleğen		TR	Antalya	36.444	29.608	1
+Sütleğen	Suetlegen	TR	Antalya	36.444	29.608	1
+Surcua		MX	Guerrero	18.008	-102.080	1
+Sulz im Wienerwald		AT	Lower Austria	48.100	16.137	1
+Sumner		US	Maine	44.392	-70.438	1
+Suplai		RO	Bistrița-Năsăud County	47.437	24.260	1
+Sulevo		GE	Abkhazia	43.483	40.094	1
+Șuncuiș		RO	Bihor County	46.674	22.266	1
+Sundarpahari		IN	Jharkhand	24.756	87.363	1
+Surutato		MX	Sinaloa	25.805	-107.561	1
+Summertown		US	Tennessee	35.435	-87.313	1
+Sulzau		AT	Salzburg	47.500	13.167	1
+Süderhastedt		DE	Schleswig-Holstein	54.049	9.208	1
+Süderhastedt	Suederhastedt	DE	Schleswig-Holstein	54.049	9.208	1
+Sutton Scotney		GB	England	51.154	-1.337	1
+Sunset Village		US	Georgia	32.898	-84.404	1
+Sur 2da. Sección (La Trinidad)		MX	Tabasco	18.170	-93.257	1
+Suomenniemi		FI	South Savo	61.329	27.448	1
+Superior		US	Montana	47.192	-114.892	1
+Sutești		RO	Vâlcea County	44.669	24.215	1
+Sukhanivka		UA	Dnipropetrovsk	48.533	33.774	1
+Suchy Dąb		PL	Pomerania	54.208	18.767	1
+Summerhill		IE	Leinster	53.477	-6.736	1
+Sunshine Gardens		CA	New Brunswick	45.962	-66.664	1
+Sutatenza		CO	Boyacá	5.023	-73.452	1
+Sur 5ta. Sección		MX	Tabasco	18.186	-93.235	1
+Sully		US	Iowa	41.578	-92.845	1
+Şūfīān		IR	West Azerbaijan	36.907	45.155	1
+Sunchubamba		PE	Cajamarca Department	-7.478	-78.396	1
+Suratá		CO	Santander Department	7.366	-72.984	1
+Sudanell		ES	Catalonia	41.557	0.567	1
+Summerford		CA	Newfoundland and Labrador	49.483	-54.781	1
+Susanino		UA	Crimea	45.499	33.699	1
+Sullivan		US	New Hampshire	43.013	-72.221	1
+Sunny Corner		CA	New Brunswick	46.946	-65.815	1
+Sugözü		TR	Adana	36.842	35.860	1
+Sugözü	Sugoezue	TR	Adana	36.842	35.860	1
+Sulolor		GM	Central River	13.450	-14.667	1
+Sug-Bazhy		RU	Republic of Tyva	51.656	94.856	1
+Sūrāneh		IR	Markazi	33.888	49.470	1
+Suduleni		RO	Dâmbovița County	45.051	25.282	1
+Süderau		DE	Schleswig-Holstein	53.820	9.512	1
+Süderau	Suederau	DE	Schleswig-Holstein	53.820	9.512	1
+Sultana		US	California	36.546	-119.340	1
+Susà		IT	Trentino-Alto Adige	46.051	11.221	1
+Surville		FR	Normandy	49.198	1.104	1
+Suluphuitz		MX	Chiapas	17.201	-92.215	1
+Suhadole		SI	Komenda	46.183	14.550	1
+Susan Moore		US	Alabama	34.084	-86.428	1
+Summonte		IT	Campania	40.949	14.745	1
+Suhler Neundorf		DE	Thuringia	50.599	10.690	1
+Šutovo		MK	Kichevo	41.548	21.023	1
+Sugar Grove		US	Virginia	36.776	-81.412	1
+Sukha Balka		UA	Mykolaiv	47.508	31.008	1
+Suboğazı		TR	Gaziantep	37.158	37.478	1
+Superga		IT	Apulia	41.058	16.931	1
+Sugeldi		TR	Şanlıurfa	36.814	39.043	1
+Sunset Valley		US	Texas	30.226	-97.804	1
+Suncroft		IE	Leinster	53.104	-6.861	1
+Summerau		AT	Upper Austria	48.552	14.441	1
+Suluca		TR	Ağrı	39.304	42.754	1
+Sushky		UA	Poltava	49.108	33.930	1
+Sur 3ra. Sección (El Zapote)		MX	Tabasco	18.186	-93.256	1
+Sub Cetate		RO	Harghita County	46.445	25.389	1
+Sutton Veny		GB	England	51.178	-2.150	1
+Sury-en-Vaux		FR	Centre-Val de Loire	47.368	2.804	1
+Sunrise Beach Village		US	Texas	30.600	-98.410	1
+Suchacz		PL	Warmia-Masuria	54.286	19.445	1
+Sulța		RO	Bacău County	46.469	26.239	1
+Suure-Kambja		EE	Tartu	58.221	26.706	1
+Süpplingenburg		DE	Lower Saxony	52.251	10.910	1
+Suben		AT	Upper Austria	48.412	13.430	1
+Sundvollen		NO	Buskerud	60.063	10.307	1
+Surry		US	New Hampshire	43.018	-72.321	1
+Sukhoverkovo		RU	Tver Oblast	56.626	35.563	1
+Sulejovice		CZ	Ústí nad Labem Region	50.499	14.037	1
+Suslivtsi		UA	Khmelnytskyi	49.438	27.649	1
+Surja		IN	Punjab	31.132	75.740	1
+Suvore		UA	Mykolaiv	46.872	32.690	1
+Suchohrad		SK	Bratislava Region	48.400	16.867	1
+Surpampa		PE	Piura	-4.428	-79.929	1
+Sulzbach		AT	Upper Austria	47.698	13.618	1
+Sülek		TR	Bartın	41.468	32.247	1
+Sülek	Suelek	TR	Bartın	41.468	32.247	1
+Sullivan		US	Wisconsin	43.013	-88.588	1
+Summertown		AU	South Australia	-34.959	138.731	1
+Suibonou		CI	Vallée du Bandama District	7.635	-4.984	1
+Șumal		RO	Sălaj County	47.281	22.566	1
+Sunset Bay		US	New York	42.563	-79.133	1
+Susuz		TR	Samsun	41.310	34.965	1
+Superga		IT	Piedmont	45.077	7.770	1
+Suardi		IT	Lombardy	45.032	8.741	1
+Suala		CI	Woroba	7.878	-6.631	1
+Suḩayl Shibām		YE	Muhafazat Hadramaout	15.914	48.639	1
+Suyalhó		MX	Chiapas	16.880	-92.576	1
+Summerholm		AU	Queensland	-27.617	152.450	1
+Subpiatră		RO	Bihor County	47.025	22.307	1
+Sudiți		RO	Buzău County	45.023	26.810	1
+Sudice		CZ	Moravian-Silesian Region	50.032	18.068	1
+Suwâld		NL	Friesland	53.178	5.927	1
+Sucre		PE	Ancash	-8.962	-77.843	1
+Suttons Bay		US	Michigan	44.977	-85.651	1
+Surcea		RO	Covasna County	45.882	26.083	1
+Sūreshjān		IR	Isfahan	32.911	50.197	1
+Supíkovice		CZ	Olomouc Region	50.298	17.255	1
+Suetschach		AT	Carinthia	46.527	14.156	1
+Sułkowice		PL	Greater Poland	51.790	17.041	1
+Sutherland		US	Iowa	42.974	-95.498	1
+Šušnjari		BA	Srpska	44.967	17.983	1
+Sunnansjö		SE	Dalarna	60.217	14.950	1
+Sunnansjö	Sunnansjoe	SE	Dalarna	60.217	14.950	1
+Sunnybrae		CA	British Columbia	50.767	-119.269	1
+Sulphur Creek		AU	Tasmania	-41.095	146.023	1
+Suvi Do		RS	Central Serbia	43.258	21.333	1
+Sugar Grove		US	Pennsylvania	41.983	-79.339	1
+Suseni		RO	Giurgiu County	44.451	25.696	1
+Sugar Hill		US	New Hampshire	44.215	-71.800	1
+Sukhaya Chemrovka		RU	Altai Krai	52.724	85.394	1
+Succieu		FR	Auvergne-Rhône-Alpes	45.527	5.338	1
+Šumná		CZ	South Moravian	48.922	15.871	1
+Subate		LV	Augšdaugava Municipality	56.006	25.908	1
+Suilly-la-Tour		FR	Bourgogne-Franche-Comté	47.337	3.064	1
+Sutton upon Derwent		GB	England	53.913	-0.925	1
+Sunningen		SE	Västra Götaland	58.333	11.833	1
+Süleymankümbet		TR	Ağrı	39.397	42.970	1
+Süleymankümbet	Sueleymankuembet	TR	Ağrı	39.397	42.970	1
+Suchożebry		PL	Mazovia	52.259	22.253	1
+Sunfield		US	Michigan	42.762	-84.993	1
+Sutersville		US	Pennsylvania	40.236	-79.799	1
+Šurianky		SK	Nitra Region	48.422	18.023	1
+Subotiv		UA	Cherkasy	49.093	32.547	1
+Summit		US	Arkansas	36.252	-92.691	1
+Sumner		AU	Queensland	-27.566	152.933	1
+Sultanlar		TR	Kahramanmaraş	37.353	37.256	1
+Surdești		RO	Prahova	45.189	25.625	1
+Suhač		HR	Split-Dalmatia	43.714	16.641	1
+Suchdol		CZ	Olomouc Region	49.547	16.897	1
+Subatan		TR	Kars Province	40.603	43.433	1
+Suluçem		TR	Ağrı	39.694	43.815	1
+Summersville		US	Kentucky	37.326	-85.544	1
+Suvodol		MK	Demir Hisar	41.210	21.222	1
+Sugny		BE	Wallonia	49.815	4.902	1
+Şuayıpşehri		TR	Şanlıurfa	36.868	39.378	1
+Subcetate		RO	Hunedoara County	45.603	22.999	1
+Subiaco		US	Arkansas	35.293	-93.635	1
+Sully		FR	Bourgogne-Franche-Comté	47.007	4.473	1
+Sutton Town		AU	South Australia	-37.800	140.783	1
+Süderheistedt		DE	Schleswig-Holstein	54.235	9.147	1
+Süderheistedt	Suederheistedt	DE	Schleswig-Holstein	54.235	9.147	1
+Superior Village		US	Wisconsin	46.657	-92.104	1
+Sunnansjö		SE	Västerbotten	64.090	19.346	1
+Suvorovo		UA	Crimea	44.734	33.628	1
+Subles		FR	Normandy	49.240	-0.751	1
+Sukuta		GM	Lower River	13.533	-15.200	1
+Surduc		RO	Bihor County	46.976	22.202	1
+Sunbright		US	Tennessee	36.243	-84.670	1
+Suiug		RO	Bihor County	47.320	22.432	1
+Surfside Beach		US	Texas	28.944	-95.289	1
+Suplacu de Tinca		RO	Bihor County	46.706	22.113	1
+Surlingham		GB	England	52.607	1.420	1
+Sury-aux-Bois		FR	Centre-Val de Loire	47.967	2.341	1
+Sutton on the Forest		GB	England	54.075	-1.103	1
+Suitucancha		PE	Junin	-11.787	-75.937	1
+Sunfish Lake		US	Minnesota	44.871	-93.099	1
+Sugères		FR	Auvergne-Rhône-Alpes	45.602	3.408	1
+Sulignat		FR	Auvergne-Rhône-Alpes	46.173	4.960	1
+Sünlü		TR	Ankara	40.189	33.038	1
+Sünlü	Suenlue	TR	Ankara	40.189	33.038	1
+Surin		FR	New Aquitaine	46.461	-0.463	1
+Šumeće		HR	Brod-Posavina	45.076	17.878	1
+Subaşı		TR	Bursa Province	40.268	28.537	1
+Suring		US	Wisconsin	44.999	-88.372	1
+Suchohrdly u Miroslavi		CZ	South Moravian	48.943	16.363	1
+Sulphur Springs		US	Arkansas	36.483	-94.459	1
+Suçatı		TR	Mardin	37.588	41.768	1
+Suzoy		FR	Hauts-de-France	49.582	2.946	1
+Suhovare		HR	Zadar	44.157	15.408	1
+Sušice		CZ	Zlín	49.122	17.452	1
+Süderfahrenstedt		DE	Schleswig-Holstein	54.586	9.586	1
+Summerville		US	Pennsylvania	41.116	-79.187	1
+Sun River Terrace		US	Illinois	41.127	-87.736	1
+Süleymanlı		TR	Kahramanmaraş	37.876	36.833	1
+Süleymanlı	Sueleymanli	TR	Kahramanmaraş	37.876	36.833	1
+Șuștiu		RO	Bihor County	46.500	22.458	1
+Surducu Mare		RO	Caraș-Severin County	45.267	21.588	1
+Susag		RO	Arad County	46.611	21.916	1
+Șușca		RO	Caraș-Severin County	44.784	21.531	1
+Sulz bei Gleisdorf		AT	Styria	47.067	15.733	1
+Sury-près-Léré		FR	Centre-Val de Loire	47.485	2.867	1
+Suslănești		RO	Arges	45.239	25.120	1
+Suquitila		MX	México	18.943	-100.191	1
+Susupuato de Guerrero		MX	Michoacán	19.215	-100.408	0
+Sülm		DE	Rheinland-Pfalz	49.917	6.567	0
+Sułów		PL	Lublin	50.771	22.956	0
+Sumbilca		PE	Lima region	-11.408	-76.820	0
+Susapaya		PE	Tacna	-17.354	-70.133	0
+Süderdorf		DE	Schleswig-Holstein	54.217	9.350	0
+Succha		PE	Ancash	-9.823	-77.650	0
+Süderhackstedt		DE	Schleswig-Holstein	54.592	9.288	0
+Sulzbach		DE	Rheinland-Pfalz	49.833	7.333	0
+Sulza		DE	Thuringia	50.867	11.617	0
+Sućuraj		HR	Split-Dalmatia	43.125	17.186	0
+Sussex		US	Virginia	36.915	-77.279	0
+Surry		US	Virginia	37.138	-76.835	0
+Suflí		ES	Andalusia	37.339	-2.388	0
+Sulzbach		DE	Rheinland-Pfalz	50.303	7.752	0
+Süderende		DE	Schleswig-Holstein	54.726	8.439	0
+Sueglio		IT	Lombardy	46.086	9.334	0
+Susinos del Páramo		ES	Castille and León	42.471	-3.926	0
+Susqueda		ES	Catalonia	41.978	2.517	0
+Sulztal an der Weinstraße		AT	Styria	46.676	15.549	0
+Suellacabras		ES	Castille and León	41.853	-2.224	0
+Süderhöft		DE	Schleswig-Holstein	54.383	9.233	0
+Süderhöft	Suederhoeft	DE	Schleswig-Holstein	54.383	9.233	0
+Susella		IT	Lombardy	44.913	9.097	0
+Su-dong		KR	Gyeonggi-do	37.704	127.326	0
+Su-ngai Padi		TH	Narathiwat	6.086	101.880	0
+Sua		ID	East Nusa Tenggara	-10.621	123.264	0
+Suak Bakung		ID	Aceh	3.006	97.365	0
+Suan Phueng		TH	Ratchaburi	13.543	99.340	0
+Suana		ID	Bali	-8.728	115.599	0
+Suanae		ID	East Nusa Tenggara	-9.564	124.333	0
+Subagan		ID	Bali	-8.450	115.606	0
+Subaim		ID	North Maluku	1.120	128.133	0
+Suban		CN	Fujian	25.315	117.275	0
+Suban Jeriji		ID	South Sumatra	-3.746	103.964	0
+Subang		ID	West Java	-7.128	108.528	0
+Subic Bay Freeport Zone		PH	Central Luzon	14.789	120.280	0
+Subonao’er		CN	Inner Mongolia	42.128	101.070	0
+Subrag		CN	Inner Mongolia	44.200	118.467	0
+Subuk		ID	Bali	-8.287	114.976	0
+Suchen		CN	Jiangsu	32.506	120.014	0
+Suchuan		CN	Gansu	33.789	105.949	0
+Suci Kaler		ID	West Java	-7.216	107.923	0
+Suci Kidul		ID	West Java	-7.218	107.923	0
+Sucre		EC	Tungurahua Province	-1.264	-78.495	0
+Sucre		PE	Cajamarca Department	-6.943	-78.136	0
+Sucun		CN	Anhui	29.981	118.703	0
+Sucun		CN	Shaanxi	34.642	109.850	0
+Sudah		ID	East Java	-7.120	111.722	0
+Sudan		ID	Central Java	-6.696	111.579	0
+Sudangan		ID	East Java	-7.083	112.496	0
+Sudikampir		ID	Central Java	-7.513	109.027	0
+Sudimanik		ID	Banten	-6.753	105.728	0
+Sudimara		ID	East Java	-5.833	112.695	0
+Sudimara		ID	West Java	-7.363	108.177	0
+Sudimoro		ID	East Java	-8.124	112.673	0
+Sudimoro		ID	East Java	-8.220	111.375	0
+Sudipen		PH	Ilocos	16.906	120.462	0
+Sudo		ID	Central Java	-6.788	111.324	0
+Sudylkiv		UA	Khmelnytskyi	50.168	27.129	0
+Suek		ID	Aceh	3.775	96.818	0
+Sufang		CN	Shaanxi	34.396	108.085	0
+Sufang		CN	Shaanxi	34.896	109.371	0
+Sugaiti		CN	Xinjiang	38.784	76.200	0
+Sugapa		ID	Central Papua	-3.743	137.050	0
+Sugehe		CN	Inner Mongolia	48.167	121.233	0
+Suger Kidul Krajan Timur		ID	East Java	-8.054	113.781	0
+Suger Lor Krajan Atas		ID	East Java	-8.038	113.779	0
+Sugihan		ID	East Java	-6.841	111.951	0
+Sugihan		ID	East Java	-6.916	112.327	0
+Sugiharjo		ID	East Java	-6.901	112.016	0
+Sugihmukti		ID	West Java	-7.201	107.960	0
+Sugihwaras		ID	Central Java	-7.186	111.544	0
+Sugihwaras		ID	East Java	-7.102	112.444	0
+Sugpon		PH	Ilocos	16.843	120.516	0
+Suhe		CN	Sichuan	32.355	105.169	0
+Suhong		CN	Anhui	30.579	118.546	0
+Sui Xian Chengguanzhen		CN	Henan	34.448	115.044	0
+Suicheng		CN	Guangdong	21.380	110.251	0
+Suidong		CN	Guangdong	23.085	113.506	0
+Suijiang Xian		CN	Yunnan	28.595	103.966	0
+Suiping		CN	Henan	33.147	114.004	0
+Suishan		CN	Sichuan	29.608	103.486	0
+Suisheng		CN	Heilongjiang	46.536	126.777	0
+Suiyang		CN	Guizhou	28.118	107.745	0
+Suiyang		CN	Heilongjiang	44.422	130.881	0
+Suizhong		CN	Heilongjiang	47.327	127.301	0
+Suizhong		CN	Liaoning	40.329	120.337	0
+Sui’an		CN	Fujian	24.087	117.609	0
+Sujiadang		CN	Jiangxi	29.276	115.872	0
+Sujiadian		CN	Heilongjiang	46.903	130.781	0
+Sujiadian		CN	Shandong	37.421	120.676	0
+Sujiatuo		CN	Beijing	40.077	116.159	0
+Sujiazhuang		CN	Hebei	38.408	114.002	0
+Sujiazhuang		CN	Zhejiang	30.873	120.070	0
+Sujitan		CN	Qinghai	37.521	101.200	0
+Suk Samran		TH	Ranong province	9.345	98.429	0
+Suka Makmue		ID	Aceh	4.003	96.618	0
+Sukaasih		ID	West Java	-7.011	107.115	0
+Sukabatu		ID	West Java	-7.081	108.066	0
+Sukacai		ID	Banten	-6.237	106.111	0
+Sukacai		ID	Banten	-6.349	105.867	0
+Sukacai Tengah		ID	Banten	-6.352	105.865	0
+Sukadami		ID	West Java	-7.434	107.022	0
+Sukadana		ID	Bali	-8.227	115.541	0
+Sukadana		ID	Lampung	-5.064	105.549	0
+Sukadana		ID	West Java	-7.018	108.223	0
+Sukadana		ID	West Java	-7.266	108.440	0
+Sukadana		ID	West Java	-7.391	108.404	0
+Sukadana		ID	West Java	-7.502	108.558	0
+Sukadana		ID	West Kalimantan	-1.250	109.950	0
+Sukadana Selatan		ID	West Nusa Tenggara	-8.628	116.408	0
+Sukagalih		ID	West Java	-7.062	108.680	0
+Sukagalih		ID	West Java	-7.146	107.978	0
+Sukagenah		ID	West Java	-7.355	108.209	0
+Sukahaji		ID	West Java	-7.266	108.198	0
+Sukahaji Satu		ID	West Java	-7.775	108.185	0
+Sukaharja		ID	West Java	-7.152	108.477	0
+Sukaharja		ID	West Java	-7.324	108.451	0
+Sukaharja		ID	West Java	-7.431	108.626	0
+Sukahening		ID	West Java	-7.206	108.152	0
+Sukahurip		ID	West Java	-7.262	108.217	0
+Sukahurip		ID	West Java	-7.352	108.636	0
+Sukahurip		ID	West Java	-7.447	108.185	0
+Sukaimut		ID	West Java	-7.005	108.546	0
+Sukajadi		ID	Banten	-6.714	105.706	0
+Sukajadi		ID	West Java	-7.404	107.537	0
+Sukajaya		ID	West Java	-7.230	106.763	0
+Sukajaya		ID	West Java	-7.452	108.412	0
+Sukakarya		ID	West Java	-7.236	107.008	0
+Sukakerta		ID	Banten	-6.676	106.053	0
+Sukamahi Satu		ID	West Java	-7.129	107.033	0
+Sukamaju		ID	Banten	-6.530	106.390	0
+Sukamaju		ID	Banten	-6.536	106.230	0
+Sukamaju		ID	Banten	-6.705	106.070	0
+Sukamaju		ID	Banten	-6.772	106.051	0
+Sukamaju		ID	East Nusa Tenggara	-8.856	121.193	0
+Sukamaju		ID	South Sulawesi	-2.610	120.466	0
+Sukamaju		ID	West Java	-7.005	106.887	0
+Sukamaju		ID	West Java	-7.131	108.178	0
+Sukamaju		ID	West Java	-7.172	106.949	0
+Sukamaju		ID	West Java	-7.242	108.221	0
+Sukamaju		ID	West Java	-7.371	108.227	0
+Sukamaju		ID	West Java	-7.391	108.324	0
+Sukamaju		ID	West Java	-7.433	108.193	0
+Sukamaju		ID	West Java	-7.434	108.518	0
+Sukamaju		ID	West Java	-7.467	108.602	0
+Sukamaju		ID	West Nusa Tenggara	-8.574	118.972	0
+Sukamaju		ID	West Nusa Tenggara	-8.974	117.202	0
+Sukamaju Kidul		ID	West Java	-7.283	108.187	0
+Sukamanah		ID	West Java	-7.203	107.942	0
+Sukamanah		ID	West Java	-7.393	107.988	0
+Sukamanah		ID	West Java	-7.659	108.651	0
+Sukamandi		ID	West Java	-7.161	108.014	0
+Sukamantri Satu		ID	West Java	-7.088	108.281	0
+Sukamara		ID	Banten	-6.381	105.941	0
+Sukamenak		ID	West Java	-7.169	108.181	0
+Sukamenak		ID	West Java	-7.810	108.317	0
+Sukamukti		ID	West Java	-7.017	108.363	0
+Sukamukti		ID	West Java	-7.235	108.328	0
+Sukamukti		ID	West Java	-7.373	107.940	0
+Sukamukti		ID	West Java	-7.409	108.615	0
+Sukamulia		ID	West Nusa Tenggara	-8.629	116.513	0
+Sukamulya		ID	Banten	-6.812	105.887	0
+Sukamulya		ID	West Java	-7.096	108.077	0
+Sukamulya		ID	West Java	-7.186	107.103	0
+Sukamulya		ID	West Java	-7.279	108.204	0
+Sukamulya		ID	West Java	-7.315	108.193	0
+Sukamulya		ID	West Java	-7.359	107.000	0
+Sukamulya		ID	West Java	-7.359	108.120	0
+Sukamulya		ID	West Java	-7.378	108.288	0
+Sukamulya		ID	West Java	-7.484	108.603	0
+Sukanagara		ID	West Java	-7.098	107.131	0
+Sukanagara		ID	West Java	-7.404	108.656	0
+Sukapancar		ID	West Java	-7.142	108.181	0
+Sukapura		ID	Banten	-6.764	105.721	0
+Sukaraharja		ID	West Java	-7.168	108.327	0
+Sukaraja		ID	Banten	-6.536	106.312	0
+Sukaraja		ID	Banten	-6.787	106.025	0
+Sukaraja		ID	West Java	-7.147	108.214	0
+Sukaraja		ID	West Java	-7.163	108.000	0
+Sukaraja		ID	West Java	-7.212	108.177	0
+Sukaraja		ID	West Java	-7.452	108.194	0
+Sukarama		ID	North Sumatra	2.647	98.302	0
+Sukarama		ID	West Java	-7.374	106.982	0
+Sukarame		ID	East Java	-7.217	113.772	0
+Sukarame		ID	West Java	-7.378	108.537	0
+Sukarame		ID	West Java	-7.424	107.068	0
+Sukarame		ID	West Java	-7.438	107.532	0
+Sukarapih		ID	West Java	-7.084	108.718	0
+Sukarara Utara		ID	West Nusa Tenggara	-8.710	116.443	0
+Sukarasa		ID	West Java	-7.161	108.000	0
+Sukaratu		ID	West Java	-7.053	108.048	0
+Sukaratu		ID	West Java	-7.422	108.610	0
+Sukarindik		ID	West Java	-7.301	108.187	0
+Sukasari		ID	Central Java	-7.235	108.861	0
+Sukasari		ID	West Java	-7.056	108.751	0
+Sukasari		ID	West Java	-7.069	107.964	0
+Sukasari		ID	West Java	-7.076	107.895	0
+Sukasari		ID	West Java	-7.148	108.215	0
+Sukasari		ID	West Java	-7.192	107.055	0
+Sukasari		ID	West Java	-7.326	108.232	0
+Sukasari		ID	West Java	-7.658	108.552	0
+Sukasenang		ID	West Java	-7.129	108.227	0
+Sukasenang		ID	West Java	-7.170	108.167	0
+Sukasenang		ID	West Java	-7.219	108.156	0
+Sukasenang		ID	West Java	-7.510	108.194	0
+Sukasenang		ID	West Java	-7.548	108.217	0
+Sukasetia		ID	West Java	-7.231	108.131	0
+Sukasetia		ID	West Java	-7.248	108.196	0
+Sukasirna		ID	West Java	-7.355	107.037	0
+Sukasirna		ID	West Java	-7.365	108.278	0
+Sukasukur		ID	West Java	-7.374	108.075	0
+Sukatani		ID	Banten	-6.801	105.941	0
+Sukatani		ID	West Java	-7.343	107.789	0
+Sukawangi		ID	West Java	-7.471	107.937	0
+Sukawangsa		ID	West Java	-7.259	107.801	0
+Sukawaris		ID	Banten	-6.804	105.864	0
+Sukawening		ID	West Java	-7.157	108.007	0
+Sukeng		CN	Fujian	25.435	118.215	0
+Sukhirin		TH	Narathiwat	5.939	101.771	0
+Sukhopolova		UA	Chernihiv Oblast	50.632	32.380	0
+Sukma		IN	Chhattisgarh	18.390	81.659	0
+Sukmoilang		ID	East Java	-8.263	113.858	0
+Suko Dua		ID	East Java	-8.168	113.187	0
+Suko Wetan		ID	East Java	-8.111	111.680	0
+Sukoanyar		ID	East Java	-8.098	112.716	0
+Sukoanyar		ID	East Java	-8.139	112.393	0
+Sukoanyar		ID	East Java	-8.170	111.806	0
+Sukodono		ID	East Java	-6.959	112.457	0
+Sukodono		ID	East Java	-8.105	113.232	0
+Sukogunungkrajan		ID	East Java	-6.940	111.595	0
+Sukoharjo		ID	Central Java	-7.684	110.837	0
+Sukoharjo Satu		ID	Lampung	-5.301	104.983	0
+Sukojember		ID	East Java	-8.059	113.770	0
+Sukokerto		ID	East Java	-8.055	113.814	0
+Sukolilo		ID	East Java	-6.896	112.077	0
+Sukolilo		ID	East Java	-8.224	113.236	0
+Sukomulyo		ID	East Java	-8.223	112.380	0
+Sukonolo Krajan		ID	East Java	-8.103	112.617	0
+Sukorambi		ID	East Java	-8.157	113.665	0
+Sukorejo		ID	East Java	-6.982	112.500	0
+Sukorejo		ID	East Java	-7.960	114.001	0
+Sukorejo		ID	East Java	-8.083	113.827	0
+Sukorejo		ID	East Java	-8.133	111.700	0
+Sukorejo		ID	East Java	-8.157	112.049	0
+Sukorejo		ID	East Java	-8.172	112.231	0
+Sukorejo		ID	East Java	-8.223	113.529	0
+Sukorejo		ID	East Java	-8.247	111.380	0
+Sukorejo		ID	East Java	-8.275	112.361	0
+Sukorejo		ID	East Java	-8.505	114.114	0
+Sukorejokrajan		ID	East Java	-8.041	111.644	0
+Sukoreno		ID	East Java	-8.248	113.400	0
+Sukosari		ID	East Java	-8.084	113.841	0
+Sukosari		ID	East Java	-8.128	113.329	0
+Sukosarikrajan		ID	East Java	-8.161	112.601	0
+Sukosewu Satu		ID	East Java	-8.043	112.296	0
+Sukowidodo Barat		ID	East Java	-8.012	111.891	0
+Sukowiryo		ID	East Java	-8.082	113.775	0
+Sukowono		ID	East Java	-8.011	113.916	0
+Sukowono		ID	East Java	-8.058	113.834	0
+Sukutukang		ID	East Nusa Tenggara	-8.503	122.714	0
+Sukë		AL	Gjirokastër County	40.375	20.155	0
+Sulahan		ID	Bali	-8.421	115.348	0
+Sulang Tengah		ID	Central Java	-6.806	111.381	0
+Sule Tankarkar		NG	Jigawa State	12.667	9.228	0
+Sulengwaseng		ID	East Nusa Tenggara	-8.507	122.976	0
+Suling Kulon		ID	East Java	-7.790	114.037	0
+Sulitair		ID	West Sumatra	-0.613	100.648	0
+Sulo		ID	Central Java	-6.731	111.573	0
+Sulong		CN	Guangdong	22.717	111.609	0
+Sult		AL	Elbasan County	40.885	20.099	0
+Sultanhanı		TR	Aksaray	38.247	33.550	0
+Sulu		CN	Qinghai	32.499	95.286	0
+Sulţānpūr-e ‘Ulyā		AF	Nangarhar	34.412	70.296	0
+Sulūk		SY	Raqqa	36.596	39.130	0
+Sumaila		NG	Kano State	11.530	8.956	0
+Sumampir		ID	East Java	-7.000	112.444	0
+Suman		ID	East Nusa Tenggara	-10.066	124.345	0
+Sumandang		ID	Banten	-6.507	106.329	0
+Sumanding		ID	West Java	-7.513	108.620	0
+Sumbas		TR	Osmaniye	37.451	36.023	0
+Sumber		ID	Central Java	-6.613	111.032	0
+Sumber		ID	Central Java	-6.798	111.257	0
+Sumber		ID	East Java	-6.860	111.983	0
+Sumber Tengah		ID	East Java	-7.041	113.535	0
+Sumber Tengah		ID	East Java	-8.260	113.725	0
+Sumberagung		ID	Central Java	-6.737	111.478	0
+Sumberagung		ID	East Java	-6.894	112.295	0
+Sumberagung		ID	East Java	-8.145	112.107	0
+Sumberagung		ID	East Java	-8.217	114.173	0
+Sumberagung		ID	East Java	-8.241	113.756	0
+Sumberagung Satu		ID	East Java	-8.046	112.277	0
+Sumberan		ID	Central Java	-6.792	111.204	0
+Sumberan		ID	East Java	-8.343	113.606	0
+Sumberan		ID	East Java	-8.400	114.268	0
+Sumberanyar		ID	East Java	-7.782	114.300	0
+Sumberarum		ID	East Java	-6.877	111.892	0
+Sumberarum		ID	East Java	-8.249	112.339	0
+Sumberarum		ID	East Java	-8.267	112.777	0
+Sumberarumkrajan		ID	East Java	-8.213	114.156	0
+Sumberasri		ID	East Java	-8.546	114.267	0
+Sumberaya Barat		ID	East Java	-7.043	113.592	0
+Sumberbaba		ID	Papua	-1.819	136.758	0
+Sumberbakti		ID	East Java	-6.896	113.274	0
+Sumberbaru		ID	East Java	-8.118	113.389	0
+Sumberbatas		ID	East Java	-7.050	113.558	0
+Sumberbendo		ID	East Java	-7.066	113.527	0
+Sumberbendo		ID	East Java	-8.187	113.215	0
+Sumberbendo		ID	East Java	-8.230	112.012	0
+Sumberbening		ID	East Java	-8.539	114.110	0
+Sumberberas		ID	East Java	-8.476	114.319	0
+Sumberboto Satu		ID	East Java	-8.228	112.147	0
+Sumberbulus Dua		ID	East Java	-8.142	113.897	0
+Sumberbuncis		ID	East Java	-8.270	112.882	0
+Sumberdadi		ID	East Java	-8.018	111.715	0
+Sumberdadi		ID	East Java	-8.261	112.064	0
+Sumberdangdang		ID	East Java	-8.184	113.704	0
+Sumberejo		ID	Central Java	-6.712	111.340	0
+Sumberejo		ID	Central Java	-6.914	111.312	0
+Sumberejo		ID	East Java	-6.811	111.870	0
+Sumberejo		ID	East Java	-8.072	111.802	0
+Sumberejo		ID	East Java	-8.135	112.436	0
+Sumberejo		ID	East Java	-8.342	113.682	0
+Sumberejo		ID	East Java	-8.397	113.592	0
+Sumbergayam		ID	Central Java	-6.675	111.588	0
+Sumbergayam		ID	East Java	-8.074	113.831	0
+Sumbergebang		ID	East Java	-8.071	113.325	0
+Sumbergedong		ID	East Java	-8.053	111.708	0
+Sumbergesing Wetan		ID	East Java	-8.299	112.660	0
+Sumberingin		ID	East Java	-8.043	112.465	0
+Sumberingin Kulon		ID	East Java	-8.127	111.990	0
+Sumberjambe		ID	East Java	-8.070	113.900	0
+Sumberjati		ID	East Java	-8.165	112.146	0
+Sumberjati		ID	East Java	-8.187	113.880	0
+Sumberjeruk		ID	East Java	-8.009	113.872	0
+Sumberjo		ID	East Java	-6.998	112.167	0
+Sumberjo		ID	East Java	-8.178	112.107	0
+Sumberjo Kulon		ID	East Java	-8.108	111.992	0
+Sumberkalong		ID	East Java	-8.085	113.791	0
+Sumberkardi		ID	East Java	-8.229	113.103	0
+Sumberkejayan		ID	East Java	-8.177	113.834	0
+Sumberkemuning		ID	East Java	-8.001	113.835	0
+Sumberkenanga		ID	East Java	-8.003	113.891	0
+Sumberkepoh		ID	East Java	-8.519	114.319	0
+Sumberkertokrajan		ID	East Java	-8.269	112.522	0
+Sumberketangi		ID	East Java	-8.187	113.738	0
+Sumberketempah		ID	East Java	-8.117	113.827	0
+Sumberkindagan		ID	East Java	-7.062	113.689	0
+Sumberkrajan		ID	East Java	-8.050	111.688	0
+Sumberluhur		ID	East Java	-8.513	114.282	0
+Sumbermanggis		ID	East Java	-8.254	112.838	0
+Sumbermanjing Krajan		ID	East Java	-8.260	112.686	0
+Sumbermanjing Kulon		ID	East Java	-8.301	112.495	0
+Sumbermanjing Wetan		ID	East Java	-8.281	112.690	0
+Sumbernangka Tengah		ID	East Java	-6.853	115.269	0
+Sumberngerjat		ID	East Java	-7.089	113.590	0
+Sumberpakem		ID	East Java	-8.048	113.803	0
+Sumberpakem		ID	East Java	-8.056	113.871	0
+Sumberpandan		ID	East Java	-7.109	113.717	0
+Sumberpandan		ID	East Java	-8.001	113.785	0
+Sumberpinang		ID	East Java	-8.156	113.767	0
+Sumberpinang Satu		ID	East Java	-8.173	113.818	0
+Sumberpitu		ID	Central Java	-7.185	111.582	0
+Sumberrejo		ID	Central Java	-7.200	111.435	0
+Sumberrejo		ID	East Java	-8.180	112.238	0
+Sumberrejo		ID	East Java	-8.187	113.072	0
+Sumberrojokrajan		ID	East Java	-8.244	112.623	0
+Sumbersalak		ID	East Java	-8.158	113.883	0
+Sumbersari		ID	Central Java	-6.646	111.567	0
+Sumbersari Krajan Dua		ID	East Java	-8.034	113.781	0
+Sumbersari Wetan		ID	East Java	-8.174	113.718	0
+Sumbersarikrajan		ID	East Java	-8.300	112.841	0
+Sumbersewu		ID	East Java	-8.402	114.327	0
+Sumbersih		ID	East Java	-8.325	112.260	0
+Sumbersuko		ID	East Java	-8.044	112.668	0
+Sumbertimo		ID	East Java	-8.216	112.404	0
+Sumberwaras		ID	Banten	-6.595	106.153	0
+Sumberwaru		ID	East Java	-8.082	113.825	0
+Sumberwongso		ID	East Java	-8.262	113.225	0
+Sumberwudi		ID	East Java	-7.000	112.366	0
+Sumbul		ID	North Sumatra	2.741	98.397	0
+Sumdo		CN	Qinghai	35.519	100.933	0
+Sumeng		CN	Zhejiang	29.031	119.638	0
+Sumlili		ID	East Nusa Tenggara	-10.301	123.547	0
+Summerhouse		GB	England	54.567	-1.689	0
+Sumohai		ID	Highland Papua	-4.689	139.355	0
+Sumpur Kudus		ID	West Sumatra	-0.442	100.909	0
+Sumur		ID	East Java	-8.030	113.817	0
+Sumur		ID	West Java	-7.281	107.085	0
+Sumur Lima		ID	West Nusa Tenggara	-8.494	118.299	0
+Sumuragung		ID	East Java	-6.964	111.713	0
+Sumuragung		ID	East Java	-7.220	113.784	0
+Sumuran		ID	East Java	-8.210	112.554	0
+Sumuranyar		ID	East Java	-7.755	114.062	0
+Sumurasin		ID	East Java	-7.077	113.940	0
+Sumurbatu		ID	Banten	-6.787	105.850	0
+Sumurber		ID	East Java	-6.949	112.429	0
+Sumurboto		ID	Central Java	-6.982	111.450	0
+Sumurgayam		ID	East Java	-6.885	112.344	0
+Sumurgeneng		ID	East Java	-6.801	111.961	0
+Sumurgung		ID	East Java	-6.908	112.106	0
+Sumurlebu Barat		ID	Banten	-6.396	106.106	0
+Sumurnanjung		ID	West Java	-7.236	106.925	0
+Sumurpule		ID	Central Java	-6.687	111.582	0
+Sumurwaru		ID	Banten	-6.577	105.807	0
+Sunampe		PE	Ica	-13.427	-76.164	0
+Sunbilla		ES	Navarre	43.167	-1.667	0
+Sunbu		CN	Anhui	30.900	118.883	0
+Suncun		CN	Anhui	30.316	118.413	0
+Sundawenang		ID	West Java	-7.372	107.998	0
+Sundhausen		DE	Thuringia	51.167	10.717	0
+Sundu		CN	Jiangxi	28.140	115.765	0
+Sunduan		CN	Zhejiang	30.070	120.697	0
+Sunduk		ID	East Java	-8.188	111.418	0
+Sunfang		CN	Jiangxi	27.869	116.182	0
+Sung Men		TH	Phrae	18.049	100.115	0
+Sungai Bengkal		ID	Jambi	-1.536	102.721	0
+Sungai Iyu		ID	Aceh	4.405	98.132	0
+Sungai Maja		ID	Riau	2.038	100.639	0
+Sungai Nyamuk		ID	East Kalimantan	4.144	117.911	0
+Sungai Pinyuh		ID	West Kalimantan	0.283	109.079	0
+Sungai Raya		ID	Aceh	4.761	97.912	0
+Sungai Raya		ID	West Kalimantan	-0.127	109.404	0
+Sungai Salak		ID	Riau	-0.438	103.007	0
+Sungai Segajah		ID	Riau	2.072	100.641	0
+Sungaibali		ID	South Kalimantan	-3.403	116.404	0
+Sungaiboh		ID	North Kalimantan	1.639	115.233	0
+Sungaiduri		ID	West Kalimantan	0.566	108.929	0
+Sungaigampa		ID	South Kalimantan	-3.085	114.700	0
+Sungaigerong		ID	South Sumatra	-2.982	104.848	0
+Sungaikakap		ID	West Kalimantan	-0.052	109.207	0
+Sungaikupang		ID	South Kalimantan	-3.044	115.992	0
+Sungailimau		ID	West Sumatra	-0.516	100.062	0
+Sungaipuntik		ID	South Kalimantan	-3.169	114.683	0
+Sungairaya		ID	South Kalimantan	-2.857	115.247	0
+Sungairaya		ID	South Kalimantan	-3.286	115.056	0
+Sungairotan		ID	South Sumatra	-3.102	104.278	0
+Sungaisarik		ID	West Sumatra	-0.574	100.225	0
+Sungaitabuk		ID	South Kalimantan	-3.247	114.771	0
+Sungaitatas		ID	Central Kalimantan	-2.835	114.489	0
+Sungaitinta		ID	East Java	-5.845	112.669	0
+Sungaiturak		ID	South Kalimantan	-2.353	115.387	0
+Sungayang		ID	West Sumatra	-0.408	100.597	0
+Sungguminasa		ID	South Sulawesi	-5.197	119.451	0
+Sungi Liput		ID	Aceh	4.207	98.013	0
+Sungsang		ID	South Sumatra	-2.363	104.904	0
+Sunhe		CN	Beijing	40.044	116.523	0
+Suning		CN	Hebei	38.425	115.835	0
+Sunjia Buzi		CN	Jilin	42.017	126.585	0
+Sunjiatuan		CN	Shandong	37.538	122.112	0
+Sunk Island		GB	England	53.652	-0.084	0
+Sunkani		NG	Taraba State	8.703	11.258	0
+Sunningdale		GB	England	51.399	-0.629	0
+Sunqiao		CN	Hubei	31.087	113.014	0
+Suntri		ID	Central Java	-6.848	111.508	0
+Sunu		ID	East Nusa Tenggara	-9.820	124.641	0
+Sunuapa		MX	Chiapas	17.492	-93.244	0
+Sunwu		CN	Heilongjiang	49.423	127.329	0
+Sunyer		ES	Catalonia	41.523	0.592	0
+Sunyuan		CN	Shaanxi	34.944	109.025	0
+Sunzhen		CN	Shaanxi	34.984	109.754	0
+Sunzhuang		CN	Hebei	38.152	114.137	0
+Sunzhuang		CN	Jiangsu	32.438	120.392	0
+Suocheng		CN	Guangdong	23.610	117.114	0
+Suocheng		CN	Hunan	25.267	112.144	0
+Suohe		CN	Hubei	30.522	113.897	0
+Suohurima		CN	Qinghai	33.529	100.930	0
+Suojie		CN	Hunan	29.880	110.905	0
+Suojin		CN	Tibet	29.636	89.561	0
+Suonan		CN	Gansu	35.667	103.398	0
+Suoqian		CN	Zhejiang	30.114	120.277	0
+Suoziqiu		CN	Hunan	29.543	110.366	0
+Suptay		CN	Xinjiang	43.942	82.127	0
+Supu		CN	Guizhou	26.992	106.342	0
+Supul		ID	East Nusa Tenggara	-9.844	124.447	0
+Suqiaoxiang		CN	Jiangxi	28.586	116.929	0
+Suqin Huimin		CN	Inner Mongolia	50.456	119.772	0
+Suqu		CN	Guangdong	23.354	115.350	0
+Sur		TR	Diyarbakır Province	37.914	40.229	0
+Surabaya		ID	Lampung	-4.671	105.726	0
+Surabaya		ID	West Java	-7.026	108.021	0
+Surade		ID	West Java	-7.342	106.562	0
+Suradi Selatan		ID	West Nusa Tenggara	-8.653	116.416	0
+Surcubamba		PE	Huancavelica	-12.116	-74.630	0
+Surdulica		RS	Central Serbia	42.691	22.171	0
+Suren		ID	Central Java	-6.973	111.303	0
+Suren		ID	East Java	-8.166	113.855	0
+Surian		ID	West Sumatra	-1.256	100.881	0
+Surianeun		ID	Banten	-6.447	105.859	0
+Surkh Bilandī		AF	Kabul	34.685	69.029	0
+Surkhet		NP	Karnali Pradesh	28.517	81.779	0
+Surnadal		NO	Møre og Romsdal	62.974	8.725	0
+Surodakan		ID	East Java	-8.049	111.717	0
+Suroh		ID	East Java	-7.133	111.660	0
+Surpierre		CH	Fribourg	46.746	6.859	0
+Surroj		AL	Kukës County	41.992	20.344	0
+Suru		ID	East Java	-8.093	112.352	0
+Suruhan		ID	Central Java	-7.005	111.516	0
+Suruhan Lor		ID	East Java	-8.155	111.789	0
+Suruhwadang		ID	East Java	-8.198	112.105	0
+Surulangun Rawas		ID	South Sumatra	-2.623	102.763	0
+Suryabakti		ID	West Java	-7.013	106.841	0
+Suscal		EC	Canar	-2.437	-79.052	0
+Sushan		CN	Jiangxi	29.501	116.206	0
+Susoh		ID	Aceh	3.724	96.822	0
+Susunan		ID	East Java	-7.003	115.675	0
+Susupu		ID	North Maluku	1.151	127.432	0
+Susuzmüsellim		TR	Tekirdağ	41.099	27.067	0
+Susuzmüsellim	Susuzmuesellim	TR	Tekirdağ	41.099	27.067	0
+Sutojayan		ID	East Java	-8.178	112.216	0
+Sutton		GB	England	52.100	-2.683	0
+Sutton		GB	England	52.111	-0.214	0
+Suugaant		MN	Middle Govĭ	45.533	107.045	0
+Suwaduk		ID	Central Java	-6.681	111.060	0
+Suwalan		ID	East Java	-6.843	111.981	0
+Suwaluh		ID	East Java	-8.139	111.813	0
+Suwangi Utara		ID	West Nusa Tenggara	-8.693	116.444	0
+Suwannakhuha		TH	Nong Bua Lamphu	17.563	102.280	0
+Suwari Timur		ID	East Java	-5.815	112.598	0
+Suwaru		ID	East Java	-8.109	111.745	0
+Suwaru		ID	East Java	-8.176	111.781	0
+Suwaru		ID	East Java	-8.212	112.609	0
+Suwatu		ID	Central Java	-6.631	111.008	0
+Suwawa		ID	Gorontalo	0.532	123.147	0
+Suyang		CN	Yunnan	24.917	103.140	0
+Suzhou		CN	Gansu	40.164	94.640	0
+Suzigou		CN	Liaoning	40.401	123.409	0
+Suç		AL	Dibër County	41.577	20.051	0
+Su’ao		CN	Fujian	25.616	119.707	0
+Süderdeich		DE	Schleswig-Holstein	54.201	8.910	0
+Süloğlu		TR	Edirne	41.769	26.910	0
+Süloğlu	Sueloglu	TR	Edirne	41.769	26.910	0
+Sülüklü		TR	Konya	38.881	32.343	0
+Sülüklü	Suelueklue	TR	Konya	38.881	32.343	0
+Sümber		MN	East Aimak	47.659	118.510	0
+Sümber	Suember	MN	East Aimak	47.659	118.510	0
+Sümiyn Bulag		MN	East Aimak	49.133	114.883	0
+Sümiyn Bulag	Suemiyn Bulag	MN	East Aimak	49.133	114.883	0
+Sürgü		TR	Malatya	38.005	37.964	0
+Sürgü	Suergue	TR	Malatya	38.005	37.964	0
+Sütlüce		TR	Tunceli	39.162	39.544	0
+Sütlüce	Suetluece	TR	Tunceli	39.162	39.544	0
+Sūq Shamar		YE	Ḩajjah	15.885	43.368	0
+Sūq Sibāḩ		YE	Abyan Governorate	13.814	45.392	0
+Sūq al Khamīs		YE	Şa‘dah	17.181	43.288	0
+Sūq ar Rubū‘		YE	Dhamār	14.512	44.015	0
+Sūq ash Shuyūkh		IQ	Dhi Qar	30.891	46.454	0
+Sūq Şirwāḩ		YE	Ma’rib	15.449	45.019	0
+Sūrān		IR	Sistan and Baluchestan	27.285	61.996	0
+Şuwayr		YE	Omran	16.182	43.610	0
+Şūrān		SY	Aleppo	36.566	37.213	0

@@ -1,0 +1,83 @@
+Guangzhou	kvangacau	CN	Guangdong	23.117	113.250	18677
+Quito	kvirrea	EC	Pichincha	-0.230	-78.525	2782
+Quito	kvito	EC	Pichincha	-0.230	-78.525	2782
+Queens	Kvino	US	New York	40.681	-73.837	2317
+Quetta	Kveta	PK	Balochistan	30.184	67.001	1566
+Quetta	Kveto	PK	Balochistan	30.184	67.001	1566
+Quetta	Kvetta	PK	Balochistan	30.184	67.001	1566
+Quetta	kverra	PK	Balochistan	30.184	67.001	1566
+Kuala Lumpur	Kvala Lumpuras	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	kvalalampura	MY	Kuala Lumpur	3.141	101.687	1454
+Gwangju	Kvandzhu	KR	Gwangju	35.155	126.916	1401
+Gwangju	Kvandzu	KR	Gwangju	35.155	126.916	1401
+Gwangju	Kvangdzsu	KR	Gwangju	35.155	126.916	1401
+Gwangju	Kvangdzu	KR	Gwangju	35.155	126.916	1401
+Gwangju	Kvanju	KR	Gwangju	35.155	126.916	1401
+Gwangju	Kvanzhe	KR	Gwangju	35.155	126.916	1401
+Gwangju	Kvaңdzhu	KR	Gwangju	35.155	126.916	1401
+Cuenca	Kvenka	EC	Azuay	-2.895	-78.996	637
+Kuantan	kvantana	MY	Pahang	3.808	103.326	548
+Québec	Kvebek	CA	Quebec	46.812	-71.215	532
+Québec	Kvebeka	CA	Quebec	46.812	-71.215	532
+Québec	Kvebekas	CA	Quebec	46.812	-71.215	532
+Québec	kvebeka siti	CA	Quebec	46.812	-71.215	532
+Kuala Terengganu	Kvala Terenganu	MY	Terengganu	5.330	103.141	426
+Kollam	Kvilon	IN	Kerala	8.881	76.585	367
+Nakano	Kvartalo Nakano	JP	Tokyo	35.704	139.669	345
+Kwai Chung	Kvai Chung	HK	Kwai Tsing District	22.368	114.139	332
+Quảng Ngãi	Kvang Ngaj	VN	Quang Ngai	15.120	108.792	278
+Quảng Ngãi	kvanga naga'i	VN	Quang Ngai	15.120	108.792	278
+Quthbullapur	Kvsbullapur	IN	Telangana	17.501	78.458	226
+Quillacollo	Kviljakoljo	BO	Cochabamba	-17.392	-66.278	172
+Quillacollo	kvilaikolo	BO	Cochabamba	-17.392	-66.278	172
+Quillacollo	kvilakolo	BO	Cochabamba	-17.392	-66.278	172
+Quillacollo	kvileko	BO	Cochabamba	-17.392	-66.278	172
+Quillacollo	kvillakollo	BO	Cochabamba	-17.392	-66.278	172
+KwaDukuza	Kvadukuza	ZA	KwaZulu-Natal	-29.328	31.290	161
+Gwangyang	Kvanujan	KR	Jeollanam-do	34.941	127.696	154
+Quibdó	kvibdo	CO	Chocó	5.692	-76.658	129
+Kwekwe	Kvekve	ZW	Midlands Province	-18.928	29.815	120
+Queenstown	Kvinstaun	ZA	Eastern Cape	-31.898	26.875	119
+Skhidni Kvartaly	Kvartaly	UA	Luhansk	48.566	39.383	102
+Quincy	Kvinsi	US	Massachusetts	42.253	-71.002	94
+Gwangju	Kvandzhu	KR	Gyeonggi-do	37.410	127.257	82
+Huilong	Kvidonga	CN	Jiangsu	31.811	121.655	75
+Cuenca	Kvenka	ES	Castille-La Mancha	40.067	-2.133	55
+Cuenca	Kvenko	ES	Castille-La Mancha	40.067	-2.133	55
+Queens Village	Kvins Viladzh	US	New York	40.727	-73.742	52
+Kvareli		GE	Kakheti	41.955	45.817	10
+Kvissleby		SE	Västernorrland	62.294	17.375	9
+Kvasyliv		UA	Rivne Oblast	50.562	26.259	8
+Kvinesdal		NO	Agder	58.312	6.962	6
+Kveda Chkhorots’q’u		GE	Samegrelo and Zemo Svaneti	42.492	42.111	4
+Kvarkeno		RU	Orenburg Oblast	52.083	59.725	4
+Kvitok		RU	Irkutsk Oblast	56.072	98.481	3
+Kvartsytne		UA	Zhytomyr Oblast	51.393	28.871	2
+Kvasice		CZ	Zlín	49.242	17.470	2
+Kvetoslavov		SK	Trnava Region	48.055	17.338	2
+Kvicksund		SE	Södermanland	59.451	16.321	2
+Kvartaly slovatskykh panelok		UA	Zakarpattia	48.603	22.271	2
+Květnice		CZ	Central Bohemia	50.057	14.684	2
+Kvidinge		SE	Skåne	56.134	13.047	2
+Kvishkheti		GE	Shida Kartli	41.968	43.502	2
+Kværndrup		DK	South Denmark	55.178	10.525	2
+Kvasiny		CZ	Hradec Králové Region	50.212	16.263	1
+Kvänum		SE	Västra Götaland	58.300	13.183	1
+Kvänum	Kvaenum	SE	Västra Götaland	58.300	13.183	1
+Kvistgård		DK	Capital Region	55.993	12.504	1
+Kvasy		UA	Zakarpattia	48.157	24.281	1
+Kvartsitnyy		RU	Karelia	61.493	35.029	1
+Kvibille		SE	Halland	56.783	12.833	1
+Kvankhidatli		RU	Dagestan	42.655	46.269	1
+Kvasovo		UA	Zakarpattia	48.188	22.769	1
+Kvashenki		RU	Moscow Oblast	56.800	37.550	1
+Kvelde		NO	Vestfold	59.192	9.969	1
+Kvam		NO	Innlandet	61.665	9.688	1
+Kvitneve		UA	Kyiv Oblast	50.530	30.853	1
+Kvashninskoye		RU	Sverdlovsk Oblast	57.095	62.686	1
+Kviteseid		NO	Telemark	59.402	8.493	1
+Kvašov		SK	Trenčín Region	49.070	18.227	1
+Kvitneve		UA	Zhytomyr Oblast	49.992	29.517	1
+Kvívík		FO	Streymoy	62.117	-7.075	1
+Kvisljungeby		SE	Västra Götaland	57.750	11.833	1
+Kveda Makhuntseti		GE	Adjara	41.566	41.834	0

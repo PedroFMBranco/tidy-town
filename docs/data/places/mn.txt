@@ -1,0 +1,76 @@
+Manaus	mnaws	BR	Amazonas	-3.102	-60.025	2220
+Minsk	mnsk	BY	Minsk City	53.900	27.567	1742
+Manila	mnila	PH	National Capital Region	14.604	120.982	1600
+Manila	mnylh	PH	National Capital Region	14.604	120.982	1600
+Munich	Mnichov	DE	Bavaria	48.137	11.575	1505
+Munich	Mnichow	DE	Bavaria	48.137	11.575	1505
+Manhattan	mnhtn	US	New York	40.783	-73.966	1488
+Al Mansurah	mnswrh	EG	Dakahlia	31.036	31.381	622
+Al Mansurah	mnswrt	EG	Dakahlia	31.036	31.381	622
+Manchester	mnchstr	GB	England	53.481	-2.237	569
+Manchester	mnchystyr	GB	England	53.481	-2.237	569
+Manchester	mnz'str	GB	England	53.481	-2.237	569
+Mangaluru	mnglwr	IN	Karnataka	12.917	74.856	499
+Manizales	mnyzals	CO	Caldas Department	5.067	-75.507	434
+Minna	mna	NG	Niger State	9.615	6.548	425
+Minneapolis	mnyapwls	US	Minnesota	44.980	-93.264	411
+Mingora	mngwra	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Mannheim	mnhyym	DE	Baden-Wurttemberg	49.489	8.467	308
+Mönchengladbach	mnsngldbk	DE	North Rhine-Westphalia	51.185	6.442	262
+Menongue	mnngw  angwla	AO	Cubango	-14.659	17.691	251
+Menongue	mnwngh	AO	Cubango	-14.659	17.691	251
+Montpellier	mngpex liye	FR	Occitanie	43.611	3.876	248
+Moundou	mndw	TD	Logone Occidental	8.574	16.077	196
+Mansfield	mnspyld	GB	England	53.133	-1.200	172
+Mansfield	mnzfyld	GB	England	53.133	-1.200	172
+Manzanillo	mnsnyw	MX	Colima	19.117	-104.342	160
+Khoroshëvo-Mnevniki	Mnevniki	RU	Moscow	55.784	37.471	159
+Manama	mnamh	BH	Manama	26.228	50.586	147
+Manama	mnamہ	BH	Manama	26.228	50.586	147
+Mandsaur	mndswr	IN	Madhya Pradesh	24.072	75.070	142
+Manzanillo	mnsnyw	CU	Granma Province	20.342	-77.119	128
+Manzanillo	mnzanylw  kywba	CU	Granma Province	20.342	-77.119	128
+Munūf	mnwf	EG	Monufia	30.466	30.932	126
+Monza	mnza	IT	Lombardy	45.580	9.272	124
+Manfalūţ	mnflwt	EG	Asyut	27.313	30.970	118
+Mendoza	mndwsh	AR	Mendoza	-32.889	-68.846	115
+Mendoza	mndwza	AR	Mendoza	-32.889	-68.846	115
+Manzini	mnzyny	SZ	Manzini Region	-26.499	31.380	111
+Manchester	mnchstr  nywhmpshayr	US	New Hampshire	42.996	-71.455	110
+Manchester	mnz'str	US	New Hampshire	42.996	-71.455	110
+Mandurah	mndwra	AU	Western Australia	-32.527	115.722	108
+Mingachevir	mnjachwyr	AZ	Mingacevir City	40.764	47.062	106
+Manbij	mnbj	SY	Aleppo	36.528	37.955	99
+Minyā al Qamḩ	mnya alqmh	EG	Sharqia	30.516	31.346	99
+Manjeri	mnjyry	IN	Kerala	11.120	76.120	97
+Mons	mngs	BE	Wallonia	50.454	3.952	95
+Monastir	mnstyr	TN	Monastir Governorate	35.778	10.826	93
+Monastir	mnstyr  tywns	TN	Monastir Governorate	35.778	10.826	93
+Menifee	mny fy  kalyfrnya	US	California	33.728	-117.146	87
+Minden	mndn	DE	North Rhine-Westphalia	52.290	8.915	83
+Minyat an Naşr	mnyt alnsr	EG	Dakahlia	31.126	31.643	82
+Mineralnye Vody	mnralny fwdy	RU	Stavropol Kray	44.210	43.135	76
+Mindelo	mndlw	CV	São Vicente	16.890	-24.980	69
+Mindelo	mndylw	CV	São Vicente	16.890	-24.980	69
+Mansfield	mnsfyld  tgzas	US	Texas	32.563	-97.142	64
+Menzel Bourguiba	mnzl bwrqybt	TN	Bizerte Governorate	37.154	9.786	59
+Mnihla		TN	Ariana Governorate	36.848	10.111	59
+Manhattan	mnhtn  kanzas	US	Kansas	39.184	-96.572	56
+Mongo	mnqw	TD	Guéra	12.185	18.688	54
+Menden	mndn	DE	North Rhine-Westphalia	51.443	7.778	52
+Montauban	mng to b xng	FR	Occitanie	44.018	1.354	52
+Mnichovo Hradiště		CZ	Central Bohemia	50.527	14.971	9
+Mníšek pod Brdy		CZ	Central Bohemia	49.867	14.262	6
+Mnich		PL	Silesia	49.889	18.807	4
+Mnogovershinnyy		RU	Khabarovsk	53.934	139.930	3
+Mnichovice		CZ	Central Bohemia	49.936	14.709	2
+Mniów		PL	Świętokrzyskie	51.012	20.484	2
+Mníšek nad Hnilcom		SK	Košice Region	48.804	20.805	2
+Mníšek		CZ	Liberec Region	50.832	15.056	2
+Mnogoudobnoye		RU	Primorye	43.468	132.466	1
+Mnichova Lehota		SK	Trenčín Region	48.836	18.061	1
+Mników		PL	Lesser Poland	50.060	19.726	1
+Mnoungou		KM	Grande Comore	-11.518	43.374	1
+Mniszków		PL	Łódź Voivodeship	51.370	20.039	1
+Mnelabano		ID	East Nusa Tenggara	-9.713	124.669	0
+Mnelalete		ID	East Nusa Tenggara	-9.886	124.311	0

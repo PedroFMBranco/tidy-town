@@ -1,0 +1,135 @@
+Las Vegas	McWilliamstown	US	Nevada	36.175	-115.137	642
+Machala	mchala	EC	El Oro	-3.259	-79.959	289
+Machala	mchھala	EC	El Oro	-3.259	-79.959	289
+McKinney		US	Texas	33.198	-96.615	163
+McAllen		US	Texas	26.203	-98.230	140
+McLean		US	Virginia	38.934	-77.177	48
+McMinnville		US	Oregon	45.210	-123.199	34
+Mchinji		MW	Central Region	-13.798	32.880	32
+McCully - Moiliili		US	Hawaii	21.295	-157.831	28
+McHenry		US	Illinois	42.333	-88.267	27
+McDonough		US	Georgia	33.447	-84.147	23
+McKeesport		US	Pennsylvania	40.348	-79.864	19
+McAlester		US	Oklahoma	34.933	-95.770	18
+McKenzie Towne		CA	Alberta	50.913	-113.967	18
+McKinley Park		US	Illinois	41.832	-87.674	16
+McKinleyville		US	California	40.947	-124.101	15
+McFarland		US	California	35.678	-119.229	14
+McMinnville		US	Tennessee	35.683	-85.770	14
+McKenzie Lake		CA	Alberta	50.908	-113.981	13
+McPherson		US	Kansas	38.371	-97.664	13
+McComb		US	Mississippi	31.244	-90.453	13
+Mcleodganj		IN	Himachal Pradesh	32.240	76.325	11
+McMillan		CA	British Columbia	49.045	-122.267	9
+McFarland		US	Wisconsin	43.013	-89.290	8
+McCook		US	Nebraska	40.202	-100.626	8
+McGregor		US	Florida	26.561	-81.915	7
+McDowall		AU	Queensland	-27.383	152.992	7
+McKinnon		AU	Victoria	-37.911	145.038	7
+McKees Rocks		US	Pennsylvania	40.466	-80.066	6
+McMasterville		CA	Quebec	45.550	-73.266	6
+McCordsville		US	Indiana	39.908	-85.923	6
+McRae		US	Georgia	32.068	-82.901	6
+McKenzie		US	Tennessee	36.133	-88.519	5
+McGregor		US	Texas	31.444	-97.409	5
+McKee		CA	British Columbia	49.061	-122.242	5
+McMurray		US	Pennsylvania	40.278	-80.084	5
+McLoud		US	Oklahoma	35.436	-97.091	5
+McGehee		US	Arkansas	33.629	-91.400	4
+McLaren Vale		AU	South Australia	-35.219	138.543	4
+McGregor		ZA	Western Cape	-33.947	19.829	4
+McGuire AFB		US	New Jersey	40.040	-74.582	4
+McElderry Park		US	Maryland	39.297	-76.580	4
+McLaren Park		NZ	Auckland	-36.888	174.610	4
+McMillan		CA	Manitoba	49.872	-97.152	4
+McCauley		CA	Alberta	53.556	-113.483	4
+McKail		AU	Western Australia	-34.985	117.830	3
+McDonald		US	Ohio	41.164	-80.724	3
+McCall		US	Idaho	44.911	-116.099	3
+McSherrystown		US	Pennsylvania	39.807	-77.011	3
+McKernan		CA	Alberta	53.508	-113.517	3
+McLeansboro		US	Illinois	38.093	-88.536	3
+McKownville		US	New York	42.684	-73.848	3
+McGovern		US	Pennsylvania	40.229	-80.216	3
+McKellar		AU	Australian Capital Territory	-35.218	149.077	3
+McCrae		AU	Victoria	-38.350	144.928	3
+McCormick		US	South Carolina	33.913	-82.293	3
+McQueeney		US	Texas	29.592	-98.033	3
+McGraths Hill		AU	New South Wales	-33.616	150.834	3
+McChord Air Force Base		US	Washington	47.134	-122.492	3
+McLeod		CA	Alberta	53.608	-113.433	2
+McMahons Point		AU	New South Wales	-33.845	151.203	2
+McKinley		PH	Central Visayas	10.084	123.259	2
+McLendon-Chisholm		US	Texas	32.842	-96.381	2
+McAdoo		US	Pennsylvania	40.901	-75.991	2
+McDonald		US	Pennsylvania	40.371	-80.235	2
+McColl		US	South Carolina	34.669	-79.545	2
+McCamey		US	Texas	31.136	-102.224	2
+McCracken		AU	South Australia	-35.536	138.631	2
+McAlmont		US	Arkansas	34.808	-92.182	2
+McMechen		US	West Virginia	39.988	-80.731	2
+McConnelsville		US	Ohio	39.649	-81.853	2
+McConnell AFB		US	Kansas	37.630	-97.259	2
+McEwen		US	Tennessee	36.108	-87.633	2
+McAllister		CA	New Brunswick	45.310	-66.020	2
+McQueen		CA	Alberta	53.553	-113.575	2
+McArthur		US	Ohio	39.246	-82.478	2
+McComb		US	Ohio	41.108	-83.793	2
+McCleary		US	Washington	47.053	-123.265	2
+McCrory		US	Arkansas	35.256	-91.200	2
+McMillin		US	Washington	47.140	-122.237	2
+McGregor		CA	Ontario	42.150	-82.967	2
+McLaren Flat		AU	South Australia	-35.217	138.583	1
+McIntosh		US	New Mexico	34.865	-106.052	1
+McLennan		CA	British Columbia	49.163	-123.098	1
+McEwen		CA	New Brunswick	46.145	-64.786	1
+McCord		US	Oklahoma	36.678	-97.040	1
+McNab		CA	Saskatchewan	50.450	-104.661	1
+McAdam		CA	New Brunswick	45.592	-67.307	1
+McConnellstown		US	Pennsylvania	40.453	-78.082	1
+McGill		US	Nevada	39.405	-114.779	1
+McCloud		US	California	41.256	-122.139	1
+McCaysville		US	Georgia	34.986	-84.371	1
+McKinley Heights		US	Ohio	41.184	-80.717	1
+McConnellsburg		US	Pennsylvania	39.933	-77.999	1
+McCullom Lake		US	Illinois	42.368	-88.293	1
+McLeansville		US	North Carolina	36.107	-79.659	1
+McGraw		US	New York	42.596	-76.093	1
+McAlisterville		US	Pennsylvania	40.636	-77.275	1
+McClure		US	Pennsylvania	40.707	-77.314	1
+McConachie Area		CA	Alberta	53.635	-113.430	1
+McBee		US	South Carolina	34.469	-80.256	1
+McLouth		US	Kansas	39.196	-95.208	1
+McGregor		US	Iowa	43.018	-91.183	1
+McMinns Lagoon		AU	Northern Territory	-12.548	131.076	1
+McKinney Acres		US	Texas	32.302	-102.529	1
+McLean		US	Illinois	40.314	-89.170	1
+McCammon		US	Idaho	42.650	-112.193	1
+McLean		US	Texas	35.233	-100.600	1
+McKee		US	Kentucky	37.430	-83.998	1
+McRoberts		US	Kentucky	37.208	-82.672	1
+McClellan Park		US	California	38.662	-121.402	1
+McDonald Chapel		US	Alabama	33.522	-86.934	1
+McKenna		US	Washington	46.935	-122.557	1
+McClure		US	Ohio	41.371	-83.942	1
+McLennan		CA	Alberta	55.700	-116.903	1
+McDade		US	Texas	30.284	-97.238	1
+McRae		US	Arkansas	35.113	-91.822	1
+McLaughlin		US	South Dakota	45.814	-100.810	1
+McAdenville		US	North Carolina	35.259	-81.075	1
+McBain		US	Michigan	44.194	-85.213	1
+McKinlay		AU	Queensland	-21.267	141.300	1
+McIntyre		US	Georgia	32.846	-83.191	1
+McIntosh		US	Minnesota	47.637	-95.886	1
+McElhattan		US	Pennsylvania	41.160	-77.361	1
+McBride		CA	British Columbia	53.300	-120.169	1
+McClellanville		US	South Carolina	33.088	-79.461	1
+McNary		US	Arizona	34.074	-109.857	1
+McCurtain		US	Oklahoma	35.150	-94.971	1
+McConnell		US	West Virginia	37.826	-81.967	1
+McIver's		CA	Newfoundland and Labrador	49.071	-58.122	1
+McKenzie		US	Alabama	31.542	-86.715	1
+McCoole		US	Maryland	39.446	-78.972	1
+McLeans Ridges		AU	New South Wales	-28.800	153.383	1
+McClusky		US	North Dakota	47.486	-100.443	0
+McIntosh		US	South Dakota	45.921	-101.350	0

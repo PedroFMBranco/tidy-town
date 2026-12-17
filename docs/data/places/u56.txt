@@ -1,0 +1,68 @@
+Jiading	嘉定	CN	Shanghai	31.386	121.245	1886
+Jiading	嘉定镇	CN	Shanghai	31.386	121.245	1886
+Jiading	嘉定镇街道	CN	Shanghai	31.386	121.245	1886
+Jiaxing	嘉兴	CN	Zhejiang	30.752	120.750	1180
+Jiaxing	嘉兴市	CN	Zhejiang	30.752	120.750	1180
+Jiaxing	嘉興	CN	Zhejiang	30.752	120.750	1180
+Jiaxing	嘉興市	CN	Zhejiang	30.752	120.750	1180
+Siping	四平	CN	Jilin	43.161	124.378	628
+Siping	四平市	CN	Jilin	43.161	124.378	628
+Siping	四平街	CN	Jilin	43.161	124.378	628
+Tuxtla	图斯特拉古铁雷斯	MX	Chiapas	16.754	-93.116	604
+Tucson	图森	US	Arizona	32.222	-110.926	543
+Qionghai	嘉积	CN	Hainan	19.242	110.464	528
+Guyuan	固原	CN	Ningxia	36.007	106.281	412
+Guyuan	固原市	CN	Ningxia	36.007	106.281	412
+Toamasina	图阿马西纳	MG	Atsinanana	-18.149	49.402	345
+Yokkaichi	四日	JP	Mie	34.967	136.617	305
+Yokkaichi	四日市市	JP	Mie	34.967	136.617	305
+Imperatriz	因佩拉特里斯	BR	Maranhão	-5.526	-47.492	273
+Chiayi City	嘉義市	TW	Taiwan	23.479	120.449	263
+Indaiatuba	因达亚图巴	BR	São Paulo	-23.088	-47.212	256
+Gaborone	嘉柏隆里	BW	Gaborone	-24.655	25.909	246
+Gaborone	嘉波隆里	BW	Gaborone	-24.655	25.909	246
+Jiayuguan	嘉峪关市	CN	Gansu	39.811	98.286	232
+Jiayuguan	嘉峪関市	CN	Gansu	39.811	98.286	232
+Jiayuguan	嘉峪關市	CN	Gansu	39.811	98.286	232
+Tuluá	图卢阿	CO	Valle del Cauca Department	4.085	-76.195	222
+Turku	图尔库	FI	Southwest Finland	60.451	22.269	207
+Huixing	回兴	CN	Chongqing	29.684	106.615	187
+Huixing	回兴街道	CN	Chongqing	29.684	106.615	187
+Qianjiang	园林	CN	Hubei	30.421	112.892	179
+Qianjiang	园林街道	CN	Hubei	30.421	112.892	179
+Touggourt	图古尔特	DZ	Touggourt	33.111	6.070	143
+Tuzla	图兹拉	BA	Federation of B&H	44.538	18.667	142
+Toowoomba	图文巴	AU	Queensland	-27.561	151.954	142
+Tours	图尔	FR	Centre-Val de Loire	47.395	0.704	142
+Tobruk	图卜鲁格	LY	Al Butnan	32.090	23.954	141
+Tumxuk	图木舒克	CN	Xinjiang	39.870	79.061	136
+Tumxuk	图木舒克市	CN	Xinjiang	39.870	79.061	136
+Innsbruck	因斯孛鲁克	AT	Tyrol	47.263	11.395	132
+Innsbruck	因斯布鲁克	AT	Tyrol	47.263	11.395	132
+Kokubunji	国分寺	JP	Tokyo	35.702	139.476	129
+Kokubunji	国分寺市	JP	Tokyo	35.702	139.476	129
+Tubarão	图巴朗	BR	Santa Catarina	-28.467	-49.007	117
+Tourcoing	图尔宽	FR	Hauts-de-France	50.724	3.161	99
+Yotsukaidō	四街道	JP	Chiba	35.650	140.167	95
+Yotsukaidō	四街道市	JP	Chiba	35.650	140.167	95
+Tübingen	图宾根	DE	Baden-Wurttemberg	48.523	9.052	92
+Shikokuchūō	四国中央	JP	Ehime	33.975	133.549	83
+Goodyear	嘉年	US	Arizona	33.435	-112.358	79
+Tumen	图们	CN	Jilin	42.966	129.842	79
+Kunitachi	国立	JP	Tokyo	35.683	139.438	77
+Jaora	嘉奥拉	IN	Madhya Pradesh	23.638	75.127	75
+Jaora	嘉奧拉	IN	Madhya Pradesh	23.638	75.127	75
+Yotsuya	四ツ谷	JP	Tokyo	35.690	139.716	75
+Yotsuya	四谷	JP	Tokyo	35.690	139.716	75
+Tournai	图尔奈	BE	Wallonia	50.607	3.389	70
+Tupã	图庞	BR	São Paulo	-21.935	-50.514	66
+Tulare	图莱里	US	California	36.208	-119.347	62
+Tuanbao	团堡	CN	Hubei	30.337	109.135	60
+Tuanbao	团堡镇	CN	Hubei	30.337	109.135	60
+Invercargill	因弗卡吉尔	NZ	Southland	-46.400	168.350	58
+Kokubu-matsuki	国分	JP	Kagoshima	31.733	130.767	58
+Kokubu-matsuki	国分松木	JP	Kagoshima	31.733	130.767	58
+Shijōnawate	四条畷	JP	Osaka	34.733	135.683	55
+Shijōnawate	四條畷	JP	Osaka	34.733	135.683	55
+Yokkaichi	四日市	JP	Oita	33.535	131.328	53
+Tulun	图伦	RU	Irkutsk Oblast	54.568	100.577	51

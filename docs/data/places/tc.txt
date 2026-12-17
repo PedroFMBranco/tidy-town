@@ -1,0 +1,64 @@
+Tianjin	Tchien-tin	CN	Tianjin	39.142	117.177	13866
+Taipei	Tchaj-pej	TW	Taiwan	25.053	121.526	7872
+Taiyuan	Tchaj-juean	CN	Shanxi	37.869	112.560	5305
+Taiyuan	Tchaj-jüan	CN	Shanxi	37.869	112.560	5305
+Tangshan	Tchang-san	CN	Hebei	39.644	118.183	3372
+Taichung	Tchaj-cung	TW	Taiwan	24.147	120.684	2850
+Tainan	Tchaj-nan	TW	Taiwan	22.993	120.205	1857
+Taizhou	Tchaj-cou	CN	Jiangsu	32.491	119.908	1607
+Taizhou	Tchaj-cou	CN	Zhejiang	28.663	121.433	1486
+Chelyabinsk	Tcheliabinsk	RU	Chelyabinsk	55.161	61.429	1202
+Chelyabinsk	Tchelyabinsk	RU	Chelyabinsk	55.161	61.429	1202
+Chizhou	Tche Tcheou	CN	Anhui	30.661	117.478	615
+Québec	Tchubec	CA	Quebec	46.812	-71.215	532
+Tonghua	Tchung-chua	CN	Jilin	41.720	125.926	510
+Cheboksary	Tcheboksary	RU	Chuvash Republic	56.132	47.246	492
+Chita	Tchita	RU	Zabaykalskiy (Transbaikal) Kray	52.043	113.492	349
+Cherepovets	Tcherepovets	RU	Vologda Oblast	59.133	37.900	316
+Katowice	tcadrkatovitse	PL	Silesia	50.260	19.022	287
+Chernihiv	Tchernihiv	UA	Chernihiv Oblast	51.505	31.287	283
+Cherkasy	Tcherkassi	UA	Cherkasy	49.445	32.057	270
+Cherkasy	Tcherkassy	UA	Cherkasy	49.445	32.057	270
+Chernivtsi	Tchernivtsi	UA	Chernivtsi	48.290	25.932	264
+Tongchuanshi	Tchung-cchuan	CN	Shaanxi	35.075	109.085	224
+Charleroi	Tchalerwe	BE	Wallonia	50.411	4.444	200
+Chirchiq	Tchirtchik	UZ	Tashkent Region	41.469	69.582	163
+Tacheng	Tchougoutchak	CN	Xinjiang	46.745	82.958	161
+Tacheng	Tchuruchak	CN	Xinjiang	46.745	82.958	161
+Cherkessk	Tcherkessk	RU	Karachayevo-Cherkesiya Republic	44.224	42.046	122
+Taitung	Tchaj-tung	TW	Taiwan	22.760	121.145	103
+Dschang	Tchang	CM	West	5.444	10.053	100
+Chekhov	Tchekhov	RU	Moscow Oblast	55.146	37.462	76
+Chapayevsk	Tchapaievsk	RU	Samara Oblast	52.977	49.709	70
+Quimper	Tchimper	FR	Brittany	47.996	-4.098	64
+Tczew		PL	Pomerania	54.092	18.778	60
+Tczew	Tceva	PL	Pomerania	54.092	18.778	60
+Tczew	Tcevas	PL	Pomerania	54.092	18.778	60
+Tczew	Tchev	PL	Pomerania	54.092	18.778	60
+Chaiyaphum	Tchaiapoum	TH	Chaiyaphum	15.810	102.029	58
+Charikar	Tcharikar	AF	Parwan	35.014	69.171	54
+Chusovoy	Tchoussovoi	RU	Perm Krai	58.289	57.813	50
+Chusovoy	Tchussovoi	RU	Perm Krai	58.289	57.813	50
+Tchaourou		BJ	Borgou	8.886	2.598	44
+Tchibanga		GA	Nyanga	-2.933	10.982	36
+Tchéboa		CM	North	9.029	13.185	35
+Tchamba		TG	Centrale	9.033	1.417	26
+Tcholliré		CM	North	8.402	14.170	23
+Tchin Tabaradèn		NE	Tahoua Region	15.897	5.798	21
+Tchirozérine		NE	Agadez	17.221	7.761	13
+Tchétaly		CI	Bas-Sassandra District	6.179	-7.071	12
+Tchébloguhé		CI	Sassandra-Marahoue	6.690	-6.487	3
+Tchinkoula		CI	Montagnes	6.122	-7.489	3
+Tchintchébé		CI	Comoé District	5.311	-3.557	2
+Tchédjélet		CI	Goh-Djiboua	6.131	-6.041	2
+Tchula		US	Mississippi	33.183	-90.223	2
+Tchigouéla		CI	Denguélé District	9.142	-7.690	2
+Tchimou-Assékro		CI	Vallée du Bandama District	7.841	-5.062	1
+Tchikapika		CG	Cuvette	-1.264	16.180	1
+Tchamatché		CI	Bas-Sassandra District	5.284	-6.060	1
+Tchassanankaha		CI	Savanes District	9.598	-5.251	1
+Tchimokro		CI	Lacs District	7.326	-3.608	1
+Tczów		PL	Mazovia	51.326	21.447	1
+Tchiolélévogo		CI	Savanes District	9.490	-5.829	1
+Tchicuaqueia		AO	Huíla	-14.616	14.302	0
+Tchimporo-Yonde		AO	Cunene	-16.321	16.696	0

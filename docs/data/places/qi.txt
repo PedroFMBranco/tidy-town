@@ -1,0 +1,706 @@
+Qingdao		CN	Shandong	36.065	120.380	7172
+Qingdao	Qingdao Shi	CN	Shandong	36.065	120.380	7172
+Qingdao	qing dao	CN	Shandong	36.065	120.380	7172
+Qingdao	qing dao shi	CN	Shandong	36.065	120.380	7172
+Chennai	qing nai	IN	Tamil Nadu	13.088	80.278	4681
+Huai'an	Qingjiang	CN	Jiangsu	33.589	119.019	4556
+Qingyang		CN	Gansu	35.710	107.645	2125
+Qingyang	qing yang	CN	Gansu	35.710	107.645	2125
+Qingyang	qing yang shi	CN	Gansu	35.710	107.645	2125
+Qingyuan		CN	Guangdong	23.700	113.033	1738
+Qingyuan	Qingcheng	CN	Guangdong	23.700	113.033	1738
+Qingyuan	qing yuan	CN	Guangdong	23.700	113.033	1738
+Qingyuan	qing yuan shi	CN	Guangdong	23.700	113.033	1738
+Cần Thơ	qin ju shi	VN	Can Tho City	10.037	105.788	1507
+Jinjiang	Qingyang	CN	Fujian	24.820	118.574	1416
+Jinjiang	Qingyang Zhen	CN	Fujian	24.820	118.574	1416
+Jinjiang	qing yang	CN	Fujian	24.820	118.574	1416
+Jinjiang	qing yang zhen	CN	Fujian	24.820	118.574	1416
+Qinzhou		CN	Guangxi	21.982	108.651	1296
+Qinzhou	qin zhou	CN	Guangxi	21.982	108.651	1296
+Qinzhou	qin zhou shi	CN	Guangxi	21.982	108.651	1296
+Qingpu		CN	Shanghai	31.154	121.114	1271
+Qingpu	qing pu	CN	Shanghai	31.154	121.114	1271
+Shymkent	qi mu ken te	KZ	Shymkent	42.310	69.600	1200
+Jos	qiao si	NG	Plateau State	9.928	8.892	1040
+Chiba	qian ye	JP	Chiba	35.600	140.117	980
+Chiba	qian ye shi	JP	Chiba	35.600	140.117	980
+Chihuahua	qi wa wa shi	MX	Chihuahua	28.635	-106.089	926
+Qiqihar		CN	Heilongjiang	47.339	123.962	882
+Qiqihar	Qiqiha'er	CN	Heilongjiang	47.339	123.962	882
+Qiqihar	Qiqiha'er Shi	CN	Heilongjiang	47.339	123.962	882
+Qiqihar	Qiqihaer	CN	Heilongjiang	47.339	123.962	882
+Qiqihar	Qiqihar Shi	CN	Heilongjiang	47.339	123.962	882
+Qiqihar	Qiqihar-chhi	CN	Heilongjiang	47.339	123.962	882
+Qiqihar	qi qi ha er	CN	Heilongjiang	47.339	123.962	882
+Qiqihar	qi qi ha er shi	CN	Heilongjiang	47.339	123.962	882
+Cheongju-si	qing zhou shi	KR	North Chungcheong	36.637	127.490	852
+Thanh Hóa	qing hua shi	VN	Thanh Hóa Province	19.800	105.767	850
+Tyumen	qiu ming	RU	Tyumen Oblast	57.152	65.527	768
+Qinhuangdao		CN	Hebei	39.941	119.589	760
+Qinhuangdao	qin huang dao	CN	Hebei	39.941	119.589	760
+Qinhuangdao	qin huang dao shi	CN	Hebei	39.941	119.589	760
+Qingshan		CN	Inner Mongolia	40.663	109.882	719
+Qingshan	Qingshan Qu	CN	Inner Mongolia	40.663	109.882	719
+Tshikapa	qi ka pa	CD	Kasai	-6.416	20.800	635
+Kermanshah	Qirmisin	IR	Kermanshah Province	34.314	47.065	621
+Chiclayo	qi ke la yue	PE	Lambayeque	-6.770	-79.855	609
+Shekhupura	Qila Sheikhupura	PK	Punjab	31.713	73.986	591
+Qionghai		CN	Hainan	19.242	110.464	528
+Qionghai	Qionghai Shi	CN	Hainan	19.242	110.464	528
+Qionghai	qiong hai	CN	Hainan	19.242	110.464	528
+Qionghai	qiong hai shi	CN	Hainan	19.242	110.464	528
+Cheboksary	qie bo ke sa lei	RU	Chuvash Republic	56.132	47.246	492
+Gifu	qi fu	JP	Gifu	35.423	136.760	403
+Gifu	qi fu shi	JP	Gifu	35.423	136.760	403
+Kyzylorda	Qizilo'rda	KZ	Kyzylorda	44.853	65.509	355
+Kyzylorda	Qizilorda	KZ	Kyzylorda	44.853	65.509	355
+Kyzylorda	Qiziloʻrda	KZ	Kyzylorda	44.853	65.509	355
+Qitaihe		CN	Heilongjiang	45.768	130.995	345
+Qitaihe	qi tai he	CN	Heilongjiang	45.768	130.995	345
+Qitaihe	qi tai he shi	CN	Heilongjiang	45.768	130.995	345
+Maebashi	qian qiao	JP	Gunma	36.400	139.083	332
+Maebashi	qian qiao shi	JP	Gunma	36.400	139.083	332
+Chānda	qian de la bu er	IN	Maharashtra	19.951	79.295	328
+Chipata	qi pa ta	ZM	Eastern Province	-13.633	32.650	327
+Chongjin	qing jin shi	KP	North Hamgyong	41.796	129.776	327
+Chimbote	qin bo te	PE	Ancash	-9.075	-78.594	317
+Cherepovets	qie lie bo wei ci	RU	Vologda Oblast	59.133	37.900	316
+Akita	qiu tian	JP	Akita	39.717	140.117	308
+Akita	qiu tian shi	JP	Akita	39.717	140.117	308
+Aomori	qing sen	JP	Aomori	40.817	140.733	298
+Aomori	qing sen shi	JP	Aomori	40.817	140.733	298
+Cholula	qiao lu la	MX	Puebla	19.064	-98.304	293
+Qibao		CN	Shanghai	31.153	121.357	283
+Qibao	qi bao	CN	Shanghai	31.153	121.357	283
+Chernihiv	qie er ni ge fu	UA	Chernihiv Oblast	51.505	31.287	283
+Cherkasy	qie er ka se	UA	Cherkasy	49.445	32.057	270
+Çorum	qiao lu mu	TR	Çorum	40.549	34.953	270
+Gyeongsan-si	qing shan shi	KR	Gyeongsangbuk-do	35.823	128.738	267
+Chula Vista	qiu la wei si ta	US	California	32.640	-117.084	266
+Chernivtsi	qie er nuo fu ce	UA	Chernivtsi	48.290	25.932	264
+Quilmes	qilamesa	AR	Buenos Aires	-34.721	-58.255	262
+Chandler	qian de lei	US	Arizona	33.306	-111.841	261
+Chingola	qin ge la	ZM	Copperbelt	-12.529	27.884	257
+Qina		EG	Qena	26.164	32.727	253
+Częstochowa	qin si tuo huo wa	PL	Silesia	50.796	19.124	248
+Gyeongju	qing zhou	KR	Gyeongsangbuk-do	35.843	129.212	245
+Gyeongju	qing zhou shi	KR	Gyeongsangbuk-do	35.843	129.212	245
+Neyagawa	qin wu chuan	JP	Osaka	34.766	135.628	239
+Neyagawa	qin wu chuan shi	JP	Osaka	34.766	135.628	239
+Qingzhou		CN	Shandong	36.697	118.480	236
+Chesapeake	qie sa pi ke	US	Virginia	36.819	-76.275	235
+Georgetown	qiao zhi dui	GY	Demerara-Mahaica	6.804	-58.155	235
+Georgetown	qiao zhi dun	GY	Demerara-Mahaica	6.804	-58.155	235
+Gunan	Qijiang	CN	Chongqing	29.023	106.648	208
+Gunan	Qijiang Xian	CN	Chongqing	29.023	106.648	208
+Gunan	qi jiang xian	CN	Chongqing	29.023	106.648	208
+Çorlu	qiao er lu	TR	Tekirdağ	41.161	27.801	203
+Chāpra	qia pu la	IN	Bihar	25.780	84.747	202
+Petropavl	Qizilzhar	KZ	North Kazakhstan	54.873	69.151	201
+George	qiao zhi	ZA	Western Cape	-33.963	22.462	189
+Kırıkkale	Qirixqele	TR	Kırıkkale	39.845	33.506	187
+Kırıkkale	Qirqqalʼa	TR	Kırıkkale	39.845	33.506	187
+Tsing Yi Town	qing yi	HK	Kwai Tsing District	22.350	114.100	182
+Qianjiang		CN	Hubei	30.421	112.892	179
+Jaunpur	qiao en pu er	IN	Uttar Pradesh	25.754	82.687	170
+Chetumal	qie tu ma er	MX	Quintana Roo	18.520	-88.304	169
+Hadano	qin ye	JP	Kanagawa	35.371	139.224	164
+Hadano	qin ye shi	JP	Kanagawa	35.371	139.224	164
+Chirchiq	qi er qi ke	UZ	Tashkent Region	41.469	69.582	163
+Chittoor	qi te tuo ao er	IN	Andhra Pradesh	13.211	79.096	161
+George Town	qiao zhi shi	MY	Penang	5.411	100.335	158
+Yizhou	Qingyuan	CN	Guangxi	24.500	108.667	156
+Kırşehir	Qirseher	TR	Kırşehir	39.146	34.164	151
+Melitopol	Qiz Yar	UA	Zaporizhzhia	46.847	35.382	149
+Qianjiang		CN	Chongqing	29.533	108.775	144
+Qianjiang	qian jiang qu	CN	Chongqing	29.533	108.775	144
+Çanakkale	qia na ka lai	TR	Canakkale	40.156	26.413	144
+Çanakkale	qia na ka lai sheng	TR	Canakkale	40.156	26.413	144
+Chhatarpur	qie de er bu er	IN	Madhya Pradesh	24.918	79.589	142
+Chas	qia si	IN	Jharkhand	23.636	86.167	142
+Xiayang	Qingpu Qu	CN	Shanghai	31.150	121.116	137
+Xiayang	qing pu qu	CN	Shanghai	31.150	121.116	137
+Ōme	qing mei	JP	Tokyo	35.784	139.243	134
+Ōme	qing mei shi	JP	Tokyo	35.784	139.243	134
+Thousand Oaks	qian xiang shi	US	California	34.171	-118.838	129
+Chiang Mai	qing mai	TH	Chiang Mai	18.790	98.985	127
+Chico	qi ke	US	California	39.728	-121.837	121
+Cheltenham	qie er teng na mu	GB	England	51.900	-2.080	119
+Kyzyl	Qizil	RU	Republic of Tyva	51.711	94.438	117
+Qiaotou		CN	Qinghai	36.935	101.674	115
+Qiaotou	qiao tou	CN	Qinghai	36.935	101.674	115
+Khenchela	qinithela	DZ	Khenchela	35.436	7.143	114
+Chelmsford	qie er mu si fu de	GB	England	51.736	0.470	112
+Qingnian		CN	Shandong	36.841	115.711	110
+Qingnian	qing nian	CN	Shandong	36.841	115.711	110
+Jizan	Qizan	SA	Jazan Region	16.889	42.551	105
+Jishou	Qianzhou	CN	Hunan	28.319	109.733	102
+Qincheng		CN	Jiangxi	27.213	116.530	100
+Qincheng	Qincheng Zhen	CN	Jiangxi	27.213	116.530	100
+Qincheng	qin cheng	CN	Jiangxi	27.213	116.530	100
+Qincheng	qin cheng zhen	CN	Jiangxi	27.213	116.530	100
+Chitose	qian sui	JP	Hokkaido	42.819	141.652	98
+Chitose	qian sui shi	JP	Hokkaido	42.819	141.652	98
+Xingguo	Qin'an	CN	Gansu	34.859	105.669	95
+Xingguo	Qin'an Xian	CN	Gansu	34.859	105.669	95
+Chinhoyi	qi nuo yi	ZW	Mashonaland West	-17.367	30.200	91
+Chester	qie si te	GB	England	53.191	-2.892	91
+Qiongshan		CN	Hainan	20.009	110.354	88
+Qiongshan	Qiongshan Qu	CN	Hainan	20.009	110.354	88
+Qiongshan	Qiongzhou	CN	Hainan	20.009	110.354	88
+Qiongshan	qiong shan	CN	Hainan	20.009	110.354	88
+Qiongshan	qiong shan qu	CN	Hainan	20.009	110.354	88
+Chino	qi nuo	US	California	34.012	-117.689	86
+Chiguayante	qi gua yang te	CL	Biobio	-36.926	-73.028	85
+Al-Manākh	Qism Al-Manakh	EG	Port Said	31.268	32.285	85
+Qiaoguan		CN	Shandong	36.564	118.884	82
+Zhuangyuan	Qixia	CN	Shandong	37.306	120.827	79
+Zhuangyuan	Qixia Shi	CN	Shandong	37.306	120.827	79
+Zhuangyuan	qi xia shi	CN	Shandong	37.306	120.827	79
+Prince George	qiao zhi wang zi cheng	CA	British Columbia	53.917	-122.753	79
+Chiang Rai	qing lai	TH	Chiang Rai	19.909	99.832	79
+Qinggang		CN	Chongqing	29.468	106.236	79
+Qinggang	Qinggang Jiedao	CN	Chongqing	29.468	106.236	79
+Qinggang	qing gang	CN	Chongqing	29.468	106.236	79
+Qinggang	qing gang jie dao	CN	Chongqing	29.468	106.236	79
+Akihabara	qiu ye yuan	JP	Tokyo	35.698	139.773	77
+Qiuji		CN	Jiangsu	33.800	118.000	76
+Kiyose	qing lai	JP	Tokyo	35.780	139.530	76
+Qingquan		CN	Hubei	30.451	115.256	76
+Qingquan	Qingshui Zhen	CN	Hubei	30.451	115.256	76
+Qingquan	qing quan	CN	Hubei	30.451	115.256	76
+Qingquan	qing quan zhen	CN	Hubei	30.451	115.256	76
+Sankt Gallen	qidusi galeni	CH	Saint Gallen	47.424	9.375	76
+Chekhov	qi he fu	RU	Moscow Oblast	55.146	37.462	76
+Huilong	Qidong	CN	Jiangsu	31.811	121.655	75
+Huilong	Qidong Shi	CN	Jiangsu	31.811	121.655	75
+Huilong	qi dong	CN	Jiangsu	31.811	121.655	75
+Huilong	qi dong shi	CN	Jiangsu	31.811	121.655	75
+Jonesboro	qiong si bo lei	US	Arkansas	35.842	-90.704	74
+Chopda	qiao pu da	IN	Maharashtra	21.246	75.299	73
+Kiryat Gat	Qiryat Gat	IL	Southern District	31.610	34.764	72
+Maebaru-chūō	qian yuan zhong yang	JP	Fukuoka	33.559	130.201	70
+Chapayevsk	qia pa ye fu si ke	RU	Samara Oblast	52.977	49.709	70
+Gion	qi yuan	JP	Hiroshima	34.433	132.467	69
+Sabae	qing jiang shi	JP	Fukui	35.946	136.185	68
+Eau Claire	qing shui shi	US	Wisconsin	44.811	-91.498	68
+Caohe	Qichun	CN	Hubei	30.230	115.433	67
+Kiyosu	qing xu	JP	Aichi	35.217	136.833	67
+Kiyosu	qing xu shi	JP	Aichi	35.217	136.833	67
+Chiyoda	qian dai tian qu	JP	Tokyo	35.684	139.751	67
+Wuxi	Qiyang	CN	Hunan	26.584	111.859	66
+Qipan		CN	Jiangsu	34.245	118.221	66
+Qipan	Qipancun	CN	Jiangsu	34.245	118.221	66
+Qipan	qi pan cun	CN	Jiangsu	34.245	118.221	66
+Qionghu		CN	Hunan	28.841	112.355	66
+Qionghu	qiong hu	CN	Hunan	28.841	112.355	66
+Qiantang		CN	Chongqing	30.184	106.317	66
+Qiantang	Qiantang Zhen	CN	Chongqing	30.184	106.317	66
+Qiantang	qian tang	CN	Chongqing	30.184	106.317	66
+Qiantang	qian tang zhen	CN	Chongqing	30.184	106.317	66
+Chengalpattu	qin ge a er pa tu	IN	Tamil Nadu	12.692	79.977	66
+Qingyang		CN	Shandong	37.496	121.258	66
+Qingyang	Qingyang Jiedao	CN	Shandong	37.496	121.258	66
+Qingyang	qing yang	CN	Shandong	37.496	121.258	66
+Qingyang	qing yang jie dao	CN	Shandong	37.496	121.258	66
+Chivilcoy	qi wei er ke yi	AR	Buenos Aires	-34.897	-60.019	66
+Qinggang		CN	Heilongjiang	46.698	126.092	64
+Qinggang	Qinggang Xian	CN	Heilongjiang	46.698	126.092	64
+Qinggang	Qinggang Zhen	CN	Heilongjiang	46.698	126.092	64
+Qinggang	qing gang	CN	Heilongjiang	46.698	126.092	64
+Qinggang	qing gang xian	CN	Heilongjiang	46.698	126.092	64
+Qinggang	qing gang zhen	CN	Heilongjiang	46.698	126.092	64
+Chinnachowk	qin na qiao wo ke	IN	Andhra Pradesh	14.475	78.835	64
+Qingshuping		CN	Hunan	27.381	112.021	63
+Qiryat Ata		IL	Haifa	32.811	35.113	63
+Qiryat Ata	Qiryat Atta	IL	Haifa	32.811	35.113	63
+Asakusa	qian cao	JP	Tokyo	35.717	139.796	62
+Asakusa	qian cao qu	JP	Tokyo	35.717	139.796	62
+Kesennuma	qi xian zhao	JP	Miyagi	38.901	141.577	61
+Hashimoto	qiao ben	JP	Wakayama	34.317	135.617	61
+Hashimoto	qiao ben shi	JP	Wakayama	34.317	135.617	61
+Chelsea	qie er xi	GB	England	51.488	-0.169	60
+Chikuma	qian qu	JP	Nagano	36.527	138.089	59
+Chikuma	qian qu shi	JP	Nagano	36.527	138.089	59
+Hongqiao	Qidong	CN	Hunan	26.768	112.108	58
+Kırklareli	Qirxlareli	TR	Kırklareli	41.735	27.225	58
+Chicopee	qi ke pi	US	Massachusetts	42.149	-72.608	57
+Qingfu		CN	Sichuan	28.437	104.516	57
+Qingfu	qing fu	CN	Sichuan	28.437	104.516	57
+Chakradharpur	qia ke la da er pu er	IN	Jharkhand	22.676	85.629	57
+Qinnan		CN	Jiangsu	33.253	119.913	56
+Qinnan	Qinnancang	CN	Jiangsu	33.253	119.913	56
+Yongqing	Qingshui	CN	Gansu	34.748	106.127	56
+Yongqing	Qingshui Xian	CN	Gansu	34.748	106.127	56
+Yongqing	qing shui xian	CN	Gansu	34.748	106.127	56
+Linqiong	Qionglai	CN	Sichuan	30.416	103.461	56
+Qishan		CN	Anhui	29.844	117.719	56
+Qishan	Qimen	CN	Anhui	29.844	117.719	56
+Qishan	Qishan Zhen	CN	Anhui	29.844	117.719	56
+Qishan	qi shan	CN	Anhui	29.844	117.719	56
+Anjiang	Qianyang	CN	Hunan	27.319	110.103	55
+Challakere	qia er la kai lei	IN	Karnataka	14.318	76.652	55
+Charikar	qia li ka er	AF	Parwan	35.014	69.171	54
+Qingxichang		CN	Chongqing	28.404	108.904	54
+Qingxichang	Qingxichang Zhen	CN	Chongqing	28.404	108.904	54
+Qingxichang	qing xi chang	CN	Chongqing	28.404	108.904	54
+Qingxichang	qing xi chang zhen	CN	Chongqing	28.404	108.904	54
+Joplin	qiao pu lin	US	Missouri	37.084	-94.513	52
+Qishan		CN	Jiangsu	34.633	116.800	52
+Qiryat Motsqin		IL	Haifa	32.837	35.078	51
+Qiryat Motsqin	Qiryat Motskin	IL	Haifa	32.837	35.078	51
+Qiryat Motsqin	Qiryat Motzkin	IL	Haifa	32.837	35.078	51
+Qiryat Motsqin	Qiryat Mozqin	IL	Haifa	32.837	35.078	51
+Nanao	qi wei	JP	Ishikawa	37.048	136.968	50
+Nanao	qi wei shi	JP	Ishikawa	37.048	136.968	50
+Chusovoy	qiu suo wo yi	RU	Perm Krai	58.289	57.813	50
+Qing’an		CN	Jiangsu	33.969	117.881	48
+Qillīn		EG	Kafr el-Sheikh	31.047	30.855	48
+Qianliu		CN	Yunnan	22.900	100.200	48
+Qiryat Bialik		IL	Haifa	32.828	35.086	47
+Qisha		CN	Guangxi	21.575	108.479	45
+Qingshanquan		CN	Jiangsu	34.416	117.363	44
+Qiryat Yam		IL	Haifa	32.850	35.070	42
+Qina		CN	Yunnan	26.309	100.625	37
+Qīāmdasht		IR	Tehran	35.524	51.651	36
+Qīdar		IR	Zanjan	36.115	48.591	35
+Qingxi		CN	Chongqing	29.797	107.458	29
+Qingshizui		CN	Qinghai	37.467	101.433	29
+Qiryat Mal’akhi		IL	Southern District	31.729	34.746	28
+Qibray		UZ	Tashkent Region	41.390	69.465	28
+Qinglian		CN	Chongqing	31.191	109.237	27
+Qilian		CN	Qinghai	38.181	100.240	26
+Qiryat HaYovel		IL	Jerusalem	31.767	35.167	25
+Qiryat Shmona		IL	Northern District	33.212	35.570	24
+Qifţ		EG	Qena	25.998	32.818	24
+Qīr Moāv		JO	Ma’an	31.182	35.700	23
+Qingnian		CN	Chongqing	28.865	106.838	22
+Qiaotou		CN	Gansu	33.108	104.812	21
+Qitang		CN	Chongqing	29.779	106.285	21
+Qingping		CN	Chongqing	29.977	106.521	21
+Qīr		IR	Fars	28.483	53.035	20
+Qingfeng		CN	Chongqing	29.339	105.827	20
+Qiryat Tiv‘on		IL	Haifa	32.712	35.125	19
+Qiemo		CN	Xinjiang	38.134	85.530	19
+Qianhu		CN	Gansu	34.805	105.578	19
+Qingyang		CN	Chongqing	29.527	107.201	16
+Qinglong		CN	Chongqing	30.780	109.256	15
+Qingshui		CN	Yunnan	24.939	98.460	15
+Qishan		CN	Gansu	34.233	105.395	15
+Qianhai Bay Area		CN	Guangdong	22.536	113.887	14
+Qingsheng		CN	Chongqing	29.318	105.511	14
+Qinting		CN	Gansu	34.733	106.354	13
+Qia'erbage		CN	Xinjiang	38.342	77.305	13
+Qiaotou		CN	Gansu	34.139	105.032	13
+Qiziltepa		UZ	Navoiy Region	40.033	64.850	12
+Qibah		SA	Al-Qassim Region	27.403	44.328	12
+Qiryat ‘Eqron		IL	Central District	31.861	34.823	11
+Qiushan		CN	Gansu	34.355	104.898	10
+Qingjiang		CN	Chongqing	29.283	105.473	10
+Qinglong		CN	Chongqing	30.167	107.785	9
+Qiancheng		CN	Hunan	27.185	109.765	9
+Qingliu		CN	Chongqing	29.591	105.327	9
+Qinglong		CN	Chongqing	29.778	106.137	9
+Qiaozi		CN	Chongqing	29.412	108.391	9
+Qiryat Ye‘arim		IL	Jerusalem	31.803	35.102	8
+Qixing		CN	Chongqing	30.680	107.482	8
+Qidu		CN	Fujian	26.765	119.547	8
+Qiaotou		CN	Chongqing	30.109	108.258	8
+Qingguang		CN	Tianjin	39.199	117.033	7
+Qingyuan		CN	Chongqing	28.950	107.357	7
+Qīrah		LY	Wadi ash Shati'	27.586	14.354	7
+Qilong		CN	Chongqing	29.355	107.221	6
+Qiaotou Community		CN	Guangdong	22.687	113.805	6
+Qihama		CN	Gansu	33.381	101.986	6
+Qingquan		CN	Chongqing	28.799	108.386	5
+Qiongkulecun		CN	Xinjiang	38.093	85.538	5
+Qibyah		PS	West Bank	31.977	35.010	5
+Qirnādah		LY	Al Jabal al Akhdar	32.732	21.904	4
+Qiandengyingcun		CN	Shandong	36.139	120.574	4
+Qizilcha		UZ	Navoiy Region	40.711	66.137	3
+Qiagai		CN	Gansu	34.845	103.459	3
+Qiaojiang		CN	Hunan	27.937	110.676	3
+Qibu		CN	Fujian	26.508	119.545	3
+Qinglang		CN	Guizhou	27.125	108.733	3
+Qiaogu		CN	Tianjin	39.312	117.725	3
+Qigang		CN	Guangdong	22.640	113.826	2
+Qingshancun		CN	Shandong	36.154	120.683	2
+Qingxi		CN	Hunan	26.431	110.355	2
+Qidron		IL	Central District	31.814	34.797	2
+Qimeng		CN	Guizhou	26.485	108.999	1
+Qilong		CN	Guangdong	22.601	113.896	1
+Qīrah		PS	West Bank	32.122	35.172	1
+Qingjiangqiao		CN	Hunan	26.604	110.985	1
+Qilā‘ Zaytā		PS	West Bank	31.553	35.121	1
+Qingtuozi		CN	Tianjin	39.123	117.748	1
+Qi Xian		CN	Henan	34.555	114.770	0
+Qiakeri		CN	Qinghai	35.042	101.472	0
+Qiancang		CN	Zhejiang	28.802	120.088	0
+Qianchang		CN	Hubei	30.840	113.094	0
+Qianchuan		CN	Zhejiang	30.091	119.390	0
+Qiandeng		CN	Jiangsu	31.267	120.997	0
+Qiandian		CN	Liaoning	41.895	124.002	0
+Qiandong		CN	Guangdong	23.678	116.906	0
+Qiandong		CN	Shaanxi	34.521	108.638	0
+Qianfang		CN	Jiangxi	28.524	116.234	0
+Qianfeng		CN	Heilongjiang	47.778	126.246	0
+Qianfeng		CN	Shanxi	37.849	112.521	0
+Qianfeng		CN	Sichuan	30.500	106.888	0
+Qianfoling		CN	Shanxi	39.535	113.825	0
+Qiangbai		CN	Shaanxi	34.747	109.810	0
+Qiangdui		CN	Tibet	29.088	89.366	0
+Qiangezhai		CN	Hebei	36.964	115.378	0
+Qiangken		CN	Heilongjiang	45.892	130.662	0
+Qiangma		CN	Hebei	31.976	90.845	0
+Qiangongping		CN	Hunan	28.030	109.502	0
+Qiangqinxue		CN	Tibet	29.267	89.900	0
+Qiangtou		CN	Zhejiang	29.464	121.781	0
+Qianguan		CN	Guangdong	22.867	111.583	0
+Qianhe		CN	Shaanxi	34.394	107.302	0
+Qianhong		CN	Zhejiang	30.261	119.396	0
+Qianhuang		CN	Jiangsu	31.597	119.961	0
+Qianjia		CN	Guizhou	28.297	108.076	0
+Qianjia		CN	Hainan	18.569	109.082	0
+Qianjiadian		CN	Beijing	40.695	116.342	0
+Qianjiadong		CN	Hunan	25.372	111.324	0
+Qianjiaping		CN	Hunan	28.661	111.704	0
+Qianjin		CN	Heilongjiang	46.812	130.367	0
+Qianjin		CN	Heilongjiang	47.397	126.812	0
+Qianjin		CN	Heilongjiang	49.100	125.209	0
+Qianjin		CN	Sichuan	26.543	101.697	0
+Qianjin		CN	Zhejiang	30.678	120.238	0
+Qiankeng		CN	Guangdong	23.389	115.993	0
+Qiankou		CN	Anhui	29.871	118.295	0
+Qianling		CN	Hunan	28.712	109.646	0
+Qianliu		CN	Liaoning	40.842	122.634	0
+Qianlu		CN	Zhejiang	28.768	120.261	0
+Qianpai		CN	Guangdong	22.365	111.261	0
+Qianping		CN	Fujian	25.845	117.864	0
+Qianqiao		CN	Chongqing	29.356	108.320	0
+Qianqiao		CN	Jiangsu	31.601	120.225	0
+Qianqing		CN	Zhejiang	30.125	120.405	0
+Qianqiu		CN	Henan	34.742	111.872	0
+Qianquan		CN	Hubei	30.871	114.373	0
+Qianshan		CN	Guangdong	20.427	110.461	0
+Qianshan		CN	Guangdong	22.243	113.521	0
+Qianshan		CN	Jiangxi	26.931	116.470	0
+Qianshan		CN	Jiangxi	27.348	114.134	0
+Qianshui		CN	Guangdong	21.586	110.752	0
+Qiansuo		CN	Liaoning	40.095	119.948	0
+Qiansuo		CN	Zhejiang	28.699	121.447	0
+Qiantan		CN	Zhejiang	29.620	119.539	0
+Qiantang		CN	Guangdong	21.232	110.612	0
+Qiantong		CN	Zhejiang	29.225	121.353	0
+Qianwei		CN	Shaanxi	34.126	109.224	0
+Qianwei		CN	Yunnan	24.341	102.729	0
+Qianwu		CN	Guangdong	22.164	113.231	0
+Qianxi		CN	Hebei	40.144	118.301	0
+Qianxiang		CN	Zhejiang	29.043	120.314	0
+Qianxu Zhen		CN	Shanghai	30.777	121.242	0
+Qianyang Chengguanzhen		CN	Shaanxi	34.642	107.130	0
+Qianying		CN	Henan	33.980	112.909	0
+Qianying		CN	Liaoning	40.158	123.181	0
+Qianyingzi		CN	Liaoning	40.203	123.183	0
+Qianyou		CN	Shaanxi	33.678	109.123	0
+Qianzhan		CN	Guangdong	22.945	116.434	0
+Qianzhou		CN	Jiangsu	31.692	120.213	0
+Qian’an		CN	Hebei	40.006	118.697	0
+Qian’an		CN	Jilin	45.007	124.016	0
+Qiaobian		CN	Hubei	30.682	111.187	0
+Qiaochong		CN	Guangdong	22.921	115.798	0
+Qiaochuan		CN	Gansu	36.764	107.670	0
+Qiaodi		CN	Shaanxi	34.606	108.716	0
+Qiaodong		CN	Guangdong	23.664	116.656	0
+Qiaodong		CN	Jiangxi	28.000	116.362	0
+Qiaodong		CN	Jiangxi	28.058	115.820	0
+Qiaojia		CN	Guizhou	28.303	108.447	0
+Qiaokou		CN	Hunan	28.503	112.733	0
+Qiaole		CN	Jiangxi	28.644	115.564	0
+Qiaoleipan		CN	Xinjiang	38.936	76.116	0
+Qiaolin		CN	Jiangsu	31.947	118.526	0
+Qiaomu		CN	Anhui	30.704	118.077	0
+Qiaonan		CN	Guangdong	22.925	113.367	0
+Qiaonan		CN	Shaanxi	34.343	109.593	0
+Qiaoshan		CN	Anhui	29.764	117.719	0
+Qiaoshang		CN	Yunnan	27.943	105.165	0
+Qiaoshe		CN	Jiangxi	28.850	115.983	0
+Qiaoshi		CN	Hubei	29.707	113.176	0
+Qiaosi		CN	Zhejiang	30.352	120.286	0
+Qiaoting		CN	Anhui	30.389	118.547	0
+Qiaoting		CN	Sichuan	32.465	106.898	0
+Qiaotou		CN	Gansu	33.754	104.814	0
+Qiaotou		CN	Guangdong	23.025	114.092	0
+Qiaotou		CN	Guangdong	23.745	111.970	0
+Qiaotou		CN	Guangdong	24.254	113.771	0
+Qiaotou		CN	Hainan	19.965	109.926	0
+Qiaotou		CN	Henan	33.055	112.810	0
+Qiaotou		CN	Hunan	25.293	111.537	0
+Qiaotou		CN	Hunan	29.347	110.283	0
+Qiaotou		CN	Jiangsu	32.550	120.069	0
+Qiaotou		CN	Shandong	37.319	122.281	0
+Qiaotou		CN	Zhejiang	28.170	120.474	0
+Qiaotou		CN	Zhejiang	30.161	121.357	0
+Qiaowa		CN	Sichuan	27.931	101.278	0
+Qiaoxi		CN	Hebei	38.024	114.446	0
+Qiaoxi		CN	Jiangxi	28.388	114.770	0
+Qiaoxia		CN	Zhejiang	28.169	120.555	0
+Qiaoxikou		CN	Hunan	28.043	109.683	0
+Qiaoxu		CN	Guangxi	22.956	109.761	0
+Qiaoyi		CN	Hunan	28.417	112.920	0
+Qiaozhen		CN	Shaanxi	34.487	107.139	0
+Qiaozhuang		CN	Sichuan	32.590	105.233	0
+Qiaozi		CN	Beijing	40.290	116.573	0
+Qiaozi		CN	Gansu	40.324	96.201	0
+Qiashui		CN	Guangdong	24.088	112.332	0
+Qiawan		CN	Jiangxi	27.274	116.575	0
+Qiaze		CN	Tibet	31.709	93.174	0
+Qia’erlong		CN	Xinjiang	38.046	75.957	0
+Qibin		CN	Henan	35.739	114.286	0
+Qibu		CN	Fujian	27.076	119.343	0
+Qibu		CN	Jiangxi	28.722	116.864	0
+Qicai		CN	Shandong	37.244	120.353	0
+Qicha		CN	Hainan	19.115	109.067	0
+Qicun		CN	Henan	38.695	114.503	0
+Qicun		CN	Shaanxi	34.823	109.109	0
+Qidaogou		CN	Jilin	41.547	126.303	0
+Qidi		CN	Hunan	26.956	113.661	0
+Qidian		CN	Yunnan	24.960	102.947	0
+Qidou		CN	Jiangsu	30.953	120.388	0
+Qidu		CN	Jiangxi	27.276	115.556	0
+Qidu		CN	Zhejiang	28.008	120.764	0
+Qiecha		CN	Qinghai	36.995	99.599	0
+Qietong		CN	Hunan	28.710	109.877	0
+Qiewa		CN	Tibet	29.326	89.741	0
+Qiezha		CN	Qinghai	32.075	96.514	0
+Qiezihe		CN	Heilongjiang	45.783	131.060	0
+Qifang		CN	Fujian	25.100	116.099	0
+Qifang		CN	Hainan	19.300	109.236	0
+Qifang		CN	Hubei	32.204	112.563	0
+Qifo		CN	Sichuan	32.304	105.285	0
+Qiganjidie		CN	Heilongjiang	46.864	87.716	0
+Qigong		CN	Guangdong	24.302	112.558	0
+Qigzhi		CN	Qinghai	34.568	95.658	0
+Qihe		CN	Hunan	29.133	111.375	0
+Qihe		CN	Shandong	36.802	116.758	0
+Qihong		CN	Anhui	29.695	117.669	0
+Qijia		CN	Shandong	37.537	120.593	0
+Qijiang		CN	Hunan	27.449	110.973	0
+Qijiaping		CN	Hunan	28.885	110.854	0
+Qijiaxi		CN	Hunan	28.869	110.648	0
+Qijiazuo		CN	Henan	38.931	114.839	0
+Qijing		CN	Guangdong	21.569	110.994	0
+Qikeshu		CN	Heilongjiang	47.525	123.258	0
+Qikou		CN	Liaoning	40.855	122.423	0
+Qila Abdullah		PK	Balochistan	30.728	66.661	0
+Qila Saifullah		PK	Balochistan	30.701	68.360	0
+Qilan		CN	Xinjiang	40.567	79.617	0
+Qilanbulak		CN	Xinjiang	38.386	90.157	0
+Qili		CN	Anhui	30.199	117.478	0
+Qili		CN	Gansu	40.115	94.609	0
+Qili		CN	Jiangxi	28.448	116.268	0
+Qili		CN	Shaanxi	33.079	107.056	0
+Qili		CN	Zhejiang	28.680	120.059	0
+Qilidian		CN	Jiangsu	32.182	119.401	0
+Qiligang		CN	Jiangxi	28.010	116.424	0
+Qilin		CN	Guangdong	23.423	116.285	0
+Qilin		CN	Jiangsu	31.937	121.349	0
+Qiling		CN	Fujian	24.676	116.888	0
+Qiling		CN	Guangdong	24.091	115.448	0
+Qiliping		CN	Hubei	31.465	114.649	0
+Qilushan		CN	Jiangxi	25.696	115.298	0
+Qiman		CN	Xinjiang	41.538	82.911	0
+Qimantage		CN	Heilongjiang	37.306	90.342	0
+Qinbeiqu		CN	Guangxi	22.005	108.635	0
+Qincheng		CN	Gansu	34.580	105.727	0
+Qindu		CN	Shaanxi	34.102	108.751	0
+Qindu		CN	Shaanxi	34.342	108.708	0
+Qingban		CN	Jiangxi	28.510	117.572	0
+Qingban		CN	Jiangxi	28.517	117.533	0
+Qingcheng		CN	Gansu	35.999	107.885	0
+Qingchengzi		CN	Liaoning	40.730	123.605	0
+Qingchuan		CN	Heilongjiang	45.444	128.105	0
+Qingciyao		CN	Shanxi	39.620	113.768	0
+Qingcun		CN	Shanghai	30.925	121.580	0
+Qingdeli		CN	Xinjiang	44.903	82.076	0
+Qingduizi		CN	Liaoning	41.446	121.908	0
+Qingfa		CN	Heilongjiang	46.336	130.114	0
+Qingfeng		CN	Henan	35.904	115.105	0
+Qingfeng		CN	Hubei	32.046	110.967	0
+Qingfenglin		CN	Yunnan	27.788	105.146	0
+Qinggang		CN	Zhejiang	28.252	121.285	0
+Qinggis Han		CN	Inner Mongolia	47.750	122.833	0
+Qinggou		CN	Jiangsu	33.704	119.399	0
+Qinghaihu		CN	Qinghai	36.838	100.821	0
+Qinghe		CN	Beijing	40.030	116.333	0
+Qinghe		CN	Heilongjiang	46.182	129.311	0
+Qinghe		CN	Henan	33.251	112.905	0
+Qinghe		CN	Jilin	41.439	125.929	0
+Qinghe		CN	Xinjiang	46.668	90.380	0
+Qinghecheng		CN	Liaoning	41.455	124.225	0
+Qinghu		CN	Jiangxi	28.345	117.352	0
+Qinghua		CN	Jiangxi	29.419	117.774	0
+Qinghua		CN	Liaoning	40.664	122.212	0
+Qinghua		CN	Shaanxi	34.184	108.029	0
+Qinghua		CN	Shaanxi	34.426	107.836	0
+Qinghuazhen		CN	Henan	35.172	113.065	0
+Qingjiang		CN	Jiangxi	29.192	114.787	0
+Qingjiang		CN	Zhejiang	28.276	121.101	0
+Qingjiangyi		CN	Gansu	35.677	105.439	0
+Qingkeng		CN	Guangdong	24.420	112.906	0
+Qingkenpao		CN	Heilongjiang	46.408	125.441	0
+Qingkou		CN	Fujian	25.894	119.386	0
+Qingkou		CN	Jiangsu	34.848	119.108	0
+Qinglian		CN	Guangdong	24.464	112.755	0
+Qingliang		CN	Fujian	25.902	118.921	0
+Qingliangfeng		CN	Zhejiang	30.139	119.028	0
+Qinglin		CN	Hunan	28.954	111.469	0
+Qinglin		CN	Sichuan	32.776	106.035	0
+Qinglong		CN	Anhui	30.621	118.900	0
+Qinglong		CN	Chongqing	30.933	108.697	0
+Qinglong		CN	Gansu	38.882	99.696	0
+Qinglong		CN	Guizhou	28.263	108.112	0
+Qinglong		CN	Hebei	40.403	118.946	0
+Qinglong		CN	Jiangsu	31.787	120.007	0
+Qinglong		CN	Yunnan	24.443	102.983	0
+Qinglonghu		CN	Beijing	39.774	116.034	0
+Qinglung		CN	Tibet	31.162	90.666	0
+Qingminghe		CN	Hubei	31.035	113.689	0
+Qingmuguan		CN	Chongqing	29.675	106.295	0
+Qingnianlu		CN	Yunnan	24.223	103.098	0
+Qingping		CN	Guangdong	21.625	109.919	0
+Qingping		CN	Hunan	29.028	110.228	0
+Qingpingjie		CN	Henan	34.537	113.373	0
+Qingqiaoyi		CN	Shaanxi	33.329	106.976	0
+Qingqu		CN	Hubei	32.877	110.628	0
+Qingquan		CN	Gansu	38.793	101.089	0
+Qingshan		CN	Anhui	29.694	116.698	0
+Qingshan		CN	Heilongjiang	45.826	130.692	0
+Qingshan		CN	Heilongjiang	48.642	129.895	0
+Qingshan		CN	Hubei	29.439	114.019	0
+Qingshan		CN	Hubei	32.731	110.914	0
+Qingshan		CN	Jiangsu	32.252	119.073	0
+Qingshan		CN	Jilin	45.089	126.899	0
+Qingshan		CN	Jilin	45.737	122.862	0
+Qingshandi		CN	Zhejiang	29.084	118.394	0
+Qingshanhu		CN	Zhejiang	30.251	119.812	0
+Qingshi		CN	Hubei	30.311	115.692	0
+Qingshi		CN	Jilin	41.359	126.513	0
+Qingshiling		CN	Liaoning	40.475	122.414	0
+Qingshu		CN	Shaanxi	32.936	106.903	0
+Qingshui		CN	Anhui	31.318	118.477	0
+Qingshui		CN	Beijing	39.944	115.615	0
+Qingshui		CN	Chongqing	30.705	108.968	0
+Qingshui		CN	Gansu	34.460	103.903	0
+Qingshui		CN	Gansu	39.383	99.133	0
+Qingshui		CN	Hunan	28.600	109.482	0
+Qingshui		CN	Jiangxi	28.546	117.885	0
+Qingshuihe		CN	Qinghai	33.804	97.136	0
+Qingshuihe		CN	Shanxi	39.722	113.108	0
+Qingshuiping		CN	Hunan	28.773	109.285	0
+Qingshuitang		CN	Hubei	29.798	109.069	0
+Qingsong		CN	Heilongjiang	44.414	127.357	0
+Qingtaiping		CN	Hubei	30.483	110.217	0
+Qingtan		CN	Hunan	28.860	112.844	0
+Qingtang		CN	Guangdong	24.215	113.845	0
+Qingtang		CN	Jiangxi	26.441	115.863	0
+Qingtangpu		CN	Hunan	28.052	111.763	0
+Qingtong		CN	Henan	38.383	114.350	0
+Qingu		CN	Hubei	32.426	109.828	0
+Qingxi		CN	Guangdong	22.837	114.165	0
+Qingxi		CN	Guangdong	23.538	114.954	0
+Qingxi		CN	Guangdong	24.524	116.585	0
+Qingxi		CN	Heilongjiang	49.325	127.140	0
+Qingxi		CN	Jiangxi	25.229	115.614	0
+Qingxi		CN	Jiangxi	28.304	117.864	0
+Qingxiu		CN	Guangxi	22.789	108.492	0
+Qingyang		CN	Heilongjiang	45.366	128.792	0
+Qingyang		CN	Jiangsu	31.765	120.252	0
+Qingyang		CN	Shanxi	36.207	113.417	0
+Qingyanghu		CN	Xinjiang	44.083	88.965	0
+Qingyangyi		CN	Shaanxi	33.084	106.390	0
+Qingyuan		CN	Fujian	27.402	119.490	0
+Qingyuan		CN	Gansu	35.137	104.222	0
+Qingyuan		CN	Hebei	38.769	115.485	0
+Qingyuan		CN	Hunan	28.117	112.998	0
+Qingyuan		CN	Shanxi	37.617	112.326	0
+Qingyun		CN	Guangdong	25.390	113.176	0
+Qingyun		CN	Jiangxi	27.985	116.356	0
+Qingyun		CN	Jiangxi	28.662	116.925	0
+Qingyundian		CN	Beijing	39.677	116.507	0
+Qingzhou		CN	Fujian	26.532	117.977	0
+Qingzhou		CN	Guangdong	24.355	114.803	0
+Qingzhou		CN	Hebei	38.579	116.828	0
+Qing’an		CN	Heilongjiang	46.878	127.501	0
+Qing’anping		CN	Hunan	29.281	110.155	0
+Qinhe		CN	Shaanxi	34.920	108.593	0
+Qinhe		CN	Shanxi	36.501	112.325	0
+Qinhong		CN	Jiangsu	32.011	118.797	0
+Qinjia		CN	Heilongjiang	46.796	127.000	0
+Qinjiang		CN	Jiangxi	26.330	116.335	0
+Qinlan		CN	Anhui	32.601	119.166	0
+Qinlao		CN	Heilongjiang	47.033	127.556	0
+Qinling Jieban		CN	Shaanxi	34.387	109.249	0
+Qinnan		CN	Guangxi	21.942	108.654	0
+Qinnanqu		CN	Guangxi	21.943	108.654	0
+Qinshan		CN	Zhejiang	30.435	120.923	0
+Qinshi		CN	Hubei	29.969	112.600	0
+Qintang		CN	Guangxi	23.131	109.448	0
+Qintang		CN	Zhejiang	29.715	119.564	0
+Qinting		CN	Jiangxi	27.124	113.949	0
+Qintong		CN	Jiangsu	32.650	120.092	0
+Qinxi		CN	Anhui	30.729	118.491	0
+Qinxu		CN	Gansu	34.368	103.994	0
+Qinyang		CN	Fujian	27.385	119.391	0
+Qinyang		CN	Henan	35.091	112.928	0
+Qinzao		CN	Jiangsu	32.064	120.862	0
+Qiongxi		CN	Sichuan	32.793	102.543	0
+Qipan		CN	Hubei	29.750	113.152	0
+Qiping		CN	Hunan	28.433	110.183	0
+Qiping		CN	Jiangxi	28.665	114.204	0
+Qiqian		CN	Inner Mongolia	52.184	120.763	0
+Qiqiao		CN	Jiangsu	31.388	118.987	0
+Qiqin		CN	Jiangxi	27.706	115.605	0
+Qiqing		CN	Gansu	39.183	98.000	0
+Qishi		CN	Guangdong	22.916	116.136	0
+Qishi		CN	Guangdong	23.072	114.022	0
+Qishn		YE	Al Mahrah Governorate	15.424	51.678	0
+Qishuba		CN	Shaanxi	32.958	106.593	0
+Qishui		CN	Guangdong	20.754	109.778	0
+Qishuyan		CN	Jiangsu	31.728	120.054	0
+Qisumu		CN	Inner Mongolia	41.226	112.481	0
+Qitai		CN	Inner Mongolia	41.549	113.534	0
+Qitan		CN	Guizhou	28.480	108.456	0
+Qitao		CN	Fujian	26.053	117.869	0
+Qitao		CN	Jiangsu	34.167	119.850	0
+Qiting		CN	Hubei	31.014	114.742	0
+Qiting		CN	Jiangsu	31.437	119.860	0
+Qiubin		CN	Zhejiang	29.073	119.612	0
+Qiuchang		CN	Guangdong	22.821	114.423	0
+Qiuchuan		CN	Zhejiang	28.867	118.317	0
+Qiucun		CN	Anhui	31.009	119.436	0
+Qiucun		CN	Zhejiang	29.604	121.621	0
+Qiujia		CN	Liaoning	43.117	124.073	0
+Qiujiang		CN	Fujian	26.393	117.775	0
+Qiujima		CN	Sichuan	33.459	101.628	0
+Qiujin		CN	Jiangxi	29.169	115.679	0
+Qiukou		CN	Jiangxi	29.347	117.900	0
+Qiulu		CN	Fujian	25.526	119.089	0
+Qiulu		CN	Zhejiang	27.726	119.346	0
+Qiushan		CN	Zhejiang	28.698	120.416	0
+Qiuxi		CN	Jiangxi	27.849	116.272	0
+Qiu’ai		CN	Zhejiang	29.852	121.632	0
+Qiwen		CN	Gansu	39.626	98.327	0
+Qixia		CN	Guangdong	24.189	114.034	0
+Qixia		CN	Jiangsu	32.139	118.942	0
+Qixian		CN	Zhejiang	30.122	120.537	0
+Qixing		CN	Guangxi	25.255	110.314	0
+Qixing		CN	Zhejiang	30.814	120.812	0
+Qixingtai		CN	Hubei	30.414	111.887	0
+Qixu		CN	Jiangsu	32.027	120.015	0
+Qiying		CN	Ningxia	36.503	106.149	0
+Qizhen		CN	Shaanxi	34.211	107.714	0
+Qizhou		CN	Hubei	30.070	115.342	0
+Qizili		CN	Anhui	30.002	118.741	0
+Qiziltepa Shahri		UZ	Navoiy Region	40.025	64.829	0
+Qi’an		CN	Jiangsu	32.178	121.049	0

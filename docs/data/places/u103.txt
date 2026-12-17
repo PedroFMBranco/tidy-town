@@ -1,0 +1,11 @@
+Wuhan	𐍅𐌿𐌷𐌰𐌽	CN	Hubei	30.583	114.267	13739
+Chicago	𐍃𐌾𐌹𐌺𐌰𐌲𐍉	US	Illinois	41.850	-87.650	2664
+Curitiba	𐌺𐌿𐍂𐌹𐍄𐌹𐌱𐌰	BR	Paraná	-25.428	-49.273	1949
+Erbil	𐎠𐎼𐎲𐎡𐎼𐎠𐏓	IQ	Erbil	36.191	44.009	1613
+Damascus	𐌳𐌰𐌼𐌰𐍃𐌺𐍉/Damasko	SY	Damascus Governorate	33.510	36.291	1569
+Stockholm	𐍃𐍄𐌿𐌺𐌺𐌰𐌷𐌿𐌻𐌼𐍃	SE	Stockholm	59.329	18.069	1515
+Sofia	𐍃𐍉𐍆𐌹𐌰	BG	Sofia-Capital	42.698	23.324	1153
+Bremen	𐌱𐍂𐌴𐌼𐌴𐌽	DE	Bremen	53.076	8.807	547
+Petrozavodsk	𐍀𐌴𐍄𐍂𐍉𐌶𐌰𐌸𐌰𐌿𐌳𐍃𐌺	RU	Karelia	61.785	34.347	279
+Concepción	𐌺𐍉𐌽𐌸𐌴𐍀𐌸𐌹𐍉𐌽	CL	Biobio	-36.827	-73.050	224
+Daugavpils	𐌳𐌰𐍅𐌲𐌰𐍅𐍀𐌹𐌻𐍃	LV	Daugavpils	55.883	26.533	78

@@ -1,0 +1,160 @@
+Delhi	德里	IN	Delhi	28.652	77.231	11035
+Cairo	开罗	EG	Cairo	30.063	31.250	9607
+Tehran	德黑兰	IR	Tehran	35.694	51.422	7153
+Tehran	德黑蘭	IR	Tehran	35.694	51.422	7153
+Durban	德班	ZA	KwaZulu-Natal	-29.858	31.029	3338
+Depok	德博	ID	West Java	-6.400	106.819	2164
+Depok	德博市	ID	West Java	-6.400	106.819	2164
+Kaifeng	开封	CN	Henan	34.799	114.307	1452
+Kaifeng	开封市	CN	Henan	34.799	114.307	1452
+Zhangjiagang	张家港	CN	Jiangsu	31.865	120.539	1432
+Zhangjiagang	张家港市	CN	Jiangsu	31.865	120.539	1432
+Xuzhou	徐州	CN	Jiangsu	34.204	117.284	1254
+Xuzhou	徐州市	CN	Jiangsu	34.204	117.284	1254
+Xuhui	徐汇	CN	Shanghai	31.196	121.447	1110
+Perm	彼尔姆	RU	Perm Krai	58.010	56.250	982
+Tegucigalpa	德古斯加巴	HN	Francisco Morazán Department	14.082	-87.207	851
+Pietermaritzburg	彼得马里茨堡	ZA	KwaZulu-Natal	-29.617	30.393	839
+Freetown	弗里敦	SL	Western Area	8.487	-13.236	803
+Deyang	徳陽市	CN	Sichuan	31.130	104.382	735
+Deyang	德阳市	CN	Sichuan	31.130	104.382	735
+Deyang	德陽	CN	Sichuan	31.130	104.382	735
+Zhangjiakou	张家口	CN	Hebei	40.783	114.871	693
+Zhangjiakou	张家口市	CN	Hebei	40.783	114.871	693
+Zhangjiakou	張家口	CN	Hebei	40.783	114.871	693
+Zhangjiakou	張家口市	CN	Hebei	40.783	114.871	693
+Changsha	开平	CN	Guangdong	22.381	112.685	688
+Dezhou	徳州市	CN	Shandong	37.447	116.367	680
+Dezhou	德州	CN	Shandong	37.447	116.367	680
+Dezhou	德州市	CN	Shandong	37.447	116.367	680
+Wrocław	弗罗茨瓦夫	PL	Lower Silesia	51.103	17.030	673
+Dresden	德累斯顿	DE	Saxony	51.051	13.738	565
+Xinzhou	忻州	CN	Shanxi	38.409	112.733	545
+Xinzhou	忻州市	CN	Shanxi	38.409	112.733	545
+Xinzhou	忻府区	CN	Shanxi	38.409	112.733	545
+Fresno	弗雷斯诺	US	California	36.748	-119.772	542
+Dehradun	德拉敦	IN	Uttarakhand	30.324	78.034	522
+Florianópolis	弗洛里亚诺波利斯	BR	Santa Catarina	-27.597	-48.549	509
+Zhangye	张掖	CN	Gansu	38.934	100.452	507
+Zhangye	张掖市	CN	Gansu	38.934	100.452	507
+Zhangye	張掖	CN	Gansu	38.934	100.452	507
+Zhangye	張掖市	CN	Gansu	38.934	100.452	507
+Dera Ghazi Khan	德拉加齊汗	PK	Punjab	30.046	70.640	494
+Vereeniging	弗里尼欣	ZA	Gauteng	-26.673	27.926	475
+Zhangjiajie	张家界	CN	Hunan	29.129	110.478	442
+Zhangjiajie	张家界市	CN	Hunan	29.129	110.478	442
+Zhangjiajie	張家界	CN	Hunan	29.129	110.478	442
+Zhangjiajie	張家界市	CN	Hunan	29.129	110.478	442
+Petrolina	彼得羅利納	BR	Pernambuco	-9.399	-40.501	418
+Tétouan	得土安	MA	Tanger-Tetouan-Al Hoceima	35.578	-5.368	416
+Xuanhua	张家口市宣化区	CN	Hebei	40.612	115.065	373
+Franca	弗朗卡	BR	São Paulo	-20.539	-47.401	365
+Vladimir	弗拉基米尔	RU	Vladimir Oblast	56.139	40.400	357
+Kaesŏng	开城特级市	KP	Kaesong	37.971	126.554	338
+Tongshan	徐州	CN	Jiangsu	34.180	117.157	330
+Tongshan	徐州市	CN	Jiangsu	34.180	117.157	330
+Vladikavkaz	弗拉季高加索	RU	North Ossetia–Alania	43.041	44.670	306
+Petrópolis	彼得罗波利斯	BR	Rio de Janeiro	-22.505	-43.179	295
+Dewas	德瓦斯	IN	Madhya Pradesh	22.966	76.055	290
+Petrozavodsk	彼得罗扎沃茨克	RU	Karelia	61.785	34.347	279
+Derby	德比	GB	England	52.923	-1.477	270
+Dessie	德西	ET	Amhara	11.133	39.633	270
+Tokushima	徳島	JP	Tokushima	34.067	134.567	267
+Tokushima	徳島市	JP	Tokushima	34.067	134.567	267
+Durham	德罕	US	North Carolina	35.994	-78.899	258
+Chemnitz	开姆尼茨	DE	Saxony	50.836	12.929	247
+Freiburg	弗莱堡	DE	Baden-Wurttemberg	47.996	7.852	237
+Pemba	彭巴	MZ	Cabo Delgado Province	-12.974	40.518	233
+Chang-hua	彰化	TW	Taiwan	24.073	120.563	227
+Changhua	彰化市	TW	Taiwan	24.069	120.551	227
+Des Moines	德梅因	US	Iowa	41.601	-93.609	214
+Chungju	忠州市	KR	North Chungcheong	36.977	127.929	209
+Deoghar	德奥加尔	IN	Jharkhand	24.490	86.699	203
+Debrecen	德布勒森	HU	Hajdú-Bihar	47.532	21.624	202
+Petropavl	彼得罗巴甫尔	KZ	North Kazakhstan	54.873	69.151	201
+Kaiyuan	开远	CN	Yunnan	23.698	103.304	198
+Hanfeng	开县	CN	Chongqing	31.169	108.403	197
+Hirosaki	弘前	JP	Aomori	40.593	140.472	169
+Hirosaki	弘前市	JP	Aomori	40.593	140.472	169
+Pembroke Pines	彭布羅克派恩斯	US	Florida	26.003	-80.224	167
+Peterborough	彼得伯勒	GB	England	52.574	-0.248	163
+Pengpu	彭浦	CN	Shanghai	31.285	121.437	153
+Ciudad Delicias	德利西亚斯	MX	Chihuahua	28.190	-105.470	148
+Ciudad Delicias	德利西亞斯	MX	Chihuahua	28.190	-105.470	148
+Debre Birhan	德伯勒伯爾漢	ET	Amhara	9.680	39.533	147
+Debre Birhan	德保贝尔韩	ET	Amhara	9.680	39.533	147
+Fresnillo	弗雷斯尼約	MX	Zacatecas	23.175	-102.868	143
+Franceville	弗朗斯维尔	GA	Haut-Ogooué	-1.633	13.584	133
+Deoria	德奥里亚	IN	Uttar Pradesh	26.502	83.779	130
+Debre Tabor	德佈雷塔博爾	ET	Amhara	11.850	38.017	125
+Debre Tabor	德卜勒塔博爾	ET	Amhara	11.850	38.017	125
+Debre Tabor	德布雷塔博尔	ET	Amhara	11.850	38.017	125
+Włocławek	弗沃茨瓦韦克	PL	Kujawsko-Pomorskie	52.648	19.068	120
+Hikone	彦根	JP	Shiga	35.250	136.250	114
+Hikone	彦根市	JP	Shiga	35.250	136.250	114
+Dehui	德惠	CN	Jilin	44.537	125.694	109
+Hanjia	彭水	CN	Chongqing	29.295	108.161	108
+Hanjia	彭水苗族土家族自治县	CN	Chongqing	29.295	108.161	108
+Drammen	德拉门	NO	Buskerud	59.744	10.204	106
+Francistown	弗朗西斯敦	BW	City of Francistown	-21.170	27.508	103
+Flint	弗林特	US	Michigan	43.013	-83.687	98
+Pyinmana	彬馬那	MM	Nay Pyi Taw	19.738	96.207	97
+Pyinmana	彬马那	MM	Nay Pyi Taw	19.738	96.207	97
+Micheng	弥城	CN	Yunnan	25.343	100.487	89
+Deltona	德尔托纳	US	Florida	28.901	-81.264	88
+Deoband	德奥班德	IN	Uttar Pradesh	29.695	77.680	88
+Deoband	德奧班德	IN	Uttar Pradesh	29.695	77.680	88
+Deqing	德清	CN	Zhejiang	30.545	119.960	88
+Deqing	德清县	CN	Zhejiang	30.545	119.960	88
+Gotemba	御殿場	JP	Shizuoka	35.319	138.943	87
+Flensburg	弗伦斯堡	DE	Schleswig-Holstein	54.788	9.437	86
+Peterborough	彼得堡	CA	Ontario	44.300	-78.316	86
+Degan	德感	CN	Chongqing	29.278	106.232	84
+Degan	德感街道	CN	Chongqing	29.278	106.232	84
+Derry	德里	GB	Northern Ireland	54.998	-7.309	84
+Xucheng	徐城	CN	Guangdong	20.330	110.166	83
+Xucheng	徐城街道	CN	Guangdong	20.330	110.166	83
+Xucheng	徐城镇	CN	Guangdong	20.330	110.166	83
+Piotrków Trybunalski	彼得庫夫特雷布納爾斯基	PL	Łódź Voivodeship	51.405	19.703	80
+Drobeta-Turnu Severin	德羅貝塔-塞維林堡	RO	Mehedinți County	44.627	22.653	80
+Shiki	志木	JP	Saitama	35.833	139.583	76
+Shiki	志木市	JP	Saitama	35.833	139.583	76
+Huicheng	徽城	CN	Anhui	29.869	118.434	74
+Huicheng	徽城镇	CN	Anhui	29.869	118.434	74
+Peterhof	彼得宮城	RU	St. Petersburg	59.883	29.900	73
+Miyang	弥勒	CN	Yunnan	24.404	103.443	72
+Miyang	弥勒县	CN	Yunnan	24.404	103.443	72
+Miyang	弥阳	CN	Yunnan	24.404	103.443	72
+Flagstaff	弗拉格斯塔夫	US	Arizona	35.198	-111.651	70
+Frederick	弗雷德里克	US	Maryland	39.414	-77.411	69
+Framingham	弗雷明汉	US	Massachusetts	42.279	-71.416	68
+Framingham	弗雷明翰市	US	Massachusetts	42.279	-71.416	68
+Deva	德瓦	RO	Hunedoara County	45.883	22.900	68
+Dessau	德绍	DE	Saxony-Anhalt	51.839	12.246	68
+Delray Beach	德拉海灘	US	Florida	26.461	-80.073	66
+Kaihua	开化	CN	Yunnan	23.369	104.277	64
+Fredericton	弗雷德里克頓	CA	New Brunswick	45.945	-66.666	63
+Phitsanulok	彭世洛	TH	Phitsanulok	16.825	100.259	63
+Kaitong	开通	CN	Jilin	44.809	123.081	63
+Zhangjiachuan	张家川	CN	Gansu	34.988	106.209	62
+Zhangjiachuan	张家川回族自治县	CN	Gansu	34.988	106.209	62
+Drancy	德朗西	FR	Île-de-France	48.926	2.445	62
+Dêqên	德庆	CN	Tibet	29.962	90.719	62
+Floriano	弗洛里亚努	BR	Piauí	-6.767	-43.023	62
+Dmitrov	德米特罗夫	RU	Moscow Oblast	56.345	37.520	62
+Drummondville	德拉蒙市	CA	Quebec	45.883	-72.482	59
+Ferencváros	弗朗茨城	HU	Budapest	47.478	19.091	59
+Vranje	弗拉涅	RS	Central Serbia	42.551	21.900	56
+Vryburg	弗雷堡	ZA	North West	-26.957	24.728	56
+Deglur	德格卢尔	IN	Maharashtra	18.548	77.577	54
+Deglur	德格盧爾	IN	Maharashtra	18.548	77.577	54
+Pensacola	彭萨科拉	US	Florida	30.421	-87.217	54
+Pensacola	彭薩哥拉	US	Florida	30.421	-87.217	54
+Frýdek-Místek	弗里代克-米斯泰克	CZ	Moravian-Silesian Region	49.683	18.350	54
+Fréjus	弗雷瑞斯	FR	Provence-Alpes-Côte d'Azur	43.433	6.736	53
+Delano	德拉諾	US	California	35.769	-119.247	53
+Delano	德拉诺	US	California	35.769	-119.247	53
+Frechen	弗雷兴	DE	North Rhine-Westphalia	50.915	6.812	52
+Florissant	弗洛里桑特	US	Missouri	38.789	-90.323	52
+Florissant	弗洛里森特	US	Missouri	38.789	-90.323	52
+Devakottai	德瓦科泰	IN	Tamil Nadu	9.947	78.823	52

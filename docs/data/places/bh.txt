@@ -1,0 +1,358 @@
+Hyderabad	Bhaganagar	IN	Telangana	17.384	78.456	6993
+Belo Horizonte	Bhte	BR	Minas Gerais	-19.921	-43.938	2722
+Vadodara	bhadodara	IN	Gujarat	22.299	73.208	1822
+Bhopal		IN	Madhya Pradesh	23.255	77.403	1798
+Bhopal	Bhojpal	IN	Madhya Pradesh	23.255	77.403	1798
+Bhopal	Bhopala	IN	Madhya Pradesh	23.255	77.403	1798
+Bhopal	Bhopalas	IN	Madhya Pradesh	23.255	77.403	1798
+Bhopal	Bhopalo	IN	Madhya Pradesh	23.255	77.403	1798
+Valencia	bhyalensiya	VE	Carabobo	10.162	-68.000	1619
+Khartoum North	bhry	SD	Khartoum	15.649	32.535	1012
+Bhubaneswar		IN	Odisha	20.272	85.834	885
+Bhubaneswar	Bhubaneshwar	IN	Odisha	20.272	85.834	885
+Bhubaneswar	bhubanesbara	IN	Odisha	20.272	85.834	885
+Bhubaneswar	bhuvanesvara	IN	Odisha	20.272	85.834	885
+Bhiwandi		IN	Maharashtra	19.300	73.059	874
+Bhiwandi	Bhivandi	IN	Maharashtra	19.300	73.059	874
+Bhiwandi	Bhiwndi	IN	Maharashtra	19.300	73.059	874
+Bhiwandi	bhi'oyadi	IN	Maharashtra	19.300	73.059	874
+Johor Bahru	Bharu	MY	Johor	1.466	103.758	858
+Vientiane	bhiyenatiyena	LA	Vientiane Prefecture	17.967	102.600	841
+Bhayandar		IN	Maharashtra	19.302	72.851	809
+Bhayandar	Bhayander	IN	Maharashtra	19.302	72.851	809
+Bhayandar	Bhayndar	IN	Maharashtra	19.302	72.851	809
+Bhayandar	Bhayundar	IN	Maharashtra	19.302	72.851	809
+Bhayandar	bha'indara	IN	Maharashtra	19.302	72.851	809
+Bhayandar	bhayandr	IN	Maharashtra	19.302	72.851	809
+Vinh	bhinaha	VN	Nghệ An Province	18.673	105.692	790
+Wrocław	bhrokalabha	PL	Lower Silesia	51.103	17.030	673
+Vancouver	bhyanakubhara	CA	British Columbia	49.250	-123.119	662
+Bhilai		IN	Chhattisgarh	21.209	81.428	628
+Bhilai	Bhilai Nagar	IN	Chhattisgarh	21.209	81.428	628
+Bhilai	Bhilaj Nagar	IN	Chhattisgarh	21.209	81.428	628
+Bhilai	Bhilajus	IN	Chhattisgarh	21.209	81.428	628
+Bhilai	bhila'i	IN	Chhattisgarh	21.209	81.428	628
+Bhilai	bhila'i nagara	IN	Chhattisgarh	21.209	81.428	628
+Bhilai	bhilai nagara	IN	Chhattisgarh	21.209	81.428	628
+Bhavnagar		IN	Gujarat	21.763	72.153	606
+Bhavnagar	Bharnagar	IN	Gujarat	21.763	72.153	606
+Bhavnagar	Bhaunagar	IN	Gujarat	21.763	72.153	606
+Bhavnagar	Bhunagar	IN	Gujarat	21.763	72.153	606
+Bhavnagar	bhavanagara	IN	Gujarat	21.763	72.153	606
+Bhavnagar	bhav‌nagar	IN	Gujarat	21.763	72.153	606
+Vladivostok	bhladibhostaka	RU	Primorye	43.106	131.874	605
+Kota Bharu	Bharu	MY	Kelantan	6.124	102.243	569
+Vilnius	bhilani'usa	LT	Vilnius	54.689	25.280	542
+Van	bhana	TR	Van	38.495	43.383	525
+Van	bhyana	TR	Van	38.495	43.383	525
+Pindi Bhattian	Bhattian	PK	Punjab	31.898	73.273	493
+Valledupar	bhyaledupara	CO	Cesar Department	10.465	-73.253	490
+Vellore	bhellora	IN	Tamil Nadu	12.918	79.133	485
+Bhātpāra		IN	West Bengal	22.866	88.401	483
+Virginia Beach	bharjiniya bica	US	Virginia	36.853	-75.978	455
+Việt Trì	bhiyeta tri	VN	Phu Tho	21.323	105.402	415
+Bhāgalpur		IN	Bihar	25.244	86.972	400
+Vitória da Conquista	bhitoriya da konaku'ista	BR	Bahia	-14.866	-40.839	397
+Vila Velha	bhila bhelaha	BR	Espírito Santo	-20.330	-40.292	395
+Bhawana		PK	Punjab	31.569	72.649	374
+Bhawana	Bhanawa	PK	Punjab	31.569	72.649	374
+Bhawana	Bhavana	PK	Punjab	31.569	72.649	374
+Bhawana	Bhowana	PK	Punjab	31.569	72.649	374
+Bhawana	bhawna	PK	Punjab	31.569	72.649	374
+Bhawana	bhwanh	PK	Punjab	31.569	72.649	374
+Bharatpur		NP	Bagmati Province	27.680	84.436	369
+Bharatpur	bharatapura	NP	Bagmati Province	27.680	84.436	369
+Bharatpur	bharatapura  nepala	NP	Bagmati Province	27.680	84.436	369
+Bharatpur	bharatapura mahanagara	NP	Bagmati Province	27.680	84.436	369
+Bharatpur	bharatapura mahanagarapalika	NP	Bagmati Province	27.680	84.436	369
+Bharatpur	bharatapura upamahanagarapalika	NP	Bagmati Province	27.680	84.436	369
+Bharatpur	bhrtpwr	NP	Bagmati Province	27.680	84.436	369
+Bhilwara		IN	Rajasthan	25.347	74.641	359
+Viciebsk	bhitebaska	BY	Vitebsk	55.190	30.205	359
+Villahermosa	bhilaharmosa	MX	Tabasco	17.986	-92.939	354
+Bahir Dar	bhr dar	ET	Amhara	11.594	37.391	350
+Bahir Dar	bhr dr	ET	Amhara	11.594	37.391	350
+Bhatara		BD	Dhaka Division	23.800	90.450	324
+Villavicencio	bhillabhisenasi'o	CO	Meta Department	4.132	-73.626	322
+Varna	bharna	BG	Varna	43.219	27.910	319
+Vitória	bhitoriya	BR	Espírito Santo	-20.319	-40.338	313
+An Nhơn	Bhin-Dinh	VN	Gia Lai	13.886	109.108	308
+Victoria	bhiktoriya	CA	British Columbia	48.436	-123.352	290
+Wiesbaden	bhisabadena	DE	Hesse	50.086	8.244	289
+Bathinda	bhatinda	IN	Punjab	30.207	74.939	286
+Valparaíso	bhalapara'iso	CL	Valparaiso	-33.036	-71.630	282
+Volta Redonda	bholata redonda	BR	Rio de Janeiro	-22.523	-44.104	280
+Bharatpur		IN	Rajasthan	27.217	77.490	253
+Bharatpur	Bharatpura	IN	Rajasthan	27.217	77.490	253
+Bharatpur	bharatapura	IN	Rajasthan	27.217	77.490	253
+Bharatpur	bharatapuram	IN	Rajasthan	27.217	77.490	253
+Bharatpur	bharatbwr	IN	Rajasthan	27.217	77.490	253
+Bharatpur	bharatpwr  rajstan	IN	Rajasthan	27.217	77.490	253
+Bharatpur	bhrtpwr	IN	Rajasthan	27.217	77.490	253
+Viamão	bhi'ama'o	BR	Rio Grande do Sul	-30.081	-51.023	232
+Velikiy Novgorod	bhelikiya nobhagoroda	RU	Novgorod Oblast	58.521	31.271	223
+Bhind		IN	Madhya Pradesh	26.567	78.787	198
+Bhind	bhinda	IN	Madhya Pradesh	26.567	78.787	198
+Bhālswa Jahangirpur		IN	Delhi	28.736	77.167	197
+Phra Pradaeng	Bhra Pradeng	TH	Samut Prakan	13.659	100.534	196
+Bhiwāni		IN	Haryana	28.793	76.140	196
+Bhusawal		IN	Maharashtra	21.044	75.785	187
+Bhusawal	Bhusaval	IN	Maharashtra	21.044	75.785	187
+Bhetia		IN	Jharkhand	22.793	86.141	174
+Bharūch		IN	Gujarat	21.695	72.981	169
+Bharūch	Bharoch	IN	Gujarat	21.695	72.981	169
+Bhadrāvati		IN	Karnataka	13.848	75.705	164
+Vidisha	Bhilsa	IN	Madhya Pradesh	23.526	77.811	156
+Bhuj		IN	Gujarat	23.254	69.669	149
+Bhuj	Bhooj	IN	Gujarat	23.254	69.669	149
+Bhuj	Bhug	IN	Gujarat	23.254	69.669	149
+Bhuj	bhoja	IN	Gujarat	23.254	69.669	149
+Bhuj	bhuja	IN	Gujarat	23.254	69.669	149
+Bhuj	bhuji	IN	Gujarat	23.254	69.669	149
+Bhuj	bhwy	IN	Gujarat	23.254	69.669	149
+Bhimavaram		IN	Andhra Pradesh	16.541	81.523	147
+Bhimavaram	Bheemavaram	IN	Andhra Pradesh	16.541	81.523	147
+Beed	Bhir	IN	Maharashtra	18.989	75.756	147
+Vĩnh Long	bhinaha lam	VN	Vinh Long	10.254	105.972	138
+Bhisho		ZA	Eastern Cape	-32.847	27.442	137
+Bhisho	bhiso	ZA	Eastern Cape	-32.847	27.442	137
+Varginha	bharginaha	BR	Minas Gerais	-21.551	-45.430	136
+Valdivia	bhaladibhiya	CL	Los Ríos Region	-39.814	-73.246	133
+Valinhos	bhala'inahosa	BR	São Paulo	-22.971	-46.996	132
+Bhakkar		PK	Punjab	31.627	71.065	132
+Baḥarkah	Bharka	IQ	Erbil	36.316	44.035	131
+Baḥarkah	bhrkt	IQ	Erbil	36.316	44.035	131
+Visalia	bhisaliya	US	California	36.330	-119.292	130
+Västerås	bhesterasa	SE	Västmanland	59.616	16.553	128
+Behbahān	bhbhan	IR	Khuzestan	30.596	50.242	123
+Victorville	bhiktarabhila	US	California	34.536	-117.291	122
+Victorville	bhiktobhila	US	California	34.536	-117.291	122
+Phasi Charoen	Bhasi Chareun	TH	Bangkok	13.715	100.437	122
+Vallejo	bhaleyo	US	California	38.104	-122.257	122
+Bhadreswar		IN	West Bengal	22.824	88.338	122
+Bhadrak		IN	Odisha	21.054	86.516	121
+Bhadrak	Bhadrakh	IN	Odisha	21.054	86.516	121
+Bhadrak	bhadraka	IN	Odisha	21.054	86.516	121
+Vlorë	bhlore	AL	Vlorë County	40.470	19.484	115
+Phool Nagar	Bhai Pheru	PK	Punjab	31.202	73.949	115
+Phool Nagar	Bhar Pheru	PK	Punjab	31.202	73.949	115
+Bahārestān	bharstan	IR	Isfahan	32.488	51.773	106
+Bhairab Bāzār		BD	Dhaka Division	24.052	90.976	105
+Bhairab Bāzār	Bhairab Town	BD	Dhaka Division	24.052	90.976	105
+Bhairab Bāzār	bhairaba bajara	BD	Dhaka Division	24.052	90.976	105
+Bhiwadi		IN	Rajasthan	28.210	76.861	105
+Bhiwadi	Bhivadi	IN	Rajasthan	28.210	76.861	105
+Bhiwadi	bhiraadi	IN	Rajasthan	28.210	76.861	105
+Bhiwadi	bhivari	IN	Rajasthan	28.210	76.861	105
+Bhiwadi	bhywady	IN	Rajasthan	28.210	76.861	105
+Viseu	bhisi'u	PT	Viseu	40.662	-7.909	104
+Vista	bhista	US	California	33.200	-117.243	101
+Bhola		BD	Barisal Division	22.688	90.644	99
+Bhola	Bhola District	BD	Barisal Division	22.688	90.644	99
+Bhola	bhola jela	BD	Barisal Division	22.688	90.644	99
+Bhola	bhola jila	BD	Barisal Division	22.688	90.644	99
+Bhilai Charoda		IN	Chhattisgarh	21.223	81.456	98
+Vacaville	bhakabhila	US	California	38.357	-121.988	97
+Behshahr	bhshhr	IR	Māzandarān	36.692	53.553	95
+Villa María	bhila mariya	AR	Cordoba	-32.408	-63.240	92
+Bhandāra		IN	Maharashtra	21.168	79.649	92
+Phra Khanong	Bhra Khanong	TH	Bangkok	13.702	100.602	90
+Bhimdatta		NP	Sudurpashchim Pradesh	28.964	80.177	88
+Bhimdatta	bhimadatta	NP	Sudurpashchim Pradesh	28.964	80.177	88
+Vwawa	bha'oya'oya	TZ	Songwe	-9.108	32.935	85
+Phuket	Bhuket	TH	Phuket	7.891	98.398	79
+Bhadohi		IN	Uttar Pradesh	25.395	82.570	79
+Bhadohi	bhanadohi	IN	Uttar Pradesh	25.395	82.570	79
+Vanadzor	bhanadajora	AM	Lori	40.807	44.497	78
+Bhalwal		PK	Punjab	32.266	72.898	75
+Bhalwal	Bhalval	PK	Punjab	32.266	72.898	75
+Bhalwal	Bhalvala	PK	Punjab	32.266	72.898	75
+Bhalwal	Bhalwai	PK	Punjab	32.266	72.898	75
+Bhalwal	bha'oyala	PK	Punjab	32.266	72.898	75
+Bhalwal	bhalavala	PK	Punjab	32.266	72.898	75
+Bhalwal	bhlwal	PK	Punjab	32.266	72.898	75
+Farīdpur	Bharatpur	IN	Uttar Pradesh	28.210	79.541	72
+Växjö	bheksajo	SE	Kronoberg	56.878	14.809	71
+Bhawānipatna		IN	Odisha	19.907	83.167	69
+Banepā	bhota nagarapalika	NP	Bagmati Province	27.633	85.522	68
+Siddharthanagar	Bhairahawa	NP	Lumbini Province	27.500	83.450	63
+Siddharthanagar	Bhairawa	NP	Lumbini Province	27.500	83.450	63
+Siddharthanagar	Bhairhwa	NP	Lumbini Province	27.500	83.450	63
+Siddharthanagar	Bhairwa	NP	Lumbini Province	27.500	83.450	63
+Vaslui	bhasalu'i	RO	Vaslui County	46.633	27.733	63
+Phitsanulok	Bhisanulok	TH	Phitsanulok	16.825	100.259	63
+Bhadravati		IN	Maharashtra	20.100	79.114	61
+Vejle	bhejale	DK	South Denmark	55.709	9.536	60
+Veliko Tŭrnovo	bheliko tarnobho	BG	Veliko Tarnovo	43.081	25.629	59
+Villach	bhilaca	AT	Carinthia	46.610	13.856	59
+Vinto	bhintu	BO	Cochabamba	-17.391	-66.317	59
+Veles	bhelesa	MK	Veles	41.717	21.772	58
+Bhātāpāra		IN	Chhattisgarh	21.735	81.947	58
+Villa Hayes	bhila heyesa	PY	Presidente Hayes	-25.093	-57.527	57
+Phra Phutthabat	Bhra Bhudhabadh	TH	Saraburi	14.726	100.796	57
+Valdosta	bhyaladosta	US	Georgia	30.833	-83.280	56
+Bhīmunipatnam		IN	Andhra Pradesh	17.890	83.452	55
+Bhīmunipatnam	Bheemunipatnam	IN	Andhra Pradesh	17.890	83.452	55
+Bhamo		MM	Kachin State	24.253	97.234	55
+Bhamo	bhamw	MM	Kachin State	24.253	97.234	55
+Bhongīr		IN	Telangana	17.515	78.886	53
+Phetchabun	Bhejaburn	TH	Phetchabun	16.419	101.161	51
+Bhabhua		IN	Bihar	25.040	83.607	50
+Bhabhua	Bhabua	IN	Bihar	25.040	83.607	50
+Bhadrāchalam		IN	Telangana	17.668	80.889	50
+Bhadrāchalam	Bhadrachellam Road	IN	Telangana	17.668	80.889	50
+Bhaisa		IN	Telangana	19.113	77.963	50
+Bhīnmāl		IN	Rajasthan	24.999	72.271	48
+Bhanga		BD	Dhaka Division	23.392	89.984	43
+Bhātpāra Abhaynagar		BD	Khulna Division	23.015	89.439	43
+Bhupalpally		IN	Telangana	18.429	79.864	42
+Bhawāni Mandi		IN	Madhya Pradesh	24.416	75.836	42
+Bharthana		IN	Uttar Pradesh	26.752	79.222	41
+Bhādra		IN	Rajasthan	29.103	75.171	41
+Bhālki		IN	Karnataka	18.043	77.206	40
+Bhavāni		IN	Tamil Nadu	11.446	77.682	40
+Bhachāu		IN	Gujarat	23.299	70.343	40
+Bherāmāra		BD	Khulna Division	24.025	88.992	38
+Bhadgaon		IN	Maharashtra	20.669	75.229	37
+Bhādāsar		IN	Rajasthan	28.315	74.290	33
+Bhokar		IN	Maharashtra	19.219	77.670	33
+Bhatkal		IN	Karnataka	13.985	74.555	32
+Bhera		PK	Punjab	32.482	72.909	32
+Bhāndāria		BD	Barisal Division	22.489	90.063	30
+Bhongaon		IN	Uttar Pradesh	27.255	79.181	30
+Bhimber		PK	Azad Kashmir	32.975	74.078	28
+Bhelai		IN	Chhattisgarh	22.309	82.610	27
+Bhawanipur		IN	Bihar	26.454	87.027	27
+Bhānder		IN	Madhya Pradesh	25.736	78.746	25
+Bholav		IN	Gujarat	21.720	73.011	25
+Bhokardan		IN	Maharashtra	20.258	75.770	24
+Bhawānīgarh		IN	Punjab	30.267	76.039	22
+Bhuban		IN	Odisha	20.882	85.833	22
+Bhānvad		IN	Gujarat	21.931	69.781	22
+Bhinga		IN	Uttar Pradesh	27.703	81.934	22
+Bhābhar		IN	Gujarat	24.072	71.597	22
+Bhaun		PK	Punjab	32.860	72.757	22
+Bhānpura		IN	Madhya Pradesh	24.513	75.747	21
+Bhadauni		IN	Bihar	24.875	85.534	21
+Bhanjanagar		IN	Odisha	19.927	84.582	21
+Bhikkiwind Uttār		IN	Punjab	31.349	74.703	21
+Bhusawar		IN	Rajasthan	27.039	77.048	20
+Bhadrapur		NP	Koshi	26.544	88.094	20
+Bhāyāvadar		IN	Gujarat	21.855	70.248	19
+Bhit Shah		PK	Sindh	25.806	68.491	19
+Bhitarwār		IN	Madhya Pradesh	25.792	78.111	19
+Bhor		IN	Maharashtra	18.149	73.843	19
+Bhati		IN	Delhi	28.430	77.226	19
+Bhadaur		IN	Punjab	30.477	75.330	19
+Bhoom		IN	Maharashtra	18.459	75.659	19
+Bhogpur		IN	Punjab	31.554	75.643	18
+Bhattiprolu		IN	Andhra Pradesh	16.103	80.781	18
+Bhindār		IN	Rajasthan	24.502	74.186	18
+Bhīkhi		IN	Punjab	30.059	75.535	18
+Bhuwāna		IN	Rajasthan	24.621	73.708	18
+Bhundsi		IN	Haryana	28.351	77.061	17
+Bhopalwala		PK	Punjab	32.430	74.364	17
+Bhānpurī		IN	Chhattisgarh	21.092	80.932	17
+Bhikshāndārkovil		IN	Tamil Nadu	10.883	78.705	17
+Bhan		PK	Sindh	26.558	67.721	17
+Bharwāri		IN	Uttar Pradesh	25.561	81.492	16
+Bhainsdehi		IN	Madhya Pradesh	21.645	77.630	16
+Bhikangaon		IN	Madhya Pradesh	21.868	75.964	16
+Bhiloda		IN	Gujarat	23.768	73.247	16
+Bharanikāvu Tekku		IN	Kerala	9.185	76.561	16
+Bhudgaon		IN	Maharashtra	16.907	74.600	16
+Bhauri		IN	Rajasthan	24.661	72.914	15
+Bhucho Mandi		IN	Punjab	30.213	75.097	15
+Bhalpara		IN	Gujarat	20.914	70.387	15
+Bhag		PK	Balochistan	29.042	67.824	15
+Bhagta		IN	Punjab	30.476	75.098	14
+Bhīmnagar		IN	Maharashtra	20.724	78.584	14
+Bhiria		PK	Sindh	26.910	68.195	14
+Bhānumukkala		IN	Andhra Pradesh	15.312	78.228	14
+Bhairāpura		IN	Karnataka	12.220	76.899	14
+Bhalil		MA	Fes-Meknes	33.852	-4.872	14
+Bhulwāl		IN	Jammu and Kashmir	32.837	74.819	14
+Bhīmavaram		IN	Telangana	18.030	79.539	14
+Bhadarwāh		IN	Jammu and Kashmir	32.979	75.717	13
+Bhadkodara		IN	Gujarat	21.604	73.015	13
+Bhamiān Kalān		IN	Punjab	30.919	75.942	13
+Bhagur		IN	Maharashtra	19.876	73.834	12
+Bhagdawada		IN	Gujarat	20.433	72.914	12
+Bhonrāsa		IN	Madhya Pradesh	22.993	76.210	12
+Bhagowal		PK	Punjab	32.438	74.669	12
+Bhim		IN	Rajasthan	25.738	74.080	12
+Bhatgaon		IN	Chhattisgarh	23.360	82.997	11
+Bhattiān		IN	Punjab	30.961	75.829	11
+Bhābhra		IN	Madhya Pradesh	22.530	74.328	11
+Bhagwānpur Desua		IN	Bihar	25.812	85.838	11
+Bhimpur		IN	Dadra and Nagar Haveli and Daman and Diu	20.450	72.883	11
+Bhuja Bhuja Nellore		IN	Andhra Pradesh	14.395	79.940	11
+Bhankarpur		IN	Punjab	30.606	76.836	11
+Bhulath Gharbi		IN	Punjab	31.543	75.508	11
+Bharwelī		IN	Madhya Pradesh	21.837	80.227	10
+Bhākli		IN	Haryana	28.417	76.475	10
+Bhuragaon Rev. Town		IN	Assam	26.404	92.239	10
+Bhalukdubi		IN	Assam	26.157	90.613	10
+Bhilakhedi		IN	Madhya Pradesh	22.599	77.704	10
+Bhānūr		IN	Telangana	17.490	78.177	9
+Bhojudih		IN	Jharkhand	23.640	86.441	9
+Bhairamgarh		IN	Chhattisgarh	19.006	81.059	9
+Bhilad		IN	Gujarat	20.277	72.886	9
+Bhuwaneshwar		IN	Maharashtra	18.432	73.123	9
+Bhigvan		IN	Maharashtra	18.301	74.767	9
+Bhorgarh		IN	Delhi	28.829	77.095	9
+Bhokra		IN	Maharashtra	21.228	79.068	9
+Bhānupratāppur		IN	Chhattisgarh	20.310	81.073	8
+Bhatgaon		IN	Chhattisgarh	21.150	81.700	8
+Bhimarayanagudi		IN	Karnataka	16.726	76.798	8
+Bhavanisagar		IN	Tamil Nadu	11.481	77.129	8
+Bhūgor		IN	Rajasthan	27.517	76.610	8
+Bhakhāra		IN	Chhattisgarh	20.900	81.603	8
+Bhādson		IN	Punjab	30.507	76.247	7
+Bhakarsahi		IN	Odisha	20.186	86.010	7
+Bhat		IN	Gujarat	23.103	72.636	7
+Bherāghāt		IN	Madhya Pradesh	23.132	79.801	7
+Bhīm Tāl		IN	Uttarakhand	29.344	79.563	7
+Bhuindhara		IN	Bihar	25.852	85.761	7
+Bhagwantnagar		IN	Uttar Pradesh	26.224	80.757	7
+Bhapur		IN	Odisha	20.174	86.006	6
+Bhore		IN	Jammu and Kashmir	32.667	74.829	6
+Bhāgal Jagāna		IN	Gujarat	24.126	72.386	6
+Bhagwānpur Kamla		IN	Bihar	25.771	85.783	6
+Bhuma		IN	Rajasthan	27.783	74.933	6
+Bhurivel		IN	Gujarat	21.226	73.585	6
+Bhowali		IN	Uttarakhand	29.390	79.505	6
+Bharthana Kosad		IN	Gujarat	21.267	72.871	6
+Bhuran		IN	Haryana	29.353	76.508	6
+Bhattarai Danda		NP	Gandaki Pradesh	27.883	83.933	6
+Bhāgīrathpur		IN	Bihar	25.894	85.776	5
+Bhardua		IN	Bihar	24.920	83.795	5
+Bhim Kanari		IN	Jharkhand	23.798	86.195	5
+Bhainsa		IN	Madhya Pradesh	23.865	78.730	5
+Bhandārdaha		IN	West Bengal	22.615	88.192	5
+Bhamdoûn el Mhatta		LB	Mount Lebanon	33.809	35.660	5
+Bhisiyāna		IN	Punjab	30.281	74.772	5
+Bhatli		IN	Odisha	21.458	83.536	5
+Bhamal		IN	Jharkhand	23.781	86.735	5
+Bhandra		IN	Jharkhand	23.879	86.104	5
+Bhuntar		IN	Himachal Pradesh	31.860	77.150	4
+Bhopālpatnam		IN	Chhattisgarh	18.863	80.385	4
+Bhairabi		IN	Assam	24.195	92.545	4
+Bhata		PK	Punjab	33.420	73.301	4
+Bhagirathpur		IN	Bihar	26.270	86.063	4
+Bharuch INA		IN	Gujarat	21.734	73.011	3
+Bhojpur		NP	Koshi	27.172	87.046	3
+Bhunya		SZ	Manzini Region	-26.538	31.012	3
+Bhojpur		NP	Lumbini Province	28.035	82.296	3
+Bha Lê		VN	Da Nang City	15.973	107.510	2
+Bhamdoun		LB	Mount Lebanon	33.795	35.651	2
+Bhota		IN	Himachal Pradesh	31.608	76.564	1
+Bhatpal		IN	Chhattisgarh	19.666	81.460	1
+Bhangarmona		BD	Barisal Division	22.917	90.382	1
+Bhandal Himmat		IN	Punjab	31.123	75.578	1
+Bhullar		IN	Punjab	31.103	75.397	1
+Bhandal Būta		IN	Punjab	31.124	75.576	1
+Bhangtar		BT	Samdrup Jongkhar	26.817	91.717	1
+Bhodipur		IN	Punjab	31.130	75.398	1
+Bhaktapur		NP	Bagmati Province	27.673	85.430	0
+Bhokadoke		ID	East Nusa Tenggara	-8.802	121.312	0

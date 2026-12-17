@@ -1,0 +1,2885 @@
+Chengdu	Sing-du	CN	Sichuan	30.667	104.067	20938
+Shenzhen	simcheon	CN	Guangdong	22.546	114.068	17494
+Xi’an	Si-Gan-Fu	CN	Shaanxi	34.258	108.929	12953
+Xi’an	Sian	CN	Shaanxi	34.258	108.929	12953
+Xi’an	Siana	CN	Shaanxi	34.258	108.929	12953
+Xi’an	Sianas	CN	Shaanxi	34.258	108.929	12953
+Xi’an	Sianfu	CN	Shaanxi	34.258	108.929	12953
+Xi’an	Siano	CN	Shaanxi	34.258	108.929	12953
+Xi’an	Siking	CN	Shaanxi	34.258	108.929	12953
+Xi’an	Singan	CN	Shaanxi	34.258	108.929	12953
+Xi’an	Singano	CN	Shaanxi	34.258	108.929	12953
+Xi’an	si xan	CN	Shaanxi	34.258	108.929	12953
+Xi’an	si'ana	CN	Shaanxi	34.258	108.929	12953
+Xi’an	sian si	CN	Shaanxi	34.258	108.929	12953
+Xi’an	siyani	CN	Shaanxi	34.258	108.929	12953
+Seoul	Siul	KR	Seoul	37.566	126.978	10349
+Seoul	si'ula	KR	Seoul	37.566	126.978	10349
+Seoul	siyola	KR	Seoul	37.566	126.978	10349
+Shenyang	Sim-iong-chhi	CN	Liaoning	41.792	123.433	9070
+Shenyang	Sing-iong	CN	Liaoning	41.792	123.433	9070
+Shenyang	sim-yang	CN	Liaoning	41.792	123.433	9070
+Qingdao	Sindao	CN	Shandong	36.065	120.380	7172
+Shijiazhuang	Siciyajuang	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Sicsiacsuang	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Sidziadzuangas	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Sidzjadzuana	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Sidzjadzuang	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Sigjaguango	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Sioh-ga-cong	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	Sitziazouank	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	sijiyajhu'anga	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	sijiyajhuyam	CN	Hebei	38.041	114.479	5758
+Shijiazhuang	sizi'azu'anga	CN	Hebei	38.041	114.479	5758
+Sydney	Sidnef	AU	New South Wales	-33.868	151.207	5639
+Sydney	Sidnei	AU	New South Wales	-33.868	151.207	5639
+Sydney	Sidnej	AU	New South Wales	-33.868	151.207	5639
+Sydney	Sidneja	AU	New South Wales	-33.868	151.207	5639
+Sydney	Sidnejo	AU	New South Wales	-33.868	151.207	5639
+Sydney	Sidnejus	AU	New South Wales	-33.868	151.207	5639
+Sydney	Sidney	AU	New South Wales	-33.868	151.207	5639
+Sydney	Sidni	AU	New South Wales	-33.868	151.207	5639
+Sydney	Sit-ni	AU	New South Wales	-33.868	151.207	5639
+Sydney	sidani	AU	New South Wales	-33.868	151.207	5639
+Sydney	sideuni	AU	New South Wales	-33.868	151.207	5639
+Sydney	sidniy	AU	New South Wales	-33.868	151.207	5639
+Singapore		SG		1.290	103.850	5639
+Singapore	Sin-ka-po	SG		1.290	103.850	5639
+Singapore	Singapore City	SG		1.290	103.850	5639
+Singapore	Singapour	SG		1.290	103.850	5639
+Singapore	Singapur	SG		1.290	103.850	5639
+Singapore	Singapura	SG		1.290	103.850	5639
+Singapore	Sinkapoure	SG		1.290	103.850	5639
+Singapore	sigapura	SG		1.290	103.850	5639
+Singapore	sing-gapol	SG		1.290	103.850	5639
+Singapore	sing-gapoleu	SG		1.290	103.850	5639
+Singapore	singkh por	SG		1.290	103.850	5639
+Saint Petersburg	Sint Petersbork	RU	St. Petersburg	59.939	30.314	5352
+Saint Petersburg	Sint-Petersburch	RU	St. Petersburg	59.939	30.314	5352
+Saint Petersburg	Sint-Petersburg	RU	St. Petersburg	59.939	30.314	5352
+Alexandria	sikadari'a	EG	Alexandria	31.202	29.916	5264
+Alexandria	sikandariya	EG	Alexandria	31.202	29.916	5264
+Bangkok	Siayuthia	TH	Bangkok	13.754	100.501	5104
+Cape Town	Sita del Cao	ZA	Western Cape	-33.926	18.423	4773
+Cape Town	Sita del Cap	ZA	Western Cape	-33.926	18.423	4773
+Xiamen	Sia-men	CN	Fujian	24.480	118.082	4617
+Xiamen	Siamen	CN	Fujian	24.480	118.082	4617
+Xiamen	Siamenas	CN	Fujian	24.480	118.082	4617
+Xiamen	siamini	CN	Fujian	24.480	118.082	4617
+New Taipei City	sinbeisi	TW	Taipei	25.062	121.457	4004
+Changzhou	Siong-chiu-chhi	CN	Jiangsu	31.774	119.954	3291
+Changzhou	Siong-ciu	CN	Jiangsu	31.774	119.954	3291
+Surabaya	si shui	ID	East Java	-7.249	112.751	3018
+Chicago	Sicagum	US	Illinois	41.850	-87.650	2664
+Chicago	Sikago	US	Illinois	41.850	-87.650	2664
+Chicago	sikkagea	US	Illinois	41.850	-87.650	2664
+Xining	Si-nen-su	CN	Qinghai	36.626	101.757	2468
+Xining	Si-ning	CN	Qinghai	36.626	101.757	2468
+Xining	Sihningz	CN	Qinghai	36.626	101.757	2468
+Xining	Siniin	CN	Qinghai	36.626	101.757	2468
+Xining	Sinin	CN	Qinghai	36.626	101.757	2468
+Xining	Sining	CN	Qinghai	36.626	101.757	2468
+Xining	Sining-hsien	CN	Qinghai	36.626	101.757	2468
+Xining	Siningas	CN	Qinghai	36.626	101.757	2468
+Xining	Siningfu	CN	Qinghai	36.626	101.757	2468
+Xining	Sinino	CN	Qinghai	36.626	101.757	2468
+Xining	siniga	CN	Qinghai	36.626	101.757	2468
+Xining	sining si	CN	Qinghai	36.626	101.757	2468
+Xining	sininga	CN	Qinghai	36.626	101.757	2468
+Xining	sinini	CN	Qinghai	36.626	101.757	2468
+Xining	sininiግ	CN	Qinghai	36.626	101.757	2468
+Shaoxing	Siau-heng-chhi	CN	Zhejiang	30.002	120.579	2300
+Shaoxing	Sieu-hing	CN	Zhejiang	30.002	120.579	2300
+Santa Cruz de la Sierra	Sierra	BO	Santa Cruz Department	-17.786	-63.181	1831
+Yancheng	Sieng-siang	CN	Jiangsu	33.358	120.157	1616
+Kisangani	Singitini	CD	Tshopo	0.515	25.191	1602
+Stockholm	si de ge er mo	SE	Stockholm	59.329	18.069	1515
+Ciudad Juárez	Sioudad Chouares	MX	Chihuahua	31.720	-106.461	1512
+Ciudad Juárez	Siudad Chuaresas	MX	Chihuahua	31.720	-106.461	1512
+Ciudad Juárez	Siudad Khuares	MX	Chihuahua	31.720	-106.461	1512
+Ciudad Juárez	si'udada hu'arejha	MX	Chihuahua	31.720	-106.461	1512
+Ciudad Juárez	siudad-khuaresi	MX	Chihuahua	31.720	-106.461	1512
+Ciudad Juárez	siudadeuhualeseu	MX	Chihuahua	31.720	-106.461	1512
+Changde	Siong-daik	CN	Hunan	29.032	111.698	1457
+Changde	Siong-tek-chhi	CN	Hunan	29.032	111.698	1457
+Xinyang	Sinyang	CN	Henan	32.123	114.066	1417
+Xinyang	Sinyang-hsien	CN	Henan	32.123	114.066	1417
+Xinyang	sin-yang si	CN	Henan	32.123	114.066	1417
+Xiangyang	Siang-jang	CN	Hubei	32.042	112.145	1295
+Xiangyang	Siangfan	CN	Hubei	32.042	112.145	1295
+Xiangyang	Siangyang	CN	Hubei	32.042	112.145	1295
+Xiangyang	Siangyang-hsien	CN	Hubei	32.042	112.145	1295
+Belgrade	Singidunum	RS	Central Serbia	44.804	20.465	1274
+Shiraz	Siraz	IR	Fars	29.610	52.531	1250
+Shiraz	Siraza	IR	Fars	29.610	52.531	1250
+Shiraz	Sirazas	IR	Fars	29.610	52.531	1250
+Shiraz	Sirazo	IR	Fars	29.610	52.531	1250
+Shiraz	silajeu	IR	Fars	29.610	52.531	1250
+Srinagar	si li na jia	IN	Jammu and Kashmir	34.086	74.806	1206
+Srinagar	sirinagara	IN	Jammu and Kashmir	34.086	74.806	1206
+Srinagar	siry nagar	IN	Jammu and Kashmir	34.086	74.806	1206
+Shymkent	Simkent	KZ	Shymkent	42.310	69.600	1200
+Shymkent	Simkenta	KZ	Shymkent	42.310	69.600	1200
+Shymkent	Simkento	KZ	Shymkent	42.310	69.600	1200
+Shymkent	simakata	KZ	Shymkent	42.310	69.600	1200
+Shymkent	simakenta	KZ	Shymkent	42.310	69.600	1200
+Yerevan	Siro Mayraqaxaq Yerevan	AM	Yerevan	40.178	44.513	1145
+Shangrao	Siong-jiau-chhi	CN	Jiangxi	28.452	117.943	1116
+Shangrao	Siong-ngieu	CN	Jiangxi	28.452	117.943	1116
+Xuhui	Siccawei	CN	Shanghai	31.196	121.447	1110
+Xinxiang	Sin'sjan	CN	Henan	35.190	113.802	1047
+Xinxiang	Singsieng	CN	Henan	35.190	113.802	1047
+Xinxiang	Sinsiang-hsien	CN	Henan	35.190	113.802	1047
+Xianyang	Sianjangas	CN	Shaanxi	34.338	108.703	1034
+Xianyang	Sien-jang	CN	Shaanxi	34.338	108.703	1034
+Xianyang	Sienjan	CN	Shaanxi	34.338	108.703	1034
+Xianyang	Sienyanghsien	CN	Shaanxi	34.338	108.703	1034
+Shaoguan	Siau-koan-chhi	CN	Guangdong	24.800	113.583	1028
+Shaoguan	Sieu-guang	CN	Guangdong	24.800	113.583	1028
+Xinyi	Sin'i	CN	Guangdong	22.373	110.947	1015
+Ciudad Guayana	Sijudad Gvajana	VE	Bolívar	8.351	-62.641	978
+Ciudad Guayana	Siudad Guajana	VE	Bolívar	8.351	-62.641	978
+Ciudad Guayana	siudad-guaiana	VE	Bolívar	8.351	-62.641	978
+Ciudad Guayana	siudadeugwayana	VE	Bolívar	8.351	-62.641	978
+Dnipro	Sicheslav	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	Sichoslav	UA	Dnipropetrovsk	48.467	35.041	975
+Jerusalem	Sion	IL	Jerusalem	31.769	35.216	972
+Xiangtan	Siang-tchan	CN	Hunan	27.850	112.900	959
+Xiangtan	Siangtan	CN	Hunan	27.850	112.900	959
+Xiangtan	Siangtanhsien	CN	Hunan	27.850	112.900	959
+Xiangtan	Siong-tang	CN	Hunan	27.850	112.900	959
+Xiangtan	Siong-tham-chhi	CN	Hunan	27.850	112.900	959
+Xiangtan	Siong-tham-su	CN	Hunan	27.850	112.900	959
+Eskişehir	sikishehiri	TR	Eskişehir	39.777	30.521	922
+Chengde	Sing-daik	CN	Hebei	40.952	117.959	920
+Sialkot		PK	Punjab	32.493	74.531	912
+Sialkot	Sialkotas	PK	Punjab	32.493	74.531	912
+Sialkot	Sialkote	PK	Punjab	32.493	74.531	912
+Sialkot	Sijalkot	PK	Punjab	32.493	74.531	912
+Sialkot	Sijalkoto	PK	Punjab	32.493	74.531	912
+Sialkot	si'alakota	PK	Punjab	32.493	74.531	912
+Sialkot	sialkoteu	PK	Punjab	32.493	74.531	912
+Sialkot	siyalakota	PK	Punjab	32.493	74.531	912
+Xiaogan	Siao-kan	CN	Hubei	30.927	113.922	908
+Xiaogan	Siaokan	CN	Hubei	30.927	113.922	908
+Xiaogan	Siaokanhsien	CN	Hubei	30.927	113.922	908
+Sulaymaniyah	Silemani	IQ	Sulaymaniyah	35.565	45.433	878
+Johor Bahru	Sin-san-su	MY	Johor	1.466	103.758	858
+Xinyu	Sin'juj	CN	Jiangxi	27.804	114.933	839
+Xinyu	Sin-jue	CN	Jiangxi	27.804	114.933	839
+Xinyu	Sin-jü	CN	Jiangxi	27.804	114.933	839
+Xinyu	Sin-u-chhi	CN	Jiangxi	27.804	114.933	839
+Xinyu	Sin-yi-su	CN	Jiangxi	27.804	114.933	839
+Xinyu	Sing-u	CN	Jiangxi	27.804	114.933	839
+Xinyu	Sinyu-hsien	CN	Jiangxi	27.804	114.933	839
+Xinyu	sin-wi si	CN	Jiangxi	27.804	114.933	839
+Xingtai	Sing-tchaj	CN	Hebei	37.062	114.493	799
+Xingtai	Singtai	CN	Hebei	37.062	114.493	799
+Xingtai	Singtaj	CN	Hebei	37.062	114.493	799
+Xingtai	Sintaj	CN	Hebei	37.062	114.493	799
+Xingtai	singtai si	CN	Hebei	37.062	114.493	799
+Seattle	Siatl	US	Washington	47.606	-122.332	781
+Seattle	Siatul	US	Washington	47.606	-122.332	781
+Seattle	Siehtl	US	Washington	47.606	-122.332	781
+Seattle	Sietl	US	Washington	47.606	-122.332	781
+Seattle	Sietla	US	Washington	47.606	-122.332	781
+Seattle	Sietlas	US	Washington	47.606	-122.332	781
+Seattle	Sijetl	US	Washington	47.606	-122.332	781
+Seattle	Siyaatil	US	Washington	47.606	-122.332	781
+Seattle	si'aitala	US	Washington	47.606	-122.332	781
+Seattle	siaeteul	US	Washington	47.606	-122.332	781
+Seattle	sietʼli	US	Washington	47.606	-122.332	781
+Seattle	siyatal	US	Washington	47.606	-122.332	781
+Seattle	siyatala	US	Washington	47.606	-122.332	781
+Shaoyang	Siau-iong-chhi	CN	Hunan	27.238	111.462	753
+Shaoyang	Sieu-iong	CN	Hunan	27.238	111.462	753
+Hegang	Sinshan Chzhen	CN	Heilongjiang	47.347	130.290	743
+General Santos	Siyudad na Heneral Santos	PH	Soccsksargen	6.113	125.172	722
+Shizuoka	Siduoka	JP	Shizuoka	34.983	138.383	693
+Shizuoka	Sidzuok	JP	Shizuoka	34.983	138.383	693
+Shizuoka	Sidzuoka	JP	Shizuoka	34.983	138.383	693
+Shizuoka	Sizuoka	JP	Shizuoka	34.983	138.383	693
+Shizuoka	Sizuoka-chhi	JP	Shizuoka	34.983	138.383	693
+Shizuoka	sijeuoka si	JP	Shizuoka	34.983	138.383	693
+Shizuoka	sijhu'oka	JP	Shizuoka	34.983	138.383	693
+Sevilla	Sibilia	ES	Andalusia	37.383	-5.973	687
+Sevilla	Siviglia	ES	Andalusia	37.383	-5.973	687
+Sevilla	Sivilja	ES	Andalusia	37.383	-5.973	687
+Situbondo		ID	East Java	-7.706	114.010	686
+Situbondo	Sitoebanda	ID	East Java	-7.706	114.010	686
+Situbondo	Sitoebondo	ID	East Java	-7.706	114.010	686
+Situbondo	Situbando	ID	East Java	-7.706	114.010	686
+Siping		CN	Jilin	43.161	124.378	628
+Siping	Sipingjie	CN	Jilin	43.161	124.378	628
+Siping	si ping	CN	Jilin	43.161	124.378	628
+Siping	si ping jie	CN	Jilin	43.161	124.378	628
+Siping	si ping shi	CN	Jilin	43.161	124.378	628
+Ulyanovsk	Simbir	RU	Ulyanovsk	54.328	48.387	627
+Ulyanovsk	Simbirsk	RU	Ulyanovsk	54.328	48.387	627
+Ulyanovsk	Sinbirsk	RU	Ulyanovsk	54.328	48.387	627
+Djibouti	Sita Jibouti	DJ	Djibouti	11.589	43.145	627
+Stuttgart	si tu jia te	DE	Baden-Wurttemberg	48.782	9.177	613
+Stuttgart	situtigariti	DE	Baden-Wurttemberg	48.782	9.177	613
+Shuangyashan	Siang-ah-san-chhi	CN	Heilongjiang	46.677	131.133	600
+Xinmin	Sin'min'	CN	Liaoning	41.991	122.825	566
+Xinmin	Sinmin	CN	Liaoning	41.991	122.825	566
+Sishui		CN	Shandong	35.649	117.276	552
+Sevastopol	Sivastopol	UA	Sevastopol City	44.608	33.521	548
+Nellore	Simhapuri	IN	Andhra Pradesh	14.450	79.987	548
+Nellore	sinhapuri	IN	Andhra Pradesh	14.450	79.987	548
+Xinzhou	Sin'chzhou	CN	Shanxi	38.409	112.733	545
+Xinzhou	Sin'dzhou	CN	Shanxi	38.409	112.733	545
+Xinzhou	Sin-cou	CN	Shanxi	38.409	112.733	545
+Xinzhou	Sinchow	CN	Shanxi	38.409	112.733	545
+Xinzhou	Sinhsien	CN	Shanxi	38.409	112.733	545
+Xinzhou	sinjeou si	CN	Shanxi	38.409	112.733	545
+Québec	Siudad ti Quebec	CA	Quebec	46.812	-71.215	532
+Assiut	Siut	EG	Asyut	27.181	31.184	529
+Siliguri		IN	West Bengal	26.710	88.429	516
+Siliguri	Silguri	IN	West Bengal	26.710	88.429	516
+Siliguri	Siligun	IN	West Bengal	26.710	88.429	516
+Mianzhu, Deyang, Sichuan	Sichuan	CN	Sichuan	31.338	104.221	510
+Lapu-Lapu City	Siudad ti Lapu-Lapu	PH	Central Visayas	10.310	123.949	498
+Xichang	Sichan	CN	Sichuan	27.896	102.263	482
+Xichang	Sichang	CN	Sichuan	27.896	102.263	482
+Xichang	Sichanghsien	CN	Sichuan	27.896	102.263	482
+Skopje	si ke pu li	MK	Grad Skopje	41.996	21.431	475
+Seeb	Sib	OM	Muscat	23.670	58.189	471
+Seeb	sibeu	OM	Muscat	23.670	58.189	471
+Ciudad Apodaca	Sijudad Apodaka	MX	Nuevo León	25.781	-100.189	467
+Longshan	Sian	CN	Jilin	42.885	125.137	465
+Hsinchu	Sin'chzhu	TW	Taiwan	24.804	120.969	454
+Hsinchu	Sin-chuk-su	TW	Taiwan	24.804	120.969	454
+Hsinchu	Sin-cu	TW	Taiwan	24.804	120.969	454
+Hsinchu	Sin-tek-chhi	TW	Taiwan	24.804	120.969	454
+Hsinchu	Sinhcuz	TW	Taiwan	24.804	120.969	454
+Hsinchu	Sinjhushih	TW	Taiwan	24.804	120.969	454
+Hsinchu	sinju si	TW	Taiwan	24.804	120.969	454
+Stavropol	sitaVroፖል	RU	Stavropol Kray	45.034	41.964	434
+Chimoio	Simojas	MZ	Manica	-19.116	33.483	422
+Chimoio	simoiu	MZ	Manica	-19.116	33.483	422
+Ciudad Bolívar	Siudad Bolivar	VE	Bolívar	8.124	-63.547	413
+Ciudad Bolívar	Siudad Bolivaras	VE	Bolívar	8.124	-63.547	413
+Ciudad Bolívar	si'udada balibhara	VE	Bolívar	8.124	-63.547	413
+Ciudad Bolívar	si'udada bolivara	VE	Bolívar	8.124	-63.547	413
+Ciudad Bolívar	siudad-bolivari	VE	Bolívar	8.124	-63.547	413
+Ciudad Bolívar	siudadeubollibaleu	VE	Bolívar	8.124	-63.547	413
+Ciudad Bolívar	siwadadi bolivari	VE	Bolívar	8.124	-63.547	413
+Szczecin	sicecini	PL	West Pomerania	53.429	14.553	396
+Shibganj	Sibganj	BD	Rajshahi Division	25.001	89.323	379
+Cibinong	Sibinonge	ID	West Java	-6.482	106.854	363
+Cuíto	Silva Porto	AO	Bíe	-12.383	16.933	355
+Sinjhoro		PK	Sindh	26.030	68.809	355
+Sinjhoro	Sinijkhoro	PK	Sindh	26.030	68.809	355
+Sinjhoro	Sinjihoro	PK	Sindh	26.030	68.809	355
+Xilinhot	Silinkhot	CN	Inner Mongolia	43.939	116.070	350
+Sikasso		ML	Sikasso	11.318	-5.667	349
+Sikasso	Sikasas	ML	Sikasso	11.318	-5.667	349
+Sikasso	Sikaso	ML	Sikasso	11.318	-5.667	349
+Sanandaj	Sinandij	IR	Kurdistan Province	35.315	46.999	349
+Sanandaj	Sine	IR	Kurdistan Province	35.315	46.999	349
+Sanandaj	Sinneh	IR	Kurdistan Province	35.315	46.999	349
+Sanandaj	sina	IR	Kurdistan Province	35.315	46.999	349
+Sanandaj	sinih	IR	Kurdistan Province	35.315	46.999	349
+Cabanatuan City	Siudad ti Cabanatuan	PH	Central Luzon	15.486	120.966	344
+Cabanatuan City	Siyudad na Cabanatuan	PH	Central Luzon	15.486	120.966	344
+Simferopol		UA	Crimea	44.957	34.111	336
+Simferopol	Simferepol'	UA	Crimea	44.957	34.111	336
+Simferopol	Simferopal'	UA	Crimea	44.957	34.111	336
+Simferopol	Simferopole	UA	Crimea	44.957	34.111	336
+Simferopol	Simferopoli	UA	Crimea	44.957	34.111	336
+Simferopol	Simferopolis	UA	Crimea	44.957	34.111	336
+Simferopol	Simferopolj	UA	Crimea	44.957	34.111	336
+Simferopol	Simferopolo	UA	Crimea	44.957	34.111	336
+Simferopol	Sinferopol	UA	Crimea	44.957	34.111	336
+Simferopol	Sinferopoli	UA	Crimea	44.957	34.111	336
+Simferopol	simpelopol	UA	Crimea	44.957	34.111	336
+Simferopol	simpheropola	UA	Crimea	44.957	34.111	336
+Ciudad Victoria	Sijudad Viktorija	MX	Tamaulipas	23.741	-99.144	332
+Ciudad Victoria	Siudad Viktorija	MX	Tamaulipas	23.741	-99.144	332
+Ciudad Victoria	si'udada bhiktoriya	MX	Tamaulipas	23.741	-99.144	332
+Ciudad Victoria	si'udada vikatori'a	MX	Tamaulipas	23.741	-99.144	332
+Ciudad Victoria	si'udada viktoriya	MX	Tamaulipas	23.741	-99.144	332
+Ciudad Victoria	siudadeubigtolia	MX	Tamaulipas	23.741	-99.144	332
+Ciudad Victoria	siw dad wik to reiy	MX	Tamaulipas	23.741	-99.144	332
+Ciudad Victoria	siውdadi vikitoriya	MX	Tamaulipas	23.741	-99.144	332
+Smolensk	si mo leng si ke	RU	Smolensk Oblast	54.778	32.051	330
+Smolensk	simolenisiki	RU	Smolensk Oblast	54.778	32.051	330
+Plovdiv	Sinople	BG	Plovdiv	42.154	24.750	329
+Ciudad Obregón	Sijudad Obregon	MX	Sonora	27.486	-109.941	329
+Ciudad Obregón	Siudad Obregon	MX	Sonora	27.486	-109.941	329
+Ciudad Obregón	Siudad Obregonas	MX	Sonora	27.486	-109.941	329
+Ciudad Obregón	siudad-obregoni	MX	Sonora	27.486	-109.941	329
+Ciudad Obregón	siudadeuobeulegon	MX	Sonora	27.486	-109.941	329
+Xingyi	Sinui	CN	Guizhou	25.096	104.906	323
+Shivamogga	simeaga	IN	Karnataka	13.932	75.568	323
+Shivamogga	simoga	IN	Karnataka	13.932	75.568	323
+Shivamogga	sivamogga	IN	Karnataka	13.932	75.568	323
+Zinder	Sinder	NE	Zinder Region	13.807	8.988	319
+Zinder	sinde xr	NE	Zinder Region	13.807	8.988	319
+Şişli		TR	Istanbul	41.060	28.987	315
+Şişli	Sijslij	TR	Istanbul	41.060	28.987	315
+Cincinnati	Sinsinati	US	Ohio	39.127	-84.514	311
+Cincinnati	Sinsinatis	US	Ohio	39.127	-84.514	311
+Cincinnati	Sinsinato	US	Ohio	39.127	-84.514	311
+Cincinnati	Sinsinatti	US	Ohio	39.127	-84.514	311
+Cincinnati	Sinsinnati	US	Ohio	39.127	-84.514	311
+Cincinnati	sinasinati	US	Ohio	39.127	-84.514	311
+Cincinnati	sinsinaeti	US	Ohio	39.127	-84.514	311
+Chinju	Sinsyu	KR	Gyeongsangnam-do	35.193	128.085	307
+Stockton	si tuo ke dun	US	California	37.958	-121.291	306
+Yokkaichi	si ri	JP	Mie	34.967	136.617	305
+Yokkaichi	si ri shi shi	JP	Mie	34.967	136.617	305
+Saint Paul	Sint Pol	US	Minnesota	44.944	-93.093	303
+Saint Paul	Sint-Paul	US	Minnesota	44.944	-93.093	303
+Ciudad del Este	Sijudad del Este	PY	Alto Paraná Department	-25.504	-54.651	302
+Ciudad del Este	Siudad del Este	PY	Alto Paraná Department	-25.504	-54.651	302
+Ciudad del Este	si'udada dela aisate	PY	Alto Paraná Department	-25.504	-54.651	302
+Ciudad del Este	si'udada dela este	PY	Alto Paraná Department	-25.504	-54.651	302
+Ciudad del Este	siudadeudel-eseute	PY	Alto Paraná Department	-25.504	-54.651	302
+Ciudad del Este	siw dad del xe s te	PY	Alto Paraná Department	-25.504	-54.651	302
+Ciudad del Este	siውdadi deል ʿisite	PY	Alto Paraná Department	-25.504	-54.651	302
+Xinyi	Sin'i	CN	Jiangsu	34.384	118.346	301
+Swansea	si wang xi	GB	Wales	51.621	-3.943	300
+Pu'er	Simao	CN	Yunnan	22.789	100.975	297
+Pu'er	Simao Zhen	CN	Yunnan	22.789	100.975	297
+Pu'er	si mao	CN	Yunnan	22.789	100.975	297
+Pu'er	si mao zhen	CN	Yunnan	22.789	100.975	297
+Sinŭiju		KP	P'yŏngan-bukto	40.101	124.398	288
+Sinŭiju	Sin-eui-chu	KP	P'yŏngan-bukto	40.101	124.398	288
+Sinŭiju	Sin-gi-shu	KP	P'yŏngan-bukto	40.101	124.398	288
+Sinŭiju	Sineidzu	KP	P'yŏngan-bukto	40.101	124.398	288
+Sinŭiju	Sinidzsu	KP	P'yŏngan-bukto	40.101	124.398	288
+Sinŭiju	Sinyichju	KP	P'yŏngan-bukto	40.101	124.398	288
+Sinŭiju	Sinyjdzhu	KP	P'yŏngan-bukto	40.101	124.398	288
+Sinŭiju	sin-uiju	KP	P'yŏngan-bukto	40.101	124.398	288
+Sinŭiju	sin-uijusi	KP	P'yŏngan-bukto	40.101	124.398	288
+Sinŭiju	sinu'iju	KP	P'yŏngan-bukto	40.101	124.398	288
+Villa Nicolás Romero	Sijudad Nikolas Romero	MX	México	19.626	-99.316	282
+Villa Nicolás Romero	Siudad Nikolas Romero	MX	México	19.626	-99.316	282
+Sfax	si fa ke si	TN	Sfax Governorate	34.741	10.760	281
+Sfax	siፋkisi	TN	Sfax Governorate	34.741	10.760	281
+St. Louis	Sint-Louis	US	Missouri	38.627	-90.198	280
+Sincelejo		CO	Sucre Department	9.305	-75.391	278
+Sincelejo	Sinselechas	CO	Sucre Department	9.305	-75.391	278
+Sincelejo	Sinselekho	CO	Sucre Department	9.305	-75.391	278
+Sincelejo	sinaselejo	CO	Sucre Department	9.305	-75.391	278
+Sincelejo	siniselejo	CO	Sucre Department	9.305	-75.391	278
+Sincelejo	sinselleho	CO	Sucre Department	9.305	-75.391	278
+Strasbourg	si te la si bao	FR	Grand Est	48.584	7.746	275
+Xingning	Sinnin	CN	Guangdong	24.148	115.723	274
+Baguio	Siyudad na Baguio	PH	Cordillera	16.416	120.593	273
+Sterlitamak	si jie er li ta ma ke	RU	Bashkortostan Republic	53.638	55.953	267
+Shimonoseki	Simanaseki	JP	Yamaguchi	33.955	130.937	266
+Shimonoseki	Simonoseki	JP	Yamaguchi	33.955	130.937	266
+Shimonoseki	Simonoseki-chhi	JP	Yamaguchi	33.955	130.937	266
+Shimonoseki	simonoseki si	JP	Yamaguchi	33.955	130.937	266
+Cité Soleil	Site Soley	HT	Ouest	18.580	-72.338	265
+Sivas		TR	Sivas	39.748	37.016	264
+Sivas	Sivasas	TR	Sivas	39.748	37.016	264
+Sivas	Siwas	TR	Sivas	39.748	37.016	264
+Sivas	sibaseu	TR	Sivas	39.748	37.016	264
+Sivas	sibhasa	TR	Sivas	39.748	37.016	264
+Sivas	sivasa	TR	Sivas	39.748	37.016	264
+Sivas	sivasi	TR	Sivas	39.748	37.016	264
+Bagong Silang	Silang	PH	National Capital Region	14.778	121.045	262
+Antsirabe	Sirabe	MG	Vakinankaratra	-19.866	47.033	261
+Skardu	si ka du	PK	Gilgit-Baltistan	35.298	75.634	260
+Singkawang		ID	West Kalimantan	0.909	108.985	254
+Singkawang	Singkavang	ID	West Kalimantan	0.909	108.985	254
+Sétif	Sitifis	DZ	Sétif	36.191	5.414	252
+San Fernando	Siyudad na San Fernando	PH	Central Luzon	15.034	120.684	251
+Singa		SD	Sennar	13.148	33.931	250
+Singa	Sindscha	SD	Sennar	13.148	33.931	250
+Singa	Sindza	SD	Sennar	13.148	33.931	250
+Singa	Sinja	SD	Sennar	13.148	33.931	250
+Singa	Sinjah	SD	Sennar	13.148	33.931	250
+Singa	siga	SD	Sennar	13.148	33.931	250
+Singa	siniga	SD	Sennar	13.148	33.931	250
+Sinfra		CI	Zanzan District	6.621	-5.911	245
+Syktyvkar	Siktifkar	RU	Komi	61.664	50.816	245
+Syktyvkar	Siktivkar	RU	Komi	61.664	50.816	245
+Syktyvkar	Siktivkara	RU	Komi	61.664	50.816	245
+Syktyvkar	sigtibkaleu	RU	Komi	61.664	50.816	245
+Syktyvkar	sikatavakara	RU	Komi	61.664	50.816	245
+Syktyvkar	sikatibhakara	RU	Komi	61.664	50.816	245
+Syktyvkar	sikitivikari	RU	Komi	61.664	50.816	245
+Syktyvkar	siktyavkara	RU	Komi	61.664	50.816	245
+Sīkar		IN	Rajasthan	27.612	75.140	244
+Ciudad Ojeda	Siudad Ocheda	VE	Zulia	10.202	-71.315	240
+Ciudad Ojeda	siudad-okheda	VE	Zulia	10.202	-71.315	240
+Xiulin	Siulin	CN	Hubei	29.717	112.400	240
+Xiantao	Sientaochen	CN	Hubei	30.371	113.443	239
+Sylhet	Silet	BD	Sylhet Division	24.899	91.872	237
+Sylhet	Silhatas	BD	Sylhet Division	24.899	91.872	237
+Sylhet	Silhatta	BD	Sylhet Division	24.899	91.872	237
+Sylhet	Silhet	BD	Sylhet Division	24.899	91.872	237
+Sylhet	Silkhet	BD	Sylhet Division	24.899	91.872	237
+Sylhet	Silot	BD	Sylhet Division	24.899	91.872	237
+Sylhet	silahata	BD	Sylhet Division	24.899	91.872	237
+Sylhet	sileta	BD	Sylhet Division	24.899	91.872	237
+Sylhet	silles	BD	Sylhet Division	24.899	91.872	237
+Sylhet	siልheti	BD	Sylhet Division	24.899	91.872	237
+Scottsdale	si ke ci dai er	US	Arizona	33.509	-111.899	237
+Xiangxiang	Siangsiang	CN	Hunan	27.733	112.533	235
+Xiangxiang	Siangsianghsien	CN	Hunan	27.733	112.533	235
+Xiangxiang	Siong-hiong-su	CN	Hunan	27.733	112.533	235
+Sivakasi		IN	Tamil Nadu	9.450	77.798	235
+Sivakasi	sibakasi	IN	Tamil Nadu	9.450	77.798	235
+Singida		TZ	Singida	-4.816	34.744	232
+Singida	siniግdiya	TZ	Singida	-4.816	34.744	232
+Spokane	si bo kan	US	Washington	47.660	-117.429	229
+Lucena	Siudad ti Lucena	PH	Calabarzon	13.931	121.617	229
+Ciudad Lineal	siudadeulineal	ES	Madrid	40.445	-3.651	228
+Upper West Side	Side	US	New York	40.787	-73.975	227
+Batu	Sisir	ID	East Java	-7.870	112.528	225
+Sucre	Sik	BO	Chuquisaca Department	-19.033	-65.263	225
+Sinop		BR	Mato Grosso	-11.864	-55.502	224
+Xintai	Sin'taj	CN	Shandong	35.901	117.752	222
+Xintai	Sintai	CN	Shandong	35.901	117.752	222
+Xintai	Sintaihsien	CN	Shandong	35.901	117.752	222
+Xintai	Sintoihsien	CN	Shandong	35.901	117.752	222
+Olongapo	Siyudad na Olongapo	PH	Central Luzon	14.829	120.283	221
+Singrauli		IN	Madhya Pradesh	24.200	82.675	220
+Singrauli	singara'uli	IN	Madhya Pradesh	24.200	82.675	220
+Singrauli	singarauli	IN	Madhya Pradesh	24.200	82.675	220
+Singrauli	sinra'uli	IN	Madhya Pradesh	24.200	82.675	220
+Ciudad Acuña	Siudad Akunja	MX	Coahuila	29.323	-100.952	216
+Xilin Hot	Silinghot	CN	Inner Mongolia	43.967	116.033	213
+Sidi Bel Abbes		DZ	Sidi Bel Abbès	35.190	-0.631	210
+Sidi Bel Abbes	Sid Bel Abbes	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Sidi Bel Abbes	Sidi Bel Abbas	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Sidi Bel Abbes	Sidi Bel Abes	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Sidi Bel Abbes	Sidi Belabbas	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Sidi Bel Abbes	Sidi Belɛebbas	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Sidi Bel Abbes	Sidi Bilabbas	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Sidi Bel Abbes	Sidi Bu-l-Abbas	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Sidi Bel Abbes	Sidi bel Abesas	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Sidi Bel Abbes	Sidi-Bal-Abbes	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Sidi Bel Abbes	Sidy-Bel'-Abes	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Sidi Bel Abbes	sidi bela abasa	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Sidi Bel Abbes	sidi bela abbasa	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Sidi Bel Abbes	sidi bela abbesa	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Sidi Bel Abbes	sidi beል ʾabasi	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Sidi Bel Abbes	sidibel-abeseu	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Xizhi	Sichzhi	TW	Taipei	25.066	121.660	205
+Xizhi	Sidzi	TW	Taipei	25.066	121.660	205
+Xizhi	Sijhih	TW	Taipei	25.066	121.660	205
+Xizhi	Sip-chu-khi	TW	Taipei	25.066	121.660	205
+Xizhi	sijeugu	TW	Taipei	25.066	121.660	205
+Secunderabad	sikandarabada	IN	Telangana	17.504	78.543	204
+Secunderabad	sikindrabad	IN	Telangana	17.504	78.543	204
+Swindon	si wen dun	GB	England	51.558	-1.781	202
+Cypress	Sijpress	US	Texas	29.969	-95.697	201
+Sirjan		IR	Kerman	29.451	55.681	200
+Sirjan	Sircan	IR	Kerman	29.451	55.681	200
+Sirjan	Sirdschan	IR	Kerman	29.451	55.681	200
+Sirjan	Sirdzan	IR	Kerman	29.451	55.681	200
+Sirjan	Sirdzhan	IR	Kerman	29.451	55.681	200
+Sirjan	sirajana	IR	Kerman	29.451	55.681	200
+Sibu		MY	Sarawak	2.300	111.817	198
+Sibu	Siboe	MY	Sarawak	2.300	111.817	198
+Ciudad Madero	Siudad Maderas	MX	Tamaulipas	22.247	-97.837	197
+Ciudad Madero	Siudad Madero	MX	Tamaulipas	22.247	-97.837	197
+Severodvinsk	Siewierodwinsk	RU	Arkhangelskaya	64.558	39.830	194
+Syzran	Sizranj	RU	Samara Oblast	53.158	48.468	189
+Cienfuegos	Sienfuegos	CU	Cienfuegos Province	22.147	-80.448	187
+Cienfuegos	Sienfuehgos	CU	Cienfuegos Province	22.147	-80.448	187
+Cienfuegos	si'enaphi'egosa	CU	Cienfuegos Province	22.147	-80.448	187
+Cienfuegos	sienpuegosi	CU	Cienfuegos Province	22.147	-80.448	187
+Cienfuegos	siyenaphuyegosa	CU	Cienfuegos Province	22.147	-80.448	187
+Cienfuegos	siyeniፉʿegosi	CU	Cienfuegos Province	22.147	-80.448	187
+Skikda	si ji ke da	DZ	Skikda	36.876	6.909	183
+Skikda	sikikida	DZ	Skikda	36.876	6.909	183
+Singosari		ID	East Java	-7.892	112.666	183
+Singosari	Singasari	ID	East Java	-7.892	112.666	183
+Sirsa		IN	Haryana	29.535	75.029	183
+Sirsa	sirasa	IN	Haryana	29.535	75.029	183
+Sacaba	sikaba	BO	Cochabamba	-17.398	-66.038	181
+Shivpuri	si xi wo pu li	IN	Madhya Pradesh	25.424	77.662	180
+Shivpuri	sibapuri	IN	Madhya Pradesh	25.424	77.662	180
+Shivpuri	sivapuri	IN	Madhya Pradesh	25.424	77.662	180
+Si Racha		TH	Chon Buri	13.173	100.932	179
+Si Racha	Siracha (gorod)	TH	Chon Buri	13.173	100.932	179
+Silchar		IN	Assam	24.827	92.798	179
+Silchar	silacara	IN	Assam	24.827	92.798	179
+Silchar	silacara-nagaram	IN	Assam	24.827	92.798	179
+Spring Valley	si pu lin wa li	US	Nevada	36.108	-115.245	178
+Sittwe		MM	Rakhine	20.146	92.898	178
+Sittwe	Sittvi	MM	Rakhine	20.146	92.898	178
+Sittwe	Situe	MM	Rakhine	20.146	92.898	178
+Sittwe	Situeh	MM	Rakhine	20.146	92.898	178
+Sittwe	Sitve	MM	Rakhine	20.146	92.898	178
+Sittwe	sitave	MM	Rakhine	20.146	92.898	178
+Sittwe	siteuwe	MM	Rakhine	20.146	92.898	178
+Sittwe	sitiwe	MM	Rakhine	20.146	92.898	178
+Sittwe	sitta'oye	MM	Rakhine	20.146	92.898	178
+Xindi	Sindi	CN	Hubei	29.817	113.467	176
+Xindi	Sing Ti	CN	Hubei	29.817	113.467	176
+Xindi	Singti	CN	Hubei	29.817	113.467	176
+Xindi	Sinti	CN	Hubei	29.817	113.467	176
+Siverek		TR	Şanlıurfa	37.755	39.317	175
+Siverek	Sivereke	TR	Şanlıurfa	37.755	39.317	175
+Jiutai	Siakiutai	CN	Jilin	44.151	125.830	175
+Chhindwāra	Sindwara	IN	Madhya Pradesh	22.057	78.940	175
+Shimla	Simla	IN	Himachal Pradesh	31.104	77.167	174
+Shimla	simala	IN	Himachal Pradesh	31.104	77.167	174
+Shimla	sinla	IN	Himachal Pradesh	31.104	77.167	174
+Sioux Falls		US	South Dakota	43.544	-96.728	172
+Sioux Falls	Siou Fols	US	South Dakota	43.544	-96.728	172
+Sioux Falls	Siuks Fols	US	South Dakota	43.544	-96.728	172
+Sioux Falls	siyuka folsa	US	South Dakota	43.544	-96.728	172
+Dagupan	Siyudad na Dagupan	PH	Ilocos	16.043	120.333	171
+Springfield	si pu lin fei er de	US	Missouri	37.215	-93.298	170
+Jamālpur	Singhjani	BD	Mymensingh Division	24.920	89.948	168
+Songcheng	Siapo	CN	Fujian	26.882	120.001	166
+Songcheng	Siapu	CN	Fujian	26.882	120.001	166
+Songcheng	Siapu-hsien	CN	Fujian	26.882	120.001	166
+Sītāpur		IN	Uttar Pradesh	27.562	80.683	164
+Sidon		LB	South Governorate	33.558	35.371	164
+Sidon	Sidona	LB	South Governorate	33.558	35.371	164
+Sidon	Sidonas	LB	South Governorate	33.558	35.371	164
+Sidon	Sidone	LB	South Governorate	33.558	35.371	164
+Sidon	Sidoni	LB	South Governorate	33.558	35.371	164
+Sidon	Sidun	LB	South Governorate	33.558	35.371	164
+Sidon	Sidѡnu	LB	South Governorate	33.558	35.371	164
+Sidon	si dxn	LB	South Governorate	33.558	35.371	164
+Sidon	sidana	LB	South Governorate	33.558	35.371	164
+'s-Hertogenbosch	Silva Ducis	NL	North Brabant	51.699	5.304	161
+Sitiawan		MY	Perak	4.217	100.700	156
+Sitiawan	Simpang Ampat	MY	Perak	4.217	100.700	156
+Sitiawan	Sitiavan	MY	Perak	4.217	100.700	156
+Xinqiao	Sinciao	CN	Shanghai	31.065	121.308	156
+Springfield	si pu lin fei er de	US	Massachusetts	42.101	-72.590	154
+Jackson	Siti of Dzhekson	US	Mississippi	32.299	-90.185	154
+Sinp’o		KP	South Hamgyong	40.040	128.194	153
+Sinp’o	Sinpkho	KP	South Hamgyong	40.040	128.194	153
+Sinp’o	sinpo	KP	South Hamgyong	40.040	128.194	153
+Simele		IQ	Duhok	36.858	42.850	153
+Sumayl	Simayl	IQ	Duhok	36.858	42.848	153
+Sumayl	Simel	IQ	Duhok	36.858	42.848	153
+Stavanger	sitavanigeri	NO	Rogaland	58.970	5.733	152
+Sykhiv	Sichow	UA	Lviv	49.794	24.063	151
+Sykhiv	Sikhiv	UA	Lviv	49.794	24.063	151
+Sykhiv	Sikhov	UA	Lviv	49.794	24.063	151
+Sykhiv	Sikhuv	UA	Lviv	49.794	24.063	151
+Split	si pu li te	HR	Split-Dalmatia	43.509	16.439	150
+Siguiri		GN	Kankan Region	11.423	-9.169	148
+Siguiri	Sigiri	GN	Kankan Region	11.423	-9.169	148
+Ruda Śląska	Silezijos Ruda	PL	Silesia	50.258	18.856	146
+Xinji	Sin'tszi	CN	Hebei	37.926	115.219	146
+Xinji	Sinczi	CN	Hebei	37.926	115.219	146
+Syracuse	Siracusa	US	New York	43.048	-76.147	144
+Syracuse	Sirak'jus	US	New York	43.048	-76.147	144
+Syracuse	Sirakjus	US	New York	43.048	-76.147	144
+Syracuse	Sirakjuz	US	New York	43.048	-76.147	144
+Syracuse	Sirakuso	US	New York	43.048	-76.147	144
+Syracuse	Sirakuz	US	New York	43.048	-76.147	144
+Syracuse	sileokyuseu	US	New York	43.048	-76.147	144
+Syracuse	sirekyuja	US	New York	43.048	-76.147	144
+Shillong	Silongas	IN	Meghalaya	25.569	91.883	143
+Shillong	silam	IN	Meghalaya	25.569	91.883	143
+Shillong	silamga	IN	Meghalaya	25.569	91.883	143
+Shillong	silanga	IN	Meghalaya	25.569	91.883	143
+Shillong	sillang	IN	Meghalaya	25.569	91.883	143
+Shillong	silleann	IN	Meghalaya	25.569	91.883	143
+Shillong	sillong	IN	Meghalaya	25.569	91.883	143
+Shillong	silonga	IN	Meghalaya	25.569	91.883	143
+Ciego de Ávila	Siebo de Avila	CU	Ciego de Ávila Province	21.842	-78.760	142
+Ciego de Ávila	Siego de Avila	CU	Ciego de Ávila Province	21.842	-78.760	142
+Ciego de Ávila	si'ego de avila	CU	Ciego de Ávila Province	21.842	-78.760	142
+Ciego de Ávila	si'ego de evila	CU	Ciego de Ávila Province	21.842	-78.760	142
+Ciego de Ávila	siyego de ebhila	CU	Ciego de Ávila Province	21.842	-78.760	142
+Ciego de Ávila	siʿego de ʿevila	CU	Ciego de Ávila Province	21.842	-78.760	142
+Sinch’ŏn-ŭp		KP	South Hwanghae	38.353	125.484	141
+Sinch’ŏn-ŭp	Sinch'on-ni	KP	South Hwanghae	38.353	125.484	141
+Sinch’ŏn-ŭp	Sincheoneup	KP	South Hwanghae	38.353	125.484	141
+Sinch’ŏn-ŭp	Sinchon-Up	KP	South Hwanghae	38.353	125.484	141
+Sinch’ŏn-ŭp	sincheon-eub	KP	South Hwanghae	38.353	125.484	141
+Shinyanga	Sinjanga	TZ	Shinyanga	-3.664	33.421	140
+Shinyanga	sin'yanga	TZ	Shinyanga	-3.664	33.421	140
+Shinyanga	siniang-ga	TZ	Shinyanga	-3.664	33.421	140
+Shinyanga	siniyanga	TZ	Shinyanga	-3.664	33.421	140
+Siem Reap		KH	Siem Reap	13.362	103.861	139
+Siem Reap	Siem Reab	KH	Siem Reap	13.362	103.861	139
+Siem Reap	Siemrap	KH	Siem Reap	13.362	103.861	139
+Siem Reap	Siemreab	KH	Siem Reap	13.362	103.861	139
+Siem Reap	Siemreabas	KH	Siem Reap	13.362	103.861	139
+Siem Reap	Siemreap	KH	Siem Reap	13.362	103.861	139
+Siem Reap	Sijem Reap	KH	Siem Reap	13.362	103.861	139
+Siem Reap	si'ama ri'apa	KH	Siem Reap	13.362	103.861	139
+Siem Reap	siemleapeu	KH	Siem Reap	13.362	103.861	139
+Siem Reap	siemlib	KH	Siem Reap	13.362	103.861	139
+Siem Reap	sima ripa	KH	Siem Reap	13.362	103.861	139
+Siem Reap	siyema ripa	KH	Siem Reap	13.362	103.861	139
+Siem Reap	siም riፑ	KH	Siem Reap	13.362	103.861	139
+Sidoarjo		ID	East Java	-7.448	112.718	139
+Sidoarjo	Sidaardja	ID	East Java	-7.448	112.718	139
+Sidoarjo	Sidoardio	ID	East Java	-7.448	112.718	139
+Sidoarjo	Sidoardja	ID	East Java	-7.448	112.718	139
+Sidoarjo	Sidoardjo	ID	East Java	-7.448	112.718	139
+Sidoarjo	Sidoarijo	ID	East Java	-7.448	112.718	139
+Sidoarjo	Sidohardjo	ID	East Java	-7.448	112.718	139
+Stockport	si tuo ke bo te	GB	England	53.410	-2.158	139
+Fuyu	Sincheng	CN	Jilin	45.183	124.817	139
+Srikakulam	si li jia gu lan	IN	Andhra Pradesh	18.299	83.898	138
+Xiayang	Siajang	CN	Shanghai	31.150	121.116	137
+Siwān		IN	Bihar	26.221	84.356	135
+Siwān	Sivan	IN	Bihar	26.221	84.356	135
+Sibiu		RO	Sibiu County	45.800	24.150	134
+Sibiu	Sibin	RO	Sibiu County	45.800	24.150	134
+Sibiu	Simpiou	RO	Sibiu County	45.800	24.150	134
+Sibiu	sibi xu	RO	Sibiu County	45.800	24.150	134
+Sibiu	sibi'u	RO	Sibiu County	45.800	24.150	134
+Sibiu	sibiva	RO	Sibiu County	45.800	24.150	134
+Sibiu	sibiው	RO	Sibiu County	45.800	24.150	134
+Singaraja		ID	Bali	-8.112	115.088	134
+Singaraja	Singaradja	ID	Bali	-8.112	115.088	134
+Singaraja	Singaradzha	ID	Bali	-8.112	115.088	134
+Sinnūris		EG	Faiyum	29.413	30.866	134
+Schaerbeek	si ha er bei ke	BE	Brussels Capital	50.869	4.377	133
+Silifke		TR	Mersin	36.378	33.934	133
+Silifke	Silifka	TR	Mersin	36.378	33.934	133
+Sterling Heights	si te ling hai ci	US	Michigan	42.580	-83.030	132
+Zipaquirá	Sipakira	CO	Cundinamarca	5.022	-74.005	130
+Zipaquirá	sipakila	CO	Cundinamarca	5.022	-74.005	130
+Cedar Rapids	Sidar Rapids	US	Iowa	42.008	-91.644	130
+Cedar Rapids	Sidur Rapids	US	Iowa	42.008	-91.644	130
+Cedar Rapids	sidara repidsa	US	Iowa	42.008	-91.644	130
+Cedar Rapids	sideolaepijeu	US	Iowa	42.008	-91.644	130
+Nablus	Sichem	PS	West Bank	32.221	35.254	130
+Nablus	Sihhem	PS	West Bank	32.221	35.254	130
+Nablus	Siquem	PS	West Bank	32.221	35.254	130
+Sīdī Ḥusayn		TN	Tunis Governorate	36.756	10.118	130
+Sīdī Ḥusayn	Sidi Khusajn	TN	Tunis Governorate	36.756	10.118	130
+Sennar	Sinnar	SD	Sennar	13.569	33.567	130
+Stamford	si tan fu	US	Connecticut	41.053	-73.539	129
+Sīnah		IQ	Duhok	36.809	43.039	129
+Sīnah	Sinakh	IQ	Duhok	36.809	43.039	129
+Sīnah	Sine	IQ	Duhok	36.809	43.039	129
+Serpukhov	Sierpuchow	RU	Moscow Oblast	54.920	37.416	128
+Serpukhov	Sierpukhovo	RU	Moscow Oblast	54.920	37.416	128
+Siheungdong		KR	Seoul	37.452	126.911	128
+Siheungdong	Sihung-ni	KR	Seoul	37.452	126.911	128
+Siheungdong	Sikheungdong	KR	Seoul	37.452	126.911	128
+Sirajganj		BD	Rajshahi Division	24.458	89.708	127
+Sirajganj	Siradzhgandzh	BD	Rajshahi Division	24.458	89.708	127
+Sirajganj	Siranganj	BD	Rajshahi Division	24.458	89.708	127
+Sirajganj	sirajaganja	BD	Rajshahi Division	24.458	89.708	127
+Siguatepeque		HN	Comayagua Department	14.597	-87.831	127
+Siguatepeque	Siguatepeke	HN	Comayagua Department	14.597	-87.831	127
+Simi Valley		US	California	34.269	-118.781	127
+Simi Valley	Simi Vali	US	California	34.269	-118.781	127
+Simi Valley	Simi-Vehlli	US	California	34.269	-118.781	127
+Simi Valley	Simi-Velli	US	California	34.269	-118.781	127
+Simi Valley	Simih	US	California	34.269	-118.781	127
+Simi Valley	Simiopolis	US	California	34.269	-118.781	127
+Simi Valley	simi bhyali	US	California	34.269	-118.781	127
+Simi Valley	simibaelli	US	California	34.269	-118.781	127
+Jorhat	Sibsagar	IN	Assam	26.758	94.203	127
+Xiazhen	Siazhen	CN	Shandong	34.802	117.112	126
+As Sinbillāwayn	Sinbillāwayn	EG	Dakahlia	30.883	31.463	124
+Toba Tek Singh	Singh	PK	Punjab	30.971	72.483	123
+Xiangcheng	Siangyun	CN	Yunnan	25.467	100.562	122
+Siracusa		IT	Sicily	37.075	15.287	122
+Siracusa	Sioracus	IT	Sicily	37.075	15.287	122
+Siracusa	Siracuesa	IT	Sicily	37.075	15.287	122
+Siracusa	Siracuxa	IT	Sicily	37.075	15.287	122
+Siracusa	Siracuza	IT	Sicily	37.075	15.287	122
+Siracusa	Sirakueza	IT	Sicily	37.075	15.287	122
+Siracusa	Sirakusa	IT	Sicily	37.075	15.287	122
+Siracusa	Sirakuz	IT	Sicily	37.075	15.287	122
+Siracusa	Sirakuza	IT	Sicily	37.075	15.287	122
+Siracusa	Sirakuzae	IT	Sicily	37.075	15.287	122
+Siracusa	Sirakuzai	IT	Sicily	37.075	15.287	122
+Siracusa	Sirakuzas	IT	Sicily	37.075	15.287	122
+Siracusa	Sirakuze	IT	Sicily	37.075	15.287	122
+Siracusa	Sirakuzo	IT	Sicily	37.075	15.287	122
+Siracusa	Sirakuzy	IT	Sicily	37.075	15.287	122
+Siracusa	si ra ku sa	IT	Sicily	37.075	15.287	122
+Siracusa	silakusa	IT	Sicily	37.075	15.287	122
+Stara Zagora	sitara zagora	BG	Stara Zagora	42.432	25.643	122
+Hartford	Siti of Khartford	US	Connecticut	41.764	-72.685	121
+Silang		PH	Calabarzon	14.216	120.971	119
+Cavite City	Siyudad na Cavite	PH	Calabarzon	14.484	120.899	116
+Silopi		TR	Şırnak	37.244	42.463	115
+Silopi	Sil'opi	TR	Şırnak	37.244	42.463	115
+Simões Filho		BR	Bahia	-12.784	-38.404	115
+Simões Filho	Simoes Fil'jo	BR	Bahia	-12.784	-38.404	115
+Springfield	si pu lin fei er de	US	Illinois	39.802	-89.644	114
+Springfield	siፕriniግፊልdi	US	Illinois	39.802	-89.644	114
+Siirt		TR	Siirt	37.929	41.941	114
+Siirt	Sirtas	TR	Siirt	37.929	41.941	114
+Siirt	siileuteu	TR	Siirt	37.929	41.941	114
+Siirt	siirti	TR	Siirt	37.929	41.941	114
+Laoag	Siyudad na Laoag	PH	Ilocos	18.198	120.596	112
+Xigang	Sigan	CN	Ningxia	38.553	106.348	112
+Encheng	si cheng	CN	Guangdong	22.187	112.304	111
+Seversk	Siewiersk	RU	Tomsk Oblast	56.601	84.886	110
+Sergiyev Posad	Siergijew Posad	RU	Moscow Oblast	56.312	38.139	109
+Sehore	sihora	IN	Madhya Pradesh	23.200	77.083	109
+Siegen		DE	North Rhine-Westphalia	50.875	8.024	107
+Bagong Silangan	Silangan	PH	National Capital Region	14.706	121.108	107
+Sirte		LY	Surt	31.209	16.589	107
+Sirte	Siirtee	LY	Surt	31.209	16.589	107
+Sirte	Sirta	LY	Surt	31.209	16.589	107
+Sirte	Sirto	LY	Surt	31.209	16.589	107
+Sirte	sileute	LY	Surt	31.209	16.589	107
+Sirte	sirate	LY	Surt	31.209	16.589	107
+Sirte	sirite	LY	Surt	31.209	16.589	107
+Sydney	Sidnef	CA	Nova Scotia	46.135	-60.183	106
+Sydney	Sidneja	CA	Nova Scotia	46.135	-60.183	106
+Sydney	Sidnejus	CA	Nova Scotia	46.135	-60.183	106
+Sydney	Sidney	CA	Nova Scotia	46.135	-60.183	106
+Sydney	Sidni	CA	Nova Scotia	46.135	-60.183	106
+Sydney	sidani	CA	Nova Scotia	46.135	-60.183	106
+Sydney	sideuni	CA	Nova Scotia	46.135	-60.183	106
+Sydney	sidnei	CA	Nova Scotia	46.135	-60.183	106
+Sydney	sidniy	CA	Nova Scotia	46.135	-60.183	106
+Xinghua	Sinkhua	CN	Jiangsu	32.939	119.834	106
+Zhonghe	Siushan	CN	Chongqing	28.450	108.989	105
+Zhonghe	Siushan-hsien	CN	Chongqing	28.450	108.989	105
+Yuxi	Sinhing	CN	Yunnan	24.355	102.542	104
+Yuxi	Sinhingchow	CN	Yunnan	24.355	102.542	104
+Sidi Slimane		MA	Rabat-Salé-Kénitra	34.265	-5.926	102
+Sidi Slimane	Sidi Slamain	MA	Rabat-Salé-Kénitra	34.265	-5.926	102
+Simmering		AT	Vienna	48.183	16.433	101
+Nāḩiyat al Iskandarīyah	Sikandariyeh	IQ	Babil	32.887	44.346	101
+Si Maha Phot		TH	Prachin Buri	13.966	101.514	101
+Si Maha Phot	Si Makha Fot	TH	Prachin Buri	13.966	101.514	101
+Xinzhai	Sinchai	CN	Shandong	36.400	118.617	100
+Xinzhai	Sinzhai	CN	Shandong	36.400	118.617	100
+Inda Silasē	Silasē	ET	Tigray	14.103	38.283	100
+Seri Manjung	si li man rong	MY	Perak	4.199	100.670	100
+Sino-Singapore Tianjin Eco-city		CN	Tianjin	39.153	117.784	100
+Sino-Singapore Tianjin Eco-city	Singapore Tianjin Eco city	CN	Tianjin	39.153	117.784	100
+Sino-Singapore Tianjin Eco-city	Sino-Sinapore Tjan'czin Eko	CN	Tianjin	39.153	117.784	100
+Xixiang	Sisiang-hsien	CN	Shaanxi	32.987	107.764	100
+Santiago de Compostela	Sint-Djake-el-Galice	ES	Galicia	42.881	-8.546	100
+Šiauliai		LT	Siauliai	55.933	23.317	99
+Šiauliai	Siaouliai	LT	Siauliai	55.933	23.317	99
+Šiauliai	Siaule	LT	Siauliai	55.933	23.317	99
+Šiauliai	Siauliu	LT	Siauliai	55.933	23.317	99
+Šiauliai	si'a'uli'a'i	LT	Siauliai	55.933	23.317	99
+Šiauliai	siyauliya'i	LT	Siauliai	55.933	23.317	99
+Siverskodonetsk		UA	Luhansk	48.944	38.488	99
+Siverskodonetsk	Sievierodonetsk	UA	Luhansk	48.944	38.488	99
+Siverskodonetsk	Sivers'kodonec'k	UA	Luhansk	48.944	38.488	99
+Xingcheng	Sinchehn	CN	Liaoning	40.617	120.717	99
+Słupsk	si wu pu si ke	PL	Pomerania	54.464	17.029	99
+Serov	Sierow	RU	Sverdlovsk Oblast	59.597	60.586	98
+Flint	Siti of Flint	US	Michigan	43.013	-83.687	98
+Silvassa		IN	Dadra and Nagar Haveli and Daman and Diu	20.274	72.997	98
+Silvassa	Silvasa	IN	Dadra and Nagar Haveli and Daman and Diu	20.274	72.997	98
+Silvassa	silabas'sa	IN	Dadra and Nagar Haveli and Daman and Diu	20.274	72.997	98
+Silvassa	silabhasa	IN	Dadra and Nagar Haveli and Daman and Diu	20.274	72.997	98
+Silvassa	silavasa	IN	Dadra and Nagar Haveli and Daman and Diu	20.274	72.997	98
+Silvassa	silbasa	IN	Dadra and Nagar Haveli and Daman and Diu	20.274	72.997	98
+Molenbeek-Saint-Jean	Sint-Jans-Molenbeek	BE	Brussels Capital	50.850	4.312	97
+Shibata	Sibata	JP	Niigata	37.950	139.333	96
+Shibata	Sibata-chhi	JP	Niigata	37.950	139.333	96
+Shibata	sibata si	JP	Niigata	37.950	139.333	96
+Stellenbosch	si tai lun bo si	ZA	Western Cape	-33.935	18.867	96
+Shimada	Simada	JP	Shizuoka	34.817	138.183	96
+Shimada	Simada-chhi	JP	Shizuoka	34.817	138.183	96
+Shimada	simada si	JP	Shizuoka	34.817	138.183	96
+Shkodër	sikwederi	AL	Shkodër County	42.068	19.513	96
+Shenjiamen	Sinkeamun	CN	Zhejiang	29.958	122.298	95
+Yotsukaidō	si jie dao	JP	Chiba	35.650	140.167	95
+Yotsukaidō	si jie dao shi	JP	Chiba	35.650	140.167	95
+Xiaoshan	Siaoshan	CN	Zhejiang	30.167	120.259	95
+Xiaoshan	Siaoshanhsien	CN	Zhejiang	30.167	120.259	95
+Spokane Valley	si bo kan gu	US	Washington	47.673	-117.239	95
+Clementi Housing Estate	Sit Estate	SG		1.316	103.765	92
+Sibolga		ID	North Sumatra	1.740	98.781	92
+Stevenage	si di fu ni qi	GB	England	51.902	-0.203	92
+Xingren	Sincheng	CN	Guizhou	25.433	105.233	92
+Chinhoyi	Sinoia	ZW	Mashonaland West	-17.367	30.200	91
+Xihe	Sihochen	CN	Hubei	31.686	113.466	90
+Dubai Silicon Oasis	Silicon Oasis	AE	Dubai	25.120	55.387	90
+Shahdol	si ha he duo er	IN	Madhya Pradesh	23.294	81.362	89
+Ciénaga	Sienaga	CO	Magdalena Department	11.007	-74.248	88
+Kozan	Sis	TR	Adana	37.455	35.816	88
+Citrus Heights	Sitrus Khajts	US	California	38.707	-121.281	87
+Chino	sino	US	California	34.012	-117.689	86
+Sintang		ID	West Kalimantan	0.067	111.500	85
+Xiannü	Siennumiao	CN	Jiangsu	32.428	119.560	84
+Cicero	Siseras	US	Illinois	41.846	-87.754	84
+Cicero	Sisero	US	Illinois	41.846	-87.754	84
+Cicero	siseolo	US	Illinois	41.846	-87.754	84
+Cianorte	Sianorte	BR	Paraná	-23.663	-52.605	84
+Sliven	si li wen	BG	Sliven	42.686	26.326	84
+Sliven	siliveni	BG	Sliven	42.686	26.326	84
+Sirsilla		IN	Telangana	18.389	78.810	83
+Sirsilla	sirisilla	IN	Telangana	18.389	78.810	83
+Sinwŏn-ŭp		KP	South Hwanghae	38.235	125.762	83
+Sinwŏn-ŭp	Sinwon-eup	KP	South Hwanghae	38.235	125.762	83
+Sinwŏn-ŭp	Sinwon-ni	KP	South Hwanghae	38.235	125.762	83
+Sinwŏn-ŭp	sin-won-eub	KP	South Hwanghae	38.235	125.762	83
+San Fernando	Siyudad na San Fernando	PH	Ilocos	16.616	120.317	83
+Sioux City		US	Iowa	42.500	-96.400	83
+Sioux City	Siouks Siti	US	Iowa	42.500	-96.400	83
+Shikokuchūō	si guo zhong yang	JP	Ehime	33.975	133.549	83
+Sidi Kacem		MA	Rabat-Salé-Kénitra	34.221	-5.708	83
+Sidi Kacem	Sidi Qacem	MA	Rabat-Salé-Kénitra	34.221	-5.708	83
+Sidi Kacem	Sidi Qasim	MA	Rabat-Salé-Kénitra	34.221	-5.708	83
+Sinhyeon		KR	Gyeongsangnam-do	34.883	128.627	83
+Sinhyeon	Sinhyon	KR	Gyeongsangnam-do	34.883	128.627	83
+Xindian	Sintien	CN	Shandong	36.797	118.294	83
+Fatsa	Side	TR	Ordu	41.029	37.500	82
+Scunthorpe	si ken suo pu	GB	England	53.579	-0.654	82
+Žilina	Silina	SK	Žilina Region	49.223	18.739	81
+Žilina	Sillein	SK	Žilina Region	49.223	18.739	81
+Srikalahasti	si li ka la ha si di	IN	Andhra Pradesh	13.755	79.701	80
+Xigazê	Sigace	CN	Tibet	29.250	88.883	80
+Xigazê	Sigatse	CN	Tibet	29.250	88.883	80
+Xigazê	Siketze	CN	Tibet	29.250	88.883	80
+Xigazê	sikkajje	CN	Tibet	29.250	88.883	80
+Sylmar	Silmar	US	California	34.308	-118.449	80
+Cyberjaya	sibexr ca ya	MY	Selangor	2.923	101.657	79
+Yanta	Sinhsien	CN	Shandong	36.241	115.667	79
+Xinzhou	Sinchow	CN	Hubei	30.867	114.800	79
+Sagaing	Sitkaing	MM	Sagaing Region	21.879	95.980	79
+Sirs al Layyānah		EG	Monufia	30.443	30.970	78
+Sirs al Layyānah	Sirs al-Liyyan	EG	Monufia	30.443	30.970	78
+Sirs al Layyānah	Sirs el Laiana	EG	Monufia	30.443	30.970	78
+Sirs al Layyānah	Sirs el Laiyana	EG	Monufia	30.443	30.970	78
+Sirs al Layyānah	Sirs el-Laiyan	EG	Monufia	30.443	30.970	78
+Xixiang	Sinon	CN	Guangdong	22.593	113.889	78
+Siedlce		PL	Mazovia	52.168	22.290	77
+Siedlce	siedeulche	PL	Mazovia	52.168	22.290	77
+Scranton	si ke lan dun	US	Pennsylvania	41.409	-75.665	77
+Shirpur	sirapura	IN	Maharashtra	21.348	74.880	77
+Shirpur	sirpur	IN	Maharashtra	21.348	74.880	77
+Shirpur	sirpura	IN	Maharashtra	21.348	74.880	77
+Shiki	Siki	JP	Saitama	35.833	139.583	76
+Qingquan	Sishui	CN	Hubei	30.451	115.256	76
+Shibukawa	Sibukava	JP	Gunma	36.483	139.000	76
+Shibukawa	Sibukawa	JP	Gunma	36.483	139.000	76
+Shibukawa	Sibukawa-chhi	JP	Gunma	36.483	139.000	76
+Shibukawa	sibukawa si	JP	Gunma	36.483	139.000	76
+Sindhnūr		IN	Karnataka	15.770	76.756	76
+Schiedam	si xi dan	NL	South Holland	51.919	4.389	75
+Döbling	Sievering	AT	Vienna	48.250	16.333	75
+Srivilliputhur	si li wei li pu tu er	IN	Tamil Nadu	9.513	77.634	75
+Shangmei	Sinhwa	CN	Hunan	27.743	111.296	75
+Shangmei	Sinhwa-hsien	CN	Hunan	27.743	111.296	75
+Xinying	Sin-iâⁿ-khu	TW	Taiwan	23.307	120.311	75
+Xinying	Sin-jing	TW	Taiwan	23.307	120.311	75
+Xinying	Sin-yang-khi	TW	Taiwan	23.307	120.311	75
+Xinying	Sinying	TW	Taiwan	23.307	120.311	75
+Xinying	sin-ing gu	TW	Taiwan	23.307	120.311	75
+Yotsuya	si gu	JP	Tokyo	35.690	139.716	75
+Yotsuya	sitsu gu	JP	Tokyo	35.690	139.716	75
+Ciudad Real	siudadeuleal	ES	Castille-La Mancha	38.986	-3.929	75
+Vedado del Cotorro	Siboney	CU	Havana	23.050	-82.250	75
+Huicheng	Sihsien	CN	Anhui	29.869	118.434	74
+Silao de la Victoria		MX	Guanajuato	20.944	-101.427	74
+Silao de la Victoria	Silao de la Viktorija	MX	Guanajuato	20.944	-101.427	74
+Sipalay		PH	Western Visayas	9.752	122.404	74
+Sikandarābād		IN	Uttar Pradesh	28.452	77.700	73
+Sikandarābād	Sikandrabad	IN	Uttar Pradesh	28.452	77.700	73
+Kadiyivka	si da han nuo fu	UA	Luhansk	48.568	38.644	73
+Siemianowice Śląskie		PL	Silesia	50.327	19.029	73
+Siemianowice Śląskie	Siemianowitz	PL	Silesia	50.327	19.029	73
+Siemianowice Śląskie	Silezijos Semianovicai	PL	Silesia	50.327	19.029	73
+Siemianowice Śląskie	siemianobichesillongseukie	PL	Silesia	50.327	19.029	73
+Sihanoukville		KH	Preah Sihanouk	10.609	103.530	73
+Sihanoukville	Sianukvil'	KH	Preah Sihanouk	10.609	103.530	73
+Sihanoukville	Sihanukville	KH	Preah Sihanouk	10.609	103.530	73
+Sihanoukville	Sikanonville	KH	Preah Sihanouk	10.609	103.530	73
+Sihanoukville	sih nu will	KH	Preah Sihanouk	10.609	103.530	73
+Sihanoukville	sihanauka vila	KH	Preah Sihanouk	10.609	103.530	73
+Sihanoukville	sihanaukabhila	KH	Preah Sihanouk	10.609	103.530	73
+Sihanoukville	sihanaukavile	KH	Preah Sihanouk	10.609	103.530	73
+Sihanoukville	sihanukiviል	KH	Preah Sihanouk	10.609	103.530	73
+Sitrah		BH	Manama	26.155	50.621	73
+Sitrah	sitrat	BH	Manama	26.155	50.621	73
+Sheopur	si he ao pu er	IN	Madhya Pradesh	25.665	76.696	72
+Sheopur	si'upura	IN	Madhya Pradesh	25.665	76.696	72
+Sheopur	sipuleu	IN	Madhya Pradesh	25.665	76.696	72
+Sheopur	siyopur	IN	Madhya Pradesh	25.665	76.696	72
+Sheopur	siyopura	IN	Madhya Pradesh	25.665	76.696	72
+Sunzha	Sipso-Gala	RU	Ingushetiya Republic	43.321	45.049	72
+Xiuyan	Siuyen	CN	Liaoning	40.293	123.274	72
+Tākestān	Siadehan	IR	Qazvin Province	36.071	49.696	71
+Tākestān	Siahdehan	IR	Qazvin Province	36.071	49.696	71
+Tākestān	Siakh-Degen	IR	Qazvin Province	36.071	49.696	71
+Tākestān	Siakhdekhan	IR	Qazvin Province	36.071	49.696	71
+Shangsi	Siyang	CN	Guangxi	22.156	107.980	71
+Shangsi	si yang	CN	Guangxi	22.156	107.980	71
+Silver Spring		US	Maryland	38.991	-77.026	71
+Silver Spring	Silvehr Spring	US	Maryland	38.991	-77.026	71
+Silver Spring	Silver Spring  Md.	US	Maryland	38.991	-77.026	71
+Silver Spring	Silvur Spring	US	Maryland	38.991	-77.026	71
+Silver Spring	silbeoseupeuling	US	Maryland	38.991	-77.026	71
+Winneba	Simpa	GH	Central	5.351	-0.623	71
+Södertälje	Siodertelje	SE	Stockholm	59.196	17.625	71
+Sherwood Park	sieoudeu pakeu	CA	Alberta	53.517	-113.319	71
+Şirvan		AZ	Shirvan	39.938	48.929	70
+Şirvan	sirabhana	AZ	Shirvan	39.938	48.929	70
+Şirvan	siravana	AZ	Shirvan	39.938	48.929	70
+Şirvan	sirivani	AZ	Shirvan	39.938	48.929	70
+Haining	Siashih	CN	Zhejiang	30.536	120.686	70
+Stafford	si ta fu de	GB	England	52.805	-2.116	70
+Xinhe	Sinho	CN	Shandong	36.925	119.593	70
+Sayyān	Sian	YE	Sanaa Governorate	15.172	44.324	69
+Sayyān	Siryan	YE	Sanaa Governorate	15.172	44.324	69
+Sint-Niklaas		BE	Flanders	51.165	4.144	69
+Sint-Niklaas	Sint-Niklas	BE	Flanders	51.165	4.144	69
+Chicoutimi	Sikutimis	CA	Quebec	48.420	-71.064	69
+Sītāmarhi		IN	Bihar	26.594	85.491	68
+Şırnak		TR	Şırnak	37.514	42.454	68
+Ixtapa-Zihuatanejo	Siuatanekho	MX	Guerrero	17.643	-101.552	67
+Shiojiri	Siodziri	JP	Nagano	36.100	137.967	67
+Shiojiri	Siojiri	JP	Nagano	36.100	137.967	67
+Shiojiri	Sioziri	JP	Nagano	36.100	137.967	67
+Shiojiri	Sioziri-chhi	JP	Nagano	36.100	137.967	67
+Shiojiri	siojili si	JP	Nagano	36.100	137.967	67
+Sidi Aïssa		DZ	M'Sila	35.885	3.772	67
+Sidi Aïssa	Sid Aissa	DZ	M'Sila	35.885	3.772	67
+Wacheng Neighborhood	Sihwahsien	CN	Henan	33.783	114.517	67
+Wacheng Neighborhood	Sikhua	CN	Henan	33.783	114.517	67
+Siddipet		IN	Telangana	18.105	78.849	67
+Siddipet	siddipeta	IN	Telangana	18.105	78.849	67
+Sayhāt	Sihat	SA	Eastern Province	26.483	50.048	67
+Stalowa Wola	si ta luo wa wo la	PL	Subcarpathia	50.583	22.053	66
+Smila	si mi la	UA	Cherkasy	49.233	31.884	66
+Silvan		TR	Diyarbakır Province	38.137	41.008	66
+Silvan	Sil'van	TR	Diyarbakır Province	38.137	41.008	66
+Silvan	Siliwan	TR	Diyarbakır Province	38.137	41.008	66
+Cedar Park	Sidar Park	US	Texas	30.505	-97.820	66
+Cedar Park	si de bo ke	US	Texas	30.505	-97.820	66
+Cedar Park	sideopakeu	US	Texas	30.505	-97.820	66
+Schenectady	si ke nei ke ta di	US	New York	42.814	-73.940	65
+Sinnar		IN	Maharashtra	19.845	73.999	65
+Sinnar	sinnaleu	IN	Maharashtra	19.845	73.999	65
+Sinnar	sinnara	IN	Maharashtra	19.845	73.999	65
+Cheyenne	si'ana	US	Wyoming	41.140	-104.820	65
+Siuri		IN	West Bengal	23.908	87.528	65
+Bandar Seri Begawan	si li ba jia wan	BN	Brunei-Muara District	4.890	114.940	64
+Bandar Seri Begawan	si li ba jia wan shi	BN	Brunei-Muara District	4.890	114.940	64
+Sibi		PK	Balochistan	29.543	67.877	64
+Sibi	Sibis	PK	Balochistan	29.543	67.877	64
+Shendi	sindi	SD	River Nile	16.692	33.434	64
+Shimodate	Simodate	JP	Ibaraki	36.300	139.983	64
+Slatina	si la di na	RO	Olt	44.433	24.367	63
+Slatina	silatina	RO	Olt	44.433	24.367	63
+Siddharthanagar		NP	Lumbini Province	27.500	83.450	63
+Sirsi		IN	Karnataka	14.621	74.836	63
+Sirsi	sirasi	IN	Karnataka	14.621	74.836	63
+Semporna	Simporan	MY	Sabah	4.482	118.611	63
+Semporna	Simporna	MY	Sabah	4.482	118.611	63
+Shiroi	Siroi	JP	Chiba	35.800	140.067	62
+Shiroi	Siroi-chhi	JP	Chiba	35.800	140.067	62
+Shiroi	Siroj	JP	Chiba	35.800	140.067	62
+Shiroi	siloi si	JP	Chiba	35.800	140.067	62
+Sibsāgar		IN	Assam	26.984	94.638	62
+Sibsāgar	Sibsagor Naga Bhumi	IN	Assam	26.984	94.638	62
+Smederevo	si mei dai lei wo	RS	Central Serbia	44.664	20.928	62
+Siddhapur		IN	Gujarat	23.918	72.372	62
+Siddhapur	Sidhpur	IN	Gujarat	23.918	72.372	62
+Songkhla	Singgora	TH	Songkhla	7.199	100.595	62
+Songkhla	Singora	TH	Songkhla	7.199	100.595	62
+Songkhla	Singorra	TH	Songkhla	7.199	100.595	62
+Scarborough	si ka bu luo	GB	England	54.280	-0.404	62
+Xinye	Sin-ye-hsien	CN	Henan	32.529	112.365	62
+Xinye	Sinyeh-hsien	CN	Henan	32.529	112.365	62
+Sibay		RU	Bashkortostan Republic	52.718	58.667	62
+Sibay	Sibai	RU	Bashkortostan Republic	52.718	58.667	62
+Sibay	Sibaj	RU	Bashkortostan Republic	52.718	58.667	62
+Xianju	Sienku	CN	Zhejiang	28.855	120.732	62
+Xianju	Sienkuhsien	CN	Zhejiang	28.855	120.732	62
+Sig		DZ	Mascara	35.528	-0.194	61
+Sindelfingen		DE	Baden-Wurttemberg	48.700	9.017	61
+Xifeng	Sifeng	CN	Liaoning	42.737	124.722	61
+Stupino	si tu pi nuo	RU	Moscow Oblast	54.897	38.068	61
+Kampong Sidam	Sidam	MY	Kedah	5.533	100.567	61
+Sidi Bennour		MA	Casablanca-Settat	32.652	-8.428	61
+Springfield	si pu lin fei er de	US	Oregon	44.046	-123.022	61
+Sirhind		IN	Punjab	30.643	76.384	61
+Shimotsuke	Simocuke	JP	Tochigi	36.413	139.866	60
+Shimotsuke	Simotuke-chhi	JP	Tochigi	36.413	139.866	60
+Shimotsuke	simosseuke si	JP	Tochigi	36.413	139.866	60
+Meriden	Silver City	US	Connecticut	41.538	-72.807	60
+Springfield	si pu lin fei er de	US	Ohio	39.924	-83.809	60
+Shegaon	si he jia ao en	IN	Maharashtra	20.793	76.699	60
+Sengkang	Singkang	ID	South Sulawesi	-4.128	120.030	60
+As-Suwayda	Siweyda	SY	Suwayda	32.709	36.570	59
+Simpang Renggam		MY	Johor	1.825	103.311	59
+Simpang Renggam	Simpang Rengam	MY	Johor	1.825	103.311	59
+Slutsk	si lu ci ke	BY	Minsk	53.015	27.542	59
+Menzel Bourguiba	Sidi Fath Allah	TN	Bizerte Governorate	37.154	9.786	59
+Sillod		IN	Maharashtra	20.303	75.653	58
+Sillod	Silod	IN	Maharashtra	20.303	75.653	58
+Sillod	silloda	IN	Maharashtra	20.303	75.653	58
+Sillod	sillodeu	IN	Maharashtra	20.303	75.653	58
+Sillod	sillora	IN	Maharashtra	20.303	75.653	58
+Sillod	siloda	IN	Maharashtra	20.303	75.653	58
+Streatham	si te li han mu	GB	England	51.429	-0.132	58
+Simpang Empat		MY	Perak	4.950	100.633	58
+Simpang Empat	Simpang 4	MY	Perak	4.950	100.633	58
+Simpang Empat	Simpang Ampat	MY	Perak	4.950	100.633	58
+Sīra		IN	Karnataka	13.742	76.904	58
+Siu Lek Yuen		HK	Sha Tin	22.382	114.213	57
+Siu Lek Yuen	Siu Lik Yuen	HK	Sha Tin	22.382	114.213	57
+Zhongxing	Siyang	CN	Jiangsu	33.704	118.679	57
+Wenxing	Siang Tin	CN	Hunan	28.682	112.879	57
+Wenxing	Siang-Yin	CN	Hunan	28.682	112.879	57
+Wenxing	Siangtin	CN	Hunan	28.682	112.879	57
+Wenxing	Siangyin	CN	Hunan	28.682	112.879	57
+Wenxing	Siangyinhsien	CN	Hunan	28.682	112.879	57
+Woluwe-Saint-Lambert	Sint Lambrekhts - Voljuve	BE	Brussels Capital	50.844	4.429	57
+Woluwe-Saint-Lambert	Sint-Lambrechts-Woluwe	BE	Brussels Capital	50.844	4.429	57
+Sitou		CN	Shandong	36.313	118.412	56
+Shibirghān	Sibircan	AF	Jowzjan	36.668	65.753	56
+Shibirghān	Sibircən	AF	Jowzjan	36.668	65.753	56
+Shibirghān	sibiraghana	AF	Jowzjan	36.668	65.753	56
+Świętochłowice	sibiengtoheuwobiche	PL	Silesia	50.296	18.917	56
+Shijōnawate	si tiao zhui	JP	Osaka	34.733	135.683	55
+Sibonga		PH	Central Visayas	10.017	123.617	55
+Sihor		IN	Gujarat	21.711	71.962	55
+Sihor	Sihara	IN	Gujarat	21.711	71.962	55
+Sihor	sihora	IN	Gujarat	21.711	71.962	55
+Sittingbourne		GB	England	51.341	0.733	54
+Sidhi		IN	Madhya Pradesh	24.404	81.880	54
+Sidhi	Sidi	IN	Madhya Pradesh	24.404	81.880	54
+Sidhi	Sidkhi	IN	Madhya Pradesh	24.404	81.880	54
+San Miguel Zinacantepec	Sinakantepek	MX	México	19.285	-99.735	54
+Xihu	Sihu	TW	Taiwan	23.957	120.479	54
+Severomorsk	Siewieromorsk	RU	Murmansk	69.069	33.408	54
+Siena		IT	Tuscany	43.318	11.331	54
+Siena	Sien-a	IT	Tuscany	43.318	11.331	54
+Siena	Sienna	IT	Tuscany	43.318	11.331	54
+Siena	Sienne	IT	Tuscany	43.318	11.331	54
+Siena	Sieno	IT	Tuscany	43.318	11.331	54
+Siena	siyena	IT	Tuscany	43.318	11.331	54
+Starachowice	si ta la huo wei cai	PL	Świętokrzyskie	51.037	21.071	54
+El Kef	Sicca Veneria	TN	Kef Governorate	36.174	8.705	54
+Silivri		TR	Istanbul	41.074	28.246	53
+Silivri	Siliviri	TR	Istanbul	41.074	28.246	53
+Sinan		KR	Jeollanam-do	34.826	126.109	53
+Sinan	sin-an	KR	Jeollanam-do	34.826	126.109	53
+Sinan	sin-angun	KR	Jeollanam-do	34.826	126.109	53
+Swakopmund	si wa ke pu meng de	NA	Erongo Region	-22.678	14.527	53
+Swakopmund	siwakweፕmunidi	NA	Erongo Region	-22.678	14.527	53
+Yokkaichi	si ri shi	JP	Oita	33.535	131.328	53
+Shiogama	Siogama	JP	Miyagi	38.317	141.033	53
+Siruguppa		IN	Karnataka	15.630	76.892	52
+Sironj		IN	Madhya Pradesh	24.103	77.691	52
+Secondigliano	Sicundigliano	IT	Campania	40.900	14.267	52
+City of Milford (balance)	Siti Of Milford (balans)	US	Connecticut	41.224	-73.062	51
+Siocon		PH	Zamboanga Peninsula	7.706	122.135	51
+Siocon	Siacon	PH	Zamboanga Peninsula	7.706	122.135	51
+Siocon	Sicogon	PH	Zamboanga Peninsula	7.706	122.135	51
+Siocon	Siocin	PH	Zamboanga Peninsula	7.706	122.135	51
+Siocon	Siokon	PH	Zamboanga Peninsula	7.706	122.135	51
+Siocon	Siokun	PH	Zamboanga Peninsula	7.706	122.135	51
+Sidlaghatta		IN	Karnataka	13.389	77.864	51
+Sidlaghatta	Sidlagkhatta	IN	Karnataka	13.389	77.864	51
+Sidlaghatta	sidalaghata	IN	Karnataka	13.389	77.864	51
+Sidlaghatta	sidalaghatta	IN	Karnataka	13.389	77.864	51
+Sidlaghatta	sideullahata	IN	Karnataka	13.389	77.864	51
+Sidi Taibi		MA	Rabat-Salé-Kénitra	34.187	-6.682	51
+Staines	si tan si	GB	England	51.431	-0.506	51
+Buckeye	Sidney	US	Arizona	33.370	-112.584	51
+Sidikalang		ID	North Sumatra	2.749	98.313	51
+Skien	Sienas	NO	Telemark	59.210	9.609	51
+Skien	sien	NO	Telemark	59.210	9.609	51
+Skien	sikiyeni	NO	Telemark	59.210	9.609	51
+Saint-Gilles	Sint Gilis	BE	Brussels Capital	50.828	4.344	50
+Saint-Gilles	Sint-Djile-dile-Brussele	BE	Brussels Capital	50.828	4.344	50
+Saint-Gilles	Sint-Gillis	BE	Brussels Capital	50.828	4.344	50
+Saint-Gilles	Sint-Gillis-Obbrussel	BE	Brussels Capital	50.828	4.344	50
+Snezhinsk	si nie ren si ke	RU	Chelyabinsk	56.078	60.748	50
+Sfântu Gheorghe	siፋnitu geyorige	RO	Covasna County	45.867	25.783	50
+Merelani	Simanjiro district	TZ	Arusha	-3.562	36.979	50
+Silkeborg		DK	Central Jutland	56.170	9.545	50
+Sillanwali		PK	Punjab	31.825	72.541	49
+Singaparna		ID	West Java	-7.351	108.111	49
+Sittard		NL	Limburg	50.998	5.869	48
+Singen		DE	Baden-Wurttemberg	47.759	8.840	48
+Sidi Bouzid		TN	Sidi Bouzid Governorate	35.038	9.485	48
+Sidrolândia		BR	Mato Grosso do Sul	-20.932	-54.961	47
+Sipe Sipe		BO	Cochabamba	-17.454	-66.357	47
+Singkil		ID	Aceh	2.287	97.788	47
+Sidi Amar		DZ	Annaba	36.820	7.716	45
+Si Sa Ket		TH	Si Sa Ket	15.115	104.329	45
+Sīdī Sālim		EG	Kafr el-Sheikh	31.271	30.786	45
+Sieradz		PL	Łódź Voivodeship	51.596	18.730	44
+Siyabuswa		ZA	Mpumalanga	-25.113	29.045	44
+Sihorā		IN	Madhya Pradesh	23.487	80.104	44
+Sierra Vista		US	Arizona	31.555	-110.304	43
+Simdega		IN	Jharkhand	22.615	84.502	43
+Sicklerville		US	New Jersey	39.717	-74.969	43
+Sivaganga		IN	Tamil Nadu	9.847	78.484	43
+Simão Dias		BR	Sergipe	-10.738	-37.811	43
+Sikandra Rao		IN	Uttar Pradesh	27.689	78.380	42
+Sijung		KP	Chagang	41.079	126.375	42
+Sidi Yahia El Gharb		MA	Rabat-Salé-Kénitra	34.305	-6.304	41
+Sirinhaém		BR	Pernambuco	-8.591	-35.116	41
+Sinjai		ID	South Sulawesi	-5.124	120.253	41
+Sighetu Marmaţiei		RO	Maramureş	47.932	23.886	41
+Šilainiai		LT	Kaunas	54.929	23.886	41
+Sihu		CN	Jiangsu	34.626	117.971	40
+Simei New Town		SG		1.341	103.956	39
+Sipitang		MY	Sabah	5.079	115.550	39
+Sirohi		IN	Rajasthan	24.888	72.848	39
+Siegburg		DE	North Rhine-Westphalia	50.800	7.208	39
+Sidi Khaled		DZ	Ouled Djellal	34.387	4.988	39
+Sinjār		IQ	Nineveh	36.321	41.877	38
+Sīdī Barānī		EG	Matruh	31.612	25.925	38
+Sint-Truiden		BE	Flanders	50.817	5.186	38
+Sindgi		IN	Karnataka	16.919	76.234	37
+Sirūr		IN	Maharashtra	18.828	74.375	37
+Sinsheim		DE	Baden-Wurttemberg	49.253	8.879	37
+Simpang		ID	Jambi	-1.264	104.097	37
+Sinkat		SD	Red Sea	18.840	36.835	36
+Sidi ech Chahmi		DZ	Oran	35.659	-0.522	36
+Sinendé		BJ	Borgou	10.350	2.379	35
+Sibu Jaya		MY	Sarawak	2.240	111.971	35
+Sīrkāzhi		IN	Tamil Nadu	11.237	79.736	35
+Simav		TR	Kütahya	39.088	28.978	35
+Sinop		TR	Sinop	42.027	35.163	35
+Six-Fours-les-Plages		FR	Provence-Alpes-Côte d'Azur	43.092	5.825	35
+Sitten		CH	Valais	46.227	7.356	35
+Sighișoara		RO	Mureș County	46.221	24.793	35
+Sicuani		PE	Cuzco Department	-14.269	-71.226	34
+Sitionuevo		CO	Magdalena Department	10.777	-74.720	33
+Sidi Abid		TN	Sfax Governorate	34.700	10.695	33
+Siaya		KE	Siaya County	0.061	34.288	33
+Sibiti		CG	Lékoumou	-3.682	13.350	33
+Sidi Slimane Echcharaa		MA	Oriental	34.908	-2.351	33
+Silver Lake		US	California	34.087	-118.270	33
+Sik		MY	Kedah	5.833	100.750	33
+Sint-Amandsberg		BE	Flanders	51.059	3.749	32
+Sibut		CF	Kémo	5.718	19.074	32
+Sīdī Bin Zīnah		LY	An Nuqat al Khams	32.887	11.987	32
+Sijua		IN	Jharkhand	23.776	86.330	32
+Siliana		TN	Siliana Governorate	36.085	9.371	31
+Singānallūr		IN	Tamil Nadu	10.999	77.032	31
+Šibenik		HR	Šibenik-Knin	43.734	15.894	31
+Sidi Moussa		DZ	Algiers	36.606	3.088	31
+Sint-Pieters-Leeuw		BE	Flanders	50.779	4.244	30
+Siraspur		IN	Delhi	28.758	77.131	30
+Sidareja		ID	Central Java	-7.485	108.792	30
+Şidfā		EG	Asyut	26.966	31.380	30
+Sidi Amrane		DZ	El Mghair	33.499	6.008	30
+Sidi Okba		DZ	Biskra	34.745	5.898	29
+Silistra		BG	Silistra	44.117	27.261	29
+Singojuruh		ID	East Java	-8.317	114.233	29
+Sirsāganj		IN	Uttar Pradesh	27.057	78.687	29
+Sikka		IN	Gujarat	22.432	69.842	29
+Sirdaryo		UZ	Sirdaryo Region	40.844	68.662	29
+Simancas		ES	Madrid	40.435	-3.625	29
+Sīdī Ghāzī		EG	Kafr el-Sheikh	31.211	31.051	28
+Sibulan		PH	Central Visayas	9.358	123.285	28
+Sisak		HR	Sisak-Moslavina	45.466	16.377	28
+Sijunjung		ID	West Sumatra	-0.701	100.977	28
+Sitges		ES	Catalonia	41.235	1.812	28
+Sita Road		PK	Sindh	27.033	67.850	28
+Siburan		MY	Sarawak	1.367	110.400	27
+Simen		CN	Gansu	34.622	105.013	27
+Sikonge		TZ	Tabora	-5.633	32.767	27
+Siavonga		ZM	Southern Province	-16.538	28.709	27
+Sinkassé		TG	Savanes	11.104	0.009	27
+Sibi		ML	Koulikoro	12.376	-8.337	27
+Sidi Akkacha		DZ	Chlef	36.465	1.303	27
+Sintra		PT	Lisbon	38.801	-9.378	26
+Si Satchanalai		TH	Sukhothai	17.517	99.760	26
+Siyazan		AZ	Siyǝzǝn	41.078	49.116	26
+Silao		IN	Bihar	25.084	85.428	26
+Silapathar		IN	Assam	27.594	94.724	26
+Sidi Mérouane		DZ	Mila	36.521	6.261	25
+Sīwah		EG	Matruh	29.203	25.520	25
+Sirari		TZ	Mara	-1.254	34.476	25
+Siraha		NP	Madhesh	26.654	86.208	25
+Singāpur		IN	Telangana	17.470	78.126	24
+Siribala Coro		ML	Ségou	14.043	-6.107	24
+Sitārganj		IN	Uttarakhand	28.929	79.704	24
+Siuliban		IN	Jharkhand	23.749	86.785	24
+Sikandarpur		IN	Uttar Pradesh	26.043	84.053	24
+Sidi Ifni		MA	Souss-Massa	29.380	-10.173	24
+Sidi Abdelli		DZ	Tlemcen	35.069	-1.137	24
+Sisophon		KH	Banteay Meanchey	13.586	102.974	23
+Sibaté		CO	Cundinamarca	4.492	-74.260	23
+Sivagiri		IN	Tamil Nadu	9.345	77.429	23
+Siófok		HU	Somogy County	46.904	18.058	23
+Simunjan		MY	Sarawak	1.383	110.750	23
+Sibbo		FI	Uusimaa	60.378	25.269	23
+Sinngu		MM	Yangon	16.913	96.097	23
+Sirsi		IN	Uttar Pradesh	28.639	78.643	23
+Sidi Rahal		MA	Casablanca-Settat	33.477	-7.936	23
+Sirakoro Méguétana		ML	Koulikoro	12.564	-7.916	22
+Sisauli		IN	Haryana	30.143	77.260	22
+Sifra		ET	Āfar	11.605	40.017	22
+Silvânia		BR	Goiás	-16.667	-48.613	22
+Sidhaulī		IN	Uttar Pradesh	27.282	80.835	22
+Siwāna		IN	Rajasthan	25.652	72.422	22
+Silva Jardim		BR	Rio de Janeiro	-22.651	-42.392	22
+Siyeke		CN	Xinjiang	36.885	81.523	22
+Sintra-Nema		GW	Bissau	11.862	-15.597	21
+Siilinjärvi		FI	North Savo	63.083	27.667	21
+Siilinjärvi	Siilinjaervi	FI	North Savo	63.083	27.667	21
+Sīrē		ET	Oromiya	8.317	39.483	21
+Siqueira Campos		BR	Paraná	-23.689	-49.834	21
+Sitampiky		MG	Boeny	-16.667	46.100	21
+Sindi		IN	Maharashtra	20.742	78.587	21
+Silver Firs		US	Washington	47.866	-122.155	21
+Sidney		US	Ohio	40.284	-84.156	21
+Simpsonville		US	South Carolina	34.737	-82.254	21
+Silvania		CO	Cundinamarca	4.404	-74.387	21
+Sirumugai		IN	Tamil Nadu	11.321	77.005	20
+Singānuram		IN	Telangana	18.822	79.502	20
+Sing Buri		TH	Sing Buri	14.888	100.405	20
+Siswā Bāzār		IN	Uttar Pradesh	27.147	83.758	20
+Sīāhkal		IR	Gilan Province	37.153	49.871	20
+Sirka		IN	Jharkhand	23.646	85.433	20
+Şile		TR	Istanbul	41.179	29.611	20
+Simonésia		BR	Minas Gerais	-20.124	-42.001	20
+Sinchu Alagi		GM	Western	13.375	-16.678	20
+Sint-Katelijne-Waver		BE	Flanders	51.067	4.535	19
+Sil-li		KP	South Pyongan	39.495	125.474	19
+Singur		IN	West Bengal	22.809	88.229	19
+Singarāyakonda		IN	Andhra Pradesh	15.230	80.028	19
+Sint-Andries		BE	Flanders	51.197	3.179	19
+Sironko		UG	Eastern Region	1.231	34.248	19
+Silverdale		US	Washington	47.645	-122.695	19
+Siwāni		IN	Haryana	28.909	75.615	19
+Silla		ES	Valencia	39.363	-0.412	19
+Si Mahosot		TH	Prachin Buri	13.888	101.405	19
+Sierpc		PL	Mazovia	52.857	19.669	19
+Siu Sai Wan Estate		HK	Eastern District	22.262	114.249	19
+Sinda		ZM	Eastern Province	-14.210	31.763	19
+Sinmak		KP	North Hwanghae	38.417	126.233	19
+Silvāni		IN	Madhya Pradesh	23.303	78.441	19
+Sirgittī		IN	Chhattisgarh	22.047	82.149	18
+Siquirres		CR	Limón Province	10.097	-83.507	18
+Singampunari		IN	Tamil Nadu	10.186	78.415	18
+Sint-Genesius-Rode		BE	Flanders	50.746	4.358	18
+Sir Muttra		IN	Rajasthan	26.515	77.372	18
+Sinzig		DE	Rheinland-Pfalz	50.544	7.246	18
+Sīlappādi		IN	Tamil Nadu	10.394	78.008	18
+Sin-le-Noble		FR	Hauts-de-France	50.362	3.131	18
+Sint-Gillis-Waas		BE	Flanders	51.219	4.124	18
+Sigatoka		FJ	Western	-18.143	177.507	18
+Sigli		ID	Aceh	5.385	95.961	18
+Sidi Allal El Bahraoui		MA	Rabat-Salé-Kénitra	34.008	-6.531	17
+Sivagirippatti		IN	Tamil Nadu	10.450	77.530	17
+Sīmīn Shahr		IR	Golestan	37.014	54.230	17
+Sitangkai		PH	Autonomous Region in Muslim Mindanao	4.661	119.396	17
+Siwei		CN	Hebei	38.017	114.153	17
+Sítio Novo		BR	Maranhão	-5.878	-46.699	17
+Sint-Oedenrode		NL	North Brabant	51.568	5.460	17
+Sirālkoppa		IN	Karnataka	14.381	75.250	17
+Sithurajapuram		IN	Tamil Nadu	9.421	77.787	17
+Sibanicú		CU	Camagüey	21.236	-77.526	17
+Sierre		CH	Valais	46.292	7.536	17
+Sivagiri		IN	Tamil Nadu	11.120	77.788	17
+Sigmaringen		DE	Baden-Wurttemberg	48.088	9.230	17
+Sikeston		US	Missouri	36.877	-89.588	16
+Sindkhed Raja		IN	Maharashtra	19.954	76.126	16
+Siloam Springs		US	Arkansas	36.188	-94.540	16
+Siuna		NI	North Caribbean Coast	13.733	-84.777	16
+Simga		IN	Chhattisgarh	21.628	81.704	16
+Sint-Kruis		BE	Flanders	51.214	3.249	16
+Sisauli		IN	Uttar Pradesh	29.414	77.469	16
+Sinnai		IT	Sardinia	39.303	9.203	16
+Şimleu Silvaniei		RO	Sălaj County	47.233	22.800	16
+Sinanju		KP	South Pyongan	39.598	125.610	16
+Siderno		IT	Calabria	38.270	16.296	16
+Sim		RU	Chelyabinsk	54.993	57.698	16
+Siemiatycze		PL	Podlasie	52.427	22.862	15
+Simití		CO	Bolívar	7.958	-73.944	15
+Sinazongwe		ZM	Southern Province	-17.261	27.462	15
+Sinfin		GB	England	52.882	-1.487	15
+Sinabang		ID	Aceh	2.480	96.380	15
+Sintansin		KR	Daejeon	36.454	127.431	15
+Silute		LT	Klaipėda County	55.349	21.483	15
+Sinsang-ni		KP	South Hamgyong	39.650	127.407	15
+Sidhpura		IN	Uttar Pradesh	27.633	78.869	15
+Sidi Lmokhtar		MA	Marrakesh-Safi	31.577	-9.016	15
+Sierra Vista Southeast		US	Arizona	31.454	-110.216	15
+Siddāpur		IN	Karnataka	14.343	74.894	15
+Sigulda		LV	Sigulda Municipality	57.154	24.860	15
+Şiran		TR	Gümüşhane Province	40.191	39.117	15
+Simões		BR	Piauí	-7.599	-40.818	15
+Sîngerei		MD	Sîngerei	47.637	28.141	15
+Sivandipuram		IN	Tamil Nadu	8.707	77.400	14
+Si Chiang Mai		TH	Nong Khai	17.956	102.587	14
+Sītāmau		IN	Madhya Pradesh	24.015	75.353	14
+Simaria		IN	Madhya Pradesh	24.795	81.152	14
+Sidi Zouine		MA	Marrakesh-Safi	31.669	-8.345	14
+Sidi Bou Lanouar		MA	Beni Mellal-Khenifra	32.860	-6.880	14
+Simcoe		CA	Ontario	42.833	-80.300	14
+Simeria		RO	Hunedoara County	45.850	23.017	14
+Sintiou Bamambé		SN	Matam	15.367	-13.135	14
+Sirius		RU	Krasnodar Krai	43.405	39.960	14
+Sienna Plantation		US	Texas	29.486	-95.508	14
+Siderópolis		BR	Santa Catarina	-28.598	-49.424	14
+Sivni		IN	Maharashtra	20.688	77.049	14
+Sindi		IN	Maharashtra	20.805	78.888	14
+Sirāthu		IN	Uttar Pradesh	25.643	81.319	14
+Singapperumālkovil		IN	Tamil Nadu	12.759	80.007	14
+Siriraj		TH	Bangkok	13.758	100.485	13
+Sítio do Mato		BR	Bahia	-13.085	-43.465	13
+Sisian		AM	Syunik	39.522	46.027	13
+Sinématiali		CI	Savanes District	9.584	-5.385	13
+Signal Hill		CA	Alberta	51.024	-114.174	13
+Sint-Gillis-bij-Dendermonde		BE	Flanders	51.019	4.111	13
+Sintok		MY	Kedah	6.442	100.523	13
+Singārbīl		BD	Chittagong	23.907	91.217	13
+Sipocot		PH	Bicol Region	13.768	122.976	13
+Si Bun Rueang		TH	Nong Bua Lamphu	16.967	102.276	13
+Sines		PT	Setúbal	37.956	-8.870	13
+Simplício Mendes		BR	Piauí	-7.854	-41.910	13
+Siemensstadt		DE	State of Berlin	52.541	13.263	13
+Sirsā		IN	Uttar Pradesh	25.263	82.092	13
+Signa		IT	Tuscany	43.794	11.104	13
+Sidmouth		GB	England	50.691	-3.240	13
+Siasi		PH	Autonomous Region in Muslim Mindanao	5.546	120.814	13
+Silvi		IT	Abruzzo	42.550	14.118	13
+Singarva		IN	Gujarat	23.023	72.697	13
+Sillamäe		EE	Ida-Virumaa	59.397	27.763	12
+Sillamäe	Sillamaee	EE	Ida-Virumaa	59.397	27.763	12
+Siedlce		PL	Pomerania	54.347	18.617	12
+Siāt		IN	Rajasthan	25.888	73.738	12
+Sirāppalli		IN	Tamil Nadu	11.454	78.245	12
+Sidney		CA	British Columbia	48.650	-123.403	12
+Sint-Michiels		BE	Flanders	51.188	3.211	12
+Sikandra		IN	Uttar Pradesh	26.367	79.630	12
+Siu Hei		HK	Tuen Mun	22.374	113.967	12
+Siverskiy		RU	Leningradskaya Oblast'	59.354	30.078	12
+Sibirskiy		RU	Altai Krai	53.580	83.767	12
+Sinaia		RO	Prahova	45.350	25.550	12
+Sirmaur		IN	Madhya Pradesh	24.836	81.364	12
+Sindo		KP	P'yŏngan-bukto	39.806	124.233	12
+Sidsar		IN	Gujarat	21.719	72.111	12
+Sidi Ben Adda		DZ	Aïn Témouchent	35.306	-1.181	12
+Signal Hill		US	California	33.804	-118.168	12
+Sirasso		CI	Savanes District	9.274	-6.099	11
+Singhāna		IN	Rajasthan	28.100	75.839	11
+Sidi Tabet		TN	Ariana Governorate	36.910	10.042	11
+Sítio Novo do Tocantins		BR	Tocantins	-5.600	-47.641	11
+Sinor		IN	Gujarat	21.911	73.340	11
+Sierra Madre		US	California	34.162	-118.053	11
+Sinzheim		DE	Baden-Wurttemberg	48.767	8.167	11
+Sidi Yahya Zaer		MA	Rabat-Salé-Kénitra	33.830	-6.913	11
+Silves		PT	Faro	37.189	-8.438	11
+Sındırgı		TR	Balıkesir	39.241	28.178	11
+Siversk		UA	Donetsk	48.865	38.097	11
+Sidi Rahhal		MA	Marrakesh-Safi	31.650	-7.473	11
+Sinj		HR	Split-Dalmatia	43.704	16.639	11
+Simojovel de Allende		MX	Chiapas	17.140	-92.714	11
+Sirugamani		IN	Tamil Nadu	10.895	78.530	11
+Šipovo		BA	Srpska	44.282	17.086	11
+Siltara		IN	Chhattisgarh	21.381	81.664	11
+Silverwood Heights		CA	Saskatchewan	52.180	-106.620	11
+Sivrihisar		TR	Eskişehir	39.450	31.534	11
+Side		TR	Antalya	36.767	31.389	11
+Siétinfla		CI	Sassandra-Marahoue	6.828	-5.730	10
+Sidcup		GB	England	51.426	0.104	10
+Silver Springs		US	Florida	29.217	-82.058	10
+Sindo		KE	Homa Bay County	-0.541	34.169	10
+Sidi Bou Ali		TN	Sousse Governorate	35.957	10.473	10
+Siquijor		PH	Central Visayas	9.214	123.515	10
+Sikkarayapuram		IN	Tamil Nadu	13.018	80.103	10
+Siklós		HU	Baranya	45.855	18.298	10
+Sippy Downs		AU	Queensland	-26.718	153.055	10
+Sirpur		IN	Telangana	19.480	79.576	10
+Sidi Bou Othmane		MA	Marrakesh-Safi	31.902	-7.942	10
+Silver City		US	New Mexico	32.770	-108.280	10
+Simbach am Inn		DE	Bavaria	48.265	13.023	10
+Siano		IT	Campania	40.802	14.693	10
+Sīdī aş Şayd		LY	Tripoli	32.335	13.479	10
+Silverton		US	Oregon	45.005	-122.783	10
+Sítio do Quinto		BR	Bahia	-10.366	-38.203	10
+Sīlat al Ḩārithīyah		PS	West Bank	32.508	35.228	10
+Singoli		IN	Madhya Pradesh	24.967	75.300	10
+Sisa		PE	San Martín Department	-6.611	-76.693	9
+Sikensi		CI	Lagunes District	5.668	-4.574	9
+Sidi Ali Ben Hamdouche		MA	Casablanca-Settat	33.287	-8.327	9
+Sigefredo Pacheco		BR	Piauí	-4.914	-41.732	9
+Sibundoy		CO	Putumayo Department	1.203	-76.923	9
+Şimian		RO	Mehedinți County	44.614	22.707	9
+Široki Brijeg		BA	Federation of B&H	43.383	17.594	9
+Sitapur		IN	Chhattisgarh	22.781	83.495	9
+Síndos		GR	Central Macedonia	40.670	22.805	9
+Sison		PH	Ilocos	16.174	120.515	9
+Siret		RO	Suceava	47.950	26.067	9
+Silves		BR	Amazonas	-2.839	-58.209	9
+Simpang Empat		MY	Kedah	6.027	100.396	9
+Simpang Empat		MY	Penang	5.282	100.478	9
+Sint-Lievens-Houtem		BE	Flanders	50.920	3.862	9
+Sinuapa		HN	Ocotepeque Department	14.443	-89.186	9
+Sigtuna		SE	Stockholm	59.617	17.724	9
+Sint-Stevens-Woluwe		BE	Flanders	50.868	4.452	9
+Sibulan		PH	Davao Region	6.934	125.462	9
+Silleda		ES	Galicia	42.696	-8.247	9
+Sikandarpur		IN	Haryana	29.415	76.934	9
+Sitka		US	Alaska	57.053	-135.331	9
+Sint-Martens-Lennik		BE	Flanders	50.812	4.170	9
+Sima		KM	Anjouan	-12.196	44.277	9
+Sishilichengzi		CN	Xinjiang	41.962	86.477	9
+Siġġiewi		MT	Is-Siġġiewi	35.855	14.436	9
+Sitia		GR	Crete	35.208	26.105	9
+Sint Willebrord		NL	North Brabant	51.548	4.589	9
+Sinimbu		BR	Rio Grande do Sul	-29.539	-52.522	9
+Silver Springs		CA	Alberta	51.104	-114.192	9
+Siparia		TT	Siparia Regional Corporation	10.145	-61.507	9
+Signal Mountain		US	Tennessee	35.123	-85.344	9
+Sint-Job-in-'t-Goor		BE	Flanders	51.299	4.573	9
+Sidi Ameur		TN	Monastir Governorate	35.750	10.700	8
+Siler City		US	North Carolina	35.723	-79.462	8
+Silva Escura		PT	Porto	41.258	-8.581	8
+Şirintepe		TR	İzmir Province	38.494	27.068	8
+Sint-Martens-Latem		BE	Flanders	51.015	3.638	8
+Sîngera		MD	Chișinău Municipality	46.916	28.967	8
+Simaluguri		IN	Assam	26.919	94.757	8
+Siltamäki		FI	Uusimaa	60.278	24.983	8
+Siltamäki	Siltamaeki	FI	Uusimaa	60.278	24.983	8
+Silver Heights		CA	Ontario	43.440	-80.315	8
+Siegsdorf		DE	Bavaria	47.823	12.643	8
+Šipkovica		MK	Tetovo	42.035	20.916	8
+Sibul		PH	Central Luzon	15.169	121.062	8
+Simonkylä		FI	Uusimaa	60.310	25.030	8
+Simonkylä	Simonkylae	FI	Uusimaa	60.310	25.030	8
+Sibassor		SN	Kaolack	14.186	-16.159	8
+Siniscola		IT	Sardinia	40.573	9.697	8
+Silver Berry		CA	Alberta	53.458	-113.382	8
+Sirukkāveripākkam		IN	Tamil Nadu	12.853	79.677	8
+Sinchu Balla		GM	Central River	13.600	-15.033	8
+Şiria		RO	Arad County	46.267	21.633	8
+Sigaboy		PH	Davao Region	6.654	126.073	8
+Simmern		DE	Rheinland-Pfalz	49.982	7.524	8
+Silverado		CA	Alberta	50.885	-114.072	8
+Simoca		AR	Tucuman	-27.263	-65.358	8
+Siluko		NG	Edo State	6.536	5.160	8
+Silsden		GB	England	53.914	-1.938	8
+Silway 7		PH	Soccsksargen	6.177	125.121	8
+Silly		BE	Wallonia	50.649	3.924	8
+Sīsakht		IR	Kohgiluyeh and Boyer-Ahmad	30.864	51.456	8
+Siriri		BR	Sergipe	-10.604	-37.113	8
+Sidi Amor Bou Hajela		TN	Kairouan	35.397	10.048	8
+Sidi Ahmed		MA	Marrakesh-Safi	32.208	-8.491	8
+Sinchu Sorry		GM	Western	13.388	-16.686	8
+Sint-Amands		BE	Flanders	51.056	4.210	8
+Sidi Alouane		TN	Mahdia Governorate	35.375	10.939	8
+Sisteron		FR	Provence-Alpes-Côte d'Azur	44.190	5.946	8
+Siakakro		CI	Comoé District	6.912	-3.245	8
+Sidi Senoussi سيدي سنوسي		DZ	Tlemcen	34.997	-1.094	8
+Sidi Senoussi سيدي سنوسي	Sidi Senoussi sydy snwsy	DZ	Tlemcen	34.997	-1.094	8
+Silvis		US	Illinois	41.512	-90.415	7
+Siegfriedviertel		DE	Lower Saxony	52.289	10.533	7
+Silvia		CO	Cauca Department	2.616	-76.383	7
+Sioux Center		US	Iowa	43.080	-96.176	7
+Sirgora		IN	Madhya Pradesh	22.206	78.883	7
+Sironchā		IN	Maharashtra	18.848	79.964	7
+Sidqābād		AF	Kapisa	35.023	69.351	7
+Sipilou		CI	Montagnes	7.864	-8.101	7
+Sikhong Sekmai		IN	Manipur	24.638	94.093	7
+Simeonovgrad		BG	Haskovo	42.033	25.833	7
+Sivaslı		TR	Uşak	38.499	29.684	7
+Siaton		PH	Central Visayas	9.065	123.034	7
+Širvintos		LT	Vilnius	55.044	24.954	7
+Sibalom		PH	Western Visayas	10.790	122.018	7
+Silewāra		IN	Maharashtra	21.291	79.124	7
+Sileby		GB	England	52.733	-1.108	7
+Silvalde		PT	Aveiro	40.992	-8.626	7
+Sirsia		IN	Jharkhand	24.212	86.313	7
+Siebnen		CH	Schwyz	47.174	8.898	7
+Sierakowice		PL	Pomerania	54.346	17.893	7
+Sindou		BF	Cascades Region	10.667	-5.167	7
+Silwād		PS	West Bank	31.976	35.261	7
+Sierra Grande		AR	Rio Negro	-41.605	-65.357	7
+Sivac		RS	Vojvodina	45.704	19.383	7
+Sidney		US	Nebraska	41.143	-102.978	7
+Silveira		PT	Lisbon	39.111	-9.364	7
+Sibirtsevo		RU	Primorye	44.202	132.461	7
+Sicaya		PE	Junin	-12.015	-75.280	7
+Sidney		US	Montana	47.717	-104.156	7
+Sirmione		IT	Lombardy	45.497	10.605	7
+Siculeni		RO	Harghita County	46.417	25.750	7
+Simrishamn		SE	Skåne	55.557	14.350	7
+Sidi Bouzid		MA	Casablanca-Settat	33.232	-8.551	7
+Simitli		BG	Blagoevgrad	41.883	23.117	7
+Sidi Bibi		MA	Souss-Massa	30.238	-9.529	7
+Sinzing		DE	Bavaria	49.000	12.033	7
+Silsbee		US	Texas	30.349	-94.178	7
+Sint-Lenaarts		BE	Flanders	51.349	4.680	7
+Sinegorskiy		RU	Rostov	48.014	40.845	7
+Sint-Laureins		BE	Flanders	51.242	3.524	7
+Sinn		DE	Hesse	50.650	8.333	7
+Sint-Katherina-Lombeek		BE	Flanders	50.873	4.154	7
+Sianów		PL	West Pomerania	54.226	16.291	7
+Simon's Town		ZA	Western Cape	-34.193	18.436	7
+Sinalunga		IT	Tuscany	43.215	11.745	7
+Siesta Key		US	Florida	27.268	-82.545	7
+Silver Springs Shores		US	Florida	29.104	-82.021	7
+Sirnach		CH	Thurgau	47.462	8.998	6
+Sint-Maria-Lierde		BE	Flanders	50.819	3.844	6
+Silaimān		IN	Tamil Nadu	9.873	78.191	6
+Sint-Denijs-Westrem		BE	Flanders	51.021	3.672	6
+Sini		IN	Jharkhand	22.793	85.945	6
+Sinnamon Park		AU	Queensland	-27.544	152.949	6
+Sinaai		BE	Flanders	51.158	4.041	6
+Silchar Part-X		IN	Assam	24.817	92.814	6
+Siuntio		FI	Uusimaa	60.139	24.227	6
+Sivunipalli		IN	Telangana	17.844	79.382	6
+Silveiras		BR	São Paulo	-22.664	-44.853	6
+Silvianópolis		BR	Minas Gerais	-22.029	-45.835	6
+Siteki		SZ	Lubombo Region	-26.453	31.947	6
+Singtam		IN	Sikkim	27.235	88.502	6
+Sirukalathur		IN	Tamil Nadu	12.982	80.055	6
+Sīs		IR	East Azerbaijan	38.200	45.813	6
+Si Pa Phìn		VN	Điện Biên Province	21.801	102.963	6
+Sieraków		PL	Greater Poland	52.651	16.080	6
+Sīlat az̧ Z̧ahr		PS	West Bank	32.319	35.184	6
+Silea		IT	Veneto	45.654	12.297	6
+Sidi Smai’il		MA	Casablanca-Settat	32.825	-8.511	6
+Sivar		IN	Maharashtra	20.692	77.051	6
+Sifoe		GM	Western	13.184	-16.698	6
+Sinamar		PH	Cagayan Valley	16.900	121.567	6
+Siu Chik Sha		HK	Sai Kung District	22.301	114.275	6
+Singair		BD	Dhaka Division	23.788	90.165	6
+Silver Hill		US	Maryland	38.842	-76.946	6
+Sinanpaşa		TR	Afyonkarahisar Province	38.744	30.243	6
+Sıtkıye		TR	Ağrı	39.717	43.047	6
+Sissach		CH	Basel-Landschaft	47.464	7.809	6
+Sint Pancras		NL	North Holland	52.660	4.783	6
+Sint-Kwintens-Lennik		BE	Flanders	50.804	4.155	6
+Sioux Lookout		CA	Ontario	50.099	-91.922	6
+Simsbury Center		US	Connecticut	41.881	-72.811	6
+Şipote		RO	Iași County	47.467	27.217	6
+Sitai		CN	Gansu	33.486	105.610	6
+Sigayevo		RU	Udmurtiya Republic	56.422	53.776	6
+Sickte		DE	Lower Saxony	52.218	10.642	6
+Simolândia		BR	Goiás	-14.474	-46.483	6
+Sinton		US	Texas	28.037	-97.509	6
+Sindangan		PH	Zamboanga Peninsula	8.238	122.997	6
+Sinnersdorf		DE	North Rhine-Westphalia	51.024	6.818	6
+Si Ma Cai		VN	Lao Cai	22.695	104.279	6
+Simenqian		CN	Hunan	27.487	110.886	6
+Silver Lakes		US	California	34.746	-117.341	6
+Siátista		GR	West Macedonia	40.262	21.544	6
+Silver Lake		US	North Carolina	34.149	-77.914	6
+Simbahan		PH	Autonomous Region in Muslim Mindanao	6.303	120.584	6
+Sincik		TR	Adıyaman Province	38.036	38.613	6
+Simiane-Collongue		FR	Provence-Alpes-Côte d'Azur	43.431	5.435	6
+Şirvan		TR	Siirt	38.063	42.025	6
+Sīn		IR	Isfahan	32.853	51.656	5
+Sivrice		TR	Elazığ	38.442	39.309	5
+Siem Reab		KH	Siem Reap	11.400	104.864	5
+Sittensen		DE	Lower Saxony	53.276	9.504	5
+Sialgudri		IN	Jharkhand	23.761	86.352	5
+Siewierz		PL	Silesia	50.467	19.230	5
+Silver Heights		CA	Manitoba	49.881	-97.251	5
+Sinjil		PS	West Bank	32.033	35.265	5
+Sihlea		RO	Vrancea	45.500	27.117	5
+Sijsele		BE	Flanders	51.208	3.317	5
+Şirna		RO	Prahova	44.800	25.950	5
+Sidi Allal Tazi		MA	Rabat-Salé-Kénitra	34.523	-6.322	5
+Singhesar Asthan		IN	Bihar	25.982	86.794	5
+Silver Springs		US	Nevada	39.415	-119.225	5
+Sinduria		IN	Jharkhand	24.390	83.604	5
+Silvanópolis		BR	Tocantins	-11.147	-48.169	5
+Siziano		IT	Lombardy	45.316	9.204	5
+Sinaloa de Leyva		MX	Sinaloa	25.822	-108.223	5
+Sisimiut		GL	Qeqqata	66.939	-53.673	5
+Silverspring		CA	Saskatchewan	52.156	-106.592	5
+Sidirókastro		GR	Central Macedonia	41.235	23.389	5
+Simmerath		DE	North Rhine-Westphalia	50.600	6.300	5
+Sint Michiel Liber		CW		12.150	-68.983	5
+Sīrīk		IR	Hormozgan	26.514	57.103	5
+Simpang		MY	Perak	4.817	100.700	5
+Sidi Jaber		MA	Beni Mellal-Khenifra	32.390	-6.421	5
+Singleton		AU	New South Wales	-32.567	151.166	5
+Simod		PH	Davao Region	7.476	125.341	5
+Sihāsa		IN	Madhya Pradesh	22.703	75.779	5
+Sinilian First		PH	Central Luzon	15.693	120.459	5
+Sikhera		IN	Uttar Pradesh	28.862	77.571	5
+Sirib		PH	Davao Region	7.133	125.407	5
+Sint Annaparochie		NL	Friesland	53.276	5.657	5
+Sint-Antonius		BE	Flanders	51.267	4.639	5
+Sidi Bou Said		TN	Tunis Governorate	36.869	10.342	5
+Sinayawan		PH	Davao Region	6.713	125.309	5
+Siayan		PH	Zamboanga Peninsula	8.267	123.100	5
+Sīrīs		PS	West Bank	32.328	35.291	5
+Simianshan		CN	Chongqing	28.656	106.407	5
+Sibagat		PH	Caraga	8.822	125.698	5
+Silvolde		NL	Gelderland	51.909	6.388	5
+Sigüenza		ES	Castille-La Mancha	41.069	-2.643	5
+Sierra View		US	Pennsylvania	41.012	-75.459	5
+Six Bells		GB	Wales	51.723	-3.127	5
+Sita Buzăului		RO	Covasna County	45.650	26.067	5
+Simijaca		CO	Cundinamarca	5.503	-73.852	5
+Silverton		US	Ohio	39.193	-84.400	5
+Siva		RU	Perm Krai	58.381	54.374	5
+Simonton Lake		US	Indiana	41.754	-85.975	5
+Sint-Lambrechts-Herk		BE	Flanders	50.899	5.308	5
+Simunul		PH	Autonomous Region in Muslim Mindanao	4.898	119.849	5
+Simuay		PH	Autonomous Region in Muslim Mindanao	7.277	124.307	5
+Sibabli		CI	Montagnes	6.937	-7.164	5
+Sievi		FI	North Ostrobothnia	63.900	24.500	5
+Sítio Novo		BR	Rio Grande do Norte	-6.104	-35.911	5
+Šilalė		LT	Tauragė County	55.490	22.187	5
+Simancas		ES	Castille and León	41.591	-4.828	5
+Sint-Pauwels		BE	Flanders	51.194	4.096	5
+Sidi ’Addi		MA	Fes-Meknes	33.396	-5.333	5
+Singleton Heights		AU	New South Wales	-32.542	151.161	5
+Simontornya		HU	Tolna County	46.755	18.555	5
+Sidi Ben Nour		TN	Monastir Governorate	35.533	10.917	5
+Silandro		IT	Trentino-Alto Adige	46.628	10.768	5
+Siculiana		IT	Sicily	37.335	13.424	5
+Şicula		RO	Arad County	46.433	21.750	5
+Sindala		CI	Savanes District	9.098	-4.753	4
+Silverthorne		US	Colorado	39.632	-106.074	4
+Siliştea		RO	Teleorman County	44.383	25.350	4
+Sikolo		CI	Savanes District	9.442	-4.715	4
+Şimnicu de Sus		RO	Dolj	44.383	23.800	4
+Sijhua		IN	Jharkhand	23.769	86.169	4
+Sigean		FR	Occitanie	43.028	2.978	4
+Sigriswil		CH	Bern	46.717	7.713	4
+Sidlamafa		ZA	Mpumalanga	-25.670	31.690	4
+Siakago		KE	Embu County	-0.577	37.640	4
+Sīāsak		IR	Razavi Khorasan	36.366	59.669	4
+Sierning		AT	Upper Austria	48.043	14.309	4
+Siempurgo		CI	Savanes District	9.520	-6.194	4
+Siechnice		PL	Lower Silesia	51.034	17.147	4
+Sineşti		RO	Iași County	47.117	27.183	4
+Siepraw		PL	Lesser Poland	49.914	19.959	4
+Sint-Pieters-Voeren		BE	Flanders	50.739	5.822	4
+Siyalédouo		CI	Zanzan District	9.038	-3.005	4
+Sissédougou		CI	Savanes District	9.153	-6.439	4
+Silverwater		AU	New South Wales	-33.833	151.047	4
+Siraway		PH	Zamboanga Peninsula	7.585	122.140	4
+Sinking Spring		US	Pennsylvania	40.327	-76.011	4
+Singuilucan		MX	Hidalgo	19.968	-98.519	4
+Sifié		CI	Woroba	7.981	-6.927	4
+Şimand		RO	Arad County	46.433	21.450	4
+Sīnāwin		LY	Nalut	31.026	10.602	4
+Sint-Eloois-Winkel		BE	Flanders	50.876	3.181	4
+Sireţel		RO	Iași County	47.400	26.733	4
+Sillon		PH	Central Visayas	11.199	123.767	4
+Sissonville		US	West Virginia	38.528	-81.631	4
+Sinawilan		PH	Davao Region	6.754	125.246	4
+Şimian		RO	Bihor County	47.483	22.100	4
+Sint-Eloois-Vijve		BE	Flanders	50.909	3.415	4
+Sico Uno		PH	Calabarzon	13.830	121.371	4
+Siğacık		TR	İzmir Province	38.194	26.786	4
+Sindi		EE	Pärnumaa	58.401	24.668	4
+Siempre Viva		PH	Cagayan Valley	17.229	121.633	4
+Sils		ES	Catalonia	41.808	2.745	4
+Silver End		GB	England	51.847	0.624	4
+Şieu-Măgheruş		RO	Bistrița-Năsăud County	47.083	24.383	4
+Sigmaringendorf		DE	Baden-Wurttemberg	48.066	9.262	4
+Şintereag		RO	Bistrița-Năsăud County	47.183	24.300	4
+Sihuapan		MX	Veracruz	18.437	-95.178	4
+Sidney		US	New York	42.315	-75.392	4
+Sirault		BE	Wallonia	50.505	3.789	4
+Simli Murārpur		IN	Bihar	25.579	85.240	4
+Sinyavskoye		RU	Rostov	47.277	39.278	4
+Sinisian		PH	Calabarzon	13.916	120.844	4
+Sible Hedingham		GB	England	51.978	0.593	4
+Simoneşti		RO	Harghita County	46.333	25.100	4
+Simbach		DE	Bavaria	48.566	12.739	4
+Sidney		US	Maine	44.413	-69.729	4
+Silets		UA	Lviv	50.297	24.205	4
+Silverdale		AU	New South Wales	-33.915	150.610	4
+Sibulan		PH	Calabarzon	14.750	121.933	4
+Silver Summit		US	Utah	40.741	-111.488	4
+Singrobo		CI	Lagunes District	6.093	-4.921	4
+Siliqua		IT	Sardinia	39.301	8.806	4
+Singac		US	New Jersey	40.887	-74.241	4
+Silikatnyy		RU	Ulyanovsk	53.990	48.327	4
+Sintea Mare		RO	Arad County	46.517	21.600	4
+Sins		CH	Aargau	47.193	8.394	4
+Singleton		AU	Western Australia	-32.444	115.757	4
+Sinyavino		RU	Leningradskaya Oblast'	59.908	31.071	4
+Silverstream		NZ	Wellington Region	-41.150	175.000	4
+Siari		PH	Zamboanga Peninsula	8.325	122.988	4
+Siéblo Oula		CI	Montagnes	5.667	-7.383	4
+Silver Falls		CA	New Brunswick	45.300	-66.017	3
+Singureni		RO	Giurgiu County	44.234	25.943	3
+Şinca Veche		RO	Brașov County	45.767	25.167	3
+Siukh		RU	Dagestan	42.600	46.545	3
+Silkstone		AU	Queensland	-27.621	152.788	3
+Sieci		IT	Tuscany	43.788	11.394	3
+Sint Nicolaasga		NL	Friesland	52.923	5.742	3
+Siltepec		MX	Chiapas	15.557	-92.322	3
+Sibutao		PH	Zamboanga Peninsula	8.592	123.486	3
+Siegenburg		DE	Bavaria	48.754	11.848	3
+Simmelsdorf		DE	Bavaria	49.598	11.339	3
+Sint-Huibrechts-Lille		BE	Flanders	51.223	5.494	3
+Sinjë		AL	Berat County	40.647	19.869	3
+Sint Anthonis		NL	North Brabant	51.627	5.882	3
+Sinubong		PH	Caraga	8.068	125.931	3
+Sibuco		PH	Zamboanga Peninsula	7.291	122.066	3
+Sierra de Yeguas		ES	Andalusia	37.124	-4.868	3
+Silab		PH	Central Visayas	9.438	123.179	3
+Simat de la Valldigna		ES	Valencia	39.033	-0.317	3
+Sidi Bou Rouis		TN	Siliana Governorate	36.177	9.123	3
+Sirihio		CI	Woroba	8.397	-6.046	3
+Siezenheim		AT	Salzburg	47.815	12.990	3
+Sitagroí		GR	East Macedonia and Thrace	41.111	24.028	3
+Sigma		PH	Western Visayas	11.421	122.666	3
+Sidzina		PL	Lesser Poland	49.591	19.711	3
+Sillingy		FR	Auvergne-Rhône-Alpes	45.948	6.044	3
+Sissaggué		CI	Savanes District	10.447	-6.217	3
+Sixmile Run		US	New Jersey	40.458	-74.512	3
+Sinnamary		GF	Guyane	5.377	-52.957	3
+Sison		PH	Caraga	9.660	125.529	3
+Simeprodeso (Colectivo Nuevo)		MX	Nuevo León	25.853	-100.292	3
+Sinait		PH	Ilocos	17.866	120.458	3
+Siminicea		RO	Suceava	47.700	26.400	3
+Şieu		RO	Bistrița-Năsăud County	47.017	24.600	3
+Sinegor'ye		RU	Magadan Oblast	62.088	150.522	3
+Sillawit		PH	Cagayan Valley	16.873	121.759	3
+Sineu		ES	Balearic Islands	39.643	3.010	3
+Simón Sarlat		MX	Tabasco	18.342	-92.807	3
+Silt		US	Colorado	39.549	-107.656	3
+Sindal		DK	North Denmark	57.471	10.203	3
+Singo		CI	Savanes District	10.197	-6.312	3
+Sistiana-Visogliano		IT	Friuli Venezia Giulia	45.772	13.638	3
+Sierra Bullones		PH	Central Visayas	9.808	124.292	3
+Siegendorf im Burgenland		AT	Burgenland	47.781	16.542	3
+Sixième Kilomètre		NC	South Province	-22.246	166.472	3
+Simão Pereira		BR	Minas Gerais	-21.964	-43.312	3
+Sioux Lookout		CA	Ontario	50.067	-91.984	3
+Sibulao		PH	Zamboanga Peninsula	7.324	122.239	3
+Siltse		UA	Zakarpattia	48.291	22.991	3
+Sixteen Mile Stand		US	Ohio	39.273	-84.327	3
+Sítio dAbadia		BR	Goiás	-14.805	-46.253	3
+Sinpon		MM	Yangon	16.954	96.199	3
+Siddeburen		NL	Groningen	53.250	6.868	3
+Sint-Joris-Winge		BE	Flanders	50.904	4.875	3
+Silloth		GB	England	54.869	-3.384	3
+Sindor		RU	Komi	62.863	51.891	3
+Siershahn		DE	Rheinland-Pfalz	50.486	7.780	3
+Sirignano		IT	Campania	40.950	14.629	3
+Silongin		PH	Calabarzon	13.300	122.522	3
+Simimbaan		PH	Cagayan Valley	17.119	121.581	3
+Sinajana Village		GU	Sinajana	13.463	144.754	3
+Siriki-Bango		CI	Zanzan District	8.355	-3.719	3
+Sinolon		PH	Soccsksargen	6.244	124.814	3
+Singapay		RU	Khanty-Mansia	61.155	72.661	3
+Sibucao		PH	Western Visayas	10.418	122.887	3
+Signau		CH	Bern	46.919	7.724	3
+Sidi el Hani		TN	Sousse Governorate	35.671	10.316	3
+Sibbesse		DE	Lower Saxony	52.050	9.900	3
+Sint Odiliënberg		NL	Limburg	51.143	6.000	3
+Sinala		PH	Calabarzon	13.806	120.975	3
+Singouiné		CI	Montagnes	7.161	-7.882	3
+Siersdorf		DE	North Rhine-Westphalia	50.898	6.227	3
+Siébly		CI	Montagnes	7.295	-7.224	3
+Şieuţ		RO	Bistrița-Năsăud County	46.983	24.650	3
+Simo		FI	Lapland	65.667	25.050	3
+Sillé-le-Guillaume		FR	Pays de la Loire	48.183	-0.129	3
+Sihochac		MX	Campeche	19.501	-90.584	3
+Simmozheim		DE	Baden-Wurttemberg	48.751	8.811	3
+Sionogan		PH	Autonomous Region in Muslim Mindanao	6.005	120.949	3
+Sic		RO	Cluj County	46.933	23.883	3
+Siloah		JM	St. Elizabeth	18.167	-77.703	3
+Sitio Ejido		MX	México	19.453	-99.901	3
+Silvino Lobos		PH	Eastern Visayas	12.300	124.833	3
+Sint-Martens-Bodegem		BE	Flanders	50.862	4.213	3
+Simpsonville		US	Kentucky	38.223	-85.355	3
+Siclong		PH	Central Luzon	15.581	121.224	3
+Sisco Heights		US	Washington	48.115	-122.097	3
+Sioguí Abajo		PA	Chiriquí Province	8.481	-82.663	3
+Sibley		US	Iowa	43.399	-95.752	3
+Siano		IT	Calabria	38.915	16.602	3
+Sinigo		IT	Trentino-Alto Adige	46.635	11.179	3
+Sinyéale		CI	Zanzan District	7.373	-3.066	3
+Sinonoc		PH	Northern Mindanao	8.310	123.846	3
+Sicheviţa		RO	Caraș-Severin County	44.735	21.849	3
+Sigmarszell		DE	Bavaria	47.589	9.762	3
+Șivița		RO	Galați County	45.613	28.058	3
+Sineşti		RO	Vâlcea County	44.950	23.850	3
+Siliștea Gumești		RO	Teleorman County	44.383	25.000	3
+Silk Grass		BZ	Stann Creek	16.883	-88.333	3
+Sinkaha		CI	Vallée du Bandama District	8.731	-5.423	3
+Sixmilebridge		IE	Munster	52.741	-8.774	3
+Siusega		WS	Tuamasaga	-13.844	-171.814	3
+Simanu Sur		PH	Cagayan Valley	17.485	121.834	3
+Sin Thay		MM	Sagaing Region	26.023	95.663	3
+Simeyiz		UA	Crimea	44.406	34.007	3
+Siennica		PL	Mazovia	52.092	21.619	3
+Silz		AT	Tyrol	47.267	10.933	3
+Sint-Michielsgestel		NL	North Brabant	51.642	5.353	3
+Șieu		RO	Maramureş	47.725	24.224	3
+Sineşti		RO	Ialomița County	44.567	26.383	3
+Şirineasa		RO	Vâlcea County	44.933	24.200	3
+Siedove		UA	Donetsk	47.079	38.154	3
+Simala		PH	Central Visayas	9.973	123.616	3
+Sinagra		AU	Western Australia	-31.743	115.806	3
+Sissonne		FR	Hauts-de-France	49.571	3.894	3
+Sinanche		MX	Yucatán	21.226	-89.185	3
+Sir John Franklin		CA	Manitoba	49.870	-97.200	3
+Sierentz		FR	Grand Est	47.658	7.454	3
+Silver Creek		US	New York	42.544	-79.167	3
+Sirolo		IT	The Marches	43.522	13.615	3
+Sinuknipan		PH	Bicol Region	13.889	122.638	3
+Şieu-Odorhei		RO	Bistrița-Năsăud County	47.152	24.292	3
+Silver Lake		US	Ohio	41.159	-81.454	3
+Sint-Maria-Oudenhove		BE	Flanders	50.834	3.796	3
+Simbakoro		SL	Eastern Province	8.612	-11.008	3
+Simba		KE	Kajiado County	-2.158	37.592	3
+Simeychyne		UA	Luhansk	48.326	39.534	2
+Sint-Denijs		BE	Flanders	50.752	3.366	2
+Silver Lake		US	Wisconsin	44.055	-89.226	2
+Sivaki		RU	Amur Oblast	52.635	126.750	2
+Sinodskoye		RU	Saratov Oblast	51.992	46.670	2
+Sisters		US	Oregon	44.291	-121.549	2
+Sisseton		US	South Dakota	45.665	-97.050	2
+Sinegorsk		RU	Sakhalin Oblast	47.172	142.518	2
+Simmershausen		DE	Hesse	51.370	9.517	2
+Şibot		RO	Alba County	45.950	23.333	2
+Símantra		GR	Central Macedonia	40.346	23.310	2
+Sigay		PH	Ilocos	17.083	120.600	2
+Sindon		PH	Cagayan Valley	17.060	122.015	2
+Silver Lake		US	Wisconsin	42.546	-88.166	2
+Simpelveld		NL	Limburg	50.834	5.982	2
+Sint-Joris		BE	Flanders	50.871	5.272	2
+Siliștea		RO	Neamț County	46.778	26.693	2
+Šimanovci		RS	Vojvodina	44.874	20.092	2
+Sinacaban		PH	Northern Mindanao	8.286	123.840	2
+Silverdale		NZ	Auckland	-36.619	174.678	2
+Sibul		PH	Central Luzon	15.800	121.000	2
+Sint-Baafs-Vijve		BE	Flanders	50.907	3.391	2
+Siay		PH	Zamboanga Peninsula	7.696	122.863	2
+Siedliska		PL	Lesser Poland	49.872	20.996	2
+Silanga		PH	Eastern Visayas	11.818	124.843	2
+Siliștea Snagovului		RO	Ilfov	44.739	26.179	2
+Siégouékou		CI	Goh-Djiboua	6.343	-5.898	2
+Silveirânia		BR	Minas Gerais	-21.159	-43.215	2
+Sinarubai		BN	Brunei-Muara District	4.838	114.875	2
+Singani		KM	Grande Comore	-11.848	43.317	2
+Si In		MM	Kachin State	24.245	97.292	2
+Siékro		CI	Lagunes District	5.678	-4.880	2
+Sistrans		AT	Tyrol	47.233	11.450	2
+Sifton Park		CA	Alberta	53.594	-113.408	2
+Sisavan		AM	Ararat	39.908	44.667	2
+Simin Han		BA	Federation of B&H	44.528	18.742	2
+Silago		PH	Eastern Visayas	10.529	125.162	2
+Sinait		PH	Central Luzon	15.537	120.585	2
+Sitpin		MM	Yangon	16.955	96.231	2
+Silenen		CH	Uri	46.789	8.673	2
+Șipotu		RO	Prahova	45.041	26.017	2
+Sillenstede		DE	Lower Saxony	53.574	7.985	2
+Siruela		ES	Extremadura	38.977	-5.050	2
+Silae		PH	Northern Mindanao	8.159	125.282	2
+Silakoro		CI	Woroba	8.361	-6.579	2
+Silberstedt		DE	Schleswig-Holstein	54.518	9.373	2
+Sion Mills		GB	Northern Ireland	54.788	-7.473	2
+Siguinon		PH	Eastern Visayas	10.942	124.681	2
+Simmersfeld		DE	Baden-Wurttemberg	48.617	8.517	2
+Signes		FR	Provence-Alpes-Côte d'Azur	43.291	5.863	2
+Sīrkān		IR	Sistan and Baluchestan	26.829	62.641	2
+Sigillo		IT	Umbria	43.331	12.741	2
+Silì		IT	Sardinia	39.918	8.622	2
+Sieniawa		PL	Subcarpathia	50.178	22.610	2
+Sibaguan		PH	Western Visayas	11.558	122.714	2
+Sinubong		PH	Zamboanga Peninsula	7.028	121.925	2
+Simacota		CO	Santander Department	6.443	-73.337	2
+Sieghartskirchen		AT	Lower Austria	48.255	16.012	2
+Sintești		RO	Ilfov	44.300	26.121	2
+Sipplingen		DE	Baden-Wurttemberg	47.797	9.097	2
+Sirone		IT	Lombardy	45.773	9.322	2
+Šitbořice		CZ	South Moravian	49.014	16.780	2
+Simmesport		US	Louisiana	30.984	-91.800	2
+Sinceny		FR	Hauts-de-France	49.596	3.247	2
+Siahé		CI	Bas-Sassandra District	4.879	-7.485	2
+Sirisia		KE	Bungoma County	0.755	34.504	2
+Sint Philipsland		NL	Zeeland	51.617	4.165	2
+Sixt-sur-Aff		FR	Brittany	47.776	-2.080	2
+Silanus		IT	Sardinia	40.287	8.892	2
+Silacayoápam		MX	Oaxaca	17.502	-98.142	2
+Sibinj		HR	Brod-Posavina	45.192	17.908	2
+Simaxis		IT	Sardinia	39.930	8.690	2
+Sirok		HU	Heves County	47.933	20.200	2
+Sīyah Banū’īyeh		IR	Kerman	29.344	56.923	2
+Siguirini		GN	Kankan Region	11.829	-10.045	2
+Sīah Bāz		IR	West Azerbaijan	38.777	45.142	2
+Sint-Lievens-Esse		BE	Flanders	50.857	3.888	2
+Silveira Martins		BR	Rio Grande do Sul	-29.642	-53.586	2
+Sibari		IT	Calabria	39.747	16.455	2
+Siurgus Donigala		IT	Sardinia	39.600	9.187	2
+Sierra de Guadalupe		MX	México	19.593	-99.159	2
+Simmertal		DE	Rheinland-Pfalz	49.810	7.523	2
+Sigourney		US	Iowa	41.333	-92.205	2
+Sickenhausen		DE	Baden-Wurttemberg	48.533	9.181	2
+Sidzina		PL	Lesser Poland	49.987	19.875	2
+Sista-Palkino		RU	Leningradskaya Oblast'	59.800	28.910	2
+Sierra de Fuentes		ES	Extremadura	39.440	-6.272	2
+Sinopoli		IT	Calabria	38.263	15.877	2
+Sierra de Agua		MX	Veracruz	19.604	-97.202	2
+Sizun		FR	Brittany	48.406	-4.078	2
+Siek		DE	Schleswig-Holstein	53.636	10.297	2
+Sint Maarten		NL	North Holland	52.773	4.746	2
+Sirtori		IT	Lombardy	45.737	9.331	2
+Sieniawa		PL	Lesser Poland	49.539	19.930	2
+Sierck-les-Bains		FR	Grand Est	49.439	6.358	2
+Siedlinghausen		DE	North Rhine-Westphalia	51.250	8.473	2
+Silverstone		GB	England	52.092	-1.026	2
+Sint-Joris-Weert		BE	Flanders	50.802	4.653	2
+Siurte		UA	Zakarpattia	48.502	22.229	2
+Sint-Joris		BE	Flanders	51.127	3.365	2
+Singhofen		DE	Rheinland-Pfalz	50.274	7.833	2
+Sint-Martens-Lierde		BE	Flanders	50.804	3.825	2
+Siemiechów		PL	Lesser Poland	49.854	20.906	2
+Simpang Pertang		MY	Negeri Sembilan	2.943	102.259	2
+Siesta Acres		US	Texas	28.758	-100.490	2
+Silver Lake		US	Florida	28.842	-81.798	2
+Sint-Ulriks-Kapelle		BE	Flanders	50.879	4.219	2
+Simnas		LT	Alytus	54.382	23.646	2
+Simer		UA	Zakarpattia	48.733	22.522	2
+Siliştea		RO	Brăila County	45.311	27.829	2
+Siswa		IN	Uttar Pradesh	26.425	83.729	2
+Sisal		MX	Yucatán	21.167	-90.025	2
+Siliştea Crucii		RO	Dolj	44.043	23.475	2
+Sixaola		CR	Limón Province	9.504	-82.612	2
+Sierra de la Ventana		AR	Buenos Aires	-38.138	-61.795	2
+Sizovka		UA	Crimea	45.349	33.877	2
+Silver Bay		US	Minnesota	47.294	-91.257	2
+Sioba		CI	Montagnes	7.397	-8.149	2
+Sissa		IT	Emilia-Romagna	44.959	10.261	2
+Sindia		IT	Sardinia	40.295	8.657	2
+Siedlisko		PL	Lubusz	51.769	15.814	2
+Siekierczyn		PL	Lower Silesia	51.122	15.194	2
+Sietesz		PL	Subcarpathia	49.986	22.347	2
+Sitilpech		MX	Yucatán	20.941	-88.957	2
+Silsoe		GB	England	52.009	-0.425	2
+Sicamous		CA	British Columbia	50.833	-118.986	2
+Sisante		ES	Castille-La Mancha	39.408	-2.202	2
+Sindihui		MX	Oaxaca	17.005	-97.351	2
+Silkstone		GB	England	53.548	-1.564	2
+Sicuicho		MX	Michoacán	19.662	-102.333	2
+Sidvokodvo		SZ	Manzini Region	-26.628	31.420	2
+Sitalá		MX	Chiapas	17.024	-92.307	2
+Sinanköy		TR	Diyarbakır Province	37.862	40.993	2
+Sinanköy	Sinankoey	TR	Diyarbakır Province	37.862	40.993	2
+Siata		CI	Goh-Djiboua	5.749	-5.038	2
+Sinagra		IT	Sicily	38.082	14.850	2
+Šintava		SK	Trnava Region	48.284	17.758	2
+Sieraków Śląski		PL	Silesia	50.803	18.575	2
+Sillery		FR	Grand Est	49.198	4.132	2
+Siedliska		PL	Subcarpathia	49.954	21.947	2
+Sierra Colorada		AR	Rio Negro	-40.586	-67.757	2
+Siegelsbach		DE	Baden-Wurttemberg	49.270	9.090	2
+Sisseln		CH	Aargau	47.553	7.992	2
+Sibinal		GT	San Marcos	15.150	-92.049	2
+Sieverstedt		DE	Schleswig-Holstein	54.641	9.469	2
+Sinikosson		CI	Comoé District	6.891	-3.208	2
+Sint-Agatha-Rode		BE	Flanders	50.786	4.631	2
+Siusi		IT	Trentino-Alto Adige	46.541	11.559	2
+Sitpach		MX	Yucatán	21.028	-89.520	2
+Sint Jacobiparochie		NL	Friesland	53.273	5.604	2
+Šilheřovice		CZ	Moravian-Silesian Region	49.926	18.270	2
+Sirana		CI	Denguélé District	9.422	-7.842	2
+Sīlvānā		IR	West Azerbaijan	37.422	44.853	2
+Şincai		RO	Mureș County	46.650	24.383	2
+Sivry		BE	Wallonia	50.166	4.184	2
+Sillian		AT	Tyrol	46.753	12.421	2
+Sizyy Bugor		RU	Astrakhan Oblast	46.213	48.505	2
+Siersleben		DE	Saxony-Anhalt	51.604	11.543	2
+Șisești		RO	Maramureş	47.635	23.708	2
+Signal Hill		CA	Newfoundland and Labrador	47.572	-52.687	2
+Sierndorf		AT	Lower Austria	48.430	16.167	2
+Sillans		FR	Auvergne-Rhône-Alpes	45.343	5.389	2
+Silvano d'Orba		IT	Piedmont	44.686	8.672	2
+Simmern		DE	Rheinland-Pfalz	50.389	7.674	2
+Sivakovka		RU	Primorye	44.478	132.368	2
+Silverton		GB	England	50.817	-3.483	1
+Sint-Maria-Horebeke		BE	Flanders	50.839	3.688	1
+Sikirevci		HR	Brod-Posavina	45.109	18.464	1
+Sierksdorf		DE	Schleswig-Holstein	54.066	10.770	1
+Siénandi		CI	Zanzan District	7.872	-3.565	1
+Sion-les-Mines		FR	Pays de la Loire	47.735	-1.592	1
+Sivrice		TR	Mardin	37.277	41.336	1
+Șinca Nouă		RO	Brașov County	45.695	25.243	1
+Sibsey		GB	England	53.039	0.016	1
+Sielenbach		DE	Bavaria	48.400	11.167	1
+Sibret		BE	Wallonia	49.971	5.635	1
+Siliştea		RO	Constanța County	44.400	28.167	1
+Siréba		CI	Denguélé District	9.196	-6.952	1
+Sibbhult		SE	Skåne	56.267	14.200	1
+Silver Lake		US	Kansas	39.104	-95.859	1
+Sint-Pieters-Kapelle		BE	Flanders	50.708	3.990	1
+Sibaniljá Pocolum		MX	Chiapas	16.876	-92.461	1
+Sint-Martens		BE	Flanders	50.839	4.924	1
+Sighnaghi		GE	Kakheti	41.619	45.922	1
+Sion Hill		VC	Saint George Parish	13.152	-61.219	1
+Sizanane		ZA	Mpumalanga	-26.114	29.409	1
+Siesta Shores		US	Texas	26.858	-99.254	1
+Siachoque		CO	Boyacá	5.512	-73.244	1
+Sistersville		US	West Virginia	39.564	-80.996	1
+Sirédéni		CI	Denguélé District	9.150	-6.917	1
+Sibacá		MX	Chiapas	16.931	-92.140	1
+Silver Sands		AU	Western Australia	-32.509	115.736	1
+Siedenburg		DE	Lower Saxony	52.693	8.940	1
+Sinahua		MX	Guerrero	18.281	-100.600	1
+Si Kunda		GM	Lower River	13.433	-15.567	1
+Siraodi		CI	Zanzan District	8.885	-3.065	1
+Șindrilari		RO	Vrancea	45.791	26.879	1
+Šíd		SK	Banská Bystrica Region	48.275	19.879	1
+Sibirikaha		CI	Savanes District	9.361	-5.427	1
+Silverdale		GB	England	54.167	-2.817	1
+Silvan		AU	Victoria	-37.817	145.417	1
+Simandres		FR	Auvergne-Rhône-Alpes	45.620	4.873	1
+Sitniki		RU	Nizhny Novgorod Oblast	56.455	44.067	1
+Sindéré-Sokoro		CI	Vallée du Bandama District	8.730	-4.762	1
+Šički Brod		BA	Federation of B&H	44.523	18.595	1
+Șimon		RO	Brașov County	45.485	25.357	1
+Sicignano degli Alburni		IT	Campania	40.559	15.306	1
+Sint Joost		NL	Limburg	51.117	5.899	1
+Sizzano		IT	Piedmont	45.577	8.436	1
+Silos		CO	Norte de Santander Department	7.205	-72.756	1
+Siikajoki		FI	North Ostrobothnia	64.815	24.759	1
+Simão Ribeiro		CV	Praia	14.936	-23.528	1
+Siviya		BW	North-East	-20.859	27.676	1
+Siefersheim		DE	Rheinland-Pfalz	49.800	7.950	1
+Signy-le-Petit		FR	Grand Est	49.903	4.280	1
+Simandre		FR	Bourgogne-Franche-Comté	46.624	4.988	1
+Simpson		US	Pennsylvania	41.592	-75.485	1
+Siljansnäs		SE	Dalarna	60.783	14.850	1
+Siljansnäs	Siljansnaes	SE	Dalarna	60.783	14.850	1
+Sióagárd		HU	Tolna County	46.393	18.653	1
+Şinteu		RO	Bihor County	47.150	22.483	1
+Silius		IT	Sardinia	39.517	9.294	1
+Siikainen		FI	Satakunta	61.877	21.819	1
+Sigaozhuang		CN	Tianjin	39.468	117.250	1
+Sinošević		RS	Central Serbia	44.615	19.636	1
+Sitiolo		CI	Vallée du Bandama District	8.470	-4.748	1
+Siján		AR	Catamarca	-28.261	-66.224	1
+Sieggraben		AT	Burgenland	47.651	16.380	1
+Sinarcas		ES	Valencia	39.733	-1.233	1
+Sidney		US	Illinois	40.025	-88.073	1
+Siete Aguas		ES	Valencia	39.467	-0.917	1
+Sis		AM	Ararat	40.058	44.389	1
+Siletz		US	Oregon	44.722	-123.920	1
+Sintjohannesga		NL	Friesland	52.932	5.856	1
+Sippersfeld		DE	Rheinland-Pfalz	49.550	7.933	1
+Sibiril		FR	Brittany	48.665	-4.064	1
+Sireuil		FR	New Aquitaine	45.616	0.009	1
+Silo Number 1		PG	Gulf Province	-8.037	145.885	1
+Siedlec		PL	Greater Poland	52.138	16.003	1
+Sint Jansklooster		NL	Overijssel	52.678	6.006	1
+Sikyón		GR	Peloponnese	37.982	22.725	1
+Sibley		US	Louisiana	32.539	-93.296	1
+Si’umu		WS	Tuamasaga	-14.009	-171.777	1
+Sibilia		GT	Quetzaltenango	14.994	-91.624	1
+Șiclău		RO	Arad County	46.491	21.368	1
+Siglufjörður		IS	Northeast	66.152	-18.908	1
+Siglufjörður	Siglufjoerdur	IS	Northeast	66.152	-18.908	1
+Sievershütten		DE	Schleswig-Holstein	53.842	10.112	1
+Sievershütten	Sievershuetten	DE	Schleswig-Holstein	53.842	10.112	1
+Sigless		AT	Burgenland	47.775	16.395	1
+Silly-le-Long		FR	Hauts-de-France	49.107	2.792	1
+Siedleczka		PL	Subcarpathia	49.961	22.379	1
+Sirač		HR	Bjelovar-Bilogora	45.523	17.255	1
+Sieradza		PL	Lesser Poland	50.135	20.929	1
+Sierra de Agua		MX	Veracruz	18.750	-97.242	1
+Sinitsyno		UA	Crimea	45.239	35.247	1
+Sitovo		BG	Silistra	44.027	27.020	1
+Sint-Pieters-Rode		BE	Flanders	50.932	4.822	1
+Silver Ridge		US	New Jersey	39.963	-74.238	1
+Sinapan		MX	Veracruz	18.535	-95.293	1
+Sitriyya		IL	Central District	31.891	34.843	1
+Sisco		FR	Corsica	42.800	9.433	1
+Silver Grove		US	Kentucky	39.035	-84.390	1
+Sint-Jan-in-Eremo		BE	Flanders	51.272	3.581	1
+Silca		HN	Olancho Department	14.833	-86.533	1
+Sioguí Arriba		PA	Chiriquí Province	8.539	-82.684	1
+Siampaho		CI	Bas-Sassandra District	4.976	-6.122	1
+Sierra Papacal		MX	Yucatán	21.124	-89.730	1
+Siemkowice		PL	Łódź Voivodeship	51.202	18.899	1
+Sieniawa		PL	Lubusz	52.363	15.378	1
+Sisoguichi		MX	Chihuahua	27.785	-107.497	1
+Șimișna		RO	Sălaj County	47.232	23.624	1
+Sivice		CZ	South Moravian	49.204	16.783	1
+Sieniawa Żarska		PL	Lubusz	51.640	15.060	1
+Sibřina		CZ	Central Bohemia	50.057	14.669	1
+Sint-Martens-Leerne		BE	Flanders	51.016	3.581	1
+Sieniawa		PL	Subcarpathia	49.565	21.928	1
+Sienré		CI	Savanes District	9.815	-6.058	1
+Sierra Gorda		CL	Antofagasta	-22.891	-69.320	1
+Sierra-Engarcerán		ES	Valencia	40.269	-0.019	1
+Sissinghurst		GB	England	51.109	0.560	1
+Siebeldingen		DE	Rheinland-Pfalz	49.209	8.051	1
+Siggelkow		DE	Mecklenburg-Vorpommern	53.387	11.938	1
+Siblong		PH	Cordillera	17.550	120.715	1
+Sitzendorf		DE	Thuringia	50.632	11.172	1
+Siaga		CI	Zanzan District	7.942	-2.951	1
+Sidney		US	Iowa	40.748	-95.647	1
+Sibirinakaha		CI	Savanes District	9.002	-6.092	1
+Sievern		DE	Lower Saxony	53.649	8.602	1
+Sixingyong		CN	Guangdong	22.685	113.781	1
+Sika Kouménakro		CI	Lacs District	7.318	-3.995	1
+Sigolsheim		FR	Grand Est	48.135	7.300	1
+Siqueros		MX	Sinaloa	23.341	-106.241	1
+Sindelsdorf		DE	Bavaria	47.725	11.333	1
+Six Mile		CA	British Columbia	48.458	-123.461	1
+Sidzina		PL	Opole Voivodeship	50.574	17.449	1
+Sinaloa		MX	Chiapas	15.893	-92.129	1
+Six Shooter Canyon		US	Arizona	33.367	-110.775	1
+Șilindru		RO	Bihor County	47.437	22.047	1
+Sinabelkirchen		AT	Styria	47.102	15.828	1
+Sigetec		HR	Koprivnica-Križevci	46.188	16.936	1
+Sint-Jan		BE	Flanders	50.865	2.905	1
+Sionfan		CI	Savanes District	9.788	-6.210	1
+Sibbe		NL	Limburg	50.844	5.826	1
+Sīyāhū		IR	Hormozgan	27.757	56.333	1
+Sieroszewice		PL	Greater Poland	51.633	17.972	1
+Silva		MX	Guanajuato	20.946	-101.857	1
+Siminoc		RO	Constanța County	44.169	28.353	1
+Sinești		RO	Olt	44.468	24.666	1
+Sinahuisa		MX	Sonora	26.912	-109.438	1
+Šišan		HR	Istria	44.852	13.943	1
+Sint Laurens		NL	Zeeland	51.528	3.603	1
+Six Cross Roads		BB	Christ Church	13.118	-59.477	1
+Sísion		GR	Crete	35.308	25.520	1
+Sibraguhé		CI	Sassandra-Marahoue	6.822	-6.656	1
+Sigiriya		LK	Central Province	7.949	80.750	1
+Siedlisko		PL	Greater Poland	52.986	16.386	1
+Siennica Różana		PL	Lublin	51.001	23.323	1
+Sinquerim		IN	Goa	15.504	73.769	1
+Sipbachzell		AT	Upper Austria	48.097	14.111	1
+Simmershofen		DE	Bavaria	49.533	10.133	1
+Sint Hubert		NL	North Brabant	51.678	5.808	1
+Sivry-Courtry		FR	Île-de-France	48.528	2.755	1
+Șimnicu de Jos		RO	Dolj	44.360	23.822	1
+Silvano Gatica		MX	Chiapas	14.960	-92.206	1
+Simoradz		PL	Silesia	49.812	18.760	1
+Sibiciu de Sus		RO	Buzău County	45.337	26.363	1
+Sieciechowice		PL	Lesser Poland	50.244	19.973	1
+Sintet		GM	Western	13.233	-15.817	1
+Sinirteke		TR	Aydın	37.851	27.671	1
+Silverwood		CA	New Brunswick	45.965	-66.764	1
+Sinanköy		TR	Gaziantep	37.031	37.579	1
+Sinanköy	Sinankoey	TR	Gaziantep	37.031	37.579	1
+Silvaplana		CH	Grisons	46.458	9.795	1
+Siengui-Sogo		CI	Zanzan District	7.921	-3.205	1
+Sirikokaha		CI	Vallée du Bandama District	8.443	-5.152	1
+Sipa		CI	Zanzan District	8.068	-2.935	1
+Simerky		UA	Zakarpattia	48.758	22.577	1
+Siberia		MX	Chiapas	16.618	-92.293	1
+Sindéressou		CI	Lagunes District	5.980	-4.878	1
+Sisseplé		CI	Savanes District	9.228	-6.450	1
+Siorac-en-Périgord		FR	New Aquitaine	44.821	0.987	1
+Silenrieux		BE	Wallonia	50.226	4.417	1
+Silistraru		RO	Brăila County	45.169	27.778	1
+Sirisia		KE	Busia County	0.117	34.000	1
+Sitaru		RO	Ilfov	44.669	26.331	1
+Şilindia		RO	Arad County	46.350	21.917	1
+Sint-Goriks-Oudenhove		BE	Flanders	50.853	3.786	1
+Siakaso		CI	Woroba	7.991	-6.751	1
+Silagiu		RO	Timiș County	45.608	21.611	1
+Sint Geertruid		NL	Limburg	50.797	5.765	1
+Sigogne		FR	New Aquitaine	45.737	-0.159	1
+Sijbekarspel		NL	North Holland	52.708	5.003	1
+Șindrilița		RO	Ilfov	44.514	26.319	1
+Silver Lake		US	Indiana	41.072	-85.892	1
+Siviriez		CH	Fribourg	46.659	6.878	1
+Sint-Huibrechts-Hern		BE	Flanders	50.830	5.449	1
+Sister Bay		US	Wisconsin	45.187	-87.121	1
+Sixpenny Handley		GB	England	50.950	-2.000	1
+Siaou		CI	Lacs District	7.575	-4.033	1
+Sīāh Varz		IR	Māzandarān	36.748	50.867	1
+Sillé-le-Philippe		FR	Pays de la Loire	48.108	0.352	1
+Sīvar		IR	Isfahan	31.102	51.420	1
+Sitno		PL	West Pomerania	53.658	16.665	1
+Sichove		UA	Zaporizhzhia	46.680	34.788	1
+Siljan		NO	Telemark	59.288	9.710	1
+Sīr Āvand		IR	Hamadan Province	34.795	47.997	1
+Simard		FR	Bourgogne-Franche-Comté	46.720	5.181	1
+Silbach		DE	North Rhine-Westphalia	51.229	8.483	1
+Silver City		US	North Carolina	34.996	-79.226	1
+Sinegorskiy		RU	Sverdlovsk Oblast	57.894	59.518	1
+Siliștea		RO	Dâmbovița County	44.802	25.453	1
+Siligo		IT	Sardinia	40.575	8.728	1
+Silverio Galicia García		MX	México	19.448	-99.622	1
+Sint Gerlach		NL	Limburg	50.872	5.792	1
+Sierville		FR	Normandy	49.590	1.035	1
+Sigournais		FR	Pays de la Loire	46.706	-0.987	1
+Simbario		IT	Calabria	38.612	16.336	1
+Silivașu de Câmpie		RO	Bistrița-Năsăud County	46.783	24.300	1
+Sisyan		CI	Savanes District	9.382	-5.715	1
+Sili		WS	Palauli	-13.756	-172.377	1
+Sinda		RU	Khabarovsk	48.960	136.307	1
+Sitabamba		PE	La Libertad	-8.023	-77.732	1
+Simonsberg		DE	Schleswig-Holstein	54.434	8.977	1
+Simonton		US	Texas	29.679	-95.977	1
+Sinsk		RU	Sakha	61.132	126.839	1
+Şivesor		TR	Şırnak	37.298	42.392	1
+Siedliszcze		PL	Lublin	51.281	23.637	1
+Simsboro		US	Louisiana	32.535	-92.788	1
+Silverdale		US	Pennsylvania	40.348	-75.271	1
+Sint-Denijs-Boekel		BE	Flanders	50.865	3.712	1
+Șipet		RO	Timiș County	45.507	21.401	1
+Sigoulès		FR	New Aquitaine	44.759	0.410	1
+Siedlec Duży		PL	Silesia	50.630	19.132	1
+Silla		IT	Emilia-Romagna	44.183	10.974	1
+Sinarádes		GR	Ionian Islands	39.566	19.848	1
+Silbertal		AT	Vorarlberg	47.094	9.983	1
+Sikkah		PS	West Bank	31.492	34.943	1
+Siliștea		RO	Călărași County	44.366	26.759	1
+Sinclair		AU	Western Australia	-33.863	121.872	1
+Sils im Domleschg		CH	Grisons	46.700	9.454	1
+Sispony		AD	La Massana	42.534	1.516	1
+Siliștea		RO	Dâmbovița County	45.191	25.388	1
+Sindé		CI	Vallée du Bandama District	8.442	-4.607	1
+Sīnāb		IR	East Azerbaijan	37.929	46.897	1
+Siegerswoude		NL	Friesland	53.100	6.245	1
+Şirvanlı		AZ	Oğuz	41.019	47.502	1
+Simionești		RO	Neamț County	46.971	26.867	1
+Silene		LV	Augšdaugava Municipality	55.753	26.785	1
+Simila		RO	Vaslui County	46.263	27.701	1
+Silkworth		US	Pennsylvania	41.272	-76.086	1
+Silz		DE	Rheinland-Pfalz	49.150	7.950	1
+Sint-Martens-Voeren		BE	Flanders	50.748	5.813	1
+Sīār Kolā		IR	Māzandarān	36.593	52.274	1
+Siempre Viva		MX	Sonora	30.746	-112.454	1
+Siliștea		RO	Vaslui County	46.428	27.556	1
+Siedliszcze		PL	Lublin	51.195	23.164	1
+Silver Lake		US	Minnesota	44.903	-94.196	1
+Silvi Paese		IT	Abruzzo	42.563	14.088	1
+Sırma		TR	Aydın	37.608	28.465	1
+Símantra		GR	East Macedonia and Thrace	41.138	25.025	1
+Sīāhrūd Sar		IR	Māzandarān	36.641	52.321	1
+Sinfla		CI	Sassandra-Marahoue	6.844	-5.716	1
+Simbal		PE	La Libertad	-7.976	-78.813	1
+Sion		NL	South Holland	52.014	4.325	1
+Silvituc		MX	Campeche	18.642	-90.271	1
+Sicienko		PL	Kujawsko-Pomorskie	53.204	17.801	1
+Široko Polje		HR	County of Osijek-Baranja	45.405	18.473	1
+Siimusti		EE	Jõgevamaa	58.730	26.339	1
+Siliștea		RO	Suceava	47.522	26.479	1
+Șipotu		RO	Gorj County	44.701	23.524	1
+Sigerfjord		NO	Nordland	68.644	15.512	1
+Şimşir		TR	Düzce	40.773	31.273	1
+Siedlec		PL	Lesser Poland	49.954	20.319	1
+Siren		US	Wisconsin	45.786	-92.381	1
+Siemianice		PL	Greater Poland	51.180	18.143	1
+Sioni		GE	Mtskheta-Mtianeti	42.607	44.585	1
+Sioux Rapids		US	Iowa	42.893	-95.151	1
+Sit Pin North		MM	Yangon	16.962	96.234	1
+Sirkovo		MK	Rosoman	41.505	21.890	1
+Silchester		GB	England	51.354	-1.101	1
+Sint-Blasius-Boekel		BE	Flanders	50.852	3.722	1
+Simeri Mare		IT	Calabria	38.865	16.698	1
+Sığma		TR	Denizli	37.923	28.965	1
+Șișcani		RO	Vrancea	46.152	27.170	1
+Sipridouo		CI	Zanzan District	9.421	-2.901	1
+Silverhill		US	Alabama	30.545	-87.752	1
+Šibice		HR	Zagreb County	45.861	15.778	1
+Silly-sur-Nied		FR	Grand Est	49.120	6.359	1
+Siliștea Nouă		RO	Suceava	47.450	26.636	1
+Siamanna		IT	Sardinia	39.919	8.762	1
+Šiaulėnai		LT	Siauliai	55.678	23.402	1
+Sienno		PL	Mazovia	51.088	21.483	1
+Silver Springs		US	New York	42.661	-78.086	1
+Sion		PE	San Martín Department	-7.666	-76.787	1
+Siegersdorf		AT	Lower Austria	47.900	16.350	1
+Sīāh Shīr-e ‘Olyā		IR	Kohgiluyeh and Boyer-Ahmad	30.868	50.072	1
+Sinbilimi		CI	Zanzan District	8.119	-2.964	1
+Siegenfeld		AT	Lower Austria	48.037	16.176	1
+Siabry		UA	Kherson	46.113	32.632	1
+Sils-Segl Maria		CH	Grisons	46.429	9.764	1
+Sint Maartensbrug		NL	North Holland	52.781	4.728	1
+Şīr		PS	West Bank	32.363	35.315	1
+Sint-Margriete-Houtem		BE	Flanders	50.829	4.958	1
+Sidra		PL	Podlasie	53.552	23.450	1
+Simorre		FR	Occitanie	43.450	0.734	1
+Singo		PE	Piura	-5.285	-79.482	1
+Sietzsch		DE	Saxony-Anhalt	51.490	12.178	1
+Șitoaia		RO	Dolj	44.422	23.722	1
+Singouin		CI	Montagnes	7.484	-7.474	1
+Sinne		UA	Odesa	47.922	29.568	1
+Siedenbollentin		DE	Mecklenburg-Vorpommern	53.733	13.381	1
+Silver Creek		BZ	Toledo District	16.280	-88.890	1
+Simiane		UA	Crimea	45.463	34.765	1
+Siedlce		PL	Lesser Poland	49.688	20.776	1
+Siror		IT	Trentino-Alto Adige	46.188	11.831	1
+Siersthal		FR	Grand Est	49.043	7.349	1
+Silberhausen		DE	Thuringia	51.311	10.340	1
+Sièn		BF	Boucle du Mouhoun	12.693	-2.899	1
+Sigmundsherberg		AT	Lower Austria	48.683	15.750	1
+Silakoro-Sokourala		CI	Woroba	8.901	-7.612	1
+Silůvky		CZ	South Moravian	49.106	16.468	1
+Sindacale		IT	Veneto	45.704	12.877	1
+Sitno		PL	Lublin	50.749	23.363	1
+Sıraç		TR	Mersin	36.757	34.328	1
+Simson Bay Village		SX		18.038	-63.119	1
+Simandre-sur-Suran		FR	Auvergne-Rhône-Alpes	46.227	5.418	1
+Sienso-Koroni		CI	Denguélé District	9.306	-7.103	1
+Šiškovci		HR	Vukovar-Srijem	45.199	18.647	1
+Siddi		IT	Sardinia	39.673	8.888	1
+Sidougou		CI	Woroba	8.195	-7.776	1
+Sistranda		NO	Trøndelag	63.725	8.833	1
+Sivritepe		TR	Diyarbakır Province	38.120	40.184	1
+Six Mile		US	South Carolina	34.807	-82.821	1
+Silverdalen		SE	Kalmar	57.541	15.751	1
+Sibito		GM	Lower River	13.383	-15.733	1
+Sieniawka		PL	Lower Silesia	50.896	14.844	1
+Sittendorf		AT	Lower Austria	48.076	16.163	1
+Silverton		US	Texas	34.474	-101.305	1
+Siamaggiore		IT	Sardinia	39.950	8.635	1
+Șișterea		RO	Bihor County	47.161	22.074	1
+Sipicciano		IT	Lazio	42.544	12.228	1
+Sil’		UA	Zakarpattia	48.952	22.520	1
+Siaboukro		CI	Vallée du Bandama District	7.600	-4.933	1
+Sietow		DE	Mecklenburg-Vorpommern	53.446	12.558	1
+Sipacapa		GT	San Marcos	15.212	-91.634	1
+Sīrū’īyeh		IR	Hormozgan	28.174	55.981	1
+Sibiciu de Jos		RO	Buzău County	45.318	26.377	1
+Sil		UA	Donetsk	48.718	38.034	1
+Sion		CA	British Columbia	49.017	-118.492	1
+Sint-Margriete		BE	Flanders	51.282	3.546	1
+Sitzendorf an der Schmida		AT	Lower Austria	48.598	15.943	1
+Sinaloa		MX	Chiapas	16.598	-93.627	1
+Šiljakovina		HR	Zagreb County	45.633	16.017	1
+Sieti		IT	Campania	40.743	14.903	1
+Sint-Maria-Latem		BE	Flanders	50.890	3.706	1
+Sīāhkalrūd		IR	Gilan Province	37.024	50.439	1
+Simlångsdalen		SE	Halland	56.722	13.132	1
+Siutu		WS		-13.721	-172.595	1
+Siebigerode		DE	Saxony-Anhalt	51.565	11.428	1
+Sigoyer		FR	Provence-Alpes-Côte d'Azur	44.478	5.976	1
+Siran		FR	Occitanie	43.314	2.661	1
+Sirogojno		RS	Central Serbia	43.689	19.887	1
+Siebenhaus		AT	Lower Austria	47.935	16.229	1
+Sinsin		BE	Wallonia	50.275	5.255	1
+Sivactel		MX	Chiapas	16.892	-92.512	1
+Sibișel		RO	Hunedoara County	45.750	23.250	1
+Silvano Pietra		IT	Lombardy	45.039	8.946	1
+Sinigoro		CI	Woroba	7.992	-6.995	1
+Sinkoro		CI	Woroba	8.275	-7.893	1
+Sīser		IR	West Azerbaijan	36.246	45.617	1
+Simister		GB	England	53.549	-2.255	1
+Siladice		SK	Trnava Region	48.358	17.743	1
+Siros		FR	New Aquitaine	43.343	-0.481	1
+Silverton		US	Colorado	37.812	-107.665	1
+Siarédougou		CI	Lacs District	7.716	-4.301	1
+Sidlow		GB	England	51.205	-0.204	1
+Sivica		HR	Međimurje	46.449	16.503	1
+Șindrești		RO	Maramureş	47.607	23.695	1
+Sint Maartensvlotbrug		NL	North Holland	52.787	4.708	1
+Siptenfelde		DE	Saxony-Anhalt	51.644	11.051	1
+Siliștea		RO	Teleorman County	44.000	25.467	1
+Šiba		SK	Prešov Region	49.232	21.228	1
+Signy-Signets		FR	Île-de-France	48.928	3.067	1
+Simla		US	Colorado	39.142	-104.084	1
+Silla		IT	Campania	40.361	15.587	1
+Siltzheim		FR	Grand Est	49.064	7.093	1
+Sinard		FR	Auvergne-Rhône-Alpes	44.945	5.658	1
+Sint-Antelinks		BE	Flanders	50.850	3.926	1
+Siretu		RO	Bacău County	46.672	26.932	1
+Silva		MX	Guanajuato	20.895	-101.550	1
+Silver Creek		US	Missouri	37.041	-94.473	1
+Sigmir		RO	Bistrița-Năsăud County	47.135	24.428	1
+Siselen		CH	Bern	47.032	7.189	1
+Siebenbäumen		DE	Schleswig-Holstein	53.749	10.527	1
+Simpson		US	Louisiana	31.246	-93.015	1
+Sia'atoutai		TO	Tongatapu	-21.134	-175.255	1
+Siestedt		DE	Saxony-Anhalt	52.318	11.092	1
+Sigharting		AT	Upper Austria	48.397	13.598	1
+Sien		DE	Rheinland-Pfalz	49.695	7.504	1
+Siedlce		PL	Świętokrzyskie	50.743	20.493	1
+Sillars		FR	New Aquitaine	46.420	0.769	1
+Sitlán		MX	Hidalgo	21.165	-98.483	1
+Sibajahui		MX	Sinaloa	26.149	-108.737	1
+Silvella		IT	Friuli Venezia Giulia	46.087	13.049	1
+Sinanlı		TR	Ankara	39.171	32.619	1
+Șilea Nirajului		RO	Mureș County	46.599	24.923	1
+Sitani		RO	Bihor County	46.813	22.302	1
+Sigy-en-Bray		FR	Normandy	49.546	1.489	1
+Sipanik		AM	Ararat	40.082	44.358	1
+Sighetu Silvaniei		RO	Sălaj County	47.350	22.876	1
+Sinchi Roca		PE	Piura	-4.882	-80.435	1
+Sigetec Ludbreški		HR	Varaždin	46.259	16.639	1
+Sidell		US	Illinois	39.910	-87.821	1
+Silver Cliff		US	Colorado	38.135	-105.446	1
+Sinersig		RO	Timiș County	45.673	21.723	1
+Siniyuvi		MX	Oaxaca	16.476	-97.927	1
+Sira		NO	Agder	58.421	6.662	1
+Sismaria		PT	Leiria	39.881	-8.865	1
+Široká Niva		CZ	Moravian-Silesian Region	50.065	17.481	1
+Siemień		PL	Lublin	51.629	22.772	1
+Sianky		UA	Lviv	49.026	22.904	1
+Siedlec		PL	Greater Poland	51.794	17.126	1
+Sit Ta Pin		MM	Yangon	16.593	96.539	1
+Sigloy		FR	Centre-Val de Loire	47.834	2.226	1
+Siglistorf		CH	Aargau	47.545	8.380	1
+Silbitz		DE	Thuringia	50.950	12.000	1
+Simiane-la-Rotonde		FR	Provence-Alpes-Côte d'Azur	43.981	5.563	1
+Simikoṭ		NP	Karnali Pradesh	29.971	81.820	1
+Siedlung		AT	Upper Austria	48.084	13.562	1
+Sinclairville		US	New York	42.264	-79.259	1
+Șipotele		RO	Constanța County	44.045	27.960	1
+Simencourt		FR	Hauts-de-France	50.258	2.643	1
+Sititelec		RO	Bihor County	46.877	21.902	1
+Siliștea		RO	Arges	44.739	25.045	1
+Siempre Viva		PE	Amazonas	-5.747	-78.668	1
+Sinirci		TR	Düzce	40.812	31.158	1
+Sidjou		KM	Grande Comore	-11.671	43.405	1
+Sırımkesen		TR	Diyarbakır Province	37.743	40.034	1
+Sierra Blanca		US	Texas	31.175	-105.357	1
+Silva de Abajo		MX	Michoacán	19.388	-100.344	1
+Siá		CY	Nicosia	34.955	33.390	1
+Sirod		FR	Bourgogne-Franche-Comté	46.733	5.984	1
+Siracat		PE	Cajamarca Department	-7.412	-78.583	1
+Siete Iglesias de Trabancos		ES	Castille and León	41.352	-5.185	1
+Sidhu Hari Singh		IN	Punjab	31.112	75.633	1
+Simpson		AU	Victoria	-38.502	143.250	1
+Sint-Kornelis-Horebeke		BE	Flanders	50.834	3.698	1
+Sinja Gorica		SI	Municipality of Vrhnika	45.976	14.318	1
+Siccieu		FR	Auvergne-Rhône-Alpes	45.735	5.318	1
+Sībon		IR	Gilan Province	36.821	49.739	1
+Siran		FR	Auvergne-Rhône-Alpes	44.955	2.128	1
+Sīgāh Rūd		IR	Gilan Province	37.155	50.201	1
+Sintești		RO	Timiș County	45.874	22.247	1
+Sirkenli		TR	Adana	36.728	35.399	1
+Sitariá		GR	West Macedonia	40.791	21.543	1
+Sieniczno		PL	Lesser Poland	50.268	19.612	1
+Sitochóri		GR	Central Macedonia	40.882	23.619	1
+Sibayo		PE	Arequipa	-15.487	-71.457	1
+Sitio de Xitlapehua		MX	Oaxaca	16.351	-96.533	1
+Siétamo		ES	Aragon	42.124	-0.281	1
+Sillans-la-Cascade		FR	Provence-Alpes-Côte d'Azur	43.568	6.180	1
+Șirnea		RO	Brașov County	45.474	25.257	1
+Siemyśl		PL	West Pomerania	54.028	15.534	1
+Sini		IT	Sardinia	39.754	8.905	1
+Sidon		US	Mississippi	33.408	-90.204	1
+Sicily Island		US	Louisiana	31.847	-91.656	1
+Signoret		MX	Puebla	19.057	-98.091	1
+Sissy		FR	Hauts-de-France	49.802	3.427	1
+Siedlec		PL	Silesia	50.694	19.365	1
+Sihuayro		PE	Puno	-16.257	-69.379	1
+Sillapata		PE	Huánuco Department	-9.758	-76.774	1
+Sideville		FR	Normandy	49.590	-1.682	1
+Siston		GB	England	51.474	-2.450	1
+Sibratsgfäll		AT	Vorarlberg	47.427	10.038	0
+Sibratsgfäll	Sibratsgfaell	AT	Vorarlberg	47.427	10.038	0
+Sierra Mojada		MX	Coahuila	27.289	-103.701	0
+Siviano		IT	Lombardy	45.715	10.080	0
+Sierro		ES	Andalusia	37.322	-2.398	0
+Sinspelt		DE	Rheinland-Pfalz	49.973	6.318	0
+Sitajara		PE	Tacna	-17.376	-70.134	0
+Sillavengo		IT	Piedmont	45.521	8.441	0
+Sirta		IT	Lombardy	46.158	9.661	0
+Siesbach		DE	Rheinland-Pfalz	49.733	7.233	0
+Siemiątkowo		PL	Mazovia	52.881	20.029	0
+Sīmakān		IR	Fars	30.421	53.444	0
+Şiştarovăţ		RO	Arad County	46.017	21.733	0
+Sina		PE	Puno	-14.497	-69.280	0
+Siapiccia		IT	Sardinia	39.928	8.763	0
+Simala		IT	Sardinia	39.721	8.828	0
+Sillano		IT	Tuscany	44.223	10.302	0
+Sinekçi		TR	Canakkale	40.271	27.407	0
+Sipí		CO	Chocó	4.653	-76.643	0
+Sierksrade		DE	Schleswig-Holstein	53.737	10.599	0
+Sinsicap		PE	La Libertad	-7.852	-78.756	0
+Sirksfelde		DE	Schleswig-Holstein	53.665	10.510	0
+Siegersdorf bei Herberstein		AT	Styria	47.214	15.784	0
+Sierra de Luna		ES	Aragon	42.048	-0.910	0
+Sitio Prado		PA	Ngöbe-Buglé Comarca	8.373	-81.580	0
+Siebeneichen		DE	Schleswig-Holstein	53.511	10.618	0
+Sienhachenbach		DE	Rheinland-Pfalz	49.700	7.483	0
+Siris		IT	Sardinia	39.712	8.775	0
+Siebenbach		DE	Rheinland-Pfalz	50.383	7.033	0
+Sinlabajos		ES	Castille and León	41.077	-4.832	0
+Sigüés		ES	Aragon	42.630	-1.012	0
+Sigüés	Siguees	ES	Aragon	42.630	-1.012	0
+Silzen		DE	Schleswig-Holstein	54.028	9.635	0
+Sickerode		DE	Thuringia	51.250	10.117	0
+Sittersdorf		AT	Carinthia	46.544	14.606	0
+Siurana		ES	Catalonia	42.209	2.994	0
+Sinio		IT	Piedmont	44.600	8.020	0
+Sitters		DE	Rheinland-Pfalz	49.717	7.783	0
+Sierscheid		DE	Rheinland-Pfalz	50.457	6.917	0
+Singra		ES	Aragon	40.655	-1.312	0
+Sienes		ES	Castille-La Mancha	41.201	-2.653	0
+Sigeres		ES	Castille and León	40.799	-4.934	0
+Sisamón		ES	Aragon	41.171	-2.004	0
+Si Banphot		TH	Phatthalung	7.721	99.884	0
+Si Chomphu		TH	Khon Kaen	16.799	102.185	0
+Si Khoraphum		TH	Surin	14.944	103.797	0
+Si Mueang Mai		TH	Ubon Ratchathani	15.493	105.276	0
+Si Nakhon		TH	Sukhothai	17.349	99.986	0
+Si Narong		TH	Surin	14.767	103.874	0
+Si Prachan		TH	Suphan Buri	14.620	100.145	0
+Si Rattana		TH	Si Sa Ket	14.793	104.469	0
+Si Sakhon		TH	Narathiwat	6.231	101.500	0
+Si Samrong		TH	Sukhothai	17.164	99.862	0
+Si Sawat		TH	Kanchanaburi	14.599	99.114	0
+Si Somdet		TH	Roi Et	15.998	103.488	0
+Si Songkhram		TH	Nakhon Phanom	17.627	104.251	0
+Si That		TH	Udon Thani	16.974	103.216	0
+Si Thep		TH	Phetchabun	15.452	101.067	0
+Si Wilai		TH	Bueng Kan	18.182	103.748	0
+Siabu		ID	North Sumatra	1.016	99.495	0
+Siak Sri Indrapura		ID	Riau	0.793	102.051	0
+Siangin		ID	Banten	-6.569	106.341	0
+Siao		TH	Si Sa Ket	14.796	104.670	0
+Sibambe		EC	Chimborazo Province	-2.226	-78.891	0
+Sibao		CN	Fujian	25.895	116.706	0
+Sibaozi		CN	Gansu	35.839	102.770	0
+Sibigo		ID	Aceh	2.838	95.913	0
+Siborong-Borong		ID	North Sumatra	2.213	98.973	0
+Sibreh		ID	Aceh	5.519	95.373	0
+Sibuhuan		ID	North Sumatra	1.054	99.730	0
+Sicheng		CN	Anhui	33.489	117.857	0
+Sicong		CN	Hunan	26.814	113.544	0
+Sida		TH	Nakhon Ratchasima	15.550	102.567	0
+Sidaharja		ID	West Java	-7.447	108.598	0
+Sidakaya		ID	Central Java	-7.575	108.864	0
+Sidamon		ES	Catalonia	41.633	0.833	0
+Sidamukti		ID	Banten	-6.452	106.056	0
+Sidamukti		ID	Banten	-6.487	105.803	0
+Sidamulya		ID	Central Java	-7.488	108.805	0
+Sidamulya Satu		ID	Banten	-6.385	106.084	0
+Sidangpalay		ID	West Java	-7.209	107.956	0
+Sidaogou		CN	Jilin	41.745	127.052	0
+Sidaohezi		CN	Xinjiang	44.689	85.705	0
+Sidaraja		ID	West Java	-7.028	108.306	0
+Sidasari		ID	Central Java	-7.577	109.202	0
+Sidaurip		ID	Central Java	-7.542	108.750	0
+Sidaurip		ID	Central Java	-7.549	108.838	0
+Sidayu		ID	East Java	-6.999	112.564	0
+Siddington		GB	England	53.233	-2.233	0
+Sidem		ID	East Java	-8.080	111.812	0
+Sidem		ID	East Java	-8.097	111.583	0
+Sidemen		ID	Bali	-8.484	115.445	0
+Sidenreng		ID	South Sulawesi	-3.928	119.799	0
+Siderejo		ID	East Java	-8.491	114.258	0
+Sidi Abdallah		MA	Marrakesh-Safi	32.535	-7.832	0
+Sidi Abdallah Ghiat		MA	Marrakesh-Safi	31.523	-7.833	0
+Sidi Amar		MA	Beni Mellal-Khenifra	32.950	-5.832	0
+Sidi Bousber		MA	Rabat-Salé-Kénitra	34.563	-5.362	0
+Sidi Harazem		MA	Fes-Meknes	34.027	-4.883	0
+Sidi Lamine		MA	Beni Mellal-Khenifra	32.908	-6.051	0
+Sidi Moussa		MA	Marrakesh-Safi	32.272	-7.201	0
+Sidi Redouane		MA	Rabat-Salé-Kénitra	34.687	-5.445	0
+Sidi Yahya Ou Saad		MA	Beni Mellal-Khenifra	32.680	-5.577	0
+Siding		ID	East Java	-6.799	111.731	0
+Sidoaji		ID	East Java	-8.087	112.633	0
+Sidodadi		ID	East Java	-7.739	113.495	0
+Sidodadi		ID	East Java	-8.106	113.219	0
+Sidodadi		ID	East Java	-8.364	113.656	0
+Sidoger Lebak		ID	West Java	-6.593	106.513	0
+Sidokumpul		ID	East Java	-6.882	112.453	0
+Sidomakmur		ID	East Java	-8.056	113.145	0
+Sidomekar		ID	East Java	-8.211	113.461	0
+Sidomukti		ID	Central Java	-6.625	111.053	0
+Sidomukti		ID	East Java	-6.903	112.058	0
+Sidomukti		ID	East Java	-6.908	112.197	0
+Sidomukti		ID	East Java	-8.205	113.828	0
+Sidomulyo		ID	Central Java	-6.806	111.460	0
+Sidomulyo		ID	East Java	-6.878	111.861	0
+Sidomulyo		ID	East Java	-6.967	112.551	0
+Sidomulyo		ID	East Java	-6.993	112.564	0
+Sidomulyo		ID	East Java	-8.036	113.157	0
+Sidomulyo		ID	East Java	-8.064	112.643	0
+Sidomulyo		ID	East Java	-8.093	112.449	0
+Sidomulyo		ID	East Java	-8.135	111.481	0
+Sidomulyo		ID	East Java	-8.178	111.809	0
+Sidomulyo		ID	East Java	-8.225	113.928	0
+Sidomulyo		ID	East Java	-8.259	113.271	0
+Sidomulyo		ID	East Java	-8.310	113.332	0
+Sidomulyo		ID	Gorontalo	0.650	122.615	0
+Sidomulyo		ID	West Java	-7.655	108.626	0
+Sidomulyo Kulon		ID	East Java	-8.351	112.744	0
+Sidonganti		ID	East Java	-6.921	111.822	0
+Sidorejo		ID	Central Java	-6.768	111.474	0
+Sidorejo		ID	East Java	-8.010	113.180	0
+Sidorejo		ID	East Java	-8.074	112.380	0
+Sidorejo		ID	Lampung	-5.585	105.524	0
+Sidorukun		ID	East Java	-8.590	114.119	0
+Sidowayah		ID	Central Java	-6.736	111.503	0
+Sidowayah Kidul		ID	Central Java	-6.720	111.347	0
+Sidowayah Lor		ID	Central Java	-6.711	111.349	0
+Sidu		CN	Fujian	23.784	117.274	0
+Sidu		CN	Fujian	25.655	116.199	0
+Sidu		CN	Guangdong	24.215	115.251	0
+Sidu		CN	Jiangxi	29.152	114.590	0
+Sidu		CN	Zhejiang	28.216	120.954	0
+Sidui		CN	Jiangsu	34.417	119.467	0
+Siduping		CN	Hunan	28.930	110.430	0
+Siegbach		DE	Hesse	50.739	8.418	0
+Siem Pang		KH	Stung Treng	14.117	106.388	0
+Siemerode		DE	Thuringia	51.423	10.121	0
+Sierra Imataca		VE	Delta Amacuro	8.394	-62.454	0
+Siete de Julio		EC	Sucumbíos	-0.186	-76.782	0
+Sifala		ID	East Nusa Tenggara	-8.437	124.544	0
+Sifangtai		CN	Heilongjiang	46.594	131.330	0
+Sifangtai		CN	Heilongjiang	46.921	126.982	0
+Sifangxi		CN	Hunan	29.660	110.169	0
+Sigangtou		CN	Hunan	29.177	110.675	0
+Sigchos		EC	Cotopaxi	-0.705	-78.889	0
+Sigeng		CN	Hainan	19.228	108.674	0
+Sigi Biromaru		ID	Central Sulawesi	-0.950	119.918	0
+Sigih		ID	West Nusa Tenggara	-8.537	118.850	0
+Sigirato		ID	West Nusa Tenggara	-8.619	119.013	0
+Siglé		BF	Centre-Ouest	12.556	-1.888	0
+Sigou		CN	Gansu	34.366	104.079	0
+Sigou		CN	Shaanxi	34.938	108.932	0
+Sigsig		EC	Azuay	-3.051	-78.796	0
+Sigu		CN	Hubei	31.418	114.403	0
+Siguqiao		CN	Jiangxi	28.747	118.262	0
+Sihai		CN	Beijing	40.525	116.405	0
+Sihaidian		CN	Heilongjiang	47.474	127.506	0
+Sihe		CN	Anhui	30.700	119.258	0
+Sihe		CN	Guangdong	22.474	111.585	0
+Sihe		CN	Heilongjiang	47.308	124.875	0
+Sihe		CN	Hubei	30.726	113.316	0
+Siheyuan		CN	Gansu	36.852	107.396	0
+Sihuas		PE	Ancash	-8.567	-77.617	0
+Siikajoki		FI	North Ostrobothnia	64.664	25.099	0
+Sijia		CN	Jiangsu	32.014	121.276	0
+Sijia		CN	Yunnan	24.165	103.196	0
+Sijiachang		CN	Hubei	30.086	111.621	0
+Sijiazi		CN	Heilongjiang	50.178	127.512	0
+Sijie		CN	Yunnan	24.167	102.705	0
+Sijihong		CN	Hunan	29.106	112.571	0
+Sijing		CN	Shanghai	31.114	121.268	0
+Sijiqing		CN	Beijing	39.951	116.265	0
+Sijiqing		CN	Zhejiang	30.249	120.185	0
+Sijiu		CN	Guangdong	22.209	112.858	0
+Sijong		KR	Jeollanam-do	34.869	126.607	0
+Sikabaluan		ID	West Sumatra	-1.120	98.992	0
+Sikao		TH	Trang	7.572	99.345	0
+Sikatuna		PH	Central Visayas	9.688	123.975	0
+Sikeshu		CN	Henan	33.286	112.349	0
+Sikeshu		CN	Henan	33.666	112.585	0
+Sikeshu		CN	Xinjiang	44.373	84.226	0
+Sikhio		TH	Nakhon Ratchasima	14.892	101.723	0
+Sikka		ID	East Nusa Tenggara	-8.749	122.196	0
+Sikluk		ID	West Java	-7.126	107.960	0
+Sikou		CN	Jiangxi	29.354	117.812	0
+Sikou		CN	Shandong	37.317	120.635	0
+Sikur		ID	West Nusa Tenggara	-8.633	116.446	0
+Sila		ID	West Nusa Tenggara	-8.502	118.620	0
+Sila Lat		TH	Si Sa Ket	15.472	104.072	0
+Silame		NG	Sokoto	13.039	4.846	0
+Silao		CN	Guangdong	22.930	112.226	0
+Siles		ES	Andalusia	38.390	-2.582	0
+Silgaḍhi̇̄		NP	Sudurpashchim Pradesh	29.267	80.984	0
+Sili		CN	Jiangxi	28.400	117.167	0
+Silidian		CN	Henan	33.466	112.916	0
+Silihe		CN	Hunan	28.412	111.823	0
+Silipeng		CN	Hubei	30.945	113.611	0
+Siliragung		ID	East Java	-8.557	114.112	0
+Siliwu		CN	Heilongjiang	46.570	123.261	0
+Sille		TR	Konya	37.927	32.420	0
+Silo		ID	East Java	-8.217	113.854	0
+Silodakon		ID	East Java	-8.168	113.502	0
+Silonang		ID	East Nusa Tenggara	-8.322	124.721	0
+Siluman		ID	West Java	-7.342	108.237	0
+Silun		CN	Guangdong	22.709	111.320	0
+Silvalen		NO	Nordland	65.983	12.289	0
+Simabur		ID	West Sumatra	-0.464	100.528	0
+Simajia		CN	Heilongjiang	46.770	130.617	0
+Simapu		CN	Guangdong	23.262	116.362	0
+Simaqiao		CN	Hunan	25.416	111.761	0
+Simcheon		KR	North Chungcheong	36.237	127.722	0
+Simen		CN	Zhejiang	30.162	121.039	0
+Simenzi		CN	Liaoning	40.733	123.817	0
+Simiatug		EC	Bolívar	-1.292	-78.961	0
+Simingshan		CN	Zhejiang	29.736	121.110	0
+Simo		ID	East Java	-6.821	111.775	0
+Simo Satu		ID	East Java	-8.037	111.903	0
+Simpang		ID	South Sumatra	-4.449	104.192	0
+Simpang		ID	West Java	-7.141	107.003	0
+Simpang		ID	West Java	-7.280	108.167	0
+Simpang		ID	West Java	-7.342	106.458	0
+Simpang		ID	West Java	-7.367	107.776	0
+Simpang		ID	West Java	-7.368	107.217	0
+Simpang		ID	West Java	-7.419	107.159	0
+Simpang		ID	West Java	-7.474	107.669	0
+Simpang		ID	West Java	-7.623	108.106	0
+Simpang		ID	West Java	-7.640	107.907	0
+Simpang Bandung		ID	Riau	2.073	100.585	0
+Simpang Empat		ID	West Sumatra	0.097	99.823	0
+Simpang Pasir		ID	Riau	2.083	100.592	0
+Simpang Teritit		ID	Aceh	4.697	96.857	0
+Simpang Tiga Redelong		ID	Aceh	4.722	96.874	0
+Simpang Ulim		ID	Aceh	5.122	97.562	0
+Simpanganduwet		ID	East Java	-8.032	112.797	0
+Simpangempat		ID	South Kalimantan	-3.279	115.029	0
+Simpanggarung		ID	Banten	-6.710	106.049	0
+Simpasai		ID	West Nusa Tenggara	-8.691	118.665	0
+Simpele		FI	South Karelia	61.433	29.367	0
+Simpenan		ID	West Java	-7.350	106.514	0
+Simpson		GB	England	52.017	-0.700	0
+Simpur		ID	South Kalimantan	-2.828	115.267	0
+Simu		ID	West Nusa Tenggara	-8.669	117.690	0
+Simwon		KR	Jeollabuk-do	35.524	126.551	0
+Simón Bolívar		EC	Guayas	-2.002	-79.485	0
+Simón Bolívar		EC	Guayas	-2.185	-80.359	0
+Sinaballaj		AL	Tirana	41.069	19.699	0
+Sinagar		ID	West Java	-7.577	108.324	0
+Sinamaica		VE	Zulia	11.087	-71.856	0
+Sinan		KR	Jeollanam-do	34.834	126.351	0
+Sinapel		ID	West Java	-7.158	108.055	0
+Sinarbakti		ID	West Java	-7.069	107.911	0
+Sinarbakti		ID	West Java	-7.276	106.991	0
+Sinargalih		ID	West Java	-7.357	108.638	0
+Sinarharapan		ID	West Java	-7.428	106.831	0
+Sinarjaya		ID	West Java	-7.231	106.904	0
+Sinarjaya		ID	West Java	-7.305	106.835	0
+Sinarwangi		ID	West Java	-7.279	107.106	0
+Sinaí		EC	Morona-Santiago Province	-2.095	-78.053	0
+Sincan		TR	Sivas	39.472	37.871	0
+Sinchao		PE	Piura	-5.417	-80.667	0
+Sincos		PE	Junin	-11.891	-75.387	0
+Sindang		ID	West Java	-7.001	108.582	0
+Sindang		ID	West Java	-7.005	108.335	0
+Sindangasih		ID	West Java	-7.243	106.458	0
+Sindangasih		ID	West Java	-7.275	106.501	0
+Sindangbarang		ID	West Java	-7.079	108.206	0
+Sindangbarang		ID	West Java	-7.452	107.135	0
+Sindanggalih		ID	West Java	-7.277	108.173	0
+Sindanggalih		ID	West Java	-7.362	108.624	0
+Sindanghaji		ID	Central Java	-7.361	108.856	0
+Sindangharja		ID	West Java	-7.161	108.185	0
+Sindanghayu		ID	Banten	-6.268	106.105	0
+Sindanghayu		ID	West Java	-7.472	108.636	0
+Sindangheula		ID	Central Java	-7.088	108.811	0
+Sindangjati		ID	Central Java	-7.244	108.743	0
+Sindangjawa		ID	West Java	-7.030	108.454	0
+Sindangjawa		ID	West Java	-7.065	108.752	0
+Sindangjaya		ID	West Java	-7.481	108.662	0
+Sindangkerta		ID	West Java	-7.110	107.984	0
+Sindangkerta		ID	West Java	-7.765	108.071	0
+Sindangkopo		ID	West Java	-7.003	108.028	0
+Sindanglaut		ID	Banten	-6.948	106.256	0
+Sindanglaya		ID	Banten	-6.776	105.678	0
+Sindanglaya		ID	West Java	-7.199	107.947	0
+Sindangpalay		ID	West Java	-7.289	108.198	0
+Sindangpanji		ID	West Java	-7.021	108.381	0
+Sindangraja		ID	West Java	-7.108	106.934	0
+Sindangraja		ID	West Java	-7.193	106.834	0
+Sindangrasa		ID	West Java	-7.393	108.378	0
+Sindangrasa		ID	West Java	-7.459	108.687	0
+Sindangratu		ID	West Java	-7.465	107.672	0
+Sindangsari		ID	West Java	-6.993	106.675	0
+Sindangsari		ID	West Java	-7.031	108.625	0
+Sindangsari		ID	West Java	-7.094	108.321	0
+Sindangsari		ID	West Java	-7.117	107.945	0
+Sindangsari		ID	West Java	-7.370	108.161	0
+Sindangsari		ID	West Java	-7.478	108.615	0
+Sindangsari		ID	West Java	-7.506	108.698	0
+Sindangsari		ID	West Java	-7.528	107.807	0
+Sindangsari		ID	West Java	-7.557	108.534	0
+Sindangsari		ID	West Java	-7.719	108.275	0
+Sindangsari		ID	West Java	-7.798	108.235	0
+Sindangsari		ID	West Java	-7.811	108.440	0
+Sindangsetra		ID	West Java	-7.458	108.353	0
+Sindangsuka		ID	West Java	-7.010	108.633	0
+Sindangtamu		ID	West Java	-7.143	108.148	0
+Sindong		KR	Gangwon-do	37.817	127.717	0
+Sindu		ID	West Nusa Tenggara	-8.583	116.135	0
+Sinekli		TR	Istanbul	41.228	28.190	0
+Sineporejo Krajan		ID	East Java	-8.533	114.156	0
+Singa		PE	Huánuco Department	-9.387	-76.813	0
+Singabarong		ID	West Java	-7.198	108.178	0
+Singajaya		ID	West Java	-7.489	107.912	0
+Singasari		ID	West Java	-7.450	108.018	0
+Singgit		ID	East Java	-8.154	111.776	0
+Singgugu		ID	West Java	-7.140	108.355	0
+Singhanakhon		TH	Songkhla	7.239	100.553	0
+Singkarak		ID	West Sumatra	-0.691	100.603	0
+Singkir		ID	West Java	-7.729	108.178	0
+Singkup		ID	West Java	-7.263	107.271	0
+Singkup		ID	West Java	-7.347	107.292	0
+Singonegoro		ID	Central Java	-6.978	111.524	0
+Singotrunan Krajan		ID	East Java	-8.204	114.373	0
+Singwang		KR	Gyeongsangbuk-do	36.129	129.264	0
+Siniloan		PH	Calabarzon	14.422	121.446	0
+Sinincay		EC	Azuay	-2.851	-79.015	0
+Sinjār		SY	Idlib	35.590	37.005	0
+Sinsao		EC	El Oro	-3.664	-79.583	0
+Sinseo		KR	Gyeonggi-do	38.186	127.108	0
+Sintung Timur		ID	West Nusa Tenggara	-8.610	116.222	0
+Sioah		ID	Banten	-6.206	106.111	0
+Sipagimbar		ID	North Sumatra	1.831	99.372	0
+Sipeng		CN	Jilin	41.862	125.572	0
+Siping		CN	Hubei	31.987	111.132	0
+Siping		CN	Hunan	28.690	111.298	0
+Sipintuangin		ID	North Sumatra	2.813	98.790	0
+Sipiongot		ID	North Sumatra	1.835	99.663	0
+Sipirok		ID	North Sumatra	1.602	99.274	0
+Sipo		CN	Henan	33.281	113.517	0
+Sipoholon		ID	North Sumatra	2.065	98.947	0
+Sipu		CN	Jiangxi	28.435	117.709	0
+Siqian		CN	Guangdong	22.495	112.854	0
+Siqian		CN	Guangdong	24.668	114.087	0
+Siqian		CN	Zhejiang	27.668	119.785	0
+Siqiao		CN	Fujian	27.165	119.215	0
+Siqu		CN	Guizhou	28.673	108.338	0
+Siquanpu		CN	Jiangxi	28.167	114.601	0
+Siquinalá		GT	Escuintla	14.307	-90.967	0
+Siquisique		VE	Lara	10.571	-69.702	0
+Siraman		ID	East Java	-8.143	112.336	0
+Sirghāyā		SY	Rif-dimashq	33.810	36.158	0
+Sirindhorn		TH	Ubon Ratchathani	15.201	105.392	0
+Sirnagalih		ID	Banten	-6.216	106.044	0
+Sirnagalih		ID	Banten	-6.289	105.997	0
+Sirnagalih		ID	West Java	-7.351	107.800	0
+Sirnarasa		ID	West Java	-7.234	108.163	0
+Sirnaresmi		ID	West Java	-6.837	106.449	0
+Sirnasari		ID	West Java	-7.164	106.778	0
+Sirnasari		ID	West Java	-7.321	107.027	0
+Sirukam		ID	West Sumatra	-0.887	100.760	0
+Siruma		PH	Bicol Region	14.000	123.250	0
+Sirār		YE	Abyan Governorate	13.638	45.314	0
+Sishan		CN	Zhejiang	27.699	119.060	0
+Sishi Lijie		CN	Jiangxi	29.114	116.758	0
+Sishiba		CN	Jiangxi	28.230	118.028	0
+Sishui		CN	Guangdong	21.858	110.962	0
+Sishui		CN	Guangdong	24.754	116.026	0
+Siso		ID	East Nusa Tenggara	-9.872	124.221	0
+Sitai		CN	Qinghai	36.368	101.930	0
+Sithor Kandal		KH	Prey Veng	11.773	105.383	0
+Sitiarjo		ID	East Java	-8.379	112.681	0
+Sitimerto		ID	East Java	-7.768	112.087	0
+Sitirejo		ID	Central Java	-6.911	111.434	0
+Situ		CN	Jiangsu	32.004	119.500	0
+Situ		CN	Jiangsu	32.889	119.638	0
+Situ		ID	West Java	-7.300	108.040	0
+Situbatu		ID	West Java	-7.076	107.957	0
+Sitularang Landeuh		ID	West Java	-7.204	108.513	0
+Situmulya		ID	Banten	-6.787	106.432	0
+Situsari		ID	West Java	-7.190	107.972	0
+Situwangi		ID	West Java	-7.394	106.906	0
+Siulak		ID	Jambi	-1.947	101.334	0
+Siulak Deras Mudik		ID	Jambi	-1.895	101.300	0
+Siumate		ID	East Nusa Tenggara	-9.841	123.693	0
+Sivia		PE	Ayacucho	-12.512	-73.858	0
+Siwa		ID	South Sulawesi	-3.700	120.416	0
+Siwalan		ID	East Java	-6.939	112.434	0
+Siwang		CN	Hubei	30.028	115.552	0
+Sixi		CN	Anhui	30.019	118.056	0
+Sixi		CN	Jiangxi	28.314	115.082	0
+Sixiang		CN	Jiangsu	32.413	119.885	0
+Sixingang		CN	Hunan	29.360	111.636	0
+Siyang		CN	Guizhou	27.212	108.745	0
+Siyāhgird		AF	Parwan	35.006	68.856	0
+Sizao		CN	Jiangsu	32.850	120.463	0
+Sizhai		CN	Qinghai	36.743	101.027	0
+Sizhou		CN	Jiangxi	29.046	117.710	0
+Sizhoutou		CN	Zhejiang	29.373	121.767	0
+Sizhuang		CN	Hubei	29.324	113.949	0
+Si’an		CN	Jiangsu	32.136	120.941	0
+Si’an		CN	Zhejiang	30.898	119.654	0
+Si’en		CN	Guangxi	24.842	108.272	0
+Si’erbao		CN	Liaoning	40.797	120.738	0
+Síkinos		GR	South Aegean	36.700	25.117	0
+Sîr ed Danniyé		LB	North Lebanon	34.385	36.031	0
+Sırpsındığı		TR	Edirne	41.781	26.479	0
+Sịa		VN	Thừa Thiên Huế Province	16.575	107.511	0
+Şirrīn ash Shamālīyah		SY	Aleppo	36.588	38.298	0
+Şişeşti		RO	Mehedinți County	44.778	22.839	0
+Şīf		YE	Muhafazat Hadramaout	15.314	48.330	0
+Šid		RS	Vojvodina	45.128	19.226	0

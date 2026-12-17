@@ -1,0 +1,31 @@
+Yinchuan	银川	CN	Ningxia	38.468	106.273	2859
+Yinchuan	银川市	CN	Ningxia	38.468	106.273	2859
+Qinzhou	钦州	CN	Guangxi	21.982	108.651	1296
+Qinzhou	钦州市	CN	Guangxi	21.982	108.651	1296
+Tieling	鐵嶺	CN	Liaoning	42.293	123.841	460
+Tieling	铁岭	CN	Liaoning	42.293	123.841	460
+Tieling	铁岭市	CN	Liaoning	42.293	123.841	460
+Tongchuan	铜官	CN	Shaanxi	34.899	108.951	418
+Tongchuan	铜川	CN	Shaanxi	34.899	108.951	418
+Tongchuan	铜川市	CN	Shaanxi	34.899	108.951	418
+Tongling	铜陵	CN	Anhui	30.950	117.783	402
+Tongling	铜陵市	CN	Anhui	30.950	117.783	402
+Chānda	钱德拉布尔	IN	Maharashtra	19.951	79.295	328
+Chimbote	钦博特	PE	Ancash	-9.075	-78.594	317
+Chandler	钱德勒	US	Arizona	33.306	-111.841	261
+Tongchuanshi	铜川市	CN	Shaanxi	35.075	109.085	224
+Bachuan	铜梁县	CN	Chongqing	29.849	106.050	209
+Temirtau	鐵米爾套	KZ	Karaganda	50.052	72.955	171
+Tieli	铁力	CN	Heilongjiang	46.975	128.048	108
+Tieli	铁力市	CN	Heilongjiang	46.975	128.048	108
+Tieli	铁力镇	CN	Heilongjiang	46.975	128.048	108
+Zhongduo	钟多	CN	Chongqing	28.847	108.764	94
+Zhongduo	钟多镇	CN	Chongqing	28.847	108.764	94
+Tongren	铜仁市	CN	Guizhou	27.717	109.185	91
+Zhonggulou	钟鼓楼	CN	Chongqing	30.825	108.384	86
+Zhonggulou	钟鼓楼街道	CN	Chongqing	30.825	108.384	86
+Silver Spring	银泉	US	Maryland	38.991	-77.026	71
+Qiantang	钱塘	CN	Chongqing	30.184	106.317	66
+Qiantang	钱塘镇	CN	Chongqing	30.184	106.317	66
+Chinnachowk	钦纳乔沃克	IN	Andhra Pradesh	14.475	78.835	64
+Diamond Bar	钻石吧	US	California	34.029	-117.810	57

@@ -1,0 +1,192 @@
+Yerevan	Eireavan	AM	Yerevan	40.178	44.513	1145
+Yingkou	Eiko	CN	Liaoning	40.665	122.232	591
+Eimsbüttel		DE	Hamburg	53.574	9.957	269
+Eimsbüttel	Eimbueddel	DE	Hamburg	53.574	9.957	269
+Eimsbüttel	Eimbüddel	DE	Hamburg	53.574	9.957	269
+Eimsbüttel	Eimsbuettel	DE	Hamburg	53.574	9.957	269
+Eixample		ES	Catalonia	41.389	2.162	266
+Eixample	Eixample de Barcelona	ES	Catalonia	41.389	2.162	266
+Eixample	Eixample distritu	ES	Catalonia	41.389	2.162	266
+Eindhoven		NL	North Brabant	51.441	5.478	236
+Eindhoven	Eindhovena	NL	North Brabant	51.441	5.478	236
+Eindhoven	Eindhovenas	NL	North Brabant	51.441	5.478	236
+Eindhoven	Eindhoveno	NL	North Brabant	51.441	5.478	236
+Eindhoven	Eindovia	NL	North Brabant	51.441	5.478	236
+Eindhoven	eindhoveni	NL	North Brabant	51.441	5.478	236
+Eindhoven	einteuhobeon	NL	North Brabant	51.441	5.478	236
+Ajax	eijaegseu	CA	Ontario	43.850	-79.033	120
+Ajax	eijakkusu	CA	Ontario	43.850	-79.033	120
+Hwasŏng	Eian	KP	North Hamgyong	41.256	129.493	100
+Yeysk	Eisk	RU	Krasnodar Krai	46.693	38.279	88
+Yeysk	eisuku	RU	Krasnodar Krai	46.693	38.279	88
+Yeongju	Eisen	KR	Gyeongsangbuk-do	36.822	128.631	85
+Yeongju	Eishu	KR	Gyeongsangbuk-do	36.822	128.631	85
+Avondale	eibonderu	US	Arizona	33.436	-112.350	81
+Aylesbury	Eilsberis	GB	England	51.817	-0.815	75
+Aylesbury	eiljeubeli	GB	England	51.817	-0.815	75
+Ames	eimseu	US	Iowa	42.035	-93.620	65
+Ames	eimuzu	US	Iowa	42.035	-93.620	65
+El Wak	Eil Wak	KE	Mandera County	2.809	40.929	61
+Eisen		KR	Gyeongsangbuk-do	35.968	128.931	56
+Eilat		IL	Southern District	29.558	34.948	56
+Eilat	eilati	IL	Southern District	29.558	34.948	56
+Eilat	eillateu	IL	Southern District	29.558	34.948	56
+Eilat	eirato	IL	Southern District	29.558	34.948	56
+‘Ayn al ‘Arab	Ein-al-Arab	SY	Aleppo	36.891	38.353	50
+Eisenach		DE	Thuringia	50.981	10.315	41
+Eiguliai		LT	Kaunas	54.931	23.932	40
+Eirunepé		BR	Amazonas	-6.660	-69.874	36
+Eidelstedt		DE	Hamburg	53.607	9.905	35
+Eisenhüttenstadt		DE	Brandenburg	52.150	14.650	32
+Eisenhüttenstadt	Eisenhuettenstadt	DE	Brandenburg	52.150	14.650	32
+Einbeck		DE	Lower Saxony	51.820	9.870	30
+Eibar		ES	Basque Country	43.185	-2.472	27
+Eißendorf		DE	Hamburg	53.452	9.951	25
+Eisleben Lutherstadt		DE	Saxony-Anhalt	51.528	11.548	23
+Eislingen		DE	Baden-Wurttemberg	48.695	9.707	22
+Eilbek		DE	Hamburg	53.568	10.047	22
+Eitorf		DE	North Rhine-Westphalia	50.767	7.450	20
+Eiras		PT	Coimbra	40.248	-8.415	17
+Eilenburg		DE	Saxony	51.460	12.633	17
+Eibergen		NL	Gelderland	52.100	6.649	16
+Einsiedeln		CH	Schwyz	47.128	8.747	16
+Eifuku		JP	Tokyo	35.675	139.640	16
+Eight Mile Plains		AU	Queensland	-27.583	153.100	15
+‘Ein Māhil		IL	Northern District	32.723	35.353	14
+Eichstätt		DE	Bavaria	48.889	11.197	13
+Eichstätt	Eichstaett	DE	Bavaria	48.889	11.197	13
+Eijsden		NL	Limburg	50.780	5.718	12
+Eichenau		DE	Bavaria	48.167	11.317	12
+Eisenberg		DE	Thuringia	50.969	11.902	11
+Eichenzell		DE	Hesse	50.495	9.697	11
+Eisenstadt		AT	Burgenland	47.846	16.523	10
+Eisden		BE	Flanders	50.985	5.714	10
+Eisenberg		DE	Rheinland-Pfalz	49.559	8.072	10
+Eight Mile Rock		BS	West Grand Bahama	26.517	-78.783	10
+Eidson Road		US	Texas	28.677	-100.487	9
+Eil		DE	North Rhine-Westphalia	50.894	7.080	9
+Eichlinghofen		DE	North Rhine-Westphalia	51.479	7.409	8
+Eiterfeld		DE	Hesse	50.767	9.800	8
+Eibenstock		DE	Saxony	50.494	12.600	7
+Eichendorf		DE	Bavaria	48.633	12.856	7
+Eirol		PT	Aveiro	40.611	-8.537	6
+Einfeld		DE	Schleswig-Holstein	54.121	9.989	6
+Eixo		PT	Aveiro	40.628	-8.569	6
+Einhausen		DE	Hesse	49.677	8.548	6
+Eisfeld		DE	Thuringia	50.426	10.907	6
+Eichwalde		DE	Brandenburg	52.367	13.617	6
+‘Eilabun		IL	Northern District	32.837	35.401	6
+Eibau		DE	Saxony	50.983	14.662	5
+Eiche		DE	Brandenburg	52.405	12.988	5
+Eisingen		DE	Baden-Wurttemberg	48.950	8.667	4
+‘Ein Naqūbā		IL	Jerusalem	31.794	35.121	4
+Eisingen		DE	Bavaria	49.760	9.831	4
+Eirinoúpoli		GR	Central Macedonia	40.678	22.193	3
+Eigeltingen		DE	Baden-Wurttemberg	47.858	8.898	3
+Eišiškės		LT	Vilnius	54.174	24.999	3
+Eindhout		BE	Flanders	51.104	5.000	3
+Eicklingen		DE	Lower Saxony	52.551	10.185	3
+Eisenerz		AT	Styria	47.543	14.887	3
+Eichstetten		DE	Baden-Wurttemberg	48.094	7.742	3
+Eidsvåg		NO	Vestland	60.437	5.310	3
+Eimeo		AU	Queensland	-21.038	149.176	3
+Eich		LU	Luxembourg	49.629	6.132	3
+Eiselfing		DE	Bavaria	48.041	12.243	3
+Eibelstadt		DE	Bavaria	49.724	10.000	3
+Eime		DE	Lower Saxony	52.074	9.721	3
+Eichenbühl		DE	Bavaria	49.706	9.329	3
+Eielson Air Force Base		US	Alaska	64.663	-147.054	3
+Eitelborn		DE	Rheinland-Pfalz	50.378	7.723	3
+Eita Village		KI	Gilbert Islands	1.362	173.081	2
+Eilsleben		DE	Saxony-Anhalt	52.147	11.210	2
+Eigenbilzen		BE	Flanders	50.875	5.576	2
+Eisenbach		DE	Baden-Wurttemberg	47.961	8.268	2
+Eitting		DE	Bavaria	48.360	11.891	2
+Eischen		LU	Capellen	49.686	5.879	2
+Eimeldingen		DE	Baden-Wurttemberg	47.633	7.600	2
+‘Ein Qunīya		IL	Northern District	33.238	35.731	2
+Eichenried		DE	Bavaria	48.277	11.782	2
+Eiken		CH	Aargau	47.534	7.988	2
+Eisdorf am Harz		DE	Lower Saxony	51.762	10.176	2
+Eisenharz		DE	Baden-Wurttemberg	47.689	9.958	2
+Ein Vered		IL	Central District	32.267	34.933	2
+Eich		CH	Lucerne	47.151	8.167	2
+Ein Sarid		IL	Central District	32.274	34.934	2
+Eisenburg		DE	Bavaria	48.014	10.209	2
+Eine		BE	Flanders	50.867	3.618	1
+‘Ein Rāfa		IL	Jerusalem	31.790	35.115	1
+Eike		NO	Rogaland	59.398	5.364	1
+Eichigt		DE	Saxony	50.350	12.167	1
+Einighausen		NL	Limburg	51.002	5.828	1
+Eibiswald		AT	Styria	46.687	15.247	1
+Eichberg		CH	Saint Gallen	47.344	9.531	1
+Einville-au-Jard		FR	Grand Est	48.656	6.484	1
+Eickendorf		DE	Saxony-Anhalt	51.948	11.675	1
+Eichenbarleben		DE	Saxony-Anhalt	52.167	11.401	1
+Eimen		DE	Lower Saxony	51.883	9.783	1
+Eide		NO	Møre og Romsdal	62.917	7.447	1
+Eight Ash Green		GB	England	51.896	0.823	1
+Eira		FI	Uusimaa	60.156	24.937	1
+Eichelwang		AT	Tyrol	47.600	12.186	1
+Eimke		DE	Lower Saxony	52.966	10.313	1
+‘Ein el Asad		IL	Northern District	32.940	35.400	1
+Eildon		AU	Victoria	-37.232	145.913	1
+Eisbach		AT	Styria	47.117	15.267	1
+Eidenberg		AT	Upper Austria	48.394	14.233	1
+Eixen		DE	Mecklenburg-Vorpommern	54.161	12.724	1
+Eidsvåg		NO	Møre og Romsdal	62.777	8.066	1
+Einselthum		DE	Rheinland-Pfalz	49.652	8.125	1
+Eitzing		AT	Upper Austria	48.238	13.430	1
+Eito		CV		17.143	-25.024	1
+Eita Village		KI	Gilbert Islands	-1.178	174.728	1
+Eickeloh		DE	Lower Saxony	52.729	9.607	1
+Eibesthal		AT	Lower Austria	48.583	16.600	1
+Eichelberg		DE	Baden-Wurttemberg	49.114	9.408	1
+Eitweg		AT	Carinthia	46.767	14.883	1
+Eighty Four		US	Pennsylvania	40.182	-80.133	1
+Eina		NO	Innlandet	60.629	10.599	1
+Eiði		FO	Eysturoy	62.299	-7.092	1
+Einruhr		DE	North Rhine-Westphalia	50.584	6.381	1
+Eigirdžiai		LT	Telsiai	56.010	22.377	1
+Eikenheuvel		NL	North Brabant	51.639	5.611	1
+Eimsheim		DE	Rheinland-Pfalz	49.796	8.289	1
+Eichen		DE	Rheinland-Pfalz	50.633	7.533	1
+Eighty Mile Beach		AU	Western Australia	-19.241	121.613	1
+Eidfjord		NO	Vestland	60.468	7.072	1
+Eichhorst		DE	Mecklenburg-Vorpommern	53.595	13.498	1
+Eidsvold		AU	Queensland	-25.372	151.121	1
+Eia		IT	Emilia-Romagna	44.834	10.266	1
+Eichberg-Trautenburg		AT	Styria	46.692	15.453	1
+Eichstegen		DE	Baden-Wurttemberg	47.933	9.500	1
+Eischoll		CH	Valais	46.294	7.780	1
+Eimersleben		DE	Saxony-Anhalt	52.222	11.201	1
+Einöllen		DE	Rheinland-Pfalz	49.609	7.639	1
+Einöllen	Einoellen	DE	Rheinland-Pfalz	49.609	7.639	1
+Einhausen		DE	Thuringia	50.528	10.462	0
+Eichelhardt		DE	Rheinland-Pfalz	50.717	7.700	0
+Eichstedt		DE	Saxony-Anhalt	52.678	11.852	0
+Eichenberg		DE	Thuringia	50.800	11.533	0
+Eichberg		AT	Styria	47.382	15.974	0
+Eichenberg		AT	Vorarlberg	47.533	9.783	0
+Einhaus		DE	Schleswig-Holstein	53.713	10.729	0
+Eisgarn		AT	Lower Austria	48.917	15.103	0
+Eineborn		DE	Thuringia	50.833	11.867	0
+Eisenschmitt		DE	Rheinland-Pfalz	50.044	6.723	0
+Eichfeld		AT	Styria	46.725	15.768	0
+Eisendorf		DE	Schleswig-Holstein	54.194	9.869	0
+Eisenach		DE	Rheinland-Pfalz	49.850	6.517	0
+Eichgraben		AT	Lower Austria	48.172	15.984	0
+Eisighofen		DE	Rheinland-Pfalz	50.233	8.017	0
+Eichenberg		DE	Thuringia	50.550	10.667	0
+Einig		DE	Rheinland-Pfalz	50.283	7.283	0
+Eichstruth		DE	Thuringia	51.300	10.083	0
+Eichenbach		DE	Rheinland-Pfalz	50.433	6.817	0
+Eilscheid		DE	Rheinland-Pfalz	50.133	6.383	0
+Eich		DE	Rheinland-Pfalz	49.750	8.399	0
+Eidghah		PK	Gilgit-Baltistan	35.347	74.856	0
+Eidsvoll		NO	Akershus	60.331	11.263	0
+Eikapaka		ID	East Nusa Tenggara	-10.500	121.853	0
+Eilau		ID	East Nusa Tenggara	-10.545	121.951	0
+Eisenberg		DE	Bavaria	47.614	10.607	0
+Eitensheim		DE	Bavaria	48.817	11.317	0
+Eivindvik		NO	Vestland	60.981	5.075	0

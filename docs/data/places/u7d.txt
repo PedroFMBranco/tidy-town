@@ -1,0 +1,104 @@
+Johannesburg	約翰尼斯堡	ZA	Gauteng	-26.202	28.044	9418
+New York City	紐約	US	New York	40.714	-74.006	8804
+New York City	紐約市	US	New York	40.714	-74.006	8804
+Shaoxing	紹興	CN	Zhejiang	30.002	120.579	2300
+Shaoxing	紹興市	CN	Zhejiang	30.002	120.579	2300
+Soweto	索韋托	ZA	Gauteng	-26.268	27.858	1695
+Soweto	索韦托	ZA	Gauteng	-26.268	27.858	1695
+Vienna	維也納	AT	Vienna	48.208	16.372	1691
+Recife	累西腓	BR	Pernambuco	-8.054	-34.881	1653
+Mianyang	綿陽	CN	Sichuan	31.468	104.682	1550
+Mianyang	綿陽市	CN	Sichuan	31.468	104.682	1550
+Najafgarh	納嘉夫嘎爾	IN	Delhi	28.609	76.980	1365
+Sofia	索菲亞	BG	Sofia-Capital	42.698	23.324	1153
+Sokoto	索科托	NG	Sokoto	13.063	5.243	1040
+Sorocaba	索羅卡巴	BR	São Paulo	-23.502	-47.458	762
+Namangan	納曼干	UZ	Namangan	40.998	71.673	713
+Nashville	納殊維爾	US	Tennessee	36.166	-86.784	689
+Surrey	素里	CA	British Columbia	49.106	-122.825	568
+Surakarta	索罗	ID	Central Java	-7.556	110.832	527
+Najaf	納杰夫	IQ	Najaf	32.026	44.346	483
+Yola	約拉	NG	Adamawa	9.208	12.481	460
+Virginia Beach	維珍尼亞海灘	US	Virginia	36.853	-75.978	455
+New Orleans	紐奧良	US	Louisiana	29.955	-90.075	363
+Ciudad Victoria	維多利亞城	MX	Tamaulipas	23.741	-99.144	332
+Soyapango	索亞潘戈	SV	San Salvador Department	13.710	-89.140	330
+Sochi	索契	RU	Krasnodar Krai	43.597	39.725	328
+Solwezi	索盧韋齊	ZM	North-Western	-12.169	26.389	301
+Vigo	維戈	ES	Galicia	42.233	-8.723	294
+Victoria	維多利亞	CA	British Columbia	48.436	-123.352	290
+Newark	紐華克	US	New Jersey	40.736	-74.172	282
+Sohag	索哈傑	EG	Sohag	26.557	31.695	267
+Ñuñoa	紐尼奧阿	CL	Santiago Metropolitan	-33.447	-70.583	256
+Mossamedes	納米貝	AO	Namibe	-15.196	12.152	255
+Suihua	綏化	CN	Heilongjiang	46.648	126.967	252
+Suihua	綏化市	CN	Heilongjiang	46.648	126.967	252
+Gunan	綦江县	CN	Chongqing	29.023	106.648	208
+Nador	納祖爾	MA	Oriental	35.168	-2.934	177
+Yopal	約帕爾	CO	Casanare Department	5.336	-72.394	168
+Solingen	索林根	DE	North Rhine-Westphalia	51.173	7.085	164
+York	約克	GB	England	53.958	-1.083	156
+Vidisha	維迪斯哈	IN	Madhya Pradesh	23.526	77.811	156
+Tuy Hòa	綏和市	VN	Dak Lak	13.095	109.321	156
+Nakhodka	納霍德卡	RU	Primorye	42.844	132.918	147
+Surat Thani	素叻他尼	TH	Surat Thani	9.140	99.333	132
+Nablus	納布盧斯	PS	West Bank	32.221	35.254	130
+New Haven	紐哈芬	US	Connecticut	41.308	-72.928	130
+New Haven	紐希雲	US	Connecticut	41.308	-72.928	130
+New Haven	紐黑文	US	Connecticut	41.308	-72.928	130
+Visalia	維塞利亞	US	California	36.330	-119.292	130
+Salford	索爾福德	GB	England	53.488	-2.290	130
+Solihull	索利赫爾	GB	England	52.414	-1.781	127
+Victorville	維克多維爾	US	California	34.536	-117.291	122
+Nazilli	納濟利	TR	Aydın	37.916	28.322	119
+Zielona Góra	綠山城	PL	Lubusz	51.935	15.506	118
+Sokodé	索科德	TG	Centrale	8.983	1.133	118
+Navojoa	納沃華	MX	Sonora	27.071	-109.443	114
+Sogamoso	索加莫索	CO	Boyacá	5.714	-72.934	111
+Thohoyandou	索赫燕杜	ZA	Limpopo	-22.946	30.485	107
+Vista	維斯塔	US	California	33.200	-117.243	101
+Red Deer	紅鹿市	CA	Alberta	52.267	-113.802	101
+Solikamsk	索利卡姆斯克	RU	Perm Krai	59.667	56.743	101
+Suifenhe	綏芬河	CN	Heilongjiang	44.400	131.148	100
+Soma	索馬	TR	Manisa	39.186	27.609	99
+Soligorsk	索利戈尔斯克	BY	Minsk	52.790	27.536	96
+Southport	紹斯波特	GB	England	53.646	-3.010	92
+Nuneaton	納尼頓	GB	England	52.523	-1.465	89
+Yozgat	約茲加特	TR	Yozgat	39.820	34.804	88
+Redwood City	紅木城	US	California	37.485	-122.236	85
+Essaouira	索维拉	MA	Marrakesh-Safi	31.512	-9.770	85
+Ayase	綾瀬	JP	Kanagawa	35.435	139.426	84
+Southall	紹索爾	GB	England	51.509	-0.371	78
+Viçosa	維索薩	BR	Minas Gerais	-20.754	-42.882	76
+Narnaul	納爾瑙爾	IN	Haryana	28.044	76.108	75
+Shostka	紹斯特卡	UA	Sumy	51.864	33.473	73
+Southfield	紹斯菲爾德	US	Michigan	42.473	-83.222	73
+Nanyuki	納紐基	KE	Laikipia	0.006	37.074	73
+Naro-Fominsk	納羅-福明斯克	RU	Moscow Oblast	55.388	36.733	73
+Szolnok	索尔诺克	HU	Jász-Nagykun-Szolnok	47.181	20.198	71
+Sōja	総社	JP	Okayama	34.675	133.751	69
+Yorba Linda	約巴林達	US	California	33.889	-117.813	68
+Nahariyya	納哈里亞	IL	Northern District	33.009	35.098	68
+Victoria	維多利亞	US	Texas	28.805	-97.004	68
+Johnson City	約翰遜城	US	Tennessee	36.313	-82.353	66
+Nawalgarh	納瓦爾加爾	IN	Rajasthan	27.852	75.274	64
+Newtownabbey	紐敦阿比	GB	Northern Ireland	54.660	-5.909	64
+Vyksa	維克薩	RU	Nizhny Novgorod Oblast	55.321	42.174	62
+Soroti	索羅提	UG	Eastern Region	1.715	33.611	61
+Kinokawa	紀の川	JP	Wakayama	34.270	135.410	61
+Kinokawa	紀の川市	JP	Wakayama	34.270	135.410	61
+Kinokawa	紀之川市	JP	Wakayama	34.270	135.410	61
+Solnechnogorsk	索爾涅奇諾戈爾斯克	RU	Moscow Oblast	56.175	36.971	59
+Vénissieux	維尼西厄	FR	Auvergne-Rhône-Alpes	45.697	4.886	58
+Veszprém	維斯普雷姆	HU	Veszprém	47.093	17.911	57
+Veszprém	維斯普雷姆州	HU	Veszprém	47.093	17.911	57
+Gongyi	紫荆路	CN	Henan	34.755	113.011	56
+Nazarovo	納扎羅沃	RU	Krasnoyarsk Krai	56.011	90.417	55
+Cholet	紹萊	FR	Pays de la Loire	47.059	-0.880	53
+Levittown	紐約州列維頓	US	New York	40.726	-73.514	52
+Willich	維利希	DE	North Rhine-Westphalia	51.264	6.547	52
+Yūki	結城	JP	Ibaraki	36.300	139.883	51
+Yūki	結城市	JP	Ibaraki	36.300	139.883	51
+Midori	綠市	JP	Gunma	36.445	139.284	50
+Yeovil	約維爾	GB	England	50.942	-2.632	50
+Wiener Neustadt	維也納新城	AT	Lower Austria	47.805	16.232	50

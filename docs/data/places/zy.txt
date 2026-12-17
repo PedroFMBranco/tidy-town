@@ -1,0 +1,70 @@
+Qingdao	zyngdʼw	CN	Shandong	36.065	120.380	7172
+Zibo	zybw	CN	Shandong	36.791	118.063	4704
+Chattogram	zytgwng	BD	Chittagong	22.338	91.832	3920
+Zhuhai	Zyu Hoi	CN	Guangdong	22.277	113.568	2207
+Zigong	zygang	CN	Sichuan	29.342	104.777	1262
+Zigong	zygwng	CN	Sichuan	29.342	104.777	1262
+Zigong	zyjwnj	CN	Sichuan	29.342	104.777	1262
+Zürich	Zyriche	CH	Zurich	47.367	8.550	415
+Zürich	Zyrihu	CH	Zurich	47.367	8.550	415
+Zürich	zyryk	CH	Zurich	47.367	8.550	415
+Zürich	zyurikha	CH	Zurich	47.367	8.550	415
+Zürich	zywrch	CH	Zurich	47.367	8.550	415
+Zürich	zywrh	CH	Zurich	47.367	8.550	415
+Zürich	zywrkh	CH	Zurich	47.367	8.550	415
+Zinder	zyndr	NE	Zinder Region	13.807	8.988	319
+Zhytomyr	Zytomierz	UA	Zhytomyr Oblast	50.262	28.679	262
+Zhytomyr	Zytomyr	UA	Zhytomyr Oblast	50.262	28.679	262
+Zhytomyr	Zytomyras	UA	Zhytomyr Oblast	50.262	28.679	262
+Kropyvnytskyi	zynwbyybsq	UA	Kirovohrad	48.508	32.266	220
+Ziguinchor	zyghnshwr	SN	Ziguinchor	12.568	-16.273	215
+Ziguinchor	zygnchwr	SN	Ziguinchor	12.568	-16.273	215
+Ziguinchor	zygnshwr	SN	Ziguinchor	12.568	-16.273	215
+Ziguinchor	zygynchwr	SN	Ziguinchor	12.568	-16.273	215
+Jōetsu	Zyoetu-chhi	JP	Niigata	37.148	138.236	189
+Zenica	zynyka	BA	Federation of B&H	44.202	17.904	164
+Zenica	zynytsa	BA	Federation of B&H	44.202	17.904	164
+Sidon	zydwn	LB	South Governorate	33.558	35.371	164
+Zyablikovo		RU	Moscow	55.617	37.767	129
+Zyuzino		RU	Moscow	55.656	37.568	121
+Zielona Góra	zylwna gwra	PL	Lubusz	51.935	15.506	118
+Zelenodolsk	zylynwdwlsk	RU	Tatarstan Republic	55.844	48.518	100
+Cipolletti	zypwlty	AR	Rio Negro	-38.934	-67.990	96
+Moḩammadīyeh	zybashhr	IR	Qazvin Province	36.224	50.182	91
+Chinatown	zyynhtʼwn	US	New York	40.716	-73.996	90
+Žilina	Zylina	SK	Žilina Region	49.223	18.739	81
+Žilina	zylyna	SK	Žilina Region	49.223	18.739	81
+Žilina	zylynh	SK	Žilina Region	49.223	18.739	81
+Chiang Rai	zyʼng rʼy	TH	Chiang Rai	19.909	99.832	79
+Zelenogorsk	zylynwghwrsk	RU	Krasnoyarsk Krai	56.109	94.587	71
+Sindelfingen	zyndlfynghn	DE	Baden-Wurttemberg	48.700	9.017	61
+Sindelfingen	zyndlfyngn	DE	Baden-Wurttemberg	48.700	9.017	61
+Zeist	zyyst	NL	Utrecht	52.090	5.233	61
+Żyrardów		PL	Mazovia	52.049	20.446	41
+Żywiec		PL	Silesia	49.685	19.192	32
+Žytkavičy		BY	Homyel’ Voblasc’	52.217	27.856	16
+Zymna Voda		UA	Lviv	49.826	23.882	11
+Zyrya		AZ	Baki	40.366	50.292	10
+Zymohirya		UA	Luhansk	48.585	38.938	10
+Żychlin		PL	Łódź Voivodeship	52.244	19.626	9
+Zyryanskoye		RU	Tomsk Oblast	56.832	86.629	6
+Zykovo		RU	Krasnoyarsk Krai	55.955	93.161	5
+Zyukayka		RU	Perm Krai	58.204	54.708	5
+Zyogouiné		CI	Montagnes	7.192	-7.641	4
+Zyryanka		RU	Sakha	65.735	150.894	4
+Zynhary		TM	Lebap	38.110	64.745	2
+Zygós		GR	East Macedonia and Thrace	41.013	24.381	2
+Zyndan		KG	Issyk-Kul	42.643	78.870	1
+Żyraków		PL	Subcarpathia	50.085	21.396	1
+Żyrzyn		PL	Lublin	51.499	22.092	1
+Zyuzel’skiy		RU	Sverdlovsk Oblast	56.486	60.133	1
+Zybiny		UA	Crimea	45.237	34.650	1
+Zykovo		RU	Mordoviya Republic	54.069	45.086	1
+Zyalyony Bor		BY	Minsk	54.012	28.484	1
+Zybkove		UA	Kirovohrad	48.770	33.469	1
+Zyryanovskiy		RU	Sverdlovsk Oblast	57.733	61.700	1
+Zyembin		BY	Minsk	54.358	28.221	1
+Żytno		PL	Łódź Voivodeship	50.927	19.628	1
+Zýgi		CY	Larnaka	34.729	33.338	1
+Zyékaha		CI	Savanes District	9.593	-5.441	1
+Zymne		UA	Volyn	50.801	24.332	0

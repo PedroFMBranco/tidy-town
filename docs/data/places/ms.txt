@@ -1,0 +1,55 @@
+Moscow	mskw	RU	Moscow	55.752	37.618	10381
+Mashhad	mshd	IR	Razavi Khorasan	36.298	59.606	2307
+Mashhad	mshhd	IR	Razavi Khorasan	36.298	59.606	2307
+Maceió	msyw	BR	Alagoas	-9.666	-35.735	1032
+Maceió	msyyʼw	BR	Alagoas	-9.666	-35.735	1032
+Muscat	msqt	OM	Muscat	23.584	58.408	797
+Mississauga	mss saga	CA	Ontario	43.579	-79.658	718
+Mississauga	mssaga	CA	Ontario	43.579	-79.658	718
+Mesa	msh	US	Arizona	33.422	-111.823	472
+East Jerusalem	mshrqy yrwshlm	PS	West Bank	31.783	35.234	428
+Heliopolis	msraljdydt	EG	Cairo	30.109	31.379	387
+Maseru	msrw	LS	Maseru District	-29.317	27.483	360
+Misratah	msrath	LY	Misratah	32.375	15.093	356
+Misratah	msratt	LY	Misratah	32.375	15.093	356
+Misratah	msratہ	LY	Misratah	32.375	15.093	356
+Katowice	mstkhdm:mhmd alqyrwany	PL	Silesia	50.260	19.022	287
+Musaffah	msfh	AE	Abu Dhabi	24.359	54.483	243
+Messina	msynh	IT	Sicily	38.194	15.553	220
+Mostaganem	mstaghanm	DZ	Mostaganem	35.931	0.089	163
+Mostaganem	mstghanm	DZ	Mostaganem	35.931	0.089	163
+Miskolc	mskwls	HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Mestre	mstrh	IT	Veneto	45.492	12.245	148
+Mesquite	mskyt  tgzas	US	Texas	32.767	-96.599	145
+M'Sila	MSila	DZ	M'Sila	35.709	4.537	133
+M'Sila	msylh	DZ	M'Sila	35.709	4.537	133
+Mascara	mskrh	DZ	Mascara	35.397	0.140	109
+Masjed Soleymān	msjd slyman	IR	Khuzestan	31.936	49.304	100
+Masjed Soleymān	msjdslyman	IR	Khuzestan	31.936	49.304	100
+Mission Viejo	mshn wyjw	US	California	33.600	-117.672	97
+Meshgīn Shahr	mshgyn shhr	IR	Ardabil Province	38.399	47.682	91
+Msaken		TN	Sousse Governorate	35.729	10.581	90
+Msaken	Msaker	TN	Sousse Governorate	35.729	10.581	90
+Msaken	msakn	TN	Sousse Governorate	35.729	10.581	90
+Mechelen	mshlan	BE	Flanders	51.026	4.478	78
+Msalātah		LY	Al Marqab	32.583	14.036	74
+Msalātah	Msallata	LY	Al Marqab	32.583	14.036	74
+Msalātah	mslatt	LY	Al Marqab	32.583	14.036	74
+Meshkīn Dasht	mshkyn abad	IR	Tehran	35.750	50.944	62
+Meshkīn Dasht	mshkyn dsht	IR	Tehran	35.750	50.944	62
+Msowero		TZ	Morogoro	-6.533	37.200	18
+Msambweni		KE	Kwale County	-4.462	39.483	15
+Mscislau		BY	Mogilev	54.019	31.722	10
+Mszana Dolna		PL	Lesser Poland	49.674	20.080	8
+Mszczonów		PL	Mazovia	51.974	20.521	6
+Msanga		TZ	Dodoma	-6.050	36.033	6
+Mstera		RU	Vladimir Oblast	56.379	41.920	5
+Mszana		PL	Silesia	49.969	18.528	4
+Mshinskaya		RU	Leningradskaya Oblast'	59.015	29.943	3
+Mszana Górna		PL	Lesser Poland	49.662	20.097	3
+Mstikhino		RU	Kaluga Oblast	54.559	36.128	2
+Msobomvu		ZA	Eastern Cape	-32.699	26.859	2
+Mšené-lázně		CZ	Ústí nad Labem Region	50.361	14.128	2
+Mstów		PL	Silesia	50.830	19.285	2
+Mšeno		CZ	Central Bohemia	50.438	14.633	1
+Mšec		CZ	Central Bohemia	50.205	13.898	1

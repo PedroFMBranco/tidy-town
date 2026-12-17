@@ -1,0 +1,108 @@
+Niamey	尼亞美	NE	Niamey	13.514	2.110	1324
+Da Nang	岘港	VN	Da Nang City	16.068	108.221	1276
+Da Nang	峴港	VN	Da Nang City	16.068	108.221	1276
+Xuchang	将官池	CN	Henan	34.032	113.863	1266
+Yueyang	岳阳市	CN	Hunan	29.375	113.095	991
+Yueyang	岳陽市	CN	Hunan	29.375	113.095	991
+Linfen	尧都区	CN	Shanxi	36.089	111.519	959
+Okayama	岡山	JP	Okayama	34.650	133.933	725
+Okayama	岡山市	JP	Okayama	34.650	133.933	725
+Nyala	尼亚拉	SD	Southern Darfur	12.049	24.881	566
+Tuen Mun	屯門	HK	Tuen Mun	22.392	113.972	508
+Tuen Mun	屯门	HK	Tuen Mun	22.392	113.972	508
+Huangshan	屯溪	CN	Anhui	29.711	118.312	461
+Huangshan	屯溪区	CN	Anhui	29.711	118.312	461
+Amagasaki	尼崎	JP	Hyōgo	34.717	135.417	460
+Amagasaki	尼崎市	JP	Hyōgo	34.717	135.417	460
+Sandakan	山打根	MY	Sabah	5.840	118.118	439
+Gifu	岐阜	JP	Gifu	35.423	136.760	403
+Gifu	岐阜市	JP	Gifu	35.423	136.760	403
+Okazaki	岡崎	JP	Aichi	34.950	137.167	385
+Okazaki	岡崎市	JP	Aichi	34.950	137.167	385
+Lhoka	山南市	CN	Tibet	29.243	91.772	354
+Nice	尼斯	FR	Provence-Alpes-Côte d'Azur	43.703	7.266	343
+Kariega	尤丹赫支	ZA	Eastern Cape	-33.756	25.401	291
+Kariega	尤坦黑格	ZA	Eastern Cape	-33.756	25.401	291
+Villa Nicolás Romero	尼古拉斯羅梅羅	MX	México	19.626	-99.316	282
+Yamagata	山形	JP	Yamagata	38.233	140.367	249
+Yamagata	山形市	JP	Yamagata	38.233	140.367	249
+Kishiwada	岸和田	JP	Osaka	34.467	135.367	206
+Kishiwada	岸和田市	JP	Osaka	34.467	135.367	206
+Little Rock	小岩城	US	Arkansas	34.746	-92.290	203
+Little Rock	小石城	US	Arkansas	34.746	-92.290	203
+Nicosia	尼科西亚	CY	Nicosia	35.173	33.354	200
+Nicosia	尼科西亞	CY	Nicosia	35.173	33.354	200
+Kodaira	小平	JP	Tokyo	35.726	139.485	199
+Yamaguchi	山口	JP	Yamaguchi	34.183	131.467	194
+Yamaguchi	山口市	JP	Yamaguchi	34.183	131.467	194
+Odawara	小田原	JP	Kanagawa	35.256	139.160	189
+Odawara	小田原市	JP	Kanagawa	35.256	139.160	189
+Kütahya	屈塔希亞	TR	Kütahya	39.424	29.983	185
+Eugene	尤金	US	Oregon	44.052	-123.087	177
+Cianjur	展玉	ID	West Java	-6.822	107.139	175
+Oyama	小山	JP	Tochigi	36.300	139.800	168
+Oyama	小山市	JP	Tochigi	36.300	139.800	168
+Nilópolis	尼洛波利斯	BR	Rio de Janeiro	-22.808	-43.414	156
+Komaki	小牧	JP	Aichi	35.283	136.917	149
+Komaki	小牧市	JP	Aichi	35.283	136.917	149
+Nîmes	尼姆	FR	Occitanie	43.837	4.358	148
+Shanhaiguan	山海关	CN	Hebei	40.001	119.754	140
+Onomichi	尾道	JP	Hiroshima	34.417	133.200	131
+Onomichi	尾道市	JP	Hiroshima	34.417	133.200	131
+Shangzhi	尚志	CN	Heilongjiang	45.206	128.002	131
+Shangzhi	尚志市	CN	Heilongjiang	45.206	128.002	131
+Iwakuni	岩国	JP	Yamaguchi	34.163	132.220	129
+Iwakuni	岩国市	JP	Yamaguchi	34.163	132.220	129
+Iwakuni	岩國市	JP	Yamaguchi	34.163	132.220	129
+Koganei	小金井	JP	Tokyo	35.700	139.511	126
+Nyíregyháza	尼賴吉哈佐	HU	Szabolcs-Szatmár-Bereg	47.955	21.717	118
+Otaru	小樽	JP	Hokkaido	43.189	141.002	115
+Otaru	小樽市	JP	Hokkaido	43.189	141.002	115
+Iwatsuki	岩槻	JP	Saitama	35.965	139.696	109
+Komatsu	小松	JP	Ishikawa	36.403	136.451	109
+Komatsu	小松市	JP	Ishikawa	36.403	136.451	109
+Sơn La	山羅市	VN	Sơn La Province	21.326	103.919	106
+Niagara Falls	尼亚加拉瀑布城	CA	Ontario	43.100	-79.066	100
+Gütersloh	居特斯洛	DE	North Rhine-Westphalia	51.907	8.379	96
+Shimada	島田	JP	Shizuoka	34.817	138.183	96
+Shimada	島田市	JP	Shizuoka	34.817	138.183	96
+Yuma	尤馬	US	Arizona	32.725	-114.624	96
+Niğde	尼代	TR	Niğde Province	37.966	34.679	91
+Imizu	射水	JP	Toyama	36.768	137.126	91
+Imizu	射水町	JP	Toyama	36.768	137.126	91
+Hede	射阳	CN	Jiangsu	33.772	120.262	89
+Nirmal	尼尔马尔	IN	Telangana	19.097	78.344	88
+Nitra	尼特拉	SK	Nitra Region	48.308	18.085	86
+Champaign	尚佩恩	US	Illinois	40.116	-88.243	86
+Iwamizawa	岩見沢	JP	Hokkaido	43.200	141.760	85
+Iwamizawa	岩見沢市	JP	Hokkaido	43.200	141.760	85
+Iwamizawa	岩見澤市	JP	Hokkaido	43.200	141.760	85
+Lingdong	岭东	CN	Heilongjiang	46.554	131.145	84
+Owariasahi	尾張旭	JP	Aichi	35.208	137.030	83
+Mountain View	山景城	US	California	37.386	-122.084	80
+Nyeri	尼耶利	KE	Nyeri County	-0.420	36.948	80
+Curepipe	居爾皮普	MU	Plaines Wilhems	-20.316	57.526	79
+Sobradinho	小楼镇	BR	Federal District	-15.647	-47.793	72
+Xiuyan	岫岩	CN	Liaoning	40.293	123.274	72
+Xiaoshi	小市	CN	Liaoning	41.297	124.121	69
+Xiaoshi	小市镇	CN	Liaoning	41.297	124.121	69
+Fengkou	峰口	CN	Hubei	30.083	113.333	67
+Fengkou	峰口镇	CN	Hubei	30.083	113.333	67
+Yuba City	尤巴城	US	California	39.140	-121.617	67
+Laguna Niguel	尼古湖	US	California	33.523	-117.708	66
+Shanwang	山旺	CN	Shandong	36.545	118.711	63
+Chambéry	尚贝里	FR	Auvergne-Rhône-Alpes	45.566	5.921	62
+Sanyōonoda	山陽小野田	JP	Yamaguchi	34.032	131.160	60
+Ogōri	小郡	JP	Fukuoka	33.387	130.549	59
+Nikšić	尼克希奇	ME	Opština Nikšić	42.773	18.944	58
+Shanhecun	山河村	CN	Heilongjiang	45.711	128.580	58
+Siu Lek Yuen	小瀝源	HK	Sha Tin	22.382	114.213	57
+Shoreline	岸線市	US	Washington	47.756	-122.342	55
+Shoreline	岸线市	US	Washington	47.756	-122.342	55
+Pingjin	屏锦	CN	Chongqing	30.612	107.545	55
+Pingjin	屏锦镇	CN	Chongqing	30.612	107.545	55
+Niort	尼奥尔	FR	New Aquitaine	46.323	-0.459	55
+Nelson	尼爾遜	NZ	Nelson Region	-41.271	173.284	54
+Okaya	岡谷	JP	Nagano	36.057	138.045	54
+Iwade	岩出	JP	Wakayama	34.250	135.317	54
+Yucaipa	尤卡帕	US	California	34.034	-117.043	53

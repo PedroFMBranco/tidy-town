@@ -1,0 +1,374 @@
+Salvador	slbdwr	BR	Bahia	-12.976	-38.491	2712
+Salvador	slwadwr	BR	Bahia	-12.976	-38.491	2712
+Salé	Sla	MA	Rabat-Salé-Kénitra	34.053	-6.798	972
+Sulaymaniyah	Slemani	IQ	Sulaymaniyah	35.565	45.433	878
+Sulaymaniyah	slymanyh	IQ	Sulaymaniyah	35.565	45.433	878
+Sulaymaniyah	slێmany	IQ	Sulaymaniyah	35.565	45.433	878
+Saltillo	sltyw	MX	Coahuila	25.426	-100.980	710
+Salta	slth	AR	Salta	-24.806	-65.420	521
+Celaya	slaya	MX	Guanajuato	20.522	-100.814	340
+Thessaloníki	slwnyqh	GR	Central Macedonia	40.641	22.935	318
+Thessaloníki	slwnyqy	GR	Central Macedonia	40.641	22.935	318
+Sylhet	slhټ	BD	Sylhet Division	24.899	91.872	237
+Zlatoust	Slatoust	RU	Chelyabinsk	55.172	59.655	191
+Slough		GB	England	51.509	-0.595	165
+Slough	Slau	GB	England	51.509	-0.595	165
+Şalālah	slalh	OM	Dhofar	17.015	54.092	163
+Şalālah	slalt	OM	Dhofar	17.015	54.092	163
+Şalālah	slalہ	OM	Dhofar	17.015	54.092	163
+Salamanca	slamanka  gwanakhwatw	MX	Guanajuato	20.570	-101.198	161
+Salamanca	slamnka	MX	Guanajuato	20.570	-101.198	161
+Settat	sltat	MA	Casablanca-Settat	33.001	-7.617	155
+Slobidskyi		UA	Kharkiv	49.945	36.281	147
+Slobidskyi	Slobids'kij	UA	Kharkiv	49.945	36.281	147
+Slobidskyi	Slobids'kij rajon	UA	Kharkiv	49.945	36.281	147
+Slobidskyi	Slobidskij	UA	Kharkiv	49.945	36.281	147
+Slobidskyi	Slobidskyi District	UA	Kharkiv	49.945	36.281	147
+Slobidskyi	Slobidskyi rayon	UA	Kharkiv	49.945	36.281	147
+Slobidskyi	Sloboda District	UA	Kharkiv	49.945	36.281	147
+Ruda Śląska	Slunsko Ruda	PL	Silesia	50.258	18.856	146
+Ruda Śląska	Śląska	PL	Silesia	50.258	18.856	146
+Salamanca	slmnqt	ES	Castille and León	40.969	-5.664	145
+Silifke	slwkyh	TR	Mersin	36.378	33.934	133
+Sultan Kudarat	sltan qdrt  magwyndanaw	PH	Autonomous Region in Muslim Mindanao	7.229	124.258	125
+Salto	sltw	UY	Salto Department	-31.388	-57.960	114
+Nikopol	Slov'iansk	UA	Dnipropetrovsk	47.568	34.391	105
+Nikopol	Slov'jans'k	UA	Dnipropetrovsk	47.568	34.391	105
+Nikopol	Slov'yansk	UA	Dnipropetrovsk	47.568	34.391	105
+Sidi Slimane	Slimane	MA	Rabat-Salé-Kénitra	34.265	-5.926	102
+Słupsk		PL	Pomerania	54.464	17.029	99
+Słupsk	Slups'k	PL	Pomerania	54.464	17.029	99
+Słupsk	Slupska	PL	Pomerania	54.464	17.029	99
+Słupsk	Slupskas	PL	Pomerania	54.464	17.029	99
+As Salamīyah	slmyt	SY	Hama	35.011	37.053	95
+Suffolk	Sleepy Hole	US	Virginia	36.728	-76.585	88
+Sliven		BG	Sliven	42.686	26.326	84
+Sliven	Slivenas	BG	Sliven	42.686	26.326	84
+Sliven	Slivno	BG	Sliven	42.686	26.326	84
+Sliven	Sliwen	BG	Sliven	42.686	26.326	84
+Sliven	slibhena	BG	Sliven	42.686	26.326	84
+Sliven	slivena	BG	Sliven	42.686	26.326	84
+Sliven	sliveni	BG	Sliven	42.686	26.326	84
+Sliven	slybn	BG	Sliven	42.686	26.326	84
+Sliven	slyfn	BG	Sliven	42.686	26.326	84
+Sliven	slywn	BG	Sliven	42.686	26.326	84
+Sliven	slywyn	BG	Sliven	42.686	26.326	84
+Salmās	slmas	IR	West Azerbaijan	38.197	44.765	82
+Scranton	Slocum Hollow	US	Pennsylvania	41.409	-75.665	77
+Auburn	Slaughter	US	Washington	47.307	-122.228	77
+Sunzha	Slepcovskaja	RU	Ingushetiya Republic	43.321	45.049	72
+Sunzha	Sleptsovskaya	RU	Ingushetiya Republic	43.321	45.049	72
+Sunzha	Slepzowskaja	RU	Ingushetiya Republic	43.321	45.049	72
+Sunzha	Slyeptsovskaya	RU	Ingushetiya Republic	43.321	45.049	72
+Szolnok	slnwk	HU	Jász-Nagykun-Szolnok	47.181	20.198	71
+Celle	slh	DE	Lower Saxony	52.623	10.080	71
+Slavyansk-na-Kubani		RU	Krasnodar Krai	45.251	38.121	65
+Slavyansk-na-Kubani	Slavanskaya	RU	Krasnodar Krai	45.251	38.121	65
+Slavyansk-na-Kubani	Slavjansk-na-Kubani	RU	Krasnodar Krai	45.251	38.121	65
+Slavyansk-na-Kubani	Slavyanskaya	RU	Krasnodar Krai	45.251	38.121	65
+Slavyansk-na-Kubani	Slawjanskaja	RU	Krasnodar Krai	45.251	38.121	65
+Slavyansk-na-Kubani	Slov'jans'k na Kubani	RU	Krasnodar Krai	45.251	38.121	65
+Slatina		RO	Olt	44.433	24.367	63
+Slatina	Slatina i Romania	RO	Olt	44.433	24.367	63
+Slatina	slatyna	RO	Olt	44.433	24.367	63
+Slawi		ID	Central Java	-6.982	109.141	61
+Slawi	Slawj	ID	Central Java	-6.982	109.141	61
+Slutsk		BY	Minsk	53.015	27.542	59
+Slutsk	Sloetsk	BY	Minsk	53.015	27.542	59
+Slutsk	Sloutsk	BY	Minsk	53.015	27.542	59
+Slutsk	Sluc'k	BY	Minsk	53.015	27.542	59
+Slutsk	Sluck	BY	Minsk	53.015	27.542	59
+Slutsk	Slucka	BY	Minsk	53.015	27.542	59
+Slutsk	Sluckas	BY	Minsk	53.015	27.542	59
+Slutsk	Slutzk	BY	Minsk	53.015	27.542	59
+Slutsk	Sluzk	BY	Minsk	53.015	27.542	59
+Slutsk	slutskh	BY	Minsk	53.015	27.542	59
+Slutsk	slwzq	BY	Minsk	53.015	27.542	59
+Sleman		ID	Yogyakarta	-7.716	110.356	56
+Ezhva	Sloboda	RU	Komi	61.813	50.728	56
+Eqbāliyeh	sltan abad aqbalyh	IR	Qazvin Province	36.231	49.925	55
+Chystyakove	Sloboda Alekseevka	UA	Donetsk	48.039	38.597	53
+Silivri	slwry	TR	Istanbul	41.074	28.246	53
+Silivri	slywry	TR	Istanbul	41.074	28.246	53
+Slonim		BY	Grodnenskaya	53.088	25.317	48
+Slavonski Brod		HR	Brod-Posavina	45.162	18.016	45
+Slobozia		RO	Ialomița County	44.565	27.363	42
+Slantsy		RU	Leningradskaya Oblast'	59.118	28.088	36
+Slavuta		UA	Khmelnytskyi	50.296	26.866	35
+Slavgorod		RU	Altai Krai	53.000	78.647	34
+Slobodskoy		RU	Kirov Oblast	58.731	50.171	32
+Slagelse		DK	Zealand	55.403	11.355	32
+Slidell		US	Louisiana	30.275	-89.781	28
+Slavutych		UA	Kyiv Oblast	51.523	30.718	24
+Sliedrecht		NL	South Holland	51.821	4.776	24
+Sliema		MT	Tas-Sliema	35.912	14.502	23
+Sligo		IE	Connacht	54.270	-8.469	21
+Slobodka		RU	Moscow	55.867	37.583	20
+Slovyansk		UA	Donetsk	48.850	37.597	20
+Slyudyanka		RU	Irkutsk Oblast	51.662	103.710	19
+Słubice		PL	Lubusz	52.351	14.561	18
+Sleaford		GB	England	52.998	-0.409	17
+Slaný		CZ	Central Bohemia	50.230	14.087	17
+Slobozhanske		UA	Kharkiv	49.591	36.522	16
+Slobozia		MD	Transnistria	46.729	29.704	15
+Słupca		PL	Greater Poland	52.287	17.872	14
+Slobozhanske		UA	Dnipropetrovsk	48.532	35.071	14
+Sławno		PL	West Pomerania	54.363	16.679	13
+Slavyanka		RU	Primorye	42.862	131.389	10
+Slacks Creek		AU	Queensland	-27.650	153.150	10
+Sleepy Hollow		US	New York	41.086	-73.858	10
+Sloboda		UA	Cherkasy	49.373	32.157	9
+Slatina		CZ	South Moravian	49.176	16.688	9
+Slikkerveer		NL	South Holland	51.885	4.605	9
+Slatina		HR	Virovitica-Podravina	45.703	17.703	9
+Slov`yanoserbsk		UA	Luhansk	48.698	38.981	8
+Slawharad		BY	Mogilev	53.443	31.000	8
+Sleidinge		BE	Flanders	51.134	3.674	8
+Slivnitsa		BG	Sofia	42.852	23.038	8
+Slovenska Bistrica		SI	Municipality of Slovenska Bistrica	46.393	15.573	7
+Slavkov u Brna		CZ	South Moravian	49.153	16.876	7
+Slovenj Gradec		SI	Urban Municipality of Slovenj Gradec	46.511	15.084	7
+Šlapanice		CZ	South Moravian	49.169	16.727	7
+Slănic		RO	Prahova	45.250	25.933	7
+Slangerup		DK	Capital Region	55.850	12.183	7
+Sławków		PL	Silesia	50.299	19.390	7
+Slave Lake		CA	Alberta	55.283	-114.769	7
+Slatyne		UA	Kharkiv	50.210	36.154	7
+Slim River		MY	Perak	3.833	101.400	6
+Slovenský Grob		SK	Bratislava Region	48.258	17.274	6
+Slavičín		CZ	Zlín	49.088	17.873	6
+Slaton		US	Texas	33.437	-101.643	6
+Sleeuwijk		NL	North Brabant	51.816	4.953	6
+Šluknov		CZ	Ústí nad Labem Region	51.004	14.453	6
+Sládkovičovo		SK	Trnava Region	48.201	17.639	5
+Słoneczne		PL	Silesia	49.815	19.027	5
+Slavsk		RU	Kaliningrad Oblast	55.042	21.677	5
+Slinger		US	Wisconsin	43.334	-88.286	5
+Slatina		RO	Suceava	47.450	26.017	5
+Slobozia Bradului		RO	Vrancea	45.500	27.050	5
+Slobozia		RO	Arges	44.525	25.243	5
+Slănic-Moldova		RO	Bacău County	46.223	26.474	5
+Slovenske Konjice		SI	Municipality of Slovenske Konjice	46.337	15.423	5
+Slavyanovo		BG	Pleven	43.467	24.867	5
+Sliač		SK	Banská Bystrica Region	48.617	19.137	5
+Słopnice		PL	Lesser Poland	49.685	20.343	5
+Śliwice		PL	Kujawsko-Pomorskie	53.709	18.174	5
+Słomniki		PL	Lesser Poland	50.240	20.082	4
+Sladna		BA	Federation of B&H	44.729	18.426	4
+Slatington		US	Pennsylvania	40.748	-75.612	4
+Slaughterville		US	Oklahoma	35.087	-97.335	4
+Sluisoord		NL	Gelderland	52.223	5.981	4
+Slobozia-Mândra		RO	Teleorman County	43.917	24.700	4
+Slatiňany		CZ	Pardubice Region	49.921	15.814	4
+Sława		PL	Lubusz	51.876	16.072	4
+Slivileşti		RO	Gorj County	44.783	23.133	4
+Slavgorodskoye		RU	Altai Krai	53.021	78.644	4
+Slippery Rock		US	Pennsylvania	41.064	-80.056	4
+Slangrivier		ZA	Western Cape	-34.137	20.862	4
+Sloan		US	New York	42.893	-78.794	4
+Slimnic		RO	Sibiu County	45.917	24.167	4
+Slavske		UA	Lviv	48.845	23.446	4
+Sloboda		RU	Voronezh Oblast	51.142	40.302	4
+Sladkovo		RU	Tyumen Oblast	55.528	70.339	3
+Sleepy Eye		US	Minnesota	44.297	-94.724	3
+Slatino		MK	Tearce	42.068	21.039	3
+Sleepy Hollow		US	Illinois	42.094	-88.303	3
+Slovenská Ľupča		SK	Banská Bystrica Region	48.765	19.275	3
+Slivo Pole		BG	Ruse	43.942	26.205	3
+Slade Point		AU	Queensland	-21.075	149.225	3
+Ślesin		PL	Greater Poland	52.370	18.306	3
+Slobozia-Câmpineanca		RO	Vrancea	45.700	27.133	3
+Slobozia		RO	Neamț County	46.849	26.533	3
+Sloatsburg		US	New York	41.155	-74.193	3
+Slobozia Conachi		RO	Galați County	45.583	27.783	3
+Slatina-Timiş		RO	Caraș-Severin County	45.250	22.283	3
+Słońsk		PL	Lubusz	52.563	14.805	3
+Sloboda		UA	Sumy	51.198	33.607	3
+Slušovice		CZ	Zlín	49.248	17.802	3
+Slobozhanske		UA	Kharkiv	49.367	35.869	3
+Sławięcice		PL	Opole Voivodeship	50.372	18.322	3
+Slavonice		CZ	South Bohemian Region	48.998	15.352	3
+Слупчане	Slupchane	MK	Lipkovo	42.173	21.628	3
+Sławatycze		PL	Lublin	51.763	23.555	3
+Slobozia		RO	Giurgiu County	43.850	25.900	3
+Slătioara		RO	Olt	44.400	24.317	3
+Slon		RO	Prahova	45.355	26.042	2
+Sluiskil		NL	Zeeland	51.278	3.836	2
+Sleepy Hollow		US	California	38.010	-122.584	2
+Slobozia Moara		RO	Dâmbovița County	44.600	25.717	2
+Slobidka		UA	Odesa	47.884	29.344	2
+Slovyanka		UA	Dnipropetrovsk	48.401	36.716	2
+Slootdorp		NL	North Holland	52.843	4.972	2
+Sleen		NL	Drenthe	52.772	6.803	2
+Slavhorod		UA	Dnipropetrovsk	48.100	35.517	2
+Slater-Marietta		US	South Carolina	35.035	-82.493	2
+Slavkov		CZ	Moravian-Silesian Region	49.922	17.836	2
+Słubice		PL	Mazovia	52.369	19.939	2
+Slobozia-Ciorăşti		RO	Vrancea	45.617	27.200	2
+Slochteren		NL	Groningen	53.221	6.805	2
+Slayton		US	Minnesota	43.988	-95.756	2
+Sławoborze		PL	West Pomerania	53.890	15.707	2
+Slovenski Javornik		SI	Municipality of Jesenice	46.426	14.087	2
+Ślemień		PL	Silesia	49.718	19.367	2
+Sleights		GB	England	54.455	-0.665	2
+Slocomb		US	Alabama	31.108	-85.594	2
+Slashchevskaya		RU	Volgograd Oblast	49.860	42.336	2
+Sluis		NL	Zeeland	51.308	3.386	2
+Slavniy		RU	Tula Oblast	53.547	36.474	2
+Slovenská Ves		SK	Prešov Region	49.225	20.425	2
+Sloupnice		CZ	Pardubice Region	49.920	16.322	2
+Slater		US	Missouri	39.218	-93.069	2
+Slabada		BY	Minsk	54.009	27.887	2
+Slobozia		RO	Bacău County	46.475	27.311	2
+Slovechne		UA	Zhytomyr Oblast	51.379	28.349	2
+Sl’ažany		SK	Nitra Region	48.395	18.328	2
+Slăveni		RO	Olt	44.086	24.528	2
+Sluderno		IT	Trentino-Alto Adige	46.665	10.583	2
+Slatinice		CZ	Olomouc Region	49.562	17.100	2
+Slunj		HR	Karlovac	45.115	15.584	2
+Slobidka		UA	Zaporizhzhia	46.736	36.809	2
+Slava Rusă		RO	Tulcea County	44.850	28.606	2
+Slater		US	Iowa	41.878	-93.679	2
+Słupno		PL	Mazovia	52.384	21.156	2
+Ślesin		PL	Kujawsko-Pomorskie	53.165	17.703	2
+Słupia pod Kępnem		PL	Greater Poland	51.239	18.043	1
+Sloboda		UA	Chernivtsi	48.278	26.197	1
+Slobozia		RO	Iași County	47.058	27.414	1
+Slane		IE	Leinster	53.710	-6.543	1
+Slamannan		GB	Scotland	55.937	-3.833	1
+Slobodnica		HR	Brod-Posavina	45.162	17.933	1
+Sleepy Hollow		US	Wyoming	44.233	-105.427	1
+Slins		BE	Wallonia	50.728	5.563	1
+Slobozhanske		UA	Kharkiv	49.597	35.686	1
+Slout		UA	Sumy	51.758	33.793	1
+Slavyanskoye		UA	Crimea	45.728	33.322	1
+Slobozhanske		UA	Kharkiv	50.184	36.424	1
+Slinfold		GB	England	51.072	-0.407	1
+Slobozia		RO	Iași County	47.477	26.890	1
+Sloboda-Komarivtsi		UA	Chernivtsi	48.228	25.628	1
+Słupiec		PL	Lesser Poland	50.328	21.194	1
+Slănic		RO	Arges	45.231	24.894	1
+Słotowa		PL	Subcarpathia	49.946	21.294	1
+Slovenské Nové Mesto		SK	Košice Region	48.401	21.667	1
+Slavonski Kobaš		HR	Brod-Posavina	45.106	17.746	1
+Slepče		MK	Demir Hisar	41.233	21.175	1
+Slottsbron		SE	Värmland	59.323	13.103	1
+Slobozia		RO	Arges	44.434	25.130	1
+Slöinge		SE	Halland	56.850	12.683	1
+Slöinge	Sloeinge	SE	Halland	56.850	12.683	1
+Slevik		NO	Østfold	59.196	10.825	1
+Slătioara		RO	Vâlcea County	45.117	23.917	1
+Slijpe		BE	Flanders	51.155	2.848	1
+Sloan		US	Iowa	42.233	-96.228	1
+Sloup		CZ	South Moravian	49.415	16.740	1
+Slapy		CZ	Central Bohemia	49.815	14.396	1
+Slaughter		US	Louisiana	30.717	-91.141	1
+Slobozia Blăneasa		RO	Galați County	45.938	27.480	1
+Slite		SE	Gotland	57.705	18.803	1
+Sloboda-Banyliv		UA	Chernivtsi	48.386	25.420	1
+Słupia		PL	Świętokrzyskie	50.601	19.974	1
+Slobodyshche		UA	Zhytomyr Oblast	50.021	28.478	1
+Slatine		HR	Split-Dalmatia	43.499	16.333	1
+Slyvyne		UA	Mykolaiv	47.007	31.852	1
+Slek		NL	Limburg	51.086	5.881	1
+Slavnoye		UA	Crimea	45.722	33.237	1
+Śledziejowice		PL	Lesser Poland	50.004	20.082	1
+Słupia Kapitulna		PL	Greater Poland	51.608	16.959	1
+Slava Cercheză		RO	Tulcea County	44.901	28.548	1
+Služovice		CZ	Moravian-Silesian Region	49.989	17.995	1
+Slăvești		RO	Teleorman County	44.341	25.198	1
+Slăvuța		RO	Gorj County	44.699	23.683	1
+Slivna		RO	Galați County	46.085	27.942	1
+Slatina nad Zdobnicí		CZ	Hradec Králové Region	50.136	16.387	1
+Słupia		PL	Łódź Voivodeship	51.855	19.970	1
+Slepčany		SK	Nitra Region	48.310	18.340	1
+Šlapanov		CZ	Vysocina	49.542	15.658	1
+Slașoma		RO	Mehedinți County	44.420	23.050	1
+Slavnica		SK	Trenčín Region	48.999	18.179	1
+Sliammon		CA	British Columbia	49.897	-124.608	1
+Slătioara		RO	Suceava	47.379	26.117	1
+Sladki Vrh		SI	Municipality of Apače	46.689	15.737	1
+Słotwina		PL	Silesia	49.700	19.074	1
+Słupno		PL	Mazovia	52.506	19.837	1
+Slobozia		RO	Bacău County	46.278	26.789	1
+Slivnica		HR	Zadar	44.243	15.449	1
+Slobodo-Petrivka		UA	Poltava	50.117	32.384	1
+Slatina		CZ	Moravian-Silesian Region	49.791	17.980	1
+Sloboda-Selets		UA	Zhytomyr Oblast	50.224	28.742	1
+Slavonski Šamac		HR	Brod-Posavina	45.067	18.489	1
+Sluštice		CZ	Central Bohemia	50.039	14.685	1
+Slobozia		RO	Gorj County	45.029	23.231	1
+Slimnic		RO	Vrancea	45.508	27.051	1
+Sloten		NL	North Holland	52.342	4.797	1
+Sluhy		CZ	Central Bohemia	50.192	14.558	1
+Slimbridge		GB	England	51.731	-2.379	1
+Slobozia		RO	Neamț County	47.064	27.115	1
+Slovyanoserbka		UA	Odesa	46.959	29.699	1
+Slabce		CZ	Central Bohemia	50.000	13.715	1
+Slaley		GB	England	54.914	-2.037	1
+Sloup v Čechách		CZ	Liberec Region	50.740	14.592	1
+Sloten		NL	Friesland	52.895	5.645	1
+Slakovci		HR	Vukovar-Srijem	45.225	18.950	1
+Slavkov		CZ	Zlín	48.947	17.612	1
+Slup		XK	Gjakova	42.509	20.282	1
+Śliwnica		PL	Subcarpathia	49.856	22.413	1
+Slobozia Botești		RO	Vrancea	45.518	27.424	1
+Sligo		US	Pennsylvania	41.109	-79.490	1
+Slobozia		RO	Suceava	47.794	26.322	1
+Slătioara		RO	Maramureş	47.755	24.093	1
+Slingsby		GB	England	54.164	-0.934	1
+Slătioara		RO	Suceava	47.461	25.662	1
+Słupia Wiełka		PL	Greater Poland	52.218	17.220	1
+Slavkov pod Hostýnem		CZ	Zlín	49.377	17.670	1
+Slobozia Corni		RO	Galați County	45.992	27.480	1
+Sluizen		BE	Flanders	50.765	5.531	1
+Slaná		CZ	Liberec Region	50.581	15.330	1
+Slezské Rudoltice		CZ	Moravian-Silesian Region	50.206	17.687	1
+Sladojevci		HR	Virovitica-Podravina	45.724	17.659	1
+Słupia		PL	Świętokrzyskie	50.383	21.040	1
+Slatina		CZ	Central Bohemia	50.224	14.221	1
+Slivnica pri Mariboru		SI	Municipality of Hoče–Slivnica	46.476	15.656	1
+Slătinița		RO	Bistrița-Năsăud County	47.204	24.527	1
+Slobozia		RO	Iași County	47.400	26.743	1
+Slobidka		UA	Zhytomyr Oblast	50.453	28.898	1
+Slobozia Sucevei		RO	Suceava	47.764	26.047	1
+Slatina		RO	Arges	45.357	24.802	1
+Slobozia Nouă		RO	Bacău County	46.540	27.298	1
+Slaka		SE	Östergötland	58.367	15.550	1
+Slatinky		CZ	Olomouc Region	49.549	17.094	1
+Slobozia		RO	Arges	45.275	25.180	1
+Slano		HR	Dubrovnik-Neretva	42.786	17.892	1
+Slopné		CZ	Zlín	49.157	17.847	1
+Sliporid-Ivanivka		UA	Poltava	50.209	32.377	1
+Slovenská Volová		SK	Prešov Region	48.981	21.840	1
+Sławno		PL	Mazovia	51.387	21.012	1
+Slovenská Nová Ves		SK	Trnava Region	48.292	17.534	1
+Slatiny		CZ	Hradec Králové Region	50.367	15.381	1
+Slovan		US	Pennsylvania	40.359	-80.390	1
+Slovenska Vas		SI	Municipality of Šentrupert	45.955	15.092	1
+Slobozia		RO	Bacău County	46.112	27.119	1
+Slovenja Vas		SI	Hajdina	46.450	15.800	1
+Slobozhanske		UA	Kharkiv	49.371	36.580	1
+Sloeštica		MK	Demir Hisar	41.267	21.078	1
+Slătioarele		RO	Ialomița County	44.786	26.517	1
+Slavče		CZ	South Bohemian Region	48.798	14.615	1
+Sloveč		CZ	Central Bohemia	50.230	15.327	1
+Sledge		US	Mississippi	34.432	-90.221	1
+Slobidka		UA	Poltava	49.867	33.450	1
+Slobidka		UA	Poltava	50.453	33.519	1
+Slobozia		RO	Iași County	47.019	27.615	1
+Slakovec		HR	Međimurje	46.406	16.377	1
+Slovenské Ďarmoty		SK	Banská Bystrica Region	48.091	19.296	1
+Slovenské Ďarmoty	Slovenske DZarmoty	SK	Banská Bystrica Region	48.091	19.296	1
+Sławno		PL	Łódź Voivodeship	51.393	20.140	0
+Słupia		PL	Świętokrzyskie	51.014	20.141	0
+Slahung		ID	East Java	-8.035	111.414	0
+Slamanyah		ID	West Java	-7.090	107.896	0
+Slateng Dua		ID	East Java	-8.112	113.892	0
+Slidre		NO	Innlandet	61.088	8.981	0
+Sliwungkrajan		ID	East Java	-7.749	114.008	0
+Sllovë		AL	Dibër County	41.801	20.408	0
+Slobidka-Kulchiievetska		UA	Khmelnytskyi	48.662	26.662	0
+Sluke		ID	Central Java	-6.633	111.499	0
+Slumbung		ID	East Java	-8.012	112.345	0
+Şlinfah		SY	Latakia	35.598	36.188	0

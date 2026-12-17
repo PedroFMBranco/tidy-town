@@ -1,0 +1,581 @@
+Chongqing	Tshung-khin	CN	Chongqing	29.560	106.558	22000
+Chongqing	Tsjoengking	CN	Chongqing	29.560	106.558	22000
+Chongqing	tshwnghtshyngh	CN	Chongqing	29.560	106.558	22000
+Chengdu	Tsen'nkntou	CN	Sichuan	30.667	104.067	20938
+Chengdu	tshnghdw	CN	Sichuan	30.667	104.067	20938
+Shenzhen	Tschhimtschun	CN	Guangdong	22.546	114.068	17494
+Istanbul	Tsarigrad	TR	Istanbul	41.014	28.950	15702
+Jinan	Tsi-nan-fu	CN	Shandong	36.668	116.997	8353
+Jinan	Tsinah	CN	Shandong	36.668	116.997	8353
+Jinan	Tsinan	CN	Shandong	36.668	116.997	8353
+Qingdao	Tsin'nktao	CN	Shandong	36.065	120.380	7172
+Qingdao	Tsingtao	CN	Shandong	36.065	120.380	7172
+Qingdao	Tsingtau	CN	Shandong	36.065	120.380	7172
+Qingdao	tshynghdaw	CN	Shandong	36.065	120.380	7172
+Zhengzhou	Tsentsoou	CN	Henan	34.758	113.649	6651
+Zhengzhou	tshnghtshw	CN	Henan	34.758	113.649	6651
+Changchun	Tschangtung	CN	Jilin	43.880	125.323	5691
+Changchun	tshanghtshwn	CN	Jilin	43.880	125.323	5691
+Chennai	Tsennai	IN	Tamil Nadu	13.088	80.278	4681
+Chennai	tshynay	IN	Tamil Nadu	13.088	80.278	4681
+Huai'an	Tsingkiangpo	CN	Jiangsu	33.589	119.019	4556
+Huai'an	Tsinkiangpu	CN	Jiangsu	33.589	119.019	4556
+Chattogram	Tsitankon'nk	BD	Chittagong	22.338	91.832	3920
+Zaozhuang	Tsao-chuang	CN	Shandong	34.865	117.554	3856
+Zaozhuang	Tsao-chuang-shih	CN	Shandong	34.865	117.554	3856
+Zaozhuang	Tsaochwang	CN	Shandong	34.865	117.554	3856
+Zaozhuang	Tssaochwang	CN	Shandong	34.865	117.554	3856
+Busan	Tsau-liang-hai	KR	Busan	35.102	129.030	3285
+Changsha	Tsan'nksa	CN	Hunan	28.199	112.971	3094
+Changsha	tshanghsha	CN	Hunan	28.199	112.971	3094
+Baoding	Tsingyuan	CN	Hebei	38.873	115.462	2740
+Baoding	Tsingyuan-hsien	CN	Hebei	38.873	115.462	2740
+Chicago	Tsikago	US	Illinois	41.850	-87.650	2664
+Pretoria	Tshwane	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	Tsindiitłʼííshí	ZA	Gauteng	-25.745	28.188	2113
+Zunyi	Tsun-i	CN	Guizhou	27.687	106.907	2038
+Zunyi	Tsun-i-ch'eng	CN	Guizhou	27.687	106.907	2038
+Zunyi	Tsun-i-hsien	CN	Guizhou	27.687	106.907	2038
+Zunyi	Tsun-i-shih	CN	Guizhou	27.687	106.907	2038
+Zunyi	Tsunyi	CN	Guizhou	27.687	106.907	2038
+Zunyi	Tsunyi-hsien	CN	Guizhou	27.687	106.907	2038
+Tashkent	tshqnd	UZ	Tashkent	41.265	69.216	1978
+Tashkent	tsqnt	UZ	Tashkent	41.265	69.216	1978
+Qingyuan	Tsingyuan	CN	Guangdong	23.700	113.033	1738
+Qingyuan	Tsingyun	CN	Guangdong	23.700	113.033	1738
+Qingyuan	Tsingyunhsien	CN	Guangdong	23.700	113.033	1738
+Philadelphia	Tsi wahswen:to Tekahso:ken	US	Pennsylvania	39.952	-75.164	1574
+Astana	Tselinograd	KZ	Astana	51.180	71.446	1544
+Quanzhou	Tsin-chiang	CN	Fujian	24.914	118.586	1469
+Quanzhou	Tsingkianghsien	CN	Fujian	24.914	118.586	1469
+Quanzhou	Tsinkiang	CN	Fujian	24.914	118.586	1469
+Quanzhou	tshwantshw	CN	Fujian	24.914	118.586	1469
+Jinjiang	Tsin-kong-su	CN	Fujian	24.820	118.574	1416
+Zhanjiang	Tsamkong	CN	Guangdong	21.234	110.387	1401
+Heze	Ts'ao-chou	CN	Shandong	35.239	115.474	1347
+Heze	Ts'aochow	CN	Shandong	35.239	115.474	1347
+Heze	Tsaochowfu	CN	Shandong	35.239	115.474	1347
+Qingpu	Tsingpi hsien	CN	Shanghai	31.154	121.114	1271
+Qingpu	Tsingpu	CN	Shanghai	31.154	121.114	1271
+Qingpu	Tsingpu hsien	CN	Shanghai	31.154	121.114	1271
+Jining	Tsi-ning-hsien	CN	Shandong	35.405	116.581	1241
+Jining	Tsining	CN	Shandong	35.405	116.581	1241
+Chelyabinsk	Tscheljabinsk	RU	Chelyabinsk	55.161	61.429	1202
+Chelyabinsk	Tseliampinsk	RU	Chelyabinsk	55.161	61.429	1202
+Chelyabinsk	Tseljabinsk	RU	Chelyabinsk	55.161	61.429	1202
+Chelyabinsk	Tsjeljabinsk	RU	Chelyabinsk	55.161	61.429	1202
+Chelyabinsk	Tsyelyabinsk	RU	Chelyabinsk	55.161	61.429	1202
+Chelyabinsk	tshylyabnsk	RU	Chelyabinsk	55.161	61.429	1202
+Shymkent	Tsjimkent	KZ	Shymkent	42.310	69.600	1200
+Zoucheng	Tsou	CN	Shandong	35.401	116.966	1117
+Zoucheng	Tsou-hsien	CN	Shandong	35.401	116.966	1117
+Zoucheng	Tsowhsien	CN	Shandong	35.401	116.966	1117
+Changwon	tshanghwwn	KR	Gyeongsangnam-do	35.228	128.681	1026
+Volgograd	Tsaritsyn	RU	Volgograd Oblast	48.714	44.498	1014
+Chiba	tshyba	JP	Chiba	35.600	140.117	980
+Chihuahua	Tsiouaoua	MX	Chihuahua	28.635	-106.089	926
+Chihuahua	tshywawa	MX	Chihuahua	28.635	-106.089	926
+Chengde	Tschongto	CN	Hebei	40.952	117.959	920
+Charlotte	tsharlwt	US	North Carolina	35.227	-80.843	911
+Ziyang	Tszoyan	CN	Sichuan	30.121	104.648	906
+Qiqihar	Tsitsihar	CN	Heilongjiang	47.339	123.962	882
+Jiaozuo	Tsiaotso	CN	Henan	35.239	113.239	865
+Jiaozuo	Tszyaotszochzhen	CN	Henan	35.239	113.239	865
+Cheongju-si	tshywnghjw	KR	North Chungcheong	36.637	127.490	852
+Wuzhou	Ts'ang-wu	CN	Guangxi	23.481	111.288	762
+Wuzhou	Ts'ang-wu-hsien	CN	Guangxi	23.481	111.288	762
+Qinhuangdao	tshnhwanghdaw	CN	Hebei	39.941	119.589	760
+Cheonan	tshwnan	KR	Chungcheongnam-do	36.806	127.152	659
+Detroit	Tsi kiohsahron:ta	US	Michigan	42.331	-83.046	646
+Jeonju	Tschon-dschu	KR	Jeollabuk-do	35.825	127.148	638
+Jeonju	Tsiuentcheou	KR	Jeollabuk-do	35.825	127.148	638
+Chongming	Tsungming	CN		31.619	121.696	638
+Tshikapa		CD	Kasai	-6.416	20.800	635
+Tshikapa	tshykaba	CD	Kasai	-6.416	20.800	635
+Tshikapa	tsuikapa	CD	Kasai	-6.416	20.800	635
+Chiclayo	tshyklayw	PE	Lambayeque	-6.770	-79.855	609
+Orenburg	Tschkalow	RU	Orenburg Oblast	51.767	55.099	565
+Chuxiong	Tsu-yung-fu	CN	Yunnan	25.036	101.546	555
+Chuxiong	Tsuyung	CN	Yunnan	25.036	101.546	555
+Chuxiong	Tsuyung-hsien	CN	Yunnan	25.036	101.546	555
+Tucson	tsuson	US	Arizona	32.222	-110.926	543
+Cangzhou	Ts'ang-chen	CN	Hebei	38.311	116.853	528
+Cangzhou	Ts'ang-chou	CN	Hebei	38.311	116.853	528
+Cangzhou	Ts'ang-hsien	CN	Hebei	38.311	116.853	528
+Cangzhou	Tsan'syan'	CN	Hebei	38.311	116.853	528
+Cangzhou	Tsang	CN	Hebei	38.311	116.853	528
+Cangzhou	Tsangchow	CN	Hebei	38.311	116.853	528
+Zhoukou	Tsjoukou	CN	Henan	33.615	114.650	505
+Cheboksary	Tscheboksary	RU	Chuvash Republic	56.132	47.246	492
+Cheboksary	Tscheboxari	RU	Chuvash Republic	56.132	47.246	492
+Cheboksary	Tseboksaro	RU	Chuvash Republic	56.132	47.246	492
+Cheboksary	Tseboksary	RU	Chuvash Republic	56.132	47.246	492
+Cheboksary	Tsjeboksari	RU	Chuvash Republic	56.132	47.246	492
+Cheboksary	Tsjeboksary	RU	Chuvash Republic	56.132	47.246	492
+Cheboksary	tshybwksary	RU	Chuvash Republic	56.132	47.246	492
+Jeju City	Tsche-dschu	KR	Jeju-do	33.510	126.522	489
+Jeju City	Tse-tsiu	KR	Jeju-do	33.510	126.522	489
+Jeju City	Tsitcheou	KR	Jeju-do	33.510	126.522	489
+Zaoyang	Tsao-yang	CN	Hubei	32.127	112.754	481
+Zaoyang	Tsao-yang-hsien	CN	Hubei	32.127	112.754	481
+Jincheng	Tse-chou	CN	Shanxi	35.502	112.833	477
+Jincheng	Tseh-chow-fu	CN	Shanxi	35.502	112.833	477
+Jincheng	Tsehchow	CN	Shanxi	35.502	112.833	477
+Jincheng	Tsincheng	CN	Shanxi	35.502	112.833	477
+Jincheng	Tsinchenghsien	CN	Shanxi	35.502	112.833	477
+Namp’o	Tschin-nam-p-ho	KP	Nampo	38.737	125.408	455
+Jiuquan	Tsin-tsuan-tsiun	CN	Gansu	39.743	98.517	428
+Chimoio	tshymwayw	MZ	Manica	-19.116	33.483	422
+Zürich	Tsuerix	CH	Zurich	47.367	8.550	415
+Zürich	Tsurique	CH	Zurich	47.367	8.550	415
+Zürich	Tsürix	CH	Zurich	47.367	8.550	415
+Zürich	tsiurikhi	CH	Zurich	47.367	8.550	415
+Zürich	tsyryk	CH	Zurich	47.367	8.550	415
+Tseung Kwan O		HK	Sai Kung District	22.328	114.250	413
+Chita	Tschita	RU	Zabaykalskiy (Transbaikal) Kray	52.043	113.492	349
+Chita	Tsita	RU	Zabaykalskiy (Transbaikal) Kray	52.043	113.492	349
+Chita	Tsjita	RU	Zabaykalskiy (Transbaikal) Kray	52.043	113.492	349
+Chita	tshyta	RU	Zabaykalskiy (Transbaikal) Kray	52.043	113.492	349
+Chifeng	Tschifoeng	CN	Inner Mongolia	42.268	118.964	347
+Chifeng	Tschiföng	CN	Inner Mongolia	42.268	118.964	347
+Chānda	Tsantrapour	IN	Maharashtra	19.951	79.295	328
+Chipata	Tsipata	ZM	Eastern Province	-13.633	32.650	327
+Chipata	tshybata	ZM	Eastern Province	-13.633	32.650	327
+Chongjin	Tschiun-tschan	KP	North Hamgyong	41.796	129.776	327
+Chongjin	tshwnghjyn	KP	North Hamgyong	41.796	129.776	327
+Tsuen Wan		HK	Tsuen Wan	22.371	114.113	319
+Tsuen Wan	Tsun Wan	HK	Tsuen Wan	22.371	114.113	319
+Tsuen Wan	Tsun Wan Wai	HK	Tsuen Wan	22.371	114.113	319
+Cherepovets	Tscherepowez	RU	Vologda Oblast	59.133	37.900	316
+Cherepovets	Tserepovets	RU	Vologda Oblast	59.133	37.900	316
+Cherepovets	Tsjerepovets	RU	Vologda Oblast	59.133	37.900	316
+Cherepovets	tshyrybwfyts	RU	Vologda Oblast	59.133	37.900	316
+Chinju	Tschin-dschu	KR	Gyeongsangnam-do	35.193	128.085	307
+Chuncheon	Tsch-hun-tsch-hon	KR	Gangwon-do	37.883	127.729	285
+Chuncheon	tshntshwn	KR	Gangwon-do	37.883	127.729	285
+Chernihiv	Tschernigow	UA	Chernihiv Oblast	51.505	31.287	283
+Chernihiv	Tschernihiw	UA	Chernihiv Oblast	51.505	31.287	283
+Chernihiv	Tsernigiv	UA	Chernihiv Oblast	51.505	31.287	283
+Chernihiv	Tsernihiv	UA	Chernihiv Oblast	51.505	31.287	283
+Chernihiv	Tsjernihiv	UA	Chernihiv Oblast	51.505	31.287	283
+Chernihiv	tshrnyhyf	UA	Chernihiv Oblast	51.505	31.287	283
+Tsu		JP	Mie	34.733	136.517	275
+Tsu	Tsu-shi	JP	Mie	34.733	136.517	275
+Tsu	Tsushi	JP	Mie	34.733	136.517	275
+Cherkasy	Tscherkassy	UA	Cherkasy	49.445	32.057	270
+Cherkasy	Tserkasso	UA	Cherkasy	49.445	32.057	270
+Cherkasy	Tserkasy	UA	Cherkasy	49.445	32.057	270
+Cherkasy	Tsjerkasi	UA	Cherkasy	49.445	32.057	270
+Cherkasy	Tsjerkasy	UA	Cherkasy	49.445	32.057	270
+Çorum	Tsoroum	TR	Çorum	40.549	34.953	270
+Yoshkar-Ola	Tsarevokokshaysk	RU	Mariy-El Republic	56.639	47.891	268
+Chula Vista	tshwla fysta	US	California	32.640	-117.084	266
+Chernivtsi	Tschernowitz	UA	Chernivtsi	48.290	25.932	264
+Chernivtsi	Tsernivtsi	UA	Chernivtsi	48.290	25.932	264
+Chernivtsi	Tsjernivtsi	UA	Chernivtsi	48.290	25.932	264
+Chandler	Tsantler	US	Arizona	33.306	-111.841	261
+Chandler	tshandlr	US	Arizona	33.306	-111.841	261
+Jining	Tsining	CN	Inner Mongolia	41.028	113.106	259
+Jining	Tszinin	CN	Inner Mongolia	41.028	113.106	259
+Buffalo	Tsistekeriia'kon:ke	US	New York	42.886	-78.878	258
+Częstochowa	Tschenstochau	PL	Silesia	50.796	19.124	248
+Częstochowa	Tsenstochova	PL	Silesia	50.796	19.124	248
+Częstochowa	tshystwkhwfa	PL	Silesia	50.796	19.124	248
+Chigasaki	tshyghasaky	JP	Kanagawa	35.336	139.404	243
+Jiyuan	Tsiyuanhsien	CN	Henan	35.089	112.588	242
+Tsukuba		JP	Ibaraki	36.083	140.117	242
+Tsukuba	Tsukuba-kenkyugakuen-toshi	JP	Ibaraki	36.083	140.117	242
+Tsukuba	tsukuba shi	JP	Ibaraki	36.083	140.117	242
+Tsukuba	tswkwba	JP	Ibaraki	36.083	140.117	242
+Tsukuba	tswkwba  aybaraky	JP	Ibaraki	36.083	140.117	242
+Qingzhou	Tsingchow	CN	Shandong	36.697	118.480	236
+Qingzhou	Tsingchowfu	CN	Shandong	36.697	118.480	236
+Chesapeake	tshysabyk	US	Virginia	36.819	-76.275	235
+Jiayuguan	Tseyasyuyguan'	CN	Gansu	39.811	98.286	232
+Changhua	Tsiong-hua-tshi	TW	Taiwan	24.069	120.551	227
+Jinzhou	Tschintschou	CN	Liaoning	39.100	121.717	215
+Zhubei	Tsuk-pet-su	TW	Taiwan	24.838	121.008	213
+Chungju	Tsch-hung	KR	North Chungcheong	36.977	127.929	209
+Chungju	tshnghjw	KR	North Chungcheong	36.977	127.929	209
+Bila Tserkva	Tserkva	UA	Kyiv Oblast	49.799	30.116	207
+Çorlu	tshwrlw	TR	Tekirdağ	41.161	27.801	203
+Chilpancingo	tshylbansynjw	MX	Guerrero	17.552	-99.501	187
+Tsing Yi Town		HK	Kwai Tsing District	22.350	114.100	182
+Chattanooga	Tsattanounka	US	Tennessee	35.046	-85.310	181
+Chattanooga	tshatanwgha	US	Tennessee	35.046	-85.310	181
+Tsentralnyi		UA	Donetsk	47.098	37.548	180
+Tsentralnyi	Tsentralnyi District	UA	Donetsk	47.098	37.548	180
+Tsentralnyi	Tsentralnyi rayon	UA	Donetsk	47.098	37.548	180
+Qianjiang	Tsienkiang	CN	Hubei	30.421	112.892	179
+Licheng	Tseng-ch'eng	CN	Guangdong	23.295	113.825	173
+Licheng	Tseng-ch'eng-hsien	CN	Guangdong	23.295	113.825	173
+Licheng	Tsengching	CN	Guangdong	23.295	113.825	173
+Licheng	Tsengshing	CN	Guangdong	23.295	113.825	173
+Chetumal	tshytwmal	MX	Quintana Roo	18.520	-88.304	169
+Chirchiq	Tschirtschik	UZ	Tashkent Region	41.469	69.582	163
+Chirchiq	tshyrtshyq	UZ	Tashkent Region	41.469	69.582	163
+Chenghua	Tsai-ch'eng-chen	CN	Guangdong	23.461	116.770	152
+Chillán	tshylan	CL	Ñuble	-36.607	-72.103	150
+Tsuchiura		JP	Ibaraki	36.090	140.210	144
+Çanakkale	Tsanakkale	TR	Canakkale	40.156	26.413	144
+Chamartín	Tsamartin	ES	Madrid	40.462	-3.677	140
+Chaohu	Ts'ao-chen	CN	Anhui	31.600	117.867	138
+Cheras	Tsiau-lai	MY	Selangor	3.108	101.726	136
+Charleston	Tsarleston	US	South Carolina	32.776	-79.933	133
+Charleston	tsharlstwn	US	South Carolina	32.776	-79.933	133
+Zhalantun	Tsa-lan-t'un	CN	Inner Mongolia	48.009	122.737	132
+Chinandega	tshynandyja	NI	Chinandega Department	12.630	-87.131	126
+Mailsi	tsyl mylsy	PK	Punjab	29.801	72.174	125
+Tsuruoka		JP	Yamagata	38.722	139.822	125
+Tsuruoka	tswrwawka  yamagata	JP	Yamagata	38.722	139.822	125
+Tsuruoka	tswrwka	JP	Yamagata	38.722	139.822	125
+Tsaritsyno		RU	Moscow	55.625	37.650	123
+Tsaritsyno	Tsaritsyno-Dachnoye	RU	Moscow	55.625	37.650	123
+Tsaritsyno	Tsartino	RU	Moscow	55.625	37.650	123
+Cherkessk	Tscherkessk	RU	Karachayevo-Cherkesiya Republic	44.224	42.046	122
+Cherkessk	Tserkessk	RU	Karachayevo-Cherkesiya Republic	44.224	42.046	122
+Cherkessk	Tsjerkessk	RU	Karachayevo-Cherkesiya Republic	44.224	42.046	122
+Cherkessk	tshrkysk	RU	Karachayevo-Cherkesiya Republic	44.224	42.046	122
+Chico	tshykw	US	California	39.728	-121.837	121
+Berkeley	Tsiiyog Hadahodiildladi	US	California	37.872	-122.273	121
+Cheltenham	Tseltenam	GB	England	51.900	-2.080	119
+Tsentralno-Miskyi		UA	Donetsk	48.302	38.032	118
+Tsentralno-Miskyi	Tsentralno-Miskyi rayon	UA	Donetsk	48.302	38.032	118
+Čačak	Tsatsak	RS	Central Serbia	43.891	20.350	117
+Čačak	tshatshak	RS	Central Serbia	43.891	20.350	117
+Chittorgarh	Tsitornkarth	IN	Rajasthan	24.890	74.624	116
+Tshilenge		CD	Lualaba	-10.967	22.900	116
+Chengqiao	Tsungming	CN	Shanghai	31.631	121.393	113
+Chengqiao	Tsungnanghsien	CN	Shanghai	31.631	121.393	113
+Chóngfú	Tsungteh	CN	Zhejiang	30.531	120.431	112
+Chelmsford	tshylmsfwrd	GB	England	51.736	0.470	112
+Tuscaloosa	tsqlwsh	US	Alabama	33.210	-87.569	111
+Dehui	Tszhantszyavan'	CN	Jilin	44.537	125.694	109
+Bashan	Ts'un-jen	CN	Jiangxi	27.768	116.050	104
+Bashan	Tsungjen	CN	Jiangxi	27.768	116.050	104
+El Cajon	Tsetah Teeh	US	California	32.795	-116.963	104
+Tsuyama		JP	Okayama	35.052	133.999	102
+Tsuyama	Tsujama	JP	Okayama	35.052	133.999	102
+Tsuyama	tswyama	JP	Okayama	35.052	133.999	102
+Tsuyama	tswyama  awkayama	JP	Okayama	35.052	133.999	102
+Chikusei	tshykwsh	JP	Ibaraki	36.316	139.982	101
+Chust	Tschust	UZ	Namangan	41.003	71.238	100
+Choma	tshwma	ZM	Southern Province	-16.809	26.988	99
+Zwickau	tsfykaw	DE	Saxony	50.727	12.488	99
+Zwickau	tsuvuikkau	DE	Saxony	50.727	12.488	99
+Zwickau	tswykaw	DE	Saxony	50.727	12.488	99
+Chitose	tshytwzy	JP	Hokkaido	42.819	141.652	98
+Caotun	Ts'ao-t'un	TW	Taiwan	23.977	120.688	97
+Caotun	Ts'ao-t'un-chuang	TW	Taiwan	23.977	120.688	97
+Xingguo	Tsin'an'	CN	Gansu	34.859	105.669	95
+Xingguo	Tsinanhsien	CN	Gansu	34.859	105.669	95
+Orem	Tsetis Deezlini Biyaazh	US	Utah	40.297	-111.695	94
+Bayan Hot	Tszokhushechzhitszyuy	CN	Inner Mongolia	38.839	105.669	94
+Tsentralno-Miskyi		UA	Donetsk	48.062	37.972	94
+Tsentralno-Miskyi	Tsentralno-Miskyi rayon	UA	Donetsk	48.062	37.972	94
+České Budějovice	Tseske Mpountegiobitse	CZ	South Bohemian Region	48.974	14.474	93
+České Budějovice	tshyskyh bwdywfytsh	CZ	South Bohemian Region	48.974	14.474	93
+Pushkin	Tsarskoye Selo	RU	St. Petersburg	59.714	30.396	93
+Chinhoyi	tshynhwy	ZW	Mashonaland West	-17.367	30.200	91
+Chester	Tsester	GB	England	53.191	-2.892	91
+Chester	tshstr	GB	England	53.191	-2.892	91
+Chaykovskiy	Tsaikovski	RU	Perm Krai	56.763	54.113	87
+Chaykovskiy	Tschaikowski	RU	Perm Krai	56.763	54.113	87
+Chaykovskiy	Tsjajkovskij	RU	Perm Krai	56.763	54.113	87
+Champaign	tshambyghn	US	Illinois	40.116	-88.243	86
+Chino	Tsino	US	California	34.012	-117.689	86
+Chino	tshynw	US	California	34.012	-117.689	86
+Qufu	tshywfw	CN	Shandong	35.597	116.991	85
+Qufu	tsiuipu	CN	Shandong	35.597	116.991	85
+Chita	tshyta	JP	Aichi	35.003	136.864	84
+Xucheng	Tsuimen	CN	Guangdong	20.330	110.166	83
+Jinshi	Tsingshih	CN	Hunan	29.605	111.870	83
+Zhuangyuan	Tsisia	CN	Shandong	37.306	120.827	79
+Tsubame		JP	Niigata	37.664	138.925	77
+Tsubame	Tsubame-chhi	JP	Niigata	37.664	138.925	77
+Tsubame	Tsubamemachi	JP	Niigata	37.664	138.925	77
+Tsubame	tswbamh  nygata	JP	Niigata	37.664	138.925	77
+Tsubame	tswbamy	JP	Niigata	37.664	138.925	77
+Keratsíni	Tseratsinion	GR	Attica	37.962	23.620	77
+Tsurusaki		JP	Oita	33.245	131.692	77
+Chekhov	Tschechow	RU	Moscow Oblast	55.146	37.462	76
+Chekhov	Tsehhov	RU	Moscow Oblast	55.146	37.462	76
+Chekhov	Tsehov	RU	Moscow Oblast	55.146	37.462	76
+Chekhov	Tsjekhov	RU	Moscow Oblast	55.146	37.462	76
+Chekhov	Tsjekhov i Moskva oblast	RU	Moscow Oblast	55.146	37.462	76
+Chekhov	tshykhwf	RU	Moscow Oblast	55.146	37.462	76
+Chimbas	tshymbas	AR	San Juan	-31.493	-68.533	74
+Chiryū	Tsiryu	JP	Aichi	35.000	137.033	72
+Chiryū	tshyryw	JP	Aichi	35.000	137.033	72
+Caidian	Ts'ai-tien	CN	Hubei	30.583	114.033	72
+Caidian	Ts'ai-tien-chen	CN	Hubei	30.583	114.033	72
+Caidian	Tsaitien	CN	Hubei	30.583	114.033	72
+Chernogorsk	Tschernogorsk	RU	Khakasiya Republic	53.829	91.310	72
+Chernogorsk	Tsernogorsk	RU	Khakasiya Republic	53.829	91.310	72
+Celle	tsuere	DE	Lower Saxony	52.623	10.080	71
+Jimo	Tsimo	CN	Shandong	36.390	120.462	71
+Jimo	Tsimohsien	CN	Shandong	36.390	120.462	71
+Chapayevsk	Tsapajevsk	RU	Samara Oblast	52.977	49.709	70
+Chapayevsk	Tschapajewsk	RU	Samara Oblast	52.977	49.709	70
+Chapayevsk	Tsjapajevsk	RU	Samara Oblast	52.977	49.709	70
+Chapayevsk	tshabayyfsk	RU	Samara Oblast	52.977	49.709	70
+Tsurugashima		JP	Saitama	35.960	139.403	70
+Jinjiang	Tsingmai	CN	Hainan	19.738	110.009	69
+Jinjiang	Tsingmai-hsien	CN	Hainan	19.738	110.009	69
+Tsuruga		JP	Fukui	35.653	136.063	68
+Tsuruga	tswrwga  fwkwyy	JP	Fukui	35.653	136.063	68
+Tsuruga	tswrwgha	JP	Fukui	35.653	136.063	68
+Ji’an	Tsian	CN	Jilin	41.128	126.195	68
+Tsushima		JP	Aichi	35.167	136.717	68
+Tsushima	Tsushima cho	JP	Aichi	35.167	136.717	68
+Chaguanas	tshaghwanyas	TT	Chaguanas	10.517	-61.417	67
+Caohe	Ts'ao-chia-ho	CN	Hubei	30.230	115.433	67
+Caohe	Ts'ao-ho	CN	Hubei	30.230	115.433	67
+Caohe	Ts'ao-ho-chen	CN	Hubei	30.230	115.433	67
+Caohe	Ts'ao-ho-cheng	CN	Hubei	30.230	115.433	67
+Caohe	Ts'ao-ho-chien	CN	Hubei	30.230	115.433	67
+Tissemsilt	tsmsylt	DZ	Tissemsilt	35.607	1.811	66
+Bayiji	Ts'ao-pa-chi	CN	Jiangsu	34.267	117.683	66
+Chivilcoy	tshyfylkwy	AR	Buenos Aires	-34.897	-60.019	66
+Yebaishou	Tszyan'pin	CN	Liaoning	41.398	119.641	66
+Bianzhuang	Ts'ang-shan	CN	Shandong	34.849	118.045	65
+Caoqiao	Ts'ao-ch'iao	CN	Jiangsu	34.340	118.110	65
+Caoqiao	Ts'ao-ch'iao Ch'e-chan	CN	Jiangsu	34.340	118.110	65
+Sheptytskyi	Tscherwonohrad	UA	Lviv	50.394	24.239	64
+Tshela		CD	Bas-Congo	-4.997	12.948	64
+Qinggang	Tsingkang	CN	Heilongjiang	46.698	126.092	64
+Qinggang	Tso-shu-kang	CN	Heilongjiang	46.698	126.092	64
+Qingshuping	Tsingshuping	CN	Hunan	27.381	112.021	63
+Chistopol’	Tsistopol	RU	Tatarstan Republic	55.366	50.644	62
+Chistopol’	Tsjistopol	RU	Tatarstan Republic	55.366	50.644	62
+Tianchang	Tsingsinghsien	CN	Hebei	37.998	114.016	61
+Chichibu	Tsitsibu	JP	Saitama	35.990	139.076	61
+Chichibu	tshytshybw	JP	Saitama	35.990	139.076	61
+Chelsea	Tselsi	GB	England	51.488	-0.169	60
+Chelsea	tshylsy	GB	England	51.488	-0.169	60
+Chelsea	tshylsy  lndn	GB	England	51.488	-0.169	60
+Békéscsaba	Tschabe	HU	Bekes County	46.683	21.100	60
+Chikuma	tshykwma	JP	Nagano	36.527	138.089	59
+Chaiyaphum	tshayafwm	TH	Chaiyaphum	15.810	102.029	58
+Chornomors’k	Tschornomorsk	UA	Odesa	46.299	30.655	58
+Cheremkhovo	Tseremhovo	RU	Irkutsk Oblast	53.147	103.082	57
+Cheremkhovo	Tsjeremkhovo	RU	Irkutsk Oblast	53.147	103.082	57
+Chino	tshynw	JP	Nagano	35.994	138.154	56
+Tsévié		TG	Maritime	6.426	1.213	56
+Tsévié	Tsevye	TG	Maritime	6.426	1.213	56
+Tsévié	tsuebie	TG	Maritime	6.426	1.213	56
+Tsévié	tswyh	TG	Maritime	6.426	1.213	56
+Tsévié	tsywy	TG	Maritime	6.426	1.213	56
+Yongqing	Tsinshuy	CN	Gansu	34.748	106.127	56
+Linqiong	Tsyunlay	CN	Sichuan	30.416	103.461	56
+Charikar	Tscharikar	AF	Parwan	35.014	69.171	54
+Chystyakove	Tschistjakowa	UA	Donetsk	48.039	38.597	53
+Chystyakove	Tschistjakowo	UA	Donetsk	48.039	38.597	53
+Chake Chake	tshaky tshaky	TZ	Pemba South	-5.246	39.767	52
+Zepu	Tse-p'u	CN	Xinjiang	38.189	77.271	52
+Zepu	Tse-p'u-hsien	CN	Xinjiang	38.189	77.271	52
+Zepu	Tsehpu	CN	Xinjiang	38.189	77.271	52
+Chusovoy	Tschussowoi	RU	Perm Krai	58.289	57.813	50
+Chusovoy	Tsjoesovoj	RU	Perm Krai	58.289	57.813	50
+Chusovoy	Tsjusovoj	RU	Perm Krai	58.289	57.813	50
+Chusovoy	Tsusovoi	RU	Perm Krai	58.289	57.813	50
+Chusovoy	tshwswfwy	RU	Perm Krai	58.289	57.813	50
+Tsukubamirai		JP	Ibaraki	35.984	140.009	50
+Tsiroanomandidy		MG	Bongolava	-18.770	46.047	47
+Tsubata		JP	Ishikawa	36.670	136.740	38
+Tsz Wan Shan		HK	Wong Tai Sin District	22.352	114.200	37
+Tsuma		JP	Miyazaki	32.100	131.400	34
+Ts’khinvali		GE	Shida Kartli	42.228	43.969	32
+Tsuru		JP	Yamanashi	35.547	138.910	31
+Tsugaru		JP	Aomori	40.804	140.403	31
+Tsiombe		MG	Androy	-25.300	45.483	30
+Tsushima		JP	Nagasaki	34.206	129.291	29
+Tsaratanana		MG	Betsiboka	-16.797	47.652	26
+Tsim Sha Tsui		HK	Kowloon City	22.300	114.167	25
+Tsumeb		NA	Oshikoto Region	-19.248	17.713	23
+Tsirang		BT	Tsirang District	27.022	90.123	22
+Tsurugi-asahimachi		JP	Ishikawa	36.450	136.633	22
+Tsz Ching Estate		HK	Wong Tai Sin District	22.351	114.201	22
+Tsukumiura		JP	Oita	33.075	131.869	22
+Tsetserleg		MN	Arkhangai Province	47.475	101.454	22
+Tsawwassen		CA	British Columbia	49.017	-123.083	22
+Tsuruda		JP	Kagoshima	31.950	130.483	20
+Tshitereke		ZA	Limpopo	-22.884	30.494	19
+Tsukawaki		JP	Oita	33.277	131.156	18
+Tsuha		JP	Okinawa	26.658	128.094	18
+Tshiame		ZA	Free State	-28.331	28.991	18
+Tsuiki		JP	Fukuoka	33.673	131.038	17
+Tsotsin-Yurt		RU	Chechnya	43.242	46.000	16
+Tsimlyansk		RU	Rostov	47.648	42.093	15
+Tsogni		GA	Nyanga	-2.804	10.161	14
+Tsivil’sk		RU	Chuvash Republic	55.870	47.479	13
+Tsuruta		JP	Aomori	40.752	140.432	13
+Tsimbeo		KM	Anjouan	-12.206	44.465	13
+Tshabong		BW	Kgalagadi	-26.050	22.450	12
+Tsrār Sharīf		IN	Jammu and Kashmir	33.863	74.765	12
+Tselina		RU	Rostov	46.534	41.032	11
+Tsui Chuk Garden		HK	Wong Tai Sin District	22.346	114.188	10
+Tsunō		JP	Miyazaki	32.250	131.567	10
+Tsugawa		JP	Niigata	37.681	139.458	10
+Tsafe		NG	Zamfara State	11.958	6.921	9
+Tsakani		ZA	Mpumalanga	-24.619	31.051	9
+Tsengel		MN	Khövsgöl Province	49.478	100.889	8
+Tsukiji		JP	Tokyo	35.665	139.770	8
+Tsingoni		YT	Tsingoni	-12.787	45.103	8
+Tsarychanka		UA	Dnipropetrovsk	48.942	34.486	7
+Tsiolkovskiy		RU	Amur Oblast	51.769	128.120	7
+Tsqnet’i		GE	Kvemo Kartli	41.695	44.699	7
+Tsqaltubo		GE	Imereti	42.329	42.598	7
+Tsz Hong Estate		HK	Wong Tai Sin District	22.347	114.203	7
+Tsuwano		JP	Shimane	34.467	131.767	7
+Tsolo		ZA	Eastern Cape	-31.308	28.755	7
+Tseminyu		IN	Nagaland	25.925	94.216	6
+Tsui Wan Estate		HK	Eastern District	22.268	114.240	6
+Tsyrkuny		UA	Kharkiv	50.084	36.387	6
+Tsarevo		BG	Burgas	42.170	27.845	6
+Tsur Itshak		IL	Central District	32.240	34.998	6
+Tsementnyy		RU	Sverdlovsk Oblast	57.469	60.154	6
+Tsz Man Estate		HK	Wong Tai Sin District	22.348	114.203	6
+Tsuruhashi		JP	Osaka	34.665	135.530	6
+Tshandama		ZA	Limpopo	-22.746	30.509	6
+Tselinnoye		RU	Altai Krai	53.076	85.659	6
+Tsagan Aman		RU	Kalmykiya Republic	47.563	46.720	6
+Tselinnoye		RU	Kurgan Oblast	54.504	63.676	6
+Tsentoroy		RU	Chechnya	43.007	46.222	6
+Tsoundzou 1		YT	Mamoudzou	-12.806	45.202	6
+Tséri		CY	Nicosia	35.073	33.323	5
+Tsetsebjwe		BW	Central	-22.416	28.398	5
+Tsymbaliv Yar		UA	Kyiv City	50.395	30.524	5
+Tsararano		YT	Dembeni	-12.835	45.174	5
+Tsnori		GE	Kakheti	41.618	45.979	5
+Tsur Hadassa		IL	Jerusalem	31.719	35.097	5
+Tsur Hadassa	TsurHadassa	IL	Jerusalem	31.719	35.097	5
+Tsidjé		KM	Grande Comore	-11.701	43.271	5
+Tsunagi		JP	Kumamoto	32.236	130.476	5
+Tsovinar		AM	Gegharkunik	40.160	45.468	5
+Tsibanobalka		RU	Krasnodar Krai	44.980	37.344	5
+Tsudikong		IN	Nagaland	26.680	94.644	4
+Tsovagyugh		AM	Gegharkunik	40.633	44.961	4
+Tsil’na		RU	Ulyanovsk	54.595	48.141	4
+Tsintsabis		NA	Oshikoto Region	-18.769	17.963	4
+Tsar Kaloyan		BG	Razgrad	43.617	26.250	4
+Tsalka		GE	Kvemo Kartli	41.598	44.091	4
+Tsukigata		JP	Hokkaido	43.335	141.669	4
+Tsyelyakhany		BY	Brest	52.517	25.843	4
+Tsybli		UA	Kyiv Oblast	49.994	31.562	4
+Tsybuliv		UA	Cherkasy	49.072	29.845	3
+Tsentral’nyy		RU	Nizhny Novgorod Oblast	56.297	42.789	3
+Tsalenjikha		GE	Samegrelo and Zemo Svaneti	42.609	42.067	3
+Tsovasar		AM	Gegharkunik	40.138	45.191	3
+Tsakkar		AM	Gegharkunik	40.174	45.222	3
+Tsimasham		BT	Chukha	27.099	89.536	3
+Tsebrykove		UA	Odesa	47.147	30.108	3
+Tsur Moshe		IL	Central District	32.298	34.912	3
+Tsa Kholo		LS		-29.669	27.152	3
+Tsvetochnoye		UA	Crimea	45.087	34.385	3
+Ts’inandali		GE	Kakheti	41.893	45.571	3
+Tsotíli		GR	West Macedonia	40.261	21.325	3
+Tsoundzou 2		YT	Mamoudzou	-12.818	45.197	3
+Tsurui		JP	Hokkaido	43.250	144.296	3
+Tsomo		ZA	Eastern Cape	-32.037	27.820	3
+Tsovak		AM	Gegharkunik	40.183	45.633	2
+Tschagguns		AT	Vorarlberg	47.074	9.903	2
+Tsenovo		BG	Ruse	43.536	25.658	2
+Tsaghkahovit		AM	Aragatsotn	40.639	44.223	2
+Tsementnozavodskiy		RU	Komi	67.628	64.090	2
+Tshituni		ZA	Limpopo	-22.904	30.035	2
+Tsovazard		AM	Gegharkunik	40.475	45.050	2
+Tses		NA	Karas Region	-25.885	18.125	2
+Tsumori		JP	Osaka	34.647	135.481	2
+Tsurib		RU	Dagestan	42.238	46.834	2
+Tsybulivka		UA	Vinnytsia	48.386	29.118	2
+Tsybuleve		UA	Kirovohrad	48.814	32.492	2
+Tsukuryne		UA	Donetsk	48.084	37.310	2
+Tsumkwe		NA	Otjozondjupa Region	-19.594	20.502	2
+Tswafeng		ZA	Mpumalanga	-24.770	30.975	2
+Tschernitz		DE	Brandenburg	51.583	14.617	2
+Tsiflikópoulo		GR	Epirus	39.656	20.839	2
+Tsikalariá		GR	Crete	35.476	24.063	2
+Tsarítsani		GR	Thessaly	39.881	22.228	2
+Tsikhisdziri		GE	Adjara	41.767	41.755	2
+Tsukabaru		JP	Miyazaki	32.517	131.333	1
+Tsaghkunk		AM	Armavir	40.180	44.272	1
+Tsleil-Waututh		CA	British Columbia	49.310	-122.981	1
+Tsau		BW	North-West	-20.165	22.456	1
+Tsimkoura		YT	Chirongui	-12.939	45.137	1
+Tsentralne		UA	Chernihiv Oblast	51.476	30.685	1
+Tsiatsan		AM	Armavir	40.186	44.269	1
+Tsaghkalanj		AM	Armavir	40.200	44.231	1
+Tsofit		IL	Central District	32.194	34.920	1
+Tsrufa		IL	Haifa	32.648	34.947	1
+Ts’inubani		GE	Tbilisi	41.701	45.012	1
+Tsaghkaber		AM	Lori	40.798	44.101	1
+Tsabit		DZ	Adrar	28.350	-0.224	1
+Tsyr		UA	Volyn	51.821	25.286	1
+Tsaile		US	Arizona	36.303	-109.216	1
+Tsvitkove		UA	Cherkasy	49.155	31.532	1
+Tsvitne		UA	Kirovohrad	48.956	32.499	1
+Tsuri’el		IL	Northern District	33.007	35.314	1
+Tsaghkadzor		AM	Kotayk	40.532	44.723	1
+Tselafon		IL	Jerusalem	31.805	34.932	1
+Ts’avk’isi		GE	Tbilisi	41.668	44.743	1
+Tsandi		NA	Omusati Region	-17.743	14.886	1
+Tsaghkunk		AM	Gegharkunik	40.578	44.878	1
+Tsáda		CY	Pafos	34.839	32.475	1
+Tsageri		GE	Racha-Lechkhumi and Kvemo Svaneti	42.645	42.769	1
+Tsentralne		UA	Mykolaiv	46.907	32.470	1
+Tsupivka		UA	Kharkiv	50.270	36.182	1
+Tsippori		IL	Northern District	32.745	35.280	1
+Tselinnyye Zemli		RU	Irkutsk Oblast	54.698	100.629	1
+Tsimmermanovka		RU	Khabarovsk	51.341	139.250	1
+Tsafriyya		IL	Central District	32.004	34.856	1
+Tshane		BW	Kgalagadi	-24.033	21.900	1
+Tsákoi		GR	Central Macedonia	40.955	22.038	1
+Tsuren		UA	Chernivtsi	48.238	26.101	1
+Tsminy		UA	Volyn	51.296	25.847	1
+Tselinnoye		UA	Crimea	45.906	34.181	1
+Tsentralnyi		UA	Luhansk	48.351	38.573	1
+Tsvitkove		UA	Mykolaiv	47.633	31.183	1
+Tsentral'noe otdelenie sovkhoza imeni Lenina		RU	Tambov Oblast	52.189	40.850	1
+Ts’alk’ot’i		GE	Abkhazia	43.400	40.052	1
+Tsipky		UA	Poltava	50.454	34.064	1
+Tsvitokha		UA	Khmelnytskyi	50.247	26.944	1
+Tsaredarivka		UA	Mykolaiv	47.719	30.843	1
+Tsaghveri		GE	Samtskhe-Javakheti	41.804	43.482	1
+Tsaghkashen		AM	Aragatsotn	40.503	44.354	1
+Tschirn		DE	Bavaria	50.400	11.450	1
+Tsoghamarg		AM	Shirak	40.949	43.857	1
+Tsilkar		AM	Aragatsotn	40.720	44.207	1
+Tsoloda		RU	Dagestan	42.638	46.366	1
+Tsagkaráda		GR	Thessaly	39.388	23.174	1
+Tsoukaládhes		GR	Ionian Islands	38.822	20.655	1
+Tsamakasar		AM	Aragatsotn	40.467	43.761	1
+Tschanigraben		AT	Burgenland	47.006	16.315	0
+Tsada - Tremithousa - Tala (Borders)		CY	Pafos	34.834	32.454	0
+Tsagaan-Olom		MN	Govi-Altai Province	46.713	96.526	0
+Tsagaan-Ovoo		MN	Middle Govĭ	45.507	105.756	0
+Tsagaan-Ovoo		MN	Övörhangay	45.964	101.460	0
+Tsagaan-Owoo		MN	East Aimak	48.400	113.433	0
+Tsagaanchuluut		MN	Dzabkhan	47.112	96.671	0
+Tsagaanders		MN	East Aimak	48.050	114.367	0
+Tsagaandörvölj		MN	East Gobi Aymag	45.798	109.318	0
+Tsagaanhayrhan		MN	Uvs Province	49.400	94.233	0
+Tsagaannuur		MN	Khövsgöl Province	51.356	99.344	0
+Tsagaantüngi		MN	Bayan-Ölgii Province	49.050	90.450	0
+Tsahir		MN	Arkhangai Province	48.080	98.852	0
+Tsalgar		MN	Uvs Province	49.717	93.267	0
+Tsamkanī		AF	Paktia	33.803	69.817	0
+Tsant		MN	Middle Govĭ	46.183	106.717	0
+Tsanyawa		NG	Kano State	12.296	7.987	0
+Tsapêraī		AF	Paktia	33.830	69.919	0
+Tse-Agberagba		NG	Benue State	7.077	8.666	0
+Tseel		MN	Govi-Altai Province	45.567	95.867	0
+Tsenher		MN	Hovd	46.917	92.117	0
+Tsetsegnuur		MN	Hovd	46.600	93.267	0
+Tsetserleg		MN	Uvs Province	49.271	94.858	0
+Tsomog		MN	East Gobi Aymag	45.917	109.067	0
+Tsoohor		MN	Ömnögovĭ	43.307	104.074	0
+Tsowkêy		AF	Kunar	34.692	70.927	0
+Tsul-Ulaan		MN	Bulgan	47.833	104.500	0
+Tsuman		UA	Volyn	50.831	25.883	0
+Tsunta		RU	Dagestan	42.201	45.937	0

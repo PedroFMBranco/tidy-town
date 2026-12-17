@@ -1,0 +1,47 @@
+Yantai	Ieng-dai	CN	Shandong	37.476	121.441	7102
+Jeddah	Iedda	SA	Mecca Region	21.490	39.186	4697
+Yerevan	Ierevan	AM	Yerevan	40.178	44.513	1145
+Jerusalem	Iebous	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Iebus	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Ierosolyma	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Ierousalem	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Ierousalimu	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Ierusalem	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Ierusalema	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Ierusalim	IL	Jerusalem	31.769	35.216	972
+Yazd	iezdi	IR	Yazd Province	31.897	54.367	478
+Yenagoa	ienagoa	NG	Bayelsa State	4.927	6.268	365
+Yei	iei	SS	Central Equatoria	4.094	30.676	261
+Yevlakh	ievurafu	AZ	Yevlax City	40.618	47.150	127
+Yelets	Ielets	RU	Lipetsk Oblast	52.614	38.509	116
+Yevpatoriya	ieupatoriya	UA	Crimea	45.201	33.367	107
+Jena	Iena	DE	Thuringia	50.929	11.590	105
+Yeysk	Ieisk	RU	Krasnodar Krai	46.693	38.279	88
+Gävle	ievure	SE	Gävleborg	60.675	17.142	75
+Jelgava	ierugavua	LV	Jelgava	56.650	23.713	55
+Yerba Buena	ieruba・buena	AR	Tucuman	-26.813	-65.295	51
+Hyères	Ier	FR	Provence-Alpes-Côte d'Azur	43.120	6.129	50
+Hyères	Ieras	FR	Provence-Alpes-Côte d'Azur	43.120	6.129	50
+Hyères	ieru	FR	Provence-Alpes-Côte d'Azur	43.120	6.129	50
+Ieper		BE	Flanders	50.851	2.886	35
+Ierápetra		GR	Crete	35.012	25.742	12
+Ielmo Marinho		BR	Rio Grande do Norte	-5.824	-35.553	12
+Iernut		RO	Mureș County	46.450	24.250	9
+Iesolo		IT	Veneto	45.533	12.645	8
+Iepê		BR	São Paulo	-22.661	-51.076	8
+Ie		JP	Okinawa	26.710	127.809	4
+Ieud		RO	Maramureş	47.678	24.234	4
+Iecava		LV	Bauska Municipality	56.598	24.208	4
+Iedera de Jos		RO	Dâmbovița County	45.033	25.633	4
+Ierissós		GR	Central Macedonia	40.397	23.875	3
+Iepureşti		RO	Giurgiu County	44.258	25.882	2
+Iecea Mare		RO	Timiș County	45.851	20.893	2
+Iernuțeni		RO	Mureș County	46.764	24.719	1
+Iedera de Sus		RO	Dâmbovița County	45.042	25.631	1
+Iezeru		RO	Călărași County	44.286	27.624	1
+Iecea Mică		RO	Timiș County	45.821	20.923	1
+Iepureni		RO	Iași County	47.300	27.435	1
+Iermata Neagră		RO	Arad County	46.638	21.499	1
+Iegheriște		RO	Satu Mare County	47.658	23.263	1
+Iezureni		RO	Gorj County	45.088	23.323	1
+Iezer		RO	Botoșani County	47.983	26.333	1

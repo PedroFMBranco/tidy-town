@@ -1,0 +1,81 @@
+Weifang	I-hng-chhi	CN	Shandong	36.710	119.102	9387
+Weifang	i fang shi	CN	Shandong	36.710	119.102	9387
+Zaozhuang	I-hsien	CN	Shandong	34.865	117.554	3856
+Linyi	I-chou	CN	Shandong	35.063	118.343	2744
+Yiwu	I-wu	CN	Zhejiang	29.315	120.077	1481
+Yiwu	I-wu-hsien	CN	Zhejiang	29.315	120.077	1481
+Yichang	I-cchang	CN	Hubei	30.714	111.285	1350
+Yichang	I-ch'ang-hsien	CN	Hubei	30.714	111.285	1350
+Yichang	I-ch'ang-shih	CN	Hubei	30.714	111.285	1350
+Yichang	I-chang	CN	Hubei	30.714	111.285	1350
+Yixing	I-ch'eng-chen	CN	Jiangsu	31.361	119.820	1286
+Yixing	I-hsing	CN	Jiangsu	31.361	119.820	1286
+Yixing	I-hsing-ch'eng	CN	Jiangsu	31.361	119.820	1286
+Yixing	I-hsing-hsien	CN	Jiangsu	31.361	119.820	1286
+Heshan	I-yang	CN	Hunan	28.569	112.347	1250
+Heshan	I-yang-ch'eng	CN	Hunan	28.569	112.347	1250
+Heshan	I-yang-hsien	CN	Hunan	28.569	112.347	1250
+Heshan	I-yang-shih	CN	Hunan	28.569	112.347	1250
+Heshan	I-yeng	CN	Hunan	28.569	112.347	1250
+Yichun	I-cchun	CN	Jiangxi	27.833	114.400	1046
+Yichun	I-ch'un	CN	Jiangxi	27.833	114.400	1046
+Yichun	I-ch'un-chen	CN	Jiangxi	27.833	114.400	1046
+Yichun	I-ch'un-hsien	CN	Jiangxi	27.833	114.400	1046
+Yishui	I-shui	CN	Shandong	35.785	118.628	1007
+Yishui	I-shui-hsien	CN	Shandong	35.785	118.628	1007
+Yibin	I-pin	CN	Sichuan	28.759	104.640	836
+Yibin	I-pin-hsien	CN	Sichuan	28.759	104.640	836
+Yibin	I-pin-shih	CN	Sichuan	28.759	104.640	836
+Amsterdam	I-Amsterdami	NL	North Holland	52.374	4.890	742
+Thessaloníki	I Protevoussa ton Prosfigon	GR	Central Macedonia	40.641	22.935	318
+Ghulja	I-li Ti-ch'u	CN	Xinjiang	43.915	81.322	269
+Qingzhou	I-tu	CN	Shandong	36.697	118.480	236
+Qingzhou	I-tu-hsien	CN	Shandong	36.697	118.480	236
+Yuzhno-Sakhalinsk	i'ujano-sakhalinaska	RU	Sakhalin Oblast	46.954	142.736	199
+Laizhou	I-hsien	CN	Shandong	37.181	119.942	188
+Zhenzhou	I-chang	CN	Jiangsu	32.280	119.170	176
+Zhenzhou	I-cheng	CN	Jiangsu	32.280	119.170	176
+Zhenzhou	I-cheng-hsien	CN	Jiangsu	32.280	119.170	176
+Zhenzhou	I-tcheng	CN	Jiangsu	32.280	119.170	176
+Yopal	i'upala	CO	Casanare Department	5.336	-72.394	168
+Yizhou	I-shan	CN	Guangxi	24.500	108.667	156
+Yizhou	I-shan-hsien	CN	Guangxi	24.500	108.667	156
+Yizhou	I-shan-hsien-ch'eng	CN	Guangxi	24.500	108.667	156
+Yichun	I-cchun	CN	Heilongjiang	47.721	128.875	156
+Yichun	I-chhun-chhi	CN	Heilongjiang	47.721	128.875	156
+Yichun	I-chung	CN	Heilongjiang	47.721	128.875	156
+Yima	I-ma	CN	Henan	34.738	111.884	148
+Ban I Chang	I-Chang	TH	Ratchaburi	13.711	99.896	120
+Yilan	I-lan	TW	Taiwan	24.757	121.753	94
+Yilan	I-lan-hsien	TW	Taiwan	24.757	121.753	94
+Yilan	I-lan-shih	TW	Taiwan	24.757	121.753	94
+Longquan	I-men	CN	Yunnan	24.672	102.161	92
+Longquan	I-men-hsien	CN	Yunnan	24.672	102.161	92
+Baixi	I-pin	CN	Sichuan	28.700	104.549	88
+Baixi	I-pin-hsien	CN	Sichuan	28.700	104.549	88
+Atlantis	I-Atlantis	ZA	Western Cape	-33.567	18.483	83
+Nanma	I-yuan	CN	Shandong	36.185	118.155	74
+Yilan	I-lan	CN	Heilongjiang	46.322	129.561	71
+Yilan	I-lan-chen	CN	Heilongjiang	46.322	129.561	71
+Yilan	I-lan-hsien	CN	Heilongjiang	46.322	129.561	71
+Jiehu	I-nan	CN	Shandong	35.543	118.455	69
+I‘zāz		SY	Aleppo	36.587	37.047	66
+Fenggang	I-huang	CN	Jiangxi	27.546	116.215	65
+Fenggang	I-huang-hsien	CN	Jiangxi	27.546	116.215	65
+Fenggang	I-huang-hsien-ch'eng	CN	Jiangxi	27.546	116.215	65
+Yicheng	I-ch'eng	CN	Hubei	31.705	112.256	61
+Yicheng	I-ch'eng-hsien	CN	Hubei	31.705	112.256	61
+Yigou	I-kou	CN	Henan	35.811	114.317	59
+Yigou	I-kou-chen	CN	Henan	35.811	114.317	59
+Yigou	I-kou-i	CN	Henan	35.811	114.317	59
+Fenyi	I-chieh-ch'iao	CN	Jiangxi	27.811	114.668	58
+União da Vitória	i'uniya'u da bhitoriya	BR	Paraná	-26.230	-51.086	58
+I-n-Tillit		ML	Gao	15.546	-0.461	22
+I‘billīn		IL	Northern District	32.822	35.193	14
+I-n-Gall		NE	Agadez	16.788	6.934	11
+I kaupunginosa		FI	Southwest Finland	60.452	22.283	8
+I-n-Ouagar		NE	Tahoua Region	14.926	5.976	4
+I. L. Caragiale		RO	Dâmbovița County	44.910	25.703	4
+I. C. Brătianu		RO	Tulcea County	45.406	28.054	1
+I Liyang		MP	Saipan	15.193	145.717	1
+I filipponi		IT	Tuscany	43.865	11.559	1

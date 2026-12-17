@@ -1,0 +1,179 @@
+Shanghai	Xangai	CN	Shanghai	31.222	121.458	24874
+Hangzhou	Xanchjou	CN	Zhejiang	30.294	120.161	11936
+Hangzhou	Xangzhou	CN	Zhejiang	30.294	120.161	11936
+Harbin	Xarbin	CN	Heilongjiang	45.750	126.650	10010
+Jakarta	Xacarta	ID	Jakarta	-6.215	106.845	8540
+Ahmedabad	xah mda bad	IN	Gujarat	23.026	72.587	6358
+Abidjan	xabi can	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Alexandria	xa lek san de riy	EG	Alexandria	31.202	29.916	5264
+Ankara	xangkara	TR	Ankara	39.920	32.854	3517
+Abuja	xabu ca	NG	FCT	9.058	7.495	2690
+Mogadishu	Xamar	SO	Banaadir	2.037	45.344	2587
+Aleppo	Xalab	SY	Aleppo	36.201	37.161	2098
+Aleppo	xa lep po	SY	Aleppo	36.201	37.161	2098
+Almaty	xal mati	KZ	Almaty	43.252	76.912	1977
+Khartoum	Xartum	SD	Khartoum	15.552	32.532	1975
+Khartoum	Xartʻum	SD	Khartoum	15.552	32.532	1975
+Accra	xak kra	GH	Greater Accra	5.556	-0.197	1963
+Adana	xa da na	TR	Adana	36.986	35.325	1817
+Abu Dhabi	xa bud abi	AE	Abu Dhabi	24.451	54.397	1807
+Sharjah	Xarja	AE	Sharjah	25.334	55.412	1800
+Sharjah	Xarjah	AE	Sharjah	25.334	55.412	1800
+Asunción	xa sun si xxng	PY	Asuncion	-25.286	-57.647	1482
+Kharkiv	Xarkov	UA	Kharkiv	49.982	36.255	1421
+Kharkiv	Xarkʻov	UA	Kharkiv	49.982	36.255	1421
+Antananarivo	xan ta nana ri wo	MG	Analamanga	-18.914	47.536	1350
+Amman	xam man	JO	Amman	31.955	35.945	1276
+Dammam	xad dam mam	SA	Eastern Province	26.434	50.103	1253
+Arequipa	xareki pa	PE	Arequipa	-16.399	-71.537	1196
+Ashgabat	xa chka bat	TM	Ashgabat	37.950	58.383	1030
+Amsterdam	xamstexrdam	NL	North Holland	52.374	4.890	742
+Aguascalientes	xa k was ka leiyn tes	MX	Aguascalientes	21.883	-102.284	722
+Ta’if	xat t xxif	SA	Mecca Region	21.270	40.416	689
+Aracaju	xa ra ka cu	BR	Sergipe	-10.911	-37.072	665
+Acapulco de Juárez	xa ka pul ko	MX	Guerrero	16.849	-99.909	659
+Khabarovsk	Xabarovsk	RU	Khabarovsk	48.462	135.097	618
+Khabarovsk	xabarovisiki	RU	Khabarovsk	48.462	135.097	618
+Atlanta	xætlænta	US	Georgia	33.749	-84.388	511
+Vũng Tàu	Xa Vung Tau	VN	Ho Chi Minh City (HCMC)	10.346	107.084	465
+Elazığ	Xarberd	TR	Elazığ	38.674	39.223	443
+Xalapa de Enríquez		MX	Veracruz	19.531	-96.916	425
+Xalapa de Enríquez	Xalapa-Enriquez	MX	Veracruz	19.531	-96.916	425
+Antofagasta	xan to faka s ta	CL	Antofagasta	-23.651	-70.398	401
+Arlington	xar ling tan	US	Texas	32.736	-97.108	388
+Alicante	xa li kan te	ES	Valencia	38.345	-0.481	349
+Asahikawa	xa sa hi kawa	JP	Hokkaido	43.771	142.365	334
+Akashi	xa ka chi	JP	Hyōgo	34.655	135.007	304
+Chapecó	Xapeco	BR	Santa Catarina	-27.096	-52.618	283
+Aachen	xa khein	DE	North Rhine-Westphalia	50.777	6.083	265
+Xuân Lộc	Xa Xuan Loc	VN	Dong Nai	10.933	107.233	253
+A Coruña	xa ko ruya	ES	Galicia	43.371	-8.396	250
+Phan Thiết	Xa Phan Thiet	VN	Lam Dong	10.929	108.102	229
+Upper West Side	xap pexr west sid	US	New York	40.787	-73.975	227
+Atsugi	xa sungi	JP	Kanagawa	35.443	139.369	224
+El Jadida	xælcha di da	MA	Casablanca-Settat	33.257	-8.509	213
+Alcalá de Henares	xal ka lade xe na res	ES	Madrid	40.482	-3.360	194
+Anjō	xan co	JP	Aichi	34.958	137.081	189
+Khānaqīn	Xaneqin	IQ	Diyala	34.348	45.391	175
+Anderlecht	xandexr lekht	BE	Brussels Capital	50.836	4.315	161
+Xai-Xai		MZ	Gaza Province	-25.052	33.644	154
+Xai-Xai	Xay-Xay	MZ	Gaza Province	-25.052	33.644	154
+Andong	xan dng	KR	Gyeongsangbuk-do	36.568	128.730	153
+Amiens	xa meiyng	FR	Hauts-de-France	49.900	2.300	143
+Shahrisabz	Xahrisabz	UZ	Qashqadaryo	39.058	66.834	143
+Asaka	xa sa ka	JP	Saitama	35.805	139.602	141
+Apeldoorn	xa phel dorn	NL	Gelderland	52.210	5.969	137
+Khasavyurt	Xasavyurt	RU	Dagestan	43.249	46.586	127
+Hua Hin	xaphex hawhin	TH	Prachuap Khiri Khan	12.571	99.959	126
+Akishima	xaki chi ma	JP	Tokyo	35.721	139.380	114
+Jaén	Xaen - Jaen	ES	Andalusia	37.769	-3.790	113
+Jaén	Xaén	ES	Andalusia	37.769	-3.790	113
+Khanty-Mansiysk	Xanti-Mansi	RU	Khanty-Mansia	61.002	69.027	101
+Khanty-Mansiysk	Xanti-Mansiysk	RU	Khanty-Mansia	61.002	69.027	101
+Asan	xa san	KR	Chungcheongnam-do	36.784	127.004	98
+Avignon	xa wiyng	FR	Provence-Alpes-Côte d'Azur	43.948	4.809	90
+Ar Rass	xa ras	SA	Al-Qassim Region	25.869	43.497	82
+Mbabane	xam ba bane	SZ	Hhohho Region	-26.317	31.133	76
+Assen	xas sein	NL	Drenthe	52.997	6.562	69
+Adrar	xa drar	DZ	Adrar	27.874	-0.294	68
+Xaçmaz		AZ	Xaçmaz	41.464	48.806	68
+Xaçmaz	Xachmaz	AZ	Xaçmaz	41.464	48.806	68
+Xaçmaz	Xacʻmas	AZ	Xaçmaz	41.464	48.806	68
+Asahi	xa sa hi	JP	Chiba	35.717	140.650	65
+West Bloomfield Township	Xa West Bloomfield	US	Michigan	42.569	-83.384	65
+Asakusa	xa sa ku sa	JP	Tokyo	35.717	139.796	62
+Bensalem	Xa Bensalem	US	Pennsylvania	40.105	-74.951	60
+Arcadia	xa kha deiy	US	California	34.140	-118.035	58
+Trảng Bom	Xa Trang Bom	VN	Dong Nai	10.954	107.006	58
+Xam Nua		LA	Houaphan	20.416	104.045	57
+Xam Nua	Xam Neua	LA	Houaphan	20.416	104.045	57
+Anapa	xa na pa	RU	Krasnodar Krai	44.895	37.316	54
+Albi	xa lbi	FR	Occitanie	43.930	2.148	52
+Xanxerê		BR	Santa Catarina	-26.877	-52.404	52
+Xanxerê	Xanere	BR	Santa Catarina	-26.877	-52.404	52
+Xánthi		GR	East Macedonia and Thrace	41.135	24.888	48
+Xalisco		MX	Nayarit	21.445	-104.900	36
+Xã Long Hải		VN	Ho Chi Minh City (HCMC)	10.387	107.239	35
+Xangongo		AO	Cunene	-16.744	14.975	35
+Xaxim		BR	Santa Catarina	-26.962	-52.535	32
+Xàtiva		ES	Valencia	38.990	-0.519	29
+Xanten		DE	North Rhine-Westphalia	51.659	6.453	22
+Xambabazar		CN	Xinjiang	36.886	81.510	20
+Xapuri		BR	Acre	-10.652	-68.504	18
+Xangri-lá		BR	Rio Grande do Sul	-29.801	-50.044	16
+Xalatlaco		MX	México	19.184	-99.414	15
+Xambioá		BR	Tocantins	-6.411	-48.536	12
+Xaloztoc		MX	Tlaxcala	19.408	-98.046	10
+Xã Bình Giả		VN	Ho Chi Minh City (HCMC)	10.650	107.267	10
+Xaltepec		MX	Puebla	18.882	-97.608	9
+Xaltianguis		MX	Guerrero	17.099	-99.713	7
+Xambrê		BR	Paraná	-23.736	-53.490	6
+Xã An Ngãi		VN	Ho Chi Minh City (HCMC)	10.483	107.233	6
+Xalacapan de Lucke		MX	Puebla	19.904	-97.590	4
+Xarrë		AL	Vlorë County	39.728	20.054	4
+Xalpatláhuac		MX	Guerrero	17.471	-98.606	4
+Xaltepuxtla		MX	Puebla	20.175	-97.972	4
+Xagħra		MT	Ix-Xagħra	36.050	14.264	4
+Xalpatláhuac		MX	Guerrero	17.021	-99.330	4
+Xavantina		BR	Santa Catarina	-27.069	-52.342	4
+Xanthia		ZA	Limpopo	-24.834	31.149	4
+Xamït Erğalïyev awılı		KZ	Atyrau Oblisi	47.353	51.201	3
+Xaltepec		MX	Puebla	20.165	-98.001	3
+Xalitzintla		MX	Puebla	19.082	-98.516	2
+Xalatzala		MX	Guerrero	17.473	-98.573	2
+Xarardheere		SO	Mudug	4.654	47.858	2
+Xaya		MX	Yucatán	20.296	-89.187	2
+Xaibe		BZ	Corozal District	18.387	-88.434	2
+Xaagá		MX	Oaxaca	16.904	-96.328	1
+Xanabá		MX	Yucatán	20.836	-89.014	1
+Xalitla		MX	Guerrero	17.999	-99.542	1
+Xalatlaco		MX	Veracruz	19.050	-97.041	1
+Xalticpac		MX	Puebla	19.843	-97.596	1
+Xayacatlán de Bravo		MX	Puebla	18.237	-97.975	1
+Xacaxomulco		MX	Puebla	19.189	-97.147	1
+Xalpitzáhuac		MX	Guerrero	17.426	-98.878	1
+Xaltepec		MX	Veracruz	19.600	-96.933	1
+Xaltepec		MX	Veracruz	19.380	-97.356	1
+Xala		MX	México	19.763	-98.648	1
+Xaltianquisco		MX	Tlaxcala	19.370	-98.082	1
+Xalcuatla		MX	Hidalgo	21.184	-98.763	1
+Xaltipan		MX	Puebla	20.088	-97.531	1
+Xaltipan (Sección Décima)		MX	Puebla	19.761	-97.339	1
+Xaltocan		MX	Tlaxcala	19.424	-98.210	1
+Xanton-Chassenon		FR	Pays de la Loire	46.453	-0.697	1
+Xaltipanapa		MX	Puebla	19.567	-97.498	1
+Xaltipa		MX	San Luis Potosí	21.248	-98.859	1
+Xalcuahuta		MX	Puebla	20.088	-97.512	1
+Xambao (Colonia Revolución)		MX	Oaxaca	16.966	-95.993	1
+Xalpantzingo		MX	Puebla	20.025	-97.471	1
+Xaltitla		MX	Tlaxcala	19.423	-97.774	1
+Xalacahuantla		MX	Hidalgo	20.786	-98.493	1
+Xaltatempa de Lucas		MX	Puebla	19.878	-97.846	1
+Xaltepec		MX	Veracruz	18.522	-97.049	1
+Xaxajatic		MX	Chiapas	17.150	-92.157	1
+Xagmakajor		CN	Tibet	31.494	82.332	0
+Xagqu		CN	Tibet	31.808	92.826	0
+Xalxikay		CN	Xinjiang	47.523	86.216	0
+Xamavera		AO	Cuando Province	-17.905	20.440	0
+Xambioá		BR	Pará	-6.411	-48.531	0
+Xamqu		CN	Tibet	31.485	93.788	0
+Xamtay		LA	Houaphan	19.945	104.517	0
+Xandel		AO	Malanje	-9.386	17.194	0
+Xangda		CN	Qinghai	32.206	96.478	0
+Xar Holoi		CN	Inner Mongolia	42.560	120.754	0
+Xarag		CN	Qinghai	36.400	98.183	0
+Xarlung		CN	Tibet	29.900	93.300	0
+Xarma		CN	Tibet	30.798	92.681	0
+Xarsingma		CN	Tibet	27.494	88.953	0
+Xassengue		AO	Lunda Sul	-10.459	18.533	0
+Xaysetha		LA	Attapu	14.814	106.934	0
+Xazgat		CN	Xinjiang	46.343	86.235	0
+Xá Muteba		AO	Luanda Norte	-9.523	17.808	0
+Xã Hoài Đức		VN	Lam Dong	11.745	108.147	0
+Xã Hoài Đức	Xa Hoai GJuc	VN	Lam Dong	11.745	108.147	0
+Xã Phúc Thọ		VN	Lam Dong	11.807	108.129	0
+Xã Tân Hà		VN	Lam Dong	11.735	108.202	0
+Xã Tân Thanh		VN	Lam Dong	11.752	108.070	0
+Xã Tân Văn		VN	Lam Dong	11.775	108.225	0
+Xã Đạ K'Nàng		VN	Lam Dong	11.894	108.135	0
+Xã Đạ K'Nàng	Xa GJa K'Nang	VN	Lam Dong	11.894	108.135	0

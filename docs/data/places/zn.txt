@@ -1,0 +1,34 @@
+Chengdu	zngdw	CN	Sichuan	30.667	104.067	20938
+Chennai	znʼy	IN	Tamil Nadu	13.088	80.278	4681
+Xining	znng	CN	Qinghai	36.626	101.757	2468
+Changwon	zngwwn	KR	Gyeongsangnam-do	35.228	128.681	1026
+Zanzibar	zngbar	TZ	Zanzibar Urban/West	-6.164	39.198	710
+Zanzibar	znjbar	TZ	Zanzibar Urban/West	-6.164	39.198	710
+Zanzibar	znzybr syty	TZ	Zanzibar Urban/West	-6.164	39.198	710
+Zanjan	znjan	IR	Zanjan	36.676	48.496	357
+Zinder	zndr	NE	Zinder Region	13.807	8.988	319
+Częstochowa	znstwhwbh	PL	Silesia	50.796	19.124	248
+Geneva	Znev	CH	Geneva	46.202	6.146	202
+Geneva	znbh	CH	Geneva	46.202	6.146	202
+Zenica	znyka	BA	Federation of B&H	44.202	17.904	164
+Zenica	znytsa	BA	Federation of B&H	44.202	17.904	164
+Zenica	znyzh	BA	Federation of B&H	44.202	17.904	164
+Çanakkale	znqlh	TR	Canakkale	40.156	26.413	144
+Zonguldak	zngwldagh	TR	Zonguldak Province	41.451	31.793	102
+Zgierz	Znkies	PL	Łódź Voivodeship	51.856	19.406	58
+Znojmo		CZ	South Moravian	48.855	16.049	35
+Znamensk		RU	Astrakhan Oblast	48.584	45.734	32
+Znamyanka		UA	Kirovohrad	48.721	32.658	22
+Żnin		PL	Kujawsko-Pomorskie	52.850	17.720	14
+Znamenskoye		RU	Omsk Oblast	57.127	73.826	13
+Znamenka		RU	Oryol oblast	52.898	35.977	12
+Znamenskoye		RU	Chechnya	43.677	45.128	10
+Znamenka		RU	Tambov Oblast	52.418	41.432	9
+Znamyanka Druha		UA	Kirovohrad	48.712	32.597	5
+Znamensk		RU	Kaliningrad Oblast	54.614	21.227	5
+Znamyanka		UA	Odesa	47.017	30.295	4
+Znamenskoye		RU	Oryol oblast	53.276	35.684	2
+Znob Novhorodske		UA	Sumy	52.263	33.602	2
+Znyats’ovo		UA	Zakarpattia	48.484	22.515	2
+Znamenka		BY	Brest	51.882	23.655	1
+Znaur		GE		42.194	43.774	1

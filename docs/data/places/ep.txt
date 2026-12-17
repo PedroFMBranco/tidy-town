@@ -1,0 +1,128 @@
+Ufa	Ephu	RU	Bashkortostan Republic	54.743	55.968	1121
+Ḩamāh	Epiphaneia	SY	Hama	35.132	36.758	461
+Ḩamāh	Epiphania	SY	Hama	35.132	36.758	461
+Epworth		ZW	Harare	-17.890	31.148	206
+Durrës	Epidamnos	AL	Durrës County	41.324	19.455	196
+Hebron	epiron	PS	West Bank	31.529	35.094	160
+Mpumalanga	Epumalanga	ZA	KwaZulu-Natal	-29.813	30.636	140
+Apeldoorn	epeladorna	NL	Gelderland	52.210	5.969	137
+Epe		NG	Lagos	6.584	3.983	85
+Epe	Epeh	NG	Lagos	6.584	3.983	85
+Prešov	Eperies	SK	Prešov Region	48.999	21.235	83
+Prešov	Eperjes	SK	Prešov Region	48.999	21.235	83
+Appleton	Epplton	US	Wisconsin	44.262	-88.415	74
+Apple Valley	Epl Vali	US	California	34.501	-117.186	72
+Apple Valley	eppala bhyali	US	California	34.501	-117.186	72
+Apple Valley	Epl Vali	US	Minnesota	44.732	-93.218	51
+Apple Valley	Epl-Velli	US	Minnesota	44.732	-93.218	51
+Épinay-sur-Seine		FR	Île-de-France	48.953	2.315	46
+Épinal		FR	Grand Est	48.183	6.453	40
+Epping		AU	Victoria	-37.650	145.033	33
+Epe		NL	Gelderland	52.347	5.983	33
+Epsom		GB	England	51.331	-0.270	31
+Épernay		FR	Grand Est	49.040	3.959	27
+Eppendorf		DE	Hamburg	53.592	9.988	25
+Epping		AU	New South Wales	-33.773	151.082	23
+Eppingen		DE	Baden-Wurttemberg	49.136	8.912	21
+Epsom		NZ	Auckland	-36.887	174.771	20
+Epitaciolândia		BR	Acre	-11.029	-68.741	19
+Eppelborn		DE	Saarland	49.400	6.967	18
+Eppan		IT	Trentino-Alto Adige	46.459	11.257	15
+Eppelheim		DE	Baden-Wurttemberg	49.402	8.636	14
+Ephrata		US	Pennsylvania	40.180	-76.179	14
+Eppstein		DE	Hesse	50.143	8.392	13
+Épinay-sous-Sénart		FR	Île-de-France	48.690	2.512	13
+Epping		GB	England	51.698	0.111	11
+Epanomí		GR	Central Macedonia	40.426	22.928	10
+Épinay-sur-Orge		FR	Île-de-France	48.673	2.311	10
+Ephrata		US	Washington	47.318	-119.554	8
+Epalinges		CH	Vaud	46.549	6.668	8
+Epuni		NZ	Wellington Region	-41.203	174.930	7
+Ephraim		US	Utah	39.360	-111.586	7
+Épône		FR	Île-de-France	48.955	1.822	7
+Eppertshausen		DE	Hesse	49.951	8.854	6
+Épernon		FR	Centre-Val de Loire	48.610	1.672	5
+Eppendorf		DE	Saxony	50.800	13.233	5
+Eppegem		BE	Flanders	50.962	4.455	5
+Epsom		US	New Hampshire	43.223	-71.332	5
+Epworth		GB	England	53.526	-0.824	4
+Epsom		AU	Victoria	-36.717	144.317	4
+Épila		ES	Aragon	41.600	-1.280	4
+Épagny		FR	Auvergne-Rhône-Alpes	45.936	6.083	4
+Epfendorf		DE	Baden-Wurttemberg	48.250	8.600	4
+Epéna		CG	Likouala	1.353	17.453	3
+Epazoyucan		MX	Hidalgo	20.018	-98.636	3
+Epigmenio González		MX	Querétaro	20.551	-100.165	3
+Épouville		FR	Normandy	49.563	0.224	3
+Éperlecques		FR	Hauts-de-France	50.806	2.152	3
+Epuru Bit - I - B		IN	Andhra Pradesh	14.269	80.058	3
+Épinac		FR	Bourgogne-Franche-Comté	46.983	4.517	3
+Epfenbach		DE	Baden-Wurttemberg	49.339	8.908	3
+Eppeville		FR	Hauts-de-France	49.741	3.051	2
+Epfig		FR	Grand Est	48.359	7.464	2
+Episkopí		GR	Central Macedonia	40.687	22.136	2
+Epworth		US	Iowa	42.445	-90.932	2
+Épron		FR	Normandy	49.222	-0.371	2
+Eppishausen		DE	Bavaria	48.167	10.517	2
+Épinois		BE	Wallonia	50.406	4.207	2
+Epureni		RO	Vaslui County	46.708	28.038	2
+Epping		US	New Hampshire	43.033	-71.074	2
+Eppenbrunn		DE	Rheinland-Pfalz	49.117	7.567	2
+Épervans		FR	Bourgogne-Franche-Comté	46.752	4.899	1
+Epse		NL	Gelderland	52.225	6.200	1
+Epilä		FI	Pirkanmaa	61.508	23.668	1
+Epilä	Epilae	FI	Pirkanmaa	61.508	23.668	1
+Eplemlan		CI	Comoé District	5.298	-3.265	1
+Epitálio		GR	West Greece	37.627	21.495	1
+Eppelsheim		DE	Rheinland-Pfalz	49.706	8.165	1
+Épaignes		FR	Normandy	49.279	0.440	1
+Epitacio Huerta		MX	Michoacán	20.135	-100.293	1
+Épinouze		FR	Auvergne-Rhône-Alpes	45.310	4.929	1
+Epiniac		FR	Brittany	48.510	-1.698	1
+Épehy		FR	Hauts-de-France	50.000	3.133	1
+Épieds-en-Beauce		FR	Centre-Val de Loire	47.951	1.617	1
+Epiénou		CI	Comoé District	5.388	-3.171	1
+Epureni		RO	Vaslui County	46.247	27.911	1
+Episcopia		IT	Basilicate	40.075	16.098	1
+Ependes		CH	Fribourg	46.754	7.146	1
+Epalchén		MX	Chiapas	16.891	-92.696	1
+Episkopí		GR	Crete	35.257	25.238	1
+Eppenschlag		DE	Bavaria	48.889	13.300	1
+Epilänharju		FI	Pirkanmaa	61.511	23.661	1
+Epilänharju	Epilaenharju	FI	Pirkanmaa	61.511	23.661	1
+Epps		US	Louisiana	32.604	-91.478	1
+Epenwöhrden		DE	Schleswig-Holstein	54.110	9.053	1
+Epenwöhrden	Epenwoehrden	DE	Schleswig-Holstein	54.110	9.053	1
+Épreville		FR	Normandy	49.706	0.366	1
+Épargnes		FR	New Aquitaine	45.542	-0.803	1
+Époisses		FR	Bourgogne-Franche-Comté	47.507	4.174	1
+Épannes		FR	New Aquitaine	46.230	-0.584	1
+Epen		NL	Limburg	50.776	5.911	1
+Epeche Chico (Penche Chico)		MX	Jalisco	19.939	-103.020	1
+Eppenrod		DE	Rheinland-Pfalz	50.405	7.930	1
+Eptámyloi		GR	Central Macedonia	41.101	23.591	1
+Épineau-les-Voves		FR	Bourgogne-Franche-Comté	47.951	3.482	1
+Epinianá		GR	Central Greece	39.142	21.614	1
+Épiais-Rhus		FR	Île-de-France	49.122	2.062	1
+Episkopí		GR	Central Macedonia	40.591	22.365	1
+Épretot		FR	Normandy	49.539	0.317	1
+Eppalock		AU	Victoria	-36.852	144.461	1
+Épineuil		FR	Bourgogne-Franche-Comté	47.872	3.979	1
+Épierre		FR	Auvergne-Rhône-Alpes	45.453	6.295	1
+Episkopí		GR	Crete	35.328	24.335	1
+Épagne-Épagnette		FR	Hauts-de-France	50.072	1.873	1
+Épieds		FR	Pays de la Loire	47.143	-0.046	1
+Épinay-sur-Odon		FR	Normandy	49.076	-0.621	1
+Epapa		MX	Veracruz	19.907	-97.279	1
+Épercieux-Saint-Paul		FR	Auvergne-Rhône-Alpes	45.790	4.210	1
+Épuisay		FR	Centre-Val de Loire	47.901	0.931	1
+Épaux-Bézu		FR	Hauts-de-France	49.108	3.348	1
+Épisy		FR	Île-de-France	48.334	2.786	1
+Episkopeió		CY	Nicosia	35.043	33.246	1
+Epononkro		CI	Comoé District	7.218	-3.359	1
+Epping		FR	Grand Est	49.112	7.317	1
+Épinoy		FR	Hauts-de-France	50.483	2.945	1
+Eppenstein		AT	Styria	47.128	14.738	0
+Eppenberg		DE	Rheinland-Pfalz	50.250	7.067	0
+Eping		CN	Hubei	32.198	109.672	0
+Eputobi		ID	East Nusa Tenggara	-8.409	122.832	0

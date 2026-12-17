@@ -1,0 +1,378 @@
+Durban	ITheku	ZA	KwaZulu-Natal	-29.858	31.029	3338
+Itabashi		JP	Tokyo	35.749	139.715	584
+Itabashi	Itabashi-ku	JP	Tokyo	35.749	139.715	584
+Itabashi	Itabashicho	JP	Tokyo	35.749	139.715	584
+Itabashi	Itabashimachi	JP	Tokyo	35.749	139.715	584
+Itabashi	itabashiku	JP	Tokyo	35.749	139.715	584
+Ichinomiya	Itinomija	JP	Aichi	35.300	136.800	380
+Ichinomiya	Itinomiya	JP	Aichi	35.300	136.800	380
+Ichinomiya	Itinomiya-chhi	JP	Aichi	35.300	136.800	380
+Itaquaquecetuba		BR	São Paulo	-23.486	-46.348	369
+Itaquaquecetuba	Itakakeketuba	BR	São Paulo	-23.486	-46.348	369
+Itaquaquecetuba	Itaquaquicetuba	BR	São Paulo	-23.486	-46.348	369
+Itajaí		BR	Santa Catarina	-26.908	-48.662	295
+Itajaí	Itajahi	BR	Santa Catarina	-26.908	-48.662	295
+Itajaí	Itajahy	BR	Santa Catarina	-26.908	-48.662	295
+Itajaí	Itazhai	BR	Santa Catarina	-26.908	-48.662	295
+Itajaí	itaja'i	BR	Santa Catarina	-26.908	-48.662	295
+Ichihara	Itihara-chhi	JP	Chiba	35.517	140.083	284
+Ichihara	Itikhara	JP	Chiba	35.517	140.083	284
+Itagüí		CO	Antioquia	6.185	-75.599	282
+Itagüí	Itagoui	CO	Antioquia	6.185	-75.599	282
+Itagüí	Itaguei	CO	Antioquia	6.185	-75.599	282
+Itapevi		BR	São Paulo	-23.549	-46.934	241
+Itapevi	Itapevy	BR	São Paulo	-23.549	-46.934	241
+Itaboraí		BR	Rio de Janeiro	-22.744	-42.859	240
+Itaboraí	Itaborahy	BR	Rio de Janeiro	-22.744	-42.859	240
+Itaboraí	itabora'i	BR	Rio de Janeiro	-22.744	-42.859	240
+Itaquera		BR	São Paulo	-23.532	-46.444	211
+Itaquera	Itakera	BR	São Paulo	-23.532	-46.444	211
+Itaim Paulista		BR	São Paulo	-23.503	-46.386	205
+Cachoeiro de Itapemirim	Itapemirim	BR	Espírito Santo	-20.849	-41.113	198
+Itami		JP	Hyōgo	34.784	135.401	198
+Itami	Itami-chhi	JP	Hyōgo	34.784	135.401	198
+Itami	Itan	JP	Hyōgo	34.784	135.401	198
+Itami	itami si	JP	Hyōgo	34.784	135.401	198
+Itabuna		BR	Bahia	-14.786	-39.280	196
+Itu		BR	São Paulo	-23.264	-47.299	175
+Itu	itou	BR	São Paulo	-23.264	-47.299	175
+Izumo	Itsumo	JP	Shimane	35.367	132.767	173
+East Helsinki	Itae-Helsinki	FI	Uusimaa	60.210	25.083	171
+East Helsinki	Itja-Khelsinki	FI	Uusimaa	60.210	25.083	171
+East Helsinki	Itä-Helsinki	FI	Uusimaa	60.210	25.083	171
+Ituzaingó		AR	Corrientes	-27.585	-56.687	168
+Ituzaingó	Itusaingo	AR	Corrientes	-27.585	-56.687	168
+Ituzaingó	itouzaingu	AR	Corrientes	-27.585	-56.687	168
+Ituzaingó	ituja'ingo	AR	Corrientes	-27.585	-56.687	168
+Itapetininga		BR	São Paulo	-23.592	-48.053	164
+Itapetininga	Itapetinga	BR	São Paulo	-23.592	-48.053	164
+Itapecerica da Serra		BR	São Paulo	-23.717	-46.849	163
+Itapecerica da Serra	Itapeserika-da-Serra	BR	São Paulo	-23.717	-46.849	163
+Itapipoca		BR	Ceará	-3.494	-39.579	139
+Itapipoca	Itapipoka	BR	Ceará	-3.494	-39.579	139
+Itaituba		BR	Pará	-4.276	-55.984	135
+Itaituba	Itajtuba	BR	Pará	-4.276	-55.984	135
+Itaguaí		BR	Rio de Janeiro	-22.852	-43.775	124
+Itaguaí	Itaquahy	BR	Rio de Janeiro	-22.852	-43.775	124
+Itaguaí	itaguraa'i	BR	Rio de Janeiro	-22.852	-43.775	124
+Itatiba		BR	São Paulo	-23.006	-46.839	123
+Itabira		BR	Minas Gerais	-19.619	-43.227	118
+Itabira	Itabira de Mato Dentro	BR	Minas Gerais	-19.619	-43.227	118
+Itabira	Itabira de Matto Dentro	BR	Minas Gerais	-19.619	-43.227	118
+Ichinoseki	Itinoseki	JP	Iwate	38.917	141.133	114
+Ichinoseki	Itinoseki-chhi	JP	Iwate	38.917	141.133	114
+Ichinoseki	Itschinoseki	JP	Iwate	38.917	141.133	114
+Itacoatiara		BR	Amazonas	-3.143	-58.444	114
+Itacoatiara	Itakoatiara	BR	Amazonas	-3.143	-58.444	114
+Itumbiara		BR	Goiás	-18.419	-49.215	113
+Itumbiara	itsunbiara	BR	Goiás	-18.419	-49.215	113
+Itumbiara	itumabiraara	BR	Goiás	-18.419	-49.215	113
+Itanhaém		BR	São Paulo	-24.183	-46.789	112
+Itanhaém	Itan'jaehn	BR	São Paulo	-24.183	-46.789	112
+Itanhaém	Itanhaen	BR	São Paulo	-24.183	-46.789	112
+Itanhaém	itanahayema	BR	São Paulo	-24.183	-46.789	112
+Itaperuna		BR	Rio de Janeiro	-21.205	-41.888	107
+Ituiutaba		BR	Minas Gerais	-18.974	-49.462	107
+Ituiutaba	Itijutaba	BR	Minas Gerais	-18.974	-49.462	107
+Ituiutaba	Ituyutaba	BR	Minas Gerais	-18.974	-49.462	107
+Ituiutaba	itu'i'utaba	BR	Minas Gerais	-18.974	-49.462	107
+Itabaiana		BR	Sergipe	-10.685	-37.425	103
+Itaim Bibi		BR	São Paulo	-23.586	-46.682	101
+Itārsi		IN	Madhya Pradesh	22.615	77.762	101
+Itoshima		JP	Fukuoka	33.542	130.184	99
+Itaúna		BR	Minas Gerais	-20.075	-44.576	98
+Itaúna	ita'una	BR	Minas Gerais	-20.075	-44.576	98
+Itajubá		BR	Minas Gerais	-22.426	-45.453	93
+Itajubá	Itazhuba	BR	Minas Gerais	-22.426	-45.453	93
+Tübingen	ITuebingen	DE	Baden-Wurttemberg	48.523	9.052	92
+Tübingen	ITübingen	DE	Baden-Wurttemberg	48.523	9.052	92
+Itapeva		BR	São Paulo	-23.982	-48.876	90
+Trenton	itrentan	US	New Jersey	40.217	-74.743	90
+Ītāy al Bārūd		EG	Beheira	30.887	30.667	78
+Ītāy al Bārūd	Itai el-Barud	EG	Beheira	30.887	30.667	78
+Ītāy al Bārūd	Ityai el-Barud	EG	Beheira	30.887	30.667	78
+Ītāy al Bārūd	Ityay al Barud	EG	Beheira	30.887	30.667	78
+Itapetinga		BR	Bahia	-15.249	-40.248	77
+Itapetinga	Itatinga	BR	Bahia	-15.249	-40.248	77
+Itapema		BR	Santa Catarina	-27.090	-48.611	76
+Iţsā		EG	Faiyum	29.238	30.789	74
+Itapira		BR	São Paulo	-22.436	-46.822	72
+Rio do Sul	Itajahy do Sul	BR	Santa Catarina	-27.214	-49.643	72
+Itō		JP	Shizuoka	34.967	139.083	69
+Itō	Itas	JP	Shizuoka	34.967	139.083	69
+Itō	Ito-chhi	JP	Shizuoka	34.967	139.083	69
+Itō	ito si	JP	Shizuoka	34.967	139.083	69
+Itapecuru Mirim		BR	Maranhão	-3.393	-44.359	69
+Itapecuru Mirim	Itapicuru	BR	Maranhão	-3.393	-44.359	69
+Itapecuru Mirim	Itapicuru-Mirim	BR	Maranhão	-3.393	-44.359	69
+Itapoã		BR	Federal District	-15.749	-47.769	65
+Itauguá		PY	Central Department	-25.393	-57.354	65
+Itauguá	Itaugva	PY	Central Department	-25.393	-57.354	65
+Tongaat	ITongaat	ZA	KwaZulu-Natal	-29.574	31.116	65
+Itaberaba		BR	Bahia	-12.527	-40.307	65
+Itamaraju		BR	Bahia	-17.039	-39.531	64
+Itoman		JP	Okinawa	26.126	127.669	61
+Itogon		PH	Cordillera	16.364	120.677	60
+Itanagar		IN	Arunachal Pradesh	27.087	93.610	59
+Itanagar	itanagara	IN	Arunachal Pradesh	27.087	93.610	59
+Itanagar	itanagaram	IN	Arunachal Pradesh	27.087	93.610	59
+Itanagar	itanagaru	IN	Arunachal Pradesh	27.087	93.610	59
+Itanagar	ittanakar	IN	Arunachal Pradesh	27.087	93.610	59
+Itabirito		BR	Minas Gerais	-20.253	-43.801	53
+Itupiranga		BR	Pará	-5.135	-49.327	53
+Itapagé		BR	Ceará	-3.687	-39.586	53
+Itapagé	Itapaje	BR	Ceará	-3.687	-39.586	53
+Īṭahari̇̄		NP	Koshi	26.664	87.274	48
+Itararé		BR	São Paulo	-24.113	-49.332	44
+Itaberaí		BR	Goiás	-16.020	-49.810	44
+Itarema		BR	Ceará	-2.920	-39.915	42
+Iten		KE	Elegeyo-Marakwet	0.670	35.508	42
+Itoigawa		JP	Niigata	37.033	137.850	41
+Itabaianinha		BR	Sergipe	-11.274	-37.790	41
+Itápolis		BR	São Paulo	-21.596	-48.813	39
+Itaitinga		BR	Ceará	-3.969	-38.528	38
+Iturama		BR	Minas Gerais	-19.728	-50.196	38
+Ituverava		BR	São Paulo	-20.339	-47.781	38
+Itambé		BR	Pernambuco	-7.410	-35.113	37
+Itu		NG	Akwa Ibom State	5.201	7.984	36
+Itaqui		BR	Rio Grande do Sul	-29.125	-56.553	36
+Itapemirim		BR	Espírito Santo	-21.011	-40.834	35
+Itaporanga d'Ajuda		BR	Sergipe	-10.998	-37.311	34
+Itaíba		BR	Pernambuco	-8.947	-37.423	34
+Itiúba		BR	Bahia	-10.692	-39.854	34
+Itzehoe		DE	Schleswig-Holstein	53.921	9.515	33
+Itamarandiba		BR	Minas Gerais	-17.857	-42.859	33
+Itatiaia		BR	Rio de Janeiro	-22.496	-44.563	33
+Itapicuru		BR	Bahia	-11.317	-38.233	32
+Itampolo		MG	Atsimo-Andrefana	-24.683	43.950	32
+Īteya		ET	Oromiya	8.133	39.233	31
+Ithaca		US	New York	42.441	-76.497	31
+Itapissuma		BR	Pernambuco	-7.776	-34.892	30
+Itaperuçu		BR	Paraná	-25.220	-49.348	29
+Ituberá		BR	Bahia	-13.735	-39.148	29
+Itacaré		BR	Bahia	-14.279	-38.996	29
+Itabela		BR	Bahia	-16.575	-39.553	28
+Itako		JP	Ibaraki	35.933	140.550	28
+Itapuranga		BR	Goiás	-15.562	-49.949	26
+Ituporanga		BR	Santa Catarina	-27.414	-49.602	25
+Itogawa		JP	Wakayama	34.026	135.253	25
+Itaí		BR	São Paulo	-23.418	-49.091	25
+Itsukaichi		JP	Tokyo	35.725	139.218	25
+Iturrama		ES	Navarre	42.808	-1.658	25
+Itaporanga		BR	Paraíba	-7.304	-38.150	25
+Itabaiana		BR	Paraíba	-7.329	-35.333	24
+Itaporã		BR	Mato Grosso do Sul	-22.079	-54.789	24
+Itigi		TZ	Singida	-5.700	34.483	24
+Itsoseng		ZA	North West	-26.082	25.881	24
+Ituango		CO	Antioquia	7.171	-75.764	24
+Itaocara		BR	Rio de Janeiro	-21.669	-42.076	24
+Itapaci		BR	Goiás	-14.951	-49.549	23
+Itambé		BR	Bahia	-15.245	-40.624	23
+Itinga do Maranhão		BR	Maranhão	-4.450	-47.526	23
+Itezhi-Tezhi		ZM	Southern Province	-15.737	26.042	22
+Itaiópolis		BR	Santa Catarina	-26.336	-49.906	22
+Itapoá		BR	Santa Catarina	-26.117	-48.616	21
+Itapecerica		BR	Minas Gerais	-20.473	-45.126	21
+Itambacuri		BR	Minas Gerais	-18.031	-41.685	21
+Itupeva		BR	São Paulo	-23.153	-47.058	21
+Itapiúna		BR	Ceará	-4.564	-38.922	21
+Itatira		BR	Ceará	-4.529	-39.622	20
+Itajuípe		BR	Bahia	-14.678	-39.375	20
+Itororó		BR	Bahia	-15.117	-40.070	20
+Itarantim		BR	Bahia	-15.660	-40.066	20
+Itaparica		BR	Bahia	-12.888	-38.679	20
+Itaquiraí		BR	Mato Grosso do Sul	-23.474	-54.185	19
+Itaobim		BR	Minas Gerais	-16.562	-41.503	19
+Itatinga		BR	São Paulo	-23.102	-48.616	19
+Itapororoca		BR	Paraíba	-6.830	-35.247	19
+Itá		PY	Central Department	-25.501	-57.367	18
+Itaberá		BR	São Paulo	-23.862	-49.137	18
+Ituaçu		BR	Bahia	-13.813	-41.297	18
+Itanhém		BR	Bahia	-17.166	-40.330	18
+Itacarambi		BR	Minas Gerais	-15.102	-44.092	17
+Itaquitinga		BR	Pernambuco	-7.668	-35.102	17
+Itajobi		BR	São Paulo	-21.318	-49.054	17
+Itapiranga		BR	Santa Catarina	-27.169	-53.712	17
+Ít Ong		VN	Sơn La Province	21.517	104.027	16
+Itirapina		BR	São Paulo	-22.253	-47.823	16
+Itaeté		BR	Bahia	-12.986	-40.972	16
+Itariri		BR	São Paulo	-24.289	-47.174	16
+Itanhandu		BR	Minas Gerais	-22.296	-44.935	15
+Itamonte		BR	Minas Gerais	-22.284	-44.870	15
+Itatim		BR	Bahia	-12.712	-39.698	15
+Italva		BR	Rio de Janeiro	-21.421	-41.691	15
+Itagibá		BR	Bahia	-14.284	-39.843	14
+Itaú de Minas		BR	Minas Gerais	-20.739	-46.752	14
+Itaporanga		BR	São Paulo	-23.708	-49.490	14
+Itakura		JP	Gunma	36.223	139.610	14
+Itaguara		BR	Minas Gerais	-20.392	-44.487	14
+Itapetim		BR	Pernambuco	-7.378	-37.190	14
+Itinga		BR	Minas Gerais	-16.613	-41.765	14
+Itapagipe		BR	Minas Gerais	-19.909	-49.381	14
+Itapuí		BR	São Paulo	-22.233	-48.719	14
+Itaguaçu		BR	Espírito Santo	-19.802	-40.856	14
+Itumba		TZ	Songwe	-9.400	33.183	13
+Itayanagi		JP	Aomori	40.695	140.455	13
+Itatiaiuçu		BR	Minas Gerais	-20.197	-44.421	13
+Itapeva		BR	Minas Gerais	-22.768	-46.221	13
+Itiruçu		BR	Bahia	-13.532	-40.150	13
+Itiquira		BR	Mato Grosso	-17.209	-54.150	13
+Itapejara d’Oeste		BR	Paraná	-25.966	-52.816	12
+Itaguaçu da Bahia		BR	Bahia	-11.013	-42.399	12
+Itagi		BR	Bahia	-14.163	-40.006	12
+Itacorubi		BR	Santa Catarina	-27.583	-48.495	12
+Itainópolis		BR	Piauí	-7.447	-41.478	12
+Ittigen		CH	Bern	46.974	7.483	12
+Itaipulândia		BR	Paraná	-25.137	-54.302	11
+Itanhomi		BR	Minas Gerais	-19.172	-41.865	11
+Itaueira		BR	Piauí	-7.603	-43.026	11
+Itamogi		BR	Minas Gerais	-21.078	-47.048	11
+Itarana		BR	Espírito Santo	-19.874	-40.875	11
+Itatuba		BR	Paraíba	-7.375	-35.628	10
+Itaipé		BR	Minas Gerais	-17.402	-41.669	10
+Itabirinha		BR	Minas Gerais	-18.566	-41.233	10
+Itāmāti		IN	Odisha	20.138	85.152	10
+Itapitanga		BR	Bahia	-14.423	-39.565	10
+Itapiranga		BR	Amazonas	-2.749	-58.022	9
+Itapebi		BR	Bahia	-15.969	-39.533	9
+Itasca		US	Illinois	41.975	-88.007	9
+Ittiri		IT	Sardinia	40.592	8.570	9
+Itapuã do Oeste		BR	Rondônia	-9.186	-63.185	9
+Itapé		BR	Bahia	-14.898	-39.421	9
+Itri		IT	Lazio	41.290	13.530	8
+Itaquara		BR	Bahia	-13.451	-39.941	8
+Itobi		BR	São Paulo	-21.737	-46.975	8
+Itapirapuã		BR	Goiás	-15.823	-50.613	8
+Itatí		AR	Corrientes	-27.269	-58.242	8
+Itamarati		BR	Amazonas	-6.425	-68.253	8
+Itauçu		BR	Goiás	-16.201	-49.608	8
+Itaiçaba		BR	Ceará	-4.674	-37.822	8
+Itajá		BR	Rio Grande do Norte	-5.644	-36.871	7
+Itá		BR	Santa Catarina	-27.278	-52.327	7
+Itamari		BR	Bahia	-13.778	-39.684	7
+Itacajá		BR	Tocantins	-8.392	-47.768	7
+Itekeng		ZA	North West	-26.359	25.907	7
+Itaunja		IN	Uttar Pradesh	27.083	80.897	7
+Itumirim		BR	Minas Gerais	-21.317	-44.871	7
+Itzer		MA	Beni Mellal-Khenifra	32.878	-5.051	6
+Itagimirim		BR	Bahia	-16.088	-39.616	6
+Itambé		BR	Paraná	-23.661	-51.990	6
+Itarumã		BR	Goiás	-18.769	-51.348	6
+Itueta		BR	Minas Gerais	-19.396	-41.226	6
+Itéa		GR	Central Greece	38.432	22.424	6
+Itaju do Colônia		BR	Bahia	-15.143	-39.724	6
+Ittre		BE	Wallonia	50.644	4.265	6
+Itanagra		BR	Bahia	-12.263	-38.042	6
+Itegem		BE	Flanders	51.103	4.729	6
+Itambaracá		BR	Paraná	-23.018	-50.406	6
+Itirapuã		BR	São Paulo	-20.641	-47.219	6
+Itteville		FR	Île-de-France	48.515	2.344	6
+Itaverava		BR	Minas Gerais	-20.678	-43.610	6
+Itaubal		BR	Amapá	0.712	-50.800	6
+Itaara		BR	Rio Grande do Sul	-29.610	-53.765	6
+Itaú		BR	Rio Grande do Norte	-5.840	-37.993	5
+Itaguatins		BR	Tocantins	-5.769	-47.483	5
+Itaúba		BR	Mato Grosso	-11.008	-55.242	5
+Itaguari		BR	Goiás	-15.919	-49.604	5
+Itaguaru		BR	Goiás	-15.758	-49.634	5
+Itterbeek		BE	Flanders	50.838	4.249	5
+Itabi		BR	Sergipe	-10.126	-37.103	5
+Itäkeskus		FI	Uusimaa	60.210	25.081	5
+Itäkeskus	Itaekeskus	FI	Uusimaa	60.210	25.081	5
+Itacuruba		BR	Pernambuco	-8.727	-38.683	4
+Itaguajé		BR	Paraná	-22.618	-51.966	4
+Iturbe		PY	Guairá	-26.055	-56.485	4
+Itajá		BR	Goiás	-19.067	-51.544	4
+Itapirapuã Paulista		BR	São Paulo	-24.574	-49.171	4
+Itacambira		BR	Minas Gerais	-17.065	-43.309	4
+Itatskiy		RU	Kuzbass	56.070	89.037	4
+Itutinga		BR	Minas Gerais	-21.298	-44.658	4
+Itá Ibaté		AR	Corrientes	-27.426	-57.338	4
+Itapura		BR	São Paulo	-20.646	-51.509	4
+Itacurubí del Rosario		PY	San Pedro Department	-24.535	-56.824	4
+Itamarati de Minas		BR	Minas Gerais	-21.417	-42.816	4
+Itahāri		IN	Bihar	26.072	86.674	4
+Itapiratins		BR	Tocantins	-8.384	-48.111	4
+Itäranta		FI	Southwest Finland	60.437	22.243	4
+Itäranta	Itaeranta	FI	Southwest Finland	60.437	22.243	4
+Itä-Pasila		FI	Uusimaa	60.199	24.940	4
+Itä-Pasila	Itae-Pasila	FI	Uusimaa	60.199	24.940	4
+Itaju		BR	São Paulo	-21.981	-48.805	4
+Itacurubí de la Cordillera		PY	Cordillera Department	-25.462	-56.853	4
+Itaúna do Sul		BR	Paraná	-22.731	-52.887	4
+Itaoca		BR	São Paulo	-24.640	-48.843	3
+Itä-Pakila		FI	Uusimaa	60.248	24.958	3
+Itä-Pakila	Itae-Pakila	FI	Uusimaa	60.248	24.958	3
+Itatiba do Sul		BR	Rio Grande do Sul	-27.385	-52.456	3
+Itbayat		PH	Cagayan Valley	20.787	121.842	3
+Itakyry		PY	Alto Paraná Department	-24.984	-55.149	3
+Itacurubi		BR	Rio Grande do Sul	-28.795	-55.235	3
+Iteuil		FR	New Aquitaine	46.488	0.311	3
+Itäharju		FI	Southwest Finland	60.452	22.309	3
+Itäharju	Itaeharju	FI	Southwest Finland	60.452	22.309	3
+Itum-Kali		RU	Chechnya	42.736	45.577	3
+Ithaca		US	Michigan	43.292	-84.608	3
+Itä-Hakkila		FI	Uusimaa	60.292	25.114	3
+Itä-Hakkila	Itae-Hakkila	FI	Uusimaa	60.292	25.114	3
+Itsandra		KM	Grande Comore	-11.676	43.265	3
+Itati		BR	Rio Grande do Sul	-29.490	-50.101	3
+Itaporã do Tocantins		BR	Tocantins	-8.571	-48.689	2
+Ittlingen		DE	Baden-Wurttemberg	49.191	8.931	2
+Itzig		LU	Luxembourg	49.588	6.171	2
+Itzstedt		DE	Schleswig-Holstein	53.808	10.158	2
+Itambé do Mato Dentro		BR	Minas Gerais	-19.414	-43.321	2
+Ittenheim		FR	Grand Est	48.605	7.594	2
+Itta Bena		US	Mississippi	33.495	-90.320	2
+Itapuca		BR	Rio Grande do Sul	-28.780	-52.172	2
+Itxassou		FR	New Aquitaine	43.330	-1.405	2
+Italy		US	Texas	32.184	-96.885	2
+Iturbide		MX	Nuevo León	24.726	-99.905	2
+Itháki		GR	Ionian Islands	38.364	20.718	2
+Itterbeck		DE	Lower Saxony	52.506	6.804	2
+Itingen		CH	Basel-Landschaft	47.467	7.785	2
+Itapé		PY	Guairá	-25.852	-56.614	2
+Itasca		US	Texas	32.160	-97.150	2
+Ity		CI	Montagnes	6.884	-8.119	2
+Itsandzéni		KM	Grande Comore	-11.473	43.384	1
+Itzoteno		MX	Puebla	19.417	-97.438	1
+Itéa		GR	Thessaly	39.457	22.166	1
+Itzamatitlán		MX	Morelos	18.909	-99.024	1
+Itamar		PS	West Bank	32.175	35.309	1
+Itter		AT	Tyrol	47.470	12.144	1
+Italó		AR	Cordoba	-34.792	-63.781	1
+Itancourt		FR	Hauts-de-France	49.807	3.344	1
+Ítrabo		ES	Andalusia	36.800	-3.639	1
+Ite		PE	Tacna	-17.861	-70.965	1
+Itzatlán		MX	Puebla	20.335	-97.985	1
+Itteren		NL	Limburg	50.898	5.703	1
+Itala Marina		IT	Sicily	38.037	15.453	1
+Ituzaingó		UY	San José Department	-34.420	-56.425	1
+Ituni		GY	Upper Demerara-Berbice	5.537	-58.256	1
+Itapúa Poty		PY	Itapúa	-26.630	-55.520	1
+Ittlenheim		FR	Grand Est	48.654	7.546	1
+Itsamia		KM	Mohéli	-12.364	43.868	1
+Ītk		IR	Sistan and Baluchestan	26.605	61.242	1
+Itéa		GR	West Macedonia	40.836	21.514	1
+Itbud		PH	Cagayan Valley	20.367	121.961	1
+Ittireddu		IT	Sardinia	40.544	8.901	1
+Itala		IT	Sicily	38.051	15.437	0
+Ituren		ES	Navarre	43.129	-1.707	0
+Iturmendi		ES	Navarre	42.890	-2.119	0
+Ituero de Azaba		ES	Castille and León	40.485	-6.693	0
+Itero de la Vega		ES	Castille and León	42.288	-4.257	0
+Ituero y Lama		ES	Castille and León	40.801	-4.379	0
+Itero del Castillo		ES	Castille and León	42.290	-4.244	0
+Ita-Ogbolu		NG	Ondo State	7.368	5.247	0
+Itaipava do Grajaú		BR	Maranhão	-5.143	-45.789	0
+Itanhangá		BR	Mato Grosso	-12.235	-56.646	0
+Itapoá		BR	Santa Catarina	-26.070	-48.617	0
+Itas		NG	Bauchi	11.857	9.964	0
+Iteng		ID	East Nusa Tenggara	-8.812	120.422	0
+Iteşti		RO	Bacău County	46.653	26.873	0
+Itigidi		NG	Cross River State	5.891	8.022	0
+Itingá do Pará		BR	Pará	-4.437	-47.539	0
+Itori		NG	Ogun State	6.931	3.221	0
+Itsasondo		ES	Basque Country	43.069	-2.165	0
+Ittipaq		CN	Xinjiang	44.424	84.901	0
+Itu		NG	Imo State	5.464	7.331	0
+Ituzaingó		AR	Buenos Aires	-34.660	-58.666	0

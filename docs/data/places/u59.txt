@@ -1,0 +1,333 @@
+Chengdu	天府	CN	Sichuan	30.667	104.067	20938
+Tianjin	天津	CN	Tianjin	39.142	117.177	13866
+Tianjin	天津市	CN	Tianjin	39.142	117.177	13866
+Dalian	大连	CN	Liaoning	38.912	121.602	7451
+Dalian	大连市	CN	Liaoning	38.912	121.602	7451
+Dalian	大連	CN	Liaoning	38.912	121.602	7451
+Dalian	大連市	CN	Liaoning	38.912	121.602	7451
+Taiyuan	太原	CN	Shanxi	37.869	112.560	5305
+Taiyuan	太原市	CN	Shanxi	37.869	112.560	5305
+Cape Town	好望角鎮	ZA	Western Cape	-33.926	18.423	4773
+Nairobi	奈洛比	KE	Nairobi County	-1.283	36.817	4397
+Datong	大同市	CN	Shanxi	40.094	113.291	3106
+Quezon City	奎松市	PH	National Capital Region	14.649	121.051	3084
+Toronto	多伦多	CA	Ontario	43.653	-79.384	2794
+Toronto	多倫多	CA	Ontario	43.653	-79.384	2794
+Osaka	大阪	JP	Osaka	34.694	135.501	2754
+Osaka	大阪市	JP	Osaka	34.694	135.501	2754
+Daegu	大邱广域市	KR	Daegu	35.871	128.601	2366
+Daegu	大邱広域市	KR	Daegu	35.871	128.601	2366
+Daegu	大邱廣域市	KR	Daegu	35.871	128.601	2366
+Havana	夏灣拿	CU	Havana	23.133	-82.383	2164
+Mbuji-Mayi	姆布吉马伊	CD	East Kasai	-6.136	23.590	2101
+Sharjah	夏尔迦	AE	Sharjah	25.334	55.412	1800
+Daqing	大庆	CN	Heilongjiang	46.583	125.000	1604
+Daqing	大庆市	CN	Heilongjiang	46.583	125.000	1604
+Daqing	大慶	CN	Heilongjiang	46.583	125.000	1604
+Daqing	大慶市	CN	Heilongjiang	46.583	125.000	1604
+Damascus	大馬士革	SY	Damascus Governorate	33.510	36.291	1569
+Damascus	大马士革	SY	Damascus Governorate	33.510	36.291	1569
+Quetta	奎達	PK	Balochistan	30.184	67.001	1566
+Onitsha	奧尼查	NG	Anambra	6.150	6.786	1553
+Auckland	奧克蘭都會區	NZ	Auckland	-36.849	174.763	1547
+Daejeon	大田广域市	KR	Daejeon	36.350	127.385	1441
+Daejeon	大田広域市	KR	Daejeon	36.350	127.385	1441
+Tabriz	大不里士	IR	East Azerbaijan	38.080	46.292	1425
+Port-au-Prince	太子港	HT	Ouest	18.543	-72.339	1235
+Tianshui	天水	CN	Gansu	34.580	105.742	1213
+Tianshui	天水市	CN	Gansu	34.580	105.742	1213
+Shymkent	奇姆肯特	KZ	Shymkent	42.310	69.600	1200
+Fengxiang	奉贤	CN	Shanghai	30.858	121.468	1141
+Fengxiang	奉贤区	CN	Shanghai	30.858	121.468	1141
+Mwanza	姆万扎	TZ	Mwanza	-2.517	32.900	1105
+Oslo	奥斯陆	NO	Oslo	59.913	10.746	1083
+Oslo	奧斯陸	NO	Oslo	59.913	10.746	1083
+Austin	奧斯汀	US	Texas	30.267	-97.743	974
+Chihuahua	奇瓦瓦市	MX	Chihuahua	28.635	-106.089	926
+Charlotte	夏洛特	US	North Carolina	35.227	-80.843	911
+Taicang	太仓	CN	Jiangsu	31.448	121.094	831
+Taicang	太仓市	CN	Jiangsu	31.448	121.094	831
+Dodoma	多多马	TZ	Dodoma	-6.172	35.739	765
+Ōta	大田区	JP	Tokyo	35.561	139.716	748
+Oklahoma City	奧克拉荷馬市	US	Oklahoma	35.468	-97.516	681
+Cheonan	天安市	KR	Chungcheongnam-do	36.806	127.152	659
+Tshikapa	奇卡帕	CD	Kasai	-6.416	20.800	635
+Chiclayo	奇克拉约	PE	Lambayeque	-6.770	-79.855	609
+Dortmund	多特蒙德	DE	North Rhine-Westphalia	51.515	7.466	588
+Orenburg	奥伦堡	RU	Orenburg Oblast	51.767	55.099	565
+Owerri	奧韋里	NG	Imo State	5.484	7.033	545
+Mbeya	姆貝亞	TZ	Mbeya	-8.900	33.450	542
+Himeji	姫路	JP	Hyōgo	34.817	134.700	530
+Himeji	姫路市	JP	Hyōgo	34.817	134.700	530
+Himeji	姬路市	JP	Hyōgo	34.817	134.700	530
+Penza	奔萨	RU	Penza Oblast	53.196	45.011	524
+Daxing’anling	大兴安岭	CN	Heilongjiang	52.334	124.712	520
+Omaha	奥马哈	US	Nebraska	41.256	-95.940	486
+Ōita	大分	JP	Oita	33.233	131.600	478
+Ōita	大分市	JP	Oita	33.233	131.600	478
+Mbandaka	姆班达卡	CD	Équateur	0.049	18.260	455
+Lishui	处州府	CN	Zhejiang	28.460	119.910	451
+Campina Grande	大坎皮納	BR	Paraíba	-7.231	-35.881	444
+Oakland	奥克兰	US	California	37.804	-122.271	419
+Oakland	奧克蘭	US	California	37.804	-122.271	419
+Dachang	大场	CN	Shanghai	31.309	121.415	372
+Praia Grande	大普拉亚	BR	São Paulo	-24.006	-46.403	367
+Nara-shi	奈良	JP	Nara	34.685	135.805	367
+Nara-shi	奈良市	JP	Nara	34.685	135.805	367
+Kollam	奎隆	IN	Kerala	8.881	76.585	367
+Olinda	奧林達	BR	Pernambuco	-8.009	-34.855	365
+Aurora	奥罗拉	US	Colorado	39.729	-104.832	359
+Tete	太特	MZ	Tete	-16.156	33.587	357
+Tarsus	大數	TR	Mersin	36.918	34.893	351
+Ōtsu	大津	JP	Shiga	35.000	135.867	345
+Ōtsu	大津市	JP	Shiga	35.000	135.867	345
+Qitaihe	太和	CN	Heilongjiang	45.768	130.995	345
+Qitaihe	太河村	CN	Heilongjiang	45.768	130.995	345
+Doha	多哈	QA	Baladiyat ad Dawhah	25.285	51.531	345
+Orlando	奥兰多	US	Florida	28.538	-81.379	335
+Ciudad Obregón	奧夫雷貢城	MX	Sonora	27.486	-109.941	329
+Chipata	奇帕塔	ZM	Eastern Province	-13.633	32.650	327
+Osh	奧什	KG	Osh Region	40.528	72.799	322
+Holguín	奧爾金	CU	Holguín Province	20.887	-76.263	319
+Coatzacoalcos	夸察夸爾科斯	MX	Veracruz	18.149	-94.445	311
+Changyi	奎聚	CN	Shandong	36.854	119.391	302
+Augsburg	奥格斯堡	DE	Bavaria	48.372	10.899	301
+Greater Noida	大諾伊達	IN	Uttar Pradesh	28.496	77.536	294
+Greater Noida	大诺伊达	IN	Uttar Pradesh	28.496	77.536	294
+Tin Shui Wai	天水囲	HK	Yuen Long	22.457	114.002	286
+Tin Shui Wai	天水围	HK	Yuen Long	22.457	114.002	286
+Tin Shui Wai	天水圍	HK	Yuen Long	22.457	114.002	286
+Århus	奥胡斯	DK	Central Jutland	56.157	10.211	285
+Ostrava	奥斯特拉瓦	CZ	Moravian-Silesian Region	49.835	18.282	281
+Tai Po	大埔	HK	Tai Po	22.450	114.169	274
+Tai Po	大埔墟	HK	Tai Po	22.450	114.169	274
+Dourados	多拉杜斯	BR	Mato Grosso do Sul	-22.221	-54.806	264
+Mzuzu	姆祖祖	MW	Northern Region	-11.466	34.021	250
+Montpellier	夢比利耶	FR	Occitanie	43.611	3.876	248
+Orsk	奧爾斯克	RU	Orenburg Oblast	51.232	58.488	247
+Yamato	大和	JP	Kanagawa	35.473	139.451	242
+Ciudad Ojeda	奧赫達城	VE	Zulia	10.202	-71.315	240
+Oldham	奧爾德姆	GB	England	53.541	-2.118	237
+Hortolândia	奥托兰迪亚	BR	São Paulo	-22.858	-47.220	237
+Dali	大理	CN	Yunnan	25.585	100.212	235
+Dali	大理市	CN	Yunnan	25.585	100.212	235
+Fendou	奋斗	CN	Heilongjiang	46.641	124.863	226
+Fendou	奋斗街道	CN	Heilongjiang	46.641	124.863	226
+Ōta	太田	JP	Gunma	36.300	139.367	224
+Ōta	太田市	JP	Gunma	36.300	139.367	224
+Paradise	天堂市	US	Nevada	36.097	-115.147	223
+Velikiy Novgorod	大诺夫哥罗德	RU	Novgorod Oblast	58.521	31.271	223
+Olongapo	奥隆阿波	PH	Central Luzon	14.829	120.283	221
+Oviedo	奥维耶多	ES	Asturias	43.360	-5.845	220
+Oberhausen	奥伯豪森	DE	North Rhine-Westphalia	51.478	6.862	219
+Taiping	太平	MY	Perak	4.850	100.733	218
+Oulu	奥卢	FI	North Ostrobothnia	65.012	25.468	216
+Oulu	奧盧	FI	North Ostrobothnia	65.012	25.468	216
+Oakville	奥克维尔	CA	Ontario	43.450	-79.683	214
+Bukit Mertajam	大山脚	MY	Penang	5.363	100.467	212
+Bukit Mertajam	大山腳	MY	Penang	5.363	100.467	212
+Daliang	大良	CN	Guangdong	22.841	113.250	210
+Daliang	大良街道	CN	Guangdong	22.841	113.250	210
+Oruro	奥鲁罗	BO	Oruro	-17.972	-67.093	209
+Ongole	奥恩戈莱	IN	Andhra Pradesh	15.504	80.045	208
+Ongole	奧恩戈萊	IN	Andhra Pradesh	15.504	80.045	208
+Oxnard	奥克斯纳德	US	California	34.197	-119.177	207
+Oxnard	奧克斯納德	US	California	34.197	-119.177	207
+Osmaniye	奧斯曼尼耶	TR	Osmaniye	37.074	36.248	203
+Naivasha	奈瓦沙	KE	Nakuru County	-0.714	36.433	198
+Grand Rapids	大急流城	US	Michigan	42.963	-85.668	195
+Ashaiman	奥巴西	GH	Greater Accra	5.700	-0.035	191
+Grand Prairie	大草原城	US	Texas	32.746	-96.998	188
+Le Havre	夏華	FR	Normandy	49.493	0.108	186
+Oradea	奥拉迪亚	RO	Bihor County	47.046	21.918	183
+Nijmegen	奈梅亨	NL	Gelderland	51.843	5.853	177
+Oshawa	奧沙華	CA	Ontario	43.900	-78.850	175
+Awka	奧卡	NG	Anambra	6.213	7.072	168
+Hollywood	好莱坞	US	California	34.098	-118.327	168
+Osnabrück	奥斯纳布吕克	DE	Lower Saxony	52.274	8.051	166
+Greater Sudbury	大薩德伯里	CA	Ontario	46.490	-80.990	166
+Hengshan	奋斗	CN	Heilongjiang	45.208	130.898	165
+Chirchiq	奇尔奇克	UZ	Tashkent Region	41.469	69.582	163
+Chirchiq	奇爾奇克	UZ	Tashkent Region	41.469	69.582	163
+Ōgaki	大垣	JP	Gifu	35.350	136.617	162
+Ōgaki	大垣市	JP	Gifu	35.350	136.617	162
+Chittoor	奇特托奥尔	IN	Andhra Pradesh	13.211	79.096	161
+Oldenburg	奥尔登堡	DE	Lower Saxony	53.140	8.215	159
+Bumba	奔巴	CD	Mongala	2.188	22.468	155
+Hollywood	好萊塢	US	Florida	26.011	-80.149	150
+Tama	多摩	JP	Tokyo	35.644	139.468	148
+Tama	多摩市	JP	Tokyo	35.644	139.468	148
+Yong’an	奉节县	CN	Chongqing	31.019	109.459	144
+Aalborg	奥尔堡	DK	North Denmark	57.048	9.919	143
+Xiayang	夏阳	CN	Shanghai	31.150	121.116	137
+Xiayang	夏阳街道	CN	Shanghai	31.150	121.116	137
+Odintsovo	奧金佐沃	RU	Moscow Oblast	55.670	37.277	137
+Olathe	奧拉西	US	Kansas	38.881	-94.819	134
+Ōmuta	大牟田	JP	Fukuoka	33.033	130.450	132
+Ōmuta	大牟田市	JP	Fukuoka	33.033	130.450	132
+Charlottenburg	夏洛滕堡	DE	State of Berlin	52.517	13.283	129
+Ōsaki	大崎	JP	Miyagi	38.589	140.973	129
+Ōsaki	大崎市	JP	Miyagi	38.589	140.973	129
+Opole	奥波莱	PL	Opole Voivodeship	50.671	17.926	128
+Dārjiling	大吉嶺	IN	West Bengal	27.033	88.267	124
+Orizaba	奧里薩巴	MX	Veracruz	18.852	-97.100	123
+Chico	奇科	US	California	39.728	-121.837	121
+Dolisie	多利西	CG	Niari	-4.198	12.667	121
+Toa Payoh New Town	大巴窑	SG		1.336	103.850	121
+Orekhovo-Zuyevo	奧列霍沃-祖耶沃	RU	Moscow Oblast	55.812	38.992	120
+Kwekwe	奎奎市	ZW	Midlands Province	-18.928	29.815	120
+Daitō	大東	JP	Osaka	34.714	135.620	119
+Orléans	奥尔良	FR	Centre-Val de Loire	47.902	1.904	116
+Orléans	奧爾良	FR	Centre-Val de Loire	47.902	1.904	116
+Dasha	大沙	CN	Guangdong	23.110	113.442	116
+Dasha	大沙街道	CN	Guangdong	23.110	113.442	116
+Tianfu	天福	CN	Shandong	37.264	122.052	115
+Tianfu	天福街道	CN	Shandong	37.264	122.052	115
+Qiaotou	大通回族土族自治县	CN	Qinghai	36.935	101.674	115
+Gorzów Wielkopolski	大波蘭地區戈茹夫	PL	Lubusz	52.734	15.225	115
+Ōshū	奥州	JP	Iwate	39.139	141.168	113
+Ōshū	奥州市	JP	Iwate	39.139	141.168	113
+Ōshū	奧州	JP	Iwate	39.139	141.168	113
+Ōshū	奧州市	JP	Iwate	39.139	141.168	113
+Dharashiv	奥斯马纳巴德	IN	Maharashtra	18.182	76.039	112
+Mbale	姆巴萊	UG	Eastern Region	1.082	34.175	111
+Taibai	太白	CN	Chongqing	30.825	108.358	108
+Taibai	太白街道	CN	Chongqing	30.825	108.358	108
+College Station	大學城	US	Texas	30.628	-96.334	108
+Tajimi	多治見	JP	Gifu	35.317	137.133	108
+Tajimi	多治見市	JP	Gifu	35.317	137.133	108
+Obninsk	奥布宁斯克	RU	Kaluga Oblast	55.110	36.612	107
+Daxing	大兴	CN	Beijing	39.740	116.327	105
+Ōnojō	大野城	JP	Fukuoka	33.536	130.479	102
+Ōnojō	大野城市	JP	Fukuoka	33.536	130.479	102
+Orsha	奥尔沙	BY	Vitebsk	54.514	30.404	102
+Queenstown Estate	女皇镇	SG		1.294	103.802	101
+Mbaké	姆巴凯	SN	Diourbel Region	14.790	-15.908	101
+Orihuela	奥里韦拉	ES	Valencia	38.085	-0.944	101
+Albany	奥尔巴尼	US	New York	42.653	-73.756	101
+Ocaña	奧卡尼亞	CO	Norte de Santander Department	8.238	-73.356	101
+Dschang	姜鎮	CM	West	5.444	10.053	100
+Dschang	姜镇	CM	West	5.444	10.053	100
+Olomouc	奧洛穆克	CZ	Olomouc Region	49.596	17.252	99
+Grand-Bassam	大巴薩姆	CI	Comoé District	5.212	-3.739	97
+Ōmura	大村	JP	Nagasaki	32.921	129.954	95
+Ōmura	大村市	JP	Nagasaki	32.921	129.954	95
+Orem	奥勒姆	US	Utah	40.297	-111.695	94
+Orem	奧勒姆	US	Utah	40.297	-111.695	94
+Daxi	大溪	TW	Taiwan	24.884	121.290	94
+Daxi	大溪區	TW	Taiwan	24.884	121.290	94
+Ōbu	大府	JP	Aichi	35.018	136.949	93
+Ōbu	大府市	JP	Aichi	35.018	136.949	93
+Daisen	大仙	JP	Akita	39.441	140.490	91
+Daisen	大仙市	JP	Akita	39.441	140.490	91
+Chinhoyi	奇諾伊	ZW	Mashonaland West	-17.367	30.200	91
+Duobao	多宝	CN	Hubei	30.670	112.690	90
+Duobao	多宝镇	CN	Hubei	30.670	112.690	90
+Olavarría	奧拉瓦里亞	AR	Buenos Aires	-36.894	-60.323	90
+Tagaytay	大雅臺	PH	Calabarzon	14.095	120.934	88
+San Ramón de la Nueva Orán	奧蘭	AR	Salta	-23.137	-64.324	87
+Jiangshan	姜山	CN	Shandong	36.678	120.529	87
+Chino	奇諾	US	California	34.012	-117.689	86
+Chino	奇诺	US	California	34.012	-117.689	86
+Ogden	奥格登	US	Utah	41.223	-111.974	85
+Chiguayante	奇瓜揚特	CL	Biobio	-36.926	-73.028	85
+Dien Bien Phu	奠邊府	VN	Điện Biên Province	21.386	103.023	85
+Dacheng	大成	CN	Hainan	19.509	109.393	85
+Dacheng	大成镇	CN	Hainan	19.509	109.393	85
+Dazhong	大中	CN	Jiangsu	33.200	120.458	84
+Dazhong	大中镇	CN	Jiangsu	33.200	120.458	84
+Yamatokōriyama	大和郡山	JP	Nara	34.607	135.770	83
+Amakusa	天草	JP	Kumamoto	32.459	130.193	83
+Amakusa	天草市役所	JP	Kumamoto	32.459	130.193	83
+Ochota	奥霍塔区	PL	Mazovia	52.221	20.985	83
+Ochota	奧喬塔	PL	Mazovia	52.221	20.985	83
+Mhow	姆霍沃兵站	IN	Madhya Pradesh	22.559	75.765	82
+Aulnay-sous-Bois	奧奈叢林	FR	Île-de-France	48.938	2.494	81
+Dashiqiao	大石桥	CN	Liaoning	40.637	122.503	80
+Dashiqiao	大石桥市	CN	Liaoning	40.637	122.503	80
+Dorsten	多斯滕	DE	North Rhine-Westphalia	51.662	6.965	80
+Qinggang	大字号	CN	Chongqing	29.468	106.236	79
+Ovalle	奧瓦列	CL	Coquimbo Region	-30.601	-71.199	77
+Auburn	奥本	US	Washington	47.307	-122.228	77
+Fenghua	奉化	CN	Zhejiang	29.656	121.406	77
+Fenghua	奉化市	CN	Zhejiang	29.656	121.406	77
+Oss	奥斯	NL	North Brabant	51.765	5.518	76
+Aira	姶良	JP	Kagoshima	31.774	130.592	76
+Doral	多拉	US	Florida	25.820	-80.355	76
+Chekhov	契訶夫	RU	Moscow Oblast	55.146	37.462	76
+Albany	奧爾巴尼	US	Georgia	31.579	-84.156	75
+Oudtshoorn	奧茨胡恩	ZA	Western Cape	-33.600	22.200	74
+Juegang	如东县	CN	Jiangsu	32.317	121.186	73
+Dazaifu	太宰府	JP	Fukuoka	33.513	130.524	73
+Dazaifu	太宰府市	JP	Fukuoka	33.513	130.524	73
+Ostrów Wielkopolski	大波蘭地區奧斯特魯夫	PL	Greater Poland	51.655	17.807	73
+Ōtawara	大田原	JP	Tochigi	36.867	140.033	72
+Ōtawara	大田原市	JP	Tochigi	36.867	140.033	72
+Tenri	天理	JP	Nara	34.583	135.833	71
+Tenri	天理市	JP	Nara	34.583	135.833	71
+Aubervilliers	奥贝维埃	FR	Île-de-France	48.917	2.383	71
+Auraiya	奥赖耶	IN	Uttar Pradesh	26.465	79.509	71
+Auraiya	奧賴耶	IN	Uttar Pradesh	26.465	79.509	71
+Grande Prairie	大草原城	CA	Alberta	55.167	-118.803	70
+Jiangyan	姜堰	CN	Jiangsu	32.506	120.143	70
+Jiangyan	姜堰市	CN	Jiangsu	32.506	120.143	70
+Jiangyan	姜堰镇	CN	Jiangsu	32.506	120.143	70
+Dobrich	多布里奇	BG	Dobrich	43.565	27.831	69
+Ōdate	大館	JP	Akita	40.272	140.558	69
+Ōdate	大館市	JP	Akita	40.272	140.558	69
+Ostend	奥斯滕德	BE	Flanders	51.216	2.927	69
+Dothan	多森	US	Alabama	31.223	-85.390	69
+Dolores Hidalgo	多洛雷斯-伊达尔戈	MX	Guanajuato	21.156	-100.933	67
+Duoba	多巴	CN	Qinghai	36.658	101.534	67
+Duoba	多巴镇	CN	Qinghai	36.658	101.534	67
+Taihe	太和	CN	Chongqing	30.099	106.049	67
+Taihe	太和镇	CN	Chongqing	30.099	106.049	67
+Taihe	太河坝	CN	Chongqing	30.099	106.049	67
+Tangxiang	大足县	CN	Chongqing	29.702	105.724	66
+Chivilcoy	奇維爾科伊	AR	Buenos Aires	-34.897	-60.019	66
+Tendō	天童	JP	Yamagata	38.354	140.370	65
+Cheyenne	夏延	US	Wyoming	41.140	-104.820	65
+Dormagen	多爾馬根	DE	North Rhine-Westphalia	51.097	6.832	64
+Ōjima	大島	JP	Tokyo	35.689	139.833	63
+Tagajō-shi	多賀城	JP	Miyagi	38.300	141.000	63
+Noisy-le-Grand	大诺瓦西	FR	Île-de-France	48.850	2.563	62
+Yamato-Takada	大和高田	JP	Nara	34.517	135.750	62
+Dashi	大石	CN	Chongqing	30.094	106.222	61
+Dashi	大石镇	CN	Chongqing	30.094	106.222	61
+Tianpeng	天彭	CN	Sichuan	30.987	103.939	61
+Grand Junction	大章克申	US	Colorado	39.064	-108.551	60
+Gushu	姑熟	CN	Anhui	31.561	118.481	60
+Dazeshan	大泽山	CN	Shandong	36.989	119.922	60
+Yamethin	央米丁	MM	Mandalay Region	20.432	96.139	60
+Great Falls	大瀑布城	US	Montana	47.500	-111.301	60
+Offenburg	奥芬堡	DE	Baden-Wurttemberg	48.474	7.945	59
+Taifu	太伏	CN	Sichuan	28.982	105.637	59
+Sayama	大阪狭山	JP	Osaka	34.517	135.563	58
+Ocala	奥卡拉	US	Florida	29.187	-82.140	58
+Grand Forks	大福克斯	US	North Dakota	47.925	-97.033	57
+Chicopee	奇科皮	US	Massachusetts	42.149	-72.608	57
+Oberá	奧韋拉	AR	Misiones	-27.487	-55.120	57
+Olympia	奧林匹亞	US	Washington	47.045	-122.902	56
+Aurora	奧羅拉	CA	Ontario	44.000	-79.466	55
+Euskirchen	奧伊斯基興	DE	North Rhine-Westphalia	50.661	6.787	55
+Opava	奥帕瓦	CZ	Moravian-Silesian Region	49.939	17.903	55
+Odienné	奧迭內	CI	Denguélé District	9.505	-7.564	55
+Domodedovo	多莫傑多沃	RU	Moscow Oblast	55.442	37.754	54
+Cathedral City	大教堂城	US	California	33.780	-116.465	54
+Ottapalam	奥特塔普帕拉姆	IN	Kerala	10.774	76.378	54
+Ottapalam	奧特塔普帕拉姆	IN	Kerala	10.774	76.378	54
+Ostrołęka	奧斯特羅文卡	PL	Mazovia	53.086	21.576	54
+Chystyakove	多列士	UA	Donetsk	48.039	38.597	53
+Oosterhout	奧斯特豪特	NL	North Brabant	51.645	4.860	53
+Ålesund	奥勒松	NO	Møre og Romsdal	62.472	6.155	53
+Daxing	大兴	CN	Yunnan	27.264	100.864	53
+Óbidos	奧比多斯	BR	Pará	-1.917	-55.518	52
+Dornbirn	多恩比恩	AT	Vorarlberg	47.414	9.742	52
+Sé	大堂区	MO		22.191	113.547	52
+Sé	大堂區	MO		22.191	113.547	52
+Albany	奥尔巴尼	US	Oregon	44.637	-123.106	52
+Ozar	奥扎尔	IN	Maharashtra	20.095	73.928	51
+Ozar	奧扎爾	IN	Maharashtra	20.095	73.928	51
+Coronel Oviedo	奥维多上校镇	PY	Caaguazú Department	-25.446	-56.439	51
+Ōi	大井	JP	Saitama	35.851	139.520	51
+Dunaújváros	多瑙新城	HU	Fejér	46.965	18.940	50

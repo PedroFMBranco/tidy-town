@@ -1,0 +1,9 @@
+Yinchuan	銀川	CN	Ningxia	38.468	106.273	2859
+Yinchuan	銀川市	CN	Ningxia	38.468	106.273	2859
+Tieling	鉄嶺市	CN	Liaoning	42.293	123.841	460
+Tongchuanshi	銅川	CN	Shaanxi	35.075	109.085	224
+Tongchuanshi	銅川市	CN	Shaanxi	35.075	109.085	224
+Suzuka	鈴鹿	JP	Mie	34.883	136.583	196
+Suzuka	鈴鹿市	JP	Mie	34.883	136.583	196
+Choshi	銚子	JP	Chiba	35.733	140.833	58
+Choshi	銚子市	JP	Chiba	35.733	140.833	58

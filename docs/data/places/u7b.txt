@@ -1,0 +1,22 @@
+Tbilisi	第比利斯	GE	Tbilisi	41.691	44.834	1331
+Vladivostok	符拉迪沃斯托克	RU	Primorye	43.106	131.874	605
+Tsukuba	筑波	JP	Ibaraki	36.083	140.117	242
+Tsukuba	筑波市	JP	Ibaraki	36.083	140.117	242
+Kamyanske	第聂伯罗捷尔任斯克	UA	Dnipropetrovsk	48.517	34.606	227
+Trieste	第里雅斯特	IT	Friuli Venezia Giulia	45.650	13.777	204
+Dijon	第戎	FR	Bourgogne-Franche-Comté	47.313	5.014	160
+Minoh	箕面	JP	Osaka	34.827	135.471	137
+Minoh	箕面市	JP	Osaka	34.827	135.471	137
+Pervouralsk	第一烏拉爾斯克	RU	Sverdlovsk Oblast	56.905	59.944	134
+Chikushino-shi	筑紫野	JP	Fukuoka	33.496	130.516	103
+Chikushino-shi	筑紫野市	JP	Fukuoka	33.496	130.516	103
+Chikusei	筑西	JP	Ibaraki	36.316	139.982	101
+Chikusei	筑西市	JP	Ibaraki	36.316	139.982	101
+Junlian	筠连	CN	Sichuan	28.171	104.512	81
+Kasama	笠間	JP	Ibaraki	36.383	140.267	74
+Kasama	笠間市	JP	Ibaraki	36.383	140.267	74
+Celle	策勒	DE	Lower Saxony	52.623	10.080	71
+Fuefuki	笛吹	JP	Yamanashi	35.635	138.639	69
+Tsévié	策維埃	TG	Maritime	6.426	1.213	56
+Tsévié	策维埃	TG	Maritime	6.426	1.213	56
+Kasaoka	笠岡	JP	Okayama	34.506	133.504	50

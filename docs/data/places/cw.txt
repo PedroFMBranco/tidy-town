@@ -1,0 +1,10 @@
+Chengdu	Cwngzduh	CN	Sichuan	30.667	104.067	20938
+Zhengzhou	Cwngcouh	CN	Henan	34.758	113.649	6651
+Köln	Cwlen	DE	North Rhine-Westphalia	50.933	6.950	1025
+Cwmbran		GB	Wales	51.654	-3.023	49
+Cwmafan		GB	Wales	51.617	-3.762	5
+Cwmtillery		GB	Wales	51.745	-3.132	5
+Cwmbach		GB	Wales	51.706	-3.409	4
+Cwm		GB	Wales	51.740	-3.180	3
+Cwmann		GB	Wales	52.103	-4.063	1
+Cwm		GB	Wales	53.283	-3.400	0

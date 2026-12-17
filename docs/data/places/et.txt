@@ -1,0 +1,181 @@
+Durban	EThekwini	ZA	KwaZulu-Natal	-29.858	31.029	3338
+Edmonton	etmantan	CA	Alberta	53.550	-113.469	1011
+Athens	etens	GR	Attica	37.984	23.728	664
+Edinburgh	Etinpurk	GB	Scotland	55.952	-3.196	515
+Edinburgh	etinparo	GB	Scotland	55.952	-3.196	515
+Atlanta	etalanta	US	Georgia	33.749	-84.388	511
+Atlanta	etlanta	US	Georgia	33.749	-84.388	511
+Etobicoke		CA	Ontario	43.644	-79.570	365
+Etobicoke	Etobikoke	CA	Ontario	43.644	-79.570	365
+Etāwah		IN	Uttar Pradesh	26.776	79.021	257
+Edirne	Etirne	TR	Edirne	41.677	26.556	180
+Saint-Étienne	Étienne	FR	Auvergne-Rhône-Alpes	45.434	4.390	176
+Etwatwa		ZA	Gauteng	-26.125	28.455	152
+Etwatwa	Etuatua	ZA	Gauteng	-26.125	28.455	152
+Etah		IN	Uttar Pradesh	27.559	78.657	131
+Etah	eta jilla	IN	Uttar Pradesh	27.559	78.657	131
+Etah	etaha	IN	Uttar Pradesh	27.559	78.657	131
+Athens	ethensaklarka ka'unti	US	Georgia	33.961	-83.378	127
+Edison	etican	US	New Jersey	40.519	-74.412	103
+Ettadhamen		TN	Ariana Governorate	36.832	10.110	84
+Auraiya	Etawah	IN	Uttar Pradesh	26.465	79.509	71
+Atascocita	Etaskosita	US	Texas	29.999	-95.177	66
+Lake Elsinore	Etengvo	US	California	33.668	-117.327	62
+Lake Elsinore	Etengvo Wumona	US	California	33.668	-117.327	62
+Eilat	Etzion Geber	IL	Southern District	29.558	34.948	56
+At Tall	Ett Tell	SY	Rif-dimashq	33.610	36.311	56
+Etāwa		IN	Madhya Pradesh	24.184	78.203	55
+Etāwa	Etawah	IN	Madhya Pradesh	24.184	78.203	55
+Etterbeek		BE	Brussels Capital	50.833	4.388	48
+Eṭ Ṭaiyiba		IL	Central District	32.266	35.009	47
+Etten-Leur		NL	North Brabant	51.571	4.637	44
+Ettumānūr		IN	Kerala	9.669	76.559	40
+Ettlingen		DE	Baden-Wurttemberg	48.941	8.408	39
+Etlik		TR	Ankara	39.982	32.825	32
+Eṭ Ṭīra		IL	Central District	32.234	34.950	28
+Ettumanoor		IN	Kerala	9.670	76.570	27
+Etajima		JP	Hiroshima	34.239	132.480	25
+Étampes		FR	Île-de-France	48.435	2.162	23
+Etmadpur		IN	Uttar Pradesh	27.235	78.198	23
+Etu-Töölö		FI	Uusimaa	60.173	24.925	15
+Etu-Töölö	Etu-Toeoeloe	FI	Uusimaa	60.173	24.925	15
+Eten		PE	Lambayeque	-6.908	-79.864	14
+Etzatlán		MX	Jalisco	20.767	-104.079	14
+Ettaiyapuram		IN	Tamil Nadu	9.144	77.991	13
+Etelä-Haaga		FI	Uusimaa	60.213	24.895	13
+Etelä-Haaga	Etelae-Haaga	FI	Uusimaa	60.213	24.895	13
+Etrek		TM	Balkan	37.662	54.764	13
+Etikoppāka		IN	Andhra Pradesh	17.500	82.733	12
+Ettenheim		DE	Baden-Wurttemberg	48.257	7.812	12
+Etobicoke West Mall		CA	Ontario	43.646	-79.570	12
+Étaples		FR	Hauts-de-France	50.522	1.633	11
+Etiler		TR	Istanbul	41.084	29.036	11
+Etoumbi		CG	Cuvette	0.029	14.906	11
+Etropole		BG	Sofia	42.833	23.996	11
+Ettāpur		IN	Tamil Nadu	11.662	78.476	11
+Etinan		NG	Akwa Ibom State	4.843	7.853	10
+Ete		NG	Enugu State	7.090	7.453	10
+Etchojoa		MX	Sonora	26.911	-109.625	10
+Ettimadai		IN	Tamil Nadu	10.891	76.909	9
+Etelä-Hervanta		FI	Pirkanmaa	61.444	23.857	9
+Etelä-Hervanta	Etelae-Hervanta	FI	Pirkanmaa	61.444	23.857	9
+Etchūjima		JP	Tokyo	35.667	139.794	7
+Etowah		US	North Carolina	35.318	-82.594	7
+Ettrick		US	Virginia	37.240	-77.430	7
+Étréchy		FR	Île-de-France	48.495	2.195	6
+Ettelbruck		LU	Diekirch	49.847	6.104	6
+Étalle		BE	Wallonia	49.674	5.600	5
+Ettingen		CH	Basel-Landschaft	47.482	7.547	5
+Ettalong Beach		AU	New South Wales	-33.511	151.330	5
+Étoile-sur-Rhône		FR	Auvergne-Rhône-Alpes	44.839	4.891	4
+Ettalong		AU	New South Wales	-33.513	151.338	4
+Etroukro		CI	Lacs District	7.259	-3.764	4
+Eton		VU	Shefa	-17.750	168.550	4
+Etruria		AR	Cordoba	-32.939	-63.247	4
+Étrépagny		FR	Normandy	49.306	1.611	4
+Étain		FR	Grand Est	49.213	5.640	4
+Etyek		HU	Fejér	47.448	18.753	4
+Etowah		US	Tennessee	35.323	-84.525	4
+Étupes		FR	Bourgogne-Franche-Comté	47.505	6.871	3
+Etna		US	Pennsylvania	40.504	-79.949	3
+Ettringen		DE	Bavaria	48.100	10.650	3
+Etoka		RU	Stavropol Kray	43.913	43.037	3
+Eton		GB	England	51.488	-0.609	3
+Ettringen		DE	Rheinland-Pfalz	50.350	7.217	3
+Étiolles		FR	Île-de-France	48.632	2.482	3
+Étables-sur-Mer		FR	Brittany	48.633	-2.833	3
+Etwall		GB	England	52.884	-1.600	3
+Étival-Clairefontaine		FR	Grand Est	48.365	6.861	2
+Étrelles		FR	Brittany	48.061	-1.194	2
+Etuéboué		CI	Comoé District	5.211	-3.215	2
+Étel		FR	Brittany	47.658	-3.201	2
+Étival-lès-le-Mans		FR	Pays de la Loire	47.957	0.088	2
+Eton Wick		GB	England	51.497	-0.634	2
+Étaules		FR	New Aquitaine	45.732	-1.099	2
+Étang-sur-Arroux		FR	Bourgogne-Franche-Comté	46.866	4.190	2
+Etikhove		BE	Flanders	50.812	3.625	2
+Éthe		BE	Wallonia	49.580	5.582	2
+Ettiswil		CH	Lucerne	47.150	8.018	2
+Etelä-Kyttälä		FI	Pirkanmaa	61.497	23.769	2
+Etelä-Kyttälä	Etelae-Kyttaelae	FI	Pirkanmaa	61.497	23.769	2
+Etzenricht		DE	Bavaria	49.633	12.100	2
+Étretat		FR	Normandy	49.707	0.205	2
+Étreux		FR	Hauts-de-France	49.983	3.650	2
+Étrembières		FR	Auvergne-Rhône-Alpes	46.179	6.227	2
+Etzelwang		DE	Bavaria	49.528	11.586	2
+Ethete		US	Wyoming	43.025	-108.773	2
+Étauliers		FR	New Aquitaine	45.224	-0.574	2
+Etten		NL	Gelderland	51.917	6.336	1
+Etulia		MD	Gagauzia	45.539	28.442	1
+Ethelton		AU	South Australia	-34.849	138.491	1
+Ettienkro		CI	Lacs District	6.867	-4.421	1
+Étampes-sur-Marne		FR	Hauts-de-France	49.035	3.419	1
+Etzbach		DE	Rheinland-Pfalz	50.778	7.688	1
+Etne		NO	Vestland	59.665	5.937	1
+Étriché		FR	Pays de la Loire	47.651	-0.444	1
+Etúcuaro		MX	Michoacán	19.892	-102.131	1
+Etna		US	Ohio	39.957	-82.682	1
+Etzling		FR	Grand Est	49.179	6.959	1
+Etaux		FR	Auvergne-Rhône-Alpes	46.068	6.295	1
+Ettelgem		BE	Flanders	51.180	3.029	1
+Etchoropo		MX	Sonora	26.770	-109.683	1
+Etúcuaro		MX	Michoacán	19.419	-101.215	1
+Etsdorf am Kamp		AT	Lower Austria	48.445	15.741	1
+Éterville		FR	Normandy	49.144	-0.425	1
+Etna		US	Maine	44.821	-69.111	1
+Étreillers		FR	Hauts-de-France	49.831	3.160	1
+Ettington		GB	England	52.138	-1.607	1
+Étalans		FR	Bourgogne-Franche-Comté	47.151	6.273	1
+Étainhus		FR	Normandy	49.566	0.313	1
+Étagnac		FR	New Aquitaine	45.895	0.779	1
+Étréaupont		FR	Hauts-de-France	49.904	3.913	1
+Eton		US	Georgia	34.825	-84.763	1
+Étrépilly		FR	Île-de-France	49.035	2.931	1
+Ettenstatt		DE	Bavaria	49.078	11.055	1
+Etgersleben		DE	Saxony-Anhalt	51.979	11.413	1
+Ettal		DE	Bavaria	47.567	11.100	1
+Etxalar		ES	Navarre	43.234	-1.637	1
+Étrechet		FR	Centre-Val de Loire	46.779	1.784	1
+Étouy		FR	Hauts-de-France	49.419	2.363	1
+Etting		FR	Grand Est	49.031	7.178	1
+Etilékro		CI	Lacs District	6.612	-3.812	1
+Etna Creek		AU	Queensland	-23.217	150.467	1
+Étouvans		FR	Bourgogne-Franche-Comté	47.465	6.720	1
+Ettendorf		FR	Grand Est	48.813	7.582	1
+Étigny		FR	Bourgogne-Franche-Comté	48.140	3.292	1
+Etchohuaquila		MX	Sonora	27.319	-109.757	1
+Étais-la-Sauvin		FR	Bourgogne-Franche-Comté	47.503	3.345	1
+Etna		US	California	41.457	-122.895	1
+Étercy		FR	Auvergne-Rhône-Alpes	45.893	6.006	1
+Étrez		FR	Auvergne-Rhône-Alpes	46.334	5.186	1
+Étroussat		FR	Auvergne-Rhône-Alpes	46.219	3.221	1
+Etlantepec		MX	Veracruz	19.686	-96.986	1
+Etler		TR	Antalya	37.143	31.060	1
+Eton		AU	Queensland	-21.265	148.972	1
+Etekli		TR	Adana	37.423	35.238	1
+Étaves-et-Bocquiaux		FR	Hauts-de-France	49.939	3.456	1
+Ettersburg		DE	Thuringia	51.034	11.280	1
+Ete		HU	Komárom-Esztergom	47.531	18.075	1
+Etna Green		US	Indiana	41.279	-86.046	1
+Étables		FR	Auvergne-Rhône-Alpes	45.101	4.725	1
+Étuz		FR	Bourgogne-Franche-Comté	47.350	5.940	1
+Etyrken		RU	Khabarovsk	51.522	131.526	1
+Étaimpuis		FR	Normandy	49.645	1.141	1
+Ettrick		US	Wisconsin	44.168	-91.269	1
+Etingen		DE	Saxony-Anhalt	52.394	11.170	1
+Ettenhausen		DE	Thuringia	50.880	10.232	1
+Étréville		FR	Normandy	49.372	0.649	1
+Eterna Primavera		MX	Morelos	18.844	-99.258	1
+Etroubles		IT	Aosta Valley	45.821	7.231	0
+Etzleben		DE	Thuringia	51.267	11.167	0
+Ettinghausen		DE	Rheinland-Pfalz	50.516	7.873	0
+Etton		GB	England	53.878	-0.513	0
+Etayo		ES	Navarre	42.617	-2.154	0
+Etgert		DE	Rheinland-Pfalz	49.779	7.021	0
+Etteldorf		DE	Rheinland-Pfalz	50.033	6.567	0
+Eti-Osa		NG	Lagos	6.531	3.326	0
+Etili		TR	Canakkale	39.986	26.897	0
+Etimesgut		TR	Ankara	39.953	32.633	0
+Etschberg		DE	Rheinland-Pfalz	49.517	7.433	0
+Ettal		FM	Chuuk	5.584	153.586	0
+Etxebarria		ES	Basque Country	43.254	-2.478	0

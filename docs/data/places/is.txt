@@ -1,0 +1,642 @@
+Istanbul		TR	Istanbul	41.014	28.950	15702
+Istanbul	Istamboul	TR	Istanbul	41.014	28.950	15702
+Istanbul	Istambul	TR	Istanbul	41.014	28.950	15702
+Istanbul	Istampoul	TR	Istanbul	41.014	28.950	15702
+Istanbul	Istʻanpul	TR	Istanbul	41.014	28.950	15702
+Istanbul	Isztambul	TR	Istanbul	41.014	28.950	15702
+Istanbul	isatambula	TR	Istanbul	41.014	28.950	15702
+Istanbul	iseutanbul	TR	Istanbul	41.014	28.950	15702
+Istanbul	istambula	TR	Istanbul	41.014	28.950	15702
+Istanbul	isutanburu	TR	Istanbul	41.014	28.950	15702
+Alexandria	Iskandariah	EG	Alexandria	31.202	29.916	5264
+Alexandria	Iskandariya	EG	Alexandria	31.202	29.916	5264
+Alexandria	Iskandariyah	EG	Alexandria	31.202	29.916	5264
+Alexandria	Iskandri	EG	Alexandria	31.202	29.916	5264
+Alexandria	Iskenderiye	EG	Alexandria	31.202	29.916	5264
+Alexandria	Iskindiriya	EG	Alexandria	31.202	29.916	5264
+Alexandria	İsgəndəriyyə	EG	Alexandria	31.202	29.916	5264
+Chattogram	Islamabad	BD	Chittagong	22.338	91.832	3920
+İzmir	Ismir	TR	İzmir Province	38.413	27.138	2938
+Iztapalapa	Istapalapa	MX	Mexico City	19.355	-99.062	1835
+Isfahan		IR	Isfahan	32.652	51.675	1547
+Isfahan	Isbahan	IR	Isfahan	32.652	51.675	1547
+Isfahan	Isfachan	IR	Isfahan	32.652	51.675	1547
+Isfahan	Isfahana	IR	Isfahan	32.652	51.675	1547
+Isfahan	Isfahanas	IR	Isfahan	32.652	51.675	1547
+Isfahan	Isfahanum	IR	Isfahan	32.652	51.675	1547
+Isfahan	Isfahon	IR	Isfahan	32.652	51.675	1547
+Isfahan	Isfakhan	IR	Isfahan	32.652	51.675	1547
+Isfahan	Isfehan	IR	Isfahan	32.652	51.675	1547
+Isfahan	Ispahan	IR	Isfahan	32.652	51.675	1547
+Isfahan	Iszfahan	IR	Isfahan	32.652	51.675	1547
+Isfahan	isafahana	IR	Isfahan	32.652	51.675	1547
+Isfahan	iseupahan	IR	Isfahan	32.652	51.675	1547
+Isfahan	isphahana	IR	Isfahan	32.652	51.675	1547
+Yixing	Isin	CN	Jiangsu	31.361	119.820	1286
+Hong Kong Island	Island	HK		22.263	114.184	1196
+Yishui	Ishuj	CN	Shandong	35.785	118.628	1007
+Eskişehir	Iskishəһər	TR	Eskişehir	39.777	30.521	922
+Saratov	ISaratov	RU	Saratov Oblast	51.540	45.990	845
+Dera Ismail Khan	Ismail Khan	PK	Khyber Pakhtunkhwa	31.831	70.902	763
+Sevilla	isabili'a	ES	Andalusia	37.383	-5.973	687
+Izhevsk	Ischewsk	RU	Udmurtiya Republic	56.852	53.199	648
+Izhevsk	Ishewsk	RU	Udmurtiya Republic	56.852	53.199	648
+Islamabad		PK	Islamabad	33.721	73.043	602
+Islamabad	Islamabada	PK	Islamabad	33.721	73.043	602
+Islamabad	Islamabadas	PK	Islamabad	33.721	73.043	602
+Islamabad	Islamabade	PK	Islamabad	33.721	73.043	602
+Islamabad	Islamabadi	PK	Islamabad	33.721	73.043	602
+Islamabad	Islamabado	PK	Islamabad	33.721	73.043	602
+Islamabad	Islamahbad	PK	Islamabad	33.721	73.043	602
+Islamabad	Islamampant	PK	Islamabad	33.721	73.043	602
+Islamabad	Iszlamabad	PK	Islamabad	33.721	73.043	602
+Islamabad	isalamabada	PK	Islamabad	33.721	73.043	602
+Islamabad	iseullamabadeu	PK	Islamabad	33.721	73.043	602
+Islamabad	islamapat	PK	Islamabad	33.721	73.043	602
+Islamabad	isuramabado	PK	Islamabad	33.721	73.043	602
+Iskandar Puteri		MY	Johor	1.393	103.623	576
+Iskandar Puteri	iskantar puttiri	MY	Johor	1.393	103.623	576
+East London	Ist-Londan	ZA	Eastern Cape	-33.015	27.912	479
+East London	Ist-London	ZA	Eastern Cape	-33.015	27.912	479
+East London	Istochni London	ZA	Eastern Cape	-33.015	27.912	479
+East London	iseuteuleondeon	ZA	Eastern Cape	-33.015	27.912	479
+East London	ista landana	ZA	Eastern Cape	-33.015	27.912	479
+Yazd	Isatis	IR	Yazd Province	31.897	54.367	478
+Staten Island	Island	US	New York	40.562	-74.140	469
+Esna	Isna	EG	Qena	25.293	32.554	463
+Eslamshahr	Islamshekhr	IR	Tehran	35.552	51.235	450
+Eslamshahr	Islamsəhr	IR	Tehran	35.552	51.235	450
+Ismailia		EG	Ismailia	30.604	32.272	429
+Ismailia	Ismailieh	EG	Ismailia	30.604	32.272	429
+Ismailia	Ismailija	EG	Ismailia	30.604	32.272	429
+Ismailia	Ismailiya	EG	Ismailia	30.604	32.272	429
+Ismailia	Ismailiyah	EG	Ismailia	30.604	32.272	429
+Ismailia	Ismailiye	EG	Ismailia	30.604	32.272	429
+Ismailia	Ismalia	EG	Ismailia	30.604	32.272	429
+Ismailia	Ismayilia	EG	Ismailia	30.604	32.272	429
+Ismailia	Ismoiliya	EG	Ismailia	30.604	32.272	429
+Ismailia	Iszmailija	EG	Ismailia	30.604	32.272	429
+Ismailia	iseumaillia	EG	Ismailia	30.604	32.272	429
+Ismailia	isma'iliya	EG	Ismailia	30.604	32.272	429
+Ismailia	isumairia	EG	Ismailia	30.604	32.272	429
+East Jerusalem	Istochen Erusalim	PS	West Bank	31.783	35.234	428
+East Jerusalem	Istocni Jerusalem	PS	West Bank	31.783	35.234	428
+East Jerusalem	Istocni Jeruzalem	PS	West Bank	31.783	35.234	428
+Iseyin		NG	Oyo State	7.970	3.596	365
+Iseyin	Isejin	NG	Oyo State	7.970	3.596	365
+Ixtapaluca	Istapaluka	MX	México	19.313	-98.884	322
+Islington		GB	England	51.536	-0.103	319
+Islington	Islingtono	GB	England	51.536	-0.103	319
+Islington	Islinqton	GB	England	51.536	-0.103	319
+Isfara		TJ	Sughd	40.126	70.625	274
+Isfara	iseupala	TJ	Sughd	40.126	70.625	274
+Isfara	isufara	TJ	Sughd	40.126	70.625	274
+Isfara	İsfərah	TJ	Sughd	40.126	70.625	274
+Istaravshan		TJ	Sughd	39.914	69.003	274
+Istaravshan	Istaravchan	TJ	Sughd	39.914	69.003	274
+Istaravshan	Istaravsan	TJ	Sughd	39.914	69.003	274
+Istaravshan	Istaravsanas	TJ	Sughd	39.914	69.003	274
+Istaravshan	Istaravsjan	TJ	Sughd	39.914	69.003	274
+Istaravshan	Istaravson	TJ	Sughd	39.914	69.003	274
+Istaravshan	Istarawschan	TJ	Sughd	39.914	69.003	274
+Istaravshan	Istarawshan	TJ	Sughd	39.914	69.003	274
+Istaravshan	Istarawszan	TJ	Sughd	39.914	69.003	274
+Istaravshan	iseuteulabeusyan	TJ	Sughd	39.914	69.003	274
+Istaravshan	isutarafushan	TJ	Sughd	39.914	69.003	274
+Istaravshan	İstərövşən	TJ	Sughd	39.914	69.003	274
+Marawi City	Islamic City of Marawi	PH	Autonomous Region in Muslim Mindanao	8.003	124.284	260
+Isiro		CD	Haut-Uele	2.774	27.616	255
+Isiro	Isirio	CD	Haut-Uele	2.774	27.616	255
+Isiro	ishiro	CD	Haut-Uele	2.774	27.616	255
+İskenderun		TR	Hatay	36.587	36.173	252
+İskenderun	Iskandariyah	TR	Hatay	36.587	36.173	252
+İskenderun	Iskanderun	TR	Hatay	36.587	36.173	252
+İskenderun	Iskendehrun	TR	Hatay	36.587	36.173	252
+İskenderun	Iskenderon	TR	Hatay	36.587	36.173	252
+İskenderun	Iskenderunas	TR	Hatay	36.587	36.173	252
+İskenderun	Iskʻenderun	TR	Hatay	36.587	36.173	252
+İskenderun	Iskʻenterun	TR	Hatay	36.587	36.173	252
+İskenderun	Issosyan Alekʻsandria	TR	Hatay	36.587	36.173	252
+İskenderun	iseukendelun	TR	Hatay	36.587	36.173	252
+Isesaki		JP	Gunma	36.317	139.200	212
+Isesaki	Iseaki	JP	Gunma	36.317	139.200	212
+Isesaki	Isehsaki	JP	Gunma	36.317	139.200	212
+Isesaki	Isesaki-chhi	JP	Gunma	36.317	139.200	212
+Isesaki	Isezaki	JP	Gunma	36.317	139.200	212
+Isesaki	isesaki si	JP	Gunma	36.317	139.200	212
+Zliten	Isliten	LY	Misratah	32.467	14.569	204
+İzmit	Ismid	TR	Kocaeli	40.765	29.929	197
+İzmit	Ismit	TR	Kocaeli	40.765	29.929	197
+İzmit	Isnimid	TR	Kocaeli	40.765	29.929	197
+Ise-Ekiti		NG	Ekiti State	7.465	5.423	190
+East Flatbush	Ist-Flehtbush	US	New York	40.654	-73.930	178
+East New York	Ist-N'ju-Jork	US	New York	40.667	-73.882	173
+Izumo	Isumo	JP	Shimane	35.367	132.767	173
+Isparta		TR	Isparta	37.764	30.552	172
+Isparta	Isbarta	TR	Isparta	37.764	30.552	172
+Isparta	Ispartah	TR	Isparta	37.764	30.552	172
+Isparta	isaparata	TR	Isparta	37.764	30.552	172
+Isparta	iseupaleuta	TR	Isparta	37.764	30.552	172
+East Chattanooga	Ist Kkhattanuga	US	Tennessee	35.065	-85.249	154
+Anantnag	Islamabad	IN	Jammu and Kashmir	33.731	75.154	151
+East Hampton	Ist Khampton	US	Virginia	37.037	-76.332	148
+Ishinomaki		JP	Miyagi	38.417	141.300	140
+Ishinomaki	Ishinomachi	JP	Miyagi	38.417	141.300	140
+Ishinomaki	Isinomaki	JP	Miyagi	38.417	141.300	140
+Ishinomaki	Isinomaki-chhi	JP	Miyagi	38.417	141.300	140
+Ishinomaki	Isyinomaki	JP	Miyagi	38.417	141.300	140
+Ishinomaki	isinomaki si	JP	Miyagi	38.417	141.300	140
+Isahaya		JP	Nagasaki	32.841	130.043	136
+Isahaya	Isahaja	JP	Nagasaki	32.841	130.043	136
+Isahaya	Isahara	JP	Nagasaki	32.841	130.043	136
+Isahaya	Isahaya-chhi	JP	Nagasaki	32.841	130.043	136
+Isahaya	Isakhaja	JP	Nagasaki	32.841	130.043	136
+Isahaya	isahaya si	JP	Nagasaki	32.841	130.043	136
+Isidro Casanova		AR	Buenos Aires	-34.700	-58.587	132
+Isidro Casanova	Isidro Kazanova	AR	Buenos Aires	-34.700	-58.587	132
+Isidro Casanova	Isidro-Kasanova	AR	Buenos Aires	-34.700	-58.587	132
+Isidro Casanova	Isidrokasanova	AR	Buenos Aires	-34.700	-58.587	132
+Isidro Casanova	isideulo kasanoba	AR	Buenos Aires	-34.700	-58.587	132
+Isidro Casanova	isidra kasanobha	AR	Buenos Aires	-34.700	-58.587	132
+Isidro Casanova	isidro kesanovha	AR	Buenos Aires	-34.700	-58.587	132
+Isidro Casanova	isidro kyasanova	AR	Buenos Aires	-34.700	-58.587	132
+Isidro Casanova	isitra kasanova	AR	Buenos Aires	-34.700	-58.587	132
+Baidoa	Iscia Baidoa	SO	Bay	3.114	43.650	130
+Baidoa	Isha Baydabo	SO	Bay	3.114	43.650	130
+Baidoa	Isha Baydhaba	SO	Bay	3.114	43.650	130
+Baidoa	Isha Baydhabo	SO	Bay	3.114	43.650	130
+East Los Angeles	Ist Los Andzeles	US	California	34.024	-118.172	126
+East Los Angeles	Ist-Los-Andzheles	US	California	34.024	-118.172	126
+East Los Angeles	iseuteuloseuaenjelleseu	US	California	34.024	-118.172	126
+East Los Angeles	ista lasa enjelsa	US	California	34.024	-118.172	126
+East Los Angeles	isutorosanzerusu	US	California	34.024	-118.172	126
+Ise		JP	Mie	34.483	136.700	124
+Ise	Ise-chhi	JP	Mie	34.483	136.700	124
+Ise	Iseh	JP	Mie	34.483	136.700	124
+Ise	ise si	JP	Mie	34.483	136.700	124
+East Harlem	iseuteuhallem	US	New York	40.795	-73.942	116
+East Independence	Ist Independense	US	Missouri	39.096	-94.355	111
+Isehara		JP	Kanagawa	35.399	139.310	103
+Isehara	Isekhara	JP	Kanagawa	35.399	139.310	103
+Eastbourne	Istborn	GB	England	50.769	0.285	102
+Eastbourne	Istbornas	GB	England	50.769	0.285	102
+Eastbourne	isutobon	GB	England	50.769	0.285	102
+Isulan		PH	Soccsksargen	6.629	124.605	101
+Nāḩiyat al Iskandarīyah	Iskandariya	IQ	Babil	32.887	44.346	101
+Nāḩiyat al Iskandarīyah	Iskandarīyah	IQ	Babil	32.887	44.346	101
+Nāḩiyat al Iskandarīyah	Iskanderiyeh	IQ	Babil	32.887	44.346	101
+Nāḩiyat al Iskandarīyah	Iskenderie	IQ	Babil	32.887	44.346	101
+Shkodër	Iskodra	AL	Shkodër County	42.068	19.513	96
+Iserlohn		DE	North Rhine-Westphalia	51.375	7.703	92
+Iserlohn	Iserlaun	DE	North Rhine-Westphalia	51.375	7.703	92
+Iserlohn	Iserlon	DE	North Rhine-Westphalia	51.375	7.703	92
+Isieke		NG	Ebonyi State	6.382	8.037	90
+Usol’ye-Sibirskoye	Isol'ye-Sibirskoye	RU	Irkutsk Oblast	52.752	103.645	86
+East Norwalk	Ist Norvalk	US	Connecticut	41.106	-73.398	85
+Sliven	Islimea	BG	Sliven	42.686	26.326	84
+Sliven	Islimiye	BG	Sliven	42.686	26.326	84
+Sliven	Islimje	BG	Sliven	42.686	26.326	84
+Ishwardi		BD	Rajshahi Division	24.129	89.066	82
+Ishwardi	isbaradi	BD	Rajshahi Division	24.129	89.066	82
+Isiolo		KE	Isiolo County	0.355	37.582	79
+East Kilbride	Ist Kilbraidas	GB	Scotland	55.764	-4.177	75
+East Kilbride	Ist Kilbrajd	GB	Scotland	55.764	-4.177	75
+East Kilbride	Ist Kilbrayd	GB	Scotland	55.764	-4.177	75
+East Kilbride	iseuteukilbeulaideu	GB	Scotland	55.764	-4.177	75
+Ishioka		JP	Ibaraki	36.183	140.267	73
+Ishioka	Isioka	JP	Ibaraki	36.183	140.267	73
+Ishioka	Isioka-chhi	JP	Ibaraki	36.183	140.267	73
+Ishioka	isioka si	JP	Ibaraki	36.183	140.267	73
+Ishimbay		RU	Bashkortostan Republic	53.448	56.039	70
+Ishimbay	Isembai	RU	Bashkortostan Republic	53.448	56.039	70
+Ishimbay	Ishimbaj	RU	Bashkortostan Republic	53.448	56.039	70
+Ishimbay	Isimbai	RU	Bashkortostan Republic	53.448	56.039	70
+Ishimbay	Isimbaj	RU	Bashkortostan Republic	53.448	56.039	70
+Ishimbay	Iszymbaj	RU	Bashkortostan Republic	53.448	56.039	70
+Izmayil	Ismail	UA	Odesa	45.351	28.838	70
+Izmayil	Ismailio	UA	Odesa	45.351	28.838	70
+Izmayil	Ismailiye	UA	Odesa	45.351	28.838	70
+Izmayil	Ismajil	UA	Odesa	45.351	28.838	70
+Izmayil	Ismasil	UA	Odesa	45.351	28.838	70
+Izmayil	Ismayil	UA	Odesa	45.351	28.838	70
+Issia		CI	Sassandra-Marahoue	6.492	-6.586	68
+Stróvolos	Istrovolos	CY	Nicosia	35.149	33.334	68
+Stróvolos	Istrovulo	CY	Nicosia	35.149	33.334	68
+Ishim		RU	Tyumen Oblast	56.113	69.487	68
+Ishim	Ischim	RU	Tyumen Oblast	56.113	69.487	68
+Ishim	Ishem	RU	Tyumen Oblast	56.113	69.487	68
+Ishim	Ishym	RU	Tyumen Oblast	56.113	69.487	68
+Ishim	Isim	RU	Tyumen Oblast	56.113	69.487	68
+Ishim	Isjim	RU	Tyumen Oblast	56.113	69.487	68
+Ishim	Iszym	RU	Tyumen Oblast	56.113	69.487	68
+City of Isabela	Isabel	PH	Autonomous Region in Muslim Mindanao	6.704	121.971	67
+City of Isabela	Isabela	PH	Autonomous Region in Muslim Mindanao	6.704	121.971	67
+City of Isabela	Isabela City	PH	Autonomous Region in Muslim Mindanao	6.704	121.971	67
+East Orange	Ist Oranzh	US	New Jersey	40.767	-74.205	65
+East Village	Ist-Villidzh	US	New York	40.729	-73.987	63
+East Village	iseuteubilliji	US	New York	40.729	-73.987	63
+Iskitim		RU	Novosibirsk Oblast	54.643	83.304	62
+Iskitim	Iskicim	RU	Novosibirsk Oblast	54.643	83.304	62
+Korosten	Iscorosten	UA	Zhytomyr Oblast	50.951	28.639	61
+Korosten	Iskorosten	UA	Zhytomyr Oblast	50.951	28.639	61
+Korosten	Iskorostenum	UA	Zhytomyr Oblast	50.951	28.639	61
+Korosten	Iszkoroszteny	UA	Zhytomyr Oblast	50.951	28.639	61
+Issy-les-Moulineaux		FR	Île-de-France	48.821	2.277	61
+Issy-les-Moulineaux	Isi le Mulino	FR	Île-de-France	48.821	2.277	61
+Issy-les-Moulineaux	Issi-le-Mulino	FR	Île-de-France	48.821	2.277	61
+Issy-les-Moulineaux	ishi=re=murino	FR	Île-de-France	48.821	2.277	61
+Issy-les-Moulineaux	isilemollino	FR	Île-de-France	48.821	2.277	61
+Eastvale	Istveil	US	California	33.964	-117.564	59
+Eastvale	Istvejl	US	California	33.964	-117.564	59
+Eastvale	Istvela	US	California	33.964	-117.564	59
+Eastvale	iseuteubeil	US	California	33.964	-117.564	59
+Eastvale	ist vale	US	California	33.964	-117.564	59
+Eastvale	istavale	US	California	33.964	-117.564	59
+Eastvale	istvel	US	California	33.964	-117.564	59
+Eastvale	isutoberu	US	California	33.964	-117.564	59
+Ishikari		JP	Hokkaido	43.240	141.354	59
+Ishikari	Isikari	JP	Hokkaido	43.240	141.354	59
+Ishikari	Isikari-chhi	JP	Hokkaido	43.240	141.354	59
+Ishikari	isikali si	JP	Hokkaido	43.240	141.354	59
+Içara	Isara	BR	Santa Catarina	-28.713	-49.300	57
+Islāmpur		IN	West Bengal	26.265	88.190	56
+Eastleigh	Istli	GB	England	50.967	-1.350	54
+East Pensacola Heights	Ist Pensakola Khajts	US	Florida	30.429	-87.180	54
+Kingsport	Island Flats	US	Tennessee	36.548	-82.562	53
+Levittown	Island Trees	US	New York	40.726	-73.514	52
+East Hartford	Ist Khartford	US	Connecticut	41.782	-72.612	51
+East Hartford	ista hartapharda	US	Connecticut	41.782	-72.612	51
+East Hartford	isutohatofodo	US	Connecticut	41.782	-72.612	51
+Īstgāh-e Rāh Āhan-e Garmsār		IR	Semnan	35.235	52.309	49
+Ishigaki		JP	Okinawa	24.345	124.157	48
+Istres		FR	Provence-Alpes-Côte d'Azur	43.513	4.987	44
+Islington-City Centre West		CA	Ontario	43.633	-79.543	44
+Istālif		AF	Kabul	34.833	69.078	41
+Ishaka		UG	Western Region	-0.543	30.137	41
+Istok		XK	Pec	42.781	20.488	40
+Issaquah		US	Washington	47.530	-122.033	36
+Islāmpur		IN	Bihar	25.141	85.206	36
+Isumi		JP	Chiba	35.230	140.405	36
+Isingiro		UG	Western Region	-0.869	30.830	34
+Istra		RU	Moscow Oblast	55.920	36.869	33
+Isoka		ZM	Muchinga	-10.161	32.634	32
+Ishigami		JP	Saitama	36.250	139.150	30
+Isawa		JP	Yamanashi	35.650	138.633	30
+Islāmnagar		IN	Uttar Pradesh	28.329	78.725	29
+Isakogorka		RU	Arkhangelskaya	64.446	40.653	29
+Iskandar		UZ	Tashkent Region	41.554	69.701	28
+Ismayilli		AZ	Ismayilli District	40.785	48.151	28
+Isla		MX	Veracruz	18.028	-95.529	26
+Ishqoshim		TJ	Gorno-Badakhshan	36.725	71.613	26
+Ishii		JP	Tokushima	34.068	134.442	25
+Isleworth		GB	England	51.475	-0.342	25
+Ishige		JP	Ibaraki	36.117	139.967	25
+Isnos		CO	Huila Department	1.936	-76.241	25
+Isa		JP	Kagoshima	32.067	130.612	24
+Ishiki		JP	Aichi	34.800	137.017	24
+Isebania		KE	Migori County	-1.225	34.464	24
+Isla Vista		US	California	34.413	-119.861	23
+Isola		IT	Lombardy	45.490	9.190	23
+Isernhagen Farster Bauerschaft		DE	Lower Saxony	52.471	9.842	23
+Ishikawa		JP	Okinawa	26.423	127.821	22
+Isla Cristina		ES	Andalusia	37.200	-7.317	21
+Isaka		TZ	Shinyanga	-3.900	32.933	21
+Isil’kul’		RU	Omsk Oblast	54.912	71.272	20
+İskilip		TR	Çorum	40.735	34.474	20
+Ishøj		DK	Capital Region	55.615	12.352	19
+Ishikawa		JP	Fukushima	37.150	140.450	19
+Iselin		US	New Jersey	40.575	-74.322	19
+Islip		US	New York	40.730	-73.210	19
+Ischia		IT	Campania	40.738	13.949	19
+Isle of Lewis		GB	Scotland	58.219	-6.388	18
+Ischia Porto		IT	Campania	40.739	13.951	18
+Ishitsuka		JP	Ibaraki	36.483	140.383	18
+Istiqlol		TJ	Sughd	40.570	69.642	18
+Isernia		IT	Molise	41.596	14.234	17
+Isogo		JP	Kanagawa	35.408	139.619	17
+Islamgarh		PK	Azad Kashmir	33.190	73.838	17
+Ishinari		JP	Saga	33.362	130.405	16
+Issoire		FR	Auvergne-Rhône-Alpes	45.544	3.249	16
+Isabela		PH	Western Visayas	10.205	122.989	16
+İstinye		TR	Istanbul	41.110	29.051	16
+Isanlu-Itedoijowa		NG	Kogi State	8.273	5.835	15
+Ismaning		DE	Bavaria	48.233	11.683	15
+Isinya		KE	Kajiado County	-1.679	36.851	14
+Isny		DE	Baden-Wurttemberg	47.693	10.039	14
+Issoudun		FR	Centre-Val de Loire	46.948	1.994	14
+Istmina		CO	Chocó	5.160	-76.686	14
+Ismāilābād		IN	Haryana	30.117	76.669	14
+Ispica		IT	Sicily	36.786	14.905	14
+‘Isfiyā		IL	Haifa	32.718	35.065	13
+Isla de Maipo		CL	Santiago Metropolitan	-33.747	-70.898	13
+Ishtixon Shahri		UZ	Samarqand Region	39.966	66.486	13
+İspir		TR	Erzurum	40.480	40.994	13
+Isla Mujeres		MX	Quintana Roo	21.231	-86.731	13
+Isāgarh		IN	Madhya Pradesh	24.839	77.883	13
+Isabela		PR	Isabela	18.501	-67.024	13
+Islamkot		PK	Sindh	24.699	70.180	12
+İscehisar		TR	Afyonkarahisar Province	38.862	30.750	12
+Istvánmező		HU	Budapest	47.505	19.096	12
+Isaszeg		HU	Pest County	47.530	19.402	11
+Isselburg		DE	North Rhine-Westphalia	51.832	6.464	11
+Isola di Capo Rizzuto		IT	Calabria	38.958	17.092	11
+Islamey		RU	Kabardino-Balkariya Republic	43.676	43.455	11
+Isola del Liri		IT	Lazio	41.687	13.597	11
+Islāmpur		IN	Rajasthan	28.150	75.540	10
+Isbergues		FR	Hauts-de-France	50.623	2.459	10
+Isheyevka		RU	Ulyanovsk	54.426	48.270	10
+İstasyon		TR	Kars Province	40.609	43.104	10
+Isri		IN	Jharkhand	23.987	86.029	10
+Isperih		BG	Razgrad	43.717	26.833	10
+Īsāpur		IN	Maharashtra	19.884	79.326	9
+Isabel Segunda		PR	Vieques	18.149	-65.443	9
+Island Resort		HK	Eastern District	22.267	114.251	9
+Isle of Normandy		US	Florida	25.853	-80.135	9
+Isamba		CD	Kasai	-4.033	21.983	9
+Isabel		PH	Eastern Visayas	10.927	124.434	9
+Isola della Scala		IT	Veneto	45.269	11.008	8
+Isnapuram		IN	Telangana	17.542	78.199	8
+Isara		NG	Ogun State	6.989	3.682	8
+Isla Soyaltepec		MX	Oaxaca	18.201	-96.483	8
+Isle		FR	New Aquitaine	45.805	1.226	8
+Island Lake		US	Illinois	42.276	-88.192	8
+Islāmpur		IN	West Bengal	22.574	88.058	8
+Issenye		TZ	Mara	-2.000	34.333	8
+Isaías Coelho		BR	Piauí	-7.738	-41.676	8
+Isale		BI	Bujumbura Rural	-3.349	29.484	8
+Isyangulovo		RU	Bashkortostan Republic	52.189	56.587	7
+Island Lakes		CA	Manitoba	49.835	-97.061	7
+Işıklar		TR	Afyonkarahisar Province	38.671	30.741	7
+Isle of Bute		GB	Scotland	55.837	-5.056	7
+Isetskoye		RU	Tyumen Oblast	56.483	65.316	7
+Island Bay		NZ	Wellington Region	-41.336	174.774	7
+Islamorada		US	Florida	24.924	-80.628	7
+Isola delle Femmine		IT	Sicily	38.191	13.247	7
+Islyam-Terek		UA	Crimea	45.230	35.200	7
+İshakpaşa		TR	Ağrı	39.554	44.071	7
+Isen		JP	Kagoshima	27.676	128.937	7
+Iscar		ES	Castille and León	41.361	-4.533	7
+Iskateley		RU	Nenets	67.680	53.151	7
+Ishpeming		US	Michigan	46.489	-87.668	6
+Isenbüttel		DE	Lower Saxony	52.435	10.579	6
+Island Harbourview		HK	Yau Tsim Mong District	22.318	114.157	6
+Isla Aguada		MX	Campeche	18.787	-91.490	6
+Islaz		RO	Teleorman County	43.720	24.764	6
+Ispringen		DE	Baden-Wurttemberg	48.917	8.667	6
+Isla del Bosque		MX	Sinaloa	22.733	-105.846	6
+Iskushuban		SO	Bari	10.284	50.230	6
+Istok		RU	Sverdlovsk Oblast	56.791	60.779	6
+Ispas		UA	Chernivtsi	48.299	25.269	6
+Issum		DE	North Rhine-Westphalia	51.533	6.433	6
+Issa		RU	Penza Oblast	53.870	44.858	6
+Isniq		XK	Gjakova	42.557	20.303	6
+Isanti		US	Minnesota	45.490	-93.248	5
+Islip Terrace		US	New York	40.750	-73.194	5
+Isaccea		RO	Tulcea County	45.267	28.467	5
+Iseo		IT	Lombardy	45.659	10.050	5
+Isen		DE	Bavaria	48.212	12.057	5
+Isle of Arran		GB	Scotland	55.581	-5.212	5
+Ishëm		AL	Durrës County	41.545	19.600	5
+Islām Chumgar		AF	Balkh	37.301	66.462	5
+Ishcherskaya		RU	Chechnya	43.714	45.134	5
+Istebna		PL	Silesia	49.563	18.906	5
+Iscuandé		CO	Nariño	2.451	-77.980	5
+Işıklı		TR	Aydın	37.835	27.804	5
+Islay (Matarani)		PE	Arequipa	-16.996	-72.101	5
+Island Park		US	New York	40.604	-73.655	5
+Is		RU	Sverdlovsk Oblast	58.791	59.718	5
+İsabeyli		TR	Aydın	37.901	28.265	5
+Ispravnaya		RU	Karachayevo-Cherkesiya Republic	44.068	41.610	5
+Islington		ZA	Mpumalanga	-24.624	31.267	5
+Ispra		IT	Lombardy	45.815	8.613	4
+Issou		FR	Île-de-France	48.990	1.793	4
+Isineti		KE	Kajiado County	-2.736	37.507	4
+Isakly		RU	Samara Oblast	54.131	51.537	4
+Isasani		IN	Maharashtra	21.098	79.004	4
+Isola Vicentina		IT	Veneto	45.629	11.446	4
+Istiaía		GR	Central Greece	38.955	23.152	4
+Isabella Plains		AU	Australian Capital Territory	-35.428	149.088	4
+Iskar		BG	Pleven	43.460	24.257	4
+Isokyrö		FI	South Ostrobothnia	63.012	22.333	4
+Isokyrö	Isokyroe	FI	South Ostrobothnia	63.012	22.333	4
+Isla Verde		AR	Cordoba	-33.239	-62.403	4
+Isle of Palms		US	South Carolina	32.787	-79.795	4
+Is-sur-Tille		FR	Bourgogne-Franche-Comté	47.527	5.106	4
+Işalniţa		RO	Dolj	44.400	23.733	4
+Istrana		IT	Veneto	45.677	12.101	4
+Isugod		PH	Mimaropa	9.341	118.120	4
+Isorella		IT	Lombardy	45.309	10.323	4
+Ischitella		IT	Apulia	41.904	15.899	4
+Isabang		PH	Calabarzon	13.957	121.571	3
+Isle of Islay		GB	Scotland	55.785	-6.239	3
+Issenheim		FR	Grand Est	47.904	7.252	3
+Istead Rise		GB	England	51.406	0.351	3
+Iswepe		ZA	Mpumalanga	-26.841	30.535	3
+Islandia		US	New York	40.804	-73.169	3
+Ishnya		RU	Yaroslavl Oblast	57.191	39.360	3
+Iset’		RU	Sverdlovsk Oblast	56.978	60.372	3
+Isabela de Sagua		CU	Villa Clara Province	22.939	-80.012	3
+Ishley		RU	Chuvash Republic	56.023	47.051	3
+Isigny-sur-Mer		FR	Normandy	49.316	-1.104	3
+Isigny-le-Buat		FR	Normandy	48.617	-1.170	3
+İsaağa		TR	Ağrı	39.539	43.672	3
+Istok		RU	Buryatiya Republic	52.095	106.248	3
+Ishkhoy-Yurt		RU	Chechnya	43.213	46.389	3
+Island Walk		US	Florida	26.251	-81.711	3
+Isernhagen-Süd		DE	Lower Saxony	52.438	9.799	3
+Isernhagen-Süd	Isernhagen-Sued	DE	Lower Saxony	52.438	9.799	3
+Islington		JM	Saint Mary Parish	18.309	-76.855	3
+Ishun’		UA	Crimea	45.924	33.824	3
+Isili		IT	Sardinia	39.740	9.111	3
+Işıklı		TR	Gaziantep	37.145	37.192	3
+Ísafjörður		IS	Westfjords	66.075	-23.135	3
+Ísafjörður	Isafjoerdur	IS	Westfjords	66.075	-23.135	3
+Isthmía		GR	Peloponnese	37.914	23.005	3
+Issaguen		MA	Tanger-Tetouan-Al Hoceima	34.919	-4.569	3
+Isle Of Mull		GB	Scotland	56.447	-5.774	3
+Istria		RO	Constanța County	44.567	28.717	3
+Israelândia		BR	Goiás	-16.318	-50.908	3
+Isverna		RO	Mehedinți County	44.980	22.629	2
+Isla		PH	Ilocos	15.895	120.301	2
+Isshōchi		JP	Kumamoto	32.242	130.645	2
+Isle of Hope		US	Georgia	31.982	-81.061	2
+Isola Rizza		IT	Veneto	45.292	11.199	2
+Isneauville		FR	Normandy	49.498	1.154	2
+Isidoro Noblía		UY	Cerro Largo	-31.962	-54.123	2
+Isaacs		AU	Australian Capital Territory	-35.369	149.116	2
+Isleham		GB	England	52.343	0.412	2
+Isles of Scilly		GB	England	49.925	-6.299	2
+Ischia di Castro		IT	Lazio	42.544	11.758	2
+Isaac Arriaga (Santa Ana Mancera)		MX	Michoacán	20.246	-101.494	2
+Isola del Gran Sasso d'Italia		IT	Abruzzo	42.503	13.657	2
+İstiklal		TR	Kars Province	40.328	42.624	2
+Isola d'Asti		IT	Piedmont	44.833	8.180	2
+Iscroni		RO	Hunedoara County	45.378	23.342	2
+Islas Agrarias Grupo A		MX	Baja California	32.611	-115.331	2
+Issé		FR	Pays de la Loire	47.623	-1.451	2
+Iso-Heikkilä		FI	Southwest Finland	60.450	22.220	2
+Iso-Heikkilä	Iso-Heikkilae	FI	Southwest Finland	60.450	22.220	2
+Islita		MX	Sonora	32.385	-114.867	2
+Isle of South Uist		GB	Scotland	57.246	-7.333	2
+Islington		AU	New South Wales	-32.914	151.747	2
+Isojoki		FI	South Ostrobothnia	62.113	21.959	2
+Island Heights		US	New Jersey	39.942	-74.150	2
+İstiklal		TR	Ağrı	39.797	42.690	2
+Istaro		MX	Michoacán	19.328	-101.754	2
+Isla de Cañas		AR	Salta	-22.899	-64.665	2
+Işıklı		TR	Mersin	36.385	33.367	2
+Isla Pucú		PY	Cordillera Department	-25.309	-56.899	2
+Işıklar		TR	Canakkale	40.149	26.497	2
+Isayeve		UA	Odesa	47.475	30.502	2
+Isla Bastimentos		PA	Bocas del Toro Province	9.300	-82.133	2
+Isla Holbox		MX	Quintana Roo	21.523	-87.378	1
+Istia D'Ombrone-Le Stiacciole		IT	Tuscany	42.782	11.188	1
+Istán		ES	Andalusia	36.583	-4.950	1
+Isangel		VU	Tafea	-19.542	169.282	1
+Isle of Cumbrae		GB	Scotland	55.769	-4.919	1
+Isola del Giglio		IT	Tuscany	42.358	10.907	1
+Isnello		IT	Sicily	37.943	14.007	1
+İshaklı		TR	Istanbul	41.141	29.301	1
+Issogne		IT	Aosta Valley	45.655	7.686	1
+Isle of North Uist		GB	Scotland	57.606	-7.340	1
+Islaz		RO	Ilfov	44.461	26.387	1
+Islantilla		ES	Andalusia	37.206	-7.237	1
+Ischgl		AT	Tyrol	47.013	10.292	1
+Isières		BE	Wallonia	50.663	3.819	1
+Isca Marina		IT	Calabria	38.603	16.557	1
+Isola Dovarese		IT	Lombardy	45.173	10.309	1
+Işıklar		TR	Şanlıurfa	36.994	40.126	1
+Isques		FR	Hauts-de-France	50.674	1.654	1
+Island View Heights		CA	New Brunswick	45.234	-66.127	1
+Isolaccia		IT	Lombardy	46.489	10.294	1
+Issoneu		CI	Montagnes	7.238	-7.848	1
+Iskrivka		UA	Kirovohrad	48.194	33.385	1
+Isacova		MD	Orhei	47.369	28.720	1
+Issad		RU	Leningradskaya Oblast'	60.067	32.343	1
+Isoverde		IT	Liguria	44.529	8.860	1
+Issikro		CI	Zanzan District	7.922	-3.318	1
+Isola D'Arbia		IT	Tuscany	43.259	11.379	1
+Islas Agrarias Grupo B		MX	Baja California	32.600	-115.271	1
+İstasyon		TR	Kars Province	40.340	42.576	1
+Isahakyan		AM	Shirak	40.616	43.726	1
+İşgören		TR	Mardin	37.657	40.658	1
+İşgören	Isgoeren	TR	Mardin	37.657	40.658	1
+Island City		US	Oregon	45.341	-118.045	1
+Isera		IT	Trentino-Alto Adige	45.888	11.009	1
+Islington		NZ	Canterbury	-43.538	172.500	1
+Isola del Cantone		IT	Liguria	44.648	8.957	1
+Ishanpur		IN	Punjab	30.639	76.118	1
+Iserables		CH	Valais	46.162	7.245	1
+Iskākā		PS	West Bank	32.104	35.225	1
+Isztimér		HU	Fejér	47.279	18.195	1
+Iskivtsi		UA	Poltava	49.942	32.806	1
+Isnes		BE	Wallonia	50.506	4.728	1
+Işıklar		TR	Aydın	37.754	28.735	1
+Işıklar		TR	Aydın	38.059	28.360	1
+Isles-lès-Villenoy		FR	Île-de-France	48.912	2.827	1
+Isgender		TM	Balkan	39.077	55.929	1
+Isserstedt		DE	Thuringia	50.960	11.522	1
+Issy-l'Évêque		FR	Bourgogne-Franche-Comté	46.708	3.974	1
+Isleton		US	California	38.162	-121.612	1
+Island Falls		US	Maine	46.009	-68.271	1
+‘Īsvand		IR	Bushehr	29.151	51.098	1
+Island Pond		US	Vermont	44.815	-71.880	1
+Ispacas		PE	Arequipa	-15.758	-72.919	1
+Isla Tigre		PA	Guna Yala	9.432	-78.521	1
+Ispagnac		FR	Occitanie	44.371	3.535	1
+Isle		US	Minnesota	46.138	-93.471	1
+Isham		GB	England	52.357	-0.703	1
+Isolalta		IT	Veneto	45.337	10.923	1
+Isla Arena		MX	Campeche	20.691	-90.453	1
+Isla Cedros		MX	Baja California	32.433	-117.044	1
+Iskivtsi		UA	Poltava	50.263	33.213	1
+Istochnoye		UA	Crimea	45.906	34.026	1
+Işıklı		TR	Adana	37.368	35.804	1
+Iscos		PE	Junin	-12.098	-75.293	1
+Ise		NO	Østfold	59.300	11.220	1
+İstasyon Mahallesi		TR	Kars Province	40.745	43.621	1
+Isla Guadalupe		MX	Tabasco	18.216	-92.943	1
+Islaltepec (Las Parotas)		MX	Guerrero	16.578	-98.840	1
+Issigeac		FR	New Aquitaine	44.730	0.607	1
+Isles-sur-Suippe		FR	Grand Est	49.356	4.201	1
+Isenburg		DE	Rheinland-Pfalz	50.483	7.600	1
+Ispoure		FR	New Aquitaine	43.171	-1.235	1
+Iskrivka		UA	Poltava	49.822	35.177	1
+Ístro		GR	Crete	35.125	25.739	1
+Isola		US	Mississippi	33.262	-90.592	1
+Isles-les-Meldeuses		FR	Île-de-France	48.999	3.006	1
+Isla Cozumel		MX	Baja California	32.436	-117.043	1
+Islip		GB	England	51.824	-1.237	1
+Iskrzyczyn		PL	Silesia	49.796	18.744	1
+Isenvad		DK	Central Jutland	56.099	9.205	1
+Isola		IT	Tuscany	43.713	10.876	1
+Islesboro		US	Maine	44.308	-68.903	1
+İslahiye		TR	Düzce	40.842	31.041	1
+İstilli		TR	Düzce	40.834	31.087	1
+Ispaster		ES	Basque Country	43.367	-2.533	1
+Isterberg		DE	Lower Saxony	52.353	7.146	1
+Isorelle		IT	Liguria	44.567	8.962	1
+Issoufkro		CI	Comoé District	6.212	-3.273	1
+Isola		FR	Provence-Alpes-Côte d'Azur	44.186	7.053	1
+Is-en-Bassigny		FR	Grand Est	48.031	5.448	1
+Isle aux Morts		CA	Newfoundland and Labrador	47.583	-58.982	1
+Is Urigus		IT	Sardinia	39.135	8.495	1
+Istobensk		RU	Kirov Oblast	58.417	48.787	1
+Iskino		RU	Bashkortostan Republic	54.519	55.911	1
+Isenthal		CH	Uri	46.911	8.561	1
+Isle-Saint-Georges		FR	New Aquitaine	44.725	-0.474	1
+Isle-Aumont		FR	Grand Est	48.212	4.126	1
+Istvándi		HU	Somogy County	46.018	17.623	1
+İslâmlar		TR	Antalya	36.639	29.755	1
+Isla Tigre		PA	Bocas del Toro Province	9.176	-82.082	1
+İshaklı		TR	Antalya	36.435	32.158	1
+Isdes		FR	Centre-Val de Loire	47.671	2.256	1
+Isseroda		DE	Thuringia	50.957	11.220	1
+İskender		TR	Edirne	41.630	26.673	1
+Isolabona		IT	Liguria	43.881	7.640	1
+Isola Sant'Antonio		IT	Piedmont	45.030	8.849	0
+Isselbach		DE	Rheinland-Pfalz	50.400	7.900	0
+Isca sullo Ionio		IT	Calabria	38.601	16.520	0
+Isar		ES	Castille and León	42.361	-3.930	0
+Isolabella		IT	Piedmont	44.906	7.909	0
+Isola del Piano		IT	The Marches	43.738	12.784	0
+Isole Tremiti		IT	Apulia	42.121	15.504	0
+Issiglio		IT	Piedmont	45.446	7.753	0
+Isso		IT	Lombardy	45.477	9.759	0
+Isert		DE	Rheinland-Pfalz	50.733	7.700	0
+Isola		IT	Friuli Venezia Giulia	46.256	13.179	0
+İshaklı		TR	Denizli	38.200	30.013	0
+Isola di Fondra		IT	Lombardy	45.979	9.747	0
+Issime		IT	Aosta Valley	45.685	7.854	0
+Ispani		IT	Campania	40.087	15.558	0
+Isasca		IT	Piedmont	44.588	7.382	0
+Isuerre		ES	Aragon	42.487	-1.054	0
+Isa		NG	Sokoto	13.201	6.405	0
+Isak		ID	Aceh	4.460	96.882	0
+Isanlu		NG	Kogi State	8.288	5.818	0
+Iscozacín		PE	Pasco	-10.186	-75.150	0
+Isdalstø		NO	Vestland	60.555	5.269	0
+Isiaka		NG	Ebonyi State	5.863	7.546	0
+Isiala Oboro		NG	Abia State	5.406	7.568	0
+Isidro Ayora		EC	Guayas	-1.880	-80.145	0
+Isimu		ID	Gorontalo	0.645	122.861	0
+Isinliví		EC	Cotopaxi	-0.759	-78.870	0
+Isinweke		NG	Imo State	5.620	7.350	0
+Isiokolo		NG	Delta	5.596	6.000	0
+Isiokpo		NG	Rivers State	5.002	6.873	0
+Iskar		BG	Pleven	43.671	24.452	0
+Isla Ratón		VE	Amazonas	5.069	-67.813	0
+Isla de Bejucal		EC	Los Ríos	-1.677	-79.645	0
+Island Harbour		AI	Island Harbour	18.256	-63.010	0
+Islandia		PE	Loreto	-4.353	-70.041	0
+Isle of Wight		US	Virginia	36.908	-76.708	0
+Ismoili Somoní		TJ	Khatlon Province	37.766	68.801	0
+Isnos		CO	Huila Department	1.929	-76.211	0
+Isseksi		MA	Beni Mellal-Khenifra	32.230	-6.277	0
+Issele-Uku		NG	Delta	6.316	6.476	0
+Issigau		DE	Bavaria	50.375	11.721	0
+Isu		NG	Ebonyi State	6.150	7.801	0
+Isua		NG	Ondo State	7.454	5.910	0
+Isòvol		ES	Catalonia	42.378	1.818	0
+Itsasondo	Isasondo	ES	Basque Country	43.069	-2.165	0
+İslahiye		TR	Gaziantep	37.025	36.631	0

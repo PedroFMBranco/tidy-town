@@ -1,0 +1,1742 @@
+Chengdu	Tianfu	CN	Sichuan	30.667	104.067	20938
+Chengdu	Tin fu	CN	Sichuan	30.667	104.067	20938
+Chengdu	tian fu	CN	Sichuan	30.667	104.067	20938
+Tianjin		CN	Tianjin	39.142	117.177	13866
+Tianjin	Tiandzinas	CN	Tianjin	39.142	117.177	13866
+Tianjin	Tianjin Shi	CN	Tianjin	39.142	117.177	13866
+Tianjin	Tianjing	CN	Tianjin	39.142	117.177	13866
+Tianjin	Tiantzin	CN	Tianjin	39.142	117.177	13866
+Tianjin	Tiencin	CN	Tianjin	39.142	117.177	13866
+Tianjin	Tiencsin	CN	Tianjin	39.142	117.177	13866
+Tianjin	Tiendzin	CN	Tianjin	39.142	117.177	13866
+Tianjin	Tientsin	CN	Tianjin	39.142	117.177	13866
+Tianjin	ti'anjina	CN	Tianjin	39.142	117.177	13866
+Tianjin	tian jin	CN	Tianjin	39.142	117.177	13866
+Tianjin	tian jin shi	CN	Tianjin	39.142	117.177	13866
+Tianjin	tiyanajina	CN	Tianjin	39.142	117.177	13866
+Tianjin	tiyanijini	CN	Tianjin	39.142	117.177	13866
+Tianjin	tiyanjin	CN	Tianjin	39.142	117.177	13866
+Delhi	tilli	IN	Delhi	28.652	77.231	11035
+Jinan	Ti-nan	CN	Shandong	36.668	116.997	8353
+Tehran	tihran	IR	Tehran	35.694	51.422	7153
+Changchun	Tiong-chhun-chhi	CN	Jilin	43.880	125.323	5691
+Ürümqi	Ti-hua	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	Ti-hua-ch'eng	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	Ti-hua-hsien	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	Ti-hua-shih	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	Tihwa	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	Tihwafu	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	Tikhua	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	Tikhva	CN	Xinjiang	43.801	87.600	4054
+Casablanca	Tigemmi Tamellalt	MA	Casablanca-Settat	33.588	-7.611	3666
+Tijuana		MX	Baja California	32.503	-117.004	1923
+Tijuana	Tia Juana	MX	Baja California	32.503	-117.004	1923
+Tijuana	Tichouana	MX	Baja California	32.503	-117.004	1923
+Tijuana	Tichuana	MX	Baja California	32.503	-117.004	1923
+Tijuana	Tihuana	MX	Baja California	32.503	-117.004	1923
+Tijuana	Tijuano	MX	Baja California	32.503	-117.004	1923
+Tijuana	Tikhuana	MX	Baja California	32.503	-117.004	1923
+Tijuana	Tikhuanae	MX	Baja California	32.503	-117.004	1923
+Tijuana	Tixuana	MX	Baja California	32.503	-117.004	1923
+Tijuana	tifuana	MX	Baja California	32.503	-117.004	1923
+Tijuana	tihaw na	MX	Baja California	32.503	-117.004	1923
+Tijuana	tihu'ana	MX	Baja California	32.503	-117.004	1923
+Tijuana	tihvana	MX	Baja California	32.503	-117.004	1923
+Tijuana	tikhavana	MX	Baja California	32.503	-117.004	1923
+Jieyang	Tie-jang	CN	Guangdong	23.542	116.366	1899
+Jilin	Ti-lin	CN	Jilin	43.847	126.561	1896
+Diyarbakır	Tigranakert	TR	Diyarbakır Province	37.914	40.217	1834
+Jiangmen	Tiang-men	CN	Guangdong	22.583	113.083	1795
+Chaozhou	Tio-chiu-chhi	CN	Guangdong	23.654	116.623	1751
+Damascus	timisku	SY	Damascus Governorate	33.510	36.291	1569
+Zhaoqing	Tiau-kheng-chhi	CN	Guangdong	23.049	112.461	1553
+Jinzhou	Tin-cou	CN	Liaoning	41.108	121.142	1524
+Jinhua	Tin-chua	CN	Zhejiang	29.107	119.644	1464
+Tirunelveli		IN	Tamil Nadu	8.727	77.684	1436
+Tirunelveli	Tinnevelli	IN	Tamil Nadu	8.727	77.684	1436
+Tirunelveli	Tinnevelly	IN	Tamil Nadu	8.727	77.684	1436
+Tirunelveli	Tinnevelly Junction	IN	Tamil Nadu	8.727	77.684	1436
+Tirunelveli	Tirunelweli	IN	Tamil Nadu	8.727	77.684	1436
+Tirunelveli	tilunelbelli	IN	Tamil Nadu	8.727	77.684	1436
+Tirunelveli	tirunalaveli	IN	Tamil Nadu	8.727	77.684	1436
+Tirunelveli	tirunelabeli	IN	Tamil Nadu	8.727	77.684	1436
+Tirunelveli	tirunelaveli	IN	Tamil Nadu	8.727	77.684	1436
+Tirunelveli	tiruneruvueri	IN	Tamil Nadu	8.727	77.684	1436
+Tbilisi	Tibilisi	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	Tiblisi	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	Tiblissi	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	Tiflis	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	Tiphlida	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	tipilici	GE	Tbilisi	41.691	44.834	1331
+Tripoli	tirippoli	LY	Tripoli	32.887	13.187	1303
+Jining	Ti-ning	CN	Shandong	35.405	116.581	1241
+Changzhi	Tiong-ti-chhi	CN	Shanxi	36.184	113.105	1215
+Tianshui		CN	Gansu	34.580	105.742	1213
+Tianshui	tian shui	CN	Gansu	34.580	105.742	1213
+Tianshui	tian shui shi	CN	Gansu	34.580	105.742	1213
+Jiaxing	Tia-sing	CN	Zhejiang	30.752	120.750	1180
+Zhongwei	Tiong-oe-chhi	CN	Ningxia	37.511	105.191	1175
+Jiujiang	Tiou-tiang	CN	Jiangxi	29.705	116.002	1164
+Trujillo	tiruhiyo	PE	La Libertad	-8.116	-79.030	1068
+Jingzhou	Ting-cou	CN	Hubei	30.350	112.190	1052
+Tangier	Tingis	MA	Tanger-Tetouan-Al Hoceima	35.767	-5.800	1035
+Tiruchirappalli		IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	Tiruccirappalli	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	Tiruccsirapalli	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	Tiruchchinappalli	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	Tiruchchirappalli	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	Tiruchirapali	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	Tiruchirapalli	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	Tiruchirappal·li	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	Tirucirapali	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	tiluchilapalli	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	tiruchiraparri	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	tirucirapalli	IN	Tamil Nadu	10.816	78.697	1023
+Tiruchirappalli	tirutchirapparri	IN	Tamil Nadu	10.816	78.697	1023
+Chiba	Tiba	JP	Chiba	35.600	140.117	980
+Tiruppur		IN	Tamil Nadu	11.115	77.355	963
+Tiruppur	Tirupur	IN	Tamil Nadu	11.115	77.355	963
+Tiruppur	tiruppura	IN	Tamil Nadu	11.115	77.355	963
+Tiruppur	tiruppuru	IN	Tamil Nadu	11.115	77.355	963
+Tiruppur	tirupura	IN	Tamil Nadu	11.115	77.355	963
+Jiaozuo	Tiao-cuo	CN	Henan	35.239	113.239	865
+Jiaozuo	Tieu Tac	CN	Henan	35.239	113.239	865
+Thiruvananthapuram	Tiruvananantapuram	IN	Kerala	8.486	76.949	788
+Thiruvananthapuram	Tiruvanantapuram	IN	Kerala	8.486	76.949	788
+Thiruvananthapuram	Tiruvanantapuramas	IN	Kerala	8.486	76.949	788
+Thiruvananthapuram	tilubanantapulam	IN	Kerala	8.486	76.949	788
+Thiruvananthapuram	tiru'anantapuram	IN	Kerala	8.486	76.949	788
+Thiruvananthapuram	tirubanantapurama	IN	Kerala	8.486	76.949	788
+Thiruvananthapuram	tiruvanantapurama	IN	Kerala	8.486	76.949	788
+Thiruvananthapuram	tiruvuanantapuramu	IN	Kerala	8.486	76.949	788
+Tyumen	Tioumen	RU	Tyumen Oblast	57.152	65.527	768
+Tyumen	Tiumen	RU	Tyumen Oblast	57.152	65.527	768
+Tyumen	Tiumene	RU	Tyumen Oblast	57.152	65.527	768
+Tyumen	ti'umana	RU	Tyumen Oblast	57.152	65.527	768
+Tyumen	ti'umena	RU	Tyumen Oblast	57.152	65.527	768
+Tyumen	tiyumeni	RU	Tyumen Oblast	57.152	65.527	768
+Tunis	Tinis	TN	Tunis Governorate	36.819	10.166	693
+Tunis	Tiwnis	TN	Tunis Governorate	36.819	10.166	693
+Zhangjiakou	Tiuⁿ-ka-kháu-chhī	CN	Hebei	40.783	114.871	693
+Cheonan	tian an shi	KR	Chungcheongnam-do	36.806	127.152	659
+Detroit	Tiughsaghrondy	US	Michigan	42.331	-83.046	646
+Detroit	titrayit	US	Michigan	42.331	-83.046	646
+Jingmen	Ting-men	CN	Hubei	31.034	112.205	633
+Düsseldorf	tiyucaltorhpu	DE	North Rhine-Westphalia	51.223	6.779	619
+Jiamusi	Tia-mu-s'	CN	Heilongjiang	46.797	130.311	550
+Zhangye	Tiuⁿ-e̍k-chhī	CN	Gansu	38.934	100.452	507
+Tieling		CN	Liaoning	42.293	123.841	460
+Tieling	tie ling	CN	Liaoning	42.293	123.841	460
+Tieling	tie ling shi	CN	Liaoning	42.293	123.841	460
+Namp’o	Tinnanpo	KP	Nampo	38.737	125.408	455
+Zhangjiajie	Tiuⁿ-ka-kè-chhī	CN	Hunan	29.129	110.478	442
+Machida	ting tian shi	JP	Tokyo	35.540	139.451	431
+Jiuquan	Tiou-cchuean	CN	Gansu	39.743	98.517	428
+Jiuquan	Ťiou-čchüan	CN	Gansu	39.743	98.517	428
+Barra da Tijuca	Tijuca	BR	Rio de Janeiro	-22.998	-43.365	421
+Dingxi	Ting-an	CN	Gansu	35.571	104.623	421
+Dingxi	Ting-hsi	CN	Gansu	35.571	104.623	421
+Dingxi	Ting-hsi-hsien	CN	Gansu	35.571	104.623	421
+Tver	tibhera	RU	Tver Oblast	56.858	35.901	420
+Tver	tiver	RU	Tver Oblast	56.858	35.901	420
+Tirana		AL	Tirana	41.327	19.819	418
+Tirana	Tiorana	AL	Tirana	41.327	19.819	418
+Tirana	Tiran khot	AL	Tirana	41.327	19.819	418
+Tirana	Tiran-a	AL	Tirana	41.327	19.819	418
+Tirana	Tiranae	AL	Tirana	41.327	19.819	418
+Tirana	Tirane	AL	Tirana	41.327	19.819	418
+Tirana	Tirano	AL	Tirana	41.327	19.819	418
+Tirana	tilana	AL	Tirana	41.327	19.819	418
+Jixi	Ti-si	CN	Heilongjiang	45.293	130.962	404
+Keelung	Ti-lung	TW	Taiwan	25.131	121.741	362
+Muzaffarpur	Tirhoot	IN	Bihar	26.123	85.391	354
+Thiès	Ties	SN	Thies	14.789	-16.926	318
+Thrissur	tiruccur	IN	Kerala	10.517	76.217	316
+Tirupati		IN	Andhra Pradesh	13.636	79.420	295
+Tirupati	Tirumala - Tirupati	IN	Andhra Pradesh	13.636	79.420	295
+Tirupati	Tirumalai	IN	Andhra Pradesh	13.636	79.420	295
+Tirupati	Tirupathi	IN	Andhra Pradesh	13.636	79.420	295
+Tirupati	tirumala	IN	Andhra Pradesh	13.636	79.420	295
+Tirupati	tirupatih	IN	Andhra Pradesh	13.636	79.420	295
+Tirupati	tiruppati	IN	Andhra Pradesh	13.636	79.420	295
+Dindigul	tindoukkaru	IN	Tamil Nadu	10.369	77.980	293
+Dindigul	tindoukkaru xian	IN	Tamil Nadu	10.369	77.980	293
+Dindigul	tintukkal	IN	Tamil Nadu	10.369	77.980	293
+Tin Shui Wai		HK	Yuen Long	22.457	114.002	286
+Tin Shui Wai	Tianshui Wei	HK	Yuen Long	22.457	114.002	286
+Tin Shui Wai	Tin Shui Vai	HK	Yuen Long	22.457	114.002	286
+Tin Shui Wai	tian shui tong	HK	Yuen Long	22.457	114.002	286
+Tin Shui Wai	tian shui wei	HK	Yuen Long	22.457	114.002	286
+Petaẖ Tiqva	Tigrah	IL	Central District	32.089	34.887	270
+Petaẖ Tiqva	Tiqva	IL	Central District	32.089	34.887	270
+Hà Tĩnh	Tĩnh	VN	Hà Tĩnh Province	18.343	105.906	266
+Buffalo	Tick-e-ack-gou-ga	US	New York	42.886	-78.878	258
+Thiès Nones	Ties Nones	SN	Thies	14.783	-16.967	252
+Thika	Tik	KE	Nairobi County	-1.033	37.069	251
+Timişoara		RO	Timiș County	45.754	21.226	251
+Timişoara	Timishoara	RO	Timiș County	45.754	21.226	251
+Timişoara	Timisvar	RO	Timiș County	45.754	21.226	251
+Timişoara	timishiwara	RO	Timiș County	45.754	21.226	251
+Timişoara	timiso'ara	RO	Timiș County	45.754	21.226	251
+Timişoara	timisora	RO	Timiș County	45.754	21.226	251
+Timişoara	timisoyara	RO	Timiș County	45.754	21.226	251
+Timişoara	timisyoala	RO	Timiș County	45.754	21.226	251
+Tiruvottiyūr		IN	Tamil Nadu	13.158	80.302	249
+Tiruvottiyūr	Tiruvattiyur	IN	Tamil Nadu	13.158	80.302	249
+Tiruvottiyūr	Tiruvottijur	IN	Tamil Nadu	13.158	80.302	249
+Thị Trấn Đông Triều	Ti Tran Zong Trieu	VN	Quảng Ninh	21.082	106.514	249
+Tehuacán	ti wa kan	MX	Puebla	18.464	-97.397	249
+Trabzon	Tirabson	TR	Trabzon	41.005	39.727	244
+Trabzon	Tirabzon	TR	Trabzon	41.005	39.727	244
+Trabzon	tirabizoni	TR	Trabzon	41.005	39.727	244
+Chigasaki	Tigasaki	JP	Kanagawa	35.336	139.404	243
+Chigasaki	Tigasaki-chhi	JP	Kanagawa	35.336	139.404	243
+Podgorica	Titograd	ME	Podgorica	42.441	19.263	237
+Jiayuguan	Tia-jue-kuan	CN	Gansu	39.811	98.286	232
+Jiayuguan	Ťia-jü-kuan	CN	Gansu	39.811	98.286	232
+Tripoli	tiriፖli	LB	North Lebanon	34.434	35.844	229
+Jinchang	Tin-cchang	CN	Gansu	38.501	102.194	229
+Jingling	Tianmen	CN	Hubei	30.650	113.100	225
+Paradise	tian tang shi	US	Nevada	36.097	-115.147	223
+El Tigre	Tigre	VE	Anzoátegui	8.889	-64.253	222
+Tilburg		NL	North Brabant	51.556	5.091	222
+Tilburg	Tilburch	NL	North Brabant	51.556	5.091	222
+Tilburg	Tilburga	NL	North Brabant	51.556	5.091	222
+Tilburg	Tilburgas	NL	North Brabant	51.556	5.091	222
+Tilburg	Tilburgo	NL	North Brabant	51.556	5.091	222
+Tilburg	Tilia	NL	North Brabant	51.556	5.091	222
+Tilburg	tilbwileuheu	NL	North Brabant	51.556	5.091	222
+Tilburg	tiruburufu	NL	North Brabant	51.556	5.091	222
+Des Moines	ti moyin	US	Iowa	41.601	-93.609	214
+Târgu Mureş	Tirgu Mures	RO	Mureș County	46.542	24.557	213
+Târgu Mureş	Tirgu-Muresh	RO	Mureș County	46.542	24.557	213
+Nishi-Tokyo-shi	tian wu shi	JP	Tokyo	35.725	139.538	207
+Kon Tum	Tinh Kontum	VN	Quang Ngai	14.355	108.008	206
+Biskra	Tibeskert	DZ	Biskra	34.850	5.728	205
+Xizhi	Tich Chi	TW	Taipei	25.066	121.660	205
+Trieste	Tit-li-nga-su-thit	IT	Friuli Venezia Giulia	45.650	13.777	204
+Ahmadpur East	Timur Ahmedpur	PK	Punjab	29.143	71.258	197
+Tébessa	Tibissa	DZ	Tébessa	35.404	8.124	194
+Cidade Tiradentes	Tiradentes	BR	São Paulo	-23.585	-46.401	192
+Guixi	Tien-ch'iang	CN	Chongqing	30.334	107.345	189
+Guixi	Tien-chiang-hsien	CN	Chongqing	30.334	107.345	189
+Guixi	Tien-chiang-hsien-ch'eng	CN	Chongqing	30.334	107.345	189
+Guixi	Tienkiang	CN	Chongqing	30.334	107.345	189
+Guixi	Tienkiang-hsien	CN	Chongqing	30.334	107.345	189
+Getafe	Tituacia	ES	Madrid	40.306	-3.733	188
+Tirmiz		UZ	Surxondaryo Region	37.224	67.278	183
+Thị Trấn Đại Từ	Ti Tran Zai Tu	VN	Thai Nguyen	21.634	105.638	179
+Tiaret		DZ	Tiaret	35.371	1.317	179
+Tiaret	Tiaretas	DZ	Tiaret	35.371	1.317	179
+Tiaret	Tijarat	DZ	Tiaret	35.371	1.317	179
+Tiaret	ti ya lei te	DZ	Tiaret	35.371	1.317	179
+Tiaret	ti'areta	DZ	Tiaret	35.371	1.317	179
+Tiaret	tiareto	DZ	Tiaret	35.371	1.317	179
+Tiaret	tiyareta	DZ	Tiaret	35.371	1.317	179
+Tiaret	tiyareti	DZ	Tiaret	35.371	1.317	179
+Timon		BR	Maranhão	-5.094	-42.837	174
+Tlemcen	Tilimsan	DZ	Tlemcen	34.878	-1.315	174
+Tlemcen	Tilimsen	DZ	Tlemcen	34.878	-1.315	174
+Tlemcen	tileምseni	DZ	Tlemcen	34.878	-1.315	174
+Temirtau	tie mi er tao	KZ	Karaganda	50.052	72.955	171
+Hollywood	Tinseltown	US	California	34.098	-118.327	168
+Tongzhou	Tingchow	CN	Beijing	39.904	116.662	163
+Tiraspol		MD	Transnistria	46.843	29.628	157
+Tiraspol	Tiraspole	MD	Transnistria	46.843	29.628	157
+Tiraspol	Tiraspoli	MD	Transnistria	46.843	29.628	157
+Tiraspol	Tiraspolis	MD	Transnistria	46.843	29.628	157
+Tiraspol	Tiraspolo	MD	Transnistria	46.843	29.628	157
+Tiraspol	ti ras pxl	MD	Transnistria	46.843	29.628	157
+Tiraspol	tilaseupol	MD	Transnistria	46.843	29.628	157
+Tiraspol	tirasapala	MD	Transnistria	46.843	29.628	157
+Tiraspol	tirasapola	MD	Transnistria	46.843	29.628	157
+Tiraspol	tirasiፖል	MD	Transnistria	46.843	29.628	157
+Tiraspol	tiraspola	MD	Transnistria	46.843	29.628	157
+Tiraspol	tirasupori	MD	Transnistria	46.843	29.628	157
+Thị Trấn Thuận Châu	Ti Tran Tuan Chau	VN	Sơn La Province	21.438	103.690	153
+Dingzhou	Ting	CN	Hebei	38.515	114.987	153
+Dingzhou	Ting-hsien	CN	Hebei	38.515	114.987	153
+Dingzhou	Ting-hsien-ch'eng-kuan	CN	Hebei	38.515	114.987	153
+Dingzhou	Tingchow	CN	Hebei	38.515	114.987	153
+Dili	tili	TL	Dili Municipality	-8.559	125.574	150
+Dibrugarh	tiprukar	IN	Assam	27.480	94.908	145
+Tiruvannamalai		IN	Tamil Nadu	12.227	79.075	145
+Tiruvannamalai	Tirruvannamalai	IN	Tamil Nadu	12.227	79.075	145
+Tiruvannamalai	Tiruvannamalaj	IN	Tamil Nadu	12.227	79.075	145
+Tiruvannamalai	tiruvuan'namarai	IN	Tamil Nadu	12.227	79.075	145
+Tịnh Biên		VN	An Giang	10.596	104.937	143
+Tịnh Biên	Tinkh Bien	VN	An Giang	10.596	104.937	143
+Timika		ID	Central Papua	-4.614	136.677	143
+Timika	Timoeka	ID	Central Papua	-4.614	136.677	143
+Timika	Timuka	ID	Central Papua	-4.614	136.677	143
+Tyre	Tir	LB	South Governorate	33.273	35.194	135
+Tyre	Tiro	LB	South Governorate	33.273	35.194	135
+Tyre	tirusu	LB	South Governorate	33.273	35.194	135
+Tychy	Tichau	PL	Silesia	50.137	18.966	130
+Tychy	Tihi	PL	Silesia	50.137	18.966	130
+Tychy	Tikhi	PL	Silesia	50.137	18.966	130
+Tychy	tixa	PL	Silesia	50.137	18.966	130
+Titāgarh		IN	West Bengal	22.743	88.373	128
+Titāgarh	Titagarkh	IN	West Bengal	22.743	88.373	128
+Kent	Titusville	US	Washington	47.381	-122.235	127
+Titiwangsa		MY	Kuala Lumpur	3.178	101.703	122
+Titiwangsa	Titivangsa	MY	Kuala Lumpur	3.178	101.703	122
+Almirante Tamandaré	Timaneira	BR	Paraná	-25.325	-49.310	120
+Almirante Tamandaré	Timoneira	BR	Paraná	-25.325	-49.310	120
+Tigwav		HT	Ouest	18.431	-72.865	118
+Tigwav	Tigvav	HT	Ouest	18.431	-72.865	118
+Tinsukia		IN	Assam	27.489	95.360	116
+Tinsukia	Tinsukija	IN	Assam	27.489	95.360	116
+Tinaquillo		VE	Cojedes	9.919	-68.305	116
+Tinaquillo	Tinakil'o	VE	Cojedes	9.919	-68.305	116
+Tianfu		CN	Shandong	37.264	122.052	115
+Tianfu	Tianfu Jiedao	CN	Shandong	37.264	122.052	115
+Tianfu	tian fu	CN	Shandong	37.264	122.052	115
+Tianfu	tian fu jie dao	CN	Shandong	37.264	122.052	115
+Nova Serrana	tito pinto	BR	Minas Gerais	-19.876	-44.984	115
+Pleiku	Tinh Pleiku	VN	Gia Lai	13.983	108.000	114
+Bender	Tighina	MD	Bender Municipality	46.832	29.477	110
+Bender	Tigina	MD	Bender Municipality	46.832	29.477	110
+Didao	Ti-tao	CN	Heilongjiang	45.347	130.837	110
+Trincomalee	ting ke ma li	LK	Eastern Province	8.578	81.229	108
+Trincomalee	tirinikwemale	LK	Eastern Province	8.578	81.229	108
+Trincomalee	tirukkeanamala	LK	Eastern Province	8.578	81.229	108
+Trincomalee	tirukkonamalai	LK	Eastern Province	8.578	81.229	108
+Tieli		CN	Heilongjiang	46.975	128.048	108
+Tieli	Tieli Shi	CN	Heilongjiang	46.975	128.048	108
+Tieli	Tieli Zhen	CN	Heilongjiang	46.975	128.048	108
+Tieli	tie li	CN	Heilongjiang	46.975	128.048	108
+Tieli	tie li shi	CN	Heilongjiang	46.975	128.048	108
+Tieli	tie li zhen	CN	Heilongjiang	46.975	128.048	108
+Tizi Ouzou		DZ	Tizi Ouzou	36.712	4.046	104
+Tizi Ouzou	Tizi Uzou	DZ	Tizi Ouzou	36.712	4.046	104
+Tizi Ouzou	Tizi Uzu	DZ	Tizi Ouzou	36.712	4.046	104
+Tizi Ouzou	Tizi Wuzu	DZ	Tizi Ouzou	36.712	4.046	104
+Tizi Ouzou	ti ji wu zu	DZ	Tizi Ouzou	36.712	4.046	104
+Tizi Ouzou	tiji o'uju	DZ	Tizi Ouzou	36.712	4.046	104
+Tizi Ouzou	tiji uju	DZ	Tizi Ouzou	36.712	4.046	104
+Tizi Ouzou	tijiuju	DZ	Tizi Ouzou	36.712	4.046	104
+Tizi Ouzou	tiji・uzu	DZ	Tizi Ouzou	36.712	4.046	104
+Tizi Ouzou	tizi ozu	DZ	Tizi Ouzou	36.712	4.046	104
+Tizi Ouzou	tizi ʿoውzu	DZ	Tizi Ouzou	36.712	4.046	104
+Chikushino-shi	Tikusino	JP	Fukuoka	33.496	130.516	103
+Tivaouane		SN	Thies	14.952	-16.815	103
+Tivaouane	Tivauane	SN	Thies	14.952	-16.815	103
+Tivaouane	Tiwawan	SN	Thies	14.952	-16.815	103
+Ţimā		EG	Sohag	26.908	31.435	101
+Chikusei	Tikusei-chhi	JP	Ibaraki	36.316	139.982	101
+Chikusei	Tikusej	JP	Ibaraki	36.316	139.982	101
+Hà Tiên	Tiên	VN	An Giang	10.383	104.488	101
+Tiébo		SN	Diourbel Region	14.633	-16.233	100
+Sino-Singapore Tianjin Eco-city	Tianjin Eco city	CN	Tianjin	39.153	117.784	100
+Dipalpur	tipalpur	PK	Punjab	30.670	73.653	100
+Thimphu	Timbu	BT	Thimphu District	27.466	89.642	99
+Thimphu	Timbuo	BT	Thimphu District	27.466	89.642	99
+Thimphu	Timfou	BT	Thimphu District	27.466	89.642	99
+Thimphu	Timfu	BT	Thimphu District	27.466	89.642	99
+Thimphu	Timphu	BT	Thimphu District	27.466	89.642	99
+Thimphu	Timpou (therine) Pounaka (cheimerine)	BT	Thimphu District	27.466	89.642	99
+Thimphu	Timpu	BT	Thimphu District	27.466	89.642	99
+Thimphu	ting bu	BT	Thimphu District	27.466	89.642	99
+Thimphu	tinpu	BT	Thimphu District	27.466	89.642	99
+Chitose	Titose	JP	Hokkaido	42.819	141.652	98
+Chitose	Titose-chhi	JP	Hokkaido	42.819	141.652	98
+Tiruchengode		IN	Tamil Nadu	11.380	77.894	95
+Tiruchengode	tiluchengodeu	IN	Tamil Nadu	11.380	77.894	95
+Tiruchengode	tiruccenkotu	IN	Tamil Nadu	11.380	77.894	95
+Tiruchengode	tirucen'gode	IN	Tamil Nadu	11.380	77.894	95
+Tiruchengode	tirucenagore	IN	Tamil Nadu	11.380	77.894	95
+Tiruchengode	tirucengod	IN	Tamil Nadu	11.380	77.894	95
+Tiruchengode	tirucengoda	IN	Tamil Nadu	11.380	77.894	95
+Tiruchengode	tirucengode	IN	Tamil Nadu	11.380	77.894	95
+Tiruchengode	tiruchengodde	IN	Tamil Nadu	11.380	77.894	95
+Tiko		CM	South-West	4.075	9.360	95
+Tiflet		MA	Rabat-Salé-Kénitra	33.895	-6.306	95
+Bayan Hot	Ting-yuan-ying	CN	Inner Mongolia	38.839	105.669	94
+Tübingen	Tibingen	DE	Baden-Wurttemberg	48.523	9.052	92
+Tübingen	Tibingene	DE	Baden-Wurttemberg	48.523	9.052	92
+Tübingen	Tiubingenas	DE	Baden-Wurttemberg	48.523	9.052	92
+Macon	Tiger Town	US	Georgia	32.841	-83.632	91
+Trenton	tireniteni	US	New Jersey	40.217	-74.743	90
+Taikkyi	titekyeemyahoet	MM	Yangon	17.314	95.963	88
+Tiefu		CN	Jiangsu	34.533	118.033	88
+Tiefu	Tiefosi	CN	Jiangsu	34.533	118.033	88
+Tlaxcala	tilakisikala	MX	Tlaxcala	19.318	-98.238	85
+Chita	Tita	JP	Aichi	35.003	136.864	84
+Chita	Tita-chhi	JP	Aichi	35.003	136.864	84
+Trinidad	tirinidadi	BO	Beni Department	-14.832	-64.903	84
+Timbuktu		ML	Tombouctou	16.773	-3.007	84
+Timbuktu	Timbocto	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	Timboctu	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	Timboektoe	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	Timbouctou	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	Timbuctoo	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	Timbuctu	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	Timbuktuo	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	Timpouktou	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	Tiombuctu	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	tibakatu	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	timabuktu	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	timbakatu	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	timbaktu	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	timbugtu	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	timpaktu	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	ting ba ke tu	ML	Tombouctou	16.773	-3.007	84
+Timbuktu	tiምbukitu	ML	Tombouctou	16.773	-3.007	84
+Amakusa	tian cao	JP	Kumamoto	32.459	130.193	83
+Amakusa	tian cao shi yi suo	JP	Kumamoto	32.459	130.193	83
+Tanashichō	tian wu ding	JP	Tokyo	35.729	139.538	82
+Timóteo		BR	Minas Gerais	-19.581	-42.650	82
+Timóteo	Timofej	BR	Minas Gerais	-19.581	-42.650	82
+Timóteo	Timoteu	BR	Minas Gerais	-19.581	-42.650	82
+Timóteo	Timothea	BR	Minas Gerais	-19.581	-42.650	82
+Timóteo	tima'ote'o	BR	Minas Gerais	-19.581	-42.650	82
+Tiznit		MA	Souss-Massa	29.697	-9.732	82
+Tiznit	Tiznitas	MA	Souss-Massa	29.697	-9.732	82
+Tiznit	ti zi ni te	MA	Souss-Massa	29.697	-9.732	82
+Tīkamgarh		IN	Madhya Pradesh	24.743	78.831	79
+Tianguá		BR	Ceará	-3.732	-40.992	77
+Srivilliputhur	tiruvilliputtur	IN	Tamil Nadu	9.513	77.634	75
+Trujillo Alto	tiruhilo ʿaልto	PR	Trujillo Alto	18.355	-66.007	75
+Beidao	Tianshui	CN	Gansu	34.569	105.893	75
+Birobidzhan	Tikhon'kaya Stantsiya	RU	Jewish Autonomous Oblast	48.793	132.920	74
+Birobidzhan	Tikhou'kaya Stantsiya	RU	Jewish Autonomous Oblast	48.793	132.920	74
+Târgu Jiu	Tirgu Jiu	RO	Gorj County	45.050	23.283	74
+Târgu Jiu	Tirgu Ziu	RO	Gorj County	45.050	23.283	74
+Târgu Jiu	Tirgu-Zhiu	RO	Gorj County	45.050	23.283	74
+Târgu Jiu	Tirnkou Ziou	RO	Gorj County	45.050	23.283	74
+Tindivanam		IN	Tamil Nadu	12.234	79.656	73
+Tindivanam	Tindivangam	IN	Tamil Nadu	12.234	79.656	73
+Tindivanam	Tinthirivanam	IN	Tamil Nadu	12.234	79.656	73
+Tindivanam	tintivanam	IN	Tamil Nadu	12.234	79.656	73
+Chiryū	Tirju	JP	Aichi	35.000	137.033	72
+Chiryū	Tiryu-chhi	JP	Aichi	35.000	137.033	72
+Trujillo	tiruhilo	VE	Trujillo	9.366	-70.437	71
+Tenri	tian li	JP	Nara	34.583	135.833	71
+Tenri	tian li shi	JP	Nara	34.583	135.833	71
+Tanabe	tian bian	JP	Wakayama	33.733	135.367	71
+Tanabe	tian bian shi	JP	Wakayama	33.733	135.367	71
+Tianliu		CN	Shandong	37.000	118.783	67
+Târgovişte	Tirgovics	RO	Dâmbovița County	44.925	25.457	67
+Târgovişte	Tirgoviste	RO	Dâmbovița County	44.925	25.457	67
+Trang	tiraniግ	TH	Trang	7.556	99.611	67
+Tēpī	Tippi	ET	South West Ethiopia Peoples' Region	7.200	35.450	67
+Tissemsilt		DZ	Tissemsilt	35.607	1.811	66
+Tissemsilt	tis'semasilta	DZ	Tissemsilt	35.607	1.811	66
+Tissemsilt	tisemasilata	DZ	Tissemsilt	35.607	1.811	66
+Tissemsilt	tisemushiruto	DZ	Tissemsilt	35.607	1.811	66
+Tissemsilt	tiseምsiልti	DZ	Tissemsilt	35.607	1.811	66
+Tanabe	tian bian	JP	Kyoto	34.822	135.766	66
+Pavia	Ticinum	IT	Lombardy	45.192	9.159	66
+Tendō	tian tong	JP	Yamagata	38.354	140.370	65
+Tianzhuang		CN	Shandong	36.796	119.737	65
+Tianzhuang	tian zhuang	CN	Shandong	36.796	119.737	65
+Vīrarāghavapuram	Tiruverkadu	IN	Tamil Nadu	13.073	80.108	65
+Tomigusuku	Timigusuku	JP	Okinawa	26.186	127.682	65
+Tikhoretsk		RU	Krasnodar Krai	45.853	40.119	64
+Tikhoretsk	Tichoreck	RU	Krasnodar Krai	45.853	40.119	64
+Tikhoretsk	Tichoretsk	RU	Krasnodar Krai	45.853	40.119	64
+Tikhoretsk	Tichorezk	RU	Krasnodar Krai	45.853	40.119	64
+Tikhoretsk	Tichorieck	RU	Krasnodar Krai	45.853	40.119	64
+Tikhoretsk	Tihhoretsk	RU	Krasnodar Krai	45.853	40.119	64
+Tikhoretsk	Tihoreck	RU	Krasnodar Krai	45.853	40.119	64
+Tikhoretsk	Tihoretk	RU	Krasnodar Krai	45.853	40.119	64
+Tikhoretsk	Tijoretsk	RU	Krasnodar Krai	45.853	40.119	64
+Tikhoretsk	Tikhorec'k	RU	Krasnodar Krai	45.853	40.119	64
+Tikhoretsk	Tikhoreck	RU	Krasnodar Krai	45.853	40.119	64
+Tikhoretsk	Tixoretsk	RU	Krasnodar Krai	45.853	40.119	64
+Tirupattur		IN	Tamil Nadu	12.492	78.568	64
+Užice	Titovo Uzice	RS	Central Serbia	43.859	19.849	64
+Trnava	tirinava	SK	Trnava Region	48.378	17.586	63
+Tiquipaya		BO	Cochabamba	-17.338	-66.216	63
+Tiquipaya	Tikipaya	BO	Cochabamba	-17.338	-66.216	63
+Tiquipaya	Tinquipaya	BO	Cochabamba	-17.338	-66.216	63
+Tinongan		PH	Western Visayas	10.215	123.035	62
+Tinongan	Tinungan	PH	Western Visayas	10.215	123.035	62
+Tikhvin		RU	Leningradskaya Oblast'	59.639	33.526	62
+Tikhvin	Tichvin	RU	Leningradskaya Oblast'	59.639	33.526	62
+Tikhvin	Tichvina	RU	Leningradskaya Oblast'	59.639	33.526	62
+Tikhvin	Tichwin	RU	Leningradskaya Oblast'	59.639	33.526	62
+Tikhvin	Tihvin	RU	Leningradskaya Oblast'	59.639	33.526	62
+Tikhvin	Tihvina	RU	Leningradskaya Oblast'	59.639	33.526	62
+Tikhvin	Tihvinae	RU	Leningradskaya Oblast'	59.639	33.526	62
+Tikhvin	Tijvin	RU	Leningradskaya Oblast'	59.639	33.526	62
+Tikhvin	Tikhvine	RU	Leningradskaya Oblast'	59.639	33.526	62
+Tikhvin	Tikhvinu	RU	Leningradskaya Oblast'	59.639	33.526	62
+Tikhvin	tiheubin	RU	Leningradskaya Oblast'	59.639	33.526	62
+Tríkala	Tirhala	GR	Thessaly	39.555	21.768	62
+Tianchang		CN	Hebei	37.998	114.016	61
+Tianchang	Tianchang Zhen	CN	Hebei	37.998	114.016	61
+Chichibu	Titibu	JP	Saitama	35.990	139.076	61
+Chichibu	Titibu-chhi	JP	Saitama	35.990	139.076	61
+Chichibu	Titubunomiya	JP	Saitama	35.990	139.076	61
+Tiptūr		IN	Karnataka	13.256	76.478	61
+Tianpeng		CN	Sichuan	30.987	103.939	61
+Tianpeng	tian peng	CN	Sichuan	30.987	103.939	61
+Dingjia	Ting-chia	CN	Chongqing	29.409	106.142	61
+Tahara	tian yuan	JP	Aichi	34.668	137.267	60
+Tahara	tian yuan shi	JP	Aichi	34.668	137.267	60
+Chikuma	Tikuma	JP	Nagano	36.527	138.089	59
+Chikuma	Tikuma-chhi	JP	Nagano	36.527	138.089	59
+Veliko Tŭrnovo	Tirnovo	BG	Veliko Tarnovo	43.081	25.629	59
+Thiruvarur	Tirnvalur	IN	Tamil Nadu	10.773	79.637	59
+Thiruvarur	Tiruvalur	IN	Tamil Nadu	10.773	79.637	59
+Thiruvarur	Tiruvarur	IN	Tamil Nadu	10.773	79.637	59
+Thiruvarur	tiruvarura	IN	Tamil Nadu	10.773	79.637	59
+Thiruvarur	tiruvaruru	IN	Tamil Nadu	10.773	79.637	59
+Thiruvarur	tiruvuaruru	IN	Tamil Nadu	10.773	79.637	59
+Trenčín	tirenicini	SK	Trenčín Region	48.895	18.044	58
+Dingtao	Ting-t'ao	CN	Shandong	35.074	115.566	58
+Dingtao	Ting-t'ao-hsien	CN	Shandong	35.074	115.566	58
+Veles	Titov Veles	MK	Veles	41.717	21.772	58
+Tiruvalla		IN	Kerala	9.382	76.575	57
+Tinley Park		US	Illinois	41.573	-87.784	57
+Tinley Park	Tinleypark	US	Illinois	41.573	-87.784	57
+Tinley Park	Tinli Park	US	Illinois	41.573	-87.784	57
+Tilhar		IN	Uttar Pradesh	27.963	79.738	57
+Tirūrangādi		IN	Kerala	11.043	75.923	57
+Chino	Tino	JP	Nagano	35.994	138.154	56
+Chino	Tino-chhi	JP	Nagano	35.994	138.154	56
+Tiruvallur		IN	Tamil Nadu	13.144	79.909	56
+Tiruvallur	Tiruvellore	IN	Tamil Nadu	13.144	79.909	56
+Tiruvallur	tiluballuleu	IN	Tamil Nadu	13.144	79.909	56
+Tiruvallur	tirubharura	IN	Tamil Nadu	13.144	79.909	56
+Tiruvallur	tiruvallura	IN	Tamil Nadu	13.144	79.909	56
+Tiruvallur	tiruvalluru	IN	Tamil Nadu	13.144	79.909	56
+Tiruvallur	tiruvuarruru	IN	Tamil Nadu	13.144	79.909	56
+Tirur		IN	Kerala	10.914	75.921	56
+Tirur	Tirur Station	IN	Kerala	10.914	75.921	56
+Tirur	tirura	IN	Kerala	10.914	75.921	56
+Tirhanimîne		MA	Tanger-Tetouan-Al Hoceima	35.236	-3.955	56
+Tønsberg	Tionsbergas	NO	Vestfold	59.268	10.408	55
+Tiruttangal		IN	Tamil Nadu	9.483	77.833	55
+Timashyovsk		RU	Krasnodar Krai	45.617	38.945	54
+Timashyovsk	Timashevsk	RU	Krasnodar Krai	45.617	38.945	54
+Timashyovsk	Timashjovsk	RU	Krasnodar Krai	45.617	38.945	54
+Timashyovsk	Timashyovskaya	RU	Krasnodar Krai	45.617	38.945	54
+Timashyovsk	Timasjevsk	RU	Krasnodar Krai	45.617	38.945	54
+Timashyovsk	Timoschewskaja	RU	Krasnodar Krai	45.617	38.945	54
+Timashyovsk	Timoshevskaya	RU	Krasnodar Krai	45.617	38.945	54
+Tingo María		PE	Huánuco Department	-9.295	-75.996	53
+Tingo María	Tinku Mariya	PE	Huánuco Department	-9.295	-75.996	53
+Tingo María	ting ge ma li ya	PE	Huánuco Department	-9.295	-75.996	53
+Tengréla	Tingrela	CI	Savanes District	10.481	-6.407	52
+Tres Arroyos	tiresi ʿeroyosi	AR	Buenos Aires	-38.377	-60.276	52
+Tiberias		IL	Northern District	32.794	35.532	52
+Tiberias	Tiberiada	IL	Northern District	32.794	35.532	52
+Tiberias	Tiberiade	IL	Northern District	32.794	35.532	52
+Tiberias	Tiberiades	IL	Northern District	32.794	35.532	52
+Tiberias	Tiberiado	IL	Northern District	32.794	35.532	52
+Tiberias	Tiberija	IL	Northern District	32.794	35.532	52
+Tiberias	Tiberijada	IL	Northern District	32.794	35.532	52
+Tiberias	Tiberijas	IL	Northern District	32.794	35.532	52
+Tiberias	Tiberiya	IL	Northern District	32.794	35.532	52
+Tiberias	Tiberya	IL	Northern District	32.794	35.532	52
+Tiberias	Tiveriada	IL	Northern District	32.794	35.532	52
+Tiberias	ti bi li ya	IL	Northern District	32.794	35.532	52
+Tiberias	tibeliaseu	IL	Northern District	32.794	35.532	52
+Tiberias	tiperiyu	IL	Northern District	32.794	35.532	52
+Tiu Keng Leng		HK	Kwun Tong District	22.299	114.251	52
+Tiu Keng Leng	Tiaojingling	HK	Kwun Tong District	22.299	114.251	52
+Tiu Keng Leng	Tiu Keng Wan	HK	Kwun Tong District	22.299	114.251	52
+Tagawa	tian chuan	JP	Fukuoka	33.633	130.800	52
+Tagawa	tian chuan shi	JP	Fukuoka	33.633	130.800	52
+Tijucas		BR	Santa Catarina	-27.241	-48.634	52
+Tijucas	Tizhukas	BR	Santa Catarina	-27.241	-48.634	52
+Tigard		US	Oregon	45.431	-122.771	51
+Tigard	Tigurd	US	Oregon	45.431	-122.771	51
+Tirumangalam		IN	Tamil Nadu	9.823	77.984	51
+Tirupparangunram		IN	Tamil Nadu	9.882	78.073	50
+Tirupparangunram	Tiruparankundram	IN	Tamil Nadu	9.882	78.073	50
+Tirupparangunram	Tirupparankunram	IN	Tamil Nadu	9.882	78.073	50
+Tipitapa		NI	Managua Department	12.197	-86.097	50
+Vinhomes Times City	Times City	VN	Hanoi	20.994	105.868	50
+Vinhomes Times City	Times City-Parkhill	VN	Hanoi	20.994	105.868	50
+Titao		BF	Nord	13.767	-2.067	48
+Tierra Blanca		MX	Veracruz	18.448	-96.359	48
+Tire		TR	İzmir Province	38.089	27.735	47
+Tipton		GB	England	52.530	-2.068	47
+Tighri		IN	Delhi	28.512	77.241	47
+Tizimín		MX	Yucatán	21.143	-88.152	47
+Timbaúba		BR	Pernambuco	-7.505	-35.318	46
+Timbó		BR	Santa Catarina	-26.823	-49.272	46
+Tinghir		MA	Drâa-Tafilalet	31.515	-5.533	46
+Tindouf		DZ	Tindouf	27.671	-8.147	46
+Titusville		US	Florida	28.612	-80.808	45
+Ṭikāpur		NP	Sudurpashchim Pradesh	28.528	81.118	45
+Tizayuca		MX	Hidalgo	19.842	-98.981	43
+Tikrīt		IQ	Salah ad Din	34.616	43.679	42
+Tieqiao		CN	Chongqing	31.040	108.134	42
+Timmins		CA	Ontario	48.467	-81.333	42
+Tiancheng		CN	Chongqing	30.868	108.370	42
+Tine Biougra		MA	Souss-Massa	30.209	-9.379	41
+Timizart		DZ	Tizi Ouzou	36.800	4.267	41
+Tiel		NL	Gelderland	51.887	5.429	41
+Tighenif		DZ	Mascara	35.417	0.330	40
+Tirkadavūr		IN	Kerala	8.924	76.591	39
+Tinaco		VE	Cojedes	9.699	-68.433	38
+Tirupati NMA		IN	Andhra Pradesh	13.632	79.486	38
+Tietê		BR	São Paulo	-23.102	-47.715	38
+Tinnanūr		IN	Tamil Nadu	13.114	80.027	37
+Tilda Newra		IN	Chhattisgarh	21.553	81.802	37
+Tit Mellil		MA	Casablanca-Settat	33.558	-7.486	36
+Tibati		CM	Adamaoua	6.465	12.628	36
+Tiassalé		CI	Lagunes District	5.898	-4.823	35
+Tianzhong		TW	Taiwan	23.858	120.586	35
+Ti Port-de-Paix		HT	Nord-Ouest	19.933	-72.833	35
+Tibiri		NE	Maradi Region	13.563	7.048	35
+Titlāgarh		IN	Odisha	20.290	83.152	34
+Ticul		MX	Yucatán	20.399	-89.535	33
+Tiruchchendur		IN	Tamil Nadu	8.497	78.119	32
+Tirat Karmel		IL	Haifa	32.760	34.969	32
+Tienen		BE	Flanders	50.807	4.938	32
+Tirumuruganpūndi		IN	Tamil Nadu	11.165	77.308	32
+Tigre		AR	Buenos Aires	-34.426	-58.580	31
+Tianfu		CN	Chongqing	29.874	106.498	31
+Tillabéri		NE	Tillabéri Region	14.207	1.454	31
+Tifrā		IN	Chhattisgarh	22.063	82.131	30
+Tirukkoyilur		IN	Tamil Nadu	11.966	79.203	30
+Tianducheng		CN	Zhejiang	30.389	120.243	30
+Tirukkalikkunram		IN	Tamil Nadu	12.608	80.055	29
+Timaru		NZ	Canterbury	-44.397	171.254	29
+Timbiras		BR	Maranhão	-4.255	-43.941	29
+Tiaoshi		CN	Chongqing	29.277	106.642	29
+Tikil Dingay		ET	Amhara	12.984	37.044	28
+Tizi Gheniff		DZ	Tizi Ouzou	36.588	3.774	28
+Tikkotti		IN	Kerala	11.483	75.617	27
+Tirmitine		DZ	Tizi Ouzou	36.654	3.981	26
+Tierralta		CO	Córdoba	8.174	-76.059	26
+Tianwei		TW	Taiwan	23.893	120.524	26
+Tirāwari		IN	Haryana	29.801	76.928	26
+Tirorā		IN	Maharashtra	21.404	79.926	25
+Tijāra		IN	Rajasthan	27.934	76.855	25
+Tiruppuvanam		IN	Tamil Nadu	9.826	78.258	25
+Tiébissou		CI	Lacs District	7.158	-5.225	24
+Tía Juana		VE	Zulia	10.259	-71.363	24
+Tisaiyanvilai		IN	Tamil Nadu	8.337	77.868	24
+Tiruverumbūr		IN	Tamil Nadu	10.794	78.769	23
+Tiruchanur		IN	Andhra Pradesh	13.607	79.449	23
+Tittagudi		IN	Tamil Nadu	11.407	79.122	23
+Tixtla de Guerrero		MX	Guerrero	17.567	-99.398	23
+Tizi-n-Tleta		DZ	Tizi Ouzou	36.546	4.057	22
+Timurni		IN	Madhya Pradesh	22.371	77.227	22
+Tiverton		GB	England	50.902	-3.492	22
+Timimoun		DZ	Timimoun	29.264	0.236	22
+Tinde		TZ	Shinyanga	-3.883	33.200	22
+Tivoli		IT	Lazio	41.960	12.802	22
+Tīrān		IR	Isfahan	32.703	51.154	22
+Timbiquí		CO	Cauca Department	2.772	-77.665	22
+Tiom		ID	Highland Papua	-3.924	138.455	21
+Tinja		TN	Bizerte Governorate	37.160	9.761	21
+Tibagi		BR	Paraná	-24.509	-50.414	21
+Tilpat		IN	Haryana	28.465	77.333	21
+Tīlīlī		ET	Amhara	10.850	37.017	20
+Timayy al Imdīd		EG	Dakahlia	30.944	31.529	20
+Timotes		VE	Mérida	8.982	-70.739	20
+Ticinese		IT	Lombardy	45.450	9.182	20
+Tías		ES	Canary Islands	28.961	-13.645	20
+Time		NO	Rogaland	58.733	5.700	20
+Tirumeshi		IN	Tamil Nadu	13.053	80.060	20
+Tiruppālai		IN	Tamil Nadu	9.978	78.133	19
+Tielt		BE	Flanders	50.999	3.327	19
+Tiruvattār		IN	Tamil Nadu	8.331	77.267	19
+Tiruvankod		IN	Tamil Nadu	8.245	77.301	19
+Tillsonburg		CA	Ontario	42.860	-80.726	19
+Tiquisate		GT	Escuintla	14.284	-91.361	18
+Tirumala		IN	Andhra Pradesh	13.683	79.350	18
+Tiquisio		CO	Bolívar	8.557	-74.264	18
+Titabor Town		IN	Assam	26.592	94.194	18
+Tizi Rached		DZ	Tizi Ouzou	36.672	4.192	18
+Tinton Falls		US	New Jersey	40.304	-74.100	18
+Times Square		US	New York	40.756	-73.986	18
+Tiffin		US	Ohio	41.114	-83.178	18
+Tijucas do Sul		BR	Paraná	-25.928	-49.180	18
+Tillmans Corner		US	Alabama	30.590	-88.171	17
+Tiszaújváros		HU	Borsod-Abaúj-Zemplén	47.933	21.083	17
+Tirebolu		TR	Giresun	41.007	38.814	17
+Ting Kau		HK	Tsuen Wan	22.370	114.079	17
+Tibau do Sul		BR	Rio Grande do Norte	-6.187	-35.092	17
+Tiwi		PH	Bicol Region	13.459	123.680	17
+Tin Wan		HK	Southern District	22.251	114.147	17
+Tifton		US	Georgia	31.450	-83.508	17
+Tita		BF	Centre-Ouest	11.921	-2.515	16
+Tianjia		CN	Chongqing	30.090	105.857	16
+Tingi		TZ	Ruvuma	-11.300	35.033	16
+Tikri Kalān		IN	Delhi	28.684	76.970	16
+Ṭinṭâne		MR	Hodh El Gharbi	16.395	-10.174	16
+Tieshan		CN	Chongqing	29.689	105.501	16
+Tilst		DK	Central Jutland	56.194	10.113	16
+Titirangi		NZ	Auckland	-36.938	174.656	15
+Tindal		IN	Tamil Nadu	11.317	77.674	15
+Tīrthahalli		IN	Karnataka	13.688	75.245	15
+Tipasa		DZ	Tipaza	36.590	2.449	15
+Tiong Bahru Estate		SG		1.283	103.833	15
+Tirunāgeswaram		IN	Tamil Nadu	10.965	79.429	15
+Tiergarten		DE	State of Berlin	52.517	13.367	15
+Tizapán el Alto		MX	Jalisco	20.159	-103.045	15
+Tianhe		CN	Chongqing	31.288	108.193	15
+Tihuatlan		MX	Veracruz	20.714	-97.533	14
+Tilbury		GB	England	51.462	0.359	14
+Tikkanbankad		IN	Tamil Nadu	8.222	77.273	14
+Tīkri Khurd		IN	Delhi	28.835	77.120	14
+Tikādi		IN	Maharashtra	21.258	79.226	14
+Tirupporūr		IN	Tamil Nadu	12.726	80.190	14
+Tīkri		IN	Uttar Pradesh	29.229	77.355	14
+Tiszavasvári		HU	Szabolcs-Szatmár-Bereg	47.967	21.350	14
+Tinogasta		AR	Catamarca	-28.066	-67.564	14
+Tilang Pur Kotla		IN	Delhi	28.650	77.027	14
+Tingalāchi		IN	Tamil Nadu	8.201	77.304	14
+Tibú		CO	Norte de Santander Department	8.639	-72.736	14
+Tin Hau		HK	Eastern District	22.281	114.192	14
+Timmāpur		IN	Telangana	19.048	78.641	13
+Tidjikja		MR	Tagant	18.556	-11.427	13
+Tinchlik		UZ	Fergana	40.476	71.551	13
+Timberwood Park		US	Texas	29.694	-98.497	13
+Timbo		GN	Mamou Region	10.633	-11.833	13
+Tirumullaivāsal		IN	Tamil Nadu	11.240	79.837	13
+Ticuantepe		NI	Managua Department	12.023	-86.205	13
+Tierra Amarilla		CL	Atacama	-27.466	-70.263	13
+Tigbauan		PH	Western Visayas	10.675	122.378	13
+Tigaon		PH	Bicol Region	13.633	123.497	13
+Tissa		MA	Fes-Meknes	34.288	-4.664	12
+Timberlake		US	Virginia	37.321	-79.258	12
+Tirumalaiyampālaiyam		IN	Tamil Nadu	10.879	76.930	12
+Tidworth		GB	England	51.231	-1.663	12
+Timón		ES	Madrid	40.484	-3.597	12
+Titisee-Neustadt		DE	Baden-Wurttemberg	47.921	8.191	12
+Tiszaföldvár		HU	Jász-Nagykun-Szolnok	46.983	20.250	12
+Tibri		IN	Punjab	32.003	75.451	12
+Timgad		DZ	Batna	35.493	6.470	12
+Tiszakécske		HU	Bács-Kiskun	46.933	20.103	12
+Tibaldi		IT	Lombardy	45.440	9.181	12
+Titron		IN	Uttar Pradesh	29.668	77.324	12
+Tirurāgeswaram		IN	Tamil Nadu	13.009	80.147	12
+Tierra Colorada		MX	Guerrero	17.165	-99.526	12
+Titay		PH	Zamboanga Peninsula	7.812	122.534	11
+Timperley		GB	England	53.400	-2.333	11
+Tirumalarājanpatnam		IN	Puducherry	10.872	79.830	11
+Tibigan		PH	Central Visayas	9.952	123.962	11
+Tiégba		CI	Goh-Djiboua	6.233	-5.653	11
+Tirupananthal		IN	Tamil Nadu	11.092	79.453	11
+Tineo		ES	Asturias	43.338	-6.415	11
+Tixkokob		MX	Yucatán	21.001	-89.395	11
+Tiszafüred		HU	Jász-Nagykun-Szolnok	47.617	20.767	11
+Tiszafüred	Tiszafuered	HU	Jász-Nagykun-Szolnok	47.617	20.767	11
+Tiémélékro		CI	Comoé District	6.492	-4.620	11
+Tielt-Winge		BE	Flanders	50.917	4.884	11
+Timau		KE	Meru County	0.084	37.239	11
+Timrå		SE	Västernorrland	62.487	17.326	10
+Tilogne Tokossel		SN	Matam	15.967	-13.600	10
+Tindwāri		IN	Uttar Pradesh	25.617	80.527	10
+Tinambac		PH	Bicol Region	13.816	123.326	10
+Timberlane		US	Louisiana	29.877	-90.032	10
+Tinqueux		FR	Grand Est	49.250	3.983	10
+Titu		RO	Dâmbovița County	44.650	25.533	10
+Tillicum		CA	British Columbia	48.450	-123.400	10
+Tieupleu		CI	Montagnes	7.041	-8.153	10
+Tirumakūdal Narsipur		IN	Karnataka	12.212	76.902	10
+Timonium		US	Maryland	39.437	-76.620	10
+Tipp City		US	Ohio	39.958	-84.172	10
+Tinajdad		MA	Drâa-Tafilalet	31.508	-5.033	10
+Tiéningboué		CI	Woroba	8.178	-5.721	10
+Tiébiéssou		CI	Lagunes District	5.353	-4.891	10
+Tiruvennanallūr		IN	Tamil Nadu	11.859	79.366	10
+Tirhassaline		MA	Beni Mellal-Khenifra	32.782	-5.653	10
+Tianba		CN	Chongqing	31.401	108.863	10
+Tibbi Jay Singh		PK	Punjab	30.877	73.216	10
+Tirschenreuth		DE	Bavaria	49.883	12.331	9
+Tirukurangudi		IN	Tamil Nadu	8.436	77.566	9
+Tišnov		CZ	South Moravian	49.349	16.424	9
+Tisul’		RU	Kuzbass	55.757	88.311	9
+Tittachcheri		IN	Tamil Nadu	10.867	79.789	9
+Tiburon		US	California	37.874	-122.457	9
+Tiptree		GB	England	51.812	0.745	9
+Tiruvalam		IN	Tamil Nadu	12.982	79.266	9
+Timmendorfer Strand		DE	Schleswig-Holstein	53.995	10.777	9
+Tittangulam		IN	Tamil Nadu	9.171	77.898	9
+Tiruppūndurutti		IN	Tamil Nadu	10.862	79.081	9
+Tirodi		IN	Madhya Pradesh	21.685	79.719	9
+Tiruppālaikudi		IN	Tamil Nadu	9.546	78.917	9
+Tikkurila		FI	Uusimaa	60.293	25.038	9
+Tikaitnagar		IN	Uttar Pradesh	26.946	81.566	9
+Tianguan		CN	Chongqing	28.839	108.460	9
+Tibiri		NE	Dosso Region	13.106	3.998	9
+Tin Wan Estate		HK	Southern District	22.251	114.149	8
+Titz		DE	North Rhine-Westphalia	51.006	6.425	8
+Tikipunga		NZ	Northland	-35.688	174.320	8
+Tibro		SE	Västra Götaland	58.425	14.162	8
+Tionk Essil		SN	Ziguinchor	12.786	-16.522	8
+Tianxingsi		CN	Chongqing	29.352	106.761	8
+Tirano		IT	Lombardy	46.215	10.163	8
+Tikarapāra		IN	Odisha	19.624	83.495	8
+Tiruvengadam		IN	Tamil Nadu	9.259	77.675	8
+Tikam Batu		MY	Kedah	5.587	100.440	8
+Titiribí		CO	Antioquia	6.063	-75.794	8
+Tiékou-Carrefour		CI	Lacs District	6.359	-4.286	8
+Tielou		CN	Gansu	32.907	104.464	8
+Tidāvūr		IN	Tamil Nadu	11.494	78.697	8
+Timaná		CO	Huila Department	1.971	-75.931	8
+Tidaholm		SE	Västra Götaland	58.180	13.958	8
+Tié-Iné		CI	Montagnes	6.901	-7.598	8
+Tiéme		CI	Denguélé District	9.545	-7.318	8
+Tingalpa		AU	Queensland	-27.474	153.127	8
+Tīra Sujānpur		IN	Himachal Pradesh	31.834	76.505	8
+Tiefeng		CN	Chongqing	30.968	108.395	8
+Tilomar		TL	Cova Lima	-9.340	125.113	8
+Tiros		BR	Minas Gerais	-19.004	-45.964	8
+Tibanbang		PH	Davao Region	6.632	126.105	8
+Titābar		IN	Assam	26.601	94.204	8
+Tingambato		MX	Michoacán	19.502	-101.853	8
+Tismana		RO	Gorj County	45.050	22.967	8
+Tiradentes		BR	Minas Gerais	-21.110	-44.178	8
+Ţibăneşti		RO	Iași County	46.917	27.333	8
+Tiverton		US	Rhode Island	41.626	-71.213	8
+Timbó Grande		BR	Santa Catarina	-26.615	-50.674	7
+Tilarán		CR	Guanacaste Province	10.467	-84.968	7
+Titchfield		GB	England	50.851	-1.237	7
+Tila		MX	Chiapas	17.300	-92.426	7
+Ţibana		RO	Iași County	46.983	27.333	7
+Tiana		ES	Catalonia	41.482	2.267	7
+Tileagd		RO	Bihor County	47.067	22.200	7
+Tīr Pul		AF	Herat	34.594	61.269	7
+Tilodih		IN	Jharkhand	24.212	86.247	7
+Tinhou		CI	Montagnes	6.438	-8.156	7
+Tingüindín		MX	Michoacán	19.739	-102.482	7
+Tingüindín	Tingueindin	MX	Michoacán	19.739	-102.482	7
+Tījī		LY	Nalut	32.015	11.355	7
+Tiglauigan		PH	Western Visayas	10.953	123.358	7
+Titahi Bay		NZ	Wellington Region	-41.100	174.833	7
+Tiegang		CN	Guangdong	22.604	113.882	7
+Tirrenia		IT	Tuscany	43.627	10.292	7
+Ţīs		IR	Sistan and Baluchestan	25.357	60.621	6
+Tivat		ME	Tivat	42.436	18.694	6
+Timiryazevskoye		RU	Tomsk Oblast	56.490	84.878	6
+Titel		RS	Vojvodina	45.206	20.294	6
+Tianchi		CN	Gansu	33.224	104.752	6
+Tiszalök		HU	Szabolcs-Szatmár-Bereg	48.017	21.383	6
+Tilouline		DZ	Adrar	27.039	-0.094	6
+Tittmoning		DE	Bavaria	48.062	12.768	6
+Tinganga		KE	Kiambu County	-1.130	36.814	6
+Tichla		EH		21.584	-14.972	6
+Tin Ma Court		HK	Wong Tai Sin District	22.343	114.187	6
+Tinaan		PH	Central Visayas	11.267	123.750	6
+Tiapoum		CI	Comoé District	5.136	-3.023	6
+Tinerkouk		DZ	Timimoun	29.716	0.711	6
+Tierp		SE	Uppsala	60.343	17.518	6
+Tierra Buena		US	California	39.149	-121.667	6
+Tirlyanskiy		RU	Bashkortostan Republic	54.211	58.581	6
+Tiksi		RU	Sakha	71.691	128.865	6
+Tianyuan		CN	Chongqing	31.588	109.206	6
+Tilcara		AR	Jujuy	-23.578	-65.395	6
+Tiltil		CL	Santiago Metropolitan	-33.083	-70.929	6
+Timberlea		CA	Nova Scotia	44.662	-63.746	6
+Tiefenbronn		DE	Baden-Wurttemberg	48.824	8.801	6
+Tiszalúc		HU	Borsod-Abaúj-Zemplén	48.038	21.073	6
+Titi		MY	Negeri Sembilan	2.998	102.076	6
+Tigpalay		PH	Zamboanga Peninsula	7.495	122.345	5
+Tilisarao		AR	San Luis	-32.731	-65.291	5
+Tintafor		SL	Northern Province	8.627	-13.215	5
+Tilff		BE	Wallonia	50.564	5.576	5
+Tinana		AU	Queensland	-25.552	152.666	5
+Ţigăneşti		RO	Teleorman County	43.900	25.367	5
+Titusville		US	Pennsylvania	41.627	-79.674	5
+Timber Pines		US	Florida	28.470	-82.603	5
+Timbé do Sul		BR	Santa Catarina	-28.832	-49.846	5
+Tibau		BR	Rio Grande do Norte	-4.837	-37.252	5
+Tinpahār		IN	Jharkhand	24.983	87.733	5
+Tingjiang		CN	Fujian	26.074	119.506	5
+Tierra Nueva		MX	San Luis Potosí	21.669	-100.573	5
+Ţicleni		RO	Gorj County	44.883	23.400	5
+Tignieu		FR	Auvergne-Rhône-Alpes	45.752	5.189	5
+Tibnah		JO	Irbid	32.475	35.731	5
+Tinajo		ES	Canary Islands	29.063	-13.676	5
+Tiakur		ID	Maluku	-8.150	127.795	5
+Tiztoutine		MA	Oriental	34.972	-3.153	5
+Tiemen		CN	Chongqing	30.502	107.711	5
+Ţifeşti		RO	Vrancea	45.850	27.100	5
+Tianguismanalco		MX	Puebla	18.976	-98.449	5
+Tisma		NI	Masaya Department	12.082	-86.017	5
+Tillicoultry		GB	Scotland	56.153	-3.740	5
+Tieganlike		CN	Heilongjiang	39.029	88.190	5
+Tipton		US	Indiana	40.282	-86.041	5
+Tichigan		US	Wisconsin	42.829	-88.198	5
+Tiradentes do Sul		BR	Rio Grande do Sul	-27.394	-54.087	5
+Tiszaalpár		HU	Bács-Kiskun	46.813	19.998	5
+Tinyahuarco		PE	Pasco	-10.768	-76.275	5
+Tielt		BE	Flanders	50.942	4.905	5
+Tiaong		PH	Calabarzon	13.964	121.321	5
+Tillamook		US	Oregon	45.456	-123.846	5
+Tihosuco		MX	Quintana Roo	20.196	-88.374	5
+Tickhill		GB	England	53.432	-1.109	5
+Tiyimeleni A		ZA	Mpumalanga	-24.898	31.208	5
+Tipperary		IE	Munster	52.473	-8.156	5
+Tiszacsege		HU	Hajdú-Bihar	47.700	21.000	5
+Tioroniaradougou		CI	Savanes District	9.354	-5.638	5
+Tīrūr		IR	Hormozgan	27.340	56.956	5
+Tia Mare		RO	Olt	43.867	24.633	5
+Tinagacan		PH	Soccsksargen	6.199	125.229	5
+Tirumalpur		IN	Tamil Nadu	12.954	79.677	5
+Tianguismanalco		MX	Puebla	19.241	-98.423	5
+Tilzapotla		MX	Morelos	18.489	-99.274	5
+Timboroa		KE		0.086	35.530	5
+Tilbury		CA	Ontario	42.267	-82.433	5
+Tira Chapeu		CV	Praia	14.914	-23.523	5
+Tinasso		CI	Savanes District	9.917	-6.650	5
+Till		PS	West Bank	32.201	35.213	5
+Tihu		IN	Assam	26.476	91.267	5
+Tillia		NE	Tahoua Region	16.123	4.790	5
+Titeşti		RO	Arges	45.017	25.000	5
+Tínos		GR	South Aegean	37.538	25.163	5
+Tianguistengo (La Romera)		MX	Hidalgo	19.914	-99.326	5
+Tinambacan		PH	Eastern Visayas	12.094	124.502	5
+Tinca		RO	Bihor County	46.775	21.933	4
+Timiaouine		DZ	Bordj Badji Mokhtar	20.441	1.806	4
+Tinago		PH	Bicol Region	13.183	123.650	4
+Ţinteşti		RO	Buzău County	45.067	26.867	4
+Tice		US	Florida	26.675	-81.815	4
+Tidmaine		DZ	Adrar	27.083	-0.109	4
+Tit		DZ	Adrar	26.936	1.492	4
+Ţibucani		RO	Neamț County	47.100	26.533	4
+Tivolille Pasquali-Merenzata		IT	Calabria	39.280	16.207	4
+Tignère		CM	Adamaoua	7.367	12.650	4
+Tiptonville		US	Tennessee	36.378	-89.472	4
+Tinicum		US	Pennsylvania	40.448	-75.108	4
+Tiha Bârgăului		RO	Bistrița-Năsăud County	47.233	24.767	4
+Ţigănaşi		RO	Iași County	47.333	27.467	4
+Tichileşti		RO	Brăila County	45.117	27.900	4
+Tiefenort		DE	Thuringia	50.839	10.166	4
+Tito		IT	Basilicate	40.584	15.676	4
+Tisaulī		IN	Uttar Pradesh	27.344	79.030	4
+Tinang		PH	Central Luzon	15.376	120.653	4
+Tilleur		BE	Wallonia	50.619	5.530	4
+Tiaplé		CI	Savanes District	10.098	-5.389	4
+Tignoan		PH	Calabarzon	14.565	121.618	4
+Timiryazevo		KZ	North Kazakhstan	53.749	66.489	4
+Tinskoy		RU	Krasnoyarsk Krai	56.151	96.917	4
+Tirumalagiri		IN	Tamil Nadu	11.655	78.076	4
+Tignapalan		PH	Northern Mindanao	8.264	124.575	4
+Tiagba		CI	Lagunes District	5.260	-4.723	4
+Timişeşti		RO	Neamț County	47.233	26.550	4
+Tinwald		NZ	Canterbury	-43.917	171.717	4
+Tildonk		BE	Flanders	50.944	4.645	4
+Tienko		CI	Denguélé District	10.225	-7.482	4
+Tielen		BE	Flanders	51.243	4.900	4
+Tiercé		FR	Pays de la Loire	47.616	-0.468	4
+Tibagon		PH	Davao Region	7.233	125.863	4
+Ticumán		MX	Morelos	18.760	-99.119	4
+Timahdit		MA	Fes-Meknes	33.237	-5.060	4
+Timucuy		MX	Yucatán	20.810	-89.515	4
+Tintina		AR	Santiago del Estero	-27.027	-62.706	4
+Tiddas		MA	Rabat-Salé-Kénitra	33.570	-6.266	4
+Tireo Arriba		DO	La Vega	18.935	-70.689	4
+Tielrode		BE	Flanders	51.113	4.177	4
+Tittling		DE	Bavaria	48.726	13.382	4
+Tibshelf		GB	England	53.144	-1.341	4
+Tiến Lộc		VN	Hà Tĩnh Province	18.429	105.796	4
+Tinoto		PH	Soccsksargen	5.887	125.071	4
+Tíjola		ES	Andalusia	37.346	-2.433	4
+Tibiao		PH	Western Visayas	11.292	122.035	4
+Tierra Verde		US	Florida	27.692	-82.723	4
+Tinajas		MX	Hidalgo	19.901	-99.366	4
+Tién Oula		CI	Montagnes	6.742	-7.041	4
+Tim		RU	Kursk Oblast	51.626	37.127	4
+Tisovec		SK	Banská Bystrica Region	48.677	19.944	4
+Tixtlancingo		MX	Guerrero	17.057	-99.961	4
+Tigveni		RO	Arges	45.133	24.583	4
+Tilton		US	New Hampshire	43.442	-71.589	4
+Tindara		CI	Savanes District	10.010	-6.476	4
+Timpas		PH	Western Visayas	11.479	122.732	4
+Tiasso		CI	Savanes District	9.711	-6.255	4
+Tianeti		GE	Mtskheta-Mtianeti	42.110	44.968	4
+Tigtabon		PH	Zamboanga Peninsula	6.896	122.167	4
+Tintigny		BE	Wallonia	49.683	5.513	4
+Tibasosa		CO	Boyacá	5.750	-73.000	4
+Tiefenbach		DE	Bavaria	48.500	12.100	4
+Tixcacalcupul		MX	Yucatán	20.537	-88.270	3
+Tixpéhual		MX	Yucatán	20.977	-89.442	3
+Tinta		PE	Cuzco Department	-14.145	-71.407	3
+Tioumoukro		CI	Lacs District	6.897	-4.428	3
+Tishchenskoye		RU	Stavropol Kray	45.461	41.674	3
+Tisselt		BE	Flanders	51.034	4.359	3
+Tierra Fría		MX	Guanajuato	20.461	-101.040	3
+Ticala-an		PH	Northern Mindanao	8.035	124.621	3
+Ticonderoga		US	New York	43.849	-73.423	3
+Tipton		US	Missouri	38.656	-92.780	3
+Tililan		TR	Şırnak	37.374	42.034	3
+Tiling		PH	Western Visayas	9.974	122.654	3
+Tiszadob		HU	Szabolcs-Szatmár-Bereg	48.017	21.167	3
+Tindog		PH	Central Visayas	11.125	124.012	3
+Tiégbayo		CI	Goh-Djiboua	6.469	-5.977	3
+Tīl		IR	East Azerbaijan	38.248	45.462	3
+Tione di Trento		IT	Trentino-Alto Adige	46.035	10.727	3
+Tiéouléoula		CI	Montagnes	5.736	-7.402	3
+Tiniguiban		PH	Mimaropa	11.357	119.505	3
+Tio Hugo		BR	Rio Grande do Sul	-28.580	-52.599	3
+Tiríndaro		MX	Michoacán	19.771	-101.744	3
+Ti Law Kar Yon		MM	Yangon	17.041	96.127	3
+Timelkam		AT	Upper Austria	48.004	13.608	3
+Tiekuang		CN	Chongqing	29.240	107.438	3
+Tiquicheo		MX	Michoacán	18.902	-100.737	3
+Tipton		US	Iowa	41.770	-91.128	3
+Tié-N'Diékro		CI	Lacs District	7.428	-4.766	3
+Tidman		PH	Caraga	8.299	126.339	3
+Timiryazevskiy		RU	Chelyabinsk	54.929	60.763	3
+Tiéma		CI	Woroba	8.020	-6.109	3
+Tihange		BE	Wallonia	50.530	5.262	3
+Tīrānchī		IR	Isfahan	32.630	51.523	3
+Tianxing		CN	Chongqing	31.471	109.540	3
+Tigbaw		PH	Bicol Region	12.148	123.591	3
+Tinchebray		FR	Normandy	48.764	-0.733	3
+Tiger Point		US	Florida	30.379	-87.056	3
+Tingsryd		SE	Kronoberg	56.525	14.979	3
+Tien		KH	Kandal	11.440	104.846	3
+Tiédio		CI	Zanzan District	7.883	-3.283	3
+Tilton-Northfield		US	New Hampshire	43.443	-71.594	3
+Tishomingo		US	Oklahoma	34.236	-96.679	3
+Tiahouo		CI	Sassandra-Marahoue	7.488	-6.506	3
+Tiburon		HT	Sud	18.326	-74.396	3
+Tillo		TR	Siirt	37.949	42.012	3
+Țintea		RO	Prahova	45.034	25.905	3
+Tiahuanaco		BO	La Paz Department	-16.552	-68.680	3
+Tiguion		PH	Mimaropa	13.335	121.861	3
+Tifariti		EH		26.158	-10.559	3
+Tinnum		DE	Schleswig-Holstein	54.899	8.335	3
+Tiyimeleni B		ZA	Mpumalanga	-24.892	31.261	3
+Tipo		IN	Odisha	21.068	85.133	3
+Tipo-Tipo		PH	Autonomous Region in Muslim Mindanao	6.581	122.179	3
+Tierra Blanca		MX	Querétaro	20.779	-100.380	3
+Tiwi		AU	Northern Territory	-12.359	130.878	3
+Timbé		CI	Vallée du Bandama District	8.170	-4.947	3
+Tipaskan		CA	Alberta	53.462	-113.457	3
+Tiparak		PH	Zamboanga Peninsula	8.034	123.529	3
+Tinténiac		FR	Brittany	48.329	-1.835	3
+Tiorotiérie		CI	Savanes District	10.090	-6.209	3
+Tisdale		CA	Saskatchewan	52.850	-104.051	3
+Tiszaeszlár		HU	Szabolcs-Szatmár-Bereg	48.050	21.467	3
+Tiblawan		PH	Davao Region	6.478	126.108	3
+Tiggiano		IT	Apulia	39.903	18.365	3
+Tikiw		PH	Central Luzon	15.312	120.861	3
+Tigbinan		PH	Bicol Region	14.186	122.469	3
+Tiarei		PF		-17.533	-149.333	3
+Tinglev		DK	South Denmark	54.938	9.255	3
+Tilapa		MX	Puebla	18.597	-98.552	3
+Tırtar		TR	Mersin	37.054	34.345	3
+Tipadipa		CI	Goh-Djiboua	6.087	-5.862	3
+Tiszabura		HU	Jász-Nagykun-Szolnok	47.450	20.467	3
+Timonan		PH	Zamboanga Peninsula	8.212	123.068	3
+Tiszakeszi		HU	Borsod-Abaúj-Zemplén	47.783	21.000	3
+Tiffin		US	Iowa	41.706	-91.663	3
+Tijarafe		ES	Canary Islands	28.700	-17.950	3
+Tingloy		PH	Calabarzon	13.661	120.871	3
+Tišice		CZ	Central Bohemia	50.270	14.554	3
+Tinawagan		PH	Bicol Region	13.650	123.483	3
+Tilton		US	Illinois	40.095	-87.648	3
+Tiszanána		HU	Heves County	47.567	20.533	3
+Timberville		US	Virginia	38.639	-78.774	3
+Tierra y Libertad		MX	Chiapas	16.379	-93.861	3
+Tipaz		PH	Calabarzon	13.829	121.425	3
+Tinampo		PH	Bicol Region	13.228	123.507	3
+Tiguib		PH	Central Visayas	9.801	123.135	3
+Tinosu		RO	Prahova	44.817	26.017	3
+Tīr Tāsh		IR	Māzandarān	36.711	53.741	3
+Tigui		PH	Mimaropa	13.268	122.041	3
+Tipton		US	California	36.059	-119.312	3
+Tiszakarád		HU	Borsod-Abaúj-Zemplén	48.200	21.717	3
+Tiszadada		HU	Szabolcs-Szatmár-Bereg	48.033	21.250	3
+Timsbury		GB	England	51.324	-2.479	3
+Tiriolo		IT	Calabria	38.941	16.510	2
+Tiguisan		PH	Mimaropa	12.839	121.461	2
+Tiébly		CI	Montagnes	7.494	-7.208	2
+Timburi		BR	São Paulo	-23.205	-49.607	2
+Tibéita		CI	Sassandra-Marahoue	7.183	-5.823	2
+Timbaúba dos Batistas		BR	Rio Grande do Norte	-6.465	-37.274	2
+Tindikan-Dioulasso		CI	Vallée du Bandama District	8.338	-4.384	2
+Tirúa		CL	Biobio	-38.342	-73.491	2
+Tixmehuac		MX	Yucatán	20.236	-89.107	2
+Tignes		FR	Auvergne-Rhône-Alpes	45.496	6.925	2
+Tío Pujio		AR	Cordoba	-32.288	-63.355	2
+Timmonsville		US	South Carolina	34.135	-79.940	2
+Tin Can Bay		AU	Queensland	-25.919	153.003	2
+Tierras Nuevas Poniente		PR	Manatí	18.462	-66.489	2
+Tipolo		PH	Central Visayas	10.020	124.514	2
+Tinaogan		PH	Central Visayas	9.779	123.150	2
+Tielmes		ES	Madrid	40.247	-3.315	2
+Tilik		PH	Mimaropa	13.814	120.200	2
+Tiszaszentimre		HU	Jász-Nagykun-Szolnok	47.483	20.733	2
+Tigrinhos		BR	Santa Catarina	-26.688	-53.158	2
+Tierra Blanca		MX	Zacatecas	22.349	-102.065	2
+Tiream		RO	Satu Mare County	47.617	22.467	2
+Tiény-Séably		CI	Montagnes	7.378	-7.454	2
+Tinutulan		PH	Soccsksargen	7.100	124.650	2
+Tigbao		PH	Bicol Region	12.555	123.339	2
+Timmerlah		DE	Lower Saxony	52.239	10.450	2
+Tisztviselőtelep		HU	Budapest	47.481	19.097	2
+Tiwi		PH	Western Visayas	10.930	122.734	2
+Tinky		UA	Cherkasy	49.189	32.626	2
+Tílisos		GR	Crete	35.296	25.016	2
+Tienguédougou		CI	Vallée du Bandama District	8.392	-4.748	2
+Tiefenbach		DE	Bavaria	49.185	12.323	2
+Tinlot		BE	Wallonia	50.475	5.378	2
+Tiring		PH	Western Visayas	10.850	122.507	2
+Tinalmud		PH	Bicol Region	13.594	122.878	2
+Tinogboc		PH	Western Visayas	12.007	121.412	2
+Tigbao		PH	Zamboanga Peninsula	7.428	122.328	2
+Tiraspolul Nou		MD	Transnistria	46.830	29.564	2
+Tiep		PH	Ilocos	16.238	119.861	2
+Tifraẖ		IL	Southern District	31.327	34.677	2
+Tisbury		GB	England	51.063	-2.081	2
+Tigum		PH	Western Visayas	10.783	122.567	2
+Tixcancal		MX	Yucatán	21.035	-87.851	2
+Tillberga		SE	Västmanland	59.683	16.617	2
+Tinubuan		PH	Central Visayas	11.186	124.008	2
+Tixcacaltuyub		MX	Yucatán	20.493	-88.916	2
+Tiguha		PH	Zamboanga Peninsula	7.704	123.211	2
+Tissi		IT	Sardinia	40.678	8.561	2
+Tinga		NL	Friesland	53.021	5.646	2
+Tienkouakrou		CI	Zanzan District	7.219	-3.065	2
+Tinum		MX	Yucatán	20.767	-88.392	2
+Tīreļi		LV	Jelgava Municipality	56.840	23.589	2
+Tiszapüspöki		HU	Jász-Nagykun-Szolnok	47.217	20.317	2
+Tinajitas		MX	Veracruz	19.618	-96.442	2
+Tingira Heights		AU	New South Wales	-32.997	151.670	2
+Tigao		PH	Caraga	9.209	126.176	2
+Tigy		FR	Centre-Val de Loire	47.794	2.198	2
+Tierra Blanca		MX	Guanajuato	21.100	-100.160	2
+Tiszabezdéd		HU	Szabolcs-Szatmár-Bereg	48.367	22.150	2
+Tiripetío		MX	Michoacán	19.550	-101.345	2
+Tianguistongo		MX	México	20.004	-99.039	2
+Tiszabercel		HU	Szabolcs-Szatmár-Bereg	48.150	21.650	2
+Tiszanagyfalu		HU	Szabolcs-Szatmár-Bereg	48.092	21.473	2
+Tiltepec		MX	Chiapas	16.394	-93.870	2
+Ting Kok		HK	Tai Po	22.473	114.220	2
+Tiszabő		HU	Jász-Nagykun-Szolnok	47.300	20.483	2
+Tirilä		FI	South Karelia	61.058	28.244	2
+Tirilä	Tirilae	FI	South Karelia	61.058	28.244	2
+Tigil’		RU	Kamchatka	57.761	158.684	2
+Tillmitsch		AT	Styria	46.812	15.517	2
+Tiogo		CI	Savanes District	10.168	-6.305	2
+Tilichiki		RU	Kamchatka	60.430	166.066	2
+Tilly		BE	Wallonia	50.561	4.555	2
+Tighza		MA	Beni Mellal-Khenifra	33.187	-5.624	2
+Tiszaszőlős		HU	Jász-Nagykun-Szolnok	47.557	20.719	2
+Ticino		AR	Cordoba	-32.693	-63.436	2
+Ticvaniu Mare		RO	Caraș-Severin County	45.135	21.638	2
+Tiszaroff		HU	Jász-Nagykun-Szolnok	47.400	20.450	2
+Tikanlı		AZ	Qabala District	41.021	47.755	2
+Tizi Ouzli		MA	Fes-Meknes	34.762	-3.796	2
+Tikakro		CI	Vallée du Bandama District	7.842	-5.169	2
+Tilapan		MX	Veracruz	18.349	-95.328	2
+Tindala		CI	Savanes District	9.551	-4.744	2
+Tibaná		CO	Boyacá	5.317	-73.397	2
+Tindéné		CI	Vallée du Bandama District	8.470	-4.240	2
+Tiur		RO	Alba County	46.160	23.889	2
+Tiszasüly		HU	Jász-Nagykun-Szolnok	47.383	20.400	2
+Tickton		GB	England	53.862	-0.383	2
+Titi Gajah		MY	Kedah	6.202	100.393	2
+Tierra Blanca		MX	Veracruz	21.160	-97.920	2
+Ticehurst		GB	England	51.047	0.409	2
+Tiévopleu I		CI	Montagnes	7.080	-8.137	2
+Tieri		AU	Queensland	-23.038	148.345	2
+Tikinmul		MX	Campeche	19.766	-90.223	2
+Ticopó		MX	Yucatán	20.889	-89.440	2
+Tilişca		RO	Sibiu County	45.800	23.850	2
+Tideswell		GB	England	53.278	-1.773	2
+Tighes Hill		AU	New South Wales	-32.907	151.751	2
+Tioga		US	North Dakota	48.397	-102.938	2
+Tibolón		MX	Yucatán	20.666	-88.940	2
+Tianguistengo		MX	Hidalgo	20.728	-98.632	2
+Tiskre		EE	Harjumaa	59.425	24.580	2
+Tiédrou		CI	Montagnes	7.410	-7.398	2
+Tīzāb		IR	Fars	28.728	54.407	2
+Tierra Blanca Booxter		MX	Veracruz	20.994	-97.718	2
+Tillson		US	New York	41.829	-74.068	2
+Tina		NC	South Province	-22.234	166.496	2
+Tichá		CZ	Moravian-Silesian Region	49.570	18.221	2
+Tîchît		MR	Tagant	18.441	-9.494	2
+Tingdong		CN	Guizhou	25.824	108.612	2
+Tiépa		CI	Goh-Djiboua	6.237	-5.921	2
+Tixhualactún		MX	Yucatán	20.644	-88.143	2
+Tijnje		NL	Friesland	53.031	5.992	2
+Tiefgraben		AT	Upper Austria	47.874	13.306	2
+Tiegem		BE	Flanders	50.809	3.475	2
+Tilloy-lès-Mofflaines		FR	Hauts-de-France	50.275	2.815	2
+Tiachivka		UA	Zakarpattia	48.039	23.587	2
+Tirpersdorf		DE	Saxony	50.433	12.250	2
+Tienvolokaha		CI	Woroba	8.762	-6.387	2
+Tierras Coloradas		MX	Jalisco	20.729	-102.861	2
+Tiniroto		NZ	Gisborne	-38.767	177.567	2
+Tibi		ES	Valencia	38.531	-0.578	2
+Tivoli		NL	North Brabant	51.421	5.508	1
+Tivoli		AU	Queensland	-27.593	152.768	1
+Tioro		CI	Savanes District	9.890	-6.303	1
+Tingwick		CA	Quebec	45.880	-71.942	1
+Tiholop		MX	Yucatán	20.332	-88.689	1
+Tiébi		CI	Savanes District	10.344	-6.402	1
+Timrat		IL	Northern District	32.703	35.223	1
+Tihany		HU	Veszprém	46.914	17.889	1
+Tiffauges		FR	Pays de la Loire	47.013	-1.112	1
+Tistrup		DK	South Denmark	55.724	8.610	1
+Tigery		FR	Île-de-France	48.643	2.508	1
+Țipar		RO	Arad County	46.476	21.634	1
+Tindu		NC	South Province	-22.231	166.420	1
+Tixmadeje Chiquito		MX	México	19.966	-99.914	1
+Tiolasso		CI	Denguélé District	9.787	-6.828	1
+Ti Rocher		LC	Micoud	13.817	-60.930	1
+Tierra Blanca		MX	México	19.507	-99.584	1
+Tierra Blanca		MX	Zacatecas	23.827	-103.077	1
+Timmernabben		SE	Kalmar	56.967	16.433	1
+Ticineto		IT	Piedmont	45.096	8.553	1
+Tillières		FR	Pays de la Loire	47.144	-1.163	1
+Tisvilde		DK	Capital Region	56.057	12.098	1
+Tikuch		MX	Yucatán	20.703	-88.113	1
+Tidnish		CA	Nova Scotia	45.994	-64.009	1
+Tisa		RO	Maramureş	47.948	23.958	1
+Tiltonsville		US	Ohio	40.167	-80.700	1
+Tigerville		US	South Carolina	35.068	-82.368	1
+Tilly-sur-Seulles		FR	Normandy	49.176	-0.626	1
+Tibbetts Turn		KY		19.733	-79.784	1
+Timkovichi		BY	Minsk	53.071	26.990	1
+Tiddische		DE	Lower Saxony	52.518	10.808	1
+Tierra Colorada		MX	Veracruz	19.226	-96.369	1
+Tiongoli		CI	Savanes District	10.571	-6.292	1
+Tiaha		CI	Lagunes District	5.294	-4.483	1
+Tiltepec		MX	Hidalgo	20.314	-98.682	1
+Țibeni		RO	Suceava	47.816	26.024	1
+Tira Chapeu Industrial		CV	Praia	14.917	-23.521	1
+Tiobly		CI	Montagnes	6.533	-8.500	1
+Tirat Yehuda		IL	Central District	32.014	34.934	1
+Timokten		DZ	Adrar	27.022	1.015	1
+Tieton		US	Washington	46.702	-120.755	1
+Tillières-sur-Avre		FR	Normandy	48.756	1.054	1
+Tiébila		CI	Savanes District	9.744	-5.827	1
+Tinz		DE	Thuringia	50.901	12.075	1
+Tierra Blanca		MX	México	18.972	-99.592	1
+Tiépli		CI	Vallée du Bandama District	7.542	-5.005	1
+Tiolo		CI	Savanes District	9.948	-6.083	1
+Timan		CI	Woroba	8.175	-6.739	1
+Ticlacayán		PE	Pasco	-10.534	-76.164	1
+Tierra Nueva		MX	Veracruz	19.939	-97.016	1
+Tisno		HR	Šibenik-Knin	43.804	15.643	1
+Tirikoro		CI	Woroba	8.256	-7.872	1
+Tierra Blanca		MX	Veracruz	20.875	-97.460	1
+Tincontlán		MX	Veracruz	20.822	-97.691	1
+Tierra Nueva		MX	Veracruz	18.210	-95.021	1
+Timboon		AU	Victoria	-38.484	142.980	1
+Timpson		US	Texas	31.904	-94.395	1
+Tirolo		IT	Trentino-Alto Adige	46.691	11.154	1
+Tijeras		PA	Chiriquí Province	8.469	-82.548	1
+Tirabin al-Sana		IL	Southern District	31.345	34.739	1
+Timmaspe		DE	Schleswig-Holstein	54.140	9.894	1
+Tierras Coloradas (San Pedro)		MX	Michoacán	19.719	-100.646	1
+Timmenrode		DE	Saxony-Anhalt	51.771	11.006	1
+Timorossié		CI	Zanzan District	8.030	-2.697	1
+Tihău		RO	Sălaj County	47.227	23.330	1
+Tite		GW		11.783	-15.400	1
+Tierra Colorada		MX	Guerrero	18.269	-99.478	1
+Tiokonou		CI	Lacs District	7.427	-3.917	1
+Tivoli		US	New York	42.058	-73.909	1
+Tingewick		GB	England	51.990	-1.048	1
+Tindikoro		CI	Denguélé District	9.207	-7.177	1
+Timboroni		CI	Savanes District	9.939	-6.368	1
+Tipton		US	Pennsylvania	40.636	-78.296	1
+Tierra Negra		MX	Puebla	20.243	-97.957	1
+Tiinba		CI	Denguélé District	9.489	-7.198	1
+Tinonee		AU	New South Wales	-31.936	152.414	1
+Tiérouma		CI	Woroba	7.886	-5.971	1
+Tiefinzo		CI	Denguélé District	10.399	-7.483	1
+Tierra Blanca		MX	Sonora	27.188	-109.345	1
+Tièkpoloupleu		CI	Montagnes	7.236	-8.164	1
+Tinajas 1ra. Sección		MX	Chiapas	14.717	-92.329	1
+Tiszabecs		HU	Szabolcs-Szatmár-Bereg	48.098	22.818	1
+Tierra Larga (Campo Nuevo)		MX	Morelos	18.864	-98.948	1
+Tillé		FR	Hauts-de-France	49.464	2.110	1
+Tienray		NL	Limburg	51.495	6.093	1
+Tipacoque		CO	Boyacá	6.420	-72.692	1
+Tiéssou		CI	Vallée du Bandama District	7.518	-5.656	1
+Tibacuy		CO	Cundinamarca	4.351	-72.456	1
+Tintagel		GB	England	50.663	-4.750	1
+Tiki Island		US	Texas	29.297	-94.917	1
+Tillmitsch Links der Laßnitz		AT	Styria	46.810	15.524	1
+Tiefthal		DE	Thuringia	51.023	10.948	1
+Tingvoll		NO	Møre og Romsdal	62.913	8.205	1
+Tilques		FR	Hauts-de-France	50.777	2.199	1
+Tiéviessou		CI	Vallée du Bandama District	8.017	-5.257	1
+Tinún		MX	Campeche	19.964	-90.226	1
+Tindal		AU	Northern Territory	-14.531	132.379	1
+Tidan		SE	Västra Götaland	58.575	14.005	1
+Ti‘innik		PS	West Bank	32.520	35.220	1
+Tiarno di Sopra		IT	Trentino-Alto Adige	45.891	10.672	1
+Tierra Amarilla 3ra. Sección		MX	Tabasco	18.066	-92.898	1
+Tísek		CZ	Moravian-Silesian Region	49.793	18.015	1
+Tiringueo		MX	Guerrero	18.269	-100.558	1
+Tilecuș		RO	Bihor County	47.022	22.218	1
+Tiahoué		CI	Woroba	8.153	-7.889	1
+Tierra Colorada		MX	Oaxaca	17.153	-98.198	1
+Tierra Colorada		MX	Guerrero	17.479	-99.828	1
+Tissongnénin		CI	Montagnes	6.840	-7.409	1
+Tinbeerwah		AU	Queensland	-26.404	152.983	1
+Tide Head		CA	New Brunswick	47.985	-66.778	1
+Tipical		MX	Yucatán	20.407	-89.343	1
+Timberlane		US	Illinois	42.335	-88.861	1
+Titulcia		ES	Madrid	40.135	-3.568	1
+Tilleda		DE	Saxony-Anhalt	51.420	11.141	1
+Timul		MX	Yucatán	21.193	-89.390	1
+Tissié		CI	Zanzan District	8.026	-2.678	1
+Tilden		US	Nebraska	42.047	-97.834	1
+Tími		CY	Pafos	34.732	32.516	1
+Tinahely		IE	Leinster	52.797	-6.463	1
+Tiengarakaha		CI	Vallée du Bandama District	9.399	-5.235	1
+Ticimul		MX	Yucatán	20.881	-89.684	1
+Tikiraya		HN	Gracias a Dios Department	15.017	-83.633	1
+Tinaja de Pastores		MX	Guanajuato	20.199	-101.061	1
+Tianguispicula		MX	San Luis Potosí	21.191	-98.706	1
+Ticum		MX	Yucatán	20.149	-89.217	1
+Tibirita		CO	Cundinamarca	5.052	-73.505	1
+Tirimácuaro (Valanciana)		MX	Michoacán	20.106	-101.908	1
+Tillet		BE	Wallonia	50.010	5.529	1
+Tinajas		PA	Chiriquí Province	8.559	-82.462	1
+Tillingham		GB	England	51.697	0.882	1
+Tintinhull		GB	England	50.973	-2.714	1
+Tiste		DE	Lower Saxony	53.287	9.533	1
+Timmersdala		SE	Västra Götaland	58.533	13.750	1
+Tihemetsa		EE	Pärnumaa	58.145	25.044	1
+Tilden		US	Illinois	38.212	-89.683	1
+Timbani		CI	Denguélé District	9.346	-7.062	1
+Tiszaug		HU	Bács-Kiskun	46.856	20.055	1
+Tiémpa		CI	Savanes District	10.427	-6.543	1
+Tialaka		CI	Savanes District	10.487	-6.342	1
+Tixcacal		MX	Yucatán	20.944	-89.712	1
+Tierra Blanca		MX	Guerrero	16.610	-98.322	1
+Tianquizolco		MX	Guerrero	18.223	-99.755	1
+Tim		DK	Central Jutland	56.196	8.308	1
+Tierra Blanca		MX	Guerrero	17.153	-99.065	1
+Tisa-Silvestri		RO	Bacău County	46.653	27.141	1
+Țigănești		RO	Galați County	45.902	27.435	1
+Tiembly-Gloplou		CI	Montagnes	6.958	-7.480	1
+Tivenys		ES	Catalonia	40.908	0.512	1
+Tilapa		MX	Guerrero	17.049	-98.749	1
+Tioga		US	Texas	33.467	-96.918	1
+Țigmandru		RO	Mureș County	46.355	24.718	1
+Tierra Blanca		MX	Oaxaca	17.027	-96.047	1
+Tilgongon		CI	Zanzan District	9.917	-3.583	1
+Tierra Blanca		MX	Guanajuato	20.698	-100.605	1
+Tianda		CI	Woroba	7.858	-5.832	1
+Ticuşu Vechi		RO	Brașov County	45.933	25.100	1
+Tiefenthal		DE	Rheinland-Pfalz	49.539	8.104	1
+Til-Châtel		FR	Bourgogne-Franche-Comté	47.515	5.175	1
+Tiédougou		CI	Savanes District	10.095	-5.976	1
+Timnar		IN	Chhattisgarh	19.690	81.348	1
+Tisa		RO	Prahova	45.134	26.328	1
+Tiushka		UA	Zakarpattia	48.570	23.391	1
+Tincques		FR	Hauts-de-France	50.359	2.493	1
+Tierra Blanca		MX	Guerrero	17.269	-98.469	1
+Tingha		AU	New South Wales	-29.956	151.212	1
+Tindérimé		CI	Savanes District	10.546	-6.459	1
+Tierra Blanca		MX	Oaxaca	17.150	-97.911	1
+Tierra Colorada		MX	Guerrero	16.447	-98.641	1
+Titusville		US	New York	41.668	-73.874	1
+Tilh		FR	New Aquitaine	43.576	-0.836	1
+Tilstock		GB	England	52.936	-2.684	1
+Tikhmenevo		RU	Sakhalin Oblast	49.201	142.893	1
+Tiéménin		CI	Savanes District	9.288	-4.476	1
+Tirau		NZ	Waikato Region	-37.983	175.750	1
+Tinăud		RO	Bihor County	47.053	22.434	1
+Tirimia		RO	Mureș County	46.449	24.492	1
+Tiepo		CN	Hunan	27.459	110.378	1
+Tiefurt		DE	Thuringia	50.992	11.350	1
+Tixkuncheil		MX	Yucatán	21.080	-89.398	1
+Tișăuți		RO	Suceava	47.625	26.312	1
+Tintenbar		AU	New South Wales	-28.799	153.522	1
+Tipton		US	Oklahoma	34.503	-99.141	1
+Tiefenbach		DE	Rheinland-Pfalz	49.938	7.544	1
+Tiskilwa		US	Illinois	41.292	-89.506	1
+Tierra Colorada		MX	Chiapas	17.015	-92.915	1
+Timmele		SE	Västra Götaland	57.859	13.429	1
+Tiñosillos		ES	Castille and León	40.934	-4.728	1
+Tilghman Island		US	Maryland	38.704	-76.339	1
+Tiemopa		MX	Chiapas	17.425	-92.197	1
+Timișu de Jos		RO	Brașov County	45.581	25.623	1
+Timmorim		IL	Southern District	31.715	34.761	1
+Tigné		FR	Pays de la Loire	47.200	-0.428	1
+Tizapán		MX	Hidalgo	20.651	-98.598	1
+Tianguistengo		MX	Puebla	18.255	-98.016	1
+Tidiala-Banbarasso		CI	Vallée du Bandama District	8.521	-4.292	1
+Tiaro		AU	Queensland	-25.726	152.583	1
+Ticchione		IT	Abruzzo	42.292	14.011	1
+Tiékorodougou		CI	Denguélé District	9.030	-7.266	1
+Tiapleu		CI	Montagnes	7.504	-8.073	1
+Tintern		GB	Wales	51.697	-2.681	1
+Tickfaw		US	Louisiana	30.578	-90.484	1
+Tignish		CA	Prince Edward Island	46.950	-64.032	1
+Tinguédougou		CI	Vallée du Bandama District	8.467	-4.704	1
+Tisá		CZ	Ústí nad Labem Region	50.785	14.031	1
+Ticaco		PE	Tacna	-17.448	-70.047	1
+Tilligte		NL	Overijssel	52.406	6.951	1
+Tintay		PE	Apurímac Department	-13.960	-73.185	1
+Tilancingo		MX	Morelos	18.738	-99.454	1
+Tirol		RO	Caraș-Severin County	45.333	21.597	1
+Tiètan		CI	Zanzan District	7.921	-3.073	1
+Ticimul		MX	Yucatán	20.598	-88.551	1
+Tianhana		CI	Savanes District	10.233	-6.295	1
+Tizapa		MX	Puebla	19.173	-97.074	1
+Tiékouboura		CI	Zanzan District	7.793	-3.439	1
+Tigerton		US	Wisconsin	44.741	-89.063	1
+Timiryazyevka		UA	Mykolaiv	47.418	31.319	1
+Titești		RO	Vâlcea County	45.420	24.393	1
+Titaltetic		MX	Chiapas	16.873	-92.556	1
+Tirepied		FR	Normandy	48.710	-1.264	1
+Tiburones		PR	Barceloneta	18.432	-66.581	1
+Tierra y Libertad		MX	Chiapas	16.237	-93.704	1
+Tiesso		CI	Vallée du Bandama District	7.518	-5.518	1
+Tibernal		MX	Veracruz	18.323	-95.404	1
+Tisău		RO	Buzău County	45.167	26.517	1
+Tikøb		DK	Capital Region	56.021	12.453	1
+Tivoli		GD	Saint Andrew Parish	12.173	-61.616	1
+Tiarno di Sotto		IT	Trentino-Alto Adige	45.894	10.684	1
+Tilloy-lez-Cambrai		FR	Hauts-de-France	50.200	3.217	1
+Tinaja de Vargas		MX	Michoacán	20.208	-102.295	1
+Tirapata		PE	Puno	-14.955	-70.403	1
+Tiendiebo		CI	Vallée du Bandama District	7.604	-5.553	1
+Țicău		RO	Maramureş	47.446	23.307	1
+Tierras Blancas		MX	México	19.870	-99.861	1
+Tilaco		MX	Querétaro	21.164	-99.193	1
+Tiabolébly I		CI	Montagnes	6.575	-8.491	1
+Tingo de Saposoa		PE	San Martín Department	-7.094	-76.642	1
+Tidioute		US	Pennsylvania	41.685	-79.403	1
+Tigrillos		MX	Veracruz	19.370	-96.689	1
+Tioga		US	Pennsylvania	41.909	-77.133	1
+Timberlake		US	Ohio	41.666	-81.443	1
+Tiacaque		MX	México	19.673	-99.713	1
+Tixcacal Guardia		MX	Quintana Roo	19.859	-88.175	1
+Tioquipa el Bascán		MX	Chiapas	17.385	-92.143	1
+Tierra Colorada		MX	Veracruz	20.641	-98.199	1
+Tidhar		IL	Southern District	31.379	34.630	1
+Tiruntán		PE	Loreto	-7.944	-74.840	1
+Țiu		RO	Dolj	44.446	23.383	1
+Ticknall		GB	England	52.812	-1.478	1
+Tinajas 3ra. Sección		MX	Chiapas	14.768	-92.358	1
+Tierra Blanca		MX	Veracruz	19.720	-96.675	1
+Tirio		MX	Michoacán	19.562	-101.278	1
+Tithoréa		GR	Central Greece	38.584	22.668	1
+Tierra Negra		MX	Oaxaca	17.217	-95.441	1
+Tierras Peleadas (Tierras Amigas)		MX	Tabasco	18.146	-93.037	1
+Timnath		US	Colorado	40.529	-104.985	1
+Ticciano		IT	Campania	40.645	14.454	1
+Tiglieto		IT	Liguria	44.523	8.619	1
+Tindrima		CI	Denguélé District	9.048	-7.559	1
+Tioga		US	Pennsylvania	40.009	-75.168	1
+Ticllos		PE	Ancash	-10.252	-77.191	1
+Timsfors		SE	Kronoberg	56.483	13.583	1
+Tixcuayuca		MX	San Luis Potosí	21.184	-98.812	1
+Tierra Blanca		MX	México	19.572	-99.682	1
+Timber Lakes		US	Utah	40.473	-111.248	1
+Tilston		GB	England	53.057	-2.809	1
+Titchmarsh		GB	England	52.407	-0.498	1
+Tierritas Blancas		MX	Zacatecas	22.120	-101.918	1
+Timoshenko		UA	Crimea	45.291	33.974	1
+Tirig		ES	Valencia	40.423	0.078	1
+Tickenham		GB	England	51.443	-2.803	1
+Tismice		CZ	Central Bohemia	50.056	14.821	1
+Tierra y Libertad		MX	Chiapas	16.173	-91.649	1
+Tierra y Libertad		MX	Chiapas	14.565	-92.254	1
+Tierra y Libertad		MX	Chiapas	16.193	-90.704	1
+Timberland		GB	England	53.112	-0.329	1
+Tiontiepa Benito Juárez		MX	Chiapas	17.298	-92.478	1
+Timahoe		IE	Leinster	52.958	-7.205	1
+Tierra Colorada 1ra. Sección		MX	Tabasco	17.891	-93.686	1
+Tinco		PE	Ancash	-9.271	-77.678	1
+Tilica		MX	Veracruz	18.550	-96.824	1
+Ticușu Nou		RO	Brașov County	45.919	25.181	1
+Tierras Coloradas		MX	San Luis Potosí	21.897	-99.503	1
+Tigveni		RO	Arges	44.736	25.153	1
+Tintay		PE	Ayacucho	-14.075	-73.861	1
+Tiambra		PE	Junin	-11.238	-75.690	1
+Tierra y Libertad		MX	Oaxaca	17.202	-96.846	1
+Titaguas		ES	Valencia	39.867	-1.083	1
+Tilly		FR	Normandy	49.145	1.529	1
+Timul		MX	Yucatán	20.310	-88.938	1
+Tinj		HR	Zadar	44.019	15.474	1
+Tijeras		US	New Mexico	35.081	-106.388	1
+Tibava		SK	Košice Region	48.738	22.213	1
+Tixcuytun		MX	Yucatán	20.209	-89.204	1
+Tichiriș		RO	Vrancea	45.901	26.878	1
+Tierras Blancas		MX	Michoacán	19.947	-102.161	1
+Tiocuautla		MX	Veracruz	19.753	-97.104	1
+Tilapa		MX	Veracruz	18.313	-95.761	1
+Tiékélédougou		CI	Vallée du Bandama District	8.359	-4.717	1
+Titcov		RO	Brăila County	44.997	28.125	1
+Tientiul Grande 2da. Sección (Agua Potable)		MX	Chiapas	17.384	-92.253	1
+Tīskūpān		IR	Sistan and Baluchestan	25.322	60.756	1
+Tiefenbach		DE	Baden-Wurttemberg	48.083	9.650	1
+Tierra Blanca		MX	Guerrero	18.332	-100.689	1
+Tillenay		FR	Bourgogne-Franche-Comté	47.179	5.351	1
+Tibberton		GB	England	52.778	-2.473	1
+Ticaraya		PE	Puno	-16.309	-69.209	1
+Timmersdorf		AT	Styria	47.376	14.961	1
+Țipărești		RO	Prahova	45.085	25.956	1
+Tiana		IT	Sardinia	40.067	9.148	1
+Tissélé-Noumousso		CI	Vallée du Bandama District	8.324	-4.544	1
+Tighnabruaich		GB	Scotland	55.906	-5.234	1
+Tiercelet		FR	Grand Est	49.462	5.883	1
+Tibéguélé		CI	Vallée du Bandama District	8.048	-4.637	1
+Tignall		US	Georgia	33.868	-82.741	1
+Tiétiékro		CI	Sassandra-Marahoue	6.994	-5.608	1
+Tildenville		US	Florida	28.542	-81.604	1
+Tierra y Libertad (San Blas)		MX	Zacatecas	23.454	-102.389	1
+Tintinara		AU	South Australia	-35.887	140.056	1
+Timber Lake		US	South Dakota	45.429	-101.074	0
+Tionesta		US	Pennsylvania	41.495	-79.456	0
+Tinjan		HR	Istria	45.218	13.839	0
+Tingo de Ponasa		PE	San Martín Department	-6.932	-76.252	0
+Tišina		SI	Municipality of Tišina	46.654	16.094	0
+Tires		IT	Trentino-Alto Adige	46.468	11.527	0
+Tinjacá		CO	Boyacá	5.579	-73.645	0
+Tiedra		ES	Castille and León	41.652	-5.267	0
+Tierra Amarilla		US	New Mexico	36.700	-106.550	0
+Ticengo		IT	Lombardy	45.369	9.828	0
+Tinajas		ES	Castille-La Mancha	40.325	-2.582	0
+Tizzano Val Parma		IT	Emilia-Romagna	44.519	10.198	0
+Tielen		DE	Schleswig-Holstein	54.286	9.337	0
+Tierz		ES	Aragon	42.134	-0.355	0
+Tirgo		ES	La Rioja	42.546	-2.949	0
+Tieschen		AT	Styria	46.786	15.942	0
+Tinnura		IT	Sardinia	40.269	8.548	0
+Tilden		US	Texas	28.462	-98.549	0
+Tiquillaca		PE	Puno	-15.797	-70.187	0
+Tiefencastel		CH	Grisons	46.660	9.579	0
+Tisco		PE	Arequipa	-15.347	-71.447	0
+Tinningstedt		DE	Schleswig-Holstein	54.817	8.933	0
+Tibillo		PE	Ica	-14.093	-75.172	0
+Ticllas		PE	Ayacucho	-13.133	-74.333	0
+Tissa		DE	Thuringia	50.850	11.750	0
+Tingo		PE	Amazonas	-6.372	-77.912	0
+Tigliole		IT	Piedmont	44.886	8.077	0
+Titili		PE	Puno	-15.515	-69.348	0
+Tipán		PE	Arequipa	-15.723	-72.502	0
+Tione degli Abruzzi		IT	Abruzzo	42.204	13.636	0
+Tiefenthal		DE	Rheinland-Pfalz	49.759	7.905	0
+Tirapu		ES	Navarre	42.657	-1.703	0
+Tierzo		ES	Castille-La Mancha	40.749	-1.931	0
+Tiurana		ES	Catalonia	41.975	1.256	0
+Tiefenbach		AT	Lower Austria	47.535	16.213	0
+Ti-n-Essako		ML	Kidal	18.451	2.488	0
+Tiabaya		PE	Arequipa	-16.450	-71.590	0
+Tiahynka		UA	Kherson	46.781	33.056	0
+Tianbao		CN	Hubei	32.015	109.843	0
+Tianbao		CN	Jiangxi	28.530	114.761	0
+Tianbu		CN	Jiangsu	31.928	121.114	0
+Tianbu		CN	Jiangxi	26.395	116.191	0
+Tianchang		CN	Anhui	32.685	119.009	0
+Tiancheng		CN	Hubei	29.540	114.042	0
+Tiancheng		CN	Zhejiang	28.171	121.031	0
+Tianchi		CN	Gansu	36.236	107.312	0
+Tianchi		CN	Sichuan	30.281	105.023	0
+Tiandeng		CN	Guangxi	23.084	107.139	0
+Tiandian		CN	Hubei	31.029	113.448	0
+Tiandiba		CN	Sichuan	27.702	103.248	0
+Tiandong		CN	Guangxi	23.600	107.123	0
+Tiandu		CN	Hainan	18.285	109.582	0
+Tiandu		CN	Shaanxi	34.492	107.962	0
+Tianfen		CN	Jiangsu	32.063	121.542	0
+Tianfu		CN	Shaanxi	34.264	108.594	0
+Tiang		ID	East Java	-8.002	111.888	0
+Tiangan		CN	Guangdong	22.726	115.508	0
+Tianhe		CN	Hubei	30.804	114.214	0
+Tianhe		CN	Shandong	37.500	122.054	0
+Tianhekou		CN	Hubei	32.128	113.447	0
+Tianhong		CN	Jiangxi	29.685	116.438	0
+Tianhu		CN	Anhui	30.917	118.597	0
+Tianjiaba		CN	Hubei	32.172	110.145	0
+Tianjiahe		CN	Gansu	35.062	103.941	0
+Tianjiao		CN	Inner Mongolia	39.826	110.000	0
+Tianjiazhai		CN	Qinghai	36.454	101.793	0
+Tianjiazhuang		CN	Shaanxi	34.515	107.476	0
+Tianjingyuan		CN	Jiangxi	27.532	116.647	0
+Tianlin		CN	Guangxi	24.297	106.225	0
+Tianlou		CN	Jiangsu	34.250	119.600	0
+Tianmen		CN	Heilongjiang	45.882	128.665	0
+Tianmen		CN	Hubei	30.659	113.154	0
+Tianmuhu		CN	Jiangsu	31.326	119.439	0
+Tiannan		CN	Jiangxi	28.107	115.107	0
+Tianning		CN	Shanxi	37.547	112.161	0
+Tianning		CN	Zhejiang	30.896	120.801	0
+Tianqian		CN	Guangdong	22.728	115.503	0
+Tianqiao		CN	Shaanxi	34.052	108.562	0
+Tianqiaoling		CN	Jilin	43.590	129.630	0
+Tianshan		CN	Inner Mongolia	43.887	120.093	0
+Tianshan		CN	Jiangsu	32.624	119.248	0
+Tianshengjie		CN	Zhejiang	30.878	120.112	0
+Tianshi		CN	Shaanxi	34.622	109.428	0
+Tianshi		CN	Zhejiang	28.781	120.631	0
+Tianshifu		CN	Liaoning	41.256	124.353	0
+Tianta		CN	Tianjin	39.082	117.181	0
+Tiantai		CN	Chongqing	29.654	107.456	0
+Tiantai		CN	Guizhou	28.578	105.747	0
+Tiantai		CN	Jiangxi	27.830	114.019	0
+Tiantai Chengguanzhen		CN	Zhejiang	29.136	121.030	0
+Tiantaishan		CN	Jiangxi	27.885	114.001	0
+Tiantan		CN	Shanxi	35.966	111.842	0
+Tiantang		CN	Anhui	30.850	116.350	0
+Tiantang		CN	Guangdong	22.562	111.999	0
+Tiantang		CN	Guizhou	28.152	108.560	0
+Tiantang		CN	Hunan	25.552	111.886	0
+Tiantang		CN	Shaanxi	34.920	107.551	0
+Tianwan		CN	Hunan	28.093	110.234	0
+Tianwang		CN	Jiangsu	31.746	119.203	0
+Tianwang		CN	Shaanxi	34.301	107.470	0
+Tianxin		CN	Guangdong	24.264	115.491	0
+Tianxin		CN	Jiangxi	25.398	115.504	0
+Tianxin		CN	Jiangxi	28.136	114.604	0
+Tianxing		CN	Hubei	30.669	114.415	0
+Tianxingchang		CN	Yunnan	27.842	103.982	0
+Tianya		CN	Hainan	18.308	109.327	0
+Tianyi		CN	Inner Mongolia	41.567	119.333	0
+Tianyu		CN	Jiangxi	27.141	115.053	0
+Tianyuan		CN	Fujian	26.054	116.845	0
+Tianyuan		CN	Guangdong	24.187	114.419	0
+Tianyuan		CN	Zhejiang	30.200	121.182	0
+Tianzhen		CN	Hubei	29.867	115.472	0
+Tianzhou		CN	Guangxi	23.741	106.913	0
+Tianzhu		CN	Beijing	40.058	116.575	0
+Tianzhuang		CN	Henan	33.567	113.354	0
+Tianzhuangtai		CN	Liaoning	40.839	122.138	0
+Tianzishan		CN	Hunan	29.410	110.436	0
+Tian’an		CN	Hainan	19.020	108.909	0
+Tian’e		CN	Guangxi	24.993	107.169	0
+Tian’e		CN	Hubei	30.774	113.579	0
+Tian’erhe		CN	Hubei	30.537	113.440	0
+Tiaodeng		CN	Chongqing	29.406	106.427	0
+Tiaofeng		CN	Guangdong	20.686	110.252	0
+Tiaolou		CN	Hainan	19.939	109.535	0
+Tiara		ID	East Java	-6.940	113.134	0
+Tibacuy		CO	Cundinamarca	4.350	-74.452	0
+Tibakisa		ID	East Nusa Tenggara	-8.739	121.305	0
+Tibakisa		ID	East Nusa Tenggara	-8.757	121.179	0
+Tibulakasasak		ID	Bali	-8.423	115.631	0
+Tibutana		ID	East Nusa Tenggara	-9.634	119.426	0
+Ticapampa		PE	Ancash	-9.757	-77.445	0
+Tickencote		GB	England	52.675	-0.537	0
+Ticrapo		PE	Huancavelica	-13.382	-75.433	0
+Tidbury Green		GB	England	52.381	-1.856	0
+Tideng Pale		ID	North Kalimantan	3.608	116.907	0
+Tidili Mesfioua		MA	Marrakesh-Safi	31.466	-7.612	0
+Tidong		CN	Guangdong	22.595	113.091	0
+Tieba		CN	Gansu	33.362	104.617	0
+Tiebiancheng		CN	Shaanxi	36.990	107.848	0
+Tiebukenwusan		CN	Heilongjiang	46.804	85.452	0
+Tiechang		CN	Fujian	25.932	116.395	0
+Tiechang		CN	Guangdong	24.164	115.491	0
+Tiechanggou		CN	Xinjiang	43.917	87.783	0
+Tiechanggou		CN	Xinjiang	46.167	84.428	0
+Tiedong		CN	Jilin	43.162	124.410	0
+Tiedonglu		CN	Tianjin	39.190	117.198	0
+Tiefenbach		DE	Bavaria	48.624	13.400	0
+Tiefenbach		DE	Bavaria	49.433	12.583	0
+Tiefeng		CN	Heilongjiang	47.337	124.005	0
+Tiegai		CN	Qinghai	36.183	100.691	0
+Tiehe		CN	Jiangxi	29.027	115.971	0
+Tieling		CN	Heilongjiang	44.592	129.678	0
+Tielong		CN	Guangdong	24.502	113.681	0
+Tielu		CN	Anhui	29.608	116.709	0
+Tielu		CN	Jiangxi	27.872	115.788	0
+Tielu		CN	Shaanxi	34.394	109.443	0
+Tiemengang		CN	Hubei	31.040	114.847	0
+Tiepu		CN	Guangdong	23.615	116.754	0
+Tieremu		CN	Xinjiang	39.130	76.994	0
+Tierimu		CN	Xinjiang	39.511	76.733	0
+Tieshan		CN	Fujian	25.140	117.060	0
+Tieshan		CN	Fujian	27.399	118.926	0
+Tieshan		CN	Henan	33.333	113.530	0
+Tieshan		CN	Jiangxi	28.215	118.095	0
+Tieshangang		CN	Guangxi	21.533	109.417	0
+Tieshanlong		CN	Jiangxi	25.733	115.511	0
+Tiewang		CN	Shaanxi	34.917	108.573	0
+Tiexi		CN	Jilin	43.146	124.345	0
+Tiexianxi		CN	Yunnan	27.912	103.889	0
+Tieyong		CN	Guangdong	22.729	114.842	0
+Tifni		MA	Beni Mellal-Khenifra	31.628	-6.941	0
+Tigaherang		ID	West Java	-7.130	108.445	0
+Tigaraksa		ID	Banten	-6.228	106.514	0
+Tigarunggu		ID	North Sumatra	2.897	98.723	0
+Tigi		ID	Central Papua	-3.967	136.267	0
+Tikerik		CN	Xinjiang	43.517	82.062	0
+Tiku		ID	West Sumatra	-0.396	99.923	0
+Tilamuta		ID	Gorontalo	0.527	122.346	0
+Tilang		ID	East Nusa Tenggara	-8.701	122.123	0
+Tilehurst		GB	England	51.456	-1.044	0
+Tilmi		MA	Drâa-Tafilalet	31.818	-5.768	0
+Timahankrajan		ID	East Java	-8.149	111.654	0
+Timar		TR	Van	38.829	43.433	0
+Timargara		PK	Khyber Pakhtunkhwa	34.827	71.844	0
+Timba Lauk		ID	West Nusa Tenggara	-8.621	116.445	0
+Timba Timuk		ID	West Nusa Tenggara	-8.665	116.557	0
+Timbang		ID	Banten	-6.387	105.982	0
+Timbang Satu		ID	Central Java	-7.208	108.673	0
+Timbiré		EC	Esmeraldas	0.959	-78.865	0
+Timbrangan		ID	Central Java	-6.860	111.487	0
+Timbulsari		ID	West Java	-7.192	108.151	0
+Timbío		CO	Cauca Department	2.350	-76.683	0
+Timeng		CN	Hainan	18.553	110.026	0
+Timezgadiouine		MA	Marrakesh-Safi	30.884	-9.045	0
+Timezgana		MA	Fes-Meknes	34.580	-4.730	0
+Timian		CN	Guangdong	23.549	113.288	0
+Timon		ID	East Nusa Tenggara	-10.317	123.607	0
+Timoulilt		MA	Beni Mellal-Khenifra	32.204	-6.467	0
+Timukpeken		ID	West Nusa Tenggara	-8.722	116.526	0
+Timur		ID	East Java	-6.886	113.029	0
+Timur Dajah		ID	East Java	-6.897	113.522	0
+Timurembong		ID	East Java	-6.996	112.781	0
+Timurembung		ID	East Java	-7.150	114.613	0
+Timurjaya		ID	Banten	-5.814	106.285	0
+Timurleke		ID	East Java	-7.037	113.677	0
+Timurlorong		ID	East Java	-6.862	115.264	0
+Timursabah		ID	East Java	-6.951	113.756	0
+Timutuka		ID	East Nusa Tenggara	-9.997	124.534	0
+Tin-Akoff		BF	Sahel	14.965	-0.163	0
+Tinabogan		ID	Central Sulawesi	0.782	120.526	0
+Tinggarmalang		ID	Central Java	-7.598	109.199	0
+Tinggarwangi		ID	Central Java	-7.524	109.123	0
+Tinglayan		PH	Cordillera	17.276	121.162	0
+Tingpang		CN	Zhejiang	29.041	121.339	0
+Tingping		CN	Fujian	26.520	119.053	0
+Tingqian		CN	Hubei	30.213	115.977	0
+Tingsiqiao		CN	Hubei	29.817	114.167	0
+Tingvatn		NO	Agder	58.376	7.220	0
+Tingxi		CN	Anhui	30.607	118.610	0
+Tingxiandu		CN	Hunan	29.588	111.625	0
+Tingzhou		CN	Fujian	25.829	116.330	0
+Tinicachi		PE	Puno	-16.199	-68.962	0
+Tintay		PE	Huancavelica	-12.152	-74.545	0
+Tinumpuk		ID	East Java	-7.212	111.686	0
+Tinwell		GB	England	52.646	-0.515	0
+Tiouli		MA	Oriental	34.367	-1.837	0
+Tiout		MA	Souss-Massa	30.389	-8.696	0
+Tipar		ID	Central Java	-7.505	109.148	0
+Tiputini		EC	Orellana Province	-0.788	-75.529	0
+Tireman Timur		ID	Central Java	-6.706	111.372	0
+Tiremenggal		ID	East Java	-6.998	112.426	0
+Tiris		ID	East Java	-7.963	113.402	0
+Tiro		ID	Aceh	5.192	95.937	0
+Tiron		ID	East Java	-8.030	111.454	0
+Tirtopuro		ID	East Java	-8.181	114.357	0
+Tirtoyudo		ID	East Java	-8.245	112.816	0
+Tisaleo		EC	Tungurahua Province	-1.349	-78.669	0
+Tista		ID	Bali	-8.352	114.921	0
+Tistagede		ID	Bali	-8.379	115.609	0
+Titab		ID	Bali	-8.270	114.959	0
+Titi Akar		ID	Riau	2.032	101.580	0
+Tiverton		GB	England	53.133	-2.667	0
+Tivissa		ES	Catalonia	41.033	0.733	0
+Tixán		EC	Chimborazo Province	-2.152	-78.803	0
+Tiyingtali Kelod		ID	Bali	-8.411	115.615	0
+Tiyu Zhongxin		CN	Tianjin	39.067	117.169	0
+Tiyuguan		CN	Tianjin	39.109	117.193	0
+Tizgane		MA	Tanger-Tetouan-Al Hoceima	35.412	-5.068	0
+Tizguine		MA	Marrakesh-Safi	31.228	-8.316	0
+Tiétar		ES	Extremadura	40.029	-5.482	0
+Tiên Lãng		VN	Hai Phong	20.725	106.554	0
+Tiên Phước		VN	Da Nang City	15.488	108.307	0
+Tiền Hải		VN	Hưng Yên Province	20.406	106.504	0
+Tiểu Cần		VN	Vinh Long	9.812	106.191	0
+Tĩnh Gia		VN	Thanh Hóa Province	19.446	105.779	0
+Tītān		AF	Ghowr	33.690	63.864	0

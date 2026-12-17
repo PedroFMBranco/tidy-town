@@ -1,0 +1,110 @@
+Kayseri	Eusebeia	TR	Kayseri	38.732	35.485	1452
+N'Djamena	eunjamena	TD	N’Djaména	12.107	15.044	1360
+Ndola	eundolla	ZM	Copperbelt	-12.959	28.637	628
+Mbandaka	eumbandaka	CD	Équateur	0.049	18.260	455
+Plovdiv	Eumolpias	BG	Plovdiv	42.154	24.750	329
+Çorum	Euchaita	TR	Çorum	40.549	34.953	270
+Mzuzu	eumjuju	MW	Northern Region	-11.466	34.021	250
+Ngaoundéré	eung-gaundele	CM	Adamaoua	7.328	13.585	238
+Nzérékoré	eunjelekole	GN	Nzérékoré Region	7.756	-8.818	226
+Mbarara	eumbalala	UG	Western Region	-0.605	30.649	221
+Eugene		US	Oregon	44.052	-123.087	177
+Eugene	Eugine City	US	Oregon	44.052	-123.087	177
+El Eulma	Eulma	DZ	Sétif	36.153	5.690	145
+Tokat	Eudoxia	TR	Tokat Province	40.314	36.554	130
+Eunápolis		BR	Bahia	-16.378	-39.580	121
+Winterthur	Eulachstadt	CH	Zurich	47.506	8.724	112
+Ŭllyul	Eullyul-eup	KP	South Hwanghae	38.514	125.190	108
+Ŭllyul	eunlyul	KP	South Hwanghae	38.514	125.190	108
+Ŭllyul	eunlyul-eub	KP	South Hwanghae	38.514	125.190	108
+Yevpatoriya	Eupatoria	UA	Crimea	45.201	33.367	107
+Yevpatoriya	Eupatorio	UA	Crimea	45.201	33.367	107
+Yevpatoriya	Eupatoriya	UA	Crimea	45.201	33.367	107
+Ŭnch’ŏn-ŭp	Euncheon-eup	KP	South Hwanghae	38.566	125.427	96
+Ŭnch’ŏn-ŭp	euncheon	KP	South Hwanghae	38.566	125.427	96
+Ŭnch’ŏn-ŭp	euncheon-eub	KP	South Hwanghae	38.566	125.427	96
+Ŭndŏk	Eundeok	KP	North Hamgyong	42.519	130.335	89
+Ŭndŏk	eundeog	KP	North Hamgyong	42.519	130.335	89
+Mbabane	eumbabane	SZ	Hhohho Region	-26.317	31.133	76
+Gävle	Eule	SE	Gävleborg	60.675	17.142	75
+Eusébio		BR	Ceará	-3.890	-38.451	74
+Eusébio	Euziebio	BR	Ceará	-3.890	-38.451	74
+Ödemiş	Eudemish	TR	İzmir Province	38.228	27.970	67
+Euclides da Cunha		BR	Bahia	-10.508	-39.016	61
+Chalkída	Euripos	GR	Central Greece	38.464	23.603	59
+Ełk	euku	PL	Warmia-Masuria	53.828	22.365	56
+Euskirchen		DE	North Rhine-Westphalia	50.661	6.787	55
+Euless		US	Texas	32.837	-97.082	54
+Uiju	Eui-chu	KP	P'yŏngan-bukto	40.199	124.532	50
+Euclid		US	Ohio	41.593	-81.527	48
+Eunos		SG		1.323	103.898	33
+Eureka		US	California	40.802	-124.164	27
+Eustis		US	Florida	28.853	-81.685	20
+Eupen		BE	Wallonia	50.628	6.036	18
+Eutin		DE	Schleswig-Holstein	54.135	10.611	17
+Eustaquio Lopez		PH	Western Visayas	10.819	123.041	14
+Eufaula		US	Alabama	31.891	-85.145	13
+Eura		FI	Satakunta	61.133	22.133	11
+Eugenópolis		BR	Minas Gerais	-21.099	-42.187	11
+Eureka		US	Missouri	38.503	-90.628	11
+Eunice		US	Louisiana	30.494	-92.418	10
+Eurajoki		FI	Satakunta	61.200	21.733	9
+Eu		FR	Normandy	50.046	1.421	8
+Eusebio Ayala		PY	Cordillera Department	-25.383	-56.961	8
+Euclides da Cunha Paulista		BR	São Paulo	-22.557	-52.590	8
+Euxton		GB	England	53.670	-2.676	8
+Eugendorf		AT	Salzburg	47.868	13.126	7
+Eudora		US	Kansas	38.943	-95.099	6
+Europa		IT	Piedmont	44.900	8.622	6
+Eutingen an der Enz		DE	Baden-Wurttemberg	48.912	8.749	6
+Eureka		US	Illinois	40.721	-89.273	5
+Eucalyptus Hills		US	California	32.880	-116.947	5
+Eurasburg		DE	Bavaria	47.854	11.406	4
+Euharlee		US	Georgia	34.145	-84.933	4
+Eußenheim		DE	Bavaria	49.986	9.809	3
+Euroa		AU	Victoria	-36.756	145.571	3
+Eugies		BE	Wallonia	50.389	3.885	3
+Euerbach		DE	Bavaria	50.062	10.137	3
+Eunice		US	New Mexico	32.437	-103.159	3
+Eufaula		US	Oklahoma	35.287	-95.582	3
+Euratsfeld		AT	Lower Austria	48.082	14.932	3
+Eutaw		US	Alabama	32.841	-87.888	3
+Eugênio de Castro		BR	Rio Grande do Sul	-28.526	-54.149	3
+Eureka		US	Kansas	37.824	-96.289	2
+Eucaliptus		BO	La Paz Department	-17.583	-67.517	2
+Eumundi		AU	Queensland	-26.477	152.951	2
+Eupora		US	Mississippi	33.541	-89.267	2
+Eudora		US	Arkansas	33.110	-91.262	2
+Eureka Springs		US	Arkansas	36.401	-93.738	2
+Eumemmerring		AU	Victoria	-37.998	145.248	2
+Eurville-Bienville		FR	Grand Est	48.583	5.033	2
+Eurasburg		DE	Bavaria	48.333	11.083	2
+Euerdorf		DE	Bavaria	50.149	10.023	2
+Eureka y Belén		MX	Tabasco	17.560	-92.929	2
+Eureka Mill		US	South Carolina	34.718	-81.194	1
+Euville		FR	Grand Est	48.750	5.626	1
+Eulomogo		AU	New South Wales	-32.267	148.683	1
+Eureka de Media Luna (Eureka)		MX	Durango	25.799	-103.374	1
+Euán		MX	Yucatán	20.997	-89.341	1
+Eudlo		AU	Queensland	-26.730	152.954	1
+Eurre		FR	Auvergne-Rhône-Alpes	44.758	4.988	1
+Eureka		US	Montana	48.880	-115.053	1
+Eulmont		FR	Grand Est	48.750	6.227	1
+Eustace		US	Texas	32.307	-96.007	1
+Eußerthal		DE	Rheinland-Pfalz	49.250	7.967	1
+Eugenbach		AT	Salzburg	47.868	13.133	1
+Euston		AU	New South Wales	-34.574	142.745	1
+Eureka		US	South Dakota	45.769	-99.620	1
+Eudunda		AU	South Australia	-34.177	139.084	1
+Eugowra		AU	New South Wales	-33.427	148.371	1
+Eustis		US	Maine	45.217	-70.478	1
+Eutzsch		DE	Saxony-Anhalt	51.820	12.637	1
+Eureka		US	Utah	39.954	-112.120	1
+Eureka		AU	Victoria	-37.565	143.883	1
+Eureka		US	Nevada	39.513	-115.961	1
+Eugénie-les-Bains		FR	New Aquitaine	43.696	-0.378	1
+Eulenbis		DE	Rheinland-Pfalz	49.500	7.633	1
+Eulate		ES	Navarre	42.776	-2.206	0
+Eulgem		DE	Rheinland-Pfalz	50.233	7.167	0
+Euscheid		DE	Rheinland-Pfalz	50.133	6.300	0
+Eulenberg		DE	Rheinland-Pfalz	50.606	7.476	0

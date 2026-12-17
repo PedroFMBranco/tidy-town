@@ -1,0 +1,640 @@
+Yantai	Jen-tchaj	CN	Shandong	37.476	121.441	7102
+Zhengzhou	jenjya'o	CN	Henan	34.758	113.649	6651
+Zhengzhou	jeongjeou si	CN	Henan	34.758	113.649	6651
+Jeddah		SA	Mecca Region	21.490	39.186	4697
+Jeddah	jeda	SA	Mecca Region	21.490	39.186	4697
+Jeddah	jeddaha	SA	Mecca Region	21.490	39.186	4697
+Jaipur	Jeypore	IN	Rajasthan	26.920	75.788	3046
+Yancheng	Jen-ccheng	CN	Jiangsu	33.358	120.157	1616
+Yancheng	Jenchun	CN	Jiangsu	33.358	120.157	1616
+Yekaterinburg	Jekaterinburg	RU	Sverdlovsk Oblast	56.857	60.615	1495
+Yekaterinburg	Jekaterinburga	RU	Sverdlovsk Oblast	56.857	60.615	1495
+Yekaterinburg	Jekaterinburgas	RU	Sverdlovsk Oblast	56.857	60.615	1495
+Yekaterinburg	Jekaterinenburg	RU	Sverdlovsk Oblast	56.857	60.615	1495
+Yekaterinburg	Jekaterynburg	RU	Sverdlovsk Oblast	56.857	60.615	1495
+Yekaterinburg	Jekatyerinburg	RU	Sverdlovsk Oblast	56.857	60.615	1495
+Jepara		ID	Central Java	-6.592	110.671	1258
+Yerevan	Jerevan	AM	Yerevan	40.178	44.513	1145
+Yerevan	Jerevanas	AM	Yerevan	40.178	44.513	1145
+Yerevan	Jerevani	AM	Yerevan	40.178	44.513	1145
+Yerevan	Jerewan	AM	Yerevan	40.178	44.513	1145
+Yerevan	Jerjewan	AM	Yerevan	40.178	44.513	1145
+Jacksonville	jeksanavhila	US	Florida	30.332	-81.656	1010
+Jacksonville	jeksonvili	US	Florida	30.332	-81.656	1010
+Jerusalem		IL	Jerusalem	31.769	35.216	972
+Jerusalem	Jeriwsalem	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Jerozale	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Jerozolema	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Jerozolima	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Jerusalemi	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Jerusalemo	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Jerusalemu	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Jerusalen	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Jerusalim	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Jeruusalemm	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Jeruzale	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Jeruzalem	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Jeruzaleme	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Jeruzalim	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Jeruzsalem	IL	Jerusalem	31.769	35.216	972
+Chengde	Je-ho	CN	Hebei	40.952	117.959	920
+Chengde	Jehoi	CN	Hebei	40.952	117.959	920
+Chengde	Jehol	CN	Hebei	40.952	117.959	920
+General Santos	jeneoleolsantoseu	PH	Soccsksargen	6.113	125.172	722
+Jeonju		KR	Jeollabuk-do	35.825	127.148	638
+Jeonju	Jenchu	KR	Jeollabuk-do	35.825	127.148	638
+Jeonju	Jeon Ju	KR	Jeollabuk-do	35.825	127.148	638
+Jeonju	je'onaju	KR	Jeollabuk-do	35.825	127.148	638
+Jeonju	jeonjusi	KR	Jeollabuk-do	35.825	127.148	638
+Genoa	Jenova	IT	Liguria	44.405	8.944	580
+Genoa	jeno'a	IT	Liguria	44.405	8.944	580
+Genoa	jenoba	IT	Liguria	44.405	8.944	580
+Genoa	jenovua	IT	Liguria	44.405	8.944	580
+Jebel Ali		AE	Dubai	25.003	55.108	541
+Zhoukou	jeoukeou si	CN	Henan	33.615	114.650	505
+Kota Kinabalu	Jesselton	MY	Sabah	5.975	116.072	500
+Jeju City		KR	Jeju-do	33.510	126.522	489
+Jeju City	Jeju Gida	KR	Jeju-do	33.510	126.522	489
+Jeju City	Jeju Sehri	KR	Jeju-do	33.510	126.522	489
+Jeju City	Jeju Shahri	KR	Jeju-do	33.510	126.522	489
+Jeju City	Jeju Səhəri	KR	Jeju-do	33.510	126.522	489
+Jeju City	jeju sahara	KR	Jeju-do	33.510	126.522	489
+Jeju City	jejusi	KR	Jeju-do	33.510	126.522	489
+Jeju City	jeጁ ketema	KR	Jeju-do	33.510	126.522	489
+Yazd	Jezd	IR	Yazd Province	31.897	54.367	478
+Yazd	Jezdas	IR	Yazd Province	31.897	54.367	478
+East Jerusalem	Jerusalem	PS	West Bank	31.783	35.234	428
+East Jerusalem	Jerusalem East	PS	West Bank	31.783	35.234	428
+East Jerusalem	Jerusalem Est	PS	West Bank	31.783	35.234	428
+East Jerusalem	Jerusalem Oriental	PS	West Bank	31.783	35.234	428
+East Jerusalem	Jerusalen Este	PS	West Bank	31.783	35.234	428
+West Jerusalem	Jerusalem	IL	Jerusalem	31.782	35.220	400
+West Jerusalem	Jerusalem West	IL	Jerusalem	31.782	35.220	400
+Yenagoa	Jenagoa	NG	Bayelsa State	4.927	6.268	365
+Serekunda	Jeswang	GM	Banjul	13.438	-16.678	340
+Jember		ID	East Java	-8.172	113.700	299
+Henderson	Jericho Heights	US	Nevada	36.040	-114.982	286
+Geelong	Jelongo	AU	Victoria	-38.147	144.361	283
+Geelong	jeollong	AU	Victoria	-38.147	144.361	283
+Jalālābād	Jelalabad	AF	Nangarhar	34.426	70.452	272
+Djelfa	Jelfa	DZ	Djelfa	34.673	3.263	266
+Djelfa	jelapha	DZ	Djelfa	34.673	3.263	266
+Djelfa	jerufa	DZ	Djelfa	34.673	3.263	266
+Gent	jenta	BE	Flanders	51.050	3.717	265
+Jersey City		US	New Jersey	40.728	-74.078	264
+Jersey City	Jersey Ceety	US	New Jersey	40.728	-74.078	264
+Jersey City	jeojisiti	US	New Jersey	40.728	-74.078	264
+Yei	Jej	SS	Central Equatoria	4.094	30.676	261
+Yei	Jejus	SS	Central Equatoria	4.094	30.676	261
+Jessore		BD	Khulna Division	23.170	89.214	244
+Dzerzhinsk	jeleujinseukeu	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Dzerzhinsk	jerujinsuku	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Jiexiu	jesyu si	CN	Shanxi	37.024	111.912	222
+Kropyvnytskyi	Jelisawetgrad	UA	Kirovohrad	48.508	32.266	220
+Kropyvnytskyi	Jelizawietgrad	UA	Kirovohrad	48.508	32.266	220
+Jamaica	Jemaica	US	New York	40.691	-73.806	217
+Jamaica	Jemaicae	US	New York	40.691	-73.806	217
+Jamaica	Jemaico	US	New York	40.691	-73.806	217
+Jamaica	Jemecah	US	New York	40.691	-73.806	217
+Jerez de la Frontera		ES	Andalusia	36.686	-6.136	213
+Zliten	jeulliten	LY	Misratah	32.467	14.569	204
+Geneva	Jenewa	CH	Geneva	46.202	6.146	202
+Geneva	Jenwe	CH	Geneva	46.202	6.146	202
+Geneva	jeneba	CH	Geneva	46.202	6.146	202
+Geneva	jenebha	CH	Geneva	46.202	6.146	202
+Geneva	jeneva	CH	Geneva	46.202	6.146	202
+Rzeszów	Jesuv	PL	Subcarpathia	50.041	21.999	198
+Rzeszów	jeshufu	PL	Subcarpathia	50.041	21.999	198
+Rzeszów	jesyupeu	PL	Subcarpathia	50.041	21.999	198
+Zlatoust	jeullatouseuteu	RU	Chelyabinsk	55.172	59.655	191
+Jhelum	jehalama	PK	Punjab	32.934	73.731	190
+Jhelum	jellum	PK	Punjab	32.934	73.731	190
+Edirne	Jedrene	TR	Edirne	41.677	26.556	180
+Zenica	jenicha	BA	Federation of B&H	44.202	17.904	164
+Zenica	jenika	BA	Federation of B&H	44.202	17.904	164
+Zemun	jemun	RS	Central Serbia	44.846	20.401	156
+Jackson	jeksana	US	Mississippi	32.299	-90.185	154
+Erzincan	Jerznka	TR	Erzincan	39.739	39.490	151
+Yushu	Jekundo	CN	Qinghai	33.001	97.009	141
+Jeongeup		KR	Jeollabuk-do	35.600	126.917	140
+Jeongeup	Jeongeup-si	KR	Jeollabuk-do	35.600	126.917	140
+Jeongeup	jeong-eubsi	KR	Jeollabuk-do	35.600	126.917	140
+Cizre	Jesiret ibn Omar	TR	Şırnak	37.330	42.185	134
+Zwolle	jeubolleo	NL	Overijssel	52.513	6.094	130
+Győr	jeru	HU	Győr-Moson-Sopron	47.683	17.635	129
+Khenifra	Jenifra	MA	Beni Mellal-Khenifra	32.935	-5.662	128
+Jequié		BR	Bahia	-13.859	-40.085	127
+Jequié	jekie	BR	Bahia	-13.859	-40.085	127
+Jequié	jeku'iye	BR	Bahia	-13.859	-40.085	127
+Yevlakh	Jewlach	AZ	Yevlax City	40.618	47.150	127
+Ekibastuz	Jekibastuz	KZ	Pavlodar Region	51.724	75.323	121
+Ekibastuz	Jekybastuz	KZ	Pavlodar Region	51.724	75.323	121
+Jetpur		IN	Gujarat	21.755	70.623	118
+Jetpur	Jetpur Navagadh	IN	Gujarat	21.755	70.623	118
+Yelets	Jelec	RU	Lipetsk Oblast	52.614	38.509	116
+Yelets	Jelecas	RU	Lipetsk Oblast	52.614	38.509	116
+Yelets	Jelets	RU	Lipetsk Oblast	52.614	38.509	116
+Yelets	Jelez	RU	Lipetsk Oblast	52.614	38.509	116
+Beaumont	Jefferson City	US	Texas	30.086	-94.102	115
+Khenchela	Jenchela	DZ	Khenchela	35.436	7.143	114
+Jönköping	Jensepinga	SE	Jönköping	57.781	14.156	113
+Jönköping	Jensheping	SE	Jönköping	57.781	14.156	113
+Santo Antônio de Jesus	Jesus	BR	Bahia	-12.969	-39.261	110
+Yevpatoriya	Jevpatorija	UA	Crimea	45.201	33.367	107
+Yevpatoriya	Jewpatorija	UA	Crimea	45.201	33.367	107
+Jizan	Jezan	SA	Jazan Region	16.889	42.551	105
+Jena		DE	Thuringia	50.929	11.590	105
+Jena	Jena (Thueringen)	DE	Thuringia	50.929	11.590	105
+Zhezqazghan	Jez-Kazgan	KZ	Ulytau Region	47.794	67.706	104
+Zhezqazghan	Jezgazgan	KZ	Ulytau Region	47.794	67.706	104
+Zhezqazghan	Jezkazgan	KZ	Ulytau Region	47.794	67.706	104
+Zhezqazghan	Jezqazg'on	KZ	Ulytau Region	47.794	67.706	104
+Zhezqazghan	Jezqazgan	KZ	Ulytau Region	47.794	67.706	104
+Zhezqazghan	jejakajagana	KZ	Ulytau Region	47.794	67.706	104
+Zhezqazghan	jezukazugan	KZ	Ulytau Region	47.794	67.706	104
+Zhezqazghan	jeዝqaዝgani	KZ	Ulytau Region	47.794	67.706	104
+Jahānābād	Jehanabad	IN	Bihar	25.214	84.987	103
+Yên Bái	Jenbaj	VN	Lao Cai	21.723	104.911	101
+Jaramānā	Jeramana	SY	Rif-dimashq	33.486	36.346	100
+Zelenodolsk	jellenodolseukeu	RU	Tatarstan Republic	55.844	48.518	100
+Renqiu	Jen-ch'iu	CN	Hebei	38.709	116.101	99
+Renqiu	Jen-ch'iu-ch'eng-kuan	CN	Hebei	38.709	116.101	99
+Renqiu	Jen-ch'iu-hsien	CN	Hebei	38.709	116.101	99
+Renqiu	Jenkiu	CN	Hebei	38.709	116.101	99
+Renqiu	Jenkiuhsien	CN	Hebei	38.709	116.101	99
+Jérémie		HT	Grand'Anse	18.650	-74.117	98
+Jérémie	Jeremias	HT	Grand'Anse	18.650	-74.117	98
+Jérémie	jelemi	HT	Grand'Anse	18.650	-74.117	98
+Ceyhan	Jehan	TR	Adana	37.025	35.818	96
+Ceyhan	Jeyhan	TR	Adana	37.025	35.818	96
+Ceyhan	jeihan	TR	Adana	37.025	35.818	96
+Ceyhan	jeihani	TR	Adana	37.025	35.818	96
+Yeysk	Jeisk	RU	Krasnodar Krai	46.693	38.279	88
+Yeysk	Jejsk	RU	Krasnodar Krai	46.693	38.279	88
+Yeysk	Jejsko	RU	Krasnodar Krai	46.693	38.279	88
+Yegor’yevsk	Jegorjevsk	RU	Moscow Oblast	55.380	39.041	85
+Yegor’yevsk	Jegorjewsk	RU	Moscow Oblast	55.380	39.041	85
+Jeypore		IN	Odisha	18.856	82.572	85
+Jeypore	Jeyepore	IN	Odisha	18.856	82.572	85
+Jeypore	Jeypur	IN	Odisha	18.856	82.572	85
+Yessentuki	Jessentuki	RU	Stavropol Kray	44.048	42.856	81
+Zrenjanin	jeulenyanin	RS	Vojvodina	45.384	20.382	80
+Jelenia Góra		PL	Lower Silesia	50.900	15.729	77
+Jelenia Góra	Jelena Gura	PL	Lower Silesia	50.900	15.729	77
+Jelenia Góra	Jelenja Gura	PL	Lower Silesia	50.900	15.729	77
+Yenakiyeve	Jenakijeve	UA	Donetsk	48.239	38.204	77
+Yenakiyeve	Jenakijevo	UA	Donetsk	48.239	38.204	77
+Gela	jera	IT	Sicily	37.074	14.240	75
+Gävle	Jevle	SE	Gävleborg	60.675	17.142	75
+Jega		NG	Kebbi	12.223	4.380	73
+Yelabuga	Jelaboega	RU	Tatarstan Republic	55.762	52.044	73
+Yelabuga	Jelabuga	RU	Tatarstan Republic	55.762	52.044	73
+Zelenogorsk	jellenogoleuseukeu	RU	Krasnoyarsk Krai	56.109	94.587	71
+Jaisalmer	jesalamera	IN	Rajasthan	26.918	70.904	68
+Jaisalmer	jeycalmer	IN	Rajasthan	26.918	70.904	68
+General Pico	jenarela piko	AR	La Pampa	-35.659	-63.758	67
+General Pico	jeነraል ፒkwe	AR	La Pampa	-35.659	-63.758	67
+Jesus Maria		PE	Lima region	-12.070	-77.045	66
+Kherson	Jerson	UA	Kherson	46.637	32.615	66
+Jablah	Jebele	SY	Latakia	35.362	35.928	66
+Jablah	Jebeleh	SY	Latakia	35.362	35.928	66
+Jablah	Jebelli	SY	Latakia	35.362	35.928	66
+Jablah	Jeble	SY	Latakia	35.362	35.928	66
+Yendi	Jendi	GH	Northern	9.443	-0.010	65
+Lodi	Jeeshootsoh Bitonli	US	California	38.130	-121.272	65
+Janesville	jeinseubil	US	Wisconsin	42.683	-89.019	64
+Janesville	jeinsvili	US	Wisconsin	42.683	-89.019	64
+Janesville	jenzubiru	US	Wisconsin	42.683	-89.019	64
+Jelutong		MY	Penang	5.390	100.319	64
+Zalaegerszeg	Jegersek	HU	Zala County	46.837	16.844	62
+Zalaegerszeg	jeolleoegeleusegeu	HU	Zala County	46.837	16.844	62
+Zeist	jeiseuteu	NL	Utrecht	52.090	5.233	61
+Zgierz	jeugiesi	PL	Łódź Voivodeship	51.856	19.406	58
+Jahangira	Jehangira	PK	Khyber Pakhtunkhwa	33.964	72.221	57
+Djemmal	Jemmal	TN	Monastir Governorate	35.622	10.757	55
+Jelgava		LV	Jelgava	56.650	23.713	55
+Jelgava	Jelgawa	LV	Jelgava	56.650	23.713	55
+Jelgava	jelagabha	LV	Jelgava	56.650	23.713	55
+Jelgava	jelagava	LV	Jelgava	56.650	23.713	55
+Jelgava	jeልgava	LV	Jelgava	56.650	23.713	55
+Eger	Jegra	HU	Heves County	47.903	20.373	54
+Jette		BE	Brussels Capital	50.873	4.334	52
+Jette	Jete	BE	Brussels Capital	50.873	4.334	52
+Jette	jeteu	BE	Brussels Capital	50.873	4.334	52
+Jette	jetto	BE	Brussels Capital	50.873	4.334	52
+Jendouba		TN	Jendouba Governorate	36.501	8.780	51
+Jendouba	Jenduba	TN	Jendouba Governorate	36.501	8.780	51
+Jendouba	jendauba	TN	Jendouba Governorate	36.501	8.780	51
+Jendouba	jendo'uba	TN	Jendouba Governorate	36.501	8.780	51
+Jendouba	jendoba	TN	Jendouba Governorate	36.501	8.780	51
+Jendouba	jeniduba	TN	Jendouba Governorate	36.501	8.780	51
+Jesús Menéndez		CU	Las Tunas Province	21.162	-76.478	51
+Yerba Buena	Jerba-Buehna	AR	Tucuman	-26.813	-65.295	51
+Hyères	Jer	FR	Provence-Alpes-Côte d'Azur	43.120	6.129	50
+Yeovil	Jeovil'	GB	England	50.942	-2.632	50
+Jerada		MA	Oriental	34.310	-2.160	48
+Jeffersonville		US	Indiana	38.278	-85.737	47
+Jedeïda		TN	Manouba	36.831	9.924	45
+Jerez de García Salinas		MX	Zacatecas	22.650	-102.990	43
+Jesús María		MX	Aguascalientes	21.961	-102.343	43
+Jefferson City		US	Missouri	38.577	-92.174	43
+Jeremoabo		BR	Bahia	-10.076	-38.347	38
+Jekulo		ID	Central Java	-6.806	110.926	38
+Jelilyüzi		CN	Xinjiang	43.975	81.536	37
+Jelilyüzi	Jelilyuezi	CN	Xinjiang	43.975	81.536	37
+Jesi		IT	The Marches	43.521	13.244	37
+Jesús María		AR	Cordoba	-30.982	-64.094	36
+Jerantut		MY	Pahang	3.936	102.363	34
+Jetafe		PH	Central Visayas	10.147	124.154	33
+Jeffreys Bay		ZA	Eastern Cape	-34.045	24.921	32
+Jelebu		SG		1.380	103.763	30
+Jewar		IN	Uttar Pradesh	28.122	77.557	29
+Jeffersontown		US	Kentucky	38.194	-85.564	27
+Jevargi		IN	Karnataka	17.014	76.773	26
+Jenjarum		MY	Selangor	2.872	101.495	25
+Jequitinhonha		BR	Minas Gerais	-16.434	-41.003	24
+Jesús del Monte		MX	México	19.375	-99.294	23
+Jebba		NG	Kwara State	9.120	4.824	21
+Jēkabpils		LV	Jēkabpils Municipality	56.499	25.857	21
+Jenks		US	Oklahoma	36.023	-95.968	21
+Jenzan		KR	Gyeongsangbuk-do	36.241	128.298	21
+Jericho		PS	West Bank	31.867	35.450	20
+Jessore Cantonment		BD	Khulna Division	23.184	89.176	19
+Jenipapo dos Vieiras		BR	Maranhão	-5.371	-45.636	17
+Jędrzejów		PL	Świętokrzyskie	50.639	20.305	17
+Jenison		US	Michigan	42.907	-85.792	17
+Jelcz Laskowice		PL	Lower Silesia	51.021	17.316	15
+Jelcz		PL	Lower Silesia	51.021	17.321	15
+Jebel		TM	Balkan	39.631	54.238	15
+Jennings		US	Missouri	38.719	-90.260	15
+Jetalsar		IN	Gujarat	21.709	70.577	15
+Jejūri		IN	Maharashtra	18.277	74.160	15
+Jefferson Valley-Yorktown		US	New York	41.318	-73.801	14
+Jever		DE	Lower Saxony	53.573	7.900	14
+Jericho		US	New York	40.792	-73.540	14
+Jertih		MY	Terengganu	5.734	102.490	14
+Jesenice		SI	Municipality of Jesenice	46.432	14.062	13
+Jequeri		BR	Minas Gerais	-20.456	-42.666	12
+Jessheim		NO	Akershus	60.142	11.175	12
+Jem’at Oulad ’Abbou		MA	Casablanca-Settat	33.115	-7.934	12
+Jensen Beach		US	Florida	27.254	-80.230	12
+Jesús Gómez Portugal (Margaritas)		MX	Aguascalientes	21.999	-102.291	12
+Jerônimo Monteiro		BR	Espírito Santo	-20.789	-41.395	12
+Jefferson Hills		US	Pennsylvania	40.291	-79.932	11
+Jemeppe-sur-Meuse		BE	Wallonia	50.617	5.498	11
+Jefferson		US	Louisiana	29.966	-90.153	11
+Jerome		US	Idaho	42.724	-114.519	11
+Jessen		DE	Saxony-Anhalt	51.793	12.958	11
+Jeumont		FR	Hauts-de-France	50.297	4.101	11
+Jemappes		BE	Wallonia	50.449	3.891	11
+Jesenice		CZ	Central Bohemia	49.968	14.514	11
+Jeseník		CZ	Olomouc Region	50.229	17.205	10
+Jerez de los Caballeros		ES	Extremadura	38.321	-6.773	10
+Jefferson		US	Georgia	34.117	-83.572	10
+Jennings		US	Louisiana	30.222	-92.657	10
+Jerissa		TN	Kef Governorate	35.845	8.630	10
+Jesup		US	Georgia	31.608	-81.886	10
+Jequiá da Praia		BR	Alagoas	-10.011	-36.025	10
+Jeyranbatan		AZ	Abşeron	40.542	49.661	10
+Jeannette		US	Pennsylvania	40.328	-79.615	9
+Jerrabomberra		AU	New South Wales	-35.384	149.202	9
+Jeffries Point		US	Massachusetts	42.365	-71.033	9
+Jesús Gómez Portugal		MX	Aguascalientes	21.999	-102.291	9
+Jefferson City		US	Tennessee	36.122	-83.492	9
+Jerseyville		US	Illinois	39.120	-90.328	8
+Jetpur		IN	Gujarat	22.345	73.841	8
+Jesuítas		BR	Paraná	-24.385	-53.388	8
+Jesús María		MX	Jalisco	20.607	-102.220	8
+Jena		IN	Jharkhand	23.676	86.018	8
+Jefferson		US	Wisconsin	43.006	-88.807	8
+Jersey Village		US	Texas	29.888	-95.563	8
+Jericó		CO	Antioquia	5.792	-75.786	8
+Jerécuaro		MX	Guanajuato	20.151	-100.511	8
+Jenbach		AT	Tyrol	47.392	11.772	8
+Jericó		BR	Paraíba	-6.554	-37.809	8
+Jean-Médecin		FR	Provence-Alpes-Côte d'Azur	43.700	7.267	7
+Jelīn		IR	Golestan	36.854	54.538	7
+Jennings Lodge		US	Oregon	45.391	-122.613	7
+Jegunovce		MK	Jegunovce	42.072	21.123	7
+Jemna		TN	Kebili Governorate	33.578	9.015	7
+Jepelacio		PE	San Martín Department	-6.117	-76.950	7
+Jessup		US	Maryland	39.149	-76.775	7
+Jesteburg		DE	Lower Saxony	53.310	9.953	7
+Jesús de Otoro		HN	Intibucá Department	14.488	-87.982	7
+Jenāḩ		IR	Hormozgan	27.020	54.284	7
+Jettingen-Scheppach		DE	Bavaria	48.390	10.438	7
+Jerónimos		ES	Madrid	40.414	-3.685	7
+Jesús María Garza		MX	Chiapas	16.397	-93.294	7
+Jequitaí		BR	Minas Gerais	-17.236	-44.446	6
+Jeceaba		BR	Minas Gerais	-20.534	-43.992	6
+Jemeppe-sur-Sambre		BE	Wallonia	50.465	4.665	6
+Jenipapo de Minas		BR	Minas Gerais	-17.083	-42.258	6
+Jequitibá		BR	Minas Gerais	-19.236	-44.028	6
+Jetibá		BR	Espírito Santo	-20.021	-40.681	6
+Jedlicze		PL	Subcarpathia	49.717	21.649	6
+Jeanerette		US	Louisiana	29.911	-91.663	6
+Jean-Rabel		HT	Nord-Ouest	19.854	-73.191	5
+Jebilat		KE	Nyamira county	-0.694	35.071	5
+Jeżowe		PL	Subcarpathia	50.375	22.127	5
+Jebel		RO	Timiș County	45.556	21.214	5
+Jelah		BA	Federation of B&H	44.654	17.959	5
+Jestetten		DE	Baden-Wurttemberg	47.650	8.567	5
+Jesuânia		BR	Minas Gerais	-21.998	-45.291	5
+Jedlina-Zdrój		PL	Lower Silesia	50.720	16.346	5
+Jerago Con Orago		IT	Lombardy	45.705	8.796	5
+Jegălia		RO	Călărași County	44.300	27.633	5
+Jerumenha		BR	Piauí	-7.088	-43.510	4
+Jessup		US	Pennsylvania	41.469	-75.562	4
+Jenkintown		US	Pennsylvania	40.096	-75.125	4
+Jerez		GT	Jutiapa	14.091	-89.751	4
+Jefferson		US	Georgia	33.449	-83.312	4
+Jezerski		BA	Federation of B&H	44.982	16.094	4
+Jedelienne		TN	Kasserine Governorate	35.593	9.060	4
+Jemnice		CZ	Vysocina	49.019	15.570	4
+Jevnaker		NO	Akershus	60.240	10.387	4
+Jersey Shore		US	Pennsylvania	41.202	-77.264	4
+Jefferson		US	Iowa	42.015	-94.377	4
+Jesús del Monte		MX	Michoacán	19.652	-101.152	4
+Jebha		MA	Tanger-Tetouan-Al Hoceima	35.205	-4.665	4
+Jeleśnia		PL	Silesia	49.642	19.327	4
+Jermuk		AM	Vayots Dzor	39.839	45.671	4
+Jelling		DK	South Denmark	55.756	9.426	4
+Jegenstorf		CH	Bern	47.048	7.508	4
+Jesús Carranza		MX	Veracruz	17.435	-95.026	4
+Jelka		SK	Trnava Region	48.145	17.511	4
+Jeriquara		BR	São Paulo	-20.311	-47.589	4
+Jedburgh		GB	Scotland	55.480	-2.552	4
+Jejkowice		PL	Silesia	50.108	18.468	4
+Jemgum		DE	Lower Saxony	53.269	7.385	4
+Jedlnia-Letnisko		PL	Mazovia	51.431	21.335	4
+Jeßnitz		DE	Saxony-Anhalt	51.683	12.300	4
+Jemielnica		PL	Opole Voivodeship	50.546	18.378	4
+Jersey Farm		GB	England	51.770	-0.296	4
+Jewett City		US	Connecticut	41.607	-71.981	3
+Jena		US	Louisiana	31.683	-92.134	3
+Jeziorany		PL	Warmia-Masuria	53.976	20.746	3
+Jevenstedt		DE	Schleswig-Holstein	54.235	9.664	3
+Jefferson		US	Oregon	44.720	-123.010	3
+Jesewitz		DE	Saxony	51.423	12.563	3
+Jelšava		SK	Banská Bystrica Region	48.629	20.241	3
+Jesmond		AU	New South Wales	-32.903	151.691	3
+Jefferson		US	Ohio	41.739	-80.770	3
+Jedovnice		CZ	South Moravian	49.345	16.756	3
+Jesús María		MX	Querétaro	20.622	-100.256	3
+Jetzendorf		DE	Bavaria	48.433	11.417	3
+Jerzu		IT	Sardinia	39.793	9.518	3
+Jevíčko		CZ	Pardubice Region	49.632	16.711	3
+Jesús Nazareno		MX	Puebla	18.877	-97.623	3
+Jesup		US	Iowa	42.476	-92.064	3
+Jesberg		DE	Hesse	51.000	9.150	3
+Jesús María		MX	Nayarit	22.251	-104.518	3
+Jemison		US	Alabama	32.960	-86.747	3
+Jesús		PY	Itapúa	-27.056	-55.741	3
+Jefferson		US	Maine	44.207	-69.453	2
+Jericó		MX	Chiapas	16.288	-92.967	2
+Jengen		DE	Bavaria	47.999	10.726	2
+Jennersdorf		AT	Burgenland	46.938	16.142	2
+Jericó		HN	Colón Department	15.950	-85.967	2
+Jenāqerd		IR	Ardabil Province	38.297	48.124	2
+Jewells		AU	New South Wales	-33.014	151.683	2
+Jesús María		MX	Sinaloa	25.089	-107.452	2
+Jerichow		DE	Saxony-Anhalt	52.500	12.030	2
+Jellico		US	Tennessee	36.588	-84.127	2
+Jerzmanowice		PL	Lesser Poland	50.213	19.747	2
+Jedwabne		PL	Podlasie	53.286	22.304	2
+Jerzmanowo-Jarnołtów-Strachowice-Osiniec		PL	Lower Silesia	51.123	16.863	2
+Jesúpolis		BR	Goiás	-15.951	-49.374	2
+Jelenec		SK	Nitra Region	48.378	18.224	2
+Jefferson		US	Maryland	39.362	-77.532	2
+Jeti		IN	Uttar Pradesh	26.344	80.874	2
+Jenkins		US	Kentucky	37.173	-82.631	2
+Jermyn		US	Pennsylvania	41.531	-75.545	2
+Jemelle		BE	Wallonia	50.163	5.267	2
+Jefferson		US	Texas	32.757	-94.345	2
+Jesús María		MX	San Luis Potosí	23.155	-102.193	2
+Jesenice		HR	Split-Dalmatia	43.462	16.602	2
+Jean Lafitte		US	Louisiana	29.736	-90.127	2
+Jelenča		RS	Central Serbia	44.727	19.735	2
+Jevremovac		RS	Central Serbia	44.722	19.664	2
+Jeseník nad Odrou		CZ	Moravian-Silesian Region	49.612	17.905	2
+Jembke		DE	Lower Saxony	52.500	10.765	2
+Ježdovec		HR	Zagreb	45.773	15.852	2
+Jenštejn		CZ	Central Bohemia	50.153	14.612	2
+Jesús María		MX	México	19.418	-99.997	2
+Jersbek		DE	Schleswig-Holstein	53.741	10.224	2
+Jednorożec		PL	Mazovia	53.141	21.052	2
+Jeżów Sudecki		PL	Lower Silesia	50.935	15.743	2
+Jemez Pueblo		US	New Mexico	35.614	-106.728	2
+Jelsa		HR	Split-Dalmatia	43.161	16.693	2
+Jeżewo		PL	Kujawsko-Pomorskie	53.511	18.494	2
+Jeffersonville		US	Kentucky	37.974	-83.842	2
+Jedlińsk		PL	Mazovia	51.514	21.116	2
+Jerome		US	Illinois	39.768	-89.681	2
+Jesenice		CZ	Central Bohemia	50.097	13.469	2
+Jezzeh		IR	Fars	28.956	53.216	2
+Jefferson		US	North Carolina	36.420	-81.473	2
+Jereh		IR	Fars	29.246	51.978	2
+Jeuk		BE	Flanders	50.735	5.210	2
+Jérica		ES	Valencia	39.917	-0.567	2
+Jesenwang		DE	Bavaria	48.167	11.133	1
+Jermenovci		RS	Vojvodina	45.186	21.046	1
+Jensen		AU	Queensland	-19.246	146.653	1
+Jehay		BE	Wallonia	50.573	5.324	1
+Jeżów		PL	Łódź Voivodeship	51.814	19.969	1
+Jesús Carranza (Rancho de Jesús)		MX	México	18.945	-99.631	1
+Jeneč		CZ	Central Bohemia	50.087	14.215	1
+Jericho		US	Vermont	44.504	-72.998	1
+Jerte		ES	Extremadura	40.223	-5.750	1
+Jelsi		IT	Molise	41.517	14.798	1
+Jerxheim		DE	Lower Saxony	52.082	10.898	1
+Jenoi		GM	Lower River	13.483	-15.567	1
+Jesús del Monte		MX	Guanajuato	20.915	-101.741	1
+Jesús Huitznahuac		MX	Tlaxcala	19.343	-98.128	1
+Jeinsen		DE	Lower Saxony	52.217	9.793	1
+Jenesano		CO	Boyacá	5.385	-73.364	1
+Jebel Tiskaouine		MA	Drâa-Tafilalet	31.027	-5.116	1
+Jecopaco		MX	Sonora	27.198	-109.770	1
+Jeffersonville		US	Ohio	39.654	-83.564	1
+Jewett		US	Texas	31.362	-96.144	1
+Jewell		US	Iowa	42.307	-93.640	1
+Jenlain		FR	Hauts-de-France	50.312	3.629	1
+Jeanménil		FR	Grand Est	48.336	6.688	1
+Jevišovice		CZ	South Moravian	48.987	15.990	1
+Jerusalem		NZ	Manawatu-Wanganui	-39.550	175.067	1
+Jerusalén		MX	Chiapas	17.368	-92.061	1
+Jezero		BA	Srpska	44.865	17.394	1
+Jetūţ		IR	Bushehr	29.357	51.147	1
+Jenaz		CH	Grisons	46.929	9.713	1
+Jedwabno		PL	Warmia-Masuria	53.530	20.727	1
+Jehnice		CZ	South Moravian	49.272	16.595	1
+Jenin		PL	Lubusz	52.696	15.098	1
+Jefferson Heights		US	New York	42.234	-73.882	1
+Jefferson		US	New Hampshire	44.419	-71.475	1
+Jebsheim		FR	Grand Est	48.124	7.476	1
+Jérez del Marquesado		ES	Andalusia	37.184	-3.160	1
+Jegun		FR	Occitanie	43.757	0.459	1
+Jeffersonville		US	Georgia	32.688	-83.347	1
+Jerrishoe		DE	Schleswig-Holstein	54.657	9.369	1
+Jesús Tepactepec		MX	Tlaxcala	19.229	-98.314	1
+Jelisavac		HR	County of Osijek-Baranja	45.529	18.156	1
+Jerilderie		AU	New South Wales	-35.358	145.730	1
+Jerome		US	Pennsylvania	40.209	-78.984	1
+Jedlová		CZ	Pardubice Region	49.661	16.306	1
+Jelšovce		SK	Nitra Region	48.382	18.058	1
+Jerzens		AT	Tyrol	47.151	10.747	1
+Jezainville		FR	Grand Est	48.872	6.041	1
+Jech Chentic		MX	Chiapas	16.730	-92.738	1
+Jedľové Kostoľany		SK	Nitra Region	48.469	18.498	1
+Jettenbach		DE	Rheinland-Pfalz	49.535	7.557	1
+Jennings		US	Florida	30.604	-83.098	1
+Jefrūd-e Pā’īn		IR	Gilan Province	37.449	49.678	1
+Jekyll Island		US	Georgia	31.070	-81.423	1
+Jericó		CO	Boyacá	6.146	-72.571	1
+Jelmstorf		DE	Lower Saxony	53.101	10.522	1
+Jeziorzany		PL	Lesser Poland	49.995	19.776	1
+Jetmore		US	Kansas	38.084	-99.893	1
+Jenišovice		CZ	Liberec Region	50.628	15.137	1
+Jeníkov		CZ	Ústí nad Labem Region	50.629	13.749	1
+Jeruco		MX	Michoacán	19.970	-101.170	1
+Jesús María		CO	Santander Department	5.877	-73.781	1
+Jesús Carranza		MX	Chiapas	17.412	-92.655	1
+Jeneffe		BE	Wallonia	50.651	5.354	1
+Jezera		HR	Šibenik-Knin	43.788	15.641	1
+Jesús		MX	Chiapas	14.640	-92.175	1
+Jezeřany-Maršovice		CZ	South Moravian	49.031	16.434	1
+Jerusalén		MX	Chiapas	16.180	-91.380	1
+Jesús Carranza		MX	Tabasco	18.240	-93.170	1
+Jestřebí		CZ	Liberec Region	50.609	14.585	1
+Jeziorzany		PL	Lublin	51.602	22.277	1
+Jerovec		HR	Varaždin	46.239	16.109	1
+Jettenbach		DE	Bavaria	48.167	12.383	1
+Jeyd		IR	Ardabil Province	38.480	48.483	1
+Jeffersonville		US	Vermont	44.644	-72.829	1
+Jezero		SI	Municipality of Brezovica	45.970	14.433	1
+Jesseren		BE	Flanders	50.806	5.392	1
+Jefferson		US	South Carolina	34.650	-80.389	1
+Jenins		CH	Grisons	47.001	9.557	1
+Jecuán		PE	Lima region	-11.469	-77.271	1
+Jefferson		US	Pennsylvania	39.817	-76.842	1
+Jehonville		BE	Wallonia	49.907	5.200	1
+Jeuxey		FR	Grand Est	48.202	6.488	1
+Jedlí		CZ	Olomouc Region	49.931	16.795	1
+Jerusalén		CO	Cundinamarca	4.563	-74.695	1
+Ježov		CZ	South Moravian	49.027	17.210	1
+Jesús María Acatla		MX	Puebla	19.190	-97.133	1
+Jeandelaincourt		FR	Grand Est	48.843	6.245	1
+Jesús Nazareno (Rancho Nuevo)		MX	Puebla	18.906	-97.458	1
+Jesionka		PL	Mazovia	52.024	20.354	1
+Jefferson		US	West Virginia	38.375	-81.780	1
+Jedenspeigen		AT	Lower Austria	48.498	16.872	1
+Jewett		US	Ohio	40.368	-81.005	1
+Jelna		RO	Bistrița-Năsăud County	47.110	24.556	1
+Jennerstown		US	Pennsylvania	40.160	-79.066	1
+Jesús de Nazareno (La Hacienda)		MX	Michoacán	19.624	-100.328	1
+Jezernice		CZ	Olomouc Region	49.548	17.625	1
+Jeber-Bergfrieden		DE	Saxony-Anhalt	51.984	12.350	1
+Jesús María Corte		MX	Nayarit	21.723	-104.883	1
+Jędrzychowice		PL	Lower Silesia	51.185	15.016	1
+Jersleben		DE	Saxony-Anhalt	52.244	11.580	1
+Jerā		IR	Hamadan Province	34.413	48.295	1
+Jesús Sansón Flores		MX	Baja California	32.442	-115.373	1
+Jesús González Ortega		MX	Quintana Roo	18.487	-88.669	1
+Jeleniewo		PL	Podlasie	54.206	22.912	1
+Jécori		MX	Sonora	29.937	-109.736	1
+Jertovec		HR	Krapina-Zagorje	46.040	16.187	1
+Jennings		AG	Saint Philip Parish	17.078	-61.866	1
+Jeriko		GM	North Bank	13.583	-15.667	1
+Jerzmanowa		PL	Lower Silesia	51.596	16.045	1
+Jestřebí		CZ	Olomouc Region	49.852	16.869	1
+Jezero		BA	Srpska	44.350	17.169	1
+Jerusalén		MX	Puebla	18.901	-98.586	1
+Jeromesville		US	Ohio	40.804	-82.196	1
+Jevišovka		CZ	South Moravian	48.829	16.466	1
+Jeziora Wielkie		PL	Kujawsko-Pomorskie	52.530	18.268	1
+Jennewitz		DE	Mecklenburg-Vorpommern	54.093	11.789	1
+Jervis Bay Village		AU	Australian Capital Territory	-35.128	150.704	1
+Jechtoch		MX	Chiapas	16.725	-92.719	1
+Jena		RO	Timiș County	45.603	22.075	1
+Jeeralang Junction		AU	Victoria	-38.348	146.413	1
+Jesendorf		DE	Mecklenburg-Vorpommern	53.804	11.600	1
+Jesús Carranza		MX	México	19.704	-100.100	1
+Jettingen		FR	Grand Est	47.599	7.373	1
+Jersie		DK	Zealand	55.525	12.164	1
+Jefferson		US	South Dakota	42.602	-96.559	1
+Jesenný		CZ	Liberec Region	50.660	15.338	1
+Jerup		DK	North Denmark	57.534	10.417	1
+Jesús Carranza (La Colorada)		MX	Chihuahua	31.492	-106.236	1
+Jerusalén		MX	Chiapas	16.841	-92.468	1
+Jesenice		CZ	Central Bohemia	49.608	14.478	1
+Jeuss		CH	Fribourg	46.904	7.163	1
+Jesdorf		AT	Salzburg	47.283	12.654	1
+Jelenje		HR	Primorje-Gorski Kotar	45.386	14.451	0
+Jenne		IT	Lazio	41.889	13.170	0
+Jeckenbach		DE	Rheinland-Pfalz	49.717	7.600	0
+Jenalöbnitz		DE	Thuringia	50.950	11.700	0
+Jenalöbnitz	Jenaloebnitz	DE	Thuringia	50.950	11.700	0
+Jesenice		HR	Zadar	44.230	15.578	0
+Jeberos		PE	Loreto	-5.283	-76.283	0
+Jeblog Satu		ID	East Java	-8.119	112.263	0
+Jebus		ID	Bangka–Belitung Islands	-1.743	105.455	0
+Jeding		ID	East Java	-7.917	114.145	0
+Jedung		ID	East Java	-8.117	111.730	0
+Jeffreyston		GB	Wales	51.725	-4.768	0
+Jegu		ID	East Java	-8.151	112.235	0
+Jejelok		ID	West Nusa Tenggara	-8.612	116.166	0
+Jejerukrajan		ID	Central Java	-6.975	111.449	0
+Jelagax		CN	Xinjiang	46.601	83.920	0
+Jelat		ID	West Java	-7.284	108.385	0
+Jelateng Timur		ID	West Nusa Tenggara	-8.755	116.085	0
+Jelbuk		ID	East Java	-8.082	113.759	0
+Jeleuk		ID	East Java	-6.893	112.964	0
+Jelun Krajan		ID	East Java	-8.215	114.279	0
+Jembangan		ID	Central Java	-6.711	111.211	0
+Jembangan		ID	Central Java	-6.954	111.380	0
+Jembatandua		ID	West Java	-7.136	107.988	0
+Jembayan Hitam		ID	East Nusa Tenggara	-8.221	124.543	0
+Jembe Timur		ID	West Nusa Tenggara	-8.715	116.411	0
+Jemblem		ID	Central Java	-6.750	111.240	0
+Jembrana Subdistrict		ID	Bali	-8.315	114.576	0
+Jembul Kulon		ID	Central Java	-6.547	110.998	0
+Jemielno		PL	Lower Silesia	51.524	16.543	0
+Jeminay		CN	Xinjiang	47.500	85.618	0
+Jenamas		ID	Central Kalimantan	-2.446	114.908	0
+Jenang Selatan		ID	Central Java	-7.300	108.760	0
+Jeneponto		ID	South Sulawesi	-5.676	119.748	0
+Jenggawah		ID	East Java	-8.266	113.648	0
+Jengglungharjo		ID	East Java	-8.241	111.896	0
+Jeong		ID	East Nusa Tenggara	-8.585	120.230	0
+Jeongnyang		KR	Gyeongsangnam-do	35.083	127.777	0
+Jeongok		KR	Gyeonggi-do	38.026	127.070	0
+Jepang		ID	Central Java	-7.024	111.257	0
+Jepang Satu		ID	Central Java	-7.014	111.421	0
+Jepara		ID	Lampung	-5.169	105.704	0
+Jepat Kidul		ID	Central Java	-6.557	111.052	0
+Jepon		ID	Central Java	-6.973	111.480	0
+Jepon		ID	East Java	-6.912	113.629	0
+Jeponkrajan		ID	Central Java	-6.979	111.479	0
+Jepun		ID	East Java	-8.075	111.911	0
+Jepuro		ID	Central Java	-6.728	111.145	0
+Jeratmaling		ID	East Java	-6.897	112.996	0
+Jeru		ID	East Java	-8.162	112.675	0
+Jeruk		ID	Central Java	-6.735	111.441	0
+Jeruk		ID	Central Java	-6.939	111.507	0
+Jeruklegi		ID	Central Java	-7.624	109.019	0
+Jerukporot		ID	East Java	-6.940	114.001	0
+Jesús		PE	Cajamarca Department	-7.250	-78.380	0
+Jesús María		EC	Guayas	-2.568	-79.546	0
+Jetak		ID	Central Java	-6.673	111.098	0
+Jetak		ID	Central Java	-6.814	111.130	0
+Jetak		ID	Central Java	-7.032	111.264	0
+Jetak		ID	East Java	-6.956	111.907	0
+Jetak Kulon		ID	Central Java	-6.674	111.091	0
+Jetaral		CN	Xinjiang	47.098	87.445	0
+Jete		ES	Andalusia	36.797	-3.667	0
+Jetis		ID	Central Java	-6.976	111.410	0
+Jetis		ID	Central Java	-7.214	111.518	0
+Jetis		ID	East Java	-6.912	111.626	0
+Jetis		ID	East Java	-6.978	112.432	0
+Jetis		ID	East Java	-7.120	112.420	0
+Jetis		ID	East Java	-8.201	113.565	0
+Jezzine		LB	South Governorate	33.542	35.584	0

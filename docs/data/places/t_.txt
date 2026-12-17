@@ -1,0 +1,164 @@
+Ho Chi Minh City	T.P. Ho Chi Minh	VN	Ho Chi Minh City (HCMC)	10.823	106.630	14003
+Tianjin	T'ien-chin	CN	Tianjin	39.142	117.177	13866
+Tianjin	T'ien-ching	CN	Tianjin	39.142	117.177	13866
+Tianjin	T'ien-ching-shih	CN	Tianjin	39.142	117.177	13866
+Taipei	T'ai-pei	TW	Taiwan	25.053	121.526	7872
+Taipei	T'ai-pei Shih	TW	Taiwan	25.053	121.526	7872
+Taipei	T'ai-pei-hsien	TW	Taiwan	25.053	121.526	7872
+Taiyuan	T'ai-yuan-shih	CN	Shanxi	37.869	112.560	5305
+Tangshan	T'ang-shan-chen	CN	Hebei	39.644	118.183	3372
+Tangshan	T'ang-shan-shih	CN	Hebei	39.644	118.183	3372
+Nantong	T'ung-chou	CN	Jiangsu	32.030	120.875	2273
+Tainan	T'ai-nan	TW	Taiwan	22.993	120.205	1857
+Chengtangcun	T'eng	CN	Shandong	35.084	117.191	1756
+Chengtangcun	T'eng-hsien	CN	Shandong	35.084	117.191	1756
+Tai’an	T'ai-an-hsien	CN	Shandong	36.185	117.120	1735
+Tai’an	T'ai-an-shih	CN	Shandong	36.185	117.120	1735
+Taizhou	T'ai	CN	Jiangsu	32.491	119.908	1607
+Taizhou	T'ai-chou	CN	Jiangsu	32.491	119.908	1607
+Taizhou	T'ai-chou-shih	CN	Jiangsu	32.491	119.908	1607
+Taizhou	T'ai-hsien	CN	Jiangsu	32.491	119.908	1607
+Taizhou	T'ai-hsien-ch'eng	CN	Jiangsu	32.491	119.908	1607
+Luohe	T'a-ho	CN	Henan	33.574	114.033	1295
+Luohe	T'a-ho-chai	CN	Henan	33.574	114.033	1295
+Taicang	T'ai-ts'ang	CN	Jiangsu	31.448	121.094	831
+Taicang	T'ai-ts'ang-ch'eng	CN	Jiangsu	31.448	121.094	831
+Taicang	T'ai-ts'ang-hsien	CN	Jiangsu	31.448	121.094	831
+Lingyuan	T'a-kou	CN	Liaoning	41.240	119.401	646
+Chuxiong	T'su-hsiung-fu	CN	Yunnan	25.036	101.546	555
+Tanggu	T'ang-ku	CN	Tianjin	39.021	117.647	535
+Cangzhou	T'sang-chou-shih	CN	Hebei	38.311	116.853	528
+Tonghua	T'ou-tao-chiang	CN	Jilin	41.720	125.926	510
+Tonghua	T'ung-hua	CN	Jilin	41.720	125.926	510
+Tonghua	T'ung-hua-hsien	CN	Jilin	41.720	125.926	510
+Tonghua	T'ung-hua-shih	CN	Jilin	41.720	125.926	510
+Longshan	T'a-k'a-ta	CN	Jilin	42.885	125.137	465
+Huangshan	T'un-ch'i	CN	Anhui	29.711	118.312	461
+Huangshan	T'un-ch'i-chen	CN	Anhui	29.711	118.312	461
+Huangshan	T'un-ch'i-shih	CN	Anhui	29.711	118.312	461
+Huangshan	T'un-hsi	CN	Anhui	29.711	118.312	461
+Tieling	T'e-ling	CN	Liaoning	42.293	123.841	460
+Tieling	T'ieh-ling	CN	Liaoning	42.293	123.841	460
+Tieling	T'ieh-ling-hsien	CN	Liaoning	42.293	123.841	460
+Tver	t weiyr	RU	Tver Oblast	56.858	35.901	420
+Tongling	T'ung-ling	CN	Anhui	30.950	117.783	402
+Tongling	T'ung-ling-hsien	CN	Anhui	30.950	117.783	402
+Tongshan	T'ung-shan	CN	Jiangsu	34.180	117.157	330
+Baicheng	T'ao-an	CN	Jilin	45.618	122.833	317
+Baicheng	T'ao-an-hsien	CN	Jilin	45.618	122.833	317
+Baicheng	T'ao-yen	CN	Jilin	45.618	122.833	317
+Tanghe	T'ang-ho	CN	Henan	32.685	112.832	278
+Tanghe	T'ang-ho-hsien	CN	Henan	32.685	112.832	278
+Turpan	T'u-lu-fan	CN	Xinjiang	42.948	89.179	273
+Turpan	T'u-lu-fan-chen	CN	Xinjiang	42.948	89.179	273
+Turpan	T'u-lu-fan-hsien	CN	Xinjiang	42.948	89.179	273
+Turpan	T'urfang	CN	Xinjiang	42.948	89.179	273
+Tongliao	T'ung-liao	CN	Inner Mongolia	43.612	122.265	261
+Tongliao	T'ung-liao-hsien	CN	Inner Mongolia	43.612	122.265	261
+Tongliao	T'ung-liao-shih	CN	Inner Mongolia	43.612	122.265	261
+Jingling	T'ien-men	CN	Hubei	30.650	113.100	225
+Jingling	T'ien-men-hsien	CN	Hubei	30.650	113.100	225
+Tongchuanshi	T'ung-ch'uan	CN	Shaanxi	35.075	109.085	224
+Tongchuanshi	T'ung-ch'uan-shih	CN	Shaanxi	35.075	109.085	224
+Tacoma	T'kope	US	Washington	47.253	-122.444	223
+Tacoma	T'kopt	US	Washington	47.253	-122.444	223
+Zitong	T'ung-nan	CN	Chongqing	30.178	105.830	213
+Zitong	T'ung-nan-hsien	CN	Chongqing	30.178	105.830	213
+Bachuan	T'ung-liang	CN	Chongqing	29.849	106.050	209
+Bachuan	T'ung-liang-hsien	CN	Chongqing	29.849	106.050	209
+Jinshanlu	T'u-lo-t'a	CN	Xinjiang	47.850	88.133	190
+Jiutai	T'eu-t'ai	CN	Jilin	44.151	125.830	175
+Tongzhou	T'ung	CN	Beijing	39.904	116.662	163
+Tongzhou	T'ung-chen	CN	Beijing	39.904	116.662	163
+Tongzhou	T'ung-chou	CN	Beijing	39.904	116.662	163
+Tongzhou	T'ung-chou-ch'u	CN	Beijing	39.904	116.662	163
+Tongzhou	T'ung-chou-shih	CN	Beijing	39.904	116.662	163
+Tongzhou	T'ung-hsien	CN	Beijing	39.904	116.662	163
+Tongzhou	T'ung-hsien-chen	CN	Beijing	39.904	116.662	163
+Tacheng	T'a-ch'eng-chen	CN	Xinjiang	46.745	82.958	161
+Tacheng	T'a-ch'eng-hsien	CN	Xinjiang	46.745	82.958	161
+Tacheng	T'a-erh-pa-ha	CN	Xinjiang	46.745	82.958	161
+Tacheng	T'a-erh-pa-ha-t'ai	CN	Xinjiang	46.745	82.958	161
+Zhaodong	T'ien-tsao-kang	CN	Heilongjiang	46.052	125.955	154
+Dingzhou	T'ang-hsien	CN	Hebei	38.515	114.987	153
+Tengyue	T'eng-ch'ung-hsien	CN	Yunnan	24.995	98.513	127
+Yuanlin	T'ai-chung	TW	Taiwan	23.957	120.576	125
+Yuanlin	T'ai-chung-hsien	TW	Taiwan	23.957	120.576	125
+Taonan	T'ao-nan-chen	CN	Jilin	45.333	122.785	113
+Taonan	T'ao-nan-fu	CN	Jilin	45.333	122.785	113
+Taonan	T'ao-nan-hsien	CN	Jilin	45.333	122.785	113
+Hailun	T'ung-ken	CN	Heilongjiang	47.447	126.925	110
+Hailun	T'ung-ken-ho	CN	Heilongjiang	47.447	126.925	110
+Tieli	T'ieh-li	CN	Heilongjiang	46.975	128.048	108
+Tieli	T'ieh-li-chen	CN	Heilongjiang	46.975	128.048	108
+Tieli	T'ieh-li-hsien	CN	Heilongjiang	46.975	128.048	108
+Tieli	T'ieh-shan-pao	CN	Heilongjiang	46.975	128.048	108
+Longjiang	T'u-erh-ch'ih-ha	CN	Heilongjiang	47.336	123.196	106
+Toufen	T'ou-fen	TW	Taiwan	24.688	120.909	106
+Toufen	T'ou-fen-chen	TW	Taiwan	24.688	120.909	106
+Toufen	T'ou-fen-chuang	TW	Taiwan	24.688	120.909	106
+Salaqi	T'u-mo-t'e-yu-ch'i	CN	Inner Mongolia	40.541	110.511	104
+Tongren	T'ung-jen	CN	Qinghai	35.515	102.016	104
+Tongren	T'ung-jen-hsien	CN	Qinghai	35.515	102.016	104
+Taitung	T'ai-tung	TW	Taiwan	22.760	121.145	103
+Taitung	T'ai-tung Shih	TW	Taiwan	22.760	121.145	103
+Taitung	T'ai-tung-chen	TW	Taiwan	22.760	121.145	103
+Taitung	T'ai-tung-hsien	TW	Taiwan	22.760	121.145	103
+Tellicherry	t'lsry	IN	Kerala	11.748	75.493	97
+Tangwu	T'ang-wu-chieh	CN	Shandong	36.447	118.860	93
+Tongren	T'ung-jen	CN	Guizhou	27.717	109.185	91
+Tongren	T'ung-jen-hsien	CN	Guizhou	27.717	109.185	91
+Tongren	T'ung-yen	CN	Guizhou	27.717	109.185	91
+Tiefu	T'ieh-fo-ssu	CN	Jiangsu	34.533	118.033	88
+Tangping	T'ang-p'ing-hsu	CN	Guangdong	22.032	111.935	82
+Loushanguan	T'ung-tzu	CN	Guizhou	28.137	106.822	80
+Loushanguan	T'ung-tzu-ch'eng	CN	Guizhou	28.137	106.822	80
+Loushanguan	T'ung-tzu-hsien	CN	Guizhou	28.137	106.822	80
+Taixing	T'ai-hsing	CN	Jiangsu	32.167	120.014	80
+Taixing	T'ai-hsing-ch'eng	CN	Jiangsu	32.167	120.014	80
+Taixing	T'ai-hsing-chen	CN	Jiangsu	32.167	120.014	80
+Taixing	T'ai-hsing-hsien	CN	Jiangsu	32.167	120.014	80
+Tangjiazhuang	T'ang-chia-chuang	CN	Hebei	39.743	118.451	79
+Tangjiazhuang	T'ang-chia-chuang-tzu	CN	Hebei	39.743	118.451	79
+Tumen	T'u-men-chan	CN	Jilin	42.966	129.842	79
+Tumen	T'u-men-shih	CN	Jilin	42.966	129.842	79
+Damiao	T'ung-shan	CN	Jiangsu	34.264	117.364	77
+Xinying	T'ai-nan	TW	Taiwan	23.307	120.311	75
+Xinying	T'ai-nan-hsien	TW	Taiwan	23.307	120.311	75
+Beidao	T'ien-shui	CN	Gansu	34.569	105.893	75
+Xianshuigu	T'ien-ching	CN	Tianjin	38.985	117.383	74
+Xianshuigu	T'ien-ching-hsien	CN	Tianjin	38.985	117.383	74
+Tongyeong	T'ongyong	KR	Gyeongsangnam-do	34.850	128.428	71
+Jiangyan	T'ai-hsien	CN	Jiangsu	32.506	120.143	70
+Xininglu	T'u-shang-tzu	CN	Xinjiang	44.340	84.904	69
+Ji’an	T'ung-kou	CN	Jilin	41.128	126.195	68
+Ji’an	T'ung-kou-ch'eng	CN	Jilin	41.128	126.195	68
+Wenling	T'ai-p'ing	CN	Zhejiang	28.375	121.384	67
+Tianliu	T'ien-liu	CN	Shandong	37.000	118.783	67
+Lushar	T'a-erh-ssu	CN	Qinghai	36.484	101.563	67
+Tailai	T'ai-lai-chen	CN	Heilongjiang	46.390	123.408	67
+Tailai	T'ai-lai-hsien	CN	Heilongjiang	46.390	123.408	67
+T’aet’an-ŭp		KP	South Hwanghae	38.088	125.298	64
+Kaitong	T'ung-yu	CN	Jilin	44.809	123.081	63
+Taoluo	T'ao-lo	CN	Shandong	35.274	119.370	62
+Taoluo	T'ao-lo-chen	CN	Shandong	35.274	119.370	62
+Xifeng	T'ao-lu	CN	Liaoning	42.737	124.722	61
+Tahe	T'a-ho	CN	Heilongjiang	52.321	124.698	61
+Taozhuang	T'ao-chuang	CN	Shandong	34.850	117.333	60
+Wuzhen	T'ung-hsiang	CN	Zhejiang	30.745	120.485	60
+Tongchuan	T'ung-ch'uan	CN	Sichuan	31.094	105.087	58
+Tønsberg	T'onsberg	NO	Vestfold	59.268	10.408	55
+Dorbod	T'ai-k'ang-chen	CN	Heilongjiang	46.861	124.442	55
+Dorbod	T'ai-k'ang-hsien	CN	Heilongjiang	46.861	124.442	55
+T’aebaek		KR	Gangwon-do	37.176	128.989	49
+T’īs Isat		ET	Amhara	11.483	37.583	39
+T’ongch’ŏn-ŭp		KP	Kangwŏn-do	38.954	127.892	21
+t Harde		NL	Gelderland	52.416	5.879	7
+'t Hofke		NL	North Brabant	51.449	5.519	3
+'t Zand		NL	North Holland	52.837	4.756	3
+t Veld		NL	North Holland	52.740	4.857	2
+T’abakhmela		GE	Tbilisi	41.652	44.757	2
+t Loo		NL	Gelderland	52.444	5.951	1
+t Kruis		NL	North Holland	52.651	4.844	1
+t Goy		NL	Utrecht	52.002	5.224	1
+T'boli		PH	Soccsksargen	6.200	124.833	0

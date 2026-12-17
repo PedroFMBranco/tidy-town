@@ -1,0 +1,68 @@
+Xi’an	西安	CN	Shaanxi	34.258	108.929	12953
+Xi’an	西安市	CN	Shaanxi	34.258	108.929	12953
+Xining	西宁	CN	Qinghai	36.626	101.757	2468
+Xining	西宁市	CN	Qinghai	36.626	101.757	2468
+Xining	西寧	CN	Qinghai	36.626	101.757	2468
+Xining	西寧市	CN	Qinghai	36.626	101.757	2468
+Xiangyang	襄樊	CN	Hubei	32.042	112.145	1295
+Xiangyang	襄樊市	CN	Hubei	32.042	112.145	1295
+Xiangyang	襄阳	CN	Hubei	32.042	112.145	1295
+Xiangyang	襄阳市	CN	Hubei	32.042	112.145	1295
+Xiangyang	襄阳府	CN	Hubei	32.042	112.145	1295
+Xiangyang	襄陽	CN	Hubei	32.042	112.145	1295
+Xiangyang	襄陽市	CN	Hubei	32.042	112.145	1295
+Seattle	西雅圖	US	Washington	47.606	-122.332	781
+Siliguri	西里古里	IN	West Bengal	26.710	88.429	516
+Nishinomiya	西宮	JP	Hyōgo	34.716	135.332	486
+Nishinomiya	西宮市	JP	Hyōgo	34.716	135.332	486
+Nishinomiya	西宮浜	JP	Hyōgo	34.716	135.332	486
+Xichang	西昌	CN	Sichuan	27.896	102.263	482
+Xichang	西昌市	CN	Sichuan	27.896	102.263	482
+Sivakasi	西瓦卡西	IN	Tamil Nadu	9.450	77.798	235
+Sidi Bel Abbes	西迪贝勒阿巴斯	DZ	Sidi Bel Abbès	35.190	-0.631	210
+Nishi-Tokyo-shi	西東京	JP	Tokyo	35.725	139.538	207
+Nishi-Tokyo-shi	西東京市	JP	Tokyo	35.725	139.538	207
+Cienfuegos	西恩富戈斯	CU	Cienfuegos Province	22.147	-80.448	187
+Sirsa	西尔萨	IN	Haryana	29.535	75.029	183
+Silchar	西尔恰尔	IN	Assam	24.827	92.798	179
+Shimla	西姆拉	IN	Himachal Pradesh	31.104	77.167	174
+Nishio	西尾	JP	Aichi	34.867	137.050	170
+Nishio	西尾市	JP	Aichi	34.867	137.050	170
+Spanish Town	西班牙鎮	JM	Saint Catherine Parish	17.991	-76.957	145
+Shillong	西隆	IN	Meghalaya	25.569	91.883	143
+West Valley City	西瓦利城	US	Utah	40.692	-112.001	136
+Tây Ninh	西寧市	VN	Tay Ninh	11.310	106.098	135
+Simi Valley	西米谷	US	California	34.269	-118.781	127
+West Palm Beach	西棕榈滩	US	Florida	26.715	-80.053	121
+West Jordan	西喬丹	US	Utah	40.610	-111.939	112
+West Covina	西柯汶纳	US	California	34.069	-117.939	108
+Saijō	西条	JP	Ehime	33.917	133.183	105
+Saijō	西条市	JP	Ehime	33.917	133.183	105
+Saijō	西條市	JP	Ehime	33.917	133.183	105
+West Bromwich	西布朗	GB	England	52.519	-1.994	103
+West Bromwich	西布罗米奇	GB	England	52.519	-1.994	103
+West Bromwich	西布羅米奇	GB	England	52.519	-1.994	103
+Xixiang	西乡	CN	Shaanxi	32.987	107.764	100
+Xixiang	西乡县	CN	Shaanxi	32.987	107.764	100
+Xishan	西山	CN	Hunan	27.667	113.500	98
+Cipolletti	西波列蒂	AR	Rio Negro	-38.934	-67.990	96
+Ximeicun	西美	CN	Fujian	24.988	118.386	94
+Ximeicun	西美村	CN	Fujian	24.988	118.386	94
+Xixiang	西乡	CN	Guangdong	22.593	113.889	78
+Xixiang	西乡街道	CN	Guangdong	22.593	113.889	78
+Sihanoukville	西哈努克市	KH	Preah Sihanouk	10.609	103.530	73
+Xininglu	西宁路	CN	Xinjiang	44.340	84.904	69
+Xiangcheng	襄城	CN	Henan	33.854	113.487	66
+Xiangcheng	襄城城关镇	CN	Henan	33.854	113.487	66
+Sinnar	西納爾	IN	Maharashtra	19.845	73.999	65
+Sinnar	西纳尔	IN	Maharashtra	19.845	73.999	65
+West Des Moines	西得梅因	US	Iowa	41.577	-93.711	64
+Guanyin	观音	CN	Sichuan	29.099	104.394	64
+Sirsi	西尔西	IN	Karnataka	14.621	74.836	63
+Kampong Sidam	西塘	MY	Kedah	5.533	100.567	61
+Sillod	西洛德	IN	Maharashtra	20.303	75.653	58
+Kan’onjichō	観音寺町	JP	Kagawa	34.128	133.646	57
+West Haven	西黑文	US	Connecticut	41.271	-72.947	55
+Sihor	西霍尔	IN	Gujarat	21.711	71.962	55
+West Sacramento	西萨克拉门托	US	California	38.580	-121.530	53
+Sidlaghatta	西德拉加特塔	IN	Karnataka	13.389	77.864	51

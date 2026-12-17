@@ -1,0 +1,83 @@
+London	Ljondan	GB	England	51.509	-0.126	8962
+Lüliang	Ljujljan	CN	Shanxi	37.519	111.144	3346
+Lianyungang	Ljan'jun'gan	CN	Jiangsu	34.598	119.216	2001
+Liuzhou	Ljuchzhou	CN	Guangxi	24.324	109.407	1437
+Liuzhou	Ljudzou	CN	Guangxi	24.324	109.407	1437
+Lianjiang	Ljan'czjan	CN	Guangdong	21.647	110.282	1363
+Liupanshui	Ljupan'shuj	CN	Guizhou	26.594	104.833	1321
+Liaocheng	Ljaochehn	CN	Shandong	36.451	116.002	1230
+Liaocheng	Ljaocheng	CN	Shandong	36.451	116.002	1230
+Lviv	Ljviv	UA	Lviv	49.838	24.023	986
+Liaoyang	Ljaojan	CN	Liaoning	41.272	123.173	688
+Liaoyang	Ljaojang	CN	Liaoning	41.272	123.173	688
+Longshan	Ljaojuan'	CN	Jilin	42.885	125.137	465
+Longshan	Ljaojuen	CN	Jilin	42.885	125.137	465
+Liaozhong	Ljaochzhun	CN	Liaoning	41.506	122.724	395
+Lublin	Ljublin	PL	Lublin	51.251	22.570	336
+Lublin	Ljublin osh	PL	Lublin	51.251	22.570	336
+Lublin	Ljublin shaary	PL	Lublin	51.251	22.570	336
+Lianshan	Ljan'shan	CN	Liaoning	40.764	120.853	313
+Ljubljana		SI	Ljubljana	46.051	14.505	272
+Ljubljana	Ljubljana osh	SI	Ljubljana	46.051	14.505	272
+Ljubljana	Ljubljanae	SI	Ljubljana	46.051	14.505	272
+Ljubljana	Ljubljano	SI	Ljubljana	46.051	14.505	272
+Lübeck	Ljubek	DE	Schleswig-Holstein	53.869	10.687	212
+Liège	Ljez	BE	Wallonia	50.634	5.567	195
+Liège	Ljeza	BE	Wallonia	50.634	5.567	195
+Liège	Ljezas	BE	Wallonia	50.634	5.567	195
+Lyublino	Ljublino	RU	Moscow	55.677	37.760	172
+Ludwigshafen am Rhein	Ljudvigsgafen-na-Rejni	DE	Rheinland-Pfalz	49.481	8.446	163
+Ludwigshafen am Rhein	Ljudvigskhafen-na-Rejne	DE	Rheinland-Pfalz	49.481	8.446	163
+Lianghu	Ljankhu	CN	Zhejiang	29.992	120.898	155
+Lyubertsy	Ljoebertsy	RU	Moscow Oblast	55.677	37.893	155
+Lyubertsy	Ljuberci	RU	Moscow Oblast	55.677	37.893	155
+Lyubertsy	Ljubercy	RU	Moscow Oblast	55.677	37.893	155
+Lyubertsy	Ljubertso	RU	Moscow Oblast	55.677	37.893	155
+Lyubertsy	Ljubertsy	RU	Moscow Oblast	55.677	37.893	155
+Lyubertsy	Ljuberzy	RU	Moscow Oblast	55.677	37.893	155
+Lleida	Ljejda	ES	Catalonia	41.617	0.622	141
+Liangping	Ljanpin	CN	Chongqing	30.661	107.766	138
+Leeuwarden	Ljouwert	NL	Friesland	53.203	5.810	124
+Lianhe	Ljan'khe	CN	Heilongjiang	47.133	129.274	121
+Legnica	Ljagnica	PL	Lower Silesia	51.210	16.162	106
+Leuven	Ljoven	BE	Flanders	50.880	4.701	101
+Lünen	Ljunen	DE	North Rhine-Westphalia	51.616	7.529	91
+Lüleburgaz	Ljuleburgas	TR	Kırklareli	41.402	27.357	91
+Lüleburgaz	Ljuleburgaz	TR	Kırklareli	41.402	27.357	91
+Lankaran	Ljankjaran	AZ	Lənkəran	38.754	48.851	89
+Ludwigsburg	Ljudvigsburg	DE	Baden-Wurttemberg	48.897	9.192	88
+Luzern	Ljucehrn	CH	Lucerne	47.050	8.306	82
+Luzern	Ljucern	CH	Lucerne	47.050	8.306	82
+Lüdenscheid	Ljudenshajd	DE	North Rhine-Westphalia	51.220	7.627	79
+Luleå	Ljuleo	SE	Norrbotten	65.584	22.155	78
+Lubin	Ljubin	PL	Lower Silesia	51.401	16.201	78
+Luxembourg	Ljuksemburg	LU	Luxembourg	49.610	6.133	77
+Lüneburg	Ljuneburg	DE	Lower Saxony	53.251	10.415	71
+Liuhe	Ljukheh	CN	Jilin	42.285	125.745	67
+Lushnjë	Ljushna Cod a Gomares	AL	Fier County	40.942	19.705	63
+Lushnjë	Ljushnja	AL	Fier County	40.942	19.705	63
+Lushnjë	Ljusnje	AL	Fier County	40.942	19.705	63
+Ljungby		SE	Kronoberg	56.833	13.941	16
+Ljubuški		BA	Federation of B&H	43.197	17.545	10
+Ljusdal		SE	Gävleborg	61.829	16.091	7
+Ljungsbro		SE	Östergötland	58.517	15.500	7
+Ljubinje		BA	Srpska	42.951	18.087	4
+Ljungskile		SE	Västra Götaland	58.225	11.920	4
+Ljutomer		SI	Ljutomer	46.518	16.198	3
+Ljig		RS	Central Serbia	44.230	20.238	3
+Ljubovija		RS	Central Serbia	44.189	19.377	3
+Ljunghusen		SE	Skåne	55.398	12.925	2
+Ljungbyhed		SE	Skåne	56.074	13.240	2
+Ljusne		SE	Gävleborg	61.212	17.128	2
+Ljungbyholm		SE	Kalmar	56.633	16.167	2
+Ljubin		MK	Grad Skopje	42.001	21.309	1
+Ljubešćica		HR	Varaždin	46.174	16.390	1
+Ljukovo		RS	Vojvodina	45.026	20.027	1
+Ljubno ob Savinji		SI	Municipality of Ljubno	46.344	14.834	1
+Ljubečna		SI	Urban Municipality of Celje	46.256	15.324	1
+Ljubojno		MK	Resen	40.894	21.141	1
+Ljungaverk		SE	Västernorrland	62.489	16.043	1
+Ljupina		HR	Brod-Posavina	45.218	17.383	1
+Ljung		SE	Västra Götaland	57.987	13.056	1
+Ljunga		SE	Östergötland	58.517	16.350	1
+Ljušta		XK	Mitrovica	42.852	20.829	1

@@ -1,0 +1,306 @@
+Ahmedabad	a mei da ba de	IN	Gujarat	23.026	72.587	6358
+Ahmedabad	a wa	IN	Gujarat	23.026	72.587	6358
+Abidjan	a bi rang	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Abidjan	a bi ren	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Xiamen	A-muong	CN	Fujian	24.480	118.082	4617
+Addis Ababa	a di si a bei ba	ET	Addis Ababa	9.025	38.747	3860
+Abuja	a bu gu	NG	FCT	9.058	7.495	2690
+Abuja	a bu jia	NG	FCT	9.058	7.495	2690
+Algiers	a er ji er	DZ	Algiers	36.732	3.087	2364
+Havana	A Habana	CU	Havana	23.133	-82.383	2164
+Aleppo	a lei po	SY	Aleppo	36.201	37.161	2098
+La Paz	A Paz	BO	La Paz Department	-16.500	-68.150	2005
+Almaty	a la mu tu	KZ	Almaty	43.252	76.912	1977
+Accra	a ke la	GH	Greater Accra	5.556	-0.197	1963
+Adana	a da na	TR	Adana	36.986	35.325	1817
+Abu Dhabi	A-pu-that-pi	AE	Abu Dhabi	24.451	54.397	1807
+Abu Dhabi	a bu zha bi	AE	Abu Dhabi	24.451	54.397	1807
+Makkah	A Meca	SA	Mecca Region	21.427	39.826	1579
+Astana	a si ta na	KZ	Astana	51.180	71.446	1544
+Porto Alegre	a lei ge li gang	BR	Rio Grande do Sul	-30.033	-51.230	1488
+Adelaide	a de lai de	AU	South Australia	-34.929	138.599	1469
+Adelaide	ayadileda	AU	South Australia	-34.929	138.599	1469
+Agra	a ge la	IN	Uttar Pradesh	27.183	78.017	1430
+Antalya	ayantaliya	TR	Antalya	36.908	30.696	1335
+Arequipa	a lei ji pa	PE	Arequipa	-16.399	-71.537	1196
+Aurangabad	a'orangabada	IN	Maharashtra	19.878	75.342	1175
+Aurangabad	a'urangabada	IN	Maharashtra	19.878	75.342	1175
+Aba	a ba	NG	Abia State	5.107	7.367	1160
+Amritsar	a mu li ze	IN	Punjab	31.622	74.875	1159
+Aden	ayadena	YE	Aden	12.780	45.039	1080
+Ashgabat	a shen ha ba de	TM	Ashgabat	37.950	58.383	1030
+Ahvaz	a wa shi	IR	Khuzestan	31.319	48.684	841
+Amsterdam	a mu si te dan	NL	North Holland	52.374	4.890	742
+Abeokuta	a bei ao ku ta	NG	Ogun State	7.156	3.345	735
+Akure	a ku lei	NG	Ondo State	7.253	5.193	730
+Aguascalientes	a gua si ka lian te si	MX	Aguascalientes	21.883	-102.284	722
+Agadir	a jia di er	MA	Souss-Massa	30.420	-9.598	698
+Aracaju	a la ka ru	BR	Sergipe	-10.911	-37.072	665
+Aracaju	ayarakaju	BR	Sergipe	-10.911	-37.072	665
+Acapulco de Juárez	a ka pu er ke	MX	Guerrero	16.849	-99.909	659
+Arusha	a lu sha	TZ	Arusha	-3.367	36.683	618
+Albuquerque	a bu kui ji	US	New Mexico	35.084	-106.651	565
+Asmara	a si ma la	ER	Maekel	15.338	38.932	564
+Ajmer	a jie mei er	IN	Rajasthan	26.452	74.639	542
+Aqsu	A-k'o-su	CN	Xinjiang	41.184	80.279	536
+Aqsu	A-k'o-su-chen	CN	Xinjiang	41.184	80.279	536
+Aqsu	A-k'o-su-hsien	CN	Xinjiang	41.184	80.279	536
+Aqsu	A-k'o-su-hsin-ch'eng	CN	Xinjiang	41.184	80.279	536
+Aqsu	a ke su	CN	Xinjiang	41.184	80.279	536
+Aqsu	a ke su shi	CN	Xinjiang	41.184	80.279	536
+Ananindeua	a na ning de wa	BR	Pará	-1.366	-48.372	536
+Astrakhan	a si te la han	RU	Astrakhan Oblast	46.350	48.041	534
+Aparecida de Goiânia	a pa lei xi da di ge ya ni ya	BR	Goiás	-16.823	-49.244	528
+Aktobe	a ke tuo bi	KZ	Aktobe	50.280	57.207	501
+The Hague	A Haia	NL	South Holland	52.077	4.299	474
+Ciudad Apodaca	a bo da ka	MX	Nuevo León	25.781	-100.189	467
+Akola	a ke la	IN	Maharashtra	20.710	76.998	429
+Agartala	a jia er ta la	IN	Tripura	23.836	91.279	400
+Antakya	ayantakiya	TR	Hatay	36.207	36.157	399
+Liaozhong	A-shih-niu-lu	CN	Liaoning	41.506	122.724	395
+Liaozhong	A-ssu-niu	CN	Liaoning	41.506	122.724	395
+Liaozhong	A-ssu-niu-lu	CN	Liaoning	41.506	122.724	395
+Arlington	a ling dun	US	Texas	32.736	-97.108	388
+Aswān	a si wang	EG	Aswan	24.091	32.899	380
+Avellaneda	a wei ya nei da	AR	Buenos Aires	-34.660	-58.367	368
+Alanya	a la ni ya	TR	Antalya	36.544	32.000	364
+Bandar Abbas	a ba si gang	IR	Hormozgan	27.186	56.281	352
+Anaheim	a na hai mu	US	California	33.835	-117.915	351
+Alicante	A-li-kham-thit	ES	Valencia	38.345	-0.481	349
+Alicante	a li kan te	ES	Valencia	38.345	-0.481	349
+Aksaray	a ke sa lai	TR	Aksaray	38.373	34.025	328
+Alwar	a er wa er	IN	Rajasthan	27.562	76.625	323
+Anápolis	a na bo li si	BR	Goiás	-16.327	-48.953	320
+Augsburg	a'ugsaburga	DE	Bavaria	48.372	10.899	301
+Aizawl	a'ijala	IN	Mizoram	23.729	92.718	293
+Aizawl	a'ijola	IN	Mizoram	23.729	92.718	293
+Aizawl	a'izola	IN	Mizoram	23.729	92.718	293
+Adıyaman	a de ya man	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	a de ya man sheng	TR	Adıyaman Province	37.764	38.276	291
+Atyrau	a te lao	KZ	Atyrau Oblisi	47.105	51.884	291
+Adapazarı	a da pa zha lei	TR	Sakarya	40.781	30.403	287
+Artux	A-t'u-shih	CN	Xinjiang	39.708	76.180	285
+Artux	a tu shen	CN	Xinjiang	39.708	76.180	285
+Artux	a tu shen shi	CN	Xinjiang	39.708	76.180	285
+Komsomolsk-on-Amur	a mu er he pan gong qing cheng	RU	Khabarovsk	50.550	137.010	276
+Anantapur	a na en ta pu er	IN	Andhra Pradesh	14.678	77.608	267
+Aachen	a chen	DE	North Rhine-Westphalia	50.777	6.083	265
+Arrah	a la	IN	Bihar	25.556	84.663	261
+Afyonkarahisar	a fei yong ka la xi sa er	TR	Afyonkarahisar Province	38.757	30.543	252
+A Coruña		ES	Galicia	43.371	-8.396	250
+A Coruña	A Cruna	ES	Galicia	43.371	-8.396	250
+A Coruña	A Koruna	ES	Galicia	43.371	-8.396	250
+A Coruña	A-Korun'ja	ES	Galicia	43.371	-8.396	250
+Altona	a er tuo na qu	DE	Hamburg	53.550	9.933	250
+Arica	a li ka	CL	Arica y Parinacota Region	-18.476	-70.301	242
+Arica	a lie ka	CL	Arica y Parinacota Region	-18.476	-70.301	242
+Eindhoven	a'indahovana	NL	North Brabant	51.441	5.478	236
+Abadan	a ba dan	IR	Khuzestan	30.339	48.304	231
+Ashdod	a shen du de	IL	Southern District	31.792	34.650	229
+Ciudad Acuña	a ku ni ya	MX	Coahuila	29.323	-100.952	216
+Xilin Hot	A-pa-ha-na-erh-ch'i	CN	Inner Mongolia	43.967	116.033	213
+Xilin Hot	A-pa-ha-na-erh-tso-i-ch'i	CN	Inner Mongolia	43.967	116.033	213
+Xilin Hot	A-pa-ha-na-erh-yu-i-ch'i	CN	Inner Mongolia	43.967	116.033	213
+Xilin Hot	A-pa-k'a-pei-tzu-fu	CN	Inner Mongolia	43.967	116.033	213
+Xilin Hot	a ba ha na er qi	CN	Inner Mongolia	43.967	116.033	213
+Anand	a nen de	IN	Gujarat	22.553	72.955	209
+Araçatuba	a la sa tu ba	BR	São Paulo	-21.209	-50.433	208
+Arlington	a ling dun xian	US	Virginia	38.881	-77.104	208
+Armavir	a er ma wei er	RU	Krasnodar Krai	44.998	41.115	200
+Arīsh	a li shen	EG	North Sinai	31.132	33.798	199
+Amarillo	a ma li luo	US	Texas	35.222	-101.831	199
+Aberdeen	A-pak-ten	GB	Scotland	57.144	-2.098	199
+Aberdeen	a bo ding	GB	Scotland	57.144	-2.098	199
+Kaiyuan	A-mi	CN	Yunnan	23.698	103.304	198
+Akron	a ke lun	US	Ohio	41.081	-81.519	198
+Almería	a er mei li ya	ES	Andalusia	36.838	-2.460	197
+Laayoune	a you en	EH		27.142	-13.188	196
+Jinshanlu	A-erh-t'ai	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	A-le-t'ai	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	A-lo-t'ai	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	A-lo-t'ai-chen	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	A-lo-t'ai-hsien	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	A-shan	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	a lei tai	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	a lei tai shi	CN	Xinjiang	47.850	88.133	190
+Jinshanlu	a lei tai zhen	CN	Xinjiang	47.850	88.133	190
+Acarigua	a ka li gua	VE	Portuguesa	9.555	-69.196	188
+Abakan	a ba kan	RU	Khakasiya Republic	53.715	91.426	184
+Araguaína	a la gua yi na	BR	Tocantins	-7.191	-48.207	183
+Chattanooga	A'tla'nuwa	US	Tennessee	35.046	-85.310	181
+La Rioja	A Rioxa	AR	La Rioja	-29.413	-66.856	179
+Albacete	a er wa sai te	ES	Castille-La Mancha	38.994	-1.856	173
+Alcorcón	a er ke er kong	ES	Madrid	40.346	-3.825	172
+Araraquara	a la la kua la	BR	São Paulo	-21.794	-48.176	168
+Awka	a'oka	NG	Anambra	6.213	7.072	168
+Aydın	a'idina	TR	Aydın	37.845	27.840	163
+Arnhem	a na mu	NL	Gelderland	51.980	5.911	162
+Alagoinhas	a la ge yi ni ya si	BR	Bahia	-12.136	-38.419	161
+Atibaia	a di ba ya	BR	São Paulo	-23.117	-46.550	159
+Andong	ayandam	KR	Gyeongsangbuk-do	36.568	128.730	153
+Anantnag	a nen de na ge	IN	Jammu and Kashmir	33.731	75.154	151
+Agadez	a jia de zi	NE	Agadez	16.973	7.991	150
+Arganzuela	a er gan su ai la	ES	Madrid	40.400	-3.696	149
+Aktau	a ke tao	KZ	Mangystau	43.661	51.174	147
+Abohar	a bo he er	IN	Punjab	30.145	74.196	145
+Acheng	A-ch'eng-chen	CN	Heilongjiang	45.546	126.952	145
+Acheng	A-ch'eng-hsien	CN	Heilongjiang	45.546	126.952	145
+Acheng	A-shih-ho	CN	Heilongjiang	45.546	126.952	145
+Acheng	A-shih-ko	CN	Heilongjiang	45.546	126.952	145
+Acheng	a cheng	CN	Heilongjiang	45.546	126.952	145
+Acheng	a cheng shi	CN	Heilongjiang	45.546	126.952	145
+Ayacucho	a ya ku qiao	PE	Ayacucho	-13.164	-74.223	140
+Abéché	a bei xie	TD	Ouadaï	13.829	20.832	140
+Altamira	a er ta mi la	BR	Pará	-3.203	-52.206	139
+Araruama	a la lu a ma	BR	Rio de Janeiro	-22.873	-42.343	138
+Apeldoorn	a po er duo lun	NL	Gelderland	52.210	5.969	137
+Araras	a la la si	BR	São Paulo	-22.357	-47.384	136
+Abakaliki	a ba ka li ji	NG	Ebonyi State	6.325	8.114	134
+Olmaliq	a er ma lei ke	UZ	Tashkent Region	40.845	69.598	133
+Abengourou	a ben gu lu	CI	Comoé District	6.730	-3.496	131
+Nakhon Ratchasima	a le	TH	Nakhon Ratchasima	14.971	102.102	126
+Ālā'ĕr	A-la-erh	CN	Xinjiang	40.542	81.266	126
+Ālā'ĕr	a la er	CN	Xinjiang	40.542	81.266	126
+Ālā'ĕr	a la er shi	CN	Xinjiang	40.542	81.266	126
+Puerto Ayacucho	a ya ku qiao gang	VE	Amazonas	5.660	-67.583	126
+Abilene	a bi lin	US	Texas	32.449	-99.733	125
+Arapongas	a la peng jia si	BR	Paraná	-23.419	-51.424	125
+Ağrı	a lei	TR	Ağrı	39.715	43.040	124
+Algeciras	a er he xi la si	ES	Andalusia	36.133	-5.451	121
+Allentown	a lun dui	US	Pennsylvania	40.608	-75.490	120
+Almirante Tamandaré	a er mi lan te ta man da lei	BR	Paraná	-25.325	-49.310	120
+Araxá	a la sha	BR	Minas Gerais	-19.593	-46.941	119
+Araguari	a la gua li	BR	Minas Gerais	-18.647	-48.187	118
+Achinsk	a qin si ke	RU	Krasnoyarsk Krai	56.268	90.501	118
+Azamgarh	a zha mu jia er	IN	Uttar Pradesh	26.068	83.184	117
+Alcobendas	a er ke wen da si	ES	Madrid	40.547	-3.642	116
+Arvada	a wa da	US	Colorado	39.803	-105.087	115
+Amasya	a ma xi ya	TR	Amasya	40.653	35.833	115
+Ambur	a mu bu er	IN	Tamil Nadu	12.792	78.716	115
+Achalpur	a qia er pu er	IN	Maharashtra	21.257	77.510	112
+Atbara	a te ba la	SD	River Nile	17.702	33.986	112
+Arzamas	a er zha ma si	RU	Nizhny Novgorod Oblast	55.396	43.838	109
+Arlit	a er li te	NE	Agadez	18.737	7.385	106
+Abreu e Lima	a bu lei wu ai li ma	BR	Pernambuco	-7.912	-34.903	104
+Apatzingán	a pa qin gan	MX	Michoacán	19.089	-102.357	102
+Albany	ayalabani	US	New York	42.653	-73.756	101
+Ahar	a ha er	IR	East Azerbaijan	38.477	47.070	101
+Amalner	a ma er nei er	IN	Maharashtra	21.040	75.059	97
+Villa Alemana	a lai ma na zhen	CL	Valparaiso	-33.048	-71.373	97
+Amozoc de Mota	a mo suo ke-de mo ta	MX	Puebla	19.046	-98.045	95
+Asheville	a shen wei er	US	North Carolina	35.601	-82.554	95
+Alkmaar	a er ke ma er	NL	North Holland	52.632	4.749	95
+Aracruz	a la ke lu si	BR	Espírito Santo	-19.820	-40.273	95
+Bayan Hot	A-la-shan-ch'i	CN	Inner Mongolia	38.839	105.669	94
+Bayan Hot	A-la-shan-tso-ch'i	CN	Inner Mongolia	38.839	105.669	94
+Bayan Hot	a la shan zuo qi	CN	Inner Mongolia	38.839	105.669	94
+Akot	a ke te	IN	Maharashtra	21.096	77.059	93
+Arden-Arcade	a deng-a kai de	US	California	38.602	-121.379	92
+Atlixco	a te li si ke	MX	Puebla	18.908	-98.436	87
+Amsterdam-Centrum	a mu si te dan zhong yang	NL	North Holland	52.374	4.899	86
+Adwa	a du hua	ET	Tigray	14.163	38.899	86
+Adwa	a du wa	ET	Tigray	14.163	38.899	86
+Arauca	a lao ka	CO	Arauca Department	7.085	-70.759	86
+Alhambra	a han bu la	US	California	34.095	-118.127	86
+Akhisar	a ke xi sa er	TR	Manisa	38.919	27.840	85
+Wensu	A-k'o-su	CN	Xinjiang	41.275	80.236	83
+Wensu	A-k'o-su-chiu-ch'eng	CN	Xinjiang	41.275	80.236	83
+Wensu	A-k'o-su-lao-ch'eng	CN	Xinjiang	41.275	80.236	83
+Ashoknagar	a si huo ke na jia er	IN	Madhya Pradesh	24.576	77.731	82
+Agboville	a bo wei er	CI	Lagunes District	5.928	-4.213	82
+Atakpamé	a ta pa mei	TG	Plateaux	7.533	1.133	81
+Amstelveen	a mu si te er fen	NL	North Holland	52.301	4.864	80
+Alfenas	a er fei na si	BR	Minas Gerais	-21.429	-45.947	79
+Avilés	a wei lai si	ES	Asturias	43.555	-5.925	79
+Alameda	a la mi da	US	California	37.771	-122.261	79
+Arona	a luo na	ES	Canary Islands	28.100	-16.681	79
+Upland	a pu lan	US	California	34.098	-117.648	76
+Aprilia	a pu li li ya	IT	Lazio	41.595	12.654	75
+Arnsberg	a en si bei ge	DE	North Rhine-Westphalia	51.383	8.083	75
+Asbest	a si bie si te	RU	Sverdlovsk Oblast	57.008	61.463	75
+Iowa City	a'i'ova nagara	US	Iowa	41.661	-91.530	74
+Arua	a lu a	UG	Northern Region	3.020	30.911	72
+Abancay	a ban kai	PE	Apurímac Department	-13.634	-72.884	72
+Aïn Temouchent	a'ina temocenta	DZ	Aïn Témouchent	35.297	-1.140	71
+Auraiya	a'ura'iya	IN	Uttar Pradesh	26.465	79.509	71
+Anan	a nan	JP	Tokushima	33.917	134.650	70
+Anan	a nan shi	JP	Tokushima	33.917	134.650	70
+Adler	a de lie er	RU	Krasnodar Krai	43.429	39.924	70
+Ambovombe	ayambobhombe	MG	Androy	-25.178	46.087	69
+Assen	a sen	NL	Drenthe	52.997	6.562	69
+Aschaffenburg	A-Burg	DE	Bavaria	49.977	9.152	69
+Aschaffenburg	a sha fen bao	DE	Bavaria	49.977	9.152	69
+Aparri	a pa li	PH	Cagayan Valley	18.357	121.641	68
+Adrar	a de la er	DZ	Adrar	27.874	-0.294	68
+Aalen	a lun	DE	Baden-Wurttemberg	48.838	10.093	67
+Aleksin	a lie ke xin	RU	Tula Oblast	54.505	37.067	67
+I‘zāz	A`zaz	SY	Aleppo	36.587	37.047	66
+Wufeng	A-chao-wu	TW	Taiwan	24.064	120.698	66
+Azul	a su er	AR	Buenos Aires	-36.778	-59.858	65
+Afula	a fu la	IL	Northern District	32.609	35.289	64
+Alba Iulia	a er ba you li ya	RO	Alba County	46.067	23.583	64
+Ashford	a shen fu de	GB	England	51.146	0.874	63
+Villeneuve-d'Ascq	a si ke xin cheng	FR	Hauts-de-France	50.617	3.167	62
+Auburn	a'ubarna	US	Alabama	32.610	-85.481	62
+Asker	a si ke er	NO	Akershus	59.833	10.437	62
+Attur	a tu er	IN	Tamil Nadu	11.594	78.601	62
+Oroqen Zizhiqi	A-li	CN	Inner Mongolia	50.567	123.717	62
+Oroqen Zizhiqi	A-li-ho	CN	Inner Mongolia	50.567	123.717	62
+Oroqen Zizhiqi	a li he	CN	Inner Mongolia	50.567	123.717	62
+Oroqen Zizhiqi	a li he zhen	CN	Inner Mongolia	50.567	123.717	62
+Alcoy	a er ke yi	ES	Valencia	38.705	-0.474	62
+Aketi	a kai di	CD	Bas-Uele	2.739	23.783	61
+Apatity	a pa ji te	RU	Murmansk	67.583	33.413	61
+Anuradhapura	a nu la de pu lei	LK	North Central Province	8.312	80.413	61
+Anuradhapura	a nu la de pu lei wang guo	LK	North Central Province	8.312	80.413	61
+Aboisso	a bo yi suo	CI	Comoé District	5.468	-3.207	59
+Idaho Falls	a'id'aho phalsa	US	Idaho	43.467	-112.034	59
+Arcadia	a ka di ya	US	California	34.140	-118.035	58
+Acámbaro	a kan ba luo	MX	Guanajuato	20.032	-100.724	58
+Anamur	a na mu er	TR	Mersin	36.075	32.837	57
+Fier	a pha'ira	AL	Fier County	40.725	19.558	56
+Port Arthur	a se gang	US	Texas	29.885	-93.942	55
+Ahu	A-hu-chen	CN	Jiangsu	34.377	118.603	55
+Ahlen	a lun	DE	North Rhine-Westphalia	51.763	7.889	55
+Aïn Defla	a'ina dephala	DZ	Aïn Defla	36.264	1.968	55
+Ajaccio	a ya ke xiao	FR	Corsica	41.919	8.738	54
+Allapattah	a la pa ta	US	Florida	25.815	-80.224	54
+Aranjuez	a lan hu ai si	ES	Madrid	40.031	-3.602	54
+Anapa	a na pa	RU	Krasnodar Krai	44.895	37.316	54
+Arles	a er lei	FR	Provence-Alpes-Côte d'Azur	43.677	4.630	53
+Ayodhya	a yue ti ya	IN	Uttar Pradesh	26.799	82.205	53
+Arsikere	a er xi kai lei	IN	Karnataka	13.314	76.257	53
+Acre	a ka	IL	Northern District	32.928	35.076	53
+Acre	a ke	IL	Northern District	32.928	35.076	53
+Albi	a er bi	FR	Occitanie	43.930	2.148	52
+Secondigliano	A Secondigliano andiamo noi	IT	Campania	40.900	14.267	52
+Abovyan	a bo wei yang	AM	Kotayk	40.272	44.633	51
+Ambatondrazaka	ayambatondrajaka	MG	Alaotra Mangoro	-17.833	48.417	50
+A Yun Pa		VN	Gia Lai	13.400	108.435	35
+A Estrada		ES	Galicia	42.689	-8.488	21
+A Pobra do Caramiñal		ES	Galicia	42.603	-8.938	9
+A dos Cunhados		PT	Lisbon	39.152	-9.297	7
+A Lưới		VN	Thừa Thiên Huế Province	16.272	107.234	5
+A Rúa		ES	Galicia	42.400	-7.103	5
+A Ramallosa		ES	Galicia	42.112	-8.817	5
+'A'ala		US	Hawaii	21.315	-157.863	4
+A Baña		ES	Galicia	42.962	-8.758	4
+A Dun		MM	Yangon	16.712	95.852	3
+A Tiêng		VN	Da Nang City	15.906	107.491	3
+A Ngo		VN	Thừa Thiên Huế Province	16.258	107.244	2
+A Pobra do Brollon		ES	Galicia	42.556	-7.391	2
+A Ting		VN	Da Nang City	15.986	107.827	2
+A Roàng Hai		VN	Thừa Thiên Huế Province	16.112	107.397	2
+A Xan		VN	Da Nang City	15.808	107.316	2
+A Vương		VN	Da Nang City	15.965	107.549	2
+A dos Francos		PT	Leiria	39.323	-9.047	2
+Ā’īneh Varzān		IR	Tehran	35.662	52.207	1
+Å i Åfjord		NO	Trøndelag	63.961	10.225	1
+A Rooi		VN	Da Nang City	15.875	107.628	1
+A Nông		VN	Da Nang City	15.971	107.472	1
+A Guarda		ES	Galicia	41.901	-8.874	0
+A Veiga		ES	Galicia	42.250	-7.026	0
+A’erda		CN	Heilongjiang	47.133	87.508	0
+A’erla		CN	Inner Mongolia	48.680	124.100	0
+A’ershan		CN	Inner Mongolia	48.701	116.926	0
+A’yi Take		CN	Xinjiang	38.953	75.428	0

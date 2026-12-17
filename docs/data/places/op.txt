@@ -1,0 +1,165 @@
+Köln	Oppidum Ubiorum	DE	North Rhine-Westphalia	50.933	6.950	1025
+Lapu-Lapu City	Opon	PH	Central Visayas	10.310	123.949	498
+Ciudad Apodaca	Opstina Apodaca	MX	Nuevo León	25.781	-100.189	467
+Nuevo Laredo	Opstina Nuevo Laredo	MX	Tamaulipas	27.476	-99.516	416
+Tonalá	Opstina Tonala	MX	Jalisco	20.623	-103.242	409
+Uruapan	Opstina Uruapan	MX	Michoacán	19.417	-102.058	300
+Porto	Oporto	PT	Porto	41.148	-8.611	253
+Novi Beograd	Opstina Novi Beograd	RS	Central Serbia	44.806	20.424	210
+Tuxtepec	Opstina San Juan Bautista Tuxtepec	MX	Oaxaca	18.088	-96.125	159
+Zemun	Opstina Zemun	RS	Central Serbia	44.846	20.401	156
+Opole		PL	Opole Voivodeship	50.671	17.926	128
+Opole	Opol'e	PL	Opole Voivodeship	50.671	17.926	128
+Opole	Opoli	PL	Opole Voivodeship	50.671	17.926	128
+Opole	Oppein	PL	Opole Voivodeship	50.671	17.926	128
+Opole	Oppeln	PL	Opole Voivodeship	50.671	17.926	128
+Opole	opola	PL	Opole Voivodeship	50.671	17.926	128
+Opole	opolle	PL	Opole Voivodeship	50.671	17.926	128
+Opole	opore	PL	Opole Voivodeship	50.671	17.926	128
+Peoria	Opq	US	Illinois	40.694	-89.589	115
+Atlixco	Opstina Atlixco	MX	Puebla	18.908	-98.436	87
+Paris 09 Opéra	Opera	FR	Île-de-France	48.872	2.340	57
+Potenza	Oppido Lucano	IT	Basilicate	40.642	15.808	56
+Opava		CZ	Moravian-Silesian Region	49.939	17.903	55
+Opava	Opawa	CZ	Moravian-Silesian Region	49.939	17.903	55
+Opava	Oppavia	CZ	Moravian-Silesian Region	49.939	17.903	55
+Opava	opaba	CZ	Moravian-Silesian Region	49.939	17.903	55
+Opava	opavua	CZ	Moravian-Silesian Region	49.939	17.903	55
+DeSoto	Opportunity	US	Texas	32.590	-96.857	52
+Opañel		ES	Madrid	40.390	-3.722	34
+Opelika		US	Alabama	32.645	-85.378	30
+Opportunity		US	Washington	47.650	-117.240	26
+Opit		UG	Northern Region	2.611	32.476	23
+Opladen		DE	North Rhine-Westphalia	51.069	7.004	23
+Opoczno		PL	Łódź Voivodeship	51.376	20.278	23
+Opfikon		CH	Zurich	47.432	8.576	22
+Opelousas		US	Louisiana	30.534	-92.082	17
+Opa-locka		US	Florida	25.902	-80.250	17
+Opochka		RU	Pskov Oblast	56.714	28.663	14
+Oppum		DE	North Rhine-Westphalia	51.322	6.615	13
+Opwijk		BE	Flanders	50.967	4.184	12
+Opera		IT	Lombardy	45.374	9.211	11
+Opi		NG	Enugu State	6.782	7.433	11
+Oporapa		CO	Huila Department	2.024	-75.996	11
+Opopeo		MX	Michoacán	19.412	-101.607	10
+Opglabbeek		BE	Flanders	51.043	5.583	9
+Oprysheny		UA	Chernivtsi	48.053	26.027	9
+Opuwo		NA	Kunene Region	-18.061	13.840	9
+Opalenica		PL	Greater Poland	52.309	16.413	9
+Opole Lubelskie		PL	Lublin	51.148	21.969	9
+Opicina		IT	Friuli Venezia Giulia	45.688	13.789	8
+Opatoro		HN	La Paz Department	14.083	-87.900	8
+Opatów		PL	Świętokrzyskie	50.801	21.425	7
+Oppenheim		DE	Rheinland-Pfalz	49.855	8.360	7
+Opp		US	Alabama	31.283	-86.256	7
+Opatija		HR	Primorje-Gorski Kotar	45.337	14.308	6
+Opheusden		NL	Gelderland	51.932	5.632	5
+Opishnya		UA	Poltava	49.959	34.606	5
+Opalikha		RU	Moscow Oblast	55.826	37.253	5
+Open Door		AR	Buenos Aires	-34.491	-59.075	5
+Oparino		RU	Kirov Oblast	59.851	48.286	5
+Oppenau		DE	Baden-Wurttemberg	48.473	8.160	5
+Opotiki		NZ	Bay of Plenty	-38.009	177.287	5
+Opovo		RS	Vojvodina	45.052	20.430	5
+Opichén		MX	Yucatán	20.552	-89.857	5
+Opoeteren		BE	Flanders	51.069	5.656	4
+Oppdal		NO	Trøndelag	62.594	9.691	4
+Oppenweiler		DE	Baden-Wurttemberg	48.983	9.459	4
+Ophain-Bois-Seigneur-Isaac		BE	Wallonia	50.666	4.349	4
+Opéra		FR	Provence-Alpes-Côte d'Azur	43.294	5.376	4
+Ophoven		NL	Limburg	50.990	5.859	4
+Opatówek		PL	Greater Poland	51.740	18.217	4
+Oppido Lucano		IT	Basilicate	40.762	15.988	4
+Optaşi		RO	Olt	44.583	24.650	4
+Opgrimbie		BE	Flanders	50.942	5.680	4
+Oppido Mamertina		IT	Calabria	38.293	15.984	4
+Opol		PH	Northern Mindanao	8.521	124.571	3
+Opdorp		BE	Flanders	51.028	4.218	3
+Opaheke		NZ	Auckland	-37.083	174.967	3
+Opočno		CZ	Hradec Králové Region	50.267	16.115	3
+Ophoven		BE	Flanders	51.126	5.802	3
+Oppach		DE	Saxony	51.067	14.500	3
+Ópályi		HU	Szabolcs-Szatmár-Bereg	47.998	22.326	3
+Oprişor		RO	Mehedinți County	44.283	23.083	3
+Opaka		BG	Targovishte	43.450	26.167	3
+Opatovice nad Labem		CZ	Pardubice Region	50.145	15.790	3
+Opende		NL	Groningen	53.173	6.199	3
+Oppeano		IT	Veneto	45.303	11.180	3
+Opitter		BE	Flanders	51.117	5.647	3
+Opmeer		NL	North Holland	52.707	4.944	2
+Opuzen		HR	Dubrovnik-Neretva	43.015	17.566	2
+Oplinter		BE	Flanders	50.830	4.990	2
+Öpfingen		DE	Baden-Wurttemberg	48.286	9.803	2
+Opfenbach		DE	Bavaria	47.633	9.833	2
+Ópusztaszer		HU	Csongrád	46.486	20.087	2
+Opio		FR	Provence-Alpes-Côte d'Azur	43.669	6.982	2
+Oppuurs		BE	Flanders	51.066	4.242	2
+Opperdoes		NL	North Holland	52.759	5.075	2
+Opytne		UA	Donetsk	48.556	38.017	2
+Opechenskiy Posad		RU	Novgorod Oblast	58.275	34.117	2
+Ophasselt		BE	Flanders	50.817	3.893	2
+Op-die-Berg		ZA	Western Cape	-33.017	19.311	2
+Opeinde		NL	Friesland	53.134	6.057	2
+Opbrakel		BE	Flanders	50.792	3.749	2
+Opprebais		BE	Wallonia	50.680	4.798	2
+Oppin		DE	Saxony-Anhalt	51.551	12.033	2
+Opatovce nad Nitrou		SK	Trenčín Region	48.764	18.572	2
+Opunake		NZ	Taranaki Region	-39.456	173.858	1
+Op Buuren		NL	Utrecht	52.128	5.058	1
+Ophemert		NL	Gelderland	51.845	5.388	1
+Opařany		CZ	South Bohemian Region	49.397	14.481	1
+Oplotnica		SI	Municipality of Oplotnica	46.387	15.446	1
+Opoj		SK	Trnava Region	48.302	17.644	1
+Opawa		NZ	Canterbury	-43.555	172.661	1
+Oppurg		DE	Thuringia	50.711	11.653	1
+Oppède le Vieux		FR	Provence-Alpes-Côte d'Azur	43.828	5.161	1
+Opoho		NZ	Otago	-45.848	170.520	1
+Opua		NZ	Northland	-35.317	174.117	1
+Oporelu		RO	Olt	44.600	24.417	1
+Open Stage		MV	Baa Atholhu	5.105	73.071	1
+Opatów		PL	Silesia	50.956	18.819	1
+Opatów		PL	Greater Poland	51.215	18.146	1
+Opijnen		NL	Gelderland	51.829	5.299	1
+Opvelp		BE	Flanders	50.810	4.793	1
+Opatov		CZ	Pardubice Region	49.825	16.505	1
+Oppenhuizen		NL	Friesland	53.012	5.695	1
+Oploo		NL	North Brabant	51.608	5.874	1
+Opatovice		CZ	South Moravian	49.075	16.641	1
+Oprișenești		RO	Brăila County	45.137	27.549	1
+Opheylissem		BE	Wallonia	50.747	4.977	1
+Oprișița		RO	Vaslui County	46.611	27.572	1
+Oparypsy		UA	Rivne Oblast	50.140	25.232	1
+Opatov		CZ	Vysocina	49.224	15.662	1
+Opolany		CZ	Central Bohemia	50.131	15.217	1
+Opatovice		CZ	South Moravian	49.302	16.955	1
+Opatovice		CZ	Olomouc Region	49.499	17.739	1
+Oppelo		US	Arkansas	35.101	-92.768	1
+Opotzinga		MX	Veracruz	18.554	-97.008	1
+Opytne		UA	Donetsk	48.097	37.722	1
+Opryshky		UA	Poltava	49.366	33.156	1
+Opric		HR	Primorje-Gorski Kotar	45.309	14.273	1
+Oprisavci		HR	Brod-Posavina	45.146	18.216	1
+Opsa		BY	Vitebsk	55.538	26.827	1
+Opal		US	Virginia	38.621	-77.800	1
+Oprișeni		RO	Iași County	47.129	27.826	1
+Opoul-Périllos		FR	Occitanie	42.867	2.883	1
+Opatița		RO	Timiș County	45.414	21.270	1
+Opinogóra Górna		PL	Mazovia	52.906	20.718	1
+Opperduit		NL	South Holland	51.899	4.713	1
+Opatovec		CZ	Pardubice Region	49.805	16.480	1
+Optevoz		FR	Auvergne-Rhône-Alpes	45.754	5.332	1
+Oppeid		NO	Nordland	68.085	15.609	1
+Opan		BG	Stara Zagora	42.217	25.700	1
+Opichén		MX	Yucatán	20.950	-89.679	1
+Opatowiec		PL	Świętokrzyskie	50.243	20.723	0
+Oppershausen		DE	Thuringia	51.133	10.450	0
+Opodepe		MX	Sonora	29.926	-110.629	0
+Opi		IT	Abruzzo	41.778	13.829	0
+Oporów		PL	Łódź Voivodeship	52.264	19.564	0
+Oppenberg		AT	Styria	47.483	14.267	0
+Oppertshausen		DE	Rheinland-Pfalz	49.950	7.467	0
+Oprtalj		HR	Istria	45.382	13.826	0
+Op		ID	East Nusa Tenggara	-9.915	124.647	0
+Opobo		NG	Rivers State	4.514	7.538	0
+Oporoma		NG	Bayelsa State	4.806	6.080	0
+Opponitz		AT	Lower Austria	47.878	14.823	0

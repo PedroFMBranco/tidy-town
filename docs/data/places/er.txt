@@ -1,0 +1,558 @@
+Riyadh	Er-Rijad	SA	Riyadh Region	24.688	46.722	4206
+Riyadh	Er-riyad	SA	Riyadh Region	24.688	46.722	4206
+Riyadh	er-riadi	SA	Riyadh Region	24.688	46.722	4206
+Rome	Erroma	IT	Lazio	41.892	12.511	2319
+Ordos	Erdos	CN	Inner Mongolia	39.609	109.782	2154
+Erbil		IQ	Erbil	36.191	44.009	1613
+Erbil	Ermpil	IQ	Erbil	36.191	44.009	1613
+Yerevan	Ereban	AM	Yerevan	40.178	44.513	1145
+Yerevan	Erebuni	AM	Yerevan	40.178	44.513	1145
+Yerevan	Erehvan	AM	Yerevan	40.178	44.513	1145
+Yerevan	Ereun	AM	Yerevan	40.178	44.513	1145
+Yerevan	Erevan	AM	Yerevan	40.178	44.513	1145
+Yerevan	Erevan osh	AM	Yerevan	40.178	44.513	1145
+Yerevan	Erevana	AM	Yerevan	40.178	44.513	1145
+Yerevan	Erevano	AM	Yerevan	40.178	44.513	1145
+Yerevan	Erevanum	AM	Yerevan	40.178	44.513	1145
+Yerevan	Erewan	AM	Yerevan	40.178	44.513	1145
+Yerevan	Erivan	AM	Yerevan	40.178	44.513	1145
+Yerevan	Eriwan	AM	Yerevan	40.178	44.513	1145
+Yerevan	Eruandawan	AM	Yerevan	40.178	44.513	1145
+Yerevan	Ervandavan	AM	Yerevan	40.178	44.513	1145
+Yerevan	Erywan	AM	Yerevan	40.178	44.513	1145
+Yerevan	erevani	AM	Yerevan	40.178	44.513	1145
+Jerusalem	Erusagem	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Erusalim	IL	Jerusalem	31.769	35.216	972
+Hermosillo	Ermosijo	MX	Sonora	29.089	-110.967	812
+Hermosillo	Ermosil'o	MX	Sonora	29.089	-110.967	812
+Hermosillo	Ermosilo	MX	Sonora	29.089	-110.967	812
+Hermosillo	ermosilio	MX	Sonora	29.089	-110.967	812
+Hermosillo	erumoshijo	MX	Sonora	29.089	-110.967	812
+Erzurum		TR	Erzurum	39.909	41.277	768
+Erzurum	Erserum	TR	Erzurum	39.909	41.277	768
+Erzurum	Erzeroum	TR	Erzurum	39.909	41.277	768
+Erzurum	Erzerum	TR	Erzurum	39.909	41.277	768
+Erzurum	Erzirom	TR	Erzurum	39.909	41.277	768
+Erzurum	Erzirum	TR	Erzurum	39.909	41.277	768
+Erzurum	Erzuruma	TR	Erzurum	39.909	41.277	768
+Erzurum	Erzurumas	TR	Erzurum	39.909	41.277	768
+Erzurum	erajuruma	TR	Erzurum	39.909	41.277	768
+Erzurum	eruzurumu	TR	Erzurum	39.909	41.277	768
+Erzurum	erzurumi	TR	Erzurum	39.909	41.277	768
+Kochi	Ernakulam	IN	Kerala	9.940	76.260	634
+Erode		IN	Tamil Nadu	11.343	77.727	522
+Erode	eroda	IN	Tamil Nadu	11.343	77.727	522
+Eldoret	erudoretto	KE	Uasin Gishu County	0.520	35.270	476
+Elazığ	erazu	TR	Elazığ	38.674	39.223	443
+Ardabīl	Erdebil	IR	Ardabil Province	38.250	48.293	411
+Ardabīl	Ertepil	IR	Ardabil Province	38.250	48.293	411
+El Obeid	eruobeido	SD	North Kordofan	13.184	30.217	393
+Armenia	Ermenistan	CO	Quindío Department	4.537	-75.673	304
+Rosetta	Er-Rashid	EG	Beheira	31.400	30.417	302
+Russeifa	Er-Russajfa	JO	Zarqa	32.018	36.046	268
+Hulan Ergi	Ergi	CN	Heilongjiang	47.204	123.633	265
+El Daein	erudain	SD	Eastern Darfur	11.462	26.126	265
+Irvine	Ervajn	US	California	33.669	-117.823	257
+Irvine	er wan	US	California	33.669	-117.823	257
+El Fasher	erufasha	SD	Northern Darfur	13.628	25.349	253
+Rivne	Eractum	UA	Rivne Oblast	50.620	26.237	244
+Arica	erika	CL	Arica y Parinacota Region	-18.476	-70.301	242
+Irving	Erving	US	Texas	32.814	-96.949	237
+Elche	eruche	ES	Valencia	38.262	-0.701	235
+Ramadi	Er-Ramadi	IQ	Anbar	33.421	43.308	224
+Erfurt		DE	Thuringia	50.977	11.035	219
+Erfurt	Erfesfurt [a. 1144]	DE	Thuringia	50.977	11.035	219
+Erfurt	Erfordia	DE	Thuringia	50.977	11.035	219
+Erfurt	Erfurtas	DE	Thuringia	50.977	11.035	219
+Erfurt	Erfurte	DE	Thuringia	50.977	11.035	219
+Erfurt	Erfurti	DE	Thuringia	50.977	11.035	219
+Erfurt	Erfurto	DE	Thuringia	50.977	11.035	219
+Erfurt	Erpesforth [a. 1133]	DE	Thuringia	50.977	11.035	219
+Erfurt	Erphesfurt [a. 742]	DE	Thuringia	50.977	11.035	219
+Erfurt	Erphord [a. 1210]	DE	Thuringia	50.977	11.035	219
+Erfurt	Erphourte	DE	Thuringia	50.977	11.035	219
+Erfurt	Erpisfurt	DE	Thuringia	50.977	11.035	219
+Erfurt	Erpsfordia [a. 1222]	DE	Thuringia	50.977	11.035	219
+Erfurt	Erpsfurd [a. 1196]	DE	Thuringia	50.977	11.035	219
+Erfurt	erapharta	DE	Thuringia	50.977	11.035	219
+Erfurt	eraphurta	DE	Thuringia	50.977	11.035	219
+Eluru	eruru	IN	Andhra Pradesh	16.713	81.104	218
+El Oued	eru・uedo	DZ	El Oued	33.356	6.863	187
+Elk Grove	erukugurobu	US	California	38.409	-121.372	167
+Ereğli		TR	Konya	37.513	34.047	156
+Ereğli	Erakleia	TR	Konya	37.513	34.047	156
+Ereğli	Erekli	TR	Konya	37.513	34.047	156
+Ereğli	Ereyil	TR	Konya	37.513	34.047	156
+Örebro	Erebro	SE	Örebro	59.274	15.207	156
+Örebro	Erebru	SE	Örebro	59.274	15.207	156
+Örebro	Erempro	SE	Örebro	59.274	15.207	156
+Örebro	erebre	SE	Örebro	59.274	15.207	156
+Örebro	ereburu	SE	Örebro	59.274	15.207	156
+Ar Ramthā	Er Remtha	JO	Irbid	32.559	36.008	156
+Erzincan		TR	Erzincan	39.739	39.490	151
+Erzincan	Eriza	TR	Erzincan	39.739	39.490	151
+Erzincan	Ersindjan	TR	Erzincan	39.739	39.490	151
+Erzincan	Ersingan	TR	Erzincan	39.739	39.490	151
+Erzincan	Ersingjan	TR	Erzincan	39.739	39.490	151
+Erzincan	Erzincam	TR	Erzincan	39.739	39.490	151
+Erzincan	Erzindjan	TR	Erzincan	39.739	39.490	151
+Erzincan	Erzindzan	TR	Erzincan	39.739	39.490	151
+Erzincan	Erzindzanas	TR	Erzincan	39.739	39.490	151
+Erzincan	Erzindzhan	TR	Erzincan	39.739	39.490	151
+Erzincan	Erzingan	TR	Erzincan	39.739	39.490	151
+Erzincan	Erzinjan	TR	Erzincan	39.739	39.490	151
+Erzincan	Erzinzhan	TR	Erzincan	39.739	39.490	151
+Erzincan	Erznka	TR	Erzincan	39.739	39.490	151
+Erzincan	erajikana	TR	Erzincan	39.739	39.490	151
+Erzincan	erajinajana	TR	Erzincan	39.739	39.490	151
+Erzincan	erjinajana	TR	Erzincan	39.739	39.490	151
+Erzincan	eruzuinjan	TR	Erzincan	39.739	39.490	151
+Erzincan	erzinjani	TR	Erzincan	39.739	39.490	151
+Irákleion	Erakleion	GR	Crete	35.328	25.143	137
+Erebuni		AM	Yerevan	40.133	44.530	130
+Erebuni	Erebouni	AM	Yerevan	40.133	44.530	130
+Erebuni	Erebuni varch'akan shrjan	AM	Yerevan	40.133	44.530	130
+Erebuni	Erebuni varcʻakan srjan	AM	Yerevan	40.133	44.530	130
+Erebuni	Erebuno	AM	Yerevan	40.133	44.530	130
+Elizabeth	erizabesu	US	New Jersey	40.664	-74.211	129
+Elbląg	eruburonku	PL	Warmia-Masuria	54.152	19.409	128
+Rafaḩ	Er Rafa	PS	Gaza Strip	31.297	34.244	126
+Rouen	Erruan	FR	Normandy	49.443	1.099	116
+Yelets	eretsu	RU	Lipetsk Oblast	52.614	38.509	116
+Ar Rifā‘	Er Rifaa	BH	Southern Governorate	26.130	50.555	115
+Ar Rifā‘	Ər-Rifa	BH	Southern Governorate	26.130	50.555	115
+Elmhurst	erumuhasuto	US	New York	40.736	-73.878	113
+Ermelino Matarazzo		BR	São Paulo	-23.495	-46.474	112
+Elgin	erujin	US	Illinois	42.037	-88.281	112
+Elista	erisuta	RU	Kalmykiya Republic	46.308	44.255	107
+Erlangen		DE	Bavaria	49.591	11.008	103
+Erlangen	Erlanga	DE	Bavaria	49.591	11.008	103
+Erlangen	Erlangenas	DE	Bavaria	49.591	11.008	103
+Erlangen	Erlangene	DE	Bavaria	49.591	11.008	103
+Erlangen	Erlanken	DE	Bavaria	49.591	11.008	103
+Elbasan	erubasan	AL	Elbasan County	41.111	20.082	101
+Errachidia		MA	Drâa-Tafilalet	31.931	-4.427	101
+Errachidia	Er Rachidia	MA	Drâa-Tafilalet	31.931	-4.427	101
+Ermelo		ZA	Mpumalanga	-26.533	29.983	100
+Erie		US	Pennsylvania	42.129	-80.085	99
+Erdenet		MN	Orhon	49.033	104.083	98
+Erdenet	Erdenetas	MN	Orhon	49.033	104.083	98
+Erdenet	eradeneta	MN	Orhon	49.033	104.083	98
+Erdenet	erudeneto	MN	Orhon	49.033	104.083	98
+Erechim		BR	Rio Grande do Sul	-27.635	-52.275	96
+Erechim	Erequim	BR	Rio Grande do Sul	-27.635	-52.275	96
+Erechim	Erexim	BR	Rio Grande do Sul	-27.635	-52.275	96
+Erechim	ereca'ima	BR	Rio Grande do Sul	-27.635	-52.275	96
+Erciş		TR	Van	39.026	43.360	92
+Erciş	Erdzish	TR	Van	39.026	43.360	92
+Airdrie	Erdri	CA	Alberta	51.300	-114.035	90
+Ereğli		TR	Zonguldak Province	41.283	31.418	89
+Ereğli	Erekli	TR	Zonguldak Province	41.283	31.418	89
+Ereğli	Ergeli	TR	Zonguldak Province	41.283	31.418	89
+El Bayadh	eru・bayado	DZ	El Bayadh	33.683	1.019	86
+Ar Rass	Er Ras	SA	Al-Qassim Region	25.869	43.497	82
+Armant	Ermont	EG	Qena	25.620	32.543	79
+Ramla	Er Ramle	IL	Central District	31.926	34.864	76
+Genhe	Ergun Zuoqi	CN	Inner Mongolia	50.783	121.517	74
+Ellicott City	erikottoshiti	US	Maryland	39.267	-76.798	66
+Ahlat	Erkizan	TR	Bitlis	38.749	42.480	65
+Alba Iulia	Erdel Belgradi	RO	Alba County	46.067	23.583	64
+Alba Iulia	Erdeljski Biograd	RO	Alba County	46.067	23.583	64
+Alba Iulia	Erdelski Beograd	RO	Alba County	46.067	23.583	64
+Érd		HU	Pest County	47.395	18.914	62
+Érd	erdi	HU	Pest County	47.395	18.914	62
+Érd	erudo	HU	Pest County	47.395	18.914	62
+Erzsébetváros		HU	Budapest	47.502	19.072	62
+Erdaojiang		CN	Jilin	41.776	126.032	61
+Erdaojiang	Erh-tao-chiang	CN	Jilin	41.776	126.032	61
+Erdaojiang	Erh-tao-kou	CN	Jilin	41.776	126.032	61
+Gannan	Erh-chan	CN	Heilongjiang	47.920	123.500	59
+Er Roseires		SD	Blue Nile	11.866	34.387	59
+El Hatillo	eruatijo shi	VE	Miranda	10.424	-66.826	58
+El Menia	eru・menia	DZ	El Menia	30.576	2.884	57
+Zibihu	Erh-yuan	CN	Yunnan	26.114	99.953	56
+Zibihu	Eryuan	CN	Yunnan	26.114	99.953	56
+Eldorado	erudorado	AR	Misiones	-26.405	-54.618	54
+Eger	Erlau	HU	Heves County	47.903	20.373	54
+Elyria	eriria	US	Ohio	41.368	-82.108	54
+El Kef	erukefu	TN	Kef Governorate	36.174	8.705	54
+Évora	Erbora	PT	Évora	38.566	-7.904	54
+Ercolano		IT	Campania	40.808	14.350	54
+Nihommatsu	er ben song	JP	Fukushima	37.583	140.433	54
+Ar Rastan	Er Rastan	SY	Homs	34.927	36.732	53
+Ergani		TR	Diyarbakır Province	38.269	39.754	53
+Ergani	Erganiosmaniye	TR	Diyarbakır Province	38.269	39.754	53
+Elkhart	erukuhato	US	Indiana	41.682	-85.977	52
+Erbaa		TR	Tokat Province	40.669	36.568	52
+El Nido	erunido	PH	Mimaropa	11.186	119.396	51
+Erftstadt		DE	North Rhine-Westphalia	50.815	6.794	51
+Erftstadt	Erftshtadt	DE	North Rhine-Westphalia	50.815	6.794	51
+Erftstadt	Erftshtat	DE	North Rhine-Westphalia	50.815	6.794	51
+Hyères	Er	FR	Provence-Alpes-Côte d'Azur	43.120	6.129	50
+Erkrath		DE	North Rhine-Westphalia	51.222	6.908	48
+Erdemli		TR	Mersin	36.605	34.308	47
+Erkelenz		DE	North Rhine-Westphalia	51.079	6.315	45
+Erlin		TW	Taiwan	23.901	120.369	44
+Ermesinde		PT	Porto	41.217	-8.553	39
+Errenteria		ES	Basque Country	43.312	-1.902	39
+Erāttupetta		IN	Kerala	9.687	76.779	35
+Eruwa		NG	Oyo State	7.539	3.425	35
+Erāmala		IN	Kerala	11.686	75.591	35
+Erding		DE	Bavaria	48.306	11.907	34
+Erraguntla		IN	Andhra Pradesh	14.639	78.540	33
+Erandol		IN	Maharashtra	20.922	75.326	31
+Ermont		FR	Île-de-France	48.990	2.258	28
+Erzin		TR	Hatay	36.953	36.198	26
+Erannoli		IN	Kerala	11.769	75.518	26
+Erlun		TW	Taiwan	23.770	120.413	25
+Erandio		ES	Basque Country	43.304	-2.974	24
+Eravur Town		LK	Eastern Province	7.778	81.604	23
+Erdek		TR	Balıkesir	40.400	27.793	23
+Erie		US	Colorado	40.050	-105.050	21
+Ervália		BR	Minas Gerais	-20.840	-42.657	20
+Erlanger		US	Kentucky	39.017	-84.601	19
+Eringate-Centennial-West Deane		CA	Ontario	43.658	-79.580	19
+Erémankono		CI	Goh-Djiboua	5.928	-5.023	18
+Erong		CN	Chongqing	28.571	109.288	18
+Eruvādi		IN	Tamil Nadu	8.444	77.604	18
+Erlang		CN	Chongqing	30.363	105.992	17
+Ermitagaña		ES	Navarre	42.811	-1.664	17
+Eravattūr		IN	Kerala	11.580	75.738	17
+Ermenek		TR	Karaman	36.640	32.892	17
+Eruvatti		IN	Kerala	11.806	75.530	17
+Ersheng		CN	Chongqing	29.466	106.771	16
+Erba		IT	Lombardy	45.809	9.226	16
+Erenhot		CN	Inner Mongolia	43.648	111.977	16
+Ermua		ES	Basque Country	43.187	-2.503	16
+Erwitte		DE	North Rhine-Westphalia	51.613	8.338	16
+Erandique		HN	Lempira Department	14.238	-88.464	16
+Erskine		GB	Scotland	55.901	-4.450	16
+Éragny		FR	Île-de-France	49.017	2.100	15
+Erawan		TH	Loei	17.302	101.954	15
+Erriadh		TN	Medenine Governorate	33.821	10.854	14
+Ershui		TW	Taiwan	23.810	120.617	14
+Erbach		DE	Hesse	49.661	8.994	14
+Erbach		DE	Baden-Wurttemberg	48.328	9.888	13
+Erlensee		DE	Hesse	50.163	8.978	13
+Ertil’		RU	Voronezh Oblast	51.838	40.802	13
+Erembodegem		BE	Flanders	50.919	4.050	12
+Erumaippatti		IN	Tamil Nadu	11.147	78.290	12
+Erin		CA	Ontario	43.773	-80.064	12
+Erkner		DE	Brandenburg	52.420	13.754	12
+Ergolding		DE	Bavaria	48.577	12.171	11
+Er Regueb		TN	Sidi Bouzid Governorate	34.859	9.787	11
+Ermoúpolis		GR	South Aegean	37.445	24.943	11
+Ertvelde		BE	Flanders	51.179	3.747	11
+Érico Cardoso		BR	Bahia	-13.418	-42.140	11
+Ermington		AU	New South Wales	-33.815	151.055	11
+Eraniel		IN	Tamil Nadu	8.206	77.317	10
+Ermelo		NL	Gelderland	52.298	5.622	10
+Erumāpālaiyam		IN	Tamil Nadu	11.632	78.170	10
+Erith		GB	England	51.483	0.175	10
+Erlenbach am Main		DE	Bavaria	49.803	9.163	10
+Erstein		FR	Grand Est	48.424	7.663	10
+Eral		IN	Tamil Nadu	8.626	78.023	9
+Erquelinnes		BE	Wallonia	50.307	4.111	9
+Eriyodu		IN	Tamil Nadu	10.517	78.063	9
+Eranāpuram		IN	Tamil Nadu	11.558	77.989	9
+Erchie		IT	Apulia	40.436	17.736	8
+Ercilla		CL	Araucania	-38.063	-72.374	8
+Ercsi		HU	Fejér	47.252	18.896	8
+Erei		IN	Odisha	21.087	86.527	8
+Ersekë		AL	Korçë County	40.338	20.679	8
+Eruh		TR	Siirt	37.749	42.180	8
+Erskineville		AU	New South Wales	-33.903	151.186	8
+Erping		CN	Chongqing	29.899	106.157	8
+Erndtebrück		DE	North Rhine-Westphalia	50.989	8.253	8
+Erndtebrück	Erndtebrueck	DE	North Rhine-Westphalia	50.989	8.253	8
+Eratap		VU	Shefa	-17.786	168.363	8
+Ericeira		PT	Lisbon	38.963	-9.416	8
+Ergoldsbach		DE	Bavaria	48.693	12.204	7
+Ergué-Gabéric		FR	Brittany	47.997	-4.024	7
+Erzhausen		DE	Hesse	49.955	8.648	7
+Erin Woods		CA	Alberta	51.021	-113.970	7
+Erval Seco		BR	Rio Grande do Sul	-27.549	-53.504	7
+Ereré		BR	Ceará	-6.032	-38.349	6
+Erskine Park		AU	New South Wales	-33.813	150.798	6
+Erps-Kwerps		BE	Flanders	50.901	4.560	6
+Ernée		FR	Pays de la Loire	48.297	-0.933	6
+Erdőkertes		HU	Pest County	47.673	19.308	6
+Erwin		US	Tennessee	36.145	-82.417	6
+Erbiceni		RO	Iași County	47.267	27.233	6
+Erdweg		DE	Bavaria	48.332	11.303	6
+Ertingen		DE	Baden-Wurttemberg	48.100	9.467	6
+Erbendorf		DE	Bavaria	49.840	12.046	5
+Eraan		PH	Mimaropa	9.063	117.702	5
+Eremo		IT	Lombardy	45.131	10.743	5
+Ernei		RO	Mureș County	46.605	24.641	5
+Erpe		BE	Flanders	50.936	3.972	5
+Ermineskin		CA	Alberta	53.458	-113.504	5
+Erlang		CN	Gansu	33.839	105.588	5
+Erval Grande		BR	Rio Grande do Sul	-27.391	-52.571	5
+Erval Velho		BR	Santa Catarina	-27.276	-51.442	5
+Erlenbach		DE	Baden-Wurttemberg	49.172	9.268	5
+Erdmannhausen		DE	Baden-Wurttemberg	48.943	9.296	5
+Erfelden		DE	Hesse	49.836	8.468	5
+Erwin		US	North Carolina	35.327	-78.676	5
+Erina		AU	New South Wales	-33.432	151.390	5
+Erda		US	Utah	40.613	-112.304	5
+Erquinghem-Lys		FR	Hauts-de-France	50.676	2.845	5
+Erlenbach		CH	Zurich	47.303	8.597	5
+Eravu		IN	Kerala	10.490	76.135	4
+Erindale		CA	Saskatchewan	52.141	-106.570	4
+Erskine		AU	Western Australia	-32.557	115.707	4
+Erimo		JP	Hokkaido	42.016	143.149	4
+Ery-Makouguié II		CI	Lagunes District	5.905	-4.171	4
+Erzsébettelep		HU	Budapest	47.460	19.183	4
+Eriskirch		DE	Baden-Wurttemberg	47.625	9.542	4
+Erétria		GR	Central Greece	38.401	23.802	4
+Eraclea		IT	Veneto	45.578	12.673	4
+Ermióni		GR	Peloponnese	37.385	23.247	4
+Erstfeld		CH	Uri	46.819	8.651	4
+Eremitu		RO	Mureș County	46.667	24.933	4
+Érsekvadkert		HU	Nógrád	47.996	19.202	4
+Erquy		FR	Brittany	48.631	-2.465	4
+Erlau		DE	Saxony	51.009	12.945	4
+Erpeli		RU	Dagestan	42.806	46.977	4
+Erp		NL	North Brabant	51.600	5.607	4
+Erfelek		TR	Sinop	41.879	34.918	4
+Erdőtelek		HU	Heves County	47.683	20.317	3
+Eriksberg		SE	Stockholm	59.242	17.816	3
+Erolzheim		DE	Baden-Wurttemberg	48.090	10.073	3
+Erwetegem		BE	Flanders	50.855	3.814	3
+Erlen		CH	Thurgau	47.548	9.234	3
+Erebango		BR	Rio Grande do Sul	-27.855	-52.302	3
+Erkheim		DE	Bavaria	48.037	10.336	3
+Ernestina		BR	Rio Grande do Sul	-28.499	-52.573	3
+Erzin		RU	Republic of Tyva	50.260	95.162	3
+Erlands Point-Kitsap Lake		US	Washington	47.597	-122.702	3
+Érezée		BE	Wallonia	50.293	5.558	3
+Érsekcsanád		HU	Bács-Kiskun	46.254	18.985	3
+Erbusco		IT	Lombardy	45.599	9.972	3
+Ergel		MN	East Gobi Aymag	43.150	109.133	3
+Erpent		BE	Wallonia	50.451	4.906	3
+Erdevik		RS	Vojvodina	45.117	19.409	3
+Erdeven		FR	Brittany	47.642	-3.157	3
+Erligheim		DE	Baden-Wurttemberg	49.023	9.097	3
+Erpel		DE	Rheinland-Pfalz	50.583	7.233	3
+Erbray		FR	Pays de la Loire	47.656	-1.318	3
+Erongarícuaro		MX	Michoacán	19.589	-101.721	3
+Erythrés		GR	Attica	38.217	23.322	3
+Eriksbo		SE	Västra Götaland	57.771	12.042	3
+Ermatingen		CH	Thurgau	47.671	9.086	2
+Erlenbach		DE	Bavaria	49.979	9.645	2
+Ermita de Guadalupe		MX	Zacatecas	22.587	-103.032	2
+Ermita		PH	Western Visayas	10.900	122.717	2
+Ernsthofen		AT	Lower Austria	48.129	14.481	2
+Ermo		BR	Santa Catarina	-28.983	-49.644	2
+Erlinsbach		CH	Solothurn	47.398	8.008	2
+Erenas		PH	Eastern Visayas	12.425	124.324	2
+Eric Coy		CA	Manitoba	49.853	-97.276	2
+Erdőskert		HU	Budapest	47.399	19.205	2
+Erwinville		US	Louisiana	30.531	-91.408	2
+Ērgļi		LV	Madonas novads	56.898	25.637	2
+Erkenbrechtsweiler		DE	Baden-Wurttemberg	48.557	9.432	2
+Erma		US	New Jersey	38.988	-74.902	2
+Erfde		DE	Schleswig-Holstein	54.309	9.319	2
+Erath		US	Louisiana	29.958	-92.036	2
+Ermidas		PT	Setúbal	38.000	-8.380	2
+Erbisoeul		BE	Wallonia	50.515	3.896	2
+Erlbach		DE	Saxony	50.317	12.367	2
+Ering		DE	Bavaria	48.299	13.150	2
+Ernolsheim-Bruche		FR	Grand Est	48.565	7.565	2
+Erondegem		BE	Flanders	50.941	3.956	2
+Erlenbach im Simmental		CH	Bern	46.660	7.554	2
+Ergenekon		TR	Iğdır	39.970	44.182	2
+Eresing		DE	Bavaria	48.087	11.024	2
+Erlenbach / links des Dorfbachs oberhalb Bahnlinie		CH	Zurich	47.300	8.602	2
+Erikli		TR	Adıyaman Province	37.868	38.804	2
+Ernstbrunn		AT	Lower Austria	48.528	16.362	2
+Ergátes		CY	Nicosia	35.054	33.243	2
+Erbrée		FR	Brittany	48.098	-1.125	2
+Erlenmoos		DE	Baden-Wurttemberg	48.065	9.976	2
+Ersmark		SE	Västerbotten	63.883	20.317	2
+Erlabrunn		DE	Bavaria	49.860	9.844	2
+Erie		US	Illinois	41.656	-90.079	2
+Erémankono		CI	Woroba	9.085	-6.737	2
+Erbè		IT	Veneto	45.242	10.971	2
+Ersigen		CH	Bern	47.094	7.595	2
+Ercé-près-Liffré		FR	Brittany	48.256	-1.517	1
+Erving		US	Massachusetts	42.600	-72.398	1
+Erími		CY	Limassol	34.678	32.918	1
+Ercuis		FR	Hauts-de-France	49.235	2.304	1
+Erlenbach / rechts des Dorfbachs oberhalb Bahnlinie		CH	Zurich	47.307	8.603	1
+Ermlitz		DE	Saxony-Anhalt	51.392	12.159	1
+Erpersdorf		AT	Lower Austria	48.342	15.917	1
+Ernsgaden		DE	Bavaria	48.733	11.583	1
+Eriswil		CH	Bern	47.078	7.851	1
+Errol		GB	Scotland	56.392	-3.213	1
+Erbes-Büdesheim		DE	Rheinland-Pfalz	49.754	8.031	1
+Erre		FR	Hauts-de-France	50.363	3.316	1
+Eresós		GR	North Aegean	39.170	25.934	1
+Erpfendorf		AT	Tyrol	47.583	12.467	1
+Erxleben		DE	Saxony-Anhalt	52.218	11.242	1
+Erdoğmuş		TR	Kütahya	38.953	29.409	1
+Erin		US	Tennessee	36.318	-87.695	1
+Ervedosa do Douro		PT	Viseu	41.166	-7.473	1
+Erwangzhuang		CN	Tianjin	39.392	117.354	1
+Erlton		CA	Alberta	51.028	-114.062	1
+Ercé-en-Lamée		FR	Brittany	47.830	-1.560	1
+Erfweiler		DE	Rheinland-Pfalz	49.157	7.812	1
+Ertl		AT	Lower Austria	47.977	14.631	1
+Era		IN	Rajasthan	25.023	74.582	1
+Erlbach		DE	Bavaria	48.300	12.783	1
+Erpolzheim		DE	Rheinland-Pfalz	49.489	8.225	1
+Ersingen		DE	Baden-Wurttemberg	48.293	9.855	1
+Ervy-le-Châtel		FR	Grand Est	48.041	3.910	1
+Ernage		BE	Wallonia	50.595	4.676	1
+Ergersheim		DE	Bavaria	49.517	10.333	1
+Erindale		AU	South Australia	-34.928	138.663	1
+Erikli		TR	Gaziantep	37.203	37.285	1
+Erdeborn		DE	Saxony-Anhalt	51.476	11.635	1
+Erlach		CH	Bern	47.042	7.097	1
+Erie		US	Kansas	37.568	-95.243	1
+Erköklü		TR	Batman	37.862	41.144	1
+Erköklü	Erkoeklue	TR	Batman	37.862	41.144	1
+Ergeçli		TR	Ağrı	39.033	42.823	1
+Erick		US	Oklahoma	35.215	-99.866	1
+Erbeyli		TR	Aydın	37.866	27.679	1
+Erkerode		DE	Lower Saxony	52.205	10.710	1
+Ernstroda		DE	Thuringia	50.865	10.621	1
+Ernestinovo		HR	County of Osijek-Baranja	45.452	18.659	1
+Ergersheim		FR	Grand Est	48.570	7.528	1
+Erandiogoikoa		ES	Basque Country	43.308	-2.954	1
+Erandiogoikoa	Erandio Goikoa - La Campa, Erandio	ES	Basque Country	43.308	-2.954	1
+Erlabrunn		DE	Saxony	50.473	12.707	1
+Erlauf		AT	Lower Austria	48.183	15.183	1
+Ermita de los Correas		MX	Zacatecas	22.907	-103.016	1
+Eryeri		TR	Mardin	37.293	40.746	1
+Erharting		DE	Bavaria	48.283	12.583	1
+Erschwil		CH	Solothurn	47.374	7.541	1
+Erler		TR	Bitlis	38.484	41.728	1
+Erdurağı		TR	Siirt	37.901	41.577	1
+Era		IT	Lombardy	46.244	9.395	1
+Erakro		CI	Lacs District	7.429	-4.342	1
+Ersmark		SE	Västerbotten	64.848	20.896	1
+Ersī		IR	East Azerbaijan	38.474	45.517	1
+Ermenonville		FR	Hauts-de-France	49.126	2.698	1
+Erpeldange		LU	Diekirch	49.865	6.115	1
+Ergatikés Katoikíes Attikís		GR	Attica	37.717	24.036	1
+Erla		AT	Lower Austria	48.199	14.571	1
+Erateiní		GR	Central Greece	38.362	22.228	1
+Ergözü		TR	Ağrı	39.743	42.794	1
+Ergözü	Ergoezue	TR	Ağrı	39.743	42.794	1
+Errouville		FR	Grand Est	49.416	5.903	1
+Erroibar		ES	Navarre	42.950	-1.450	1
+Erve		IT	Lombardy	45.822	9.453	1
+Erzenhausen		DE	Rheinland-Pfalz	49.500	7.617	1
+Erátyra		GR	West Macedonia	40.343	21.513	1
+Érôme		FR	Auvergne-Rhône-Alpes	45.121	4.820	1
+Erchin		FR	Hauts-de-France	50.317	3.167	1
+Erlenbach		DE	Rheinland-Pfalz	49.111	8.187	1
+Erlenbach / links des Dorfbachs unterhalb Bahnlinie		CH	Zurich	47.301	8.595	1
+Erenler		TR	Kars Province	40.337	42.585	1
+Ercheu		FR	Hauts-de-France	49.702	2.941	1
+Erpeldange		LU	Remich	49.544	6.327	1
+Erleks		RU	Vladimir Oblast	55.602	40.385	1
+Eréndira		MX	Puebla	19.153	-97.766	1
+Erekovci		MK	Prilep	41.213	21.483	1
+Értény		HU	Tolna County	46.611	18.133	1
+Erdesbach		DE	Rheinland-Pfalz	49.574	7.442	1
+Erez		IL	Southern District	31.560	34.567	1
+Eriu-Sâncrai		RO	Satu Mare County	47.583	22.667	1
+Ermeton-sur-Biert		BE	Wallonia	50.298	4.719	1
+Erateinó		GR	East Macedonia and Thrace	40.950	24.640	1
+Erquery		FR	Hauts-de-France	49.409	2.457	1
+Erentepe		TR	Antalya	36.416	30.362	1
+Ernolsheim-lès-Saverne		FR	Grand Est	48.792	7.381	1
+Erbenhausen		DE	Thuringia	50.567	10.150	1
+Ernst		DE	Rheinland-Pfalz	50.150	7.233	1
+Ermershausen		DE	Bavaria	50.208	10.626	1
+Éréac		FR	Brittany	48.275	-2.347	1
+Erlenbach / rechts des Dorfbachs unterhalb Bahnlinie		CH	Zurich	47.305	8.590	1
+Err		FR	Occitanie	42.442	2.033	1
+Erenkaya		TR	Siirt	37.635	42.063	1
+Erl		AT	Tyrol	47.683	12.183	1
+Erowal Bay		AU	New South Wales	-35.100	150.650	1
+Ernsee		DE	Thuringia	50.878	12.039	1
+Erice		IT	Sicily	38.038	12.588	1
+Erdut		HR	County of Osijek-Baranja	45.526	19.060	1
+Éragny-sur-Epte		FR	Hauts-de-France	49.315	1.775	1
+Erts		AD	La Massana	42.562	1.497	1
+Erakala		AU	Queensland	-21.128	149.117	1
+Ercé		FR	Occitanie	42.850	1.289	1
+Ernestviller		FR	Grand Est	49.068	6.965	1
+Érsekhalma		HU	Bács-Kiskun	46.349	19.122	1
+Erxleben		DE	Saxony-Anhalt	52.751	11.765	1
+Erula		IT	Sardinia	40.792	8.944	1
+Eriz		CH	Bern	46.788	7.771	1
+Ernzen		DE	Rheinland-Pfalz	49.843	6.424	0
+Erla		ES	Aragon	42.117	-0.950	0
+Erden		DE	Rheinland-Pfalz	49.983	7.017	0
+Erto		IT	Friuli Venezia Giulia	46.276	12.371	0
+Erbach		DE	Rheinland-Pfalz	50.033	7.683	0
+Erbezzo		IT	Veneto	45.640	11.001	0
+Ervenik		HR	Šibenik-Knin	44.109	15.941	0
+Erustes		ES	Castille-La Mancha	39.957	-4.497	0
+Erli		IT	Liguria	44.137	8.104	0
+Ergeshausen		DE	Rheinland-Pfalz	50.272	7.943	0
+Ersfeld		DE	Rheinland-Pfalz	50.700	7.517	0
+Ereencav		MN	East Aimak	49.881	115.725	0
+Era		ID	East Nusa Tenggara	-8.326	123.111	0
+Eratsun		ES	Navarre	43.083	-1.800	0
+Erba		CN	Anhui	31.345	118.331	0
+Erba		CN	Heilongjiang	46.113	127.030	0
+Ercheng		CN	Hubei	31.293	114.498	0
+Erdao		CN	Jilin	42.698	129.093	0
+Erdao		CN	Jilin	43.864	125.370	0
+Erdao		CN	Liaoning	40.596	122.267	0
+Erdaobaihe		CN	Jilin	42.425	128.110	0
+Erdaocha		CN	Jilin	42.867	127.488	0
+Erdaodianzi		CN	Jilin	43.142	127.143	0
+Erdaohe		CN	Shaanxi	33.251	106.830	0
+Erdaohezi		CN	Heilongjiang	45.108	129.738	0
+Erdaopaozi		CN	Jilin	42.638	130.472	0
+Erdaoqiao		CN	Xinjiang	46.394	83.557	0
+Erdaowan		CN	Heilongjiang	47.959	124.533	0
+Erdenet		MN	Khövsgöl Province	48.949	99.537	0
+Erdenetsogt		MN	Bayankhongor	46.418	100.822	0
+Erdenetsogt		MN	Ömnögovĭ	42.972	106.119	0
+Erdu		CN	Hunan	29.591	111.404	0
+Erdu		CN	Jiangxi	27.456	116.172	0
+Eren Gobi		CN	Inner Mongolia	46.183	118.300	0
+Erenler		TR	Sakarya	40.755	30.393	0
+Erentepe		TR	Muş	39.009	42.044	0
+Erfangping		CN	Hunan	29.288	111.194	0
+Erfenzi		CN	Inner Mongolia	41.365	110.727	0
+Ergong		CN	Xinjiang	43.850	87.567	0
+Erhaodi		CN	Inner Mongolia	41.281	112.453	0
+Erhaoqiao		CN	Tianjin	39.096	117.291	0
+Erhe		CN	Heilongjiang	45.081	127.311	0
+Erhet		MN	Bulgan	48.274	102.981	0
+Erjia		CN	Jiangsu	32.023	121.186	0
+Erjiegou		CN	Liaoning	40.850	122.080	0
+Erjieling		CN	Zhejiang	30.948	119.614	0
+Erjing		CN	Heilongjiang	48.331	126.414	0
+Erken-Shakhar		RU	Karachayevo-Cherkesiya Republic	44.378	41.958	0
+Erkilet		TR	Kayseri	38.820	35.440	0
+Erkou		CN	Jiangxi	27.958	117.146	0
+Erlangkou		CN	Anhui	31.970	118.128	0
+Erlestoke		GB	England	51.285	-2.054	0
+Erling		CN	Jiangsu	31.880	119.596	0
+Erliugong		CN	Xinjiang	44.053	87.170	0
+Erlong		CN	Henan	33.220	112.185	0
+Ermi		CN	Jilin	41.788	125.830	0
+Erniusuokou		CN	Liaoning	42.766	123.155	0
+Erqu		CN	Shaanxi	34.153	108.206	0
+Errezil		ES	Basque Country	43.165	-2.174	0
+Errigoiti		ES	Basque Country	43.317	-2.717	0
+Ershausen		DE	Thuringia	51.257	10.161	0
+Ershilidian		CN	Xinjiang	44.158	86.966	0
+Ershilipu		CN	Hebei	38.033	114.574	0
+Ershilipu		CN	Qinghai	36.709	101.754	0
+Ertai		CN	Xinjiang	46.057	90.151	0
+Ertaizi		CN	Liaoning	42.873	124.052	0
+Ertuğrul		TR	Balıkesir	39.576	27.707	0
+Eryan		CN	Hubei	32.622	110.776	0
+Erzhan		CN	Heilongjiang	49.673	126.954	0
+Erçek		TR	Van	38.651	43.644	0

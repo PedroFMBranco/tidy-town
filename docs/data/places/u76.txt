@@ -1,0 +1,111 @@
+Peshawar	白沙瓦	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Luanda	盧安達	AO	Luanda	-8.837	13.234	2776
+Lubumbashi	盧本巴希	CD	Haut-Katanga	-11.661	27.479	2222
+Lusaka	盧薩卡	ZM	Lusaka Province	-15.407	28.287	2212
+Yancheng	盐城	CN	Jiangsu	33.358	120.157	1616
+Yancheng	盐城市	CN	Jiangsu	33.358	120.157	1616
+Tripoli	的黎波里	LY	Tripoli	32.887	13.187	1303
+Heshan	益阳	CN	Hunan	28.569	112.347	1250
+Heshan	益阳市	CN	Hunan	28.569	112.347	1250
+Pikine	皮金	SN	Dakar	14.765	-17.391	1171
+Panjin	盘锦市	CN	Liaoning	41.121	122.074	1166
+Bhiwandi	皮文迪	IN	Maharashtra	19.300	73.059	874
+Aihara	相原	JP	Kanagawa	35.600	139.317	725
+Sagamihara	相模原	JP	Kanagawa	35.567	139.242	721
+Baise	百城	CN	Guangxi	23.890	106.627	686
+Baise	百城街道	CN	Guangxi	23.890	106.627	686
+Baise	百色	CN	Guangxi	23.890	106.627	686
+Baise	百色市	CN	Guangxi	23.890	106.627	686
+Baise	百色镇	CN	Guangxi	23.890	106.627	686
+Piura	皮乌拉	PE	Piura	-5.182	-80.657	630
+Lubango	盧班戈	AO	Huíla	-14.917	13.492	601
+Piracicaba	皮拉西卡巴	BR	São Paulo	-22.725	-47.649	441
+Lublin	盧布林	PL	Lublin	51.251	22.570	336
+Baicheng	白城	CN	Jilin	45.618	122.833	317
+Baicheng	白城市	CN	Jilin	45.618	122.833	317
+Iksan	益山市	KR	Jeollabuk-do	35.944	126.954	307
+Tegal	直葛	ID	Central Java	-6.869	109.140	297
+Baiyin	白銀	CN	Gansu	36.547	104.170	294
+Baiyin	白銀市	CN	Gansu	36.547	104.170	294
+Baiyin	白银	CN	Gansu	36.547	104.170	294
+Baiyin	白银市	CN	Gansu	36.547	104.170	294
+Morioka	盛岡	JP	Iwate	39.700	141.150	291
+Morioka	盛岡市	JP	Iwate	39.700	141.150	291
+Meguro	目黒	JP	Tokyo	35.632	139.702	288
+Meguro	目黒区	JP	Tokyo	35.632	139.702	288
+Brighton	白禮頓	GB	England	50.828	-0.139	284
+Luena	盧埃納	AO	Moxico	-11.783	19.917	274
+Ljubljana	盧布爾雅那	SI	Ljubljana	46.051	14.505	272
+Gelsenkirchen	盖尔森基兴	DE	North Rhine-Westphalia	51.505	7.097	270
+Sengkang New Town	盛港	SG		1.392	103.894	268
+Tripoli	的黎波里	LB	North Lebanon	34.434	35.844	229
+Lutsk	盧茨克	UA	Volyn	50.758	25.350	216
+Salt Lake City	盐湖城	US	Utah	40.761	-111.891	216
+Bila Tserkva	白采尔科维	UA	Kyiv Oblast	49.799	30.116	207
+Trieste	的里雅斯特	IT	Friuli Venezia Giulia	45.650	13.777	204
+Luanshya	盧安夏	ZM	Copperbelt	-13.137	28.417	193
+Peoria	皮奥里亚	US	Arizona	33.581	-112.237	191
+Peoria	皮奧里亞	US	Arizona	33.581	-112.237	191
+Baishan	白山	CN	Jilin	41.939	126.420	184
+Baishan	白山市	CN	Jilin	41.939	126.420	184
+Kyaukpyu	皎漂	MM	Rakhine	19.428	93.551	180
+Basel	白才尔	CH	Basel-City	47.558	7.573	178
+Piranshahr	皮兰沙赫尔	IR	West Azerbaijan	36.701	45.141	168
+Dundee	登地	GB	Scotland	56.469	-2.975	148
+Kampong Pasir Ris	白沙	SG		1.378	103.932	144
+Ghardaïa	盖尔达耶	DZ	Ghardaia	32.491	3.673	143
+Pitalito	皮塔利托	CO	Huila Department	1.854	-76.051	136
+Denton	登頓	US	Texas	33.215	-97.133	131
+Guelma	盖勒马	DZ	Guelma	36.462	7.426	120
+Rouen	盧昂	FR	Normandy	49.443	1.099	116
+Baisha	白沙	CN	Chongqing	29.062	106.119	116
+Baisha	白沙镇	CN	Chongqing	29.062	106.119	116
+Peoria	皮奥里亚	US	Illinois	40.694	-89.589	115
+Piacenza	皮亚琴察	IT	Emilia-Romagna	45.052	9.693	104
+Luján	盧漢	AR	Buenos Aires	-34.566	-59.115	97
+Bai’anba	百安坝	CN	Chongqing	30.763	108.437	92
+Bai’anba	百安坝街道	CN	Chongqing	30.763	108.437	92
+Pickering	皮克靈	CA	Ontario	43.900	-79.133	92
+Dengzhou	登州	CN	Shandong	37.808	120.759	85
+Dengzhou	登州街道	CN	Shandong	37.808	120.759	85
+Picos	皮库斯	BR	Piauí	-7.077	-41.467	83
+Colombes	白鸽城	FR	Île-de-France	48.919	2.254	82
+Yingjiang	盈江	CN	Yunnan	24.710	97.937	80
+Purmerend	皮爾默倫德	NL	North Holland	52.505	4.960	80
+Tome	登米	JP	Miyagi	38.709	141.156	78
+Lubin	盧賓	PL	Lower Silesia	51.401	16.201	78
+Pirassununga	皮拉苏农加	BR	São Paulo	-21.996	-47.426	77
+Luxembourg	盧森堡城	LU	Luxembourg	49.610	6.133	77
+Luxembourg	盧森堡市	LU	Luxembourg	49.610	6.133	77
+Piła	皮瓦	PL	Greater Poland	53.151	16.738	76
+Royal Tunbridge Wells	皇家唐橋井	GB	England	51.133	0.263	69
+Gaithersburg	盖瑟斯堡	US	Maryland	39.143	-77.201	67
+General Pico	皮科將軍鎮	AR	La Pampa	-35.659	-63.758	67
+Pico Rivera	皮科里韋拉	US	California	33.983	-118.097	64
+Pico Rivera	皮科里韦拉	US	California	33.983	-118.097	64
+Baihecun	百合	CN	Guangxi	22.113	107.236	64
+Baihecun	百合村	CN	Guangxi	22.113	107.236	64
+Lugano	盧加諾	CH	Ticino	46.010	8.960	63
+Shiroi	白井	JP	Chiba	35.800	140.067	62
+Shiroi	白井市	JP	Chiba	35.800	140.067	62
+Pisco	皮斯科	PE	Ica	-13.710	-76.205	62
+Baimajing	白马井	CN	Hainan	19.712	109.218	60
+Baimajing	白马井镇	CN	Hainan	19.712	109.218	60
+Den Helder	登海尔德	NL	North Holland	52.960	4.759	60
+Shirakawa	白河	JP	Fukushima	37.120	140.262	59
+White Plains	白原市	US	New York	41.034	-73.763	58
+Nōgata	直方	JP	Fukuoka	33.741	130.723	57
+Pirapora	皮拉波拉	BR	Minas Gerais	-17.345	-44.942	57
+Baidi	白帝	CN	Chongqing	31.058	109.591	56
+Baidi	白帝镇	CN	Chongqing	31.058	109.591	56
+Peabody	皮博迪	US	Massachusetts	42.528	-70.929	53
+Shiraoka	白岡	JP	Saitama	36.018	139.660	52
+Pinellas Park	皮内拉斯公园	US	Florida	27.843	-82.700	52
+Panlong	盘龙	CN	Chongqing	29.500	105.371	51
+Panlong	盘龙镇	CN	Chongqing	29.500	105.371	51
+Royal Leamington Spa	皇家利明頓溫泉	GB	England	52.285	-1.520	51
+Baijiantan	白碱滩	CN	Xinjiang	45.693	85.139	51
+Baijiantan	白碱滩镇	CN	Xinjiang	45.693	85.139	51
+Kyaukse	皎克西	MM	Mandalay Region	21.606	96.135	50
+Pijijiapan	皮希希亚潘	MX	Chiapas	15.686	-93.209	50
+Pijijiapan	皮希希亞潘	MX	Chiapas	15.686	-93.209	50

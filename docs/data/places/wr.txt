@@ -1,0 +1,96 @@
+Warsaw	wrsh	PL	Mazovia	52.230	21.012	1702
+Warsaw	wrshw	PL	Mazovia	52.230	21.012	1702
+Warsaw	wrsw	PL	Mazovia	52.230	21.012	1702
+Warangal	wrnjl	IN	Telangana	18.000	79.583	705
+Wrocław		PL	Lower Silesia	51.103	17.030	673
+Wrocław	Wroclow	PL	Lower Silesia	51.103	17.030	673
+Wrocław	Wroklaw	PL	Lower Silesia	51.103	17.030	673
+Wrocław	Wroslaw	PL	Lower Silesia	51.103	17.030	673
+Wrocław	wrwslaf	PL	Lower Silesia	51.103	17.030	673
+Wrocław	wrwslaw	PL	Lower Silesia	51.103	17.030	673
+Wrocław	wrwtswaf	PL	Lower Silesia	51.103	17.030	673
+Wrocław	wrwzlb	PL	Lower Silesia	51.103	17.030	673
+Vereeniging	wrynygyng	ZA	Gauteng	-26.673	27.926	475
+Virginia Beach	wrjynya bych	US	Virginia	36.853	-75.978	455
+Veracruz	wrakrws	MX	Veracruz	19.181	-96.143	428
+Verona	wrwna	IT	Veneto	45.439	10.994	258
+Verona	wrwnh	IT	Veneto	45.439	10.994	258
+Varāmīn	wramyn	IR	Tehran	35.324	51.646	226
+Worcester	wrsstr	US	Massachusetts	42.263	-71.802	207
+Ouargla	wrqlh  aljzayr	DZ	Ouargla	31.949	5.325	170
+Ouargla	wrqlt	DZ	Ouargla	31.949	5.325	170
+Würzburg	wrzbrg	DE	Bavaria	49.794	9.951	134
+Warīsān	wrsan	AE	Dubai	25.167	55.407	109
+Worcester	wrkstr	GB	England	52.189	-2.220	102
+Worms	wrmz  alman	DE	Rheinland-Pfalz	49.633	8.359	81
+Ouarzazate	wrzazat	MA	Drâa-Tafilalet	30.919	-6.893	78
+Ouarzazate	wrzzat	MA	Drâa-Tafilalet	30.919	-6.893	78
+Camden	Wrightsville	US	New Jersey	39.926	-75.120	76
+Verdun	wrdn  kbk	CA	Quebec	45.460	-73.571	69
+Wrexham		GB	Wales	53.047	-2.991	66
+Wrexham	Wrecsam	GB	Wales	53.047	-2.991	66
+Wrexham	Wreksam	GB	Wales	53.047	-2.991	66
+Wrexham	wrksam	GB	Wales	53.047	-2.991	66
+Wrzeszcz		PL	Pomerania	54.376	18.608	65
+Verkhnyaya Pyshma	wrkhnyaya pyshma	RU	Sverdlovsk Oblast	56.970	60.582	59
+Verkhnyaya Pyshma	wrkhnyya pyshma	RU	Sverdlovsk Oblast	56.970	60.582	59
+Vranje	wranyh	RS	Central Serbia	42.551	21.900	56
+Verviers	wrwyh	BE	Wallonia	50.589	5.862	53
+Żoliborz	wrsh/z'wlybwz'	PL	Mazovia	52.269	20.986	51
+Wiener Neustadt	Wr. Neustadt	AT	Lower Austria	47.805	16.232	50
+Września		PL	Greater Poland	52.325	17.565	29
+Wright		US	Florida	30.456	-86.638	23
+Wrzeszcz Dolny		PL	Pomerania	54.385	18.613	22
+Wrzeszcz Górny		PL	Pomerania	54.380	18.595	21
+Wronki		PL	Greater Poland	52.711	16.380	11
+Wrentham		US	Massachusetts	42.067	-71.328	11
+Wriezen		DE	Brandenburg	52.721	14.134	8
+Wroughton		GB	England	51.524	-1.796	6
+Wrightsboro		US	North Carolina	34.288	-77.921	5
+Writtle		GB	England	51.729	0.429	5
+Wright		PH	Eastern Visayas	11.770	125.022	5
+Wrightwood		US	California	34.361	-117.633	5
+Wrightsville		US	Georgia	32.729	-82.720	4
+Wright City		US	Missouri	38.828	-91.020	3
+Wrightstown		US	Wisconsin	44.326	-88.163	3
+Wrestedt		DE	Lower Saxony	52.904	10.575	3
+Wright		AU	Australian Capital Territory	-35.322	149.035	3
+Wręczyca Wielka		PL	Silesia	50.846	18.921	3
+Wriedel		DE	Lower Saxony	53.031	10.298	3
+Wrightsville Beach		US	North Carolina	34.209	-77.796	3
+Wrist		DE	Schleswig-Holstein	53.932	9.753	3
+Wrangell		US	Alaska	56.471	-132.377	2
+Wray		US	Colorado	40.076	-102.223	2
+Wrightsville		US	Pennsylvania	40.026	-76.530	2
+Wrightsville		US	Arkansas	34.602	-92.217	2
+Wrens		US	Georgia	33.208	-82.392	2
+Wremen		DE	Lower Saxony	53.650	8.517	2
+Wroxall		GB	England	52.338	-1.669	2
+Wrotham		GB	England	51.309	0.309	2
+Wrington		GB	England	51.362	-2.763	2
+Wrząsowice		PL	Lesser Poland	49.959	19.947	2
+Wright		US	Wyoming	43.751	-105.492	2
+Wright-Patterson AFB		US	Ohio	39.811	-84.057	2
+Wragby		GB	England	53.283	-0.300	2
+Wroxall		GB	England	50.616	-1.223	2
+Wrawby		GB	England	53.567	-0.462	1
+Wrea Green		GB	England	53.777	-2.916	1
+Wrangle		GB	England	53.039	0.130	1
+Wrentham		GB	England	52.384	1.667	1
+Wrightstown		US	New Jersey	40.036	-74.618	1
+Wright City		US	Oklahoma	34.060	-95.003	1
+Wrohm		DE	Schleswig-Holstein	54.213	9.382	1
+Wróblowice		PL	Lesser Poland	49.877	20.855	1
+Wrixum		DE	Schleswig-Holstein	54.700	8.549	1
+Wróblew		PL	Łódź Voivodeship	51.145	18.406	1
+Wrestlingworth		GB	England	52.110	-0.163	1
+Wróblowa		PL	Subcarpathia	49.790	21.399	1
+Wróblówka		PL	Lesser Poland	49.454	19.889	1
+Wrzoski		PL	Opole Voivodeship	50.685	17.822	1
+Wredenhagen		DE	Mecklenburg-Vorpommern	53.290	12.517	1
+Wróblew		PL	Łódź Voivodeship	51.612	18.615	0
+Wringinagung		ID	East Java	-8.208	113.391	0
+Wringinanom Satu		ID	East Java	-8.489	114.288	0
+Wringinputih		ID	East Java	-8.476	114.334	0
+Wringinsari		ID	East Java	-8.125	113.202	0
+Wringintelu		ID	East Java	-8.287	113.478	0

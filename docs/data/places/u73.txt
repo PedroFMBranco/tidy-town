@@ -1,0 +1,48 @@
+Bengaluru	班加罗尔	IN	Karnataka	12.972	77.594	8495
+Bengaluru	班加羅爾	IN	Karnataka	12.972	77.594	8495
+Perth	珀斯	AU	Western Australia	-31.952	115.861	2384
+Zhuhai	珠海	CN	Guangdong	22.277	113.568	2207
+Zhuhai	珠海市	CN	Guangdong	22.277	113.568	2207
+Kunshan	玉山	CN	Jiangsu	31.378	120.954	2092
+Bandar Lampung	班達楠榜	ID	Lampung	-5.429	105.261	1088
+Yulin	玉林	CN	Guangxi	22.631	110.147	1057
+Yulin	玉林市	CN	Guangxi	22.631	110.147	1057
+Bangui	班基	CF	Bangui	4.361	18.555	812
+Benghazi	班加西	LY	Banghazi	32.115	20.069	757
+Ciudad Bolívar	玻利瓦尔城	VE	Bolívar	8.124	-63.547	413
+Banda Aceh	班達亞齊	ID	Aceh	5.542	95.333	268
+Ulanhot	王爷庙	CN	Inner Mongolia	46.083	122.083	266
+Bandundu Province	班顿杜省	CD	Kwilu	-3.317	17.381	203
+Yushu	玉树市	CN	Qinghai	33.001	97.009	141
+Independence	獨立城	US	Missouri	39.091	-94.416	117
+Perpignan	班合比让	FR	Occitanie	42.698	2.895	111
+Yuxi	玉渓市	CN	Yunnan	24.355	102.542	104
+Yuxi	玉溪	CN	Yunnan	24.355	102.542	104
+Yuxi	玉溪市	CN	Yunnan	24.355	102.542	104
+Bendigo	班地戈	AU	Victoria	-36.758	144.280	103
+Wangqing	王清县	CN	Jilin	43.311	129.763	89
+Wangqing	王清镇	CN	Jilin	43.311	129.763	89
+Laojunmiao	玉门	CN	Gansu	39.833	97.733	85
+Hunchun	珲春	CN	Jilin	42.867	130.357	77
+Hunchun	珲春市	CN	Jilin	42.867	130.357	77
+Bunbury	班伯利	AU	Western Australia	-33.327	115.641	76
+Banská Bystrica	班斯卡-比斯特里察	SK	Banská Bystrica Region	48.739	19.149	75
+Bundaberg	班德堡	AU	Queensland	-24.866	152.348	74
+Luohuang	珞璜	CN	Chongqing	29.347	106.435	72
+Luohuang	珞璜镇	CN	Chongqing	29.347	106.435	72
+Barnsley	班士利	GB	England	53.550	-1.483	71
+Bamberg	班堡	DE	Bavaria	49.899	10.901	70
+Xininglu	玛依塔柯山	CN	Xinjiang	44.340	84.904	69
+Xuantan	玄滩	CN	Sichuan	29.209	105.570	69
+Tamano	玉野	JP	Okayama	34.517	133.946	68
+Tamano	玉野市	JP	Okayama	34.517	133.946	68
+Tamana	玉名	JP	Kumamoto	32.947	130.574	64
+Tamana	玉名市	JP	Kumamoto	32.947	130.574	64
+Banfield	班菲爾德	AR	Buenos Aires	-34.746	-58.394	61
+Bangor	班戈	GB	Northern Ireland	54.661	-5.668	61
+Maqin County	玛沁县	CN	Qinghai	34.474	100.245	60
+Marietta	玛丽埃塔	US	Georgia	33.953	-84.550	59
+Zibihu	玉湖	CN	Yunnan	26.114	99.953	56
+Yutan	玉潭	CN	Hunan	28.258	112.560	55
+Zhenxi	珍溪	CN	Chongqing	29.899	107.465	50
+Zhenxi	珍溪镇	CN	Chongqing	29.899	107.465	50

@@ -1,0 +1,115 @@
+Guangzhou	P'an-yu	CN	Guangdong	23.117	113.250	18677
+Pudong	P'u-tung	CN	Shanghai	31.240	121.501	5682
+Puyang	P'u-chiang	CN	Zhejiang	29.457	119.889	3590
+Puyang	P'u-chiang-hsien-ch'eng	CN	Zhejiang	29.457	119.889	3590
+Puyang	P'u-yang-chen	CN	Zhejiang	29.457	119.889	3590
+Pyongyang	P'yongyang	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	P'yongyang-si	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	P-hjong-jang	KP	Pyongyang	39.034	125.754	3222
+Puning	P'u-ning-hsien	CN	Guangdong	23.311	116.169	1999
+Putian	P'u-t'ien	CN	Fujian	25.439	119.010	1539
+Putian	P'u-t'ien-hsien	CN	Fujian	25.439	119.010	1539
+Putian	P'u-t'ien-hsien-ch'eng	CN	Fujian	25.439	119.010	1539
+Putuo	P'u-t'o	CN	Shanghai	31.251	121.390	1239
+Pingdingshan	P'ing-ting-shan	CN	Henan	33.731	113.316	979
+Pingdingshan	P'ing-ting-shan-shih	CN	Henan	33.731	113.316	979
+Pingxiang	P'ing-hsiang	CN	Jiangxi	27.617	113.854	894
+Pingxiang	P'ing-hsiang-chen	CN	Jiangxi	27.617	113.854	894
+Pingxiang	P'ing-hsiang-hsien	CN	Jiangxi	27.617	113.854	894
+Pingxiang	P'ing-hsiang-hsien-ch'eng	CN	Jiangxi	27.617	113.854	894
+Pingxiang	P'ing-hsiang-shih	CN	Jiangxi	27.617	113.854	894
+Anshun	P'u-ting	CN	Guizhou	26.250	105.933	765
+Portland	P-town	US	Oregon	45.523	-122.676	653
+Piura	P'jura	PE	Piura	-5.182	-80.657	630
+Panshan	P'an-shan-chen	CN	Liaoning	41.188	122.049	625
+Panshan	P'an-shan-hsien	CN	Liaoning	41.188	122.049	625
+Pingdu	P'ing-tu	CN	Shandong	36.784	119.946	542
+Pingdu	P'ing-tu-hsien	CN	Shandong	36.784	119.946	542
+Pingliang	P'ing-liang-hsien	CN	Gansu	35.539	106.686	505
+Pingliang	P'ing-liang-shih	CN	Gansu	35.539	106.686	505
+Pohang	P'ohang	KR	Gyeongsangbuk-do	36.029	129.365	492
+Pohang	P'ohang-dong	KR	Gyeongsangbuk-do	36.029	129.365	492
+Paju	P'aju	KR	Gyeonggi-do	37.761	126.773	466
+Pingyin	P'ing-yin-hsien	CN	Shandong	36.283	116.445	375
+Pyeongtaek	P'yongt'aek	KR	Gyeonggi-do	36.995	127.089	365
+Pyeongtaek	P'yongt'aeng-ni	KR	Gyeonggi-do	36.995	127.089	365
+Pengze	P'eng-tse	CN	Jiangxi	29.899	116.546	350
+Pengze	P'eng-tse-hsien	CN	Jiangxi	29.899	116.546	350
+Pengze	P'eng-tse-hsien-ch'eng	CN	Jiangxi	29.899	116.546	350
+Pizhou	P'ei-hsien	CN	Jiangsu	34.311	117.950	343
+Jining	P'ing-ti-ch'uan	CN	Inner Mongolia	41.028	113.106	259
+Jining	P'ing-ti-ch'uan-chen	CN	Inner Mongolia	41.028	113.106	259
+Daliang	P'an-shun	CN	Guangdong	22.841	113.250	210
+Peicheng	P'ei	CN	Jiangsu	34.736	116.925	195
+Peicheng	P'ei-ch'eng-chen	CN	Jiangsu	34.736	116.925	195
+Peicheng	P'ei-hsien	CN	Jiangsu	34.736	116.925	195
+Pilsen	P'lzen	CZ	Plzeň Region	49.747	13.378	188
+Ning’er	P'u-erh	CN	Yunnan	23.041	101.037	163
+Pengpu	P'eng-p'u-chen	CN	Shanghai	31.285	121.437	153
+Piedras Negras	P'edras-Negras	MX	Coahuila	28.700	-100.524	150
+Pyay	P'i	MM	Bago Region	18.820	95.216	135
+Shiqiao	P'an-yu-hsien	CN	Guangdong	22.946	113.358	135
+Puqi	P'u-ch'i	CN	Hubei	29.717	113.883	133
+Puqi	P'u-ch'i-hsien	CN	Hubei	29.717	113.883	133
+Pingxiang	P'ing-hsiang	CN	Guangxi	22.097	106.757	130
+Pingxiang	P'ing-hsiang-hsien	CN	Guangxi	22.097	106.757	130
+Pingxiang	P'ing-hsiang-shih	CN	Guangxi	22.097	106.757	130
+Hanjia	P'eng-shui-hsien	CN	Chongqing	29.295	108.161	108
+Puyang Chengguanzhen	P'u-yang-hsien	CN	Henan	35.706	115.028	105
+Pulandian	P'u-lan-tien	CN	Liaoning	39.395	121.967	104
+Pulandian	P'u-lan-tien-chen	CN	Liaoning	39.395	121.967	104
+Piacenza	P'jachehnca	IT	Emilia-Romagna	45.052	9.693	104
+Piacenza	P'jachenca	IT	Emilia-Romagna	45.052	9.693	104
+P’yŏngsŏng		KP	South Pyongan	39.246	125.872	100
+Pyinmana	P'inmana	MM	Nay Pyi Taw	19.738	96.207	97
+Pyinmana	p yi nma na	MM	Nay Pyi Taw	19.738	96.207	97
+Shenjiamen	P'u-t'o	CN	Zhejiang	29.958	122.298	95
+Boli	P'o-li	CN	Heilongjiang	45.753	130.585	95
+Boli	P'o-li-chen	CN	Heilongjiang	45.753	130.585	95
+Boli	P'o-li-hsien	CN	Heilongjiang	45.753	130.585	95
+Kwail-ŭp	P'ungch'on	KP	South Hwanghae	38.446	125.019	90
+Kwail-ŭp	P'ungsan	KP	South Hwanghae	38.446	125.019	90
+Puli	P'u-li	TW	Taiwan	23.966	120.970	86
+Puli	P'u-li-chieh	TW	Taiwan	23.966	120.970	86
+Dengzhou	P'eng-lai-hsien	CN	Shandong	37.808	120.759	85
+Liaolan	P'ing-nan	CN	Shandong	36.674	119.875	84
+Panshi	P'an-shih	CN	Jilin	42.937	126.057	80
+Panshi	P'an-shih-chen	CN	Jilin	42.937	126.057	80
+Panshi	P'an-shih-hsien	CN	Jilin	42.937	126.057	80
+Piotrków Trybunalski	P'oturkov Tribunalski	PL	Łódź Voivodeship	51.405	19.703	80
+Pongch’ŏn-ŭp	P'yongch'on	KP	South Hwanghae	38.124	126.205	80
+Pongch’ŏn-ŭp	P'yongch'on-up	KP	South Hwanghae	38.124	126.205	80
+Pingyi	P'ing-i	CN	Shandong	35.501	117.631	78
+Pingyi	P'ing-i-chen	CN	Shandong	35.501	117.631	78
+Pingyi	P'ing-i-chi	CN	Shandong	35.501	117.631	78
+Poyang	P'o-yang-chen	CN	Jiangxi	28.992	116.668	71
+Poyang	P'o-yang-hsien	CN	Jiangxi	28.992	116.668	71
+Poyang	P'o-yang-hsien-ch'eng	CN	Jiangxi	28.992	116.668	71
+Pan’an	P'an-an-chen	CN	Gansu	34.755	105.112	70
+Pengcheng	P'eng-ch'eng-chen	CN	Hebei	36.431	114.170	68
+Pingzhuang	P'ing-chuang	CN	Inner Mongolia	42.037	119.289	67
+Kunyang	P'ing-yang-hsien	CN	Zhejiang	27.666	120.566	65
+Kunyang	P'ing-yang-hsien-ch'eng	CN	Zhejiang	27.666	120.566	65
+Picheng	P'ei	CN	Jiangsu	34.467	117.967	65
+Picheng	P'ei-hsien	CN	Jiangsu	34.467	117.967	65
+Picheng	P'ei-hsien-ch'eng	CN	Jiangsu	34.467	117.967	65
+Yongning	P'u-ching	CN	Guangxi	22.761	108.484	62
+Yongning	P'u-ching-chen	CN	Guangxi	22.761	108.484	62
+Yongning	P'u-ching-hsu	CN	Guangxi	22.761	108.484	62
+Yongning	P'u-maio	CN	Guangxi	22.761	108.484	62
+Yongning	P'u-miao-chen	CN	Guangxi	22.761	108.484	62
+Yongning	P'u-miao-hsu	CN	Guangxi	22.761	108.484	62
+Tianpeng	P'eng	CN	Sichuan	30.987	103.939	61
+Tianpeng	P'eng-hsien	CN	Sichuan	30.987	103.939	61
+Pucheng	P'u-ch'eng-hsien	CN	Fujian	27.923	118.533	60
+Pianura	P'janura	IT	Campania	40.859	14.173	58
+Pingjin	P'ing-chin-p'u	CN	Chongqing	30.612	107.545	55
+Puji	P'u-chi	CN	Shandong	36.132	119.721	53
+Ānwén	P'an-an	CN	Zhejiang	29.060	120.438	52
+Panlong	P'an-lung-chen	CN	Chongqing	29.500	105.371	51
+P. J. Cholapuram		IN	Tamil Nadu	10.906	78.279	7
+P'yatypill'ya		UA	Donetsk	48.016	38.100	3
+P’irveli Ot’obaia		GE	Abkhazia	42.486	41.623	3
+P’rimorsk’oe		GE	Abkhazia	43.092	40.697	3
+P’at’ara Lilo		GE	Tbilisi	41.745	44.907	1
+P’ungin		KP	North Hamgyong	42.931	130.050	0

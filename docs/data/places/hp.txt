@@ -1,0 +1,17 @@
+Pyongyang	Hpyeng-yang	KP	Pyongyang	39.034	125.754	3222
+Haifa	hph	IL	Haifa	32.813	34.999	285
+Fredericton	hpireteriktan	CA	New Brunswick	45.945	-66.666	63
+Hpākān		MM	Kachin State	25.614	96.315	60
+Hpākān	Hpakant	MM	Kachin State	25.614	96.315	60
+Hpākān	hparrkan	MM	Kachin State	25.614	96.315	60
+Hpa-An		MM	Kayin State	16.890	97.635	50
+Hpa-An	hpa-ana	MM	Kayin State	16.890	97.635	50
+Hpaung Gyi East		MM	Yangon	17.335	96.175	13
+Hpaung Gyi West		MM	Yangon	17.328	96.173	7
+Hpa Yar Gyi		MM	Yangon	16.656	96.019	6
+Hpa Yar Gyi Su		MM	Yangon	16.740	96.059	6
+Hpe Kha Me		MM	Yangon	17.076	96.390	2
+Hpoe Nat Pay		MM	Yangon	17.062	95.835	1
+Hpa Yar Ngoke To North		MM	Yangon	16.717	96.029	1
+Hpaung Saing		MM	Sagaing Region	26.052	95.787	1
+Hpa Yar Ngoke To South		MM	Yangon	16.714	96.031	1

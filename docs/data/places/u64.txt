@@ -1,0 +1,13 @@
+Mogadishu	摩加迪休	SO	Banaadir	2.037	45.344	2587
+Mogadishu	摩加迪殊	SO	Banaadir	2.037	45.344	2587
+Mogadishu	摩加迪沙	SO	Banaadir	2.037	45.344	2587
+Mosul	摩苏尔	IQ	Nineveh	36.335	43.119	1683
+Mosul	摩蘇爾	IQ	Nineveh	36.335	43.119	1683
+Fushun	撫順	CN	Liaoning	41.887	123.944	1401
+Fushun	撫順市	CN	Liaoning	41.887	123.944	1401
+Fuzhou	撫州	CN	Jiangxi	27.960	116.333	1090
+Fuzhou	撫州市	CN	Jiangxi	27.960	116.333	1090
+Samarkand	撒馬爾罕	UZ	Samarqand Region	39.655	66.964	595
+Samarkand	撒马尔罕	UZ	Samarqand Region	39.655	66.964	595
+Murmansk	摩爾曼斯克	RU	Murmansk	68.968	33.099	295
+Settsu	摂津	JP	Osaka	34.778	135.595	87

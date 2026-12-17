@@ -1,0 +1,36 @@
+Zadar	zdar	HR	Zadar	44.116	15.225	67
+Zduńska Wola		PL	Łódź Voivodeship	51.599	18.940	45
+Zdolbuniv		UA	Rivne Oblast	50.522	26.248	25
+Žďár nad Sázavou		CZ	Vysocina	49.563	15.939	20
+Zdzieszowice		PL	Opole Voivodeship	50.425	18.123	13
+Zdvinsk		RU	Novosibirsk Oblast	54.705	78.670	6
+Zdovbytsia		UA	Rivne Oblast	50.499	26.247	5
+Zduny		PL	Greater Poland	51.646	17.377	4
+Zdiby		CZ	Central Bohemia	50.168	14.451	4
+Zdice		CZ	Central Bohemia	49.912	13.977	4
+Ždírec nad Doubravou		CZ	Vysocina	49.697	15.813	3
+Ždánice		CZ	South Moravian	49.067	17.028	3
+Zdounky		CZ	Zlín	49.228	17.319	2
+Zdíkov		CZ	South Bohemian Region	49.085	13.697	2
+Ždiar		SK	Prešov Region	49.271	20.262	1
+Zdorivka		UA	Kyiv Oblast	50.199	30.253	1
+Ždralovi		HR	Bjelovar-Bilogora	45.884	16.883	1
+Zdrapți		RO	Hunedoara County	46.156	22.870	1
+Žďár		CZ	Central Bohemia	50.544	15.080	1
+Zdenci Brdovečki		HR	Zagreb County	45.867	15.750	1
+Zdziechowice Drugie		PL	Subcarpathia	50.785	22.110	1
+Žďárná		CZ	South Moravian	49.469	16.759	1
+Zdziechowice		PL	Opole Voivodeship	51.096	18.390	1
+Zdziechowice Pierwsze		PL	Subcarpathia	50.793	22.106	1
+Zdenci		HR	Virovitica-Podravina	45.589	17.950	1
+Zdravnitsa		RU	Moscow Oblast	55.960	37.733	1
+Zduny		PL	Łódź Voivodeship	52.156	19.816	1
+Zdechovice		CZ	Pardubice Region	49.910	15.687	1
+Zdechovice		CZ	Pardubice Region	50.013	15.469	1
+Žďár nad Metují		CZ	Hradec Králové Region	50.540	16.214	1
+Zduny		PL	Pomerania	54.012	18.626	1
+Žďárky		CZ	Hradec Králové Region	50.468	16.227	1
+Zděchov		CZ	Zlín	49.261	18.078	1
+Zdów		PL	Silesia	50.604	19.528	1
+Zdislavice		CZ	Central Bohemia	49.686	14.974	1
+Zdemyslice		CZ	Plzeň Region	49.607	13.520	1

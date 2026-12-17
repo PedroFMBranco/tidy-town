@@ -1,0 +1,103 @@
+Dhaka	達卡	BD	Dhaka Division	23.710	90.407	10356
+Zhengzhou	郑州	CN	Henan	34.758	113.649	6651
+Zhengzhou	郑州市	CN	Henan	34.758	113.649	6651
+Dakar	達喀爾	SN	Dakar	14.694	-17.444	2647
+Nagpur	那格浦尔	IN	Maharashtra	21.146	79.085	2406
+Zunyi	遵义	CN	Guizhou	27.687	106.907	2038
+Zunyi	遵义市	CN	Guizhou	27.687	106.907	2038
+Zunyi	遵義	CN	Guizhou	27.687	106.907	2038
+Zunyi	遵義市	CN	Guizhou	27.687	106.907	2038
+Lianyungang	連雲港	CN	Jiangsu	34.598	119.216	2001
+Dazhou	達州	CN	Sichuan	31.211	107.463	1589
+Dazhou	達州市	CN	Sichuan	31.211	107.463	1589
+Handan	邯郸	CN	Hebei	36.610	114.488	1358
+Handan	邯郸市	CN	Hebei	36.610	114.488	1358
+Handan	邯鄲	CN	Hebei	36.610	114.488	1358
+Handan	邯鄲市	CN	Hebei	36.610	114.488	1358
+Dallas	達拉斯	US	Texas	32.783	-96.807	1326
+Zoucheng	邹城市	CN	Shandong	35.401	116.966	1117
+Maiduguri	邁杜古里	NG	Borno State	11.847	13.157	1110
+Dublin	都柏林	IE	Leinster	53.333	-6.249	1024
+Naples	那不勒斯	IT	Campania	40.852	14.268	909
+Turin	都灵	IT	Piedmont	45.070	7.687	847
+Chenzhou	郴州	CN	Hunan	25.800	113.033	823
+Xingtai	邢台	CN	Hebei	37.062	114.493	799
+Xingtai	邢台市	CN	Hebei	37.062	114.493	799
+Shaoyang	邵阳市	CN	Hunan	27.238	111.462	753
+Shaoyang	邵陽	CN	Hunan	27.238	111.462	753
+Shaoyang	邵陽市	CN	Hunan	27.238	111.462	753
+Liaoyang	遼陽	CN	Liaoning	41.272	123.173	688
+Liaoyang	遼陽市	CN	Liaoning	41.272	123.173	688
+Yuncheng	運城	CN	Shanxi	35.023	110.993	680
+Yuncheng	運城市	CN	Shanxi	35.023	110.993	680
+Suining	遂宁	CN	Sichuan	30.508	105.573	657
+Suining	遂宁市	CN	Sichuan	30.508	105.573	657
+Suining	遂寧	CN	Sichuan	30.508	105.573	657
+Suining	遂寧市	CN	Sichuan	30.508	105.573	657
+Tonghua	通化	CN	Jilin	41.720	125.926	510
+Tonghua	通化市	CN	Jilin	41.720	125.926	510
+Miami	邁亞美	US	Florida	25.774	-80.194	487
+Miami	邁阿密	US	Florida	25.774	-80.194	487
+Longshan	遼源	CN	Jilin	42.885	125.137	465
+Longshan	遼源市	CN	Jilin	42.885	125.137	465
+Daloa	達洛亞	CI	Sassandra-Marahoue	6.877	-6.450	422
+Dihok	達霍克	IQ	Duhok	36.866	42.988	341
+Kōriyama	郡山	JP	Fukushima	37.400	140.383	328
+Kōriyama	郡山市	JP	Fukushima	37.400	140.383	328
+Naha	那覇	JP	Okinawa	26.213	127.679	318
+Naha	那覇市	JP	Okinawa	26.213	127.679	318
+Naha	那霸市	JP	Okinawa	26.213	127.679	318
+Darbhanga	達爾邦格阿	IN	Bihar	26.152	85.897	296
+Dengzhou	邓州	CN	Henan	32.683	112.089	285
+Tongliao	通辽	CN	Inner Mongolia	43.612	122.265	261
+Tongliao	通辽市	CN	Inner Mongolia	43.612	122.265	261
+Tongliao	通遼	CN	Inner Mongolia	43.612	122.265	261
+Tongliao	通遼市	CN	Inner Mongolia	43.612	122.265	261
+Nada	那大	CN	Hainan	19.521	109.579	257
+Nada	那大镇	CN	Hainan	19.521	109.579	257
+Tallahassee	達拉哈西	US	Florida	30.438	-84.281	202
+Dudley	達德利	GB	England	52.500	-2.083	199
+Duyun	都勻	CN	Guizhou	26.267	107.517	199
+Duyun	都匀	CN	Guizhou	26.267	107.517	199
+Duyun	都匀市	CN	Guizhou	26.267	107.517	199
+Durrës	都拉斯	AL	Durrës County	41.324	19.455	196
+Daule	道莱	EC	Guayas	-1.860	-79.977	174
+Tunja	通哈	CO	Boyacá	5.545	-73.358	173
+Tonk	通克	IN	Rajasthan	26.166	75.788	165
+Tongzhou	通州	CN	Beijing	39.904	116.662	163
+Miyakonojō	都城	JP	Miyazaki	31.733	131.067	161
+Miyakonojō	都城市	JP	Miyazaki	31.733	131.067	161
+Dundee	邓迪	GB	Scotland	56.469	-2.975	148
+Bondoukou	邦杜庫	CI	Zanzan District	8.040	-2.800	142
+Banfora	邦福拉	BF	Cascades Region	10.641	-4.753	117
+Nasushiobara	那須塩原	JP	Tochigi	36.977	140.066	116
+Nasushiobara	那須塩原市	JP	Tochigi	36.977	140.066	116
+Nasushiobara	那須鹽原市	JP	Tochigi	36.977	140.066	116
+Shaowu	邵武	CN	Fujian	27.341	117.483	113
+Bangaon	邦格阿奥恩	IN	West Bengal	23.046	88.831	112
+Namur	那慕爾	BE	Wallonia	50.467	4.867	111
+Dagenham	達根林	GB	England	51.550	0.167	108
+Davenport	達文波特	US	Iowa	41.524	-90.578	103
+Nakhon Si Thammarat	那空是贪玛叻	TH	Nakhon Si Thammarat	8.433	99.967	102
+Dartmouth	達特茅斯	CA	Nova Scotia	44.671	-63.577	101
+Tumbes	通贝斯	PE	Tumbes	-3.556	-80.443	97
+Jinsha	通州	CN	Jiangsu	32.090	121.074	96
+Jinsha	通州市	CN	Jiangsu	32.090	121.074	96
+Ducheng	都城	CN	Guangdong	23.242	111.528	96
+Ducheng	都城镇	CN	Guangdong	23.242	111.528	96
+Mainpuri	邁恩普里	IN	Uttar Pradesh	27.229	79.029	95
+Darlington	達靈頓	GB	England	54.524	-1.550	92
+Dapitan	達必丹	PH	Zamboanga Peninsula	8.656	123.423	88
+Dausa	道萨	IN	Rajasthan	26.890	76.336	86
+Dausa	道薩	IN	Rajasthan	26.890	76.336	86
+Medininagar	達通嘎尼	IN	Jharkhand	24.040	84.066	78
+Dancheng	郸城	CN	Henan	33.644	115.182	65
+Tongaat	通加特	ZA	KwaZulu-Natal	-29.574	31.116	65
+Dengbu	邓埠	CN	Jiangxi	28.208	116.817	64
+Yongning	邕宁	CN	Guangxi	22.761	108.484	62
+Zushi	逗子	JP	Kanagawa	35.295	139.578	60
+Dublin	都伯林	US	California	37.702	-121.936	58
+Daokou	道口	CN	Henan	35.569	114.516	57
+Maisons-Alfort	邁松阿爾福	FR	Île-de-France	48.812	2.439	54
+Naka	那珂市	JP	Ibaraki	36.050	140.167	53
+Dartford	達特福德	GB	England	51.447	0.214	51

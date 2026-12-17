@@ -1,0 +1,259 @@
+Shanghai	ཧང་ཧའ་གང་ཁར།	CN	Shanghai	31.222	121.458	24874
+Chongqing	ཁྲུང་ཆིན་གྲོང་ཁྱེར།	CN	Chongqing	29.560	106.558	22000
+Beijing	པེ་ཅིང་གྲོང་ཁྱེར།	CN	Beijing	39.907	116.397	18961
+Guangzhou	ཀོང་ཀྲོའུ་གྲོང་ཁྱེར།	CN	Guangdong	23.117	113.250	18677
+Kinshasa	ཀིན་ཤ་ས།	CD	Kinshasa	-4.328	15.314	16000
+Tianjin	ཐན་ཅིན ་གྲོང་ཁྱེར།	CN	Tianjin	39.142	117.177	13866
+Wuhan	ཝུའུ་ཧན་གྲོང་ཁྱེར།	CN	Hubei	30.583	114.267	13739
+Mumbai	འབོམ་སྦེ	IN	Maharashtra	19.073	72.883	12692
+Hangzhou	ཧང་ཀྲོའུ།	CN	Zhejiang	30.294	120.161	11936
+Karachi	ཀ་ར་ཆི	PK	Sindh	24.861	67.010	11624
+Moscow	མོ་སི་ཁོ།	RU	Moscow	55.752	37.618	10381
+Dhaka	དྷ་ཁ།	BD	Dhaka Division	23.710	90.407	10356
+Seoul	སེ་ཨུལ།	KR	Seoul	37.566	126.978	10349
+Cairo	ཁ་ཡི་རོ	EG	Cairo	30.063	31.250	9607
+London	ལོན་ཊོན།	GB	England	51.509	-0.126	8962
+Jakarta	ཊ་ཁར་ཏ།	ID	Jakarta	-6.215	106.845	8540
+Jinan	ཅི་ནན།	CN	Shandong	36.668	116.997	8353
+Hanoi	ཧེ་ནོ།	VN	Hanoi	21.024	105.841	8054
+Taipei	ཐའེ་པེ	TW	Taiwan	25.053	121.526	7872
+Lima	ལི་མ།	PE	Lima Province	-12.043	-77.028	7737
+Bogotá	པོ་གོ་ཏ	CO	Bogota D.C.	4.610	-74.082	7674
+Hong Kong	ཧང་ཀང་།	HK		22.278	114.175	7396
+Baghdad	པ་ག་ཏ	IQ	Baghdad	33.341	44.401	7216
+Tehran	ཏེ་ཧི་རན​།	IR	Tehran	35.694	51.422	7153
+Rio de Janeiro	རིའོ་ཌེ་ཇ་ནེའུ་རའོ།	BR	Rio de Janeiro	-22.906	-43.182	6748
+Nanning	ནན་ཉིང་གྲོང་ཁྱེར།	CN	Guangxi	22.817	108.317	5977
+Sydney	སིད་ནེ།	AU	New South Wales	-33.868	151.207	5639
+Melbourne	མེར་བུན	AU	Victoria	-37.814	144.963	5436
+Dar es Salaam	ཏ་རེ་སི་ས་ལམ།	TZ	Dar es Salaam Region	-6.823	39.270	5384
+Alexandria	ཡ་ལི་ཧྲན་ད	EG	Alexandria	31.202	29.916	5264
+Bangkok	པན་ཀོག	TH	Bangkok	13.754	100.501	5104
+Kolkata	ཀ་ལི་ཀུ་ཏ	IN	West Bengal	22.563	88.363	4631
+Yangzhou	ཡྰང་ཀྲོའུ།	CN	Jiangsu	32.397	119.436	4560
+Yangon	ཡང་ཀོང་།	MM	Yangon	16.805	96.156	4478
+Kabul	ཁ་པལ།	AF	Kabul	34.528	69.172	4435
+Nairobi	ནའི་རོ་བི།	KE	Nairobi County	-1.283	36.817	4397
+Wuxi	ཝུའུ་ཞི།	CN	Jiangsu	31.569	120.289	4397
+Lanzhou	ལན་ཀྲོའུ།	CN	Gansu	36.057	103.840	4359
+Riyadh	རིས་ཡག	SA	Riyadh Region	24.688	46.722	4206
+Ürümqi	ཨུ་རུམ་ཆི་གྲོང་ཁྱེར།	CN	Xinjiang	43.801	87.600	4054
+Ankara	ཨན་ཁ་ར།	TR	Ankara	39.920	32.854	3517
+Hohhot	མཁར་སྔོན་གྲོང་ཁྱེར།	CN	Inner Mongolia	40.811	111.652	3446
+Madrid	མ་ད་རིད།	ES	Madrid	40.416	-3.703	3256
+Pyongyang	ཕོང་ཡང་།	KP	Pyongyang	39.034	125.754	3222
+Haikou	ཧའེ་ཁོའུ་གྲོང་ཁྱེར།	CN	Hainan	20.034	110.347	3002
+Caracas	ཁ་ར་ཁ་སི	VE	Distrito Federal	10.488	-66.879	3000
+Kyiv	ཀིབ།	UA	Kyiv City	50.455	30.524	2952
+Buenos Aires	པུ་ཨེ་ནོ་སི་ཨས་རི་སི།	AR	Buenos Aires F.D.	-34.613	-58.377	2891
+Yinchuan	ཡིན་ཁྲོའོན་གྲོང་ཁྱེར།	CN	Ningxia	38.468	106.273	2859
+Quito	ཁེ་ཐོ།	EC	Pichincha	-0.230	-78.525	2782
+Luanda	ལའུན་ཌ།	AO	Luanda	-8.837	13.234	2776
+Abuja	ཨ་པུ་ཅ།	NG	FCT	9.058	7.495	2690
+Dakar	ཌ་ཀར།	SN	Dakar	14.694	-17.444	2647
+Mogadishu	མོ་ག་དི་ཤུ།	SO	Banaadir	2.037	45.344	2587
+Xining	ཟི་ལིང་།	CN	Qinghai	36.626	101.757	2468
+Ouagadougou	ཨོ་འ་ག་དོའུ་གོའུ།	BF	Centre	12.366	-1.534	2415
+Algiers	ཨཱལ་ཇི་ཡར་སི།	DZ	Algiers	36.732	3.087	2364
+Baku	པཱ་ཁི།	AZ	Baki	40.378	49.892	2351
+Lusaka	ལུ་ས་ཀ།	ZM	Lusaka Province	-15.407	28.287	2212
+Brasília	པུ་རུ་ཟི་ལི་ཡ།	BR	Federal District	-15.780	-47.930	2208
+Lomé	ལཱོ་མེ།	TG	Maritime	6.129	1.222	2188
+Havana	ཧ་ཝན	CU	Havana	23.133	-82.383	2164
+Paris	ཕ་རི།	FR	Île-de-France	48.853	2.349	2139
+Pretoria	ཕི་རི་ཐོ་རི་ཡ།	ZA	Gauteng	-25.745	28.188	2113
+Tashkent	ཐ་ཧྲི་ཀན།	UZ	Tashkent	41.265	69.216	1978
+Almaty	ཨཱལ་མ་ཊི།	KZ	Almaty	43.252	76.912	1977
+Khartoum	ཁར་ཏུམ	SD	Khartoum	15.552	32.532	1975
+Accra	ཨ་ཁ་ར།	GH	Greater Accra	5.556	-0.197	1963
+Beirut	པ་ར་ཐ།	LB	Beirut	33.893	35.502	1916
+Bucharest	པུ་ཁ་རེ་སིད	RO	Bucharest	44.432	26.106	1877
+Abu Dhabi	ཨ་པོའུ་དྷ་པེ།	AE	Abu Dhabi	24.451	54.397	1807
+Minsk	མིན་སིཀ།	BY	Minsk City	53.900	27.567	1742
+Budapest	བུ་ད་ཕེ་སིད།	HU	Budapest	47.498	19.040	1741
+Vienna	ཝ་ཨ་ན།	AT	Vienna	48.208	16.372	1691
+Barcelona	བྷར་སེ་ལོ་ནཱ།	ES	Catalonia	41.389	2.159	1686
+Kampala	ཀམ་པ་ལ།	UG	Central Region	0.316	32.582	1681
+Rabat	ར་བ་ཐ།	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Manila	མ་ནི་ལ།	PH	National Capital Region	14.604	120.982	1600
+Makkah	མ་ཁ།	SA	Mecca Region	21.427	39.826	1579
+Phnom Penh	ཕོམ་ཕེན།	KH	Phnom Penh	11.562	104.916	1574
+Damascus	དྷ་མ་སི་ཁོ་སི།	SY	Damascus Governorate	33.510	36.291	1569
+Harare	ཧ་ར་རི།	ZW	Harare	-17.828	31.053	1543
+Monrovia	མོང་རོ་ཝི་ཡ།	LR	Montserrado County	6.301	-10.797	1543
+Stockholm	སི་ཏོག་ཧོ་ལིམ།	SE	Stockholm	59.329	18.069	1515
+Asunción	ཨ་སུན་སི་འན།	PY	Asuncion	-25.286	-57.647	1482
+Kyoto	ཁེཡོ་ཐྲོ།	JP	Kyoto	35.021	135.754	1464
+Kuala Lumpur	ཁལ་ལུང་ཕུ།	MY	Kuala Lumpur	3.141	101.687	1454
+Kathmandu	ཀ་ཏ་མན་ཏ།	NP	Bagmati Province	27.702	85.321	1442
+Tabriz	ཊ་བི་རི་ཛ།	IR	East Azerbaijan	38.080	46.292	1425
+Luoyang	ལུའོ་དབྱང་།	CN	Henan	34.673	112.437	1391
+Antananarivo	ཨེན་ཊ་ན་ན་རི་བོ།	MG	Analamanga	-18.914	47.536	1350
+Tbilisi	ཁྲེ་བྷི་ལི་སི།	GE	Tbilisi	41.691	44.834	1331
+Niamey	ནི་ཡ་མེ།	NE	Niamey	13.514	2.110	1324
+Tripoli	ཐི་རི་ཕོ་ལི	LY	Tripoli	32.887	13.187	1303
+Yaoundé	ཡོན་དྷི།	CM	Centre	3.867	11.517	1299
+Amman	ཨམ་མན།	JO	Amman	31.955	35.945	1276
+Montevideo	མཱོན་ཊི་ཝི་ཌོ།	UY	Montevideo Department	-34.903	-56.188	1271
+Maputo	མ་པུ་ཊོ།	MZ	Maputo City	-25.966	32.583	1255
+Port-au-Prince	པོ་རོ་ཊི་ཨའུ་པི་རིན་སི།	HT	Ouest	18.543	-72.339	1235
+Nouakchott	ནའུ་ཀ་ཅོ་ཊི།	MR		18.086	-15.979	1185
+Prague	པུ་ལ་ཁེ	CZ	Prague	50.088	14.421	1166
+Jiujiang	ཅིའུ་ཅང་།	CN	Jiangxi	29.705	116.002	1164
+Copenhagen	ཀའོ་པེན་ཧ་ཀེན	DK	Capital Region	55.676	12.566	1154
+Sofia	སོ་ཧྥི་ཡ།	BG	Sofia-Capital	42.698	23.324	1153
+Yerevan	ཡེ་རེ་ཝན།	AM	Yerevan	40.178	44.513	1145
+Monterrey	མཱོན་ཊི་རེ།	MX	Nuevo León	25.684	-100.317	1136
+Kigali	ཀི་ག་ལི།	RW	Kigali	-1.950	30.059	1133
+Zhuzhou	ཞུས་ཀྲོའུ།	CN	Hunan	27.833	113.150	1130
+Ufa		RU	Bashkortostan Republic	54.743	55.968	1121
+Ufa	Uffa	RU	Bashkortostan Republic	54.743	55.968	1121
+Ufa	Ufа	RU	Bashkortostan Republic	54.743	55.968	1121
+Lilongwe	ལི་ལོང་ཀུའེ།	MW	Central Region	-13.967	33.787	1116
+Oslo	ཨོ་སི་ལོ།	NO	Oslo	59.913	10.746	1083
+Sanya	སན་ཡ་གྲོང་ཁྱེར།	CN	Hainan	18.254	109.509	1031
+Ashgabat	ཨ་ཧྲི་ཁ་པད།	TM	Ashgabat	37.950	58.383	1030
+Dublin	དུབ་ལིན།	IE	Leinster	53.333	-6.249	1024
+Ottawa	ཨོ་ཏ་ཝ།	CA	Ontario	45.411	-75.698	1017
+Edmonton	ཨེ་ཏི་མོན་ཐོན།	CA	Alberta	53.550	-113.469	1011
+Managua	མ་ན་གུ་འ།	NI	Managua Department	12.133	-86.250	973
+Bishkek	པི་སི་ཁེག	KG	Bishkek	42.870	74.590	900
+Lhasa	ལ་ས།	CN	Tibet	29.650	91.100	868
+Tegucigalpa	ཐེ་གུ་སི་གེ་པ།	HN	Francisco Morazán Department	14.082	-87.207	851
+Turin	ཊུ་རིན།	IT	Piedmont	45.070	7.687	847
+Libreville	ལིབ་རེ་ཝིལ།	GA	Estuaire	0.392	9.454	846
+Ulan Bator	ཝུ་ལན་བ་ཐུར	MN	Ulaanbaatar	47.908	106.883	845
+Cochabamba	ཀོ་ཅ་བང་ལྦ་	BO	Cochabamba	-17.382	-66.160	841
+Ahvaz	ཨཱ་ཝཛ།	IR	Khuzestan	31.319	48.684	841
+Vientiane	ཝིན་ཆིའང་	LA	Vientiane Prefecture	17.967	102.600	841
+San Francisco	སན་ཧྥུ་རན་སིས་ཁོ	US	California	37.775	-122.419	828
+Freetown	ཕིརི་ཊའུན།	SL	Western Area	8.487	-13.236	803
+Muscat	མི་སི་ཁ་ཁྲི།	OM	Muscat	23.584	58.408	797
+Bujumbura	བུ་ཇུམ་བུ་ར།	BI	Bujumbura Mairie	-3.382	29.361	769
+Riga	རི་ག	LV	Riga	56.946	24.106	743
+Amsterdam	ཨེམ་སི་ཊར་ཌམ།	NL	North Holland	52.374	4.890	742
+Sarajevo	ས་ར་ཇི་བོ།	BA	Federation of B&H	43.849	18.356	697
+Tunis	ཊུ་ནིསི།	TN	Tunis Governorate	36.819	10.166	693
+Zagreb	ཛག་རེབ།	HR	Zagreb	45.814	15.978	664
+Vancouver	ཝན་ཁུ་ཝེར།	CA	British Columbia	49.250	-123.119	662
+Helsinki	ཧེལ་སིན་ཀི།	FI	Uusimaa	60.170	24.935	659
+Boston	བོ་སེ་ཊོན།	US	Massachusetts	42.358	-71.060	654
+Colombo	ཁོ་ལུམ་པོ།	LK	Western Province	6.935	79.849	648
+Djibouti	ཇི་བའོ་ཊི།	DJ	Djibouti	11.589	43.145	627
+Islamabad	ཨི་སི་ལམ་བོ།	PK	Islamabad	33.721	73.043	602
+Baltimore	བྷལ་ཏྲི་མོར།	US	Maryland	39.290	-76.612	586
+Asmara	ཨཱ་སི་མི་ར།	ER	Maekel	15.338	38.932	564
+Pristina	པི་རི་སི་ཊི་ན།	XK	Pristina	42.673	21.167	550
+Vilnius	ལྦེ་ནི་སུ་ནི།	LT	Vilnius	54.689	25.280	542
+Poznań	ཕྰོ་ཟོ་ནན།	PL	Greater Poland	52.407	16.930	536
+San Salvador	སན་སལ་ཝ་ཌོར།	SV	San Salvador Department	13.689	-89.187	526
+Lyon	ལི་ཡོང་།	FR	Auvergne-Rhône-Alpes	45.749	4.848	521
+Lisbon	ལ་ས་བན།	PT	Lisbon	38.725	-9.150	518
+Toulouse	ཊོའུ་ལོའུ་སེ།	FR	Occitanie	43.604	1.444	512
+Atlanta	ཨ་ཊི་ལཱན་ཊཱ།	US	Georgia	33.749	-84.388	511
+Skopje	སི་ཀོཔ་ཇི།	MK	Grad Skopje	41.996	21.431	475
+Hsinchu	ཞིག་ཀྲུའུ།	TW	Taiwan	24.804	120.969	454
+Bissau	བི་སའོ།	GW	Bissau	11.864	-15.598	440
+Bratislava	བ་ར་ཏིསི་ལ་བ།	SK	Bratislava Region	48.148	17.107	424
+Tirana	ཐིས་རན།	AL	Tirana	41.327	19.819	418
+Antofagasta	ཨན་ཏོ་ཕ་ག་སི་ཏ	CL	Antofagasta	-23.651	-70.398	401
+Tallinn	ཏཱལ་་ལིན།	EE	Harjumaa	59.437	24.754	394
+Windhoek	ཝིན་ཌི་ཧོཡིཀ།	NA	Khomas Region	-22.559	17.083	386
+Wellington	ཝེ་ལིང་ཐོན།	NZ	Wellington Region	-41.287	174.776	382
+Canberra	ཁན་པེ་ར།	AU	Australian Capital Territory	-35.283	149.128	368
+Florence	ཧྥུ་ལོ་རོན་ཟིའུ་ཡ།	IT	Tuscany	43.779	11.246	367
+Maseru	མ་སི་རུ།	LS	Maseru District	-29.317	27.483	360
+Honolulu	ཧོ་ནོ་ལུ་ལུ།	US	Hawaii	21.307	-157.858	351
+Doha	དྷོ་ཧ།	QA	Baladiyat ad Dawhah	25.285	51.531	345
+San José	སན་ཇོ་སེ།	CR	San José	9.934	-84.085	335
+Bonn	བྷོ་ཨིན།	DE	North Rhine-Westphalia	50.734	7.095	331
+New Delhi	ནེའུ་དིལ་ལིའི	IN	Delhi	28.621	77.215	318
+Zaxo	ཟ་ཁ།	IQ	Duhok	37.149	42.686	297
+Port Moresby	པོ་རོ་ཊི་མོ་རེ་སི་བི།	PG	National Capital	-9.477	147.151	284
+Valparaíso	བལྤ་རཨིསོ	CL	Valparaiso	-33.036	-71.630	282
+Yamoussoukro	ཡམ་སོ་ཁེ་རོ།	CI	Lacs District	6.821	-5.277	276
+Strasbourg	སི་ཐི་རཱ་སི་བུར།	FR	Grand Est	48.584	7.746	275
+Ljubljana	ལི་པོ་ཡ་ན།	SI	Ljubljana	46.051	14.505	272
+Porto-Novo	པོར་ཊོ་-ནོ་བོ།	BJ	Ouémé	6.496	2.604	264
+Oaxaca	གའཀགྲོང་།	MX	Oaxaca	17.060	-96.725	255
+Hobart	ཧོ་སྦར་ཐེ།	AU	Tasmania	-42.879	147.329	255
+Gaborone	ག་བོ་རོ་ནི།	BW	Gaborone	-24.655	25.909	246
+Georgetown	ཅོར་ཅི་ཐོན།	GY	Demerara-Mahaica	6.804	-58.155	235
+Nassau	ན་སའོ།	BS	New Providence	25.058	-77.343	228
+Sucre	སུ་ཁུ་རེ།	BO	Chuquisaca Department	-19.033	-65.263	225
+Paramaribo	པེ་ར་མེ་རི་བོ།	SR	Paramaribo District	5.866	-55.167	224
+Salt Lake City	ཚྭ་མཚོའི་གྲོང་ཁྱེར།	US	Utah	40.761	-111.891	216
+Nicosia	ནེ་ཁོ་ཤི་ཡ།	CY	Nicosia	35.173	33.354	200
+Nyingchi	ཉང་ཁ་ས།	CN	Tibet	29.649	94.355	200
+Birmingham	རྦིར་མིང་ཧམ།	US	Alabama	33.521	-86.802	196
+Hat Yai	ཧ་ཊི་ཡའི།	TH	Songkhla	7.008	100.477	192
+Dunhuang	ཏུན་ཧོང་གྲོང་ཁྱེར།	CN	Gansu	40.167	94.683	186
+Madanapalle	མ་ད་ནཱ་པལ་ལི།	IN	Andhra Pradesh	13.550	78.503	180
+Basel	པ་སེལ།	CH	Basel-City	47.558	7.573	178
+Dijon	དི་ཇཱོན།	FR	Bourgogne-Franche-Comté	47.313	5.014	160
+Lampang	ལམ་པང་།	TH	Lampang	18.292	99.493	156
+Malabo	མ་ལ་བོ།	GQ	Bioko Norte	3.756	8.782	156
+Port Louis	ལོ་ཡི་སི་གྲུ་ཁ།	MU	Port Louis	-20.162	57.499	155
+Dili	དྷི་ལི།	TL	Dili Municipality	-8.559	125.574	150
+Manama	མ་ན་མ།	BH	Manama	26.228	50.586	147
+Aix-en-Provence	ཨེག་སི་-ཨེན་-ཕོ་རོའོ་ཝང་སི།	FR	Provence-Alpes-Côte d'Azur	43.528	5.450	147
+Praia	ཕུ་ར་ཡ།	CV	Praia	14.932	-23.513	138
+Doilungdêqên	གདོང་དཀར	CN	Tibet	29.655	90.992	137
+Wuyishan	ཝུའུ་དབྱི་ཧྲན་གྲོང་ཁྱེར།	CN	Fujian	27.760	118.031	137
+Surat Thani	སུ་ར་ཊི་ཐ་ནི།	TH	Surat Thani	9.140	99.333	132
+Udon Thani	ཨུ་ཌོན་ཐ་ནི།	TH	Udon Thani	17.416	102.786	131
+Nakhon Ratchasima	ན་ཁཱོན་ར་ཊི་ཅ་སི་མ།	TH	Nakhon Ratchasima	14.971	102.102	126
+Metz	མེ་ཊི་ཛི།	FR	Grand Est	49.119	6.173	124
+Ubon Ratchathani	ཨུ་བཱོན་ར་ཊི་ཅ་ཐ་ནི།	TH	Ubon Ratchathani	15.238	104.849	123
+Bern	པེར་ནེ།	CH	Bern	46.948	7.447	122
+Reykjavík	རེཀ་ཇ་བིཀ།	IS	Capital Region	64.135	-21.895	119
+Laoag	ལའ་ཨག	PH	Ilocos	18.198	120.596	112
+Rayong	རེ་ཡོང་།	TH	Rayong	12.681	101.258	107
+Nakhon Si Thammarat	ན་ཁཱོན་སི་ཐམ་མ་ར་ཊི།	TH	Nakhon Si Thammarat	8.433	99.967	102
+Gangtok	སྒང་ཐོག	IN	Sikkim	27.326	88.612	100
+Kangding	དར་མད།	CN	Sichuan	30.002	101.957	100
+Chanthaburi	ཅཱན་ཐ་བུ་རི།	TH	Chanthaburi	12.610	102.104	100
+Thimphu	ཐིམ་ཕུ།	BT	Thimphu District	27.466	89.642	99
+Avignon	ཨ་ཝི་ཉོང་།	FR	Provence-Alpes-Côte d'Azur	43.948	4.809	90
+Qamdo	ཆབ་མད།	CN	Tibet	31.130	97.180	86
+Nakhon Sawan	ན་ཁཱོན་ས་ཝན།	TH	Nakhon Sawan	15.705	100.137	82
+Luzern	ལུ་ཛེར་ན།	CH	Lucerne	47.050	8.306	82
+Xigazê	གཞས་ཀ་ར་	CN	Tibet	29.250	88.883	80
+Phuket	པུ་ཁེཊ་གྲོང་ཁྱེར​།	TH	Phuket	7.891	98.398	79
+Chiang Rai	ཆེང་རཱེ།	TH	Chiang Rai	19.909	99.832	79
+Suva	སུ་ཝ།	FJ	Central	-18.137	178.425	77
+La Rochelle	ལ་རོ་ཅེ་ལེ།	FR	New Aquitaine	46.163	-1.152	77
+Luxembourg	ལུ་སེམ་བའུརག	LU	Luxembourg	49.610	6.133	77
+Mbabane	མ་པ་པན།	SZ	Hhohho Region	-26.317	31.133	76
+Moroni	མོ་རོ་ནི།	KM	Grande Comore	-11.702	43.255	75
+Larnaca	ལར་ན་ཀ།	CY	Larnaka	34.922	33.628	72
+Muncie	མཱུན་སི།	US	Indiana	40.193	-85.386	70
+Wufeng	Ufehn	TW	Taiwan	24.064	120.698	66
+Bandar Seri Begawan	སི་རི་པེ་ཀ་མཚོ་ཁུགས་གྲོང་ཁྱེར།	BN	Brunei-Muara District	4.890	114.940	64
+Kanchanaburi	ཀཱན་ཅ་ན་བུ་རི།	TH	Kanchanaburi	14.004	99.548	64
+Nong Khai	ནོང་ཁའི།	TH	Nong Khai	17.878	102.742	64
+Lugano	ལུ་ག་ནོ།	CH	Ticino	46.010	8.960	63
+Phitsanulok	ཕི་ཊི་ཙ་ནུ་ལོཀ།	TH	Phitsanulok	16.825	100.259	63
+Dêqên	བདེ་ཆེན	CN	Tibet	29.962	90.719	62
+Songkhla	སོང་ཁ་ལ།	TH	Songkhla	7.199	100.595	62
+Springfield	སི་པི་རིང་ཧྥིལ་ཌི།	US	Ohio	39.924	-83.809	60
+Chumphon	ཅུམ་ཕཱོན།	TH	Chumphon	10.496	99.180	56
+Ajaccio	ཨ་ཇཀ་སིའོ།	FR	Corsica	41.919	8.738	54
+São Tomé	སའོ་ཊོ་མེ།	ST	São Tomé Island	0.338	6.730	53
+Ayodhya	ཨ་ཡོ་དྷི་ཡ།	IN	Uttar Pradesh	26.799	82.205	53
+Albi	ཨཱལ་ཕི།	FR	Occitanie	43.930	2.148	52
+Tarbes	ཊར་བེ།	FR	Occitanie	43.234	0.071	52
+Uffenheim		DE	Bavaria	49.544	10.233	7
+Ufimskiy		RU	Sverdlovsk Oblast	56.708	58.052	3
+Uffing		DE	Bavaria	47.714	11.150	3
+Uffculme		GB	England	50.906	-3.327	2
+Ufer		AT	Upper Austria	48.248	14.500	2
+Ufacıklı		TR	Kahramanmaraş	37.411	37.330	1
+Uffholtz		FR	Grand Est	47.821	7.178	1
+Uffelte		NL	Drenthe	52.790	6.281	1
+Uftrungen		DE	Saxony-Anhalt	51.499	10.981	1
+Uffheim		FR	Grand Est	47.650	7.442	1
+Ufhusen		CH	Lucerne	47.117	7.896	1
+Uffington		GB	England	51.603	-1.560	1
+Uffikon		CH	Lucerne	47.211	8.018	1
+Ufford		GB	England	52.624	-0.384	0

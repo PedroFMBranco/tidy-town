@@ -1,0 +1,28 @@
+Tabriz	tbryz	IR	East Azerbaijan	38.080	46.292	1425
+Tbilisi		GE	Tbilisi	41.691	44.834	1331
+Tbilisi	Tbilisi osh	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	Tbilisis	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	Tbiliso	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	Tbilissi	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	Tbilisy	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	Tbiliszi	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	Tbilsi	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	Tblisi	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	tblys	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	tblysy	GE	Tbilisi	41.691	44.834	1331
+Tbilisi	tbylysy	GE	Tbilisi	41.691	44.834	1331
+Tabuk	tbwk	SA	Tabuk Region	28.400	36.572	667
+Tver	tbr	RU	Tver Oblast	56.858	35.901	420
+Kampung Kangkar Teberau	Tbrau	MY	Johor	1.532	103.755	412
+Batna	Tbatent	DZ	Batna	35.556	6.174	290
+Tébessa	tbsh  aljzayr	DZ	Tébessa	35.404	8.124	194
+Tébessa	tbst	DZ	Tébessa	35.404	8.124	194
+Tobruk	tbrq	LY	Al Butnan	32.090	23.954	141
+Tiberias	tbrya	IL	Northern District	32.794	35.532	52
+Tiberias	tbryh	IL	Northern District	32.794	35.532	52
+Tiberias	tbryt	IL	Northern District	32.794	35.532	52
+Teplice	tblytsh	CZ	Ústí nad Labem Region	50.640	13.825	51
+Tbilisskaya		RU	Krasnodar Krai	45.365	40.197	24
+Tbeng Meanchey		KH	Preah Vihear	13.807	104.980	24
+Tbilisi Quarter		UA	Kyiv Oblast	51.520	30.761	1
+Tbeti		GE	Shida Kartli	42.230	43.913	1

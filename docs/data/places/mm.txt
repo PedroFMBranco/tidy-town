@@ -1,0 +1,18 @@
+Mumbai	mmbay	IN	Maharashtra	19.073	72.883	12692
+Mumbai	mmbyy	IN	Maharashtra	19.073	72.883	12692
+Mombasa	mmbasa	KE	Mombasa County	-4.055	39.664	1208
+Memphis	mmfys	US	Tennessee	35.150	-90.049	633
+Memphis	mmfys  tnsy	US	Tennessee	35.150	-90.049	633
+Memphis	mmpys	US	Tennessee	35.150	-90.049	633
+Mmabatho		ZA	North West	-25.850	25.633	77
+Mmabatho	Mmabato	ZA	North West	-25.850	25.633	77
+Mampong	mmpwng	GH	Ashanti	7.063	-1.400	52
+Mmopone		BW	Kweneng	-24.567	25.874	25
+Mmadinare		BW	Central	-21.877	27.752	13
+Mmametlhake		ZA	Mpumalanga	-25.112	28.553	9
+Mmankgodi		BW	Kweneng	-24.726	25.650	7
+Mme-Bafumen		CM	North-West	6.333	10.233	6
+Mmathete		BW	Ngwaketsi	-25.322	25.269	5
+Mmathubudukwane		BW	Kgatleng	-24.600	26.433	2
+Mmokolodi		BW	Kweneng	-24.701	25.819	1
+Mmaaf		ID	East Nusa Tenggara	-9.677	124.700	0

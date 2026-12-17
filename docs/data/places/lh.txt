@@ -1,0 +1,45 @@
+Havana	LHabana	CU	Havana	23.133	-82.383	2164
+Havana	LHavana	CU	Havana	23.133	-82.383	2164
+Lhasa		CN	Tibet	29.650	91.100	868
+Lhasa	Lhasa Shi	CN	Tibet	29.650	91.100	868
+Lhasa	Lhasa-chhi	CN	Tibet	29.650	91.100	868
+Lhasa	Lhasa-su	CN	Tibet	29.650	91.100	868
+Lhasa	Lhassa	CN	Tibet	29.650	91.100	868
+Lhasa	Lhasza	CN	Tibet	29.650	91.100	868
+Lhasa	lhsh	CN	Tibet	29.650	91.100	868
+Lhoka		CN	Tibet	29.243	91.772	354
+La Romana	lh rwmnh	DO	La Romana	18.423	-68.966	208
+Lhokseumawe		ID	Aceh	5.180	97.151	201
+Lhokseumawe	Lho'seumawe	ID	Aceh	5.180	97.151	201
+Lhokseumawe	Lhoksumawe	ID	Aceh	5.180	97.151	201
+Le Havre	lh hbr	FR	Normandy	49.493	0.108	186
+La Rioja	lh rywhh	AR	La Rioja	-29.413	-66.856	179
+La Serena	lh srnh	CL	Coquimbo Region	-29.906	-71.250	155
+Lleida	Lheida	ES	Catalonia	41.617	0.622	141
+La Rochelle	lh rwsl	FR	New Aquitaine	46.163	-1.152	77
+La Carlota	lh qrlwth	PH	Western Visayas	10.424	122.921	68
+La Mesa	lh msh	US	California	32.768	-117.023	60
+La Roche-sur-Yon	lh rws-swr-ywn	FR	Pays de la Loire	46.670	-1.428	59
+Lehi	lhy  ywta	US	Utah	40.392	-111.851	58
+Lahbab	lhbab	AE	Dubai	25.038	55.591	53
+Lhünzhub		CN	Tibet	29.893	91.262	51
+Lhünzhub	Lhuenzhub	CN	Tibet	29.893	91.262	51
+Lherm		FR	Occitanie	43.430	1.222	3
+Lhenice		CZ	South Bohemian Region	48.995	14.150	2
+Lhenice		CZ	Ústí nad Labem Region	50.575	13.866	2
+Lhanbryde		GB	Scotland	57.635	-3.218	2
+Lhuentse		BT	Lhuntse	27.668	91.184	2
+Lhomme		FR	Pays de la Loire	47.744	0.559	1
+Lhuis		FR	Auvergne-Rhône-Alpes	45.743	5.539	1
+Lhota		CZ	Zlín	49.169	17.602	1
+Lhommaizé		FR	New Aquitaine	46.435	0.598	1
+Lhota pod Libčany		CZ	Hradec Králové Region	50.172	15.696	1
+Lhota u Vsetína		CZ	Zlín	49.305	17.958	1
+Lhota		CZ	Central Bohemia	50.089	14.012	1
+Lhota		CZ	Central Bohemia	50.243	14.656	1
+Lhabupu		CN	Tibet	29.864	89.383	0
+Lhakangtang		CN	Qinghai	36.116	101.199	0
+Lhari		CN	Tibet	30.744	93.338	0
+Lhokkruet		ID	Aceh	4.880	95.401	0
+Lhoknga		ID	Aceh	5.477	95.245	0
+Lhoong		ID	Aceh	5.267	95.250	0

@@ -1,0 +1,529 @@
+Mumbai	mymbais	IN	Maharashtra	19.073	72.883	12692
+Melbourne	mylbrn	AU	Victoria	-37.814	144.963	5436
+Madrid	myadrida	ES	Madrid	40.416	-3.703	3256
+Madrid	mydrd	ES	Madrid	40.416	-3.703	3256
+Medan	mydan	ID	North Sumatra	3.583	98.667	2486
+Medellín	mydyllyn	CO	Antioquia	6.245	-75.572	2000
+Medellín	mydylyn	CO	Antioquia	6.245	-75.572	2000
+Medellín	myڈyln	CO	Antioquia	6.245	-75.572	2000
+Medellín	myډyln	CO	Antioquia	6.245	-75.572	2000
+Minsk	Myensk	BY	Minsk City	53.900	27.567	1742
+Minsk	Myenyesk	BY	Minsk City	53.900	27.567	1742
+Minsk	mynsk	BY	Minsk City	53.900	27.567	1742
+Minsk	mynsq	BY	Minsk City	53.900	27.567	1742
+Minsk	mynysky	BY	Minsk City	53.900	27.567	1742
+Manila	myanila	PH	National Capital Region	14.604	120.982	1600
+Mianyang	Myan'yan	CN	Sichuan	31.468	104.682	1550
+Mianyang	myanyang	CN	Sichuan	31.468	104.682	1550
+Mianyang	myen-yang si	CN	Sichuan	31.468	104.682	1550
+Munich	Mynihu	DE	Bavaria	48.137	11.575	1505
+Munich	Myunxen	DE	Bavaria	48.137	11.575	1505
+Munich	mynkn	DE	Bavaria	48.137	11.575	1505
+Munich	myunhen	DE	Bavaria	48.137	11.575	1505
+Munich	myunik	DE	Bavaria	48.137	11.575	1505
+Munich	myunikha	DE	Bavaria	48.137	11.575	1505
+Munich	myunsena	DE	Bavaria	48.137	11.575	1505
+Munich	mywnkh	DE	Bavaria	48.137	11.575	1505
+Munich	mywnykh	DE	Bavaria	48.137	11.575	1505
+Milan	mylan	IT	Lombardy	45.464	9.190	1371
+Milan	mylanw	IT	Lombardy	45.464	9.190	1371
+Meerut	myrwt	IN	Uttar Pradesh	28.980	77.706	1223
+Mérida	myryda	MX	Yucatán	20.967	-89.623	1201
+Mérida	myryڈa	MX	Yucatán	20.967	-89.623	1201
+Maiduguri	mydghry	NG	Borno State	11.847	13.157	1110
+Maiduguri	mydwgwry	NG	Borno State	11.847	13.157	1110
+Meishan	myyshan	CN	Sichuan	30.044	103.837	1108
+Mexicali	myksykaly	MX	Baja California	32.628	-115.454	1033
+Maceió	myasi'o	BR	Alagoas	-9.666	-35.735	1032
+Meizhou	myyyzhww	CN	Guangdong	24.289	116.118	992
+Meizhou	myyzhw	CN	Guangdong	24.289	116.118	992
+Mysuru		IN	Karnataka	12.298	76.639	921
+Mysuru	Mysooru	IN	Karnataka	12.298	76.639	921
+Mysuru	Mysore	IN	Karnataka	12.298	76.639	921
+Mysuru	myswr	IN	Karnataka	12.298	76.639	921
+Mississauga	mysysaga	CA	Ontario	43.579	-79.658	718
+Mississauga	mysysagha	CA	Ontario	43.579	-79.658	718
+Mississauga	mysyswgh	CA	Ontario	43.579	-79.658	718
+Mississauga	mysyswja	CA	Ontario	43.579	-79.658	718
+Maturín	myaturina	VE	Monagas	9.746	-63.183	647
+Malacca	myalakka	MY	Melaka	2.196	102.240	579
+Manchester	myanacestara	GB	England	53.481	-2.237	569
+Manchester	myancestar	GB	England	53.481	-2.237	569
+Milwaukee	mylwaky	US	Wisconsin	43.039	-87.906	564
+Milwaukee	mylwaky  wyskansyn	US	Wisconsin	43.039	-87.906	564
+Milwaukee	mylwwqy	US	Wisconsin	43.039	-87.906	564
+Mersin	Myrte	TR	Mersin	36.812	34.639	538
+Macapá	myakapa	BR	Amapá	0.039	-51.066	513
+Mangaluru	myangalora	IN	Karnataka	12.917	74.856	499
+Miami	myamy	US	Florida	25.774	-80.194	487
+Miami	myamy  flwryda	US	Florida	25.774	-80.194	487
+Mesa	mysa	US	Arizona	33.422	-111.823	472
+Mesa	mysa  ayryzwna	US	Arizona	33.422	-111.823	472
+Mesa	myza	US	Arizona	33.422	-111.823	472
+Mykolayiv		UA	Mykolaiv	46.976	31.993	470
+Mykolayiv	Mykolaiv	UA	Mykolaiv	46.976	31.993	470
+Mykolayiv	myqwlʼyyb	UA	Mykolaiv	46.976	31.993	470
+Mandaluyong City	myandalum	PH	National Capital Region	14.583	121.041	466
+Palma	mywrqt	ES	Balearic Islands	39.569	2.650	438
+Minna	myna	NG	Niger State	9.615	6.548	425
+Minna	myna  nayjyrya	NG	Niger State	9.615	6.548	425
+Minneapolis	mynyabwls	US	Minnesota	44.980	-93.264	411
+Minneapolis	mynyapwlys	US	Minnesota	44.980	-93.264	411
+Malmö	myalamo	SE	Skåne	55.606	13.001	362
+Mingora	myngwra	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Mingora	myngwrh	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Mingora	mynjwra	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Misratah	myswrth	LY	Misratah	32.375	15.093	356
+Münster	Mynster	DE	North Rhine-Westphalia	51.962	7.626	308
+Münster	mynstr	DE	North Rhine-Westphalia	51.962	7.626	308
+Münster	myunsuta	DE	North Rhine-Westphalia	51.962	7.626	308
+Miri	myry	MY	Sarawak	4.399	113.992	301
+Mérida	myryda	VE	Mérida	8.579	-71.169	300
+Mérida	myryda  myryda	VE	Mérida	8.579	-71.169	300
+Meads	mydz	US	Kentucky	38.413	-82.709	289
+Meads	mydz  kntaky	US	Kentucky	38.413	-82.709	289
+Madison	myadisana	US	Wisconsin	43.073	-89.401	280
+Madison	mydyswn	US	Wisconsin	43.073	-89.401	280
+Mỹ Tho		VN	Dong Thap	10.360	106.360	271
+Mỹ Tho	my thw	VN	Dong Thap	10.360	106.360	271
+Mỹ Tho	myے tھw	VN	Dong Thap	10.360	106.360	271
+Merlo	myrlw	AR	Buenos Aires	-34.665	-58.727	269
+Merlo	myrlw  bwyns ayrs	AR	Buenos Aires	-34.665	-58.727	269
+Mirpur Khas	myr pwr khas	PK	Sindh	25.528	69.013	268
+Mirpur Khas	myrpwr khas	PK	Sindh	25.528	69.013	268
+Mirpur Khas	myrpwr khas  pakstan	PK	Sindh	25.528	69.013	268
+Mönchengladbach	myonsanagladabakha	DE	North Rhine-Westphalia	51.185	6.442	262
+Milton Keynes	myltwn kynz	GB	England	52.042	-0.756	256
+İskenderun	Myriandrus	TR	Hatay	36.587	36.173	252
+Menongue	mynwngw	AO	Cubango	-14.659	17.691	251
+Menongue	mynwnjy	AO	Cubango	-14.659	17.691	251
+Menongue	mynwnګ	AO	Cubango	-14.659	17.691	251
+Mau	myw	IN	Uttar Pradesh	25.942	83.561	246
+Magdeburg	myagadebarga	DE	Saxony-Anhalt	52.131	11.632	244
+Magdeburg	mygdybrg	DE	Saxony-Anhalt	52.131	11.632	244
+Magdeburg	myګdybrګ	DE	Saxony-Anhalt	52.131	11.632	244
+Man	myana	CI	Montagnes	7.413	-7.554	242
+Meycauayan	myykawayan	PH	Central Luzon	14.737	120.961	228
+Mymensingh		BD	Mymensingh Division	24.756	90.406	225
+Mymensingh	myamanasinha	BD	Mymensingh Division	24.756	90.406	225
+Mymensingh	mymn sngھ	BD	Mymensingh Division	24.756	90.406	225
+Mymensingh	mymnsyng	BD	Mymensingh Division	24.756	90.406	225
+Mymensingh	mymnsyngh	BD	Mymensingh Division	24.756	90.406	225
+Mymensingh	mymnsynګ	BD	Mymensingh Division	24.756	90.406	225
+Mainz	mynz	DE	Rheinland-Pfalz	49.982	8.280	223
+Mainz	myynz	DE	Rheinland-Pfalz	49.982	8.280	223
+Messina	mysyna	IT	Sicily	38.194	15.553	220
+Cabo San Lucas	Mys svaeteho Lukasa	MX	Baja California Sur	22.891	-109.912	203
+Cabo San Lucas	Mys svätého Lukáša	MX	Baja California Sur	22.891	-109.912	203
+Meiktila	myyktyla	MM	Mandalay Region	20.878	95.858	177
+Myeik		MM	Tanintharyi Region	12.440	98.600	173
+Myeik	myeiku	MM	Tanintharyi Region	12.440	98.600	173
+Myeik	myyyk	MM	Tanintharyi Region	12.440	98.600	173
+Miass	myas	RU	Chelyabinsk	55.046	60.108	168
+Miyakonojō	myakwnwjw	JP	Miyazaki	31.733	131.067	161
+Miyakonojō	myakwnwjw  myazaky	JP	Miyazaki	31.733	131.067	161
+Mytishchi		RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mycishchy	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mytichtchi	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mytischtschi	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mytisci	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mytisciai	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mytishhi	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mytishi	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mytisjtji	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mytisjtsji	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mytistsi	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	Mytiszczi	RU	Moscow Oblast	55.911	37.730	161
+Mytishchi	mytyshchy	RU	Moscow Oblast	55.911	37.730	161
+Miskolc	myshkwlts	HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Miskolc	mysqwlz	HU	Borsod-Abaúj-Zemplén	48.103	20.778	155
+Mīt Ghamr	myt ghmr	EG	Dakahlia	30.715	31.259	154
+Matanzas	myatanajasa	CU	Matanzas Province	23.044	-81.583	147
+Middlesbrough	mydlsbrw	GB	England	54.576	-1.235	143
+Middlesbrough	mydlzbrt	GB	England	54.576	-1.235	143
+Middlesbrough	mydlzbwrw	GB	England	54.576	-1.235	143
+Misato, Saitama	mysatw	JP	Saitama	35.844	139.883	142
+Misato, Saitama	mysatw  saytama	JP	Saitama	35.844	139.883	142
+Maykop	Myekuuapeh	RU	Adygeya Republic	44.608	40.102	142
+Maykop	myyqwp	RU	Adygeya Republic	44.608	40.102	142
+Myingyan		MM	Mandalay Region	21.460	95.388	142
+Myingyan	Myingan	MM	Mandalay Region	21.460	95.388	142
+Myingyan	Myringyan	MM	Mandalay Region	21.460	95.388	142
+Myingyan	myynjyan	MM	Mandalay Region	21.460	95.388	142
+Miramar	myramar	US	Florida	25.987	-80.232	137
+Miramar	myramar  flwryda	US	Florida	25.987	-80.232	137
+Mīāndoāb	myandwab	IR	West Azerbaijan	36.967	46.110	134
+Milagro	myl	EC	Guayas	-2.134	-79.593	134
+Milagro	mylaghrw	EC	Guayas	-2.134	-79.593	134
+Milagro	mylagrw	EC	Guayas	-2.134	-79.593	134
+Milagro	mylajrw	EC	Guayas	-2.134	-79.593	134
+Milton	myltwn	CA	Ontario	43.517	-79.883	133
+Midland	mydlnd	US	Texas	31.997	-102.078	133
+Midland	mydlnd  tgzas	US	Texas	31.997	-102.078	133
+Mykilska Borshchahivka		UA	Kyiv City	50.426	30.374	127
+Maxixe	myaksiks	MZ	Inhambane Province	-23.860	35.347	126
+Maxixe	myaksikse	MZ	Inhambane Province	-23.860	35.347	126
+Maxixe	myasise-mojambika	MZ	Inhambane Province	-23.860	35.347	126
+Mailsi	mylsy	PK	Punjab	29.801	72.174	125
+New Mirpur City	myrpwr	PK	Azad Kashmir	33.148	73.752	124
+Metz	mytz	FR	Grand Est	49.119	6.173	124
+Merauke	myrwky	ID	South Papua	-8.500	140.406	117
+Mỹ Hào		VN	Hưng Yên Province	20.917	106.083	116
+Mendoza	myndwza	AR	Mendoza	-32.889	-68.846	115
+Miami Gardens	myamy gardnz  flwryda	US	Florida	25.942	-80.246	113
+Miami Gardens	myamy ghardnz	US	Florida	25.942	-80.246	113
+Minatitlán	mynatytlan	MX	Veracruz	18.000	-94.557	112
+Mulhouse	Mylhuzy	FR	Grand Est	47.752	7.329	111
+Mulhouse	Mylouzi	FR	Grand Est	47.752	7.329	111
+Mulhouse	mylwz	FR	Grand Est	47.752	7.329	111
+Mulhouse	myulujha	FR	Grand Est	47.752	7.329	111
+Mulhouse	myuruzu	FR	Grand Est	47.752	7.329	111
+Manchester	myanacestara	US	New Hampshire	42.996	-71.455	110
+Manchester	myancestar	US	New Hampshire	42.996	-71.455	110
+Matagalpa	myatagalapa	NI	Matagalpa Department	12.928	-85.919	109
+Mishima	myshyma	JP	Shizuoka	35.117	138.917	108
+Mishima	myshyma  shyzwywka	JP	Shizuoka	35.117	138.917	108
+Mandurah	myanduraha	AU	Western Australia	-32.527	115.722	108
+Maidstone	mydnstwn	GB	England	51.267	0.517	108
+Mitrovicë	mytrwfytsa	XK	Mitrovica	42.883	20.867	107
+Mitrovicë	mytrwwychh	XK	Mitrovica	42.883	20.867	107
+Mitrovicë	mytrwwychے	XK	Mitrovica	42.883	20.867	107
+Mitrovicë	mytrwwytsa	XK	Mitrovica	42.883	20.867	107
+Mīāneh	myanh	IR	East Azerbaijan	37.421	47.715	106
+Mingachevir	mynghashwyr	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	mynjachwyr	AZ	Mingacevir City	40.764	47.062	106
+Mingachevir	mynjchwyr	AZ	Mingacevir City	40.764	47.062	106
+Nikopol	Mykopil	UA	Dnipropetrovsk	47.568	34.391	105
+Nikopol	Mykytyn Rih	UA	Dnipropetrovsk	47.568	34.391	105
+Nikopol	Mykytynska Sich	UA	Dnipropetrovsk	47.568	34.391	105
+Moers	myrs	DE	North Rhine-Westphalia	51.453	6.633	103
+Mezhdurechensk	myjdwrychynsk	RU	Kuzbass	53.690	88.062	101
+Mezhdurechensk	myjdwrytshynsk	RU	Kuzbass	53.690	88.062	101
+Hwasŏng	Myonggan-up	KP	North Hamgyong	41.256	129.493	100
+Myŏnggan-dong		KP	North Hamgyong	41.137	129.495	100
+Myŏnggan-dong	Myeonggandong	KP	North Hamgyong	41.137	129.495	100
+Myŏnggan-dong	myeong-gandong	KP	North Hamgyong	41.137	129.495	100
+Mīnāb	mynab	IR	Hormozgan	27.131	57.087	98
+Mission Viejo	myshn wyjw  kalyfrnya	US	California	33.600	-117.672	97
+Mission Viejo	mysywn fyjw	US	California	33.600	-117.672	97
+Magway	myaga'oye	MM	Magway	20.150	94.932	97
+Magway	mygwے	MM	Magway	20.150	94.932	97
+Mainpuri	myn pwry	IN	Uttar Pradesh	27.229	79.029	95
+Michurinsk	mychwrnsk	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	mychwrynsk	RU	Tambov Oblast	52.908	40.482	93
+Michurinsk	mytshwrynsk	RU	Tambov Oblast	52.908	40.482	93
+Magadan	myagadana	RU	Magadan Oblast	59.563	150.802	93
+Miami Beach	myamy bych  flwryda	US	Florida	25.791	-80.130	92
+Miami Beach	myamy bytsh	US	Florida	25.791	-80.130	92
+Macon	myakona	US	Georgia	32.841	-83.632	91
+Macon	mykn  jarjya	US	Georgia	32.841	-83.632	91
+Macon	myyqwn	US	Georgia	32.841	-83.632	91
+Myitkyina		MM	Kachin State	25.383	97.396	91
+Myitkyina	myitaka'ina	MM	Kachin State	25.383	97.396	91
+Myitkyina	mytkyna	MM	Kachin State	25.383	97.396	91
+Myitkyina	myytkyyna	MM	Kachin State	25.383	97.396	91
+Meridian	myrydyan	US	Idaho	43.612	-116.392	91
+Mihara	myhara	JP	Hiroshima	34.400	133.083	91
+Mihara	myhara  hyrwshyma	JP	Hiroshima	34.400	133.083	91
+Maitland	mytlnd	AU	New South Wales	-32.733	151.557	90
+Maitland	mytlnd  yyny gwnyy wlz	AU	New South Wales	-32.733	151.557	90
+Menifee	mynyfy	US	California	33.728	-117.146	87
+Mackay	myake	AU	Queensland	-21.153	149.166	84
+Mission	myshn	US	Texas	26.216	-98.325	83
+Mission	myshn  tgzas	US	Texas	26.216	-98.325	83
+Mission	myshn  tkzas	US	Texas	26.216	-98.325	83
+Mission	mysn	US	Texas	26.216	-98.325	83
+Minden	myndn	DE	North Rhine-Westphalia	52.290	8.915	83
+Merced	myrsyd	US	California	37.302	-120.483	82
+Mādabā	mydbʼ	JO	Madaba	31.716	35.794	82
+Mijas	mykhas	ES	Andalusia	36.596	-4.637	81
+Medford	mydfwrd	US	Oregon	42.327	-122.876	80
+Medininagar	mydynyngar	IN	Jharkhand	24.040	84.066	78
+Bandar-e Emam Khomeyni	mynaʾ alamam alkhmyny	IR	Khuzestan	30.437	49.103	78
+Milpitas	mylbytas	US	California	37.428	-121.907	78
+Milpitas	mylpytas	US	California	37.428	-121.907	78
+Mineralnye Vody	mynralnyh wwdy	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	mynrlnyyh wwdy	RU	Stavropol Kray	44.210	43.135	76
+Mineralnye Vody	mynyralnayy fwdy	RU	Stavropol Kray	44.210	43.135	76
+Midyat	mydyat	TR	Mardin	37.419	41.339	76
+Maymana	mymnh	AF	Faryab	35.921	64.784	76
+Maymana	mymnt	AF	Faryab	35.921	64.784	76
+Miki	myky	JP	Hyōgo	34.800	134.983	75
+Miki	myky  hywgw	JP	Hyōgo	34.800	134.983	75
+Manteca	myanateka	US	California	37.797	-121.216	75
+Missouri City	myswry syty	US	Texas	29.619	-95.538	74
+Missouri City	myzwry‌syty  tgzas	US	Texas	29.619	-95.538	74
+Fort Myers	Myers	US	Florida	26.622	-81.841	74
+Minusinsk	mynwsnsk	RU	Krasnoyarsk Krai	53.701	91.708	73
+Minusinsk	mynwsynsk	RU	Krasnoyarsk Krai	53.701	91.708	73
+Mysłowice		PL	Silesia	50.207	19.167	72
+Mysłowice	Myslavicy	PL	Silesia	50.207	19.167	72
+Mysłowice	Myslovice	PL	Silesia	50.207	19.167	72
+Mysłowice	Myslovices	PL	Silesia	50.207	19.167	72
+Mysłowice	Myslowicy	PL	Silesia	50.207	19.167	72
+Missoula	myswla	US	Montana	46.872	-113.994	71
+Missoula	myzwla  mwntana	US	Montana	46.872	-113.994	71
+Missoula	myzwlh	US	Montana	46.872	-113.994	71
+Mykytivskyi		UA	Donetsk	48.314	38.004	70
+Mykytivskyi	Mykytivka	UA	Donetsk	48.314	38.004	70
+Mykytivskyi	Mykytivka District	UA	Donetsk	48.314	38.004	70
+Mykytivskyi	Mykytivskyi District	UA	Donetsk	48.314	38.004	70
+Mykytivskyi	Mykytivskyi rayon	UA	Donetsk	48.314	38.004	70
+Maidenhead	mydnhd	GB	England	51.523	-0.720	70
+Mindelo	myndylw	CV	São Vicente	16.890	-24.980	69
+Maple Grove	mypl grww	US	Minnesota	45.072	-93.456	68
+Glen Burnie	Myrtle	US	Maryland	39.163	-76.625	68
+Marysville	myryzwl	US	Washington	48.052	-122.177	67
+Silvan	myafarqyn	TR	Diyarbakır Province	38.137	41.008	66
+Myŏngch’ŏn		KP	North Hamgyong	41.071	129.429	66
+Myŏngch’ŏn	Myongch'on-up	KP	North Hamgyong	41.071	129.429	66
+Myŏngch’ŏn	myeongcheon	KP	North Hamgyong	41.071	129.429	66
+Middletown	mydltawn  nywjrsy	US	New Jersey	40.394	-74.117	65
+Meleuz	mylywz	RU	Bashkortostan Republic	52.965	55.933	65
+Mila	mylh	DZ	Mila	36.450	6.264	63
+Mila	mylt	DZ	Mila	36.450	6.264	63
+Millcreek	mylkryk	US	Utah	40.687	-111.875	62
+Millcreek	mylkryk  ywta	US	Utah	40.687	-111.875	62
+Millcreek	mylrqryq	US	Utah	40.687	-111.875	62
+Mushie	myushi	CD	Mai-Ndombe	-3.017	16.922	61
+Meriden	myrydyan	US	Connecticut	41.538	-72.807	60
+Mérida	myryda	ES	Extremadura	38.918	-6.343	60
+Mielec	myylz	PL	Subcarpathia	50.287	21.424	60
+Mikhaylovka	mykhaylwfka	RU	Volgograd Oblast	50.062	43.233	59
+Mikhaylovka	mykhayylwfka  awblast wlgwgrad	RU	Volgograd Oblast	50.062	43.233	59
+Mikhaylovka	mykhayylwka	RU	Volgograd Oblast	50.062	43.233	59
+Myaungmya		MM	Ayeyarwady	16.599	94.921	58
+Myaungmya	Myoungmya	MM	Ayeyarwady	16.599	94.921	58
+Myaungmya	myanmya	MM	Ayeyarwady	16.599	94.921	58
+Myaungmya	myawngmya	MM	Ayeyarwady	16.599	94.921	58
+Medford	Mystic	US	Massachusetts	42.418	-71.106	57
+Medford	mydfwrd	US	Massachusetts	42.418	-71.106	57
+Myaydo		MM	Magway	19.368	95.215	57
+Midwest City	mydwst syty  aklahma	US	Oklahoma	35.450	-97.397	57
+Midwest City	mydwyst syty	US	Oklahoma	35.450	-97.397	57
+Minokamo	mynwkamw  gyfw	JP	Gifu	35.482	137.022	57
+Minokamo	mynwkamw ghyfw	JP	Gifu	35.482	137.022	57
+Melo	mylw	UY	Cerro Largo	-32.368	-54.164	56
+My Drarga		MA	Souss-Massa	30.377	-9.473	56
+Miyakojima	myakwjyma  awkynawa	JP	Okinawa	24.790	125.311	55
+Meerbusch	myrbwsh	DE	North Rhine-Westphalia	51.253	6.688	55
+Al Mayādīn	myadyn	SY	Deir ez-Zor	35.020	40.452	55
+Maisons-Alfort	myzwn alfwr	FR	Île-de-France	48.812	2.439	54
+Miyoshi	mywshy	JP	Hiroshima	34.800	132.850	54
+Miyoshi	mywshy  hyrwshyma	JP	Hiroshima	34.800	132.850	54
+Miryang	myryang	KR	Gyeongsangnam-do	35.493	128.749	53
+Milford	myldfwrd  kntykt	US	Connecticut	41.222	-73.056	53
+Milford	mylfwrd	US	Connecticut	41.222	-73.056	53
+Milford	mylfwrd  kantykt	US	Connecticut	41.222	-73.056	53
+Milford	mylpwrd	US	Connecticut	41.222	-73.056	53
+Methuen	mythywn	US	Massachusetts	42.726	-71.191	52
+Meybod	mybd	IR	Yazd Province	32.250	54.017	52
+Minnetonka	myntwnqh	US	Minnesota	44.913	-93.503	52
+Minnetonka	mynytwnka	US	Minnesota	44.913	-93.503	52
+Miura	mywra	JP	Kanagawa	35.140	139.619	51
+Miura	mywra  kanagawa	JP	Kanagawa	35.140	139.619	51
+Miyako	myakw  aywath	JP	Iwate	39.647	141.941	51
+Midori	mydwry	JP	Gunma	36.445	139.284	50
+Midori	mydwry  gwnma	JP	Gunma	36.445	139.284	50
+Myrnohrad		UA	Donetsk	48.310	37.265	46
+Myawaddy		MM	Kayin State	16.689	98.509	45
+Myski		RU	Kuzbass	53.716	87.797	44
+Myanaung		MM	Ayeyarwady	18.287	95.320	42
+Myrhorod		UA	Poltava	49.965	33.609	40
+Myszków		PL	Silesia	50.575	19.325	33
+Myrtle Beach		US	South Carolina	33.689	-78.887	31
+Myoko		JP	Niigata	37.025	138.256	30
+Mytilene		GR	North Aegean	39.108	26.555	28
+Mỹ Khê		VN	Quang Ngai	15.150	108.900	24
+Mỹ Lại		VN	Quang Ngai	15.188	108.889	24
+Myenigon		MM	Yangon	16.806	96.135	19
+Myo Thit Ka		MM	Yangon	16.874	96.097	18
+Myyrmäki		FI	Uusimaa	60.267	24.847	18
+Myyrmäki	Myyrmaeki	FI	Uusimaa	60.267	24.847	18
+Myślenice		PL	Lesser Poland	49.834	19.938	18
+Myrtle Grove		US	Florida	30.421	-87.307	16
+Myōden		JP	Chiba	35.694	139.929	15
+Mykolayiv		UA	Lviv	49.526	23.978	14
+Mykolaivka		UA	Donetsk	48.862	37.768	14
+Myllypuro		FI	Uusimaa	60.222	25.067	13
+Myślibórz		PL	West Pomerania	52.924	14.868	12
+Mykhaylivka		UA	Zaporizhzhia	47.269	35.222	12
+Myrnyi		UA	Dnipropetrovsk	48.389	35.003	11
+Myronivka		UA	Kyiv Oblast	49.660	30.982	11
+Mykonos		GR	South Aegean	37.445	25.329	11
+Myjava		SK	Trenčín Region	48.759	17.569	11
+Myrzakent		KZ	Turkistan	40.663	68.545	10
+Myrtle Grove		US	North Carolina	34.135	-77.882	9
+Mystic Island		US	New Jersey	39.544	-74.382	8
+Myskhako		RU	Krasnodar Krai	44.661	37.764	8
+Myo Thit Ga		MM	Yangon	16.865	96.099	8
+Mykilske		UA	Donetsk	47.205	37.321	8
+Mỹ Lộc		VN	Hà Tĩnh Province	18.365	105.753	7
+Myadzyel		BY	Minsk	54.879	26.936	7
+Myers Corner		US	New York	41.606	-73.873	7
+Mynämäki		FI	Southwest Finland	60.679	21.993	6
+Mynämäki	Mynaemaeki	FI	Southwest Finland	60.679	21.993	6
+Myshkin		RU	Yaroslavl Oblast	57.790	38.454	6
+Mysen		NO	Østfold	59.554	11.326	6
+Mýrina		GR	North Aegean	39.875	25.064	5
+Mykulychyn		UA	Ivano-Frankivsk	48.409	24.609	5
+Mysłakowice		PL	Lower Silesia	50.841	15.779	5
+Myrtletown		US	California	40.789	-124.130	5
+Mytchett		GB	England	51.288	-0.726	5
+Myasnikyan		AM	Armavir	40.180	43.919	5
+Myurego		RU	Dagestan	42.411	47.693	5
+Mykolaivka		UA	Sumy	50.941	34.374	4
+Mystrás		GR	Peloponnese	37.069	22.372	4
+Myrnyi		UA	Crimea	45.308	33.035	4
+Mystic		US	Connecticut	41.354	-71.966	4
+Mytholmroyd		GB	England	53.731	-1.983	4
+Myhove		UA	Chernivtsi	48.156	25.376	4
+Mykolayivka		UA	Odesa	47.539	30.760	4
+Mykulyntsi		UA	Ternopil	49.392	25.607	4
+Myrtle Creek		US	Oregon	43.020	-123.293	3
+Mykhaylivka		UA	Crimea	45.113	33.611	3
+Myrtleford		AU	Victoria	-36.561	146.724	3
+Myerstown		US	Pennsylvania	40.375	-76.303	3
+Myllytulli		FI	North Ostrobothnia	65.016	25.483	3
+Mylau		DE	Saxony	50.619	12.265	3
+Mya Kaing		MM	Yangon	16.586	96.528	3
+Mysiadło		PL	Mazovia	52.102	21.019	3
+Myszyniec		PL	Mazovia	53.381	21.350	3
+Mynai		UA	Zakarpattia	48.589	22.275	3
+Myrne		UA	Zaporizhzhia	46.950	35.441	3
+Myropillia		UA	Sumy	51.024	35.245	3
+Myrne		UA	Zaporizhzhia	46.718	35.264	3
+Myrtle Bank		AU	South Australia	-34.961	138.634	3
+Mykhailo-Kotsiubynske		UA	Chernihiv Oblast	51.451	31.078	3
+Myauk Chaung		MM	Yangon	16.547	96.039	3
+Mysholovka		UA	Kyiv City	50.374	30.531	3
+Mykhaylivka		UA	Odesa	45.950	29.697	3
+Myrtle Point		US	Oregon	43.065	-124.139	3
+Myrne		UA	Odesa	46.468	30.371	2
+Mykhailivka		UA	Luhansk	48.498	38.900	2
+Myllyoja		FI	North Ostrobothnia	65.019	25.553	2
+Myan-Gokro		CI	Vallée du Bandama District	8.009	-5.419	2
+Mykhailivka		UA	Kherson	46.281	32.653	2
+Mykolaivka		UA	Luhansk	48.590	39.522	2
+Myhiia		UA	Mykolaiv	48.035	30.954	2
+Myre		NO	Nordland	68.914	15.078	2
+Myślachowice		PL	Lesser Poland	50.185	19.481	2
+Myrnopillia		UA	Odesa	46.058	29.393	2
+Mykhaylivska Borshchahivka		UA	Kyiv City	50.408	30.416	2
+Myshkavichy		BY	Mogilev	53.217	29.512	2
+Myre		NO	Nordland	69.106	15.963	2
+Mytilinioí		GR	North Aegean	37.727	26.907	2
+Myaundzha		RU	Magadan Oblast	63.044	147.182	2
+Myatlevo		RU	Kaluga Oblast	54.897	35.676	2
+Myshuryn Rih		UA	Dnipropetrovsk	48.827	33.951	2
+Mykhaylo-Laryne		UA	Mykolaiv	47.108	32.204	2
+Myaree		AU	Western Australia	-32.040	115.818	2
+Myrne		UA	Kherson	46.250	33.466	2
+Mytikas		GR	Central Greece	38.444	23.654	2
+Myazhysyatki		BY	Mogilev	53.778	30.177	2
+Mys-Kamennyy		RU	Yamalo-Nenets	68.460	73.590	2
+Myersville		US	Maryland	39.505	-77.566	2
+Myrskylä		FI	Uusimaa	60.670	25.848	2
+Myrskylä	Myrskylae	FI	Uusimaa	60.670	25.848	2
+Mykolayivka		UA	Odesa	46.373	29.405	2
+Mýto		CZ	Plzeň Region	49.789	13.735	2
+Myrne		UA	Donetsk	47.426	37.734	2
+Myrne		UA	Donetsk	48.863	37.542	2
+Mykhaylivka		UA	Mykolaiv	47.137	31.625	2
+Myrne		UA	Odesa	45.580	29.461	2
+Mykolayivka		UA	Odesa	45.907	30.222	2
+Mykhalcha		UA	Chernivtsi	48.248	25.852	1
+Mynkivtsi		UA	Khmelnytskyi	48.854	27.109	1
+Myggenäs		SE	Västra Götaland	58.062	11.749	1
+Myggenäs	Myggenaes	SE	Västra Götaland	58.062	11.749	1
+Mykolaivka		UA	Odesa	46.305	30.332	1
+Mylor Bridge		GB	England	50.185	-5.080	1
+Mykolayivka		UA	Odesa	47.537	30.246	1
+Myrivka		UA	Kyiv Oblast	49.930	30.622	1
+Mynaral		KZ	Zhambyl	45.443	73.655	1
+Myllymäki		FI	South Karelia	60.962	28.030	1
+Myllymäki	Myllymaeki	FI	South Karelia	60.962	28.030	1
+Mykhailivka		UA	Poltava	49.299	34.865	1
+Mykolaivka		UA	Mykolaiv	47.753	32.847	1
+Mykolayivka-Novorosiyska		UA	Odesa	46.134	29.904	1
+Myrsíni		GR	West Greece	37.921	21.237	1
+Myaksa		RU	Vologda Oblast	58.889	38.194	1
+Mýki		GR	East Macedonia and Thrace	41.244	24.921	1
+Mylor		AU	South Australia	-35.043	138.759	1
+Mylove		UA	Kherson	47.066	33.630	1
+Myloradove		UA	Poltava	49.822	34.753	1
+Myrove		UA	Dnipropetrovsk	47.773	34.730	1
+Mykilske		UA	Kirovohrad	48.967	33.050	1
+Mykolayivske		UA	Mykolaiv	46.929	32.126	1
+Mykanów		PL	Silesia	50.924	19.201	1
+Mytlashivka		UA	Cherkasy	49.973	32.310	1
+Myocum		AU	New South Wales	-28.596	153.506	1
+Mýrina		GR	Thessaly	39.408	21.963	1
+Myans		FR	Auvergne-Rhône-Alpes	45.513	5.994	1
+Myrtiá		GR	West Greece	37.714	21.349	1
+Myrovychi		UA	Cherkasy	50.087	32.135	1
+Mykhailivka		UA	Cherkasy	49.935	32.173	1
+Mykhnivtsi		UA	Poltava	49.930	32.869	1
+Myezhava		BY	Vitebsk	54.626	30.309	1
+Mykhailyky		UA	Poltava	49.968	34.146	1
+Mýtikas		GR	Epirus	38.997	20.706	1
+Myrtle Springs		US	Texas	32.610	-95.930	1
+Myrne		UA	Sumy	50.607	33.915	1
+Myrne		UA	Mykolaiv	46.949	32.606	1
+Myra		NO	Agder	58.749	8.863	1
+Mysterton		AU	Queensland	-19.285	146.796	1
+Mykolo-Hulak		UA	Mykolaiv	47.936	32.894	1
+Mýtikas		GR	West Greece	38.669	20.945	1
+Mykhaylivka		UA	Chernivtsi	48.117	25.967	1
+Myresjö		SE	Jönköping	57.385	14.963	1
+Myresjö	Myresjoe	SE	Jönköping	57.385	14.963	1
+Myrne		UA	Mykolaiv	46.811	32.313	1
+Myronivka		UA	Kirovohrad	48.905	33.116	1
+Myponga		AU	South Australia	-35.404	138.471	1
+Myslibořice		CZ	Vysocina	49.103	15.985	1
+Myrony		UA	Odesa	47.947	29.575	1
+Myltsi		UA	Poltava	49.558	34.447	1
+Myrcha		UA	Zakarpattia	48.826	22.465	1
+Mykolayivka		UA	Mykolaiv	47.371	31.261	1
+Myriófyto		GR	Central Macedonia	41.223	22.827	1
+Myslejovice		CZ	Olomouc Region	49.406	17.028	1
+Mykolayivka		UA	Donetsk	48.576	37.798	1
+Myton		US	Utah	40.194	-110.062	1
+Myhai		UA	Odesa	47.009	30.005	1
+Mykhailivka		UA	Poltava	49.906	33.760	1
+Mykolaivka		UA	Zaporizhzhia	46.871	36.054	1
+Mýloi		GR	Peloponnese	37.553	22.717	1
+Mykhailivka		UA	Donetsk	47.835	38.138	1
+Mykilska Slobidka		UA	Kyiv City	50.454	30.591	1
+Mykhailo-Oleksandrivka		UA	Odesa	47.273	30.715	1
+Mykhaylivka		UA	Mykolaiv	47.859	33.007	1
+Mykilske		UA	Poltava	49.545	34.658	1
+Myrne		UA	Donetsk	47.989	36.707	1
+Myslina		SK	Prešov Region	48.948	21.855	1
+Mysłowice		PL	West Pomerania	53.894	15.634	1
+Mysločovice		CZ	Zlín	49.256	17.566	1
+Mykhaylivka		UA	Chernivtsi	48.384	26.611	1
+Myennes		FR	Bourgogne-Franche-Comté	47.446	2.934	1
+Mýto pod Ďumbierom		SK	Banská Bystrica Region	48.852	19.632	1
+Mýto pod Ďumbierom	Myto pod DZumbierom	SK	Banská Bystrica Region	48.852	19.632	1
+Myrtle Point		CA	British Columbia	49.798	-124.482	1
+Mynytho		GB	Wales	52.851	-4.517	1
+Myrove		UA	Kharkiv	49.729	37.564	1
+Mykolaivka		UA	Dnipropetrovsk	48.766	33.621	1
+Myczkowce		PL	Subcarpathia	49.438	22.410	1
+Myrtle		US	Mississippi	34.558	-89.119	1
+Mysovoe		UA	Crimea	45.448	35.835	0
+Mykhailiuchka		UA	Khmelnytskyi	50.288	27.309	0
+Mykhailivka		UA	Zaporizhzhia	47.954	35.257	0
+Mykhailo-Lukasheve		UA	Zaporizhzhia	47.955	35.591	0
+Mykolaivka		UA	Dnipropetrovsk	48.361	34.685	0
+Mykolaivka		UA	Sumy	51.056	34.664	0
+Myliach		UA	Rivne Oblast	51.675	26.744	0
+Myoryang		KR	Jeollanam-do	35.258	126.543	0
+Myrohoshcha Druha		UA	Rivne Oblast	50.423	25.855	0
+Myroliubne		UA	Khmelnytskyi	49.657	27.201	0
+Myropil		UA	Zhytomyr Oblast	50.110	27.697	0
+Mỹ Lộc		VN	Ninh Binh	20.441	106.102	0
+Mỹ Phước		VN	Dong Thap	10.477	106.193	0
+Mỹ Thọ		VN	Dong Thap	10.443	105.695	0
+Mỹ Xuyên		VN	Can Tho City	9.560	105.990	0

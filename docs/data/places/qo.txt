@@ -1,0 +1,68 @@
+Konya	Qonia	TR	Konya	37.871	32.485	1434
+Konya	Qonya	TR	Konya	37.871	32.485	1434
+Konya	Qonye	TR	Konya	37.871	32.485	1434
+Kazan	Qozon	RU	Tatarstan Republic	55.789	49.122	1244
+Qom		IR	Qom Province	34.640	50.876	900
+Qods		IR	Tehran	35.721	51.109	310
+Qo‘qon		UZ	Fergana	40.529	70.942	260
+Qo‘qon	Qoʻqon	UZ	Fergana	40.529	70.942	260
+Hami	Qomul	CN	Xinjiang	42.834	93.506	246
+Horlivka	Qorlivka	UA	Donetsk	48.300	38.017	240
+Kostanay	Qo'stanay	KZ	Kostanay	53.214	63.625	210
+Kostanay	Qostanai	KZ	Kostanay	53.214	63.625	210
+Kostanay	Qostanaj	KZ	Kostanay	53.214	63.625	210
+Kostanay	Qostanay	KZ	Kostanay	53.214	63.625	210
+Kostanay	Qoʻstanay	KZ	Kostanay	53.214	63.625	210
+Kunduz	Qonduz	AF	Kunduz	36.729	68.857	162
+Tacheng	Qoqek	CN	Xinjiang	46.745	82.958	161
+Shahreẕā	Qomisheh	IR	Isfahan	32.009	51.864	135
+Shahreẕā	Qomsheh	IR	Isfahan	32.009	51.864	135
+Shahreẕā	Qowmsheh	IR	Isfahan	32.009	51.864	135
+Mīāndoāb	Qosacay	IR	West Azerbaijan	36.967	46.110	134
+Kara	Qora	TG	Kara	9.551	1.186	104
+Qonce		ZA	Eastern Cape	-32.881	27.394	93
+Qorveh		IR	Kurdistan Province	35.166	47.806	88
+Qūş	Qous	EG	Qena	25.915	32.763	84
+Karakol	Qoraqo'l	KG	Issyk-Kul	42.490	78.392	84
+Karakol	Qoraqoʻl	KG	Issyk-Kul	42.490	78.392	84
+Qarasu	Qorghas	CN	Xinjiang	44.203	80.416	71
+Qoryooley		SO	Lower Shabeelle	1.788	44.530	52
+Qoryooley	Qoreyole	SO	Lower Shabeelle	1.788	44.530	52
+Qoryooley	Qoryolay	SO	Lower Shabeelle	1.788	44.530	52
+Kabbasin	Qoubbassine	SY	Aleppo	36.433	37.569	51
+Qorof		ET	Somali	6.582	46.433	37
+Qorasuv		UZ	Andijan Region	40.728	72.886	33
+Qo‘rg‘ontepa		UZ	Andijan Region	40.732	72.762	26
+Qo’shko’pir		UZ	Xorazm Region	41.533	60.347	18
+Qormi		MT	Qormi	35.876	14.472	17
+Qobustan		AZ	Baki	40.082	49.412	13
+Qorqī-ye Soflá		IR	Razavi Khorasan	36.393	59.673	12
+Qongkur		CN	Xinjiang	48.122	87.112	12
+Qoroq		IR	Māzandarān	36.591	53.055	11
+Qorveh-ye Dargazīn		IR	Hamadan Province	35.310	49.100	10
+Qorovulbozor		UZ	Bukhara	39.501	64.794	9
+Qoţbābād		IR	Fars	28.641	53.638	7
+Qoroq		IR	Golestan	36.890	54.713	7
+Qogham		KZ	Turkistan	42.828	68.281	2
+Qorqorī		IR	Sistan and Baluchestan	31.267	61.715	1
+Qorūq		IR	Gilan Province	37.829	48.958	1
+Qoltūq		IR	Zanjan	36.496	48.070	1
+Qohūrd-e ‘Olyā		IR	Hamadan Province	35.440	48.074	1
+Qoranit		IL	Northern District	32.844	35.253	1
+Qomīābād		IR	Tehran	35.493	51.518	1
+Qom Tappeh		IR	East Azerbaijan	38.217	46.014	1
+Qoţlū		IR	West Azerbaijan	37.507	45.138	1
+Qojar		IR	Kurdistan Province	35.746	47.029	1
+Qolī Kandī		IR	East Azerbaijan	37.195	46.162	1
+Qobda		KZ	Aktobe	50.149	55.669	0
+Qong Bora		CN	Xinjiang	43.545	80.999	0
+Qorako‘l Shahri		UZ	Bukhara	39.507	63.849	0
+Qorao‘zak		UZ	Karakalpakstan	43.022	60.017	0
+Qorashina		UZ	Qashqadaryo	38.342	66.563	0
+Qoren		CN	Xinjiang	44.064	90.058	0
+Qorghalzhyn		KZ	Aqmola	50.584	70.019	0
+Qorovul		UZ	Xorazm Region	41.554	60.582	0
+Qorovulbozor Shahri		UZ	Bukhara	39.503	64.811	0
+Qozonketkan		UZ	Karakalpakstan	43.019	59.364	0
+Qo‘ng‘irot Shahri		UZ	Karakalpakstan	43.052	58.846	0
+Qo’shrabod		UZ	Samarqand Region	40.254	66.688	0

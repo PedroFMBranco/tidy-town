@@ -1,0 +1,75 @@
+Cairo	開羅	EG	Cairo	30.063	31.250	9607
+Changchun	長春	CN	Jilin	43.880	125.323	5691
+Changchun	長春市	CN	Jilin	43.880	125.323	5691
+Changchun	长春	CN	Jilin	43.880	125.323	5691
+Changchun	长春市	CN	Jilin	43.880	125.323	5691
+Cape Town	開普敦	ZA	Western Cape	-33.926	18.423	4773
+Changsha	長沙	CN	Hunan	28.199	112.971	3094
+Changsha	長沙市	CN	Hunan	28.199	112.971	3094
+Changsha	长沙	CN	Hunan	28.199	112.971	3094
+Changsha	长沙市	CN	Hunan	28.199	112.971	3094
+Minhang	闵行	CN	Shanghai	31.109	121.375	2717
+Jinzhou	锦州市	CN	Liaoning	41.108	121.142	1524
+Kayseri	開塞利	TR	Kayseri	38.732	35.485	1452
+Kaifeng	開封	CN	Henan	34.799	114.307	1452
+Kaifeng	開封市	CN	Henan	34.799	114.307	1452
+Changzhi	長治	CN	Shanxi	36.184	113.105	1215
+Changzhi	長治市	CN	Shanxi	36.184	113.105	1215
+Changzhi	长治	CN	Shanxi	36.184	113.105	1215
+Changzhi	长治市	CN	Shanxi	36.184	113.105	1215
+Zhenjiang	镇江	CN	Jiangsu	32.211	119.455	951
+Zhenjiang	镇江市	CN	Jiangsu	32.211	119.455	951
+Sialkot	锡亚尔科特	PK	Punjab	32.493	74.531	912
+Zhabei	闸北	CN	Shanghai	31.259	121.460	840
+Changning	长宁	CN	Shanghai	31.217	121.421	695
+Changsha	长沙	CN	Guangdong	22.381	112.685	688
+Changsha	长沙街道	CN	Guangdong	22.381	112.685	688
+Mangaluru	门格洛尔	IN	Karnataka	12.917	74.856	499
+Long Beach	長灘	US	California	33.767	-118.189	474
+Seeb	锡卜	OM	Muscat	23.670	58.189	471
+Nagasaki	長崎	JP	Nagasaki	32.750	129.883	409
+Nagasaki	長崎市	JP	Nagasaki	32.750	129.883	409
+Nagasaki	长崎市	JP	Nagasaki	32.750	129.883	409
+Nagano	長野	JP	Nagano	36.650	138.183	373
+Nagano	長野市	JP	Nagano	36.650	138.183	373
+Xilinhot	锡林浩特	CN	Inner Mongolia	43.939	116.070	350
+Xilinhot	锡林浩特市	CN	Inner Mongolia	43.939	116.070	350
+Kaesŏng	開城	KP	Kaesong	37.971	126.554	338
+Kaesŏng	開城市	KP	Kaesong	37.971	126.554	338
+Sariwŏn-si	開城	KP	North Hwanghae	38.507	125.756	310
+Nagaoka	長岡	JP	Niigata	37.450	138.850	267
+Nagaoka	長岡市	JP	Niigata	37.450	138.850	267
+Mönchengladbach	门兴格拉德巴赫	DE	North Rhine-Westphalia	51.185	6.442	262
+Changzheng	长征	CN	Shanghai	31.239	121.368	230
+Changzheng	长征镇	CN	Shanghai	31.239	121.368	230
+Xilin Hot	锡林浩特	CN	Inner Mongolia	43.967	116.033	213
+Xilin Hot	锡林浩特市	CN	Inner Mongolia	43.967	116.033	213
+Mentougou	门头沟	CN	Beijing	39.938	116.093	198
+Cẩm Phả	锦普市	VN	Quảng Ninh	21.010	107.273	190
+Zhenping	镇平	CN	Henan	33.035	112.228	182
+Zhenping	镇平城关镇	CN	Henan	33.035	112.228	182
+Fengcheng	长寿区	CN	Chongqing	29.826	107.060	176
+Cape Coral	開普科勒爾	US	Florida	26.563	-81.950	175
+Kamakura	镰仓市	JP	Kanagawa	35.311	139.547	173
+Syracuse	锡拉丘兹	US	New York	43.048	-76.147	144
+Mandya	門迪亞	IN	Karnataka	12.522	76.897	137
+Mandya	门迪亚	IN	Karnataka	12.522	76.897	137
+Gejiu	锡城	CN	Yunnan	23.361	103.154	136
+Kadoma	門真	JP	Osaka	34.738	135.574	132
+Kadoma	門真市	JP	Osaka	34.738	135.574	132
+Siracusa	锡拉库扎	IT	Sicily	37.075	15.287	122
+Mendoza	门多萨	AR	Mendoza	-32.889	-68.846	115
+Nagahama	長浜	JP	Shiga	35.383	136.267	114
+Nagahama	長浜市	JP	Shiga	35.383	136.267	114
+Silvassa	锡尔瓦萨	IN	Dadra and Nagar Haveli and Daman and Diu	20.274	72.997	98
+Changning	长宁	CN	Sichuan	28.578	104.921	81
+Zhenlai	镇赉	CN	Jilin	45.850	123.198	68
+Ixtapa-Zihuatanejo	锡瓦塔内霍	MX	Guerrero	17.643	-101.552	67
+Zhicheng	长兴县	CN	Zhejiang	31.008	119.909	64
+Zhaobaoshan	镇海	CN	Zhejiang	29.970	121.688	62
+Zhaobaoshan	镇海区	CN	Zhejiang	29.970	121.688	62
+Cayenne	開雲	GF	Guyane	4.938	-52.335	62
+Nagakute	長久手	JP	Aichi	35.173	137.057	60
+Changbai	长白	CN	Jilin	41.418	128.196	58
+Changling	长岭	CN	Jilin	44.273	123.976	56
+Menden	门登	DE	North Rhine-Westphalia	51.443	7.778	52

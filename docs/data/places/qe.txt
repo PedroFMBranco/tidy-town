@@ -1,0 +1,41 @@
+Karbala	Qerbelaja	IQ	Karbala	32.616	44.025	1219
+Kandahār	Qəndəhər	AF	Kandahar	31.613	65.710	523
+Kashgar	Qeshqer	CN	Xinjiang	39.467	75.987	507
+Kashgar	Qeshqer Shehiri	CN	Xinjiang	39.467	75.987	507
+Gaza	Qəzza	PS	Gaza Strip	31.502	34.467	410
+Kahramanmaraş	Qəhrəmanmaraş	TR	Kahramanmaraş	37.585	36.926	385
+Qazvin	Qəzvin	IR	Qazvin Province	36.269	50.004	334
+Qina	Qena	EG	Qena	26.164	32.727	253
+Konibodom	Qənibadam	TJ	Sughd	40.294	70.431	211
+Karaman	Qereman	TR	Karaman	37.181	33.215	175
+Qeładizê		IQ	Sulaymaniyah	36.183	45.130	141
+Kastamonu	Qestamonu	TR	Kastamonu	41.378	33.775	126
+Karabük	Qerebuk	TR	Karabük Province	41.205	32.628	125
+Ağrı	Qerekose	TR	Ağrı	39.715	43.040	124
+Kars	Qers	TR	Kars Province	40.598	43.085	97
+Gelendzhik	Qelencik	RU	Krasnodar Krai	44.580	38.066	51
+Qeshm		IR	Hormozgan	26.949	56.269	25
+Qeshlāq-e Jītū		IR	Tehran	35.448	51.607	8
+Qeshlāq-e Pā’īn		IR	Tehran	35.397	51.579	6
+Qeshlāq-e Malārd		IR	Tehran	35.642	50.978	5
+Qeshlāq Ākhūnd		IR	East Azerbaijan	37.359	46.020	5
+Qedumim		PS	West Bank	32.212	35.157	5
+Qeshlāq-e Chelqā’ī		IR	East Azerbaijan	37.320	46.101	3
+Qendër Skrapar		AL	Berat County	40.508	20.234	3
+Qey‘araq		IR	East Azerbaijan	38.064	47.229	2
+Qebchāq		IR	Tehran	35.658	50.916	2
+Qedar		PS	West Bank	31.754	35.311	2
+Qeshlāq-e Charkhlū		IR	Qazvin Province	35.801	49.801	1
+Qereshnik		AL	Berat County	40.763	20.010	1
+Qeshlāq		IR	Fars	30.563	53.023	1
+Qeqertarsuaq		GL	Sermersooq	62.117	-49.783	1
+Qezel Kand		IR	Razavi Khorasan	36.759	58.930	1
+Qeqertarsuaq		GL	Qeqertalik	69.247	-53.537	1
+Qeshlāq		IR	East Azerbaijan	37.773	45.871	1
+Qeshlāq-e Mūrānlū		IR	Qazvin Province	35.925	50.072	1
+Qeyşarābād		IR	Tehran	35.518	51.313	1
+Qelëz		AL	Shkodër County	42.090	19.895	0
+Qenterê		SY	Aleppo	36.563	36.728	0
+Qeredagh		IQ	Sulaymaniyah	35.307	45.391	0
+Qerret		AL	Shkodër County	42.053	19.837	0
+Qestorat		AL	Gjirokastër County	40.117	20.200	0

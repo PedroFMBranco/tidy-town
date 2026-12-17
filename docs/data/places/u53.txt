@@ -1,0 +1,462 @@
+Beijing	北京	CN	Beijing	39.907	116.397	18961
+Beijing	北京市	CN	Beijing	39.907	116.397	18961
+Karachi	卡拉奇	PK	Sindh	24.861	67.010	11624
+Nanjing	南京	CN	Jiangsu	32.062	118.778	9315
+Nanjing	南京市	CN	Jiangsu	32.062	118.778	9315
+Taipei	台北	TW	Taiwan	25.053	121.526	7872
+Taipei	台北市	TW	Taiwan	25.053	121.526	7872
+Nanning	南宁	CN	Guangxi	22.817	108.317	5977
+Nanning	南宁市	CN	Guangxi	22.817	108.317	5977
+Nanning	南寧	CN	Guangxi	22.817	108.317	5977
+Nanning	南寧市	CN	Guangxi	22.817	108.317	5977
+Kano	卡諾	NG	Kano State	12.000	8.517	4910
+Xiamen	厦门	CN	Fujian	24.480	118.082	4617
+Xiamen	厦门市	CN	Fujian	24.480	118.082	4617
+Nanhai	南海	CN	Guangdong	23.022	113.143	3667
+Casablanca	卡萨布兰卡	MA	Casablanca-Settat	33.588	-7.611	3666
+Shiyan	十堰	CN	Hubei	32.648	110.778	3460
+Shiyan	十堰市	CN	Hubei	32.648	110.778	3460
+Caracas	卡拉卡斯	VE	Distrito Federal	10.488	-66.879	3000
+Taichung	台中	TW	Taiwan	24.147	120.684	2850
+Taichung	台中市	TW	Taiwan	24.147	120.684	2850
+Baotou	包头	CN	Inner Mongolia	40.652	109.844	2762
+Baotou	包头市	CN	Inner Mongolia	40.652	109.844	2762
+Baotou	包頭	CN	Inner Mongolia	40.652	109.844	2762
+Baotou	包頭市	CN	Inner Mongolia	40.652	109.844	2762
+Gujranwala	古杰兰瓦拉	PK	Punjab	32.156	74.187	2511
+Cali	卡利	CO	Valle del Cauca Department	3.431	-76.520	2393
+Nanchang	南昌	CN	Jiangxi	28.684	115.853	2358
+Nanchang	南昌市	CN	Jiangxi	28.684	115.853	2358
+Nantong	南通	CN	Jiangsu	32.030	120.875	2273
+Nantong	南通市	CN	Jiangsu	32.030	120.875	2273
+Indore	印多尔	IN	Madhya Pradesh	22.718	75.833	1994
+Curitiba	古里提巴	BR	Paraná	-25.428	-49.273	1949
+Kakamega	卡卡梅加	KE	Kakamega County	0.284	34.752	1868
+Nanchong	南充	CN	Sichuan	30.795	106.085	1859
+Nanchong	南充市	CN	Sichuan	30.795	106.085	1859
+Tainan	台南	TW	Taiwan	22.993	120.205	1857
+Tainan	台南市	TW	Taiwan	22.993	120.205	1857
+Kaduna	卡杜納	NG	Kaduna State	10.526	7.439	1850
+Nanyang	南阳	CN	Henan	33.005	112.547	1812
+Nanyang	南阳市	CN	Henan	33.005	112.547	1812
+Nanyang	南陽	CN	Henan	33.005	112.547	1812
+Nanyang	南陽市	CN	Henan	33.005	112.547	1812
+Bhopal	博帕尔	IN	Madhya Pradesh	23.255	77.403	1798
+Warsaw	华沙	PL	Mazovia	52.230	21.012	1702
+Ludhiana	卢迪亚纳	IN	Punjab	30.912	75.854	1619
+Taizhou	台州	CN	Zhejiang	28.663	121.433	1486
+Taizhou	台州市	CN	Zhejiang	28.663	121.433	1486
+Karaj	卡拉季	IR	Alborz Province	35.833	50.992	1448
+Calgary	卡加利	CA	Alberta	51.050	-114.085	1307
+Calgary	卡尔加里	CA	Alberta	51.050	-114.085	1307
+Kananga	卡南加	CD	Kasai-Central	-5.896	22.417	1272
+Callao	卡亞俄	PE	Callao	-12.052	-77.135	1226
+Karbala	卡爾巴拉	IQ	Karbala	32.616	44.025	1219
+Pekanbaru	北干巴魯	ID	Riau	0.517	101.442	1168
+Xinxiang	南干道	CN	Henan	35.190	113.802	1047
+Köln	古龍	DE	North Rhine-Westphalia	50.933	6.950	1025
+Chiba	千葉	JP	Chiba	35.600	140.117	980
+Chiba	千葉市	JP	Chiba	35.600	140.117	980
+Guwahati	古瓦哈提	IN	Assam	26.184	91.746	962
+Kitakyushu	北九州	JP	Fukuoka	33.852	130.850	941
+Kitakyushu	北九州市	JP	Fukuoka	33.852	130.850	941
+Cartagena	卡塔赫纳	CO	Bolívar	10.398	-75.493	915
+Bobo-Dioulasso	博博迪乌拉索	BF	Hauts-Bassins	11.181	-4.295	905
+Indianapolis	印第安納波利斯	US	Indiana	39.768	-86.158	888
+Gurugram	古尔冈	IN	Haryana	28.460	77.026	887
+Gurugram	古爾岡	IN	Haryana	28.460	77.026	887
+Duque de Caxias	卡希亞斯公爵城	BR	Rio de Janeiro	-22.786	-43.312	866
+Yibin	叙州城	CN	Sichuan	28.759	104.640	836
+Yibin	叙府	CN	Sichuan	28.759	104.640	836
+Cagayan de Oro	卡加延德奥罗	PH	Northern Mindanao	8.482	124.647	742
+Bauchi	包奇	NG	Bauchi	10.310	9.844	694
+Washington	华盛顿特区	US	District of Columbia	38.895	-77.036	690
+Katsina	卡齐纳	NG	Katsina State	12.991	7.602	670
+Colombo	可倫坡	LK	Western Province	6.935	79.849	648
+Hwaseong-si	华城市	KR	Gyeonggi-do	37.207	126.817	641
+Borivli	包里瓦利	IN	Maharashtra	19.235	72.860	610
+Pokhara	博克拉	NP	Gandaki Pradesh	28.267	83.969	600
+Shuangyashan	双鴨山市	CN	Heilongjiang	46.677	131.133	600
+Shuangyashan	双鸭山	CN	Heilongjiang	46.677	131.133	600
+Shuangyashan	双鸭山市	CN	Heilongjiang	46.677	131.133	600
+Borama	博拉马	SO	Awdal	9.936	43.183	598
+Calamba	卡兰巴	PH	Calabarzon	14.212	121.165	575
+Kalaburagi	古尔伯加	IN	Karnataka	17.336	76.838	543
+Calabar	卡拉巴尔	NG	Cross River State	4.959	8.327	540
+Yuanping	原平	CN	Shanxi	38.715	112.757	526
+Yuanping	原平市	CN	Shanxi	38.715	112.757	526
+Beihai	北海	CN	Guangxi	21.483	109.115	525
+Beihai	北海市	CN	Guangxi	21.483	109.115	525
+Caxias do Sul	南卡希亞斯	BR	Rio Grande do Sul	-29.168	-51.179	480
+Kupang	古邦	ID	East Nusa Tenggara	-10.171	123.607	475
+Nanping	南平	CN	Fujian	26.645	118.174	468
+Nanping	南平市	CN	Fujian	26.645	118.174	468
+Kurnool	卡努尔	IN	Andhra Pradesh	15.829	78.036	460
+Kurnool	卡努爾	IN	Andhra Pradesh	15.829	78.036	460
+Namp’o	南浦	KP	Nampo	38.737	125.408	455
+Kahama	卡哈馬	TZ	Shinyanga	-3.833	32.600	454
+Bắc Giang	北江市	VN	Bac Ninh	21.273	106.195	450
+Gujangbagh	古江巴格	CN	Xinjiang	37.109	79.934	409
+Kuching	古晉	MY	Sarawak	1.550	110.333	403
+Kassala	卡薩拉	SD	Kassala	15.451	36.400	401
+Luhansk	卢甘斯克	UA	Luhansk	48.568	39.306	398
+Bologna	博洛尼亚	IT	Emilia-Romagna	44.494	11.339	395
+Kahramanmaraş	卡赫拉曼馬拉什	TR	Kahramanmaraş	37.585	36.926	385
+Seremban	双溪乌绒	MY	Negeri Sembilan	2.730	101.938	373
+Cascavel	卡斯卡韋爾	BR	Paraná	-24.956	-53.455	368
+Cleveland	卡夫蘭	US	Ohio	41.499	-81.695	365
+Cabimas	卡維馬斯	VE	Zulia	10.399	-71.452	352
+Kaluga	卡盧加	RU	Kaluga Oblast	54.531	36.270	341
+Lublin	卢布林	PL	Lublin	51.251	22.570	336
+Wŏnju	原州市	KR	Gangwon-do	37.351	127.945	333
+Kita	北区	JP	Tokyo	35.753	139.733	332
+Blida	卜利达	DZ	Blida	36.470	2.828	332
+Ganja	占贾	AZ	Gǝncǝ	40.682	46.361	331
+Canoas	卡諾阿斯	BR	Rio Grande do Sul	-29.918	-51.184	328
+Nantes	南特	FR	Pays de la Loire	47.217	-1.553	325
+Camaçari	卡馬薩里	BR	Bahia	-12.697	-38.324	322
+Cabuyao	卡布堯	PH	Calabarzon	14.273	121.126	309
+Juazeiro do Norte	北茹阿澤魯	BR	Ceará	-7.213	-39.315	306
+Pittsburgh	匹兹堡	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	匹茲堡	US	Pennsylvania	40.441	-79.996	304
+South Dublin	南都柏林郡	IE	Leinster	53.290	-6.342	301
+Boma	博馬	CD	Bas-Congo	-5.851	13.054	297
+Boma	博马	CD	Bas-Congo	-5.851	13.054	297
+Bergen	卑爾根	NO	Vestland	60.393	5.324	294
+Kabwe	卡布韦	ZM	Central Province	-14.447	28.446	289
+Katowice	卡托維治	PL	Silesia	50.260	19.022	287
+Katowice	卡托维兹	PL	Silesia	50.260	19.022	287
+Karlsruhe	卡尔斯鲁厄	DE	Baden-Wurttemberg	49.009	8.404	284
+Wollongong	卧龙岗	AU	New South Wales	-34.424	150.893	280
+Wollongong	卧龙岗市	AU	New South Wales	-34.424	150.893	280
+Qarshi	卡爾希	UZ	Qashqadaryo	38.861	65.789	278
+Ljubljana	卢布尔雅那	SI	Ljubljana	46.051	14.505	272
+Southampton	南安普敦	GB	England	50.904	-1.404	270
+North Shore	北岸市	NZ	Auckland	-36.800	174.750	259
+Beibei	北碚	CN	Chongqing	29.827	106.436	248
+Northampton	北安普顿	GB	England	52.250	-0.883	246
+Jiyuan	双桥	CN	Henan	35.089	112.588	242
+Jiyuan	双桥街道	CN	Henan	35.089	112.588	242
+Cabo Frio	卡波弗里奧	BR	Rio de Janeiro	-22.887	-42.026	238
+Kasulu	卡蘇盧	TZ	Kigoma	-4.577	30.102	238
+Boise	博伊西	US	Idaho	43.614	-116.203	236
+Bole	博乐	CN	Xinjiang	44.893	82.070	236
+Bole	博樂	CN	Xinjiang	44.893	82.070	236
+North Las Vegas	北拉斯維加斯	US	Nevada	36.199	-115.118	235
+Karur	卡魯爾	IN	Tamil Nadu	10.958	78.081	234
+Karur	卡鲁尔	IN	Tamil Nadu	10.958	78.081	234
+Bo	博城	SL	Southern Province	7.965	-11.738	234
+Lucena	卢塞纳	PH	Calabarzon	13.931	121.617	229
+Kamyanske	卡姆扬斯凯	UA	Dnipropetrovsk	48.517	34.606	227
+Changhua	半线	TW	Taiwan	24.069	120.551	227
+Luton	卢顿	GB	England	51.880	-0.417	225
+Minamirinkan	南林間	JP	Kanagawa	35.495	139.443	224
+Atsugi	厚木	JP	Kanagawa	35.443	139.369	224
+Atsugi	厚木市	JP	Kanagawa	35.443	139.369	224
+Atsugi	厚木町	JP	Kanagawa	35.443	139.369	224
+Kabinda	卡宾达	CD	Lomami	-6.138	24.482	219
+Kabinda	卡賓達	CD	Lomami	-6.138	24.482	219
+Cartagena	卡塔赫纳	ES	Murcia	37.602	-0.984	214
+Taito	台東	JP	Tokyo	35.707	139.779	211
+Taito	台東区	JP	Tokyo	35.707	139.779	211
+Gunan	古南	CN	Chongqing	29.023	106.648	208
+Gunan	古南镇	CN	Chongqing	29.023	106.648	208
+Nanchuan	南川区	CN	Chongqing	29.152	107.103	205
+Cabo San Lucas	卡布聖盧卡斯	MX	Baja California Sur	22.891	-109.912	203
+Cabo San Lucas	卡波圣卢卡斯	MX	Baja California Sur	22.891	-109.912	203
+Cabo San Lucas	卡波聖盧卡斯	MX	Baja California Sur	22.891	-109.912	203
+Cajamarca	卡哈馬卡	PE	Cajamarca Department	-7.164	-78.500	201
+Jaraguá do Sul	南雅拉瓜	BR	Santa Catarina	-26.486	-49.067	200
+Yuzhno-Sakhalinsk	南萨哈林斯克	RU	Sakhalin Oblast	46.954	142.736	199
+Capiatá	卡皮亞塔	PY	Central Department	-25.355	-57.445	199
+Kassel	卡塞尔	DE	Hesse	51.317	9.500	197
+Kassel	卡塞爾市	DE	Hesse	51.317	9.500	197
+Khammam	卡姆马姆	IN	Telangana	17.248	80.144	196
+Kayes	卡伊	ML	Kayes	14.448	-11.444	195
+Severodvinsk	北德文斯克	RU	Arkhangelskaya	64.558	39.830	194
+Castanhal	卡斯塔尼亞爾	BR	Pará	-1.294	-47.926	192
+Ciudad del Carmen	卡門城	MX	Campeche	18.646	-91.830	191
+Bolu	博盧	TR	Bolu	40.736	31.606	185
+Castelló de la Plana	卡斯特利翁-德拉普拉納	ES	Valencia	39.986	-0.049	184
+Guna	古納	IN	Madhya Pradesh	24.647	77.311	181
+Guna	古纳	IN	Madhya Pradesh	24.647	77.311	181
+Kasama	卡薩馬	ZM	Northern Province	-10.213	31.181	180
+Gulu	古盧	UG	Northern Region	2.775	32.299	177
+Karaman	卡拉曼	TR	Karaman	37.181	33.215	175
+Puerto Cabello	卡貝略港	VE	Carabobo	10.473	-68.013	174
+Cuddalore	古达罗尔	IN	Tamil Nadu	11.756	79.767	174
+Gurúè	古魯埃	MZ	Zambezia Province	-15.467	36.978	169
+Gurúè	古鲁埃	MZ	Zambezia Province	-15.467	36.978	169
+Calabozo	卡拉沃索	VE	Guárico	8.924	-67.429	169
+Carúpano	卡魯帕諾	VE	Sucre	10.665	-63.254	167
+Calama	卡拉馬	CL	Antofagasta	-22.457	-68.924	166
+Caxias	卡希亚斯	BR	Maranhão	-4.859	-43.356	164
+Kalemie	卡萊米	CD	Tanganyika	-5.947	29.195	161
+Cary	卡瑞	US	North Carolina	35.792	-78.781	160
+Catamarca	卡塔马卡	AR	Catamarca	-28.470	-65.785	159
+Nanpiao	南票	CN	Liaoning	41.098	120.748	157
+Örebro	厄勒布鲁	SE	Örebro	59.274	15.207	156
+Porbandar	博尔本德尔	IN	Gujarat	21.642	69.609	153
+Cagliari	卡利亚里	IT	Sardinia	39.231	9.119	149
+Cagliari	卡利亞里	IT	Sardinia	39.231	9.119	149
+Taishan	台城	CN	Guangdong	22.251	112.780	145
+Taishan	台城街道	CN	Guangdong	22.251	112.780	145
+Taishan	台山	CN	Guangdong	22.251	112.780	145
+Taishan	台山市	CN	Guangdong	22.251	112.780	145
+Botucatu	博图卡图	BR	São Paulo	-22.886	-48.445	145
+Nanjin	南津	CN	Chongqing	29.985	106.265	144
+Nanjin	南津街道	CN	Chongqing	29.985	106.265	144
+Bolton	博尔顿	GB	England	53.583	-2.433	141
+Koga	古河	JP	Ibaraki	36.183	139.717	139
+Koga	古河市	JP	Ibaraki	36.183	139.717	139
+Santa Cruz do Sul	南圣克鲁斯	BR	Rio Grande do Sul	-29.718	-52.426	138
+Pyay	卑謬市	MM	Bago Region	18.820	95.216	135
+Pyay	卑謬鎮	MM	Bago Region	18.820	95.216	135
+Pyay	卑谬镇	MM	Bago Region	18.820	95.216	135
+Carrollton	卡羅爾頓	US	Texas	32.954	-96.890	133
+Shuangcheng	双城	CN	Heilongjiang	45.380	126.307	131
+Nantou	南头	CN	Guangdong	22.722	113.293	130
+Nantou	南头镇	CN	Guangdong	22.722	113.293	130
+Kati	卡蒂	ML	Koulikoro	12.741	-8.068	130
+Nankana Sahib	南卡納薩希布	PK	Punjab	31.450	73.707	130
+Nankana Sahib	南卡纳沙希布	PK	Punjab	31.450	73.707	130
+Nankana Sahib	南卡纳萨希布	PK	Punjab	31.450	73.707	130
+Thousand Oaks	千橡市	US	California	34.171	-118.838	129
+Kamyshin	卡梅申	RU	Volgograd Oblast	50.089	45.413	129
+Shuanglonghu	双龙湖	CN	Chongqing	29.716	106.607	129
+Khanna	卡納	IN	Punjab	30.705	76.222	128
+Khanna	卡纳	IN	Punjab	30.705	76.222	128
+Kastamonu	卡斯塔莫努	TR	Kastamonu	41.378	33.775	126
+Karabük	卡拉比克	TR	Karabük Province	41.205	32.628	125
+Karabük	卡拉比克省	TR	Karabük Province	41.205	32.628	125
+Nancun	南村	CN	Shandong	36.533	120.134	124
+Kaya	卡亞	BF	Centre-Nord	13.088	-1.084	122
+Lianhe	南岔	CN	Heilongjiang	47.133	129.274	121
+Lianhe	南岔区	CN	Heilongjiang	47.133	129.274	121
+North Stamford	北史丹佛	US	Connecticut	41.138	-73.543	121
+Bottrop	博特罗普	DE	North Rhine-Westphalia	51.524	6.928	120
+Kitami	北見	JP	Hokkaido	43.803	143.891	119
+Kitami	北見市	JP	Hokkaido	43.803	143.891	119
+Cheltenham	卓特咸	GB	England	51.900	-2.080	119
+Nanbin	南宾	CN	Chongqing	29.999	108.109	119
+Nanbin	南宾镇	CN	Chongqing	29.999	108.109	119
+Handa	半田	JP	Aichi	34.883	136.933	118
+Handa	半田市	JP	Aichi	34.883	136.933	118
+Kadoma	卡多馬	ZW	Mashonaland West	-18.333	29.915	117
+Gulin	古蔺	CN	Sichuan	28.042	105.810	117
+Yelets	叶列茨	RU	Lipetsk Oblast	52.614	38.509	116
+Kasese	卡塞塞	UG	Western Region	0.183	30.083	115
+Beaumont	博蒙特	US	Texas	30.086	-94.102	115
+Vlorë	发罗拉	AL	Vlorë County	40.470	19.484	115
+Carlsbad	卡尔斯巴德	US	California	33.158	-117.351	115
+Ciudad Guzmán	古斯曼城	MX	Jalisco	19.704	-103.464	112
+Nandurbar	南杜尔巴尔	IN	Maharashtra	21.367	74.241	111
+Nandurbar	南杜爾巴爾	IN	Maharashtra	21.367	74.241	111
+Caen	卡昂	FR	Normandy	49.186	-0.359	111
+Jianchang	南城县	CN	Jiangxi	27.558	116.640	109
+Kalisz	卡利什	PL	Greater Poland	51.761	18.091	109
+Xuyong	叙永	CN	Sichuan	28.170	105.435	108
+North Charleston	北查尔斯顿	US	South Carolina	32.855	-79.975	108
+Castelar	卡斯特拉爾	AR	Buenos Aires	-34.651	-58.641	108
+Butterworth	北海	MY	Penang	5.399	100.364	108
+Butterworth	北海槟城	MY	Penang	5.399	100.364	108
+Nantou	南投	TW	Taiwan	23.916	120.664	106
+Nantou	南投市	TW	Taiwan	23.916	120.664	106
+Inzai	印西	JP	Chiba	35.835	140.164	105
+Inzai	印西市	JP	Chiba	35.835	140.164	105
+Nancy	南希	FR	Grand Est	48.684	6.185	105
+Toride	取手	JP	Ibaraki	35.900	140.083	105
+Toride	取手市	JP	Ibaraki	35.900	140.083	105
+Taitung	台東	TW	Taiwan	22.760	121.145	103
+Kani	可児	JP	Gifu	35.404	137.056	102
+Kani	可児市	JP	Gifu	35.404	137.056	102
+Kani	可兒市	JP	Gifu	35.404	137.056	102
+Iğdır	厄德尔	TR	Iğdır	39.924	44.045	102
+South Bend	南本德	US	Indiana	41.683	-86.250	102
+Huacheng	华城	CN	Guangdong	24.067	115.613	101
+Huacheng	华城镇	CN	Guangdong	24.067	115.613	101
+Qincheng	南丰县	CN	Jiangxi	27.213	116.530	100
+Kāsganj	卡斯甘傑	IN	Uttar Pradesh	27.809	78.646	99
+Kāsganj	卡斯甘杰	IN	Uttar Pradesh	27.809	78.646	99
+Kfar Saba	卡法薩巴	IL	Central District	32.175	34.907	99
+Kapurthala Town	卡普尔塔拉	IN	Punjab	31.380	75.381	99
+Kapurthala Town	卡普爾塔拉	IN	Punjab	31.380	75.381	99
+Caldas Novas	卡尔达斯诺瓦斯	BR	Goiás	-17.744	-48.628	99
+Cárdenas	卡爾德納斯	CU	Matanzas Province	23.036	-81.206	99
+Chitose	千歲市	JP	Hokkaido	42.819	141.652	98
+Chitose	千歳	JP	Hokkaido	42.819	141.652	98
+Chitose	千歳市	JP	Hokkaido	42.819	141.652	98
+Kars	卡爾斯	TR	Kars Province	40.598	43.085	97
+South Gate	南门	US	California	33.955	-118.212	96
+Cáceres	卡塞雷斯	ES	Extremadura	39.476	-6.372	96
+Cáceres	卡沙利斯	ES	Extremadura	39.476	-6.372	96
+Nanxi	南溪	CN	Sichuan	28.842	104.980	96
+Lod	卢德	IL	Central District	31.953	34.892	94
+Norrköping	北雪平	SE	Östergötland	58.594	16.183	94
+Shuangliao	双辽	CN	Jilin	43.511	123.501	94
+Carson	卡森	US	California	33.831	-118.282	93
+Boca Raton	博卡拉頓	US	Florida	26.359	-80.083	93
+Kalyani	卡利亚尼	IN	West Bengal	22.976	88.434	93
+Kitakami	北上	JP	Iwate	39.283	141.117	93
+Kitakami	北上市	JP	Iwate	39.283	141.117	93
+Stevenage	史提芬尼治	GB	England	51.902	-0.203	92
+Namyangju	南楊州市	KR	Gyeonggi-do	37.637	127.214	91
+Caratinga	卡拉廷加	BR	Minas Gerais	-19.790	-42.139	91
+Palmerston North	北帕莫斯顿	NZ	Manawatu-Wanganui	-40.356	175.611	90
+Guliston	古利斯坦	UZ	Sirdaryo Region	40.495	68.775	90
+Cáceres	卡塞雷斯	BR	Mato Grosso	-16.071	-57.679	90
+Cruzeiro do Sul	南克魯賽羅	BR	Acre	-7.628	-72.678	89
+Nandajie	南大街	CN	Chongqing	29.338	105.892	89
+Nandajie	南大街街道	CN	Chongqing	29.338	105.892	89
+Carmel	卡梅尔	US	Indiana	39.978	-86.118	89
+Val Dor	华都	MY	Penang	5.252	100.490	89
+Val Dor	华都村	MY	Penang	5.252	100.490	89
+Fort Smith	史密斯堡	US	Arkansas	35.386	-94.399	88
+North Vancouver	北溫哥華市	CA	British Columbia	49.316	-123.069	88
+Gusong	古宋	CN	Sichuan	28.313	105.238	88
+Gusong	古宋镇	CN	Sichuan	28.313	105.238	88
+Indio	印第奥	US	California	33.721	-116.217	88
+Gubkin	古布金	RU	Belgorod Oblast	51.284	37.535	87
+Caguas	卡瓜斯	PR	Caguas	18.234	-66.049	87
+Kitanagoya	北名古屋	JP	Aichi	35.247	136.878	86
+Nanfeng	南丰	CN	Guangdong	23.727	111.797	86
+Nanfeng	南丰镇	CN	Guangdong	23.727	111.797	86
+Kasserine	卡塞林	TN	Kasserine Governorate	35.168	8.837	84
+Karakol	卡拉科尔	KG	Issyk-Kul	42.490	78.392	84
+South Shields	南希尔兹	GB	England	54.999	-1.432	84
+Nanzhang Chengguanzhen	南漳城关镇	CN	Hubei	31.784	111.828	84
+Karauli	卡劳利	IN	Rajasthan	26.498	77.028	83
+Botafogo	博塔福古	BR	Rio de Janeiro	-22.951	-43.182	83
+Nangong	南宫	CN	Hebei	37.355	115.389	82
+Nakhon Sawan	北欖坡	TH	Nakhon Sawan	15.705	100.137	82
+Caldas	卡爾達斯	CO	Antioquia	6.091	-75.636	82
+Bolgatanga	博爾加坦加	GH	Upper East	10.786	-0.851	82
+Lucca	卢卡	IT	Tuscany	43.844	10.504	82
+Luzern	卢塞恩	CH	Lucerne	47.050	8.306	82
+Caçador	卡萨多尔	BR	Santa Catarina	-26.775	-51.015	79
+Carlisle	卡萊爾	GB	England	54.895	-2.938	78
+Youhao	友好	CN	Heilongjiang	47.853	128.836	78
+Youhao	友好区	CN	Heilongjiang	47.853	128.836	78
+Youhao	友好街道	CN	Heilongjiang	47.853	128.836	78
+Gurdaspur	古尔达斯布尔	IN	Punjab	32.039	75.403	78
+Gurdaspur	古爾達斯布爾	IN	Punjab	32.039	75.403	78
+Gurdaspur	古爾達斯普爾	IN	Punjab	32.039	75.403	78
+Castrop-Rauxel	卡斯特罗普-劳克塞尔	DE	North Rhine-Westphalia	51.557	7.312	78
+Canindé	卡宁德	BR	Ceará	-4.359	-39.312	77
+Karwar	卡尔瓦尔	IN	Karnataka	14.814	74.130	77
+Karwar	卡爾瓦爾	IN	Karnataka	14.814	74.130	77
+Kagoro	卡戈羅	NG	Kaduna State	9.608	8.390	77
+Kannauj	卡瑙杰	IN	Uttar Pradesh	27.055	79.919	77
+Yenakiyeve	叶纳基耶沃	UA	Donetsk	48.239	38.204	77
+Furukawa	古川市	JP	Miyagi	38.572	140.956	76
+Kalamazoo	卡拉马祖	US	Michigan	42.292	-85.587	76
+Beidao	北道	CN	Gansu	34.569	105.893	75
+Beidao	北道街道	CN	Gansu	34.569	105.893	75
+Nanma	南麻	CN	Shandong	36.185	118.155	74
+Nanma	南麻镇	CN	Shandong	36.185	118.155	74
+Bosaso	博萨索	SO	Bari	11.284	49.182	74
+Gucheng Chengguanzhen	古城城关镇	CN	Hubei	32.266	111.635	74
+Boynton Beach	博因顿海滩	US	Florida	26.525	-80.066	74
+Bocholt	博霍爾特	DE	North Rhine-Westphalia	51.839	6.615	74
+Kadiyivka	卡季伊夫卡	UA	Luhansk	48.568	38.644	73
+Kadiyivka	卡季耶夫卡	UA	Luhansk	48.568	38.644	73
+Beichengqu	北城区	CN	Inner Mongolia	40.439	113.154	72
+Beichengqu	北城区街道	CN	Inner Mongolia	40.439	113.154	72
+Rio do Sul	南河镇	BR	Santa Catarina	-27.214	-49.643	72
+Minami-Alps	南アルプス	JP	Yamanashi	35.616	138.463	72
+Qarasu	卡拉苏	CN	Xinjiang	44.203	80.416	71
+Bolpur	博尔普尔	IN	West Bengal	23.663	87.697	71
+Södertälje	南泰利耶	SE	Stockholm	59.196	17.625	71
+Jimo	即墨	CN	Shandong	36.390	120.462	71
+Jimo	即墨市	CN	Shandong	36.390	120.462	71
+Minamiarupusu	南アルプス市	JP	Yamanashi	35.609	138.465	69
+Villa Carlos Paz	卡洛斯帕斯鎮	AR	Cordoba	-31.418	-64.490	69
+Pittsburg	匹兹堡	US	California	38.028	-121.885	69
+Pittsburg	匹茲堡	US	California	38.028	-121.885	69
+Union City	友聯市	US	New Jersey	40.780	-74.024	69
+Boconó	博科諾	VE	Trujillo	9.254	-70.251	69
+Cabedelo	卡贝德卢	BR	Paraíba	-6.981	-34.834	69
+Stamford Hill	史丹佛山	GB	England	51.569	-0.073	68
+Shuangfengqiao	双凤桥	CN	Chongqing	29.719	106.627	68
+Shuangfengqiao	双凤桥街道	CN	Chongqing	29.719	106.627	68
+Camarillo	卡馬里奧	US	California	34.216	-119.038	68
+Camarillo	卡马里奥	US	California	34.216	-119.038	68
+Huajing	华泾	CN	Shanghai	31.122	121.449	67
+South San Francisco	南旧金山	US	California	37.655	-122.408	67
+South San Francisco	南舊金山	US	California	37.655	-122.408	67
+Chiyoda	千代田区	JP	Tokyo	35.684	139.751	67
+Karlskrona	卡尔斯克鲁纳	SE	Blekinge	56.162	15.587	67
+South Jordan	南乔丹	US	Utah	40.562	-111.930	67
+North Little Rock	北小岩城	US	Arkansas	34.770	-92.267	67
+North Little Rock	北小巖城	US	Arkansas	34.770	-92.267	67
+North Little Rock	北小石城	US	Arkansas	34.770	-92.267	67
+Cataguases	卡塔瓜西斯	BR	Minas Gerais	-21.389	-42.697	66
+Kitamoto	北本	JP	Saitama	36.033	139.538	66
+Calapan	卡拉潘	PH	Mimaropa	13.412	121.180	66
+Khatauli	卡陶利	IN	Uttar Pradesh	29.278	77.733	65
+Bognor Regis	博格諾里吉斯	GB	England	50.782	-0.680	64
+North Bergen	北伯根	US	New Jersey	40.804	-74.012	63
+Nanlong	南隆	CN	Sichuan	31.353	106.063	63
+Cajazeiras	卡雅泽拉斯	BR	Paraíba	-6.890	-38.555	63
+Lushnjë	卢什涅	AL	Fier County	40.942	19.705	63
+Kannur	卡努尔	IN	Kerala	11.868	75.358	63
+Kannur	卡努爾	IN	Kerala	11.868	75.358	63
+Acton	厄頓	GB	England	51.509	-0.276	62
+North Miami	北迈阿密	US	Florida	25.890	-80.187	62
+North Port	北港	US	Florida	27.044	-82.236	62
+Shuangyang	双阳	CN	Jilin	43.523	125.659	62
+Karlstad	卡尔斯塔德	SE	Värmland	59.379	13.504	61
+North Delta	北三角洲	CA	British Columbia	49.167	-122.917	61
+Towada	十和田	JP	Aomori	40.620	141.211	61
+Towada	十和田市	JP	Aomori	40.620	141.211	61
+Bor	博爾	RU	Nizhny Novgorod Oblast	56.359	44.073	61
+Casper	卡斯珀	US	Wyoming	42.867	-106.313	60
+Kathua	卡图阿	IN	Jammu and Kashmir	32.369	75.525	60
+North Lakhimpur	北勒金布尔	IN	Assam	27.235	94.104	60
+North Lakhimpur	北勒金布爾	IN	Assam	27.235	94.104	60
+Pucheng	南浦	CN	Fujian	27.923	118.533	60
+Pucheng	南浦镇	CN	Fujian	27.923	118.533	60
+Chikuma	千曲	JP	Nagano	36.527	138.089	59
+Chikuma	千曲市	JP	Nagano	36.527	138.089	59
+Minami-Sōma	南相馬	JP	Fukushima	37.629	140.979	59
+Kitahiroshima	北広島	JP	Hokkaido	42.976	141.567	59
+Kitahiroshima	北広島市	JP	Hokkaido	42.976	141.567	59
+Kitahiroshima	北廣島市	JP	Hokkaido	42.976	141.567	59
+Koga	古賀	JP	Fukuoka	33.733	130.467	59
+Carson City	卡森城	US	Nevada	39.164	-119.767	59
+Fort Beaufort	博福特港	ZA	Eastern Cape	-32.775	26.634	58
+Simpang Empat	十字港	MY	Perak	4.950	100.633	58
+El Menia	古莱阿	DZ	El Menia	30.576	2.884	57
+Caacupé	卡庫佩	PY	Cordillera Department	-25.386	-57.142	57
+Bobbili	博布比利	IN	Andhra Pradesh	18.574	83.359	57
+Borovichi	博羅維奇	RU	Novgorod Oblast	58.394	33.919	57
+Nantai	南台	CN	Liaoning	40.924	122.804	56
+Nantai	南台镇	CN	Liaoning	40.924	122.804	56
+Caleta Olivia	卡萊塔奧利維亞	AR	Santa Cruz	-46.448	-67.523	56
+Kaédi	卡埃迪	MR	Gorgol	16.151	-13.506	56
+Bozüyük	博聚于克	TR	Bilecik	39.908	30.037	55
+Minamiuonuma	南魚沼	JP	Niigata	37.083	138.874	55
+Nanzhou	南县	CN	Hunan	29.364	112.407	54
+Nanzhou	南洲	CN	Hunan	29.364	112.407	54
+Nanzhou	南洲镇	CN	Hunan	29.364	112.407	54
+Bom Despacho	博姆德斯帕科	BR	Minas Gerais	-19.736	-45.252	54
+Kavála	卡瓦拉	GR	East Macedonia and Thrace	40.940	24.407	54
+Kanakapura	卡納卡普拉	IN	Karnataka	12.547	77.420	54
+Kanakapura	卡纳卡普拉	IN	Karnataka	12.547	77.420	54
+Severomorsk	北莫爾斯克	RU	Murmansk	69.069	33.408	54
+Beauvais	博韦	FR	Hauts-de-France	49.433	2.083	53
+Tōkamachi	十日町	JP	Niigata	37.133	138.767	53
+Tōkamachi	十日町市	JP	Niigata	37.133	138.767	53
+Gummersbach	古梅尔斯巴赫	DE	North Rhine-Westphalia	51.026	7.565	53
+Beisu	北苏	CN	Hebei	38.155	114.807	53
+Beisu	北苏镇	CN	Hebei	38.155	114.807	53
+São Francisco do Sul	南圣弗朗西斯科	BR	Santa Catarina	-26.243	-48.638	53
+Boadilla del Monte	博阿迪利亚德尔蒙特	ES	Madrid	40.405	-3.878	53
+Caetité	卡埃蒂特	BR	Bahia	-14.069	-42.475	52
+Calvià	卡尔维亚	ES	Balearic Islands	39.566	2.506	52
+Bonita Springs	博尼塔温泉	US	Florida	26.340	-81.779	52
+Khagaul	卡高尔	IN	Bihar	25.579	85.046	52
+Khagaul	卡高爾	IN	Bihar	25.579	85.046	52
+Casa Grande	卡萨格兰德	US	Arizona	32.880	-111.757	51
+North Bay	北灣	CA	Ontario	46.317	-79.466	50
+Nanjian	南涧	CN	Yunnan	25.045	100.514	50

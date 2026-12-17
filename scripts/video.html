@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Tidy town, video</title><style>html,body{margin:0;background:#0d0f14;overflow:hidden}canvas{display:block;width:1080px;height:1350px}</style></head><body><canvas id="c" width="2160" height="2700"></canvas>
+<script type="module">
+// One fixed film, recorded by record.mjs. ?cities=barcelona,paris,venice,tokyo or ?cities=barcelona. render(t) draws the moment t and nothing else.
+import { CITIES } from '../docs/cities.js'
+import { prepare, mapPose, sheetPose, queue, landed, lengthOf, BACK } from '../docs/shapes.js'
+import { glDrawing } from '../docs/draw.js'
+import { m2 } from '../docs/poster.js'
+const ids = (new URLSearchParams(location.search).get('cities') || 'barcelona,paris,venice,tokyo').split(','), one = ids.length === 1
+const g = document.getElementById('c').getContext('2d'), FONT = '"Helvetica Neue",Helvetica,Arial,sans-serif', nf = (n) => n.toLocaleString('en'), START = 0.2, F = { stagger: 7, time: 1.5, lift: 0.35, curve: 1.25 }
+window.DURATION = 12.5; window.STILL = START + lengthOf(F)
+// Checked on the Spanish aerial survey (PNOA): this one outline covers a block of many separate buildings.
+const NOTES = { barcelona: (t) => `The red one, about ${m2(t.largest.m2)}, is a whole block mapped as one building` }
+const boxes = one ? [[48, 196, 984, 900]] : [[48, 178, 478, 430], [554, 178, 478, 430], [48, 726, 478, 430], [554, 726, 478, 430]]
+const panels = await Promise.all(ids.map(async (id, i) => {
+  const d = await (await fetch(`../docs/data/cities/${id}.json`)).json(), town = prepare(d.b.map(([kind, name, from, shape]) => ({ kind, name, from, shape }))), [x, y, w, h] = boxes[i], pad = one ? 10 : 6
+  const c = Object.assign(document.createElement('canvas'), { width: w * 2, height: h * 2 }), pen = glDrawing(c, { keep: true }), wait = queue(town, 'size')
+  pen.load(town); pen.fly(mapPose(town, w / 2, h / 2, Math.min(w, h) / 1000), sheetPose(town, 'size', { x: pad, y: pad, w: w - 2 * pad, h: h - 2 * pad }).pose, wait)
+  return { name: CITIES[id][0], town, c, pen, wait, x, y, w, h }
+}))
+function write(s, x, y, weight, px, ink, room, right) { for (; px > 14; px--) { g.font = `${weight} ${px}px ${FONT}`; if (g.measureText(s).width <= room) break } g.fillStyle = ink; g.textAlign = right ? 'right' : 'left'; g.fillText(s, x, y) }
+window.render = (t) => {
+  g.setTransform(2, 0, 0, 2, 0, 0); g.fillStyle = BACK; g.fillRect(0, 0, 1080, 1350)
+  write(one ? `${panels[0].name}, tidied up` : 'Four cities, tidied up', 48, 100, 700, 78, '#f1efe8', 984)
+  write('Every mapped building in one square km, lined up by size.', 48, one ? 152 : 148, 400, 35, '#c9c6bd', 984)
+  for (const p of panels) {
+    const { x, y, w, h, town } = p; g.fillStyle = '#10131b'; g.fillRect(x, y, w, h); p.pen.draw(w, h, t - START, F); g.drawImage(p.c, x, y, w, h)
+    const n = landed(p.wait, t - START, F), low = y + h + (one ? 56 : 46)
+    write(p.name, x, low, 700, one ? 48 : 40, '#f1efe8', w * 0.5)
+    write(n && n < town.n ? `${nf(n)} / ${nf(town.n)}` : `${nf(town.n)} ${one ? 'mapped ' : ''}buildings`, x + w, low, 700, one ? 44 : 31, '#ffd98a', w * 0.52, true)
+    write(`Half are smaller than about ${m2(town.median)}`, x, low + (one ? 46 : 38), 400, one ? 34 : 28, '#c9c6bd', w)
+    if (one && NOTES[ids[0]]) write(NOTES[ids[0]](town), x, low + 90, 400, 34, '#c9c6bd', w)
+  }
+  write('Colour is footprint area, small (blue) to large (red). Maps are 1 km across, rows are scaled to fit.', 48, 1290, 400, 22, '#97948c', 984)
+  write('Buildings © OpenStreetMap contributors, Overture Maps Foundation (ODbL). After Armelle Caron’s sorted cities.', 48, 1320, 400, 22, '#97948c', 984)
+}
+render(0); window.READY = true
+</script></body></html>

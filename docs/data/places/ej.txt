@@ -1,0 +1,167 @@
+Kariega	Ejtenkhakhe	ZA	Eastern Cape	-33.756	25.401	291
+Yei	Ej	SS	Central Equatoria	4.094	30.676	261
+Eindhoven	Ejndgoven	NL	North Brabant	51.441	5.478	236
+Laayoune	Ejbei Uad el Aabd	EH		27.142	-13.188	196
+Ejigbo		NG	Osun State	7.903	4.314	138
+Ejido		VE	Mérida	8.547	-71.241	121
+Ajax	Ejdzaks	CA	Ontario	43.850	-79.033	120
+Ezeiza	eje'ija	AR	Buenos Aires	-34.854	-58.525	115
+Edison	ejison	US	New Jersey	40.519	-74.412	103
+Rosarito	Ejido Mazatlan El Rosarito	MX	Baja California	32.360	-117.046	101
+Yeysk	Ejs'k	RU	Krasnodar Krai	46.693	38.279	88
+Yeysk	Ejsk	RU	Krasnodar Krai	46.693	38.279	88
+El Ejido	Ejido	ES	Andalusia	36.776	-2.815	85
+Avondale	Ejvondejl	US	Arizona	33.436	-112.350	81
+Aylesbury	Ejlsberi	GB	England	51.817	-0.815	75
+Ejura		GH	Ashanti	7.386	-1.356	71
+Ames	Ejms	US	Iowa	42.035	-93.620	65
+Ames	Ejmso	US	Iowa	42.035	-93.620	65
+Eilat	Ejlat	IL	Southern District	29.558	34.948	56
+Eilat	Ejlato	IL	Southern District	29.558	34.948	56
+Ejea de los Caballeros		ES	Aragon	42.126	-1.137	17
+Ejido de Tequisistlán Primero		MX	México	19.603	-98.963	10
+Ejirin		NG	Lagos	6.614	3.900	9
+Ejido San Lorenzo Cuauhtenco		MX	México	19.301	-99.750	8
+Ejido Benito Juárez		MX	Chihuahua	30.149	-106.884	6
+Ejido Hermosillo		MX	Baja California	32.512	-114.923	5
+Ejido la Ventana		MX	Sinaloa	24.014	-106.852	5
+Ejbār Kolā		IR	Māzandarān	36.456	52.454	4
+Ejby		DK	Zealand	55.486	12.082	3
+Ejido San Carlos		MX	Coahuila	29.033	-100.906	3
+Ejido Loma de Malacota		MX	México	19.658	-99.671	3
+Ejido Sinaloa		MX	Baja California	32.546	-115.271	3
+Ejido Lázaro Cárdenas		MX	Baja California	32.606	-115.020	2
+Ejido de Mozoquilpan		MX	México	19.424	-99.528	2
+Ejido de Dolores		MX	México	19.431	-99.613	2
+Ejido Javier Rojo Gómez		MX	Baja California	32.494	-116.822	2
+Ejido la Soledad		MX	México	19.645	-100.106	2
+Ejido Nuevo		MX	Guerrero	16.974	-99.737	2
+Ejido Quintana Roo		MX	Baja California	32.469	-115.084	2
+Ejido Ohuira		MX	Sinaloa	25.717	-108.978	2
+Ejido el Vergel		MX	Chihuahua	26.476	-106.388	2
+Ejby		DK	South Denmark	55.430	9.930	2
+Ejby		DK	Zealand	55.689	11.847	2
+Ejido del Tunal Nenaxi		MX	México	19.744	-99.909	2
+Ejido Cajón Ojo de Agua Número Dos		MX	Sinaloa	22.900	-105.971	2
+Ejido el Saucillo		MX	San Luis Potosí	21.837	-100.995	2
+Ejido Jiquilpan		MX	Baja California	32.501	-115.064	2
+Ejido Mayocoba		MX	Sinaloa	25.939	-109.222	2
+Ejido Plan de Ayala		MX	Baja California	32.220	-115.032	2
+Ejido Yucatán		MX	Baja California	32.605	-115.093	2
+Ejido de la Finca		MX	México	18.886	-99.627	2
+Ejido Durango		MX	Baja California	32.248	-115.252	2
+Ejido la Joya		MX	Guanajuato	21.143	-101.739	2
+Ejido Saltillo		MX	Baja California	32.424	-115.125	2
+Ejido Gogorrón (Ex-Hacienda de Gogorrón)		MX	San Luis Potosí	21.840	-100.911	2
+Ejido de San Mateo Coapexco		MX	México	18.949	-99.643	2
+Ejido Benito Juárez		MX	Sinaloa	25.774	-109.033	2
+Ejido Pátzcuaro		MX	Baja California	32.351	-115.066	2
+Ejido Sonora		MX	Baja California	32.287	-115.232	2
+Ejido del Tejocote		MX	México	19.485	-99.278	1
+Ejido Vicente Guerrero		MX	Baja California	32.396	-115.141	1
+Ejido de Coscomate del Progreso		MX	México	19.934	-99.547	1
+Ejutla		MX	Jalisco	19.906	-104.162	1
+Ejido los Huastecos		MX	San Luis Potosí	21.959	-98.650	1
+Ejido Palma (Ejido San Francisco)		MX	México	19.569	-99.409	1
+Ejido de Guadalupe		MX	México	19.637	-99.271	1
+Ejido Jesús María		MX	Guanajuato	21.142	-100.912	1
+Ejido Viejo		MX	Guerrero	16.948	-99.947	1
+Ejido San José Xilatzén		MX	San Luis Potosí	21.675	-98.927	1
+Ejido Tosalibampo		MX	Sinaloa	25.981	-109.113	1
+Ejido Hidalgo		MX	Zacatecas	22.301	-102.039	1
+Ejido Ojo de Agua		MX	Baja California	32.476	-116.789	1
+Ejido la Pitahaya (Santo Domingo)		MX	San Luis Potosí	21.606	-100.761	1
+Ejido General Leandro Valle		MX	Baja California	30.622	-115.966	1
+Ejido Zaragoza		MX	Zacatecas	23.948	-103.663	1
+Ejido la Piña (Maromilla)		MX	Veracruz	19.029	-96.784	1
+Ejidal		MX	Veracruz	18.904	-96.226	1
+Ejido San Diego		MX	México	19.413	-99.825	1
+Ejido San Cristóbal		MX	México	19.543	-98.894	1
+Ejido el Rosario		MX	Michoacán	19.572	-100.277	1
+Ejido Netzahualcóyotl		MX	Baja California	32.624	-115.062	1
+Ejido el Castillo		MX	México	19.436	-99.306	1
+Ejido Toluca		MX	Baja California	32.430	-115.083	1
+Ejido Tabasco		MX	Baja California	32.562	-114.926	1
+Ejido la Guayana (Rancho Seco)		MX	Aguascalientes	21.980	-102.273	1
+Ejido Miraflores		MX	México	19.570	-99.397	1
+Ejido Doctor Alberto Oviedo Mota (El Indiviso)		MX	Baja California	32.024	-114.984	1
+Ejido Guanajuato		MX	Baja California	32.518	-115.338	1
+Ejido la Arrocera		MX	Sinaloa	24.464	-107.384	1
+Ejido de Teyahualco		MX	México	19.649	-99.147	1
+Ejido Convención de Aguascalientes		MX	Sinaloa	24.758	-107.633	1
+Ejido Tierra y Libertad Número Dos		MX	Sinaloa	24.495	-107.313	1
+Ejido Tres Barrancas		MX	México	19.336	-99.796	1
+Ejido Atlatongo		MX	México	19.673	-98.899	1
+Ejido Chiapas 1		MX	Baja California	32.500	-114.963	1
+Ejido Patria		MX	Querétaro	20.870	-100.170	1
+Ejido de Mañi		MX	México	19.563	-99.667	1
+Ejido Santa María Tianguistenco (Ejido el Rosario)		MX	México	19.654	-99.268	1
+Ejido Tehuantepec		MX	Baja California	32.550	-115.030	1
+Ejido la Virgen		MX	México	19.597	-100.053	1
+Ejido el Marítimo		MX	Baja California	32.237	-115.154	1
+Ejido la Purísima		MX	México	19.554	-99.722	1
+Ejido la Reforma		MX	San Luis Potosí	22.017	-98.465	1
+Ejido Figueroa		MX	Sinaloa	25.680	-108.656	1
+Ejido de Tenería (El Llano)		MX	México	18.957	-99.566	1
+Ejido de Atotonilco		MX	México	19.700	-99.851	1
+Ejido Gregorio Vázquez Moreno (San Joachín)		MX	Sinaloa	22.966	-106.136	1
+Ejido Mezquital		MX	Baja California	32.498	-114.890	1
+Ejido Louisiana		MX	Sinaloa	25.803	-109.064	1
+Ejido Tlaxcala		MX	Baja California	32.446	-115.113	1
+Ejido San Luis Potosí		MX	Baja California	32.509	-115.129	1
+Ejido San Marcos Yachihuacaltepec		MX	México	19.378	-99.718	1
+Ejpovice		CZ	Plzeň Region	49.746	13.514	1
+Ejido los Jarros		MX	México	19.591	-99.355	1
+Ejido Distrito Federal		MX	Baja California	32.494	-115.038	1
+Ejido de la Concepción de los Baños Primero		MX	México	19.696	-99.859	1
+Ejido Dolores		MX	Guanajuato	21.166	-100.939	1
+Ejido Mezquitillo (La Curva)		MX	Sinaloa	24.475	-107.386	1
+Ejido la Palma (La Palma)		MX	México	19.824	-99.869	1
+Ejido de Miahuatlán		MX	México	19.316	-100.289	1
+Ejido de Jalpan		MX	Puebla	20.459	-97.911	1
+Ejido el Quemadito		MX	Sinaloa	24.698	-107.415	1
+Ejido Atoyac		MX	México	19.227	-98.849	1
+Ejido el Choropo (Colonia Colorado Número Uno)		MX	Baja California	32.528	-115.415	1
+Ejido Vega de San Marcos		MX	Veracruz	20.200	-96.939	1
+Ejido Plan Nacional Agrario		MX	Baja California	31.078	-114.886	1
+Ejido de San Sebastián		MX	México	19.669	-98.841	1
+Ejido la Hincada		MX	San Luis Potosí	22.106	-99.208	1
+Ejido Cañada Colotla		MX	Puebla	20.566	-97.919	1
+Ejido Jalapa		MX	Baja California	32.466	-115.198	1
+Ejido Culiacán (Culiacancito)		MX	Sinaloa	24.003	-107.029	1
+Ejido de Cazahuatal		MX	Morelos	18.882	-99.156	1
+Ejido La Noria		MX	Veracruz	20.937	-97.796	1
+Ejido Chihuahua		MX	Baja California	32.487	-115.240	1
+Ejido San Pablo		MX	Querétaro	20.666	-100.413	1
+Ejido México		MX	Baja California	32.514	-114.976	1
+Ejido San Pablito (Paraje San Pablito)		MX	México	19.669	-99.119	1
+Ejido el Barrancón		MX	San Luis Potosí	21.672	-98.860	1
+Ejido San Lucas		MX	Baja California Sur	27.222	-112.224	1
+Ejido Carrizal Viejo		MX	Puebla	20.523	-97.879	1
+Ejidos de Beltrán Cuautlalpan		MX	México	19.455	-98.920	1
+Ejido Tamaulipas		MX	Baja California	32.550	-115.232	1
+Ejido la Paloma		MX	Sinaloa	24.841	-107.655	1
+Ejido Ixpuchiapan		MX	México	18.947	-99.573	1
+Ejido Mezquitillo Número Dos		MX	Sinaloa	24.510	-107.387	1
+Ejido Irapuato		MX	Baja California	32.594	-115.125	1
+Ejido Guadalupe Victoria		MX	Veracruz	17.644	-95.089	1
+Ejido Mezquitillo (Chapeteado)		MX	Sinaloa	24.482	-107.440	1
+Ejido Guadalajara		MX	Baja California	32.546	-114.866	1
+Ejido de Agua Blanca (Cerro Alto)		MX	Hidalgo	20.325	-98.373	1
+Ejido la Venta Cuautlalpan		MX	México	19.419	-98.874	1
+Ejido de Pomas (Poblado de Dolores)		MX	Michoacán	19.837	-100.443	1
+Ejido Hueytamalco		MX	Puebla	19.874	-97.313	1
+Ejido San Martín		MX	México	19.713	-98.831	1
+Ejido Tepeyac (Campo Dos)		MX	Sonora	27.481	-110.017	1
+Ejido los Naranjos		MX	Veracruz	18.967	-96.858	1
+Ejido de San Juan Jalpa		MX	México	19.692	-99.911	1
+Ejido Hernández Álvarez		MX	Guanajuato	21.502	-101.218	1
+Ejido Monte Verde		MX	Veracruz	17.669	-95.140	1
+Ejido Abelardo L. Rodríguez		MX	Sinaloa	25.723	-108.526	1
+Ejido Rancho Alegre		MX	Veracruz	21.718	-98.352	1
+Ejido de Moras		MX	San Luis Potosí	22.300	-100.997	1
+Ejido Mérida		MX	Baja California	32.660	-114.919	1
+Ejido de Santa María Nativitas		MX	México	19.572	-99.637	1
+Ejido Santiago		MX	México	19.700	-99.265	1
+Ejulve		ES	Aragon	40.776	-0.553	0
+Ejeme		ES	Castille and León	40.767	-5.538	0

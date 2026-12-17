@@ -1,0 +1,11 @@
+Lviv		UA	Lviv	49.838	24.023	986
+Lviv	Lvivo	UA	Lviv	49.838	24.023	986
+Lviv	Lvov	UA	Lviv	49.838	24.023	986
+Lviv	Lvova	UA	Lviv	49.838	24.023	986
+Lviv	Lvovas	UA	Lviv	49.838	24.023	986
+Lviv	lvovi	UA	Lviv	49.838	24.023	986
+Lviv	lvyv	UA	Lviv	49.838	24.023	986
+Lvea Leu		KH	Kampong Cham	12.345	105.285	7
+Lvea		KH	Siem Reap	13.485	103.714	3
+Lvove		UA	Kherson	46.794	33.155	3
+Lvea Sa		KH	Kandal	11.455	105.190	2

@@ -1,0 +1,2837 @@
+Lagos	Logos	NG	Lagos	6.454	3.395	15388
+Lahore	Lohur	PK	Punjab	31.558	74.351	13004
+Cairo	Lo Cayiro	EG	Cairo	30.063	31.250	9607
+London		GB	England	51.509	-0.126	8962
+London	Lodoni	GB	England	51.509	-0.126	8962
+London	Londain	GB	England	51.509	-0.126	8962
+London	Londan	GB	England	51.509	-0.126	8962
+London	Londar	GB	England	51.509	-0.126	8962
+London	Londe	GB	England	51.509	-0.126	8962
+London	Londen	GB	England	51.509	-0.126	8962
+London	Londin	GB	England	51.509	-0.126	8962
+London	Londinium	GB	England	51.509	-0.126	8962
+London	Londino	GB	England	51.509	-0.126	8962
+London	Londn	GB	England	51.509	-0.126	8962
+London	London osh	GB	England	51.509	-0.126	8962
+London	Londona	GB	England	51.509	-0.126	8962
+London	Londonas	GB	England	51.509	-0.126	8962
+London	Londoni	GB	England	51.509	-0.126	8962
+London	Londono	GB	England	51.509	-0.126	8962
+London	Londons	GB	England	51.509	-0.126	8962
+London	Londonu	GB	England	51.509	-0.126	8962
+London	Londra	GB	England	51.509	-0.126	8962
+London	Londres	GB	England	51.509	-0.126	8962
+London	Londrez	GB	England	51.509	-0.126	8962
+London	Londri	GB	England	51.509	-0.126	8962
+London	Londro	GB	England	51.509	-0.126	8962
+London	Londye	GB	England	51.509	-0.126	8962
+London	Londyn	GB	England	51.509	-0.126	8962
+London	Lonn	GB	England	51.509	-0.126	8962
+London	Lonton	GB	England	51.509	-0.126	8962
+London	Lontoo	GB	England	51.509	-0.126	8962
+London	Lontra	GB	England	51.509	-0.126	8962
+London	Loundres	GB	England	51.509	-0.126	8962
+Cape Town	Lo Cap	ZA	Western Cape	-33.926	18.423	4773
+Los Angeles		US	California	34.052	-118.244	3821
+Los Angeles	Lok-chham-ki	US	California	34.052	-118.244	3821
+Los Angeles	Los Anceləs	US	California	34.052	-118.244	3821
+Los Angeles	Los And'eles	US	California	34.052	-118.244	3821
+Los Angeles	Los Andzelas	US	California	34.052	-118.244	3821
+Los Angeles	Los Andzeles	US	California	34.052	-118.244	3821
+Los Angeles	Los Andzheles	US	California	34.052	-118.244	3821
+Los Angeles	Los Andzhelis	US	California	34.052	-118.244	3821
+Los Angeles	Los Anjeles	US	California	34.052	-118.244	3821
+Los Angeles	Los Antzeles	US	California	34.052	-118.244	3821
+Los Angeles	Los Anxheles	US	California	34.052	-118.244	3821
+Los Angeles	Los Anxhelos	US	California	34.052	-118.244	3821
+Los Angeles	Los Anzeles	US	California	34.052	-118.244	3821
+Los Angeles	Los Anzheles	US	California	34.052	-118.244	3821
+Los Angeles	Los-Andzhehles	US	California	34.052	-118.244	3821
+Los Angeles	Los-Angeleso	US	California	34.052	-118.244	3821
+Los Angeles	Los-Anzheles shaary	US	California	34.052	-118.244	3821
+Los Angeles	Losandzelosa	US	California	34.052	-118.244	3821
+Los Angeles	los-anjelesi	US	California	34.052	-118.244	3821
+Los Angeles	losa enjelasa	US	California	34.052	-118.244	3821
+Los Angeles	losa enjelisa	US	California	34.052	-118.244	3821
+Los Angeles	losa enjelsa	US	California	34.052	-118.244	3821
+Los Angeles	loseuaenjelleseu	US	California	34.052	-118.244	3821
+Los Angeles	loseuenjelleseu	US	California	34.052	-118.244	3821
+Madrid	Los Madriles	ES	Madrid	40.416	-3.703	3256
+Luanda	Loanda	AO	Luanda	-8.837	13.234	2776
+Luanda	Louanda	AO	Luanda	-8.837	13.234	2776
+Luanda	Louanta	AO	Luanda	-8.837	13.234	2776
+Rome	loma	IT	Lazio	41.892	12.511	2319
+Lusaka	Lousaka	ZM	Lusaka Province	-15.407	28.287	2212
+Lusaka	Louzaka	ZM	Lusaka Province	-15.407	28.287	2212
+Lomé		TG	Maritime	6.129	1.222	2188
+Lomé	Lomee	TG	Maritime	6.129	1.222	2188
+Lomé	Lomeo	TG	Maritime	6.129	1.222	2188
+Luoyang	Lo-yand	CN	Henan	34.673	112.437	1391
+Luoyang	Lo-yang	CN	Henan	34.673	112.437	1391
+Luoyang	Lo-yang-hsien	CN	Henan	34.673	112.437	1391
+Luoyang	Lo-yang-shih	CN	Henan	34.673	112.437	1391
+Luoyang	Lojan	CN	Henan	34.673	112.437	1391
+Luoyang	Lojan shaary	CN	Henan	34.673	112.437	1391
+Luoyang	Lojang	CN	Henan	34.673	112.437	1391
+Luoyang	Lok-iong	CN	Henan	34.673	112.437	1391
+Luoyang	Lok-iong-chhi	CN	Henan	34.673	112.437	1391
+Luoyang	Louogian'nk	CN	Henan	34.673	112.437	1391
+Luoyang	loiani	CN	Henan	34.673	112.437	1391
+Luohe	Lo-he	CN	Henan	33.574	114.033	1295
+Luohe	Lo-ho	CN	Henan	33.574	114.033	1295
+Luohe	Lo-ho-chai	CN	Henan	33.574	114.033	1295
+Luohe	Lo-ho-shih	CN	Henan	33.574	114.033	1295
+Luohe	Lokheh	CN	Henan	33.574	114.033	1295
+Maputo	Lourenco Marques	MZ	Maputo City	-25.966	32.583	1255
+Rostov-on-Don	loseutopeunadonu	RU	Rostov	47.220	39.708	1130
+Longyan		CN	Fujian	25.075	117.018	1025
+Longyan	Long Nham	CN	Fujian	25.075	117.018	1025
+Longyan	Longyan Shi	CN	Fujian	25.075	117.018	1025
+Longyan	Longyen shehiri	CN	Fujian	25.075	117.018	1025
+Longyan	long yan	CN	Fujian	25.075	117.018	1025
+Longyan	long yan shi	CN	Fujian	25.075	117.018	1025
+Luzhou	Lo Chau	CN	Sichuan	28.890	105.426	999
+Luzhou	Lo-chiu-chhi	CN	Sichuan	28.890	105.426	999
+Rosario	losalio	AR	Santa Fe	-32.947	-60.639	948
+Laibin	Loi-pin-su	CN	Guangxi	23.747	109.222	910
+Rotterdam	loteleudam	NL	South Holland	51.922	4.479	868
+Leshan	Lo-shan	CN	Sichuan	29.562	103.764	663
+Leshan	Lo-shan-hsien	CN	Sichuan	29.562	103.764	663
+Leshan	Lok-san-chhi	CN	Sichuan	29.562	103.764	663
+Leshan	Lok-sang	CN	Sichuan	29.562	103.764	663
+Las Vegas	Los Vegas	US	Nevada	36.175	-115.137	642
+Łódź		PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	Lo-tsu	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	Lodz' osh	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	Lodza	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	Lodze	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	Lodzia	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	Lodzo	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	Log	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	Loj	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	Lotz	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	lodzi	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	lorza	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	loza	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	loዝ	PL	Łódź Voivodeship	51.771	19.474	640
+Louisville		US	Kentucky	38.254	-85.759	624
+Louisville	Louisville-Jefferson County	US	Kentucky	38.254	-85.759	624
+Londrina		BR	Paraná	-23.310	-51.163	581
+Londrina	londeulina	BR	Paraná	-23.310	-51.163	581
+Londrina	long de li na	BR	Paraná	-23.310	-51.163	581
+Leeds	Loidis	GB	England	53.796	-1.548	536
+Loni		IN	Uttar Pradesh	28.751	77.290	516
+Loni	Lone	IN	Uttar Pradesh	28.751	77.290	516
+Banan	Longzhouwan	CN	Chongqing	29.379	106.540	509
+Banan	long zhou wan	CN	Chongqing	29.379	106.540	509
+Loudi		CN	Hunan	27.734	111.994	497
+Loudi	Lo-te-chhi	CN	Hunan	27.734	111.994	497
+Loudi	Lou-ti	CN	Hunan	27.734	111.994	497
+Loudi	Lou-ti-chen	CN	Hunan	27.734	111.994	497
+Loudi	Lou-ti-shih	CN	Hunan	27.734	111.994	497
+Loudi	lou di	CN	Hunan	27.734	111.994	497
+Loudi	lou di shi	CN	Hunan	27.734	111.994	497
+Ciudad López Mateos	Lopez Mateos	MX	México	19.544	-99.234	489
+Raleigh	lolli	US	North Carolina	35.772	-78.639	482
+East London	Londinium Orientale	ZA	Eastern Cape	-33.015	27.912	479
+East London	London	ZA	Eastern Cape	-33.015	27.912	479
+Long Beach		US	California	33.767	-118.189	474
+Long Beach	Lon'nk Bits	US	California	33.767	-118.189	474
+Long Beach	Long Bich	US	California	33.767	-118.189	474
+Long Beach	Long Bijch	US	California	33.767	-118.189	474
+Long Beach	Long Bycas	US	California	33.767	-118.189	474
+Long Beach	Longbica	US	California	33.767	-118.189	474
+Long Beach	Lonq Bic	US	California	33.767	-118.189	474
+Long Beach	long-bichi	US	California	33.767	-118.189	474
+Long Beach	longbichi	US	California	33.767	-118.189	474
+Longshan		CN	Jilin	42.885	125.137	465
+Longshan	long shan	CN	Jilin	42.885	125.137	465
+Luxor	Louksor	EG	Luxor	25.699	32.642	422
+Luxor	Louxor	EG	Luxor	25.699	32.642	422
+Luxor	Loxor	EG	Luxor	25.699	32.642	422
+London		CA	Ontario	42.983	-81.233	422
+London	Londonas	CA	Ontario	42.983	-81.233	422
+London	Londono	CA	Ontario	42.983	-81.233	422
+London	londoni	CA	Ontario	42.983	-81.233	422
+Alor Setar	Loqstaq	MY	Kedah	6.121	100.360	418
+Luhansk	Loehansk	UA	Luhansk	48.568	39.306	398
+Luhansk	Louchansk	UA	Luhansk	48.568	39.306	398
+Luhansk	Louhansk	UA	Luhansk	48.568	39.306	398
+Tanga	Longa	TZ	Tanga	-5.069	39.099	393
+Lobito		AO	Benguela	-12.364	13.536	393
+Lobito	Lobita	AO	Benguela	-12.364	13.536	393
+Lobito	Lobitas	AO	Benguela	-12.364	13.536	393
+Lobito	Lobitu	AO	Benguela	-12.364	13.536	393
+Lobito	Lompito	AO	Benguela	-12.364	13.536	393
+Lobito	lo bi to	AO	Benguela	-12.364	13.536	393
+Lobito	lopitu	AO	Benguela	-12.364	13.536	393
+Long Bien		VN	Hanoi	21.033	105.900	348
+Logan City		AU	Queensland	-27.639	153.109	345
+Logan City	logani	AU	Queensland	-27.639	153.109	345
+Lublin	Loumplin	PL	Lublin	51.251	22.570	336
+Brent	London Borough of Brent	GB	England	51.553	-0.302	329
+Brent	Londonska opshtina Brent	GB	England	51.553	-0.302	329
+Roodepoort	lodepoleuteu	ZA	Gauteng	-26.163	27.872	326
+Cincinnati	Losantiville	US	Ohio	39.127	-84.514	311
+Rosetta	lojeta	EG	Beheira	31.400	30.417	302
+Long Xuyên		VN	An Giang	10.386	105.435	286
+Long Xuyên	Long Suehn	VN	An Giang	10.386	105.435	286
+Long Xuyên	Long Swiyen	VN	An Giang	10.386	105.435	286
+Long Xuyên	Long-Shuyen	VN	An Giang	10.386	105.435	286
+Long Xuyên	loniግ zowayini	VN	An Giang	10.386	105.435	286
+St. Louis	Louis	US	Missouri	38.627	-90.198	280
+Loja		EC	Loja	-3.993	-79.204	274
+Loja	Locha	EC	Loja	-3.993	-79.204	274
+Loja	Loha	EC	Loja	-3.993	-79.204	274
+Loja	Lokha	EC	Loja	-3.993	-79.204	274
+Hạ Long	Long	VN	Quảng Ninh	20.950	107.073	270
+Longling County		CN	Yunnan	24.587	98.689	270
+Nogales	Los Nogales	MX	Sonora	31.309	-110.942	265
+Nianbo	Lo-tu	CN	Qinghai	36.480	102.416	260
+Nianbo	Lo-tu-hsien	CN	Qinghai	36.480	102.416	260
+Los Mochis		MX	Sinaloa	25.791	-108.998	257
+Los Mochis	Los Mocis	MX	Sinaloa	25.791	-108.998	257
+Los Mochis	los-mochisi	MX	Sinaloa	25.791	-108.998	257
+Los Mochis	loseumochiseu	MX	Sinaloa	25.791	-108.998	257
+Saint-Louis	Louis	SN	Saint-Louis	16.018	-16.490	254
+Los Teques		VE	Miranda	10.350	-67.043	252
+Los Teques	Los Tekes	VE	Miranda	10.350	-67.043	252
+Los Teques	Los Tekesas	VE	Miranda	10.350	-67.043	252
+Los Teques	losa tekasa	VE	Miranda	10.350	-67.043	252
+Los Teques	losa tekesa	VE	Miranda	10.350	-67.043	252
+Los Teques	loseutekeseu	VE	Miranda	10.350	-67.043	252
+Los Teques	losi tekesi	VE	Miranda	10.350	-67.043	252
+Lubuklinggau	Loeboeklinggau	ID	South Sumatra	-3.295	102.861	234
+Longueuil		CA	Quebec	45.515	-73.468	229
+Longueuil	Long'oj	CA	Quebec	45.515	-73.468	229
+Longueuil	Longej	CA	Quebec	45.515	-73.468	229
+Longueuil	Longejlo	CA	Quebec	45.515	-73.468	229
+Longueuil	Longjoj	CA	Quebec	45.515	-73.468	229
+Longueuil	long-goei	CA	Quebec	45.515	-73.468	229
+Bexley	London Borough of Bexley	GB	England	51.442	0.149	228
+Bexley	Londonska opshtina Beksli	GB	England	51.442	0.149	228
+San Lorenzo	Lorenzo	PY	Central Department	-25.340	-57.509	228
+Paya Terubong	Long wei	MY	Penang	5.373	100.280	227
+Paya Terubong	Long-bue	MY	Penang	5.373	100.280	227
+Lutsk	Loetsk	UA	Volyn	50.758	25.350	216
+Lutsk	Loutsk	UA	Volyn	50.758	25.350	216
+Longgang		CN	Guangdong	22.723	114.263	215
+Longgang	Long Cuong	CN	Guangdong	22.723	114.263	215
+Longgang	Longgang Barrutia	CN	Guangdong	22.723	114.263	215
+Longgang	Longgang District	CN	Guangdong	22.723	114.263	215
+Longgang	Longgang Jiedao	CN	Guangdong	22.723	114.263	215
+Longgang	long gang	CN	Guangdong	22.723	114.263	215
+Longgang	long gang jie dao	CN	Guangdong	22.723	114.263	215
+Longgang	long gang qu	CN	Guangdong	22.723	114.263	215
+Loa Janan		ID	East Kalimantan	-0.583	117.095	213
+Loa Janan	Loa Djanan	ID	East Kalimantan	-0.583	117.095	213
+Loa Janan	Loa Dzhanan	ID	East Kalimantan	-0.583	117.095	213
+Luojiang	Lo-chiang	CN	Sichuan	31.305	104.505	212
+Luojiang	Lo-chiang-chen	CN	Sichuan	31.305	104.505	212
+Luojiang	Lo-chiang-hsien	CN	Sichuan	31.305	104.505	212
+Luojiang	Lokiang	CN	Sichuan	31.305	104.505	212
+Luojiang	Lokiang-hsien	CN	Sichuan	31.305	104.505	212
+Luojiang	Lotszyan	CN	Sichuan	31.305	104.505	212
+Rochester	locheseuteo	US	New York	43.155	-77.616	210
+Fayetteville	Lower Campbellton	US	North Carolina	35.053	-78.878	202
+Lhokseumawe	Lokseumave	ID	Aceh	5.180	97.151	201
+Yuen Long	Long	HK	Yuen Long	22.445	114.026	200
+Yuen Long San Hui	Long San Hui	HK	Yuen Long	22.433	114.033	200
+Rostock	loseutokeu	DE	Mecklenburg-Vorpommern	54.089	12.140	198
+Haicheng	Lo-lang	CN	Liaoning	40.852	122.748	192
+Sutton	London Borough of Sutton	GB	England	51.350	-0.200	188
+Araguaína	Lontra	BR	Tocantins	-7.191	-48.207	183
+Chattanooga	Lookout City	US	Tennessee	35.046	-85.310	181
+Long Khánh		VN	Dong Nai	10.927	107.248	171
+Long Khánh	Long Khankh	VN	Dong Nai	10.927	107.248	171
+Yuen Long Kau Hui	Long Kau Hui	HK	Yuen Long	22.448	114.032	170
+Piraeus	Lo Pireu	GR	Attica	37.942	23.646	164
+Ludwigshafen am Rhein	Lountvichschafen	DE	Rheinland-Pfalz	49.481	8.446	163
+Port Louis	Louis	MU	Port Louis	-20.162	57.499	155
+Longfeng		CN	Heilongjiang	46.532	125.104	152
+Longfeng	Longfeng Jiedao	CN	Heilongjiang	46.532	125.104	152
+Longfeng	Longfeng Qu	CN	Heilongjiang	46.532	125.104	152
+Longfeng	long feng	CN	Heilongjiang	46.532	125.104	152
+Longfeng	long feng jie dao	CN	Heilongjiang	46.532	125.104	152
+Longfeng	long feng qu	CN	Heilongjiang	46.532	125.104	152
+Logroño		ES	La Rioja	42.466	-2.451	151
+Logroño	Logron'jo	ES	La Rioja	42.466	-2.451	151
+Logroño	Logron'o	ES	La Rioja	42.466	-2.451	151
+Logroño	Logronh	ES	La Rioja	42.466	-2.451	151
+Logroño	Logronio	ES	La Rioja	42.466	-2.451	151
+Logroño	Logronjas	ES	La Rioja	42.466	-2.451	151
+Logroño	Logronjo	ES	La Rioja	42.466	-2.451	151
+Logroño	Logronu	ES	La Rioja	42.466	-2.451	151
+Logroño	Logronyo	ES	La Rioja	42.466	-2.451	151
+Logroño	lo koryo	ES	La Rioja	42.466	-2.451	151
+Logroño	logeulonyo	ES	La Rioja	42.466	-2.451	151
+Logroño	logron'yo	ES	La Rioja	42.466	-2.451	151
+Rockford	logpeodeu	US	Illinois	42.271	-89.094	148
+Le Mans	Lo Mans	FR	Pays de la Loire	48.002	0.203	145
+Lodhran		PK	Punjab	29.534	71.632	145
+Lodhran	Lodkhran	PK	Punjab	29.534	71.632	145
+Lausanne	Losanna	CH	Vaud	46.516	6.633	139
+Lausanne	Losena	CH	Vaud	46.516	6.633	139
+Lausanne	Lozan	CH	Vaud	46.516	6.633	139
+Lausanne	Lozana	CH	Vaud	46.516	6.633	139
+Lausanne	Lozane	CH	Vaud	46.516	6.633	139
+Lausanne	Lozanna	CH	Vaud	46.516	6.633	139
+Lausanne	lo san	CH	Vaud	46.516	6.633	139
+Lausanne	lozani	CH	Vaud	46.516	6.633	139
+Vĩnh Long	Long	VN	Vinh Long	10.254	105.972	138
+Le Vieux-Longueuil	Longueuil	CA	Quebec	45.537	-73.508	135
+Lào Cai	Lo-kie-su	VN	Lao Cai	22.486	103.971	131
+Roseville	lojeubil	US	California	38.752	-121.288	130
+Les Cayes	Los Cayos	HT	Sud	18.192	-73.749	126
+Los Ángeles		CL	Biobio	-37.470	-72.354	125
+Los Ángeles	Los Anceles	CL	Biobio	-37.470	-72.354	125
+Los Ángeles	Los Anjeles	CL	Biobio	-37.470	-72.354	125
+Los Ángeles	Los-Andzheles	CL	Biobio	-37.470	-72.354	125
+Los Ángeles	Los-Ankheles	CL	Biobio	-37.470	-72.354	125
+Los Ángeles	lo sxang heles	CL	Biobio	-37.470	-72.354	125
+Los Ángeles	loseuanghelleseu	CL	Biobio	-37.470	-72.354	125
+Lecheng	Lo-ch'ang	CN	Guangdong	25.128	113.350	124
+Lecheng	Lo-ch'ang-hsien	CN	Guangdong	25.128	113.350	124
+Lecheng	Loh Ch'ang	CN	Guangdong	25.128	113.350	124
+Lecheng	Lohchong-hsien	CN	Guangdong	25.128	113.350	124
+Lecheng	Lokcheon	CN	Guangdong	25.128	113.350	124
+Lecheng	Lokchong	CN	Guangdong	25.128	113.350	124
+Lumajang	Loemadjang	ID	East Java	-8.133	113.225	124
+Luoyang	Lojan	CN	Guangdong	23.162	114.273	123
+Longshui		CN	Chongqing	29.566	105.762	122
+Longshui	Longshui Zhen	CN	Chongqing	29.566	105.762	122
+Longshui	long shui	CN	Chongqing	29.566	105.762	122
+Longshui	long shui zhen	CN	Chongqing	29.566	105.762	122
+Dolisie	Loubomo	CG	Niari	-4.198	12.667	121
+Saint-Louis-de-Terrebonne	Louis de Terrebonne	CA	Quebec	45.702	-73.787	120
+Luodian	Lo-tien	CN	Shanghai	31.416	121.334	118
+Luodian	Lo-tien-chen	CN	Shanghai	31.416	121.334	118
+São Lourenço da Mata	Lourenço da Mata	BR	Pernambuco	-8.002	-35.018	118
+Rotherham	lodeoleom	GB	England	53.430	-1.357	118
+Longjing		CN	Jilin	42.771	129.423	117
+Longjing	long jing	CN	Jilin	42.771	129.423	117
+Los Baños		PH	Calabarzon	14.170	121.242	117
+Los Baños	Los-Ban'os	PH	Calabarzon	14.170	121.242	117
+Lower Hutt		NZ	Wellington Region	-41.217	174.917	114
+Lower Hutt	Loouer Chat	NZ	Wellington Region	-41.217	174.917	114
+Lower Hutt	Louehr-Khatt	NZ	Wellington Region	-41.217	174.917	114
+Lower Hutt	Louer Hatas	NZ	Wellington Region	-41.217	174.917	114
+Lower Hutt	Lover-Gatt	NZ	Wellington Region	-41.217	174.917	114
+Lower Hutt	Loverhata	NZ	Wellington Region	-41.217	174.917	114
+Lower Hutt	Lower Hutt City	NZ	Wellington Region	-41.217	174.917	114
+Lower Hutt	lo wexr hath	NZ	Wellington Region	-41.217	174.917	114
+Lower Hutt	lo'ara hata	NZ	Wellington Region	-41.217	174.917	114
+Lower Hutt	lo-eoheos	NZ	Wellington Region	-41.217	174.917	114
+Lower Hutt	lovar hat	NZ	Wellington Region	-41.217	174.917	114
+Lower Hutt	lovara hatta	NZ	Wellington Region	-41.217	174.917	114
+Lower Hutt	loyar hat	NZ	Wellington Region	-41.217	174.917	114
+Lower Hutt	loyara hata	NZ	Wellington Region	-41.217	174.917	114
+Lower Hutt	loyer hatt	NZ	Wellington Region	-41.217	174.917	114
+Louga		SN	Louga	15.619	-16.224	113
+Louga	loga	SN	Louga	15.619	-16.224	113
+Reutlingen	loiteulling-gen	DE	Baden-Wurttemberg	48.491	9.204	113
+Rochester	locheseuteo	US	Minnesota	44.022	-92.470	112
+Laoag	Loag	PH	Ilocos	18.198	120.596	112
+Lomas de Zamora		AR	Buenos Aires	-34.757	-58.403	112
+Lomas de Zamora	lomasa de jamora	AR	Buenos Aires	-34.757	-58.403	112
+Lomas de Zamora	lomasa de zamora	AR	Buenos Aires	-34.757	-58.403	112
+Lomas de Zamora	lomasi de zamora	AR	Buenos Aires	-34.757	-58.403	112
+Tuscaloosa	Louiseville	US	Alabama	33.210	-87.569	111
+Lowell		US	Massachusetts	42.633	-71.316	111
+Lowell	Loouel	US	Massachusetts	42.633	-71.316	111
+Lowell	Louehl	US	Massachusetts	42.633	-71.316	111
+Lowell	Louehll	US	Massachusetts	42.633	-71.316	111
+Lowell	Louel	US	Massachusetts	42.633	-71.316	111
+Lowell	Louela	US	Massachusetts	42.633	-71.316	111
+Lowell	Louelis	US	Massachusetts	42.633	-71.316	111
+Lowell	Louell	US	Massachusetts	42.633	-71.316	111
+Lowell	Louul	US	Massachusetts	42.633	-71.316	111
+Lowell	Lovel	US	Massachusetts	42.633	-71.316	111
+Lowell	Lovell	US	Massachusetts	42.633	-71.316	111
+Lowell	loueli	US	Massachusetts	42.633	-71.316	111
+Lowell	loval	US	Massachusetts	42.633	-71.316	111
+Lowell	lovela	US	Massachusetts	42.633	-71.316	111
+Lowell	loyela	US	Massachusetts	42.633	-71.316	111
+Longjiang		CN	Heilongjiang	47.336	123.196	106
+Longjiang	Lonczjan	CN	Heilongjiang	47.336	123.196	106
+Longjiang	Longjiang Xian	CN	Heilongjiang	47.336	123.196	106
+Longjiang	Longjiang Zhen	CN	Heilongjiang	47.336	123.196	106
+Longjiang	long jiang	CN	Heilongjiang	47.336	123.196	106
+Longjiang	long jiang xian	CN	Heilongjiang	47.336	123.196	106
+Longjiang	long jiang zhen	CN	Heilongjiang	47.336	123.196	106
+Lo Prado		CL	Santiago Metropolitan	-33.444	-70.726	104
+Lo Prado	lopeulado	CL	Santiago Metropolitan	-33.444	-70.726	104
+Tongren	Longwu Zhen	CN	Qinghai	35.515	102.016	104
+Tongren	long wu	CN	Qinghai	35.515	102.016	104
+Tongren	long wu zhen	CN	Qinghai	35.515	102.016	104
+Los Puertos de Altagracia		VE	Zulia	10.715	-71.522	102
+Los Puertos de Altagracia	Los Puertos De Altagrakia	VE	Zulia	10.715	-71.522	102
+Leuven	Loewen	BE	Flanders	50.880	4.701	101
+Leuven	Louvain	BE	Flanders	50.880	4.701	101
+Leuven	Lovaina	BE	Flanders	50.880	4.701	101
+Leuven	Lovan	BE	Flanders	50.880	4.701	101
+Leuven	Lovanio	BE	Flanders	50.880	4.701	101
+Leuven	Lovanium	BE	Flanders	50.880	4.701	101
+Leuven	Loveno	BE	Flanders	50.880	4.701	101
+Leuven	Löwen	BE	Flanders	50.880	4.701	101
+Los Rastrojos		VE	Lara	10.026	-69.242	100
+Los Rastrojos	Los Rastrokhos	VE	Lara	10.026	-69.242	100
+Roanoke	lo-eonokeu	US	Virginia	37.271	-79.941	100
+Rochdale	lochideil	GB	England	53.618	-2.155	98
+Lawton	Loton	US	Oklahoma	34.609	-98.390	97
+Lawton	Louton	US	Oklahoma	34.609	-98.390	97
+Lawton	loteon	US	Oklahoma	34.609	-98.390	97
+Romford	lompeodeu	GB	England	51.575	0.186	95
+Roswell	lojeuwel	US	Georgia	34.023	-84.362	95
+Lod		IL	Central District	31.953	34.892	94
+Lod	Lodas	IL	Central District	31.953	34.892	94
+Lod	Lont	IL	Central District	31.953	34.892	94
+Lod	lodeu	IL	Central District	31.953	34.892	94
+Lod	lodi	IL	Central District	31.953	34.892	94
+Lawrence	Lorens	US	Kansas	38.972	-95.235	94
+Lawrence	Lourehns	US	Kansas	38.972	-95.235	94
+Lawrence	Lourens	US	Kansas	38.972	-95.235	94
+Lawrence	lolenseu	US	Kansas	38.972	-95.235	94
+Lorca		ES	Murcia	37.671	-1.702	93
+Lorca	Lorka	ES	Murcia	37.671	-1.702	93
+Lorca	Lorko	ES	Murcia	37.671	-1.702	93
+Rohri	Lohri	PK	Sindh	27.692	68.895	92
+Longonjo		AO	Huambo	-12.908	15.248	92
+Longonjo	Logonzhu	AO	Huambo	-12.908	15.248	92
+Longmont		US	Colorado	40.167	-105.102	92
+Longmont	Longmott	US	Colorado	40.167	-105.102	92
+Longmont	Longmunt	US	Colorado	40.167	-105.102	92
+Longmont	longmeonteu	US	Colorado	40.167	-105.102	92
+Longquan		CN	Yunnan	24.672	102.161	92
+Longquan	Longquan Zhen	CN	Yunnan	24.672	102.161	92
+Longquan	long quan	CN	Yunnan	24.672	102.161	92
+Lodja		CD	Sankuru	-3.521	23.601	91
+Lodja	Lodzh	CD	Sankuru	-3.521	23.601	91
+Lodja	Loja	CD	Sankuru	-3.521	23.601	91
+Launceston	Lonseston	AU	Tasmania	-41.439	147.135	91
+Launceston	lonasesatana	AU	Tasmania	-41.439	147.135	91
+Launceston	lonseoseuteon	AU	Tasmania	-41.439	147.135	91
+Launceston	lonsestana	AU	Tasmania	-41.439	147.135	91
+Luomen	Lo-men	CN	Gansu	34.754	105.025	90
+Luomen	Lo-men-chen	CN	Gansu	34.754	105.025	90
+Lorena		BR	São Paulo	-22.731	-45.125	89
+Ludwigsburg	Lountvinksmpournk	DE	Baden-Wurttemberg	48.897	9.192	88
+Lund	Lount	SE	Skåne	55.706	13.193	87
+Lund	long de	SE	Skåne	55.706	13.193	87
+Londonderry County Borough		GB	Northern Ireland	54.997	-7.309	87
+Louis Trichardt		ZA	Limpopo	-23.044	29.903	87
+Babushkin	Losinoostrovskaya	RU	Moscow	55.869	37.730	86
+Longnan		CN	Gansu	33.398	104.917	86
+Longnan	long nan	CN	Gansu	33.398	104.917	86
+Longnan	long nan shi	CN	Gansu	33.398	104.917	86
+Ryūgasaki	long qi shi	JP	Ibaraki	35.900	140.183	86
+Ryūgasaki	longke qi	JP	Ibaraki	35.900	140.183	86
+Ryūgasaki	longke qi shi	JP	Ibaraki	35.900	140.183	86
+Helong	Longcheng Zhen	CN	Jilin	42.540	128.997	86
+Helong	long cheng zhen	CN	Jilin	42.540	128.997	86
+Los Reyes Acaquilpan		MX	México	19.358	-98.977	85
+Los Reyes Acaquilpan	Los Rejes Akakilpan	MX	México	19.358	-98.977	85
+Los Reyes Acaquilpan	Los Reyes La Paz	MX	México	19.358	-98.977	85
+Fnidek	Los Castillejos	MA	Tanger-Tetouan-Al Hoceima	35.849	-5.357	85
+Derry	Londenderry	GB	Northern Ireland	54.998	-7.309	84
+Derry	Londonderis	GB	Northern Ireland	54.998	-7.309	84
+Derry	Londonderry	GB	Northern Ireland	54.998	-7.309	84
+Lodwar		KE	Turkana County	3.120	35.596	83
+Lodwar	Lodvar	KE	Turkana County	3.120	35.596	83
+Lodwar	Lodvaras	KE	Turkana County	3.120	35.596	83
+Lodwar	lodvari	KE	Turkana County	3.120	35.596	83
+Aoxi	Lo-an	CN	Jiangxi	27.426	115.836	83
+Aoxi	Lo-an-hsien	CN	Jiangxi	27.426	115.836	83
+Aoxi	Lo-an-hsien-ch'eng	CN	Jiangxi	27.426	115.836	83
+Longview		US	Texas	32.501	-94.740	82
+Longview	Longv'ju	US	Texas	32.501	-94.740	82
+Longview	Longvju	US	Texas	32.501	-94.740	82
+Longview	longbyu	US	Texas	32.501	-94.740	82
+Lucca	Locca	IT	Tuscany	43.844	10.504	82
+Luzern	Loukerne	CH	Lucerne	47.050	8.306	82
+Lambayong	Lombaying	PH	Soccsksargen	6.519	125.044	81
+Lambayong	Lombayong	PH	Soccsksargen	6.519	125.044	81
+Rockhampton	loghaempeuteon	AU	Queensland	-23.380	150.506	81
+Loushanguan		CN	Guizhou	28.137	106.822	80
+Loushanguan	Loushanguan Zhen	CN	Guizhou	28.137	106.822	80
+Loushanguan	lou shan guan	CN	Guizhou	28.137	106.822	80
+Loushanguan	lou shan guan zhen	CN	Guizhou	28.137	106.822	80
+Lawrence	Lorehns	US	Massachusetts	42.707	-71.163	80
+Lawrence	Lorens	US	Massachusetts	42.707	-71.163	80
+Lawrence	Loruns	US	Massachusetts	42.707	-71.163	80
+Lawrence	Lourens	US	Massachusetts	42.707	-71.163	80
+Lawrence	lolenseu	US	Massachusetts	42.707	-71.163	80
+Lawrence	lorensi	US	Massachusetts	42.707	-71.163	80
+Roosendaal	losendal	NL	North Brabant	51.531	4.465	78
+Luxembourg	Louxemvourgo	LU	Luxembourg	49.610	6.133	77
+La Louvière	Louvierre	BE	Wallonia	50.487	4.188	77
+Buchanan	Lower Buchanan	LR	Grand Bassa County	5.877	-10.050	76
+Chekhov	Lopasnya	RU	Moscow Oblast	55.146	37.462	76
+Loveland		US	Colorado	40.398	-105.075	75
+Loveland	Lovelehnd	US	Colorado	40.398	-105.075	75
+Loveland	Lovland	US	Colorado	40.398	-105.075	75
+Rundu	long du	NA	Kavango East	-17.918	19.773	75
+Longgang		CN	Chongqing	29.697	105.714	75
+Longgang	Longgang Jiedao	CN	Chongqing	29.697	105.714	75
+Longgang	long gang	CN	Chongqing	29.697	105.714	75
+Longgang	long gang jie dao	CN	Chongqing	29.697	105.714	75
+Iowa City	Lova Siti	US	Iowa	41.661	-91.530	74
+Youssoufia	Louis Gentil	MA	Marrakesh-Safi	32.246	-8.529	74
+Logan Square		US	Illinois	41.923	-87.699	74
+Logan Square	Logan Skver	US	Illinois	41.923	-87.699	74
+Luocheng	Lo-ch'eng-p'u	CN	Sichuan	29.385	104.029	74
+Lost Mountain		US	Georgia	33.941	-84.702	73
+Lost Mountain	Lost Mountain Crossroads	US	Georgia	33.941	-84.702	73
+Luohuang	Lo-huang	CN	Chongqing	29.347	106.435	72
+Lowestoft		GB	England	52.475	1.752	71
+Lowestoft	Loustoft	GB	England	52.475	1.752	71
+Lowestoft	loseutopeuteu	GB	England	52.475	1.752	71
+Shima	Longhai	CN	Fujian	24.446	117.812	68
+Roman	loman	RO	Neamț County	46.921	26.926	68
+Luorong	Lo-jung	CN	Guangxi	24.406	109.609	68
+Luorong	Lo-jung-hsien	CN	Guangxi	24.406	109.609	68
+Luorong	Lo-jung-hsien-ch'eng	CN	Guangxi	24.406	109.609	68
+Luorong	Loyung-hsien	CN	Guangxi	24.406	109.609	68
+Lüeyang Chengguanzhen	Loayang	CN	Shaanxi	33.332	106.155	67
+Rockville	logbil	US	Maryland	39.084	-77.153	67
+Hounslow	London Borough of Hounslow	GB	England	51.468	-0.361	66
+Loures		PT	Lisbon	38.831	-9.168	66
+Loures	Loyres	PT	Lisbon	38.831	-9.168	66
+Luoyang	Lo-yang	CN	Fujian	24.959	118.683	66
+Luoyang	Lojan	CN	Fujian	24.959	118.683	66
+Rotorua	lotolua	NZ	Bay of Plenty	-38.139	176.245	66
+Rovaniemi	lobaniemi	FI	Lapland	66.499	25.689	66
+Longshan		CN	Yunnan	24.601	98.704	65
+Longshan	Longling	CN	Yunnan	24.601	98.704	65
+Longshan	long shan	CN	Yunnan	24.601	98.704	65
+Loughborough		GB	England	52.767	-1.200	65
+Lodi		US	California	38.130	-121.272	65
+Lodi	Lodaj	US	California	38.130	-121.272	65
+Lodi	Lodzi	US	California	38.130	-121.272	65
+Lodi	Loudaj	US	California	38.130	-121.272	65
+Lorain		US	Ohio	41.453	-82.182	64
+Lorain	Lorehjn	US	Ohio	41.453	-82.182	64
+Lorain	Lorejn	US	Ohio	41.453	-82.182	64
+Lorain	Loren	US	Ohio	41.453	-82.182	64
+Shanwang	Longgang	CN	Shandong	36.545	118.711	63
+Lugano	Lounkano	CH	Ticino	46.010	8.960	63
+Rogers	lojeoseu	US	Arkansas	36.332	-94.119	63
+Lushnjë	Lousnia	AL	Fier County	40.942	19.705	63
+Los Andes		CL	Valparaiso	-32.834	-70.598	63
+Tulare	Lókʼaatłʼoh Siyį́	US	California	36.208	-119.347	62
+Łomża		PL	Podlasie	53.178	22.059	62
+Łomża	Lomsa	PL	Podlasie	53.178	22.059	62
+Łomża	Lomzha	PL	Podlasie	53.178	22.059	62
+Longfeng		CN	Hubei	30.388	109.507	62
+Longfeng	Longfengba	CN	Hubei	30.388	109.507	62
+Longfeng	Longfengba Zhen	CN	Hubei	30.388	109.507	62
+Longfeng	long feng ba	CN	Hubei	30.388	109.507	62
+Longfeng	long feng ba zhen	CN	Hubei	30.388	109.507	62
+Long Mỹ		VN	Can Tho City	9.681	105.572	62
+Lobnya		RU	Moscow Oblast	56.027	37.468	62
+Lobnya	Lobnja	RU	Moscow Oblast	56.027	37.468	62
+Lokoja		NG	Kogi State	7.797	6.740	61
+Lokoja	Lokodzha	NG	Kogi State	7.797	6.740	61
+Lokoja	lokweja	NG	Kogi State	7.797	6.740	61
+Longgang		CN	Shandong	37.652	120.331	60
+Longgang	Longgang Jiedao	CN	Shandong	37.652	120.331	60
+Longgang	Longkou	CN	Shandong	37.652	120.331	60
+Longgang	long gang	CN	Shandong	37.652	120.331	60
+Longgang	long gang jie dao	CN	Shandong	37.652	120.331	60
+Rosenheim	lojenhaim	DE	Bavaria	47.856	12.122	60
+Longgu		CN	Jiangsu	34.903	116.807	59
+Royal Oak	loyeol-okeu	US	Michigan	42.489	-83.145	59
+Los Patios		CO	Norte de Santander Department	7.838	-72.504	59
+Lonavla		IN	Maharashtra	18.753	73.406	59
+Lonavla	Lonauli	IN	Maharashtra	18.753	73.406	59
+Lonavla	Lonavala	IN	Maharashtra	18.753	73.406	59
+Loum		CM	Littoral	4.718	9.735	59
+Kırklareli	Lozen	TR	Kırklareli	41.735	27.225	58
+Kırklareli	Lozengrad	TR	Kırklareli	41.735	27.225	58
+Los Dos Caminos		VE	Miranda	10.494	-66.829	58
+Lorient		FR	Brittany	47.748	-3.372	58
+Lorient	Lor'jan	FR	Brittany	47.748	-3.372	58
+Lorient	Lorian	FR	Brittany	47.748	-3.372	58
+Lorient	Lorjan	FR	Brittany	47.748	-3.372	58
+Lorient	Lorjanas	FR	Brittany	47.748	-3.372	58
+Lorient	Lorjen	FR	Brittany	47.748	-3.372	58
+Lorient	loliang	FR	Brittany	47.748	-3.372	58
+Volzhsk	Lopatin	RU	Mariy-El Republic	55.867	48.359	58
+Volzhsk	Lopatino	RU	Mariy-El Republic	55.867	48.359	58
+Longtan		CN	Chongqing	28.757	108.964	58
+Longtan	Longtan Zhen	CN	Chongqing	28.757	108.964	58
+Longtan	long tan	CN	Chongqing	28.757	108.964	58
+Longtan	long tan zhen	CN	Chongqing	28.757	108.964	58
+Lop Buri		TH	Lopburi	14.798	100.654	58
+Lop Buri	Lobh Buri	TH	Lopburi	14.798	100.654	58
+Lop Buri	Lopburi	TH	Lopburi	14.798	100.654	58
+Lop Buri	lopa buri	TH	Lopburi	14.798	100.654	58
+Lop Buri	loፕ buri	TH	Lopburi	14.798	100.654	58
+Lohārdagā		IN	Jharkhand	23.433	84.680	57
+Lunglei	long ge lai yi	IN	Mizoram	22.892	92.742	57
+Longshi		CN	Chongqing	30.215	106.457	56
+Longshi	Longshi Zhen	CN	Chongqing	30.215	106.457	56
+Longshi	long shi	CN	Chongqing	30.215	106.457	56
+Longshi	long shi zhen	CN	Chongqing	30.215	106.457	56
+Takizawa	long ze	JP	Iwate	39.803	141.135	56
+Luang Prabang	Louang Prabang	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	Louangphabang	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	Louangphrabang	LA	Luang Prabang Province	19.893	102.153	55
+Lozova		UA	Kharkiv	48.891	36.314	54
+Lozova	Losowa	UA	Kharkiv	48.891	36.314	54
+Lozova	Losowaja	UA	Kharkiv	48.891	36.314	54
+Lozova	Lozovaja	UA	Kharkiv	48.891	36.314	54
+Lozova	Lozovaya	UA	Kharkiv	48.891	36.314	54
+Lozova	Lozowa	UA	Kharkiv	48.891	36.314	54
+Lozova	lozovaia	UA	Kharkiv	48.891	36.314	54
+Los Polvorines		AR	Buenos Aires	-34.503	-58.706	53
+Los Polvorines	Los Palverines	AR	Buenos Aires	-34.503	-58.706	53
+Roskilde	loseukille	DK	Zealand	55.642	12.080	52
+Louveira		BR	São Paulo	-23.086	-46.951	52
+Lower Sackville		CA	Nova Scotia	44.776	-63.679	52
+Leesburg	Louisburg	US	Virginia	39.116	-77.564	51
+Logan		US	Utah	41.735	-111.834	50
+Logan	Lougan	US	Utah	41.735	-111.834	50
+Harrisburg	Louisbourg	US	Pennsylvania	40.274	-76.884	50
+LOHAS Park		HK	Sai Kung District	22.293	114.272	50
+Long Eaton		GB	England	52.899	-1.271	48
+Lota		CL	Biobio	-37.090	-73.158	47
+Lokossa		BJ	Mono	6.639	1.717	47
+Lörrach		DE	Baden-Wurttemberg	47.615	7.665	47
+Lörrach	Loerrach	DE	Baden-Wurttemberg	47.615	7.665	47
+Lohja		FI	Uusimaa	60.249	24.065	46
+Loreto		IT	Lombardy	45.490	9.223	45
+Lompoc		US	California	34.639	-120.458	44
+Lombard		US	Illinois	41.880	-88.008	44
+Lomonosov		RU	St. Petersburg	59.906	29.773	43
+Lokeren		BE	Flanders	51.104	3.993	41
+Loma Bonita		MX	Oaxaca	18.108	-95.881	41
+Lodi		IT	Lombardy	45.310	9.501	41
+Lorica		CO	Córdoba	9.236	-75.814	41
+Lordegān		IR	Chaharmahal and Bakhtiari	31.513	50.827	41
+Löhne		DE	North Rhine-Westphalia	52.188	8.692	40
+Löhne	Loehne	DE	North Rhine-Westphalia	52.188	8.692	40
+Los Reyes de Salgado		MX	Michoacán	19.589	-102.473	39
+Longshan		CN	Gansu	35.032	106.081	38
+Los Rosales		ES	Madrid	40.356	-3.689	38
+Loralai		PK	Balochistan	30.371	68.598	38
+Los Banos		US	California	37.058	-120.850	37
+Longview		US	Washington	46.138	-122.938	37
+Los Palacios y Villafranca		ES	Andalusia	37.162	-5.924	37
+Longtan		CN	Chongqing	29.446	107.102	37
+Los Realejos		ES	Canary Islands	28.385	-16.583	36
+Longxing		CN	Chongqing	29.702	106.791	36
+Lodi - Corvetto		IT	Lombardy	45.436	9.229	36
+Lobos		AR	Buenos Aires	-35.185	-59.098	36
+Longhe		CN	Chongqing	29.840	107.985	36
+Longhe		CN	Chongqing	30.018	107.180	36
+Loei		TH	Loei	17.491	101.727	35
+Los Angeles		ES	Madrid	40.356	-3.699	35
+Longqiao		CN	Chongqing	29.710	107.294	35
+Logīya		ET	Āfar	11.726	40.980	34
+Lower West Side		US	Illinois	41.854	-87.666	34
+Longfeng		CN	Chongqing	29.815	106.429	34
+Long Beach		US	New York	40.588	-73.658	34
+Loughton		GB	England	52.433	-2.567	33
+Lola		GN	Nzérékoré Region	7.800	-8.533	33
+Lower Earley		GB	England	51.427	-0.920	32
+Lommel		BE	Flanders	51.231	5.313	32
+Longju		CN	Chongqing	30.611	108.635	32
+Lohmar		DE	North Rhine-Westphalia	50.839	7.214	31
+Long Branch		US	New Jersey	40.304	-73.992	31
+Los Gatos		US	California	37.227	-121.975	31
+Lokbatan		AZ	Baki	40.326	49.734	31
+Los Altos		US	California	37.385	-122.114	31
+Longsheng		CN	Chongqing	29.081	106.816	31
+Lomme		FR	Hauts-de-France	50.644	2.987	30
+Łowicz		PL	Łódź Voivodeship	52.107	19.945	30
+Lobatse		BW	Lobatse	-25.224	25.677	30
+Lower Wong Tai Sin Estate (I & II)		HK	Wong Tai Sin District	22.339	114.194	30
+Louvain-la-Neuve		BE	Wallonia	50.668	4.614	30
+Longfellow Community		US	Minnesota	44.943	-93.226	29
+Longxing		CN	Chongqing	30.192	106.059	29
+Losal		IN	Rajasthan	27.400	74.917	29
+Longaví		CL	Maule Region	-35.965	-71.684	28
+Longsha		CN	Chongqing	30.640	108.237	28
+Lohne		DE	Lower Saxony	52.666	8.238	28
+Lovech		BG	Lovech	43.132	24.718	28
+Longhua		CN	Chongqing	29.210	106.207	28
+Loutété		CG	Bouenza	-4.296	13.851	28
+Longton		GB	England	52.983	-2.133	27
+Long Thành		VN	Dong Nai	10.789	106.950	27
+Longchi		CN	Shandong	36.945	119.325	26
+Lopez		PH	Calabarzon	13.884	122.260	26
+Los Palacios		CU	Pinar del Río	22.588	-83.248	26
+Long Island City		US	New York	40.745	-73.949	26
+Lochearn		US	Maryland	39.341	-76.722	25
+Lockport		US	Illinois	41.589	-88.058	25
+Longcheng		CN	Gansu	35.001	105.973	25
+Lodi		US	New Jersey	40.882	-74.083	25
+Longchi		CN	Chongqing	28.610	109.049	25
+Longxing		CN	Chongqing	30.251	105.909	25
+Loreto		MX	Zacatecas	22.272	-101.986	24
+Loha		IN	Maharashtra	18.945	77.116	24
+Loma Linda		US	California	34.048	-117.261	24
+Longowal		IN	Punjab	30.198	75.682	24
+Los Barrios		ES	Andalusia	36.185	-5.492	24
+Lobeda		DE	Thuringia	50.896	11.602	24
+Lofthouse		GB	England	53.729	-1.497	23
+Loves Park		US	Illinois	42.320	-89.058	23
+Lonar		IN	Maharashtra	19.985	76.520	23
+Loanda		BR	Paraná	-22.923	-53.137	23
+Loandjili		CG	Pointe-Noire	-4.756	11.858	23
+Loon op Zand		NL	North Brabant	51.627	5.075	23
+Lohāra		IN	Maharashtra	20.390	78.090	23
+Lormont		FR	New Aquitaine	44.877	-0.519	23
+Losser		NL	Overijssel	52.261	7.004	22
+Lordelo do Ouro		PT	Porto	41.151	-8.648	22
+Lolodorf		CM	South	3.233	10.733	22
+Lodeynoye Pole		RU	Leningradskaya Oblast'	60.726	33.561	22
+Losino-Petrovskiy		RU	Moscow Oblast	55.870	38.193	22
+Loos		FR	Hauts-de-France	50.610	3.019	22
+Loma de Gato		PH	Central Luzon	14.789	120.999	22
+Logan		US	Pennsylvania	40.028	-75.152	22
+Los Reyes Acozac		MX	México	19.774	-98.983	22
+Loja		ES	Andalusia	37.169	-4.151	22
+Loncoche		CL	Araucania	-39.367	-72.631	21
+Löbtau		DE	Saxony	51.044	13.694	21
+Löbtau	Loebtau	DE	Saxony	51.044	13.694	21
+Lomita		US	California	33.792	-118.315	21
+Longjumeau		FR	Île-de-France	48.693	2.294	21
+Loschwitz		DE	Saxony	51.054	13.814	21
+Lons-le-Saunier		FR	Bourgogne-Franche-Comté	46.675	5.556	21
+Lockport		US	New York	43.171	-78.690	21
+Louisville		US	Colorado	39.978	-105.132	20
+Loudima		CG	Bouenza	-4.116	13.068	20
+Longfeng		CN	Chongqing	30.268	106.023	20
+Los Llanos de Aridane		ES	Canary Islands	28.659	-17.918	20
+Lower Lonsdale		CA	British Columbia	49.314	-123.073	20
+Lochristi		BE	Flanders	51.096	3.832	20
+Loznica		RS	Central Serbia	44.531	19.243	20
+Los Álamos		CL	Biobio	-37.628	-73.460	19
+Longkong		CN	Chongqing	30.045	107.915	19
+Lomas del Sur		MX	Jalisco	20.492	-103.418	19
+Longmen		CN	Chongqing	30.798	107.687	19
+Lora del Río		ES	Andalusia	37.659	-5.528	19
+Louviers		FR	Normandy	49.217	1.167	19
+Longjing		CN	Chongqing	31.089	109.887	19
+Lonand		IN	Maharashtra	18.040	74.187	19
+Lobakuya		CI	Bas-Sassandra District	5.091	-6.344	19
+Lorton		US	Virginia	38.704	-77.228	19
+Lom		BG	Montana	43.832	23.238	19
+Longchang		CN	Guizhou	26.667	107.917	19
+Löbau		DE	Saxony	51.100	14.667	18
+Löbau	Loebau	DE	Saxony	51.100	14.667	18
+Los Vilos		CL	Coquimbo Region	-31.913	-71.500	18
+Longlin		CN	Gansu	33.943	105.067	18
+Lop		CN	Xinjiang	37.079	80.182	18
+Long Diền		VN	Ho Chi Minh City (HCMC)	10.483	107.217	18
+Louny		CZ	Ústí nad Labem Region	50.357	13.797	18
+Loulé		PT	Faro	37.138	-8.020	18
+Logansport		US	Indiana	40.754	-86.357	18
+Los Toldos		AR	Buenos Aires	-35.000	-61.039	18
+Louth		GB	England	53.367	-0.004	17
+Lom Sak		TH	Phetchabun	16.780	101.242	17
+Loikaw		MM	Kayah State	19.678	97.210	17
+Lospalos		TL	Lautém	-8.522	126.998	17
+Longshe		CN	Chongqing	29.531	108.211	17
+Londuimbali		AO	Huambo	-12.237	15.317	17
+Long’e		CN	Guizhou	25.807	109.213	17
+Longfield		GB	England	51.397	0.302	17
+Los Reyes de Juárez		MX	Puebla	18.949	-97.804	17
+Losheim		DE	Saarland	49.510	6.745	17
+Lower Moyamensing		US	Pennsylvania	39.920	-75.165	16
+Loma Plata		PY	Boquerón Department	-22.383	-59.835	16
+Loxstedt		DE	Lower Saxony	53.471	8.646	16
+Lochapada		IN	Odisha	19.329	84.801	16
+Loboc		PH	Central Visayas	9.638	124.035	16
+Longxi		CN	Chongqing	31.302	109.636	16
+Lohr am Main		DE	Bavaria	49.989	9.572	16
+Logoualé		CI	Montagnes	7.108	-7.552	16
+Longsight		GB	England	53.458	-2.201	16
+Loboville		CI	Bas-Sassandra District	6.137	-6.841	16
+Locarno		CH	Ticino	46.171	8.800	16
+Lourdes		FR	Occitanie	43.095	-0.046	16
+Longmeadow		US	Massachusetts	42.050	-72.583	16
+Los Alcázares		ES	Murcia	37.744	-0.850	16
+Long Beach		US	Mississippi	30.350	-89.153	16
+Logoysk		BY	Minsk	54.206	27.851	16
+Lognes		FR	Île-de-France	48.835	2.630	16
+Loyang		SG		1.379	103.972	15
+Los Lunas		US	New Mexico	34.806	-106.733	15
+Łomianki		PL	Mazovia	52.334	20.886	15
+Lougheed		CA	British Columbia	49.248	-122.892	15
+Loimaa		FI	Southwest Finland	60.850	23.056	15
+Lormi		IN	Chhattisgarh	22.274	81.702	15
+Loniya		IN	Madhya Pradesh	22.062	78.913	15
+Loreto		MX	Baja California Sur	26.012	-111.349	15
+Longwy		FR	Grand Est	49.522	5.762	15
+Los Palmitos		CO	Sucre Department	9.379	-75.268	14
+Lovisa		FI	Uusimaa	60.457	26.225	14
+Lorenteggio		IT	Lombardy	45.453	9.132	14
+Los Osos		US	California	35.311	-120.832	14
+Lopatinskiy		RU	Moscow Oblast	55.341	38.724	14
+Lobería		AR	Buenos Aires	-38.163	-58.782	14
+Lok Fu		HK	Wong Tai Sin District	22.337	114.187	14
+Longwood		US	Florida	28.703	-81.338	14
+Lobatera		VE	Táchira	7.930	-72.247	14
+Lopik		NL	Utrecht	51.972	4.949	14
+Lohāru		IN	Haryana	28.430	75.808	14
+Lons		FR	New Aquitaine	43.315	-0.411	14
+Longuenesse		FR	Hauts-de-France	50.734	2.235	14
+Lohfelden		DE	Hesse	51.267	9.533	14
+Lombardijen		NL	South Holland	51.874	4.522	14
+Loudaya		MA	Marrakesh-Safi	31.633	-8.249	14
+Lopatino		RU	Moscow Oblast	55.528	37.647	14
+Lobogba		CI	Bas-Sassandra District	5.980	-6.736	14
+Lotte		DE	North Rhine-Westphalia	52.277	7.917	14
+Lohogaon		IN	Maharashtra	18.599	73.927	14
+Lockhart		US	Texas	29.885	-97.670	13
+Longtanzi		CN	Chongqing	29.501	105.797	13
+Lone Tree		US	Colorado	39.552	-104.886	13
+Löningen		DE	Lower Saxony	52.736	7.757	13
+Löningen	Loeningen	DE	Lower Saxony	52.736	7.757	13
+Lockhart		US	Florida	28.619	-81.443	13
+Lowshān		IR	Gilan Province	36.630	49.513	13
+Lontras		BR	Santa Catarina	-27.166	-49.542	13
+Lowertown		CA	Ontario	45.432	-75.693	13
+Lorsch		DE	Hesse	49.650	8.567	13
+Longxi		CN	Chongqing	29.470	108.516	13
+Lokichar		KE	Turkana County	2.381	35.651	13
+Lombardía		MX	Michoacán	19.158	-102.051	13
+Loveland		US	Ohio	39.269	-84.264	13
+Los Arabos		CU	Matanzas Province	22.730	-80.721	13
+Lomas de San Sebastián		MX	México	19.379	-98.925	12
+Lomma		SE	Skåne	55.672	13.068	12
+Lochem		NL	Gelderland	52.159	6.411	12
+Løsning		DK	Central Jutland	55.802	9.695	12
+Loreto		BR	Maranhão	-7.084	-45.141	12
+Lonigo		IT	Veneto	45.386	11.384	12
+Los Alamos		US	New Mexico	35.888	-106.307	12
+Lokot’		RU	Bryansk Oblast	52.575	34.577	12
+Lomas de San Agustín		MX	Jalisco	20.527	-103.468	12
+Long		TH	Phrae	18.074	99.831	12
+Lovington		US	New Mexico	32.944	-103.349	12
+Lower Burrell		US	Pennsylvania	40.553	-79.757	12
+Lokichokio		KE	Turkana County	4.208	34.354	12
+Loutráki		GR	Peloponnese	37.978	22.978	12
+Los Corrales de Buelna		ES	Cantabria	43.264	-4.073	12
+Los Alamitos		US	California	33.803	-118.073	11
+Lousã		PT	Coimbra	40.117	-8.249	11
+Lorch		DE	Baden-Wurttemberg	48.798	9.691	11
+Loganville		US	Georgia	33.839	-83.901	11
+Logan Square		US	Pennsylvania	39.956	-75.171	11
+Lourdes		PH	Central Luzon	14.967	120.683	11
+Longtai		CN	Gansu	34.599	104.896	11
+Londonderry		US	New Hampshire	42.865	-71.374	11
+Loano		IT	Liguria	44.128	8.257	11
+Lokhvytsya		UA	Poltava	50.364	33.272	11
+Lonate Pozzolo		IT	Lombardy	45.592	8.752	11
+Longford		IE	Leinster	53.725	-7.798	11
+Longdong		CN	Gansu	34.626	106.191	11
+Lowes Island		US	Virginia	39.060	-77.352	11
+Lokomotivnyy		RU	Chelyabinsk	53.045	60.616	11
+Łobez		PL	West Pomerania	53.639	15.621	11
+Loudéac		FR	Brittany	48.178	-2.756	11
+Lộc Ninh		VN	Dong Nai	11.845	106.591	11
+Locri		IT	Calabria	38.239	16.260	10
+Longshi		CN	Chongqing	29.559	105.617	10
+Lößnig		DE	Saxony	51.392	13.227	10
+Lößnig	Loessnig	DE	Saxony	51.392	13.227	10
+Lößnitz		DE	Saxony	50.622	12.731	10
+Lößnitz	Loessnitz	DE	Saxony	50.622	12.731	10
+Lohiān		IN	Punjab	31.162	75.210	10
+Longfeng		CN	Gansu	33.396	105.046	10
+Lollar		DE	Hesse	50.647	8.705	10
+Lower Valley		KY		19.280	-81.284	10
+Longji		CN	Chongqing	29.462	105.405	10
+Long Branch		CA	Ontario	43.591	-79.533	10
+London		US	Ohio	39.886	-83.448	10
+Lordelo		PT	Porto	41.235	-8.403	10
+Lovina		ID	Bali	-8.149	115.040	10
+Lodhīkheda		IN	Madhya Pradesh	21.582	78.859	10
+Lok Fu Estate		HK	Wong Tai Sin District	22.337	114.187	10
+London Colney		GB	England	51.725	-0.296	10
+Lokbonoun		CI	Vallée du Bandama District	8.067	-5.267	10
+Longsha		CN	Chongqing	30.135	108.184	10
+Lourosa		PT	Aveiro	40.984	-8.551	10
+Lorraine		CA	Quebec	45.680	-73.786	10
+Longveaek		KH	Kampong Chhnang	11.869	104.754	10
+Lock Haven		US	Pennsylvania	41.137	-77.447	10
+Lopou		CI	Lagunes District	5.422	-4.470	10
+Longvic		FR	Bourgogne-Franche-Comté	47.288	5.063	10
+Loon		PH	Central Visayas	9.800	123.793	9
+Lowell		US	Indiana	41.291	-87.421	9
+Lộc Bình		VN	Lạng Sơn Province	21.759	106.923	9
+Loosdrecht		NL	North Holland	52.207	5.071	9
+Longido		TZ	Arusha	-2.733	36.698	9
+Louvres		FR	Île-de-France	49.045	2.505	9
+Los Lagos		CL	Los Ríos Region	-39.864	-72.809	9
+Lovendegem		BE	Flanders	51.102	3.613	9
+Loharda		IN	Madhya Pradesh	22.592	76.596	9
+Lourinhã		PT	Lisbon	39.242	-9.313	9
+Loga		NE	Dosso Region	13.613	3.236	9
+Louisville		US	Ohio	40.837	-81.260	9
+Locate di Triulzi		IT	Lombardy	45.357	9.225	9
+Loviguié I		CI	Lagunes District	5.808	-4.338	9
+Logatec		SI	Logatec	45.917	14.227	9
+Lomas de Barrillas		MX	Veracruz	18.148	-94.526	9
+Longdendale		GB	England	53.467	-2.000	9
+Lovrin		RO	Timiș County	45.968	20.770	9
+Løkken		DK	North Denmark	57.370	9.715	9
+Lontra		BR	Minas Gerais	-15.903	-44.305	9
+Lobuche		NP	Koshi	27.948	86.810	9
+Lovosice		CZ	Ústí nad Labem Region	50.515	14.051	9
+Lok Man Sun Chuen		HK	Kowloon City	22.316	114.186	9
+Loua		CI	Goh-Djiboua	6.438	-5.606	9
+Lodi		FR	Provence-Alpes-Côte d'Azur	43.287	5.389	9
+Løgten		DK	Central Jutland	56.275	10.312	9
+Longqiao		CN	Chongqing	30.615	109.364	9
+Lowell		US	Arkansas	36.255	-94.131	9
+Lochdale		CA	British Columbia	49.274	-122.965	9
+Loudun		FR	New Aquitaine	47.008	0.083	9
+Lodelinsart		BE	Wallonia	50.431	4.449	8
+Los Altos Hills		US	California	37.380	-122.137	8
+Longxing		CN	Gansu	33.599	105.193	8
+Lobva		RU	Sverdlovsk Oblast	59.185	60.518	8
+Lorgues		FR	Provence-Alpes-Côte d'Azur	43.493	6.362	8
+Loenen aan de Vecht		NL	Utrecht	52.210	5.022	8
+Lonato		IT	Lombardy	45.461	10.477	8
+Long Grove		US	Illinois	42.178	-87.998	8
+London		US	Kentucky	37.129	-84.083	8
+Los Santos de Maimona		ES	Extremadura	38.450	-6.383	8
+Londontowne		US	Maryland	38.933	-76.549	8
+Lower Prince’s Quarter		SX		18.050	-63.038	8
+Löffingen		DE	Baden-Wurttemberg	47.884	8.344	8
+Los Muermos		CL	Los Lagos Region	-41.396	-73.462	8
+Los Aquijes		PE	Ica	-14.097	-75.691	8
+Long Mountain		MU	Pamplemousses	-20.151	57.573	8
+Lomazzo		IT	Lombardy	45.697	9.034	8
+Losoncinegyed		HU	Budapest	47.484	19.082	8
+Los Olivos		MX	Jalisco	20.439	-103.238	8
+Loppi		FI	Kanta-Häme	60.717	24.450	8
+Longleng		IN	Nagaland	26.490	94.818	8
+Loukoléla		CG	Cuvette	-1.038	17.114	8
+Lomas de Sargentillo		EC	Guayas	-1.881	-80.084	8
+Longridge		GB	England	53.832	-2.600	8
+Louveciennes		FR	Île-de-France	48.861	2.115	8
+Lodève		FR	Occitanie	43.732	3.320	8
+Los Ruiseñores		MX	Jalisco	20.711	-103.691	7
+Locorotondo		IT	Apulia	40.757	17.324	7
+Louvroil		FR	Hauts-de-France	50.264	3.963	7
+Lothair		ZA	Mpumalanga	-26.389	30.435	7
+Loganlea		AU	Queensland	-27.675	153.135	7
+Longboat Key		US	Florida	27.413	-82.659	7
+Loreto		IT	The Marches	43.436	13.612	7
+Łosice		PL	Mazovia	52.211	22.718	7
+Lomo de Arico		ES	Canary Islands	28.167	-16.483	7
+Lodi Vecchio		IT	Lombardy	45.304	9.418	7
+Los Sauces		CL	Araucania	-37.981	-72.834	7
+Loos-en-Gohelle		FR	Hauts-de-France	50.458	2.792	7
+Loches		FR	Centre-Val de Loire	47.129	0.995	7
+Los Barreros		ES	Murcia	37.628	-0.998	7
+Logan		US	Ohio	39.540	-82.407	7
+Lövgärdet		SE	Västra Götaland	57.816	12.039	7
+Lövgärdet	Loevgaerdet	SE	Västra Götaland	57.816	12.039	7
+Los Serranos		US	California	33.973	-117.708	7
+Lohāra		IN	Chhattisgarh	21.850	81.133	7
+Lohne		DE	Lower Saxony	52.501	7.221	7
+Longtian		CN	Chongqing	31.974	108.635	7
+Los Corralitos		AR	Mendoza	-32.901	-68.698	7
+Łodygowice		PL	Silesia	49.730	19.139	7
+Lobozoa		CI	Bas-Sassandra District	6.218	-6.956	7
+Lossiemouth		GB	Scotland	57.721	-3.283	7
+Loomis		US	California	38.821	-121.193	7
+Lockwood		US	Montana	45.819	-108.415	7
+Lohaghāt		IN	Uttarakhand	29.404	80.090	7
+Lochau		AT	Vorarlberg	47.533	9.750	7
+Longwa		MM	Sagaing Region	26.662	95.220	7
+Longwood - Winton Grove		US	California	37.659	-122.109	7
+Lower Allen		US	Pennsylvania	40.226	-76.901	7
+Loma de Cabrera		DO	Dajabón	19.433	-71.600	7
+Loon-Plage		FR	Hauts-de-France	50.996	2.218	7
+Los Frentones		AR	Chaco	-26.407	-61.413	7
+Lomas de Santa Anita		MX	Baja California	32.543	-116.651	7
+Lochgelly		GB	Scotland	56.128	-3.310	7
+Lomas Verdes		MX	Veracruz	19.504	-96.889	7
+Los Fresnos		US	Texas	26.072	-97.476	7
+Longsheng		CN	Chongqing	30.775	107.550	7
+Lower Allston		US	Massachusetts	42.365	-71.126	7
+Loßburg		DE	Baden-Wurttemberg	48.400	8.450	7
+Loshnitsa		BY	Minsk	54.280	28.765	7
+Los Barriales		AR	Mendoza	-33.100	-68.569	7
+Lovejoy		US	Georgia	33.436	-84.314	6
+Łochów		PL	Mazovia	52.531	21.682	6
+Löddeköpinge		SE	Skåne	55.767	13.017	6
+Löddeköpinge	Loeddekoepinge	SE	Skåne	55.767	13.017	6
+Louhans		FR	Bourgogne-Franche-Comté	46.626	5.225	6
+Lozuvatka		UA	Dnipropetrovsk	48.060	33.281	6
+Long Jetty		AU	New South Wales	-33.359	151.488	6
+Loacan		PH	Cordillera	16.550	120.667	6
+Loanhead		GB	Scotland	55.879	-3.159	6
+Long Ditton		GB	England	51.384	-0.320	6
+Louisville		US	Mississippi	33.124	-89.055	6
+Lozen		BG	Sofia-Capital	42.603	23.476	6
+Lorquí		ES	Murcia	38.083	-1.251	6
+Los Yébenes		ES	Castille-La Mancha	39.582	-3.871	6
+Loganholme		AU	Queensland	-27.684	153.186	6
+Loisinga		IN	Odisha	20.867	83.517	6
+Loncura		CL	Valparaiso	-32.788	-71.506	6
+Longpont-sur-Orge		FR	Île-de-France	48.642	2.293	6
+Loqueb Este		PH	Ilocos	15.945	120.446	6
+Londa		IN	Karnataka	15.469	74.519	6
+Lomara		CI	Savanes District	10.352	-6.339	6
+Lőrinci		HU	Heves County	47.733	19.679	6
+Losone		CH	Ticino	46.169	8.759	6
+Los Ranchos de Albuquerque		US	New Mexico	35.162	-106.643	6
+Lolgorien		KE	Narok County	-1.229	34.807	6
+Lobão		PT	Aveiro	40.987	-8.486	6
+Lotlhakane		BW	Ngwaketsi	-25.086	25.459	6
+Loyev		BY	Homyel’ Voblasc’	51.941	30.793	6
+Lommatzsch		DE	Saxony	51.195	13.309	6
+Los Santos		PA	Los Santos Province	7.934	-80.412	6
+Locharbriggs		GB	Scotland	55.103	-3.584	6
+Lomnice nad Popelkou		CZ	Liberec Region	50.531	15.373	6
+Los Zacatones		MX	San Luis Potosí	22.961	-102.056	6
+Logan Central		AU	Queensland	-27.644	153.107	6
+Long Lama		MY	Sarawak	3.767	114.400	6
+Louiseville		CA	Quebec	46.256	-72.941	6
+Lorengau		PG	Manus Province	-2.034	147.272	6
+Loriol-sur-Drôme		FR	Auvergne-Rhône-Alpes	44.747	4.817	6
+Locust Grove		US	Georgia	33.346	-84.109	6
+Louterwater		ZA	Eastern Cape	-33.800	23.664	6
+Lohra		DE	Hesse	50.733	8.633	6
+Longuyon		FR	Grand Est	49.442	5.605	6
+Loukhi		RU	Karelia	66.075	33.049	6
+Loudon		US	Tennessee	35.733	-84.334	6
+Loreto		PH	Caraga	8.187	125.853	6
+Lomas de Altavista		MX	México	19.361	-98.945	6
+Loison-sous-Lens		FR	Hauts-de-France	50.438	2.853	6
+Los Berros		AR	San Juan	-31.953	-68.654	6
+Lokossou		CI	Montagnes	6.601	-7.379	6
+Loma la Paz		MX	Nuevo León	25.711	-100.135	6
+Long Beach		US	North Carolina	33.910	-78.118	6
+Loch Raven		US	Maryland	39.361	-76.582	6
+Los Altos		AR	Catamarca	-28.045	-65.498	6
+Los Gabatos		ES	Murcia	37.633	-1.000	6
+Lopez Jaena		PH	Western Visayas	10.848	123.414	6
+Loughrea		IE	Connacht	53.197	-8.567	6
+Lockleys		AU	South Australia	-34.926	138.528	6
+Los Llanos		DO	San Pedro de Macorís	18.620	-69.496	6
+Lobbes		BE	Wallonia	50.353	4.267	5
+Los Arcos		MX	Morelos	18.887	-99.024	5
+Los Chavez		US	New Mexico	34.726	-106.757	5
+Los Copeles		NI	Chontales Department	12.209	-85.312	5
+Loreto		PH	Caraga	10.364	125.573	5
+Lochbuie		US	Colorado	40.007	-104.716	5
+Longmen		CN	Fujian	24.960	118.089	5
+Los Dolores		ES	Murcia	37.640	-1.005	5
+Lolobo		CI	Yamoussoukro	6.959	-5.266	5
+Lopez Jaena		PH	Soccsksargen	6.476	124.698	5
+Löchgau		DE	Baden-Wurttemberg	49.004	9.106	5
+Lozivske		UA	Donetsk	48.019	37.720	5
+Los Villares		ES	Andalusia	37.691	-3.819	5
+Lotoshino		RU	Moscow Oblast	56.234	35.644	5
+Longtang		CN	Chongqing	29.068	107.987	5
+Lovere		IT	Lombardy	45.814	10.070	5
+Long Ashton		GB	England	51.430	-2.661	5
+Lord Roberts		CA	Manitoba	49.860	-97.140	5
+Lone Grove		US	Oklahoma	34.175	-97.263	5
+Loiyangalani		KE	Marsabit County	2.744	36.715	5
+Longueau		FR	Hauts-de-France	49.872	2.359	5
+Looe		GB	England	50.358	-4.454	5
+Longba		CN	Gansu	33.625	105.294	5
+Los Tuzos		MX	Hidalgo	20.054	-98.756	5
+Louriçal		PT	Leiria	40.004	-8.737	5
+Lougang		CN	Guangdong	22.770	113.849	5
+Lower Aiea		US	Hawaii	21.379	-157.932	5
+Loppem		BE	Flanders	51.157	3.196	5
+Lord’s Bank		BZ	Belize District	17.545	-88.333	5
+Los Algodones		MX	Baja California	32.700	-114.733	5
+Longview		US	North Carolina	35.729	-81.383	5
+Louwsburg		ZA	KwaZulu-Natal	-27.579	31.289	5
+Lontzen		BE	Wallonia	50.681	6.007	5
+Los Montesinos		ES	Valencia	38.028	-0.745	5
+Loftus		GB	England	54.555	-0.895	5
+Lozivskyi		UA	Luhansk	48.562	38.882	5
+Loeches		ES	Madrid	40.383	-3.415	5
+Logradouro		BR	Paraíba	-6.617	-35.440	5
+Los Altos		MX	Veracruz	21.513	-97.755	5
+Loknya		RU	Pskov Oblast	56.826	30.141	5
+Lonsee		DE	Baden-Wurttemberg	48.543	9.920	5
+Londiani		KE	Kericho County	-0.166	35.594	5
+Los Silos		ES	Canary Islands	28.366	-16.816	5
+Lodosa		ES	Navarre	42.423	-2.077	5
+Lot		BE	Flanders	50.768	4.277	5
+Lomintsevskiy		RU	Tula Oblast	53.985	37.665	5
+Los Torrentes		MX	Veracruz	19.202	-96.211	5
+Los Antiguos		AR	Santa Cruz	-46.549	-71.631	5
+Lohsa		DE	Saxony	51.383	14.400	5
+Long Sutton		GB	England	51.220	-0.943	5
+Lobato		BR	Paraná	-23.008	-51.951	5
+Los Guerra		MX	Tamaulipas	26.391	-99.079	5
+Lordelo		PT	Braga	41.374	-8.380	5
+Lobamba		SZ	Hhohho Region	-26.467	31.200	5
+Longo		CI	Vallée du Bandama District	8.976	-5.399	5
+Lombocan		PH	Caraga	9.008	125.506	5
+Louogba		CI	Bas-Sassandra District	5.551	-6.724	5
+Lost Creek		US	Texas	30.295	-97.844	5
+Löhnberg		DE	Hesse	50.513	8.272	5
+Lomagna		IT	Lombardy	45.666	9.377	4
+Losevo		RU	Voronezh Oblast	50.677	40.049	4
+Louvigné-du-Désert		FR	Brittany	48.482	-1.124	4
+Los Molinos		ES	Madrid	40.716	-4.074	4
+Los Ríos		DO	Baoruco Province	18.521	-71.591	4
+Long Stratton		GB	England	52.488	1.235	4
+Lok Hin Terrace		HK	Eastern District	22.264	114.241	4
+Lonate Ceppino		IT	Lombardy	45.709	8.879	4
+Loma Alta		MX	México	19.691	-99.449	4
+Lopătari		RO	Buzău County	45.483	26.583	4
+Lo de Juárez		MX	Guanajuato	20.768	-101.341	4
+Lomitas		MX	Tabasco	18.065	-92.961	4
+Lopezville		US	Texas	26.238	-98.160	4
+Lobo-Akoudzin		CI	Lagunes District	5.851	-3.823	4
+Loncopué		AR	Neuquen	-38.073	-70.614	4
+Logan Village		AU	Queensland	-27.768	153.108	4
+Lopatino		RU	Penza Oblast	52.619	45.812	4
+Loíza		PR	Loíza	18.431	-65.880	4
+Loenhout		BE	Flanders	51.399	4.644	4
+Loseto		IT	Apulia	41.042	16.849	4
+Louisburg		US	Kansas	38.619	-94.681	4
+Louveigné		BE	Wallonia	50.530	5.715	4
+Loma Pelada		MX	Guanajuato	20.572	-101.294	4
+Lonoke		US	Arkansas	34.784	-91.900	4
+Loitz		DE	Mecklenburg-Vorpommern	53.442	13.388	4
+Lorane		US	Pennsylvania	40.288	-75.855	4
+Longding		IN	Arunachal Pradesh	26.884	95.319	4
+Los Ángeles		MX	Sinaloa	25.602	-108.481	4
+Los Menucos		AR	Rio Negro	-40.844	-68.087	4
+Long Hill		US	Connecticut	41.354	-72.052	4
+Lochmoor Waterway Estates		US	Florida	26.644	-81.910	4
+Lockerbie		GB	Scotland	55.123	-3.356	4
+Locmiquélic		FR	Brittany	47.725	-3.341	4
+Loudwater		GB	England	51.611	-0.702	4
+Loria Bessica		IT	Veneto	45.730	11.865	4
+Louoboua		CI	Sassandra-Marahoue	6.578	-6.371	4
+Los Algarrobos		PA	Chiriquí Province	8.497	-82.424	4
+Lorvão		PT	Coimbra	40.259	-8.317	4
+Locate Varesino		IT	Lombardy	45.690	8.930	4
+Long Bedian		MY	Sarawak	3.800	114.733	4
+Lowood		AU	Queensland	-27.466	152.576	4
+Loftus		AU	New South Wales	-34.045	151.046	4
+Louisville		US	Tennessee	35.822	-84.048	4
+Los Angeles		PH	Caraga	9.012	125.608	4
+Los Botados		DO	Monte Plata Province	18.732	-69.995	4
+Lorelei		CA	Alberta	53.623	-113.500	4
+Longjing		CN	Guangdong	22.564	113.968	4
+Los Reyes		MX	México	19.681	-99.761	4
+Loreggia		IT	Veneto	45.597	11.948	4
+Los Laureles		CL	Araucania	-38.258	-73.059	4
+Loúros		GR	Epirus	39.166	20.756	4
+Lopera		ES	Andalusia	37.945	-4.215	4
+Longoni		YT	Koungou	-12.734	45.163	4
+Locminé		FR	Brittany	47.887	-2.836	4
+Longeville-lès-Metz		FR	Grand Est	49.114	6.136	4
+Los Corrales		ES	Andalusia	37.099	-4.984	4
+Loxton		AU	South Australia	-34.450	140.569	4
+Loma Larga		MX	México	19.628	-99.346	4
+Lower Pawaa		US	Hawaii	21.298	-157.840	4
+Los Altos		MX	Veracruz	19.446	-97.202	4
+Loreto Aprutino		IT	Abruzzo	42.431	13.981	4
+Løgstør		DK	North Denmark	56.962	9.258	4
+Lokvine		BA	Federation of B&H	44.205	17.857	4
+Logobia		CI	Goh-Djiboua	6.185	-5.789	4
+Lokosovo		RU	Khanty-Mansia	61.133	74.817	4
+Los Reyes		MX	Hidalgo	20.155	-98.164	4
+Lowell		US	Michigan	42.934	-85.342	4
+Lolo		US	Montana	46.759	-114.081	4
+Lower Grand Lagoon		US	Florida	30.144	-85.751	4
+Longeville-lès-Saint-Avold		FR	Grand Est	49.117	6.643	4
+Loctudy		FR	Brittany	47.832	-4.168	4
+Loven		NL	North Brabant	51.565	5.097	4
+Lousame		ES	Galicia	42.765	-8.849	4
+Lourches		FR	Hauts-de-France	50.314	3.353	4
+Longview Heights		US	Washington	46.180	-122.957	4
+Londonderry		AU	New South Wales	-33.647	150.735	4
+Lonsdale		US	Minnesota	44.480	-93.429	4
+Lomnička		SK	Prešov Region	49.250	20.570	4
+Lower Plenty		AU	Victoria	-37.733	145.117	4
+Lourdes		PH	Bicol Region	13.390	123.374	4
+Longbranch		US	Washington	47.209	-122.757	4
+Longford		AU	Tasmania	-41.605	147.119	4
+Lom		CZ	Ústí nad Labem Region	50.593	13.657	4
+Long Buckby		GB	England	52.303	-1.081	4
+Lostorf		CH	Solothurn	47.384	7.947	4
+Lokachi		UA	Volyn	50.739	24.649	4
+Los Algarrobos Arriba		PA	Chiriquí Province	8.520	-82.425	4
+Loch Lomond		US	Virginia	38.786	-77.478	4
+López		CO	Cauca Department	2.433	-76.800	4
+Log		RU	Volgograd Oblast	49.484	43.861	4
+Longreach		AU	Queensland	-23.442	144.249	4
+Lofélé		CI	Savanes District	10.029	-5.475	4
+Lonquimay		CL	Araucania	-38.454	-71.370	4
+Loughlinstown		IE	Leinster	53.244	-6.133	4
+Loudoun Valley Estates		US	Virginia	38.981	-77.508	4
+Lowell		US	North Carolina	35.268	-81.103	4
+Logon		PH	Central Visayas	11.330	124.115	4
+Lobong		PH	Ilocos	16.081	120.470	4
+Lo Arado		MX	Jalisco	19.621	-104.534	4
+Los Helechos		AR	Misiones	-27.557	-55.076	4
+Lopare		BA	Srpska	44.635	18.843	4
+Losynivka		UA	Chernihiv Oblast	50.844	31.918	4
+Lopez Jaena		PH	Northern Mindanao	8.553	123.761	4
+Los Naranjos		MX	Veracruz	18.354	-96.165	4
+Lobanovo		RU	Perm Krai	57.859	56.303	4
+Louisburg		US	North Carolina	36.099	-78.301	4
+Loddon		GB	England	52.533	1.482	4
+Los Olvera		MX	Querétaro	20.533	-100.409	4
+Loulo		CI	Savanes District	10.372	-5.813	4
+Loperhet		FR	Brittany	48.375	-4.306	4
+Long Lake		US	Illinois	42.371	-88.128	4
+Lokve		RS	Vojvodina	45.152	21.031	4
+Longtan		CN	Chongqing	29.839	108.266	4
+Loiching		DE	Bavaria	48.617	12.433	4
+Loksa		EE	Harjumaa	59.576	25.721	3
+Løgumkloster		DK	South Denmark	55.059	8.955	3
+Logan Reserve		AU	Queensland	-27.721	153.106	3
+Loma		SL	Northern Province	9.759	-12.034	3
+Loyalhanna		US	Pennsylvania	40.323	-79.362	3
+Lockland		US	Ohio	39.229	-84.458	3
+Los Tigres (San Marcos)		MX	Veracruz	17.891	-95.349	3
+Lopatyn		UA	Lviv	50.220	24.847	3
+Los Amates		GT	Izabal Department	15.256	-89.097	3
+Lowville		US	New York	43.787	-75.492	3
+Los Charrúas		AR	Entre Rios	-31.170	-58.186	3
+Long Gully		AU	Victoria	-36.743	144.258	3
+Locust Valley		US	New York	40.876	-73.597	3
+Łososina Dolna		PL	Lesser Poland	49.750	20.631	3
+Loxahatchee Groves		US	Florida	26.684	-80.280	3
+Lockridge		AU	Western Australia	-31.882	115.950	3
+Looc		PH	Mimaropa	12.261	121.993	3
+Lobuni		ET	South Ethiopia Regional State	4.833	36.100	3
+Los Prietos		MX	Guanajuato	20.575	-101.267	3
+Long Prairie		US	Minnesota	45.975	-94.866	3
+Los Chiles		CR	Alajuela Province	11.033	-84.715	3
+Loerieheuwel		ZA	Eastern Cape	-33.876	25.021	3
+Lograto		IT	Lombardy	45.485	10.057	3
+Logouata		CI	Goh-Djiboua	6.472	-5.965	3
+Lordstown		US	Ohio	41.166	-80.858	3
+Lohmen		DE	Saxony	50.988	14.003	3
+Louisiana		US	Missouri	39.449	-91.052	3
+Lomas de Tenopalco		MX	México	19.703	-99.112	3
+Lomboy		PH	Central Luzon	15.493	120.717	3
+Lohou		CI	Woroba	8.170	-6.910	3
+Loyola		US	California	37.351	-122.101	3
+Lower Palolo		US	Hawaii	21.293	-157.802	3
+Lockeford		US	California	38.164	-121.150	3
+Loamneş		RO	Sibiu County	45.933	24.100	3
+Lomābād		IR	Tehran	35.643	50.958	3
+Los Molinos		MX	Veracruz	19.596	-97.215	3
+Los Juríes		AR	Santiago del Estero	-28.463	-62.110	3
+Łobżenica		PL	Greater Poland	53.262	17.256	3
+Lorette		CA	Manitoba	49.739	-96.872	3
+Lonzo		CI	Savanes District	10.036	-5.397	3
+Lorette		FR	Auvergne-Rhône-Alpes	45.511	4.582	3
+Lopukhiv		UA	Zakarpattia	48.370	23.971	3
+Lourdes		PH	Northern Mindanao	8.525	124.432	3
+Lomovka		RU	Bashkortostan Republic	53.919	58.367	3
+Loosdorf		AT	Lower Austria	48.200	15.400	3
+Lota		AU	Queensland	-27.469	153.186	3
+Lozorno		SK	Bratislava Region	48.334	17.043	3
+Lovćenac		RS	Vojvodina	45.682	19.692	3
+Lososina		RU	Khabarovsk	48.999	140.317	3
+Losar de la Vera		ES	Extremadura	40.122	-5.605	3
+Lonneu		CI	Montagnes	7.038	-8.091	3
+Los Valles		MX	Baja California	32.392	-116.955	3
+Los Robles		MX	Veracruz	18.974	-96.117	3
+Loncin		BE	Wallonia	50.667	5.505	3
+Loubria		CI	Sassandra-Marahoue	6.515	-6.718	3
+Looc		PH	Calabarzon	14.165	120.629	3
+Loštice		CZ	Olomouc Region	49.745	16.929	3
+Louverné		FR	Pays de la Loire	48.123	-0.717	3
+Lonoy		PH	Western Visayas	11.512	122.553	3
+Löwenstein		DE	Baden-Wurttemberg	49.096	9.380	3
+Löwenstein	Loewenstein	DE	Baden-Wurttemberg	49.096	9.380	3
+Los Cafetales		MX	Chiapas	14.867	-92.302	3
+Lobo		PH	Calabarzon	13.648	121.211	3
+Lodi		US	Wisconsin	43.314	-89.527	3
+Loket		CZ	Carlsbad Region	50.186	12.754	3
+Los Negros		BO	Santa Cruz Department	-17.733	-63.433	3
+Lobith		NL	Gelderland	51.862	6.118	3
+Lohtaja		FI	Central Ostrobothnia	64.025	23.505	3
+Lower Wilhelmina		US	Hawaii	21.282	-157.794	3
+Long Lawford		GB	England	52.382	-1.307	3
+Londres		AR	Catamarca	-27.713	-67.136	3
+Logreşti		RO	Gorj County	44.900	23.700	3
+Lollianwala		PK	Punjab	32.665	73.558	3
+Long Pond		CA	Newfoundland and Labrador	47.513	-52.965	3
+Longtown		GB	England	55.009	-2.967	3
+Lossan		CI	Bas-Sassandra District	5.030	-6.309	3
+Lower Mount Royal		CA	Alberta	51.038	-114.086	3
+Lo Pagán		ES	Murcia	37.818	-0.788	3
+Loro Ciuffenna		IT	Tuscany	43.588	11.629	3
+Lorup		DE	Lower Saxony	52.925	7.643	3
+Loyola/Notre Dame		US	Maryland	39.349	-76.621	3
+Loznitsa		BG	Razgrad	43.367	26.600	3
+Locust		US	North Carolina	35.260	-80.425	3
+Lovozero		RU	Murmansk	68.006	35.019	3
+Lowesville		US	North Carolina	35.417	-81.011	3
+Löcknitz		DE	Mecklenburg-Vorpommern	53.286	11.779	3
+Löcknitz	Loecknitz	DE	Mecklenburg-Vorpommern	53.286	11.779	3
+Lower McCully		US	Hawaii	21.290	-157.829	3
+Lochwinnoch		GB	Scotland	55.795	-4.630	3
+Long Melford		GB	England	52.075	0.716	3
+Lower Waiau		US	Hawaii	21.396	-157.965	3
+Locust Point		US	Maryland	39.269	-76.592	3
+Lorris		FR	Centre-Val de Loire	47.889	2.515	3
+Lomas de Río Medio Cuatro		MX	Veracruz	19.193	-96.211	3
+Loza de los Padres		MX	Guanajuato	21.071	-101.546	3
+Loubert		FR	New Aquitaine	45.914	0.586	3
+Lovran		HR	Primorje-Gorski Kotar	45.292	14.274	3
+Loreto		AR	Corrientes	-27.768	-57.275	3
+Lobo-Hopé		CI	Lagunes District	5.896	-3.865	3
+Los Molares		ES	Andalusia	37.157	-5.718	3
+Lozovo		MK	Lozovo	41.784	21.906	3
+Løding		NO	Nordland	67.301	14.739	3
+Los Hidalgos		DO	Puerto Plata	19.733	-71.033	3
+Los Surgentes		AR	Cordoba	-32.985	-62.022	3
+Lotenhulle		BE	Flanders	51.050	3.462	3
+Longtan		CN	Hunan	27.411	110.536	3
+Longtou’an		CN	Hunan	27.670	110.336	3
+Lokolo		CI	Woroba	8.919	-6.475	3
+Loza		RU	Moscow Oblast	56.259	38.214	3
+Lomas de Tejeda		MX	Jalisco	20.464	-103.407	3
+Los Rodríguez		MX	Guanajuato	21.041	-100.643	3
+Loutrópoli Thermís		GR	North Aegean	39.180	26.486	3
+Lodi		US	Ohio	41.033	-82.012	3
+Los Rodríguez		MX	Guanajuato	20.937	-101.363	3
+Los Navalmorales		ES	Castille-La Mancha	39.725	-4.642	3
+Lookan		PH	Autonomous Region in Muslim Mindanao	5.037	120.103	3
+Los Cedrales		PY	Alto Paraná Department	-25.657	-54.723	3
+Løten		NO	Innlandet	60.819	11.342	3
+Los Navalucillos		ES	Castille-La Mancha	39.667	-4.642	3
+Longongara		CI	Zanzan District	8.514	-3.426	3
+Longtown		US	Oklahoma	35.245	-95.513	3
+Loogootee		US	Indiana	38.677	-86.914	3
+Los Gigantes		ES	Canary Islands	28.244	-16.842	3
+Los Cóndores		AR	Cordoba	-32.320	-64.279	3
+Lobouayo		CI	Bas-Sassandra District	5.858	-6.589	3
+Los Mangos		MX	Veracruz	18.244	-95.122	3
+Loffenau		DE	Baden-Wurttemberg	48.772	8.385	3
+Loughman		US	Florida	28.242	-81.567	3
+Lobstädt		DE	Saxony	51.134	12.449	3
+Lobstädt	Lobstaedt	DE	Saxony	51.134	12.449	3
+Lovasberény		HU	Fejér	47.310	18.552	3
+Loyola		PH	Caraga	8.335	126.334	3
+Lostwithiel		GB	England	50.408	-4.670	3
+Long Cốc		VN	Phu Tho	21.118	105.060	3
+Lolotique		SV	San Miguel Department	13.550	-88.350	3
+Longos		PH	Ilocos	16.107	120.397	3
+Lovlinskaya		RU	Krasnodar Krai	45.516	40.240	3
+Loreto		MX	Zacatecas	23.850	-103.011	3
+Looc		PH	Mimaropa	13.720	120.250	3
+Loudonville		US	Ohio	40.635	-82.233	3
+Lobón		ES	Extremadura	38.849	-6.624	3
+Loris		US	South Carolina	34.056	-78.890	3
+Longare		IT	Veneto	45.477	11.607	3
+Loutrá Aidhipsoú		GR	Central Greece	38.857	23.047	3
+Louannec		FR	Brittany	48.794	-3.411	3
+Loma de San José		MX	México	19.642	-99.328	3
+Loyettes		FR	Auvergne-Rhône-Alpes	45.777	5.207	3
+Lochsloy		US	Washington	48.051	-122.032	3
+Lope de Vega		PH	Eastern Visayas	12.298	124.624	3
+Lockport		US	Louisiana	29.646	-90.539	3
+Lordsburg		US	New Mexico	32.350	-108.709	3
+Lodozavod		UA	Crimea	44.942	34.061	3
+Lobios		ES	Galicia	42.407	-7.532	3
+Los Cerrillos		UY	Canelones	-34.605	-56.356	3
+Longobucco		IT	Calabria	39.448	16.610	3
+Loiano		IT	Emilia-Romagna	44.268	11.328	2
+Loreo		IT	Veneto	45.062	12.188	2
+Los Ramírez		MX	Guanajuato	21.019	-101.645	2
+Loboguéguia		CI	Sassandra-Marahoue	6.842	-6.597	2
+Loburg		DE	Saxony-Anhalt	52.115	12.078	2
+Los Gavilanes		MX	Jalisco	20.569	-103.454	2
+Loburn		NZ	Canterbury	-43.250	172.533	2
+Longlaville		FR	Grand Est	49.534	5.800	2
+Louisa		US	Kentucky	38.114	-82.603	2
+Longueil-Annel		FR	Hauts-de-France	49.469	2.865	2
+Longlisuo		CN	Guizhou	26.414	109.102	2
+Longwarry		AU	Victoria	-38.113	145.768	2
+Lomas de la Maestranza		MX	Michoacán	19.688	-101.330	2
+Longniddry		GB	Scotland	55.975	-2.896	2
+Lovell		US	Wyoming	44.837	-108.390	2
+Lolol		CL	O'Higgins Region	-34.737	-71.611	2
+Los Cedros		MX	Jalisco	20.390	-103.233	2
+Lost Hills		US	California	35.616	-119.694	2
+Lompret		FR	Hauts-de-France	50.669	2.990	2
+Los Belones		ES	Murcia	37.622	-0.779	2
+Lotzwil		CH	Bern	47.191	7.791	2
+Lochgilphead		GB	Scotland	56.038	-5.432	2
+Lomira		US	Wisconsin	43.591	-88.444	2
+Lomas de San Juan		MX	Guerrero	16.985	-99.804	2
+Lourdes		PH	Central Luzon	15.019	120.851	2
+Loma Rica		US	California	39.312	-121.418	2
+Longyearbyen		SJ	Svalbard	78.223	15.647	2
+Loppersum		NL	Groningen	53.332	6.747	2
+Logy Bay-Middle Cove-Outer Cove		CA	Newfoundland and Labrador	47.633	-52.681	2
+Louisville		US	Georgia	33.002	-82.411	2
+Los Naranjos		MX	Chiapas	17.264	-92.620	2
+Lobbach		DE	Baden-Wurttemberg	49.375	8.889	2
+Los Reyes Quiahuixtlan		MX	Tlaxcala	19.340	-98.252	2
+Long Crendon		GB	England	51.773	-0.997	2
+Löbejün		DE	Saxony-Anhalt	51.635	11.901	2
+Löbejün	Loebejuen	DE	Saxony-Anhalt	51.635	11.901	2
+Loma Bonita		MX	Morelos	18.931	-99.176	2
+Longara		IT	Emilia-Romagna	44.571	11.304	2
+Locoal-Mendon		FR	Brittany	47.705	-3.108	2
+Lónyaytelep		HU	Budapest	47.450	19.183	2
+Løpsmarka		NO	Nordland	67.313	14.449	2
+Locon		FR	Hauts-de-France	50.570	2.666	2
+Los Llanos		PR	Coamo	18.055	-66.406	2
+Longstanton		GB	England	52.281	0.046	2
+Looc		PH	Northern Mindanao	8.843	124.792	2
+Lofall		US	Washington	47.812	-122.658	2
+Lombog		PH	Central Visayas	9.779	124.417	2
+Lozanne		FR	Auvergne-Rhône-Alpes	45.857	4.681	2
+Lovely Banks		AU	Victoria	-38.067	144.333	2
+Los Pocitos		MX	Querétaro	20.800	-100.315	2
+Longperrier		FR	Île-de-France	49.048	2.666	2
+Los Laureles		MX	Campeche	19.488	-89.994	2
+Loire-sur-Rhône		FR	Auvergne-Rhône-Alpes	45.550	4.800	2
+Loma Bonita		MX	México	19.187	-100.215	2
+Los Ángeles Tetela		MX	Puebla	18.890	-98.167	2
+Lojane		MK	Lipkovo	42.233	21.666	2
+Los Arcos		PH	Caraga	8.633	125.986	2
+Lowdham		GB	England	53.012	-1.005	2
+Louargat		FR	Brittany	48.566	-3.339	2
+Lorolwana		BW	Ngwaketsi	-25.327	24.489	2
+Louvigny		FR	Normandy	49.157	-0.394	2
+Los Hueros		ES	Madrid	40.444	-3.350	2
+Lomachyntsi		UA	Chernivtsi	48.584	27.380	2
+Los Azulitos		MX	Jalisco	21.846	-101.965	2
+Löbnitz		DE	Saxony	51.592	12.463	2
+Loiri Porto San Paolo		IT	Sardinia	40.843	9.498	2
+Looc		PH	Eastern Visayas	11.479	124.554	2
+Logrosán		ES	Extremadura	39.336	-5.493	2
+Los Cerritos		MX	Querétaro	20.562	-100.063	2
+Loma Larga (Barrio de Loma Larga)		MX	México	19.867	-99.116	2
+Longarone		IT	Veneto	46.266	12.300	2
+Logan Lake		CA	British Columbia	50.492	-120.815	2
+Losinyy		RU	Sverdlovsk Oblast	57.139	61.067	2
+Los Cavazos		MX	Tamaulipas	26.147	-98.346	2
+Lottstetten		DE	Baden-Wurttemberg	47.633	8.567	2
+Los Ramírez		MX	Zacatecas	23.846	-103.032	2
+Lobethal		AU	South Australia	-34.905	138.875	2
+Lomas de Chapultepec		MX	Guerrero	16.715	-99.610	2
+Longeville-sur-Mer		FR	Pays de la Loire	46.417	-1.500	2
+Loma Blanca		MX	Chihuahua	31.579	-106.298	2
+Lousada		PT	Porto	41.278	-8.280	2
+Loma Linda		MX	Querétaro	20.401	-100.031	2
+Loué		FR	Pays de la Loire	47.995	-0.154	2
+Lovenjoel		BE	Flanders	50.859	4.781	2
+Lohberg		DE	Bavaria	49.176	13.105	2
+Longages		FR	Occitanie	43.355	1.240	2
+Lozhki		RU	Moscow Oblast	56.094	37.109	2
+Loenen		NL	Gelderland	52.117	6.019	2
+Loury		FR	Centre-Val de Loire	47.999	2.085	2
+Lochmaben		GB	Scotland	55.130	-3.443	2
+Lono		PH	Western Visayas	11.514	122.730	2
+Loo		EE	Harjumaa	59.431	24.949	2
+Lörzweiler		DE	Rheinland-Pfalz	49.898	8.295	2
+Los Aztecas		MX	Tamaulipas	22.500	-98.613	2
+Lower Mitcham		AU	South Australia	-34.977	138.605	2
+Lozzo Atestino		IT	Veneto	45.294	11.605	2
+Lomello		IT	Lombardy	45.120	8.796	2
+Longtown		GB	England	51.950	-2.983	2
+Longueville		AU	New South Wales	-33.833	151.165	2
+Lorenz Park		US	New York	42.264	-73.768	2
+Lower Chittering		AU	Western Australia	-31.583	116.117	2
+Loděnice		CZ	Central Bohemia	49.995	14.158	2
+Los Molinos		US	California	40.021	-122.100	2
+Lone Pine		US	California	36.606	-118.065	2
+Los Telares		AR	Santiago del Estero	-28.985	-63.450	2
+Locmayan		PH	Western Visayas	10.473	122.519	2
+Long Bennington		GB	England	52.993	-0.758	2
+Lőkösháza		HU	Bekes County	46.433	21.233	2
+Lostau		DE	Saxony-Anhalt	52.209	11.738	2
+Los Ocotes		MX	Guanajuato	20.415	-101.961	2
+Los Córdobas		CO	Córdoba	8.894	-76.355	2
+Loriol-du-Comtat		FR	Provence-Alpes-Côte d'Azur	44.077	5.001	2
+Lower Pearl City		US	Hawaii	21.403	-157.958	2
+Los Plátanos		MX	Chiapas	17.006	-92.743	2
+Lönsboda		SE	Skåne	56.400	14.317	2
+Lönsboda	Loensboda	SE	Skåne	56.400	14.317	2
+Lohe-Rickelshof		DE	Schleswig-Holstein	54.188	9.071	2
+Long Neck		US	Delaware	38.620	-75.151	2
+Los Algarrobos		PA	Veraguas Province	8.113	-81.015	2
+Lovrenc na Pohorju		SI	Municipality of Lovrenc na Pohorju	46.541	15.392	2
+Loma Grande		MX	Veracruz	18.922	-97.231	2
+Lødingen		NO	Nordland	68.414	15.996	2
+Løjt Kirkeby		DK	South Denmark	55.090	9.461	2
+Loučovice		CZ	South Bohemian Region	48.620	14.257	2
+Lourdes		BR	São Paulo	-20.967	-50.224	2
+Loučná nad Desnou		CZ	Olomouc Region	50.074	17.091	2
+Lopandino		RU	Bryansk Oblast	52.469	34.817	2
+Lovettsville		US	Virginia	39.273	-77.637	2
+Low Etherley		GB	England	54.653	-1.743	2
+Lonnerstadt		DE	Bavaria	49.699	10.767	2
+Lombron		FR	Pays de la Loire	48.078	0.418	2
+Lonneker		NL	Overijssel	52.251	6.911	2
+Los Varela		AR	Catamarca	-27.930	-65.872	2
+Los Alamos		US	California	34.744	-120.278	2
+Lozove		UA	Crimea	44.901	34.160	2
+Lookout Mountain		US	Tennessee	34.994	-85.349	2
+Loverval		BE	Wallonia	50.375	4.473	2
+Løgstrup		DK	Central Jutland	56.510	9.335	2
+Long Valley		US	New Jersey	40.786	-74.780	2
+Lovelock		US	Nevada	40.179	-118.473	2
+London		US	California	36.476	-119.443	2
+Loţfābād		IR	Razavi Khorasan	37.518	59.341	2
+Longueville		FR	Île-de-France	48.515	3.247	2
+Los Remedios		MX	Michoacán	19.977	-102.679	2
+Los Tepetates		MX	Guerrero	17.060	-99.247	2
+Londerzeel		BE	Flanders	51.005	4.303	2
+London Village		KI	Line Islands	1.985	-157.475	2
+Long Beach		US	Maryland	38.461	-76.469	2
+Łobodno		PL	Silesia	50.931	18.991	2
+Loma de Zempoala		MX	Guanajuato	20.291	-101.081	2
+Long Lake		US	Minnesota	44.987	-93.572	2
+Lo de Marcos		MX	Nayarit	20.952	-105.355	2
+Loukouayo		CI	Sassandra-Marahoue	6.460	-6.264	2
+Loxley		US	Alabama	30.618	-87.753	2
+Los Ángeles		MX	Guanajuato	20.554	-100.942	2
+Lowry Crossing		US	Texas	33.155	-96.547	2
+Los Dolores (Las Quince Letras)		MX	Guanajuato	21.318	-100.566	2
+Loma Alta Taxhimay		MX	México	19.842	-99.408	2
+Los Taxtes		MX	Sinaloa	25.916	-108.935	2
+Louisdale		CA	Nova Scotia	45.607	-61.066	2
+Lower Kingswood		GB	England	51.270	-0.212	2
+Lower King		AU	Western Australia	-34.958	117.938	2
+Longone al Segrino		IT	Lombardy	45.814	9.251	2
+Los Parques		MX	Nuevo León	25.791	-100.470	2
+Loretto		US	Tennessee	35.078	-87.440	2
+Locking		GB	England	51.333	-2.914	2
+Londonderry		US	Vermont	43.226	-72.806	2
+Los Riegos		MX	Chiapas	16.305	-92.124	2
+Lorena		US	Texas	31.387	-97.216	2
+Lodrino		IT	Lombardy	45.720	10.278	2
+Lotzorai		IT	Sardinia	39.969	9.664	2
+Lodrone-Darzo		IT	Trentino-Alto Adige	45.830	10.536	2
+Lodè		IT	Sardinia	40.591	9.539	2
+Los Reyes Tlanechicolpan		MX	Puebla	19.032	-98.353	2
+Loupoigne		BE	Wallonia	50.598	4.444	2
+Łomazy		PL	Lublin	51.904	23.177	2
+Losenstein		AT	Upper Austria	47.924	14.437	2
+López Rayón		MX	Tamaulipas	22.497	-98.460	2
+Lófos		GR	Central Macedonia	40.244	22.380	2
+Lockney		US	Texas	34.125	-101.442	2
+Locara		IT	Veneto	45.412	11.333	2
+Los Naranjos		HN	Cortés Department	14.944	-88.037	2
+Long Itchington		GB	England	52.284	-1.392	2
+Lomo		CI	Zanzan District	7.878	-3.015	2
+Loma de San Miguel		MX	México	19.342	-99.792	2
+Lonquimay		AR	La Pampa	-36.466	-63.624	2
+Los Cerritos		MX	Veracruz	18.079	-94.616	2
+Loupian		FR	Occitanie	43.450	3.613	2
+Lomnice nad Lužnicí		CZ	South Bohemian Region	49.085	14.717	2
+Los Nietos		ES	Murcia	37.649	-0.785	2
+Logonna-Daoulas		FR	Brittany	48.321	-4.299	2
+Los Tepames		MX	Colima	19.094	-103.623	2
+Logan		US	West Virginia	37.849	-81.993	2
+Loyada		DJ	Djibouti	11.461	43.253	2
+Londolovit		PG	New Ireland	-3.068	152.637	2
+Log pri Brezovici		SI	Log–Dragomer	46.017	14.367	2
+Los Fierros		MX	Guanajuato	20.194	-100.760	2
+Lone Star		US	Texas	33.786	-95.388	2
+Longny-au-Perche		FR	Normandy	48.530	0.752	2
+Lotskyne		UA	Mykolaiv	47.205	32.391	2
+Los Cues		MX	Querétaro	20.502	-100.264	2
+Louisa		US	Virginia	38.025	-78.004	2
+Łopuszka Wielka		PL	Subcarpathia	49.935	22.393	2
+Loyga		RU	Arkhangelskaya	61.078	44.608	2
+Los Ángeles		MX	Durango	25.519	-103.562	2
+Losingé		CI	Denguélé District	9.442	-7.030	2
+Los Romeros		MX	Hidalgo	20.030	-98.416	2
+Łosiów		PL	Opole Voivodeship	50.791	17.566	2
+Lozianskyi		UA	Zakarpattia	48.548	23.467	2
+Longpré-les-Corps-Saints		FR	Hauts-de-France	50.012	1.993	2
+Los Arana		MX	México	19.709	-99.502	2
+Longwood		IE	Leinster	53.454	-6.922	2
+Lookout Mountain		US	Georgia	34.978	-85.358	2
+Loloiasca		RO	Prahova	44.968	26.291	2
+Los Herreras		MX	Nuevo León	25.908	-99.406	2
+Logansport		US	Louisiana	31.975	-93.998	2
+Longlier		BE	Wallonia	49.854	5.450	2
+Los Cristales (Talican)		MX	Puebla	19.872	-97.594	2
+Los Pescados		MX	Veracruz	19.561	-97.149	2
+Lomitas		HN	Yoro Department	15.100	-87.217	2
+Loyat		FR	Brittany	47.990	-2.383	2
+Lozove		UA	Khmelnytskyi	49.294	27.302	2
+Loma de la Esperanza		MX	Guanajuato	20.659	-101.557	2
+Lödöse		SE	Västra Götaland	58.030	12.159	2
+Lödöse	Loedoese	SE	Västra Götaland	58.030	12.159	2
+Louvigné-de-Bais		FR	Brittany	48.048	-1.332	2
+Lodrino		CH	Ticino	46.300	8.980	2
+Lone Star		US	Texas	32.944	-94.707	2
+Loveland Park		US	Ohio	39.300	-84.263	2
+Los Laureles		AR	Santa Fe	-29.368	-59.736	2
+Löf		DE	Rheinland-Pfalz	50.233	7.433	2
+Longueil-Sainte-Marie		FR	Hauts-de-France	49.357	2.718	2
+Longi		IT	Sicily	38.026	14.753	2
+Lok		RS	Vojvodina	45.216	20.212	2
+Łopuszna		PL	Lesser Poland	49.473	20.130	2
+Los Órganos de San Agustín		MX	Guerrero	16.935	-99.824	2
+Loma de Bácum		MX	Sonora	27.588	-110.086	2
+Lourdes		CO	Norte de Santander Department	7.944	-72.833	2
+Low Ackworth		GB	England	53.650	-1.323	2
+Los Saucitos		MX	Guerrero	16.986	-99.299	1
+Los Nicolases		MX	Guanajuato	20.858	-101.317	1
+Logovskoye		RU	Altai Krai	53.494	84.202	1
+Lokwabe		BW		-24.167	21.833	1
+Los Roques		VE	Dependencias Federales	11.948	-66.678	1
+Locmariaquer		FR	Brittany	47.569	-2.945	1
+Logan		US	Iowa	41.643	-95.789	1
+Lozzo di Cadore		IT	Veneto	46.486	12.445	1
+Los Saucos		MX	México	19.165	-99.998	1
+Los Santos de la Humosa		ES	Madrid	40.500	-3.253	1
+Lominchar		ES	Castille-La Mancha	40.091	-3.967	1
+Lombez		FR	Occitanie	43.475	0.910	1
+Lorino		RU	Chukotka	65.503	-171.704	1
+Loma de Juárez		MX	México	19.435	-100.091	1
+Longford		AU	Victoria	-38.162	147.086	1
+Los Pozos		MX	Chiapas	16.648	-92.407	1
+Longnes		FR	Île-de-France	48.920	1.587	1
+Longvilly		BE	Wallonia	50.026	5.838	1
+Lormaison		FR	Hauts-de-France	49.256	2.106	1
+Los Limones		MX	Michoacán	19.601	-102.530	1
+Los Tangos		HN	Copán Department	15.146	-88.679	1
+Losiná		CZ	Plzeň Region	49.669	13.448	1
+Los Pollos		PA	Coclé	8.407	-80.157	1
+Los Condes		MX	Zacatecas	23.839	-103.079	1
+Lomas de Vallejos		AR	Corrientes	-27.738	-57.920	1
+Lone Tree		US	Iowa	41.488	-91.426	1
+Lodetto		IT	Lombardy	45.551	10.032	1
+Loving		US	New Mexico	32.286	-104.096	1
+Locust Grove		US	Oklahoma	36.200	-95.168	1
+Los Charcos		MX	Michoacán	20.266	-102.408	1
+Lower Broadheath		GB	England	52.214	-2.277	1
+Lozan		TR	Ağrı	39.797	42.674	1
+Lobanovo		UA	Crimea	45.776	34.242	1
+Lövstalöt		SE	Uppsala	59.957	17.578	1
+Lövstalöt	Loevstaloet	SE	Uppsala	59.957	17.578	1
+Longchamps		BE	Wallonia	50.053	5.690	1
+Lomas de Tepemecatl		MX	Mexico City	19.239	-99.239	1
+Los Martínez		ES	Murcia	37.818	-1.079	1
+Lorrez-le-Bocage-Préaux		FR	Île-de-France	48.233	2.900	1
+Losne		FR	Bourgogne-Franche-Comté	47.099	5.262	1
+Lormes		FR	Bourgogne-Franche-Comté	47.290	3.817	1
+Los Blancos		AR	Salta	-23.610	-62.595	1
+Longhoughton		GB	England	55.431	-1.617	1
+Los Berros		MX	México	19.399	-100.058	1
+Los Lorenzos		MX	Guanajuato	21.072	-101.376	1
+Londa		IT	Tuscany	43.863	11.564	1
+Loretto		US	Pennsylvania	40.503	-78.630	1
+Loučeň		CZ	Central Bohemia	50.285	15.020	1
+Loyers		BE	Wallonia	50.463	4.951	1
+Locquirec		FR	Brittany	48.692	-3.646	1
+Long Beach		US	Washington	46.352	-124.054	1
+Los Galvanes		MX	Guanajuato	21.068	-100.803	1
+Louieville		ZA	Mpumalanga	-25.677	31.306	1
+Long Beach		AU	New South Wales	-35.701	150.215	1
+Los Nogales		MX	Michoacán	19.857	-102.157	1
+Lo de Lamedo		MX	Nayarit	21.537	-104.939	1
+Lomas de San Pablo		MX	México	19.203	-98.918	1
+Loshchynivka		UA	Odesa	45.474	28.821	1
+Lombardsijde		BE	Flanders	51.149	2.757	1
+Louis Trichardt Airforce Base		ZA	Limpopo	-23.153	29.704	1
+Lower West Lynn		CA	British Columbia	49.320	-123.050	1
+Lomnice		CZ	Carlsbad Region	50.212	12.633	1
+Loiron		FR	Pays de la Loire	48.060	-0.935	1
+Lomas de San Martín		MX	Nuevo León	25.747	-100.120	1
+Los Lotes		PA	Panamá	9.125	-79.291	1
+Los Sabinos		MX	Hidalgo	20.329	-98.664	1
+Lochovice		CZ	Central Bohemia	49.853	13.981	1
+Los Planes		HN	La Paz Department	14.050	-88.017	1
+Loma del Río		MX	México	19.601	-99.351	1
+Longlac		CA	Ontario	49.782	-86.535	1
+Lown-e Sādāt		IR	Kurdistan Province	34.884	46.701	1
+Lourdes		MX	Querétaro	20.513	-100.477	1
+Locquémeau		FR	Brittany	48.724	-3.564	1
+Los Santos		CO	Santander Department	7.170	-73.093	1
+Lombardore		IT	Piedmont	45.236	7.737	1
+Loro Piceno		IT	The Marches	43.164	13.412	1
+Loreggiola		IT	Veneto	45.609	11.919	1
+Lorn		AU	New South Wales	-32.727	151.572	1
+Lower Doon		CA	Ontario	43.393	-80.407	1
+Los Bahuises		MX	Sonora	27.117	-109.467	1
+Long Creek		US	Illinois	39.812	-88.848	1
+Lomnice		CZ	South Moravian	49.405	16.414	1
+Londoko		RU	Jewish Autonomous Oblast	49.019	131.991	1
+Loreto Stazione		IT	The Marches	43.448	13.620	1
+Loutrós		GR	Central Macedonia	40.589	22.400	1
+Loosbroek		NL	North Brabant	51.678	5.507	1
+Los Arcos		ES	Navarre	42.571	-2.193	1
+Lower Lake		US	California	38.910	-122.610	1
+Loma		US	Colorado	39.196	-108.813	1
+Los Guajes		MX	Michoacán	20.260	-102.143	1
+Los Lirios		MX	Veracruz	18.500	-95.389	1
+Los Mancera		MX	Guanajuato	20.470	-100.804	1
+Loss		ZA	KwaZulu-Natal	-28.105	30.821	1
+Lockport Heights		US	Louisiana	29.650	-90.546	1
+Loipersbach im Burgenland		AT	Burgenland	47.697	16.479	1
+Longeville-en-Barrois		FR	Grand Est	48.742	5.209	1
+Los Mogotes		MX	Guerrero	16.942	-100.077	1
+Longastrino		IT	Emilia-Romagna	44.588	12.010	1
+Los Pilares		MX	Tlaxcala	19.272	-97.947	1
+Lomas del Real		MX	Tamaulipas	22.521	-97.900	1
+Łopuszno		PL	Świętokrzyskie	50.949	20.251	1
+Logovardi		MK	Bitola	41.031	21.410	1
+Loma de Guadalupe (La Biznaga)		MX	México	19.652	-99.369	1
+Lockyer		AU	Western Australia	-35.006	117.859	1
+Longiano		IT	Emilia-Romagna	44.074	12.330	1
+Los Pinos		MX	Veracruz	18.444	-95.243	1
+Louisbourg		CA	Nova Scotia	45.920	-59.971	1
+Löbichau		DE	Thuringia	50.894	12.264	1
+Los Encinos		MX	Puebla	19.179	-98.398	1
+Loisin		FR	Auvergne-Rhône-Alpes	46.292	6.310	1
+Loleu		CI	Montagnes	7.154	-8.134	1
+Los Dulces Nombres		MX	Guanajuato	20.648	-100.965	1
+Loma de San Francisco		MX	México	19.283	-99.809	1
+Löberöd		SE	Skåne	55.776	13.524	1
+Löberöd	Loeberoed	SE	Skåne	55.776	13.524	1
+Longfossé		FR	Hauts-de-France	50.652	1.807	1
+Louplande		FR	Pays de la Loire	47.950	-0.050	1
+Loma de Sogotegoyo		MX	Veracruz	18.219	-94.974	1
+Loza		UA	Zakarpattia	48.293	23.035	1
+Low Bradley		GB	England	53.932	-1.996	1
+Lofer		AT	Salzburg	47.585	12.693	1
+Loyal		US	Wisconsin	44.737	-90.496	1
+Los Cides		MX	Hidalgo	19.804	-98.522	1
+Loché		MX	Yucatán	21.389	-88.146	1
+Lozza		IT	Lombardy	45.776	8.858	1
+Loma de los Carmona		MX	Veracruz	19.106	-96.394	1
+Longuich		DE	Rheinland-Pfalz	49.808	6.768	1
+Loganville		US	Pennsylvania	39.856	-76.707	1
+Loma Alta		MX	Puebla	19.797	-98.027	1
+Longecourt-en-Plaine		FR	Bourgogne-Franche-Comté	47.198	5.150	1
+Logan		GB	Scotland	55.455	-4.235	1
+Los Palacios		MX	Chiapas	14.857	-92.258	1
+Lommersweiler		BE	Wallonia	50.240	6.165	1
+Looberghe		FR	Hauts-de-France	50.917	2.274	1
+Los Conquistadores		AR	Entre Rios	-30.590	-58.469	1
+Longforgan		GB	Scotland	56.457	-3.114	1
+Logicoop		NC	South Province	-22.235	166.435	1
+Lorquin		FR	Grand Est	48.671	6.999	1
+Lone Oak		US	Tennessee	35.201	-85.364	1
+Loreto		AR	Misiones	-27.332	-55.525	1
+Los Otates		MX	Guanajuato	20.400	-101.482	1
+Los Pilares		MX	Michoacán	20.326	-102.373	1
+Los Almendros		MX	Guerrero	17.612	-101.439	1
+Lorgies		FR	Hauts-de-France	50.569	2.790	1
+Lorne		AU	Victoria	-38.540	143.976	1
+Logoualé		CI	Montagnes	7.237	-7.779	1
+Londinières		FR	Normandy	49.832	1.402	1
+Lobatos		MX	Zacatecas	22.824	-103.406	1
+Locust Fork		US	Alabama	33.908	-86.615	1
+Lomas de Santa Cruz		MX	Puebla	18.924	-97.730	1
+Los Ídolos		MX	Veracruz	19.413	-96.518	1
+Lourmarin		FR	Provence-Alpes-Côte d'Azur	43.764	5.363	1
+Lozna		RO	Sălaj County	47.317	23.467	1
+Lokhovo		UA	Zakarpattia	48.505	22.676	1
+Longkamp		DE	Rheinland-Pfalz	49.890	7.118	1
+Lower Halstow		GB	England	51.374	0.668	1
+Lo		BE	Flanders	50.980	2.750	1
+Loriguilla		ES	Valencia	39.490	-0.571	1
+Los Arcos		MX	Guanajuato	21.049	-101.687	1
+Los Barriles		MX	Baja California Sur	23.683	-109.700	1
+Louisville		US	Nebraska	40.998	-96.162	1
+Longchamp		FR	Bourgogne-Franche-Comté	47.260	5.287	1
+Lorenzo		US	Texas	33.671	-101.535	1
+Lonnig		DE	Rheinland-Pfalz	50.310	7.405	1
+Lottum		NL	Limburg	51.462	6.161	1
+Los Ramones		MX	Nuevo León	25.697	-99.625	1
+Long Beach		US	Indiana	41.739	-86.857	1
+Los Achotes		MX	Guerrero	17.601	-101.418	1
+Loukísia		GR	Central Greece	38.479	23.448	1
+Louzy		FR	New Aquitaine	47.012	-0.187	1
+Loniéné		CI	Vallée du Bandama District	8.312	-4.747	1
+Loma Tendida		MX	Guanajuato	20.376	-101.311	1
+Louga I		CI	Bas-Sassandra District	5.048	-6.210	1
+Los Caños		MX	Aguascalientes	21.782	-102.468	1
+Lozno-Oleksandrivka		UA	Luhansk	49.840	38.741	1
+Lotialga		CI	Vallée du Bandama District	8.860	-5.570	1
+Loma Bonita		MX	México	19.263	-99.447	1
+Los Caminos		HN	Cortés Department	14.950	-87.975	1
+Loutráki		GR	Central Macedonia	40.971	21.947	1
+Lonaconing		US	Maryland	39.566	-78.980	1
+Los Dolores		MX	Michoacán	20.058	-100.321	1
+Los Hucuares		MX	Michoacán	19.898	-102.496	1
+Los Ángeles		MX	Oaxaca	17.395	-95.165	1
+Lolobo		CI	Vallée du Bandama District	7.722	-5.396	1
+Longwick		GB	England	51.736	-0.857	1
+Lozuvatka		UA	Dnipropetrovsk	48.466	33.884	1
+Los Sauces		MX	Guerrero	18.266	-99.835	1
+Longchaumois		FR	Bourgogne-Franche-Comté	46.462	5.931	1
+Lompico		US	California	37.105	-122.053	1
+Los Naranjos Esquipulas		MX	Oaxaca	15.982	-96.459	1
+Loma de Guamúchil		MX	Sonora	27.611	-109.988	1
+Los Álamos		MX	Coahuila	28.356	-100.946	1
+Lopadea Nouă		RO	Alba County	46.291	23.819	1
+Los Naranjos		MX	Veracruz	18.331	-95.242	1
+Los Olivos		US	California	34.668	-120.115	1
+Lopérec		FR	Brittany	48.277	-4.048	1
+Los Garcías		MX	Puebla	18.803	-97.394	1
+Lotofagā		WS	Atua	-13.976	-171.858	1
+Lochau		DE	Saxony-Anhalt	51.397	12.053	1
+Lone Jack		US	Missouri	38.871	-94.174	1
+Long Whatton		GB	England	52.806	-1.285	1
+Löhningen		CH	Schaffhausen	47.701	8.552	1
+Löhningen	Loehningen	CH	Schaffhausen	47.701	8.552	1
+Los Arquitos		MX	Aguascalientes	21.922	-102.386	1
+Lokavec		SI	Municipality of Ajdovščina	45.902	13.880	1
+Logan Elm Village		US	Ohio	39.570	-82.952	1
+Los Divorciados		MX	Quintana Roo	19.077	-88.456	1
+Loonbeek		BE	Flanders	50.809	4.610	1
+Los Benitos		MX	Querétaro	20.685	-99.956	1
+Louisville		US	Illinois	38.772	-88.503	1
+Loutrá		GR	North Aegean	39.057	26.545	1
+Los Indios		US	Texas	26.049	-97.745	1
+Lower Economy		CA	Nova Scotia	45.401	-63.986	1
+Los Anastacios		PA	Chiriquí Province	8.530	-82.423	1
+Los Pozos		MX	Sinaloa	23.009	-106.153	1
+Lo de Jesús (Campo Romero)		MX	Sinaloa	24.680	-107.546	1
+Los Conos		MX	Aguascalientes	21.897	-101.996	1
+Lovington		US	Illinois	39.716	-88.633	1
+Lopar		HR	Primorje-Gorski Kotar	44.833	14.730	1
+Lowellville		US	Ohio	41.035	-80.536	1
+Loivre		FR	Grand Est	49.346	3.980	1
+Los Reyes Acatlixhuayan		MX	México	19.209	-98.883	1
+Los Corazones		MX	Oaxaca	16.210	-94.074	1
+Lockenhaus		AT	Burgenland	47.408	16.416	1
+Los Hinojosos		ES	Castille-La Mancha	39.604	-2.826	1
+Los Sauces		MX	Tabasco	18.033	-92.917	1
+Los Toldos		AR	Salta	-22.280	-64.699	1
+Loza de Barrera		MX	Guanajuato	20.984	-101.530	1
+Löberitz		DE	Saxony-Anhalt	51.654	12.147	1
+Löberitz	Loeberitz	DE	Saxony-Anhalt	51.654	12.147	1
+Los Liros		MX	Guerrero	16.740	-98.217	1
+Loma Angosta		MX	Veracruz	18.782	-96.671	1
+Los Aguajes		MX	Nayarit	21.107	-104.354	1
+Longhope		GB	England	51.867	-2.450	1
+Lomas de Romero		MX	Puebla	18.914	-97.717	1
+Lowell		US	Oregon	43.918	-122.784	1
+Lomas de Tlatelolco		MX	Baja California	32.483	-116.802	1
+Loceri		IT	Sardinia	39.858	9.584	1
+Los Hoyos		MX	Sonora	30.124	-109.782	1
+Loma de Yerbabuena		MX	Guanajuato	21.061	-101.449	1
+Los Pinos		MX	Chiapas	16.921	-92.109	1
+Loma Bonita		MX	Chiapas	17.787	-92.077	1
+Loma Alta		HN	Santa Bárbara Department	15.398	-88.563	1
+Long Clawson		GB	England	52.837	-0.929	1
+Louvie-Juzon		FR	New Aquitaine	43.086	-0.419	1
+Lomm		NL	Limburg	51.448	6.172	1
+Los Olivos		MX	Jalisco	19.208	-102.862	1
+Loriga		PT	Guarda	40.325	-7.690	1
+Lozinghem		FR	Hauts-de-France	50.516	2.502	1
+Los Cenotes		MX	Tabasco	17.635	-91.038	1
+London		US	Arkansas	35.329	-93.253	1
+Loma Chapultepec		MX	Oaxaca	18.120	-96.839	1
+Lomas de Ahuatepec		MX	Morelos	18.971	-99.190	1
+Los Llanitos		HN	Choluteca Department	13.287	-87.334	1
+Loukouyakro		CI	Lacs District	6.577	-4.875	1
+Lower Cowan Heights		CA	Newfoundland and Labrador	47.527	-52.771	1
+Loddin		DE	Mecklenburg-Vorpommern	54.023	14.008	1
+Lodo Grande		MX	Guerrero	17.610	-99.212	1
+Los Cocos		AR	Cordoba	-30.925	-64.503	1
+Lower Beechmont		AU	Queensland	-28.048	153.246	1
+Lomantán		MX	Chiapas	16.440	-92.064	1
+Loupiac		FR	New Aquitaine	44.624	-0.298	1
+Lockhart		AU	New South Wales	-35.223	146.718	1
+Loipersdorf im Burgenland		AT	Burgenland	47.333	16.083	1
+Los Cajones		MX	Michoacán	19.209	-101.913	1
+Loma Bonita		MX	Puebla	18.513	-96.868	1
+Lower Brailes		GB	England	52.050	-1.542	1
+Loureira		PT	Leiria	39.660	-8.688	1
+Los Amores		AR	Santa Fe	-28.103	-59.978	1
+Lozna		RO	Botoșani County	47.951	26.277	1
+Los Pocitos		MX	Jalisco	20.538	-103.938	1
+Los Desmontes		MX	Guanajuato	19.957	-100.740	1
+Los Remedios		MX	Guanajuato	21.185	-100.199	1
+Lovell		US	Maine	44.127	-70.892	1
+Loup City		US	Nebraska	41.276	-98.967	1
+Lovagny		FR	Auvergne-Rhône-Alpes	45.904	6.033	1
+Los Otates		MX	Nayarit	21.703	-105.376	1
+Loma del Refugio		MX	Sonora	27.122	-109.459	1
+Lombriasco		IT	Piedmont	44.841	7.636	1
+Loutrá Oraías Elénis		GR	Peloponnese	37.865	22.996	1
+Loutró		GR	West Greece	38.952	21.205	1
+Longwang		CN	Sichuan	32.047	106.017	1
+Los Ángeles de San Rafael		ES	Castille and León	40.777	-4.215	1
+Lotva		BY	Mogilev	54.101	30.264	1
+Lohnsfeld		DE	Rheinland-Pfalz	49.550	7.850	1
+Los Uveros		PA	Coclé	8.534	-80.394	1
+Loma San Juan		MX	Oaxaca	18.100	-96.544	1
+Louise		US	Texas	29.111	-96.403	1
+Loksbergen		BE	Flanders	50.934	5.070	1
+Los Lobos Segunda Sección		MX	México	19.556	-100.115	1
+Locumba		PE	Tacna	-17.613	-70.763	1
+Lomas de Miradores		MX	Veracruz	19.460	-96.786	1
+Lomas del Pedregal		MX	Hidalgo	19.746	-98.492	1
+Lommis		CH	Thurgau	47.517	8.997	1
+Longcheng		CN	Hunan	26.034	109.777	1
+Los Reyes (Las Chiveras)		MX	Guerrero	17.640	-101.491	1
+Loutrós		GR	East Macedonia and Thrace	40.882	26.047	1
+Los Urrutias		ES	Murcia	37.683	-0.831	1
+Longá		GR	Peloponnese	36.869	21.907	1
+Lower Nicola		CA	British Columbia	50.150	-120.886	1
+Long Riston		GB	England	53.865	-0.289	1
+Loborika		HR	Istria	44.915	13.906	1
+Lodno		SK	Žilina Region	49.335	18.868	1
+Lourdes (Estación de Lourdes)		MX	Guanajuato	21.289	-100.705	1
+Lo de Reyes		MX	Sinaloa	24.760	-107.772	1
+Los Boquerones		PA	Veraguas Province	8.082	-80.853	1
+Lomazóyatl (Lomazoya)		MX	Guerrero	17.354	-98.461	1
+Logan		US	New Mexico	35.365	-103.411	1
+Los Canelos		PA	Herrera Province	8.122	-80.705	1
+Los Pilares		MX	México	20.005	-99.720	1
+Louey		FR	Occitanie	43.175	0.020	1
+Los Reyes		MX	Veracruz	18.671	-97.043	1
+Los Manantiales (El Río Chiquito)		MX	México	18.927	-99.439	1
+Longside		GB	Scotland	57.517	-1.940	1
+Loguivy-Plougras		FR	Brittany	48.522	-3.488	1
+Longueville-sur-Scie		FR	Normandy	49.791	1.110	1
+Lodeynoye		RU	Murmansk	69.187	35.117	1
+Lomas de Arena		MX	Veracruz	20.410	-97.161	1
+Lomas del Pedregal		MX	Morelos	18.914	-99.151	1
+Longar		PE	Amazonas	-6.385	-77.546	1
+Los Volcanes		MX	Jalisco	20.325	-104.539	1
+Loxwood		GB	England	51.078	-0.519	1
+Locust Point Industrial Area		US	Maryland	39.268	-76.592	1
+Lomas		PR	Canóvanas	18.269	-65.909	1
+Los Ajos		MX	Veracruz	21.193	-98.145	1
+Lockwood South		AU	Victoria	-36.844	144.158	1
+Łoniowa		PL	Lesser Poland	49.916	20.694	1
+Loretito (Charco del Toro)		MX	Aguascalientes	22.002	-102.243	1
+Locmaria-Grand-Champ		FR	Brittany	47.757	-2.787	1
+Longcross		GB	England	51.377	-0.589	1
+Løkken Verk		NO	Trøndelag	63.126	9.705	1
+Longa		IT	Veneto	45.681	11.642	1
+Loukov		CZ	Zlín	49.422	17.721	1
+Lozovyi Yar		UA	Kyiv Oblast	50.322	31.997	1
+Lørenfallet		NO	Akershus	60.020	11.230	1
+Loma del Salitre (Colonia Loma del Salitre)		MX	México	19.454	-99.839	1
+Lokassou		CI	Vallée du Bandama District	7.551	-5.051	1
+Loupershouse		FR	Grand Est	49.081	6.915	1
+Loma de los Esquiveles		MX	México	19.265	-99.451	1
+Louvignies-Quesnoy		FR	Hauts-de-France	50.224	3.642	1
+Locunolé		FR	Brittany	47.937	-3.479	1
+Lomas del Pedregal		MX	Baja California	32.489	-116.794	1
+Lonbar		IR	Ardabil Province	37.743	48.523	1
+Louka		CZ	South Moravian	48.915	17.489	1
+Los Álamos II		MX	México	19.725	-99.138	1
+Loisy-sur-Marne		FR	Grand Est	48.758	4.545	1
+Longue-Rive		CA	Quebec	48.535	-69.260	1
+Lourdoueix-Saint-Pierre		FR	New Aquitaine	46.410	1.822	1
+Lomas de San Juan		MX	México	19.209	-99.463	1
+Los Álvarez		MX	Querétaro	20.552	-100.140	1
+Los Arroyos		HN	Copán Department	14.650	-88.883	1
+Los Alamitos		MX	Aguascalientes	22.260	-102.248	1
+Los Reyes Teolco		MX	Puebla	18.739	-98.695	1
+Locogrande		IT	Sicily	37.926	12.512	1
+Los Mangos		MX	Veracruz	18.818	-96.763	1
+Lokovica		SI	Municipality of Šoštanj	46.359	15.052	1
+Lopatinec		HR	Međimurje	46.433	16.383	1
+Los Luceros		US	New Mexico	36.110	-106.047	1
+Løken		NO	Akershus	59.796	11.466	1
+Lockwood		US	Missouri	37.386	-93.953	1
+Lomo-Nord		CI	Lacs District	6.653	-4.976	1
+Los Ángeles		MX	Durango	23.945	-104.130	1
+Lomas de San Juan		MX	Oaxaca	17.004	-96.766	1
+Loreauville		US	Louisiana	30.057	-91.737	1
+Lobelville		US	Tennessee	35.772	-87.784	1
+Loissin		DE	Mecklenburg-Vorpommern	54.112	13.528	1
+Loubeyrat		FR	Auvergne-Rhône-Alpes	45.936	3.010	1
+Lobachiv		UA	Kyiv Oblast	49.432	29.892	1
+Lombers		FR	Occitanie	43.805	2.150	1
+Lončari		BA	Srpska	44.942	18.684	1
+Louisville		BZ	Corozal District	18.319	-88.510	1
+Los Ángeles		MX	Chiapas	16.269	-93.639	1
+Lostock		GB	England	53.579	-2.503	1
+Los García		MX	Chihuahua	28.355	-105.428	1
+Los Llanos de Temalhuacán (Los Llanos)		MX	Guerrero	17.866	-101.736	1
+Lowca		GB	England	54.581	-3.570	1
+Longhorsley		GB	England	55.246	-1.769	1
+Lotbinière		CA	Quebec	46.617	-71.932	1
+Longport		US	New Jersey	39.314	-74.525	1
+Lomuvatka		UA	Luhansk	48.454	38.568	1
+Los Moreno		MX	San Luis Potosí	22.254	-101.006	1
+Logotan		CI	Zanzan District	8.012	-3.787	1
+Lonzée		BE	Wallonia	50.554	4.727	1
+Lompirt		RO	Sălaj County	47.323	22.846	1
+Long Wittenham		GB	England	51.641	-1.212	1
+Los Otates		MX	Hidalgo	21.150	-98.347	1
+Lonevåg		NO	Vestland	60.526	5.496	1
+Log Lane Village		US	Colorado	40.271	-103.830	1
+Los Fresnos		MX	Oaxaca	17.236	-95.341	1
+Louisfert		FR	Pays de la Loire	47.675	-1.433	1
+Longframlington		GB	England	55.304	-1.795	1
+Los Dolores		MX	Jalisco	20.804	-102.531	1
+Losogo		CI	Denguélé District	9.858	-7.985	1
+Longridge		GB	Scotland	55.845	-3.678	1
+Longádes		GR	Epirus	39.659	20.939	1
+Los Sauces		MX	Michoacán	19.754	-100.379	1
+Lossa		DE	Saxony-Anhalt	51.222	11.410	1
+Lookingglass		US	Oregon	43.178	-123.486	1
+Louvil		FR	Hauts-de-France	50.558	3.194	1
+Loma de Buenavista		MX	Guanajuato	21.176	-100.344	1
+Lonrai		FR	Normandy	48.460	0.040	1
+Lone Rock		US	Wisconsin	43.183	-90.198	1
+Loudes		FR	Auvergne-Rhône-Alpes	45.088	3.749	1
+Lowrzīnī		IR	West Azerbaijan	37.209	44.901	1
+Longares		ES	Aragon	41.403	-1.169	1
+Longhu		CN	Fujian	24.673	118.619	1
+Loma de Cedro		MX	Oaxaca	18.030	-96.468	1
+Lometa		US	Texas	31.217	-98.393	1
+Locronan		FR	Brittany	48.099	-4.208	1
+Los Cacaos		MX	Chiapas	15.389	-92.656	1
+Loka pri Mengšu		SI	Municipality of Mengeš	46.150	14.565	1
+Long Grove		US	Iowa	41.698	-90.583	1
+Lopushna		UA	Chernivtsi	48.089	25.287	1
+Los Bancos		MX	Michoacán	19.183	-102.207	1
+Löbstedt		DE	Thuringia	50.952	11.615	1
+Löbstedt	Loebstedt	DE	Thuringia	50.952	11.615	1
+Loma de San Nicolás		MX	México	19.441	-99.606	1
+Loose		DE	Schleswig-Holstein	54.517	9.883	1
+Loutró		GR	Thessaly	39.967	21.934	1
+Loil		NL	Gelderland	51.953	6.142	1
+Lœuilly		FR	Hauts-de-France	49.783	2.167	1
+Los Gómez		MX	San Luis Potosí	22.154	-100.882	1
+Los Ángeles		MX	Tamaulipas	26.382	-98.989	1
+Loma de Hidalgo		MX	Veracruz	19.747	-97.296	1
+Loulay		FR	New Aquitaine	46.046	-0.510	1
+Loma de Progreso		MX	México	19.427	-99.626	1
+Los Remedios		MX	Michoacán	19.801	-100.195	1
+Los Corchos		MX	Nayarit	21.734	-105.473	1
+Lohmen		DE	Mecklenburg-Vorpommern	53.683	12.094	1
+Los Amoles		MX	Guanajuato	20.795	-101.628	1
+Loukoukro		CI	Goh-Djiboua	6.411	-5.369	1
+Ločica ob Savinji		SI	Municipality of Polzela	46.264	15.097	1
+Los Campos		MX	Jalisco	22.027	-101.844	1
+Lonjica		HR	Zagreb County	45.855	16.330	1
+Los Cedros Suchitepec		MX	México	19.509	-100.035	1
+Lora de Estepa		ES	Andalusia	37.269	-4.828	1
+Loma del Jacal (Loma de las Mangas)		MX	México	19.470	-99.875	1
+Losson della Battaglia		IT	Veneto	45.633	12.482	1
+Loma de Chapultepec		MX	México	19.614	-99.411	1
+Los Razos de Ancón		MX	Guanajuato	20.676	-101.150	1
+Los Villarreales		MX	Nuevo León	26.049	-100.325	1
+Loranzè		IT	Piedmont	45.443	7.813	1
+Lövånger		SE	Västerbotten	64.367	21.300	1
+Lövånger	Loevanger	SE	Västerbotten	64.367	21.300	1
+Longes		FR	Auvergne-Rhône-Alpes	45.505	4.689	1
+Longueville		BE	Wallonia	50.702	4.740	1
+Los Llamas		MX	Zacatecas	21.503	-103.090	1
+Loiré		FR	Pays de la Loire	47.615	-0.979	1
+Los Hacheros		MX	Michoacán	19.141	-101.569	1
+Lovčice		CZ	South Moravian	49.064	17.054	1
+Lockington		AU	Victoria	-36.271	144.537	1
+Los Hoyos		MX	Guerrero	17.684	-100.135	1
+Locusteni		RO	Dolj	43.975	23.998	1
+Lomas de Vinazco		MX	Veracruz	20.862	-97.883	1
+Lorneville		CA	New Brunswick	45.183	-66.156	1
+Los Haros		MX	Zacatecas	22.766	-102.963	1
+Los Quiotes (San José los Quiotes)		MX	Querétaro	20.752	-100.051	1
+Loma de Buenavista		MX	México	19.637	-99.613	1
+Los Naranjos		MX	Guanajuato	21.169	-101.626	1
+Loma Hermosa		MX	México	19.634	-99.630	1
+Los Llanitos (El Ranchito)		MX	Guanajuato	20.378	-101.094	1
+Lomas Alegres 1ra. Sección		MX	Tabasco	17.587	-92.660	1
+Łomna		PL	Mazovia	52.382	20.779	1
+Los Reyes		MX	Michoacán	20.218	-101.420	1
+Lochen		AT	Upper Austria	48.008	13.180	1
+Lorenzo Vázquez (Santa Cruz)		MX	Morelos	18.574	-99.073	1
+Loma Linda		US	Missouri	36.991	-94.587	1
+Loma de San Rafael		MX	Guanajuato	21.000	-101.792	1
+Los Freseros (Los Sabinos)		MX	Jalisco	20.423	-103.183	1
+Loleta		US	California	40.641	-124.225	1
+Loon Lake		US	Washington	48.062	-117.633	1
+Los Magueyitos		MX	Guerrero	17.068	-99.265	1
+Los Volcanes		MX	Baja California	32.320	-117.006	1
+Lomas Verdes		MX	Puebla	20.262	-97.949	1
+Lotem		IL	Northern District	32.883	35.357	1
+Logbakro		CI	Vallée du Bandama District	7.562	-5.077	1
+Lokev		SI	Municipality of Sežana	45.661	13.928	1
+Loxton North		AU	South Australia	-34.417	140.621	1
+Loddiswell		GB	England	50.323	-3.800	1
+Lohkva		EE	Tartu	58.369	26.798	1
+Loures-Barousse		FR	Occitanie	43.024	0.605	1
+Locquénolé		FR	Brittany	48.625	-3.862	1
+Lorentzweiler		LU	Mersch	49.701	6.142	1
+Los Magueyes		MX	Guerrero	17.628	-99.172	1
+Lochinvar		AU	New South Wales	-32.699	151.455	1
+Los Martínez		MX	Guanajuato	20.303	-101.390	1
+Los Laureles		MX	México	19.423	-99.472	1
+Los Mérida		MX	Veracruz	18.380	-95.276	1
+Los Santos		ES	Castille and León	40.544	-5.798	1
+Lowden		US	Iowa	41.858	-90.928	1
+Loffre		FR	Hauts-de-France	50.357	3.171	1
+Loučka		CZ	Zlín	49.439	17.833	1
+Lokpasso		CI	Woroba	8.344	-5.791	1
+Los Olmos		MX	Nuevo León	25.733	-100.140	1
+Lost City		US	Oklahoma	35.988	-95.136	1
+Lower Stoke		GB	England	51.453	0.635	1
+Lohbarbek		DE	Schleswig-Holstein	53.945	9.635	1
+Longwood		SH	Saint Helena	-15.949	-5.686	1
+Long Compton		GB	England	51.993	-1.582	1
+Los Morales		MX	Nuevo León	26.045	-100.319	1
+Los Ricardos		MX	Puebla	18.899	-97.432	1
+Lofiné		CI	Savanes District	9.545	-5.676	1
+Loipersbach		AT	Lower Austria	47.717	16.117	1
+Loma Hidalgo Colonia Benito Juárez		MX	México	19.595	-99.643	1
+Lödla		DE	Thuringia	51.000	12.383	1
+Lockhart River		AU	Queensland	-12.787	143.344	1
+Lopatnița		RO	Prahova	45.186	26.220	1
+Low Mountain		US	Arizona	35.940	-110.113	1
+Loma del Nanche		MX	Veracruz	19.201	-96.386	1
+Los Remedios		MX	Hidalgo	20.539	-99.204	1
+Louches		FR	Hauts-de-France	50.830	2.006	1
+Loami		US	Illinois	39.676	-89.847	1
+Loma del Cedro		MX	México	19.508	-100.154	1
+Lokorsko		BG	Sofia-Capital	42.794	23.448	1
+Lockwood		AU	Victoria	-36.811	144.158	1
+Loch Sport		AU	Victoria	-38.040	147.592	1
+Los Horcones		MX	Oaxaca	15.836	-96.577	1
+Lozzolo		IT	Piedmont	45.619	8.323	1
+Loma de los Ingleses		MX	Veracruz	18.141	-95.175	1
+Löffelbach		AT	Styria	47.283	15.933	1
+Löffelbach	Loeffelbach	AT	Styria	47.283	15.933	1
+Longobardi		IT	Calabria	38.704	16.121	1
+Loigné-sur-Mayenne		FR	Pays de la Loire	47.873	-0.749	1
+Long Preston		GB	England	54.019	-2.257	1
+Lockesburg		US	Arkansas	33.967	-94.169	1
+Lopolessédougou		CI	Vallée du Bandama District	8.251	-4.564	1
+Locana		IT	Piedmont	45.414	7.457	1
+Locatello		IT	Lombardy	45.835	9.534	1
+Loënga		NL	Friesland	53.050	5.679	1
+Lödersdorf I		AT	Styria	46.959	15.951	1
+Lödersdorf I	Loedersdorf I	AT	Styria	46.959	15.951	1
+Loma Tuza		MX	Guerrero	17.353	-98.869	1
+Lomas de Santa Anita (Colinas de Santa Anita)		MX	Jalisco	20.501	-103.494	1
+Lopatcong Overlook		US	New Jersey	40.697	-75.145	1
+Loipersdorf bei Fürstenfeld		AT	Styria	47.000	16.100	1
+Loipersdorf bei Fürstenfeld	Loipersdorf bei Fuerstenfeld	AT	Styria	47.000	16.100	1
+Los Griegos		MX	Zacatecas	22.449	-102.219	1
+Lougres		FR	Bourgogne-Franche-Comté	47.471	6.688	1
+Louka u Litvínova		CZ	Ústí nad Labem Region	50.587	13.637	1
+Loans		GB	Scotland	55.550	-4.624	1
+Longchamps		BE	Wallonia	50.577	4.895	1
+Louvigny		FR	Grand Est	48.963	6.185	1
+Lona-Lases		IT	Trentino-Alto Adige	46.144	11.220	1
+Lovas		HR	Vukovar-Srijem	45.226	19.171	1
+Lott		US	Texas	31.204	-97.037	1
+Löbnitz		DE	Mecklenburg-Vorpommern	54.295	12.719	1
+Löbnitz	Loebnitz	DE	Mecklenburg-Vorpommern	54.295	12.719	1
+Los Guerrero		MX	Jalisco	20.442	-103.898	1
+Louvemont		FR	Grand Est	48.552	4.911	1
+Lorain		US	Pennsylvania	40.299	-78.892	1
+Loretto		US	Kentucky	37.635	-85.401	1
+Los Fresnos		MX	Michoacán	19.318	-102.420	1
+Louwaha		CI	Savanes District	9.567	-5.795	1
+Loma de San Pedro		PA	Chiriquí Province	8.432	-82.552	1
+Louin		FR	New Aquitaine	46.802	-0.161	1
+Log Cabin		US	Texas	32.222	-96.022	1
+Louth		IE	Leinster	53.949	-6.541	1
+Los Filtros		MX	Hidalgo	20.219	-99.089	1
+Los Galvanes		MX	Guanajuato	20.651	-100.711	1
+Los Tambos		BZ	Cayo District	17.324	-89.012	1
+Löbenau		AT	Salzburg	47.383	13.483	1
+Löbenau	Loebenau	AT	Salzburg	47.383	13.483	1
+Loranca de Tajuña		ES	Castille-La Mancha	40.444	-3.111	1
+Lovce		SK	Nitra Region	48.445	18.363	1
+Lost Nation		US	Illinois	41.911	-89.367	1
+Los Arrecifes		MX	Veracruz	18.534	-94.856	1
+Lohnsburg		AT	Upper Austria	48.144	13.405	1
+Loma de San Pablo		MX	México	19.394	-100.177	1
+Los Guajes		MX	Jalisco	20.086	-104.025	1
+Lôlou		CI	Woroba	8.183	-5.622	1
+Loch Lloyd		US	Missouri	38.831	-94.598	1
+Lode		GB	England	52.241	0.244	1
+Longeault		FR	Bourgogne-Franche-Comté	47.221	5.253	1
+Lolotla		MX	Hidalgo	20.841	-98.717	1
+Louvigné		FR	Pays de la Loire	48.059	-0.633	1
+Loyalton		US	California	39.676	-120.241	1
+Loma Bonita (Paraje Jagüey)		MX	Oaxaca	17.064	-96.789	1
+Loma Bonita (Paraje Jagüey)	Loma Bonita (Paraje Jagueey)	MX	Oaxaca	17.064	-96.789	1
+Los Angeles		PE	San Martín Department	-5.937	-77.013	1
+Los Girasoles		MX	Baja California	32.471	-116.778	1
+Los Díaz		MX	Guanajuato	21.478	-101.184	1
+Los Sabinos Número Dos		MX	San Luis Potosí	22.100	-98.976	1
+Los Robles		MX	Jalisco	20.602	-102.234	1
+Lostallo		CH	Grisons	46.313	9.197	1
+Lobodice		CZ	Olomouc Region	49.395	17.292	1
+Los Hatillos		PA	Herrera Province	7.935	-80.538	1
+Los Pastores (Pastores Segundo Barrio)		MX	México	19.856	-99.982	1
+Lotorp		SE	Östergötland	58.733	15.833	1
+Lobna		UA	Volyn	51.647	25.578	1
+Loče		SI	Municipality of Slovenske Konjice	46.300	15.500	1
+Los Mangos		MX	Veracruz	18.631	-96.368	1
+Los Ramírez		MX	Aguascalientes	21.971	-102.325	1
+Los Amates		MX	Guerrero	17.546	-99.193	1
+Los Espinos		MX	Jalisco	19.986	-103.738	1
+Longoteme		TO	Tongatapu	-21.181	-175.170	1
+Los Encinos		MX	Chiapas	14.883	-92.238	1
+Loitsche		DE	Saxony-Anhalt	52.298	11.700	1
+Loo		NL	Overijssel	52.252	6.339	1
+Louňovice pod Blaníkem		CZ	Central Bohemia	49.637	14.847	1
+Los Capomos		MX	Sinaloa	26.424	-108.517	1
+Los Ciriancitos		MX	Michoacán	18.688	-102.003	1
+Los Fresnos		MX	Veracruz	18.946	-97.142	1
+Lodhika		IN	Gujarat	22.134	70.633	1
+Łowyń		PL	Greater Poland	52.501	15.909	1
+Loughshinny		IE	Leinster	53.549	-6.083	1
+Lobbi		IT	Piedmont	44.930	8.718	1
+Loretto		US	Minnesota	45.055	-93.636	1
+Loma de Piedra		MX	Oaxaca	18.097	-96.440	1
+Los Herrera		MX	Durango	25.162	-105.503	1
+Los Medina		MX	Nayarit	22.003	-105.357	1
+Loma Chilar		MX	Oaxaca	18.142	-96.827	1
+Lomo-Soukpèbo		CI	Vallée du Bandama District	7.521	-5.220	1
+Longeau-Percey		FR	Grand Est	47.767	5.300	1
+Lopatica		MK	Bitola	41.160	21.254	1
+Loudías		GR	Central Macedonia	40.678	22.543	1
+Lovrenc na Dravskem Polju		SI	Municipality of Kidričevo	46.374	15.779	1
+Lozy		UA	Ternopil	49.906	25.782	1
+Los Amiales		MX	Jalisco	20.614	-103.231	1
+Los Arenales		MX	Aguascalientes	21.963	-102.322	1
+Lohkirchen		DE	Bavaria	48.317	12.450	1
+Los Tumines		MX	Michoacán	19.157	-101.722	1
+Lohéac		FR	Brittany	47.867	-1.884	1
+Loix		FR	New Aquitaine	46.223	-1.441	1
+Lóngos		GR	West Greece	38.295	22.021	1
+Löwenstedt		DE	Schleswig-Holstein	54.622	9.173	1
+Löwenstedt	Loewenstedt	DE	Schleswig-Holstein	54.622	9.173	1
+Loma Bonita		MX	Hidalgo	20.057	-98.306	1
+Lomas de la Loza		MX	Guanajuato	21.063	-101.554	1
+Loma del Astillero		MX	México	19.586	-99.673	1
+Los Suárez		MX	Sinaloa	25.951	-109.192	1
+Loyall		US	Kentucky	36.852	-83.354	1
+Loma Chica		MX	Chihuahua	28.116	-105.343	1
+Lovčice		CZ	Hradec Králové Region	50.165	15.385	1
+Los Manantiales		MX	Veracruz	18.066	-94.109	1
+Los Marías		MX	Puebla	18.721	-97.662	1
+Los Mártires Uno		MX	Baja California Sur	27.349	-113.219	1
+Louresse		FR	Pays de la Loire	47.239	-0.313	1
+Lopushne		UA	Zakarpattia	48.655	23.573	1
+Louth Park		AU	New South Wales	-32.771	151.548	1
+Lohn		CH	Schaffhausen	47.755	8.668	1
+Lomas del Mar		MX	Baja California	32.454	-117.065	1
+Loitzendorf		DE	Bavaria	49.085	12.656	1
+Lomas del Dorado		MX	Veracruz	20.809	-97.979	1
+Los Naranjos 1ra. Sección (Campechito)		MX	Tabasco	17.930	-93.365	1
+Los Masos		FR	Occitanie	42.633	2.450	1
+Los Lobos		MX	Guanajuato	20.474	-101.200	1
+Loma Bonita		MX	Veracruz	20.939	-97.677	1
+Los Luceros 2da. Sección		MX	Chiapas	17.529	-92.423	1
+Los Vázquez		MX	Aguascalientes	21.975	-102.330	1
+Lož		SI	Municipality of Loška Dolina	45.724	14.469	1
+Los Berros		US	California	35.079	-120.543	1
+Los Limones		MX	Guerrero	18.351	-100.632	1
+Los López		MX	Guanajuato	20.933	-100.787	1
+Los Medanos		PE	Arequipa	-16.489	-71.815	1
+Loma de Guadalupe		MX	México	19.297	-99.802	1
+Losevo		RU	Leningradskaya Oblast'	61.081	28.981	1
+Lomas de Teocaltzingo (Loma de Tecalzingo)		MX	México	19.005	-99.384	1
+Los Cerritos		MX	Jalisco	20.479	-102.773	1
+Lovero		IT	Lombardy	46.231	10.229	1
+Los Cuatillos		MX	Durango	25.095	-103.771	1
+Los Fresnos		MX	Jalisco	20.414	-102.077	1
+Long		FR	Hauts-de-France	50.041	1.979	1
+Lövestad		SE	Skåne	55.653	13.891	1
+Lövestad	Loevestad	SE	Skåne	55.653	13.891	1
+Loma Bonita		MX	Chiapas	16.206	-92.971	1
+Longville		US	Louisiana	30.605	-93.232	1
+Los Corrales		MX	Michoacán	20.316	-101.572	1
+Loma de Moroncarit		MX	Sonora	26.752	-109.674	1
+Loma del Cojolite		MX	Veracruz	19.975	-96.822	1
+Lomas de Abasolo		MX	Baja California	32.621	-115.365	1
+Lomba		CV		14.969	-24.450	1
+Lomeh Daraq		IR	East Azerbaijan	39.081	47.395	1
+Longevelle-sur-Doubs		FR	Bourgogne-Franche-Comté	47.453	6.652	1
+Los Otates		MX	Michoacán	19.171	-101.827	1
+Los Ángeles		MX	Oaxaca	17.163	-97.801	1
+Loscouët-sur-Meu		FR	Brittany	48.178	-2.241	1
+Lohme		DE	Mecklenburg-Vorpommern	54.583	13.611	1
+Loma Blanca		MX	Michoacán	19.079	-102.798	1
+Longroy		FR	Normandy	49.989	1.540	1
+Lozenets		BG	Burgas	42.209	27.806	1
+Lone Oak		US	Texas	32.997	-95.940	1
+Los Hernández		MX	Guanajuato	20.691	-101.136	1
+Lovedale		AU	New South Wales	-32.771	151.365	1
+Los Espinos		MX	Michoacán	19.901	-101.776	1
+Lowry City		US	Missouri	38.140	-93.727	1
+Loma Fina (Loma Pelona)		MX	Veracruz	19.263	-96.410	1
+Lorscheid		DE	Rheinland-Pfalz	49.733	6.850	1
+Los Ranchos de San José		MX	Morelos	19.043	-99.665	1
+Lošonec		SK	Trnava Region	48.482	17.399	1
+Lohe-Föhrden		DE	Schleswig-Holstein	54.333	9.533	1
+Lotofaga		WS	Atua	-14.043	-171.570	1
+Los Tanques		MX	Sonora	27.210	-108.895	1
+Longues-sur-Mer		FR	Normandy	49.338	-0.693	1
+Lovelady		US	Texas	31.127	-95.445	1
+Loch		AU	Victoria	-38.369	145.708	1
+Lopata		SI	Urban Municipality of Celje	46.260	15.229	1
+Los Planes (Cerro Gordo)		MX	Veracruz	19.663	-96.927	1
+Los Olivos		PA	Los Santos Province	7.919	-80.488	1
+Loman		RO	Alba County	45.858	23.553	1
+Louhossoa		FR	New Aquitaine	43.316	-1.354	1
+Loma Bonita		MX	Puebla	18.409	-97.032	1
+Los Naranjos [Fraccionamiento]		MX	Oaxaca	17.786	-97.777	1
+Loučany		CZ	Olomouc Region	49.602	17.083	1
+Loveday		AU	South Australia	-34.283	140.433	1
+Los Álamos de Cerro Prieto		MX	Chihuahua	28.189	-107.099	1
+Löderup		SE	Skåne	55.433	14.117	1
+Löderup	Loederup	SE	Skåne	55.433	14.117	1
+Logelheim		FR	Grand Est	48.020	7.407	1
+Lower Brule		US	South Dakota	44.079	-99.582	1
+Lomas de Monterrey		MX	Sinaloa	23.255	-106.257	1
+Lomas de Menchaca		MX	Querétaro	20.637	-100.384	1
+Los Palillos		MX	Michoacán	19.541	-102.537	1
+Los Asmoles		MX	Colima	19.120	-103.773	1
+Los Ocotes		MX	Jalisco	20.423	-104.851	1
+Loidesthal		AT	Lower Austria	48.483	16.750	1
+Louans		FR	Centre-Val de Loire	47.184	0.748	1
+Lonsheim		DE	Rheinland-Pfalz	49.779	8.077	1
+Loraine		US	Texas	32.411	-100.712	1
+Los Otates		MX	San Luis Potosí	21.991	-99.163	1
+Loma Bonita		MX	Veracruz	18.489	-97.086	1
+Los Hornos		MX	Michoacán	19.094	-102.427	1
+Lodhéřov		CZ	South Bohemian Region	49.215	14.960	1
+Lookout		MS	Saint Peter	16.794	-62.184	1
+Lorne		CA	New Brunswick	47.874	-66.127	1
+Lova		IT	Veneto	45.328	12.127	1
+Loma de Guadalupe		MX	México	19.509	-100.001	1
+Los Juárez		MX	Querétaro	20.868	-99.653	1
+Los Medina		MX	Nuevo León	24.011	-100.380	1
+Lormaye		FR	Centre-Val de Loire	48.649	1.534	1
+Los Ranchos (Rinconada)		MX	Puebla	19.721	-98.195	1
+Loa		US	Utah	38.403	-111.643	1
+Los Corrales		MX	Oaxaca	18.426	-96.617	1
+Los Llanos		MX	Michoacán	19.829	-101.974	1
+Longhena		IT	Lombardy	45.438	10.060	1
+Ločenice		CZ	South Bohemian Region	48.824	14.528	1
+Loma de la Palma		MX	Veracruz	18.245	-94.988	1
+Los Arcos		MX	Hidalgo	20.176	-98.448	1
+Lohrheim		DE	Rheinland-Pfalz	50.317	8.050	1
+Los Ocotes		MX	Oaxaca	16.615	-96.720	1
+Los Santiagos		MX	Zacatecas	21.655	-102.960	1
+Loma de San Felipe		MX	México	19.587	-99.667	1
+Louchats		FR	New Aquitaine	44.513	-0.567	1
+Lønstrup		DK	North Denmark	57.470	9.796	1
+Loché-sur-Indrois		FR	Centre-Val de Loire	47.092	1.220	1
+Los Ángeles		MX	Chiapas	15.021	-92.211	1
+Lomonosovo		UA	Crimea	45.402	34.684	1
+Lower Portland		AU	New South Wales	-33.450	150.883	1
+Lower Vagg		GB	England	50.966	-2.672	1
+Loma de San Rafael		MX	Veracruz	19.412	-96.345	1
+Los Pinos		MX	Puebla	20.225	-97.933	1
+Longomapu		TO	Vavau	-18.645	-174.058	1
+Los Naranjos 2da. Sección		MX	Tabasco	17.876	-93.383	1
+Los Barbechos		MX	México	19.680	-99.485	1
+Los Reyes de Ocampo		MX	Puebla	19.051	-97.839	1
+Lockrose		AU	Queensland	-27.489	152.460	1
+Loimersdorf		AT	Lower Austria	48.167	16.833	1
+Loma Larga		MX	Michoacán	19.458	-100.361	1
+Lolif		FR	Normandy	48.733	-1.393	1
+Loma Alta		MX	México	19.481	-99.604	1
+Lozoya		ES	Madrid	40.949	-3.791	1
+Loma Santa Cruz		MX	Oaxaca	16.989	-95.324	1
+Loma del Rancho		MX	México	19.599	-100.076	1
+Los Cedros		MX	Colima	19.284	-104.239	1
+Losensteinleiten		AT	Upper Austria	48.116	14.357	1
+Longworth		GB	England	51.691	-1.438	1
+Lofthus		NO	Vestland	60.333	6.662	1
+Loma Naranja		MX	Oaxaca	18.040	-96.594	1
+Los Alcatraces		MX	Baja California	32.423	-117.010	1
+Los Pozos		MX	Zacatecas	22.997	-102.490	1
+Loker		BE	Flanders	50.782	2.772	1
+Loma Bonita		MX	Veracruz	17.609	-95.083	1
+Lovčičky		CZ	South Moravian	49.068	16.850	1
+Łopiennik Górny		PL	Lublin	51.041	23.018	1
+Löttorp		SE	Kalmar	57.167	16.983	1
+Löttorp	Loettorp	SE	Kalmar	57.167	16.983	1
+Los Limones		MX	Morelos	18.788	-98.843	1
+Los Lirios		MX	Coahuila	25.393	-100.588	1
+Lomas de Comanjilla		MX	Guanajuato	21.033	-101.529	1
+Lomono		CI	Savanes District	9.276	-4.607	1
+Lorău		RO	Bihor County	46.917	22.631	1
+Los Retes		MX	San Luis Potosí	22.250	-101.064	1
+Los Ángeles		MX	Chiapas	17.044	-92.751	1
+Losine		IT	Lombardy	45.983	10.316	1
+Loudon		US	New Hampshire	43.286	-71.467	1
+Los Guayabos		MX	Jalisco	20.401	-102.597	1
+Loma Vicente Guerrero		MX	México	19.583	-99.653	1
+Lomas de San José		MX	Guanajuato	20.954	-100.769	1
+Lolita		US	Texas	28.839	-96.542	1
+Logan		US	Kansas	39.662	-99.570	1
+Longuesse		FR	Île-de-France	49.062	1.932	1
+Los Reyes (Zorrillos)		MX	Colima	18.982	-104.063	1
+Logota		CI	Savanes District	9.438	-4.388	1
+Lorenzago di Cadore		IT	Veneto	46.480	12.460	1
+Los Frailes		MX	Oaxaca	18.103	-96.949	1
+Los Miranda (El Xoconoxtle de Abajo)		MX	Guanajuato	20.639	-101.138	1
+Lommoye		FR	Île-de-France	48.994	1.513	1
+Los Ocotes		MX	México	19.082	-99.930	1
+Los Pozos		MX	Michoacán	18.905	-102.200	1
+Lohr		FR	Grand Est	48.859	7.244	1
+Lockyer Waters		AU	Queensland	-27.454	152.406	1
+Longar		PE	Ica	-14.009	-75.747	1
+Los Zarates		MX	Oaxaca	18.106	-96.513	1
+Lowell		US	Ohio	39.530	-81.506	1
+Long Lake		US	New York	43.973	-74.421	1
+Longèves		FR	New Aquitaine	46.229	-0.989	1
+Los Hornos		MX	México	19.358	-98.859	1
+Los Rosales		MX	México	19.271	-99.712	1
+Lozonlé		CI	Montagnes	7.160	-7.610	1
+Lomas de la Cruz		MX	Querétaro	20.516	-100.453	1
+Loretto		AT	Burgenland	47.916	16.518	1
+Los Ailes		MX	México	19.645	-99.283	1
+Los Aldamas		MX	Nuevo León	26.064	-99.197	1
+Los Linderos		MX	Guanajuato	21.223	-100.234	1
+Los Bálsamos		MX	Veracruz	18.345	-95.906	1
+Los Magueyes (Fraccionamiento el Sereno)		MX	Jalisco	20.571	-103.438	1
+Longessaigne		FR	Auvergne-Rhône-Alpes	45.792	4.424	1
+Los Remedios		PA	Veraguas Province	8.143	-81.024	1
+Lo de Candela		MX	Oaxaca	16.397	-98.136	1
+Lourdes		MX	Guanajuato	20.867	-101.594	1
+Lovoleto		IT	Emilia-Romagna	44.587	11.427	1
+Logig		RO	Mureș County	46.879	24.574	1
+Lomnice		CZ	Moravian-Silesian Region	49.871	17.415	1
+Loch Lynn Heights		US	Maryland	39.393	-79.373	1
+Low Head		AU	Tasmania	-41.080	146.808	1
+Los Puentes		MX	Hidalgo	21.040	-98.312	1
+Loma Bonita		MX	Morelos	18.814	-98.916	1
+Los Voladores		MX	Hidalgo	19.681	-98.495	1
+Lovas		HU	Veszprém	46.994	17.957	1
+Loisy		FR	Bourgogne-Franche-Comté	46.581	5.027	1
+Los Cerritos		PA	Herrera Province	7.800	-80.606	1
+Los Tejocotes		MX	México	19.183	-99.399	1
+Loma Alta		MX	México	19.172	-99.807	1
+Lopikerkapel		NL	Utrecht	51.992	5.046	1
+Loma Alta		MX	Veracruz	17.979	-95.634	1
+Loporzano		ES	Aragon	42.161	-0.323	1
+Loma de Acuitlapilco		MX	México	18.942	-99.786	1
+Lobsann		FR	Grand Est	48.963	7.845	1
+Longueil		FR	Normandy	49.883	0.967	1
+Los Amates		MX	Chiapas	15.346	-92.693	1
+Lo de Sauceda		MX	Sinaloa	24.799	-107.617	1
+Longchamps		FR	Normandy	49.361	1.625	1
+Loket		CZ	Central Bohemia	49.655	15.117	1
+Los González		MX	Querétaro	20.937	-99.969	1
+Louversey		FR	Normandy	48.990	0.922	1
+Los Coyotes		MX	Michoacán	18.116	-102.282	1
+Loghill Village		US	Colorado	38.195	-107.779	1
+Loma de Hujuapan		MX	Veracruz	18.012	-95.213	1
+Lower Tregantle		GB	England	50.361	-4.268	1
+Loddington		GB	England	52.397	-0.802	1
+Los Reyes		MX	Michoacán	19.758	-100.258	1
+Lovingston		US	Virginia	37.760	-78.871	1
+Lockhart		US	Alabama	31.010	-86.350	1
+Lousiká		GR	West Greece	38.108	21.595	1
+Louňovice		CZ	Central Bohemia	49.982	14.762	1
+Lovilia		US	Iowa	41.136	-92.904	1
+Loma Linda		MX	México	20.012	-99.822	1
+Lomaniga		IT	Lombardy	45.703	9.358	1
+Lower Barton Creek		BZ	Cayo District	17.158	-88.915	1
+Los Pájaros		MX	Tabasco	17.909	-92.078	1
+Los Colonos		MX	Jalisco	19.943	-103.774	1
+Los Martínez		MX	Guanajuato	21.266	-101.400	1
+Lögdeå		SE	Västerbotten	63.549	19.387	1
+Lögdeå	Loegdea	SE	Västerbotten	63.549	19.387	1
+Loma del Madroño		MX	México	19.534	-99.645	1
+Lorut		AM	Lori	40.937	44.771	1
+Louholo		CI	Savanes District	10.288	-5.696	1
+Lokve		SI	Municipality of Črnomelj	45.602	15.174	1
+Los Adobes		MX	Nuevo León	24.954	-100.526	1
+Lom u Tachova		CZ	Plzeň Region	49.818	12.693	1
+Los Chiricanos		PA	Bocas del Toro Province	8.978	-82.214	1
+Los Duraznos		MX	Hidalgo	21.072	-99.135	1
+Loupes		FR	New Aquitaine	44.810	-0.388	1
+Longwy-sur-le-Doubs		FR	Bourgogne-Franche-Comté	46.957	5.375	1
+Los Castillos		PA	Veraguas Province	8.025	-81.117	1
+Lorcy		FR	Centre-Val de Loire	48.054	2.532	1
+Los Arredondo (Los Arredondo de San Pedro)		MX	Sinaloa	24.784	-107.591	1
+Loznani		MK	Mogila	41.208	21.404	1
+Logron		FR	Centre-Val de Loire	48.147	1.265	1
+Los Pozos		PA	Herrera Province	7.788	-80.646	1
+Lorry		FR	Grand Est	48.989	6.086	1
+Louailles		FR	Pays de la Loire	47.792	-0.252	1
+Loma Mulato		MX	Veracruz	18.719	-96.608	1
+Loma del Izote (Mata Planta)		MX	Veracruz	18.624	-96.604	1
+Lochenice		CZ	Hradec Králové Region	50.272	15.819	1
+Loomberah		AU	New South Wales	-31.283	151.019	1
+Los Hules		MX	Chiapas	14.850	-92.191	1
+Lourdes		CA	Newfoundland and Labrador	48.650	-58.999	1
+Lombar		IR	Ardabil Province	38.551	47.892	1
+Lohnweiler		DE	Rheinland-Pfalz	49.628	7.608	0
+Lovreć		HR	Split-Dalmatia	43.488	16.986	0
+Loculi		IT	Sardinia	40.407	9.611	0
+Lötzbeuren		DE	Rheinland-Pfalz	49.933	7.217	0
+Losa del Obispo		ES	Valencia	39.700	-0.867	0
+Lobor		HR	Krapina-Zagorje	46.151	16.065	0
+Lokve		HR	Primorje-Gorski Kotar	45.359	14.749	0
+Los Naranjos		PA	Chiriquí Province	8.794	-82.446	0
+Łoniów		PL	Świętokrzyskie	50.564	21.526	0
+Los Asientos		PA	Los Santos Province	7.518	-80.133	0
+Lösnich		DE	Rheinland-Pfalz	49.975	7.043	0
+Lösnich	Loesnich	DE	Rheinland-Pfalz	49.975	7.043	0
+Loarre		ES	Aragon	42.314	-0.626	0
+Lozio		IT	Lombardy	45.986	10.261	0
+Los Castillos		PA	Herrera Province	7.987	-80.619	0
+Looft		DE	Schleswig-Holstein	54.029	9.524	0
+Longano		IT	Molise	41.522	14.247	0
+Lockington		GB	England	53.914	-0.486	0
+Lowick		GB	England	55.650	-1.978	0
+Lolá		PA	Veraguas Province	8.093	-81.467	0
+Lokvičič		HR	Split-Dalmatia	43.463	17.092	0
+Lodine		IT	Sardinia	40.149	9.219	0
+Lonya Chico		PE	Amazonas	-6.229	-77.955	0
+Lochum		DE	Rheinland-Pfalz	50.606	7.866	0
+Los Ángeles		PA	Los Santos Province	7.885	-80.355	0
+Lorenzana		IT	Tuscany	43.535	10.535	0
+Lorüns		AT	Vorarlberg	47.133	9.850	0
+Lorüns	Loruens	AT	Vorarlberg	47.133	9.850	0
+Logrești Moșteni		RO	Gorj County	44.907	23.705	0
+Löptin		DE	Schleswig-Holstein	54.176	10.216	0
+Losacino		ES	Castille and León	41.681	-6.080	0
+Longobardi		IT	Calabria	39.211	16.075	0
+Loit		DE	Schleswig-Holstein	54.611	9.704	0
+Löhma		DE	Thuringia	50.612	11.852	0
+Löhma	Loehma	DE	Thuringia	50.612	11.852	0
+Los Ángeles		PA	Chiriquí Province	8.526	-82.203	0
+Löllbach		DE	Rheinland-Pfalz	49.683	7.583	0
+Lovinac		HR	Lika-Senj	44.391	15.686	0
+Longostagno		IT	Trentino-Alto Adige	46.555	11.492	0
+Longhi		IT	Veneto	45.907	11.311	0
+Loich		AT	Lower Austria	47.996	15.402	0
+Lollschied		DE	Rheinland-Pfalz	50.256	7.869	0
+Lottorf		DE	Schleswig-Holstein	54.450	9.573	0
+Longuita		PE	Amazonas	-6.414	-77.969	0
+Loop		DE	Schleswig-Holstein	54.148	9.949	0
+Lockstedt		DE	Schleswig-Holstein	54.005	9.686	0
+Loscos		ES	Aragon	41.081	-1.044	0
+Lorsica		IT	Liguria	44.434	9.277	0
+Löberschütz		DE	Thuringia	50.967	11.700	0
+Los Llanitos		PA	Panamá Oeste Province	8.599	-80.093	0
+Longomoso		IT	Trentino-Alto Adige	46.544	11.468	0
+Loreglia		IT	Piedmont	45.907	8.371	0
+Los Higos		PA	Veraguas Province	8.206	-80.860	0
+Lobras		ES	Andalusia	36.928	-3.212	0
+Loscorrales		ES	Aragon	42.255	-0.643	0
+Longone Sabino		IT	Lazio	42.273	12.967	0
+Longen		DE	Rheinland-Pfalz	49.800	6.783	0
+Lobera de Onsella		ES	Aragon	42.478	-1.022	0
+Los Cerros de Paja		PA	Herrera Province	7.721	-80.671	0
+Longás		ES	Aragon	42.481	-0.934	0
+Lomas		ES	Castille and León	42.274	-4.551	0
+Loazzolo		IT	Piedmont	44.669	8.258	0
+Loma Yuca		PA	Ngöbe-Buglé Comarca	8.722	-81.402	0
+Loa		ID	East Nusa Tenggara	-8.721	121.046	0
+Loaksongai		ID	East Java	-7.051	113.728	0
+Loakulu		ID	East Kalimantan	-0.515	117.016	0
+Loang		ID	East Nusa Tenggara	-8.471	123.285	0
+Loangmaka		ID	West Nusa Tenggara	-8.714	116.393	0
+Loango		CG	Kouilou	-4.656	11.810	0
+Loay		PH	Central Visayas	9.601	124.014	0
+Lobios		ES	Galicia	41.875	-8.088	0
+Lobitos		PE	Piura	-4.457	-81.285	0
+Loboae		ID	East Nusa Tenggara	-10.505	121.828	0
+Loboma		ID	East Nusa Tenggara	-10.522	121.967	0
+Loboma		ID	East Nusa Tenggara	-10.621	121.575	0
+Loboniki		ID	East Nusa Tenggara	-8.513	121.927	0
+Lobuk		ID	East Java	-6.894	113.124	0
+Lobuk		ID	East Java	-7.129	113.819	0
+Lobuk		ID	East Java	-7.159	113.519	0
+Locroja		PE	Huancavelica	-12.740	-74.442	0
+Lodan Wetan		ID	Central Java	-6.785	111.609	0
+Lodobelolong		ID	East Nusa Tenggara	-8.336	123.642	0
+Lodoyo		ID	East Java	-8.161	112.217	0
+Loen		MH	Namu Atoll	7.760	168.231	0
+Loeng Nok Tha		TH	Yasothon	16.207	104.555	0
+Loga		ID	East Nusa Tenggara	-8.287	123.257	0
+Logading		ID	Central Java	-6.668	111.474	0
+Logung		ID	Central Java	-6.830	111.288	0
+Lohayong		ID	East Nusa Tenggara	-8.434	123.069	0
+Lohong		ID	East Java	-8.271	113.505	0
+Loitz		DE	Mecklenburg-Vorpommern	53.975	13.135	0
+Loitzenberg		AT	Upper Austria	48.273	14.553	0
+Lojejerkrajan		ID	East Java	-8.365	113.496	0
+Lojigawaran		ID	Central Java	-6.742	111.359	0
+Lokatadho		ID	East Nusa Tenggara	-8.814	121.274	0
+Lokawolo		ID	East Nusa Tenggara	-8.841	121.210	0
+Lokea		ID	East Nusa Tenggara	-8.341	122.986	0
+Loklaga		ID	South Kalimantan	-2.712	115.373	0
+Loknytsia		UA	Rivne Oblast	51.810	25.840	0
+Lokoboko		ID	East Nusa Tenggara	-8.819	121.680	0
+Lokokrangan		ID	West Nusa Tenggara	-8.255	116.259	0
+Lokolande		ID	East Nusa Tenggara	-8.526	121.972	0
+Lokorae		ID	East Nusa Tenggara	-10.530	121.906	0
+Lokori		ID	East Nusa Tenggara	-9.419	119.398	0
+Lokorota		ID	East Nusa Tenggara	-9.587	119.066	0
+Lokuuy		ID	East Nusa Tenggara	-9.566	119.814	0
+Lola		AO	Namibe	-14.305	13.607	0
+Lolak		ID	North Sulawesi	0.875	124.010	0
+Lolayan		ID	North Sulawesi	0.646	124.307	0
+Loloan		ID	West Nusa Tenggara	-8.256	116.439	0
+Loloan Timur		ID	Bali	-8.367	114.626	0
+Lom Kao		TH	Phetchabun	16.886	101.229	0
+Loma Alta		MX	Tamaulipas	22.884	-99.026	0
+Loma de Franco		EC	El Oro	-3.343	-79.793	0
+Lomai		CN	Tibet	31.255	92.636	0
+Lombe		AO	Malanje	-9.487	16.153	0
+Londe		ID	East Nusa Tenggara	-8.606	121.729	0
+Londesborough		GB	England	53.883	-0.683	0
+Long Bang		ID	North Kalimantan	2.848	116.905	0
+Long Beluah		ID	North Kalimantan	2.760	117.089	0
+Long Hồ		VN	Vinh Long	10.193	106.012	0
+Long Layu		ID	North Kalimantan	3.610	115.700	0
+Long Loreh		ID	North Kalimantan	3.168	116.470	0
+Long Peso		ID	North Kalimantan	2.690	116.785	0
+Long Phú		VN	Can Tho City	9.610	106.119	0
+Long Pujungan		ID	North Kalimantan	2.588	115.795	0
+Longa		AO	Cubango	-14.606	18.478	0
+Longba		CN	Hubei	32.354	109.655	0
+Longbei		CN	Guangdong	24.284	115.725	0
+Longbei		CN	Shaanxi	34.544	109.572	0
+Longbo		CN	Hainan	19.761	109.852	0
+Longbo		CN	Hunan	25.929	111.622	0
+Longbu		CN	Jiangxi	25.473	115.376	0
+Longcang		CN	Qinghai	35.280	100.071	0
+Longcang		CN	Sichuan	32.941	101.703	0
+Longcheng		CN	Anhui	34.184	116.951	0
+Longcheng		CN	Guangdong	22.702	114.215	0
+Longcheng		CN	Guangdong	23.733	114.250	0
+Longcheng		CN	Henan	33.607	113.915	0
+Longcheng		CN	Jiangxi	29.897	116.555	0
+Longcheng		CN	Yunnan	24.898	102.800	0
+Longchi		CN	Shaanxi	34.807	109.677	0
+Longchiqiao		CN	Hubei	31.188	115.022	0
+Longchuan		CN	Yunnan	25.162	101.294	0
+Longcun		CN	Fujian	27.253	118.495	0
+Longcun		CN	Guangdong	23.552	115.533	0
+Longde Chengguanzhen		CN	Ningxia	35.612	106.117	0
+Longdong		CN	Chongqing	30.973	109.166	0
+Longdong		CN	Guangdong	23.201	113.372	0
+Longdu		CN	Guangdong	23.573	116.724	0
+Longfeng		CN	Guangdong	23.073	114.382	0
+Longfeng		CN	Heilongjiang	46.559	125.127	0
+Longfeng		CN	Sichuan	32.171	106.405	0
+Longfengshan		CN	Heilongjiang	44.766	127.580	0
+Longfu		CN	Guangdong	23.357	112.709	0
+Longfu		CN	Xinjiang	38.943	76.056	0
+Longgang		CN	Guangdong	23.999	116.228	0
+Longgang		CN	Hubei	29.626	114.950	0
+Longgang		CN	Jiangxi	26.109	116.260	0
+Longgang		CN	Liaoning	40.721	120.926	0
+Longgang		CN	Shanxi	35.689	112.158	0
+Longgang		CN	Zhejiang	30.162	119.123	0
+Longgang Shezu		CN	Jiangxi	26.738	115.583	0
+Longgao		CN	Shaanxi	34.955	108.315	0
+Longgong		CN	Zhejiang	27.490	118.944	0
+Longguang		CN	Hainan	18.505	109.899	0
+Longgui		CN	Guangdong	24.735	113.449	0
+Longgun		CN	Hainan	19.051	110.525	0
+Longhe		CN	Hainan	19.382	110.210	0
+Longhu		CN	Guangdong	23.557	116.646	0
+Longhu		CN	Hainan	19.577	110.394	0
+Longhua		CN	Fujian	25.345	118.651	0
+Longhua		CN	Guangdong	22.658	114.009	0
+Longhua		CN	Guangdong	23.192	114.102	0
+Longhua		CN	Guangdong	23.612	114.195	0
+Longhua		CN	Hebei	41.312	117.725	0
+Longhuashan		CN	Hubei	30.372	113.454	0
+Longhushan		CN	Jiangxi	28.123	116.976	0
+Longhutang		CN	Jiangsu	31.854	119.981	0
+Longhuya		CN	Shandong	37.130	119.869	0
+Longikis		ID	East Kalimantan	-1.583	116.206	0
+Longjiang		CN	Anhui	29.963	117.952	0
+Longjiang		CN	Guangdong	22.887	113.068	0
+Longjiang		CN	Guangdong	22.989	116.192	0
+Longjiang		CN	Guangdong	23.603	114.298	0
+Longjiang		CN	Hainan	19.148	110.320	0
+Longjiang		CN	Shaanxi	33.123	106.959	0
+Longjiao		CN	Chongqing	30.814	108.857	0
+Longjiao		CN	Fujian	24.255	118.055	0
+Longjie		CN	Guangdong	24.185	114.360	0
+Longjie		CN	Yunnan	24.650	102.892	0
+Longjin		CN	Fujian	26.182	116.815	0
+Longjing		CN	Guangdong	23.870	112.837	0
+Longju		CN	Jiangsu	34.367	119.100	0
+Longka		ID	East Java	-6.946	112.965	0
+Longkali		ID	East Kalimantan	-1.522	116.320	0
+Longkou		CN	Guangdong	22.774	112.907	0
+Longkou		CN	Hubei	29.941	113.759	0
+Longkou		CN	Jiangxi	26.186	115.301	0
+Longlou		CN	Hainan	19.656	110.965	0
+Longmen		CN	Anhui	30.374	118.114	0
+Longmen		CN	Fujian	25.097	116.968	0
+Longmen		CN	Guangdong	20.711	110.036	0
+Longmen		CN	Hainan	19.443	110.326	0
+Longmen		CN	Hunan	28.809	114.053	0
+Longmen		CN	Jiangxi	27.090	114.143	0
+Longmen		CN	Qinghai	37.878	98.923	0
+Longmen		CN	Zhejiang	29.903	119.947	0
+Longmenfan		CN	Jiangxi	28.500	117.651	0
+Longmentan		CN	Fujian	25.503	118.342	0
+Longmiao		CN	Heilongjiang	46.351	127.227	0
+Longmu		CN	Guangdong	24.264	115.436	0
+Longnan		CN	Jiangxi	24.905	114.797	0
+Longnan		CN	Zhejiang	27.935	119.294	0
+Longnawang		ID	North Kalimantan	1.789	114.901	0
+Longnor		GB	England	52.600	-2.750	0
+Longotea		PE	La Libertad	-7.067	-77.917	0
+Longpao		CN	Jiangsu	32.199	118.950	0
+Longping		CN	Guangdong	24.821	112.478	0
+Longping		CN	Guizhou	25.434	106.747	0
+Longping		CN	Hubei	29.870	115.697	0
+Longping		CN	Hubei	30.814	110.149	0
+Longping		CN	Hubei	31.657	111.496	0
+Longping		CN	Jiangxi	26.356	115.235	0
+Longqiao		CN	Hainan	19.914	110.356	0
+Longqiu		CN	Jiangsu	32.829	119.513	0
+Longqu		CN	Gansu	38.830	100.294	0
+Longquan		CN	Anhui	29.640	116.814	0
+Longquan		CN	Guizhou	28.256	108.038	0
+Longquan		CN	Heilongjiang	46.208	127.457	0
+Longquan		CN	Heilongjiang	47.414	125.960	0
+Longquan		CN	Henan	33.488	113.425	0
+Longquan		CN	Hubei	30.731	111.490	0
+Longquan		CN	Hunan	25.901	112.212	0
+Longquan		CN	Shaanxi	34.685	108.868	0
+Longquan		CN	Shandong	37.332	121.772	0
+Longquan		CN	Shanxi	36.117	113.186	0
+Longquan		CN	Shanxi	36.695	110.956	0
+Longquan		CN	Shanxi	39.084	112.191	0
+Longquan		CN	Shanxi	40.364	113.666	0
+Longquan		CN	Sichuan	30.561	104.269	0
+Longquan		CN	Zhejiang	30.869	120.104	0
+Longsha		CN	Heilongjiang	47.318	123.946	0
+Longshan		CN	Anhui	32.511	118.558	0
+Longshan		CN	Beijing	40.320	116.629	0
+Longshan		CN	Guangdong	23.751	113.388	0
+Longshan		CN	Jiangxi	29.271	117.685	0
+Longshan		CN	Zhejiang	29.023	120.182	0
+Longshan		CN	Zhejiang	30.079	121.553	0
+Longshanqiao		CN	Anhui	31.496	118.482	0
+Longsheng		CN	Guangdong	22.544	112.460	0
+Longsheng		CN	Guangxi	25.800	110.005	0
+Longtai		CN	Heilongjiang	46.687	127.220	0
+Longtan		CN	Beijing	39.884	116.427	0
+Longtan		CN	Guangdong	23.451	115.874	0
+Longtan		CN	Guangdong	23.713	114.106	0
+Longtan		CN	Hunan	28.489	109.392	0
+Longtan		CN	Hunan	28.962	111.131	0
+Longtan		CN	Jiangsu	32.168	119.049	0
+Longtan		CN	Jiangxi	28.393	115.237	0
+Longtan		CN	Jilin	43.908	126.557	0
+Longtang		CN	Guangdong	20.321	110.343	0
+Longtang		CN	Guangdong	23.599	113.070	0
+Longtang		CN	Hainan	19.884	110.411	0
+Longtang		CN	Hunan	28.443	111.402	0
+Longtanhe		CN	Hunan	29.243	111.076	0
+Longtanping		CN	Hunan	29.677	110.157	0
+Longtian		CN	Fujian	25.612	119.455	0
+Longtian		CN	Guangdong	23.170	116.501	0
+Longtian		CN	Guangdong	23.751	114.250	0
+Longtian		CN	Guangdong	24.219	115.709	0
+Longtian		CN	Hunan	28.017	111.933	0
+Longtian		CN	Jiangxi	27.020	114.031	0
+Longting		CN	Henan	34.813	114.324	0
+Longting		CN	Jiangxi	24.655	115.607	0
+Longtou		CN	Guangdong	21.360	110.519	0
+Longtou		CN	Hunan	28.871	109.443	0
+Longtoushan		CN	Jiangxi	28.948	117.840	0
+Longwan		CN	Guangdong	22.689	111.187	0
+Longwang		CN	Hubei	32.212	111.973	0
+Longwantun		CN	Beijing	40.223	116.857	0
+Longwei		CN	Guangdong	23.576	116.147	0
+Longwen		CN	Guangdong	24.595	116.347	0
+Longwo		CN	Guangdong	23.476	115.302	0
+Longwu		CN	Yunnan	24.002	102.400	0
+Longxi		CN	Guangdong	23.142	114.122	0
+Longxi		CN	Hunan	28.740	109.667	0
+Longxi		CN	Jiangxi	27.714	116.288	0
+Longxi		CN	Zhejiang	27.449	119.243	0
+Longxi		CN	Zhejiang	28.198	121.304	0
+Longxi		CN	Zhejiang	28.396	121.043	0
+Longxian		CN	Guangdong	24.345	114.136	0
+Longxian Chengguanzhen		CN	Shaanxi	34.907	106.850	0
+Longxiang		CN	Guangdong	23.411	116.721	0
+Longxing		CN	Guizhou	28.674	107.546	0
+Longxing		CN	Henan	33.197	112.406	0
+Longxing		CN	Shanxi	35.613	111.219	0
+Longxu		CN	Guangxi	23.417	111.233	0
+Longyang		CN	Shaanxi	34.845	109.687	0
+Longyangxia		CN	Qinghai	36.128	100.895	0
+Longyao		CN	Hebei	37.352	114.772	0
+Longyuan		CN	Gansu	34.654	103.776	0
+Longyuan		CN	Zhejiang	29.402	118.587	0
+Longyuanba		CN	Jiangxi	24.943	114.450	0
+Longzhong		CN	Hubei	32.010	112.081	0
+Longzhou		CN	Guangxi	22.353	106.845	0
+Longzhou		CN	Hebei	38.438	114.550	0
+Longzhou		CN	Zhejiang	29.033	119.170	0
+Longzhouping		CN	Hubei	30.495	111.160	0
+Longzhua		CN	Heilongjiang	45.249	130.144	0
+Longzui		CN	Hunan	29.334	109.367	0
+Long’an		CN	Fujian	26.634	117.035	0
+Long’an		CN	Guangxi	23.169	107.692	0
+Long’an		CN	Henan	36.094	114.303	0
+Long’an		CN	Jiangxi	27.227	116.803	0
+Long’an		CN	Sichuan	32.409	104.529	0
+Long’anqiao		CN	Heilongjiang	47.519	124.444	0
+Lonhe		AO	Kwanza Sul	-10.826	15.552	0
+Lonpao Dajah		ID	East Java	-6.899	113.489	0
+Lontar		ID	Banten	-5.970	106.305	0
+Lontar		ID	South Kalimantan	-3.975	116.070	0
+Lonya Grande		PE	Amazonas	-6.095	-78.421	0
+Lopokloka		ID	West Nusa Tenggara	-8.608	117.547	0
+Lopushne		UA	Ternopil	49.918	25.469	0
+Lorejo		ID	East Java	-8.234	112.119	0
+Los Andes		EC	Carchi	0.498	-77.938	0
+Los Baños del Inca		PE	Cajamarca Department	-7.164	-78.465	0
+Los Corotúes		PA	Veraguas Province	8.412	-81.100	0
+Los Encuentros		EC	Zamora Chinchipe	-3.760	-78.648	0
+Los Guasimitos		VE	Barinas	8.664	-70.232	0
+Los Guayos		VE	Carabobo	10.189	-67.938	0
+Los Morillas		ES	Andalusia	37.292	-2.129	0
+Los Organos		PE	Piura	-4.178	-81.125	0
+Los Palos		PE	Tacna	-18.286	-70.439	0
+Los Santos		CO	Santander Department	6.753	-73.105	0
+Los Valles		PA	Veraguas Province	8.446	-81.197	0
+Losacio		ES	Castille and León	41.711	-6.041	0
+Losap		FM	Chuuk	6.894	152.740	0
+Losari		ID	Central Java	-7.558	109.155	0
+Losari		ID	West Java	-7.292	107.805	0
+Lotu		ID	North Sumatra	1.430	97.354	0
+Loufan		CN	Shanxi	38.092	111.807	0
+Loufeng		CN	Jiangsu	31.291	120.659	0
+Loughton		GB	England	52.030	-0.786	0
+Louguan		CN	Shaanxi	34.093	108.299	0
+Loujiadian		CN	Liaoning	42.058	120.672	0
+Loumbila		BF	Plateau-Central	12.519	-1.373	0
+Louqiao		CN	Zhejiang	28.011	120.632	0
+Louta		CN	Zhejiang	29.907	120.124	0
+Louzhuang		CN	Jiangsu	32.556	120.221	0
+Louziqiu		CN	Hunan	29.543	110.366	0
+Lowayu		ID	East Java	-6.974	112.419	0
+Lower Bullingham		GB	England	52.033	-2.700	0
+Lowotukan		ID	East Nusa Tenggara	-8.293	123.196	0
+Loyish Shaharchasi		UZ	Samarqand Region	39.879	66.751	0
+López		CO	Cauca Department	2.845	-77.248	0
+López		MX	Chihuahua	27.002	-105.034	0
+Lóvua		AO	Luanda Norte	-7.342	20.172	0
+Lóvua do Zambeze		AO	Moxico	-11.556	23.546	0
+Lödersdorf		AT	Styria	46.959	15.943	0
+Lödersdorf	Loedersdorf	AT	Styria	46.959	15.943	0
+Lộc Thắng		VN	Lam Dong	11.628	107.835	0

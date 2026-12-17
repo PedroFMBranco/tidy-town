@@ -1,0 +1,41 @@
+Damascus	dmshq	SY	Damascus Governorate	33.510	36.291	1569
+Damascus	dmsq	SY	Damascus Governorate	33.510	36.291	1569
+Dammam	dmam	SA	Eastern Province	26.434	50.103	1253
+Makiyivka	Dmitriyevsk	UA	Donetsk	48.048	37.926	339
+Damanhur	dmnhwr	EG	Beheira	31.034	30.468	318
+Damietta	dmyat	EG	Damietta	31.416	31.813	306
+Des Moines	dmwyn  aywwa	US	Iowa	41.601	-93.609	214
+Dmitrov		RU	Moscow Oblast	56.345	37.520	62
+Dmitrov	Dmitrow	RU	Moscow Oblast	56.345	37.520	62
+Dmitrov	dmtrwf	RU	Moscow Oblast	56.345	37.520	62
+Dmitrov	dmytrwf	RU	Moscow Oblast	56.345	37.520	62
+Dunfermline	dmfrlyn	GB	Scotland	56.072	-3.459	55
+Dumyāţ al Jadīdah	dmyat aljdydt	EG	Damietta	31.435	31.675	55
+Dmitriyevka		RU	Tambov Oblast	52.881	40.790	7
+Dmitriyev		RU	Kursk Oblast	52.126	35.075	6
+Dmitrovsk		RU	Oryol oblast	52.505	35.146	5
+Dmytrivka		UA	Odesa	45.969	28.988	5
+Dmytrivka		UA	Kirovohrad	48.787	32.718	4
+Dmitriyevka		RU	Bashkortostan Republic	54.750	55.333	4
+Dmitriyevskoye		RU	Stavropol Kray	45.805	41.897	3
+Dmitriyevskaya		RU	Krasnodar Krai	45.656	40.765	3
+Dmytrivka		UA	Donetsk	47.936	38.937	3
+Dmytrivka		UA	Odesa	45.642	29.372	3
+Dmanisi		GE	Kvemo Kartli	41.332	44.203	3
+Dmitrovskiy Pogost		RU	Moscow Oblast	55.313	39.834	2
+Dmytrivka		UA	Poltava	49.110	33.610	2
+Dmosin		PL	Łódź Voivodeship	51.924	19.759	2
+Dmytrivka		UA	Cherkasy	49.672	31.853	1
+Dmytrivka		UA	Mykolaiv	46.632	31.739	1
+Dmytrivka		UA	Donetsk	48.754	37.387	1
+Dmitrovka		UA	Crimea	45.484	35.059	1
+Dmytrivka		UA	Poltava	49.389	34.961	1
+Dmytrivka		UA	Mykolaiv	47.429	31.483	1
+Dmitrovskoye		RU	Moscow Oblast	55.755	37.123	1
+Dmitriyevka		RU	Altai	52.442	86.913	1
+Dmitriyevka		UA	Crimea	45.698	34.358	1
+Dmytrivka		UA	Mykolaiv	46.955	31.330	1
+Dmytrivka		UA	Odesa	46.794	31.030	1
+Dmytrivka		UA	Chernihiv Oblast	50.936	32.947	0
+Dmytrivka		UA	Kyiv Oblast	50.459	30.170	0
+Dmytrushky		UA	Cherkasy	48.797	30.286	0

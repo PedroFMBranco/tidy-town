@@ -1,0 +1,24 @@
+Taipei	臺北市	TW	Taiwan	25.053	121.526	7872
+Taichung	臺中市	TW	Taiwan	24.147	120.684	2850
+Linyi	臨沂	CN	Shandong	35.063	118.343	2744
+Linyi	臨沂市	CN	Shandong	35.063	118.343	2744
+Tainan	臺南	TW	Taiwan	22.993	120.205	1857
+Tainan	臺南市	TW	Taiwan	22.993	120.205	1857
+Zigong	自貢	CN	Sichuan	29.342	104.777	1262
+Zigong	自貢市	CN	Sichuan	29.342	104.777	1262
+Zigong	自贡	CN	Sichuan	29.342	104.777	1262
+Zigong	自贡市	CN	Sichuan	29.342	104.777	1262
+Linfen	臨汾	CN	Shanxi	36.089	111.519	959
+Linfen	臨汾市	CN	Shanxi	36.089	111.519	959
+Freetown	自由市	SL	Western Area	8.487	-13.236	803
+Borough Park	自治市公園	US	New York	40.634	-73.997	149
+Lashio	腊戍	MM	Shan State	22.936	97.750	131
+Lashio	臘戍	MM	Shan State	22.936	97.750	131
+Tengyue	腾越	CN	Yunnan	24.995	98.513	127
+Friedrichshain	腓特烈斯海因	DE	State of Berlin	52.516	13.455	118
+Taitung	臺東	TW	Taiwan	22.760	121.145	103
+Frederiksberg	腓特烈斯贝	DK	Capital Region	55.679	12.535	95
+Liberdade	自由区	BR	São Paulo	-23.563	-46.632	66
+Friedrichshafen	腓特烈港	DE	Baden-Wurttemberg	47.657	9.476	58
+Ozone Park	臭氧公园	US	New York	40.677	-73.844	54
+Ozone Park	臭氧公園	US	New York	40.677	-73.844	54

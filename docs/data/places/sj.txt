@@ -1,0 +1,77 @@
+Shanghai	Sjanghae	CN	Shanghai	31.222	121.458	24874
+Shanghai	Sjanghai	CN	Shanghai	31.222	121.458	24874
+Xi’an	Sjan	CN	Shaanxi	34.258	108.929	12953
+Shenyang	Sjenyang	CN	Liaoning	41.792	123.433	9070
+Xiamen	Sjamehn'	CN	Fujian	24.480	118.082	4617
+Xiamen	Sjamen	CN	Fujian	24.480	118.082	4617
+Xiamen	Sjamun	CN	Fujian	24.480	118.082	4617
+Xiamen	Sjamyn'	CN	Fujian	24.480	118.082	4617
+Shantou	Sjantou	CN	Guangdong	23.355	116.679	3839
+Shaoxing	Sjaoxing	CN	Zhejiang	30.002	120.579	2300
+Ciudad Juárez	Sjudad Khvarez	MX	Chihuahua	31.720	-106.461	1512
+Xiangyang	Sjan'jan	CN	Hubei	32.042	112.145	1295
+Xiangyang	Sjangjang	CN	Hubei	32.042	112.145	1295
+Xiangyang	Sjanujan	CN	Hubei	32.042	112.145	1295
+Xuchang	Sjujchan	CN	Henan	34.032	113.863	1266
+Xuzhou	Sjudzou	CN	Jiangsu	34.204	117.284	1254
+Xuzhou	Sjujchzhou	CN	Jiangsu	34.204	117.284	1254
+Shiraz	Sjiraz	IR	Fars	29.610	52.531	1250
+Shymkent	Sjimkent	KZ	Shymkent	42.310	69.600	1200
+Shymkent	Sjymkent	KZ	Shymkent	42.310	69.600	1200
+Shangrao	Sjangrao	CN	Jiangxi	28.452	117.943	1116
+Xianyang	Sjan'jan	CN	Shaanxi	34.338	108.703	1034
+Xianyang	Sjanjang	CN	Shaanxi	34.338	108.703	1034
+Xianyang	Sjanjango	CN	Shaanxi	34.338	108.703	1034
+Khartoum North	Sjeverni Kartum	SD	Khartoum	15.649	32.535	1012
+Ciudad Guayana	Sjudad Guajan	VE	Bolívar	8.351	-62.641	978
+Xiangtan	Sjangtan	CN	Hunan	27.850	112.900	959
+Xiangtan	Sjantan	CN	Hunan	27.850	112.900	959
+Xiaogan	Sjaogan'	CN	Hubei	30.927	113.922	908
+Shaoyang	Sjaoyang	CN	Hunan	27.238	111.462	753
+São José dos Campos	SJCampos	BR	São Paulo	-23.179	-45.887	727
+Xianning	Sjan'nin	CN	Hubei	29.843	114.322	513
+Tongshan	Sjujchzhou	CN	Jiangsu	34.180	117.157	330
+Ciudad del Este	Sjudad Del Este	PY	Alto Paraná Department	-25.504	-54.651	302
+Xiuying	Sjuin	CN	Hainan	20.001	110.294	290
+Strasbourg	Sjtraasburg	FR	Grand Est	48.584	7.746	275
+Xiantao	Sjan'tao	CN	Hubei	30.371	113.443	239
+Xiangxiang	Sjansjan	CN	Hunan	27.733	112.533	235
+Shakhty	Sjachty	RU	Rostov	47.719	40.216	221
+Shakhty	Sjakhty	RU	Rostov	47.719	40.216	221
+Cienfuegos	Sjenfuegos	CU	Cienfuegos Province	22.147	-80.448	187
+Cienfuegos	Sjenfuegosas	CU	Cienfuegos Province	22.147	-80.448	187
+Surprise	Sjurprajz	US	Arizona	33.631	-112.333	143
+Surprise	Sjurpriz	US	Arizona	33.631	-112.333	143
+Shahrisabz	Sjachrisabz	UZ	Qashqadaryo	39.058	66.834	143
+Xiangcheng	Sjanchehn	CN	Yunnan	25.467	100.562	122
+Shuifu	Sjanczjaba	CN	Yunnan	28.632	104.408	102
+Šiauliai	Sjaulaj	LT	Siauliai	55.933	23.317	99
+Siverskodonetsk	Sjevjerodoneck	UA	Luhansk	48.944	38.488	99
+Siverskodonetsk	Sjewjerodonezk	UA	Luhansk	48.944	38.488	99
+Serov	Sjarou	RU	Sverdlovsk Oblast	59.597	60.586	98
+Xiaoshan	Sjaoshan'	CN	Zhejiang	30.167	120.259	95
+Shadrinsk	Sjadrinsk	RU	Kurgan Oblast	56.086	63.638	79
+Siedlce	Sjedlice	PL	Mazovia	52.168	22.290	77
+Ciudad Real	Sjudad Real	ES	Castille-La Mancha	38.986	-3.929	75
+Kadiyivka	Sjargo	UA	Luhansk	48.568	38.644	73
+Shumen	Sjumen	BG	Shumen	43.271	26.923	72
+Södertälje	Sjodehrtehl'e	SE	Stockholm	59.196	17.625	71
+Södertälje	Sjodertel'e	SE	Stockholm	59.196	17.625	71
+Söke	Sjoke	TR	Aydın	37.748	27.406	68
+Shuya	Sjuja	RU	Ivanovo Oblast	56.849	41.387	61
+Mikhaylovsk	Sjpakovskoje	RU	Stavropol Kray	45.131	42.027	59
+Sérres	Sjar	GR	Central Macedonia	41.085	23.548	58
+Stolberg	Sjtolberg	DE	North Rhine-Westphalia	50.774	6.226	58
+Sjöbo		SE	Skåne	55.631	13.706	8
+Sjöbo	Sjoebo	SE	Skåne	55.631	13.706	8
+Sjömarken		SE	Västra Götaland	57.715	12.835	3
+Sjuntorp		SE	Västra Götaland	58.200	12.217	2
+Sjøholt		NO	Møre og Romsdal	62.483	6.814	2
+Sjølyststranda		NO	Oslo	59.921	10.680	2
+Sjövik		SE	Västra Götaland	57.917	12.367	1
+Sjövik	Sjoevik	SE	Västra Götaland	57.917	12.367	1
+Sjövik		SE	Dalarna	60.150	16.317	1
+Sjøvegan		NO	Troms	68.874	17.847	1
+Sjörröd		SE	Skåne	56.283	13.917	1
+Sjötorp		SE	Värmland	59.483	14.250	1
+Sjenica		RS	Central Serbia	43.273	19.999	0

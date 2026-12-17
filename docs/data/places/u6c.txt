@@ -1,0 +1,281 @@
+Shenyang	沈阳	CN	Liaoning	41.792	123.433	9070
+Shenyang	沈阳市	CN	Liaoning	41.792	123.433	9070
+Hanoi	河內	VN	Hanoi	21.024	105.841	8054
+Hanoi	河內市	VN	Hanoi	21.024	105.841	8054
+Bogotá	波哥大	CO	Bogota D.C.	4.610	-74.082	7674
+Shantou	汕头	CN	Guangdong	23.355	116.679	3839
+Shantou	汕头市	CN	Guangdong	23.355	116.679	3839
+Shantou	汕頭	CN	Guangdong	23.355	116.679	3839
+Shantou	汕頭市	CN	Guangdong	23.355	116.679	3839
+Surabaya	泗水	ID	East Java	-7.249	112.751	3018
+Hamburg	汉堡	DE	Hamburg	53.551	9.993	1974
+Hamburg	汉堡市	DE	Hamburg	53.551	9.993	1974
+Jiangmen	江門	CN	Guangdong	22.583	113.083	1795
+Jiangmen	江門市	CN	Guangdong	22.583	113.083	1795
+Jiangmen	江门	CN	Guangdong	22.583	113.083	1795
+Jiangmen	江门市	CN	Guangdong	22.583	113.083	1795
+Jiangyin	江阴市	CN	Jiangsu	31.911	120.263	1780
+Tai’an	泰安市	CN	Shandong	36.185	117.120	1735
+Taizhou	泰州	CN	Jiangsu	32.491	119.908	1607
+Taizhou	泰州市	CN	Jiangsu	32.491	119.908	1607
+Quanzhou	泉州	CN	Fujian	24.914	118.586	1469
+Quanzhou	泉州市	CN	Fujian	24.914	118.586	1469
+Luoyang	河南府	CN	Henan	34.673	112.437	1391
+Suwon	水原市	KR	Gyeonggi-do	37.278	127.032	1235
+Yongzhou	永州	CN	Hunan	26.424	111.613	1021
+Yongzhou	永州市	CN	Hunan	26.424	111.613	1021
+Fort Worth	沃思堡	US	Texas	32.725	-97.321	1008
+Hanzhong	汉中	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	汉中市	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	汉台	CN	Shaanxi	33.075	107.022	1007
+Hanzhong	汉台区	CN	Shaanxi	33.075	107.022	1007
+Luzhou	泸州	CN	Sichuan	28.890	105.426	999
+Luzhou	泸州市	CN	Sichuan	28.890	105.426	999
+Samarinda	沙馬林達	ID	East Kalimantan	-0.492	117.146	865
+Vientiane	永珍	LA	Vientiane Prefecture	17.967	102.600	841
+Shah Alam	沙亞南	MY	Selangor	3.085	101.533	741
+Edogawe	江戸川区	JP	Tokyo	35.692	139.873	698
+Boston	波士頓	US	Massachusetts	42.358	-71.060	654
+Boston	波士顿	US	Massachusetts	42.358	-71.060	654
+Portland	波特蘭	US	Oregon	45.523	-122.676	653
+Frankfurt am Main	法兰克福	DE	Hesse	50.116	8.684	650
+Frankfurt am Main	法蘭克福	DE	Hesse	50.116	8.684	650
+Chizhou	池州	CN	Anhui	30.661	117.478	615
+Chizhou	池州市	CN	Anhui	30.661	117.478	615
+Kotō	江東区	JP	Kumamoto	32.779	130.745	544
+Poznań	波茲南	PL	Greater Poland	52.407	16.930	536
+Cangzhou	沧州	CN	Hebei	38.311	116.853	528
+Cangzhou	沧州市	CN	Hebei	38.311	116.853	528
+Sacramento	沙加緬度	US	California	38.582	-121.494	525
+Hannover	汉诺威	DE	Lower Saxony	52.371	9.733	515
+Sha Tin	沙田	HK	Sha Tin	22.383	114.183	495
+Shanwei	汕尾	CN	Guangdong	22.782	115.347	492
+Shanwei	汕尾市	CN	Guangdong	22.782	115.347	492
+Heyuan	河源	CN	Guangdong	23.733	114.683	464
+Heyuan	河源市	CN	Guangdong	23.733	114.683	464
+Yongji	永济	CN	Shanxi	34.866	110.440	452
+Yongji	永济市	CN	Shanxi	34.866	110.440	452
+Zhangjiajie	永定	CN	Hunan	29.129	110.478	442
+Zhangjiajie	永定区	CN	Hunan	29.129	110.478	442
+Samut Prakan	沙没巴干府	TH	Samut Prakan	13.598	100.597	389
+Bochum	波鸿	DE	North Rhine-Westphalia	51.482	7.216	386
+Bonn	波恩	DE	North Rhine-Westphalia	50.734	7.095	331
+Hechi	河池市	CN	Guangxi	24.693	108.084	330
+Portoviejo	波托維耶霍	EC	Manabí	-1.058	-80.451	322
+Popayán	波帕扬	CO	Cauca Department	2.438	-76.613	318
+Hamburg-Nord	汉堡北区	DE	Hamburg	53.589	9.984	316
+Vologda	沃洛格达	RU	Vologda Oblast	59.224	39.884	312
+Sariwŏn-si	沙里院	KP	North Hwanghae	38.507	125.756	310
+Sariwŏn-si	沙里院市	KP	North Hwanghae	38.507	125.756	310
+Posadas	波萨达斯	AR	Misiones	-27.392	-55.924	306
+Hamburg-Mitte	汉堡中区	DE	Hamburg	53.550	10.017	301
+Newcastle upon Tyne	泰恩河畔纽卡斯尔	GB	England	54.973	-1.614	300
+Chapecó	沙佩科	BR	Santa Catarina	-27.096	-52.618	283
+Volta Redonda	沃尔塔雷东达	BR	Rio de Janeiro	-22.523	-44.104	280
+Poltava	波尔塔瓦	UA	Poltava	49.589	34.554	280
+Poltava	波爾塔瓦	UA	Poltava	49.589	34.554	280
+Binjai	民禮	ID	North Sumatra	3.600	98.485	279
+Polokwane	波羅克瓦尼	ZA	Limpopo	-23.904	29.469	272
+Mito	水戸	JP	Ibaraki	36.350	140.450	271
+Mito	水戸市	JP	Ibaraki	36.350	140.450	271
+Hà Tĩnh	河靜市	VN	Hà Tĩnh Province	18.343	105.906	266
+Bordeaux	波尔多	FR	New Aquitaine	44.841	-0.580	265
+Bordeaux	波爾多	FR	New Aquitaine	44.841	-0.580	265
+Porto-Novo	波圖奴埠	BJ	Ouémé	6.496	2.604	264
+Porto-Novo	波多诺伏	BJ	Ouémé	6.496	2.604	264
+Jersey City	泽西市	US	New Jersey	40.728	-74.078	264
+Buffalo	水牛城	US	New York	42.886	-78.878	258
+Porto	波圖	PT	Porto	41.148	-8.611	253
+Podgorica	波德戈里察	ME	Podgorica	42.441	19.263	237
+Yongkang	永康	TW	Taiwan	23.024	120.256	234
+Yongkang	永康区	TW	Taiwan	23.024	120.256	234
+Yongkang	永康區	TW	Taiwan	23.024	120.256	234
+Shakhty	沙赫特	RU	Rostov	47.719	40.216	221
+Porlamar	波拉马尔	VE	Nueva Esparta	10.958	-63.870	216
+Kanggye	江界	KP	Chagang	40.969	126.585	210
+Kanggye	江界市	KP	Chagang	40.969	126.585	210
+Gangneung	江陵市	KR	Gangwon-do	37.753	128.872	208
+Xizhi	汐止	TW	Taipei	25.066	121.660	205
+Xizhi	汐止区	TW	Taipei	25.066	121.660	205
+Xizhi	汐止區	TW	Taipei	25.066	121.660	205
+Townsville	汤斯维尔	AU	Queensland	-19.266	146.806	201
+Charleroi	沙勒罗瓦	BE	Wallonia	50.411	4.444	200
+Lushui	泸水市	CN	Yunnan	25.823	98.859	197
+Jijiang	江津区	CN	Chongqing	29.290	106.250	197
+Hanfeng	汉丰	CN	Chongqing	31.169	108.403	197
+Hanfeng	汉丰街道	CN	Chongqing	31.169	108.403	197
+Tébessa	泰贝萨	DZ	Tébessa	35.404	8.124	194
+Yongchuan	永川	CN	Chongqing	29.354	105.894	193
+Yongchuan	永川区	CN	Chongqing	29.354	105.894	193
+Numazu	沼津	JP	Shizuoka	35.100	138.867	189
+Numazu	沼津市	JP	Shizuoka	35.100	138.867	189
+Poza Rica de Hidalgo	波萨里卡	MX	Veracruz	20.533	-97.459	185
+Poza Rica de Hidalgo	波薩里卡	MX	Veracruz	20.533	-97.459	185
+Potsdam	波茨坦	DE	Brandenburg	52.399	13.066	185
+Saarbrücken	沙卜勤	DE	Saarland	49.233	7.010	183
+Tirmiz	泰尔梅兹	UZ	Surxondaryo Region	37.224	67.278	183
+Potchefstroom	波切夫斯特魯姆	ZA	North West	-26.717	27.100	178
+Poços de Caldas	波苏斯－迪卡尔达斯	BR	Minas Gerais	-21.788	-46.561	172
+Warrington	沃灵顿	GB	England	53.393	-2.580	172
+Walsall	沃爾索爾	GB	England	52.585	-1.984	172
+Harburg	汉堡区	DE	Hamburg	53.461	9.984	169
+Zenica	泽尼察	BA	Federation of B&H	44.202	17.904	164
+Pouso Alegre	波苏阿莱格里	BR	Minas Gerais	-22.230	-45.936	162
+Zemun	泽蒙	RS	Central Serbia	44.846	20.401	156
+Pomona	波莫納	US	California	34.055	-117.752	153
+Pomona	波莫纳	US	California	34.055	-117.752	153
+Wazirabad	沃济拉巴德	PK	Punjab	32.443	74.120	153
+Wazirabad	沃濟拉巴德	PK	Punjab	32.443	74.120	153
+Bintulu	民都魯	MY	Sarawak	3.167	113.033	152
+Bintulu	民都鲁	MY	Sarawak	3.167	113.033	152
+Savannah	沙瓦納	US	Georgia	32.084	-81.100	148
+Yong’an	永安	CN	Chongqing	31.019	109.459	144
+Yong’an	永安镇	CN	Chongqing	31.019	109.459	144
+Okinawa	沖縄	JP	Okinawa	26.336	127.801	143
+Okinawa	沖縄市	JP	Okinawa	26.336	127.801	143
+Okinawa	沖繩市	JP	Okinawa	26.336	127.801	143
+Shahrisabz	沙赫里薩布茲	UZ	Qashqadaryo	39.058	66.834	143
+Facatativá	法卡塔蒂瓦	CO	Cundinamarca	4.814	-74.355	142
+Potosí	波托西	BO	Potosí Department	-19.584	-65.753	141
+Shuizhai	水寨	CN	Guangdong	23.930	115.765	140
+Shuizhai	水寨镇	CN	Guangdong	23.930	115.765	140
+Tyre	泰爾	LB	South Governorate	33.273	35.194	135
+Warren	沃伦	US	Michigan	42.490	-83.013	134
+Warren	沃倫	US	Michigan	42.490	-83.013	134
+Ebetsu	江別	JP	Hokkaido	43.108	141.551	134
+Ebetsu	江別市	JP	Hokkaido	43.108	141.551	134
+Hepo	河婆	CN	Guangdong	23.431	115.830	131
+Shajing	沙井	CN	Guangdong	22.746	113.819	127
+Shajing	沙井街道	CN	Guangdong	22.746	113.819	127
+Watford	沃特福德	GB	England	51.655	-0.396	126
+Wolfsburg	沃尔夫斯堡	DE	Lower Saxony	52.424	10.776	123
+Jiaohe	民主	CN	Jilin	43.721	127.335	123
+Tekirdağ	泰基爾達	TR	Tekirdağ	40.978	27.511	122
+Fargo	法戈	US	North Dakota	46.877	-96.790	119
+Saanich	沙尼治	CA	British Columbia	48.550	-123.369	118
+Pleiku	波來古市	VN	Gia Lai	13.983	108.000	114
+Wardha	沃尔塔	IN	Maharashtra	20.739	78.598	114
+Shahdadpur	沙赫达德布尔	PK	Sindh	25.925	68.623	113
+Shahdadpur	沙赫達德布爾	PK	Sindh	25.925	68.623	113
+Taipa	氹仔	MO	Our Lady of Carmo	22.156	113.557	112
+Walthamstow	沃爾瑟姆斯托	GB	England	51.591	-0.021	109
+Waterbury	沃特伯里	US	Connecticut	41.558	-73.052	109
+Coronel Fabriciano	法布里西亚诺上校城	BR	Minas Gerais	-19.519	-42.629	109
+Hanjia	汉葭	CN	Chongqing	29.295	108.161	108
+Hanjia	汉葭镇	CN	Chongqing	29.295	108.161	108
+Shaping	沙坪	CN	Guangdong	22.770	112.958	108
+Shaping	沙坪街道	CN	Guangdong	22.770	112.958	108
+Bolzano	波尔查诺	IT	Trentino-Alto Adige	46.491	11.340	107
+Boulder	波德	US	Colorado	40.015	-105.271	107
+Ikeda	池田	JP	Osaka	34.822	135.430	105
+Ikeda	池田市	JP	Osaka	34.822	135.430	105
+Weldiya	沃尔迪亚	ET	Amhara	11.828	39.592	104
+Weldiya	沃爾迪亞	ET	Amhara	11.828	39.592	104
+Woking	沃金	GB	England	51.319	-0.559	104
+Tyler	泰勒	US	Texas	32.351	-95.301	104
+Shuifu	水富	CN	Yunnan	28.632	104.408	102
+Shuifu	水富县	CN	Yunnan	28.632	104.408	102
+Shuifu	水富市	CN	Yunnan	28.632	104.408	102
+Hedong	河东	CN	Guangdong	23.920	115.780	102
+Hedong	河东镇	CN	Guangdong	23.920	115.780	102
+Kawachi-Nagano	河内長野	JP	Osaka	34.441	135.583	102
+Khanty-Mansiysk	汉特-曼西斯克	RU	Khanty-Mansia	61.002	69.027	101
+Zelenodolsk	泽列诺多尔斯克	RU	Tatarstan Republic	55.844	48.518	100
+Bhola	波拉縣	BD	Barisal Division	22.688	90.644	99
+Votkinsk	沃特金斯克	RU	Udmurtiya Republic	57.049	53.987	99
+Kōnan	江南	JP	Aichi	35.332	136.870	98
+Shenjiamen	沈家门	CN	Zhejiang	29.958	122.298	95
+Shenjiamen	沈家门街道	CN	Zhejiang	29.958	122.298	95
+Polatlı	波拉特勒	TR	Ankara	39.577	32.141	93
+Pollachi	波拉奇	IN	Tamil Nadu	10.658	77.008	90
+Fort-de-France	法兰西堡	MQ	Martinique	14.604	-61.074	90
+Wangqing	汪清	CN	Jilin	43.311	129.763	89
+Waukegan	沃基根	US	Illinois	42.364	-87.845	88
+Xiannü	江都市	CN	Jiangsu	32.428	119.560	84
+Pori	波里	FI	Satakunta	61.481	21.785	83
+Pozuelo de Alarcón	波苏埃洛德亚拉尔孔	ES	Madrid	40.433	-3.813	82
+Warwick	沃威克	US	Rhode Island	41.700	-71.416	82
+Farmington Hills	法明頓山	US	Michigan	42.485	-83.377	81
+Worms	沃尔姆斯	DE	Rheinland-Pfalz	49.633	8.359	81
+Vorkuta	沃尔库塔	RU	Komi	67.509	64.067	80
+Sha Tin Wai	沙田	HK	Sha Tin	22.378	114.198	80
+Sha Tin Wai	沙田围	HK	Sha Tin	22.378	114.198	80
+Sha Tin Wai	沙田圍	HK	Sha Tin	22.378	114.198	80
+Taixing	泰兴	CN	Jiangsu	32.167	120.014	80
+Taixing	泰兴市	CN	Jiangsu	32.167	120.014	80
+Taixing	泰兴镇	CN	Jiangsu	32.167	120.014	80
+Shadrinsk	沙德林斯克	RU	Kurgan Oblast	56.086	63.638	79
+Polotsk	波洛茨克	BY	Vitebsk	55.488	28.786	79
+Voskresensk	沃斯克列先斯克	RU	Moscow Oblast	55.313	38.691	77
+Tezpur	泰兹普尔	IN	Assam	26.633	92.800	76
+Huilong	汇龙	CN	Jiangsu	31.811	121.655	75
+Huilong	汇龙镇	CN	Jiangsu	31.811	121.655	75
+Izumiōtsu	泉大津	JP	Osaka	34.500	135.400	74
+Genhe	河西	CN	Inner Mongolia	50.783	121.517	74
+Genhe	河西街道	CN	Inner Mongolia	50.783	121.517	74
+Pawtucket	波塔基特	US	Rhode Island	41.879	-71.383	72
+Zelenogorsk	泽列诺戈尔斯克	RU	Krasnoyarsk Krai	56.109	94.587	71
+Yongfeng	永丰	CN	Hunan	27.455	112.169	71
+Bossier City	波西尔城	US	Louisiana	32.516	-93.732	68
+Yanghe	永宁县	CN	Ningxia	38.279	106.248	68
+Jiang’an	江安	CN	Sichuan	28.733	105.068	68
+Hanyin Chengguanzhen	汉阴县	CN	Shaanxi	32.891	108.505	67
+Hanyin Chengguanzhen	汉阴城关镇	CN	Shaanxi	32.891	108.505	67
+Tataouine	泰塔溫	TN	Tataouine	32.930	10.452	67
+Portland	波特蘭	US	Maine	43.657	-70.259	67
+Tailai	泰来	CN	Heilongjiang	46.390	123.408	67
+Tailai	泰来县	CN	Heilongjiang	46.390	123.408	67
+Tailai	泰来镇	CN	Heilongjiang	46.390	123.408	67
+Qionghu	沅江市	CN	Hunan	28.841	112.355	66
+Shendi	沉迪	SD	River Nile	16.692	33.434	64
+Youxi	油溪	CN	Chongqing	29.209	106.144	63
+Youxi	油溪镇	CN	Chongqing	29.209	106.144	63
+Waltham	沃尔瑟姆	US	Massachusetts	42.376	-71.236	63
+Tetovo	泰托沃	MK	Tetovo	42.010	20.971	63
+Botou	泊头	CN	Hebei	38.074	116.567	63
+Tonypandy	汤尼潘帝	GB	Wales	51.622	-3.455	63
+Shuikou	水口	CN	Guangdong	23.984	115.896	62
+Shuikou	水口镇	CN	Guangdong	23.984	115.896	62
+Łomża	沃姆扎	PL	Podlasie	53.178	22.059	62
+Xinye	汉城	CN	Henan	32.529	112.365	62
+Taylor	泰勒	US	Michigan	42.241	-83.270	62
+Porirua	波里魯阿	NZ	Wellington Region	-41.133	174.850	62
+Porirua	波里鲁阿	NZ	Wellington Region	-41.133	174.850	62
+Mizusawa	水沢市	JP	Iwate	39.133	141.133	61
+Kesennuma	気仙沼	JP	Miyagi	38.901	141.577	61
+Kesennuma	氣仙沼	JP	Miyagi	38.901	141.577	61
+Farnborough	法恩伯勒	GB	England	51.294	-0.756	61
+Tynemouth	泰恩茅斯	GB	England	55.018	-1.426	61
+Taylorsville	泰勒斯维尔	US	Utah	40.668	-111.939	61
+Jiangbei	江北	CN	Chongqing	29.728	106.635	60
+Runan	汝南	CN	Henan	33.000	114.346	60
+Runan	汝宁	CN	Henan	33.000	114.346	60
+Sennan	泉南	JP	Osaka	34.348	135.268	60
+Yongbei	永北	CN	Yunnan	26.646	100.781	60
+Waterford	沃特福德	IE	Munster	52.258	-7.112	60
+Jiangkou	江口	CN	Fujian	25.487	119.198	60
+Jiangkou	江口镇	CN	Fujian	25.487	119.198	60
+La Roche-sur-Yon	永河畔拉罗什	FR	Pays de la Loire	46.670	-1.428	59
+Wallasey	沃勒西	GB	England	53.423	-3.065	59
+Taunton	汤顿	US	Massachusetts	41.900	-71.090	57
+Woluwe-Saint-Lambert	沃吕韦-圣兰伯	BE	Brussels Capital	50.844	4.429	57
+Porterville	波特维尔	US	California	36.065	-119.017	56
+Hanford	汉福德	US	California	36.327	-119.646	56
+Yongqing	永清	CN	Gansu	34.748	106.127	56
+Dorbod	泰康	CN	Heilongjiang	46.861	124.442	55
+Dorbod	泰康镇	CN	Heilongjiang	46.861	124.442	55
+Šabac	沙巴茨	RS	Central Serbia	44.747	19.690	55
+Wolfenbüttel	沃爾芬比特爾	DE	Lower Saxony	52.164	10.541	55
+Pocatello	波卡特洛	US	Idaho	42.871	-112.446	54
+Watsonville	沃森维尔	US	California	36.910	-121.757	54
+Châteauroux	沙托鲁	FR	Centre-Val de Loire	46.812	1.694	53
+Charleville-Mézières	沙勒维尔-梅济耶尔	FR	Grand Est	49.769	4.725	52
+Porvoo	波爾沃	FI	Uusimaa	60.392	25.665	52
+Zepu	泽普	CN	Xinjiang	38.189	77.271	52
+Tigard	泰格德	US	Oregon	45.431	-122.771	51
+Shuijiang	水江	CN	Chongqing	29.248	107.284	51
+Shuijiang	水江镇	CN	Chongqing	29.248	107.284	51
+Hanyuan	汉源	CN	Shaanxi	32.834	106.250	50
+Hanyuan	汉源镇	CN	Shaanxi	32.834	106.250	50
+Poway	波韋	US	California	32.963	-117.036	50
+Poway	波韦	US	California	32.963	-117.036	50

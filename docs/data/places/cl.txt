@@ -1,0 +1,581 @@
+Suez	Clysma	EG	Suez	29.974	32.526	700
+Montes Claros	Claros	BR	Minas Gerais	-16.735	-43.862	438
+Cleveland		US	Ohio	41.499	-81.695	365
+Cleveland	Cleaveland	US	Ohio	41.499	-81.695	365
+Cluj-Napoca		RO	Cluj County	46.767	23.600	287
+Cluj-Napoca	Claudiopolis	RO	Cluj County	46.767	23.600	287
+Cluj-Napoca	Clausemburgo	RO	Cluj County	46.767	23.600	287
+Cluj-Napoca	Clausenburg	RO	Cluj County	46.767	23.600	287
+Cluj-Napoca	Cloizanburg	RO	Cluj County	46.767	23.600	287
+Cluj-Napoca	Clus	RO	Cluj County	46.767	23.600	287
+Cluj-Napoca	Clusenburg	RO	Cluj County	46.767	23.600	287
+Santa Clara	Clara	CU	Villa Clara Province	22.407	-79.966	251
+Rio Claro	Claro	BR	São Paulo	-22.411	-47.561	201
+Bolu	Claudiopolis	TR	Bolu	40.736	31.606	185
+Santa Clarita	Clarita	US	California	34.392	-118.543	182
+Clarksville		US	Tennessee	36.530	-87.359	167
+Clermont-Ferrand		FR	Auvergne-Rhône-Alpes	45.780	3.087	148
+Clermont-Ferrand	Clarmont	FR	Auvergne-Rhône-Alpes	45.780	3.087	148
+Clermont-Ferrand	Clarmont dAlvernia	FR	Auvergne-Rhône-Alpes	45.780	3.087	148
+Clermont-Ferrand	Clarmont-Ferrand	FR	Auvergne-Rhône-Alpes	45.780	3.087	148
+Clermont-Ferrand	Cllarmont-Ferrand	FR	Auvergne-Rhône-Alpes	45.780	3.087	148
+Águas Claras	Claras	BR	Federal District	-15.840	-48.027	128
+Santa Clara	Clara	US	California	37.354	-121.955	126
+Clearwater		US	Florida	27.966	-82.800	117
+Clearwater	Clearwater Harbor	US	Florida	27.966	-82.800	117
+Clovis		US	California	36.825	-119.703	104
+Klagenfurt am Wörthersee	Clagenfurtum	AT	Carinthia	46.625	14.305	100
+Clinton Township		US	Michigan	42.587	-82.920	100
+Closepet		IN	Karnataka	12.722	77.281	95
+Clementi Housing Estate		SG		1.316	103.765	92
+Clementi Housing Estate	Clementi New Town	SG		1.316	103.765	92
+Marudi	Claudetown	MY	Sarawak	4.183	114.317	90
+Clifton		US	New Jersey	40.858	-74.164	86
+Cloverdale		CA	British Columbia	49.108	-122.728	73
+Kladno	Cladna	CZ	Central Bohemia	50.147	14.103	70
+Eau Claire	Clearwater	US	Wisconsin	44.811	-91.498	68
+Kélibia	Clupea	TN	Nabeul Governorate	36.848	11.094	63
+Clay		US	New York	43.186	-76.172	58
+Clichy		FR	Île-de-France	48.900	2.310	57
+Clichy	Clichy-la-Garenne	FR	Île-de-France	48.900	2.310	57
+Clichy	Clichy-sur-Seine	FR	Île-de-France	48.900	2.310	57
+Clichy	Clicy	FR	Île-de-France	48.900	2.310	57
+Clamart		FR	Île-de-France	48.803	2.267	51
+Clamart	Clemartium	FR	Île-de-France	48.803	2.267	51
+Clacton-on-Sea		GB	England	51.790	1.156	51
+Clacton-on-Sea	Clacton al Mar	GB	England	51.790	1.156	51
+Cleveland Heights		US	Ohio	41.520	-81.556	45
+Cleveland		US	Tennessee	35.160	-84.877	44
+Clovis		US	New Mexico	34.405	-103.205	39
+Cleethorpes		GB	England	53.560	-0.032	39
+Clifton Park		US	New York	42.866	-73.771	37
+Claremont		US	California	34.097	-117.720	36
+Clinton		US	Maryland	38.765	-76.898	36
+Clermont		US	Florida	28.549	-81.773	32
+Cloppenburg		DE	Lower Saxony	52.848	8.047	31
+Clearfield		US	Utah	41.111	-112.026	31
+Cláudio		BR	Minas Gerais	-20.443	-44.766	30
+Cleburne		US	Texas	32.348	-97.387	30
+Clichy-sous-Bois		FR	Île-de-France	48.910	2.553	29
+Cleckheaton		GB	England	53.724	-1.713	27
+Clairlea-Birchmount		CA	Ontario	43.714	-79.281	27
+Clinton		US	Iowa	41.844	-90.189	26
+Clydebank		GB	Scotland	55.901	-4.406	26
+Clinton		US	Mississippi	32.342	-90.322	25
+Cliffside Park		US	New Jersey	40.821	-73.988	25
+Cloverleaf		US	Texas	29.778	-95.172	23
+Clarksville		US	Indiana	38.297	-85.760	22
+Clarines		VE	Anzoátegui	9.940	-65.165	22
+Clinton		US	Utah	41.140	-112.050	21
+Clevedon		GB	England	51.442	-2.858	21
+Clement Town		IN	Uttarakhand	30.264	78.009	21
+Clarence-Rockland		CA	Ontario	45.550	-75.291	21
+Clifton		US	Colorado	39.092	-108.449	20
+Clemmons		US	North Carolina	36.022	-80.382	20
+Cluses		FR	Auvergne-Rhône-Alpes	46.063	6.575	20
+Clydach		GB	Wales	51.683	-3.900	19
+Clayton		US	North Carolina	35.651	-78.456	19
+Claremore		US	Oklahoma	36.313	-95.616	19
+Clayton		AU	Victoria	-37.917	145.117	19
+Cluain Meala		IE	Munster	52.355	-7.704	18
+Clydesdale		ZA	Eastern Cape	-30.298	29.938	18
+Clark-Fulton		US	Ohio	41.464	-81.710	18
+Clarksdale		US	Mississippi	34.200	-90.571	17
+Clayton Park West		CA	Nova Scotia	44.658	-63.669	17
+Clanton Park		CA	Ontario	43.742	-79.446	16
+Clevelândia		BR	Paraná	-26.405	-52.351	16
+Clarksburg		US	West Virginia	39.281	-80.345	16
+Cliffcrest		CA	Ontario	43.722	-79.231	16
+Clayton		US	Missouri	38.643	-90.324	16
+Clive		US	Iowa	41.603	-93.724	15
+Clemson		US	South Carolina	34.683	-82.837	15
+Clausthal-Zellerfeld		DE	Lower Saxony	51.809	10.338	15
+Clearlake		US	California	38.958	-122.626	15
+Cloverly		US	Maryland	39.108	-76.998	15
+Cleveleys		GB	England	53.877	-3.040	15
+Clorinda		AR	Formosa	-25.286	-57.722	15
+Clitheroe		GB	England	53.867	-2.400	15
+Clark		US	New Jersey	40.630	-74.310	15
+Cleveland		AU	Queensland	-27.527	153.265	15
+Claremont		ZA	Western Cape	-33.981	18.465	15
+Clayton-le-Woods		GB	England	53.697	-2.668	15
+Clondalkin		IE	Leinster	53.324	-6.397	15
+Clarkson		AU	Western Australia	-31.683	115.725	14
+Clemencia		CO	Bolívar	10.566	-75.325	14
+Clarksburg		US	Maryland	39.239	-77.279	14
+Clayton South		AU	Victoria	-37.933	145.117	13
+Clayton		US	Ohio	39.863	-84.361	13
+Claremont		US	New Hampshire	43.377	-72.347	13
+Cleveland		US	Mississippi	33.744	-90.725	12
+Clarkston		US	Georgia	33.810	-84.240	12
+Cloquet		US	Minnesota	46.722	-92.459	12
+Clawson		US	Michigan	42.533	-83.146	12
+Clayton		US	California	37.941	-121.936	12
+Clayburn		CA	British Columbia	49.069	-122.262	12
+Claiborne		US	Louisiana	32.516	-92.192	12
+Clute		US	Texas	29.025	-95.399	11
+Clyde		AU	Victoria	-38.133	145.333	11
+Claye-Souilly		FR	Île-de-France	48.945	2.686	11
+Clermont		FR	Hauts-de-France	49.379	2.413	11
+Claveria		PH	Cagayan Valley	18.607	121.083	11
+Clayfield		AU	Queensland	-27.419	153.058	10
+Clinton		US	Tennessee	36.103	-84.132	10
+Cleveland Park		US	District of Columbia	38.936	-77.066	10
+Clay		US	Alabama	33.703	-86.600	10
+Clinton		US	Oklahoma	35.516	-98.967	10
+Clifton		US	New York	40.620	-74.077	10
+Clarkston		GB	Scotland	55.786	-4.277	9
+Cláudia		BR	Mato Grosso	-11.515	-54.891	9
+Clarksville		US	Arkansas	35.471	-93.467	9
+Clanwilliam		ZA	Western Cape	-32.182	18.892	9
+Clodomira		AR	Santiago del Estero	-27.577	-64.132	9
+Clarendon Hills		US	Massachusetts	42.275	-71.124	9
+Clapham Junction		GB	England	51.464	-0.168	9
+Clinton		US	Missouri	38.369	-93.778	9
+Clanton		US	Alabama	32.839	-86.629	9
+Cloverdale		US	California	38.805	-123.017	9
+Clinton		US	North Carolina	34.998	-78.323	9
+Clarendon Hills		US	Illinois	41.798	-87.955	9
+Closter		US	New Jersey	40.973	-73.962	9
+Cliza		BO	Cochabamba	-17.588	-65.933	9
+Clinton		US	South Carolina	34.473	-81.881	9
+Clayton		US	New Jersey	39.660	-75.092	8
+Clayton le Moors		GB	England	53.767	-2.383	8
+Clinton-Glenwood		CA	British Columbia	49.212	-122.980	8
+Claymont		US	Delaware	39.801	-75.460	8
+Clontarf		AU	Queensland	-27.253	153.078	8
+Claix		FR	Auvergne-Rhône-Alpes	45.120	5.673	8
+Clyde North		AU	Victoria	-38.117	145.333	8
+Clayton West		GB	England	53.595	-1.611	8
+Claremont		AU	Western Australia	-31.980	115.782	8
+Clusone		IT	Lombardy	45.887	9.946	8
+Cloverdale		AU	Western Australia	-31.963	115.944	8
+Cleveland		US	Texas	30.341	-95.085	8
+Claveria		PH	Northern Mindanao	8.610	124.895	8
+Clarens		ZA	Free State	-28.515	28.420	8
+Claremont		AU	Tasmania	-42.783	147.250	8
+Clear Lake		US	Iowa	43.138	-93.379	8
+Clowne		GB	England	53.274	-1.264	8
+Clewiston		US	Florida	26.754	-80.934	8
+Clarinda		AU	Victoria	-37.941	145.102	7
+Clinton		US	Massachusetts	42.417	-71.683	7
+Clarkston		US	Washington	46.416	-117.046	7
+Clane		IE	Leinster	53.291	-6.689	7
+Clifton Springs		AU	Victoria	-38.157	144.555	7
+Claudelands		NZ	Waikato Region	-37.783	175.283	7
+Claro dos Poções		BR	Minas Gerais	-17.080	-44.209	7
+Clarin		PH	Northern Mindanao	8.202	123.858	7
+Clinton		US	Illinois	40.154	-88.965	7
+Clementina		BR	São Paulo	-21.560	-50.449	7
+Cleator Moor		GB	England	54.521	-3.516	7
+Cleja		RO	Bacău County	46.417	26.900	7
+Clackamas		US	Oregon	45.408	-122.570	7
+Clarenville		CA	Newfoundland and Labrador	48.167	-53.965	7
+Clifton Heights		US	Pennsylvania	39.929	-75.296	7
+Clairton		US	Pennsylvania	40.292	-79.882	7
+Clifton Hill		AU	Victoria	-37.792	144.995	7
+Clisson		FR	Pays de la Loire	47.087	-1.283	6
+Clarkston Heights-Vineland		US	Washington	46.387	-117.083	6
+Clyde		US	Ohio	41.304	-82.975	6
+Claveria		PH	Bicol Region	12.903	123.246	6
+Cléon		FR	Normandy	49.312	1.030	6
+Clair Hills		CA	Ontario	43.456	-80.582	6
+Clarion		US	Pennsylvania	41.215	-79.385	6
+Clearfield		US	Pennsylvania	41.027	-78.439	6
+Claver		PH	Caraga	9.572	125.733	6
+Cles		IT	Trentino-Alto Adige	46.363	11.033	6
+Clinton		AU	Queensland	-23.875	151.218	6
+Clover		US	South Carolina	35.111	-81.226	6
+Claxton Bay		TT	Couva-Tabaquite-Talparo	10.366	-61.460	6
+Clarinda		US	Iowa	40.740	-95.038	5
+Clapiers		FR	Occitanie	43.658	3.889	5
+Clayton Park		CA	Nova Scotia	44.660	-63.647	5
+Clinceni		RO	Ilfov	44.373	25.955	5
+Clarks Summit		US	Pennsylvania	41.489	-75.709	5
+Clementon		US	New Jersey	39.812	-74.983	5
+Clerkenwell		GB	England	51.524	-0.110	5
+Clinton		US	Indiana	39.657	-87.398	5
+Clabecq		BE	Wallonia	50.692	4.221	5
+Claremont Meadows		AU	New South Wales	-33.776	150.752	5
+Claraval		BR	Minas Gerais	-20.401	-47.285	5
+Clovelly		AU	New South Wales	-33.912	151.259	5
+Clonakilty		IE	Munster	51.623	-8.871	5
+Cluny		FR	Bourgogne-Franche-Comté	46.433	4.658	5
+Clapham		GB	England	52.161	-0.495	5
+Clamecy		FR	Bourgogne-Franche-Comté	47.460	3.519	5
+Clonskeagh		IE	Leinster	53.315	-6.231	4
+Claydon		GB	England	52.107	1.111	4
+Clintonville		US	Wisconsin	44.621	-88.762	4
+Clearwater		US	South Carolina	33.497	-81.892	4
+Clarkson		US	New York	43.233	-77.928	4
+Clay Center		US	Kansas	37.519	-96.771	4
+Clarkdale		US	Arizona	34.771	-112.058	4
+Clay Center		US	Kansas	39.377	-97.125	4
+Clavier		BE	Wallonia	50.410	5.358	4
+Clear Island Waters		AU	Queensland	-28.053	153.398	4
+Clohars-Carnoët		FR	Brittany	47.796	-3.586	4
+Claydon		GB	England	52.148	-1.333	4
+Cloete		MX	Coahuila	27.923	-101.176	4
+Cléder		FR	Brittany	48.663	-4.102	4
+Claresholm		CA	Alberta	50.033	-113.585	4
+Cleveland		US	Georgia	34.597	-83.763	4
+Clyde		US	Texas	32.406	-99.494	4
+Clearview		AU	South Australia	-34.857	138.613	4
+Clouange		FR	Grand Est	49.262	6.097	4
+Clifton Forge		US	Virginia	37.816	-79.824	4
+Claremorris		IE	Connacht	53.717	-9.000	4
+Clifton		US	Arizona	33.051	-109.296	4
+Clover Hill		US	Maryland	39.456	-77.429	4
+Claußnitz		DE	Saxony	50.933	12.883	4
+Clarenville-Shoal Harbour		CA	Newfoundland and Labrador	48.181	-53.970	3
+Clackmannan		GB	Scotland	56.107	-3.751	3
+Clejani		RO	Giurgiu County	44.320	25.699	3
+Clermont		AU	Queensland	-22.824	147.636	3
+Cleves		US	Ohio	39.162	-84.749	3
+Clarensac		FR	Occitanie	43.825	4.220	3
+Clinton		US	Connecticut	41.279	-72.528	3
+Clifton		US	Texas	31.782	-97.577	3
+Clearview		US	Washington	47.834	-122.126	3
+Cléguer		FR	Brittany	47.854	-3.384	3
+Clara		IE	Leinster	53.343	-7.614	3
+Clyde Hill		US	Washington	47.632	-122.218	3
+Clareview Town Centre		CA	Alberta	53.602	-113.407	3
+Clare		AU	South Australia	-33.833	138.611	3
+Cleveland		US	Oklahoma	36.310	-96.466	3
+Clifton Beach		AU	Queensland	-16.763	145.672	3
+Clovelly Park		AU	South Australia	-35.000	138.571	3
+Clarin		PH	Central Visayas	9.962	124.025	3
+Cliffwood Beach		US	New Jersey	40.442	-74.217	3
+Clarksville		US	Texas	33.611	-95.053	3
+Clinton Corners		US	New York	41.830	-73.762	3
+Cloncurry		AU	Queensland	-20.707	140.513	3
+Clayton		US	Delaware	39.291	-75.634	3
+Cloverdale		US	Virginia	37.357	-79.908	3
+Clinton		CA	Ontario	43.617	-81.533	3
+Clear Lake Riviera		US	California	38.954	-122.721	3
+Clare		US	Michigan	43.819	-84.769	3
+Cleland		GB	Scotland	55.802	-3.914	3
+Clarcona		US	Florida	28.613	-81.499	3
+Cleveland		US	Florida	26.962	-81.984	3
+Cléry-Saint-André		FR	Centre-Val de Loire	47.822	1.751	3
+Cleveland		CA	British Columbia	49.357	-123.087	3
+Clayton		US	Alabama	31.878	-85.450	3
+Claira		FR	Occitanie	42.760	2.956	3
+Clairmont		CA	Alberta	55.267	-118.786	3
+Cléguérec		FR	Brittany	48.125	-3.071	3
+Clayton		US	New Mexico	36.452	-103.184	3
+Clarion		US	Iowa	42.732	-93.733	3
+Cleebronn		DE	Baden-Wurttemberg	49.045	9.037	3
+Cloyes-sur-le-Loir		FR	Centre-Val de Loire	47.997	1.237	3
+Clutton		GB	England	51.329	-2.543	3
+Clarendon Marine		ZA	Eastern Cape	-34.012	25.366	3
+Cleobury Mortimer		GB	England	52.379	-2.482	3
+Clearbrook Park		US	New Jersey	40.310	-74.465	3
+Clifton		US	Tennessee	35.387	-87.995	3
+Clinton		US	New Jersey	40.637	-74.910	3
+Clarkson Valley		US	Missouri	38.618	-90.589	3
+Clarence		US	New York	42.977	-78.592	3
+Clarks Town		JM	Trelawny Parish	18.418	-77.546	3
+Claymore		AU	New South Wales	-34.046	150.811	3
+Clinton		US	Arkansas	35.591	-92.460	3
+Clearwater		US	Kansas	37.503	-97.504	3
+Clio		US	Michigan	43.178	-83.734	3
+Clairac		FR	New Aquitaine	44.360	0.378	3
+Clare A		ZA	Mpumalanga	-24.633	31.300	3
+Clever		US	Missouri	37.030	-93.473	3
+Clarendon		US	Vermont	43.516	-72.970	2
+Clarence Park		AU	South Australia	-34.964	138.581	2
+Clenze		DE	Lower Saxony	52.937	10.956	2
+Claromecó		AR	Buenos Aires	-38.857	-60.073	2
+Clermont		BE	Wallonia	50.659	5.885	2
+Cliffe		GB	England	51.462	0.498	2
+Clearwater		CA	British Columbia	51.641	-120.028	2
+Clophill		GB	England	52.027	-0.424	2
+Clearlake Oaks		US	California	39.026	-122.672	2
+Claryville		US	Kentucky	38.919	-84.395	2
+Claxton		US	Georgia	32.162	-81.904	2
+Claro		CH	Ticino	46.258	9.023	2
+Clarence Gardens		AU	South Australia	-34.975	138.580	2
+Clinton		US	Michigan	42.072	-83.972	2
+Clarence Center		US	New York	43.011	-78.638	2
+Clayton		US	Georgia	34.878	-83.401	2
+Clusane		IT	Lombardy	45.662	10.000	2
+Clarkson		ZA	Eastern Cape	-34.015	24.343	2
+Clogherhead		IE	Leinster	53.794	-6.237	2
+Clinton		US	Wisconsin	42.558	-88.865	2
+Cleona		US	Pennsylvania	40.337	-76.476	2
+Clive		NZ	Hawke's Bay Region	-39.583	176.917	2
+Clifton Springs		US	New York	42.962	-77.140	2
+Cliserio Alanís (San Gaspar)		MX	Morelos	18.861	-99.160	2
+Cloverdale		US	Indiana	39.515	-86.794	2
+Clairoix		FR	Hauts-de-France	49.443	2.846	2
+Clare		GB	England	52.079	0.582	2
+Clyde		US	New York	43.084	-76.869	2
+Clovelly Trails		CA	Newfoundland and Labrador	47.616	-52.710	2
+Clohars-Fouesnant		FR	Brittany	47.898	-4.068	2
+Clifton		NZ	Southland	-46.448	168.360	2
+Classe		IT	Emilia-Romagna	44.380	12.237	2
+Clérieux		FR	Auvergne-Rhône-Alpes	45.076	4.960	2
+Clayton		US	New York	44.239	-76.086	2
+Clarendon		US	Texas	34.938	-100.888	2
+Clarence Town		AU	New South Wales	-32.584	151.778	2
+Cloverlea		NZ	Manawatu-Wanganui	-40.346	175.590	2
+Clark Mills		US	New York	43.092	-75.380	2
+Cle Elum		US	Washington	47.195	-120.939	2
+Clifton		NZ	Canterbury	-43.564	172.749	2
+Clinton		US	New York	43.048	-75.379	2
+Clones		IE	Ulster	54.183	-7.233	2
+Clémencia		MU	Flacq	-20.264	57.706	2
+Cleanov		RO	Dolj	44.353	23.210	2
+Clemency		LU	Capellen	49.597	5.876	2
+Cliff Bungalow		CA	Alberta	51.034	-114.075	2
+Cloyne		IE	Munster	51.863	-8.124	2
+Clearwater		US	Minnesota	45.419	-94.049	2
+Claypool Hill		US	Virginia	37.063	-81.752	2
+Clatskanie		US	Oregon	46.101	-123.207	2
+Clarence Town		BS	Long Island	23.100	-74.983	2
+Clarkesville		US	Georgia	34.613	-83.525	2
+Clenchwarton		GB	England	52.756	0.358	2
+Clunes		AU	Victoria	-37.295	143.786	2
+Clymer		US	New York	42.021	-79.630	2
+Clontarf		AU	New South Wales	-33.806	151.254	2
+Clemton Park		AU	New South Wales	-33.926	151.104	2
+Clancy		US	Montana	46.465	-111.986	2
+Cluny		MU	Grand Port	-20.367	57.604	2
+Clausen		DE	Rheinland-Pfalz	49.261	7.677	2
+Claysburg		US	Pennsylvania	40.297	-78.450	2
+Clermont-en-Argonne		FR	Grand Est	49.107	5.070	2
+Clivio		IT	Lombardy	45.863	8.931	2
+Clifden		IE	Connacht	53.489	-10.019	2
+Clapham		AU	South Australia	-34.990	138.602	2
+Cleveland		CA	Quebec	45.667	-72.082	2
+Clinton		US	Louisiana	30.866	-91.016	2
+Clarks Beach		NZ	Auckland	-37.142	174.715	2
+Clay		US	Pennsylvania	40.218	-76.256	2
+Clarkville		NZ	Canterbury	-43.417	172.617	2
+Cleary		US	Mississippi	32.165	-90.181	2
+Claypool		US	Arizona	33.411	-110.843	2
+Clio		US	Alabama	31.709	-85.611	2
+Clairvaux-les-Lacs		FR	Bourgogne-Franche-Comté	46.575	5.748	2
+Clevedon		NZ	Auckland	-37.000	175.050	2
+Clarendon		US	Arkansas	34.693	-91.314	2
+Clarks Green		US	Pennsylvania	41.499	-75.696	1
+Claycomo		US	Missouri	39.203	-94.492	1
+Cleveland		US	Wisconsin	43.915	-87.747	1
+Cleora		US	Oklahoma	36.579	-94.971	1
+Clintondale		US	New York	41.695	-74.051	1
+Clifton		AU	Queensland	-27.934	151.907	1
+Clinton		US	Maine	44.638	-69.503	1
+Clifton		US	Illinois	40.935	-87.934	1
+Clarksville		US	Iowa	42.785	-92.668	1
+Clermont		US	Indiana	39.810	-86.322	1
+Clarke's Beach		CA	Newfoundland and Labrador	47.542	-53.284	1
+Clarendon		CA	Quebec	45.650	-76.516	1
+Clonas-sur-Varèze		FR	Auvergne-Rhône-Alpes	45.414	4.791	1
+Claypole		GB	England	53.031	-0.734	1
+Claremont		US	North Carolina	35.715	-81.146	1
+Clintwood		US	Virginia	37.150	-82.456	1
+Claret		FR	Occitanie	43.862	3.905	1
+Clara City		US	Minnesota	44.955	-95.366	1
+Clinton		US	Kentucky	36.667	-88.993	1
+Cleveland		US	Alabama	33.991	-86.577	1
+Clymer		US	Pennsylvania	40.668	-79.012	1
+Clécy		FR	Normandy	48.917	-0.480	1
+Clit		RO	Suceava	47.754	25.857	1
+Clères		FR	Normandy	49.600	1.117	1
+Clarborough		GB	England	53.345	-0.904	1
+Clear Lake		US	South Dakota	44.746	-96.683	1
+Clarendon Vale		AU	Tasmania	-42.890	147.444	1
+Claregalway		IE	Connacht	53.339	-8.945	1
+Clyde		US	North Carolina	35.533	-82.911	1
+Clarkton		US	Missouri	36.452	-89.967	1
+Claude		US	Texas	35.112	-101.363	1
+Clinton		US	Ohio	40.927	-81.630	1
+Clarksville		US	Virginia	36.624	-78.557	1
+Clay		US	California	38.336	-121.159	1
+Clendenin		US	West Virginia	38.489	-81.348	1
+Clyde River		CA	Nunavut	70.472	-68.590	1
+Clear Lake Shores		US	Texas	29.547	-95.032	1
+Cléré-les-Pins		FR	Centre-Val de Loire	47.425	0.390	1
+Cloverport		US	Kentucky	37.833	-86.633	1
+Clion		FR	Centre-Val de Loire	46.941	1.232	1
+Clarenceville		CA	Quebec	45.067	-73.249	1
+Clint		US	Texas	31.592	-106.224	1
+Cleve		AU	South Australia	-33.700	136.500	1
+Clay		US	Kentucky	37.477	-87.820	1
+Clary		FR	Hauts-de-France	50.078	3.399	1
+Cloșani		RO	Gorj County	45.069	22.802	1
+Cléden-Poher		FR	Brittany	48.236	-3.669	1
+Clermont-Créans		FR	Pays de la Loire	47.718	-0.015	1
+Clerval		FR	Bourgogne-Franche-Comté	47.392	6.499	1
+Clervaux		LU	Clervaux	50.055	6.031	1
+Clingen		DE	Thuringia	51.232	10.933	1
+Çlirim		AL	Berat County	40.810	19.784	1
+Clay City		US	Kentucky	37.859	-83.919	1
+Clermont-sous-Huy		BE	Wallonia	50.570	5.392	1
+Clausen		LU	Luxembourg	49.613	6.143	1
+Clinton		US	Montana	46.769	-113.713	1
+Clark		US	South Dakota	44.878	-97.733	1
+Clear Lake		US	Wisconsin	45.252	-92.271	1
+Cluis		FR	Centre-Val de Loire	46.545	1.749	1
+Clarkston		US	Michigan	42.736	-83.419	1
+Claville		FR	Normandy	49.048	1.020	1
+Clinchamps-sur-Orne		FR	Normandy	49.079	-0.402	1
+Clocotici		RO	Caraș-Severin County	45.245	21.835	1
+Clarks		US	Louisiana	32.027	-92.139	1
+Clear Lake		US	Washington	48.464	-122.234	1
+Clérac		FR	New Aquitaine	45.182	-0.227	1
+Clayton		US	Indiana	39.689	-86.522	1
+Cléden-Cap-Sizun		FR	Brittany	48.048	-4.647	1
+Clarence		US	Iowa	41.889	-91.057	1
+Clarktown		US	Ohio	38.851	-82.911	1
+Clérey		FR	Grand Est	48.210	4.192	1
+Clairefontaine - en - Yvelines		FR	Île-de-France	48.617	1.917	1
+Clay City		US	Illinois	38.689	-88.354	1
+Clinton		US	Washington	47.978	-122.356	1
+Clefs-Val d'Anjou		FR	Pays de la Loire	47.625	-0.070	1
+Clermont		US	Georgia	34.478	-83.774	1
+Clănița		RO	Teleorman County	44.196	25.374	1
+Clessé		FR	New Aquitaine	46.716	-0.406	1
+Claverack-Red Mills		US	New York	42.226	-73.727	1
+Clarkson		US	Kentucky	37.495	-86.221	1
+Cléon-d'Andran		FR	Auvergne-Rhône-Alpes	44.611	4.935	1
+Cliftleigh		AU	New South Wales	-32.791	151.515	1
+Clyde		NZ	Otago	-45.187	169.315	1
+Clopotiva		RO	Hunedoara County	45.498	22.822	1
+Cloverdale		CA	Alberta	53.536	-113.472	1
+Clavering		GB	England	51.965	0.143	1
+Clanfield		GB	England	51.716	-1.589	1
+Clarksville City		US	Texas	32.530	-94.903	1
+Clifford		CA	Ontario	43.969	-80.979	1
+Cleveland		US	North Carolina	35.733	-80.677	1
+Clunes		AU	New South Wales	-28.731	153.407	1
+Clyst St Mary		GB	England	50.708	-3.450	1
+Claverdon		GB	England	52.279	-1.713	1
+Clay City		US	Indiana	39.277	-87.113	1
+Clifton Grove		AU	New South Wales	-33.255	149.156	1
+Clonee		IE	Leinster	53.412	-6.444	1
+Clarkton		US	North Carolina	34.487	-78.656	1
+Clarkfield		US	Minnesota	44.789	-95.804	1
+Cluster Springs		US	Virginia	36.621	-78.922	1
+Claysville		US	Pennsylvania	40.118	-80.410	1
+Clare C		ZA	Mpumalanga	-24.649	31.327	1
+Clopodia		RO	Timiș County	45.282	21.466	1
+Clayton		US	Oklahoma	34.590	-95.353	1
+Clearview Acres		US	Wyoming	41.581	-109.277	1
+Clair		CA	New Brunswick	47.254	-68.606	1
+Claut		IT	Friuli Venezia Giulia	46.269	12.514	1
+Clion		FR	New Aquitaine	45.480	-0.501	1
+Clarence		US	Missouri	39.742	-92.259	1
+Climax		US	Michigan	42.238	-85.335	1
+Clyro		GB	Wales	52.085	-3.149	1
+Clermont		BE	Wallonia	50.261	4.317	1
+Claix		FR	New Aquitaine	45.555	0.043	1
+Clifton		US	Maine	44.817	-68.511	1
+Clavette		FR	New Aquitaine	46.140	-1.028	1
+Clătești		RO	Călărași County	44.143	26.600	1
+Clermont-Dessous		FR	New Aquitaine	44.247	0.420	1
+Clondiru		RO	Buzău County	45.054	26.616	1
+Claveyson		FR	Auvergne-Rhône-Alpes	45.179	4.931	1
+Clayton		US	Illinois	40.031	-90.961	1
+Cleveland		US	New York	43.240	-75.884	1
+Clay Center		US	Nebraska	40.522	-98.055	1
+Clareville		AU	New South Wales	-33.636	151.310	1
+Clessé		FR	Bourgogne-Franche-Comté	46.416	4.816	1
+Clonlara		IE	Munster	52.724	-8.553	1
+Claviers		FR	Provence-Alpes-Côte d'Azur	43.602	6.564	1
+Clermont		FR	New Aquitaine	43.652	-0.917	1
+Clear Mountain		AU	Queensland	-27.305	152.883	1
+Cloz		IT	Trentino-Alto Adige	46.416	11.086	1
+Cleveland		US	Minnesota	44.326	-93.838	1
+Clifton upon Teme		GB	England	52.252	-2.422	1
+Clarkston		US	Utah	41.920	-112.050	1
+Clydach		GB	Wales	51.810	-3.121	1
+Clio		US	South Carolina	34.580	-79.546	1
+Clyde		US	Kansas	39.591	-97.399	1
+Cliousclat		FR	Auvergne-Rhône-Alpes	44.717	4.832	1
+Cloughton		GB	England	54.338	-0.449	1
+Clayton		US	Louisiana	31.723	-91.543	1
+Clugnat		FR	New Aquitaine	46.309	2.117	1
+Cloudcroft		US	New Mexico	32.957	-105.742	1
+Clarks Grove		US	Minnesota	43.764	-93.329	1
+Clun		GB	England	52.421	-3.028	1
+Clişova		MD	Teleneşti	47.472	28.578	1
+Clyde		US	California	38.025	-122.029	1
+Clévilliers		FR	Centre-Val de Loire	48.544	1.386	1
+Clarks Hill		US	Indiana	40.247	-86.725	1
+Clunderwen		GB	Wales	51.841	-4.732	1
+Clairmarais		FR	Hauts-de-France	50.774	2.300	1
+Clonmellon		IE	Leinster	53.664	-7.018	1
+Cleveland		US	Missouri	38.679	-94.594	1
+Clarissa		US	Minnesota	46.130	-94.949	1
+Clussais		FR	New Aquitaine	46.196	0.048	1
+Clear Lake		US	Minnesota	45.445	-93.999	1
+Cloverdale		US	Mississippi	31.498	-91.421	1
+Clipston		GB	England	52.428	-0.954	1
+Clémont		FR	Centre-Val de Loire	47.568	2.306	1
+Clifton Campville		GB	England	52.695	-1.628	1
+Clarkson		US	Nebraska	41.727	-97.122	1
+Claflin		US	Kansas	38.525	-98.534	1
+Clark		US	Pennsylvania	41.286	-80.428	1
+Clarence		US	Pennsylvania	41.048	-77.940	1
+Cleone		US	California	39.490	-123.786	1
+Claybrooke Magna		GB	England	52.493	-1.277	1
+Clavellinas		MX	Aguascalientes	22.140	-102.138	1
+Clyde River		CA	Nova Scotia	43.633	-65.482	1
+Clyde River		CA	Prince Edward Island	46.217	-63.265	1
+Cloughjordan		IE	Munster	52.940	-8.036	1
+Cliffside		US	North Carolina	35.238	-81.770	1
+Clermont		US	Iowa	43.004	-91.652	1
+Cloghan		IE	Leinster	53.222	-7.884	1
+Clarendon		AU	South Australia	-35.117	138.633	1
+Clagiraba		AU	Queensland	-27.994	153.242	1
+Clénay		FR	Bourgogne-Franche-Comté	47.404	5.122	1
+Clam Falls		US	Wisconsin	45.689	-92.294	1
+Claveisolles		FR	Auvergne-Rhône-Alpes	46.100	4.494	1
+Clifton Beach		AU	Tasmania	-42.985	147.521	1
+Clayhatchee		US	Alabama	31.236	-85.723	1
+Clarkrange		US	Tennessee	36.183	-85.017	1
+Clonaslee		IE	Leinster	53.148	-7.524	1
+Clovenfords		GB	Scotland	55.618	-2.877	1
+Cleeve Prior		GB	England	52.143	-1.876	1
+Clesles		FR	Grand Est	48.534	3.833	1
+Clans		FR	Provence-Alpes-Côte d'Azur	43.996	7.148	1
+Clearview		US	West Virginia	40.141	-80.688	1
+Closeburn		AU	Queensland	-27.327	152.864	1
+Clayton		US	Wisconsin	45.331	-92.171	1
+Claverley		GB	England	52.538	-2.306	1
+Climbach		FR	Grand Est	49.018	7.851	1
+Clarksville		US	Ohio	39.401	-83.981	1
+Clarac		FR	Occitanie	43.096	0.626	1
+Clark Fork		US	Idaho	48.145	-116.176	1
+Clifton		US	South Carolina	34.980	-81.818	1
+Clairfontaine		FR	Hauts-de-France	49.983	3.990	1
+Clarenza		AU	New South Wales	-29.704	153.001	1
+Cladova		RO	Timiș County	45.864	21.972	1
+Clifton		US	Kansas	39.567	-97.279	1
+Cluden		AU	Queensland	-19.317	146.825	1
+Claremont		US	Minnesota	44.044	-92.998	1
+Cléty		FR	Hauts-de-France	50.653	2.186	1
+Clive		GB	England	52.813	-2.723	1
+Cléry-sur-Somme		FR	Hauts-de-France	49.957	2.887	1
+Clermont-le-Fort		FR	Occitanie	43.458	1.433	1
+Clearbrook		US	Minnesota	47.692	-95.431	1
+Clastres		FR	Hauts-de-France	49.746	3.233	1
+Clayes		FR	Brittany	48.176	-1.853	1
+Clay		US	West Virginia	38.460	-81.085	0
+Clavijo		ES	La Rioja	42.349	-2.427	0
+Cleto		IT	Calabria	39.090	16.158	0
+Clauzetto		IT	Friuli Venezia Giulia	46.229	12.917	0
+Claviere		IT	Piedmont	44.939	6.752	0
+Clarés de Ribota		ES	Aragon	41.530	-1.838	0
+Clodig		IT	Friuli Venezia Giulia	46.156	13.594	0
+Clavesana		IT	Piedmont	44.483	7.911	0
+Clayton		GB	England	53.767	-1.817	0
+Clifford		GB	England	52.100	-3.100	0
+Clifford		GB	England	53.895	-1.346	0
+Clifton		GB	England	52.040	-0.301	0
+Clinton		CA	British Columbia	51.083	-121.586	0
+Clipsham		GB	England	52.736	-0.565	0
+Clydach Vale		GB	Wales	51.627	-3.480	0
+Çlirim		AL	Korçë County	40.417	20.550	0

@@ -1,0 +1,11 @@
+Chicago	ᓰᖄᑯ	US	Illinois	41.850	-87.650	2664
+Montréal	ᒧᕆᐊᓪ	CA	Quebec	45.509	-73.588	1763
+Ottawa	ᐊᑐᕚ/atavaa	CA	Ontario	45.411	-75.698	1017
+Edmonton	ᐊᒥᐢᑲᐧᒋᐊᐧᐢᑲᐦᐃᑲᐣ	CA	Alberta	53.550	-113.469	1011
+Winnipeg	ᐄᐧᓂᐯᐠ	CA	Manitoba	49.884	-97.147	750
+Gothenburg	ᐃᐅᑕᐳᕆ	SE	Västra Götaland	57.707	11.967	608
+Kaunas	ᑯᓇᔅ/kunas	LT	Kaunas	54.902	23.909	289
+Grand Rapids	ᒥᓯ ᐹᐗᔅᑎᒃ	US	Michigan	42.963	-85.668	195
+Uppsala	ᐆᑉᓴᓚ/uupsala	SE	Uppsala	59.859	17.639	177
+Karlstad	ᑲᕐᓪᔅᑕᑦ	SE	Värmland	59.379	13.504	61
+Mölndal	ᒧᓪᓐᑕᓪ/Mölndal	SE	Västra Götaland	57.655	12.014	59

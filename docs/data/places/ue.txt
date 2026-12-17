@@ -1,0 +1,1754 @@
+Shanghai	เซี่ยงไฮ้	CN	Shanghai	31.222	121.458	24874
+Chongqing	ฉงชิ่ง	CN	Chongqing	29.560	106.558	22000
+Chengdu	เฉิงตู	CN	Sichuan	30.667	104.067	20938
+Beijing	ปักกิ่ง	CN	Beijing	39.907	116.397	18961
+Guangzhou	กว่างโจว	CN	Guangdong	23.117	113.250	18677
+Guangzhou	ກວ່າງໂຈວ	CN	Guangdong	23.117	113.250	18677
+Shenzhen	เซินเจิ้น	CN	Guangdong	22.546	114.068	17494
+Kinshasa	กินชาซา	CD	Kinshasa	-4.328	15.314	16000
+Lagos	เลกอส	NG	Lagos	6.454	3.395	15388
+Tianjin	เทียนจิน	CN	Tianjin	39.142	117.177	13866
+Wuhan	อู่ฮั่น	CN	Hubei	30.583	114.267	13739
+Lahore	ลาฮอร์	PK	Punjab	31.558	74.351	13004
+Xi’an	ซีอาน	CN	Shaanxi	34.258	108.929	12953
+Mumbai	มุมไบ	IN	Maharashtra	19.073	72.883	12692
+São Paulo	เซาเปาลู	BR	São Paulo	-23.547	-46.636	12400
+Mexico City	เม็กซิโกซิตี	MX	Mexico City	19.428	-99.128	12294
+Hangzhou	หางโจว	CN	Zhejiang	30.294	120.161	11936
+Karachi	การาจี	PK	Sindh	24.861	67.010	11624
+Delhi	เดลี	IN	Delhi	28.652	77.231	11035
+Moscow	มอสโก	RU	Moscow	55.752	37.618	10381
+Dhaka	ธากา	BD	Dhaka Division	23.710	90.407	10356
+Seoul	โซล	KR	Seoul	37.566	126.978	10349
+Harbin	ฮาร์บิน	CN	Heilongjiang	45.750	126.650	10010
+Tokyo	โตเกียว	JP	Tokyo	35.690	139.692	9733
+Cairo	ไคโร	EG	Cairo	30.063	31.250	9607
+Hefei	เหอเฝย์	CN	Anhui	31.864	117.281	9466
+Johannesburg	โจฮันเนสเบิร์ก	ZA	Gauteng	-26.202	28.044	9418
+Nanjing	หนานจิง	CN	Jiangsu	32.062	118.778	9315
+Shenyang	เสิ่นหยาง	CN	Liaoning	41.792	123.433	9070
+London	ลอนดอน	GB	England	51.509	-0.126	8962
+London	ລອນດອນ	GB	England	51.509	-0.126	8962
+New York City	นครนิวยอร์ก	US	New York	40.714	-74.006	8804
+Jakarta	จาการ์ตา	ID	Jakarta	-6.215	106.845	8540
+Bengaluru	บังคาลอร์	IN	Karnataka	12.972	77.594	8495
+Jinan	จี่หนาน	CN	Shandong	36.668	116.997	8353
+Hanoi	ฮานอย	VN	Hanoi	21.024	105.841	8054
+Taipei	ไทเป	TW	Taiwan	25.053	121.526	7872
+Lima	ลิมา	PE	Lima Province	-12.043	-77.028	7737
+Bogotá	โบโกตา	CO	Bogota D.C.	4.610	-74.082	7674
+Dalian	ต้าเหลียน	CN	Liaoning	38.912	121.602	7451
+Hong Kong	ฮ่องกง	HK		22.278	114.175	7396
+Qingdao	ชิงเต่า	CN	Shandong	36.065	120.380	7172
+Tehran	เตหะราน	IR	Tehran	35.694	51.422	7153
+Rio de Janeiro	รัฐรีโอเดจาเนโร	BR	Rio de Janeiro	-22.906	-43.182	6748
+Rio de Janeiro	รีโอเดจาเนโร	BR	Rio de Janeiro	-22.906	-43.182	6748
+Suzhou	ซูโจว	CN	Jiangsu	31.304	120.595	6716
+Zhengzhou	เจิ้งโจว	CN	Henan	34.758	113.649	6651
+Ahmedabad	อัห์มดาบาด	IN	Gujarat	23.026	72.587	6358
+Abidjan	อาบีจาน	CI	Abidjan Autonomous District	5.354	-4.002	6321
+Nanning	หนานหนิง	CN	Guangxi	22.817	108.317	5977
+Kunming	คุนหมิง	CN	Yunnan	25.039	102.718	5951
+Shijiazhuang	ฉือเจียจวง	CN	Hebei	38.041	114.479	5758
+Sydney	ซิดนีย์	AU	New South Wales	-33.868	151.207	5639
+Singapore	ประเทศสิงคโปร์	SG		1.290	103.850	5639
+Singapore	สิงค์โปร	SG		1.290	103.850	5639
+Singapore	ປະເທດສງກະໂປ	SG		1.290	103.850	5639
+Melbourne	เมลเบิร์น	AU	Victoria	-37.814	144.963	5436
+Dar es Salaam	ดาร์-เอส-ซาลาม	TZ	Dar es Salaam Region	-6.823	39.270	5384
+Saint Petersburg	เซนต์ปีเตอร์สเบิร์ก	RU	St. Petersburg	59.939	30.314	5352
+Taiyuan	ไท่หยวน	CN	Shanxi	37.869	112.560	5305
+Alexandria	อะเล็กซานเดรีย	EG	Alexandria	31.202	29.916	5264
+Bangkok	กรุงเทพ	TH	Bangkok	13.754	100.501	5104
+Bangkok	กรุงเทพมหานคร	TH	Bangkok	13.754	100.501	5104
+Bangkok	กรุงเทพฯ	TH	Bangkok	13.754	100.501	5104
+Bangkok	ບາງກອກ	TH	Bangkok	13.754	100.501	5104
+Santiago	ซันติอาโก	CL	Santiago Metropolitan	-33.457	-70.648	4837
+Cape Town	เคปทาวน์	ZA	Western Cape	-33.926	18.423	4773
+Peshawar	เปศวาร์	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Jeddah	ญิดดะฮ์	SA	Mecca Region	21.490	39.186	4697
+Chennai	เจนไน	IN	Tamil Nadu	13.088	80.278	4681
+Kolkata	โกลกาตา	IN	West Bengal	22.563	88.363	4631
+Xiamen	เซี่ยเหมิน	CN	Fujian	24.480	118.082	4617
+Guiyang	กุ้ยหยาง	CN	Guizhou	26.583	106.717	4506
+Yangon	ย่างกุ้ง	MM	Yangon	16.805	96.156	4478
+Kabul	คาบูล	AF	Kabul	34.528	69.172	4435
+Nairobi	ไนโรบี	KE	Nairobi County	-1.283	36.817	4397
+Wuxi	อู๋ซี	CN	Jiangsu	31.569	120.289	4397
+Lanzhou	หลานโจว	CN	Gansu	36.057	103.840	4359
+Riyadh	ริยาด	SA	Riyadh Region	24.688	46.722	4206
+Ürümqi	UEruemchi-su	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	UEruemci	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	UEruemcsi	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	UEruemqi	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	UEruemqi-chhi	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	อุรุมชี	CN	Xinjiang	43.801	87.600	4054
+Chattogram	จิตตะกอง	BD	Chittagong	22.338	91.832	3920
+Shantou	ซัวเถา	CN	Guangdong	23.355	116.679	3839
+Los Angeles	ลอสแอนเจลิส	US	California	34.052	-118.244	3821
+Dubai	ดูไบ	AE	Dubai	25.077	55.309	3790
+Yokohama	โยะโกะฮะมะ	JP	Kanagawa	35.433	139.650	3777
+Ningbo	หนิงปัว	CN	Zhejiang	29.878	121.549	3731
+Casablanca	กาซาบล็องกา	MA	Casablanca-Settat	33.588	-7.611	3666
+Casablanca	ກາຊາບັງກາ	MA	Casablanca-Settat	33.588	-7.611	3666
+Ankara	อังการา	TR	Ankara	39.920	32.854	3517
+Hohhot	ฮูฮอต	CN	Inner Mongolia	40.811	111.652	3446
+Berlin	เบอร์ลิน	DE	State of Berlin	52.524	13.411	3426
+Rawalpindi	ราวัลปินดี	PK	Punjab	33.597	73.048	3358
+Durban	เดอร์บัน	ZA	KwaZulu-Natal	-29.858	31.029	3338
+Busan	ปูซาน	KR	Busan	35.102	129.030	3285
+Madrid	มาดริด	ES	Madrid	40.416	-3.703	3256
+Pyongyang	เปียงยาง	KP	Pyongyang	39.034	125.754	3222
+Pune	ปุเณ	IN	Maharashtra	18.520	73.855	3124
+Bursa	บูร์ซา	TR	Bursa Province	40.196	29.060	3102
+Changsha	ฉางชา	CN	Hunan	28.199	112.971	3094
+Jaipur	ชัยปุระ	IN	Rajasthan	26.920	75.788	3046
+Surabaya	สุราบายา	ID	East Java	-7.249	112.751	3018
+Incheon	อินช็อน	KR	Incheon	37.456	126.705	3015
+Caracas	การากัส	VE	Distrito Federal	10.488	-66.879	3000
+Kyiv	เคียฟ	UA	Kyiv City	50.455	30.524	2952
+Buenos Aires	บัวโนสไอเรส	AR	Buenos Aires F.D.	-34.613	-58.377	2891
+Toronto	โทรอนโต	CA	Ontario	43.653	-79.384	2794
+Quito	กีโต	EC	Pichincha	-0.230	-78.525	2782
+Brisbane	บริสเบน	AU	Queensland	-27.468	153.028	2780
+Luanda	ลูอันดา	AO	Luanda	-8.837	13.234	2776
+Osaka	โอซะกะ	JP	Osaka	34.694	135.501	2754
+Baoding	เป่าติ้ง	CN	Hebei	38.873	115.462	2740
+Brooklyn	บรุกลิน	US	New York	40.650	-73.950	2736
+Guayaquil	กวายากิล	EC	Guayas	-2.196	-79.886	2724
+Belo Horizonte	เบโลโอรีซอนชี	BR	Minas Gerais	-19.921	-43.938	2722
+Salvador	ซัลวาดอร์	BR	Bahia	-12.976	-38.491	2712
+Abuja	อาบูจา	NG	FCT	9.058	7.495	2690
+Chicago	ชิคาโก	US	Illinois	41.850	-87.650	2664
+Dakar	ดาการ์	SN	Dakar	14.694	-17.444	2647
+Haiphong	ไฮฟอง	VN	Hai Phong	20.865	106.683	2625
+Mogadishu	โมกาดิชู	SO	Banaadir	2.037	45.344	2587
+Bandung	บันดุง	ID	West Java	-6.922	107.607	2528
+Medan	เมดาน	ID	North Sumatra	3.583	98.667	2486
+Lucknow	ลัคเนา	IN	Uttar Pradesh	26.839	80.923	2472
+Ouagadougou	วากาดูกู	BF	Centre	12.366	-1.534	2415
+Fortaleza	ฟอร์ตาเลซา	BR	Ceará	-3.717	-38.543	2400
+Cali	กาลี	CO	Valle del Cauca Department	3.431	-76.520	2393
+Perth	เพิร์ท	AU	Western Australia	-31.952	115.861	2384
+Daegu	แทกู	KR	Daegu	35.871	128.601	2366
+Algiers	แอลเจียร์	DZ	Algiers	36.732	3.087	2364
+Baku	บากู	AZ	Baki	40.378	49.892	2351
+Nagoya	นะโงะยะ	JP	Aichi	35.181	136.906	2332
+Rome	โรม	IT	Lazio	41.892	12.511	2319
+Houston	ฮิวสตัน	US	Texas	29.763	-95.363	2314
+Mashhad	มัชฮัด	IR	Razavi Khorasan	36.298	59.606	2307
+Nantong	หนานทง	CN	Jiangsu	32.030	120.875	2273
+Gaziantep	กาซีอันเตป	TR	Gaziantep	37.059	37.383	2222
+Lusaka	ลูซากา	ZM	Lusaka Province	-15.407	28.287	2212
+Brasília	บราซีเลีย	BR	Federal District	-15.780	-47.930	2208
+Lomé	โลเม	TG	Maritime	6.129	1.222	2188
+Havana	ฮาวานา	CU	Havana	23.133	-82.383	2164
+Paris	ปารีส	FR	Île-de-France	48.853	2.349	2139
+Pretoria	พริทอเรีย	ZA	Gauteng	-25.745	28.188	2113
+Córdoba	กอร์โดบา	AR	Cordoba	-31.406	-64.189	2107
+Aleppo	อะเลปโป	SY	Aleppo	36.201	37.161	2098
+La Paz	ลาปาซ	BO	La Paz Department	-16.500	-68.150	2005
+Medellín	เมเดยิน	CO	Antioquia	6.245	-75.572	2000
+Tashkent	ทาชเคนต์	UZ	Tashkent	41.265	69.216	1978
+Almaty	อัลมาตี	KZ	Almaty	43.252	76.912	1977
+Hamburg	ฮัมบูร์ก	DE	Hamburg	53.551	9.993	1974
+Sapporo	ซัปโปะโระ	JP	Hokkaido	43.067	141.350	1974
+Accra	อักกรา	GH	Greater Accra	5.556	-0.197	1963
+Curitiba	กูรีตีบา	BR	Paraná	-25.428	-49.273	1949
+Tijuana	ตีฮัวนา	MX	Baja California	32.503	-117.004	1923
+Beirut	เบรุต	LB	Beirut	33.893	35.502	1916
+Tainan	ไถหนัน	TW	Taiwan	22.993	120.205	1857
+Omdurman	ออมเดอร์มาน	SD	Khartoum	15.645	32.478	1850
+Vadodara	วโฑทรา	IN	Gujarat	22.299	73.208	1822
+Adana	อาดานา	TR	Adana	36.986	35.325	1817
+Abu Dhabi	อาบูดาบี	AE	Abu Dhabi	24.451	54.397	1807
+Palembang	ปาเล็มบัง	ID	South Sumatra	-2.917	104.746	1801
+Sharjah	ชาร์จาห์	AE	Sharjah	25.334	55.412	1800
+Benin City	เบนินซิตี	NG	Edo State	6.338	5.626	1782
+Maracaibo	มาราไกโบ	VE	Zulia	10.642	-71.611	1753
+Chaozhou	แต้จิ๋ว	CN	Guangdong	23.654	116.623	1751
+Minsk	มินสก์	BY	Minsk City	53.900	27.567	1742
+Budapest	บูดาเปสต์	HU	Budapest	47.498	19.040	1741
+Warsaw	วอร์ซอ	PL	Mazovia	52.230	21.012	1702
+Soweto	โซเวโต	ZA	Gauteng	-26.268	27.858	1695
+Semarang	เซมารัง	ID	Central Java	-6.993	110.421	1695
+Vienna	เวียนนา	AT	Vienna	48.208	16.372	1691
+Barcelona	บาร์เซโลนา	ES	Catalonia	41.389	2.159	1686
+Barcelona	ບາກເຊໂລນ	ES	Catalonia	41.389	2.159	1686
+Patna	ปัฏนา	IN	Bihar	25.594	85.136	1684
+Mosul	โมซูล	IQ	Nineveh	36.335	43.119	1683
+Kampala	กัมปาลา	UG	Central Region	0.316	32.582	1681
+Rabat	ราบัต	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Recife	เรซีฟี	BR	Pernambuco	-8.054	-34.881	1653
+Phoenix	ฟีนิกซ์	US	Arizona	33.448	-112.074	1650
+Novosibirsk	โนโวซีบีสค์	RU	Novosibirsk Oblast	55.023	82.932	1613
+Manila	มนิลา	PH	National Capital Region	14.604	120.982	1600
+Manila	มะนิลา	PH	National Capital Region	14.604	120.982	1600
+Santiago de Querétaro	เกเรตาโร	MX	Querétaro	20.588	-100.388	1594
+Makkah	มักกะฮ์	SA	Mecca Region	21.427	39.826	1579
+Philadelphia	ฟิลาเดลเฟีย	US	Pennsylvania	39.952	-75.164	1574
+Phnom Penh	พนมเปญ	KH	Phnom Penh	11.562	104.916	1574
+Phnom Penh	พนมเปณ	KH	Phnom Penh	11.562	104.916	1574
+Guilin	กุ้ยหลิน	CN	Guangxi	25.280	110.296	1572
+Damascus	ดามัสกัส	SY	Damascus Governorate	33.510	36.291	1569
+Quetta	เควตตา	PK	Balochistan	30.184	67.001	1566
+Auckland	โอคแลนด์	NZ	Auckland	-36.849	174.763	1547
+Isfahan	อิสฟาฮาน	IR	Isfahan	32.652	51.675	1547
+Harare	ฮาราเร	ZW	Harare	-17.828	31.053	1543
+Monrovia	มันโรเวีย	LR	Montserrado County	6.301	-10.797	1543
+Kawasaki	คะวะซะกิ	JP	Kanagawa	35.521	139.717	1538
+Goiânia	โกยาเนีย	BR	Goiás	-16.679	-49.254	1536
+San Antonio	แซนแอนโทนีโอ	US	Texas	29.424	-98.494	1527
+Kobe	โคเบะ	JP	Hyōgo	34.691	135.183	1525
+Stockholm	สตอกโฮล์ม	SE	Stockholm	59.329	18.069	1515
+Munich	มิวนิก	DE	Bavaria	48.137	11.575	1505
+Belém	เบเลง	BR	Pará	-1.456	-48.504	1500
+Manhattan	แมนฮัตตัน	US	New York	40.783	-73.966	1488
+Asunción	อะซุนซิออง	PY	Asuncion	-25.286	-57.647	1482
+Adelaide	แอดิเลด	AU	South Australia	-34.929	138.599	1469
+Quanzhou	เฉวียนโจว	CN	Fujian	24.914	118.586	1469
+Madurai	มทุไร	IN	Tamil Nadu	9.919	78.120	1466
+Kyoto	เคียวโตะ	JP	Kyoto	35.021	135.754	1464
+Kuala Lumpur	กัวลาลัมเปอร์	MY	Kuala Lumpur	3.141	101.687	1454
+Kayseri	ไกเซรี	TR	Kayseri	38.732	35.485	1452
+Kaifeng	ไคเฟิง	CN	Henan	34.799	114.307	1452
+Karaj	คาราจ	IR	Alborz Province	35.833	50.992	1448
+Kathmandu	กาฐมาณฑุ	NP	Bagmati Province	27.702	85.321	1442
+Tabriz	ตาบริซ	IR	East Azerbaijan	38.080	46.292	1425
+Qujing	ฉู่จิ้ง	CN	Yunnan	25.483	103.783	1408
+San Diego	แซนดีเอโก	US	California	32.716	-117.165	1404
+Gwangju	ควังจู	KR	Gwangju	35.155	126.916	1401
+Luoyang	ลกเอี๋ยง	CN	Henan	34.673	112.437	1391
+Guadalajara	กวาดาลาฮารา	MX	Jalisco	20.677	-103.347	1386
+Huế	เว้	VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Milan	มิลาน	IT	Lombardy	45.464	9.190	1371
+Antananarivo	อันตานานาริโว	MG	Analamanga	-18.914	47.536	1350
+Jamshedpur	ชัมเศทปุระ	IN	Jharkhand	22.803	86.185	1339
+Douala	ดูอาลา	CM	Littoral	4.048	9.704	1338
+Tbilisi	ทบิลิซิ	GE	Tbilisi	41.691	44.834	1331
+Dallas	แดลลัส	US	Texas	32.783	-96.807	1326
+Niamey	นีอาเม	NE	Niamey	13.514	2.110	1324
+Calgary	แคลกะรี	CA	Alberta	51.050	-114.085	1307
+Tripoli	ตริโปลี	LY	Tripoli	32.887	13.187	1303
+Madinah	มะดีนะฮ์	SA	Medina Region	24.469	39.614	1300
+Yaoundé	ยาอุนเด	CM	Centre	3.867	11.517	1299
+Batam	บาตัม	ID	Riau	1.149	104.025	1297
+Amman	อัมมาน	JO	Amman	31.955	35.945	1276
+Montevideo	มอนเตวิเดโอ	UY	Montevideo Department	-34.903	-56.188	1271
+Maputo	มาปูโต	MZ	Maputo City	-25.966	32.583	1255
+Dammam	อัดดัมมาม	SA	Eastern Province	26.434	50.103	1253
+Shiraz	ชีราซ	IR	Fars	29.610	52.531	1250
+Kazan	คาซาน	RU	Tatarstan Republic	55.789	49.122	1244
+Port-au-Prince	ปอร์โตแปรงซ์	HT	Ouest	18.543	-72.339	1235
+Suwon	ซูว็อน	KR	Gyeonggi-do	37.278	127.032	1235
+Mandalay	มัณฑะเลย์	MM	Mandalay Region	21.975	96.084	1208
+Srinagar	ศรีนคร	IN	Jammu and Kashmir	34.086	74.806	1206
+Barranquilla	บาร์รังกียา	CO	Atlántico	10.969	-74.781	1206
+Hiroshima	จังหวัดฮิโระชิมะ	JP	Hiroshima	34.400	132.450	1201
+Hiroshima	ฮิโรชิมา	JP	Hiroshima	34.400	132.450	1201
+Arequipa	อาเรกีปา	PE	Arequipa	-16.399	-71.537	1196
+Nouakchott	นูแอกชอต	MR		18.086	-15.979	1185
+Omsk	ออมสค์	RU	Omsk Oblast	54.992	73.369	1172
+Prague	ปราก	CZ	Prague	50.088	14.421	1166
+Varanasi	พาราณสี	IN	Uttar Pradesh	25.317	83.010	1164
+Samara	ซามารา	RU	Samara Oblast	53.208	50.136	1163
+Amritsar	อมฤตสระ	IN	Punjab	31.622	74.875	1159
+Birmingham	เบอร์มิงแฮม	GB	England	52.481	-1.900	1158
+Copenhagen	โคเปนเฮเกน	DK	Capital Region	55.676	12.566	1154
+Sofia	โซเฟีย	BG	Sofia-Capital	42.698	23.324	1153
+Yerevan	เยเรวาน	AM	Yerevan	40.178	44.513	1145
+Monterrey	มอนเตรเรย์	MX	Nuevo León	25.684	-100.317	1136
+Kigali	คิกาลี	RW	Kigali	-1.950	30.059	1133
+Lilongwe	ลิลองเว	MW	Central Region	-13.967	33.787	1116
+Oslo	ออสโล	NO	Oslo	59.913	10.746	1083
+Aden	เอเดน	YE	Aden	12.780	45.039	1080
+Visakhapatnam	วิศาขาปัตตนัม	IN	Andhra Pradesh	17.680	83.202	1063
+Gqeberha	พอร์ตเอลิซาเบท	ZA	Eastern Cape	-33.961	25.615	1050
+Xianyang	เสียนหยาง	CN	Shaanxi	34.338	108.703	1034
+Mexicali	เมคีกาลี	MX	Baja California	32.628	-115.454	1033
+Maceió	มาเซโอ	BR	Alagoas	-9.666	-35.735	1032
+Sanya	ซานย่า	CN	Hainan	18.254	109.509	1031
+Kirkuk	คีร์คูก	IQ	Kirkuk	35.468	44.392	1031
+Ashgabat	อาชกาบัต	TM	Ashgabat	37.950	58.383	1030
+Köln	โคโลญ	DE	North Rhine-Westphalia	50.933	6.950	1025
+Dublin	ดับลิน	IE	Leinster	53.333	-6.249	1024
+Brussels	บรัสเซลส์	BE	Brussels Capital	50.850	4.349	1019
+Ottawa	ออตตาวา	CA	Ontario	45.411	-75.698	1017
+Volgograd	วอลโกกราด	RU	Volgograd Oblast	48.714	44.498	1014
+Edmonton	เอดมันตัน	CA	Alberta	53.550	-113.469	1011
+Jacksonville	แจ็กสันวิลล์	US	Florida	30.332	-81.656	1010
+Fort Worth	ฟอร์ตเวิร์ท	US	Texas	32.725	-97.321	1008
+San Jose	แซนโฮเซ	US	California	37.339	-121.895	997
+Guatemala City	กัวเตมาลาซิตี	GT	Guatemala	14.641	-90.513	995
+Lviv	ลวีฟ	UA	Lviv	49.838	24.023	986
+Perm	เปียร์ม	RU	Perm Krai	58.010	56.250	982
+Dnipro	ดนีโปรเปตรอฟสค์	UA	Dnipropetrovsk	48.467	35.041	975
+Austin	ออสติน	US	Texas	30.267	-97.743	974
+Managua	มานากัว	NI	Managua Department	12.133	-86.250	973
+Rosario	โรซารีโอ	AR	Santa Fe	-32.947	-60.639	948
+Padang	ปาดัง	ID	West Sumatra	-0.949	100.354	943
+Kitakyushu	คิตะกีวชู	JP	Fukuoka	33.852	130.850	941
+Baoshan	เป่าซาน	CN	Yunnan	25.116	99.164	936
+Columbus	โคลัมบัส	US	Ohio	39.961	-82.999	913
+Charlotte	ชาร์ลอตต์	US	North Carolina	35.227	-80.843	911
+Naples	เนเปิลส์	IT	Campania	40.852	14.268	909
+Campo Grande	กังปูกรังจี	BR	Mato Grosso do Sul	-20.443	-54.646	906
+Donetsk	โดเนตสค์	UA	Donetsk	48.023	37.802	902
+Bishkek	บิชเคก	KG	Bishkek	42.870	74.590	900
+Cancún	กังกุน	MX	Quintana Roo	21.174	-86.847	889
+Indianapolis	อินเดียแนโพลิส	US	Indiana	39.768	-86.158	888
+Gurugram	คุรุคราม	IN	Haryana	28.460	77.026	887
+Qiqihar	ฉีฉีฮาร์	CN	Heilongjiang	47.339	123.962	882
+Marseille	มาร์เซ	FR	Provence-Alpes-Côte d'Azur	43.297	5.381	877
+Marseille	มาร์แซย์	FR	Provence-Alpes-Côte d'Azur	43.297	5.381	877
+Teresina	เตเรซีนา	BR	Piauí	-5.089	-42.802	871
+Jalandhar	ชลันธระ	IN	Punjab	31.326	75.579	869
+Rotterdam	รอตเทอร์ดาม	NL	South Holland	51.922	4.479	868
+Lhasa	ลาซา	CN	Tibet	29.650	91.100	868
+Duque de Caxias	ดูกีจีกาเชียส	BR	Rio de Janeiro	-22.786	-43.312	866
+Samarinda	ซามารินดา	ID	East Kalimantan	-0.492	117.146	865
+Johor Bahru	ยะโฮร์บาห์รู	MY	Johor	1.466	103.758	858
+Tegucigalpa	เตกูซิกัลปา	HN	Francisco Morazán Department	14.082	-87.207	851
+Turin	ตูริน	IT	Piedmont	45.070	7.687	847
+Libreville	ลีเบรอวิล	GA	Estuaire	0.392	9.454	846
+Ulan Bator	อูลานบาตอร์	MN	Ulaanbaatar	47.908	106.883	845
+Weihai	เวยไห่	CN	Shandong	37.509	122.114	844
+Cochabamba	โกชาบัมบา	BO	Cochabamba	-17.382	-66.160	841
+Vientiane	เวียงจันทน์	LA	Vientiane Prefecture	17.967	102.600	841
+Vientiane	ວຽງຈນ	LA	Vientiane Prefecture	17.967	102.600	841
+Pietermaritzburg	ปีเตอร์มาริตซ์เบิร์ก	ZA	KwaZulu-Natal	-29.617	30.393	839
+Bouaké	บัวเก	CI	Vallée du Bandama District	7.694	-5.030	832
+San Francisco	ซานฟรานซิสโก	US	California	37.775	-122.419	828
+Valencia	บาเลนเซีย	ES	Valencia	39.474	-0.380	824
+João Pessoa	โจเอาเปสโซอา	BR	Paraíba	-7.115	-34.863	818
+Kraków	กรากุฟ	PL	Lesser Poland	50.061	19.937	817
+Dandong	ตานตง	CN	Liaoning	40.129	124.395	816
+Hermosillo	เอร์โมซีโย	MX	Sonora	29.089	-110.967	812
+Culiacán	กูเลียกัน	MX	Sinaloa	24.802	-107.394	808
+Oran	ออราน	DZ	Oran	35.699	-0.636	803
+Freetown	ฟรีทาวน์	SL	Western Area	8.487	-13.236	803
+San Pedro Sula	ซานเปโดรซูลา	HN	Cortés Department	15.506	-88.026	801
+Muscat	มัสกัต	OM	Muscat	23.584	58.408	797
+Hamamatsu	ฮะมะมะสึ	JP	Shizuoka	34.700	137.733	792
+Vinh	วิญ	VN	Nghệ An Province	18.673	105.692	790
+Zhaotong	เจาทง	CN	Yunnan	27.317	103.717	788
+Seattle	ซีแอตเทิล	US	Washington	47.606	-122.332	781
+Cúcuta	กูกูตา	CO	Norte de Santander Department	7.907	-72.505	777
+Homs	ฮอมส์	SY	Homs	34.724	36.726	775
+Bujumbura	บูจุมบูรา	BI	Bujumbura Mairie	-3.382	29.361	769
+Erzurum	เอร์ซูรุม	TR	Erzurum	39.909	41.277	768
+Dodoma	โดโดมา	TZ	Dodoma	-6.172	35.739	765
+Ipoh	อีโปห์	MY	Perak	4.584	101.083	760
+Benghazi	เบนกาซี	LY	Banghazi	32.115	20.069	757
+Uberlândia	อูเบร์ลังเดีย	BR	Minas Gerais	-18.919	-48.277	755
+Winnipeg	วินนิเพก	CA	Manitoba	49.884	-97.147	750
+Morelia	มอเรเลีย	MX	Michoacán	19.701	-101.184	743
+Riga	รีกา	LV	Riga	56.946	24.106	743
+Amsterdam	อัมสเตอร์ดัม	NL	North Holland	52.374	4.890	742
+Shah Alam	ชะฮ์อาลัม	MY	Selangor	3.085	101.533	741
+Denver	เดนเวอร์	US	Colorado	39.739	-104.985	729
+Aguascalientes	อากวัสกาเลียนเตส	MX	Aguascalientes	21.883	-102.284	722
+Namangan	นามางกาน	UZ	Namangan	40.998	71.673	713
+Sarajevo	ซาราเยโว	BA	Federation of B&H	43.849	18.356	697
+Balikpapan	บาลิก์ปาปัน	ID	East Kalimantan	-1.268	116.829	695
+Shizuoka	ชิซุโอะกะ	JP	Shizuoka	34.983	138.383	693
+Tunis	ตูนิส	TN	Tunis Governorate	36.819	10.166	693
+Nashville	แนชวิลล์	US	Tennessee	36.166	-86.784	689
+Ta’if	อัฏฏออิฟ	SA	Mecca Region	21.270	40.416	689
+Zaragoza	ซาราโกซา	ES	Aragon	41.656	-0.877	687
+Sevilla	เซบียา	ES	Andalusia	37.383	-5.973	687
+Pontianak	ปนตีอานัก	ID	West Kalimantan	-0.032	109.325	686
+Oklahoma City	โอคลาโฮมาซิตี	US	Oklahoma	35.468	-97.516	681
+El Paso	เอลแพโซ	US	Texas	31.759	-106.487	679
+Gorakhpur	โคราฆปุระ	IN	Uttar Pradesh	26.766	83.369	674
+Wrocław	วรอตสวัฟ	PL	Lower Silesia	51.103	17.030	673
+Guntur	คุนตูร์	IN	Andhra Pradesh	16.300	80.457	670
+Aracaju	อารากาจู	BR	Sergipe	-10.911	-37.072	665
+Athens	เอเธนส์	GR	Attica	37.984	23.728	664
+Zagreb	ซาเกร็บ	HR	Zagreb	45.814	15.978	664
+Vancouver	แวนคูเวอร์	CA	British Columbia	49.250	-123.119	662
+Helsinki	เฮลซิงกิ	FI	Uusimaa	60.170	24.935	659
+Acapulco de Juárez	อากาปุลโก	MX	Guerrero	16.849	-99.909	659
+Boston	บอสตัน	US	Massachusetts	42.358	-71.060	654
+Tlalnepantla	ตลัลนีแพนตลา	MX	México	19.540	-99.195	653
+Portland	พอร์ตแลนด์	US	Oregon	45.523	-122.676	653
+Frankfurt am Main	แฟรงค์เฟิร์ต	DE	Hesse	50.116	8.684	650
+Macau	เขตบริหารพิเศษมาเก๊า	MO		22.201	113.546	649
+Colombo	โคลัมโบ	LK	Western Province	6.935	79.849	648
+Detroit	ดีทรอยต์	US	Michigan	42.331	-83.046	646
+Honchō	ฟุนะบะชิ	JP	Chiba	35.701	139.986	645
+Las Vegas	ลาสเวกัส	US	Nevada	36.175	-115.137	642
+Łódź	วูช	PL	Łódź Voivodeship	51.771	19.474	640
+Cuenca	เกวงกา	EC	Azuay	-2.895	-78.996	637
+Likasi	ลิคาชิ	CD	Haut-Katanga	-10.983	26.738	636
+Comilla	คูมิลลา	BD	Chittagong	23.462	91.185	635
+Memphis	เมมฟิส	US	Tennessee	35.150	-90.049	633
+Piura	ปิวรา	PE	Piura	-5.182	-80.657	630
+Djibouti	จิบูตี	DJ	Djibouti	11.589	43.145	627
+Glasgow	กลาสโกว์	GB	Scotland	55.865	-4.258	626
+Louisville	ลุยส์วิลล์	US	Kentucky	38.254	-85.759	624
+Irkutsk	อีร์คุตสค์	RU	Irkutsk Oblast	52.296	104.291	624
+Düsseldorf	ดึสเซลดอร์ฟ	DE	North Rhine-Westphalia	51.223	6.779	619
+Cuiabá	กุยาบา	BR	Mato Grosso	-15.596	-56.097	618
+Stuttgart	ชตุทท์การ์ท	DE	Baden-Wurttemberg	48.782	9.177	613
+Yaroslavl	ยาโรสลาฟล์	RU	Yaroslavl Oblast	57.630	39.874	609
+Gothenburg	กอเทนเบิร์ก	SE	Västra Götaland	57.707	11.967	608
+Kawaguchi	คะวะงุชิ	JP	Saitama	35.805	139.711	607
+Jhang Sadr	จาง ซาดาร์	PK	Punjab	31.270	72.317	607
+Vladivostok	วลาดีวอสตอค	RU	Primorye	43.106	131.874	605
+Tuxtla	ตุซตลากูตีเอร์เรซ	MX	Chiapas	16.754	-93.116	604
+Kryvyy Rih	ครีวีริค	UA	Dnipropetrovsk	47.906	33.394	604
+Islamabad	อิสลามาบัด	PK	Islamabad	33.721	73.043	602
+Jamnagar	ชัมนคร	IN	Gujarat	22.473	70.067	601
+Pokhara	โปขรา	NP	Gandaki Pradesh	28.267	83.969	600
+Huambo	วัมบู	AO	Huambo	-12.776	15.739	595
+Rasht	แรชต์	IR	Gilan Province	37.276	49.589	595
+Mar del Plata	มาร์เดลปลาตา	AR	Buenos Aires	-38.000	-57.556	593
+Essen	เอสเซิน	DE	North Rhine-Westphalia	51.457	7.012	593
+Málaga	มาลากา	ES	Andalusia	36.720	-4.420	592
+Dortmund	ดอร์ทมุนด์	DE	North Rhine-Westphalia	51.515	7.466	588
+Baltimore	บอลทิมอร์	US	Maryland	39.290	-76.612	586
+Hachiōji	ฮะชิโอจิ	JP	Tokyo	35.656	139.324	579
+Nha Trang	ญาจาง	VN	Khanh Hoa	12.245	109.194	579
+Ümraniye	UEmraniye	TR	Istanbul	41.016	29.125	573
+Manchester	แมนเชสเตอร์	GB	England	53.481	-2.237	569
+Kota Bharu	โกตาบารู	MY	Kelantan	6.124	102.243	569
+Dresden	เดรสเดิน	DE	Saxony	51.051	13.738	565
+Orenburg	โอเรนบุร์ก	RU	Orenburg Oblast	51.767	55.099	565
+Albuquerque	แอลบูเคอร์คี	US	New Mexico	35.084	-106.651	565
+Asmara	แอสมารา	ER	Maekel	15.338	38.932	564
+Milwaukee	มิลวอกี	US	Wisconsin	43.039	-87.906	564
+Bloemfontein	บลูมฟอนเทน	ZA	Free State	-29.121	26.214	557
+Sheffield	เชฟฟีลด์	GB	England	53.383	-1.466	556
+Nanded	นันเดด	IN	Maharashtra	19.160	77.315	551
+Nanded	นันเทฑ	IN	Maharashtra	19.160	77.315	551
+Kozhikode	โคชิโคด	IN	Kerala	11.248	75.780	550
+Pristina	พริชตีนา	XK	Pristina	42.673	21.167	550
+Porto Velho	โปร์ตูเวลยู	BR	Rondônia	-8.762	-63.904	549
+San Miguel de Tucumán	ซานมีเกลเดตูกูมัน	AR	Tucuman	-26.816	-65.211	549
+Kuantan	กวนตัน	MY	Pahang	3.808	103.326	548
+Bremen	เบรเมิน	DE	Bremen	53.076	8.807	547
+Tucson	ทูซอน	US	Arizona	32.222	-110.926	543
+Vilnius	วิลนีอุส	LT	Vilnius	54.689	25.280	542
+Fresno	เฟรสโน	US	California	36.748	-119.772	542
+Juiz de Fora	ชวีซ์ดีฟอรา	BR	Minas Gerais	-21.764	-43.350	541
+Leeds	ลีดส์	GB	England	53.796	-1.548	536
+Poznań	พอซนาน	PL	Greater Poland	52.407	16.930	536
+Québec	ควิเบก	CA	Quebec	46.812	-71.215	532
+Himeji	ฮิเมะจิ	JP	Hyōgo	34.817	134.700	530
+Antwerp	แอนต์เวิร์ป	BE	Flanders	51.220	4.400	529
+San Salvador	ซันซัลวาดอร์	SV	San Salvador Department	13.689	-89.187	526
+Van	วาน	TR	Van	38.495	43.383	525
+Sacramento	แซคราเมนโต	US	California	38.582	-121.494	525
+Üsküdar	UEskuedar	TR	Istanbul	41.023	29.014	524
+Lyon	ลียง	FR	Auvergne-Rhône-Alpes	45.749	4.848	521
+Lisbon	ลิสบอน	PT	Lisbon	38.725	-9.150	518
+Ulhasnagar	อุลหัสสนาคา	IN	Maharashtra	19.217	73.150	517
+Nuremberg	นูเรมเบิร์ก	DE	Bavaria	49.454	11.078	516
+Nuremberg	เนือร์นแบร์ก	DE	Bavaria	49.454	11.078	516
+Ujjain	อุชเชน	IN	Madhya Pradesh	23.182	75.776	515
+Hannover	ฮันโนเวอร์	DE	Lower Saxony	52.371	9.733	515
+Edinburgh	เอดินบะระ	GB	Scotland	55.952	-3.196	515
+Macapá	มากาปา	BR	Amapá	0.039	-51.066	513
+Toulouse	ตูลูซ	FR	Occitanie	43.604	1.444	512
+Matsuyama	มะสึยะมะ	JP	Ehime	33.839	132.766	511
+Atlanta	แอตแลนตา	US	Georgia	33.749	-84.388	511
+Buda	บูดอ	HU	Budapest	47.500	19.033	510
+Lipetsk	ลีเปตสค์	RU	Lipetsk Oblast	52.588	39.552	510
+Kikwit	คิควิท	CD	Kwilu	-5.041	18.816	509
+Florianópolis	โฟลเรียนอโปลิส	BR	Santa Catarina	-27.597	-48.549	509
+Leipzig	ไลป์ซิก	DE	Saxony	51.340	12.371	505
+Leipzig	ไลพ์ซิก	DE	Saxony	51.340	12.371	505
+Duisburg	ดืสบูร์ก	DE	North Rhine-Westphalia	51.432	6.765	504
+Homyel'	กอเมล	BY	Homyel’ Voblasc’	52.434	30.975	501
+Mangaluru	มังคาลอร์	IN	Karnataka	12.917	74.856	499
+Matsudo	มะสึโดะ	JP	Chiba	35.780	139.901	499
+Liverpool	ลิเวอร์พูล	GB	England	53.411	-2.978	497
+Dera Ghazi Khan	เดรากาซีข่าน	PK	Punjab	30.046	70.640	494
+Port Sudan	พอร์ตซูดาน	SD	Red Sea	19.617	37.216	490
+Toluca	โตลูกา	MX	México	19.288	-99.653	489
+Gdańsk	กดัญสก์	PL	Pomerania	54.352	18.649	487
+Miami	ไมแอมี	US	Florida	25.774	-80.194	487
+Omaha	โอมาฮา	US	Nebraska	41.256	-95.940	486
+Kurashiki	คุระชิกิ	JP	Okayama	34.583	133.767	484
+Raleigh	ราลี	US	North Carolina	35.772	-78.639	482
+Bristol	บริสตอล	GB	England	51.455	-2.597	479
+Eldoret	เอลโดเรต	KE	Uasin Gishu County	0.520	35.270	476
+Kansas City	แคนซัสซิตี	US	Missouri	39.100	-94.579	475
+Skopje	UEskuep	MK	Grad Skopje	41.996	21.431	475
+Skopje	สโกเปีย	MK	Grad Skopje	41.996	21.431	475
+Long Beach	ลองบีช	US	California	33.767	-118.189	474
+Mesa	เมซา	US	Arizona	33.422	-111.823	472
+Fukuyama	ฟุกุยะมะ	JP	Hiroshima	34.483	133.367	469
+Mandaluyong City	มันดาลูยอง	PH	National Capital Region	14.583	121.041	466
+Rạch Giá	สักซ้า	VN	An Giang	10.012	105.081	460
+Manado	มานาโด	ID	North Sulawesi	1.482	124.849	459
+Mek'ele	เมเคเล	ET	Tigray	13.497	39.475	458
+Huancayo	อวงไกย์โอ	PE	Junin	-12.069	-75.210	456
+Virginia Beach	เวอร์จิเนียบีช	US	Virginia	36.853	-75.978	455
+Hsinchu	นครซินจู๋	TW	Taiwan	24.804	120.969	454
+Ensenada	เอนเซนาดา	MX	Baja California	31.871	-116.601	444
+Jundiaí	จันดี้ไอ	BR	São Paulo	-23.186	-46.884	443
+Fujisawa	ฟุจิซะวะ	JP	Kanagawa	35.349	139.477	440
+Bissau	บิสเซา	GW	Bissau	11.864	-15.598	440
+Sandakan	ซันดากัน	MY	Sabah	5.840	118.118	439
+Mawlamyine	เมาะลำเลิง	MM	Mon	16.491	97.628	439
+Kashiwa	คะชิวะ	JP	Chiba	35.862	139.977	433
+Tel Aviv	เทลอาวีฟ	IL	Tel Aviv	32.081	34.781	433
+Welkom	uerukomu	ZA	Free State	-27.977	26.735	432
+Machida	มะชิดะ	JP	Tokyo	35.540	139.451	431
+Ismailia	อิสเมอิลีอา	EG	Ismailia	30.604	32.272	429
+Cusco	กุสโก	PE	Cuzco Department	-13.532	-71.967	428
+Veracruz	เวรากรุซ	MX	Veracruz	19.181	-96.143	428
+East Jerusalem	เยรูซาเลมตะวันออก	PS	West Bank	31.783	35.234	428
+Kuala Terengganu	กัวลาตรังกานู	MY	Terengganu	5.330	103.141	426
+Toyota	โทะโยะตะ	JP	Aichi	35.083	137.150	426
+Bratislava	บราติสลาวา	SK	Bratislava Region	48.148	17.107	424
+Luxor	ลักซอร์	EG	Luxor	25.699	32.642	422
+Tver	ตเวียร์	RU	Tver Oblast	56.858	35.901	420
+Rio Branco	รีอูบรังกู	BR	Acre	-9.975	-67.810	419
+Christchurch	ไครสต์เชิร์ช	NZ	Canterbury	-43.533	172.633	419
+Takamatsu	ทะกะมะสึ	JP	Kagawa	34.333	134.050	419
+Santos	ซังตูส	BR	São Paulo	-23.961	-46.334	419
+Tirana	ติรานา	AL	Tirana	41.327	19.819	418
+San Juan	ซานฮวน	PR	San Juan	18.466	-66.106	418
+Alor Setar	อลอร์สตาร์	MY	Kedah	6.121	100.360	418
+Zürich	ซูริก	CH	Zurich	47.367	8.550	415
+Tampa	แทมปา	US	Florida	27.948	-82.458	415
+Magnitogorsk	มักนีโตกอสค์	RU	Chelyabinsk	53.398	59.007	413
+Minneapolis	มินนีแอโพลิส	US	Minnesota	44.980	-93.264	411
+Jayapura	จายาปุระ	ID	Papua	-2.534	140.718	411
+Yokosuka	โยะโกะซุกะ	JP	Kanagawa	35.284	139.667	409
+Panama City	ปานามาซิตี	PA	Panamá	8.994	-79.520	408
+Ivanovo	อีวาโนโว	RU	Ivanovo Oblast	57.000	40.973	406
+Cumaná	กูมานา	VE	Sucre	10.464	-64.179	406
+Brno	เบอร์โน	CZ	South Moravian	49.195	16.608	404
+Kuching	กูชิง	MY	Sarawak	1.550	110.333	403
+Antofagasta	อันโตฟากัสตา	CL	Antofagasta	-23.651	-70.398	401
+Wichita	วิชิทอ	US	Kansas	37.692	-97.338	396
+Samsun	ซัมซุน	TR	Samsun	41.280	36.336	394
+Tallinn	ทาลลินน์	EE	Harjumaa	59.437	24.754	394
+Lobito	โลบิโต	AO	Benguela	-12.364	13.536	393
+Samut Prakan	สมุทรปราการ	TH	Samut Prakan	13.598	100.597	389
+Arlington	อาร์ลิงตัน	US	Texas	32.736	-97.108	388
+Windhoek	วินด์ฮุก	NA	Khomas Region	-22.559	17.083	386
+Bochum	โบคุม	DE	North Rhine-Westphalia	51.482	7.216	386
+Suita	ซุอิตะ	JP	Osaka	34.761	135.516	386
+Okazaki	โอะกะซะกิ	JP	Aichi	34.950	137.167	385
+Wellington	Ueligitone	NZ	Wellington Region	-41.287	174.776	382
+Wellington	Uelingtun	NZ	Wellington Region	-41.287	174.776	382
+Wellington	uelingtʼoni	NZ	Wellington Region	-41.287	174.776	382
+Wellington	uerinton	NZ	Wellington Region	-41.287	174.776	382
+Wellington	เวลลิงตัน	NZ	Wellington Region	-41.287	174.776	382
+Ichinomiya	อิชิโนะมิยะ	JP	Aichi	35.300	136.800	380
+Iaşi	ยาช	RO	Iași County	47.167	27.600	379
+Iquitos	อีกีโตส	PE	Loreto	-3.748	-73.253	378
+Toyohashi	โทะโยะฮะชิ	JP	Aichi	34.767	137.383	377
+Utrecht	ยูเทรกต์	NL	Utrecht	52.091	5.122	376
+Yogyakarta	ยอกยาการ์ตา	ID	Yogyakarta	-7.801	110.365	376
+Bhawana	บาวานา	PK	Punjab	31.569	72.649	374
+Rustenburg	รุสเทนเบิร์ก	ZA	North West	-25.668	27.242	374
+Thủ Dầu Một	ถูเสิ่วหมต	VN	Ho Chi Minh City (HCMC)	10.980	106.652	373
+Takasaki	ทะกะซะกิ	JP	Gunma	36.333	139.017	373
+Seremban	สเรมบัน	MY	Negeri Sembilan	2.730	101.938	373
+Cardiff	คาร์ดิฟฟ์	GB	Wales	51.480	-3.180	372
+Bharatpur	บารัตปุระ	NP	Bagmati Province	27.680	84.436	369
+Leicester	เลสเตอร์	GB	England	52.639	-1.132	369
+Cascavel	งูหางกระดิ่ง	BR	Paraná	-24.956	-53.455	368
+Canberra	แคนเบอร์รา	AU	Australian Capital Territory	-35.283	149.128	368
+Florence	ฟลอเรนซ์	IT	Tuscany	43.779	11.246	367
+Cleveland	คลีฟแลนด์	US	Ohio	41.499	-81.695	365
+Olinda	โอลิงดา	BR	Pernambuco	-8.009	-34.855	365
+Hrodna	กรอดโน	BY	Grodnenskaya	53.676	23.829	364
+New Orleans	นิวออร์ลีนส์	US	Louisiana	29.955	-90.075	363
+Mingora	มินโกร่า	PK	Khyber Pakhtunkhwa	34.779	72.363	361
+Santarém	ซังตาเรย์	BR	Pará	-2.443	-54.708	361
+Wuppertal	วุพเพอร์ทัล	DE	North Rhine-Westphalia	51.256	7.148	361
+Maseru	มาเซรู	LS	Maseru District	-29.317	27.483	360
+Viciebsk	วีเต็บสค์	BY	Vitebsk	55.190	30.205	359
+Iwaki	อิวะกิ	JP	Fukushima	37.050	140.883	357
+Kyzylorda	คืยซิลออร์ดา	KZ	Kyzylorda	44.853	65.509	355
+Kawagoe	คะวะโงะเอะ	JP	Saitama	35.909	139.485	355
+Muzaffarpur	มูซาฟฟาเพอ	IN	Bihar	26.123	85.391	354
+Bandar Abbas	บันดาร์อับบาส	IR	Hormozgan	27.186	56.281	352
+Kendari	เก็นดารี	ID	Southeast Sulawesi	-3.978	122.515	351
+Honolulu	โฮโนลูลู	US	Hawaii	21.307	-157.858	351
+Alicante	อาลีกันเต	ES	Valencia	38.345	-0.481	349
+Belfast	เบลฟัสต์	GB	Northern Ireland	54.597	-5.925	348
+Bilbao	บิลบาโอ	ES	Basque Country	43.263	-2.925	347
+Brest	เบรสต์	BY	Brest	52.109	23.717	347
+Koshigaya	โคะชิงะยะ	JP	Saitama	35.890	139.789	345
+Coventry	คอเวนทรี	GB	England	52.407	-1.512	345
+Ōtsu	โอสึ	JP	Shiga	35.000	135.867	345
+Doha	โดฮา	QA	Baladiyat ad Dawhah	25.285	51.531	345
+Nakano	นะกะโนะ	JP	Tokyo	35.704	139.669	345
+Tokorozawa	โทะโกะโระซะวะ	JP	Saitama	35.799	139.469	344
+Nice	นิส	FR	Provence-Alpes-Côte d'Azur	43.703	7.266	343
+Celaya	เซลายา	MX	Guanajuato	20.522	-100.814	340
+Randburg	ราเดบูร์ก	ZA	Gauteng	-26.094	28.001	337
+Lublin	ลูบลิน	PL	Lublin	51.251	22.570	336
+San José	ซันโฮเซ	CR	San José	9.934	-84.085	335
+Orlando	ออร์แลนโด	US	Florida	28.538	-81.379	335
+Qazvin	กอซวีน	IR	Qazvin Province	36.269	50.004	334
+Asahikawa	อะซะฮิกะวะ	JP	Hokkaido	43.771	142.365	334
+Nukus	นูกุส	UZ	Karakalpakstan	42.459	59.606	332
+Ciudad Victoria	ซิวดัดวิกโตเรีย	MX	Tamaulipas	23.741	-99.144	332
+Blida	บลีดา	DZ	Blida	36.470	2.828	332
+Bonn	บอนน์	DE	North Rhine-Westphalia	50.734	7.095	331
+Smolensk	สโมเลนสค์	RU	Smolensk Oblast	54.778	32.051	330
+Plovdiv	พลอฟดิฟ	BG	Plovdiv	42.154	24.750	329
+Pavlodar	ปัฟโลดาร์	KZ	Pavlodar Region	52.276	76.969	329
+Chānda	จันทราปุระ	IN	Maharashtra	19.951	79.295	328
+Kōriyama	โคริยะมะ	JP	Fukushima	37.400	140.383	328
+Chongjin	ช็องจิน	KP	North Hamgyong	41.796	129.776	327
+Roodepoort	โรเดอโปร์ต	ZA	Gauteng	-26.163	27.872	326
+Pucallpa	ปูไกปา	PE	Ucayali	-8.379	-74.554	326
+Córdoba	กอร์โดบา	ES	Andalusia	37.892	-4.773	326
+Birkenhead	เบอร์เคนเฮด	GB	England	53.393	-3.015	325
+Alwar	แอลวอร์	IN	Rajasthan	27.562	76.625	323
+Taubaté	เตาบาเต	BR	São Paulo	-23.026	-45.555	322
+Osh	ออช	KG	Osh Region	40.528	72.799	322
+Zinder	ซินเดอร์	NE	Zinder Region	13.807	8.988	319
+Saransk	ซารันสค์	RU	Mordoviya Republic	54.185	45.172	319
+Varna	วาร์นา	BG	Varna	43.219	27.910	319
+Constanţa	คอนสตันซา	RO	Constanța County	44.181	28.634	318
+New Delhi	นิวเดลี	IN	Delhi	28.621	77.215	318
+Corpus Christi	คอร์ปัสคริสตี	US	Texas	27.801	-97.396	316
+Denizli	เดนิซลี	TR	Denizli	37.774	29.087	313
+Vologda	โวลอกดา	RU	Vologda Oblast	59.224	39.884	312
+Cincinnati	ซินซินแนติ	US	Ohio	39.127	-84.514	311
+Santa Ana	แซนตาแอนา	US	California	33.746	-117.868	310
+Kasugai	คะซุไง	JP	Aichi	35.248	136.972	309
+Mannheim	มันไฮม์	DE	Baden-Wurttemberg	49.489	8.467	308
+Damietta	ดาเมียตตา	EG	Damietta	31.416	31.813	306
+Yokkaichi	ยกไกชิ	JP	Mie	34.967	136.617	305
+Pittsburgh	พิตต์สเบิร์ก	US	Pennsylvania	40.441	-79.996	304
+Akashi	อะกะชิ	JP	Hyōgo	34.655	135.007	304
+Kurume	คุรุเมะ	JP	Fukuoka	33.317	130.517	304
+Graz	กราซ	AT	Styria	47.067	15.442	303
+Saint Paul	เซนต์พอล	US	Minnesota	44.944	-93.093	303
+Ciudad del Este	ซิวดัดเดลเอสเต	PY	Alto Paraná Department	-25.504	-54.651	302
+Augsburg	เอาก์สบูร์ก	DE	Bavaria	48.372	10.899	301
+Valladolid	บายาโดลิด	ES	Castille and León	41.655	-4.724	301
+Swansea	สวอนซี	GB	Wales	51.621	-3.943	300
+San Pablo	ซานปาโบล	PH	Calabarzon	14.068	121.326	300
+Newcastle upon Tyne	นิวคาสเซิลอะพอนไทน์	GB	England	54.973	-1.614	300
+Boma	โบมา	CD	Bas-Congo	-5.851	13.054	297
+Darbhanga	ทรภังคา	IN	Bihar	26.152	85.897	296
+Rufisque	รูฟิสคิว	SN	Dakar	14.715	-17.273	295
+Lincoln	ลิงคอล์น	US	Nebraska	40.800	-96.667	295
+Bergen	แบร์เกน	NO	Vestland	60.393	5.324	294
+Vigo	บีโก	ES	Galicia	42.233	-8.723	294
+Ponta Grossa	โปนตากรอสซา	BR	Paraná	-25.095	-50.162	292
+Limeira	ลีเมย์รา	BR	São Paulo	-22.565	-47.402	292
+Thanjavur	ธานจาวูร์	IN	Tamil Nadu	10.785	79.139	291
+Kariega	ออยเทนฮาเก	ZA	Eastern Cape	-33.756	25.401	291
+Resistencia	เรซิสเตนเซีย	AR	Chaco	-27.464	-58.987	291
+Morioka	โมะริโอะกะ	JP	Iwate	39.700	141.150	291
+Victoria	วิกตอเรีย	CA	British Columbia	48.436	-123.352	290
+Kaunas	เคานัส	LT	Kaunas	54.902	23.909	289
+Wiesbaden	วีสบาเดิน	DE	Hesse	50.086	8.244	289
+Ibaraki	อิบะระกิ	JP	Osaka	34.816	135.568	288
+Katowice	คะโตวิตซ	PL	Silesia	50.260	19.022	287
+Katowice	คาโตวีตเซ	PL	Silesia	50.260	19.022	287
+Cluj-Napoca	คลูช-นาโปกา	RO	Cluj County	46.767	23.600	287
+Tacna	ตักนา	PE	Tacna	-18.015	-70.254	286
+Greensboro	กรีนส์โบโร	US	North Carolina	36.073	-79.792	285
+Haifa	ไฮฟา	IL	Haifa	32.813	34.999	285
+Brighton	ไบรตัน	GB	England	50.828	-0.139	284
+Port Moresby	พอร์ตมอร์สบี	PG	National Capital	-9.477	147.151	284
+Ichihara	อิชิฮะระ	JP	Chiba	35.517	140.083	284
+Valparaíso	บัลปาราอีโซ	CL	Valparaiso	-33.036	-71.630	282
+Purnia	ปุรนา	IN	Bihar	25.779	87.474	282
+Newark	นวร์ก	US	New Jersey	40.736	-74.172	282
+Gebze	เกบเซ	TR	Kocaeli	40.803	29.431	281
+Sfax	สฟักซ์	TN	Sfax Governorate	34.741	10.760	281
+St. Louis	เซนต์หลุยส์	US	Missouri	38.627	-90.198	280
+Poltava	ปอลตาวา	UA	Poltava	49.589	34.554	280
+Poltava	ໂປຕາວາ	UA	Poltava	49.589	34.554	280
+Hakodate	ฮะโกะดะเตะ	JP	Hokkaido	41.776	140.737	276
+Yamoussoukro	ยามุสซุโกร	CI	Lacs District	6.821	-5.277	276
+Strasbourg	สทราซบูร์	FR	Grand Est	48.584	7.746	275
+Rourkela	รอร์เกละ	IN	Odisha	22.225	84.864	273
+Baguio	บาเกียว	PH	Cordillera	16.416	120.593	273
+Polokwane	โพโลเควน	ZA	Limpopo	-23.904	29.469	272
+Ljubljana	ลูบลิยานา	SI	Ljubljana	46.051	14.505	272
+Gijón	คีคอน	ES	Asturias	43.536	-5.662	272
+Santa Maria	ซานตามาเรีย	BR	Rio Grande do Sul	-29.684	-53.807	272
+Derby	ดาร์บี	GB	England	52.923	-1.477	270
+Petaẖ Tiqva	เปตะห์ติกวา	IL	Central District	32.089	34.887	270
+Dessie	เดซี่	ET	Amhara	11.133	39.633	270
+Gelsenkirchen	เกลเซนเคียร์เคิน	DE	North Rhine-Westphalia	51.505	7.097	270
+Southampton	เซาแทมป์ตัน	GB	England	50.904	-1.404	270
+Durg	ดูร์ค	IN	Chhattisgarh	21.191	81.276	269
+Banda Aceh	บันดาร์อาเจะห์	ID	Aceh	5.542	95.333	268
+Nagaoka	นะงะโอะกะ	JP	Niigata	37.450	138.850	267
+Governador Valadares	โกเวร์นาโดร์วาลาดาริส	BR	Minas Gerais	-18.851	-41.949	267
+Hà Tĩnh	ห่าติ๋ญ	VN	Hà Tĩnh Province	18.343	105.906	266
+Shimonoseki	ชิโมะโนะเซะกิ	JP	Yamaguchi	33.955	130.937	266
+Bordeaux	บอร์โด	FR	New Aquitaine	44.841	-0.580	265
+Bordeaux	ບອກໂດ	FR	New Aquitaine	44.841	-0.580	265
+Aachen	อาเคิน	DE	North Rhine-Westphalia	50.777	6.083	265
+Gent	เกนต์	BE	Flanders	51.050	3.717	265
+Dezful	เดซฟูล	IR	Khuzestan	32.381	48.406	265
+Porto-Novo	ปอร์โต-โนโว	BJ	Ouémé	6.496	2.604	264
+Riobamba	รีโอบัมบา	EC	Chimborazo Province	-1.665	-78.659	264
+Wolverhampton	วุลเวอร์แฮมป์ตัน	GB	England	52.585	-2.123	264
+Mönchengladbach	เมินเชนกลัดบัค	DE	North Rhine-Westphalia	51.185	6.442	262
+Karamay	คาราเมย์	CN	Xinjiang	45.585	84.887	261
+Chandler	แชนเดลอร์	US	Arizona	33.306	-111.841	261
+Tampere	ตัมเปเร	FI	Pirkanmaa	61.499	23.787	261
+Plymouth	พลิมัท	GB	England	50.372	-4.143	260
+Tacloban	ตักโลบัน	PH	Eastern Visayas	11.243	125.005	259
+Hiratsuka	ฮิระสึกะ	JP	Kanagawa	35.328	139.337	258
+Buffalo	บัฟฟาโล	US	New York	42.886	-78.878	258
+Durham	เดอแรม	US	North Carolina	35.994	-78.899	258
+Kitchener	คิตเชเนอร์	CA	Ontario	43.425	-80.511	257
+Milton Keynes	มิลตัน คีย์นส์	GB	England	52.042	-0.756	256
+Oaxaca	วาฮากา	MX	Oaxaca	17.060	-96.725	255
+Hobart	โฮบาร์ต	AU	Tasmania	-42.879	147.329	255
+Mueang Nonthaburi	เทศบาลนครนนทบุรี	TH	Nonthaburi	13.861	100.515	254
+Novo Hamburgo	โนวูอัมบูร์กู	BR	Rio Grande do Sul	-29.678	-51.131	254
+Bharatpur	บารัตปุระ	IN	Rajasthan	27.217	77.490	253
+Kiel	คีล	DE	Schleswig-Holstein	54.321	10.135	253
+Santiago del Estero	ซานเตียโกเดลเอสเตโร	AR	Santiago del Estero	-27.800	-64.263	252
+Begusarai	เบกูซาไร	IN	Bihar	25.419	86.134	252
+Jimma	กิมเมลวาลด์	ET	Oromiya	7.673	36.834	251
+A Coruña	อาโกรูญา	ES	Galicia	43.371	-8.396	250
+Montpellier	มงเปอลีเย	FR	Occitanie	43.611	3.876	248
+Częstochowa	เชนสโตโควา	PL	Silesia	50.796	19.124	248
+Chemnitz	เคมนิทซ์	DE	Saxony	50.836	12.929	247
+Gaborone	กาโบโรเน	BW	Gaborone	-24.655	25.909	246
+Al ‘Āshir min Ramaḑān	เนปยีดอ	EG	Sharqia	30.296	31.746	246
+Fuji	ฟุจิ	JP	Shizuoka	35.167	138.683	245
+Syktyvkar	ซึคตึฟคาร์	RU	Komi	61.664	50.816	245
+Bago	พะโค	MM	Bago Region	17.335	96.481	244
+Magdeburg	มักเดบูร์ก	DE	Saxony-Anhalt	52.131	11.632	244
+Sabzevar	ซับซีวาร์	IR	Razavi Khorasan	36.213	57.682	244
+Sasebo	ซะเซะโบะ	JP	Nagasaki	33.168	129.725	243
+Chigasaki	ชิงะซะกิ	JP	Kanagawa	35.336	139.404	243
+Tsukuba	สึกุบะ	JP	Ibaraki	36.083	140.117	242
+Matsumoto	มะสึโมะโตะ	JP	Nagano	36.233	137.967	241
+Osan	โอซัน	KR	Gyeonggi-do	37.152	127.071	239
+Lille	ลีล	FR	Hauts-de-France	50.634	3.055	239
+Temuco	เตมูโก	CL	Araucania	-38.736	-72.597	238
+Krefeld	เครเฟลด์	DE	North Rhine-Westphalia	51.336	6.554	238
+Oldham	โอลดัม	GB	England	53.541	-2.118	237
+Garland	การ์แลนด์	US	Texas	32.913	-96.639	237
+Podgorica	พอดกอรีตซา	ME	Podgorica	42.441	19.263	237
+Irving	เอ วิง	US	Texas	32.814	-96.949	237
+Eindhoven	ไอนด์โฮเวน	NL	North Brabant	51.441	5.478	236
+Georgetown	จอร์จทาวน์	GY	Demerara-Mahaica	6.804	-58.155	235
+Elche	เอลเช	ES	Valencia	38.262	-0.701	235
+Presidente Prudente	เปรซีเดงชีปรูเดงชี	BR	São Paulo	-22.126	-51.389	235
+Granada	กรานาดา	ES	Andalusia	37.188	-3.607	234
+Saga	ซะงะ	JP	Saga	33.233	130.300	233
+Magugpo Poblacion	ทากัม	PH	Davao Region	7.447	125.805	233
+Dzerzhinsk	ดเซียร์จินสค์	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Fremont	ฟรีมอนต์	US	California	37.548	-121.989	232
+Mariupol	มารีอูปัล	UA	Donetsk	47.095	37.541	230
+Kasukabe	คะซุกะเบะ	JP	Saitama	35.983	139.750	230
+Tripoli	ตริโปลี	LB	North Lebanon	34.434	35.844	229
+Netanya	นาตาเนีย	IL	Central District	32.333	34.859	228
+Nassau	แนสซอ	BS	New Providence	25.058	-77.343	228
+Rennes	แรน	FR	Brittany	48.111	-1.674	228
+Baton Rouge	แบตันรูช	US	Louisiana	30.443	-91.187	227
+Upper West Side	อัปเปอร์เวสต์ไซด์	US	New York	40.787	-73.975	227
+Radom	ราดอม	PL	Mazovia	51.403	21.147	227
+Takarazuka	ทะกะระซุกะ	JP	Hyōgo	34.799	135.357	226
+Blagoveshchensk	บลาโกเวชเชนสค์	RU	Amur Oblast	50.276	127.526	225
+Kremenchuk	แกรแมนชุก	UA	Poltava	49.063	33.405	225
+Sucre	ซูเกร	BO	Chuquisaca Department	-19.033	-65.263	225
+Ōta	โอตะ	JP	Gunma	36.300	139.367	224
+Puerto Vallarta	ปอร์ตู บาร์ยาตา	MX	Jalisco	20.617	-105.230	224
+Cork	คอร์ก	IE	Munster	51.898	-8.471	224
+Atsugi	อะสึงิ	JP	Kanagawa	35.443	139.369	224
+Paramaribo	ปารามารีโบ	SR	Paramaribo District	5.866	-55.167	224
+Concepción	กอนเซปซีออน	CL	Biobio	-36.827	-73.050	224
+Mainz	ไมนซ์	DE	Rheinland-Pfalz	49.982	8.280	223
+El Tigre	เอลตีเกร	VE	Anzoátegui	8.889	-64.253	222
+Tilburg	ทิลบืร์ก	NL	North Brabant	51.556	5.091	222
+Kanchipuram	กันจิปุรัม	IN	Tamil Nadu	12.835	79.700	222
+Banja Luka	บันยาลูกา	BA	Srpska	44.779	17.206	221
+Oviedo	โอเบียโด	ES	Asturias	43.360	-5.845	220
+Chon Buri	ชลบุรี	TH	Chon Buri	13.362	100.983	219
+Erfurt	แอร์ฟูร์ท	DE	Thuringia	50.977	11.035	219
+Eluru	ออลเลอรุม	IN	Andhra Pradesh	16.713	81.104	218
+Badalona	บาดาโลนา	ES	Catalonia	41.450	2.247	218
+Trondheim	ทรอนด์เฮม	NO	Trøndelag	63.430	10.395	217
+Oulu	โอวลุ	FI	North Ostrobothnia	65.012	25.468	216
+Salt Lake City	ซอลต์เลกซิตี	US	Utah	40.761	-111.891	216
+Novi Sad	นอวีซาด	RS	Vojvodina	45.252	19.837	215
+Passo Fundo	ปาสซูฟูนดู	BR	Rio Grande do Sul	-28.263	-52.407	215
+Kure	คุเระ	JP	Hiroshima	34.232	132.567	215
+Linz	ลินซ์	AT	Upper Austria	48.306	14.286	214
+Des Moines	ดิมอยน์	US	Iowa	41.601	-93.609	214
+Gojra	กอจรา	PK	Punjab	31.149	72.683	214
+El Jadida	แอลฌาดีดา	MA	Casablanca-Settat	33.257	-8.509	213
+Rancagua	รังกากวา	CL	O'Higgins Region	-34.169	-70.741	213
+Bukit Mertajam	บูกิต เมอร์ตาจาม	MY	Penang	5.363	100.467	212
+Lübeck	ลือเบค	DE	Schleswig-Holstein	53.869	10.687	212
+Isesaki	อิเซะซะกิ	JP	Gunma	36.317	139.200	212
+Santa Cruz de Tenerife	ซานตากรุซเดเตเนรีเฟ	ES	Canary Islands	28.468	-16.255	211
+Panabo	ปานาโบ	PH	Davao Region	7.308	125.684	211
+Lijiang	ลี่เจียง	CN	Yunnan	26.869	100.221	211
+Pskov	ปัสคอฟ	RU	Pskov Oblast	57.819	28.332	211
+Kostanay	กุสตาไน	KZ	Kostanay	53.214	63.625	210
+Rochester	รอเชสเตอร์	US	New York	43.155	-77.616	210
+Pamplona	ปัมโปลนา	ES	Navarre	42.817	-1.643	208
+Portsmouth	พอร์ตสมัท	GB	England	50.799	-1.091	208
+Oxnard	ออกซ์นาร์ด	US	California	34.197	-119.177	207
+Turku	ตุรกุ	FI	Southwest Finland	60.451	22.269	207
+Yunjinghong	เชียงรุ้ง	CN	Yunnan	22.015	100.798	206
+Trieste	ตรีเอสเต	IT	Friuli Venezia Giulia	45.650	13.777	204
+Moreno Valley	โมเรโน วัลเลย์	US	California	33.938	-117.231	204
+Matsue	มะสึเอะ	JP	Shimane	35.483	133.050	204
+Cabo San Lucas	กาโบซันลูกัส	MX	Baja California Sur	22.891	-109.912	203
+Fayetteville	เฟย์เอตต์วิลล์	US	North Carolina	35.053	-78.878	202
+Huntington Beach	ฮันติงตันบีช	US	California	33.660	-117.999	202
+Tallahassee	แทลลาแฮสซี	US	Florida	30.438	-84.281	202
+Swindon	สวินดัน	GB	England	51.558	-1.781	202
+Cajamarca	กาฮามาร์กา	PE	Cajamarca Department	-7.164	-78.500	201
+Nicosia	นิโคเซีย	CY	Nicosia	35.173	33.354	200
+Nagareyama	นะงะเระยะมะ	JP	Chiba	35.856	139.903	200
+Charleroi	ชาร์เลอรัว	BE	Wallonia	50.411	4.444	200
+Yachiyo	ยะชิโยะ	JP	Chiba	35.735	140.124	199
+Dudley	ดัดลีย์	GB	England	52.500	-2.083	199
+Bulandshahr	พุลันทศาห์ร	IN	Uttar Pradesh	28.404	77.858	199
+Aberdeen	แอเบอร์ดีน	GB	Scotland	57.144	-2.098	199
+Rzeszów	เชชูฟ	PL	Subcarpathia	50.041	21.999	198
+Rostock	รอสทอค	DE	Mecklenburg-Vorpommern	54.089	12.140	198
+Itami	อิตะมิ	JP	Hyōgo	34.784	135.401	198
+Kassel	คัสเซิล	DE	Hesse	51.317	9.500	197
+Toruń	ทอรูน	PL	Kujawsko-Pomorskie	53.014	18.598	197
+Reims	แร็งส์	FR	Grand Est	49.265	4.029	197
+Vancouver	แวนคูเวอร์	US	Washington	45.639	-122.661	196
+Phra Pradaeng	พระประแดง	TH	Samut Prakan	13.659	100.534	196
+Phra Pradaeng	อำเภอพระประแดง	TH	Samut Prakan	13.659	100.534	196
+Moundou	มูนดู	TD	Logone Occidental	8.574	16.077	196
+Durrës	ดูร์เรส	AL	Durrës County	41.324	19.455	196
+La Plata	ลาปลาตา	AR	Buenos Aires	-34.921	-57.954	195
+Montgomery	มอนต์กอเมอรี	US	Alabama	32.367	-86.300	195
+Liège	ลีแยฌ	BE	Wallonia	50.634	5.567	195
+Kumagaya	คุมะงะยะ	JP	Saitama	36.135	139.390	195
+Alcalá de Henares	อัลกาลาเดเอนาเรส	ES	Madrid	40.482	-3.360	194
+Bang Khae	บางแค	TH	Bangkok	13.693	100.408	193
+Bago City	บาโก	PH	Western Visayas	10.533	122.833	193
+Uji	อุจิ	JP	Kyoto	34.890	135.803	193
+Zabrze	ซาบเช	PL	Silesia	50.325	18.786	192
+Hat Yai	หาดใหญ่	TH	Songkhla	7.008	100.477	192
+Hat Yai	เทศบาลนครหาดใหญ่	TH	Songkhla	7.008	100.477	192
+Peoria	พีโอเรีย	US	Arizona	33.581	-112.237	191
+Ashaiman	เซียแมน	GH	Greater Accra	5.700	-0.035	191
+Providence	พรอวิเดนซ์	US	Rhode Island	41.824	-71.413	191
+Hino	ฮิโนะ	JP	Tokyo	35.673	139.400	190
+Pak Kret	ปากเกร็ด	TH	Nonthaburi	13.912	100.498	190
+Kofu	โคฟุ	JP	Yamanashi	35.667	138.567	190
+Numazu	นุมะซุ	JP	Shizuoka	35.100	138.867	189
+Jōetsu	โจเอะสึ	JP	Niigata	37.148	138.236	189
+Odawara	โอะดะวะระ	JP	Kanagawa	35.256	139.160	189
+Anjō	อันโจ	JP	Aichi	34.958	137.081	189
+Tottori-shi	ทตโตะริ	JP	Tottori	35.500	134.233	188
+Sai Mai	สายไหม	TH	Bangkok	13.921	100.646	188
+Pilsen	เปิลเซน	CZ	Plzeň Region	49.747	13.378	188
+Getafe	เคตาเฟ	ES	Madrid	40.306	-3.733	188
+Cienfuegos	เซียนฟวยโกส	CU	Cienfuegos Province	22.147	-80.448	187
+Beersheba	เบียร์ชีบา	IL	Southern District	31.252	34.791	187
+El Oued	Uedas	DZ	El Oued	33.356	6.863	187
+Raebareli	ไรบาเรลี	IN	Uttar Pradesh	26.231	81.233	186
+Le Havre	เลออาฟวร์	FR	Normandy	49.493	0.108	186
+Toyokawa	โทะโยะกะวะ	JP	Aichi	34.817	137.400	185
+Breda	เบรดา	NL	North Brabant	51.587	4.776	184
+Fort Lauderdale	ฟอร์ตลอเดอร์เดล	US	Florida	26.122	-80.143	183
+Saarbrücken	ซาร์บรึคเคิน	DE	Saarland	49.233	7.010	183
+Monywa	โมนยวา	MM	Sagaing Region	22.109	95.136	182
+Petropavlovsk-Kamchatsky	ปิตราปัฟลัฟสค์-คัมชัตสกี	RU	Kamchatka	53.064	158.628	181
+Odense	โอเดนเซ	DK	South Denmark	55.396	10.388	181
+Sacaba	ซาคาบ้า	BO	Cochabamba	-17.398	-66.038	181
+Chandannagar	จันทนนคร	IN	West Bengal	22.862	88.368	181
+Berazategui	เบรัสเตกี	AR	Buenos Aires	-34.765	-58.213	181
+Edirne	เอดีร์เน	TR	Edirne	41.677	26.556	180
+Kyaukpyu	เจาะพยู	MM	Rakhine	19.428	93.551	180
+Si Racha	ศรีราชา	TH	Chon Buri	13.173	100.932	179
+Ipswich	อิปสวิช	GB	England	52.059	1.155	179
+Toliara	โตลีอารา	MG	Atsimo-Andrefana	-23.350	43.667	179
+Basel	บาเซิล	CH	Basel-City	47.558	7.573	178
+Meiktila	เมะทีลา	MM	Mandalay Region	20.878	95.858	177
+Nijmegen	เนเมเกน	NL	Gelderland	51.843	5.853	177
+Uppsala	อุปซอลา	SE	Uppsala	59.859	17.639	177
+Bragança Paulista	บรากังซาเปาลิสตา	BR	São Paulo	-22.953	-46.544	177
+Nador	นาดอร์	MA	Oriental	35.168	-2.934	177
+Burgos	บูร์โกส	ES	Castille and León	42.341	-3.702	176
+Saint-Étienne	แซ็งเตเตียน	FR	Auvergne-Rhône-Alpes	45.434	4.390	176
+Salem	เซเลม	US	Oregon	44.943	-123.035	176
+Tomakomai	โทะมะโกะไม	JP	Hokkaido	42.637	141.603	175
+Hitachi	ฮิตะชิ	JP	Ibaraki	36.600	140.650	175
+Sakura	ซะกุระ	JP	Chiba	35.717	140.233	174
+Ube	อุเบะ	JP	Yamaguchi	33.943	131.251	174
+Tlemcen	ตเลมเซน	DZ	Tlemcen	34.878	-1.315	174
+Myeik	มะริด	MM	Tanintharyi Region	12.440	98.600	173
+Kamakura	คะมะกุระ	JP	Kanagawa	35.311	139.547	173
+Izumo	อิซุโมะ	JP	Shimane	35.367	132.767	173
+Quillacollo	คิวลาโคลโล	BO	Cochabamba	-17.392	-66.278	172
+Klaipėda	ไคลเพดา	LT	Klaipėda County	55.707	21.139	172
+Sioux Falls	ซูฟอลส์	US	South Dakota	43.544	-96.728	172
+Urayasu	อุระยะซุ	JP	Chiba	35.659	139.901	171
+Watthana	วัฒนา	TH	Bangkok	13.730	100.585	171
+Ouargla	วาร์กลา	DZ	Ouargla	31.949	5.325	170
+Chetumal	เชตูมัล	MX	Quintana Roo	18.520	-88.304	169
+Hirosaki	ฮิโระซะกิ	JP	Aomori	40.593	140.472	169
+Toulon	ตูลง	FR	Provence-Alpes-Côte d'Azur	43.124	5.928	169
+Angers	อ็องเฌ	FR	Pays de la Loire	47.472	-0.552	168
+Hasilpur	ฮาสิพอร์ ทัชซิล	PK	Punjab	29.692	72.546	168
+Kushiro	คุชิโระ	JP	Hokkaido	42.975	144.375	168
+Hollywood	ฮอลลีวูด	US	California	34.098	-118.327	168
+Mary	มารี	TM	Mary	37.594	61.830	167
+Linköping	ลินเชอปิง	SE	Östergötland	58.411	15.622	167
+Iwata	อิวะตะ	JP	Shizuoka	34.700	137.850	167
+Obihiro	โอะบิฮิโระ	JP	Hokkaido	42.917	143.204	167
+Calama	กาลามา	CL	Antofagasta	-22.457	-68.924	166
+Bang Khun Thian	บางขุนเทียน	TH	Bangkok	13.663	100.434	165
+Udupi	อุฑุปิ	IN	Karnataka	13.335	74.746	165
+Zenica	เซนีตซา	BA	Federation of B&H	44.202	17.904	164
+Solingen	โซลิงเงิน	DE	North Rhine-Westphalia	51.173	7.085	164
+Corona	โคโรน่า	US	California	33.875	-117.566	164
+Hadano	ฮะดะโนะ	JP	Kanagawa	35.371	139.224	164
+Piraeus	ไพรีอัส	GR	Attica	37.942	23.646	164
+Bournemouth	โบร์นมัท	GB	England	50.720	-1.879	164
+Sidon	ไซดอน	LB	South Governorate	33.558	35.371	164
+Lat Krabang	ลาดกระบัง	TH	Bangkok	13.722	100.785	163
+Leverkusen	เลเฟอร์คูเซิน	DE	North Rhine-Westphalia	51.030	6.984	163
+Pouso Alegre	โปซูอาเลกรี	BR	Minas Gerais	-22.230	-45.936	162
+Oxford	อ๊อกซฟอร์ด	GB	England	51.752	-1.256	162
+Newport	นิวพอร์ต	GB	Wales	51.588	-2.998	162
+Coquimbo	โกกิมโบ	CL	Coquimbo Region	-29.953	-71.339	161
+Miyakonojō	มิยะโกะโนะโจ	JP	Miyazaki	31.733	131.067	161
+Chatuchak	จตุจักร	TH	Bangkok	13.829	100.559	161
+Anderlecht	อันเดอร์เลคต์	BE	Brussels Capital	50.836	4.315	161
+Mytishchi	มืยทิชชี	RU	Moscow Oblast	55.911	37.730	161
+Hebron	ฮีบรอน	PS	West Bank	31.529	35.094	160
+Koudougou	คูดูกู	BF	Centre-Ouest	12.252	-2.367	160
+Taunggyi	ตองยี	MM	Shan State	20.789	97.038	160
+Dijon	ดีฌง	FR	Bourgogne-Franche-Comté	47.313	5.014	160
+George Town	จอร์จทาวน์	MY	Penang	5.411	100.335	158
+Hayward	เฮย์เวิร์ด	US	California	37.669	-122.081	158
+Chom Thong	จอมทอง	TH	Bangkok	13.677	100.484	158
+Salzburg	ซาลซ์บูร์ก	AT	Salzburg	47.799	13.044	158
+Ueda		JP	Nagano	36.403	138.282	157
+Ueda	Ueda-chhi	JP	Nagano	36.403	138.282	157
+Ueda	Uehda	JP	Nagano	36.403	138.282	157
+Ueda	ueda si	JP	Nagano	36.403	138.282	157
+Nong Chok	หนองจอก	TH	Bangkok	13.856	100.862	157
+Tiraspol	ตีรัสปอล	MD	Transnistria	46.843	29.628	157
+Lampang	ลำปาง	TH	Lampang	18.292	99.493	156
+Lampang	เทศบาลนครลำปาง	TH	Lampang	18.292	99.493	156
+York	ยอร์ก	GB	England	53.958	-1.083	156
+Örebro	เออเรบรู	SE	Örebro	59.274	15.207	156
+Malabo	มาลาโบ	GQ	Bioko Norte	3.756	8.782	156
+Tema	เทมะ	GH	Greater Accra	5.670	-0.017	156
+Port Louis	พอร์ตหลุยส์	MU	Port Louis	-20.162	57.499	155
+Brăila	Uebereyl	RO	Brăila County	45.272	27.974	155
+Bumba	บัมแบร์ก	CD	Mongala	2.188	22.468	155
+Noda	โนะดะ	JP	Chiba	35.949	139.868	154
+Limassol	ลีมาซอล	CY	Limassol	34.684	33.038	154
+Enschede	เอนสเกเด	NL	Overijssel	52.218	6.896	154
+Andong	อันดง	KR	Gyeongsangbuk-do	36.568	128.730	153
+Pomona	โปโมนา	US	California	34.055	-117.752	153
+Cairns	แคนส์	AU	Queensland	-16.924	145.766	153
+Logroño	โลโกรโญ	ES	La Rioja	42.466	-2.451	151
+Escondido	เอสคอนดิโด้	US	California	33.119	-117.086	151
+Erzincan	เอร์ซินจาน	TR	Erzincan	39.739	39.490	151
+Anantnag	อนันตนาค	IN	Jammu and Kashmir	33.731	75.154	151
+Talcahuano	ตัลกาอัวโน	CL	Biobio	-36.725	-73.117	150
+Jaranwala	จารันวาลา	PK	Punjab	31.333	73.419	150
+Nong Khaem	หนองแขม	TH	Bangkok	13.706	100.349	150
+Musashino	มุซะชิโนะ	JP	Tokyo	35.706	139.559	150
+Dili	ดิลี	TL	Dili Municipality	-8.559	125.574	150
+Dili	ດິລີ	TL	Dili Municipality	-8.559	125.574	150
+Playa del Carmen	ปลายาเดลการ์เมน	MX	Quintana Roo	20.627	-87.080	150
+Cagliari	กาลยารี	IT	Sardinia	39.231	9.119	149
+Komaki	โคะมะกิ	JP	Aichi	35.283	136.917	149
+Bhuj	ภุช	IN	Gujarat	23.254	69.669	149
+Jyväskylä	ยูแวสกูแล	FI	Central Finland	62.241	25.721	149
+Tama	ทะมะ	JP	Tokyo	35.644	139.468	148
+Nîmes	นีม	FR	Occitanie	43.837	4.358	148
+Dundee	ดันดี	GB	Scotland	56.469	-2.975	148
+Ciudad Delicias	เดลิเชียส	MX	Chihuahua	28.190	-105.470	148
+Clermont-Ferrand	แกลร์มง-แฟร็อง	FR	Auvergne-Rhône-Alpes	45.780	3.087	148
+Bang Kapi	บางกะปี	TH	Bangkok	13.765	100.647	148
+Paterson	แพเทอร์สัน	US	New Jersey	40.917	-74.172	148
+Kragujevac	ครากูเยวัตส์	RS	Central Serbia	44.017	20.917	147
+Manama	มานามา	BH	Manama	26.228	50.586	147
+Debre Birhan	เดบริ บาฮาน	ET	Amhara	9.680	39.533	147
+Blackburn	แบล็กเบิร์น	GB	England	53.750	-2.483	147
+Ruda Śląska	รูดาซลอนสกา	PL	Silesia	50.258	18.856	146
+Bueng Kum	บึงกุ่ม	TH	Bangkok	13.785	100.670	146
+Bueng Kum	บ้านกุ่ม	TH	Bangkok	13.785	100.670	146
+Bueng Kum	บ้านบึงกุ่ม	TH	Bangkok	13.785	100.670	146
+Cambridge	เคมบริดจ์	GB	England	52.200	0.117	146
+Blackpool	แบล็กพูล	GB	England	53.817	-3.050	145
+Urganch	UErgenc	UZ	Xorazm Region	41.552	60.631	145
+Huelva	Uehl'va	ES	Andalusia	37.266	-6.940	144
+Huelva	ueruba	ES	Andalusia	37.266	-6.940	144
+Çanakkale	ชานักกาเล	TR	Canakkale	40.156	26.413	144
+Torrance	ทอรแรนซ	US	California	33.836	-118.341	144
+Norwich	นอริช	GB	England	52.628	1.298	143
+Moriguchi	โมะริงุจิ	JP	Osaka	34.733	135.567	143
+Amiens	อาเมียง	FR	Hauts-de-France	49.900	2.300	143
+Aalborg	ออลบอร์	DK	North Denmark	57.048	9.919	143
+Teófilo Otoni	เตออฟีลูโอโตนี	BR	Minas Gerais	-17.858	-41.505	143
+Okinawa	โอะกินะวะ	JP	Okinawa	26.336	127.801	143
+Middlesbrough	มิดเดิลส์เบรอ	GB	England	54.576	-1.235	143
+Shahrisabz	ชาฮ์รือซัปส์	UZ	Qashqadaryo	39.058	66.834	143
+Pasadena	แพซาดีนา	US	California	34.148	-118.145	142
+Paderborn	ปาเดอร์บอร์น	DE	North Rhine-Westphalia	51.719	8.754	142
+Myingyan	มยี่นชาน	MM	Mandalay Region	21.460	95.388	142
+Bolton	โบลตัน	GB	England	53.583	-2.433	141
+Potosí	โปโตซี	BO	Potosí Department	-19.584	-65.753	141
+Asaka	อะซะกะ	JP	Saitama	35.805	139.602	141
+Ishinomaki	อิชิโนะมะกิ	JP	Miyagi	38.417	141.300	140
+Kabin Buri	กบินทร์บุรี	TH	Prachin Buri	13.951	101.717	140
+Darwin	ดาร์วิน	AU	Northern Territory	-12.461	130.842	140
+Siem Reap	เสียมราฐ	KH	Siem Reap	13.362	103.861	139
+Lausanne	โลซาน	CH	Vaud	46.516	6.633	139
+Stockport	สต็อกพอร์ต	GB	England	53.410	-2.158	139
+Sekondi-Takoradi	เซกันดี-ตาโกราดี	GH	Western	4.927	-1.758	139
+Srikakulam	ศรีขคุลาม	IN	Andhra Pradesh	18.299	83.898	138
+Praia	ไปรอา	CV	Praia	14.932	-23.513	138
+Negombo	เนกอมโบ	LK	Western Province	7.208	79.836	137
+Odintsovo	โอดินต์โซโว	RU	Moscow Oblast	55.670	37.277	137
+St. Catharines	เซนต์แคเทอรีนส์	CA	Ontario	43.171	-79.243	137
+Dawei	ทวาย	MM	Tanintharyi Region	14.082	98.192	137
+Apeldoorn	อาเพลโดร์น	NL	Gelderland	52.210	5.969	137
+Ebina	เอะบินะ	JP	Kanagawa	35.381	139.397	137
+Larache	ลารัช	MA	Tanger-Tetouan-Al Hoceima	35.193	-6.156	137
+West Valley City	Uehst-Valli-Siti	US	Utah	40.692	-112.001	136
+West Valley City	Uest Vali Siti	US	Utah	40.692	-112.001	136
+West Valley City	uesutobareshiti	US	Utah	40.692	-112.001	136
+Kisarazu	คิซะระซุ	JP	Chiba	35.383	139.933	136
+Pyay	แปร	MM	Bago Region	18.820	95.216	135
+Hinthada	ฮีนตาดะ	MM	Ayeyarwady	17.649	95.457	135
+Sibiu	ซีบีอู	RO	Sibiu County	45.800	24.150	134
+San Nicolás de los Arroyos	ซานนีโกลาสเดโลสอาร์โรโยส	AR	Buenos Aires	-33.334	-60.211	134
+Warren	วอร์เรน	US	Michigan	42.490	-83.013	134
+Würzburg	เวือร์ซบูร์ก	DE	Bavaria	49.794	9.951	134
+Ōme	โอเมะ	JP	Tokyo	35.784	139.243	134
+Milagro	มิลาโกร	EC	Guayas	-2.134	-79.593	134
+Thandwe	ตาน-ดแว	MM	Rakhine	18.465	94.366	133
+Valdivia	บัลดีเบีย	CL	Los Ríos Region	-39.814	-73.246	133
+High Wycombe	ไฮวิคัมบ์	GB	England	51.629	-0.749	133
+Gao	กาโอ	ML	Gao	16.272	-0.045	133
+Narita	นะริตะ	JP	Chiba	35.783	140.317	133
+Schaerbeek	สการ์เบก	BE	Brussels Capital	50.869	4.377	133
+Fujinomiya	ฟุจิโนะมิยะ	JP	Shizuoka	35.217	138.617	133
+Innsbruck	อินส์บรุค	AT	Tyrol	47.263	11.395	132
+Gloucester	กลอสเตอร์	GB	England	51.866	-2.243	132
+Waco	Uehjko	US	Texas	31.549	-97.147	132
+Waco	Uejkou	US	Texas	31.549	-97.147	132
+Waco	ueko	US	Texas	31.549	-97.147	132
+Zama	ซะมะ	JP	Kanagawa	35.488	139.391	132
+Kombolcha	คมบอลซา	ET	Amhara	11.082	39.743	132
+Surat Thani	สุราษฎร์ธานี	TH	Surat Thani	9.140	99.333	132
+Surat Thani	เทศบาลนครสุราษฎร์ธานี	TH	Surat Thani	9.140	99.333	132
+Isidro Casanova	อิสิโดร กาซาโนวา	AR	Buenos Aires	-34.700	-58.587	132
+Kadoma	คะโดะมะ	JP	Osaka	34.738	135.574	132
+Lashio	ล่าเสี้ยว	MM	Shan State	22.936	97.750	131
+Exeter	เอกเซเตอร์	GB	England	50.724	-3.528	131
+Exeter	เอ็กซิเตอร์	GB	England	50.724	-3.528	131
+Lào Cai	หล่าวกาย	VN	Lao Cai	22.486	103.971	131
+Udon Thani	อุดรธานี	TH	Udon Thani	17.416	102.786	131
+Udon Thani	เทศบาลนครอุดรธานี	TH	Udon Thani	17.416	102.786	131
+New Haven	นิวเฮเวน	US	Connecticut	41.308	-72.928	130
+Colchester	โคลเชสเตอร์	GB	England	51.889	0.904	130
+Umeå	อูเมโอ	SE	Västerbotten	63.828	20.260	130
+Din Daeng	ดินแดง	TH	Bangkok	13.790	100.570	130
+Masaya	มาซายา	NI	Masaya Department	11.973	-86.096	130
+Nankana Sahib	นานคานา ซาฮิบ	PK	Punjab	31.450	73.707	130
+Tychy	ทิคี	PL	Silesia	50.137	18.966	130
+Zwolle	ซโวลเลอ	NL	Overijssel	52.513	6.094	130
+Győr	เจอร์	HU	Győr-Moson-Sopron	47.683	17.635	129
+Kokubunji	โคะกุบุนจิ	JP	Tokyo	35.702	139.476	129
+Quibdó	กิบโด	CO	Chocó	5.692	-76.658	129
+Stamford	สแตมเฟิร์ด	US	Connecticut	41.053	-73.539	129
+Puno	ปูโน	PE	Puno	-15.840	-70.022	129
+Besançon	เบอซ็องซง	FR	Bourgogne-Franche-Comté	47.249	6.018	128
+Koidu	คอยดุทาว เซฟาดู	SL	Eastern Province	8.644	-10.971	128
+Västerås	เวสเตโรส	SE	Västmanland	59.616	16.553	128
+Opole	ออปอเล	PL	Opole Voivodeship	50.671	17.926	128
+Elbląg	เอลบลองก์	PL	Warmia-Masuria	54.152	19.409	128
+Wałbrzych	วาลบ์จิก	PL	Lower Silesia	50.771	16.284	127
+Chiang Mai	เชียงใหม่	TH	Chiang Mai	18.790	98.985	127
+Chiang Mai	แม่ริม เชียงใหม่	TH	Chiang Mai	18.790	98.985	127
+Bayawan	บายาวัน	PH	Central Visayas	9.365	122.804	127
+Maxixe	มาซีเซ่	MZ	Inhambane Province	-23.860	35.347	126
+Nakhon Ratchasima	นครราชสีมา	TH	Nakhon Ratchasima	14.971	102.102	126
+Nakhon Ratchasima	เทศบาลนครนครราชสีมา	TH	Nakhon Ratchasima	14.971	102.102	126
+Hua Hin	หัวหิน-ปราณบุรี	TH	Prachuap Khiri Khan	12.571	99.959	126
+Hua Hin	อำเภอหัวหิน	TH	Prachuap Khiri Khan	12.571	99.959	126
+Puerto Ayacucho	ปวยร์โตไออากูโช	VE	Amazonas	5.660	-67.583	126
+Savannakhet	แขวงสะหวันนะเขต	LA	Savannakhet Province	16.570	104.762	126
+Kuopio	โกเปียว	FI	North Savo	62.892	27.677	125
+Bang Sue	บางซื่อ	TH	Bangkok	13.811	100.531	125
+Los Ángeles	โลสอังเฮเลส	CL	Biobio	-37.470	-72.354	125
+Uruma	อุรุมะ	JP	Okinawa	26.376	127.859	125
+Ban Samae Dam	บ้านแสมดำ	TH	Bangkok	13.590	100.387	125
+Willemstad	วิลเลมสตัด	CW		12.122	-68.886	125
+Leeuwarden	เลวาร์เดิน	NL	Friesland	53.203	5.810	124
+Metz	แม็ส	FR	Grand Est	49.119	6.173	124
+Ubon Ratchathani	อุบลราชธานี	TH	Ubon Ratchathani	15.238	104.849	123
+Ubon Ratchathani	เทศบาลนครอุบลราชธานี	TH	Ubon Ratchathani	15.238	104.849	123
+Maastricht	มาสทริชท์	NL	Limburg	50.848	5.689	122
+Tekirdağ	เตกีร์ดาก	TR	Tekirdağ	40.978	27.511	122
+Victorville	วิกเตอร์วิลล์	US	California	34.536	-117.291	122
+Lat Phrao	ลาดพร้าว	TH	Bangkok	13.803	100.607	122
+Göttingen	เกิททิงเงิน	DE	Lower Saxony	51.534	9.932	122
+Phasi Charoen	ภาษีเจริญ	TH	Bangkok	13.715	100.437	122
+Bern	เบิร์น	CH	Bern	46.948	7.447	122
+Lahti	ลาห์ตี	FI	Paijat-Hame	60.983	25.662	122
+Siracusa	ซีรากูซา	IT	Sicily	37.075	15.287	122
+Ekibastuz	เอคีบาสตุซ	KZ	Pavlodar Region	51.724	75.323	121
+Ruse	รูเซ	BG	Ruse	43.849	25.953	121
+Berkeley	เบิร์กลีย์	US	California	37.872	-122.273	121
+West Palm Beach	Uehst-Palm-Bich	US	Florida	26.715	-80.053	121
+West Palm Beach	uesutopamubichi	US	Florida	26.715	-80.053	121
+Ikoma	อิโกะมะ	JP	Nara	34.683	135.700	121
+Ulm	อุล์ม	DE	Baden-Wurttemberg	48.398	9.992	120
+Włocławek	ววอตซวาเวก	PL	Kujawsko-Pomorskie	52.648	19.068	120
+Evansville	เอวันส์วิลล์	US	Indiana	37.975	-87.556	120
+Malindi	มาลินดี	KE	Kilifi County	-3.218	40.117	120
+Ban I Chang	บ้านอีจาง	TH	Ratchaburi	13.711	99.896	120
+Leiden	ไลเดิน	NL	South Holland	52.158	4.493	120
+Thon Buri	ธนบุรี	TH	Bangkok	13.725	100.485	120
+Battambang	พระตะบอง	KH	Battambang	13.103	103.198	119
+Kitami	คิตะมิ	JP	Hokkaido	43.803	143.891	119
+Reykjavík	เรคยาวิก	IS	Capital Region	64.135	-21.895	119
+Cheltenham	เชลต์นัม	GB	England	51.900	-2.080	119
+Khlong Luang	คลองหลวง	TH	Pathum Thani	14.065	100.646	119
+Brugge	บรูช	BE	Flanders	51.209	3.224	119
+Zielona Góra	แชลอนากูรา	PL	Lubusz	51.935	15.506	118
+Setúbal	ซือตูบัล	PT	Setúbal	38.524	-8.888	118
+Nakhon Pathom	นครปฐม	TH	Nakhon Pathom	13.820	100.044	118
+Nakhon Pathom	เทศบาลนครนครปฐม	TH	Nakhon Pathom	13.820	100.044	118
+Bangkok Noi	บางกอกน้อย	TH	Bangkok	13.763	100.478	118
+Punta Arenas	ปุนตาอาเรนัส	CL	Region of Magallanes	-53.163	-70.909	117
+Independence	อินดิเพนเดนซ์	US	Missouri	39.091	-94.416	117
+Čačak	ชาชัก	RS	Central Serbia	43.891	20.350	117
+Cadiz	กาดิซ	ES	Andalusia	36.527	-6.289	117
+El Monte	เฮลมอนด์	US	California	34.069	-118.028	117
+Thung Khru	ทุ่งครุ	TH	Bangkok	13.628	100.510	116
+Pattaya	พัทยา	TH	Chon Buri	12.933	100.883	116
+Chittorgarh	จิตเตารครห์	IN	Rajasthan	24.890	74.624	116
+Orléans	ออร์เลอ็อง	FR	Centre-Val de Loire	47.902	1.904	116
+Rouen	รูอ็อง	FR	Normandy	49.443	1.099	116
+Westminster	Uehstminster	US	Colorado	39.837	-105.037	116
+Westminster	Uestminstur	US	Colorado	39.837	-105.037	116
+Westminster	uesutominsuta	US	Colorado	39.837	-105.037	116
+Round Rock	ราวน์ร็อค	US	Texas	30.508	-97.679	116
+Suan Luang	สวนหลวง	TH	Bangkok	13.730	100.651	116
+Ar Rifā‘	ริไฟนา	BH	Southern Governorate	26.130	50.555	115
+Arvada	ອາວາດາ	US	Colorado	39.803	-105.087	115
+Otaru	โอะตะรุ	JP	Hokkaido	43.189	141.002	115
+Vlorë	วโลเรอ	AL	Vlorë County	40.470	19.484	115
+Mendoza	เมนโดซา	AR	Mendoza	-32.889	-68.846	115
+Wang Thonglang	วังทองหลาง	TH	Bangkok	13.785	100.612	115
+Carlsbad	คาร์ลสแบด	US	California	33.158	-117.351	115
+Gorzów Wielkopolski	กอร์ซูฟเวียลคอปอลสกี	PL	Lubusz	52.734	15.225	115
+Khon Kaen	ขอนแก่น	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	เทศบาลนครขอนแก่น	TH	Khon Kaen	16.447	102.833	114
+Khon Kaen	เมืองขอนแก่น	TH	Khon Kaen	16.447	102.833	114
+Springfield	สปริงฟิลด์	US	Illinois	39.802	-89.644	114
+Pleiku	เปล็ยกู	VN	Gia Lai	13.983	108.000	114
+Downey	ดาวนีย์	US	California	33.940	-118.133	114
+Lower Hutt	โลเวอร์ฮัท	NZ	Wellington Region	-41.217	174.917	114
+Hatsukaichi	ฮะสึไกชิ	JP	Hiroshima	34.350	132.333	114
+Salto	ซัลโต	UY	Salto Department	-31.388	-57.960	114
+Akishima	อะกิชิมะ	JP	Tokyo	35.721	139.380	114
+Doncaster	ดองคัสเตอร์	GB	England	53.523	-1.131	114
+Dumaguete	ดูมาเกเต	PH	Central Visayas	9.306	123.308	114
+Jönköping	เยินเชอปิง	SE	Jönköping	57.781	14.156	113
+Elgin	เอลจิน	US	Illinois	42.037	-88.281	112
+Port Blair	พอร์ตแบลร์	IN	Andaman and Nicobar	11.666	92.746	112
+Ballarat	บาลเลแรท	AU	Victoria	-37.566	143.850	112
+West Jordan	Uehst-Dzhordan	US	Utah	40.610	-111.939	112
+West Jordan	uesutojodan	US	Utah	40.610	-111.939	112
+Bagalkot	พาคลโกฏ	IN	Karnataka	16.187	75.696	112
+Kandy	กัณฏิ	LK	Central Province	7.291	80.634	112
+Inglewood	อินเกิลวูด	US	California	33.962	-118.353	112
+Namur	นามูร์	BE	Wallonia	50.467	4.867	111
+Lowell	โลเวลล์	US	Massachusetts	42.633	-71.316	111
+Caen	ก็อง	FR	Normandy	49.186	-0.359	111
+Antioch	แอนติออก	US	California	38.005	-121.806	111
+Cambridge	เคมบริดจ์	US	Massachusetts	42.375	-71.106	110
+Manchester	แมนเชสเตอร์	US	New Hampshire	42.996	-71.455	110
+Mbombela	เนลสไปรต์	ZA	Mpumalanga	-25.475	30.969	110
+Gabès	กาแบ็ส	TN	Gabès Governorate	33.881	10.098	110
+Kecskemét	เคชเคเมต	HU	Bács-Kiskun	46.906	19.691	110
+Lak Si	หลักสี่	TH	Bangkok	13.887	100.579	110
+Wakefield	Uehjkfild	GB	England	53.683	-1.498	110
+Wakefield	Uejkfijld	GB	England	53.683	-1.498	110
+Wakefield	ueikufirudo	GB	England	53.683	-1.498	110
+Richmond	ริชมอนด์	US	California	37.936	-122.348	110
+Habikino	ฮะบิกิโนะ	JP	Osaka	34.553	135.591	109
+Pueblo	พิวโบล	US	Colorado	38.254	-104.609	109
+Talisay	ทาลิเซย์	PH	Western Visayas	10.738	122.967	109
+Khlong Toei	คลองเตย	TH	Bangkok	13.710	100.582	109
+West Covina	Uehst-Kovina	US	California	34.069	-117.939	108
+West Covina	uesutokobina	US	California	34.069	-117.939	108
+Muriaé	มูเรียแอ	BR	Minas Gerais	-21.131	-42.366	108
+An Nuhūd	เอ็น นาฮัด	SD	West Kordofan	12.700	28.433	108
+Mishima	มิชิมะ	JP	Shizuoka	35.117	138.917	108
+Castelar	แคสเตล่า	AR	Buenos Aires	-34.651	-58.641	108
+Pompano Beach	ปอมปาโน บีช	US	Florida	26.238	-80.125	108
+Dusit	ดุสิต	TH	Bangkok	13.777	100.520	108
+Butterworth	บัตเตอร์เวิร์ท	MY	Penang	5.399	100.364	108
+Koszalin	กอชาลิน	PL	West Pomerania	54.194	16.172	107
+Itaperuna	อีตาปิรูนา	BR	Rio de Janeiro	-21.205	-41.888	107
+Norwalk	นอร์วอล์ค	US	California	33.902	-118.082	107
+Taungoo	ตองอู	MM	Bago Region	18.943	96.434	107
+Boulder	โบลเดอร์	US	Colorado	40.015	-105.271	107
+Rayong	ระยอง	TH	Rayong	12.681	101.258	107
+Rayong	เทศบาลนครระยอง	TH	Rayong	12.681	101.258	107
+Drammen	ดรัมเมน	NO	Buskerud	59.744	10.204	106
+Sydney	ซิดนีย์	CA	Nova Scotia	46.135	-60.183	106
+Funchal	ฟุงชาล	PT	Madeira	32.666	-16.925	106
+Inzai	อินไซ	JP	Chiba	35.835	140.164	105
+Burbank	เบอร์แบงก์	US	California	34.181	-118.309	105
+Taling Chan	ตลิ่งชัน	TH	Bangkok	13.777	100.457	105
+Green Bay	กรีนเบย์	US	Wisconsin	44.519	-88.020	105
+Bang Bon	บางบอน	TH	Bangkok	13.662	100.396	105
+Santa Maria	แซนตามารีอา	US	California	34.953	-120.436	105
+Toride	โทะริเดะ	JP	Ibaraki	35.900	140.083	105
+Lakeland	เลคแลนด์	US	Florida	28.039	-81.950	104
+Helsingborg	เฮลซิงบอรย์	SE	Skåne	56.047	12.694	104
+Oued Zem	Uehd-Zem	MA	Beni Mellal-Khenifra	32.863	-6.574	104
+Roorkee	รูร์คี	IN	Uttarakhand	29.866	77.891	104
+Yuxi	ยู่ซี	CN	Yunnan	24.355	102.542	104
+Lincoln	ลิงคอล์น	GB	England	53.227	-0.538	104
+Male	มาเล	MV	Kaafu Atoll	4.175	73.509	104
+El Cajon	เอลคาโฮน	US	California	32.795	-116.963	104
+Moers	เมิร์ส	DE	North Rhine-Westphalia	51.453	6.633	103
+Brandon	แบรนดอน	US	Florida	27.938	-82.286	103
+Francistown	แฟรนซิสทาวน์	BW	City of Francistown	-21.170	27.508	103
+Rialto	รีอัลโต	US	California	34.106	-117.370	103
+West Bromwich	Uehst-Bromidzh	GB	England	52.519	-1.994	103
+West Bromwich	Uest Bromich	GB	England	52.519	-1.994	103
+West Bromwich	Uest-Bromic	GB	England	52.519	-1.994	103
+West Bromwich	เวสต์บรอมมิช	GB	England	52.519	-1.994	103
+Davenport	แดเวนพอร์ต	US	Iowa	41.524	-90.578	103
+Curicó	กูรีโก	CL	Maule Region	-34.983	-71.239	102
+Nakhon Si Thammarat	นครศรีธรรมราช	TH	Nakhon Si Thammarat	8.433	99.967	102
+Nakhon Si Thammarat	เทศบาลนครนครศรีธรรมราช	TH	Nakhon Si Thammarat	8.433	99.967	102
+Worcester	วุร์สเตอร์	GB	England	52.189	-2.220	102
+Székesfehérvár	เซเคซเฟเฮร์วาร์	HU	Fejér	47.190	18.410	102
+Bath	บาธ	GB	England	51.375	-2.362	102
+Iida	อีดะ	JP	Nagano	35.520	137.821	102
+Malappuram	มาเลปปูรัม	IN	Kerala	11.042	76.082	101
+Dartmouth	ดาร์ตมัธ	CA	Nova Scotia	44.671	-63.577	101
+Albany	ออลบานี	US	New York	42.653	-73.756	101
+New Bedford	นิวเบดฟอร์ด	US	Massachusetts	41.635	-70.927	101
+Vista	วิสตา	US	California	33.200	-117.243	101
+Red Deer	เรดเดียร์	CA	Alberta	52.267	-113.802	101
+Si Maha Phot	ศรีมหาโพธิ	TH	Prachin Buri	13.966	101.514	101
+Trier	เทรียร์	DE	Rheinland-Pfalz	49.756	6.639	100
+Renala Khurd	เรนาลา เคิท์ด	PK	Punjab	30.879	73.599	100
+Chanthaburi	จันทบุรี	TH	Chanthaburi	12.610	102.104	100
+Chanthaburi	เทศบาลเมืองจันทบุรี	TH	Chanthaburi	12.610	102.104	100
+Santiago de Compostela	ซานเตียโกเดกอมโปสเตลา	ES	Galicia	42.881	-8.546	100
+Roubaix	รูแบ	FR	Hauts-de-France	50.694	3.175	100
+Olomouc	ออลอโมตซ์	CZ	Olomouc Region	49.596	17.252	99
+Kāsganj	กัสคันช์	IN	Uttar Pradesh	27.809	78.646	99
+Šiauliai	เชาเล	LT	Siauliai	55.933	23.317	99
+Bang Rak	บางรัก	TH	Bangkok	13.731	100.524	99
+Tourcoing	ตูร์กวง	FR	Hauts-de-France	50.724	3.161	99
+Saku	ซะกุ	JP	Nagano	36.217	138.483	99
+Kapurthala Town	กปุรถละ	IN	Punjab	31.380	75.381	99
+Kaiserslautern	ไกเซอร์สเลาเทิร์น	DE	Rheinland-Pfalz	49.443	7.772	99
+Thimphu	ทิมพู	BT	Thimphu District	27.466	89.642	99
+Compton	คอมพ์ตัน	US	California	33.896	-118.220	98
+Chitose	ชิโตะเซะ	JP	Hokkaido	42.819	141.652	98
+Asan	อาซัน	KR	Chungcheongnam-do	36.784	127.004	98
+Pyinmana	ปยี่นมะน่า	MM	Nay Pyi Taw	19.738	96.207	97
+Deventer	เดเวนเตอร์	NL	Overijssel	52.255	6.164	97
+Kameoka	คะเมะโอะกะ	JP	Kyoto	35.000	135.583	97
+Kars	การ์ส	TR	Kars Province	40.598	43.085	97
+Schwerin	ชเวริน	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Muroran	มุโระรัง	JP	Hokkaido	42.317	140.988	96
+Gütersloh	กือเทอร์สโล	DE	North Rhine-Westphalia	51.907	8.379	96
+Saint-Denis	แซ็ง-เดอนี	FR	Île-de-France	48.936	2.354	96
+Cáceres	กาเซเรส	ES	Extremadura	39.476	-6.372	96
+Bang Na	บางนา	TH	Bangkok	13.667	100.642	96
+Ōmura	โอมุระ	JP	Nagasaki	32.921	129.954	95
+Brockton	บรอกตัน	US	Massachusetts	42.083	-71.018	95
+Mons	มงส์	BE	Wallonia	50.454	3.952	95
+Gafsa	กัฟซา	TN	Gafsa	34.425	8.784	95
+Hanamaki	ฮะนะมะกิ	JP	Iwate	39.383	141.117	95
+Yonezawa	โยะเนะซะวะ	JP	Yamagata	37.910	140.117	94
+Norrköping	นอร์เชอปิง	SE	Östergötland	58.594	16.183	94
+Yala	ยะลา	TH	Yala	6.540	101.281	94
+Santa Monica	แซนตามอนิกา	US	California	34.019	-118.491	93
+Ōbu	โอบุ	JP	Aichi	35.018	136.949	93
+Galle	กอลล์	LK	Southern Province	6.046	80.210	93
+Nouméa	นูเมอา	NC	South Province	-22.274	166.449	93
+Grudziądz	กรูจอนตส์	PL	Kujawsko-Pomorskie	53.484	18.754	93
+Maizuru	ไมซุรุ	JP	Kyoto	35.450	135.333	92
+Ratchaburi	ราชบุรี	TH	Ratchaburi	13.537	99.817	92
+Bang Phlat	บางพลัด	TH	Bangkok	13.794	100.504	92
+Tübingen	ทือบิงเงิน	DE	Baden-Wurttemberg	48.523	9.052	92
+Westminster	Uestministur	US	California	33.759	-118.007	92
+Santa Barbara	แซนตาบาร์บารา	US	California	34.421	-119.698	92
+Stevenage	สตีเวนิจ	GB	England	51.902	-0.203	92
+Myitkyina	มิตจีนา	MM	Kachin State	25.383	97.396	91
+Chauk	เชาะ	MM	Magway	20.899	94.818	91
+Caratinga	การาตีงกา	BR	Minas Gerais	-19.790	-42.139	91
+Hradec Králové	ฮราเดตส์กราลอเว	CZ	Hradec Králové Region	50.209	15.833	91
+Chester	เชสเตอร์	GB	England	53.191	-2.892	91
+Phra Khanong	พระไขนง	TH	Bangkok	13.702	100.602	90
+Wembley	Uembli	GB	England	51.552	-0.297	90
+Wembley	uenburi	GB	England	51.552	-0.297	90
+Fort-de-France	ฟอร์-เดอ-ฟร็องส์	MQ	Martinique	14.604	-61.074	90
+Saphan Sung	สะพานสูง	TH	Bangkok	13.770	100.685	90
+Avignon	อาวีญง	FR	Provence-Alpes-Côte d'Azur	43.948	4.809	90
+Olavarría	โอลาบาร์รีอา	AR	Buenos Aires	-36.894	-60.323	90
+Gießen	กีสเซิน	DE	Hesse	50.587	8.676	89
+Mudon	มุโดน	MM	Mon	16.256	97.725	89
+Talavera de la Reina	ตาลาเบราเดลาเรย์นา	ES	Castille-La Mancha	39.963	-4.831	89
+Hartlepool	ฮาร์ตลีพูล	GB	England	54.686	-1.210	89
+Rafaela	ราฟาเอลา	AR	Santa Fe	-31.253	-61.491	89
+Khan Na Yao	คันนายาว	TH	Bangkok	13.826	100.677	89
+Pardubice	ปาร์ดูบีตเซ	CZ	Pardubice Region	50.041	15.777	89
+Waukegan	วอคีกัน	US	Illinois	42.364	-87.845	88
+Takayama	ทะกะยะมะ	JP	Gifu	36.133	137.250	88
+Hawthorne	ฮอว์ทอร์น	US	California	33.916	-118.353	88
+Fukuroi	ฟุกุโระอิ	JP	Shizuoka	34.750	137.917	88
+El Puerto de Santa María	เอลปวยร์โตเดซานตามารีอา	ES	Andalusia	36.594	-6.233	88
+Mobara	โมะบะระ	JP	Chiba	35.426	140.296	88
+Laem Chabang	บ้านแหลมฉบัง	TH	Chon Buri	13.088	100.884	88
+Tagaytay	ตาไกไต	PH	Calabarzon	14.095	120.934	88
+Dapitan	ดาปิตัน	PH	Zamboanga Peninsula	8.656	123.423	88
+Ludwigsburg	ลุดวิจส์บูร์ก	DE	Baden-Wurttemberg	48.897	9.192	88
+Santa Fe	แซนตาเฟ	US	New Mexico	35.687	-105.938	88
+Lund	ลุนด์	SE	Skåne	55.706	13.193	87
+Ban Mai	บ้านใหม่	TH	Songkhla	7.204	100.545	87
+Rat Burana	ราษฎร์บูรณะ	TH	Bangkok	13.682	100.506	87
+Toledo	โตเลโด	ES	Castille-La Mancha	39.858	-4.023	87
+Moncton	มองก์ตัน	CA	New Brunswick	46.095	-64.796	86
+Melilla	เมลียา	ES	Melilla	35.294	-2.938	86
+Poitiers	ปัวตีเย	FR	New Aquitaine	46.583	0.343	86
+Panevėžys	ปาเนียเวจีส	LT	Panevėžys	55.732	24.360	86
+Adwa	แอดวา	ET	Tigray	14.163	38.899	86
+Chino	ชินง	US	California	34.012	-117.689	86
+Sathon	สาทร	TH	Bangkok	13.709	100.526	85
+Sathon	เขตสาทร	TH	Bangkok	13.709	100.526	85
+Konotop	โคนอทอป	UA	Sumy	51.233	33.200	85
+Rivera	รีเบรา	UY	Rivera Department	-30.905	-55.551	85
+Cottbus	คอทท์บุส	DE	Brandenburg	51.758	14.329	85
+Dien Bien Phu	เดียนเบียนฟู	VN	Điện Biên Province	21.386	103.023	85
+Dien Bien Phu	ດຽນບຽນຟູ	VN	Điện Biên Province	21.386	103.023	85
+Danbury	แดนเบอรี	US	Connecticut	41.395	-73.454	85
+St Albans	เซนต์อัลบัน	GB	England	51.750	-0.333	85
+Karakol	คาราคอล	KG	Issyk-Kul	42.490	78.392	84
+Timbuktu	ทิมบักตู	ML	Tombouctou	16.773	-3.007	84
+Higashiyamato	ฮิงะชิยะมะโตะ	JP	Tokyo	35.763	139.446	84
+Kimitsu	คิมิสึ	JP	Chiba	35.350	139.870	83
+Uccle	อุกล์	BE	Brussels Capital	50.802	4.339	83
+Weston-super-Mare	Uehston-s'juper-Mehr	GB	England	51.346	-2.977	83
+Weston-super-Mare	Uestn sjupr Mer	GB	England	51.346	-2.977	83
+Weston-super-Mare	Uestun-Sjupur-Meur	GB	England	51.346	-2.977	83
+Weston-super-Mare	uesuton=supa=mea	GB	England	51.346	-2.977	83
+Minden	มินเดิน	DE	North Rhine-Westphalia	52.290	8.915	83
+Havířov	ฮาเวียชอฟ	CZ	Moravian-Silesian Region	49.780	18.437	83
+Pernik	เปร์นิก	BG	Pernik	42.597	23.033	82
+Nakhon Sawan	นครสวรรค์	TH	Nakhon Sawan	15.705	100.137	82
+Nakhon Sawan	เทศบาลนครนครสวรรค์	TH	Nakhon Sawan	15.705	100.137	82
+Westland	Uehstlend	US	Michigan	42.324	-83.400	82
+Westland	uesutorando	US	Michigan	42.324	-83.400	82
+Ratodero	ราโทเดโร	PK	Sindh	27.802	68.289	82
+Gwangju	ควังจู	KR	Gyeonggi-do	37.410	127.257	82
+Ar Rass	อา ราส	SA	Al-Qassim Region	25.869	43.497	82
+Warwick	วาร์วิก	US	Rhode Island	41.700	-71.416	82
+Paysandú	ไปย์ซันดู	UY	Paysandú Department	-32.317	-58.081	82
+Uman	อูมัญ	UA	Cherkasy	48.750	30.219	82
+Yan Nawa	ยานนาวา	TH	Bangkok	13.696	100.542	82
+Cranston	แครนสตัน	US	Rhode Island	41.780	-71.437	81
+Rockhampton	ร็อกแฮมตัน	AU	Queensland	-23.380	150.506	81
+Largo	ลาร์โก	US	Florida	27.910	-82.788	81
+Mountain View	เมาน์เทนวิว	US	California	37.386	-122.084	80
+Napa	แนปา	US	California	38.297	-122.286	80
+Piotrków Trybunalski	ปียอตร์กุฟตรือบูนัลสกี	PL	Łódź Voivodeship	51.405	19.703	80
+Purmerend	ปืร์เมอแร็นด์	NL	North Holland	52.505	4.960	80
+Drobeta-Turnu Severin	โดรเบตา-ทูร์นูเซเวรีน	RO	Mehedinți County	44.627	22.653	80
+Huehuetenango	Uehuehtenango	GT	Huehuetenango	15.321	-91.470	79
+Huehuetenango	Ueuetenango	GT	Huehuetenango	15.321	-91.470	79
+Huehuetenango	ue-uetenang-go	GT	Huehuetenango	15.321	-91.470	79
+Phuket	ภูเก็ต	TH	Phuket	7.891	98.398	79
+Phuket	เทศบาลนครภูเก็ต	TH	Phuket	7.891	98.398	79
+Nong Prue	หนองปรือ	TH	Kanchanaburi	14.608	99.458	79
+Cyberjaya	ไซเบอร์จายา	MY	Selangor	2.923	101.657	79
+Prince George	พรินซ์จอร์จ	CA	British Columbia	53.917	-122.753	79
+Nakatsugawa	นะกะสึงะวะ	JP	Gifu	35.483	137.500	79
+Coffs Harbour	คอฟฟ์ ฮาร์เบอร์	AU	New South Wales	-30.296	153.114	79
+Chiang Rai	เชียงราย	TH	Chiang Rai	19.909	99.832	79
+Chiang Rai	เทศบาลนครเชียงราย	TH	Chiang Rai	19.909	99.832	79
+Curepipe	กูร์ปีป	MU	Plaines Wilhems	-20.316	57.526	79
+Carlisle	คาร์ไลล์	GB	England	54.895	-2.938	78
+Bang Kruai	บางกรวย	TH	Nonthaburi	13.805	100.473	78
+Huai Khwang	ห้วยขวาง	TH	Bangkok	13.777	100.579	78
+Rugby	รักบี้	GB	England	52.371	-1.264	78
+Kashiba	คะชิบะ	JP	Nara	34.535	135.709	78
+Wa	วา	GH	Upper West	10.061	-2.502	78
+Szombathely	โซมบอตเฮ	HU	Vas County	47.231	16.622	78
+Castrop-Rauxel	คัสทรอพ-เราเซิล	DE	North Rhine-Westphalia	51.557	7.312	78
+Ouro Preto	โอรูเปรตู	BR	Minas Gerais	-20.395	-43.505	78
+Pakse	ปากเซ	LA	Champasak Province	15.120	105.799	78
+Pakse	ປາກເຊ	LA	Champasak Province	15.120	105.799	78
+Pakse	ເມືອງປາກເຊ	LA	Champasak Province	15.120	105.799	78
+Roosendaal	โรเซนดาล	NL	North Brabant	51.531	4.465	78
+Nikkō	นิกโก	JP	Tochigi	36.750	139.617	78
+Hasselt	ฮัสเซลท์	BE	Flanders	50.931	5.338	78
+Keningau	เคนินโก	MY	Sabah	5.338	116.160	78
+Inowrocław	อีนอวรอตสวัฟ	PL	Kujawsko-Pomorskie	52.799	18.264	78
+Ünye	UEnye	TR	Ordu	41.140	37.289	78
+Mechelen	เมเคอเลิน	BE	Flanders	51.026	4.478	78
+Suva	ซูวา	FJ	Central	-18.137	178.425	77
+Fukuchiyama	ฟุกุชิยะมะ	JP	Kyoto	35.300	135.117	77
+Gary	แกรี	US	Indiana	41.593	-87.346	77
+Karwar	การ์วาร์	IN	Karnataka	14.814	74.130	77
+La Rochelle	ลารอแชล	FR	New Aquitaine	46.163	-1.152	77
+Luxembourg	ลักเซมเบิร์ก	LU	Luxembourg	49.610	6.133	77
+Thawi Watthana	ทวีวัฒนา	TH	Bangkok	13.783	100.378	76
+Matara	มาตาระ	LK	Southern Province	5.949	80.535	76
+Sakon Nakhon	สกลนคร	TH	Sakon Nakhon	17.161	104.147	76
+Mbabane	อัมบาบาเน	SZ	Hhohho Region	-26.317	31.133	76
+Shirbīn	ชัรบีน	EG	Dakahlia	31.197	31.524	76
+Bihać	บีฮาช	BA	Federation of B&H	44.817	15.871	76
+Osijek	โอซีเยค	HR	County of Osijek-Baranja	45.551	18.694	76
+Evanston	อีแวนสตัน	US	Illinois	42.041	-87.690	76
+Miki	มิกิ	JP	Hyōgo	34.800	134.983	75
+Schiedam	สกีดาม	NL	South Holland	51.919	4.389	75
+Bismarck	บิสมาร์ก	US	North Dakota	46.808	-100.784	75
+Encarnación	เองการ์นาซีออง	PY	Itapúa	-27.332	-55.867	75
+Bethlehem	เบธเลเฮม	US	Pennsylvania	40.626	-75.370	75
+Gävle	เยฟเล	SE	Gävleborg	60.675	17.142	75
+Moroni	โมโรนี	KM	Grande Comore	-11.702	43.255	75
+Bhalwal	บฮาวัล	PK	Punjab	32.266	72.898	75
+Helmond	เฮลมอนด์	NL	North Brabant	51.482	5.661	75
+Banská Bystrica	บันสกาบิสตรีตซา	SK	Banská Bystrica Region	48.739	19.149	75
+Narnaul	นาร์นวล	IN	Haryana	28.044	76.108	75
+Cannes	กาน	FR	Provence-Alpes-Côte d'Azur	43.551	7.013	75
+Gastonia	แกสโตเนีย	US	North Carolina	35.262	-81.187	75
+Calais	กาแล	FR	Hauts-de-France	50.952	1.856	74
+Bosaso	โบซาโซ	SO	Bari	11.284	49.182	74
+Inuyama	อินุยะมะ	JP	Aichi	35.380	136.943	74
+Ostrowiec Świętokrzyski	ออสตรอเวียตซ์ชเฟียนตอกชิสกี	PL	Świętokrzyskie	50.929	21.385	74
+Kortrijk	คอร์ทไรค์	BE	Flanders	50.828	3.265	74
+Detmold	เดทมอลด์	DE	North Rhine-Westphalia	51.939	8.873	74
+Rapid City	แรพิดซิตี	US	South Dakota	44.081	-103.231	74
+Khlong San	คลองสาน	TH	Bangkok	13.730	100.509	73
+Decatur	ดิเคเทอร์	US	Illinois	39.840	-88.955	73
+Sihanoukville	สีหนุวิลล์	KH	Preah Sihanouk	10.609	103.530	73
+Ratchathewi	ราชเทวี	TH	Bangkok	13.759	100.534	73
+Krathum Baen	กระทุ่มแบน	TH	Samut Sakhon	13.653	100.260	73
+Bangkok Yai	บางกอกใหญ่	TH	Bangkok	13.723	100.476	72
+Turlock	เทอร์ล็อก	US	California	37.495	-120.847	72
+Guanajuato	เอสตาโด เด เกวนาฮัวโต	MX	Guanajuato	21.019	-101.259	72
+Sault Ste. Marie	ซูเซนต์มารี	CA	Ontario	46.517	-84.333	72
+Larnaca	ลาร์นากา	CY	Larnaka	34.922	33.628	72
+Gouda	เกาดา	NL	South Holland	52.017	4.708	72
+Landshut	ลันด์สฮูท	DE	Bavaria	48.530	12.162	72
+Saint John	เซนต์จอห์น	CA	New Brunswick	45.271	-66.056	72
+Borås	บูโรส	SE	Västra Götaland	57.721	12.940	72
+Esbjerg	เอสบีเยร์	DK	South Denmark	55.470	8.452	72
+Pawtucket	พอว์ทักเก็ต	US	Rhode Island	41.879	-71.383	72
+Ban Ko Sire	บ้านเกาะสิเหร่	TH	Phuket	7.887	98.426	71
+Växjö	เวกเชอ	SE	Kronoberg	56.878	14.809	71
+Stargard	สตาร์การ์ดชเชชีงสกี	PL	West Pomerania	53.337	15.050	71
+Moanda	มวนดา	GA	Haut-Ogooué	-1.567	13.199	71
+Redlands	เรดแลนด์	US	California	34.056	-117.183	71
+Celle	เซลเลอ	DE	Lower Saxony	52.623	10.080	71
+Panjim	ปณชี	IN	Goa	15.496	73.826	71
+Musashimurayama	มุซะชิมุระยะมะ	JP	Tokyo	35.742	139.426	71
+Södertälje	เซอเดอร์เตลเย	SE	Stockholm	59.196	17.625	71
+Sherwood Park	เชอร์วุดพาร์ก	CA	Alberta	53.517	-113.319	71
+Halmstad	ฮาล์มสตา	SE	Halland	56.674	12.857	70
+Flagstaff	แฟลกสแตฟฟ์	US	Arizona	35.198	-111.651	70
+Gniezno	กเนียซนอ	PL	Greater Poland	52.535	17.583	70
+Phaya Thai	พญาไท	TH	Bangkok	13.780	100.543	70
+Muncie	มันซี	US	Indiana	40.193	-85.386	70
+Bamberg	บัมแบร์ก	DE	Bavaria	49.899	10.901	70
+Weston	Uehston	US	Florida	26.100	-80.400	70
+Vaasa	วาซา	FI	Ostrobothnia	63.096	21.616	70
+Kladno	กลาดโน	CZ	Central Bohemia	50.147	14.103	70
+Tournai	ตูร์แน	BE	Wallonia	50.607	3.389	70
+Ōdate	โอดะเตะ	JP	Akita	40.272	140.558	69
+Hoorn	โฮร์น	NL	North Holland	52.642	5.060	69
+Assen	อาสเซิน	NL	Drenthe	52.997	6.562	69
+Itō	อิโต	JP	Shizuoka	34.967	139.083	69
+Yachimata	ยะชิมะตะ	JP	Chiba	35.650	140.317	69
+Adrar	อาดราร์	DZ	Adrar	27.874	-0.294	68
+Wimbledon	การแข่งขันเทนนิสวิมเบิลดัน	GB	England	51.422	-0.208	68
+Wimbledon	เทนนิสวิมเบิลดัน	GB	England	51.422	-0.208	68
+Ina	อินะ	JP	Nagano	35.828	137.954	68
+Sanlúcar de Barrameda	ซานลูการ์เดบาร์ราเมดา	ES	Andalusia	36.778	-6.351	68
+Yorba Linda	ยอร์บาลินดา	US	California	33.889	-117.813	68
+Quillota	กีโยตา	CL	Valparaiso	-32.883	-71.249	68
+Eau Claire	โอแคลร์	US	Wisconsin	44.811	-91.498	68
+Saraburi	จังหวัดสระบุรี	TH	Saraburi	14.533	100.917	68
+La Carlota	ลา คาโลต้า	PH	Western Visayas	10.424	122.921	68
+Kiyosu	คิโยะซุ	JP	Aichi	35.217	136.833	67
+Tomaszów Mazowiecki	ตอมาชูฟมาซอเวียตสกี	PL	Łódź Voivodeship	51.531	20.009	67
+Saint-Nazaire	แซ็ง-นาแซร์	FR	Pays de la Loire	47.275	-2.218	67
+Trang	ตรัง	TH	Trang	7.556	99.611	67
+Karlskrona	คาร์ลสกรูนา	SE	Blekinge	56.162	15.587	67
+Plauen	เพลาเอิน	DE	Saxony	50.497	12.138	66
+Tōgane	โทงะเนะ	JP	Chiba	35.550	140.367	66
+Cataguases	กาตากวาซิส	BR	Minas Gerais	-21.389	-42.697	66
+Zamość	ซามอชช์	PL	Lublin	50.723	23.252	66
+Saint Charles	เซนต์ชาลส์	US	Missouri	38.784	-90.481	66
+Quwaysinā	กุวัยส์นา	EG	Monufia	30.565	31.158	66
+Kędzierzyn-Koźle	แกนแจชึน-กอชแล	PL	Opole Voivodeship	50.350	18.226	66
+San Clemente	แซนเคลเมนที	US	California	33.427	-117.612	66
+Sattahip	สัตหีบ	TH	Chon Buri	12.666	100.902	65
+Colmar	กอลมาร์	FR	Grand Est	48.081	7.356	65
+Głogów	กวอกูฟ	PL	Lower Silesia	51.664	16.084	65
+Ban Khoan	ກວານ	LA	Bokeo	20.350	100.090	65
+Ban Khoan	​ບານ​ກວານ	LA	Bokeo	20.350	100.090	65
+Capelle aan den IJssel	กาเปเลออานเดอไอเซิล	NL	South Holland	51.929	4.578	65
+Belize City	เบลีซซิตี	BZ	Belize District	17.500	-88.198	65
+Ames	เอมส์	US	Iowa	42.035	-93.620	65
+Loughborough	ลัฟบะระ	GB	England	52.767	-1.200	65
+Weimar	ไวมาร์	DE	Thuringia	50.980	11.329	65
+Asahi	อะซะฮิ	JP	Chiba	35.717	140.650	65
+Crotone	โกรโตเน	IT	Calabria	39.081	17.128	65
+Afula	อฟูล่า	IL	Northern District	32.609	35.289	64
+Bandar Seri Begawan	บันดาร์เสรีเบกาวัน	BN	Brunei-Muara District	4.890	114.940	64
+Pico Rivera	พิโค ริเวอรา	US	California	33.983	-118.097	64
+West Des Moines	uesutodemoin	US	Iowa	41.577	-93.711	64
+Shendi	เชนดิ	SD	River Nile	16.692	33.434	64
+Kanchanaburi	กาญจนบุรี	TH	Kanchanaburi	14.004	99.548	64
+Kanchanaburi	เทศบาลเมืองกาญจนบุรี	TH	Kanchanaburi	14.004	99.548	64
+Nong Khai	หนองคาย	TH	Nong Khai	17.878	102.742	64
+Nong Khai	เทศบาลเมืองหนองคาย	TH	Nong Khai	17.878	102.742	64
+Užice	อูซีตเซ	RS	Central Serbia	43.859	19.849	64
+Samut Sakhon	สมุทรสาคร	TH	Samut Sakhon	13.548	100.274	63
+Jitra	จีตรา	MY	Kedah	6.268	100.422	63
+West Hartford	uesutohatofodo	US	Connecticut	41.762	-72.742	63
+Żory	ชอรือ	PL	Silesia	50.045	18.701	63
+Medicine Hat	เมดิซีน แฮต	CA	Alberta	50.039	-110.677	63
+Kannur	กันนุระ	IN	Kerala	11.868	75.358	63
+Trnava	เตอร์นาวา	SK	Trnava Region	48.378	17.586	63
+Randers	ราเนอส์	DK	Central Jutland	56.461	10.036	63
+Phitsanulok	พิษณุโลก	TH	Phitsanulok	16.825	100.259	63
+Phitsanulok	เทศบาลนครพิษณุโลก	TH	Phitsanulok	16.825	100.259	63
+Phitsanulok	เมืองพิษณุโลก	TH	Phitsanulok	16.825	100.259	63
+Drancy	ดร็องซี	FR	Île-de-France	48.926	2.445	62
+Shiroi	ชิโระอิ	JP	Chiba	35.800	140.067	62
+Ras Tanura	ราส ทานูรา	SA	Eastern Province	26.707	50.067	62
+La Habra	ลาฮาบรา	US	California	33.932	-117.946	62
+Asakusa	อะซะกุซะ	JP	Tokyo	35.717	139.796	62
+Łomża	วอมชา	PL	Podlasie	53.178	22.059	62
+Songkhla	สงขลา	TH	Songkhla	7.199	100.595	62
+Songkhla	เทศบาลนครสงขลา	TH	Songkhla	7.199	100.595	62
+Kolding	คอเลง	DK	South Denmark	55.490	9.472	62
+Ueno-ebisumachi		JP	Mie	34.759	136.131	62
+Cayenne	กาแยน	GF	Guyane	4.938	-52.335	62
+Porirua	โปริรูอา	NZ	Wellington Region	-41.133	174.850	62
+Korosten	กอรอสแตญ	UA	Zhytomyr Oblast	50.951	28.639	61
+Schwäbisch Gmünd	ชเวบิชกมึนด์	DE	Baden-Wurttemberg	48.799	9.798	61
+Gaalkacyo	กาลคักโย	SO	Mudug	6.770	47.431	61
+Chichibu	ชิชิบุ	JP	Saitama	35.990	139.076	61
+Kesennuma	เคะเซนนุมะ	JP	Miyagi	38.901	141.577	61
+Horsens	ฮอร์เซนส์	DK	Central Jutland	55.861	9.850	61
+Ban Tha Kham	บ้านท่าข้าม	TH	Bangkok	13.637	100.441	61
+Anuradhapura	อนุราธปุระ	LK	North Central Province	8.312	80.413	61
+Bethesda	เบเธสดา	US	Maryland	38.981	-77.100	61
+Aisai	ไอไซ	JP	Aichi	35.163	136.732	61
+Terre Haute	เทร์เรโฮต	US	Indiana	39.467	-87.414	61
+Troyes	ทรัว	FR	Grand Est	48.301	4.085	61
+Seraing	เซอแร็ง	BE	Wallonia	50.584	5.501	61
+Towada	โทะวะดะ	JP	Aomori	40.620	141.211	61
+Dubna	ดุบนา	RU	Moscow Oblast	56.740	37.186	61
+Gardena	การ์เดนา	US	California	33.888	-118.309	60
+Hereford	เฮริฟอร์ด	GB	England	52.057	-2.715	60
+Vejle	ไวเล	DK	South Denmark	55.709	9.536	60
+Kuwait City	คูเวตซิตี	KW	Al Asimah	29.367	47.974	60
+Prachantakham	ประจันตคาม	TH	Prachin Buri	14.064	101.516	60
+Mielec	มีเอเลตส์	PL	Subcarpathia	50.287	21.424	60
+Chikuma	ชิกุมะ	JP	Nagano	36.527	138.089	59
+Eastvale	อีสวาร์ล	US	California	33.964	-117.564	59
+Slutsk	สลูตสค์	BY	Minsk	53.015	27.542	59
+Kitahiroshima	คิตะฮิโระชิมะ	JP	Hokkaido	42.976	141.567	59
+Villach	ฟิลลาค	AT	Carinthia	46.610	13.856	59
+Kamphaeng Phet	กำแพงเพชร	TH	Kamphaeng Phet	16.483	99.522	59
+Vinto	วินตัน	BO	Cochabamba	-17.391	-66.317	59
+Tokoname	โทะโกะนะเมะ	JP	Aichi	34.883	136.850	59
+Carson City	คาร์สันซิตี	US	Nevada	39.164	-119.767	59
+Racibórz	ราชีบุร์ช	PL	Silesia	50.092	18.219	58
+Arcadia	อาคาเดีย	US	California	34.140	-118.035	58
+Chaiyaphum	ชัยภูมิ	TH	Chaiyaphum	15.810	102.029	58
+Uttaradit	อุตรดิตถ์	TH	Uttaradit	17.626	100.094	58
+Uttaradit	เทศบาลเมืองอุตรดิตถ์	TH	Uttaradit	17.626	100.094	58
+Będzin	แบนจิน	PL	Silesia	50.326	19.126	58
+Nikšić	นิคซิค	ME	Opština Nikšić	42.773	18.944	58
+Myaungmya	มย่องเมียะ	MM	Ayeyarwady	16.599	94.921	58
+Zgierz	เซอเกียร์ช	PL	Łódź Voivodeship	51.856	19.406	58
+Invercargill	อินเวอร์คาร์กิลล์	NZ	Southland	-46.400	168.350	58
+Kawthoung	เกาะสอง	MM	Tanintharyi Region	9.982	98.550	58
+Wayne	Uehjn	US	New Jersey	40.925	-74.277	58
+Évreux	เอเวรอ	FR	Normandy	49.024	1.151	58
+Lop Buri	ลพบุรี	TH	Lopburi	14.798	100.654	58
+Cergy	เซอร์จี	FR	Île-de-France	49.036	2.076	58
+Ban Pong	บ้านโป่ง	TH	Ratchaburi	13.816	99.877	58
+Na Di	นาดี	TH	Prachin Buri	14.116	101.782	57
+Garoowe	กาโรเว	SO	Nugaal	8.402	48.483	57
+Thanbyuzayat	ตาน-พยูซะยะ	MM	Mon	15.969	97.727	57
+Chitral	จิตราล	PK	Khyber Pakhtunkhwa	35.852	71.786	57
+Phra Phutthabat	พระพุทธบาท	TH	Saraburi	14.726	100.796	57
+Fountain Valley	เฟาน์เทนเวลลีย์	US	California	33.709	-117.954	57
+Stourbridge	สเตาร์บริดจ์	GB	England	52.456	-2.143	57
+Xam Nua	ຊຳເໜອ	LA	Houaphan	20.416	104.045	57
+Ushuaia	อูซัวยา	AR	Tierra del Fuego	-54.811	-68.316	57
+Fussa	ฟุสซะ	JP	Tokyo	35.737	139.324	57
+Wellingborough	Uehllingboro	GB	England	52.303	-0.694	57
+Wellingborough	Uelingburou	GB	England	52.303	-0.694	57
+Chino	ชิโนะ	JP	Nagano	35.994	138.154	56
+Honiara	โฮนีอารา	SB	Honiara	-9.433	159.950	56
+Mutsu	มุสึ	JP	Aomori	41.289	141.217	56
+Chumphon	ชุมพร	TH	Chumphon	10.496	99.180	56
+Chumphon	เทศบาลเมืองชุมพร	TH	Chumphon	10.496	99.180	56
+Ełk	เอลก์	PL	Warmia-Masuria	53.828	22.365	56
+Klaeng	ต.แกลง	TH	Rayong	12.780	101.649	56
+Klaeng	แกลง	TH	Rayong	12.780	101.649	56
+Nuevo Casas Grandes	นูเอโบกาซัสกรันเดส	MX	Chihuahua	30.416	-107.912	56
+Kottayam	โกฏฏายัม	IN	Kerala	9.587	76.521	55
+Pátzcuaro	ปัตซ์กวาโร	MX	Michoacán	19.513	-101.610	55
+Pazardzhik	ปาซาร์จีก	BG	Pazardzhik	42.199	24.333	55
+Elda	เอลดา	ES	Valencia	38.478	-0.792	55
+Kalasin	กาฬสินธุ์	TH	Kalasin	16.433	103.507	55
+Luang Prabang	หลวงพระบาง	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	ຫລວງພະບາງ	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	ເມືອງຫຼວງພະບາງ	LA	Luang Prabang Province	19.893	102.153	55
+Waterloo	เซียร์ราลีโอน	SL	Western Area	8.339	-13.071	55
+Dunfermline	ดันเฟิร์มลิน	GB	Scotland	56.072	-3.459	55
+West Haven	Uehst-Khejven	US	Connecticut	41.271	-72.947	55
+West Haven	uesutoheibun	US	Connecticut	41.271	-72.947	55
+Miyakojima	มิยะโกะจิมะ	JP	Okinawa	24.790	125.311	55
+Cuenca	เกวงกา	ES	Castille-La Mancha	40.067	-2.133	55
+Bhamo	บะมอ	MM	Kachin State	24.253	97.234	55
+Belfort	แบลฟอร์	FR	Bourgogne-Franche-Comté	47.642	6.854	55
+Narva	นาร์วา	EE	Ida-Virumaa	59.377	28.190	54
+Weymouth	Uejmut	US	Massachusetts	42.221	-70.940	54
+Weymouth	ueimasu	US	Massachusetts	42.221	-70.940	54
+Richland	ริชแลนด์	US	Washington	46.286	-119.284	54
+Huesca	Uehska	ES	Aragon	42.136	-0.409	54
+Huesca	Uesca	ES	Aragon	42.136	-0.409	54
+Huesca	Ueska	ES	Aragon	42.136	-0.409	54
+Huesca	ueseuka	ES	Aragon	42.136	-0.409	54
+Huesca	uesuka	ES	Aragon	42.136	-0.409	54
+Blois	บลัว	FR	Centre-Val de Loire	47.594	1.329	54
+Safaga	ซาฟาก้า	EG	Red Sea	26.749	33.939	54
+Anapa	อะนาปา	RU	Krasnodar Krai	44.895	37.316	54
+Frýdek-Místek	ฟรีเดก-มีสเตก	CZ	Moravian-Silesian Region	49.683	18.350	54
+Goshogawara	โกะโชะงะวะระ	JP	Aomori	40.804	140.441	54
+Weymouth	Uehjmut	GB	England	50.614	-2.460	53
+Weymouth	Uejmut	GB	England	50.614	-2.460	53
+Weymouth	ueimasu	GB	England	50.614	-2.460	53
+Suphan Buri	สุพรรณบุรี	TH	Suphan Buri	14.474	100.122	53
+São Tomé	เซาตูเม	ST	São Tomé Island	0.338	6.730	53
+Ayodhya	อโยธยา	IN	Uttar Pradesh	26.799	82.205	53
+Pathum Wan	ปทุมวัน	TH	Bangkok	13.737	100.523	53
+Bitlis	บิตลิส	TR	Bitlis	38.401	42.108	53
+Acre	เอเคอร์	IL	Northern District	32.928	35.076	53
+Colcapirhua	โกลกาปิรัว	BO	Cochabamba	-17.386	-66.238	53
+Wetzlar	เวทซลาร์	DE	Hesse	50.561	8.505	53
+Burlington	เบอร์ลิงตัน	US	North Carolina	36.096	-79.438	52
+Montauban	มงโตบ็อง	FR	Occitanie	44.018	1.354	52
+Albi	อาลบี	FR	Occitanie	43.930	2.148	52
+Welland	uerando	CA	Ontario	42.983	-79.250	52
+Wakefield	Uehjkfild	US	New York	40.898	-73.852	52
+Albany	ออลบานี	US	Oregon	44.637	-123.106	52
+Ban Lak Song	บ้านหลักสอง	TH	Bangkok	13.689	100.398	52
+Hoffman Estates	ฮอฟแมน เอสเตทส์	US	Illinois	42.043	-88.080	52
+Roskilde	รอสกิลด์	DK	Zealand	55.642	12.080	52
+Palm Desert	ปาล์มดีเซิร์ท	US	California	33.723	-116.377	52
+Bad Homburg vor der Höhe	บัดฮอมบูร์กฟอร์เดอร์เฮอเออ	DE	Hesse	50.227	8.618	52
+Joplin	จอปลิน	US	Missouri	37.084	-94.513	52
+Calvià	กัลบีอา	ES	Balearic Islands	39.566	2.506	52
+Segovia	เซโกเบีย	ES	Castille and León	40.948	-4.118	52
+Futtsu	ฟุตสึ	JP	Chiba	35.311	139.819	52
+Maha Sarakham	มหาสารคาม	TH	Maha Sarakham	16.185	103.301	52
+Welwyn Garden City	Uehlin-Garden-Siti	GB	England	51.802	-0.207	52
+Miura	มิอุระ	JP	Kanagawa	35.140	139.619	51
+Châlons-en-Champagne	ชาลง-อ็อง-ช็องปาญ	FR	Grand Est	48.954	4.367	51
+Tigard	ไทการ์ด	US	Oregon	45.431	-122.771	51
+Phra Nakhon	พระนคร	TH	Bangkok	13.765	100.499	51
+Pom Prap Sattru Phai	ป้อมปราบศัตรูพ่าย	TH	Bangkok	13.758	100.513	51
+Buckeye	บุคเคเย	US	Arizona	33.370	-112.584	51
+Phra Nakhon Si Ayutthaya	พระนครศรีอยุธยา	TH	Phra Nakhon Si Ayutthaya	14.352	100.577	51
+Phra Nakhon Si Ayutthaya	เทศบาลนครพระนครศรีอยุธยา	TH	Phra Nakhon Si Ayutthaya	14.352	100.577	51
+Saint-Malo	แซ็ง-มาโล	FR	Brittany	48.647	-2.009	51
+Phetchabun	เพชรบูรณ์	TH	Phetchabun	16.419	101.161	51
+Yūki	ยูกิ	JP	Ibaraki	36.300	139.883	51
+Passau	พาสเซา	DE	Bavaria	48.566	13.431	51
+Cumbernauld	คัมเบอร์นอลด์	GB	Scotland	55.947	-3.991	51
+Speyer	ชไปเออร์	DE	Rheinland-Pfalz	49.321	8.431	50
+Midori	มิโดะริ	JP	Gunma	36.445	139.284	50
+Harrisburg	แฮร์ริสเบิร์ก	US	Pennsylvania	40.274	-76.884	50
+Poway	โพเวย์	US	California	32.963	-117.036	50
+Tateyama	ทะเตะยะมะ	JP	Chiba	34.983	139.867	50
+Ko Samui	เกาะสมุย	TH	Surat Thani	9.536	99.936	50
+Uelzen		DE	Lower Saxony	52.964	10.567	35
+Uekimachi-mōno		JP	Kumamoto	32.900	130.689	32
+Übach-Palenberg	UEbach-Palenberg	DE	North Rhine-Westphalia	50.918	6.123	26
+Uenohara		JP	Yamanashi	35.617	139.117	23
+Uetersen		DE	Schleswig-Holstein	53.689	9.662	18
+Uerdingen		DE	North Rhine-Westphalia	51.355	6.639	18
+Ürgüp	UErguep	TR	Nevşehir Province	38.630	34.912	17
+Uetake		JP	Saitama	36.214	139.099	13
+Üllő	UEllo	HU	Pest County	47.388	19.355	12
+Ueckermünde		DE	Mecklenburg-Vorpommern	53.738	14.045	11
+Ueckermünde	Ueckermuende	DE	Mecklenburg-Vorpommern	53.738	14.045	11
+Uejima		JP	Kumamoto	32.741	130.747	10
+Uedem		DE	North Rhine-Westphalia	51.665	6.274	9
+Überruhr-Holthausen	UEberruhr-Holthausen	DE	North Rhine-Westphalia	51.418	7.085	8
+Uetze		DE	Lower Saxony	52.465	10.205	8
+Uetendorf		CH	Bern	46.774	7.573	6
+Uelsen		DE	Lower Saxony	52.494	6.883	5
+Ueno		JP	Tokyo	35.705	139.774	4
+Uetikon		CH	Zurich	47.264	8.679	3
+Uehlfeld		DE	Bavaria	49.671	10.720	3
+Uebigau		DE	Brandenburg	51.594	13.300	2
+Üsküp	UEskuep	TR	Kırklareli	41.736	27.405	2
+Ueberstorf		CH	Fribourg	46.866	7.310	2
+Üçtepe	UEctepe	TR	Diyarbakır Province	37.826	40.544	2
+Uettingen		DE	Bavaria	49.795	9.731	2
+Uerikon		CH	Zurich	47.237	8.757	2
+Üçtepe	UEctepe	TR	Mersin	36.591	34.236	1
+Üçpınar	UEcpinar	TR	Manisa	38.734	27.362	1
+Uerkheim		CH	Aargau	47.304	8.023	1
+Üçkavak	UEckavak	TR	Mardin	37.495	40.969	1
+Uelversheim		DE	Rheinland-Pfalz	49.810	8.289	1
+Übelbach	UEbelbach	AT	Styria	47.225	15.236	1
+Uenglingen		DE	Saxony-Anhalt	52.618	11.812	1
+Ülenurme	UElenurme	EE	Tartu	58.316	26.725	1
+Uehrde		DE	Lower Saxony	52.099	10.765	1
+Uetikon / Grossdorf		CH	Zurich	47.267	8.678	1
+Ückeritz	UEckeritz	DE	Mecklenburg-Vorpommern	53.923	13.185	1
+Üçyol	UEcyol	TR	Düzce	40.833	31.048	1
+Uetikon / Chlidorf		CH	Zurich	47.264	8.683	1
+Uebersyren		LU	Luxembourg	49.632	6.277	1
+Übersbach	UEbersbach	AT	Styria	47.023	16.055	1
+Üçtepe	UEctepe	TR	Adana	37.373	35.488	1
+Uersfeld		DE	Rheinland-Pfalz	50.250	7.017	1
+Uelen		RU	Chukotka	66.160	-169.810	1
+Übersaxen	UEbersaxen	AT	Vorarlberg	47.253	9.671	1
+Üçevler	UEcevler	TR	Mardin	37.193	40.618	1
+Uebernthal		DE	Hesse	50.721	8.426	1
+Ürküt	UErkuet	TR	Ağrı	39.107	42.948	1
+Uelvesbüll		DE	Schleswig-Holstein	54.415	8.924	0
+Ueß		DE	Rheinland-Pfalz	50.250	6.933	0
+Uebeschi		CH	Bern	46.738	7.556	0
+Ümraniye	UEmraniye	TR	Istanbul	41.033	29.101	0
+Üydzen	UEydzen	MN	Ömnögovĭ	44.082	106.870	0
+Üzümlü	UEzuemlue	TR	Konya	37.541	31.604	0
+Üçdam	UEcdam	TR	Tunceli	39.563	40.176	0
+Üçpınar	UEcpinar	TR	Konya	37.134	32.261	0

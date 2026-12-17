@@ -1,0 +1,2254 @@
+Alexandria	arekusandoria	EG	Alexandria	31.202	29.916	5264
+Cape Town	Ar Chab	ZA	Western Cape	-33.926	18.423	4773
+Riyadh	Ar Riyadh	SA	Riyadh Region	24.688	46.722	4206
+Riyadh	Ar-Riaad	SA	Riyadh Region	24.688	46.722	4206
+Riyadh	Ar-Rijad	SA	Riyadh Region	24.688	46.722	4206
+Riyadh	Ar-Riyad	SA	Riyadh Region	24.688	46.722	4206
+Riyadh	Ar-Riyod	SA	Riyadh Region	24.688	46.722	4206
+Ürümqi	arwmchy	CN	Xinjiang	43.801	87.600	4054
+Algiers	Argel	DZ	Algiers	36.732	3.087	2364
+Algiers	Argier	DZ	Algiers	36.732	3.087	2364
+Algiers	Arhel	DZ	Algiers	36.732	3.087	2364
+Algiers	Arjel	DZ	Algiers	36.732	3.087	2364
+Algiers	Arxel	DZ	Algiers	36.732	3.087	2364
+Algiers	aruje	DZ	Algiers	36.732	3.087	2364
+Aleppo	areppo	SY	Aleppo	36.201	37.161	2098
+Almaty	arumatoi	KZ	Almaty	43.252	76.912	1977
+Rabat	ar-Rabat	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Rabat	ar-Ribat	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Recife	Arrecife	BR	Pernambuco	-8.054	-34.881	1653
+Erbil	Arbeel	IQ	Erbil	36.191	44.009	1613
+Erbil	Arbela	IQ	Erbil	36.191	44.009	1613
+Erbil	Arbil	IQ	Erbil	36.191	44.009	1613
+Erbil	Arvila	IQ	Erbil	36.191	44.009	1613
+Erbil	arbyl	IQ	Erbil	36.191	44.009	1613
+Erbil	arubiru xian	IQ	Erbil	36.191	44.009	1613
+Harare	Arare	ZW	Harare	-17.828	31.053	1543
+Arequipa		PE	Arequipa	-16.399	-71.537	1196
+Arequipa	Arecipa	PE	Arequipa	-16.399	-71.537	1196
+Arequipa	Arehkipa	PE	Arequipa	-16.399	-71.537	1196
+Arequipa	Arekip	PE	Arequipa	-16.399	-71.537	1196
+Arequipa	Arekipa	PE	Arequipa	-16.399	-71.537	1196
+Arequipa	Arekipo	PE	Arequipa	-16.399	-71.537	1196
+Arequipa	Arikipa	PE	Arequipa	-16.399	-71.537	1196
+Arequipa	Ariqipa	PE	Arequipa	-16.399	-71.537	1196
+Arequipa	arekkippa	PE	Arequipa	-16.399	-71.537	1196
+Arequipa	arekvipa	PE	Arequipa	-16.399	-71.537	1196
+Arequipa	arkypa	PE	Arequipa	-16.399	-71.537	1196
+Arequipa	arykyba	PE	Arequipa	-16.399	-71.537	1196
+Arequipa	arykypa	PE	Arequipa	-16.399	-71.537	1196
+Prayagraj	arahabado	IN	Uttar Pradesh	25.445	81.843	1073
+Fort Worth	Arx Vorthensis	US	Texas	32.725	-97.321	1008
+Jerusalem	Ariel	IL	Jerusalem	31.769	35.216	972
+Arifwala		PK	Punjab	30.291	73.066	854
+Arifwala	Arifvala	PK	Punjab	30.291	73.066	854
+Hermosillo	armwsyw	MX	Sonora	29.089	-110.967	812
+Hermosillo	armwsyyw swnwra	MX	Sonora	29.089	-110.967	812
+Oran	Aran	DZ	Oran	35.699	-0.636	803
+Erzurum	Ard-ar-Rum	TR	Erzurum	39.909	41.277	768
+Erzurum	Arzan-ar-Rum	TR	Erzurum	39.909	41.277	768
+Erzurum	Arzirum	TR	Erzurum	39.909	41.277	768
+Erzurum	ard rwm	TR	Erzurum	39.909	41.277	768
+Erzurum	ardrwm	TR	Erzurum	39.909	41.277	768
+Erzurum	arzrwm	TR	Erzurum	39.909	41.277	768
+Al Ḩudaydah	arufudaida	YE	Al Hudaydah	14.798	42.955	735
+Aracaju		BR	Sergipe	-10.911	-37.072	665
+Aracaju	Arakazhu	BR	Sergipe	-10.911	-37.072	665
+Aracaju	Arakazu	BR	Sergipe	-10.911	-37.072	665
+Aracaju	Arasazhu	BR	Sergipe	-10.911	-37.072	665
+Aracaju	arakaju	BR	Sergipe	-10.911	-37.072	665
+Aracaju	arakajw	BR	Sergipe	-10.911	-37.072	665
+Al Aḩmadī	aruahamadi	KW	Al Aḩmadī	29.077	48.084	637
+Irkutsk	arkwtsk	RU	Irkutsk Oblast	52.296	104.291	624
+Arusha		TZ	Arusha	-3.367	36.683	618
+Arusha	Arusa	TZ	Arusha	-3.367	36.683	618
+Arusha	Aruscha	TZ	Arusha	-3.367	36.683	618
+Arusha	Aruso	TZ	Arusha	-3.367	36.683	618
+Arusha	arwsha	TZ	Arusha	-3.367	36.683	618
+Orūmīyeh	arwmyh	IR	West Azerbaijan	37.553	45.076	577
+Orūmīyeh	arwmyt	IR	West Azerbaijan	37.553	45.076	577
+Irbid	Arbela	JO	Irbid	32.556	35.850	569
+Irbid	arbd	JO	Irbid	32.556	35.850	569
+Orenburg	Arehnburg	RU	Orenburg Oblast	51.767	55.099	565
+Orenburg	Arenpur	RU	Orenburg Oblast	51.767	55.099	565
+Albuquerque	arubakaki	US	New Mexico	35.084	-106.651	565
+Ar Raqqah		SY	Raqqa	35.953	39.008	532
+Ar Raqqah	Ar-Rakka	SY	Raqqa	35.953	39.008	532
+Ar Raqqah	ara rakaha	SY	Raqqa	35.953	39.008	532
+Ar Raqqah	ara rakkaha	SY	Raqqa	35.953	39.008	532
+Ar Raqqah	ara raqqaha	SY	Raqqa	35.953	39.008	532
+Al Fayyum	Arsinoe	EG	Faiyum	29.310	30.842	519
+Atlanta	arr‌lanra nagaram	US	Georgia	33.749	-84.388	511
+Arāk		IR	Markazi	34.095	49.698	504
+Arāk	Arak - sawh	IR	Markazi	34.095	49.698	504
+Arāk	Arok	IR	Markazi	34.095	49.698	504
+Alor Setar	arosuta	MY	Kedah	6.121	100.360	418
+Ardabīl		IR	Ardabil Province	38.250	48.293	411
+Ardabīl	Ardabel	IR	Ardabil Province	38.250	48.293	411
+Ardabīl	Ardebil	IR	Ardabil Province	38.250	48.293	411
+Ardabīl	Artawil	IR	Ardabil Province	38.250	48.293	411
+Ardabīl	ardbyl	IR	Ardabil Province	38.250	48.293	411
+Arlington		US	Texas	32.736	-97.108	388
+Arlington	Arlin'nkton	US	Texas	32.736	-97.108	388
+Arlington	Arlingtan	US	Texas	32.736	-97.108	388
+Arlington	Arlingtn	US	Texas	32.736	-97.108	388
+Arlington	Arlingtona	US	Texas	32.736	-97.108	388
+Arlington	Arlingtonas	US	Texas	32.736	-97.108	388
+Arlington	Arlinqton	US	Texas	32.736	-97.108	388
+Arlington	arinton	US	Texas	32.736	-97.108	388
+Arlington	arlingtana	US	Texas	32.736	-97.108	388
+Arlington	arlintana	US	Texas	32.736	-97.108	388
+Arlington	arlynghtwn	US	Texas	32.736	-97.108	388
+Arlington	arlyngtwn  tgzas	US	Texas	32.736	-97.108	388
+Arlington	arlyngtwn  tygzas	US	Texas	32.736	-97.108	388
+Alanya	aran'ya	TR	Antalya	36.544	32.000	364
+Al Qadarif	arukadarifu	SD	Al Qaḑārif	14.035	35.383	364
+Aurora	arwra  klradw	US	Colorado	39.729	-104.832	359
+Arkhangel’sk		RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	Arcangel	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	Arcangelo	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	Archangel	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	Archangelsk	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	Arhangeljsk	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	Arhankeli	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	Arkangeli	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	Arkhangel's'k	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	Arkhangelsk	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	Arxanqelsk	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	arakhanjalasaka	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	arkahenjelska	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	arkhanglsk	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	arkhanjelaska	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	arkhanjlsk	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	arkھnjlsk	RU	Arkhangelskaya	64.546	40.552	350
+Arkhangel’sk	aruhangerisuku	RU	Arkhangelskaya	64.546	40.552	350
+Alicante	arikante	ES	Valencia	38.345	-0.481	349
+Orlando	aralyando	US	Florida	28.538	-81.379	335
+Alwar	aruwaru	IN	Rajasthan	27.562	76.625	323
+Hamburg-Nord	Arrondissement de Hambourg-Nord	DE	Hamburg	53.589	9.984	316
+Armenia		CO	Quindío Department	4.537	-75.673	304
+Armenia	Armenija	CO	Quindío Department	4.537	-75.673	304
+Armenia	Armeniya	CO	Quindío Department	4.537	-75.673	304
+Armenia	Arminia	CO	Quindío Department	4.537	-75.673	304
+Armenia	aramini'a	CO	Quindío Department	4.537	-75.673	304
+Armenia	armnstan	CO	Quindío Department	4.537	-75.673	304
+Armenia	armynya	CO	Quindío Department	4.537	-75.673	304
+Armenia	arumenia	CO	Quindío Department	4.537	-75.673	304
+Rosetta	Ar-Rasid	EG	Beheira	31.400	30.417	302
+Hamburg-Mitte	Arrondissement de Hambourg-Mitte	DE	Hamburg	53.550	10.017	301
+Århus		DK	Central Jutland	56.157	10.211	285
+Århus	Archous	DK	Central Jutland	56.157	10.211	285
+Århus	Arhuzo	DK	Central Jutland	56.157	10.211	285
+Århus	Arosar	DK	Central Jutland	56.157	10.211	285
+Artux		CN	Xinjiang	39.708	76.180	285
+Artux	Artush	CN	Xinjiang	39.708	76.180	285
+Strasbourg	Argentoratum	FR	Grand Est	48.584	7.746	275
+Ar Rayyān		QA	Baladiyat ar Rayyan	25.292	51.424	272
+Ar Rayyān	Ar-Rajan	QA	Baladiyat ar Rayyan	25.292	51.424	272
+Ar Rayyān	Ar-Rajjan	QA	Baladiyat ar Rayyan	25.292	51.424	272
+Ar Rayyān	ara raiyana	QA	Baladiyat ar Rayyan	25.292	51.424	272
+Ar Rayyān	ara rayyana	QA	Baladiyat ar Rayyan	25.292	51.424	272
+Ar Rayyān	arrayan	QA	Baladiyat ar Rayyan	25.292	51.424	272
+Ar Rayyān	arryan	QA	Baladiyat ar Rayyan	25.292	51.424	272
+Russeifa	Ar-Rusajfa	JO	Zarqa	32.018	36.046	268
+Russeifa	ar-Rusayfa	JO	Zarqa	32.018	36.046	268
+Russeifa	ar-Russayfah	JO	Zarqa	32.018	36.046	268
+Jersey City	Arissheck	US	New Jersey	40.728	-74.078	264
+Arrah		IN	Bihar	25.556	84.663	261
+Arrah	Ara	IN	Bihar	25.556	84.663	261
+Arrah	Arrakh	IN	Bihar	25.556	84.663	261
+Arrah	araraha	IN	Bihar	25.556	84.663	261
+Fort Wayne	Arx Vainensis	US	Indiana	41.131	-85.129	260
+Embu das Artes	Artes	BR	São Paulo	-23.649	-46.852	260
+Irvine	arfayn	US	California	33.669	-117.823	257
+Irvine	arwayn	US	California	33.669	-117.823	257
+Irvine	arwayn  kalyfrnya	US	California	33.669	-117.823	257
+Altona	Arrondissement dAltona	DE	Hamburg	53.550	9.933	250
+Arapiraca		BR	Alagoas	-9.752	-36.661	244
+Arapiraca	Arapiraka	BR	Alagoas	-9.752	-36.661	244
+Arica		CL	Arica y Parinacota Region	-18.476	-70.301	242
+Arica	Areka	CL	Arica y Parinacota Region	-18.476	-70.301	242
+Arica	Arika	CL	Arica y Parinacota Region	-18.476	-70.301	242
+Arica	aryka	CL	Arica y Parinacota Region	-18.476	-70.301	242
+Irving	arabhim	US	Texas	32.814	-96.949	237
+Paris 15 Vaugirard	Arrondissement de Vaugirard	FR	Île-de-France	48.841	2.300	230
+Ordu	ardu	TR	Ordu	40.978	37.890	229
+Ordu	ardw	TR	Ordu	40.978	37.890	229
+Ramadi	Ar Ramadi	IQ	Anbar	33.421	43.308	224
+Erfurt	arfwrt	DE	Thuringia	50.977	11.035	219
+Arakawa		JP	Tokyo	35.738	139.780	217
+Arakawa	Arakava	JP	Tokyo	35.738	139.780	217
+Arakawa	Arakawa City	JP	Tokyo	35.738	139.780	217
+Archway		GB	England	51.567	-0.134	216
+Archway	Arkkhuai	GB	England	51.567	-0.134	216
+Arroyo Naranjo		CU	Havana	23.038	-82.377	210
+Arroyo Naranjo	Arrojo Narankho	CU	Havana	23.038	-82.377	210
+Araçatuba		BR	São Paulo	-21.209	-50.433	208
+Araçatuba	Arasatuba	BR	São Paulo	-21.209	-50.433	208
+Arlington		US	Virginia	38.881	-77.104	208
+Arlington	Arlingtonas	US	Virginia	38.881	-77.104	208
+Arlington	arinton	US	Virginia	38.881	-77.104	208
+Little Rock	Arkopolis	US	Arkansas	34.746	-92.290	203
+Arba Minch		ET	South Ethiopia Regional State	6.033	37.550	201
+Arba Minch	Arba Mench	ET	South Ethiopia Regional State	6.033	37.550	201
+Arba Minch	Arba Mintch	ET	South Ethiopia Regional State	6.033	37.550	201
+Arba Minch	Arba-Mynch	ET	South Ethiopia Regional State	6.033	37.550	201
+Arba Minch	Arbbaa Mincce	ET	South Ethiopia Regional State	6.033	37.550	201
+Armavir		RU	Krasnodar Krai	44.998	41.115	200
+Armavir	Aramir	RU	Krasnodar Krai	44.998	41.115	200
+Armavir	Armavir i Russland	RU	Krasnodar Krai	44.998	41.115	200
+Armavir	Armavira	RU	Krasnodar Krai	44.998	41.115	200
+Armavir	Armaviras	RU	Krasnodar Krai	44.998	41.115	200
+Armavir	Armawir	RU	Krasnodar Krai	44.998	41.115	200
+Armavir	armafyr	RU	Krasnodar Krai	44.998	41.115	200
+Armavir	armawyr	RU	Krasnodar Krai	44.998	41.115	200
+Armavir	armawyr  rws	RU	Krasnodar Krai	44.998	41.115	200
+Armavir	armawyr  rwsyh	RU	Krasnodar Krai	44.998	41.115	200
+Armavir	arumavuiru	RU	Krasnodar Krai	44.998	41.115	200
+Arīsh		EG	North Sinai	31.132	33.798	199
+Arīsh	Arisas	EG	North Sinai	31.132	33.798	199
+Arīsh	arishu	EG	North Sinai	31.132	33.798	199
+Arnavutköy		TR	Istanbul	41.184	28.740	198
+Arnavutköy	Arnavutkoej	TR	Istanbul	41.184	28.740	198
+Arnavutköy	Arnavutkoey	TR	Istanbul	41.184	28.740	198
+Almería	arumeria	ES	Andalusia	36.838	-2.460	197
+Alcalá de Henares	arukara・de・enaresu	ES	Madrid	40.482	-3.360	194
+Haridwar	arittuvar	IN	Uttarakhand	29.948	78.160	186
+Paris 20 Ménilmontant	Arrondissement de Menilmontant	FR	Île-de-France	48.865	2.398	185
+Paris 18 Buttes-Montmartre	Arrondissement de la Butte-Montmartre	FR	Île-de-France	48.892	2.344	183
+Oradea	Aradzja	RO	Bihor County	47.046	21.918	183
+Araguaína		BR	Tocantins	-7.191	-48.207	183
+Araure		VE	Portuguesa	9.581	-69.239	182
+Paris 13 Gobelins	Arrondissement des Gobelins	FR	Île-de-France	48.832	2.356	181
+Kasama	Arcidiocesi di Kasama	ZM	Northern Province	-10.213	31.181	180
+Paris 19 Buttes-Chaumont	Arrondissement des Buttes-Chaumont	FR	Île-de-France	48.882	2.382	179
+Paris 13e Arrondissement	Arrondissement	FR	Île-de-France	48.826	2.360	178
+Saint-Étienne	Armes-Ville	FR	Auvergne-Rhône-Alpes	45.434	4.390	176
+Albacete	arubasete	ES	Castille-La Mancha	38.994	-1.856	173
+Alcorcón	arukorukon	ES	Madrid	40.346	-3.825	172
+Arad		RO	Arad County	46.183	21.317	169
+Arad	Aradia	RO	Arad County	46.183	21.317	169
+Arad	Aradinum Vetus	RO	Arad County	46.183	21.317	169
+Araraquara		BR	São Paulo	-21.794	-48.176	168
+Araraquara	Ararakuara	BR	São Paulo	-21.794	-48.176	168
+Araraquara	Ararakvara	BR	São Paulo	-21.794	-48.176	168
+Al-Junaynah	arujunaina	SD	Western Darfur	13.453	22.447	163
+Arnhem		NL	Gelderland	51.980	5.911	162
+Arnhem	Arecanum	NL	Gelderland	51.980	5.911	162
+Arnhem	Arnem	NL	Gelderland	51.980	5.911	162
+Arnhem	Arnema	NL	Gelderland	51.980	5.911	162
+Arnhem	Arnheim	NL	Gelderland	51.980	5.911	162
+Arnhem	Arnhemas	NL	Gelderland	51.980	5.911	162
+Arnhem	Arnhemia	NL	Gelderland	51.980	5.911	162
+Arnhem	Arnhim	NL	Gelderland	51.980	5.911	162
+Arnhem	aranahema	NL	Gelderland	51.980	5.911	162
+Arnhem	arnahema	NL	Gelderland	51.980	5.911	162
+Arnhem	arnemi	NL	Gelderland	51.980	5.911	162
+Arnhem	arnhm	NL	Gelderland	51.980	5.911	162
+Arnhem	arnhym	NL	Gelderland	51.980	5.911	162
+Arnhem	arnm	NL	Gelderland	51.980	5.911	162
+Arnhem	arnہym	NL	Gelderland	51.980	5.911	162
+Araucária		BR	Paraná	-25.593	-49.410	162
+Araucária	Araukarija	BR	Paraná	-25.593	-49.410	162
+Alexandria	arekusandoria	US	Virginia	38.805	-77.047	159
+Paris 16 Passy	Arrondissement de Passy	FR	Île-de-France	48.864	2.277	159
+Paris 17 Batignolles-Monceau	Arrondissement des Batignolles-Monceau	FR	Île-de-France	48.883	2.322	159
+Bordj Bou Arreridj	Arreridj	DZ	Bordj Bou Arréridj	36.074	4.761	159
+Arif Wala		PK	Balochistan	26.325	66.296	157
+Arif Wala	Arif Uala	PK	Balochistan	26.325	66.296	157
+Ereğli	Arakli	TR	Konya	37.513	34.047	156
+Ereğli	arghly	TR	Konya	37.513	34.047	156
+Örebro	arybrw	SE	Örebro	59.274	15.207	156
+Ar Ramthā		JO	Irbid	32.559	36.008	156
+Erzincan	Arzanjan	TR	Erzincan	39.739	39.490	151
+Erzincan	Arznkay	TR	Erzincan	39.739	39.490	151
+Erzincan	arznjan	TR	Erzincan	39.739	39.490	151
+Erzincan	arzynjan	TR	Erzincan	39.739	39.490	151
+Badajoz	Ara Pacis Augustalis	ES	Extremadura	38.878	-6.971	151
+Ārabī		ET	Somali	9.963	42.493	149
+Arganzuela		ES	Madrid	40.400	-3.696	149
+Arganzuela	Argansuehla	ES	Madrid	40.400	-3.696	149
+Arganzuela	Argansuela	ES	Madrid	40.400	-3.696	149
+Arganzuela	Arganzuela distritu	ES	Madrid	40.400	-3.696	149
+Arganzuela	Arganzuelo	ES	Madrid	40.400	-3.696	149
+Arganzuela	arugansuera	ES	Madrid	40.400	-3.696	149
+Rimini	Ariminum	IT	Emilia-Romagna	44.058	12.565	149
+Arar		SA	Northern Borders Region	30.975	41.038	149
+Arar	Ara`ar	SA	Northern Borders Region	30.975	41.038	149
+Arar	Aruar	SA	Northern Borders Region	30.975	41.038	149
+Arar	arara	SA	Northern Borders Region	30.975	41.038	149
+Arar	araru	SA	Northern Borders Region	30.975	41.038	149
+Iruma	arwma	JP	Saitama	35.818	139.368	147
+Urganch	arjnch	UZ	Xorazm Region	41.552	60.631	145
+Urganch	arjnj	UZ	Xorazm Region	41.552	60.631	145
+Le Mans	Ar Mans	FR	Pays de la Loire	48.002	0.203	145
+Paris 11e Arrondissement	Arrondissement	FR	Île-de-France	48.858	2.380	144
+Limoges	Archaia Ismaros	FR	New Aquitaine	45.834	1.248	141
+Orange	arenja	US	California	33.788	-117.853	141
+Paris 12e Arrondissement	Arrondissement	FR	Île-de-France	48.835	2.435	140
+Sarh	Archambault	TD	Moyen-Chari	9.146	18.383	139
+Paris 11 Popincourt	Arrondissement de Popincourt	FR	Île-de-France	48.857	2.380	138
+Paris 12 Reuilly	Arrondissement de Reuilly	FR	Île-de-France	48.841	2.388	138
+Araruama		BR	Rio de Janeiro	-22.873	-42.343	138
+Larache	araishu	MA	Tanger-Tetouan-Al Hoceima	35.193	-6.156	137
+Paris 14 Observatoire	Arrondissement de l'Observatoire	FR	Île-de-France	48.833	2.326	136
+Araras		BR	São Paulo	-22.357	-47.384	136
+San Nicolás de los Arroyos	Arroyos	AR	Buenos Aires	-33.334	-60.211	134
+Olmaliq	arumariku	UZ	Tashkent Region	40.845	69.598	133
+Arcahaie		HT	Ouest	18.770	-72.512	130
+Arcahaie	Archaie	HT	Ouest	18.770	-72.512	130
+Arcahaie	Arkakhaie	HT	Ouest	18.770	-72.512	130
+Al Bayḑā’	aru・baida	LY	Al Jabal al Akhdar	32.763	21.755	129
+Győr	Arrabona	HU	Győr-Moson-Sopron	47.683	17.635	129
+Västerås	Arosia	SE	Västmanland	59.616	16.553	128
+East Los Angeles	Arevelyan Los Anjeles	US	California	34.024	-118.172	126
+Vilkhivskyi	Artemivs'kij	UA	Luhansk	48.543	39.282	126
+Vilkhivskyi	Artemivs'kij rajon	UA	Luhansk	48.543	39.282	126
+Vilkhivskyi	Artemivskyi	UA	Luhansk	48.543	39.282	126
+Vilkhivskyi	Artemivskyi rayon	UA	Luhansk	48.543	39.282	126
+Ālā'ĕr	Aral	CN	Xinjiang	40.542	81.266	126
+Ālā'ĕr	Aral'skoe	CN	Xinjiang	40.542	81.266	126
+Arapongas		BR	Paraná	-23.419	-51.424	125
+Ağrı	ari	TR	Ağrı	39.715	43.040	124
+Ağrı	aru	TR	Ağrı	39.715	43.040	124
+Alberton	arubaton	ZA	Gauteng	-26.268	28.122	122
+Algeciras	aruheshirasu	ES	Andalusia	36.133	-5.451	121
+Allentown	arentaun	US	Pennsylvania	40.608	-75.490	120
+Orekhovo-Zuyevo	Arehkhava-Zueva	RU	Moscow Oblast	55.812	38.992	120
+Orekhovo-Zuyevo	arykhwfw-zwyfw	RU	Moscow Oblast	55.812	38.992	120
+Rustaq	Ar Rustaq	OM	Al Batinah South	23.391	57.424	120
+Arabkir		AM	Yerevan	40.206	44.504	119
+Port Dickson	Arang Arang Anchorage	MY	Negeri Sembilan	2.525	101.797	119
+Port Dickson	Arang-Arang	MY	Negeri Sembilan	2.525	101.797	119
+Araxá		BR	Minas Gerais	-19.593	-46.941	119
+Araxá	Arasha	BR	Minas Gerais	-19.593	-46.941	119
+Torrejón de Ardoz	Ardoz	ES	Madrid	40.455	-3.470	118
+Araguari		BR	Minas Gerais	-18.647	-48.187	118
+Araguari	Araguary	BR	Minas Gerais	-18.647	-48.187	118
+Araguari	Aragvaris	BR	Minas Gerais	-18.647	-48.187	118
+Punta Arenas	Arenas	CL	Region of Magallanes	-53.163	-70.909	117
+Ann Arbor	Arbaro de Ana	US	Michigan	42.278	-83.741	117
+Ann Arbor	Arbor	US	Michigan	42.278	-83.741	117
+Dinaig	Ara Rancheria	PH	Autonomous Region in Muslim Mindanao	7.170	124.208	117
+Moncloa-Aravaca	Aravaca	ES	Madrid	40.435	-3.732	117
+Orléans	Arlean	FR	Centre-Val de Loire	47.902	1.904	116
+Alcobendas	arukobendasu	ES	Madrid	40.547	-3.642	116
+East Harlem	Arevelyan Harlem	US	New York	40.795	-73.942	116
+Ar Rifā‘		BH	Southern Governorate	26.130	50.555	115
+Arvada		US	Colorado	39.803	-105.087	115
+Arvada	Arvadae	US	Colorado	39.803	-105.087	115
+Arvada	Arvado	US	Colorado	39.803	-105.087	115
+Arvada	Arveda	US	Colorado	39.803	-105.087	115
+Arvada	arbhada	US	Colorado	39.803	-105.087	115
+Arvada	arfada	US	Colorado	39.803	-105.087	115
+Arvada	arvada  kwlwradw	US	Colorado	39.803	-105.087	115
+Arvada	arvhada	US	Colorado	39.803	-105.087	115
+Arvada	arwada  klradw	US	Colorado	39.803	-105.087	115
+Arvada	arwada  kwlwradw	US	Colorado	39.803	-105.087	115
+Lasnamäe	Arrondissement de Lasnamaee	EE	Harjumaa	59.434	24.860	115
+Lasnamäe	Arrondissement de Lasnamäe	EE	Harjumaa	59.434	24.860	115
+Aryanah		TN	Ariana Governorate	36.860	10.193	114
+Aryanah	Ar'jana	TN	Ariana Governorate	36.860	10.193	114
+Aryanah	Ariana	TN	Ariana Governorate	36.860	10.193	114
+Aryanah	Arjana	TN	Ariana Governorate	36.860	10.193	114
+Aryanah	ari'ana	TN	Ariana Governorate	36.860	10.193	114
+Aryanah	ariyana	TN	Ariana Governorate	36.860	10.193	114
+Aryanah	ariyanaha	TN	Ariana Governorate	36.860	10.193	114
+Aryanah	aryanh	TN	Ariana Governorate	36.860	10.193	114
+Aryanah	aryant	TN	Ariana Governorate	36.860	10.193	114
+Aryanah	aryanہ	TN	Ariana Governorate	36.860	10.193	114
+Arsuz		TR	Hatay	36.413	35.890	110
+Arsuz	Arsus	TR	Hatay	36.413	35.890	110
+Arsuz	Aruz	TR	Hatay	36.413	35.890	110
+Arzamas		RU	Nizhny Novgorod Oblast	55.396	43.838	109
+Arzamas	Arsamas	RU	Nizhny Novgorod Oblast	55.396	43.838	109
+Arzamas	Arsamassium	RU	Nizhny Novgorod Oblast	55.396	43.838	109
+Arzamas	Arzamasas	RU	Nizhny Novgorod Oblast	55.396	43.838	109
+Arzamas	Arzamass	RU	Nizhny Novgorod Oblast	55.396	43.838	109
+Arzamas	Arzamasz	RU	Nizhny Novgorod Oblast	55.396	43.838	109
+Arzamas	aruzamasu	RU	Nizhny Novgorod Oblast	55.396	43.838	109
+Broken Arrow	Arrow	US	Oklahoma	36.053	-95.791	107
+Arlit		NE	Agadez	18.737	7.385	106
+Arlit	Arhli	NE	Agadez	18.737	7.385	106
+Arlit	Arlitas	NE	Agadez	18.737	7.385	106
+Arlit	aritto	NE	Agadez	18.737	7.385	106
+Arlit	arlyt	NE	Agadez	18.737	7.385	106
+Alchevsk	aruchefusuku	UA	Luhansk	48.469	38.797	106
+Arjawinangun		ID	West Java	-6.645	108.410	106
+Arjawinangun	Ardjawinangoen	ID	West Java	-6.645	108.410	106
+Arjawinangun	Ardjawinangoen-Koelan	ID	West Java	-6.645	108.410	106
+Arjawinangun	Ardjawinangun	ID	West Java	-6.645	108.410	106
+Arjawinangun	Arjavinangun	ID	West Java	-6.645	108.410	106
+Artur Alvim		BR	São Paulo	-23.540	-46.486	105
+Erlangen	arlangn	DE	Bavaria	49.591	11.008	103
+Erlangen	arlnjn	DE	Bavaria	49.591	11.008	103
+Erlangen	arlynjn	DE	Bavaria	49.591	11.008	103
+Artëm		RU	Primorye	43.358	132.191	102
+Artëm	Artiom	RU	Primorye	43.358	132.191	102
+Artëm	Artjom	RU	Primorye	43.358	132.191	102
+Artëm	Artyom	RU	Primorye	43.358	132.191	102
+Pôr do Sol	Aris Por do Sol	BR	Federal District	-15.855	-48.124	102
+Argenteuil		FR	Île-de-France	48.948	2.247	101
+Argenteuil	Arzhantej	FR	Île-de-France	48.948	2.247	101
+Argenteuil	Arzhentoj	FR	Île-de-France	48.948	2.247	101
+Argenteuil	arujantouiyu	FR	Île-de-France	48.948	2.247	101
+Orihuela	aryhwyla	ES	Valencia	38.085	-0.944	101
+Errachidia	Ar-Raszidijja	MA	Drâa-Tafilalet	31.931	-4.427	101
+Errachidia	ar-Rachidiya	MA	Drâa-Tafilalet	31.931	-4.427	101
+Arezzo		IT	Tuscany	43.463	11.881	101
+Arezzo	Arecco	IT	Tuscany	43.463	11.881	101
+al-Yarmūk	ardwgah yrmwk	SY	Damascus Governorate	33.470	36.302	100
+Allen	aren	US	Texas	33.103	-96.671	98
+Arsi Negele		ET	Oromiya	7.355	38.675	98
+Erdenet	ardenaita	MN	Orhon	49.033	104.083	98
+Erdenet	ardnt	MN	Orhon	49.033	104.083	98
+Erdenet	ardnyt	MN	Orhon	49.033	104.083	98
+Ariquemes		BR	Rondônia	-9.913	-63.041	97
+Ariquemes	Arikemes	BR	Rondônia	-9.913	-63.041	97
+Ariquemes	Arikemis	BR	Rondônia	-9.913	-63.041	97
+Ariquemes	arikoyemesa	BR	Rondônia	-9.913	-63.041	97
+Yuma	Arizona City	US	Arizona	32.725	-114.624	96
+Yuma	Arizonia	US	Arizona	32.725	-114.624	96
+Alkmaar	arukumaru	NL	North Holland	52.632	4.749	95
+Aracruz		BR	Espírito Santo	-19.820	-40.273	95
+Aracruz	Arakrus	BR	Espírito Santo	-19.820	-40.273	95
+Arden-Arcade		US	California	38.602	-121.379	92
+Arden-Arcade	Arden-Arcade CDP	US	California	38.602	-121.379	92
+Arden-Arcade	Arden-Arkejd	US	California	38.602	-121.379	92
+Arden-Arcade	ardena'arkeda	US	California	38.602	-121.379	92
+Arden-Arcade	ardn arkyd	US	California	38.602	-121.379	92
+Arden-Arcade	ardn arkyd  kalyfwrnya	US	California	38.602	-121.379	92
+Alessandria	aressandoria	IT	Piedmont	44.909	8.610	92
+Alessandria	aressandoria xian	IT	Piedmont	44.909	8.610	92
+Erciş	Arces	TR	Van	39.026	43.360	92
+Erciş	Arcis	TR	Van	39.026	43.360	92
+Erciş	Ardzesh	TR	Van	39.026	43.360	92
+Arujá		BR	São Paulo	-23.396	-46.321	91
+Lüleburgaz	Arcadiopolis	TR	Kırklareli	41.402	27.357	91
+Lüleburgaz	Arkadioupolis	TR	Kırklareli	41.402	27.357	91
+Araripina		BR	Pernambuco	-7.576	-40.498	91
+Fort-de-France	Arx Gallica	MQ	Martinique	14.604	-61.074	90
+Aricanduva		BR	São Paulo	-23.574	-46.516	90
+Fūlād Shahr	Arya Shahr	IR	Isfahan	32.487	51.397	88
+Al Bahah	arubaha	SA	Al Bahah Region	20.013	41.468	88
+Sarov	Arzamas-16	RU	Nizhny Novgorod Oblast	54.948	43.315	88
+Arayat		PH	Central Luzon	15.150	120.770	88
+Arecibo		PR	Arecibo	18.472	-66.716	88
+Arecibo	Arecivo	PR	Arecibo	18.472	-66.716	88
+Arecibo	Arezibo	PR	Arecibo	18.472	-66.716	88
+Arecibo	Ariezibo	PR	Arecibo	18.472	-66.716	88
+Arecibo	Arrec2 bo	PR	Arecibo	18.472	-66.716	88
+Arecibo	Arresibo	PR	Arecibo	18.472	-66.716	88
+Arecibo	areshibo	PR	Arecibo	18.472	-66.716	88
+Arecibo	aresibo	PR	Arecibo	18.472	-66.716	88
+Arecibo	arsybw	PR	Arecibo	18.472	-66.716	88
+Arecibo	arysybw	PR	Arecibo	18.472	-66.716	88
+Aruppukkottai		IN	Tamil Nadu	9.510	78.096	88
+Al Farwānīyah	arufaruwaniya	KW	Al Farwaniyah	29.277	47.959	87
+Ar Rumaylah		AE	Ajman	25.403	55.433	86
+Arauca		CO	Arauca Department	7.085	-70.759	86
+Arauca	Arauka	CO	Arauca Department	7.085	-70.759	86
+Arauca	Arauko	CO	Arauca Department	7.085	-70.759	86
+Arauca	Arausa	CO	Arauca Department	7.085	-70.759	86
+Arauca	ara'uka	CO	Arauca Department	7.085	-70.759	86
+Arauca	arawka	CO	Arauca Department	7.085	-70.759	86
+Arauca	arawka  arawka	CO	Arauca Department	7.085	-70.759	86
+Arauca	araywka	CO	Arauca Department	7.085	-70.759	86
+Al Marj	aru・maruji	LY	Al Marj	32.493	20.829	85
+Āreka		ET	South Ethiopia Regional State	7.067	37.700	84
+Āreka	Arakka	ET	South Ethiopia Regional State	7.067	37.700	84
+Āreka	Areka Ancheto	ET	South Ethiopia Regional State	7.067	37.700	84
+Paris 10 Entrepôt	Arrondissement de l'Enclos-Saint-Laurent	FR	Île-de-France	48.871	2.356	84
+Pori	Arctopolis	FI	Satakunta	61.481	21.785	83
+Arcoverde		BR	Pernambuco	-8.419	-37.054	82
+Arcoverde	Arkoverdi	BR	Pernambuco	-8.419	-37.054	82
+Ar Rass		SA	Al-Qassim Region	25.869	43.497	82
+Ar Rass	Ar Pas	SA	Al-Qassim Region	25.869	43.497	82
+Ar Rass	Ar Rasa	SA	Al-Qassim Region	25.869	43.497	82
+Ar Rass	Ar Rasas	SA	Al-Qassim Region	25.869	43.497	82
+Ar Rass	ara rasa	SA	Al-Qassim Region	25.869	43.497	82
+Ar Rass	arasu	SA	Al-Qassim Region	25.869	43.497	82
+Yirga ‘Alem	arghalm	ET	Sidama Region	6.750	38.417	82
+Yirga ‘Alem	arjalm	ET	Sidama Region	6.750	38.417	82
+Bakhmut	Artemivs'k	UA	Donetsk	48.594	37.999	80
+Bakhmut	Artemivsk	UA	Donetsk	48.594	37.999	80
+Bakhmut	Artemovsk	UA	Donetsk	48.594	37.999	80
+Bakhmut	Artemovskiy	UA	Donetsk	48.594	37.999	80
+Bakhmut	Artemowsk	UA	Donetsk	48.594	37.999	80
+Bakhmut	Artyomovsk	UA	Donetsk	48.594	37.999	80
+Arakkonam		IN	Tamil Nadu	13.084	79.671	79
+Arakkonam	Arkonam	IN	Tamil Nadu	13.084	79.671	79
+Arāria		IN	Bihar	26.149	87.513	79
+Arāria	Ararija	IN	Bihar	26.149	87.513	79
+Arāria	arariya	IN	Bihar	26.149	87.513	79
+Arāria	ararya	IN	Bihar	26.149	87.513	79
+Arāria	arryہ	IN	Bihar	26.149	87.513	79
+Armant		EG	Qena	25.620	32.543	79
+Armant	Armanat	EG	Qena	25.620	32.543	79
+Armant	Armant Gharb	EG	Qena	25.620	32.543	79
+Armant	armnt	EG	Qena	25.620	32.543	79
+Alameda	arameda	US	California	37.771	-122.261	79
+Arona		ES	Canary Islands	28.100	-16.681	79
+Arona	Arona pa Tenerife	ES	Canary Islands	28.100	-16.681	79
+Arona	arwna  asbanya	ES	Canary Islands	28.100	-16.681	79
+Arraiján		PA	Panamá Oeste Province	8.940	-79.640	77
+La Rochelle	Ar Rochell	FR	New Aquitaine	46.163	-1.152	77
+La Rochelle	Arroxela	FR	New Aquitaine	46.163	-1.152	77
+Arlington Heights		US	Illinois	42.088	-87.981	76
+Arlington Heights	Arlington Khajts	US	Illinois	42.088	-87.981	76
+Arlington Heights	arintonhaitsu	US	Illinois	42.088	-87.981	76
+Arlington Heights	arlingatana ha'itsa	US	Illinois	42.088	-87.981	76
+Arlington Heights	arlynghtwn hayts	US	Illinois	42.088	-87.981	76
+Arnsberg		DE	North Rhine-Westphalia	51.383	8.083	75
+Arnsberg	Arensperg	DE	North Rhine-Westphalia	51.383	8.083	75
+Arnsberg	Arnsberga	DE	North Rhine-Westphalia	51.383	8.083	75
+Arnsberg	Arnsbergas	DE	North Rhine-Westphalia	51.383	8.083	75
+Arnsberg	Arnsberge	DE	North Rhine-Westphalia	51.383	8.083	75
+Arnsberg	arnsbrg	DE	North Rhine-Westphalia	51.383	8.083	75
+Arnsberg	arnsbrgh	DE	North Rhine-Westphalia	51.383	8.083	75
+Aylesbury	arisubari	GB	England	51.817	-0.815	75
+Aramoko-Ekiti		NG	Ekiti State	7.705	5.041	74
+Aramoko-Ekiti	Araomoko Ekiti	NG	Ekiti State	7.705	5.041	74
+Al Buraymī	aruburaimi	OM	Al Buraimi	24.251	55.793	74
+Arua		UG	Northern Region	3.020	30.911	72
+Arua	arwa	UG	Northern Region	3.020	30.911	72
+Araranguá		BR	Santa Catarina	-28.936	-49.495	72
+Altamura	arutamura	IT	Apulia	40.827	16.550	71
+Auraiya	araiya	IN	Uttar Pradesh	26.465	79.509	71
+Şirvan	Arab Shakhverdi	AZ	Shirvan	39.938	48.929	70
+Şirvan	Arab-Shakhberdy	AZ	Shirvan	39.938	48.929	70
+Şirvan	Arab-Shakhverdy	AZ	Shirvan	39.938	48.929	70
+Artemisa		CU	Artemisa	22.814	-82.758	68
+Artemisa	aratemisa	CU	Artemisa	22.814	-82.758	68
+Artemisa	artmysa	CU	Artemisa	22.814	-82.758	68
+Artemisa	artymysa	CU	Artemisa	22.814	-82.758	68
+Artemisa	arutemisa	CU	Artemisa	22.814	-82.758	68
+Artemisa	arٹymysa	CU	Artemisa	22.814	-82.758	68
+Bir el Djir	Arcole	DZ	Oran	35.720	-0.545	68
+Mustamäe	Arrondissement de Mustamaee	EE	Harjumaa	59.405	24.681	68
+Mustamäe	Arrondissement de Mustamäe	EE	Harjumaa	59.405	24.681	68
+Ardeşen		TR	Rize Province	41.191	40.979	68
+Ardeşen	Ardasen	TR	Rize Province	41.191	40.979	68
+Ardeşen	Ardeshen	TR	Rize Province	41.191	40.979	68
+Ardeşen	Ardisin	TR	Rize Province	41.191	40.979	68
+Kesklinn	Arrondissement de Kesklinn	EE	Harjumaa	59.435	24.757	68
+Arenella		IT	Campania	40.857	14.223	68
+Aalen	aren	DE	Baden-Wurttemberg	48.838	10.093	67
+Aleksin	arekushin	RU	Tula Oblast	54.505	37.067	67
+Ramos Arizpe	Arizpe	MX	Coahuila	25.539	-100.947	67
+North Little Rock	Argenta	US	Arkansas	34.770	-92.267	67
+Ārān Bīdgol		IR	Isfahan	34.058	51.483	65
+Ārān Bīdgol	Aran va Bidgol	IR	Isfahan	34.058	51.483	65
+Ārān Bīdgol	Arun	IR	Isfahan	34.058	51.483	65
+Ārān Bīdgol	aran byd gl	IR	Isfahan	34.058	51.483	65
+Ārān Bīdgol	aran w bydgl	IR	Isfahan	34.058	51.483	65
+Aleksandrov	arekusandorofu	RU	Vladimir Oblast	56.397	38.714	64
+Āmūr	Armur	IN	Telangana	18.793	78.277	64
+Arni		IN	Tamil Nadu	12.668	79.285	64
+Arni	Arani	IN	Tamil Nadu	12.668	79.285	64
+Põhja-Tallinn	Arrondissement de Tallin-Nord	EE	Harjumaa	59.449	24.698	63
+Mong Kok	Argyle	HK	Yau Tsim Mong District	22.319	114.171	63
+Oroqen Zizhiqi	Ari	CN	Inner Mongolia	50.567	123.717	62
+Alcoy	arukoi	ES	Valencia	38.705	-0.474	62
+Arrecife		ES	Canary Islands	28.963	-13.548	61
+Arrecife	Aresife	ES	Canary Islands	28.963	-13.548	61
+Arāmbāgh		IN	West Bengal	22.883	87.783	61
+Ara Damansara		MY	Selangor	3.119	101.587	60
+Ardakān		IR	Yazd Province	32.310	54.017	59
+Ardakān	Ardekan	IR	Yazd Province	32.310	54.017	59
+Ardakān	ardkan	IR	Yazd Province	32.310	54.017	59
+Er Roseires	Ar Roseris	SD	Blue Nile	11.866	34.387	59
+Er Roseires	Ar Rusayris	SD	Blue Nile	11.866	34.387	59
+Er Roseires	Ar Ruseris	SD	Blue Nile	11.866	34.387	59
+Er Roseires	Ar-Rusajris	SD	Blue Nile	11.866	34.387	59
+Arsen’yev		RU	Primorye	44.157	133.273	59
+Arsen’yev	Arsen'ev	RU	Primorye	44.157	133.273	59
+Arsen’yev	Arsenjev	RU	Primorye	44.157	133.273	59
+Arcadia		US	California	34.140	-118.035	58
+Arcadia	Arkadia	US	California	34.140	-118.035	58
+Arcadia	Arkadija	US	California	34.140	-118.035	58
+Arcadia	Arkadiya	US	California	34.140	-118.035	58
+Arcadia	Arkadzija	US	California	34.140	-118.035	58
+Arcadia	Arkantia	US	California	34.140	-118.035	58
+Arcadia	Arkejdija	US	California	34.140	-118.035	58
+Arcadia	arkadya	US	California	34.140	-118.035	58
+Arcadia	arkadya  kalyfrnya	US	California	34.140	-118.035	58
+Arcadia	arkadya  kalyfwrnya	US	California	34.140	-118.035	58
+Arcadia	arkediya	US	California	34.140	-118.035	58
+Arcadia	arketiya	US	California	34.140	-118.035	58
+Arcadia	arukadia	US	California	34.140	-118.035	58
+Larbaâ	Arba	DZ	Blida	36.565	3.154	58
+Arzew		DZ	Oran	35.850	-0.318	58
+Arzew	Arzen	DZ	Oran	35.850	-0.318	58
+Arzew	Arzeu	DZ	Oran	35.850	-0.318	58
+Arzew	arzyw	DZ	Oran	35.850	-0.318	58
+Ar Rumaythīyah		KW	Hawalli	29.312	48.074	58
+Paris 09 Opéra	Arrondissement de l'Opera	FR	Île-de-France	48.872	2.340	57
+Arcot		IN	Tamil Nadu	12.906	79.319	56
+Arcot	Arkota	IN	Tamil Nadu	12.906	79.319	56
+'Ārdamatā		SD	Western Darfur	13.475	22.485	56
+Aurora	Arora	CA	Ontario	44.000	-79.466	55
+Artur Nogueira		BR	São Paulo	-22.573	-47.172	55
+Artur Nogueira	Arthur Nogueira	BR	São Paulo	-22.573	-47.172	55
+Ahlen	aren	DE	North Rhine-Westphalia	51.763	7.889	55
+Paris 05 Panthéon	Arrondissement du Pantheon	FR	Île-de-France	48.845	2.347	55
+Aranjuez		ES	Madrid	40.031	-3.602	54
+Aranjuez	Aranchuesas	ES	Madrid	40.031	-3.602	54
+Aranjuez	Aranguesia	ES	Madrid	40.031	-3.602	54
+Aranjuez	Arankhuehs	ES	Madrid	40.031	-3.602	54
+Aranjuez	Arankhues	ES	Madrid	40.031	-3.602	54
+Aranjuez	Arankhuez	ES	Madrid	40.031	-3.602	54
+Aranjuez	aranfuesu	ES	Madrid	40.031	-3.602	54
+Aranjuez	arnkhwyth	ES	Madrid	40.031	-3.602	54
+Arao		JP	Kumamoto	32.979	130.446	54
+Arles		FR	Provence-Alpes-Côte d'Azur	43.677	4.630	53
+Arles	Arelate	FR	Provence-Alpes-Côte d'Azur	43.677	4.630	53
+Arles	Arla	FR	Provence-Alpes-Côte d'Azur	43.677	4.630	53
+Arles	Arles-Trinquetaille	FR	Provence-Alpes-Côte d'Azur	43.677	4.630	53
+Arles	Arles-sur-Rhone	FR	Provence-Alpes-Côte d'Azur	43.677	4.630	53
+Arles	Arlet	FR	Provence-Alpes-Côte d'Azur	43.677	4.630	53
+Arles	Arlis	FR	Provence-Alpes-Côte d'Azur	43.677	4.630	53
+Arles	arli	FR	Provence-Alpes-Côte d'Azur	43.677	4.630	53
+Arles	aruru	FR	Provence-Alpes-Côte d'Azur	43.677	4.630	53
+Arsikere		IN	Karnataka	13.314	76.257	53
+Arsikere	arasikera	IN	Karnataka	13.314	76.257	53
+Arsikere	arasikere	IN	Karnataka	13.314	76.257	53
+Arsikere	arccikkeri	IN	Karnataka	13.314	76.257	53
+Arsikere	arsikera	IN	Karnataka	13.314	76.257	53
+Arsikere	arsikeri	IN	Karnataka	13.314	76.257	53
+Arsikere	arsikir	IN	Karnataka	13.314	76.257	53
+Arsikere	arsykrh	IN	Karnataka	13.314	76.257	53
+Arsikere	arsykyr	IN	Karnataka	13.314	76.257	53
+Arsikere	arsykyry	IN	Karnataka	13.314	76.257	53
+Ar Rastan		SY	Homs	34.927	36.732	53
+Ar Rastan	Arethousa	SY	Homs	34.927	36.732	53
+Ar Rastan	Arethus	SY	Homs	34.927	36.732	53
+Mediaş	Aranyosmeggyes	RO	Sibiu County	46.167	24.350	53
+Adilcevaz	Arcke	TR	Bitlis	38.799	42.732	53
+Ergani	Arghana	TR	Diyarbakır Province	38.269	39.754	53
+Albi	arubi	FR	Occitanie	43.930	2.148	52
+Al ‘Azīzīyah	aru・ajijiya	LY	Al Jafarah	32.532	13.018	52
+Arandas		MX	Jalisco	20.706	-102.345	52
+Ar Riqqah		KW	Al Aḩmadī	29.146	48.095	52
+Arwal		IN	Bihar	25.243	84.666	52
+Irondequoit	arwndykwwyt	US	New York	43.213	-77.580	52
+Arganda		ES	Madrid	40.301	-3.437	51
+Arganda	Arganda del Rey	ES	Madrid	40.301	-3.437	51
+Haabersti	Arrondissement de Haabersti	EE	Harjumaa	59.426	24.646	51
+Erftstadt	arftshtat	DE	North Rhine-Westphalia	50.815	6.794	51
+Narbonne	arbwnt	FR	Occitanie	43.184	3.001	51
+Lakewood	Arlington	US	Ohio	41.482	-81.798	51
+Arjona		CO	Bolívar	10.254	-75.344	50
+Ali Sabih	ari・sabiha	DJ	Ali Sabieh	11.156	42.712	50
+Aarsâl	`Arsal	LB	Baalbek-Hermel Governorate	34.179	36.421	50
+Arashiyama		JP	Kyoto	35.015	135.678	50
+Arashiyama	Arashijama	JP	Kyoto	35.015	135.678	50
+‘Ayn al ‘Arab	Arab Peunar	SY	Aleppo	36.891	38.353	50
+‘Ayn al ‘Arab	`Arab Binar	SY	Aleppo	36.891	38.353	50
+‘Ayn al ‘Arab	`Arab Bunar	SY	Aleppo	36.891	38.353	50
+Araci		BR	Bahia	-11.333	-38.967	48
+Ar Rumaythah		IQ	Muthanna	31.528	45.204	47
+Arras		FR	Hauts-de-France	50.293	2.782	47
+Aribinda		BF	Sahel	14.230	-0.865	46
+Argungu		NG	Kebbi	12.745	4.525	46
+Aru		CD	Ituri	2.862	30.841	46
+Ar Raḩmānīyah		EG	Beheira	31.105	30.641	44
+Aracati		BR	Ceará	-4.562	-37.770	44
+Arcella		IT	Veneto	45.422	11.888	44
+Artigas		UY	Artigas	-30.404	-56.469	44
+Arcos		BR	Minas Gerais	-20.282	-45.539	44
+Arlington		US	Massachusetts	42.415	-71.156	43
+Ārvi		IN	Maharashtra	20.996	78.229	43
+Armação dos Búzios		BR	Rio de Janeiro	-22.747	-41.882	42
+Arkalyk		KZ	Kostanay	50.250	66.904	42
+Aracataca		CO	Magdalena Department	10.592	-74.190	42
+Arantāngi		IN	Tamil Nadu	10.172	78.991	41
+Ara-dong		KR	Jeju-do	33.469	126.528	40
+Arawa		PG	Bougainville	-6.230	155.566	40
+Araquari		BR	Santa Catarina	-26.370	-48.722	40
+Aroor		IN	Kerala	9.869	76.305	39
+Araioses		BR	Maranhão	-2.890	-41.903	39
+Ar Rāshidīyah		AE	Dubai	25.225	55.389	38
+Arnold		GB	England	53.000	-1.133	38
+Arrah		CI	Comoé District	6.673	-3.969	37
+Araçuaí		BR	Minas Gerais	-16.850	-42.070	37
+Arris		DZ	Batna	35.259	6.347	37
+Ar Rahad		SD	North Kordofan	12.717	30.650	37
+Ar Rābiyah		KW	Al Asimah	29.295	47.933	36
+Arys		KZ	Turkistan	42.430	68.809	36
+Arucas		ES	Canary Islands	28.120	-15.523	36
+Aroa		VE	Yaracuy	10.439	-68.895	36
+Arima		TT	Borough of Arima	10.637	-61.282	35
+Arzano		IT	Campania	40.910	14.265	35
+Arshyntseve		UA	Crimea	45.301	36.427	34
+Argyroúpoli		GR	Attica	37.906	23.750	34
+Aragua de Barcelona		VE	Anzoátegui	9.456	-64.829	34
+Arcola East		CA	Saskatchewan	50.433	-104.536	34
+Artëmovskiy		RU	Sverdlovsk Oblast	57.354	61.871	34
+Araçoiaba da Serra		BR	São Paulo	-23.505	-47.614	34
+Araguatins		BR	Tocantins	-5.651	-48.111	33
+Aranda de Duero		ES	Castille and León	41.670	-3.689	33
+Aral		KZ	Kyzylorda	46.802	61.663	33
+Arraial do Cabo		BR	Rio de Janeiro	-22.966	-42.028	33
+Arfoud		MA	Drâa-Tafilalet	31.435	-4.233	32
+Arroyomolinos		ES	Madrid	40.270	-3.919	31
+Ar-Rawḍah		EG	Damietta	31.323	31.761	31
+Arcos de la Frontera		ES	Andalusia	36.751	-5.811	31
+Arendal		NO	Agder	58.462	8.773	31
+Arrecifes		AR	Buenos Aires	-34.063	-60.103	30
+Arrentela		PT	Setúbal	38.625	-9.102	30
+Arivonimamo		MG	Itasy	-19.017	47.183	30
+Arari		BR	Maranhão	-3.454	-44.780	30
+Araklı		TR	Trabzon	40.939	40.058	30
+Aringay		PH	Ilocos	16.394	120.355	30
+Ariyānkuppam		IN	Puducherry	11.895	79.807	30
+Arteixo		ES	Galicia	43.305	-8.507	30
+Armavir		AM	Armavir	40.156	44.039	30
+Ārangaon		IN	Maharashtra	19.027	74.715	30
+Arad		IL	Southern District	31.259	35.213	30
+Arvayheer		MN	Övörhangay	46.264	102.775	29
+Ariyalūr		IN	Tamil Nadu	11.138	79.076	29
+Arapoti		BR	Paraná	-24.158	-49.827	28
+Argun		RU	Chechnya	43.293	45.867	28
+Āron		IN	Madhya Pradesh	24.381	77.417	28
+Arai		JP	Niigata	37.001	138.226	27
+Aravaca		ES	Madrid	40.458	-3.783	27
+Arumuganeri		IN	Tamil Nadu	8.569	78.091	27
+Ar Rudayyif		TN	Gafsa	34.383	8.155	27
+Arida		JP	Wakayama	34.081	135.119	27
+Armentières		FR	Hauts-de-France	50.686	2.882	27
+Ariguaní		CO	Cesar Department	10.250	-74.000	26
+Arlon		BE	Wallonia	49.683	5.817	26
+Areraj		IN	Bihar	26.550	84.680	26
+Arenillas		EC	El Oro	-3.554	-80.067	26
+Artvin		TR	Artvin	41.182	41.822	26
+Arnstadt		DE	Thuringia	50.840	10.952	26
+Aracoiaba		BR	Ceará	-4.371	-38.814	26
+Arame		BR	Maranhão	-4.886	-46.005	26
+Arcos		ES	Madrid	40.421	-3.618	25
+Arizona		HN	Atlántida Department	15.633	-87.317	25
+Ardmore		US	Oklahoma	34.174	-97.144	25
+Ar Ruways		AE	Abu Dhabi	24.110	52.731	25
+Argüelles		ES	Madrid	40.428	-3.718	25
+Argüelles	Argueelles	ES	Madrid	40.428	-3.718	25
+‘Ara-‘Ar‘ara		IL	Haifa	32.496	35.093	25
+Ar Rām wa Ḑāḩiyat al Barīd		PS	West Bank	31.849	35.234	25
+Arauco		CL	Biobio	-37.246	-73.318	25
+Arriaga		MX	Chiapas	16.236	-93.900	24
+Armyansk		UA	Crimea	46.109	33.692	24
+Aranđelovac		RS	Central Serbia	44.307	20.560	24
+Aranđelovac	Arangelovac	RS	Central Serbia	44.307	20.560	24
+Ar Riyāḑ		EG	Kafr el-Sheikh	31.242	30.945	24
+Arapiles		ES	Madrid	40.434	-3.708	24
+Areia Branca		BR	Rio Grande do Norte	-4.956	-37.137	24
+Arhribs		DZ	Tizi Ouzou	36.794	4.312	24
+Araya		VE	Sucre	10.580	-64.255	24
+Arbroath		GB	Scotland	56.563	-2.587	24
+Arnold		US	Maryland	39.032	-76.503	23
+Ara Ali		ET	Oromiya	5.967	41.033	23
+Arerti		ET	Āfar	13.950	40.667	23
+Aradíppou		CY	Larnaka	34.948	33.588	23
+Ardahan		TR	Ardahan	41.109	42.702	23
+Arcos de Valdevez		PT	Viana do Castelo	41.847	-8.419	23
+Aramboli		IN	Tamil Nadu	8.250	77.522	23
+Artashat		AM	Ararat	39.955	44.549	23
+Aripuanã		BR	Mato Grosso	-10.176	-59.449	23
+Areia		BR	Paraíba	-6.963	-35.692	23
+Ariyallur		IN	Kerala	11.083	75.849	23
+Ar Ruţbah		IQ	Anbar	33.037	40.286	22
+Árgos		GR	Peloponnese	37.633	22.733	22
+Araçariguama		BR	São Paulo	-23.439	-47.061	22
+Arrasate / Mondragón		ES	Basque Country	43.064	-2.490	22
+Arroio do Meio		BR	Rio Grande do Sul	-29.401	-51.945	22
+Artémida		GR	Attica	37.967	23.997	22
+Árta		GR	Epirus	39.160	20.986	22
+Armilla		ES	Andalusia	37.144	-3.625	21
+Arnold		US	Missouri	38.433	-90.378	21
+Armidale		AU	New South Wales	-30.501	151.666	21
+‘Ar‘ara BaNegev		IL	Southern District	31.160	35.023	21
+Arzignano		IT	Veneto	45.520	11.334	21
+Areeiro		PT	Lisbon	38.741	-9.138	21
+Arouca		PT	Aveiro	40.931	-8.245	21
+Arvin		US	California	35.209	-118.828	21
+Ar Rayna		IL	Northern District	32.722	35.316	21
+Arroyo Seco		AR	Santa Fe	-33.154	-60.512	21
+Ariel		IL	Judea and Samaria Area	32.106	35.184	21
+Arbutus		US	Maryland	39.255	-76.700	20
+Aragarças		BR	Goiás	-15.898	-52.251	20
+Aranyaprathet		TH	Sa Kaeo	13.693	102.501	20
+Arewusitang		CN	Xinjiang	43.798	81.524	20
+Araçoiaba		BR	Pernambuco	-7.790	-35.091	20
+Arun Amarin		TH	Bangkok	13.767	100.483	20
+Araripe		BR	Ceará	-7.213	-40.137	20
+Arroyito		AR	Cordoba	-31.419	-63.051	20
+Arese		IT	Lombardy	45.550	9.077	19
+Arang		IN	Chhattisgarh	21.196	81.969	19
+Arita		JP	Saga	33.183	129.900	19
+Arlington		US	Washington	48.199	-122.125	19
+Aroeiras		BR	Paraíba	-7.545	-35.708	19
+Arcelia		MX	Guerrero	18.318	-100.282	19
+Ārt Khwājah		AF	Takhar	37.086	69.480	19
+Ardon		RU	North Ossetia–Alania	43.179	44.295	18
+Argentan		FR	Normandy	48.744	-0.020	18
+Archena		ES	Murcia	38.116	-1.300	18
+Artik		AM	Shirak	40.619	43.972	18
+Arroyo Grande		US	California	35.119	-120.591	18
+Areia Branca		BR	Sergipe	-10.758	-37.315	18
+Arukutti		IN	Kerala	9.867	76.350	18
+Arele		CN	Xinjiang	36.813	81.667	18
+Arix		CN	Xinjiang	36.755	81.608	18
+Arcata		US	California	40.867	-124.083	18
+Arheilgen		DE	Hesse	49.913	8.657	18
+Arroyo de la Miel		ES	Andalusia	36.599	-4.535	18
+Arpino		IT	Campania	40.889	14.320	18
+Arsanjān		IR	Fars	29.912	53.309	18
+Ararat		AM	Ararat	39.855	44.695	18
+Arroio Grande		BR	Rio Grande do Sul	-32.237	-53.087	18
+Ariccia		IT	Lazio	41.721	12.672	17
+Arbatache		DZ	Boumerdes	36.638	3.371	17
+Arta		DJ	Arta	11.526	42.852	17
+Arele		CN	Xinjiang	38.380	77.313	17
+Arcueil		FR	Île-de-France	48.800	2.333	17
+Arinos		BR	Minas Gerais	-15.917	-46.106	17
+Arsk		RU	Tatarstan Republic	56.093	49.878	17
+Araruna		BR	Paraíba	-6.558	-35.742	17
+Ardea		IT	Lazio	41.607	12.542	17
+Arai		JP	Shizuoka	34.683	137.567	17
+Artesia		US	California	33.866	-118.083	17
+Arkalgūd		IN	Karnataka	12.762	76.060	17
+Årsta		SE	Stockholm	59.298	18.051	17
+Arcore		IT	Lombardy	45.627	9.325	17
+Araçagi		BR	Paraíba	-6.853	-35.381	17
+Ario de Rosales		MX	Michoacán	19.208	-101.709	17
+Arfa Moussaïa		GN	Faranah	10.767	-11.367	17
+Armdale		CA	Nova Scotia	44.636	-63.626	17
+Arumanai		IN	Tamil Nadu	8.367	77.243	16
+Arhavi		TR	Artvin	41.351	41.305	16
+Ar Radīsīyah Qiblī		EG	Red Sea	24.907	32.886	16
+Arsin		TR	Trabzon	40.953	39.927	16
+Ardestān		IR	Isfahan	33.379	52.370	16
+Arzgir		RU	Stavropol Kray	45.374	44.220	16
+Arenys de Mar		ES	Catalonia	41.582	2.549	15
+Arbutus Ridge		CA	British Columbia	49.250	-123.169	15
+Aramil		RU	Sverdlovsk Oblast	56.698	60.837	15
+Ar Rayāyinah		LY	Jabal al Gharbi	32.027	12.356	15
+Armenia		SV	Sonsonate Department	13.744	-89.499	15
+Arrianá		GR	East Macedonia and Thrace	41.081	25.695	15
+Araputanga		BR	Mato Grosso	-15.471	-58.353	15
+Armagh		GB	Northern Ireland	54.350	-6.667	15
+Ārdaḵān		IR	Fars	30.260	51.985	15
+Arbon		CH	Thurgau	47.517	9.433	15
+Aristóbulo del Valle		AR	Misiones	-27.096	-54.893	15
+Areosa		PT	Porto	41.181	-8.588	14
+Arnedo		ES	La Rioja	42.228	-2.101	14
+Arkadak		RU	Saratov Oblast	51.938	43.504	14
+Artsyz		UA	Odesa	45.985	29.433	14
+Arcozelo		PT	Porto	41.062	-8.632	14
+Arroio dos Ratos		BR	Rio Grande do Sul	-30.077	-51.729	14
+Arverne		US	New York	40.591	-73.796	14
+Araruna		BR	Paraná	-23.932	-52.496	14
+Arvika		SE	Värmland	59.655	12.585	14
+Areado		BR	Minas Gerais	-21.359	-46.146	14
+Arauco		AR	La Rioja	-28.581	-66.793	14
+Arti		RU	Sverdlovsk Oblast	56.420	58.539	14
+Arā		IN	Jharkhand	23.760	85.541	14
+Ar Rommani		MA	Rabat-Salé-Kénitra	33.528	-6.603	13
+Armadale		AU	Western Australia	-32.146	116.009	13
+Arroio do Tigre		BR	Rio Grande do Sul	-29.333	-53.093	13
+Arklow		IE	Leinster	52.794	-6.150	13
+Arês		BR	Rio Grande do Norte	-6.194	-35.160	13
+Aracatu		BR	Bahia	-14.428	-41.462	13
+Arrochar		US	New York	40.598	-74.073	13
+Ar Rams		AE	Ras Al Khaimah	25.877	56.019	13
+Arona		IT	Piedmont	45.759	8.557	13
+Armthorpe		GB	England	53.535	-1.053	13
+Aratokō		JP	Yamagata	38.184	140.093	13
+Арачиново	Arachinovo	MK	Arachinovo	42.027	21.563	13
+Arnouville		FR	Île-de-France	48.983	2.417	13
+Armadale		GB	Scotland	55.883	-3.700	13
+Aroma		SD	Kassala	15.817	36.133	13
+Artondale		US	Washington	47.300	-122.621	13
+Arumbāvūr		IN	Tamil Nadu	11.381	78.730	12
+Ardmore		US	Pennsylvania	40.007	-75.285	12
+Arrigorriaga		ES	Basque Country	43.210	-2.886	12
+Aravakkurichchi		IN	Tamil Nadu	10.776	77.909	12
+Arcachon		FR	New Aquitaine	44.661	-1.173	12
+Arendonk		BE	Flanders	51.323	5.083	12
+Areal		BR	Rio de Janeiro	-22.231	-43.106	12
+Arara		BR	Paraíba	-6.828	-35.758	12
+Arkansas City		US	Kansas	37.062	-97.038	12
+Arco		IT	Trentino-Alto Adige	45.918	10.887	12
+Arouca		TT	Tunapuna/Piarco	10.629	-61.335	12
+Artesia		US	New Mexico	32.842	-104.403	12
+Arachchalūr		IN	Tamil Nadu	11.163	77.701	12
+Arkavaz		IR	Ilam Province	33.383	46.598	12
+Arwani		IN	Jammu and Kashmir	33.782	75.067	12
+Armero-Guyabal		CO	Tolima Department	4.967	-74.903	12
+Arroyo de la Encomienda		ES	Castille and León	41.610	-4.797	12
+Argentona		ES	Catalonia	41.553	2.401	12
+Arlington		US	Tennessee	35.296	-89.661	12
+Arcadas		BR	São Paulo	-22.723	-46.845	12
+Arganil		PT	Coimbra	40.218	-8.054	12
+Archdale		US	North Carolina	35.915	-79.972	12
+Araçás		BR	Bahia	-12.211	-38.203	12
+Arasūr		IN	Tamil Nadu	11.087	77.115	12
+Arzl		AT	Tyrol	47.283	11.433	11
+Arenzano		IT	Liguria	44.405	8.683	11
+Aratuba		BR	Ceará	-4.418	-39.045	11
+Areguá		PY	Central Department	-25.312	-57.385	11
+Araguanã		BR	Maranhão	-2.946	-45.661	11
+Armstrong		AR	Santa Fe	-32.785	-61.603	11
+Arvand Kenār		IR	Khuzestan	29.978	48.518	11
+Archaía Olympía		GR	West Greece	37.648	21.627	11
+Araban		TR	Gaziantep	37.427	37.689	11
+Arroio do Sal		BR	Rio Grande do Sul	-29.551	-49.889	11
+Ararendá		BR	Ceará	-4.753	-40.833	11
+Arboga		SE	Västmanland	59.394	15.839	11
+Artena		IT	Lazio	41.741	12.907	11
+Arochukwu		NG	Abia State	5.389	7.912	11
+Aral Moreira		BR	Mato Grosso do Sul	-22.934	-55.635	11
+Arenápolis		BR	Mato Grosso	-14.450	-56.846	11
+Arkadelphia		US	Arkansas	34.121	-93.054	11
+Arshakunti		IN	Karnataka	13.078	77.422	11
+Arteaga		MX	Michoacán	18.357	-102.291	11
+Arraias		BR	Tocantins	-12.931	-46.938	11
+Arncliffe		AU	New South Wales	-33.936	151.148	11
+Ardrossan		GB	Scotland	55.650	-4.807	10
+Aragoiânia		BR	Goiás	-16.912	-49.451	10
+Arizona City		US	Arizona	32.756	-111.671	10
+Arkhara		RU	Amur Oblast	49.424	130.084	10
+Arvorezinha		BR	Rio Grande do Sul	-28.872	-52.175	10
+Arluno		IT	Lombardy	45.503	8.942	10
+Arbour Lake		CA	Alberta	51.135	-114.203	10
+Araţeh		IR	Māzandarān	36.491	52.951	10
+Areiópolis		BR	São Paulo	-22.668	-48.665	10
+Arataca		BR	Bahia	-15.263	-39.414	10
+Ardal		IR	Chaharmahal and Bakhtiari	32.000	50.662	10
+Argayash		RU	Chelyabinsk	55.488	60.874	10
+Aradas		PT	Aveiro	40.621	-8.642	10
+Arundel		AU	Queensland	-27.938	153.363	10
+Argeles		FR	Occitanie	42.547	3.023	10
+Arapgir		TR	Malatya	39.041	38.495	10
+Arambol		IN	Goa	15.687	73.704	10
+Ar-Raḥaībāt		LY	Jabal al Gharbi	31.846	11.844	10
+Arden Hills		US	Minnesota	45.050	-93.157	10
+Arauquita		CO	Arauca Department	7.029	-71.428	10
+Arauá		BR	Sergipe	-11.262	-37.620	10
+Aranzazu		CO	Caldas Department	5.271	-75.490	10
+Arth		CH	Schwyz	47.063	8.523	10
+Aramari		BR	Bahia	-12.082	-38.499	10
+Argostólion		GR	Ionian Islands	38.181	20.489	10
+Ariano Irpino-Martiri		IT	Campania	41.160	15.106	10
+Arpajon		FR	Île-de-France	48.589	2.247	10
+‘Arrābah		PS	West Bank	32.405	35.202	10
+Arsande		IN	Jharkhand	23.430	85.351	10
+Aradeo		IT	Apulia	40.129	18.130	10
+Arques		FR	Hauts-de-France	50.734	2.302	10
+Araxá		BR	Amapá	0.000	-51.062	10
+Arue		PF	Îles du Vent	-17.528	-149.534	9
+Artarmon		AU	New South Wales	-33.817	151.183	9
+Armadale		AU	Victoria	-37.855	145.021	9
+Arlesheim		CH	Basel-Landschaft	47.494	7.620	9
+Aricagua		VE	Sucre	10.239	-63.898	9
+Araújos		BR	Minas Gerais	-19.948	-45.166	9
+Arceburgo		BR	Minas Gerais	-21.364	-46.940	9
+Ardooie		BE	Flanders	50.976	3.197	9
+Arlöv		SE	Skåne	55.632	13.071	9
+Arlöv	Arloev	SE	Skåne	55.632	13.071	9
+Arimalam		IN	Tamil Nadu	10.255	78.884	9
+Arenys de Munt		ES	Catalonia	41.614	2.540	9
+Armazém		BR	Santa Catarina	-28.262	-49.017	9
+Arnprior		CA	Ontario	45.433	-76.349	9
+Arcen		NL	Limburg	51.477	6.181	9
+Aragona		IT	Sicily	37.399	13.620	9
+Ariceştii-Rahtivani		RO	Prahova	44.950	25.833	9
+Argoncilhe		PT	Aveiro	41.025	-8.539	9
+Arbora		PK	Khyber Pakhtunkhwa	34.462	73.057	9
+Ardatov		RU	Nizhny Novgorod Oblast	55.239	43.096	9
+Aratuípe		BR	Bahia	-13.079	-39.002	9
+Ardatov		RU	Mordoviya Republic	54.845	46.244	9
+Arkalochóri		GR	Crete	35.146	25.265	9
+Aransas Pass		US	Texas	27.909	-97.150	9
+Araricá		BR	Rio Grande do Sul	-29.614	-50.925	9
+Archidona		ES	Andalusia	37.097	-4.389	9
+Ararat		AU	Victoria	-37.285	142.927	8
+Araporã		BR	Minas Gerais	-18.436	-49.185	8
+Ario de Rayón		MX	Michoacán	20.026	-102.347	8
+Arteaga		MX	Coahuila	25.445	-100.847	8
+Arnstein		DE	Bavaria	49.978	9.970	8
+Arboletes		CO	Antioquia	8.851	-76.427	8
+Aruanã		BR	Goiás	-14.920	-51.083	8
+Arab		US	Alabama	34.318	-86.496	8
+Ararat village		AM	Ararat	39.832	44.705	8
+Arealva		BR	São Paulo	-22.029	-48.911	8
+Araguaçu		BR	Tocantins	-12.931	-49.826	8
+Argudan		RU	Kabardino-Balkariya Republic	43.416	43.911	8
+Ar Riqqah		AE	Dubai	25.268	55.313	8
+Arkhipo-Osipovka		RU	Krasnodar Krai	44.372	38.530	8
+Araponga		BR	Minas Gerais	-20.667	-42.521	8
+Arjyapalli Marine		IN	Odisha	19.317	84.974	8
+Arkhonskaya		RU	North Ossetia–Alania	43.110	44.513	8
+Aritao		PH	Cagayan Valley	16.298	121.034	8
+Arcadia		US	Florida	27.216	-81.858	8
+Archángelos		GR	South Aegean	36.215	28.115	8
+Arandas		MX	Guanajuato	20.725	-101.373	8
+Argo		SD	Northern State	19.517	30.417	8
+Arévalo		ES	Castille and León	41.063	-4.720	8
+Ariranha		BR	São Paulo	-21.188	-48.787	8
+Arcisate		IT	Lombardy	45.856	8.868	8
+Arinj		AM	Kotayk	40.234	44.582	8
+Arroyo		PR	Arroyo	17.966	-66.061	8
+Argos Orestiko		GR	West Macedonia	40.454	21.259	7
+Arneiroz		BR	Ceará	-6.324	-40.161	7
+Areaks Tnaot		KH	Kampong Cham	12.367	105.638	7
+Aracena		ES	Andalusia	37.894	-6.561	7
+Archidona		EC	Napo	-0.909	-77.808	7
+Arpaçbahşiş		TR	Mersin	36.646	34.351	7
+Arabianranta		FI	Uusimaa	60.207	24.980	7
+Ariyur		IN	Tamil Nadu	12.876	79.103	7
+Armăşeşti		RO	Ialomița County	44.750	26.583	7
+Argés		ES	Castille-La Mancha	39.806	-4.057	7
+Aramecina		HN	Valle Department	13.742	-87.710	7
+Araguapaz		BR	Goiás	-15.091	-50.632	7
+Areial		BR	Paraíba	-7.061	-35.926	7
+Argenta		IT	Emilia-Romagna	44.614	11.835	7
+Arandu		BR	São Paulo	-23.134	-49.054	7
+Arrifes		PT	Azores	37.767	-25.700	7
+Archbald		US	Pennsylvania	41.495	-75.537	7
+Arias		AR	Cordoba	-33.640	-62.403	7
+Arrifana		PT	Aveiro	40.916	-8.497	7
+Argamasilla de Alba		ES	Castille-La Mancha	39.129	-3.092	7
+Arcos		PT	Braga	41.522	-8.422	7
+Arilje		RS	Central Serbia	43.753	20.096	7
+Arbore		RO	Suceava	47.733	25.933	7
+Arcos		PT	Aveiro	40.448	-8.442	7
+Aran		AZ	Yevlax	40.625	46.976	7
+Arenal		MX	México	19.381	-98.943	7
+Arana Hills		AU	Queensland	-27.398	152.958	7
+Arroyo de la Luz		ES	Extremadura	39.485	-6.584	7
+Arzúa		ES	Galicia	42.933	-8.150	7
+Artigues-près-Bordeaux		FR	New Aquitaine	44.859	-0.497	7
+Aragatsavan		AM	Aragatsotn	40.321	43.662	7
+Arnstorf		DE	Bavaria	48.558	12.817	7
+Aridaía		GR	Central Macedonia	40.973	22.056	7
+Arenas de San Pedro		ES	Castille and León	40.210	-5.087	7
+Aratiba		BR	Rio Grande do Sul	-27.394	-52.300	6
+Arconate		IT	Lombardy	45.541	8.849	6
+Artern		DE	Thuringia	51.364	11.292	6
+Ar Rujbān		LY	Jabal al Gharbi	31.950	12.167	6
+Ardud		RO	Satu Mare County	47.633	22.883	6
+Arlington Heights		US	Pennsylvania	40.990	-75.216	6
+Aretxabaleta		ES	Basque Country	43.034	-2.505	6
+Arenas		VE	Sucre	10.279	-63.937	6
+Artà		ES	Balearic Islands	39.693	3.350	6
+Arbuzynka		UA	Mykolaiv	47.908	31.317	6
+Ārādān		IR	Semnan	35.249	52.494	6
+Artova		TR	Tokat Province	40.116	36.300	6
+Arzachena		IT	Sardinia	41.076	9.391	6
+Árpádföld		HU	Pest County	47.533	19.197	6
+Árpádföld	Arpadfoeld	HU	Pest County	47.533	19.197	6
+Arruda dos Vinhos		PT	Lisbon	38.984	-9.077	6
+Ara Nova		IT	Lazio	41.933	12.240	6
+Arumbanūr		IN	Tamil Nadu	9.994	78.192	6
+Arak		IN	Bihar	25.612	84.222	6
+Arandis		NA	Erongo Region	-22.417	14.974	6
+Argao		PH	Central Visayas	9.879	123.596	6
+Argyle Park		CA	Saskatchewan	50.490	-104.628	6
+Arzberg		DE	Bavaria	50.058	12.187	6
+Araguacema		BR	Tocantins	-8.804	-49.556	6
+Arçman		TM	Ahal	38.543	57.157	6
+Armação de Pêra		PT	Faro	37.103	-8.357	6
+Artist Village		IN	Maharashtra	19.032	73.043	6
+Arnage		FR	Pays de la Loire	47.926	0.187	6
+Arcola		IT	Liguria	44.118	9.912	6
+Arazede		PT	Coimbra	40.286	-8.650	6
+Arbus		IT	Sardinia	39.526	8.600	6
+Arsodiya		IN	Gujarat	23.249	72.521	6
+Aralık		TR	Iğdır	39.873	44.519	6
+Arpajon-sur-Cère		FR	Auvergne-Rhône-Alpes	44.904	2.457	6
+Arakandanallūr		IN	Tamil Nadu	11.972	79.223	6
+Arbaa Laaounate		MA	Casablanca-Settat	32.743	-8.195	6
+Artés		ES	Catalonia	41.798	1.954	6
+Arjona		ES	Andalusia	37.935	-4.055	6
+Araç		TR	Kastamonu	41.242	33.328	6
+Arlesey		GB	England	52.007	-0.266	6
+Aromashevo		RU	Tyumen Oblast	56.868	68.645	6
+Arapoema		BR	Tocantins	-7.658	-49.064	6
+Aramina		BR	São Paulo	-20.090	-47.786	6
+Ardanuç		TR	Artvin	41.120	42.069	5
+Arafo		ES	Canary Islands	28.340	-16.422	5
+Argamasilla de Calatrava		ES	Castille-La Mancha	38.730	-4.076	5
+Aroazes		BR	Piauí	-6.119	-41.793	5
+Aragominas		BR	Tocantins	-7.160	-48.528	5
+Arenal		CO	Bolívar	8.459	-73.942	5
+Ares		ES	Galicia	43.430	-8.243	5
+Argenton-sur-Creuse		FR	Centre-Val de Loire	46.590	1.520	5
+Arienzo		IT	Campania	41.027	14.498	5
+Artane		IE	Leinster	53.387	-6.214	5
+Armstrong		CA	British Columbia	50.450	-119.202	5
+Arbeláez		CO	Cundinamarca	4.273	-74.415	5
+Arbor Creek		CA	Saskatchewan	52.132	-106.572	5
+Arradon		FR	Brittany	47.626	-2.823	5
+Árvore		PT	Porto	41.339	-8.718	5
+Arbolada los Sauces		MX	México	19.816	-99.044	5
+Aruvankad		IN	Tamil Nadu	11.363	76.758	5
+Arıcak		TR	Elazığ	38.563	40.125	5
+Arbizzano-Santa Maria		IT	Veneto	45.495	10.938	5
+Ars-sur-Moselle		FR	Grand Est	49.078	6.074	5
+Aras-asan		PH	Caraga	8.888	126.311	5
+Ard		IR	Fars	27.728	53.627	5
+Arès		FR	New Aquitaine	44.766	-1.134	5
+Arkula		IN	Karnataka	12.874	74.943	5
+Arnemuiden		NL	Zeeland	51.502	3.675	5
+Arempudi		IN	Andhra Pradesh	17.270	82.375	5
+Ardāq		IR	Qazvin Province	36.053	49.824	5
+Arteche		PH	Eastern Visayas	12.264	125.405	5
+Arquata Scrivia		IT	Piedmont	44.688	8.887	5
+Arnold		US	Pennsylvania	40.580	-79.767	5
+Arobo		CI	Comoé District	6.893	-3.858	5
+Arosio		IT	Lombardy	45.719	9.208	5
+Ardee		IE	Leinster	53.860	-6.541	5
+Arsen’yevo		RU	Tula Oblast	53.738	36.667	5
+Argetoaia		RO	Dolj	44.517	23.367	5
+Arões		PT	Braga	41.456	-8.214	5
+Arjunda		IN	Chhattisgarh	20.946	81.202	5
+Āreza		ER	Debub	14.927	38.566	5
+Ar’ya		RU	Nizhny Novgorod Oblast	57.491	45.967	5
+Aricanduva		BR	Minas Gerais	-17.867	-42.557	5
+Arlington		ZA	Free State	-28.029	27.853	5
+Armizonskoye		RU	Tyumen Oblast	55.949	67.684	5
+Archer Lodge		US	North Carolina	35.694	-78.376	5
+Arsago Seprio		IT	Lombardy	45.688	8.735	5
+Arvidsjaur		SE	Norrbotten	65.590	19.167	5
+Armitage		GB	England	52.742	-1.883	5
+Aralgoria		IN	Jharkhand	23.752	86.364	5
+Ardsley		US	New York	41.011	-73.844	5
+Areosa		PT	Viana do Castelo	41.718	-8.857	5
+Archers Post		KE	Samburu County	0.640	37.666	5
+Arcene		IT	Lombardy	45.577	9.615	5
+Aranui		NZ	Canterbury	-43.508	172.700	5
+Arraial		BR	Piauí	-6.655	-42.532	5
+Aranas Sur		PH	Western Visayas	11.563	122.390	4
+Aragüita		VE	Anzoátegui	9.913	-65.192	4
+Aragüita	Aragueita	VE	Anzoátegui	9.913	-65.192	4
+Ārūq		IR	East Azerbaijan	37.137	46.146	4
+Årslev		DK	South Denmark	55.304	10.464	4
+Arabutã		BR	Santa Catarina	-27.160	-52.142	4
+Aranos		NA	Hardap Region	-24.141	19.118	4
+Archbold		US	Ohio	41.521	-84.307	4
+Araguanã		BR	Tocantins	-6.581	-48.644	4
+Armonk		US	New York	41.126	-73.714	4
+Arshaluys		AM	Armavir	40.169	44.214	4
+Arceto		IT	Emilia-Romagna	44.618	10.725	4
+Argelia		CO	Cauca Department	2.256	-77.249	4
+Arraguié		CI	Lagunes District	6.013	-4.145	4
+Arroyo Leyes		AR	Santa Fe	-31.572	-60.531	4
+Ardres		FR	Hauts-de-France	50.858	1.982	4
+Ar Rabbah		JO	Karak	31.269	35.738	4
+Armstrong Creek		AU	Victoria	-38.231	144.374	4
+Ardross		AU	Western Australia	-32.027	115.835	4
+Armona		US	California	36.316	-119.708	4
+Aramus		AM	Kotayk	40.251	44.664	4
+Arapgala		TM	Ahal	37.346	59.530	4
+Arnö		SE	Södermanland	58.727	17.023	4
+Arnö	Arnoe	SE	Södermanland	58.727	17.023	4
+Arcahaie		HT	Nord-Ouest	19.817	-72.917	4
+Arambaré		BR	Rio Grande do Sul	-30.915	-51.498	4
+Arenas		PH	Central Luzon	15.170	120.686	4
+Aramon		FR	Occitanie	43.891	4.681	4
+Argo		US	Alabama	33.688	-86.501	4
+Arlington		US	New York	41.696	-73.897	4
+Arroyo de San Serván		ES	Extremadura	38.854	-6.454	4
+Aro Valley		NZ	Wellington Region	-41.294	174.761	4
+Araouane		ML	Taoudénit	18.905	-3.526	4
+Arbois		FR	Bourgogne-Franche-Comté	46.903	5.775	4
+Argentré-du-Plessis		FR	Brittany	48.057	-1.146	4
+Arbent		FR	Auvergne-Rhône-Alpes	46.292	5.679	4
+Arbo		ES	Galicia	42.117	-8.317	4
+Arbazh		RU	Kirov Oblast	57.679	48.306	4
+Arslanbey		TR	Kocaeli	40.690	30.031	4
+Arnö		SE	Stockholm	60.117	18.633	4
+Arjonilla		ES	Andalusia	37.974	-4.107	4
+Arani		BO	Cochabamba	-17.569	-65.769	4
+Argyle		US	Texas	33.121	-97.183	4
+Arcila		MX	Querétaro	20.411	-100.109	4
+Ardıçlı		TR	Hatay	36.730	36.518	4
+Arnold		US	California	38.255	-120.351	4
+Aradac		RS	Vojvodina	45.383	20.301	4
+Arriate		ES	Andalusia	36.800	-5.141	4
+Araçu		BR	Goiás	-16.358	-49.681	4
+Armistead Gardens		US	Maryland	39.302	-76.549	4
+Arıklı		TR	Mardin	37.039	40.190	4
+Ārāsanj-e Bālā		IR	Qazvin Province	35.697	50.090	4
+Arcadia		CA	New Brunswick	45.808	-66.064	4
+Armenia		PH	Bicol Region	12.253	123.744	4
+Artesa de Segre		ES	Catalonia	41.895	1.046	4
+Arcole		IT	Veneto	45.361	11.287	4
+Ariogala		LT	Kaunas	55.262	23.477	4
+Aragats		AM	Aragatsotn	40.489	44.353	4
+Arabi		US	Louisiana	29.954	-90.005	4
+Areias		BR	São Paulo	-22.580	-44.697	4
+Arteni		AM	Aragatsotn	40.297	43.767	4
+Arroyohondo		CO	Bolívar	10.252	-75.020	4
+Arkhangel’skoye		RU	Moscow Oblast	55.788	37.300	4
+Arkhangel’skoye		RU	Moscow Oblast	55.855	35.329	4
+Aramawayan		PH	Mimaropa	9.342	118.162	4
+Ardore Marina		IT	Calabria	38.167	16.200	4
+Arnavutköy		TR	Istanbul	41.068	29.043	4
+Arnavutköy	Arnavutkoey	TR	Istanbul	41.068	29.043	4
+Arundel		US	Maine	43.383	-70.478	4
+Arroio Trinta		BR	Santa Catarina	-26.933	-51.339	4
+Arţās		PS	West Bank	31.689	35.187	4
+Åre		SE	Jämtland	63.399	13.080	4
+Arshan’		RU	Kalmykiya Republic	46.273	44.220	4
+Ardino		BG	Kardzhali	41.583	25.134	4
+Aría		GR	Peloponnese	37.620	22.552	4
+Arapuã		BR	Paraná	-24.316	-51.787	4
+Argelès-Gazost		FR	Occitanie	43.003	-0.099	4
+Aroroy		PH	Bicol Region	12.511	123.398	4
+Araguaiana		BR	Mato Grosso	-15.734	-51.831	4
+Aramayuan		PH	Mimaropa	9.170	118.187	3
+Argelia		CO	Antioquia	5.731	-75.143	3
+Arcangel		PH	Western Visayas	11.540	122.346	3
+Arminia		PH	Central Luzon	15.436	120.564	3
+Arló		HU	Borsod-Abaúj-Zemplén	48.183	20.267	3
+Arcade		IT	Veneto	45.784	12.220	3
+Armavir		AM	Armavir	40.083	44.058	3
+Argelia		CO	Valle del Cauca Department	4.727	-76.121	3
+Arzni		AM	Kotayk	40.296	44.596	3
+Artemísio		GR	Central Greece	39.010	23.228	3
+Argences		FR	Normandy	49.126	-0.166	3
+Ar Rīḩīyah		PS	West Bank	31.470	35.078	3
+Ardentes		FR	Centre-Val de Loire	46.742	1.834	3
+Artix		FR	New Aquitaine	43.397	-0.573	3
+Ar Ruways		QA	Madinat ash Shamal	26.140	51.215	3
+Arnas		FR	Auvergne-Rhône-Alpes	46.024	4.708	3
+Arbaoua		MA	Rabat-Salé-Kénitra	34.902	-5.949	3
+Arboledas Paso Blanco [Fraccionamiento]		MX	Aguascalientes	21.964	-102.302	3
+Årjäng		SE	Värmland	59.392	12.133	3
+Årjäng	Arjaeng	SE	Värmland	59.392	12.133	3
+Arki		IN	Himachal Pradesh	31.152	76.967	3
+Årnes		NO	Akershus	60.122	11.470	3
+Arundel		GB	England	50.854	-0.554	3
+Arguvan		TR	Malatya	38.774	38.263	3
+Aroona		AU	Queensland	-26.782	153.117	3
+Arroyo del Maíz Uno		MX	Veracruz	20.537	-97.415	3
+Årup		DK	South Denmark	55.373	10.041	3
+Arakura		NZ	Wellington Region	-41.228	174.950	3
+Argel		AM	Kotayk	40.371	44.596	3
+Arco da Calheta		PT	Madeira	32.715	-17.150	3
+Ar Ramāḑīn		PS	West Bank	31.380	34.912	3
+Arroyo Vista Hermosa		MX	México	19.338	-99.549	3
+Arronches		PT	Portalegre	39.122	-7.286	3
+Arménoi		GR	Crete	35.429	24.158	3
+Arquennes		BE	Wallonia	50.568	4.273	3
+Argentat		FR	New Aquitaine	45.093	1.938	3
+Arvert		FR	New Aquitaine	45.741	-1.128	3
+Araceli		PH	Mimaropa	10.553	119.991	3
+Ardeer		AU	Victoria	-37.776	144.801	3
+Aranda		PH	Western Visayas	10.236	122.947	3
+Artyshta		RU	Kuzbass	54.122	86.291	3
+Artsvanist		AM	Gegharkunik	40.149	45.509	3
+Arlington		US	Maryland	39.349	-76.683	3
+Arsac		FR	New Aquitaine	44.997	-0.689	3
+Arsaki		RU	Vladimir Oblast	56.380	38.475	3
+Arras		AL	Dibër County	41.736	20.324	3
+Arena 1ra. Sección		MX	Tabasco	18.201	-93.367	3
+Ardenno		IT	Lombardy	46.167	9.647	3
+Aratashen		AM	Armavir	40.128	44.228	3
+Arbuckle		US	California	39.017	-122.058	3
+Arles		FR	Occitanie	42.457	2.635	3
+Arevik		AM	Armavir	40.100	44.094	3
+Arcadia		US	Wisconsin	44.253	-91.502	3
+Aroche		ES	Andalusia	37.942	-6.958	3
+Armenta		HN	Cortés Department	15.500	-88.050	3
+Arc-lès-Gray		FR	Bourgogne-Franche-Comté	47.457	5.585	3
+Arkel		NL	South Holland	51.864	4.994	3
+Arpke		DE	Lower Saxony	52.386	10.100	3
+Arnold		US	Minnesota	46.880	-92.090	3
+Artogne		IT	Lombardy	45.854	10.166	3
+Arcis-sur-Aube		FR	Grand Est	48.534	4.141	3
+Arcangues		FR	New Aquitaine	43.437	-1.521	3
+Arenópolis		BR	Goiás	-16.386	-51.560	3
+Aroneanu		RO	Iași County	47.200	27.600	3
+Arantina		BR	Minas Gerais	-21.911	-44.256	3
+Arada		HN	Santa Bárbara Department	14.846	-88.301	3
+Arenoso		DO	Duarte Province	19.187	-69.859	3
+Arthon-en-Retz		FR	Pays de la Loire	47.117	-1.939	3
+Arcola		US	Illinois	39.685	-88.306	3
+Arviat		CA	Nunavut	61.109	-94.058	3
+Arcadia		US	Louisiana	32.549	-92.920	3
+Arce		ES	Cantabria	43.410	-3.942	3
+Aragats		AM	Armavir	40.219	44.233	3
+Araluen		AU	Northern Territory	-23.696	133.854	3
+Arou		CN	Qinghai	38.063	100.443	3
+Artsvaberd		AM	Tavush	40.839	45.470	3
+Ardon’		RU	Bryansk Oblast	52.735	32.309	3
+Arrach		DE	Bavaria	49.191	12.994	3
+Armbouts-Cappel		FR	Hauts-de-France	50.977	2.354	3
+Aresing		DE	Bavaria	48.277	12.605	3
+Arpaşu de Jos		RO	Sibiu County	45.783	24.617	3
+Arroyo Cabral		AR	Cordoba	-32.491	-63.400	3
+Ar Rayn		SA	Riyadh Region	23.543	45.515	3
+Arsiero		IT	Veneto	45.804	11.356	3
+Arantepacua		MX	Michoacán	19.595	-101.969	3
+Arboledas		CO	Norte de Santander Department	7.642	-72.799	3
+Aroeiras do Itaim		BR	Piauí	-7.280	-41.564	3
+Argirita		BR	Minas Gerais	-21.610	-42.836	3
+Armash		AM	Ararat	39.767	44.811	3
+Aralez		AM	Ararat	39.900	44.651	3
+Arıqıran		AZ	Gadabay District	40.540	45.614	3
+Arroyo del Ojanco		ES	Andalusia	38.321	-2.895	3
+Aromas		US	California	36.889	-121.643	3
+Ārāllū		IR	Ardabil Province	38.144	48.424	3
+Arzakan		AM	Kotayk	40.450	44.608	3
+Armsheim		DE	Rheinland-Pfalz	49.810	8.057	3
+Arleux		FR	Hauts-de-France	50.280	3.104	3
+Arcadia		US	South Carolina	34.958	-81.991	3
+Arapuá		BR	Minas Gerais	-19.034	-46.156	3
+Ardales		ES	Andalusia	36.878	-4.847	3
+Araal		PH	Western Visayas	10.419	123.044	3
+Argelato		IT	Emilia-Romagna	44.640	11.344	3
+Arsbeck		DE	North Rhine-Westphalia	51.143	6.212	3
+Arghā		IR	Razavi Khorasan	35.236	58.219	3
+Argavand		AM	Armavir	40.061	44.094	3
+Arboleas		ES	Andalusia	37.350	-2.074	3
+Armeniş		RO	Caraș-Severin County	45.200	22.317	3
+Arzago d'Adda		IT	Lombardy	45.481	9.564	3
+Arroio do Padre		BR	Rio Grande do Sul	-31.441	-52.424	3
+Arsenal		MU	Pamplemousses	-20.106	57.535	3
+Arques-la-Bataille		FR	Normandy	49.881	1.129	3
+Artegna		IT	Friuli Venezia Giulia	46.239	13.154	3
+Arola-Preazzano		IT	Campania	40.633	14.433	3
+Arnesano		IT	Apulia	40.337	18.091	3
+Arzergrande		IT	Veneto	45.273	12.048	3
+Arial		US	South Carolina	34.846	-82.642	3
+Aramberri		MX	Nuevo León	24.098	-99.815	3
+Arkul’		RU	Kirov Oblast	57.281	50.044	3
+Ardeoani		RO	Bacău County	46.533	26.600	3
+Arranhó		PT	Lisbon	38.954	-9.135	3
+Argentine		US	Michigan	42.791	-83.846	3
+Argent-sur-Sauldre		FR	Centre-Val de Loire	47.558	2.444	3
+Arden		DK	North Denmark	56.769	9.862	3
+Ardusat		RO	Maramureş	47.650	23.367	3
+Arvoredo		BR	Santa Catarina	-27.074	-52.456	3
+Argir		FO	Streymoy	61.996	-6.772	3
+Armação		BR	Santa Catarina	-27.750	-48.507	2
+Arcugnano-Torri		IT	Veneto	45.496	11.548	2
+Arnót		HU	Borsod-Abaúj-Zemplén	48.131	20.858	2
+Arzana		IT	Sardinia	39.917	9.528	2
+Argentré		FR	Pays de la Loire	48.084	-0.641	2
+Arevashogh		AM	Lori	40.860	44.274	2
+Arroyos y Esteros		PY	Cordillera Department	-25.055	-57.097	2
+Arikokro		CI	Lacs District	7.152	-4.071	2
+Aráchova		GR	Central Greece	38.480	22.584	2
+Armenia		BZ	Cayo District	17.155	-88.746	2
+Arudy		FR	New Aquitaine	43.106	-0.433	2
+Arc-sur-Tille		FR	Bourgogne-Franche-Comté	47.343	5.187	2
+Arijejen		NR	Aiwo District	-0.525	166.912	2
+Arguedas		ES	Navarre	42.178	-1.597	2
+Arapeí		BR	São Paulo	-22.674	-44.448	2
+Arsimont		BE	Wallonia	50.429	4.639	2
+Arnside		GB	England	54.202	-2.834	2
+Ariranha do Ivaí		BR	Paraná	-24.386	-51.585	2
+Ardesio		IT	Lombardy	45.936	9.930	2
+Aranda		AU	Australian Capital Territory	-35.258	149.080	2
+Arosa		CH	Grisons	46.778	9.676	2
+Ardon		CH	Valais	46.210	7.260	2
+Ārmardeh		IR	Kurdistan Province	35.932	45.796	2
+Arzberg		DE	Saxony	51.529	13.126	2
+Arthès		FR	Occitanie	43.956	2.208	2
+Arnaía		GR	Central Macedonia	40.487	23.595	2
+Arthur		US	Illinois	39.715	-88.472	2
+Arlington Heights		US	Washington	48.202	-122.062	2
+Artannes-sur-Indre		FR	Centre-Val de Loire	47.275	0.600	2
+Artek		UA	Crimea	44.554	34.305	2
+Arbatax		IT	Sardinia	39.934	9.706	2
+Arpaçay		TR	Kars Province	40.845	43.327	2
+Arbat		AM	Ararat	40.139	44.403	2
+Arberg		DE	Bavaria	49.144	10.617	2
+Aranga		ES	Galicia	43.235	-8.017	2
+Area Produttiva		IT	Lazio	41.682	12.507	2
+Arıqdam		AZ	Gadabay District	40.593	45.799	2
+Arzon		FR	Brittany	47.549	-2.896	2
+Arrufo		AR	Santa Fe	-30.233	-61.728	2
+Argivai		PT	Porto	41.377	-8.730	2
+Araçaí		BR	Minas Gerais	-19.199	-44.248	2
+Artemovsk		RU	Krasnoyarsk Krai	54.348	93.436	2
+Arroyo Hondo		MX	Veracruz	20.023	-96.875	2
+Arboledas		MX	Veracruz	19.207	-96.214	2
+Arlington		US	Minnesota	44.608	-94.081	2
+Ārāpāra		BD	Dhaka Division	23.855	90.250	2
+Arçonnay		FR	Pays de la Loire	48.397	0.087	2
+Arce		IT	Lazio	41.578	13.586	2
+Arrowtown		NZ	Otago	-44.938	168.810	2
+Aranyosapáti		HU	Szabolcs-Szatmár-Bereg	48.206	22.259	2
+Arroyo del Medio		AR	Misiones	-27.697	-55.404	2
+Araks		AM	Armavir	40.055	44.303	2
+Aruküla		EE	Harjumaa	59.367	25.076	2
+Aruküla	Arukuela	EE	Harjumaa	59.367	25.076	2
+Aratoca		CO	Santander Department	6.694	-73.019	2
+Artimet		AM	Armavir	40.150	44.267	2
+Arcanum		US	Ohio	39.990	-84.553	2
+Aria		GR	Peloponnese	37.574	22.835	2
+Arnoldstein		AT	Carinthia	46.546	13.710	2
+Arno		MH	Arno Atoll	7.067	171.554	2
+Arino		IT	Veneto	45.439	12.054	2
+Arbeca		ES	Catalonia	41.542	0.925	2
+Arnschwang		DE	Bavaria	49.277	12.816	2
+Årøysund		NO	Vestfold	59.183	10.457	2
+Aracitaba		BR	Minas Gerais	-21.343	-43.378	2
+Arnbruck		DE	Bavaria	49.130	12.998	2
+Arco-Íris		BR	São Paulo	-21.773	-50.465	2
+Argavand		AM	Ararat	40.153	44.439	2
+Armenia		CO	Antioquia	6.156	-75.787	2
+Arizzano		IT	Piedmont	45.957	8.583	2
+Arcidosso		IT	Tuscany	42.872	11.536	2
+Arevashat		AM	Armavir	40.140	44.374	2
+Areia de Baraúnas		BR	Paraíba	-7.123	-36.941	2
+Arıköy		TR	Istanbul	41.230	29.004	2
+Arıköy	Arikoey	TR	Istanbul	41.230	29.004	2
+Areni		AM	Vayots Dzor	39.722	45.184	2
+Arroyo Salado		DO	María Trinidad Sánchez	19.500	-69.900	2
+Arcade		US	New York	42.534	-78.423	2
+Arnay-le-Duc		FR	Bourgogne-Franche-Comté	47.132	4.486	2
+Arsura		RO	Vaslui County	46.813	28.022	2
+Arquillos		ES	Andalusia	38.181	-3.428	2
+Arenas del Rey		ES	Andalusia	36.958	-3.894	2
+‘Arrānah		PS	West Bank	32.497	35.323	2
+Aroab		NA	Karas Region	-26.797	19.653	2
+Arbrå		SE	Gävleborg	61.467	16.383	2
+Argalant		MN	Central Aimak	47.942	105.896	2
+Arden on the Severn		US	Maryland	39.066	-76.579	2
+Arkhaía Kórinthos		GR	Peloponnese	37.910	22.884	2
+Arkoma		US	Oklahoma	35.355	-94.434	2
+Arzl im Pitztal		AT	Tyrol	47.207	10.763	2
+Arzier		CH	Vaud	46.460	6.208	2
+Arenas de Iguña		ES	Cantabria	43.183	-4.047	2
+Arevshat		AM	Shirak	40.653	44.044	2
+Arborea		IT	Sardinia	39.773	8.581	2
+Arlanc		FR	Auvergne-Rhône-Alpes	45.414	3.725	2
+Arpaia		IT	Campania	41.037	14.552	2
+Aranza		MX	Michoacán	19.663	-102.024	2
+Arâches-la-Frasse		FR	Auvergne-Rhône-Alpes	46.043	6.631	2
+Arieşeni		RO	Alba County	46.476	22.757	2
+Arzbach		DE	Rheinland-Pfalz	50.379	7.749	2
+Artesia		BW	Kgatleng	-24.012	26.320	2
+Arcos de Jalón		ES	Castille and León	41.216	-2.275	2
+Artenay		FR	Centre-Val de Loire	48.082	1.881	2
+Artana		ES	Valencia	39.891	-0.258	2
+Arcavacata		IT	Calabria	39.358	16.208	2
+Arrou		FR	Centre-Val de Loire	48.098	1.129	2
+Arpāra		BD	Khulna Division	23.762	89.021	2
+Arjeplog		SE	Norrbotten	66.052	17.886	2
+Arimís		HN	Olancho Department	14.783	-86.000	2
+Arches		FR	Grand Est	48.119	6.528	2
+Arkhanhelske		UA	Kherson	47.433	33.405	2
+Arcade		US	Georgia	34.078	-83.562	2
+Arveyres		FR	New Aquitaine	44.884	-0.284	2
+Arroyo Seco		US	New Mexico	36.517	-105.569	2
+Aromatne		UA	Crimea	45.037	34.399	2
+Ariano		IT	Veneto	44.946	12.124	2
+Aralık		TR	Diyarbakır Province	37.829	40.680	2
+Artemio Treviño		MX	Nuevo León	25.835	-100.143	2
+Archer City		US	Texas	33.596	-98.626	2
+Arneburg		DE	Saxony-Anhalt	52.676	12.005	2
+Arazap		AM	Armavir	40.042	44.147	2
+Armada		US	Michigan	42.844	-82.884	2
+Arkhipovka		RU	Ivanovo Oblast	56.663	41.254	2
+Arkum		TR	Mersin	36.352	34.057	2
+Arboleda		CO	Nariño	1.498	-77.136	2
+Arenal		HN	Yoro Department	15.350	-86.833	2
+Arquà Polesine		IT	Veneto	45.010	11.740	2
+Arnold Line		US	Mississippi	31.335	-89.373	2
+Arizpe		MX	Sonora	30.337	-110.166	2
+Arevshat		AM	Ararat	40.040	44.542	2
+Ariano		IT	Campania	40.657	15.025	2
+Arméni		GR	Thessaly	39.488	22.698	2
+Aristoménis		GR	Peloponnese	37.086	21.840	2
+Argos		US	Indiana	41.238	-86.215	2
+‘Aramsha		IL	Northern District	33.087	35.227	2
+Ardglass		GB	Northern Ireland	54.263	-5.610	2
+Armébé		CI	Lagunes District	5.347	-4.338	2
+Arcola		US	Texas	29.496	-95.466	2
+Archiş		RO	Arad County	46.483	22.050	2
+Arcadia		US	Indiana	40.176	-86.022	2
+Art-sur-Meurthe		FR	Grand Est	48.657	6.267	2
+Arapahoe		US	Wyoming	42.962	-108.490	2
+Arenc		FR	Provence-Alpes-Côte d'Azur	43.316	5.367	2
+Argenthal		DE	Rheinland-Pfalz	49.967	7.600	2
+Arroyo Hondo Abejonal		MX	Tabasco	17.977	-93.410	2
+Aron		FR	Pays de la Loire	48.297	-0.559	2
+Artlenburg		DE	Lower Saxony	53.372	10.488	2
+Artajona		ES	Navarre	42.589	-1.765	2
+Araks		AM	Armavir	40.097	43.956	2
+Arcinas		MX	Durango	25.776	-103.409	2
+Armeno		IT	Piedmont	45.821	8.446	2
+Ardanovo		UA	Zakarpattia	48.332	22.950	2
+Arnières-sur-Iton		FR	Normandy	48.997	1.104	2
+Ārya		IN	Madhya Pradesh	22.921	76.943	2
+Arevik		AM	Shirak	40.742	43.904	2
+Arthez-de-Béarn		FR	New Aquitaine	43.465	-0.615	2
+Arikokaha		CI	Vallée du Bandama District	8.788	-5.193	2
+Araia		ES	Basque Country	42.893	-2.313	2
+Araia	Araya	ES	Basque Country	42.893	-2.313	2
+Arbia		IT	Tuscany	43.293	11.410	2
+Aranguren		AR	Entre Rios	-32.243	-60.161	2
+Arroyo Choápam		MX	Oaxaca	17.970	-96.157	2
+Arch		CH	Bern	47.165	7.431	2
+Archennes		BE	Wallonia	50.753	4.670	2
+Arthur’s Seat		ZA	Mpumalanga	-24.651	31.022	2
+Artenara		ES	Canary Islands	28.021	-15.647	2
+Arcabuco		CO	Boyacá	5.755	-73.437	2
+Arbaţān		IR	East Azerbaijan	38.484	45.717	2
+Arenal Santa Ana		MX	Veracruz	17.790	-95.771	2
+Arroyo de Enmedio		MX	Oaxaca	18.497	-96.547	2
+Artemivske		UA	Donetsk	48.703	37.576	2
+Arisdorf		CH	Basel-Landschaft	47.513	7.765	2
+Arpino		IT	Lazio	41.647	13.612	2
+Arenas Valley		US	New Mexico	32.794	-108.184	2
+Arrone		IT	Umbria	42.583	12.767	2
+Arniston		ZA	Western Cape	-34.667	20.231	2
+Arnèke		FR	Hauts-de-France	50.832	2.409	2
+Aravissós		GR	Central Macedonia	40.844	22.302	2
+Arapi		AM	Shirak	40.783	43.806	2
+Argeșelu		RO	Arges	44.927	24.871	2
+Arsoli		IT	Lazio	42.042	13.016	1
+Ārak		IN	Maharashtra	20.302	77.276	1
+Armenia		HN	Yoro Department	15.467	-86.367	1
+Arbonne		FR	New Aquitaine	43.432	-1.551	1
+Arlate		IT	Lombardy	45.724	9.442	1
+Arlington		US	Ohio	40.894	-83.650	1
+Arma		US	Kansas	37.544	-94.700	1
+Artas		FR	Auvergne-Rhône-Alpes	45.537	5.164	1
+Ars-en-Ré		FR	New Aquitaine	46.208	-1.516	1
+‘Arab ar Rashāydah		PS	West Bank	31.571	35.232	1
+Araró		MX	Michoacán	19.911	-100.825	1
+Arroyo Seco		MX	Querétaro	21.548	-99.689	1
+Arcani		RO	Gorj County	45.083	23.133	1
+Arcelia del Progreso		MX	Guerrero	16.736	-98.645	1
+Arinsal		AD	La Massana	42.572	1.485	1
+Arc-et-Senans		FR	Bourgogne-Franche-Comté	47.031	5.770	1
+Ardnacrusha		IE	Munster	52.709	-8.614	1
+Artesianó		GR	Thessaly	39.402	21.896	1
+Artjärvi		FI	Paijat-Hame	60.745	26.071	1
+Artjärvi	Artjaervi	FI	Paijat-Hame	60.745	26.071	1
+Arman’		RU	Magadan Oblast	59.671	150.131	1
+Arta Terme		IT	Friuli Venezia Giulia	46.480	13.020	1
+Arcevia		IT	The Marches	43.502	12.945	1
+Arlington		US	Georgia	31.440	-84.725	1
+Aratichanguio		MX	Guerrero	18.480	-101.361	1
+Artillerie		NC	South Province	-22.280	166.439	1
+Arzano		FR	Brittany	47.901	-3.440	1
+Arroyo Limón		MX	Oaxaca	17.900	-95.962	1
+Arsénio		GR	Central Macedonia	40.714	22.159	1
+Arevabuyr		AM	Ararat	40.036	44.469	1
+Arellano		MX	Aguascalientes	21.801	-102.275	1
+Argoños		ES	Cantabria	43.457	-3.490	1
+Argási		GR	Ionian Islands	37.763	20.924	1
+Årdalstangen		NO	Vestland	61.236	7.704	1
+Araci		RO	Covasna County	45.812	25.655	1
+Árnissa		GR	Central Macedonia	40.796	21.836	1
+Archamps		FR	Auvergne-Rhône-Alpes	46.132	6.126	1
+Arroyo del Potrero		MX	Veracruz	20.145	-97.066	1
+Arroyos		MX	San Luis Potosí	22.055	-100.905	1
+Artículo Primero Constitucional		MX	Puebla	18.974	-98.158	1
+Argenton		AU	New South Wales	-32.935	151.631	1
+Arcadia		AU	New South Wales	-33.617	151.033	1
+Arroyo Granizo		MX	Chiapas	17.037	-91.426	1
+Artiguelouve		FR	New Aquitaine	43.318	-0.476	1
+Aristocrat Ranchettes		US	Colorado	40.109	-104.762	1
+Arcadia vale		AU	New South Wales	-33.061	151.584	1
+Arre		IT	Veneto	45.217	11.929	1
+Argeliers		FR	Occitanie	43.312	2.910	1
+Aritzo		IT	Sardinia	39.959	9.193	1
+Armentières-en-Brie		FR	Île-de-France	48.978	3.021	1
+Ardrishaig		GB	Scotland	56.016	-5.448	1
+Aristau		CH	Aargau	47.287	8.364	1
+Arenal de Álvarez (Arenal de Paco)		MX	Guerrero	17.126	-100.455	1
+Argyropoúli		GR	Thessaly	39.826	22.307	1
+Armissan		FR	Occitanie	43.188	3.097	1
+Arkoúdi		GR	West Greece	37.847	21.110	1
+Artemivka		UA	Kharkiv	49.930	37.082	1
+Ariza		ES	Aragon	41.314	-2.053	1
+Arefu		RO	Arges	45.333	24.600	1
+Arne		GB	England	50.693	-2.040	1
+Arini		RO	Bacău County	46.350	27.183	1
+Arthaz-Pont-Notre-Dame		FR	Auvergne-Rhône-Alpes	46.159	6.266	1
+Arfará		GR	Peloponnese	37.156	22.045	1
+Argalastí		GR	Thessaly	39.226	23.219	1
+Aruch		AM	Aragatsotn	40.287	44.078	1
+Arpașu de Sus		RO	Sibiu County	45.734	24.619	1
+Arthurs Point		NZ	Otago	-44.983	168.667	1
+Arborg		CA	Manitoba	50.907	-97.218	1
+Arzfeld		DE	Rheinland-Pfalz	50.090	6.271	1
+Arinthod		FR	Bourgogne-Franche-Comté	46.393	5.566	1
+Arnac-Pompadour		FR	New Aquitaine	45.410	1.370	1
+Ärla		SE	Södermanland	59.280	16.679	1
+Arenthon		FR	Auvergne-Rhône-Alpes	46.107	6.333	1
+Arena de Hidalgo		MX	Tabasco	17.457	-91.588	1
+Arroyo de Banco		MX	Oaxaca	17.803	-96.348	1
+Arzene		IT	Friuli Venezia Giulia	46.000	12.850	1
+Aroanía		GR	West Greece	37.885	22.012	1
+Aran		TR	Mardin	37.448	40.748	1
+Arimatea		MX	Chiapas	17.341	-91.876	1
+Arturo Martínez Adame		MX	Durango	25.832	-103.385	1
+Ardingly		GB	England	51.049	-0.077	1
+Argenteau		BE	Wallonia	50.702	5.684	1
+Arcuș		RO	Covasna County	45.901	25.777	1
+Arlington		US	Nebraska	41.453	-96.351	1
+Aragon		US	Georgia	34.046	-85.056	1
+‘Arugot		IL	Southern District	31.735	34.770	1
+Ardrossan		CA	Alberta	53.550	-113.135	1
+Arnolds Park		US	Iowa	43.373	-95.124	1
+Arroyo Chical (Nuevo Arroyo Chicali)		MX	Oaxaca	18.216	-96.337	1
+Armenonville-les-Gâtineaux		FR	Centre-Val de Loire	48.544	1.647	1
+Arcey		FR	Bourgogne-Franche-Comté	47.523	6.662	1
+Arghira		RO	Suceava	47.454	26.473	1
+Ardmore		US	Tennessee	34.992	-86.847	1
+Arlington		US	Vermont	43.075	-73.154	1
+Ars-sur-Formans		FR	Auvergne-Rhône-Alpes	45.995	4.820	1
+Arata		AR	La Pampa	-35.639	-64.356	1
+Archie		US	Missouri	38.482	-94.354	1
+Arenas		ES	Andalusia	36.816	-4.044	1
+Artybash		RU	Altai	51.793	87.276	1
+Archontochóri		GR	West Greece	38.701	21.039	1
+Ariniş		RO	Maramureş	47.500	23.233	1
+Arzo		CH	Ticino	45.876	8.941	1
+Ardin		FR	New Aquitaine	46.474	-0.558	1
+Arette		FR	New Aquitaine	43.095	-0.717	1
+Arthur’s Town		BS	Cat Island	24.622	-75.672	1
+Arroyo Zapotillo		MX	Oaxaca	18.076	-96.544	1
+Archer		US	Florida	29.530	-82.519	1
+Arroyo Grande		MX	Chiapas	17.191	-92.872	1
+Artashar		AM	Armavir	40.111	44.183	1
+Arróniz		ES	Navarre	42.588	-2.092	1
+Armetta		IT	Lazio	41.813	12.688	1
+Arpi		AM	Vayots Dzor	39.739	45.267	1
+Araulí		HN	El Paraíso Department	13.973	-86.545	1
+Aragyugh		AM	Kotayk	40.403	44.544	1
+Arena 6ta. Sección (La Bolsa)		MX	Tabasco	18.162	-93.395	1
+Ardrossan		AU	South Australia	-34.422	137.919	1
+Argine		IT	Emilia-Romagna	44.775	10.634	1
+Åros		NO	Akershus	59.706	10.511	1
+Arzanaq		IR	East Azerbaijan	37.992	47.217	1
+Arroyo Palenque		MX	Chiapas	17.392	-92.104	1
+Arkhanhelska Sloboda		UA	Kherson	46.636	33.705	1
+Argancy		FR	Grand Est	49.195	6.202	1
+Aredioú		CY	Nicosia	35.048	33.196	1
+Arjomand		IR	Tehran	35.815	52.512	1
+Ardole San Marino		IT	Lombardy	45.156	10.105	1
+Ārāsanj-e Pā’īn		IR	Qazvin Province	35.711	50.079	1
+Ároktő		HU	Borsod-Abaúj-Zemplén	47.733	20.950	1
+Ardersier		GB	Scotland	57.567	-4.038	1
+Arbus		FR	New Aquitaine	43.333	-0.506	1
+Arvenza Uno		MX	Chiapas	16.780	-92.720	1
+Arcinazzo Romano		IT	Lazio	41.880	13.114	1
+Artres		FR	Hauts-de-France	50.295	3.540	1
+Armutlu		TR	Aksaray	38.194	33.895	1
+Arivaca Junction		US	Arizona	31.727	-111.061	1
+Archis		AM	Tavush	41.164	44.876	1
+Arjut		AM	Lori	40.861	44.376	1
+Arenas de San Juan		ES	Castille-La Mancha	39.219	-3.502	1
+Arbolillo		MX	Veracruz	18.817	-95.837	1
+Artemare		FR	Auvergne-Rhône-Alpes	45.874	5.694	1
+Argáka		CY	Pafos	35.066	32.492	1
+Árma		GR	Central Greece	38.351	23.486	1
+Arcadia		US	Maryland	39.334	-76.568	1
+Argenton-les-Vallées		FR	New Aquitaine	46.985	-0.450	1
+Arzens		FR	Occitanie	43.199	2.210	1
+Arnaudville		US	Louisiana	30.398	-91.932	1
+Arísvi		GR	East Macedonia and Thrace	41.070	25.590	1
+Argel		RO	Suceava	47.761	25.470	1
+Archigny		FR	New Aquitaine	46.673	0.652	1
+Armoy		FR	Auvergne-Rhône-Alpes	46.351	6.517	1
+Archettes		FR	Grand Est	48.123	6.537	1
+Arba		IT	Friuli Venezia Giulia	46.146	12.790	1
+Arum		NL	Friesland	53.130	5.476	1
+Arbonne-la-Forêt		FR	Île-de-France	48.414	2.567	1
+Áris		GR	Peloponnese	37.099	22.004	1
+Arroyo San Isidro		MX	Veracruz	18.487	-95.413	1
+Arci-Empolitana		IT	Lazio	41.948	12.825	1
+Argithéa		GR	Attica	37.975	23.886	1
+Arnac-la-Poste		FR	New Aquitaine	46.266	1.373	1
+Arville		BE	Wallonia	50.032	5.317	1
+Ardmore		CA	British Columbia	48.639	-123.469	1
+Arenshausen		DE	Thuringia	51.376	9.969	1
+Arlesega		IT	Veneto	45.461	11.719	1
+Årsunda		SE	Gävleborg	60.516	16.734	1
+Arapahoe		US	Nebraska	40.304	-99.900	1
+Arbouans		FR	Bourgogne-Franche-Comté	47.499	6.795	1
+Ardagger Stift		AT	Lower Austria	48.150	14.833	1
+Araguainha		BR	Mato Grosso	-16.856	-53.032	1
+Arthon		FR	Centre-Val de Loire	46.694	1.699	1
+Arroyo de Los Patos		AR	Cordoba	-31.756	-65.004	1
+Arroyo Colorado Estates Colonia		US	Texas	26.189	-97.608	1
+Arzacq-Arraziguet		FR	New Aquitaine	43.536	-0.412	1
+Arp		US	Texas	32.225	-95.058	1
+Arischia		IT	Abruzzo	42.418	13.341	1
+Armenokhórion		GR	West Macedonia	40.803	21.461	1
+Arzal		FR	Brittany	47.517	-2.377	1
+Ariceștii Zeletin		RO	Prahova	45.222	26.180	1
+Aratzipu		MX	Guanajuato	20.401	-101.871	1
+Arduzel		RO	Maramureş	47.448	23.267	1
+Archaío Limáni		GR	Peloponnese	37.931	22.893	1
+Arifköy		TR	Antalya	36.517	30.049	1
+Arifköy	Arifkoey	TR	Antalya	36.517	30.049	1
+Arnad		IT	Aosta Valley	45.647	7.717	1
+Arsac-en-Velay		FR	Auvergne-Rhône-Alpes	44.991	3.943	1
+Arbizu		ES	Navarre	42.915	-2.039	1
+Arroyo Azul		MX	Veracruz	18.823	-96.684	1
+Arsy		FR	Hauts-de-France	49.401	2.690	1
+Archi		IT	Sicily	38.195	15.274	1
+Arogno		CH	Ticino	45.959	8.984	1
+Arenal de Gómez (Primer Arenal)		MX	Guerrero	17.139	-100.458	1
+Arroyo Metate		MX	Oaxaca	18.006	-95.930	1
+Arni		CH	Bern	46.935	7.665	1
+Arroyomolinos de Montánchez		ES	Extremadura	39.186	-6.162	1
+Arendtsville		US	Pennsylvania	39.923	-77.299	1
+Aravete		EE	Järvamaa	59.142	25.761	1
+Ardıçkaya		TR	Karaman	36.553	32.750	1
+Ar Rāmah		PS	West Bank	32.359	35.171	1
+Arroyo del Arco		MX	Veracruz	20.359	-97.339	1
+Arenibek		NR	Buada District	-0.533	166.924	1
+Arroyo Blanco		MX	Veracruz	20.215	-97.060	1
+Ardauli		IT	Sardinia	40.084	8.912	1
+Arizona Village		US	Arizona	34.853	-114.584	1
+Arhāl		IN	Himachal Pradesh	31.209	77.700	1
+Arahuante		PE	Loreto	-5.311	-75.725	1
+Arillette		IT	Lazio	41.667	13.349	1
+Arzerello		IT	Veneto	45.274	12.025	1
+Árdassa		GR	West Macedonia	40.477	21.634	1
+Arvieu		FR	Occitanie	44.191	2.662	1
+Arten		IT	Veneto	46.008	11.829	1
+Arthur’s Pass		NZ	Canterbury	-42.950	171.567	1
+Arroyo Espuma		MX	Oaxaca	18.061	-96.549	1
+Arsiè		IT	Veneto	45.982	11.758	1
+Arafsa		AZ	Nakhchivan	39.294	45.788	1
+Ardon		FR	Centre-Val de Loire	47.779	1.874	1
+Arnold's Cove		CA	Newfoundland and Labrador	47.769	-53.987	1
+Arena		IT	Calabria	38.562	16.211	1
+Ardleigh		GB	England	51.926	0.985	1
+Argenta		US	Illinois	39.982	-88.823	1
+Ariano Ferrarese		IT	Emilia-Romagna	44.942	12.115	1
+Arapa		PE	Puno	-15.139	-70.110	1
+Arroyo de Lajas		MX	Durango	25.942	-106.298	1
+Áratos		GR	East Macedonia and Thrace	41.081	25.552	1
+Arpășel		RO	Bihor County	46.739	21.720	1
+Ariño		ES	Aragon	41.030	-0.592	1
+Ardfinnan		IE	Munster	52.312	-7.875	1
+Arbanats		FR	New Aquitaine	44.675	-0.396	1
+Archlebov		CZ	South Moravian	49.044	17.005	1
+Arghestān		AF	Kandahar	31.560	66.489	1
+Ardan		RO	Bistrița-Năsăud County	47.030	24.672	1
+Ardning		AT	Styria	47.591	14.364	1
+Armstrong		US	Iowa	43.396	-94.478	1
+Areópoli		GR	Peloponnese	36.666	22.381	1
+Arlington		US	South Dakota	44.364	-97.133	1
+Arquà Petrarca		IT	Veneto	45.269	11.720	1
+Arak’ichi		GE	Abkhazia	42.845	41.253	1
+Arc-en-Barrois		FR	Grand Est	47.948	5.008	1
+Arshytsya		UA	Chernivtsi	48.013	25.717	1
+Aröd		SE	Västra Götaland	57.968	11.785	1
+Aröd	Aroed	SE	Västra Götaland	57.968	11.785	1
+Aromatne		UA	Crimea	44.804	33.870	1
+Arperos		MX	Guanajuato	21.104	-101.398	1
+Arcadia Lakes		US	South Carolina	34.054	-80.961	1
+Arnutovce		SK	Košice Region	48.979	20.495	1
+Arreau		FR	Occitanie	42.905	0.360	1
+Arbolado		MX	Hidalgo	20.559	-99.328	1
+Arbaz		CH	Valais	46.278	7.385	1
+Arganza		ES	Castille and León	42.641	-6.686	1
+Armstrong Beach		AU	Queensland	-21.448	149.288	1
+Arco		US	Idaho	43.637	-113.300	1
+Arpaillargues-et-Aureillac		FR	Occitanie	44.001	4.372	1
+Arlena di Castro		IT	Lazio	42.466	11.821	1
+Argyll		CA	Alberta	53.503	-113.460	1
+Areines		FR	Centre-Val de Loire	47.803	1.095	1
+Argyle		US	Wisconsin	42.701	-89.867	1
+Arnatepec		MX	Veracruz	20.793	-98.408	1
+Arbusigny		FR	Auvergne-Rhône-Alpes	46.093	6.219	1
+Arcambal		FR	Occitanie	44.457	1.514	1
+Argol		FR	Brittany	48.246	-4.316	1
+Arctic Bay		CA	Nunavut	73.038	-85.151	1
+Arrest		FR	Hauts-de-France	50.131	1.615	1
+Ārū		IR	Tehran	35.670	52.404	1
+Arkítsa		GR	Central Greece	38.743	23.033	1
+Arroyo Grande		MX	Guerrero	18.336	-100.884	1
+Araksavan		AM	Ararat	40.000	44.467	1
+Argentine		FR	Auvergne-Rhône-Alpes	45.494	6.313	1
+Arborio		IT	Piedmont	45.496	8.388	1
+Arena		US	Wisconsin	43.166	-89.913	1
+Arroyo Grande		MX	Guerrero	18.679	-100.690	1
+Arapaho		US	Oklahoma	35.578	-98.965	1
+Árbol Grande		MX	Hidalgo	20.213	-99.175	1
+Arroyo Cumiapa		MX	Guerrero	16.875	-98.616	1
+Arandín		MX	Michoacán	19.401	-102.121	1
+Arkport		US	New York	42.395	-77.697	1
+Arcos		PT	Porto	41.396	-8.667	1
+Archiac		FR	New Aquitaine	45.522	-0.302	1
+Ardoix		FR	Auvergne-Rhône-Alpes	45.187	4.736	1
+Arkelstorp		SE	Skåne	56.170	14.291	1
+Arlington		US	Wisconsin	43.338	-89.380	1
+Artonne		FR	Auvergne-Rhône-Alpes	46.003	3.144	1
+Archiud		RO	Bistrița-Năsăud County	46.890	24.439	1
+Arvăteasca		RO	Olt	43.951	24.386	1
+Arleuf		FR	Bourgogne-Franche-Comté	47.044	4.023	1
+Aragatsotn		AM	Aragatsotn	40.260	44.181	1
+Artemón		GR	South Aegean	36.982	24.724	1
+‘Arabbūnah		PS	West Bank	32.511	35.363	1
+Armeni		RO	Sibiu County	45.966	23.975	1
+Aria Sana		IT	Apulia	40.329	18.166	1
+Arroyo del Soldado (Arroyo del Obispo)		MX	Veracruz	18.316	-95.779	1
+Arros-de-Nay		FR	New Aquitaine	43.200	-0.287	1
+Arcești Cot		RO	Olt	44.458	24.269	1
+Arroyo Colorado (Cruz Verde)		MX	Veracruz	17.539	-95.693	1
+Artículo 27		MX	Chiapas	16.269	-91.859	1
+Arnfels		AT	Styria	46.676	15.403	1
+Artículo Ciento Quince		MX	Baja California	32.081	-116.575	1
+Argelliers		FR	Occitanie	43.698	3.673	1
+Ars		FR	New Aquitaine	45.643	-0.383	1
+Arlington		US	North Carolina	36.227	-80.833	1
+Arbin		FR	Auvergne-Rhône-Alpes	45.512	6.071	1
+Arnouville-lès-Mantes		FR	Île-de-France	48.910	1.731	1
+Arroyo Grande		MX	Oaxaca	18.099	-96.498	1
+Ardillières		FR	New Aquitaine	46.059	-0.892	1
+Artolsheim		FR	Grand Est	48.208	7.573	1
+Arambó		MX	Hidalgo	20.238	-99.081	1
+Archwood		CA	Manitoba	49.875	-97.098	1
+Artigueloutan		FR	New Aquitaine	43.275	-0.246	1
+Ars-Laquenexy		FR	Grand Est	49.094	6.270	1
+Arevatsag		AM	Lori	40.972	44.609	1
+Arkelstorp		SE	Skåne	56.200	13.817	1
+Ardagger Markt		AT	Lower Austria	48.179	14.825	1
+Argagnon		FR	New Aquitaine	43.457	-0.682	1
+Arvillard		FR	Auvergne-Rhône-Alpes	45.443	6.118	1
+Arborea		RO	Botoșani County	48.051	26.520	1
+Arbre		BE	Wallonia	50.610	3.815	1
+Arroyo Colorado		MX	Guanajuato	20.009	-100.623	1
+Archángelos		GR	Epirus	39.093	20.702	1
+Arbing		AT	Upper Austria	48.229	14.703	1
+Archita		RO	Mureș County	46.181	25.087	1
+Arlecdon		GB	England	54.554	-3.470	1
+Armutlu		TR	Kars Province	40.086	42.664	1
+Arpiola-Pianfurcano		IT	Tuscany	44.323	9.908	1
+Arroyo Seco		MX	Michoacán	19.203	-100.584	1
+Artabuynk		AM	Vayots Dzor	39.867	45.328	1
+Arroyo de Pita		MX	Oaxaca	18.393	-96.362	1
+Ariany		ES	Balearic Islands	39.650	3.111	1
+Ardfert		IE	Munster	52.323	-9.778	1
+Aréthousa		GR	Central Macedonia	40.744	23.588	1
+Arachovítika		GR	West Greece	38.325	21.848	1
+Ariton		US	Alabama	31.600	-85.719	1
+Ardala		SE	Västra Götaland	58.361	13.336	1
+Arlay		FR	Bourgogne-Franche-Comté	46.761	5.530	1
+Arrens-Marsous		FR	Occitanie	42.950	-0.217	1
+Arivechi		MX	Sonora	28.928	-109.187	1
+Armășești		RO	Vâlcea County	45.018	24.014	1
+Arlington Heights		US	Ohio	39.215	-84.456	1
+Arvier		IT	Aosta Valley	45.702	7.163	1
+Ariamsvlei		NA	Karas Region	-28.119	19.836	1
+Arini		RO	Brașov County	45.887	25.566	1
+Arengosse		FR	New Aquitaine	44.004	-0.788	1
+Arirahua		PE	Arequipa	-15.665	-72.937	1
+Artsvanik		AM	Syunik	39.263	46.474	1
+Aricapampa		PE	La Libertad	-7.806	-77.720	1
+Ardara		IE	Ulster	54.764	-8.408	1
+Arçon		FR	Bourgogne-Franche-Comté	46.949	6.378	1
+Arleux-en-Gohelle		FR	Hauts-de-France	50.363	2.872	1
+Arroyo Blanco		MX	Oaxaca	17.540	-95.862	1
+Ārān		IR	Kermanshah Province	34.411	47.925	1
+Armășeni		RO	Harghita County	46.354	25.960	1
+Armashivka		UA	Odesa	47.249	30.196	1
+Arslanlı		TR	Adana	37.317	35.767	1
+Arfeuilles		FR	Auvergne-Rhône-Alpes	46.156	3.728	1
+Armutlu		TR	Batman	38.259	41.477	1
+Argestru		RO	Suceava	47.382	25.324	1
+‘Arab al Jahālīn		PS	West Bank	31.759	35.285	1
+Ārdaheh		IR	Alborz Province	36.020	50.783	1
+Aramashevo		RU	Sverdlovsk Oblast	57.608	61.729	1
+Arild		SE	Skåne	56.275	12.575	1
+Arbagar		RU	Zabaykalskiy (Transbaikal) Kray	51.944	116.279	1
+Aroma Park		US	Illinois	41.080	-87.811	1
+Arrington		US	Virginia	37.684	-78.901	1
+Artanu		RO	Gorj County	44.787	23.222	1
+Artashavan		AM	Aragatsotn	40.389	44.383	1
+Are		IT	Piedmont	45.285	7.893	1
+Arnakija		MK	Grad Skopje	41.986	21.287	1
+Aramits		FR	New Aquitaine	43.121	-0.727	1
+Arcalia		RO	Bistrița-Năsăud County	47.081	24.366	1
+Arivaca		US	Arizona	31.575	-111.332	1
+Aramachay		PE	Junin	-11.917	-75.413	1
+Aracurio		MX	Michoacán	19.773	-101.468	1
+Arin		PE	Cuzco Department	-13.313	-72.010	1
+Åryd		SE	Kronoberg	56.828	14.979	1
+Armour		US	South Dakota	43.319	-98.347	1
+Arama		RO	Iași County	47.398	27.114	1
+Arrawarra		AU	New South Wales	-30.061	153.191	1
+Armak		IR	Hormozgan	26.832	54.450	1
+Årnäs		SE	Halland	57.206	12.213	1
+Årnäs	Arnaes	SE	Halland	57.206	12.213	1
+Arjomand		IR	Kerman	28.912	58.732	1
+Arvi		GR	Crete	34.992	25.455	1
+Arconciel		CH	Fribourg	46.747	7.122	1
+Arronville		FR	Île-de-France	49.180	2.114	1
+Arignano		IT	Piedmont	45.040	7.902	1
+Arenella		IT	Sicily	37.003	15.262	1
+Arconsat		FR	Auvergne-Rhône-Alpes	45.889	3.713	1
+Arcicóllar		ES	Castille-La Mancha	40.055	-4.116	1
+Arvillers		FR	Hauts-de-France	49.745	2.646	1
+Arente		IT	Calabria	39.383	16.263	1
+Argyrádes		GR	Ionian Islands	39.435	19.976	1
+Arroyo Carrizal		MX	Oaxaca	17.448	-95.438	1
+Arbesbach		AT	Lower Austria	48.493	14.953	1
+Arpatepe		TR	Mardin	37.139	40.799	1
+Arroyo Zacate		MX	Veracruz	17.727	-95.797	1
+Arboledas de los López Primera Sección		MX	Guanajuato	21.046	-101.584	1
+Arzberg		AT	Upper Austria	47.894	14.483	1
+Artzenheim		FR	Grand Est	48.116	7.541	1
+Arçais		FR	New Aquitaine	46.297	-0.692	1
+Armstorf		DE	Lower Saxony	53.597	9.071	1
+Arroyo Prieto		MX	Guerrero	17.073	-98.310	1
+Arakhnaíon		GR	Peloponnese	37.679	22.958	1
+Argyle		US	Minnesota	48.333	-96.821	1
+Arroyo Frijol		MX	Oaxaca	17.923	-96.186	1
+Arroyo Murciélago		MX	Oaxaca	18.146	-96.547	1
+Ardón		ES	Castille and León	42.436	-5.560	1
+Armila		PA	Guna Yala	8.663	-77.451	1
+Arc-Ainières		BE	Wallonia	50.702	3.554	1
+Arlee		US	Montana	47.162	-114.085	1
+Araules		FR	Auvergne-Rhône-Alpes	45.090	4.173	1
+ArchaÍes Kleonés		GR	Peloponnese	37.823	22.751	1
+Artemivka		UA	Donetsk	47.872	38.638	1
+Araparícuaro (Aparícuaro)		MX	Michoacán	19.328	-102.284	1
+Arțari		RO	Călărași County	44.567	26.672	1
+Arenalito		MX	Hidalgo	20.504	-99.178	1
+Arlington		GB	England	51.759	-1.836	1
+Arúmbaro		MX	Michoacán	19.881	-101.195	1
+Aras		TR	Iğdır	39.873	44.528	1
+Arielli		IT	Abruzzo	42.260	14.310	1
+Arces-Dilo		FR	Bourgogne-Franche-Comté	48.083	3.600	1
+Argy		FR	Centre-Val de Loire	46.941	1.438	1
+Arnaville		FR	Grand Est	49.011	6.030	1
+Arreguín de Arriba		MX	Guanajuato	20.415	-100.837	1
+Araluen		AU	Queensland	-26.157	152.652	1
+Arquian		FR	Bourgogne-Franche-Comté	47.542	2.988	1
+Arignac		FR	Occitanie	42.871	1.600	1
+Aregno		FR	Corsica	42.581	8.894	1
+Argegno		IT	Lombardy	45.942	9.126	1
+Artyk		RU	Sakha	64.181	145.127	1
+Ardara		IT	Sardinia	40.621	8.810	1
+Arroyo Delicias		MX	Chiapas	16.117	-90.551	1
+Ardáni		GR	Thessaly	39.632	21.786	1
+Argolikón		GR	Peloponnese	37.620	22.799	1
+Arıca		TR	Samsun	41.142	35.374	1
+Arsa		RO	Constanța County	43.839	28.465	1
+Artanish		AM	Gegharkunik	40.497	45.364	1
+Arocutín		MX	Michoacán	19.557	-101.696	1
+Ārān		IR	Alborz Province	35.860	50.689	1
+Árpádhalom		HU	Csongrád	46.617	20.550	1
+Arkhyz		RU	Karachayevo-Cherkesiya Republic	43.565	41.278	1
+Arrëz		AL	Korçë County	40.501	20.840	1
+Arbon Valley		US	Idaho	42.885	-112.594	1
+Arroyo Peña Amarilla		MX	Oaxaca	17.539	-95.260	1
+Ártánd		HU	Hajdú-Bihar	47.117	21.767	1
+Arnstedt		DE	Saxony-Anhalt	51.689	11.499	1
+Arces		FR	New Aquitaine	45.554	-0.861	1
+Arena Baja		PE	Lima region	-13.149	-76.384	1
+Artstetten		AT	Lower Austria	48.245	15.206	1
+Arıkaya		TR	Denizli	36.970	29.357	1
+Arceau		FR	Bourgogne-Franche-Comté	47.385	5.190	1
+Arroyo Seco		MX	Guanajuato	20.999	-101.812	1
+Artemus		US	Kentucky	36.833	-83.842	1
+Ardes		FR	Auvergne-Rhône-Alpes	45.404	3.126	1
+Arroyo Jerusalén		MX	Chiapas	17.102	-91.263	1
+Armento		IT	Basilicate	40.307	16.066	1
+Arroyo Frío		MX	Veracruz	19.965	-96.765	1
+Arroyo Largo		MX	Veracruz	18.414	-95.415	1
+Arcadia		US	Ohio	41.108	-83.517	1
+Arlington		US	Oregon	45.717	-120.201	1
+Arromanches-les-Bains		FR	Normandy	49.338	-0.625	1
+Arroyo Camalote		MX	Oaxaca	18.089	-96.407	1
+Archi		IT	Abruzzo	42.091	14.383	1
+Arnold		US	Nebraska	41.422	-100.193	1
+Arundel		CA	Quebec	45.968	-74.614	1
+Arcadia		US	Missouri	37.588	-90.629	1
+Arrawarra Headland		AU	New South Wales	-30.070	153.197	1
+Ardalān		IR	East Azerbaijan	38.019	47.233	1
+Arredondo		ES	Cantabria	43.273	-3.600	1
+Arpalı		TR	Kars Province	40.181	43.520	1
+Arkadag		TM	Ahal	38.070	58.068	1
+Argentina Dos		MX	Sinaloa	24.717	-107.429	1
+Argoeuves		FR	Hauts-de-France	49.930	2.228	1
+Arabi		US	Georgia	31.832	-83.738	1
+Arnasco		IT	Liguria	44.078	8.107	1
+Arroba		ES	Castille-La Mancha	39.154	-4.544	1
+Arva		RO	Prahova	44.959	26.161	1
+‘Arab al Furayjāt		PS	West Bank	31.356	34.921	1
+Armancourt		FR	Hauts-de-France	49.373	2.766	1
+Arbre		BE	Wallonia	50.366	4.821	1
+Archingeay		FR	New Aquitaine	45.931	-0.706	1
+Ardu		EE	Harjumaa	59.101	25.371	1
+Arzona-Pizzinni		IT	Calabria	38.625	16.047	1
+Arjhovit		AM	Lori	40.827	44.337	1
+Armeau		FR	Bourgogne-Franche-Comté	48.046	3.322	1
+Arzercavalli		IT	Veneto	45.244	11.939	1
+Arc-sous-Cicon		FR	Bourgogne-Franche-Comté	47.051	6.380	1
+Arginești		RO	Mehedinți County	44.574	23.415	1
+Arroyo de Piedra		MX	Oaxaca	17.573	-95.848	1
+Arena Po		IT	Lombardy	45.094	9.363	1
+Arenal		MX	México	19.413	-99.301	1
+Arangel		MK	Kichevo	41.595	21.023	1
+Argouges		FR	Normandy	48.502	-1.397	1
+Arroyomolinos de la Vera		ES	Extremadura	40.053	-5.851	1
+Aressy		FR	New Aquitaine	43.276	-0.324	1
+Årås		NO	Vestland	60.777	4.933	1
+Arpalı		TR	Gaziantep	37.045	36.598	1
+Arthez-d'Asson		FR	New Aquitaine	43.089	-0.253	1
+Aratula		AU	Queensland	-27.983	152.533	1
+Archángelos		GR	Central Macedonia	41.082	22.279	1
+Ardrahan		IE	Connacht	53.157	-8.806	1
+Ardab’yevo		RU	Ryazan Oblast	55.064	41.657	1
+Arapahoe		US	North Carolina	35.026	-76.825	1
+Arzviller		FR	Grand Est	48.718	7.165	1
+Arıkuyusu		TR	Mersin	36.438	33.444	1
+Arubo		NR	Ewa District	-0.505	166.932	1
+Ar Rās		PS	West Bank	32.251	35.062	1
+Arquenay		FR	Pays de la Loire	47.986	-0.570	1
+Arenabianca		IT	Campania	40.296	15.691	1
+Arnett		US	Oklahoma	36.135	-99.775	1
+Arroyo Tigre		MX	Oaxaca	18.132	-96.442	1
+Artigat		FR	Occitanie	43.136	1.440	1
+Arena 5ta. Sección		MX	Tabasco	18.174	-93.419	1
+Argyle		AU	Western Australia	-33.546	115.771	1
+Archid		RO	Sălaj County	47.345	23.014	1
+Arbesthal		AT	Lower Austria	48.067	16.700	1
+Arcești		RO	Olt	44.466	24.234	1
+Arkhangelo-Shelokhovskaya		RU	Arkhangelskaya	61.917	39.100	1
+Armășoaia		RO	Vaslui County	46.688	27.384	1
+Arșița		RO	Bistrița-Năsăud County	47.359	24.835	1
+Arayi		AM	Aragatsotn	40.458	44.375	1
+Arnes		ES	Catalonia	40.910	0.261	1
+Arrimal		PT	Leiria	39.492	-8.880	1
+Arja Vas		SI	Municipality of Žalec	46.259	15.189	1
+Arroyo Gente		MX	Guerrero	16.730	-98.198	1
+Arslanlı		TR	Şanlıurfa	36.987	38.101	1
+Archerfield		AU	Queensland	-27.567	153.014	1
+Arpuilles		IT	Aosta Valley	45.754	7.306	1
+Arras-en-Lavedan		FR	Occitanie	42.992	-0.127	1
+Arrikoho		CI	Lagunes District	6.068	-4.512	1
+Artavaz		AM	Kotayk	40.615	44.570	1
+Arkadyevka		UA	Crimea	45.036	33.915	1
+Arensgenhout		NL	Limburg	50.888	5.840	1
+Arroyo de Limón		MX	Guerrero	16.802	-99.256	1
+Arapiles		ES	Castille and León	40.894	-5.645	1
+Arboldswil		CH	Basel-Landschaft	47.414	7.718	1
+Ardlethan		AU	New South Wales	-34.357	146.902	1
+Aromas		FR	Bourgogne-Franche-Comté	46.293	5.481	1
+Arvati		MK	Resen	40.944	21.115	1
+Arroyo San Pedro		MX	Guerrero	17.037	-98.724	1
+Arroyo Venado (Sección Tercera)		MX	Oaxaca	18.080	-96.529	1
+Arroyo de la Luna		MX	Guanajuato	20.023	-100.593	1
+Argüelles		MX	Tamaulipas	26.190	-98.471	1
+Argüelles	Argueelles	MX	Tamaulipas	26.190	-98.471	1
+Arno Bay		AU	South Australia	-33.900	136.567	1
+Arenal del Centro (La Máquina)		MX	Guerrero	17.134	-100.459	1
+Arrúbal		ES	La Rioja	42.435	-2.251	1
+Armungia		IT	Sardinia	39.522	9.381	0
+Arnedillo		ES	La Rioja	42.212	-2.236	0
+Ari		IT	Abruzzo	42.290	14.259	0
+Arándiga		ES	Aragon	41.509	-1.501	0
+Arzberg		AT	Styria	47.250	15.517	0
+Arpaise		IT	Campania	41.030	14.744	0
+Ardore		IT	Calabria	38.192	16.167	0
+Árchez		ES	Andalusia	36.840	-3.992	0
+Arlanzón		ES	Castille and León	42.323	-3.458	0
+Arholzen		DE	Lower Saxony	51.867	9.567	0
+Armstedt		DE	Schleswig-Holstein	53.971	9.847	0
+Arancay		PE	Huánuco Department	-9.172	-76.749	0
+Aranzueque		ES	Castille-La Mancha	40.491	-3.074	0
+Argusto		IT	Calabria	38.681	16.436	0
+Argenschwang		DE	Rheinland-Pfalz	49.883	7.700	0
+Argelaguer		ES	Catalonia	42.216	2.642	0
+Arriach		AT	Carinthia	46.729	13.850	0
+Arahuay		PE	Lima region	-11.622	-76.669	0
+Arauzo de Miel		ES	Castille and León	41.859	-3.388	0
+Arenrath		DE	Rheinland-Pfalz	49.950	6.733	0
+Arrabalde		ES	Castille and León	42.108	-5.894	0
+Argujillo		ES	Castille and León	41.312	-5.588	0
+Armadillo de los Infante		MX	San Luis Potosí	22.245	-100.656	0
+Arkansas City		US	Arkansas	33.609	-91.207	0
+Arlewatt		DE	Schleswig-Holstein	54.539	9.084	0
+Arnara		IT	Lazio	41.585	13.388	0
+Armuña de Almanzora		ES	Andalusia	37.350	-2.412	0
+Arcenillas		ES	Castille and León	41.456	-5.685	0
+Arıt		TR	Bartın	41.687	32.624	0
+Armenteros		ES	Castille and León	40.593	-5.448	0
+Areso		ES	Navarre	43.082	-1.952	0
+Arnis		DE	Schleswig-Holstein	54.631	9.932	0
+Arft		DE	Rheinland-Pfalz	50.383	7.083	0
+Arma		PE	Huancavelica	-13.126	-75.542	0
+Arcos de la Polvorosa		ES	Castille and León	41.944	-5.697	0
+Arcones		ES	Castille and León	41.118	-3.724	0
+Aremberg		DE	Rheinland-Pfalz	50.417	6.800	0
+Argente		ES	Aragon	40.688	-1.162	0
+Ariola		IT	Campania	40.628	15.435	0
+Arenzana de Abajo		ES	La Rioja	42.386	-2.719	0
+Arkebek		DE	Schleswig-Holstein	54.160	9.251	0
+Arsita		IT	Abruzzo	42.503	13.785	0
+Arpsdorf		DE	Schleswig-Holstein	54.039	9.859	0
+Armuña		ES	Castille and León	41.077	-4.319	0
+Arola		IT	Piedmont	45.809	8.358	0
+Ares del Maestre		ES	Valencia	40.457	-0.133	0
+Arevut		AM	Aragatsotn	40.364	43.810	0
+Arenys de Lledó / Arens de Lledó		ES	Aragon	40.992	0.271	0
+Aras		ES	Navarre	42.562	-2.356	0
+Aranda de Moncayo		ES	Aragon	41.577	-1.792	0
+Arija		ES	Castille and León	42.993	-3.945	0
+Arbancón		ES	Castille-La Mancha	40.964	-3.115	0
+Arandilla		ES	Castille and León	41.738	-3.429	0
+Arañuel		ES	Valencia	40.067	-0.483	0
+Arellano		ES	Navarre	42.606	-2.047	0
+Arama		ES	Basque Country	43.063	-2.165	0
+Arguisuelas		ES	Castille-La Mancha	39.833	-1.817	0
+Armiñón		ES	Basque Country	42.723	-2.872	0
+Arbach		DE	Rheinland-Pfalz	50.283	7.050	0
+Arquillinos		ES	Castille and León	41.710	-5.657	0
+Arnshöfen		DE	Rheinland-Pfalz	50.541	7.870	0
+Arnreit		AT	Upper Austria	48.525	13.995	0
+Aragüés del Puerto		ES	Aragon	42.706	-0.670	0
+Armuña de Tajuña		ES	Castille-La Mancha	40.529	-3.028	0
+Arosemena		PA	Panamá Oeste Province	8.973	-79.965	0
+Arcos de las Salinas		ES	Aragon	39.983	-1.033	0
+Argavieso		ES	Aragon	42.053	-0.278	0
+Argelita		ES	Valencia	40.050	-0.350	0
+Arthur		US	Nebraska	41.572	-101.692	0
+Aramengo		IT	Piedmont	45.101	8.000	0
+Arcos de la Sierra		ES	Castille-La Mancha	40.347	-2.113	0
+Arancón		ES	Castille and León	41.800	-2.281	0
+Arauzo de Torre		ES	Castille and León	41.798	-3.423	0
+Arcediano		ES	Castille and León	41.094	-5.561	0
+Arruazu		ES	Navarre	42.922	-2.002	0
+Artazu		ES	Navarre	42.692	-1.840	0
+Argecilla		ES	Castille-La Mancha	40.882	-2.822	0
+Arenas		PA	Veraguas Province	7.370	-80.859	0
+Arquata del Tronto		IT	The Marches	42.772	13.294	0
+Arévalo de la Sierra		ES	Castille and León	41.947	-2.400	0
+Arvigo		CH	Grisons	46.302	9.113	0
+Argañín		ES	Castille and León	41.439	-6.208	0
+Aranarache		ES	Navarre	42.780	-2.229	0
+Armo		IT	Liguria	44.088	7.915	0
+Armañanzas		ES	Navarre	42.560	-2.285	0
+Arauzo de Salce		ES	Castille and León	41.819	-3.412	0
+Aria		ES	Navarre	42.953	-1.266	0
+Arguis		ES	Aragon	42.315	-0.440	0
+Armallones		ES	Castille-La Mancha	40.736	-2.303	0
+Arbeteta		ES	Castille-La Mancha	40.670	-2.402	0
+Arahuetes		ES	Castille and León	41.138	-3.857	0
+Arconada		ES	Castille and León	42.328	-4.496	0
+Arraya de Oca		ES	Castille and León	42.415	-3.398	0
+Arroyo de las Fraguas		ES	Castille-La Mancha	41.102	-3.130	0
+Arevalillo de Cega		ES	Castille and León	41.162	-3.889	0
+Arrancacepas		ES	Castille-La Mancha	40.303	-2.359	0
+Arandilla del Arroyo		ES	Castille-La Mancha	40.511	-2.384	0
+Arenzana de Arriba		ES	La Rioja	42.387	-2.695	0
+Arenillas		ES	Castille and León	41.347	-2.846	0
+Arguello		IT	Piedmont	44.583	8.111	0
+Ar Ramādī		YE	Ibb Governorate	13.956	43.785	0
+Ar Rawnah		YE	Ta‘izz	13.756	43.803	0
+Ar Rawḑ		YE	Al Jawf	16.061	44.810	0
+Ar Rawḑah		SY	Tartus	35.072	35.914	0
+Ar Rawḑah		YE	Amanat Alasimah	15.433	44.224	0
+Ar Rawḑah		YE	Shabwah	14.467	47.276	0
+Ar Raydah		YE	Muhafazat Hadramaout	15.035	50.479	0
+Ar Raḑmah		YE	Ibb Governorate	14.220	44.587	0
+Ar Rifā‘ī		IQ	Dhi Qar	31.721	46.108	0
+Ar Riqāmā		SY	Homs	34.539	36.919	0
+Ar Riyāḑ		IQ	Kirkuk	35.270	43.911	0
+Ar Riḑā’ī		YE	Ibb Governorate	14.017	44.394	0
+Ar Rubū‘		YE	Ta‘izz	13.780	43.869	0
+Ar Rujum		YE	Al Mahwit Governorate	15.458	43.632	0
+Ar Ruwayshid		JO	Mafraq	32.502	38.204	0
+Ar Ruşayfah		JO	Zarqa	32.017	36.033	0
+Ar Ruḩaybah		SY	Rif-dimashq	33.744	36.704	0
+Ar Rā‘ī		SY	Aleppo	36.612	37.448	0
+Ar Rīshah		JO	Aqaba	30.224	35.217	0
+Ar-Asgat		MN	Central Aimak	48.262	105.412	0
+Arafat		MR	Nouakchott South	18.046	-15.972	0
+Aragua		VE	Monagas	9.970	-63.487	0
+Arajuno		EC	Pastaza Province	-1.233	-77.688	0
+Araltobe		CN	Xinjiang	43.410	83.765	0
+Araltobe		CN	Xinjiang	46.521	90.217	0
+Aramango		PE	Amazonas	-5.416	-78.436	0
+Aranitas		AL	Fier County	40.594	19.807	0
+Arano		ES	Navarre	43.200	-1.896	0
+Arantza		ES	Navarre	43.196	-1.725	0
+Arapuey		VE	Mérida	9.259	-70.952	0
+Araromi-Opin		NG	Kwara State	8.065	5.256	0
+Aras		TR	Erzurum	39.988	42.306	0
+Arauquita		VE	Barinas	8.708	-69.657	0
+Aravan		KG	Osh Region	40.516	72.500	0
+Arazane		MA	Souss-Massa	30.503	-8.606	0
+Arbais		ID	Papua	-1.739	138.404	0
+Arbúcies		ES	Catalonia	41.817	2.517	0
+Arcapamba		EC	El Oro	-3.648	-79.617	0
+Arco Iris		PA	Colón	9.338	-79.892	0
+Arcos		ES	Castille and León	42.267	-3.755	0
+Ardirejo		ID	East Java	-8.124	112.573	0
+Areatza		ES	Basque Country	43.117	-2.767	0
+Arele		CN	Heilongjiang	46.748	90.312	0
+Arenal		PE	Piura	-4.883	-81.028	0
+Areny de Noguera / Arén		ES	Aragon	42.258	0.721	0
+Ares Tengah		ID	East Java	-6.891	113.779	0
+Ares Tengah		ID	East Java	-6.927	114.051	0
+Ares Tengah		ID	East Java	-6.951	114.006	0
+Ares Tengah		ID	East Java	-6.964	114.104	0
+Ares Tengah		ID	East Java	-6.973	113.919	0
+Aresing		DE	Bavaria	48.533	11.300	0
+Argamakmur		ID	Bengkulu	-3.423	102.189	0
+Argana		MA	Souss-Massa	30.782	-9.120	0
+Argasari		ID	West Java	-7.325	108.206	0
+Argatay		MN	Middle Govĭ	45.767	107.983	0
+Argensola		ES	Catalonia	41.598	1.445	0
+Argomulyo		ID	East Java	-8.050	112.705	0
+Argotirto Krajan		ID	East Java	-8.289	112.688	0
+Arguut		MN	Övörhangay	45.463	102.421	0
+Argıthanı		TR	Konya	38.293	31.715	0
+Arhust		MN	Central Aimak	47.794	107.883	0
+Aribe		ES	Navarre	42.950	-1.250	0
+Aricagua		VE	Mérida	8.224	-71.137	0
+Arifiye		TR	Sakarya	40.700	30.351	0
+Arismendi		VE	Barinas	8.480	-68.370	0
+Arjasa		ID	East Java	-6.860	115.285	0
+Arjasa		ID	East Java	-8.121	113.747	0
+Arjasari		ID	West Java	-7.337	108.101	0
+Arkhangel’skoye		RU	Bashkortostan Republic	54.406	56.781	0
+Arkhangel’skoye		RU	Tula Oblast	53.260	37.696	0
+Armamar		PT	Viseu	41.108	-7.691	0
+Armanāz		SY	Idlib	36.084	36.503	0
+Armen		AL	Vlorë County	40.536	19.596	0
+Armopa		ID	Papua	-2.341	139.633	0
+Armutlu		TR	Yalova	40.519	28.828	0
+Arnsdorf		DE	Saxony	51.094	13.992	0
+Arnuero		ES	Cantabria	43.478	-3.570	0
+Arosbaya		ID	East Java	-6.944	112.839	0
+Arosuka		ID	West Sumatra	-0.952	100.621	0
+Arraiolos		PT	Évora	38.724	-7.985	0
+Arroyomolinos de León		ES	Andalusia	38.017	-6.417	0
+Arrën		AL	Kukës County	41.913	20.288	0
+Arshaly		KZ	Aqmola	50.831	72.180	0
+Arslanköy		TR	Mersin	37.019	34.287	0
+Arslanköy	Arslankoey	TR	Mersin	37.019	34.287	0
+Arso		ID	Papua	-2.903	140.766	0
+Artieda		ES	Aragon	42.585	-0.984	0
+Arwea		ID	East Nusa Tenggara	-8.738	121.487	0
+Arwād		SY	Tartus	34.856	35.859	0
+Arykbalyk		KZ	North Kazakhstan	52.956	68.202	0
+Arza		CN	Tibet	30.645	93.243	0
+Arzak		CN	Xinjiang	39.676	76.120	0
+Arzúa		ES	Galicia	42.928	-8.164	0
+Arīḩā		SY	Idlib	35.814	36.610	0
+Árraga		AR	Santiago del Estero	-28.051	-64.224	0
+Årnes		NO	Trøndelag	63.961	10.226	0
+‘Arīqah		SY	Suwayda	32.890	36.483	0
+‘Arīshah		SY	Al-Hasakah	36.232	40.772	0

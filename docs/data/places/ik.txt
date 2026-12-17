@@ -1,0 +1,107 @@
+Cape Town	IKapa	ZA	Western Cape	-33.926	18.423	4773
+Kampala	IKampala	UG	Central Region	0.316	32.582	1681
+Konya	Ikonio	TR	Konya	37.871	32.485	1434
+Konya	Ikonion	TR	Konya	37.871	32.485	1434
+Konya	Ikoniow	TR	Konya	37.871	32.485	1434
+Ebute Ikorodu	Ikorodu	NG	Lagos	6.601	3.488	536
+Ikare		NG	Ondo State	7.526	5.753	465
+Ikare	Ikare-Akoko	NG	Ondo State	7.526	5.753	465
+Iquitos	Ikitas	PE	Loreto	-3.748	-73.253	378
+Iquitos	Ikitos	PE	Loreto	-3.748	-73.253	378
+Iquitos	Ikitosas	PE	Loreto	-3.748	-73.253	378
+Iquitos	Ikitus	PE	Loreto	-3.748	-73.253	378
+Iquitos	ikitosa	PE	Loreto	-3.748	-73.253	378
+Iquitos	ikitoseu	PE	Loreto	-3.748	-73.253	378
+Iquitos	ikitosu	PE	Loreto	-3.748	-73.253	378
+Ikeja		NG	Lagos	6.597	3.342	313
+Ikeja	Ikedzha	NG	Lagos	6.597	3.342	313
+Iksan		KR	Jeollabuk-do	35.944	126.954	307
+Iksan	iksani	KR	Jeollabuk-do	35.944	126.954	307
+Ica	Ika	PE	Ica	-14.075	-75.734	282
+Ikot Ekpene		NG	Akwa Ibom State	5.182	7.715	255
+Ikire		NG	Osun State	7.370	4.186	222
+Iquique	Ikike	CL	Tarapacá	-20.213	-70.150	200
+Iquique	ikika	CL	Tarapacá	-20.213	-70.150	200
+Nusantara	IKN Nusantara	ID	East Kalimantan	-0.973	116.709	147
+Ikirun		NG	Osun State	7.913	4.667	134
+Ikoma		JP	Nara	34.683	135.700	121
+Ikoma	Ikoma-chhi	JP	Nara	34.683	135.700	121
+Ikoma	Ikuma	JP	Nara	34.683	135.700	121
+Ikoma	ikoma si	JP	Nara	34.683	135.700	121
+Ikeda		JP	Osaka	34.822	135.430	105
+Ikere-Ekiti		NG	Ekiti State	7.497	5.230	103
+Ikere-Ekiti	Ikare	NG	Ekiti State	7.497	5.230	103
+Ikere-Ekiti	Ikerre	NG	Ekiti State	7.497	5.230	103
+Iğdır	Iktir	TR	Iğdır	39.924	44.045	102
+Ixelles	Iksel	BE	Brussels Capital	50.833	4.367	87
+Ixelles	ikuseru	BE	Brussels Capital	50.833	4.367	87
+Uccle	ikuru	BE	Brussels Capital	50.802	4.339	83
+Ikom		NG	Cross River State	5.967	8.706	79
+Ikwiriri		TZ	Pwani	-7.956	38.972	45
+Ikongo		MG	Fitovinany Region	-21.883	47.433	39
+Ikaruga		JP	Hyōgo	34.835	134.578	33
+Ikegami		JP	Tokyo	35.577	139.705	31
+Iki		JP	Nagasaki	33.783	129.721	30
+Ikedachō		JP	Tokushima	34.028	133.806	24
+Ikeno		JP	Gifu	35.433	136.583	23
+Ikebukuro		JP	Tokyo	35.737	139.707	20
+Ikungi		TZ	Singida	-5.133	34.767	20
+Ikalamavony		MG	Upper Matsiatra	-21.150	46.583	16
+Iksāl		IL	Northern District	32.682	35.324	15
+Ikast		DK	Central Jutland	56.139	9.158	15
+Ikauna		IN	Uttar Pradesh	27.531	81.969	14
+Ikang		NG	Cross River State	4.790	8.532	13
+İkizce		TR	Ordu	41.058	37.080	11
+Ikryanoye		RU	Astrakhan Oblast	46.093	47.730	10
+Ikeda		JP	Nagano	36.417	137.883	10
+Iklehra		IN	Madhya Pradesh	23.147	76.390	9
+Ikatagoshi		JP	Ehime	33.502	132.342	8
+Ikšķile		LV	Ogre	56.834	24.497	7
+Ikem		NG	Enugu State	6.780	7.715	7
+Ikeda		JP	Hokkaido	42.921	143.452	7
+Ikaalinen		FI	Pirkanmaa	61.770	23.066	7
+Ikoni		KM	Grande Comore	-11.745	43.237	5
+Ikovka		RU	Kurgan Oblast	55.609	64.938	5
+Ikegawa		JP	Kochi	33.600	133.183	5
+Ikuri		FI	Pirkanmaa	61.511	23.594	4
+Ikon-Khalk		RU	Karachayevo-Cherkesiya Republic	44.305	41.914	4
+İkiköprü		TR	Batman	37.965	41.331	4
+İkiköprü	Ikikoeprue	TR	Batman	37.965	41.331	4
+Ikgomotseng		ZA	Free State	-28.735	26.108	4
+Iki Burul		RU	Kalmykiya Republic	45.823	44.646	4
+Iksha		RU	Moscow Oblast	56.173	37.503	4
+Ikeda		JP	Fukui	35.892	136.342	3
+Ikinu		KE	Kiambu County	-1.108	36.792	3
+Ikutora		JP	Hokkaido	43.156	142.571	2
+Iklad		HU	Pest County	47.665	19.436	2
+Iktābah		PS	West Bank	32.327	35.053	2
+Ikinji Zobujug		AZ	Fuzuli District	39.556	47.398	2
+Ikey		RU	Irkutsk Oblast	54.192	100.081	2
+İkizce		TR	Gaziantep	36.863	37.774	1
+İkiztepe		TR	Batman	37.893	41.085	1
+İkizce		TR	Şırnak	37.466	42.340	1
+Ikornnes		NO	Møre og Romsdal	62.386	6.551	1
+İkizbağlar		TR	Siirt	37.978	41.974	1
+Iki		CI	Vallée du Bandama District	7.630	-5.140	1
+İkizce		TR	Adıyaman Province	37.793	38.839	1
+Íkaros		GR	West Greece	37.920	21.176	1
+Ikelau Hamlet		PW	Koror	7.341	134.482	1
+Ikar		ID	West Java	-7.020	107.974	0
+Ikara		NG	Kaduna State	11.175	8.225	0
+Ikata-chō		JP	Ehime	33.488	132.354	0
+Ikaztegieta		ES	Basque Country	43.094	-2.124	0
+Ikenne		NG	Ogun State	6.866	3.715	0
+Ikole-Ekiti		NG	Ekiti State	7.791	5.509	0
+Ikorodu		NG	Lagos	6.615	3.507	0
+Ikot Abasi		NG	Akwa Ibom State	4.569	7.553	0
+Ikot Akpa Nkuk		NG	Akwa Ibom State	4.872	7.565	0
+Ikot Edibon		NG	Akwa Ibom State	4.770	7.931	0
+Ikot Ibritam		NG	Akwa Ibom State	4.812	7.614	0
+Ikot Nakanda		NG	Cross River State	4.884	8.484	0
+Ikotun		NG	Lagos	6.544	3.264	0
+Ikoyi		NG	Lagos	6.453	3.436	0
+Ikoyi-Ile		NG	Oyo State	8.244	4.172	0
+İkizce		TR	Ankara	39.595	32.661	0
+İkizdere		TR	Rize Province	40.775	40.552	0
+İkizören		TR	Çankırı	40.688	33.883	0
+İkizören	Ikizoeren	TR	Çankırı	40.688	33.883	0

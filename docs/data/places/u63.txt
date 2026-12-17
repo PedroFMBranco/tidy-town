@@ -1,0 +1,20 @@
+Yangzhou	揚州	CN	Jiangsu	32.397	119.436	4560
+Yangzhou	揚州市	CN	Jiangsu	32.397	119.436	4560
+Jieyang	掲陽市	CN	Guangdong	23.542	116.366	1899
+Jieyang	揭阳	CN	Guangdong	23.542	116.366	1899
+Jieyang	揭阳市	CN	Guangdong	23.542	116.366	1899
+Jieyang	揭陽	CN	Guangdong	23.542	116.366	1899
+Tehuacán	提瓦坎	MX	Puebla	18.464	-97.397	249
+Dzerzhinsk	捷尔任斯克	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Ternopil	捷尔诺波尔	UA	Ternopil	49.554	25.591	225
+Yonkers	揚克斯	US	New York	40.930	-73.898	201
+Laizhou	掖县	CN	Shandong	37.181	119.942	188
+Tiaret	提亚雷特	DZ	Tiaret	35.371	1.317	179
+Kakegawa	掛川	JP	Shizuoka	34.767	138.017	118
+Kakegawa	掛川市	JP	Shizuoka	34.767	138.017	118
+Tizi Ouzou	提济乌祖	DZ	Tizi Ouzou	36.712	4.046	104
+Tiznit	提茲尼特	MA	Souss-Massa	29.697	-9.732	82
+Juegang	掘港	CN	Jiangsu	32.317	121.186	73
+Juegang	掘港镇	CN	Jiangsu	32.317	121.186	73
+Yangambi	揚甘比	CD	Tshopo	0.768	24.440	62
+Tiberias	提比里亞	IL	Northern District	32.794	35.532	52

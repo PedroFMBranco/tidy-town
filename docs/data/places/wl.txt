@@ -1,0 +1,67 @@
+Valencia	wlnsyh	VE	Carabobo	10.162	-68.000	1619
+Volgograd	wlgwgrad	RU	Volgograd Oblast	48.714	44.498	1014
+Valencia	wlnsyh	ES	Valencia	39.474	-0.380	824
+Oran	wlayt whran	DZ	Oran	35.699	-0.636	803
+Vladivostok	Wladiwostok	RU	Primorye	43.106	131.874	605
+Vladivostok	Wladywostok	RU	Primorye	43.106	131.874	605
+Vladivostok	wladywstwk	RU	Primorye	43.106	131.874	605
+Vladivostok	wladywwsٹwk	RU	Primorye	43.106	131.874	605
+Vladivostok	wldywwstwq	RU	Primorye	43.106	131.874	605
+Vilnius	wlnys	LT	Vilnius	54.689	25.280	542
+Wellington	wlyngtwn	NZ	Wellington Region	-41.287	174.776	382
+Vladimir	Wladimir	RU	Vladimir Oblast	56.139	40.400	357
+Vladimir	Wladymir	RU	Vladimir Oblast	56.139	40.400	357
+Vladimir	Wlodzimierz	RU	Vladimir Oblast	56.139	40.400	357
+Vladimir	wladymyr	RU	Vladimir Oblast	56.139	40.400	357
+Vladimir	wldymyr	RU	Vladimir Oblast	56.139	40.400	357
+Villavicencio	wlawyknsyw	CO	Meta Department	4.132	-73.626	322
+Vologda	wlwgda	RU	Vologda Oblast	59.224	39.884	312
+Vladikavkaz	Wladikafkaz	RU	North Ossetia–Alania	43.041	44.670	306
+Vladikavkaz	Wladikawkas	RU	North Ossetia–Alania	43.041	44.670	306
+Vladikavkaz	Wladikawkaz	RU	North Ossetia–Alania	43.041	44.670	306
+Vladikavkaz	Wladykaukaz	RU	North Ossetia–Alania	43.041	44.670	306
+Vladikavkaz	wladyqfqaz	RU	North Ossetia–Alania	43.041	44.670	306
+Vladikavkaz	wldyqwwqz	RU	North Ossetia–Alania	43.041	44.670	306
+Batna	wlayt batnt	DZ	Batna	35.556	6.174	290
+Wollongong	wlwnghwngh	AU	New South Wales	-34.424	150.893	280
+Wollongong	wlwngwng	AU	New South Wales	-34.424	150.893	280
+Wollongong	wlwnګwnګ	AU	New South Wales	-34.424	150.893	280
+Djelfa	wlayt aljlft	DZ	Djelfa	34.673	3.263	266
+Wolverhampton	wlwrhmptwn	GB	England	52.585	-2.123	264
+Sétif	wlayt styf	DZ	Sétif	36.191	5.414	252
+Velikiy Novgorod	wlykya nwwgwrd	RU	Novgorod Oblast	58.521	31.271	223
+Biskra	wlayt bskrt	DZ	Biskra	34.850	5.728	205
+Volgodonsk	wlgwdwnsk	RU	Rostov	47.511	42.153	168
+Ghardaïa	wlayt ghrdayt	DZ	Ghardaia	32.491	3.673	143
+Wałbrzych	wlbzyk	PL	Lower Silesia	50.771	16.284	127
+Relizane	wlayt ghlyzan	DZ	Relizane	35.737	0.556	123
+Wolfsburg	wlfzbrg	DE	Lower Saxony	52.424	10.776	123
+Włocławek		PL	Kujawsko-Pomorskie	52.648	19.068	120
+Vlorë	Wlora	AL	Vlorë County	40.470	19.484	115
+Vlorë	wlo rex	AL	Vlorë County	40.470	19.484	115
+Vlorë	wlwrh	AL	Vlorë County	40.470	19.484	115
+Vlorë	wlwrې	AL	Vlorë County	40.470	19.484	115
+Gabès	wlayt qabs	TN	Gabès Governorate	33.881	10.098	110
+Sohar	wlayt shar	OM	Al Batinah North	24.347	56.709	108
+Weldiya	wldya	ET	Amhara	11.828	39.592	104
+El Bayadh	wlayt albyd	DZ	El Bayadh	33.683	1.019	86
+Walvis Bay	wlfs by	NA	Erongo Region	-22.957	14.505	74
+Sur	wlayt swr	OM	Southeastern Governorate	22.567	59.529	71
+Wellington	wlyngtwn  flwryda	US	Florida	26.659	-80.241	63
+Valjevo	wlyybw	RS	Central Serbia	44.275	19.898	61
+Veliko Tŭrnovo	wlykw trnww	BG	Veliko Tarnovo	43.081	25.629	59
+Veles	wls	MK	Veles	41.717	21.772	58
+Wolfenbüttel	wlfnbwtl	DE	Lower Saxony	52.164	10.541	55
+Welland	wlnd  antaryw	CA	Ontario	42.983	-79.250	52
+Welwyn Garden City	wlwyn gardn syty	GB	England	51.802	-0.207	52
+Włochy		PL	Mazovia	52.179	20.946	36
+Władysławowo		PL	Pomerania	54.791	18.401	15
+Włodawa		PL	Lublin	51.550	23.550	13
+Włoszczowa		PL	Świętokrzyskie	50.853	19.966	11
+Włoszakowice		PL	Greater Poland	51.928	16.365	3
+Wleń		PL	Lower Silesia	51.016	15.675	2
+Władysławów		PL	Greater Poland	52.103	18.476	2
+Włosienica		PL	Lesser Poland	50.018	19.317	1
+Włodowice		PL	Silesia	50.556	19.452	1
+Włodowice		PL	Lower Silesia	50.575	16.476	1
+Wlingi		ID	East Java	-8.078	112.331	0

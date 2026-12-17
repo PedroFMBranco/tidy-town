@@ -1,0 +1,2170 @@
+Beijing	Pikkin	CN	Beijing	39.907	116.397	18961
+Harbin	Pin-chiang	CN	Heilongjiang	45.750	126.650	10010
+Harbin	Pin-chiang-hsien	CN	Heilongjiang	45.750	126.650	10010
+Harbin	Pinkiang	CN	Heilongjiang	45.750	126.650	10010
+Saint Petersburg	Pietari	RU	St. Petersburg	59.939	30.314	5352
+Saint Petersburg	Piiteri	RU	St. Petersburg	59.939	30.314	5352
+Saint Petersburg	Piter	RU	St. Petersburg	59.939	30.314	5352
+Peshawar	Pişəvər	PK	Khyber Pakhtunkhwa	34.008	71.578	4759
+Pyongyang	Pienyang	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	Pingyang	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	Pion'gian'nk	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	Pion'nkgian'nk	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	Piongiang	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	Pionguiangue	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	Pionyang	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	pi'ongayanga	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	ping rang	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	ping rang shi	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	piyam iyam	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	piyonyan	KP	Pyongyang	39.034	125.754	3222
+Brisbane	pirispen	AU	Queensland	-27.468	153.028	2780
+Perth	Pirth	AU	Western Australia	-31.952	115.861	2384
+Brasília	piraciliya	BR	Federal District	-15.780	-47.930	2208
+Pretoria	Piritoria	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	Pitori	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	pirittoriya	ZA	Gauteng	-25.745	28.188	2113
+Pimpri-Chinchwad		IN	Maharashtra	18.619	73.804	1728
+Pimpri-Chinchwad	Pimpri-Chinchvad	IN	Maharashtra	18.619	73.804	1728
+Pimpri-Chinchwad	Pimpri-Cincvad	IN	Maharashtra	18.619	73.804	1728
+Pimpri-Chinchwad	Pimpri-Csincsvad	IN	Maharashtra	18.619	73.804	1728
+Pimpri-Chinchwad	Pimpris-Cincvadas	IN	Maharashtra	18.619	73.804	1728
+Pimpri-Chinchwad	Pimpry-Chynchvad	IN	Maharashtra	18.619	73.804	1728
+Pimpri-Chinchwad	pimpari cinacaraada	IN	Maharashtra	18.619	73.804	1728
+Pimpri-Chinchwad	pimpari cinca'oyara	IN	Maharashtra	18.619	73.804	1728
+Pimpri-Chinchwad	pimpari cincavada	IN	Maharashtra	18.619	73.804	1728
+Pimpri-Chinchwad	pimpeulichinchiwadeu	IN	Maharashtra	18.619	73.804	1728
+Pimpri-Chinchwad	pimpiri-cincvatu	IN	Maharashtra	18.619	73.804	1728
+Phoenix	pinigseu	US	Arizona	33.448	-112.074	1650
+Phoenix	piniks	US	Arizona	33.448	-112.074	1650
+Phoenix	piniksi	US	Arizona	33.448	-112.074	1650
+Philadelphia	piladelpia	US	Pennsylvania	39.952	-75.164	1574
+Philadelphia	pilatelpiya	US	Pennsylvania	39.952	-75.164	1574
+Philadelphia	pilladelpia	US	Pennsylvania	39.952	-75.164	1574
+Pimpri		IN	Maharashtra	18.623	73.807	1285
+Pimpri	pimpari	IN	Maharashtra	18.623	73.807	1285
+Pimpri	pimpiri	IN	Maharashtra	18.623	73.807	1285
+Pikine		SN	Dakar	14.765	-17.391	1171
+Pikine	pi jin	SN	Dakar	14.765	-17.391	1171
+Bijie	Pi-tie	CN	Guizhou	27.302	105.286	1137
+Bijie	Pit-chiat-chhi	CN	Guizhou	27.302	105.286	1137
+Khartoum North	Pivnichnij Khartum	SD	Khartoum	15.649	32.535	1012
+Pingdingshan		CN	Henan	33.731	113.316	979
+Pingdingshan	Pindinshan	CN	Henan	33.731	113.316	979
+Pingdingshan	Pingdingsano	CN	Henan	33.731	113.316	979
+Pingdingshan	Pingdingsjan	CN	Henan	33.731	113.316	979
+Pingdingshan	ping ding shan	CN	Henan	33.731	113.316	979
+Pingdingshan	ping ding shan shi	CN	Henan	33.731	113.316	979
+Pingdingshan	pingdingsan si	CN	Henan	33.731	113.316	979
+Linfen	Pingyang	CN	Shanxi	36.089	111.519	959
+Linfen	Pingyangfu	CN	Shanxi	36.089	111.519	959
+Linfen	ping yang	CN	Shanxi	36.089	111.519	959
+Linfen	ping yang fu	CN	Shanxi	36.089	111.519	959
+Odesa	Pivdenna Pal'mira	UA	Odesa	46.486	30.744	907
+Odesa	Pivdenna stolicja	UA	Odesa	46.486	30.744	907
+Bishkek	Pishkek	KG	Bishkek	42.870	74.590	900
+Bishkek	Pishpek	KG	Bishkek	42.870	74.590	900
+Bishkek	picukkek	KG	Bishkek	42.870	74.590	900
+Pingxiang		CN	Jiangxi	27.617	113.854	894
+Pingxiang	Pingsiang	CN	Jiangxi	27.617	113.854	894
+Pingxiang	Pingsiang-hsien	CN	Jiangxi	27.617	113.854	894
+Pingxiang	Pingsjang	CN	Jiangxi	27.617	113.854	894
+Pingxiang	Pingxiang Shi	CN	Jiangxi	27.617	113.854	894
+Pingxiang	Pinsjan	CN	Jiangxi	27.617	113.854	894
+Pingxiang	ping xiang	CN	Jiangxi	27.617	113.854	894
+Pingxiang	ping xiang shi	CN	Jiangxi	27.617	113.854	894
+Pingxiang	pingsyang si	CN	Jiangxi	27.617	113.854	894
+Bhiwandi	pi wen di	IN	Maharashtra	19.300	73.059	874
+Pietermaritzburg		ZA	KwaZulu-Natal	-29.617	30.393	839
+Pietermaritzburg	Pietermaricburg	ZA	KwaZulu-Natal	-29.617	30.393	839
+Pietermaritzburg	Pietermaritsburg	ZA	KwaZulu-Natal	-29.617	30.393	839
+Pietermaritzburg	Pitehrmarycburg	ZA	KwaZulu-Natal	-29.617	30.393	839
+Pietermaritzburg	Pitermaricburg	ZA	KwaZulu-Natal	-29.617	30.393	839
+Pietermaritzburg	Pitermaricburgas	ZA	KwaZulu-Natal	-29.617	30.393	839
+Pietermaritzburg	Piturmaricburg	ZA	KwaZulu-Natal	-29.617	30.393	839
+Pietermaritzburg	pi texr ma rits beirk	ZA	KwaZulu-Natal	-29.617	30.393	839
+Pietermaritzburg	pitamarittsubagu	ZA	KwaZulu-Natal	-29.617	30.393	839
+Pietermaritzburg	pitaramairitsabarga	ZA	KwaZulu-Natal	-29.617	30.393	839
+Pietermaritzburg	pitaramaritazabaraga	ZA	KwaZulu-Natal	-29.617	30.393	839
+Pietermaritzburg	pitaramaritjhabarga	ZA	KwaZulu-Natal	-29.617	30.393	839
+Pietermaritzburg	pitarameritajabarga	ZA	KwaZulu-Natal	-29.617	30.393	839
+Pietermaritzburg	piteomalicheubeogeu	ZA	KwaZulu-Natal	-29.617	30.393	839
+Hermosillo	Pitic	MX	Sonora	29.089	-110.967	812
+Freetown	piritavun	SL	Western Area	8.487	-13.236	803
+Binzhou	Pin-chiu-chhi	CN	Shandong	37.367	118.017	683
+Binzhou	Pin-cou	CN	Shandong	37.367	118.017	683
+Binzhou	Pin-hsien	CN	Shandong	37.367	118.017	683
+Brampton	piramptan	CA	Ontario	43.683	-79.766	656
+Las Vegas	Piigisi	US	Nevada	36.175	-115.137	642
+Piura		PE	Piura	-5.182	-80.657	630
+Piura	Piwra	PE	Piura	-5.182	-80.657	630
+Piura	pi wu la	PE	Piura	-5.182	-80.657	630
+Piura	pi'ura	PE	Piura	-5.182	-80.657	630
+Piura	piula	PE	Piura	-5.182	-80.657	630
+Piura	piw ra	PE	Piura	-5.182	-80.657	630
+Bhilai	pilay	IN	Chhattisgarh	21.209	81.428	628
+Las Piñas	Piñas	PH	National Capital Region	14.451	120.983	616
+Pristina	piristina	XK	Pristina	42.673	21.167	550
+Pingdu		CN	Shandong	36.784	119.946	542
+Pingdu	Pindu	CN	Shandong	36.784	119.946	542
+Pingdu	ping du	CN	Shandong	36.784	119.946	542
+Pingliang		CN	Gansu	35.539	106.686	505
+Pingliang	Pilian	CN	Gansu	35.539	106.686	505
+Pingliang	Pingliang Shi	CN	Gansu	35.539	106.686	505
+Pingliang	Pinljan	CN	Gansu	35.539	106.686	505
+Pingliang	Pinlyan	CN	Gansu	35.539	106.686	505
+Pingliang	ping liang	CN	Gansu	35.539	106.686	505
+Pingliang	ping liang shi	CN	Gansu	35.539	106.686	505
+Pingliang	pinglyang si	CN	Gansu	35.539	106.686	505
+Jalalpur Pirwala	Pirwala	PK	Punjab	29.505	71.222	500
+Pindi Bhattian		PK	Punjab	31.898	73.273	493
+Pindi Bhattian	Pindi Battian	PK	Punjab	31.898	73.273	493
+Pindi Bhattian	Pindi Bhatian	PK	Punjab	31.898	73.273	493
+Pindi Bhattian	Pindi Bkhattian	PK	Punjab	31.898	73.273	493
+Pindi Bhattian	pidi bhati'am	PK	Punjab	31.898	73.273	493
+Piracicaba		BR	São Paulo	-22.725	-47.649	441
+Piracicaba	Pirasikaba	BR	São Paulo	-22.725	-47.649	441
+Piracicaba	Pirasykava	BR	São Paulo	-22.725	-47.649	441
+Piracicaba	pi la xi ka ba	BR	São Paulo	-22.725	-47.649	441
+Bissau	picavu	GW	Bissau	11.864	-15.598	440
+Bratislava	pirattislava	SK	Bratislava Region	48.148	17.107	424
+Shinagawa	pin chuan qu	JP	Ehime	33.636	133.006	422
+Pingyin		CN	Shandong	36.283	116.445	375
+Pingyin	Pinuin'	CN	Shandong	36.283	116.445	375
+Florence	pilenche	IT	Tuscany	43.779	11.246	367
+São José dos Pinhais	Pinhais	BR	Paraná	-25.530	-49.208	350
+Pizhou		CN	Jiangsu	34.311	117.950	343
+Pizhou	Pichzhou	CN	Jiangsu	34.311	117.950	343
+Plovdiv	Pinople	BG	Plovdiv	42.154	24.750	329
+Vijayapura	pijappur	IN	Karnataka	16.824	75.715	327
+Pittsburgh		US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	Pitsbrg	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	Pitsburg	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	Pitsburga	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	Pitsburgas	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	Pitsburgo	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	Pitsmpernk	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	Pitts-Bourg	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	Pittsbarig	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	Pittsburgum	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	Pittsburq	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	pi ci bao	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	pi zi bao	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	picheubeogeu	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	pitasabaraga	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	pitsabarga	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	pitspark	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	pits‌barg	US	Pennsylvania	40.441	-79.996	304
+Pittsburgh	pittsubagu	US	Pennsylvania	40.441	-79.996	304
+South Dublin	Pietu Dublinas	IE	Leinster	53.290	-6.342	301
+South Dublin	Pivdennij Dublin	IE	Leinster	53.290	-6.342	301
+Valladolid	Pincia	ES	Castille and León	41.655	-4.724	301
+Henderson	Pittman	US	Nevada	36.040	-114.982	286
+Petrozavodsk	Pietrozawodsk	RU	Karelia	61.785	34.347	279
+Tanghe	Pi-yuan	CN	Henan	32.685	112.832	278
+Bedok New Town	Pitok	SG		1.326	103.942	277
+Polokwane	Pietersburg	ZA	Limpopo	-23.904	29.469	272
+Polokwane	Pietrsburg	ZA	Limpopo	-23.904	29.469	272
+Jining	ping de quan zhen	CN	Inner Mongolia	41.028	113.106	259
+Hiratsuka	ping zhong	JP	Kanagawa	35.328	139.337	258
+Hiratsuka	ping zhong shi	JP	Kanagawa	35.328	139.337	258
+Fremont	piremant	US	California	37.548	-121.989	232
+Tanjung Pinang	Pinang	ID	Riau Islands	0.917	104.458	228
+Pskov	Pihkova	RU	Pskov Oblast	57.819	28.332	211
+Pskov	Pihkva	RU	Pskov Oblast	57.819	28.332	211
+Bishan	Pi-shan	CN	Chongqing	29.595	106.225	205
+Bishan	Pi-shan-hsien	CN	Chongqing	29.595	106.225	205
+Bishan	Pi-shan-hsien-ch'eng	CN	Chongqing	29.595	106.225	205
+Fianarantsoa	pianalanchoa	MG	Upper Matsiatra	-21.453	47.086	203
+Fianarantsoa	pianarantsua	MG	Upper Matsiatra	-21.453	47.086	203
+La Pintana	Pintana	CL	Santiago Metropolitan	-33.583	-70.634	201
+Petropavl	Pietropawlowsk	KZ	North Kazakhstan	54.873	69.151	201
+Beiliu	Pie-liu	CN	Guangxi	22.707	110.349	200
+Plano Piloto	Piloto	BR	Federal District	-15.794	-47.883	199
+Duyun	Pingchowhsien	CN	Guizhou	26.267	107.517	199
+Bhind	pintu	IN	Madhya Pradesh	26.567	78.787	198
+Peoria	Piorija	US	Arizona	33.581	-112.237	191
+Peoria	pi ao li ya	US	Arizona	33.581	-112.237	191
+Peoria	pioria	US	Arizona	33.581	-112.237	191
+Peoria	piyeariya	US	Arizona	33.581	-112.237	191
+Providence	piravitens	US	Rhode Island	41.824	-71.413	191
+Pilsen		CZ	Plzeň Region	49.747	13.378	188
+Pilsen	Pil'zen'	CZ	Plzeň Region	49.747	13.378	188
+Pilsen	Pilsna	CZ	Plzeň Region	49.747	13.378	188
+Pilsen	Pilzen	CZ	Plzeň Region	49.747	13.378	188
+Pilsen	Pilzenas	CZ	Plzeň Region	49.747	13.378	188
+Pilsen	Pilzno	CZ	Plzeň Region	49.747	13.378	188
+Pilsen	pilasena	CZ	Plzeň Region	49.747	13.378	188
+Pilsen	pilsana	CZ	Plzeň Region	49.747	13.378	188
+Pinar del Río		CU	Pinar del Río	22.416	-83.697	187
+Pinar del Río	Pinar del Rioko probintzia	CU	Pinar del Río	22.416	-83.697	187
+Pinar del Río	pinara dela ri'o	CU	Pinar del Río	22.416	-83.697	187
+Pinar del Río	pinara dela riyo	CU	Pinar del Río	22.416	-83.697	187
+Pinar del Río	pinaru・deru・rio	CU	Pinar del Río	22.416	-83.697	187
+Beersheba	pircepa	IL	Southern District	31.252	34.791	187
+Breda	pireta	NL	North Brabant	51.587	4.776	184
+Petropavlovsk-Kamchatsky	Pietropawlowsk Kamczacki	RU	Kamchatka	53.064	158.628	181
+Petropavlovsk-Kamchatsky	pi tra paflafskh-khamchat ski	RU	Kamchatka	53.064	158.628	181
+Pingwu County		CN	Sichuan	32.407	104.527	180
+Pingwu County	Pinvu Kountij	CN	Sichuan	32.407	104.527	180
+Pirituba		BR	São Paulo	-23.490	-46.732	180
+Pindamonhangaba		BR	São Paulo	-22.924	-45.462	173
+Pindamonhangaba	Pindamon'jangaba	BR	São Paulo	-22.924	-45.462	173
+Pindamonhangaba	pindamonahanagaba	BR	São Paulo	-22.924	-45.462	173
+Pindamonhangaba	ping da mo ni yang jia ba	BR	São Paulo	-22.924	-45.462	173
+Piranshahr		IR	West Azerbaijan	36.701	45.141	168
+Piranshahr	Piran Shahr	IR	West Azerbaijan	36.701	45.141	168
+Piranshahr	Piransaher	IR	West Azerbaijan	36.701	45.141	168
+Piranshahr	Piransahr	IR	West Azerbaijan	36.701	45.141	168
+Piranshahr	Piransar	IR	West Azerbaijan	36.701	45.141	168
+Piranshahr	Piransara	IR	West Azerbaijan	36.701	45.141	168
+Piranshahr	Piranschahr	IR	West Azerbaijan	36.701	45.141	168
+Piranshahr	Piransehr	IR	West Azerbaijan	36.701	45.141	168
+Piranshahr	Piranshekhr	IR	West Azerbaijan	36.701	45.141	168
+Piranshahr	Piransherkh	IR	West Azerbaijan	36.701	45.141	168
+Piranshahr	Piransjahr	IR	West Azerbaijan	36.701	45.141	168
+Piranshahr	Piranszahr	IR	West Azerbaijan	36.701	45.141	168
+Piranshahr	Piranxahr	IR	West Azerbaijan	36.701	45.141	168
+Piranshahr	pi lan sha he er	IR	West Azerbaijan	36.701	45.141	168
+Piranshahr	piranshafuru	IR	West Azerbaijan	36.701	45.141	168
+Pembroke Pines	Pines	US	Florida	26.003	-80.224	167
+Piraeus		GR	Attica	37.942	23.646	164
+Piraeus	Piraievs	GR	Attica	37.942	23.646	164
+Piraeus	Piraus	GR	Attica	37.942	23.646	164
+Piraeus	Pire	GR	Attica	37.942	23.646	164
+Piraeus	Pireas	GR	Attica	37.942	23.646	164
+Piraeus	Pireefs	GR	Attica	37.942	23.646	164
+Piraeus	Pirehj	GR	Attica	37.942	23.646	164
+Piraeus	Pirej	GR	Attica	37.942	23.646	164
+Piraeus	Pireja	GR	Attica	37.942	23.646	164
+Piraeus	Pirejas	GR	Attica	37.942	23.646	164
+Piraeus	Pireo	GR	Attica	37.942	23.646	164
+Piraeus	Pireu	GR	Attica	37.942	23.646	164
+Piraeus	Pireus	GR	Attica	37.942	23.646	164
+Piraeus	Pireusz	GR	Attica	37.942	23.646	164
+Piraeus	pileaseu	GR	Attica	37.942	23.646	164
+Piraeus	pireusu	GR	Attica	37.942	23.646	164
+Peterborough	Piterboras	GB	England	52.574	-0.248	163
+Peterborough	Piterboro	GB	England	52.574	-0.248	163
+Peterborough	pitabara	GB	England	52.574	-0.248	163
+Peterborough	piteobeoleo	GB	England	52.574	-0.248	163
+Piedecuesta		CO	Santander Department	6.988	-73.050	163
+Piedecuesta	Piedekuesta	CO	Santander Department	6.988	-73.050	163
+George Town	Pinang	MY	Penang	5.411	100.335	158
+George Town	Pinang George Town	MY	Penang	5.411	100.335	158
+Nanpiao	Pien-lien-tzu	CN	Liaoning	41.098	120.748	157
+Vidisha	pi di sha	IN	Madhya Pradesh	23.526	77.811	156
+Piedras Negras		MX	Coahuila	28.700	-100.524	150
+Piedras Negras	Piedrasnegras	MX	Coahuila	28.700	-100.524	150
+Playa del Carmen	pilaya tel karmen	MX	Quintana Roo	20.627	-87.080	150
+Pinetown		ZA	KwaZulu-Natal	-29.821	30.887	144
+Pyatigorsk	Piatigorsk	RU	Stavropol Kray	44.050	43.050	143
+Piteşti		RO	Arges	44.850	24.867	141
+Piteşti	Pitesci	RO	Arges	44.850	24.867	141
+Piteşti	Piteshh	RO	Arges	44.850	24.867	141
+Piteşti	Pitesht	RO	Arges	44.850	24.867	141
+Piteşti	Piteshti	RO	Arges	44.850	24.867	141
+Piteşti	Piteshty	RO	Arges	44.850	24.867	141
+Piteşti	Pitesk	RO	Arges	44.850	24.867	141
+Piteşti	Piteszt	RO	Arges	44.850	24.867	141
+Piteşti	pitesati	RO	Arges	44.850	24.867	141
+Piteşti	piteshuti	RO	Arges	44.850	24.867	141
+Praia	pirxa	CV	Praia	14.932	-23.513	138
+Pitalito		CO	Huila Department	1.854	-76.051	136
+Pitalito	Pitalitas	CO	Huila Department	1.854	-76.051	136
+Pitalito	pi ta li tuo	CO	Huila Department	1.854	-76.051	136
+Pyay	pii	MM	Bago Region	18.820	95.216	135
+Pīlibhīt		IN	Uttar Pradesh	28.631	79.804	131
+Pīlibhīt	Pilibhhit	IN	Uttar Pradesh	28.631	79.804	131
+Pīlibhīt	Pilibkhit	IN	Uttar Pradesh	28.631	79.804	131
+Pingxiang		CN	Guangxi	22.097	106.757	130
+Pingxiang	Pingsiang	CN	Guangxi	22.097	106.757	130
+Pingxiang	Pingsiang-hsien	CN	Guangxi	22.097	106.757	130
+Pingxiang	Pinsjan	CN	Guangxi	22.097	106.757	130
+Pingxiang	ping xiang	CN	Guangxi	22.097	106.757	130
+Győr	Pinnyed	HU	Győr-Moson-Sopron	47.683	17.635	129
+Pithampur		IN	Madhya Pradesh	22.602	75.696	126
+Pithampur	Pisampur	IN	Madhya Pradesh	22.602	75.696	126
+Pinsk		BY	Brest	52.122	26.067	123
+Pinsk	Pins'k	BY	Brest	52.122	26.067	123
+Pinsk	Pinscum	BY	Brest	52.122	26.067	123
+Pinsk	Pinska	BY	Brest	52.122	26.067	123
+Pinsk	Pinskas	BY	Brest	52.122	26.067	123
+Pinsk	Pinszk	BY	Brest	52.122	26.067	123
+Pinsk	ping si ke	BY	Brest	52.122	26.067	123
+Pinsk	pinseukeu	BY	Brest	52.122	26.067	123
+Pinsk	pinsuku	BY	Brest	52.122	26.067	123
+Lafayette	Pinhool	US	Louisiana	30.224	-92.020	121
+Piraquara		BR	Paraná	-25.442	-49.068	119
+Piraquara	Piraguara	BR	Paraná	-25.442	-49.068	119
+Piraquara	Pirakara	BR	Paraná	-25.442	-49.068	119
+Pita Kotte		LK	Western Province	6.891	79.901	118
+Pinhais		BR	Paraná	-25.445	-49.193	117
+Pinhais	Pin'jais	BR	Paraná	-25.445	-49.193	117
+Ribeirão Pires	Pires	BR	São Paulo	-23.711	-46.413	116
+Peoria	Pimitoui	US	Illinois	40.694	-89.589	115
+Peoria	Piorias	US	Illinois	40.694	-89.589	115
+Peoria	Piorija	US	Illinois	40.694	-89.589	115
+Peoria	pi ao li ya	US	Illinois	40.694	-89.589	115
+Peoria	piolia	US	Illinois	40.694	-89.589	115
+Peoria	pioria	US	Illinois	40.694	-89.589	115
+Peoria	piyoriya	US	Illinois	40.694	-89.589	115
+Pingshan		CN	Guangdong	22.994	114.713	114
+Pingshan	Ping-shan-hsu	CN	Guangdong	22.994	114.713	114
+Pingshan	Pinshan	CN	Guangdong	22.994	114.713	114
+Pingshan	ping shan	CN	Guangdong	22.994	114.713	114
+East Independence	Pixley	US	Missouri	39.096	-94.355	111
+East Independence	Pixleys	US	Missouri	39.096	-94.355	111
+Pisa		IT	Tuscany	43.709	10.404	110
+Pisa	Pisae	IT	Tuscany	43.709	10.404	110
+Pisa	Pise	IT	Tuscany	43.709	10.404	110
+Pisa	Piza	IT	Tuscany	43.709	10.404	110
+Pisa	Pizo	IT	Tuscany	43.709	10.404	110
+Pishin		PK	Balochistan	30.582	66.994	108
+Pindiga		NG	Gombe State	9.984	10.952	106
+Bhiwadi	pivati	IN	Rajasthan	28.210	76.861	105
+Piacenza		IT	Emilia-Romagna	45.052	9.693	104
+Piacenza	Piaseinsa	IT	Emilia-Romagna	45.052	9.693	104
+Piacenza	Piasensa	IT	Emilia-Romagna	45.052	9.693	104
+Piacenza	pi ya qin cha	IT	Emilia-Romagna	45.052	9.693	104
+Piacenza	piachentsua	IT	Emilia-Romagna	45.052	9.693	104
+Brandon	pirantan	US	Florida	27.938	-82.286	103
+Taitung	Pinamu	TW	Taiwan	22.760	121.145	103
+Piatra Neamţ		RO	Neamț County	46.917	26.333	103
+Piatra Neamţ	Piatra Neamts	RO	Neamț County	46.917	26.333	103
+Piatra Neamţ	pi'atra ne'amata	RO	Neamț County	46.917	26.333	103
+Piatra Neamţ	piatora・neamuto	RO	Neamț County	46.917	26.333	103
+Piatra Neamţ	piyatra nemta	RO	Neamț County	46.917	26.333	103
+Piatra Neamţ	piyatra neyyamata	RO	Neamț County	46.917	26.333	103
+Barra do Piraí	Piraí	BR	Rio de Janeiro	-22.470	-43.826	101
+P’yŏngsŏng	ping rang	KP	South Pyongan	39.246	125.872	100
+P’yŏngsŏng	piyansam	KP	South Pyongan	39.246	125.872	100
+Pyinmana	Pinmana	MM	Nay Pyi Taw	19.738	96.207	97
+Brockton	piraktn	US	Massachusetts	42.083	-71.018	95
+Pickering		CA	Ontario	43.900	-79.133	92
+Pickering	Pikering	CA	Ontario	43.900	-79.133	92
+Pickering	pi ke ling	CA	Ontario	43.900	-79.133	92
+Pickering	pikaringu	CA	Ontario	43.900	-79.133	92
+Pickering	pikeoling	CA	Ontario	43.900	-79.133	92
+Fort-de-France	pirancuk kottai	MQ	Martinique	14.604	-61.074	90
+Poitiers	Pictavium	FR	New Aquitaine	46.583	0.343	86
+Poitiers	Piteus	FR	New Aquitaine	46.583	0.343	86
+Peterborough	Piterboro	CA	Ontario	44.300	-78.316	86
+Peterborough	pitaboro	CA	Ontario	44.300	-78.316	86
+Peterborough	piteobeoleo	CA	Ontario	44.300	-78.316	86
+Bijnor	pijnor	IN	Uttar Pradesh	29.373	78.136	85
+Piet Retief		ZA	Mpumalanga	-27.007	30.813	84
+Pinheiro		BR	Maranhão	-2.521	-45.083	84
+Pinheiro	Pin'ejru	BR	Maranhão	-2.521	-45.083	84
+Pinheiro	Pinheiros	BR	Maranhão	-2.521	-45.083	84
+Picos		BR	Piauí	-7.077	-41.467	83
+Picos	Pikus	BR	Piauí	-7.077	-41.467	83
+Picos	pi ku si	BR	Piauí	-7.077	-41.467	83
+Picos	pikosa	BR	Piauí	-7.077	-41.467	83
+Picos	pikuseu	BR	Piauí	-7.077	-41.467	83
+Picos	pikusu	BR	Piauí	-7.077	-41.467	83
+Kasongo	Piani Kasongo	CD	Maniema	-4.427	26.667	82
+Paysandú	piy san du	UY	Paysandú Department	-32.317	-58.081	82
+Pilar		AR	Buenos Aires	-34.459	-58.914	81
+Pilar	pilara	AR	Buenos Aires	-34.459	-58.914	81
+Pilar	piraru	AR	Buenos Aires	-34.459	-58.914	81
+Feicheng	Pi-hsien	CN	Shandong	35.261	117.968	81
+Yingjiang	Pingyuan	CN	Yunnan	24.710	97.937	80
+Yingjiang	ping yuan	CN	Yunnan	24.710	97.937	80
+Piotrków Trybunalski		PL	Łódź Voivodeship	51.405	19.703	80
+Piotrków Trybunalski	pi yxtr kuft rux bunal ski	PL	Łódź Voivodeship	51.405	19.703	80
+Piotrków Trybunalski	pioteuleukupeuteulibunalseuki	PL	Łódź Voivodeship	51.405	19.703	80
+Purmerend	pi er mo lun de	NL	North Holland	52.505	4.960	80
+Pingyi		CN	Shandong	35.501	117.631	78
+Pesaro	Pisaurum	IT	The Marches	43.909	12.916	77
+Pirassununga		BR	São Paulo	-21.996	-47.426	77
+Pirassununga	Pirassinunga	BR	São Paulo	-21.996	-47.426	77
+Pirassununga	Pirasununga	BR	São Paulo	-21.996	-47.426	77
+Pirassununga	pi la su nong jia	BR	São Paulo	-21.996	-47.426	77
+Pirassununga	pirasasununga	BR	São Paulo	-21.996	-47.426	77
+Camden	Pinchtown	US	New Jersey	39.926	-75.120	76
+Piła		PL	Greater Poland	53.151	16.738	76
+Piła	Piela	PL	Greater Poland	53.151	16.738	76
+Piła	Pily	PL	Greater Poland	53.151	16.738	76
+Piła	pi wa	PL	Greater Poland	53.151	16.738	76
+Piła	piwa	PL	Greater Poland	53.151	16.738	76
+Crateús	Piranhas	BR	Ceará	-5.178	-40.669	75
+Bismarck	pismark	US	North Dakota	46.808	-100.784	75
+Pilkhua		IN	Uttar Pradesh	28.713	77.656	74
+Pilkhua	Pilkhuwa	IN	Uttar Pradesh	28.713	77.656	74
+Pistoia		IT	Tuscany	43.931	10.924	74
+Pistoia	Pistoja	IT	Tuscany	43.931	10.924	74
+Pistoia	Pistojja	IT	Tuscany	43.931	10.924	74
+Pistoia	Pistoria	IT	Tuscany	43.931	10.924	74
+Pistoia	pisutoia	IT	Tuscany	43.931	10.924	74
+Prilep	pirlepe	MK	Prilep	41.346	21.554	74
+Peterhof	Pietarhovi	RU	St. Petersburg	59.883	29.900	73
+Pierrefonds-Roxboro		CA	Quebec	45.502	-73.842	73
+Dongkan	Pin-hai	CN	Jiangsu	34.000	119.831	73
+Apple Valley	ping guo gu	US	California	34.501	-117.186	72
+Las Piedras	Piedras	UY	Canelones	-34.730	-56.219	70
+Pittsburg		US	California	38.028	-121.885	69
+Pittsburg	Pitsbrg	US	California	38.028	-121.885	69
+Pittsburg	Pitsburg	US	California	38.028	-121.885	69
+Pittsburg	Pitsburgo	US	California	38.028	-121.885	69
+Pittsburg	Pittsburgh	US	California	38.028	-121.885	69
+Pittsburg	pi ci bao	US	California	38.028	-121.885	69
+Pittsburg	pi zi bao	US	California	38.028	-121.885	69
+Pittsburg	picheubeogeu	US	California	38.028	-121.885	69
+Pittsburg	pitsabarga	US	California	38.028	-121.885	69
+Pittsburg	pittsubagu	US	California	38.028	-121.885	69
+Bīsalpur	picalpur	IN	Uttar Pradesh	28.293	79.805	68
+Pingzhuang		CN	Inner Mongolia	42.037	119.289	67
+Pingzhuang	Pingzhuang Zhen	CN	Inner Mongolia	42.037	119.289	67
+Pingzhuang	ping zhuang	CN	Inner Mongolia	42.037	119.289	67
+Pingzhuang	ping zhuang zhen	CN	Inner Mongolia	42.037	119.289	67
+General Pico	Pico	AR	La Pampa	-35.659	-63.758	67
+General Pico	pi ke jiang jun zhen	AR	La Pampa	-35.659	-63.758	67
+Bianzhuang	Pien-chuang	CN	Shandong	34.849	118.045	65
+Irpin	Pilipiv Potik	UA	Kyiv Oblast	50.522	30.240	65
+Pinheiros		BR	São Paulo	-23.567	-46.692	65
+Kunyang	Pingyang	CN	Zhejiang	27.666	120.566	65
+Picheng		CN	Jiangsu	34.467	117.967	65
+Picheng	Pihsien	CN	Jiangsu	34.467	117.967	65
+Puerto Madryn	pi'urato madarina	AR	Chubut	-42.768	-65.038	65
+Pico Rivera		US	California	33.983	-118.097	64
+Pico Rivera	Piko Rivera	US	California	33.983	-118.097	64
+Pico Rivera	Piko Rivjera	US	California	33.983	-118.097	64
+Pico Rivera	Pikorivera	US	California	33.983	-118.097	64
+Pico Rivera	pi ke li wei la	US	California	33.983	-118.097	64
+Pico Rivera	piko libiela	US	California	33.983	-118.097	64
+Pico Rivera	piko ribhera	US	California	33.983	-118.097	64
+Pico Rivera	pikoribera	US	California	33.983	-118.097	64
+Pindi Gheb		PK	Punjab	33.241	72.265	64
+Piripiri		BR	Piauí	-4.273	-41.777	64
+Põhja-Tallinn	Pikhja-Tallinn	EE	Harjumaa	59.449	24.698	63
+Pidugurālla		IN	Andhra Pradesh	16.479	79.886	63
+Pidugurālla	Pidugurala	IN	Andhra Pradesh	16.479	79.886	63
+Phitsanulok	Pisanuloke	TH	Phitsanulok	16.825	100.259	63
+Phitsanulok	Pitsanoulok	TH	Phitsanulok	16.825	100.259	63
+Phitsanulok	Pitsanulok	TH	Phitsanulok	16.825	100.259	63
+Phitsanulok	Pitsanuloke	TH	Phitsanulok	16.825	100.259	63
+Phitsanulok	pis-sanullog	TH	Phitsanulok	16.825	100.259	63
+Phitsanulok	pissanurokku	TH	Phitsanulok	16.825	100.259	63
+Pingnan		CN	Guangxi	23.542	110.389	62
+Pingnan	Pingnam	CN	Guangxi	23.542	110.389	62
+Pingnan	Pingnam-hsien	CN	Guangxi	23.542	110.389	62
+Pingnan	Pingnamyun	CN	Guangxi	23.542	110.389	62
+Pingnan	Pingnan Zhen	CN	Guangxi	23.542	110.389	62
+Pingnan	ping nan	CN	Guangxi	23.542	110.389	62
+Pingnan	ping nan zhen	CN	Guangxi	23.542	110.389	62
+Bin Xian	Pin	CN	Heilongjiang	45.743	127.461	62
+Bin Xian	Pin-chou	CN	Heilongjiang	45.743	127.461	62
+Bin Xian	Pin-chou-chen	CN	Heilongjiang	45.743	127.461	62
+Bin Xian	Pin-chow	CN	Heilongjiang	45.743	127.461	62
+Bin Xian	Pin-hsien	CN	Heilongjiang	45.743	127.461	62
+Bin Xian	Pintschou	CN	Heilongjiang	45.743	127.461	62
+Picpus		FR	Île-de-France	48.843	2.400	62
+Pisco		PE	Ica	-13.710	-76.205	62
+Pisco	Piskas	PE	Ica	-13.710	-76.205	62
+Pisco	Pisko	PE	Ica	-13.710	-76.205	62
+Pisco	Pisqu llaqta	PE	Ica	-13.710	-76.205	62
+Pisco	pi si ke	PE	Ica	-13.710	-76.205	62
+Pine Hills		US	Florida	28.558	-81.453	60
+Piekary Śląskie		PL	Silesia	50.380	18.927	60
+Piekary Śląskie	Piekary Wielkie	PL	Silesia	50.380	18.927	60
+Piekary Śląskie	piekalisillongseukie	PL	Silesia	50.380	18.927	60
+Pierrefonds		CA	Quebec	45.460	-73.893	59
+Villach	pilakhi	AT	Carinthia	46.610	13.856	59
+Villach	pillaheu	AT	Carinthia	46.610	13.856	59
+Pianura		IT	Campania	40.859	14.173	58
+Pirapora		BR	Minas Gerais	-17.345	-44.942	57
+Pirapora	pi la bo la	BR	Minas Gerais	-17.345	-44.942	57
+Fier	pieleu	AL	Fier County	40.725	19.558	56
+Piscataway		US	New Jersey	40.499	-74.399	56
+Piscataway	Piscattaway	US	New Jersey	40.499	-74.399	56
+Piscataway	Piskatavej	US	New Jersey	40.499	-74.399	56
+Piedade		BR	São Paulo	-23.712	-47.428	56
+Pingjin		CN	Chongqing	30.612	107.545	55
+Pingjin	Ping-ching-pa	CN	Chongqing	30.612	107.545	55
+Pingjin	Pingjin Zhen	CN	Chongqing	30.612	107.545	55
+Pingjin	Pingjinpu	CN	Chongqing	30.612	107.545	55
+Pingjin	ping jin	CN	Chongqing	30.612	107.545	55
+Pingjin	ping jin zhen	CN	Chongqing	30.612	107.545	55
+Pithāpuram		IN	Andhra Pradesh	17.117	82.253	55
+Pirojpur		BD	Barisal Division	22.580	89.975	54
+Pir Jo Goth		PK	Sindh	27.592	68.618	54
+Pir Jo Goth	Pir Goth	PK	Sindh	27.592	68.618	54
+Pīshvā		IR	Tehran	35.308	51.727	54
+Pīshvā	Pichva	IR	Tehran	35.308	51.727	54
+Pīshvā	Pishyan	IR	Tehran	35.308	51.727	54
+Bitlis	Pitʻlis	TR	Bitlis	38.401	42.108	53
+Peabody	Pibadzi	US	Massachusetts	42.528	-70.929	53
+Peabody	Pibodi	US	Massachusetts	42.528	-70.929	53
+Peabody	pi bo di	US	Massachusetts	42.528	-70.929	53
+Pir Mahal		PK	Punjab	30.767	72.435	52
+Pula	Pietas Iulia	HR	Istria	44.868	13.848	52
+Pinar del Rey		ES	Madrid	40.472	-3.647	52
+Pinellas Park		US	Florida	27.843	-82.700	52
+Pinellas Park	Pinelas Park	US	Florida	27.843	-82.700	52
+Pinellas Park	Pinellas City	US	Florida	27.843	-82.700	52
+Pinellas Park	pi nei la si gong yuan	US	Florida	27.843	-82.700	52
+Apple Valley	ping guo gu	US	Minnesota	44.732	-93.218	51
+Pivdenna Borshchahivka		UA	Kyiv City	50.411	30.404	50
+Pivdenna Borshchahivka	Pivdenna Borshhagivka	UA	Kyiv City	50.411	30.404	50
+Pivdenna Borshchahivka	Pivdennoborshchahivskyi Masyv	UA	Kyiv City	50.411	30.404	50
+Pivdenna Borshchahivka	Pivdennoborshhagivs'kij masiv	UA	Kyiv City	50.411	30.404	50
+Katanawa	pian ying	JP	Fukuoka	33.521	130.424	50
+Pijijiapan		MX	Chiapas	15.686	-93.209	50
+Pijijiapan	Pichichiapanas	MX	Chiapas	15.686	-93.209	50
+Pijijiapan	Picicihapan	MX	Chiapas	15.686	-93.209	50
+Pijijiapan	Pijijiapam	MX	Chiapas	15.686	-93.209	50
+Pijijiapan	Pikhikh'japan	MX	Chiapas	15.686	-93.209	50
+Pijijiapan	Pikhikhiapan	MX	Chiapas	15.686	-93.209	50
+Pijijiapan	Pikhikhijapan	MX	Chiapas	15.686	-93.209	50
+Pijijiapan	Pikhikhjapan	MX	Chiapas	15.686	-93.209	50
+Pijijiapan	pi xi xi ya pan	MX	Chiapas	15.686	-93.209	50
+Pipariā		IN	Madhya Pradesh	22.757	78.355	49
+Pithorāgarh		IN	Uttarakhand	29.583	80.209	48
+Pilar		ES	Madrid	40.477	-3.710	46
+Pingli		CN	Shaanxi	32.385	109.346	45
+Ping Shan		HK	Yuen Long	22.441	114.006	45
+Pivnichna Saltivka		UA	Kharkiv	50.045	36.359	45
+Pine Bluff		US	Arkansas	34.228	-92.003	45
+Piendamo		CO	Cauca Department	2.639	-76.531	44
+Píritu		VE	Portuguesa	9.371	-69.210	44
+Picsi		PE	Lambayeque	-6.718	-79.770	44
+Pirmasens		DE	Rheinland-Pfalz	49.201	7.605	44
+Pinamalayan		PH	Mimaropa	13.046	121.462	44
+Pinto		ES	Madrid	40.241	-3.700	44
+Pittsfield		US	Massachusetts	42.450	-73.245	43
+Pīleru		IN	Andhra Pradesh	13.656	78.939	41
+Pirāyiri		IN	Kerala	10.765	76.632	41
+Pirot		RS	Central Serbia	43.153	22.586	41
+Pinneberg		DE	Schleswig-Holstein	53.659	9.797	41
+Pirna		DE	Saxony	50.958	13.937	40
+Pivnichni Osokorky		UA	Kyiv City	50.393	30.613	40
+Pinamar		AR	Buenos Aires	-37.111	-56.865	39
+Pīrmām		IQ	Erbil	36.385	44.197	39
+Pivdennoukrainsk		UA	Mykolaiv	47.829	31.175	39
+Pivnichno-Brovarskyi Masyv		UA	Kyiv City	50.463	30.617	38
+Pilibangan		IN	Rajasthan	29.450	74.101	37
+Pimenta Bueno		BR	Rondônia	-11.672	-61.194	37
+Pīpār		IN	Rajasthan	26.384	73.544	37
+Piaseczno		PL	Mazovia	52.081	21.024	36
+Piumhi		BR	Minas Gerais	-20.465	-45.958	36
+Pinjaur		IN	Haryana	30.799	76.918	36
+Pilar		BR	Alagoas	-9.597	-35.957	35
+Pilão Arcado		BR	Bahia	-10.001	-42.480	35
+Piskent		UZ	Tashkent Region	40.897	69.351	35
+Pīrgaaj		BD	Rangpur Division	25.856	88.359	35
+Pila		PH	Calabarzon	14.232	121.365	34
+Pioltello		IT	Lombardy	45.501	9.331	34
+Piombino		IT	Tuscany	42.926	10.526	34
+Piro		IN	Bihar	25.332	84.405	34
+Pitangueiras		BR	São Paulo	-21.009	-48.222	34
+Pitoa		CM	North	9.384	13.502	34
+Pivijay		CO	Magdalena Department	10.462	-74.616	33
+Pilar		PY	Ñeembucú Department	-26.859	-58.306	33
+Pivdenne		UA	Odesa	46.625	31.102	33
+Pīrzādagūda		IN	Telangana	17.395	78.590	33
+Pinhão		BR	Paraná	-25.696	-51.660	33
+Pires do Rio		BR	Goiás	-17.300	-48.279	32
+Pindaré-Mirim		BR	Maranhão	-3.608	-45.343	31
+Pilczyce-Kozanów-Popowice Północne		PL	Lower Silesia	51.131	16.977	31
+Písek		CZ	South Bohemian Region	49.309	14.148	31
+Pingkai		CN	Chongqing	28.426	108.996	31
+Pinerolo		IT	Piedmont	44.885	7.331	31
+Pingtan		CN	Chongqing	29.846	105.878	31
+Pikesville		US	Maryland	39.374	-76.722	31
+Pililla		PH	Calabarzon	14.485	121.306	30
+Pihānī		IN	Uttar Pradesh	27.620	80.203	30
+Pinar de Chamartín		ES	Madrid	40.479	-3.668	30
+Pitanga		BR	Paraná	-24.757	-51.761	30
+Pind Dadan Khan		PK	Punjab	32.587	73.045	30
+Pilāni		IN	Rajasthan	28.367	75.604	30
+Pinotepa Nacional		MX	Oaxaca	16.340	-98.053	30
+Piraju		BR	São Paulo	-23.194	-49.384	29
+Pingshan		CN	Chongqing	30.097	107.424	29
+Pitou		TW	Taiwan	23.895	120.479	29
+Piton Saint-Leu		RE	Reunion	-21.220	55.315	29
+Piraí		BR	Rio de Janeiro	-22.629	-43.898	29
+Piracuruca		BR	Piauí	-3.928	-41.709	29
+Pilón		CU	Granma Province	19.906	-77.322	29
+Piravam		IN	Kerala	9.867	76.500	28
+Pichanal		AR	Salta	-23.316	-64.218	28
+Pierrefitte-sur-Seine		FR	Île-de-France	48.967	2.361	28
+Pilar do Sul		BR	São Paulo	-23.813	-47.716	28
+Piscinola		IT	Campania	40.893	14.234	28
+Piecki-Migowo		PL	Pomerania	54.357	18.582	27
+Pirthīpur		IN	Madhya Pradesh	25.208	78.752	27
+Piešťany		SK	Trnava Region	48.595	17.826	27
+Pitangui		BR	Minas Gerais	-19.683	-44.890	27
+Pineda de Mar		ES	Catalonia	41.628	2.689	27
+Piri		AO	Bengo	-8.534	14.436	26
+Piracaia		BR	São Paulo	-23.054	-46.358	26
+Piraí do Sul		BR	Paraná	-24.526	-49.949	26
+Pita		GN	Mamou Region	11.059	-12.395	25
+Pirapozinho		BR	São Paulo	-22.275	-51.500	25
+Pico Truncado		AR	Santa Cruz	-46.799	-67.958	25
+Piranhas		BR	Alagoas	-9.624	-37.757	25
+Pinheiral		BR	Rio de Janeiro	-22.513	-44.001	25
+Pirenópolis		BR	Goiás	-15.851	-48.961	25
+Pitsea		GB	England	51.564	0.509	25
+Piritiba		BR	Bahia	-11.730	-40.555	25
+Piracanjuba		BR	Goiás	-17.303	-49.017	25
+Pianjiao		CN	Yunnan	26.017	100.583	25
+Pindwāra		IN	Rajasthan	24.797	73.055	24
+Pio		PH	Central Luzon	15.047	120.519	24
+Pinheiros		BR	Espírito Santo	-18.370	-40.213	24
+Pipri		IN	Maharashtra	20.786	78.594	24
+Pinhal Novo		PT	Setúbal	38.631	-8.914	24
+Pisochyn		UA	Kharkiv	49.952	36.103	24
+Pissila		BF	Centre-Nord	13.164	-0.823	23
+Pindoretama		BR	Ceará	-4.027	-38.305	23
+Pinillos		CO	Bolívar	8.919	-74.468	23
+Piastów		PL	Mazovia	52.184	20.840	23
+Pishukan		PK	Balochistan	25.124	62.067	23
+Pinamungahan		PH	Central Visayas	10.271	123.584	23
+Piteå		SE	Norrbotten	65.317	21.479	23
+Pīpri		IN	Maharashtra	19.794	75.535	23
+Picnic Point-North Lynnwood		US	Washington	47.863	-122.295	23
+Pirajuí		BR	São Paulo	-21.999	-49.457	22
+Piúma		BR	Espírito Santo	-20.838	-40.722	22
+Pikalëvo		RU	Leningradskaya Oblast'	59.518	34.166	22
+Pitrufquén		CL	Araucania	-38.986	-72.637	22
+Pinhalzinho		BR	Santa Catarina	-26.848	-52.992	22
+Pio XII		BR	Maranhão	-3.833	-45.153	22
+Pilar de la Horadada		ES	Valencia	37.866	-0.793	21
+Pirkkala		FI	Pirkanmaa	61.461	23.632	21
+Piqua		US	Ohio	40.145	-84.242	21
+Pimlico		GB	England	51.489	-0.137	21
+Pittsburg		US	Kansas	37.411	-94.705	20
+Pilaitė		LT	Vilnius	54.700	25.184	20
+Pindobaçu		BR	Bahia	-10.742	-40.361	20
+Pionki		PL	Mazovia	51.476	21.450	20
+Picassent		ES	Valencia	39.364	-0.459	20
+Pickerington		US	Ohio	39.884	-82.754	20
+Pināhat		IN	Uttar Pradesh	26.885	78.376	20
+Piedade		PT	Setúbal	38.670	-9.159	19
+Pinecrest		US	Florida	25.667	-80.308	19
+Pinole		US	California	38.004	-122.299	19
+Pisz		PL	Warmia-Masuria	53.627	21.813	19
+Pinner		GB	England	51.594	-0.382	19
+Pidhorodnye		UA	Dnipropetrovsk	48.574	35.097	19
+Pirané		AR	Formosa	-25.733	-59.110	19
+Pietrasanta		IT	Tuscany	43.960	10.228	19
+Picuí		BR	Paraíba	-6.511	-36.347	19
+Pijnacker		NL	South Holland	52.020	4.429	19
+Pitt Meadows		CA	British Columbia	49.221	-122.690	19
+Pizarro		CO	Chocó	4.955	-77.364	19
+Pilar		AR	Cordoba	-31.681	-63.882	18
+Pirapora do Bom Jesus		BR	São Paulo	-23.397	-47.002	18
+Pirita		EE	Harjumaa	59.469	24.838	18
+Pichor		IN	Madhya Pradesh	25.176	78.189	18
+Pitäjänmäki		FI	Uusimaa	60.223	24.861	18
+Pitäjänmäki	Pitaejaenmaeki	FI	Uusimaa	60.223	24.861	18
+Piranvādi		IN	Karnataka	15.802	74.480	18
+Pilar		PH	Central Luzon	14.660	120.565	18
+Piazza Armerina		IT	Sicily	37.384	14.369	18
+Pirapemas		BR	Maranhão	-3.727	-44.223	18
+Pipili		IN	Odisha	20.114	85.831	18
+Pio IX		BR	Piauí	-6.835	-40.613	18
+Piratini		BR	Rio Grande do Sul	-31.448	-53.104	18
+Pieksämäki		FI	South Savo	62.300	27.133	17
+Pieksämäki	Pieksaemaeki	FI	South Savo	62.300	27.133	17
+Piquet Carneiro		BR	Ceará	-5.804	-39.418	17
+Piranga		BR	Minas Gerais	-20.685	-43.300	17
+Piatã		BR	Bahia	-13.152	-41.773	17
+Piñas		EC	El Oro	-3.680	-79.682	17
+Piossasco		IT	Piedmont	44.988	7.460	17
+Pinarāyi		IN	Kerala	11.805	75.481	17
+Pitimbu		BR	Paraíba	-7.471	-34.809	17
+Piriyāpatna		IN	Karnataka	12.335	76.101	17
+Pinewood		US	Florida	25.869	-80.217	17
+Piancó		BR	Paraíba	-7.198	-37.929	16
+Pindaí		BR	Bahia	-14.492	-42.687	16
+Piaçabuçu		BR	Alagoas	-10.406	-36.434	16
+Pīshīn		IR	Sistan and Baluchestan	26.079	61.754	16
+Pigüé		AR	Buenos Aires	-37.603	-62.408	16
+Pigüé	Piguee	AR	Buenos Aires	-37.603	-62.408	16
+Pipraich		IN	Uttar Pradesh	26.827	83.526	16
+Pinehurst		US	North Carolina	35.195	-79.469	16
+Pimentel		PE	Lambayeque	-6.837	-79.934	16
+Piera		ES	Catalonia	41.522	1.751	15
+Pinhalzinho		BR	São Paulo	-22.779	-46.591	15
+Piratininga		BR	São Paulo	-22.413	-49.135	15
+Piovera		ES	Madrid	40.456	-3.635	15
+Pikit		PH	Soccsksargen	7.054	124.672	15
+Pingqiao		CN	Chongqing	29.374	107.338	15
+Piketberg		ZA	Western Cape	-32.903	18.757	15
+Pindorama		BR	São Paulo	-21.186	-48.907	15
+Pirae		PF	Îles du Vent	-17.530	-149.551	14
+Pineville		US	Louisiana	31.322	-92.434	14
+Pinxton		GB	England	53.091	-1.318	14
+Pilisvörösvár		HU	Pest County	47.614	18.909	14
+Pilisvörösvár	Pilisvoeroesvar	HU	Pest County	47.614	18.909	14
+Pichucalco		MX	Chiapas	17.510	-93.116	14
+Pirangut		IN	Maharashtra	18.508	73.689	14
+Piraera		HN	Lempira Department	14.067	-88.467	14
+Pierre		US	South Dakota	44.368	-100.351	14
+Pipa		CN	Gansu	33.166	105.313	14
+Pichilemu		CL	O'Higgins Region	-34.383	-72.000	14
+Pinos Puente		ES	Andalusia	37.251	-3.750	14
+Piazza		IT	Lombardy	45.587	10.155	14
+Pīr Bakrān		IR	Isfahan	32.468	51.560	13
+Pirallahı		AZ	Baki	40.470	50.325	13
+Pilas		ES	Andalusia	37.303	-6.301	13
+Pilcomayo		PE	Ancash	-9.047	-77.811	13
+Piney Green		US	North Carolina	34.716	-77.320	13
+Piove di Sacco-Piovega		IT	Veneto	45.297	12.037	13
+Pio Duran		PH	Bicol Region	13.029	123.445	13
+Pianezza		IT	Piedmont	45.104	7.550	13
+Ping’an		CN	Chongqing	31.350	109.156	13
+Pitkyaranta		RU	Karelia	61.574	31.479	13
+Piên		BR	Paraná	-26.098	-49.429	13
+Piçarra		BR	Pará	-6.438	-48.872	13
+Pirāwa		IN	Rajasthan	24.155	76.027	13
+Pierrelatte		FR	Auvergne-Rhône-Alpes	44.375	4.703	13
+Pingawān		IN	Haryana	27.896	77.102	13
+Piquete		BR	São Paulo	-22.614	-45.176	12
+Pınarbaşı		TR	Kayseri	38.723	36.393	12
+Piano di Sorrento		IT	Campania	40.628	14.417	12
+Pilar		BR	Paraíba	-7.267	-35.260	12
+Pital		CO	Huila Department	2.267	-75.804	12
+Pinhou		CI	Montagnes	6.921	-7.758	12
+Pimenteiras		BR	Piauí	-6.245	-41.419	12
+Pionerskiy		RU	Kaliningrad Oblast	54.951	20.227	12
+Pińczów		PL	Świętokrzyskie	50.521	20.526	12
+Pivnichne		UA	Donetsk	48.398	37.909	12
+Piranhas		BR	Goiás	-16.427	-51.822	12
+Pieve Emanuele		IT	Lombardy	45.351	9.203	12
+Piraúba		BR	Minas Gerais	-21.276	-43.026	12
+Pigcawayan		PH	Soccsksargen	7.277	124.426	11
+Piedmont		US	California	37.824	-122.232	11
+Piedimonte Matese		IT	Campania	41.351	14.368	11
+Pike Creek Valley		US	Delaware	39.736	-75.698	11
+Pinheiro Machado		BR	Rio Grande do Sul	-31.578	-53.381	11
+Pincourt		CA	Quebec	45.383	-73.983	11
+Pillānallūr		IN	Tamil Nadu	11.432	78.133	11
+Pınarhisar		TR	Kırklareli	41.627	27.515	11
+Pilis		HU	Pest County	47.289	19.548	11
+Pirapetinga		BR	Amazonas	-7.033	-62.867	11
+Pijiño del Carmen		CO	Magdalena Department	9.329	-74.453	11
+Picanya		ES	Valencia	39.433	-0.433	11
+Pires Ferreira		BR	Ceará	-4.247	-40.645	11
+Pınarbaşı		TR	Mersin	36.703	34.363	11
+Pirangi		BR	São Paulo	-21.091	-48.658	11
+Pine Castle		US	Florida	28.466	-81.369	11
+Pīplya Kumar		IN	Madhya Pradesh	22.768	75.912	11
+Picayune		US	Mississippi	30.526	-89.678	11
+Pinto		CL	Ñuble	-36.704	-71.892	11
+Pichari		PE	Cuzco Department	-12.500	-73.817	11
+Pine Hill		US	New Jersey	39.784	-74.992	11
+Pianbai		CN	Chongqing	29.031	109.092	10
+Pintadas		BR	Bahia	-11.812	-39.909	10
+Pingba		CN	Chongqing	31.998	108.517	10
+Piribebuy		PY	Cordillera Department	-25.465	-57.042	10
+Piraí do Norte		BR	Bahia	-13.762	-39.379	10
+Pinghe		CN	Chongqing	31.260	109.948	10
+Pierre-Bénite		FR	Auvergne-Rhône-Alpes	45.704	4.824	10
+Piraziz		TR	Giresun	40.922	38.125	10
+Pilar		PH	Western Visayas	11.487	122.996	10
+Pineridge		CA	Alberta	51.074	-113.946	10
+Pilikōdu		IN	Kerala	12.192	75.164	10
+Pithiviers		FR	Centre-Val de Loire	48.172	2.252	10
+Pingluo		CN	Gansu	33.549	105.410	10
+Pipalrawān		IN	Madhya Pradesh	23.163	76.470	10
+Pine Ridge		US	Florida	28.938	-82.473	10
+Picture Rocks		US	Arizona	32.346	-111.246	10
+Pimentel		DO	Duarte Province	19.184	-70.109	10
+Pieve di Soligo		IT	Veneto	45.898	12.171	10
+Piedras Blancas		ES	Asturias	43.559	-5.976	10
+Pieszyce		PL	Lower Silesia	50.713	16.582	9
+Pimpama		AU	Queensland	-27.817	153.300	9
+Pirpirituba		BR	Paraíba	-6.780	-35.499	9
+Pica		CL	Tarapacá	-20.491	-69.331	9
+Piripá		BR	Bahia	-14.940	-41.720	9
+Piranguinho		BR	Minas Gerais	-22.401	-45.532	9
+Pioneer Park		CA	Ontario	43.393	-80.441	9
+Ping’an		CN	Chongqing	29.467	108.144	9
+Pitman		US	New Jersey	39.733	-75.132	9
+Piara Waters		AU	Western Australia	-32.133	115.916	9
+Picnic Point		US	Washington	47.881	-122.328	9
+Piedras Negras		MX	Veracruz	18.769	-96.173	9
+Pimienta Vieja		HN	Cortés Department	15.233	-87.967	9
+Pine Lake Park		US	New Jersey	40.003	-74.257	9
+Pieve a Nievole		IT	Tuscany	43.881	10.800	9
+Pīpla		IN	Madhya Pradesh	21.591	78.735	9
+Pilar		PH	Bicol Region	12.923	123.672	9
+Pippara		IN	Andhra Pradesh	16.717	81.550	9
+Pipirig		RO	Neamț County	47.250	26.067	9
+Pimenta		BR	Minas Gerais	-20.484	-45.799	9
+Piedra Blanca		DO	Monseñor Nouel	18.844	-70.317	9
+Piedade de Caratinga		BR	Minas Gerais	-19.761	-42.076	9
+Pietra Ligure		IT	Liguria	44.149	8.282	8
+Pineville		US	North Carolina	35.083	-80.892	8
+Pithora		IN	Chhattisgarh	21.250	82.517	8
+Pibrac		FR	Occitanie	43.620	1.285	8
+Piazza		IT	Lombardy	45.509	10.424	8
+Pimpalgaon		IN	Maharashtra	20.413	78.128	8
+Piploda		IN	Madhya Pradesh	23.607	74.942	8
+Pike Road		US	Alabama	32.284	-86.103	8
+Pianoro		IT	Emilia-Romagna	44.389	11.343	8
+Pilcomayo		PE	Junin	-12.047	-75.249	8
+Pingzhai		CN	Guizhou	26.417	108.817	8
+Pismo Beach		US	California	35.143	-120.641	8
+Pirdop		BG	Sofia	42.700	24.183	8
+Piovene Rocchette		IT	Veneto	45.756	11.433	8
+Pitmoaga		BF	Centre-Ouest	12.246	-1.881	8
+Piriápolis		UY	Maldonado	-34.863	-55.275	8
+Pizzo		IT	Calabria	38.753	16.187	8
+Pirambu		BR	Sergipe	-10.738	-36.856	8
+Pike Creek		US	Delaware	39.731	-75.704	8
+Piatra Şoimului		RO	Neamț County	46.833	26.433	8
+Pinoso		ES	Valencia	38.402	-1.042	8
+Pidvolochysk		UA	Ternopil	49.531	26.144	8
+Pitogo		PH	Calabarzon	13.784	122.090	8
+Pipodara		IN	Gujarat	21.361	72.960	8
+Piattoni-Villa Sant'Antonio		IT	The Marches	42.866	13.711	8
+Piploda		IN	Madhya Pradesh	23.350	75.433	8
+Pikérmi		GR	Attica	38.002	23.941	8
+Pittston		US	Pennsylvania	41.326	-75.789	8
+Pinkneys Green		GB	England	51.533	-0.761	8
+Píllaro		EC	Tungurahua Province	-1.174	-78.551	7
+Pinson		US	Alabama	33.689	-86.683	7
+Pimampiro		EC	Imbabura	0.391	-77.941	7
+Pihlajamäki		FI	Uusimaa	60.236	25.011	7
+Pihlajamäki	Pihlajamaeki	FI	Uusimaa	60.236	25.011	7
+Pium		BR	Tocantins	-10.443	-49.182	7
+Pizarra		ES	Andalusia	36.765	-4.708	7
+Pivdenne		UA	Kharkiv	49.881	36.068	7
+Pierrelaye		FR	Île-de-France	49.021	2.155	7
+Piñon Hills		US	California	34.433	-117.647	7
+Pinehurst		US	Massachusetts	42.529	-71.228	7
+Ping'an		CN	Gansu	35.021	106.325	7
+Piedmont		US	Oklahoma	35.642	-97.746	7
+Pintópolis		BR	Minas Gerais	-16.059	-45.156	7
+Pikeville		US	Kentucky	37.479	-82.519	7
+Pickering		GB	England	54.250	-0.767	7
+Pino Torinese		IT	Piedmont	45.040	7.777	7
+Pinheiro Manso		PT	Porto	41.162	-8.652	7
+Piskivka		UA	Kyiv Oblast	50.694	29.622	7
+Pihuamo		MX	Jalisco	19.250	-103.383	7
+Pil’na		RU	Nizhny Novgorod Oblast	55.554	45.918	7
+Pipri		IN	Madhya Pradesh	22.063	75.401	7
+Pilões		BR	Paraíba	-6.872	-35.612	7
+Pivdennyi Hirnycho-Zbahachuvalnyi Kombinat		UA	Dnipropetrovsk	47.840	33.343	7
+Pietraperzia		IT	Sicily	37.419	14.137	7
+Pınarkent		TR	Denizli	37.797	29.222	7
+Piława Górna		PL	Lower Silesia	50.684	16.744	7
+Pignon		HT	Nord	19.336	-72.117	7
+Pikku-Huopalahti		FI	Uusimaa	60.205	24.895	7
+Piracema		BR	Minas Gerais	-20.508	-44.483	7
+Picota		PE	San Martín Department	-6.920	-76.331	7
+Pingree Grove		US	Illinois	42.069	-88.413	7
+Pittem		BE	Flanders	50.993	3.263	7
+Pinhalão		BR	Paraná	-23.793	-50.056	7
+Piikkiö		FI	Southwest Finland	60.425	22.516	7
+Piikkiö	Piikkioe	FI	Southwest Finland	60.425	22.516	7
+Pinglin		TW	Taipei	24.935	121.710	7
+Piechowice		PL	Lower Silesia	50.850	15.599	6
+Pitseng		LS	Leribe	-29.007	28.213	6
+Piliscsaba		HU	Pest County	47.634	18.829	6
+Pithoro		PK	Sindh	25.511	69.378	6
+Piébly Un		CI	Sassandra-Marahoue	7.251	-7.083	6
+Pignan		FR	Occitanie	43.584	3.759	6
+Piatra Olt		RO	Olt	44.367	24.267	6
+Pieve di Cento		IT	Emilia-Romagna	44.713	11.309	6
+Pittville		US	Pennsylvania	40.057	-75.145	6
+Pirogovskiy		RU	Moscow Oblast	55.978	37.734	6
+Pilsting		DE	Bavaria	48.701	12.651	6
+Pigeon Forge		US	Tennessee	35.788	-83.554	6
+Pianiga		IT	Veneto	45.457	12.008	6
+Pimmit Hills		US	Virginia	38.913	-77.201	6
+Picnic Point		AU	New South Wales	-33.981	150.997	6
+Pissékou		CI	Goh-Djiboua	6.287	-5.820	6
+Piranguçu		BR	Minas Gerais	-22.528	-45.495	6
+Pisticci		IT	Basilicate	40.390	16.559	6
+Pioner		RU	Kuzbass	55.317	85.951	6
+Pingzhou		CN	Guangdong	22.566	113.847	6
+Pitogo		PH	Zamboanga Peninsula	7.455	123.311	6
+Piat		PH	Cagayan Valley	17.791	121.478	6
+Piton		MU	Rivière du Rempart	-20.090	57.630	6
+Pimonte		IT	Campania	40.674	14.510	6
+Pietroşani		RO	Arges	45.183	24.850	6
+Pilerne		IN	Goa	15.534	73.795	6
+Pieńsk		PL	Lower Silesia	51.249	15.047	6
+Piwniczna-Zdrój		PL	Lesser Poland	49.441	20.714	6
+Pignataro Maggiore		IT	Campania	41.190	14.170	6
+Pīshkamar		IR	Golestan	37.530	55.593	6
+Piratuba		BR	Santa Catarina	-27.420	-51.772	6
+Piggs Peak		SZ	Hhohho Region	-25.961	31.247	6
+Piazza del Galdo-Sant'Angelo		IT	Campania	40.774	14.717	6
+Pimpalgaon		IN	Maharashtra	20.145	74.241	6
+Pinotepa de Don Luis		MX	Oaxaca	16.428	-97.977	6
+Pinhão		BR	Sergipe	-10.567	-37.723	6
+Pijao		CO	Quindío Department	4.334	-75.704	6
+Pinugay		PH	Calabarzon	14.597	121.262	6
+Piedras		CO	Tolima Department	4.543	-74.878	6
+Pitche		GW	Gabú	12.323	-13.953	6
+Piana degli Albanesi		IT	Sicily	37.994	13.285	6
+Pia		FR	Occitanie	42.745	2.920	6
+Pinos		MX	Zacatecas	22.299	-101.575	6
+Pilczyce		PL	Lower Silesia	51.137	16.958	6
+Pinkafeld		AT	Burgenland	47.371	16.124	6
+Pirajuba		BR	Minas Gerais	-19.907	-48.701	6
+Pionerskoye		UA	Crimea	44.881	34.202	6
+Piste		MX	Yucatán	20.700	-88.589	6
+Piacatu		BR	São Paulo	-21.592	-50.599	6
+Piscu Vechi		RO	Dolj	43.900	23.167	5
+Piterka		RU	Saratov Oblast	50.679	47.444	5
+Pitiquito		MX	Sonora	30.677	-112.055	5
+Pivdennyi		UA	Kirovohrad	48.658	33.132	5
+Pinckneyville		US	Illinois	38.080	-89.382	5
+Pīr Bāzār		IR	Gilan Province	37.343	49.548	5
+Picada Café		BR	Rio Grande do Sul	-29.452	-51.133	5
+Pionerskiy		RU	Khanty-Mansia	61.195	62.869	5
+Pilõezinhos		BR	Paraíba	-6.843	-35.530	5
+Pishchanka		UA	Vinnytsia	48.212	28.881	5
+Pilcaya		MX	Guerrero	18.747	-99.675	5
+Piding		DE	Bavaria	47.767	12.917	5
+Pisogne		IT	Lombardy	45.808	10.110	5
+Pichidegua		CL	O'Higgins Region	-34.355	-71.288	5
+Pine Island Ridge		US	Florida	26.095	-80.274	5
+Piedmont		US	South Carolina	34.702	-82.465	5
+Pineto		IT	Abruzzo	42.609	14.066	5
+Pingding		CN	Gansu	33.825	104.311	5
+Pindushi		RU	Karelia	62.915	34.580	5
+Piotrków Kujawski		PL	Kujawsko-Pomorskie	52.551	18.499	5
+Piedade dos Gerais		BR	Minas Gerais	-20.471	-44.227	5
+Piscu		RO	Galați County	45.500	27.733	5
+Pizitou		TW	Taiwan	23.486	120.445	5
+Piriāpāra		IN	Chhattisgarh	22.971	82.700	5
+Pishchane		UA	Poltava	49.123	33.397	5
+Pishaj		AL	Elbasan County	40.881	20.183	5
+Pietà		MT	Tal-Pietà	35.893	14.494	5
+Piombino Dese		IT	Veneto	45.610	11.994	5
+Piedrabuena		ES	Castille-La Mancha	39.035	-4.175	5
+Piparia		IN	Chhattisgarh	22.002	81.326	5
+Picton		NZ	Marlborough	-41.291	174.008	5
+Pitomača		HR	Virovitica-Podravina	45.951	17.229	5
+Piazzola		IT	Campania	40.873	14.500	5
+Pierrefeu-du-Var		FR	Provence-Alpes-Côte d'Azur	43.224	6.145	5
+Pingya		CN	Gansu	33.509	104.669	5
+Pinardville		US	New Hampshire	42.994	-71.507	5
+Pinarella		IT	Emilia-Romagna	44.242	12.371	5
+Pindrai		IN	Madhya Pradesh	22.521	80.038	5
+Pinjarra		AU	Western Australia	-32.630	115.874	5
+Piano		IT	Campania	40.821	14.760	5
+Picton		AU	New South Wales	-34.170	150.612	5
+Piedmont		US	Alabama	33.925	-85.611	5
+Pingo-d’Água		BR	Minas Gerais	-19.728	-42.411	5
+Picton		CA	Ontario	44.002	-77.146	5
+Piney		US	Arkansas	34.503	-93.126	5
+Pisarzowice		PL	Silesia	49.884	19.146	5
+Piamborno		IT	Lombardy	45.920	10.225	5
+Pir Sultan Abdal Mahallesi		TR	Iğdır	39.940	44.055	5
+Pinehurst		US	Texas	30.171	-95.682	5
+Piolenc		FR	Provence-Alpes-Côte d'Azur	44.178	4.762	5
+Piedade do Rio Grande		BR	Minas Gerais	-21.469	-44.196	5
+Pittsburg		US	Texas	32.995	-94.966	5
+Pindorama do Tocantins		BR	Tocantins	-11.139	-47.579	5
+Pinagsabangan		PH	Mimaropa	13.266	121.268	5
+Pinheirinho do Vale		BR	Rio Grande do Sul	-27.210	-53.612	5
+Pilzno		PL	Subcarpathia	49.979	21.292	5
+Pipalibari		IN	Assam	26.377	91.336	5
+Pinayagan Norte		PH	Central Visayas	9.933	123.950	4
+Pinokawan		PH	Central Visayas	10.341	123.294	4
+Pittsfield		US	Illinois	39.608	-90.805	4
+Pittal		IN	Odisha	19.532	84.730	4
+Piazza-Tralia-Pendolo		IT	Campania	40.674	14.505	4
+Piazzola sul Brenta		IT	Veneto	45.538	11.784	4
+Pinetop-Lakeside		US	Arizona	34.143	-109.960	4
+Pietrzykowice		PL	Silesia	49.696	19.160	4
+Pista		IT	Piedmont	44.905	8.619	4
+Pilawa		PL	Mazovia	51.959	21.531	4
+Piazza Roma		IT	Campania	40.704	14.543	4
+Pishchanka		UA	Dnipropetrovsk	48.612	35.330	4
+Pilate		HT	Nord	19.667	-72.552	4
+Pilisszentiván		HU	Pest County	47.610	18.899	4
+Pidvynohradiv		UA	Zakarpattia	48.138	22.973	4
+Pizzighettone		IT	Lombardy	45.187	9.788	4
+Pittsboro		US	North Carolina	35.720	-79.177	4
+Piran		SI	Municipality of Piran	45.528	13.571	4
+Pine Level		US	Alabama	32.584	-86.466	4
+Pi La Khat		MM	Yangon	16.462	96.265	4
+Pipestone		US	Minnesota	44.001	-96.318	4
+Pindangan Centro		PH	Ilocos	15.861	120.551	4
+Pilot Point		US	Texas	33.397	-96.961	4
+Pie de Gallo		MX	Querétaro	20.785	-100.494	4
+Pīr Yūsefīān		IR	Qazvin Province	36.159	50.025	4
+Pitigliano		IT	Tuscany	43.450	11.933	4
+Pituk		IN	Ladakh	34.139	77.536	4
+Pınardere		TR	Mardin	37.472	40.833	4
+Pidlypne		UA	Sumy	51.198	33.212	4
+Piesteritz		DE	Saxony-Anhalt	51.870	12.598	4
+Pirayú		PY	Paraguarí	-25.484	-57.236	4
+Pizhma		RU	Nizhny Novgorod Oblast	57.864	47.117	4
+Pialba		AU	Queensland	-25.287	152.844	4
+Piedade de Ponte Nova		BR	Minas Gerais	-20.245	-42.734	4
+Pielavesi		FI	North Savo	63.233	26.750	4
+Piumazzo		IT	Emilia-Romagna	44.546	11.067	4
+Pinchbeck		GB	England	52.813	-0.163	4
+Pitäjänmäen yritysalue		FI	Uusimaa	60.222	24.872	4
+Pitäjänmäen yritysalue	Pitaejaenmaeen yritysalue	FI	Uusimaa	60.222	24.872	4
+Pizhanka		RU	Kirov Oblast	57.461	48.541	4
+Pietramelara		IT	Campania	41.271	14.187	4
+Pincher Creek		CA	Alberta	49.483	-113.952	4
+Pippu		JP	Hokkaido	43.869	142.474	4
+Pishchane		UA	Cherkasy	49.746	31.843	4
+Pietra la Croce		IT	The Marches	43.602	13.539	4
+Pinhal Grande		BR	Rio Grande do Sul	-29.346	-53.307	4
+Pirok		MK	Tetovo	41.911	20.911	4
+Piskavica		BA	Srpska	44.867	16.975	4
+Pias		PH	Central Luzon	15.345	121.075	4
+Pildești		RO	Neamț County	46.997	26.826	4
+Pinalejo		HN	Santa Bárbara Department	15.387	-88.392	4
+Piatra		RO	Teleorman County	43.817	25.167	4
+Pihtipudas		FI	Central Finland	63.383	25.567	4
+Pirbright		GB	England	51.291	-0.647	4
+Pietroasele		RO	Buzău County	45.100	26.567	4
+Pitstone		GB	England	51.828	-0.640	4
+Piggott		US	Arkansas	36.383	-90.191	4
+Pieleştí		RO	Dolj	44.333	23.950	4
+Pietra Alta		IT	Piedmont	45.115	7.706	4
+Pichling bei Köflach		AT	Styria	47.048	15.071	4
+Pichling bei Köflach	Pichling bei Koeflach	AT	Styria	47.048	15.071	4
+Pinega		RU	Arkhangelskaya	64.700	43.390	4
+Pinerovka		RU	Saratov Oblast	51.562	43.069	4
+Pignola		IT	Basilicate	40.574	15.783	4
+Pila		AR	Buenos Aires	-36.004	-58.141	4
+Pierrevert		FR	Provence-Alpes-Côte d'Azur	43.811	5.750	4
+Pian Camuno		IT	Lombardy	45.842	10.142	4
+Piazza Caduti		IT	Lombardy	45.705	9.503	4
+Piddig		PH	Ilocos	18.166	120.718	4
+Pitogo		PH	Autonomous Region in Muslim Mindanao	5.888	121.312	3
+Piobesi Torinese		IT	Piedmont	44.767	7.617	3
+Pinheiro Preto		BR	Santa Catarina	-27.051	-51.231	3
+Pichayevo		RU	Tambov Oblast	53.234	42.203	3
+Pistakee Highlands		US	Illinois	42.409	-88.206	3
+Piano di Coreglia-Ghivizzano		IT	Tuscany	44.033	10.517	3
+Piadena		IT	Lombardy	45.129	10.371	3
+Pine Manor		US	Florida	26.573	-81.878	3
+Pili		PH	Mimaropa	13.066	121.520	3
+Pine Lawn		US	Missouri	38.696	-90.275	3
+Pizzoli		IT	Abruzzo	42.436	13.299	3
+Piglio		IT	Lazio	41.830	13.133	3
+Pillnitz		DE	Saxony	51.007	13.876	3
+Piojó		CO	Atlántico	10.748	-75.108	3
+Pietroasa		RO	Bihor County	46.583	22.550	3
+Piedimonte Etneo		IT	Sicily	37.807	15.175	3
+Pinambaran		PH	Central Luzon	15.202	120.978	3
+Piney Point Village		US	Texas	29.760	-95.517	3
+Piedra del Águila		AR	Neuquen	-40.048	-70.075	3
+Pinocchio di Ancona		IT	The Marches	43.590	13.494	3
+Pirogovo		RU	Udmurtiya Republic	56.780	53.150	3
+Pietroşani		RO	Teleorman County	43.714	25.644	3
+Piasek		PL	Silesia	50.011	18.948	3
+Pieve di Cadore		IT	Veneto	46.425	12.364	3
+Pine Island		US	Minnesota	44.201	-92.646	3
+Picerno		IT	Basilicate	40.640	15.642	3
+Piecki		PL	Warmia-Masuria	53.758	21.339	3
+Pieterlen		CH	Bern	47.175	7.338	3
+Pixley		US	California	35.969	-119.292	3
+Pianu de Sus		RO	Alba County	45.900	23.483	3
+Pine Ridge		US	South Dakota	43.026	-102.556	3
+Pinoma		PH	Cagayan Valley	16.874	121.707	3
+Pietroşiţa		RO	Dâmbovița County	45.183	25.433	3
+Pivonhon		CI	Savanes District	9.454	-6.034	3
+Pieve		IT	Veneto	45.539	11.829	3
+Pinit		PH	Bicol Region	13.569	123.414	3
+Piquerobi		BR	São Paulo	-21.889	-51.731	3
+Pinch		US	West Virginia	38.409	-81.482	3
+Pietrari		RO	Vâlcea County	45.100	24.133	3
+Pitcairn		US	Pennsylvania	40.403	-79.778	3
+Pie de Pató		CO	Chocó	5.516	-76.974	3
+Piobesi Torinese		IT	Piedmont	44.933	7.610	3
+Pirovskoye		RU	Krasnoyarsk Krai	57.630	92.264	3
+Pinda		CI	Zanzan District	7.899	-2.835	3
+Pischchana		UA	Odesa	48.129	29.731	3
+Picún Leufú		AR	Neuquen	-39.516	-69.288	3
+Pipriac		FR	Brittany	47.808	-1.948	3
+Pittsboro		US	Indiana	39.864	-86.467	3
+Pişcolt		RO	Satu Mare County	47.583	22.300	3
+Pittsworth		AU	Queensland	-27.716	151.634	3
+Pilsley		GB	England	53.150	-1.367	3
+Pilisborosjenő		HU	Pest County	47.607	18.993	3
+Pickens		US	South Carolina	34.883	-82.707	3
+Pierre Part		US	Louisiana	29.965	-91.203	3
+Piancastagnaio		IT	Tuscany	42.851	11.690	3
+Piaski		PL	Greater Poland	51.885	17.073	3
+Pittsfield		US	Maine	44.783	-69.383	3
+Pieris		IT	Friuli Venezia Giulia	45.812	13.449	3
+Piña		PH	Eastern Visayas	12.191	124.401	3
+Pine Hills		US	California	40.733	-124.152	3
+Pınarbaşı		TR	Bitlis	38.491	42.277	3
+Pictou		CA	Nova Scotia	45.679	-62.709	3
+Piszczac		PL	Lublin	51.981	23.377	3
+Pidhaytsi		UA	Volyn	50.713	25.404	3
+Pine City		US	Minnesota	45.826	-92.969	3
+Pitangueiras		BR	Paraná	-23.231	-51.586	3
+Pitigliano		IT	Tuscany	42.636	11.675	3
+Piņķi		LV	Mārupe	56.942	23.914	3
+Pines		PH	Northern Mindanao	8.452	123.808	3
+Piñahan		PH	Central Luzon	15.627	121.062	3
+Pignans		FR	Provence-Alpes-Côte d'Azur	43.301	6.226	3
+Pitt Town		AU	New South Wales	-33.587	150.859	3
+Pirada		GW	Gabú	12.663	-14.154	3
+Picior de Munte		RO	Dâmbovița County	44.782	25.390	3
+Pişchia		RO	Timiș County	45.903	21.337	3
+Pinhal		BR	Rio Grande do Sul	-27.511	-53.215	3
+Pianella		IT	Abruzzo	42.399	14.048	3
+Pilchowice		PL	Silesia	50.217	18.561	3
+Pinyug		RU	Kirov Oblast	60.251	47.784	3
+Piáleia		GR	Thessaly	39.506	21.595	3
+Pitkämäki		FI	Southwest Finland	60.459	22.227	3
+Pitkämäki	Pitkaemaeki	FI	Southwest Finland	60.459	22.227	3
+Pitlochry		GB	Scotland	56.705	-3.734	3
+Pias		PH	Central Luzon	15.017	120.562	3
+Pieniężno		PL	Warmia-Masuria	54.236	20.128	3
+Pioneer Village		US	Kentucky	38.061	-85.678	3
+Pilar		PH	Central Visayas	9.829	124.327	3
+Piau		BR	Minas Gerais	-21.509	-43.323	3
+Pindoba		BR	Alagoas	-9.475	-36.290	3
+Piano di Follo		IT	Liguria	44.164	9.862	3
+Pierres		FR	Centre-Val de Loire	48.592	1.564	3
+Pistsovo		RU	Ivanovo Oblast	57.179	40.530	3
+Pinamopoan		PH	Eastern Visayas	11.315	124.574	3
+Pinhal de São Bento		BR	Paraná	-26.030	-53.483	3
+Pispala		FI	Pirkanmaa	61.504	23.708	3
+Pīparwāni		IN	Madhya Pradesh	21.660	79.570	3
+Pietranera		FR	Corsica	42.723	9.456	3
+Pidbuzh		UA	Lviv	49.332	23.251	3
+Pidigan		PH	Cordillera	17.570	120.590	3
+Pinto Bandeira		BR	Rio Grande do Sul	-29.097	-51.451	3
+Piedmont		CA	Quebec	45.900	-74.133	3
+Piscina		IT	Piedmont	44.919	7.425	3
+Pine Ridge		US	Pennsylvania	41.146	-74.991	3
+Pittsfield		US	Wisconsin	44.599	-88.245	3
+Pili		PH	Western Visayas	11.120	123.015	3
+Pizarrete		DO	Peravia	18.299	-70.226	3
+Pidhaytsi		UA	Ternopil	49.268	25.128	3
+Piekoszów		PL	Świętokrzyskie	50.880	20.464	3
+Pinagsibaan		PH	Calabarzon	13.835	121.321	3
+Pilsach		DE	Bavaria	49.321	11.503	3
+Pioppo		IT	Sicily	38.050	13.233	3
+Pittston		US	Maine	44.222	-69.756	3
+Pitogo		PH	Mimaropa	12.507	121.090	3
+Piaski		PL	Lublin	51.139	22.849	3
+Pine Crest		US	Tennessee	36.276	-84.129	3
+Pigna		IT	Lazio	41.896	12.485	3
+Pietramontecorvino		IT	Apulia	41.542	15.129	3
+Pinsaguel		FR	Occitanie	43.510	1.388	3
+Pivovarikha		RU	Irkutsk Oblast	52.271	104.446	3
+Pimlico		AU	Queensland	-19.282	146.788	3
+Piermont		US	New York	41.042	-73.918	3
+Pianengo		IT	Lombardy	45.402	9.695	3
+Pincehely		HU	Tolna County	46.681	18.439	3
+Piape I		PH	Western Visayas	10.729	121.972	3
+Pieve Ligure		IT	Liguria	44.375	9.094	3
+Piasco		IT	Piedmont	44.561	7.444	3
+Pima		US	Arizona	32.897	-109.828	3
+Pirka		AT	Styria	46.996	15.390	3
+Pietroșani		RO	Prahova	44.840	26.104	3
+Piedimonte San Germano		IT	Lazio	41.498	13.750	3
+Pisky-Radkivski		UA	Kharkiv	49.267	37.607	3
+Piennes		FR	Grand Est	49.310	5.780	2
+Pınarbaşı		TR	Kastamonu	41.604	33.111	2
+Pidsandawan		PH	Autonomous Region in Muslim Mindanao	6.932	124.591	2
+Pionca		IT	Veneto	45.466	11.962	2
+Pine Hill		NZ	Otago	-45.838	170.520	2
+Piano di Mommio		IT	Tuscany	43.910	10.274	2
+Pietragalla		IT	Basilicate	40.746	15.874	2
+Pinckney		US	Michigan	42.457	-83.948	2
+Piano dei Geli		IT	Sicily	38.099	13.275	2
+Pihlajisto		FI	Uusimaa	60.231	25.001	2
+Pielgrzymowice		PL	Silesia	49.905	18.649	2
+Piéton		BE	Wallonia	50.440	4.298	2
+Pitogo		PH	Central Visayas	10.121	124.553	2
+Pilar		PH	Caraga	9.865	126.099	2
+Piangipane		IT	Emilia-Romagna	44.422	12.091	2
+Pine Crest		US	Tennessee	36.302	-82.313	2
+Pirinçli		TR	Mardin	37.464	39.983	2
+Piediripa		IT	The Marches	43.278	13.487	2
+Pina de Ebro		ES	Aragon	41.488	-0.531	2
+Pine Ridge at Crestwood		US	New Jersey	39.955	-74.315	2
+Pinseque		ES	Aragon	41.737	-1.100	2
+Pitelino		RU	Ryazan Oblast	54.578	41.810	2
+Pian di Scò		IT	Tuscany	43.642	11.545	2
+Piles		ES	Valencia	38.941	-0.133	2
+Pîtres		FR	Normandy	49.317	1.233	2
+Pilig		PH	Cagayan Valley	17.343	121.774	2
+Pilar de Goiás		BR	Goiás	-14.764	-49.578	2
+Pisaflores		MX	Veracruz	20.609	-97.928	2
+Piccadilly		AU	Western Australia	-30.743	121.464	2
+Pine Mountain Club		US	California	34.846	-119.150	2
+Piekielnik		PL	Lesser Poland	49.477	19.768	2
+Piliscsév		HU	Komárom-Esztergom	47.679	18.819	2
+Pinili		PH	Ilocos	17.952	120.528	2
+Pienaarsrivier		ZA	Limpopo	-25.204	28.301	2
+Piraquê		BR	Tocantins	-6.774	-48.297	2
+Pirapó		BR	Rio Grande do Sul	-28.045	-55.199	2
+Pinhal da Serra		BR	Rio Grande do Sul	-27.875	-51.172	2
+Pinaring		PH	Autonomous Region in Muslim Mindanao	7.229	124.311	2
+Pilisszántó		HU	Pest County	47.669	18.888	2
+Pietrowice Wielkie		PL	Silesia	50.085	18.091	2
+Pisky		UA	Poltava	50.373	33.455	2
+Pieve Santo Stefano		IT	Tuscany	43.671	12.041	2
+Pieve Porto Morone		IT	Lombardy	45.110	9.440	2
+Pilisszentkereszt		HU	Pest County	47.691	18.905	2
+Pine Grove		US	California	38.413	-120.659	2
+Pierrefonds		FR	Hauts-de-France	49.349	2.978	2
+Pitten		AT	Lower Austria	47.717	16.183	2
+Pinvoro		CI	Savanes District	9.853	-6.250	2
+Pietravairano		IT	Campania	41.325	14.166	2
+Pierik		NL	Overijssel	52.501	6.112	2
+Pizzano		IT	Emilia-Romagna	44.355	11.415	2
+Pianopoli		IT	Calabria	38.952	16.389	2
+Pili		PH	Bicol Region	12.981	123.864	2
+Pirque		CL	Santiago Metropolitan	-33.636	-70.574	2
+Pianello Vallesina		IT	The Marches	43.488	13.162	2
+Pidhorodna		UA	Mykolaiv	48.108	30.889	2
+Pine Beach		US	New Jersey	39.936	-74.171	2
+Piylo		UA	Ivano-Frankivsk	49.003	24.310	2
+Piketon		US	Ohio	39.068	-83.014	2
+Pimbalayan		PH	Soccsksargen	6.869	124.672	2
+Piesendorf		AT	Salzburg	47.291	12.718	2
+Pine Grove		US	Pennsylvania	40.548	-76.385	2
+Pioneer		AU	Queensland	-20.720	139.508	2
+Pilot Butte		CA	Saskatchewan	50.480	-104.419	2
+Piedralaves		ES	Castille and León	40.317	-4.700	2
+Piscopio		IT	Calabria	38.664	16.111	2
+Piątek		PL	Łódź Voivodeship	52.069	19.480	2
+Pisaflores		MX	Hidalgo	21.195	-99.006	2
+Píšť		CZ	Moravian-Silesian Region	49.979	18.193	2
+Pierściec		PL	Silesia	49.833	18.814	2
+Piatra		RO	Olt	44.361	24.296	2
+Pink		US	Oklahoma	35.261	-97.120	2
+Pivka		SI	Pivka	45.683	14.196	2
+Pinehurst		US	Texas	30.107	-93.775	2
+Piano Maglio-Blandino		IT	Sicily	38.058	13.309	2
+Pinasca-Dubbione		IT	Piedmont	44.943	7.229	2
+Piré-sur-Seiche		FR	Brittany	48.010	-1.431	2
+Pineridge		US	South Carolina	33.910	-81.105	2
+Piru		US	California	34.415	-118.794	2
+Pilgrim’s Rest		ZA	Mpumalanga	-24.905	30.753	2
+Piña		PH	Western Visayas	10.640	122.638	2
+Pinehaven		NZ	Wellington Region	-41.158	175.000	2
+Piriac-sur-Mer		FR	Pays de la Loire	47.379	-2.547	2
+Pital		CR	Alajuela Province	10.451	-84.274	2
+Picos		CV	São Salvador do Mundo	15.084	-23.632	2
+Pizándaro		MX	Michoacán	19.109	-102.542	2
+Picauville		FR	Normandy	49.378	-1.400	2
+Pierre-de-Bresse		FR	Bourgogne-Franche-Comté	46.883	5.250	2
+Piesport		DE	Rheinland-Pfalz	49.886	6.916	2
+Pinal de Amoles		MX	Querétaro	21.135	-99.627	2
+Pironchamps		BE	Wallonia	50.432	4.520	2
+Pisac		PE	Cuzco Department	-13.422	-71.847	2
+Pitampura		IN	Delhi	28.690	77.131	2
+Pīpalkoti		IN	Uttarakhand	30.426	79.431	2
+Pilica		PL	Silesia	50.468	19.657	2
+Piedra de Amolar		MX	Oaxaca	18.120	-96.451	2
+Piet Plessis		ZA	North West	-26.164	24.412	2
+Piedmont		US	Missouri	37.154	-90.696	2
+Piana San Raffaele		IT	Piedmont	45.153	7.850	2
+Piano di Conca		IT	Tuscany	43.894	10.295	2
+Pine		US	Arizona	34.384	-111.455	2
+Pirk		DE	Bavaria	49.633	12.167	2
+Pilismarót		HU	Komárom-Esztergom	47.785	18.875	2
+Pithiviers-le-Vieil		FR	Centre-Val de Loire	48.163	2.209	2
+Pilu		RO	Arad County	46.567	21.350	2
+Pinzberg		DE	Bavaria	49.690	11.102	2
+Piedra Gorda		PR	Camuy	18.430	-66.888	2
+Pinedale		US	Wyoming	42.867	-109.861	2
+Pine Ridge		US	Florida	26.231	-81.796	2
+Pīr Balūţ		IR	Chaharmahal and Bakhtiari	32.412	50.708	2
+Piuro		IT	Lombardy	46.330	9.421	2
+Pinzolo		IT	Trentino-Alto Adige	46.160	10.764	2
+Pidkamin		UA	Lviv	49.945	25.318	2
+Pieve Vergonte		IT	Piedmont	46.013	8.261	2
+Písek		CZ	Moravian-Silesian Region	49.559	18.802	2
+Piggotts		AG	Saint George Parish	17.117	-61.800	2
+Pīr Saqqā		IR	Zanjan	36.332	49.015	2
+Piaxtla de Abajo		MX	Sinaloa	23.833	-106.660	2
+Pine Level		US	North Carolina	35.513	-78.244	2
+Pipāvāv Bandar		IN	Gujarat	20.973	71.558	2
+Pianello Val Tidone		IT	Emilia-Romagna	44.947	9.405	2
+Pine Island Center		US	Florida	26.614	-82.118	2
+Pınarbaşı		TR	Şırnak	37.214	41.889	2
+Pinyon		CI	Savanes District	9.446	-5.776	2
+Piastowskie		PL	Silesia	49.823	19.024	2
+Pieve del Cairo		IT	Lombardy	45.049	8.803	2
+Pila		IT	Umbria	43.053	12.329	2
+Piątnica		PL	Podlasie	53.197	22.096	2
+Pinsolodougou		CI	Vallée du Bandama District	8.439	-4.577	2
+Piedrancha		CO	Nariño	1.141	-77.865	2
+Pieve Fosciana		IT	Tuscany	44.131	10.410	2
+Pine Bush		US	New York	41.608	-74.299	2
+Piansano		IT	Lazio	42.524	11.830	2
+Pierson		US	Florida	29.239	-81.466	2
+Pischelsdorf in der Steiermark		AT	Styria	47.174	15.806	2
+Pisky		UA	Zaporizhzhia	46.745	36.797	2
+Pidhirne		UA	Odesa	46.247	29.042	2
+Pineville		US	Kentucky	36.762	-83.695	2
+Pich		MX	Campeche	19.486	-90.118	2
+Pirapó		PY	Itapúa	-26.858	-55.544	2
+Piedra Pinta		MX	Veracruz	19.994	-97.191	2
+Pierce		US	Nebraska	42.199	-97.527	2
+Pinofranqueado		ES	Extremadura	40.304	-6.332	2
+Pirtleville		US	Arizona	31.357	-109.564	2
+Pir		RO	Satu Mare County	47.467	22.367	2
+Pishchane		UA	Sumy	50.952	34.070	2
+Piobbico		IT	The Marches	43.588	12.510	2
+Pinon		FR	Hauts-de-France	49.489	3.447	2
+Piedras Blancas		AR	Entre Rios	-31.186	-59.952	2
+Piedimonte San Germano Alta		IT	Lazio	41.504	13.749	2
+Pinnow		DE	Mecklenburg-Vorpommern	53.602	11.546	2
+Picture Butte		CA	Alberta	49.883	-112.785	2
+Pinsdorf		AT	Upper Austria	47.930	13.771	2
+Pinewood Estates		US	Texas	30.164	-94.322	2
+Pineta		IT	Trentino-Alto Adige	46.440	11.347	2
+Piti Village		GU	Piti	13.463	144.693	2
+Pikeville		US	Tennessee	35.606	-85.189	2
+Pieve al Toppo		IT	Tuscany	43.408	11.797	2
+Pirava		MK	Valandovo	41.320	22.530	2
+Pine Mountain		AU	Queensland	-27.550	152.700	2
+Piperton		US	Tennessee	35.045	-89.622	2
+Pine Knot		US	Kentucky	36.651	-84.439	2
+Piedimonte		IT	Campania	41.189	13.899	2
+Piétrain		BE	Wallonia	50.725	4.920	2
+Pittenhart		DE	Bavaria	47.977	12.390	2
+Pisarzowice		PL	Lower Silesia	51.145	15.231	2
+Pietrarii de Sus		RO	Vâlcea County	45.117	24.093	2
+Pine Prairie		US	Louisiana	30.784	-92.425	2
+Pipaix		BE	Wallonia	50.583	3.580	2
+Piandimeleto		IT	The Marches	43.723	12.409	2
+Pinehurst		US	Idaho	47.539	-116.237	2
+Pittsfield		US	New Hampshire	43.306	-71.324	2
+Pistrino		IT	Umbria	43.510	12.152	2
+Piane di Montegiorgio		IT	The Marches	43.116	13.567	2
+Pietrelcina		IT	Campania	41.199	14.844	2
+Pixendorf		AT	Lower Austria	48.288	15.977	2
+Piangaiano		IT	Lombardy	45.789	9.995	2
+Pinto		MX	Querétaro	20.802	-100.412	2
+Piedra Parada		MX	Veracruz	19.347	-96.960	2
+Piornal		ES	Extremadura	40.117	-5.848	2
+Pitseng		BW	Ngwaketsi	-24.689	25.045	2
+Piegolelle-San Bartolomeo		IT	Campania	40.686	14.823	2
+Pilot Rock		US	Oregon	45.483	-118.830	2
+Pinheiro		BR	Rio Grande do Sul	-29.792	-52.741	2
+Pine Valley		US	California	32.821	-116.529	2
+Pirey		FR	Bourgogne-Franche-Comté	47.261	5.965	2
+Piane		IT	The Marches	43.097	13.495	2
+Pine Grove Mills		US	Pennsylvania	40.734	-77.886	2
+Piletas		MX	Veracruz	19.588	-96.979	1
+Pittenweem		GB	Scotland	56.214	-2.728	1
+Piazza		IT	Piedmont	44.386	7.832	1
+Piazza di Pandola		IT	Campania	40.807	14.772	1
+Pilcaniyeu		AR	Rio Negro	-41.123	-70.722	1
+Pianura Vomano		IT	Abruzzo	42.630	13.915	1
+Pilning		GB	England	51.563	-2.643	1
+Pilot Mountain		US	North Carolina	36.387	-80.469	1
+Pietrele		RO	Giurgiu County	44.063	26.120	1
+Pidlyman		UA	Kharkiv	49.337	37.605	1
+Pierrot		LC	Vieux-Fort	13.771	-60.944	1
+Pishchane		UA	Volyn	51.508	25.167	1
+Pierry		FR	Grand Est	49.020	3.941	1
+Pinebluff		US	North Carolina	35.110	-79.472	1
+Pirovac		HR	Šibenik-Knin	43.819	15.673	1
+Piškorevci		HR	County of Osijek-Baranja	45.255	18.404	1
+Pierrefontaine-les-Varans		FR	Bourgogne-Franche-Comté	47.216	6.540	1
+Pittsville		US	Maryland	38.395	-75.413	1
+Pitmedden		GB	Scotland	57.337	-2.180	1
+Picholco		MX	San Luis Potosí	21.388	-98.853	1
+Piershil		NL	South Holland	51.793	4.314	1
+Piedade		ST	São Tomé Island	0.296	6.664	1
+Pianico		IT	Lombardy	45.810	10.043	1
+Pivdenne		UA	Donetsk	48.356	37.926	1
+Pioneer		US	Ohio	41.680	-84.553	1
+Picquigny		FR	Hauts-de-France	49.944	2.144	1
+Pieve di Bono		IT	Trentino-Alto Adige	45.942	10.640	1
+Piégut-Pluviers		FR	New Aquitaine	45.623	0.690	1
+Pietriceaua		RO	Prahova	45.219	25.809	1
+Pieve San Giacomo		IT	Lombardy	45.132	10.188	1
+Piana di Monte Verna		IT	Campania	41.167	14.334	1
+Pinggau		AT	Styria	47.442	16.067	1
+Pierrevillers		FR	Grand Est	49.225	6.103	1
+Pietrafitta		IT	Calabria	39.261	16.339	1
+Pilikwe		BW	Central	-22.799	27.194	1
+Piatra		MD	Orhei	47.363	28.896	1
+Pine Knoll Shores		US	North Carolina	34.697	-76.813	1
+Pierz		US	Minnesota	45.982	-94.105	1
+Pinarolo Po		IT	Lombardy	45.070	9.167	1
+Piteasca		RO	Ilfov	44.493	26.330	1
+Picos Acima		CV	São Salvador do Mundo	15.075	-23.646	1
+Pirongia		NZ	Waikato Region	-38.000	175.200	1
+Pi La Khat		MM	Yangon	16.642	96.378	1
+Pine Mountain		US	Georgia	32.865	-84.854	1
+Pine Plains		US	New York	41.980	-73.656	1
+Pirou		FR	Normandy	49.181	-1.574	1
+Piscila		MX	Colima	19.159	-103.702	1
+Pittsford		US	New York	43.091	-77.515	1
+Pietrosu		RO	Buzău County	45.059	26.758	1
+Piscu Sadovei		RO	Dolj	43.877	23.937	1
+Piavon		IT	Veneto	45.764	12.527	1
+Piane di Morro		IT	The Marches	42.823	13.653	1
+Pilotos		MX	Aguascalientes	22.037	-101.959	1
+Piaxtla		MX	Puebla	18.199	-98.254	1
+Piatra		RO	Constanța County	44.405	28.561	1
+Pinetops		US	North Carolina	35.788	-77.638	1
+Pielenhofen		DE	Bavaria	49.072	11.957	1
+Pierrefitte-Nestalas		FR	Occitanie	42.961	-0.074	1
+Picacho		MX	Guanajuato	20.711	-100.636	1
+Pietrosu		RO	Iași County	47.341	26.608	1
+Pidhorodnye		UA	Ternopil	49.536	25.524	1
+Pithári		GR	Crete	35.517	24.087	1
+Piaggine		IT	Campania	40.345	15.378	1
+Pierre-Châtel		FR	Auvergne-Rhône-Alpes	44.957	5.775	1
+Pissy-Pôville		FR	Normandy	49.530	0.993	1
+Pilchowo		PL	West Pomerania	53.496	14.480	1
+Pierce City		US	Missouri	36.946	-94.000	1
+Pilane		BW	Kgatleng	-24.405	26.085	1
+Pietralunga		IT	Umbria	43.436	12.429	1
+Pirton		GB	England	51.971	-0.334	1
+Pinconning		US	Michigan	43.854	-83.965	1
+Piana Battolla		IT	Liguria	44.193	9.853	1
+Pill		AT	Tyrol	47.324	11.680	1
+Pietracatella		IT	Molise	41.581	14.873	1
+Piney		FR	Grand Est	48.364	4.333	1
+Piedra Pesada		MX	Jalisco	19.550	-104.477	1
+Pienza		IT	Tuscany	43.079	11.677	1
+Pidplesha		UA	Zakarpattia	48.131	23.800	1
+Pievedizio		IT	Lombardy	45.461	10.088	1
+Piane Crati		IT	Calabria	39.235	16.323	1
+Pietre		IT	Campania	40.700	14.620	1
+Piantedo		IT	Lombardy	46.137	9.428	1
+Pinos Genil		ES	Andalusia	37.163	-3.502	1
+Pillichsdorf		AT	Lower Austria	48.350	16.533	1
+Pichl		AT	Salzburg	47.283	12.850	1
+Piedimulera		IT	Piedmont	46.024	8.259	1
+Pīr Kandī		IR	West Azerbaijan	38.715	45.104	1
+Piazza Brembana		IT	Lombardy	45.948	9.673	1
+Piedra Blanca		MX	Oaxaca	16.989	-95.013	1
+Pine Mountain		US	Georgia	33.676	-84.115	1
+Pilníkov		CZ	Hradec Králové Region	50.532	15.820	1
+Piétrebais		BE	Wallonia	50.728	4.765	1
+Piazzolla		IT	Campania	40.890	14.516	1
+Pisignano		IT	Emilia-Romagna	44.238	12.268	1
+Pianfei		IT	Piedmont	44.372	7.711	1
+Pissotte		FR	Pays de la Loire	46.497	-0.808	1
+Piekary		PL	Lesser Poland	50.025	19.796	1
+Piscu Nou		RO	Dolj	43.924	23.179	1
+Picardías		MX	Durango	25.324	-103.486	1
+Pissos		FR	New Aquitaine	44.309	-0.779	1
+Piltown		IE	Leinster	52.353	-7.340	1
+Pizzoni		IT	Calabria	38.623	16.249	1
+Piedras Negras		MX	Guanajuato	20.430	-101.391	1
+Pietrari		RO	Dâmbovița County	45.094	25.293	1
+Pianola		IT	Abruzzo	42.323	13.404	1
+Pian di Mugnone		IT	Tuscany	43.818	11.296	1
+Piquillín		AR	Cordoba	-31.301	-63.758	1
+Pigeon		US	Michigan	43.830	-83.270	1
+Pietroasa		RO	Timiș County	45.833	22.400	1
+Pishcha		UA	Volyn	51.609	23.822	1
+Pigí		GR	Thessaly	39.511	21.701	1
+Pietrișu		RO	Giurgiu County	43.725	25.675	1
+Piano-Molini d'Isola		IT	Piedmont	44.832	8.181	1
+Pine Bluffs		US	Wyoming	41.182	-104.069	1
+Pidhaytsi		UA	Kirovohrad	48.588	32.251	1
+Pimpalkhuta		IN	Maharashtra	20.015	76.500	1
+Pie' Falcade		IT	Veneto	46.357	11.872	1
+Pianu de Jos		RO	Alba County	45.935	23.489	1
+Pınarönü		TR	Şırnak	37.280	42.335	1
+Pınarönü	Pinaroenue	TR	Şırnak	37.280	42.335	1
+Pihlajaniemi		FI	Southwest Finland	60.428	22.245	1
+Pieve Fissiraga		IT	Lombardy	45.263	9.458	1
+Pierre-Buffière		FR	New Aquitaine	45.695	1.359	1
+Pınar		TR	Ağrı	39.546	42.763	1
+Piedras de Lumbre		MX	Guanajuato	20.251	-100.600	1
+Piñar		ES	Andalusia	37.445	-3.439	1
+Pierreville		CA	Quebec	46.070	-72.811	1
+Pimentel		IT	Sardinia	39.487	9.065	1
+Pinto Recodo		PE	San Martín Department	-6.379	-76.604	1
+Piskorowice		PL	Subcarpathia	50.236	22.529	1
+Piedra Labrada		MX	Chiapas	15.682	-92.306	1
+Pinet		FR	Occitanie	43.406	3.510	1
+Piario		IT	Lombardy	45.896	9.927	1
+Pimperne		GB	England	50.884	-2.136	1
+Piobesi d'Alba		IT	Piedmont	44.734	7.979	1
+Piedras Coloradas		UY	Paysandú Department	-32.372	-57.609	1
+Pioneer		US	California	38.432	-120.572	1
+Pilastro		IT	Emilia-Romagna	44.683	10.289	1
+Pieranica		IT	Lombardy	45.426	9.610	1
+Pianoconte		IT	Sicily	38.474	14.929	1
+Pīr Sohrāb		IR	Sistan and Baluchestan	25.734	60.877	1
+Pietrosella		FR	Corsica	41.836	8.846	1
+Pınarlar		TR	Denizli	37.508	29.081	1
+Pissoúri		CY	Limassol	34.669	32.701	1
+Pidhirtsi		UA	Lviv	49.946	24.980	1
+Pine Island		US	Texas	30.058	-96.037	1
+Pingjiang		CN	Guizhou	25.811	108.662	1
+Pingjiang		CN	Guizhou	25.971	108.395	1
+Pickens		US	Mississippi	32.884	-89.971	1
+Pino Suárez		MX	Hidalgo	20.247	-99.421	1
+Písečná		CZ	Moravian-Silesian Region	49.575	18.787	1
+Piazza al Serchio-San Michele		IT	Tuscany	44.185	10.297	1
+Piha		NZ	Auckland	-36.950	174.467	1
+Pietipssi		CI	Vallée du Bandama District	7.639	-5.148	1
+Písečná		CZ	Olomouc Region	50.273	17.254	1
+Pietreni		RO	Constanța County	44.096	28.068	1
+Pitaru		RO	Dâmbovița County	44.591	25.584	1
+Pidhirne		UA	Zakarpattia	48.398	23.029	1
+Pietradefusi		IT	Campania	41.043	14.884	1
+Pixoy		MX	Yucatán	20.716	-88.263	1
+Pinheiro Grande		PT	Santarém	39.392	-8.434	1
+Pionsat		FR	Auvergne-Rhône-Alpes	46.110	2.693	1
+Pisignano		IT	Apulia	40.305	18.272	1
+Pirlibey		TR	Aydın	37.864	28.433	1
+Pintillo		MX	Querétaro	20.797	-100.417	1
+Pianello del Lario		IT	Lombardy	46.103	9.277	1
+Pishchane		UA	Poltava	49.741	34.153	1
+Piateda Centro		IT	Lombardy	46.160	9.935	1
+Pierceton		US	Indiana	41.200	-85.706	1
+Piñícuaro		MX	Guanajuato	20.047	-101.241	1
+Pidlisne		UA	Kirovohrad	48.784	32.252	1
+Piyi		UA	Kyiv Oblast	49.875	31.126	1
+Pierzchnica		PL	Świętokrzyskie	50.698	20.755	1
+Pietracuta		IT	Emilia-Romagna	43.954	12.371	1
+Pietramurata		IT	Trentino-Alto Adige	46.020	10.943	1
+Pianello		IT	The Marches	43.626	13.131	1
+Pierrefort		FR	Auvergne-Rhône-Alpes	44.922	2.838	1
+Pierrepont		FR	Grand Est	49.416	5.709	1
+Piscoiu		RO	Gorj County	44.852	23.754	1
+Pieve Torina		IT	The Marches	43.043	13.048	1
+Pie Creek		AU	Queensland	-26.230	152.608	1
+Pitelli		IT	Liguria	44.095	9.885	1
+Piedra Gorda		MX	Zacatecas	22.509	-102.332	1
+Piacenza d'Adige		IT	Veneto	45.127	11.543	1
+Pioche		US	Nevada	37.930	-114.452	1
+Pi Naung Sut		MM	Sagaing Region	27.109	96.409	1
+Piedras Amarillas		HN	Atlántida Department	15.683	-86.567	1
+Pińczyce		PL	Silesia	50.537	19.228	1
+Pirtó		HU	Bács-Kiskun	46.514	19.432	1
+Pielnia		PL	Subcarpathia	49.538	22.053	1
+Piedras Anchas (Primera del Monte)		MX	México	18.980	-99.782	1
+Piney View		US	West Virginia	37.836	-81.135	1
+Pieusse		FR	Occitanie	43.080	2.232	1
+Pine Brook Hill		US	Colorado	40.050	-105.315	1
+Piragineti		IT	Calabria	39.610	16.574	1
+Piberbach		AT	Upper Austria	48.115	14.226	1
+Pidlisne		UA	Mykolaiv	47.469	31.739	1
+Piedra Imán		MX	Guerrero	17.077	-99.783	1
+Pioz		ES	Castille-La Mancha	40.462	-3.172	1
+Pilcaya (San Juan Pilcaya)		MX	Puebla	18.237	-98.707	1
+Piscuri		RO	Gorj County	44.776	23.393	1
+Piedra Grande		MX	Oaxaca	16.565	-97.536	1
+Pietrapertosa		IT	Basilicate	40.517	16.062	1
+Pisky		UA	Mykolaiv	47.348	32.254	1
+Pioneer Junction		US	Montana	48.336	-115.519	1
+Pinesdale		US	Montana	46.329	-114.217	1
+Pitgam		FR	Hauts-de-France	50.927	2.330	1
+Pian di Venola		IT	Emilia-Romagna	44.333	11.188	1
+Pigí		GR	Crete	35.360	24.572	1
+Picleu		RO	Bihor County	47.145	22.261	1
+Pinopolis		US	South Carolina	33.227	-80.038	1
+Piani Poggio Fidoni		IT	Lazio	42.393	12.795	1
+Pievepelago		IT	Emilia-Romagna	44.205	10.617	1
+Pișteștii din Deal		RO	Gorj County	45.032	23.399	1
+Pīshkenār		IR	Gilan Province	37.139	49.713	1
+Pitín		CZ	Zlín	49.038	17.851	1
+Pine River		US	Minnesota	46.718	-94.404	1
+Pioraco		IT	The Marches	43.181	12.977	1
+Pidhirne		UA	Zaporizhzhia	47.441	35.354	1
+Piedmont		US	West Virginia	37.451	-81.264	1
+Pineda		MX	Guerrero	18.289	-100.856	1
+Pittsburg		US	New Hampshire	45.051	-71.391	1
+Pihem		FR	Hauts-de-France	50.683	2.214	1
+Pine Hill		US	Alabama	31.980	-87.588	1
+Piringen		BE	Flanders	50.787	5.418	1
+Piano di Valeriano-Bottagna		IT	Liguria	44.152	9.874	1
+Pieve d'Olmi		IT	Lombardy	45.090	10.124	1
+Pielgrzymka		PL	Lower Silesia	51.116	15.814	1
+Pinticu		RO	Bistrița-Năsăud County	46.940	24.542	1
+Pitulicea		RO	Buzău County	44.892	26.662	1
+Piverone		IT	Piedmont	45.446	8.007	1
+Pinon		US	Arizona	36.101	-110.226	1
+Pilsrundāle		LV	Bauska Municipality	56.425	23.987	1
+Pierantonio		IT	Umbria	43.264	12.389	1
+Pieve di Coriano		IT	Lombardy	45.034	11.108	1
+Pinnacle		US	North Carolina	36.329	-80.433	1
+Piesau		DE	Thuringia	50.517	11.217	1
+Pierrefitte-sur-Sauldre		FR	Centre-Val de Loire	47.512	2.150	1
+Pink Lake		AU	Western Australia	-33.852	121.859	1
+Piedra Hincada		MX	Hidalgo	21.273	-98.557	1
+Pizzoletta		IT	Veneto	45.328	10.833	1
+Pie de la Cuesta		MX	Veracruz	20.609	-98.362	1
+Pigeon Creek		US	Ohio	41.111	-81.673	1
+Pieve di Teco		IT	Liguria	44.047	7.916	1
+Pierce		US	Colorado	40.636	-104.755	1
+Piedra del Sol		MX	Oaxaca	15.872	-96.630	1
+Pichling bei Stainz		AT	Styria	46.905	15.279	1
+Piccione		IT	Umbria	43.181	12.510	1
+Pianottoli-Caldarello		FR	Corsica	41.494	9.056	1
+Piney Point		US	Maryland	38.142	-76.507	1
+Pieniążkowice		PL	Lesser Poland	49.498	19.880	1
+Pilão Cão		CV	São Miguel	15.197	-23.632	1
+Pine Lakes		US	Florida	28.941	-81.430	1
+Pikuzy		UA	Donetsk	47.177	37.818	1
+Pimlico Good Neighbors		US	Maryland	39.353	-76.675	1
+Pincara		IT	Veneto	45.001	11.621	1
+Piscu		RO	Ilfov	44.734	26.072	1
+Pittsville		US	Wisconsin	44.439	-90.125	1
+Pieve Albignola		IT	Lombardy	45.113	8.960	1
+Pierric		FR	Pays de la Loire	47.687	-1.736	1
+Piscinas		IT	Sardinia	39.074	8.666	1
+Piedmont		US	West Virginia	39.480	-79.048	1
+Piubega		IT	Lombardy	45.227	10.532	1
+Piedra Larga		MX	Guanajuato	20.260	-100.334	1
+Piringsdorf		AT	Burgenland	47.448	16.415	1
+Piedmont		US	South Dakota	44.232	-103.389	1
+Pierreclos		FR	Bourgogne-Franche-Comté	46.335	4.686	1
+Piblange		FR	Grand Est	49.252	6.416	1
+Pidkormillia		UA	Volyn	51.804	25.515	1
+Piltene		LV	Ventspils Municipality	57.224	21.674	1
+Pīrūz		IR	Hamadan Province	34.135	49.046	1
+Pietriș		RO	Iași County	46.885	27.920	1
+Piana Crixia		IT	Liguria	44.485	8.308	1
+Pianlungo		IT	Umbria	42.782	12.036	1
+Pilar de Zaragoza		MX	Durango	23.924	-104.605	1
+Pine Valley		US	New York	42.225	-76.846	1
+Pineland		US	Texas	31.248	-93.974	1
+Pietrastornina		IT	Campania	40.995	14.718	1
+Piégros-la-Clastre		FR	Auvergne-Rhône-Alpes	44.681	5.099	1
+Pianello		IT	Umbria	43.142	12.539	1
+Pinterville		FR	Normandy	49.192	1.175	1
+Pisarowce		PL	Subcarpathia	49.559	22.096	1
+Pittolo		IT	Emilia-Romagna	45.014	9.664	1
+Pianacce		IT	Abruzzo	42.556	14.088	1
+Pidpolozzia		UA	Zakarpattia	48.745	23.020	1
+Piedras Negras		MX	Puebla	20.441	-97.762	1
+Pingelly		AU	Western Australia	-32.533	117.082	1
+Piquín		ES	Galicia	43.156	-7.203	1
+Picher		DE	Mecklenburg-Vorpommern	53.348	11.347	1
+Pidhaytsi		UA	Rivne Oblast	50.493	25.697	1
+Pinillo		MX	Veracruz	19.294	-96.938	1
+Pizzolungo		IT	Sicily	38.061	12.565	1
+Piper City		US	Illinois	40.757	-88.191	1
+Piedra de Agua		MX	Veracruz	19.604	-96.963	1
+Pietrafitta		IT	Umbria	42.991	12.213	1
+Pineville		US	Missouri	36.595	-94.384	1
+Pietra Marazzi		IT	Piedmont	44.943	8.669	1
+Pinal Grande		MX	Michoacán	19.101	-101.575	1
+Piškorovec		HR	Međimurje	46.419	16.576	1
+Pichini		IT	Lazio	42.002	12.683	1
+Pietrapiana		IT	Tuscany	43.696	11.530	1
+Piano di Frassineta		IT	The Marches	43.451	12.847	1
+Pie de la Cuesta		MX	Guerrero	17.474	-100.370	1
+Pistrialovo		UA	Zakarpattia	48.367	22.802	1
+Pisoniano		IT	Lazio	41.908	12.958	1
+Piano D'Agazio		IT	Calabria	38.915	16.755	1
+Pigés		GR	East Macedonia and Thrace	40.906	24.672	1
+Pilcuyo		PE	Puno	-16.110	-69.554	1
+Pilzone		IT	Lombardy	45.674	10.081	1
+Pionnat		FR	New Aquitaine	46.171	2.025	1
+Piovera		IT	Piedmont	44.958	8.736	1
+Piedra Blanca		MX	Oaxaca	16.261	-97.997	1
+Pijava Gorica		SI	Municipality of Škofljica	45.951	14.572	1
+Pidtsyria		UA	Volyn	51.594	24.956	1
+Pinar de la Venta		MX	Jalisco	20.719	-103.524	1
+Pine Lake		US	Georgia	33.794	-84.206	1
+Pinsac		FR	Occitanie	44.856	1.514	1
+Pilot Grove		US	Missouri	38.875	-92.912	1
+Piedra del Tambor		MX	Oaxaca	16.659	-97.522	1
+Piegaro		IT	Umbria	42.966	12.084	1
+Pigna		IT	Liguria	43.932	7.661	1
+Piedras Blancas (Piedras Blancas Centro)		MX	México	19.526	-99.935	1
+Pivín		CZ	Olomouc Region	49.385	17.185	1
+Piermont		US	New Hampshire	43.970	-72.081	1
+Pilszcz		PL	Opole Voivodeship	49.999	17.918	1
+Pioppe di Salvaro		IT	Emilia-Romagna	44.310	11.162	1
+Pisciotta		IT	Campania	40.109	15.235	1
+Pınarcık		TR	Antalya	37.003	31.036	1
+Piano Pantaleo		IT	Sicily	38.043	13.435	1
+Piazzano-Piana la Fara		IT	Abruzzo	42.128	14.411	1
+Pittsford		US	Vermont	43.707	-73.028	1
+Pisky		UA	Mykolaiv	47.136	31.852	1
+Pin-Balma		FR	Occitanie	43.628	1.534	1
+Pidvalne		UA	Chernivtsi	48.133	26.150	1
+Pisany		FR	New Aquitaine	45.702	-0.782	1
+Pilastri		IT	Emilia-Romagna	44.947	11.288	1
+Pitulușa		RO	Vrancea	45.768	27.014	1
+Piscop		FR	Île-de-France	49.012	2.345	1
+Pizay		FR	Auvergne-Rhône-Alpes	45.887	5.090	1
+Pigny		FR	Centre-Val de Loire	47.176	2.440	1
+Piane		IT	The Marches	43.581	13.341	1
+Pietole		IT	Lombardy	45.114	10.818	1
+Pietreni		RO	Vâlcea County	45.187	24.065	1
+Pieve Saliceto		IT	Emilia-Romagna	44.897	10.602	1
+Pinnaroo		AU	South Australia	-35.262	140.912	1
+Pielgrzymka		PL	Subcarpathia	49.616	21.440	1
+Pierwoszyno		PL	Pomerania	54.597	18.500	1
+Pie de la Cuesta		MX	Oaxaca	16.621	-98.126	1
+Piedra Grande		MX	México	19.351	-99.388	1
+Pīsheh Var		IR	Gilan Province	37.323	49.689	1
+Pilot Knob		US	Missouri	37.621	-90.640	1
+Pisgah		US	Alabama	34.681	-85.848	1
+Pian Rosso-Costa		IT	Liguria	43.992	8.120	1
+Pinoltepec		MX	Veracruz	19.440	-96.754	1
+Piazze		IT	Tuscany	42.908	11.917	1
+Pico		IT	Lazio	41.450	13.559	1
+Pilalchén		MX	Chiapas	16.841	-92.685	1
+Pirky		UA	Poltava	50.266	34.423	1
+Písařov		CZ	Olomouc Region	50.005	16.802	1
+Pınaryayla		TR	Adıyaman Province	37.897	38.459	1
+Pisano		IT	Piedmont	45.796	8.515	1
+Pilcaniyeu Viejo		AR	Rio Negro	-41.022	-70.615	1
+Pisgah		US	Alabama	31.997	-86.118	1
+Pichl bei Wels		AT	Upper Austria	48.185	13.899	1
+Piedra Grande		MX	Veracruz	20.780	-98.043	1
+Pilchiatipa		MX	Hidalgo	21.034	-98.470	1
+Pilchowice		PL	Lower Silesia	50.979	15.638	1
+Pikeville		US	North Carolina	35.497	-77.982	1
+Pınaryazı		TR	Denizli	37.398	29.363	1
+Pieveottoville		IT	Emilia-Romagna	45.013	10.155	1
+Pittulongu		IT	Sardinia	40.948	9.570	1
+Pimaco Two		US	Arizona	31.951	-110.453	1
+Piane d'Archi-Quadroni		IT	Abruzzo	42.103	14.370	1
+Pilot Mound		CA	Manitoba	49.201	-98.895	1
+Pinchote		CO	Santander Department	6.532	-73.173	1
+Pictou Landing		CA	Nova Scotia	45.672	-62.678	1
+Pilpichaca		PE	Huancavelica	-13.330	-74.977	1
+Pivola		SI	Municipality of Hoče–Slivnica	46.502	15.621	1
+Pitsford		GB	England	52.303	-0.898	1
+Pianello		IT	The Marches	43.490	13.157	1
+Pimprez		FR	Hauts-de-France	49.515	2.952	1
+Pírgos		GR	Peloponnese	37.074	21.693	1
+Pital Nuevo		MX	Campeche	18.599	-91.032	1
+Pitsídia		GR	Crete	35.016	24.781	1
+Pilastrello		IT	Emilia-Romagna	44.732	10.374	1
+Picture Rocks		US	Pennsylvania	41.280	-76.713	1
+Pidrichchia		UA	Volyn	51.584	24.798	1
+Picón		ES	Castille-La Mancha	39.051	-4.061	1
+Pintura		IT	The Marches	43.305	13.581	1
+Pisculești		RO	Prahova	44.829	26.017	1
+Pičín		CZ	Central Bohemia	49.745	14.058	1
+Piani		IT	Campania	40.819	15.229	1
+Piedra Blanca		MX	Guerrero	16.908	-99.501	1
+Piedra Candela		PA	Chiriquí Province	8.876	-82.778	1
+Pinhão		PT	Vila Real	41.191	-7.545	1
+Pittermann		AT	Styria	47.417	15.783	1
+Piedra Blanca		PE	Tacna	-17.971	-70.181	1
+Pilton		GB	England	51.165	-2.587	1
+Pidhirne		UA	Odesa	46.261	30.021	1
+Pietroasa		RO	Vrancea	45.865	27.041	1
+Pippa Passes		US	Kentucky	37.335	-82.874	1
+Pino Suárez		MX	Aguascalientes	22.166	-102.103	1
+Piseux		FR	Normandy	48.773	0.974	1
+Pisky		UA	Poltava	50.017	33.088	1
+Picones		MX	Zacatecas	22.754	-102.634	1
+Pitillas		ES	Navarre	42.422	-1.620	1
+Picciano		IT	Abruzzo	42.475	13.990	1
+Pinckard		US	Alabama	31.312	-85.553	1
+Pine Falls		CA	Manitoba	50.566	-96.218	1
+Piedra Virgen		MX	Oaxaca	15.948	-96.663	1
+Pineville		US	West Virginia	37.583	-81.537	1
+Pirogovo		RU	Moscow Oblast	55.983	37.733	1
+Pixoyal		MX	Campeche	18.934	-90.599	1
+Picoy		PE	Junin	-11.326	-75.689	1
+Pignataro Interamna		IT	Lazio	41.439	13.786	1
+Pingelshagen		DE	Mecklenburg-Vorpommern	53.683	11.335	1
+Pietroiu		RO	Brăila County	45.321	27.882	1
+Pine Forest		US	Texas	33.113	-95.385	1
+Pisana		IT	Veneto	45.171	11.754	1
+Pierre-la-Treiche		FR	Grand Est	48.643	5.934	1
+Pirinçli		TR	Şırnak	37.522	43.036	1
+Pilot Station		US	Alaska	61.939	-162.875	1
+Pilcante		IT	Trentino-Alto Adige	45.771	11.001	1
+Pingjum		NL	Friesland	53.115	5.440	1
+Piosina		IT	Umbria	43.489	12.200	1
+Pinihuan		MX	San Luis Potosí	21.712	-99.569	1
+Pirching am Traubenberg		AT	Styria	46.950	15.600	1
+Pitalillo		MX	Veracruz	18.084	-94.918	1
+Pichiupata		PE	Apurímac Department	-13.677	-73.076	1
+Pınardere		TR	Aydın	37.865	27.917	1
+Pichling bei Mooskirchen		AT	Styria	47.009	15.265	1
+Picioru Lupului		RO	Iași County	47.038	27.578	1
+Pichl		AT	Styria	47.388	13.611	1
+Pischchanyy Brid		UA	Mykolaiv	47.213	31.408	1
+Pianetti		IT	Calabria	39.430	16.193	1
+Piray Kilómetro 18		AR	Misiones	-26.519	-54.595	1
+Pistorf		AT	Styria	46.767	15.367	1
+Piagge		IT	The Marches	43.734	12.969	1
+Pierreville		FR	Normandy	49.474	-1.780	1
+Piano d'Accio		IT	Abruzzo	42.684	13.758	1
+Pilateno		MX	San Luis Potosí	21.332	-98.969	1
+Piedra Labrada		MX	Veracruz	21.192	-97.793	1
+Pian di San Bartolo-Trespiano		IT	Tuscany	43.834	11.289	1
+Pinjarra Hills		AU	Queensland	-27.538	152.907	1
+Pico del Monte		MX	Guerrero	16.610	-99.121	1
+Pilcuatla		MX	Hidalgo	20.951	-98.550	1
+Pillpinto		PE	Cuzco Department	-13.953	-71.762	1
+Pinoasa		RO	Gorj County	44.908	23.098	1
+Pians		AT	Tyrol	47.135	10.512	1
+Piatra		RO	Arges	45.277	25.154	1
+Pin		FR	Bourgogne-Franche-Comté	47.322	5.864	1
+Pishchanivka		UA	Kherson	46.649	32.843	1
+Pickensville		US	Alabama	33.227	-88.266	1
+Pidborochchia		UA	Volyn	51.763	24.937	1
+Piffonds		FR	Bourgogne-Franche-Comté	48.055	3.149	1
+Pischeldorf		AT	Carinthia	46.683	14.450	1
+Písková Lhota		CZ	Central Bohemia	50.367	14.872	1
+Pinchollo		PE	Arequipa	-15.615	-71.839	1
+Piperskärr		SE	Kalmar	57.783	16.633	1
+Piperskärr	Piperskaerr	SE	Kalmar	57.783	16.633	1
+Pila		CZ	Carlsbad Region	50.180	12.926	1
+Pickering Brook		AU	Western Australia	-32.048	116.198	1
+Piedras Grandes		MX	Veracruz	19.701	-96.916	1
+Pitkin		US	Louisiana	30.936	-92.936	1
+Pizzale		IT	Lombardy	45.039	9.050	1
+Piedra Parada		MX	México	18.779	-99.735	1
+Piła Kościelecka		PL	Lesser Poland	50.132	19.463	1
+Pilgersdorf		AT	Burgenland	47.441	16.349	1
+Pianella		IT	Tuscany	43.354	11.416	1
+Piagge		IT	The Marches	42.838	13.576	1
+Pierron		US	Illinois	38.780	-89.598	1
+Pietrișu		RO	Olt	44.485	24.347	1
+Pittman Center		US	Tennessee	35.759	-83.396	1
+Pianezze		IT	Veneto	45.741	11.627	1
+Pierowall		GB	Scotland	59.319	-2.991	1
+Písečné		CZ	South Bohemian Region	48.965	15.462	1
+Pizzolano		IT	Campania	40.783	14.782	1
+Pierzchów		PL	Lesser Poland	49.935	20.281	1
+Pittsburg		US	Illinois	37.777	-88.850	1
+Pinha de Engenho		CV	Santa Catarina	15.079	-23.664	1
+Piperiés		GR	Central Macedonia	40.970	22.017	1
+Pilpuerta		MX	Veracruz	20.781	-98.119	1
+Pișcari		RO	Satu Mare County	47.654	22.732	1
+Piercetown		IE	Leinster	52.284	-6.490	1
+Pischelsdorf		AT	Lower Austria	48.000	16.567	1
+Pievebovigliana		IT	The Marches	43.063	13.084	1
+Piedra Ancha		MX	Guerrero	16.587	-98.361	1
+Pilgerhof		CH	Zurich	47.266	8.867	1
+Piatra		RO	Bistrița-Năsăud County	47.249	24.266	1
+Pinhão		CV	Ribeira Grande	17.165	-25.057	1
+Piippola		FI	North Ostrobothnia	64.167	25.967	1
+Piussogno		IT	Lombardy	46.152	9.507	1
+Pınarönü		TR	Zonguldak Province	41.191	31.957	1
+Pınarönü	Pinaroenue	TR	Zonguldak Province	41.191	31.957	1
+Pierrefitte-sur-Loire		FR	Auvergne-Rhône-Alpes	46.506	3.816	1
+Pieszcz		PL	West Pomerania	54.459	16.778	1
+Piskoshyne		UA	Zaporizhzhia	47.138	34.786	1
+Pitoi		RO	Arges	44.883	25.083	1
+Pías		PE	La Libertad	-7.872	-77.547	1
+Pittsfield		US	Vermont	43.772	-72.813	1
+Pietrabbondante		IT	Molise	41.745	14.385	1
+Pink Hill		US	North Carolina	35.055	-77.746	1
+Pintic		RO	Cluj County	47.078	23.795	1
+Pianezzo		CH	Ticino	46.170	9.025	1
+Pico Leao		CV	Ribeira Grande de Santiago	15.044	-23.652	1
+Pieve Tesino		IT	Trentino-Alto Adige	46.068	11.611	1
+Pinewood		US	South Carolina	33.740	-80.463	1
+Pianezze del Lago		IT	Veneto	45.492	11.472	1
+Piura La Vieja		PE	Piura	-5.152	-80.074	1
+Piatra		RO	Dâmbovița County	45.167	25.396	1
+Piddubne		UA	Donetsk	48.011	36.694	1
+Pidhaytsi		UA	Ternopil	49.975	25.873	1
+Pieve Vecchia		IT	Lombardy	45.566	10.547	1
+Pinalito de la Cruz		MX	Querétaro	21.320	-99.174	1
+Piano del Voglio		IT	Emilia-Romagna	44.168	11.215	1
+Pirow		DE	Brandenburg	53.219	11.899	1
+Pine Grove		US	West Virginia	39.566	-80.679	1
+Pierrerue		FR	Provence-Alpes-Côte d'Azur	43.956	5.833	1
+Pine Haven		US	Wyoming	44.358	-104.811	1
+Pisticci Scalo		IT	Basilicate	40.421	16.549	1
+Pieve di Zignago		IT	Liguria	44.278	9.746	1
+Piano		IT	Lombardy	45.964	8.753	1
+Pitocco		IT	Lazio	41.775	13.317	1
+Piedra Labrada		MX	Veracruz	18.401	-94.773	1
+Pietrzykowice		PL	Lower Silesia	51.055	16.880	1
+Piana Calzata		IT	Sicily	38.004	13.902	1
+Pidhora		UA	Poltava	49.135	34.165	1
+Piedras Gordas		PA	Coclé	8.639	-80.511	1
+Pira		PE	Ancash	-9.582	-77.708	1
+Pitton		GB	England	51.082	-1.699	1
+Pikuzy		UA	Donetsk	47.175	37.812	1
+Pine Forest		US	Texas	30.181	-94.034	1
+Pineview		US	Georgia	32.110	-83.501	1
+Piscu Radului		RO	Vrancea	45.962	26.807	1
+Pisieu		FR	Auvergne-Rhône-Alpes	45.387	5.061	1
+Piopio		NZ	Waikato Region	-38.467	175.017	1
+Piedra Parada		MX	Chiapas	16.828	-93.437	1
+Pillig		DE	Rheinland-Pfalz	50.239	7.312	1
+Pirca		PE	Lima region	-11.234	-76.656	0
+Pilluana		PE	San Martín Department	-6.777	-76.291	0
+Piozzo		IT	Piedmont	44.514	7.893	0
+Pión		PE	Cajamarca Department	-6.162	-78.483	0
+Piazzatorre		IT	Lombardy	45.993	9.689	0
+Pisarovina		HR	Zagreb County	45.586	15.859	0
+Pinzano al Tagliamento		IT	Friuli Venezia Giulia	46.182	12.944	0
+Piovà Massaia		IT	Piedmont	45.055	8.050	0
+Pizzoferrato		IT	Abruzzo	41.922	14.236	0
+Pilchaca		PE	Huancavelica	-12.401	-75.084	0
+Piatto		IT	Piedmont	45.590	8.135	0
+Piano		IT	Liguria	44.317	8.166	0
+Pietrabruna		IT	Liguria	43.889	7.903	0
+Pieve di Ledro		IT	Trentino-Alto Adige	45.888	10.731	0
+Pinarejo		ES	Castille-La Mancha	39.616	-2.426	0
+Piña de Esgueva		ES	Castille and León	41.728	-4.428	0
+Pieve		IT	Lombardy	45.773	10.759	0
+Pieve d'Alpago		IT	Veneto	46.167	12.353	0
+Piccarello		IT	Liguria	44.484	8.966	0
+Pieria-Prato Carnico		IT	Friuli Venezia Giulia	46.520	12.803	0
+Pietraroja		IT	Campania	41.348	14.550	0
+Pinilla de Toro		ES	Castille and León	41.628	-5.364	0
+Piraino		IT	Sicily	38.161	14.861	0
+Pignone		IT	Liguria	44.178	9.723	0
+Pietrapaola		IT	Calabria	39.487	16.816	0
+Pierrerue		FR	Occitanie	43.428	2.977	0
+Pisba		CO	Boyacá	5.724	-72.486	0
+Picinisco		IT	Lazio	41.646	13.868	0
+Pićan		HR	Istria	45.206	14.043	0
+Pizzone		IT	Molise	41.673	14.037	0
+Piea		IT	Piedmont	45.027	8.071	0
+Piazza		IT	Trentino-Alto Adige	45.877	11.158	0
+Pietra de' Giorgi		IT	Lombardy	45.021	9.230	0
+Piozzano		IT	Emilia-Romagna	44.925	9.496	0
+Piña de Campos		ES	Castille and León	42.213	-4.437	0
+Pierbach		AT	Upper Austria	48.348	14.756	0
+Pietranico		IT	Abruzzo	42.276	13.911	0
+Pichigua		PE	Cuzco Department	-14.681	-71.417	0
+Pigra		IT	Lombardy	45.957	9.126	0
+Pino del Río		ES	Castille and León	42.645	-4.808	0
+Pino sulla Sponda del Lago Maggiore		IT	Lombardy	46.101	8.739	0
+Pitiegua		ES	Castille and León	41.062	-5.466	0
+Piteglio		IT	Tuscany	44.028	10.766	0
+Piazza		IT	Veneto	45.216	11.142	0
+Pino d'Asti		IT	Piedmont	45.057	7.986	0
+Pittsboro		US	Mississippi	33.940	-89.338	0
+Pinet		ES	Valencia	38.982	-0.339	0
+Piñel de Abajo		ES	Castille and León	41.675	-4.147	0
+Pitaloza Arriba		PA	Herrera Province	7.642	-80.669	0
+Pinedas		ES	Castille and León	40.445	-5.960	0
+Pietracupa		IT	Molise	41.683	14.519	0
+Pinarejos		ES	Castille and León	41.260	-4.294	0
+Piedratajada		ES	Aragon	42.121	-0.804	0
+Pietracamela		IT	Abruzzo	42.523	13.554	0
+Pinilla del Valle		ES	Madrid	40.924	-3.817	0
+Pinarnegrillo		ES	Castille and León	41.191	-4.210	0
+Piedras Albas		ES	Extremadura	39.784	-6.926	0
+Piberegg		AT	Styria	47.094	15.117	0
+Pietraferrazzana		IT	Abruzzo	41.969	14.375	0
+Pitschgau		AT	Styria	46.703	15.285	0
+Pina de Montalgrao		ES	Valencia	40.017	-0.650	0
+Pineda de Gigüela		ES	Castille-La Mancha	40.085	-2.544	0
+Piñel de Arriba		ES	Castille and León	41.699	-4.128	0
+Piedrahita de Castro		ES	Castille and León	41.681	-5.729	0
+Pinilla de los Barruecos		ES	Castille and León	41.918	-3.304	0
+Pichirhua		PE	Apurímac Department	-13.861	-73.074	0
+Pineda de la Sierra		ES	Castille and León	42.216	-3.297	0
+Piedicavallo		IT	Piedmont	45.690	7.955	0
+Pitzenberg		AT	Upper Austria	48.074	13.725	0
+Pitarque		ES	Aragon	40.648	-0.593	0
+Pittenbach		DE	Rheinland-Pfalz	50.183	6.350	0
+Piracés		ES	Aragon	42.004	-0.318	0
+Piazzolo		IT	Lombardy	45.980	9.671	0
+Piedras Gordas		PA	Veraguas Province	8.526	-80.910	0
+Piode		IT	Piedmont	45.771	8.053	0
+Pie' del Sasso		IT	The Marches	42.994	12.999	0
+Pietraporzio		IT	Piedmont	44.344	7.034	0
+Piqueras del Castillo		ES	Castille-La Mancha	39.717	-2.067	0
+Pinilla de Jadraque		ES	Castille-La Mancha	41.020	-2.943	0
+Pizarral		ES	Castille and León	40.614	-5.652	0
+Pianazzo		IT	Lombardy	46.428	9.344	0
+Piqueras		ES	Castille-La Mancha	40.664	-1.722	0
+Piedramillera		ES	Navarre	42.632	-2.204	0
+Pila		IT	Piedmont	45.770	8.081	0
+Pinilla de los Moros		ES	Castille and León	42.068	-3.327	0
+Pintesfeld		DE	Rheinland-Pfalz	50.117	6.367	0
+Piérnigas		ES	Castille and León	42.590	-3.413	0
+Pie' del Colle		IT	The Marches	43.030	13.175	0
+Pinilla de Molina		ES	Castille-La Mancha	40.680	-1.880	0
+Pinilla del Campo		ES	Castille and León	41.717	-2.083	0
+Pinillos		ES	La Rioja	42.200	-2.597	0
+Piadyky		UA	Ivano-Frankivsk	48.562	25.067	0
+Piaklain		ID	East Nusa Tenggara	-10.212	123.384	0
+Piamonte		CO	Cauca Department	1.120	-76.321	0
+Piancheng		CN	Ningxia	35.966	105.969	0
+Pianling		CN	Liaoning	40.478	123.159	0
+Piaocao		CN	Chongqing	30.791	108.953	0
+Piaojia		CN	Liaoning	40.191	120.190	0
+Piartal		EC	Carchi	0.566	-77.772	0
+Picar		AL	Gjirokastër County	40.167	20.048	0
+Picheng		CN	Jiangsu	32.119	119.704	0
+Pichihua		PE	Apurímac Department	-14.148	-73.174	0
+Pichos		PE	Huancavelica	-12.236	-74.939	0
+Pickworth		GB	England	52.713	-0.533	0
+Picoazá		EC	Manabí	-1.036	-80.493	0
+Picungbera		ID	Banten	-6.354	105.844	0
+Pidayeuheun		ID	West Java	-7.195	107.960	0
+Pidberiztsi		UA	Lviv	49.807	24.215	0
+Pidhaichyky		UA	Ivano-Frankivsk	48.564	25.175	0
+Pidie		ID	Aceh	5.363	95.940	0
+Pidloztsi		UA	Rivne Oblast	50.581	25.363	0
+Piduhe		CN	Hunan	29.237	109.316	0
+Piedra Roja		PA	Ngöbe-Buglé Comarca	8.570	-81.747	0
+Piedras		EC	El Oro	-3.637	-79.915	0
+Piga		ID	East Nusa Tenggara	-8.714	121.047	0
+Piis		FM	Chuuk	6.834	152.701	0
+Pilang		ID	Central Java	-7.201	111.393	0
+Pilang		ID	East Java	-6.988	112.342	0
+Pilar		PH	Central Visayas	10.806	124.566	0
+Pilar		PH	Cordillera	17.416	120.595	0
+Pilaya		BO	Chuquisaca Department	-20.950	-64.750	0
+Pili		ID	East Nusa Tenggara	-9.777	124.506	0
+Pili		PH	Bicol Region	13.550	123.278	0
+Pillaton		GB	England	50.450	-4.300	0
+Pillcopata		PE	Cuzco Department	-13.067	-71.167	0
+Piloña		ES	Asturias	43.350	-5.367	0
+Pilón		PA	Veraguas Province	7.957	-81.072	0
+Pimenteiras do Oeste		BR	Rondônia	-13.481	-61.047	0
+Pimian		CN	Guangdong	22.344	111.847	0
+Pimocha		EC	Los Ríos	-1.833	-79.608	0
+Pimpi		ID	North Sulawesi	0.882	123.550	0
+Pimpingos		PE	Cajamarca Department	-6.062	-78.758	0
+Pinara		ID	West Java	-7.087	108.514	0
+Pineleng		ID	North Sulawesi	1.424	124.839	0
+Pingan		CN	Shanghai	30.900	121.726	0
+Pingba		CN	Hubei	31.315	113.317	0
+Pingba		CN	Hunan	28.409	109.941	0
+Pingchao		CN	Jiangsu	32.101	120.741	0
+Pingdi		CN	Guangdong	22.771	114.302	0
+Pingding		CN	Guangdong	22.014	110.401	0
+Pingdingbu		CN	Hebei	41.665	115.698	0
+Pingdingshan		CN	Liaoning	41.413	124.762	0
+Pingdingxiang		CN	Jiangxi	28.293	116.881	0
+Pingdong		CN	Guangdong	23.099	115.488	0
+Pingdong		CN	Jiangsu	32.123	120.779	0
+Pingdu		CN	Jiangxi	27.386	114.610	0
+Pingdu		CN	Zhejiang	27.613	118.967	0
+Pingelap		FM	Pohnpei State	6.206	160.703	0
+Pingfang		CN	Heilongjiang	45.554	127.464	0
+Pingfang		CN	Heilongjiang	45.596	126.632	0
+Pingfeng		CN	Guangdong	23.303	111.469	0
+Pingfeng		CN	Ningxia	35.742	105.562	0
+Pinggan		ID	Central Java	-6.849	111.344	0
+Pinggang		CN	Guangdong	21.755	111.878	0
+Pinggang		CN	Sichuan	32.094	106.888	0
+Pinggirsari		ID	East Java	-8.024	111.941	0
+Pinggirsari		ID	West Java	-7.317	108.085	0
+Pinggui		CN	Guangxi	24.456	111.474	0
+Pingguo		CN	Guangxi	23.333	107.586	0
+Pinghai		CN	Fujian	25.185	119.269	0
+Pinghai		CN	Guangdong	22.618	114.872	0
+Pinghu		CN	Anhui	30.328	118.005	0
+Pinghu		CN	Fujian	26.737	118.792	0
+Pinghu		CN	Guangdong	22.691	114.117	0
+Pinghu		CN	Hubei	30.909	115.358	0
+Pingjianglu		CN	Jiangsu	31.315	120.630	0
+Pingkan		CN	Shaanxi	33.864	106.998	0
+Pingle		CN	Guangxi	24.636	110.638	0
+Pingle		CN	Guizhou	28.212	107.462	0
+Pingli		CN	Anhui	29.737	117.609	0
+Pinglidian		CN	Shandong	37.289	120.021	0
+Pinglin		CN	Hubei	31.415	113.605	0
+Pinglin		CN	Hubei	31.825	112.709	0
+Pingling		CN	Guangdong	23.651	114.343	0
+Pinglumiao		CN	Shaanxi	34.910	109.734	0
+Pingluo Chengguanzhen		CN	Ningxia	38.904	106.541	0
+Pingma		CN	Chongqing	28.525	109.180	0
+Pingmu		CN	Guizhou	28.826	107.443	0
+Pingmu		CN	Shaanxi	33.981	107.033	0
+Pingnan		CN	Zhejiang	27.843	119.083	0
+Pingpo		CN	Yunnan	25.428	103.755	0
+Pingpu		CN	Anhui	31.010	118.322	0
+Pingqiao		CN	Henan	32.096	114.120	0
+Pingqiao		CN	Zhejiang	29.153	120.881	0
+Pingquan		CN	Hebei	41.011	118.691	0
+Pingsha		CN	Guangdong	22.106	113.193	0
+Pingshan		CN	Fujian	25.593	117.893	0
+Pingshan		CN	Guangdong	22.095	111.088	0
+Pingshan		CN	Guangdong	22.694	114.335	0
+Pingshan		CN	Hebei	38.257	114.194	0
+Pingshan		CN	Heilongjiang	45.323	127.398	0
+Pingshan		CN	Heilongjiang	46.389	126.104	0
+Pingshan		CN	Jiangsu	32.428	119.404	0
+Pingshan		CN	Jiangxi	26.218	116.283	0
+Pingshan		CN	Yunnan	25.520	102.476	0
+Pingshang		CN	Guangdong	23.402	115.890	0
+Pingshanhu		CN	Gansu	39.164	100.829	0
+Pingshi		CN	Guangdong	22.202	112.324	0
+Pingshi		CN	Guangdong	25.285	113.060	0
+Pingshu		CN	Hebei	38.697	116.639	0
+Pingshui		CN	Hunan	26.843	113.401	0
+Pingshui		CN	Zhejiang	29.894	120.619	0
+Pingtai		CN	Guangdong	23.250	111.416	0
+Pingtai		CN	Jilin	45.717	122.650	0
+Pingtan		CN	Guangdong	23.050	114.583	0
+Pingtang		CN	Guangdong	22.483	111.351	0
+Pingtang		CN	Guangdong	22.757	111.754	0
+Pingtang		CN	Hunan	28.085	112.915	0
+Pingtian		CN	Guangdong	25.192	114.624	0
+Pingtian		CN	Zhejiang	28.543	121.072	0
+Pingtou		CN	Guizhou	28.035	109.068	0
+Pingtung		TW	Taiwan	22.671	120.488	0
+Pingwang		CN	Jiangsu	30.977	120.636	0
+Pingxi		CN	Fujian	27.342	119.324	0
+Pingxi		CN	Jiangxi	27.116	115.931	0
+Pingxi		CN	Sichuan	32.651	106.084	0
+Pingxiang		CN	Gansu	35.208	105.251	0
+Pingxiang		CN	Hebei	37.067	115.028	0
+Pingyang		CN	Guangdong	24.326	115.670	0
+Pingyang		CN	Hebei	38.817	114.470	0
+Pingyang		CN	Heilongjiang	46.602	123.539	0
+Pingyang		CN	Heilongjiang	48.272	124.348	0
+Pingyao		CN	Shaanxi	34.828	107.975	0
+Pingyao		CN	Zhejiang	30.401	119.963	0
+Pingyu		CN	Henan	32.955	114.620	0
+Pingyuan		CN	Guangdong	24.212	116.713	0
+Pingyuan		CN	Guizhou	28.154	107.849	0
+Pingyuan		CN	Shandong	37.175	116.438	0
+Ping’an		CN	Chongqing	31.036	108.503	0
+Ping’an		CN	Heilongjiang	44.208	129.294	0
+Ping’an		CN	Heilongjiang	46.877	130.319	0
+Ping’an		CN	Heilongjiang	46.940	127.640	0
+Ping’an		CN	Jilin	45.750	122.533	0
+Ping’an		CN	Liaoning	40.882	122.159	0
+Pinhais		BR	Paraná	-25.418	-49.176	0
+Pinheiros		BR	Espírito Santo	-18.413	-40.215	0
+Pinhel		PT	Guarda	40.774	-7.067	0
+Pining		ID	Aceh	4.106	97.589	0
+Pinnow		DE	Brandenburg	53.062	14.086	0
+Pinogana		PA	Darién	8.117	-77.683	0
+Pinra		PE	Huánuco Department	-8.925	-77.015	0
+Pinrang		ID	South Sulawesi	-3.786	119.652	0
+Pintupadang		ID	North Sumatra	1.240	99.345	0
+Pintuyan		PH	Eastern Visayas	9.944	125.249	0
+Pinukpuk		PH	Cordillera	17.617	121.400	0
+Piocera		BO	Chuquisaca Department	-18.750	-65.400	0
+Piong		ID	West Nusa Tenggara	-8.357	118.254	0
+Pipes		ID	Central Java	-7.065	111.285	0
+Piraziz		TR	Giresun	40.952	38.124	0
+Pirg		AL	Korçë County	40.785	20.706	0
+Pirot Centralni Trg		RS	Central Serbia	43.156	22.585	0
+Piru		ID	Maluku	-3.062	128.195	0
+Pisan		ID	East Nusa Tenggara	-9.736	124.597	0
+Pisang		ID	West Nusa Tenggara	-8.470	118.757	0
+Pisang		NP	Gandaki Pradesh	28.615	84.147	0
+Pisangkemeng		ID	West Nusa Tenggara	-8.803	117.777	0
+Pisaras		FM	Chuuk	8.569	150.419	0
+Piscoyacu		PE	San Martín Department	-6.980	-76.768	0
+Pisha		CN	Sichuan	27.071	102.758	0
+Pishchanyi Brid		UA	Kirovohrad	48.285	31.311	0
+Pishchiv		UA	Zhytomyr Oblast	50.609	27.316	0
+Piskovë		AL	Gjirokastër County	40.279	20.273	0
+Pitai		ID	East Nusa Tenggara	-10.011	123.644	0
+Pitong		CN	Sichuan	30.810	103.883	0
+Pittington		GB	England	54.800	-1.483	0
+Pitumarca		PE	Cuzco Department	-13.980	-71.417	0
+Pizacoma		PE	Puno	-16.909	-69.370	0
+Piñas Grande		EC	El Oro	-3.668	-79.696	0
+Piñor		ES	Galicia	42.501	-8.002	0
+Pías		ES	Castille and León	42.083	-7.000	0
+Píritu		VE	Anzoátegui	10.040	-65.030	0
+Píritu		VE	Falcón	11.366	-69.138	0
+Pınarlar		TR	Tunceli	38.874	39.473	0

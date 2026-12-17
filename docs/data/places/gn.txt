@@ -1,0 +1,85 @@
+Guntur	gntwr	IN	Andhra Pradesh	16.300	80.457	670
+Guntur	gnٹwr	IN	Andhra Pradesh	16.300	80.457	670
+Ganja	gngh	AZ	Gǝncǝ	40.682	46.361	331
+Ganja	gnjh	AZ	Gǝncǝ	40.682	46.361	331
+Gent	gnt	BE	Flanders	51.050	3.717	265
+Guna	gna	IN	Madhya Pradesh	24.647	77.311	181
+Gonbad-e Kāvūs	gnbd kawws	IR	Golestan	37.250	55.167	152
+Gonbad-e Kāvūs	gnbd qabws	IR	Golestan	37.250	55.167	152
+Gangtok	gngtwk	IN	Sikkim	27.326	88.612	100
+Gniezno		PL	Greater Poland	52.535	17.583	70
+Gniezno	Gnesen	PL	Greater Poland	52.535	17.583	70
+Gniezno	Gnesna	PL	Greater Poland	52.535	17.583	70
+Gniezno	Gnezna	PL	Greater Poland	52.535	17.583	70
+Gniezno	Gnezno	PL	Greater Poland	52.535	17.583	70
+Gniezno	Gnieznas	PL	Greater Poland	52.535	17.583	70
+Gniezno	gnyyznw	PL	Greater Poland	52.535	17.583	70
+Gjilan	Gnilane	XK	Gjilan	42.460	21.470	52
+Gjilan	Gniljane	XK	Gjilan	42.460	21.470	52
+Gjilan	Gnjilane	XK	Gjilan	42.460	21.470	52
+Gnatroa		CI	Goh-Djiboua	5.923	-6.150	22
+Gnago		CI	Bas-Sassandra District	5.240	-5.795	19
+Gnépasso		CI	Bas-Sassandra District	4.982	-7.060	16
+Gnato		CI	Bas-Sassandra District	4.433	-7.540	13
+Gnouboyo		CI	Bas-Sassandra District	5.878	-6.401	13
+Gnititoigui		CI	Bas-Sassandra District	5.344	-6.482	10
+Gnarrenburg		DE	Lower Saxony	53.386	9.005	10
+Gnagboya		CI	Bas-Sassandra District	6.079	-6.931	9
+Gnipi		CI	Bas-Sassandra District	5.669	-6.644	7
+Gniewkowo		PL	Kujawsko-Pomorskie	52.895	18.408	7
+Gniew		PL	Pomerania	53.836	18.823	7
+Gnanké		CI	Bas-Sassandra District	5.299	-6.529	6
+Gnesta		SE	Södermanland	59.048	17.312	6
+Gnama		CI	Goh-Djiboua	5.739	-5.483	5
+Gnagbodougnoa		CI	Goh-Djiboua	5.966	-5.843	5
+Gnosjö		SE	Jönköping	57.358	13.737	5
+Gnosjö	Gnosjoe	SE	Jönköping	57.358	13.737	5
+Gnojnica		BA	Federation of B&H	44.621	18.447	4
+Gnosall		GB	England	52.786	-2.255	4
+Gnanmangui		CI	Bas-Sassandra District	5.814	-6.724	4
+Gnoien		DE	Mecklenburg-Vorpommern	53.969	12.711	3
+Gnahouahué		CI	Goh-Djiboua	5.678	-5.869	3
+Gnandi-Boménéda		CI	Goh-Djiboua	6.239	-5.586	3
+Gnojnik		PL	Lesser Poland	49.894	20.609	2
+Gnakoragui		CI	Bas-Sassandra District	5.717	-6.631	2
+Gninglé		CI	Montagnes	7.599	-7.276	2
+Gnalégribouo		CI	Goh-Djiboua	5.940	-5.939	2
+Gnamagnoa		CI	Goh-Djiboua	5.936	-5.850	2
+Gnoahé		CI	Montagnes	7.269	-7.305	2
+Gniechowice		PL	Lower Silesia	50.988	16.834	2
+Gniewino		PL	Pomerania	54.717	18.017	2
+Gnankan-Gnankanso		CI	Lagunes District	6.013	-4.970	2
+Gnanzombly		CI	Lagunes District	5.930	-4.980	2
+Gnéhiri		CI	Goh-Djiboua	5.964	-5.414	2
+Gneixendorf		AT	Lower Austria	48.438	15.618	1
+Gnadenhutten		US	Ohio	40.358	-81.434	1
+Gniguédougou		CI	Goh-Djiboua	5.730	-5.430	1
+Gnarp		SE	Gävleborg	62.049	17.259	1
+Gnutz		DE	Schleswig-Holstein	54.133	9.822	1
+Gninlnafolokaha		CI	Vallée du Bandama District	8.621	-5.645	1
+Gnansohmun		CI	Abidjan Autonomous District	5.436	-3.923	1
+Gniazdów		PL	Silesia	50.596	19.111	1
+Gnénaholoké		CI	Bas-Sassandra District	4.610	-7.384	1
+Gnieżdżewo		PL	Pomerania	54.747	18.379	1
+Gnangara		AU	Western Australia	-31.776	115.866	1
+Gniebing		AT	Styria	46.963	15.856	1
+Gnambouasso		CI	Goh-Djiboua	5.598	-5.245	1
+Gniénésso		CI	Denguélé District	9.360	-7.614	1
+Gnénégnerkaha		CI	Savanes District	8.957	-6.057	1
+Gnamiendissou		CI	Comoé District	5.273	-3.310	1
+Gnotzheim		DE	Bavaria	49.060	10.713	1
+Gnadenwald		AT	Tyrol	47.317	11.567	1
+Gnonleu-Peusseutouo		CI	Montagnes	6.933	-8.290	1
+Gnas		AT	Styria	46.873	15.825	1
+Gnies		AT	Styria	47.100	15.850	1
+Gndevaz		AM	Vayots Dzor	39.761	45.622	1
+Gnojno		PL	Świętokrzyskie	50.603	20.849	1
+Gnonssiéra		CI	Zanzan District	9.607	-3.073	1
+Gniewoszów		PL	Mazovia	51.474	21.813	1
+Gnowangerup		AU	Western Australia	-33.937	118.009	1
+Gnarabup		AU	Western Australia	-33.993	114.996	1
+Gnosca		CH	Ticino	46.234	9.022	1
+Gnadau		DE	Saxony-Anhalt	51.977	11.779	1
+Gnesau		AT	Carinthia	46.775	13.963	0
+Gnadendorf		AT	Lower Austria	48.617	16.400	0
+Gneus		DE	Thuringia	50.817	11.683	0

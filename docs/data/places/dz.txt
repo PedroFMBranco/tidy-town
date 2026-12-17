@@ -1,0 +1,452 @@
+Jakarta	Dzakarta	ID	Jakarta	-6.215	106.845	8540
+Jakarta	Dzhakarta	ID	Jakarta	-6.215	106.845	8540
+Jakarta	Dzhakartae	ID	Jakarta	-6.215	106.845	8540
+Jinan	Dzinan	CN	Shandong	36.668	116.997	8353
+Jinan	Dzinanas	CN	Shandong	36.668	116.997	8353
+Jinan	Dzjinana	CN	Shandong	36.668	116.997	8353
+Zhengzhou	Dzendzou	CN	Henan	34.758	113.649	6651
+Zhengzhou	Dzengdzou	CN	Henan	34.758	113.649	6651
+Zhengzhou	Dzengdzov	CN	Henan	34.758	113.649	6651
+Zhengzhou	Dzhundzhou	CN	Henan	34.758	113.649	6651
+Zibo	Dzubo	CN	Shandong	36.791	118.063	4704
+Jeddah	Dzeda	SA	Mecca Region	21.490	39.186	4697
+Jeddah	Dzedda	SA	Mecca Region	21.490	39.186	4697
+Jeddah	Dzhida	SA	Mecca Region	21.490	39.186	4697
+Jeddah	Dzhidda	SA	Mecca Region	21.490	39.186	4697
+Jeddah	Dzhiddae	SA	Mecca Region	21.490	39.186	4697
+Jeddah	Dzhiddat	SA	Mecca Region	21.490	39.186	4697
+Jeddah	Dzhidde	SA	Mecca Region	21.490	39.186	4697
+Jeddah	Dzhyda	SA	Mecca Region	21.490	39.186	4697
+Jeddah	Dzida	SA	Mecca Region	21.490	39.186	4697
+Jeddah	Dzidd	SA	Mecca Region	21.490	39.186	4697
+Jeddah	Dzidda	SA	Mecca Region	21.490	39.186	4697
+Jeddah	Dzsidda	SA	Mecca Region	21.490	39.186	4697
+Jeddah	Dzudda	SA	Mecca Region	21.490	39.186	4697
+Zhongshan	Dzungshan	CN	Guangdong	22.523	113.379	3842
+Jaipur	Dzaipur	IN	Rajasthan	26.920	75.788	3046
+Jaipur	Dzaipuras	IN	Rajasthan	26.920	75.788	3046
+Jaipur	Dzajpur	IN	Rajasthan	26.920	75.788	3046
+Jaipur	Dzajpura	IN	Rajasthan	26.920	75.788	3046
+Jaipur	Dzhajpur	IN	Rajasthan	26.920	75.788	3046
+Jaipur	Dzsaipur	IN	Rajasthan	26.920	75.788	3046
+Zhuhai	Dzhukhaj	CN	Guangdong	22.277	113.568	2207
+Zhuhai	Dzukhaj	CN	Guangdong	22.277	113.568	2207
+Zunyi	Dzuni	CN	Guizhou	27.687	106.907	2038
+Jilin	Dzilin	CN	Jilin	43.847	126.561	1896
+Jilin	Dzilinas	CN	Jilin	43.847	126.561	1896
+Jiangmen	Dziangmenas	CN	Guangdong	22.583	113.083	1795
+Jiangmen	Dzjanmun	CN	Guangdong	22.583	113.083	1795
+Zhaoqing	Dzaocing	CN	Guangdong	23.049	112.461	1553
+Jinzhou	Dzindzou	CN	Liaoning	41.108	121.142	1524
+Jinzhou	dzinjou	CN	Liaoning	41.108	121.142	1524
+Jamshedpur	Dzamsedpur	IN	Jharkhand	22.803	86.185	1339
+Jamshedpur	Dzamsedpura	IN	Jharkhand	22.803	86.185	1339
+Jamshedpur	Dzamsedpuras	IN	Jharkhand	22.803	86.185	1339
+Jamshedpur	Dzamshedpur	IN	Jharkhand	22.803	86.185	1339
+Jamshedpur	Dzhamshedpur	IN	Jharkhand	22.803	86.185	1339
+Jamshedpur	Dzhamshehdpur	IN	Jharkhand	22.803	86.185	1339
+Jamshedpur	Dzsamsedpur	IN	Jharkhand	22.803	86.185	1339
+Zigong	Dzigongas	CN	Sichuan	29.342	104.777	1262
+Zigong	Dzugun	CN	Sichuan	29.342	104.777	1262
+Jepara	Dzhepara	ID	Central Java	-6.592	110.671	1258
+Jining	Dzining	CN	Shandong	35.405	116.581	1241
+Jiaxing	Dziasingas	CN	Zhejiang	30.752	120.750	1180
+Jiaxing	Dzjasin	CN	Zhejiang	30.752	120.750	1180
+Jiujiang	Dzjudzjan	CN	Jiangxi	29.705	116.002	1164
+Zhuzhou	Dzhudzhou	CN	Hunan	27.833	113.150	1130
+Zhuzhou	Dzudzou	CN	Hunan	27.833	113.150	1130
+Zhuzhou	Dzudzov	CN	Hunan	27.833	113.150	1130
+Jabalpur	Dzabalpur	IN	Madhya Pradesh	23.167	79.950	1082
+Jabalpur	Dzabalpuras	IN	Madhya Pradesh	23.167	79.950	1082
+Jabalpur	Dzhabalpur	IN	Madhya Pradesh	23.167	79.950	1082
+Jabalpur	Dzsabalpur	IN	Madhya Pradesh	23.167	79.950	1082
+Jodhpur	Dzhodkhpur	IN	Rajasthan	26.268	73.006	1056
+Jodhpur	Dzodhpur	IN	Rajasthan	26.268	73.006	1056
+Jodhpur	Dzodhpura	IN	Rajasthan	26.268	73.006	1056
+Jodhpur	Dzodhpuras	IN	Rajasthan	26.268	73.006	1056
+Jodhpur	Dzodpur	IN	Rajasthan	26.268	73.006	1056
+Jodhpur	Dzsodhpur	IN	Rajasthan	26.268	73.006	1056
+Jingzhou	Dzindzhou	CN	Hubei	30.350	112.190	1052
+Jos	Dzhos	NG	Plateau State	9.928	8.892	1040
+Jos	Dzos	NG	Plateau State	9.928	8.892	1040
+Jacksonville	Dzeksonvil	US	Florida	30.332	-81.656	1010
+Jacksonville	Dzeksonvila	US	Florida	30.332	-81.656	1010
+Jacksonville	Dzeksonvilis	US	Florida	30.332	-81.656	1010
+Jacksonville	Dzhaksnvil	US	Florida	30.332	-81.656	1010
+Jacksonville	Dzhehksanvil	US	Florida	30.332	-81.656	1010
+Jacksonville	Dzhehksonvill	US	Florida	30.332	-81.656	1010
+Jacksonville	Dzheksonvill	US	Florida	30.332	-81.656	1010
+Jalandhar	Dzalandar	IN	Punjab	31.326	75.579	869
+Jalandhar	Dzalandhar	IN	Punjab	31.326	75.579	869
+Jalandhar	Dzalandhara	IN	Punjab	31.326	75.579	869
+Jalandhar	Dzalandharas	IN	Punjab	31.326	75.579	869
+Jalandhar	Dzhalandkhar	IN	Punjab	31.326	75.579	869
+Jalandhar	Dzsalandhar	IN	Punjab	31.326	75.579	869
+Johor Bahru	Dzhokhor Bakhru	MY	Johor	1.466	103.758	858
+Johor Bahru	Dzhokhor-Baru	MY	Johor	1.466	103.758	858
+Johor Bahru	Dzohor Baru	MY	Johor	1.466	103.758	858
+Johor Bahru	Dzokhor Bakhru	MY	Johor	1.466	103.758	858
+Zhangjiakou	Dzhandzjakou	CN	Hebei	40.783	114.871	693
+Dezhou	dzhw	CN	Shandong	37.447	116.367	680
+Jājmau	Dzhajmau	IN	Uttar Pradesh	26.430	80.409	653
+Jeonju	Dzondzu	KR	Jeollabuk-do	35.825	127.148	638
+Jambi City	Dzhambi	ID	Jambi	-1.600	103.617	635
+Djibouti	Dzhibuti	DJ	Djibouti	11.589	43.145	627
+Djibouti	Dzhybuci	DJ	Djibouti	11.589	43.145	627
+Djibouti	Dzibuti	DJ	Djibouti	11.589	43.145	627
+Djibouti	Dzibutis	DJ	Djibouti	11.589	43.145	627
+Djibouti	Dzjibuty	DJ	Djibouti	11.589	43.145	627
+Djibouti	Dzsibuti	DJ	Djibouti	11.589	43.145	627
+Djibouti	dzsybwty	DJ	Djibouti	11.589	43.145	627
+Düsseldorf	Dzjusel'dorf	DE	North Rhine-Westphalia	51.223	6.779	619
+Jhang Sadr	Dzchang Sadaras	PK	Punjab	31.270	72.317	607
+Jhang Sadr	Dzhang-Sadar	PK	Punjab	31.270	72.317	607
+Jhang Sadr	Dzhang-Sadara	PK	Punjab	31.270	72.317	607
+Jhang Sadr	Dzhkhang-Sadr	PK	Punjab	31.270	72.317	607
+Jamnagar	Dzamnagar	IN	Gujarat	22.473	70.067	601
+Jamnagar	Dzamnagara	IN	Gujarat	22.473	70.067	601
+Jamnagar	Dzamnagaras	IN	Gujarat	22.473	70.067	601
+Jamnagar	Dzhamnagar	IN	Gujarat	22.473	70.067	601
+Jamnagar	Dzhamnagarom	IN	Gujarat	22.473	70.067	601
+Jamnagar	Dzsamnagar	IN	Gujarat	22.473	70.067	601
+Zhangzhou	Dzangdzou	CN	Fujian	24.513	117.656	590
+Zhangzhou	Dzhandzhou	CN	Fujian	24.513	117.656	590
+Genoa	Dzenova	IT	Liguria	44.405	8.944	580
+Jammu	Dzammu	IN	Jammu and Kashmir	32.735	74.862	576
+Jammu	Dzamu	IN	Jammu and Kashmir	32.735	74.862	576
+Jammu	Dzhammu	IN	Jammu and Kashmir	32.735	74.862	576
+Jammu	Dzhamu	IN	Jammu and Kashmir	32.735	74.862	576
+Jiamusi	Dziamusi	CN	Heilongjiang	46.797	130.311	550
+Jebel Ali	Dzhebel Ali	AE	Dubai	25.003	55.108	541
+Zhangye	Dzhanie	CN	Gansu	38.934	100.452	507
+Zhoukou	Dzoukou	CN	Henan	33.615	114.650	505
+Jalalpur Pirwala	Dzalalpur Pirwala	PK	Punjab	29.505	71.222	500
+Jalalpur Pirwala	Dzhalalpur Piruala	PK	Punjab	29.505	71.222	500
+Jijiga	Dzhidzhiga	ET	Somali	9.350	42.800	483
+Jijiga	Dzidziga	ET	Somali	9.350	42.800	483
+Jincheng	Dzinchun	CN	Shanxi	35.502	112.833	477
+Jalgaon	Dzalgaon	IN	Maharashtra	21.003	75.566	460
+Jalgaon	Dzhalgaon	IN	Maharashtra	21.003	75.566	460
+Jalgaon	Dzhalgaone	IN	Maharashtra	21.003	75.566	460
+Juba	Dzhuba	SS	Central Equatoria	4.852	31.582	450
+Jhānsi	Dzhkhansi	IN	Uttar Pradesh	25.459	78.580	413
+Jayapura	Dzajapura	ID	Papua	-2.534	140.718	411
+Jayapura	Dzhajapura	ID	Papua	-2.534	140.718	411
+Jixi	Dzisi	CN	Heilongjiang	45.293	130.962	404
+Yogyakarta	Dzhodzhakarta	ID	Yogyakarta	-7.801	110.365	376
+Yogyakarta	Dzhok'jakarta	ID	Yogyakarta	-7.801	110.365	376
+Yogyakarta	Dzhokjakarta	ID	Yogyakarta	-7.801	110.365	376
+Yogyakarta	Dzogdzakarta	ID	Yogyakarta	-7.801	110.365	376
+Yogyakarta	Dzogjakarta	ID	Yogyakarta	-7.801	110.365	376
+Taraz	Dzhambul	KZ	Zhambyl	42.898	71.373	358
+Jūnāgadh	Dzhunagadkh	IN	Gujarat	21.520	70.460	319
+Vladikavkaz	Dzaeudzhykhuaeu	RU	North Ossetia–Alania	43.041	44.670	306
+Vladikavkaz	Dzhaudzhikau	RU	North Ossetia–Alania	43.041	44.670	306
+Jember	Dzhember	ID	East Java	-8.172	113.700	299
+Grozny	Dzhokhar	RU	Chechnya	43.312	45.689	297
+Grozny	Dzhokhargala	RU	Chechnya	43.312	45.689	297
+Grozny	Dzhovkhar-GӀala	RU	Chechnya	43.312	45.689	297
+Grozny	Dzohar	RU	Chechnya	43.312	45.689	297
+Grozny	Dzohhar	RU	Chechnya	43.312	45.689	297
+Jālna	Dzhalna	IN	Maharashtra	19.841	75.886	286
+Geelong	Dzhelong	AU	Victoria	-38.147	144.361	283
+Geelong	Dzhilong	AU	Victoria	-38.147	144.361	283
+Geelong	Dzilong	AU	Victoria	-38.147	144.361	283
+Geelong	Dzilongas	AU	Victoria	-38.147	144.361	283
+Jalālābād	Dzalalabad	AF	Nangarhar	34.426	70.452	272
+Jalālābād	Dzhalalabad	AF	Nangarhar	34.426	70.452	272
+Jalālābād	Dzhelalabad	AF	Nangarhar	34.426	70.452	272
+Djelfa	Dzhelfa	DZ	Djelfa	34.673	3.263	266
+Djelfa	Dzilfa	DZ	Djelfa	34.673	3.263	266
+Dezful	dzfwl	IR	Khuzestan	32.381	48.406	265
+Jersey City	Dzersi Siti	US	New Jersey	40.728	-74.078	264
+Jersey City	Dzersi Sitis	US	New Jersey	40.728	-74.078	264
+Jersey City	Dzersisitija	US	New Jersey	40.728	-74.078	264
+Jersey City	Dzerzi Siti	US	New Jersey	40.728	-74.078	264
+Jersey City	Dzhehrsi-Sici	US	New Jersey	40.728	-74.078	264
+Jersey City	Dzhersej Siti	US	New Jersey	40.728	-74.078	264
+Jersey City	Dzhersi-Siti	US	New Jersey	40.728	-74.078	264
+Jersey City	Dzhursi Siti	US	New Jersey	40.728	-74.078	264
+Jurong Town	Dzhurong	SG		1.334	103.723	263
+Germiston	Dzhermiston	ZA	Gauteng	-26.215	28.164	256
+Jurong West	Dzhurong Vest	SG		1.350	103.723	254
+Jimma	Dzhimma	ET	Oromiya	7.673	36.834	251
+Jimma	Dzima	ET	Oromiya	7.673	36.834	251
+Jimma	Dzimma	ET	Oromiya	7.673	36.834	251
+Jimeta	Dzhimeta	NG	Adamawa	9.279	12.458	248
+Magdeburg	Dzewin	DE	Saxony-Anhalt	52.131	11.632	244
+Jessore	Dzhessor	BD	Khulna Division	23.170	89.214	244
+Al Jubayl	Dzhubail'	SA	Eastern Province	27.017	49.623	237
+Al Jubayl	Dzubail	SA	Eastern Province	27.017	49.623	237
+Georgetown	Dzhordzhtaun	GY	Demerara-Mahaica	6.804	-58.155	235
+Georgetown	Dzordztaun	GY	Demerara-Mahaica	6.804	-58.155	235
+Georgetown	Dzordztauna	GY	Demerara-Mahaica	6.804	-58.155	235
+Georgetown	Dzordztaunas	GY	Demerara-Mahaica	6.804	-58.155	235
+Georgetown	Dzordztauns	GY	Demerara-Mahaica	6.804	-58.155	235
+Dzerzhinsk		RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Dzerzhinsk	Dzerhinsh	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Dzerzhinsk	Dzerjinsk	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Dzerzhinsk	Dzerzhins'k	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Dzerzhinsk	Dzerzinsk	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Dzerzhinsk	Dzerzinska	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Dzerzhinsk	Dzerzinskas	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Dzerzhinsk	Dzerzjinsk	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Dzerzhinsk	Dzierzynsk	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Dzerzhinsk	Dzjarzhynsk	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Dzerzhinsk	dzrzhynsk	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Dzerzhinsk	dzyrjynsk	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Dzerzhinsk	dzyrzhnsk	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Yishun New Town	Dzhishun Novyj gorod	SG		1.433	103.831	229
+Jacobabad	Dzhejkobabad	PK	Sindh	28.282	68.438	219
+Jamaica	Dzhamejka	US	New York	40.691	-73.806	217
+El Jadida	Dzadida	MA	Casablanca-Settat	33.257	-8.509	213
+Janakpur	Dzanakpuras	NP	Madhesh	26.729	85.926	195
+Janakpur	Dzhanakpur	NP	Madhesh	26.729	85.926	195
+Jhelum	Dzelam	PK	Punjab	32.934	73.731	190
+Jhelum	Dzelamas	PK	Punjab	32.934	73.731	190
+Jhelum	Dzhelam	PK	Punjab	32.934	73.731	190
+Jōetsu	Dz'oecu	JP	Niigata	37.148	138.236	189
+Jōetsu	Dzjoehcu	JP	Niigata	37.148	138.236	189
+George	Dzhordzh	ZA	Western Cape	-33.963	22.462	189
+Jizzax	Dzhizak	UZ	Jizzakh Region	40.134	67.830	179
+Jizzax	Dzhizzak	UZ	Jizzakh Region	40.134	67.830	179
+Jizzax	Dzizakas	UZ	Jizzakh Region	40.134	67.830	179
+Jizzax	Dzjizak	UZ	Jizzakh Region	40.134	67.830	179
+Jizzax	Dzyzak	UZ	Jizzakh Region	40.134	67.830	179
+Jizzax	dzyzq	UZ	Jizzakh Region	40.134	67.830	179
+Jaunpur	Dzhaunpur	IN	Uttar Pradesh	25.754	82.687	170
+Jaffna	Dzafn	LK	Northern Province	9.668	80.007	169
+Jaffna	Dzafna	LK	Northern Province	9.668	80.007	169
+Jaffna	Dzhafna	LK	Northern Province	9.668	80.007	169
+Jabālyā	Dzhabalija	PS	Gaza Strip	31.527	34.483	169
+Jamālpur	Dzhamalpur	BD	Mymensingh Division	24.920	89.948	168
+Jīnd	Dzhind	IN	Haryana	29.316	76.315	168
+Jomvu	Dzhomvu	KE	Mombasa County	-3.986	39.608	163
+Jāmuria	Dzhamuria	IN	West Bengal	23.705	87.079	160
+Jaigaon	Dzhajgaon	IN	West Bengal	26.848	89.376	159
+George Town	Dzhordzhtaun	MY	Penang	5.411	100.335	158
+George Town	Dzordz Taun	MY	Penang	5.411	100.335	158
+George Town	Dzordztauna	MY	Penang	5.411	100.335	158
+George Town	Dzordztaunas	MY	Penang	5.411	100.335	158
+Juja	Dzhuja	KE	Kiambu County	-1.101	37.013	156
+Jampur	Dzhampur	PK	Punjab	29.642	70.595	155
+Janzūr	Dzhanzur	LY	Al Jafarah	32.819	13.017	154
+Jackson	Dzekson	US	Mississippi	32.299	-90.185	154
+Jackson	Dzeksona	US	Mississippi	32.299	-90.185	154
+Jackson	Dzeksonas	US	Mississippi	32.299	-90.185	154
+Jackson	Dzeksons	US	Mississippi	32.299	-90.185	154
+Jackson	Dzhaksun	US	Mississippi	32.299	-90.185	154
+Jackson	Dzhehksan	US	Mississippi	32.299	-90.185	154
+Jackson	Dzhekson	US	Mississippi	32.299	-90.185	154
+Jaranwala	Dzaranvala	PK	Punjab	31.333	73.419	150
+Jaranwala	Dzharanvala	PK	Punjab	31.333	73.419	150
+Joliet	Dzholiet	US	Illinois	41.525	-88.083	148
+Jalalpur Jattan	Dzhalalpur	PK	Punjab	32.641	74.206	147
+Jahrom	Dzhekhrom	IR	Fars	28.500	53.560	142
+Yushu	Dzhekundo	CN	Qinghai	33.001	97.009	141
+Jeongeup	Dzheongeup	KR	Jeollabuk-do	35.600	126.917	140
+Jiagedaqi	Dzhagdachi	CN	Inner Mongolia	50.417	124.117	137
+Cizre	Dzhizre	TR	Şırnak	37.330	42.185	134
+Zama	Dzama	JP	Kanagawa	35.488	139.391	132
+Dimitrovgrad	Dzimitraugrad	RU	Ulyanovsk	54.214	49.618	132
+Jijel	Dzhidzhel'	DZ	Jijel	36.821	5.764	132
+Jijel	Dzidzelis	DZ	Jijel	36.821	5.764	132
+Jijel	Dzidzili	DZ	Jijel	36.821	5.764	132
+Jīroft	Dzhiroft	IR	Kerman	28.678	57.741	130
+Győr	Dz'jor	HU	Győr-Moson-Sopron	47.683	17.635	129
+Bingöl	Dzabakchur	TR	Bingöl	38.885	40.494	129
+Jorhat	Dzhorkhat	IN	Assam	26.758	94.203	127
+Jombang	Dzhombang	ID	East Java	-7.546	112.233	126
+Jagdalpur	Dzhagdalpur	IN	Chhattisgarh	19.081	82.021	125
+Jagādhri	Dzhagadkhari	IN	Haryana	30.167	77.304	125
+Manas	Dzalal Abad	KG	Jalal-Abad Region	40.945	72.993	123
+Manas	Dzalal Abadas	KG	Jalal-Abad Region	40.945	72.993	123
+Manas	Dzalalabad	KG	Jalal-Abad Region	40.945	72.993	123
+Manas	Dzalalabada	KG	Jalal-Abad Region	40.945	72.993	123
+Manas	Dzalalabat	KG	Jalal-Abad Region	40.945	72.993	123
+Manas	Dzhalal Abad	KG	Jalal-Abad Region	40.945	72.993	123
+Manas	Dzjalal-Abad	KG	Jalal-Abad Region	40.945	72.993	123
+Manas	Dzsalalabad	KG	Jalal-Abad Region	40.945	72.993	123
+Jhunjhunūn	Dzhkhundzhkhunu	IN	Rajasthan	28.126	75.398	118
+Jetpur	Dzhetpur	IN	Gujarat	21.755	70.623	118
+Jalingo	Dzhalingo	NG	Taraba State	8.894	11.360	118
+Jauharabad	Dzhaukharabad	PK	Punjab	32.290	72.282	113
+Jalpāiguri	Dzhalpajguri	IN	West Bengal	26.517	88.733	108
+Derbent	Dzerbent	RU	Dagestan	42.066	48.288	106
+Jamālpur	Dzhamalpur	IN	Bihar	25.313	86.489	105
+Jizan	Dzhizan	SA	Jazan Region	16.889	42.551	105
+Zhezqazghan	Dzhezkazgan	KZ	Ulytau Region	47.794	67.706	104
+Jagtiāl	Dzhagtial	IN	Telangana	18.795	78.917	104
+Jahānābād	Dzhekhanabad	IN	Bihar	25.214	84.987	103
+Gillingham	Dzhillingem	GB	England	51.389	0.549	101
+Gillingham	Dzilingam	GB	England	51.389	0.549	101
+Gillingham	Dzilingamas	GB	England	51.389	0.549	101
+Jolo	Dzholi	PH	Autonomous Region in Muslim Mindanao	6.052	121.002	101
+Jaramānā	Dzaramana	SY	Rif-dimashq	33.486	36.346	100
+Jaramānā	Dzharamana	SY	Rif-dimashq	33.486	36.346	100
+Jaramānā	Dzheramana	SY	Rif-dimashq	33.486	36.346	100
+Dschang	Dzhang	CM	West	5.444	10.053	100
+Jharsuguda	Dzhkharsuguda	IN	Odisha	21.855	84.007	98
+Jounieh	Dzhunija	LB	Mount Lebanon	33.981	35.618	96
+Jounieh	Dzunije	LB	Mount Lebanon	33.981	35.618	96
+Ceyhan	Dzejkhan	TR	Adana	37.025	35.818	96
+Ceyhan	Dzhehjkhan	TR	Adana	37.025	35.818	96
+Ceyhan	Dzhejg'an	TR	Adana	37.025	35.818	96
+Ceyhan	Dzhejkhan	TR	Adana	37.025	35.818	96
+Djougou	Dzhugu	BJ	Donga	9.709	1.666	95
+Gjakovë	Dzhakovica	XK	Gjakova	42.380	20.431	94
+Jinja	Dzhindzha	UG	Eastern Region	0.439	33.203	93
+Jinja	Dzindza	UG	Eastern Region	0.439	33.203	93
+Germantown	Dzermantaun	US	Maryland	39.173	-77.272	86
+Germantown	Dzhermantaun	US	Maryland	39.173	-77.272	86
+Dunkirk	Dzjunkerk	FR	Hauts-de-France	51.034	2.377	86
+Johns Creek	Dzhons Krik	US	Georgia	34.029	-84.199	83
+Johns Creek	Dzons Krik	US	Georgia	34.029	-84.199	83
+Zarzis	Dzardzis	TN	Medenine Governorate	33.504	11.112	79
+Zarzis	Dzsardzsisz	TN	Medenine Governorate	33.504	11.112	79
+Daugavpils	Dzwinow	LV	Daugavpils	55.883	26.533	78
+Gela	Dzhela	IT	Sicily	37.074	14.240	75
+Jaora	Dzhaora	IN	Madhya Pradesh	23.638	75.127	75
+Jonesboro	Dzhonsboro	US	Arkansas	35.842	-90.704	74
+Jonesboro	Dzhounsburou	US	Arkansas	35.842	-90.704	74
+Jonesboro	Dzounsboro	US	Arkansas	35.842	-90.704	74
+Blagoevgrad	Dzhumaya	BG	Blagoevgrad	42.015	23.098	68
+Blagoevgrad	Dzuma	BG	Blagoevgrad	42.015	23.098	68
+Blagoevgrad	Dzumaja	BG	Blagoevgrad	42.015	23.098	68
+Jaisalmer	Dzaisalmer	IN	Rajasthan	26.918	70.904	68
+Jaisalmer	Dzhajsalmer	IN	Rajasthan	26.918	70.904	68
+Jaisalmer	Dzsaiszalmer	IN	Rajasthan	26.918	70.904	68
+Jacksonville	Dzeksonvil	US	North Carolina	34.754	-77.430	67
+Jacksonville	Dzhaksunvil	US	North Carolina	34.754	-77.430	67
+Jacksonville	Dzhehksonvill	US	North Carolina	34.754	-77.430	67
+Jacksonville	Dzheksonvil'	US	North Carolina	34.754	-77.430	67
+Jacksonville	Dzheksonvill	US	North Carolina	34.754	-77.430	67
+Jackson Heights	Dzhekson-Khajts	US	New York	40.756	-73.885	67
+Jackson	Dzekson	US	Tennessee	35.615	-88.814	67
+Jackson	Dzhaksun	US	Tennessee	35.615	-88.814	67
+Jackson	Dzhekson	US	Tennessee	35.615	-88.814	67
+Johnson City	Dzhonson Siti	US	Tennessee	36.313	-82.353	66
+Johnson City	Dzonson Siti	US	Tennessee	36.313	-82.353	66
+Jablah	Dzabla	SY	Latakia	35.362	35.928	66
+Jablah	Dzhabla	SY	Latakia	35.362	35.928	66
+Jablah	Dzhebla	SY	Latakia	35.362	35.928	66
+Janesville	Dzejnsvil	US	Wisconsin	42.683	-89.019	64
+Janesville	Dzhejnsvil'	US	Wisconsin	42.683	-89.019	64
+Janesville	Dzhejnsvill	US	Wisconsin	42.683	-89.019	64
+Georgetown	Dzhordzhtaun	US	Texas	30.633	-97.677	64
+Georgetown	Dzordztaun	US	Texas	30.633	-97.677	64
+Jupiter	Dzhjupiter	US	Florida	26.934	-80.094	63
+Jupiter	Dzupiter	US	Florida	26.934	-80.094	63
+Dmitrov	Dzmitrau	RU	Moscow Oblast	56.345	37.520	62
+Djibo	Dzhibo	BF	Sahel	14.099	-1.627	61
+Jahangira	Dzehangira	PK	Khyber Pakhtunkhwa	33.964	72.221	57
+Jahangira	Dzhakhangira	PK	Khyber Pakhtunkhwa	33.964	72.221	57
+Jamrud	Dzamrud	PK	Khyber Pakhtunkhwa	34.002	71.380	57
+Jamrud	Dzhamrud	PK	Khyber Pakhtunkhwa	34.002	71.380	57
+Djemmal	Dzhamal'	TN	Monastir Governorate	35.622	10.757	55
+Jackson	Dzhekson	US	New Jersey	39.776	-74.862	55
+Giurgiu	Dzhurdzhu	RO	Giurgiu County	43.887	25.963	55
+Joplin	Dzhoplin	US	Missouri	37.084	-94.513	52
+Joplin	Dzoplin	US	Missouri	37.084	-94.513	52
+Joplin	Dzoplina	US	Missouri	37.084	-94.513	52
+Joplin	Dzoplinas	US	Missouri	37.084	-94.513	52
+Jendouba	Dzhenduba	TN	Jendouba Governorate	36.501	8.780	51
+Dzerzhinsky		RU	Moscow Oblast	55.627	37.858	47
+Dzhankoy		UA	Crimea	45.713	34.393	42
+Dzerzhinskiy		RU	Moscow Oblast	55.629	37.844	41
+Dzierżoniów		PL	Lower Silesia	50.728	16.651	34
+Dzodze		GH	Volta	6.237	0.996	31
+Dzyarzhynsk		BY	Minsk	53.685	27.132	30
+Działdowo		PL	Warmia-Masuria	53.240	20.170	21
+Dzüünharaa		MN	Selenge Province	48.852	106.458	19
+Dzuunmod		MN	Central Aimak	47.707	106.953	17
+Dzaoudzi		YT	Dzaoudzi	-12.783	45.257	15
+Dzhalil’		RU	Tatarstan Republic	55.024	52.736	15
+Dzitbalché		MX	Campeche	20.320	-90.057	12
+Džepčište		MK	Tetovo	42.033	20.998	8
+Dzerzhinskoye		RU	Krasnoyarsk Krai	56.830	95.227	8
+Dzidzantun		MX	Yucatán	21.249	-89.042	7
+Dzhalka		RU	Chechnya	43.319	45.988	6
+Działoszyn		PL	Łódź Voivodeship	51.117	18.865	6
+Dzumogne		YT	Bandraboua	-12.717	45.117	6
+Dzilam González		MX	Yucatán	21.281	-88.930	6
+Dzierzgoń		PL	Pomerania	53.922	19.347	6
+Dzhubga		RU	Krasnodar Krai	44.321	38.707	5
+Dzan		MX	Yucatán	20.390	-89.468	5
+Dzhida		RU	Buryatiya Republic	50.677	106.181	5
+Dzoragyugh		AM	Gegharkunik	40.168	45.194	5
+Dzhiginka		RU	Krasnodar Krai	45.133	37.338	4
+Dzhebel		BG	Kardzhali	41.496	25.304	3
+Dzemul		MX	Yucatán	21.211	-89.309	3
+Dzoraghbyur		AM	Kotayk	40.200	44.634	3
+Dzegvi		GE	Mtskheta-Mtianeti	41.846	44.601	3
+Dziwnów		PL	West Pomerania	54.028	14.767	3
+Dzitás		MX	Yucatán	20.840	-88.528	3
+Dziuche		MX	Quintana Roo	19.897	-88.809	3
+Dzerzhinskoye		KZ	Zhetysu Region	45.818	81.080	3
+Dziergowice		PL	Opole Voivodeship	50.242	18.286	3
+Dzilam de Bravo		MX	Yucatán	21.392	-88.894	2
+Dzibalchén		MX	Campeche	19.458	-89.732	2
+Dzoncauich		MX	Yucatán	21.129	-88.891	2
+Dzonot Carretero		MX	Yucatán	21.403	-87.878	2
+Dzhebariki-Khaya		RU	Sakha	62.211	135.849	2
+Dzahadjou		KM	Grande Comore	-11.853	43.350	2
+Dzununcán		MX	Yucatán	20.865	-89.653	2
+Dziemiany		PL	Pomerania	54.006	17.768	2
+Dziani		KM	Anjouan	-12.183	44.483	2
+Dzityá		MX	Yucatán	21.051	-89.680	2
+Dzisna		BY	Vitebsk	55.568	28.211	2
+Dziekanów Leśny		PL	Mazovia	52.352	20.851	1
+Dzikowiec		PL	Subcarpathia	50.273	21.844	1
+Dzibikak		MX	Yucatán	20.901	-89.794	1
+Dźwierzuty		PL	Warmia-Masuria	53.705	20.960	1
+Dzhambul		KZ	Karaganda	47.206	71.395	1
+Dzięgielów		PL	Silesia	49.723	18.705	1
+Dzików Stary		PL	Subcarpathia	50.247	22.930	1
+Dzendzelivka		UA	Cherkasy	48.962	30.251	1
+Dzitnup		MX	Yucatán	20.648	-88.245	1
+Dzula		MX	Quintana Roo	19.603	-88.416	1
+Dzithankov		AM	Shirak	40.508	43.821	1
+Dzorakap		AM	Shirak	40.568	43.881	1
+Dzhayrakh		RU	Ingushetiya Republic	42.824	44.677	1
+Dziadowa Kłoda		PL	Lower Silesia	51.235	17.709	1
+Dziećmorowice		PL	Lower Silesia	50.769	16.352	1
+Dzerzhinsk		RU	Irkutsk Oblast	52.280	104.387	1
+Dziewin		PL	Lesser Poland	50.076	20.455	1
+Działoszyce		PL	Świętokrzyskie	50.365	20.352	1
+Dzietrzkowice		PL	Łódź Voivodeship	51.158	18.325	1
+Dzwola		PL	Lublin	50.697	22.567	1
+Dzitnup		MX	Campeche	20.184	-90.108	1
+Dzitox		MX	Quintana Roo	20.383	-88.087	1
+Dzidzibachi		MX	Yucatán	20.570	-90.127	1
+Dziekanów Bajkowy		PL	Mazovia	52.358	20.851	1
+Dźwirzyno		PL	West Pomerania	54.159	15.411	1
+Dzierzgowo		PL	Mazovia	53.153	20.663	1
+Dzalbay		MX	Yucatán	20.835	-88.053	1
+Dzhigurovo		BG	Blagoevgrad	41.550	23.317	1
+Dzahani		KM	Grande Comore	-11.657	43.276	1
+Dzierzążnia		PL	Mazovia	52.628	20.234	0
+Dzaanhoshuu		MN	Arkhangai Province	47.493	100.878	0
+Dzadgay		MN	Bayankhongor	46.211	99.599	0
+Dzag		MN	Bayankhongor	46.942	99.167	0
+Dzalaa		MN	Bayankhongor	44.533	99.267	0
+Dzegstey		MN	Arkhangai Province	47.668	102.550	0
+Dzel		MN	Uvs Province	49.907	93.786	0
+Dzelter		MN	Selenge Province	50.316	105.046	0
+Dzhulynka		UA	Vinnytsia	48.440	29.748	0
+Dzhuryn		UA	Vinnytsia	48.680	28.285	0
+Dziadkowice		PL	Podlasie	52.564	22.917	0
+Dzierzkowice		PL	Lublin	50.960	22.066	0
+Dzogsool		MN	Central Aimak	46.800	107.150	0
+Dzuunmod		MN	Dzabkhan	48.220	97.374	0
+Dzvyniach		UA	Ivano-Frankivsk	48.744	24.422	0
+Dzöölön		MN	Khövsgöl Province	51.107	99.672	0
+Dzür		MN	Dzabkhan	49.658	95.793	0
+Dzür	Dzuer	MN	Dzabkhan	49.658	95.793	0
+Dzüyl		MN	Govi-Altai Province	46.307	93.904	0
+Dzüünbulag		MN	East Aimak	46.953	115.294	0
+Dzüünbulag		MN	Sühbaatar	46.383	112.183	0
+Dzüünbulag	Dzueuenbulag	MN	East Aimak	46.953	115.294	0
+Dzüünbulag	Dzueuenbulag	MN	Sühbaatar	46.383	112.183	0
+Dzüünhövöö		MN	Uvs Province	50.610	92.402	0
+Dzüünkharaa		MN	Selenge Province	48.633	106.733	0

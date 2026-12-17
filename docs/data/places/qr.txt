@@ -1,0 +1,69 @@
+Karachi	qrʼzy	PK	Sindh	24.861	67.010	11624
+Santiago de Querétaro	qrtrw	MX	Querétaro	20.588	-100.388	1594
+Cartagena	qrtajnt  kwlwmbya	CO	Bolívar	10.398	-75.493	915
+Cartagena	qrthnh	CO	Bolívar	10.398	-75.493	915
+Krasnodar	qrsnwdr	RU	Krasnodar Krai	45.045	38.982	900
+Kraków	qrqwb	PL	Lesser Poland	50.061	19.937	817
+Kryvyy Rih	qryby ryh	UA	Dnipropetrovsk	47.906	33.394	604
+Karagandy	qraghnda	KZ	Karaganda	49.802	73.102	498
+Karagandy	qraghndt	KZ	Karaganda	49.802	73.102	498
+Christchurch	qryystzrz	NZ	Canterbury	-43.533	172.633	419
+Córdoba	qrtbh	ES	Andalusia	37.892	-4.773	326
+Córdoba	qrtbt	ES	Andalusia	37.892	-4.773	326
+Graz	Qras	AT	Styria	47.067	15.442	303
+Grozny	Qrozni	RU	Chechnya	43.312	45.689	297
+Greensboro	Qrinsboro	US	North Carolina	36.073	-79.792	285
+Karlsruhe	qrlsrwhh	DE	Baden-Wurttemberg	49.009	8.404	284
+Qarshi	qrshy	UZ	Qashqadaryo	38.861	65.789	278
+Qarshi	qrsy	UZ	Qashqadaryo	38.861	65.789	278
+Qarchak	qrchk	IR	Tehran	35.429	51.578	252
+Groningen	Qroningen	NL	Groningen	53.219	6.567	245
+Krefeld	qrpld	DE	North Rhine-Westphalia	51.336	6.554	238
+Craiova	qrywbh	RO	Dolj	44.317	23.800	234
+Granada	Qranada	ES	Andalusia	37.188	-3.607	234
+Kremenchuk	qrmnzwg	UA	Poltava	49.063	33.405	225
+Kropyvnytskyi	qrwpybnyzqy	UA	Kirovohrad	48.508	32.266	220
+Cartagena	qrthnh	ES	Murcia	37.602	-0.984	214
+Karaman	qraman	TR	Karaman	37.181	33.215	175
+Karaman	qrman	TR	Karaman	37.181	33.215	175
+Grenoble	Qroenobl	FR	Auvergne-Rhône-Alpes	45.179	5.715	159
+Grenoble	Qrönobl	FR	Auvergne-Rhône-Alpes	45.179	5.715	159
+Kreuzberg	qrwyzbrg	DE	State of Berlin	52.500	13.403	153
+Kırşehir	qr shhr	TR	Kırşehir	39.146	34.164	151
+Kırşehir	qrshhr	TR	Kırşehir	39.146	34.164	151
+Kerch	qrz	UA	Crimea	45.357	36.475	149
+Kragujevac	qrgwyybz	RS	Central Serbia	44.017	20.917	147
+Al Bayḑā’	qryt albydaʾ	LY	Al Jabal al Akhdar	32.763	21.755	129
+Karabük	qrh bwk	TR	Karabük Province	41.205	32.628	125
+Gereida	qrydh	SD	Southern Darfur	11.275	25.140	120
+Gereida	qrydt	SD	Southern Darfur	11.275	25.140	120
+Gresham	qrsham  awrqn	US	Oregon	45.498	-122.431	111
+Soran	qryt dyana	IQ	Erbil	36.656	44.542	92
+Cruzeiro do Sul	qrwzyyrw dw swl	BR	Acre	-7.628	-72.678	89
+Qorveh	qrwh	IR	Kurdistan Province	35.166	47.806	88
+Créteil	qrtyy	FR	Île-de-France	48.793	2.466	85
+Karakol	qrakwl  qrqyzstan	KG	Issyk-Kul	42.490	78.392	84
+Karakol	qrh qwl	KG	Issyk-Kul	42.490	78.392	84
+Kraljevo	qrlywbw	RS	Central Serbia	43.726	20.689	83
+Cranston	qrnstwn	US	Rhode Island	41.780	-71.437	81
+Kruševac	qrwsbz	RS	Central Serbia	43.580	21.334	75
+Keren	qrn	ER	Anseba	15.778	38.451	75
+Kiryat Gat	qryt gt	IL	Southern District	31.610	34.764	72
+Kiryat Gat	qryyt gt	IL	Southern District	31.610	34.764	72
+Grande Prairie	Qrand-Preri	CA	Alberta	55.167	-118.803	70
+Karlskrona	qrlsqrwnh	SE	Blekinge	56.162	15.587	67
+Crotone	qrwtwnh	IT	Calabria	39.081	17.128	65
+Qurayyāt	qryat	OM	Muscat	23.263	58.920	63
+Qiryat Ata	qryyt ʼtʼ	IL	Haifa	32.811	35.113	63
+Karlstad	qrlstd	SE	Värmland	59.379	13.504	61
+Kırıkhan	qry khan	TR	Hatay	36.499	36.358	61
+Kırıkhan	qrykhan	TR	Hatay	36.499	36.358	61
+Craigavon	qryygbwn	GB	Northern Ireland	54.447	-6.387	59
+Carson City	qrswn syty	US	Nevada	39.164	-119.767	59
+Kırklareli	qrqlr ayly	TR	Kırklareli	41.735	27.225	58
+Kırklareli	qrqlrayly	TR	Kırklareli	41.735	27.225	58
+Görlitz	qrlytz	DE	Saxony	51.155	14.989	58
+Qiryat Motsqin	qryt mwzqwn	IL	Haifa	32.837	35.078	51
+Qiryat Motsqin	qryyt mwzqyn	IL	Haifa	32.837	35.078	51
+Grapevine	qrypwayn  tkzas	US	Texas	32.934	-97.078	51
+Qrendi		MT	Il-Qrendi	35.834	14.458	3

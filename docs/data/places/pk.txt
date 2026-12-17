@@ -1,0 +1,15 @@
+Beijing	pkn	CN	Beijing	39.907	116.397	18961
+Pyongyang	Pkhen'jan	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	Pkhenjan	KP	Pyongyang	39.034	125.754	3222
+Pyongyang	pkheniani	KP	Pyongyang	39.034	125.754	3222
+Pekanbaru	pkanbarw	ID	Riau	0.517	101.442	1168
+Pohang	Pkhokhan	KR	Gyeongsangbuk-do	36.029	129.365	492
+Phalaborwa	Pkhalaborva	ZA	Limpopo	-23.943	31.141	109
+Phagwāra	Pkhagvara	IN	Punjab	31.225	75.774	100
+P’yŏngsŏng	Pkhen'son	KP	South Pyongan	39.246	125.872	100
+Pickering	pkrng	CA	Ontario	43.900	-79.133	92
+Phuket	Pkhuket	TH	Phuket	7.891	98.398	79
+Peckham	pkam	GB	England	51.474	-0.070	72
+Phitsanulok	Pkhitsanulok	TH	Phitsanulok	16.825	100.259	63
+Phra Nakhon Si Ayutthaya	Pkhra Nakˌkhon Si Ajuttkhaja	TH	Phra Nakhon Si Ayutthaya	14.352	100.577	51
+Phetchabun	Pkhetchabun	TH	Phetchabun	16.419	101.161	51

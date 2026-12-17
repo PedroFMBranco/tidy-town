@@ -1,0 +1,223 @@
+Shenzhen	宝安	CN	Guangdong	22.546	114.068	17494
+Shenzhen	寶安	CN	Guangdong	22.546	114.068	17494
+Mumbai	孟买	IN	Maharashtra	19.073	72.883	12692
+Mumbai	孟買	IN	Maharashtra	19.073	72.883	12692
+Ningbo	宁波	CN	Zhejiang	29.878	121.549	3731
+Ningbo	宁波市	CN	Zhejiang	29.878	121.549	3731
+Ningbo	寧波	CN	Zhejiang	29.878	121.549	3731
+Ningbo	寧波市	CN	Zhejiang	29.878	121.549	3731
+Ankara	安卡拉	TR	Ankara	39.920	32.854	3517
+Baoshan	宝山	CN	Shanghai	31.408	121.490	2266
+Suzhou	宿州市	CN	Anhui	33.636	116.979	1648
+Baoji	宝鶏市	CN	Shaanxi	34.368	107.237	1438
+Baoji	宝鸡	CN	Shaanxi	34.368	107.237	1438
+Baoji	宝鸡市	CN	Shaanxi	34.368	107.237	1438
+Baoji	寶雞	CN	Shaanxi	34.368	107.237	1438
+Suqian	宿迁市	CN	Jiangsu	33.949	118.296	1438
+Yichang	宜昌	CN	Hubei	30.714	111.285	1350
+Yichang	宜昌市	CN	Hubei	30.714	111.285	1350
+Antananarivo	安塔那那利佛	MG	Analamanga	-18.914	47.536	1350
+Antalya	安塔利亚	TR	Antalya	36.908	30.696	1335
+Antalya	安塔利亞	TR	Antalya	36.908	30.696	1335
+Yixing	宜兴市	CN	Jiangsu	31.361	119.820	1286
+Yixing	宜城	CN	Jiangsu	31.361	119.820	1286
+Yixing	宜城街道	CN	Jiangsu	31.361	119.820	1286
+Amman	安曼	JO	Amman	31.955	35.945	1276
+Meerut	密拉特	IN	Uttar Pradesh	28.980	77.706	1223
+Anyang	安阳市	CN	Henan	36.096	114.383	1147
+Anyang	安陽市	CN	Henan	36.096	114.383	1147
+Prayagraj	安拉阿巴德	IN	Uttar Pradesh	25.445	81.843	1073
+Yichun	宜春	CN	Jiangxi	27.833	114.400	1046
+Yichun	宜春市	CN	Jiangxi	27.833	114.400	1046
+Xiaogan	孝感	CN	Hubei	30.927	113.922	908
+Xiaogan	孝感市	CN	Hubei	30.927	113.922	908
+Zhoushan	定海	CN	Zhejiang	29.989	122.205	883
+Zhoushan	定海区	CN	Zhejiang	29.989	122.205	883
+Ankang	安康	CN	Shaanxi	32.680	109.017	870
+Ankang	安康市	CN	Shaanxi	32.680	109.017	870
+Yibin	宜宾	CN	Sichuan	28.759	104.640	836
+Yibin	宜宾市	CN	Sichuan	28.759	104.640	836
+Yibin	宜賓	CN	Sichuan	28.759	104.640	836
+Yibin	宜賓市	CN	Sichuan	28.759	104.640	836
+Anqing	安庆	CN	Anhui	30.514	117.047	804
+Anqing	安庆市	CN	Anhui	30.514	117.047	804
+Anqing	安慶	CN	Anhui	30.514	117.047	804
+Anqing	安慶市	CN	Anhui	30.514	117.047	804
+Xuancheng	宣城市	CN	Anhui	30.953	118.755	774
+Anshun	安順	CN	Guizhou	26.250	105.933	765
+Anshun	安順市	CN	Guizhou	26.250	105.933	765
+Anshun	安顺市	CN	Guizhou	26.250	105.933	765
+Andijon	安集延	UZ	Andijan Region	40.783	72.351	748
+Mississauga	密西沙加	CA	Ontario	43.579	-79.658	718
+Yuncheng	安邑	CN	Shanxi	35.023	110.993	680
+Memphis	孟菲斯	US	Tennessee	35.150	-90.049	633
+Memphis	孟非斯	US	Tennessee	35.150	-90.049	633
+Contagem	孔塔任	BR	Minas Gerais	-19.932	-44.054	627
+Ansan-si	安山	KR	Gyeonggi-do	37.324	126.822	623
+Ansan-si	安山市	KR	Gyeonggi-do	37.324	126.822	623
+Milwaukee	密尔沃基	US	Wisconsin	43.039	-87.906	564
+Milwaukee	密爾沃基	US	Wisconsin	43.039	-87.906	564
+Antwerp	安特卫普	BE	Flanders	51.220	4.400	529
+Antwerp	安特衞普	BE	Flanders	51.220	4.400	529
+Utsunomiya	宇都宮	JP	Tochigi	36.567	139.883	519
+Utsunomiya	宇都宮市	JP	Tochigi	36.567	139.883	519
+Zhucheng	密州	CN	Shandong	35.995	119.397	499
+Jundiaí	容迪亞伊	BR	São Paulo	-23.186	-46.884	443
+Zagazig	宰加济格	EG	Sharqia	30.588	31.502	430
+Ningde	宁德	CN	Fujian	26.662	119.523	429
+Ningde	宁德市	CN	Fujian	26.662	119.523	429
+Dingxi	定西	CN	Gansu	35.571	104.623	421
+Dingxi	定西市	CN	Gansu	35.571	104.623	421
+Toyama	富山	JP	Toyama	36.700	137.217	416
+Toyama	富山市	JP	Toyama	36.700	137.217	416
+Miyazaki	宮崎	JP	Miyazaki	31.917	131.417	401
+Miyazaki	宮崎市	JP	Miyazaki	31.917	131.417	401
+Antofagasta	安托法加斯塔	CL	Antofagasta	-23.651	-70.398	401
+Antakya	安条克	TR	Hatay	36.207	36.157	399
+Ambato	安巴托	EC	Tungurahua Province	-1.249	-78.617	387
+Xuanhua	宣化	CN	Hebei	40.612	115.065	373
+Anaheim	安那罕	US	California	33.835	-117.915	351
+Ambon	安汶	ID	Maluku	-3.696	128.183	347
+Annaba	安纳巴	DZ	Annaba	36.900	7.767	343
+Phu Quoc	富國島	VN	An Giang	10.224	103.972	294
+Anchorage	安克拉治	US	Alaska	61.218	-149.900	290
+Antsirabe	安齐拉贝	MG	Vakinankaratra	-19.866	47.033	261
+Fuji	富士	JP	Shizuoka	35.167	138.683	245
+Fuji	富士市	JP	Shizuoka	35.167	138.683	245
+Angarsk	安加尔斯克	RU	Irkutsk Oblast	52.560	103.914	243
+Neyagawa	寝屋川	JP	Osaka	34.766	135.628	239
+Neyagawa	寝屋川市	JP	Osaka	34.766	135.628	239
+Teluk Intan	安顺	MY	Perak	4.022	101.021	233
+Teluk Intan	安顺市	MY	Perak	4.022	101.021	233
+Takarazuka	宝塚	JP	Hyōgo	34.799	135.357	226
+Takarazuka	宝塚市	JP	Hyōgo	34.799	135.357	226
+Takarazuka	寶塚市	JP	Hyōgo	34.799	135.357	226
+Sumbe	孫貝	AO	Kwanza Sul	-11.206	13.844	206
+Bhind	宾德	IN	Madhya Pradesh	26.567	78.787	198
+Uji	宇治	JP	Kyoto	34.890	135.803	193
+Uji	宇治市	JP	Kyoto	34.890	135.803	193
+Angren	安格連	UZ	Tashkent Region	41.017	70.144	191
+Anjō	安城	JP	Aichi	34.958	137.081	189
+Anjō	安城市	JP	Aichi	34.958	137.081	189
+Anda	安达	CN	Heilongjiang	46.449	125.302	181
+Anda	安达市	CN	Heilongjiang	46.449	125.302	181
+Anda	安达镇	CN	Heilongjiang	46.449	125.302	181
+Angra dos Reis	安格拉杜斯雷斯	BR	Rio de Janeiro	-23.007	-44.318	179
+Sittwe	实兑	MM	Rakhine	20.146	92.898	178
+Ube	宇部	JP	Yamaguchi	33.943	131.251	174
+Ube	宇部市	JP	Yamaguchi	33.943	131.251	174
+Ontario	安大略	US	California	34.063	-117.651	171
+Ning’er	宁洱	CN	Yunnan	23.041	101.037	163
+Anderlecht	安德莱赫特	BE	Brussels Capital	50.836	4.315	161
+Ang Mo Kio New Town	宏茂桥	SG		1.380	103.840	159
+Ang Mo Kio New Town	宏茂橋	SG		1.380	103.840	159
+Yizhou	宜州	CN	Guangxi	24.500	108.667	156
+Andong	安东市	KR	Gyeongsangbuk-do	36.568	128.730	153
+Andong	安東	KR	Gyeongsangbuk-do	36.568	128.730	153
+Andong	安東市	KR	Gyeongsangbuk-do	36.568	128.730	153
+Dingzhou	定州	CN	Hebei	38.515	114.987	153
+Moriguchi	守口	JP	Osaka	34.733	135.567	143
+Moriguchi	守口市	JP	Osaka	34.733	135.567	143
+Fullerton	富勒顿	US	California	33.870	-117.925	141
+Tondabayashichō	富田林	JP	Osaka	34.501	135.602	133
+Tondabayashichō	富田林市	JP	Osaka	34.501	135.602	133
+Tondabayashichō	富田林町	JP	Osaka	34.501	135.602	133
+Fujinomiya	富士宮	JP	Shizuoka	35.217	138.617	133
+Fujinomiya	富士宮市	JP	Shizuoka	35.217	138.617	133
+Dimitrovgrad	季米特洛夫格勒	RU	Ulyanovsk	54.214	49.618	132
+Kombolcha	孔博勒查	ET	Amhara	11.082	39.743	132
+Ampang	安邦	MY	Kuala Lumpur	3.150	101.767	126
+Uruma	宇流麻市	JP	Okinawa	26.376	127.859	125
+Baoshan	宝山	CN	Heilongjiang	46.575	131.393	124
+Fujairah	富吉拉	AE	Fujairah	25.116	56.341	119
+Amreli	安雷利	IN	Gujarat	21.600	71.212	118
+Ann Arbor	安娜堡	US	Michigan	42.278	-83.741	117
+Anliu	安流	CN	Guangdong	23.698	115.680	116
+Anliu	安流镇	CN	Guangdong	23.698	115.680	116
+Khon Kaen	孔敬	TH	Khon Kaen	16.447	102.833	114
+Antioch	安条克	US	California	38.005	-121.806	111
+Antioch	安條克	US	California	38.005	-121.806	111
+Anning	安宁	CN	Yunnan	24.923	102.485	107
+Anning	安宁市	CN	Yunnan	24.923	102.485	107
+Angoche	安戈謝	MZ	Nampula	-16.233	39.909	105
+Zonguldak	宗古爾達克	TR	Zonguldak Province	41.451	31.793	102
+Ginowan	宜野湾	JP	Okinawa	26.263	127.761	100
+Ginowan	宜野湾市	JP	Okinawa	26.263	127.761	100
+Ginowan	宜野灣市	JP	Okinawa	26.263	127.761	100
+Dhahran	宰赫兰	SA	Eastern Province	26.289	50.114	100
+Santiago de Compostela	孔波斯特拉的聖地牙哥	ES	Galicia	42.881	-8.546	100
+Munakata	宗像	JP	Fukuoka	33.796	130.559	97
+Muroran	室蘭	JP	Hokkaido	42.317	140.988	96
+Muroran	室蘭市	JP	Hokkaido	42.317	140.988	96
+Azumino	安曇野	JP	Nagano	36.288	137.887	94
+Yilan	宜蘭	TW	Taiwan	24.757	121.753	94
+Yilan	宜蘭市	TW	Taiwan	24.757	121.753	94
+Myitkyina	密支那	MM	Kachin State	25.383	97.396	91
+Hanting	寒亭	CN	Shandong	36.771	119.211	91
+Hanting	寒亭区	CN	Shandong	36.771	119.211	91
+Ancona	安科纳	IT	The Marches	43.607	13.510	90
+Fujin	富锦	CN	Heilongjiang	47.247	132.030	89
+Baixi	宜宾县	CN	Sichuan	28.700	104.549	88
+Fulham	富勒姆	GB	England	51.480	-0.199	87
+Fulham	富林	GB	England	51.480	-0.199	87
+Moriyama	守山	JP	Shiga	35.067	135.983	85
+Fuyu	富裕	CN	Heilongjiang	47.795	124.458	75
+Fuyu	富裕县	CN	Heilongjiang	47.795	124.458	75
+Fuyu	富裕镇	CN	Heilongjiang	47.795	124.458	75
+Missouri City	密蘇里城	US	Texas	29.619	-95.538	74
+Huangchuan	定城	CN	Henan	32.139	115.043	73
+Anlu	安陆	CN	Hubei	31.258	113.678	71
+Uwajima	宇和島	JP	Ehime	33.224	132.560	71
+Uwajima	宇和島市	JP	Ehime	33.224	132.560	71
+Fuyang	富阳	CN	Zhejiang	30.053	119.952	70
+Fuyang	富阳市	CN	Zhejiang	30.053	119.952	70
+Brossard	寶樂沙	CA	Quebec	45.450	-73.466	70
+Anseong	安城市	KR	Gyeonggi-do	37.011	127.270	69
+Moriya	守谷	JP	Ibaraki	35.933	140.000	69
+Moriya	守谷市	JP	Ibaraki	35.933	140.000	69
+Ninghai	宁海	CN	Zhejiang	29.289	121.425	68
+Ninghai	宁海县	CN	Zhejiang	29.289	121.425	68
+Amparo	安帕羅	BR	São Paulo	-22.701	-46.764	68
+Xiaolingwei	孝陵卫	CN	Jiangsu	32.032	118.854	66
+Xiaolingwei	孝陵卫街道	CN	Jiangsu	32.032	118.854	66
+Fenggang	宜黄县	CN	Jiangxi	27.546	116.215	65
+Tikhoretsk	季霍列茨克	RU	Krasnodar Krai	45.853	40.119	64
+Fulda	富尔达	DE	Hesse	50.552	9.675	64
+Baoqing	宝清	CN	Heilongjiang	46.325	132.190	63
+Tikhvin	季赫溫	RU	Leningradskaya Oblast'	59.639	33.526	62
+Bin Xian	宾县	CN	Heilongjiang	45.743	127.461	62
+Bin Xian	宾州	CN	Heilongjiang	45.743	127.461	62
+Bin Xian	宾州镇	CN	Heilongjiang	45.743	127.461	62
+Songkhla	宋卡	TH	Songkhla	7.199	100.595	62
+Songkhla	宋卡市	TH	Songkhla	7.199	100.595	62
+Zeist	宰斯特	NL	Utrecht	52.090	5.233	61
+Bensonhurst	宾臣墟	US	New York	40.602	-73.994	60
+Uki	宇城	JP	Kumamoto	32.622	130.662	60
+Antu	安图	CN	Jilin	43.102	128.908	59
+Antsalova	安察卢瓦	MG	Melaky	-18.667	44.617	58
+Antsalova	安察盧瓦	MG	Melaky	-18.667	44.617	58
+Dingtao	定陶	CN	Shandong	35.074	115.566	58
+Shenliu	安乡	CN	Hunan	29.414	112.164	58
+Shenliu	安乡城关镇	CN	Hunan	29.414	112.164	58
+Andradas	安德拉达斯	BR	Minas Gerais	-22.068	-46.569	57
+Pflugerville	富魯格維爾	US	Texas	30.439	-97.620	57
+Annaka	安中	JP	Gunma	36.330	138.896	57
+Annaka	安中市	JP	Gunma	36.330	138.896	57
+Ninghai	宁海	CN	Shandong	37.384	121.609	57
+Ninghai	宁海街道	CN	Shandong	37.384	121.609	57
+Ankeny	安克尼	US	Iowa	41.730	-93.606	57
+Yutan	宁乡县	CN	Hunan	28.258	112.560	55
+Miyakojima	宮古島	JP	Okinawa	24.790	125.311	55
+Miyakojima	宮古島市	JP	Okinawa	24.790	125.311	55
+Miryang	密陽市	KR	Gyeongsangnam-do	35.493	128.749	53
+Tomiya	富谷市	JP	Miyagi	38.393	140.886	52
+Antratsyt	安特拉齊特	UA	Luhansk	48.116	39.089	52
+Ānwén	安文	CN	Zhejiang	29.060	120.438	52
+Ānwén	安文镇	CN	Zhejiang	29.060	120.438	52
+Futtsu	富津	JP	Chiba	35.311	139.819	52
+Futtsu	富津市	JP	Chiba	35.311	139.819	52
+Miyako	宮古	JP	Iwate	39.647	141.941	51
+Miyako	宮古市	JP	Iwate	39.647	141.941	51
+Ambatondrazaka	安巴通德拉扎卡	MG	Alaotra Mangoro	-17.833	48.417	50
+Hanyuan	宁强	CN	Shaanxi	32.834	106.250	50
+Hanyuan	宁强县	CN	Shaanxi	32.834	106.250	50

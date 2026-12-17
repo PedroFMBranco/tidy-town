@@ -1,0 +1,226 @@
+Nairobi	內羅比	KE	Nairobi County	-1.283	36.817	4397
+Nairobi	内罗毕	KE	Nairobi County	-1.283	36.817	4397
+Lanzhou	兰州	CN	Gansu	36.057	103.840	4359
+Lanzhou	兰州市	CN	Gansu	36.057	103.840	4359
+Phoenix	凤凰城	US	Arizona	33.448	-112.074	1650
+Lu’an	六安	CN	Anhui	31.736	116.517	1644
+Lu’an	六安市	CN	Anhui	31.736	116.517	1644
+Santiago de Querétaro	克雷塔罗	MX	Querétaro	20.588	-100.388	1594
+Gwangju	光州	KR	Gwangju	35.155	126.916	1401
+Gwangju	光州市	KR	Gwangju	35.155	126.916	1401
+Gwangju	光州广域市	KR	Gwangju	35.155	126.916	1401
+Gwangju	光州広域市	KR	Gwangju	35.155	126.916	1401
+Gwangju	光州廣域市	KR	Gwangju	35.155	126.916	1401
+Guankou	关口	CN	Hunan	28.159	113.627	1380
+Liupanshui	六盘水市	CN	Guizhou	26.594	104.833	1321
+Liupanshui	六盤水	CN	Guizhou	26.594	104.833	1321
+Liupanshui	六盤水市	CN	Guizhou	26.594	104.833	1321
+Neijiang	內江	CN	Sichuan	29.584	105.062	1251
+Neijiang	内江	CN	Sichuan	29.584	105.062	1251
+Neijiang	内江市	CN	Sichuan	29.584	105.062	1251
+Krasnodar	克拉斯诺达尔	RU	Krasnodar Krai	45.045	38.982	900
+Kraków	克拉科夫	PL	Lesser Poland	50.061	19.937	817
+Petaling Jaya	八打灵再也	MY	Selangor	3.107	101.607	808
+Jeonju	全州	KR	Jeollabuk-do	35.825	127.148	638
+Jeonju	全州市	KR	Jeollabuk-do	35.825	127.148	638
+Kermanshah	克尔曼沙赫	IR	Kermanshah Province	34.314	47.065	621
+Cuttack	克塔克	IN	Odisha	20.465	85.879	610
+Kryvyy Rih	克里沃罗格	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	克雷維里格	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	克雷维里格	UA	Dnipropetrovsk	47.906	33.394	604
+Hachiōji	八王子	JP	Tokyo	35.656	139.324	579
+Hachiōji	八王子市	JP	Tokyo	35.656	139.324	579
+Kerman	克尔曼	IR	Kerman	30.283	57.079	578
+Kemerovo	克麥羅沃	RU	Kuzbass	55.354	86.104	559
+Kuantan	关丹	MY	Pahang	3.808	103.326	548
+Nellore	內洛爾	IN	Andhra Pradesh	14.450	79.987	548
+Van	凡城	TR	Van	38.495	43.383	525
+Basuo	八所	CN	Hainan	19.103	108.666	444
+Basuo	八所镇	CN	Hainan	19.103	108.666	444
+Christchurch	克赖斯特彻奇	NZ	Canterbury	-43.533	172.633	419
+Krugersdorp	克魯格斯多普	ZA	Gauteng	-26.086	27.775	379
+Cleveland	克利夫兰	US	Ohio	41.499	-81.695	365
+Cleveland	克里夫蘭	US	Ohio	41.499	-81.695	365
+Jizhou	冀州	CN	Hebei	37.551	115.569	362
+Gwangmyeong	光明市	KR	Gyeonggi-do	37.477	126.866	358
+Kyzylorda	克孜勒奧爾達	KZ	Kyzylorda	44.853	65.509	355
+Quelimane	克利馬內	MZ	Zambezia Province	-17.879	36.888	350
+Randburg	兰德堡	ZA	Gauteng	-26.094	28.001	337
+Wŏnsan	元山市	KP	Kangwŏn-do	39.153	127.444	329
+Xingyi	兴义	CN	Guizhou	25.096	104.906	323
+Xingyi	兴义市	CN	Guizhou	25.096	104.906	323
+Cluj-Napoca	克卢日-纳波卡	RO	Cluj County	46.767	23.600	287
+Kaili	凯里	CN	Guizhou	26.586	107.980	276
+Kaili	凯里市	CN	Guizhou	26.586	107.980	276
+Kaili	凱裡	CN	Guizhou	26.586	107.980	276
+Hakodate	函館	JP	Hokkaido	41.776	140.737	276
+Hakodate	函館市	JP	Hokkaido	41.776	140.737	276
+Neihu	內湖	TW	Taiwan	25.081	121.588	275
+Neihu	內湖區	TW	Taiwan	25.081	121.588	275
+Neihu	内湖区	TW	Taiwan	25.081	121.588	275
+Xingning	兴城	CN	Guangdong	24.148	115.723	274
+Xingning	兴城镇	CN	Guangdong	24.148	115.723	274
+Xingning	兴宁	CN	Guangdong	24.148	115.723	274
+Xingning	兴宁市	CN	Guangdong	24.148	115.723	274
+Yao	八尾	JP	Osaka	34.617	135.600	273
+Yao	八尾市	JP	Osaka	34.617	135.600	273
+Karamay	克拉玛依	CN	Xinjiang	45.585	84.887	261
+Karamay	克拉玛依市	CN	Xinjiang	45.585	84.887	261
+Karamay	克拉瑪依	CN	Xinjiang	45.585	84.887	261
+Nada	儋州市	CN	Hainan	19.521	109.579	257
+Kenema	凯内马	SL	Eastern Province	7.877	-11.190	255
+Woodlands	兀兰	SG		1.438	103.789	254
+Hachinohe	八戸	JP	Aomori	40.500	141.500	239
+Krefeld	克雷费尔德	DE	North Rhine-Westphalia	51.336	6.554	238
+Craiova	克拉約瓦	RO	Dolj	44.317	23.800	234
+Neuquén	内乌肯	AR	Neuquen	-38.951	-68.059	231
+Netanya	內坦亞	IL	Central District	32.333	34.859	228
+Netanya	内坦亚	IL	Central District	32.333	34.859	228
+Criciúma	克里西烏馬	BR	Santa Catarina	-28.677	-49.370	227
+Klerksdorp	克萊克斯多普	ZA	North West	-26.852	26.667	227
+Kremenchuk	克列緬丘格	UA	Poltava	49.063	33.405	225
+Kremenchuk	克列缅丘格	UA	Poltava	49.063	33.405	225
+Kropyvnytskyi	克洛佩夫尼茨基	UA	Kirovohrad	48.508	32.266	220
+Kharagpur	克勒格布爾	IN	West Bengal	22.340	87.325	220
+Quevedo	克韋多	EC	Los Ríos	-1.029	-79.463	214
+Rancagua	兰卡瓜	CL	O'Higgins Region	-34.169	-70.741	213
+Bade	八徳区	TW	Taiwan	24.930	121.284	209
+Bade	八德	TW	Taiwan	24.930	121.284	209
+Bade	八德區	TW	Taiwan	24.930	121.284	209
+Yunjinghong	允景洪	CN	Yunnan	22.015	100.798	206
+Gongheyong	共和涌	CN	Guangdong	22.759	113.795	205
+Zliten	兹利坦	LY	Misratah	32.467	14.569	204
+Yuen Long	元朗	HK	Yuen Long	22.445	114.026	200
+Yuen Long	元朗墟	HK	Yuen Long	22.445	114.026	200
+Yuen Long San Hui	元朗	HK	Yuen Long	22.433	114.033	200
+Yuen Long San Hui	元朗新墟	HK	Yuen Long	22.433	114.033	200
+Yachiyo	八千代	JP	Chiba	35.735	140.124	199
+Yachiyo	八千代市	JP	Chiba	35.735	140.124	199
+Lengshuijiang	冷水江	CN	Hunan	27.688	111.429	198
+Lengshuijiang	冷水江市	CN	Hunan	27.688	111.429	198
+Jijiang	几江	CN	Chongqing	29.290	106.250	197
+Jijiang	几江街道	CN	Chongqing	29.290	106.250	197
+Reims	兰斯	FR	Grand Est	49.265	4.029	197
+Kielce	凯尔采	PL	Świętokrzyskie	50.870	20.628	192
+Zlatoust	兹拉托乌斯特	RU	Chelyabinsk	55.172	59.655	191
+Kırıkkale	克勒克卡萊	TR	Kırıkkale	39.845	33.506	187
+Baishan	八道江	CN	Jilin	41.939	126.420	184
+Quetzaltenango	克薩爾特南戈	GT	Quetzaltenango	14.845	-91.523	181
+Neyveli	内伊韦利	IN	Tamil Nadu	11.609	79.499	179
+Fengcheng	凤城	CN	Chongqing	29.826	107.060	176
+Fengcheng	凤城街道	CN	Chongqing	29.826	107.060	176
+Croydon	克羅伊登	GB	England	51.383	-0.100	173
+Izumo	出雲	JP	Shimane	35.367	132.767	173
+Izumo	出雲市	JP	Shimane	35.367	132.767	173
+Klaipėda	克莱佩达	LT	Klaipėda County	55.707	21.139	172
+Yuen Long Kau Hui	元朗墟	HK	Yuen Long	22.448	114.032	170
+Yuen Long Kau Hui	元朗旧墟	HK	Yuen Long	22.448	114.032	170
+Yuen Long Kau Hui	元朗舊墟	HK	Yuen Long	22.448	114.032	170
+Clarksville	克拉克斯维尔	US	Tennessee	36.530	-87.359	167
+Kreuzberg	克罗伊茨贝格	DE	State of Berlin	52.500	13.403	153
+Cairns	凯恩斯	AU	Queensland	-16.924	145.766	153
+Cairns	凱恩斯	AU	Queensland	-16.924	145.766	153
+Kırşehir	克爾謝希爾	TR	Kırşehir	39.146	34.164	151
+Clermont-Ferrand	克莱蒙费朗	FR	Auvergne-Rhône-Alpes	45.780	3.087	148
+Kragujevac	克拉古耶瓦茨	RS	Central Serbia	44.017	20.917	147
+Iruma	入間	JP	Saitama	35.818	139.368	147
+Iruma	入間市	JP	Saitama	35.818	139.368	147
+Naperville	內珀維爾	US	Illinois	41.786	-88.147	147
+Krishnanagar	克里斯赫纳纳加尔	IN	West Bengal	23.406	88.491	146
+Kaithal	凯塔尔	IN	Haryana	29.802	76.400	145
+Kaithal	凱塔爾	IN	Haryana	29.802	76.400	145
+Kairouan	凯鲁万	TN	Kairouan	35.678	10.096	139
+Crato	克拉图	BR	Ceará	-7.234	-39.409	139
+Liuzhi	六枝	CN	Guizhou	26.234	105.426	139
+Negombo	內貢博	LK	Western Province	7.208	79.836	137
+Negombo	内贡博	LK	Western Province	7.208	79.836	137
+Zhalantun	兴华	CN	Inner Mongolia	48.009	122.737	132
+Zhalantun	兴华街道	CN	Inner Mongolia	48.009	122.737	132
+Zwolle	兹沃勒	NL	Overijssel	52.513	6.094	130
+Crawley	克劳利	GB	England	51.113	-0.183	124
+Honmachi	八代市	JP	Kumamoto	32.504	130.600	123
+Clearwater	克利爾沃特	US	Florida	27.966	-82.800	117
+Kristiansand	克里斯蒂安桑	NO	Agder	58.147	7.996	117
+Kroonstad	克龍斯塔德	ZA	Free State	-27.650	27.235	117
+Kyzyl	克孜勒	RU	Republic of Tyva	51.711	94.438	117
+Neili	內壢	TW	Taiwan	24.973	121.261	113
+Taonan	光明	CN	Jilin	45.333	122.785	113
+Youkaichi	八日市市	JP	Shiga	35.116	136.198	113
+Lansing	兰辛	US	Michigan	42.733	-84.556	113
+Wuzhishan	冲山	CN	Hainan	18.782	109.501	112
+Wuzhishan	冲山镇	CN	Hainan	18.782	109.501	112
+Mbombela	内尔斯普雷特	ZA	Mpumalanga	-25.475	30.969	110
+Kecskemét	凯奇凯梅特	HU	Bács-Kiskun	46.906	19.691	110
+Clovis	克洛维斯	US	California	36.825	-119.703	104
+Queluz	克盧什	PT	Lisbon	38.757	-9.255	103
+Klagenfurt am Wörthersee	克拉根福	AT	Carinthia	46.625	14.305	100
+Kaiserslautern	凯撒斯劳滕	DE	Rheinland-Pfalz	49.443	7.772	99
+Xingguo	兴国	CN	Gansu	34.859	105.669	95
+Yashio	八潮	JP	Saitama	35.823	139.839	93
+Krasnogorsk	克拉斯諾戈爾斯克	RU	Moscow Oblast	55.819	37.330	93
+Lengshuitan	冷水滩	CN	Hunan	26.411	111.596	89
+Clifton	克利夫頓	US	New Jersey	40.858	-74.164	86
+Créteil	克雷泰伊	FR	Île-de-France	48.793	2.466	85
+Kraljevo	克拉列沃	RS	Central Serbia	43.726	20.689	83
+Cruzeiro	克鲁赛罗	BR	São Paulo	-22.573	-44.971	83
+Cranston	克兰斯顿	US	Rhode Island	41.780	-71.437	81
+Klin	克林	RU	Moscow Oblast	56.332	36.729	81
+Kairāna	凯拉纳	IN	Uttar Pradesh	29.395	77.205	80
+Kairāna	凱拉納	IN	Uttar Pradesh	29.395	77.205	80
+Zrenjanin	兹雷尼亚宁	RS	Vojvodina	45.384	20.382	80
+Kropotkin	克魯泡特金	RU	Krasnodar Krai	45.437	40.570	80
+Neelankarai	內埃蘭卡賴	IN	Tamil Nadu	12.950	80.259	77
+Neelankarai	内埃兰卡赖	IN	Tamil Nadu	12.950	80.259	77
+Crewe	克魯	GB	England	53.098	-2.442	76
+Nevşehir	內夫謝希爾	TR	Nevşehir Province	38.625	34.712	76
+Kruševac	克鲁舍瓦茨	RS	Central Serbia	43.580	21.334	75
+Keren	克伦	ER	Anseba	15.778	38.451	75
+Kharar	克勒尔	IN	Punjab	30.746	76.647	74
+Kharar	克勒爾	IN	Punjab	30.746	76.647	74
+Necochea	內科切阿	AR	Buenos Aires	-38.554	-58.740	74
+Lanxi	兰西	CN	Heilongjiang	46.258	126.281	73
+Lanxi	兰西县	CN	Heilongjiang	46.258	126.281	73
+Lanxi	兰西镇	CN	Heilongjiang	46.258	126.281	73
+Gongju	公州	KR	Chungcheongnam-do	36.456	127.125	72
+Gongju	公州市	KR	Chungcheongnam-do	36.456	127.125	72
+Licheng	凓城	CN	Jiangsu	31.428	119.484	72
+Licheng	凓城镇	CN	Jiangsu	31.428	119.484	72
+Landshut	兰茨胡特	DE	Bavaria	48.530	12.162	72
+Yawata	八幡	JP	Kyoto	34.870	135.703	72
+Yawata	八幡市	JP	Kyoto	34.870	135.703	72
+Krishnagiri	克里斯赫纳吉里	IN	Tamil Nadu	12.519	78.214	71
+Cremona	克雷莫納	IT	Lombardy	45.133	10.021	71
+Rancho Cordova	兰乔科尔多瓦	US	California	38.589	-121.303	71
+Kladno	克拉德诺	CZ	Central Bohemia	50.147	14.103	70
+Yachimata	八街	JP	Chiba	35.650	140.317	69
+Yachimata	八街市	JP	Chiba	35.650	140.317	69
+Knysna	克尼斯納	ZA	Western Cape	-34.036	23.047	69
+Pingzhuang	元宝山区	CN	Inner Mongolia	42.037	119.289	67
+Kstovo	克斯托沃	RU	Nizhny Novgorod Oblast	56.148	44.199	67
+Napier	內皮爾	NZ	Hawke's Bay Region	-39.493	176.912	66
+Klintsy	克林齊	RU	Bryansk Oblast	52.760	32.239	66
+Muling	八面通	CN	Heilongjiang	44.916	130.517	66
+Gushikawa	具志川	JP	Okinawa	26.359	127.867	65
+Gushikawa	具志川市	JP	Okinawa	26.359	127.867	65
+Khatauli	克道利	IN	Uttar Pradesh	29.278	77.733	65
+Crotone	克羅托內	IT	Calabria	39.081	17.128	65
+Kerpen	克尔彭	DE	North Rhine-Westphalia	50.870	6.697	64
+Caicó	凯科	BR	Rio Grande do Norte	-6.458	-37.098	61
+Yame	八女	JP	Fukuoka	33.228	130.649	61
+Cristalina	克里斯塔利娜	BR	Goiás	-16.768	-47.615	60
+Lancaster	兰开斯特	US	Pennsylvania	40.038	-76.306	59
+Craigavon	克雷加文	GB	Northern Ireland	54.447	-6.387	59
+Kırklareli	克爾克拉雷利	TR	Kırklareli	41.735	27.225	58
+Zgierz	兹盖日	PL	Łódź Voivodeship	51.856	19.406	58
+Krymsk	克雷姆斯克	RU	Krasnodar Krai	44.926	37.990	58
+Kettering	凱特靈	GB	England	52.398	-0.726	57
+Netivot	內提沃特	IL	Southern District	31.423	34.589	56
+Zvyahel	兹维亚赫尔	UA	Zhytomyr Oblast	50.591	27.609	56
+Klimovsk	克利莫夫斯克	RU	Moscow Oblast	55.364	37.530	55
+Bhamo	八莫	MM	Kachin State	24.253	97.234	55
+Krasnokamensk	克拉斯諾卡緬斯克	RU	Zabaykalskiy (Transbaikal) Kray	50.093	118.032	54
+Wulingyuan	军地坪	CN	Hunan	29.349	110.544	53
+Krasnokamsk	克拉斯諾卡姆斯克	RU	Perm Krai	58.079	55.756	53
+Izumi	出水	JP	Kagoshima	32.083	130.367	52
+Clamart	克拉马	FR	Île-de-France	48.803	2.267	51
+Hikari	光市	JP	Yamaguchi	33.955	131.950	51

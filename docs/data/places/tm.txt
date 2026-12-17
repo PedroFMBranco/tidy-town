@@ -1,0 +1,26 @@
+Tampa	tmpa  flwryda	US	Florida	27.948	-82.458	415
+Tampa	tmph	US	Florida	27.948	-82.458	415
+Tambov	tmbwb	RU	Tambov Oblast	52.736	41.441	294
+Tambov	tmbwf	RU	Tambov Oblast	52.736	41.441	294
+Tampere	tmprh	FI	Pirkanmaa	61.499	23.787	261
+Timişoara	tmshwar	RO	Timiș County	45.754	21.226	251
+Temuco	tmwkw	CL	Araucania	-38.736	-72.597	238
+Tempe	tmb	US	Arizona	33.415	-111.909	176
+Tempe	tmpy  aryzwna	US	Arizona	33.415	-111.909	176
+Temirtau	tmyrtaw	KZ	Karaganda	50.052	72.955	171
+Tema	tma	GH	Greater Accra	5.670	-0.017	156
+Tema	tmh	GH	Greater Accra	5.670	-0.017	156
+Tambacounda	tmbakwnda	SN	Tambacounda	13.771	-13.667	149
+Temecula	tmwkwla  kalyfrnya	US	California	33.494	-117.148	110
+Ţimā	tma	EG	Sohag	26.908	31.435	101
+Temixco	tmykskw	MX	Morelos	18.846	-99.224	98
+Timbuktu	tmbktw	ML	Tombouctou	16.773	-3.007	84
+Tamanghasset	tmnghst	DZ	Tamanrasset	22.785	5.523	82
+Tamanghasset	tmnrast	DZ	Tamanrasset	22.785	5.523	82
+Temple	tmbl	US	Texas	31.098	-97.343	72
+Temple	tmpl	US	Texas	31.098	-97.343	72
+Temple	tmpl  tgzas	US	Texas	31.098	-97.343	72
+Temple	tmpl  tkzas	US	Texas	31.098	-97.343	72
+Tempelhof	tmplhwp	DE	State of Berlin	52.467	13.400	62
+Tmourghout		MA	Fes-Meknes	33.907	-4.027	1
+Tmaň		CZ	Central Bohemia	49.907	14.034	1

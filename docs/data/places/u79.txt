@@ -1,0 +1,142 @@
+Fuzhou	福州	CN	Fujian	26.061	119.306	4094
+Fuzhou	福州市	CN	Fujian	26.061	119.306	4094
+Fortaleza	福塔雷萨	BR	Ceará	-3.717	-38.543	2400
+Fortaleza	福塔雷薩	BR	Ceará	-3.717	-38.543	2400
+Córdoba	科尔多瓦	AR	Cordoba	-31.406	-64.189	2107
+Conakry	科納克里	GN	Conakry	9.538	-13.677	1928
+Fukuoka	福岡	JP	Fukuoka	33.600	130.417	1612
+Fukuoka	福岡市	JP	Fukuoka	33.600	130.417	1612
+Kobe	神戶	JP	Hyōgo	34.691	135.183	1525
+Kobe	神户市	JP	Hyōgo	34.691	135.183	1525
+Kobe	神戸	JP	Hyōgo	34.691	135.183	1525
+Kobe	神戸市	JP	Hyōgo	34.691	135.183	1525
+Konya	科尼亞	TR	Konya	37.871	32.485	1434
+Köln	科隆	DE	North Rhine-Westphalia	50.933	6.950	1025
+Kota	科塔	IN	Rajasthan	25.183	75.839	1002
+Cochabamba	科恰班巴	BO	Cochabamba	-17.382	-66.160	841
+Tyumen	秋明	RU	Tyumen Oblast	57.152	65.527	768
+Qinhuangdao	秦皇岛	CN	Hebei	39.941	119.589	760
+Qinhuangdao	秦皇岛市	CN	Hebei	39.941	119.589	760
+Qinhuangdao	秦皇島	CN	Hebei	39.941	119.589	760
+Qinhuangdao	秦皇島市	CN	Hebei	39.941	119.589	760
+Cotonou	科托努	BJ	Littoral	6.365	2.418	679
+Kozhikode	科泽科德	IN	Kerala	11.248	75.780	550
+Fukuyama	福山	JP	Hiroshima	34.483	133.367	469
+Fukuyama	福山市	JP	Hiroshima	34.483	133.367	469
+Colorado Springs	科罗拉多斯普林斯	US	Colorado	38.834	-104.821	457
+Korhogo	科霍戈	CI	Savanes District	9.458	-5.630	441
+Corrientes	科连特斯	AR	Corrientes	-27.468	-58.834	346
+Córdoba	科爾多瓦	ES	Andalusia	37.892	-4.773	326
+Corpus Christi	科珀斯克里斯蒂	US	Texas	27.801	-97.396	316
+Akita	秋田	JP	Akita	39.717	140.117	308
+Akita	秋田市	JP	Akita	39.717	140.117	308
+Fukushima	福島	JP	Fukushima	37.750	140.467	294
+Fukushima	福島市	JP	Fukushima	37.750	140.467	294
+Xiuying	秀英	CN	Hainan	20.001	110.294	290
+Kostroma	科斯特羅馬	RU	Kostroma Oblast	57.766	40.928	277
+Fukui-shi	福井	JP	Fukui	36.064	136.223	262
+Fukui-shi	福井市	JP	Fukui	36.064	136.223	262
+Tongliao	科尔沁区	CN	Inner Mongolia	43.612	122.265	261
+Košice	科希策	SK	Košice Region	48.714	21.258	225
+Cork	科克	IE	Munster	51.898	-8.471	224
+Formosa	福莫萨	AR	Formosa	-26.185	-58.173	222
+Cobán	科萬	GT	Alta Verapaz	15.470	-90.375	212
+Konibodom	科尼博多姆	TJ	Sughd	40.294	70.431	211
+Córdoba	科爾多瓦	MX	Veracruz	18.884	-96.926	205
+Koronadal	科罗纳达尔	PH	Soccsksargen	6.503	124.847	202
+Fuding	福鼎	CN	Fujian	27.327	120.214	192
+Fort Collins	科林斯堡	US	Colorado	40.585	-105.084	171
+Corona	科洛納	US	California	33.875	-117.566	164
+Corona	科洛纳	US	California	33.875	-117.566	164
+Hadano	秦野	JP	Kanagawa	35.371	139.224	164
+Hadano	秦野市	JP	Kanagawa	35.371	139.224	164
+Coquimbo	科金博	CL	Coquimbo Region	-29.953	-71.339	161
+Fu’an	福安	CN	Fujian	27.091	119.644	154
+Fu’an	福安市	CN	Fujian	27.091	119.644	154
+Kovrov	科夫罗夫	RU	Vladimir Oblast	56.358	41.319	154
+Koforidua	科福里杜亞	GH	Eastern	6.094	-0.259	151
+Kokshetau	科克舍套	KZ	Aqmola	53.284	69.394	151
+Kolomna	科洛姆纳	RU	Moscow Oblast	55.071	38.784	148
+Colina	科利纳	CL	Santiago Metropolitan	-33.204	-70.675	146
+Coimbra	科英布拉	PT	Coimbra	40.207	-8.420	141
+Korolev	科羅廖夫	RU	Moscow Oblast	55.914	37.826	140
+Kolpino	科爾皮諾	RU	St. Petersburg	59.751	30.589	139
+Fuji	福集	CN	Sichuan	29.148	105.374	132
+Colchester	科尔切斯特	GB	England	51.889	0.904	130
+Colchester	科赤斯特	GB	England	51.889	0.904	130
+Coral Springs	科勒爾斯普林斯	US	Florida	26.271	-80.271	129
+Copiapó	科皮亞波	CL	Atacama	-27.367	-70.332	129
+Koidu	科伊杜	SL	Eastern Province	8.644	-10.971	128
+Xiangcheng	祥城	CN	Yunnan	25.467	100.562	122
+Formosa	福莫薩	BR	Goiás	-15.537	-47.334	116
+Costa Mesa	科斯塔梅薩	US	California	33.641	-117.919	113
+Coronel	科羅內爾	CL	Biobio	-37.034	-73.140	108
+Koszalin	科沙林	PL	West Pomerania	54.194	16.172	107
+Koblenz	科布倫茨	DE	Rheinland-Pfalz	50.354	7.579	107
+Coatepeque	科阿特佩克	GT	Quetzaltenango	14.704	-91.864	105
+Zhonghe	秀山土家族苗族自治县	CN	Chongqing	28.450	108.989	105
+Kohima	科希马	IN	Nagaland	25.675	94.111	99
+Lubu	禄步	CN	Guangdong	23.172	112.283	96
+Lubu	禄步镇	CN	Guangdong	23.172	112.283	96
+Kamisu	神栖	JP	Ibaraki	35.897	140.667	95
+Kamisu	神栖市	JP	Ibaraki	35.897	140.667	95
+Xingguo	秦安县	CN	Gansu	34.859	105.669	95
+Kovilpatti	科维尔帕蒂	IN	Tamil Nadu	9.172	77.870	95
+Fall River	福尔里弗	US	Massachusetts	41.701	-71.155	94
+Plantation	种植园	US	Florida	26.134	-80.232	93
+Yuzhou	禹州	CN	Henan	34.155	113.468	88
+Como	科莫	IT	Lombardy	45.808	9.083	85
+Konotop	科諾托普	UA	Sumy	51.233	33.200	85
+Cottbus	科特布斯	DE	Brandenburg	51.758	14.329	85
+Coslada	科斯拉达	ES	Madrid	40.424	-3.561	82
+Konin	科寧	PL	Greater Poland	52.223	18.251	81
+Xiugu	秀谷	CN	Jiangxi	27.911	116.776	81
+Xiugu	秀谷镇	CN	Jiangxi	27.911	116.776	81
+Kōtari	神足	JP	Kyoto	34.921	135.705	81
+Coffs Harbour	科夫斯港	AU	New South Wales	-30.296	153.114	79
+Kouvola	科沃拉	FI	Kymenlaakso	60.867	26.700	78
+Colón	科隆	PA	Colón	9.360	-79.900	78
+Fukuchiyama	福知山	JP	Kyoto	35.300	135.117	77
+Fukuchiyama	福知山市	JP	Kyoto	35.300	135.117	77
+Akihabara	秋葉原	JP	Tokyo	35.698	139.773	77
+Mineralnye Vody	礦水城	RU	Stavropol Kray	44.210	43.135	76
+Kortrijk	科特赖克	BE	Flanders	50.828	3.265	74
+Fuengirola	福恩吉罗拉	ES	Andalusia	36.540	-4.625	71
+Khopoli	科波利	IN	Maharashtra	18.786	73.346	71
+Gion	祇園	JP	Hiroshima	34.433	132.467	69
+Formiga	福米加	BR	Minas Gerais	-20.464	-45.426	68
+Corby	科爾比	GB	England	52.496	-0.689	68
+Fuqing	福清	CN	Fujian	25.729	119.375	67
+Fukutsu	福津	JP	Fukuoka	33.783	130.491	67
+Folkestone	福克斯通	GB	England	51.082	1.167	66
+Qingyang	福山	CN	Shandong	37.496	121.258	66
+Qingyang	福山区	CN	Shandong	37.496	121.258	66
+Colmar	科尔马	FR	Grand Est	48.081	7.356	65
+Kopargaon	科帕尔加奥恩	IN	Maharashtra	19.882	74.476	65
+Kopargaon	科帕尔嘎安	IN	Maharashtra	19.882	74.476	65
+Kopargaon	科帕爾嘎安	IN	Maharashtra	19.882	74.476	65
+Colón	科隆	CU	Matanzas Province	22.721	-80.904	64
+Kolding	科靈	DK	South Denmark	55.490	9.472	62
+Korosten	科羅斯堅	UA	Zhytomyr Oblast	50.951	28.639	61
+Chichibu	秩父	JP	Saitama	35.990	139.076	61
+Chichibu	秩父市	JP	Saitama	35.990	139.076	61
+Hereford	禧福	GB	England	52.057	-2.715	60
+Kuwait City	科威特市	KW	Al Asimah	29.367	47.974	60
+Kotlas	科特拉斯	RU	Arkhangelskaya	61.257	46.654	59
+Korçë	科尔察	AL	Korçë County	40.619	20.781	58
+Kokomo	科科莫	US	Indiana	40.486	-86.134	58
+Kogalym	科加雷姆	RU	Khanty-Mansia	62.265	74.479	58
+Fussa	福生	JP	Tokyo	35.737	139.324	57
+Fussa	福生市	JP	Tokyo	35.737	139.324	57
+Forest	福雷	BE	Brussels Capital	50.817	4.328	56
+Corvallis	科瓦利斯	US	Oregon	44.565	-123.262	56
+Qishan	祁山	CN	Anhui	29.844	117.719	56
+Kottayam	科特塔耶姆	IN	Kerala	9.587	76.521	55
+Colton	科尔顿	US	California	34.074	-117.314	55
+Colton	科爾頓	US	California	34.074	-117.314	55
+Sau Mau Ping	秀茂坪	HK	Kwun Tong District	22.320	114.235	54
+Colcapirhua	科爾卡皮爾瓦	BO	Cochabamba	-17.386	-66.238	53
+Kobryn	科布林	BY	Brest	52.212	24.356	52
+Agustín Codazzi	科達齊	CO	Cesar Department	10.037	-73.236	51
+Coral Gables	科勒尔盖布尔斯	US	Florida	25.721	-80.268	51
+Kotka	科特卡	FI	Kymenlaakso	60.466	26.946	50

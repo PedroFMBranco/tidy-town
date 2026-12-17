@@ -1,0 +1,62 @@
+Shijiazhuang	S'-tia-cuang	CN	Hebei	38.041	114.479	5758
+Shiyan	S-jen	CN	Hubei	32.648	110.778	3460
+Ciudad Juárez	S'judad-Khuarehs	MX	Chihuahua	31.720	-106.461	1512
+Ciudad Juárez	S'judad-Khuares	MX	Chihuahua	31.720	-106.461	1512
+Ciudad Guayana	S'judad-Guajana	VE	Bolívar	8.351	-62.641	978
+Siping	S-pching	CN	Jilin	43.161	124.378	628
+Ciudad López Mateos	S'judad-Lopes-Mateus	MX	México	19.544	-99.234	489
+Skopje	s ko peiy	MK	Grad Skopje	41.996	21.431	475
+The Hague	's-Gravenhage	NL	South Holland	52.077	4.299	474
+Ciudad Bolívar	S'judad-Balivar	VE	Bolívar	8.124	-63.547	413
+Ciudad Bolívar	S'judad-Bolivar	VE	Bolívar	8.124	-63.547	413
+Ciudad Victoria	S'judad-Viktorija	MX	Tamaulipas	23.741	-99.144	332
+Smolensk	s mo len skh	RU	Smolensk Oblast	54.778	32.051	330
+Ciudad Obregón	S'judad Obregon	MX	Sonora	27.486	-109.941	329
+Ciudad del Este	S'judad-del'-Ehste	PY	Alto Paraná Department	-25.504	-54.651	302
+Ciudad del Este	S'judad-del'-Este	PY	Alto Paraná Department	-25.504	-54.651	302
+Swansea	s wxn si	GB	Wales	51.621	-3.943	300
+Sfax	s fak s	TN	Sfax Governorate	34.741	10.760	281
+Strasbourg	s thra sbur	FR	Grand Est	48.584	7.746	275
+Ciudad Ojeda	S'judad-Okheda	VE	Zulia	10.202	-71.315	240
+Ciudad Lineal	S'judad-Lineal'	ES	Madrid	40.445	-3.651	228
+Ciudad Acuña	S'judad-Akun'ja	MX	Coahuila	29.323	-100.952	216
+Swindon	s win dan	GB	England	51.558	-1.781	202
+Ciudad Madero	S'judad-Madero	MX	Tamaulipas	22.247	-97.837	197
+Ciudad del Carmen	S'judad-del'-Karmen	MX	Campeche	18.646	-91.830	191
+Cienfuegos	S'enfuegos	CU	Cienfuegos Province	22.147	-80.448	187
+Cienfuegos	S'enfuehgas	CU	Cienfuegos Province	22.147	-80.448	187
+Cienfuegos	S'enfuehgos	CU	Cienfuegos Province	22.147	-80.448	187
+Mohali	S.A.S. Nagar	IN	Punjab	30.680	76.722	167
+'s-Hertogenbosch		NL	North Brabant	51.699	5.304	161
+'s-Hertogenbosch	's Bosch	NL	North Brabant	51.699	5.304	161
+Ciego de Ávila	S'ego-de-Avila	CU	Ciego de Ávila Province	21.842	-78.760	142
+Zwolle	s wol lex	NL	Overijssel	52.513	6.094	130
+Ciudad Guzmán	S'judad-Gusman	MX	Jalisco	19.704	-103.464	112
+Ventura	S B Ventura	US	California	34.278	-119.293	97
+San Sebastián de los Reyes	S.S. de los Reyes	ES	Madrid	40.556	-3.627	76
+Ciudad Real	S'judad-Real'	ES	Castille-La Mancha	38.986	-3.929	75
+Ciudad Real	S'judad-Rehal'	ES	Castille-La Mancha	38.986	-3.929	75
+Stargard	s tar kard chche ching ski	PL	West Pomerania	53.337	15.050	71
+Södertälje	S'odertale	SE	Stockholm	59.196	17.625	71
+Södertälje	S'odertele	SE	Stockholm	59.196	17.625	71
+Södertälje	S'odertelie	SE	Stockholm	59.196	17.625	71
+Ciudad Hidalgo	S'judad-Idal'go	MX	Michoacán	19.690	-100.555	61
+Stourbridge	s tea r bridc	GB	England	52.456	-2.143	57
+Snizhne	S'njazhnoe	UA	Donetsk	48.023	38.762	56
+Mikkeli	S:t Michel	FI	South Savo	61.689	27.272	52
+'s-Gravenzande		NL	South Holland	52.002	4.165	19
+s'Arenal		ES	Balearic Islands	39.500	2.750	10
+'s-Gravenland		NL	South Holland	51.923	4.553	10
+s-Gravendeel		NL	South Holland	51.780	4.617	9
+S. Rayavaram		IN	Andhra Pradesh	17.455	82.806	7
+'s-Gravenwezel		BE	Flanders	51.263	4.561	6
+'s-Heerenberg		NL	Gelderland	51.877	6.259	5
+S.P. in Palazzi		IT	Tuscany	43.328	10.509	3
+'s Gravenmoer		NL	North Brabant	51.656	4.941	2
+'s-Gravenvoeren		BE	Flanders	50.759	5.761	1
+`s-Graveland		NL	North Holland	52.238	5.122	1
+S'Agaró		ES	Catalonia	41.794	3.054	1
+S.Antonio dei Lazzari		IT	Molise	41.577	14.671	1
+'s Herenelderen		BE	Flanders	50.809	5.501	1
+S.Maria Fiumicello		IT	Basilicate	40.032	15.842	1
+S’ang		KH	Kandal	11.361	105.008	0

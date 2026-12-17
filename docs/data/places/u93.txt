@@ -1,0 +1,17 @@
+Jinzhou	錦州	CN	Liaoning	41.108	121.142	1524
+Jinzhou	錦州市	CN	Liaoning	41.108	121.142	1524
+Zhenjiang	鎮江	CN	Jiangsu	32.211	119.455	951
+Sikasso	錫卡索	ML	Sikasso	11.318	-5.667	349
+Chānda	錢德拉布爾	IN	Maharashtra	19.951	79.295	328
+Sivas	錫瓦斯	TR	Sivas	39.748	37.016	264
+Sylhet	錫爾赫特市	BD	Sylhet Division	24.899	91.872	237
+Sirjan	錫爾詹	IR	Kerman	29.451	55.681	200
+Kamakura	鎌倉	JP	Kanagawa	35.311	139.547	173
+Kamakura	鎌倉市	JP	Kanagawa	35.311	139.547	173
+Sibiu	錫比烏	RO	Sibiu County	45.800	24.150	134
+Silifke	錫利夫凱	TR	Mersin	36.378	33.934	133
+Zipaquirá	錫帕基拉	CO	Cundinamarca	5.022	-74.005	130
+Cedar Rapids	錫達拉皮茲	US	Iowa	42.008	-91.644	130
+Siirt	錫爾特	TR	Siirt	37.929	41.941	114
+Kamagaya	鎌ケ谷	JP	Chiba	35.770	140.002	110
+Silvan	錫爾萬	TR	Diyarbakır Province	38.137	41.008	66

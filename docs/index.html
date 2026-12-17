@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tidy town: every building in a square km, lined up by size</title>
+<meta name="description" content="Pick any square kilometre on Earth. Every mapped building in it lifts off the map and lands in rows, biggest first.">
+<meta property="og:type" content="website"><meta property="og:title" content="Tidy town"><meta property="og:description" content="Pick any square kilometre on Earth. Every mapped building in it lifts off the map and lands in rows, biggest first."><meta property="og:url" content="https://tidy-town.coldlabs.app/"><meta property="og:image" content="https://tidy-town.coldlabs.app/preview.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0d0f14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23171a22'/%3E%3Cpath fill='%23ff4a6a' d='M5 6h14v8H5z'/%3E%3Cpath fill='%23ffb43c' d='M21 8h6v6h-6zM5 16h7v5H5z'/%3E%3Cpath fill='%23f2f0c4' d='M14 16h6v5h-6zM22 16h5v5h-5z'/%3E%3Cpath fill='%2335d0c4' d='M5 23h4v4H5zM11 23h4v4h-4zM17 23h4v4h-4zM23 23h4v4h-4z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/maplibre-gl.css"><link rel="stylesheet" href="style.css">
+</head><body>
+<header><h1>Tidy town</h1><p>Every mapped building in one square km, taken off the map and put in rows.</p></header>
+<main id="stage" data-view="map">
+  <div id="map" aria-label="Map. Move it to put a place inside the square."></div>
+  <div id="square" aria-hidden="true"><span>1 km</span></div>
+  <canvas id="town" role="img" aria-label=""></canvas>
+  <div id="tip" hidden></div>
+  <div id="find"><input id="q" type="search" placeholder="Find a town" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="hits" aria-label="Find a town, or type a latitude and longitude"><button id="near" type="button" title="Use my location" aria-label="Use my location"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="5"/><path d="M10 1.500v3.500M10 15v3.500M1.500 10H5M15 10h3.500"/></svg></button><ul id="hits" role="listbox" hidden></ul></div>
+  <div id="note" role="status" hidden><p></p><i></i><button type="button" hidden>Try again</button></div>
+  <div id="dock">
+    <button id="tidy" class="main" type="button" hidden>Tidy this square</button>
+    <div id="view" class="seg" role="radiogroup" aria-label="View"><label><input type="radio" name="view" value="map" checked><span>Map</span></label><label><input type="radio" name="view" value="rows"><span>Rows</span></label></div>
+    <button id="again" type="button" hidden>Play again</button>
+  </div>
+</main>
+<aside id="panel" aria-label="The buildings">
+  <section id="facts"><h2 id="name"></h2><p id="count"><b></b> <span></span></p><p id="sizes"></p><div id="notes"></div></section>
+  <section><h3>Sort by</h3><div id="sort" class="seg" role="radiogroup" aria-label="Sort by"><label><input type="radio" name="sort" value="size" checked><span>Size</span></label><label><input type="radio" name="sort" value="shape"><span>Shape</span></label><label><input type="radio" name="sort" value="direction"><span>Direction</span></label></div><p id="means"></p>
+    <div id="legend"><i></i><span>10 m²</span><span>100 m²</span><span>1,000 m²</span><span>10,000 m²</span></div></section>
+  <section id="keep"><button id="png" class="main" type="button">Save PNG</button><button id="link" type="button">Copy link</button></section>
+  <div id="more"></div>
+  <section><h3>Try one</h3><div id="cities"></div></section>
+  <section id="about"><h3>About</h3>
+    <p>The idea is Armelle Caron's. In her prints <a href="https://www.armellecaron.fr/works/les-villes-rangees/">Les villes rangées</a>, the blocks of a city are taken off the map and put in rows. This page does it with buildings, anywhere.</p>
+    <p>"Mapped" matters. The page can only show what someone, or some software, has drawn. A whole city block is sometimes drawn as one building, and small towns can have gaps. Buildings that cross the edge of the square are shown whole.</p>
+    <h3>What leaves your device</h3>
+    <p>The town search runs inside this page. The first two letters fetch a list of names from this site, and the rest of what you type never leaves your browser. To show the map, your browser asks OpenFreeMap for the area on screen. To get the buildings, it asks overturemaps.org for the newest release, then Overture Maps' public files on Amazon S3 for that area. Both can see which area you asked for and your IP address. If you use your location, it is rounded to about 100 m before anything is asked for or put in the link. No cookies, no storage, no analytics.</p>
+    <p id="credit">Buildings: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, <a href="https://docs.overturemaps.org/attribution/#buildings">Overture Maps Foundation</a> and its other sources, including Esri Community Maps, Microsoft and Google (ODbL). Map: OpenFreeMap © OpenMapTiles, data from OpenStreetMap. Town names: <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0).</p></section>
+</aside>
+<noscript>This page needs JavaScript.</noscript>
+<script type="module" src="app.js"></script>
+</body></html>

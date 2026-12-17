@@ -1,0 +1,32 @@
+Incheon	Nhan Xuyen	KR	Incheon	37.456	126.705	3015
+Yueyang	Nhac Duong	CN	Hunan	29.375	113.095	991
+Rizhao	Nhat Chieu	CN	Shandong	35.414	119.529	662
+Nha Trang		VN	Khanh Hoa	12.245	109.194	579
+Nha Trang	nha tram	VN	Khanh Hoa	12.245	109.194	579
+Nha Trang	nha tranga	VN	Khanh Hoa	12.245	109.194	579
+Nha Trang	nha tranj	VN	Khanh Hoa	12.245	109.194	579
+Nha Trang	nha trng	VN	Khanh Hoa	12.245	109.194	579
+Qui Nhon	Nhon	VN	Gia Lai	13.776	109.224	519
+Naha	nhh	JP	Okinawa	26.213	127.679	318
+An Nhơn	Nhơn	VN	Gia Lai	13.886	109.108	308
+Nahāvand	nhawnd	IR	Hamadan Province	34.191	48.374	76
+Nahariyya	nharya	IL	Northern District	33.009	35.098	68
+Nahariyya	nhryh	IL	Northern District	33.009	35.098	68
+Nhamatanda		MZ	Sofala	-19.269	34.213	30
+Nhlazatje		ZA	Mpumalanga	-26.040	30.793	28
+Nha Bích		VN	Dong Nai	11.491	106.691	24
+Nhamundá		BR	Amazonas	-2.186	-56.713	21
+Nharêa		AO	Bíe	-11.475	16.965	18
+Nhà Bè		VN	Ho Chi Minh City (HCMC)	10.697	106.740	17
+Nhà Bàng		VN	An Giang	10.618	105.003	12
+Nhamayabué		MZ	Tete	-17.421	35.066	10
+Nhandeara		BR	São Paulo	-20.690	-50.041	10
+Nhlangano		SZ	Shiselweni	-27.112	31.198	9
+Nhã Nam		VN	Bac Ninh	21.450	106.100	8
+Nhulunbuy		AU	Northern Territory	-12.182	136.778	3
+Nhill		AU	Victoria	-36.333	141.650	2
+Nhacra		GW	Oio	11.967	-15.550	2
+Nhagar		CV		15.105	-23.673	1
+Nho Quan		VN	Ninh Binh	20.323	105.752	0
+Nhơn Trạch		VN	Dong Nai	10.723	106.883	0
+Như Quỳnh		VN	Hưng Yên Province	20.982	105.985	0

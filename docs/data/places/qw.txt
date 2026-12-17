@@ -1,0 +1,89 @@
+Kunming	qwnmyng	CN	Yunnan	25.039	102.718	5951
+Kolkata	qwlqth	IN	West Bengal	22.563	88.363	4631
+Córdoba	qwrdwbh	AR	Cordoba	-31.406	-64.189	2107
+Curitiba	qwrytybh	BR	Paraná	-25.428	-49.273	1949
+Kobe	qwbh	JP	Hyōgo	34.691	135.183	1525
+Konya	qwnyh	TR	Konya	37.871	32.485	1434
+Konya	qwnyt	TR	Konya	37.871	32.485	1434
+Copenhagen	qwpnhgn	DK	Capital Region	55.676	12.566	1154
+Kota	qwth	IN	Rajasthan	25.183	75.839	1002
+Columbus	qwlwmbws	US	Ohio	39.961	-82.999	913
+Qom	qwm	IR	Qom Province	34.640	50.876	900
+Gurugram	qwrqan	IN	Haryana	28.460	77.026	887
+Cochabamba	qwzbmbh	BO	Cochabamba	-17.382	-66.160	841
+Cotonou	qwtwnw	BJ	Littoral	6.365	2.418	679
+Colombo	qwlwmbw	LK	Western Province	6.935	79.849	648
+Kochi	qwzy	IN	Kerala	9.940	76.260	634
+Kozhikode	qwzyqwd	IN	Kerala	11.248	75.780	550
+Québec	qwwybq syty	CA	Quebec	46.812	-71.215	532
+Colorado Springs	qwlwrdw spryngs	US	Colorado	38.834	-104.821	457
+Constantine	qwnstntyn	DZ	Constantine	36.365	6.615	448
+Cusco	qwsqw	PE	Cuzco Department	-13.532	-71.967	428
+Kuching	qwzyng	MY	Sarawak	1.550	110.333	403
+Corrientes	qwryynts	AR	Corrientes	-27.468	-58.834	346
+Coventry	qwbntry	GB	England	52.407	-1.512	345
+Córdoba	qwrdwbh	ES	Andalusia	37.892	-4.773	326
+Constanţa	qwnstnzh	RO	Constanța County	44.181	28.634	318
+Corpus Christi	qwrpws krysty	US	Texas	27.801	-97.396	316
+Kaunas	qwbnh	LT	Kaunas	54.902	23.909	289
+Kostroma	qwstrwmh	RU	Kostroma Oblast	57.766	40.928	277
+Coro	qwrw	VE	Falcón	11.408	-69.678	247
+Košice	qwsyzh	SK	Košice Region	48.714	21.258	225
+Cork	qwrq	IE	Munster	51.898	-8.471	224
+Concepción	qwnspsywn	CL	Biobio	-36.827	-73.050	224
+Kure	qwrh	JP	Hiroshima	34.232	132.567	215
+Kostanay	qwstanay	KZ	Kostanay	53.214	63.625	210
+Kostanay	qwstanay  qzaqstan	KZ	Kostanay	53.214	63.625	210
+Kostanay	qwstanayy	KZ	Kostanay	53.214	63.625	210
+Columbus	qwlwmbws	US	Georgia	32.461	-84.988	207
+Kofu	qwpw	JP	Yamanashi	35.667	138.567	190
+Quillacollo	qwylakwlw	BO	Cochabamba	-17.392	-66.278	172
+Kushiro	qwsyrw	JP	Hokkaido	42.975	144.375	168
+Corona	qwrwnh	US	California	33.875	-117.566	164
+Kolomna	qwlwmnh	RU	Moscow Oblast	55.071	38.784	148
+Colina	qwlynh	CL	Santiago Metropolitan	-33.204	-70.675	146
+Concordia	qwnqwrdyh	AR	Entre Rios	-31.392	-58.017	145
+Columbia	qwlwmbyh	US	South Carolina	34.001	-81.035	142
+Comodoro Rivadavia	qwmwdwrw rybdbyh	AR	Chubut	-45.863	-67.494	141
+Korolev	qwrwlywb	RU	Moscow Oblast	55.914	37.826	140
+Mīāndoāb	qwshachay	IR	West Azerbaijan	36.967	46.110	134
+Colchester	qwlz'str	GB	England	51.889	0.904	130
+Colatina	qwltynh	BR	Espírito Santo	-19.539	-40.631	129
+Concord	qwnqwrd	US	California	37.978	-122.031	129
+Kuopio	qwpyw	FI	North Savo	62.892	27.677	125
+Qūchān	qwchan	IR	Razavi Khorasan	37.106	58.510	112
+Koblenz	qwblnz	DE	Rheinland-Pfalz	50.354	7.579	107
+La Vega	qwnspsywn dh lh wgh	DO	La Vega	19.220	-70.531	102
+Compton	qwmptwn	US	California	33.896	-118.220	98
+Quincy	qwwynsy	US	Massachusetts	42.253	-71.002	94
+Qufu	qwfw	CN	Shandong	35.597	116.991	85
+Konotop	qwnwtwp	UA	Sumy	51.233	33.200	85
+Cottbus	qwtbws	DE	Brandenburg	51.758	14.329	85
+Qūş	qws	EG	Qena	25.915	32.763	84
+Colombes	qwlwmb	FR	Île-de-France	48.919	2.254	82
+Konstanz	qwnstnz	DE	Baden-Wurttemberg	47.660	9.176	81
+Konin	qwnyn	PL	Greater Poland	52.223	18.251	81
+Colón	qwlwn	PA	Colón	9.360	-79.900	78
+Kortrijk	qwrtryyq	BE	Flanders	50.828	3.265	74
+Kawit	qwwyt	PH	Calabarzon	14.444	120.902	73
+Qarasu	qwrghas	CN	Xinjiang	44.203	80.416	71
+Corby	qwrby	GB	England	52.496	-0.689	68
+Jackson Heights	qwwyns/g'qswn hyyts	US	New York	40.756	-73.885	67
+Quwaysinā	qwysna	EG	Monufia	30.565	31.158	66
+Quwaysinā	qwysnh	EG	Monufia	30.565	31.158	66
+Colmar	qwlmr	FR	Grand Est	48.081	7.356	65
+Korosten	qwrwstn	UA	Zhytomyr Oblast	50.951	28.639	61
+Kolomyia	qwlwmyʼh	UA	Ivano-Frankivsk	48.525	25.037	61
+Cupertino	qwprtynw	US	California	37.323	-122.032	61
+Goz Beida	qwz albyd	TD	Sila	12.226	21.410	59
+Goz Beida	qwz byda	TD	Sila	12.226	21.410	59
+Goz Beida	qwz bydt	TD	Sila	12.226	21.410	59
+Goz Beida	qwzbydt	TD	Sila	12.226	21.410	59
+Korçë	qwrtsht	AL	Korçë County	40.619	20.781	58
+Korçë	qwrzh	AL	Korçë County	40.619	20.781	58
+Cuenca	qwnkt	ES	Castille-La Mancha	40.067	-2.133	55
+Colton	qwltwn	US	California	34.074	-117.314	55
+Kavála	qwlt	GR	East Macedonia and Thrace	40.940	24.407	54
+Kobryn	qwbryn	BY	Brest	52.212	24.356	52
+Caldwell	qwldwwl	US	Idaho	43.663	-116.687	52
+Kotka	qwtqh	FI	Kymenlaakso	60.466	26.946	50

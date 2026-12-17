@@ -1,0 +1,49 @@
+Rome	Rzym	IT	Lazio	41.892	12.511	2319
+Resistencia	rzystnsya	AR	Chaco	-27.464	-58.987	291
+Resistencia	rzystnsya  chakw	AR	Chaco	-27.464	-58.987	291
+Rzeszów		PL	Subcarpathia	50.041	21.999	198
+Rzeszów	Rzeshoo	PL	Subcarpathia	50.041	21.999	198
+Rzeszów	Rzeszuw	PL	Subcarpathia	50.041	21.999	198
+Rzeszów	Rzheshuv	PL	Subcarpathia	50.041	21.999	198
+Rzeszów	rzyshw	PL	Subcarpathia	50.041	21.999	198
+Roseville	rzwyl  kalyfrnya	US	California	38.752	-121.288	130
+Roswell	rzwl  jwrjya	US	Georgia	34.023	-84.362	95
+Rzhev		RU	Tver Oblast	56.263	34.329	62
+Rzhev	Rzev	RU	Tver Oblast	56.263	34.329	62
+Rzhev	Rzew	RU	Tver Oblast	56.263	34.329	62
+Rzhev	Rzhehu	RU	Tver Oblast	56.263	34.329	62
+Rzhev	Rzjev	RU	Tver Oblast	56.263	34.329	62
+Rzhev	rzb	RU	Tver Oblast	56.263	34.329	62
+Rzhev	rzhf	RU	Tver Oblast	56.263	34.329	62
+Rzhev	rzhyf	RU	Tver Oblast	56.263	34.329	62
+Rosenheim	rznhaym	DE	Bavaria	47.856	12.122	60
+Rosemead	rzmyd  kalyfrnya	US	California	34.081	-118.073	55
+Rzhyshchiv		UA	Kyiv Oblast	49.969	31.042	8
+Rzepin		PL	Lubusz	52.346	14.832	6
+Rzhaksa		RU	Tambov Oblast	52.139	42.028	6
+Rzhanitsa		RU	Bryansk Oblast	53.428	33.923	5
+Rzhavki		RU	Moscow Oblast	56.016	37.227	4
+Rzgów		PL	Łódź Voivodeship	51.663	19.492	3
+Rzyki		PL	Lesser Poland	49.811	19.396	3
+Rzhavyntsi		UA	Chernivtsi	48.507	26.077	3
+Rzeszotary		PL	Lesser Poland	49.946	19.973	3
+Rzezawa		PL	Lesser Poland	49.990	20.515	2
+Rząska		PL	Lesser Poland	50.097	19.845	2
+Rzekuń		PL	Mazovia	53.048	21.621	2
+Rzozów		PL	Lesser Poland	49.954	19.797	2
+Rząśnik		PL	Mazovia	52.713	21.368	2
+Rzeczyca		PL	Łódź Voivodeship	51.598	20.295	2
+Rzeczenica		PL	Pomerania	53.758	17.108	2
+Rzeczyca		PL	Lublin	51.962	22.749	2
+Rzepedź		PL	Subcarpathia	49.370	22.112	1
+Rzepiennik Strzyżewski		PL	Lesser Poland	49.805	21.036	1
+Rzeczyca Ziemiańska		PL	Lublin	50.844	22.185	1
+Rzepin Drugi		PL	Świętokrzyskie	50.980	21.118	1
+’Ržaničino		MK	Petrovec	41.927	21.631	1
+Rząśnia		PL	Łódź Voivodeship	51.220	19.044	1
+Rzepiennik Marciszewski		PL	Lesser Poland	49.831	21.004	1
+Rzeczniów		PL	Mazovia	51.128	21.440	1
+Rzgów Pierwszy		PL	Greater Poland	52.151	18.050	1
+Rzepin Pierwszy		PL	Świętokrzyskie	50.983	21.076	1
+Rzeczków		PL	Mazovia	51.267	21.060	1
+Rzewnie		PL	Mazovia	52.835	21.337	0

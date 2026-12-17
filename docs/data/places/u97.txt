@@ -1,0 +1,82 @@
+Qingdao	青岛	CN	Shandong	36.065	120.380	7172
+Qingdao	青岛市	CN	Shandong	36.065	120.380	7172
+Qingdao	青島	CN	Shandong	36.065	120.380	7172
+Qingdao	青島市	CN	Shandong	36.065	120.380	7172
+Anshan	鞍山	CN	Liaoning	41.124	122.990	3325
+Anshan	鞍山市	CN	Liaoning	41.124	122.990	3325
+Jinjiang	青阳	CN	Fujian	24.820	118.574	1416
+Jinjiang	青阳镇	CN	Fujian	24.820	118.574	1416
+Qingpu	青浦	CN	Shanghai	31.154	121.114	1271
+Shaoguan	韶关	CN	Guangdong	24.800	113.583	1028
+Shaoguan	韶关市	CN	Guangdong	24.800	113.583	1028
+Shaoguan	韶関市	CN	Guangdong	24.800	113.583	1028
+Shaoguan	韶關	CN	Guangdong	24.800	113.583	1028
+Shaoguan	韶關市	CN	Guangdong	24.800	113.583	1028
+Jing’an	静安	CN	Shanghai	31.220	121.416	936
+Homs	霍姆斯	SY	Homs	34.724	36.726	775
+Shizuoka	静岡	JP	Shizuoka	34.983	138.383	693
+Shizuoka	静岡市	JP	Shizuoka	34.983	138.383	693
+Shizuoka	靜岡市	JP	Shizuoka	34.983	138.383	693
+Porto Velho	韋柳港	BR	Rondônia	-8.762	-63.904	549
+Vellore	韦洛尔	IN	Tamil Nadu	12.918	79.133	485
+Welkom	韋爾科姆	ZA	Free State	-27.977	26.735	432
+Veracruz	韦拉克鲁斯	MX	Veracruz	19.181	-96.143	428
+Vila Velha	韦利亚镇	BR	Espírito Santo	-20.330	-40.292	395
+Huocheng	霍城	CN	Xinjiang	44.053	80.872	360
+Huocheng	霍城县	CN	Xinjiang	44.053	80.872	360
+Khorramshahr	霍拉姆沙赫尔	IR	Khuzestan	30.441	48.184	331
+Aomori	青森	JP	Aomori	40.817	140.733	298
+Aomori	青森市	JP	Aomori	40.817	140.733	298
+Fort Wayne	韋恩堡	US	Indiana	41.131	-85.129	260
+Hobart	霍巴特	AU	Tasmania	-42.879	147.329	255
+Hosapete	霍斯佩特	IN	Karnataka	15.270	76.387	206
+Tsing Yi Town	青衣	HK	Kwai Tsing District	22.350	114.100	182
+Xiayang	青浦区	CN	Shanghai	31.150	121.116	137
+Ōme	青梅	JP	Tokyo	35.784	139.243	134
+Ōme	青梅市	JP	Tokyo	35.784	139.243	134
+Waco	韋科	US	Texas	31.549	-97.147	132
+Waco	韦科	US	Texas	31.549	-97.147	132
+Västerås	韦斯特罗斯	SE	Västmanland	59.616	16.553	128
+Kirishima	霧島	JP	Kagoshima	31.741	130.763	123
+Shaoshan	韶山	CN	Hunan	27.917	112.517	118
+Shaoshan	韶山市	CN	Hunan	27.917	112.517	118
+Narmadapuram	霍斯杭格阿巴德	IN	Madhya Pradesh	22.747	77.727	118
+Chorzów	霍茹夫	PL	Silesia	50.306	18.974	113
+Qingnian	青年	CN	Shandong	36.841	115.711	110
+Wakefield	韦克菲尔德	GB	England	53.683	-1.498	110
+Hawthorne	霍桑	US	California	33.916	-118.353	88
+Westland	韋斯特蘭	US	Michigan	42.324	-83.400	82
+Westland	韦斯特兰	US	Michigan	42.324	-83.400	82
+Homestead	霍姆斯特德	US	Florida	25.469	-80.478	81
+Huehuetenango	韋韋特南戈	GT	Huehuetenango	15.321	-91.470	79
+Qinggang	青杠	CN	Chongqing	29.468	106.236	79
+Qinggang	青杠街道	CN	Chongqing	29.468	106.236	79
+Bandar-e Emam Khomeyni	霍梅尼港	IR	Khuzestan	30.437	49.103	78
+Qarasu	霍尔果斯	CN	Xinjiang	44.203	80.416	71
+Växjö	韦克舍	SE	Kronoberg	56.878	14.809	71
+Weston	韦斯顿	US	Florida	26.100	-80.400	70
+Hod HaSharon	霍德夏沙隆	IL	Central District	32.159	34.893	66
+Wufeng	霧峰	TW	Taiwan	24.064	120.698	66
+Wufeng	霧峰区	TW	Taiwan	24.064	120.698	66
+Wufeng	霧峰區	TW	Taiwan	24.064	120.698	66
+Qinggang	青冈	CN	Heilongjiang	46.698	126.092	64
+Qinggang	青冈县	CN	Heilongjiang	46.698	126.092	64
+Qinggang	青冈镇	CN	Heilongjiang	46.698	126.092	64
+Huoqiu Chengguanzhen	霍邱城关镇	CN	Anhui	32.355	116.294	62
+Wesel	韋塞爾	DE	North Rhine-Westphalia	51.667	6.620	62
+Horsens	霍尔森斯	DK	Central Jutland	55.861	9.850	61
+Veles	韋萊斯	MK	Veles	41.717	21.772	58
+Hoskote	霍斯科泰	IN	Karnataka	13.071	77.798	57
+Wellingborough	韋靈伯勒	GB	England	52.303	-0.694	57
+Honiara	霍尼亚拉	SB	Honiara	-9.433	159.950	56
+Honiara	霍尼亞拉	SB	Honiara	-9.433	159.950	56
+Fier	非夏爾	AL	Fier County	40.725	19.558	56
+Huesca	韦斯卡	ES	Aragon	42.136	-0.409	54
+Hoboken	霍博肯	US	New Jersey	40.744	-74.032	54
+Weymouth	韦茅斯	GB	England	50.614	-2.460	53
+Verviers	韦尔维耶	BE	Wallonia	50.589	5.862	53
+Wetzlar	韦茨拉尔	DE	Hesse	50.561	8.505	53
+Hoffman Estates	霍夫曼庄园	US	Illinois	42.043	-88.080	52
+Welwyn Garden City	韋林花園市	GB	England	51.802	-0.207	52
+Hodal	霍达尔	IN	Haryana	27.892	77.367	50
+Hodal	霍達爾	IN	Haryana	27.892	77.367	50

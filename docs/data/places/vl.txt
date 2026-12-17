@@ -1,0 +1,131 @@
+Volgograd	Vl'gogradu	RU	Volgograd Oblast	48.714	44.498	1014
+Vladivostok		RU	Primorye	43.106	131.874	605
+Vladivostok	Vladik	RU	Primorye	43.106	131.874	605
+Vladivostok	Vladivostoka	RU	Primorye	43.106	131.874	605
+Vladivostok	Vladivostokas	RU	Primorye	43.106	131.874	605
+Vladivostok	Vladivostokium	RU	Primorye	43.106	131.874	605
+Vladivostok	Vladyvostok	RU	Primorye	43.106	131.874	605
+Vladivostok	Vlagyivosztok	RU	Primorye	43.106	131.874	605
+Vladivostok	vladimir vostʼo kh	RU	Primorye	43.106	131.874	605
+Vladivostok	vladimir ვოსტოค	RU	Primorye	43.106	131.874	605
+Vladivostok	vladivastak	RU	Primorye	43.106	131.874	605
+Vladimir		RU	Vladimir Oblast	56.139	40.400	357
+Vladimir	Vladimir khot	RU	Vladimir Oblast	56.139	40.400	357
+Vladimir	Vladimir shaary	RU	Vladimir Oblast	56.139	40.400	357
+Vladimir	Vladimira	RU	Vladimir Oblast	56.139	40.400	357
+Vladimir	Vladimiras	RU	Vladimir Oblast	56.139	40.400	357
+Vladimir	Vlagyimir	RU	Vladimir Oblast	56.139	40.400	357
+Vladimir	vladimiri	RU	Vladimir Oblast	56.139	40.400	357
+Vladikavkaz		RU	North Ossetia–Alania	43.041	44.670	306
+Vladikavkaz	Vladicaucaso	RU	North Ossetia–Alania	43.041	44.670	306
+Vladikavkaz	Vladikaukaza	RU	North Ossetia–Alania	43.041	44.670	306
+Vladikavkaz	Vladikaukazas	RU	North Ossetia–Alania	43.041	44.670	306
+Vladikavkaz	Vladiqafqaz	RU	North Ossetia–Alania	43.041	44.670	306
+Vladikavkaz	Vlantikavkaz	RU	North Ossetia–Alania	43.041	44.670	306
+Włocławek	Vloclavek	PL	Kujawsko-Pomorskie	52.648	19.068	120
+Włocławek	Vloclaveka	PL	Kujawsko-Pomorskie	52.648	19.068	120
+Włocławek	Vloclavekas	PL	Kujawsko-Pomorskie	52.648	19.068	120
+Vlorë		AL	Vlorë County	40.470	19.484	115
+Vlorë	Vl'ora	AL	Vlorë County	40.470	19.484	115
+Vlorë	Vliore	AL	Vlorë County	40.470	19.484	115
+Vlorë	Vljora	AL	Vlorë County	40.470	19.484	115
+Vlorë	Vlona	AL	Vlorë County	40.470	19.484	115
+Vlorë	Vlone	AL	Vlorë County	40.470	19.484	115
+Vlorë	Vlora	AL	Vlorë County	40.470	19.484	115
+Vlorë	Vlyora	AL	Vlorë County	40.470	19.484	115
+Flatbush	Vlackebos	US	New York	40.652	-73.959	93
+Vlaardingen		NL	South Holland	51.913	4.342	74
+Novovladykino	Vladykino	RU	Moscow	55.850	37.583	50
+Vlissingen		NL	Zeeland	51.443	3.574	45
+Vlotho		DE	North Rhine-Westphalia	52.165	8.860	20
+Vlašim		CZ	Central Bohemia	49.706	14.899	11
+Vladimirescu		RO	Arad County	46.166	21.401	10
+Vlasivka		UA	Kirovohrad	49.118	33.280	8
+Vladimirskaya		RU	Krasnodar Krai	44.545	40.793	7
+Vleuten		NL	Utrecht	52.106	5.015	7
+Vlăhiţa		RO	Harghita County	46.345	25.527	7
+Vladimiro-Aleksandrovskoye		RU	Primorye	42.892	133.078	5
+Vladimirovac		RS	Vojvodina	45.031	20.866	5
+Vlădeni		RO	Botoșani County	47.717	26.517	5
+Vlasikha		RU	Altai Krai	53.297	83.574	5
+Vlasenica		BA	Srpska	44.182	18.941	5
+Vlădeni		RO	Iași County	47.417	27.333	4
+Vliedberg		NL	North Brabant	51.690	5.190	4
+Vlietwijk		NL	South Holland	52.124	4.457	4
+Vlamertinge		BE	Flanders	50.855	2.820	4
+Vlokhoven		NL	North Brabant	51.472	5.483	4
+Vlăsineşti		RO	Botoșani County	47.933	26.883	3
+Vlezenbeek		BE	Flanders	50.808	4.232	3
+Vladislavovka		UA	Crimea	45.167	35.373	3
+Vlčany		SK	Nitra Region	48.031	17.952	3
+Vlimmeren		BE	Flanders	51.295	4.781	3
+Vlădeni		RO	Dâmbovița County	44.876	25.773	3
+Vlčnov		CZ	Zlín	49.010	17.582	3
+Vlădești		RO	Arges	45.150	24.917	3
+Vlijtingen		BE	Flanders	50.832	5.584	3
+Vlad Ţepeş		RO	Călărași County	44.350	27.083	3
+Vlădeşti		RO	Vâlcea County	45.117	24.300	2
+Vlachiótis		GR	Peloponnese	36.861	22.708	2
+Vlădeni		RO	Ialomița County	44.617	27.883	2
+Vlădeşti		RO	Galați County	45.850	28.083	2
+Vlădila		RO	Olt	44.000	24.400	2
+Vlădaia		RO	Mehedinți County	44.350	23.033	2
+Vlierzele		BE	Flanders	50.932	3.896	2
+Vlissegem		BE	Flanders	51.255	3.056	2
+Vlad Țepeș		RO	Giurgiu County	44.133	26.134	2
+Vlașca		RO	Ialomița County	44.397	27.849	2
+Vliermaal		BE	Flanders	50.841	5.429	2
+Vlagtwedde		NL	Groningen	53.028	7.108	2
+Vlodrop		NL	Limburg	51.133	6.076	2
+Vladimirci		RS	Central Serbia	44.615	19.785	2
+Vledder		NL	Drenthe	52.856	6.208	2
+Vladimirskoye		RU	Nizhny Novgorod Oblast	56.820	45.118	2
+Vladychna		UA	Chernivtsi	48.427	26.340	2
+Vladimirovka		GE	Abkhazia	42.889	41.230	2
+Vlachovo Březí		CZ	South Bohemian Region	49.081	13.958	2
+Vlădeni-Deal		RO	Botoșani County	47.523	26.873	2
+Vladychen		UA	Odesa	45.564	28.608	2
+Vlachovice		CZ	Zlín	49.124	17.940	2
+Vlycháda		GR	Attica	38.027	23.437	1
+Vlajkovac		RS	Vojvodina	45.072	21.199	1
+Vladimirovka		RU	Amur Oblast	50.300	127.633	1
+Vliermaalroot		BE	Flanders	50.865	5.426	1
+Vlkanová		SK	Banská Bystrica Region	48.671	19.146	1
+Vladimirovo		MK	Berovo	41.710	22.793	1
+Vladimirovka		UA	Crimea	45.148	33.576	1
+Vladislav		CZ	Vysocina	49.210	15.988	1
+Vladslo		BE	Flanders	51.046	2.916	1
+Vlierden		NL	North Brabant	51.445	5.758	1
+Vlăsceni		RO	Dâmbovița County	44.585	25.599	1
+Vlkoš		CZ	South Moravian	48.990	17.164	1
+Vlăduleni		RO	Gorj County	44.889	23.237	1
+Vladnic		RO	Bacău County	46.445	27.138	1
+Vladislavci		HR	County of Osijek-Baranja	45.459	18.574	1
+Vlaha		RO	Cluj County	46.697	23.455	1
+Vladimirovka		RU	Irkutsk Oblast	54.174	100.309	1
+Vlădeni		RO	Brașov County	45.767	25.372	1
+Vlachogiánni		GR	Thessaly	39.742	22.088	1
+Vladislavovka		UA	Crimea	45.469	34.591	1
+Vlasatice		CZ	South Moravian	48.934	16.484	1
+Vlachokerasiá		GR	Peloponnese	37.368	22.377	1
+Vlčnov		CZ	Moravian-Silesian Region	49.579	17.955	1
+Vlkoš		CZ	Olomouc Region	49.396	17.419	1
+Vladimir		RO	Gorj County	44.832	23.567	1
+Vladimirskiy		RU	Saratov Oblast	50.647	46.266	1
+Vlachópoulo		GR	Peloponnese	37.032	21.792	1
+Vlasivka		UA	Poltava	50.166	34.318	1
+Vlkaneč		CZ	Central Bohemia	49.806	15.403	1
+Vlăduceni		RO	Vâlcea County	45.137	24.251	1
+Vlahii		RO	Constanța County	44.203	27.867	1
+Vlașin		RO	Giurgiu County	44.100	25.858	1
+Vlădeni		RO	Botoșani County	47.927	26.611	1
+Vlashuk		AL	Berat County	40.854	19.902	1
+Vlacháta		GR	Ionian Islands	38.123	20.626	1
+Vlăduleni		RO	Olt	44.257	24.327	1
+Vlist		NL	South Holland	51.980	4.819	1
+Vlastějovice		CZ	Central Bohemia	49.731	15.175	1
+Vlaka		HR	Dubrovnik-Neretva	42.999	17.524	0
+Vladičin Han		RS	Central Serbia	42.708	22.063	0
+Vlasikha		RU	Moscow Oblast	55.684	37.197	0
+Vlasotince		RS	Central Serbia	42.967	22.134	0
+Vllahinë		AL	Vlorë County	40.457	19.644	0

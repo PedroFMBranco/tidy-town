@@ -1,0 +1,2532 @@
+Lagos	ragosu	NG	Lagos	6.454	3.395	15388
+Lahore	rahoru	PK	Punjab	31.558	74.351	13004
+London	Ranana	GB	England	51.509	-0.126	8962
+Rio de Janeiro	rath ri xode ca ne ro	BR	Rio de Janeiro	-22.906	-43.182	6748
+Yangon	Rangon	MM	Yangon	16.805	96.156	4478
+Yangon	Rangoon	MM	Yangon	16.805	96.156	4478
+Yangon	Rangoun	MM	Yangon	16.805	96.156	4478
+Yangon	Rangum	MM	Yangon	16.805	96.156	4478
+Yangon	Rangun	MM	Yangon	16.805	96.156	4478
+Yangon	Rangunas	MM	Yangon	16.805	96.156	4478
+Yangon	raankone	MM	Yangon	16.805	96.156	4478
+Yangon	raankonemyahoet	MM	Yangon	16.805	96.156	4478
+Yangon	raguna	MM	Yangon	16.805	96.156	4478
+Yangon	ranguna	MM	Yangon	16.805	96.156	4478
+Riyadh	raiyadha	SA	Riyadh Region	24.688	46.722	4206
+Rawalpindi		PK	Punjab	33.597	73.048	3358
+Rawalpindi	Ralalpindi	PK	Punjab	33.597	73.048	3358
+Rawalpindi	Ravalpindi	PK	Punjab	33.597	73.048	3358
+Rawalpindi	Ravalpindis	PK	Punjab	33.597	73.048	3358
+Rawalpindi	Ravalpindo	PK	Punjab	33.597	73.048	3358
+Rawalpindi	Ravalpindzi	PK	Punjab	33.597	73.048	3358
+Rawalpindi	Ravalpinti	PK	Punjab	33.597	73.048	3358
+Rawalpindi	ra'oyalapindi	PK	Punjab	33.597	73.048	3358
+Rawalpindi	ravalapidi	PK	Punjab	33.597	73.048	3358
+Rawalpindi	ravalapindi	PK	Punjab	33.597	73.048	3358
+Rawalpindi	ravalpyndy	PK	Punjab	33.597	73.048	3358
+Rawalpindi	rawa lpin di	PK	Punjab	33.597	73.048	3358
+Rawalpindi	rawarupindi	PK	Punjab	33.597	73.048	3358
+Rawalpindi	rawlbndy	PK	Punjab	33.597	73.048	3358
+Rawalpindi	rawlpndy	PK	Punjab	33.597	73.048	3358
+Lucknow	rakunau	IN	Uttar Pradesh	26.839	80.923	2472
+Rome	Ramma	IT	Lazio	41.892	12.511	2319
+La Paz	rapasu	BO	La Paz Department	-16.500	-68.150	2005
+Vadodara	radodara	IN	Gujarat	22.299	73.208	1822
+Rasapūdipalem		IN	Andhra Pradesh	17.733	83.316	1728
+Rasapūdipalem	Raspari Palao	IN	Andhra Pradesh	17.733	83.316	1728
+Rabat		MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Rabat	Rabata	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Rabat	Rabatas	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Rabat	Rabato	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Rabat	Rabatum	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Rabat	Rabot	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Rabat	Rampat	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Rabat	raba t	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Rabat	rabota	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Rabat	rapat	MA	Rabat-Salé-Kénitra	34.013	-6.833	1656
+Rājkot		IN	Gujarat	22.292	70.793	1391
+Rājkot	Radzhkot	IN	Gujarat	22.292	70.793	1391
+Rājkot	Radzkot	IN	Gujarat	22.292	70.793	1391
+Rājkot	Radzkotas	IN	Gujarat	22.292	70.793	1391
+Rājkot	rajikotto	IN	Gujarat	22.292	70.793	1391
+Luohe	raku he shi	CN	Henan	33.574	114.033	1295
+Amman	Rabbah	JO	Amman	31.955	35.945	1276
+Amman	Rabbath Ammon	JO	Amman	31.955	35.945	1276
+Ra’s Bayrūt		LB	Beirut	33.900	35.483	1252
+Ra’s Bayrūt	Ras-Bejrut	LB	Beirut	33.900	35.483	1252
+Luohu District	Rajon Luokhu	CN	Guangdong	22.547	114.131	1144
+Rostov-on-Don	Rastou-na-Done	RU	Rostov	47.220	39.708	1130
+Rostov-on-Don	rastov-an-dan	RU	Rostov	47.220	39.708	1130
+Ranchi		IN	Jharkhand	23.343	85.309	1120
+Ranchi	Ranci	IN	Jharkhand	23.343	85.309	1120
+Ranchi	Rancis	IN	Jharkhand	23.343	85.309	1120
+Ranchi	Rancsi	IN	Jharkhand	23.343	85.309	1120
+Ranchi	raci	IN	Jharkhand	23.343	85.309	1120
+Ranchi	ramci	IN	Jharkhand	23.343	85.309	1120
+Ranchi	ranchy	IN	Jharkhand	23.343	85.309	1120
+Ranchi	ranci jilla	IN	Jharkhand	23.343	85.309	1120
+Ranchi	ranshy	IN	Jharkhand	23.343	85.309	1120
+Ciudad Nezahualcoyotl	Rancheria Netzahualcoyotl	MX	México	19.401	-99.015	1077
+Rangpur		BD	Rangpur Division	25.747	89.252	1031
+Rangpur	Rangpur City	BD	Rangpur Division	25.747	89.252	1031
+Rangpur	Rangpuras	BD	Rangpur Division	25.747	89.252	1031
+Rangpur	ragapura	BD	Rangpur Division	25.747	89.252	1031
+Rangpur	rampura	BD	Rangpur Division	25.747	89.252	1031
+Rangpur	rangapura	BD	Rangpur Division	25.747	89.252	1031
+Rangpur	raniግፑri	BD	Rangpur Division	25.747	89.252	1031
+Rangpur	ranjbwr	BD	Rangpur Division	25.747	89.252	1031
+Rangpur	ranpuru	BD	Rangpur Division	25.747	89.252	1031
+Raipur		IN	Chhattisgarh	21.233	81.633	1027
+Raipur	Raipura	IN	Chhattisgarh	21.233	81.633	1027
+Raipur	Raipuras	IN	Chhattisgarh	21.233	81.633	1027
+Raipur	Rajpur	IN	Chhattisgarh	21.233	81.633	1027
+Raipur	Rajpuro	IN	Chhattisgarh	21.233	81.633	1027
+Raipur	Rayapura	IN	Chhattisgarh	21.233	81.633	1027
+Raipur	Raypur	IN	Chhattisgarh	21.233	81.633	1027
+Raipur	ra'ipura	IN	Chhattisgarh	21.233	81.633	1027
+Raipur	raipuru	IN	Chhattisgarh	21.233	81.633	1027
+Raipur	ray pwr	IN	Chhattisgarh	21.233	81.633	1027
+Raipur	raybwr	IN	Chhattisgarh	21.233	81.633	1027
+Raipur	rayppur	IN	Chhattisgarh	21.233	81.633	1027
+Rosario	Rasarya	AR	Santa Fe	-32.947	-60.639	948
+Rotterdam	Ratehrdam	NL	South Holland	51.922	4.479	868
+Rotterdam	rattartem	NL	South Holland	51.922	4.479	868
+Lhasa	rasa	CN	Tibet	29.650	91.100	868
+Lhasa	rasa shi	CN	Tibet	29.650	91.100	868
+Rajshahi		BD	Rajshahi Division	24.374	88.601	764
+Rajshahi	Radzhshakhi	BD	Rajshahi Division	24.374	88.601	764
+Rajshahi	Rampur Baolia	BD	Rajshahi Division	24.374	88.601	764
+Rajshahi	Rampur Bauleah	BD	Rajshahi Division	24.374	88.601	764
+Rajshahi	Rampur Boalia	BD	Rajshahi Division	24.374	88.601	764
+Rajshahi	rajasahi	BD	Rajshahi Division	24.374	88.601	764
+Rajshahi	rajishahi	BD	Rajshahi Division	24.374	88.601	764
+Rajshahi	rajshahy	BD	Rajshahi Division	24.374	88.601	764
+Rajshahi	rajshaہy	BD	Rajshahi Division	24.374	88.601	764
+Latakia	ratakia	SY	Latakia	35.531	35.791	709
+Warangal	raarangala	IN	Telangana	18.000	79.583	705
+Washington	Ranatakariahshne	US	District of Columbia	38.895	-77.036	690
+Las Vegas	Ragtown	US	Nevada	36.175	-115.137	642
+Las Vegas	rasubegasu	US	Nevada	36.175	-115.137	642
+Bukit Rahman Putra	Rahman Putra	MY	Selangor	3.217	101.561	607
+Rasht		IR	Gilan Province	37.276	49.589	595
+Rasht	Raixt	IR	Gilan Province	37.276	49.589	595
+Rasht	Rascht	IR	Gilan Province	37.276	49.589	595
+Rasht	Rasjt	IR	Gilan Province	37.276	49.589	595
+Rasht	Rast	IR	Gilan Province	37.276	49.589	595
+Rasht	Rasto	IR	Gilan Province	37.276	49.589	595
+Rasht	Raszt	IR	Gilan Province	37.276	49.589	595
+Rasht	rashuto	IR	Gilan Province	37.276	49.589	595
+Rasht	rasta	IR	Gilan Province	37.276	49.589	595
+Ar Raqqah	Raka	SY	Raqqa	35.953	39.008	532
+Ar Raqqah	Rakka	SY	Raqqa	35.953	39.008	532
+Ar Raqqah	Rakˌkˌa	SY	Raqqa	35.953	39.008	532
+Ar Raqqah	Raqqa	SY	Raqqa	35.953	39.008	532
+Ar Raqqah	Raqqah	SY	Raqqa	35.953	39.008	532
+Rahim Yar Khan		PK	Punjab	28.420	70.303	517
+Rahim Yar Khan	Ragim Jar Khan	PK	Punjab	28.420	70.303	517
+Rahim Yar Khan	Rahim Jar Han	PK	Punjab	28.420	70.303	517
+Rahim Yar Khan	Rahimjar Khan	PK	Punjab	28.420	70.303	517
+Rahim Yar Khan	Rahimjarhan	PK	Punjab	28.420	70.303	517
+Rahim Yar Khan	Rahimyar Khan	PK	Punjab	28.420	70.303	517
+Rahim Yar Khan	Rakhijar Khan	PK	Punjab	28.420	70.303	517
+Rahim Yar Khan	Rakhimujarkhan	PK	Punjab	28.420	70.303	517
+Rahim Yar Khan	rahima yara khana	PK	Punjab	28.420	70.303	517
+Leipzig	raiputsuihi	DE	Saxony	51.340	12.371	505
+Lapu-Lapu City	rapu=rapu shi	PH	Central Visayas	10.310	123.949	498
+Raleigh		US	North Carolina	35.772	-78.639	482
+Raleigh	Rali	US	North Carolina	35.772	-78.639	482
+Raleigh	ra li	US	North Carolina	35.772	-78.639	482
+Raleigh	raley	US	North Carolina	35.772	-78.639	482
+Raleigh	raly	US	North Carolina	35.772	-78.639	482
+Raleigh	raly  shmaly kyrwlyna	US	North Carolina	35.772	-78.639	482
+Raleigh	ralې	US	North Carolina	35.772	-78.639	482
+Rạch Giá		VN	An Giang	10.012	105.081	460
+Rạch Giá	Rac'zja	VN	An Giang	10.012	105.081	460
+Rạch Giá	Rach Zha	VN	An Giang	10.012	105.081	460
+Rạch Giá	Rach Zhia	VN	An Giang	10.012	105.081	460
+Rạch Giá	Racza	VN	An Giang	10.012	105.081	460
+Rạch Giá	Rat'zja	VN	An Giang	10.012	105.081	460
+Rạch Giá	raca ji'a	VN	An Giang	10.012	105.081	460
+Rạch Giá	raca jiya	VN	An Giang	10.012	105.081	460
+Rạch Giá	rach jya	VN	An Giang	10.012	105.081	460
+Rạch Giá	racha gya	VN	An Giang	10.012	105.081	460
+Rạch Giá	raci jiya	VN	An Giang	10.012	105.081	460
+Rạch Giá	rakkuza	VN	An Giang	10.012	105.081	460
+Rạch Giá	ratsh jya	VN	An Giang	10.012	105.081	460
+Rāmgundam		IN	Telangana	18.801	79.452	452
+Rāmgundam	Ramagundam	IN	Telangana	18.801	79.452	452
+Laval	ravuaru	CA	Quebec	45.570	-73.692	438
+Rajpur Sonarpur		IN	West Bengal	22.438	88.432	424
+Rajpur Sonarpur	Radzhpur-Sonarpur	IN	West Bengal	22.438	88.432	424
+Tallinn	Raeaeveli	EE	Harjumaa	59.437	24.754	394
+Tallinn	Rääveli	EE	Harjumaa	59.437	24.754	394
+Latur	ratouru	IN	Maharashtra	18.397	76.568	383
+Wellington	raelintana	NZ	Wellington Region	-41.287	174.776	382
+Rajamahendravaram		IN	Andhra Pradesh	17.005	81.778	376
+Rajamahendravaram	Radzhamandri	IN	Andhra Pradesh	17.005	81.778	376
+Rajamahendravaram	Rajahmondry	IN	Andhra Pradesh	17.005	81.778	376
+Rajamahendravaram	Rajahmundri	IN	Andhra Pradesh	17.005	81.778	376
+Rajamahendravaram	Rajahmundry	IN	Andhra Pradesh	17.005	81.778	376
+Rajamahendravaram	Rajamahendri	IN	Andhra Pradesh	17.005	81.778	376
+Rajamahendravaram	Rajamandri	IN	Andhra Pradesh	17.005	81.778	376
+Rustenburg	rastnbrg	ZA	North West	-25.668	27.242	374
+Ras Al Khaimah		AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	RAK City	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	Ra's al Khaymah	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	Ra's al-Chaima	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	Ras Al Khaimah City	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	Ras al Hajma	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	Ras al-Chajma	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	Ras el Khaimah	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	Ras el Khajma	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	Ras el-Kheima	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	Ras Əl-Xayma	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	Ras-al'-Khajma	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	Ras-ehl'-Khajma	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	ras alkhymh	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	ras alkhymt	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	ras alkhymہ	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	ras ٱlkhaymat	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	rasa ala kha'imaha	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	rasa ala khaima	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	rasa ala khaimaha	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	rasi ʿeል xayimahi	AE	Ras Al Khaimah	25.790	55.943	352
+Ras Al Khaimah	rasu・aru・haima	AE	Ras Al Khaimah	25.790	55.943	352
+Nakano	Rajon Nakano	JP	Tokyo	35.704	139.669	345
+West Raleigh	Raleigh	US	North Carolina	35.787	-78.664	339
+Randburg		ZA	Gauteng	-26.094	28.001	337
+Randburg	Randburga	ZA	Gauteng	-26.094	28.001	337
+Randburg	Randburgas	ZA	Gauteng	-26.094	28.001	337
+Randburg	Rantmpournk	ZA	Gauteng	-26.094	28.001	337
+Randburg	ra de bur k	ZA	Gauteng	-26.094	28.001	337
+Randburg	raindabarga	ZA	Gauteng	-26.094	28.001	337
+Randburg	ramdaburga	ZA	Gauteng	-26.094	28.001	337
+Randburg	randbarg	ZA	Gauteng	-26.094	28.001	337
+Randburg	randbwrgh	ZA	Gauteng	-26.094	28.001	337
+Randburg	randbwrj	ZA	Gauteng	-26.094	28.001	337
+Randburg	randobagu	ZA	Gauteng	-26.094	28.001	337
+Ramiros		AO	Luanda	-9.063	13.046	324
+Rosetta	Rashid	EG	Beheira	31.400	30.417	302
+Rosetta	Rasid	EG	Beheira	31.400	30.417	302
+Rosetta	Rasido	EG	Beheira	31.400	30.417	302
+Rosetta	Rasyid	EG	Beheira	31.400	30.417	302
+Rosetta	rashidi	EG	Beheira	31.400	30.417	302
+Rāmpur		IN	Uttar Pradesh	28.810	79.027	296
+Resistencia	raizisatainsi'a	AR	Chaco	-27.464	-58.987	291
+Rourkela	Raurkella	IN	Odisha	22.225	84.864	273
+Rourkela	ra'urakela	IN	Odisha	22.225	84.864	273
+Rourkela	ravurkela	IN	Odisha	22.225	84.864	273
+Ar Rayyān	Raiyan	QA	Baladiyat ar Rayyan	25.292	51.424	272
+Ar Rayyān	Rayyān	QA	Baladiyat ar Rayyan	25.292	51.424	272
+Ratlām		IN	Madhya Pradesh	23.330	75.040	265
+Rānipet		IN	Tamil Nadu	12.925	79.333	264
+Rānipet	Ranippettai	IN	Tamil Nadu	12.925	79.333	264
+Latina	ratina	ES	Madrid	40.389	-3.746	257
+Laredo	raredo	US	Texas	27.506	-99.508	256
+La Paz	rapasu	MX	Baja California Sur	24.142	-110.313	250
+Lubbock	rabokku	US	Texas	33.578	-101.855	249
+Al ‘Āshir min Ramaḑān	Ramadan 10 City	EG	Sharqia	30.296	31.746	246
+Al ‘Āshir min Ramaḑān	Ramadan City	EG	Sharqia	30.296	31.746	246
+Al ‘Āshir min Ramaḑān	Ramadan the 10th City	EG	Sharqia	30.296	31.746	246
+Al ‘Āshir min Ramaḑān	Ramaḑān	EG	Sharqia	30.296	31.746	246
+Al ‘Āshir min Ramaḑān	ramadan 10 ne dinada nagara	EG	Sharqia	30.296	31.746	246
+Al ‘Āshir min Ramaḑān	ramadan10rishiti	EG	Sharqia	30.296	31.746	246
+Al ‘Āshir min Ramaḑān	ramajana saharatila 10 va	EG	Sharqia	30.296	31.746	246
+Ramagundam		IN	Telangana	18.755	79.474	243
+Ramagundam	ramagndm	IN	Telangana	18.755	79.474	243
+Ramagundam	ramagundam mandala	IN	Telangana	18.755	79.474	243
+Ramagundam	ramagundama	IN	Telangana	18.755	79.474	243
+Ramagundam	ramagwndam	IN	Telangana	18.755	79.474	243
+Ramagundam	ramakuntam	IN	Telangana	18.755	79.474	243
+Sylhet	Rajnagar	BD	Sylhet Division	24.899	91.872	237
+Rāichūr		IN	Karnataka	16.205	77.356	234
+Rāichūr	Rajchur	IN	Karnataka	16.205	77.356	234
+Dzerzhinsk	Rastyapino	RU	Nizhny Novgorod Oblast	56.244	43.455	233
+Radom		PL	Mazovia	51.403	21.147	227
+Radom	Radam	PL	Mazovia	51.403	21.147	227
+Radom	Radoma	PL	Mazovia	51.403	21.147	227
+Radom	Radomas	PL	Mazovia	51.403	21.147	227
+Radom	Radum	PL	Mazovia	51.403	21.147	227
+Radom	Rantom	PL	Mazovia	51.403	21.147	227
+Radom	rad xm	PL	Mazovia	51.403	21.147	227
+Radom	radomi	PL	Mazovia	51.403	21.147	227
+Radom	radomu	PL	Mazovia	51.403	21.147	227
+Radom	radwm	PL	Mazovia	51.403	21.147	227
+Fendou	Ranghulu	CN	Heilongjiang	46.641	124.863	226
+Fendou	Ranghulu Qu	CN	Heilongjiang	46.641	124.863	226
+Fendou	rang hu lu	CN	Heilongjiang	46.641	124.863	226
+Fendou	rang hu lu qu	CN	Heilongjiang	46.641	124.863	226
+Huanggang	Raoping	CN	Guangdong	23.677	117.000	226
+Ramadi		IQ	Anbar	33.421	43.308	224
+Ramadi	Ramadie	IQ	Anbar	33.421	43.308	224
+Ramadi	Ramadieh	IQ	Anbar	33.421	43.308	224
+Ramadi	Ramadiyah	IQ	Anbar	33.421	43.308	224
+Ramadi	Ramanti	IQ	Anbar	33.421	43.308	224
+Ramadi	ramady	IQ	Anbar	33.421	43.308	224
+Rāniganj		IN	Telangana	17.428	78.494	218
+Rāniganj	Raniganij	IN	Telangana	17.428	78.494	218
+Rybinsk	raybansk	RU	Yaroslavl Oblast	58.046	38.838	217
+Raurkela Industrial Township		IN	Odisha	22.200	84.862	216
+Raurkela Industrial Township	Raurkela Industrial Tounship	IN	Odisha	22.200	84.862	216
+Rancagua		CL	O'Higgins Region	-34.169	-70.741	213
+Rancagua	Ran'kagoua	CL	O'Higgins Region	-34.169	-70.741	213
+Rancagua	Rancaqua	CL	O'Higgins Region	-34.169	-70.741	213
+Rancagua	Rankagua	CL	O'Higgins Region	-34.169	-70.741	213
+Rancagua	Rankagva	CL	O'Higgins Region	-34.169	-70.741	213
+Rancagua	Rankawa	CL	O'Higgins Region	-34.169	-70.741	213
+Rancagua	ranakagu'a	CL	O'Higgins Region	-34.169	-70.741	213
+Rancagua	ranakaguya	CL	O'Higgins Region	-34.169	-70.741	213
+Rancagua	rangka kwa	CL	O'Higgins Region	-34.169	-70.741	213
+Rancagua	ranikagwa	CL	O'Higgins Region	-34.169	-70.741	213
+Rancagua	rankagwa	CL	O'Higgins Region	-34.169	-70.741	213
+Rancagua	rankajwa	CL	O'Higgins Region	-34.169	-70.741	213
+Lanús	ranusu	AR	Buenos Aires	-34.708	-58.391	212
+Modesto	Ralston	US	California	37.639	-120.997	211
+Rochester	racestara	US	New York	43.155	-77.616	210
+Araçatuba	raarakatuba	BR	São Paulo	-21.209	-50.433	208
+Phan Rang-Tháp Chàm	Rang Tháp Chàm	VN	Khanh Hoa	11.564	108.989	208
+Latacunga	ratakunga	EC	Cotopaxi	-0.934	-78.615	206
+Las Tunas	rasu・tounasu	CU	Las Tunas Province	20.961	-76.952	204
+Lạng Sơn	ranguson	VN	Lạng Sơn Province	21.853	106.761	200
+Rawang		MY	Selangor	3.321	101.577	199
+Rawang	Ravang	MY	Selangor	3.321	101.577	199
+Rzeszów	rajeso	PL	Subcarpathia	50.041	21.999	198
+Reims	rans	FR	Grand Est	49.265	4.029	197
+Reims	ransu	FR	Grand Est	49.265	4.029	197
+Reims	rayym	FR	Grand Est	49.265	4.029	197
+La Plata	rapurata	AR	Buenos Aires	-34.921	-57.954	195
+Grand Rapids	Rapids	US	Michigan	42.963	-85.668	195
+Rangel		AO	Luanda	-8.826	13.263	191
+Rangel	rangeru	AO	Luanda	-8.826	13.263	191
+Raebareli		IN	Uttar Pradesh	26.231	81.233	186
+Raebareli	Rae Bareli	IN	Uttar Pradesh	26.231	81.233	186
+Raebareli	Raj-Bareli	IN	Uttar Pradesh	26.231	81.233	186
+Raebareli	Rajbareli	IN	Uttar Pradesh	26.231	81.233	186
+Raebareli	Rampereli	IN	Uttar Pradesh	26.231	81.233	186
+Raebareli	ra'e bareli	IN	Uttar Pradesh	26.231	81.233	186
+Raebareli	ra'ebareli	IN	Uttar Pradesh	26.231	81.233	186
+Raebareli	rabarly	IN	Uttar Pradesh	26.231	81.233	186
+Raebareli	raebareri	IN	Uttar Pradesh	26.231	81.233	186
+Raebareli	ray bryly	IN	Uttar Pradesh	26.231	81.233	186
+Raebareli	raya bereli	IN	Uttar Pradesh	26.231	81.233	186
+Raebareli	rayabareli	IN	Uttar Pradesh	26.231	81.233	186
+Raebareli	rayabereli	IN	Uttar Pradesh	26.231	81.233	186
+Raebareli	raybareli	IN	Uttar Pradesh	26.231	81.233	186
+Raebareli	rayh brly	IN	Uttar Pradesh	26.231	81.233	186
+Si Racha	Racha	TH	Chon Buri	13.173	100.932	179
+Rancho Cucamonga		US	California	34.106	-117.593	175
+Rancho Cucamonga	Rancho Kukamanga	US	California	34.106	-117.593	175
+Rancho Cucamonga	Rancho Kukamonga	US	California	34.106	-117.593	175
+Rancho Cucamonga	ranchokukamonga	US	California	34.106	-117.593	175
+Rancho Cucamonga	ranchw kwkamwnga  kalyfrnya	US	California	34.106	-117.593	175
+Rancho Cucamonga	rantshw kwkamwngha	US	California	34.106	-117.593	175
+Pathānkot	Rathankot	IN	Punjab	32.275	75.653	174
+Ramat Gan		IL	Tel Aviv	32.082	34.811	172
+Ramat Gan	Ramat Ganas	IL	Tel Aviv	32.082	34.811	172
+Ramat Gan	Ramat Nkan	IL	Tel Aviv	32.082	34.811	172
+Ramat Gan	Ramat-Qan	IL	Tel Aviv	32.082	34.811	172
+Ramat Gan	ramat-gani	IL	Tel Aviv	32.082	34.811	172
+Rāiganj		IN	West Bengal	25.613	88.124	170
+Rāiganj	Rajgandzh	IN	West Bengal	25.613	88.124	170
+Rāiganj	Rayganj	IN	West Bengal	25.613	88.124	170
+Araraquara	raararakuraara	BR	São Paulo	-21.794	-48.176	168
+Bushehr	Ram Ardashir	IR	Bushehr	28.969	50.837	165
+Port-Gentil	rang di er gang	GA	Ogooué-Maritime	-0.719	8.782	164
+Ludwigshafen am Rhein	rainis ludvigshapeni	DE	Rheinland-Pfalz	49.481	8.446	163
+Rāj-Nāndgaon		IN	Chhattisgarh	21.097	81.029	163
+Rāj-Nāndgaon	Radzhnandgaon	IN	Chhattisgarh	21.097	81.029	163
+Robertsonpet	rabartasana peta	IN	Karnataka	12.956	78.275	162
+Robertsonpet	rabartasanapeta	IN	Karnataka	12.956	78.275	162
+Robertsonpet	rabartsan pete	IN	Karnataka	12.956	78.275	162
+Robertsonpet	rapartcanpettai	IN	Karnataka	12.956	78.275	162
+Lancaster	rankasuta	US	California	34.698	-118.137	161
+La Gi	raji	VN	Lam Dong	10.660	107.772	161
+Lampang	ranpan	TH	Lampang	18.292	99.493	156
+Ar Ramthā	Ramtha	JO	Irbid	32.559	36.008	156
+Regensburg	Ratisbon	DE	Bavaria	49.015	12.102	151
+Regensburg	Ratisbona	DE	Bavaria	49.015	12.102	151
+Regensburg	Ratisbonne	DE	Bavaria	49.015	12.102	151
+Regensburg	Ratyzbona	DE	Bavaria	49.015	12.102	151
+Raigarh		IN	Chhattisgarh	21.898	83.397	150
+Raigarh	Rajgarh	IN	Chhattisgarh	21.898	83.397	150
+Raigarh	Rajgarkh	IN	Chhattisgarh	21.898	83.397	150
+Raigarh	raigaru	IN	Chhattisgarh	21.898	83.397	150
+Raigarh	rayagadha	IN	Chhattisgarh	21.898	83.397	150
+Raigarh	rayagara	IN	Chhattisgarh	21.898	83.397	150
+Raigarh	rayagarha	IN	Chhattisgarh	21.898	83.397	150
+Raigarh	rayaghar	IN	Chhattisgarh	21.898	83.397	150
+Raigarh	raygadh	IN	Chhattisgarh	21.898	83.397	150
+Raigarh	rayjarh	IN	Chhattisgarh	21.898	83.397	150
+Raigarh	raykar	IN	Chhattisgarh	21.898	83.397	150
+Rockford	rakaphorda	US	Illinois	42.271	-89.094	148
+Sao Rafael	Rafael	BR	São Paulo	-23.628	-46.454	148
+Rafsanjān		IR	Kerman	30.407	55.994	148
+Rafsanjān	Rafsandzhane	IR	Kerman	30.407	55.994	148
+Rafsanjān	Rafsinjan	IR	Kerman	30.407	55.994	148
+Cam Ranh	Ranh	VN	Khanh Hoa	11.921	109.159	147
+Bandar Bukit Raja	Raja	MY	Selangor	3.087	101.433	147
+Pécs	Racvaros	HU	Baranya	46.076	18.228	145
+Ramna Maidan		BD	Dhaka Division	23.733	90.400	144
+Payakumbuh	Rayakumbuh	ID	West Sumatra	-0.216	100.633	140
+Araruama	raararu'ama	BR	Rio de Janeiro	-22.873	-42.343	138
+Rangkasbitung		ID	Banten	-6.359	106.249	137
+Rangkasbitung	Rangkas Betung	ID	Banten	-6.359	106.249	137
+Rangkasbitung	Rangkasbitoeng	ID	Banten	-6.359	106.249	137
+Rangkasbitung	Rangkasibitoeng	ID	Banten	-6.359	106.249	137
+Araras	raararasa	BR	São Paulo	-22.357	-47.384	136
+Rabak		SD	White Nile	13.181	32.740	135
+Rabak	Rabaq	SD	White Nile	13.181	32.740	135
+Rabak	rabaka	SD	White Nile	13.181	32.740	135
+Rabak	rabaki	SD	White Nile	13.181	32.740	135
+Rabak	rabaku	SD	White Nile	13.181	32.740	135
+Laghouat	ragoatto	DZ	Laghouat	33.800	2.865	134
+Randfontein		ZA	Gauteng	-26.184	27.702	134
+Randfontein	Randfontejn	ZA	Gauteng	-26.184	27.702	134
+Langley	ranguri	CA	British Columbia	49.101	-122.659	133
+Rānīganj		IN	West Bengal	23.616	87.131	131
+Rānīganj	Ranigandzhe	IN	West Bengal	23.616	87.131	131
+Lashio	rasho	MM	Shan State	22.936	97.750	131
+Rayon KhTZ		UA	Kharkiv	49.943	36.370	131
+Rayon KhTZ	Rajon KhTZ	UA	Kharkiv	49.943	36.370	131
+Rayon KhTZ	Rajon kharkivs'kogo traktornogo zavoda	UA	Kharkiv	49.943	36.370	131
+Lào Cai	raokai	VN	Lao Cai	22.486	103.971	131
+Rajapalayam		IN	Tamil Nadu	9.453	77.553	130
+Rajapalayam	Rajapalaiyam	IN	Tamil Nadu	9.453	77.553	130
+Rajapalayam	Rajapalajam	IN	Tamil Nadu	9.453	77.553	130
+Cedar Rapids	Rapids	US	Iowa	42.008	-91.644	130
+Rawson		AR	San Juan	-31.582	-68.542	130
+Rawson	Ravson	AR	San Juan	-31.582	-68.542	130
+Ramenki		RU	Moscow	55.700	37.500	130
+Ramenki	Ramenka	RU	Moscow	55.700	37.500	130
+Győr	Raab	HU	Győr-Moson-Sopron	47.683	17.635	129
+Lafia	rafia	NG	Nasarawa State	8.494	8.515	127
+Lalitpur	rarittopuru	IN	Uttar Pradesh	24.690	78.419	126
+Nakhon Ratchasima	Ratchasima	TH	Nakhon Ratchasima	14.971	102.102	126
+Lambaré	ranbare	PY	Central Department	-25.347	-57.606	126
+Rafaḩ		PS	Gaza Strip	31.297	34.244	126
+Rafaḩ	Rafaa	PS	Gaza Strip	31.297	34.244	126
+Rafaḩ	Rafakh	PS	Gaza Strip	31.297	34.244	126
+Rafaḩ	Rafia	PS	Gaza Strip	31.297	34.244	126
+Rafaḩ	Rafiah	PS	Gaza Strip	31.297	34.244	126
+Rafaḩ	Raphia	PS	Gaza Strip	31.297	34.244	126
+Arapongas	raarapongasa	BR	Paraná	-23.419	-51.424	125
+Ubon Ratchathani	Ratchathani	TH	Ubon Ratchathani	15.238	104.849	123
+Tekirdağ	Raedestum	TR	Tekirdağ	40.978	27.511	122
+Tekirdağ	Raidestos	TR	Tekirdağ	40.978	27.511	122
+Lahti	rahati	FI	Paijat-Hame	60.983	25.662	122
+Lafayette	rafaietto	US	Louisiana	30.224	-92.020	121
+Rize	rayzے	TR	Rize Province	41.021	40.522	120
+Leiden	raiden	NL	South Holland	52.158	4.493	120
+Araxá	raaraksa	BR	Minas Gerais	-19.593	-46.941	119
+San Rafael	Rafael	AR	Mendoza	-34.615	-68.332	118
+Araguari	raaraguraari	BR	Minas Gerais	-18.647	-48.187	118
+Raposo Tavares		BR	São Paulo	-23.592	-46.786	118
+Rotherham	ratrham	GB	England	53.430	-1.357	118
+Round Rock	Raount Rok	US	Texas	30.508	-97.679	116
+Round Rock	Raund Rok	US	Texas	30.508	-97.679	116
+Round Rock	Raund Rokas	US	Texas	30.508	-97.679	116
+Round Rock	Raundroka	US	Texas	30.508	-97.679	116
+Round Rock	ra wnrxkh	US	Texas	30.508	-97.679	116
+Round Rock	ra'unda raka	US	Texas	30.508	-97.679	116
+Round Rock	ra'unda roka	US	Texas	30.508	-97.679	116
+Round Rock	rand rak  tgzas	US	Texas	30.508	-97.679	116
+Round Rock	rand rak  tkzas	US	Texas	30.508	-97.679	116
+Round Rock	raund rak	US	Texas	30.508	-97.679	116
+Round Rock	raundorokku	US	Texas	30.508	-97.679	116
+Round Rock	ravuntu rak	US	Texas	30.508	-97.679	116
+Round Rock	rawnd rwk	US	Texas	30.508	-97.679	116
+Round Rock	rawnd rwks	US	Texas	30.508	-97.679	116
+Arvada	Ralston Point	US	Colorado	39.803	-105.087	115
+Arvada	Ralston Station	US	Colorado	39.803	-105.087	115
+Lasnamäe	rasunamae	EE	Harjumaa	59.434	24.860	115
+Rānyah		IQ	Sulaymaniyah	36.255	44.882	114
+Rānyah	Ran'ja	IQ	Sulaymaniyah	36.255	44.882	114
+Rānyah	Rania	IQ	Sulaymaniyah	36.255	44.882	114
+Rānyah	Raniya	IQ	Sulaymaniyah	36.255	44.882	114
+Rānyah	Raniyah	IQ	Sulaymaniyah	36.255	44.882	114
+Rānyah	Raniye	IQ	Sulaymaniyah	36.255	44.882	114
+Rānyah	Raniyeh	IQ	Sulaymaniyah	36.255	44.882	114
+Rānyah	ranyt	IQ	Sulaymaniyah	36.255	44.882	114
+Wardha	raaradha	IN	Maharashtra	20.739	78.598	114
+Lansing	ranshingu	US	Michigan	42.733	-84.556	113
+Rochester	rachstr  mynh‌swta	US	Minnesota	44.022	-92.470	112
+Laoag	raoagu	PH	Ilocos	18.198	120.596	112
+As Salţ	Ramoth Gil`ad	JO	Balqa	32.039	35.727	108
+Rayong		TH	Rayong	12.681	101.258	107
+Rayong	Rajong	TH	Rayong	12.681	101.258	107
+Rayong	Rayaung	TH	Rayong	12.681	101.258	107
+Rayong	Rayohng	TH	Rayong	12.681	101.258	107
+Rayong	ra'i'onga	TH	Rayong	12.681	101.258	107
+Rayong	rayam	TH	Rayong	12.681	101.258	107
+Rayong	rayonga	TH	Rayong	12.681	101.258	107
+Rayong	rayoniግ	TH	Rayong	12.681	101.258	107
+Rayong	raywng	TH	Rayong	12.681	101.258	107
+Rayong	raywnj	TH	Rayong	12.681	101.258	107
+Rayong	rayxng	TH	Rayong	12.681	101.258	107
+Ranebennur		IN	Karnataka	14.622	75.630	106
+Ranebennur	Ranebennuru	IN	Karnataka	14.622	75.630	106
+Ranebennur	Raneebennur	IN	Karnataka	14.622	75.630	106
+Ranebennur	Ranibennur	IN	Karnataka	14.622	75.630	106
+Rangamati		BD	Chittagong	22.643	92.192	106
+Lahad Datu	rahadatou	MY	Sabah	5.023	118.329	106
+Rantauprapat		ID	North Sumatra	2.100	99.833	103
+Kot Radha Kishan	Radha Kishan	PK	Punjab	31.171	74.101	102
+Las Cruces	rasukurusesu	US	New Mexico	32.312	-106.778	102
+Errachidia	Rachidia	MA	Drâa-Tafilalet	31.931	-4.427	101
+Errachidia	Rasidija	MA	Drâa-Tafilalet	31.931	-4.427	101
+Los Rastrojos	Rastrojo	VE	Lara	10.026	-69.242	100
+Los Rastrojos	Rastrojos	VE	Lara	10.026	-69.242	100
+Roanoke	Rawrenock	US	Virginia	37.271	-79.941	100
+Raja Jang		PK	Punjab	31.221	74.255	100
+Raja Jang	Raja Dzhang	PK	Punjab	31.221	74.255	100
+Raja Jang	raja jaga	PK	Punjab	31.221	74.255	100
+Raja Jang	raja jng	PK	Punjab	31.221	74.255	100
+Raja Jang	rajh jng	PK	Punjab	31.221	74.255	100
+Pyinmana	Rangun	MM	Nay Pyi Taw	19.738	96.207	97
+Ramenskoye		RU	Moscow Oblast	55.563	38.242	96
+Ramenskoye	Ramenska	RU	Moscow Oblast	55.563	38.242	96
+Ramenskoye	Ramenskae	RU	Moscow Oblast	55.563	38.242	96
+Ramenskoye	Ramenskoe	RU	Moscow Oblast	55.563	38.242	96
+Ramenskoye	Ramenskoie	RU	Moscow Oblast	55.563	38.242	96
+Ramenskoye	Ramenskoje	RU	Moscow Oblast	55.563	38.242	96
+Ramenskoye	Ramienskoje	RU	Moscow Oblast	55.563	38.242	96
+Ramenskoye	ramensukoe	RU	Moscow Oblast	55.563	38.242	96
+Ramenskoye	ramnskwy	RU	Moscow Oblast	55.563	38.242	96
+Ramenskoye	ramnskwyh	RU	Moscow Oblast	55.563	38.242	96
+Closepet	Ramanagaram	IN	Karnataka	12.722	77.281	95
+Labuan	rabuan	MY	Labuan	5.280	115.248	95
+Asheville	Ramoth	US	North Carolina	35.601	-82.554	95
+Romford	ramfwrd	GB	England	51.575	0.186	95
+Rawad		TN	Ariana Governorate	36.895	10.186	95
+Rawad	Raoued	TN	Ariana Governorate	36.895	10.186	95
+Aracruz	raarakruja	BR	Espírito Santo	-19.820	-40.273	95
+Modi‘in Makkabbim Re‘ut	Ramot Modi'in	IL	Central District	31.894	35.015	93
+Râmnicu Vâlcea		RO	Vâlcea County	45.100	24.367	93
+Râmnicu Vâlcea	Ramnicul Valcea	RO	Vâlcea County	45.100	24.367	93
+Râmnicu Vâlcea	Ramniku Valcha	RO	Vâlcea County	45.100	24.367	93
+Râmnicu Vâlcea	ramaniku bhalasiya	RO	Vâlcea County	45.100	24.367	93
+Râmnicu Vâlcea	ramaniku valasi'a	RO	Vâlcea County	45.100	24.367	93
+Râmnicu Vâlcea	ramaniku valasiya	RO	Vâlcea County	45.100	24.367	93
+Râmnicu Vâlcea	ramnykw falchya	RO	Vâlcea County	45.100	24.367	93
+Râmnicu Vâlcea	raምniku vaልceya	RO	Vâlcea County	45.100	24.367	93
+Rahlstedt		DE	Hamburg	53.602	10.157	93
+Rahlstedt	Ralshtet	DE	Hamburg	53.602	10.157	93
+Ratchaburi		TH	Ratchaburi	13.537	99.817	92
+Ratchaburi	Racaburi	TH	Ratchaburi	13.537	99.817	92
+Ratchaburi	Rachaburi	TH	Ratchaburi	13.537	99.817	92
+Ratchaburi	Rajburi	TH	Ratchaburi	13.537	99.817	92
+Ratchaburi	Rat Buri	TH	Ratchaburi	13.537	99.817	92
+Ratchaburi	rachabry	TH	Ratchaburi	13.537	99.817	92
+Ratchaburi	rachburi	TH	Ratchaburi	13.537	99.817	92
+Ratchaburi	rachbwry	TH	Ratchaburi	13.537	99.817	92
+Ratchaburi	rachھabry	TH	Ratchaburi	13.537	99.817	92
+Pamekasan	Ramekasan	ID	East Java	-7.157	113.475	92
+Rajpura		IN	Punjab	30.479	76.593	92
+Ratingen		DE	North Rhine-Westphalia	51.297	6.849	92
+Ratingen	ratlyngn	DE	North Rhine-Westphalia	51.297	6.849	92
+Rayachoti		IN	Andhra Pradesh	14.057	78.751	91
+Lankaran	rankaran	AZ	Lənkəran	38.754	48.851	89
+Rāmgarh		IN	Jharkhand	23.630	85.522	89
+Rāmgarh	Ramgarh Cantonment	IN	Jharkhand	23.630	85.522	89
+Rafaela		AR	Santa Fe	-31.253	-61.491	89
+Rafaela	Rafaehla	AR	Santa Fe	-31.253	-61.491	89
+Rafaela	ra fa xela	AR	Santa Fe	-31.253	-61.491	89
+Rafaela	rafaera	AR	Santa Fe	-31.253	-61.491	89
+Rafaela	rafayla	AR	Santa Fe	-31.253	-61.491	89
+Rafaela	rafayyla	AR	Santa Fe	-31.253	-61.491	89
+Rafaela	rafyla	AR	Santa Fe	-31.253	-61.491	89
+Rafaela	rapaela	AR	Santa Fe	-31.253	-61.491	89
+Rafaela	raphela	AR	Santa Fe	-31.253	-61.491	89
+Rafaela	raፋʿela	AR	Santa Fe	-31.253	-61.491	89
+Redditch	Radditch	GB	England	52.306	-1.946	88
+Gubkin	Rabochiy Poselok Imeni Gubkina	RU	Belgorod Oblast	51.284	37.535	87
+Rat Burana		TH	Bangkok	13.682	100.506	87
+Rat Burana	Raiabuna	TH	Bangkok	13.682	100.506	87
+Rat Burana	Rasdorn Burana	TH	Bangkok	13.682	100.506	87
+Rat Burana	Ratburanah	TH	Bangkok	13.682	100.506	87
+Rat Burana	rasʹdrburna	TH	Bangkok	13.682	100.506	87
+Rukban	Rakban	JO	Mafraq	33.314	38.703	85
+Ra'anana		IL	Central District	32.184	34.874	83
+Ra'anana	Ra'ananah	IL	Central District	32.184	34.874	83
+Ra'anana	Ra'ananna	IL	Central District	32.184	34.874	83
+Ra'anana	Raanana	IL	Central District	32.184	34.874	83
+Kraljevo	Rankovicevo	RS	Central Serbia	43.726	20.689	83
+Ratodero		PK	Sindh	27.802	68.289	82
+Ratodero	Ratoderas	PK	Sindh	27.802	68.289	82
+Ratodero	Ratontero	PK	Sindh	27.802	68.289	82
+Ratodero	ra tho de ro	PK	Sindh	27.802	68.289	82
+Ratodero	rataudero	PK	Sindh	27.802	68.289	82
+Ratodero	ratotero	PK	Sindh	27.802	68.289	82
+Ratodero	ratudero	PK	Sindh	27.802	68.289	82
+Ar Rass	Rass	SA	Al-Qassim Region	25.869	43.497	82
+Rockhampton	Rakgemptan	AU	Queensland	-23.380	150.506	81
+Rockhampton	rak'hyamptan	AU	Queensland	-23.380	150.506	81
+Rockhampton	rakhmptwn	AU	Queensland	-23.380	150.506	81
+Largo	rarugo	US	Florida	27.910	-82.788	81
+Ravenna		IT	Emilia-Romagna	44.413	12.201	81
+Ravenna	Ravena	IT	Emilia-Romagna	44.413	12.201	81
+Ravenna	Ravenne	IT	Emilia-Romagna	44.413	12.201	81
+Ravenna	Rawenna	IT	Emilia-Romagna	44.413	12.201	81
+Ravenna	ravuen'na	IT	Emilia-Romagna	44.413	12.201	81
+Sylmar	Rancho Cascades	US	California	34.308	-118.449	80
+Rosh Ha‘Ayin	Ras al-`Ayn	IL	Central District	32.095	34.954	79
+Kaambooni	Raas Jumbo	SO	Lower Juba	-1.638	41.587	79
+Kaambooni	Raas-Kaambooni	SO	Lower Juba	-1.638	41.587	79
+Budapest XVII. kerület	Rakosmente	HU	Budapest	47.480	19.254	78
+Rugby	Ragbi	GB	England	52.371	-1.264	78
+Rugby	ragubi	GB	England	52.371	-1.264	78
+Rugby	rajby	GB	England	52.371	-1.264	78
+Rugby	rakbi	GB	England	52.371	-1.264	78
+Rugby	rakpi	GB	England	52.371	-1.264	78
+Rahat		IL	Southern District	31.395	34.757	78
+Rahat	Rakhat	IL	Southern District	31.395	34.757	78
+Rahat	raht	IL	Southern District	31.395	34.757	78
+Racine		US	Wisconsin	42.726	-87.783	78
+Racine	Rasijn	US	Wisconsin	42.726	-87.783	78
+Racine	Rasin	US	Wisconsin	42.726	-87.783	78
+Racine	Rasinas	US	Wisconsin	42.726	-87.783	78
+Racine	rashin	US	Wisconsin	42.726	-87.783	78
+Racine	rasini	US	Wisconsin	42.726	-87.783	78
+Racine	rasyn	US	Wisconsin	42.726	-87.783	78
+Racine	rasyn  wskwnsn	US	Wisconsin	42.726	-87.783	78
+Rabkavi-Banhatti		IN	Karnataka	16.470	75.120	77
+Luxembourg	Rakapuo	LU	Luxembourg	49.610	6.133	77
+Badagara	radakara	IN	Kerala	11.598	75.581	76
+Rheine	Rajn	DE	North Rhine-Westphalia	52.282	7.441	76
+Rheine	Rajne	DE	North Rhine-Westphalia	52.282	7.441	76
+Rheine	raynh	DE	North Rhine-Westphalia	52.282	7.441	76
+Latina	ratina	IT	Lazio	41.466	12.904	76
+Lae	rae	PG	Morobe Province	-6.723	146.996	76
+Ramla		IL	Central District	31.926	34.864	76
+Ramla	Ramle	IL	Central District	31.926	34.864	76
+Ramla	Ramlo	IL	Central District	31.926	34.864	76
+Ramla	ramura	IL	Central District	31.926	34.864	76
+Ratnagiri		IN	Maharashtra	16.992	73.310	76
+Rāmhormoz		IR	Khuzestan	31.280	49.604	74
+Rāmhormoz	Ram Hormuz	IR	Khuzestan	31.280	49.604	74
+Rāmhormoz	Ramuz	IR	Khuzestan	31.280	49.604	74
+Rāmhormoz	ramhrmz	IR	Khuzestan	31.280	49.604	74
+Ragusa		IT	Sicily	36.926	14.724	74
+Ragusa	Raguse	IT	Sicily	36.926	14.724	74
+Ragusa	Raguza	IT	Sicily	36.926	14.724	74
+Ragusa	Rausa	IT	Sicily	36.926	14.724	74
+Rabkavi		IN	Karnataka	16.476	75.111	74
+Rapid City		US	South Dakota	44.081	-103.231	74
+Rapid City	Rapid Siti	US	South Dakota	44.081	-103.231	74
+Rapid City	rabyd syty	US	South Dakota	44.081	-103.231	74
+Rapid City	raipida siti	US	South Dakota	44.081	-103.231	74
+Rapid City	rapiddoshiti	US	South Dakota	44.081	-103.231	74
+Ratchathewi		TH	Bangkok	13.759	100.534	73
+Ratchathewi	rachthewi	TH	Bangkok	13.759	100.534	73
+Rābigh		SA	Mecca Region	22.799	39.035	73
+Rābigh	Rabegh	SA	Mecca Region	22.799	39.035	73
+Rābigh	Rabigh Qasr	SA	Mecca Region	22.799	39.035	73
+Lappeenranta	rappenranta	FI	South Karelia	61.059	28.189	73
+Radès		TN	Ben Arous Governorate	36.769	10.275	72
+Radès	Radesas	TN	Ben Arous Governorate	36.769	10.275	72
+Radès	Radis	TN	Ben Arous Governorate	36.769	10.275	72
+Radès	radesu	TN	Ben Arous Governorate	36.769	10.275	72
+Radès	rads	TN	Ben Arous Governorate	36.769	10.275	72
+Larnaca	rarunaka	CY	Larnaka	34.922	33.628	72
+Landshut	rantsufuto	DE	Bavaria	48.530	12.162	72
+Rāyagada		IN	Odisha	19.171	83.414	71
+Ratangarh		IN	Rajasthan	28.081	74.619	71
+Lafayette	rafaietto	US	Indiana	40.417	-86.875	71
+Rancho Cordova		US	California	38.589	-121.303	71
+Rancho Cordova	Rancho Kordova	US	California	38.589	-121.303	71
+Rancho Cordova	Ranco Kordova	US	California	38.589	-121.303	71
+Rancho Cordova	ranchw kwrdwwa  kalyfrnya	US	California	38.589	-121.303	71
+Rancho Cordova	rantshw kwrdwfa	US	California	38.589	-121.303	71
+Rānāghāt		IN	West Bengal	23.176	88.567	71
+Rabwah		PK	Punjab	31.755	72.914	70
+Raha		ID	Southeast Sulawesi	-4.838	122.721	70
+Raha	Raba	ID	Southeast Sulawesi	-4.838	122.721	70
+Rājbirāj		NP	Madhesh	26.540	86.748	70
+Rājsamand		IN	Rajasthan	25.071	73.880	68
+Rockville	rakwyl  mrylnd	US	Maryland	39.084	-77.153	67
+Bakıxanov	Razin	AZ	Baki	40.419	49.967	67
+Ramos Arizpe		MX	Coahuila	25.539	-100.947	67
+Ramos Arizpe	Ramos-Arispe	MX	Coahuila	25.539	-100.947	67
+Hod HaSharon	Ramatayim	IL	Central District	32.159	34.893	66
+Besbes	Randon	DZ	El Tarf	36.702	7.847	66
+Rajin		KP	Rason	42.256	130.283	66
+Rajin	Radzhin	KP	Rason	42.256	130.283	66
+Rajin	Radzin	KP	Rason	42.256	130.283	66
+Rajin	Rashin	KP	Rason	42.256	130.283	66
+Rajin	Rasin	KP	Rason	42.256	130.283	66
+Rajin	Rason	KP	Rason	42.256	130.283	66
+Rajin	rajina	KP	Rason	42.256	130.283	66
+Rajin	rajini	KP	Rason	42.256	130.283	66
+Rajin	rajyn	KP	Rason	42.256	130.283	66
+Ramanathapuram		IN	Tamil Nadu	9.372	78.831	65
+Ramanathapuram	Ramanatkhapuram	IN	Tamil Nadu	9.372	78.831	65
+Ramanathapuram	Ramanatkhapurama	IN	Tamil Nadu	9.372	78.831	65
+Ramanathapuram	Ramanthapuram	IN	Tamil Nadu	9.372	78.831	65
+Ramanathapuram	Ramnad	IN	Tamil Nadu	9.372	78.831	65
+Ramanathapuram	ramanatapuramu	IN	Tamil Nadu	9.372	78.831	65
+Ramanathapuram	ramanathapurama	IN	Tamil Nadu	9.372	78.831	65
+Ramanathapuram	ramanthapurama	IN	Tamil Nadu	9.372	78.831	65
+Lalmonirhat	rarumoniruhatto	BD	Rangpur Division	25.917	89.446	65
+Loughborough	rafubara	GB	England	52.767	-1.200	65
+Rāipur		BD	Chittagong	23.039	90.768	65
+Rāipur	Rajpur	BD	Chittagong	23.039	90.768	65
+Rāipur	Raypur	BD	Chittagong	23.039	90.768	65
+Rāghogarh		IN	Madhya Pradesh	24.443	77.198	64
+Rāghogarh	Raghugarh	IN	Madhya Pradesh	24.443	77.198	64
+Rogers	rajrz  arknsas	US	Arkansas	36.332	-94.119	63
+Randers		DK	Central Jutland	56.461	10.036	63
+Randers	Randersa	DK	Central Jutland	56.461	10.036	63
+Randers	Randersas	DK	Central Jutland	56.461	10.036	63
+Randers	Raners	DK	Central Jutland	56.461	10.036	63
+Randers	Ranners	DK	Central Jutland	56.461	10.036	63
+Randers	Ranters	DK	Central Jutland	56.461	10.036	63
+Randers	ra nex s	DK	Central Jutland	56.461	10.036	63
+Randers	ranasu	DK	Central Jutland	56.461	10.036	63
+Randers	randrs	DK	Central Jutland	56.461	10.036	63
+Randers	ranersi	DK	Central Jutland	56.461	10.036	63
+Ras Tanura		SA	Eastern Province	26.707	50.067	62
+Ras Tanura	Ra's Tannurah	SA	Eastern Province	26.707	50.067	62
+Ras Tanura	Ra's Tanura	SA	Eastern Province	26.707	50.067	62
+Ras Tanura	Ra's at Tannurah	SA	Eastern Province	26.707	50.067	62
+Ras Tanura	Rahaima	SA	Eastern Province	26.707	50.067	62
+Ras Tanura	Rahimah	SA	Eastern Province	26.707	50.067	62
+Ras Tanura	Ras Tannura	SA	Eastern Province	26.707	50.067	62
+Ras Tanura	Ras Tanoura	SA	Eastern Province	26.707	50.067	62
+Ras Tanura	Ras Tanurah	SA	Eastern Province	26.707	50.067	62
+Ras Tanura	Ras at Tannura	SA	Eastern Province	26.707	50.067	62
+Ras Tanura	ras thanu ra	SA	Eastern Province	26.707	50.067	62
+Ras Tanura	ras tnwrh	SA	Eastern Province	26.707	50.067	62
+Ras Tanura	ras tnwrt	SA	Eastern Province	26.707	50.067	62
+Ras Tanura	rasa tanora	SA	Eastern Province	26.707	50.067	62
+Ras Tanura	rasa tanura	SA	Eastern Province	26.707	50.067	62
+Rzhev	Raesevae	RU	Tver Oblast	56.263	34.329	62
+Rzhev	Räsevä	RU	Tver Oblast	56.263	34.329	62
+Rāyadrug		IN	Andhra Pradesh	14.700	76.852	62
+Rāyadrug	Rayadurg	IN	Andhra Pradesh	14.700	76.852	62
+Rāth		IN	Uttar Pradesh	25.595	79.567	62
+Rāth	Rata	IN	Uttar Pradesh	25.595	79.567	62
+Monterey Park	Ramona Acres	US	California	34.063	-118.123	61
+La Chorrera	ra・chorera	PA	Panamá Oeste Province	8.878	-79.780	61
+Rocklin	rakalina	US	California	38.791	-121.236	61
+Rocklin	raklyn  kalyfrnya	US	California	38.791	-121.236	61
+Runcorn	Rankorn	GB	England	53.342	-2.731	61
+Runcorn	rankwrn	GB	England	53.342	-2.731	61
+National City	Rancho de la Nacion *	US	California	32.678	-117.099	61
+Financial District	Rajon Finansial	US	New York	40.708	-74.009	61
+Laascaanood	rasukanudo	SO	Sool	8.477	47.360	60
+La Mesa	ramesa	US	California	32.768	-117.023	60
+Rancho Penasquitos		US	California	32.959	-117.115	60
+Rancho Penasquitos	Rancho Penaskvitos	US	California	32.959	-117.115	60
+Lancaster	rankasuta	US	Pennsylvania	40.038	-76.306	59
+Rājgarh		IN	Rajasthan	28.642	75.386	59
+Rājgarh	rajagarha	IN	Rajasthan	28.642	75.386	59
+Royal Oak	rayl awk  mshy gn	US	Michigan	42.489	-83.145	59
+Des Plaines	Rand	US	Illinois	42.033	-87.883	59
+Racibórz		PL	Silesia	50.092	18.219	58
+Racibórz	Racebuzos	PL	Silesia	50.092	18.219	58
+Racibórz	Rachibozh	PL	Silesia	50.092	18.219	58
+Racibórz	Raciboza	PL	Silesia	50.092	18.219	58
+Racibórz	Racibozh	PL	Silesia	50.092	18.219	58
+Racibórz	Raciburz	PL	Silesia	50.092	18.219	58
+Racibórz	Racibuzas	PL	Silesia	50.092	18.219	58
+Racibórz	Racibuzh	PL	Silesia	50.092	18.219	58
+Racibórz	Rakibozh	PL	Silesia	50.092	18.219	58
+Racibórz	Rasibuj	PL	Silesia	50.092	18.219	58
+Racibórz	Ratibor	PL	Silesia	50.092	18.219	58
+Racibórz	Ratiboria	PL	Silesia	50.092	18.219	58
+Racibórz	Ratihor	PL	Silesia	50.092	18.219	58
+Racibórz	Ratsibuj	PL	Silesia	50.092	18.219	58
+Racibórz	Ratsimporz	PL	Silesia	50.092	18.219	58
+Racibórz	ra chi burch	PL	Silesia	50.092	18.219	58
+Racibórz	rachibushu	PL	Silesia	50.092	18.219	58
+Racibórz	rasiborj	PL	Silesia	50.092	18.219	58
+Racibórz	rasybwrz	PL	Silesia	50.092	18.219	58
+Reyhanlı	Rayhaniyah	TR	Hatay	36.268	36.567	57
+Roslavl’	Raslawl	RU	Smolensk Oblast	53.954	32.864	57
+Rocky Mount	raky mawnt  karwlynay shmaly	US	North Carolina	35.938	-77.791	56
+Raxaul		IN	Bihar	26.980	84.851	56
+Raxaul	Raksaul	IN	Bihar	26.980	84.851	56
+Raxaul	Rasaul	IN	Bihar	26.980	84.851	56
+Raxaul	Raxaul Bazar	IN	Bihar	26.980	84.851	56
+Raxaul	raja'ula bajara	IN	Bihar	26.980	84.851	56
+Raxaul	raksaula	IN	Bihar	26.980	84.851	56
+Raxaul	raksula bajara	IN	Bihar	26.980	84.851	56
+Rîbniţa	Rabnita	MD	Transnistria	47.768	29.010	55
+Rāmganj		BD	Chittagong	23.101	90.850	55
+Rāmganj	Ratanpur	BD	Chittagong	23.101	90.850	55
+Al Khafjī	Ra's al Khafji	SA	Eastern Province	28.439	48.491	55
+Rāzampeta		IN	Andhra Pradesh	14.195	79.159	54
+Rāzampeta	Rajampet	IN	Andhra Pradesh	14.195	79.159	54
+Rampur Hat		IN	West Bengal	24.177	87.783	53
+Ar Rastan	Rastan	SY	Homs	34.927	36.732	53
+Ar Rastan	Rastane	SY	Homs	34.927	36.732	53
+Bordj el Bahri	ras matyfw	DZ	Algiers	36.791	3.250	53
+Lautoka	rautoka	FJ	Western	-17.617	177.450	52
+La Crosse	rakurosu	US	Wisconsin	43.801	-91.240	52
+Ramapuram		IN	Tamil Nadu	13.032	80.182	52
+Roskilde	raskylh	DK	Zealand	55.642	12.080	52
+Rajgangpur		IN	Odisha	22.200	84.583	51
+Rajgangpur	Rajagangapur	IN	Odisha	22.200	84.583	51
+Rāmnagar		IN	Uttarakhand	29.392	79.128	51
+Rampura Phul		IN	Punjab	30.276	75.243	51
+Rajanpur		PK	Punjab	29.104	70.330	51
+Rasipuram		IN	Tamil Nadu	11.460	78.186	50
+Rawalakot		PK	Azad Kashmir	33.858	73.760	50
+Rawalakot	Ravalakot	PK	Azad Kashmir	33.858	73.760	50
+Rawalakot	ravalakota	PK	Azad Kashmir	33.858	73.760	50
+Rawalakot	rawla kwٹ	PK	Azad Kashmir	33.858	73.760	50
+Rawalakot	rawlakwٹ	PK	Azad Kashmir	33.858	73.760	50
+Rancho Santa Margarita		US	California	33.641	-117.603	49
+Ravensburg		DE	Baden-Wurttemberg	47.782	9.611	49
+Rāmnagar		IN	Bihar	27.164	84.323	48
+Ramat HaSharon		IL	Tel Aviv	32.146	34.839	48
+Rastatt		DE	Baden-Wurttemberg	48.859	8.210	48
+Ratnapura		LK	Sabaragamuwa Province	6.686	80.404	48
+Raduzhny		RU	Khanty-Mansia	62.096	77.475	48
+Rānāvāv		IN	Gujarat	21.687	69.745	46
+Rasskazovo		RU	Tambov Oblast	52.664	41.889	46
+Ranyah		SA	'Asir Region	21.250	42.848	46
+Rāmpura		IN	Punjab	30.256	75.241	46
+Râs el Oued		DZ	Bordj Bou Arréridj	35.944	5.031	45
+Rameswaram		IN	Tamil Nadu	9.289	79.313	45
+Ras Gharib		EG	Red Sea	28.358	33.078	45
+Radomsko		PL	Łódź Voivodeship	51.067	19.445	45
+Rāmnagar		IN	Uttar Pradesh	25.269	83.030	44
+Rafaḩ		EG	North Sinai	31.282	34.239	44
+Raisen		IN	Madhya Pradesh	23.330	77.781	44
+Ramallah		PS	West Bank	31.900	35.204	44
+Ranchuelo		CU	Villa Clara Province	22.373	-80.150	44
+Rāmachandrapuram		IN	Andhra Pradesh	16.836	82.029	44
+Ranjangaon S		IN	Maharashtra	19.844	75.215	43
+Rancho Palos Verdes		US	California	33.744	-118.387	43
+Rāzām		IN	Andhra Pradesh	18.449	83.660	42
+Ramsgate		GB	England	51.336	1.418	42
+Rājgīr		IN	Bihar	25.028	85.421	42
+Rāmganj Mandi		IN	Rajasthan	24.646	75.943	41
+Raḩīmah		SA	Eastern Province	26.708	50.062	41
+Rantepao		ID	South Sulawesi	-2.970	119.898	40
+Rāvar		IR	Kerman	31.266	56.805	40
+Raub		MY	Pahang	3.790	101.857	40
+Rajapolah		ID	West Java	-7.221	108.190	40
+Rādhanpur		IN	Gujarat	23.832	71.605	40
+Rauma		FI	Satakunta	61.127	21.511	39
+Rangat		IN	Andaman and Nicobar	12.506	92.915	39
+Rāhuri		IN	Maharashtra	19.391	74.650	39
+Rákospalota		HU	Budapest	47.565	19.122	39
+Râmnicu Sărat		RO	Buzău County	45.383	27.050	39
+Rājula		IN	Gujarat	21.039	71.443	38
+Rajakilpakkam		IN	Tamil Nadu	12.919	80.170	38
+Rāwatbhāta		IN	Rajasthan	24.930	75.592	38
+Ratia		IN	Haryana	29.690	75.577	37
+Ramon		PH	Cagayan Valley	16.784	121.535	36
+Rāvu		IN	Madhya Pradesh	22.637	75.815	36
+Rāmsar		IR	Māzandarān	36.918	50.648	36
+Ramanattukara		IN	Kerala	11.178	75.869	36
+Ramu		KE	Mandera County	3.931	41.223	36
+Rafiganj		IN	Bihar	24.818	84.634	36
+Rājpīpla		IN	Gujarat	21.867	73.500	35
+Rājāsan		BD	Dhaka Division	23.845	90.274	35
+Rāwatsār		IN	Rajasthan	29.267	74.403	35
+Rairangpur		IN	Odisha	22.267	86.174	35
+Rāmdurg		IN	Karnataka	15.946	75.298	35
+Rapperswil		CH	Saint Gallen	47.226	8.822	35
+Ranipur		PK	Sindh	27.287	68.506	34
+Razzakov		KG	Batken	39.839	69.528	34
+Râs el Aïoun		DZ	Batna	35.674	5.645	34
+Ranam		KP	North Hamgyong	41.714	129.684	34
+Rājākhera		IN	Rajasthan	26.898	78.171	34
+Ramotswa		BW	South-East	-24.872	25.870	33
+Rāmgarh		IN	Rajasthan	28.171	74.980	33
+Radebeul		DE	Saxony	51.107	13.660	33
+Randallstown		US	Maryland	39.367	-76.795	32
+Rayleigh		GB	England	51.586	0.605	32
+Randolph		US	Massachusetts	42.163	-71.041	32
+Rasrā		IN	Uttar Pradesh	25.858	83.855	32
+Radolfzell		DE	Baden-Wurttemberg	47.742	8.971	32
+Raiwind		PK	Punjab	31.249	74.215	32
+Rass el Djebel		TN	Bizerte Governorate	37.216	10.125	32
+Rāhatgarh		IN	Madhya Pradesh	23.790	78.395	32
+Rahachow		BY	Homyel’ Voblasc’	53.093	30.049	31
+Rāmāpuram		IN	Andhra Pradesh	13.101	79.184	31
+Radnor		US	Pennsylvania	40.046	-75.360	31
+Raposa		BR	Maranhão	-2.423	-44.103	31
+Rajauli		IN	Bihar	24.645	85.500	30
+Rais Hamidou		DZ	Algiers	36.817	3.013	30
+Ramallo		AR	Buenos Aires	-33.485	-60.006	30
+Radcliffe		GB	England	53.562	-2.325	30
+Rāmgarh		IN	Rajasthan	27.251	75.179	30
+Rājgarh		IN	Madhya Pradesh	24.008	76.733	30
+Rājūra		IN	Maharashtra	19.779	79.365	30
+Rāisinghnagar		IN	Rajasthan	29.536	73.449	30
+Rahway		US	New Jersey	40.608	-74.278	30
+Rajaori		IN	Jammu and Kashmir	33.375	74.309	29
+Raytown		US	Missouri	39.009	-94.464	29
+Randwick		AU	New South Wales	-33.914	151.249	29
+Razgrad		BG	Razgrad	43.533	26.518	29
+Rāikot		IN	Punjab	30.650	75.600	29
+Rancharia		BR	São Paulo	-22.229	-50.893	29
+Randudongkal		ID	Central Java	-7.098	109.324	29
+Rāpar		IN	Gujarat	23.573	70.647	28
+Ramanayyapeta		IN	Andhra Pradesh	16.945	82.239	28
+Rangia		IN	Assam	26.449	91.614	28
+Rāipur		IN	Uttarakhand	30.311	78.090	28
+Rājaldesar		IN	Rajasthan	28.028	74.474	27
+Rathenow		DE	Brandenburg	52.607	12.337	27
+Rāver		IN	Maharashtra	21.248	76.035	27
+Rapallo		IT	Liguria	44.350	9.228	27
+Raseborg		FI	Uusimaa	59.977	23.440	27
+Rājgarh		IN	Rajasthan	27.237	76.622	27
+Rambouillet		FR	Île-de-France	48.644	1.830	27
+Rayduzhnyi Masyv		UA	Kyiv City	50.486	30.586	27
+Rawson		AR	Chubut	-43.300	-65.106	26
+Rāmpur		IN	Uttar Pradesh	29.806	77.453	26
+Raisio		FI	Southwest Finland	60.486	22.169	26
+Ramsey		US	Minnesota	45.261	-93.450	26
+Randolph		US	New Jersey	40.848	-74.581	26
+Raojān		BD	Chittagong	22.535	91.919	26
+Rājgurunagar		IN	Maharashtra	18.867	73.900	25
+Rānia		IN	Haryana	29.525	74.837	25
+Raqo		ET	Somali	6.419	45.853	25
+Rampachodavaram		IN	Andhra Pradesh	17.441	81.776	25
+Rāmshīr		IR	Khuzestan	30.893	49.408	25
+Radovis		MK	Radovish	41.638	22.465	25
+Rákoskeresztúr		HU	Pest County	47.473	19.262	25
+Rahad al Bardi		SD	Southern Darfur	11.300	23.883	25
+Ratanpur		IN	Chhattisgarh	22.287	82.168	25
+Ranong		TH	Ranong province	9.966	98.635	25
+Ravānsar		IR	Kermanshah Province	34.715	46.653	25
+Rajākheri		IN	Madhya Pradesh	23.859	78.785	24
+Radevormwald		DE	North Rhine-Westphalia	51.202	7.360	24
+Rădăuți		RO	Suceava	47.850	25.917	24
+Raychikhinsk		RU	Amur Oblast	49.796	129.403	24
+Raahe		FI	North Ostrobothnia	64.683	24.483	24
+Raul Soares		BR	Minas Gerais	-20.102	-42.453	23
+Rāmtek		IN	Maharashtra	21.396	79.327	23
+Rákosszentmihály		HU	Budapest	47.525	19.155	23
+Rawtenstall		GB	England	53.701	-2.284	23
+Raghunathpur		IN	West Bengal	23.539	86.674	23
+Rainville		SR	Paramaribo District	5.834	-55.138	23
+Rāman		IN	Punjab	29.950	74.979	23
+Rājmahal		IN	Jharkhand	25.053	87.830	23
+Radcliff		US	Kentucky	37.840	-85.949	22
+Rātu		IN	Jharkhand	23.420	85.215	22
+Ras el Ma		MA	Fes-Meknes	33.974	-5.096	22
+Rahata		IN	Maharashtra	19.717	74.481	22
+Rāmavarappādu		IN	Andhra Pradesh	16.521	80.681	22
+Rawicz		PL	Greater Poland	51.609	16.859	21
+Rancho San Diego		US	California	32.747	-116.935	21
+Rajpur		IN	Madhya Pradesh	21.940	75.136	21
+Rama		NI	South Caribbean Coast	12.160	-84.220	20
+Raymore		US	Missouri	38.802	-94.453	20
+Ramona		US	California	33.042	-116.868	20
+Raipur Domana		IN	Jammu and Kashmir	32.798	74.783	20
+Rayevskiy		RU	Bashkortostan Republic	54.064	54.934	20
+Rastede		DE	Lower Saxony	53.245	8.197	20
+Raalte		NL	Overijssel	52.386	6.275	20
+Rāya		IN	Uttar Pradesh	27.556	77.790	20
+Rānikhet		IN	Uttarakhand	29.641	79.432	20
+Ranot		TH	Songkhla	7.778	100.321	20
+Raval		IN	Gujarat	21.919	69.482	20
+Rafael Jambeiro		BR	Bahia	-12.408	-39.501	20
+Rameswaram		IN	Andhra Pradesh	14.740	78.543	19
+Raja Pur Khurd		IN	Delhi	28.635	77.033	19
+Rangiora		NZ	Canterbury	-43.304	172.584	19
+Ranau		MY	Sabah	5.954	116.664	19
+Rānīpur		IN	Uttar Pradesh	25.250	79.062	19
+Rakkiyapālaiyam		IN	Tamil Nadu	11.106	76.943	19
+Rangāpāra		IN	Assam	26.838	92.669	19
+Raybag		IN	Karnataka	16.492	74.774	19
+Radeberg		DE	Saxony	51.111	13.912	19
+Rawmarsh		GB	England	53.461	-1.344	18
+Rāmpura		IN	Madhya Pradesh	24.467	75.440	18
+Rāmjībanpur		IN	West Bengal	22.828	87.609	18
+Rancho Mirage		US	California	33.740	-116.413	18
+Rano		NG	Kano State	11.557	8.581	18
+Rangiro		RW	Western Province	-2.405	29.161	18
+Ranzan		JP	Saitama	36.055	139.315	18
+Raduzhnyy		RU	Vladimir Oblast	56.004	40.339	18
+Rāmachettipālaiyam		IN	Tamil Nadu	10.958	76.920	18
+Rawa Mazowiecka		PL	Łódź Voivodeship	51.764	20.255	18
+Rahimatpur		IN	Maharashtra	17.592	74.200	18
+Raipur		IN	Rajasthan	26.043	74.024	18
+Ramada		PT	Lisbon	38.804	-9.188	18
+Radlin		PL	Silesia	50.050	18.476	17
+Ranst		BE	Flanders	51.190	4.565	17
+Radford		US	Virginia	37.132	-80.576	17
+Rakivka		UA	Poltava	49.024	33.464	17
+Rathfarnham		IE	Leinster	53.301	-6.283	17
+Radzionków		PL	Silesia	50.400	18.902	17
+Rājgarh		IN	Madhya Pradesh	22.678	74.945	17
+Ramsbottom		GB	England	53.648	-2.317	17
+Rakove		UA	Khmelnytskyi	49.396	27.060	17
+Rānpur		IN	Gujarat	22.352	71.712	17
+Råsunda		SE	Stockholm	59.366	17.996	17
+Ra-ngae		TH	Narathiwat	6.297	101.728	17
+Rāni Khera		IN	Delhi	28.706	77.026	16
+Radviliskis		LT	Siauliai	55.817	23.533	16
+Raposos		BR	Minas Gerais	-19.967	-43.804	16
+Ransiki		ID	West Papua	-1.508	134.171	16
+Rahden		DE	North Rhine-Westphalia	52.434	8.613	16
+Radzyń Podlaski		PL	Lublin	51.783	22.617	16
+Ratekau		DE	Schleswig-Holstein	53.946	10.731	16
+Rakovski		BG	Plovdiv	42.288	24.968	16
+Rakovník		CZ	Central Bohemia	50.104	13.733	16
+Rāhon		IN	Punjab	31.053	76.119	16
+Rakhiv		UA	Zakarpattia	48.055	24.203	16
+Razumnoye		RU	Belgorod Oblast	50.534	36.685	16
+Rāmachandrapuran		IN	Telangana	17.513	78.289	15
+Rāmpur		IN	Odisha	21.074	84.341	15
+Râşnov		RO	Brașov County	45.583	25.450	15
+Radomyshl		UA	Zhytomyr Oblast	50.496	29.230	15
+Rabinal		GT	Baja Verapaz	15.085	-90.493	15
+Ramsey		US	New Jersey	41.057	-74.141	15
+Ramos		PH	Central Luzon	15.665	120.641	15
+Rakvere		EE	Lääne-Virumaa	59.348	26.358	15
+Rákoscsaba		HU	Budapest	47.488	19.298	15
+Rauch		AR	Buenos Aires	-36.774	-59.088	15
+Radnevo		BG	Stara Zagora	42.300	25.933	15
+Rajopatti urf Kota Bazar		IN	Bihar	26.584	85.505	15
+Rājāsingamangalam		IN	Tamil Nadu	9.636	78.846	15
+Rayside-Balfour		CA	Ontario	46.609	-81.208	15
+Rāya		IN	Punjab	31.542	75.236	15
+Radomir		BG	Pernik	42.546	22.966	14
+Rasulnagar		PK	Punjab	32.328	73.780	14
+Rāja Sānsi		IN	Punjab	31.720	74.801	14
+Razan		IR	Hamadan Province	35.386	49.033	14
+Rājnagar		IN	Madhya Pradesh	24.889	79.912	14
+Rāzole		IN	Andhra Pradesh	16.476	81.839	14
+Rājim		IN	Chhattisgarh	20.964	81.880	14
+Rājāpur		IN	Uttar Pradesh	25.389	81.145	14
+Rabūpura		IN	Uttar Pradesh	28.252	77.603	14
+Rāmkola		IN	Uttar Pradesh	26.902	83.838	14
+Rāni		IN	Rajasthan	25.350	73.309	14
+Radhakishorenagar		IN	Tripura	23.868	91.343	14
+Raismes		FR	Hauts-de-France	50.383	3.483	14
+Radaur		IN	Haryana	30.027	77.152	14
+Rāmpur		IN	Madhya Pradesh	24.502	81.055	14
+Ratzeburg		DE	Schleswig-Holstein	53.700	10.773	14
+Rawai		TH	Phuket	7.780	98.325	14
+Raunheim		DE	Hesse	50.013	8.453	14
+Rákoshegy		HU	Budapest	47.463	19.239	14
+Ravels		BE	Flanders	51.373	4.992	14
+Rāmnagar		IN	Uttar Pradesh	27.085	81.406	13
+Rābor		IR	Kerman	29.291	56.913	13
+Raynham		US	Massachusetts	41.949	-71.073	13
+Rạch Gốc		VN	Ca Mau	8.612	105.005	13
+Rānīr Bāzār		IN	Tripura	23.835	91.366	13
+Rabka-Zdrój		PL	Lesser Poland	49.609	19.967	13
+Rantoul		US	Illinois	40.308	-88.156	13
+Rāwah		IQ	Anbar	34.482	41.919	13
+Ratannagar		IN	Rajasthan	28.213	74.955	13
+Raghudebbati		IN	West Bengal	22.526	88.196	13
+Raymond Terrace		AU	New South Wales	-32.760	151.750	13
+Ramonville-Saint-Agne		FR	Occitanie	43.546	1.475	13
+Razlog		BG	Blagoevgrad	41.886	23.467	12
+Rainham		GB	England	51.517	0.194	12
+Rāmīān		IR	Golestan	37.016	55.141	12
+Rānāpur		IN	Madhya Pradesh	22.647	74.521	12
+Ravapara		IN	Gujarat	22.796	70.826	12
+Rafína		GR	Attica	38.018	24.006	12
+Rankweil		AT	Vorarlberg	47.271	9.643	12
+Rambha		IN	Odisha	19.517	85.100	12
+Ravanusa		IT	Sicily	37.267	13.968	12
+Raffadali		IT	Sicily	37.402	13.532	12
+Rabat		MT	Ir-Rabat	35.882	14.399	12
+Rāmpur		IN	Madhya Pradesh	24.340	81.475	12
+Rājur		IN	Maharashtra	20.111	78.893	12
+Rāmānuj Ganj		IN	Chhattisgarh	23.806	83.700	12
+Raposa		BR	Maranhão	-6.517	-44.183	12
+Ranoli		IN	Gujarat	22.401	73.135	12
+Ravenna		US	Ohio	41.158	-81.242	12
+Rangdu		CN	Chongqing	30.593	108.306	12
+Rajgamar		IN	Chhattisgarh	22.382	82.833	12
+Raubling		DE	Bavaria	47.791	12.111	11
+Rastrick		GB	England	53.692	-1.788	11
+Rāmpura		IN	Uttar Pradesh	26.350	79.182	11
+Rāyagiri		IN	Tamil Nadu	9.304	77.448	11
+Raesfeld		DE	North Rhine-Westphalia	51.767	6.850	11
+Raj Pur Khurd		IN	Delhi	28.494	77.191	11
+Rákoscsaba-Újtelep		HU	Pest County	47.501	19.286	11
+Raymondville		US	Texas	26.481	-97.783	11
+Rathmines		IE	Leinster	53.320	-6.263	11
+Rahā		IN	Assam	26.233	92.517	11
+Rath		DE	North Rhine-Westphalia	50.924	7.093	11
+Rahanal		IN	Maharashtra	19.270	73.027	11
+Rāmdāsdi		BD	Chittagong	23.198	90.649	11
+Rainhill		GB	England	53.416	-2.766	11
+Raduzhnyy		RU	Kirov Oblast	58.499	49.643	11
+Rasht		TJ	Republican Subordination	39.029	70.374	11
+Rājāpur		IN	Maharashtra	16.657	73.517	11
+Raia		IN	Goa	15.305	73.971	11
+Rasos		LT	Vilnius	54.679	25.312	11
+Rakitnoye		RU	Belgorod Oblast	50.841	35.852	11
+Raḩīmābād		IR	Gilan Province	37.032	50.326	11
+Rangpo		IN	Sikkim	27.177	88.534	10
+Radyvyliv		UA	Rivne Oblast	50.130	25.252	10
+Rāyen		IR	Kerman	29.598	57.439	10
+Rajal Norte		PH	Central Luzon	15.445	120.863	10
+Râs el-Barr		EG	Dakahlia	31.510	31.829	10
+Rāmanapeta		IN	Telangana	17.289	79.094	10
+Raceland		US	Louisiana	29.727	-90.599	10
+Ramacca		IT	Sicily	37.386	14.692	10
+Rāsak		IR	Sistan and Baluchestan	26.237	61.399	10
+Rāja Ranapur		IN	Odisha	20.062	85.344	10
+Rāmamangalam		IN	Kerala	9.933	76.500	10
+Randazzo		IT	Sicily	37.877	14.950	10
+Raeren		BE	Wallonia	50.667	6.115	10
+Rafrāf		TN	Bizerte Governorate	37.190	10.184	10
+Rákoskert		HU	Budapest	47.465	19.298	10
+Raseiniai		LT	Kaunas	55.380	23.124	10
+Radekhiv		UA	Lviv	50.281	24.638	10
+Ratne		UA	Volyn	51.669	24.526	10
+Raceview		AU	Queensland	-27.635	152.775	10
+Rafael Delgado		MX	Veracruz	18.810	-97.072	10
+Rainbow City		US	Alabama	33.955	-86.042	10
+Rauco		CL	Maule Region	-34.925	-71.317	10
+Racale		IT	Apulia	39.961	18.092	10
+Raduzhnyy		RU	Komi	59.483	49.650	10
+Rās		IN	Rajasthan	26.306	74.195	10
+Ráckeve		HU	Pest County	47.161	18.945	9
+Rakhabh Dev		IN	Rajasthan	24.076	73.693	9
+Racconigi		IT	Piedmont	44.766	7.679	9
+Rangsdorf		DE	Brandenburg	52.291	13.419	9
+Radishani		MK	Grad Skopje	42.061	21.448	9
+Rādhākishorepur		IN	Tripura	23.537	91.492	9
+Ratoath		IE	Leinster	53.508	-6.463	9
+Rawlins		US	Wyoming	41.791	-107.239	9
+Rāipur Rāni		IN	Haryana	30.586	77.022	9
+Ragay		PH	Bicol Region	13.818	122.792	9
+Rafard		BR	São Paulo	-23.012	-47.527	9
+Rahnsdorf		DE	State of Berlin	52.441	13.687	9
+Ramana		AZ	Baki	40.442	49.981	9
+Rājābhita		IN	Jharkhand	23.867	86.333	9
+Radzymin		PL	Mazovia	52.416	21.184	9
+Ransart		BE	Wallonia	50.462	4.476	9
+Ranai Kota		ID	Riau Islands	3.940	108.378	9
+Rabah		NG	Sokoto	13.123	5.508	9
+Razvilka		RU	Moscow Oblast	55.592	37.741	9
+Rāmgarh		IN	Bihar	25.289	83.654	9
+Ran		IN	Gujarat	22.179	69.333	9
+Raunds		GB	England	52.344	-0.537	9
+Råholt		NO	Akershus	60.275	11.179	9
+Rayevskaya		RU	Krasnodar Krai	44.836	37.556	9
+Rava-Ruska		UA	Lviv	50.232	23.622	8
+Radotín		CZ	Prague	49.990	14.366	8
+Rancho Alegre [Fraccionamiento]		MX	Jalisco	20.474	-103.258	8
+Rain		DE	Bavaria	48.690	10.916	8
+Rāmgarh		IN	Madhya Pradesh	25.891	78.329	8
+Rajcë		AL	Elbasan County	41.090	20.576	8
+Rama		IL	Northern District	32.939	35.366	8
+Rathgar		IE	Leinster	53.315	-6.275	8
+Rakitovo		BG	Pazardzhik	41.990	24.087	8
+Rāmsīn		IN	Rajasthan	25.005	72.547	8
+Rakholi		IN	Dadra and Nagar Haveli and Daman and Diu	20.217	73.033	8
+Raghunandanpur		IN	West Bengal	24.651	87.973	8
+Rasikpur		IN	Jharkhand	24.285	87.254	8
+Răzvad		RO	Dâmbovița County	44.933	25.533	8
+Ras Kebdana		MA	Oriental	35.141	-2.425	8
+Rapid Valley		US	South Dakota	44.062	-103.146	8
+Răuceşti		RO	Neamț County	47.250	26.417	8
+Rāmnagar		IN	Jammu and Kashmir	32.807	75.311	8
+Radlett		GB	England	51.686	-0.319	8
+Rangeville		AU	Queensland	-27.583	151.980	8
+Rayon AKZ		UA	Zaporizhzhia	46.786	36.735	8
+Ramstein-Miesenbach		DE	Rheinland-Pfalz	49.445	7.555	8
+Rabaul		PG	East New Britain Province	-4.200	152.163	8
+Raritan		US	New Jersey	40.570	-74.633	8
+Rayne		US	Louisiana	30.235	-92.268	8
+Ratangarh		IN	Madhya Pradesh	24.817	75.117	8
+Ramat Yishay		IL	Northern District	32.701	35.164	8
+Ramon’		RU	Voronezh Oblast	51.914	39.337	8
+Ranch Park		CA	British Columbia	49.260	-122.809	8
+Rāmpur		IN	Odisha	20.198	83.520	8
+Ramsey		IM	Ramsey	54.323	-4.385	8
+Raufoss		NO	Innlandet	60.726	10.613	8
+Răcăciuni		RO	Bacău County	46.333	26.983	8
+Raviart		CI	Lacs District	7.404	-4.887	8
+Ramsey		GB	England	52.451	-0.109	8
+Radeburg		DE	Saxony	51.215	13.728	8
+Rasūlābād		IN	Uttar Pradesh	26.745	80.490	8
+Răducăneni		RO	Iași County	46.950	27.933	8
+Rainworth		GB	England	53.119	-1.119	8
+Rajo Khanani		PK	Sindh	24.984	68.854	8
+Rabo de Peixe		PT	Azores	37.810	-25.583	8
+Raisdorf		DE	Schleswig-Holstein	54.281	10.249	8
+Rail		IN	Punjab	30.999	76.468	8
+Rakh Gadi Garh		IN	Jammu and Kashmir	32.669	74.839	8
+Razdol’noye		RU	Primorye	43.540	131.897	8
+Rathdrum		US	Idaho	47.812	-116.897	8
+Radcliffe on Trent		GB	England	52.948	-1.039	8
+Ranchlands		CA	Alberta	51.117	-114.183	7
+Rauenberg		DE	Baden-Wurttemberg	49.269	8.703	7
+Ransbach-Baumbach		DE	Rheinland-Pfalz	50.465	7.728	7
+Rāmban		IN	Jammu and Kashmir	33.243	75.235	7
+Raheny		IE	Leinster	53.387	-6.181	7
+Randenbroek		NL	Utrecht	52.149	5.401	7
+Raszyn		PL	Mazovia	52.156	20.923	7
+Racalmuto		IT	Sicily	37.405	13.730	7
+Ravne na Koroškem		SI	Municipality of Ravne na Koroškem	46.543	14.971	7
+Rāy		IN	Jharkhand	23.684	85.055	7
+Rakszawa		PL	Subcarpathia	50.161	22.239	7
+Ramalde do Meio		PT	Porto	41.176	-8.640	7
+Răcari		RO	Dâmbovița County	44.633	25.733	7
+Rahm		DE	North Rhine-Westphalia	51.524	7.387	7
+Raudales Malpaso		MX	Chiapas	17.188	-93.606	7
+Rangapahār		IN	Assam	25.856	93.705	7
+Rāmāpuram		IN	Andhra Pradesh	15.138	78.116	7
+Raamsdonksveer		NL	North Brabant	51.697	4.874	7
+Rancheria Payau		PH	Zamboanga Peninsula	7.854	123.160	7
+Raon-l'Étape		FR	Grand Est	48.404	6.839	6
+Rādhākund		IN	Uttar Pradesh	27.524	77.491	6
+Rām Dās		IN	Punjab	31.967	74.909	6
+Rainham		GB	England	51.363	0.609	6
+Rathian		IN	Jammu and Kashmir	32.895	75.131	6
+Raghunāthpur		IN	Bihar	25.645	87.918	6
+Rakaw		BY	Minsk	53.967	27.056	6
+Ramotswa Station/Taung		BW	South-East	-24.978	25.678	6
+Ramtown		US	New Jersey	40.121	-74.144	6
+Rada Tilly		AR	Chubut	-45.925	-67.554	6
+Rāmpur		IN	Himachal Pradesh	31.449	77.631	6
+Raton		US	New Mexico	36.903	-104.439	6
+Rambervillers		FR	Grand Est	48.342	6.636	6
+Rāhud		IN	Chhattisgarh	21.813	82.506	6
+Rainford		GB	England	53.502	-2.788	6
+Radaškovičy		BY	Minsk	54.155	27.241	6
+Raymūn		JO	Jerash	32.282	35.828	6
+Ranohira		MG	Ihorombe	-22.483	45.400	6
+Ralston		US	Nebraska	41.205	-96.043	6
+Rasesa		BW	Kgatleng	-24.373	26.073	6
+Rāmāpuram		IN	Andhra Pradesh	15.287	77.867	6
+Raumanga		NZ	Northland	-35.745	174.306	6
+Rāmpura		IN	Haryana	28.190	76.602	6
+Radovljica		SI	Radovljica	46.343	14.175	6
+Raighar		IN	Chhattisgarh	19.888	82.072	6
+Rayón		MX	San Luis Potosí	21.843	-99.643	6
+Ranica		IT	Lombardy	45.723	9.713	6
+Ramblewood		US	New Jersey	39.929	-74.944	6
+Raleigh Hills		US	Oregon	45.481	-122.762	6
+Rayón		MX	Chiapas	17.201	-93.011	6
+Raby		AU	New South Wales	-34.018	150.818	6
+Rajec		SK	Žilina Region	49.089	18.640	6
+Ranchettes		US	Wyoming	41.219	-104.790	6
+Radziejów		PL	Kujawsko-Pomorskie	52.625	18.528	6
+Ravenshead		GB	England	53.087	-1.160	6
+Ramillies		BE	Wallonia	50.634	4.901	6
+Raureka		NZ	Hawke's Bay Region	-39.638	176.820	6
+Rasshevatskaya		RU	Stavropol Kray	45.575	41.035	6
+Rayon RTS		UA	Zaporizhzhia	46.795	36.740	6
+Raková		SK	Žilina Region	49.445	18.738	6
+Rāmgarh		IN	Jammu and Kashmir	32.508	74.964	6
+Ramón Castilla		PE	Loreto	-4.261	-69.957	5
+Rancho Murieta		US	California	38.502	-121.095	5
+Rákóczifalva		HU	Jász-Nagykun-Szolnok	47.083	20.233	5
+Râfov		RO	Prahova	44.867	26.133	5
+Radymno		PL	Subcarpathia	49.947	22.824	5
+Razkān		IR	Tehran	35.626	51.100	5
+Rafael Fernandes		BR	Rio Grande do Norte	-6.195	-38.226	5
+Răşinari		RO	Sibiu County	45.700	24.067	5
+Rausu		JP	Hokkaido	44.018	145.192	5
+Raumati Beach		NZ	Wellington Region	-40.917	174.983	5
+Randalstown		GB	Northern Ireland	54.750	-6.300	5
+Rabbittown		CA	Newfoundland and Labrador	47.568	-52.723	5
+Rayon Azmol		UA	Zaporizhzhia	46.768	36.769	5
+Radstock		GB	England	51.292	-2.445	5
+Rabenau		DE	Hesse	50.678	8.864	5
+Rastignano-Carteria di Sesto		IT	Emilia-Romagna	44.436	11.357	5
+Ratnu Chak		IN	Jammu and Kashmir	32.667	74.927	5
+Rajka		HU	Győr-Moson-Sopron	47.996	17.198	5
+Rāīwāla Bara		IN	Uttarakhand	30.019	78.229	5
+Rakamaz		HU	Szabolcs-Szatmár-Bereg	48.124	21.464	5
+Rāmnagar		IN	West Bengal	22.778	88.246	5
+Rawdon		CA	Quebec	46.050	-73.716	5
+Rangendingen		DE	Baden-Wurttemberg	48.382	8.889	5
+Raasiku		EE	Harjumaa	59.366	25.183	5
+Rabča		SK	Žilina Region	49.486	19.476	5
+Rättvik		SE	Dalarna	60.886	15.118	5
+Rättvik	Raettvik	SE	Dalarna	60.886	15.118	5
+Rapla		EE	Raplamaa	59.008	24.794	5
+Raẕīābād-e Bālā		IR	Tehran	35.684	51.072	5
+Rawān		IN	Chhattisgarh	21.684	82.087	5
+Radovanu		RO	Călărași County	44.200	26.517	5
+Raḩmatābād		IR	Kerman	28.645	59.060	5
+Rangāpuram		IN	Tamil Nadu	13.145	79.398	5
+Ranstadt		DE	Hesse	50.357	8.984	5
+Ramiriquí		CO	Boyacá	5.400	-73.335	5
+Rainsville		US	Alabama	34.494	-85.848	5
+Răchitoasa		RO	Bacău County	46.433	27.367	5
+Rāmgarh		IN	Jammu and Kashmir	33.404	74.224	5
+Ranson		US	West Virginia	39.295	-77.861	5
+Rāmgarh		IN	Haryana	30.649	76.889	5
+Rankoshimachi		JP	Hokkaido	42.809	140.539	5
+Ramon Magsaysay		PH	Zamboanga Peninsula	8.002	123.509	5
+Rafael J. García		MX	Puebla	19.254	-97.183	5
+Raeford		US	North Carolina	34.981	-79.224	5
+Rāmagiri Udayagiri		IN	Odisha	19.160	84.143	5
+Radishchevo		RU	Ulyanovsk	52.852	47.864	5
+Rayton		ZA	Gauteng	-25.739	28.533	5
+Rauschenberg		DE	Hesse	50.883	8.919	5
+Rassvet		RU	Rostov	46.833	40.750	5
+Rastila		FI	Uusimaa	60.210	25.118	5
+Rabenau		DE	Saxony	50.965	13.643	5
+Rabastens		FR	Occitanie	43.825	1.724	5
+Radyr		GB	Wales	51.519	-3.258	5
+Raciąż		PL	Mazovia	52.782	20.118	5
+Raymond		US	Maine	43.901	-70.470	5
+Rapu-Rapu		PH	Bicol Region	13.186	124.125	5
+Rānīpur		IN	Madhya Pradesh	22.576	77.977	5
+Rattelsdorf		DE	Bavaria	50.015	10.889	5
+Rancho Veloz		CU	Villa Clara Province	22.881	-80.391	5
+Ramgarh		IN	Odisha	20.563	85.991	5
+Radziechowy		PL	Silesia	49.647	19.131	5
+Rāmalingapuram		IN	Tamil Nadu	9.403	77.577	5
+Rancho Calaveras		US	California	38.127	-120.858	4
+Ramkān		IR	Hormozgan	26.865	56.037	4
+Ratby		GB	England	52.650	-1.241	4
+Raimbeaucourt		FR	Hauts-de-France	50.435	3.093	4
+Ramsel		BE	Flanders	51.032	4.832	4
+Rădăşeni		RO	Suceava	47.467	26.250	4
+Rasmussen		AU	Queensland	-19.352	146.723	4
+Rannebergen		SE	Västra Götaland	57.802	12.071	4
+Racines		IT	Trentino-Alto Adige	46.867	11.300	4
+Răchiţi		RO	Botoșani County	47.767	26.683	4
+Rautjärvi		FI	South Karelia	61.435	29.372	4
+Rautjärvi	Rautjaervi	FI	South Karelia	61.435	29.372	4
+Raudondvaris		LT	Kaunas	54.944	23.771	4
+Ravarino		IT	Emilia-Romagna	44.725	11.096	4
+Ramilândia		BR	Paraná	-25.120	-54.025	4
+Ragan Norte		PH	Cagayan Valley	17.323	121.774	4
+Randleman		US	North Carolina	35.818	-79.803	4
+Rácalmás		HU	Fejér	47.023	18.941	4
+Rajakylä		FI	Uusimaa	60.250	25.096	4
+Rajakylä	Rajakylae	FI	Uusimaa	60.250	25.096	4
+Raba Wyżna		PL	Lesser Poland	49.567	19.880	4
+Rajhrad		CZ	South Moravian	49.090	16.604	4
+Rameshki		RU	Tver Oblast	57.344	36.044	4
+Raynham Center		US	Massachusetts	41.924	-71.052	4
+Rafael Lucio		MX	Veracruz	19.593	-96.990	4
+Raschau		DE	Saxony	50.531	12.833	4
+Radišići		BA	Federation of B&H	43.223	17.541	4
+Rankovce		MK	Rankovce	42.170	22.116	4
+Racines - Ratschings		IT	Trentino-Alto Adige	46.882	11.378	4
+Raghunāthpuram		IN	Telangana	17.677	78.962	4
+Radomireşti		RO	Olt	44.117	24.683	4
+Rapolla		IT	Basilicate	40.975	15.672	4
+Radens’k		UA	Kherson	46.549	32.928	4
+Ratíškovice		CZ	South Moravian	48.920	17.166	4
+Ras El Aïn		MA	Casablanca-Settat	32.983	-7.397	4
+Ralivka		UA	Lviv	49.500	23.230	4
+Raipur Rasulpur		IN	Punjab	31.402	75.594	4
+Rahola		FI	Pirkanmaa	61.498	23.639	4
+Rasova		RO	Constanța County	44.246	27.935	4
+Rajakylä		FI	North Ostrobothnia	65.066	25.421	4
+Rajakylä	Rajakylae	FI	North Ostrobothnia	65.066	25.421	4
+Radushne		UA	Dnipropetrovsk	47.815	33.510	4
+Rang-du-Fliers		FR	Hauts-de-France	50.417	1.644	4
+Ravenswood		US	West Virginia	38.948	-81.761	4
+Raglan		NZ	Waikato Region	-37.800	174.883	4
+Raldon		IT	Veneto	45.349	11.038	4
+Ramīn		IR	Sistan and Baluchestan	25.273	60.757	4
+Ranilug		XK	Gjilan	42.492	21.599	4
+Rāzhān		IR	West Azerbaijan	37.383	44.867	4
+Rakkestad		NO	Østfold	59.425	11.345	4
+Ramírez		MX	Tamaulipas	25.951	-97.786	4
+Rájec-Jestřebí		CZ	South Moravian	49.411	16.639	4
+Raguhn		DE	Saxony-Anhalt	51.712	12.275	4
+Rawsonville		ZA	Western Cape	-33.686	19.314	4
+Raymond		CA	Alberta	49.464	-112.660	4
+Radgoszcz		PL	Lesser Poland	50.206	21.113	4
+Raja		SS	Western Bahr al Ghazal	8.467	25.678	4
+Rancul		AR	La Pampa	-35.068	-64.684	4
+Râciu		RO	Mureș County	46.683	24.400	4
+Răpănaşu		RO	Bistrița-Năsăud County	47.383	24.183	4
+Ramokgonami		BW	Central	-22.864	27.424	4
+Rákosliget		HU	Budapest	47.490	19.257	4
+Rayville		US	Louisiana	32.477	-91.755	4
+Rafal		ES	Valencia	38.105	-0.849	4
+Radibor		DE	Saxony	51.245	14.398	4
+Ravenswood		AU	Tasmania	-41.416	147.183	4
+Ravno Selo		RS	Vojvodina	45.450	19.621	4
+Ranua		FI	Lapland	65.917	26.533	4
+Ranlo		US	North Carolina	35.286	-81.130	4
+Ransang		PH	Mimaropa	8.960	117.583	4
+Ragonvalia		CO	Norte de Santander Department	7.577	-72.476	4
+Rancho Alegre		BR	Paraná	-23.070	-50.913	4
+Râu de Mori		RO	Hunedoara County	45.483	22.850	4
+Racova		RO	Bacău County	46.700	26.750	3
+Răcoasa		RO	Vrancea	46.000	26.883	3
+Rafalivka		UA	Rivne Oblast	51.312	25.993	3
+Randersacker		DE	Bavaria	49.760	9.983	3
+Rassvet		RU	Krasnoyarsk Krai	56.999	91.472	3
+Raditsa-Krylovka		RU	Bryansk Oblast	53.316	34.358	3
+Rajcza		PL	Silesia	49.509	19.113	3
+Rautheim		DE	Lower Saxony	52.240	10.587	3
+Rathcoole		IE	Leinster	53.281	-6.469	3
+Rancho Nuevo de la Cruz		MX	Guanajuato	20.651	-101.518	3
+Ratkovo		RS	Vojvodina	45.456	19.337	3
+Radoszyce		PL	Świętokrzyskie	51.074	20.258	3
+Rakúsy		SK	Prešov Region	49.188	20.382	3
+Răteşti		RO	Arges	44.733	25.133	3
+Raḩīmābād		IR	Kerman	30.593	56.802	3
+Raaswater		ZA	Northern Cape	-28.593	21.191	3
+Ramsay Heights		CA	Alberta	53.482	-113.581	3
+Rast		RO	Dolj	43.883	23.283	3
+Rakoniewice		PL	Greater Poland	52.139	16.273	3
+Rapotín		CZ	Olomouc Region	50.011	17.031	3
+Radisson		CA	Manitoba	49.903	-97.014	3
+Rapid Creek		AU	Northern Territory	-12.380	130.859	3
+Ragalna		IT	Sicily	37.635	14.947	3
+Råtorp		SE	Värmland	59.402	13.491	3
+Rancho Queimado		BR	Santa Catarina	-27.672	-49.022	3
+Ravena		US	New York	42.468	-73.816	3
+Racoviţa		RO	Timiș County	45.698	21.636	3
+Rantasalmi		FI	South Savo	62.067	28.300	3
+Rafz		CH	Zurich	47.604	8.543	3
+Raddusa		IT	Sicily	37.475	14.535	3
+Raihorodok		UA	Donetsk	48.902	37.725	3
+Randogne		CH	Valais	46.310	7.501	3
+Ratnāpuram		IN	Telangana	18.628	79.552	3
+Rakoshyno		UA	Zakarpattia	48.466	22.597	3
+Rāmsheh		IR	Isfahan	31.824	52.498	3
+Rannersdorf		AT	Lower Austria	48.128	16.464	3
+Rackwitz		DE	Saxony	51.433	12.383	3
+Razīnī		IR	Hamadan Province	34.268	48.126	3
+Rancho Santa Fe		US	California	33.020	-117.203	3
+Ráckeresztúr		HU	Fejér	47.274	18.833	3
+Rammūn		PS	West Bank	31.933	35.298	3
+Ravina		IT	Trentino-Alto Adige	46.039	11.112	3
+Răsuceni		RO	Giurgiu County	44.092	25.664	3
+Rājgarh		IN	Himachal Pradesh	30.851	77.301	3
+Ramarama		NZ	Auckland	-37.150	174.950	3
+Raymundo Enríquez		MX	Chiapas	14.867	-92.314	3
+Ramos West		PH	Cagayan Valley	16.698	121.614	3
+Ranérou		SN	Matam	15.300	-13.967	3
+Rajecké Teplice		SK	Žilina Region	49.127	18.687	3
+Ramchāh		IR	Hormozgan	26.910	56.136	3
+Ramnagar		BD	Dhaka Division	23.777	90.176	3
+Radomyśl Wielki		PL	Subcarpathia	50.197	21.277	3
+Rapolano Terme		IT	Tuscany	43.295	11.603	3
+Răuseni		RO	Botoșani County	47.567	27.200	3
+Rankin Inlet		CA	Nunavut	62.809	-92.085	3
+Race Course		JM	Clarendon	17.836	-77.285	3
+Raam		NL	North Brabant	51.660	5.636	3
+Rathnew		IE	Leinster	52.991	-6.085	3
+Rakiv Lis		UA	Volyn	51.622	24.924	3
+Rautalampi		FI	North Savo	62.633	26.833	3
+Rābā		PS	West Bank	32.387	35.383	3
+Rabuor		KE	Kisumu County	-0.150	34.826	3
+Rafael Godeiro		BR	Rio Grande do Norte	-6.076	-37.717	3
+Ralja		RS	Central Serbia	44.572	20.562	3
+Radcha		UA	Ivano-Frankivsk	48.851	24.656	3
+Rabocheostrovsk		RU	Karelia	64.985	34.776	3
+Rastenberg		DE	Thuringia	51.175	11.420	3
+Râmnicelu		RO	Buzău County	45.364	27.111	3
+Râches		FR	Hauts-de-France	50.417	3.136	3
+Ramsau am Dachstein		AT	Styria	47.422	13.655	3
+Racoș		RO	Brașov County	46.025	25.411	3
+Raymond		US	New Hampshire	43.036	-71.183	3
+Racoviţa		RO	Sibiu County	45.683	24.350	3
+Raaba		AT	Styria	47.033	15.500	3
+Raymond		US	Washington	46.686	-123.733	3
+Radolista		MK	Struga	41.164	20.623	3
+Radlje ob Dravi		SI	Municipality of Radlje ob Dravi	46.615	15.225	3
+Rancho Nuevo		MX	San Luis Potosí	22.222	-100.923	3
+Radziszów		PL	Lesser Poland	49.935	19.815	3
+Rantīs		PS	West Bank	32.028	35.019	3
+Radłów		PL	Lesser Poland	50.084	20.850	3
+Railway Estate		AU	Queensland	-19.276	146.820	3
+Raspenava		CZ	Liberec Region	50.904	15.115	3
+Razdolinsk		RU	Krasnoyarsk Krai	58.418	94.616	3
+Rancho Verde		MX	Baja California	31.916	-116.588	3
+Rakhmanovo		RU	Moscow Oblast	55.744	38.611	3
+Raiano		IT	Abruzzo	42.102	13.814	3
+Raukhivka		UA	Odesa	47.167	30.818	3
+Rasun Anterselva - Rasen-Antholz		IT	Trentino-Alto Adige	46.779	12.047	3
+Rače		SI	Municipality of Rače–Fram	46.452	15.681	3
+Rasht Kolā		IR	Māzandarān	36.477	52.409	3
+Rantaperkiö		FI	Pirkanmaa	61.470	23.756	3
+Rantaperkiö	Rantaperkioe	FI	Pirkanmaa	61.470	23.756	3
+Raduzhnyy		RU	Moscow Oblast	55.137	38.728	3
+Rain		DE	Bavaria	48.905	12.469	3
+Rantigny		FR	Hauts-de-France	49.328	2.442	3
+Rancho Alegre d'Oeste		BR	Paraná	-24.307	-52.954	3
+Ravenel		US	South Carolina	32.763	-80.250	3
+Rāutkona		BD	Dhaka Division	24.108	90.549	3
+Rāsūn		JO	Ajloun	32.400	35.760	3
+Radstadt		AT	Salzburg	47.383	13.450	3
+Raoul		US	Georgia	34.450	-83.594	3
+Ravda		BG	Burgas	42.642	27.677	3
+Radfeld		AT	Tyrol	47.448	11.914	3
+Rāmjerd		IR	Fars	30.075	52.593	3
+Ranchos de Taos		US	New Mexico	36.359	-105.609	3
+Răstoaca		RO	Vrancea	45.661	27.287	2
+Radin Mas		SG		1.274	103.824	2
+Rábapatona		HU	Győr-Moson-Sopron	47.632	17.480	2
+Rancho Viejo		US	Texas	26.040	-97.556	2
+Razac-sur-l'Isle		FR	New Aquitaine	45.164	0.600	2
+Rascón		MX	San Luis Potosí	21.971	-99.257	2
+Ravensworth		US	Virginia	38.804	-77.221	2
+Ranger		US	Texas	32.470	-98.679	2
+Rantau		MY	Negeri Sembilan	2.590	101.963	2
+Radwanice		PL	Lower Silesia	51.054	17.109	2
+Radna		RO	Arad County	46.094	21.687	2
+Raillencourt-Sainte-Olle		FR	Hauts-de-France	50.183	3.167	2
+Rankin Park		AU	New South Wales	-32.925	151.680	2
+Radków		PL	Lower Silesia	50.504	16.401	2
+Rafelguaraf		ES	Valencia	39.051	-0.455	2
+Raceland		US	Kentucky	38.540	-82.728	2
+Rangely		US	Colorado	40.087	-108.805	2
+Ratholo		BW	Central	-22.725	27.572	2
+Rathangan		IE	Leinster	53.221	-6.995	2
+Ramučiai		LT	Kaunas	54.948	24.030	2
+Rantau Panjang		MY	Kelantan	6.022	101.977	2
+Ranshofen		AT	Upper Austria	48.233	13.016	2
+Ramatuelle		FR	Provence-Alpes-Côte d'Azur	43.216	6.612	2
+Rafael Gonzalez		PR	Hatillo	18.427	-66.787	2
+Rāniwāra		IN	Rajasthan	24.749	72.205	2
+Raczki		PL	Podlasie	53.987	22.785	2
+Rādekān		IR	Qazvin Province	35.989	49.579	2
+Ramales de la Victoria		ES	Cantabria	43.257	-3.465	2
+Râmnicelu		RO	Brăila County	45.283	27.533	2
+Raven		US	Virginia	37.087	-81.855	2
+Răbăgani		RO	Bihor County	46.750	22.233	2
+Rakvice		CZ	South Moravian	48.858	16.813	2
+Ramnet		IR	Māzandarān	36.568	52.735	2
+Radumlya		RU	Moscow Oblast	56.069	37.150	2
+Rauscedo-Domanins		IT	Friuli Venezia Giulia	46.041	12.825	2
+Rakitje		HR	Zagreb County	45.794	15.822	2
+Răscăeți		RO	Dâmbovița County	44.592	25.270	2
+Ravesht-e Bozorg		IR	East Azerbaijan	37.373	46.111	2
+Rābūd		PS	West Bank	31.439	35.016	2
+Raymond		US	Mississippi	32.259	-90.423	2
+Ralsko		CZ	Liberec Region	50.613	14.789	2
+Ragandang		PH	Soccsksargen	6.664	124.121	2
+Radenci		SI	Municipality of Radenci	46.642	16.038	2
+Raniżów		PL	Subcarpathia	50.259	21.971	2
+Răstoliţa		RO	Mureș County	46.973	24.993	2
+Ramón Santana		DO	San Pedro de Macorís	18.542	-69.180	2
+Raisting		DE	Bavaria	47.917	11.100	2
+Radeče		SI	Municipality of Radeče	46.066	15.182	2
+Ramsay		CA	Alberta	51.036	-114.043	2
+Răzvani		RO	Călărași County	44.421	26.881	2
+Rakek		SI	Municipality of Cerknica	45.813	14.311	2
+Rabotki		RU	Nizhny Novgorod Oblast	56.041	44.603	2
+Racquinghem		FR	Hauts-de-France	50.692	2.357	2
+Rās ‘Aţīyah		PS	West Bank	32.158	34.991	2
+Ráquira		CO	Boyacá	5.538	-73.632	2
+Ranao		PH	Ilocos	16.208	119.816	2
+Ravenswood		AU	Western Australia	-32.582	115.832	2
+Răcăşdia		RO	Caraș-Severin County	44.993	21.618	2
+Radwanice		PL	Lower Silesia	51.571	15.948	2
+Raddestorf		DE	Lower Saxony	52.455	8.962	2
+Rankin		US	Pennsylvania	40.413	-79.879	2
+Rafael Yáñez Sosa (El Mezquite)		MX	Zacatecas	23.328	-102.610	2
+Raszków		PL	Greater Poland	51.718	17.726	2
+Rahotu		NZ	Taranaki Region	-39.333	173.800	2
+Räpina		EE	Põlvamaa	58.098	27.464	2
+Räpina	Raepina	EE	Põlvamaa	58.098	27.464	2
+Rathfriland		GB	Northern Ireland	54.250	-6.167	2
+Raškovice		CZ	Moravian-Silesian Region	49.620	18.473	2
+Rāfāt		PS	West Bank	31.871	35.192	2
+Randa		DJ	Tadjourah	11.847	42.661	2
+Randvaal		ZA	Gauteng	-26.434	28.093	2
+Rantsila		FI	North Ostrobothnia	64.506	25.664	2
+Rapoltu Mare		RO	Hunedoara County	45.867	23.067	2
+Rāmīn		PS	West Bank	32.285	35.150	2
+Ravulaparru		IN	Andhra Pradesh	16.793	81.427	2
+Rashivka		UA	Poltava	50.226	33.889	2
+Radchenko		RU	Tver Oblast	56.680	36.372	2
+Rajince		RS	Central Serbia	42.379	21.696	2
+Rayne		GB	England	51.867	0.583	2
+Rákócziújfalu		HU	Jász-Nagykun-Szolnok	47.067	20.267	2
+Ramonchamp		FR	Grand Est	47.894	6.742	2
+Ranis		DE	Thuringia	50.661	11.569	2
+Ramos		PR	Luquillo	18.340	-65.713	2
+Rancho Viejo		MX	Guanajuato	21.021	-100.771	2
+Rāẕay Balochi		AF	Nimroz	31.464	62.700	2
+Rāmjīn		IR	Alborz Province	35.835	50.766	2
+Radocza		PL	Lesser Poland	49.918	19.475	2
+Ralingen		DE	Rheinland-Pfalz	49.817	6.500	2
+Rainier		US	Washington	46.888	-122.688	2
+Ranville		FR	Normandy	49.231	-0.256	2
+Radley		GB	England	51.687	-1.240	2
+Radisnyy Sad		UA	Mykolaiv	46.901	31.988	2
+Randolph		US	Vermont	43.925	-72.666	2
+Ramabanta		LS	Maseru District	-29.667	27.787	2
+Råneå		SE	Norrbotten	65.855	22.291	2
+Raffingora		ZW	Mashonaland West	-17.033	30.433	2
+Rāfāt		PS	West Bank	32.078	35.044	2
+Raron		CH	Valais	46.312	7.800	2
+Raubach		DE	Rheinland-Pfalz	50.575	7.625	2
+Radzyń Chełmiński		PL	Kujawsko-Pomorskie	53.385	18.937	2
+Räntämäki		FI	Southwest Finland	60.474	22.300	2
+Räntämäki	Raentaemaeki	FI	Southwest Finland	60.474	22.300	2
+Raamsdonk		NL	North Brabant	51.688	4.908	2
+Rainier		US	Oregon	46.089	-122.936	2
+Randvere		EE	Harjumaa	59.504	24.905	2
+Rakhine Chaung North		MM	Yangon	16.660	96.180	2
+Rafaila		RO	Vaslui County	46.801	27.362	2
+Randgate		ZA	KwaZulu-Natal	-28.399	32.218	2
+Rasūlābād-e Soflá		IR	Hamadan Province	34.879	48.219	2
+Rauen		DE	Brandenburg	52.332	14.028	2
+Radbruch		DE	Lower Saxony	53.311	10.286	2
+Ralls		US	Texas	33.674	-101.388	2
+Radovitskiy		RU	Moscow Oblast	55.128	39.796	2
+Rassina		IT	Tuscany	43.647	11.836	2
+Radojevo		RS	Vojvodina	45.746	20.789	2
+Ramón Corona		MX	Durango	24.186	-103.630	2
+Rafael Capo		PR	Hatillo	18.407	-66.782	2
+Ramsen		DE	Rheinland-Pfalz	49.537	8.013	2
+Rääkkylä		FI	North Karelia	62.317	29.617	2
+Rääkkylä	Raeaekkylae	FI	North Karelia	62.317	29.617	2
+Radnice		CZ	Plzeň Region	49.857	13.606	2
+Rattenberg		DE	Bavaria	49.086	12.749	2
+Râncăciov		RO	Dâmbovița County	44.889	25.358	2
+Rathmines		AU	New South Wales	-33.038	151.584	2
+Rangiriri		NZ	Waikato Region	-37.431	175.130	2
+Rasdorf		DE	Hesse	50.717	9.900	2
+Rainbow		US	California	33.410	-117.148	2
+Râmniceni		RO	Vrancea	45.513	27.448	2
+Racoviţa		RO	Vâlcea County	45.417	24.317	2
+Rawālsar		IN	Himachal Pradesh	31.631	76.835	2
+Rangeway		AU	Western Australia	-28.787	114.631	2
+Radyvonivka		UA	Zaporizhzhia	46.659	35.249	2
+Ramsau		DE	Bavaria	48.173	12.230	2
+Rairiz de Veiga		ES	Galicia	42.084	-7.835	2
+Ramsau		DE	Bavaria	47.617	12.900	2
+Rai		FR	Normandy	48.751	0.582	2
+Rammelsbach		DE	Rheinland-Pfalz	49.542	7.444	2
+Randolph		US	Maine	44.230	-69.767	2
+Raksila		FI	North Ostrobothnia	65.009	25.493	2
+Randolph		US	Wisconsin	43.539	-89.007	2
+Rathcormac		IE	Munster	52.077	-8.282	2
+Rāmkrishnapur		BD	Khulna Division	23.222	89.257	2
+Ranouinké		CI	Bas-Sassandra District	4.601	-7.547	2
+Ramsau bei Berchtesgaden		DE	Bavaria	47.607	12.901	2
+Rączna		PL	Lesser Poland	50.010	19.768	2
+Ramsau im Zillertal		AT	Tyrol	47.204	11.875	2
+Rajgród		PL	Podlasie	53.731	22.705	2
+Ratho		GB	Scotland	55.922	-3.380	2
+Râșești		RO	Vaslui County	46.772	28.143	2
+Rakhine Chaung South		MM	Yangon	16.657	96.179	2
+Ranón		ES	Asturias	43.554	-6.065	2
+Ramna		RO	Caraș-Severin County	45.438	21.688	2
+Raworth		AU	New South Wales	-32.733	151.617	2
+Ratiboř		CZ	Zlín	49.368	17.915	2
+Rancho Chico		MX	Puebla	18.747	-97.665	2
+Radošovce		SK	Trnava Region	48.772	17.281	2
+Rance		BE	Wallonia	50.142	4.279	2
+Rancho Bellavista [Fraccionamiento]		MX	Querétaro	20.607	-100.450	2
+Rancho Alegre		US	Texas	27.742	-98.095	2
+Ramseur		US	North Carolina	35.733	-79.653	2
+Radenthein		AT	Carinthia	46.801	13.712	2
+Radium Springs		US	New Mexico	32.501	-106.928	2
+Radizel		SI	Municipality of Hoče–Slivnica	46.474	15.656	2
+Rabbit Town		CA	New Brunswick	45.955	-66.651	2
+Ravnje		RS	Vojvodina	44.943	19.423	2
+Răchiteni		RO	Iași County	47.053	26.917	2
+Ratzersdorf an der Traisen		AT	Lower Austria	48.226	15.666	2
+Ramanathbati		IN	West Bengal	22.652	88.105	2
+Ragland		US	Alabama	33.745	-86.156	2
+Rakaia		NZ	Canterbury	-43.750	172.017	2
+Radomlje		SI	Municipality of Domžale	46.174	14.612	2
+Ramblewood		US	Maryland	39.363	-76.587	2
+Ravni Topolovac		RS	Vojvodina	45.461	20.569	2
+Ranchito		BZ	Corozal District	18.378	-88.410	2
+Rampur		IN	West Bengal	22.639	88.124	2
+Ramsgate Beach		AU	New South Wales	-33.985	151.146	2
+Rās Karkar		PS	West Bank	31.942	35.108	2
+Rapids		US	New York	43.098	-78.641	2
+Rábade		ES	Galicia	43.117	-7.617	2
+Rand		US	West Virginia	38.283	-81.562	2
+Rackheath		GB	England	52.663	1.380	2
+Rashtābād		IR	Gilan Province	37.255	49.844	2
+Ravenstone		GB	England	52.721	-1.406	2
+Rath-Anhoven		DE	North Rhine-Westphalia	51.111	6.334	2
+Rastow		DE	Mecklenburg-Vorpommern	53.457	11.431	2
+Raciążek		PL	Kujawsko-Pomorskie	52.856	18.813	2
+Racławice Śląskie		PL	Opole Voivodeship	50.312	17.775	2
+Racovița		RO	Arges	44.971	24.976	2
+Random Lake		US	Wisconsin	43.552	-87.962	2
+Rascafría		ES	Madrid	40.904	-3.879	2
+Rădeni		RO	Neamț County	47.143	26.537	2
+Rathdrum		IE	Leinster	52.932	-6.229	2
+Rāstāb		IR	Chaharmahal and Bakhtiari	32.214	50.631	2
+Raciu		RO	Dâmbovița County	44.818	25.441	2
+Raẕī		IR	Ardabil Province	38.629	48.095	2
+Rajhradice		CZ	South Moravian	49.092	16.629	2
+Raikhenfeld		UA	Zaporizhzhia	47.165	35.315	2
+Radisne		UA	Odesa	47.000	30.339	2
+Ramsbury		GB	England	51.444	-1.603	2
+Rāhdār		IR	Bushehr	29.336	51.264	2
+Rantrum		DE	Schleswig-Holstein	54.441	9.129	2
+Rakičan		SI	Urban Municipality of Murska Sobota	46.652	16.204	2
+Radostowice		PL	Silesia	50.003	18.881	2
+Rainbow Beach		AU	Queensland	-25.904	153.092	2
+Rake		GB	England	51.043	-0.858	2
+Ramløse		DK	Capital Region	56.014	12.116	2
+Rathkeale		IE	Munster	52.524	-8.938	2
+Rawcliffe		GB	England	53.698	-0.963	2
+Radenka		RS	Central Serbia	44.583	21.765	2
+Racławice		PL	Lesser Poland	50.193	19.677	2
+Ravesht-e Kūchak		IR	East Azerbaijan	37.381	46.070	2
+Ravello		IT	Campania	40.649	14.612	2
+Radoľa		SK	Žilina Region	49.294	18.792	2
+Rammenau		DE	Saxony	51.150	14.133	2
+Rävlanda		SE	Västra Götaland	57.653	12.498	2
+Rävlanda	Raevlanda	SE	Västra Götaland	57.653	12.498	2
+Răscruci		RO	Cluj County	46.906	23.769	2
+Rancho Viejo		MX	Michoacán	19.249	-100.418	2
+Rafael Hernandez		PR	Aguadilla	18.471	-67.079	2
+Rassvet		RU	Krasnodar Krai	44.894	37.457	2
+Războieni-Cetate		RO	Alba County	46.413	23.872	2
+Rāmpur Chaudhri		IN	Uttar Pradesh	26.387	81.666	2
+Ramsdonk		BE	Flanders	51.015	4.335	2
+Raab		AT	Upper Austria	48.352	13.647	1
+Rae		EE	Harjumaa	59.387	24.850	1
+Ramiola		IT	Emilia-Romagna	44.701	10.091	1
+Rancho Tehama Reserve		US	California	40.016	-122.401	1
+Rancho Grande		HN	Comayagua Department	14.689	-87.495	1
+Raffa		IT	Lombardy	45.570	10.530	1
+Rainelle		US	West Virginia	37.969	-80.767	1
+Rablà		IT	Trentino-Alto Adige	46.670	11.065	1
+Randan		FR	Auvergne-Rhône-Alpes	46.018	3.355	1
+Ravna Gora		HR	Primorje-Gorski Kotar	45.373	14.935	1
+Rasa		MY	Selangor	3.495	101.629	1
+Răchitova		RO	Hunedoara County	45.600	22.750	1
+Ravenstein		NL	North Brabant	51.797	5.650	1
+Racoviţeni		RO	Buzău County	45.367	26.900	1
+Rancho Nuevo		MX	Zacatecas	22.408	-102.349	1
+Rădești		RO	Galați County	46.073	27.789	1
+Rabbi Fonti		IT	Trentino-Alto Adige	46.399	10.850	1
+Ravenshoe		AU	Queensland	-17.609	145.484	1
+Raunistula		FI	Southwest Finland	60.464	22.277	1
+Rajsko		PL	Lesser Poland	50.012	19.193	1
+Ramygala		LT	Panevėžys	55.514	24.300	1
+Rahelāpur		BD	Khulna Division	23.226	89.220	1
+Raleigh		US	Mississippi	32.033	-89.522	1
+Ransomville		US	New York	43.239	-78.910	1
+Rattiszell		DE	Bavaria	49.026	12.659	1
+Rancho Nuevo de Morelos (De Guadalupe)		MX	Zacatecas	22.341	-101.785	1
+Rautavaara		FI	North Savo	63.483	28.300	1
+Rabil		CV	Boa Vista	16.130	-22.887	1
+Radziłów		PL	Podlasie	53.410	22.410	1
+Racoviţa		RO	Brăila County	45.300	27.450	1
+Rafelcofer		ES	Valencia	38.932	-0.168	1
+Rancho Nuevo		MX	Puebla	18.581	-97.225	1
+Rabastens-de-Bigorre		FR	Occitanie	43.388	0.151	1
+Ranquitte		HT	Nord	19.413	-72.081	1
+Ramuscello		IT	Friuli Venezia Giulia	45.881	12.885	1
+Rayón		MX	Sonora	29.712	-110.567	1
+Rădeşti		RO	Alba County	46.267	23.717	1
+Ravenna		US	Nebraska	41.026	-98.913	1
+Račice-Pístovice		CZ	South Moravian	49.276	16.881	1
+Radu Vodă		RO	Călărași County	44.386	26.925	1
+Ráječko		CZ	South Moravian	49.394	16.645	1
+Ranskill		GB	England	53.383	-1.014	1
+Razvanje		SI	Urban Municipality of Maribor	46.514	15.636	1
+Rapid City		US	Michigan	44.834	-85.283	1
+Rași		RO	Ialomița County	44.535	26.925	1
+Ramerberg		DE	Bavaria	48.018	12.145	1
+Radis		DE	Saxony-Anhalt	51.752	12.515	1
+Ramanavichy		BY	Mogilev	53.865	30.560	1
+Radium Hot Springs		CA	British Columbia	50.617	-116.069	1
+Ramnäs		SE	Västmanland	59.767	16.200	1
+Ramnäs	Ramnaes	SE	Västmanland	59.767	16.200	1
+Rancho Nuevo		MX	Tabasco	18.073	-93.071	1
+Radomyšl		CZ	South Bohemian Region	49.316	13.930	1
+Rativtsi		UA	Zakarpattia	48.517	22.267	1
+Rădești		RO	Arges	45.072	25.002	1
+Ramsen		CH	Schaffhausen	47.708	8.809	1
+Ragueneau		CA	Quebec	49.071	-68.534	1
+Ratina		FI	Pirkanmaa	61.493	23.765	1
+Radegast		DE	Saxony-Anhalt	51.657	12.095	1
+Rammingen		DE	Baden-Wurttemberg	48.518	10.172	1
+Ranchito de Castro		MX	Sinaloa	25.587	-108.418	1
+Randolph		US	New York	42.162	-78.975	1
+Ranchería de Pocitos		MX	Tlaxcala	19.394	-97.759	1
+Rafael Perazza		UY	San José Department	-34.523	-56.797	1
+Ráztočno		SK	Trenčín Region	48.769	18.759	1
+Rāynanda		BD	Dhaka Division	24.105	90.579	1
+Ratho Station		GB	Scotland	55.937	-3.389	1
+Rasa		RO	Călărași County	44.214	27.147	1
+Ramelton		IE	Ulster	55.037	-7.649	1
+Râu Alb de Jos		RO	Dâmbovița County	45.137	25.347	1
+Radiměř		CZ	Pardubice Region	49.699	16.441	1
+Rapino		IT	Abruzzo	42.209	14.185	1
+Rabac		HR	Istria	45.079	14.158	1
+Racovița		RO	Dâmbovița County	44.839	25.621	1
+Rawls Springs		US	Mississippi	31.381	-89.371	1
+Ranelagh		AU	Tasmania	-43.010	147.038	1
+Ramat HaKovesh		IL	Central District	32.217	34.938	1
+Ranchpar		AM	Ararat	40.028	44.370	1
+Racławice		PL	Subcarpathia	50.514	22.166	1
+Rawene		NZ	Northland	-35.402	173.503	1
+Rancho Alegre		MX	México	19.625	-99.684	1
+Rancho de las Lomas		MX	Guerrero	17.740	-99.246	1
+Razliv		RU	St. Petersburg	60.079	29.972	1
+Răchita		RO	Timiș County	45.838	22.106	1
+Rancho Alegre		MX	Coahuila	25.503	-103.328	1
+Rathwire		IE	Leinster	53.508	-7.135	1
+Rannée		FR	Brittany	47.924	-1.241	1
+Radelfingen		CH	Bern	47.021	7.272	1
+Räckelwitz		DE	Saxony	51.257	14.224	1
+Räckelwitz	Raeckelwitz	DE	Saxony	51.257	14.224	1
+Rancho del Padre		MX	Veracruz	19.058	-96.177	1
+Ravenna		US	Michigan	43.189	-85.937	1
+Ramsthal		DE	Bavaria	50.140	10.068	1
+Rapaura		NZ	Marlborough	-41.467	173.900	1
+Rannungen		DE	Bavaria	50.165	10.205	1
+Ravensbourne		NZ	Otago	-45.867	170.550	1
+Rathdowney		IE	Leinster	52.855	-7.580	1
+Radim		CZ	Central Bohemia	50.070	15.012	1
+Răcăuți		RO	Bacău County	46.225	26.787	1
+Rânzești		RO	Vaslui County	46.221	28.095	1
+Radowo Małe		PL	West Pomerania	53.666	15.448	1
+Războieni		RO	Iași County	47.218	27.050	1
+Rachieri		RO	Prahova	44.954	26.128	1
+Radonice		CZ	Ústí nad Labem Region	50.298	13.285	1
+Raupunga		NZ	Hawke's Bay Region	-39.033	177.217	1
+Răcarii de Sus		RO	Dolj	44.535	23.557	1
+Radzanowo		PL	Mazovia	52.573	19.891	1
+Raša		HR	Istria	45.080	14.079	1
+Raglan		GB	Wales	51.765	-2.853	1
+Raitenbuch		DE	Bavaria	49.015	11.125	1
+Raglan		AU	New South Wales	-33.417	149.667	1
+Raków		PL	Świętokrzyskie	50.674	21.045	1
+Racu		RO	Harghita County	46.452	25.761	1
+Rancho Nuevo		MX	Veracruz	20.672	-97.206	1
+Răsmireşti		RO	Teleorman County	43.983	25.550	1
+Radomir		RO	Dolj	44.121	24.168	1
+Radonice		CZ	Central Bohemia	50.143	14.610	1
+Ramot Menashe		IL	Northern District	32.597	35.057	1
+Raphoe		IE	Ulster	54.875	-7.598	1
+Rathmannsdorf		DE	Saxony	50.930	14.142	1
+Ravenhall		AU	Victoria	-37.766	144.751	1
+Rāmdāspara		BD	Rangpur Division	25.807	88.446	1
+Racour		BE	Wallonia	50.739	5.028	1
+Rashkiv		UA	Chernivtsi	48.510	26.269	1
+Rakosh		UA	Zakarpattia	48.043	23.377	1
+Ranggen		AT	Tyrol	47.257	11.211	1
+Rafael Pascacio Gamboa		MX	Chiapas	17.918	-93.268	1
+Raben Steinfeld		DE	Mecklenburg-Vorpommern	53.601	11.505	1
+Radoboj		HR	Krapina-Zagorje	46.166	15.924	1
+Ransom Canyon		US	Texas	33.533	-101.680	1
+Rauzan		FR	New Aquitaine	44.778	-0.125	1
+Raetihi		NZ	Manawatu-Wanganui	-39.429	175.277	1
+Raedersheim		FR	Grand Est	47.889	7.282	1
+Rancho Viejo		MX	Guerrero	16.865	-99.289	1
+Radslavice		CZ	Olomouc Region	49.478	17.517	1
+Radinghem-en-Weppes		FR	Hauts-de-France	50.619	2.909	1
+Ramsgate		AU	New South Wales	-33.982	151.140	1
+Ramat HaShofet		IL	Northern District	32.611	35.096	1
+Ravensdale		US	Washington	47.352	-121.984	1
+Ratowice		PL	Lower Silesia	51.033	17.272	1
+Rąbino		PL	West Pomerania	53.866	15.945	1
+Raßnitz		DE	Saxony-Anhalt	51.391	12.094	1
+Rauris		AT	Salzburg	47.227	12.995	1
+Ravne		SI	Municipality of Šoštanj	46.414	15.061	1
+Ranchicourt		FR	Hauts-de-France	50.436	2.557	1
+Radvanice		CZ	Hradec Králové Region	50.567	16.062	1
+Rădoiești-Deal		RO	Teleorman County	44.150	25.133	1
+Rakov Potok		HR	Zagreb County	45.738	15.797	1
+Razorback		AU	New South Wales	-34.152	150.653	1
+Raubsville		US	Pennsylvania	40.636	-75.193	1
+Rancho Viejo (Rancho Nuevo de la Democracia)		MX	Guerrero	17.033	-98.224	1
+Rambin		DE	Mecklenburg-Vorpommern	54.356	13.204	1
+Rancho Viejo		MX	Veracruz	19.446	-96.783	1
+Rafael Ramírez		MX	Chiapas	16.462	-91.945	1
+Rafter J Ranch		US	Wyoming	43.433	-110.791	1
+Rawannawi Village		KI	Gilbert Islands	2.054	173.264	1
+Rancho Nuevo		MX	Veracruz	18.543	-96.778	1
+Raszczyce		PL	Silesia	50.122	18.300	1
+Rain		AT	Carinthia	46.605	14.386	1
+Ramón F. Balboa		MX	Chiapas	16.474	-91.403	1
+Rancho Alegre		MX	Veracruz	20.207	-97.639	1
+Rabensburg		AT	Lower Austria	48.650	16.900	1
+Ravenel		FR	Hauts-de-France	49.515	2.502	1
+Radovnica		RS	Central Serbia	42.434	22.229	1
+Rahāl		IR	West Azerbaijan	38.479	44.875	1
+Rădeni		RO	Botoșani County	47.512	26.892	1
+Ray City		US	Georgia	31.075	-83.199	1
+Rāzīāneh		IR	Fars	30.027	51.557	1
+Radovan		RO	Dolj	44.167	23.617	1
+Râmești		RO	Vâlcea County	44.567	24.100	1
+Rayske		UA	Donetsk	48.574	37.460	1
+Raszowa		PL	Opole Voivodeship	50.398	18.177	1
+Radenković		RS	Vojvodina	44.922	19.495	1
+Rainbach im Mühlkreis		AT	Upper Austria	48.558	14.474	1
+Rainbach im Mühlkreis	Rainbach im Muehlkreis	AT	Upper Austria	48.558	14.474	1
+Radon		FR	Normandy	48.502	0.103	1
+Razès		FR	New Aquitaine	46.033	1.344	1
+Raon-aux-Bois		FR	Grand Est	48.057	6.521	1
+Rataje		CZ	Zlín	49.271	17.336	1
+Rachelu		RO	Tulcea County	45.287	28.323	1
+Ramsey		US	Illinois	39.144	-89.109	1
+Rancho Nuevo de la Luz		MX	Guanajuato	20.964	-101.645	1
+Ramberg		DE	Rheinland-Pfalz	49.260	8.008	1
+Rangewood		AU	Queensland	-19.311	146.639	1
+Rakke		EE	Lääne-Virumaa	58.982	26.254	1
+Ramon		IT	Veneto	45.714	11.868	1
+Rancho Viejo		MX	Oaxaca	16.340	-97.964	1
+Radomin		PL	Kujawsko-Pomorskie	53.087	19.194	1
+Ramat Yoẖanan		IL	Haifa	32.793	35.122	1
+Ravières		FR	Bourgogne-Franche-Comté	47.735	4.228	1
+Rancho Grande		MX	Oaxaca	18.354	-96.349	1
+Rancho de Guadalupe		MX	Guanajuato	21.216	-101.010	1
+Raffelstetten		AT	Upper Austria	48.238	14.403	1
+Ramsin		DE	Saxony-Anhalt	51.611	12.238	1
+Rădulești		RO	Ialomița County	44.767	26.350	1
+Rancho Nuevo del Llanito		MX	Guanajuato	20.824	-101.369	1
+Rancho Alegre del Llano (El Llano)		MX	Guerrero	17.271	-100.954	1
+Rancho Nuevo		MX	Veracruz	20.586	-97.461	1
+Rădeni		RO	Vaslui County	46.590	27.376	1
+Rachanie		PL	Lublin	50.538	23.547	1
+Rădoaia		RO	Bacău County	46.309	26.928	1
+Rânes		FR	Normandy	48.641	-0.211	1
+Rambai		BN	Tutong	4.639	114.651	1
+Raymond		US	Illinois	39.319	-89.572	1
+Ram On		IL	Northern District	32.528	35.259	1
+Rafainovo		UA	Zakarpattia	48.325	22.488	1
+Railton		AU	Tasmania	-41.346	146.424	1
+Rainbow City		US	Arizona	33.873	-109.976	1
+Rakove		UA	Zakarpattia	48.116	23.684	1
+Rapids City		US	Illinois	41.582	-90.343	1
+Rastdorf		DE	Lower Saxony	52.913	7.709	1
+Ramsele		SE	Västerbotten	64.067	19.550	1
+Răcarii de Jos		RO	Dolj	44.524	23.576	1
+Ranchero		CA	British Columbia	50.654	-119.202	1
+Raduň		CZ	Moravian-Silesian Region	49.893	17.943	1
+Razdolye		UA	Crimea	44.975	33.695	1
+Ranchería de Guadalupe		MX	San Luis Potosí	22.319	-101.201	1
+Rattenkirchen		DE	Bavaria	48.242	12.315	1
+Radostín nad Oslavou		CZ	Vysocina	49.463	15.965	1
+Rainvillers		FR	Hauts-de-France	49.405	2.008	1
+Ranspach		FR	Grand Est	47.886	7.010	1
+Rathvilly		IE	Leinster	52.879	-6.693	1
+Rădoiești-Vale		RO	Teleorman County	44.146	25.154	1
+Rasines		ES	Cantabria	43.305	-3.429	1
+Ranchester		US	Wyoming	44.909	-107.163	1
+Ravensview		CA	Ontario	44.242	-76.425	1
+Raito		IT	Campania	40.669	14.718	1
+Ramegnies-Chin		BE	Wallonia	50.652	3.337	1
+Raqqefet		IL	Northern District	32.855	35.265	1
+Ramón Grande		MX	Tabasco	17.816	-92.258	1
+Ranrahirca		PE	Ancash	-9.173	-77.723	1
+Randwijk		NL	Gelderland	51.953	5.708	1
+Radyvonivka		UA	Poltava	49.643	33.546	1
+Radzanów		PL	Mazovia	52.942	20.092	1
+Ranum		DK	North Denmark	56.897	9.229	1
+Rancho Nuevo		MX	Zacatecas	22.611	-102.119	1
+Råby		SE	Uppsala	59.533	17.500	1
+Radecznica		PL	Lublin	50.752	22.830	1
+Raiding		AT	Burgenland	47.566	16.531	1
+Rancho Nuevo		MX	Guanajuato	20.529	-100.743	1
+Randolph		US	Nebraska	42.379	-97.357	1
+Răhău		RO	Alba County	45.903	23.623	1
+Ransdaal		NL	Limburg	50.865	5.892	1
+Rapsáni		GR	Thessaly	39.902	22.549	1
+Răchițele		RO	Cluj County	46.706	22.895	1
+Rafael Avila Camacho		MX	Puebla	19.126	-97.413	1
+Rancho Seco de Guantes		MX	Guanajuato	20.452	-101.205	1
+Râșca		RO	Cluj County	46.740	23.106	1
+Ramonal		MX	Quintana Roo	18.419	-88.533	1
+Raucourt-et-Flaba		FR	Grand Est	49.603	4.957	1
+Rancho Nuevo		MX	San Luis Potosí	21.698	-99.037	1
+Ranco		IT	Lombardy	45.797	8.571	1
+Ranchería de San Martín Obispo		MX	México	19.325	-100.090	1
+Rameldange		LU	Luxembourg	49.660	6.232	1
+Radenac		FR	Brittany	47.963	-2.713	1
+Rancho Viejo		MX	Veracruz	19.527	-96.978	1
+Ražanac		HR	Zadar	44.282	15.348	1
+Ramingining		AU	Northern Territory	-12.332	134.932	1
+Rastorf		DE	Schleswig-Holstein	54.281	10.345	1
+Råby		SE	Dalarna	60.100	16.367	1
+Racoșul de Sus		RO	Covasna County	46.083	25.533	1
+Ragelsdorf		AT	Lower Austria	48.240	15.636	1
+Raysemënovskoye		RU	Moscow Oblast	55.008	37.335	1
+Rauville-la-Bigot		FR	Normandy	49.519	-1.684	1
+Ragu		RO	Dâmbovița County	44.598	25.402	1
+Ramada Paso		AR	Corrientes	-27.363	-58.300	1
+Rancho Nuevo de San Andrés		MX	Guanajuato	20.377	-101.284	1
+Raciechowice		PL	Lesser Poland	49.844	20.143	1
+Rasquera		ES	Catalonia	41.003	0.600	1
+Râca		RO	Arges	44.434	25.043	1
+Racławice		PL	Lesser Poland	49.749	21.189	1
+Ramejé		MX	México	19.526	-100.014	1
+Ramsele		SE	Västernorrland	63.539	16.468	1
+Raddon-et-Chapendu		FR	Bourgogne-Franche-Comté	47.845	6.474	1
+Razmegān		IR	North Khorasan	37.315	57.909	1
+Răpsig		RO	Arad County	46.421	22.021	1
+Rădăcinești		RO	Vâlcea County	45.279	24.443	1
+Ransta		SE	Västmanland	59.810	16.637	1
+Ramblewood		US	Pennsylvania	40.720	-77.956	1
+Rannamõisa		EE	Harjumaa	59.436	24.505	1
+Radějov		CZ	South Moravian	48.859	17.345	1
+Rankin		US	Texas	31.223	-101.938	1
+Raucoules		FR	Auvergne-Rhône-Alpes	45.187	4.295	1
+Radoși		RO	Gorj County	45.189	23.596	1
+Rancho Nuevo		MX	San Luis Potosí	21.455	-98.935	1
+Rancho Viejo		MX	Sinaloa	25.122	-107.757	1
+Rancho de Pala		MX	Veracruz	18.883	-97.138	1
+Rancennes		FR	Grand Est	50.116	4.819	1
+Ratshausen		DE	Baden-Wurttemberg	48.194	8.795	1
+Rätzlingen		DE	Saxony-Anhalt	52.401	11.113	1
+Rätzlingen	Raetzlingen	DE	Saxony-Anhalt	52.401	11.113	1
+Ramillies-Offus		BE	Wallonia	50.637	4.915	1
+Rapagnano		IT	The Marches	43.160	13.589	1
+Rāzeqān		IR	Markazi	35.330	49.953	1
+Rancho Viejo		MX	Hidalgo	21.163	-98.317	1
+Rabenstein an der Pielach		AT	Lower Austria	48.065	15.468	1
+Ranguevaux		FR	Grand Est	49.298	6.055	1
+Rancho Nuevo		MX	Veracruz	17.911	-95.080	1
+Raymond		US	Iowa	42.469	-92.220	1
+Ramskapelle		BE	Flanders	51.315	3.251	1
+Rahling		FR	Grand Est	48.992	7.216	1
+Rancho Nuevo		MX	Nayarit	21.896	-105.560	1
+Radomyśl		PL	Subcarpathia	50.681	21.944	1
+Războieni		RO	Tulcea County	44.765	28.420	1
+Raypole		UA	Dnipropetrovsk	48.264	36.839	1
+Rakowiec-Opatowice		PL	Lower Silesia	51.089	17.103	1
+Rauchenwarth		AT	Lower Austria	48.083	16.528	1
+Raabs an der Thaya		AT	Lower Austria	48.850	15.500	1
+Rapayan		PE	Ancash	-9.205	-76.761	1
+Radôstka		SK	Žilina Region	49.319	18.939	1
+Ramseiden		AT	Salzburg	47.423	12.870	1
+Randonnai		FR	Normandy	48.649	0.675	1
+Rancho Seco de Barajas		MX	Guanajuato	20.362	-101.689	1
+Rapperswinkel		AT	Upper Austria	48.214	14.261	1
+Rancho de Guadalupe (El Gato)		MX	Guanajuato	20.344	-101.559	1
+Ranchito de las Ánimas		MX	Veracruz	19.521	-96.649	1
+Rathmore		IE	Munster	52.083	-9.217	1
+Rancho Contento		MX	Jalisco	20.712	-103.478	1
+Rakovo		UA	Zakarpattia	48.693	22.640	1
+Rașca		RO	Suceava	47.746	25.512	1
+Rancho Nuevo		MX	Veracruz	21.336	-97.672	1
+Rablay-sur-Layon		FR	Pays de la Loire	47.295	-0.576	1
+Rancho Nuevo		MX	Puebla	19.180	-97.054	1
+Rainneville		FR	Hauts-de-France	49.973	2.355	1
+Raizeux		FR	Île-de-France	48.624	1.683	1
+Rătești		RO	Satu Mare County	47.582	22.883	1
+Rancho Nuevo		MX	Guerrero	16.944	-99.471	1
+Raymond's Hill		GB	England	50.762	-2.968	1
+Radar Base		US	Texas	28.858	-100.530	1
+Rancho Nuevo		MX	Hidalgo	19.748	-98.279	1
+Rabnitz		AT	Styria	47.150	15.517	1
+Rainfeld		AT	Lower Austria	48.047	15.711	1
+Raciąż		PL	Kujawsko-Pomorskie	53.662	17.787	1
+Raymond		US	Minnesota	45.016	-95.239	1
+Rabanales		ES	Castille and León	41.743	-6.277	1
+Rahnamā Maḩalleh		IR	Gilan Province	37.822	48.937	1
+Rajić		HR	Sisak-Moslavina	45.304	17.110	1
+Raudal Nuevo		MX	Veracruz	20.881	-97.582	1
+Radepont		FR	Normandy	49.351	1.328	1
+Rancho de Pro		MX	San Luis Potosí	22.096	-99.578	1
+Ramvik		SE	Västernorrland	62.817	17.850	1
+Rachecourt-sur-Marne		FR	Grand Est	48.524	5.103	1
+Ratibořské Hory		CZ	South Bohemian Region	49.463	14.770	1
+Râu Alb de Sus		RO	Dâmbovița County	45.160	25.327	1
+Răsboieni		RO	Iași County	46.932	27.317	1
+Raigón		UY	San José Department	-34.340	-56.663	1
+Ramos Cubilete		MX	Chiapas	17.259	-92.682	1
+Răchita		RO	Alba County	45.875	23.517	1
+Râpa		RO	Bihor County	46.783	22.024	1
+Racovița		RO	Vâlcea County	45.079	24.398	1
+Ramsi		EE	Viljandimaa	58.306	25.535	1
+Ranchería la Ciénega		MX	México	19.641	-100.051	1
+Rasinja		HR	Koprivnica-Križevci	46.184	16.707	1
+Ray		US	North Dakota	48.344	-103.165	1
+Randens		FR	Auvergne-Rhône-Alpes	45.546	6.310	1
+Ranfurly		NZ	Otago	-45.133	170.100	1
+Rasteau		FR	Provence-Alpes-Côte d'Azur	44.231	4.987	1
+Rauchtown		US	Pennsylvania	41.123	-77.236	1
+Ray		UA	Ternopil	49.434	24.909	1
+Rândunica		RO	Tulcea County	45.001	28.751	1
+Răchitașu		RO	Vrancea	45.731	26.810	1
+Raiu		RO	Vaslui County	46.240	28.018	1
+Rantzwiller		FR	Grand Est	47.652	7.375	1
+Rakitovica		HR	County of Osijek-Baranja	45.716	18.192	1
+Rancho el Llano		MX	Oaxaca	16.415	-95.155	1
+Rankin		US	Texas	32.206	-96.707	1
+Rašovice		CZ	South Moravian	49.121	16.948	1
+Ramat David		IL	Northern District	32.679	35.202	1
+Raudeberg		NO	Vestland	61.985	5.138	1
+Rădeni		RO	Iași County	47.429	27.435	1
+Raveau		FR	Bourgogne-Franche-Comté	47.186	3.077	1
+Raggal		AT	Vorarlberg	47.211	9.837	1
+Rancho Café		PA	Panamá	9.127	-79.375	1
+Ramat Tsvi		IL	Northern District	32.592	35.414	1
+Ramat Tsvi	RamatTsvi	IL	Northern District	32.592	35.414	1
+Răzoare		RO	Mureș County	46.692	24.194	1
+Radda in Chianti		IT	Tuscany	43.485	11.374	1
+Rakove		UA	Mykolaiv	47.538	31.400	1
+Ramat Magshimim		IL	Northern District	32.845	35.807	1
+Rădăuți-Prut		RO	Botoșani County	48.233	26.800	1
+Rannen		IL	Southern District	31.338	34.601	1
+Rājūb		IR	Māzandarān	36.846	50.746	1
+Ravel		FR	Auvergne-Rhône-Alpes	45.778	3.396	1
+Raasdorf		AT	Lower Austria	48.247	16.565	1
+Rawlings		US	Maryland	39.535	-78.883	1
+Rancho del Cura		MX	Chiapas	16.726	-92.249	1
+Rachóna		GR	Central Macedonia	40.812	22.539	1
+Racková		CZ	Zlín	49.277	17.625	1
+Rânceni		RO	Vaslui County	46.404	28.105	1
+Rackith		DE	Saxony-Anhalt	51.804	12.686	1
+Ranschbach		DE	Rheinland-Pfalz	49.196	8.029	1
+Rabenkirchen-Faulück		DE	Schleswig-Holstein	54.636	9.874	1
+Rabenkirchen-Faulück	Rabenkirchen-Faulueck	DE	Schleswig-Holstein	54.636	9.874	1
+Radisne		UA	Odesa	46.492	30.574	1
+Ravelsbach		AT	Lower Austria	48.550	15.850	1
+Radošić		HR	Split-Dalmatia	43.698	16.603	1
+Râureni		RO	Vâlcea County	45.055	24.331	1
+Rågeleje		DK	Capital Region	56.098	12.165	1
+Ramsau		AT	Upper Austria	47.841	14.262	1
+Rancho la Cabaña		MX	México	19.426	-98.897	1
+Räbke		DE	Lower Saxony	52.196	10.879	1
+Războieni		RO	Neamț County	47.083	26.533	1
+Rancho Viejo del Refugio		MX	Jalisco	20.451	-102.639	1
+Rafael Valenzuela		MX	Veracruz	20.406	-97.128	1
+Râmnicu de Jos		RO	Constanța County	44.629	28.455	1
+Ráxa		GR	Thessaly	39.611	21.747	1
+Rakitna		SI	Municipality of Brezovica	45.888	14.444	1
+Radostice		CZ	South Moravian	49.134	16.477	1
+Ragaciems		LV	Tukums Municipality	57.022	23.496	1
+Razāb		IR	Kurdistan Province	35.260	46.404	1
+Ranchito de Zavala		MX	Sinaloa	25.718	-108.322	1
+Racrange		FR	Grand Est	48.925	6.670	1
+Rainbow Flat		AU	New South Wales	-32.033	152.483	1
+Rachecourt		BE	Wallonia	49.592	5.725	1
+Rainbow		AU	Victoria	-35.896	141.998	1
+Rampillon		FR	Île-de-France	48.550	3.066	1
+Rancé		FR	Auvergne-Rhône-Alpes	45.966	4.871	1
+Raíces		MX	México	19.161	-99.805	1
+Rapone		IT	Basilicate	40.847	15.498	1
+Racine		US	Ohio	38.971	-81.914	1
+Ravine		US	Pennsylvania	40.575	-76.404	1
+Rancho Cuachixolotera		MX	Morelos	18.891	-98.954	1
+Rathmannsdorf		DE	Saxony-Anhalt	51.821	11.627	1
+Rătești		RO	Buzău County	45.296	26.646	1
+Războienii de Jos		RO	Neamț County	47.069	26.564	1
+Rajevo Selo		HR	Vukovar-Srijem	44.924	18.777	1
+Rancho Nuevo		MX	Morelos	18.551	-99.368	1
+Radicofani		IT	Tuscany	42.896	11.768	1
+Raerd		NL	Friesland	53.098	5.760	1
+Rakovice		SK	Trnava Region	48.558	17.739	1
+Rabel		DE	Schleswig-Holstein	54.691	9.948	1
+Rancho el Calvarito		MX	Guanajuato	21.210	-100.918	1
+Ramodipalo Rasa		IT	Veneto	45.080	11.561	1
+Rancho Nuevo		MX	Veracruz	19.730	-96.674	1
+Rankwitz		DE	Mecklenburg-Vorpommern	53.946	13.927	1
+Răzoarele		RO	Constanța County	44.102	27.680	1
+Rateče		SI	Municipality of Kranjska Gora	46.468	13.714	1
+Rancho Nuevo		MX	Puebla	18.459	-97.060	1
+Ras ‘Ali		IL	Northern District	32.773	35.155	1
+Rasephas		DE	Thuringia	51.008	12.441	1
+Rafnic		RO	Caraș-Severin County	45.233	21.788	1
+Ranspach-le-Bas		FR	Grand Est	47.587	7.446	1
+Rancherías		MX	Coahuila	27.817	-101.392	1
+Rădeana		RO	Bacău County	46.220	26.839	1
+Rancho Viejo		MX	Guerrero	17.095	-99.400	1
+Rasun di Sopra		IT	Trentino-Alto Adige	46.790	12.057	1
+Ramblas Chico		MX	Jalisco	20.620	-102.810	1
+Rădulești		RO	Vrancea	45.743	27.313	1
+Rabštejnská Lhota		CZ	Pardubice Region	49.916	15.768	1
+Radu Negru		RO	Arges	44.862	25.010	1
+Raḩaq		IR	Isfahan	34.139	50.998	1
+Rancho Nuevo		MX	Michoacán	19.787	-101.207	1
+Raleigh		AU	New South Wales	-30.440	152.971	1
+Rădulești		RO	Teleorman County	44.244	25.557	1
+Raksta		SE	Stockholm	59.221	18.299	1
+Raviscanina		IT	Campania	41.371	14.243	1
+Rancho Nuevo		MX	Veracruz	21.418	-98.276	1
+Radłow		PL	Opole Voivodeship	50.933	18.535	1
+Ransberg		BE	Flanders	50.875	5.040	1
+Ratschendorf		AT	Styria	46.742	15.816	1
+Râu Sadului		RO	Sibiu County	45.617	24.067	1
+Radewijk		NL	Overijssel	52.572	6.710	1
+Rancho Mesa Verde		US	Arizona	32.594	-114.655	1
+Randall		US	Minnesota	46.091	-94.504	1
+Ranchito de Inzunza		MX	Sinaloa	25.644	-108.468	1
+Raggendorf		AT	Lower Austria	48.394	16.658	1
+Rancho Nuevo de Dolores (El Cuero)		MX	Guanajuato	20.627	-101.415	1
+Rancho Viejo		MX	Veracruz	18.785	-97.209	1
+Rábacsécsény		HU	Győr-Moson-Sopron	47.586	17.424	1
+Râpa de Jos		RO	Mureș County	46.939	24.769	1
+Raabau		AT	Styria	46.963	15.912	1
+Rajani		IN	Maharashtra	20.092	76.478	1
+Rāsteh Kenār		IR	Gilan Province	37.334	49.557	1
+Rancho Nuevo		MX	San Luis Potosí	21.200	-98.727	1
+Rancho Nuevo		MX	San Luis Potosí	21.876	-99.089	1
+Raya Caracol		MX	Veracruz	18.382	-96.694	1
+Radimna		RO	Caraș-Severin County	44.795	21.564	1
+Radków		PL	Świętokrzyskie	50.714	19.987	1
+Radziechowice Pierwsze		PL	Łódź Voivodeship	51.069	19.326	1
+Rakhmanovka		RU	Penza Oblast	53.583	42.997	1
+Ramsau		AT	Lower Austria	48.003	15.803	1
+Ranten		AT	Styria	47.159	14.083	1
+Ravno Polje		BA	Srpska	44.690	19.066	1
+Ravosa-Magredis		IT	Friuli Venezia Giulia	46.152	13.301	1
+Radešínská Svratka		CZ	Vysocina	49.508	16.085	1
+Raglitz		AT	Lower Austria	47.750	16.050	1
+Rataje nad Sázavou		CZ	Central Bohemia	49.842	14.957	1
+Rax		AT	Burgenland	46.942	16.166	1
+Rákhai		GR	Central Greece	38.891	22.781	1
+Ramon-Campagna		IT	Veneto	45.710	11.836	1
+Rancho Nuevo		MX	Veracruz	21.362	-97.901	1
+Ranchos Unidos		MX	Guanajuato	20.342	-101.209	1
+Ramingstein		AT	Salzburg	47.075	13.836	1
+Ravenna		US	Kentucky	37.685	-83.953	1
+Rabenwald		AT	Styria	47.400	15.900	1
+Ranier		US	Minnesota	48.613	-93.349	1
+Raccuja		IT	Sicily	38.056	14.910	1
+Ravnsnæs		DK	Capital Region	55.863	12.456	1
+Raduhn		DE	Mecklenburg-Vorpommern	53.480	11.684	1
+Rancho Nuevo de Atotonilquillo		MX	Guanajuato	20.676	-101.896	1
+Rádlo		CZ	Liberec Region	50.698	15.116	1
+Racovița		RO	Gorj County	45.169	23.838	1
+Rafael Rosas		MX	Veracruz	20.338	-97.180	1
+Rakotinci		MK	Sopište	41.941	21.414	1
+Rădești		RO	Arad County	46.271	22.252	1
+Rawson		US	Ohio	40.959	-83.784	1
+Ranchito Nuevo de Buenavistilla		MX	Guanajuato	20.941	-100.391	1
+Rancho Largo		MX	Querétaro	20.703	-100.440	1
+Racovița		RO	Olt	44.315	24.120	1
+Ráchi		GR	Epirus	39.114	20.900	1
+Ranchos Penitas West		US	Texas	27.674	-99.611	1
+Ranchos Penitas West Colonia		US	Texas	27.675	-99.603	1
+Rancho Camargo		MX	Sonora	27.100	-109.530	1
+Rasošky		CZ	Hradec Králové Region	50.322	15.912	1
+Ratapiko		NZ	Taranaki Region	-39.200	174.317	1
+Răchițele de Jos		RO	Arges	44.886	24.664	1
+Ramskapelle		BE	Flanders	51.110	2.764	1
+Ráfol de Almunia		ES	Valencia	38.821	-0.052	1
+Răcăștia		RO	Hunedoara County	45.768	22.874	1
+Raiozero		UA	Poltava	49.905	32.751	1
+Rāvanj		IR	Markazi	34.170	50.707	1
+Rancho de Santiago		MX	Chihuahua	28.350	-107.183	1
+Rancho del Puente (Puente Prieto)		MX	San Luis Potosí	21.977	-100.372	1
+Rasnicu Oghian		RO	Dolj	44.443	23.531	1
+Rathard		IE	Munster	51.848	-8.738	1
+Ráby		CZ	Pardubice Region	50.073	15.803	1
+Rakitovec		HR	Zagreb County	45.659	16.141	1
+Radošovice		CZ	South Bohemian Region	49.234	13.899	1
+Razlivy		UA	Crimea	45.461	34.720	1
+Ramasukha		RU	Bryansk Oblast	52.739	33.544	1
+Raslina		HR	Šibenik-Knin	43.806	15.855	1
+Radnor-Winston		US	Maryland	39.350	-76.612	1
+Rafī‘ābād		IR	Māzandarān	36.547	52.391	1
+Ramot		IL	Northern District	32.851	35.667	1
+Rancho Nuevo (Joyas del Pedregal)		MX	Michoacán	19.969	-102.354	1
+Rancio Valcuvia		IT	Lombardy	45.916	8.772	1
+Radziejowice		PL	Mazovia	52.008	20.548	1
+Rantum		DE	Schleswig-Holstein	54.846	8.293	1
+Răchita de Jos		RO	Dolj	44.346	23.405	1
+Ramona		US	Oklahoma	36.530	-95.924	1
+Ravanica		RS	Central Serbia	43.748	20.884	1
+Radalivka		UA	Poltava	49.556	33.476	1
+Rapšach		CZ	South Bohemian Region	48.879	14.933	1
+Ramón López Velarde		MX	Zacatecas	23.270	-102.912	1
+Radějovice		CZ	Central Bohemia	49.947	14.565	1
+Rankin		US	Illinois	40.465	-87.896	1
+Răchițele de Sus		RO	Arges	44.906	24.653	1
+Radcliffe		US	Iowa	42.315	-93.434	1
+Raura		PE	Huánuco Department	-10.451	-76.752	1
+Rancon		FR	New Aquitaine	46.131	1.183	1
+Rancho Nuevo		MX	Oaxaca	16.444	-98.234	1
+Rajnochovice		CZ	Zlín	49.413	17.813	1
+Rascheid		DE	Rheinland-Pfalz	49.717	6.933	1
+Raedersdorf		FR	Grand Est	47.475	7.366	1
+Ramillies		FR	Hauts-de-France	50.205	3.261	1
+Raptópoulo		GR	Central Greece	39.149	21.480	1
+Radovin		HR	Zadar	44.234	15.369	1
+Rasova		RO	Gorj County	45.047	23.183	1
+Rampazzo		IT	Veneto	45.538	11.684	1
+Rădinești		RO	Gorj County	44.791	23.765	1
+Rancho Seco		MX	Guanajuato	20.991	-101.416	1
+Ravia		US	Oklahoma	34.242	-96.751	1
+Razová		CZ	Moravian-Silesian Region	49.931	17.532	1
+Radostyán		HU	Borsod-Abaúj-Zemplén	48.179	20.653	1
+Razo del Órgano (Veintiuno de Mayo)		MX	Michoacán	19.041	-102.514	1
+Rāhanjān		IR	Semnan	36.258	54.765	1
+Răuți		RO	Timiș County	45.673	20.933	1
+Raskelf		GB	England	54.133	-1.249	1
+Ravnsbjerg		DK	South Denmark	55.532	8.439	1
+Rancy		FR	Bourgogne-Franche-Comté	46.597	5.092	1
+Ratboř		CZ	Central Bohemia	49.978	15.159	1
+Račinovci		HR	Vukovar-Srijem	44.864	18.955	1
+Raa-Besenbek		DE	Schleswig-Holstein	53.748	9.595	1
+Ravensthorpe		AU	Western Australia	-33.583	120.047	1
+Racine		US	Minnesota	43.776	-92.483	1
+Ratanda		BD	Rangpur Division	25.819	88.452	1
+Rățoaia		RO	Dâmbovița County	44.848	25.684	1
+Ratenice		CZ	Central Bohemia	50.092	15.059	1
+Rábaszentmihály		HU	Győr-Moson-Sopron	47.578	17.432	1
+Raning		AT	Styria	46.850	15.817	1
+Racławice		PL	Lesser Poland	50.326	20.237	1
+Radicondoli		IT	Tuscany	43.260	11.046	1
+Radkov		CZ	Moravian-Silesian Region	49.826	17.770	1
+Ranemsletta		NO	Trøndelag	64.494	11.949	1
+Ranshaw		US	Pennsylvania	40.786	-76.518	1
+Rancho Pastor		MX	Oaxaca	17.252	-98.246	1
+Rabatta		IT	Tuscany	43.944	11.413	1
+Ravengiersburg		DE	Rheinland-Pfalz	49.933	7.483	1
+Rāmīn		IR	Tehran	35.577	51.061	1
+Raymore		CA	Saskatchewan	51.410	-104.527	1
+Rämismühle		CH	Zurich	47.439	8.822	1
+Rain		CH	Lucerne	47.444	8.410	1
+Rätzlingen		DE	Lower Saxony	52.976	10.675	1
+Radimov		SK	Trnava Region	48.751	17.196	1
+Rancho Nuevo		MX	Jalisco	19.309	-102.705	1
+Ráchi		GR	Central Macedonia	40.485	22.215	1
+Rajadell		ES	Catalonia	41.728	1.706	0
+Rathjensdorf		DE	Schleswig-Holstein	54.186	10.429	0
+Rastenfeld		AT	Lower Austria	48.573	15.332	0
+Raumbach		DE	Rheinland-Pfalz	49.717	7.650	0
+Randolph		US	Utah	41.666	-111.182	0
+Ranzanico		IT	Lombardy	45.788	9.935	0
+Raján		PE	Ancash	-10.387	-77.219	0
+Rattenberg		AT	Tyrol	47.439	11.894	0
+Rábano de Aliste		ES	Castille and León	41.744	-6.433	0
+Ramstedt		DE	Schleswig-Holstein	54.401	9.169	0
+Ragoli		IT	Trentino-Alto Adige	46.054	10.779	0
+Ragnitz		AT	Styria	46.837	15.593	0
+Rangersdorf		AT	Carinthia	46.860	12.949	0
+Rambrouch		LU	Redange	49.831	5.845	0
+Ráfol de Salem		ES	Valencia	38.867	-0.400	0
+Raveo		IT	Friuli Venezia Giulia	46.434	12.872	0
+Rágol		ES	Andalusia	36.995	-2.682	0
+Rab		HR	Primorje-Gorski Kotar	44.757	14.761	0
+Ravascletto		IT	Friuli Venezia Giulia	46.525	12.921	0
+Rauda		DE	Thuringia	50.953	11.942	0
+Radzanów		PL	Mazovia	51.558	20.864	0
+Ramiseto		IT	Emilia-Romagna	44.413	10.277	0
+Randegg		AT	Lower Austria	48.012	14.973	0
+Rassach		AT	Styria	46.860	15.270	0
+Rappottenstein		AT	Lower Austria	48.522	15.079	0
+Raquía		PE	Ancash	-10.158	-77.470	0
+Rantzau		DE	Schleswig-Holstein	54.254	10.508	0
+Ratsch an der Weinstraße		AT	Styria	46.689	15.571	0
+Ramponio Verna		IT	Lombardy	45.997	9.066	0
+Rabenholz		DE	Schleswig-Holstein	54.721	9.903	0
+Raxendorf		AT	Lower Austria	48.341	15.277	0
+Rachau		AT	Styria	47.217	14.900	0
+Ransweiler		DE	Rheinland-Pfalz	49.667	7.767	0
+Rasueros		ES	Castille and León	41.023	-5.074	0
+Rasura		IT	Lombardy	46.101	9.553	0
+Rágama		ES	Castille and León	40.998	-5.127	0
+Rauschwitz		DE	Thuringia	50.967	11.800	0
+Razkrižje		SI	Municipality of Razkrižje	46.522	16.279	0
+Rábano		ES	Castille and León	41.533	-4.062	0
+Rakovica		HR	Karlovac	44.993	15.650	0
+Rapariegos		ES	Castille and León	41.095	-4.653	0
+Rade		DE	Schleswig-Holstein	54.331	9.745	0
+Ratzert		DE	Rheinland-Pfalz	50.650	7.617	0
+Rausdorf		DE	Schleswig-Holstein	53.589	10.330	0
+Rakovec		HR	Zagreb County	45.932	16.315	0
+Rathskirchen		DE	Rheinland-Pfalz	49.617	7.717	0
+Rausdorf		DE	Thuringia	50.858	11.689	0
+Rannstedt		DE	Thuringia	51.083	11.550	0
+Rathsweiler		DE	Rheinland-Pfalz	49.600	7.467	0
+Raversbeuren		DE	Rheinland-Pfalz	49.950	7.233	0
+Rabós		ES	Catalonia	42.379	3.028	0
+Ráfales		ES	Aragon	40.838	0.019	0
+Raach am Hochgebirge		AT	Lower Austria	47.642	15.930	0
+Racksen		DE	Rheinland-Pfalz	50.733	7.700	0
+Ramhusen		DE	Schleswig-Holstein	53.940	9.084	0
+Rábanos		ES	Castille and León	42.320	-3.270	0
+Rabé de las Calzadas		ES	Castille and León	42.341	-3.834	0
+Rabanera del Pinar		ES	Castille and León	41.894	-3.197	0
+Rayerschied		DE	Rheinland-Pfalz	50.017	7.583	0
+Rade		DE	Schleswig-Holstein	54.001	9.742	0
+Rattelsdorf		DE	Thuringia	50.817	11.767	0
+Ramiro		ES	Castille and León	41.228	-4.786	0
+Rada de Haro		ES	Castille-La Mancha	39.570	-2.621	0
+Rassa		IT	Piedmont	45.768	8.012	0
+Rabanera		ES	La Rioja	42.190	-2.487	0
+Raška		RS	Central Serbia	43.287	20.615	0
+Raas		ID	East Java	-5.571	114.414	0
+Raas		ID	East Java	-6.928	112.846	0
+Raas		ID	East Java	-6.996	113.950	0
+Raas		ID	East Java	-7.125	113.601	0
+Raba		ID	West Nusa Tenggara	-8.461	118.747	0
+Raba		ID	West Nusa Tenggara	-8.561	118.863	0
+Rabig		ID	Banten	-6.815	106.404	0
+Rabāţ-e Sangī-ye Pā’īn		AF	Herat	34.800	62.139	0
+Rabī‘ah		SY	Latakia	35.787	36.038	0
+Racaka		CN	Tibet	31.400	96.517	0
+Raci		ID	Central Java	-6.712	111.181	0
+Raci Kulon		ID	East Java	-7.000	112.543	0
+Racşa		RO	Satu Mare County	47.821	23.332	0
+Radamata		ID	East Nusa Tenggara	-9.426	119.245	0
+Radamata		ID	East Nusa Tenggara	-9.549	119.146	0
+Rade bei Hohenwestedt		DE	Schleswig-Holstein	54.101	9.718	0
+Rado		ID	East Nusa Tenggara	-8.474	120.671	0
+Raduria		ID	West Papua	-2.939	132.334	0
+Radā‘		YE	Al Bayda	14.415	44.837	0
+Raehawu		ID	East Nusa Tenggara	-10.534	121.831	0
+Raejeru		ID	East Nusa Tenggara	-10.456	121.936	0
+Raeliu		ID	East Nusa Tenggara	-10.514	121.811	0
+Raemude		ID	East Nusa Tenggara	-10.552	121.847	0
+Raenalulu		ID	East Nusa Tenggara	-10.560	121.812	0
+Raga		IN	Arunachal Pradesh	27.799	94.074	0
+Ragana		LV	Sigulda Municipality	57.181	24.707	0
+Raganama		ID	East Nusa Tenggara	-8.337	122.908	0
+Ragang		ID	East Java	-8.050	113.829	0
+Ragash		PE	Ancash	-8.532	-77.666	0
+Ragung		ID	East Java	-6.943	113.370	0
+Rahayu		ID	West Java	-7.017	108.618	0
+Rahayu		ID	West Java	-7.390	108.357	0
+Rahayu		ID	West Java	-7.459	107.644	0
+Rahayu Dua		ID	West Java	-7.372	108.235	0
+Rahozna		BY	Brest	52.157	24.084	0
+Rahuapampa		PE	Ancash	-9.359	-77.079	0
+Raihorod		UA	Vinnytsia	48.878	29.081	0
+Raihorodok		UA	Zhytomyr Oblast	49.827	28.381	0
+Rainis		ID	North Sulawesi	4.233	126.867	0
+Raioi		ID	West Nusa Tenggara	-8.563	118.979	0
+Raivka		UA	Dnipropetrovsk	48.352	35.456	0
+Rajadesa		ID	West Java	-7.184	108.434	0
+Rajamandala		ID	West Java	-7.184	108.182	0
+Rajapeni		ID	West Java	-7.284	108.215	0
+Rajūzah		YE	Al Jawf	16.701	44.415	0
+Rakai		UG	Central Region	-0.720	31.484	0
+Rakitan		ID	Central Java	-6.667	111.516	0
+Rakovica		RS	Central Serbia	44.742	20.441	0
+Raksabaya		ID	West Java	-7.380	108.456	0
+Raksajaya		ID	West Java	-7.489	108.084	0
+Ralung		CN	Tibet	28.822	90.047	0
+Ramain		PH	Autonomous Region in Muslim Mindanao	7.971	124.345	0
+Raman		TH	Yala	6.479	101.424	0
+Ramaram		ID	East Java	-6.898	113.171	0
+Ramba		CN	Tibet	29.132	90.128	0
+Rambaan		ID	East Java	-8.046	112.679	0
+Rambala		PA	Bocas del Toro Province	8.926	-82.184	0
+Ramban Kulon		ID	East Java	-7.777	114.019	0
+Ramban Wetan		ID	East Java	-7.778	114.026	0
+Rambang		ID	East Nusa Tenggara	-8.648	120.046	0
+Rambangaru		ID	East Nusa Tenggara	-9.450	120.052	0
+Rambatan		ID	West Java	-7.030	108.487	0
+Rambatan		ID	West Sumatra	-0.492	100.545	0
+Ramberg		NO	Nordland	68.090	13.230	0
+Rambipuji		ID	East Java	-8.209	113.609	0
+Rampalombo		ID	East Java	-8.198	112.265	0
+Ranai		ID	Riau Islands	3.938	108.384	0
+Ranambeling		ID	East Nusa Tenggara	-8.659	120.713	0
+Rancabakung		ID	West Java	-7.623	108.137	0
+Rancabelut		ID	West Java	-7.402	108.157	0
+Rancabolang		ID	West Java	-7.271	107.803	0
+Rancabuaya		ID	West Java	-7.524	107.491	0
+Rancabugel		ID	Banten	-6.402	106.032	0
+Rancabungur		ID	West Java	-7.485	108.592	0
+Rancabungur		ID	West Java	-7.736	108.279	0
+Rancaerang		ID	West Java	-7.422	106.718	0
+Rancagadog		ID	West Java	-7.012	106.704	0
+Rancageneng Satu		ID	West Java	-7.318	108.186	0
+Rancah		ID	West Java	-7.197	108.504	0
+Rancahideung		ID	Banten	-6.543	105.848	0
+Rancakole		ID	West Java	-7.372	108.589	0
+Rancakukun		ID	West Java	-7.345	108.174	0
+Rancakuya		ID	West Java	-7.145	108.147	0
+Rancamaya		ID	West Java	-7.036	108.077	0
+Rancamulya		ID	West Java	-7.507	108.189	0
+Rancanyenang		ID	Banten	-6.338	106.016	0
+Rancapanjang		ID	West Java	-7.027	108.006	0
+Rancapare		ID	West Java	-7.157	107.944	0
+Rancapeundey		ID	West Java	-7.331	108.067	0
+Rancapiit		ID	Banten	-6.368	106.091	0
+Rancaranji		ID	Banten	-6.212	105.934	0
+Rancasadang		ID	Banten	-6.755	105.681	0
+Rancaseneng		ID	Banten	-6.759	105.867	0
+Rancho Grande		NI	Matagalpa Department	13.237	-85.558	0
+Ranchos		AR	Buenos Aires	-35.516	-58.319	0
+Randaberg		NO	Rogaland	59.000	5.619	0
+Randangan		ID	Central Java	-6.708	110.990	0
+Randegan		ID	West Java	-7.352	108.571	0
+Randegan Dua		ID	West Java	-7.356	108.568	0
+Randu		ID	East Java	-8.120	111.793	0
+Randuagung		ID	East Java	-7.766	114.236	0
+Randuagung		ID	East Java	-8.072	113.303	0
+Randuboto		ID	East Java	-7.003	112.581	0
+Randumerak		ID	East Java	-7.728	113.481	0
+Randusari		ID	West Java	-7.054	108.709	0
+Rangah		ID	West Nusa Tenggara	-8.782	116.351	0
+Ranggagata		ID	West Nusa Tenggara	-8.722	116.185	0
+Ranggawatu		ID	East Nusa Tenggara	-8.612	120.044	0
+Ranghe		CN	Henan	33.692	112.851	0
+Rangmanten		ID	East Java	-6.890	113.085	0
+Rangxi		CN	Jiangxi	29.915	116.722	0
+Ranisoba		ID	East Nusa Tenggara	-8.823	121.019	0
+Rankūs		SY	Rif-dimashq	33.756	36.388	0
+Rann		NG	Borno State	12.269	14.466	0
+Ranracancha		PE	Apurímac Department	-13.534	-73.605	0
+Rantang		ID	East Nusa Tenggara	-8.549	120.742	0
+Rantau		ID	South Kalimantan	-2.933	115.162	0
+Rantau Ambacang		ID	Jambi	-1.398	101.919	0
+Rantau Panjang		ID	Aceh	4.727	97.757	0
+Rantau Panjang		ID	Jambi	-1.845	102.308	0
+Rantau Panjang		ID	Jambi	-2.496	102.251	0
+Rantau Panjang Kiri		ID	Riau	2.050	100.632	0
+Rantau Prapat		ID	North Sumatra	2.332	100.052	0
+Rantaupulut		ID	Central Kalimantan	-2.009	112.196	0
+Rantepang		ID	South Sulawesi	-2.925	119.941	0
+Raobu		CN	Jiangxi	28.879	116.947	0
+Raofeng		CN	Jiangxi	28.956	116.819	0
+Raohe		CN	Heilongjiang	46.796	134.007	0
+Raoshi		CN	Jiangxi	27.850	114.143	0
+Raoyang		CN	Guangdong	24.101	116.875	0
+Raoyang		CN	Hebei	38.236	115.730	0
+Rapas		ID	East Java	-6.937	113.512	0
+Rappang		ID	South Sulawesi	-3.845	119.817	0
+Rarang Selatan		ID	West Nusa Tenggara	-8.639	116.394	0
+Rasabau		ID	West Nusa Tenggara	-8.566	118.984	0
+Rasabou		ID	West Nusa Tenggara	-8.537	118.255	0
+Rashaant		MN	Bayan-Ölgii Province	47.866	90.699	0
+Rashaant		MN	Khövsgöl Province	49.127	101.428	0
+Rashaant		MN	Middle Govĭ	45.300	106.200	0
+Rasi Salai		TH	Si Sa Ket	15.345	104.155	0
+Rasiei		ID	West Papua	-2.817	134.529	0
+Rasm al Ḩarmal		SY	Aleppo	36.245	37.716	0
+Rasog		CN	Tibet	29.048	89.429	0
+Ratahan		ID	North Sulawesi	1.055	124.801	0
+Ratang		CN	Tibet	29.718	89.368	0
+Ratba		MA	Fes-Meknes	34.778	-4.940	0
+Ratchasan		TH	Chachoengsao	13.783	101.282	0
+Rate		ID	West Nusa Tenggara	-8.540	118.555	0
+Ratenggoji		ID	East Nusa Tenggara	-8.685	121.916	0
+Ratilangi		ID	East Nusa Tenggara	-10.142	120.719	0
+Rato		ID	West Nusa Tenggara	-8.474	118.765	0
+Rato		ID	West Nusa Tenggara	-8.506	118.621	0
+Ratsada		TH	Trang	7.975	99.634	0
+Rattanaburi		TH	Surin	15.318	103.849	0
+Rattanawapi		TH	Nong Khai	18.214	103.180	0
+Rattaphum		TH	Songkhla	7.135	100.256	0
+Ratten		AT	Styria	47.483	15.717	0
+Rauna		LV	Smiltene Municipality	57.332	25.609	0
+Rauna		PG	Western Highlands Province	-5.736	144.288	0
+Ravenstone		GB	England	52.149	-0.759	0
+Ravno		BA	Federation of B&H	42.887	17.966	0
+Ravon		UZ	Fergana	39.977	71.135	0
+Rawa		CN	Tibet	31.722	93.819	0
+Rawa		ID	West Java	-7.028	108.335	0
+Rawa Satu		ID	West Java	-7.158	108.317	0
+Rawaapu		ID	Central Java	-7.639	108.757	0
+Rawaglagah		ID	East Java	-7.077	112.445	0
+Rawaheng		ID	Central Java	-7.541	109.047	0
+Rawalo		ID	Central Java	-7.537	109.179	0
+Rawasan		ID	East Java	-6.797	111.978	0
+Rawaseser		ID	Central Java	-7.601	109.248	0
+Rawawilis		ID	West Java	-7.280	107.091	0
+Rawuk		ID	East Nusa Tenggara	-8.562	120.237	0
+Raxruhá		GT	Alta Verapaz	15.866	-90.041	0
+Rayaces		ES	Castille and León	41.921	-4.714	0
+Raydah		YE	Omran	15.814	44.041	0
+Rača		RS	Central Serbia	44.227	20.978	0
+Raşad		YE	Abyan Governorate	13.712	45.303	0
+Ražanj		RS	Central Serbia	43.672	21.549	0
+Raḩabah		YE	Ma’rib	14.895	44.989	0
+Ra’s al Khashūfah		SY	Tartus	34.827	36.052	0
+Ra’s al ‘Ayn		SY	Al-Hasakah	36.850	40.071	0
+Râchaïya el Ouadi		LB	Bekaa	33.501	35.844	0
+Râşca		RO	Suceava	47.367	26.233	0
+Rājū		SY	Aleppo	36.676	36.664	0
+Rāmak		AF	Ghazni	33.522	68.626	0
+Rāmechhāp		NP	Bagmati Province	27.326	86.088	0

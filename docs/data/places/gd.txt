@@ -1,0 +1,26 @@
+Jeddah	gdh	SA	Mecca Region	21.490	39.186	4697
+Gdańsk		PL	Pomerania	54.352	18.649	487
+Gdańsk	Gdan'sk	PL	Pomerania	54.352	18.649	487
+Gdańsk	Gdanjsk	PL	Pomerania	54.352	18.649	487
+Gdańsk	Gdans'k	PL	Pomerania	54.352	18.649	487
+Gdańsk	Gdanska	PL	Pomerania	54.352	18.649	487
+Gdańsk	Gdanskas	PL	Pomerania	54.352	18.649	487
+Gdańsk	Gdunsk	PL	Pomerania	54.352	18.649	487
+Gdańsk	gdansiki	PL	Pomerania	54.352	18.649	487
+Gdańsk	gdnsq	PL	Pomerania	54.352	18.649	487
+Gdynia		PL	Pomerania	54.519	18.532	257
+Gdynia	Gdina	PL	Pomerania	54.519	18.532	257
+Gdynia	Gdingen	PL	Pomerania	54.519	18.532	257
+Gdynia	Gdinio	PL	Pomerania	54.519	18.532	257
+Gdynia	Gdinja	PL	Pomerania	54.519	18.532	257
+Gdynia	Gdinya	PL	Pomerania	54.519	18.532	257
+Gdynia	Gdyna	PL	Pomerania	54.519	18.532	257
+Gdynia	Gdyne	PL	Pomerania	54.519	18.532	257
+Gdynia	Gdynja	PL	Pomerania	54.519	18.532	257
+Gdynia	gdinia	PL	Pomerania	54.519	18.532	257
+Gdynia	gdnya	PL	Pomerania	54.519	18.532	257
+Gdynia	gdynyh	PL	Pomerania	54.519	18.532	257
+Iğdır	gdur	TR	Iğdır	39.924	44.045	102
+Gdyel		DZ	Oran	35.781	-0.426	33
+Gdov		RU	Pskov Oblast	58.744	27.820	6
+Gdów		PL	Lesser Poland	49.908	20.199	4

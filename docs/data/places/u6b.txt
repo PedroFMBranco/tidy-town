@@ -1,0 +1,108 @@
+Wuhan	武汉	CN	Hubei	30.583	114.267	13739
+Wuhan	武汉市	CN	Hubei	30.583	114.267	13739
+Wuhan	武漢	CN	Hubei	30.583	114.267	13739
+Wuhan	武漢市	CN	Hubei	30.583	114.267	13739
+Pretoria	比勒陀利亚	ZA	Gauteng	-25.745	28.188	2113
+Pretoria	比勒陀利亞	ZA	Gauteng	-25.745	28.188	2113
+Qinzhou	欽州	CN	Guangxi	21.982	108.651	1296
+Qinzhou	欽州市	CN	Guangxi	21.982	108.651	1296
+Bijie	毕节	CN	Guizhou	27.302	105.286	1137
+Bijie	毕节市	CN	Guizhou	27.302	105.286	1137
+Brussels	比律悉	BE	Brussels Capital	50.850	4.349	1019
+Wuwei	武威	CN	Gansu	37.927	102.632	1010
+Wuwei	武威市	CN	Gansu	37.927	102.632	1010
+Bishkek	比什凯克	KG	Bishkek	42.870	74.590	900
+Bhilai	比萊	IN	Chhattisgarh	21.209	81.428	628
+Villa Nueva	比亞努埃瓦	GT	Guatemala	14.525	-90.585	618
+Qui Nhon	歸仁市	VN	Gia Lai	13.776	109.224	519
+Bissau	比紹	GW	Bissau	11.864	-15.598	440
+Bissau	比绍	GW	Bissau	11.864	-15.598	440
+Mawlamyine	毛淡棉	MM	Mon	16.491	97.628	439
+Mauá	毛阿	BR	São Paulo	-23.668	-46.461	418
+Villahermosa	比亚埃尔莫萨	MX	Tabasco	17.986	-92.939	354
+Bilbao	毕尔巴鄂	ES	Basque Country	43.263	-2.925	347
+Viña del Mar	比尼亚德尔马	CL	Valparaiso	-33.025	-71.552	334
+Bielefeld	比勒费尔德	DE	North Rhine-Westphalia	52.033	8.533	332
+Bydgoszcz	比得哥什	PL	Kujawsko-Pomorskie	53.123	18.008	330
+Vijayapura	比贾布尔	IN	Karnataka	16.824	75.715	327
+Villavicencio	比亚维森西奥	CO	Meta Department	4.132	-73.626	322
+Butuan	武端市	PH	Caraga	8.949	125.544	310
+Białystok	比亚韦斯托克	PL	Podlasie	53.133	23.164	296
+Irvine	歐文	US	California	33.669	-117.823	257
+Chingola	欽戈拉	ZM	Copperbelt	-12.529	27.884	257
+Mau	毛纳特班詹	IN	Uttar Pradesh	25.942	83.561	246
+Biratnagar	比拉德訥格爾	NP	Koshi	26.455	87.270	245
+Irving	欧文	US	Texas	32.814	-96.949	237
+Irving	欧林	US	Texas	32.814	-96.949	237
+Irving	歐文	US	Texas	32.814	-96.949	237
+Irving	歐林	US	Texas	32.814	-96.949	237
+Bitung	比通	ID	North Sulawesi	1.441	125.128	225
+Wuxue	武穴	CN	Hubei	29.851	115.552	221
+Wuxue	武穴街道	CN	Hubei	29.851	115.552	221
+Bidar	比德爾	IN	Karnataka	17.908	77.515	216
+Biysk	比斯克	RU	Altai Krai	52.534	85.197	215
+Biskra	比斯克拉	DZ	Biskra	34.850	5.728	205
+Zhengding	正定	CN	Hebei	38.145	114.566	194
+Bytom	比托姆	PL	Silesia	50.348	18.933	189
+Pilsen	比尔森	CZ	Plzeň Region	49.747	13.378	188
+Overland Park	歐弗蘭帕克	US	Kansas	38.982	-94.671	187
+Bilbeis	比勒拜斯	EG	Sharqia	30.420	31.562	185
+Odense	欧登塞	DK	South Denmark	55.396	10.388	181
+Oceanside	歐申賽德	US	California	33.196	-117.379	176
+Piraeus	比雷埃夫斯	GR	Attica	37.942	23.646	164
+Bukit Batok New Town	武吉巴督	SG		1.359	103.764	158
+Vidisha	毗底沙	IN	Madhya Pradesh	23.526	77.811	156
+Birendranagar	比蘭德拉納加爾	NP	Karnali Pradesh	28.597	81.617	155
+Musashino	武蔵野	JP	Tokyo	35.706	139.559	150
+Musashino	武蔵野市	JP	Tokyo	35.706	139.559	150
+Musashino	武藏野市	JP	Tokyo	35.706	139.559	150
+Shinyanga	欣延加	TZ	Shinyanga	-3.664	33.421	140
+Bizerte	比塞大	TN	Bizerte Governorate	37.274	9.874	138
+Bukit Panjang New Town	武吉班让	SG		1.380	103.765	138
+Bhisho	比绍	ZA	Eastern Cape	-32.847	27.442	137
+Wuyishan	武夷山	CN	Fujian	27.760	118.031	137
+Wuyishan	武夷山市	CN	Fujian	27.760	118.031	137
+Wugang	武冈	CN	Hunan	26.728	110.632	132
+Birigui	比里吉	BR	São Paulo	-21.289	-50.340	123
+Bukittinggi	武吉丁宜	ID	West Sumatra	-0.309	100.371	121
+Pisa	比萨	IT	Tuscany	43.709	10.404	110
+Hindaun	欣道恩	IN	Rajasthan	26.734	77.035	105
+Bhiwadi	比瓦迪	IN	Rajasthan	28.210	76.861	105
+Ourinhos	欧里尼奥斯	BR	São Paulo	-22.979	-49.871	104
+Bislig	比斯利格市	PH	Caraga	8.215	126.316	100
+Beaverton	比弗頓	US	Oregon	45.487	-122.804	97
+Beaverton	比弗顿	US	Oregon	45.487	-122.804	97
+Beaverton	比美頓市	US	Oregon	45.487	-122.804	97
+Viacha	比亞查	BO	La Paz Department	-16.650	-68.300	86
+Bukit Timah	武吉知马	SG		1.328	103.791	86
+Hingoli	欣戈利	IN	Maharashtra	19.715	77.142	85
+Bijnor	比杰诺尔	IN	Uttar Pradesh	29.373	78.136	85
+Wulong	武隆	CN	Chongqing	29.324	107.761	78
+Ouro Preto	欧鲁普雷图	BR	Minas Gerais	-20.395	-43.505	78
+Takefu	武生市	JP	Fukui	35.904	136.167	76
+Bihać	比哈奇	BA	Federation of B&H	44.817	15.871	76
+Bilecik	比萊吉克	TR	Bilecik	40.142	29.979	74
+Huicheng	歙县	CN	Anhui	29.869	118.434	74
+Birobidzhan	比罗比詹	RU	Jewish Autonomous Oblast	48.793	132.920	74
+Musashimurayama	武蔵村山	JP	Tokyo	35.742	139.426	71
+Musashimurayama	武蔵村山市	JP	Tokyo	35.742	139.426	71
+Musashimurayama	武藏村山市	JP	Tokyo	35.742	139.426	71
+Bitola	比托拉	MK	Bitola	41.032	21.336	69
+Wushan	武山	CN	Gansu	34.721	104.886	69
+Bīsalpur	比瑟尔布尔	IN	Uttar Pradesh	28.293	79.805	68
+Bīsalpur	比瑟爾布爾	IN	Uttar Pradesh	28.293	79.805	68
+Bīsalpur	比薩爾普爾	IN	Uttar Pradesh	28.293	79.805	68
+Eau Claire	歐克雷爾	US	Wisconsin	44.811	-91.498	68
+Viladecans	比拉德坎斯	ES	Catalonia	41.314	2.014	66
+Auburn	歐本	US	Alabama	32.610	-85.481	62
+Biga	比加	TR	Canakkale	40.228	27.242	61
+Xiema	歇马	CN	Chongqing	29.774	106.369	61
+Xiema	歇马镇	CN	Chongqing	29.774	106.369	61
+Owensboro	欧文斯伯勒	US	Kentucky	37.774	-87.113	59
+Biała Podlaska	比亞瓦-波德拉斯卡	PL	Lublin	52.032	23.117	58
+Biel/Bienne	比爾	CH	Bern	47.137	7.246	55
+Himimachi	比美町	JP	Toyama	36.856	136.988	55
+Bukit Tengah	武吉丁雅	MY	Penang	5.346	100.439	54
+Bitlis	比特利斯	TR	Bitlis	38.401	42.108	53
+Wulingyuan	武陵源	CN	Hunan	29.349	110.544	53
+Wulingyuan	武陵源区	CN	Hunan	29.349	110.544	53

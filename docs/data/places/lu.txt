@@ -1,0 +1,2191 @@
+Mumbai	Lungsod ng Mumbai	IN	Maharashtra	19.073	72.883	12692
+Mexico City	Lungsod ng Mexico	MX	Mexico City	19.428	-99.128	12294
+Harbin	Lungsod ng Harbin	CN	Heilongjiang	45.750	126.650	10010
+Cairo	Lungsod ng Cairo	EG	Cairo	30.063	31.250	9607
+Hefei	Lu-chou	CN	Anhui	31.864	117.281	9466
+Hefei	Luchow	CN	Anhui	31.864	117.281	9466
+Hefei	Luchowfu	CN	Anhui	31.864	117.281	9466
+Hefei	Lunchow	CN	Anhui	31.864	117.281	9466
+London	Luan GJon	GB	England	51.509	-0.126	8962
+London	Lun-tun	GB	England	51.509	-0.126	8962
+London	Lunden	GB	England	51.509	-0.126	8962
+London	Lundra	GB	England	51.509	-0.126	8962
+London	Lundun	GB	England	51.509	-0.126	8962
+London	Lundunir	GB	England	51.509	-0.126	8962
+London	Lung-dung	GB	England	51.509	-0.126	8962
+London	Lunnainn	GB	England	51.509	-0.126	8962
+London	Lunnin	GB	England	51.509	-0.126	8962
+London	Lunnon	GB	England	51.509	-0.126	8962
+London	Luân Đôn	GB	England	51.509	-0.126	8962
+London	lun dui	GB	England	51.509	-0.126	8962
+London	lun dun	GB	England	51.509	-0.126	8962
+New York City	Lungsod ng New York	US	New York	40.714	-74.006	8804
+Lima	Lungsod ng Lima	PE	Lima Province	-12.043	-77.028	7737
+Dalian	Lu-ta	CN	Liaoning	38.912	121.602	7451
+Dalian	Lu-ta-shih	CN	Liaoning	38.912	121.602	7451
+Dalian	Lueda	CN	Liaoning	38.912	121.602	7451
+Dalian	Lueta	CN	Liaoning	38.912	121.602	7451
+Dalian	Luta	CN	Liaoning	38.912	121.602	7451
+Dalian	Lüda	CN	Liaoning	38.912	121.602	7451
+Dalian	lu da	CN	Liaoning	38.912	121.602	7451
+Baghdad	Lungsod ng Baghdad	IQ	Baghdad	33.341	44.401	7216
+Saint Petersburg	Lungsod ng Sankt-Peterburg	RU	St. Petersburg	59.939	30.314	5352
+Cape Town	Lurmutur Hiria	ZA	Western Cape	-33.926	18.423	4773
+Los Angeles	Lungsod ng Los Angeles	US	California	34.052	-118.244	3821
+Los Angeles	Luos Andzels	US	California	34.052	-118.244	3821
+Los Angeles	luo shan ji	US	California	34.052	-118.244	3821
+Lüliang		CN	Shanxi	37.519	111.144	3346
+Lüliang	Lueliang	CN	Shanxi	37.519	111.144	3346
+Lüliang	lu liang shi	CN	Shanxi	37.519	111.144	3346
+Madrid	Lungsod ng Madrid	ES	Madrid	40.416	-3.703	3256
+Quezon City	Lungsod Quezon	PH	National Capital Region	14.649	121.051	3084
+Buenos Aires	Lungsod ng Buenos Aires	AR	Buenos Aires F.D.	-34.613	-58.377	2891
+Luanda		AO	Luanda	-8.837	13.234	2776
+Luanda	Luandae	AO	Luanda	-8.837	13.234	2776
+Luanda	Luando	AO	Luanda	-8.837	13.234	2776
+Luanda	lu an da	AO	Luanda	-8.837	13.234	2776
+Luanda	lu'anda	AO	Luanda	-8.837	13.234	2776
+Luanda	luo an da	AO	Luanda	-8.837	13.234	2776
+Luanda	luvanta	AO	Luanda	-8.837	13.234	2776
+Luanda	luxanda	AO	Luanda	-8.837	13.234	2776
+Luanda	luyanda	AO	Luanda	-8.837	13.234	2776
+Lucknow		IN	Uttar Pradesh	26.839	80.923	2472
+Lucknow	Lucknow City	IN	Uttar Pradesh	26.839	80.923	2472
+Lucknow	Luknow	IN	Uttar Pradesh	26.839	80.923	2472
+Rome	Lungsod ng Roma	IT	Lazio	41.892	12.511	2319
+Rome	luo ma	IT	Lazio	41.892	12.511	2319
+Rome	luo ma shi	IT	Lazio	41.892	12.511	2319
+Lubumbashi		CD	Haut-Katanga	-11.661	27.479	2222
+Lubumbashi	Lubumbashi shaary	CD	Haut-Katanga	-11.661	27.479	2222
+Lubumbashi	Lubumbashy	CD	Haut-Katanga	-11.661	27.479	2222
+Lubumbashi	Lubumbasi	CD	Haut-Katanga	-11.661	27.479	2222
+Lubumbashi	Lubumbasis	CD	Haut-Katanga	-11.661	27.479	2222
+Lubumbashi	Lumumbashi	CD	Haut-Katanga	-11.661	27.479	2222
+Lubumbashi	lu ben ba xi	CD	Haut-Katanga	-11.661	27.479	2222
+Lubumbashi	lubumabasi	CD	Haut-Katanga	-11.661	27.479	2222
+Lubumbashi	lubumbasi si	CD	Haut-Katanga	-11.661	27.479	2222
+Lubumbashi	lubuምbashi	CD	Haut-Katanga	-11.661	27.479	2222
+Lusaka		ZM	Lusaka Province	-15.407	28.287	2212
+Lusaka	Lusaca	ZM	Lusaka Province	-15.407	28.287	2212
+Lusaka	Lusako	ZM	Lusaka Province	-15.407	28.287	2212
+Lusaka	lu sa ka	ZM	Lusaka Province	-15.407	28.287	2212
+Lusaka	lu sha ka	ZM	Lusaka Province	-15.407	28.287	2212
+Lusaka	lucakka	ZM	Lusaka Province	-15.407	28.287	2212
+Lomé	luo mei	TG	Maritime	6.129	1.222	2188
+Paris	Lungsod ng Paris	FR	Île-de-France	48.853	2.349	2139
+Paris	Lutece	FR	Île-de-France	48.853	2.349	2139
+Paris	Lutetia	FR	Île-de-France	48.853	2.349	2139
+Paris	Lutetia Parisorum	FR	Île-de-France	48.853	2.349	2139
+Davao	Lungsod ng Dabaw	PH	Davao Region	7.073	125.613	1849
+Montréal	Lungsod ng Montreal	CA	Quebec	45.509	-73.588	1763
+Caloocan	Lungsod ng Caloocan	PH	National Capital Region	14.650	120.968	1713
+Puebla	Lungsod ng Puebla	MX	Puebla	19.048	-98.207	1692
+Barcelona	Lungsod ng Barcelona	ES	Catalonia	41.389	2.159	1686
+Lu’an		CN	Anhui	31.736	116.517	1644
+Lu’an	Lu'an Shi	CN	Anhui	31.736	116.517	1644
+Lu’an	Luan'	CN	Anhui	31.736	116.517	1644
+Ludhiana		IN	Punjab	30.912	75.854	1619
+Ludhiana	Ludhijana	IN	Punjab	30.912	75.854	1619
+Ludhiana	Ludijana	IN	Punjab	30.912	75.854	1619
+Ludhiana	Ludkhiana	IN	Punjab	30.912	75.854	1619
+Ludhiana	Ludkhijana	IN	Punjab	30.912	75.854	1619
+Ludhiana	lu di ya na	IN	Punjab	30.912	75.854	1619
+Ludhiana	ludhi'ana	IN	Punjab	30.912	75.854	1619
+Ludhiana	ludhiyana	IN	Punjab	30.912	75.854	1619
+Ludhiana	lutiyana	IN	Punjab	30.912	75.854	1619
+Manila	Lungsod ng Maynila	PH	National Capital Region	14.604	120.982	1600
+Kobe	Lungsod ng Kobe	JP	Hyōgo	34.691	135.183	1525
+Ciudad Juárez	Lungsod Juarez	MX	Chihuahua	31.720	-106.461	1512
+Munich	Lungsod ng Muenchen	DE	Bavaria	48.137	11.575	1505
+Munich	Lungsod ng München	DE	Bavaria	48.137	11.575	1505
+Kyoto	Lungsod ng Kyoto	JP	Kyoto	35.021	135.754	1464
+Kuala Lumpur	Lumpur	MY	Kuala Lumpur	3.141	101.687	1454
+Agra	Lungsod ng Agra	IN	Uttar Pradesh	27.183	78.017	1430
+San Diego	Lungsod ng San Diego	US	California	32.716	-117.165	1404
+Luoyang		CN	Henan	34.673	112.437	1391
+Luoyang	Luo-jang	CN	Henan	34.673	112.437	1391
+Luoyang	Luojan	CN	Henan	34.673	112.437	1391
+Luoyang	Luojang	CN	Henan	34.673	112.437	1391
+Luoyang	Luojangas	CN	Henan	34.673	112.437	1391
+Luoyang	Luojango	CN	Henan	34.673	112.437	1391
+Luoyang	lu'oyanga	CN	Henan	34.673	112.437	1391
+Luoyang	luo yang	CN	Henan	34.673	112.437	1391
+Luoyang	luo yang shi	CN	Henan	34.673	112.437	1391
+Milan	Lungsod ng Milano	IT	Lombardy	45.464	9.190	1371
+Lianjiang	Lunkong	CN	Guangdong	21.647	110.282	1363
+Liupanshui	Luc Ban Thuy	CN	Guizhou	26.594	104.833	1321
+Luohe		CN	Henan	33.574	114.033	1295
+Luohe	Lui-ho-chhi	CN	Henan	33.574	114.033	1295
+Luohe	Luo-che	CN	Henan	33.574	114.033	1295
+Luohe	Luokhe	CN	Henan	33.574	114.033	1295
+Luohe	luo he	CN	Henan	33.574	114.033	1295
+Luohe	luo he shi	CN	Henan	33.574	114.033	1295
+Kananga	Lulua	CD	Kasai-Central	-5.896	22.417	1272
+Kananga	Luluabourg	CD	Kasai-Central	-5.896	22.417	1272
+Kananga	Luluaburg	CD	Kasai-Central	-5.896	22.417	1272
+Changzhi	Lu'an	CN	Shanxi	36.184	113.105	1215
+Changzhi	Lu'anfu	CN	Shanxi	36.184	113.105	1215
+Changzhi	lu an fu	CN	Shanxi	36.184	113.105	1215
+Luohu District		CN	Guangdong	22.547	114.131	1144
+Longyan	Lung-jen	CN	Fujian	25.075	117.018	1025
+Longyan	Lung-ngang	CN	Fujian	25.075	117.018	1025
+Longyan	Lung-yen	CN	Fujian	25.075	117.018	1025
+Longyan	Lung-yen-hsien	CN	Fujian	25.075	117.018	1025
+Longyan	Lungyenchow	CN	Fujian	25.075	117.018	1025
+Longyan	Lunujan'	CN	Fujian	25.075	117.018	1025
+Longyan	lung-yen si	CN	Fujian	25.075	117.018	1025
+Köln	Lungsod ng Cologne	DE	North Rhine-Westphalia	50.933	6.950	1025
+Zamboanga	Lungsod ng Zamboanga	PH	Zamboanga Peninsula	6.910	122.074	1019
+Luzhou		CN	Sichuan	28.890	105.426	999
+Luzhou	Lu-chou	CN	Sichuan	28.890	105.426	999
+Luzhou	Lu-chou-shih	CN	Sichuan	28.890	105.426	999
+Luzhou	Lu-ciu	CN	Sichuan	28.890	105.426	999
+Luzhou	Lu-cou	CN	Sichuan	28.890	105.426	999
+Luzhou	Lu-hsien	CN	Sichuan	28.890	105.426	999
+Luzhou	Luchow	CN	Sichuan	28.890	105.426	999
+Luzhou	Luchzhou	CN	Sichuan	28.890	105.426	999
+Luzhou	Ludzhou	CN	Sichuan	28.890	105.426	999
+Luzhou	Ludzou	CN	Sichuan	28.890	105.426	999
+Luzhou	Lutsjou	CN	Sichuan	28.890	105.426	999
+Luzhou	lu zhou	CN	Sichuan	28.890	105.426	999
+Luzhou	lu zhou shi	CN	Sichuan	28.890	105.426	999
+Luzhou	lujeou si	CN	Sichuan	28.890	105.426	999
+Rosario	luo sa li ao	AR	Santa Fe	-32.947	-60.639	948
+Rosario	luo sha li ao	AR	Santa Fe	-32.947	-60.639	948
+São Luís	Luís	BR	Maranhão	-2.530	-44.303	917
+Qiqihar	Lung-chiang	CN	Heilongjiang	47.339	123.962	882
+Qiqihar	Lung-chiang-hsien	CN	Heilongjiang	47.339	123.962	882
+Qiqihar	Lungkiang	CN	Heilongjiang	47.339	123.962	882
+Rotterdam	lu te dan	NL	South Holland	51.922	4.479	868
+Turin	Lungsod ng Turino	IT	Piedmont	45.070	7.687	847
+San Francisco	Lungsod ng San Francisco	US	California	37.775	-122.419	828
+Cagayan de Oro	Lungsod ng Cagayan de Oro	PH	Northern Mindanao	8.482	124.647	742
+San Luis Potosí	Luis Potosí	MX	San Luis Potosí	22.152	-100.971	723
+Shizuoka	Lungsod ng Shizuoka	JP	Shizuoka	34.983	138.383	693
+Sevilla	Lungsod ng Sevilla	ES	Andalusia	37.383	-5.973	687
+Oklahoma City	Lungsod ng Oklahoma	US	Oklahoma	35.468	-97.516	681
+Athens	Lungsod ng Athina	GR	Attica	37.984	23.728	664
+Zagreb	Lungsod ng Zagreb	HR	Zagreb	45.814	15.978	664
+Helsinki	Lungsod ng Helsinki	FI	Uusimaa	60.170	24.935	659
+Las Vegas	Lungsod ng Las Vegas	US	Nevada	36.175	-115.137	642
+Łódź	Luc	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	Ludz	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	Luz	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	luo ci	PL	Łódź Voivodeship	51.771	19.474	640
+Łódź	luo zi	PL	Łódź Voivodeship	51.771	19.474	640
+Djibouti	Lungsod ng Djibouti	DJ	Djibouti	11.589	43.145	627
+Louisville	Ludovicopolis	US	Kentucky	38.254	-85.759	624
+Louisville	Luisvil	US	Kentucky	38.254	-85.759	624
+Louisville	Luisvilis	US	Kentucky	38.254	-85.759	624
+Louisville	Luisvill	US	Kentucky	38.254	-85.759	624
+Louisville	Luivil	US	Kentucky	38.254	-85.759	624
+Louisville	Luivila	US	Kentucky	38.254	-85.759	624
+Louisville	Lujzvill	US	Kentucky	38.254	-85.759	624
+Louisville	lu yi wei er	US	Kentucky	38.254	-85.759	624
+Louisville	lu'ivhila	US	Kentucky	38.254	-85.759	624
+Louisville	lu-ibil	US	Kentucky	38.254	-85.759	624
+Louisville	lu-ijeubil	US	Kentucky	38.254	-85.759	624
+Louisville	lubhala	US	Kentucky	38.254	-85.759	624
+Louisville	luisvili	US	Kentucky	38.254	-85.759	624
+Louisville	luizvili	US	Kentucky	38.254	-85.759	624
+Louisville	luy s will	US	Kentucky	38.254	-85.759	624
+Louisville	luyivil	US	Kentucky	38.254	-85.759	624
+Lubango		AO	Huíla	-14.917	13.492	601
+Lubango	Lubangas	AO	Huíla	-14.917	13.492	601
+Lubango	lu ban ge	AO	Huíla	-14.917	13.492	601
+Lubango	lubang-gu	AO	Huíla	-14.917	13.492	601
+Lubango	lubanigo	AO	Huíla	-14.917	13.492	601
+Luancheng		CN	Hebei	37.885	114.646	597
+Luancheng	Luan'chehn	CN	Hebei	37.885	114.646	597
+Luancheng	Luan'chen	CN	Hebei	37.885	114.646	597
+Luancheng	Luan-ch'eng-ch'eng-kuan	CN	Hebei	37.885	114.646	597
+Luancheng	Luan-ch'eng-hsien	CN	Hebei	37.885	114.646	597
+Luancheng	luan cheng	CN	Hebei	37.885	114.646	597
+Kagoshima	lu er dao	JP	Kagoshima	31.567	130.550	595
+Kagoshima	lu er dao shi	JP	Kagoshima	31.567	130.550	595
+Kagoshima	lu r dao shi	JP	Kagoshima	31.567	130.550	595
+Zhangzhou	Lung-ch'i	CN	Fujian	24.513	117.656	590
+Zhangzhou	Lung-ch'i-hsien-ch'eng	CN	Fujian	24.513	117.656	590
+Zhangzhou	Lungki	CN	Fujian	24.513	117.656	590
+Zhangzhou	Lunki	CN	Fujian	24.513	117.656	590
+Chuxiong	Luchengzhen	CN	Yunnan	25.036	101.546	555
+Tucson	Lucson	US	Arizona	32.222	-110.926	543
+Ji’an	Luling	CN	Jiangxi	27.117	114.979	539
+Québec	Lungsod ng Quebec	CA	Quebec	46.812	-71.215	532
+Lyon	Lugdunum	FR	Auvergne-Rhône-Alpes	45.749	4.848	521
+Ruiru	lu yi lu	KE	Kiambu County	-1.147	36.961	490
+Raleigh	luo li	US	North Carolina	35.772	-78.639	482
+Imus	Lungsod ng Imus	PH	Calabarzon	14.430	120.937	482
+Kansas City	Lungsod ng Kansas	US	Missouri	39.100	-94.579	475
+Mandaluyong City	Lungsod ng Mandaluyong	PH	National Capital Region	14.583	121.041	466
+Bacolod City	Lungsod ng Bacolod	PH	Western Visayas	10.667	122.950	455
+Bei’an	Lungchen	CN	Heilongjiang	48.267	126.600	436
+Tel Aviv	Lungsod ng Tel Aviv-Yafo	IL	Tel Aviv	32.081	34.781	433
+Luxor		EG	Luxor	25.699	32.642	422
+Luxor	Lucsar	EG	Luxor	25.699	32.642	422
+Luxor	Luksor	EG	Luxor	25.699	32.642	422
+Luxor	Luksor shaary	EG	Luxor	25.699	32.642	422
+Luxor	Luksora	EG	Luxor	25.699	32.642	422
+Luxor	Luksoras	EG	Luxor	25.699	32.642	422
+Luxor	Luksoro	EG	Luxor	25.699	32.642	422
+Luxor	Luqsor	EG	Luxor	25.699	32.642	422
+Luxor	Luxor- alaqsr	EG	Luxor	25.699	32.642	422
+Luxor	Luxor- الأقصر	EG	Luxor	25.699	32.642	422
+Luxor	lugsoleu	EG	Luxor	25.699	32.642	422
+Luxor	luksori	EG	Luxor	25.699	32.642	422
+London	lun dui	CA	Ontario	42.983	-81.233	422
+London	lun dun	CA	Ontario	42.983	-81.233	422
+Zürich	Lungsod ng Zuerich	CH	Zurich	47.367	8.550	415
+Zürich	Lungsod ng Zürich	CH	Zurich	47.367	8.550	415
+Luhansk		UA	Luhansk	48.568	39.306	398
+Luhansk	Lugan'sk	UA	Luhansk	48.568	39.306	398
+Luhansk	Lugans'k	UA	Luhansk	48.568	39.306	398
+Luhansk	Lugansk	UA	Luhansk	48.568	39.306	398
+Luhansk	Luganskaj	UA	Luhansk	48.568	39.306	398
+Luhansk	Luhans'k	UA	Luhansk	48.568	39.306	398
+Luhansk	Luhanska	UA	Luhansk	48.568	39.306	398
+Luhansk	Luhanskas	UA	Luhansk	48.568	39.306	398
+Luhansk	Luhansko	UA	Luhansk	48.568	39.306	398
+Luhansk	Luhanszk	UA	Luhansk	48.568	39.306	398
+Luhansk	Lukanskʻ	UA	Luhansk	48.568	39.306	398
+Luhansk	Lukhansk	UA	Luhansk	48.568	39.306	398
+Luhansk	Luqansk	UA	Luhansk	48.568	39.306	398
+Luhansk	lu gan si ke	UA	Luhansk	48.568	39.306	398
+Luhansk	luhansikeu	UA	Luhansk	48.568	39.306	398
+Luhansk	luugaanitat	UA	Luhansk	48.568	39.306	398
+Lobito	Lubitu	AO	Benguela	-12.364	13.536	393
+Lobito	luo bi tuo	AO	Benguela	-12.364	13.536	393
+Rohtak	luo he ta ke	IN	Haryana	28.894	76.589	374
+Rustenburg	luseutenbeogeu	ZA	North West	-25.668	27.242	374
+Florence	Lungsod ng Florencia	IT	Tuscany	43.779	11.246	367
+San Jose del Monte	Lungsod ng San Jose del Monte	PH	Central Luzon	14.814	121.045	358
+Bacoor	Lungsod ng Bacoor	PH	Calabarzon	14.459	120.939	357
+Alicante	Lucentum	ES	Valencia	38.345	-0.481	349
+Logan City	luo gen shi	AU	Queensland	-27.639	153.109	345
+Cabanatuan City	Lungsod ng Cabanatuan	PH	Central Luzon	15.486	120.966	344
+Iligan	Lungsod ng Iligan	PH	Northern Mindanao	8.229	124.243	343
+Lublin		PL	Lublin	51.251	22.570	336
+Lublin	Lu-pu-lim	PL	Lublin	51.251	22.570	336
+Lublin	Lubblinu	PL	Lublin	51.251	22.570	336
+Lublin	Lubliin	PL	Lublin	51.251	22.570	336
+Lublin	Lublina	PL	Lublin	51.251	22.570	336
+Lublin	Lublino	PL	Lublin	51.251	22.570	336
+Lublin	Lublinum	PL	Lublin	51.251	22.570	336
+Lublin	Lueblin	PL	Lublin	51.251	22.570	336
+Lublin	Luplin	PL	Lublin	51.251	22.570	336
+Lublin	lu bu lin	PL	Lublin	51.251	22.570	336
+Lublin	lub lin	PL	Lublin	51.251	22.570	336
+Lublin	lubalina	PL	Lublin	51.251	22.570	336
+Lublin	lubeullin	PL	Lublin	51.251	22.570	336
+Lublin	lubilini	PL	Lublin	51.251	22.570	336
+Lublin	lublini	PL	Lublin	51.251	22.570	336
+Ciudad Victoria	Lungsod ng Victoria	MX	Tamaulipas	23.741	-99.144	332
+Mandaue City	Lungsod ng Mandaue	PH	Central Visayas	10.324	123.922	331
+Ciudad Obregón	Lungsod ng Obregon	MX	Sonora	27.486	-109.941	329
+Roodepoort	lu de pu te	ZA	Gauteng	-26.163	27.872	326
+Butuan	Lungsod ng Butuan	PH	Caraga	8.949	125.544	310
+Cabuyao	Lungsod ng Cabuyao	PH	Calabarzon	14.273	121.126	309
+Rosetta	luo sai ta	EG	Beheira	31.400	30.417	302
+Valladolid	Lungsod ng Valladolid	ES	Castille and León	41.655	-4.724	301
+Biñan	Lungsod ng Binan	PH	Calabarzon	14.343	121.081	300
+Rufisque	lu fei si ke	SN	Dakar	14.715	-17.273	295
+Haifa	Lungsod ng Hefa	IL	Haifa	32.813	34.999	285
+Strasbourg	Lungsod ng Strasbourg	FR	Grand Est	48.584	7.746	275
+Loja	luo ha	EC	Loja	-3.993	-79.204	274
+Luena		AO	Moxico	-11.783	19.917	274
+Luena	Luehna	AO	Moxico	-11.783	19.917	274
+Luena	Luene	AO	Moxico	-11.783	19.917	274
+Luena	Luso	AO	Moxico	-11.783	19.917	274
+Luena	Luzo	AO	Moxico	-11.783	19.917	274
+Luena	lu ai na	AO	Moxico	-11.783	19.917	274
+Luena	lu'ena	AO	Moxico	-11.783	19.917	274
+Luena	luwena	AO	Moxico	-11.783	19.917	274
+Luena	luyena	AO	Moxico	-11.783	19.917	274
+Turpan	Lukchun	CN	Xinjiang	42.948	89.179	273
+Rourkela	lu ji la	IN	Odisha	22.225	84.864	273
+Baguio	Lungsod ng Baguio	PH	Cordillera	16.416	120.593	273
+Ljubljana	Lubian-a	SI	Ljubljana	46.051	14.505	272
+Ljubljana	Lubiana	SI	Ljubljana	46.051	14.505	272
+Ljubljana	Lubiane	SI	Ljubljana	46.051	14.505	272
+Ljubljana	Lubiann-a	SI	Ljubljana	46.051	14.505	272
+Ljubljana	Lubjana	SI	Ljubljana	46.051	14.505	272
+Ljubljana	Lublan	SI	Ljubljana	46.051	14.505	272
+Ljubljana	Lublana	SI	Ljubljana	46.051	14.505	272
+Ljubljana	Lubliano	SI	Ljubljana	46.051	14.505	272
+Ljubljana	Lubljana	SI	Ljubljana	46.051	14.505	272
+Ljubljana	Luebiana	SI	Ljubljana	46.051	14.505	272
+Ljubljana	Lueblaen	SI	Ljubljana	46.051	14.505	272
+Ljubljana	Lueblana	SI	Ljubljana	46.051	14.505	272
+Ljubljana	lu bu er ya na	SI	Ljubljana	46.051	14.505	272
+Ljubljana	lub li ya na	SI	Ljubljana	46.051	14.505	272
+Longling County	Lunlin Kountij	CN	Yunnan	24.587	98.689	270
+Malolos	Lungsod ng Malolos	PH	Central Luzon	14.844	120.810	270
+Hulan Ergi	Lung-chiang	CN	Heilongjiang	47.204	123.633	265
+Aachen	Lungsod ng Aachen	DE	North Rhine-Westphalia	50.777	6.083	265
+Donghai	Lu-feng-hsien	CN	Guangdong	22.946	115.642	265
+Donghai	Lu-feng-hsien-ch'eng	CN	Guangdong	22.946	115.642	265
+Donghai	Lufeng	CN	Guangdong	22.946	115.642	265
+Donghai	Lufung	CN	Guangdong	22.946	115.642	265
+Donghai	Lukfung	CN	Guangdong	22.946	115.642	265
+Donghai	lu feng	CN	Guangdong	22.946	115.642	265
+Jardim Sao Luis	Luis	BR	São Paulo	-23.681	-46.739	259
+Tacloban	Lungsod ng Tacloban	PH	Eastern Visayas	11.243	125.005	259
+Los Mochis	luo si mo qi si	MX	Sinaloa	25.791	-108.998	257
+Oaxaca	Lungsod ng Oaxaca	MX	Oaxaca	17.060	-96.725	255
+Los Teques	luo si te ke si	VE	Miranda	10.350	-67.043	252
+San Fernando	Lungsod ng San Fernando	PH	Central Luzon	15.034	120.684	251
+Navotas	Lungsod ng Navotas	PH	National Capital Region	14.667	120.950	249
+Lubbock		US	Texas	33.578	-101.855	249
+Lubbock	Lubuk	US	Texas	33.578	-101.855	249
+Rivne	luo fu nuo	UA	Rivne Oblast	50.620	26.237	244
+Ormoc	Lungsod ng Ormoc	PH	Eastern Visayas	11.006	124.608	239
+Lubuklinggau		ID	South Sumatra	-3.295	102.861	234
+Lubuklinggau	Lubuklingau	ID	South Sumatra	-3.295	102.861	234
+Lubuklinggau	Lubuklinggao	ID	South Sumatra	-3.295	102.861	234
+Granada	Lungsod ng Granada	ES	Andalusia	37.188	-3.607	234
+Lucena		PH	Calabarzon	13.931	121.617	229
+Lucena	Lucena City	PH	Calabarzon	13.931	121.617	229
+Lucena	Lucena Lakanbalen	PH	Calabarzon	13.931	121.617	229
+Lucena	Lungsod ng Lucena	PH	Calabarzon	13.931	121.617	229
+Lucena	Lusena	PH	Calabarzon	13.931	121.617	229
+Lucena	lu sai na	PH	Calabarzon	13.931	121.617	229
+Luton		GB	England	51.880	-0.417	225
+Luton	Lutonas	GB	England	51.880	-0.417	225
+Luton	Lutono	GB	England	51.880	-0.417	225
+Luton	Lutun	GB	England	51.880	-0.417	225
+Luton	lu dun	GB	England	51.880	-0.417	225
+Luton	luteon	GB	England	51.880	-0.417	225
+NIA Valencia	Lungsod ng Valencia	PH	Northern Mindanao	7.906	125.094	224
+Puerto Princesa	Lungsod ng Puerto Princesa	PH	Mimaropa	9.739	118.735	223
+Luziânia		BR	Goiás	-16.253	-47.950	221
+Luziânia	Luzilandia	BR	Goiás	-16.253	-47.950	221
+Olongapo	Lungsod ng Olongapo	PH	Central Luzon	14.829	120.283	221
+Banja Luka	Luka	BA	Srpska	44.779	17.206	221
+Santa Luzia	Luzia	BR	Minas Gerais	-19.770	-43.851	219
+Ciudad Acuña	Lungsod ng Acuna	MX	Coahuila	29.323	-100.952	216
+Lutsk		UA	Volyn	50.758	25.350	216
+Lutsk	Luc'k	UA	Volyn	50.758	25.350	216
+Lutsk	Luceoria	UA	Volyn	50.758	25.350	216
+Lutsk	Lucioria	UA	Volyn	50.758	25.350	216
+Lutsk	Luck	UA	Volyn	50.758	25.350	216
+Lutsk	Luckas	UA	Volyn	50.758	25.350	216
+Lutsk	Lucko	UA	Volyn	50.758	25.350	216
+Lutsk	Lucʻk	UA	Volyn	50.758	25.350	216
+Lutsk	Luts'k	UA	Volyn	50.758	25.350	216
+Lutsk	Luzk	UA	Volyn	50.758	25.350	216
+Lutsk	lu ci ke	UA	Volyn	50.758	25.350	216
+Lutsk	lutskʼi	UA	Volyn	50.758	25.350	216
+Salt Lake City	Lungsod ng Salt Lake	US	Utah	40.761	-111.891	216
+Longgang	Lun-kong	CN	Guangdong	22.723	114.263	215
+Longgang	Lung-kang	CN	Guangdong	22.723	114.263	215
+Longgang	Lung-kang-hsu	CN	Guangdong	22.723	114.263	215
+Longgang	Lungan	CN	Guangdong	22.723	114.263	215
+Longgang	Lungkonghu	CN	Guangdong	22.723	114.263	215
+Longgang	lung-gang gu	CN	Guangdong	22.723	114.263	215
+Lübeck		DE	Schleswig-Holstein	53.869	10.687	212
+Lübeck	Lubeca	DE	Schleswig-Holstein	53.869	10.687	212
+Lübeck	Lubecca	DE	Schleswig-Holstein	53.869	10.687	212
+Lübeck	Lubeck Hansestadt	DE	Schleswig-Holstein	53.869	10.687	212
+Lübeck	Lubeka	DE	Schleswig-Holstein	53.869	10.687	212
+Lübeck	Lubeko	DE	Schleswig-Holstein	53.869	10.687	212
+Lübeck	Luebeca	DE	Schleswig-Holstein	53.869	10.687	212
+Lübeck	Luebeck	DE	Schleswig-Holstein	53.869	10.687	212
+Lübeck	lu bei ke	DE	Schleswig-Holstein	53.869	10.687	212
+Lübeck	lux bekh	DE	Schleswig-Holstein	53.869	10.687	212
+Luojiang		CN	Sichuan	31.305	104.505	212
+Luojiang	Luoczjan	CN	Sichuan	31.305	104.505	212
+Luojiang	luo jiang	CN	Sichuan	31.305	104.505	212
+Rochester	luo che si te	US	New York	43.155	-77.616	210
+La Romana	luo ma na	DO	La Romana	18.423	-68.966	208
+Pamplona	Lungsod ng Irunea	ES	Navarre	42.817	-1.643	208
+Toledo	Lungsod ng Toledo	PH	Central Visayas	10.377	123.639	207
+Pagadian	Lungsod ng Pagad	PH	Zamboanga Peninsula	7.826	123.437	206
+Cabo San Lucas	Lucas	MX	Baja California Sur	22.891	-109.912	203
+Lusail		QA	Al Daayen	25.418	51.508	199
+Rostock	luo si tuo ke	DE	Mecklenburg-Vorpommern	54.089	12.140	198
+Lushui		CN	Yunnan	25.823	98.859	197
+Lushui	Lushuj	CN	Yunnan	25.823	98.859	197
+Lushui	lu shui shi	CN	Yunnan	25.823	98.859	197
+Liège	Luettich	BE	Wallonia	50.634	5.567	195
+Liège	Luik	BE	Wallonia	50.634	5.567	195
+Liège	Luttich	BE	Wallonia	50.634	5.567	195
+Liège	Lutych	BE	Wallonia	50.634	5.567	195
+Liège	Luuk	BE	Wallonia	50.634	5.567	195
+Luanshya		ZM	Copperbelt	-13.137	28.417	193
+Luanshya	Luansh'ja	ZM	Copperbelt	-13.137	28.417	193
+Luanshya	Luansha	ZM	Copperbelt	-13.137	28.417	193
+Luanshya	Luanshyo	ZM	Copperbelt	-13.137	28.417	193
+Luanshya	Luansija	ZM	Copperbelt	-13.137	28.417	193
+Luanshya	lu an xia	ZM	Copperbelt	-13.137	28.417	193
+Luanshya	luansya	ZM	Copperbelt	-13.137	28.417	193
+Tottori-shi	Lungsod ng Tottori	JP	Tottori	35.500	134.233	188
+San Luis Río Colorado	Luis Río Colorado	MX	Sonora	32.456	-114.770	177
+Saint-Étienne	Lungsod ng Saint-Etienne	FR	Auvergne-Rhône-Alpes	45.434	4.390	176
+Naga	Lungsod ng Naga	PH	Bicol Region	13.619	123.181	175
+Klaipėda	Lungsod ng Klaipeda	LT	Klaipėda County	55.707	21.139	172
+Lyublino	Lublino	RU	Moscow	55.677	37.760	172
+Dagupan	Lungsod ng Dagupan	PH	Ilocos	16.043	120.333	171
+San Luis	Luis	AR	San Luis	-33.291	-66.325	170
+Tuguegarao	Lungsod ng Tuguegarao	PH	Cagayan Valley	17.616	121.723	167
+Port Saint Lucie	Lucie	US	Florida	27.294	-80.350	165
+Ludwigshafen am Rhein		DE	Rheinland-Pfalz	49.481	8.446	163
+Ludwigshafen am Rhein	Ludovici Portus Rhenanus	DE	Rheinland-Pfalz	49.481	8.446	163
+Ludwigshafen am Rhein	Ludvigskhafen	DE	Rheinland-Pfalz	49.481	8.446	163
+Ludwigshafen am Rhein	Ludvigskhafen na Rajni	DE	Rheinland-Pfalz	49.481	8.446	163
+Ludwigshafen am Rhein	Ludwichshafe	DE	Rheinland-Pfalz	49.481	8.446	163
+Ludwigshafen am Rhein	Ludwigshafen sul Reno	DE	Rheinland-Pfalz	49.481	8.446	163
+Ludwigshafen am Rhein	Luedviqshafen	DE	Rheinland-Pfalz	49.481	8.446	163
+Ludwigshafen am Rhein	Lüdviqshafen	DE	Rheinland-Pfalz	49.481	8.446	163
+Ludwigshafen am Rhein	lu de wei xi gang	DE	Rheinland-Pfalz	49.481	8.446	163
+Ludwigshafen am Rhein	ludaviksahaphena	DE	Rheinland-Pfalz	49.481	8.446	163
+Ludwigshafen am Rhein	luteubihiseuhapen	DE	Rheinland-Pfalz	49.481	8.446	163
+Robertsonpet	luo bei er te suo en pei te	IN	Karnataka	12.956	78.275	162
+Rubtsovsk	lu bu zuo fu si ke	RU	Altai Krai	51.515	81.206	161
+Rubtsovsk	lubchobseukeu	RU	Altai Krai	51.515	81.206	161
+La Gi	luo yi shi she	VN	Lam Dong	10.660	107.772	161
+Tochigi	Lungsod ng Tochigi	JP	Tochigi	36.383	139.733	159
+Salzburg	Lungsod ng Salzburg	AT	Salzburg	47.799	13.044	158
+Ussuriysk	Lungsod ng Ussurijsk	RU	Primorye	43.805	131.957	157
+Paço do Lumiar	Lumiar	BR	Maranhão	-2.532	-44.108	155
+Port Louis	lu yi gang	MU	Port Louis	-20.162	57.499	155
+Lyubertsy	Luberci	RU	Moscow Oblast	55.677	37.893	155
+Lyubertsy	Lubertsi	RU	Moscow Oblast	55.677	37.893	155
+Lyubertsy	Lubiercy	RU	Moscow Oblast	55.677	37.893	155
+Rudrapur	lu de la pu er	IN	Uttarakhand	28.980	79.400	155
+Longfeng	Lunfehn	CN	Heilongjiang	46.532	125.104	152
+Longfeng	Lung-feng	CN	Heilongjiang	46.532	125.104	152
+Longfeng	Lung-feng-shan	CN	Heilongjiang	46.532	125.104	152
+Logroño	Lucronium	ES	La Rioja	42.466	-2.451	151
+Logroño	luo ge luo ni ao	ES	La Rioja	42.466	-2.451	151
+Cagliari	Lungsod ng Cagliari	IT	Sardinia	39.231	9.119	149
+Rockford	luo ke fu de	US	Illinois	42.271	-89.094	148
+Ruda Śląska	lu da xi long si ka	PL	Silesia	50.258	18.856	146
+Ruda Śląska	ludasillongseuka	PL	Silesia	50.258	18.856	146
+Okinawa	Lungsod ng Okinawa	JP	Okinawa	26.336	127.801	143
+Lausanne	luo sang	CH	Vaud	46.516	6.633	139
+Naga	Lungsod ng Naga	PH	Central Visayas	10.209	123.758	139
+Sao Lucas	Lucas	BR	São Paulo	-23.595	-46.544	138
+Rodriguez	luo de li ge si	PH	Calabarzon	14.760	121.200	134
+Roseville	luo si wei er	US	California	38.752	-121.288	130
+Lugazi		UG	Central Region	0.368	32.938	130
+Lugazi	Lugazis	UG	Central Region	0.368	32.938	130
+Nakhon Ratchasima	Lungsod ng Nakhon Ratchasima	TH	Nakhon Ratchasima	14.971	102.102	126
+Los Ángeles	luo sang he lai si	CL	Biobio	-37.470	-72.354	125
+Leeuwarden	lu fa deng	NL	Friesland	53.203	5.810	124
+Lumajang		ID	East Java	-8.133	113.225	124
+Lumajang	Lumadjang	ID	East Java	-8.133	113.225	124
+Lumajang	Lumadzhang	ID	East Java	-8.133	113.225	124
+Luoyang		CN	Guangdong	23.162	114.273	123
+Luoyang	Luoyang Zhen	CN	Guangdong	23.162	114.273	123
+Luoyang	luo yang	CN	Guangdong	23.162	114.273	123
+Longshui	Lung-shui	CN	Chongqing	29.566	105.762	122
+Longshui	Lung-shui-chen	CN	Chongqing	29.566	105.762	122
+Longshui	Lunshuj	CN	Chongqing	29.566	105.762	122
+Siracusa	Lungsod ng Siracusa	IT	Sicily	37.075	15.287	122
+Ruse	lu sai	BG	Ruse	43.849	25.953	121
+Ruse	luse	BG	Ruse	43.849	25.953	121
+Dolisie	Lubomo	CG	Niari	-4.198	12.667	121
+Zhaoyuan	Luofeng	CN	Shandong	37.365	120.410	120
+Zhaoyuan	luo feng	CN	Shandong	37.365	120.410	120
+Leiden	Lugdunum	NL	South Holland	52.158	4.493	120
+Leiden	Lugdunum Batavorum	NL	South Holland	52.158	4.493	120
+Khlong Luang	Luang	TH	Pathum Thani	14.065	100.646	119
+Zielona Góra	lu shan cheng	PL	Lubusz	51.935	15.506	118
+Luodian		CN	Shanghai	31.416	121.334	118
+Luodian	Luodjan'	CN	Shanghai	31.416	121.334	118
+Luodian	luo dian	CN	Shanghai	31.416	121.334	118
+Rotherham	luo se lei mu	GB	England	53.430	-1.357	118
+Longjing	Lunczin	CN	Jilin	42.771	129.423	117
+Longjing	Lung-ching	CN	Jilin	42.771	129.423	117
+Longjing	Lung-ching-chen	CN	Jilin	42.771	129.423	117
+Longjing	Lung-ching-chieh	CN	Jilin	42.771	129.423	117
+Longjing	Lung-ching-shih	CN	Jilin	42.771	129.423	117
+Longjing	Lung-ching-ts'un	CN	Jilin	42.771	129.423	117
+Longjing	Luntszintsun	CN	Jilin	42.771	129.423	117
+Rouen	lu ang	FR	Normandy	49.443	1.099	116
+Rouen	luang	FR	Normandy	49.443	1.099	116
+Cavite City	Lungsod ng Kabite	PH	Calabarzon	14.484	120.899	116
+Suan Luang	Luang	TH	Bangkok	13.730	100.651	116
+Tayabas	Lungsod ng Tayabas	PH	Calabarzon	14.026	121.593	115
+Villa Lugano	Lugano	AR	Buenos Aires F.D.	-34.679	-58.473	114
+Louga	Luga	SN	Louga	15.619	-16.224	113
+Santa Lucía Cotzumalguapa	Lucía Cotzumalguapa	GT	Escuintla	14.335	-91.023	113
+Reutlingen	luo yi te lin gen	DE	Baden-Wurttemberg	48.491	9.204	113
+Rochester	luo che si te	US	Minnesota	44.022	-92.470	112
+Laoag	Lungsod ng Laoag	PH	Ilocos	18.198	120.596	112
+Herzliya	Lungsod ng Herzliyya	IL	Tel Aviv	32.166	34.825	111
+Lowell	luo e er	US	Massachusetts	42.633	-71.316	111
+Lowell	luo wei er	US	Massachusetts	42.633	-71.316	111
+Bayugan	Lungsod ng Bayugan	PH	Caraga	8.756	125.767	110
+Lucapa		AO	Luanda Norte	-8.419	20.745	110
+Lucapa	Lukapa	AO	Luanda Norte	-8.419	20.745	110
+Talisay	Lungsod ng Talisay	PH	Western Visayas	10.738	122.967	109
+Luis Eduardo Magalhães		BR	Bahia	-12.091	-45.785	108
+Luis Eduardo Magalhães	Luis Eduardo Magal'jaes	BR	Bahia	-12.091	-45.785	108
+Catbalogan	Lungsod ng Catbalogan	PH	Eastern Visayas	11.775	124.886	108
+Rayong	luo yong shi	TH	Rayong	12.681	101.258	107
+Daly City	Lungsod ng Daly	US	California	37.706	-122.462	107
+Longjiang	Lung-chiang	CN	Heilongjiang	47.336	123.196	106
+Longjiang	Lung-chiang-chen	CN	Heilongjiang	47.336	123.196	106
+Lo Prado	luo pu la duo	CL	Santiago Metropolitan	-33.444	-70.726	104
+Lewisville	Luisvil	US	Texas	33.046	-96.994	104
+Lewisville	lu-iseubil	US	Texas	33.046	-96.994	104
+Roorkee	lugki	IN	Uttarakhand	29.866	77.891	104
+Roorkee	luo ao er kai ai	IN	Uttarakhand	29.866	77.891	104
+Tongren	Lung-wu	CN	Qinghai	35.515	102.016	104
+Tongren	Lung-wu-chen	CN	Qinghai	35.515	102.016	104
+Tongren	Lung-wu-ssu	CN	Qinghai	35.515	102.016	104
+Velikiye Luki	Luki	RU	Pskov Oblast	56.341	30.544	103
+Limerick	Luimneach	IE	Munster	52.665	-8.623	102
+Kanoya	lu wu	JP	Kagoshima	31.383	130.850	101
+Kanoya	lu wu shi	JP	Kagoshima	31.383	130.850	101
+Leuven	Luven	BE	Flanders	50.880	4.701	101
+Leuven	lu wen	BE	Flanders	50.880	4.701	101
+Renton	lun dun	US	Washington	47.483	-122.217	100
+Roanoke	luo a nuo ke	US	Virginia	37.271	-79.941	100
+Luckeesarai		IN	Bihar	25.177	86.095	100
+Luckeesarai	Luckesserai	IN	Bihar	25.177	86.095	100
+Bislig	Lungsod ng Bislig	PH	Caraga	8.215	126.316	100
+Santiago de Compostela	Lungsod ng Santiago de Compostela	ES	Galicia	42.881	-8.546	100
+Roubaix	lu bei	FR	Hauts-de-France	50.694	3.175	100
+Roubaix	lube	FR	Hauts-de-France	50.694	3.175	100
+Kaiserslautern	Lutra	DE	Rheinland-Pfalz	49.443	7.772	99
+Lugo		ES	Galicia	43.010	-7.556	98
+Rochdale	luo qi dai er	GB	England	53.618	-2.155	98
+Luján		AR	Buenos Aires	-34.566	-59.115	97
+Luján	Lukhan	AR	Buenos Aires	-34.566	-59.115	97
+Luján	Luxan	AR	Buenos Aires	-34.566	-59.115	97
+Luján	lu han	AR	Buenos Aires	-34.566	-59.115	97
+Luján	lujana	AR	Buenos Aires	-34.566	-59.115	97
+Luján	lukhani	AR	Buenos Aires	-34.566	-59.115	97
+Luján	lukxwani	AR	Buenos Aires	-34.566	-59.115	97
+Lubu		CN	Guangdong	23.172	112.283	96
+Lubu	Lu-pu	CN	Guangdong	23.172	112.283	96
+Lubu	Lubu Zhen	CN	Guangdong	23.172	112.283	96
+Lubu	Luk Po	CN	Guangdong	23.172	112.283	96
+Lubu	Luk Pu	CN	Guangdong	23.172	112.283	96
+Lubu	lu bu	CN	Guangdong	23.172	112.283	96
+Lubu	lu bu zhen	CN	Guangdong	23.172	112.283	96
+Romford	luo mu fu de	GB	England	51.575	0.186	95
+Roquetas de Mar	luo ke ta si de ma er	ES	Andalusia	36.764	-2.615	95
+Kanuma	lu zhao	JP	Tochigi	36.550	139.733	95
+Kanuma	lu zhao shi	JP	Tochigi	36.550	139.733	95
+Roswell	luo si wei er	US	Georgia	34.023	-84.362	95
+Lod	Lud	IL	Central District	31.953	34.892	94
+Lod	Ludd	IL	Central District	31.953	34.892	94
+Lod	lu de	IL	Central District	31.953	34.892	94
+Ruwa	lu wa	ZW	Mashonaland East Province	-17.890	31.245	94
+Ashiya	lu wu	JP	Hyōgo	34.728	135.303	94
+Ashiya	lu wu shi	JP	Hyōgo	34.728	135.303	94
+Dipolog	Lungsod ng Dipolog	PH	Zamboanga Peninsula	8.567	123.335	94
+Carson	Lungsod ng Carson	US	California	33.831	-118.282	93
+Lucas do Rio Verde		BR	Mato Grosso	-13.071	-55.915	92
+Zhongshu	Lu-hsi	CN	Yunnan	24.517	103.767	92
+Zhongshu	Lu-hsi-hsien	CN	Yunnan	24.517	103.767	92
+Zhongshu	Lusi-hsien	CN	Yunnan	24.517	103.767	92
+Zhongshu	Luxi	CN	Yunnan	24.517	103.767	92
+Longquan	Luncjuan'	CN	Yunnan	24.672	102.161	92
+Lünen		DE	North Rhine-Westphalia	51.616	7.529	91
+Lünen	Luenen	DE	North Rhine-Westphalia	51.616	7.529	91
+Lünen	lu nen	DE	North Rhine-Westphalia	51.616	7.529	91
+Lüleburgaz		TR	Kırklareli	41.402	27.357	91
+Lüleburgaz	Lueleburgaz	TR	Kırklareli	41.402	27.357	91
+Lüleburgaz	Lule Burgas	TR	Kırklareli	41.402	27.357	91
+Luomen		CN	Gansu	34.754	105.025	90
+Luomen	luo men	CN	Gansu	34.754	105.025	90
+Lorena	luo lei na	BR	São Paulo	-22.731	-45.125	89
+Lucheng		CN	Anhui	31.234	117.281	89
+Lucheng	Lu-chiang	CN	Anhui	31.234	117.281	89
+Lucheng	Lu-chiang-hsien	CN	Anhui	31.234	117.281	89
+Lucheng	Lujiang	CN	Anhui	31.234	117.281	89
+Lucheng	Lujiang Xian	CN	Anhui	31.234	117.281	89
+Lucheng	Lukiang	CN	Anhui	31.234	117.281	89
+Lucheng	Lukiang-hsien	CN	Anhui	31.234	117.281	89
+Lucheng	lu cheng	CN	Anhui	31.234	117.281	89
+Lucheng	lu jiang xian	CN	Anhui	31.234	117.281	89
+Surigao	Lungsod ng Surigao	PH	Caraga	9.789	125.495	88
+Tagaytay	Lungsod ng Tagaytay	PH	Calabarzon	14.095	120.934	88
+Ludwigsburg		DE	Baden-Wurttemberg	48.897	9.192	88
+Ludwigsburg	Ludoviciburgum	DE	Baden-Wurttemberg	48.897	9.192	88
+Ludwigsburg	Ludvigsburg	DE	Baden-Wurttemberg	48.897	9.192	88
+Ludwigsburg	Ludwigsbourg	DE	Baden-Wurttemberg	48.897	9.192	88
+Ludwigsburg	Ludwigsburgo	DE	Baden-Wurttemberg	48.897	9.192	88
+Ludwigsburg	Luedviqsburq	DE	Baden-Wurttemberg	48.897	9.192	88
+Ludwigsburg	Luisburgo	DE	Baden-Wurttemberg	48.897	9.192	88
+Ludwigsburg	Lüdviqsburq	DE	Baden-Wurttemberg	48.897	9.192	88
+Ludwigsburg	lu de wei xi bao	DE	Baden-Wurttemberg	48.897	9.192	88
+Ludwigsburg	lud wics bur k	DE	Baden-Wurttemberg	48.897	9.192	88
+Lund		SE	Skåne	55.706	13.193	87
+Lund	Lunda	SE	Skåne	55.706	13.193	87
+Lund	Lundas	SE	Skåne	55.706	13.193	87
+Lund	Lundur	SE	Skåne	55.706	13.193	87
+Lund	lundeu	SE	Skåne	55.706	13.193	87
+Lund	lundi	SE	Skåne	55.706	13.193	87
+Lund	lunt	SE	Skåne	55.706	13.193	87
+Louis Trichardt	Luis-Trichard	ZA	Limpopo	-23.044	29.903	87
+Louis Trichardt	lu yi te li ha te	ZA	Limpopo	-23.044	29.903	87
+Dunkirk	Lungsod ng Dunkerque	FR	Hauts-de-France	51.034	2.377	86
+Rutoma	Lutoma	UG	Western Region	-0.567	30.383	86
+Melilla	Lungsod ng Melilla	ES	Melilla	35.294	-2.938	86
+Longnan	Lunnan'	CN	Gansu	33.398	104.917	86
+Longnan	lungnan si	CN	Gansu	33.398	104.917	86
+Redwood City	Lungsod ng Redwood	US	California	37.485	-122.236	85
+Tanjay	Lungsod ng Tanjay	PH	Central Visayas	9.516	123.158	85
+Derry	Lunnonderry	GB	Northern Ireland	54.998	-7.309	84
+Derry	lun dui de li cheng	GB	Northern Ireland	54.998	-7.309	84
+San Fernando	Lungsod ng San Fernando	PH	Ilocos	16.616	120.317	83
+Lodwar	luo de wa er	KE	Turkana County	3.120	35.596	83
+Rutshuru	lu qiu lu	CD	North Kivu	-1.187	29.447	83
+Malapatan	Lungsod sa Malapatan	PH	Soccsksargen	5.969	125.289	83
+Lüshun		CN	Liaoning	38.800	121.267	82
+Lüshun	Lu-shun-k'ou	CN	Liaoning	38.800	121.267	82
+Lüshun	Lu-shun-k'ou-ch'u	CN	Liaoning	38.800	121.267	82
+Lüshun	Lu-shun-shih	CN	Liaoning	38.800	121.267	82
+Lüshun	Lueshun	CN	Liaoning	38.800	121.267	82
+Lüshun	Lueshunkou	CN	Liaoning	38.800	121.267	82
+Lüshun	Lusunkchou	CN	Liaoning	38.800	121.267	82
+Lüshun	Lüshunkou	CN	Liaoning	38.800	121.267	82
+Lüshun	lu shun	CN	Liaoning	38.800	121.267	82
+Lüshun	lu shun kou qu	CN	Liaoning	38.800	121.267	82
+Lucca		IT	Tuscany	43.844	10.504	82
+Lucca	Luca	IT	Tuscany	43.844	10.504	82
+Lucca	Lucques	IT	Tuscany	43.844	10.504	82
+Lucca	Luka	IT	Tuscany	43.844	10.504	82
+Lucca	Lukka	IT	Tuscany	43.844	10.504	82
+Lucca	Lukʻkʻa	IT	Tuscany	43.844	10.504	82
+Lucca	lu ka	IT	Tuscany	43.844	10.504	82
+Luzern		CH	Lucerne	47.050	8.306	82
+Luzern	Lucern	CH	Lucerne	47.050	8.306	82
+Luzern	Lucerna	CH	Lucerne	47.050	8.306	82
+Luzern	Lucerne	CH	Lucerne	47.050	8.306	82
+Luzern	Lucerni	CH	Lucerne	47.050	8.306	82
+Luzern	Lucerno	CH	Lucerne	47.050	8.306	82
+Luzern	Luezerna	CH	Lucerne	47.050	8.306	82
+Luzern	Luxerna	CH	Lucerne	47.050	8.306	82
+Luzern	Luzerna	CH	Lucerne	47.050	8.306	82
+Luzern	lu sai en	CH	Lucerne	47.050	8.306	82
+Luzern	lucheleun	CH	Lucerne	47.050	8.306	82
+Luzern	lusarana	CH	Lucerne	47.050	8.306	82
+Luzern	lusarna	CH	Lucerne	47.050	8.306	82
+Luzern	luserini	CH	Lucerne	47.050	8.306	82
+Luzern	lutsarna	CH	Lucerne	47.050	8.306	82
+Luzern	lutserni	CH	Lucerne	47.050	8.306	82
+Rockhampton	luo kan pu dun	AU	Queensland	-23.380	150.506	81
+Lecce	Lungsod ng Lecce	IT	Apulia	40.355	18.172	81
+Lecce	Lupiae	IT	Apulia	40.355	18.172	81
+Lecce	Luppiu	IT	Apulia	40.355	18.172	81
+Lawrence	luo lun si	US	Massachusetts	42.707	-71.163	80
+Lüdenscheid		DE	North Rhine-Westphalia	51.220	7.627	79
+Lüdenscheid	Luedenscheid	DE	North Rhine-Westphalia	51.220	7.627	79
+Lüdenscheid	Luensche	DE	North Rhine-Westphalia	51.220	7.627	79
+Lüdenscheid	Lünsche	DE	North Rhine-Westphalia	51.220	7.627	79
+Lüdenscheid	lu deng sha yi de	DE	North Rhine-Westphalia	51.220	7.627	79
+Carlisle	Luel	GB	England	54.895	-2.938	78
+Luleå		SE	Norrbotten	65.584	22.155	78
+Luleå	Lula	SE	Norrbotten	65.584	22.155	78
+Luleå	Luleju	SE	Norrbotten	65.584	22.155	78
+Luleå	Luleo	SE	Norrbotten	65.584	22.155	78
+Luleå	Luulaja	SE	Norrbotten	65.584	22.155	78
+Luleå	lu lei ao	SE	Norrbotten	65.584	22.155	78
+Luleå	lule'o	SE	Norrbotten	65.584	22.155	78
+Luleå	luleʾo	SE	Norrbotten	65.584	22.155	78
+Luleå	luli'a	SE	Norrbotten	65.584	22.155	78
+Luleå	luli'o	SE	Norrbotten	65.584	22.155	78
+Luleå	lulle-o	SE	Norrbotten	65.584	22.155	78
+Huankou	Luan-k'ou	CN	Jiangsu	34.870	116.670	78
+Huankou	Luan-k'ou-chen	CN	Jiangsu	34.870	116.670	78
+Roosendaal	luo sen da er	NL	North Brabant	51.531	4.465	78
+Lubin		PL	Lower Silesia	51.401	16.201	78
+Lubin	Luben	PL	Lower Silesia	51.401	16.201	78
+Lubin	Lubina	PL	Lower Silesia	51.401	16.201	78
+Lubin	Lueben	PL	Lower Silesia	51.401	16.201	78
+Lubin	Luebin	PL	Lower Silesia	51.401	16.201	78
+Lubin	lu bin	PL	Lower Silesia	51.401	16.201	78
+Nazareth	Lungsod ng Nazaret	IL	Northern District	32.701	35.297	77
+Luxembourg		LU	Luxembourg	49.610	6.133	77
+Luxembourg	Lucemburk	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Lucilinburhuc	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Lucsamburg	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Lucsemburg	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Lueksemburg	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Lueksemburq	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luessemburgh	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luksambuur	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luksemboarch	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luksembourg	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luksemburg	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luksemburga	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luksemburgo	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luksemburgu	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luksimbur	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Lungsod ng Luksemburgo	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Lusenburgo	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Lussemborgh	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Lussemburgo	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Lussemburgu	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Lussimbork veye	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luxemboerg	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luxemborg	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luxemborj	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luxembourg City	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luxembourg by	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luxemburg	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luxemburgo	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luxemburgum	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luxembuurich	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Luxenburgo	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Lüksemburq	LU	Luxembourg	49.610	6.133	77
+Luxembourg	Lüssemburgh	LU	Luxembourg	49.610	6.133	77
+Luxembourg	lu sen bao cheng	LU	Luxembourg	49.610	6.133	77
+Luxembourg	lu sen bao shi	LU	Luxembourg	49.610	6.133	77
+Luxembourg	lugsembuleukeu	LU	Luxembourg	49.610	6.133	77
+Luxembourg	luksemaburga	LU	Luxembourg	49.610	6.133	77
+Luxembourg	luksemburgi	LU	Luxembourg	49.610	6.133	77
+La Louvière	Luparia	BE	Wallonia	50.487	4.188	77
+La Louvière	Luvier	BE	Wallonia	50.487	4.188	77
+Rueil-Malmaison	lu ai ma er mei song	FR	Île-de-France	48.877	2.190	77
+Loveland	Luvlend	US	Colorado	40.398	-105.075	75
+Rundu	lundu	NA	Kavango East	-17.918	19.773	75
+Luocheng		CN	Sichuan	29.385	104.029	74
+Luocheng	luo cheng	CN	Sichuan	29.385	104.029	74
+Rochester Hills	luo che si te shan	US	Michigan	42.658	-83.150	73
+General Roca	luo ka jiang jun shi	AR	Rio Negro	-39.033	-67.583	73
+Suva Reka	Lumthate	XK	Prizren	42.359	20.825	72
+Luohuang		CN	Chongqing	29.347	106.435	72
+Luohuang	Luohuang Zhen	CN	Chongqing	29.347	106.435	72
+Luohuang	Luohuangshi	CN	Chongqing	29.347	106.435	72
+Luohuang	luo huang	CN	Chongqing	29.347	106.435	72
+Luohuang	luo huang zhen	CN	Chongqing	29.347	106.435	72
+Lowestoft	luo si tuo fu te	GB	England	52.475	1.752	71
+Lüneburg		DE	Lower Saxony	53.251	10.415	71
+Lüneburg	Luemborg	DE	Lower Saxony	53.251	10.415	71
+Lüneburg	Lueneburg	DE	Lower Saxony	53.251	10.415	71
+Lüneburg	Luneberg	DE	Lower Saxony	53.251	10.415	71
+Lüneburg	Lunebourg	DE	Lower Saxony	53.251	10.415	71
+Lüneburg	Luneburgo	DE	Lower Saxony	53.251	10.415	71
+Lüneburg	Luneburgum	DE	Lower Saxony	53.251	10.415	71
+Lüneburg	Luneburk	DE	Lower Saxony	53.251	10.415	71
+Lüneburg	Lümborg	DE	Lower Saxony	53.251	10.415	71
+Lüneburg	lu ne bao	DE	Lower Saxony	53.251	10.415	71
+Lüneburg	lu nei bao	DE	Lower Saxony	53.251	10.415	71
+Redlands	Lugonia	US	California	34.056	-117.183	71
+Buenavista	Lungsod sa Buenavista	PH	Caraga	8.977	125.409	71
+Luquembo		AO	Malanje	-10.739	17.718	69
+Lupon		PH	Davao Region	6.898	126.010	69
+Shima	Lung-hai	CN	Fujian	24.446	117.812	68
+Roman	luo man	RO	Neamț County	46.921	26.926	68
+La Carlota	Lungsod ng La Carlota	PH	Western Visayas	10.424	122.921	68
+Luorong		CN	Guangxi	24.406	109.609	68
+Lüeyang Chengguanzhen		CN	Shaanxi	33.332	106.155	67
+Lüeyang Chengguanzhen	Lueeyang Chengguanzhen	CN	Shaanxi	33.332	106.155	67
+Lüeyang Chengguanzhen	Lueh-yang	CN	Shaanxi	33.332	106.155	67
+Lüeyang Chengguanzhen	Lueh-yang-hsien	CN	Shaanxi	33.332	106.155	67
+City of Isabela	Lungsod ng Isabela	PH	Autonomous Region in Muslim Mindanao	6.704	121.971	67
+Lushar		CN	Qinghai	36.484	101.563	67
+Lushar	Lu-sha-erh	CN	Qinghai	36.484	101.563	67
+Lushar	Lu-sha-erh-chen	CN	Qinghai	36.484	101.563	67
+Lushar	Lusha'er	CN	Qinghai	36.484	101.563	67
+Lushar	lu sha er	CN	Qinghai	36.484	101.563	67
+Rockville	luo ke wei er	US	Maryland	39.084	-77.153	67
+Liuhe	Luiho	CN	Jilin	42.285	125.745	67
+Kashima-shi	lu dao	JP	Ibaraki	35.965	140.645	67
+Kashima-shi	lu dao shi	JP	Ibaraki	35.965	140.645	67
+Rajin	luo jin	KP	Rason	42.256	130.283	66
+Rajin	luo xian	KP	Rason	42.256	130.283	66
+Luoyang		CN	Fujian	24.959	118.683	66
+Luoyang	luo yang	CN	Fujian	24.959	118.683	66
+Calapan	Lungsod ng Calapan	PH	Mimaropa	13.412	121.180	66
+Rotorua	luo tuo lu ya	NZ	Bay of Plenty	-38.139	176.245	66
+Rovaniemi	luo wa nie mi	FI	Lapland	66.499	25.689	66
+Longshan	Lung-ling	CN	Yunnan	24.601	98.704	65
+Longshan	Lung-ling-hsien	CN	Yunnan	24.601	98.704	65
+Loughborough	Lufburou	GB	England	52.767	-1.200	65
+Lingao	Lunkao	CN	Hainan	19.909	109.687	65
+Lodi	luo di	US	California	38.130	-121.272	65
+Lulou		CN	Jiangsu	34.717	116.767	64
+Lorain	luo lan	US	Ohio	41.453	-82.182	64
+Lugano		CH	Ticino	46.010	8.960	63
+Lugano	Luegan	CH	Ticino	46.010	8.960	63
+Lugano	Lugana	CH	Ticino	46.010	8.960	63
+Lugano	Luganas	CH	Ticino	46.010	8.960	63
+Lugano	Luganu	CH	Ticino	46.010	8.960	63
+Lugano	Luganum	CH	Ticino	46.010	8.960	63
+Lugano	lu jia nuo	CH	Ticino	46.010	8.960	63
+Lugano	luganea	CH	Ticino	46.010	8.960	63
+Rogers	luo jie si	US	Arkansas	36.332	-94.119	63
+Lushnjë		AL	Fier County	40.942	19.705	63
+Lushnjë	Lushne	AL	Fier County	40.942	19.705	63
+Lushnjë	Lushnja	AL	Fier County	40.942	19.705	63
+Lushnjë	Lusnje	AL	Fier County	40.942	19.705	63
+Lushnjë	lu shen nie	AL	Fier County	40.942	19.705	63
+Lushnjë	lusan'ya	AL	Fier County	40.942	19.705	63
+Lushnjë	lusanaja	AL	Fier County	40.942	19.705	63
+Lushnjë	lushiniya	AL	Fier County	40.942	19.705	63
+Lushnjë	lusyunyeo	AL	Fier County	40.942	19.705	63
+Los Andes	luo si an di si	CL	Valparaiso	-32.834	-70.598	63
+Longfeng	Lung-feng-pa	CN	Hubei	30.388	109.507	62
+Malaybalay	Lungsod ng Malaybalay	PH	Northern Mindanao	8.158	125.128	62
+Rocklin	luo ke lin	US	California	38.791	-121.236	61
+National City	Lungsod ng National	US	California	32.678	-117.099	61
+Ban Lam Luk Ka	Luk Ka	TH	Pathum Thani	13.977	100.778	61
+Longgang	Lung-k'ou	CN	Shandong	37.652	120.331	60
+Longgang	Lung-kou-shih	CN	Shandong	37.652	120.331	60
+Longgang	Lungkow	CN	Shandong	37.652	120.331	60
+Cogan	Lungsod sa Carmen	PH	Central Visayas	10.593	124.018	60
+Rosenheim	luo sen hai mu	DE	Bavaria	47.856	12.122	60
+Rüsselsheim am Main	lu sai er si hai mu	DE	Hesse	49.990	8.423	60
+Longgu	Lung-ku	CN	Jiangsu	34.903	116.807	59
+Longgu	Lung-ku-chi	CN	Jiangsu	34.903	116.807	59
+Royal Oak	luo ya er ao ke	US	Michigan	42.489	-83.145	59
+Er Roseires	luo sai lei si	SD	Blue Nile	11.866	34.387	59
+Carson City	Lungsod ng Carson	US	Nevada	39.164	-119.767	59
+Loum	Lum	CM	Littoral	4.718	9.735	59
+Lorient	luo li ang	FR	Brittany	47.748	-3.372	58
+Longtan	Lung-t'an	CN	Chongqing	28.757	108.964	58
+Lunglei		IN	Mizoram	22.892	92.742	57
+Lunglei	Lungleh	IN	Mizoram	22.892	92.742	57
+Lunglei	Lungliah	IN	Mizoram	22.892	92.742	57
+Lunglei	lun'gale'i	IN	Mizoram	22.892	92.742	57
+Lunglei	lungalai	IN	Mizoram	22.892	92.742	57
+Lunglei	lungle'i	IN	Mizoram	22.892	92.742	57
+Lunglei	lunle'i	IN	Mizoram	22.892	92.742	57
+Lunglei	lunley	IN	Mizoram	22.892	92.742	57
+Batac City	Lungsod ng Batac	PH	Ilocos	18.055	120.565	57
+Mutsu	lu ao shi	JP	Aomori	41.289	141.217	56
+Longshi	Lung-shih-chen	CN	Chongqing	30.215	106.457	56
+Roeselare	lu se la lei	BE	Flanders	50.947	3.123	56
+Roeselare	lusellale	BE	Flanders	50.947	3.123	56
+Eilat	Lungsod ng Elat	IL	Southern District	29.558	34.948	56
+Ełk	Lukas	PL	Warmia-Masuria	53.828	22.365	56
+Dibaya-Lubwe	Lubue	CD	Kwilu	-4.159	19.862	56
+Lubao		PH	Central Luzon	14.941	120.601	56
+Luau		AO	Moxico	-10.707	22.225	55
+Luau	Luao	AO	Moxico	-10.707	22.225	55
+Kalasin	Lup	TH	Kalasin	16.433	103.507	55
+Luang Prabang		LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	Luan Praban	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	Luang Phrabang	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	Luangpkhabang	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	Luangprabang	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	Luangprabangas	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	Luangprabango	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	Luanpabana	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	Luanpraban	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	lu'anga parabanga	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	lu'anga prabanga	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	luangpeulabang	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	luvan praban	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	luwaniግ ፕrabaniግ	LA	Luang Prabang Province	19.893	102.153	55
+Luang Prabang	luyam prabam	LA	Luang Prabang Province	19.893	102.153	55
+Cuango-Luzamba	Luzamba	AO	Luanda Norte	-9.146	18.045	55
+Manzhouli	Lu-pin-hsien	CN	Inner Mongolia	49.600	117.433	55
+Manzhouli	Lupin	CN	Inner Mongolia	49.600	117.433	55
+Luputa		CD	Lomami	-7.162	23.701	55
+Luojing		CN	Shanghai	31.478	121.339	54
+Luojing	Luojing Zhen	CN	Shanghai	31.478	121.339	54
+Luojing	luo jing	CN	Shanghai	31.478	121.339	54
+Luojing	luo jing zhen	CN	Shanghai	31.478	121.339	54
+Lozova	luo zuo wa	UA	Kharkiv	48.891	36.314	54
+Cathedral City	Lungsod ng Cathedral	US	California	33.780	-116.465	54
+Zhangfeng	Lung-ch'uan	CN	Yunnan	24.191	97.802	53
+Lautoka	lutokka	FJ	Western	-17.617	177.450	52
+Roskilde	luo si ji lei	DK	Zealand	55.642	12.080	52
+Zhefang	Lu-hsi	CN	Yunnan	24.267	98.283	51
+Zhefang	Lu-hsi-she-chih-chu	CN	Yunnan	24.267	98.283	51
+Logan	luo gen	US	Utah	41.735	-111.834	50
+Midori	lu shi	JP	Gunma	36.445	139.284	50
+Lusambo		CD	Sankuru	-4.975	23.444	49
+Luwero		UG	Central Region	0.849	32.473	49
+Luwuk		ID	Central Sulawesi	-0.952	122.787	48
+Lukula		CD	Sankuru	-3.869	23.883	47
+Lucaya		BS	Freeport	26.533	-78.667	47
+Lumiar		PT	Lisbon	38.775	-9.156	46
+Luebo		CD	Kasai	-5.352	21.422	45
+Lundazi		ZM	Eastern Province	-12.293	33.178	45
+Lubny		UA	Poltava	50.014	33.000	45
+Lukavac		BA	Federation of B&H	44.542	18.526	45
+Luntai		CN	Xinjiang	41.780	84.270	43
+Lugoj		RO	Timiș County	45.689	21.903	43
+Luobuqiongzi		CN	Tibet	29.167	89.250	43
+Lucena		ES	Andalusia	37.409	-4.485	42
+Luobei		CN	Heilongjiang	47.576	130.813	42
+Lubero		CD	North Kivu	-0.158	29.239	42
+Lugulu		KE	Busia County	0.393	34.304	41
+Luolong		CN	Sichuan	28.806	104.899	41
+Luga		RU	Leningradskaya Oblast'	58.739	29.848	40
+Lumut		MY	Perak	4.232	100.630	40
+Lương Bằng		VN	Hưng Yên Province	20.740	106.060	39
+Lubao		CD	Lomami	-5.388	25.749	38
+Lukwatini		ZA	Mpumalanga	-26.055	30.823	37
+Lūnāvāda		IN	Gujarat	23.128	73.610	37
+Luoqi		CN	Chongqing	29.722	106.932	37
+Lucero		ES	Madrid	40.402	-3.750	37
+Lurup		DE	Hamburg	53.593	9.877	37
+Luhuan		MO	Saint Francis Xavier	22.118	113.552	36
+Lufkin		US	Texas	31.338	-94.729	36
+Lushoto		TZ	Tanga	-4.783	38.283	34
+Lüfeng		CN	Chongqing	29.858	105.973	34
+Lüfeng	Luefeng	CN	Chongqing	29.858	105.973	34
+Luuq		SO	Gedo	3.803	42.544	34
+Lukaya		UG	Central Region	-0.113	31.854	33
+Lukhovitsy		RU	Moscow Oblast	54.977	39.044	32
+Lucera		IT	Apulia	41.505	15.339	32
+Lukyanivka		UA	Kyiv City	50.466	30.476	31
+Lumding Railway Colony		IN	Assam	25.749	93.170	31
+Lucban		PH	Calabarzon	14.114	121.556	31
+Lupeni		RO	Hunedoara County	45.360	23.238	30
+Łuków		PL	Lublin	51.929	22.380	30
+Luís Correia		BR	Piauí	-2.879	-41.667	30
+Lumbang		PH	Calabarzon	14.297	121.460	30
+Luzhniki		RU	Moscow	55.716	37.554	30
+Luoyu		CN	Gansu	33.841	105.231	30
+Lukuledi		TZ	Mtwara	-10.567	38.800	30
+Luwingu		ZM	Northern Province	-10.262	29.927	28
+Luotian		CN	Chongqing	30.516	108.559	28
+Lucas		BR	Mato Grosso	-16.333	-55.933	28
+Luruaco		CO	Atlántico	10.617	-75.151	28
+Lübbecke		DE	North Rhine-Westphalia	52.307	8.614	27
+Lübbecke	Luebbecke	DE	North Rhine-Westphalia	52.307	8.614	27
+Lunel		FR	Occitanie	43.678	4.136	27
+Luboń		PL	Greater Poland	52.347	16.893	26
+Lundu		MY	Sarawak	1.674	109.852	26
+Lubalo		AO	Luanda Norte	-9.154	19.281	26
+Luotang		CN	Gansu	33.068	105.265	26
+Luján de Cuyo		AR	Mendoza	-33.039	-68.880	26
+Luzilândia		BR	Piauí	-3.458	-42.370	26
+Luénoufla		CI	Sassandra-Marahoue	7.072	-6.241	25
+Luanda		GW	Bissau	11.879	-15.600	25
+Lučenec		SK	Banská Bystrica Region	48.332	19.667	25
+Luchingu		TZ	Mtwara	-10.900	39.333	25
+Lushan		CN	Guizhou	26.650	107.783	25
+Lucento		IT	Piedmont	45.106	7.656	25
+Luoping		CN	Chongqing	31.207	110.087	25
+Lustenau		AT	Vorarlberg	47.426	9.659	25
+Ludwigsfelde		DE	Brandenburg	52.303	13.254	24
+Lüdinghausen		DE	North Rhine-Westphalia	51.768	7.444	24
+Lüdinghausen	Luedinghausen	DE	North Rhine-Westphalia	51.768	7.444	24
+Luhe		CN	Gansu	34.009	105.340	24
+Lubliniec		PL	Silesia	50.669	18.684	24
+Lumezzane		IT	Lombardy	45.648	10.265	24
+Luninyets		BY	Brest	52.249	26.801	23
+Lütgendortmund		DE	North Rhine-Westphalia	51.499	7.348	23
+Lütgendortmund	Luetgendortmund	DE	North Rhine-Westphalia	51.499	7.348	23
+Lubartów		PL	Lublin	51.460	22.610	23
+Lunsar		SL	Northern Province	8.684	-12.535	22
+Lubań		PL	Lower Silesia	51.120	15.288	22
+Ludlow		US	Massachusetts	42.160	-72.476	22
+Luchegorsk		RU	Primorye	46.445	134.293	22
+Lumberton		US	North Carolina	34.618	-79.010	22
+Lusaka West		ZM	Lusaka Province	-15.319	28.110	22
+Luckenwalde		DE	Brandenburg	52.090	13.168	22
+Lunéville		FR	Grand Est	48.593	6.494	22
+Lusan		DE	Thuringia	50.844	12.065	22
+Lugo		IT	Emilia-Romagna	44.421	11.911	21
+Lumamē		ET	Amhara	10.250	37.933	21
+Lucélia		BR	São Paulo	-21.720	-51.019	20
+Lucala		AO	Cuanza Norte	-9.273	15.252	19
+Lukulu		ZM	Western Province	-14.371	23.242	19
+Lutz		US	Florida	28.151	-82.461	19
+Lumphat		KH	Ratanakiri	13.491	106.980	19
+Lunas		MY	Kedah	5.431	100.530	18
+Lubata		TZ	Morogoro	-6.100	37.450	18
+Luz		BR	Minas Gerais	-19.801	-45.686	18
+Lucé		FR	Centre-Val de Loire	48.437	1.464	18
+Lugu		TW	Taiwan	23.746	120.752	18
+Luganville		VU	Sanma	-15.520	167.162	18
+Luduş		RO	Mureș County	46.483	24.100	17
+Lutuhyne		UA	Luhansk	48.404	39.213	17
+Lugoba		TZ	Pwani	-6.450	38.333	17
+Lukut		MY	Negeri Sembilan	2.570	101.833	16
+Lutes Mountain		CA	New Brunswick	46.146	-64.908	16
+Lutherville-Timonium		US	Maryland	39.440	-76.611	16
+Lubnjow		DE	Brandenburg	51.862	13.952	16
+Lucan		IE	Leinster	53.357	-6.449	15
+Ludvika		SE	Dalarna	60.150	15.188	15
+Lüderitz		NA	Karas Region	-26.648	15.154	15
+Lukolela		CD	Équateur	-1.060	17.182	15
+Lubsko		PL	Lubusz	51.785	14.972	15
+Luoyun		CN	Chongqing	29.781	107.598	15
+Lusacan		PH	Calabarzon	13.955	121.345	15
+Luéhouan		CI	Sassandra-Marahoue	6.299	-6.771	15
+Lubin		DE	Brandenburg	51.938	13.888	15
+Luchenza		MW	Southern Region	-16.007	35.309	14
+Luk Yeung		HK	Tsuen Wan	22.374	114.119	14
+Lusciano		IT	Campania	40.970	14.190	14
+Lugones		ES	Asturias	43.403	-5.812	14
+Lummen		BE	Flanders	50.988	5.191	14
+Lubbeek		BE	Flanders	50.883	4.839	14
+Luanda		KE	Vihiga County	0.023	34.587	13
+Lucena		BR	Paraíba	-6.900	-34.869	13
+Lutayan		PH	Soccsksargen	6.619	124.882	13
+Lukoyanov		RU	Nizhny Novgorod Oblast	55.031	44.482	13
+Luming		CN	Chongqing	29.449	108.082	13
+Lubwe		ZM	Luapula Province	-11.117	29.646	13
+Lubaczów		PL	Subcarpathia	50.157	23.123	13
+Lumberton		US	New Jersey	39.966	-74.805	13
+Lunteren		NL	Gelderland	52.085	5.622	13
+Lumberton		US	Texas	30.266	-94.200	12
+Luís Antônio		BR	São Paulo	-21.555	-47.704	12
+Luino		IT	Lombardy	46.002	8.745	12
+Luling		US	Louisiana	29.932	-90.366	12
+Ludwigslust		DE	Mecklenburg-Vorpommern	53.325	11.497	12
+Luza		RU	Kirov Oblast	60.626	47.264	12
+Luiz Alves		BR	Santa Catarina	-26.721	-48.933	12
+Lunetten		NL	Utrecht	52.062	5.135	12
+Lun Pequeño		PH	Soccsksargen	6.038	125.284	12
+Luoli		CN	Guizhou	26.346	108.939	12
+Lupiro		TZ	Morogoro	-8.383	36.667	11
+Lumaco		CL	Araucania	-38.165	-72.906	11
+Luna		PH	Western Visayas	10.969	123.242	11
+Lügde		DE	North Rhine-Westphalia	51.958	9.247	11
+Lügde	Luegde	DE	North Rhine-Westphalia	51.958	9.247	11
+Lupao		PH	Central Luzon	15.879	120.898	11
+Ludlow		GB	England	52.374	-2.713	11
+Luckau		DE	Brandenburg	51.852	13.707	10
+Luanco		ES	Asturias	43.615	-5.793	10
+Lugovoy		KZ	Zhambyl	42.942	72.761	10
+Luçon		FR	Pays de la Loire	46.455	-1.166	10
+Luanda		KE	Busia County	0.314	34.071	10
+Luzanivka		UA	Odesa	46.557	30.769	10
+Lutterworth		GB	England	52.456	-1.202	10
+Luzino		RU	Omsk Oblast	54.948	73.035	10
+Lubombo		ZM	Southern Province	-15.867	27.876	10
+Lukovit		BG	Lovech	43.200	24.167	10
+Lurate Caccivio		IT	Lombardy	45.767	8.999	10
+Lüchow		DE	Lower Saxony	52.967	11.158	10
+Lüchow	Luechow	DE	Lower Saxony	52.967	11.158	10
+Lu-uk		PH	Autonomous Region in Muslim Mindanao	5.968	121.312	10
+Lubok Antu		MY	Sarawak	1.042	111.834	10
+Lujiao		CN	Chongqing	29.134	108.285	10
+Lure		FR	Bourgogne-Franche-Comté	47.683	6.497	9
+Luoba		CN	Gansu	34.323	105.065	9
+Lubawa		PL	Warmia-Masuria	53.504	19.750	9
+Lurnea		AU	New South Wales	-33.935	150.897	9
+Luxeuil-les-Bains		FR	Bourgogne-Franche-Comté	47.817	6.365	9
+Luangwa		ZM	Lusaka Province	-15.617	30.417	9
+Luís Gomes		BR	Rio Grande do Norte	-6.414	-38.389	9
+Lunao		PH	Northern Mindanao	8.850	125.056	9
+Lukhovka		RU	Mordoviya Republic	54.148	45.257	9
+Lutry		CH	Vaud	46.502	6.686	9
+Luba		GQ	Bioko Sur	3.457	8.555	9
+Lugagnano		IT	Veneto	45.433	10.884	8
+Luquillo		PR	Luquillo	18.372	-65.717	8
+Lunino		RU	Penza Oblast	53.592	45.227	8
+Ludington		US	Michigan	43.955	-86.453	8
+Lumapas		BN		4.850	114.917	8
+Ludenberg		DE	North Rhine-Westphalia	51.257	6.865	8
+Lugau		DE	Saxony	50.738	12.749	8
+Lumbia		PH	Northern Mindanao	8.396	124.594	8
+Lulindi		TZ	Mtwara	-10.817	39.133	8
+Luna		PH	Caraga	9.737	125.498	8
+Lusk		IE	Leinster	53.527	-6.164	8
+Lugoff		US	South Carolina	34.227	-80.689	7
+Lūlamān		IR	Gilan Province	37.256	49.816	7
+Lusikisiki		ZA	Eastern Cape	-31.362	29.573	7
+Lucea		JM	Hanover	18.451	-78.174	7
+Lugait		PH	Northern Mindanao	8.341	124.259	7
+Lurugan		PH	Northern Mindanao	8.017	124.967	7
+Ludza		LV	Ludza Municipality	56.534	27.722	7
+Lützelbach		DE	Hesse	49.742	8.767	7
+Lützelbach	Luetzelbach	DE	Hesse	49.742	8.767	7
+Lucky Hills		SG		1.326	103.953	7
+Lumina		RO	Constanța County	44.283	28.567	7
+Lugus		PH	Autonomous Region in Muslim Mindanao	5.704	120.820	7
+Luís Domingues		BR	Maranhão	-1.327	-45.898	7
+Luabo		MZ	Zambezia Province	-18.393	36.105	7
+Lumbangan		PH	Calabarzon	14.052	120.667	7
+Luzino		PL	Pomerania	54.566	18.109	7
+Luncaviţa		RO	Tulcea County	45.283	28.267	7
+Luisant		FR	Centre-Val de Loire	48.429	1.474	7
+Luque		AR	Cordoba	-31.648	-63.345	7
+Ludres		FR	Grand Est	48.620	6.167	7
+Luisburgo		BR	Minas Gerais	-20.440	-42.103	7
+Lucas		US	Texas	33.084	-96.577	7
+Lutang		CN	Chongqing	29.518	108.329	7
+Luiziana		BR	Paraná	-24.286	-52.276	7
+Lung Poon Court		HK	Wong Tai Sin District	22.342	114.200	7
+Lutherville		US	Maryland	39.421	-76.626	7
+Lunca		RO	Teleorman County	43.833	24.767	6
+Lubawka		PL	Lower Silesia	50.705	16.000	6
+Lübz		DE	Mecklenburg-Vorpommern	53.463	12.029	6
+Lübz	Luebz	DE	Mecklenburg-Vorpommern	53.463	12.029	6
+Luis Moya		MX	Zacatecas	22.432	-102.249	6
+Lucieni		RO	Dâmbovița County	44.850	25.433	6
+Lutzville		ZA	Western Cape	-31.560	18.344	6
+Luislândia		BR	Minas Gerais	-16.117	-44.589	6
+Lutterbach		FR	Grand Est	47.760	7.280	6
+Luqa		MT	Luqa	35.860	14.489	6
+Lucrezia		IT	The Marches	43.773	12.940	6
+Lucas Valley-Marinwood		US	California	38.040	-122.576	6
+Luis Gil Pérez		MX	Tabasco	17.876	-93.072	6
+Luoda		CN	Gansu	33.986	103.981	6
+Lucija		SI	Municipality of Piran	45.505	13.602	6
+Lucerna		HN	Ocotepeque Department	14.558	-88.934	6
+Ludweiler-Warndt		DE	Saarland	49.221	6.812	6
+Lütjenburg		DE	Schleswig-Holstein	54.292	10.589	6
+Lütjenburg	Luetjenburg	DE	Schleswig-Holstein	54.292	10.589	6
+Lucerne Valley		US	California	34.444	-116.968	6
+Luzerna		BR	Santa Catarina	-27.133	-51.467	6
+Lunas		PH	Central Visayas	10.640	123.752	6
+Lucapon		PH	Central Luzon	15.700	119.932	6
+Ludlow		ZA	Limpopo	-24.669	31.279	6
+Luling		US	Texas	29.681	-97.647	6
+Lubang		PH	Mimaropa	13.858	120.124	6
+Lunguleţu		RO	Dâmbovița County	44.617	25.650	6
+Luco dei Marsi		IT	Abruzzo	41.959	13.473	6
+Luminárias		BR	Minas Gerais	-21.511	-44.903	6
+Lugarno		AU	New South Wales	-33.983	151.042	6
+Luster		NO	Vestland	61.443	7.460	5
+Luc-la-Primaube		FR	Occitanie	44.314	2.536	5
+Lübars		DE	State of Berlin	52.616	13.354	5
+Lübars	Luebars	DE	State of Berlin	52.616	13.354	5
+Lunca de Jos		RO	Harghita County	46.567	25.983	5
+Lunzenau		DE	Saxony	50.963	12.756	5
+Lungani		RO	Iași County	47.183	27.150	5
+Luynes		FR	Centre-Val de Loire	47.384	0.555	5
+Ludwin		PL	Lublin	51.346	22.906	5
+Ludeşti		RO	Dâmbovița County	44.867	25.233	5
+Luhačovice		CZ	Zlín	49.100	17.757	5
+Ludgeřovice		CZ	Moravian-Silesian Region	49.890	18.240	5
+Lucap		PH	Ilocos	16.190	120.002	5
+Lunca		RO	Botoșani County	47.617	26.983	5
+Lurago d'Erba		IT	Lombardy	45.751	9.218	5
+Lũng Cú		VN	Tuyen Quang	23.361	105.316	5
+Lunardelli		BR	Paraná	-24.078	-51.742	5
+Luzhany		UA	Chernivtsi	48.359	25.783	5
+Luray		US	Virginia	38.665	-78.459	5
+Lupionópolis		BR	Paraná	-22.755	-51.657	5
+Lüdersdorf		DE	Mecklenburg-Vorpommern	53.868	11.749	5
+Lüdersdorf	Luedersdorf	DE	Mecklenburg-Vorpommern	53.868	11.749	5
+Luingne		BE	Wallonia	50.740	3.236	5
+Lurah Bilut		MY	Pahang	3.665	101.889	5
+Luiziânia		BR	São Paulo	-21.676	-50.327	5
+Lustosa		PT	Porto	41.341	-8.317	5
+Luverne		US	Minnesota	43.654	-96.213	5
+Luksuhin		PH	Calabarzon	14.097	120.881	5
+Ľubica		SK	Prešov Region	49.117	20.450	5
+Luizi-Călugăra		RO	Bacău County	46.533	26.833	5
+Luhyny		UA	Zhytomyr Oblast	51.079	28.399	5
+Luisiana		PH	Calabarzon	14.185	121.511	5
+Ludlow		US	Kentucky	39.093	-84.547	5
+Luna		PH	Davao Region	7.576	125.667	5
+Lucka		DE	Thuringia	51.097	12.333	5
+Luolavuori		FI	Southwest Finland	60.433	22.281	4
+Lucas González		AR	Entre Rios	-32.384	-59.531	4
+Luckhoff		ZA	Free State	-29.750	24.788	4
+Ludgershall		GB	England	51.256	-1.622	4
+Luperón		DO	Puerto Plata	19.891	-70.962	4
+Luzzara		IT	Emilia-Romagna	44.959	10.690	4
+Lupeni		RO	Harghita County	46.383	25.217	4
+Luklukan		PH	Bicol Region	14.325	122.712	4
+Luumäki		FI	South Karelia	60.926	27.581	4
+Luumäki	Luumaeki	FI	South Karelia	60.926	27.581	4
+Lucsuhin		PH	Calabarzon	13.882	120.641	4
+Luzarches		FR	Île-de-France	49.113	2.422	4
+Lunetta-Frassino		IT	Lombardy	45.160	10.821	4
+Lumbres		FR	Hauts-de-France	50.707	2.121	4
+Lukavica		BA	Federation of B&H	44.765	18.169	4
+Lützelflüh		CH	Bern	47.008	7.692	4
+Lumas		AL	Berat County	40.818	19.994	4
+Lupércio		BR	São Paulo	-22.415	-49.817	4
+Lunca Banului		RO	Vaslui County	46.595	28.168	4
+Lumazal		PH	Soccsksargen	5.885	124.849	4
+Lübtheen		DE	Mecklenburg-Vorpommern	53.301	11.083	4
+Lübtheen	Luebtheen	DE	Mecklenburg-Vorpommern	53.301	11.083	4
+Lupşanu		RO	Călărași County	44.383	26.900	4
+Ludwigsstadt		DE	Bavaria	50.486	11.387	4
+Lubomia		PL	Silesia	50.040	18.308	4
+Lupşa		RO	Alba County	46.367	23.200	4
+Lumuyon		PH	Soccsksargen	5.916	124.787	4
+Ludesch		AT	Vorarlberg	47.200	9.783	4
+Lucciana		FR	Corsica	42.546	9.419	4
+Lumbayao		PH	Northern Mindanao	8.017	125.167	4
+Ľubotice		SK	Prešov Region	49.012	21.274	4
+Lützen		DE	Saxony-Anhalt	51.257	12.142	4
+Lützen	Luetzen	DE	Saxony-Anhalt	51.257	12.142	4
+Lungeşti		RO	Vâlcea County	44.567	24.183	4
+Luz		PT	Faro	37.092	-7.704	4
+Lukino		RU	Nizhny Novgorod Oblast	56.442	43.629	4
+Ludon-Médoc		FR	New Aquitaine	44.982	-0.604	4
+Luka-Meleshkivska		UA	Vinnytsia	49.176	28.495	4
+Lunel-Viel		FR	Occitanie	43.679	4.093	4
+Luyando		PR	Aguada	18.364	-67.157	4
+Luxia		CN	Fujian	26.930	118.807	4
+Lubicz Górny		PL	Kujawsko-Pomorskie	53.027	18.771	4
+Luhe-Wildenau		DE	Bavaria	49.584	12.149	4
+Lucrécia		BR	Rio Grande do Norte	-6.120	-37.816	3
+Luttre		BE	Wallonia	50.510	4.397	3
+Luphisi		ZA	Mpumalanga	-25.406	31.279	3
+Lueta		RO	Harghita County	46.267	25.483	3
+Ludbreg		HR	Varaždin	46.252	16.615	3
+Luwangsangbam		IN	Manipur	24.870	93.922	3
+Lucerne		US	California	36.381	-119.664	3
+Lucena del Puerto		ES	Andalusia	37.304	-6.729	3
+Lunca Cetățuii		RO	Iași County	47.097	27.563	3
+Lunca de Sus		RO	Harghita County	46.533	25.967	3
+Lutcher		US	Louisiana	30.040	-90.699	3
+Lutwyche		AU	Queensland	-27.423	153.034	3
+Lunca Corbului		RO	Arges	44.684	24.759	3
+Lubraniec		PL	Kujawsko-Pomorskie	52.542	18.833	3
+Lužianky		SK	Nitra Region	48.349	18.029	3
+Luis Llorens Torres		PR	Juana Díaz	18.057	-66.527	3
+Lugavčina		RS	Central Serbia	44.523	21.071	3
+Luterbach		CH	Solothurn	47.214	7.585	3
+Lustadt		DE	Rheinland-Pfalz	49.245	8.274	3
+Lunca Ilvei		RO	Bistrița-Năsăud County	47.367	24.983	3
+Lutkun		RU	Dagestan	41.481	47.686	3
+Luvia		FI	Satakunta	61.364	21.626	3
+Luque		ES	Andalusia	37.558	-4.280	3
+Lugaşu de Jos		RO	Bihor County	47.067	22.350	3
+Luang Namtha		LA	Loungnamtha	20.949	101.402	3
+Łużna		PL	Lesser Poland	49.713	21.046	3
+Lunga		MD	Transnistria	47.243	29.187	3
+Luzon		PH	Davao Region	6.519	126.094	3
+Lungaog		PH	Davao Region	7.529	125.688	3
+Lubień		PL	Lesser Poland	49.719	19.978	3
+Luka nad Jihlavou		CZ	Vysocina	49.374	15.702	3
+Luc-sur-Mer		FR	Normandy	49.315	-0.355	3
+Lukh		RU	Ivanovo Oblast	57.010	42.259	3
+Luyang		CN	Hunan	27.624	110.099	3
+Lukiv		UA	Volyn	51.230	24.341	3
+Lugovaya		RU	Moscow Oblast	56.050	37.483	3
+Lunca		RO	Bihor County	46.517	22.467	3
+Lutín		CZ	Olomouc Region	49.558	17.136	3
+Lucerne		US	California	39.090	-122.796	3
+Lucena		PH	Western Visayas	10.879	122.597	3
+Lütjensee		DE	Schleswig-Holstein	53.646	10.365	3
+Lukiv		UA	Volyn	51.052	25.401	3
+Lūshkān		IR	Qazvin Province	35.910	49.715	3
+Lucedale		US	Mississippi	30.925	-88.590	3
+Lugagnano Val d'Arda		IT	Emilia-Romagna	44.823	9.828	3
+Lucero		PH	Ilocos	16.405	119.912	3
+Lučko		HR	Zagreb	45.762	15.880	3
+Lugovskoy		RU	Sverdlovsk Oblast	56.958	64.529	3
+Luftkurort Arendsee		DE	Saxony-Anhalt	52.881	11.486	3
+Luchana		MX	Coahuila	25.790	-103.194	3
+Luciu		RO	Buzău County	44.967	27.083	3
+Lupac		RO	Caraș-Severin County	45.280	21.813	3
+Lužice		CZ	South Moravian	48.841	17.071	3
+Lubuagan		PH	Cordillera	17.355	121.175	3
+Lula		US	Georgia	34.388	-83.666	3
+Lusignan		FR	New Aquitaine	46.435	0.122	3
+Lubasz		PL	Greater Poland	52.852	16.523	3
+Luzerne		US	Pennsylvania	41.286	-75.901	3
+Luncaviţa		RO	Caraș-Severin County	45.083	22.267	3
+Luro		TL	Lautém	-8.543	126.833	3
+Lukonmäki		FI	Pirkanmaa	61.469	23.846	3
+Lukonmäki	Lukonmaeki	FI	Pirkanmaa	61.469	23.846	3
+Luverne		US	Alabama	31.717	-86.264	3
+Lunca		RO	Mureș County	46.850	24.567	3
+Luzinópolis		BR	Tocantins	-6.182	-47.856	3
+Lukashin		AM	Armavir	40.187	44.004	3
+Luzerne		US	Pennsylvania	39.999	-79.963	3
+Luntal		PH	Calabarzon	14.029	120.717	3
+Lucasville		US	Ohio	38.880	-82.997	3
+Lusarat		AM	Ararat	39.874	44.587	3
+Lussac-les-Châteaux		FR	New Aquitaine	46.403	0.723	3
+Lukovetskiy		RU	Arkhangelskaya	64.296	41.921	3
+Lubicz Dolny		PL	Kujawsko-Pomorskie	53.032	18.746	3
+Lūmār		IR	Ilam Province	33.565	46.814	3
+Luminiș		RO	Neamț County	46.813	26.453	3
+Lunderskov		DK	South Denmark	55.484	9.299	3
+Luisago		IT	Lombardy	45.763	9.035	3
+Lutécia		BR	São Paulo	-22.340	-50.392	3
+Luis M. Cintron		PR	Fajardo	18.300	-65.638	3
+Lubok China		MY	Melaka	2.454	102.070	3
+Lunca Mureşului		RO	Alba County	46.433	23.900	3
+Luna		PH	Cagayan Valley	16.970	121.729	3
+Luknovo		RU	Vladimir Oblast	56.180	42.040	3
+Lukavtsi		UA	Chernivtsi	48.202	25.412	3
+Luhanske		UA	Donetsk	48.445	38.255	3
+Łukowa		PL	Lublin	50.374	22.943	3
+Luso		PT	Aveiro	40.384	-8.378	3
+Luže		CZ	Pardubice Region	49.893	16.029	3
+Lucban		PH	Cagayan Valley	18.336	121.431	3
+Luuk Datan		PH	Autonomous Region in Muslim Mindanao	4.812	119.845	3
+Lukatan		PH	Davao Region	7.010	126.421	3
+Lumbayan		PH	Zamboanga Peninsula	6.947	122.141	3
+Lunestedt		DE	Lower Saxony	53.436	8.752	3
+Luxemburg		US	Wisconsin	44.539	-87.704	3
+Lumangbayan		PH	Mimaropa	13.048	121.499	3
+Lucan		CA	Ontario	43.183	-81.400	3
+Ludwikowice Kłodzkie		PL	Lower Silesia	50.625	16.461	3
+Lunga-Lunga		KE	Kwale County	-4.553	39.124	3
+Luras		IT	Sardinia	40.936	9.175	3
+Lumil		PH	Calabarzon	14.181	121.010	3
+Lurano		IT	Lombardy	45.566	9.640	2
+Lungro		IT	Calabria	39.738	16.126	2
+Lugbakro		CI	Yamoussoukro	6.726	-5.202	2
+Luyksgestel		NL	North Brabant	51.289	5.324	2
+Lupi Viejo		PH	Bicol Region	13.790	122.910	2
+Lunca		RO	Iași County	47.281	26.737	2
+Lumbac		PH	Autonomous Region in Muslim Mindanao	7.734	124.253	2
+Lubigan		PH	Bicol Region	13.742	122.937	2
+Lucino		IT	Lombardy	45.783	9.043	2
+Lurago Marinone		IT	Lombardy	45.705	8.983	2
+Lutter am Barenberge		DE	Lower Saxony	51.989	10.269	2
+Lut-od		PH	Central Visayas	10.257	123.629	2
+Luzzi		IT	Calabria	39.448	16.287	2
+Lunen		PH	Soccsksargen	6.359	124.905	2
+Lubenia		PL	Subcarpathia	49.931	21.927	2
+Ludźmierz		PL	Lesser Poland	49.467	19.983	2
+Lugo di Vicenza		IT	Veneto	45.745	11.529	2
+Lunenburg		CA	Nova Scotia	44.378	-64.317	2
+Luna		RO	Cluj County	46.507	23.920	2
+Luopioinen		FI	Pirkanmaa	61.363	24.668	2
+Lucianópolis		BR	São Paulo	-22.431	-49.523	2
+Lugo		PH	Central Visayas	10.817	123.986	2
+Lutana		AU	Tasmania	-42.835	147.312	2
+Lungavilla		IT	Lombardy	45.042	9.078	2
+Lupburg		DE	Bavaria	49.155	11.756	2
+Luštěnice		CZ	Central Bohemia	50.323	14.937	2
+Lunec		PH	Ilocos	15.954	120.489	2
+Lugui		PH	Bicol Region	14.113	122.793	2
+Lupo		PH	Western Visayas	11.508	122.479	2
+Luttelgeest		NL	Flevoland	52.743	5.853	2
+Luis Rodríguez (El Vergel)		MX	Baja California	30.407	-115.887	2
+Luis Arcos Bergnes		CU	Villa Clara Province	22.504	-79.815	2
+Lubichowo		PL	Pomerania	53.851	18.399	2
+Luica		RO	Călărași County	44.233	26.583	2
+Luzy		FR	Bourgogne-Franche-Comté	46.790	3.970	2
+Lubiana		PL	Pomerania	54.114	17.870	2
+Lupi		PH	Bicol Region	13.533	123.150	2
+Lubok Buntar		MY	Kedah	5.142	100.590	2
+Lumangbayan		PH	Mimaropa	13.419	121.035	2
+Lubersac		FR	New Aquitaine	45.445	1.405	2
+Lumberton		US	Mississippi	31.001	-89.452	2
+Łukowica		PL	Lesser Poland	49.611	20.483	2
+Lupane		ZW	Matabeleland North	-18.931	27.807	2
+Luna		PH	Bicol Region	12.549	123.734	2
+Lusong		PH	Ilocos	16.867	120.442	2
+Lutjebroek		NL	North Holland	52.697	5.204	2
+Lucens		CH	Vaud	46.709	6.839	2
+Luddenden Foot		GB	England	53.719	-1.946	2
+Lukićevo		RS	Vojvodina	45.338	20.499	2
+Lumatil		PH	Soccsksargen	5.875	124.888	2
+Lugrin		FR	Auvergne-Rhône-Alpes	46.402	6.653	2
+Lucero		PH	Western Visayas	11.454	122.464	2
+Luby		CZ	Carlsbad Region	50.252	12.406	2
+Luzinay		FR	Auvergne-Rhône-Alpes	45.590	4.959	2
+Luojiu		CN	Hunan	27.516	109.809	2
+Lumbog		PH	Zamboanga Peninsula	7.558	123.201	2
+Lundin Links		GB	Scotland	56.214	-2.952	2
+Lurcy-Lévis		FR	Auvergne-Rhône-Alpes	46.730	2.938	2
+Lunca Bradului		RO	Mureș County	46.956	25.111	2
+Lungog		PH	Ilocos	17.465	120.478	2
+Luneray		FR	Normandy	49.828	0.916	2
+Lustin		BE	Wallonia	50.379	4.899	2
+Lucino-Rodano		IT	Lombardy	45.476	9.353	2
+Ludowici		US	Georgia	31.708	-81.742	2
+Lumby		CA	British Columbia	50.250	-118.969	2
+Ludlow		US	Pennsylvania	39.972	-75.146	2
+Lusia		IT	Veneto	45.098	11.665	2
+Lumbrales		ES	Castille and León	40.935	-6.719	2
+Lumijoki		FI	North Ostrobothnia	64.837	25.186	2
+Luna de Sus		RO	Cluj County	46.743	23.435	2
+Lubowidz		PL	Mazovia	53.119	19.846	2
+Lutovynivka		UA	Poltava	49.237	33.901	2
+Luncoiu de Jos		RO	Hunedoara County	46.078	22.788	2
+Lubmin		DE	Mecklenburg-Vorpommern	54.135	13.617	2
+Luh		UA	Zakarpattia	47.959	24.056	2
+Lužná		CZ	Central Bohemia	50.124	13.770	2
+Luzmela		ES	Cantabria	43.297	-4.209	2
+Lương Bằng		VN	Phu Tho	21.648	105.029	2
+Lubniewice		PL	Lubusz	52.516	15.250	2
+Lungern		CH	Obwalden	46.786	8.160	2
+Lubāna		LV	Madonas novads	56.904	26.716	2
+Lucca Sicula		IT	Sicily	37.578	13.306	2
+Lugwardine		GB	England	52.066	-2.658	2
+Lubyany		RU	Tatarstan Republic	56.038	51.400	2
+Luján		AR	San Luis	-32.367	-65.936	2
+Lusby		US	Maryland	38.355	-76.437	2
+Lünne		DE	Lower Saxony	52.430	7.427	2
+Lünne	Luenne	DE	Lower Saxony	52.430	7.427	2
+Lubomierz		PL	Lesser Poland	49.609	20.202	2
+Lumsden		CA	Saskatchewan	50.650	-104.868	2
+Lubomierz		PL	Lower Silesia	51.013	15.510	2
+Lubyanka		UA	Kyiv Oblast	50.654	30.170	2
+Lubycza Królewska		PL	Lublin	50.341	23.519	2
+Luszowice		PL	Lesser Poland	50.174	19.404	2
+Luddenham		AU	New South Wales	-33.879	150.689	2
+Lucugnano		IT	Apulia	39.935	18.322	2
+Lukov		CZ	Zlín	49.290	17.730	2
+Lunenburg		US	Massachusetts	42.595	-71.725	2
+Luzech		FR	Occitanie	44.478	1.287	2
+Lunz am See		AT	Lower Austria	47.861	15.030	2
+Lucignano		IT	Tuscany	43.273	11.746	2
+Ludmilla		AU	Northern Territory	-12.420	130.855	2
+Luis Espinoza		MX	Chiapas	17.150	-93.422	2
+Luobupo		CN	Xinjiang	40.464	90.857	2
+Luçay-le-Mâle		FR	Centre-Val de Loire	47.130	1.442	2
+Lumbin		FR	Auvergne-Rhône-Alpes	45.310	5.915	2
+Lukachukai		US	Arizona	36.417	-109.229	2
+Łucka		PL	Lublin	51.436	22.636	2
+Lubrín		ES	Andalusia	37.215	-2.067	2
+Luncarty		GB	Scotland	56.453	-3.470	2
+Lugansk		KZ	Pavlodar Region	52.643	77.334	2
+Lunamatrona		IT	Sardinia	39.649	8.900	2
+Lu Bagnu		IT	Sardinia	40.902	8.686	2
+Lunden		DE	Schleswig-Holstein	54.331	9.025	2
+Lutzelhouse		FR	Grand Est	48.521	7.287	2
+Luisenthal		DE	Saarland	49.249	6.901	2
+Lučany nad Nisou		CZ	Liberec Region	50.741	15.220	2
+Lúčky		SK	Žilina Region	49.129	19.402	2
+Lumellogno		IT	Piedmont	45.408	8.588	2
+Lusk		US	Wyoming	42.762	-104.452	2
+Lützow		DE	Mecklenburg-Vorpommern	53.653	11.176	2
+Lützow	Luetzow	DE	Mecklenburg-Vorpommern	53.653	11.176	2
+Luché-Pringé		FR	Pays de la Loire	47.703	0.075	2
+Łubniany		PL	Opole Voivodeship	50.786	18.001	2
+Lunga		RO	Covasna County	46.018	26.212	2
+Lübstorf		DE	Mecklenburg-Vorpommern	53.726	11.415	2
+Lübstorf	Luebstorf	DE	Mecklenburg-Vorpommern	53.726	11.415	2
+Luftenberg an der Donau		AT	Upper Austria	48.275	14.413	2
+Ludovisi		IT	Lazio	41.908	12.491	2
+Lunery		FR	Centre-Val de Loire	46.936	2.269	2
+Lucena del Cid		ES	Valencia	40.133	-0.283	2
+Lubenec		CZ	Ústí nad Labem Region	50.132	13.313	2
+Luther		US	Oklahoma	35.662	-97.196	2
+Lutoryż		PL	Subcarpathia	49.967	21.912	2
+Lubina		SK	Trenčín Region	48.784	17.736	2
+Lužec nad Vltavou		CZ	Central Bohemia	50.321	14.400	2
+Lussac		FR	New Aquitaine	44.950	-0.096	2
+Lumbardhi		XK	Gjakova	42.547	20.347	2
+Lutomiersk		PL	Łódź Voivodeship	51.754	19.211	2
+Lunca		RO	Buzău County	45.005	27.213	1
+Lukovo		UA	Zakarpattia	48.320	23.210	1
+Luciu		RO	Ialomița County	44.747	27.728	1
+Lula		IT	Sardinia	40.470	9.487	1
+Lusigny		FR	Auvergne-Rhône-Alpes	46.588	3.491	1
+Lütisburg		CH	Saint Gallen	47.395	9.083	1
+Luisenthal		DE	Thuringia	50.783	10.733	1
+Lusigny-sur-Barse		FR	Grand Est	48.255	4.269	1
+Lutzerath		DE	Rheinland-Pfalz	50.127	7.007	1
+Luson - Luesen		IT	Trentino-Alto Adige	46.746	11.761	1
+Luson - Luesen	Luson	IT	Trentino-Alto Adige	46.746	11.761	1
+Lucenay		FR	Auvergne-Rhône-Alpes	45.913	4.703	1
+Luppolovo		RU	Leningradskaya Oblast'	60.154	30.280	1
+Lumigny-Nesles-Ormeaux		FR	Île-de-France	48.733	2.950	1
+Lunca Priporului		RO	Buzău County	45.439	26.309	1
+Lumbier		ES	Navarre	42.653	-1.307	1
+Lututów		PL	Łódź Voivodeship	51.370	18.435	1
+Lukovo		MK	Struga	41.353	20.606	1
+Lunde		NO	Telemark	59.298	9.103	1
+Lübow		DE	Mecklenburg-Vorpommern	53.853	11.524	1
+Lübow	Luebow	DE	Mecklenburg-Vorpommern	53.853	11.524	1
+Lukovytsya		UA	Chernivtsi	48.202	26.077	1
+Luco Mugello		IT	Tuscany	44.000	11.396	1
+Lunca		RO	Tulcea County	44.733	28.775	1
+Luthern		CH	Lucerne	47.058	7.917	1
+Luna Pier		US	Michigan	41.807	-83.442	1
+Lubsza		PL	Opole Voivodeship	50.916	17.522	1
+Luncani		RO	Cluj County	46.473	23.951	1
+Luray		FR	Centre-Val de Loire	48.720	1.399	1
+Lucinges		FR	Auvergne-Rhône-Alpes	46.192	6.315	1
+Lunay		FR	Centre-Val de Loire	47.809	0.915	1
+Lunca Leșului		RO	Bistrița-Năsăud County	47.309	24.776	1
+Lunca		RO	Dâmbovița County	45.200	25.444	1
+Lubeck		US	West Virginia	39.235	-81.631	1
+Luhavaya Slabada		BY	Minsk	53.782	27.843	1
+Łubowo		PL	West Pomerania	53.586	16.392	1
+Luitré		FR	Brittany	48.283	-1.119	1
+Lubień Kujawski		PL	Kujawsko-Pomorskie	52.406	19.164	1
+Lüder		DE	Lower Saxony	52.809	10.666	1
+Lunano		IT	The Marches	43.732	12.443	1
+Luhanka		UA	Kirovohrad	48.190	33.287	1
+Luintra		ES	Galicia	42.410	-7.727	1
+Lunenburg		US	Vermont	44.463	-71.682	1
+Luant		FR	Centre-Val de Loire	46.733	1.558	1
+Luogosanto		IT	Sardinia	41.047	9.206	1
+Lupareve		UA	Mykolaiv	46.692	31.975	1
+Lukavec		HR	Zagreb County	45.704	15.990	1
+Lumber City		US	Georgia	31.929	-82.680	1
+Ľubietová		SK	Banská Bystrica Region	48.745	19.361	1
+Lukiantsi		UA	Kharkiv	50.247	36.507	1
+Lumes		FR	Grand Est	49.735	4.786	1
+Lusakunk		AM	Gegharkunik	40.178	45.691	1
+Lucknow		AU	Victoria	-37.817	147.650	1
+Lukavice		CZ	Pardubice Region	50.060	16.482	1
+Lucio Blanco (Los Gavilanes)		MX	Guanajuato	21.115	-101.551	1
+Luvinate		IT	Lombardy	45.840	8.772	1
+Lumbarda		HR	Dubrovnik-Neretva	42.923	17.167	1
+Lunca		RO	Neamț County	47.228	26.300	1
+Łukowa		PL	Lesser Poland	50.093	20.975	1
+Lubomino		PL	Warmia-Masuria	54.067	20.240	1
+Lüderitz		DE	Saxony-Anhalt	52.509	11.743	1
+Lüderitz	Luederitz	DE	Saxony-Anhalt	52.509	11.743	1
+Lumino		CH	Ticino	46.230	9.064	1
+Lučina		CZ	Moravian-Silesian Region	49.721	18.448	1
+Luchyste		UA	Crimea	44.736	34.401	1
+Lughignano		IT	Veneto	45.625	12.325	1
+Lucăşeuca		MD	Orhei	47.337	28.760	1
+Luzzano		IT	Campania	41.068	14.536	1
+Lusaghbyur		AM	Lori	40.861	44.035	1
+Lunca Jariștei		RO	Buzău County	45.482	26.255	1
+Lukáčovce		SK	Nitra Region	48.396	17.938	1
+Lucknow		CA	Ontario	43.961	-81.513	1
+Ludriano		IT	Lombardy	45.448	9.933	1
+Luzein		CH	Grisons	46.920	9.761	1
+Lug		BA	Srpska	44.987	17.871	1
+Luhden		DE	Lower Saxony	52.225	9.093	1
+Luncșoara		RO	Bihor County	47.037	22.542	1
+Lucama		US	North Carolina	35.645	-78.010	1
+Luchki		RU	Primorye	44.286	132.261	1
+Lukanivka		UA	Mykolaiv	47.913	30.466	1
+Lugugnana		IT	Veneto	45.733	12.960	1
+Luhanske		UA	Crimea	45.802	34.238	1
+Lucăceni		RO	Satu Mare County	47.742	22.478	1
+Luchsingen		CH	Glarus	46.966	9.037	1
+Luogosano		IT	Campania	40.986	14.992	1
+Luceville		CA	Quebec	48.545	-68.397	1
+Lunca Prahovei		RO	Prahova	45.047	25.772	1
+Luis Espinoza		MX	Chiapas	17.032	-93.027	1
+Luxora		US	Arkansas	35.756	-89.928	1
+Luceau		FR	Pays de la Loire	47.711	0.397	1
+Lürschau		DE	Schleswig-Holstein	54.539	9.496	1
+Lublewo Gdańskie		PL	Pomerania	54.285	18.504	1
+Łubnice		PL	Łódź Voivodeship	51.164	18.291	1
+Lunca Cernii de Jos		RO	Hunedoara County	45.633	22.617	1
+Lumpkin		US	Georgia	32.051	-84.799	1
+Luttrell		US	Tennessee	36.200	-83.742	1
+Lucéram		FR	Provence-Alpes-Côte d'Azur	43.883	7.360	1
+Lusagyugh		AM	Armavir	40.089	44.269	1
+Lüdersfeld		DE	Lower Saxony	52.360	9.254	1
+Lufilufi		WS	Atua	-13.874	-171.599	1
+Luz-Saint-Sauveur		FR	Occitanie	42.872	-0.003	1
+Luck		US	Wisconsin	45.576	-92.483	1
+Lundamo		NO	Trøndelag	63.152	10.286	1
+Lugon-et-l'Île-du-Carnay		FR	New Aquitaine	44.956	-0.336	1
+Luserna		IT	Piedmont	44.807	7.246	1
+Lucenay-lès-Aix		FR	Bourgogne-Franche-Comté	46.703	3.483	1
+Luckey		US	Ohio	41.451	-83.487	1
+Lucq-de-Béarn		FR	New Aquitaine	43.287	-0.659	1
+Luceni		ES	Aragon	41.829	-1.239	1
+Lunca la Tisa		RO	Maramureş	47.952	24.052	1
+Luoqiaocun		CN	Fujian	26.470	119.003	1
+Ludași		RO	Bacău County	46.620	26.579	1
+Luka		UA	Poltava	50.460	33.289	1
+Lusanger		FR	Pays de la Loire	47.681	-1.588	1
+Lumignano		IT	Veneto	45.460	11.588	1
+Lutrano		IT	Veneto	45.814	12.473	1
+Lubiewo		PL	Kujawsko-Pomorskie	53.465	18.030	1
+Luhy		UA	Zakarpattia	48.064	24.441	1
+Lumio		FR	Corsica	42.579	8.834	1
+Lupión		ES	Andalusia	37.997	-3.547	1
+Lukarišće		HR	Zagreb County	45.813	16.275	1
+Lubsza		PL	Silesia	50.604	19.000	1
+Lutynia		PL	Lower Silesia	51.135	16.784	1
+Łukta		PL	Warmia-Masuria	53.805	20.084	1
+Lubná		CZ	Pardubice Region	49.774	16.224	1
+Ludwigschorgast		DE	Bavaria	50.126	11.560	1
+Lung Khung		KH	Ratanakiri	13.672	107.146	1
+Lugnano in Teverina		IT	Umbria	42.576	12.333	1
+Luleč		CZ	South Moravian	49.252	16.922	1
+Lüssow		DE	Mecklenburg-Vorpommern	53.839	12.143	1
+Lüssow	Luessow	DE	Mecklenburg-Vorpommern	53.839	12.143	1
+Lubrza		PL	Lubusz	52.304	15.443	1
+Lubanowo		PL	West Pomerania	53.130	14.612	1
+Lüttringen		DE	North Rhine-Westphalia	51.485	7.945	1
+Lüttringen	Luettringen	DE	North Rhine-Westphalia	51.485	7.945	1
+Lubrza		PL	Opole Voivodeship	50.336	17.626	1
+Lucas		AU	Victoria	-37.546	143.776	1
+Lutzingen		DE	Bavaria	48.650	10.550	1
+Lugar de Baixo		PT	Madeira	32.680	-17.087	1
+Ludham		GB	England	52.710	1.536	1
+Luncile		RO	Buzău County	45.497	26.544	1
+Luncași		RO	Iași County	47.117	26.806	1
+Lukavec		CZ	Vysocina	49.565	14.990	1
+Łubianka		PL	Kujawsko-Pomorskie	53.139	18.481	1
+Łubowo		PL	Greater Poland	52.512	17.453	1
+Lukashivka		UA	Cherkasy	49.616	32.484	1
+Lupoglav		HR	Zagreb County	45.796	16.346	1
+Lupoaia		RO	Gorj County	44.814	22.961	1
+Lucoli		IT	Abruzzo	42.291	13.338	1
+Lüssow		DE	Mecklenburg-Vorpommern	54.282	13.031	1
+Lüssow	Luessow	DE	Mecklenburg-Vorpommern	54.282	13.031	1
+Luzancy		FR	Île-de-France	48.972	3.182	1
+Lucerne Mines		US	Pennsylvania	40.559	-79.151	1
+Lug Samoborski		HR	Zagreb County	45.827	15.699	1
+Lukavice		CZ	Olomouc Region	49.823	16.920	1
+Lukunor Village		FM	Chuuk	5.507	153.821	1
+Lu		IT	Piedmont	45.002	8.486	1
+Lugny		FR	Bourgogne-Franche-Comté	46.472	4.810	1
+Lussant		FR	New Aquitaine	45.961	-0.822	1
+Lundsbrunn		SE	Västra Götaland	58.472	13.447	1
+Luni Mare		IT	Liguria	44.059	10.003	1
+Lucero de Ramales		MX	Guanajuato	20.925	-101.457	1
+Ludwigswinkel		DE	Rheinland-Pfalz	49.083	7.667	1
+Lugovoye		UA	Crimea	45.235	35.722	1
+Luká		CZ	Olomouc Region	49.649	16.947	1
+Luis Echeverría Álvarez		MX	Quintana Roo	18.657	-88.218	1
+Lūkh		IR	Gilan Province	37.379	50.120	1
+Lúky		SK	Trenčín Region	49.190	18.228	1
+Luna		ES	Aragon	42.168	-0.933	1
+Lubong		PH	Cordillera	17.575	120.649	1
+Luch		UA	Mykolaiv	46.824	32.216	1
+Lumpiaque		ES	Aragon	41.630	-1.302	1
+Lusina		PL	Lesser Poland	49.969	19.931	1
+Luyego		ES	Castille and León	42.367	-6.233	1
+Lumberport		US	West Virginia	39.374	-80.348	1
+Lubaszowa		PL	Lesser Poland	49.859	21.037	1
+Luis Moya		MX	Zacatecas	24.122	-102.900	1
+Lugașu de Sus		RO	Bihor County	47.079	22.356	1
+Lužani		HR	Brod-Posavina	45.168	17.707	1
+Lützeln		DE	North Rhine-Westphalia	50.722	8.102	1
+Lützeln	Luetzeln	DE	North Rhine-Westphalia	50.722	8.102	1
+Lunca Frumoasă		RO	Buzău County	45.307	26.540	1
+Lübbow		DE	Lower Saxony	52.912	11.181	1
+Lülsfeld		DE	Bavaria	49.868	10.321	1
+Lülsfeld	Luelsfeld	DE	Bavaria	49.868	10.321	1
+Luis Moya		MX	Durango	24.549	-103.963	1
+Luttenbach-près-Munster		FR	Grand Est	48.032	7.117	1
+Luc-sur-Orbieu		FR	Occitanie	43.177	2.786	1
+Łupowo		PL	Lubusz	52.702	15.121	1
+Lughetto		IT	Veneto	45.387	12.130	1
+Lumas		AL	Elbasan County	40.969	20.010	1
+Luatuanu‘u		WS		-13.863	-171.678	1
+Lutocin		PL	Mazovia	52.982	19.767	1
+Lubja		EE	Harjumaa	59.516	24.852	1
+Luna de Jos		RO	Cluj County	46.937	23.760	1
+Luthersville		US	Georgia	33.210	-84.744	1
+Lundby Stationsby		DK	Zealand	55.109	11.875	1
+Lussas		FR	Auvergne-Rhône-Alpes	44.612	4.473	1
+Lunca		RO	Botoșani County	47.883	26.272	1
+Lutago		IT	Trentino-Alto Adige	46.949	11.918	1
+Ľubiša		SK	Prešov Region	49.006	21.948	1
+Lusagyugh		AM	Aragatsotn	40.610	44.386	1
+Luis Echeverría		MX	Veracruz	20.059	-97.094	1
+Lubanie		PL	Kujawsko-Pomorskie	52.747	18.919	1
+Łukowa		PL	Świętokrzyskie	50.725	20.539	1
+Lunca Asău		RO	Bacău County	46.435	26.412	1
+Lupăria		RO	Botoșani County	47.491	27.024	1
+Lütetsburg		DE	Lower Saxony	53.601	7.248	1
+Luzillat		FR	Auvergne-Rhône-Alpes	45.947	3.390	1
+Lúcar		ES	Andalusia	37.400	-2.425	1
+Lubiszyn		PL	Lubusz	52.781	14.948	1
+Lupstein		FR	Grand Est	48.737	7.486	1
+Lutzhorn		DE	Schleswig-Holstein	53.825	9.769	1
+Lumby		DK	South Denmark	55.459	10.378	1
+Luzillé		FR	Centre-Val de Loire	47.263	1.061	1
+Luis Donaldo Colosio Murrieta		MX	México	19.502	-99.579	1
+Lumignacco		IT	Friuli Venezia Giulia	45.998	13.246	1
+Lutița		RO	Harghita County	46.247	25.189	1
+Ludlow		US	Vermont	43.396	-72.701	1
+Lübesse		DE	Mecklenburg-Vorpommern	53.489	11.461	1
+Lübesse	Luebesse	DE	Mecklenburg-Vorpommern	53.489	11.461	1
+Ludoş		RO	Sibiu County	45.917	23.900	1
+Lužani Bosanski		BA	Srpska	45.018	17.986	1
+Lubenham		GB	England	52.480	-0.964	1
+Lubieszewo		PL	Pomerania	54.190	19.037	1
+Lūlūhar		IR	Hamadan Province	34.316	48.454	1
+Lutton		GB	England	52.808	0.125	1
+Luttange		FR	Grand Est	49.271	6.311	1
+Lutjewinkel		NL	North Holland	52.767	4.885	1
+Lucky Hill		JM	Saint Mary Parish	18.310	-77.015	1
+Luriecq		FR	Auvergne-Rhône-Alpes	45.449	4.079	1
+Luis Espinoza		MX	Chiapas	16.588	-91.622	1
+Luxé		FR	New Aquitaine	45.893	0.116	1
+Lubięcin		PL	Lubusz	51.890	15.877	1
+Lutter		DE	Thuringia	51.333	10.117	1
+Lübberstedt		DE	Lower Saxony	53.335	8.811	1
+Lunka		UA	Zakarpattia	48.228	23.474	1
+Luzzana		IT	Lombardy	45.715	9.881	1
+Lüttgenrode		DE	Saxony-Anhalt	51.967	10.665	1
+Lüttgenrode	Luettgenrode	DE	Saxony-Anhalt	51.967	10.665	1
+Lukachivka		UA	Chernivtsi	48.381	26.945	1
+Lussat		FR	Auvergne-Rhône-Alpes	45.839	3.215	1
+Lutowiska		PL	Subcarpathia	49.253	22.693	1
+Lukashivka		UA	Mykolaiv	48.173	30.693	1
+Lubná		CZ	Central Bohemia	50.077	13.701	1
+Lukavice		CZ	Pardubice Region	49.889	15.839	1
+Ludvigsborg		SE	Skåne	55.900	13.600	1
+Luckau		DE	Lower Saxony	52.926	11.051	1
+Lully VD		CH	Vaud	46.505	6.465	1
+Luka Vrbovečka		HR	Zagreb County	45.878	16.382	1
+Lutjegast		NL	Groningen	53.234	6.258	1
+Luna		RO	Satu Mare County	47.849	23.438	1
+Lunca Mureșului		RO	Mureș County	46.874	24.791	1
+Lubiń		PL	Greater Poland	51.965	16.898	1
+Luncani		RO	Bacău County	46.609	26.763	1
+Łupawa		PL	Pomerania	54.419	17.415	1
+Ludersdorf		AT	Styria	47.103	15.689	1
+Lumbrera Número Diez		MX	México	19.731	-99.225	1
+Luchynske		UA	Odesa	46.862	29.948	1
+Ludvíkovice		CZ	Ústí nad Labem Region	50.794	14.256	1
+Lunas		FR	Occitanie	43.708	3.194	1
+Luncile		RO	Vrancea	45.560	26.814	1
+Lusans		FR	Bourgogne-Franche-Comté	47.353	6.204	1
+Lühmannsdorf		DE	Mecklenburg-Vorpommern	54.005	13.634	1
+Lühmannsdorf	Luehmannsdorf	DE	Mecklenburg-Vorpommern	54.005	13.634	1
+Lury-sur-Arnon		FR	Centre-Val de Loire	47.127	2.057	1
+Lutzelbourg		FR	Grand Est	48.736	7.253	1
+Lugojel		RO	Timiș County	45.666	21.962	1
+Lully		CH	Fribourg	46.834	6.845	1
+Luemschwiller		FR	Grand Est	47.655	7.287	1
+Luze		FR	Bourgogne-Franche-Comté	47.597	6.740	1
+Luka		UA	Kyiv Oblast	49.479	30.674	1
+Luxey		FR	New Aquitaine	44.263	-0.521	1
+Lužan		HR	Zagreb	45.883	16.200	1
+Lukino Selo		RS	Vojvodina	45.302	20.426	1
+Luna		MX	Campeche	18.296	-90.900	1
+Ludwinów		PL	Mazovia	51.348	21.095	1
+Lumpzig		DE	Thuringia	50.950	12.267	1
+Lunca		RO	Vâlcea County	45.097	24.268	1
+Lussault-sur-Loire		FR	Centre-Val de Loire	47.395	0.916	1
+Lucito		IT	Molise	41.732	14.687	1
+Lucăcești		RO	Maramureş	47.540	23.335	1
+Luhanka		FI	Central Finland	61.797	25.705	1
+Ludkovice		CZ	Zlín	49.115	17.727	1
+Lubochnia		PL	Łódź Voivodeship	51.608	20.054	1
+Lüblow		DE	Mecklenburg-Vorpommern	53.416	11.451	1
+Lüblow	Lueblow	DE	Mecklenburg-Vorpommern	53.416	11.451	1
+Luková		CZ	Pardubice Region	49.875	16.607	1
+Lusadzor		AM	Tavush	40.937	45.148	1
+Lusurasco		IT	Emilia-Romagna	44.889	9.910	1
+Luckow		DE	Mecklenburg-Vorpommern	53.707	14.160	1
+Luri		FR	Corsica	42.897	9.406	1
+Lüdersburg		DE	Lower Saxony	53.321	10.574	1
+Ludes		FR	Grand Est	49.154	4.081	1
+Luzenac		FR	Occitanie	42.764	1.762	1
+Lučatín		SK	Banská Bystrica Region	48.783	19.320	1
+Luis Echeverría Álvarez		MX	Chiapas	16.420	-92.794	1
+Lullin		FR	Auvergne-Rhône-Alpes	46.285	6.523	1
+Lupești		RO	Bacău County	46.167	26.733	1
+Lüttchendorf		DE	Saxony-Anhalt	51.502	11.627	1
+Lüttchendorf	Luettchendorf	DE	Saxony-Anhalt	51.502	11.627	1
+Lupești		RO	Vaslui County	46.179	27.882	1
+Luieriu		RO	Mureș County	46.850	24.717	1
+Lupcina		RO	Suceava	47.833	25.250	1
+Lucma		PE	La Libertad	-7.641	-78.551	1
+Lukov		SK	Prešov Region	49.293	21.078	1
+Lütau		DE	Schleswig-Holstein	53.434	10.548	1
+Lucinda		AU	Queensland	-18.528	146.331	1
+Łukowe		PL	Subcarpathia	49.428	22.241	1
+Luncșoara		RO	Arad County	46.321	22.628	1
+Lungești		RO	Galați County	46.109	27.754	1
+Lusakert		AM	Shirak	40.673	43.857	1
+Lužany		CZ	Plzeň Region	49.547	13.316	1
+Lugnås		SE	Västra Götaland	58.643	13.702	1
+Lușca		RO	Bistrița-Năsăud County	47.279	24.407	1
+Lucksta		SE	Västernorrland	62.299	17.050	1
+Lug		DE	Rheinland-Pfalz	49.183	7.900	1
+Luckenbach		DE	Rheinland-Pfalz	50.700	7.833	1
+Lütjenwestedt		DE	Schleswig-Holstein	54.139	9.491	1
+Luckington		GB	England	51.554	-2.242	1
+Lukavci		SI	Municipality of Križevci	46.543	16.153	1
+Lumplgraben		AT	Upper Austria	47.867	14.533	1
+Lungoci		RO	Galați County	45.566	27.519	1
+Lussac-les-Églises		FR	New Aquitaine	46.345	1.174	1
+Lukimia		UA	Poltava	49.817	32.896	1
+Lucheux		FR	Hauts-de-France	50.197	2.413	1
+Lugovskiy		RU	Irkutsk Oblast	58.061	112.893	1
+Lugos		FR	New Aquitaine	44.484	-0.885	1
+Lupșa de Jos		RO	Mehedinți County	44.731	22.996	1
+Lukovytsya		UA	Chernivtsi	48.195	26.086	1
+Łukowa		PL	Subcarpathia	50.325	22.370	1
+Lupșa de Sus		RO	Mehedinți County	44.732	22.947	1
+Lucy		FR	Grand Est	48.938	3.805	1
+Luis Donaldo Colosio Murrieta		MX	Tabasco	18.078	-93.342	1
+Lubin		PL	Kujawsko-Pomorskie	52.937	19.109	1
+Lucas		US	Ohio	40.705	-82.418	1
+Lucainena de las Torres		ES	Andalusia	37.040	-2.201	1
+Lückstedt		DE	Saxony-Anhalt	52.821	11.589	1
+Lückstedt	Lueckstedt	DE	Saxony-Anhalt	52.821	11.589	1
+Lug		HR	County of Osijek-Baranja	45.662	18.776	1
+Luis Espinoza		MX	Chiapas	15.190	-92.691	1
+Lučane		HR	Split-Dalmatia	43.718	16.594	1
+Lucfalva		HU	Nógrád	48.030	19.690	1
+Luella Anderson Subdivision		US	Minnesota	44.931	-93.204	1
+Lucey		FR	Grand Est	48.722	5.839	1
+Lutzmannsburg		AT	Burgenland	47.464	16.637	1
+Lug Poznanovečki		HR	Krapina-Zagorje	46.053	16.015	1
+Lunca		RO	Arges	45.172	25.126	1
+Lusaghbyur		AM	Shirak	40.635	43.745	1
+Luborzyca		PL	Lesser Poland	50.136	20.114	1
+Lunka		UA	Chernivtsi	48.183	26.294	1
+Luckenau		DE	Saxony-Anhalt	51.090	12.082	1
+Lučice		CZ	Vysocina	49.662	15.497	1
+Luella		US	Texas	33.570	-96.551	1
+Luis Moya		MX	Zacatecas	23.581	-103.442	1
+Luptători		RO	Călărași County	44.303	26.811	1
+Lüdershagen		DE	Mecklenburg-Vorpommern	53.719	12.263	1
+Lüdershagen	Luedershagen	DE	Mecklenburg-Vorpommern	53.719	12.263	1
+Lug Zabočki		HR	Krapina-Zagorje	46.023	15.918	1
+Luotuofangzi		CN	Tianjin	39.084	117.377	1
+Luunja		EE	Tartu	58.356	26.881	1
+Lužná		CZ	Zlín	49.240	18.020	1
+Luthenay-Uxeloup		FR	Bourgogne-Franche-Comté	46.851	3.266	1
+Lünebach		DE	Rheinland-Pfalz	50.133	6.350	1
+Luchky		UA	Poltava	48.994	34.107	1
+Luceni		RO	Iași County	47.288	27.614	1
+Lukyanivka		UA	Mykolaiv	47.476	32.137	1
+Luige		EE	Harjumaa	59.327	24.776	1
+Lully		FR	Auvergne-Rhône-Alpes	46.285	6.417	1
+Lutopecny		CZ	Zlín	49.301	17.344	1
+Luncușoara		RO	Suceava	47.596	26.359	1
+Lužany		CZ	Hradec Králové Region	50.431	15.470	1
+Lunca		RO	Alba County	46.105	24.071	1
+Lunca Mare		RO	Prahova	45.199	25.745	1
+Lumphanan		GB	Scotland	57.127	-2.688	1
+Lunca Banului		RO	Mehedinți County	44.614	23.245	1
+Lupoaia		RO	Bihor County	46.803	22.127	1
+Luchanky		UA	Zhytomyr Oblast	51.551	28.464	1
+Luston		GB	England	52.264	-2.754	1
+Lugar de Guene		CV	Ribeira Grande	17.169	-25.070	1
+Luc-en-Diois		FR	Auvergne-Rhône-Alpes	44.615	5.452	1
+Luzay		FR	New Aquitaine	46.924	-0.195	1
+Lucerne		US	Wyoming	43.735	-108.176	1
+Lumsden		CA	Newfoundland and Labrador	49.300	-53.598	1
+Ludmírov		CZ	Olomouc Region	49.641	16.873	1
+Ludmiłówka		PL	Lublin	50.932	22.033	1
+Lusigliè		IT	Piedmont	45.318	7.765	1
+Luis Espinosa		MX	Chiapas	16.465	-93.586	1
+Lutom		PL	Greater Poland	52.626	16.142	1
+Lüerdissen		DE	Lower Saxony	51.953	9.625	1
+Lucindale		AU	South Australia	-36.973	140.370	1
+Lukovany		CZ	South Moravian	49.162	16.298	1
+Lusiana		IT	Veneto	45.784	11.575	1
+Luncoiu de Sus		RO	Hunedoara County	46.076	22.813	1
+Lupolove		UA	Kirovohrad	48.145	30.309	1
+Lukavice		CZ	Hradec Králové Region	50.200	16.294	1
+Lux		FR	Bourgogne-Franche-Comté	47.489	5.210	1
+Luchy		FR	Hauts-de-France	49.555	2.119	1
+Lutoasa		RO	Covasna County	46.091	26.233	1
+Lubriano		IT	Lazio	42.636	12.109	1
+Lucquy		FR	Grand Est	49.533	4.479	1
+Luběnice		CZ	Olomouc Region	49.576	17.120	1
+Lunga		RO	Timiș County	45.883	20.592	1
+Lubieszów		PL	Opole Voivodeship	50.260	18.266	1
+Lupara		IT	Molise	41.761	14.734	1
+Lukovica pri Brezovici		SI	Log–Dragomer	46.015	14.394	1
+Lújar		ES	Andalusia	36.788	-3.404	0
+Lucillos		ES	Castille-La Mancha	39.985	-4.613	0
+Luhnstedt		DE	Schleswig-Holstein	54.170	9.702	0
+Lukovica pri Domžalah		SI	Lukovica	46.170	14.692	0
+Luče		SI	Municipality of Luče	46.355	14.748	0
+Lutterbek		DE	Schleswig-Holstein	54.392	10.276	0
+Lucma		PE	Cuzco Department	-13.053	-72.937	0
+Lützkampen		DE	Rheinland-Pfalz	50.150	6.183	0
+Lütz		DE	Rheinland-Pfalz	50.167	7.350	0
+Luesia		ES	Aragon	42.370	-1.024	0
+Lubián		ES	Castille and León	42.036	-6.905	0
+Lugros		ES	Andalusia	37.229	-3.241	0
+Lukač		HR	Virovitica-Podravina	45.873	17.419	0
+Lumparland		AX	Ålands landsbygd	60.117	20.258	0
+Lütjenholm		DE	Schleswig-Holstein	54.683	9.017	0
+Lütjenholm	Luetjenholm	DE	Schleswig-Holstein	54.683	9.017	0
+Łubnice		PL	Świętokrzyskie	50.412	21.150	0
+Lund		GB	England	53.919	-0.522	0
+Lupoglav		HR	Istria	45.353	14.107	0
+Luxem		DE	Rheinland-Pfalz	50.333	7.100	0
+Lusernetta		IT	Piedmont	44.803	7.247	0
+Luserna		IT	Trentino-Alto Adige	45.923	11.323	0
+Lustra		IT	Campania	40.288	15.068	0
+Lugnacco		IT	Piedmont	45.445	7.782	0
+Lucena de Jalón		ES	Aragon	41.553	-1.313	0
+Lüchow		DE	Schleswig-Holstein	53.691	10.530	0
+Luelmo		ES	Castille and León	41.440	-6.133	0
+Lupiana		ES	Castille-La Mancha	40.608	-3.051	0
+Lucmapampa		PE	Cajamarca Department	-6.941	-78.092	0
+Ludiente		ES	Valencia	40.083	-0.367	0
+Lusevera		IT	Friuli Venezia Giulia	46.275	13.269	0
+Lunzig		DE	Thuringia	50.713	12.093	0
+Lucinasco		IT	Liguria	43.966	7.960	0
+Ludmannsdorf		AT	Carinthia	46.541	14.134	0
+Lunenburg		US	Virginia	36.961	-78.266	0
+Lucma		PE	Ancash	-8.919	-77.411	0
+Lumbreras		ES	La Rioja	42.105	-2.622	0
+Lucre		PE	Apurímac Department	-13.950	-73.226	0
+Luzaga		ES	Castille-La Mancha	40.973	-2.445	0
+Lückenburg		DE	Rheinland-Pfalz	49.733	6.967	0
+Lückenburg	Lueckenburg	DE	Rheinland-Pfalz	49.733	6.967	0
+Luzón		ES	Castille-La Mancha	41.027	-2.277	0
+Lugarski Breg		HR	Zagreb County	45.961	15.736	0
+Luesma		ES	Aragon	41.166	-1.146	0
+Luacano		AO	Moxico	-11.218	21.645	0
+Luali		AO	Cabinda	-5.091	12.474	0
+Luan Balu		ID	Aceh	2.526	96.332	0
+Luanchuan Chengguanzhen		CN	Henan	33.781	111.613	0
+Luando		AO	Bíe	-11.615	18.467	0
+Luangue		AO	Luanda Norte	-9.540	19.610	0
+Luanping		CN	Hebei	40.940	117.332	0
+Luanzhen		CN	Shaanxi	34.058	108.812	0
+Luanzhou		CN	Hebei	39.739	118.700	0
+Luar		ID	West Nusa Tenggara	-8.519	116.993	0
+Luba		PH	Cordillera	17.318	120.695	0
+Lubao		CN	Guangdong	23.353	112.896	0
+Lubei		CN	Hebei	39.644	118.171	0
+Lubei		CN	Inner Mongolia	44.609	120.956	0
+Lubei		CN	Liaoning	40.948	122.527	0
+Lubei		CN	Zhejiang	28.586	121.370	0
+Lubiaojie		CN	Yunnan	24.976	102.269	0
+Lubu		CN	Zhejiang	29.991	121.230	0
+Lubuk Basung		ID	West Sumatra	-0.325	100.065	0
+Lubuk Jambi		ID	Riau	-0.652	101.468	0
+Lubuk Pakam		ID	North Sumatra	3.559	98.873	0
+Lubuk Sikaping		ID	West Sumatra	0.144	100.166	0
+Lubukalung		ID	West Sumatra	-0.683	100.319	0
+Lubukalung		ID	West Sumatra	-0.686	100.286	0
+Lubukbergalung		ID	West Sumatra	-0.961	100.400	0
+Lubukgadang		ID	West Sumatra	-1.525	101.273	0
+Lucanas		PE	Ayacucho	-14.622	-74.233	0
+Lucaogou		CN	Xinjiang	43.867	87.783	0
+Lucheng		CN	Jiangsu	31.763	120.046	0
+Luci		CN	Zhejiang	27.877	119.403	0
+Luciara		BR	Mato Grosso	-11.222	-50.667	0
+Lucira		AO	Namibe	-13.866	12.525	0
+Lucre		PE	Cuzco Department	-13.636	-71.737	0
+Lucun		CN	Jiangxi	27.928	114.455	0
+Lucunga		AO	Uíge	-7.568	15.275	0
+Lucusse		AO	Moxico	-12.525	20.819	0
+Ludishan		CN	Hunan	29.005	111.735	0
+Ludu		CN	Jiangsu	31.473	121.184	0
+Ludwigshöhe		DE	Rheinland-Pfalz	49.817	8.344	0
+Lue Amnat		TH	Amnat Charoen	15.695	104.648	0
+Lueng Putu		ID	Aceh	5.257	96.056	0
+Luengue		AO	Cuando Province	-16.702	20.258	0
+Lufang		CN	Jiangxi	28.010	116.821	0
+Lufeng		CN	Fujian	24.950	116.508	0
+Lufeng		CN	Hunan	27.909	110.586	0
+Lufico		AO	Zaire	-6.371	13.506	0
+Luftinjë		AL	Gjirokastër County	40.443	19.954	0
+Lufu		CN	Yunnan	24.760	103.266	0
+Lugang		CN	Anhui	31.273	118.336	0
+Lugang		CN	Guangdong	23.225	116.460	0
+Lugang		CN	Jiangxi	27.405	115.619	0
+Lughaye		SO	Awdal	10.686	43.944	0
+Lugouqiao		CN	Beijing	39.869	116.277	0
+Lugu		CN	Beijing	39.897	116.220	0
+Luhe		CN	Heilongjiang	46.562	126.160	0
+Luhua		CN	Shanxi	36.331	113.224	0
+Luhua		CN	Sichuan	32.067	102.988	0
+Luhuatan		CN	Hunan	28.668	111.424	0
+Luia		AO	Luanda Norte	-8.170	21.552	0
+Luiana		AO	Cuando Province	-17.508	22.729	0
+Luinga		AO	Cuanza Norte	-8.468	15.609	0
+Lujia		CN	Jiangsu	31.316	121.043	0
+Lujiao		CN	Hunan	29.156	113.005	0
+Lujiawan		CN	Gansu	36.374	106.583	0
+Lujiawu		CN	Zhejiang	29.008	118.249	0
+Lujing Zhen		CN	Gansu	34.320	104.557	0
+Lukavica		BA	Srpska	43.827	18.383	0
+Lukhovitsy		RU	Moscow Oblast	54.942	39.025	0
+Luki		ID	East Nusa Tenggara	-8.531	123.453	0
+Lukino		RU	Pskov Oblast	56.859	28.464	0
+Lukkarya		ID	West Nusa Tenggara	-8.429	117.288	0
+Lukou		CN	Hubei	29.571	114.206	0
+Lukou		CN	Hubei	30.493	114.936	0
+Lukou		CN	Hunan	27.703	113.152	0
+Lukou		CN	Jiangsu	31.771	118.868	0
+Lukou		CN	Jiangxi	27.284	114.100	0
+Lukou		CN	Jiangxi	29.081	114.088	0
+Lukovë		AL	Vlorë County	39.992	19.914	0
+Lukrejo		ID	East Java	-7.019	112.394	0
+Lukunor		FM	Chuuk	5.507	153.821	0
+Lules		AR	Tucuman	-26.928	-65.339	0
+Lulong		CN	Hebei	39.891	118.873	0
+Luluf		ID	East Nusa Tenggara	-10.070	124.242	0
+Luma Cassai		AO	Lunda Sul	-11.232	19.781	0
+Lumaka		CN	Tibet	33.086	80.368	0
+Lumbala Caquengue		AO	Moxico	-12.641	22.587	0
+Lumbala Nguimbo		AO	Moxico	-14.133	21.383	0
+Lumbatan		PH	Autonomous Region in Muslim Mindanao	7.785	124.256	0
+Lumbayanague		PH	Autonomous Region in Muslim Mindanao	7.782	124.280	0
+Lumbung Kidul		ID	West Java	-7.162	108.329	0
+Lumiao		CN	Henan	33.320	113.715	0
+Luna		PH	Cordillera	18.326	121.354	0
+Luna		PH	Ilocos	16.853	120.376	0
+Lunan		CN	Hebei	39.611	118.144	0
+Lunan		CN	Liaoning	40.688	122.301	0
+Lunang		CN	Tibet	29.733	94.726	0
+Luncang		CN	Fujian	25.010	118.281	0
+Lundo		ID	Central Java	-6.772	111.202	0
+Lunge		AO	Huambo	-12.215	16.108	0
+Lungmar		CN	Tibet	28.858	89.940	0
+Lungtenzampa		BT	Thimphu District	27.468	89.644	0
+Lunhe		CN	Heilongjiang	47.138	126.429	0
+Luniao		CN	Zhejiang	30.454	119.755	0
+Lunik		AL	Elbasan County	41.289	20.324	0
+Lunjiao		CN	Guangdong	22.874	113.212	0
+Luntas		ID	East Java	-7.061	112.434	0
+Lunyuk Ode		ID	West Nusa Tenggara	-8.971	117.216	0
+Luoba		CN	Guangdong	24.867	114.211	0
+Luobei		CN	Jiangxi	27.151	115.703	0
+Luochang		CN	Hubei	30.360	112.335	0
+Luocheng		CN	Fujian	25.032	118.795	0
+Luocheng		CN	Gansu	39.683	99.554	0
+Luocheng		CN	Guangdong	22.770	111.569	0
+Luocheng		CN	Guangxi	24.781	108.898	0
+Luocheng		CN	Jiangxi	28.287	114.554	0
+Luocheng		CN	Sichuan	30.980	104.281	0
+Luochuan		CN	Ningxia	36.612	106.002	0
+Luocun		CN	Guangdong	23.056	113.033	0
+Luodian		CN	Hubei	31.113	113.392	0
+Luodian		CN	Hubei	31.547	113.779	0
+Luodian		CN	Zhejiang	29.162	119.614	0
+Luodong		CN	Fujian	25.159	118.494	0
+Luodong		CN	Guangdong	23.381	111.616	0
+Luofang		CN	Fujian	25.751	116.684	0
+Luofang		CN	Fujian	25.913	117.008	0
+Luofang		CN	Jiangxi	27.855	115.113	0
+Luofu		CN	Guangdong	24.527	115.579	0
+Luogang		CN	Guangdong	23.178	113.501	0
+Luogang		CN	Guangdong	23.730	112.510	0
+Luogang		CN	Guangdong	24.427	115.630	0
+Luohe		CN	Jiangxi	28.210	117.177	0
+Luohe		CN	Yunnan	24.330	102.389	0
+Luohong		CN	Hunan	27.556	111.075	0
+Luohu		CN	Guangdong	24.046	114.873	0
+Luojiang		CN	Jiangxi	25.880	115.253	0
+Luojiang		CN	Tibet	29.106	89.264	0
+Luojiaping		CN	Hunan	28.602	111.783	0
+Luojiaping		CN	Hunan	29.755	110.698	0
+Luojing		CN	Guangdong	22.541	111.444	0
+Luokeng		CN	Guangdong	21.822	111.239	0
+Luokeng		CN	Guangdong	22.463	112.920	0
+Luokeng		CN	Guangdong	24.517	113.336	0
+Luokou		CN	Jiangxi	26.853	116.070	0
+Luolian		CN	Fujian	25.856	119.469	0
+Luolong		CN	Guizhou	29.073	107.700	0
+Luolong		CN	Henan	34.620	112.467	0
+Luolun		CN	Guangxi	24.322	111.068	0
+Luoluopu		CN	Liaoning	41.553	121.714	0
+Luoning		CN	Henan	34.386	111.652	0
+Luoping		CN	Guangdong	22.625	111.567	0
+Luoping		CN	Hunan	28.683	110.536	0
+Luoping		CN	Jiangxi	29.232	115.257	0
+Luopu		CN	Guangdong	23.043	113.290	0
+Luoqiao		CN	Hubei	30.147	114.954	0
+Luoshan		CN	Henan	32.202	114.521	0
+Luoshan		CN	Hubei	29.667	113.317	0
+Luoshan		CN	Jiangxi	25.145	115.816	0
+Luoshanchuan		CN	Gansu	36.796	106.947	0
+Luoshe		CN	Jiangsu	31.644	120.182	0
+Luoshe		CN	Zhejiang	30.634	120.089	0
+Luoshi		CN	Jiangxi	27.992	115.830	0
+Luoshi		CN	Jiangxi	28.683	115.067	0
+Luoshui		CN	Hunan	29.268	110.254	0
+Luotache		CN	Hunan	29.209	109.523	0
+Luotaping		CN	Hunan	29.187	110.125	0
+Luotian		CN	Jiangxi	27.013	115.539	0
+Luotian		CN	Jiangxi	27.540	115.049	0
+Luoting		CN	Jiangxi	28.890	115.787	0
+Luotuo		CN	Zhejiang	29.985	121.590	0
+Luotuo’ao		CN	Hubei	30.686	115.393	0
+Luowa		CN	Ningxia	36.260	106.582	0
+Luowan		CN	Jiangxi	28.946	115.068	0
+Luoxi		CN	Guangdong	23.376	115.618	0
+Luoxi		CN	Jiangsu	31.904	119.803	0
+Luoxi		CN	Jiangxi	28.415	116.151	0
+Luoxi		CN	Jiangxi	29.090	114.983	0
+Luoxiong		CN	Yunnan	24.886	104.292	0
+Luoyang		CN	Guangdong	24.678	113.044	0
+Luoyang		CN	Hubei	31.473	113.425	0
+Luoyang		CN	Jiangsu	31.647	120.077	0
+Luoyang		CN	Jiangsu	34.711	119.107	0
+Luoyang		CN	Yunnan	24.930	102.805	0
+Luoyang		CN	Zhejiang	27.561	119.711	0
+Luoyuan		CN	Guangdong	23.579	112.751	0
+Luoyuan		CN	Shaanxi	34.200	109.817	0
+Luozhen		CN	Jiangxi	28.120	116.263	0
+Luozhou		CN	Fujian	25.985	119.344	0
+Luozhou		CN	Guangdong	21.606	110.277	0
+Luozhuang		CN	Henan	38.701	114.788	0
+Luozigou		CN	Jilin	43.729	130.340	0
+Luo’ao		CN	Jiangxi	25.935	115.293	0
+Lupak		ID	Central Kalimantan	-3.382	114.268	0
+Lupe		ID	East Nusa Tenggara	-10.617	121.553	0
+Luping		CN	Gansu	36.354	107.057	0
+Lupire		AO	Cuando Province	-14.640	19.603	0
+Lupu		CN	Zhejiang	28.192	121.236	0
+Luqiao		CN	Shaanxi	34.685	108.918	0
+Luqiao		CN	Sichuan	29.932	102.232	0
+Luragung		ID	West Java	-7.017	108.638	0
+Luragung Tonggoh		ID	West Java	-7.021	108.636	0
+Lurah		ID	Banten	-6.533	106.386	0
+Luremo		AO	Luanda Norte	-8.515	17.827	0
+Luricocha		PE	Ayacucho	-12.899	-74.274	0
+Luring		CN	Tibet	32.267	84.200	0
+Lurut		ID	East Nusa Tenggara	-8.653	120.659	0
+Lurøy		NO	Nordland	66.419	12.842	0
+Lushan		CN	Henan	33.744	112.906	0
+Lushan		CN	Zhejiang	30.009	119.904	0
+Lushi		CN	Henan	34.057	111.054	0
+Lushi		CN	Hubei	30.666	113.336	0
+Lushikeng		CN	Fujian	23.761	117.255	0
+Lushui		CN	Hunan	26.960	113.556	0
+Lushuihe		CN	Jilin	42.519	127.783	0
+Lusi		CN	Jiangxi	28.899	117.303	0
+Lusigang		CN	Jiangxi	28.754	116.650	0
+Lutembo		AO	Moxico	-13.487	21.375	0
+Luthu		ID	Aceh	5.314	95.403	0
+Luti		ID	East Nusa Tenggara	-10.255	123.604	0
+Lutian		CN	Fujian	25.023	117.824	0
+Lutianxiang		CN	Jiangxi	28.948	116.925	0
+Lutou		CN	Hubei	32.245	112.930	0
+Lutou		CN	Shandong	37.612	120.459	0
+Lutuai		AO	Moxico	-12.658	20.130	0
+Lutun		CN	Liaoning	40.264	122.189	0
+Luuka Town		UG	Eastern Region	0.701	33.300	0
+Luvaca		AO	Zaire	-5.983	14.767	0
+Luvemba		AO	Huambo	-11.956	15.444	0
+Luvo		AO	Zaire	-5.849	14.084	0
+Luvuei		AO	Moxico	-13.073	21.166	0
+Luwan		CN	Shanghai	31.209	121.463	0
+Luwang		CN	Hubei	31.506	114.476	0
+Luwus		ID	Bali	-8.398	115.196	0
+Luxi		CN	Anhui	29.707	117.507	0
+Luxi		CN	Guangdong	23.563	114.274	0
+Luxi		CN	Hubei	29.912	113.680	0
+Luxi		CN	Jiangxi	27.636	114.035	0
+Luxi		CN	Jiangxi	29.435	115.233	0
+Luxia		CN	Fujian	26.490	118.296	0
+Luya		PE	Amazonas	-6.164	-77.945	0
+Luyang		CN	Chongqing	31.236	108.690	0
+Luyang		CN	Fujian	25.586	119.758	0
+Luyi		CN	Henan	33.101	112.047	0
+Luyuan		CN	Shaanxi	34.536	109.085	0
+Luz de América		EC	Santo Domingo de los Tsáchilas	-0.406	-79.303	0
+Luzhai		CN	Guangxi	24.485	109.735	0
+Luzhang		CN	Yunnan	25.973	98.823	0
+Luzhi		CN	Fujian	25.282	117.460	0
+Luzhi		CN	Jiangsu	31.276	120.868	0
+Luzhou		CN	Guangdong	23.366	114.524	0
+Luzhou		CN	Jiangxi	28.207	114.838	0
+Luzhuangzi		CN	Henan	38.604	114.674	0
+Luzi i Vogël		AL	Tirana	41.127	19.574	0
+Lučani		RS	Central Serbia	43.861	20.138	0
+Lúbia		AO	Bíe	-11.021	17.096	0
+Lücheng		CN	Jiangsu	31.899	119.735	0
+Lücheng	Luecheng	CN	Jiangsu	31.899	119.735	0
+Lücongpo		CN	Hubei	30.819	110.252	0
+Lücongpo	Luecongpo	CN	Hubei	30.819	110.252	0
+Lühua		CN	Shanghai	31.767	121.215	0
+Lühua	Luehua	CN	Shanghai	31.767	121.215	0
+Lüjiabao		CN	Gansu	40.190	94.702	0
+Lüjiabao	Luejiabao	CN	Gansu	40.190	94.702	0
+Lülin		CN	Hubei	31.314	113.077	0
+Lülin	Luelin	CN	Hubei	31.314	113.077	0
+Lüling		CN	Anhui	30.849	118.127	0
+Lüling	Lueling	CN	Anhui	30.849	118.127	0
+Lümeng		CN	Jiangxi	29.270	117.172	0
+Lümeng	Luemeng	CN	Jiangxi	29.270	117.172	0
+Lün		MN	Central Aimak	47.867	105.250	0
+Lüshan		CN	Zhejiang	30.930	119.918	0
+Lüshan	Lueshan	CN	Zhejiang	30.930	119.918	0
+Lüsigang		CN	Jiangsu	32.055	121.596	0
+Lüsigang	Luesigang	CN	Jiangsu	32.055	121.596	0
+Lütian		CN	Guangdong	23.811	113.944	0
+Lütian	Luetian	CN	Guangdong	23.811	113.944	0
+Lützelbach		DE	Hesse	49.786	9.078	0
+Lüwang		CN	Liaoning	40.400	122.873	0
+Lüwang	Luewang	CN	Liaoning	40.400	122.873	0
+Lüxiang		CN	Shanghai	30.830	121.170	0
+Lüxiang	Luexiang	CN	Shanghai	30.830	121.170	0
+Lüyang		CN	Hubei	30.528	115.534	0
+Lüyang		CN	Liaoning	41.382	121.666	0
+Lüyang	Lueyang	CN	Hubei	30.528	115.534	0
+Lüyang	Lueyang	CN	Liaoning	41.382	121.666	0
+Lüyuan		CN	Jilin	43.878	125.249	0
+Lũng Hồ		VN	Tuyen Quang	22.985	105.240	0
+Lương Sơn		VN	Phu Tho	20.871	105.526	0

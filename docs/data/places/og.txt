@@ -1,0 +1,124 @@
+Ogbia		NG	Bayelsa State	4.688	6.315	550
+Ogbia	Ogbia Town	NG	Bayelsa State	4.688	6.315	550
+Ogbomoso		NG	Oyo State	8.134	4.240	433
+Ogbomoso	Ogbomocho	NG	Oyo State	8.134	4.240	433
+Ogbomoso	Ogbomosho	NG	Oyo State	8.134	4.240	433
+Cape Coast	Ogwa	GH	Central	5.105	-1.247	212
+Oxnard	ogseunadeu	US	California	34.197	-119.177	207
+Quarto Oggiaro	Oggiaro	IT	Lombardy	45.513	9.143	182
+Oxford	ogseupeodeu	GB	England	51.752	-1.256	162
+Ōgaki		JP	Gifu	35.350	136.617	162
+Ōgaki	Ogaki-chhi	JP	Gifu	35.350	136.617	162
+Ōgaki	ogaki si	JP	Gifu	35.350	136.617	162
+Santa Fe	Ogapoge *	US	New Mexico	35.687	-105.938	88
+Ogden		US	Utah	41.223	-111.974	85
+Ogden	Ogden City	US	Utah	41.223	-111.974	85
+Ogden	Ogdun	US	Utah	41.223	-111.974	85
+Ogden	ogeudeon	US	Utah	41.223	-111.974	85
+Ogden	oguden	US	Utah	41.223	-111.974	85
+Ogaminana		NG	Kogi State	7.594	6.218	84
+Neelankarai	Oggiyamduraipakkam	IN	Tamil Nadu	12.950	80.259	77
+Ogōri		JP	Fukuoka	33.387	130.549	59
+Okcheon	ogcheon	KR	North Chungcheong	36.301	127.568	57
+Okcheon	ogcheongun	KR	North Chungcheong	36.301	127.568	57
+Ogawa		JP	Aichi	34.967	136.967	50
+Ogi		JP	Saga	33.280	130.195	44
+Ogoja		NG	Cross River State	6.658	8.799	37
+Ogawamachi		JP	Saitama	36.053	139.266	29
+Ogwashi-Uku		NG	Delta	6.178	6.525	26
+Ogikubo		JP	Tokyo	35.698	139.624	26
+Oga		JP	Akita	39.871	139.849	25
+Ōguchi		JP	Aichi	35.341	136.911	24
+Ogōri-shimogō		JP	Yamaguchi	34.100	131.400	24
+Ogre		LV	Ogre	56.816	24.614	23
+Ogura		JP	Gunma	36.457	138.995	22
+Oguta		NG	Imo State	5.710	6.809	22
+Oghi		PK	Khyber Pakhtunkhwa	34.498	73.014	21
+Ogembo		KE	Kisii County	-0.801	34.726	20
+Ogoudou		CI	Goh-Djiboua	5.897	-5.158	19
+Ōgushi		JP	Saitama	36.022	139.466	18
+Ōgi		JP	Tokyo	35.767	139.771	16
+Ogawa		JP	Tochigi	36.750	140.133	15
+Ogontz		US	Pennsylvania	40.052	-75.151	15
+Ogíjares		ES	Andalusia	37.119	-3.608	13
+Oğuzeli		TR	Gaziantep	36.966	37.513	12
+Ogose		JP	Saitama	35.959	139.290	11
+Ogano		JP	Saitama	36.022	139.003	11
+Ogdensburg		US	New York	44.694	-75.486	11
+Ogurugu		NG	Kogi State	6.786	6.950	9
+Ogden		CA	Alberta	50.993	-114.014	8
+Oggiono		IT	Lombardy	45.791	9.348	8
+Ogunimachi		JP	Yamagata	38.062	139.748	7
+Ogulin		HR	Karlovac	45.266	15.229	7
+Ogunja		KE	Siaya County	0.190	34.299	7
+Ogden		US	North Carolina	34.272	-77.819	7
+Oğuz		AZ	Oğuz	41.071	47.465	7
+Oguzhan		TM	Mary	37.318	61.086	6
+Ogrezeni		RO	Giurgiu County	44.420	25.768	5
+Ogallala		US	Nebraska	41.128	-101.720	5
+Ogrodzieniec		PL	Silesia	50.452	19.520	4
+Oggiona con Santo Stefano		IT	Lombardy	45.704	8.817	4
+Ogies		ZA	Mpumalanga	-26.049	29.064	4
+Oglesby		US	Illinois	41.295	-89.060	4
+Oghlwapo		CI	Lagunes District	5.403	-3.744	3
+Oglinzi		RO	Neamț County	47.251	26.350	3
+Ōgimi		JP	Okinawa	26.701	128.117	3
+Ogod		PH	Bicol Region	12.901	123.617	3
+Ogasawara		JP	Tokyo	27.097	142.204	3
+Oghlū		IR	East Azerbaijan	38.177	46.223	3
+Ograda		RO	Ialomița County	44.615	27.570	3
+Ogmore Vale		GB	Wales	51.602	-3.542	2
+Ogra		RO	Mureș County	46.433	24.317	2
+Ogdensburg		US	New Jersey	41.082	-74.592	2
+Ogtongon		PH	Western Visayas	10.773	123.520	2
+Ogden		US	Kansas	39.111	-96.706	2
+Ogden		US	Iowa	42.039	-94.028	2
+Ogurlu		TR	Samsun	41.104	35.175	2
+Oggau		AT	Burgenland	47.833	16.667	2
+Ognyovka		KZ	East Kazakhstan	49.684	83.017	2
+Oglanly		TM	Balkan	39.848	54.494	2
+Oğlaklı		TR	Diyarbakır Province	37.877	39.942	2
+Ogliastro Cilento		IT	Campania	40.351	15.046	2
+Ogari		CI	Savanes District	9.537	-5.925	2
+Ogawa		JP	Nara	34.405	135.970	2
+Oglala		US	South Dakota	43.189	-102.740	1
+Ogunquit		US	Maine	43.249	-70.599	1
+Oglethorpe		US	Georgia	32.294	-84.061	1
+Ognjaci		MK		41.922	21.583	1
+Ogden Dunes		US	Indiana	41.623	-87.192	1
+Ogeu-les-Bains		FR	New Aquitaine	43.147	-0.505	1
+Ognes		FR	Hauts-de-France	49.612	3.193	1
+Oğulbey		TR	Ankara	39.687	32.826	1
+Oguédoumé		CI	Lagunes District	5.378	-3.775	1
+Oğuz		TR	Mardin	37.179	40.955	1
+Ogretin		RO	Prahova	45.265	26.092	1
+Ogilvie Ridge		CA	Alberta	53.464	-113.564	1
+Oglianico		IT	Piedmont	45.342	7.692	1
+Oggelshausen		DE	Baden-Wurttemberg	48.067	9.650	1
+Oğlaksuyu		TR	Ağrı	39.455	42.771	1
+Ogmore-by-Sea		GB	Wales	51.461	-3.630	1
+Ogrodzona		PL	Silesia	49.768	18.729	1
+Oggebbio		IT	Piedmont	45.991	8.647	1
+Ogden		US	Illinois	40.114	-87.956	1
+Oğuzköy		TR	Denizli	37.456	29.342	1
+Oğuzköy	Oguzkoey	TR	Denizli	37.456	29.342	1
+Ogrăzile		RO	Buzău County	45.117	26.680	1
+Ogy		BE	Wallonia	50.721	3.780	1
+Oger		FR	Grand Est	48.958	4.015	1
+Ogongo		NA	Omusati Region	-17.679	15.296	1
+Oğulpaşa		TR	Bilecik	40.463	29.883	1
+Ogni		UA	Crimea	45.767	33.388	1
+Öğdem		TR	Artvin	40.917	41.636	0
+Oğuzköy		TR	Erzincan	39.523	38.836	0
+Oğuzköy	Oguzkoey	TR	Erzincan	39.523	38.836	0
+Oganlima		ID	Lampung	-4.867	104.703	0
+Ogbede		NG	Enugu State	6.673	7.374	0
+Ogbere		NG	Ogun State	6.739	4.161	0
+Oghara		NG	Delta	5.936	5.666	0
+Ogidi		NG	Anambra	6.152	6.863	0
+Ogotua		ID	Central Sulawesi	0.959	120.264	0
+Ogu		NG	Rivers State	4.722	7.199	0
+Oguma		NG	Kogi State	7.896	7.062	0
+Oğuz		TR	Batman	37.815	41.374	0
+Oğuzlar		TR	Çorum	40.754	34.703	0
+Ögöömör		MN	Ömnögovĭ	43.783	104.481	0

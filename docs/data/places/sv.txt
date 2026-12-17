@@ -1,0 +1,238 @@
+Yekaterinburg	Sverdlovsk	RU	Sverdlovsk Oblast	56.857	60.615	1495
+Yekaterinburg	Sverolovsk	RU	Sverdlovsk Oblast	56.857	60.615	1495
+Swansea	Svonsi	GB	Wales	51.621	-3.943	300
+Swansea	Svonsio	GB	Wales	51.621	-3.943	300
+Swansea	Svonsis	GB	Wales	51.621	-3.943	300
+Swansea	Svonzi	GB	Wales	51.621	-3.943	300
+Swansea	svanzi	GB	Wales	51.621	-3.943	300
+Swansea	svonjhi	GB	Wales	51.621	-3.943	300
+Swindon	Svindon	GB	England	51.558	-1.781	202
+Swindon	Svindonas	GB	England	51.558	-1.781	202
+Swindon	Svindono	GB	England	51.558	-1.781	202
+Zwolle	Svolla	NL	Overijssel	52.513	6.094	130
+Savannakhet	Svannakhet	LA	Savannakhet Province	16.570	104.762	126
+Schwerin	Sverin	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Schwerin	Sverinas	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Schwerin	Sverine	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Schwerin	sverina	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Novoural’sk	Sverdlovsk-44	RU	Sverdlovsk Oblast	57.255	60.091	94
+Svetlanovskiy		RU	Leningradskaya Oblast'	60.003	30.331	86
+Svetlanovskiy	Svetlanovskij	RU	Leningradskaya Oblast'	60.003	30.331	86
+Svetlanovskiy	Svetlanovskoe	RU	Leningradskaya Oblast'	60.003	30.331	86
+Ostrowiec Świętokrzyski	Svento Kryziaus Ostrovecas	PL	Świętokrzyskie	50.929	21.385	74
+Budyonnovsk	Svetaya Kresta	RU	Stavropol Kray	44.784	44.166	68
+Budyonnovsk	Svyatoy Krest	RU	Stavropol Kray	44.784	44.166	68
+Belogorsk	Svobodnyy-18	RU	Amur Oblast	50.912	128.512	68
+Dovzhansk	Sverdlovs'k	UA	Luhansk	48.076	39.647	63
+Dovzhansk	Sverdlovsk	UA	Luhansk	48.076	39.647	63
+Svetlogorsk		BY	Homyel’ Voblasc’	52.633	29.739	62
+Svetlogorsk	Svetlagorsk	BY	Homyel’ Voblasc’	52.633	29.739	62
+Svetlogorsk	Svyetlahorsk	BY	Homyel’ Voblasc’	52.633	29.739	62
+Schwäbisch Gmünd	Svabijos Gmiundas	DE	Baden-Wurttemberg	48.799	9.798	61
+Svobodnyy		RU	Amur Oblast	51.375	128.140	61
+Svobodnyy	Svobodni	RU	Amur Oblast	51.375	128.140	61
+Svobodnyy	Svobodnyi	RU	Amur Oblast	51.375	128.140	61
+Svobodnyy	Svobodnyj	RU	Amur Oblast	51.375	128.140	61
+Świdnica	Svidnica	PL	Lower Silesia	50.844	16.489	60
+Świdnica	Svidnice	PL	Lower Silesia	50.844	16.489	60
+Świdnica	Svidnicja	PL	Lower Silesia	50.844	16.489	60
+Sviblovo		RU	Moscow	55.850	37.633	60
+Liski	Svoboda	RU	Voronezh Oblast	50.982	39.504	56
+Świętochłowice	Sventochlovices	PL	Silesia	50.296	18.917	56
+Świętochłowice	Sventohlovice	PL	Silesia	50.296	18.917	56
+Świętochłowice	Sventokhlovice	PL	Silesia	50.296	18.917	56
+Świętochłowice	Svintohuvitso	PL	Silesia	50.296	18.917	56
+Świętochłowice	Svjentokhlovice	PL	Silesia	50.296	18.917	56
+Świętochłowice	Svjetohlovice	PL	Silesia	50.296	18.917	56
+São Tomé	Svaety Tomas	ST	São Tomé Island	0.338	6.730	53
+São Tomé	Svätý Tomáš	ST	São Tomé Island	0.338	6.730	53
+Swakopmund	Svakopmund	NA	Erongo Region	-22.678	14.527	53
+Swakopmund	Svakopmundas	NA	Erongo Region	-22.678	14.527	53
+Swakopmund	svakopamunda	NA	Erongo Region	-22.678	14.527	53
+Svyatoshyn		UA	Kyiv City	50.463	30.346	53
+Svyatoshyn	Svjatoshin	UA	Kyiv City	50.463	30.346	53
+Svyatoshyn	Svjatoshins'kij rajon	UA	Kyiv City	50.463	30.346	53
+Svyatoshyn	Svyatoshynskyi	UA	Kyiv City	50.463	30.346	53
+Svyatoshyn	Svyatoshynskyi District	UA	Kyiv City	50.463	30.346	53
+Svyatoshyn	Svyatoshynskyi Rayon	UA	Kyiv City	50.463	30.346	53
+Schwerte	Sverte	DE	North Rhine-Westphalia	51.444	7.567	50
+Kotka	Svensksund	FI	Kymenlaakso	60.466	26.946	50
+Svitlovodsk		UA	Kirovohrad	49.063	33.246	43
+Svetlograd		RU	Stavropol Kray	45.327	42.856	40
+Svishtov		BG	Veliko Tarnovo	43.619	25.350	30
+Svendborg		DK	South Denmark	55.060	10.607	27
+Svay Rieng		KH	Svay Rieng	11.088	105.799	24
+Svetlyy		RU	Kaliningrad Oblast	54.675	20.135	22
+Svobody		RU	Stavropol Kray	44.026	43.050	18
+Svalyava		UA	Zakarpattia	48.547	22.987	17
+Svilengrad		BG	Haskovo	41.768	26.198	17
+Svyatopetrivske		UA	Kyiv Oblast	50.382	30.323	16
+Svatove		UA	Luhansk	49.409	38.155	16
+Svitavy		CZ	Pardubice Region	49.756	16.468	16
+Svetogorsk		RU	Leningradskaya Oblast'	61.112	28.863	16
+Svirsk		RU	Irkutsk Oblast	53.091	103.343	15
+Sveti Nikole		MK	Sveti Nikole	41.870	21.953	13
+Svetlyy Yar		RU	Volgograd Oblast	48.474	44.785	13
+Svetlyy		RU	Saratov Oblast	51.674	45.631	12
+Svedala		SE	Skåne	55.508	13.235	12
+Svitlodarsk		UA	Donetsk	48.434	38.223	11
+Svetlogorsk		RU	Kaliningrad Oblast	54.940	20.155	11
+Svidník		SK	Prešov Region	49.308	21.570	10
+Svobodnyy		RU	Sverdlovsk Oblast	58.040	60.396	10
+Svay Rumpea		KH	Kampong Speu Province	11.213	104.576	9
+Svetlyy		RU	Orenburg Oblast	50.820	60.851	9
+Svoge		BG	Sofia	42.967	23.350	9
+Svenstrup		DK	North Denmark	56.603	9.944	8
+Svenstrup		DK	North Denmark	56.972	9.848	8
+Svit		SK	Prešov Region	49.060	20.207	8
+Svetlyy		RU	Tomsk Oblast	56.917	85.967	8
+Svinninge		DK	Zealand	55.721	11.465	7
+Světlá nad Sázavou		CZ	Vysocina	49.668	15.404	6
+Svesa		UA	Sumy	51.951	33.934	6
+Svätý Jur		SK	Bratislava Region	48.252	17.215	6
+Svätý Jur	Svaety Jur	SK	Bratislava Region	48.252	17.215	6
+Svislach		BY	Grodnenskaya	53.034	24.097	6
+Sverdlovskiy		RU	Moscow Oblast	55.910	38.150	6
+Švenčionys		LT	Vilnius	55.135	26.159	6
+Svecha		RU	Kirov Oblast	58.278	47.512	5
+Svarychiv		UA	Ivano-Frankivsk	48.959	24.189	5
+Švenčionėliai		LT	Vilnius	55.162	26.002	5
+Svolvær		NO	Nordland	68.234	14.568	5
+Svodna		BA	Srpska	45.038	16.540	4
+Svogerslev		DK	Zealand	55.634	12.015	4
+Svyatohirsk		UA	Donetsk	49.041	37.572	4
+Svislach		BY	Minsk	53.640	27.920	4
+Svelvik		NO	Buskerud	59.614	10.409	4
+Sveti Vlas		BG	Burgas	42.714	27.759	4
+Svalöv		SE	Skåne	55.913	13.108	4
+Svalöv	Svaloev	SE	Skåne	55.913	13.108	4
+Svejbæk		DK	Central Jutland	56.133	9.633	4
+Svenljunga		SE	Västra Götaland	57.496	13.111	4
+Svatobořice-Mistřín		CZ	South Moravian	48.976	17.088	4
+Svojat		BA		44.395	18.738	4
+Sviyazhsk		RU	Tatarstan Republic	55.773	48.661	4
+Sven’		RU	Bryansk Oblast	53.182	34.551	3
+Svrčinovec		SK	Žilina Region	49.481	18.796	3
+Svärtinge		SE	Östergötland	58.655	16.028	3
+Svärtinge	Svaertinge	SE	Östergötland	58.655	16.028	3
+Svensson Heights		AU	Queensland	-24.886	152.332	3
+Svetlopolyansk		RU	Kirov Oblast	59.418	52.360	3
+Svitlohirske		UA	Poltava	48.890	34.071	3
+Svortland		NO	Vestland	59.793	5.172	3
+Svinninge		DK	Zealand	55.883	11.610	3
+Svätý Peter		SK	Nitra Region	47.842	18.254	3
+Svätý Peter	Svaety Peter	SK	Nitra Region	47.842	18.254	3
+Sveti Ivan Zelina		HR	Zagreb County	45.960	16.243	3
+Sveg		SE	Jämtland	62.034	14.366	3
+Svodín		SK	Nitra Region	47.911	18.500	2
+Svobodnyy		RU	Saratov Oblast	52.330	46.371	2
+Svebølle		DK	Zealand	55.652	11.287	2
+Svetovrachane		BG	Sofia-Capital	42.783	23.388	2
+Svorónos		GR	Central Macedonia	40.268	22.464	2
+Šventoji		LT	Klaipėda County	56.026	21.084	2
+Svoboda nad Úpou		CZ	Hradec Králové Region	50.626	15.816	2
+Svanesund		SE	Västra Götaland	58.143	11.818	2
+Svängsta		SE	Blekinge	56.267	14.767	2
+Svängsta	Svaengsta	SE	Blekinge	56.267	14.767	2
+Svatkovo		RU	Moscow Oblast	56.383	38.217	2
+Svityaz		UA	Volyn	51.482	23.859	2
+Sveti Anton		SI	Urban Municipality of Koper	45.526	13.832	2
+Svederník		SK	Žilina Region	49.265	18.647	2
+Svitávka		CZ	South Moravian	49.502	16.598	2
+Svetloye		UA	Crimea	45.633	34.663	2
+Sveti Filip i Jakov		HR	Zadar	43.965	15.430	2
+Svinná		SK	Trenčín Region	48.788	18.164	2
+Svyatylivka		UA	Poltava	49.463	32.817	2
+Švihov		CZ	Plzeň Region	49.481	13.284	2
+Svatava		CZ	Carlsbad Region	50.192	12.625	2
+Svratka		CZ	Vysocina	49.711	16.032	2
+Sveio		NO	Vestland	59.542	5.352	2
+Světice		CZ	Central Bohemia	49.970	14.666	1
+Svetlogorsk		RU	Krasnoyarsk Krai	66.938	88.353	1
+Sveta Marija		HR	Međimurje	46.332	16.745	1
+Sveta Nedjelja		HR	Zagreb County	45.798	15.781	1
+Svätoplukovo		SK	Nitra Region	48.228	18.056	1
+Svätoplukovo	Svaetoplukovo	SK	Nitra Region	48.228	18.056	1
+Sviadnov		CZ	Moravian-Silesian Region	49.689	18.328	1
+Světlá Hora		CZ	Moravian-Silesian Region	50.046	17.399	1
+Svärdsjö		SE	Dalarna	60.740	15.902	1
+Svärdsjö	Svaerdsjoe	SE	Dalarna	60.740	15.902	1
+Svitle		UA	Donetsk	48.398	37.115	1
+Svätý Anton		SK	Banská Bystrica Region	48.419	18.940	1
+Svätý Anton	Svaety Anton	SK	Banská Bystrica Region	48.419	18.940	1
+Svelgen		NO	Vestland	61.770	5.295	1
+Svetlaya		RU	Primorye	46.541	138.331	1
+Sviniţa		RO	Mehedinți County	44.500	22.106	1
+Svalsta		SE	Södermanland	58.743	16.870	1
+Svaneke		DK	Capital Region	55.136	15.141	1
+Svyato-Pokrovske		UA	Donetsk	47.165	37.170	1
+Sveti Duh		SI	Škofja Loka	46.183	14.333	1
+Sveti Petar u Šumi		HR	Istria	45.184	13.868	1
+Sveti Ivan Žabno		HR	Koprivnica-Križevci	45.946	16.613	1
+Svetlîi		MD	Gagauzia	46.017	28.568	1
+Svitlodolynske		UA	Odesa	46.091	29.587	1
+Svitle		UA	Donetsk	48.309	37.230	1
+Svaneholm		SE	Västra Götaland	57.617	12.817	1
+Svartvik		SE	Västernorrland	62.586	17.908	1
+Svir'stroy		RU	Leningradskaya Oblast'	60.800	33.716	1
+Světlá pod Ještědem		CZ	Liberec Region	50.711	14.986	1
+Svyatotroyitske		UA	Zaporizhzhia	46.550	35.646	1
+Světec		CZ	Ústí nad Labem Region	50.576	13.812	1
+Sverdlov		AM	Lori	41.097	44.398	1
+Švábenice		CZ	South Moravian	49.278	17.123	1
+Sveti Križ Začretje		HR	Krapina-Zagorje	46.081	15.911	1
+Svarte		SE	Skåne	55.432	13.714	1
+Svenstavik		SE	Jämtland	62.767	14.435	1
+Svätý Kríž		SK	Žilina Region	49.050	19.533	1
+Svätý Kríž	Svaety Kriz	SK	Žilina Region	49.050	19.533	1
+Svratouch		CZ	Pardubice Region	49.724	16.034	1
+Svir		BY	Minsk	54.852	26.395	1
+Svibovec Podravski		HR	Varaždin	46.356	16.282	1
+Šveicarija		LT	Kaunas	55.048	24.265	1
+Svirzh		UA	Lviv	49.651	24.435	1
+Sv. Trojica v Slov. Goricah		SI	Municipality of Sveta Trojica v Slovenskih Goricah	46.577	15.877	1
+Svatý Mikuláš		CZ	Central Bohemia	49.991	15.350	1
+Svyatomykolayivka		UA	Mykolaiv	47.029	32.107	1
+Sveti Ðurađ		HR	County of Osijek-Baranja	45.739	18.246	1
+Sveti Ðurađ	Sveti Durag	HR	County of Osijek-Baranja	45.739	18.246	1
+Svoronáta		GR	Ionian Islands	38.115	20.522	1
+Svichkareve		UA	Poltava	49.326	34.016	1
+Svyrydivka		UA	Poltava	50.483	33.216	1
+Svitle		UA	Odesa	46.636	30.832	1
+Svinařov		CZ	Central Bohemia	50.181	14.050	1
+Svor		CZ	Liberec Region	50.792	14.597	1
+Svatý Jan		CZ	Central Bohemia	49.637	14.311	1
+Sveržov		SK	Prešov Region	49.335	21.161	1
+Svárov		CZ	Central Bohemia	50.062	14.151	1
+Sveto Mitrani		MK	Krushevo	41.322	21.305	1
+Sveti Petar		HR	Karlovac	45.268	15.206	1
+Svémyslice		CZ	Central Bohemia	50.146	14.648	1
+Svitlodolynske		UA	Zaporizhzhia	47.082	35.511	1
+Svartå		SE	Västerbotten	65.033	20.767	1
+Sveta		MK	Demir Hisar	41.267	21.272	1
+Sveta Petka		MK	Sopište	41.941	21.334	1
+Svarstad		NO	Innlandet	61.700	11.217	1
+Sveti Ilija		HR	Varaždin	46.247	16.325	1
+Sveti Ðurđ		HR	Varaždin	46.284	16.604	1
+Sveti Ðurđ	Sveti Durg	HR	Varaždin	46.284	16.604	1
+Svojšice		CZ	Central Bohemia	50.003	15.041	1
+Sveti Petar Ludbreški		HR	Varaždin	46.251	16.692	1
+Sveti Juraj		HR	Lika-Senj	44.928	14.922	1
+Svatá Maří		CZ	South Bohemian Region	49.065	13.831	1
+Svanberga		SE	Stockholm	59.844	18.666	1
+Svobodné Heřmanice		CZ	Moravian-Silesian Region	49.946	17.674	1
+Svätá Mária		SK	Košice Region	48.433	21.839	1
+Svätá Mária	Svaeta Maria	SK	Košice Region	48.433	21.839	1
+Sveti Matej		HR	Krapina-Zagorje	45.967	16.067	1
+Sveti Martin na Muri		HR	Međimurje	46.525	16.363	0
+Sveti Tomaž		SI	Municipality of Sveti Tomaž	46.484	16.079	0
+Sveti Lovreč		HR	Istria	45.176	13.742	0
+Svetvinčenat		HR	Istria	45.088	13.884	0
+Sveti Petar Orehovec		HR	Koprivnica-Križevci	46.079	16.454	0
+Sveti Jurij		SI	Municipality of Sveti Jurij ob Ščavnici	46.569	16.023	0
+Sv. Ana v Slov. Goricah		SI	Municipality of Sveta Ana	46.649	15.844	0
+Svay Chek		KH	Banteay Meanchey	13.805	102.962	0
+Svay Teab		KH	Svay Rieng	11.055	105.885	0
+Sviatovasylivka		UA	Dnipropetrovsk	48.179	34.562	0
+Svilajnac		RS	Central Serbia	44.234	21.197	0
+Svrljig		RS	Central Serbia	43.413	22.121	0

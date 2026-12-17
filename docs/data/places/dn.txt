@@ -1,0 +1,62 @@
+Dhanbad	dnbad	IN	Jharkhand	23.798	86.430	1196
+Dnipro		UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	Dnepr	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	Dnepropetrovsk	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	Dniepr	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	Dniepropetrovskas	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	Dnipropetrovs'k	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	Dnipropetrovsk	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	Dnipropetrovsko	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	Dnipropetrowsk	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	Dniproslav	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	Dnjepropetrovsk	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	Dnjipro	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	Dnjipropetrovsk	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	Dnyipro	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	dnepropetrovska	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	dnepʼri	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	dnybrw	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	dnyprwptrwbsq	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	dnyprwptrwfsk	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	dnyprwptrwwsk	UA	Dnipropetrovsk	48.467	35.041	975
+Dnipro	dnyprʼ	UA	Dnipropetrovsk	48.467	35.041	975
+Denver	dnfr	US	Colorado	39.739	-104.985	729
+Denver	dnwr	US	Colorado	39.739	-104.985	729
+Denver	dnwr  klradw	US	Colorado	39.739	-104.985	729
+Denver	dnwwr	US	Colorado	39.739	-104.985	729
+Denpasar	dnpasar	ID	Bali	-8.650	115.217	670
+Dniprovskyi		UA	Kyiv City	50.454	30.601	358
+Dniprovskyi	Dniprovs'kij rajon	UA	Kyiv City	50.454	30.601	358
+Dniprovskyi	Dniprovskij	UA	Kyiv City	50.454	30.601	358
+Dniprovskyi	Dniprovskyi District	UA	Kyiv City	50.454	30.601	358
+Dniprovskyi	Dniprovskyi Rayon	UA	Kyiv City	50.454	30.601	358
+Dniprovskyi	Dnyiprovszkij keruelet	UA	Kyiv City	50.454	30.601	358
+Dniprovskyi	Dnyiprovszkij kerület	UA	Kyiv City	50.454	30.601	358
+Denizli	dnyzly	TR	Denizli	37.774	29.087	313
+Kamyanske	Dneprojerzinsk	UA	Dnipropetrovsk	48.517	34.606	227
+Kamyanske	Dnieprodzierzynsk	UA	Dnipropetrovsk	48.517	34.606	227
+Kamyanske	Dniprodzerzhins'k	UA	Dnipropetrovsk	48.517	34.606	227
+Kamyanske	Dniprodzerzhynsk	UA	Dnipropetrovsk	48.517	34.606	227
+Kamyanske	Dniprodzerzyns'k	UA	Dnipropetrovsk	48.517	34.606	227
+Kamyanske	Dnyiprodzerzsinszk	UA	Dnipropetrovsk	48.517	34.606	227
+Kamyanske	dnipʼrodzerzhinskʼi	UA	Dnipropetrovsk	48.517	34.606	227
+Dundee	dndy	GB	Scotland	56.469	-2.975	148
+Dunedin	dnydyn	NZ	Otago	-45.874	170.504	133
+Denton	dntwn  tgzas	US	Texas	33.215	-97.133	131
+Dunkirk	dnkrk	FR	Hauts-de-France	51.034	2.377	86
+Dunkirk	dnqrq	FR	Hauts-de-France	51.034	2.377	86
+Den Helder	dn hldr	NL	North Holland	52.960	4.759	60
+Dongola	dnqla	SD	Northern State	19.182	30.477	56
+Dongola	dnqlh	SD	Northern State	19.182	30.477	56
+Dniprorudne		UA	Zaporizhzhia	47.390	35.001	18
+Dnestrovsc		MD	Transnistria	46.624	29.906	10
+Dno		RU	Pskov Oblast	57.829	29.969	10
+Dniprovske		UA	Dnipropetrovsk	48.590	34.414	6
+Dnipryany		UA	Kherson	46.748	33.266	4
+Dniprovka		UA	Zaporizhzhia	47.428	34.618	4
+Dneprovskaya		RU	Krasnodar Krai	45.624	38.808	3
+Dniprovka		UA	Crimea	45.714	34.363	2
+Dnistrivka		UA	Chernivtsi	48.537	26.927	1
+Dnipro Quarter		UA	Kyiv Oblast	51.527	30.762	1
+Dněsice		CZ	Plzeň Region	49.605	13.265	1
+Dniprovokamianka		UA	Dnipropetrovsk	48.795	34.015	1

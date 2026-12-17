@@ -1,0 +1,31 @@
+Nairobi	ⵏⴰⵢⵔⵓⴱⵉ	KE	Nairobi County	-1.283	36.817	4397
+Casablanca	ⴰⵏⴼⴰ	MA	Casablanca-Settat	33.588	-7.611	3666
+Tripoli	ⵟⵔⴰⴱⵍⵙ	LY	Tripoli	32.887	13.187	1303
+Marrakesh	ⴰⵎⵓⵔⴰⴽⵓⵛ	MA	Marrakesh-Safi	31.634	-8.000	996
+Benghazi	ⴱⵏⵖⴰⵣⵉ	LY	Banghazi	32.115	20.069	757
+Meknes	ⴰⵎⴽⵏⴰⵙ	MA	Fes-Meknes	33.894	-5.547	568
+Oujda	ⵜⵉⵓⵊⴷ	MA	Oriental	34.681	-1.909	540
+Oujda	ⵡⴰⵊⴷⴰ	MA	Oriental	34.681	-1.909	540
+Safi	ⴰⵙⴼⵉ	MA	Marrakesh-Safi	32.299	-9.237	337
+Zliten	ⵣⵍⵉⵜⵏ	LY	Misratah	32.467	14.569	204
+Al Khums	ⵍⵎⵔⵇⴱ	LY	Al Marqab	32.649	14.262	202
+Az Zāwīyah	ⵍⵣⴰⵡⵉⵢⴰ	LY	Az Zawiyah	32.757	12.728	200
+Nador	ⵏⴰⴹⵓⵕ	MA	Oriental	35.168	-2.934	177
+Janzūr	ⵊⵏⵣⵓⵔ	LY	Al Jafarah	32.819	13.017	154
+Sabha	ⵙⴱⵀⴰ	LY	Sabha District	27.038	14.428	149
+Ajdabiya	ⴰⵊⴷⴰⴱⵉⵢⴰ	LY	Al Wahat	30.755	20.226	132
+Al Ajaylat	ⵍⵄⵊⵉⵍⴰⵜ	LY	An Nuqat al Khams	32.757	12.376	131
+Al Bayḑā’	ⵍⴱⵉⴹⴰ	LY	Al Jabal al Akhdar	32.763	21.755	129
+Al Jadīd	ⵍⵊⴷⵉⴷ	LY	Sabha District	27.050	14.400	126
+Berkane	ⴱⴻⵔⴽⴰⵏ	MA	Oriental	34.920	-2.320	119
+Dchira El Jihadia	ⴷⵛⵉⵔⴰ ⵍⵊⵉⵀⴰⴷⵉⵢⴰ	MA	Souss-Massa	30.373	-9.548	110
+Sirte	ⵙⵔⵜ	LY	Surt	31.209	16.589	107
+Darnah	ⴷⵔⵏⴰ	LY	Darnah	32.767	22.637	103
+Al Jumayl	ⵍⵊⵎⵉⵍ	LY	An Nuqat al Khams	32.853	12.061	102
+Lqoliaa	ⵍⵇⵍⵉⵄⴰ	MA	Souss-Massa	30.298	-9.466	91
+Al Marj	ⵍⵎⵔⵊ	LY	Al Marj	32.493	20.829	85
+Şabrātah	ⵚⴱⵔⴰⵜⴰ	LY	Az Zawiyah	32.793	12.488	83
+Al Ḩurshah	ⵍⵃⵔⵛⴰ	LY	Az Zawiyah	32.765	12.674	81
+Şurmān	ⵚⵔⵎⴰⵏ	LY	Az Zawiyah	32.757	12.572	77
+Msalātah	ⵎⵙⵍⴰⵜⴰ	LY	Al Marqab	32.583	14.036	74
+Beni Enzar	ⴱⵏⵉ ⵏⵚⴰⵔ	MA	Oriental	35.260	-2.930	62

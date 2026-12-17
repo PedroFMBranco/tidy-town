@@ -1,0 +1,316 @@
+Cairo	Qahirə	EG	Cairo	30.063	31.250	9607
+Cairo	qahrh	EG	Cairo	30.063	31.250	9607
+Gaziantep	Qazianteb	TR	Gaziantep	37.059	37.383	2222
+Gaziantep	Qaziantep	TR	Gaziantep	37.059	37.383	2222
+Astana	Qaraotkel	KZ	Astana	51.180	71.446	1544
+Kayseri	Qaisariye	TR	Kayseri	38.732	35.485	1452
+Kayseri	Qayseri	TR	Kayseri	38.732	35.485	1452
+Karaj	Qasabeh-e Karaj	IR	Alborz Province	35.833	50.992	1448
+Karaj	qasabihi karaj	IR	Alborz Province	35.833	50.992	1448
+Kazan	Qazan	RU	Tatarstan Republic	55.789	49.122	1244
+Zarqa	Qal'at az Zarqa'	JO	Zarqa	32.073	36.088	793
+Kermanshah	Qahremanshahr	IR	Kermanshah Province	34.314	47.065	621
+Kandahār	Qandahar	AF	Kandahar	31.613	65.710	523
+Kandahār	Qandahor	AF	Kandahar	31.613	65.710	523
+Kandahār	qanidahari	AF	Kandahar	31.613	65.710	523
+Kashgar	Qashqar	CN	Xinjiang	39.467	75.987	507
+Kashgar	Qasqar	CN	Xinjiang	39.467	75.987	507
+Karagandy	Qaraganda	KZ	Karaganda	49.802	73.102	498
+Karagandy	Qaragandi	KZ	Karaganda	49.802	73.102	498
+Karagandy	Qaraghandy	KZ	Karaganda	49.802	73.102	498
+Ardabīl	Qaravol	IR	Ardabil Province	38.250	48.293	411
+Al Qadarif	Qadarif	SD	Al Qaḑārif	14.035	35.383	364
+Qazvin		IR	Qazvin Province	36.269	50.004	334
+Qazvin	Qazwen	IR	Qazvin Province	36.269	50.004	334
+Al Qāhirah al Jadīdah	Qāhirah al Jadīdah	EG		30.042	31.444	313
+Qods	Qal'eh Hasan	IR	Tehran	35.721	51.109	310
+Qods	Qal'eh-ye Hasan Khan	IR	Tehran	35.721	51.109	310
+Qods	qalʿih hasan	IR	Tehran	35.721	51.109	310
+Kashan	Qashan	IR	Isfahan	33.982	51.428	304
+Anchorage	Qatuk'e'usht	US	Alaska	61.218	-149.900	290
+Qarshi		UZ	Qashqadaryo	38.861	65.789	278
+Qarshi	Qarsi	UZ	Qashqadaryo	38.861	65.789	278
+Qarshi	qarishi	UZ	Qashqadaryo	38.861	65.789	278
+Qarshi	qarshy	UZ	Qashqadaryo	38.861	65.789	278
+Dezful	Qantara al-Rum	IR	Khuzestan	32.381	48.406	265
+Dezful	Qantarat Andamis	IR	Khuzestan	32.381	48.406	265
+Qina	Qana	EG	Qena	26.164	32.727	253
+Qarchak		IR	Tehran	35.429	51.578	252
+Gaborone	Qaborone	BW	Gaborone	-24.655	25.909	246
+Garland	qarlnd  tkzas	US	Texas	32.913	-96.639	237
+Qā’em Shahr		IR	Māzandarān	36.467	52.868	205
+Qā’em Shahr	qaym shhr	IR	Māzandarān	36.467	52.868	205
+Al Khums	Qabilat al Khums	LY	Al Marqab	32.649	14.262	202
+Cajamarca	Qajamarka	PE	Cajamarca Department	-7.164	-78.500	201
+Cajamarca	Qashamarka	PE	Cajamarca Department	-7.164	-78.500	201
+Qadirpur Ran		PK	Punjab	30.292	71.672	200
+Al Qāmishlī	Qameshli	SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	Qamichli	SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	Qamichliyah	SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	Qamichliye	SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	Qamischli	SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	Qamishliyah	SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	Qamisli	SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	Qamislo	SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	Qāmishlī	SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	qamshlw	SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	qamshly	SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	qamshlۆ	SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	qamyshlۆ	SY	Al-Hasakah	37.052	41.231	184
+Qalyub		EG	Qalyubia	30.179	31.206	156
+Qalyub	Qaliub	EG	Qalyubia	30.179	31.206	156
+Ghardaïa	Qardaya	DZ	Ghardaia	32.491	3.673	143
+Kamālshahr	Qarantineh-ye Kamalabad	IR	Alborz Province	35.862	50.874	142
+Ghazni	Qazni	AF	Ghazni	33.554	68.421	141
+Qeładizê	Qal`at Dizah	IQ	Sulaymaniyah	36.183	45.130	141
+Qeładizê	Qala Diza	IQ	Sulaymaniyah	36.183	45.130	141
+Qeładizê	Qala Dizeh	IQ	Sulaymaniyah	36.183	45.130	141
+Qeładizê	Qaladiz	IQ	Sulaymaniyah	36.183	45.130	141
+Qeładizê	Qaladiza	IQ	Sulaymaniyah	36.183	45.130	141
+Qeładizê	Qaladizay	IQ	Sulaymaniyah	36.183	45.130	141
+Qeładizê	Qaladizi	IQ	Sulaymaniyah	36.183	45.130	141
+Qeładizê	Qaladza	IQ	Sulaymaniyah	36.183	45.130	141
+Al Hindīyah	Qada' al Hindiyah	IQ	Karbala	32.542	44.225	140
+Kairouan	Qairawan	TN	Kairouan	35.678	10.096	139
+Kairouan	Qairouan	TN	Kairouan	35.678	10.096	139
+Kairouan	Qairwan	TN	Kairouan	35.678	10.096	139
+Kairouan	Qayravan	TN	Kairouan	35.678	10.096	139
+Kairouan	Qayrawan	TN	Kairouan	35.678	10.096	139
+Kairouan	Qayruvon	TN	Kairouan	35.678	10.096	139
+Marīvān	Qal`eh-ye Marivan	IR	Kurdistan Province	35.518	46.183	137
+Iranshahr	Qal`eh-ye Naseri	IR	Sistan and Baluchestan	27.202	60.685	131
+Kastamonu	Qastamuni	TR	Kastamonu	41.378	33.775	126
+Karabük	Qarabuek	TR	Karabük Province	41.205	32.628	125
+Karabük	Qarabuk	TR	Karabük Province	41.205	32.628	125
+Guelma	qalmh  aljzayr	DZ	Guelma	36.462	7.426	120
+Guelma	qalmt	DZ	Guelma	36.462	7.426	120
+Guelma	qalmہ	DZ	Guelma	36.462	7.426	120
+Rustaq	Qal`at Kasra	OM	Al Batinah South	23.391	57.424	120
+Cadiz	qads	ES	Andalusia	36.527	-6.289	117
+Bīshah	Qal`at Bishah	SA	'Asir Region	20.001	42.605	116
+Gabès	Qabes	TN	Gabès Governorate	33.881	10.098	110
+Gabès	Qabis	TN	Gabès Governorate	33.881	10.098	110
+Gabès	qabs	TN	Gabès Governorate	33.881	10.098	110
+Kufa	Qada' al Kufah	IQ	Najaf	32.051	44.440	110
+Qal‘at Sukkar		IQ	Dhi Qar	31.863	46.073	110
+Qal‘at Sukkar	Qal`a Sikar	IQ	Dhi Qar	31.863	46.073	110
+Qal‘at Sukkar	Qal`at Sikar	IQ	Dhi Qar	31.863	46.073	110
+Qal‘at Sukkar	Qal`at es Sikkar	IQ	Dhi Qar	31.863	46.073	110
+Qal‘at Sukkar	Qalat Sukkar	IQ	Dhi Qar	31.863	46.073	110
+Umm Qaşr	Qaşr	IQ	Basra	30.036	47.920	108
+Sirte	Qasr Sirt	LY	Surt	31.209	16.589	107
+Sirte	Qasr Za`faran	LY	Surt	31.209	16.589	107
+Qaşr Bin Ghashīr		LY	Tripoli	32.683	13.183	100
+Al Qaţīf	Qatif	SA	Eastern Province	26.565	50.009	98
+Kars	Qars	TR	Kars Province	40.598	43.085	97
+Gafsa	Qafsa	TN	Gafsa	34.425	8.784	95
+Gafsa	Qafsah	TN	Gafsa	34.425	8.784	95
+Aqaba	Qal`at el `Aqaba	JO	Aqaba	29.527	35.008	95
+Al-Qāsim	Qasim	IQ	Babil	32.298	44.683	94
+Soran	Qaryat Diyana	IQ	Erbil	36.656	44.542	92
+Qaraçuxur		AZ	Baki	40.397	49.974	87
+Qaraçuxur	qarachwkhwr	AZ	Baki	40.397	49.974	87
+Qamdo		CN	Tibet	31.130	97.180	86
+Kasserine	Qasserine	TN	Kasserine Governorate	35.168	8.837	84
+Karakol	Qarakol	KG	Issyk-Kul	42.490	78.392	84
+Kambar	Qambar	PK	Sindh	27.588	68.001	77
+Gary	Qari	US	Indiana	41.593	-87.346	77
+Kanaker-Zeytun	Qanaqer-Zeytun varchakan shrjan	AM	Yerevan	40.220	44.538	76
+Kiryat Gat	Qastina Alef	IL	Southern District	31.610	34.764	72
+Qarasu		CN	Xinjiang	44.203	80.416	71
+Qaraqash		CN	Xinjiang	37.272	79.734	67
+Qaraqash	Qara Qash	CN	Xinjiang	37.272	79.734	67
+Qaraqash	Qarakash	CN	Xinjiang	37.272	79.734	67
+Qaraqash	Qaraqash Baziri	CN	Xinjiang	37.272	79.734	67
+Qaraqash	qaraqash bazyry	CN	Xinjiang	37.272	79.734	67
+Kelaa Kebira	Qalaa Kebira	TN	Sousse Governorate	35.873	10.537	63
+Tetovo	Qalqan Delen	MK	Tetovo	42.010	20.971	63
+Qurayyāt	Qaryat al-Kabirah	OM	Muscat	23.263	58.920	63
+Bāmyān	Qal`a Sarkarit	AF	Bamyan	34.822	67.827	62
+Bāmyān	Qala Sarkari	AF	Bamyan	34.822	67.827	62
+Gardena	qardna  kalyfwrnya	US	California	33.888	-118.309	60
+Mafraq	Qal`at al Mafraq	JO	Mafraq	32.343	36.208	57
+Mafraq	Qal`at el Mafraq	JO	Mafraq	32.343	36.208	57
+Zarrīn Shahr	Qal`eh Riz	IR	Isfahan	32.391	51.377	56
+Ksar Hellal	Qasr Hallal	TN	Monastir Governorate	35.648	10.890	55
+Javānrūd	Qal`a Juanrud	IR	Kermanshah Province	34.807	46.491	54
+Javānrūd	Qal`eh Juanrud	IR	Kermanshah Province	34.807	46.491	54
+Javānrūd	Qal`eh-ye Javanrud	IR	Kermanshah Province	34.807	46.491	54
+Şabbāshahr	Qasemabad	IR	Tehran	35.580	51.114	54
+Şabbāshahr	qasm abad	IR	Tehran	35.580	51.114	54
+Qabula		PK	Punjab	30.178	73.065	52
+Qabula	Qabala	PK	Punjab	30.178	73.065	52
+Tarhuna	Qasr Tarhunah	LY	Al Marqab	32.435	13.633	52
+Kabbasin	Qabbasin	SY	Aleppo	36.433	37.569	51
+Al-Hamdaniya	Qada' al Hamdaniyah	IQ	Nineveh	36.271	43.378	50
+Al-Hamdaniya	Qarah Qosh	IQ	Nineveh	36.271	43.378	50
+Al-Hamdaniya	Qarah Qush	IQ	Nineveh	36.271	43.378	50
+Al-Hamdaniya	Qaraqosh	IQ	Nineveh	36.271	43.378	50
+Al-Hamdaniya	Qaraqush	IQ	Nineveh	36.271	43.378	50
+Qaşr al Qarabūllī		LY	Tripoli	32.745	13.715	50
+Qayroqqum		TJ	Sughd	40.266	69.796	49
+Qabqa		CN	Qinghai	36.281	100.613	47
+Qalqīlyah		PS	West Bank	32.190	34.971	43
+Qā’en		IR	South Khorasan Province	33.727	59.184	42
+Qal‘at Şāliḩ		IQ	Maysan	31.528	47.294	40
+Qaşr-e Qand		IR	Sistan and Baluchestan	26.248	60.752	38
+Qahā		EG	Qalyubia	30.280	31.205	36
+Qarek		CN	Xinjiang	38.372	76.990	30
+Qahderījān		IR	Isfahan	32.577	51.454	29
+Qā’emīyeh		IR	Fars	29.852	51.588	27
+Qarah Ẕīā’ od Dīn		IR	West Azerbaijan	38.892	45.026	27
+Qacha’s Nek		LS	Qacha's Nek District	-30.115	28.689	26
+Qarāwul		AF	Kunduz	37.220	68.780	25
+Qadian		IN	Punjab	31.822	75.377	24
+Qaisumah		SA	Eastern Province	28.311	46.127	21
+Qārah		SY	Rif-dimashq	34.156	36.743	21
+Qaryat Sulūq		LY	Banghazi	31.668	20.252	20
+Qandala		SO	Bari	11.472	49.873	19
+Qabāţīyah		PS	West Bank	32.410	35.281	19
+Qaţanā		SY	Rif-dimashq	33.438	36.079	19
+Qaşr-e Shīrīn		IR	Kermanshah Province	34.516	45.579	18
+Qarqūzah		LY	Az Zawiyah	32.746	12.842	17
+Qalansuwa		IL	Central District	32.285	34.981	17
+Qaşr Khiyār		LY	Tripoli	32.697	13.846	17
+Qarqīn		AF	Jowzjan	37.419	66.044	15
+Qāderābād		IR	Fars	30.278	53.266	15
+Qarazhal		KZ	Ulytau Region	48.011	70.801	14
+Qarah Bāgh		AF	Herat	34.940	61.776	12
+Qalāt		AF	Zabul	32.106	66.908	12
+Qabbāsīn		SY	Aleppo	36.308	38.156	12
+Qax		AZ	Qax	41.418	46.920	12
+Qabala		AZ	Qabala District	40.981	47.846	12
+Qanavāt		IR	Qom Province	34.613	51.026	12
+Qashar		KZ	Kostanay	53.368	62.868	10
+Qâna		LB	South Governorate	33.209	35.299	10
+Qāzigund		IN	Jammu and Kashmir	33.638	75.143	10
+Qarabalyq		KZ	Kostanay	53.750	62.058	10
+Qahjāvarestān		IR	Isfahan	32.702	51.839	10
+Qala i Naw		AF	Badghis	34.987	63.129	9
+Qarchī Gak		AF	Balkh	37.040	66.789	9
+Qamīnis		LY	Banghazi	31.658	20.017	9
+Qaffīn		PS	West Bank	32.433	35.083	8
+Qanawāt		SY	Suwayda	32.754	36.614	8
+Qarqaraly		KZ	Karaganda	49.412	75.472	8
+Qaryat ‘Umar al Mukhtār		LY	Al Jabal al Akhdar	32.630	21.677	8
+Qandūlah		LY	Al Jabal al Akhdar	32.538	21.575	8
+Qal‘ah-ye Shahr		AF	Sar-e Pol Province	35.547	65.568	8
+Qaryat Manārat Shabak		IQ	Nineveh	36.317	43.331	8
+Qarne Shomeron		PS	West Bank	32.167	35.083	8
+Qalaqayın		AZ	Sabirabad District	39.984	48.484	8
+Qaţanah		PS	West Bank	31.834	35.119	7
+Qabalān		PS	West Bank	32.102	35.289	7
+Qabilanbek		KZ	Turkistan	41.494	69.276	6
+Qaşr Lībiyā		LY	Al Jabal al Akhdar	32.633	21.417	6
+Qaryat al Bayyāḑah		LY	Al Marj	32.565	21.254	6
+Qarah Chopoq		IR	East Azerbaijan	37.315	46.021	5
+Qal‘eh Now Khāleseh		IR	Tehran	35.513	51.515	5
+Qaşr al Farāfirah		EG	New Valley	27.057	27.970	5
+Qasr Abu Hadi		LY	Surt	31.059	16.659	5
+Qafqafā		JO	Jerash	32.349	35.939	4
+Qaraçala		AZ	Salyan District	39.816	48.938	4
+Qalāt		IR	Fars	28.369	53.155	4
+Qalāt		IR	Fars	29.817	52.325	4
+Qamşar		IR	Isfahan	33.750	51.432	4
+Qaryat al Qī‘ān		LY	Nalut	32.056	11.543	4
+Qarāwat Banī Ḩasan		PS	West Bank	32.126	35.101	4
+Qalansīyah		YE	Soqatra	12.690	53.487	4
+Qāẕī Jahān		IR	East Azerbaijan	37.776	45.941	3
+Qaqortoq		GL	Kujalleq	60.718	-46.036	3
+Qaraxanlı		AZ	Tovuz District	41.044	45.655	3
+Qarah Bābā		IR	East Azerbaijan	37.756	46.857	3
+Qal‘eh Sheykh		IR	Tehran	35.503	51.366	3
+Qaxbaş		AZ	Qax	41.433	46.965	3
+Qāsemābād-e Soflá		IR	Gilan Province	36.999	50.489	3
+Qāẕīān Bālā Maḩalleh		IR	Gilan Province	37.085	49.684	3
+Qazānchī		IR	Kermanshah Province	34.442	47.024	3
+Qax İngiloy		AZ	Qax	41.424	46.939	3
+Qarah Qāshlī		IR	Golestan	36.897	54.174	3
+Qala		AZ	Baki	40.443	50.168	3
+Qarāwat Banī Zayd		PS	West Bank	32.055	35.129	3
+Qahurt		CN	Xinjiang	46.334	89.592	3
+Qal‘eh-ye Ḩoseynīyeh		IR	Zanjan	36.247	49.170	3
+Qaryūt		PS	West Bank	32.070	35.294	2
+Qareh Chāl		IR	East Azerbaijan	37.120	46.126	2
+Qaramanlı		AZ	Yevlax	40.481	46.993	2
+Qānqarmeh		IR	Golestan	37.013	54.506	2
+Qarnābād		IR	Golestan	36.822	54.592	2
+Qala		MT	Il-Qala	36.036	14.309	2
+Qāsemābād-e Gorjī		IR	Alborz Province	35.831	50.742	2
+Qal‘eh-ye Shīān		IR	Kermanshah Province	34.066	46.698	2
+Qāsemābād-e Kūchak		IR	Alborz Province	35.912	50.672	2
+Qaryat al Lakk		IQ	Nineveh	36.302	43.263	2
+Qal‘eh Jīq		IR	East Azerbaijan	37.173	46.161	2
+Qarājeh-ye Feyẕollāh		IR	East Azerbaijan	38.478	45.528	2
+Qareh Kheẕer		IR	East Azerbaijan	37.026	46.164	2
+Qahrīzjān		IR	Isfahan	32.815	50.901	2
+Qarsaqbay		KZ	Ulytau Region	47.837	66.726	2
+Qandax		AZ	Zaqatala District	41.475	46.541	2
+Qalaikhumb		TJ	Gorno-Badakhshan	38.454	70.789	2
+Qafëmal		AL	Shkodër County	42.093	20.091	2
+Qal‘eh Now		IR	Fars	28.294	55.207	2
+Qadīmābād		IR	Qazvin Province	36.181	49.974	1
+Qayah Bāshī		IR	East Azerbaijan	39.110	47.218	1
+Qal‘eh Bīn		IR	Gilan Province	37.941	48.913	1
+Qandhār		IR	East Azerbaijan	37.034	46.189	1
+Qarah Moşallá		IR	North Khorasan	37.559	56.878	1
+Qabaqçöl		AZ	Balakan District	41.701	46.262	1
+Qal‘eh-ye Nāz̧er		IR	Isfahan	32.884	50.817	1
+Qalandiyā		PS	West Bank	31.863	35.208	1
+Qarātlū		IR	East Azerbaijan	37.483	46.425	1
+Qalqas		PS	West Bank	31.492	35.095	1
+Qasigiannguit		GL	Qeqertalik	68.819	-51.192	1
+Qaşr al Ḩallābāt		JO	Zarqa	32.096	36.332	1
+Qaţār Qū’ī		IR	Hamadan Province	35.332	48.098	1
+Qareh Tappeh		IR	West Azerbaijan	37.016	46.117	1
+Qal‘eh Khāleşeh		IR	East Azerbaijan	37.336	46.188	1
+Qarah Tappeh-ye Sabalān		IR	Ardabil Province	38.293	48.063	1
+Qārnā		IR	West Azerbaijan	36.925	45.309	1
+Qaraçı		AZ	Xaçmaz	41.444	48.836	1
+Qāsemābād-e Bālā		IR	Gilan Province	37.012	50.461	1
+Qaryat Al kudshi al Ra'inah		YE	Ta‘izz	13.691	43.872	1
+Qal‘eh Boland		IR	Tehran	35.211	51.786	1
+Qaşşāb Kotī		IR	Māzandarān	36.549	52.301	1
+Qaanaaq		GL	Avannaata	77.467	-69.232	1
+Qanāt-e Kīfteh Gīvsīn		IR	Isfahan	31.059	51.642	1
+Qarābā		IR	Gilan Province	37.462	49.271	1
+Qarabaldır		AZ	Oğuz	40.980	47.440	1
+Qabqir		CN	Inner Mongolia	39.616	106.874	0
+Qadsayyā		SY	Rif-dimashq	33.548	36.216	0
+Qagan Gol		CN	Xinjiang	46.480	90.746	0
+Qagan Hol		CN	Xinjiang	46.817	85.955	0
+Qagan Obo		CN	Inner Mongolia	44.248	111.739	0
+Qagan Us		CN	Qinghai	36.397	98.012	0
+Qaghiliq		CN	Xinjiang	37.883	77.413	0
+Qal‘ah-ye Fārsī		AF	Herat	33.785	63.247	0
+Qal‘ah-ye Kuhnah		AF	Farah	32.616	63.667	0
+Qal‘ah-ye Kūf		AF	Badakhshan	38.041	70.473	0
+Qal‘ah-ye Na‘īm		AF	Kabul	34.400	69.167	0
+Qal‘ah-ye Shāhī		AF	Nangarhar	34.649	70.591	0
+Qal‘at al Maḑīq		SY	Hama	35.415	36.391	0
+Qal‘eh Ganj		IR	Kerman	27.524	57.881	0
+Qal‘eh-ye Khvājeh		IR	Khuzestan	32.206	49.445	0
+Qamashi Shahri		UZ	Qashqadaryo	38.820	66.464	0
+Qamysty		KZ	Kostanay	51.964	61.786	0
+Qanliko‘l		UZ	Karakalpakstan	42.840	59.001	0
+Qarabura		CN	Xinjiang	46.205	82.985	0
+Qarah Bāgh		AF	Ghazni	33.198	68.108	0
+Qarah Bāgh Bāzār		AF	Kabul	34.853	69.171	0
+Qarah Āghāj		IR	East Azerbaijan	37.219	47.217	0
+Qaram Qōl		AF	Faryab	36.830	65.043	0
+Qaramengdi		KZ	Kostanay	51.657	64.225	0
+Qaranghū Tōghaī		AF	Balkh	37.215	67.640	0
+Qarghah’ī		AF	Laghman	34.554	70.243	0
+Qarqi		CN	Xinjiang	41.584	81.366	0
+Qaryat ad Da‘īs		YE	Ibb Governorate	13.988	44.275	0
+Qaryat al Qābil		YE	Amanat Alasimah	15.450	44.128	0
+Qasq		CN	Inner Mongolia	40.712	111.129	0
+Qasym Qaysenov		KZ	East Kazakhstan	49.874	82.495	0
+Qasţal Ma‘āf		SY	Latakia	35.824	35.952	0
+Qaxa		CN	Xinjiang	46.689	83.405	0
+Qaīşār		AF	Faryab	35.687	64.293	0
+Qaşr-e Qand		IR	Sistan and Baluchestan	26.232	60.739	0
+Qa‘ţabah		YE	Aḑ Ḑāli‘	13.855	44.706	0
+Qādis		AF	Badghis	34.809	63.430	0
+Qāshqāl		AF	Parwan	35.040	69.007	0
+Qā’em Shahr		IR	Māzandarān	36.482	52.887	0

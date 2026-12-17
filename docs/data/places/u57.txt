@@ -1,0 +1,269 @@
+São Paulo	圣保罗	BR	São Paulo	-23.547	-46.636	12400
+Saint Petersburg	圣彼得堡	RU	St. Petersburg	59.939	30.314	5352
+Santiago	圣地亚哥	CL	Santiago Metropolitan	-33.457	-70.648	4837
+Kyiv	基輔	UA	Kyiv City	50.455	30.524	2952
+Quito	基多	EC	Pichincha	-0.230	-78.525	2782
+Tangerang	坦格朗	ID	Banten	-6.178	106.630	1928
+Kampala	坎帕拉	UG	Central Region	0.316	32.582	1681
+Ecatepec de Morelos	埃卡特佩克德莫雷洛斯	MX	México	19.600	-99.049	1645
+Erbil	埃爾比勒省	IQ	Erbil	36.191	44.009	1613
+Kisangani	基桑加尼	CD	Tshopo	0.515	25.191	1602
+San Antonio	圣安东尼奥	US	Texas	29.424	-98.494	1527
+Touba	圖巴	SN	Diourbel Region	14.862	-15.875	1121
+Tangier	坦幾亞	MA	Tanger-Tetouan-Al Hoceima	35.767	-5.800	1035
+Campinas	坎皮纳斯	BR	São Paulo	-22.906	-47.061	1032
+Kirkuk	基爾庫克	IQ	Kirkuk	35.468	44.392	1031
+Edmonton	埃德蒙顿	CA	Alberta	53.550	-113.469	1011
+Ciudad Guayana	圭亞那城	VE	Bolívar	8.351	-62.641	978
+Enugu	埃努古	NG	Enugu State	6.441	7.499	950
+Eskişehir	埃斯基谢希尔	TR	Eskişehir	39.777	30.521	922
+São Luís	圣路易斯	BR	Maranhão	-2.530	-44.303	917
+Cancún	坎昆	MX	Quintana Roo	21.174	-86.847	889
+El Alto	埃爾阿爾托	BO	La Paz Department	-16.504	-68.161	885
+Taicang	城厢	CN	Jiangsu	31.448	121.094	831
+Taicang	城厢镇	CN	Jiangsu	31.448	121.094	831
+Hermosillo	埃莫西约	MX	Sonora	29.089	-110.967	812
+San Pedro Sula	圣佩德罗苏拉	HN	Cortés Department	15.506	-88.026	801
+Erzurum	埃尔祖鲁姆	TR	Erzurum	39.909	41.277	768
+San Luis Potosí	圣路易斯波托西市	MX	San Luis Potosí	22.152	-100.971	723
+Pontianak	坤甸	ID	West Kalimantan	-0.032	109.325	686
+Kitwe	基特韦	ZM	Copperbelt	-12.802	28.213	666
+Chisinau	基希讷乌	MD	Chișinău Municipality	47.009	28.859	636
+Essen	埃森	DE	North Rhine-Westphalia	51.457	7.012	593
+Santiago de Cuba	圣地亚哥-德古巴	CU	Santiago de Cuba Province	20.023	-75.822	556
+San Miguel de Tucumán	圣米格尔-德图库曼	AR	Tucuman	-26.816	-65.211	549
+Kandahār	坎大哈	AF	Kandahar	31.613	65.710	523
+Erode	埃罗德	IN	Tamil Nadu	11.343	77.727	522
+Toulouse	圖盧茲	FR	Occitanie	43.604	1.444	512
+Toulouse	圖魯茲	FR	Occitanie	43.604	1.444	512
+Kikwit	基奎特	CD	Kwilu	-5.041	18.816	509
+Kirov	基洛夫	RU	Kirov Oblast	58.598	49.658	507
+Campos dos Goytacazes	坎普斯戈伊塔卡濟斯	BR	Rio de Janeiro	-21.752	-41.330	484
+Tula	圖拉	RU	Tula Oblast	54.196	37.618	483
+Eldoret	埃爾多雷特	KE	Uasin Gishu County	0.520	35.270	476
+Elazığ	埃拉泽	TR	Elazığ	38.674	39.223	443
+Christchurch	基督城	NZ	Canterbury	-43.533	172.633	419
+Tirana	地拉那	AL	Tirana	41.327	19.819	418
+San Juan	圣胡安	PR	San Juan	18.466	-66.106	418
+Tampa	坦帕	US	Florida	27.948	-82.458	415
+Tulsa	圖爾薩	US	Oklahoma	36.154	-95.993	413
+Kisumu	基蘇木	KE	Kisumu County	-0.102	34.762	398
+Tanga	坦噶	TZ	Tanga	-5.069	39.099	393
+Tanzhou	坦洲	CN	Guangdong	22.255	113.467	382
+Tanzhou	坦洲镇	CN	Guangdong	22.255	113.467	382
+Dhule	圖萊	IN	Maharashtra	20.901	74.777	376
+Thủ Dầu Một	土龍木市社	VN	Ho Chi Minh City (HCMC)	10.980	106.652	373
+Canberra	坎培拉	AU	Australian Capital Territory	-35.283	149.128	368
+Keelung	基隆	TW	Taiwan	25.131	121.741	362
+Keelung	基隆市	TW	Taiwan	25.131	121.741	362
+Turmero	圖爾梅羅	VE	Aragua	10.229	-67.474	345
+Espoo	埃斯波	FI	Uusimaa	60.205	24.652	324
+Santa Ana	圣安娜	US	California	33.746	-117.868	310
+Tampico	坦皮科	MX	Tamaulipas	22.285	-97.878	309
+Saint Paul	圣保罗	US	Minnesota	44.944	-93.093	303
+San Pablo	圣巴勃罗	PH	Calabarzon	14.068	121.326	300
+São José	圣若泽	BR	Santa Catarina	-27.615	-48.627	296
+Tambov	坦波夫	RU	Tambov Oblast	52.736	41.441	294
+Thanjavur	坦賈武爾	IN	Tamil Nadu	10.785	79.139	291
+Thanjavur	坦贾武尔	IN	Tamil Nadu	10.785	79.139	291
+St. Louis	圣路易斯	US	Missouri	38.627	-90.198	280
+Chengzhong	城中	CN	Hubei	30.945	113.553	266
+Chengzhong	城中街道	CN	Hubei	30.945	113.553	266
+Quilmes	基尔梅斯	AR	Buenos Aires	-34.721	-58.255	262
+Tampere	坦佩雷	FI	Pirkanmaa	61.499	23.787	261
+San Salvador de Jujuy	圣萨尔瓦多-德胡胡伊	AR	Jujuy	-24.193	-65.293	258
+Kitchener	基秦拿	CA	Ontario	43.425	-80.511	257
+Saint-Louis	圣路易	SN	Saint-Louis	16.018	-16.490	254
+Kiel	基尔	DE	Schleswig-Holstein	54.321	10.135	253
+Santiago del Estero	圣地亚哥-德尔埃斯特罗	AR	Santiago del Estero	-27.800	-64.263	252
+San Fernando	圣费尔南多	PH	Central Luzon	15.034	120.684	251
+Santa Clara	圣克拉拉	CU	Villa Clara Province	22.407	-79.966	251
+Eindhoven	埃因霍温	NL	North Brabant	51.441	5.478	236
+Elche	埃爾切	ES	Valencia	38.262	-0.701	235
+Kigoma	基戈馬	TZ	Kigoma	-4.877	29.627	232
+Türkmenabat	土庫曼納巴德	TM	Lebap	39.073	63.579	231
+Paya Terubong	垄尾	MY	Penang	5.373	100.280	227
+El Tigre	埃爾蒂格雷	VE	Anzoátegui	8.889	-64.253	222
+Kropyvnytskyi	基洛沃格勒	UA	Kirovohrad	48.508	32.266	220
+Erfurt	埃尔福特	DE	Thuringia	50.977	11.035	219
+Eluru	埃卢鲁	IN	Andhra Pradesh	16.713	81.104	218
+Eluru	埃盧魯	IN	Andhra Pradesh	16.713	81.104	218
+Santa Cruz de Tenerife	圣克鲁斯-德特内里费	ES	Canary Islands	28.468	-16.255	211
+Quilicura	基利库拉	CL	Santiago Metropolitan	-33.368	-70.714	210
+São Leopoldo	圣利奥波尔杜	BR	Rio Grande do Sul	-29.760	-51.147	209
+Turku	圖爾庫	FI	Southwest Finland	60.451	22.269	207
+Khandwa	坎德瓦	IN	Madhya Pradesh	21.824	76.351	201
+Alcalá de Henares	埃纳雷斯堡	ES	Madrid	40.482	-3.360	194
+Guixi	垫江县	CN	Chongqing	30.334	107.345	189
+Donostia / San Sebastián	圣塞瓦斯提安	ES	Basque Country	43.313	-1.975	185
+Sants-Montjuïc	圣徒-蒙特惠奇	ES	Catalonia	41.373	2.155	183
+Edirne	埃迪爾內	TR	Edirne	41.677	26.556	180
+Toliara	圖利亞拉	MG	Atsimo-Andrefana	-23.350	43.667	179
+Saint-Étienne	圣艾蒂安	FR	Auvergne-Rhône-Alpes	45.434	4.390	176
+Tempe	坦佩	US	Arizona	33.415	-111.909	176
+San Miguel de Allende	圣米格尔-德阿连德	MX	Guanajuato	20.915	-100.744	175
+Quillacollo	基亞科約	BO	Cochabamba	-17.392	-66.278	172
+Kipushi	基普希	CD	Haut-Katanga	-11.761	27.251	170
+Toulon	土伦	FR	Provence-Alpes-Côte d'Azur	43.124	5.928	169
+Toulon	土倫	FR	Provence-Alpes-Côte d'Azur	43.124	5.928	169
+Elk Grove	埃爾克格羅夫	US	California	38.409	-121.372	167
+Kitale	基塔萊	KE	Trans Nzoia	1.016	35.006	162
+Tuxtepec	圣胡安包蒂斯塔图斯特佩克	MX	Oaxaca	18.088	-96.125	159
+Ereğli	埃雷利	TR	Konya	37.513	34.047	156
+Fu’an	城阳	CN	Fujian	27.091	119.644	154
+Fu’an	城阳乡	CN	Fujian	27.091	119.644	154
+Escondido	埃斯孔迪多	US	California	33.119	-117.086	151
+Erzincan	埃尔津詹	TR	Erzincan	39.739	39.490	151
+Tambacounda	坦巴昆達	SN	Tambacounda	13.771	-13.667	149
+El Limón	埃爾利蒙	VE	Aragua	10.306	-67.632	148
+Cam Ranh	城庯柑欞	VN	Khanh Hoa	11.921	109.159	147
+Kelowna	基隆拿	CA	British Columbia	49.883	-119.486	145
+Campo Largo	坎普拉古	BR	Paraná	-25.460	-49.530	145
+Tsuchiura	土浦	JP	Ibaraki	36.090	140.210	144
+Qianjiang	城西	CN	Chongqing	29.533	108.775	144
+Qianjiang	城西街道	CN	Chongqing	29.533	108.775	144
+Killeen	基林	US	Texas	31.117	-97.728	141
+Praia	培亞	CV	Praia	14.932	-23.513	138
+St. Catharines	圣凯瑟琳斯	CA	Ontario	43.171	-79.243	137
+Dawei	土瓦	MM	Tanintharyi Region	14.082	98.192	137
+San Nicolás de los Arroyos	圣尼古拉斯	AR	Buenos Aires	-33.334	-60.211	134
+Kislovodsk	基兹洛沃茨克	RU	Stavropol Kray	43.913	42.721	133
+Exeter	埃克塞特	GB	England	50.724	-3.528	131
+Quilpué	基爾普埃	CL	Valparaiso	-33.048	-71.442	130
+Kokubunji	國分寺市	JP	Tokyo	35.702	139.476	129
+Quibdó	基布多	CO	Chocó	5.692	-76.658	129
+Elbląg	埃爾布隆格	PL	Warmia-Masuria	54.152	19.409	128
+Santa Clara	圣克拉拉	US	California	37.354	-121.955	126
+Ekibastuz	埃基巴斯圖茲	KZ	Pavlodar Region	51.724	75.323	121
+Evansville	埃文斯維爾	US	Indiana	37.975	-87.556	120
+Camboriú	坎博里乌	BR	Santa Catarina	-27.025	-48.654	117
+Tandil	坦迪爾	AR	Buenos Aires	-37.329	-59.137	116
+Ezeiza	埃塞薩	AR	Buenos Aires	-34.854	-58.525	115
+Khon Kaen	坤敬市	TH	Khon Kaen	16.447	102.833	114
+Chengqiao	城桥	CN	Shanghai	31.631	121.393	113
+Kisii	基西	KE	Kisii County	-0.682	34.767	112
+Elgin	埃尔金	US	Illinois	42.037	-88.281	112
+Elgin	埃爾金	US	Illinois	42.037	-88.281	112
+Kilis	基利斯	TR	Kilis	36.716	37.115	112
+São Pedro da Aldeia	圣佩德罗-达阿尔德亚	BR	Rio de Janeiro	-22.839	-42.103	111
+San Juan	圣胡安	AR	San Juan	-31.537	-68.526	109
+Everett	埃弗里特	US	Washington	47.979	-122.202	108
+Elista	埃利斯塔	RU	Kalmykiya Republic	46.308	44.255	107
+Buhe	埠河	CN	Hubei	30.288	112.230	106
+Buhe	埠河镇	CN	Hubei	30.288	112.230	106
+Santa Maria	圣玛丽亚	US	California	34.953	-120.436	105
+Santa Cruz do Capibaribe	圣克鲁斯-杜卡皮巴里比	BR	Pernambuco	-7.957	-36.205	105
+Kamloops	坎卢普斯	CA	British Columbia	50.666	-120.319	104
+Salaqi	土默特右旗	CN	Inner Mongolia	40.541	110.511	104
+Edéa	埃代阿	CM	Littoral	3.800	10.133	104
+El Cajon	埃尔卡洪	US	California	32.795	-116.963	104
+El Cajon	埃爾卡洪	US	California	32.795	-116.963	104
+Erlangen	埃尔朗根	DE	Bavaria	49.591	11.008	103
+Erlangen	埃爾蘭根	DE	Bavaria	49.591	11.008	103
+Kansk	坎斯克	RU	Krasnoyarsk Krai	56.202	95.718	102
+Ermelo	埃爾默洛	ZA	Mpumalanga	-26.533	29.983	100
+Sakado	坂戶市	JP	Saitama	35.957	139.389	100
+Sakado	坂戸	JP	Saitama	35.957	139.389	100
+Sakado	坂戸市	JP	Saitama	35.957	139.389	100
+Chengzihe	城子河	CN	Heilongjiang	45.336	131.005	98
+Estelí	埃斯特利	NI	Estelí Department	13.093	-86.356	96
+Erechim	埃雷欣	BR	Rio Grande do Sul	-27.635	-52.275	96
+San Carlos de Bariloche	圣卡洛斯-德巴里洛切	AR	Rio Negro	-41.146	-71.308	95
+San Fernando	圣费尔南多	ES	Andalusia	36.476	-6.198	95
+São João del Rei	圣若昂-德雷	BR	Minas Gerais	-21.136	-44.262	94
+Santa Monica	圣莫尼卡	US	California	34.019	-118.491	93
+Kineshma	基涅什马	RU	Ivanovo Oblast	57.437	42.128	93
+San Marcos	圣马科斯	US	California	33.143	-117.166	93
+Sakai	坂井	JP	Fukui	36.147	136.194	92
+Santa Barbara	圣巴巴拉	US	California	34.421	-119.698	92
+Türkmenbaşy	土庫曼巴希	TM	Balkan	40.022	52.955	92
+San Leandro	圣利安卓	US	California	37.725	-122.156	91
+Kirovo-Chepetsk	基洛沃-切佩茨克	RU	Kirov Oblast	58.551	50.031	90
+Kanata	坎納塔	CA	Ontario	45.300	-75.916	90
+Chengxiang	城厢	CN	Chongqing	31.398	109.571	89
+Chengxiang	城厢镇	CN	Chongqing	31.398	109.571	89
+El Puerto de Santa María	圣玛丽亚港	ES	Andalusia	36.594	-6.233	88
+Santa Fe	圣菲	US	New Mexico	35.687	-105.938	88
+Tumaco	圖馬科	CO	Nariño	1.791	-78.793	87
+Tulcán	圖爾坎	EC	Carchi	0.812	-77.717	86
+Puli	埔里	TW	Taiwan	23.966	120.970	86
+Puli	埔里鎮	TW	Taiwan	23.966	120.970	86
+El Ejido	埃莱希多	ES	Andalusia	36.776	-2.815	85
+St Albans	圣奥尔本斯	GB	England	51.750	-0.333	85
+San Fernando	圣费尔南多	PH	Ilocos	16.616	120.317	83
+Avondale	埃文代尔	US	Arizona	33.436	-112.350	81
+Edfu	埃德富	EG	Aswan	24.979	32.877	80
+Town 'n' Country	城市與鄉村	US	Florida	28.011	-82.577	78
+Santo Ângelo	圣安热卢	BR	Rio Grande do Sul	-28.299	-54.263	78
+Sant'Ana do Livramento	圣安娜-利弗拉门图	BR	Rio Grande do Sul	-30.891	-55.533	76
+San Ramon	圣拉蒙	US	California	37.780	-121.978	76
+San Sebastián de los Reyes	圣塞瓦斯蒂安德洛斯雷埃斯	ES	Madrid	40.556	-3.627	76
+Turbat	土爾巴特	PK	Balochistan	26.001	63.048	76
+Evanston	埃文斯頓	US	Illinois	42.041	-87.690	76
+Evanston	埃文斯顿	US	Illinois	42.041	-87.690	76
+Saint-Maur-des-Fossés	圣莫代福塞	FR	Île-de-France	48.794	2.493	75
+El Tocuyo	埃爾托庫約	VE	Lara	9.787	-69.793	75
+Jōyō	城陽	JP	Kyoto	34.844	135.806	75
+Kilifi	基利菲	KE	Kilifi County	-3.630	39.850	74
+Temple	坦普尔	US	Texas	31.098	-97.343	72
+Temple	坦普爾	US	Texas	31.098	-97.343	72
+Santa Lucía	圣卢西亚	ES	Canary Islands	27.912	-15.541	72
+Saint John	圣约翰	CA	New Brunswick	45.271	-66.056	72
+São Sebastião do Paraíso	圣塞巴斯蒂昂-杜帕拉伊苏	BR	Minas Gerais	-20.917	-46.991	72
+Esbjerg	埃斯比约	DK	South Denmark	55.470	8.452	72
+Chengxian Chengguanzhen	城关镇	CN	Gansu	33.748	105.733	69
+Kissimmee	基西米	US	Florida	28.305	-81.417	69
+Quillota	基約塔	CL	Valparaiso	-32.883	-71.249	68
+Eskilstuna	埃斯基尔斯蒂纳	SE	Södermanland	59.367	16.508	67
+Saint-Nazaire	圣纳泽尔	FR	Pays de la Loire	47.275	-2.218	67
+Estepona	埃斯特波纳	ES	Andalusia	36.428	-5.146	67
+Ellicott City	埃利科特城	US	Maryland	39.267	-76.798	66
+Tulcea	圖爾恰	RO	Tulcea County	45.179	28.805	66
+San Clemente	圣克莱门特	US	California	33.427	-117.612	66
+Ellesmere Port Town	埃爾斯米爾港	GB	England	53.279	-2.901	65
+Tuapse	圖阿普謝	RU	Krasnodar Krai	44.101	39.083	64
+Quimper	坎佩尔	FR	Brittany	47.996	-4.098	64
+El Prat de Llobregat	埃尔普拉特德略夫雷加特	ES	Catalonia	41.328	2.095	63
+Érd	埃爾德	HU	Pest County	47.395	18.914	62
+Berat	培拉特	AL	Berat County	40.706	19.952	62
+Kiffa	基法	MR	Assaba	16.621	-11.402	62
+Extremoz	埃斯特雷穆斯	BR	Rio Grande do Norte	-5.706	-35.307	62
+Santo Amaro	圣阿马鲁	BR	Bahia	-12.547	-38.712	60
+San Rafael	圣拉菲尔	US	California	37.974	-122.531	59
+Toki	土岐	JP	Gifu	35.350	137.183	59
+Toki	土岐市	JP	Gifu	35.350	137.183	59
+Évreux	埃夫勒	FR	Normandy	49.024	1.151	58
+St. Albert	圣艾伯特	CA	Alberta	53.633	-113.635	58
+El Hatillo	埃爾阿蒂約市	VE	Miranda	10.424	-66.826	58
+Kidderminster	基德明斯特	GB	England	52.388	-2.250	57
+Bandō	坂東	JP	Ibaraki	36.070	139.867	57
+Sakaidechō	坂出	JP	Kagawa	34.323	133.836	57
+Sakaidechō	坂出町	JP	Kagawa	34.323	133.836	57
+Emmen	埃門	NL	Drenthe	52.779	6.907	57
+Kirishi	基里希	RU	Leningradskaya Oblast'	59.474	32.040	56
+Sankt Augustin	圣奥古斯丁	DE	North Rhine-Westphalia	50.775	7.197	56
+Eilat	埃拉特	IL	Southern District	29.558	34.948	56
+Eschweiler	埃施韦勒	DE	North Rhine-Westphalia	50.819	6.272	56
+Ełk	埃烏克	PL	Warmia-Masuria	53.828	22.365	56
+Castle Rock	城堡石	US	Colorado	39.372	-104.856	56
+Elda	埃尔达	ES	Valencia	38.478	-0.792	55
+Canterbury	坎特伯雷	GB	England	51.279	1.080	55
+Campo Belo	坎普贝卢	BR	Minas Gerais	-20.897	-45.277	54
+Eger	埃格爾	HU	Heves County	47.903	20.373	54
+São Tomé	圣多美	ST	São Tomé Island	0.338	6.730	53
+Enerhodar	埃內爾霍達爾	UA	Zaporizhzhia	47.490	34.662	53
+Saint-Brieuc	圣布里厄	FR	Brittany	48.515	-2.768	53
+Campos do Jordão	坎普斯-杜若尔当	BR	São Paulo	-22.739	-45.591	52
+Elkhart	埃尔克哈特	US	Indiana	41.682	-85.977	52
+Elkhart	埃爾克哈特	US	Indiana	41.682	-85.977	52
+Kimry	基姆雷	RU	Tver Oblast	56.875	37.360	52
+Saint John’s	圣约翰	AG	Saint John Parish	17.121	-61.843	52
+Saint John’s	圣约翰市	AG	Saint John Parish	17.121	-61.843	52
+Emden	埃姆登	DE	Lower Saxony	53.366	7.208	52
+Erftstadt	埃尔夫特施塔特	DE	North Rhine-Westphalia	50.815	6.794	51
+El Bagre	埃爾巴格萊	CO	Antioquia	7.603	-74.810	51
+Saint-Malo	圣马洛	FR	Brittany	48.647	-2.009	51
+Cumbernauld	坎伯諾爾德	GB	Scotland	55.947	-3.991	51
+Saint-Gilles	圣吉尔	BE	Brussels Capital	50.828	4.344	50
+Keighley	基斯利	GB	England	53.868	-1.907	50
+城郊		CN	Liaoning	40.335	120.340	0

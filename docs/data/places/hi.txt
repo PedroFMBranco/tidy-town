@@ -1,0 +1,948 @@
+Guangzhou	Hiroshu	CN	Guangdong	23.117	113.250	18677
+Hong Kong	Hiong-geng	HK		22.278	114.175	7396
+Xiamen	Hiyamin	CN	Fujian	24.480	118.082	4617
+Huizhou	Hie-ciu	CN	Guangdong	23.111	114.415	2900
+Haiphong	hi fxng	VN	Hai Phong	20.865	106.683	2625
+Houston	Hiu-su-tun	US	Texas	29.763	-95.363	2314
+Houston	Hiustonas	US	Texas	29.763	-95.363	2314
+Houston	hi'ustana	US	Texas	29.763	-95.363	2314
+Houston	hiustʼoni	US	Texas	29.763	-95.363	2314
+Houston	hiws tan	US	Texas	29.763	-95.363	2314
+Houston	hiyustan	US	Texas	29.763	-95.363	2314
+Hyderabad	Hiderabad	PK	Sindh	25.397	68.377	1921
+Putian	Hinghwa	CN	Fujian	25.439	119.010	1539
+Putian	Hinghwafu	CN	Fujian	25.439	119.010	1539
+Huế	hi'u	VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Hiroshima		JP	Hiroshima	34.400	132.450	1201
+Hiroshima	Hiroshima-shi	JP	Hiroshima	34.400	132.450	1201
+Hiroshima	Hiroshimashi	JP	Hiroshima	34.400	132.450	1201
+Hiroshima	Hirosima	JP	Hiroshima	34.400	132.450	1201
+Hiroshima	Hirosimo	JP	Hiroshima	34.400	132.450	1201
+Hiroshima	Hiroszima	JP	Hiroshima	34.400	132.450	1201
+Hiroshima	Hiroxima	JP	Hiroshima	34.400	132.450	1201
+Hiroshima	Hiroxima - guang dao shi	JP	Hiroshima	34.400	132.450	1201
+Hiroshima	hi ro chi ma	JP	Hiroshima	34.400	132.450	1201
+Hiroshima	hilosima si	JP	Hiroshima	34.400	132.450	1201
+Jerusalem	Hierosolyma	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Hierousalem	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Hierusalem	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Hiruharama	IL	Jerusalem	31.769	35.216	972
+Xiaogan	Hieu Cam	CN	Hubei	30.927	113.922	908
+Ankang	Hingan	CN	Shaanxi	32.680	109.017	870
+Ankang	Hinganfu	CN	Shaanxi	32.680	109.017	870
+Xingtai	Hing-dai	CN	Hebei	37.062	114.493	799
+Xingtai	Hinh GJai	CN	Hebei	37.062	114.493	799
+Xingtai	Hình Đài	CN	Hebei	37.062	114.493	799
+Homs	Hims	SY	Homs	34.724	36.726	775
+Homs	Himsa	SY	Homs	34.724	36.726	775
+Homs	himasa	SY	Homs	34.724	36.726	775
+Hegang	Hingshanchen	CN	Heilongjiang	47.347	130.290	743
+Hegang	Hinshanchen	CN	Heilongjiang	47.347	130.290	743
+Ribeirão Preto	hibeilangpeuletu	BR	São Paulo	-21.177	-47.810	699
+Sevilla	Hispalis	ES	Andalusia	37.383	-5.973	687
+Hamhŭng	Hienhing	KP	South Hamgyong	39.918	127.536	559
+Xinzhou	Hian-chiu-chhi	CN	Shanxi	38.409	112.733	545
+Himeji		JP	Hyōgo	34.817	134.700	530
+Himeji	Himeci	JP	Hyōgo	34.817	134.700	530
+Himeji	Himedi	JP	Hyōgo	34.817	134.700	530
+Himeji	Himegi	JP	Hyōgo	34.817	134.700	530
+Himeji	Himezi	JP	Hyōgo	34.817	134.700	530
+Himeji	Himezi-chhi	JP	Hyōgo	34.817	134.700	530
+Himeji	hi mea ci	JP	Hyōgo	34.817	134.700	530
+Himeji	himeji si	JP	Hyōgo	34.817	134.700	530
+Higashiosaka		JP	Osaka	34.667	135.583	494
+Higashiosaka	Higashi-osaka	JP	Osaka	34.667	135.583	494
+Higashiosaka	Higasiosaka	JP	Osaka	34.667	135.583	494
+Higashiosaka	higasiosaka si	JP	Osaka	34.667	135.583	494
+Al Hillah	Hila	IQ	Babil	32.464	44.420	456
+Al Hillah	Hilla	IQ	Babil	32.464	44.420	456
+Al Hillah	Hillah	IQ	Babil	32.464	44.420	456
+Al Hillah	Hille	IQ	Babil	32.464	44.420	456
+Al Hillah	hirra	IQ	Babil	32.464	44.420	456
+Rio Branco	hiubeulangku	BR	Acre	-9.975	-67.810	419
+Hirakata		JP	Osaka	34.814	135.649	406
+Hirakata	hilakata si	JP	Osaka	34.814	135.649	406
+Wellington	Hie-ling-dong	NZ	Wellington Region	-41.287	174.776	382
+Miguel Hidalgo	Hidalgo	MX	Mexico City	19.434	-99.200	373
+Annaba	Hippo	DZ	Annaba	36.900	7.767	343
+Annaba	Hippo Regius	DZ	Annaba	36.900	7.767	343
+Xingyi	Hing-i-hsien	CN	Guizhou	25.096	104.906	323
+Xingyi	Hing-yi	CN	Guizhou	25.096	104.906	323
+Xingyi	Hingi	CN	Guizhou	25.096	104.906	323
+Xingyi	Hingyin	CN	Guizhou	25.096	104.906	323
+Xingyi	Hingyinhsien	CN	Guizhou	25.096	104.906	323
+Al Diwaniyah	Hiska	IQ	Al-Qadisiyah	31.993	44.926	319
+Hisar		IN	Haryana	29.154	75.723	307
+Hisar	Hissar	IN	Haryana	29.154	75.723	307
+Hisar	hisara	IN	Haryana	29.154	75.723	307
+Adıyaman	Hisnumansur	TR	Adıyaman Province	37.764	38.276	291
+Haifa	hifa	IL	Haifa	32.813	34.999	285
+Gijón	Hihono	ES	Asturias	43.536	-5.662	272
+Gijón	hihon	ES	Asturias	43.536	-5.662	272
+Hiratsuka		JP	Kanagawa	35.328	139.337	258
+Hiratsuka	Hiracuka	JP	Kanagawa	35.328	139.337	258
+Hiratsuka	Hiratuka	JP	Kanagawa	35.328	139.337	258
+Hiratsuka	Hiratuka-chhi	JP	Kanagawa	35.328	139.337	258
+Hiratsuka	hi ra suk a	JP	Kanagawa	35.328	139.337	258
+Hiratsuka	hilasseuka si	JP	Kanagawa	35.328	139.337	258
+Gorgān	Hirkanio	IR	Golestan	36.843	54.444	245
+Khimki	Himki	RU	Moscow Oblast	55.900	37.428	240
+Khimki	himuki	RU	Moscow Oblast	55.900	37.428	240
+Hialeah		US	Florida	25.858	-80.278	237
+Mariupol	hindi	UA	Donetsk	47.095	37.541	230
+Ḩalwān	Hilwan	EG	Cairo	29.841	31.301	230
+Neue Neustadt	Hieronymusstadt	DE	Saxony-Anhalt	52.150	11.633	227
+Richmond Hill	Hill	CA	Ontario	43.871	-79.437	202
+Higashihiroshima		JP	Hiroshima	34.409	132.737	197
+Khirdalan	Hirdalan	AZ	Abşeron	40.448	49.755	196
+Hetauda	Hithaura	NP	Bagmati Province	27.428	85.032	196
+Hetauda	Hitura	NP	Bagmati Province	27.428	85.032	196
+Hyesan	hisana	KP	Yanggang-do	41.402	128.178	193
+Hyesan	hisani	KP	Yanggang-do	41.402	128.178	193
+Zabrze	Hindenburg	PL	Silesia	50.325	18.786	192
+Hino		JP	Tokyo	35.673	139.400	190
+Hino	Hinas	JP	Tokyo	35.673	139.400	190
+Hino	Hino-chhi	JP	Tokyo	35.673	139.400	190
+Hino	hi noa	JP	Tokyo	35.673	139.400	190
+Hino	hino si	JP	Tokyo	35.673	139.400	190
+Zamora de Hidalgo	Hidalgo	MX	Michoacán	19.984	-102.286	186
+Poza Rica de Hidalgo	Hidalgo	MX	Veracruz	20.533	-97.459	185
+Hitachi		JP	Ibaraki	36.600	140.650	175
+Hitachi	Hidachi	JP	Ibaraki	36.600	140.650	175
+Hitachi	Hitati-chhi	JP	Ibaraki	36.600	140.650	175
+Hitachi	hi ta chi	JP	Ibaraki	36.600	140.650	175
+Hitachi	hitachi si	JP	Ibaraki	36.600	140.650	175
+Hirosaki		JP	Aomori	40.593	140.472	169
+Hirosaki	Hirosaki-chhi	JP	Aomori	40.593	140.472	169
+Hirosaki	Hiroszaki	JP	Aomori	40.593	140.472	169
+Hirosaki	hi roa saki	JP	Aomori	40.593	140.472	169
+Hirosaki	hilosaki si	JP	Aomori	40.593	140.472	169
+Hebron	hi brxn	PS	West Bank	31.529	35.094	160
+Hitachi-Naka		JP	Ibaraki	36.397	140.535	157
+Hitachi-Naka	hitachinaka	JP	Ibaraki	36.397	140.535	157
+Hitachi-Naka	hitachinaka shi	JP	Ibaraki	36.397	140.535	157
+Higashimurayama		JP	Tokyo	35.755	139.469	152
+Higashimurayama	Higashi-Murayama	JP	Tokyo	35.755	139.469	152
+Higashimurayama	Higashi-Murayama-shi	JP	Tokyo	35.755	139.469	152
+Hindupur		IN	Andhra Pradesh	13.828	77.491	152
+Pécs	Hird	HU	Baranya	46.076	18.228	145
+Spanish Town	Hispanurbo	JM	Saint Catherine Parish	17.991	-76.957	145
+Al Hindīyah	Hindiya	IQ	Karbala	32.542	44.225	140
+Al Hindīyah	Hindīyah	IQ	Karbala	32.542	44.225	140
+Bizerte	Hippo Diarrhytus	TN	Bizerte Governorate	37.274	9.874	138
+Bizerte	Hippou Aksa	TN	Bizerte Governorate	37.274	9.874	138
+Hinthada		MM	Ayeyarwady	17.649	95.457	135
+Hinthada	Hintada	MM	Ayeyarwady	17.649	95.457	135
+Hinthada	Hithada	MM	Ayeyarwady	17.649	95.457	135
+Hinthada	hin ta da	MM	Ayeyarwady	17.649	95.457	135
+Hinthada	hinttata	MM	Ayeyarwady	17.649	95.457	135
+High Wycombe		GB	England	51.629	-0.749	133
+High Wycombe	hi wi khamb	GB	England	51.629	-0.749	133
+Salvaleón de Higüey	Higueey	DO	La Altagracia Province	18.615	-68.708	124
+Salvaleón de Higüey	Higuey	DO	La Altagracia Province	18.615	-68.708	124
+Himamaylan		PH	Western Visayas	10.099	122.871	117
+Higashikurume		JP	Tokyo	35.752	139.512	117
+Xiva	Hiiva	UZ	Xorazm Region	41.386	60.364	115
+Xiva	Hiva	UZ	Xorazm Region	41.386	60.364	115
+Hikone		JP	Shiga	35.250	136.250	114
+Youkaichi	Higashiomi	JP	Shiga	35.116	136.198	113
+Beau Bassin-Rose Hill	Hill	MU	Plaines Wilhems	-20.233	57.466	111
+High Point		US	North Carolina	35.956	-80.005	110
+Hirnytskyi		UA	Donetsk	48.021	37.969	107
+Hirnytskyi	Hirnytskyi rayon	UA	Donetsk	48.021	37.969	107
+Hindaun		IN	Rajasthan	26.734	77.035	105
+Hindaun	Hindaun City	IN	Rajasthan	26.734	77.035	105
+Hindaun	hinda'una	IN	Rajasthan	26.734	77.035	105
+Hindaun	hindauna	IN	Rajasthan	26.734	77.035	105
+Hindaun	hindauna siti	IN	Rajasthan	26.734	77.035	105
+Hindaun	hindaunanagaram	IN	Rajasthan	26.734	77.035	105
+Hindaun	hindona	IN	Rajasthan	26.734	77.035	105
+Hidalgo del Parral		MX	Chihuahua	26.930	-105.666	105
+Sangla Hill	Hill	PK	Punjab	31.717	73.383	104
+Hildesheim		DE	Lower Saxony	52.151	9.951	103
+Hildesheim	Hildesheima	DE	Lower Saxony	52.151	9.951	103
+Hildesheim	Hildesheimas	DE	Lower Saxony	52.151	9.951	103
+Hildesheim	Hildesia	DE	Lower Saxony	52.151	9.951	103
+Hildesheim	Hilmessen	DE	Lower Saxony	52.151	9.951	103
+Hildesheim	hildeseuhaim	DE	Lower Saxony	52.151	9.951	103
+Hildesheim	hirudesuhaimu	DE	Lower Saxony	52.151	9.951	103
+Hillsboro		US	Oregon	45.523	-122.990	102
+Hillsboro	hiljeubeoleo	US	Oregon	45.523	-122.990	102
+Hillsboro	hiruzuboro	US	Oregon	45.523	-122.990	102
+Hinganghāt		IN	Maharashtra	20.549	78.840	102
+Manbij	Hierapolis	SY	Aleppo	36.528	37.955	99
+Xingcheng	Hingcheng	CN	Liaoning	40.617	120.717	99
+Highlands Ranch		US	Colorado	39.554	-104.969	97
+High Peak		GB	England	53.368	-1.845	93
+High Peak	High Peak District	GB	England	53.368	-1.845	93
+High Peak	High Peak Hundred	GB	England	53.368	-1.845	93
+Higashi-Matsuyama		JP	Saitama	36.033	139.417	92
+Higashi-Matsuyama	Higashimatsuyama	JP	Saitama	36.033	139.417	92
+Xingren	Hingjen	CN	Guizhou	25.433	105.233	92
+Xingren	Hingjen-hsien	CN	Guizhou	25.433	105.233	92
+Xingren	Hingyenhsien	CN	Guizhou	25.433	105.233	92
+Anlong	Hingi	CN	Guizhou	25.100	105.517	86
+Hingoli		IN	Maharashtra	19.715	77.142	85
+Hingoli	hing-golli	IN	Maharashtra	19.715	77.142	85
+Hingoli	hingori	IN	Maharashtra	19.715	77.142	85
+Hingoli	hinkoli	IN	Maharashtra	19.715	77.142	85
+Higashiyamato		JP	Tokyo	35.763	139.446	84
+Higashiyamato	Higashi-yamato	JP	Tokyo	35.763	139.446	84
+Higashiyamato	Higasijamatas	JP	Tokyo	35.763	139.446	84
+Higashiyamato	Higasiyamato-chhi	JP	Tokyo	35.763	139.446	84
+Higashiyamato	Higasyiyamato	JP	Tokyo	35.763	139.446	84
+Higashiyamato	Hikasiyamato	JP	Tokyo	35.763	139.446	84
+Higashiyamato	hi nga chi ya ma toa	JP	Tokyo	35.763	139.446	84
+Higashiyamato	higasiyamato si	JP	Tokyo	35.763	139.446	84
+Hilversum		NL	North Holland	52.223	5.176	84
+Hilversum	Hilfertsom	NL	North Holland	52.223	5.176	84
+Hilversum	Hilvertsheim	NL	North Holland	52.223	5.176	84
+Himatnagar		IN	Gujarat	23.599	72.966	81
+Jelenia Góra	Hirschberg	PL	Lower Silesia	50.900	15.729	77
+Jelenia Góra	Hirschberg im Riesengebirge	PL	Lower Silesia	50.900	15.729	77
+Jelenia Góra	Hirschberg in Schlesien	PL	Lower Silesia	50.900	15.729	77
+Hihyā		EG	Sharqia	30.671	31.588	75
+Herten	Hiaetten	DE	North Rhine-Westphalia	51.596	7.144	65
+Herten	Hiätten	DE	North Rhine-Westphalia	51.596	7.144	65
+Herford	Hiarwede	DE	North Rhine-Westphalia	52.115	8.673	65
+Hita		JP	Oita	33.321	130.941	65
+Hita	Hida	JP	Oita	33.321	130.941	65
+Hita	Hita-chhi	JP	Oita	33.321	130.941	65
+Hita	hita si	JP	Oita	33.321	130.941	65
+Yucheng	Hitaihsien	CN	Shandong	34.929	116.465	62
+Ciudad Hidalgo	Hidalgo	MX	Michoacán	19.690	-100.555	61
+Kitahiroshima	Hiroshima	JP	Hokkaido	42.976	141.567	59
+Ālbū Kamāl	Hindane	SY	Deir ez-Zor	34.452	40.919	58
+Hilden		DE	North Rhine-Westphalia	51.168	6.931	57
+Hiriyūr		IN	Karnataka	13.945	76.617	56
+Hidaka		JP	Saitama	35.917	139.362	55
+Hidaka	Hidaka-chhi	JP	Saitama	35.917	139.362	55
+Hidaka	hidaka si	JP	Saitama	35.917	139.362	55
+Highland		US	California	34.128	-117.209	55
+Highland	Highlands	US	California	34.128	-117.209	55
+Hürth	Hiurtas	DE	North Rhine-Westphalia	50.871	6.868	55
+Himimachi		JP	Toyama	36.856	136.988	55
+Okaya	Hirano	JP	Nagano	36.057	138.045	54
+Hietzing		AT	Vienna	48.186	16.297	54
+Hilsa		IN	Bihar	25.316	85.282	51
+Hikari		JP	Yamaguchi	33.955	131.950	51
+Hikari	Hikari-chhi	JP	Yamaguchi	33.955	131.950	51
+Hikari	hikali si	JP	Yamaguchi	33.955	131.950	51
+Khalkhāl	Hirabad	IR	Ardabil Province	37.618	48.529	51
+Hinckley		GB	England	52.539	-1.376	51
+Hinckley	hingkeulli	GB	England	52.539	-1.376	51
+Hpa-An	hiፓ-ʿeni	MM	Kayin State	16.890	97.635	50
+Hitachi-ota		JP	Ibaraki	36.551	140.528	49
+Higashine		JP	Yamagata	38.439	140.401	48
+Himora		ER	Gash-Barka	14.304	36.606	46
+Hinatuan		PH	Caraga	8.372	126.334	44
+Himi		JP	Toyama	36.847	136.984	44
+Hilo		US	Hawaii	19.730	-155.091	43
+Hisai-motomachi		JP	Mie	34.667	136.467	42
+Hicksville		US	New York	40.768	-73.525	42
+Hiré		CI	Goh-Djiboua	6.189	-5.295	41
+Higuerote		VE	Miranda	10.483	-66.101	41
+Hilton Head Island		US	South Carolina	32.194	-80.738	41
+Hickory		US	North Carolina	35.733	-81.341	40
+Hirai		JP	Tokyo	35.708	139.843	40
+Hinigaran		PH	Western Visayas	10.271	122.851	40
+Hitachiomiya		JP	Ibaraki	36.564	140.403	39
+Higashimatsushima		JP	Miyagi	38.409	141.179	39
+Hillsborough		US	New Jersey	40.506	-74.674	38
+Hitoyoshi		JP	Kumamoto	32.217	130.750	38
+Hilton Head		US	South Carolina	32.216	-80.753	37
+Hınıs		TR	Erzurum	39.358	41.693	35
+Hillerød		DK	Capital Region	55.928	12.301	35
+Hitchin		GB	England	51.949	-0.285	35
+Hirara		JP	Okinawa	24.804	125.302	34
+Hikiso		JP	Nara	34.544	135.738	34
+Hilliard		US	Ohio	40.033	-83.158	34
+Higashinozoe		JP	Hyōgo	34.718	134.882	34
+Hinesville		US	Georgia	31.847	-81.596	33
+Hisua		IN	Bihar	24.834	85.417	33
+Hizume		JP	Iwate	39.550	141.167	32
+Hīt		IQ	Anbar	33.637	42.828	32
+Hispanoamérica		ES	Madrid	40.455	-3.677	31
+Hirado		JP	Nagasaki	33.369	129.552	31
+Hirakawa		JP	Aomori	40.587	140.571	31
+Hīrākud		IN	Odisha	21.525	83.873	30
+Highland Park		US	Illinois	42.182	-87.800	30
+Hiji		JP	Oita	33.371	131.530	29
+Higashikagawa		JP	Kagawa	34.210	134.337	28
+Hiratachō		JP	Shimane	35.433	132.817	28
+Hıdırbey		TR	Hatay	36.208	36.128	27
+Hiragi		JP	Kagawa	34.271	134.131	27
+Highbury		GB	England	51.550	-0.100	27
+Hikarigaoka		JP	Tokyo	35.757	139.627	26
+Hindley		GB	England	53.533	-2.583	25
+Hillside		US	New York	40.708	-73.787	25
+Hinjilicut		IN	Odisha	19.482	84.745	25
+Hitokawame		JP	Aomori	40.636	141.445	24
+Hīrna		ET	Oromiya	9.217	41.100	24
+Hisor		TJ	Republican Subordination	38.525	68.551	24
+Hialeah Gardens		US	Florida	25.865	-80.325	24
+High Park-Swansea		CA	Ontario	43.645	-79.468	24
+Hinakallu		IN	Karnataka	12.330	76.602	23
+Highland		US	Indiana	41.554	-87.452	23
+Hida		JP	Gifu	36.245	137.173	23
+Hingorja		PK	Sindh	27.211	68.416	22
+High Park North		CA	Ontario	43.656	-79.475	22
+Hillside		US	New Jersey	40.701	-74.230	22
+Hidrolândia		BR	Goiás	-16.962	-49.228	22
+Higashigō		JP	Saga	33.191	130.138	22
+Hino		JP	Shiga	35.000	136.250	21
+Hiddenhausen		DE	North Rhine-Westphalia	52.167	8.617	21
+Hidrolândia		BR	Ceará	-4.408	-40.404	20
+Hirokawa		JP	Fukuoka	33.243	130.552	20
+Hirekerūr		IN	Karnataka	14.455	75.395	19
+Hinche		HT	Centre	19.141	-72.012	19
+Hillegom		NL	South Holland	52.291	4.583	18
+Highton		AU	Victoria	-38.171	144.311	18
+Highland		US	Utah	40.425	-111.794	18
+Hinsdale		US	Illinois	41.801	-87.937	18
+Hillside		AU	Victoria	-37.690	144.742	17
+Hilvan		TR	Şanlıurfa	37.587	38.955	17
+Hillcrest Village		CA	Ontario	43.805	-79.354	17
+Hînceşti		MD	Hînceşti	46.831	28.590	17
+High Blantyre		GB	Scotland	55.784	-4.100	17
+Hille		DE	North Rhine-Westphalia	52.333	8.750	17
+Hitoto		JP	Ishikawa	36.986	136.903	17
+Hidalgo		MX	Nuevo León	25.972	-100.452	17
+Hillcrest Heights		US	Maryland	38.833	-76.959	16
+Hilchenbach		DE	North Rhine-Westphalia	50.997	8.111	16
+Hibbing		US	Minnesota	47.427	-92.938	16
+Highland Village		US	Texas	33.092	-97.047	16
+Hindoria		IN	Madhya Pradesh	23.903	79.569	16
+Highland Springs		US	Virginia	37.546	-77.328	16
+Higashigotanda		JP	Tokyo	35.625	139.728	16
+Hizan		TR	Bitlis	38.225	42.418	15
+Highview		US	Kentucky	38.143	-85.624	15
+Hiệp Đức		VN	Da Nang City	15.582	108.114	15
+Hiệp Đức	Hiep GJuc	VN	Da Nang City	15.582	108.114	15
+Hima		UG	Western Region	0.349	30.162	15
+Highland Park		US	New Jersey	40.496	-74.424	14
+Hing Wah Estate (I & II)		HK	Eastern District	22.263	114.235	14
+Higashimorichō		JP	Hokkaido	42.110	140.599	14
+High River		CA	Alberta	50.583	-113.869	14
+Hirobaba		JP	Gunma	36.423	138.970	14
+Hickory Hills		US	Illinois	41.726	-87.825	14
+Hīdaj		IR	Zanjan	36.256	49.133	14
+Hindalgi		IN	Karnataka	15.875	74.472	14
+Hidalgo		US	Texas	26.100	-98.263	14
+Hikawadai		JP	Tokyo	35.755	139.668	13
+Higashiagatsuma		JP	Gunma	36.573	138.826	13
+Hillsborough		NZ	Auckland	-36.918	174.750	13
+Hilpoltstein		DE	Bavaria	49.190	11.191	13
+Highland West		CA	Ontario	43.432	-80.544	13
+Highland Creek		CA	Ontario	43.791	-79.176	12
+Hillingdon		GB	England	51.533	-0.453	12
+Hipólito Yrigoyen		AR	Salta	-23.246	-64.276	12
+Highett		AU	Victoria	-37.950	145.050	12
+High Wycombe		AU	Western Australia	-31.944	116.003	12
+Hirao		JP	Yamaguchi	33.938	132.072	12
+Hildburghausen		DE	Thuringia	50.426	10.732	12
+Hidden Valley		CA	Alberta	51.149	-114.114	12
+Hirschaid		DE	Bavaria	49.818	10.989	12
+Hillcrest		NZ	Auckland	-36.788	174.730	11
+Hinjawadi		IN	Maharashtra	18.593	73.730	11
+Hillsborough		US	California	37.574	-122.379	11
+Highams Park		GB	England	51.608	-0.006	11
+Hirao		JP	Nagano	36.747	138.419	11
+Hinchinbrook		AU	New South Wales	-33.919	150.863	11
+Hillarys		AU	Western Australia	-31.807	115.740	11
+Hinwil		CH	Zurich	47.294	8.844	11
+Hirson		FR	Hauts-de-France	49.923	4.083	11
+Highgate		GB	England	51.566	-0.159	11
+Highland Park		US	Michigan	42.406	-83.097	11
+Highland City		US	Florida	27.965	-81.878	11
+Hiranai		JP	Aomori	40.920	140.956	11
+Hillsdale		US	New Jersey	41.003	-74.040	11
+Hirnyk		UA	Donetsk	48.057	37.372	10
+Hillcrest		US	District of Columbia	38.862	-76.958	10
+Hilter		DE	Lower Saxony	52.136	8.147	10
+Higashikagura		JP	Hokkaido	43.697	142.451	10
+Hijuelas		CL	Valparaiso	-32.798	-71.146	10
+Hithadhoo		MV	Seenu	-0.600	73.083	10
+Historic Downtown		CA	British Columbia	49.051	-122.293	10
+Hinton		CA	Alberta	53.400	-117.586	10
+Highland		US	Illinois	38.739	-89.671	10
+Hindarkh		AZ	Ağcabǝdi	40.068	47.206	10
+Higuera de Zaragoza		MX	Sinaloa	25.969	-109.302	10
+Hillcrest Park		SG		1.335	103.809	9
+Hirānagar		IN	Jammu and Kashmir	32.455	75.272	9
+Hirschberg an der Bergstraße		DE	Baden-Wurttemberg	49.507	8.657	9
+Hirske		UA	Luhansk	48.740	38.496	9
+Highland Park		US	Texas	32.833	-96.792	9
+Hibarigaoka		JP	Tokyo	35.745	139.536	9
+Hīv		IR	Alborz Province	36.032	50.647	9
+Hinnerup		DK	Central Jutland	56.735	9.059	9
+Hikiji		JP	Oita	33.229	131.180	9
+Highland Heights		US	Ohio	41.552	-81.478	8
+Hillsboro		US	Texas	32.011	-97.130	8
+Higashikawa		JP	Hokkaido	43.699	142.510	8
+Hilzingen		DE	Baden-Wurttemberg	47.767	8.783	8
+Hinnerup		DK	Central Jutland	56.266	10.063	8
+Hillsdale		US	Michigan	41.920	-84.631	8
+Hillside		US	Illinois	41.878	-87.903	8
+Hirdepur		IN	Madhya Pradesh	23.827	79.424	8
+Hillview		US	Kentucky	38.070	-85.686	8
+Highfields		AU	Queensland	-27.463	151.954	8
+Hisarya		BG	Plovdiv	42.500	24.700	8
+Highworth		GB	England	51.631	-1.711	8
+Hillside-Quadra		CA	British Columbia	48.445	-123.356	8
+Hilvarenbeek		NL	North Brabant	51.486	5.138	8
+Hintonburg		CA	Ontario	45.404	-75.728	8
+Hinna		NG	Gombe State	10.304	11.499	8
+Hitchcock		US	Texas	29.348	-95.016	8
+Histon		GB	England	52.252	0.106	8
+Hillcrest		US	New York	41.128	-74.041	8
+Hinojosa del Duque		ES	Andalusia	38.501	-5.147	8
+Highlands		US	Texas	29.819	-95.056	8
+Hilongos		PH	Eastern Visayas	10.374	124.750	7
+Hillsborough		US	Nebraska	41.300	-96.129	7
+Hinte		DE	Lower Saxony	53.407	7.199	7
+Hirwaun		GB	Wales	51.739	-3.510	7
+Higashiando		JP	Nara	34.609	135.757	7
+Hiawatha		US	Iowa	42.036	-91.682	7
+Highland Heights		US	Kentucky	39.033	-84.452	7
+Hiroo		JP	Hokkaido	42.282	143.298	7
+High Barnet		GB	England	51.656	-0.208	7
+Hickam Field		US	Hawaii	21.340	-157.960	7
+Higashiemi		JP	Chiba	35.064	140.062	7
+Higashinaka		JP	Wakayama	34.019	135.185	7
+Hillsdale		CA	Saskatchewan	50.420	-104.609	7
+Hiramandalam		IN	Andhra Pradesh	18.671	83.951	7
+Hillsboro		US	Ohio	39.202	-83.612	7
+Highland Park		AU	Queensland	-28.014	153.333	6
+Highbury		AU	South Australia	-34.853	138.697	6
+Hillsborough		US	North Carolina	36.075	-79.100	6
+Hirāpur		IN	Madhya Pradesh	21.842	80.240	6
+Hirschau		DE	Bavaria	49.544	11.946	6
+Higham Ferrers		GB	England	52.306	-0.593	6
+Hiwasaura		JP	Tokushima	33.733	134.537	6
+Hillvue		AU	New South Wales	-31.128	150.907	6
+Hindhead		GB	England	51.114	-0.734	6
+Highgate Hill		AU	Queensland	-27.489	153.019	6
+Hing Tung Estate		HK	Eastern District	22.282	114.219	6
+Hīrāpur Hamesha		IN	Maharashtra	21.555	79.786	6
+Hillandale		US	Maryland	39.026	-76.974	6
+Hing Man Estate		HK	Eastern District	22.267	114.233	6
+Hilton		US	New York	43.288	-77.793	6
+Ḩizmā		PS	West Bank	31.833	35.263	6
+Himberg		AT	Lower Austria	48.083	16.433	6
+High Springs		US	Florida	29.827	-82.597	6
+Hillsboro		US	Illinois	39.161	-89.495	6
+Hingham		US	Massachusetts	42.242	-70.890	6
+Highland		US	New York	41.721	-73.960	6
+Higashi-nihombashi		JP	Tokyo	35.693	139.786	6
+Hillcrest		AU	Queensland	-27.669	153.026	6
+Hidden Valley Lake		US	California	38.808	-122.558	6
+Hightstown		US	New Jersey	40.270	-74.523	6
+High Rock		KY		19.295	-81.132	6
+High Rock Estates		KY		19.299	-81.147	6
+Highway 11		CA	British Columbia	49.036	-122.284	6
+Hillhurst		CA	Alberta	51.054	-114.094	5
+Hillsdale		AU	New South Wales	-33.952	151.228	5
+Higashidate		JP	Fukushima	36.867	140.433	5
+Hidden Valley		US	Indiana	39.162	-84.843	5
+Highwood		US	Illinois	42.200	-87.809	5
+Hiekkaharju		FI	Uusimaa	60.304	25.044	5
+Hildegarde		CA	New Brunswick	46.123	-64.854	5
+Hirtshals		DK	North Denmark	57.588	9.959	5
+Hibaiyo		PH	Central Visayas	10.273	123.321	5
+Hilmar-Irwin		US	California	37.405	-120.850	5
+HIgashifushimi		JP	Tokyo	35.725	139.560	5
+Hitzacker		DE	Lower Saxony	53.153	11.044	5
+Hirmi		IN	Chhattisgarh	21.539	81.940	5
+Hippolytushoef		NL	North Holland	52.907	4.963	5
+Hingene		BE	Flanders	51.103	4.269	5
+Hilgen - Dünweg		DE	North Rhine-Westphalia	51.102	7.152	5
+Hilgen - Dünweg	Hilgen - Duenweg	DE	North Rhine-Westphalia	51.102	7.152	5
+Highland		US	Massachusetts	42.285	-71.157	5
+Hikpo / Xikpo		GH	Volta	6.049	0.730	5
+Hiseti		BA	Srpska	44.761	17.179	5
+Hilders		DE	Hesse	50.572	10.003	5
+Highland Lake		US	New Jersey	41.177	-74.457	5
+Highways		IN	Tamil Nadu	9.647	77.360	5
+Highlands		US	New Jersey	40.404	-73.992	5
+Himmelpforten		DE	Lower Saxony	53.614	9.305	5
+Hidaka		JP	Kochi	33.535	133.373	5
+Hidalgo		MX	Tamaulipas	26.050	-98.200	5
+Hikawa		JP	Tokyo	35.800	139.100	5
+Hıdırlı		TR	Adana	36.932	35.318	5
+Hietalahti		FI	Ostrobothnia	63.085	21.617	5
+Higginsville		US	Missouri	39.073	-93.717	5
+Highbridge		GB	England	51.217	-2.983	5
+Himarë		AL	Vlorë County	40.102	19.745	5
+Higuerón		MX	Morelos	18.578	-99.181	5
+Hillbank		AU	South Australia	-34.736	138.687	5
+Hidalgo		MX	Tamaulipas	24.248	-99.438	5
+Hittarp		SE	Skåne	56.100	12.633	5
+Highland		US	Indiana	38.048	-87.562	4
+Hinesburg		US	Vermont	44.329	-73.111	4
+Hiromi		JP	Kochi	32.833	132.717	4
+High Ridge		US	Missouri	38.459	-90.537	4
+Hilario Ascasubi		AR	Buenos Aires	-39.376	-62.647	4
+Hidalgo		MX	Coahuila	25.490	-103.140	4
+Hickory Creek		US	Texas	33.122	-97.043	4
+Hindang		PH	Eastern Visayas	10.434	124.729	4
+Highland Park		CA	Alberta	51.083	-114.067	4
+Hilversumse Meent		NL	North Holland	52.271	5.137	4
+Highland Park		NZ	Auckland	-36.898	174.900	4
+Highlands-Baywood Park		US	California	37.523	-122.345	4
+Hirschfelde		DE	Saxony	50.944	14.885	4
+Highgrove		US	California	34.016	-117.333	4
+Hidalgotitlán		MX	Veracruz	17.771	-94.647	4
+Highland Mills		US	New York	41.347	-74.126	4
+Hillion		FR	Brittany	48.514	-2.668	4
+Highland Lakes		US	Alabama	33.398	-86.651	4
+Hinojos		ES	Andalusia	37.292	-6.379	4
+Hillsborough		GB	Northern Ireland	54.463	-6.077	4
+Himaao		PH	Bicol Region	13.545	123.300	4
+Hilton		AU	Western Australia	-32.062	115.780	4
+Highland Falls		US	New York	41.369	-73.966	4
+Hilterfingen		CH	Bern	46.735	7.662	4
+Hittarp		SE	Skåne	56.283	14.117	4
+Hipadpad		PH	Eastern Visayas	12.286	125.236	4
+Hiram		US	Georgia	33.876	-84.762	4
+Hinda		CG	Kouilou	-4.613	12.044	4
+High Rock		BS	East Grand Bahama	26.627	-78.282	4
+Highland Beach		US	Florida	26.400	-80.066	4
+Hirschhorn		DE	Hesse	49.446	8.896	4
+High Point		US	Florida	28.547	-82.525	4
+Hilişeu-Horia		RO	Botoșani County	48.033	26.250	4
+Hinchley Wood		GB	England	51.375	-0.338	4
+Hinokage		JP	Miyazaki	32.650	131.400	4
+Hinvi		BJ	Atlantique	6.767	2.167	4
+High Bridge		US	New Jersey	40.667	-74.896	4
+Hidrolina		BR	Goiás	-14.724	-49.465	4
+Hinton		GB	England	51.490	-2.385	4
+Himmelkron		DE	Bavaria	50.067	11.600	4
+Hiezu		JP	Tottori	35.440	133.381	4
+Hinton		GB	England	52.168	-1.218	3
+Hidden Meadows		US	California	33.225	-117.113	3
+Hildrizhausen		DE	Baden-Wurttemberg	48.624	8.966	3
+Hill Air Force Base		US	Utah	41.111	-111.977	3
+Highland Acres		US	Delaware	39.121	-75.522	3
+Hicksville		US	Ohio	41.293	-84.762	3
+Hillview		CA	Alberta	53.469	-113.426	3
+Higashikanagawa		JP	Kanagawa	35.479	139.637	3
+Hilantagaan		PH	Central Visayas	11.194	123.813	3
+Hillcrest		AU	South Australia	-34.863	138.643	3
+Hinterbrühl		AT	Lower Austria	48.086	16.248	3
+Hinterbrühl	Hinterbruehl	AT	Lower Austria	48.086	16.248	3
+Himaya		PH	Western Visayas	10.452	122.832	3
+Hidişelu de Sus		RO	Bihor County	46.950	22.050	3
+Hilgertshausen-Tandern		DE	Bavaria	48.430	11.354	3
+Hillegem		BE	Flanders	50.896	3.853	3
+Hinton		US	Oklahoma	35.471	-98.356	3
+Hierden		NL	Gelderland	52.358	5.678	3
+Hillesheim		DE	Rheinland-Pfalz	50.292	6.670	3
+Highland		US	Washington	46.132	-119.114	3
+High Level		CA	Alberta	58.517	-117.136	3
+Hilliard		US	Florida	30.691	-81.917	3
+Himanka		FI	North Ostrobothnia	64.062	23.654	3
+Highley		GB	England	52.449	-2.383	3
+Hickory Hills		US	Mississippi	30.457	-88.639	3
+Hiukkavaara		FI	North Ostrobothnia	65.012	25.595	3
+Hiawatha		US	Kansas	39.852	-95.536	3
+Hideaway		US	Texas	32.490	-95.457	3
+Hida		RO	Sălaj County	47.067	23.283	3
+Hillsboro		US	Missouri	38.232	-90.563	3
+Hillshaven		ZA	Gauteng	-26.364	27.658	3
+Hickory Creek		US	Texas	31.379	-95.321	3
+Hirka Polonka		UA	Volyn	50.683	25.267	3
+Hirzenhain		DE	Hesse	50.391	9.134	3
+Hiju, Maco		PH	Davao Region	7.385	125.828	3
+Hickory Withe		US	Tennessee	35.244	-89.589	3
+Higgins		AU	Australian Capital Territory	-35.232	149.027	3
+Hirrlingen		DE	Baden-Wurttemberg	48.412	8.887	3
+Hildale		US	Utah	37.004	-112.967	3
+Hilotongan		PH	Central Visayas	11.144	123.643	3
+Highlandtown		US	Maryland	39.286	-76.569	3
+Hīchān		IR	Sistan and Baluchestan	26.351	60.075	3
+Hindås		SE	Västra Götaland	57.703	12.447	3
+Highlands		CA	British Columbia	49.343	-123.095	3
+High Prairie		CA	Alberta	55.433	-116.486	3
+Hillsmere Shores		US	Maryland	38.940	-76.495	3
+Hillsboro		US	Kansas	38.352	-97.204	3
+Hirnyk		UA	Lviv	50.331	24.195	3
+Hinova		RO	Mehedinți County	44.541	22.777	3
+Hinlayagan Ilaud		PH	Central Visayas	10.031	124.335	3
+Hindustan Paper Corporation Ltd. Township		IN	Assam	24.861	92.601	3
+Higashichichibu		JP	Saitama	36.058	139.195	3
+Hinapalanan		PH	Northern Mindanao	8.640	124.873	3
+Hinundayan		PH	Eastern Visayas	10.352	125.251	3
+Hillscheid		DE	Rheinland-Pfalz	50.406	7.699	3
+Highfield Park		CA	Nova Scotia	44.686	-63.589	3
+Hillsville		US	Virginia	36.763	-80.735	3
+Hienghène		NC	North Province	-20.683	164.933	3
+Hillerse		DE	Lower Saxony	51.686	9.950	3
+Hidalgo		MX	Coahuila	25.817	-103.284	3
+Hill Top		AU	New South Wales	-34.348	150.495	3
+Hinterzarten		DE	Baden-Wurttemberg	47.903	8.107	3
+Hilal		TR	Şırnak	37.473	42.789	3
+Highlands		CA	Alberta	53.567	-113.429	3
+Hinterschmiding		DE	Bavaria	48.823	13.604	3
+Hirtenberg		AT	Lower Austria	47.931	16.179	3
+Hillsborough		NZ	Canterbury	-43.563	172.674	3
+Hinton		US	West Virginia	37.674	-80.889	3
+Hidalgo Joshil		MX	Chiapas	17.227	-92.347	2
+Higuera la Real		ES	Extremadura	38.141	-6.689	2
+Hispania		CO	Antioquia	5.799	-75.907	2
+Highcoems		GB	England	51.339	-1.376	2
+Hipona		PH	Western Visayas	11.417	122.882	2
+Highspire		US	Pennsylvania	40.211	-76.791	2
+Hidalgo		MX	Zacatecas	23.978	-103.660	2
+Himensulan		PH	Central Visayas	10.597	124.282	2
+Hipasngo		PH	Eastern Visayas	10.662	124.808	2
+Hill Town		IN	Manipur	24.340	93.691	2
+Hibberdene		ZA	KwaZulu-Natal	-30.572	30.574	2
+Hidden Spring		US	Idaho	43.722	-116.251	2
+High Valleyfield		GB	Scotland	56.064	-3.599	2
+Hidas		HU	Baranya	46.257	18.495	2
+Hilsenheim		FR	Grand Est	48.288	7.563	2
+Highlands		CA	British Columbia	48.516	-123.503	2
+Hinges		FR	Hauts-de-France	50.567	2.622	2
+Hilgermissen		DE	Lower Saxony	52.845	9.153	2
+Highwood		CA	Alberta	51.091	-114.081	2
+Hickman		US	Kentucky	36.571	-89.186	2
+Highgate		AU	Western Australia	-31.940	115.870	2
+Hisar		TR	Batman	37.601	41.228	2
+Higuera de Vargas		ES	Extremadura	38.447	-6.975	2
+Hitzkirch		CH	Lucerne	47.224	8.264	2
+Hirsingue		FR	Grand Est	47.588	7.253	2
+Hingham		GB	England	52.580	0.984	2
+High Etherley		GB	England	54.654	-1.744	2
+Hillen		US	Maryland	39.342	-76.590	2
+Hirschberg		DE	Thuringia	50.405	11.818	2
+Hickman		US	Nebraska	40.620	-96.629	2
+Hightown		GB	England	53.525	-3.062	2
+Hinckley		US	Illinois	41.769	-88.641	2
+Hiironen		FI	North Ostrobothnia	64.984	25.522	2
+H̱ispin		IL	Northern District	32.845	35.793	2
+Hirvensalmi		FI	South Savo	61.633	26.800	2
+Himeville		ZA	KwaZulu-Natal	-29.747	29.514	2
+Hingatungan		PH	Eastern Visayas	10.584	125.185	2
+Hillsboro Beach		US	Florida	26.294	-80.079	2
+Hildebran		US	North Carolina	35.714	-81.422	2
+Hindelbank		CH	Bern	47.043	7.541	2
+Hillsborough		US	New Hampshire	43.114	-71.899	2
+Hibaldstow		GB	England	53.511	-0.521	2
+Hill 'n Dale		US	Florida	28.520	-82.299	2
+Hidden Hills		US	California	34.160	-118.652	2
+Híjar		ES	Aragon	41.174	-0.451	2
+Hinsdale		US	Massachusetts	42.439	-73.125	2
+Higuera de Arjona		ES	Andalusia	37.971	-3.991	2
+Hildisrieden		CH	Lucerne	47.151	8.226	2
+Hide-A-Way Lake		US	Mississippi	30.565	-89.640	2
+Himbergen		DE	Lower Saxony	53.094	10.729	2
+Hitiaa		PF		-17.600	-149.300	2
+Hinckley		US	Minnesota	46.011	-92.944	2
+Hikurangi		NZ	Northland	-35.600	174.300	2
+Himmelstadt		DE	Bavaria	49.924	9.802	2
+Hillman		AU	Western Australia	-32.283	115.764	2
+Hilton		ZA	KwaZulu-Natal	-29.555	30.301	2
+Hipólito Bouchard		AR	Cordoba	-34.724	-63.507	2
+Hillerstorp		SE	Jönköping	57.313	13.884	2
+Hinterweidenthal		DE	Rheinland-Pfalz	49.200	7.750	2
+Highvale		AU	Queensland	-27.372	152.802	2
+Hıdırbeyli		TR	Aydın	37.892	27.588	2
+Higganum		US	Connecticut	41.497	-72.557	2
+High Bentham		GB	England	54.118	-2.512	2
+Hīdūj		IR	Sistan and Baluchestan	27.000	62.118	2
+High Halstow		GB	England	51.448	0.556	2
+Higueras de Abuya		MX	Sinaloa	24.260	-107.071	2
+Hidalgo		MX	Chiapas	15.163	-92.630	2
+Hidalgo		MX	Coahuila	27.790	-99.877	2
+Hipólito Yrigoyen		AR	Misiones	-27.092	-55.286	2
+Hittisau		AT	Vorarlberg	47.458	9.960	2
+Highgate		AU	South Australia	-34.962	138.622	2
+Hiltpoltstein		DE	Bavaria	49.661	11.323	2
+Hillsboro		US	North Dakota	47.404	-97.062	2
+Hinsdale		US	New Hampshire	42.786	-72.486	2
+Hiltenfingen		DE	Bavaria	48.161	10.717	2
+Higuerillas		MX	Querétaro	20.917	-99.767	2
+Hines		US	Oregon	43.564	-119.081	2
+Ḩilf		OM	Southeastern Governorate	20.662	58.874	2
+Hilbert		AU	Western Australia	-32.178	115.985	2
+Hillsdale		US	Missouri	38.683	-90.284	2
+Highpoint		US	Ohio	39.288	-84.350	2
+Hittnau / Hittnau (Dorf)		CH	Zurich	47.363	8.824	2
+Hilbersdorf		DE	Saxony	50.854	12.948	2
+Hiram		US	Maine	43.879	-70.803	1
+Hill City		US	Kansas	39.365	-99.842	1
+Higueras		MX	Nuevo León	25.961	-100.017	1
+Hilgert		DE	Rheinland-Pfalz	50.456	7.687	1
+Hillston		AU	New South Wales	-33.483	145.535	1
+Hindisheim		FR	Grand Est	48.468	7.639	1
+Himmelreich		AT	Salzburg	47.790	12.987	1
+Hirschfeld		DE	Brandenburg	51.383	13.617	1
+Hillsboro		US	Wisconsin	43.652	-90.344	1
+Hirne		UA	Donetsk	48.060	38.199	1
+Hicks Bay		NZ	Gisborne	-37.600	178.300	1
+Hirschegg		AT	Vorarlberg	47.348	10.171	1
+Highland Park		US	Pennsylvania	40.621	-77.568	1
+Hippach		AT	Tyrol	47.204	11.865	1
+High Park		CA	Alberta	53.554	-113.585	1
+Hinterleiten		AT	Lower Austria	48.165	15.967	1
+Higuera Blanca		MX	Nayarit	20.797	-105.469	1
+Higueruela		ES	Castille-La Mancha	38.964	-1.444	1
+Hillsborough		CA	New Brunswick	45.920	-64.655	1
+Hindmarsh Island		AU	South Australia	-35.510	138.868	1
+Hico		US	Texas	31.983	-98.034	1
+H̱innanit		PS	West Bank	32.480	35.174	1
+Hirsivka		UA	Zaporizhzhia	46.640	35.395	1
+Hikkaduwa		LK	Southern Province	6.141	80.101	1
+Hirschbach		DE	Bavaria	49.550	11.533	1
+Hipstedt		DE	Lower Saxony	53.481	8.970	1
+Hirnytske		UA	Donetsk	48.006	38.831	1
+Hirel		FR	Brittany	48.606	-1.802	1
+Hirschfeld		DE	Saxony	50.625	12.457	1
+Hillcrest		US	Illinois	41.951	-89.065	1
+Hiram		US	Ohio	41.313	-81.144	1
+Higuera de los Vega		MX	Sinaloa	25.655	-107.958	1
+Hilldale		US	Pennsylvania	41.289	-75.836	1
+Hidalgo Amajac		MX	Veracruz	20.905	-97.629	1
+Hirtzbach		FR	Grand Est	47.598	7.222	1
+Hırkatolu		TR	Aksaray	38.406	33.931	1
+Hitzhusen		DE	Schleswig-Holstein	53.924	9.853	1
+Hidalgo		MX	Chiapas	15.349	-92.742	1
+Hinx		FR	New Aquitaine	43.702	-0.927	1
+Higinio Olivo		MX	San Luis Potosí	21.980	-99.579	1
+Ḩīq		IR	Ardabil Province	38.383	47.581	1
+Hillsborough Park		CA	Prince Edward Island	46.267	-63.106	1
+High Ongar		GB	England	51.710	0.262	1
+Hillside		GB	Scotland	56.745	-2.474	1
+High Halden		GB	England	51.103	0.714	1
+Hiller		US	Pennsylvania	40.010	-79.901	1
+High Legh		GB	England	53.351	-2.454	1
+Hillsboro		US	Mississippi	32.459	-89.511	1
+Hirm		AT	Burgenland	47.787	16.455	1
+Highfield-Cascade		US	Maryland	39.716	-77.483	1
+Higuera de la Serena		ES	Extremadura	38.646	-5.741	1
+Hickmann		AR	Salta	-23.212	-63.567	1
+Hinteregg		CH	Zurich	47.307	8.683	1
+Hilbert		US	Wisconsin	44.140	-88.164	1
+Hiland Park		US	Florida	30.201	-85.627	1
+Hilltop Lakes		US	Texas	31.079	-96.204	1
+Hiddensee		DE	Mecklenburg-Vorpommern	54.567	13.104	1
+Hillside Lake		US	New York	41.615	-73.798	1
+Hières-sur-Amby		FR	Auvergne-Rhône-Alpes	45.797	5.293	1
+Hill Country Village		US	Texas	29.582	-98.491	1
+Hill		US	New Hampshire	43.524	-71.701	1
+Highland		US	Arkansas	36.276	-91.524	1
+Hilton		GB	England	52.279	-0.112	1
+Hitzendorf		AT	Styria	47.033	15.300	1
+Hinterglemm		AT	Salzburg	47.377	12.596	1
+Hiersac		FR	New Aquitaine	45.669	0.004	1
+Highland		US	Maryland	39.179	-76.957	1
+Hinterberg		AT	Styria	47.361	15.070	1
+Hirtzfelden		FR	Grand Est	47.911	7.446	1
+Highland		US	Kansas	39.860	-95.270	1
+Himmetli		TR	Adana	37.867	36.064	1
+Himmelried		CH	Solothurn	47.421	7.600	1
+Hillcrest		AU	Tasmania	-41.063	145.894	1
+Hillsborough		GD	Carriacou and Petite Martinique	12.483	-61.456	1
+Hisarköy		TR	Gaziantep	37.150	36.904	1
+Hisarköy	Hisarkoey	TR	Gaziantep	37.150	36.904	1
+Hill City		US	South Dakota	43.932	-103.575	1
+Hillsdale		US	North Carolina	36.005	-80.439	1
+Hillburn		US	New York	41.124	-74.169	1
+Hidasnémeti		HU	Borsod-Abaúj-Zemplén	48.503	21.228	1
+Highland Hills		US	Ohio	41.448	-81.519	1
+Hilișeu-Crișan		RO	Botoșani County	48.036	26.237	1
+Highland		US	Kansas	39.214	-94.831	1
+Highlandville		US	Missouri	36.933	-93.280	1
+Himesháza		HU	Baranya	46.088	18.570	1
+Hinton		US	Iowa	42.628	-96.292	1
+Highlands		US	North Carolina	35.053	-83.199	1
+Hirnyk		UA	Luhansk	48.070	39.194	1
+Hiawassee		US	Georgia	34.949	-83.757	1
+Hiltsi		UA	Poltava	50.329	32.949	1
+Hicaque		HN	Atlántida Department	15.717	-87.367	1
+Hitiaș		RO	Timiș County	45.711	21.599	1
+Hīdūch-e Pā’īn		IR	Sistan and Baluchestan	27.009	62.124	1
+Hingham		US	Wisconsin	43.639	-87.914	1
+Higueral		MX	Veracruz	20.955	-97.499	1
+Hittbergen		DE	Lower Saxony	53.344	10.589	1
+Hillside		US	New York	41.918	-74.035	1
+Hilgay		GB	England	52.560	0.390	1
+Hindeloopen		NL	Friesland	52.942	5.401	1
+Hinstock		GB	England	52.837	-2.458	1
+Hi-Nella		US	New Jersey	39.836	-75.024	1
+Hilsprich		FR	Grand Est	49.014	6.915	1
+Hingeon		BE	Wallonia	50.526	5.007	1
+Hinrichshagen Hof Eins		DE	Mecklenburg-Vorpommern	54.071	13.339	1
+Highland		US	Wisconsin	43.047	-90.380	1
+Higham on the Hill		GB	England	52.556	-1.436	1
+High Bickington		GB	England	50.967	-3.994	1
+Hilton		AU	South Australia	-34.932	138.564	1
+High Rolls		US	New Mexico	32.951	-105.836	1
+Hillersleben		DE	Saxony-Anhalt	52.282	11.478	1
+Hills		US	Iowa	41.554	-91.535	1
+Highfields		AU	New South Wales	-32.953	151.712	1
+Hilshire Village		US	Texas	29.791	-95.489	1
+Hilkenbrook		DE	Lower Saxony	52.985	7.707	1
+Hierba de Matancillas		MX	Jalisco	21.865	-101.673	1
+Hirschhorn		DE	Rheinland-Pfalz	49.520	7.679	1
+Hide-A-Way Hills		US	Ohio	39.655	-82.477	1
+Highmore		US	South Dakota	44.521	-99.442	1
+Hinojosa de Duero		ES	Castille and León	40.987	-6.795	1
+Hirky		UA	Volyn	51.894	25.282	1
+Hitcham		GB	England	52.124	0.894	1
+Hipsheim		FR	Grand Est	48.467	7.676	1
+Hidișel		RO	Bihor County	46.834	22.258	1
+Hilița		RO	Iași County	47.007	27.825	1
+Hisaraltı		TR	Mardin	37.400	40.188	1
+Hingë		AL	Berat County	40.840	19.782	1
+High Easter		GB	England	51.808	0.349	1
+Hidden Trails		US	California	33.139	-117.023	1
+Hilora		IQ	Duhok	36.999	43.847	1
+Hilltop		US	Minnesota	45.053	-93.247	1
+Hindman		US	Kentucky	37.336	-82.980	1
+Hickory		US	Pennsylvania	40.299	-80.309	1
+Hightsville		US	North Carolina	34.270	-77.932	1
+Hillcrest		US	Texas	29.393	-95.259	1
+Hıdırlar		TR	Bartın	41.467	32.317	1
+H̱ibbat Tsiyon		IL	Central District	32.397	34.913	1
+High Shoals		US	North Carolina	35.403	-81.202	1
+Hiunivka		UA	Zaporizhzhia	47.217	34.546	1
+Hideout		US	Utah	40.638	-111.411	1
+Hızırkâhya		TR	Antalya	36.350	30.250	1
+Hisarçandır		TR	Antalya	36.755	30.446	1
+Hinojosas de Calatrava		ES	Castille-La Mancha	38.614	-4.140	1
+Hintersdorf		AT	Lower Austria	48.300	16.217	1
+Higuera de Calatrava		ES	Andalusia	37.798	-4.157	1
+Hiesendorf		AT	Upper Austria	48.187	14.478	1
+Hidalgo		MX	Chiapas	14.884	-92.360	1
+Himmetoğlu		TR	Zonguldak Province	41.386	31.915	1
+Hinckley		US	Utah	39.325	-112.671	1
+High Ercall		GB	England	52.754	-2.602	1
+Higashi		JP	Okinawa	26.583	127.229	1
+Hithadhoo		MV	Laamu	1.797	73.388	1
+Hill Mountain		GB	Wales	51.737	-4.931	1
+Hills		US	Minnesota	43.528	-96.359	1
+Hillier		AU	South Australia	-34.623	138.681	1
+Hippach-Schwendberg		AT	Tyrol	47.203	11.851	1
+Hillman		US	Michigan	45.059	-83.901	1
+Hidalgo Norte		MX	Oaxaca	16.880	-95.052	1
+Hissop		US	Alabama	32.892	-86.153	1
+Hilișeu-Cloșca		RO	Botoșani County	48.015	26.335	1
+Higginson		US	Arkansas	35.195	-91.713	1
+Hidalgo		MX	Oaxaca	16.821	-97.714	1
+Hirnsdorf		AT	Styria	47.192	15.829	1
+Hickman		US	California	37.624	-120.754	1
+Hijken		NL	Drenthe	52.895	6.497	1
+Hillared		SE	Västra Götaland	57.633	13.150	1
+Hisarcık		TR	Bilecik	40.464	29.921	1
+Hillsborough		AU	New South Wales	-32.966	151.672	1
+Highfill		US	Arkansas	36.261	-94.358	1
+Hillhead		GB	Scotland	55.447	-4.494	1
+High Falls		US	New York	41.827	-74.126	1
+Hingen		NL	Limburg	51.105	5.899	1
+Highland Meadows		US	New Mexico	34.941	-107.167	1
+Hilltop		US	West Virginia	37.943	-81.151	1
+High Bonnybridge		GB	Scotland	55.993	-3.876	1
+Hinderwell		GB	England	54.538	-0.774	1
+Hirișești		RO	Gorj County	45.176	23.644	1
+Hill City		US	Minnesota	46.993	-93.599	1
+Hindolveston		GB	England	52.823	1.020	1
+Hipólito Landeros (Zacatal)		MX	Veracruz	17.960	-94.814	1
+Hirschegg		AT	Styria	47.021	14.956	1
+Hiers		FR	New Aquitaine	45.850	-1.075	1
+Hințești		RO	Arges	44.814	24.845	1
+Hillesheim		DE	Rheinland-Pfalz	49.776	8.256	1
+Hildenborough		GB	England	51.229	0.244	1
+Hirnreit		AT	Salzburg	47.433	12.783	1
+Hillwood		AU	Tasmania	-41.244	146.984	1
+Hickory Hills		US	Pennsylvania	41.038	-75.820	1
+Hidalgo		MX	Oaxaca	15.959	-97.253	1
+Hinojosa del Valle		ES	Extremadura	38.483	-6.183	1
+Hindon		GB	England	51.092	-2.126	1
+Hickory Flat		US	Mississippi	34.616	-89.188	1
+Hinoemata		JP	Fukushima	37.022	139.387	1
+Higbee		US	Missouri	39.305	-92.513	1
+Hirsk		UA	Chernihiv Oblast	52.024	31.854	1
+Himmelberg		AT	Carinthia	46.757	14.031	1
+Highland Holiday		US	Ohio	39.198	-83.469	1
+Himmaste		EE	Põlvamaa	58.077	27.074	1
+Hideaga		RO	Maramureş	47.591	23.421	1
+Hillsboro		US	Indiana	40.109	-87.186	1
+Himatangi		NZ	Manawatu-Wanganui	-40.391	175.315	1
+Hiddenite		US	North Carolina	35.904	-81.091	1
+Hickory		US	Mississippi	32.318	-89.026	1
+Hilltop		US	Ohio	41.164	-80.737	1
+Hicattee		BZ	Toledo District	16.283	-88.877	1
+Hilbesheim		FR	Grand Est	48.777	7.098	1
+Higinio Tanguma		MX	Tamaulipas	22.854	-98.254	1
+Hitzing		AT	Upper Austria	48.274	14.199	1
+Hisarcık		TR	Aydın	38.039	28.371	1
+Hicaco		PA	Veraguas Province	7.655	-81.203	1
+Hirschbach		AT	Lower Austria	48.743	15.125	1
+Hiadeľ		SK	Banská Bystrica Region	48.811	19.316	1
+Higueruelas		ES	Valencia	39.783	-0.850	1
+Hillsboro		US	Alabama	34.639	-87.192	1
+Hinsdorf		DE	Saxony-Anhalt	51.722	12.152	1
+Hinterthiersee		AT	Tyrol	47.583	12.067	1
+Hillsdale		US	Illinois	41.614	-90.173	1
+Himmetoğlu		TR	Bolu	40.236	30.783	1
+Hidiș		RO	Bihor County	46.778	22.261	1
+Hinojares		ES	Andalusia	37.716	-2.998	0
+Hieflau		AT	Styria	47.606	14.745	0
+Hinojosa de San Vicente		ES	Castille-La Mancha	40.105	-4.723	0
+Hinojal		ES	Extremadura	39.709	-6.356	0
+Hintertiefenbach		DE	Rheinland-Pfalz	49.733	7.350	0
+Hinzweiler		DE	Rheinland-Pfalz	49.583	7.550	0
+Hirschberg		DE	Rheinland-Pfalz	50.379	7.925	0
+Hilst		DE	Rheinland-Pfalz	49.133	7.533	0
+Himmighofen		DE	Rheinland-Pfalz	50.212	7.766	0
+Hilgenroth		DE	Rheinland-Pfalz	50.733	7.650	0
+Hirten		DE	Rheinland-Pfalz	50.333	7.100	0
+Hirz-Maulsbach		DE	Rheinland-Pfalz	50.683	7.483	0
+Hihifo		TO	Niuas	-15.954	-173.796	0
+Higuera de las Dueñas		ES	Castille and León	40.239	-4.604	0
+Hita		ES	Castille-La Mancha	40.821	-3.045	0
+Hilscheid		DE	Rheinland-Pfalz	49.733	7.000	0
+Hintersee		AT	Salzburg	47.700	13.283	0
+Hinzert-Pölert		DE	Rheinland-Pfalz	49.700	6.900	0
+Hilbersdorf		DE	Thuringia	50.817	12.150	0
+Hinterweiler		DE	Rheinland-Pfalz	50.236	6.756	0
+Hinojosa de Jarque		ES	Aragon	40.690	-0.785	0
+Hiendelaencina		ES	Castille-La Mancha	41.084	-3.003	0
+Hirschfeld		DE	Thuringia	50.942	12.188	0
+Hinzenburg		DE	Rheinland-Pfalz	49.667	6.733	0
+Hirschthal		DE	Rheinland-Pfalz	49.033	7.750	0
+Higuera		ES	Extremadura	39.726	-5.667	0
+Higueras		ES	Valencia	39.983	-0.500	0
+Hingstheide		DE	Schleswig-Holstein	53.906	9.751	0
+Hillgroven		DE	Schleswig-Holstein	54.217	8.883	0
+Hinterrhein		CH	Grisons	46.533	9.200	0
+Hinojosa del Campo		ES	Castille and León	41.738	-2.099	0
+Hijes		ES	Castille-La Mancha	41.251	-3.000	0
+Hisel		DE	Rheinland-Pfalz	49.963	6.374	0
+Hidirasa		ID	West Nusa Tenggara	-8.325	118.922	0
+Higashiyamato		JP	Tokyo	35.751	139.430	0
+Higashiōmi		JP	Shiga	35.104	136.263	0
+Higetegera		ID	East Nusa Tenggara	-8.646	122.274	0
+High Coniscliffe		GB	England	54.533	-1.650	0
+Higuera de la Sierra		ES	Andalusia	37.833	-6.450	0
+Hila		ID	East Nusa Tenggara	-8.563	122.613	0
+Hila		ID	Maluku	-3.587	128.088	0
+Hill		GB	England	51.651	-2.516	0
+Hillerse		DE	Lower Saxony	52.414	10.406	0
+Himmetdede		TR	Kayseri	38.910	35.096	0
+Hinga		ID	East Nusa Tenggara	-8.309	123.229	0
+Hinojales		ES	Andalusia	38.000	-6.583	0
+Hinton Charterhouse		GB	England	51.324	-2.328	0
+Hinunangan		PH	Eastern Visayas	10.394	125.198	0
+Hioki		JP	Kagoshima	31.583	130.350	0
+Hisarcık		TR	Kütahya	39.251	29.231	0
+Hitzhofen		DE	Bavaria	48.850	11.317	0
+Hīrān		IQ	Erbil	36.276	44.494	0
+Hıdırbaba		TR	Elazığ	38.767	38.977	0
+Ḩimmīn		SY	Tartus	34.900	36.040	0
+Ḩisbān		JO	Amman	31.798	35.810	0
+Ḩisyā’		SY	Homs	34.412	36.759	0
+Ḩişn Banī Sa‘d		YE	Al Jawf	16.273	44.477	0
+Ḩīsh		SY	Idlib	35.548	36.644	0

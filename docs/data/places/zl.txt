@@ -1,0 +1,83 @@
+Chelyabinsk	zlyʼbynsq	RU	Chelyabinsk	55.161	61.429	1202
+Zliten		LY	Misratah	32.467	14.569	204
+Zliten	Zlitan	LY	Misratah	32.467	14.569	204
+Zliten	Zlitenas	LY	Misratah	32.467	14.569	204
+Zliten	zlytn	LY	Misratah	32.467	14.569	204
+Zlatoust		RU	Chelyabinsk	55.172	59.655	191
+Zlatoust	Zlatavust	RU	Chelyabinsk	55.172	59.655	191
+Zlatoust	Zlato-oest	RU	Chelyabinsk	55.172	59.655	191
+Zlatoust	Zlatooust	RU	Chelyabinsk	55.172	59.655	191
+Zlatoust	Zlatousta	RU	Chelyabinsk	55.172	59.655	191
+Zlatoust	Zlatoustas	RU	Chelyabinsk	55.172	59.655	191
+Zlatoust	Zlatoutsk	RU	Chelyabinsk	55.172	59.655	191
+Zlatoust	zlatwst	RU	Chelyabinsk	55.172	59.655	191
+Zlatoust	zlatwwst	RU	Chelyabinsk	55.172	59.655	191
+Salzburg	zlzbwrg	AT	Salzburg	47.799	13.044	158
+Chelmsford	zlmspwrd	GB	England	51.736	0.470	112
+Zelenodolsk	zlnwdwlsk  rwsyh	RU	Tatarstan Republic	55.844	48.518	100
+Zhlobin	Zlobin	BY	Homyel’ Voblasc’	52.893	30.024	76
+Zlín		CZ	Zlín	49.226	17.671	73
+Zlín	zlina	CZ	Zlín	49.226	17.671	73
+Zlín	zlyn	CZ	Zlín	49.226	17.671	73
+Zelenogorsk	zlnwgwrsk  krasnwyarsk	RU	Krasnoyarsk Krai	56.109	94.587	71
+Zelenogorsk	zlynwgwrsk	RU	Krasnoyarsk Krai	56.109	94.587	71
+Ban Khoan	Zloty Trojkat	LA	Bokeo	20.350	100.090	65
+Zehlendorf	zlndwrp	DE	State of Berlin	52.433	13.250	54
+Zalău	zlyw	RO	Sălaj County	47.200	23.050	52
+Zlatopil		UA	Kharkiv	49.376	36.218	29
+Złotów		PL	Greater Poland	53.363	17.041	18
+Złotoryja		PL	Lower Silesia	51.126	15.920	16
+Złocieniec		PL	West Pomerania	53.533	16.011	13
+Zlote Lany		PL	Silesia	49.814	19.072	13
+Zlaté Moravce		SK	Nitra Region	48.386	18.401	12
+Zlatni Pyasatsi		BG	Varna	43.285	28.042	10
+Zlíčín		CZ	Prague	50.062	14.290	9
+Zlatna		RO	Alba County	46.106	23.232	8
+Zlatograd		BG	Smolyan	41.380	25.096	7
+Zlatitsa		BG	Sofia	42.717	24.133	6
+Złotniki		PL	Lower Silesia	51.138	16.889	5
+Zlynka		RU	Bryansk Oblast	52.427	31.739	5
+Zlatopil		UA	Kirovohrad	48.822	31.654	5
+Zlynka		UA	Kirovohrad	48.484	31.538	5
+Zlaté Hory		CZ	Olomouc Region	50.264	17.396	4
+Zlaté Klasy		SK	Trnava Region	48.117	17.417	4
+Złoczew		PL	Łódź Voivodeship	51.417	18.604	3
+Zliv		CZ	South Bohemian Region	49.066	14.366	3
+Zletovo		MK	Probishtip	41.989	22.236	3
+Zlatar		HR	Krapina-Zagorje	46.094	16.071	3
+Złoty Stok		PL	Lower Silesia	50.445	16.876	3
+Zlataritsa		BG	Veliko Tarnovo	43.050	25.900	2
+Złotniki Kujawskie		PL	Kujawsko-Pomorskie	52.899	18.146	2
+Zlătunoaia		RO	Botoșani County	47.650	27.007	2
+Zlatibor		RS	Central Serbia	43.729	19.700	2
+Zlonice		CZ	Central Bohemia	50.288	14.092	2
+Žlutice		CZ	Carlsbad Region	50.092	13.163	2
+Zlechov		CZ	Zlín	49.074	17.379	2
+Zlazne		UA	Rivne Oblast	50.932	26.216	2
+Zlonín		CZ	Central Bohemia	50.216	14.508	1
+Zlatar bistrica		HR	Krapina-Zagorje	46.050	16.086	1
+Zlatníky-Hodkovice		CZ	Central Bohemia	49.967	14.476	1
+Zlătărei		RO	Vâlcea County	44.631	24.258	1
+Złota		PL	Lesser Poland	49.881	20.693	1
+Žleby		CZ	Central Bohemia	49.890	15.489	1
+Złota		PL	Świętokrzyskie	50.382	20.594	1
+Žlutava		CZ	Zlín	49.200	17.490	1
+Złotniki		PL	Greater Poland	52.494	16.845	1
+Złotoria		PL	Podlasie	53.178	22.931	1
+Zlatoustovsk		RU	Amur Oblast	52.968	133.599	1
+Zlaté		SK	Prešov Region	49.340	21.201	1
+Zlatița		RO	Caraș-Severin County	44.865	21.469	1
+Zlatoličje		SI	Municipality of Starše	46.456	15.791	1
+Złota		PL	Świętokrzyskie	50.662	21.683	1
+Zlatníky		SK	Trenčín Region	48.713	18.123	1
+Zławieś Wielka		PL	Kujawsko-Pomorskie	53.096	18.329	1
+Zlatá Koruna		CZ	South Bohemian Region	48.855	14.370	1
+Złota		PL	Łódź Voivodeship	51.772	20.158	1
+Žlkovce		SK	Trnava Region	48.461	17.718	1
+Zlončice		CZ	Central Bohemia	50.229	14.358	1
+Zlobice		CZ	Zlín	49.302	17.313	1
+Zliechov		SK	Trenčín Region	48.952	18.435	1
+Žlebe		SI	Municipality of Medvode	46.115	14.396	1
+Zlatoustove		UA	Odesa	46.992	31.022	1
+Zlatá Olešnice		CZ	Liberec Region	50.709	15.354	1
+Złotniki		PL	Opole Voivodeship	50.602	17.893	1

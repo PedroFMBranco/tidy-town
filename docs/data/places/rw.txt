@@ -1,0 +1,107 @@
+Rome	rwm	IT	Lazio	41.892	12.511	2319
+Rome	rwma	IT	Lazio	41.892	12.511	2319
+Rostov-on-Don	rwstwf-na-dwnw	RU	Rostov	47.220	39.708	1130
+Rostov-on-Don	rwstww na danw	RU	Rostov	47.220	39.708	1130
+Rostov-on-Don	rwsٹww-na-ڈwnw	RU	Rostov	47.220	39.708	1130
+Rosario	rwsaryw	AR	Santa Fe	-32.947	-60.639	948
+Rosario	rwsaryw  santa fh	AR	Santa Fe	-32.947	-60.639	948
+Rotterdam	rwtrdam	NL	South Holland	51.922	4.479	868
+Rotterdam	rwtrdm	NL	South Holland	51.922	4.479	868
+Ruiru	rwyrw	KE	Kiambu County	-1.147	36.961	490
+Ruiru	rwyrw  knya	KE	Kiambu County	-1.147	36.961	490
+Rohtak	rwhtak	IN	Haryana	28.894	76.589	374
+Rohtak	rwtk	IN	Haryana	28.894	76.589	374
+Rustenburg	rwstnbrgh	ZA	North West	-25.668	27.242	374
+Roodepoort	rwdpwrt	ZA	Gauteng	-26.163	27.872	326
+Roodepoort	rwdybwrt	ZA	Gauteng	-26.163	27.872	326
+Roodepoort	rwdypwrt	ZA	Gauteng	-26.163	27.872	326
+Rufisque	rwfsk	SN	Dakar	14.715	-17.273	295
+Rufisque	rwfysqwy	SN	Dakar	14.715	-17.273	295
+Rufisque	rwpysqh	SN	Dakar	14.715	-17.273	295
+Rourkela	rwrkla	IN	Odisha	22.225	84.864	273
+Russeifa	Rwseiffa	JO	Zarqa	32.018	36.046	268
+Russeifa	rwsyfa	JO	Zarqa	32.018	36.046	268
+Russeifa	rwsyyph	JO	Zarqa	32.018	36.046	268
+Rivne	rwbnw	UA	Rivne Oblast	50.620	26.237	244
+Rivne	rwfnw	UA	Rivne Oblast	50.620	26.237	244
+Rochester	rwchstr  nywywrk	US	New York	43.155	-77.616	210
+Rochester	rwtshstr	US	New York	43.155	-77.616	210
+Rochester	rwzstr	US	New York	43.155	-77.616	210
+Rostock	rwstwk	DE	Mecklenburg-Vorpommern	54.089	12.140	198
+Rostock	rwstwq	DE	Mecklenburg-Vorpommern	54.089	12.140	198
+Rubtsovsk	rwbtswfsk	RU	Altai Krai	51.515	81.206	161
+Rubtsovsk	rwbtswwsk	RU	Altai Krai	51.515	81.206	161
+Rudrapur	rwdarpwr	IN	Uttarakhand	28.980	79.400	155
+Rockford	rwkfwrd	US	Illinois	42.271	-89.094	148
+Rockford	rwqpwrd	US	Illinois	42.271	-89.094	148
+Ruda Śląska	rwda shlwska	PL	Silesia	50.258	18.856	146
+Roseville	rwzfyl	US	California	38.752	-121.288	130
+Roseville	rwzwwyl	US	California	38.752	-121.288	130
+Roseville	rwzwyl  kalyfwrnya	US	California	38.752	-121.288	130
+Roseville	rwzwyl  kylyfwrnya	US	California	38.752	-121.288	130
+Rustavi	rwstwwy	GE	Kvemo Kartli	41.563	44.979	128
+Ruse	rwsh	BG	Ruse	43.849	25.953	121
+Ruse	rwsh  blgharstan	BG	Ruse	43.849	25.953	121
+Ruse	rwsې	BG	Ruse	43.849	25.953	121
+Rouen	rwan	FR	Normandy	49.443	1.099	116
+Rouen	rwn	FR	Normandy	49.443	1.099	116
+Reutlingen	rwytlynghn	DE	Baden-Wurttemberg	48.491	9.204	113
+Reutlingen	rwytlyngn	DE	Baden-Wurttemberg	48.491	9.204	113
+Rochester	rwtshystr	US	Minnesota	44.022	-92.470	112
+Rochester	rwzstr	US	Minnesota	44.022	-92.470	112
+Roorkee	rwrky	IN	Uttarakhand	29.866	77.891	104
+Roorkee	rwrqy	IN	Uttarakhand	29.866	77.891	104
+Roanoke	rwanwk	US	Virginia	37.271	-79.941	100
+Roanoke	rwanwk  wrjynya	US	Virginia	37.271	-79.941	100
+Roanoke	rwnwk  wyrjynya	US	Virginia	37.271	-79.941	100
+Roubaix	rwbh	FR	Hauts-de-France	50.694	3.175	100
+Roubaix	rwbyh	FR	Hauts-de-France	50.694	3.175	100
+Rochdale	rwchdyl	GB	England	53.618	-2.155	98
+Roquetas de Mar	rwkwytas dy mar	ES	Andalusia	36.764	-2.615	95
+Roswell	rwzwl  jarjya	US	Georgia	34.023	-84.362	95
+Roswell	rwzwyl	US	Georgia	34.023	-84.362	95
+Ruwa	rwwa	ZW	Mashonaland East Province	-17.890	31.245	94
+Rohri	rwھڙy	PK	Sindh	27.692	68.895	92
+Presidencia Roque Sáenz Peña	rwkh saynz pnya	AR	Chaco	-26.791	-60.441	82
+Rockhampton	rwkhambtwn	AU	Queensland	-23.380	150.506	81
+Ravenna	rwwnh	IT	Emilia-Romagna	44.413	12.201	81
+Roosendaal	rwsyndal	NL	North Brabant	51.531	4.465	78
+Rueil-Malmaison	rwy mlmzwn	FR	Île-de-France	48.877	2.190	77
+Rueil-Malmaison	rwy-malmyzwn	FR	Île-de-France	48.877	2.190	77
+Rundu	rwndu	NA	Kavango East	-17.918	19.773	75
+Rundu	rwndw	NA	Kavango East	-17.918	19.773	75
+Rundu	rwnډw	NA	Kavango East	-17.918	19.773	75
+Rochester Hills	rwchstr hlyz  myshygan	US	Michigan	42.658	-83.150	73
+Rochester Hills	rwchstr hylz  myshyqan	US	Michigan	42.658	-83.150	73
+Rochester Hills	rwtshstr hylz	US	Michigan	42.658	-83.150	73
+Rochester Hills	rwz'str hyls	US	Michigan	42.658	-83.150	73
+Rhondda	rwnta	GB	Wales	51.659	-3.449	70
+Royal Tunbridge Wells	rwyal tanbryj wlz	GB	England	51.133	0.263	69
+Roman	rwman	RO	Neamț County	46.921	26.926	68
+Rockville	rwkfyl	US	Maryland	39.084	-77.153	67
+Rockville	rwqwwyl	US	Maryland	39.084	-77.153	67
+Rotorua	rwtwrwa	NZ	Bay of Plenty	-38.139	176.245	66
+Rovaniemi	rwbnyymy	FI	Lapland	66.499	25.689	66
+Rovaniemi	rwfanyymy	FI	Lapland	66.499	25.689	66
+Rovaniemi	rwwanymy	FI	Lapland	66.499	25.689	66
+Rogers	rwgrz	US	Arkansas	36.332	-94.119	63
+Rogers	rwjrz	US	Arkansas	36.332	-94.119	63
+Rocklin	rwklyn	US	California	38.791	-121.236	61
+Rüsselsheim am Main	rwslshaym	DE	Hesse	49.990	8.423	60
+Rüsselsheim am Main	rwslshyym	DE	Hesse	49.990	8.423	60
+Rüsselsheim am Main	rwslzhaym	DE	Hesse	49.990	8.423	60
+Royal Oak	rwyal awk	US	Michigan	42.489	-83.145	59
+Royal Oak	rwyal awk  myshygan	US	Michigan	42.489	-83.145	59
+Royal Oak	rwyal awk  myshyqan	US	Michigan	42.489	-83.145	59
+Roeselare	rwslarh	BE	Flanders	50.947	3.123	56
+Rocky Mount	rwky mawnt	US	North Carolina	35.938	-77.791	56
+Rumonge	rwmwngے	BI	Rumonge	-3.974	29.439	56
+Rumonge	rwmwnjy	BI	Rumonge	-3.974	29.439	56
+Rumonge	rwmwnzh	BI	Rumonge	-3.974	29.439	56
+Rumonge	rwmwnګې	BI	Rumonge	-3.974	29.439	56
+Rosemead	rwsymyd	US	California	34.081	-118.073	55
+Revere	rwy‌yr  masachwst	US	Massachusetts	42.408	-71.012	53
+Royal Leamington Spa	rwyal lymyngtwn aspa	GB	England	52.285	-1.520	51
+Rwamwanja Refugee Camp		UG	Western Region	0.348	30.654	50
+Rwamagana		RW	Eastern Province	-1.949	30.435	47
+Rwiimi		UG	Western Region	0.380	30.230	19

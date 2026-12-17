@@ -1,0 +1,99 @@
+Rome	Rhufain	IT	Lazio	41.892	12.511	2319
+Rahim Yar Khan	rhym yar khan	PK	Punjab	28.420	70.303	517
+Rahim Yar Khan	rhym‌yarkhan  pakstan	PK	Punjab	28.420	70.303	517
+Rennes	rhena	FR	Brittany	48.111	-1.674	228
+Arīsh	Rhinocolorum	EG	North Sinai	31.132	33.798	199
+Arīsh	Rhinocolura	EG	North Sinai	31.132	33.798	199
+Arīsh	Rhinocorura	EG	North Sinai	31.132	33.798	199
+Arīsh	Rhinokorura	EG	North Sinai	31.132	33.798	199
+Reims	Rheims	FR	Grand Est	49.265	4.029	197
+Reggio Calabria	Rhegium	IT	Calabria	38.110	15.661	182
+Reẖovot	Rhovot	IL	Central District	31.894	34.809	167
+Reẖovot	rhwbwt	IL	Central District	31.894	34.809	167
+Ludwigshafen am Rhein	Rhein	DE	Rheinland-Pfalz	49.481	8.446	163
+Oxford	Rhedicina	GB	England	51.752	-1.256	162
+Oxford	Rhydychen	GB	England	51.752	-1.256	162
+Ghardaïa	Rhardaia	DZ	Ghardaia	32.491	3.673	143
+Tekirdağ	Rhaedestus	TR	Tekirdağ	40.978	27.511	122
+Rize	Rhizus	TR	Rize Province	41.021	40.522	120
+Porz am Rhein	Rhein	DE	North Rhine-Westphalia	50.886	7.058	113
+Arsuz	Rhossus	TR	Hatay	36.413	35.890	110
+Roanoke	Rhoanoke	US	Virginia	37.271	-79.941	100
+Niagara Falls	Rhaeadr Niagara	CA	Ontario	43.100	-79.066	100
+Rheinhausen		DE	North Rhine-Westphalia	51.401	6.712	78
+Rahat	rht	IL	Southern District	31.395	34.757	78
+Rheine		DE	North Rhine-Westphalia	52.282	7.441	76
+Rhondda		GB	Wales	51.659	-3.449	70
+Ras Tanura	rhymt	SA	Eastern Province	26.707	50.067	62
+Rhodes		GR	South Aegean	36.436	28.222	56
+Rhodes	Rhodes Town	GR	South Aegean	36.436	28.222	56
+Rhodes	Rhodos	GR	South Aegean	36.436	28.222	56
+Rho		IT	Lombardy	45.532	9.040	47
+Rheda-Wiedenbrück		DE	North Rhine-Westphalia	51.850	8.300	46
+Rheda-Wiedenbrück	Rheda-Wiedenbrueck	DE	North Rhine-Westphalia	51.850	8.300	46
+Rheinfelden		DE	Baden-Wurttemberg	47.560	7.787	35
+Rheinberg		DE	North Rhine-Westphalia	51.546	6.595	32
+Rhennouch		TN	Gabès Governorate	33.941	10.064	28
+Rheinbach		DE	North Rhine-Westphalia	50.626	6.949	26
+Rhyl		GB	Wales	53.319	-3.492	26
+Rhawnhurst		US	Pennsylvania	40.062	-75.056	26
+Rhosllannerchrugog		GB	Wales	53.010	-3.058	25
+Rheinstetten		DE	Baden-Wurttemberg	48.968	8.307	20
+Rhede		DE	North Rhine-Westphalia	51.835	6.696	19
+Rhoon		NL	South Holland	51.858	4.422	18
+Rhenen		NL	Utrecht	51.959	5.568	18
+Rhodes		AU	New South Wales	-33.827	151.088	11
+Rhiwbina		GB	Wales	51.528	-3.214	11
+Rheinau		DE	Baden-Wurttemberg	48.666	7.937	11
+Rheinau		DE	Baden-Wurttemberg	48.872	8.191	11
+Rheinfelden		CH	Aargau	47.554	7.794	11
+Rhar el Melah		TN	Bizerte Governorate	37.169	10.191	11
+Rheinsberg		DE	Brandenburg	53.100	12.899	9
+Rhythm Garden		HK	Wong Tai Sin District	22.336	114.203	9
+Rhymney		GB	Wales	51.760	-3.286	9
+Rhinelander		US	Wisconsin	45.637	-89.412	8
+Rheden		NL	Gelderland	52.005	6.029	7
+Rheurdt		DE	North Rhine-Westphalia	51.467	6.467	7
+Rhoose		GB	Wales	51.388	-3.354	6
+Rhenok		IN	Sikkim	27.178	88.647	6
+Rhade		DE	North Rhine-Westphalia	51.752	6.936	5
+Rheenendal		ZA	Western Cape	-33.950	22.950	5
+Rheinzabern		DE	Rheinland-Pfalz	49.118	8.278	5
+Rheinbreitbach		DE	Rheinland-Pfalz	50.617	7.233	5
+Rheinböllen		DE	Rheinland-Pfalz	50.011	7.672	4
+Rhede		DE	Lower Saxony	53.060	7.269	4
+Rheinbrohl		DE	Rheinland-Pfalz	50.500	7.333	4
+Rhuddlan		GB	Wales	53.292	-3.470	4
+Rheineck		CH	Saint Gallen	47.466	9.590	3
+Rhatigan Ridge		CA	Alberta	53.475	-113.588	3
+Rhens		DE	Rheinland-Pfalz	50.281	7.617	3
+Rhinebeck		US	New York	41.927	-73.913	3
+Rhinau		FR	Grand Est	48.320	7.705	2
+Rhaunen		DE	Rheinland-Pfalz	49.864	7.342	2
+Rhumspringe		DE	Lower Saxony	51.583	10.300	2
+Rhisnes		BE	Wallonia	50.507	4.806	2
+Rhinow		DE	Brandenburg	52.751	12.342	2
+Rhu		GB	Scotland	56.017	-4.767	2
+Rhayader		GB	Wales	52.302	-3.511	2
+Rhome		US	Texas	33.053	-97.472	2
+Rheems		US	Pennsylvania	40.130	-76.571	2
+Rhäzüns		CH	Grisons	46.799	9.398	1
+Rhäzüns	Rhaezuens	CH	Grisons	46.799	9.398	1
+Rheden		DE	Lower Saxony	52.058	9.787	1
+Rhade		DE	Lower Saxony	53.329	9.114	1
+Rhodt unter Rietburg		DE	Rheinland-Pfalz	49.270	8.108	1
+Rhodhiss		US	North Carolina	35.774	-81.431	1
+Rhosneigr		GB	Wales	53.232	-4.515	1
+Rhode		IE	Leinster	53.352	-7.202	1
+Rhigos		GB	Wales	51.742	-3.562	1
+Rhosgadfan		GB	Wales	53.090	-4.233	1
+Rheezerveen		NL	Overijssel	52.566	6.525	1
+Rhyll		AU	Victoria	-38.464	145.299	1
+Rhydymwyn		GB	Wales	53.193	-3.190	1
+Rhenoy		NL	Gelderland	51.883	5.153	1
+Rhemes-Saint-Georges		IT	Aosta Valley	45.652	7.154	0
+Rhemes-Notre-Dame		IT	Aosta Valley	45.570	7.119	0
+Rhee Beru		ID	West Nusa Tenggara	-8.418	117.236	0
+Rheinmünster		DE	Baden-Wurttemberg	48.752	8.009	0
+Rheinmünster	Rheinmuenster	DE	Baden-Wurttemberg	48.752	8.009	0
+Rhoden		DE	Hesse	51.473	9.011	0

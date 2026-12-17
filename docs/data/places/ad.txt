@@ -1,0 +1,627 @@
+Addis Ababa		ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	Addis Abaeba	ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	Addis Abbaba	ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	Addis Abeba	ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	Addis-Abebae	ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	Addisaaba	ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	Addisz-Abeba	ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	Adis Ababa	ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	Adis Abeba	ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	Adis-Abebo	ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	Adisabeba	ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	Adys-Abeba	ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	addisa ababa	ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	adisa ababa	ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	adiseuababa	ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	adisuabeba	ET	Addis Ababa	9.025	38.747	3860
+Addis Ababa	adys ababa	ET	Addis Ababa	9.025	38.747	3860
+Casablanca	Ad Dar al Bayda	MA	Casablanca-Settat	33.588	-7.611	3666
+Casablanca	ad-Dar al-Baydaʼ	MA	Casablanca-Settat	33.588	-7.611	3666
+Casablanca	ad-Dar al-baydaʾ	MA	Casablanca-Settat	33.588	-7.611	3666
+Adana		TR	Adana	36.986	35.325	1817
+Adana	Adane	TR	Adana	36.986	35.325	1817
+Adana	Adano	TR	Adana	36.986	35.325	1817
+Adana	Adhanah	TR	Adana	36.986	35.325	1817
+Adana	adnt	TR	Adana	36.986	35.325	1817
+Adana	adnہ	TR	Adana	36.986	35.325	1817
+Adelaide		AU	South Australia	-34.929	138.599	1469
+Adelaide	Adalet	AU	South Australia	-34.929	138.599	1469
+Adelaide	Adehlaida	AU	South Australia	-34.929	138.599	1469
+Adelaide	Adelaida	AU	South Australia	-34.929	138.599	1469
+Adelaide	Adelaidae	AU	South Australia	-34.929	138.599	1469
+Adelaide	Adelaidis	AU	South Australia	-34.929	138.599	1469
+Adelaide	Adelajda	AU	South Australia	-34.929	138.599	1469
+Adelaide	Adelajdo	AU	South Australia	-34.929	138.599	1469
+Adelaide	Adelejd	AU	South Australia	-34.929	138.599	1469
+Adelaide	aderedo	AU	South Australia	-34.929	138.599	1469
+Adelaide	adilaid	AU	South Australia	-34.929	138.599	1469
+Adelaide	adiled	AU	South Australia	-34.929	138.599	1469
+Adelaide	adlayd	AU	South Australia	-34.929	138.599	1469
+Adelaide	adylyd	AU	South Australia	-34.929	138.599	1469
+Antalya	Adalia	TR	Antalya	36.908	30.696	1335
+Dammam	Ad Dammam	SA	Eastern Province	26.434	50.103	1253
+Dammam	Ad-Damman	SA	Eastern Province	26.434	50.103	1253
+Gustavo Adolfo Madero	Adolfo Madero	MX	Mexico City	19.494	-99.111	1186
+Aden		YE	Aden	12.780	45.039	1080
+Aden	Adan	YE	Aden	12.780	45.039	1080
+Aden	Adehn	YE	Aden	12.780	45.039	1080
+Aden	Adem	YE	Aden	12.780	45.039	1080
+Aden	Aden khot	YE	Aden	12.780	45.039	1080
+Aden	Aden shaary	YE	Aden	12.780	45.039	1080
+Aden	Adena	YE	Aden	12.780	45.039	1080
+Aden	Adenas	YE	Aden	12.780	45.039	1080
+Aden	Adeni	YE	Aden	12.780	45.039	1080
+Aden	Adeno	YE	Aden	12.780	45.039	1080
+Aden	adana	YE	Aden	12.780	45.039	1080
+Edmonton	admwntn	CA	Alberta	53.550	-113.469	1011
+Edmonton	admwntwn	CA	Alberta	53.550	-113.469	1011
+Odesa	Adehsa	UA	Odesa	46.486	30.744	907
+Odesa	Ades	UA	Odesa	46.486	30.744	907
+Andijon	adijana	UZ	Andijan Region	40.783	72.351	748
+Adachi		JP	Tokyo	35.763	139.808	695
+Adachi	Adachi City	JP	Tokyo	35.763	139.808	695
+Ajmer	Adzhmer	IN	Rajasthan	26.452	74.639	542
+Ajmer	Adzmer	IN	Rajasthan	26.452	74.639	542
+Ajmer	Adzmera	IN	Rajasthan	26.452	74.639	542
+Ajmer	Adzmeras	IN	Rajasthan	26.452	74.639	542
+Ajmer	Adzsmir	IN	Rajasthan	26.452	74.639	542
+Edinburgh	adnbrt	GB	Scotland	55.952	-3.196	515
+Edinburgh	adynbrw	GB	Scotland	55.952	-3.196	515
+Ajman	Adschman	AE	Ajman	25.402	55.479	490
+Ajman	Adzhman	AE	Ajman	25.402	55.479	490
+Ajman	Adzman	AE	Ajman	25.402	55.479	490
+Ciudad López Mateos	Adolfo Lopez Mateos	MX	México	19.544	-99.234	489
+Nazrēt	Adama	ET	Oromiya	8.550	39.267	457
+Udaipur	adے pwr	IN	Rajasthan	24.586	73.713	451
+Ado-Ekiti		NG	Ekiti State	7.623	5.221	435
+Ado-Ekiti	Ado-Ehkiti	NG	Ekiti State	7.623	5.221	435
+Ado-Ekiti	adw akyty	NG	Ekiti State	7.623	5.221	435
+Ado-Ekiti	adw-aykty	NG	Ekiti State	7.623	5.221	435
+Ardabīl	Adurbadagan	IR	Ardabil Province	38.250	48.293	411
+Doha	Ad Dawha	QA	Baladiyat ad Dawhah	25.285	51.531	345
+Doha	Ad Dawhah	QA	Baladiyat ad Dawhah	25.285	51.531	345
+Doha	Ad Doha	QA	Baladiyat ad Dawhah	25.285	51.531	345
+Doha	Ad Dowhah	QA	Baladiyat ad Dawhah	25.285	51.531	345
+Doha	Ad-Dauha	QA	Baladiyat ad Dawhah	25.285	51.531	345
+Al Diwaniyah	Ad Diwaniyah	IQ	Al-Qadisiyah	31.993	44.926	319
+Adıyaman		TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	Adiaman	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	Adijaman	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	Adijamanas	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	Adityman	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	Adiyamanska	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	Adujaman	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	Adyaman	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	Adyjaman	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	adi'amana	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	adiamani	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	adiyamana	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	adouyaman	TR	Adıyaman Province	37.764	38.276	291
+Adıyaman	adyyamyn	TR	Adıyaman Province	37.764	38.276	291
+Adapazarı		TR	Sakarya	40.781	30.403	287
+Adapazarı	Ada Bazar	TR	Sakarya	40.781	30.403	287
+Adapazarı	Adapazaris	TR	Sakarya	40.781	30.403	287
+Adapazarı	Adapazaru	TR	Sakarya	40.781	30.403	287
+Adapazarı	Adapazary	TR	Sakarya	40.781	30.403	287
+Adapazarı	ada pzary	TR	Sakarya	40.781	30.403	287
+Adapazarı	adabazary	TR	Sakarya	40.781	30.403	287
+Adapazarı	adapajali	TR	Sakarya	40.781	30.403	287
+Adapazarı	adapajari	TR	Sakarya	40.781	30.403	287
+El Daein	Ad Du'ayn	SD	Eastern Darfur	11.462	26.126	265
+El Daein	Ad Duajn	SD	Eastern Darfur	11.462	26.126	265
+El Daein	Ad-Du'ain	SD	Eastern Darfur	11.462	26.126	265
+Cidade Ademar	Ademar	BR	São Paulo	-23.674	-46.657	249
+Navegantes	Administracao Municipal dos Navegantes	AO	Benguela	-12.590	13.391	240
+Balıkesir	Adrianoutherai	TR	Balıkesir	39.649	27.886	238
+Ad-Damazin		SD	Blue Nile	11.789	34.359	186
+Ad-Damazin	ada-damajina	SD	Blue Nile	11.789	34.359	186
+Ad-Damazin	addamajin	SD	Blue Nile	11.789	34.359	186
+Adoni		IN	Andhra Pradesh	15.628	77.275	185
+Odense	adnsh	DK	South Denmark	55.396	10.388	181
+Edirne	Adrianapolis	TR	Edirne	41.677	26.556	180
+Edirne	Adrianopel	TR	Edirne	41.677	26.556	180
+Edirne	Adrianople	TR	Edirne	41.677	26.556	180
+Edirne	Adrianopoja	TR	Edirne	41.677	26.556	180
+Edirne	Adrianopol	TR	Edirne	41.677	26.556	180
+Edirne	Adrianopoli	TR	Edirne	41.677	26.556	180
+Edirne	Adrianopolis	TR	Edirne	41.677	26.556	180
+Edirne	Adrianoupoli	TR	Edirne	41.677	26.556	180
+Edirne	Adrianoupolis	TR	Edirne	41.677	26.556	180
+Edirne	Adrianupolis	TR	Edirne	41.677	26.556	180
+Edirne	Adrinople	TR	Edirne	41.677	26.556	180
+Edirne	adrnh	TR	Edirne	41.677	26.556	180
+Edirne	adrnt	TR	Edirne	41.677	26.556	180
+Idkū	adkw	EG	Beheira	31.307	30.298	177
+Bhetia	Adityapur	IN	Jharkhand	22.793	86.141	174
+Tando Adam	Adam	PK	Sindh	25.768	68.662	174
+Admiralteisky		RU	St. Petersburg	59.923	30.300	158
+Admiralteisky	Admiraltejskij	RU	St. Petersburg	59.923	30.300	158
+Andong	adonga	KR	Gyeongsangbuk-do	36.568	128.730	153
+Aḍ-Ḍawāḥy		EG	Port Said	31.244	32.277	149
+Aḍ-Ḍawāḥy	Ad-Davakhij	EG	Port Said	31.244	32.277	149
+As Sālimīyah	Ad Dumna	KW	Hawalli	29.334	48.076	148
+As Sālimīyah	Ad Dumnah	KW	Hawalli	29.334	48.076	148
+Odintsovo	Adzincova	RU	Moscow Oblast	55.670	37.277	137
+Adiwerna		ID	Central Java	-6.938	109.132	134
+Adiwerna	Adiverna	ID	Central Java	-6.938	109.132	134
+Adiwerna	Adiwerno	ID	Central Java	-6.938	109.132	134
+Ajdabiya	Adjadabia	LY	Al Wahat	30.755	20.226	132
+Ajdabiya	Adjdabia	LY	Al Wahat	30.755	20.226	132
+Ajdabiya	Adschdabiya	LY	Al Wahat	30.755	20.226	132
+Ajdabiya	Adzdabija	LY	Al Wahat	30.755	20.226	132
+Ajdabiya	Adzedabija	LY	Al Wahat	30.755	20.226	132
+Ajdabiya	Adzhdabija	LY	Al Wahat	30.755	20.226	132
+Ajdabiya	Adzsdabija	LY	Al Wahat	30.755	20.226	132
+Idlib	adlb	SY	Idlib	35.931	36.634	129
+‘Ajlūn	Adjlun	JO	Ajloun	32.333	35.753	126
+‘Ajlūn	Adzhlun	JO	Ajloun	32.333	35.753	126
+Ajapnyak	Adzhapnjak	AM	Yerevan	40.199	44.471	123
+Ādīgrat		ET	Tigray	14.277	39.462	122
+Ādīgrat	Addi-Grat	ET	Tigray	14.277	39.462	122
+Ajax	Adzhaks	CA	Ontario	43.850	-79.033	120
+Ādilābād		IN	Telangana	19.672	78.536	119
+Ādilābād	adilabadu	IN	Telangana	19.672	78.536	119
+Dakhla	Ad - Dakhla	EH		23.685	-15.958	106
+Pulandian	Adams	CN	Liaoning	39.395	121.967	104
+Kot Addu	Addu	PK	Punjab	30.469	70.967	104
+Ad-Damir		SD	River Nile	17.599	33.972	104
+Ad-Damir	ada-damira	SD	River Nile	17.599	33.972	104
+Ad-Damir	addamiru	SD	River Nile	17.599	33.972	104
+Edéa	adya	CM	Littoral	3.800	10.133	104
+Edison	adyswn  nywjrsy	US	New Jersey	40.519	-74.412	103
+Dar‘ā	Adraa	SY	Daraa	32.619	36.102	98
+Dar‘ā	Adratum	SY	Daraa	32.619	36.102	98
+Dar‘ā	adhriʿat	SY	Daraa	32.619	36.102	98
+Arden-Arcade	aden'akedo	US	California	38.602	-121.379	92
+Edmond	admnd  aklahma	US	Oklahoma	35.653	-97.478	90
+Edmond	admwnd	US	Oklahoma	35.653	-97.478	90
+Ad Douiem		SD	White Nile	14.001	32.312	87
+Ad Douiem	Ad Diwem	SD	White Nile	14.001	32.312	87
+Ad Douiem	Ad Duwaym	SD	White Nile	14.001	32.312	87
+Ad Douiem	Ad Duwem	SD	White Nile	14.001	32.312	87
+Ad Dawādimī		SA	Riyadh Region	24.508	44.392	87
+Ad Dawādimī	Ad Dawadami	SA	Riyadh Region	24.508	44.392	87
+Ad Dawādimī	Ad Duwadami	SA	Riyadh Region	24.508	44.392	87
+Adwa		ET	Tigray	14.163	38.899	86
+Adwa	Adaba	ET	Tigray	14.163	38.899	86
+Adwa	Adoua	ET	Tigray	14.163	38.899	86
+Adwa	Adowa	ET	Tigray	14.163	38.899	86
+Adwa	Adua	ET	Tigray	14.163	38.899	86
+Adwa	Aduwa	ET	Tigray	14.163	38.899	86
+Adwa	Adva	ET	Tigray	14.163	38.899	86
+Adwa	ada'oya	ET	Tigray	14.163	38.899	86
+Adwa	adava	ET	Tigray	14.163	38.899	86
+Edinburg	adynbrg  tgzas	US	Texas	26.302	-98.163	84
+Edinburg	adynbwrgh	US	Texas	26.302	-98.163	84
+Edmonton	admwntwn  lndn	GB	England	51.626	-0.058	82
+Edfu	adfw	EG	Aswan	24.979	32.877	80
+Adzopé		CI	Lagunes District	6.107	-3.862	76
+Adelaide Hills		AU	South Australia	-34.911	138.707	72
+Adler		RU	Krasnodar Krai	43.429	39.924	70
+Adler	Adlerskij rajon	RU	Krasnodar Krai	43.429	39.924	70
+Adler	Adlersky City District	RU	Krasnodar Krai	43.429	39.924	70
+Adler	Adlersky rajon	RU	Krasnodar Krai	43.429	39.924	70
+Ad Dilinjāt		EG	Beheira	30.828	30.536	69
+Adrar		DZ	Adrar	27.874	-0.294	68
+Adrar	Adraras	DZ	Adrar	27.874	-0.294	68
+Adrar	adarara	DZ	Adrar	27.874	-0.294	68
+Adrar	adeulaleu	DZ	Adrar	27.874	-0.294	68
+Adrar	adoraru	DZ	Adrar	27.874	-0.294	68
+Adrar	adrar  aljzayr	DZ	Adrar	27.874	-0.294	68
+Adrar	adrara	DZ	Adrar	27.874	-0.294	68
+Ad Dir‘īyah		SA	Riyadh Region	24.752	46.539	62
+Dilling	Ad Dalanj	SD	Southern Kordofan	12.050	29.650	59
+Odienné	adyan	CI	Denguélé District	9.505	-7.564	55
+Ajaccio	Adiacium	FR	Corsica	41.919	8.738	54
+Az̧ Z̧a‘āyin	Ad Da`ayin	QA	Al Daayen	25.577	51.483	54
+Adilcevaz		TR	Bitlis	38.799	42.732	53
+Adilcevaz	Adeljivaz	TR	Bitlis	38.799	42.732	53
+Adilcevaz	Adildzhevaz	TR	Bitlis	38.799	42.732	53
+Ad Darwa		MA	Casablanca-Settat	33.375	-7.536	52
+Az̧ Z̧ulayl	Ad Dalil	JO	Zarqa	32.121	36.280	51
+Az̧ Z̧ulayl	Ad Dulayl	JO	Zarqa	32.121	36.280	51
+Adenta		GH	Greater Accra	5.714	-0.154	51
+Edina	adyna	US	Minnesota	44.890	-93.350	50
+Adeje		ES	Canary Islands	28.123	-16.726	43
+Ādēt		ET	Amhara	11.267	37.483	43
+Addison		US	Illinois	41.932	-87.989	37
+Adjumani		UG	Northern Region	3.378	31.791	37
+Ādīs Zemen		ET	Amhara	12.117	37.783	36
+Adamantina		BR	São Paulo	-21.685	-51.072	36
+Ad Dilam		SA	Riyadh Region	23.991	47.162	35
+Adrano		IT	Sicily	37.664	14.833	34
+Adelanto		US	California	34.583	-117.409	33
+Adirampattinam		IN	Tamil Nadu	10.341	79.379	31
+Adūr		IN	Kerala	9.156	76.732	30
+Addanki		IN	Andhra Pradesh	15.811	79.973	29
+Adrogué		AR	Buenos Aires	-34.800	-58.384	28
+Adichānallūr		IN	Kerala	8.880	76.716	27
+Ad Dujayl		IQ	Salah ad Din	33.847	44.234	26
+Ad-Dindar		SD	Sennar	13.334	34.093	26
+Adampur		IN	Haryana	29.280	75.468	26
+Adiaké		CI	Comoé District	5.286	-3.304	25
+Adra		ES	Andalusia	36.748	-3.021	24
+Adjarra		BJ	Ouémé	6.534	2.668	24
+Ādanāttutekkumuri Kizhakku		IN	Kerala	9.079	76.514	22
+Adra		IN	West Bengal	23.497	86.684	22
+Ad Dānā		SY	Idlib	36.213	36.770	22
+Adjaouèrè		BJ	Plateau	7.002	2.606	22
+Adré		TD	Ouadaï	13.466	22.199	22
+Adebaye		ET	Tigray	14.202	36.760	22
+Ad Darbāsīyah		SY	Al-Hasakah	37.073	40.652	21
+Adampur		IN	Punjab	31.432	75.715	21
+Ādīs ‘Alem		ET	Oromiya	9.033	38.400	21
+Adrian		US	Michigan	41.898	-84.037	21
+Adlershof		DE	State of Berlin	52.435	13.548	20
+Adh Dhayd		AE	Sharjah	25.288	55.882	20
+Ādīs K’idamē		ET	Amhara	11.083	36.883	20
+Adelaide city centre		AU	South Australia	-34.929	138.603	20
+Adwick le Street		GB	England	53.571	-1.185	19
+Adelfas		ES	Madrid	40.401	-3.671	19
+Adiyanuthu		IN	Tamil Nadu	10.331	77.981	18
+Ad Dasmah		KW	Al Asimah	29.365	48.001	18
+Adriano		IT	Lombardy	45.513	9.249	18
+Ada		US	Oklahoma	34.775	-96.678	17
+Adam		OM	Ad Dakhiliyah	22.379	57.527	17
+Adustina		BR	Bahia	-10.533	-38.100	17
+Adelfia		IT	Apulia	41.003	16.872	17
+Adams Morgan		US	District of Columbia	38.922	-77.042	16
+Addison		US	Texas	32.962	-96.829	16
+Ado-Odo		NG	Ogun State	6.595	2.942	15
+Adliswil		CH	Zurich	47.310	8.525	15
+Adjud		RO	Vrancea	46.099	27.181	15
+Ad Dindar		SD	Sennar	13.200	34.167	15
+Adelphi		US	Maryland	39.003	-76.972	15
+Ad Dawḩah al Jadīdah		QA	Baladiyat ad Dawhah	25.277	51.533	15
+Addlestone		GB	England	51.371	-0.494	15
+Aḑ Ḑāli‘		YE	Aḑ Ḑāli‘	13.696	44.731	15
+Adelaide		ZA	Eastern Cape	-32.707	26.296	15
+Adigaratti		IN	Tamil Nadu	11.334	76.697	14
+Admiralty		SG		1.441	103.801	14
+Adjaméné		CI	Bas-Sassandra District	4.766	-6.843	14
+Adrasmon		TJ	Sughd	40.649	69.985	13
+Adi Keyh		ER	Debub	14.844	39.377	13
+Adria		IT	Veneto	45.054	12.056	13
+Adolfo Ruiz Cortines		MX	Sinaloa	25.704	-108.719	13
+Adolfo Ruíz Cortínes		MX	Sinaloa	25.750	-108.750	13
+Adygeysk		RU	Adygeya Republic	44.885	39.191	12
+Adalaj		IN	Gujarat	23.165	72.581	12
+Ad Duraykīsh		SY	Tartus	34.895	36.143	12
+Adahidoukou		CI	Goh-Djiboua	5.311	-5.225	12
+Aduthurai		IN	Tamil Nadu	11.015	79.481	12
+Ad Dabbah		SD	Northern State	18.050	30.950	12
+Adda-Douéni		KM	Anjouan	-12.293	44.497	11
+Adendorf		DE	Lower Saxony	53.282	10.438	10
+Ad Dawḩah		PS	West Bank	31.699	35.180	10
+Adaikkakuzhi		IN	Tamil Nadu	8.308	77.141	9
+Adolfo López Mateos		MX	Chihuahua	28.467	-107.300	9
+Adéta		TG	Plateaux	7.133	0.733	8
+Adilpur		PK	Sindh	27.937	69.319	8
+Adoru		NG	Kogi State	6.977	7.163	8
+Adamovka		RU	Orenburg Oblast	51.520	59.937	8
+Adlington		GB	England	53.613	-2.607	8
+Adaou		CI	Comoé District	5.428	-3.264	8
+Adâncata		RO	Suceava	47.733	26.300	8
+Addo		ZA	Eastern Cape	-33.548	25.690	7
+Adalar		TR	Istanbul	40.868	29.133	7
+Adbhār		IN	Chhattisgarh	21.953	83.025	7
+Adelsdorf		DE	Bavaria	49.470	10.685	7
+Adyār		IN	Karnataka	12.870	74.923	7
+Ādri		IN	Gujarat	20.966	70.289	7
+Ādaži		LV	Ādaži	57.071	24.337	7
+Adébem		CI	Bas-Sassandra District	5.473	-5.837	7
+Adelebsen		DE	Lower Saxony	51.583	9.755	7
+Adegem		BE	Flanders	51.205	3.495	6
+Adelia María		AR	Cordoba	-33.632	-64.021	6
+Adérbissinat		NE	Agadez	15.627	7.894	6
+Adrianópolis		BR	Paraná	-24.657	-48.991	6
+Adani		NG	Enugu State	6.740	7.011	6
+Adămuş		RO	Mureș County	46.300	24.233	6
+Adamstown		AU	New South Wales	-32.938	151.725	6
+Adikokoi		CI	Comoé District	6.633	-3.712	6
+Ada		US	Ohio	40.770	-83.823	6
+Adorf		DE	Saxony	50.320	12.260	6
+Adātt		IN	Kerala	10.544	76.142	6
+Adligenswil		CH	Lucerne	47.065	8.361	6
+Adolfo López Mateos (El Tamarindo)		MX	Sinaloa	24.896	-107.633	6
+Adelsheim		DE	Baden-Wurttemberg	49.401	9.393	6
+Adro		IT	Lombardy	45.621	9.962	6
+Adams		US	Massachusetts	42.624	-73.118	6
+Adiékro		CI	Lacs District	7.067	-3.693	5
+Addūru		IN	Karnataka	12.920	74.957	5
+Ad Darb		SA	Jazan Region	17.723	42.253	5
+Addington		NZ	Canterbury	-43.550	172.617	5
+Adel		US	Georgia	31.137	-83.424	5
+Adamstown Heights		AU	New South Wales	-32.949	151.710	5
+Adjuntas		PR	Adjuntas	18.163	-66.722	5
+Adh Dhibiyah		SA	Al-Qassim Region	26.027	43.157	5
+Admiralty		HK	Central and Western	22.280	114.163	5
+Adairsville		US	Georgia	34.369	-84.934	5
+Addis		US	Louisiana	30.354	-91.265	5
+Adamov		CZ	South Moravian	49.302	16.653	5
+Adolfo		BR	São Paulo	-21.235	-49.644	4
+Adjudeni		RO	Neamț County	47.014	26.949	4
+Adir		JO	Karak	31.202	35.762	4
+Adamsville		US	Alabama	33.601	-86.956	4
+Adamuz		ES	Andalusia	38.027	-4.522	4
+Adam Sohaba		PK	Punjab	28.364	70.194	4
+Adjouan		CI	Comoé District	5.310	-3.152	4
+Adel		US	Iowa	41.614	-94.017	4
+Adamagui		CI	Bas-Sassandra District	5.858	-6.822	4
+Adil’-Yangiyurt		RU	Dagestan	43.563	46.585	4
+Adamakro		CI	Comoé District	6.301	-3.257	4
+Adlkofen		DE	Bavaria	48.550	12.267	4
+Adela		PH	Mimaropa	12.442	120.973	4
+Adiapoté Té		CI	Abidjan Autonomous District	5.309	-4.176	4
+Adzhamka		UA	Kirovohrad	48.542	32.537	4
+Adaúfe		PT	Braga	41.587	-8.398	4
+Adony		HU	Fejér	47.119	18.865	4
+Addingham		GB	England	53.945	-1.884	4
+Adelaide/Churchill		CA	Saskatchewan	52.100	-106.645	4
+Adaou		CI	Lacs District	6.276	-4.883	4
+Adyge-Khabl		RU	Karachayevo-Cherkesiya Republic	44.334	41.939	4
+Adlaon		PH	Central Visayas	10.300	123.900	4
+Adacao		GU	Mangilao	13.492	144.845	4
+ADK (Complexe		CI	Bas-Sassandra District	6.195	-7.096	4
+Adelboden		CH	Bern	46.491	7.560	4
+Adiapoto-I		CI	Abidjan Autonomous District	5.314	-4.195	4
+Addison		US	Wisconsin	43.423	-88.375	3
+Adunații-Copăceni		RO	Giurgiu County	44.254	26.049	3
+Adtugan		PH	Northern Mindanao	7.812	124.854	3
+Ādh		IN	Uttar Pradesh	28.867	77.792	3
+Adinkerke		BE	Flanders	51.074	2.599	3
+Adâncata		RO	Ialomița County	44.767	26.433	3
+Adjélilié		CI	Goh-Djiboua	6.067	-5.486	3
+Adenau		DE	Rheinland-Pfalz	50.382	6.933	3
+Adiadon		CI	Lagunes District	5.130	-5.177	3
+Adouakouakro		CI	Comoé District	6.606	-4.429	3
+Adács		HU	Heves County	47.692	19.977	3
+Admannshagen-Bargeshagen		DE	Mecklenburg-Vorpommern	54.130	11.999	3
+Adagum		RU	Krasnodar Krai	45.100	37.725	3
+Adderbury		GB	England	52.017	-1.312	3
+Adaromé		CI	Abidjan Autonomous District	5.580	-4.190	3
+Adstock		CA	Quebec	46.050	-71.082	3
+Adityapatna		IN	Karnataka	13.269	76.715	3
+Adegeest		NL	South Holland	52.136	4.452	3
+Addah		CI	Lagunes District	5.175	-4.651	3
+Adlay		PH	Caraga	9.410	125.897	3
+Adliswil / Adliswil (Stadtkern)		CH	Zurich	47.311	8.527	3
+Adelheidsdorf		DE	Lower Saxony	52.564	10.060	2
+Adjamé		CI	Lagunes District	6.275	-3.517	2
+Adomokro		CI	Lagunes District	6.074	-4.387	2
+Adamstown		US	Maryland	39.311	-77.475	2
+Adarmān		IN	Punjab	31.021	75.465	2
+Ádánd		HU	Somogy County	46.859	18.164	2
+Adelândia		BR	Goiás	-16.415	-50.166	2
+Adamclisi		RO	Constanța County	44.083	27.950	2
+Adelsried		DE	Bavaria	48.425	10.718	2
+Adamsville		US	Tennessee	35.236	-88.391	2
+Adunaţi		RO	Prahova	45.133	25.617	2
+Adlwang		AT	Upper Austria	47.992	14.217	2
+Adèndia		CI	Zanzan District	7.760	-3.010	2
+Adams		PH	Ilocos	18.467	120.900	2
+Adakié		CI	Abidjan Autonomous District	5.546	-4.167	2
+Adaou		CI	Yamoussoukro	6.801	-5.049	2
+Adjékonankro		CI	Lagunes District	5.704	-4.868	2
+Adéane		SN	Ziguinchor	12.630	-16.017	2
+Adânca		RO	Dâmbovița County	44.922	25.610	2
+Adamów		PL	Lublin	51.743	22.264	2
+Adiékro		CI	Vallée du Bandama District	7.800	-5.196	2
+Admont		AT	Styria	47.575	14.461	2
+Adelberg		DE	Baden-Wurttemberg	48.762	9.600	2
+Aduard		NL	Groningen	53.257	6.460	2
+Adokoi		CI	Lagunes District	6.010	-3.782	2
+Adohosou		CI	Vallée du Bandama District	8.020	-5.390	2
+‘Adi		IL	Northern District	32.785	35.173	2
+Adams		US	Wisconsin	43.956	-89.818	2
+Ádendro		GR	Central Macedonia	40.671	22.605	2
+Adelmannsfelden		DE	Baden-Wurttemberg	48.955	10.005	2
+Adamstown		US	Pennsylvania	40.241	-76.056	2
+Adams		US	New York	43.809	-76.024	2
+Adolfo Ruíz Cortines		MX	Veracruz	20.596	-97.306	2
+Adde Vishwanathapura		IN	Karnataka	13.206	77.547	2
+Adenbüttel		DE	Lower Saxony	52.380	10.451	2
+Adenbüttel	Adenbuettel	DE	Lower Saxony	52.380	10.451	2
+Adoukro		CI	Zanzan District	7.439	-3.420	2
+Adomkro		CI	Lagunes District	6.049	-4.674	2
+Adi-Yaprikro		CI	Lacs District	7.559	-4.310	2
+Addison		US	New York	42.103	-77.234	2
+Ada		US	Minnesota	47.300	-96.515	2
+Adnet		AT	Salzburg	47.697	13.131	2
+Adnan Menderes		TR	Ağrı	39.631	43.378	2
+Adrara San Martino		IT	Lombardy	45.702	9.949	2
+Adrian		US	Missouri	38.398	-94.352	2
+Adihao		CI	Comoé District	5.286	-3.615	2
+Adams Center		US	New York	43.860	-76.005	2
+Adelshofen		DE	Bavaria	48.183	11.117	2
+Adliswil / Hündli-Zopf		CH	Zurich	47.316	8.519	2
+Adliswil / Hündli-Zopf	Adliswil / Huendli-Zopf	CH	Zurich	47.316	8.519	2
+Adikouassikro		CI	Lagunes District	6.118	-4.775	2
+Adwolf		US	Virginia	36.789	-81.582	2
+Adjudu Vechi		RO	Vrancea	46.135	27.189	2
+Adelzhausen		DE	Bavaria	48.357	11.139	1
+Adliswil / Sood		CH	Zurich	47.319	8.524	1
+Adha Chat		IN	Uttar Pradesh	27.907	80.763	1
+Addi		IN	Punjab	31.237	75.391	1
+Addiebrownhill		GB	Scotland	55.843	-3.617	1
+Adzaneta		ES	Valencia	40.216	-0.170	1
+Adosso		CI	Comoé District	5.355	-3.525	1
+Adolfo Moreno		MX	Veracruz	19.725	-97.238	1
+Adliswil / Oberleimbach		CH	Zurich	47.320	8.515	1
+Adamivka		UA	Dnipropetrovsk	48.324	34.211	1
+Adamowizna		PL	Mazovia	52.076	20.623	1
+Adahama		CI	Comoé District	7.271	-3.543	1
+Advance		US	Missouri	37.105	-89.910	1
+Addison		US	Vermont	44.089	-73.303	1
+Ador		ES	Valencia	38.918	-0.222	1
+Adolfo López Mateos		MX	Chiapas	17.216	-93.479	1
+Adolfo López Mateos		MX	México	19.802	-100.000	1
+Adjoumani-Kouassikro		CI	Comoé District	6.652	-3.329	1
+Adliswil / Sonnenberg		CH	Zurich	47.310	8.521	1
+Adámas		GR	South Aegean	36.725	24.447	1
+Addison		US	Maine	44.618	-67.744	1
+Adonkoua		CI	Abidjan Autonomous District	5.414	-4.210	1
+Adrian		US	Minnesota	43.635	-95.933	1
+Adibrébo		CI	Comoé District	6.513	-4.609	1
+Adamówka		PL	Subcarpathia	50.259	22.696	1
+Adorjan		RS	Vojvodina	46.003	20.040	1
+Adatepe		TR	Samsun	41.179	35.455	1
+Adășeni		RO	Botoșani County	48.069	26.938	1
+Adessé		CI	Lagunes District	5.168	-4.699	1
+Ademuz		ES	Valencia	40.061	-1.287	1
+Advance		US	North Carolina	35.941	-80.409	1
+Adare		IE	Munster	52.562	-8.796	1
+Adliswil / Tal		CH	Zurich	47.311	8.534	1
+Adoumangan		CI	Lagunes District	5.205	-4.389	1
+Adikankourou		CI	Lacs District	7.525	-3.913	1
+Adlington		GB	England	53.320	-2.137	1
+Adzyubzha		GE	Abkhazia	42.841	41.179	1
+Adigeni		GE	Samtskhe-Javakheti	41.676	42.703	1
+Adjuntas del Río		MX	Guanajuato	21.117	-100.868	1
+Adounikro		CI	Comoé District	6.722	-3.564	1
+Adea		RO	Arad County	46.555	21.584	1
+Adenstedt		DE	Lower Saxony	51.999	9.935	1
+Adroukro		CI	Lacs District	7.523	-3.938	1
+Adjuntas del Monte		MX	Guanajuato	21.307	-100.796	1
+Adiaou		CI	Lacs District	7.221	-4.045	1
+Adamaho		CI	Lagunes District	6.034	-4.498	1
+Adlikon		CH	Zurich	47.447	8.466	1
+Adjin		CI	Abidjan Autonomous District	5.396	-3.854	1
+Adelshofen		DE	Bavaria	49.433	10.167	1
+Adliswil / Wacht		CH	Zurich	47.308	8.532	1
+Adayazı		TR	Afyonkarahisar Province	39.062	31.268	1
+Addyston		US	Ohio	39.137	-84.709	1
+Adiokro		CI	Vallée du Bandama District	7.971	-5.421	1
+Adelong		AU	New South Wales	-35.305	148.069	1
+Adolfo Ruiz Cortines		MX	Veracruz	20.222	-97.561	1
+Adangba-Eby		CI	Lagunes District	5.450	-4.591	1
+Adahou		CI	Lacs District	6.813	-4.837	1
+Adamowice		PL	Silesia	50.132	18.333	1
+Adamovec		HR	Zagreb	45.905	16.164	1
+Adolfo López Mateos		MX	Tamaulipas	22.844	-99.193	1
+Adliswil / Wanneten		CH	Zurich	47.304	8.521	1
+Adairville		US	Kentucky	36.668	-86.852	1
+Adamów		PL	Świętokrzyskie	51.019	21.149	1
+Adderet		IL	Jerusalem	31.661	34.996	1
+Adolfo López Mateos (San José de Enmedio)		MX	Veracruz	18.812	-96.792	1
+Adásztevel		HU	Veszprém	47.303	17.541	1
+Adjiéibango		CI	Zanzan District	7.947	-3.171	1
+Adailou		DJ	Tadjourah	11.952	42.905	1
+Adamovské Kochanovce		SK	Trenčín Region	48.853	17.926	1
+Adare		AU	Queensland	-27.513	152.295	1
+Adriers		FR	New Aquitaine	46.257	0.799	1
+Addington		GB	England	51.307	0.374	1
+Adyliget		HU	Pest County	47.545	18.933	1
+Adliswil / Büchel		CH	Zurich	47.300	8.522	1
+Adliswil / Büchel	Adliswil / Buechel	CH	Zurich	47.300	8.522	1
+Adoni		RO	Bihor County	47.432	22.176	1
+Adolfo Ruiz Cortines		MX	Chiapas	14.859	-92.494	1
+Adissan		FR	Occitanie	43.535	3.428	1
+Advocate Harbour		CA	Nova Scotia	45.333	-64.778	1
+Adelino		US	New Mexico	34.716	-106.731	1
+Adair		US	Oklahoma	36.437	-95.271	1
+Adair Village		US	Oregon	44.671	-123.218	1
+Adjiebo		CI	Lacs District	7.304	-4.812	1
+Adrara San Rocco		IT	Lombardy	45.716	9.959	1
+Adam		RO	Galați County	46.029	27.733	1
+Ad Dayrāt		PS	West Bank	31.444	35.164	1
+Adliswil / Buttenau		CH	Zurich	47.300	8.526	1
+Adams		US	Minnesota	43.565	-92.719	1
+Adainville		FR	Île-de-France	48.723	1.653	1
+Adliswil / Lebern		CH	Zurich	47.316	8.534	1
+Addison		US	Alabama	34.202	-87.181	1
+Adikro		CI	Vallée du Bandama District	7.757	-4.852	1
+Adjuassou		CI	Vallée du Bandama District	7.477	-5.100	1
+Adjué		CI	Lagunes District	5.188	-4.548	1
+Adi Koffikro		CI	Lacs District	7.220	-4.635	1
+Adiamara		CI	Zanzan District	7.717	-2.901	1
+Adena		US	Ohio	40.219	-80.873	1
+Adair		US	Iowa	41.501	-94.644	1
+Adé		FR	Occitanie	43.134	-0.028	1
+Adetswil		CH	Zurich	47.340	8.840	1
+Adolfo López Mateos (Aguinaldo)		MX	Durango	24.544	-104.489	1
+Adolfo López Mateos		MX	Chiapas	16.879	-93.713	1
+Adelianós Kámpos		GR	Crete	35.372	24.541	1
+Adsubia		ES	Valencia	38.848	-0.153	1
+Adolfo López Mateos		MX	Tabasco	18.416	-92.953	1
+Adolfo Oribe de Alva		MX	Sonora	30.936	-113.007	1
+Adioumanikro		CI	Lacs District	6.858	-4.663	1
+Adrian		US	Georgia	32.531	-82.589	1
+Adams		US	Tennessee	36.582	-87.066	1
+Adioblessou		CI	Vallée du Bandama District	7.491	-5.342	1
+Adiogouansou		CI	Vallée du Bandama District	7.553	-5.280	1
+Adavere		EE	Jõgevamaa	58.706	25.899	1
+Adalberto Tejeda		MX	Veracruz	17.580	-94.230	1
+Adolfo Ruiz Cortines (La Pastoría)		MX	Veracruz	19.145	-97.000	1
+Advancetown		AU	Queensland	-28.067	153.267	1
+Adolfo López Mateos		MX	Chiapas	16.751	-92.414	1
+Ādampur		BD	Mymensingh Division	24.650	91.136	1
+Adjoumanibango		CI	Zanzan District	7.770	-3.321	1
+Adamivka		UA	Mykolaiv	47.828	30.665	1
+Adams		US	Nebraska	40.459	-96.510	1
+Addison		US	Michigan	41.986	-84.347	1
+Adolfo Ruiz Cortines		MX	Chiapas	17.295	-93.392	1
+Adliswil / Sihlhof		CH	Zurich	47.322	8.522	1
+Ådalsbruk		NO	Innlandet	60.797	11.309	1
+Adolfo Ruiz Cortínes		MX	Chiapas	17.387	-91.983	1
+Adrian		RO	Satu Mare County	47.904	23.127	1
+Adolfo Ruiz Cortines		MX	Tamaulipas	22.615	-98.462	1
+Adršpach		CZ	Hradec Králové Region	50.619	16.109	1
+Adliswil / Sihlau		CH	Zurich	47.303	8.527	1
+Adell		US	Wisconsin	43.619	-87.952	1
+Adolfo López Mateos		MX	Chiapas	15.466	-93.009	1
+Adjacouti		CI	Lagunes District	5.186	-4.562	1
+Adjuntas del Peñasco (El Peñasco)		MX	Zacatecas	22.991	-102.841	1
+Adorp		NL	Groningen	53.275	6.533	1
+‘Adanim		IL	Central District	32.139	34.908	1
+Advance		US	Indiana	39.996	-86.620	1
+Adanekro		CI	Comoé District	7.176	-3.359	1
+Adamov		CZ	South Bohemian Region	49.001	14.540	1
+Adolfo López Mateos		MX	Chiapas	16.608	-92.894	1
+Adolfo Ruiz Cortines (Morelitos)		MX	Tabasco	18.039	-93.173	1
+Adımova		TR	Ağrı	39.636	43.040	1
+Adanero		ES	Castille and León	40.945	-4.606	0
+Adrada de Haza		ES	Castille and León	41.595	-3.823	0
+Aderklaa		AT	Lower Austria	48.283	16.533	0
+Adenbach		DE	Rheinland-Pfalz	49.667	7.650	0
+Adrados		ES	Castille and León	41.368	-4.112	0
+Adahuesca		ES	Aragon	42.146	-0.008	0
+Adiós		ES	Navarre	42.686	-1.735	0
+Adradas		ES	Castille and León	41.351	-2.474	0
+Adobes		ES	Castille-La Mancha	40.676	-1.679	0
+Adalia		ES	Castille and León	41.649	-5.121	0
+Adamstown		PN		-25.066	-130.101	0
+Adrada de Pirón		ES	Castille and León	41.053	-4.051	0
+Ad Dann		YE	Dhamār	14.352	43.853	0
+Ad Dawr		IQ	Salah ad Din	34.456	43.793	0
+Ad Dimnah		YE	Ta‘izz	13.454	44.182	0
+Ad Durayhimī		YE	Al Hudaydah	14.637	43.055	0
+Ad Dālīyah		SY	Latakia	35.236	36.144	0
+Ad Dīmās		SY	Rif-dimashq	33.587	36.093	0
+Ad Dīs ash Sharqīyah		YE	Muhafazat Hadramaout	14.908	49.948	0
+Ad Dīsah		JO	Aqaba	29.653	35.511	0
+Ada		RS	Vojvodina	45.803	20.126	0
+Adado		SO	Galguduud	6.136	46.628	0
+Adaklı		TR	Bingöl	39.226	40.483	0
+Adala		TR	Manisa	38.578	28.268	0
+Adar		MA	Souss-Massa	30.141	-8.372	0
+Adassil		MA	Marrakesh-Safi	31.108	-8.491	0
+Adelschlag		DE	Bavaria	48.840	11.219	0
+Adelsdorf		DE	Bavaria	49.712	10.895	0
+Adhruḩ		JO	Ma’an	30.331	35.597	0
+Adikpo		NG	Benue State	6.890	9.234	0
+Adil Makmur		ID	Aceh	5.198	96.870	0
+Adipala		ID	Central Java	-7.660	109.150	0
+Adirejo		ID	East Java	-8.212	112.639	0
+Adjohon		BJ	Ouémé	6.719	2.478	0
+Adogo		NG	Kogi State	7.510	6.480	0
+Adolfo Gonzáles Chaves		AR	Buenos Aires	-38.032	-60.099	0
+Adraskan		AF	Herat	33.646	62.270	0
+Adun Chulu		CN	Inner Mongolia	48.443	116.184	0
+Aduna		ES	Basque Country	43.204	-2.050	0
+Aduo		CN	Qinghai	32.940	95.049	0
+Aduoen		ID	East Nusa Tenggara	-10.796	122.857	0
+Adīmī		IR	Sistan and Baluchestan	31.111	61.412	0
+Aḑ Ḑaḩī		YE	Al Hudaydah	15.215	43.070	0
+Aḑ Ḑil‘		YE	Raymah	14.672	43.818	0
+Aḑ Ḑumayr		SY	Rif-dimashq	33.644	36.694	0

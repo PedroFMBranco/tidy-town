@@ -1,0 +1,24 @@
+Xuchang	许昌市	CN	Henan	34.032	113.863	1266
+Shekhupura	謝胡布爾	PK	Punjab	31.713	73.986	591
+Nottingham	诺丁汉	GB	England	52.954	-1.150	324
+Noida	诺伊达	IN	Uttar Pradesh	28.580	77.330	294
+Fendou	让胡路	CN	Heilongjiang	46.641	124.863	226
+Fendou	让胡路区	CN	Heilongjiang	46.641	124.863	226
+Novi Sad	诺威萨	RS	Vojvodina	45.252	19.837	215
+Port-Gentil	让蒂尔港	GA	Ogooué-Maritime	-0.719	8.782	164
+Neuss	诺伊斯	DE	North Rhine-Westphalia	51.198	6.685	152
+Zhuji	诸暨	CN	Zhejiang	29.719	120.242	111
+Zhuji	诸暨市	CN	Zhejiang	29.719	120.242	111
+Seversk	謝韋爾斯克	RU	Tomsk Oblast	56.601	84.886	110
+Nehe	讷河	CN	Heilongjiang	48.479	124.870	108
+Norwalk	诺沃克	US	California	33.902	-118.082	107
+Norwalk	诺沃克	US	Connecticut	41.118	-73.408	88
+Siedlce	謝德爾采	PL	Mazovia	52.168	22.290	77
+Shirpur	诗普尔	IN	Maharashtra	21.348	74.880	77
+Sheopur	謝奧布爾	IN	Madhya Pradesh	25.665	76.696	72
+Novi	诺维	US	Michigan	42.481	-83.475	59
+Novato	诺瓦托	US	California	38.107	-122.570	56
+Hürth	许尔特	DE	North Rhine-Westphalia	50.871	6.868	55
+Normal	诺默尔	US	Illinois	40.514	-88.991	54
+Novena	诺维娜	SG		1.317	103.844	53
+Port Shepstone	謝普斯敦港	ZA	KwaZulu-Natal	-30.741	30.455	53

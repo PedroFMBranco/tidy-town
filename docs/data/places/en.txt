@@ -1,0 +1,487 @@
+Ankara	Enguri	TR	Ankara	39.920	32.854	3517
+Ankara	Enkiwriw	TR	Ankara	39.920	32.854	3517
+Ankara	Enqere	TR	Ankara	39.920	32.854	3517
+Omdurman	en tu man	SD	Khartoum	15.645	32.478	1850
+N'Djamena	en jia mei na	TD	N’Djaména	12.107	15.044	1360
+Edmonton	Entmonton	CA	Alberta	53.550	-113.469	1011
+Enugu		NG	Enugu State	6.441	7.499	950
+Enugu	Enuga	NG	Enugu State	6.441	7.499	950
+Enugu	Enugwu	NG	Enugu State	6.441	7.499	950
+Zhaotong	En-an	CN	Yunnan	27.317	103.717	788
+Zhaotong	En-an-hsien	CN	Yunnan	27.317	103.717	788
+Andijon	Əndican	UZ	Andijan Region	40.783	72.351	748
+Ribeirão Preto	Entre Rios	BR	São Paulo	-21.177	-47.810	699
+Ndola	en duo la	ZM	Copperbelt	-12.959	28.637	628
+Ndola	enadola	ZM	Copperbelt	-12.959	28.637	628
+Ensenada		MX	Baja California	31.871	-116.601	444
+Ensenada	en sen na da	MX	Baja California	31.871	-116.601	444
+Xalapa de Enríquez	Enríquez	MX	Veracruz	19.531	-96.916	425
+Antofagasta	entofagasta	CL	Antofagasta	-23.651	-70.398	401
+Anaheim	enaha'ima	US	California	33.835	-117.915	351
+Anchorage	Enkoridz	US	Alaska	61.218	-149.900	290
+Anchorage	enkarej	US	Alaska	61.218	-149.900	290
+Anchorage	enkoreja	US	Alaska	61.218	-149.900	290
+Enshi		CN	Hubei	30.300	109.483	279
+Enshi	En-shih	CN	Hubei	30.300	109.483	279
+Enshi	En-shih-hsien	CN	Hubei	30.300	109.483	279
+Enshi	en shi	CN	Hubei	30.300	109.483	279
+Enshi	en shi shi	CN	Hubei	30.300	109.483	279
+Ngaoundéré	en gang dai lei	CM	Adamaoua	7.328	13.585	238
+Yongkang	Eng-khong-khu	TW	Taiwan	23.024	120.256	234
+Yingtan	Eng-tham-chhi	CN	Jiangxi	28.233	117.000	214
+Engels		RU	Saratov Oblast	51.484	46.105	196
+Engels	Enehl's	RU	Saratov Oblast	51.484	46.105	196
+Engels	Engel's	RU	Saratov Oblast	51.484	46.105	196
+Engels	Engeljs	RU	Saratov Oblast	51.484	46.105	196
+Engels	Engels an der Wolga	RU	Saratov Oblast	51.484	46.105	196
+Malda	English Bazar	IN	West Bengal	25.004	88.146	170
+Envigado		CO	Antioquia	6.176	-75.592	163
+Envigado	Envigadas	CO	Antioquia	6.176	-75.592	163
+Envigado	en wei jia duo	CO	Antioquia	6.176	-75.592	163
+N'dalatando	ena'dalatando	AO	Cuanza Norte	-9.298	14.912	162
+N'dalatando	enadalatando	AO	Cuanza Norte	-9.298	14.912	162
+Enfield Town		GB	England	51.651	-0.085	157
+Sunnyvale	Encinal	US	California	37.369	-122.036	156
+Enschede		NL	Overijssel	52.218	6.896	154
+Enschede	Ensjedee	NL	Overijssel	52.218	6.896	154
+Enschede	Enskede	NL	Overijssel	52.218	6.896	154
+Enschede	Enskhede	NL	Overijssel	52.218	6.896	154
+Enschede	Ensxeyde	NL	Overijssel	52.218	6.896	154
+Enschede	en si he de	NL	Overijssel	52.218	6.896	154
+Enschede	enseuhedeo	NL	Overijssel	52.218	6.896	154
+Enschede	ensuhede	NL	Overijssel	52.218	6.896	154
+Surprise	Ennis	US	Arizona	33.631	-112.333	143
+Gràcia	en dian qu	ES	Catalonia	41.402	2.156	122
+Ekibastuz	Energograd	KZ	Pavlodar Region	51.724	75.323	121
+Bandar-e Anzalī	Enceli	IR	Gilan Province	37.473	49.458	119
+Bandar-e Anzalī	Enzeli	IR	Gilan Province	37.473	49.458	119
+Ann Arbor	En Arbor	US	Michigan	42.278	-83.741	117
+Ann Arbor	Enarbora	US	Michigan	42.278	-83.741	117
+Ann Arbor	Enn Arbor	US	Michigan	42.278	-83.741	117
+Ann Arbor	en arpar	US	Michigan	42.278	-83.741	117
+Ann Arbor	ena arbar	US	Michigan	42.278	-83.741	117
+Jönköping	Encheping	SE	Jönköping	57.781	14.156	113
+Petržalka	Engerau	SK	Bratislava Region	48.123	17.129	112
+Encheng		CN	Guangdong	22.187	112.304	111
+Encheng	En-p'ing-chen	CN	Guangdong	22.187	112.304	111
+Encheng	En-p'ing-hsien	CN	Guangdong	22.187	112.304	111
+Encheng	Encheng Jiedao	CN	Guangdong	22.187	112.304	111
+Encheng	Enping	CN	Guangdong	22.187	112.304	111
+Encheng	en cheng jie dao	CN	Guangdong	22.187	112.304	111
+Encheng	en ping	CN	Guangdong	22.187	112.304	111
+Yenangyaung	Enandzhaun	MM	Magway	20.465	94.871	111
+Antioch	enti'oka	US	California	38.005	-121.806	111
+Antioch	entiyaka	US	California	38.005	-121.806	111
+Enterprise		US	Nevada	36.025	-115.242	108
+Enterprise	Enterprajz	US	Nevada	36.025	-115.242	108
+Enterprise	entapuraizu	US	Nevada	36.025	-115.242	108
+An Nuhūd	En Nachount	SD	West Kordofan	12.700	28.433	108
+An Nuhūd	En Nahud	SD	West Kordofan	12.700	28.433	108
+An Nuhūd	En Nahudas	SD	West Kordofan	12.700	28.433	108
+An Nuhūd	En-Nakhud	SD	West Kordofan	12.700	28.433	108
+An Nuhūd	Ennahuda	SD	West Kordofan	12.700	28.433	108
+An Nuhūd	en na hu de	SD	West Kordofan	12.700	28.433	108
+An Nuhūd	en nahudeu	SD	West Kordofan	12.700	28.433	108
+An Nuhūd	en nahut	SD	West Kordofan	12.700	28.433	108
+An Nuhūd	ena na'uda	SD	West Kordofan	12.700	28.433	108
+An Nuhūd	ena nahuda	SD	West Kordofan	12.700	28.433	108
+Yên Vinh	En Vinkh	VN	Nghệ An Province	18.667	105.667	107
+Jena	Ena	DE	Thuringia	50.929	11.590	105
+Entebbe		UG	Central Region	0.056	32.479	103
+Entebbe	Entebe	UG	Central Region	0.056	32.479	103
+Entebbe	en de pei	UG	Central Region	0.056	32.479	103
+Inda Silasē	Enda Salassie	ET	Tigray	14.103	38.283	100
+Inda Silasē	Enda Selase	ET	Tigray	14.103	38.283	100
+Inda Silasē	Enda Selassie	ET	Tigray	14.103	38.283	100
+Inda Silasē	Enda Selassye	ET	Tigray	14.103	38.283	100
+Inda Silasē	Enda Sellassie	ET	Tigray	14.103	38.283	100
+Njombe	enajombe	TZ	Njombe	-9.349	34.772	93
+Yingge	Eng-ko-khu	TW	Taipei	24.956	121.351	88
+Enchanted Hills		US	New Mexico	35.337	-106.593	88
+Enchanted Hills	Enchanted Khills	US	New Mexico	35.337	-106.593	88
+Ende		ID	East Nusa Tenggara	-8.843	121.662	87
+Ende	Endeh	ID	East Nusa Tenggara	-8.843	121.662	87
+Paris 10 Entrepôt	Enclos-Saint-Laurent	FR	Île-de-France	48.871	2.356	84
+Três Rios	Entre-Rios	BR	Rio de Janeiro	-22.117	-43.209	82
+Edfu	Entfou	EG	Aswan	24.979	32.877	80
+Nchelenge	en qie lun ge	ZM	Luapula Province	-9.345	28.734	78
+Nazareth	En Nasira	IL	Northern District	32.701	35.297	77
+Yenakiyeve	Enakieve	UA	Donetsk	48.239	38.204	77
+Yenakiyeve	Enakievo	UA	Donetsk	48.239	38.204	77
+Yenakiyeve	enakievue	UA	Donetsk	48.239	38.204	77
+Yenakiyeve	enakʼieve	UA	Donetsk	48.239	38.204	77
+Encarnación		PY	Itapúa	-27.332	-55.867	75
+Encarnación	Encarnacao	PY	Itapúa	-27.332	-55.867	75
+Encarnación	Enkarnas'jon	PY	Itapúa	-27.332	-55.867	75
+Encarnación	Enkarnasi	PY	Itapúa	-27.332	-55.867	75
+Encarnación	Enkarnasion	PY	Itapúa	-27.332	-55.867	75
+Encarnación	Enkarnasiyon	PY	Itapúa	-27.332	-55.867	75
+Encarnación	Enkarnasjonas	PY	Itapúa	-27.332	-55.867	75
+Encarnación	en ka na xi weng	PY	Itapúa	-27.332	-55.867	75
+Encarnación	enakaranesana	PY	Itapúa	-27.332	-55.867	75
+Encarnación	enakarnesana	PY	Itapúa	-27.332	-55.867	75
+Encarnación	engkaleunasion	PY	Itapúa	-27.332	-55.867	75
+Encarnación	enkarunashion	PY	Itapúa	-27.332	-55.867	75
+Eniwa		JP	Hokkaido	42.894	141.576	70
+Enugu-Ukwu		NG	Anambra	6.171	7.005	69
+Enugu-Ukwu	Enugwu-Ukwu	NG	Anambra	6.171	7.005	69
+Embu	en bu	KE	Embu County	-0.540	37.457	65
+Enrique B. Magalona		PH	Western Visayas	10.879	122.977	64
+Ensenada		AR	Buenos Aires	-34.861	-57.912	64
+Ensenada	enasenada	AR	Buenos Aires	-34.861	-57.912	64
+Encinitas		US	California	33.037	-117.292	63
+Encinitas	Encenitos	US	California	33.037	-117.292	63
+Encinitas	Encinitos	US	California	33.037	-117.292	63
+Encinitas	Ensinitas	US	California	33.037	-117.292	63
+Encinitas	en xi ni ta si	US	California	33.037	-117.292	63
+Encinitas	ensinitasa	US	California	33.037	-117.292	63
+Encinitas	ensiniteoseu	US	California	33.037	-117.292	63
+Angyalföld	Engelsfeld	HU	Budapest	47.548	19.080	62
+Ngozi	en ge qi	BI	Ngozi	-2.908	29.831	62
+Ngozi	enagoji	BI	Ngozi	-2.908	29.831	62
+Néma	En Na`ma	MR	Hodh Ech Chargi	16.617	-7.256	60
+Ngã Năm	enaga nama	VN	Can Tho City	9.565	105.599	59
+Encanto		US	Arizona	33.479	-112.078	55
+Encanto	Encanto Village	US	Arizona	33.479	-112.078	55
+Encanto	Enkanto	US	Arizona	33.479	-112.078	55
+Enerhodar		UA	Zaporizhzhia	47.490	34.662	53
+Enerhodar	Enerchontar	UA	Zaporizhzhia	47.490	34.662	53
+Enerhodar	Energodar	UA	Zaporizhzhia	47.490	34.662	53
+Enerhodar	Enerjodar	UA	Zaporizhzhia	47.490	34.662	53
+Enerhodar	eneruhodaru	UA	Zaporizhzhia	47.490	34.662	53
+Enid		US	Oklahoma	36.396	-97.878	52
+En Nedjma		DZ	Oran	35.648	-0.570	52
+Ena		JP	Gifu	35.447	137.383	49
+Enfield		US	Connecticut	41.976	-72.592	45
+Encino		US	California	34.159	-118.501	45
+Entre Rios		BR	Bahia	-11.942	-38.084	38
+Entrevías		ES	Madrid	40.378	-3.674	35
+Englewood		US	Colorado	39.648	-104.988	33
+Ennepetal		DE	North Rhine-Westphalia	51.298	7.363	33
+Englewood		US	New Jersey	40.893	-73.973	29
+Enterprise		US	Alabama	31.315	-85.855	28
+Ennis		IE	Munster	52.844	-8.986	28
+Encrucijada		CU	Villa Clara Province	22.618	-79.865	26
+Encontrados		VE	Zulia	9.060	-72.235	26
+Englewood		US	Illinois	41.780	-87.646	26
+Encruzilhada do Sul		BR	Rio Grande do Sul	-30.544	-52.522	26
+Enzan		JP	Yamanashi	35.700	138.733	25
+Encarnación de Díaz		MX	Jalisco	21.526	-102.240	25
+En Nâqoûra		LB	South Governorate	33.118	35.140	25
+Endeavour Hills		AU	Victoria	-37.977	145.259	24
+Enna		IT	Sicily	37.566	14.274	23
+Encantado		BR	Rio Grande do Sul	-29.236	-51.870	23
+Enköping		SE	Uppsala	59.636	17.078	23
+Enköping	Enkoeping	SE	Uppsala	59.636	17.078	23
+Englemount-Lawrence		CA	Ontario	43.720	-79.437	22
+Engelskirchen		DE	North Rhine-Westphalia	50.989	7.414	21
+Ennigerloh		DE	North Rhine-Westphalia	51.838	8.031	21
+Ensley		US	Florida	30.519	-87.273	21
+Entroncamento		PT	Santarém	39.467	-8.467	20
+Enger		DE	North Rhine-Westphalia	52.141	8.558	20
+Engenheiro Coelho		BR	São Paulo	-22.491	-47.212	20
+Engaru		JP	Hokkaido	44.048	143.545	19
+Encruzilhada		BR	Bahia	-15.531	-40.909	19
+Ennis		US	Texas	32.329	-96.625	19
+Enugu-Ezike		NG	Enugu State	6.983	7.455	19
+Enkhuizen		NL	North Holland	52.703	5.292	19
+Enem		RU	Adygeya Republic	44.926	38.906	18
+Engadine		AU	New South Wales	-34.066	151.013	17
+Enfield Lock		GB	England	51.671	-0.027	16
+Engkilili		MY	Sarawak	1.139	111.667	15
+Englewood		US	Florida	26.962	-82.353	15
+Entre Rios de Minas		BR	Minas Gerais	-20.671	-44.066	15
+Endasak		TZ	Manyara	-4.417	35.517	15
+Enniskillen		GB	Northern Ireland	54.346	-7.641	14
+English Bay		CA	British Columbia	49.285	-123.143	14
+Engenheiro Beltrão		BR	Paraná	-23.797	-52.269	14
+Engenheiro Caldas		BR	Minas Gerais	-19.200	-42.047	14
+Englewood		US	Ohio	39.878	-84.302	13
+Endicott		US	New York	42.098	-76.049	13
+Endenich		DE	North Rhine-Westphalia	50.724	7.073	13
+Engenheiro Paulo de Frontin		BR	Rio de Janeiro	-22.550	-43.678	13
+Enumclaw		US	Washington	47.204	-121.992	12
+Endwell		US	New York	42.113	-76.021	11
+Enghien		BE	Wallonia	50.694	4.038	11
+Encamp		AD	Encamp	42.535	1.580	11
+eNduli		ZA	Western Cape	-33.356	19.341	11
+Enfidha		TN	Sousse Governorate	36.135	10.381	11
+Enghien-les-Bains		FR	Île-de-France	48.967	2.317	11
+Eningen unter Achalm		DE	Baden-Wurttemberg	48.487	9.259	11
+Ensjø		NO	Oslo	59.914	10.787	10
+Envira		BR	Amazonas	-7.437	-70.023	10
+Enniscorthy		IE	Leinster	52.501	-6.558	10
+Enrile		PH	Cagayan Valley	17.560	121.697	10
+Enns		AT	Upper Austria	48.213	14.476	10
+Enkakād		IN	Kerala	10.658	76.256	10
+Entre-Ijuís		BR	Rio Grande do Sul	-28.359	-54.268	9
+Energetik		RU	Orenburg Oblast	51.745	58.793	9
+Endingen		DE	Baden-Wurttemberg	48.142	7.700	9
+Entrerríos		CO	Antioquia	6.565	-75.517	9
+Enyellé		CG	Likouala	2.808	18.012	9
+Ensanche Luperón		DO	Nacional	18.500	-69.900	9
+Enderby		GB	England	52.588	-1.206	8
+Enter		NL	Overijssel	52.294	6.578	8
+Entraigues-sur-la-Sorgue		FR	Provence-Alpes-Côte d'Azur	44.003	4.927	7
+Enkenbach-Alsenborn		DE	Rheinland-Pfalz	49.483	7.900	7
+Enying		HU	Fejér	46.930	18.242	7
+Entre-Deux		RE	Reunion	-21.233	55.467	7
+Ensisheim		FR	Grand Est	47.866	7.351	7
+Endirey		RU	Dagestan	43.163	46.654	7
+Eno		FI	North Karelia	62.805	30.154	7
+Encs		HU	Borsod-Abaúj-Zemplén	48.331	21.112	7
+Engen		DE	Baden-Wurttemberg	47.855	8.773	7
+Ensdorf		DE	Saarland	49.300	6.783	7
+Enfield		CA	Nova Scotia	44.943	-63.536	7
+Engenheiro Navarro		BR	Minas Gerais	-17.280	-43.950	6
+Enoch		US	Utah	37.773	-113.024	6
+Enola		US	Pennsylvania	40.290	-76.934	6
+Enrique Villanueva		PH	Central Visayas	9.276	123.647	6
+Encanto		BR	Rio Grande do Norte	-6.111	-38.305	6
+Enéas Marques		BR	Paraná	-25.942	-53.164	6
+Engis		BE	Wallonia	50.582	5.399	6
+Engel’-Yurt		RU	Chechnya	43.326	46.360	6
+Enguera		ES	Valencia	38.980	-0.687	5
+Enriquillo		DO	Barahona Province	17.900	-71.233	5
+Englewood Cliffs		US	New Jersey	40.885	-73.952	5
+Engineer		KE	Nyandarua County	-0.605	36.576	5
+Enfield		AU	South Australia	-34.853	138.603	5
+Entablado		PH	Central Luzon	15.287	120.863	5
+Entre Folhas		BR	Minas Gerais	-19.625	-42.231	5
+Enoggera		AU	Queensland	-27.428	152.975	5
+Enchanted Lake		US	Hawaii	21.381	-157.736	5
+Enebyberg		SE	Stockholm	59.433	18.050	5
+Ensuès-la-Redonne		FR	Provence-Alpes-Côte d'Azur	43.355	5.204	5
+Enthavi		MX	México	19.505	-99.574	5
+Ensival		BE	Wallonia	50.581	5.849	5
+Encounter Bay		AU	South Australia	-35.574	138.601	5
+Entre Rios do Oeste		BR	Paraná	-24.706	-54.245	5
+Engelsbrand		DE	Baden-Wurttemberg	48.833	8.650	4
+English River		SC	La Rivière Anglaise	-4.614	55.455	4
+Ennetbürgen		CH	Nidwalden	46.984	8.410	4
+Engelberg		CH	Obwalden	46.821	8.401	4
+Enez		TR	Edirne	40.725	26.082	4
+Enmore		AU	New South Wales	-33.901	151.173	4
+Enschot		NL	North Brabant	51.578	5.139	4
+Enon		US	Virginia	37.331	-77.323	3
+Entre Rios		BR	Santa Catarina	-26.724	-52.561	3
+Ennsdorf		AT	Lower Austria	48.212	14.503	3
+Entabladero		MX	Veracruz	20.276	-97.549	3
+Entlebuch		CH	Lucerne	46.996	8.064	3
+Enayetnagar		BD	Dhaka Division	23.621	90.479	3
+Enfield		IE	Leinster	53.414	-6.832	3
+Endon		GB	England	53.077	-2.113	3
+Ens		NL	Flevoland	52.637	5.828	3
+Enner Glynn		NZ	Nelson Region	-41.305	173.254	3
+Enginalan		TR	Iğdır	39.961	44.031	3
+Enderby		CA	British Columbia	50.550	-119.152	3
+Enochville		US	North Carolina	35.530	-80.668	3
+Enfield		AU	New South Wales	-33.891	151.093	3
+Engelsberg		DE	Bavaria	48.116	12.543	3
+England		US	Arkansas	34.544	-91.969	3
+Entronque Laredo-Salinas Victoria		MX	Nuevo León	25.855	-100.247	3
+Endarasha		KE	Nyeri County	-0.305	36.796	3
+Ennenda		CH	Glarus	47.034	9.079	3
+Entre Rios do Sul		BR	Rio Grande do Sul	-27.528	-52.733	3
+Entre Ríos		BO	Tarija Department	-21.527	-64.173	3
+Enon		ZA	Eastern Cape	-33.396	25.547	3
+Enyerhyetykaw		BY	Minsk	53.587	27.053	2
+Encinas Reales		ES	Andalusia	37.274	-4.488	2
+Enfield		US	North Carolina	36.181	-77.667	2
+Endach		AT	Tyrol	47.568	12.156	2
+Enon		US	Ohio	39.878	-83.937	2
+Enetai		US	Washington	47.585	-122.599	2
+Enina		BG	Stara Zagora	42.667	25.400	2
+Ensdorf		DE	Bavaria	49.341	11.936	2
+Enerhetykiv		UA	Luhansk	48.743	39.228	2
+Encantada-Ranchito-El Calaboz		US	Texas	26.033	-97.633	2
+Envermeu		FR	Normandy	49.896	1.265	2
+Ennezat		FR	Auvergne-Rhône-Alpes	45.898	3.223	2
+Enzersdorf an der Fischa		AT	Lower Austria	48.085	16.608	2
+Ennery		FR	Île-de-France	49.075	2.106	2
+Encsencs		HU	Szabolcs-Szatmár-Bereg	47.733	22.117	2
+Enrique Estrada		MX	San Luis Potosí	22.240	-100.889	2
+Ennevelin		FR	Hauts-de-France	50.541	3.130	2
+Entzheim		FR	Grand Est	48.534	7.638	2
+Englishtown		US	New Jersey	40.297	-74.358	2
+Entrammes		FR	Pays de la Loire	47.999	-0.715	2
+Endingen		CH	Aargau	47.537	8.290	2
+Enbacka		SE	Dalarna	60.410	15.596	2
+Enterprise		US	Oregon	45.426	-117.279	2
+Enniskerry		IE	Leinster	53.193	-6.169	2
+Ennery		FR	Grand Est	49.226	6.218	2
+Enterprise		US	Utah	37.574	-113.719	2
+Enontekiö		FI	Lapland	68.386	23.632	2
+Enontekiö	Enontekioe	FI	Lapland	68.386	23.632	2
+Entratico		IT	Lombardy	45.708	9.873	2
+Enfield		US	Maine	45.249	-68.568	2
+Enkirch		DE	Rheinland-Pfalz	49.984	7.130	2
+Entre-Deux-Guiers		FR	Auvergne-Rhône-Alpes	45.431	5.752	2
+Englewood		US	Tennessee	36.367	-89.155	2
+Engure		LV	Tukums Municipality	57.161	23.225	2
+Ennetach		DE	Baden-Wurttemberg	48.052	9.320	2
+Enokichō		JP	Kanagawa	35.430	139.614	2
+Enfield		US	New Hampshire	43.641	-72.144	2
+Englewood		US	Tennessee	35.425	-84.487	2
+Entrena		ES	La Rioja	42.388	-2.531	2
+Ennery		HT	Artibonite	19.483	-72.485	2
+Encrucijada 3ra. Sección (Las Calzadas)		MX	Tabasco	18.255	-93.556	2
+Englehart		CA	Ontario	47.824	-79.874	1
+Entronque de Matehuala (El Huizache)		MX	San Luis Potosí	22.925	-100.459	1
+Enval		FR	Auvergne-Rhône-Alpes	45.899	3.050	1
+Entraygues-sur-Truyère		FR	Occitanie	44.646	2.567	1
+‘En Boqeq		IL	Southern District	31.199	35.363	1
+Endine		IT	Lombardy	45.790	9.976	1
+Englefontaine		FR	Hauts-de-France	50.191	3.644	1
+Enramadas		MX	San Luis Potosí	21.883	-100.782	1
+Entrimo		ES	Galicia	41.933	-8.117	1
+Enosburg Falls		US	Vermont	44.907	-72.807	1
+Engenho Velho		BR	Rio Grande do Sul	-27.708	-52.913	1
+Enigma		US	Georgia	31.413	-83.329	1
+Enzklösterle		DE	Baden-Wurttemberg	48.666	8.471	1
+Enzklösterle	Enzkloesterle	DE	Baden-Wurttemberg	48.666	8.471	1
+Enonkoski		FI	South Savo	62.083	28.933	1
+Entrange		FR	Grand Est	49.413	6.105	1
+‘En Ayyala		IL	Haifa	32.629	34.945	1
+Enisala		RO	Tulcea County	44.880	28.819	1
+Enchenberg		FR	Grand Est	49.014	7.339	1
+Enego		IT	Veneto	45.942	11.706	1
+Entiat		US	Washington	47.676	-120.208	1
+Engeln		DE	Lower Saxony	52.794	8.918	1
+‘En Dor		IL	Northern District	32.657	35.416	1
+Ennetières-en-Weppes		FR	Hauts-de-France	50.635	2.940	1
+Energy		US	Illinois	37.774	-89.026	1
+‘En Ya‘aqov		IL	Northern District	33.010	35.231	1
+Endrefalva		HU	Nógrád	48.127	19.577	1
+Encinal Colorado		MX	Oaxaca	17.010	-95.107	1
+Engelthal		DE	Bavaria	49.472	11.399	1
+Enhagen-Ekbacken		SE	Västmanland	59.565	16.530	1
+Enzersfeld		AT	Lower Austria	48.363	16.424	1
+English Corner		CA	Nova Scotia	44.733	-63.782	1
+Entradero		PA	Coclé	8.567	-80.213	1
+Entrepôt		LC	Castries	14.003	-60.976	1
+Ennistimon		IE	Munster	52.945	-9.292	1
+Enlow		US	Pennsylvania	40.454	-80.233	1
+Enhaut		US	Pennsylvania	40.232	-76.827	1
+Enemonzo-Quinis		IT	Friuli Venezia Giulia	46.408	12.879	1
+Endeje		MX	México	19.961	-99.837	1
+Entrains-sur-Nohain		FR	Bourgogne-Franche-Comté	47.464	3.257	1
+Engelhartstetten		AT	Lower Austria	48.182	16.884	1
+Enterprise		US	West Virginia	39.421	-80.278	1
+Enrique Rodríguez Cano (Zapotalillo)		MX	Veracruz	20.660	-97.549	1
+Encinedo		ES	Castille and León	42.270	-6.594	1
+Enquin-les-Mines		FR	Hauts-de-France	50.587	2.283	1
+Entrecasteaux		FR	Provence-Alpes-Côte d'Azur	43.516	6.242	1
+Entrechaux		FR	Provence-Alpes-Côte d'Azur	44.218	5.138	1
+‘En Karmel		IL	Haifa	32.677	34.953	1
+Entrevaux		FR	Provence-Alpes-Côte d'Azur	43.950	6.810	1
+Engelbert		NL	Groningen	53.208	6.647	1
+Ennis		US	Montana	45.349	-111.730	1
+‘En HaMifrats		IL	Northern District	32.903	35.096	1
+Enderlin		US	North Dakota	46.623	-97.601	1
+‘En Ẕurim		IL	Southern District	31.695	34.719	1
+‘En HaShofet		IL	Northern District	32.595	35.100	1
+Enstone		GB	England	51.915	-1.454	1
+Enviken		SE	Dalarna	60.800	15.783	1
+‘En HaH̱oresh		IL	Central District	32.386	34.940	1
+‘Enat		IL	Central District	32.083	34.938	1
+Enterprise		US	Kansas	38.903	-97.117	1
+Enăchești		RO	Bacău County	46.489	26.706	1
+‘En Ha‘Emeq		IL	Northern District	32.630	35.084	1
+Encinillos		MX	Hidalgo	20.198	-98.433	1
+Engelbrechtsche Wildnis		DE	Schleswig-Holstein	53.782	9.462	1
+Envie		IT	Piedmont	44.682	7.372	1
+English Harbour Town		AG	Saint Paul Parish	17.016	-61.767	1
+Enríquez		MX	Veracruz	19.679	-96.744	1
+‘En HaNetsiv		IL	Northern District	32.471	35.500	1
+Englishman River South		CA	British Columbia	49.282	-124.282	1
+Enzenreith		AT	Lower Austria	47.668	15.952	1
+Entronque (Ley Seis de Enero)		MX	Chihuahua	31.468	-107.609	1
+‘En Yahav		IL	Southern District	30.658	35.237	1
+Engelstadt		DE	Rheinland-Pfalz	49.904	8.065	1
+Entracque		IT	Piedmont	44.240	7.398	1
+Enzersberg		AT	Salzburg	47.850	13.200	1
+‘En Gedi		IL	Southern District	31.452	35.384	1
+Engelschoff		DE	Lower Saxony	53.663	9.327	1
+Engerwitzdorf		AT	Upper Austria	48.345	14.442	1
+Enniskeane		IE	Munster	51.738	-8.932	1
+Enciso		CO	Santander Department	6.668	-72.700	1
+Enzenkirchen		AT	Upper Austria	48.388	13.648	1
+Enveig		FR	Occitanie	42.461	1.913	1
+Enokichō		JP	Tokyo	35.705	139.729	1
+‘En Gev		IL	Northern District	32.783	35.639	1
+Enoree		US	South Carolina	34.657	-81.965	1
+Engozero		RU	Karelia	65.788	33.937	1
+Engi		CH	Glarus	46.982	9.153	1
+Énines		BE	Wallonia	50.694	4.927	1
+Encinas de Abajo		ES	Castille and León	40.935	-5.470	1
+Enandio		MX	Michoacán	19.333	-100.430	1
+Enånger		SE	Gävleborg	61.546	17.011	1
+English		US	Indiana	38.334	-86.464	1
+Enramaditas		MX	San Luis Potosí	21.202	-98.807	1
+Ename		BE	Flanders	50.858	3.637	1
+Enterprise		US	Utah	41.100	-111.736	1
+‘En Hod		IL	Haifa	32.700	34.983	1
+Engabrunn		AT	Lower Austria	48.450	15.763	1
+Entraigues		FR	Auvergne-Rhône-Alpes	45.890	3.261	1
+Encinal		US	Texas	28.041	-99.354	1
+Entrín Bajo		ES	Extremadura	38.719	-6.713	1
+Enfield		US	Illinois	38.099	-88.338	1
+Encino Amarillo		MX	Veracruz	18.289	-94.793	1
+Ensenada (Chalco)		MX	San Luis Potosí	21.389	-98.801	1
+Ensenada		MX	Tamaulipas	25.870	-97.868	1
+Entremont-le-Vieux		FR	Auvergne-Rhône-Alpes	45.433	5.883	1
+Endotejiare		MX	México	19.785	-100.031	1
+Entremont		FR	Auvergne-Rhône-Alpes	45.956	6.389	1
+Enculești		RO	Arges	44.905	24.948	1
+Engersen		DE	Saxony-Anhalt	52.620	11.341	1
+‘En ‘Iron		IL	Haifa	32.484	35.009	1
+Encrucijada 4ta. Sección B (La Lucha)		MX	Tabasco	18.211	-93.543	1
+Enney		CH	Fribourg	46.567	7.084	1
+Entschendorf bei Gleisdorf		AT	Styria	47.050	15.700	1
+Enchastrayes		FR	Provence-Alpes-Côte d'Azur	44.367	6.695	1
+Encino Solo		MX	Querétaro	21.254	-99.266	1
+Englewood		US	Pennsylvania	40.784	-76.242	1
+Engwierum		NL	Friesland	53.321	6.136	1
+Endoufielle		FR	Occitanie	43.551	1.023	1
+Enfield		AU	Victoria	-37.728	143.794	1
+Encarnación		MX	San Luis Potosí	22.395	-101.314	1
+Englos		FR	Hauts-de-France	50.627	2.957	1
+Enterprise		US	Mississippi	32.174	-88.831	1
+Ensch		DE	Rheinland-Pfalz	49.827	6.833	0
+Engden		DE	Lower Saxony	52.392	7.179	0
+Enguídanos		ES	Castille-La Mancha	39.667	-1.600	0
+Ensheim		DE	Rheinland-Pfalz	49.806	8.116	0
+Encino		CO	Santander Department	6.137	-73.098	0
+Endschütz		DE	Thuringia	50.787	12.136	0
+Encinas de Esgueva		ES	Castille and León	41.757	-4.104	0
+Enix		ES	Andalusia	36.877	-2.602	0
+Endrinal		ES	Castille and León	40.591	-5.804	0
+Encinacorba		ES	Aragon	41.285	-1.275	0
+Enspel		DE	Rheinland-Pfalz	50.617	7.883	0
+Encinas de Arriba		ES	Castille and León	40.771	-5.557	0
+Encinasola de los Comendadores		ES	Castille and León	41.031	-6.533	0
+Enériz		ES	Navarre	42.671	-1.728	0
+Entrala		ES	Castille and León	41.430	-5.756	0
+Enciso		ES	La Rioja	42.149	-2.270	0
+Endlichhofen		DE	Rheinland-Pfalz	50.202	7.818	0
+Encina de San Silvestre		ES	Castille and León	41.014	-6.093	0
+Encinillas		ES	Castille and León	41.018	-4.158	0
+Encinas		ES	Castille and León	41.375	-3.668	0
+Enzen		DE	Rheinland-Pfalz	49.917	6.367	0
+Encío		ES	Castille and León	42.671	-3.087	0
+Enagi		NG	Niger State	9.127	5.544	0
+Enarotali		ID	Central Papua	-3.930	136.377	0
+Encañada		PE	Cajamarca Department	-7.085	-78.343	0
+Encinasola		ES	Andalusia	38.134	-6.867	0
+Enemawira		ID	North Sulawesi	3.656	125.561	0
+Enewetak		MH	Enewetak Atoll	11.347	162.337	0
+Engerdal		NO	Innlandet	61.759	11.959	0
+Enhe Hada		CN	Inner Mongolia	53.319	121.434	0
+Enhtal		MN	Selenge Province	49.248	105.374	0
+Enjiang		CN	Jiangxi	27.322	115.429	0
+Enle		CN	Yunnan	23.960	101.083	0
+Enok		ID	Riau	-0.515	103.198	0
+Enrekang		ID	South Sulawesi	-3.565	119.770	0
+Entrambasaguas		ES	Cantabria	43.378	-3.681	0
+Enwang		NG	Akwa Ibom State	4.656	8.252	0

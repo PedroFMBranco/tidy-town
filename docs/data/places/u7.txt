@@ -1,0 +1,104 @@
+Beijing	ބީޖިންގ	CN	Beijing	39.907	116.397	18961
+Wuhan	ܘܘܗܐܢ	CN	Hubei	30.583	114.267	13739
+Mumbai	މުންބާއީ	IN	Maharashtra	19.073	72.883	12692
+São Paulo	ܣܐܘ ܦܐܘܠܘ	BR	São Paulo	-23.547	-46.636	12400
+São Paulo	ސައޮ ޕައުލޯ	BR	São Paulo	-23.547	-46.636	12400
+Karachi	ކަރާޗީ	PK	Sindh	24.861	67.010	11624
+Delhi	ދިއްލީ	IN	Delhi	28.652	77.231	11035
+Moscow	ܡܘܣܩܒܐ	RU	Moscow	55.752	37.618	10381
+Dhaka	ޑާކާ	BD	Dhaka Division	23.710	90.407	10356
+Tokyo	ܛܘܟܝܘ	JP	Tokyo	35.690	139.692	9733
+Tokyo	ܜܘܟܝܘ	JP	Tokyo	35.690	139.692	9733
+London	ܠܘܢܕܘܢ	GB	England	51.509	-0.126	8962
+Hong Kong	ހޮންކޮންގު	HK		22.278	114.175	7396
+Baghdad	ܒܓܕܐܕ	IQ	Baghdad	33.341	44.401	7216
+Tehran	ܛܗܪܐܢ	IR	Tehran	35.694	51.422	7153
+Sydney	ܣܝܕܢܝ	AU	New South Wales	-33.868	151.207	5639
+Alexandria	ܐܠܟܣܢܕܪܝܐ	EG	Alexandria	31.202	29.916	5264
+Jeddah	ޖިއްދާ	SA	Mecca Region	21.490	39.186	4697
+Ankara	ܐܢܩܪܐ	TR	Ankara	39.920	32.854	3517
+Berlin	ܒܪܠܝܢ	DE	State of Berlin	52.524	13.411	3426
+Madrid	ܡܕܪܝܕ	ES	Madrid	40.416	-3.703	3256
+Chicago	ܫܝܩܓܘ	US	Illinois	41.850	-87.650	2664
+Algiers	ܓܙܐܐܪ	DZ	Algiers	36.732	3.087	2364
+Rome	ܪܘܡܐ	IT	Lazio	41.892	12.511	2319
+Brasília	ބްރަސީލިއާ	BR	Federal District	-15.780	-47.930	2208
+Paris	ܦܐܪܝܣ	FR	Île-de-France	48.853	2.349	2139
+Aleppo	ܚܠܒ	SY	Aleppo	36.201	37.161	2098
+Hamburg	ܗܡܒܘܪܓ	DE	Hamburg	53.551	9.993	1974
+Curitiba	ܩܘܪܝܛܝܒܐ	BR	Paraná	-25.428	-49.273	1949
+Beirut	ܒܝܪܘܬ	LB	Beirut	33.893	35.502	1916
+Warsaw	ܘܪܣܘ	PL	Mazovia	52.230	21.012	1702
+Mosul	ܡܘܨܠ	IQ	Nineveh	36.335	43.119	1683
+Erbil	ܐܪܒܝܠ	IQ	Erbil	36.191	44.009	1613
+Damascus	ܕܪܡܣܘܩ	SY	Damascus Governorate	33.510	36.291	1569
+Damascus	ދިމިޝްޤު	SY	Damascus Governorate	33.510	36.291	1569
+Stockholm	ܣܛܘܩܗܘܠܡ	SE	Stockholm	59.329	18.069	1515
+Kyoto	ܩܝܘܛܘ	JP	Kyoto	35.021	135.754	1464
+N'Djamena	ܢܓܡܝܢܐ	TD	N’Djaména	12.107	15.044	1360
+Tbilisi	ܛܒܝܠܝܣܝ	GE	Tbilisi	41.691	44.834	1331
+Basrah	ܒܨܪܐ	IQ	Basra	30.509	47.780	1327
+Niamey	ܢܝܐܡܝ	NE	Niamey	13.514	2.110	1324
+Madinah	މަދީނާ	SA	Medina Region	24.469	39.614	1300
+Amman	ܥܡܐܢ	JO	Amman	31.955	35.945	1276
+Prague	ܦܪܓ	CZ	Prague	50.088	14.421	1166
+Copenhagen	ܟܘܦܢܗܓܢ	DK	Capital Region	55.676	12.566	1154
+Oslo	ܐܘܣܠܘ	NO	Oslo	59.913	10.746	1083
+Kirkuk	ܟܪܟ ܣܠܘܟ	IQ	Kirkuk	35.468	44.392	1031
+Kirkuk	ܟܪܟܘܟ	IQ	Kirkuk	35.468	44.392	1031
+Dublin	ܕܒܠܢ	IE	Leinster	53.333	-6.249	1024
+Brussels	ܒܪܘܟܣܠ	BE	Brussels Capital	50.850	4.349	1019
+Sulaymaniyah	ܣܘܠܝܡܐܢܝܐ	IQ	Sulaymaniyah	35.565	45.433	878
+Rotterdam	ܪܘܛܪܕܐܡ	NL	South Holland	51.922	4.479	868
+Homs	ܚܡܨ	SY	Homs	34.724	36.726	775
+Amsterdam	ܐܡܣܛܪܕܐܡ	NL	North Holland	52.374	4.890	742
+Tunis	ܬܘܢܣ	TN	Tunis Governorate	36.819	10.166	693
+Athens	ܐܬܝܢܐ	GR	Attica	37.984	23.728	664
+Helsinki	ܗܠܣܢܩܝ	FI	Uusimaa	60.170	24.935	659
+Boston	ܒܘܣܛܘܢ	US	Massachusetts	42.358	-71.060	654
+Macau	މަކާއޫ	MO		22.201	113.546	649
+Colombo	ކޮޅުނބު	LK	Western Province	6.935	79.849	648
+Islamabad	އިސްލާމްއާބާދު	PK	Islamabad	33.721	73.043	602
+Orūmīyeh	ܐܘܪܡܝܐ	IR	West Azerbaijan	37.553	45.076	577
+Kozhikode	ކާލީކޯޓު	IN	Kerala	11.248	75.780	550
+Leeds	ܠܝܕܣ	GB	England	53.796	-1.548	536
+Lisbon	ܠܫܒܘܢܐ	PT	Lisbon	38.725	-9.150	518
+Liverpool	ܠܝܒܪܦܘܠ	GB	England	53.411	-2.978	497
+Tel Aviv	ܬܠ ܐܒܝܒ	IL	Tel Aviv	32.081	34.781	433
+Bratislava	ܒܪܛܝܣܠܐܒܐ	SK	Bratislava Region	48.148	17.107	424
+Al Ḩasakah	ܚܣܝܟܐ	SY	Al-Hasakah	36.502	40.748	422
+Zürich	ܙܝܘܪܚ	CH	Zurich	47.367	8.550	415
+Zürich	ܬܣܝܪܝܟ	CH	Zurich	47.367	8.550	415
+Antofagasta	ܐܢܛܘܦܐܓܐܣܛܐ	CL	Antofagasta	-23.651	-70.398	401
+Utrecht	ܐܘܛܪܝܟܛ	NL	Utrecht	52.091	5.122	376
+Dihok	ܢܘܗܕܪܐ	IQ	Duhok	36.866	42.988	341
+Dihok	ܣܘܪܝܝܐ	IQ	Duhok	36.866	42.988	341
+Zaxo	ܙܵܟ݂ܘܿ	IQ	Duhok	37.149	42.686	297
+Katowice	ކެޓޮވިސް	PL	Silesia	50.260	19.022	287
+Haifa	ܚܝܦܐ	IL	Haifa	32.813	34.999	285
+Valparaíso	ܒܐܠܦܐܪܐܝܣܘ	CL	Valparaiso	-33.036	-71.630	282
+Valparaíso	ވަލޕަރައިސޮ	CL	Valparaiso	-33.036	-71.630	282
+Deir ez-Zor	ܕܝܪܐ ܙܥܘܪܬܐ	SY	Deir ez-Zor	35.336	40.141	272
+Petaẖ Tiqva	ܦܬܚ ܬܩܘܐ	IL	Central District	32.089	34.887	270
+Oaxaca	ܘܐܟܐܩܐ ܕܝ ܟܘܐܪܝܣ	MX	Oaxaca	17.060	-96.725	255
+Concepción	ܩܘܢܣܦܣܝܘܢ	CL	Biobio	-36.827	-73.050	224
+Ramadi	ܕܪܡܐܕܝ	IQ	Anbar	33.421	43.308	224
+Al Qāmishlī	ܒܝܬ ܙܠܝ̈ܢ	SY	Al-Hasakah	37.052	41.231	184
+Al Qāmishlī	ܩܡܫܠܐ	SY	Al-Hasakah	37.052	41.231	184
+Haarlem	ܗܐܪܠܡ	NL	North Holland	52.381	4.637	163
+Enschede	ܐܢܫܟܕܐ	NL	Overijssel	52.218	6.896	154
+Baqubah	ܒܰܩܽܘܒܰܐ	IQ	Diyala	33.754	44.605	153
+Mardin	ܡܪܕܝܢ	TR	Mardin	37.313	40.744	130
+Bern	ܒܪܢ	CH	Bern	46.948	7.447	122
+Jönköping	ܝܘܢܫܘܦܝܢ	SE	Jönköping	57.781	14.156	113
+Kufa	ކޫފާ	IQ	Najaf	32.051	44.440	110
+Male	މާލެ	MV	Kaafu Atoll	4.175	73.509	104
+Kâhta	ܓܟܬܝ	TR	Adıyaman Province	37.786	38.624	98
+Nusaybin	ܡܓܕܘܢܝܐ	TR	Mardin	37.070	41.215	89
+Nusaybin	ܢܨܝܒܝܢ	TR	Mardin	37.070	41.215	89
+Nusaybin	ܢܫܝܒܝܢ	TR	Mardin	37.070	41.215	89
+Nusaybin	ܨܘܒܐ	TR	Mardin	37.070	41.215	89
+Adwa	ߊߘߑߥߊ߬	ET	Tigray	14.163	38.899	86
+Nazareth	ܢܨܪܬ	IL	Northern District	32.701	35.297	77
+Midyat	ܡܕܝܕ	TR	Mardin	37.419	41.339	76
+Bitlis	ܒܝܬ ܕܠܝܣ	TR	Bitlis	38.401	42.108	53

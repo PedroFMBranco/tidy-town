@@ -1,0 +1,14 @@
+Munich	慕尼黑	DE	Bavaria	48.137	11.575	1505
+Cixi	慈溪	CN	Zhejiang	30.176	121.246	1458
+Cixi	慈溪市	CN	Zhejiang	30.176	121.246	1458
+Huaihua	懐化市	CN	Hunan	27.563	110.004	553
+Huaihua	懷化	CN	Hunan	27.563	110.004	553
+Edinburgh	愛丁堡	GB	Scotland	55.952	-3.196	515
+Gyeongsan-si	慶山市	KR	Gyeongsangbuk-do	35.823	128.738	267
+Gyeongju	慶州	KR	Gyeongsangbuk-do	35.843	129.212	245
+Gyeongju	慶州市	KR	Gyeongsangbuk-do	35.843	129.212	245
+Wyoming	懷俄明	US	Michigan	42.913	-85.705	75
+Munnar	慕那尔	IN	Kerala	10.088	77.062	68
+Aisai	愛西	JP	Aichi	35.163	136.732	61
+Aisai	愛西市	JP	Aichi	35.163	136.732	61
+El Nido	愛妮島	PH	Mimaropa	11.186	119.396	51

@@ -1,0 +1,22 @@
+Kaspiysk	Dvigatel'stroj	RU	Dagestan	42.882	47.639	82
+Kaspiysk	Dvigatel'stroy	RU	Dagestan	42.882	47.639	82
+Daugavpils	Dvinograd	LV	Daugavpils	55.883	26.533	78
+Daugavpils	Dvinopol	LV	Daugavpils	55.883	26.533	78
+Daugavpils	Dvinsk	LV	Daugavpils	55.883	26.533	78
+Dvůr Králové nad Labem		CZ	Hradec Králové Region	50.432	15.814	15
+Dvubratskiy		RU	Krasnodar Krai	45.239	39.805	10
+Dvurechensk		RU	Sverdlovsk Oblast	56.598	61.095	5
+Dvory nad Žitavou		SK	Nitra Region	47.989	18.267	5
+Dve Mogili		BG	Ruse	43.593	25.875	5
+Dvorichna		UA	Kharkiv	49.851	37.685	3
+Dvin		AM	Ararat	40.020	44.584	3
+Dvinskoy		RU	Arkhangelskaya	62.152	45.118	3
+Dvorovi		BA	Srpska	44.808	19.260	2
+Dvortsy		RU	Kaluga Oblast	54.617	35.997	1
+Dvorce		CZ	Moravian-Silesian Region	49.833	17.548	1
+Dvira		IL	Southern District	31.412	34.825	1
+Dvor		HR	Sisak-Moslavina	45.070	16.378	1
+Dvärsätt		SE	Jämtland	63.317	14.467	1
+Dvärsätt	Dvaersaett	SE	Jämtland	63.317	14.467	1
+Dvorjane		SI	Municipality of Duplek	46.491	15.763	1
+Dvory		CZ	Central Bohemia	50.212	14.995	1

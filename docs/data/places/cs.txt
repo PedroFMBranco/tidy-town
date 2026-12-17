@@ -1,0 +1,77 @@
+Chongqing	Csungking	CN	Chongqing	29.560	106.558	22000
+Chengdu	Csengtu	CN	Sichuan	30.667	104.067	20938
+Jinan	Csinan	CN	Shandong	36.668	116.997	8353
+Qingdao	Csingtao	CN	Shandong	36.065	120.380	7172
+Zhengzhou	Csengcsou	CN	Henan	34.758	113.649	6651
+Changchun	Csangcsun	CN	Jilin	43.880	125.323	5691
+Chennai	Csennai	IN	Tamil Nadu	13.088	80.278	4681
+Chattogram	Csittagong	BD	Chittagong	22.338	91.832	3920
+Changzhou	Csangcsou	CN	Jiangsu	31.774	119.954	3291
+Changsha	Csangsa	CN	Hunan	28.199	112.971	3094
+Jilin	Csilin	CN	Jilin	43.847	126.561	1896
+Jining	Csining	CN	Shandong	35.405	116.581	1241
+Chelyabinsk	Cseljabinszk	RU	Chelyabinsk	55.161	61.429	1202
+Changwon	Cshangvon	KR	Gyeongsangnam-do	35.228	128.681	1026
+Cheboksary	Csebokszari	RU	Chuvash Republic	56.132	47.246	492
+Chongjin	Cshongdzsin	KP	North Hamgyong	41.796	129.776	327
+Cherepovets	Cserepovec	RU	Vologda Oblast	59.133	37.900	316
+Chernihiv	Csernyihiv	UA	Chernihiv Oblast	51.505	31.287	283
+Cherkasy	Cserkaszi	UA	Cherkasy	49.445	32.057	270
+Chernivtsi	Csarnoca	UA	Chernivtsi	48.290	25.932	264
+Chernivtsi	Csernyivci	UA	Chernivtsi	48.290	25.932	264
+Chittorgarh	Csitorgarh	IN	Rajasthan	24.890	74.624	116
+Qamdo	Csamdo	CN	Tibet	31.130	97.180	86
+Qufu	Csuefu	CN	Shandong	35.597	116.991	85
+Qufu	Csüfu	CN	Shandong	35.597	116.991	85
+Budapest XXI. kerület	Csepel	HU	Budapest	47.422	19.066	76
+Chiryū	Csirju	JP	Aichi	35.000	137.033	72
+Chornomors’k	Csornomorszk	UA	Odesa	46.299	30.655	58
+Chumphon	Csumphon	TH	Chumphon	10.496	99.180	56
+Chusovoy	Csuszovoj	RU	Perm Krai	58.289	57.813	50
+Csongrád		HU	Csongrád	46.713	20.142	19
+Csepel-Csillagtelep		HU	Budapest	47.409	19.059	19
+Csepel-Királyerdő		HU	Budapest	47.403	19.092	16
+Csorna		HU	Győr-Moson-Sopron	47.612	17.250	11
+Csillaghegy		HU	Budapest	47.587	19.057	11
+Csepel-Belváros		HU	Budapest	47.430	19.068	10
+Csepel-Erdősor		HU	Budapest	47.407	19.076	10
+Csarnoknegyed		HU	Budapest	47.494	19.074	10
+Csömör		HU	Pest County	47.550	19.233	8
+Csepel-Szabótelep		HU	Budapest	47.435	19.076	7
+Csepel-Kertváros		HU	Budapest	47.420	19.085	6
+Csurgó		HU	Somogy County	46.253	17.101	6
+Csorvás		HU	Bekes County	46.633	20.833	6
+Csákvár		HU	Fejér	47.392	18.465	5
+Csenger		HU	Szabolcs-Szatmár-Bereg	47.836	22.681	5
+Csemő		HU	Pest County	47.118	19.691	4
+Csepel-Királymajor		HU	Budapest	47.425	19.089	4
+Csolnok		HU	Komárom-Esztergom	47.691	18.716	3
+Csepreg		HU	Vas County	47.401	16.709	3
+Csanádpalota		HU	Csongrád	46.250	20.733	3
+Csabrendek		HU	Veszprém	47.014	17.291	3
+Csanytelek		HU	Csongrád	46.595	20.123	3
+Csobánka		HU	Pest County	47.646	18.962	3
+Csanádapáca		HU	Bekes County	46.550	20.883	3
+Császártöltés		HU	Bács-Kiskun	46.422	19.184	3
+Csengőd		HU	Bács-Kiskun	46.715	19.268	2
+Csány		HU	Heves County	47.648	19.830	2
+Cserkeszőlő		HU	Jász-Nagykun-Szolnok	46.863	20.187	2
+Csökmő		HU	Hajdú-Bihar	47.033	21.300	2
+Csávoly		HU	Bács-Kiskun	46.189	19.147	2
+Csetény		HU	Veszprém	47.318	17.992	2
+Csengele		HU	Csongrád	46.542	19.864	2
+Csór		HU	Fejér	47.206	18.257	2
+Cserszegtomaj		HU	Zala County	46.802	17.221	2
+Császár		HU	Komárom-Esztergom	47.498	18.143	2
+Csólyospálos		HU	Bács-Kiskun	46.418	19.840	2
+Csepel-Háros		HU	Budapest	47.395	19.054	2
+Csopak		HU	Veszprém	46.977	17.918	2
+Csokonyavisonta		HU	Somogy County	46.077	17.444	2
+Csátalja		HU	Bács-Kiskun	46.037	18.947	1
+Csikéria		HU	Bács-Kiskun	46.129	19.471	1
+Csepel-Ófalu		HU	Budapest	47.439	19.066	1
+Csécse		HU	Nógrád	47.867	19.633	1
+Csepel-Rózsadomb		HU	Budapest	47.407	19.049	1
+Csokvaomány		HU	Borsod-Abaúj-Zemplén	48.167	20.383	1
+Csernely		HU	Borsod-Abaúj-Zemplén	48.150	20.350	1
+Csincse		HU	Borsod-Abaúj-Zemplén	47.887	20.768	1

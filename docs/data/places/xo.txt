@@ -1,0 +1,128 @@
+Johannesburg	Xohanesburgo	ZA	Gauteng	-26.202	28.044	9418
+Osaka	xo sa ka	JP	Osaka	34.694	135.501	2754
+Auckland	xokh lænd	NZ	Auckland	-36.849	174.763	1547
+Oklahoma City	xo khla ho ma si ti	US	Oklahoma	35.468	-97.516	681
+Orenburg	xo re nburk	RU	Orenburg Oblast	51.767	55.099	565
+Omaha	xo ma ha	US	Nebraska	41.256	-95.940	486
+Xochimilco		MX	Mexico City	19.255	-99.104	442
+Gujangbagh	Xotan	CN	Xinjiang	37.109	79.934	409
+Gujangbagh	Xoten	CN	Xinjiang	37.109	79.934	409
+Okazaki	xoa ka saki	JP	Aichi	34.950	137.167	385
+Olinda	xo ling da	BR	Pernambuco	-8.009	-34.855	365
+Ōtsu	xosu	JP	Shiga	35.000	135.867	345
+Osan	xo san	KR	Gyeonggi-do	37.152	127.071	239
+Oldham	xo ldam	GB	England	53.541	-2.118	237
+Ōta	xo ta	JP	Gunma	36.300	139.367	224
+Oviedo	xo beiy do	ES	Asturias	43.360	-5.845	220
+Oulu	xow lu	FI	North Ostrobothnia	65.012	25.468	216
+Khūy	Xoy	IR	West Azerbaijan	38.550	44.952	199
+Khujand	Xo'jand	TJ	Sughd	40.283	69.622	191
+Khujand	Xoʻjand	TJ	Sughd	40.283	69.622	191
+Odawara	xoa da wa ra	JP	Kanagawa	35.256	139.160	189
+Odense	xo den se	DK	South Denmark	55.396	10.388	181
+Đồng Xoài	Xoài	VN	Dong Nai	11.535	106.883	168
+Obihiro	xoa bi hi roa	JP	Hokkaido	42.917	143.204	167
+Giá Rai	Xom Gia Rai	VN	Ca Mau	9.234	105.458	145
+Okinawa	xoa kin a wa	JP	Okinawa	26.336	127.801	143
+Odintsovo	xo din t so wo	RU	Moscow Oblast	55.670	37.277	137
+Ōme	xo mea	JP	Tokyo	35.784	139.243	134
+Otaru	xoa ta ru	JP	Hokkaido	43.189	141.002	115
+Chorzów	Xozuv	PL	Silesia	50.306	18.974	113
+Khōst	Xost	AF	Khowst	33.340	69.920	96
+Ōmura	xo mu ra	JP	Nagasaki	32.921	129.954	95
+Ōbu	xo bu	JP	Aichi	35.018	136.949	93
+Olavarría	xo la bar ri xa	AR	Buenos Aires	-36.894	-60.323	90
+Heroica Ciudad de Juchitán de Zaragoza	Xochitlan Zaragoza	MX	Oaxaca	16.434	-95.022	88
+Ouro Preto	xo ru per tu	BR	Minas Gerais	-20.395	-43.505	78
+Osijek	xo siyekh	HR	County of Osijek-Baranja	45.551	18.694	76
+Ōdate	xo da tea	JP	Akita	40.272	140.558	69
+Xo‘jayli Shahri		UZ	Karakalpakstan	42.409	59.445	68
+Santa Cruz Xoxocotlán	Xoxocotlan	MX	Oaxaca	17.030	-96.735	67
+Xonobod		UZ	Andijan Region	40.803	72.975	44
+Xóm Mỹ Xuân		VN	Ho Chi Minh City (HCMC)	10.617	107.067	32
+Xoxocotla		MX	Morelos	18.686	-99.246	21
+Xonacatlán		MX	México	19.405	-99.530	21
+Xo‘jaobod		UZ	Andijan Region	40.669	72.560	20
+Xochitepec		MX	Morelos	18.782	-99.231	19
+Xocotla		MX	Veracruz	19.015	-97.101	7
+Xóm Bến Củi		VN	Tay Ninh	11.267	106.350	5
+Xochitlan Todos Santos		MX	Puebla	18.704	-97.776	5
+Xocotlán		MX	México	19.518	-98.846	5
+Xochihuehuetlán		MX	Guerrero	17.906	-98.487	5
+Xochistlahuaca		MX	Guerrero	16.794	-98.241	4
+Xocoyucan		MX	Tlaxcala	19.309	-98.375	4
+Xochipala		MX	Guerrero	17.812	-99.639	4
+Xocchel		MX	Yucatán	20.833	-89.183	3
+Xoloateno		MX	Puebla	19.831	-97.369	3
+Xóm Mười Lăm		VN	Nghệ An Province	19.223	105.657	3
+Xolotla		MX	Puebla	20.258	-98.133	3
+Xonocuautla		MX	Puebla	19.789	-97.516	3
+Xochitlán		MX	Morelos	18.884	-98.815	3
+Xochimilco		MX	Puebla	18.842	-97.726	3
+Xochiltepec		MX	Chiapas	15.128	-92.434	3
+Xocen		MX	Yucatán	20.598	-88.164	2
+Xochinanacatlán		MX	Puebla	20.195	-97.898	2
+Xoxocotla		MX	Veracruz	18.647	-97.152	2
+Xonalpu		MX	Puebla	20.128	-97.611	2
+Xoteapan		MX	Veracruz	18.434	-95.266	2
+Xoxonacatla		MX	Puebla	20.008	-97.941	2
+Xochitlán		MX	Hidalgo	20.296	-99.187	2
+Xopilapa		MX	Veracruz	18.505	-97.079	2
+Xocotepéc		MX	Puebla	19.368	-97.171	2
+Xocoyolzintla		MX	Guerrero	17.713	-98.982	2
+Xochapa		MX	Guerrero	17.383	-98.450	2
+Xonrupt-Longemer		FR	Grand Est	48.082	6.929	2
+Xochiatipan		MX	Hidalgo	20.835	-98.286	2
+Xochicuautla		MX	Puebla	20.054	-97.889	1
+Xochitlaxco (San Baltazar)		MX	Puebla	19.941	-97.864	1
+Xohuayan		MX	Yucatán	20.188	-89.383	1
+Xochiltepec		MX	Puebla	18.651	-98.344	1
+Xochicalco (Cirenio Longares)		MX	Morelos	18.787	-99.299	1
+Xochitepec		MX	Guerrero	17.183	-99.226	1
+Xochitonalco		MX	Oaxaca	18.094	-96.848	1
+Xochimilco		MX	Veracruz	20.862	-98.070	1
+Xochicoatlán		MX	Hidalgo	20.777	-98.680	1
+Xoxolpa		MX	Hidalgo	20.876	-98.424	1
+Xolostitla de Morelos (Xolostitla)		MX	Hidalgo	20.066	-98.639	1
+Xochitepec		MX	Puebla	18.228	-98.876	1
+Xococapa		MX	Veracruz	20.809	-98.351	1
+Xochiapulco		MX	Puebla	19.821	-97.659	1
+Xoconoxtle el Grande		MX	Guanajuato	20.939	-100.981	1
+Xoampolco		MX	Veracruz	19.761	-97.230	1
+Xolapa		MX	Guerrero	17.161	-99.614	1
+Xonotla		MX	Veracruz	18.744	-97.151	1
+Xochimilco		MX	Puebla	19.207	-97.104	1
+Xochitepec		MX	Puebla	19.921	-97.559	1
+Xochitempa		MX	Guerrero	17.528	-99.170	1
+Xocotitla		MX	Hidalgo	21.127	-98.489	1
+Xoyatla		MX	Puebla	18.753	-98.392	1
+Xochicuatla		MX	San Luis Potosí	21.359	-98.735	1
+Xoconoxtle		MX	Guanajuato	20.241	-101.290	1
+Xochimilco		MX	Puebla	20.308	-98.154	1
+Xonotzintla		MX	Veracruz	18.999	-97.043	1
+Xomotla		MX	Veracruz	19.677	-96.724	1
+Xoconoxtle		MX	San Luis Potosí	22.098	-100.710	1
+Xochihuacán		MX	Hidalgo	19.988	-98.709	1
+Xopanapa		MX	Puebla	19.203	-97.109	1
+Xochimilco		MX	Hidalgo	20.786	-98.513	1
+Xonotla		MX	Puebla	19.923	-97.902	1
+Xonotipan de Juárez		MX	Puebla	18.493	-96.897	1
+Xonotla		MX	Veracruz	18.715	-96.821	1
+Xonacatlán		MX	Guerrero	17.502	-98.412	1
+Xometla		MX	Veracruz	18.975	-97.187	1
+Xoy		MX	Yucatán	20.123	-88.971	1
+Xochiojca		MX	Veracruz	18.631	-96.918	1
+Xochimilco (Reymundo Enríquez)		MX	Chiapas	17.389	-93.304	1
+Xoloco		MX	San Luis Potosí	21.469	-98.896	1
+Xochitzinga		MX	Puebla	18.450	-97.129	1
+Xocempich		MX	Yucatán	20.771	-88.572	1
+Xocotitla		MX	Hidalgo	20.813	-98.296	1
+Xochititla		MX	San Luis Potosí	21.312	-98.810	1
+Xonacayojca		MX	Veracruz	18.513	-97.094	1
+Xoconoxtlito del Llanito		MX	Guanajuato	21.133	-100.960	1
+Xochiapa		MX	Veracruz	17.664	-95.735	0
+Xoixar		CN	Tibet	27.903	91.903	0
+Xomong		CN	Tibet	31.023	91.674	0
+Xonqa		UZ	Xorazm Region	41.478	60.781	0
+Xorbulak		CN	Xinjiang	43.450	82.959	0
+Xove		ES	Galicia	43.687	-7.511	0

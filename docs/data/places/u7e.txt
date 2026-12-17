@@ -1,0 +1,64 @@
+Johannesburg	约翰内斯堡	ZA	Gauteng	-26.202	28.044	9418
+Shaoxing	绍兴	CN	Zhejiang	30.002	120.579	2300
+Shaoxing	绍兴市	CN	Zhejiang	30.002	120.579	2300
+Mianyang	绵阳	CN	Sichuan	31.468	104.682	1550
+Mianyang	绵阳市	CN	Sichuan	31.468	104.682	1550
+Nashik	纳西克	IN	Maharashtra	19.997	73.791	1486
+Vijayawada	维杰亚瓦达	IN	Andhra Pradesh	16.507	80.647	1143
+Visakhapatnam	维沙卡帕特南	IN	Andhra Pradesh	17.680	83.202	1063
+Nashville	纳什维尔	US	Tennessee	36.166	-86.784	689
+Nakuru	纳库鲁	KE	Nakuru County	-0.307	36.072	571
+Vilnius	维尔纽斯	LT	Vilnius	54.689	25.280	542
+Nuremberg	纽伦堡	DE	Bavaria	49.454	11.078	516
+Newcastle	纽卡斯尔	AU	New South Wales	-32.930	151.780	508
+Vitória da Conquista	维多利亚-达孔基斯塔	BR	Bahia	-14.866	-40.839	397
+Viciebsk	维捷布斯克	BY	Vitebsk	55.190	30.205	359
+Chifeng	红山区	CN	Inner Mongolia	42.268	118.964	347
+Verona	维罗纳	IT	Veneto	45.439	10.994	258
+Suihua	绥化	CN	Heilongjiang	46.648	126.967	252
+Suihua	绥化市	CN	Heilongjiang	46.648	126.967	252
+Viamão	维亚芒	BR	Rio Grande do Sul	-30.081	-51.023	232
+Vizianagaram	维济亚讷格勒姆	IN	Andhra Pradesh	18.117	83.411	229
+Las Tunas	维多利亚-德拉斯图纳斯	CU	Las Tunas Province	20.961	-76.952	204
+Wigan	维甘	GB	England	53.543	-2.637	175
+Newport	纽波特	GB	Wales	51.588	-2.998	162
+Nalgonda	纳尔戈恩达	IN	Telangana	17.054	79.267	154
+Honggang	红岗	CN	Heilongjiang	46.397	124.884	148
+Honggang	红岗区	CN	Heilongjiang	46.397	124.884	148
+Honggang	红岗街道	CN	Heilongjiang	46.397	124.884	148
+Navoiy	纳沃伊	UZ	Navoiy Region	40.084	65.379	144
+Würzburg	维尔茨堡	DE	Bavaria	49.794	9.951	134
+Villeurbanne	维勒班	FR	Auvergne-Rhône-Alpes	45.766	4.880	131
+Villeurbanne	维嘞合朋纳	FR	Auvergne-Rhône-Alpes	45.766	4.880	131
+New Haven	纽黑文	US	Connecticut	41.308	-72.928	130
+Victorville	维克多维尔	US	California	34.536	-117.291	122
+Narasaraopet	纳拉萨拉奥佩特	IN	Andhra Pradesh	16.235	80.049	117
+Yuxi	红塔	CN	Yunnan	24.355	102.542	104
+Yuxi	红塔区	CN	Yunnan	24.355	102.542	104
+Vista	维斯塔	US	California	33.200	-117.243	101
+Red Deer	红鹿市	CA	Alberta	52.267	-113.802	101
+Suifenhe	绥芬河	CN	Heilongjiang	44.400	131.148	100
+Labuan	纳闽	MY	Labuan	5.280	115.248	95
+Witten	维滕	DE	North Rhine-Westphalia	51.444	7.353	92
+Newmarket	纽马克特	CA	Ontario	44.050	-79.466	91
+Nanaimo	纳奈莫	CA	British Columbia	49.166	-123.940	91
+Nashua	纳舒厄	US	New Hampshire	42.765	-71.468	88
+Napa	纳帕	US	California	38.297	-122.286	80
+Vyborg	维堡	RU	Leningradskaya Oblast'	60.708	28.753	79
+Joensuu	约恩苏	FI	North Karelia	62.601	29.763	78
+Schaumburg	绍姆堡	US	Illinois	42.033	-88.083	75
+Narnaul	纳尔瑙尔	IN	Haryana	28.044	76.108	75
+Virudhachalam	维鲁达恰拉姆	IN	Tamil Nadu	11.515	79.328	74
+Southfield	绍斯菲尔德	US	Michigan	42.473	-83.222	73
+Yorba Linda	约巴林达	US	California	33.889	-117.813	68
+Nahariyya	纳哈里亚	IL	Northern District	33.009	35.098	68
+Ioánnina	约阿尼纳	GR	Epirus	39.663	20.852	66
+Nawalgarh	纳瓦尔加尔	IN	Rajasthan	27.852	75.274	64
+National City	纳雄耐尔城	US	California	32.678	-117.099	61
+Narasapur	纳尔萨普尔	IN	Andhra Pradesh	16.434	81.698	59
+Suiling	绥棱	CN	Heilongjiang	47.235	127.108	57
+Suiling	绥棱县	CN	Heilongjiang	47.235	127.108	57
+Suiling	绥棱镇	CN	Heilongjiang	47.235	127.108	57
+Narva	纳尔瓦	EE	Ida-Virumaa	59.377	28.190	54
+Narbonne	纳博讷	FR	Occitanie	43.184	3.001	51
+Naxi	纳溪	CN	Sichuan	28.774	105.365	50

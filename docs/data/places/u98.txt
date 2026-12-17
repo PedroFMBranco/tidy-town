@@ -1,0 +1,37 @@
+Huế	順化	VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Huế	順化市	VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Huế	顺化市	VN	Thừa Thiên Huế Province	16.462	107.595	1380
+Rostov-on-Don	顿河畔罗斯托夫	RU	Rostov	47.220	39.708	1130
+Donetsk	頓涅茨克	UA	Donetsk	48.023	37.802	902
+Vũng Tàu	頭 頓市	VN	Ho Chi Minh City (HCMC)	10.346	107.084	465
+Gucun	顾村	CN	Shanghai	31.349	121.393	240
+Daliang	顺德区	CN	Guangdong	22.841	113.250	210
+Thandwe	額不里海灘	MM	Rakhine	18.465	94.366	133
+Thandwe	额不里海滩	MM	Rakhine	18.465	94.366	133
+Iizuka	飯塚	JP	Fukuoka	33.637	130.687	126
+Iizuka	飯塚市	JP	Fukuoka	33.637	130.687	126
+Shunyi	顺义	CN	Beijing	40.122	116.648	118
+Toufen	頭份	TW	Taiwan	24.688	120.909	106
+Toufen	頭份市	TW	Taiwan	24.688	120.909	106
+Toufen	頭份鎮	TW	Taiwan	24.688	120.909	106
+Iida	飯田	JP	Nagano	35.520	137.821	102
+Iida	飯田市	JP	Nagano	35.520	137.821	102
+Erdenet	额尔登特	MN	Orhon	49.033	104.083	98
+Takayama	飛騨の高山	JP	Gifu	36.133	137.250	88
+Yuzhou	颍川	CN	Henan	34.155	113.468	88
+Dunkirk	顿库厄克	FR	Hauts-de-France	51.034	2.377	86
+Hannō	飯能	JP	Saitama	35.852	139.318	80
+Hannō	飯能市	JP	Saitama	35.852	139.318	80
+Sukagawa	須賀川	JP	Fukushima	37.283	140.383	75
+Sukagawa	須賀川市	JP	Fukushima	37.283	140.383	75
+Genhe	额尔古纳左旗	CN	Inner Mongolia	50.783	121.517	74
+Fenggang	风冈	CN	Jiangxi	27.546	116.215	65
+Fenggang	风冈镇	CN	Jiangxi	27.546	116.215	65
+Yingshang Chengguanzhen	颖上城关镇	CN	Anhui	32.629	116.270	62
+Emin	额敏	CN	Xinjiang	46.526	83.634	58
+Emin	额敏镇	CN	Xinjiang	46.526	83.634	58
+Suzaka	須坂	JP	Nagano	36.650	138.317	54
+Suzaka	須坂市	JP	Nagano	36.650	138.317	54
+São Lourenço	風順堂區	CN	Guangdong	22.189	113.535	52
+São Lourenço	风顺堂区	CN	Guangdong	22.189	113.535	52
+Donetsk	頓涅茨克	RU	Rostov	48.337	39.952	51

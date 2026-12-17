@@ -1,0 +1,1385 @@
+Karachi	krachy	PK	Sindh	24.861	67.010	11624
+Karachi	kratshy	PK	Sindh	24.861	67.010	11624
+Bangkok	Krung Thep	TH	Bangkok	13.754	100.501	5104
+Bangkok	Krung Thep Maha Nakhon	TH	Bangkok	13.754	100.501	5104
+Bangkok	Krungdeb	TH	Bangkok	13.754	100.501	5104
+Bangkok	krungtheph	TH	Bangkok	13.754	100.501	5104
+Bangkok	krungthephmhankhr	TH	Bangkok	13.754	100.501	5104
+Caracas	kraks	VE	Distrito Federal	10.488	-66.879	3000
+Santiago de Querétaro	krtarw  krtarw	MX	Querétaro	20.588	-100.388	1594
+Phnom Penh	Krong Chaktomuk	KH	Phnom Penh	11.562	104.916	1574
+Karaj	krj	IR	Alborz Province	35.833	50.992	1448
+Karbala	krbla	IQ	Karbala	32.616	44.025	1219
+Karbala	krblaʾ	IQ	Karbala	32.616	44.025	1219
+Karbala	krblaʾ almqdst	IQ	Karbala	32.616	44.025	1219
+Krasnoyarsk		RU	Krasnoyarsk Krai	56.037	92.931	1091
+Krasnoyarsk	Krasnodor	RU	Krasnoyarsk Krai	56.037	92.931	1091
+Krasnoyarsk	Krasnoiarsk	RU	Krasnoyarsk Krai	56.037	92.931	1091
+Krasnoyarsk	Krasnojar	RU	Krasnoyarsk Krai	56.037	92.931	1091
+Krasnoyarsk	Krasnojarsk	RU	Krasnoyarsk Krai	56.037	92.931	1091
+Krasnoyarsk	Krasnojarsko	RU	Krasnoyarsk Krai	56.037	92.931	1091
+Krasnoyarsk	Krsk	RU	Krasnoyarsk Krai	56.037	92.931	1091
+Krasnoyarsk	krasanoyarasaka	RU	Krasnoyarsk Krai	56.037	92.931	1091
+Krasnoyarsk	krasanoyarska	RU	Krasnoyarsk Krai	56.037	92.931	1091
+Krasnoyarsk	krasnoyarska	RU	Krasnoyarsk Krai	56.037	92.931	1091
+Krasnoyarsk	krasnwyarsk	RU	Krasnoyarsk Krai	56.037	92.931	1091
+Oslo	Kristiania	NO	Oslo	59.913	10.746	1083
+Kirkuk	krk slwk	IQ	Kirkuk	35.468	44.392	1031
+Kirkuk	krkwk	IQ	Kirkuk	35.468	44.392	1031
+Krasnodar		RU	Krasnodar Krai	45.045	38.982	900
+Krasnodar	Krasnodara	RU	Krasnodar Krai	45.045	38.982	900
+Krasnodar	Krasnotar	RU	Krasnodar Krai	45.045	38.982	900
+Krasnodar	krasanodara	RU	Krasnodar Krai	45.045	38.982	900
+Krasnodar	krasnwdar	RU	Krasnodar Krai	45.045	38.982	900
+Kraków		PL	Lesser Poland	50.061	19.937	817
+Kraków	Kraka	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krakau	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krakiv	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krakko	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krakobia	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krakoo	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krakov	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krakova	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krakovi	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krakovia	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krakovija	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krakovja	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krakovo	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krakowo	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krakuw	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krakоv	PL	Lesser Poland	50.061	19.937	817
+Kraków	Krokuva	PL	Lesser Poland	50.061	19.937	817
+Kraków	kraku f	PL	Lesser Poland	50.061	19.937	817
+Kraków	krakupha	PL	Lesser Poland	50.061	19.937	817
+Kraków	krakw	PL	Lesser Poland	50.061	19.937	817
+Kraków	krakwf	PL	Lesser Poland	50.061	19.937	817
+Kermanshah	krmanshah	IR	Kermanshah Province	34.314	47.065	621
+Kryvyy Rih		UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Krivi Rih	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Krivi Rog	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Krivii Rih	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Krivij Rig	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Krivij Rih	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Krivijriha	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Kriviy Rig	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Krivoj Rog	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Krivoy Rog	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Krivoy Roq	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Krivyj Rig	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Krovoi Rig	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Kruevuey Rih	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Kryvy Rig	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Kryvy Rih	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Kryvy Rog	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Kryvyi Rih	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Kryvyj Rih	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Kryvyj Rihas	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Krywyj Rih	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Krzywy Rog	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	Krüvüy Rih	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	kryfy ryh	UA	Dnipropetrovsk	47.906	33.394	604
+Kryvyy Rih	kryfyy ryh	UA	Dnipropetrovsk	47.906	33.394	604
+Kerman	krman	IR	Kerman	30.283	57.079	578
+Al Fayyum	Krokodeilon Polis	EG	Faiyum	29.310	30.842	519
+Al Fayyum	Krokodeilopolis	EG	Faiyum	29.310	30.842	519
+Kaliningrad	Kraljevac	RU	Kaliningrad Oblast	54.706	20.511	475
+Kaliningrad	Krolewiec	RU	Kaliningrad Oblast	54.706	20.511	475
+Kurnool	krnwl	IN	Andhra Pradesh	15.829	78.036	460
+Christchurch	Kraistcerca	NZ	Canterbury	-43.533	172.633	419
+Christchurch	Kraistcercas	NZ	Canterbury	-43.533	172.633	419
+Christchurch	Kraisttserts	NZ	Canterbury	-43.533	172.633	419
+Christchurch	Krajstchehrch	NZ	Canterbury	-43.533	172.633	419
+Christchurch	Krajstcherch	NZ	Canterbury	-43.533	172.633	419
+Christchurch	Krajstchjorch	NZ	Canterbury	-43.533	172.633	419
+Christchurch	Krajstchurch	NZ	Canterbury	-43.533	172.633	419
+Christchurch	Krayscoerc	NZ	Canterbury	-43.533	172.633	419
+Christchurch	Kraystcherch	NZ	Canterbury	-43.533	172.633	419
+Christchurch	Kraysçörç	NZ	Canterbury	-43.533	172.633	419
+Christchurch	Kristkirko	NZ	Canterbury	-43.533	172.633	419
+Christchurch	kra'isatacaraca	NZ	Canterbury	-43.533	172.633	419
+Christchurch	kra'istacarca	NZ	Canterbury	-43.533	172.633	419
+Christchurch	kraystshrsh	NZ	Canterbury	-43.533	172.633	419
+Christchurch	kraysټ chrch	NZ	Canterbury	-43.533	172.633	419
+Krugersdorp		ZA	Gauteng	-26.086	27.775	379
+Krugersdorp	Krjugersdorp	ZA	Gauteng	-26.086	27.775	379
+Krugersdorp	Krjugersdorpa	ZA	Gauteng	-26.086	27.775	379
+Krugersdorp	Krugersdorpas	ZA	Gauteng	-26.086	27.775	379
+Cascavel	Krotalias	BR	Paraná	-24.956	-53.455	368
+Hrodna	krxd no	BY	Grodnenskaya	53.676	23.829	364
+Krasnogvargeisky		RU	St. Petersburg	59.973	30.476	337
+Krasnogvargeisky	Krasnogvardejskij	RU	St. Petersburg	59.973	30.476	337
+Kurgan	krgan	RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	krghan	RU	Kurgan Oblast	55.449	65.343	309
+Karawang	Krawang	ID	West Java	-6.305	107.320	308
+Graz	kras	AT	Styria	47.067	15.442	303
+Greensboro	kri ns bo ro	US	North Carolina	36.073	-79.792	285
+Aachen	Kreisfreie Stadt Aachen	DE	North Rhine-Westphalia	50.777	6.083	265
+Karamay	Kramaj	CN	Xinjiang	45.585	84.887	261
+Braşov	Kronstadt	RO	Brașov County	45.649	25.606	253
+Braşov	Kronstant	RO	Brașov County	45.649	25.606	253
+Braşov	Kruhnen	RO	Brașov County	45.649	25.606	253
+Krefeld		DE	North Rhine-Westphalia	51.336	6.554	238
+Krefeld	Krefel'd	DE	North Rhine-Westphalia	51.336	6.554	238
+Krefeld	Krefeld-Uerdingen	DE	North Rhine-Westphalia	51.336	6.554	238
+Krefeld	Krefeldas	DE	North Rhine-Westphalia	51.336	6.554	238
+Krefeld	Krefelde	DE	North Rhine-Westphalia	51.336	6.554	238
+Krefeld	Krefelnt	DE	North Rhine-Westphalia	51.336	6.554	238
+Krefeld	Krehfel'd	DE	North Rhine-Westphalia	51.336	6.554	238
+Krefeld	Krieevel	DE	North Rhine-Westphalia	51.336	6.554	238
+Krefeld	Krievel	DE	North Rhine-Westphalia	51.336	6.554	238
+Krefeld	krfld	DE	North Rhine-Westphalia	51.336	6.554	238
+Krefeld	kryfld	DE	North Rhine-Westphalia	51.336	6.554	238
+Karur	krwr	IN	Tamil Nadu	10.958	78.081	234
+Craiova	Kraiov	RO	Dolj	44.317	23.800	234
+Craiova	Kraiova	RO	Dolj	44.317	23.800	234
+Craiova	Krajova	RO	Dolj	44.317	23.800	234
+Craiova	Krajova khot	RO	Dolj	44.317	23.800	234
+Craiova	Krajowa	RO	Dolj	44.317	23.800	234
+Craiova	kra'i'ova	RO	Dolj	44.317	23.800	234
+Craiova	krayobha	RO	Dolj	44.317	23.800	234
+Craiova	krayova	RO	Dolj	44.317	23.800	234
+Craiova	kraywfa	RO	Dolj	44.317	23.800	234
+Craiova	kraywwa	RO	Dolj	44.317	23.800	234
+Craiova	krayywwa	RO	Dolj	44.317	23.800	234
+Granada	kran a da	ES	Andalusia	37.188	-3.607	234
+Croix-des-Bouquets	Kruaks-Des-Bukec	HT	Ouest	18.577	-72.226	229
+Criciúma	Krisiuma	BR	Santa Catarina	-28.677	-49.370	227
+Criciúma	Krisjuma	BR	Santa Catarina	-28.677	-49.370	227
+Kremenchuk		UA	Poltava	49.063	33.405	225
+Kremenchuk	Kramjanchug	UA	Poltava	49.063	33.405	225
+Kremenchuk	Krehmehnchuk	UA	Poltava	49.063	33.405	225
+Kremenchuk	Kremenchug	UA	Poltava	49.063	33.405	225
+Kremenchuk	Kremenciuk	UA	Poltava	49.063	33.405	225
+Kremenchuk	Kremencsuk	UA	Poltava	49.063	33.405	225
+Kremenchuk	Kremencug	UA	Poltava	49.063	33.405	225
+Kremenchuk	Kremencuk	UA	Poltava	49.063	33.405	225
+Kremenchuk	Kremencuka	UA	Poltava	49.063	33.405	225
+Kremenchuk	Kremencukas	UA	Poltava	49.063	33.405	225
+Kremenchuk	Kremencuko	UA	Poltava	49.063	33.405	225
+Kremenchuk	Kremencuq	UA	Poltava	49.063	33.405	225
+Kremenchuk	Krementchouk	UA	Poltava	49.063	33.405	225
+Kremenchuk	Krementjuk	UA	Poltava	49.063	33.405	225
+Kremenchuk	Krementschuk	UA	Poltava	49.063	33.405	225
+Kremenchuk	Krementsjoek	UA	Poltava	49.063	33.405	225
+Kremenchuk	Krementsjuk	UA	Poltava	49.063	33.405	225
+Kremenchuk	Krementsuk	UA	Poltava	49.063	33.405	225
+Kremenchuk	Krementxuk	UA	Poltava	49.063	33.405	225
+Kremenchuk	Kreminchuk	UA	Poltava	49.063	33.405	225
+Kremenchuk	Krzemienczuk	UA	Poltava	49.063	33.405	225
+Kremenchuk	krmnchwk	UA	Poltava	49.063	33.405	225
+Kremenchuk	krymnshwk	UA	Poltava	49.063	33.405	225
+Kropyvnytskyi		UA	Kirovohrad	48.508	32.266	220
+Kropyvnytskyi	Kropivnic'kij	UA	Kirovohrad	48.508	32.266	220
+Kropyvnytskyi	Kropivnicki	UA	Kirovohrad	48.508	32.266	220
+Kropyvnytskyi	Kropivnickij	UA	Kirovohrad	48.508	32.266	220
+Kropyvnytskyi	Kropywnycki	UA	Kirovohrad	48.508	32.266	220
+Kropyvnytskyi	Kropywnyzkyj	UA	Kirovohrad	48.508	32.266	220
+Koronadal	krwnadal	PH	Soccsksargen	6.503	124.847	202
+Machilīpatnam	Krishna	IN	Andhra Pradesh	16.187	81.139	193
+Pak Kret	Kret	TH	Nonthaburi	13.912	100.498	190
+Kırıkkale	krykalh	TR	Kırıkkale	39.845	33.506	187
+Croydon	Krojdon	GB	England	51.383	-0.100	173
+Croydon	Krojdono	GB	England	51.383	-0.100	173
+Croydon	Krojdun	GB	England	51.383	-0.100	173
+Croydon	Kroydon	GB	England	51.383	-0.100	173
+Croydon	krwydwn	GB	England	51.383	-0.100	173
+Lat Krabang	Krabang	TH	Bangkok	13.722	100.785	163
+Cary	kry  karwlynay shmaly	US	North Carolina	35.792	-78.781	160
+Kreuzberg		DE	State of Berlin	52.500	13.403	153
+Kreuzberg	Kreizberg	DE	State of Berlin	52.500	13.403	153
+Kreuzberg	Krojcberg	DE	State of Berlin	52.500	13.403	153
+Kreuzberg	krayetsaberga	DE	State of Berlin	52.500	13.403	153
+Cairns	kreyins	AU	Queensland	-16.924	145.766	153
+Kırşehir	krshhr	TR	Kırşehir	39.146	34.164	151
+Kerch	krch	UA	Crimea	45.357	36.475	149
+Kragujevac		RS	Central Serbia	44.017	20.917	147
+Kragujevac	Krabujevac	RS	Central Serbia	44.017	20.917	147
+Kragujevac	Kragiyevac	RS	Central Serbia	44.017	20.917	147
+Kragujevac	Kraguevac	RS	Central Serbia	44.017	20.917	147
+Kragujevac	Kragujevaca	RS	Central Serbia	44.017	20.917	147
+Kragujevac	Kragujevacas	RS	Central Serbia	44.017	20.917	147
+Kragujevac	Krankougievats	RS	Central Serbia	44.017	20.917	147
+Kragujevac	kraghwyyfats	RS	Central Serbia	44.017	20.917	147
+Kragujevac	kragwywats	RS	Central Serbia	44.017	20.917	147
+Kragujevac	kragwywts	RS	Central Serbia	44.017	20.917	147
+Kragujevac	kragwyywach	RS	Central Serbia	44.017	20.917	147
+Krishnanagar		IN	West Bengal	23.406	88.491	146
+Krishnanagar	Krishnagar	IN	West Bengal	23.406	88.491	146
+Krishnanagar	Krishnagar City	IN	West Bengal	23.406	88.491	146
+Krishnanagar	Krishnagiri	IN	West Bengal	23.406	88.491	146
+Krishnanagar	Krishnigar	IN	West Bengal	23.406	88.491	146
+Krishnanagar	krsnanagara	IN	West Bengal	23.406	88.491	146
+Crato	Kratu	BR	Ceará	-7.234	-39.409	139
+Kirdāsah	krdast	EG	Giza	30.031	31.111	138
+Carrollton	krwltwn  tgzas	US	Texas	32.954	-96.890	133
+Crawley	Krolis	GB	England	51.113	-0.183	124
+Crawley	Krouli	GB	England	51.113	-0.183	124
+Presnenskiy	Krasnaja Presnja	RU	Moscow	55.759	37.558	122
+Presnenskiy	Krasnaya Presnya	RU	Moscow	55.759	37.558	122
+Bremerhaven	Kreisfreie Stadt Bremerhaven	DE	Bremen	53.554	8.576	119
+Kristiansand		NO	Agder	58.147	7.996	117
+Kristiansand	Krisjansanna	NO	Agder	58.147	7.996	117
+Kristiansand	Kristiansand S	NO	Agder	58.147	7.996	117
+Kristiansand	Kristiansand Sor	NO	Agder	58.147	7.996	117
+Kristiansand	Kristiansann	NO	Agder	58.147	7.996	117
+Kristiansand	Kryscijansan	NO	Agder	58.147	7.996	117
+Kristiansand	krisi'anasainda	NO	Agder	58.147	7.996	117
+Kristiansand	kristiyanasanda	NO	Agder	58.147	7.996	117
+Kristiansand	krystyansand	NO	Agder	58.147	7.996	117
+Kristiansand	krystyansnd	NO	Agder	58.147	7.996	117
+Kristiansand	krystyansynڈ	NO	Agder	58.147	7.996	117
+Kroonstad		ZA	Free State	-27.650	27.235	117
+Kroonstad	Krunstad	ZA	Free State	-27.650	27.235	117
+Kroonstad	krwnstad	ZA	Free State	-27.650	27.235	117
+Kyzyl	Krasni	RU	Republic of Tyva	51.711	94.438	117
+Kyzyl	Krasnij	RU	Republic of Tyva	51.711	94.438	117
+Kyzyl	Krasny	RU	Republic of Tyva	51.711	94.438	117
+Kyzyl	Krasnyy	RU	Republic of Tyva	51.711	94.438	117
+Khenchela	Krenchela	DZ	Khenchela	35.436	7.143	114
+Chorzów	Krolewska Huta	PL	Silesia	50.306	18.974	113
+Kresek		ID	West Java	-6.131	106.380	110
+Green Bay	kri nbey	US	Wisconsin	44.519	-88.020	105
+Kuala Krai	Krai	MY	Kelantan	5.531	102.199	105
+Zheleznogorsk	Krasnojarsk-26	RU	Krasnoyarsk Krai	56.251	93.531	94
+Zheleznogorsk	Krasnoyarsk-26	RU	Krasnoyarsk Krai	56.251	93.531	94
+Zheleznogorsk	Krasnoyarsk-9	RU	Krasnoyarsk Krai	56.251	93.531	94
+Kribi		CM	South	2.937	9.908	93
+Krasnogorsk		RU	Moscow Oblast	55.819	37.330	93
+Krasnogorsk	Krasnogors'k	RU	Moscow Oblast	55.819	37.330	93
+Krasnogorsk	Krasnogorsk i Moskva oblast	RU	Moscow Oblast	55.819	37.330	93
+Krasnogorsk	Krasnogorska	RU	Moscow Oblast	55.819	37.330	93
+Krasnogorsk	Krasnoqorsk	RU	Moscow Oblast	55.819	37.330	93
+Krasnogorsk	krasnwghwrsk	RU	Moscow Oblast	55.819	37.330	93
+Krasnogorsk	krasnwgwrsk	RU	Moscow Oblast	55.819	37.330	93
+Krasnogorsk	krasnwgwrsk  mskw	RU	Moscow Oblast	55.819	37.330	93
+Grudziądz	kru cxn ts	PL	Kujawsko-Pomorskie	53.484	18.754	93
+Türkmenbaşy	Krasnovodsk	TM	Balkan	40.022	52.955	92
+Türkmenbaşy	Krasnowodsk	TM	Balkan	40.022	52.955	92
+Türkmenbaşy	Krassnowodsk	TM	Balkan	40.022	52.955	92
+Hradec Králové	Kraljicin Gradac	CZ	Hradec Králové Region	50.209	15.833	91
+El Khroub	Kroubs	DZ	Constantine	36.263	6.694	90
+Gatchina	Krasnogvardeysk	RU	Leningradskaya Oblast'	59.576	30.128	90
+Gatchina	Krasnogwardeisk	RU	Leningradskaya Oblast'	59.576	30.128	90
+Cruzeiro do Sul	Kruzejro do Sul	BR	Acre	-7.628	-72.678	89
+Cruzeiro do Sul	Kruzejru-du-Sul	BR	Acre	-7.628	-72.678	89
+Cruzeiro do Sul	Kruzeyru du Sul	BR	Acre	-7.628	-72.678	89
+Cruzeiro do Sul	krwzyrw dw swl	BR	Acre	-7.628	-72.678	89
+Biryulëvo Zapadnoye	Krasny Stroitel'	RU	Moscow	55.587	37.646	89
+Biryulëvo Zapadnoye	Krasnyj Stroitel'	RU	Moscow	55.587	37.646	89
+Biryulëvo Zapadnoye	Krasnyy Stroitel'	RU	Moscow	55.587	37.646	89
+Le Kram	Kram	TN	Tunis Governorate	36.836	10.316	88
+Sarov	Kremlev	RU	Nizhny Novgorod Oblast	54.948	43.315	88
+Kirkland	krklnd  washyngtn	US	Washington	47.681	-122.209	87
+Krasnaya Glinka		RU	Orenburg Oblast	53.738	52.939	86
+Krasnaya Glinka	Krasnaja Glinka	RU	Orenburg Oblast	53.738	52.939	86
+Créteil	Kretej	FR	Île-de-France	48.793	2.466	85
+Créteil	Kretejus	FR	Île-de-France	48.793	2.466	85
+Créteil	krty	FR	Île-de-France	48.793	2.466	85
+Créteil	krytay	FR	Île-de-France	48.793	2.466	85
+Kraljevo		RS	Central Serbia	43.726	20.689	83
+Kraljevo	Kralevas	RS	Central Serbia	43.726	20.689	83
+Kraljevo	Kralevo	RS	Central Serbia	43.726	20.689	83
+Kraljevo	Kralievo	RS	Central Serbia	43.726	20.689	83
+Kraljevo	kralyfw	RS	Central Serbia	43.726	20.689	83
+Kraljevo	kralyyfw	RS	Central Serbia	43.726	20.689	83
+Kraljevo	kralyyww	RS	Central Serbia	43.726	20.689	83
+Cruzeiro	Kruzejru	BR	São Paulo	-22.573	-44.971	83
+Cranston	Kranston	US	Rhode Island	41.780	-71.437	81
+Cranston	Krehnston	US	Rhode Island	41.780	-71.437	81
+Cranston	Krenston	US	Rhode Island	41.780	-71.437	81
+Cranston	kranstwn	US	Rhode Island	41.780	-71.437	81
+Cranston	kranstwn  rwd aylnd	US	Rhode Island	41.780	-71.437	81
+Kropotkin		RU	Krasnodar Krai	45.437	40.570	80
+Kropotkin	Krapotkin	RU	Krasnodar Krai	45.437	40.570	80
+Kropotkin	Kropotkin i Krasnodar kraj	RU	Krasnodar Krai	45.437	40.570	80
+Kropotkin	Kropotkine	RU	Krasnodar Krai	45.437	40.570	80
+Kropotkin	krwbwtkyn	RU	Krasnodar Krai	45.437	40.570	80
+Kropotkin	krwptkyn  krasnwdar	RU	Krasnodar Krai	45.437	40.570	80
+Kropotkin	krwpwtkn	RU	Krasnodar Krai	45.437	40.570	80
+Khrustalnyi	Krasni Luc	UA	Luhansk	48.142	38.924	80
+Khrustalnyi	Krasnij Luch	UA	Luhansk	48.142	38.924	80
+Khrustalnyi	Krasniluch	UA	Luhansk	48.142	38.924	80
+Khrustalnyi	Krasny Luch	UA	Luhansk	48.142	38.924	80
+Khrustalnyi	Krasnyi Luch	UA	Luhansk	48.142	38.924	80
+Khrustalnyi	Krasnyj luch	UA	Luhansk	48.142	38.924	80
+Khrustalnyi	Krasnyy Luch	UA	Luhansk	48.142	38.924	80
+Khrustalnyi	Krassntjlutsch	UA	Luhansk	48.142	38.924	80
+Khrustalnyi	Krasznij Lucs	UA	Luhansk	48.142	38.924	80
+Gurdaspur	krdasfwr	IN	Punjab	32.039	75.403	78
+Karwar	krwar	IN	Karnataka	14.814	74.130	77
+Crewe	Krju	GB	England	53.098	-2.442	76
+Crewe	Kru	GB	England	53.098	-2.442	76
+Crewe	Kruo	GB	England	53.098	-2.442	76
+Crewe	krw  chshr	GB	England	53.098	-2.442	76
+Kruševac		RS	Central Serbia	43.580	21.334	75
+Kruševac	Krousevats	RS	Central Serbia	43.580	21.334	75
+Kruševac	Krusevacas	RS	Central Serbia	43.580	21.334	75
+Kruševac	Krushavac	RS	Central Serbia	43.580	21.334	75
+Kruševac	Krushevac	RS	Central Serbia	43.580	21.334	75
+Kruševac	krwshwas	RS	Central Serbia	43.580	21.334	75
+Kruševac	krwshyfats	RS	Central Serbia	43.580	21.334	75
+Kruševac	krwshywach	RS	Central Serbia	43.580	21.334	75
+Kruševac	krwshywats	RS	Central Serbia	43.580	21.334	75
+Keren	krn	ER	Anseba	15.778	38.451	75
+Sihanoukville	Krong Preah Seihanu	KH	Preah Sihanouk	10.609	103.530	73
+Sihanoukville	Krong Preah Sihanouk	KH	Preah Sihanouk	10.609	103.530	73
+Krathum Baen		TH	Samut Sakhon	13.653	100.260	73
+Krathum Baen	Krathu Baen	TH	Samut Sakhon	13.653	100.260	73
+Krathum Baen	Krathumban	TH	Samut Sakhon	13.653	100.260	73
+Kiryat Gat	kryat chat	IL	Southern District	31.610	34.764	72
+Kiryat Gat	kryat ghat	IL	Southern District	31.610	34.764	72
+Kiryat Gat	kryat jat	IL	Southern District	31.610	34.764	72
+Zelenogorsk	Krasnoyarsk-45	RU	Krasnoyarsk Krai	56.109	94.587	71
+Krishnagiri		IN	Tamil Nadu	12.519	78.214	71
+Krishnagiri	krshnagry	IN	Tamil Nadu	12.519	78.214	71
+Krishnagiri	krsnagiri	IN	Tamil Nadu	12.519	78.214	71
+Cremona	Kremona	IT	Lombardy	45.133	10.021	71
+Cricklewood	krikalavuda	GB	England	51.557	-0.215	65
+Crotone	Kroton	IT	Calabria	39.081	17.128	65
+Crotone	Krotona	IT	Calabria	39.081	17.128	65
+Crotone	Krotonas	IT	Calabria	39.081	17.128	65
+Crotone	Krotone	IT	Calabria	39.081	17.128	65
+Crotone	Krotono	IT	Calabria	39.081	17.128	65
+Crotone	krwtwn	IT	Calabria	39.081	17.128	65
+Crotone	krwtwny	IT	Calabria	39.081	17.128	65
+Sheptytskyi	Krasnipali	UA	Lviv	50.394	24.239	64
+Sheptytskyi	Krisnipolye	UA	Lviv	50.394	24.239	64
+Sheptytskyi	Kristinopol'	UA	Lviv	50.394	24.239	64
+Sheptytskyi	Krvstonopol	UA	Lviv	50.394	24.239	64
+Sheptytskyi	Krystynopol	UA	Lviv	50.394	24.239	64
+Kerpen	krbn	DE	North Rhine-Westphalia	50.870	6.697	64
+Krasnoturinsk		RU	Sverdlovsk Oblast	59.767	60.209	63
+Krasnoturinsk	Krasnotur'insk	RU	Sverdlovsk Oblast	59.767	60.209	63
+Lobnya	Krasnaya Polyana	RU	Moscow Oblast	56.027	37.468	62
+Cristalina	Kristalina	BR	Goiás	-16.768	-47.615	60
+Pokrovsk	Krasnoarmejsk	UA	Donetsk	48.280	37.177	60
+Pokrovsk	Krasnoarmeysk	UA	Donetsk	48.280	37.177	60
+Pokrovsk	Krasnoarmeyskoye	UA	Donetsk	48.280	37.177	60
+Pokrovsk	Krasnoarmiisk	UA	Donetsk	48.280	37.177	60
+Pokrovsk	Krasnoarmijs'k	UA	Donetsk	48.280	37.177	60
+Pokrovsk	Krasnoarmiys'k	UA	Donetsk	48.280	37.177	60
+Pokrovsk	Krassnoarmeiskoje	UA	Donetsk	48.280	37.177	60
+Craigavon	Krejgavon	GB	Northern Ireland	54.447	-6.387	59
+Craigavon	Krejgejvun	GB	Northern Ireland	54.447	-6.387	59
+Craigavon	krygaywn	GB	Northern Ireland	54.447	-6.387	59
+Cruz Alta	Krus-Alta	BR	Rio Grande do Sul	-28.644	-53.606	59
+Cerro de Pasco	krw dh paskw	PE	Pasco	-10.666	-76.253	59
+Kırklareli	krklaryly	TR	Kırklareli	41.735	27.225	58
+Kraaifontein		ZA	Western Cape	-33.848	18.717	58
+Krymsk		RU	Krasnodar Krai	44.926	37.990	58
+Krymsk	Krims'k	RU	Krasnodar Krai	44.926	37.990	58
+Krymsk	Krimsk	RU	Krasnodar Krai	44.926	37.990	58
+Krymsk	Krimskaja	RU	Krasnodar Krai	44.926	37.990	58
+Krymsk	Krimskaya	RU	Krasnodar Krai	44.926	37.990	58
+Krymsk	Kromsk	RU	Krasnodar Krai	44.926	37.990	58
+Krymsk	Krymasko	RU	Krasnodar Krai	44.926	37.990	58
+Krymsk	Krymskaja	RU	Krasnodar Krai	44.926	37.990	58
+Krymsk	Krymskaya	RU	Krasnodar Krai	44.926	37.990	58
+Corvallis	krwlys  awrgn	US	Oregon	44.565	-123.262	56
+Krasnokamensk		RU	Zabaykalskiy (Transbaikal) Kray	50.093	118.032	54
+Krasnokamensk	Krasnakamensk	RU	Zabaykalskiy (Transbaikal) Kray	50.093	118.032	54
+Krasnokamensk	Krasnokamenskas	RU	Zabaykalskiy (Transbaikal) Kray	50.093	118.032	54
+Krasnokamensk	Krasnokamiensk	RU	Zabaykalskiy (Transbaikal) Kray	50.093	118.032	54
+Krasnokamensk	krasnwkamnsk	RU	Zabaykalskiy (Transbaikal) Kray	50.093	118.032	54
+Krasnokamensk	krasnwkamnsk  srzmyn zabaykalsky	RU	Zabaykalskiy (Transbaikal) Kray	50.093	118.032	54
+Chaniá	Kreta	GR	Crete	35.511	24.029	54
+Krasnokamsk		RU	Perm Krai	58.079	55.756	53
+Krasnokamsk	Krasnakamsk	RU	Perm Krai	58.079	55.756	53
+Krasnokamsk	Krasznokamszk	RU	Perm Krai	58.079	55.756	53
+Krasnokamsk	krasnwkamsk	RU	Perm Krai	58.079	55.756	53
+Coronel Oviedo	krnyl awyډw	PY	Caaguazú Department	-25.446	-56.439	51
+Krujë		AL	Durrës County	41.509	19.793	51
+Krujë	Krna	AL	Durrës County	41.509	19.793	51
+Krujë	Kroia	AL	Durrës County	41.509	19.793	51
+Krujë	Kroja	AL	Durrës County	41.509	19.793	51
+Krujë	Kroya	AL	Durrës County	41.509	19.793	51
+Krujë	Krue	AL	Durrës County	41.509	19.793	51
+Krujë	Krueja	AL	Durrës County	41.509	19.793	51
+Krujë	Kruja	AL	Durrës County	41.509	19.793	51
+Krujë	Kruya	AL	Durrës County	41.509	19.793	51
+Krujë	kru'a	AL	Durrës County	41.509	19.793	51
+Krujë	krwh	AL	Durrës County	41.509	19.793	51
+Krujë	krwja	AL	Durrës County	41.509	19.793	51
+Krujë	krwے	AL	Durrës County	41.509	19.793	51
+Phra Nakhon Si Ayutthaya	Krung Kao	TH	Phra Nakhon Si Ayutthaya	14.352	100.577	51
+Kirkcaldy	krkwdy	GB	Scotland	56.117	-3.160	50
+Královské Vinohrady		CZ	Prague	50.074	14.444	49
+Krosno		PL	Subcarpathia	49.689	21.771	48
+Krasnoye Selo		RU	St. Petersburg	59.738	30.089	44
+Krasnyy Sulin		RU	Rostov	47.892	40.072	44
+Krasnoufimsk		RU	Sverdlovsk Oblast	56.614	57.769	43
+Kronstadt		RU	St. Petersburg	59.992	29.776	43
+Kristianstad		SE	Skåne	56.031	14.152	40
+Krian		ID	East Java	-7.410	112.579	39
+Kranj		SI	Urban Municipality of Kranj	46.239	14.356	38
+Kraśnik		PL	Lublin	50.924	22.227	36
+Krishnarājāsāgara		IN	Karnataka	12.440	76.383	36
+Kryukiv		UA	Poltava	49.029	33.438	34
+Kristiine		EE	Harjumaa	59.415	24.709	34
+Kramatorsk		UA	Donetsk	48.731	37.568	34
+Krasnoznamensk		RU	Moscow Oblast	55.595	37.052	34
+Kreuztal		DE	North Rhine-Westphalia	50.968	7.988	32
+Krabi		TH	Krabi	8.073	98.911	31
+Krotoszyn		PL	Greater Poland	51.699	17.437	29
+Krimpen aan den IJssel		NL	South Holland	51.917	4.603	29
+Krasnoarmeyskaya		RU	Krasnodar Krai	45.366	38.212	29
+Kraksaan		ID	East Java	-7.758	113.396	28
+Kroměříž		CZ	Zlín	49.298	17.393	28
+Krč		CZ	Prague	50.042	14.446	27
+Krasnoural’sk		RU	Sverdlovsk Oblast	58.364	60.041	27
+Krishnāpuram		IN	Kerala	9.152	76.523	27
+Krishnarājpet		IN	Karnataka	12.666	76.488	26
+Krasnoarmeysk		RU	Saratov Oblast	51.023	45.697	26
+Krasnoarmeysk		RU	Moscow Oblast	56.100	38.133	26
+Kriens		CH	Lucerne	47.031	8.285	25
+Královo Pole		CZ	South Moravian	49.225	16.590	24
+Krolevets		UA	Sumy	51.552	33.380	24
+Kristiansund		NO	Møre og Romsdal	63.110	7.728	24
+Kroya		ID	Central Java	-7.633	109.246	23
+Krychaw		BY	Mogilev	53.719	31.714	23
+Krnov		CZ	Moravian-Silesian Region	50.090	17.704	22
+Kreuzlingen		CH	Thurgau	47.651	9.175	22
+Krzyki-Partynice		PL	Lower Silesia	51.064	17.002	21
+Kremenets		UA	Ternopil	50.099	25.728	21
+Kriva Palanka		MK	Kriva Palanka	42.202	22.334	21
+Krestovskiy ostrov		RU	Leningradskaya Oblast'	59.971	30.258	20
+Kratié		KH	Kratie	12.488	106.019	20
+Kröpeliner-Tor-Vorstadt		DE	Mecklenburg-Vorpommern	54.088	12.115	20
+Kröpeliner-Tor-Vorstadt	Kroepeliner-Tor-Vorstadt	DE	Mecklenburg-Vorpommern	54.088	12.115	20
+Krasnystaw		PL	Lublin	50.985	23.174	20
+Kruisfontein		ZA	Eastern Cape	-34.003	24.731	19
+Krasyliv		UA	Khmelnytskyi	49.654	26.972	19
+Kristinehamn		SE	Värmland	59.310	14.108	19
+Krapkowice		PL	Opole Voivodeship	50.475	17.965	18
+Kriel		ZA	Mpumalanga	-26.250	29.260	18
+Kronach		DE	Bavaria	50.240	11.333	18
+Krasnovishersk		RU	Perm Krai	60.407	57.083	18
+Kreminna		UA	Luhansk	49.048	38.216	18
+Krämpfervorstadt		DE	Thuringia	50.985	11.058	18
+Krämpfervorstadt	Kraempfervorstadt	DE	Thuringia	50.985	11.058	18
+Kronberg		DE	Hesse	50.181	8.513	18
+Kronberg Tal		DE	Hesse	50.179	8.504	18
+Kralupy nad Vltavou		CZ	Central Bohemia	50.241	14.311	17
+Kretinga		LT	Klaipėda County	55.889	21.244	17
+Krommenie		NL	North Holland	52.499	4.763	17
+Krasnoobsk		RU	Novosibirsk Oblast	54.920	82.991	17
+Kranzadougou		CI	Montagnes	6.485	-7.201	17
+Krasnogvardeyskoye		RU	Stavropol Kray	45.845	41.517	16
+Krems an der Donau		AT	Lower Austria	48.409	15.614	15
+Krasnyy Kut		RU	Saratov Oblast	50.950	46.969	15
+Kruibeke		BE	Flanders	51.170	4.314	15
+Krasnohorivka		UA	Donetsk	48.005	37.507	15
+Krylovskaya		RU	Krasnodar Krai	46.321	39.970	15
+Kraichtal		DE	Baden-Wurttemberg	49.146	8.733	14
+Krasnoslobodsk		RU	Volgograd Oblast	48.707	44.577	14
+Krālapur		IN	Jammu and Kashmir	34.000	74.813	14
+Krupka		CZ	Ústí nad Labem Region	50.684	13.858	14
+Krasnokumskoye		RU	Stavropol Kray	44.178	43.502	14
+Krasnogorskiy		RU	Chelyabinsk	54.602	61.231	14
+Kranuan		TH	Khon Kaen	16.707	103.079	13
+Krishnasamudram		IN	Tamil Nadu	10.786	78.800	13
+Krzyki		PL	Lower Silesia	51.071	16.995	13
+Krymskyi		UA	Crimea	45.054	35.374	13
+Kraainem		BE	Flanders	50.862	4.469	13
+Krumbach		DE	Bavaria	48.242	10.363	13
+Krynica-Zdrój		PL	Lesser Poland	49.422	20.959	12
+Krosno Odrzańskie		PL	Lubusz	52.055	15.099	12
+Kranichstein		DE	Hesse	49.905	8.681	12
+Kremenki		RU	Kaluga Oblast	54.886	37.120	12
+Kronshagen		DE	Schleswig-Holstein	54.337	10.082	12
+Kraskovo		RU	Moscow Oblast	55.658	37.980	12
+Krasnozavodsk		RU	Moscow Oblast	56.448	38.215	12
+Krasnobrodskiy		RU	Kuzbass	54.158	86.449	12
+Krim Krim		TD	Logone Occidental	8.972	15.804	11
+Krasnyy Yar		RU	Astrakhan Oblast	46.532	48.345	11
+Krishnarayapuram		IN	Tamil Nadu	10.956	78.283	11
+Krasnoslobodsk		RU	Mordoviya Republic	54.425	43.786	11
+Králův Dvůr		CZ	Central Bohemia	49.950	14.034	11
+Kriftel		DE	Hesse	50.084	8.470	11
+Kralendijk		BQ	Bonaire	12.150	-68.267	11
+Križevci		HR	Koprivnica-Križevci	46.022	16.543	11
+Krasnoyilsk		UA	Chernivtsi	48.019	25.560	10
+Krasnozërskoye		RU	Novosibirsk Oblast	53.986	79.240	10
+Kratovo		MK	Kratovo	42.079	22.182	10
+Krasnyy Oktyabr’		RU	Vladimir Oblast	56.117	38.883	10
+Krzeszowice		PL	Lesser Poland	50.142	19.632	10
+Kresttsy		RU	Novgorod Oblast	58.248	32.518	10
+Kruszwica		PL	Kujawsko-Pomorskie	52.676	18.331	9
+Krasnaya Gorbatka		RU	Vladimir Oblast	55.877	41.755	9
+Krasnogvardeyskoye		RU	Adygeya Republic	45.132	39.574	9
+Krivodanovka		RU	Novosibirsk Oblast	55.088	82.655	9
+Krushnanandapur		IN	Odisha	20.359	86.261	9
+Kryzhopil		UA	Vinnytsia	48.382	28.868	9
+Krompachy		SK	Košice Region	48.914	20.875	9
+Krichim		BG	Plovdiv	42.050	24.467	9
+Krupki		BY	Minsk	54.318	29.137	8
+Kruishoutem		BE	Flanders	50.902	3.526	8
+Kregbé		CI	Comoé District	6.972	-3.984	8
+Krasnokholmskiy		RU	Bashkortostan Republic	55.987	55.047	8
+Krasnokutsk		UA	Kharkiv	50.066	35.163	8
+Krasnoye-na-Volge		RU	Kostroma Oblast	57.515	41.239	8
+Krasnaya Yaruga		RU	Belgorod Oblast	50.802	35.658	8
+Krasavino		RU	Vologda Oblast	60.962	46.483	8
+Krapivinskiy		RU	Kuzbass	55.003	86.800	8
+Krasnopillya		UA	Sumy	50.774	35.256	8
+Kressbronn am Bodensee		DE	Baden-Wurttemberg	47.598	9.597	8
+Krasnaya Polyana		RU	Kirov Oblast	56.242	51.144	8
+Krinjabo		CI	Comoé District	5.397	-3.214	8
+Krutinka		RU	Omsk Oblast	56.006	71.508	8
+Krasnyy Yar		RU	Volgograd Oblast	50.697	44.728	8
+Krasnyy Yar		RU	Samara Oblast	53.498	50.392	8
+Kronenwetter		US	Wisconsin	44.822	-89.590	8
+Kryve Ozero		UA	Mykolaiv	47.948	30.347	8
+Kremmen		DE	Brandenburg	52.762	13.025	8
+Krailling		DE	Bavaria	48.100	11.400	8
+Krupina		SK	Banská Bystrica Region	48.355	19.065	8
+Krasnopavlivka		UA	Kharkiv	49.137	36.320	7
+Kripenskyi		UA	Luhansk	48.077	39.058	7
+Krasnosel’skiy		RU	Krasnodar Krai	45.392	40.608	7
+Kráľovský Chlmec		SK	Košice Region	48.423	21.979	7
+Kreiensen		DE	Lower Saxony	51.854	9.965	7
+Krishnapur		IN	West Bengal	22.670	88.269	7
+Krasnye Baki		RU	Nizhny Novgorod Oblast	57.131	45.160	7
+Krasnozatonskiy		RU	Komi	61.676	50.979	7
+Krasnosel’skiy		BY	Grodnenskaya	53.265	24.424	7
+Krugloye		BY	Mogilev	54.253	29.796	7
+Krýa Vrýsi		GR	Central Macedonia	40.687	22.305	7
+Kruununhaka		FI	Uusimaa	60.172	24.957	7
+Kromy		RU	Oryol oblast	52.688	35.767	7
+Krasnogorskiy		RU	Mariy-El Republic	56.153	48.326	7
+Kremsmünster		AT	Upper Austria	48.053	14.129	7
+Kremsmünster	Kremsmuenster	AT	Upper Austria	48.053	14.129	7
+Krško		SI	Urban Municipality of Krško	45.959	15.492	7
+Krylovskaya		RU	Krasnodar Krai	46.110	39.303	7
+Krasnyy Chikoy		RU	Zabaykalskiy (Transbaikal) Kray	50.364	108.756	7
+Kratovo		RU	Moscow Oblast	55.597	38.177	7
+Krāslava		LV	Krāslava Municipality	55.895	27.168	7
+Kravaře		CZ	Moravian-Silesian Region	49.932	18.005	7
+Krutaya Gorka		RU	Omsk Oblast	55.365	73.223	7
+Kranshoek		ZA	Western Cape	-34.088	23.283	7
+Krasnogorskoye		RU	Altai Krai	52.298	86.198	7
+Krustpils		LV	Jēkabpils Municipality	56.511	25.861	7
+Kramfors		SE	Västernorrland	62.932	17.776	7
+Krásno nad Kysucou		SK	Žilina Region	49.396	18.834	7
+Krasnaya Gora		RU	Bryansk Oblast	52.999	31.602	6
+Kraslice		CZ	Carlsbad Region	50.324	12.517	6
+Kropp		DE	Schleswig-Holstein	54.412	9.508	6
+Kronoby		FI	Ostrobothnia	63.729	23.034	6
+Krzyż Wielkopolski		PL	Greater Poland	52.881	16.011	6
+Krasnyye Barrikady		RU	Astrakhan Oblast	46.205	47.853	6
+Krasnohirka		UA	Donetsk	48.705	37.562	6
+Krasne		UA	Lviv	49.914	24.615	6
+Kristinestad		FI	Ostrobothnia	62.274	21.376	6
+Krasnyy Kholm		RU	Tver Oblast	58.062	37.120	6
+Krasnapollye		BY	Mogilev	53.336	31.401	6
+Krasnokholm		RU	Orenburg Oblast	51.598	54.157	6
+Krivosheino		RU	Tomsk Oblast	57.343	83.924	6
+Krivogashtani		MK	Krivogashtani	41.336	21.333	6
+Krasnoturansk		RU	Krasnoyarsk Krai	54.316	91.568	6
+Kreuzokoué		CI	Goh-Djiboua	6.072	-5.444	6
+Krasnomayskiy		RU	Tver Oblast	57.619	34.410	6
+Kronau		DE	Baden-Wurttemberg	49.222	8.631	6
+Krasnoshchekovo		RU	Altai Krai	51.671	82.729	5
+Krokroum		CI	Lagunes District	5.211	-5.409	5
+Krasnoarmeyskoye		RU	Samara Oblast	52.720	50.031	5
+Krotovka		RU	Samara Oblast	53.286	51.169	5
+Krasnorichenske		UA	Luhansk	49.219	38.210	5
+Krasnyy Yar		RU	Omsk Oblast	55.242	72.926	5
+Kryonéri		GR	Attica	38.137	23.831	5
+Kreuzau		DE	North Rhine-Westphalia	50.747	6.491	5
+Krasnolesnyy		RU	Voronezh Oblast	51.883	39.577	5
+Krumovgrad		BG	Kardzhali	41.471	25.655	5
+Kropachëvo		RU	Chelyabinsk	55.011	57.990	5
+Krusevo		MK	Krushevo	41.369	21.249	5
+Krasnoyarskaya		RU	Rostov	47.650	42.044	5
+Krasnosilka		UA	Odesa	46.623	30.770	5
+Kragerø		NO	Telemark	58.869	9.415	5
+Krakeel		NL	Drenthe	52.723	6.511	5
+Kranenburg		DE	North Rhine-Westphalia	51.783	6.017	5
+Krokek		SE	Östergötland	58.672	16.367	5
+Krauchenwies		DE	Baden-Wurttemberg	48.017	9.248	5
+Krzemieniewo		PL	Greater Poland	51.859	16.834	5
+Krum		US	Texas	33.262	-97.238	5
+Krautheim		DE	Baden-Wurttemberg	49.388	9.636	5
+Krasnyy Bor		RU	Leningradskaya Oblast'	59.682	30.668	5
+Krasnoborsk		RU	Arkhangelskaya	61.558	45.934	5
+Krumë		AL	Kukës County	42.197	20.413	5
+Kremnica		SK	Banská Bystrica Region	48.705	18.918	5
+Krasnokamensk		RU	Krasnoyarsk Krai	54.334	93.259	5
+Krasnogvardeyskiy		RU	Sverdlovsk Oblast	57.379	62.320	5
+Krông Klang		VN	Quang Tri	16.689	106.887	5
+Kremastí		GR	South Aegean	36.410	28.119	5
+Krośniewice		PL	Łódź Voivodeship	52.256	19.170	5
+Krasnogorodsk		RU	Pskov Oblast	56.834	28.299	5
+Kreischa		DE	Saxony	50.945	13.755	5
+Krynychna		UA	Donetsk	48.128	38.026	5
+Krasnogorskoye		RU	Udmurtiya Republic	57.705	52.500	5
+Krzepice		PL	Silesia	50.971	18.729	4
+Krym		RU	Rostov	47.304	39.516	4
+Kraftsdorf		DE	Thuringia	50.876	11.929	4
+Krynychne		UA	Odesa	45.538	28.666	4
+Krang Pongro		KH	Phnom Penh	11.447	104.803	4
+Krasyukovskaya		RU	Rostov	47.552	40.109	4
+Krasnoarmeyskoye		RU	Chuvash Republic	55.768	47.172	4
+Krutikha		RU	Altai Krai	53.960	81.210	4
+Krapina		HR	Krapina-Zagorje	46.161	15.874	4
+Krasnyy Kommunar		RU	Orenburg Oblast	51.964	55.367	4
+Krooswijk		NL	North Brabant	51.647	4.592	4
+Kraiburg am Inn		DE	Bavaria	48.182	12.431	4
+Kresna		BG	Blagoevgrad	41.733	23.150	4
+Králíky		CZ	Pardubice Region	50.084	16.761	4
+Krasnyy Oktyabr’		RU	Kurgan Oblast	55.657	64.813	4
+Krasnaya Gorka		RU	Bashkortostan Republic	55.193	56.674	4
+Krylbo		SE	Dalarna	60.133	16.217	4
+Krobia		PL	Greater Poland	51.774	16.982	4
+Krasnyye Tkachi		RU	Yaroslavl Oblast	57.493	39.756	4
+Kröpelin		DE	Mecklenburg-Vorpommern	54.071	11.795	4
+Kröpelin	Kroepelin	DE	Mecklenburg-Vorpommern	54.071	11.795	4
+Krostitz		DE	Saxony	51.462	12.454	4
+Krasnoye		RU	Lipetsk Oblast	52.863	38.785	4
+Krasnaya Polyana		RU	Krasnodar Krai	43.680	40.204	4
+Kranídi		GR	Peloponnese	37.380	23.160	4
+Krasnoyarka		RU	Omsk Oblast	55.333	73.117	4
+Krauschwitz		DE	Saxony	51.522	14.712	4
+Krynychky		UA	Dnipropetrovsk	48.374	34.462	4
+Krasnovka		RU	Rostov	48.818	40.092	4
+Krynychne		UA	Luhansk	47.956	39.738	4
+Krk		HR	Primorje-Gorski Kotar	45.027	14.575	4
+Kroukroubo		CI	Lacs District	6.615	-5.290	4
+Krasnoyarskaya		RU	Rostov	47.495	42.186	4
+Kreuzwertheim		DE	Bavaria	49.768	9.518	4
+Kruft		DE	Rheinland-Pfalz	50.383	7.333	4
+Krasnogvardeyets		RU	Orenburg Oblast	52.680	52.364	4
+Krasnorechenskiy		RU	Primorye	44.627	135.353	4
+Kranichfeld		DE	Thuringia	50.854	11.201	4
+Krupanj		RS	Central Serbia	44.366	19.362	4
+Krasnaya Polyana		RU	Rostov	46.113	41.502	4
+Krasnoznamensk		RU	Kaliningrad Oblast	54.942	22.490	4
+Krasnoarmeyskiy		RU	Rostov	47.011	42.207	4
+Kreuth		DE	Bavaria	47.641	11.745	4
+Krościenko Wyżne		PL	Subcarpathia	49.679	21.829	4
+Krásná Lípa		CZ	Ústí nad Labem Region	50.913	14.510	4
+Krivodol		BG	Vratsa	43.374	23.484	4
+Krasnogorskiy		KZ	Aqmola	52.246	66.521	4
+Krajenka		PL	Greater Poland	53.298	16.991	4
+Kralenriede		DE	Lower Saxony	52.307	10.528	4
+Kryva		UA	Zakarpattia	48.027	23.712	4
+Kryukivschina		UA	Kyiv Oblast	50.372	30.369	4
+Krasnoye		RU	Krasnodar Krai	46.736	39.566	4
+Krasne		PL	Subcarpathia	50.056	22.086	4
+Krościenko nad Dunajcem		PL	Lesser Poland	49.441	20.426	4
+Krakow am See		DE	Mecklenburg-Vorpommern	53.651	12.267	3
+Kralovice		CZ	Plzeň Region	49.982	13.487	3
+Krohon		CI	Bas-Sassandra District	5.391	-6.463	3
+Krasnoye		RU	Kuzbass	54.607	85.390	3
+Krumpendorf		AT	Carinthia	46.625	14.217	3
+Krasnogorsk		RU	Sakhalin Oblast	48.412	142.093	3
+Krasnyy Oktyabr’		RU	Saratov Oblast	51.540	45.704	3
+Krasnyi Yar		UA	Luhansk	48.655	39.404	3
+Krechevitsy		RU	Novgorod Oblast	58.617	31.401	3
+Kruglolesskoye		RU	Stavropol Kray	44.659	42.814	3
+Kribléguhé		CI	Sassandra-Marahoue	6.794	-6.241	3
+Krasnyy Kurgan		RU	Karachayevo-Cherkesiya Republic	43.942	42.611	3
+Krasnoyarskiy		RU	Orenburg Oblast	51.965	59.897	3
+Kremikovtsi		BG	Sofia-Capital	42.783	23.500	3
+Kraczkowa		PL	Subcarpathia	50.038	22.168	3
+Krieglach		AT	Styria	47.547	15.562	3
+Kryzhanivka		UA	Odesa	46.563	30.795	3
+Krölpa		DE	Thuringia	50.677	11.538	3
+Krasnyy Tkach		RU	Moscow Oblast	55.472	39.080	3
+Krishnapur		BD	Mymensingh Division	24.691	91.223	3
+Kritzmow		DE	Mecklenburg-Vorpommern	54.052	12.053	3
+Krasnyy Yar		RU	Tomsk Oblast	57.127	84.530	3
+Krasnaya Poyma		RU	Moscow Oblast	55.001	39.080	3
+Kreva		BY	Grodnenskaya	54.312	26.292	3
+Krasna		UA	Ivano-Frankivsk	48.575	24.696	3
+Krasnyy Yar		RU	Saratov Oblast	51.629	46.422	3
+Krasnaya Polyana		RU	Krasnodar Krai	45.055	41.103	3
+Krasnyy Gulyay		RU	Ulyanovsk	54.028	48.333	3
+Krasnobród		PL	Lublin	50.546	23.213	3
+Krepuska Géza-telep		HU	Budapest	47.412	19.200	3
+Krasnotorka		UA	Donetsk	48.685	37.530	3
+Krasnogorskiy		RU	Kuzbass	54.547	86.281	3
+Křemže		CZ	South Bohemian Region	48.905	14.306	3
+Krasnyi Kut		UA	Luhansk	48.201	38.798	3
+Krugloozërnoye		KZ	West Kazakhstan	51.082	51.291	3
+Krasna		UA	Zakarpattia	48.230	23.944	3
+Krasnyye Chetai		RU	Chuvash Republic	55.689	46.139	3
+Krinídes		GR	East Macedonia and Thrace	41.014	24.296	3
+Kryva		UA	Zakarpattia	48.172	23.236	3
+Krasnaye		BY	Minsk	54.244	27.076	3
+Krasne		UA	Kherson	46.132	32.772	3
+Kruunuvuorenranta		FI	Uusimaa	60.167	25.019	3
+Krčedin		RS	Vojvodina	45.139	20.133	3
+Kran		BG	Stara Zagora	42.667	25.383	3
+Krásnohorské Podhradie		SK	Košice Region	48.653	20.599	3
+Krasna Zor'ka		UA	Crimea	45.134	34.040	3
+Krikoréa I		CI	Sassandra-Marahoue	6.724	-6.631	3
+Kryve Ozero Druhe		UA	Mykolaiv	47.930	30.349	3
+Krozalié		CI	Montagnes	6.853	-8.145	3
+Krychovo		UA	Zakarpattia	48.191	23.571	3
+Kriebstein		DE	Saxony	51.044	13.015	3
+Krynki		PL	Podlasie	53.264	23.773	3
+Krókos		GR	West Macedonia	40.263	21.818	3
+Krzemienica		PL	Subcarpathia	50.062	22.181	3
+Kritzendorf		AT	Lower Austria	48.329	16.300	3
+Krofensou		CI	Vallée du Bandama District	7.943	-5.243	3
+Kritsá		GR	Crete	35.158	25.645	3
+Kremperheide		DE	Schleswig-Holstein	53.887	9.478	3
+Krupski Młyn		PL	Silesia	50.573	18.623	3
+Krousón		GR	Crete	35.231	24.983	3
+Kremidivka		UA	Odesa	46.734	30.785	3
+Krasnaya Gorka		RU	Nizhny Novgorod Oblast	55.387	46.109	2
+Krajišnik		RS	Vojvodina	45.453	20.730	2
+Krížová Ves		SK	Prešov Region	49.190	20.486	2
+Krempe		DE	Schleswig-Holstein	53.837	9.490	2
+Krasnaya Pahra		RU	Moscow	55.432	37.270	2
+Kryry		CZ	Ústí nad Labem Region	50.174	13.427	2
+Kraljevica		HR	Primorje-Gorski Kotar	45.274	14.568	2
+Krestovo-Gorodishche		RU	Ulyanovsk	54.184	48.623	2
+Krmelín		CZ	Moravian-Silesian Region	49.729	18.235	2
+Krasnyy Bereg		BY	Mogilev	53.329	30.193	2
+Krasnoye		RU	Belgorod Oblast	50.933	38.681	2
+Krasnyy Klyuch		RU	Bashkortostan Republic	55.386	56.653	2
+Krauchthal		CH	Bern	47.010	7.566	2
+Kraskino		RU	Primorye	42.711	130.780	2
+Kröv		DE	Rheinland-Pfalz	49.983	7.083	2
+Krumbach Markt		AT	Lower Austria	47.522	16.194	2
+Krakeelrivier		ZA	Eastern Cape	-33.817	23.736	2
+Kráľová pri Senci		SK	Bratislava Region	48.196	17.450	2
+Kravassou		CI	Lacs District	6.261	-4.715	2
+Krombach		DE	Bavaria	50.083	9.206	2
+Krhová		CZ	Zlín	49.488	18.003	2
+Krzanowice		PL	Silesia	50.018	18.123	2
+Krokeés		GR	Peloponnese	36.883	22.547	2
+Kromberk		SI	Urban Municipality of Nova Gorica	45.961	13.666	2
+Krivtsovo		RU	Moscow Oblast	56.150	36.883	2
+Krémouyé		CI	Bas-Sassandra District	4.876	-6.721	2
+Krün		DE	Bavaria	47.505	11.279	2
+Krün	Kruen	DE	Bavaria	47.505	11.279	2
+Krobopa		CI	Goh-Djiboua	6.333	-5.961	2
+Kraljevec Kupinečki		HR	Zagreb	45.683	15.850	2
+Krizabayo		CI	Sassandra-Marahoue	6.405	-6.372	2
+Křelov-Břuchotín		CZ	Olomouc Region	49.613	17.191	2
+Krzyżanowice		PL	Silesia	49.982	18.268	2
+Krabalilié		CI	Goh-Djiboua	5.915	-5.868	2
+Krebs		US	Oklahoma	34.928	-95.716	2
+Krokom		SE	Jämtland	63.326	14.449	2
+Kriel Power Station		ZA	Mpumalanga	-26.275	29.172	2
+Krutoiarivka		UA	Odesa	46.357	29.821	2
+Kripayo		CI	Goh-Djiboua	6.110	-6.106	2
+Krzczonów		PL	Lesser Poland	49.738	19.918	2
+Krzyszkowice		PL	Lesser Poland	49.883	19.923	2
+Kruhlyk		UA	Chernivtsi	48.371	26.449	2
+Kröslin		DE	Mecklenburg-Vorpommern	54.117	13.751	2
+Kröslin	Kroeslin	DE	Mecklenburg-Vorpommern	54.117	13.751	2
+Kréstena		GR	West Greece	37.592	21.620	2
+Křižanov		CZ	Vysocina	49.389	16.110	2
+Kráľová nad Váhom		SK	Nitra Region	48.169	17.842	2
+Krymskoye		UA	Crimea	45.188	33.801	2
+Krymne		UA	Volyn	51.511	24.275	2
+Kranskop		ZA	KwaZulu-Natal	-28.967	30.867	2
+Krasnaya Zarya		RU	Oryol oblast	52.785	37.687	2
+Krośnice		PL	Lower Silesia	51.476	17.359	2
+Krížovany nad Dudváhom		SK	Trnava Region	48.333	17.667	2
+Kruisland		NL	North Brabant	51.569	4.410	2
+Kropotkin		RU	Irkutsk Oblast	58.509	115.322	2
+Krymskaya Roza		UA	Crimea	45.058	34.356	2
+Kramerhof		DE	Mecklenburg-Vorpommern	54.354	13.054	2
+Křenovice		CZ	South Moravian	49.142	16.829	2
+Kronburg		DE	Bavaria	47.904	10.157	2
+Krosno		PL	Greater Poland	52.224	16.833	2
+Krushari		BG	Dobrich	43.817	27.756	2
+Kralice na Hané		CZ	Olomouc Region	49.463	17.180	2
+Kramsk		PL	Greater Poland	52.265	18.424	2
+Kroczyce		PL	Silesia	50.562	19.570	2
+Kroppenstedt		DE	Saxony-Anhalt	51.942	11.308	2
+Kremsdorf		AT	Upper Austria	48.200	14.262	2
+Krummennaab		DE	Bavaria	49.833	12.100	2
+Krugerville		US	Texas	33.282	-96.991	2
+Krauthausen		DE	Thuringia	51.017	10.267	2
+Krasnyi Mak		UA	Crimea	44.642	33.781	2
+Krymske		UA	Luhansk	48.752	38.792	2
+Krakowiec-Górki Zachodnie		PL	Pomerania	54.361	18.751	2
+Kridakozahio		CI	Sassandra-Marahoue	6.354	-6.216	2
+Krucemburk		CZ	Vysocina	49.688	15.852	2
+Krzywiń		PL	Greater Poland	51.963	16.820	2
+Kronstorf		AT	Upper Austria	48.143	14.463	2
+Krzeszów		PL	Lesser Poland	49.759	19.489	2
+Krasnofarfornyy		RU	Novgorod Oblast	59.136	31.850	2
+Križ		HR	Zagreb County	45.665	16.523	2
+Kremenchug-Konstantinovskoye		RU	Kabardino-Balkariya Republic	43.794	43.648	2
+Kraszewice		PL	Greater Poland	51.519	18.220	2
+Krautergersheim		FR	Grand Est	48.476	7.567	2
+Kromsdorf		DE	Thuringia	51.000	11.367	2
+Kryva Balka		UA	Odesa	46.191	29.894	2
+Krainykovo		UA	Zakarpattia	48.119	23.445	2
+Krikouma		CI	Montagnes	7.407	-7.497	2
+Krigambo		CI	Sassandra-Marahoue	7.135	-5.806	2
+Krastë		AL	Dibër County	41.423	20.205	2
+Krummesse		DE	Schleswig-Holstein	53.781	10.642	2
+Kroufian		CI	Lagunes District	5.518	-4.528	2
+Kruså		DK	South Denmark	54.851	9.401	2
+Krzeszów		PL	Lower Silesia	50.734	16.070	2
+Krutyi Bereh		UA	Poltava	49.620	34.597	2
+Krymka		UA	Crimea	45.705	34.188	2
+Kramarzówka		PL	Subcarpathia	49.860	22.501	2
+Krzywaczka		PL	Lesser Poland	49.894	19.832	2
+Krupske		UA	Lviv	49.463	24.031	1
+Kryva Balka		UA	Mykolaiv	46.958	31.810	1
+Krasnyy Profintern		RU	Yaroslavl Oblast	57.745	40.435	1
+Krzczonów		PL	Lublin	51.007	22.711	1
+Kremmling		US	Colorado	40.059	-106.389	1
+Krakovany		SK	Trnava Region	48.612	17.752	1
+Krzeczów		PL	Lesser Poland	49.989	20.488	1
+Krummenau		CH	Saint Gallen	47.248	9.171	1
+Krasnyy Luch		RU	Pskov Oblast	57.067	30.090	1
+Krest’yanovka		UA	Crimea	45.723	33.939	1
+Kraggenburg		NL	Flevoland	52.663	5.900	1
+Krasnogvardeyskoye		UA	Crimea	45.183	34.951	1
+Kranjska Gora		SI	Municipality of Kranjska Gora	46.457	13.778	1
+Krośnica		PL	Lesser Poland	49.448	20.340	1
+Krzeszyce		PL	Lubusz	52.583	15.007	1
+Krzywda		PL	Lublin	51.795	22.200	1
+Krzyżowa		PL	Silesia	49.592	19.345	1
+Krzęcin		PL	Lesser Poland	49.943	19.742	1
+Krouna		CZ	Pardubice Region	49.772	16.027	1
+Krasne		UA	Odesa	46.118	29.246	1
+Křešice		CZ	Ústí nad Labem Region	50.523	14.214	1
+Kruhloozerka		UA	Kherson	46.131	32.393	1
+Krapivna		RU	Tula Oblast	53.942	37.157	1
+Kropstädt		DE	Saxony-Anhalt	51.963	12.745	1
+Kropstädt	Kropstaedt	DE	Saxony-Anhalt	51.963	12.745	1
+Kryspinów		PL	Lesser Poland	50.044	19.798	1
+Křinec		CZ	Central Bohemia	50.264	15.138	1
+Kryry		PL	Silesia	50.017	18.806	1
+Kraniá Elassónas		GR	Thessaly	39.951	21.971	1
+Krivaya Ruda		UA	Poltava	49.200	33.717	1
+Kryva Ruda		UA	Poltava	49.513	32.984	1
+Krynica Morska		PL	Pomerania	54.381	19.444	1
+Kretzschau		DE	Saxony-Anhalt	51.050	12.067	1
+Kruty		UA	Chernihiv Oblast	51.060	32.106	1
+Krynychanske		UA	Luhansk	48.591	38.753	1
+Krasica		HR	Primorje-Gorski Kotar	45.310	14.556	1
+Kríkellos		GR	West Greece	38.945	21.179	1
+Krinjabo		CI	Lacs District	7.251	-3.975	1
+Křepice		CZ	South Moravian	49.000	16.720	1
+Krasnopol		PL	Podlasie	54.116	23.205	1
+Krasnosielc		PL	Mazovia	53.034	21.157	1
+Kryvichy		BY	Minsk	54.713	27.289	1
+Krivaja		RS	Central Serbia	44.550	19.592	1
+Krumvíř		CZ	South Moravian	48.989	16.910	1
+Krušopek		MK	Grad Skopje	41.997	21.344	1
+Kragbron		ZA	Free State	-26.908	27.887	1
+Kropyvna		UA	Cherkasy	49.636	32.165	1
+Krapinske Toplice		HR	Krapina-Zagorje	46.093	15.843	1
+Krupa na Vrbasu		BA	Srpska	44.619	17.144	1
+Krithiá		GR	Central Macedonia	40.842	22.983	1
+Krutky		UA	Cherkasy	49.565	32.220	1
+Kremenchuky		UA	Khmelnytskyi	49.807	26.977	1
+Krasňany		SK	Žilina Region	49.215	18.887	1
+Krasnyy Yar		RU	Altai Krai	52.358	85.338	1
+Krotoshyn		UA	Lviv	49.750	24.083	1
+Krymka		UA	Mykolaiv	47.938	30.765	1
+Krotz Springs		US	Louisiana	30.537	-91.753	1
+Krasnoznamenka		UA	Crimea	45.287	34.000	1
+Kriebitzsch		DE	Thuringia	51.023	12.333	1
+Krasne		UA	Mykolaiv	46.823	31.396	1
+Krasnyy Oktyabr’		RU	Vladimir Oblast	56.103	41.384	1
+Krickenbach		DE	Rheinland-Pfalz	49.367	7.667	1
+Krissérahio		CI	Goh-Djiboua	6.227	-6.154	1
+Krrabë		AL	Tirana	41.216	19.971	1
+Kruhliakivka		UA	Kharkiv	49.529	37.715	1
+Krottendorf bei Ligist		AT	Styria	47.010	15.214	1
+Krakovets		UA	Lviv	49.959	23.159	1
+Krasnokamyanka		UA	Crimea	44.924	35.075	1
+Kruisberg		NL	Limburg	50.942	5.965	1
+Krasna Luka		UA	Poltava	50.440	33.976	1
+Krasnoflotskoye		UA	Crimea	45.316	34.948	1
+Krumpa		DE	Saxony-Anhalt	51.297	11.844	1
+Krebeck		DE	Lower Saxony	51.583	10.117	1
+Krumnussbaum		AT	Lower Austria	48.209	15.162	1
+Krog		SI	Urban Municipality of Murska Sobota	46.638	16.141	1
+Kröppelshagen-Fahrendorf		DE	Schleswig-Holstein	53.490	10.317	1
+Kröppelshagen-Fahrendorf	Kroeppelshagen-Fahrendorf	DE	Schleswig-Holstein	53.490	10.317	1
+Krasocin		PL	Świętokrzyskie	50.889	20.119	1
+Krakro		CI	Zanzan District	7.531	-3.148	1
+Krumegg		AT	Styria	47.021	15.631	1
+Kriegstetten		CH	Solothurn	47.174	7.598	1
+Kriegsfeld		DE	Rheinland-Pfalz	49.710	7.917	1
+Krumbach		AT	Vorarlberg	47.483	9.936	1
+Kráľovičove Kračany		SK	Trnava Region	47.985	17.551	1
+Kraubath an der Mur		AT	Styria	47.300	14.933	1
+Kruklanki		PL	Warmia-Masuria	54.089	21.922	1
+Kryvushi		UA	Poltava	49.093	33.348	1
+Kremenivka		UA	Donetsk	47.334	37.479	1
+Krásná Hora nad Vltavou		CZ	Central Bohemia	49.605	14.277	1
+Krani		MK	Resen	40.939	21.109	1
+Krasnopillya		UA	Mykolaiv	46.863	31.249	1
+Krasna Talivka		UA	Luhansk	48.863	39.847	1
+Krou Okoukro		CI	Lacs District	7.358	-5.025	1
+Krutenky		UA	Chernivtsi	48.373	26.548	1
+Křenice		CZ	Central Bohemia	50.031	14.669	1
+Krasnolissya		UA	Crimea	44.833	34.231	1
+Krasenivka		UA	Cherkasy	49.822	32.395	1
+Kruth		FR	Grand Est	47.931	6.965	1
+Krasnokamyanka		UA	Crimea	44.564	34.289	1
+Krasnaya Polyana		UA	Crimea	45.482	32.938	1
+Kristein		AT	Upper Austria	48.217	14.450	1
+Krynychky		UA	Mykolaiv	47.072	31.733	1
+Krzyżowice		PL	Silesia	49.985	18.673	1
+Krasne		UA	Crimea	45.140	34.095	1
+Krupoderyntsi		UA	Poltava	49.919	32.503	1
+Krzeczowice		PL	Subcarpathia	49.989	22.464	1
+Krasnyy Bogatyr’		RU	Vladimir Oblast	56.015	41.130	1
+Kryvorizhzhya		UA	Donetsk	48.442	36.914	1
+Kristdala		SE	Kalmar	57.401	16.205	1
+Krasna Kosa		UA	Odesa	46.333	30.100	1
+Kralice nad Oslavou		CZ	Vysocina	49.199	16.202	1
+Kružlov		SK	Prešov Region	49.309	21.134	1
+Krébio-Adoumkrom		CI	Zanzan District	7.803	-2.864	1
+Krasnen’koye		UA	Mykolaiv	48.134	30.327	1
+Krasne		PL	Mazovia	52.924	20.967	1
+Krivopol’ye		UA	Ivano-Frankivsk	48.195	24.696	1
+Krzywa		PL	Subcarpathia	50.101	21.735	1
+Kropfing		AT	Upper Austria	48.092	13.904	1
+Kroumokroum		CI	Zanzan District	7.651	-3.099	1
+Krukenychi		UA	Lviv	49.687	23.159	1
+Kryonéri		GR	Central Macedonia	40.815	23.281	1
+Krynky		UA	Kherson	46.733	33.081	1
+Kristóni		GR	Central Macedonia	40.960	22.859	1
+Kronprinzenkoog		DE	Schleswig-Holstein	53.971	8.966	1
+Krasnyy Oktyabr’		UA	Donetsk	48.250	38.200	1
+Kreimbach-Kaulbach		DE	Rheinland-Pfalz	49.550	7.633	1
+Kruszyna		PL	Silesia	50.967	19.277	1
+Kramolna		CZ	Hradec Králové Region	50.419	16.139	1
+Kruševo		HR	Zadar	44.183	15.650	1
+Kropáčova Vrutice		CZ	Central Bohemia	50.331	14.717	1
+Krembz		DE	Mecklenburg-Vorpommern	53.651	11.061	1
+Krčevina pri Vurbergu		SI	Urban Municipality of Ptuj	46.475	15.811	1
+Kropyvnytske		UA	Kirovohrad	48.152	31.736	1
+Kraemer		US	Louisiana	29.867	-90.627	1
+Kráľ		SK	Banská Bystrica Region	48.328	20.343	1
+Krušetnica		SK	Žilina Region	49.375	19.339	1
+Kranevo		BG	Dobrich	43.342	28.058	1
+Krasnohorivka		UA	Poltava	49.678	33.745	1
+Krosigk		DE	Saxony-Anhalt	51.610	11.934	1
+Krinichnoye		UA	Crimea	45.024	34.612	1
+Križe		SI	Municipality of Tržič	46.343	14.301	1
+Krattigen		CH	Bern	46.661	7.728	1
+Krabčice		CZ	Ústí nad Labem Region	50.405	14.301	1
+Krodio		CI	Bas-Sassandra District	4.730	-7.494	1
+Kropotkino		UA	Crimea	45.804	33.481	1
+Krimml		AT	Salzburg	47.218	12.175	1
+Krayneye		UA	Crimea	45.230	33.832	1
+Krottendorf		AT	Styria	47.200	15.633	1
+Krajková		CZ	Carlsbad Region	50.216	12.534	1
+Krukira		NI	North Caribbean Coast	14.168	-83.308	1
+Krasnyy Mayak		RU	Vladimir Oblast	56.049	41.368	1
+Krivets		RU	Lipetsk Oblast	52.870	40.051	1
+Krien		DE	Mecklenburg-Vorpommern	53.830	13.449	1
+Kruta Balka		UA	Poltava	49.324	34.685	1
+Kríni		GR	Thessaly	39.615	22.012	1
+Krasnohirka		UA	Kirovohrad	48.321	30.452	1
+Krušeani		MK	Krivogashtani	41.312	21.349	1
+Krzykawka		PL	Lesser Poland	50.312	19.420	1
+Krasnaya Polyana		UA	Crimea	45.474	34.129	1
+Krasnogorka		UA	Crimea	45.245	35.807	1
+Krhanice		CZ	Central Bohemia	49.856	14.557	1
+Křižanovice		CZ	South Moravian	49.142	16.939	1
+Kreamer		US	Pennsylvania	40.803	-76.964	1
+Kruti		UA	Odesa	47.961	29.203	1
+Křtiny		CZ	South Moravian	49.297	16.744	1
+Krekhiv		UA	Lviv	50.051	23.816	1
+Kroupikro		CI	Zanzan District	7.441	-3.032	1
+Krotivshchyna		UA	Poltava	49.773	33.609	1
+Kruševica		HR	Brod-Posavina	45.078	18.483	1
+Krzykosy		PL	Greater Poland	52.110	17.374	1
+Kropa		SI	Radovljica	46.300	14.200	1
+Kranenburg		DE	Lower Saxony	53.607	9.206	1
+Kreuzebra		DE	Thuringia	51.350	10.250	1
+Kretz		DE	Rheinland-Pfalz	50.396	7.362	1
+Krottelbach		DE	Rheinland-Pfalz	49.467	7.333	1
+Krokowa		PL	Pomerania	54.779	18.162	1
+Krayabo		CI	Lacs District	7.192	-4.927	1
+Kroppen		DE	Brandenburg	51.383	13.800	1
+Krosinko		PL	Greater Poland	52.234	16.814	1
+Krínes		GR	Peloponnese	37.966	22.761	1
+Kröppen		DE	Rheinland-Pfalz	49.150	7.533	1
+Krakovany		CZ	Central Bohemia	50.066	15.369	1
+Krionérion		GR	Peloponnese	37.963	22.636	1
+Krasnoarmeyskoye		UA	Crimea	45.991	34.030	1
+Krössenbach		AT	Salzburg	47.283	12.817	1
+Krössenbach	Kroessenbach	AT	Salzburg	47.283	12.817	1
+Kreutern		AT	Upper Austria	47.721	13.591	1
+Krásný Dvůr		CZ	Ústí nad Labem Region	50.254	13.368	1
+Krina		DE	Saxony-Anhalt	51.655	12.487	1
+Krushovene		BG	Pleven	43.643	24.401	1
+Krupyanske		UA	Chernivtsi	48.163	26.071	1
+Kryvonosivka		UA	Cherkasy	49.781	32.287	1
+Krzęcin		PL	West Pomerania	53.082	15.490	1
+Kresnice		SI	Municipality of Moravče	46.102	14.786	1
+Kravaře		CZ	Liberec Region	50.632	14.392	1
+Krymne		UA	Volyn	51.662	25.175	1
+Krtina		SI	Lukovica	46.148	14.652	1
+Kryopigí		GR	Central Macedonia	40.036	23.474	1
+Krummwisch		DE	Schleswig-Holstein	54.335	9.898	1
+Krzeszów		PL	Subcarpathia	50.404	22.342	1
+Královské Poříčí		CZ	Carlsbad Region	50.194	12.680	1
+Kremna		RS	Central Serbia	43.838	19.574	1
+Krchleby		CZ	Central Bohemia	50.239	15.023	1
+Krokokro		CI	Lacs District	6.637	-4.771	1
+Kraniá		GR	Thessaly	39.446	21.835	1
+Krébio-Kessié		CI	Zanzan District	7.818	-2.855	1
+Krklino		MK	Bitola	41.074	21.330	1
+Kraftisried		DE	Bavaria	47.779	10.471	1
+Krmelj		SI	Municipality of Sevnica	45.985	15.189	1
+Królewo		PL	West Pomerania	54.517	16.656	1
+Kravany nad Dunajom		SK	Nitra Region	47.763	18.483	1
+Kriva Feja		RS	Central Serbia	42.559	22.175	1
+Krüden		DE	Saxony-Anhalt	52.923	11.693	1
+Krüden	Krueden	DE	Saxony-Anhalt	52.923	11.693	1
+Křečovice		CZ	Central Bohemia	49.721	14.476	1
+Kryonéri		GR	East Macedonia and Thrace	41.025	24.378	1
+Krauszów		PL	Lesser Poland	49.475	19.957	1
+Kress		US	Texas	34.366	-101.749	1
+Králiky		SK	Banská Bystrica Region	48.735	19.037	1
+Królewiec		PL	Mazovia	52.205	21.557	1
+Krasny Partizan		UA	Crimea	45.404	34.222	1
+Kranéa		GR	Epirus	39.247	20.747	1
+Krébio-Domiambra		CI	Zanzan District	7.780	-2.865	1
+Křivoklát		CZ	Central Bohemia	50.038	13.870	1
+Krunkel		DE	Rheinland-Pfalz	50.583	7.500	1
+Krásná		CZ	Moravian-Silesian Region	49.581	18.477	1
+Kronenberg		NL	Limburg	51.416	6.000	1
+Krásno		CZ	Carlsbad Region	50.109	12.786	1
+Krempel		DE	Schleswig-Holstein	54.318	9.031	1
+Kroppach		DE	Rheinland-Pfalz	50.696	7.740	1
+Krombeke		BE	Flanders	50.915	2.688	1
+Kryvbas		UA	Dnipropetrovsk	47.934	33.062	1
+Krasna		PL	Subcarpathia	49.776	21.853	1
+Kruhlyk		UA	Luhansk	48.305	39.141	1
+Křižany		CZ	Liberec Region	50.739	14.910	1
+Krasnoye		RU	Moscow Oblast	54.432	38.636	1
+Kraig		AT	Carinthia	46.813	14.369	1
+Kriegsheim		FR	Grand Est	48.758	7.728	1
+Krasiatychi		UA	Kyiv Oblast	51.078	29.637	1
+Krenglbach		AT	Upper Austria	48.205	13.956	1
+Krasne		PL	Lublin	50.864	23.172	1
+Krupske		UA	Cherkasy	49.703	32.213	1
+Krasne-Lasocice		PL	Lesser Poland	49.813	20.229	1
+Krasna Hora		UA	Donetsk	48.663	38.022	1
+Krásná		CZ	Carlsbad Region	50.235	12.168	1
+Krzyżowice		PL	Opole Voivodeship	50.808	17.464	1
+Krasne		UA	Poltava	49.082	34.259	1
+Krasne		UA	Poltava	49.511	35.405	1
+Krasnoyarskoye		UA	Crimea	45.507	33.266	1
+Krauschwitz		DE	Saxony-Anhalt	51.119	11.973	1
+Kremnevka		UA	Crimea	45.468	34.085	1
+Krensdorf		AT	Burgenland	47.786	16.415	1
+Kreileroord		NL	North Holland	52.842	5.082	1
+Krušovice		CZ	Central Bohemia	50.172	13.776	1
+Krackow		DE	Mecklenburg-Vorpommern	53.344	14.265	1
+Krummnußbaum an der Donauuferbahn		AT	Lower Austria	48.216	15.166	1
+Krahulčí		CZ	Vysocina	49.182	15.415	1
+Křesetice		CZ	Central Bohemia	49.907	15.263	1
+Krakaudorf		AT	Styria	47.181	14.021	1
+Kraniá		GR	West Macedonia	39.897	21.281	1
+Krasnovka		UA	Crimea	44.980	34.253	1
+Kroué Golikro		CI	Lacs District	7.164	-4.671	1
+Kraljev Vrh		HR	Zagreb County	45.942	15.905	1
+Krzywcza		PL	Subcarpathia	49.799	22.545	1
+Krasne		PL	Lublin	51.133	23.190	1
+Krychunove		UA	Odesa	47.997	30.183	1
+Krasnyi Lyman		UA	Donetsk	48.341	37.240	1
+Križ		SI	Municipality of Sežana	45.745	13.866	1
+Krościenko		PL	Subcarpathia	49.473	22.661	1
+Krumsín		CZ	Olomouc Region	49.446	17.001	1
+Krainia Martynka		UA	Zakarpattia	48.417	23.008	1
+Krištanovec		HR	Međimurje	46.444	16.453	1
+Krinída		GR	Central Macedonia	40.995	23.984	1
+Krotoszyce		PL	Lower Silesia	51.147	16.046	1
+Królikowo		PL	Kujawsko-Pomorskie	52.960	17.624	1
+Kratonohy		CZ	Hradec Králové Region	50.169	15.607	1
+Krynice		PL	Lublin	50.588	23.382	1
+Kryonéri		GR	Thessaly	39.332	21.688	1
+Kristen		AT	Tyrol	47.243	11.290	1
+Krzywa		PL	Lower Silesia	51.283	15.812	1
+Krška Vas		SI	Municipality of Brežice	45.900	15.567	1
+Krempermoor		DE	Schleswig-Holstein	53.877	9.481	1
+Krasne		PL	Lublin	51.415	22.957	1
+Kruisstraat		NL	North Brabant	51.732	5.394	1
+Krásná Hora		CZ	Vysocina	49.603	15.470	1
+Krašić		HR	Zagreb County	45.656	15.518	1
+Krýa Vrýsi		GR	Thessaly	39.324	21.874	1
+Kratzeburg		DE	Mecklenburg-Vorpommern	53.429	12.941	1
+Križovec		HR	Međimurje	46.490	16.494	1
+Krumstedt		DE	Schleswig-Holstein	54.067	9.183	1
+Krusenhagen		DE	Mecklenburg-Vorpommern	53.944	11.534	1
+Krotoszyn		PL	Kujawsko-Pomorskie	52.848	17.956	1
+Křoví		CZ	Vysocina	49.306	16.264	1
+Krevese		DE	Saxony-Anhalt	52.813	11.693	1
+Krzynowłoga Mała		PL	Mazovia	53.158	20.786	1
+Krasne		UA	Luhansk	48.374	39.502	1
+Kraj		HR	Split-Dalmatia	43.141	17.277	1
+Kronberg		AT	Lower Austria	48.417	16.517	1
+Kravarsko		HR	Zagreb County	45.583	16.050	1
+Kravsko		CZ	South Moravian	48.922	15.986	1
+Krążkowo		PL	Lubusz	51.800	16.067	1
+Krasnosel’skoye		UA	Crimea	45.413	32.678	1
+Kruckow		DE	Mecklenburg-Vorpommern	53.901	13.241	1
+Krnsko		CZ	Central Bohemia	50.372	14.863	1
+Krajná Bystrá		SK	Prešov Region	49.386	21.675	1
+Krempna		PL	Subcarpathia	49.511	21.500	0
+Križevci pri Ljutomeru		SI	Municipality of Križevci	46.568	16.139	0
+Krokau		DE	Schleswig-Holstein	54.402	10.343	0
+Krummendeich		DE	Lower Saxony	53.831	9.204	0
+Krogaspe		DE	Schleswig-Holstein	54.132	9.929	0
+Krakauhintermühlen		AT	Styria	47.183	13.983	0
+Krakauhintermühlen	Krakauhintermuehlen	AT	Styria	47.183	13.983	0
+Kraśniczyn		PL	Lublin	50.932	23.349	0
+Krasiczyn		PL	Subcarpathia	49.776	22.653	0
+Kratzenburg		DE	Rheinland-Pfalz	50.183	7.550	0
+Kruchten		DE	Rheinland-Pfalz	49.900	6.317	0
+Krümmel		DE	Rheinland-Pfalz	50.537	7.725	0
+Kronweiler		DE	Rheinland-Pfalz	49.650	7.267	0
+Krüzen		DE	Schleswig-Holstein	53.402	10.527	0
+Krummbek		DE	Schleswig-Holstein	54.379	10.401	0
+Kraljevec na Sutli		HR	Krapina-Zagorje	45.991	15.725	0
+Krzyżanów		PL	Łódź Voivodeship	52.184	19.456	0
+Krakauschatten		AT	Styria	47.183	13.967	0
+Krautscheid		DE	Rheinland-Pfalz	50.067	6.333	0
+Krnjak		HR	Karlovac	45.333	15.600	0
+Krempdorf		DE	Schleswig-Holstein	53.826	9.461	0
+Kronsgaard		DE	Schleswig-Holstein	54.731	9.968	0
+Krusdorf		AT	Styria	46.839	15.861	0
+Krombach		DE	Thuringia	51.300	10.133	0
+Krumau am Kamp		AT	Lower Austria	48.589	15.449	0
+Kršan		HR	Istria	45.173	14.139	0
+Kronsmoor		DE	Schleswig-Holstein	53.908	9.594	0
+Krukow		DE	Schleswig-Holstein	53.419	10.481	0
+Kraam		DE	Rheinland-Pfalz	50.692	7.529	0
+Krähenberg		DE	Rheinland-Pfalz	49.333	7.467	0
+Kradenbach		DE	Rheinland-Pfalz	50.250	6.850	0
+Krummenau		DE	Rheinland-Pfalz	49.883	7.267	0
+Krispl		AT	Salzburg	47.717	13.183	0
+Krč Bosiljevski		HR	Karlovac	45.406	15.276	0
+Kra Buri		TH	Ranong province	10.404	98.773	0
+Kradenan		ID	East Java	-6.767	111.710	0
+Kradinan		ID	East Java	-8.184	111.750	0
+Kragan		ID	Central Java	-6.690	111.612	0
+Krahës		AL	Gjirokastër County	40.439	19.844	0
+Krajan		ID	East Java	-8.013	112.770	0
+Krajan		ID	East Java	-8.013	113.279	0
+Krajan		ID	East Java	-8.019	112.819	0
+Krajan		ID	East Java	-8.029	113.233	0
+Krajan		ID	East Java	-8.030	113.212	0
+Krajan		ID	East Java	-8.050	113.236	0
+Krajan		ID	East Java	-8.072	113.201	0
+Krajan		ID	East Java	-8.078	113.163	0
+Krajan		ID	East Java	-8.078	113.194	0
+Krajan		ID	East Java	-8.078	113.238	0
+Krajan		ID	East Java	-8.094	113.370	0
+Krajan		ID	East Java	-8.102	113.222	0
+Krajan		ID	East Java	-8.116	113.202	0
+Krajan		ID	East Java	-8.119	111.030	0
+Krajan		ID	East Java	-8.119	113.129	0
+Krajan		ID	East Java	-8.122	113.167	0
+Krajan		ID	East Java	-8.133	113.228	0
+Krajan		ID	East Java	-8.134	112.376	0
+Krajan		ID	East Java	-8.158	112.492	0
+Krajan		ID	East Java	-8.158	113.223	0
+Krajan		ID	East Java	-8.180	112.373	0
+Krajan		ID	East Java	-8.186	113.665	0
+Krajan		ID	East Java	-8.195	113.200	0
+Krajan		ID	East Java	-8.197	113.162	0
+Krajan		ID	East Java	-8.207	112.465	0
+Krajan		ID	East Java	-8.227	111.884	0
+Krajan		ID	East Java	-8.312	114.200	0
+Krajan A Wonorejo		ID	East Java	-8.286	113.382	0
+Krajan Alasdowo		ID	Central Java	-6.477	111.038	0
+Krajan Bakalan		ID	Central Java	-6.505	111.043	0
+Krajan Barat Candijati		ID	East Java	-8.098	113.756	0
+Krajan Barat Jelbuk		ID	East Java	-8.086	113.758	0
+Krajan Baru		ID	East Java	-8.088	113.248	0
+Krajan Bejagung		ID	East Java	-6.916	112.064	0
+Krajan C Wonorejo		ID	East Java	-8.290	113.386	0
+Krajan Caluk		ID	East Java	-8.038	111.397	0
+Krajan Craken		ID	East Java	-8.296	111.544	0
+Krajan Demit		ID	East Java	-6.893	111.690	0
+Krajan Dermawuharjo		ID	East Java	-7.006	112.029	0
+Krajan Dongko		ID	East Java	-8.187	111.581	0
+Krajan Dua		ID	East Java	-8.025	113.251	0
+Krajan Dua		ID	East Java	-8.244	113.144	0
+Krajan Dua Dawuan Wetan		ID	East Java	-8.149	113.278	0
+Krajan Dua Keting		ID	East Java	-8.262	113.327	0
+Krajan Dua Padomasan		ID	East Java	-8.231	113.319	0
+Krajan Dua Patempuran		ID	East Java	-8.108	113.799	0
+Krajan Dua Putukrejo		ID	East Java	-8.239	112.459	0
+Krajan Dukuhseti		ID	Central Java	-6.457	111.031	0
+Krajan Gading		ID	East Java	-8.022	111.594	0
+Krajan Gajahmati		ID	Central Java	-6.762	111.046	0
+Krajan Gajihan		ID	Central Java	-6.580	111.002	0
+Krajan Gandrirejo		ID	Central Java	-6.729	111.566	0
+Krajan Genaharjo		ID	East Java	-6.963	112.071	0
+Krajan Grogolan		ID	Central Java	-6.485	111.023	0
+Krajan Harjokuncaran		ID	East Java	-8.264	112.704	0
+Krajan Jamprong		ID	East Java	-6.960	111.616	0
+Krajan Jember Lor		ID	East Java	-8.159	113.705	0
+Krajan Joho		ID	East Java	-8.157	111.526	0
+Krajan Kajar		ID	Central Java	-6.668	111.072	0
+Krajan Kaliglagah		ID	East Java	-8.058	113.365	0
+Krajan Karanganyar		ID	East Java	-8.083	111.562	0
+Krajan Karangsari		ID	East Java	-6.884	112.039	0
+Krajan Karangwage		ID	Central Java	-6.644	111.071	0
+Krajan Keboromo		ID	Central Java	-6.544	111.052	0
+Krajan Kedungsalam		ID	East Java	-8.325	112.450	0
+Krajan Kedungsari		ID	Central Java	-6.573	111.040	0
+Krajan Kerjo		ID	East Java	-8.061	111.664	0
+Krajan Kertonegoro		ID	East Java	-8.308	113.615	0
+Krajan Kidul Rojopolo		ID	East Java	-8.136	113.326	0
+Krajan Kinanti		ID	Central Java	-6.488	111.041	0
+Krajan Krai		ID	East Java	-8.240	113.275	0
+Krajan Kulon		ID	East Java	-8.145	113.183	0
+Krajan Kulon Purworejo		ID	East Java	-8.287	112.395	0
+Krajan Landoh		ID	Central Java	-6.763	111.371	0
+Krajan Langenharjo		ID	Central Java	-6.630	111.085	0
+Krajan Ledokombo		ID	East Java	-8.120	113.861	0
+Krajan Lodan Kulon		ID	Central Java	-6.784	111.607	0
+Krajan Lor Balung Kulon		ID	East Java	-8.290	113.529	0
+Krajan Lor Gumelar		ID	East Java	-8.255	113.552	0
+Krajan Menggare		ID	East Java	-8.014	111.417	0
+Krajan Mrayan		ID	East Java	-8.085	111.385	0
+Krajan Ngagel		ID	Central Java	-6.487	111.038	0
+Krajan Ngerdani		ID	East Java	-8.197	111.611	0
+Krajan Nglinggis		ID	East Java	-8.040	111.602	0
+Krajan Ngrambingan		ID	East Java	-8.259	111.489	0
+Krajan Pakel		ID	East Java	-8.139	111.546	0
+Krajan Pangkah Kulon		ID	East Java	-6.916	112.554	0
+Krajan Patemon		ID	East Java	-8.130	113.742	0
+Krajan Petung		ID	East Java	-8.196	111.562	0
+Krajan Pringapus		ID	East Java	-8.176	111.605	0
+Krajan Prunggahan Wetan		ID	East Java	-6.938	112.049	0
+Krajan Pucanganak		ID	East Java	-8.027	111.610	0
+Krajan Puger Wetan		ID	East Java	-8.373	113.479	0
+Krajan Pundungsari		ID	East Java	-8.279	112.973	0
+Krajan Puru		ID	East Java	-8.126	111.597	0
+Krajan Rejosari		ID	East Java	-8.274	112.599	0
+Krajan Rowokangkung		ID	East Java	-8.194	113.334	0
+Krajan Sale		ID	Central Java	-6.862	111.607	0
+Krajan Satu		ID	East Java	-8.013	113.296	0
+Krajan Satu		ID	East Java	-8.074	113.334	0
+Krajan Satu		ID	East Java	-8.087	113.261	0
+Krajan Satu		ID	East Java	-8.098	113.187	0
+Krajan Satu		ID	East Java	-8.098	113.270	0
+Krajan Satu		ID	East Java	-8.107	113.211	0
+Krajan Satu		ID	East Java	-8.123	113.265	0
+Krajan Satu		ID	East Java	-8.181	113.149	0
+Krajan Satu		ID	East Java	-8.235	112.434	0
+Krajan Satu B Lebakharjo		ID	East Java	-8.302	112.903	0
+Krajan Satu Kembang		ID	Central Java	-6.452	111.022	0
+Krajan Satu Plalangan		ID	East Java	-8.140	113.833	0
+Krajan Sawahan		ID	East Java	-8.262	111.699	0
+Krajan Selur		ID	East Java	-8.094	111.470	0
+Krajan Senepo		ID	East Java	-8.043	111.393	0
+Krajan Sidodadi		ID	East Java	-8.370	112.658	0
+Krajan Siki		ID	East Java	-8.183	111.536	0
+Krajan Srigonco		ID	East Java	-8.342	112.562	0
+Krajan Suco		ID	East Java	-8.267	113.750	0
+Krajan Suko Kidul		ID	East Java	-8.060	111.579	0
+Krajan Sukorambi		ID	East Java	-8.153	113.667	0
+Krajan Sumberanget		ID	East Java	-8.113	113.844	0
+Krajan Sumberbening		ID	East Java	-8.333	112.542	0
+Krajan Sumberdanti		ID	East Java	-8.052	113.863	0
+Krajan Sumurtawang		ID	Central Java	-6.664	111.566	0
+Krajan Tambakrejo		ID	East Java	-8.403	112.715	0
+Krajan Tanjungrejo		ID	Central Java	-6.634	111.044	0
+Krajan Tegalombo		ID	Central Java	-6.437	111.003	0
+Krajan Tekung		ID	East Java	-8.176	113.284	0
+Krajan Tempursari		ID	East Java	-8.291	112.974	0
+Krajan Tengah		ID	East Java	-8.016	111.380	0
+Krajan Tengah		ID	East Java	-8.214	113.195	0
+Krajan Tengah Sendangmulyo		ID	Central Java	-6.853	111.322	0
+Krajan Tenggaran		ID	East Java	-8.089	111.550	0
+Krajan Timur Mlokorejo		ID	East Java	-8.308	113.459	0
+Krajan Tugurejo		ID	East Java	-8.036	111.389	0
+Krajan Waturoyo		ID	Central Java	-6.595	111.057	0
+Krajan Weden		ID	East Java	-6.980	111.722	0
+Krajan Wetan		ID	East Java	-8.088	113.242	0
+Krajan Wetan Tanjungrejo		ID	East Java	-8.344	113.568	0
+Krajan Wetan Wonojoyo		ID	East Java	-7.823	112.079	0
+Krajan Winong		ID	East Java	-8.030	111.646	0
+Krajan Wonokerto		ID	East Java	-8.160	113.260	0
+Krajan Woro		ID	Central Java	-6.670	111.564	0
+Krajan Wuwur		ID	Central Java	-6.721	111.483	0
+Krajanbaturno		ID	Central Java	-6.766	111.651	0
+Krajanbonjor		ID	Central Java	-6.784	111.639	0
+Krajandadapmulyo		ID	Central Java	-6.748	111.634	0
+Krajanjambearum		ID	East Java	-8.117	113.079	0
+Krajanjugosari		ID	East Java	-8.222	113.060	0
+Krajankaras		ID	Central Java	-6.778	111.557	0
+Krajankertosari		ID	East Java	-8.136	113.077	0
+Krajanpagowan		ID	East Java	-8.130	113.121	0
+Krajanpondong		ID	Central Java	-6.753	111.564	0
+Krajanputuk		ID	East Java	-8.189	114.337	0
+Krajansumbermujur		ID	East Java	-8.137	113.022	0
+Krajantalun Kulon		ID	East Java	-8.178	111.746	0
+Kralanh		KH	Siem Reap	13.605	103.419	0
+Kramat		ID	East Java	-6.997	113.940	0
+Kramat		ID	East Java	-7.700	113.490	0
+Kramat		ID	East Java	-8.131	113.450	0
+Kramongmongga		ID	West Papua	-2.760	132.381	0
+Kramsach		AT	Tyrol	47.443	11.875	0
+Krandan		ID	Central Java	-6.652	111.083	0
+Krandenan		ID	East Java	-6.902	112.119	0
+Krandil		ID	East Java	-8.113	112.493	0
+Kranggan		ID	East Java	-6.894	112.053	0
+Kranggan		ID	East Java	-8.080	112.569	0
+Kranji		ID	East Java	-6.878	112.383	0
+Kranjih		ID	East Java	-6.935	113.450	0
+Kranzberg		DE	Bavaria	48.406	11.612	0
+Krapyak Kidul		ID	East Java	-8.094	112.647	0
+Krasae Sin		TH	Songkhla	7.615	100.328	0
+Krasak		ID	East Java	-8.221	113.656	0
+Krasang		TH	Buriram	14.924	103.304	0
+Krasnopil		UA	Zhytomyr Oblast	49.834	28.053	0
+Krasnopilka		UA	Vinnytsia	48.796	29.722	0
+Krasnousol’skiy		RU	Bashkortostan Republic	53.888	56.472	0
+Krasnyy		RU	Smolensk Oblast	54.566	31.432	0
+Kraton		ID	East Java	-8.300	113.349	0
+Kraton		ID	East Java	-8.385	113.677	0
+Krayen		ID	East Java	-8.087	111.643	0
+Krebet		ID	East Java	-8.094	112.638	0
+Krebetkrajan		ID	East Java	-8.297	113.397	0
+Krems Zwei		DE	Schleswig-Holstein	53.987	10.356	0
+Krenggan		ID	East Java	-8.166	111.838	0
+Kresty		RU	Pskov Oblast	56.776	28.091	0
+Kreteg		ID	West Java	-7.310	108.335	0
+Kreuzstetten		AT	Lower Austria	48.480	16.473	0
+Kreševo		BA	Federation of B&H	43.866	18.043	0
+Krian		ID	East Java	-7.116	112.419	0
+Krida		ID	West Nusa Tenggara	-8.978	117.188	0
+Krikil		ID	Central Java	-7.625	109.147	0
+Krikilan		ID	Central Java	-6.829	111.275	0
+Krocok		ID	Central Java	-6.973	111.275	0
+Krojo		ID	East Java	-6.860	111.687	0
+Krok Phra		TH	Nakhon Sawan	15.556	100.072	0
+Krokstadøra		NO	Trøndelag	63.401	9.501	0
+Kromasan		ID	East Java	-8.097	111.979	0
+Kromengan		ID	East Java	-8.130	112.491	0
+Kromot		ID	East Java	-8.043	113.303	0
+Krong Pi Nang		TH	Yala	6.411	101.274	0
+Kropoh		ID	East Java	-7.132	114.552	0
+Kroyo		ID	East Java	-8.178	111.782	0
+Krucil Timur		ID	East Java	-7.943	113.475	0
+Krueng Luak		ID	Aceh	2.858	97.758	0
+Kruengraya		ID	Aceh	5.590	95.514	0
+Krui		ID	Lampung	-5.191	103.932	0
+Krummendiek		DE	Schleswig-Holstein	53.947	9.417	0
+Krupets		UA	Khmelnytskyi	50.339	26.811	0
+Krupets		UA	Rivne Oblast	50.158	25.309	0
+Krutja e Poshtme		AL	Fier County	40.872	19.681	0
+Kryevidh		AL	Tirana	41.101	19.527	0
+Krzymów		PL	Greater Poland	52.190	18.431	0
+Krông Kmar		VN	Dak Lak	12.505	108.333	0
+Krông Năng		VN	Dak Lak	12.952	108.344	0

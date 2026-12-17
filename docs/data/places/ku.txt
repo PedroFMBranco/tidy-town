@@ -1,0 +1,1998 @@
+Guangzhou	Kuang-chou	CN	Guangdong	23.117	113.250	18677
+Guangzhou	Kuang-chou-shih	CN	Guangdong	23.117	113.250	18677
+Guangzhou	kuvanco	CN	Guangdong	23.117	113.250	18677
+Istanbul	Kustantiniyah	TR	Istanbul	41.014	28.950	15702
+Karachi	Kurrachee	PK	Sindh	24.861	67.010	11624
+Karachi	Kurrachi	PK	Sindh	24.861	67.010	11624
+Qingdao	kuyintavo	CN	Shandong	36.065	120.380	7172
+Kunming		CN	Yunnan	25.039	102.718	5951
+Kunming	Kuenming	CN	Yunnan	25.039	102.718	5951
+Kunming	Kun'min	CN	Yunnan	25.039	102.718	5951
+Kunming	Kun'min shaary	CN	Yunnan	25.039	102.718	5951
+Kunming	Kunmina	CN	Yunnan	25.039	102.718	5951
+Kunming	Kunming Shi	CN	Yunnan	25.039	102.718	5951
+Kunming	Kunmingas	CN	Yunnan	25.039	102.718	5951
+Kunming	Kunmingo	CN	Yunnan	25.039	102.718	5951
+Kunming	Kunminq	CN	Yunnan	25.039	102.718	5951
+Kunming	kun ming	CN	Yunnan	25.039	102.718	5951
+Kunming	kun ming shi	CN	Yunnan	25.039	102.718	5951
+Kunming	kunamim	CN	Yunnan	25.039	102.718	5951
+Kunming	kunaminga	CN	Yunnan	25.039	102.718	5951
+Kunming	kuniminiግ	CN	Yunnan	25.039	102.718	5951
+Kunming	kunming si	CN	Yunnan	25.039	102.718	5951
+Kunming	kunminga	CN	Yunnan	25.039	102.718	5951
+Guiyang	Kuei-chu	CN	Guizhou	26.583	106.717	4506
+Guiyang	Kuei-yang	CN	Guizhou	26.583	106.717	4506
+Guiyang	Kuei-yang-shih	CN	Guizhou	26.583	106.717	4506
+Guiyang	Kuej-jang	CN	Guizhou	26.583	106.717	4506
+Guiyang	Kui-iong-chhi	CN	Guizhou	26.583	106.717	4506
+Guiyang	kuy hyang	CN	Guizhou	26.583	106.717	4506
+Kabul	Kubha	AF	Kabul	34.528	69.172	4435
+Hohhot	Kuei-hua	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Kuei-sui	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Kuei-sui-hsien	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Kuei-sui-shih	CN	Inner Mongolia	40.811	111.652	3446
+Hohhot	Kuku-khoto	CN	Inner Mongolia	40.811	111.652	3446
+Quezon City	kui song shi	PH	National Capital Region	14.649	121.051	3084
+Surabaya	Kutha Surabaya	ID	East Java	-7.249	112.751	3018
+Kyiv	Kueyiv	UA	Kyiv City	50.455	30.524	2952
+Kyiv	Küyiv	UA	Kyiv City	50.455	30.524	2952
+Huizhou	Kuei-shan	CN	Guangdong	23.111	114.415	2900
+Quito	Kuito	EC	Pichincha	-0.230	-78.525	2782
+Bekasi	Kutha Bekasi	ID	West Java	-6.235	106.990	2648
+Kumasi		GH	Ashanti	6.688	-1.624	2545
+Kumasi	Kumase	GH	Ashanti	6.688	-1.624	2545
+Kumasi	Kumasi shaary	GH	Ashanti	6.688	-1.624	2545
+Kumasi	Kumasis	GH	Ashanti	6.688	-1.624	2545
+Kumasi	Kumaso	GH	Ashanti	6.688	-1.624	2545
+Kumasi	Kumassi	GH	Ashanti	6.688	-1.624	2545
+Kumasi	Kumasy	GH	Ashanti	6.688	-1.624	2545
+Kumasi	ku ma xi	GH	Ashanti	6.688	-1.624	2545
+Kumasi	kumashi	GH	Ashanti	6.688	-1.624	2545
+Bandung	Kuta Bandung	ID	West Java	-6.922	107.607	2528
+Bandung	Kutha Bandhung	ID	West Java	-6.922	107.607	2528
+Medan	Kuta Medan	ID	North Sumatra	3.583	98.667	2486
+Medan	Kutha Medan	ID	North Sumatra	3.583	98.667	2486
+Queens	Kuins	US	New York	40.681	-73.837	2317
+Córdoba	Kuorduoba	AR	Cordoba	-31.406	-64.189	2107
+Kunshan		CN	Jiangsu	31.378	120.954	2092
+Kunshan	Kun'shan'	CN	Jiangsu	31.378	120.954	2092
+Kunshan	Kunsan	CN	Jiangsu	31.378	120.954	2092
+Kunshan	Kunsanas	CN	Jiangsu	31.378	120.954	2092
+Kunshan	Kunshan Shi	CN	Jiangsu	31.378	120.954	2092
+Kunshan	kun shan shi	CN	Jiangsu	31.378	120.954	2092
+Kunshan	kunsan si	CN	Jiangsu	31.378	120.954	2092
+Curitiba	Kuritib	BR	Paraná	-25.428	-49.273	1949
+Curitiba	Kuritiba	BR	Paraná	-25.428	-49.273	1949
+Curitiba	Kuritibae	BR	Paraná	-25.428	-49.273	1949
+Curitiba	Kuritibo	BR	Paraná	-25.428	-49.273	1949
+Curitiba	Kuritiwa	BR	Paraná	-25.428	-49.273	1949
+Curitiba	Kuritiyba	BR	Paraná	-25.428	-49.273	1949
+Curitiba	Kuriytyva	BR	Paraná	-25.428	-49.273	1949
+Curitiba	Kuryciba	BR	Paraná	-25.428	-49.273	1949
+Curitiba	Kurytyba	BR	Paraná	-25.428	-49.273	1949
+Curitiba	ku li qi ba	BR	Paraná	-25.428	-49.273	1949
+Curitiba	ku ri ti ba	BR	Paraná	-25.428	-49.273	1949
+Curitiba	kulichiba	BR	Paraná	-25.428	-49.273	1949
+Curitiba	kurichiba	BR	Paraná	-25.428	-49.273	1949
+Curitiba	kuritcibas	BR	Paraná	-25.428	-49.273	1949
+Curitiba	kuritipe	BR	Paraná	-25.428	-49.273	1949
+Tangerang	Kutha Tangerang	ID	Banten	-6.178	106.630	1928
+Shangqiu	Kuei-te	CN	Henan	34.414	115.656	1860
+Palembang	Kutha Palembang	ID	South Sumatra	-2.917	104.746	1801
+Semarang	Kutha Semarang	ID	Central Java	-6.993	110.421	1695
+Guilin	Kuei-lin	CN	Guangxi	25.280	110.296	1572
+Guilin	Kuei-lin-shih	CN	Guangxi	25.280	110.296	1572
+Guilin	Kuej-lin	CN	Guangxi	25.280	110.296	1572
+Guilin	Kui-lim-su	CN	Guangxi	25.280	110.296	1572
+Guilin	kuy hlin	CN	Guangxi	25.280	110.296	1572
+Quetta	Kueta	PK	Balochistan	30.184	67.001	1566
+Quetta	kuetta	PK	Balochistan	30.184	67.001	1566
+Quetta	kui da	PK	Balochistan	30.184	67.001	1566
+Quetta	kuvetta	PK	Balochistan	30.184	67.001	1566
+Quetta	kuweta	PK	Balochistan	30.184	67.001	1566
+Khulna	Kulna	BD	Khulna Division	22.810	89.564	1501
+Khulna	Kulno	BD	Khulna Division	22.810	89.564	1501
+Khulna	ku er na shi	BD	Khulna Division	22.810	89.564	1501
+Khulna	kuruna	BD	Khulna Division	22.810	89.564	1501
+Kuala Lumpur		MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	Kuala Lumpor	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	Kuala-Lumpuro	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	Kualae-Lumpur	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	Kualalumpura	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	ku'a lalampura	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	ku'ala lupura	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	ku'alalampura	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	ku'alalumpura	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	kuallalumpuleu	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	kuararunpuru	MY	Kuala Lumpur	3.141	101.687	1454
+Kuala Lumpur	kuyalalamapura	MY	Kuala Lumpur	3.141	101.687	1454
+Konya	Kuniyah	TR	Konya	37.871	32.485	1434
+Konya	Kuon'ja	TR	Konya	37.871	32.485	1434
+Qujing	Ku-tsing-fu	CN	Yunnan	25.483	103.783	1408
+Qujing	Kuoh-ceng	CN	Yunnan	25.483	103.783	1408
+Qujing	Kutsing	CN	Yunnan	25.483	103.783	1408
+Qujing	Kutsinghsien	CN	Yunnan	25.483	103.783	1408
+Gwangju	Kuandzhu	KR	Gwangju	35.155	126.916	1401
+Gwangju	Kuangju	KR	Gwangju	35.155	126.916	1401
+Gwangju	Kuangjuo	KR	Gwangju	35.155	126.916	1401
+Batam	Kutha Batam	ID	Riau	1.149	104.025	1297
+Kazan	Kuazan	RU	Tatarstan Republic	55.789	49.122	1244
+Kazan	Kuzon	RU	Tatarstan Republic	55.789	49.122	1244
+Pekanbaru	Kutha Pekanbaru	ID	Riau	0.517	101.442	1168
+Samara	Kuibyschew	RU	Samara Oblast	53.208	50.136	1163
+Samara	Kuibyshev	RU	Samara Oblast	53.208	50.136	1163
+Samara	Kujbyshev	RU	Samara Oblast	53.208	50.136	1163
+Samara	Kuybyshev	RU	Samara Oblast	53.208	50.136	1163
+Shangrao	Kuanghsin	CN	Jiangxi	28.452	117.943	1116
+Krasnoyarsk	kurasunoyarusuku	RU	Krasnoyarsk Krai	56.037	92.931	1091
+Guigang	Kuei	CN	Guangxi	23.116	109.595	1086
+Guigang	Kuei-hsien	CN	Guangxi	23.116	109.595	1086
+Guigang	Kuej-kang	CN	Guangxi	23.116	109.595	1086
+Guigang	Kui-kang-chhi	CN	Guangxi	23.116	109.595	1086
+Guigang	Kui-kong-su	CN	Guangxi	23.116	109.595	1086
+Bogor	Kutha Bogor	ID	West Java	-6.594	106.789	1078
+Shaoguan	Kukiang	CN	Guangdong	24.800	113.583	1028
+Shaoguan	Kukong	CN	Guangdong	24.800	113.583	1028
+Shaoguan	Kukong-hsien	CN	Guangdong	24.800	113.583	1028
+Jerusalem	Kudues	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Kudus	IL	Jerusalem	31.769	35.216	972
+Jerusalem	Kuuds-GӀala	IL	Jerusalem	31.769	35.216	972
+Guwahati	kuvahatti	IN	Assam	26.184	91.746	962
+Guwahati	kuvakatti	IN	Assam	26.184	91.746	962
+Padang	Kuta Padang	ID	West Sumatra	-0.949	100.354	943
+Padang	Kutha Padang	ID	West Sumatra	-0.949	100.354	943
+Columbus	Kulumbus	US	Ohio	39.961	-82.999	913
+Quzhou	Ku-chiu-chhi	CN	Zhejiang	28.959	118.869	903
+Qom	Kum	IR	Qom Province	34.640	50.876	900
+Qom	Kum shaary	IR	Qom Province	34.640	50.876	900
+Qom	Kumas	IR	Qom Province	34.640	50.876	900
+Qom	ku mu	IR	Qom Province	34.640	50.876	900
+Qom	kuvom	IR	Qom Province	34.640	50.876	900
+Krasnodar	kurasunodaru	RU	Krasnodar Krai	45.045	38.982	900
+Malang	Kutha Malang	ID	East Java	-7.980	112.630	889
+Gurugram	kurkavun	IN	Haryana	28.460	77.026	887
+Samarinda	Kuta Samarinda	ID	East Kalimantan	-0.492	117.146	865
+Samarinda	Kutha Samarinda	ID	East Kalimantan	-0.492	117.146	865
+Guang’an	Kuang-an	CN	Sichuan	30.474	106.637	858
+Guang’an	Kuang-an-hsien	CN	Sichuan	30.474	106.637	858
+Ulan Bator	ku lun	MN	Ulaanbaatar	47.908	106.883	845
+Cochabamba	Kuchawampa	BO	Cochabamba	-17.382	-66.160	841
+Kraków	kurakufu	PL	Lesser Poland	50.061	19.937	817
+Culiacán	Kul'jakan	MX	Sinaloa	24.802	-107.394	808
+Culiacán	Kuliakan	MX	Sinaloa	24.802	-107.394	808
+Culiacán	Kulijakan	MX	Sinaloa	24.802	-107.394	808
+Culiacán	Kuljakanas	MX	Sinaloa	24.802	-107.394	808
+Culiacán	Kulyakan	MX	Sinaloa	24.802	-107.394	808
+Culiacán	ku leiy kan	MX	Sinaloa	24.802	-107.394	808
+Culiacán	ku li ya kan	MX	Sinaloa	24.802	-107.394	808
+Culiacán	kuli'akana	MX	Sinaloa	24.802	-107.394	808
+Culiacán	kuliyakana	MX	Sinaloa	24.802	-107.394	808
+Culiacán	kuliyakani	MX	Sinaloa	24.802	-107.394	808
+Culiacán	kuriakan	MX	Sinaloa	24.802	-107.394	808
+Küçükçekmece		TR	Istanbul	40.991	28.771	792
+Küçükçekmece	Kuchuk Chekmejeh	TR	Istanbul	40.991	28.771	792
+Küçükçekmece	Kuecuekcekmece	TR	Istanbul	40.991	28.771	792
+Küçükçekmece	Kuedzhuekdzhekmedzhe	TR	Istanbul	40.991	28.771	792
+Cúcuta	Kukuta	CO	Norte de Santander Department	7.907	-72.505	777
+Cúcuta	ku ku ta	CO	Norte de Santander Department	7.907	-72.505	777
+Kumamoto		JP	Kumamoto	32.806	130.692	739
+Kumamoto	Kumamoto-shi	JP	Kumamoto	32.806	130.692	739
+Kumamoto	kumamotoshi	JP	Kumamoto	32.806	130.692	739
+Balikpapan	Kutha Balikpapan	ID	East Kalimantan	-1.268	116.829	695
+Pontianak	Kuta Pontianak	ID	West Kalimantan	-0.032	109.325	686
+Pontianak	Kutha Pontianak	ID	West Kalimantan	-0.032	109.325	686
+Pontianak	kun dian	ID	West Kalimantan	-0.032	109.325	686
+Oklahoma City	Kutha Oklahoma	US	Oklahoma	35.468	-97.516	681
+Cotonou	Kutonu	BJ	Littoral	6.365	2.418	679
+Denpasar	Kutha Denpasar	ID	Bali	-8.650	115.217	670
+Guntur	kuntur	IN	Andhra Pradesh	16.300	80.457	670
+Cuenca	Kuehnka	EC	Azuay	-2.895	-78.996	637
+Cuenca	Kuehnka shaary	EC	Azuay	-2.895	-78.996	637
+Cuenca	Kuehnkae	EC	Azuay	-2.895	-78.996	637
+Cuenca	Kuenka	EC	Azuay	-2.895	-78.996	637
+Cuenca	kuengka	EC	Azuay	-2.895	-78.996	637
+Cuenca	kun ka	EC	Azuay	-2.895	-78.996	637
+Comilla	Kumilla	BD	Chittagong	23.462	91.185	635
+Comilla	kumirra	BD	Chittagong	23.462	91.185	635
+Kochi	Kuchi Bandar	IN	Kerala	9.940	76.260	634
+Cuiabá	Kujaba	BR	Mato Grosso	-15.596	-56.097	618
+Cuiabá	Kuyaba	BR	Mato Grosso	-15.596	-56.097	618
+Cuiabá	ku ya ba	BR	Mato Grosso	-15.596	-56.097	618
+Cuiabá	ku'i'aba	BR	Mato Grosso	-15.596	-56.097	618
+Cuiabá	ku'iyaba	BR	Mato Grosso	-15.596	-56.097	618
+Cuiabá	ku-iaba	BR	Mato Grosso	-15.596	-56.097	618
+Cuiabá	kuiaba	BR	Mato Grosso	-15.596	-56.097	618
+Chizhou	Kuei-ch'ih	CN	Anhui	30.661	117.478	615
+Chizhou	Kuei-ch'ih-hsien	CN	Anhui	30.661	117.478	615
+Cuttack	kutakeu	IN	Odisha	20.465	85.879	610
+Cuttack	kuttaka	IN	Odisha	20.465	85.879	610
+Al Maḩallah al Kubrá	Kubrá	EG	Gharbia	30.971	31.167	593
+Santiago de Cuba	Kubos Santjagas	CU	Santiago de Cuba Province	20.023	-75.822	556
+Cuautitlán Izcalli	Kuautitlan-Iskal'i	MX	México	19.644	-99.216	555
+Korla	Ku'erle	CN	Xinjiang	41.761	86.152	549
+Korla	Ku'erle Shi	CN	Xinjiang	41.761	86.152	549
+Korla	Kuerhlei	CN	Xinjiang	41.761	86.152	549
+Korla	Kuerhli	CN	Xinjiang	41.761	86.152	549
+Korla	Kuerle	CN	Xinjiang	41.761	86.152	549
+Korla	Kuriya	CN	Xinjiang	41.761	86.152	549
+Korla	Kurla	CN	Xinjiang	41.761	86.152	549
+Korla	Kurlya	CN	Xinjiang	41.761	86.152	549
+Korla	ku er lei	CN	Xinjiang	41.761	86.152	549
+Korla	ku er lei shi	CN	Xinjiang	41.761	86.152	549
+Korla	kueolleo si	CN	Xinjiang	41.761	86.152	549
+Kuantan		MY	Pahang	3.808	103.326	548
+Kuantan	Kuala Kuantan	MY	Pahang	3.808	103.326	548
+Kuantan	Kuala Kuatan	MY	Pahang	3.808	103.326	548
+Kuantan	ku'antana	MY	Pahang	3.808	103.326	548
+Kuantan	kuvantan	MY	Pahang	3.808	103.326	548
+Kuantan	kuwanitani	MY	Pahang	3.808	103.326	548
+Kuantan	kuyantana	MY	Pahang	3.808	103.326	548
+Kota Kuala Muda	Kuala Muda	MY	Kedah	5.588	100.371	545
+Kalaburagi	Kulbarga	IN	Karnataka	17.336	76.838	543
+Kalaburagi	kulparka	IN	Karnataka	17.336	76.838	543
+Novokuznetsk	Kuvnetsk	RU	Kuzbass	53.758	87.136	540
+Novokuznetsk	Kuznetsk	RU	Kuzbass	53.758	87.136	540
+Novokuznetsk	Kuznetsk-Sibirskiy	RU	Kuzbass	53.758	87.136	540
+Kimhae	Kumhae	KR	Gyeongsangnam-do	35.234	128.881	532
+Québec	Kuehbehk	CA	Quebec	46.812	-71.215	532
+Québec	kui bei ke shi	CA	Quebec	46.812	-71.215	532
+Cuauhtémoc	Kuaukhtemok	MX	Mexico City	19.445	-99.146	532
+Surakarta	Kutha Surakarta	ID	Central Java	-7.556	110.832	527
+Qui Nhon	Kui Nkhon	VN	Gia Lai	13.776	109.224	519
+Qui Nhon	Kuinjon	VN	Gia Lai	13.776	109.224	519
+Qui Nhon	ku nihoni	VN	Gia Lai	13.776	109.224	519
+Qui Nhon	ku'i nhana	VN	Gia Lai	13.776	109.224	519
+Qui Nhon	ku'i nhona	VN	Gia Lai	13.776	109.224	519
+Qui Nhon	kuinyon	VN	Gia Lai	13.776	109.224	519
+Guangyuan	Kuan-yuan	CN	Sichuan	32.442	105.823	516
+Guangyuan	Kuang-juean	CN	Sichuan	32.442	105.823	516
+Guangyuan	Kuang-jüan	CN	Sichuan	32.442	105.823	516
+Guangyuan	Kuang-yuan	CN	Sichuan	32.442	105.823	516
+Guangyuan	Kuang-yuan-hsien	CN	Sichuan	32.442	105.823	516
+Mangaluru	Kudla	IN	Karnataka	12.917	74.856	499
+Jeju City	Kutha Jeju	KR	Jeju-do	33.510	126.522	489
+Kurashiki		JP	Okayama	34.583	133.767	484
+Kurashiki	Kurasiki	JP	Okayama	34.583	133.767	484
+Kurashiki	Kurasiki-chhi	JP	Okayama	34.583	133.767	484
+Kurashiki	Kurasyiki	JP	Okayama	34.583	133.767	484
+East London	KuGompo City	ZA	Eastern Cape	-33.015	27.912	479
+Kupang		ID	East Nusa Tenggara	-10.171	123.607	475
+Kupang	Kupangas	ID	East Nusa Tenggara	-10.171	123.607	475
+Kupang	Kupange	ID	East Nusa Tenggara	-10.171	123.607	475
+Kupang	Kupango	ID	East Nusa Tenggara	-10.171	123.607	475
+Kupang	Kupanq	ID	East Nusa Tenggara	-10.171	123.607	475
+Kupang	Kutha Kupang	ID	East Nusa Tenggara	-10.171	123.607	475
+Paju	Kum-ch'on	KR	Gyeonggi-do	37.761	126.773	466
+Paju	Kumch'on-ni	KR	Gyeonggi-do	37.761	126.773	466
+Kurnool		IN	Andhra Pradesh	15.829	78.036	460
+Kurnool	Kurmul	IN	Andhra Pradesh	15.829	78.036	460
+Kurnool	Kurnul	IN	Andhra Pradesh	15.829	78.036	460
+Kurnool	kuleunuel	IN	Andhra Pradesh	15.829	78.036	460
+Kurnool	kuranula	IN	Andhra Pradesh	15.829	78.036	460
+Kurnool	kurnala	IN	Andhra Pradesh	15.829	78.036	460
+Kurnool	kurnula	IN	Andhra Pradesh	15.829	78.036	460
+Manado	Kutha Manado	ID	North Sulawesi	1.482	124.849	459
+Kursk		RU	Kursk Oblast	51.727	36.185	449
+Kursk	Kurs'k	RU	Kursk Oblast	51.727	36.185	449
+Kursk	Kurskas	RU	Kursk Oblast	51.727	36.185	449
+Kursk	ku er si ke	RU	Kursk Oblast	51.727	36.185	449
+Kursk	kuleuseukeu	RU	Kursk Oblast	51.727	36.185	449
+Kursk	kurasaka	RU	Kursk Oblast	51.727	36.185	449
+Kursk	kurisiki	RU	Kursk Oblast	51.727	36.185	449
+Kursk	kurska	RU	Kursk Oblast	51.727	36.185	449
+Kursk	kurusuku	RU	Kursk Oblast	51.727	36.185	449
+Mataram	Kutha Mataram	ID	West Nusa Tenggara	-8.583	116.117	441
+Cusco	Kuska	PE	Cuzco Department	-13.532	-71.967	428
+Cusco	Kuskas	PE	Cuzco Department	-13.532	-71.967	428
+Cusco	Kusko	PE	Cuzco Department	-13.532	-71.967	428
+Cusco	ku s ko	PE	Cuzco Department	-13.532	-71.967	428
+Cusco	ku si ke	PE	Cuzco Department	-13.532	-71.967	428
+Cusco	kucukko	PE	Cuzco Department	-13.532	-71.967	428
+Cusco	kusako	PE	Cuzco Department	-13.532	-71.967	428
+Cusco	kuseuko	PE	Cuzco Department	-13.532	-71.967	428
+Cusco	kusikwe	PE	Cuzco Department	-13.532	-71.967	428
+Cusco	kusuko	PE	Cuzco Department	-13.532	-71.967	428
+Cusco	kuzko	PE	Cuzco Department	-13.532	-71.967	428
+Kuala Terengganu		MY	Terengganu	5.330	103.141	426
+Kuala Terengganu	Kuala Terenganu	MY	Terengganu	5.330	103.141	426
+Kuala Terengganu	Kuala Trengganu	MY	Terengganu	5.330	103.141	426
+Kuala Terengganu	Kuala-Trenganu	MY	Terengganu	5.330	103.141	426
+Kuala Terengganu	ku'ala terengaganu	MY	Terengganu	5.330	103.141	426
+Kuala Terengganu	ku'ala terenganu	MY	Terengganu	5.330	103.141	426
+Kuala Terengganu	kuallateuleng-ganu	MY	Terengganu	5.330	103.141	426
+Kuala Terengganu	kuaratorenganu	MY	Terengganu	5.330	103.141	426
+Kuala Terengganu	kuwala tereniganu	MY	Terengganu	5.330	103.141	426
+Kuala Terengganu	kuyala terenganu	MY	Terengganu	5.330	103.141	426
+Christchurch	kuraisutochachi	NZ	Canterbury	-43.533	172.633	419
+Koumassi	Kumassi	CI	Abidjan Autonomous District	5.297	-3.968	412
+Guyuan	Ku-yuan	CN	Ningxia	36.007	106.281	412
+Guyuan	Ku-yuan-hsien	CN	Ningxia	36.007	106.281	412
+Kom Ombo	Kum Ombu	EG	Aswan	24.477	32.946	409
+Cumaná	Kumana	VE	Sucre	10.464	-64.179	406
+Cumaná	ku ma na	VE	Sucre	10.464	-64.179	406
+Gumi	Kumi	KR	Gyeongsangbuk-do	36.114	128.336	405
+Kuching		MY	Sarawak	1.550	110.333	403
+Kuching	Kucingas	MY	Sarawak	1.550	110.333	403
+Kuching	ku ching	MY	Sarawak	1.550	110.333	403
+Kuching	kuciga	MY	Sarawak	1.550	110.333	403
+Kuching	kucim	MY	Sarawak	1.550	110.333	403
+Kuching	kucinga	MY	Sarawak	1.550	110.333	403
+Kuching	kuciniግ	MY	Sarawak	1.550	110.333	403
+Quận Mười	Kuan Muoi	VN	Ho Chi Minh City (HCMC)	10.768	106.666	399
+Bengkulu	Kutha Bengkulu	ID	Bengkulu	-3.800	102.266	397
+Kahramanmaraş	Kuag'ramanmarash	TR	Kahramanmaraş	37.585	36.926	385
+Yogyakarta	Kuta Yogyakarta	ID	Yogyakarta	-7.801	110.365	376
+Yogyakarta	Kutha Ngayogyakarta	ID	Yogyakarta	-7.801	110.365	376
+Kollam	Kullamalai	IN	Kerala	8.881	76.585	367
+Kollam	kui long	IN	Kerala	8.881	76.585	367
+Sukabumi	Kutha Sukabumi	ID	West Java	-6.918	106.927	366
+Cleveland	kuriburando	US	Ohio	41.499	-81.695	365
+Cuíto	Kuito	AO	Bíe	-12.383	16.933	355
+Cuíto	ku'ito	AO	Bíe	-12.383	16.933	355
+Cuíto	kuyito	AO	Bíe	-12.383	16.933	355
+Kyzylorda	Kuzulorda	KZ	Kyzylorda	44.853	65.509	355
+Kyzylorda	kuzuroruda	KZ	Kyzylorda	44.853	65.509	355
+Kendari	Kutha Kendhari	ID	Southeast Sulawesi	-3.978	122.515	351
+Quelimane	kuwilimane	MZ	Zambezia Province	-17.879	36.888	350
+Quelimane	kuyelimena	MZ	Zambezia Province	-17.879	36.888	350
+Ambon	Kutha Ambon	ID	Maluku	-3.696	128.183	347
+Kosti	Kusti	SD	White Nile	13.163	32.663	345
+Kadapa	Kurpah	IN	Andhra Pradesh	14.480	78.823	345
+Cirebon	Kutha Cirebon	ID	West Java	-6.706	108.557	345
+Kukatpally		IN	Telangana	17.485	78.414	342
+Kukatpally	Kukatpalle	IN	Telangana	17.485	78.414	342
+Kukatpally	Kukatpalli	IN	Telangana	17.485	78.414	342
+Kukatpally	ku ka te pa er lai	IN	Telangana	17.485	78.414	342
+Kukatpally	kukat palli	IN	Telangana	17.485	78.414	342
+Kukatpally	kukatapalle	IN	Telangana	17.485	78.414	342
+Kukatpally	kukatapalli	IN	Telangana	17.485	78.414	342
+Kukatpally	kukkatapalli	IN	Telangana	17.485	78.414	342
+Kukatpally	kukkatpalli	IN	Telangana	17.485	78.414	342
+Cuernavaca	Kuehrnavaka	MX	Morelos	18.926	-99.231	339
+Cuernavaca	Kuernavaka	MX	Morelos	18.926	-99.231	339
+Cuernavaca	ku ai na wa ka	MX	Morelos	18.926	-99.231	339
+Cuernavaca	ku'eranavaka	MX	Morelos	18.926	-99.231	339
+Cuernavaca	kueleunabaka	MX	Morelos	18.926	-99.231	339
+Cuernavaca	kuerunabaka	MX	Morelos	18.926	-99.231	339
+Cuernavaca	kuwerinavaka	MX	Morelos	18.926	-99.231	339
+Cuernavaca	kuyernabhaka	MX	Morelos	18.926	-99.231	339
+Qazvin	Kuazvin	IR	Qazvin Province	36.269	50.004	334
+Quận Mười Một	Kuan Muoi Mot	VN	Ho Chi Minh City (HCMC)	10.764	106.644	333
+Kwai Chung	Kuichong	HK	Kwai Tsing District	22.368	114.139	332
+Kwai Chung	kui yong	HK	Kwai Tsing District	22.368	114.139	332
+Córdoba	kurtupa	ES	Andalusia	37.892	-4.773	326
+Constanţa	Kuestence	RO	Constanța County	44.181	28.634	318
+Constanţa	Kustenja	RO	Constanța County	44.181	28.634	318
+Constanţa	Kustenje	RO	Constanța County	44.181	28.634	318
+Constanţa	Kustenji	RO	Constanța County	44.181	28.634	318
+Constanţa	Küstence	RO	Constanța County	44.181	28.634	318
+Al-Kut	Kut	IQ	Wasit	32.513	45.818	315
+Al-Kut	Kut al Amara	IQ	Wasit	32.513	45.818	315
+Al-Kut	Kut al Amarah	IQ	Wasit	32.513	45.818	315
+Al-Kut	Kut al Imara	IQ	Wasit	32.513	45.818	315
+Al-Kut	Kut-al-Imarah	IQ	Wasit	32.513	45.818	315
+Coatzacoalcos	kua cha kua er ke si	MX	Veracruz	18.149	-94.445	311
+Kurgan		RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	Kurgan Pervyy	RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	Kurgan i Kurgan oblast	RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	Kurgana	RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	Kurganas	RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	Kurgano	RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	Kurgon	RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	Kurqan	RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	ku er gan	RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	kuleugan	RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	kuragana	RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	kurigani	RU	Kurgan Oblast	55.449	65.343	309
+Kurgan	kurugan	RU	Kurgan Oblast	55.449	65.343	309
+Kulti		IN	West Bengal	23.732	86.844	305
+Kurume		JP	Fukuoka	33.317	130.517	304
+Kurume	Kurume-chhi	JP	Fukuoka	33.317	130.517	304
+Changyi	Kuiju	CN	Shandong	36.854	119.391	302
+Changyi	kui ju	CN	Shandong	36.854	119.391	302
+Kediri	Kutha Kedhiri	ID	East Java	-7.817	112.017	301
+Tegal	Kutha Tegal	ID	Central Java	-6.869	109.140	297
+Cluj-Napoca	kuruju=napoka	RO	Cluj County	46.767	23.600	287
+Gunpo	Kunp'o	KR	Gyeonggi-do	37.367	126.947	286
+Gunpo	Kunpkho	KR	Gyeonggi-do	37.367	126.947	286
+Xinyuan	Kunes	CN	Xinjiang	43.426	83.250	283
+Quảng Ngãi	Kuang Ngaj	VN	Quang Ngai	15.120	108.792	278
+Quảng Ngãi	Kuangngaj	VN	Quang Ngai	15.120	108.792	278
+Quảng Ngãi	ku'anga naga'i	VN	Quang Ngai	15.120	108.792	278
+Quảng Ngãi	kuangai	VN	Quang Ngai	15.120	108.792	278
+Kushinagar		IN	Uttar Pradesh	26.741	83.887	274
+Quận Sáu	Kuan Sau	VN	Ho Chi Minh City (HCMC)	10.747	106.649	271
+Banda Aceh	Kuta Banda Aceh	ID	Aceh	5.542	95.333	268
+Banda Aceh	Kuta Raja	ID	Aceh	5.542	95.333	268
+Banda Aceh	Kutaradja	ID	Aceh	5.542	95.333	268
+Banda Aceh	Kutha Banda Aceh	ID	Aceh	5.542	95.333	268
+Eixample	kuo zhan qu	ES	Catalonia	41.389	2.162	266
+Gunsan	Kunsan	KR	Jeollabuk-do	35.979	126.711	265
+Gunsan	Kunsanpo	KR	Jeollabuk-do	35.979	126.711	265
+Gunsan	Kunzan	KR	Jeollabuk-do	35.979	126.711	265
+Quilmes	ku'ilamesa	AR	Buenos Aires	-34.721	-58.255	262
+Tarakan	Kutha Tarakan	ID	North Kalimantan	3.313	117.592	255
+Hami	Kumul	CN	Xinjiang	42.834	93.506	246
+Hami	kumuru shi	CN	Xinjiang	42.834	93.506	246
+Laohekou	Kuang-hua	CN	Hubei	32.386	111.668	241
+Gucun	Ku-chia-chen	CN	Shanghai	31.349	121.393	240
+Klang	kuran	MY	Selangor	3.037	101.443	240
+Krefeld	kureferuto	DE	North Rhine-Westphalia	51.336	6.554	238
+Kunri		PK	Sindh	25.179	69.566	237
+Craiova	kurayovua	RO	Dolj	44.317	23.800	234
+Tanjung Pinang	Kutha Tanjungpinang	ID	Riau Islands	0.917	104.458	228
+Quthbullapur	ku te bu er la pu er	IN	Telangana	17.501	78.458	226
+Quthbullapur	kutaba'ullapura	IN	Telangana	17.501	78.458	226
+Quthbullapur	kutbullapura mandala	IN	Telangana	17.501	78.458	226
+Kumba		CM	South-West	4.636	9.447	225
+Kumba	Kumboj	CM	South-West	4.636	9.447	225
+Kremenchuk	kuremenchuku	UA	Poltava	49.063	33.405	225
+Wuxue	Kuang-chi	CN	Hubei	29.851	115.552	221
+Wuxue	Kuang-chi-hsien	CN	Hubei	29.851	115.552	221
+Quận Ba	Kuan Ba	VN	Ho Chi Minh City (HCMC)	10.775	106.686	220
+Koutiala	Kucala	ML	Sikasso	12.387	-5.465	218
+Koutiala	Kutiala	ML	Sikasso	12.387	-5.465	218
+Koutiala	ku jia la	ML	Sikasso	12.387	-5.465	218
+Kŭlob		TJ	Khatlon Province	37.915	69.785	215
+Kŭlob	Kulab	TJ	Khatlon Province	37.915	69.785	215
+Kŭlob	Kuljab	TJ	Khatlon Province	37.915	69.785	215
+Kŭlob	Kulyab	TJ	Khatlon Province	37.915	69.785	215
+Kure		JP	Hiroshima	34.232	132.567	215
+Kure	Kure-chhi	JP	Hiroshima	34.232	132.567	215
+Gojra	kujra	PK	Punjab	31.149	72.683	214
+Kostanay	Kustanai	KZ	Kostanay	53.214	63.625	210
+Kostanay	Kustanaisk	KZ	Kostanay	53.214	63.625	210
+Kostanay	Kustanaj	KZ	Kostanay	53.214	63.625	210
+Kostanay	Kustanay	KZ	Kostanay	53.214	63.625	210
+Kostanay	ku s ta ni	KZ	Kostanay	53.214	63.625	210
+Kostanay	ku si ta nai	KZ	Kostanay	53.214	63.625	210
+Columbus	Kulumbus	US	Georgia	32.461	-84.988	207
+Yunjinghong	Kuilung-kiang	CN	Yunnan	22.015	100.798	206
+Al Khums	Kums	LY	Al Marqab	32.649	14.262	202
+Quận Bốn	Kuan Bon	VN	Ho Chi Minh City (HCMC)	10.767	106.706	199
+Kumagaya		JP	Saitama	36.135	139.390	195
+Kumagaya	Kumagai	JP	Saitama	36.135	139.390	195
+Kumagaya	Kumagaja	JP	Saitama	36.135	139.390	195
+Kumagaya	Kumagaya-chhi	JP	Saitama	36.135	139.390	195
+Guri-si	Kuri	KR	Gyeonggi-do	37.599	127.139	195
+Guri-si	Kuri-si	KR	Gyeonggi-do	37.599	127.139	195
+Kumarapalayam		IN	Tamil Nadu	11.445	77.711	195
+Kumarapalayam	Kumarapalajam	IN	Tamil Nadu	11.445	77.711	195
+Kuala Kubu Baharu		MY	Selangor	3.564	101.658	194
+Kuala Kubu Baharu	Kuala Kubu Bahru	MY	Selangor	3.564	101.658	194
+Kuala Kubu Baharu	Kuala Kubu Bakharu	MY	Selangor	3.564	101.658	194
+Kuala Kubu Baharu	Kuala Kubu Baru	MY	Selangor	3.564	101.658	194
+Kuala Kubu Baharu	Kuala Kubu Bharu	MY	Selangor	3.564	101.658	194
+Kuala Kubu Baharu	Kubu Baharu	MY	Selangor	3.564	101.658	194
+Curug	Kurug	ID	Banten	-6.266	106.556	191
+Khujand	ku zhan	TJ	Sughd	40.283	69.622	191
+Quận Năm	Kuan Nam	VN	Ho Chi Minh City (HCMC)	10.756	106.667	188
+Kırıkkale	Kurukkale	TR	Kırıkkale	39.845	33.506	187
+Kırıkkale	kurukkare	TR	Kırıkkale	39.845	33.506	187
+Kütahya		TR	Kütahya	39.424	29.983	185
+Kütahya	Kuetahiya	TR	Kütahya	39.424	29.983	185
+Kütahya	Kuetahj	TR	Kütahya	39.424	29.983	185
+Kütahya	Kuetahya	TR	Kütahya	39.424	29.983	185
+Kütahya	Kutahiyah	TR	Kütahya	39.424	29.983	185
+Kütahya	Kutaia	TR	Kütahya	39.424	29.983	185
+Kütahya	Kutakh'ja	TR	Kütahya	39.424	29.983	185
+Kütahya	Kutakhja	TR	Kütahya	39.424	29.983	185
+Kütahya	Kutaya	TR	Kütahya	39.424	29.983	185
+Kütahya	Kütahiya	TR	Kütahya	39.424	29.983	185
+Kütahya	Kütahj	TR	Kütahya	39.424	29.983	185
+Kütahya	kutahia	TR	Kütahya	39.424	29.983	185
+Cúa	Kua	VE	Miranda	10.162	-66.882	183
+Quarto Oggiaro	Kuarto Oggiaro	IT	Lombardy	45.513	9.143	182
+Guna	kuna	IN	Madhya Pradesh	24.647	77.311	181
+Gongzhuling	Kung-chu-ling	CN	Jilin	43.501	124.820	181
+Gongzhuling	Kung-chu-ling-chen	CN	Jilin	43.501	124.820	181
+Cuautitlán	Kuautitlan	MX	México	19.665	-99.179	179
+Karaman	Kuaraman	TR	Karaman	37.181	33.215	175
+Rancho Cucamonga	ku ka meng ge mu chang	US	California	34.106	-117.593	175
+Cuddalore	Kudalur	IN	Tamil Nadu	11.756	79.767	174
+Cuddalore	Kuddalor	IN	Tamil Nadu	11.756	79.767	174
+Cuddalore	Kuddalore	IN	Tamil Nadu	11.756	79.767	174
+Cuddalore	kudalloleu	IN	Tamil Nadu	11.756	79.767	174
+Croydon	kuroidon	GB	England	51.383	-0.100	173
+Quillacollo	kullak ollo	BO	Cochabamba	-17.392	-66.278	172
+Klaipėda	kuraipeda	LT	Klaipėda County	55.707	21.139	172
+Kulim		MY	Kedah	5.365	100.562	171
+Cuauhtémoc	Kuautemok	MX	Chihuahua	28.406	-106.867	168
+Kushiro		JP	Hokkaido	42.975	144.375	168
+Kushiro	Kushira	JP	Hokkaido	42.975	144.375	168
+Kushiro	Kushiro  Hokkaido	JP	Hokkaido	42.975	144.375	168
+Kushiro	Kushiro-shi	JP	Hokkaido	42.975	144.375	168
+Kushiro	Kusiras	JP	Hokkaido	42.975	144.375	168
+Kushiro	Kusiro	JP	Hokkaido	42.975	144.375	168
+Kushiro	Kusiro-chhi	JP	Hokkaido	42.975	144.375	168
+Kushiro	Kusyiro	JP	Hokkaido	42.975	144.375	168
+Kumbakonam		IN	Tamil Nadu	10.962	79.391	167
+Kumbakonam	Kudanthai	IN	Tamil Nadu	10.962	79.391	167
+Kumbakonam	ku mu ba ke na mu	IN	Tamil Nadu	10.962	79.391	167
+Kumbakonam	kumbakonama	IN	Tamil Nadu	10.962	79.391	167
+Kumbakonam	kumbhakeanam	IN	Tamil Nadu	10.962	79.391	167
+Kumbakonam	kumbhakonam	IN	Tamil Nadu	10.962	79.391	167
+Kumbakonam	kumbhakonama	IN	Tamil Nadu	10.962	79.391	167
+Kumbakonam	kumpakonam	IN	Tamil Nadu	10.962	79.391	167
+Clarksville	kurakusubiru	US	Tennessee	36.530	-87.359	167
+Kunduz		AF	Kunduz	36.729	68.857	162
+Kunduz	Kundus	AF	Kunduz	36.729	68.857	162
+Kunduz	Kunduz khot	AF	Kunduz	36.729	68.857	162
+Kunduz	Kunduzas	AF	Kunduz	36.729	68.857	162
+Kunduz	kuduza	AF	Kunduz	36.729	68.857	162
+Kunduz	kun dou shi	AF	Kunduz	36.729	68.857	162
+Kunduz	kundouzu	AF	Kunduz	36.729	68.857	162
+Kunduz	kunduja	AF	Kunduz	36.729	68.857	162
+Kunduz	kundujeu	AF	Kunduz	36.729	68.857	162
+Kunduz	kunduza	AF	Kunduz	36.729	68.857	162
+Kunduz	kuniduዝ	AF	Kunduz	36.729	68.857	162
+Coquimbo	Kukimpu	CL	Coquimbo Region	-29.953	-71.339	161
+Koudougou	Kudugu	BF	Centre-Ouest	12.252	-2.367	160
+Koudougou	Kuduguo	BF	Centre-Ouest	12.252	-2.367	160
+Koudougou	ku du gu	BF	Centre-Ouest	12.252	-2.367	160
+Koudougou	kudougu	BF	Centre-Ouest	12.252	-2.367	160
+Cuautla	Kuautla	MX	Morelos	18.813	-98.955	157
+Guangshui	Kuang-shui	CN	Hubei	31.620	113.998	155
+Guangshui	Kuang-shui-chen	CN	Hubei	31.620	113.998	155
+Guangshui	Kuang-shui-shih	CN	Hubei	31.620	113.998	155
+Beining	Kuang-ning	CN	Liaoning	41.596	121.793	152
+Beining	Kuang-ning-chen	CN	Liaoning	41.596	121.793	152
+Kırşehir	Kurshekhir	TR	Kırşehir	39.146	34.164	151
+Kırşehir	kurushehiru	TR	Kırşehir	39.146	34.164	151
+Kukichūō		JP	Saitama	36.067	139.675	151
+Kukichūō	kukichuuou	JP	Saitama	36.067	139.675	151
+Gimcheon	Kumch'on-si	KR	Gyeongsangbuk-do	36.122	128.120	150
+Clermont-Ferrand	kurerumon=feran	FR	Auvergne-Rhône-Alpes	45.780	3.087	148
+Kuntsevo		RU	Moscow	55.742	37.402	147
+Kuntsevo	Kuncevo	RU	Moscow	55.742	37.402	147
+Kuntsevo	Kuncewo	RU	Moscow	55.742	37.402	147
+Kuntsevo	Kuncjovo	RU	Moscow	55.742	37.402	147
+Kuntsevo	Kuntsevo Destrict	RU	Moscow	55.742	37.402	147
+Kuntsevo	Kuntsevo District	RU	Moscow	55.742	37.402	147
+Kuntsevo	Kunzewo	RU	Moscow	55.742	37.402	147
+Kragujevac	kuraguievuatsu	RS	Central Serbia	44.017	20.917	147
+Taozhou	Kuang-te	CN	Anhui	30.906	119.409	147
+Taozhou	Kuang-te-hsien	CN	Anhui	30.906	119.409	147
+Kusatsu		JP	Shiga	35.017	135.967	144
+Kusatsu	Kusacu	JP	Shiga	35.017	135.967	144
+Kusatsu	Kusatsu-cho	JP	Shiga	35.017	135.967	144
+Kusatsu	Kusatu	JP	Shiga	35.017	135.967	144
+Kuz’minki		RU	Moscow	55.700	37.800	143
+Novyye Kuz’minki	Kuz’minki	RU	Moscow	55.700	37.750	143
+Columbia	Kuolumbeje	US	South Carolina	34.001	-81.035	142
+Kuwana		JP	Mie	35.052	136.670	140
+Kuwana	Kuvana	JP	Mie	35.052	136.670	140
+Huadian	Kuan-chieh	CN	Jilin	42.972	126.741	139
+Kousséri	Kusseri	CM	Far North	12.077	15.031	139
+Jiagedaqi	Kurchi	CN	Inner Mongolia	50.417	124.117	137
+Gejiu	Ku-chiu	CN	Yunnan	23.361	103.154	136
+Kushtia		BD	Khulna Division	23.903	89.119	136
+Kushtia	Kushtija	BD	Khulna Division	23.903	89.119	136
+Kutaisi		GE	Imereti	42.268	42.695	135
+Kutaisi	Kutaisk	GE	Imereti	42.268	42.695	135
+Kutaisi	Kutaiso	GE	Imereti	42.268	42.695	135
+Kutaisi	Kutaissi	GE	Imereti	42.268	42.695	135
+Kutaisi	Kutayis	GE	Imereti	42.268	42.695	135
+Kutaisi	kutaishi	GE	Imereti	42.268	42.695	135
+Jiawang	Kuwang	CN	Jiangsu	34.433	117.442	134
+Manokwari	Kutha Manokwari	ID	West Papua	-0.863	134.064	132
+Quận Đức Thịnh	Kuan Zuk Tinkh	VN		10.310	105.739	132
+Colchester	Kulchester	GB	England	51.889	0.904	130
+Copiapó	Kuopejapa	CL	Atacama	-27.367	-70.332	129
+Quibdó	ku'ibado	CO	Chocó	5.692	-76.658	129
+Quibdó	kubido	CO	Chocó	5.692	-76.658	129
+Guelmim	Kulmim	MA	Guelmim-Oued Noun	28.987	-10.057	129
+Magelang	Kutha Magelang	ID	Central Java	-7.471	110.218	129
+Guntakal	kuntakkal	IN	Andhra Pradesh	15.171	77.362	126
+Kuopio		FI	North Savo	62.892	27.677	125
+Kuopio	Kuopijas	FI	North Savo	62.892	27.677	125
+Kuopio	Kuopio linn	FI	North Savo	62.892	27.677	125
+Kuopio	ku ao pi ao	FI	North Savo	62.892	27.677	125
+Kumbo		CM	North-West	6.200	10.667	125
+Sultan Kudarat	Kudarat	PH	Autonomous Region in Muslim Mindanao	7.229	124.258	125
+Yushu	Ku-yu-shu	CN	Jilin	44.828	126.541	125
+Kurichchi		IN	Tamil Nadu	10.961	76.974	124
+Kurichchi	Kurichi	IN	Tamil Nadu	10.961	76.974	124
+Kurichchi	Kurikkhkkhi	IN	Tamil Nadu	10.961	76.974	124
+Bukittinggi	Kutha Bukittinggi	ID	West Sumatra	-0.309	100.371	121
+Kwekwe	kui kui shi	ZW	Midlands Province	-18.928	29.815	120
+Queenstown	Kuinstaun	ZA	Eastern Cape	-31.898	26.875	119
+Queenstown	kun shi dui	ZA	Eastern Cape	-31.898	26.875	119
+Clearwater	kuriauota	US	Florida	27.966	-82.800	117
+Kristiansand	kurisutiansando	NO	Agder	58.147	7.996	117
+Kyzyl	kuzuru	RU	Republic of Tyva	51.711	94.438	117
+Smolyanskyi	Kujbishevs'kij	UA	Donetsk	48.014	37.736	117
+Smolyanskyi	Kujbishevs'kij rajon	UA	Donetsk	48.014	37.736	117
+Smolyanskyi	Kuybyshev District	UA	Donetsk	48.014	37.736	117
+Smolyanskyi	Kuybyshevskyi	UA	Donetsk	48.014	37.736	117
+Smolyanskyi	Kuybyshevskyi District	UA	Donetsk	48.014	37.736	117
+Smolyanskyi	Kuybyshevskyi Rayon	UA	Donetsk	48.014	37.736	117
+Smolyanskyi	kuibishefu de qu	UA	Donetsk	48.014	37.736	117
+Gulin	Ku-lin	CN	Sichuan	28.042	105.810	117
+Gulin	Ku-lin-hsien	CN	Sichuan	28.042	105.810	117
+Cubatão	Kuba	BR	São Paulo	-23.895	-46.425	115
+Cubatão	Kubatao	BR	São Paulo	-23.895	-46.425	115
+Cubatão	ku ba tang	BR	São Paulo	-23.895	-46.425	115
+Gyumri	Kumajri	AM	Shirak	40.793	43.846	115
+Gyumri	Kumayri	AM	Shirak	40.793	43.846	115
+Gyumri	Kumri	AM	Shirak	40.793	43.846	115
+Khon Kaen	kun jing shi	TH	Khon Kaen	16.447	102.833	114
+Qūchān	Kuchan	IR	Razavi Khorasan	37.106	58.510	112
+Kuningan		ID	West Java	-6.976	108.483	112
+Bokhtar	Kurgan Tjube	TJ	Khatlon Province	37.837	68.778	111
+Bokhtar	Kurgan-Tyube	TJ	Khatlon Province	37.837	68.778	111
+Kuchlagh		PK	Balochistan	30.352	66.940	110
+Kuchlagh	Kuchlak	PK	Balochistan	30.352	66.940	110
+Kufa		IQ	Najaf	32.051	44.440	110
+Kufa	Kufah	IQ	Najaf	32.051	44.440	110
+Kufa	Kufe	IQ	Najaf	32.051	44.440	110
+Kufa	ku fei	IQ	Najaf	32.051	44.440	110
+Kufa	kupa	IQ	Najaf	32.051	44.440	110
+Kufa	kupha	IQ	Najaf	32.051	44.440	110
+Leninsk-Kuznetsky	Kuznecko Leninskas	RU	Kuzbass	54.657	86.174	109
+Leninsk-Kuznetsky	Kuznetsky	RU	Kuzbass	54.657	86.174	109
+Berdyansk	Kutur-Ogly	UA	Zaporizhzhia	46.756	36.788	106
+Khurja	ku er gu	IN	Uttar Pradesh	28.254	77.855	106
+Khurja	kurja nakaram	IN	Uttar Pradesh	28.254	77.855	106
+Kuala Krai		MY	Kelantan	5.531	102.199	105
+Kuala Krai	Kuala Kerai	MY	Kelantan	5.531	102.199	105
+Kuala Krai	Kuala Krail	MY	Kelantan	5.531	102.199	105
+Kuala Krai	Kuala Lebir	MY	Kelantan	5.531	102.199	105
+Clovis	kurovuisu	US	California	36.825	-119.703	104
+Cursino	Kursino	BR	São Paulo	-23.631	-46.621	103
+Qurayyat	Kurajjat	SA	Al Jawf Region	31.332	37.343	103
+Xincheng	Kucha	CN	Xinjiang	41.715	82.932	103
+Xincheng	Kuchar	CN	Xinjiang	41.715	82.932	103
+Xincheng	Kuche	CN	Xinjiang	41.715	82.932	103
+Xincheng	Kuche Xian	CN	Xinjiang	41.715	82.932	103
+Xincheng	Kuchel	CN	Xinjiang	41.715	82.932	103
+Xincheng	Kuchi	CN	Xinjiang	41.715	82.932	103
+Xincheng	Kuchu	CN	Xinjiang	41.715	82.932	103
+Xincheng	Kuga	CN	Xinjiang	41.715	82.932	103
+Xincheng	Kuqa	CN	Xinjiang	41.715	82.932	103
+Xincheng	ku che	CN	Xinjiang	41.715	82.932	103
+Xincheng	ku che xian	CN	Xinjiang	41.715	82.932	103
+Curicó	Kuriko	CL	Maule Region	-34.983	-71.239	102
+Curicó	ku li ke	CL	Maule Region	-34.983	-71.239	102
+Curicó	ku ri ko	CL	Maule Region	-34.983	-71.239	102
+Curicó	kuliko	CL	Maule Region	-34.983	-71.239	102
+Queenstown Estate	Kueenstovn Estate	SG		1.294	103.802	101
+Klagenfurt am Wörthersee	kuragenfuruto	AT	Carinthia	46.625	14.305	100
+Guanhu	Kuan-hu	CN	Jiangsu	34.425	117.995	98
+Guanhu	Kuan-hu-chen	CN	Jiangsu	34.425	117.995	98
+Kuje		NG	FCT	8.880	7.228	97
+Kars	Kuars	TR	Kars Province	40.598	43.085	97
+Quvasoy	Kubasay	UZ	Fergana	40.297	71.980	97
+Quvasoy	Kuvasa	UZ	Fergana	40.297	71.980	97
+Quvasoy	Kuvasay	UZ	Fergana	40.297	71.980	97
+Quvasoy	Kuwassai	UZ	Fergana	40.297	71.980	97
+Khurarianwala	Kurrianwala	PK	Punjab	31.499	73.268	97
+Gongguan	Kung-kuan	CN	Guangxi	21.800	109.600	96
+Gongguan	Kung-kuan-hsu	CN	Guangxi	21.800	109.600	96
+Gongguan	Kungkun	CN	Guangxi	21.800	109.600	96
+Gütersloh	kux the xrslo	DE	North Rhine-Westphalia	51.907	8.379	96
+Kuniyamuttūr		IN	Tamil Nadu	10.964	76.953	96
+Kutloanong		ZA	Free State	-27.833	26.750	95
+Quincy	Kuajnsi	US	Massachusetts	42.253	-71.002	94
+Quincy	Kuinsi	US	Massachusetts	42.253	-71.002	94
+Quincy	kuinshi	US	Massachusetts	42.253	-71.002	94
+Quincy	kun shi	US	Massachusetts	42.253	-71.002	94
+Quincy	kun si	US	Massachusetts	42.253	-71.002	94
+Quincy	kun xi	US	Massachusetts	42.253	-71.002	94
+Zhaoyuan	Kuo-erh-lo-ssu-hou-ch'i	CN	Heilongjiang	45.520	125.076	94
+Zhaoyuan	Kuo-hou-ch'i	CN	Heilongjiang	45.520	125.076	94
+Kuala Nerus		MY	Terengganu	5.373	103.021	93
+Krasnogorsk	kurasunogorusuku	RU	Moscow Oblast	55.819	37.330	93
+Kudus		ID	Central Java	-6.805	110.841	92
+Cuamba	ku an ba	MZ	Niassa Province	-14.803	36.537	92
+Cuamba	kua mu ba	MZ	Niassa Province	-14.803	36.537	92
+Zhongshu	Kuang-hsi	CN	Yunnan	24.517	103.767	92
+Kunjah		PK	Punjab	32.530	73.975	91
+Kunjah	Kundzha	PK	Punjab	32.530	73.975	91
+Kunjah	kujaha	PK	Punjab	32.530	73.975	91
+Kuznetsk		RU	Penza Oblast	53.117	46.600	90
+Kuznetsk	Kusnezk	RU	Penza Oblast	53.117	46.600	90
+Kuznetsk	Kuznec'k	RU	Penza Oblast	53.117	46.600	90
+Kuznetsk	Kuzneck	RU	Penza Oblast	53.117	46.600	90
+Kuznetsk	Kuzneckas	RU	Penza Oblast	53.117	46.600	90
+Kuznetsk	Kuznetk	RU	Penza Oblast	53.117	46.600	90
+Kuznetsk	Kuznieck	RU	Penza Oblast	53.117	46.600	90
+Kuznetsk	Kuznjeck	RU	Penza Oblast	53.117	46.600	90
+Kuznetsk	ku zi nie ci ke	RU	Penza Oblast	53.117	46.600	90
+Cubal	Kubal	AO	Benguela	-13.039	14.245	90
+Kwangyang	Kuwagyan	KR	Jeollanam-do	34.975	127.589	89
+Kūhdasht		IR	Lorestan Province	33.533	47.610	89
+Kūhdasht	Kuh-i-Dasht	IR	Lorestan Province	33.533	47.610	89
+Gusong	Ku-sung	CN	Sichuan	28.313	105.238	88
+Gusong	Ku-sung-hsien	CN	Sichuan	28.313	105.238	88
+Xujiang	Kuang-ch'ang	CN	Jiangxi	26.839	116.320	87
+Xujiang	Kuang-ch'ang-hsien	CN	Jiangxi	26.839	116.320	87
+Kirkland	Kurkland	US	Washington	47.681	-122.209	87
+Clifton	kurifuton	US	New Jersey	40.858	-74.164	86
+Guozhen	Kuo-chen	CN	Shaanxi	34.366	107.359	85
+Courbevoie	Kurb'ovoa	FR	Île-de-France	48.897	2.257	85
+Courbevoie	Kurbevua	FR	Île-de-France	48.897	2.257	85
+Courbevoie	Kurbvoa	FR	Île-de-France	48.897	2.257	85
+Courbevoie	ku er bu wa	FR	Île-de-France	48.897	2.257	85
+Courbevoie	kuleubeubua	FR	Île-de-France	48.897	2.257	85
+Courbevoie	kurubuvuoa	FR	Île-de-France	48.897	2.257	85
+Qufu	Kufow	CN	Shandong	35.597	116.991	85
+Créteil	kureteiyu	FR	Île-de-France	48.793	2.466	85
+Kraljevo	kuraryevuo	RS	Central Serbia	43.726	20.689	83
+Uman	Kuman	UA	Cherkasy	48.750	30.219	82
+Cranston	kuransuton	US	Rhode Island	41.780	-71.437	81
+Klin	kurin	RU	Moscow Oblast	56.332	36.729	81
+Junlian	Kunlien	CN	Sichuan	28.171	104.512	81
+Junlian	Kunlien-hsien	CN	Sichuan	28.171	104.512	81
+Curvelo	Kurvelu	BR	Minas Gerais	-18.756	-44.431	81
+Curvelo	ku er wei lu	BR	Minas Gerais	-18.756	-44.431	81
+Curvelo	kurbhelo	BR	Minas Gerais	-18.756	-44.431	81
+Qŭnghirot	Kungirot	UZ	Karakalpakstan	43.043	58.839	80
+Qŭnghirot	Kungrad	UZ	Karakalpakstan	43.043	58.839	80
+Koch Bihār	Kuch Bihar	IN	West Bengal	26.325	89.445	79
+Curepipe	kulepipe	MU	Plaines Wilhems	-20.316	57.526	79
+Curepipe	kur pip	MU	Plaines Wilhems	-20.316	57.526	79
+Al Ḩayy	Kut al Hai	IQ	Wasit	32.174	46.043	78
+Kuacjok		SS	Warrap	8.303	27.980	78
+Kuacjok	Kuadzhok	SS	Warrap	8.303	27.980	78
+Kuacjok	Kuajok	SS	Warrap	8.303	27.980	78
+Kuacjok	ku'acajoka	SS	Warrap	8.303	27.980	78
+Kuacjok	kuajjoku	SS	Warrap	8.303	27.980	78
+Kuacjok	kuyacajoka	SS	Warrap	8.303	27.980	78
+Kuacjok	kuʿecijoki	SS	Warrap	8.303	27.980	78
+Gurdaspur	kurtaspur	IN	Punjab	32.039	75.403	78
+Kunitachi		JP	Tokyo	35.683	139.438	77
+Kundla		IN	Gujarat	21.342	71.306	77
+Crewe	kuru	GB	England	53.098	-2.442	76
+Mineralnye Vody	kuang shui cheng	RU	Stavropol Kray	44.210	43.135	76
+Kruševac	kurushevuatsu	RS	Central Serbia	43.580	21.334	75
+Kumanovo		MK	Kumanovo	42.133	21.716	75
+Kumanovo	Kumakovo	MK	Kumanovo	42.133	21.716	75
+Kumanovo	Kumanava	MK	Kumanovo	42.133	21.716	75
+Kumanovo	Kumanova	MK	Kumanovo	42.133	21.716	75
+Kumanovo	Kumanovas	MK	Kumanovo	42.133	21.716	75
+Kumanovo	Kumanove	MK	Kumanovo	42.133	21.716	75
+Kumanovo	Kumanowo	MK	Kumanovo	42.133	21.716	75
+Kumanovo	ku ma nuo wo	MK	Kumanovo	42.133	21.716	75
+Kumanovo	kumanobho	MK	Kumanovo	42.133	21.716	75
+Kumanovo	kumanobo	MK	Kumanovo	42.133	21.716	75
+Kumanovo	kumanovuo	MK	Kumanovo	42.133	21.716	75
+Củ Chi	Ku-Chi	VN	Ho Chi Minh City (HCMC)	10.973	106.493	75
+Gūdūr	kutur	IN	Andhra Pradesh	14.151	79.852	75
+Gucheng Chengguanzhen	Ku-ch'eng	CN	Hubei	32.266	111.635	74
+Gucheng Chengguanzhen	Ku-ch'eng-hsien	CN	Hubei	32.266	111.635	74
+Huayuan	Kuei-ch'i	CN	Jiangxi	28.286	117.207	74
+Huayuan	Kuei-ch'i-hsien	CN	Jiangxi	28.286	117.207	74
+Huayuan	Kuei-ch'i-hsien-ch'eng	CN	Jiangxi	28.286	117.207	74
+Huayuan	Kuei-hsi	CN	Jiangxi	28.286	117.207	74
+Huangchuan	Kuang-chou	CN	Henan	32.139	115.043	73
+Qarasu	Kung-ch'en	CN	Xinjiang	44.203	80.416	71
+Qarasu	Kung-ch'en-ch'eng	CN	Xinjiang	44.203	80.416	71
+Qarasu	Kurgash	CN	Xinjiang	44.203	80.416	71
+Krishnagiri	kurishunagiri	IN	Tamil Nadu	12.519	78.214	71
+Cremona	kuremona	IT	Lombardy	45.133	10.021	71
+Guiping	Kuei-p'ing	CN	Guangxi	23.395	110.074	71
+Guiping	Kuei-p'ing-hsien	CN	Guangxi	23.395	110.074	71
+Kuandian		CN	Liaoning	40.729	124.785	71
+Gongchangling	Kung-ch'ang-ling	CN	Liaoning	41.117	123.450	71
+Kurortnyy		RU	Leningradskaya Oblast'	60.166	29.908	71
+Kurortnyy	Kuusela	RU	Leningradskaya Oblast'	60.166	29.908	71
+Kladno	kuradono	CZ	Central Bohemia	50.147	14.103	70
+Kungsholmen		SE	Stockholm	59.332	18.041	69
+Belogorsk	Kuibyshevka	RU	Amur Oblast	50.912	128.512	68
+Belogorsk	Kuybyshevka	RU	Amur Oblast	50.912	128.512	68
+Belogorsk	Kuybyshevka-Vostochnaya	RU	Amur Oblast	50.912	128.512	68
+Kstovo	kusutovuo	RU	Nizhny Novgorod Oblast	56.148	44.199	67
+Kurihara		JP	Miyagi	38.750	141.000	67
+Kungur		RU	Perm Krai	57.414	56.972	66
+Kungur	Kunqur	RU	Perm Krai	57.414	56.972	66
+Kungur	kun gu er	RU	Perm Krai	57.414	56.972	66
+Kungur	kung-guleu	RU	Perm Krai	57.414	56.972	66
+Kungur	kunguleu	RU	Perm Krai	57.414	56.972	66
+Klintsy	kurintsui	RU	Bryansk Oblast	52.760	32.239	66
+Quwaysinā	Kuesnah	EG	Monufia	30.565	31.158	66
+Quwaysinā	Kuvejsina	EG	Monufia	30.565	31.158	66
+Quwaysinā	Kuweisna	EG	Monufia	30.565	31.158	66
+Quwaysinā	ku way s na	EG	Monufia	30.565	31.158	66
+Korba	Kurba	TN	Nabeul Governorate	36.579	10.859	66
+Kumertau		RU	Bashkortostan Republic	52.765	55.788	65
+Kumertau	Kumiertau	RU	Bashkortostan Republic	52.765	55.788	65
+Kumertau	Kumjartau	RU	Bashkortostan Republic	52.765	55.788	65
+Kumertau	Kumjertau	RU	Bashkortostan Republic	52.765	55.788	65
+Kumertau	ku mei er tao	RU	Bashkortostan Republic	52.765	55.788	65
+Kunyang		CN	Zhejiang	27.666	120.566	65
+Khulm	Kulm	AF	Balkh	36.697	67.698	65
+Khulm	kurumu	AF	Balkh	36.697	67.698	65
+Khulm	kuልም	AF	Balkh	36.697	67.698	65
+Crotone	kurotone	IT	Calabria	39.081	17.128	65
+Koulikoro	Kulikoras	ML	Koulikoro	12.863	-7.560	64
+Koulikoro	Kulikoro	ML	Koulikoro	12.863	-7.560	64
+Koulikoro	Kulikɔrɔ	ML	Koulikoro	12.863	-7.560	64
+Koulikoro	Kulukɔrɔ	ML	Koulikoro	12.863	-7.560	64
+Koulikoro	ku li ke luo	ML	Koulikoro	12.863	-7.560	64
+Koulikoro	kulikwero	ML	Koulikoro	12.863	-7.560	64
+Koulikoro	kullikolo	ML	Koulikoro	12.863	-7.560	64
+Koulikoro	kurikoro	ML	Koulikoro	12.863	-7.560	64
+Kunnamkulam		IN	Kerala	10.647	76.067	64
+Kunnamkulam	Kunamkulam	IN	Kerala	10.647	76.067	64
+Kunnamkulam	kun na mu ku lan	IN	Kerala	10.647	76.067	64
+Kunnamkulam	kunnamakulama	IN	Kerala	10.647	76.067	64
+Kunnamkulam	kunnankulam	IN	Kerala	10.647	76.067	64
+Kulai		MY	Johor	1.656	103.603	64
+Kulai	Kuli	MY	Johor	1.656	103.603	64
+Guanyin	Kuan-yin-chen	CN	Sichuan	29.099	104.394	64
+Kuşadası		TR	Aydın	37.860	27.257	63
+Kuşadası	Kush Adasi	TR	Aydın	37.860	27.257	63
+Kuşadası	Kushadasi	TR	Aydın	37.860	27.257	63
+Kuşadası	Kushadassi	TR	Aydın	37.860	27.257	63
+Kuşadası	Kushadasy	TR	Aydın	37.860	27.257	63
+Kuşadası	Kuushadasy	TR	Aydın	37.860	27.257	63
+Kuşadası	ku sha da se	TR	Aydın	37.860	27.257	63
+Kuşadası	kushadas	TR	Aydın	37.860	27.257	63
+Kuşadası	kushadasu	TR	Aydın	37.860	27.257	63
+Kuşadası	kusyadaseu	TR	Aydın	37.860	27.257	63
+Qurayyāt	Kuryat	OM	Muscat	23.263	58.920	63
+Qiryat Ata	Kufritta	IL	Haifa	32.811	35.113	63
+Coon Rapids	Kun Rapids	US	Minnesota	45.120	-93.288	62
+Coon Rapids	ku en la pi ci	US	Minnesota	45.120	-93.288	62
+Coon Rapids	ku en la pi zi	US	Minnesota	45.120	-93.288	62
+Coon Rapids	kunlaepijeu	US	Minnesota	45.120	-93.288	62
+Kuchāman		IN	Rajasthan	27.147	74.857	62
+Kuchāman	Kuchaman City	IN	Rajasthan	27.147	74.857	62
+Kuchāman	Kuchawan	IN	Rajasthan	27.147	74.857	62
+Kuroiso		JP	Tochigi	36.967	140.050	61
+Kuroiso	Kuroiso-shi	JP	Tochigi	36.967	140.050	61
+Tahe	Ku-ch'i-ku	CN	Heilongjiang	52.321	124.698	61
+Cupertino	Kupertino	US	California	37.323	-122.032	61
+Cupertino	ku bi di nuo	US	California	37.323	-122.032	61
+Cupertino	kupachino	US	California	37.323	-122.032	61
+Cupertino	kupartino	US	California	37.323	-122.032	61
+Cupertino	kupeotino	US	California	37.323	-122.032	61
+Pokrovsk	kurasunoarumeisuku	UA	Donetsk	48.280	37.177	60
+Kuwait City		KW	Al Asimah	29.367	47.974	60
+Kuwait City	Kuvaeyt	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Kuvajt	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Kuvajto	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Kuvajturbo	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Kuveitas	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Kuväyt	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Kuwait Stad	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Kuwait by	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Kuwait-Stadt	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Kuwait-Urbo	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Kuwayt	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Kuweit	KW	Al Asimah	29.367	47.974	60
+Kuwait City	Kuwejt	KW	Al Asimah	29.367	47.974	60
+Kuwait City	kuueto shi	KW	Al Asimah	29.367	47.974	60
+Kuwait City	kuweiteu	KW	Al Asimah	29.367	47.974	60
+Kuwait City	kuweiteusiti	KW	Al Asimah	29.367	47.974	60
+Kurkali Sindh Pakistan		PK	Sindh	25.941	68.818	59
+Kırklareli	kurukurareri	TR	Kırklareli	41.735	27.225	58
+Juye	Kuyehhsien	CN	Shandong	35.387	116.072	58
+Guiren	Kuei-jen	CN	Jiangsu	33.670	118.189	57
+Guiren	Kuei-jen-chi	CN	Jiangsu	33.670	118.189	57
+Dehdasht	Kuhgiluyeh	IR	Kohgiluyeh and Boyer-Ahmad	30.793	50.565	57
+Okcheon	Kumgu-ri	KR	North Chungcheong	36.301	127.568	57
+Kūt-e ‘Abdollāh		IR	Khuzestan	31.239	48.656	56
+Kūt-e ‘Abdollāh	Kut Abdullah	IR	Khuzestan	31.239	48.656	56
+Kūt-e ‘Abdollāh	Kut `Abdollah	IR	Khuzestan	31.239	48.656	56
+Kūt-e ‘Abdollāh	Kut-e-`Abd Allah	IR	Khuzestan	31.239	48.656	56
+Kutu		CD	Mai-Ndombe	-2.725	18.148	56
+Gongyi	Kung-hsien	CN	Henan	34.755	113.011	56
+Cuneo	Kuneo	IT	Piedmont	44.391	7.548	56
+Kuala Selangor		MY	Selangor	3.350	101.250	56
+Kudamatsu		JP	Yamaguchi	34.010	131.866	56
+Bonan	Kuting	CN	Yunnan	25.463	99.528	56
+Linqiong	Kung-lai	CN	Sichuan	30.416	103.461	56
+Klimovsk	kurimofusuku	RU	Moscow Oblast	55.364	37.530	55
+Kavanur	Kundrathur	IN	Tamil Nadu	12.996	80.075	55
+Cuenca	Kuehnka	ES	Castille-La Mancha	40.067	-2.133	55
+Cuenca	Kuenka	ES	Castille-La Mancha	40.067	-2.133	55
+Cuenca	ku'ainaka	ES	Castille-La Mancha	40.067	-2.133	55
+Cuenca	ku'ainka	ES	Castille-La Mancha	40.067	-2.133	55
+Cuenca	kuengka	ES	Castille-La Mancha	40.067	-2.133	55
+Cuenca	kun ka	ES	Castille-La Mancha	40.067	-2.133	55
+Kupchino		RU	St. Petersburg	59.859	30.388	54
+Kupchino	Kupsila	RU	St. Petersburg	59.859	30.388	54
+Koumra	kumra	TD	Mandoul	8.916	17.550	54
+Koumra	kumura	TD	Mandoul	8.916	17.550	54
+Cathedral City	Kutidrul Siti	US	California	33.780	-116.465	54
+Kurihama		JP	Kanagawa	35.228	139.702	54
+Commerce City	Kumurs Siti	US	Colorado	39.808	-104.934	54
+Thái Bình	Kua Loc	VN	Hưng Yên Province	20.450	106.340	53
+Konch	Kunch	IN	Uttar Pradesh	25.995	79.151	53
+Cuxhaven	Kuksgafen	DE	Lower Saxony	53.868	8.699	53
+Cuxhaven	Kukskhafen	DE	Lower Saxony	53.868	8.699	53
+Cuxhaven	Kukskhaven	DE	Lower Saxony	53.868	8.699	53
+Cuxhaven	ku ke si gang	DE	Lower Saxony	53.868	8.699	53
+Cuxhaven	kugseuhapen	DE	Lower Saxony	53.868	8.699	53
+Cuxhaven	kukkusuhafen	DE	Lower Saxony	53.868	8.699	53
+Clamart	kuramaru	FR	Île-de-France	48.803	2.267	51
+Qulsary	Kul'sari	KZ	Atyrau Oblisi	46.953	54.020	51
+Qulsary	Kul'sary	KZ	Atyrau Oblisi	46.953	54.020	51
+Krujë	kuruya	AL	Durrës County	41.509	19.793	51
+Guanzhuang	Kuan-chuang	CN	Shandong	36.263	119.194	51
+Guanzhuang	Kung-chuang	CN	Shandong	36.263	119.194	51
+Cumbernauld	Kumburnold	GB	Scotland	55.947	-3.991	51
+Kirkcaldy	Kurkoldi	GB	Scotland	56.117	-3.160	50
+Kuchai Lama		MY	Kuala Lumpur	3.085	101.691	50
+Kurayoshi		JP	Tottori	35.433	133.817	49
+Kutno		PL	Łódź Voivodeship	52.231	19.364	48
+Kuybyshev		RU	Novosibirsk Oblast	55.448	78.319	48
+Kurganinsk		RU	Krasnodar Krai	44.884	40.589	48
+Kunnamangalam		IN	Kerala	11.305	75.878	47
+Kulu		TR	Konya	39.095	33.080	47
+Kuils River		ZA	Western Cape	-33.942	18.707	47
+Kurchatov		RU	Kursk Oblast	51.654	35.687	47
+Kurseong		IN	West Bengal	26.883	88.277	46
+Kumi		UG	Eastern Region	1.461	33.936	44
+Kuiya		CN	Xinjiang	37.296	79.636	43
+Kundian		PK	Punjab	32.458	71.479	43
+Kumbalangy		IN	Kerala	9.880	76.284	42
+Kudappanakkunnu		IN	Kerala	8.551	76.961	42
+Kurobe-shi		JP	Toyama	36.901	137.450	42
+Kulathummal		IN	Kerala	8.507	77.081	40
+Kurinjippādi		IN	Tamil Nadu	11.550	79.591	40
+Kuala Kangsar		MY	Perak	4.767	100.933	39
+Kuroishi		JP	Aomori	40.646	140.584	39
+Kumhāri		IN	Chhattisgarh	21.267	81.517	38
+Kulebaki		RU	Nizhny Novgorod Oblast	55.413	42.532	38
+Kumta		IN	Karnataka	14.429	74.419	37
+Kukës		AL	Kukës County	42.077	20.422	36
+Kumo		NG	Gombe State	10.048	11.211	36
+Kualakapuas		ID	Central Kalimantan	-3.009	114.388	36
+Kutum		SD	Northern Darfur	14.200	24.667	35
+Kuji		JP	Iwate	40.188	141.769	34
+Kunwi		KR	Gyeongsangbuk-do	36.235	128.573	34
+Kuruvattūr		IN	Kerala	11.336	75.835	34
+Kunigal		IN	Karnataka	13.023	77.025	34
+Kushva		RU	Sverdlovsk Oblast	58.287	59.748	34
+Kuala Tungkal		ID	Jambi	-0.816	103.461	34
+Kurumbapet		IN	Puducherry	11.940	79.771	33
+Kuroda		JP	Aichi	35.350	136.783	33
+Kudat		MY	Sabah	6.887	116.824	32
+Kumru		TR	Ordu	40.874	37.264	32
+Kurtalan		TR	Siirt	37.925	41.685	32
+Kudymkar		RU	Perm Krai	59.015	54.653	32
+Kutoarjo		ID	Central Java	-7.717	109.913	31
+Kuala Belait		BN	Belait	4.584	114.231	31
+Kula		TR	Manisa	38.547	28.650	31
+Kuçovë		AL	Berat County	40.800	19.917	31
+Kuala Kurau		MY	Perak	5.018	100.428	31
+Kūrāli		IN	Punjab	30.834	76.577	31
+Kusŏng-si		KP	P'yŏngan-bukto	39.980	125.253	31
+Kundapura		IN	Karnataka	13.631	74.690	30
+Kuah		MY	Kedah	6.326	99.843	30
+Kuta		ID	Bali	-8.723	115.172	30
+Kudrovo		RU	Leningradskaya Oblast'	59.903	30.511	30
+Kurye		KR	Jeollanam-do	35.209	127.464	30
+Kur’yanovo		RU	Moscow	55.656	37.701	30
+Kuskovo		RU	Moscow Oblast	55.738	37.795	30
+Kushchyovskaya		RU	Krasnodar Krai	46.560	39.632	30
+Kuttuparamba		IN	Kerala	11.828	75.566	30
+Kumbalam		IN	Kerala	9.906	76.311	29
+Kuvandyk		RU	Orenburg Oblast	51.485	57.358	29
+Kurunegala		LK	North Western Province	7.484	80.368	29
+Kungyangon		MM	Yangon	16.443	96.019	28
+Kukshi		IN	Madhya Pradesh	22.207	74.758	28
+Kulittalai		IN	Tamil Nadu	10.935	78.413	28
+Kuangshi		CN	Hebei	38.072	114.046	28
+Kurihashi		JP	Saitama	36.133	139.700	28
+Kulmbach		DE	Bavaria	50.101	11.450	28
+Kuanchuan		CN	Gansu	34.166	105.541	27
+Kullattūr		IN	Tamil Nadu	12.942	80.195	27
+Kundarkhi		IN	Uttar Pradesh	28.683	78.786	27
+Kubang Semang		MY	Penang	5.404	100.457	27
+Kupyansk		UA	Kharkiv	49.710	37.616	27
+Kumārapuram		IN	Kerala	9.271	76.433	27
+Kulasēkarapuram		IN	Kerala	9.091	76.530	27
+Kūdligi		IN	Karnataka	14.905	76.385	27
+Kulp		TR	Diyarbakır Province	38.498	41.007	27
+Kuoyiqi		CN	Xinjiang	37.355	79.721	26
+Kūdlu		IN	Kerala	12.530	74.979	26
+Kunisaki		JP	Oita	33.555	131.728	26
+Kubinka		RU	Moscow Oblast	55.580	36.704	26
+Kuttikkāttūr		IN	Kerala	11.263	75.880	26
+Kuttippuram		IN	Kerala	10.842	76.031	26
+Kushikino		JP	Kagoshima	31.717	130.267	26
+Kuttampuzha		IN	Kerala	10.150	76.735	25
+Kutkai		MM	Shan State	23.458	97.938	25
+Kunda		IN	Uttar Pradesh	25.717	81.514	25
+Kushtagi		IN	Karnataka	15.756	76.191	25
+Kut Chap		TH	Udon Thani	17.426	102.567	25
+Kulachi		PK	Khyber Pakhtunkhwa	31.931	70.460	24
+Kuala Penyu		MY	Sabah	5.571	115.598	24
+Kungälv		SE	Västra Götaland	57.871	11.981	24
+Kungälv	Kungaelv	SE	Västra Götaland	57.871	11.981	24
+Kurenivka		UA	Kyiv City	50.494	30.471	24
+Kutiatodu		IN	Kerala	9.800	76.333	24
+Kulgam		IN	Jammu and Kashmir	33.645	75.019	24
+Kūmher		IN	Rajasthan	27.317	77.371	24
+Kuchera		IN	Rajasthan	26.987	73.971	23
+Kudachi		IN	Karnataka	16.628	74.854	23
+Kurduvādi		IN	Maharashtra	18.093	75.416	23
+Kunnatnād		IN	Kerala	10.043	76.424	23
+Kumano		JP	Hiroshima	34.333	132.570	23
+Kurikuppi		IN	Karnataka	15.218	76.649	23
+Kurandvād		IN	Maharashtra	16.683	74.589	22
+Kushima		JP	Miyazaki	31.486	131.242	22
+Kurono		JP	Gifu	35.467	136.633	22
+Kuri Dulal		PK	Punjab	33.384	73.264	22
+Kuppam		IN	Andhra Pradesh	12.749	78.342	22
+Kutná Hora		CZ	Central Bohemia	49.948	15.268	22
+Küçükçiğli		TR	İzmir Province	38.502	27.053	22
+Küçükçiğli	Kuecuekcigli	TR	İzmir Province	38.502	27.053	22
+Kundli		IN	Haryana	28.869	77.121	22
+Kuju		IN	Jharkhand	23.725	85.510	21
+Kuzhithurai		IN	Tamil Nadu	8.318	77.192	21
+Kuang		MY	Selangor	3.259	101.554	21
+Kuyera		ET	Oromiya	7.300	38.650	21
+Kuseifa		IL	Southern District	31.245	35.093	21
+Kurchaloy		RU	Chechnya	43.205	46.088	21
+Kumakura		JP	Fukushima	37.153	140.168	21
+Kuchinarai		TH	Kalasin	16.541	104.050	21
+Kürten		DE	North Rhine-Westphalia	51.050	7.267	20
+Kunkujang		GM	Western	13.390	-16.673	20
+Kulu		IN	Himachal Pradesh	31.958	77.108	20
+Kusa		RU	Chelyabinsk	55.345	59.440	20
+Kumbhrāj		IN	Madhya Pradesh	24.373	77.048	20
+Kuraymah		SD	Northern State	18.550	31.850	20
+Kujang-ŭp		KP	P'yŏngan-bukto	39.867	126.030	20
+Kuala Pilah		MY	Negeri Sembilan	2.739	102.249	20
+Kurikka		FI	South Ostrobothnia	62.617	22.417	19
+Kuala Kedah		MY	Kedah	6.100	100.300	19
+Kuala Ketil		MY	Kedah	5.600	100.650	19
+Kurovskoye		RU	Moscow Oblast	55.582	38.920	19
+Kui Buri		TH	Prachuap Khiri Khan	12.083	99.854	19
+Kulpahār		IN	Uttar Pradesh	25.320	79.639	19
+Kunnimangalam		IN	Puducherry	12.074	75.241	19
+Kundgol		IN	Karnataka	15.256	75.247	19
+Kungsbacka		SE	Halland	57.487	12.076	19
+Kurumathur		IN	Kerala	12.040	75.411	19
+Kurakhove		UA	Donetsk	47.985	37.281	18
+Kunnummal		IN	Kerala	11.683	75.711	18
+Kurtamysh		RU	Kurgan Oblast	54.910	64.432	18
+Kurayyimah		JO	Irbid	32.276	35.599	18
+Kulattuppālaiyam		IN	Tamil Nadu	10.761	77.584	18
+Kulasegaram		IN	Tamil Nadu	8.363	77.298	17
+Kuna		US	Idaho	43.492	-116.420	17
+Kusum Pur		IN	Delhi	28.555	77.157	17
+Kudepsta		RU	Krasnodar Krai	43.495	39.893	17
+Kushk		AF	Herat	33.296	61.952	17
+Kutiyāna		IN	Gujarat	21.624	69.985	17
+Kukmor		RU	Tatarstan Republic	56.186	50.894	17
+Kumla		SE	Örebro	59.128	15.143	17
+Kumagunnam		NG	Yobe State	13.155	10.635	17
+Kuoshi'airike		CN	Xinjiang	38.623	77.279	16
+Kupino		RU	Novosibirsk Oblast	54.367	77.307	16
+Kushimoto		JP	Wakayama	33.468	135.779	16
+Kumano		JP	Mie	33.904	136.122	16
+Kuliouou - Kalani Iki		US	Hawaii	21.297	-157.745	16
+Kuthalam		IN	Tamil Nadu	11.074	79.562	16
+Künzell		DE	Hesse	50.544	9.718	16
+Kuda		IN	Nagaland	25.891	93.739	16
+Kukawa		NG	Borno State	12.925	13.566	16
+Kudāl		IN	Maharashtra	16.011	73.689	16
+Kunda dya Baze		AO	Malanje	-8.908	17.053	16
+Kutchan		JP	Hokkaido	42.901	140.741	16
+Kumārapālaiyam		IN	Tamil Nadu	11.502	77.256	16
+Kuchinda		IN	Odisha	21.744	84.348	16
+Kurwai		IN	Madhya Pradesh	24.117	78.038	15
+Kuala Lipis		MY	Pahang	4.184	102.047	15
+Kulunda		RU	Altai Krai	52.565	78.939	15
+Kushālnagar		IN	Karnataka	12.458	75.959	15
+Kudali		IN	Kerala	11.920	75.472	15
+Künzelsau		DE	Baden-Wurttemberg	49.282	9.684	15
+Künzelsau	Kuenzelsau	DE	Baden-Wurttemberg	49.282	9.684	15
+Kunnumma		IN	Kerala	9.357	76.413	15
+Kunjānpālaiyam		IN	Tamil Nadu	11.586	77.801	15
+Kuusamo		FI	North Ostrobothnia	65.964	29.189	15
+Kumārapuram		IN	Tamil Nadu	8.292	77.321	15
+Kupwāra		IN	Jammu and Kashmir	34.031	74.264	15
+Kuleshovka		RU	Rostov	47.079	39.555	15
+Kurumpilavu		IN	Kerala	10.411	76.168	14
+Kuragino		RU	Krasnoyarsk Krai	53.888	92.682	14
+Kumagawa		JP	Fukui	35.444	135.901	14
+Kuala Perlis		MY	Perlis	6.400	100.133	14
+Kunkuri		IN	Chhattisgarh	22.742	83.951	14
+Kurud		IN	Chhattisgarh	20.831	81.722	14
+Kumaralingam		IN	Tamil Nadu	10.489	77.350	14
+Kunjatturu		IN	Kerala	12.747	74.888	14
+Kureekkad		IN	Kerala	9.930	76.375	13
+Kumaragiri		IN	Tamil Nadu	8.745	78.052	13
+Kūshk		IR	Isfahan	32.642	51.500	13
+Kuttyattur		IN	Kerala	11.970	75.488	13
+Kulan		KZ	Zhambyl	42.910	72.716	13
+Küssnacht		CH	Schwyz	47.086	8.442	13
+Küssnacht	Kuessnacht	CH	Schwyz	47.086	8.442	13
+Kumarghat		IN	Tripura	24.160	92.033	13
+Kujama		NG	Kaduna State	10.458	7.638	13
+Kuz’molovskiy		RU	Leningradskaya Oblast'	60.109	30.491	13
+Kulattūr		IN	Tamil Nadu	11.849	77.751	13
+Kurāra		IN	Uttar Pradesh	25.980	79.990	13
+Kuressaare		EE	Saare	58.254	22.492	13
+Kuurne		BE	Flanders	50.851	3.282	13
+Kuala Pahang		MY	Pahang	3.532	103.462	13
+Kurumbalūr		IN	Tamil Nadu	11.236	78.801	12
+Kuala Sungai Baru		MY	Melaka	2.359	102.035	12
+Kuttūr		IN	Kerala	10.559	76.200	12
+Kuhsān		AF	Herat	34.654	61.198	12
+Kurskaya		RU	Stavropol Kray	44.043	44.455	12
+Kutina		HR	Sisak-Moslavina	45.475	16.782	12
+Kukdeshwar		IN	Madhya Pradesh	24.483	75.268	12
+Kurşunlu		TR	Çankırı	40.841	33.260	12
+Kumburgaz		TR	Istanbul	41.030	28.454	12
+Kuřim		CZ	South Moravian	49.299	16.531	12
+Kurattissery		IN	Kerala	9.319	76.528	12
+Kuryk		KZ	Mangystau	43.180	51.681	12
+Kuhalur		IN	Tamil Nadu	11.434	77.496	12
+Kudwā		IN	Maharashtra	21.478	80.186	12
+Kugesi		RU	Chuvash Republic	56.029	47.293	12
+Küsnacht		CH	Zurich	47.318	8.584	12
+Küsnacht	Kuesnacht	CH	Zurich	47.318	8.584	12
+Kuringen		BE	Flanders	50.944	5.299	11
+Kūttāli		IN	Kerala	11.585	75.767	11
+Kuriyama		JP	Hokkaido	43.055	141.784	11
+Kurman		UA	Crimea	45.503	34.301	11
+Kulattūr		IN	Tamil Nadu	10.705	78.551	11
+Kursavka		RU	Stavropol Kray	44.462	42.504	11
+Kupavna		RU	Moscow Oblast	55.746	38.131	11
+Kuvshinovo		RU	Tver Oblast	57.029	34.179	11
+Kuhsar		IR	Tehran	35.965	50.791	11
+Kuršėnai		LT	Siauliai	56.003	22.937	11
+Kūhbanān		IR	Kerman	31.410	56.283	11
+Kurchatov		KZ	Abai Region	50.756	78.542	11
+Kurunjang		AU	Victoria	-37.676	144.597	11
+Kushālgarh		IN	Rajasthan	23.199	74.451	11
+Kushnarënkovo		RU	Bashkortostan Republic	55.105	55.351	11
+Kulattūr		IN	Tamil Nadu	9.003	78.193	11
+Kuytun		RU	Irkutsk Oblast	54.339	101.508	11
+Kufstein		AT	Tyrol	47.583	12.167	11
+Kuala Rompin		MY	Pahang	2.817	103.483	10
+Kurmuk		SD	Blue Nile	10.557	34.287	10
+Kümmersbruck		DE	Bavaria	49.419	11.888	10
+Kusavampatti		IN	Tamil Nadu	11.219	78.181	10
+Kumbalgod		IN	Karnataka	12.879	77.446	10
+Kudowa-Zdrój		PL	Lower Silesia	50.443	16.244	10
+Kungsängen		SE	Stockholm	59.479	17.748	10
+Kungsängen	Kungsaengen	SE	Stockholm	59.479	17.748	10
+Kürti		CN	Xinjiang	47.200	89.305	10
+Kürti	Kuerti	CN	Xinjiang	47.200	89.305	10
+Kunratice		CZ	Prague	50.014	14.483	10
+Kūcheşfahān		IR	Gilan Province	37.278	49.772	10
+Kurthaur		IN	Bihar	25.562	85.122	10
+Kuldīga		LV	Kuldīga Municipality	56.974	21.957	10
+Kur		AZ	Şǝmkir	40.906	46.185	10
+Kutalli		AL	Berat County	40.784	19.787	10
+Kunszentmárton		HU	Jász-Nagykun-Szolnok	46.839	20.289	10
+Kuanda		RU	Zabaykalskiy (Transbaikal) Kray	56.327	116.093	10
+Kuyeda		RU	Perm Krai	56.431	55.591	10
+Kumbi		IN	Manipur	24.433	93.813	10
+Kura		NG	Kano State	11.772	8.426	10
+Kulhudhuffushi		MV	Haa Dhaalu Atholhu	6.622	73.070	10
+Kundiawa		PG	Chimbu Province	-6.020	144.969	9
+Kudelstaart		NL	North Holland	52.234	4.751	9
+Kutus		KE	Kirinyaga County	-0.575	37.327	9
+Kurino		JP	Kagoshima	31.950	130.717	9
+Kuruman		ZA	Northern Cape	-27.464	23.436	9
+Kumārmunda		IN	Odisha	22.300	84.783	9
+Kubrat		BG	Razgrad	43.797	26.501	9
+Kunszentmiklós		HU	Bács-Kiskun	47.027	19.126	9
+Kullar		TR	Kocaeli	40.724	29.989	9
+Kurchum		KZ	East Kazakhstan	48.566	83.661	9
+Kunnattūr		IN	Tamil Nadu	11.273	77.411	9
+Kurgunta		IN	Karnataka	17.193	77.358	9
+Kuzovatovo		RU	Ulyanovsk	53.547	47.686	9
+Kumeu		NZ	Auckland	-36.767	174.567	9
+Kurmūr		IN	Odisha	18.755	82.938	9
+Kuluncak		TR	Malatya	38.877	37.663	8
+Kunhegyes		HU	Jász-Nagykun-Szolnok	47.367	20.633	8
+Kusterdingen		DE	Baden-Wurttemberg	48.523	9.120	8
+Küps		DE	Bavaria	50.193	11.276	8
+Kupiskis		LT	Panevėžys	55.840	24.980	8
+Kulundu		KG	Batken	40.106	69.641	8
+Kupyansk-Vuzlovyi		UA	Kharkiv	49.671	37.643	8
+Kulpsville		US	Pennsylvania	40.243	-75.337	8
+Kumylzhenskaya		RU	Volgograd Oblast	49.882	42.586	8
+Kumar Kaibarta Gaon		IN	Assam	26.751	94.236	8
+Kuraby		AU	Queensland	-27.607	153.094	8
+Kushuhum		UA	Zaporizhzhia	47.710	35.216	8
+Kuala Nerang		MY	Kedah	6.258	100.613	8
+Kurpania		IN	Jharkhand	23.792	85.932	8
+Kūhnānī		IR	Lorestan Province	33.403	47.327	8
+Kulappuram		IN	Tamil Nadu	8.322	77.149	8
+Kukuna		SL	Northern Province	9.398	-12.665	8
+Kumaranellūr		IN	Kerala	10.670	76.248	8
+Kuppenheim		DE	Baden-Wurttemberg	48.828	8.254	8
+Kuta		NG	Niger State	9.869	6.710	8
+Kuruppanāyakkanpālaiyam		IN	Tamil Nadu	11.464	77.694	7
+Kusmi		IN	Chhattisgarh	23.284	83.908	7
+Kurkhera		IN	Maharashtra	20.618	80.209	7
+Kuhmo		FI	Kainuu	64.133	29.517	7
+Kuma		JP	Ehime	33.657	132.902	7
+Kuramae		JP	Tokyo	35.703	139.791	7
+Kukkudākhandi		IN	Odisha	19.394	84.755	7
+Kunnattūr		IN	Tamil Nadu	12.348	78.510	7
+Kurlovo		RU	Vladimir Oblast	55.433	40.485	7
+Kurl-Husen		DE	North Rhine-Westphalia	51.556	7.595	7
+Kulari		GM	Upper River	13.400	-14.083	7
+Kudus		IN	Maharashtra	19.534	73.101	7
+Kuriyazawa		JP	Yamagata	38.900	140.250	7
+Kumejima		JP	Okinawa	26.341	126.805	7
+Kumārpur		IN	Jharkhand	24.681	87.841	7
+Kulase		PH	Autonomous Region in Muslim Mindanao	5.905	120.957	7
+Kurgahalli		IN	Karnataka	12.355	76.577	7
+Kuvettu		IN	Karnataka	12.981	75.254	7
+Kujjanūr		IN	Tamil Nadu	9.874	77.375	7
+Kuyucak		TR	Aydın	37.913	28.459	7
+Kuala Cenaku		ID	Riau	-0.471	102.683	7
+Kurttepe		TR	Adana	37.055	35.276	7
+Kusheriki		NG	Niger State	10.537	6.437	7
+Kuliyapitiya		LK	North Western Province	7.469	80.040	7
+Kumalarang		PH	Zamboanga Peninsula	7.748	123.144	7
+Kumakwane		BW	Kweneng	-24.655	25.699	7
+Kusma		NP	Gandaki Pradesh	28.223	83.683	7
+Kuttasat		KH	Banteay Meanchey	13.587	102.763	7
+Kumbhkot		IN	Rajasthan	24.618	76.001	7
+Kurchanskaya		RU	Krasnodar Krai	45.222	37.572	7
+Kuloy		RU	Arkhangelskaya	61.030	42.493	7
+Kubey		UA	Odesa	45.791	28.745	7
+Kuwarbav		IN	Maharashtra	16.994	73.356	6
+Kumsi		IN	Karnataka	14.055	75.400	6
+Kuusalu		EE	Harjumaa	59.444	25.441	6
+Kūmeleh		IR	Gilan Province	37.155	50.174	6
+Kula		US	Hawaii	20.791	-156.327	6
+Kurumoch		RU	Samara Oblast	53.490	50.037	6
+Kulykove		UA	Kyiv City	50.492	30.616	6
+Kusatsu		JP	Gunma	36.617	138.600	6
+Kurri Kurri		AU	New South Wales	-32.819	151.479	6
+Kujuvar		IR	East Azerbaijan	38.060	46.138	6
+Kunashak		RU	Chelyabinsk	55.702	61.549	6
+Kurkino		RU	Tula Oblast	53.426	38.656	6
+Kungsör		SE	Västmanland	59.422	16.097	6
+Kungsör	Kungsoer	SE	Västmanland	59.422	16.097	6
+Külsheim		DE	Baden-Wurttemberg	49.669	9.524	6
+Kurumkan		RU	Buryatiya Republic	54.321	110.307	6
+Kunmadaras		HU	Jász-Nagykun-Szolnok	47.433	20.800	6
+Kuzhener		RU	Mariy-El Republic	56.811	48.915	6
+Kuchen		DE	Baden-Wurttemberg	48.636	9.800	6
+Kuybyshevo		RU	Rostov	47.814	38.912	6
+Kuli‘ou‘ou		US	Hawaii	21.288	-157.739	6
+Kupferzell		DE	Baden-Wurttemberg	49.228	9.690	6
+Kūrūnī		IR	Fars	29.533	52.505	6
+Kullāda		IN	Odisha	19.969	84.633	6
+Kuzumaki		JP	Iwate	40.041	141.440	6
+Kuźniki		PL	Lower Silesia	51.125	16.951	6
+Kūt-e Navāşer		IR	Khuzestan	31.223	48.660	6
+Kūhpāyeh		IR	Isfahan	32.715	52.439	6
+Kuźnia Raciborska		PL	Silesia	50.201	18.311	5
+Kunovice		CZ	Zlín	49.045	17.470	5
+Kutulik		RU	Irkutsk Oblast	53.353	102.786	5
+Kullursandai		IN	Tamil Nadu	9.543	77.981	5
+Kulbakyne		UA	Mykolaiv	46.915	32.080	5
+Kumana		ZA	Mpumalanga	-24.750	31.221	5
+Küttigen		CH	Aargau	47.415	8.050	5
+Kusel		DE	Rheinland-Pfalz	49.538	7.405	5
+Kūttankuli		IN	Tamil Nadu	8.217	77.781	5
+Kumëny		RU	Kirov Oblast	58.108	49.913	5
+Kurukkuppatti		IN	Tamil Nadu	11.694	77.981	5
+Kutztown		US	Pennsylvania	40.517	-75.777	5
+Kumçatı		TR	Şırnak	37.473	42.316	5
+Kutenholz		DE	Lower Saxony	53.482	9.321	5
+Kulykivka		UA	Chernihiv Oblast	51.373	31.646	5
+Kunigami		JP	Okinawa	26.759	128.163	5
+Kuzeytepe		TR	Hatay	36.265	36.154	5
+Kukushtan		RU	Perm Krai	57.646	56.495	5
+Kurul		IN	Maharashtra	18.642	72.895	5
+Kundam		IN	Madhya Pradesh	23.219	80.350	5
+Kumardubhi		IN	West Bengal	23.742	86.779	5
+Kurland		ZA	Western Cape	-33.945	23.493	5
+Kumhausen		DE	Bavaria	48.509	12.156	5
+Kūshk-e Mehdī		IR	Razavi Khorasan	36.390	59.565	5
+Kūzeh Kanān		IR	East Azerbaijan	38.191	45.580	5
+Kuznechnoye		RU	Leningradskaya Oblast'	61.115	29.875	5
+Kulary		RU	Chechnya	43.240	45.504	5
+Küçükkumla		TR	Bursa Province	40.470	29.102	5
+Küçükkumla	Kuecuekkumla	TR	Bursa Province	40.470	29.102	5
+Kurmanayevka		RU	Orenburg Oblast	52.507	52.066	5
+Kununurra		AU	Western Australia	-15.778	128.742	5
+Kushnytsia		UA	Zakarpattia	48.453	23.262	5
+Kuivasjärvi		FI	North Ostrobothnia	65.070	25.497	4
+Kuivasjärvi	Kuivasjaervi	FI	North Ostrobothnia	65.070	25.497	4
+Kuklis		MK	Strumica	41.405	22.665	4
+Kürnach		DE	Bavaria	49.850	10.033	4
+Kumane		RS	Vojvodina	45.539	20.229	4
+Kumysh		RU	Karachayevo-Cherkesiya Republic	43.883	41.893	4
+Kumpula		FI	Uusimaa	60.209	24.964	4
+Kundl		AT	Tyrol	47.467	11.983	4
+Kulad		IN	Odisha	20.843	85.167	4
+Kultayevo		RU	Perm Krai	57.895	55.938	4
+Kurdzhinovo		RU	Karachayevo-Cherkesiya Republic	43.988	40.955	4
+Kultuk		RU	Irkutsk Oblast	51.721	103.696	4
+Kuzguncuk		TR	Istanbul	41.033	29.033	4
+Kuakini		US	Hawaii	21.321	-157.856	4
+Kurichikara		IN	Kerala	10.572	76.256	4
+Kulevcha		UA	Odesa	46.033	29.940	4
+Kuty		UA	Ivano-Frankivsk	48.262	25.179	4
+Kühbach		DE	Bavaria	48.491	11.187	4
+Kunda		EE	Lääne-Virumaa	59.483	26.533	4
+Kúty		SK	Trnava Region	48.660	17.028	4
+Kulosaari		FI	Uusimaa	60.186	25.005	4
+Kulykiv		UA	Lviv	49.980	24.078	4
+Kudryashovskiy		RU	Novosibirsk Oblast	55.097	82.774	4
+Kushoky		KZ	Karaganda	50.231	73.401	4
+Kurttila		FI	Uusimaa	60.178	24.603	4
+Kuli		RU	Dagestan	42.018	47.243	4
+Küre		TR	Kastamonu	41.806	33.712	4
+Küre	Kuere	TR	Kastamonu	41.806	33.712	4
+Kumköy		TR	Istanbul	41.245	29.040	4
+Kumköy	Kumkoey	TR	Istanbul	41.245	29.040	4
+Kudoyama		JP	Wakayama	34.289	135.560	4
+Külső-Ferencváros		HU	Budapest	47.457	19.090	4
+Külső-Ferencváros	Kuelso-Ferencvaros	HU	Budapest	47.457	19.090	4
+Kürtün		TR	Gümüşhane Province	40.695	39.095	4
+Kürtün	Kuertuen	TR	Gümüşhane Province	40.695	39.095	4
+Küre		TR	Artvin	41.284	41.563	4
+Küre	Kuere	TR	Artvin	41.284	41.563	4
+Kulykiv		UA	Lviv	50.314	24.818	4
+Kula		BG	Vidin	43.888	22.522	4
+Kuchurhan		UA	Odesa	46.722	29.978	4
+Kurisove		UA	Odesa	46.969	30.959	4
+Kudanding		PH	Soccsksargen	6.588	124.633	4
+Kungshamn		SE	Västra Götaland	58.363	11.259	4
+Kurovskoye		RU	Kaluga Oblast	54.543	36.003	4
+Kurylivka		UA	Kharkiv	49.660	37.703	4
+Kūrdeh		IR	Fars	27.782	54.423	4
+Kuzhorskaya		RU	Adygeya Republic	44.675	40.310	4
+Kūbar		PS	West Bank	31.987	35.158	4
+Kuşçular		TR	İzmir Province	38.299	26.750	3
+Kurşunlu		TR	Bursa Province	40.037	29.660	3
+Kuzedeyevo		RU	Kuzbass	53.331	87.202	3
+Kuzhenkino		RU	Tver Oblast	57.761	33.951	3
+Kunrade		NL	Limburg	50.878	5.931	3
+Kudinovo		RU	Kaluga Oblast	54.999	36.253	3
+Kulaman		PH	Soccsksargen	6.460	124.088	3
+Kurakh		RU	Dagestan	41.585	47.782	3
+Kummelnäs		SE	Stockholm	59.350	18.283	3
+Kulotino		RU	Novgorod Oblast	58.450	33.383	3
+Kuortane		FI	South Ostrobothnia	62.800	23.500	3
+Kuala Klawang		MY	Negeri Sembilan	2.939	102.070	3
+Kūhanjān		IR	Fars	29.230	52.959	3
+Kurort-Darasun		RU	Zabaykalskiy (Transbaikal) Kray	51.202	113.714	3
+Künzing		DE	Bavaria	48.667	13.083	3
+Kūshk-e Nār		IR	Hormozgan	27.251	52.867	3
+Küsnacht / Heslibach		CH	Zurich	47.313	8.588	3
+Küsnacht / Heslibach	Kuesnacht / Heslibach	CH	Zurich	47.313	8.588	3
+Kuznechikha		RU	Ivanovo Oblast	57.216	42.335	3
+Kurkent		RU	Dagestan	41.712	48.115	3
+Kuzino		RU	Sverdlovsk Oblast	57.022	59.441	3
+Kulpin		RS	Vojvodina	45.402	19.588	3
+Kubanskiy		RU	Krasnodar Krai	45.929	40.581	3
+Kuba-Taba		RU	Kabardino-Balkariya Republic	43.776	43.443	3
+Kurrajong		AU	New South Wales	-33.555	150.670	3
+Kunów		PL	Świętokrzyskie	50.962	21.281	3
+Kurzętnik		PL	Warmia-Masuria	53.399	19.579	3
+Kūhestak		IR	Hormozgan	26.802	57.027	3
+Kuyular		TR	Diyarbakır Province	38.431	40.275	3
+Kuranda		AU	Queensland	-16.820	145.638	3
+Küllük		TR	Iğdır	39.985	43.919	3
+Küllük	Kuelluek	TR	Iğdır	39.985	43.919	3
+Kuai’an		CN	Fujian	26.034	119.416	3
+Kuala Teriang		MY	Kedah	6.364	99.715	3
+Kunice Żarskie		PL	Lubusz	51.599	15.165	3
+Kulynychi		UA	Kharkiv	49.982	36.383	3
+Kubachi		RU	Dagestan	42.086	47.603	3
+Kuninkaala		FI	Uusimaa	60.285	25.046	3
+Kurala		FI	Southwest Finland	60.461	22.328	3
+Kunágota		HU	Bekes County	46.433	21.050	3
+Kubschütz		DE	Saxony	51.167	14.500	3
+Kuybyshevskiy Zaton		RU	Tatarstan Republic	55.159	49.170	3
+Kuchmyn Yar		UA	Kyiv City	50.430	30.485	3
+Kunštát		CZ	South Moravian	49.506	16.517	3
+Kudeyevskiy		RU	Bashkortostan Republic	54.876	56.757	3
+Kuninkaantammi		FI	Uusimaa	60.261	24.889	3
+Kunda		EE	Lääne-Virumaa	59.499	26.526	3
+Kuminskiy		RU	Khanty-Mansia	58.667	66.567	3
+Kulpmont		US	Pennsylvania	40.793	-76.472	3
+Kūh Sefīd		IR	Kerman	29.276	56.801	3
+Kuruçeşme		TR	Istanbul	41.057	29.033	3
+Kumalisquis		PH	Western Visayas	10.507	123.203	3
+Kumtich		BE	Flanders	50.821	4.887	3
+Kurów		PL	Lublin	51.389	22.186	3
+Kuromatsunai		JP	Hokkaido	42.668	140.306	3
+Kulay-Kulay		PH	Autonomous Region in Muslim Mindanao	5.945	121.233	3
+Küplü		TR	Edirne	41.107	26.352	3
+Küplü	Kueplue	TR	Edirne	41.107	26.352	3
+Kutao		CN	Shandong	36.145	120.488	3
+Kurralta Park		AU	South Australia	-34.951	138.567	3
+Kurkimäki		FI	Uusimaa	60.233	25.067	3
+Kurkimäki	Kurkimaeki	FI	Uusimaa	60.233	25.067	3
+Kuru		FI	Pirkanmaa	61.876	23.719	3
+Kuchka		IQ	Erbil	37.036	43.850	3
+Kupusina		RS	Vojvodina	45.738	19.011	3
+Kupka		UA	Chernivtsi	48.048	25.782	3
+Kuujjuaq		CA	Quebec	58.107	-68.400	3
+Kumukh		RU	Dagestan	42.170	47.116	3
+Küsnacht / Goldbach		CH	Zurich	47.327	8.581	3
+Küsnacht / Goldbach	Kuesnacht / Goldbach	CH	Zurich	47.327	8.581	3
+Kuala Baram		MY	Sarawak	4.585	113.990	3
+Kurakhivka		UA	Donetsk	48.031	37.372	3
+Kurort Oberwiesenthal		DE	Saxony	50.419	12.968	3
+Kuban’		RU	Krasnodar Krai	45.354	40.410	3
+Kurtuluş		TR	Ağrı	39.710	43.047	3
+Kurylivka		UA	Dnipropetrovsk	48.576	34.605	3
+Kukum		SB	Honiara	-9.435	159.982	3
+Kuntaur		GM	Central River	13.671	-14.890	3
+Kulumadau		PG	Milne Bay Province	-9.085	152.719	2
+Kutzenhausen		DE	Bavaria	48.342	10.695	2
+Kuchugury		RU	Krasnodar Krai	45.407	36.956	2
+Kürkçüler		TR	Bolu	40.733	32.213	2
+Kürkçüler	Kuerkcueler	TR	Bolu	40.733	32.213	2
+Kuala Pegang		MY	Kedah	5.636	100.809	2
+Kungtad		PH	Autonomous Region in Muslim Mindanao	5.557	120.847	2
+Kumluca		TR	Bartın	41.447	32.468	2
+Kulmain		DE	Bavaria	49.900	11.900	2
+Kuttālam		IN	Tamil Nadu	8.930	77.270	2
+Kürnbach		DE	Baden-Wurttemberg	49.078	8.846	2
+Kuala Besut		MY	Terengganu	5.833	102.555	2
+Küsnacht / Itschnach		CH	Zurich	47.327	8.601	2
+Küsnacht / Itschnach	Kuesnacht / Itschnach	CH	Zurich	47.327	8.601	2
+Kukurečani		MK	Bitola	41.096	21.325	2
+Kulempang		PH	Autonomous Region in Muslim Mindanao	7.519	124.390	2
+Kufayrit		PS	West Bank	32.444	35.202	2
+Kuluin		AU	Queensland	-26.658	153.056	2
+Kültür		TR	Düzce	40.850	30.940	2
+Kültür	Kueltuer	TR	Düzce	40.850	30.940	2
+Kunfehértó		HU	Bács-Kiskun	46.361	19.415	2
+Kūhī Kheyl		IR	Māzandarān	36.689	52.913	2
+Kudremukh		IN	Karnataka	13.223	75.253	2
+Kurnell		AU	New South Wales	-34.011	151.205	2
+Kurort Gohrisch		DE	Saxony	50.912	14.107	2
+Kuanos		PH	Central Visayas	10.283	123.780	2
+Kurwa		IN	Bihar	25.397	85.347	2
+Kurşunlu		TR	Antalya	37.076	30.810	2
+Kutsurub		UA	Mykolaiv	46.653	31.618	2
+Kutubpur		BD	Mymensingh Division	24.681	91.206	2
+Kure Beach		US	North Carolina	33.997	-77.907	2
+Kurucaşile		TR	Bartın	41.838	32.716	2
+Kumbağ		TR	Tekirdağ	40.882	27.459	2
+Kuchl		AT	Salzburg	47.626	13.145	2
+Kuchak		AM	Aragatsotn	40.519	44.391	2
+Kuurinniitty		FI	Uusimaa	60.198	24.700	2
+Kubuta		SZ	Shiselweni	-26.880	31.481	2
+Kualapu‘u		US	Hawaii	21.153	-157.037	2
+Kuhmoinen		FI	Pirkanmaa	61.567	25.183	2
+Kummerfeld		DE	Schleswig-Holstein	53.693	9.791	2
+Kupinovo		RS	Vojvodina	44.707	20.050	2
+Kuala Geris		MY	Kelantan	5.383	102.067	2
+Kushelevka		RU	St. Petersburg	59.993	30.364	2
+Kuyulusebil		TR	Konya	38.654	32.530	2
+Kunčice pod Ondřejníkem		CZ	Moravian-Silesian Region	49.551	18.261	2
+Kulapis		BN	Brunei-Muara District	4.850	114.823	2
+Kuivaniemi		FI	North Ostrobothnia	65.578	25.188	2
+Kudirkos Naumiestis		LT	Marijampolė County	54.774	22.861	2
+Kul’dur		RU	Jewish Autonomous Oblast	49.205	131.637	2
+Kuzemyn		UA	Sumy	50.144	34.652	2
+Kutjevo		HR	Požega-Slavonia	45.426	17.883	2
+Kuhardt		DE	Rheinland-Pfalz	49.146	8.314	2
+Kūjanaq		IR	Ardabil Province	38.491	47.511	2
+Kurort Jonsdorf		DE	Saxony	50.858	14.709	2
+Kunzar		IN	Jammu and Kashmir	34.095	74.500	2
+Kuala Sanglang		MY	Kedah	6.261	100.196	2
+Kūy-e Montaz̧erī		IR	Khuzestan	31.242	48.670	2
+Kutubpur		BD	Barisal Division	22.930	90.381	2
+Kuskan Yaylası		TR	Mersin	36.505	33.225	2
+Kungurtug		RU	Republic of Tyva	50.598	97.525	2
+Kurio		JP	Kagoshima	30.271	130.424	2
+Kunbaja		HU	Bács-Kiskun	46.084	19.421	2
+Kunín		CZ	Moravian-Silesian Region	49.634	17.990	2
+Kupang		BN	Tutong	4.843	114.794	2
+Kuchyňa		SK	Bratislava Region	48.406	17.157	2
+Kuusjoki		FI	Southwest Finland	60.517	23.200	2
+Kumberg		AT	Styria	47.164	15.533	2
+Kumbija		GM	Upper River	13.267	-14.183	2
+Kuźnica		PL	Podlasie	53.511	23.650	2
+Kurilovo		RU	Moscow Oblast	55.373	37.377	2
+Künten		CH	Aargau	47.389	8.330	2
+Kuršanec		HR	Međimurje	46.330	16.402	2
+Kusak		RU	Altai Krai	53.224	78.934	2
+Kunheim		FR	Grand Est	48.077	7.535	2
+Kūrāneh		IR	Qazvin Province	36.276	50.124	2
+Kuriachi Lozy		UA	Mykolaiv	48.084	30.348	2
+Kunszállás		HU	Bács-Kiskun	46.763	19.754	2
+Kutlubey		TR	Mardin	37.307	41.177	2
+Kurhātitra		IN	Uttar Pradesh	26.083	83.931	2
+Kuryłówka		PL	Subcarpathia	50.300	22.466	2
+Kurort Oybin		DE	Saxony	50.841	14.741	2
+Kuril’sk		RU	Sakhalin Oblast	45.227	147.878	2
+Küllstedt		DE	Thuringia	51.276	10.280	2
+Küllstedt	Kuellstedt	DE	Thuringia	51.276	10.280	2
+Küsnacht / Dorf		CH	Zurich	47.318	8.583	2
+Küsnacht / Dorf	Kuesnacht / Dorf	CH	Zurich	47.318	8.583	2
+Kūd		IN	Jammu and Kashmir	33.072	75.287	2
+Kudahuvadhoo		MV	Dhaalu Atholhu	2.671	72.894	2
+Kühnsdorf		AT	Carinthia	46.622	14.636	2
+Kühnsdorf	Kuehnsdorf	AT	Carinthia	46.622	14.636	2
+Kuzupınarlı		TR	Adana	36.747	35.567	2
+Kunadacs		HU	Bács-Kiskun	46.956	19.289	2
+Küçükkendirci		TR	Şanlıurfa	36.906	38.346	2
+Küçükkendirci	Kuecuekkendirci	TR	Şanlıurfa	36.906	38.346	2
+Kuyulu		TR	Adıyaman Province	37.506	38.225	2
+Kumluca		TR	Ağrı	39.595	43.439	2
+Kuusimäki		FI	South Karelia	61.051	28.137	2
+Kuusimäki	Kuusimaeki	FI	South Karelia	61.051	28.137	2
+Kullaa		FI	Satakunta	61.470	22.161	1
+Kurba		RU	Yaroslavl Oblast	57.561	39.498	1
+Kukola		FI	Southwest Finland	60.412	22.228	1
+Kunžak		CZ	South Bohemian Region	49.121	15.190	1
+Kuyalnyk		UA	Odesa	47.730	29.562	1
+Kudara-Somon		RU	Buryatiya Republic	50.160	107.396	1
+Kurraba Point		AU	New South Wales	-33.842	151.223	1
+Kútniky		SK	Trnava Region	47.967	17.667	1
+Kustolovo-Sukhodilka		UA	Poltava	49.381	34.733	1
+Kuz’minskiye Otverzhki		RU	Lipetsk Oblast	52.696	39.470	1
+Küsten		DE	Lower Saxony	52.978	11.062	1
+Küsten	Kuesten	DE	Lower Saxony	52.978	11.062	1
+Kurwongbah		AU	Queensland	-27.233	152.976	1
+Kurityán		HU	Borsod-Abaúj-Zemplén	48.317	20.633	1
+Kurbnesh		AL	Lezhë County	41.780	20.084	1
+Kuyulu		TR	Aydın	37.838	27.794	1
+Kulautuva		LT	Kaunas	54.942	23.642	1
+Kurtan		AM	Lori	40.957	44.556	1
+Kuzino		RU	Vologda Oblast	59.777	38.310	1
+Kunreuth		DE	Bavaria	50.233	11.531	1
+Kūhīn		IR	Qazvin Province	36.371	49.663	1
+Kusapín		PA	Ngöbe-Buglé Comarca	9.182	-81.888	1
+Kukup		MY	Johor	1.323	103.443	1
+Kurametsi		BW		-23.400	27.067	1
+Kutkivtsi		UA	Khmelnytskyi	49.132	26.371	1
+Kugluktuk		CA	Nunavut	67.827	-115.096	1
+Kuče		HR	Zagreb County	45.676	16.143	1
+Kurtuluş		TR	Aydın	37.943	28.617	1
+Kuddewörde		DE	Schleswig-Holstein	53.588	10.403	1
+Kurrajong Heights		AU	New South Wales	-33.528	150.629	1
+Kuków		PL	Lesser Poland	49.733	19.485	1
+Kusano		JP	Fukushima	37.700	140.750	1
+Kurtistown		US	Hawaii	19.604	-155.057	1
+Kümbetli		TR	Kars Province	40.541	43.003	1
+Kümbetli	Kuembetli	TR	Kars Province	40.541	43.003	1
+Kućan Marof		HR	Varaždin	46.289	16.372	1
+Kumlu		TR	Mardin	37.172	40.736	1
+Kutsevolivka		UA	Kirovohrad	48.872	33.819	1
+Kunting		GM	Central River	13.533	-14.667	1
+Kurskoye		UA	Crimea	45.029	34.936	1
+Kup		PL	Opole Voivodeship	50.807	17.884	1
+Kunčina		CZ	Pardubice Region	49.795	16.628	1
+Kuštilj		RS	Vojvodina	45.035	21.380	1
+Kumari		UA	Mykolaiv	47.936	30.669	1
+Kuyvozi		RU	Leningradskaya Oblast'	60.319	30.436	1
+Kurna		TR	Istanbul	40.959	29.336	1
+Kumdanlı		TR	Isparta	38.324	30.976	1
+Kührstedt		DE	Lower Saxony	53.577	8.801	1
+Kührstedt	Kuehrstedt	DE	Lower Saxony	53.577	8.801	1
+Kuhmalahden Kirkonkylä		FI	Pirkanmaa	61.505	24.560	1
+Kuindjanda		CI	Vallée du Bandama District	7.734	-5.391	1
+Kupferberg		DE	Bavaria	50.140	11.578	1
+Kurima		SK	Prešov Region	49.226	21.454	1
+Kumluca		TR	Düzce	40.776	31.329	1
+Kusey		DE	Saxony-Anhalt	52.582	11.096	1
+Kurtuluş		TR	Mersin	36.341	34.010	1
+Kurtuluş		TR	Mersin	36.633	33.551	1
+Kudashivka		UA	Dnipropetrovsk	48.272	34.042	1
+Kühndorf		DE	Thuringia	50.609	10.489	1
+Kühndorf	Kuehndorf	DE	Thuringia	50.609	10.489	1
+Kuruždeý		TM	Balkan	38.341	56.742	1
+Kunice		PL	Lower Silesia	51.222	16.248	1
+Kuntzig		FR	Grand Est	49.347	6.237	1
+Kühnhausen		DE	Thuringia	51.035	10.971	1
+Kühnhausen	Kuehnhausen	DE	Thuringia	51.035	10.971	1
+Kučine		HR	Split-Dalmatia	43.532	16.531	1
+Kulishivka		UA	Chernivtsi	48.550	27.204	1
+Kumköy		TR	Antalya	36.883	30.952	1
+Kumköy	Kumkoey	TR	Antalya	36.883	30.952	1
+Kusocha		RU	Zabaykalskiy (Transbaikal) Kray	50.703	115.640	1
+Kukoboy		RU	Yaroslavl Oblast	58.701	39.914	1
+Kuloğlu		TR	Kars Province	40.093	42.954	1
+Kuşlukçayırı		TR	Diyarbakır Province	37.904	39.568	1
+Kugaaruk		CA	Nunavut	68.534	-89.825	1
+Küsnacht / Schiedhalden		CH	Zurich	47.321	8.589	1
+Küsnacht / Schiedhalden	Kuesnacht / Schiedhalden	CH	Zurich	47.321	8.589	1
+Kulykivske		UA	Donetsk	48.109	38.543	1
+Kumy		UA	Poltava	49.344	35.254	1
+Kutluca		TR	Adıyaman Province	37.593	37.977	1
+Kumkale		TR	Canakkale	39.981	26.237	1
+Kućan Gornji		HR	Varaždin	46.278	16.385	1
+Kunvald		CZ	Pardubice Region	50.129	16.500	1
+Kukushkino		UA	Crimea	45.719	33.390	1
+Kūdīān		IR	Fars	29.846	52.205	1
+Kungsgården		SE	Västernorrland	63.000	17.833	1
+Kuznetsovo		RU	Moscow Oblast	55.505	38.343	1
+Kurrimine Beach		AU	Queensland	-17.775	146.106	1
+Kulak		TR	Mersin	36.795	34.868	1
+Küllü		TR	Gaziantep	37.075	37.581	1
+Küllü	Kuellue	TR	Gaziantep	37.075	37.581	1
+Kuznetsovo-Mykhailivka		UA	Donetsk	47.458	38.212	1
+Kustavi		FI	Southwest Finland	60.545	21.359	1
+Kutop’yugan		RU	Yamalo-Nenets	66.333	70.383	1
+Kuryūgawa		JP	Nagano	36.031	138.555	1
+Kurtscheid		DE	Rheinland-Pfalz	50.533	7.467	1
+Kuyuköy		TR	Diyarbakır Province	38.151	39.366	1
+Kuyuköy	Kuyukoey	TR	Diyarbakır Province	38.151	39.366	1
+Küre		TR	Bilecik	40.089	30.153	1
+Küre	Kuere	TR	Bilecik	40.089	30.153	1
+Kupari		HR	Dubrovnik-Neretva	42.620	18.191	1
+Kuta		ME	Opština Nikšić	42.741	19.119	1
+Kulashi		GE	Imereti	42.206	42.346	1
+Kuchelmiß		DE	Mecklenburg-Vorpommern	53.682	12.362	1
+Kurtzenhouse		FR	Grand Est	48.740	7.804	1
+Kuchel		MX	Yucatán	20.850	-89.898	1
+Kunrau		DE	Saxony-Anhalt	52.567	11.018	1
+Kuchařovice		CZ	South Moravian	48.876	16.077	1
+Kumovo		UA	Crimea	45.838	33.619	1
+Kusura		TR	Afyonkarahisar Province	38.365	30.228	1
+Kuševac		HR	County of Osijek-Baranja	45.348	18.429	1
+Kūk Deh		IR	Māzandarān	36.491	52.253	1
+Kümbet		TR	Ağrı	39.601	43.005	1
+Kümbet	Kuembet	TR	Ağrı	39.601	43.005	1
+Kudlovice		CZ	Zlín	49.132	17.457	1
+Kürnberg		AT	Lower Austria	48.000	14.533	1
+Kürnberg	Kuernberg	AT	Lower Austria	48.000	14.533	1
+Kureelpa		AU	Queensland	-26.607	152.891	1
+Kuttu Village		FM	Chuuk	5.457	153.460	1
+Kukuljanovo		HR	Primorje-Gorski Kotar	45.330	14.520	1
+Kutlukent		TR	Samsun	41.219	36.414	1
+Kūshk		IR	East Azerbaijan	38.137	45.588	1
+Kūshkdar		IR	Alborz Province	35.990	50.763	1
+Kukipi		PG	Gulf Province	-8.209	146.144	1
+Kupychiv		UA	Volyn	50.994	24.716	1
+Kumamachi		JP	Fukushima	37.385	141.011	1
+Kulaktik		MX	Chiapas	16.874	-92.474	1
+Kurucu		TR	Şırnak	37.234	42.069	1
+Kumdere		TR	Edirne	40.867	26.367	1
+Kudrivka		UA	Chernihiv Oblast	51.649	32.634	1
+Kutzenhausen		FR	Grand Est	48.933	7.854	1
+Küblis		CH	Grisons	46.914	9.779	1
+Küblis	Kueblis	CH	Grisons	46.914	9.779	1
+Kühlenthal		DE	Bavaria	48.567	10.817	1
+Kūrā’īm		IR	Ardabil Province	37.955	48.236	1
+Kujawy		PL	Opole Voivodeship	50.443	17.807	1
+Kuhstorf		DE	Mecklenburg-Vorpommern	53.385	11.248	1
+Kurdyumivka		UA	Donetsk	48.470	37.957	1
+Kunitz		DE	Thuringia	50.955	11.636	1
+Kuli		BW	Ghanzi	-23.050	20.067	1
+Kurmond		AU	New South Wales	-33.553	150.695	1
+Kurtyeri		TR	Kocaeli	41.126	30.233	1
+Kurush		RU	Dagestan	41.284	47.835	1
+Kūshk-e Sar Tang		IR	Fars	28.751	52.850	1
+Kūb Sarā		IR	Māzandarān	36.308	52.629	1
+Kupinec		HR	Zagreb County	45.659	15.787	1
+Kuinre		NL	Overijssel	52.788	5.840	1
+Kunche		MX	Yucatán	20.911	-88.303	1
+Kuşbaba		TR	Burdur	37.447	30.428	1
+Kumkadı		TR	Bursa Province	40.155	28.464	1
+Kupil		UA	Khmelnytskyi	49.607	26.514	1
+Kustolovi Kushchi		UA	Poltava	49.241	34.300	1
+Küçük Altınbulak		TR	Ardahan	40.801	42.805	1
+Küçük Altınbulak	Kuecuek Altinbulak	TR	Ardahan	40.801	42.805	1
+Kundby		DK	Zealand	55.711	11.523	1
+Kungsgården		SE	Gävleborg	60.600	16.617	1
+Kukly		UA	Volyn	51.224	25.643	1
+Kushtanovytsia		UA	Zakarpattia	48.449	22.785	1
+Kurşunlu		TR	Bursa Province	40.360	29.023	1
+Kurzah		PS	West Bank	31.441	35.000	1
+Kurortne		UA	Odesa	45.939	30.299	1
+Kuwik Chuchut		MX	Puebla	20.112	-97.611	1
+Kuklov		SK	Trnava Region	48.639	17.073	1
+Kustulu		TR	Mersin	36.681	34.100	1
+Küplüce		TR	Şanlıurfa	36.812	39.022	1
+Küplüce	Kuepluece	TR	Şanlıurfa	36.812	39.022	1
+Kuyucak		TR	Isparta	38.232	31.232	1
+Kuruköy		TR	Aydın	37.561	28.071	1
+Kuruköy	Kurukoey	TR	Aydın	37.561	28.071	1
+Kukhari		UA	Kyiv Oblast	50.819	29.592	1
+Künjek		TM	Lebap	37.563	66.422	1
+Künjek	Kuenjek	TM	Lebap	37.563	66.422	1
+Kummerow		DE	Mecklenburg-Vorpommern	53.768	12.834	1
+Kulykivka		UA	Chernivtsi	48.094	26.169	1
+Kuytuca		TR	Ardahan	40.775	42.744	1
+Kuznechikha		RU	Nizhny Novgorod Oblast	56.275	44.037	1
+Kukmirn		AT	Burgenland	47.075	16.210	1
+Kuxeb		MX	Yucatán	20.858	-87.870	1
+Kuttabul		AU	Queensland	-21.033	148.900	1
+Kutzleben		DE	Thuringia	51.200	10.750	1
+Kungsberga		SE	Stockholm	59.405	17.629	1
+Kuznetsove		UA	Mykolaiv	47.753	30.966	1
+Kupljenovo		HR	Zagreb County	45.929	15.806	1
+Kuujjuarapik		CA	Quebec	55.276	-77.762	1
+Küsnacht / Allmend		CH	Zurich	47.315	8.597	1
+Küsnacht / Allmend	Kuesnacht / Allmend	CH	Zurich	47.315	8.597	1
+Kurov		SK	Prešov Region	49.342	21.136	1
+Kubratovo		BG	Sofia-Capital	42.773	23.359	1
+Kunpeszér		HU	Bács-Kiskun	47.059	19.276	1
+Kurjenmäki		FI	Southwest Finland	60.442	22.281	1
+Kurjenmäki	Kurjenmaeki	FI	Southwest Finland	60.442	22.281	1
+Kun Daroriān		IN	Jammu and Kashmir	32.981	74.942	1
+Kuttolsheim		FR	Grand Est	48.644	7.525	1
+Kunice		CZ	Central Bohemia	49.937	14.671	1
+Kuttawa		US	Kentucky	37.059	-88.133	1
+Kunovice		CZ	Zlín	49.444	17.810	1
+Küplü		TR	Bilecik	40.098	30.000	1
+Küplü	Kueplue	TR	Bilecik	40.098	30.000	1
+Kurt		TR	Bartın	41.553	32.415	1
+Kurugöl		TR	Adıyaman Province	37.649	37.769	1
+Kurugöl	Kurugoel	TR	Adıyaman Province	37.649	37.769	1
+Kuden		DE	Schleswig-Holstein	53.968	9.194	1
+Kurgannoye		UA	Crimea	45.069	33.939	1
+Kulivtsi		UA	Chernivtsi	48.633	25.828	1
+Kurrajong Hills		AU	New South Wales	-33.533	150.652	1
+Kühren		DE	Schleswig-Holstein	54.199	10.260	1
+Kunratice u Cvikova		CZ	Liberec Region	50.768	14.680	1
+Kumgölü		TR	Diyarbakır Province	38.234	41.121	1
+Kumgölü	Kumgoelue	TR	Diyarbakır Province	38.234	41.121	1
+Kuma Village		KI	Gilbert Islands	3.173	172.960	1
+Kumla		TR	Gaziantep	36.951	37.991	1
+Kučiće		HR	Split-Dalmatia	43.433	16.800	1
+Kumpula		FI	Pirkanmaa	61.513	23.934	1
+Kukljica		HR	Zadar	44.035	15.246	1
+Kuczbork-Wieś		PL	Mazovia	53.083	20.043	1
+Kuyumcular		TR	Adana	37.033	35.154	1
+Kumbijae		GM	North Bank	13.533	-15.433	1
+Kukolivka		UA	Kirovohrad	48.642	33.289	1
+Kunbaracs		HU	Bács-Kiskun	46.989	19.403	1
+Kulnura		AU	New South Wales	-33.205	151.176	1
+Kuusisaari		FI	Uusimaa	60.185	24.862	1
+Kuşalanı		TR	Hatay	36.096	36.010	1
+Kundabung		AU	New South Wales	-31.209	152.832	1
+Кучково	Kuchkovo	MK		42.057	21.305	1
+Kutlubey		TR	Denizli	38.279	29.354	1
+Kupchegen		RU	Altai	50.620	86.425	1
+Kuremaa		EE	Jõgevamaa	58.737	26.523	1
+Kuytucak		TR	Adana	37.594	35.710	1
+Kumari		UA	Mykolaiv	47.913	30.653	1
+Kunčice nad Labem		CZ	Hradec Králové Region	50.584	15.617	1
+Kurów		PL	Lesser Poland	49.722	19.435	1
+Kubanka		UA	Odesa	46.703	30.727	1
+Kuhlen		DE	Mecklenburg-Vorpommern	53.722	11.612	1
+Kunovec Breg		HR	Koprivnica-Križevci	46.186	16.764	1
+Kūchashmak		IR	West Azerbaijan	38.150	44.790	1
+Kujavy		CZ	Moravian-Silesian Region	49.703	17.973	1
+Kur’yanovo		RU	Moscow Oblast	56.026	35.729	1
+Kunashëvka		UA	Chernihiv Oblast	51.041	32.014	1
+Kummer		DE	Mecklenburg-Vorpommern	53.329	11.385	1
+Kurland		SE	Skåne	55.375	13.083	1
+Kuzuyatağı		TR	Gaziantep	37.284	37.776	1
+Kuślin		PL	Greater Poland	52.364	16.315	1
+Kuruçay		TR	Çorum	40.609	34.128	1
+Kuli Kunda		GM	Lower River	13.333	-15.917	1
+Kulazhyntsi		UA	Poltava	50.200	32.269	1
+Kuntseve		UA	Poltava	49.382	34.376	1
+Kublov		CZ	Central Bohemia	49.944	13.877	1
+Kumral		TR	Samsun	41.261	35.136	1
+Kupinik		RS	Vojvodina	45.293	21.137	1
+Kut		UA	Chernivtsi	48.200	26.033	1
+Kuhfelde		DE	Saxony-Anhalt	52.785	11.116	1
+Kuyulu		TR	Mardin	37.159	40.793	1
+Kuşburnu		TR	Ağrı	39.446	43.673	1
+Kukci		HR	Istria	45.261	13.626	1
+Kuzucubelen		TR	Mersin	36.840	34.438	1
+Kuz’minskoye		RU	Ryazan Oblast	54.867	39.659	1
+Kudla		AU	South Australia	-34.642	138.702	1
+Kutinska Slatina		HR	Sisak-Moslavina	45.517	16.783	1
+Kūhsār Kandeh		IR	Māzandarān	36.559	53.336	1
+Küçük Ziyaret		TR	Şanlıurfa	36.943	38.462	1
+Küçük Ziyaret	Kuecuek Ziyaret	TR	Şanlıurfa	36.943	38.462	1
+Kümbdchen		DE	Rheinland-Pfalz	49.983	7.517	0
+Kümbdchen	Kuembdchen	DE	Rheinland-Pfalz	49.983	7.517	0
+Kükels		DE	Schleswig-Holstein	53.898	10.234	0
+Kumlinge		AX	Ålands skärgård	60.260	20.779	0
+Kuzma		SI	Municipality of Kuzma	46.835	16.081	0
+Kühsen		DE	Schleswig-Holstein	53.682	10.615	0
+Kuczbork-Osada		PL	Mazovia	53.086	20.048	0
+Kundert		DE	Rheinland-Pfalz	50.719	7.792	0
+Kulm am Zirbitz		AT	Styria	47.058	14.487	0
+Kulpin		DE	Schleswig-Holstein	53.710	10.695	0
+Kumrovec		HR	Krapina-Zagorje	46.078	15.676	0
+Kulia Village		TV	Niutao	-6.108	177.334	0
+Kurtkale		TR	Ardahan	41.265	43.126	0
+Kula Norinska		HR	Dubrovnik-Neretva	43.031	17.605	0
+Kudensee		DE	Schleswig-Holstein	53.930	9.212	0
+Kuhnhöfen		DE	Rheinland-Pfalz	50.533	7.863	0
+Kuhnhöfen	Kuhnhoefen	DE	Rheinland-Pfalz	50.533	7.863	0
+Kuşsarayı		TR	Elazığ	38.451	38.679	0
+Kunie		UA	Kharkiv	49.392	37.246	0
+Kunoy		FO	Norðoyar	62.304	-6.648	0
+Kühdorf		DE	Thuringia	50.707	12.111	0
+Kühdorf	Kuehdorf	DE	Thuringia	50.707	12.111	0
+Ku Kaeo		TH	Udon Thani	17.172	103.153	0
+Kuaeno		ID	East Nusa Tenggara	-9.708	124.580	0
+Kuafeu		ID	East Nusa Tenggara	-10.002	124.425	0
+Kuafeu		ID	East Nusa Tenggara	-9.954	124.126	0
+Kuala Baru		ID	Aceh	2.247	97.787	0
+Kuala Baru Sungai		ID	Aceh	2.408	97.740	0
+Kuala Bhee		ID	Aceh	4.386	96.047	0
+Kuala Bintang		ID	Aceh	4.575	96.963	0
+Kuala Pembuang		ID	Central Kalimantan	-3.392	112.550	0
+Kuala Tuha		ID	Aceh	4.059	96.245	0
+Kualeu		ID	East Nusa Tenggara	-9.862	124.653	0
+Kuanbang		CN	Liaoning	40.507	120.121	0
+Kuancheng		CN	Hebei	40.607	118.485	0
+Kuancheng		CN	Jilin	43.943	125.320	0
+Kuanchuan		CN	Shaanxi	32.994	106.259	0
+Kuanfatu		ID	East Nusa Tenggara	-10.024	124.448	0
+Kuanfeu		ID	East Nusa Tenggara	-10.227	123.527	0
+Kuangdonggou		CN	Liaoning	40.174	122.704	0
+Kuanghe		CN	Hubei	30.705	115.555	0
+Kuangsan		ID	Central Java	-6.746	111.299	0
+Kuangshan		CN	Henan	33.379	113.496	0
+Kuangyan		CN	Zhejiang	30.151	121.296	0
+Kuangyuan		CN	Yunnan	24.914	103.148	0
+Kuanheum		ID	East Nusa Tenggara	-10.173	123.874	0
+Kuanheum		ID	East Nusa Tenggara	-10.240	123.511	0
+Kuanino		ID	East Nusa Tenggara	-10.171	123.590	0
+Kuanping		CN	Guizhou	28.025	108.017	0
+Kuantian		CN	Jiangxi	25.999	115.664	0
+Kuaro		ID	East Kalimantan	-1.820	116.080	0
+Kuasha		CN	Sichuan	32.615	101.523	0
+Kuatnana		ID	East Nusa Tenggara	-9.894	124.224	0
+Kubang		ID	Banten	-6.419	105.883	0
+Kubang		ID	Banten	-6.786	106.485	0
+Kubang		ID	Central Java	-7.274	108.638	0
+Kubang		ID	West Java	-7.053	108.020	0
+Kubang		ID	West Java	-7.458	108.111	0
+Kubangeceng		ID	West Java	-7.297	108.126	0
+Kubangkampil		ID	Banten	-6.491	105.840	0
+Kubangkepuh		ID	Banten	-5.899	106.028	0
+Kubangkondang		ID	Banten	-6.422	105.909	0
+Kubangkondanglapangan		ID	Banten	-6.415	105.912	0
+Kubangsari		ID	West Java	-7.517	108.031	0
+Kubangwaru		ID	Central Java	-7.325	108.800	0
+Kubu		ID	Bali	-8.252	115.567	0
+Kubu		ID	West Kalimantan	-0.486	109.355	0
+Kucir		ID	West Papua	-1.979	133.407	0
+Kudang		ID	West Java	-7.033	107.984	0
+Kudang		ID	West Java	-7.164	108.152	0
+Kudang		ID	West Java	-7.218	107.928	0
+Kudang		ID	West Java	-7.276	108.143	0
+Kudang		ID	West Java	-7.457	107.972	0
+Kudo		ID	East Java	-8.006	111.453	0
+Kudukeras		ID	Central Java	-6.713	111.149	0
+Kudusan		ID	East Java	-8.079	111.927	0
+Kudu’er		CN	Inner Mongolia	50.030	121.614	0
+Kuekobo		ID	East Nusa Tenggara	-8.716	121.393	0
+Kufrinjah		JO	Ajloun	32.298	35.702	0
+Kugri		CN	Qinghai	35.659	98.410	0
+Kuidou		CN	Fujian	25.134	118.155	0
+Kuihu		CN	Anhui	31.150	118.408	0
+Kuilehe		CN	Inner Mongolia	49.545	124.456	0
+Kuimeishan		CN	Jiangxi	24.669	114.888	0
+Kuishan		CN	Heilongjiang	45.228	130.397	0
+Kuitan		CN	Guangdong	23.063	115.992	0
+Kuixi		CN	Hunan	28.234	110.816	0
+Kuiyong		CN	Guangdong	22.638	114.416	0
+Kujang		ID	Central Java	-7.196	108.602	0
+Kujang		ID	West Java	-7.744	108.137	0
+Kujangsari		ID	Banten	-6.786	106.428	0
+Kujung		ID	East Java	-6.987	112.199	0
+Kukra Hill		NI	South Caribbean Coast	12.241	-83.745	0
+Kukulu		ID	Banten	-6.332	106.048	0
+Kukuluk		ID	Banten	-6.562	105.992	0
+Kukur		AL	Elbasan County	40.868	20.364	0
+Kula		RS	Vojvodina	45.609	19.526	0
+Kuleaen		KH	Preah Vihear	13.821	104.698	0
+Kuleqi		CN	Inner Mongolia	49.668	124.553	0
+Kulonkali		ID	Central Java	-6.990	111.375	0
+Kulun		CN	Inner Mongolia	41.757	112.666	0
+Kulun		CN	Inner Mongolia	42.731	121.776	0
+Kuluran		ID	East Java	-6.998	112.412	0
+Kulutan		ID	Central Java	-6.800	111.465	0
+Kuluwut Tengah		ID	Banten	-6.414	105.885	0
+Kulykiv		UA	Lviv	49.992	24.045	0
+Kuma		ID	North Sulawesi	3.573	125.574	0
+Kumai		ID	Central Kalimantan	-2.740	111.726	0
+Kuman		AL	Fier County	40.727	19.687	0
+Kumanis		ID	West Sumatra	-0.550	100.831	0
+Kumbe		ID	West Nusa Tenggara	-8.485	118.770	0
+Kumbotso		NG	Kano State	11.890	8.503	0
+Kumendung Satu		ID	East Java	-8.383	114.333	0
+Kumlu		TR	Hatay	36.364	36.455	0
+Kumluca		TR	Antalya	36.370	30.287	0
+Kumopa		ID	Central Papua	-3.822	136.509	0
+Kumpai		ID	Banten	-6.476	106.013	0
+Kumphawapi		TH	Udon Thani	17.109	103.015	0
+Kumurkek		ID	Southwest Papua	-1.257	132.500	0
+Kuncen		ID	East Java	-6.898	112.071	0
+Kuncen		ID	East Java	-7.157	111.621	0
+Kunchi		NG	Kano State	12.503	8.271	0
+Kunden		ID	Central Java	-6.963	111.412	0
+Kundung		ID	East Java	-8.193	111.777	0
+Kunheda Woerzu Manzu		CN	Heilongjiang	49.885	127.503	0
+Kuniran		ID	Central Java	-6.744	111.232	0
+Kunka		UA	Vinnytsia	48.822	29.273	0
+Kunlunlu		CN	Xinjiang	45.576	84.918	0
+Kunmi Erdi		CN	Inner Mongolia	48.860	124.123	0
+Kunreuth		DE	Bavaria	49.682	11.143	0
+Kuntong		CN	Zhejiang	30.761	119.788	0
+Kunyang		CN	Yunnan	24.668	102.592	0
+Kunyang		CN	Zhejiang	28.252	120.565	0
+Kun’ya		RU	Pskov Oblast	56.293	30.980	0
+Kuocang		CN	Zhejiang	28.859	120.983	0
+Kupahandap		ID	Banten	-6.375	105.931	0
+Kupchyntsi		UA	Ternopil	49.451	25.356	0
+Kupel		ID	West Java	-7.076	107.174	0
+Kupres		BA	Federation of B&H	43.993	17.276	0
+Kupu		CN	Xinjiang	45.827	83.310	0
+Kuran wa Munjan		AF	Badakhshan	36.029	70.773	0
+Kurau		ID	South Kalimantan	-3.566	114.579	0
+Kurepalu		EE	Tartu	58.319	26.841	0
+Kurfi		NG	Katsina State	12.666	7.485	0
+Kuripan		ID	Lampung	-5.035	103.764	0
+Kurjan		AL	Fier County	40.718	19.746	0
+Kurne		UA	Zhytomyr Oblast	50.453	28.092	0
+Kurnia		ID	West Java	-7.052	108.036	0
+Kurnāz		SY	Hama	35.390	36.488	0
+Kuroishi		JP	Aomori	40.644	140.623	0
+Kurthasanlı		TR	Konya	38.326	32.175	0
+Kurumul		PG	Jiwaka Province	-5.855	144.631	0
+Kurungannyawa		ID	South Sumatra	-4.238	104.465	0
+Kurungkambing		ID	Banten	-6.310	106.010	0
+Kurungkotok		ID	Banten	-6.228	106.037	0
+Kuruqi		CN	Inner Mongolia	48.963	123.820	0
+Kuruçay		TR	Erzincan	39.640	38.474	0
+Kurşunlu		TR	Malatya	38.653	37.851	0
+Kuršumlija		RS	Central Serbia	43.138	21.273	0
+Kur’ya		RU	Altai Krai	51.601	82.289	0
+Kusada		NG	Katsina State	12.466	7.978	0
+Kusbese		ID	East Nusa Tenggara	-9.948	124.001	0
+Kushar		YE	Ḩajjah	16.155	43.421	0
+Kushk-e Kuhnah		AF	Herat	34.871	62.548	0
+Kushkak		AF	Farah	32.290	61.522	0
+Kushovë		AL	Elbasan County	40.789	20.189	0
+Kusi		ID	East Nusa Tenggara	-10.041	124.471	0
+Kusi		ID	East Nusa Tenggara	-9.864	124.362	0
+Kusmah		YE	Raymah	14.582	43.637	0
+Kusuman		TH	Sakon Nakhon	17.333	104.331	0
+Kut Bak		TH	Sakon Nakhon	17.089	103.819	0
+Kut Chum		TH	Yasothon	16.033	104.339	0
+Kut Khaopun		TH	Ubon Ratchathani	15.793	104.998	0
+Kut Rang		TH	Maha Sarakham	16.094	103.010	0
+Kuta		ID	West Nusa Tenggara	-8.586	118.781	0
+Kutaagung		ID	Central Java	-7.181	108.573	0
+Kutamandarakan		ID	West Java	-7.028	108.558	0
+Kutamangu		ID	West Java	-7.120	108.505	0
+Kutampi		ID	Bali	-8.674	115.552	0
+Kutapanjang		ID	Aceh	4.038	97.237	0
+Kutaraja		ID	West Java	-7.021	108.561	0
+Kutasari		ID	Central Java	-7.313	108.783	0
+Kute		ID	West Nusa Tenggara	-8.892	116.278	0
+Kute Panang		ID	Aceh	4.651	96.734	0
+Kuti		ID	East Java	-6.879	112.016	0
+Kutigi		NG	Niger State	9.201	5.595	0
+Kutoanyar		ID	East Java	-8.068	111.890	0
+Kutoharjo		ID	Central Java	-6.706	111.345	0
+Kutorejo		ID	East Java	-6.894	112.063	0
+Kuttu		FM	Chuuk	5.453	153.458	0
+Kutë		AL	Fier County	40.473	19.766	0
+Kuwayris Sharqī		SY	Aleppo	36.167	37.538	0
+Kuwumkumambal		ID	Bali	-8.488	115.170	0
+Kuyalewun		ID	East Nusa Tenggara	-8.376	123.241	0
+Kuyganyor		UZ	Andijan Region	40.854	72.307	0
+Kuyucak		TR	Adıyaman Province	37.863	38.344	0
+Kuzhu		CN	Hubei	30.133	115.890	0
+Kuzhu		CN	Jiangxi	26.903	116.212	0
+Kuzhuang		CN	Henan	33.903	113.559	0
+Kuzhuping		CN	Hunan	29.647	110.084	0
+Kuzyaka		TR	Kastamonu	41.232	33.723	0
+Kuç		AL	Shkodër County	42.040	19.525	0
+Kučevo		RS	Central Serbia	44.477	21.670	0
+Kuşkayası		TR	Sivas	39.061	37.079	0
+Kuḩlān ‘Affār		YE	Ḩajjah	15.733	43.719	0
+Ku‘aydinah		YE	Ḩajjah	15.821	43.337	0
+Kürecik		TR	Kahramanmaraş	38.337	37.741	0
+Küçükbahçe		TR	İzmir Province	38.557	26.393	0
+Küçükbahçe	Kuecuekbahce	TR	İzmir Province	38.557	26.393	0
+Küçükdere		TR	Trabzon	40.807	40.055	0
+Küçükdere	Kuecuekdere	TR	Trabzon	40.807	40.055	0
+Küçükkuyu		TR	Canakkale	39.549	26.605	0
+Küçüksu		TR	Bitlis	38.439	42.319	0
+Küçüksu	Kuecueksu	TR	Bitlis	38.439	42.319	0

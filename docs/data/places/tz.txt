@@ -1,0 +1,105 @@
+Jakarta	Tzakarta	ID	Jakarta	-6.215	106.845	8540
+Jinan	Tzinan	CN	Shandong	36.668	116.997	8353
+Zibo	Tzu-po	CN	Shandong	36.791	118.063	4704
+Jeddah	Tzenta	SA	Mecca Region	21.490	39.186	4697
+Jaipur	Tzaipour	IN	Rajasthan	26.920	75.788	3046
+Zapopan	Tzapopan	MX	Jalisco	20.721	-103.387	1476
+Cixi	Tz'u-ch'i	CN	Zhejiang	30.176	121.246	1458
+Cixi	Tz'u-hsi	CN	Zhejiang	30.176	121.246	1458
+N'Djamena	Tzamena	TD	N’Djaména	12.107	15.044	1360
+Jamshedpur	Tzamsentpour	IN	Jharkhand	22.803	86.185	1339
+Zigong	Tzekung	CN	Sichuan	29.342	104.777	1262
+Zigong	Tzeliuching	CN	Sichuan	29.342	104.777	1262
+Zigong	Tzeliutsing	CN	Sichuan	29.342	104.777	1262
+Zigong	Tzu-kung	CN	Sichuan	29.342	104.777	1262
+Zigong	Tzu-kung-shih	CN	Sichuan	29.342	104.777	1262
+Zigong	Tzu-liu-ching	CN	Sichuan	29.342	104.777	1262
+Zigong	Tzuliutsing	CN	Sichuan	29.342	104.777	1262
+Jodhpur	Tzontchpour	IN	Rajasthan	26.268	73.006	1056
+Jacksonville	Tzaksonvil	US	Florida	30.332	-81.656	1010
+Ziyang	Tzeyang	CN	Sichuan	30.121	104.648	906
+Ziyang	Tzeyang-hsien	CN	Sichuan	30.121	104.648	906
+Ziyang	Tzu-yang	CN	Sichuan	30.121	104.648	906
+Ziyang	Tzu-yang-hsien	CN	Sichuan	30.121	104.648	906
+Jalandhar	Tzalantar	IN	Punjab	31.326	75.579	869
+Djibouti	Tzimpouti	DJ	Djibouti	11.589	43.145	627
+Jamnagar	Tzamnankar	IN	Gujarat	22.473	70.067	601
+Jeju City	Tzetzou	KR	Jeju-do	33.510	126.522	489
+Yanzhou	Tzeyang	CN	Shandong	35.553	116.829	376
+Yanzhou	Tzu-yang	CN	Shandong	35.553	116.829	376
+Yanzhou	Tzu-yang-ch'eng	CN	Shandong	35.553	116.829	376
+Yanzhou	Tzu-yang-hsien	CN	Shandong	35.553	116.829	376
+Jimma	Tzima	ET	Oromiya	7.673	36.834	251
+Georgetown	Tzortztaoun	GY	Demerara-Mahaica	6.804	-58.155	235
+Çorlu	Tzirallum	TR	Tekirdağ	41.161	27.801	203
+Çorlu	Tzurullum	TR	Tekirdağ	41.161	27.801	203
+Jackson	Tzakson	US	Mississippi	32.299	-90.185	154
+Boshan	Tzu-po	CN	Shandong	36.483	117.833	154
+Boshan	Tzu-po-shih	CN	Shandong	36.483	117.833	154
+Jaranwala	Tzaran'gouala	PK	Punjab	31.333	73.419	150
+Tuzla	tzla	BA	Federation of B&H	44.538	18.667	142
+Tuzla	tzlہ	BA	Federation of B&H	44.538	18.667	142
+Wayaobu	Tzu-ch'ang	CN	Shaanxi	37.136	109.660	114
+Jaramānā	Tzermana	SY	Rif-dimashq	33.486	36.346	100
+Jounieh	Tzounigia	LB	Mount Lebanon	33.981	35.618	96
+Bayan Hot	Tzu-hu	CN	Inner Mongolia	38.839	105.669	94
+Bayan Hot	Tzu-hu-she-chih-chu	CN	Inner Mongolia	38.839	105.669	94
+Jinja	Tzintza	UG	Eastern Region	0.439	33.203	93
+Tiznit	tznyt	MA	Souss-Massa	29.697	-9.732	82
+Jaisalmer	Tzaisalmer	IN	Rajasthan	26.918	70.904	68
+Jablah	Tzample	SY	Latakia	35.362	35.928	66
+Yicheng	Tzu-chung	CN	Hubei	31.705	112.256	61
+Yicheng	Tzu-chung-hsien	CN	Hubei	31.705	112.256	61
+Chonglong	Tzechow	CN	Sichuan	29.781	104.852	58
+Chonglong	Tzechung	CN	Sichuan	29.781	104.852	58
+Chonglong	Tzechung-hsien	CN	Sichuan	29.781	104.852	58
+Chonglong	Tzu-chou	CN	Sichuan	29.781	104.852	58
+Chonglong	Tzu-chung	CN	Sichuan	29.781	104.852	58
+Chonglong	Tzu-chung-hsien	CN	Sichuan	29.781	104.852	58
+Tsévié	Tzevie	TG	Maritime	6.426	1.213	56
+Joplin	Tzoplin	US	Missouri	37.084	-94.513	52
+Tzaneen		ZA	Limpopo	-23.833	30.164	17
+Tzucacab		MX	Yucatán	20.072	-89.050	10
+Tzimol		MX	Chiapas	16.179	-92.185	6
+Tzintzuntzan		MX	Michoacán	19.628	-101.578	4
+Tzicatlán		MX	Puebla	18.451	-98.756	3
+Tzinacapan		MX	Puebla	20.029	-97.540	3
+Tzintzingareo		MX	Michoacán	19.764	-100.485	3
+Tzajalá		MX	Chiapas	17.136	-92.393	3
+Tzajalchén		MX	Chiapas	16.842	-92.460	2
+Tz'Aquiviljok		MX	Chiapas	16.855	-92.460	2
+Tzeltal		MX	Chiapas	16.939	-92.478	2
+Tzompantepec		MX	Tlaxcala	19.376	-98.090	2
+Tziscao		MX	Chiapas	16.082	-91.666	2
+Tzintzimeo		MX	Michoacán	19.870	-100.978	2
+Tziritzícuaro		MX	Michoacán	19.958	-100.458	1
+Tzummarum		NL	Friesland	53.237	5.546	1
+Tzoeptic		MX	Chiapas	16.883	-92.568	1
+Tzopilja		MX	Chiapas	16.740	-92.309	1
+Tzicatlacoyan		MX	Puebla	18.841	-98.048	1
+Tzicatlán		MX	Veracruz	20.675	-98.235	1
+Tzinil		MX	Chiapas	16.258	-92.322	1
+Tzum		NL	Friesland	53.159	5.563	1
+Tzitzio		MX	Michoacán	19.586	-100.925	1
+Tzontehuitz		MX	Chiapas	16.833	-92.580	1
+Tzobojitle Jotoaquil		MX	Chiapas	17.008	-92.064	1
+Tzocohuite		MX	Veracruz	20.817	-97.931	1
+Tzinacantepec		MX	Puebla	19.815	-97.496	1
+Tzuluwitz		MX	Chiapas	16.889	-92.401	1
+Tziritzícuaro		MX	Michoacán	18.496	-100.859	1
+Tzahuinco		MX	Puebla	20.202	-97.998	1
+Tzitzicazapa		MX	Puebla	20.203	-97.938	1
+Tzermiádon		GR	Crete	35.199	25.489	1
+Tzoncolco		MX	Veracruz	18.774	-97.126	1
+Tzajalchén		MX	Chiapas	16.837	-92.646	1
+Tzinejá Uno		MX	San Luis Potosí	21.567	-98.967	1
+Tzacuala		MX	Hidalgo	21.108	-98.229	1
+Tzametal		MX	Chiapas	16.873	-92.418	1
+Tzova		IL	Jerusalem	31.784	35.119	1
+Tzunún		MX	Chiapas	16.839	-92.375	1
+Tzajaltetic		MX	Chiapas	16.813	-92.701	1
+Tzajalha		MX	Chiapas	16.603	-92.467	1
+Tzunjok		MX	Chiapas	16.948	-92.387	1
+Tzasibiltic		MX	Chiapas	17.148	-92.289	1
+Tza'Quil		MX	Chiapas	17.401	-92.474	1
+Tzeltal Mukul-Já		MX	Chiapas	17.614	-92.103	1

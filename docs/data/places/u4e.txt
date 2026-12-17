@@ -1,0 +1,424 @@
+Shanghai	上海	CN	Shanghai	31.222	121.458	24874
+Shanghai	上海市	CN	Shanghai	31.222	121.458	24874
+Shanghai	中国上海	CN	Shanghai	31.222	121.458	24874
+Tokyo	东京	JP	Tokyo	35.690	139.692	9733
+Dongguan	东莞	CN	Guangdong	23.018	113.749	9645
+Dongguan	东莞市	CN	Guangdong	23.018	113.749	9645
+Foshan	仏山市	CN	Guangdong	23.027	113.131	9043
+Ahmedabad	亞美達巴德	IN	Gujarat	23.026	72.587	6358
+Pudong	上海浦东	CN	Shanghai	31.240	121.501	5682
+Dar es Salaam	三蘭港	TZ	Dar es Salaam Region	-6.823	39.270	5384
+Alexandria	亚历山大港	EG	Alexandria	31.202	29.916	5264
+Alexandria	亞歷山卓	EG	Alexandria	31.202	29.916	5264
+Alexandria	亞歷山大港	EG	Alexandria	31.202	29.916	5264
+Yangon	仰光	MM	Yangon	16.805	96.156	4478
+Ürümqi	乌鲁木齐	CN	Xinjiang	43.801	87.600	4054
+Ürümqi	乌鲁木齐市	CN	Xinjiang	43.801	87.600	4054
+Zhongshan	中山	CN	Guangdong	22.523	113.379	3842
+Zhongshan	中山市	CN	Guangdong	22.523	113.379	3842
+Incheon	仁川广域市	KR	Incheon	37.456	126.705	3015
+Incheon	仁川広域市	KR	Incheon	37.456	126.705	3015
+Incheon	仁川廣域市	KR	Incheon	37.456	126.705	3015
+Linyi	临沂	CN	Shandong	35.063	118.343	2744
+Linyi	临沂市	CN	Shandong	35.063	118.343	2744
+Yunfu	云浮	CN	Guangdong	22.928	112.038	2613
+Yunfu	云浮市	CN	Guangdong	22.928	112.038	2613
+Bandung	万隆	ID	West Java	-6.922	107.607	2528
+Kowloon	九龍	HK		22.317	114.183	2232
+Kowloon	九龙	HK		22.317	114.183	2232
+Semarang	三孖冷	ID	Central Java	-6.993	110.421	1695
+Semarang	三宝垄	ID	Central Java	-6.993	110.421	1695
+Semarang	三寶瓏	ID	Central Java	-6.993	110.421	1695
+Wanzhou	万州区	CN	Chongqing	30.765	108.396	1546
+Asunción	亞松森	PY	Asuncion	-25.286	-57.647	1482
+Yiwu	义乌	CN	Zhejiang	29.315	120.077	1481
+Kyoto	京都	JP	Kyoto	35.021	135.754	1464
+Kyoto	京都市	JP	Kyoto	35.021	135.754	1464
+Bozhou	亳州	CN	Anhui	33.877	115.770	1409
+Bozhou	亳州市	CN	Anhui	33.877	115.770	1409
+Zhongwei	中卫	CN	Ningxia	37.511	105.191	1175
+Zhongwei	中卫市	CN	Ningxia	37.511	105.191	1175
+Zhongwei	中衛	CN	Ningxia	37.511	105.191	1175
+Zhongwei	中衛市	CN	Ningxia	37.511	105.191	1175
+Jiujiang	九江	CN	Jiangxi	29.705	116.002	1164
+Jiujiang	九江市	CN	Jiangxi	29.705	116.002	1164
+Shangrao	上饒	CN	Jiangxi	28.452	117.943	1116
+Shangrao	上饒市	CN	Jiangxi	28.452	117.943	1116
+Shangrao	上饶	CN	Jiangxi	28.452	117.943	1116
+Shangrao	上饶市	CN	Jiangxi	28.452	117.943	1116
+Sendai	仙台	JP	Miyagi	38.267	140.867	1097
+Sendai	仙台市	JP	Miyagi	38.267	140.867	1097
+Aden	亚丁	YE	Aden	12.780	45.039	1080
+Aden	亞丁	YE	Aden	12.780	45.039	1080
+Jos	乔斯	NG	Plateau State	9.928	8.892	1040
+Sanya	三亚	CN	Hainan	18.254	109.509	1031
+Sanya	三亚市	CN	Hainan	18.254	109.509	1031
+Sanya	三亜市	CN	Hainan	18.254	109.509	1031
+Sanya	三亞	CN	Hainan	18.254	109.509	1031
+Zamboanga	三宝颜	PH	Zamboanga Peninsula	6.910	122.074	1019
+Dongying	东营市	CN	Shandong	37.463	118.492	999
+Sanhe	三河	CN	Hebei	39.980	117.069	965
+Linfen	临汾	CN	Shanxi	36.089	111.519	959
+Linfen	临汾市	CN	Shanxi	36.089	111.519	959
+Setagaya	世田谷	JP	Tokyo	35.642	139.647	940
+Setagaya	世田谷区	JP	Tokyo	35.642	139.647	940
+Kingston	京斯敦	JM	Kingston	17.997	-76.794	938
+Wanxian	万州	CN	Chongqing	30.816	108.374	860
+Ulan Bator	乌兰巴托	MN	Ulaanbaatar	47.908	106.883	845
+Vientiane	万象	LA	Vientiane Prefecture	17.967	102.600	841
+Shangyu	上虞	CN	Zhejiang	30.016	120.871	840
+Shangyu	上虞区	CN	Zhejiang	30.016	120.871	840
+Shangyu	上虞县	CN	Zhejiang	30.016	120.871	840
+Shangyu	上虞市	CN	Zhejiang	30.016	120.871	840
+San Francisco	三藩市	US	California	37.775	-122.419	828
+Dandong	丹东市	CN	Liaoning	40.129	124.395	816
+Dandong	丹東	CN	Liaoning	40.129	124.395	816
+Dandong	丹東市	CN	Liaoning	40.129	124.395	816
+Denver	丹佛	US	Colorado	39.739	-104.985	729
+General Santos	三投斯將軍市	PH	Soccsksargen	6.113	125.172	722
+Denpasar	丹帕沙	ID	Bali	-8.650	115.217	670
+Sanmenxia	三門峡市	CN	Henan	34.781	111.193	669
+Sanmenxia	三門峽	CN	Henan	34.781	111.193	669
+Sanmenxia	三门峡	CN	Henan	34.781	111.193	669
+Sanmenxia	三门峡市	CN	Henan	34.781	111.193	669
+Leshan	乐山	CN	Sichuan	29.562	103.764	663
+Leshan	乐山市	CN	Sichuan	29.562	103.764	663
+Ulyanovsk	乌里扬诺夫斯克	RU	Ulyanovsk	54.328	48.387	627
+Sanming	三明	CN	Fujian	26.249	117.619	602
+Sanming	三明市	CN	Fujian	26.249	117.619	602
+Huambo	万博	AO	Huambo	-12.776	15.739	595
+Dongsheng	东胜	CN	Inner Mongolia	39.816	109.978	574
+Dongsheng	东胜区	CN	Inner Mongolia	39.816	109.978	574
+Puente Alto	上普恩特	CL	Santiago Metropolitan	-33.612	-70.576	568
+Ulanqab	乌兰察布市	CN	Inner Mongolia	40.993	113.133	550
+Bremen	不来梅	DE	Bremen	53.076	8.807	547
+Wanning	万城	CN	Hainan	18.799	110.384	546
+Wanning	万宁市	CN	Hainan	18.799	110.384	546
+Wanning	万寧	CN	Hainan	18.799	110.384	546
+Wanning	万寧市	CN	Hainan	18.799	110.384	546
+Oujda	乌季达	MA	Oriental	34.681	-1.909	540
+Ulhasnagar	乌尔哈斯讷格尔	IN	Maharashtra	19.217	73.150	517
+Ujjain	乌贾因	IN	Madhya Pradesh	23.182	75.776	515
+Atlanta	亚特兰大	US	Georgia	33.749	-84.388	511
+Atlanta	亞特蘭大	US	Georgia	33.749	-84.388	511
+Kota Kinabalu	亞庇	MY	Sabah	5.975	116.072	500
+Donghe	东河	CN	Inner Mongolia	40.566	110.020	484
+Yazd	亚兹德	IR	Yazd Province	31.897	54.367	478
+Manado	万鸦老	ID	North Sulawesi	1.482	124.849	459
+Huancayo	万卡约	PE	Junin	-12.069	-75.210	456
+Lishui	丽水	CN	Zhejiang	28.460	119.910	451
+Lishui	丽水县	CN	Zhejiang	28.460	119.910	451
+Lishui	丽水市	CN	Zhejiang	28.460	119.910	451
+Basuo	东方市	CN	Hainan	19.103	108.666	444
+East Jerusalem	东耶路撒冷	PS	West Bank	31.783	35.234	428
+Toyota	丰田市	JP	Aichi	35.083	137.150	426
+Kowloon City	九龍城	HK	Kowloon City	22.330	114.192	419
+Kowloon City	九龙城	HK	Kowloon City	22.330	114.192	419
+Alor Setar	亚罗士打	MY	Kedah	6.121	100.360	418
+Alor Setar	亞羅士打	MY	Kedah	6.121	100.360	418
+Gumi	亀尾市	KR	Gyeongsangbuk-do	36.114	128.336	405
+Tongling	五松	CN	Anhui	30.950	117.783	402
+Szczecin	什切青	PL	West Pomerania	53.429	14.553	396
+Sejong	世宗	KR	Sejong-si	36.592	127.292	395
+Ichinomiya	一宮	JP	Aichi	35.300	136.800	380
+Ichinomiya	一宮市	JP	Aichi	35.300	136.800	380
+Utrecht	乌得勒支	NL	Utrecht	52.091	5.122	376
+Umuahia	乌穆阿希亚	NG	Abia State	5.525	7.495	370
+Qitaihe	七台河	CN	Heilongjiang	45.768	130.995	345
+Qitaihe	七台河市	CN	Heilongjiang	45.768	130.995	345
+Nakano	中野	JP	Tokyo	35.704	139.669	345
+Nakano	中野区	JP	Tokyo	35.704	139.669	345
+Nakano	中野區	JP	Tokyo	35.704	139.669	345
+Cirebon	井裡汶	ID	West Java	-6.706	108.557	345
+Lincang	临沧市	CN	Yunnan	23.880	100.095	324
+Denizli	代尼茲利	TR	Denizli	37.774	29.087	313
+Kurume	久留米	JP	Fukuoka	33.317	130.517	304
+Kurume	久留米市	JP	Fukuoka	33.317	130.517	304
+Cholula	乔卢拉	MX	Puebla	19.064	-98.304	293
+Dindigul	丁迪古爾	IN	Tamil Nadu	10.369	77.980	293
+Henderson	亨德森	US	Nevada	36.040	-114.982	286
+Qibao	七宝	CN	Shanghai	31.153	121.357	283
+Yamoussoukro	亚穆苏克罗	CI	Lacs District	6.821	-5.277	276
+Linxia Chengguanzhen	临夏城关镇	CN	Gansu	35.600	103.206	274
+Linxia Chengguanzhen	临夏市	CN	Gansu	35.600	103.206	274
+Deir ez-Zor	代尔祖尔	SY	Deir ez-Zor	35.336	40.141	272
+Hạ Long	下龍市	VN	Quảng Ninh	20.950	107.073	270
+Hạ Long	下龙市	VN	Quảng Ninh	20.950	107.073	270
+Chula Vista	丘拉維斯塔	US	California	32.640	-117.084	266
+Shimonoseki	下关市	JP	Yamaguchi	33.955	130.937	266
+Shimonoseki	下関市	JP	Yamaguchi	33.955	130.937	266
+Ulanhot	乌兰浩特	CN	Inner Mongolia	46.083	122.083	266
+Ulanhot	乌兰浩特市	CN	Inner Mongolia	46.083	122.083	266
+Aachen	亚琛	DE	North Rhine-Westphalia	50.777	6.083	265
+Donghai	东海	CN	Guangdong	22.946	115.642	265
+Dongtai	东台	CN	Jiangsu	32.852	120.309	263
+Dongtai	东台市	CN	Jiangsu	32.852	120.309	263
+Dongtai	东台镇	CN	Jiangsu	32.852	120.309	263
+Vantaa	万塔	FI	Uusimaa	60.294	25.041	253
+Americana	亚美利加纳	BR	São Paulo	-22.739	-47.331	247
+Nizhnevartovsk	下瓦爾托夫斯克	RU	Khanty-Mansia	60.934	76.553	245
+Braunschweig	不伦瑞克	DE	Lower Saxony	52.266	10.527	245
+Tri-Cities	三城	US	Washington	46.245	-119.196	244
+Georgetown	乔治敦	GY	Demerara-Mahaica	6.804	-58.155	235
+Nizhnekamsk	下卡姆斯克	RU	Tatarstan Republic	55.638	51.815	234
+Yishun New Town	义顺	SG		1.433	103.831	229
+Tanjung Pinang	丹戎檳榔	ID	Riau Islands	0.917	104.458	228
+Upper West Side	上西城	US	New York	40.787	-73.975	227
+Ageo	上尾	JP	Saitama	35.971	139.614	227
+Ageo	上尾下	JP	Saitama	35.971	139.614	227
+Ageo	上尾市	JP	Saitama	35.971	139.614	227
+Jiexiu	介休	CN	Shanxi	37.024	111.912	222
+Jiexiu	介休市	CN	Shanxi	37.024	111.912	222
+Dehiwala-Mount Lavinia	代希瓦勒-芒特拉维尼	LK	Western Province	6.840	79.871	220
+Wuhai	乌海	CN	Inner Mongolia	39.684	106.816	218
+Wuhai	乌海市	CN	Inner Mongolia	39.684	106.816	218
+Huntsville	亨茨维尔	US	Alabama	34.730	-86.586	215
+Lijiang	丽江市	CN	Yunnan	26.869	100.221	211
+Nanchuan	东城	CN	Chongqing	29.152	107.103	205
+Huntington Beach	亨廷頓比奇	US	California	33.660	-117.999	202
+Rawang	万挠	MY	Selangor	3.321	101.577	199
+Yuzhno-Sakhalinsk	丰原	RU	Sakhalin Oblast	46.954	142.736	199
+Kamirenjaku	上連雀	JP	Tokyo	35.694	139.555	195
+Fuenlabrada	丰拉夫拉达	ES	Madrid	40.284	-3.794	190
+Jōetsu	上越	JP	Niigata	37.148	138.236	189
+Jōetsu	上越市	JP	Niigata	37.148	138.236	189
+Shreveport	什里夫波特	US	Louisiana	32.525	-93.750	188
+Jing’an	井岸	CN	Guangdong	22.211	113.292	186
+Jing’an	井岸镇	CN	Guangdong	22.211	113.292	186
+Uppsala	乌普萨拉	SE	Uppsala	59.859	17.639	177
+Zhenzhou	仪征市	CN	Jiangsu	32.280	119.170	176
+Jiutai	九台	CN	Jilin	44.151	125.830	175
+Myeik	丹老	MM	Tanintharyi Region	12.440	98.600	173
+Imabari	今治	JP	Ehime	34.070	133.000	171
+Jaunpur	乔恩普尔	IN	Uttar Pradesh	25.754	82.687	170
+Chūō	中央区	JP	Tokyo	35.670	139.775	169
+Udupi	乌杜皮	IN	Karnataka	13.335	74.746	165
+Uzhhorod	乌日霍罗德	UA	Zakarpattia	48.624	22.295	160
+Alexandria	亚历山德里亚	US	Virginia	38.805	-77.047	159
+George Town	乔治市	MY	Penang	5.411	100.335	158
+Diourbel	久爾貝勒	SN	Diourbel Region	14.648	-16.244	158
+Ueda	上田	JP	Nagano	36.403	138.282	157
+Ueda	上田市	JP	Nagano	36.403	138.282	157
+Ussuriysk	乌苏里斯克	RU	Primorye	43.805	131.957	157
+Wujiaqu	五家渠	CN	Xinjiang	44.163	87.522	154
+Wujiaqu	五家渠市	CN	Xinjiang	44.163	87.522	154
+Sanshui	三水	CN	Guangdong	23.155	112.892	154
+Chincha Alta	上欽查	PE	Ica	-13.410	-76.132	153
+Kukichūō	久喜	JP	Saitama	36.067	139.675	151
+Kukichūō	久喜中央	JP	Saitama	36.067	139.675	151
+Jyväskylä	于韦斯屈莱	FI	Central Finland	62.241	25.721	149
+Aix-en-Provence	亞桑蒲坊	FR	Provence-Alpes-Côte d'Azur	43.528	5.450	147
+Trois-Rivières	三河市	CA	Quebec	46.345	-72.548	144
+Amiens	亞眠	FR	Hauts-de-France	49.900	2.300	143
+Pyatigorsk	五山城	RU	Stavropol Kray	44.050	43.050	143
+Misato, Saitama	三郷	JP	Saitama	35.844	139.883	142
+Misato, Saitama	三郷市	JP	Saitama	35.844	139.883	142
+Misato, Saitama	三鄉市	JP	Saitama	35.844	139.883	142
+Alto Hospicio	上霍斯皮西奧	CL	Tarapacá	-20.269	-70.105	142
+Abbotsford	亞博斯福	CA	British Columbia	49.058	-122.253	141
+Sanhe	三合	CN	Chongqing	29.869	107.730	141
+Sanhe	三合镇	CN	Chongqing	29.869	107.730	141
+Sanhe	丰都县	CN	Chongqing	29.869	107.730	141
+Shimotoda	下戸田	JP	Saitama	35.815	139.685	141
+Jeongeup	井邑市	KR	Jeollabuk-do	35.600	126.917	140
+Wūdān	乌丹	CN	Inner Mongolia	42.934	119.024	139
+Wūdān	乌丹镇	CN	Inner Mongolia	42.934	119.024	139
+Doilungdêqên	东嘎	CN	Tibet	29.655	90.992	137
+Gejiu	个旧市	CN	Yunnan	23.361	103.154	136
+Dayton	代顿	US	Ohio	39.759	-84.192	136
+Thandwe	丹兌	MM	Rakhine	18.465	94.366	133
+Sandachō	三田町	JP	Hyōgo	34.884	135.227	133
+Kingston	京士頓	CA	Ontario	44.230	-76.481	132
+Udon Thani	乌隆他尼	TH	Udon Thani	17.416	102.786	131
+Dongyang	东阳	CN	Zhejiang	29.268	120.225	130
+Dongyang	东阳市	CN	Zhejiang	29.268	120.225	130
+Umeå	于默奧	SE	Västerbotten	63.828	20.260	130
+East Los Angeles	东洛杉矶	US	California	34.024	-118.172	126
+Lecheng	乐城	CN	Guangdong	25.128	113.350	124
+Lecheng	乐城街道	CN	Guangdong	25.128	113.350	124
+Wuda	乌达	CN	Inner Mongolia	39.499	106.712	123
+Wuda	乌达区	CN	Inner Mongolia	39.499	106.712	123
+Ubon Ratchathani	乌汶叻差他尼	TH	Ubon Ratchathani	15.238	104.849	123
+Uruguaiana	乌鲁瓜亚纳	BR	Rio Grande do Sul	-29.755	-57.088	121
+Ulm	乌尔姆	DE	Baden-Wurttemberg	48.398	9.992	120
+Ajax	亞積士	CA	Ontario	43.850	-79.033	120
+Bremerhaven	不来梅哈芬	DE	Bremen	53.554	8.576	119
+East Harlem	东哈莱姆	US	New York	40.795	-73.942	116
+Sanxia	三峡区	TW	Taipei	24.934	121.371	115
+Sanxia	三峽	TW	Taipei	24.934	121.371	115
+Sanxia	三峽区	TW	Taipei	24.934	121.371	115
+Sanxia	三峽區	TW	Taipei	24.934	121.371	115
+Gyumri	久姆里	AM	Shirak	40.793	43.846	115
+Ichinoseki	一关市	JP	Iwate	38.917	141.133	114
+Ichinoseki	一関	JP	Iwate	38.917	141.133	114
+Ichinoseki	一関市	JP	Iwate	38.917	141.133	114
+Lower Hutt	下哈特	NZ	Wellington Region	-41.217	174.917	114
+Tung Chung	东涌	HK	Islands	22.288	113.942	114
+Wansheng	万盛	CN	Chongqing	28.963	106.928	114
+Wansheng	万盛区	CN	Chongqing	28.963	106.928	114
+Wuzhishan	五指山市	CN	Hainan	18.782	109.501	112
+Xigang	习岗	CN	Ningxia	38.553	106.348	112
+Sembawang Estate	三巴旺	SG		1.451	103.829	110
+Qingnian	临青	CN	Shandong	36.841	115.711	110
+Didao	东兴	CN	Heilongjiang	45.347	130.837	110
+Marugame	丸亀	JP	Kagawa	34.283	133.783	110
+Marugame	丸亀市	JP	Kagawa	34.283	133.783	110
+Marugame	丸龜市	JP	Kagawa	34.283	133.783	110
+Uromi	乌罗米	NG	Edo State	6.700	6.333	109
+Trincomalee	亭可馬里	LK	Eastern Province	8.578	81.229	108
+Trincomalee	亭可马里	LK	Eastern Province	8.578	81.229	108
+Mishima	三島	JP	Shizuoka	35.117	138.917	108
+Mishima	三島市	JP	Shizuoka	35.117	138.917	108
+Ubá	乌巴	BR	Minas Gerais	-21.120	-42.943	107
+Funchal	丰沙尔	PT	Madeira	32.666	-16.925	106
+Zhonghe	中和	CN	Chongqing	28.450	108.989	105
+Zhonghe	中和镇	CN	Chongqing	28.450	108.989	105
+Yezhou	业州	CN	Hubei	30.604	109.723	105
+Yono	中央区	JP	Saitama	35.883	139.633	102
+Jishou	乾州	CN	Hunan	28.319	109.733	102
+Ukhta	乌赫塔	RU	Komi	63.569	53.691	102
+Delta	三角洲	CA	British Columbia	49.089	-123.053	102
+Renqiu	任丘	CN	Hebei	38.709	116.101	99
+Renqiu	任丘市	CN	Hebei	38.709	116.101	99
+Deventer	代芬特尔	NL	Overijssel	52.255	6.164	97
+Kameoka	亀岡	JP	Kyoto	35.000	135.583	97
+Kameoka	亀岡市	JP	Kyoto	35.000	135.583	97
+Yasuj	亞蘇季	IR	Kohgiluyeh and Boyer-Ahmad	30.668	51.588	97
+Schwerin	什未林	DE	Mecklenburg-Vorpommern	53.629	11.413	97
+Jaworzno	亚沃日诺	PL	Silesia	50.205	19.275	97
+Delft	代尔夫特	NL	South Holland	52.007	4.356	95
+Aqaba	亞喀巴	JO	Aqaba	29.527	35.008	95
+Wuchang	五常	CN	Heilongjiang	44.928	127.160	95
+Wuchang	五常市	CN	Heilongjiang	44.928	127.160	95
+Wuchang	五常镇	CN	Heilongjiang	44.928	127.160	95
+Sanjō	三条	JP	Niigata	37.617	138.950	95
+Sanjō	三条市	JP	Niigata	37.617	138.950	95
+Sanjō	三條市	JP	Niigata	37.617	138.950	95
+Yunnanyi	云南驿	CN	Yunnan	25.424	100.689	94
+Ubatuba	乌巴图巴	BR	São Paulo	-23.434	-45.071	92
+Zhongshu	中枢	CN	Yunnan	24.517	103.767	92
+Mihara	三原	JP	Hiroshima	34.400	133.083	91
+Mihara	三原市	JP	Hiroshima	34.400	133.083	91
+Avignon	亞維農	FR	Provence-Alpes-Côte d'Azur	43.948	4.809	90
+Kampung Manjoi	万锐	MY	Perak	4.619	101.069	86
+Nakatsu	中津市	JP	Oita	33.598	131.188	85
+Danbury	丹伯里	US	Connecticut	41.395	-73.454	85
+Udhampur	乌达姆普尔	IN	Jammu and Kashmir	32.924	75.136	84
+Xiannü	仙女	CN	Jiangsu	32.428	119.560	84
+Uccle	于克勒	BE	Brussels Capital	50.802	4.339	83
+Atlantis	亞特蘭提斯	ZA	Western Cape	-33.567	18.483	83
+Aoxi	乐安县	CN	Jiangxi	27.426	115.836	83
+Azov	亞速	RU	Rostov	47.107	39.415	82
+Donghe	东河	CN	Sichuan	32.233	106.301	82
+Donghe	东河镇	CN	Sichuan	32.233	106.301	82
+Prince George	乔治王子城	CA	British Columbia	53.917	-122.753	79
+Nakatsugawa	中津川	JP	Gifu	35.483	137.500	79
+Nakatsugawa	中津川市	JP	Gifu	35.483	137.500	79
+Linping	临平	CN	Zhejiang	30.422	120.297	78
+Linping	临平镇	CN	Zhejiang	30.422	120.297	78
+Sandu	三都	CN	Hainan	19.789	109.215	77
+Sandu	三都镇	CN	Hainan	19.789	109.215	77
+Delmenhorst	代尔门霍斯特	DE	Lower Saxony	53.051	8.631	76
+Lintong	临潼	CN	Shaanxi	34.378	109.209	76
+Miki	三木	JP	Hyōgo	34.800	134.983	75
+Miki	三木市	JP	Hyōgo	34.800	134.983	75
+Ulu Tiram	乌鲁地南	MY	Johor	1.600	103.817	75
+Trujillo Alto	上特魯希略	PR	Trujillo Alto	18.355	-66.007	75
+Shangmei	上梅	CN	Hunan	27.743	111.296	75
+Katano	交野	JP	Osaka	34.793	135.686	75
+Yadgir	亚德吉尔	IN	Karnataka	16.770	77.138	74
+Yadgir	亞德吉爾	IN	Karnataka	16.770	77.138	74
+Yunyang	云阳	CN	Henan	33.447	112.714	74
+Kyōtanabe	京田辺	JP	Kyoto	34.804	135.767	74
+Detmold	代特莫尔德	DE	North Rhine-Westphalia	51.939	8.873	74
+Chopda	乔普达	IN	Maharashtra	21.246	75.299	73
+Wusu	乌苏	CN	Xinjiang	44.431	84.676	73
+Wusu	乌苏市	CN	Xinjiang	44.431	84.676	73
+Beichengqu	丰镇	CN	Inner Mongolia	40.439	113.154	72
+Beichengqu	丰镇市	CN	Inner Mongolia	40.439	113.154	72
+Yüksekova	于克塞科瓦	TR	Hakkâri	37.574	44.287	72
+Fuengirola	丰希罗拉	ES	Andalusia	36.540	-4.625	71
+Shangsi	上思	CN	Guangxi	22.156	107.980	71
+Yalova	亞洛瓦	TR	Yalova	40.655	29.277	71
+Stargard	什切青旧城	PL	West Pomerania	53.337	15.050	71
+Linjiang	临江	CN	Chongqing	31.100	108.220	71
+Linjiang	临江镇	CN	Chongqing	31.100	108.220	71
+Linjiang	临江	CN	Jilin	41.807	126.908	69
+Yunmen	云门	CN	Chongqing	30.083	106.324	69
+Yunmen	云门镇	CN	Chongqing	30.083	106.324	69
+Concepción del Uruguay	乌拉圭河畔康塞普西翁	AR	Entre Rios	-32.485	-58.232	68
+Dongfeng	东丰	CN	Jilin	42.674	125.529	68
+Dongfeng	东丰村	CN	Jilin	42.674	125.529	68
+Dinslaken	丁斯拉肯	DE	North Rhine-Westphalia	51.562	6.743	67
+Dambulla	丹布勒	LK	Central Province	7.860	80.652	67
+Mitoyo	三豊	JP	Kagawa	34.211	133.675	66
+Fengrun	丰润	CN	Hebei	39.827	118.138	65
+Lingao	临城	CN	Hainan	19.909	109.687	65
+Lingao	临城镇	CN	Hainan	19.909	109.687	65
+Lingao	临高	CN	Hainan	19.909	109.687	65
+Lingao	临高县	CN	Hainan	19.909	109.687	65
+Renzhao	仁兆	CN	Shandong	36.639	120.204	65
+Yunmeng Chengguanzhen	云梦城关镇	CN	Hubei	31.063	113.765	64
+Imaichi	今市市	JP	Tochigi	36.717	139.683	64
+Aleksandrov	亞歷山德羅夫	RU	Vladimir Oblast	56.397	38.714	64
+Shimodate	下館市	JP	Ibaraki	36.300	139.983	64
+Dédougou	代杜古	BF	Boucle du Mouhoun	12.464	-3.461	64
+Užice	乌日策	RS	Central Serbia	43.859	19.849	64
+East Village	东村	US	New York	40.729	-73.987	63
+Semporna	仙本那	MY	Sabah	4.482	118.611	63
+Tanba	丹波	JP	Hyōgo	35.160	135.039	62
+Ueno-ebisumachi	上野恵美須町	JP	Mie	34.759	136.131	62
+Xianju	仙居	CN	Zhejiang	28.855	120.732	62
+Tamba	丹波市	JP	Hyōgo	35.175	135.031	61
+Jianguang	丰城	CN	Jiangxi	28.194	115.784	61
+Jianguang	丰城市	CN	Jiangxi	28.194	115.784	61
+Dongning	东宁	CN	Heilongjiang	44.084	131.118	61
+Dongning	东宁县	CN	Heilongjiang	44.084	131.118	61
+Dongning	东宁镇	CN	Heilongjiang	44.084	131.118	61
+Dingjia	丁家	CN	Chongqing	29.409	106.142	61
+Dingjia	丁家镇	CN	Chongqing	29.409	106.142	61
+Shimotsuke	下野	JP	Tochigi	36.413	139.866	60
+Shimotsuke	下野市	JP	Tochigi	36.413	139.866	60
+Wucheng	五城	CN	Anhui	29.601	118.175	60
+Wucheng	五城镇	CN	Anhui	29.601	118.175	60
+Sandaohezi	三道河子	CN	Xinjiang	44.326	85.620	60
+Sandaohezi	三道河子镇	CN	Xinjiang	44.326	85.620	60
+Wuzhen	乌镇	CN	Zhejiang	30.745	120.485	60
+Wuzhen	乌镇镇	CN	Zhejiang	30.745	120.485	60
+Huntington Park	亨廷頓公園	US	California	33.982	-118.225	59
+Huntington Park	亨廷顿公园	US	California	33.982	-118.225	59
+Verkhnyaya Pyshma	上佩什馬	RU	Sverdlovsk Oblast	56.970	60.582	59
+Eastvale	东谷	US	California	33.964	-117.564	59
+Cruz Alta	上克鲁斯	BR	Rio Grande do Sul	-28.644	-53.606	59
+Yavné	亞夫內	IL	Central District	31.878	34.740	58
+União da Vitória	乌尼昂-达维多利亚	BR	Paraná	-26.230	-51.086	58
+Thanbyuzayat	丹彪扎亚	MM	Mon	15.969	97.727	57
+Thanbyuzayat	丹彪扎亞	MM	Mon	15.969	97.727	57
+Ushuaia	乌斯怀亚	AR	Tierra del Fuego	-54.811	-68.316	57
+Kudamatsu	下松	JP	Yamaguchi	34.010	131.866	56
+Linqiong	临邛	CN	Sichuan	30.416	103.461	56
+Yunjin	云锦	CN	Sichuan	29.082	105.643	54
+Umred	乌姆雷德	IN	Maharashtra	20.854	79.325	54
+Kurihama	久里浜	JP	Kanagawa	35.228	139.702	54
+Miyoshi	三次	JP	Hiroshima	34.800	132.850	54
+Miyoshi	三次市	JP	Hiroshima	34.800	132.850	54
+Goshogawara	五所川原	JP	Aomori	40.804	140.441	54
+Goshogawara	五所川原市	JP	Aomori	40.804	140.441	54
+Nihommatsu	二本松	JP	Fukushima	37.583	140.433	54
+Kamifukuoka	上福岡	JP	Saitama	35.873	139.514	52
+Kamifukuoka	上福岡市	JP	Saitama	35.873	139.514	52
+Dandeli	丹德利	IN	Karnataka	15.267	74.617	52
+Yunshan	云山	CN	Shandong	36.824	120.226	52
+Kariya	仮屋	JP	Hyōgo	34.751	134.387	52
+Zhongxin	中心	CN	Yunnan	26.617	101.272	52
+Joplin	乔普林	US	Missouri	37.084	-94.513	52
+Miura	三浦	JP	Kanagawa	35.140	139.619	51
+Miura	三浦市	JP	Kanagawa	35.140	139.619	51
+Sanhui	三汇	CN	Chongqing	30.082	106.591	51
+Sanhui	三汇镇	CN	Chongqing	30.082	106.591	51
+Ubauro	乌巴罗	PK	Sindh	28.164	69.731	51
+Kyōtango	京丹後	JP	Kyoto	35.606	135.044	51
+Nanao	七尾	JP	Ishikawa	37.048	136.968	50
+Nanao	七尾市	JP	Ishikawa	37.048	136.968	50
+Chusovoy	丘索沃伊	RU	Perm Krai	58.289	57.813	50
+Aliso Viejo	亚里索维耶荷	US	California	33.565	-117.727	50

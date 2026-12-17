@@ -1,0 +1,12 @@
+Chengdu	Txengdu	CN	Sichuan	30.667	104.067	20938
+Chelyabinsk	Txeliabinsk	RU	Chelyabinsk	55.161	61.429	1202
+Cheboksary	Txeboksari	RU	Chuvash Republic	56.132	47.246	492
+Cheboksary	Txeboksary	RU	Chuvash Republic	56.132	47.246	492
+Cherepovets	Txerepovets	RU	Vologda Oblast	59.133	37.900	316
+Chernihiv	Txernihiv	UA	Chernihiv Oblast	51.505	31.287	283
+Cherkasy	Txerkassi	UA	Cherkasy	49.445	32.057	270
+Cherkasy	Txerkasy	UA	Cherkasy	49.445	32.057	270
+Chernivtsi	Txernivtsi	UA	Chernivtsi	48.290	25.932	264
+Taunggyi	txng yi	MM	Shan State	20.789	97.038	160
+Taungoo	txng xu	MM	Bago Region	18.943	96.434	107
+Tomaszów Mazowiecki	tx ma chuf ma sx weiyt ski	PL	Łódź Voivodeship	51.531	20.009	67
