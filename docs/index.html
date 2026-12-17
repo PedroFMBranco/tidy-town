@@ -32,9 +32,13 @@
     <p>The idea is Armelle Caron's. In her prints <a href="https://www.armellecaron.fr/works/les-villes-rangees/">Les villes rangées</a>, the blocks of a city are taken off the map and put in rows. This page does it with buildings, anywhere.</p>
     <p>"Mapped" matters. The page can only show what someone, or some software, has drawn. A whole city block is sometimes drawn as one building, and small towns can have gaps. Buildings that cross the edge of the square are shown whole.</p>
     <h3>What leaves your device</h3>
-    <p>The town search runs inside this page. The first two letters fetch a list of names from this site, and the rest of what you type never leaves your browser. To show the map, your browser asks OpenFreeMap for the area on screen. To get the buildings, it asks overturemaps.org for the newest release, then Overture Maps' public files on Amazon S3 for that area. Both can see which area you asked for and your IP address. If you use your location, it is rounded to about 100 m before anything is asked for or put in the link. No cookies, no storage, no analytics.</p>
+    <p>The town search runs inside this page. The first two letters fetch a list of names from this site, and the rest of what you type never leaves your browser. To show the map, your browser asks OpenFreeMap for the area on screen. To get the buildings, it asks overturemaps.org for the newest release, then Overture Maps' public files on Amazon S3 for that area. Both can see which area you asked for and your IP address. If you use your location, it is rounded to about 100 m before anything is asked for or put in the link. Cloudflare Web Analytics counts visits. It gets your IP address, the kind of browser and how fast the page loaded, but not the place you picked. No cookies and no storage.</p>
     <p id="credit">Buildings: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, <a href="https://docs.overturemaps.org/attribution/#buildings">Overture Maps Foundation</a> and its other sources, including Esri Community Maps, Microsoft and Google (ODbL). Map: OpenFreeMap © OpenMapTiles, data from OpenStreetMap. Town names: <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0).</p></section>
 </aside>
 <noscript>This page needs JavaScript.</noscript>
 <script type="module" src="app.js"></script>
+<script>
+// Cloudflare Web Analytics, no cookies. Only on the live site, so local testing isn't counted.
+if (location.hostname === 'tidy-town.coldlabs.app') { const s = document.createElement('script'); s.type = 'module'; s.src = 'https://static.cloudflareinsights.com/beacon.min.js'; s.setAttribute('data-cf-beacon', '{"token": "27f16b029c4745d794c6a99e480336a3"}'); document.body.append(s) }
+</script>
 </body></html>

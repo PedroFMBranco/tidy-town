@@ -72,7 +72,7 @@ Most of the extra ones are buildings traced from aerial pictures by Microsoft. M
 
 ## Privacy
 
-The town search runs inside the page: the first two letters fetch a list of names from this site, and the rest never leaves your browser. Your browser asks OpenFreeMap for the map, and overturemaps.org and Overture's public files on Amazon S3 for the buildings, so both can see the area and your IP address. A location from your device is rounded to about 100 m first. There are no cookies, no storage and no analytics.
+The town search runs inside the page: the first two letters fetch a list of names from this site, and the rest never leaves your browser. Your browser asks OpenFreeMap for the map, and overturemaps.org and Overture's public files on Amazon S3 for the buildings, so both can see the area and your IP address. A location from your device is rounded to about 100 m first. On the live site, Cloudflare Web Analytics counts visits. It gets your IP address, the kind of browser and how fast the page loaded, but not the place you picked. No cookies and no storage.
 
 ## Credit and licences
 
